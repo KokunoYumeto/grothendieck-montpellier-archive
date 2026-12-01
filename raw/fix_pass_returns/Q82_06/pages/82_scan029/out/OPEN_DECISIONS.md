@@ -1,0 +1,1 @@
+P09 and P15. Each place reaches into the command opening the next diagram. In the single-line alternatives an editorial line comment would hide (84), and the word même alone would remove the command for (87). Both rows retain the manuscript wording and the following \diagram command, omitting the intervening editorial comment. The barred m is transcribed as même after lui.

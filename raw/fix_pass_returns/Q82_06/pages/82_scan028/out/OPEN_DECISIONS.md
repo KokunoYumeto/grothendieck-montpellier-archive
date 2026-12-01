@@ -1,0 +1,3 @@
+- P07 and P09. The alternatives include inline mathematics and material cut from inside a tikz-cd environment. Both display the same objects. The page uses the diagram environment, with the middle label in the second diagram on the shaft where he wrote it.
+
+- P11. A single listed place covers several revisions. Only the two obscured words carry doubt marks. The lightly thickened shaft between the two E’s is read as the endomorphism arrow by its type, in comparison with the headed and blunt shafts of P07 and P09. The long cancellation does not cover the replacement contragrédiente. A paragraph break preserves the separation of the cancelled draft in the one-line TSV.
