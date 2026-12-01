@@ -1,0 +1,1 @@
+P05 covers part of three table rows rather than only the small marked formula. The oval boundaries and all surviving indices are retained. The final cancelled blackboard letter, endings after discret and multiplicatif, and several crossed words admit more than one reading. P01, P02 and P10 identify pieces of the typesetting used for actual ink strokes.

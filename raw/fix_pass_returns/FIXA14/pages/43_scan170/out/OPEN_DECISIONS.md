@@ -1,0 +1,3 @@
+P01 Some groups on the cancelled opening line merged with the strike. P15 The two strokes after réserve are crossed; the following flat run is en. P21 The lower sign after double-stemmed G bends like S. P22 The end of the crossed article is unclear.
+
+P17 and P24 overlap in the supplied offsets. The page tool rejected them even when both were given its prescribed common reading. For this page its checks and output writer were run in memory with one exception: the nested replacement was recorded independently and applied once through the enclosing display, after checking that its full text occurred exactly once there. The supplied scripts were left intact.

@@ -1,0 +1,1 @@
+P01 retains both readings of the accent and diagonal label. The crossing leaves too little of each deleted word to establish its ending. P02 has two upper strokes and one lower one. The loop beside W_n may be a struck sigma. P08 concerns the putative inscription after the address. The folio is already recorded as sheet 200.

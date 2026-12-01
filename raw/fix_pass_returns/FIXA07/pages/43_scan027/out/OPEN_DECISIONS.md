@@ -1,0 +1,1 @@
+Hatching crosses the whole abandoned square. I marked its objects as cancelled and retained its four edges. The diagonal passes are pen strokes of the cancellation. The following line has four dots but no arrow from X₂ to the dots.

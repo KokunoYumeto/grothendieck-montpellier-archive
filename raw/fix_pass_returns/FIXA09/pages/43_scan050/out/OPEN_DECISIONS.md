@@ -1,0 +1,2 @@
+P08, P11. The underline of exact starts near x and the double rule of plat begins beneath the l region. The selectable spans end at foncteur and projectif respectively. I recorded the observed spans in seen.tsv and retained the surrounding supplied LaTeX.
+P10. A heavy baseline is present only on the second K with the pair of indices. P15. The marginal word's first two letters precede its underline.

@@ -1,0 +1,1 @@
+P01/P17. The unfinished upper-right product has a separate margin row. Keep the two maps distinct. P02 prints the unresolved direction as an arrow symbol on a separate tikz-cd row. In P11 the double tips on single shafts use the standard two heads arrow option. P13/P14/P16 retain the different endings on the repeated segment labels.

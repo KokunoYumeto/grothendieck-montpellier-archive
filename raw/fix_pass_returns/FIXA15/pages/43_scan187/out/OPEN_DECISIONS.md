@@ -1,0 +1,2 @@
+P03/P11/P12. The two candidate insertion sites point to the same upper-left words. The loop after affine fixes their position, so P03 carries the text, P11 adds no duplicate and P12 carries the separate crossed block below. The slanting note at the foot is linked to two F formulas and is included once in P10.
+P10. The exponent in the middle column is covered by repeated ink strokes. The original character and the reduced text beside the two arrows remain uncertain. The long cancelling sweep is represented on the cells it reaches.

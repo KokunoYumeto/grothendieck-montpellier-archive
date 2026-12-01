@@ -1,0 +1,1 @@
+P14. The relation between the two categories has two waves and a third straight line below. The alternatives were to use the supplied two-stroke commands or standard LaTeX \approxeq. The latter preserves all three strokes.

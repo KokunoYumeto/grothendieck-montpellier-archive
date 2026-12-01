@@ -1,0 +1,3 @@
+P08, P15 and P22. The pictures include ink beside the editable text. I kept each replacement within its assigned span. G02 has one S before the comma at P08. At P15 the preceding printed “Si” appears to denote the indexed schemes. At P22 the following printed S stands beside a loop over its baseline with a separate line underneath, consistent with an underlined O with S as subscript. Those adjacent tokens are outside the corresponding spans.
+
+P01, P10 and P21. A looped system sign contrasts with the open S for its terms. The pictures do not distinguish two possible typeset script alphabets. The initial V on the left of the display has an extra loop absent from the V on its right. Both features are represented locally.

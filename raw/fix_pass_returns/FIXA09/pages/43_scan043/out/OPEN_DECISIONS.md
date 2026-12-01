@@ -1,0 +1,1 @@
+P04. The raised upright has no diagnostic flag, so both a one and a prime are retained. P06. The two vertical labels resemble a numeral 2 in the ink. A rotated isomorphism sign would serve a possible mathematical purpose, but the strokes have a turned foot on both occasions.

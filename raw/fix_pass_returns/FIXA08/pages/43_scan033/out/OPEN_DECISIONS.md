@@ -1,0 +1,1 @@
+The stroke below section de stops before X. I retained the original underline ending there. The second extension’s central sign and the status of the small annotation before par remain open. The later xi at P06 is darker than the older zeta; the wording after it refers separately to eta and to the composite.

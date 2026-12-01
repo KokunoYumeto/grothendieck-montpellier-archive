@@ -1,0 +1,1 @@
+P03 retains both alphabets inside the interlinear addition. P02 and P24 have dark cancellations. P26, P32 and P33 retain doubts about indices, a rounded sign and the marginal wording. P27 preserves the different shapes of the two ends of the upper index.

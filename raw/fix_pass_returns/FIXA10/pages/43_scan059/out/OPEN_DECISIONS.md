@@ -1,0 +1,1 @@
+P01 and P02 retain the abbreviated headings. The ambiguous local parameter is shown at its first occurrence, with the hooked form transcribed consistently in the adjoining cells. P07 may have a separate 1. P09 preserves the unclosed parenthesis at the edge. P12 distinguishes the heavy loops from the pale Ext notation.

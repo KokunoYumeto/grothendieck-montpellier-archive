@@ -1,0 +1,1 @@
+The same convention applies to thin hooked rules: P04 is drawn with its end turns, P11 uses the underbrace for the labelled quotient and P03 underlines its caption. The open bracket in P13 is the last written mathematical fragment there.

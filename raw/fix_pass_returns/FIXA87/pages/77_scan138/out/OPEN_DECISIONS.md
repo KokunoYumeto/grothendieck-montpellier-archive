@@ -1,0 +1,1 @@
+P17. A straight bar lies over a compact returning letter. The available choices give an equals sign or an expansion. We use the standard LaTeX command \overline{\mathrm m} for the written abbreviation of même.

@@ -1,0 +1,1 @@
+P12. The abbreviation before forme has an m-like stroke and an independent straight overbar. Expanding it to même would conceal the pen form. Standard LaTeX \overline{\mathrm m} represents the two strokes. P55. Where the provenance insertion touches the old membership sign, its possible cancellation is represented inside the doubt macro.

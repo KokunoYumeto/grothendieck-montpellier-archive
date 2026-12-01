@@ -1,0 +1,2 @@
+P02 begins a new manuscript line without a visible full stop. The options were to supply a stop or maintain a word break. A LaTeX space keeps the words separate.
+P11 and P12 compare the current subscript and the apparent earlier letter independently. At P17 the branch at the end of t may belong to the exit stroke or to an attached star, so both full expressions are retained. The mathematical grading does not by itself establish an extra stroke.

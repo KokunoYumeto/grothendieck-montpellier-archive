@@ -1,0 +1,3 @@
+P02 has superscripts and two cancellation lines above and below a single factor. The supplied LaTeX brace, overset and underset forms preserve the row order without moving an annotation to the following equality.
+P04's digit can be read 5 or 7 in isolation. Its middle bar and the numerical substitution on the same line select 7. P11 contains two distinct struck blocks separated by clear paper, so they are marked independently.
+In P12 the writer used one horizontal stroke between powers. It could indicate continuation of the sequence. A single dash preserves its form without supplying additional dots.

@@ -1,0 +1,1 @@
+The writing is upside down. I rotated the supplied crops by 180 degrees for reading at their saved dimensions. The two vertical cancellation strokes cross several complete lines. I marked the clauses they cross as deleted and left the final words below their endpoints outside the deletion.

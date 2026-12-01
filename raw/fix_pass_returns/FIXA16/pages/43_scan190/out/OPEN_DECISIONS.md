@@ -1,0 +1,3 @@
+P07. The shaft could be rendered as an ordinary arrow or as a wavy arrow. Its undulations and head are both visible; the edition uses the standard command \leadsto.
+P10 and P11. Both alternative readings reproduce the two lines together. Each row transcribes only its own part of the continuous cancellation, preserving their order and the enclosing deletion.
+P30. The underline runs from beneath est through pas. The editable span begins after est. The alternative of moving the earlier text would alter a neighbouring span, so the page marks the editable part of the underline and this note records its full extent.

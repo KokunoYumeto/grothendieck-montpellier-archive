@@ -1,0 +1,1 @@
+Both right-hand regions were inspected before comparison. P28 is the two-part definition beside the heading. P29 groups the two separately bracketed compositions beside the maps. P10 therefore contains only the maps.

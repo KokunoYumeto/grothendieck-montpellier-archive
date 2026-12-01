@@ -1,0 +1,3 @@
+P03 The small lettering below S ends in a flat group. Either singular or plural fits. P12 The three raised loops agree in form; the pullback reading favours stars, though the pen forms resemble alpha. The first argument is less distinct than the other two.
+
+P13 The blunt final line is written as a dash connecting G and zero. P19 The tall initial that dont requires is absent. P22–P24 There are two sideways notes and one comm insertion over groupes. Each note is printed once. The middle product in the first note has a possible low S. The second has a compressed opening, a partly overwritten denominator and crossed words. P15 and P24 use a null symbol in seen.tsv for absence; the corresponding answers omit the text.

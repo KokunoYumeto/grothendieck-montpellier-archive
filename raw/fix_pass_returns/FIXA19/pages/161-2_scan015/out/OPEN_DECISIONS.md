@@ -1,0 +1,1 @@
+The single place includes the whole display. The scan has three circled labels and no opening brace. The unchanged prefix ends in \left, so a period at the start of the replacement supplies an invisible delimiter. The allowance of three close-ups was spent on the tuple, arrow and paired deltas. Unresolved writing under the corrections remains marked.

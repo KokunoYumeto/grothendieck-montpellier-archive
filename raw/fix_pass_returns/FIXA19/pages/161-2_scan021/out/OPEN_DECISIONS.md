@@ -1,0 +1,5 @@
+P05, P15 and P17. The source underline was encoded outside the selected letters. P15 already included its closing brace, which allowed the underline to be limited to tin. At P05 and P17 the original spans included only “lims”. A single leftward arrow is visible under each lim. For each of these two rows, expanded its base-text span in out/.internal/places.json to include the immediately enclosing \uline{...}. Applying $\varprojlim$ to each whole sign then gave it just one stroke. Verified that the remaining page text was identical after these two corrections.
+P48. Both I-shaped and J-shaped strokes remain under the product. Transcribed the earlier and later forms; the index in the struck equality remains open.
+P51. Kept the written barred m as the standard LaTeX abbreviation rather than expanding it to même.
+P54 and P55. Two waves above a level line differ from the single-wave relation earlier on the page. Used \approxeq.
+P03, P10, P13, P19, P20, P30, P34 and P37. Marks survive but their identity or ending is unresolved. The last line names I again after earlier J and retains the change.

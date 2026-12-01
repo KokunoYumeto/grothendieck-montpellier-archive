@@ -1,0 +1,4 @@
+P04. The baseline wording following k and the shorter words directly above it have independent strikes. They are transcribed in baseline order, both before the following intact square bracket. The raised phrase has an opening parenthesis with no visible mate.
+P07. The two-tier shorthand after the inserted verb is retained as a roman m with an overline; the phrase reads « même un groupe ».
+P15. The hooked line underneath « groupe infinitésimal défini par l' » runs down to the beginning of Algèbre. It is the call for the whole insertion. The short upper stroke on p in the fourth row is flatter than the two third-row n signs. The same p-power occurs on both sides of the dual pair, so the sense settles the mark as n. The rail at the left of the five equations is rendered by a single brace.
+P16. A second tight cut distinguishes the tall b and the point in the final bien. The ink before it does not establish a verb, and the note has no continuation on this sheet.

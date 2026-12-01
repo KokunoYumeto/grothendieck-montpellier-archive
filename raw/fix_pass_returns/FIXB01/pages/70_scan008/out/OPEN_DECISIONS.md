@@ -1,0 +1,1 @@
+At P30 the author places a membership sign horizontally above its set with its opening downward. I rotated the conventional membership sign and retained the straight underline under the preceding term. The supplied alternatives replace one or both annotations with braces or an arrow.

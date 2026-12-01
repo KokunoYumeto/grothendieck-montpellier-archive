@@ -1,0 +1,1 @@
+P04–P05 leave the printed à outside both replacements. The short manuscript trace before fibres could spell aux as a unit. I kept the fixed à and reported the resulting grammatical problem rather than rewrite outside a listed place.

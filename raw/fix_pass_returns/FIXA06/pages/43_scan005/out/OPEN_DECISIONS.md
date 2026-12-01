@@ -1,0 +1,1 @@
+P17 falls immediately after the fixed $S$. Repeating the lettered alternative duplicates the capital. The standard TeX command \\unskip attaches an empty-base subscript to the existing letter. P29 similarly keeps the adjacent fixed avec. Where a struck middle sign cannot be resolved, the uncertainty stays within its cancellation.

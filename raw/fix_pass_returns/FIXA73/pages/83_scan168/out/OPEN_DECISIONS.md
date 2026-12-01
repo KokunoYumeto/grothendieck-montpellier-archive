@@ -1,0 +1,3 @@
+P08. The shaft could be regularized as a mapping arrow or transcribed with its left bar and blunt tip. The latter preserves both endpoints. The raised hook is read as 2 from the map to the tensor square.
+P12. Neither proposed line combines the dot, the cancellation and the alignment of the two L annotations. The transcription uses a dotted minus, places the struck tensor above the line and uses the supplied rotated membership notation under the two arguments.
+P19. The second line of the note contains conv. and de. Its terminal downstroke could belong to signe or signes, so the final letter remains open.

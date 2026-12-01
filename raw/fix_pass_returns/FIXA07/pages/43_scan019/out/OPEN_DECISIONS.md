@@ -1,0 +1,1 @@
+The long diagonal crosses the lower section, including the final pairing. I recorded local cancellations inside the overall deletion. For the joined arrow and equivalence I used the standard stacked form in LaTeX to keep the separate upper stroke.

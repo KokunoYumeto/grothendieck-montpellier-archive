@@ -1,0 +1,3 @@
+P01–P02. A cusp and two arms mark each brace. The page has a long separator below the second display; it is not an extra brace surrounding the lower annotation. At P02 the low loop is visible, but its attachment to Z is uncertain. I kept the written closing strokes. 
+P03–P04. The first Ext argument and an overwritten letter are poorly resolved. I kept the surviving alternatives. The fragment at the lower left of the first diagram stops after its opening argument.
+P05. The location initially points to the bottom drawing. The expression identified by the readings is visible in P04_c04. The angled arrow above it already has a separate drawing command.

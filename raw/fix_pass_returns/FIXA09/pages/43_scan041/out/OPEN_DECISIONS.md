@@ -1,0 +1,3 @@
+The scan is inverted relative to the writing. I turned the pictures through 180 degrees for viewing at their saved size, used the nearby words to locate each stretch, and converted the coordinates back for crop.py. Several labels land on a different physical line.
+The diagram bracket under the arguments continues beneath the following barred k. I used the supplied underbrace notation across that full stretch. Short filled degree marks are rendered with the notebook's bullet notation where the strokes support it.
+The two visible closing curves in P02 and P05 leave a parenthesis unmatched. The transcription retains the curves present in each case.

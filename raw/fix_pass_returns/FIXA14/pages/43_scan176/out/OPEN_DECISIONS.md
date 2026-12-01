@@ -1,0 +1,3 @@
+P01 is one replacement spanning four diagrams. Their branch directions, finite groups and visible subscripts can be fixed separately from their less certain legends. The latter retain local doubt marks. The M01 and M02 bands show the table itself. Comparing the anchors against the full sheet located the torsion note beside N.B. and the crossed formel note beside the lowest display. P13 proposes another copy of a parenthesis visible within P15. It was counted once under P15.
+
+The P03 leader passes over short baseline strokes. The two groups are retained separately with their readings open. The hand writes les before a noun ending with the unextended f in multiplicatif. The page preserves the mismatch.

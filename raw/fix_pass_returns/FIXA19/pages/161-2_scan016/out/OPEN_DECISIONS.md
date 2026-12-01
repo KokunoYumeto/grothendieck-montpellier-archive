@@ -1,0 +1,1 @@
+P03 has j<i under lim and a short i under C. The expected indexing object would be C_j, but the hooked j elsewhere is different. P05 names a functor u and then uses i. Both local forms are retained. The long pencil marks cross several places; the blue cancellations within those places are recorded separately.

@@ -1,0 +1,1 @@
+The group picture ends above the lowest caption. The whole-page crop shows both braces and both captions. This is a ruled table with no arrows. The array preserves its columns and the two different groupings.

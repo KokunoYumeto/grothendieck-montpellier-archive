@@ -1,0 +1,13 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run FIXA17 — FIXA17_43_208
+
+P01. The opening formula is cut off at the top of G01. A crop from the page overview shows cancellations before the first z, above its right shoulder, and after the final angle. The descender before z could retain a form of phi and part of an opening parenthesis. The raised cluster has a zigzag and a curved exit. A crossed closing parenthesis is also possible. The final patch has two parallel cores, as in an equals sign, but its original sign cannot be recovered securely. The following undamaged formulas support the two surviving cycle letters and the second letter’s prime.
+
+P02 and P04. There is a gap under the strike before its last tall letter in P02. The neighbouring unstruck diviseur has two i dots and low final letters. In P04, the word after the membership sign continues past Alb with a baseline point, a pair of low turns and a long exit. The joined ending is read as Albanese. No separate stop follows it. The left arm of the preceding phi stays open.
+
+P06. The function name sits low on the line. Its shape matches the open-headed S in the preceding formula, including the flat leftward foot. Both forms of g below it have an extra turn at the top. I kept S and flagged the conflict with (g) and the displayed evaluation in g. The following word fonction is present in full as its own word.
+
+P11 and P12. The beginning of supp crosses a capital X. Its two p downstrokes and the following z remain clear. The article le is at the right edge of G01. On the next line the cancelling stroke crosses the short form nb and continues through the old evaluation. The smaller x below its f has no adjacent i. The new evaluation and the products have indexed x’s.
+
+P15 and P17. The last visible point of the pairing formula is above the small i of the exponent. No separate stop occurs at writing height. In P17 the dab above D has a small peak, and I first read it as a hat. Its width is comparable to the nib’s thick trace below it. The distinct hat on the A in the next line has longer, separated arms. The class denoted by dotted D on scan 207 settles the reading.
+
+P18 and P19. X and A can each be traced in the first factor, but their encounter does not establish their order. The Albanese coordinate of the preceding construction gives the order used here, as on scan 207. Under the last cancellation the crossed t belongs to a second word. The small point at its top leaves open whether the preceding low writing is e or a compressed soi. The dip between the words joins the cancelling stroke and does not establish a comma.

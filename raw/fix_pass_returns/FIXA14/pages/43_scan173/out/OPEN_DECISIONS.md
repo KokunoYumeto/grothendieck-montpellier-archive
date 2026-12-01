@@ -1,0 +1,3 @@
+P01 The leftmost small p clearly survives the overwritten mu-like sign. P07–P08 The curved insertion leads from algébrique to the gap before unipotente on the next line. Its answer is applied at that destination; the previous row retains the two cancellations.
+
+P09 A superimposed mark hides the transition after supposée. P10 The local phrase in G03 reads “bien qu'il ait des quotients unipotents”. Only its last word is a listed place; changing unlisted text would exceed the stated scope. P14 The lower-left addition is partly faded at the sheet edge; its last mathematical reference remains uncertain.

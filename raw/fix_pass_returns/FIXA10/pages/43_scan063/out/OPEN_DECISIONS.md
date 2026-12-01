@@ -1,0 +1,1 @@
+In P13 the overline is local to the unread middle group. In P14 the standalone hook and short line beside the maps belong to another location. In P19 the empty ruled argument was kept in the same format as the supplied diagram.

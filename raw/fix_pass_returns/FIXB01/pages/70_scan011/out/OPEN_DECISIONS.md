@@ -1,0 +1,1 @@
+The membership mark below the underlined factor is turned with its tines downward. Used a rotated membership symbol over its space label. The first product has a plain plus but a doubtful initial letter; the plus is flagged separately from the doubt.

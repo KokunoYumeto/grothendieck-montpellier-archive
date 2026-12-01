@@ -1,0 +1,11 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run FIXA17 — FIXA17_43_207
+
+P02 has a V with a small return at the vertex. The X in the inserted map crosses well above its foot. The V remains even though this page introduces X. The raised dot in P03 is present on a tight crop of the phi. The erased argument after A admits V or X. Part of the struck capital beside the hat belongs to the P03 replacement span, although it is most easily located with P04.
+
+The idèle initials in G02, G03 and G05 range from an almost level top and bottom bar to an angular right side with a short bottom hook. P07 and P21 retain both readings where the capital could be I or J. The clear lower loop joining an initial in P18 and P24 is a zero. The first N of the definition has extended feet on both sides. The N before K* has short plain ends, and the N in the sum has a long rightward flourish. The transcription follows these individual shapes. The looped cycle-group Z is higher and longer than the cycle variable.
+
+In P12 the dense cancellation leaves the alphabet of the old U uncertain. The target P has distinct upper and lower arms, a long stem and a hooked foot. The alternation between fraktur and script cannot be settled from the surviving examples. P13 puts the small replacement C_0 on the left of the cancelled group. Its transcription gives the cancelled notation first, as the correction convention requests.
+
+In P26 the two indexed letters are distinct from the dark wavy stroke above the second. Its form allows a retraced tilde or a small cancellation. The standard overset places the latter possibility directly above x. The degree condition under the sum ends in two short bars. The scan does not give a separate zero after them. In P32 only one side of the cancelled character survives and in P35 a horizontal stroke can be followed across the small zero.
+
+P40 was first read from the relative darkness of the X and A. Both letters are present. The intersections do not establish which was made later. The position of φ(z) in the following product gives A as the intended surviving first factor. At P42 the speck is level with the top and to the left of the phi, unlike the centred high dot at P03. A left superscript dot records the position. The original form in the dark cancellation before z prime is unresolved.

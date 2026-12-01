@@ -1,0 +1,1 @@
+P04/P20 and P07/P21. The right-hand map and the parenthetical caption each have their own margin place. Set each there once. The common roof, barred I and angular line under the two phi factors use standard mathematical accents and an underbrace.

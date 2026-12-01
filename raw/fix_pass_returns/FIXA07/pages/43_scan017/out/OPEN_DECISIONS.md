@@ -1,0 +1,2 @@
+Two margin rows have no distinguishing coordinates. I initially recorded the two clearest marginal inscriptions independently. Once the lettered entries identified the intended right-hand lines, I rechecked them against the close-ups and kept each line once.
+Some diagram alternatives run across the neighbouring diagram. I retained the original row boundaries and transcribed the signs within them so each diagram and marginal label occurs once.

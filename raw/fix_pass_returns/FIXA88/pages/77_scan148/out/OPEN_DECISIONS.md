@@ -1,0 +1,1 @@
+The margin coordinates and lettered spans refer to opposite sides of the page at P29 and P30. Both sides were enlarged. The alternatives were to repeat the left note or to transcribe each note once at its attachment. The left continuation is at P19 and P29 is empty. The right-hand NB, identified by its two equations, is at P30.

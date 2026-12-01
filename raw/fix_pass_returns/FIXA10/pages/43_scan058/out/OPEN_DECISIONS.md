@@ -1,0 +1,1 @@
+P03 keeps both readings of the two rules. P04 describes the connections, P05 transcribes the factors and P06 preserves the enclosure drawn around two of them. These are complementary details of one drawing. P07 retains the two possible base letters under retracing. P14 uses an underline for the straight bracket with short upturned tips.

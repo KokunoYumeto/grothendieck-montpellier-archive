@@ -1,0 +1,1 @@
+The oblique cross covers a multiline passage containing displays. I retained separate deletion scopes across display boundaries and kept the smaller cancellation inside the larger one. The base's doubled comma lies after the word slot and both marks are visible.

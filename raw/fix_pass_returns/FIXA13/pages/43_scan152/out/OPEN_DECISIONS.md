@@ -1,0 +1,1 @@
+P23. The index calls this an absent note. The page shows one long marginal emphasis rule and the editable span already represents it. I retained that rule once. At P18 the insertion leader and the underline are distinct. The extent of the neighbouring underline is outside the insertion span.

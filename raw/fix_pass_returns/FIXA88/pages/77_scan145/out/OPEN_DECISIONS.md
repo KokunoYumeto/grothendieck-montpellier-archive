@@ -1,0 +1,1 @@
+P11 and P18 point to the same marginal writing. The options were to print it at the line to which the pen leads, to put it in the margin at the end, or to print it twice. The transcription records it once at P11, where the joining stroke lands, and leaves P18 empty.

@@ -1,0 +1,1 @@
+P19 lies between the line groups. Six overlapping close-ups from the page overview cover the entire sequence and its two annotations. P17 covers est only, so the existing adjacent formatting of positif is preserved.

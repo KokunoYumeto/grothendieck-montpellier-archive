@@ -1,0 +1,1 @@
+Both marginal rows point to the slanted left note. The page contains two distinct marginal passages. P20 records the right-hand bracketed passage under its matching alternatives. P21 records the slanted left passage. The diagonal rules cancel successive blocks. Local horizontal deletions within them are retained separately.

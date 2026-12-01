@@ -1,0 +1,1 @@
+The lower marginal note has a tall square bracket at its right, opening toward the intersection formulas. Omitting it loses the note's connection to those lines. I represented it by \(\Bigl[\) in the margin text. The short bar above the contracted m in the conic condition is represented by \(\overline{\mathrm m}\).

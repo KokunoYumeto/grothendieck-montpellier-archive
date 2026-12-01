@@ -1,0 +1,1 @@
+P01, P03, P06 and P09 preserve local doubts in the product condition, middle index, adjective and small oval. P04 uses diagonal arrow glyphs on their own row in tikz-cd because the four short strokes stop in open space.

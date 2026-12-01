@@ -1,0 +1,4 @@
+P05. The upper-right K has a short cap meeting its arm. The lower K has a detached cap. Both are rendered with a bar. The lowest two caps are wavy and are rendered with tildes. The diagram uses the supplied no-head arrow notation.
+P21. A straight cap sits over a hooked abbreviation in the position of même. The page records the barred m using \overline{\mathrm m}.
+P23–P26. The two limit labels look like dotted i, while the terms use alpha. Both labels are retained as written. The first exponent of (1.3) has a loop and an upright, unlike the asterisk on the right. The text records its two plausible letter forms.
+P36–P37. The raised rique is the continuation of géné. The long guide ends at that word. The word at the left edge before the display reads et. The two places divide the text accordingly.

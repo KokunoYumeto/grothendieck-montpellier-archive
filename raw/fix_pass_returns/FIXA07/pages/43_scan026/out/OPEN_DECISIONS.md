@@ -1,0 +1,1 @@
+P29 and P31 identify one marginal question, while P30 and P17 identify the same Roman numeral. Each is transcribed at its specific place. P24 and P25 have matching ideal signs, but only the second has the separate upper dot.

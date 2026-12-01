@@ -1,0 +1,1 @@
+P15’s original replacement interval was inside an underline. The apparent underline is the strike through pour with sur above it. I included the underline wrapper in this place’s interval so the same stroke appears once. The first word under the cancellation in P09 and the compressed wording in P04 and P14 stay open.

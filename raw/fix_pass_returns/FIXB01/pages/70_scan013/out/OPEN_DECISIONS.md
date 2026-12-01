@@ -1,0 +1,1 @@
+At P05 the short flat strokes under the factors carry annotations but have no central cusp, so they are underlines with a label below. P08 covers only the crossed label to the left of the matrix sketch. The two vertically aligned marks immediately to its right look like a colon but lie in the following, unlisted node; that node was left as supplied.

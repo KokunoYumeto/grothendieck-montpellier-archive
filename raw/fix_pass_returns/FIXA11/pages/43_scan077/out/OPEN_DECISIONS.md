@@ -1,0 +1,3 @@
+P03 is an insertion with an underlined abbreviation, probably hensél. Its leader points just after the first displayed assertion. The supplied replacement span precedes that assertion, so the notes give its physical position.
+P13 and P14 are parts of a cancelled draft. The repeated initial word, the final article and the lower abbreviation remain partly obscured. P18 leaves plain versus looped G open. P19 leaves the preposition under the strike open. P24 retains both readings of the denominator letters in the diagram.
+At P09 the cancellation stops at the greater-than sign. It is an abandoned condition, and the zero visible in the insertion above was not supplied a second time.

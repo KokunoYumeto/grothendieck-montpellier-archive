@@ -1,0 +1,1 @@
+P17. Several older strokes remain under the product and the first factor. They could be an abandoned label or an earlier expression. The later formula and its indices are legible, but the older group cannot be separated into signs. One cancelled unread group records its position.

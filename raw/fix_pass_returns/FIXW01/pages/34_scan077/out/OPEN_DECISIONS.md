@@ -1,0 +1,1 @@
+P18 carries a long stroke above C and a second, short stroke along its lower curve. Both are represented. P21 lies inside existing math delimiters, so the unbarred choice is given without a second pair of dollar signs.

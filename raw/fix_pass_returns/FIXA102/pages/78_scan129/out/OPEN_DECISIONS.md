@@ -1,0 +1,4 @@
+Several diagrams share a page row with independent calculations. Each diagram keeps its original nodes and directional signs. An adjoining equation that two offered readings repeat appears once at its own place.
+P01 retains the wavy-over-straight relation separately from the vertical identifications. P08's letter U has a round-looking opening delimiter and square closing delimiter. Its local alternatives distinguish an irregular pair from the writer's quickly rounded square bracket.
+The exponent in P07 has the same angular form as zeta elsewhere on the page. The fixed-ring calculation uses sigma. The transcription retains the angular letter, and the flag records the intended involution.
+P10's two columns are separated by a pen rule, represented by a vertical bar. The looped T at lower right lacks a separate underline. The uncertain alternative concerns its letter form, not the presence of the raised inverse.

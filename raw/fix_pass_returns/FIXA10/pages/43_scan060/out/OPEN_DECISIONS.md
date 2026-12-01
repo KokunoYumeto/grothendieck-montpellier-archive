@@ -1,0 +1,1 @@
+P01 and P29 point toward the same top margin. The baseline word stays at P01 and the bracketed note is entered once, at P29. In P25 the writing directly below the tensor is its multiline subscript. The isolated dot before the second summand in P16 is set at the written position.

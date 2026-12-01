@@ -1,0 +1,2 @@
+P24. The listed interval covers the preposition alone. The following fixed ces corresponds to the abbreviation for mêmes and its separate s. I set aux in the assigned span and record the full reading aux mêmes assertions here. Editing the supplied base or absorbing unmarked text would exceed the stated editing boundary.
+P27–P28. The two notes are already entered at their leaders in P01 and P05. Neither is repeated as an independent marginal addition.

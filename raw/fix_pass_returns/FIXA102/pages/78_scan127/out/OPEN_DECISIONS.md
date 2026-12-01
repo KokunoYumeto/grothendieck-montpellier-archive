@@ -1,0 +1,5 @@
+P02's long upright could belong to a revised phi or a case delimiter. The fold in its middle and its straight ends allow both. The page carries the doubt.
+P04's upper and lower braces label different factors. Standard LaTeX overbrace and underbrace preserve their separate extents. P19 uses the supplied diagram convention for the angular underbracket and its note.
+The struck quotient above the two products is visible in both P10 and P11. It is represented once in P10, where the line begins. The equation beyond the French prose is represented once in P14. P19 holds its bracket legend, P20 the separately cancelled notes beneath the display.
+A small isolated dark speck between the norm's subscript letters resembles the unrelated speck above the product sign. Neither has a blue stroke connecting it with the writing, so neither is set as an operator.
+Several bottom notes have continuous blue writing visible beneath an opaque crossing. Where neither the pen path nor the neighbouring equation settles the covered characters, local alternatives preserve them.

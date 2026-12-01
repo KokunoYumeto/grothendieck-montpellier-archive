@@ -1,0 +1,1 @@
+The vertical blue rule beside the proposition marks the block as a whole. Only horizontal strokes directly beneath words are encoded as underlining. In P04 the two blunt shafts are represented by mathematical dashes. P44 uses a superscript t for the abbreviated ending. The extra short stroke beneath the left arrow in P47 also caps the T on the line below.

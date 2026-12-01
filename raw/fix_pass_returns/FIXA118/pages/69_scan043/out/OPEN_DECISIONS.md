@@ -1,0 +1,1 @@
+I inspected the diagonal margin note both in the original close-ups and turned to reading orientation at the same scale. The long bowed strokes separate the marginal argument from the main text. I kept its words together in one margin macro and the shorter leader's addition inside it. The conventional overlined m represents the handwritten abbreviation after Du.

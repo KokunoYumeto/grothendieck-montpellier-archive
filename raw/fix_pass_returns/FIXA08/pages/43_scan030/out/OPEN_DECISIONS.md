@@ -1,0 +1,1 @@
+P05 has an overwritten prefix with two plausible layers. I kept the doubt inside the existing underline. P04 uses a doubled E stem and a separate raised 1. I used the standard blackboard E followed by roman xt.

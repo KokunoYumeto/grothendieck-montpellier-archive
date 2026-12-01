@@ -1,0 +1,1 @@
+P01 and P24 start after a fixed left-delimiter command. The decision supplies the brace only. P14 and P33 split a two-dimensional gloss between the main line and the margin. The downward pointer stays with its label in P14.

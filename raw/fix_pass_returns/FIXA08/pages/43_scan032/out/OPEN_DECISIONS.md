@@ -1,0 +1,1 @@
+The box and the double arrow to the margin are separate handwritten strokes. I kept the latter in the existing diagram and transcribed the note only once. The bracket after hom degré is round at the right and square at the left. The darker Y overwrites a lighter S in each denominator. There is no separate S index before X. P15 is left elliptical as written.

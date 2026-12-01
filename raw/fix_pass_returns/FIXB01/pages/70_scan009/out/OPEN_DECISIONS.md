@@ -1,0 +1,1 @@
+At P09 the annotation has two vertical equality strokes between the bar and the lower factor. Used a stacked annotation with a straight underline; the ordinary underbrace would add a central cusp absent from the scan.

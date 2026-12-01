@@ -1,0 +1,1 @@
+The thin quadrilateral in P06 is a drawn outline around internal nodes, not a series of maps. I used a TikZ path anchored to the diagram cells to represent it. Its corners follow the printed layout approximately.

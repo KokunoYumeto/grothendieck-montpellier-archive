@@ -1,0 +1,1 @@
+P25 falls between fixed math delimiters. The text command prints the expanded French abbreviation there. The bracketed qualification is the independent marginal note at P47. Its tiny isolated mark at left has no secure verbal reading.

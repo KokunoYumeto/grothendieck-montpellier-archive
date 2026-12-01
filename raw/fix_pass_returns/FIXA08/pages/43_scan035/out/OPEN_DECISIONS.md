@@ -1,0 +1,1 @@
+For the wavy lines specifically under P, Ext and H at P02, I used the standard underset with a tilde. In P10 a cancelled line under H is represented with a phantom of H. The lower exponent in P08 and the adjective in the top caption remain open. The marginal sur Y is entered once at P16.

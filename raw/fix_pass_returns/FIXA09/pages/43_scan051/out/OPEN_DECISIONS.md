@@ -1,0 +1,2 @@
+P03 and P09. I used the supplied underbrace convention for the writer's squared or rounded underbrackets and documented their actual shape. P03's second product index and P05's overwritten first argument admit more than one reading.
+P04. The replacement shares one p with the overwritten I. P14–P15. Three separate rules occur under the upper q's, and two under the last. Nested underlines preserve the count.

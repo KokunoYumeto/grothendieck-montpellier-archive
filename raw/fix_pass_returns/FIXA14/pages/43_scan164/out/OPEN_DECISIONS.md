@@ -1,0 +1,2 @@
+The table at P01 occupies one replacement span. I retained its row and cell structure and placed doubts on individual signs that remain indistinct. The large question mark spans two rows. The marks beside paired zeroes can be open rings or small zeroes.
+The locations assigned to the notes point into the table. The legend is below it in G03, and the crossed box and the right note are visible in page.jpg. The boxed heading is already in the text, so P14 does not add a second copy. The pale 163 is the sheet number already recorded in the source comment.

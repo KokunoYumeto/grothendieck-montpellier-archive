@@ -1,0 +1,1 @@
+P02/P29 and P30/P32 each address a single inscription. I retained the circled numeral at the heading and the underlined word at its margin, leaving both duplicate positions empty. P03–P10 use the alphabetic list to reproduce the five manuscript labels once.

@@ -1,0 +1,5 @@
+P04. Repeated ink covers the ends of maximaux. There is no stroke across its middle and no earlier complete word recoverable from the loops at its beginning. I kept the readable word.
+P05. The replacement word est is singular; the final hook below nuls survives the cancellation. I kept the plural and flagged the resulting disagreement.
+P07. Two dark lines traverse the formula; the lighter horizontal strokes between E and 0 can be read as equivalence or equality. I kept these alternatives, with equivalence first. The upright at the far right turns at both ends like the closing bracket of the former version; the low return has no separate S loop. The cancelled formula does not state a surviving mathematical claim.
+P08. The heavy ink goes through pour before tte fibre. The lower stem and loop could include a first attempt below the cancellation, but I could not separate a second word. The omission of a preposition in the surviving sentence is flagged.
+P09. The middle of est is overdrawn. The darker ink could cancel the verb or retrace its original strokes; the surviving clause favours the latter. Both treatments are kept.

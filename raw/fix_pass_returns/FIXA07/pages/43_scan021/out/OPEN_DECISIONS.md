@@ -1,0 +1,1 @@
+The two-column layout makes some group estimates miss their formula. I used the page locator and retained the right and left formulas once each at the base's listed boundaries. I used a curved TikZ path for the long pencil boundary of the left resolution. The final Ex is transcribed as an abbreviation with no visible t.

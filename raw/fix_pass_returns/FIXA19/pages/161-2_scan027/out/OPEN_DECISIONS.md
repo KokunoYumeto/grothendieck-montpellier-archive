@@ -1,0 +1,6 @@
+P03, P08, P19 and P37. Repeated cancellation of the earlier multi-functor data leaves different amounts of the original labels visible. The readable low numbers, phi tails and brackets were recorded separately at each occurrence.
+P10 and P12. The black zigzag belongs to the triangular diagram. An additional stroke starts inside the lower left parenthesized label and ends inside the lower right; the span was kept as a cancellation of both labels. The initial letter of the left label remains open.
+P20 and P21. The cancelled comparison between composites can have a plain lower bar or a pointed one under its wave. The clean arrow between the Hom expressions has two waves, both above its shaft. Standard arrow commands preserve these differences.
+P24. The short modifier is enclosed in its own parentheses above the insertion leader. Its later letters remain open between two abbreviations.
+P25, P41 and P44. Compared the category argument, adjective ending and pair of indices with neighbouring forms after second enlargements. The written F, singular petit and the two reinforced ones are preserved. The expected forms are E′, petits and variable i respectively.
+P45. The note beginning ou du moins stands above the bracket that opens the following baseline passage. Its article and the status of the darkened est remain uncertain.
