@@ -1,0 +1,1 @@
+The margin rows supply the same locator. Their physical order is the left NB, the note beside the cancelled proof, and the lower NB with its explanation. The high 2 at the top belongs to the manuscript pagination. The existing editable TikZ geometry preserves the diagram and the long cancellation.

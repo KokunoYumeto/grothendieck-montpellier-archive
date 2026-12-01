@@ -1,0 +1,1 @@
+P01. The first stretch is already enclosed by the base text's deletion. Retain that outer deletion once and use inner deletions for the separately struck drafting. A second outer wrapper would represent a further strike unsupported by the picture.

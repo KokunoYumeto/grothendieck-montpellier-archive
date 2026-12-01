@@ -1,0 +1,6 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run FIXA30, FIXA30_79_003. The session metadata observed at 10:57:03 UTC on 1 December 2026 recorded gpt-6.2-astra and max.
+P07. Both feet of the lowered M turn outwards and the paper between them is clear. A continuous underline would join those strokes. The upright M is set with separate feet. The double loop above P has heavy ink, without an independently traceable deletion.
+P20, P25, P27, P29, P31 and P38. Where a traverse obscures the old letters or digits, the deleted span retains the alternatives visible under it. The solid cancellation below 92 is preserved separately.
+P33–34. The short and compound terms share a pair of descenders and a short low stroke. The first descender could represent j or z and the compressed vowels do not decide. Both names remain open.
+P39. The lower right inscription is included as a margin note. Its final short upright could be a prime or a 1. The isolated lower-left 2 is a separate leaf number.
+The colour JPEGs made by the packet tools are the working evidence. Any pre-existing image copied byte for byte by a tool will be omitted from the downloadable series archive under the prompt's source-copy rule; the original packet supplies it.

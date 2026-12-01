@@ -1,0 +1,1 @@
+P07. The mark on the o is a short raised curve. Its shallow curve fits the handwritten circumflex. P10. The opaque sign is preserved as doubtful, with the sign required by the affine formula first. The extra low mark under equals has no readable interior. P14. Braces that label matrix blocks are retained within the editable array. Some canceled entries remain unreadable.

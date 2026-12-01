@@ -1,0 +1,2 @@
+At P04 the initial parenthesis has its own stroke. The first descender is much clearer than the ending. Équation fits the stroke sequence; the expected quadrique remains possible in the compressed hand.
+At P09 the heavy retracing follows the two limbs of V. Both arms are joined and there is no separate check above it. At P14 the checks over V are separate from the letters. Lighter horizontal strokes of E remain under the first dark V. The compact ink above q does not distinguish an asterisk securely from an overwritten prime.

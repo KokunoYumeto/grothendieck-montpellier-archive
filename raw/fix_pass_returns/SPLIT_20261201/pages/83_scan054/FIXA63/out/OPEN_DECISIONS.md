@@ -1,0 +1,1 @@
+P38 and P39 were both assigned M01. The right-hand NB belongs to P38 and the slanting pair to P39. The whole-page crops show both extents. A short upper stroke over a lower hooked stroke after de has been recorded as the abbreviated même. The erased or overwritten forms with no recoverable alternative remain single-candidate doubts.

@@ -1,0 +1,1 @@
+Some alternatives repeat adjacent headings or an entire sentence. I applied decisions only to the actual replacement span. At P38 the coordinate below the left vertex identifies the label, and the page crop supplies its missing left margin.

@@ -1,0 +1,1 @@
+A single diagonal crosses this draft. The two underlines have upturned ends and no central cusp. Their lower annotations are kept with the factors. The dot on the projection symbol stands to the right of the letter. P02 is physically nested in P01 and is represented only once in the page, using the local nested-span handling of scan 21.

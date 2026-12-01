@@ -1,0 +1,1 @@
+The scalar t in P04 is recorded exactly where the following matrix represents N(t). The symbol boxed below in P06 is read in the conjugation sense explicitly defined just above it. For the tiny superscript on U, a plus-shaped trace and a hastily drawn star both remain possible.

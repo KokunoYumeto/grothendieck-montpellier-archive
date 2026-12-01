@@ -1,0 +1,1 @@
+P03, P06 and P25 retain readings obscured by cancellation. P18–P19 may be the universal sign or an abbreviation. The two forms are judged independently. P34 combines the words and capital V visible in that span.

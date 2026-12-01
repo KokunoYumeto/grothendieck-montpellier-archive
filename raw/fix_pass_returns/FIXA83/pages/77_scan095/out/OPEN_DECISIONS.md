@@ -1,0 +1,1 @@
+The diagram crosses a TeX environment boundary between P05 and P06. The two-dimensional entry belongs in the existing tikzcd at P05; the heading at P06 remains inside its existing underline. The short mark at P17 precedes the displayed calculation on the next manuscript line.

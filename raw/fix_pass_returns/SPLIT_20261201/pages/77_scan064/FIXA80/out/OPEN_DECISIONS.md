@@ -1,0 +1,1 @@
+P04. The small loop, crossing and leftward return favour $g$. They are compatible with a compressed $\xi$. No autonomous cancellation stroke extends across the glyph. The corollary tests a point of $S_0$ either way.

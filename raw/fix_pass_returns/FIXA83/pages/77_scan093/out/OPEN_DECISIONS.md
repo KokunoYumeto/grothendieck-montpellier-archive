@@ -1,0 +1,1 @@
+The lettered alternatives at P16 cover different widths. The colon belongs on the prose line; P17 supplies the following display once. At P06 the brackets under the factors stop inside the parentheses, so the parentheses surround each annotated expression.

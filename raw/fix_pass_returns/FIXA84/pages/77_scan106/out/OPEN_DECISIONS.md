@@ -1,0 +1,3 @@
+P05 uses the standard ulem command \uwave for the black undulating underline. P16 retains the small inclusion-shaped stroke after X despite the missing right operand.
+P18 includes the complete small line from the inclusion up to the comma after the second projective space. The stroke that appears to close a second parenthesis descends from qui above.
+At P23 the blue a following on falls just before the displayed equation in the manuscript. The fixed replacement starts inside the display, so a is encoded as text at its start. The large left curve in the margin is separate from the thin black insertion leader. The black interline is followed by H=P(V).

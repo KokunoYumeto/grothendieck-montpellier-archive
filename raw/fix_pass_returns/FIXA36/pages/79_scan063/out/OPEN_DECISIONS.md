@@ -1,0 +1,1 @@
+P07 and P08 have alternatives that extend across both places. The numbered equality is recorded once at P08, in the position it occupies in the manuscript. P21's second detail landed on blank space; its first detail covers the note.

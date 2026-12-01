@@ -1,0 +1,4 @@
+P01. The crossed-out trial formula retains an uncertain power. The thickened index before (1,0) could contain an older minus; positive 1 fits the coordinates. The dark raised patch on u has no resolvable character or distinct striking stroke. The introductory abbreviation is autom. The dotted lower mark beside b is i alone. The curved onset of si differs from the independent long boundary beside the theorem.
+P06. The connecting labels are b and b_i. The continuation outside P06 reads « donc a ⇔ b ⇔ c » although the listed third condition bears b_i. Kept the written label in both locations.
+P13. A loop crosses the end of the horizontal operator. Read plus on the strength of the crossing and the positive B substitution.
+P16. Kept terminal 1. With the preceding coefficient combination equal to 1, the stated product yields 0.

@@ -1,0 +1,1 @@
+At P05 and P09 the two horizontal strokes abbreviate « même ». The page gives their written form. At P11 two different formulas support different readings of the overwritten coefficient sign, so it remains open. P20 omits the preceding prose already accounted for at P19. P25 starts below the cancelled line already accounted for at P24.

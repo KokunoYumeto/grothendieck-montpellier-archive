@@ -1,0 +1,1 @@
+For the diagram rows I matched the node coordinates to the actual ends of the segments after the lettered readings disclosed which nodes were at issue. I kept the original editable positioning syntax at places where a comparison supplied a prose description.

@@ -1,0 +1,1 @@
+P04 and the proposed additional margin note P07 refer to the same caption. It is transcribed once at P04. The first matrix retains the manuscript's internal rules and its whole-matrix cancellations. The scan shows print through the paper near the faint P05 prime; this prevents a definitive reading.

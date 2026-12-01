@@ -1,0 +1,1 @@
+The crop allowance was exhausted on an attempted additional detail at P02. Its existing close-ups show the quantifier and reversed membership independently. The single upright after the existential is transcribed 1. In P08 the long leader ties the second-line condition to the vertical separator.

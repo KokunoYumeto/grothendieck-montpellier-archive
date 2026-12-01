@@ -1,0 +1,2 @@
+The three margin rows have the same box. The overview puts one note at upper right and two sideways at lower left. I used the three distinct notes in that order. The single wavy mark before C₉ is transcribed as a tilde. The second left note has its prime high above the digit.
+The upper brace and the second norm in P03 are visible. Dark retracing affects individual letters in section but no stroke crosses the entire phrase. The transcription retains the phrase. At P24 the interlined word has no visible grave accent. The two plausible unaccented readings remain open.

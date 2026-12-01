@@ -1,0 +1,1 @@
+P08 and P24 use an empty alternative inside a doubt mark for a visible stroke whose status as notation is uncertain. P18 uses the standard LaTeX negation overlay on a bullet to represent a dot crossed by a separate slash. This keeps the cancelled-term annotations distinct from factors in the polynomial. The short form for même is retained with a straight overline on m.

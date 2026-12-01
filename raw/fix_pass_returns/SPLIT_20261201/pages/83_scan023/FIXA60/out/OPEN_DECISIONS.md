@@ -1,0 +1,2 @@
+The anti-parallel writing has two reading directions. P07 starts with a cancellation and the ordered pair in the orientation of its own letters. P04 and P05 run sideways. Crops were turned without rescaling. With the allowance spent, the smallest index in P06 and the A subscripts remain open. P05's separate terminal stroke is represented by a vertical bar.
+P03 encloses the other marginal readings. The local nested-span handling described for scan 21 applies each agreeing marginal passage once and records both the enclosing and enclosed IDs.

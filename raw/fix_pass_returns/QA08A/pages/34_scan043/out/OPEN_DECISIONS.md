@@ -1,0 +1,1 @@
+P11, P16, P26 and P34 preserve uncertainty under cancellations. P12 treats the weak right ends in the sequence as hastily executed arrowheads by context. P27 prints the unqualified product as written. P35 retains the marginal paragraph once, next to its brace.

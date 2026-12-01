@@ -1,0 +1,1 @@
+Where a new parameter lies on an old one without a separate deletion, the formula uses the last visible letter. The peaked earlier traces at P02, P04–P06 and the underlying a in P11 are documented here. In P11 the vertically aligned pair of short strokes repeats the equality on the line above.

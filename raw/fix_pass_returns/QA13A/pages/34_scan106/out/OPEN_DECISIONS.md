@@ -1,0 +1,1 @@
+P13. A line passes below « seulement » and above « utilisé », with a bend between the two. It can instruct transposition. The words are both on the baseline. I retained their physical order, « a seulement utilisé », and record the possible intended order « a utilisé seulement » here. The listed stretch ends before « utilisé ».

@@ -1,0 +1,3 @@
+P01–P09. The locator compares coordinate commands to prose about the drawing. Retain the TikZ syntax where it positions an observed vertex or label. Its tokens have no independent handwritten equivalents.
+P13–P14. Some alternatives include the adjacent display. Keep the two manuscript displays once, each with its own (81). The heavy overwriting in the tuple and the cancelled aside remain uncertain.
+P19. The mark above r-zero is present. Its underlying letter and the earlier stroke at the second z are uncertain. Blunt hooks at the ends of the horizontal mappings agree with the clearer arrowheads in the adjacent rows.

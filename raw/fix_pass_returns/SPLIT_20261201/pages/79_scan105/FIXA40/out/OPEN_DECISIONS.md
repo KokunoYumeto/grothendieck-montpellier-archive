@@ -1,0 +1,2 @@
+The product mark between A and F in the second defining line is very flat. Its two joined traces can form the same sign as the Cartesian products in the other lines. The first R at right visibly has no index.
+In (13), the turned correspondence sign reads vertically. I used the supplied rotated sign and stacked the overwritten S over the probable F. The short mark separating t from the primed t stands on the line as a dot.

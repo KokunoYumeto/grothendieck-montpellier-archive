@@ -1,0 +1,1 @@
+At P07 the opening aligned environment is supplied by the base text. The underbrace ends before the lowered M. At P09, P12 and P15 the dots beside or and the lowered M follow each individual occurrence. At P15 the base supplies the tikzcd wrapper, so the answer gives its contents. P10 leaves the last parenthesis of the cancelled tuple open where it merges with the strike.

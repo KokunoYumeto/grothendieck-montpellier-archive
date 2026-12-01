@@ -1,0 +1,1 @@
+The numerical labels and aligned displays cover several lines outside the assigned bands. The whole-page locator supplied overlapping close-ups. The long diagonal note belongs to the margin and is transcribed there once. Its terminal abbreviation and the letters beneath the local cancellations remain uncertain.

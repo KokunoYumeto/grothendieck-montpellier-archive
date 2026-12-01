@@ -1,0 +1,2 @@
+P06 and P14 are TeX layout commands. The line spanning the two columns and the beginning of a separate ruled table determine them. The steps on the pictures sometimes included the surrounding expression before that scope was known.
+The upright beside 9 touches the table rule and does not continue below it. It may be a numeral or an unfinished separator. The transposition curve in the other cell and the connector to the later table are independently visible pencil strokes.

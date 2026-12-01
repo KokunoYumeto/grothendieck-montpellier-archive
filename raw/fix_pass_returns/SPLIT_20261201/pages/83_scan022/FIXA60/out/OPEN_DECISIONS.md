@@ -1,0 +1,2 @@
+The six margin IDs have no position in the initial list. Their lettered contents identify the upper-right notes and the three sideways calculations. A quarter-turn of each inspected crop preserves the sampled pixels.
+In P03 the two horizontal traces are coincident with the head of g, with no separate strike through an equals sign. The alternative stacks the g over an equals sign to record this ambiguity. The square closing delimiter and open-ended expressions in the margins are retained.

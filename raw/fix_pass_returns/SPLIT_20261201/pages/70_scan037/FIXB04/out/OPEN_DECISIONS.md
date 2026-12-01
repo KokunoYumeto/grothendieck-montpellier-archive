@@ -1,0 +1,3 @@
+P01. The mark immediately after the final n is opaque. Omitting it would lose ink, while transcribing +1 would supply strokes that cannot be separated. The subscript therefore retains n followed by an unreadable mark. The thick separator between the final pair of coordinates has the position and descending arc of a comma.
+The initial upper-left and bottom lines frame the display. They are preserved by the left column rule and the final horizontal rule.
+The packet tools changed during step 2. The rerun retained all six ids. P01_c01 through P01_c09 use page.jpg coordinates and remain applicable. Session metadata observed at 11:06 UTC on 2026-12-01 gives gpt-6.2-astra, effort max.

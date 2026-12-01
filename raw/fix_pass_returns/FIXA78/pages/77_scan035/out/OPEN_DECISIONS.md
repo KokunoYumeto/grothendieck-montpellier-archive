@@ -1,0 +1,1 @@
+P05 and P07. The same darker V covers older writing. Where a detached accent survives its shape is recorded; where it merges with a stroke, the alternatives are kept. P13 retains the uncertain canceled argument. At readings crossing the next place, only the assigned stretch was set.

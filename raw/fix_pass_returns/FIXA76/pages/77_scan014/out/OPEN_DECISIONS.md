@@ -1,0 +1,3 @@
+P01. The strip covering the first line hides most of the opening and the end of the addition. The partial word and possible inequality are marked uncertain.
+P03, P12 and P15. A second blue pass obscures parts of the old signs. Visible loops and cancellations are retained separately from inferred characters.
+The packet specifies “GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run FIXA76”. At 2026-12-01 10:59 UTC the current chat metadata exposed neither a model identifier nor a reasoning-effort field. The model line in the generated records is the packet's designation.

@@ -1,0 +1,1 @@
+Earlier observations for the reissued page survive under their original IDs. The line pictures were regenerated. Local cancellations and the cancellation of an entire draft are represented at their respective scopes. Overwritten capitals have an earlier layer and a replacement, without implying a separate bar through them.

@@ -1,0 +1,1 @@
+At P02 the surviving diagonal pair favours X. A short rightward foot admits a struck sigma. At P03 the abbreviation above the equality is recognizable as a definition label, but the termination could be n or the end of f. At P09 the darker horizontal arrow is represented by the tikz-cd thick option.

@@ -1,0 +1,1 @@
+The ink of (123) places the unordered pair in S. Its defining property describes a pair of vertices in S, but the membership stroke is plain. The clipped lower line has been left uncertain. At (118) the superseded coordinate letters lie directly beneath their replacements.

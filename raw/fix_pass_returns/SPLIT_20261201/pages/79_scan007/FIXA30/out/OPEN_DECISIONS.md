@@ -1,0 +1,1 @@
+P06. The opening stroke has the outline of a 6 and also fits a left parenthesis written over it. The standard LaTeX command \rlap sets the two forms at the same position in that alternative; there is no independent striking stroke.

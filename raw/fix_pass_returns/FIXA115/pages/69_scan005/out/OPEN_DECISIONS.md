@@ -1,0 +1,1 @@
+The figure scale and origin encode the positions of strokes; I retained these drawing coordinates. The final display runs into the right edge, so I retained only the visible mathematical delimiters. Apparent mathematical slips are listed in flags.tsv.

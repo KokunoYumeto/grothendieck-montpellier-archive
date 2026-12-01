@@ -1,0 +1,1 @@
+The dark cancellation above σᵢ, the erased addends in the two systems, and the short cancellation following trouve do not separate cleanly. The flat ending of the ring adjective admits artinien and entier. In the last line the single i of λᵢ survives clearly even though the equation requires a pair.

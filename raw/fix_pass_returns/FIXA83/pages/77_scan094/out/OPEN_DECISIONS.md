@@ -1,0 +1,1 @@
+The annotation under (21) defines the sine expression. The separate note about the sign and factor has its own pointer. The two notes are transcribed at different places. At P13 both copies of alpha are visible, and the added formula stays in the surrounding math mode.

@@ -1,0 +1,1 @@
+P21/P29/P30. The page has a framed hypothesis keyed to (ii), a crossed trial coefficient above (4.5.3) and an instruction at lower left. The two generic margin locators could refer to any two of them. I followed the matching callout for P21 and the replacement locations for P29 and P30. Each addition appears once.

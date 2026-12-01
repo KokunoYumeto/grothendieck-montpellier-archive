@@ -1,0 +1,2 @@
+The two margin notes required following their diagonal baselines past the supplied margin boxes. I read individual packet crops in their original orientation and also turned their display without reducing the pixel scale. P20 repeats a passage covered by P21.
+In the homogeneous-space clause I represented the dark dans above the possible earlier sous. At P05 the manuscript clearly writes P-zero as subject; G-zero-plus is the group intended by the action. At P17 the last subscript resembles both a 2 and a compressed s.

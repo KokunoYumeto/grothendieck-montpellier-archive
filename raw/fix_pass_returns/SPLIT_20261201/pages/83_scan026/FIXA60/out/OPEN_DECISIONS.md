@@ -1,0 +1,1 @@
+The speck above the first right-hand e in the double box lies well above the other primes. Its position is explicit and its association with e is uncertain. The last two marginal calculations have different orientations. The dot-like mark beside a in the second definition of the zero-d cell is recorded without silently supplying a prime.

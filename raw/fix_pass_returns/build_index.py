@@ -67,7 +67,12 @@ for d in sorted(p for p in HERE.iterdir() if p.is_dir() and (p / "MANIFEST.tsv")
         sha = hashlib.sha256(tex.read_bytes()).hexdigest()[:16] if tex.exists() else ""
         tor = TOR / "pages" / cote / ("%s_scan%s.tex" % (cote, scan))
         same = "same" if tor.exists() and tex.exists() and tor.read_text(encoding="utf-8").replace("\r\n", "\n") == tex.read_text(encoding="utf-8").replace("\r\n", "\n") else "differs"
-        rows.append([cote, scan, run, model, route, back, len(ch), changed, who.get("ours", 0), who.get("the other", 0),
+        mod_ = man[key].get("model") or model
+        run_ = man[key].get("run") or run
+        if run.startswith("SPLIT"):
+            back = (man[key].get("filed_utc") or "")[:16]
+            route = "local Codex"
+        rows.append([cote, scan, run_ if run.startswith("SPLIT") else run, mod_, route, back, len(ch), changed, who.get("ours", 0), who.get("the other", 0),
                      who.get("own", 0), who.get("own, the same as ours", 0), opn, cf.get("high", 0), cf.get("medium", 0), cf.get("low", 0), fl, sha, same,
                      "%s/pages/%s.tex" % (run, key)])
         n["pages"] += 1
@@ -75,7 +80,7 @@ for d in sorted(p for p in HERE.iterdir() if p.is_dir() and (p / "MANIFEST.tsv")
         n["changed"] += changed
         n["open"] += opn
         n["flags"] += fl
-    cotes = sorted({r[0] for r in rows if r[2] == run})
+    cotes = sorted({k.split("_scan")[0] for k in man})
     runs.append([run, model, route, back, " ".join(cotes), n["pages"], n["places"], n["changed"], n["open"], n["flags"]])
 rows.sort(key=lambda r: (re.sub(r"\D.*", "", r[0]).zfill(4), r[0], int(r[1]), r[2]))
 head = ["cote", "scan", "run", "model and effort", "route", "returned (UTC)", "places decided", "places changed", "our text kept", "the other project's reading taken",
@@ -102,7 +107,7 @@ tb = ["| Notebook (cote) | Scans | Pages | Places decided | Text changed | Left 
 for c in sorted(by, key=lambda x: (re.sub(r"\D.*", "", x).zfill(4), x)):
     sc = [int(r[1]) for r in rows if r[0] == c]
     tb.append("| %s | %d–%d | %d | %s | %s | %s | %s |" % (c, min(sc), max(sc), by[c]["pages"], format(by[c]["places"], ","), format(by[c]["changed"], ","),
-                                                        format(by[c]["open"], ","), ", ".join(sorted({r[2] for r in rows if r[0] == c}))))
+                                                        format(by[c]["open"], ","), ", ".join(sorted({x for r in rows if r[0] == c for x in re.findall(r"(?:FIX[ABSW]|QA|MT|WT|M|W)[0-9][0-9A-Za-z]*(?:_[0-9]+)?", r[2])}))))
 tot = [sum(r[i] for r in rows) for i in (6, 7, 12, 16)]
 readme = """# The fix pass: first readings with their doubtful places decided on the ink
 

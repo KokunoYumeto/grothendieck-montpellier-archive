@@ -1,0 +1,1 @@
+The crossed group containing a possible P with lowered M lies below the membership formula, immediately before de la forme. The alternative placement at P04 would move the deletion to another line. It is recorded once at P06. The same small ring recurs as a superscript in three places. Its shape does not distinguish zero from a circle. The reading retains both interpretations.

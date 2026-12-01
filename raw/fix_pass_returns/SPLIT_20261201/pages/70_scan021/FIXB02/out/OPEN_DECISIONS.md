@@ -1,0 +1,1 @@
+The old marginal condition is clipped at the left edge, with heavy cancellation at the right. A low shoulder and dash may belong to n followed by a subtraction. The visible new (i≥1) is included once, beside the third brace.
