@@ -1,0 +1,6 @@
+P02, P13 and P25. Only the words or signs touched by the cross-stroke are marked deleted. A single qualified reading retains the surviving shape where the strike obscures the distinguishing strokes.
+P07, P16, P19. Use the same barred roman m as on scan 168. P07 also spans the neighbouring words la and façon, which are both present.
+P15. The initial letter descends and rules out figurables. Pigeables fits the colloquial sentence; the one rise after g does not exclude pignables. Both allow the final s. The close-up of this ending was consulted again for the agreement flag.
+P23. The two samples of the ornate S, on scans 168 and 169, agree in stroke order and subscript. Both alphabets remain possible.
+P30. The curved return in (41) has a full head. In the straight row the heads range from short ticks to thickened ends; render all four as morphisms of the extension. Unlike the headless lattice on scan 168, the row is explicitly an exact sequence.
+P32–P33. Only the first factor and its adjacent cross are cancelled in the product. The qualification on the struck prime is separate from the upright above the inserted B on the following line. The latter is aligned with the beginning of isomorphisme, and the section lands in B.

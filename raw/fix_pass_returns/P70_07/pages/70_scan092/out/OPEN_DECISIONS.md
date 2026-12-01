@@ -1,0 +1,3 @@
+At P02 the opening and closing math delimiters already surround the place. I set the written-in underlined a inside those delimiters.
+At P25 the paper edge clips the base of the first denominator. The visible loop and rising arm match the second alpha, and no separate prime survives. I retained the leading short minus and the two fractions.
+For the comparison at P15 I kept the legible unstruck fields, the set-minus stroke and the single tilde. The two-root description belongs to the field of four elements minus its prime subfield. That interpretation is recorded in MATH.md and the field-symbol slips are flagged.

@@ -1,0 +1,1 @@
+P01–P04. One long blue slash begins in the heading and a second starts at the s₂ row. Both extend across several lines. I retained the cancellation of the written block and counted only short strokes confined to a sign as local deletions. The prefix in the heading and the abbreviated connective in the last display remain uncertain.

@@ -1,0 +1,4 @@
+The source's reading alternatives sometimes carry math delimiters belonging to another layout. At P05 the surrounding text already supplies the outside dollars. I preserved those delimiters and set the intervening French à in text, choosing mine to fit that stretch.
+For P31 and P32 the printed margin box truncates diagonal lines. I read the tool's full-size close-ups from page.jpg, also turning those same pixels in memory to read along the baseline.
+P29 has a hooked upper stroke over a separate lower stroke. Its name is unresolved. The underlined epsilon records both strokes explicitly.
+Across the packet I use the dated 45-minute checkpoint rule for interim saves. The instruction to call the checkpoint script together with the final script is satisfied at the next due interval if the two coincide; otherwise the final script supplies the end-of-run archive without an extra off-schedule checkpoint.

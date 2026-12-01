@@ -1,0 +1,5 @@
+P06. Two groups follow ens on the scan. Normalizing the phrase would erase a visible group, so the transcription keeps both and marks the compressed letters as uncertain.
+P15. The addition of R⁺ before de makes an ambient R appropriate. The superscript of the following R remains visible. The alternatives preserve its strokes and distinguish only whether he cancelled it.
+P17 and P26. The formula and the short marginal note share a strip. Recording the note in its margin place keeps it next to the bijection without inserting a second copy into the coproduct formula. The separate curved line under Cᵢ is represented by an underline above its cancelled label.
+P23. The first enlargement covered the span of both clauses. The native-size G04 strip supplies the strokes of the struck line, and the second crop isolates the written-in words at its right.
+P25. The diagonal from the preceding cancellation meets the capital. The simple curved G of scan 59 can be distinguished there; this heavier overwritten form permits both letter styles.

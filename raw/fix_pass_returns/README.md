@@ -6,7 +6,7 @@ every formula with a small raised or lowered mark, rare words, and where another
 each listed place on the scan, at the scan's own resolution, and decided it; a script set the decisions into the text. The rest
 of the page is the first reading as it was.
 
-499 pages, 10,419 places decided, at 4,067 of them the text was changed, 2,007 left open with a doubt mark, 271 flagged because the ink's
+643 pages, 12,840 places decided, at 5,022 of them the text was changed, 2,624 left open with a doubt mark, 414 flagged because the ink's
 reading cannot hold by the mathematics or the grammar. Run by GPT-6.2 Astra at reasoning effort max and GPT-6.2 Astra at reasoning effort max (the mathematics), GPT-6.2 Sol at reasoning effort max (the words), over the web (ChatGPT Work) except where the table of
 runs says local Codex. Transcribed and corrected by AI; a page is not checked by a person unless its check events say so.
 
@@ -18,11 +18,13 @@ witness, without saying whose it is; `INDEX.tsv` counts the places at which its 
 | 34 | 29–210 | 46 | 1,075 | 487 | 234 | FIXS07, FIXS10, FIXS15, FIXS19, FIXW01, MT34A, QA08A, QA13A, WT34A |
 | 43 | 5–208 | 114 | 2,165 | 1,125 | 417 | FIXA06, FIXA07, FIXA08, FIXA09, FIXA10, FIXA11, FIXA12, FIXA13, FIXA14, FIXA15, FIXA16, FIXA17 |
 | 69 | 3–43 | 26 | 862 | 233 | 121 | FIXA115, FIXA116, FIXA117, FIXA118 |
-| 70 | 4–48 | 26 | 446 | 192 | 89 | FIXB01, FIXB02, FIXB04 |
+| 70 | 4–122 | 57 | 973 | 478 | 238 | FIXB01, FIXB02, FIXB04 |
+| 74 | 88–134 | 20 | 307 | 120 | 88 |  |
 | 77 | 3–158 | 80 | 1,607 | 563 | 302 | FIXA75, FIXA76, FIXA77, FIXA78, FIXA79, FIXA80, FIXA81, FIXA82, FIXA83, FIXA84, FIXA86, FIXA87, FIXA88, FIXA89 |
-| 78 | 74–130 | 34 | 590 | 210 | 132 | FIXA100, FIXA101, FIXA102, FIXA97, FIXA98, FIXA99 |
-| 79 | 3–118 | 70 | 1,210 | 438 | 240 | FIXA30, FIXA31, FIXA32, FIXA33, FIXA34, FIXA35, FIXA36, FIXA37, FIXA38, FIXA39, FIXA40, FIXA41 |
-| 83 | 22–171 | 76 | 1,459 | 528 | 318 | FIXA60, FIXA61, FIXA62, FIXA63, FIXA64, FIXA65, FIXA66, FIXA67, FIXA68, FIXA69, FIXA70, FIXA71, FIXA72, FIXA73 |
+| 78 | 2–130 | 67 | 1,160 | 385 | 244 | FIXA100, FIXA101, FIXA102, FIXA97, FIXA98, FIXA99 |
+| 79 | 3–293 | 116 | 1,978 | 719 | 443 | FIXA30, FIXA31, FIXA32, FIXA33, FIXA34, FIXA35, FIXA36, FIXA37, FIXA38, FIXA39, FIXA40, FIXA41 |
+| 83 | 3–171 | 80 | 1,526 | 559 | 335 | FIXA60, FIXA61, FIXA62, FIXA63, FIXA64, FIXA65, FIXA66, FIXA67, FIXA68, FIXA69, FIXA70, FIXA71, FIXA72, FIXA73 |
+| 84 | 2–52 | 10 | 182 | 62 | 48 |  |
 | 161-2 | 4–41 | 27 | 1,005 | 291 | 154 | FIXA18, FIXA19, FIXA20 |
 
 - `INDEX.tsv`: one row a page: notebook, scan, run, model and effort, how many places were decided and how, the page's checksum,

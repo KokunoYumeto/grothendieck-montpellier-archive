@@ -1,0 +1,4 @@
+The flag in P02 could be balanced editorially or written with the one closing curve that precedes the comma. I kept the single curve and flagged the missing delimiter.
+On G06 I distinguished the short, open r at the end of the page from the closed, descending rho in the component maps. I retained each shape, including r in the unlisted occurrence before serait, and flagged the change of notation.
+In P14 and P15 several successive drafts occupy the same vertical space. I retained the base doubts where the one close-up of the cancellation left the words obscured. I placed the uncancelled si beside deux and kept the later sur une fibre with réalisations.
+In P18 the left curve returns under the entire addition and points into the text. I transcribed the insertion without supplying parentheses.

@@ -1,0 +1,3 @@
+The first sketch is a geometric coordinate drawing. The fragment at P08 belongs to its drawing instructions, and there is no corresponding prose caption. The two coordinate drawings keep the packet's TikZ representation.
+P01 has two upright strokes centered over λ, with the cancelled loop further left. A vertical double stroke keeps their position separate from the doubtful old letter. The moving box border also crosses the origin caption without cancelling it.
+The same small square exponent has a bent top and short lower foot throughout. P04's constants differ in the extra foot and upright of the upper 1. P09–P12 are identified by their position on the axes even where a neighbouring crop carries the clearest end of a stroke.

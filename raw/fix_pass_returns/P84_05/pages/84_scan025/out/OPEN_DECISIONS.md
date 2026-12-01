@@ -1,0 +1,1 @@
+P08 and P25. The cancellation is clear in both enlargements, but its final letters or primes are obscured. Kept the base’s tentative struck readings, as directed for struck writing. At P24 the repeated denominators and arrows can be settled independently of the trailing abbreviation, whose compressed ending admits both lengths.

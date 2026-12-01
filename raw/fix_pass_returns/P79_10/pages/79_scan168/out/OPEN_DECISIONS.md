@@ -1,0 +1,4 @@
+P01. The low S is clear. No second ornate S on this page separates fraktur from script, and both denote the permutation group. The doubt is confined to the alphabet.
+P11. To reproduce the two strokes after au, use the standard LaTeX overline on a roman m inside the existing math delimiters. Writing the expanded word would hide the observed abbreviation.
+P21. For the inclusion diagram, the alternatives differ in markup and placement of the number. Use the original tikz-cd construction with its single number and headless strokes. The labels use the capital Z already identified as the quotient, with a prime on horizontals.
+P24. The last black strokes touch the edge of the source image. There is writing after the apostrophe; un fits the visible humps. Its ending cannot be isolated, so retain a single qualified reading.

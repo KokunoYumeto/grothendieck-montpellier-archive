@@ -1,0 +1,2 @@
+P17. The place label calls the note missing, although the base already contains it. The sideways leader attaches the four lines after « aussi le ». They are edited in that single existing position. Two close-ups were read at saved size and turned a quarter turn for the writing direction. The doubled capital with subscript S permits a Fraktur S or a G-like reading. The context favours the symmetric group.
+P15. The underlying beginning is visible but the crossing hides its ending. The base doubt is retained after one close-up.

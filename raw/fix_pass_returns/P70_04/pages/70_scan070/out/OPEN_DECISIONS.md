@@ -1,0 +1,4 @@
+P11 straddles the base segmentation of quadrique. Its q is already in the preceding « qu. ». The alternative of printing two q onsets has no support. The extra row and P11 together set the single word.
+P19–P21. The cancelled parenthesis has its own pointer after cas. Its text is recorded at that pointer and its old position is cleared. The upper horizontal initially resembled a bar over a word, but it extends to the end of the parenthesis.
+P27–P28 concern the same large marginal question mark. It is entered once. The pale folio 69 seen independently at step 2 is already recorded in the page metadata.
+The long table rows are single places. Doubt inside a cancellation or over a single mark is kept locally in each row, with the surrounding legible text fixed. The tiny oval on f is written as subscript 0 throughout. The infinity after l' has a different return stroke.

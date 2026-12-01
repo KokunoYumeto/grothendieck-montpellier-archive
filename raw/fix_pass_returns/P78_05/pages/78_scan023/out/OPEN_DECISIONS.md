@@ -1,0 +1,3 @@
+P17. An interlinear N could be assigned to the line ending with the inequality or to « Le noyau de » below it. Its position over the noun phrase, the need for a name there and the lack of an operator after the inequality support « Le noyau N de ». The P17 replacement removes the misplaced anchor, and the extra row places the single written letter in the noun phrase.
+P23/P24. Some alternatives repeat the entire cancellation under Dém. The two blue cancellation strokes belong to (c); the independent underline beneath Dém starts the proof. I recorded each once.
+The two divisor restrictions in (b) and (c) have been retained as written; the discrepancies are in flags.tsv.

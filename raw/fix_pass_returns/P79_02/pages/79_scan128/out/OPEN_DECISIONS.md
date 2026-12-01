@@ -1,0 +1,4 @@
+The note in M01 runs diagonally. I turned the single existing P11 close-up at its saved scale for reading. No further scan area was cut. I retain doubts where the heavy cancellation and pale replacement overlap.
+At P04 a repeated stroke could be an earlier i. There is only one dot and no independent cross-out. I transcribed one i.
+At P05 the short final stroke of the page reference stands higher than the preceding 1. I read it as a prime. The two forms of pi in the legend and the running text have a similar cap and paired stems. The running hand turns its right foot farther outward. I retain the capital in both.
+At P07 the shared cross-stroke of the t's in toutes also runs into the f of façons. I retained the word. The isolated curl after Cent(G) is low like a comma, though it could close the parenthesis.

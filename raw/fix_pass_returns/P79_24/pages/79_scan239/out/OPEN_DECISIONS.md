@@ -1,0 +1,3 @@
+P06. The single close-up of this cancellation covered 946 scan pixels. Its reduction was unhelpful. The original group pictures and the packet's doubtful reading are retained for the obscured words; no second cut was spent on the cancellation.
+P11–P22. The open V over S is displaced to the right throughout these lines. At P20 alone it is a filled angular patch. A cancelled check would restore the opposite separation branch, while a raised star could still be present. Both remain in the transcription.
+P25. The short comparison with 59 could precede the struck paragraph in reading order or be attached at its bent leader. The end of the leader reaches the gap after “encore”, where the comparison is placed.

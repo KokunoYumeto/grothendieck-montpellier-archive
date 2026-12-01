@@ -1,0 +1,6 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run P79_33, P79_33_79_286
+The diagrams change orientation twice on this sheet. I read the packet pictures both as saved and turned by a quarter or half turn in memory, retaining every pixel. Coordinates for cutting remained those of the saved pictures.
+P01. The long line could be associated with the line above or with the two inverses below. Its left end meets the first tilde of the lower line and its hooked right end stops before the next tilde. The transcription places it over the two inverses. The dark cancelled a is on the right limb of the preceding tall U.
+P10 and P13. The two labels are close together on the square’s left. The node coordinates in the base identify P10 as the unprefixed expression at the branch end and P13 as the expression starting with s beside the square. Each close-up also serves its neighbouring place.
+P19. The ink supports the comma of A. The existing node already supplies math delimiters, so the replacement is the characters s and comma inside that node.
+The first margin reading already occurs in the base despite the locator’s wording. The surviving inscription is set once. The repeated diagram labels in the longer alternative are already transcribed at their own positions.

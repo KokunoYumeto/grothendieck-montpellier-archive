@@ -1,0 +1,4 @@
+P05 and P12 compare pieces of drawing code with alleged written words. The junction and the left-pointing dashed arrow require their coordinate and node instructions. I retained that code where the paper supplies only geometry.
+Several picture prompts span a different amount of the drawing from the lettered fragments. I located each fragment by its physical node or equation before setting it, and retained its surrounding TeX structure.
+At P15 the wavy blue stroke runs through both characters and continues to the adjacent drawing. I kept the crossing and read the letter and zero beneath it. At P18 the overwritten mark and the separate legible label below it occupy the same node. I used the standard \overset command to preserve their relative position.
+P31 keeps the two signs as drawn even though carrying out the coordinate change gives different coefficients.

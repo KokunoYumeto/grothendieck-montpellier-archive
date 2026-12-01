@@ -1,0 +1,3 @@
+P28. The index could be regularized to H from the hypothesis. In the detail attached to the adjacent product (P29_c02), the low stroke dips then climbs diagonally, unlike the two upright strokes joined by a crossbar in P03_c01. I retained N and flagged it (CS13).
+P04. The detail catches the next line. I used G02 itself and did not spend a second look on the cancelled word.
+P22/P24/P26. The brace label B₀H and the inserted definition of Z lie between text lines. Their leaders place both in the quotient calculation. I assigned each label there once. The older trace at the H of the homogeneous space remains open.

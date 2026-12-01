@@ -1,0 +1,2 @@
+P06. The residual mark after the closing brace is certainly ink. One close-up resolves its cancellation but leaves the small underlying letters doubtful, so the first reading's doubt is retained.
+P14. The letters below epsilon match la valeur in the line above. Its own short strike and the later diagonals through the paragraph represent two levels of correction. The extra stroke on the first repeated local Z does not run independently through it.

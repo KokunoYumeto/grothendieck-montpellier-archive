@@ -1,0 +1,3 @@
+P04 is listed inside an existing underline. Its stroke stops where the p descends. I moved the underline inside that group with the adjacent extra edit, so the final s lies beyond the line.
+P09 and P11 use small s. The word-initial vertex letter is somewhat taller on the left of the coplanarity line but has the same narrow curved body and short foot as the later s. The two double-prime ticks are separate from it.
+At P08 and P10 the same three-turn abbreviation introduces an equivalence. I kept its three s strokes as written. P15 has a real two-line brace; the vertical equivalences in P01 and P06 have only two shafts and arrowheads.

@@ -1,0 +1,3 @@
+P05. The abbreviation before A[1/p] ends in one flat stroke after the descender. The second Spec on the same draft has separate low e and c turns. The first ending remains open. The thin diagonals traverse several lines as part of the block cancellation.
+P05 and P06. The lower figure crosses both text and formulas. The heavier scribble also obscures the last formula of the heading line. The final symbols in both places are retained with the original alternatives where the ink cannot settle them.
+The barred m above the cancelled draft has its wavy stroke below the straight one. On scan 47 the isomorphism sign after Aff(S) has the wave above the straight one. Their opposite stroke order supports the distinct readings.

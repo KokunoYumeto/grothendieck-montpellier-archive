@@ -1,0 +1,2 @@
+P05. The two bars and the low curved stroke can be an earlier equals sign with a comma written through it, or one inequality sign. The later repetitions require a pair. The transcription retains both visible possibilities, with the correction first.
+P10–P11. The linked abbreviation has three s-shaped turns on every occurrence. The page retains sss, the manuscript's abbreviation for si et seulement si. The printed close delimiters in some readings have no ink counterpart.

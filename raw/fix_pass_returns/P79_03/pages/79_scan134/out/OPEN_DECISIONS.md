@@ -1,0 +1,1 @@
+P13 has ink between To 2 and tombent. I left the hooked sign doubtful and excluded a blank alternative. In P20 the curve missing at the end of the second power set stays missing. The neighboring d and its apostrophe continue the horizontal sentence, so they do not supply a word before choix in the diagonal note.

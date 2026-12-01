@@ -1,0 +1,3 @@
+P08. The first box fell on the black page edge because it used the coordinates of the overlapping group. I used one remaining slot for the actual word on G01. Only the second box showed the cancellation; both cuts remain in the log.
+P03 and P10. A transcription as an equality or an unabbreviated word would lose the hook or the abbreviation. The two short strokes after le are represented by \(\overline{\mathrm m}\), the manuscript’s abbreviation for même.
+P10 and P12. The intact surrounding formulas can be read even where one mark stays uncertain. The doubt marks enclose only the unresolved sign or lettering; the star-family superscript has a visible loop, and the cancelled signs in (30) retain the baseline alternatives supported by the ink.

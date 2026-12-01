@@ -1,0 +1,1 @@
+At P08 the capital R and the tall loop of l’ occupy one position. Keeping an extra prime would count the apostrophe twice. I marked the superseded R as deleted and retained the l’ already present in l’axiome. The page has no separate horizontal cancellation here.

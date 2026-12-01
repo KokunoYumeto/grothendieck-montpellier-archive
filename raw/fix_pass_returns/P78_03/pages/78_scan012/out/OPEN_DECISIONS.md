@@ -1,0 +1,2 @@
+P18. The central crossing leaves et and est possible. The base has no doubt at this word. Keep the two supported readings inside the deletion and retain the clearly visible second line.
+P22. The compact second relation resembles an exclamation but admits an inequality in two strokes. The index count settles the intended upper bound. The shape and the inference are distinguished in the decision row.

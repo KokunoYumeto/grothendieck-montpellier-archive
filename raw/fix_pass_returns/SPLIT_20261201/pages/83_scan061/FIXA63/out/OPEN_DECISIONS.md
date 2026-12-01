@@ -1,0 +1,1 @@
+P16's field-independent phrasing is kept. Its possible limitation concerns nonemptiness over the ground field. At P05 the insertion leader is independent of the arched cap on the transformation symbol.

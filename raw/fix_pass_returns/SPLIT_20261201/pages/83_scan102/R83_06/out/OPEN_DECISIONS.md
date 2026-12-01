@@ -1,0 +1,2 @@
+- P02 and P04: The raised de after vectoriel in the first correction is level with the inserted words. The de in the second case is lower, continues into rang 1, and is crossed only at the top by a separate sloping sweep. Each is transcribed with its own local geometry.
+- Checkpoint cadence: the last page was reached before 45 minutes. The feedback instruction also mentions the checkpoint script in the final call. The explicit cadence limits checkpoint saves to the 45-minute intervals, so the final call uses the series completion script to save the full archive.

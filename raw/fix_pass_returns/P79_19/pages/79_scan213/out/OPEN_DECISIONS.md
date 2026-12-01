@@ -1,0 +1,4 @@
+The margin assignments in places.tsv point to the wrong blocks. I identified the slanting lemma in G01–G03, the verification in M01, the NB at the right edge of G05, and the final prose at the foot of M01. The first-pass visual readings of the lemma and the verification were attached to the opposite ids. Their incipits settle the assignment in answers.tsv. I viewed the same saved bands at their native scale turned to the slant of the handwriting.
+P03 meets the diagonal note at its right edge. The direction is that of the margin, although the preceding comma belongs to the main line. I retain a doubt about the word and its attachment.
+P10 and P11 share consecutive versions of the computation. Each is transcribed once where it stands. The small labels under cancellation remain doubtful.
+P19 has both du and le. The writing is retained and the duplicated article flagged.

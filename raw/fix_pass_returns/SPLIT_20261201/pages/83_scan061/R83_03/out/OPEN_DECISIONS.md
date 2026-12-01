@@ -1,0 +1,3 @@
+- For the repeated star and cross, the raised signs by the two k’s in P18_c02 have two or three short, thick branches. The main-line × in G05 has two longer diagonals. The crowded unit signs are recorded on their own strokes without changing the existing formula notation.
+- P11’s first stroke after l’ is open, as in scan 59/P04, while P14’s little loop closes. Because the following low strokes can supply the abbreviation in both places, I used the sense where needed and recorded the difference.
+- The feedback instruction mentions both series scripts. I applied the 45-minute checkpoint cadence to the final call. The series completion script packaged the run before the first checkpoint was due.

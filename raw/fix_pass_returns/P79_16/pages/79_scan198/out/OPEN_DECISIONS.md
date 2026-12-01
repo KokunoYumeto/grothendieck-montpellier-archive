@@ -1,0 +1,5 @@
+P11. The enlarged cluster contains the tall crossed t of et and the round beginning and exit of on at one position. Keeping two consecutive, uncancelled words would require two clusters. The following on already lies outside the listed span. The cancellation macro records the earlier layer; the ink shows superposition.
+P14 and P29. A tall oblique cue with a little right foot follows the displayed quotient and recurs before the sloping marginal note. It connects the note to this formula; the mathematical quotient has a single division stroke.
+P15 and P16. Short disconnected underlines occur below each of the crossed words Nous and pour. They may restore the words (stet), which would give «Nous nous proposons maintenant, pour un tel ...». The transcription preserves both layers with the standard ulem command \dotuline; it does not silently undo the crossings.
+P28. Its assigned margin band shows the next note; the first note is visible in G02. Its last line stops after des.
+P29. The ending of the little linking word looks crossed; avec supplies the natural construction. Its last participle is too compressed to settle on the ink. Both doubts remain in the note.

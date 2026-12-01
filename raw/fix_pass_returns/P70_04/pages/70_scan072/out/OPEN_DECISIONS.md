@@ -1,0 +1,3 @@
+The opening paragraph is already enclosed in a deletion outside the listed stretch. Its long diagonals and the local word cancellations belong to different levels. The outer deletion is kept once, with the local revisions inside it.
+The angular subscript in the second F descends as q. The mark under the denominator in the exponential may be the tail of an overwritten p. Both options retain n as the final reading, matching the immediately following identification.
+The interval between the picture groups contains the β=2 and γ lines. Their place was checked on page.jpg; the close-ups were used on the disputed signs.

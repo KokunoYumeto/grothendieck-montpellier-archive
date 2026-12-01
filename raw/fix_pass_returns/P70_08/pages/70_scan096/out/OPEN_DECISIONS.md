@@ -1,0 +1,3 @@
+P09. Several blue working marks belong to the comparison itself. I kept them as over- and under-set signs and kept doubt within each unresolved mark. The short vertical under the inserted bar settles +v even though the expansion needs −v.
+P11. A complete box and a left corner with a partial underline were possible. The pictured corner stops under λ. The replacement ends before the parenthesis, so standard LaTeX \rlap and \phantom extend its rule to the observed endpoint.
+P14–P16. A single colour close-up of each cancelled line leaves parts merged. The legible framing and endpoints are retained, with a doubt at the unresolved signs. P20 is one separate margin note; G05 shows its position beside P17.

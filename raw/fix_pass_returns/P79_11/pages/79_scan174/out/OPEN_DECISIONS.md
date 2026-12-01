@@ -1,0 +1,2 @@
+P09 ends with a closing parenthesis. The curved member of the membership sign has a middle bar; no second curve begins a parenthesis. I kept the unmatched closing stroke. P11 uses the literal B′ from its own close-up; elsewhere the source of ψ is the twice-primed, tilded subgroup.
+P15 has a short straight line under the argument of ψ with upturned endpoints and two upright equality strokes below it. I retained the left rule with an underline and the vertical equality in the stack. The longer, centrally pointed right-hand line is a brace.

@@ -1,0 +1,1 @@
+P21. The listed interval covers only the contents of math delimiters after “card”. The ink runs through the ending on the prose baseline. I used \mathrm{inal} inside those delimiters to print the full word cardinal on one level.

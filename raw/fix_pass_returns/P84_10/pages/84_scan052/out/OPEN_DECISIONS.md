@@ -1,0 +1,4 @@
+P01, P04, P06 and P12. Thick corrections retain the final operator. Where a spur suggests an earlier sign but the black fill obscures it, the earlier reading stays under a doubt mark.
+P11. A rewritten b and γ share one prime. The sum of the second coordinates identifies γ as the final letter. The one visible prime follows the replacement.
+P14 and P15. The anonymous margin rows give no coordinates. The slanting NB note and the lower-right mod 2 note are assigned by their openings. The reductions directly below the two product coordinates are transcribed there once.
+The packet asks for the checkpoint script in the final feedback call and also forbids checkpoints off the 45-minute schedule. The elapsed-time rule governs creation. The final archive preserves the completed run when a checkpoint is not due.

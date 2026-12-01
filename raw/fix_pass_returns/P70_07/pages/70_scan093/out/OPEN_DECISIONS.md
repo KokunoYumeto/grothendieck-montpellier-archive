@@ -1,0 +1,1 @@
+The upper and lower remnants in the interline cancellation could be successive fragments or a fraction. The staff rules continue across the sheet, and the blue ink supplies no independent fraction bar that can be isolated. I kept the original alternatives under the striking. The detached primes in the surrounding rows are blue and end well above their letters.

@@ -1,0 +1,2 @@
+P04 has a crossed start outside the brace and a heavy coefficient inside it. The latter occupies one letter width, with a single tail leading to e₁. I transcribed one retraced ξ there and kept the doubt on the cancelled start.
+P09 begins and ends inside display environments. I used the displayed structure already in place and restored the visible minus sign. The same treatment of partial diagram code applies throughout.

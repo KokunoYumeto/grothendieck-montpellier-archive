@@ -1,0 +1,4 @@
+P01–P03 and P13. The ink distinguishes the surviving symbols but does not separate every covered stroke. I kept the packet's doubtful readings under the cancellations.
+P17. The apparent radical could be treated as a mathematical sign or as a leader. The two pen marks above it match the word si in the last line, and the point picks out the space before Q. I transcribed the inserted word.
+P20. The small brace runs from below Q toward the end of its argument and points toward the working underneath. I retained it under the expression. The middle signs are transcribed separately from the algebra they were intended to give.
+P22. The overview also shows the pencil folio 46 in the lower left. It is already present in the page comment. The listed note corresponds to the two manuscript lines beside the first box.

@@ -1,0 +1,2 @@
+P09–P14. Some final digits are written over others. I retained local doubts where the underlying strokes cross and used the page’s legible endpoints for the two numbering sequences. The prescribed close-up allowance was used on the labels, heads and product factors, with its last box on the factorization number.
+P10 and P12. The correction lies directly over the earlier letter. I used the packet’s replacement convention for those earlier letters, without supplying a separate strike through the factors.

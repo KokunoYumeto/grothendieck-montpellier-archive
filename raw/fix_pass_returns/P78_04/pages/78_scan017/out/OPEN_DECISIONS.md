@@ -1,0 +1,4 @@
+P01, P23 et P24. Les lectures proposent de recopier la présentation de droite ou les deux notes de gauche. Les rangées correspondantes P25, P26 et P27 existent déjà. Chaque bloc d’encre est donc transcrit une seule fois à sa place sur la page.
+P14. Les mots « avec en plus » sont au-dessus de la ligne traversée par le trait bleu ; quelques vestiges subsistent sous ce trait. Les mots de la couche inférieure restent illisibles.
+P22. Le pâté est visible à côté du sigma supérieur et pourrait masquer un zéro. La transcription conserve la présence de l’encre et laisse l’identification ouverte.
+P27. M01 ne montre que la note oblique. Les deux vues du bord gauche sous P23 montrent le NB de P27 ; leur orientation a été redressée pour la lecture, sans coupe supplémentaire. Les biffures localisées et les mots incertains sont indiqués séparément.

@@ -1,0 +1,6 @@
+P14 and P15. Alignment selected parts of the drawing commands. The visible endpoint dot and full-width rule justify retaining the existing drawing and width. A literal transcription of the code fragments as manuscript words would add ink.
+P04. A retraced foot remains under the initial e. Its loops join the letter and do not establish a separate subscript. The isolated small oval on C is a zero.
+P07 and P27. The small C is open and lacks the adjacent G's bar. The numeral under K has a triangular enclosure, a cross stroke and a projecting stem. The expected group and graph do not account for these forms; both are flagged.
+P13 and P31. The downward stroke underlying the thin connector cannot be separated confidently into a head and a label. The oblique in the separate Gamma-to-G diagram also has a hooked top. The doubtful portions remain marked locally.
+P30 and P32. The stars are aligned down the sheet, one under Aut and another below a cancelled G. Their mathematical role is unspecified. The second star remains visible beneath the cancelled group and its cancelled outgoing arrow.
+P34. A dark barred I and possible s lie over a lighter H. All morphisms here are isomorphisms, so the mathematics cannot identify the final word. The one-stemmed T below the vertical equality is separately legible.

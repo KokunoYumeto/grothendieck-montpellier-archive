@@ -1,0 +1,3 @@
+The script points several marginal rows to the same block. Page position, the divider and the subjects distinguish the isolated crossed trace (P16), the dark polyhedral note (P17) and the paler page-22 reference (P18). P14 proposes a second copy of the last note. I kept its single occurrence at P18.
+For oblique writing I also viewed the existing packet pictures along the writing direction, rotating the entire image in memory at its original scale. This preserves the picture boundaries and uses no additional scan cut.
+In P17 the stacked strokes before ordre could be mistaken for an underline under the previous line. The lower stroke undulates on the baseline of ordre, matching the barred m in CS09. The adjoining dark and pale writing still leaves the adjective uncertain.

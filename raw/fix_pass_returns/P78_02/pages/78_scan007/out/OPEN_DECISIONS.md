@@ -1,0 +1,3 @@
+At P04 the apparent revision shares its initial S and dotted i with the surviving verb. The choice concerns the space before Soit. A second full verb would double strokes present only once.
+At P13 the membership fragment ends at the inclusion-in-a-set symbol. The neighbouring sigma and the separate barred z distinguish the letters. The allotted close-ups had all been used, so the unfinished fragment is flagged on G03.
+The group pictures place a separate underline under each half of the heading and a continuous insertion line under combinatoire. The latter turns down to the gap before standard.

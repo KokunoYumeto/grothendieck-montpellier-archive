@@ -1,0 +1,3 @@
+P09. One variant includes math delimiters and the following dash within the place. The enclosing dollars and the dash already occur in the page. I kept the star reading inside the existing delimiters. I use this treatment whenever a variant reaches across a place boundary.
+P12. The second letter shows two ink weights. The darker arch fits n, the lighter shape resembles t. I read the corrected en by the sentence and left the uncertain earlier pen movement in the decision record.
+P25. The dot between l'on and bien could resemble punctuation. Here a fills the verb position and the pen has left a short mark. The cancellation clearly reaches que, while its preceding singular/plural ending remains open.

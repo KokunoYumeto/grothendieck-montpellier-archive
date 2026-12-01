@@ -1,0 +1,3 @@
+The typescript lies upside down relative to the calculations. I read its existing picture and its permitted close-ups turned through 180 degrees in memory, at their saved pixel dimensions. No new area of the scan was exposed.
+Several alternatives for the typescript reproduce the trace note from elsewhere on the sheet. I kept that note at its visible site and judged each typescript correction on the typed line and its overlying ink.
+For P16 the two short vertical 1s lie below the stroke through the expressions. I placed each below its own cancelled group. At P02 the visible 2 is kept, with the necessary α recorded in the flag and mathematics note.

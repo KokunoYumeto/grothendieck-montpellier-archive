@@ -1,0 +1,2 @@
+P17. Two long scalloped strokes carry the first two captions. Under 7 and 9 there are individual straight or slanted leaders. I used \underset and \substack with \vert and \backslash to keep each caption and the direction of its leader. The unmatched closing parenthesis and doubtful earlier brace after 10 are visible in the manuscript. The group-order check is recorded separately from those strokes.
+P23. The proposed marginal 8 belongs to the order list. The separate folio 142 is already recorded at the end of the base.

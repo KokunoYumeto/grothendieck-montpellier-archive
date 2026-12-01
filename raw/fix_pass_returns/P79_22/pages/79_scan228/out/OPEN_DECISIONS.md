@@ -1,0 +1,1 @@
+P19 joins three definitions to the entries of a tuple with vertical equality signs and a bent leader. A second reading linearizes the last definition. The aligned form keeps the leader's attachment to π′. The cancelled marks are retained locally under doubt.

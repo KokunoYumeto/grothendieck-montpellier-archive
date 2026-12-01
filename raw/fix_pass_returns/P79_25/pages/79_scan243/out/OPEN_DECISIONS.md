@@ -1,0 +1,2 @@
+P11. A pinpoint lies between the uprights of H, below their tops. An accent or prime would usually sit above or beyond the letter. I kept H and recorded the pinpoint in seen.tsv. The extra letter after u and the last digit of the tag remain locally doubtful at the page's close-up limit.
+Checkpoints. The final-call instruction mentions a checkpoint, while the timed rule specifies a checkpoint only every 45 minutes. I use elapsed work time for checkpoints, including at the final call if one is due, and always make the final ZIP.

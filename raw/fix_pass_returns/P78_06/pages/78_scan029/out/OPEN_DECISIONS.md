@@ -1,0 +1,1 @@
+The three-line marginal note runs diagonally. I inspected both packet close-ups at their saved size and turned the same pixels to put the handwriting on a horizontal baseline. This preserved the scale and the full area of each cut. The underline of épinglé starts under the p and reaches its ending, like the short word underlines elsewhere on the page.

@@ -1,0 +1,4 @@
+P03. Two closing curves remain after the revision. The inner curve could be silently balanced or kept. P03_c02 shows no opening stroke between the relation and End. The reading keeps both closes and the flag identifies the mismatch. The tall slash crosses an older tensor. The other heavy strokes do not separate sufficiently to identify more cancelled letters.
+P05. The spot below the brace could be a pen touch or the beginning of Λ, as defined in the diagram. Both remain in the reading, with the shape visible in P05_c01 first.
+P13. A strike and an insertion leader are possible on the group picture. P13_c01 separates the leader from the word and shows the remaining heavy strokes following its letters.
+The seen rows were serialized again from their original, pre-comparison values to preserve the diagram's literal quotation marks in the packet's tab-separated format.

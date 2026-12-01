@@ -1,0 +1,2 @@
+At P04 the original block is canceled as a whole. Its reading retains the flattened ending and the word before unique as open. In P06 a later cancellation leaves no separate brace after 1, although the quotient farther down has braces.
+The line drawings and vertex labels belong to one figure. At P17 a lettered reading appends a verbal description of the same figure. The visible calculation ends after the final parenthesis.
