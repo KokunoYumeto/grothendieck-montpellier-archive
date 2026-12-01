@@ -1,0 +1,1 @@
+P04 has two heavy horizontals on a lighter left join. Equality fits the quotient definition; the middle trace prevents treating it as certainly two separate bars. P03 has an independent cancellation across the whole relation.

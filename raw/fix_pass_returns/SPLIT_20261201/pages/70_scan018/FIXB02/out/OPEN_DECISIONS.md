@@ -1,0 +1,1 @@
+P11. A second stroke touches the first Σ at its upper left; either retracing or a bar is possible there. Only that occurrence is left open. P16. The construction and the surviving strokes establish the matrix action. Retain uncertainty on the small blots and overwritten size label.

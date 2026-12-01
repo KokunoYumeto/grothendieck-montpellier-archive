@@ -1,0 +1,1 @@
+The adjacent vertical pairs between the two descriptions in P03 are set as identification bars. The printed closing parenthesis after the first L has no independently visible opener. The cap was reached after isolating the second translated factor, the denominator and the product.

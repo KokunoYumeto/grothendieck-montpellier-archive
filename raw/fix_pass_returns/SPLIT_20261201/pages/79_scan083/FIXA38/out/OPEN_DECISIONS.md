@@ -1,0 +1,2 @@
+The current scope retains ten substantive IDs. Observations from the first pass were filtered to those IDs. Group pictures G02 and G03 were regenerated. Crops made before the change remain in the chronological record.
+The right margin of (23) is clearest in the separate full-resolution crop. The dense cancellation admits x+y, with y the clearest letter. In the marginal partial law the sign between the operands remains open.

@@ -1,0 +1,1 @@
+P18 is on the oblique left edge of G02, below the note shown in M01. P02 has two loops beneath the final G but no separate crossing-out stroke. The final letter is transcribed, with the underlying loops documented here.

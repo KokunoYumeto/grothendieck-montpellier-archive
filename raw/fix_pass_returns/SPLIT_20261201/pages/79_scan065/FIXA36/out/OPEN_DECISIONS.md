@@ -1,0 +1,1 @@
+P02 uses the outer G and records the superposed Pi in the observation. No cancellation stroke separates them. P09, P20 and P27 use their original replacement boundaries so that the graph, prose and face display each occur once. P16 and P22 distinguish dots from longer strokes even where both denote classes.

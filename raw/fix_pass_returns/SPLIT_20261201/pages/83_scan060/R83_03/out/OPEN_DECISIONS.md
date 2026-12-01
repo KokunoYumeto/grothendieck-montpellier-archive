@@ -1,0 +1,2 @@
+- For P01 and P03 I read the two crossing lines separately. The loops and descenders from the intervening « qu’elles forment » reach through them, but the crossing lines travel on different baselines. I placed the recoverable « façon » in the upper cancellation and confined the lower cancellation to the single surviving word group.
+- At P07 the range spans several manuscript lines. The higher insertion and the long cancellation were disambiguated on the two closer pictures while retaining the existing formula and its placement in the struck text.

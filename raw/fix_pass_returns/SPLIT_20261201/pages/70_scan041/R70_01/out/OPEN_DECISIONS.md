@@ -1,0 +1,4 @@
+- P12. The thin descender crosses the darker blue word, and no independent second word is clear before la. I retained dont as the doubtful underlying reading.
+- P14. The fused article ending permits la or le. The inserted carte favours la. The uncertainty remains because the article and the insertion could come from separate stages of revision.
+- P01, P10, P20 and P30. I kept the supplied mathematical signs and indices. The adjacent clear minus and plus have different stroke counts. Both G forms at P20 have continuous basal hooks, like those on scan 40.
+- Checkpoint timing. The last-call instruction names both series scripts, while the timing instruction permits a checkpoint save only at each 45-minute boundary. I used the 45-minute boundary for the checkpoint script and the verified page completion condition for the final script.

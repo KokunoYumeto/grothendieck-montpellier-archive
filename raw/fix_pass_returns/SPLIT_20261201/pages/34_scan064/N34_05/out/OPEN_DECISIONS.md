@@ -1,0 +1,2 @@
+P03. One line meeting the X can belong either to the formula or the g on the line above. P03_c02 shows the entire g descender. The separate lower line is the insertion leader and its upturn supplies no independent comma. The index is left open without a bar.
+P03, P05 and P10. All three have a short first limb and longer descending right limb. In P03 the return is looped against the insertion rule. In P05 and P10 the tail stays free, as in 63 P31. There is no secure basis for assigning two different letters to this point.

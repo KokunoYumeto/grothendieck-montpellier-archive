@@ -1,0 +1,3 @@
+- The P06 close-up captured cohomologie on the next line. I identified the actual place after the parenthesis in G02 and used that picture for histoire.
+- In the bottom line of G01 the raised sign on B has several intersecting strokes, while the raised sign on A in c03 is a joined loop with a diagonal. I recorded the difference and retained the inherited notation in the separate display.
+- At P01 I could distinguish the Lie subscript and the extent of the cancellation. The strokes inside the cancellation leave the quantifier uncertain, and the displayed notation stays as given.

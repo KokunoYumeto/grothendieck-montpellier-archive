@@ -1,0 +1,3 @@
+- P02 is formula-only. Both layers remain as supplied despite the overwriting at the circled sign. The visual keeps the numerator and replacement in their separate lines.
+- P14: The first dark pass crosses the l and the adjacent small loop. The q descender and terminal raised dot sit to the right, making qui a separate surviving word. Keep the quotation form already used in the original prose.
+- The head, diagram surroundings and bottom margins outside generated bands were checked against the supplied scan. The decisions on listed places use the packet images. The uncertain wording after the bottom-left Attention is not clear enough to change.

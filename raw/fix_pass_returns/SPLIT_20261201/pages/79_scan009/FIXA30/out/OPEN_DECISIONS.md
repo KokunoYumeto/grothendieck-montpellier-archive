@@ -1,0 +1,5 @@
+P04. The first relation has two short upright stubs on its upper horizontal, with white space above the intact lower rule. The mathematics calls for equality. The stubs could be earlier ink or contribute to a composite sign. The relation stays open.
+P07. The undulating stroke starts beneath the i of Pic and ends immediately before the zero. The ulem command \uwave gives its extent.
+P11. A lowercase f and a capital A occupy the same position, without a separate cancelling line. Standard \rlap superposes them. The dark crossbar belongs to the A; ink sequence is less secure.
+P12. The two definitions share an alignment and a single number at the left of the first row. Standard \llap retains the number there.
+P18–P20. The outlines and sloped writing place the three notes in order: the oval pointing at Pic, the proposal beside (19), and the characteristic assumption beside the fixed edge. M02 and M03 both frame the last note. Crops on the page and G04 supplied the middle one. The body word soit crosses the sentence in the last note; the overlap leaves its wording open.

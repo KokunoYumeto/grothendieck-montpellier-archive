@@ -1,0 +1,1 @@
+P08 occupies the old A immediately before the retained B. The scan shows B written over A with a shared upright, without an independent strike. The reading uses the existing B and the ink record preserves the old shape.

@@ -1,0 +1,2 @@
+- P12. The two forms of Σ in P12_c01 have top strokes attached at the corner, unlike the detached bar on scan 17 in P15_c02. Scan 18's opening lines also place the upper strokes close to the sign. I kept the supplied bars in the equation under the instruction to preserve mathematics.
+- P16. The short heavy stroke near the left parenthesis has several overlying paths, and the lighter matrix entries survive around it. I retained the supplied matrix and its doubts as mathematical notation.

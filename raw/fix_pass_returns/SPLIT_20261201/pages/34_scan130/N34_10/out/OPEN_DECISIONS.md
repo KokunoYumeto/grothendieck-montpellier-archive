@@ -1,0 +1,2 @@
+P01. The first span ends before the superscribed title. Inserting a complete second heading there would duplicate the titles already present; the dense initial cancellation is preserved with the existing doubt in its own span.
+P06. The full oval note already occupies this place. Its upper short rule over a hooked letter after pourra is the abbreviated même, transcribed as a barred roman m. The final strokes of the opening verb do not securely distinguish Laissons from Laisser.

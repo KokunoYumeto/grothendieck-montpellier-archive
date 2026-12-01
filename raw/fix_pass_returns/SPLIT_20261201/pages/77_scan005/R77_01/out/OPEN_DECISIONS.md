@@ -1,0 +1,5 @@
+# Decisions left open
+
+- P06–P08 and P13. The automatic locations on G02 include the preceding condition as well as crossed C lines. G03 contains two nearby H/h groups. The relevant location for P13 is the h sequence beneath the D line, between pts orth. à and i.e.; the high H₁ ∩ H₂ is the insertion in the line above. The shorter stroke details for that insertion in seen.tsv apply to that neighbour. The mathematical fragments of the base remain as set.
+- P29. M01 covers the left Hyp annotations, so the first pass there describes those strokes. The relevant first NB is on the right in G01. I used the G01 close-up on that note and edited the legible prose there, keeping the left notes as separately placed by the base.
+- The comparison for P20 used the clearly slashed relations in G02 B and G05 near l’ordre de as controls; the cancelled blue relation does not expose a comparably independent diagonal. The formula keeps its prior doubt. For P08 the compressed t forms were compared with the larger chaque in G02 B and the fibre wording at the bottom of G04. Unpictured intervals were checked in the provided page preview.

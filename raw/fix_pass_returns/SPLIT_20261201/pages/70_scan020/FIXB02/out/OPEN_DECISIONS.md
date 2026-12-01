@@ -1,0 +1,1 @@
+The dark mark after n obscures the old upper bound. In the product calculation the overwritten leading variable, overlapping opening sign and rightmost symbols cannot all be recovered. The argument squeezed against the edge in Gₚ admits x₁ or α₁.

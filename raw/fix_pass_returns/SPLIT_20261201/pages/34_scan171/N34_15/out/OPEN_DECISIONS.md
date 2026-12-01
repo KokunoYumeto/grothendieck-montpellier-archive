@@ -1,0 +1,2 @@
+P01. The first sight row identifies the detached X labels. The alternatives also span the neighbouring diagram, so the final row includes the three primed rows visible in G01. The sheet-wide diagonal cancellations are represented on the labels. The underline starts under the end of the n, as shown by P01_c04.
+P05. The listed word is a TikZ coordinate in the transcription of the loop, which lies above the nominal picture. The manuscript supplies the curve but no coordinates. Keeping the drawing's local origin at (0,0) preserves its visible shape.

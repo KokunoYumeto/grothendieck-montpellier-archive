@@ -1,0 +1,2 @@
+The page becomes upright after a half turn. The numbered margins are identified from the exposed readings; the initial observations describe nearby unnumbered text. P05 is the bottom marginal line on the full group picture. Its second relation remains open at the allotted resolution.
+The two notation choices for the directed edge are interpreted as the single arrow visible above A with its low zero. The two outside lifted-Z columns must be retained in the group diagram.

@@ -1,0 +1,1 @@
+The horizontally written runs in (30) are transcribed as strokes. The overwritten argument letters are recorded in the supplied correction notation. The final right parenthesis of (29) is absent after the tensor exponent.

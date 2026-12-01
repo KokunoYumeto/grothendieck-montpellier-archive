@@ -1,0 +1,3 @@
+P12_c04 shows the cancellation ending at G(∞), before dans Γ on the original baseline. The written-in Γ′ invariant replaces just the struck stretch. A separate struck word after the parenthesis remains uncertain.
+
+Final word-count check. Only the wording of the blind ink descriptions was shortened to twelve words. The LaTeX readings, signs and IDs stayed as recorded before the alternatives were opened. Original seen.tsv SHA-256 7f906131d304d2919a3a31a6e78a587dc912e22ff39c5b6e6fde71c2b6eaf373. P02 originally read “Both H raised stars; small upper infinity beside U; slash H, right H.” P12 originally read “Cancelled l'image de G with parenthesized loops; higher primed gamma, invariant; final cancellation.”.

@@ -1,0 +1,4 @@
+P04/P10. Use \ooalign in a math atom for letters drawn over each other. In the box there is only one legible pair of parentheses after the named form; keep the two possible extents of the hatching.
+P06. Use the marked m shown by CS09. P13. The ink looks like the beginning of a mathematical evaluation abandoned before the bases, including the end of an equals sign.
+P14. The tiny parallel strokes are between the determinant expressions and their names above. Use nested \overset to preserve the layout. The adjacent unprimed second character lies outside the insertion's replacement span.
+P15. Retain the uncertain initial group inside the cancellation. P17. A point above and right of the inner t is isolated. It could be a pen touch or a compressed prime, and the factorization uses an unmarked t.

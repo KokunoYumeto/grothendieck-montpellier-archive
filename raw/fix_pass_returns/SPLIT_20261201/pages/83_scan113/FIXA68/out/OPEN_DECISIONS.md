@@ -1,0 +1,1 @@
+P04 and P05 each have an alternative that includes both arrows. The two places contain one exchange each. P15 begins after the separately listed P14, so the pair is not duplicated. The lower angular digit beside A is retained.

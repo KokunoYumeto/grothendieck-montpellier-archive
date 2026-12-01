@@ -1,0 +1,1 @@
+The right-hand note beside the isomorphisms belongs to P31. Its brushlike line over I is separate from the top serif. P10 has overwriting with no independent cancellation stroke. At P29 the extra ink appears to have index I; the composite already has the displayed source without that factor.

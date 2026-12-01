@@ -1,0 +1,1 @@
+P06 is already enclosed by the prose parenthesis in the base. The local formula omits any additional parentheses. The dark sign has a clear horizontal component; the zero-coefficient specialization favours a retraced minus.

@@ -1,0 +1,2 @@
+- The theta stems are compared on their own strokes in G02–G04. G02 has a relatively upright oval after the existential sign, while the two in G03 are rounder and the one in G04 is flatter with a longer cross-stroke. The existing mathematical readings carry through the wording pass.
+- The margin's three long slanting strokes run beside the bracketed addition. The separate double stroke at the bottom runs under Oui, as shown in the margin close-up.

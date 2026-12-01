@@ -1,0 +1,1 @@
+P03 and P20 use the standard LaTeX command \rlap for two marks occupying one position, without a cancellation stroke. P20 replaces only the earlier B portion; the A follows outside the replacement. P18 uses an overlined upright m for the handwritten abbreviation of même.

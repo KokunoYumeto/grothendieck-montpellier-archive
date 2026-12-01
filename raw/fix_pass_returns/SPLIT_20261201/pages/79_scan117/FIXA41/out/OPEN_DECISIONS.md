@@ -1,0 +1,2 @@
+P07. The flat word before transitif stands on the line. The middle letters cannot be separated. The proposed adverb is tentative.
+P12, P13 and P14. Standard LaTeX overlap records overwritten letters where no free-standing cancellation is visible. The final forms are read from their complete strokes. For the abandoned line, the ordered pair supplies the reason for taking the raised-square S as the later form.

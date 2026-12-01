@@ -1,0 +1,1 @@
+P17. The subscript-like form at F could also be taken for a single 3. Its upper loop closes like zero and the lower stroke drops below the index line like a comma. The immediately preceding face family is F-zero.

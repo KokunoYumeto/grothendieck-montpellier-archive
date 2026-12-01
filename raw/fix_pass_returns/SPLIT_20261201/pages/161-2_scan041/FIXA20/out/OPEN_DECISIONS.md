@@ -1,0 +1,1 @@
+The manuscript passage is inverted relative to the page number. I inspected the band and the three original close-ups at their saved sizes, then viewed the same pixels rotated through 180 degrees in memory. All returned crops retain the packet orientation.

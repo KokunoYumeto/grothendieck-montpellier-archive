@@ -1,0 +1,1 @@
+P08. Diagonal overwriting obscures the first cancelled group, while savoir and the replacement are legible. P20. The polygon subscript has the shape of a short r or one-sided plus; the expected infinity loops are absent. The lower loop of the group name may belong to G or to a separate character. P21. Retain the uncertainty in the overwritten equation number.

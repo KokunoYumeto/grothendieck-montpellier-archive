@@ -1,0 +1,3 @@
+- The label for P12 says the note is absent, while the actual span is the existing left note. The left close-up confirms its abbreviation and the right close-up shows the other note as a separate block. I retained the left note once.
+- The crossed ring in the struck P03 parenthesis has no clearly separate following numeral. The options alter the display itself; I retained the original formula with its existing doubt and recorded the visual observation.
+- At P06 the short word before the cancellation and the letter bodies crossed by the bar remain hard to separate. I retained the original doubtful word and the original cancelled text under the one-close-up rule.

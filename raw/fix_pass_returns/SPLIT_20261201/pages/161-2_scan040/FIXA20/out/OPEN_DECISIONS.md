@@ -1,0 +1,4 @@
+P04 and P32. The bare f and the direction from A down to the projectors have been preserved despite their types in the neighbouring formulas.
+P24. The short lower gloss belongs to X-irr. It is returned once at the offset reserved for the gloss.
+P38–P46. The note reads in part « si on prenait les connexes … produits finis — y compris pour l'ens. d'indices 0 ». P45 covers only an exponent in the earlier text. An empty TeX group suppresses the unsupported exponent while keeping its inline math delimiters valid. The fixed words « mais », « nécess » and the following « O.K. » extend outside the listed spans; reconciliation of the running words is needed. The uncertain words are marked individually.
+P50. The proposed marginal paragraph is already represented by P15–P17. No second copy was added.

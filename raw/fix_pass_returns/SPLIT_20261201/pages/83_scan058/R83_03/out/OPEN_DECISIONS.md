@@ -1,0 +1,2 @@
+- For P14 I recorded the cancellation in the listed span and the following word in `extra.tsv`, because the base attaches its preposition to the next formula outside the span. The formula itself remains as supplied.
+- The first sequence’s larger arrowheads, the small end ticks in the second, and the longer headed stroke in G02 were compared separately. On the first line the circle visibly rises to the right of I. The displayed formulas preserve the base marks and doubts.

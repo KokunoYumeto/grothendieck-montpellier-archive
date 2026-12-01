@@ -1,0 +1,1 @@
+The fragment supplied for P10 starts inside the tikzcd environment. Its surrounding commands are retained once. The above-line group at P03 and the two short groups at P07 have indistinct layers. P17 ends with an isolated square; the bracket has no written second condition to supply.

@@ -1,0 +1,118 @@
+# How the run worked: FIXA37_79_080
+
+Model and effort: GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run FIXA37_79_080
+
+Page: cote 79, scan 80. Written by tools/done.py from out/progress.log, 2026-12-01 15:46:30 UTC.
+
+## Pictures
+
+| step | pictures |
+|---|---|
+| given | page.jpg |
+| step 1, cut by places.py | 26 place pictures, 0 `_his` pictures |
+| step 2, cut with crop.py | 63 |
+| steps 3 and 4, cut with crop.py | 5 |
+| crops refused (the page's crops used up) | 0 |
+
+## Places
+
+26 places listed.
+
+| by choice | places |
+|---|---|
+| a letter | 20 |
+| mine | 4 |
+| open | 2 |
+
+| decided by | places |
+|---|---|
+| INK | 4 |
+| PAGE | 2 |
+| SENSE | 1 |
+| SKELETON | 1 |
+| STROKE | 18 |
+
+| confidence | places |
+|---|---|
+| high | 20 |
+| medium | 6 |
+
+Flags (out/flags.tsv): 2.
+
+## The log
+
+```
+2026-12-01 15:28:58 UTC  PLACES  places=26 pictures=6 his=0 placed_by_map=24
+2026-12-01 15:29:24 UTC  CROP  P02 P02_c01.jpg scan_box=448,413,629,511 size=700x379
+2026-12-01 15:29:24 UTC  CROP  P03 P03_c01.jpg scan_box=1518,401,1647,496 size=700x516
+2026-12-01 15:29:24 UTC  CROP  P04 P04_c01.jpg scan_box=219,494,419,579 size=700x298 on=page.jpg
+2026-12-01 15:29:24 UTC  CROP  P05 P05_c01.jpg scan_box=301,533,384,612 size=700x666
+2026-12-01 15:29:24 UTC  CROP  P06 P06_c01.jpg scan_box=1071,587,1157,658 size=700x578
+2026-12-01 15:29:24 UTC  CROP  P07 P07_c01.jpg scan_box=1280,564,1367,671 size=569x700
+2026-12-01 15:29:24 UTC  CROP  P08 P08_c01.jpg scan_box=1401,675,1637,770 size=700x282
+2026-12-01 15:29:24 UTC  CROP  P09 P09_c01.jpg scan_box=511,811,761,903 size=700x258
+2026-12-01 15:29:24 UTC  CROP  P10 P10_c01.jpg scan_box=514,1089,694,1187 size=700x381
+2026-12-01 15:29:24 UTC  CROP  P10 P10_c02.jpg scan_box=1113,1054,1351,1142 size=700x259
+2026-12-01 15:29:24 UTC  CROP  P11 P11_c01.jpg scan_box=290,1172,717,1298 size=700x207
+2026-12-01 15:29:24 UTC  CROP  P11 P11_c02.jpg scan_box=740,1174,943,1280 size=700x366
+2026-12-01 15:29:24 UTC  CROP  P11 P11_c03.jpg scan_box=245,1296,643,1419 size=700x216
+2026-12-01 15:29:24 UTC  CROP  P11 P11_c04.jpg scan_box=910,1270,1230,1385 size=700x252
+2026-12-01 15:29:24 UTC  CROP  P11 P11_c05.jpg scan_box=723,1315,834,1386 size=700x448
+2026-12-01 15:29:24 UTC  CROP  P11 P11_c06.jpg scan_box=745,1400,1468,1505 size=700x102
+2026-12-01 15:29:24 UTC  CROP  P12 P12_c01.jpg scan_box=279,1504,978,1601 size=700x97
+2026-12-01 15:29:24 UTC  CROP  P13 P13_c01.jpg scan_box=790,1646,909,1736 size=700x529
+2026-12-01 15:29:25 UTC  CROP  P14 P14_c01.jpg scan_box=531,1559,1155,1680 size=700x136
+2026-12-01 15:29:43 UTC  CROP  P04 P04_c02.jpg scan_box=171,470,427,602 size=700x361 on=page.jpg
+2026-12-01 15:29:43 UTC  CROP  P10 P10_c03.jpg scan_box=395,1083,690,1185 size=700x242
+2026-12-01 15:29:43 UTC  CROP  P11 P11_c07.jpg scan_box=921,1286,1242,1383 size=700x212
+2026-12-01 15:29:43 UTC  CROP  P12 P12_c02.jpg scan_box=402,1662,759,1757 size=700x186
+2026-12-01 15:29:43 UTC  CROP  P14 P14_c02.jpg scan_box=549,1571,872,1662 size=700x197
+2026-12-01 15:29:43 UTC  CROP  P15 P15_c01.jpg scan_box=414,1756,504,1840 size=700x653
+2026-12-01 15:29:43 UTC  CROP  P16 P16_c01.jpg scan_box=626,1734,749,1839 size=700x598
+2026-12-01 15:29:43 UTC  CROP  P17 P17_c01.jpg scan_box=1033,1700,1142,1826 size=606x700
+2026-12-01 15:29:43 UTC  CROP  P18 P18_c01.jpg scan_box=544,1830,917,1949 size=700x223
+2026-12-01 15:29:43 UTC  CROP  P18 P18_c02.jpg scan_box=263,1860,384,1955 size=700x550
+2026-12-01 15:29:43 UTC  CROP  P19 P19_c01.jpg scan_box=465,1963,560,2054 size=700x671
+2026-12-01 15:29:43 UTC  CROP  P21 P21_c01.jpg scan_box=639,2032,793,2142 size=700x500
+2026-12-01 15:29:43 UTC  CROP  P21 P21_c02.jpg scan_box=760,2032,950,2143 size=700x409
+2026-12-01 15:29:43 UTC  CROP  P22 P22_c01.jpg scan_box=1331,2001,1466,2112 size=700x576
+2026-12-01 15:29:43 UTC  CROP  P24 P24_c01.jpg scan_box=557,2131,727,2226 size=700x391
+2026-12-01 15:29:43 UTC  CROP  P25 P25_c01.jpg scan_box=1276,2120,1486,2208 size=700x293
+2026-12-01 15:29:43 UTC  CROP  P26 P26_c01.jpg scan_box=326,2230,442,2335 size=700x634
+2026-12-01 15:29:43 UTC  CROP  P28 P28_c01.jpg scan_box=965,2216,1070,2301 size=700x567
+2026-12-01 15:29:44 UTC  CROP  P28 P28_c02.jpg scan_box=1047,2199,1326,2280 size=700x203
+2026-12-01 15:29:44 UTC  CROP  P29 P29_c01.jpg scan_box=34,367,257,524 size=700x493
+2026-12-01 15:29:44 UTC  CROP  P29 P29_c02.jpg scan_box=37,258,252,409 size=700x492
+2026-12-01 15:29:44 UTC  CROP  P30 P30_c01.jpg scan_box=23,2053,413,2194 size=700x253
+2026-12-01 15:29:44 UTC  CROP  P30 P30_c02.jpg scan_box=24,2154,514,2314 size=700x229
+2026-12-01 15:29:44 UTC  CROP  P29 P29_c03.jpg scan_box=67,495,249,560 size=700x250
+2026-12-01 15:30:05 UTC  CROP  P21 P21_c03.jpg scan_box=448,2034,626,2192 size=700x621
+2026-12-01 15:30:05 UTC  CROP  P21 P21_c04.jpg scan_box=525,2046,657,2153 size=700x567
+2026-12-01 15:30:05 UTC  CROP  P21 P21_c05.jpg scan_box=335,2072,552,2149 size=700x248
+2026-12-01 15:30:05 UTC  CROP  P11 P11_c08.jpg scan_box=928,1282,1102,1387 size=700x422
+2026-12-01 15:30:05 UTC  CROP  P11 P11_c09.jpg scan_box=519,1283,639,1415 size=636x700
+2026-12-01 15:30:05 UTC  CROP  P08 P08_c02.jpg scan_box=1544,667,1635,769 size=625x700
+2026-12-01 15:30:05 UTC  CROP  P28 P28_c03.jpg scan_box=1045,2167,1309,2260 size=700x247
+2026-12-01 15:30:05 UTC  CROP  P28 P28_c04.jpg scan_box=1137,2161,1299,2253 size=700x398
+2026-12-01 15:30:05 UTC  CROP  P30 P30_c03.jpg scan_box=3,2090,623,2354 size=700x298 on=page.jpg
+2026-12-01 15:30:05 UTC  CROP  P30 P30_c04.jpg scan_box=3,2026,579,2202 size=700x214 on=page.jpg
+2026-12-01 15:30:05 UTC  CROP  P14 P14_c03.jpg scan_box=600,1571,821,1649 size=700x247
+2026-12-01 15:30:05 UTC  CROP  P29 P29_c04.jpg scan_box=15,327,263,547 size=700x621 on=page.jpg
+2026-12-01 15:30:24 UTC  CROP  P21 P21_c06.jpg scan_box=336,2022,518,2167 size=700x558
+2026-12-01 15:30:24 UTC  CROP  P11 P11_c10.jpg scan_box=920,1311,1035,1385 size=700x450
+2026-12-01 15:30:24 UTC  CROP  P11 P11_c11.jpg scan_box=750,1409,852,1490 size=700x556
+2026-12-01 15:30:24 UTC  CROP  P29 P29_c05.jpg scan_box=159,377,255,493 size=579x700
+2026-12-01 15:30:24 UTC  CROP  P08 P08_c03.jpg scan_box=1405,668,1593,769 size=700x376
+2026-12-01 15:30:24 UTC  CROP  P30 P30_c05.jpg scan_box=23,2138,403,2254 size=700x214 on=page.jpg
+2026-12-01 15:30:24 UTC  CROP  P30 P30_c06.jpg scan_box=27,2202,431,2326 size=700x215 on=page.jpg
+2026-12-01 15:30:24 UTC  CROP  P28 P28_c05.jpg scan_box=1179,2152,1347,2269 size=700x488
+2026-12-01 15:31:04 UTC  READINGS  places=26 letters=41 seen_sha256=9676101786699a8a984a301ebdf41e50c24da7b85d8d371b6cf780ba96315058
+2026-12-01 15:31:55 UTC  CROP  P28 P28_c06.jpg scan_box=1194,2179,1329,2266 size=700x451
+2026-12-01 15:31:55 UTC  CROP  P11 P11_c12.jpg scan_box=936,1312,1002,1382 size=660x700
+2026-12-01 15:31:55 UTC  CROP  P21 P21_c07.jpg scan_box=328,2069,391,2154 size=519x700
+2026-12-01 15:31:55 UTC  CROP  P30 P30_c07.jpg scan_box=23,2106,503,2238 size=700x192 on=page.jpg
+2026-12-01 15:31:55 UTC  CROP  P11 P11_c13.jpg scan_box=1046,1288,1118,1373 size=593x700
+2026-12-01 15:33:11 UTC  APPLY  places=26 changed=7 page_sha256=b2eee53b7616d9e04bbe2458e91acfa1b15fcd6f91c9f6475df143136e4db9f2 answers_sha256=0f2d299176f14acb8fc52add3e9f3eec54464a13abc78b332aa4f9669c8c1f4d unknown_commands=0
+2026-12-01 15:33:25 UTC  DONE  all conditions hold
+2026-12-01 15:46:30 UTC  DONE  all conditions hold
+```

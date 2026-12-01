@@ -1,0 +1,2 @@
+At P03 the two ideal initials both have leftward feet, but only the first joins its parenthesis. The script J and I readings are left open.
+At P14 and P16 the same unusual crossed character names the fibre. Its diagonals can be read as a doubled X or as a V laid over Sigma. Neither picture distinguishes two writing stages or shows a distinct cancellation. The standard LaTeX command \rlap superposes the two forms in the second alternative. The horizontal ends are kept with the character.

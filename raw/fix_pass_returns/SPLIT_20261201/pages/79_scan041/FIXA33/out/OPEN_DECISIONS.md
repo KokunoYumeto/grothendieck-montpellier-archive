@@ -1,0 +1,5 @@
+P05. A single angular outline survives the retracing. The pair of strokes in M on this page is different. The former state of this small patch cannot be recovered.
+P07 and P08. An S occupies the same letter space as an identifiable P, with no independent cancellation line. Standard TeX \rlap places the P in that position and lets the S print over it. In P10 the P is clear but the smaller underlying trace cannot be named.
+P13. The small s-shaped index on tr has no paired specimen in that size to establish case. The relation has a long tapered shaft with a small thickening on the right, and identifies the source with the target in that order.
+P16. A second low word was crossed through after alors. The surviving loops allow « avec » but the end cannot be recovered with confidence.
+P17. The last three lines slope up through the main text. Turning the same crop to follow the marginal baseline shows that the apparent extra letters after « les » run instead with the word « respecte » in the body.

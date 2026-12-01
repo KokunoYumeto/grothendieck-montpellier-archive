@@ -1,0 +1,1 @@
+- The separate stroke across `tout` before P14 ends at the edge of that word. The P14 span starts after the existing formula `$x\in E$`; the replacement therefore covers the canceled words after that formula. I recorded the preceding cancellation here because `extra.tsv` is for changes of words.

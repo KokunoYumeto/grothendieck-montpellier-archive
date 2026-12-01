@@ -1,0 +1,1 @@
+P11 uses a rotated isomorphism between vertically stacked tensor products. P12 writes Γ and V as separate signs. The work list was regenerated under the substantive-place instructions before the blind observations were written.

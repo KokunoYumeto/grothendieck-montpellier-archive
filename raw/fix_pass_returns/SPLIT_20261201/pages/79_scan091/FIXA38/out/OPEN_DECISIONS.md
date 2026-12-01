@@ -1,0 +1,2 @@
+P01. The isolated wavy mark left of M may be an abandoned brace. No separate striking stroke can be distinguished there. The hook between the two F symbols has a short internal line. The precise relation remains open.
+P02. In (46) the stroke traverses the end of the pair and stops before id. The surviving notation is incomplete. Its intended source is a half-symplectic pair modulo the scalar symmetry. The written source and the interpretation are kept separate.

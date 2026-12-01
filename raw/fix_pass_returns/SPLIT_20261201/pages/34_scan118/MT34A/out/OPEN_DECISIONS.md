@@ -1,0 +1,1 @@
+P13 contains two local cancellations inside the cancelled remark. The small blot between the section number and a) and the short word after the first bound could not be fully recovered. P14 ends at un in the manuscript.

@@ -1,0 +1,1 @@
+P17 retains the doubt about a detached arch on the revised S. The set identified by the quotient is the set of sign classes. P28 uses an insertion inside the math delimiters already supplied by the unchanged stretch. P31 starts in G03 and continues in M02.

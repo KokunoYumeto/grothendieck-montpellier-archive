@@ -1,0 +1,2 @@
+- G01 and G02 cover the disputed lines. The remainder was checked on the supplied page view, with two spare cuts for the opening and closing prose. Where the locator view did not resolve an ending or an accent, the existing reading was retained.
+- The repeated colon/à distinction was checked on the two signs present here: the terminal sign in P06 is blunter under the strike than the sign in P10. Both have a detached upper stroke and a lower stroke with oblique extent.

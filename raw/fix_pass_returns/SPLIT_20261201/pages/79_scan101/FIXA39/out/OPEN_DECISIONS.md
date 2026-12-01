@@ -1,0 +1,2 @@
+In (69) membership is below e and opens downwards. Rotating the horizontal membership sign by −90 degrees preserves this order and shape. A zero-width \rlap retains visibly superposed older letters in (69) and the next declaration; the crossed letters have their own \deleted spans.
+The cancellation from “Or considérons” to the last Et is continuous across the separate source spans. Its three pieces use the existing page divisions. The detached dot over the first P in both occurrences admits two attachments and is retained in each.

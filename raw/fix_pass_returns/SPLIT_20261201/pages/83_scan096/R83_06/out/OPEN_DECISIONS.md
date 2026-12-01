@@ -1,0 +1,3 @@
+- P15: The lettered reading with dans also fixes the contents of the preceding crossed formula to a single option. The prose is corrected while the base's mathematical doubt is retained.
+- P20–P22: Several diagonal strokes cross the block in addition to horizontal strikes through individual wording. At the bottom the line between the two 1s has a slight turn at the right. The ordinary minus strokes above are shorter and blunt. The correspondence notation in the mathematical span is retained.
+- P26: The proposed unreadable margin is the slanted note already present on the page. The two close-ups show faux with its double stroke and parts of the continuation. The empty insertion slot leaves the existing margin in place.

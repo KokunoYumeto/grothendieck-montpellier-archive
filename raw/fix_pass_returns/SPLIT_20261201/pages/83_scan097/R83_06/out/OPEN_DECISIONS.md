@@ -1,0 +1,2 @@
+- P09: The pale arcs lie beneath the two darker symbols. The two lettered readings also differ on the surrounding display and mathematical tokens. The existing display is retained.
+- P14: The heavy line appears to overlap the first article. The number of underlying humps stays uncertain, so the existing struck doubt is retained.

@@ -1,0 +1,3 @@
+- P02. The pale curl at the edge of Un meets the stroke that cancels the next word. There is too little separation to add a final e to the article outside the listed place.
+- P12 and P14. G04 has a tiny headed i-link and a fuller terminal head after checked L. P25_c02 shows a clear hooked arrow. The sequence strokes in G05 vary from a thickened tip to a small downturn. The checks above L in G04 and above B in G05 are open, while both raised marks on L in G05 are compact, with projecting strokes, and look like stars. The frozen base formula keeps its previous notation and doubt.
+- P25. The relative positions of the pale loop and stem under the diagonal do not settle the crossed formula. CS07’s isolated-letter comparison did not recover the cancelled form.

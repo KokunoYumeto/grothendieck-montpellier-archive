@@ -1,0 +1,1 @@
+The annotation next to the third descending arrow is encoded in the diagram; P21 supplies no second marginal copy. The pale 88 is the sheet number. P18 uses \rlap for the peaked letter underneath Z. P19 records the numerator as open because its cross-stroke is visible.

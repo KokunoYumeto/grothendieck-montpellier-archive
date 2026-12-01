@@ -1,0 +1,1 @@
+The three occurrences of the witness after the existential sign differ in height and retracing. Each occurrence retains its own case assessment. The small crossed sign in the first paragraph is compared separately with the x in Tr(xy).

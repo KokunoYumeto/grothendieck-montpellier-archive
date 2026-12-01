@@ -1,0 +1,1 @@
+The visually identifiable sign for même is written as barred roman m even where the surrounding French is irregular. The surviving equations retain the distinct alphabets of 𝔷, Z and the long-tailed group G.

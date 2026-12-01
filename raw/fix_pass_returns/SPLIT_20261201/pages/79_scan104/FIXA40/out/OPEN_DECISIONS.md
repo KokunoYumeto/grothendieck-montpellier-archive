@@ -1,0 +1,1 @@
+The overwritten letter after the equivalence in (9) is represented beneath a. The lower hook allows f, but its original outline is obscured. I used the packet’s existing stacked notation to distinguish this from the actual strike through mutuellement.

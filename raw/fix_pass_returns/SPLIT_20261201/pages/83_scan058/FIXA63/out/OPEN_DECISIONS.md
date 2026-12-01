@@ -1,0 +1,1 @@
+P15 has a curved superscript touching the parenthesis. At P16 the second cap lacks a definite arrow tip. Both ambiguities are kept locally. The almost headless line after the lower kernel is a map by its function in the extension.

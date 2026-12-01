@@ -1,0 +1,4 @@
+- P03. The first marking under régulière joins the letter g. The same attached flourish recurs in G02 in représentation régulière. I changed the first inside its listed place. The second is outside that place, and the instructions limit extra.tsv to differences in wording.
+- P03. The rule before correspondant crosses a distinct opening curve and a word with an uncertain end. I kept the original word doubtful. The closing end of that curve has no independent visible stroke.
+- P12. The end of the small annotation resembles a barred m. The crossing and leader obscure whether its upper stroke belongs to the word, so I kept the supplied doubtful wording, including the addition, and the supplied formula.
+- P14. The generated close-up covers the nearby interlinear annotation. I used the G04 line named in the decision for the later occurrence of engendré.

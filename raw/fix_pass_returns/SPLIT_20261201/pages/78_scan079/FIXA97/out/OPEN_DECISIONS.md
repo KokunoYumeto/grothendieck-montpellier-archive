@@ -1,0 +1,1 @@
+P02. Preserve the mark partway along the middle arrow and the ambiguous curved stroke after E. The diagram does not identify a mathematical operation at either spot. P06 and P12. The visible reference and tag are 4 and 8. Lighter traces of earlier digits remain underneath. P06 refers to the induced maps; the incident frame itself is displayed at (3).

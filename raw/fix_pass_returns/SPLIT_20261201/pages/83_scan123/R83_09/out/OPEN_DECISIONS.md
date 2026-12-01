@@ -1,0 +1,3 @@
+- G01/P01 gives two renderings of a formula without accompanying prose. The packet reserves formulas for the mathematics run, so retain the base formula and record its observable marks.
+- The lower body and parts of the slanted margins lie outside the generated bands. Use the supplied scan for the whole-page prose check, and use only packet-tool pictures and close-ups to decide the listed places.
+- P07: The isolated curl between Pour and ceci could be mistaken for part of a word or cancellation. It is separate from the word skeletons on G02/P07_c01. Retain the prose Pour ceci without adding a letter for the curl.

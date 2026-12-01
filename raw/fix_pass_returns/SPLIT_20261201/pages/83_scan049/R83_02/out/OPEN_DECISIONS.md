@@ -1,0 +1,4 @@
+- P03. The darker relation sign runs across the lighter two-letter pronoun, which is transcribed as cancelled. The formula itself stays in the source notation.
+- P15 and P17. The uncrossed P in G03 and P with lowered 2 in G04 both repeat the stem and broad crossing bowl seen under the cancellation. The rounded argument of R in G03 and the oval in P19 differ from the two distinct diagonal strokes of the x before the map. Retain the supplied mathematical notation and open marks in their formula spans.
+- P19. The thickened crossing has the same location as the loop, and the thin line stops nearby. The word elle cannot account for this shape. The status of the a stays open.
+- Checkpoint timing. The close of the run falls before the first 45-minute checkpoint. The timed checkpoint rule takes precedence over the closing note's reference to running the checkpoint script.

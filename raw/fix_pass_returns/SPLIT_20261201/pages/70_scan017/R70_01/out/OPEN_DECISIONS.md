@@ -1,0 +1,3 @@
+- P01 and P15. I left the supplied notation in place. In G01 the exchange underline continues below the start of the second x; P15_c01 and P15_c02 show short top strokes over the first and far-right sums. The central sum in G05 has no comparably separate upper stroke.
+- P03. The final low vertical after i+ in P03_c02 reads 1, like the unlooped digit immediately after the equals sign and unlike the round zero in the preceding line. I kept the supplied index with its doubt according to the instruction to preserve mathematics.
+- P07. The upper rule leaves a dotted tall group and the que descender. I retained the supplied doubtful words under the cancellation and resolved the separate uncancelled exprimant.

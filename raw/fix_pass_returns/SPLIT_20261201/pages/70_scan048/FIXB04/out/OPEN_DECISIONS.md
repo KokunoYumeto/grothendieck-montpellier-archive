@@ -1,0 +1,4 @@
+P02. The projection is clear. The overwritten word after its full stop has several loops in the same blue ink. A cancelled Ce and a second attempt at Les are possible. There is no clean separating stroke across the whole initial.
+P07. The letter after “la i-composante est” is a looped f even in the image geometry. The next line gives E_i as the lower member of the pair. The manuscript spelling stays in the page.
+P09. The extra low mark is certain. Its form admits a cramped e or 2; it might also be an abandoned start of the inclusion written above it. There is no distinct through-stroke to justify marking a definite deletion.
+P15. The bar is distinct from the top of E. Only the dot belonging to the final i follows the slash and V. Neither a final stop nor the suggested later headings can be seen on this sheet.

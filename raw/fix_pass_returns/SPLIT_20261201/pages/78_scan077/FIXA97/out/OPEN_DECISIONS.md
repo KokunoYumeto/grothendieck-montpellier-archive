@@ -1,0 +1,1 @@
+P14. The extra lower loop could be part of G or a zero next to its subscript 1. No distinct comma is visible. The dark cancelled sign before σ₁ has both a looped body and a dark lower end. Its alternatives are retained separately from the readable relation.

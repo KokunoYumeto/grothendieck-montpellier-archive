@@ -1,0 +1,2 @@
+P16 covers only the shorthand immediately after lui-. The adjacent index-set symbol has straight legs and a projecting top consistent with capital Pi (P16_c01). Its lowercase form is outside the replacement span and is retained in the page.
+P07 has a visible stroke over S. The open alternatives concern its shape. P12's interlinear qualification ends in compressed groups whose subdivision is unclear.

@@ -1,0 +1,1 @@
+P06 and P09 distinguish the broad cancellation of the passage from smaller edits inside it. In P09 the added adjective has a short r-like head, a medial rise and a final tall stroke. The stroke hiding the letter after the low 2 is darker than the cancelling line across the sentence. P24 has space for one small sign before isom.

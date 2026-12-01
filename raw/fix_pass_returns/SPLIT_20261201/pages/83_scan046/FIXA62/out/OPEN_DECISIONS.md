@@ -1,0 +1,3 @@
+P06 and P08 replace parts of numeric TikZ parameters, not written words. The existing values place the frame and Q₂ where the ink shows them. Replacing either parameter with prose would invalidate the diagram.
+P15's parallel strokes begin near the subscript 3 and extend into blank space. A short double rule below the right of the caption represents them. Neither the start nor the extent supports underlining the whole group name.
+P14 is covered by the slanting marginal note. The empty alternative records that no independent rho may stand there. The bare lowercase u in the last formula has no superscript.

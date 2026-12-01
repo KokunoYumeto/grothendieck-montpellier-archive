@@ -1,0 +1,1 @@
+The same printed set-divider may be expressed by middle or Bigm. The angular unit sign in B1 is less distinct than the stars in B0 and T and is left open. In the boxed calculation the descending leg after lambda is longer than the b in b/d; the manuscript reading and the reconstruction from the matrix are recorded separately.

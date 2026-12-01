@@ -1,0 +1,3 @@
+The tool list was regenerated after the mathematical scope changed. Existing close-ups retain the geometry and numbers in the earlier log. Their historical counts exceed the new allowance, so the regenerated group pictures supplied the remaining context.
+In P01 and P12 the final letter is transcribed, with the apparent earlier Φ and T shapes documented in the decision rows. Separate cancellation marks cannot be distinguished there.
+The parenthesis and equality in the first crossed draft of P14 are unresolved. The following lines supply the valid order test, but do not determine the earlier overwritten sign.

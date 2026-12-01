@@ -1,0 +1,1 @@
+P06. Two vertical strokes survive the cancellation. P is probable; the second sign could be a separate letter or an unrecognizable part of the attempted symbol. P12. The two extra crossbars distinguish the manuscript's inequality from the division sign immediately above. Equation (92) expresses the intended criterion.

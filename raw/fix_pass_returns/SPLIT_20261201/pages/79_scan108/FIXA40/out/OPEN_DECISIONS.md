@@ -1,0 +1,1 @@
+In (23) I used a stacked reading for the overwritten first coordinate. Its later s agrees with the unretouched s on the right. The earlier oval could be a. The parenthesis after the transitivity statement has no separate closing stroke after the second transitif.

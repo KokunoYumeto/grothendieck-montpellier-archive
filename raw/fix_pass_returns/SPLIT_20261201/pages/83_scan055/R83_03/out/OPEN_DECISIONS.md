@@ -1,0 +1,2 @@
+- The doubled initial in P10 shares a cap and foot. I kept the original formula notation while recording the overlap. In G02 the clearer I/I′ likewise have cap and foot, unlike the loop-and-stem Φ of the preceding scan. The circles with crossing bars in G03 and G04 are comparators for Θ, and the faint stroke in the closing displayed formula keeps its base doubt between a dash and an arrow.
+- P06 contains a formula surrounded by prose. I left the braced I pair as supplied and followed the distinct physical starts and stops of the strike lines to delimit the prose.

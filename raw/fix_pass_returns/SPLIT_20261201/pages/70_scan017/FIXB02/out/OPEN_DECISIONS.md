@@ -1,0 +1,1 @@
+P03. Three close-ups show i+1 throughout the canceled paragraph. Preserve it even though the previous and subsequent systems use i+2. P15. Differentiate the top arm of Σ from a detached overstroke at each occurrence. A possible brace at the end of the surviving equality remains doubtful.

@@ -1,0 +1,2 @@
+- P12 through P14. The handwritten cancellations and uncertain coefficients were compared in colour. Where a candidate would change a formula, the base formula and its existing doubt marks were retained.
+- The unlisted cônique has the same detached rounded cap above o as scan 15 P22, here clear in P07_c02. On G02 the nearer crossing ends before this word.

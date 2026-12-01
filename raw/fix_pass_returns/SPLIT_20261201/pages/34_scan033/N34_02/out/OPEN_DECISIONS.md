@@ -1,0 +1,1 @@
+P03 et P05. La même finale abrégée est écrite en hauteur aux deux endroits. Après elle, la ponctuation basse est simple dans l’hypothèse et forme une boucle épaissie dans la conclusion. Le dernier point de l’abréviation est conservé dans les deux cas.

@@ -1,0 +1,2 @@
+- P08. The under-operator labels have the same baseline separation at both wedges, unlike the x indices in the clear equality in G02. The similarly forked k at the end of V_k is distinct from the hook of j. Keep the existing operator notation and the independent diagram at the top of the page.
+- P14. The lifted groups are a visible revision over the crossed words. Leave the uncertain first abbreviation and prefer isop. in the last, where the short join of s and p gives little room to distinguish a compressed o from an absent one.

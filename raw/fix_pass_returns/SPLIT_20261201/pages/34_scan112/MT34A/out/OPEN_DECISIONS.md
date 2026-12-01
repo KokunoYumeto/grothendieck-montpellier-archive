@@ -1,0 +1,2 @@
+The two lettered passages at P02 and P03 overlap in the comparator. I kept the group above the display with P02 and treated the ink below it as the separate P03, using their vertical positions. An isolated end-of-line stroke after parce at P15 is retained as a hyphen.
+Session metadata identified GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run MT34A, MT34A_34_112, observed 2026-12-01 at 14:09 UTC.

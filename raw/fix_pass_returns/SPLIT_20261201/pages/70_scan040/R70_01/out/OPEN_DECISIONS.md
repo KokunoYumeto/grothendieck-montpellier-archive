@@ -1,0 +1,3 @@
+- P07, P17 and P19. The capital on this scan has a basal hook continuous with its bowl, as on scan 22. I kept the supplied mathematical names and expressions. The black touches on the superscripts obscure the original blue sign.
+- P22. The upper annotation sits above and to the left of the word de. Its last marks also permit par j, but they overlap strokes from the line above and did not settle the supplied doubt about that annotation.
+- P23 and P28. The additions and cancellations share the low lines. I followed the points where those lines bend toward their upper words and kept the supplied formulae in both stretches.

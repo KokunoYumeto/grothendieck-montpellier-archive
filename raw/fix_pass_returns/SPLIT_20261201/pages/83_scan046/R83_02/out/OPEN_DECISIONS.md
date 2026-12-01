@@ -1,0 +1,4 @@
+- P05 and P07. The captions preserve the supplied graphical formula. The first label has a circular Q with a tail and a low 1, and the second label repeats the rounded body with a low 2. The list contains no explicit plain/calligraphic alternative for these Q labels.
+- P07. The row pointed to the paragraph band. The diagram is visible in the preceding band G01, which supplied the close-up.
+- P16. The definite acute here stands apart from the crossed t and final s. Scan 44 P18 has no comparable detached mark above its final e, so the two transcriptions differ in accent.
+- P17. The stroke obscures the initial group and the terminal curls. Preserve the existing uncertainty about the words beneath it.

@@ -1,0 +1,4 @@
+P09. The rule starts partway through norme and does not quite reach the loop at the end. The listed replacement is the word inside an existing underline; the present row records the actual span.
+P10. The six map shafts share the two-column layout. A faint angled tip or a thickened endpoint marks the rightward direction even on the right. The unit-map source in the right column has a real prime, whereas the text specifies k-algebras. Norm names show a triangle and an N in the same footprint, without a separate strike.
+P12 and P15. A heavily retraced index remains open at the left of the first formula. In the later formula, the triangle and its H index can be separated.
+P17. The putative rho and zero are the top of the P and the first small bowl of the horizontal word Pour, crossing the slanted formula. P18 begins at NB.

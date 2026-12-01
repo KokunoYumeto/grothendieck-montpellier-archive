@@ -1,0 +1,1 @@
+- P11 has a short line under the crowded opening strokes. Its right end stays below the first part of the word and never reaches the final flat. I treated it as an underline and left the article open because the small mark above and to the left does not securely distinguish « l’un » from « un ».

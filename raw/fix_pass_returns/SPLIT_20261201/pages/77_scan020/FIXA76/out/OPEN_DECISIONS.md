@@ -1,0 +1,2 @@
+P12, P21, P23 and P24. Some listed spans are parts of drawing commands. Keep the commands that draw the observed vertical arrow and separately positioned label; their numerical coordinates express placement.
+P18. The ruled portion starts inside vectoriel and ends before its final upright. P16's final relation has no target on this line.

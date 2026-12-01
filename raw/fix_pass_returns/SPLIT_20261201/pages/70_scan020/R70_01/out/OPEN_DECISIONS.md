@@ -1,0 +1,2 @@
+- P21. A que is visible on the baseline after the stroke through the verb. A second que may be among the darker overlaps at the upper insertion's right end. I recorded the upper word as a doubtful cancellation and kept the baseline word.
+- P24. I retained the supplied formulas and their existing doubtful signs. The darker curve in P24_c03 overlaps the opening delimiter; the right edge of G04 cuts several line endings.

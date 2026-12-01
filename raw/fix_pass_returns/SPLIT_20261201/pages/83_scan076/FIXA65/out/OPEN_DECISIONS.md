@@ -1,0 +1,1 @@
+The place list was regenerated after the assignment changed. P12 is outside this pass. At P07 the darker z occupies the same position as older ink. There is no separate preceding crossed letter. The oblique marginal qualification in P19 intersects the main text and remains open.

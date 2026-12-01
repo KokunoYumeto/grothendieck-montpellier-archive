@@ -1,0 +1,3 @@
+- The lighter A and darker B in P08 occupy the same space. I treated the lighter form as a replaced character and kept its existing doubtful notation, as the place is inside the diagram.
+- The bar at P19 spans the first word and joins the descender from the line above just before the detached terminal stroke. I read it as cancelling peut and took the following form as considère.
+- The displayed equation following P12 has a visible vertical cross through the operator before det u, unlike the long bar through the cancelled French word. This observation leaves the base formula as given.

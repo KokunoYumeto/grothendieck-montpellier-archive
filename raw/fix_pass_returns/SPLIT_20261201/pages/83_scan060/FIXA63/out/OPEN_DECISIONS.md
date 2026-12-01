@@ -1,0 +1,1 @@
+At P07 the old cancelled sentence and its replacement occupy different levels. Their overlap leaves open words inside the struck and inserted stretches. The square-group identification is transcribed with its written subscript.

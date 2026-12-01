@@ -1,0 +1,4 @@
+P05–P07. The body line shows le groupe followed by Gp, a baseline multiplication sign, and k with a raised cross. The base has intervening pour and par in unassigned spans. The two factors and product sign are recorded once each under their own assigned ids; the surrounding words belong to the separate prose pass.
+P12. The doubled loops and final downturn exclude the offered exceptional adjective. The two possible expansions are retained; the mathematical argument does not depend on the modifier.
+P18/P19. The layered numeral allows three or six. The upper equality stroke runs directly into the possible minus. Neither place was regularised from the later face trace.
+P28. The margin close-ups were also turned level at unit scale for inspection. The large C-star crossing the expression about three symmetries belongs to the horizontal body. The note's smaller C carries a low i. Both occurrences of the condition on minus one show a single high sign on k.

@@ -1,0 +1,2 @@
+P11. The source span sits inside existing math delimiters, so the insertion uses them.
+P19. The diagonal note was examined at the saved size and turned upright at the same scale for reading. Its use of q on a difference could refer to the homogeneous part. The last descriptive word is uncertain.

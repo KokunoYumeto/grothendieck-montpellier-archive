@@ -1,0 +1,1 @@
+Bare mod p and mod (p) are distinguished by the presence of the curved strokes. I used the same binary mod command in both. The freestanding vertical marks alongside the two marginal formulas are retained as vertical rules. At P19 the two zigzags are cancellations; raised digits independently visible within them remain in the reading.

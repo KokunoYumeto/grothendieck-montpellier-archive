@@ -1,0 +1,3 @@
+At P10 the original span begins immediately after the existing delimiter command, so the replacement supplies the brace and the contents of the system. P26 reaches the physical bottom of the supplied scan. The visible upright at the right product index admits p with its bowl clipped, or 1. The mathematical product favors p.
+
+Final word-count check. Only the wording of the blind ink descriptions was shortened to twelve words. The LaTeX readings, signs and IDs stayed as recorded before the alternatives were opened. Original seen.tsv SHA-256 ebbd01c9c4f97785271a637ba033ff0e1e44a7ef39d2f88ebcac7685bebc5bb8. P18 originally read “Two deleted starts above; live primed U,X at m; low X under cross.”.

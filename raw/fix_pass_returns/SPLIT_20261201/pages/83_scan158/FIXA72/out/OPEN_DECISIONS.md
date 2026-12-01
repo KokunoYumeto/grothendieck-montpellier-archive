@@ -1,0 +1,5 @@
+P03. The final t has no following e. The preceding noun augmentation would normally take induite.
+P04/P13/P15. Overwriting is distinguished from a separate striking. The first epsilon is written on a long-stemmed phi-shaped loop. The tuple's alpha covers an older loop whose identity cannot be recovered. The operator exponents show beta over probable indexed alphas. Each final letter is transcribed, with its underlying ink described here.
+P06. The hooked numeral lacks the extended foot of the display's 2. Its curve and the just-stated normalisation support a hasty 2.
+P15/P18. A marginal universal quantifier qualifies the first eigenspace display and is transcribed once at P18. The short horizontal under the initial exponent terms is retained at P15. No separate plus precedes the ellipsis.
+P17. There is a genuine cancellation midway along the operator. A clear subscript is attached to the argument. Its two parentheses touch the surrounding ink. The original symbols below the cancellation remain partly uncertain.

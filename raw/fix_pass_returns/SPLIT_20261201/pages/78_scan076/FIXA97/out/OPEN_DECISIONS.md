@@ -1,0 +1,1 @@
+P09. The divisibility hypothesis suggests a finite source of period n′, but the written infinity subscript gives a true, weaker assertion. Retain the ink. P23. The first contracted group admits the two spellings shown.

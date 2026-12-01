@@ -1,0 +1,1 @@
+The approximate P02 locator led the blind reading into the following display. The alternatives isolated a shorter cancelled display above it. Its close-up P02_c05 shows the wedge, rank and tensor sign. At P14 the fixed prefix L' meets the struck writing. The row preserves the following live phrase and the legible cancelled word.

@@ -1,0 +1,3 @@
+- P01 and P03. The formula stretches stay in the base notation. The repeated arrow shapes used here are the two double arrows in G02 and the sharply headed F to L prime in G03. In the sequence, the first arrow finishes with a downward nib, the rightmost with an upturned nib.
+- P10 and P11. The broad cancellation and smaller insertions are present. After the allowed close looks, the buried letters do not separate sufficiently to refine the base doubts; the formula portions also remain in base notation.
+- The flat ending of constru(i)t in the bottom line could have been read as that of construira. The last raised touch merges with the horizontal, and the ending is not clear enough for an extra row.

@@ -1,0 +1,4 @@
+- P11 is described as absent in places.tsv. Its base span contains the lower-right note, while the upper-right note is a separate base span. P11_c02 verifies the lower note; update it in place once. Preserve the existing mathematical doubt where a darker upright overlaps the first H.
+- Formula-only spans P03, P04 and P09 keep the supplied mathematics. The short strokes on the diagram were inspected at their actual ends. The upper right note has its own leader from the body, while the lower right note stands separately.
+- Prose in the gaps between bands was checked against the supplied scan. Listed decisions use the bands and packet close-ups.
+- The output audit aligned the seen row with the lower-right note, which was read visually before the alternatives. The original row had recorded the upper note because the place was described as missing.

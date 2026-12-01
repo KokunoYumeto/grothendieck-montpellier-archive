@@ -1,0 +1,1 @@
+P01 and P05 begin inside existing tikzcd environments. The chosen readings supply their contents. At P01 the star is legible, while the small cancelled annotation alongside the left isomorphism remains partly open.
