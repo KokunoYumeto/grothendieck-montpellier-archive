@@ -1,0 +1,31 @@
+\input{PREAMBLE.tex}
+
+% Some line-break hints in the frozen listing text also precede TikZ option
+% values. Strip those hints in the six inline ovals before passing them to PGF.
+\ExplSyntaxOn
+\cs_new_eq:NN \archive_original_tikz: \tikz
+\cs_new_protected:Npn \archive_oval:n #1
+  { \archive_original_tikz: [baseline=(w.base)] {#1} }
+\cs_new_protected:Npn \archive_oval_drop_break:w #1 \allowbreak #2 #3 \q_stop
+  { \archive_oval:n {#1#3} }
+\cs_new_protected:Npn \archive_oval_options:n #1
+  {
+    \tl_if_in:nnTF {#1} {\allowbreak}
+      { \archive_oval_drop_break:w #1 \q_stop }
+      { \archive_oval:n {#1} }
+  }
+\RenewDocumentCommand \tikz {o}
+  {
+    \IfNoValueTF {#1}
+      { \archive_original_tikz: }
+      {
+        \tl_if_eq:nnTF {#1} {baseline=\allowbreak{}(w.base)}
+          { \archive_oval_options:n }
+          { \archive_original_tikz: [#1] }
+      }
+  }
+\ExplSyntaxOff
+
+\begin{document}
+\input{K107-01_transcription}
+\end{document}

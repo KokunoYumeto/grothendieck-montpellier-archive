@@ -1,0 +1,29 @@
+# Cote 114, scans 2–6
+
+These notes accompany the AI transcription of scans 2–6 of Alexander Grothendieck’s papers, cote 114, from the supplied packet. [Montpellier archive, cote 114](https://grothendieck.umontpellier.fr/114.pdf)
+
+## Steps the pages mark as unverified
+
+- **2.** The work list asks about “Morphisms of asph. structures?”, “Inverse images?”, lack of duality, the existence of a canonical modelizer, finiteness, cohomology and the infinite simplex. The parenthesis at the foot says two items “may not be treated at all”.
+- **3.** “weak test category?” and the question mark at the implication from total 0-connectedness to total asphericity. The note about (Ord) points elsewhere.
+- **4.** “It remains to prove the last statement” and “I’ll have to clarify the points a) and b) of remark 2 above.” The author reports looking for a dependence on the basic localizer. Proposition 4 then states an equivalence. The argument includes “it is clear that” and breaks off at “namely”.
+- **5.** “asphérique” and a questioned implication to conservativity and faithfulness; “Mais il faut une petite hypothèse sur W !” in the margin; “Il faut en déduire que”, crossed out; “Pour conclure … il faut savoir que …”; “Contr’exemple ! Peut-on avoir …”. The page also distinguishes the two properties in an insertion.
+- **6.** The top gives a counterexample and then says “On va supposer que”. The lower canceled passage has “à vérifier … conditions qui l’assurent”, considers hypotheses of admissibility, and asks “Mais veut-on supposer que” and “a-t-on” before the inclusion.
+
+## Title sheets, dates and page counts
+
+The only title-like inscription is the paler “Asphéricité” at the upper right of scan 2. No dated heading, signature date, separate cover or written total page count appears on scans 2–6. The typescript on scan 4 bears 350 at its head. The French leaves, scans 5 and 6, have manuscript pages 1 and 2. The catalogue’s bracketed [1983] is supplied in the packet and is not inscribed on these leaves.
+
+## The leaf in its folder
+
+1. **Numbering.** Archive scans 2, 3, 4, 5, 6 carry lower pencil numbers 1, 2, 3, 4, 5 respectively. Scan 2 has items 1–9, several rewritten, together with Roman part references. Scan 3 cites p. 74. On scan 4, printed page 350 and the labels (iii), Proposition 4, (i)–(iii) belong to the typescript. The references within its prose belong to the cited sections, propositions and pages. On scans 5 and 6 the separate manuscript count starts at 1, then 2. No displayed equation has its own number in the French pair.
+2. **Joins.** Scan 2 ends “can be looked at later.)”. Neither the symbols on 3, the typed “(iii)” on 4, nor the diagram on 5 completes its sentence. Scan 3 ends in a question about total asphericity, with “Cf p 74” at right. None of the openings on 4, 5 or 6 completes that question. Scan 4 ends “namely”, but neither the diagram on 5 nor “Soit G” on 6 supplies the rest of that English proof. Scan 5 considers a singleton object a and its end of page has several canceled words. “Soit G = End(a)” on 6 takes up that object. The numbered French sheets have conceptual and pagination continuity, with a fresh sentence on 6. Scans after 6 are outside the packet.
+3. **Gaps.** The pencil numbers and the French manuscript numbers have no internal jump. The opening and close of the typescript fall inside a longer argument. The bottom of 6 leaves an example open after a comma. The packet establishes neither a missing physical leaf nor the next words.
+4. **Another text.** Scan 4 is a corrected English typescript, p. 350, on contractors, strict test categories and total asphericity. It refers to Corollary 1 and states Proposition 4. A work title or section heading identifying the parent volume is absent from this page. The number 350 belongs to that text.
+5. **Continuation elsewhere.** The first clause of 4 is numbered (iii). Its proof refers to earlier clauses and continues beyond “namely”. No other face in this packet contains the missing beginning or end as forward-reading text. The five signs on 3 relate to the list on 2 but do not complete its last sentence.
+6. **Versos.** Scan 3 has pale mirror-type beneath and below its handwriting. The positions of the typed lines and the three vertically stacked clauses agree, in reverse, with scan 4, p. 350. The front-facing type is transcribed on 4. No other facing pair can be identified with that degree of specificity.
+7. **Layers and hands.** The dark English and French notes are in the folder's manuscript hand. The light title word on 2 and the sequence of lower pencil numbers are separate layers; the hand of the title cannot be securely identified. Scan 4 has dark type, typewriter cancellation and some pen correction. The reproduction does not establish ink colours or a date for those corrections.
+8. **Dating from paper.** No dated letterhead, stamp, printed form, or dated listing is visible. The reused typescript identifies a relative paper history only.
+9. **Large cancellation.** Scan 6 retains the live paragraph ending “fidele et conservatif.” Below its three-stroke divider, long oblique pen lines cross the two drawings, hypotheses, questions and beginning of an example. This is one canceled working block. There is no subsequent replacement on this face. On 5 several shorter trials are struck locally; the whole leaf remains live.
+10. **Revision sheets.** None of the five scans calls itself an attached revision sheet or directs the reader to substitute another leaf.
+11. **Inventory title.** The subject agrees with “Asphéricité[102] : notes manuscrites (s.d.)”. The five scans include one full corrected typescript and handwritten notes in two languages. The inventory’s title and date describe the folder and do not identify the separate paginated typescript.

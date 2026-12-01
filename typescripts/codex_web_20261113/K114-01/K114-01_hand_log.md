@@ -1,0 +1,25 @@
+# Hand and notation, cote 114
+
+| Scan | Habit | Range | Places decided or left open |
+| --- | --- | --- | --- |
+| 2 | Small vowel groups reduce to a dot or a horizontal pen movement. | Frequent in these English entries, with clearer vowels in the closing sentences. | asph., Contr. tors and the opening of cohomology. The missing distinction is recorded where it matters. |
+| 2 | A terminal s can trail down and resemble another letter. | Compare morphisms in entries 1 and 2, theorems in 6 and submodelizers in 9. | Plural forms are preserved. The middle of the word following its is less secure than its ending. |
+| 2 | Item numbers can contain an earlier digit. | Entries 7–9 and their repetitions below. The circled 2 and 3 are clean. | The two loops of the old 8 under the later 9 are clearest in the bottom allocation. |
+| 2 | Straight rules flank Roman part numbers. | All four instances on scan 2. | VI at item 3, V and VII at item 6, IV below. |
+| 3 | An extra left stroke distinguishes a geometric letter. | All five shapes at upper left. Its clarity varies in the heavier ink of scan 2. | The triangle has an inner diagonal, the squares a second upright and the round signs a second arc. |
+| 3 | The height of f is meaningful. | All three f signs after the shapes have a raised foot. The f at the B-like letter is distinctly lowered. | The upper list and the test-category question. |
+| 3 | A full stop can be absent at one occurrence and present at the next. | Both structure abbreviations in the right note. | asph. str has no dot after str on its line. contr. str. has both dots. |
+| 4 | The typewriter uses shifted and overstruck cells for mathematical symbols. | Both i stars, all right-hand hats, both product signs and all localizer subscripts on this face. | The blank between i*(C) and the hatted A is visible. No relation glyph is supplied. |
+| 4 | Rows of x cancel text but leave letters legible between their diagonals. | Both branches of the Moreover sentence, the first Proof, the personal observation and Proposition 4. | iff, the hat above A and the comma remain within the long cancellation. The and on the next line is also x-ed. |
+| 4 | A new typed letter can share its cell with an older letter. | But, feel and trivial in particular. Dark running type alone is insufficient to establish two letters. | The lower y under u and the swapped i/a dots are distinct. The pen ending after impl is much less clear. |
+| 4 | A handwritten separator can have opposite horizontal arms. | Single occurrence after corollary 1. | The lower arm runs under the end of the reference. The upper arm passes above Here. Neither word is struck. |
+| 5 | A small angled mark at the upper right of a capital is a caret. Each as is lower. | Throughout both diagrams, formulas and the two cases. | The prime and as on M' are independent. Read the position of each hat before assigning the subscript. |
+| 5 | A descender may reach into the next formula. | Especially the q of que above the bracketed test. The margin and type of bracket provide checks. | The conclusion is x equals the empty object. Its equals sign is touched by a descender. |
+| 5 | A long rule may serve as a marginal boundary, underline, insertion leader or cancellation. | Four different uses on this sheet. Each has to be followed to its end. | The leader at ou conservatif attaches before the comma. The oblique margin boundary meets B. The low rule at générateur stops before the dot. |
+| 5 | The two vertical ticks between corresponding Hom expressions denote a vertical relation. | One occurrence between the calculations at centre left. | Vertical parallel strokes preserved. Separate from the raised functor marks. |
+| 5 | The empty object has a long diagonal from lower left to upper right. | Empty-set signs in the margin, bracketed test, right-hand calculation and examples. | Distinct from handwritten slashes in slices and before Il faudrait. |
+| 5 | Heavy reworking can leave an earlier expression under a new one. | First word and object of the canceled trial, first Hom argument at centre right, and the lower M expression. | Earlier strokes and the outer cancellation are recorded separately. |
+| 6 | A small roof often touches the diagonal of A; the two tiny low strokes are his as. | 005–006, often but not in every instance. | Singletons in line 2 and both sides of the final inclusion. The overwritten sign before cat. asph remains Δ or A. |
+| 6 | Long cursive connecting strokes may carry several letters; accents occur away from the vowel. | 005–006; variable. | discrete and fidele have no distinct grave. A detached stroke after the p supports représentable. |
+| 6 | The point of a short left arrow can be a hook; the right tip of the upper limit has a separate barb. | 006, the two limit notations differ. | Read the first arrow with two heads and the second leftward only. |
+| 6 | A group of long straight diagonals crosses several lines of text and both drawings. | 006 lower block only. | One enclosing deletion. The lower limit arrow, the f-star, the pointed roofs and the shriek remain legible through those lines. |
