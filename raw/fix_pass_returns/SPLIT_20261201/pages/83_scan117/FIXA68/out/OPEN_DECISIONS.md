@@ -1,0 +1,1 @@
+The raised fleck in P04 could be a struck prime or a star. The cancellation at the end of the Q line partly covers a loop with a low B. Both traces of working are retained. The determinant test selects the mathematically consistent sign in P05 but cannot decide whether the writer crossed it out.

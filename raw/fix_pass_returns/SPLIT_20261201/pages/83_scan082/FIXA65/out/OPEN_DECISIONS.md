@@ -1,0 +1,1 @@
+The supplied marginal block clips the note. I used overlapping packet close-ups and also viewed those same pictures turned clockwise at their saved scale. Diagonal text intersecting the main line stays in its marginal note. The unbalanced parenthesis and missing minus are visible in their own close-ups.

@@ -1,0 +1,3 @@
+- P01. G01 clips both underlines. Two overlapping thumbnail-based crop windows re-cut from the scan show their separate extents.
+- P22. The bar and prime are retained in the order written. The final coefficient after the initial Z remains open. The short terminal downward stroke is kept as a stroke. The first equation's empty cell is retained so the leading horizontal stroke has a diagram column.
+- P27. The final k has a raised star and no period after it. The middle digit of the label is partly covered and its reading uses the sequence of labels.

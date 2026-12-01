@@ -1,0 +1,3 @@
+P01 and P02. The dark hatching before alpha could hide several different signs. The single illegible unit denotes one obliterated group; it does not assert how many letters were written.
+P03. The 8 and 9 occupy the same space after a shared 1. A separate deletion would assert a striking line that is absent. The standard LaTeX \makebox[0pt][l]{8}9 records the overprint. The lower tail and the sequence 18, 19, 20 favour 9 as the final numeral.
+P05. Two unusually short marks can resemble a colon. Comparison with (18) and the matrix identifies their role as equality; the numeral (21) lies within the same replacement span.

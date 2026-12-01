@@ -1,0 +1,2 @@
+P03. Standard \mathord and \rlap encode B and S at the same position; no separate cancellation stroke appears. P07 clearly has F although the preceding sentence has P. P08 is a section numeral, and its horizontal strokes belong to the numeral.
+P19. The nearby 1/2 is aligned with symplectiques on the line above; no superscript is attached to P_M. P23. The M01 picture cuts the note off. Crops on the overview and G04 recover its diagonal continuation; the short connective remains open.

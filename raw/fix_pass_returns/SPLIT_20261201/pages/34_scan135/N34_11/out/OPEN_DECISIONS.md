@@ -1,0 +1,1 @@
+P02. The strike covers et soit x once. The existing text immediately before P02 already prints the struck et soit, while the longer offered replacement repeats them. Supply only the struck x followed by On inside P02. This retains the extent of the strike without duplicating words.

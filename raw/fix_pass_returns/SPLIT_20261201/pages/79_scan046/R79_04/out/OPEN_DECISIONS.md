@@ -1,0 +1,4 @@
+# Open decisions
+
+- Formula-bearing rows retain the original notation. In P01, the dot of the inserted j is distinct from the cancellation, and a slight raised trace above the deleted parenthesis cannot be assigned. In P07, the dark upper S overlaps an earlier angular letter, and a double-lobed shape remains before the separate closing bracket. In P09, the small crossed group is below S; its letters are uncertain. The P21 crossings leave the lowered u-prime and the raised stars in view, but a horizontal stroke alongside the equivalence might be part of the canceled line.
+- P22 has two layers above the line. The words resembling « mod H » may label the upper equivalence, or the same strokes may be part of « mod signe sur ». Both the crossed baseline and the placement of the raised text are clear, while the segmentation of the raised text stays open.

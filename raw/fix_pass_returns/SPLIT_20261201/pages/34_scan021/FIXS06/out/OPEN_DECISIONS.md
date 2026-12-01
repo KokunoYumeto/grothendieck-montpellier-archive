@@ -1,0 +1,5 @@
+- P10. The raised wave matches the wave over the tensor arrow. A plain arrow would fit the surrounding claim, but the raised stroke is present. The same form is retained and flagged.
+- P12. The crossed arms of the cramped word have separate low curls. The other ∀ on this page is an angular V with a cross. Read the contraction tt.
+- P20. The first letter is retraced in darker ink. There is no through-stroke over the end of par. Preserve the on-line abbreviation.
+- P25. The dot after clotur is an abbreviation point. No circumflex is present above the low o.
+- P26. The old character under T may be a two-legged π, with very little of its contour still available. Keep the obscuration explicit.

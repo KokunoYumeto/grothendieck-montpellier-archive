@@ -1,0 +1,2 @@
+P03. The ink has a circled cross, a pair of curved strokes around 2 and a heavy horizontal touching the left curve and the digit. Both readings are retained. The negative exponent agrees with the use of an exterior generator in (4).
+P15. The slant places the descender from rigueur over the conjunction. The three lines of the note are legible, with that conjunction open. Formula number (4) belongs to the main text. The marginal qualification is transcribed without extending it to the independent definition (5).

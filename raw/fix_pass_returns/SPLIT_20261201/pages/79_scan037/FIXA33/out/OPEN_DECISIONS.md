@@ -1,0 +1,3 @@
+P03. The final raised digit has an angular side stroke that can look like a bare 1. Its form allows 4, as required by the immediately preceding square. The dark earlier six and the separate three are both transcribed.
+P04 and P08. A filled-over index and a superposition admit partial readings only. In P08 standard \rlap and \scriptstyle show the possible underlying Λ at the same position as M. No separate strike through that Λ is visible. The final two traces may be an equals sign.
+P05. The paired products lack the dots used on the earlier generators; their powers represent the identity in the projective group. The raw matrices have central powers −I.

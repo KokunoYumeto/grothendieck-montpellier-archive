@@ -1,0 +1,4 @@
+- P08. Both earlier signs overlap dark hatching. The inserted norm formula and the lower annotation remain visible above and below their leader. The doubts within the formula are retained. The N in that insertion has a curved upstroke, unlike the angular N above the footer.
+- P10. The two clear instances of et above and below have short crossbars. Here the darker blue stroke extends left across e.
+- The ending of définie in G04 is less distinct than the ending of défini par in G02. Its short low tail does not settle a separate correction to the running prose.
+- P22. The long low stroke after the n−2 term and the shorter crossed plus before the last coefficient were compared on the same line. The existing mathematical notation was retained.

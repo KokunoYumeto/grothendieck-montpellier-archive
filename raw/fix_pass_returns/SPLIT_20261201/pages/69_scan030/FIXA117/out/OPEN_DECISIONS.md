@@ -1,0 +1,1 @@
+P13 covers r_b only. The existing preceding cancellation accounts for the nearby overwritten sign. The large sign at P24 and the cancellation at P08 remain doubtful. P23 contains both numerals; the writing order is uncertain. The count 48/6 settles the replacement order, which the transcription represents with the packet's deletion convention.

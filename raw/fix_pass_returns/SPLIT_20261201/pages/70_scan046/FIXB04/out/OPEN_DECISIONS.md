@@ -1,0 +1,3 @@
+P12. The two alternatives give substantially the same map, but only one encodes the arrow in tikz-cd and it leaves the source letter in doubt. The source D is clear. I kept the diagram syntax and resolved that letter. The target argument is visibly Π, as at the source. The concluding E makes the mismatch explicit.
+P15. The short upper and lower dabs can serve as a colon or as minute equality strokes. Their proportions favour the colon. The defining list of ranks works with either sign.
+P18. The inserted les φ_R has a single continuous leader. The baseline les before interpréter also shows horizontal ink through it, outside this place’s assigned span; its treatment belongs to the wording pass.

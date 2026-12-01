@@ -1,0 +1,2 @@
+At P09 the checked V and the opening curve occupy the same space. A revision is plausible, but only its overlapping strokes are certain. Both positions on cancellation are recorded.
+At P26 the two ink patterns occupy the same space. I set them consecutively to make both legible, lighter first. The thin descender resembles « transformer » on this page. The darker hand has a short group and the dotted outline of « diviseur ». Their order in composition and the darker opening remain uncertain.

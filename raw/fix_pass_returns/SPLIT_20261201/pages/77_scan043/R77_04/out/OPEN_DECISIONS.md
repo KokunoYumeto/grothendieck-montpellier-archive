@@ -1,0 +1,4 @@
+- P02, P21 and P22. The long low stroke in G01 is distinct from the shorter mark with a crossing before the end term. At the start of the bottom section the plus has a short downstroke and the following points are detached. The later sweep in G05 is continuous.
+- P07. The line under the sign reaches from the first opening parenthesis to its closing curve and has its explanation below. The curly lower grouping in print preserves that relationship.
+- P10. There is a small bar above the first T-like group in the close-up, and the factor has a darker retracing on its T. These mathematical signs are carried over in the existing notation.
+- P27. The margin locator shows one slanted note leading toward epsilon. The initial reading of its slant was reconsidered against the main text. Facteur de proportionnalité accounts for the two descending stems on the lower line and is already present. The competing additional note would duplicate that ink.

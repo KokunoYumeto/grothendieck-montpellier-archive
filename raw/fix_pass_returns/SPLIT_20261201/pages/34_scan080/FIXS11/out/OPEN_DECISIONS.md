@@ -1,0 +1,6 @@
+- P10. The raised mark next to barred K is compound, unlike the nearby single prime. Both star and s remain possible. The strike's two heavily crossed expressions retain their local uncertainties.
+- P13. The first figure matches the pour just before presque in G03. Par would require a distinct a ring.
+- P23. V is visibly low inside the parenthesis. Ink also remains to the right of the parenthesis, where the residual mark can be a struck V.
+- P26. The isolated tick after the second low ell is kept as a prime. The first K here has a top loop and is taller than the second.
+- P34. The hook of the small mark extends around a loop and differs from the straight prime on the preceding equality. Keep ell and flag the difference.
+- P39. The underline begins under the middle of hom. and ends under the j. Preserve its extent inside the word.

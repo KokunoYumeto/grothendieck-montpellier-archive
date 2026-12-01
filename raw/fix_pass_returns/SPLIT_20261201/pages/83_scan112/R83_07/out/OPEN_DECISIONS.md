@@ -1,0 +1,5 @@
+- The masculine ending at P02 is visibly shorter than the feminine ending at P16. I retained the masculine form and flagged its agreement with paires.
+- P14 has one long cancellation. The prime after the second H is visible, but the upper and lower strokes to its right leave the underlying ending uncertain. I kept the original alternatives and their formula symbols.
+- P17 has darker diagonal strokes over the initial paler letter. I kept the original formula with its uncertainty, and recorded the local strokes and the three clearly separate primes at right.
+- The P03 agreement row is visible in G01. The cancellation starts over the middle of justement and continues to its terminal stroke.
+- The directions call for a checkpoint in the final call but also restrict saves to 45-minute intervals. This run reached the final page within the first interval, so the final call saves the final archive without a time checkpoint.

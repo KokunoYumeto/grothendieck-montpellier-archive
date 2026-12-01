@@ -1,0 +1,2 @@
+- P07. The blue diagonals obscure the canceled mark. The apparent label is kept with doubt and its own parentheses.
+- P23. The two cancellations are separated by a line break in the manuscript. Both belong to the one replacement span. The lower ending stays open.

@@ -1,0 +1,1 @@
+P03. The final digit shares strokes with the long cross of the seven. The sharp angle suggests 4 and the darker hooked foot also permits 5. The preceding pages supply both the coefficient homomorphism in (74) and its symplectic-frame setting in (75). The latter is closer to this sentence. The reading retains both digits in that order.

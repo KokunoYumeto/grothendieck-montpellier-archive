@@ -1,0 +1,5 @@
+## R77_03_77_026
+
+- The opening scope freezes formulas and mathematical terms, while the general procedure also asks for decisions on formula rows. I inspected those rows, recorded their strokes and used the base mathematical reading, including its existing doubts. I applied this to P01, P12, P16, P18, P19 and P29. The comparable long Greek stems are visible in G03's first determinant argument, G04's first trace and G05's trace line. The capital on G01 has a paler oval with a downward turn than the overwritten form on G05. Their LaTeX styles remain as in the base.
+- P21, P23 and P24 retained uncertainty under the blue cancellation. At P23 the glyph above the crossing could also be part of the leader from the preceding line. Its small position and the broken baseline support the existing insertion reading, with the cancelled words left doubtful.
+- At P11 a terminal cross is visible at the edge of G03. I retained the masculine-looking mathematical term as written. The variant with a final e would be regular as an adjective.

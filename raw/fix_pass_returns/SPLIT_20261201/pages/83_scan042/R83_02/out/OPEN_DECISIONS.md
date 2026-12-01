@@ -1,0 +1,2 @@
+- P02–P03. One candidate includes neighboring equation (2), its marginalia, and part of (3). The anchored drafts are distinct and the existing formula notation is retained. The inscription at the right of (2) already has its own span at P15.
+- P08. The descender supports chaque even if the opening is too dark to recover in full. Retain the struck state and keep a doubt mark on the readable candidate.

@@ -1,0 +1,2 @@
+- P29 is labelled a missing margin note, but the only lettered reading is already in the base and describes the bracketed block above the main line. I kept its existing place and recorded the correction to the physical left-margin note in `extra.tsv`.
+- P07, P11 and P17 share spans with mathematical signs. I kept the base formula text within those spans and judged the cancellations and inserted words from the images.

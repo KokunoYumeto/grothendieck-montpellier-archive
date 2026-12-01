@@ -1,0 +1,1 @@
+P03 and P10. The lettered forms expand même or give a relation. Both close-ups show the barred abbreviation of CS09. P03 has an additional s. The transcription keeps the abbreviation at both places and sets the plural s separately after the bar.

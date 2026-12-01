@@ -1,0 +1,6 @@
+- P01. The numeral has an upper connecting bar and an independent lower rule. Preserve both in the packet LaTeX.
+- P02 and P21. The raised bar is detached at P02, where the stepped lower form agrees with the notebook example. At P21 the loop joins both strokes and a reading remains open.
+- P07. The pale descending stroke survives underneath a darker abbreviation. Both layers are represented because the darker writing cannot explain that stroke.
+- P09. The author abbreviates sous before groupe with low connected strokes. That prefix is outside the actual replacement slice and remains as in the first reading.
+- P16. The q and its short ending precede the blue stroke. The intervening crossed words cannot be separated reliably from that stroke. The lower word and upper bar of the terminal abbreviation are visible.
+- P20. The upper stroke is a simple upright over a lower point. Retain the raised-t convention on the strength of the fuller form at P07.

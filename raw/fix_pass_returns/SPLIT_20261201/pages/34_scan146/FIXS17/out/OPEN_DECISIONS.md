@@ -1,0 +1,2 @@
+- P02 and P04. There are several cancellation strokes on adjacent lines. The long lettered P02 alternative crosses into other material. P02 carries only the word after « contrairement à », and P04 carries the separately struck upper phrase. The words outside both listed spans remain where the packet puts them.
+- P14. The spot before « entre » carries darker ink over a faint crossing, with no clean independent strike. Its shape stays open.

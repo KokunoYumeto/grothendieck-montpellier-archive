@@ -1,0 +1,2 @@
+P01. The fifth item could be flattened to delta, printed as a deletion followed by delta, or set with the two signs in the same position. The dark triangle covers a thinner loop and stem with no separate cancellation stroke. Use TeX's \ooalign in a math atom to retain both at the same place.
+P16. The darker strokes between Source and but admit et or the beginning of cette. Keep both at that spot. There is only one short word between dépendent and the list. The note reads des there without supplying que.

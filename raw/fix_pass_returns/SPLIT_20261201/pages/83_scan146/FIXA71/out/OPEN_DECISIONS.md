@@ -1,0 +1,1 @@
+The two note IDs refer to upper-right notes although their shared band is at left. The whole-page locator supplied both. P38. The H has reinforcement at its right; a separate strike cannot be distinguished. P41. The four terms on the next line are 1,u,v,w. The rank issue is flagged without modifying the handwritten list.

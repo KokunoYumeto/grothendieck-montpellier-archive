@@ -1,0 +1,7 @@
+P01. The title underline ends inside orientations after the first a. The separate short underlines above it have their own endpoints, and the longer curved stroke serves as an insertion leader.
+P10 and P35. An overset places the uppermost letter over its earlier form where both share a position and there is no separate strike. Independently scratched primes remain inside deleted. At P35 the former sign under the second epsilon cannot be separated with certainty.
+P21, P38 and P42. The bar above the hooked sign is rendered by an overlined roman m throughout. In (1), the a's have no rule below them; the feet of the Phi's belong to those letters.
+P42. The number (1) is typeset on the left of the brace to retain the location of the manuscript's label.
+P46/P47. The face primes and their subscripts are transcribed at the heights shown. In the last display an array retains the two vertical equalities and the small unresolved mark between the lower labels.
+P48 and P50–P53. The common M01 reference does not locate all four notes. The page view and G02, G04, G06 locate the edge amendment, the additive notation at the pentagon and the right-hand remark. P52 carries the full diagonal left note. P48 proposes precisely that note as an extra insertion, so its empty alternative avoids duplicating it.
+P53. A small 2-shaped mark below the initial letters of entre cannot be assigned a grammatical role. Its position is recorded with an underset, leaving the mark open.

@@ -1,0 +1,1 @@
+P03, P05, P06 and P20 lie outside their assigned bands. The surrounding words and formulas identify them on page.jpg. The numbered close-ups were taken at those positions. P08 is at the upper edge of G01 and was also read on a close-up from page.jpg.

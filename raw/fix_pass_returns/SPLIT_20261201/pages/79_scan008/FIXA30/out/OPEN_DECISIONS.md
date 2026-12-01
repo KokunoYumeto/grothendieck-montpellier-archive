@@ -1,0 +1,2 @@
+P05. The selected ordering was called ω_A; here the sign is unmistakably α, which named its map. P17. The subscript F on S is equally clear. Both signs remain in the transcription.
+P17 and P19. The standard LaTeX command \rlap records two overlapping forms without marking them as struck. Before x the older curve could be a parenthesis, or simply the first part of the brace. At P19, the small z and the y are adjacent; whether the heavier z is cancelled remains open. The ink layers at the final F are separately visible.

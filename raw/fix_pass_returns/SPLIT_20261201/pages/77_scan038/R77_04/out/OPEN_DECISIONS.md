@@ -1,0 +1,4 @@
+- P03. The darker upper arrow ends in a point and the lower shaft has a left curl and a blunt right end. The diagram notation was kept with the observed distinction.
+- P17. The reading résultats calls for more high and crossed strokes than the ink shows. Sortes is the closest visible skeleton, with the opening shape still uncertain. Only valables stands above the line. 
+- P19. The generic margin locator was used first on the opening quantifier, which is an insertion and already appears in the heading. The hatching beside the diagram is the other margin feature. Its lower strokes do not settle the earlier letter, so its doubt is retained.
+- P21. The exclamation and the long left grouping stroke are both visible. The existing LaTeX grouping retains both.

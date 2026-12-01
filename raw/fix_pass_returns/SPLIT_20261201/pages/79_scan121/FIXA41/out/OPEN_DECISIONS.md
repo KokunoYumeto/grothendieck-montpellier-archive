@@ -1,0 +1,4 @@
+P09–P10. The letter in groupe has an extended loop at lower right. The symbols here have a separate upper loop on a descending stem. The first one's foot turns up to join the numeral, while the second one's remains open.
+P11. A short stroke lies within the first closing mark. Whether it cancels the mark or retraces it is open. The braces enclosing the three vertices and the later closing brace at P12 are distinct.
+P19. The composite numeral has a closed lower loop and a heavy horizontal cap. Six is the end of the range in the preceding construction. The paler contour admits a five; \rlap retains the superposition without a deletion stroke.
+P21–P22. The long curve is an insertion leader. The two A shapes are written over F-shaped letters at the same locations on the baseline. Their indices are shared. The edge-set clause makes A the active letter.

@@ -1,0 +1,1 @@
+P06 and P25. The listed replacement starts inside the display tag and P06 ends before the TikZ environment closes. The replacement uses the delimiters in context so the finished page keeps one tag and one diagram. P25's margin drawing is already transcribed beside (6.2.4).

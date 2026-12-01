@@ -1,0 +1,1 @@
+P28 was located only as a margin note on the small page. The pencil 89 is the archive foliation, already recorded in the page header. G01 places the short comment directly above the struck quasi. The answer records that comment at its anchor.

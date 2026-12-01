@@ -1,0 +1,2 @@
+P21. The enlarged mark curls farther than the bar over η in P30. A ring notation records the shape, and a curved overbar remains possible. The open reading uses the standard LaTeX command mathring.
+P34. The only note with this content is written in the left margin, marked for insertion after k. It is already present there as an insertion. Choosing the additional margin copy would print the same physical note twice; the struck lines at the bottom are a different passage already represented in the base.

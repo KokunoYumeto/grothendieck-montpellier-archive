@@ -1,0 +1,8 @@
+# Open decisions
+
+- **P14.** The central descender survives the cancellation and supports the p in isomorphisme, with the tall stroke after it. The shorter schéma cannot account for this descender or the final run.
+- **P40.** The separate straight overbar on a wavy m is the notebook's contraction for même. The following line in G03 contains a second instance. Set the contraction with an overbar. The use of the same conventional math macro does not change the surrounding formulas.
+- **P42, P52 and P53.** The supplied formula notation is protected. In P42_c02 the open O bowl has no U upstroke. Compare the clear U silhouettes on G01 in the covering, on G02 in the universal case and on G03 in U = A. Compare the actual shallow brace beneath Ker in P52_c01 against the angular hat above R-red and the tilde in G04. The braces and the different positions are recorded without replacing the formulas.
+- **P59, P61, P63, P78 and P84.** The darker cancellations cover letter joins. Keep the supported readings of the surviving writing, including the raised objets and fractions, with doubts on the material under the strokes. At P84 the left-edge crop from page.jpg is necessary to separate the strike from forment, and there is a gap in sense after it.
+- **P51 and P68.** Page.jpg provides the location of both left-edge headings. P51_c01 shows the plain numeral 6 before the words. The supplied scan confirms the separate underline under 7 and matching anneau intègre.
+- **Unlisted words.** Compare the supplied scan for the lines and marginal notes outside the group images after the blind reading stage.

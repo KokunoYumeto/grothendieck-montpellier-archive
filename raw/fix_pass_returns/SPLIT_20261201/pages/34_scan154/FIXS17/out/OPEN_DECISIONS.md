@@ -1,0 +1,2 @@
+- P25. The two copies of the outline overlap, so the word is retained as a retracing. There is no separate line through it.
+- P27. The close-up on the next line shows the l attached to the existing apostrophe and abbreviation. The crossed expression at the far end of that line lies outside this span.

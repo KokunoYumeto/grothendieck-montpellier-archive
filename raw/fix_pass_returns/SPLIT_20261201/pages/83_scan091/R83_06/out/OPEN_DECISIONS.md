@@ -1,0 +1,3 @@
+- P01–P03 and P08: Mathematical alternatives inside the displays or inline formulas are reserved for the formula pass. The questions include cancellation contents and the placement of the equation tag. The raised star shapes are clear comparators in G04 after the two k's. G02's second raised mark is thicker and shows two prongs. The crossed upright after Q below the brace differs from the clean t in bb't by two superimposed oblique strokes.
+- P09: The ending under the two-line cancellation could be enne or en. The strokes after the y run longer than the ordinary en above, so enne comes first. The ending lacks a distinct a ring.
+- P10 and P13: A single close-up each leaves the struck end of the first word group and the densely crossed loop open.

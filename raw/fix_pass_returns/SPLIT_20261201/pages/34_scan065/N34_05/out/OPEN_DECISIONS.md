@@ -1,0 +1,2 @@
+P05. The two offered readings miss the short word in the leader. Comparison with géométrique just below showed that the insertion lacks its final descending q. The joined letters read galoisien; only that word is inserted.
+P08. The subscript is a compact patch with a sloping upper stroke and lower loops. The ink does not distinguish an independent bar. The long tail found in the geometric-point symbol in G03 is absent, so the two k readings are retained.

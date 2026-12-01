@@ -1,0 +1,5 @@
+- P07. The pale line passes through the crossed stem at the start of fait, and a gap precedes it. The heavy spots in en and at the right of fait are confined to those letter groups. The dotted portion and last short crossed stroke support the live en fait.
+- The short gap between au and n=2 in G01 and G02 has no letter strokes for cas. The extra row removes the introduced word.
+- P10. The raised terminal is merged with the right tip of l in the close-up. The abbreviation is clear, and its final raised letter is left open.
+- In the opening line above G01 the h, low o and final flat in P06_c02 give hom, with no second low o or independent ending. The norm in G01 has the same high curl as in the formulas of scan 43.
+- The explicit 45-minute checkpoint interval governs the closing instructions. The page checks finished within the first interval, so the final series check will package the deliverables at once.

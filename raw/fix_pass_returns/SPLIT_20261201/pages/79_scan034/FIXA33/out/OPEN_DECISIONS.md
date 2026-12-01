@@ -1,0 +1,2 @@
+P05–P07. A competing span duplicates (84). Each occurrence of the presentation belongs once, on its own line. The overlaid ink on par and on the redrafted predicate does not fully reveal the order of the strokes.
+P12. The first index has two apertures within an outer oval. The presentation favours 0; the manuscript also permits ∞. P16 ends against the black page edge; a continuation cannot be read here.

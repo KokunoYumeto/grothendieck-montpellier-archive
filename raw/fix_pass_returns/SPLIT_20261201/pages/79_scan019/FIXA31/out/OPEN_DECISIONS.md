@@ -1,0 +1,1 @@
+P16. A separate fleck and overlapping diagonals obscure the beginning of the deleted abbreviation. The last descender resembles g, but the number of earlier letters remains open. The dot follows the closing parenthesis of the label.

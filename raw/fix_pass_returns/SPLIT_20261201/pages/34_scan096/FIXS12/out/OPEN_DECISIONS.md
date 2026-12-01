@@ -1,0 +1,3 @@
+- P01 and P15. Both numbers are overloaded. The form at P01 leaves the added group open, while the top and lower turn at P15 support 5.
+- P02, P05, P06, P08, P10 and P11. Crossed traces leave several short phrases and draft references partly covered. The separate current (1.19) has a lowered tail on its final digit and was kept.
+- P16 and P17. The stroke under arguments connects to the g's descender. The shorter line under the beginning of singularités is independent. A letter-level underline represents the latter's extent.

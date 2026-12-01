@@ -1,0 +1,3 @@
+- P07: The mark to the right of zero has a heavy curved arc under lighter zigzags. The base treats it as a doubted struck \(\rho\) within display math. The wording scope of this pass keeps the display reading.
+- P10: The heavy starting stroke can be either a strike through the abbreviated word or retracing over it. The doubt keeps both states, putting the separate-strike reading first.
+- P06: The article has a distinct l loop. The parallel phrase below suggests « au rev. » was meant, so the ink reading is retained with a flag.

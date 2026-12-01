@@ -1,0 +1,3 @@
+P01 and P14. P14 clearly separates the star from the C and the bar. At P01 they meet at the shoulder, so the possible retracing remains an alternative there. P12 has a compact raised wedge, with P14 giving its identification in the immediate restatement.
+P28. The outer curve leads back to descente. The smaller parentheses belong to the citation. The ending of the abbreviation and the overwritten numeral are retained as doubts.
+P29. The G04 line reads géom. normal irréductible. The packet puts unibranche immediately before the editable stretch. The stretch itself covers irréductible only. Adding normal there would duplicate the adjective position. The preceding word is recorded here for the run that covers it.

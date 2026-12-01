@@ -1,0 +1,1 @@
+P04. The first reading and both candidate transcriptions suggest a condition on D, but the scan does not exhibit a separate D here. Only the two visible word groups are represented. P08. An indistinct older exponent survives before n. P13. The sequence reaches the cropped right edge; its terminal zero is uncertain.

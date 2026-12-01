@@ -1,0 +1,5 @@
+- P01 and P05. The crossings leave an unreadable group and a possible les, respectively. Neither supplies enough surviving pen motion to restore the full word or number.
+- P03. The very dark first letter in the support index still has two plausible outlines, Y and X. The low alpha is clear. No independent zero is visible.
+- P08 and P09. The overlapped strokes obscure the middles of the struck words. Retain the legible parts and mark possible forms under the strikings.
+- P11. The lettered alternative includes the written-in words already assigned to P12. The two places are applied once each.
+- P13. The small curved trace in the first coefficient is crowded into the closing bracket. It leaves the presence of the first nu open.

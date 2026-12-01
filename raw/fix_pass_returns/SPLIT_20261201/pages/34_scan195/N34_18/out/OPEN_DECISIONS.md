@@ -1,0 +1,5 @@
+P13 and P21. The candidate with the map adds a comma inside the math already followed by a comma. The candidate with the tilde supplies math delimiters inside the surrounding math. The rows retain the signs in their existing environments.
+P23. A thin curve survives through a darker zigzag between Pi and the equality. One closing parenthesis, for the arguments, is visible at the far end. The crossed opening is retained in doubt.
+P33. The enlarged insertion plainly has a footed 1 between the looped ell and the small crossed character. A lowered X gives the unit of X. A running y would refer back to X. Both arrangements preserve the numeral.
+P37. The framed words have a continuous leader into 6.15 and the condition is already written there. Adding the margin candidate would repeat the same ink.
+Series checkpoint timing. The instruction about the final feedback call mentions the checkpoint script, which unconditionally saves a ZIP. The specific timing rule permits a checkpoint only at 45 minutes. A checkpoint is due in the final call only if the interval has elapsed.

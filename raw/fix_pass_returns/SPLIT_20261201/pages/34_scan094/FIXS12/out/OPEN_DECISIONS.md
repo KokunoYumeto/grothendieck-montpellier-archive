@@ -1,0 +1,5 @@
+- P07. The blue diagonals obscure the original letter after the colon. The surviving wave accompanies U, and the S underneath the multiplication sign has no separate wave.
+- P08 and P10. The broad crossed cluster between (2.6) and 2.7 obscures writing at both places. The relatively clear 2.7 and Ici remain in order after the earlier tag.
+- P16, P21 and P28. The deletion's ending, the degree of Psi and the abbreviated noun remain open for the local reasons stated in their rows.
+- P20. The small two-part mark after Donc may represent à in the familiar idiom. It is the locator's existing colon, outside the span assigned to P20. The answer sets the words within that span.
+- P38. The candidate duplicates the body already represented at P04–P09. There is no second copy in the margin.

@@ -1,0 +1,1 @@
+The closing instructions mention running both series scripts together. The checkpoint rule separately requires 45 minutes of work before saving a checkpoint and forbids a checkpoint at any other time. The checkpoint script always writes a new ZIP. The closing call therefore tests the elapsed interval before invoking it, and runs the final script immediately.

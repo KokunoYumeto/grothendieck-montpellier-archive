@@ -1,0 +1,4 @@
+- P04. The underbrace follows the canceled tensor expression, with a lowered Eν beneath its right side. Keep the notation for the brace and the uncertainty about the obscured expression.
+- P06. The expected modulus and the word-level alternatives carry powers. The close picture shows only the lowered Z/ℓZ. Preserve it and flag its relation to the preceding definition.
+- P18. The ruled cancellation ends at ce qui. The underlying writing is partially retraced and the two membership strokes are read at limited confidence. Preserve the visible exponent ν in the last part of the cancellation.
+- Run label requested in the packet, observed 2026-12-01 at 11:19 CET. The available session tools did not expose independent model and reasoning-effort metadata.

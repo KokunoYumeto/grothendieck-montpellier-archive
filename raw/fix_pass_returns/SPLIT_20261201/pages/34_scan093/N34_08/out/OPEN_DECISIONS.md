@@ -1,0 +1,1 @@
+P21 is listed against G03, which shows the later two-column diagram. Its label (2,2) and all three columns are in G02. The answer uses G02. For P23 the enclosing leader is described in the row; its curves lie outside the diagram cells available for substitution.

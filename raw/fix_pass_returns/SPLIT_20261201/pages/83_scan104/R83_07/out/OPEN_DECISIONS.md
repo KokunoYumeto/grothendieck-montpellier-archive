@@ -1,0 +1,2 @@
+- At P14 the stroke through the final words masks the bodies between the initial low run and the final humps. The basal alternatives are retained after one enlargement. G04 shows no separate closing parenthesis beyond the bar.
+- The two superscripts after A in G03 both have a short angular top and a rightward tail. They supplied comparators for the recurring raised sign, which has no separate decision row on this page.

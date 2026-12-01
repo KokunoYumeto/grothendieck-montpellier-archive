@@ -1,0 +1,3 @@
+- The dark patch after the second i at P11 is broad enough to conceal part of the closing mark. I retained the original doubt without adding a prime.
+- P10 has two separate cancellation strokes, one over the still doubtful phrase and one through et. I recorded the two extents and kept the earlier underlying reading.
+- The superscript in G04 under the insertion leader is the short angular loop with a hooked tail also seen in scans 103 and 104. I relied on the local shape for the comparison and kept its given notation.

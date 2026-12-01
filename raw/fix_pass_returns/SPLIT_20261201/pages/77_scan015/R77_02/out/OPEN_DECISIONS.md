@@ -1,0 +1,4 @@
+- P04. The blot may cover a retraced digit or a cancelled sign. The base formula is retained under the packet's formula rule.
+- P18 and P21. The blue zigzag is continuous beside the lighter baseline and crosses the separate horizontal cancellation. The first hook remains doubtful. P21 retains the embedded base notation.
+- P25. The initial acute is visible before the p descender. The spelling usual in French is repère.
+- In the line beginning $q(x,y,z)=0$, G04 shows two stacked blue touches at the position of the prose à in the base. I kept the base there because this unlisted change would introduce punctuation through extra.tsv.

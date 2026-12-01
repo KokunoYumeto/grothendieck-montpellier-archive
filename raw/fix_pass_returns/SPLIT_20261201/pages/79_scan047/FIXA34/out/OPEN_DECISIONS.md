@@ -1,0 +1,1 @@
+The ink over the beginning of moins can be a correction or retracing. Its final three letters are clear and have no strike. The upper mark beside the L prime is heavily worked, while the subsequent references have an unadorned L prime.

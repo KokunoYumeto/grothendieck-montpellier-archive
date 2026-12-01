@@ -1,0 +1,1 @@
+The standard barred roman m represents the manuscript's abbreviation for même. The lower transport line repeats its verb with a horizontal ditto stroke. For the marginal comparison I preserved the arrows in their visible order; the alignment leaves the antecedent of the lower implication open.

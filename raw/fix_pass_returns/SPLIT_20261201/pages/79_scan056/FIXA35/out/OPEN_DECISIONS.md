@@ -1,0 +1,1 @@
+The M01 transcription follows the diagonal writing independently of the vertical line bordering the definition. The word transporteur and its underline are jointly supported by the noun's descender and high t. The crossed raised mark on t is left open.

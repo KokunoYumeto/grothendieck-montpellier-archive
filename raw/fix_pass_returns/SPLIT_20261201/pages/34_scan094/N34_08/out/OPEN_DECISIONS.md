@@ -1,0 +1,1 @@
+P38's location was given as the small whole page. Its lower edge contains a reference to 1.26 in the running text. The proposed note instead reproduces the field and map definitions, written once beneath (2.6). No separate marginal occurrence was added.

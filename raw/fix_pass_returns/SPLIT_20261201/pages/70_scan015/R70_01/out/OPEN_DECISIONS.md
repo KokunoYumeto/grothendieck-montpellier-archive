@@ -1,0 +1,3 @@
+- P01, P04, P08 and P30 mix notation with disputed cancelled or added prose. I retained the supplied mathematical expressions where the options differed, and used the ink for the extent, words and nonmathematical punctuation.
+- P20. The dense blue line obscures the joins and the word boundary. The original et bien and an undivided absolument both fit the surviving upright, loop and dot. The supplied reading remains first.
+- P29. The upper Ceci exige and the baseline exige survive in separate positions. I transcribed both because the baseline word has no cancellation through it and flagged the resulting duplication.

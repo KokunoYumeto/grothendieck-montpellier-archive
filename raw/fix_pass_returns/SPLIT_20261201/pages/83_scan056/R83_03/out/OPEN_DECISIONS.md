@@ -1,0 +1,1 @@
+- For the repeated orientation letter, the barred uprights in the first braced pair and in the G02 ordered pair differ from the lowered loop-and-stem shapes in the latter. The overwritten I-like sign in P06 was kept doubtful because the thin diagonal crosses both the upright and its foot.

@@ -1,0 +1,4 @@
+- P02 and P07. Alternatives that span the two consecutive displays are applied only in their individual places. The right Phi of (1.29) lacks the first one's foot and has a long continuous descender.
+- P04. The raised loop above H has a continuous right side into its dark head. It is read as zero after comparison with the separately dotted i on the left.
+- P09, P11–P14, P20, P23 and P26. The retained doubts follow the ink below the individual crossing strokes. In P14 the small wandering slash after (1.29) runs across the lines of the inserted note, with no second loop of a section sign. The separate left annotations have their own margin entries.
+- P29. The initial paired strokes and dot fit the family of suffit. Neither the hypotheses nor the precise inflection is spelled out distinctly enough to expand the ending.

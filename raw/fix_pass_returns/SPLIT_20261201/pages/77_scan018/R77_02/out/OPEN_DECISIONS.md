@@ -1,0 +1,3 @@
+- P07. The long curved stroke is an insertion leader, as the hook leads to the baseline. The covered words remain in the base doubt notation and the mathematics is preserved.
+- P09 and P15. A descending stroke enters the cancellation from conique on the line above. It is not a prime. In G04 a single raised touch stands before the exponent 2 of the second ζ, unlike the first ζ with only the 2. Compare the separated high apostrophe in G05 d’abord with the more extended exponent 2 after ζ in G03.
+- P21. The low touch and the hook are distinct from the four dots. The hook remains open as a question mark.

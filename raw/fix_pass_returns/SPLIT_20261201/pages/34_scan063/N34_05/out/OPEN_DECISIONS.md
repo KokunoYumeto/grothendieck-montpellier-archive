@@ -1,0 +1,2 @@
+P25. The leader above the end of propreté carries struck words. The surrounding text already represents a striking at the end of 1.15. Moving that separate span would alter an unlisted place, and duplicating it would count the ink twice. Only the listed headword is set here.
+P15 and P31. The geometric point recurs in the G02 fibre subscript with a curled head and an almost vertical stem; the generic point in G03 has a low rising shoulder and longer leftward sweep. Each remains open within its own pair of readings.

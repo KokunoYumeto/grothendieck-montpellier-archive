@@ -1,0 +1,4 @@
+- P03. The grouped band clipped the word after on. The whole-page locator allowed a tight crop of the two descending g strokes, which identifies gagne.
+- P09. The partially canceled word and the small group before the opening parenthesis are separate uncertainties. The latter has a low curl that can be a tightly written ell or 6. The baseline continu remains visible, separate from the raised replacement.
+- P12. The presence of cancellation is clear. Its individual strokes cannot distinguish le from other short writing.
+- P25. The subscript position contains a cancellation. A hooked trace can fit an ell or a short 2. Retain the doubt inside that cancellation.

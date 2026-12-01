@@ -1,0 +1,1 @@
+P12 and P24 retain alternatives inside an editorial insertion where strokes overlap. P19 distinguishes a possible local strike from a retracing of B. The compressed function-word à at P17 is consistent with the syntax and the absence of further word bodies.

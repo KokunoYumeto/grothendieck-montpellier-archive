@@ -1,0 +1,5 @@
+# Decisions left open
+
+- P19 and P20. M01 covers only part of the left note. For P19 the separately viewed G02 boxes cover the sloping lines. P20’s first box instead caught the mathematical side remark below Δ. The footer on the page preview locates P20, and its rightmost mark was read from the footer close-up. The initial P20 observation records the other location rather than that footer.
+- P15 and adjacent line. The crossed sign after et is covered at the baseline. The potential abbreviation after the later et is tiny at the edge of G03 and indistinct in the page preview, so I retained the keyed form. The matrix and polynomial notation were left in the mathematical reading supplied in the packet.
+- Checkpoint cadence. The final-note instructions name a checkpoint in the finishing call, while the checkpoint section limits saves to the 45-minute cadence. The series can finish sooner. I followed the explicit timing limit and kept the final ZIP as the delivery when the first checkpoint was not yet due.

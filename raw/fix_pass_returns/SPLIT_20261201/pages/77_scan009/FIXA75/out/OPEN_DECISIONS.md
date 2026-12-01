@@ -1,0 +1,1 @@
+The G03 symbol in P16 has a divided oval and a foot, clearly different from the one-sided D in the top insertion. P30 has no checks above either of the parenthesized factors. Their product has the correct scalar weight, but the dual-factor notation used in the symmetric square is absent.

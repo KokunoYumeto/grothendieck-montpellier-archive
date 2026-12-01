@@ -1,0 +1,6 @@
+- P08 and P09. The end of the underline sits below sur, before X. Split the two actual ruled stretches at the line break.
+- P12. The lower stroke turns upward before flattening and the upper stroke is straight, matching the barred m abbreviation.
+- P17. The annotation is written alongside and below the overwritten closing bracket. Keep the bracket as cancelled and keep the annotation's own ending and loose punctuation. The short plural ending remains uncertain.
+- P24. The rising arms of a small crossing show below the overlaid i. Preserve both layers of that exponent.
+- P27. The oval is zero. Its comparison with the two at P29 does not support a correction to two.
+- P31. The mu has only its low ell and raised nu. The earlier parenthesized tensor exponent is absent here and has not been supplied.

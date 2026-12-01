@@ -1,0 +1,5 @@
+- P03. The final I stands outside both bounding lines. The upper horizontal is represented by an overline and the lower by the underlining macro.
+- P10 and P20. Each right-heavy shaft admits an arrow. Injectif and l'image de distinguish them from the clear set-difference dash at P25.
+- P18. The tall curled sign stands alone before the semicolon. Preserve it as a right curly brace even though the earlier opening is square.
+- P19. The tall loop is d. The same page's Alors keeps a distinct open A and tall l, and the connective before l'image supplies donc.
+- P29. The superscript is a compressed hook above a separate low mark. Its direction is compatible with two, as the cohomology and following twist require.

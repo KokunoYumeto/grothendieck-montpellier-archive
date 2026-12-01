@@ -1,0 +1,4 @@
+- P04–P05. The interlinear word has separately spaced flat strokes and a final x, consistent with anneaux. Its curved leader takes it to the gap before End; syst. and trans. are on the main line.
+- P06–P07. The competing text is anchored at the following symbols on the scan, not at a parallel reformulation of the sentence. Keep the existing mathematical notation and distinguish the light and dark states of cet.
+- P10. The tighter crop missed the word. The full G03 band shows the upturned ending used for the decision.
+- P16. The short map has a much smaller downturn than the two barbs of the lower map. The original mathematical formula, including its uncertainty on the upper stroke, stays in this pass.

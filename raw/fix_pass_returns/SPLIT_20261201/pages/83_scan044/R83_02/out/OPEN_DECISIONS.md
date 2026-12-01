@@ -1,0 +1,4 @@
+- P03. The crossed heading contains more than one attempt. Where the small pieces are obscure, keep their uncertainty and retain the supplied signs and formula.
+- P11. The offset lower dab and upper mark recur as à in the lines above and below. A colon beside the arrow in G03 has two shorter vertically aligned points.
+- P17. The source puts a comma on both sides of the purported closing stroke. The stroke starts the next word. The anchored span was extended left across the redundant comma and intervening space so the single visible comma survives.
+- P19. The clear phi in the last tuple group has its own loop and descender. The potential earlier phi sits in darker overlapping loops. It stays doubtful within the supplied formula.

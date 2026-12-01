@@ -1,0 +1,1 @@
+The two marginal notes were located on page.jpg and examined in close-ups. The same saved close-ups were also viewed upright without reducing scale. The standard fraktur and script letters distinguish the permutation group from the family of subsets.

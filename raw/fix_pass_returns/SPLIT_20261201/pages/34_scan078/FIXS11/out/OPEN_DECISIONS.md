@@ -1,0 +1,5 @@
+- P01. The opening abbreviation admits i.e. or p.q. The mark over C meets the letter and is treated as retracing. P14 provides a detached bar on this scan.
+- P04. The first dark shape under the strike is a tall loop and the last is crossed. The comparison's ramifié leaves the ending unexplained. Read dominant at medium confidence.
+- P12. The short stroke is separated and has no vertical or diagonal extension. Keep it as a raised minus. Tracé is the reading of the flattened following word in context.
+- P28. The left curl is continuous with the leader, so there is no outer opening parenthesis. The independent parenthesis at SGA remains. Its dense numeral is open. The short strike immediately below is unreadable.
+- P33. No distinct earlier word is recoverable under the double upright. The two forms preserve the uncertainty about whether it is one retraced word or a strike before nous.

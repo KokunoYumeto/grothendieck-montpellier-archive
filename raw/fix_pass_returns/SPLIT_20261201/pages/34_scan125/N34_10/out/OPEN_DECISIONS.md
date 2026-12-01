@@ -1,0 +1,2 @@
+P17. Both alternatives underline Ψ. The close-up shows bare paper beneath it, while P21 actually has an underline. The full replacement retains the original display tag and the capital P for the invariants. The U is as tall as the H in G03.
+P28. The manuscript phrase ends immediately before « à priori ». The following words of the base fall outside the assigned place and read differently on the picture. The replacement ends at « intervenir » so that it does not duplicate or silently replace those neighbouring words.

@@ -1,0 +1,1 @@
+P08. The stepped boundary crosses the introductory and closing words and encloses the formula and its number. I treated this as a block cancellation. A short apostrophe-like stroke survives before est. The lower part of the sheet has no heading.

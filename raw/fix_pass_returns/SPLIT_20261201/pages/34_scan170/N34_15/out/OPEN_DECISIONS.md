@@ -1,0 +1,2 @@
+P18. The short cap is over the right upright alone. Its position favours a cursive 5, while the two straight stems admit II. The packet supplies no independent locator that could decide the numeral.
+P21 and P31. The short insertion under « normalisé » and the four slanting marginal lines have separate leaders. The marginal lines are recorded once, at P31. The diagonal cancellation crosses the words inside the marginal leader.

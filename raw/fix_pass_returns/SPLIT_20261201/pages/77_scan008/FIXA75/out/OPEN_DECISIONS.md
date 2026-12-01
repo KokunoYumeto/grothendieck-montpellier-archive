@@ -1,0 +1,2 @@
+In (2) the last subscript resembles the short 1 of the preceding mixed term, while the later corresponding pair has a bent 2. The diplomatic reading retains the repeated term. In (3) the last raised digit is 2. Its preceding thick stroke does not distinguish an overwritten plus from a minus. Neither sign gives the expected weight ζ.
+The extra hooked mark after u has no matching opening brace. The number above the line at P14 combines the curve of a 6 and the upper bar of a 5. Five is the favoured final numeral in the context of the explicit list.

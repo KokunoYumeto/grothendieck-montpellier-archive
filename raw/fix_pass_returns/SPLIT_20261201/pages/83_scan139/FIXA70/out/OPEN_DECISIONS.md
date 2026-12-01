@@ -1,0 +1,3 @@
+P10/P26. Retain the overlapping characters at one position with \ooalign in a math atom. The first b in P10 is retraced; the distinct low loops of b remain inside the two following open cs. At the end of P26 the two horizontal strokes form a z under t.
+P18. The image ends within the superscript. Keep the two readings of the remaining bent stroke, with the mathematically supported square first. The fraction has an additional looping stroke through it.
+P23. A terminal scratch follows two clearer crossed fours. A low z or a cancelled minus fits its surviving flat strokes; no separate upright for a plus is visible.

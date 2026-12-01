@@ -1,0 +1,4 @@
+- P03. The final E has a fine detached high stroke offset to the right. It may be a bar or stray neighboring ink.
+- P09, P15 and P24. The longer bends are insertion leaders. Separate heavy blue strokes cover old words and symbols. The open readings retain the recoverable parts under those strokes.
+- P23. The apparent short form of dimension is dim, as in the two earlier occurrences on the leaf. The place itself sets the marked S only.
+- P29. The winding stroke after the prime has no clear attachment to X. The nearby word and final angular form leave the alternative between the nominal phrase and abbreviated theorem language.

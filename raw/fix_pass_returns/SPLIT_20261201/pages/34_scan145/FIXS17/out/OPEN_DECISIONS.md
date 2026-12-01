@@ -1,0 +1,3 @@
+- The scope changed after the first look at this scan. The twelve rows still listed by the packet tools retain their existing readings; the remaining rows are outside this pass.
+- P27. The separate dark cancellation and lighter off-line replacement support inserting the raised phrase ahead of « les ». No second comma survives at the end of the phrase.
+- P30 and P31. In the first cancellation the letters beyond g are masked. In the second the i and the ending survive partly, with singular and plural both possible.

@@ -1,0 +1,2 @@
+P03. V is above the writing line; nearby bracket strokes make a separate lower letter uncertain. P06. The two high horizontals are compatible with the arms of E.
+P07. Keep the existing baseline word quotient outside the replacement. P19. The centered separator visibly undulates; a short TikZ Bézier path records its contour.

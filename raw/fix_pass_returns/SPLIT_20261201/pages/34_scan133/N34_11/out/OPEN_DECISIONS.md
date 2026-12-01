@@ -1,0 +1,1 @@
+P01. The rightmost connectors have no distinct heads. The diagram notation specifies the base-change projections and renders their shafts headless. The upturned, heavy head between Xη and U instead points visibly to U, so that direction is retained and flagged. The upper left connector has one shaft with retracing, insufficient for a second map.

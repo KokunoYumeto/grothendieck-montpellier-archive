@@ -1,0 +1,3 @@
+P06/P33. Le renvoi supérieur s’arrête à « dans un » ; le cadre de gauche donne « module E de t.f. sur Z-ell ». La phrase est répartie entre les deux emplacements d’origine.
+P17/P22/P27. Les deux traits entre groupes ont une terminaison épaissie à droite. Le label placé à gauche de la seconde flèche se retrouve dans la phrase à la forme d’un alpha suivi d’une parenthèse. Aucun phi indépendant n’a été ajouté.
+P34. Les deux dernières lignes de la note restent difficiles. L’encre épaissie sous général touche le bas des lettres. Soulignement et rature sont conservés comme possibilités, devant la lecture V-alpha quelconque.

@@ -1,0 +1,3 @@
+- P03 and P05: On G01 the crossed/retraced c area differs from the clean neighbouring b and c. The raised star by the first k has a third bar that the final raised mark lacks. The hooked raised 2 after t has a clearer counterpart in G03. These marks stay in the existing mathematical reading for the formula pass.
+- P14: The heavy shape beside Reste is attached to a diagonal that crosses toward the margin. It can look like an isolated A when the diagonal is cut off.
+- P23: The margin is clearest in two overlapping close-ups. The point where the long diagonal meets the condition in delta remains hard to separate from the main text. The existing note and its doubts are retained.

@@ -1,0 +1,1 @@
+The sequence shafts have very small or absent heads. They are encoded as arrows on the evidence of their right ends and the stated extension. The old layer of the doubled V is recorded without implying a separate horizontal cancellation.

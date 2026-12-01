@@ -1,0 +1,1 @@
+P12 and P15. Minute terminal turns and a fully headed diagonal supply comparators for the other shafts. The descriptions of geometric points and field inclusions settle the direction of the shafts whose heads are indistinct. P15 preserves the packet’s tikzcd convention for a cancelled field diagram, with the cancelled labels and three staggered rows.

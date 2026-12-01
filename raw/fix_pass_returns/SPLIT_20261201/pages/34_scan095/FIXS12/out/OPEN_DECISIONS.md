@@ -1,0 +1,3 @@
+- P01 and P03. The alternatives running across both displays were split at the intervening avec. In (2.5)bis) both right brackets remain visible.
+- P03. The mark after the second g subscript has the same narrow loop as the visible ell in the limit index. The unpaired mathematical role is flagged. The word crossed above the first g remains tentative.
+- P04. There is a compact ink mark before the last inclusion sign. Its lower exit resembles a comma, and the dense upper part leaves a semicolon possible.

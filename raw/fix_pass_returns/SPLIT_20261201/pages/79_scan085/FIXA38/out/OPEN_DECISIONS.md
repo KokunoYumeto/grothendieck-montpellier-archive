@@ -1,0 +1,1 @@
+P10 uses \mathord{\rlap{$A$}F} to superpose the letters, with a single tilde on the second occurrence. There is no independent cancellation stroke. The empty right side is visible in the group picture and the close-up.

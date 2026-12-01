@@ -1,0 +1,1 @@
+The hooked stroke before det in the target is separate from the d, with no closing stroke after M. The star-bearing loci in the last paragraph are joined by an angular wedge. The following membership condition interprets this as intersection. Both features retain their visible forms.

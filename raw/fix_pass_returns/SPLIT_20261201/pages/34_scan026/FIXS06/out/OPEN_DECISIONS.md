@@ -1,0 +1,4 @@
+- P01 and P03. Long obliques cancel the argument and shorter dark strokes revise words within it. Keep the local changes and the underlying wording with the remaining doubts.
+- P02. Both signs have a curved upper stroke and a flat lower one. Preserve both ≃ signs.
+- P16. The same article is plainly written at the previous line end and again at the next line start. Keep both and flag the repetition.
+- P22. Read the separate sloping qualifier with the note above it. The curve leads toward it without a matching closing parenthesis.

@@ -1,0 +1,1 @@
+The two marks in (18) denote même; their abbreviated written form is retained. The mathematical sense distinguishes the oval of 0-connexe from lowercase o. The lower margin has lowercase f at a place requiring the set of all faces.

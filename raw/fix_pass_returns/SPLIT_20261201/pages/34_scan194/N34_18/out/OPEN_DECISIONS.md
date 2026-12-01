@@ -1,0 +1,2 @@
+P04. The mirrored curves with a common cross-stroke also occur in scan 193 P13 and further down this page. In both places they name the system. The font identification remains open, with the same script reading first. Here the offered alternative uses Fraktur. The stroke under the formula is its insertion leader. The two tall strokes of the baseline word and the absence of i dots favor allant.
+P11. The two tall strokes entering the superscript descend from the two p's in the line above. They supply no deletion inside the superscript.

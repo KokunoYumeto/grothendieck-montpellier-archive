@@ -1,0 +1,1 @@
+P01–P02 and P04–P05 each delimit two separate stretches. P11 and P14 have superposed letters without an independent strike through either letter. The contextual final letters are retained and the visible superpositions described in the rows. The blank braces in P19 and P21 stand for the previously displayed expression.

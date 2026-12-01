@@ -1,0 +1,1 @@
+The unit signs vary. At P04 and P08 the abbreviated upper forks permit both conventional symbols. At P20 the diagonal strokes meet without a lateral ray, and P22 has a distinct lateral ray. Each is read at its own occurrence.

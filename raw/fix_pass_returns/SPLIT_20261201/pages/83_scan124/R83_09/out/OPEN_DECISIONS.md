@@ -1,0 +1,3 @@
+- Formula-only spans P12, P13 and P25 keep the supplied mathematics. The separate 2 marks in G03 on u and v have curved tops and short bases, like the 2 in G01's quotient; the narrow prime of H' is a single tick. The k in the G01 parenthesis and the final quotient has an upright and short angled arms. The layer under the overwritten quotient does not expose a complete second k.
+- The opening and closing double ticks around unipotente in G01 match the two double ticks around cas types in G03. Retain the supplied quote notation. At P06 the dark strike begins after the closing ticks.
+- Top and bottom prose beyond the generated bands was checked against the supplied scan. Listed decisions use the bands and packet close-ups.

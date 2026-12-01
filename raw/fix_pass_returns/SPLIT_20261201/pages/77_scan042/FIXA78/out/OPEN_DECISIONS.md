@@ -1,0 +1,1 @@
+P02 retains the distinction between the straight-descending first letter and the left-footed g below it. P25 keeps both crossed expansions and the surviving coefficient as written. The small word above Mₙ belongs to the preceding prose line. The final type of the generator's initial remains uncertain.

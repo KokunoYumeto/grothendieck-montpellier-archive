@@ -1,0 +1,2 @@
+P12. The two shapes occupy the same final digit. A separate deleted number followed by another number would duplicate the single visible 1 and dot. The heavier loop and descending hook favour 9; the underlying angular strokes also allow 4. Both readings are retained in one doubt mark.
+P23. The 1) is outside the box on its horizontal leader. The possibilities were to start at Pour or to include the call number. Its own strokes are legible, so the margin transcription includes it.

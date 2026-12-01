@@ -1,0 +1,3 @@
+P04, P06, P08, P12 and P14. I used \underset to record two letters sharing one footprint. In P06 only the scribbled ending of the lower line is crossed. The bracket there spans lambda-s, although the commuting elements identify the entire expression with the one below. In P12 the two expansions have ticks but no horizontal underbraces.
+P07. The initial upright and the final crossed stem point to different lettered readings. The literal possibility «dont» precedes «soit» because it fits the initial stroke. Only «soit» gives the French construction here.
+P08. The slender strokes in the label and the Z are earlier forms, overlaid by the darker ink. The last digit of the equation number has a shorter foot than in «32 bis». I read 32 with the latter as comparator.

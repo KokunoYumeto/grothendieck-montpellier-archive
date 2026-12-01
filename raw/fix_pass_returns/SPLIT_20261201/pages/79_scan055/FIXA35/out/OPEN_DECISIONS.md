@@ -1,0 +1,1 @@
+For letters written over older letters, the deleted macro identifies the displaced form; the observations distinguish overwriting from an independent strike. In (138) the right-hand brace is visible at the sheet edge. In (139) no inequality was changed to recover a plausible implication.

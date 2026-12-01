@@ -1,0 +1,1 @@
+Several margin prompts have identical location text. Their actual anchors were identified from wording and leaders after unsealing. Original independent observations are retained. The title appears once at top right, so the extra occurrence proposed at P25 is empty. The two forms of Z are left open at P07.

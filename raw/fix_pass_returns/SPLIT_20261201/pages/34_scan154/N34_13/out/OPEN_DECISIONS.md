@@ -1,0 +1,1 @@
+P22 has a light slant after the inserted x, visibly separate from the insertion leader. Its position allows a closing curve or a prime. I retained both possibilities, favouring the unprimed point because the clause excludes the original x.

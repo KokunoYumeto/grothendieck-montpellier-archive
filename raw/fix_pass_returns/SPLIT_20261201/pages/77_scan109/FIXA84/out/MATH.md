@@ -1,0 +1,4 @@
+For opposite choices of orientation, \(f_{-\omega}(x,y)=f_\omega(y,x)\). Applying the involution to the value has the same effect as exchanging the factors. On the diagonal, \(f_\omega(x,x)=i(x)\).
+The discriminant of a ternary form changes sign under \(q\mapsto-q\). The manuscript writes a positive tensor square of \(\omega\) here; the preceding page had a negative tensor square.
+The indicated isomorphism identifies the ternary space with the trace-zero part of the quaternion algebra \(\mathcal M\). Its form is minus the reduced determinant, so identifying \(-q\) with that form identifies \(q\) with the determinant.
+\(X\) is the projectivized trace-zero, determinant-zero cone. The affine quadric requires trace zero and determinant \(-1\). The complement of the diagonal in \(X\times X\) is the stated source for the affine isomorphism.

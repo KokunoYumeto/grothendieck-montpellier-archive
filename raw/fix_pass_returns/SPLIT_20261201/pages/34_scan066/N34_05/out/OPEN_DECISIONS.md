@@ -1,0 +1,2 @@
+P02, P07 and P10. All three marks are small rings above the baseline. P02 has a retraced lower edge; P07 and P10 leave the top open. The same circle is transcribed in all three identity-component symbols.
+P18. The maximal ideal is written in ordinary running hand, as at its definition. The packet's fraktur m denotes that same object in both quotient and localization. The second close-up shows empty space where the proposed soit would stand; the ellipsis is flagged.

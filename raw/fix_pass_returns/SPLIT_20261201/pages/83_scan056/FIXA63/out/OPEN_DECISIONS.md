@@ -1,0 +1,1 @@
+P16 has an opening parenthesis before the primed vertex and just one closing curly brace. The visible delimiters are retained. The final group of the sequence has a retraced upright with a low loop and remains open.

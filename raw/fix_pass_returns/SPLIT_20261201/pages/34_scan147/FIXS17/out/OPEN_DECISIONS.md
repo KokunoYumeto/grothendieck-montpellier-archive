@@ -1,0 +1,2 @@
+- P18. The two middle letterforms are compressed under a loose dash. The sentence strongly suggests an example or specification of when the assumption holds, but the skeleton does not establish a unique expansion.
+- P26. The baseline touches the lower edge at the first word. The faint word group before the reference admits two readings.

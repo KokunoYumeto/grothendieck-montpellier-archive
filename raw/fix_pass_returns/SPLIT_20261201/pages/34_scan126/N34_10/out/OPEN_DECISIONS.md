@@ -1,0 +1,3 @@
+P16. A top rule bends down at both ends, leaving the bottom open. A standard LaTeX array with two side rules and a single hline reproduces the extent, including the number at the left. A closed box and a bare display each miss a visible feature.
+P17. The locator led to the inserted formula. The full span also contains its leader and residual baseline words. The leader obscures the first of those words, while le remains visible beside it. The resulting repetition of the article is recorded for review.
+P27. The struck MLAR text already occupies the preceding span. Only the replacement belongs here. The last reference digit resembles c, and the preceding digit admits two readings.

@@ -1,0 +1,2 @@
+- The 1 in the clean matrix and the open upper-right 1 in the first crossed matrix have straight stems. The index after the second A in the first prose line has a slightly longer upper hook than the first index. This small mathematical ambiguity is retained for the formula pass.
+- P03: The upper replacement has no separate pointing stroke. It is placed after the deleted onset in the transcription, as in the base, and the merged vertical of d does not add an apostrophe.

@@ -1,0 +1,1 @@
+La consigne de fin mentionne le script de checkpoint dans le même appel que le bilan, tandis que la règle de cadence réserve strictement les ZIP intermédiaires aux échéances de 45 minutes. Le script de checkpoint est donc conditionné à cette échéance dans l’appel final ; si elle n’est pas atteinte, seul le ZIP final est créé.

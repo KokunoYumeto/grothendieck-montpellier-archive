@@ -1,0 +1,3 @@
+P10. The manuscript abbreviates semi-local by writing a small raised 1 and lowered 2 on either side of a slash before local. The transcription preserves the sloped fraction.
+P16 and P18. The first dotted letter of the second edge has both a lower y-like fork and the horizontals of z. Standard \rlap preserves the overlap. In P18 the curved foot below P may belong to a retrace or an earlier S; the alternative remains open.
+P20. The horizontal body word est passes through the oblique note; it accounts for the apparent extra writing before et faces. The underline begins in the opening syllable of connexité. The flattened ending before à un sommet admits the feminine plural used for both incident nouns.

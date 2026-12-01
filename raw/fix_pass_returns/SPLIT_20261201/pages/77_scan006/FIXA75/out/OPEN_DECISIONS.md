@@ -1,0 +1,1 @@
+The page diagram has two columns. The uncertain right-hand trace fragment and the struck line below it are preserved in the second column. The looped γ in the first diagram is compared with its repetitions under V and in the parenthetical name of the plane. The determinant is ovalled by hand, represented by the packet's existing boxed notation.

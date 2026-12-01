@@ -1,0 +1,1 @@
+The doubled line at P20 is straight under det k, with a small k underneath. Its placement identifies the scalar line. The first of the cancelled word forms is too obscured to count two det abbreviations confidently. The absence of a prime in the live product is recorded separately in flags.tsv.

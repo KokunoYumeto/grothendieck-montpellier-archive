@@ -1,0 +1,2 @@
+- P01. The first line continues the preceding scan. The reading « interpréter » also makes « peut » worth reconsidering at that scan's last word in a joint reading of the two scans. Scan 151 had already been closed.
+- P20. The word evidence resolves the canceled phrase. The citation number and its subdivision retain the packet's existing reading under the scope split.

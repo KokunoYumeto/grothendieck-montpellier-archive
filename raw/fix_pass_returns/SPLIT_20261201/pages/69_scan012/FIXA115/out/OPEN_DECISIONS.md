@@ -1,0 +1,3 @@
+P02 includes corrected drawings and their cancelled predecessors. The lower rectangle in D5 and the earlier D7 prism keep their hatching. In the final graph three outer connections are drawn in interrupted segments, traced to the visible endpoints in P02_c17. These segments are encoded as broken strokes.
+The name above the cancelled triangle and the subscript of the cancelled last graph remain uncertain. The legible numbers and replacement circled D7 have their own decisions within the table.
+P19's text span includes de C after the raised pleins. P20 begins after that C. P24 keeps the manuscript's point between the outer group and the parenthesized inner product instead of expanding the group law.

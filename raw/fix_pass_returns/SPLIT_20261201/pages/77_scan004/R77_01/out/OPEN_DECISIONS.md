@@ -1,0 +1,5 @@
+# Decisions left open
+
+- P22. The first box included the entire locating phrase. It gave a 700-pixel image from an 830-pixel scan span. The disputed ou was clear in G02 beside un, so I used G02 for the distinction without cutting a duplicate close-up.
+- P03, P08, P20 and P28. The black crossing, flattened raised strokes or blue overmark make the obscured contents uncertain. Favoured fragments are recorded only where the surviving ink supports them. P03 keeps the packet’s single unreadable struck heading with its rule.
+- Repeated formula signs. In G02 the marked head of the arrow after the squared term and the turned right end before zero were compared with the short flat strokes at the start of the sequence. G03 shows a full arrowhead on the first X-to-X′ stroke and a very short turn on the lower stroke. G01 and G02 also show different weights of retracing on the U-shaped torsor symbols. The mixed prose pass preserves the base formulas, including the first short sequence strokes, as directed. The page preview supplied the context of text below G04.

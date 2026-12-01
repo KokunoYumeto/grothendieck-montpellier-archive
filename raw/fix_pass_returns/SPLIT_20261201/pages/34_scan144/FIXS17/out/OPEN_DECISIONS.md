@@ -1,0 +1,7 @@
+- P01 and P02. The overwrite obscures the old numbering and the relation after the struck x. The page carries the visible rewrite and retains doubt only beneath the cancellations.
+- P07. The dot-like patch is outside the x strokes and lacks a distinct pen edge. The ink gives x. In context the earlier geometric point is the natural point for strict localization.
+- P08, P11 and P33. Both readings reproduce visible strokes at the points of overlap. The doubtful subscript, insertion and canceled formula endings remain marked at their narrowest legible scope. The first wide P32 crop downscaled the scan. P32_c02 and P33_c02–03 supplied the enlarged views.
+- P14–P15, P21–P25 and P33. Some lettered readings repeat material outside the target or introduce a different display wrapper. The page follows the photographed material at the actual replacement spans and preserves the surrounding display boundaries.
+- P40. The two separate horizontal strokes frame VIII. The upper one is encoded with the standard LaTeX overline.
+- P47 and P48. Both place rows lacked anchors. The blind inventory recorded the already encoded top-right folio at P47 and noticed both sketches at P48. The lettered scopes identify P47 as the left diagram and P48 as the cancellation beside it. Both decisions use the strokes in P48_c01–03.
+- Identity. The run label supplied by the packet is used for the records. The current chat metadata query at 11:53 CET on 1 December 2026 did not expose a model or effort field.

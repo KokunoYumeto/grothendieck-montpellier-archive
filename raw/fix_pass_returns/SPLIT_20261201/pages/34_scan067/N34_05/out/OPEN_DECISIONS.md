@@ -1,0 +1,4 @@
+P04. The lower ℓ could be treated as an abandoned start or as an insertion key. P04_c04 shows a complete letter, separate from the leader and uncrossed, and P04_c01 shows another ℓ at the start of the added line. Both are retained and their repetition is flagged.
+P23. The dot after st and the following joined ascenders permit the diplomatic abbreviation st.ble. The mathematical expansion is stable.
+P25. The small closed ring has the same position and proportions as the open component rings of 66 P07 and P10. Its closure is the only visible difference; the transcription uses the same component notation.
+P27. The point at the insertion is already present in the surrounding text after tore. Adding the terminal point of reading A in the listed span would print two stops. Only the abbreviated insertion is supplied.

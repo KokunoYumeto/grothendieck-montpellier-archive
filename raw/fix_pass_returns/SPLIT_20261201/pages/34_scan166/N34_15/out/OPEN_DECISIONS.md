@@ -1,0 +1,3 @@
+P12. The line has a separate final word after « aura ». Its initial arch and flattened ending admit « alors » and « donc ». Both suit the sentence. Both are retained, with « alors » first for the terminal downturn. The barred m is transcribed in its written form.
+P09 and P16. The right pi in (1.2.1) has a short foot to the left that the nearby pi forms lack. Both downstrokes remain distinct. The single low numeral in P16 has a heavier foot than the low numeral on the right, but the raised notation belongs only to the target.
+P15. The numeral is a crossed 7. The text of the earlier numbered item lies outside this picture, so the cross-reference was transcribed without verifying that item's contents.

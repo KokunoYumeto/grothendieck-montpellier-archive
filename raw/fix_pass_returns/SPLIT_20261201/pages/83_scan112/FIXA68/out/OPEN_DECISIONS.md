@@ -1,0 +1,2 @@
+P17 uses standard LaTeX overlap commands to retain the thin H and superimposed V, with no deletion line. The gloss and its two short upright marks sit beneath C.
+P18 and P26 describe the same marginal unit conditions in one alternative. They are set once, in the margin. The word points above the cancelled clause belongs to the neighbouring interlineal correction; it is not duplicated inside the deletion.

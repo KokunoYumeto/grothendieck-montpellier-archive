@@ -1,0 +1,2 @@
+P06. The transverse box covers most of the sign. Its lower tooth could belong to a plus or to the overwriting. The calculation distinguishes their consequences but does not restore covered ink. The last visible letter in the cancelled line has the long left stroke of mu.
+P11. A single short stroke is aligned with the upper part of z. The range of the chain favors an index i, but there is no separate low stem as in (46).

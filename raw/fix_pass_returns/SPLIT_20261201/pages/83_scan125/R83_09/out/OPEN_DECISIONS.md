@@ -1,0 +1,3 @@
+- Formula-only spans P03, P12, P13 and P15 retain the supplied mathematics. For primes, compare the separate ticks after x and y in the G04 membership clause and after y and x in its second pairing line. The overlaid strokes stay ambiguous where the letter and mark merge.
+- The three ordinal marks on G01–G03 are in the same position; the first and third rings have an opening where the second closes. Retain the supplied notation for the same ordinal mark. The double strokes around the G02 position générale also match the opening and closing strokes around géom at the top. Retain the supplied quotation notation.
+- Prose at the head and foot outside the generated bands was checked against the supplied scan. Listed decisions use the bands and packet close-ups.

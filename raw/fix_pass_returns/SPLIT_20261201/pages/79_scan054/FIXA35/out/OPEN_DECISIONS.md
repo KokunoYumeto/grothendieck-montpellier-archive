@@ -1,0 +1,1 @@
+The revised list retains eight original IDs. Earlier observations on the four reassigned places were removed from the seen table. Existing close-ups remain in the chronological record. The hooks and displayed tag are encoded with the notation of the packet's diagram.

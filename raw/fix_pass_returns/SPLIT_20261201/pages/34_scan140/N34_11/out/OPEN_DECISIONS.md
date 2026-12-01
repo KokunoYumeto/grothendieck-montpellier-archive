@@ -1,0 +1,6 @@
+P17. The stroke arrangement raises both Soit and d, but the listed replacement covers d alone in a math group. Mark that d as inserted inside the existing group.
+P23/P24. After Y in P23 the η has a simple returning tail without any bar. In the lower-right corner of P24 a distinct horizontal extends right above the η, joining it at the left. The two forms are kept and the mismatched restriction is flagged.
+P24. A stacked label sets the isomorphism wave between the map name and its shaft, as drawn. Both offered encodings place the wave below the shaft.
+P29. The volume digit resembles 1 in the margin and in the main line. Volume 2 is an offered bibliographical alternative, not a reason to change that digit. The dark descending loop at the start of the final underlined word could belong to an earlier version.
+Run checkpoints. The feedback instruction mentions the checkpoint script at finalization, while the timed rule permits a checkpoint only every 45 minutes. Use the timed condition in the final call; an earlier finish is saved directly in the final ZIP.
+Length check. The P23 ink description was shortened from thirteen words to twelve. Its recorded marks and the independent LaTeX reading are unchanged.

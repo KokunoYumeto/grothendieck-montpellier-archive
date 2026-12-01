@@ -1,0 +1,3 @@
+P03. Reading A supplies its own pair of math delimiters, while the place already lies between dollars. I used the word from A inside \text{est} and kept the surrounding delimiters. Literal insertion of A would split the line's math mode.
+P23. The dimension leaders and dual labels occur on the scan. I retained the layout that includes them and limited the source underline to the dimension expression, where the second stroke begins.
+The repeated-sign list names Q/q and R/r. G02 shows the tall coefficient Q, the descending exponent q and the R of the derived direct image. The separate R in the Leray display has no decision row. I used it for comparison and kept edits within the listed spans.

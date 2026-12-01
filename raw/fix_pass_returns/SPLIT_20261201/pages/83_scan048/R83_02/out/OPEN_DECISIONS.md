@@ -1,0 +1,4 @@
+- P11. The brace is distinct from the map and from the diagonal cancellation, and groups the three lines below the product. G02 and G07 show two other map strokes with far weaker right heads; the well-pointed map in G03 provides a comparator. The opening equality and the relation marks in the formulas keep their source notation.
+- P26. The long curved stroke joins the interlinear I to the line. The capital's top and bottom bars belong to the I, and the dotlike stroke below is a separate comma.
+- P30. Two different strikes are visible even though the source span groups their words. The right-hand one still masks its two short groups.
+- P32. The words of the note at the top right are already in the opening as an insertion. The anchored span belongs to the note beside the definition; putting the top-right note there would duplicate it.

@@ -1,0 +1,2 @@
+P20. The curl following et is continuous with the insertion leader, which reaches the baseline before où. The separate opening parenthesis is written before the inserted initials. I kept that opening in P20 and flagged the extra opening outside the listed span.
+P31. The note runs vertically and crosses the boundary of the line pictures. I read the two overlapping page-based close-ups at their saved size, also turning each entire picture clockwise without resampling.

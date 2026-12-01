@@ -1,0 +1,3 @@
+- Formula-only spans retain the supplied mathematics. Compare the narrow detached primes beside H in G01 and G02 with L in G03 and G06. Compare the lowered B with the separate full B in the G03 and G06 quotients. The upright sharp-armed uppercase H in G02 contrasts with the narrow loop and lower arm of the k after the slash in G01 and G06.
+- At the second quotient, the three surviving words before the strike plainly read viennent ou qui. The dark crossing after qui was reviewed at full size and remains unreadable. Keep the written words and flag the broken construction without supplying a verb.
+- Prose beyond the generated bands was checked against the supplied scan. Decisions on the listed places use the bands and close-ups.

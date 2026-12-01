@@ -1,0 +1,2 @@
+- The long arrow after the first group in the display has a clear point; the short opening stroke ends in a slight rise. I preserved the formula’s original dash-or-arrow doubt because the place is outside this pass’s prose scope.
+- P27’s missing-note label points to the slanting NB, already present in the base as the first lettered reading. The separate right-hand « d’ordre 8 » is also present and belongs to « Le quotient ». I retained both placements.

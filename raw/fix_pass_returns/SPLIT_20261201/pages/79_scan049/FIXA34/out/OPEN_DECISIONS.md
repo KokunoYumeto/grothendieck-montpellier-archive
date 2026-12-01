@@ -1,0 +1,1 @@
+The cap-shaped sign beneath tilde A in (124) is set between the two displayed sets, in the order written. It expresses their vertical inclusion. The inverse image symbol in (127) is wedge, although the preceding line names the induced type map t.

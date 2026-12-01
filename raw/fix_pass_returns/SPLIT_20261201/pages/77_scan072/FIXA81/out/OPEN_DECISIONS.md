@@ -1,0 +1,2 @@
+P07 and P13. The disagreement set first appears as a clear hooked J. The later capitals have doubled strokes; their return at the foot and the stated domain favour J.
+P22. The noncongruence and its exclamation qualify the isolated partial sum before the compensating term is written. They are retained separately from the concluding congruence. The first exponent is compressed; the second has the visible n form. No replacement based on equality modulo 4 was made.

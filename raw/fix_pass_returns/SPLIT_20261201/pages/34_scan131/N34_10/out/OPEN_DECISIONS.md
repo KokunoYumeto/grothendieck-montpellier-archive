@@ -1,0 +1,3 @@
+P02. The coefficient or family label is written as α with a closed left loop. Other sheets use ν for a coefficient level, with two open strokes. The passage supplies no identification between the labels.
+P13–P16. The prime is separate from the cancellation in each case. The thickest patch is over the X in the generic-fibre expression. Its surviving lower stroke and the adjacent occurrence of X′ support the same cancelled accent. The intact tilde over η is independent.
+P21–P23. Retain the three visible frames using the figure forms supplied in the packet, and resolve their wording independently. In the first one, the yellow-brown streak continues below the pencil V.

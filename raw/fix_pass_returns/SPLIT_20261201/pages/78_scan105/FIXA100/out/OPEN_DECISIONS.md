@@ -1,0 +1,1 @@
+The subtitle in the revised task restricts the answer ledger to the surviving page IDs. Close-ups taken before the revised place list arrived remain in the crop log. The source distinguishes abstract from realized objects by individual underlines. At P49 the single short stroke is retained and flagged.

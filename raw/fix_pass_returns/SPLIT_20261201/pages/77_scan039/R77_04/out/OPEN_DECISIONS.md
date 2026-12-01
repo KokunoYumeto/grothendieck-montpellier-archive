@@ -1,0 +1,4 @@
+- P03. The strike follows sous- and precedes Module. Its dark loops overlap the older writing too closely to settle all its letters. Faisceau des is listed first because no distinct terminal g descender survives.
+- P08. The D to M_D arrow in G02 and the Div arrow in G04 have plain starts. The curved return at the first arrow of the composite has a different start. The short shaft between the two middle terms is blunt. The diagram notation was retained.
+- P10. The isolated angular shape after Pour on scan 38 is separated from telle. The similarly angular shape here is directly followed by the remaining letters of Modules, and has darker ink on its own foot.
+- The doubtful short line between degré and Proposition is visible only in the locator at a useful position. Its ink was insufficient to establish a separate word correction.

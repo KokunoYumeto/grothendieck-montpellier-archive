@@ -1,0 +1,1 @@
+In the polynomial tables the earlier T and the later U occupy one position. I used the standard LaTeX makebox command at zero width to retain both letters. Only the hatched tail of F₄ is marked as a deletion. At P24 a short TikZ contour and upward arrow preserve the geometry of the marginal note without inserting descriptive words into it.

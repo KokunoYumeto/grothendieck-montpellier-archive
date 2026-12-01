@@ -1,0 +1,4 @@
+P20. The only visible index stroke is a point to the right of the raised x. The use of i for the missing points supports the conventional x_i; the decision records the inference.
+P24. The tall left stroke of mu doubles back at its foot. The picture does not establish a distinct alphabet, so the agreed mu is retained.
+P27. The turn just above the field letter does not resemble the straight bar on k in P24. It could be part of a retraced arm. The body admits k and K; the current ground field favors k. The uncertainty is kept inside the formula.
+Timing. The feedback instruction names the checkpoint script at finalization, but that script always creates an archive, whereas the checkpoint rule permits one only at 45-minute intervals. The final call runs the checkpoint conditionally when an interval is due and always runs the series checker.

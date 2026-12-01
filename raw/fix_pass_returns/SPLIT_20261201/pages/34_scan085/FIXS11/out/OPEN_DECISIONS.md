@@ -1,0 +1,6 @@
+- P08, P11 and P16. The right-hand exponent is looped with an oblique exit like the lowered alpha. The first exponent of P08 and P16 has crossing arms without a closed loop. The different spellings are kept.
+- P09. The seven connectors in the margin diagram have no heads. Preserve the existing headless connectors. This is visibly different from the sequence and the central diagram.
+- P11. Both small annotations by the vertical arrows are shaped like 2, with a descending curve and turn into a low foot. The tag is to the left on the scan and remains the packet's diagram tag. 
+- P15. Two lines run below the body of the word and cross only the descending stems. They are underlines. Its underlining is supplied by the surrounding LaTeX.
+- P19 and P20. Preserve the alpha attached to the struck noun at P19. At P20 the alpha stands clear of the cancellation over the earlier eta, and belongs to the surviving subscript.
+- P21. The two phi forms differ in the foot. The standalone definition matches the footed form.

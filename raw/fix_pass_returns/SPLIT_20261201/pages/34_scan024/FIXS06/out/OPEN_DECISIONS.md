@@ -1,0 +1,7 @@
+- P01. A short correction before si has several overlapping strokes. The dark upright and foot support E but the obscured part stays explicit.
+- P04. Keep the abandoned words, including both crossed occurrences of seulement and the short final S-group.
+- P06. The two flattened endings are inconclusive under the heavy blue bar.
+- P10–P12. The larger canceled argument begins after l'unité and ends at the low ruling. Preserve the local revisions inside it. The earliest wording and the final par un group remain at limited confidence.
+- P16. The last figure is retraced and can be an a-like letter or a 6. Preserve both.
+- P21. The stroke immediately before trouver is independently crossed. The exposed initial long stroke and later short marks can fit an abbreviated filtr. or faire.
+- P24. The space after the last capital has no raised ring. Preserve the written initial term of the filtration and flag the difference.

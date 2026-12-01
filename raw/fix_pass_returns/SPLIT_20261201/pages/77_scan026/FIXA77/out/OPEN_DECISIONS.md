@@ -1,0 +1,1 @@
+The dual sign is set as a superscript vee because the mark sits to the right of L. The two overwritten first arguments of the matrix retain an uncertain earlier layer. Their visible replacements have no separate striking stroke.

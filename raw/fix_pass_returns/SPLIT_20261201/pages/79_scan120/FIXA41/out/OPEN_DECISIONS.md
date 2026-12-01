@@ -1,0 +1,5 @@
+P09. Only the beginning of the crossed-out conditional is distinct. The longer ending would be unusually flat. P11 has a long cancellation through both frame labels; the detached prime is clearer than the underlying r forms.
+P14. The right foot of the fork contains pooled ink. A curved stem joins its two feet; there is no distinct underlying circle.
+P17 and P29. The long curved lines attach interlinear text. The short independent parentheses are included, and the long attachment strokes are not read as extra brackets.
+P34. The map shaft has a thick tip but lacks the two arms visible below in (44). The direction is inferred from the isomorphism that induces the second map. Beneath the dark lambda stands a separate, comma-like curl; it could be an abandoned second lambda. Its low position is retained with \substack. The labels on this sheet are (43) and (44), irrespective of the preceding sheet's overworked numerals.
+The shorthand between quand and dire in the base lies outside these substantive places. It is an instance for the separate word pass.

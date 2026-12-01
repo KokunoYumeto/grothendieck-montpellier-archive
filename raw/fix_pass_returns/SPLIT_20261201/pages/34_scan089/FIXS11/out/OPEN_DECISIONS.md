@@ -1,0 +1,7 @@
+- Scope. The revised place list assigns words and associated editorial marks on this scan. Retained all 18 observations bearing its IDs. The formulas and mathematical terms outside the list stay in the first reading.
+- P15 and P29. Both marks contain older writing and remain open. The digits and their representation carry over from the first reading for the mathematics pass.
+- P18. The first M is heavy and retraced but its adjacent letters lack an independent crossing. The two rising loops in the next word are the l's of allons, which follows the first Mais nous.
+- P28. The two small points to the right of the raised que are above the leader and form a colon.
+- P32. The relevant stroke darkens through the low run of the word with no separate cancellation line. Two readings of the word remain open.
+- P36. The separate short top stroke and bowed lower stroke match the shorthand for même. The standard LaTeX text accent \={m} preserves the upper bar. The long lower stroke is the insertion leader.
+- Series packaging. The packet's series script would rerun every page finisher and rewrite each completed page archive. The already-finalized page archives are checked against their staged files read-only before series packaging.

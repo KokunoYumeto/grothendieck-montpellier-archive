@@ -1,0 +1,3 @@
+## Formula places in the prose pass
+
+P06 and P08 preserve the supplied formula notation and inherited doubts. The low stroke below lambda s turns up at both ends and points through paired ticks to the lower writing. The two sets of paired ticks in G02 connect t and s to their annotations without the long spanning stroke. The darker lower terminal overlap in G01 does not establish a separate letter. The t of gs=t (G01) and the t after the raised minus-one (G02) have the same upright and cross. In P08 the longer oblique stroke before T is part of the overlapped label, and the short raised slash belongs to the angular Z.

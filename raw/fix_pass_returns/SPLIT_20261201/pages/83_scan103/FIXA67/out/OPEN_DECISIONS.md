@@ -1,0 +1,1 @@
+P12. An older shape shows through the middle of the Greek letter. The scan has no distinct cancellation line at this position. The observation records the overprint and the reading keeps the two possible letters.

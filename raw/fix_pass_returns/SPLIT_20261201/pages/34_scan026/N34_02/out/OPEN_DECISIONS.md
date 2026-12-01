@@ -1,0 +1,1 @@
+P22. Le petit trait courbe au-dessus des trois lignes obliques est isolé et placé sous la formule. Il relie la précision marginale à la formule. Aucune parenthèse ne se trouve devant « avec » ni après « canonique » ; la précision est rendue comme ajout dans la marge.

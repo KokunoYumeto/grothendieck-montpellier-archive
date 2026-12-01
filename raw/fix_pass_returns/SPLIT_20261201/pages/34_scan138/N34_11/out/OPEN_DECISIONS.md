@@ -1,0 +1,1 @@
+P01. The tight crop resolves a round point above-right of the first Λ. None of the three following coefficient groups has this point. It may be incidental ink or a superscript dot. The ordinary coefficient comes first because the specialization map preserves coefficients.

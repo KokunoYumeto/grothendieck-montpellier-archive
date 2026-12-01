@@ -1,0 +1,3 @@
+Each margin was inspected in the blind pass. Only the lettered stage distinguished the three requested ids. P08 belongs to the left margin, P10 to the count of directed edges and P11 to the conjugation convention. The initial observations record the other possible locators.
+The bottom of the first formula number has a loop. It can be a zero or part of the overwritten number. The right edge of its index-set condition has the bends of a brace.
+In (6) hatching obscures the order of the last two indices in the upper branch. Both conjugation maps have the same endpoints. The cancellation at the end of (4) obscures one sign.

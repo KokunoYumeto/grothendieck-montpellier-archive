@@ -1,0 +1,5 @@
+- P02. The dark line runs beyond il and covers the low group that may be existe. Keep both surviving possibilities in the cancellation.
+- P12. The block is crossed by long rules as well as local cancellations. A detached dark fleck above the first U in the prose quotient may be a prime; preserve the local doubt. The hand's abbreviated trivial ending is also unclear.
+- P16. The darker ink below the first E has an apparent loop and short entry, but the hatching stops a secure distinction between a and 0. Keep the two equations separately where one is rewritten under the other.
+- P17. The last lines fall below G07's main band. The two bottom-edge crops put the struck passage and raised trivialmt back in view.
+- P18. The first slanting word of the margin is read provisionally; the shorter words and the equation are clearer.

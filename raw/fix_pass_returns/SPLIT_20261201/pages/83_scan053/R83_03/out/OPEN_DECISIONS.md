@@ -1,0 +1,2 @@
+- The stemmed orientation ovals in G01, the lower symbols of G02 and the primed signs of G07 provided comparators for the repeated alphabet question. I recorded the strokes and left the base formula notation in place where a packet row contains a formula. This includes the overwritten forms and primes in P02, P10, P35 and P46.
+- P30’s lower phrase is below the main line and reads « engendré par … l’élément 2 » across G04 and the top of G05. I restricted its cancellation to the intervening dark loops and kept a doubt at the separate upper struck word.

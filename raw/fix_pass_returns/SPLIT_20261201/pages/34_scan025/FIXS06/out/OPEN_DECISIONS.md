@@ -1,0 +1,4 @@
+- P03. The inclusion of zero in the index range is clear and is retained. The upper stroke on H can be read as a compressed i or a cupped ν.
+- P08. The small mark between Γ and G is at the baseline. Preserve the author's period in the product notation.
+- P10. The bracketed statement is canceled as a unit. The low run after re is compatible with either retained candidate.
+- P11 and P12. The two numbers are crossed in the same physical area, with the first followed by a colon. The adjacent Pour t. is a distinct, unabandoned fragment.

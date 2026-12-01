@@ -1,0 +1,1 @@
+P01. The page-wide diagonals include the passage and coexist with local horizontal cancellations. The last letter of the locally struck section(s) remains uncertain.

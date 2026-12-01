@@ -1,0 +1,1 @@
+P15 and P17 use an overlined upright m for the handwritten abbreviation même. At P17 the base supplies math delimiters. At P21 the base supplies the outer parentheses. P31 follows the diagonal writing order and leaves the horizontal deletion at P19. At P26 the unmarked S and the crossing on the relation are retained.

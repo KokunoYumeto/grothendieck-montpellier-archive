@@ -1,0 +1,1 @@
+P01. The plural is favoured by the descending ending and the following adjective. P14. Both the full ending and its compressed spelling fit the final run. P21. Retain the packet’s overline with side strokes for the three-sided enclosure.

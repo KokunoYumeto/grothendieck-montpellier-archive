@@ -1,0 +1,4 @@
+P01. The upper insertion has a leader before fonction. The middle of fonction has a break before c, whereas quadratique has a separate continuous strike. The preposition after the cancelled word is heavily retraced, and its status remains open.
+P12. The initial detached curl and the tightly packed join admit obtenues or a shortened scalaires. The lower line supplies a clear g descender missing from the doubtful word. The stretch after it is sur.
+P19. The dark mark before b makes it impossible to distinguish an active from a cancelled factor of two. Both readings preserve the underlying six coefficient symbols.
+P20. The foot of each Greek letter falls at the scan edge. The first top is single-curved and the second upper stem is shorter. The paired powers supply the identification of the second base.

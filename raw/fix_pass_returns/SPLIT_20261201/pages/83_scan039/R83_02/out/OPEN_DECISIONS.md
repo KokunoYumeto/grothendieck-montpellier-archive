@@ -1,0 +1,4 @@
+- P02. The lettered alternative has the whole word for a span inside it. The unbroken baseline and final fork support Soient. Setting only en in the span prevents duplication of the surrounding letters.
+- P08. The stroke hides the length of the ending. The struck-writing rule keeps the existing alternatives when one close-up leaves the extent unresolved.
+- P12. The opening stroke of the sequence has at most a minute right tip. The mathematical signs and diagram notation are retained as supplied in this pass.
+- The repeated def/déf forms flank a diagram outside the selected span. The visible letters at the bottom of G03 have no detached acute stroke above e. The corresponding formula notation stays in place. The candidate bracket at P18 has no stroke separate from the oval, tail and striking.

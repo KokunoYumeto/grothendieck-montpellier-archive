@@ -1,0 +1,4 @@
+- P04. The raised trace, opening parenthesis and much of the first formula are crossed. The complete H with Y follows separately in clear ink.
+- P06. The two intentional points following the cited number are kept as two points, before the baseline comma.
+- P11. The short group after the opening parenthesis leaves ici plausible, but its low strokes have insufficient surviving detail to settle it.
+- P21. The division at the right margin is a line-end word break in compactification.

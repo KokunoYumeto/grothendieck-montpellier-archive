@@ -1,0 +1,5 @@
+P06. Two unprimed X's in the upper and lower lines differ from the detached primes in P12. The last loop follows the closing parenthesis at writing height. I read it as et before the next list item and kept the single visible product.
+P13. The returning stroke of X ends within the body of the letter. There is clear paper up to the parenthesis. The prime on the coefficient subscript and the primes of P12 are separate strokes. I retained the unprimed abutment and flagged it.
+P16. A shaft with a pointed end connects the extreme component indices inside Y. I used an arrow for this shorthand. The ordered indices underneath the coproduct give the full range.
+P21. The horizontal word facteurs continues the main text across the sloping note. The note's line ends do not call for an insertion there. The small crossed writing beside X permits an étale-site abbreviation, with its accent unresolved.
+The repeated q is present above the underlined H in P13 and beside p over E in P16. The crossed sum on the line above P16 is separate from the upright legs on a bottom bar in the two-case display.

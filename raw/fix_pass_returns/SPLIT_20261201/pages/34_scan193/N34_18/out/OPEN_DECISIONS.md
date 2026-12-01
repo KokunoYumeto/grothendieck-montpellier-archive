@@ -1,0 +1,2 @@
+P13. The ink could be drawn as two opposing membership shapes if viewed in isolation. Its common cross-stroke and the identical character naming the system inside the fundamental-group formula identify one script X. The pictured hand does not distinguish the two proposed script typefaces.
+P22. The enlarged line has Ces and a long verb ending after the crossed t. Only the subject falls in the listed place. The singular verb of the surrounding first reading is recorded in flags.tsv.

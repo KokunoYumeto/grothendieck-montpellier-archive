@@ -1,0 +1,1 @@
+P05 preserves the crossed separator and P09 the prime after β despite the meanings expected on this page. P13 uses \shortparallel to reproduce the two short vertical equality strokes between each entry and its vertex name. These are annotations underneath the entries, not horizontal braces.

@@ -1,0 +1,1 @@
+P08 represents the darker 1 over the earlier x by \mathord{\rlap{$x$}1}; the marginal y+1 supports the order. The notation has different meanings in the affine space and its scalar coordinate. P09 retains the possibility of points overwritten directly by sommets without an independent strike.

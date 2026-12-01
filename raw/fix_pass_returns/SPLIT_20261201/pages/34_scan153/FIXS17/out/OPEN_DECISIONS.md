@@ -1,0 +1,2 @@
+- P05. The two touches after the first short group might be a colon or the components of a compressed accented a. The following word's j-descender supports rajouter. The two permissible openings are retained.
+- P09. This row concerns an abbreviation for a mathematical term. The existing text is retained under the scope split.

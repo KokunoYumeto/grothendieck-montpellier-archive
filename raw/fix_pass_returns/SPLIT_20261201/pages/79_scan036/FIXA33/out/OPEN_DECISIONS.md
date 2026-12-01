@@ -1,0 +1,2 @@
+P02. The two alphabets occupy the same position; no separate strike is visible. The standard LaTeX commands \mathord and \rlap encode the superposition, with one shared subscript. The role of the generator favours rho as the intended reading; the order of application of the ink is uncertain.
+P18–P19. The middle arrow in each row lacks a left tick; the two outer ones have it. P21. B has two visible bowls. The dark ink to its right has a descender; the erased qualifier cannot be identified securely.

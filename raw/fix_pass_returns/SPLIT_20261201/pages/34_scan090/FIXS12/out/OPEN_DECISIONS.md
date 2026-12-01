@@ -1,0 +1,5 @@
+- P01 and P12. The strikings obscure the wording and the main letter, respectively. The readings in the doubt marks identify the recoverable possibilities. P08 retains the tentative q beneath the heavier strokes.
+- P14. The last crossed word begins with a descender. Pourraient and prouvent fit the final crossing, whereas the intervening ascending d of précédents is unsupported. The covered joins leave the choice open.
+- P20 and P26. A lettered reading spans two displays already assigned separate places. Each answer covers just the single display shown at its own location.
+- P22. The struck character could be X, but the original crossing cannot be isolated from the deletion.
+- P28. The proposed margin note is the interlinear non! at P03. The isolated folio figures are page furniture and are outside the body transcription.

@@ -1,0 +1,3 @@
+P09. The extra hooked character between membership and the full-height A is retained as a fraktur r followed by A. The available readings either omit it or make the A an index.
+P15/P21/P23. In the definition, the parenthesized m extends below the feet of U and X. Inside cd the parentheses end at the level of the main argument, following the finite-level notation U(m). In P23 the final m has the same long horizontal exit as in P21. The explicit infinity in the definition of the limit has two loops.
+P12/P22. The short universal quantifier has two t strokes. This transcription keeps tt in text or inside a math-mode text group, including the following variable wherever the place contains it.

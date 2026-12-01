@@ -1,0 +1,2 @@
+- P06. The cancellation masks the middle and endings of both groups. The lower word skeleton admits the retained reading, with doubt.
+- P17 and P19. The selected spans include existing diagram or numeric material. The page retains those labels and their existing notation.

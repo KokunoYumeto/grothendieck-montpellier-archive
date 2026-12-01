@@ -1,0 +1,3 @@
+P08 and P13 carry the same compact raised sign. A crossed prime accounts for the change from the projective scheme to its open, but the strokes can also be a sharp. Both alternatives are retained at both places.
+P12 has a detached point over S in its own close-up. The dot is retained and flagged. P14 instead has a separate, much lower mark slightly to the left of S. The underset keeps its location without assigning it a mathematical role.
+P14 and P38 occur inside existing tikzcd environments. The readings give the contents of those environments. The number 3.1.1 already stands to the left of P14. P38 retains the headless right vertical with its hooked beginning, while the other vertical has an inked arrowhead.

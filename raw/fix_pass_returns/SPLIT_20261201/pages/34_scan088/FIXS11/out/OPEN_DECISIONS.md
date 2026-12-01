@@ -1,0 +1,6 @@
+- P01. The long curled line underneath is the insertion leader. The faint end is mu with ell and raised nu on X with lowered zero.
+- P03. The darker closed loop and angled exit give the alpha. A thin descending extension alone is insufficient to identify an older letter.
+- P05 and P34. The proposed alternative for P34 duplicates the upper note at P01. The actual margin has n with lowered alpha-beta and an equals sign, with a guide directed at the ratio before sur S-alpha. Apply its text once, at P05. P34 has no additional text at the end of the page.
+- P19. The small crossed upper word cannot securely be recovered. The blue cross over c'est is a separate cancellation.
+- P20. The upper rule continues over I, while the lower rule stops just before I.
+- P28. The only line under phi meets its downstroke and is its foot. No second stroke under that line survives.

@@ -1,0 +1,1 @@
+P02 retains the low multiplication point and the final a. P16 uses the barred m from the handwriting guide for the abbreviated même. The second comparison occupies P21 only. P28 records uncertainty about the underlying first relation, while both discriminants visibly have a nonzero condition.

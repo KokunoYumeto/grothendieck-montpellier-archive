@@ -1,0 +1,1 @@
+P02 and P32 retain the arch with feet, with the placement required by the surrounding source. The strike at P05 crosses the entire final word and hides its beginning. At P22 the point above the middle of the abbreviated equality label is compatible with a rapid accent.

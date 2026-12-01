@@ -1,0 +1,4 @@
+- The candidates at P06 vary the formula along with the agreeing word. I used the close-up of tel que to settle the prose, and copied the formula exactly.
+- P11’s label spans the point after the NB parenthesis. I kept that point, and assigned the cancelled writing on the next line to P12, the place with that span.
+- The P23 margin block is clipped in M01. The first enlargement from the locator still clipped its foot, and the second showed the arrow and more of the slanted lines. The crossing strokes still obscure the inner words, so I retained the earlier doubt.
+- The cancelled glyphs before the displays have different ends. At P06 the fine hanging hook is more like the delta in P08’s lower annotation. At P08 the broad swept foot is like the 2 farther right. The existing mathematical symbols and their doubts are preserved.

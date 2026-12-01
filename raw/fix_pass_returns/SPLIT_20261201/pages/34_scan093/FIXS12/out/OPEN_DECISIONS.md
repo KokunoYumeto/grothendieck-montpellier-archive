@@ -1,0 +1,4 @@
+- P08 and P12. The article under the strike and the case of the Greek letter remain open. The vertical form on the second occurrence is a comparator, with no rigid upper/lower division in these two rapid shapes.
+- P21 and P23. The two diagrams are kept in their manuscript order. The unheaded rules are preserved in (2.2); the curved inclusion marks use the packet's cap setting.
+- P26. The separate low curved separator in (2,3) is a comma, and a period follows the closing parenthesis.
+- P27. The struck tag could be (2.3), below the present (2.4). The right end of the display lacks a second closing parenthesis, so the transcription preserves one.

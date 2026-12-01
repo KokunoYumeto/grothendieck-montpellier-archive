@@ -1,0 +1,1 @@
+P03 preserves two uncertain overwritten stretches. P06 uses the later occurrence of f to identify the detached cross-stroke. P19 renders the single canceled group as unreadable. The position and size of the marginal brace at P20 are conventional in the provided macro.

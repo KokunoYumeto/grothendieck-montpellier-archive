@@ -1,0 +1,2 @@
+P has two sections defining one relative divisor of degree two. The stated automorphisms preserve that divisor and induce the identity on it.
+The manuscript describes a group scheme G over S, smooth of relative dimension one, and calls its identity component G⁰ commutative. The entire passage is crossed through.

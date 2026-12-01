@@ -1,0 +1,3 @@
+- The long line in the G03 margin intersects several diagonal lines and ends at their foot. I took it as a cancellation of the note as a whole; the oblique underline remains confined to NB.
+- The loose angular superscript after A in G03 has the same rightward turn as the forms above the two V containment statements at locator scale and the form in scan 108. I kept its inherited notation.
+- The P25 agreement row is visible beneath the short strike on de. The following non réduit stands on the line and is clear of the strike.

@@ -1,0 +1,5 @@
+- P02. The underline ends before the handwritten i and has two restarts across the title.
+- P09. The mark under the descender from above stays open between a punctuation-like stroke and an ell. The comma is independent. The marked parenthetical explanation closes after finitude.
+- P11. Two older marks in the equation number are heavily crossed. The last 9 and bis stand clear. In the display, the two unfooted phi forms are kept.
+- P17. The body of groupe is written with a long compressed medial stroke and a clear p valley. Represent the shorthand as gpe.
+- P24. The short final line continues the sentence from de at the far right of the preceding line. Its positions alone do not establish an insertion.

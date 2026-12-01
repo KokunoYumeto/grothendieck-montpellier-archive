@@ -1,0 +1,6 @@
+- The word-only list contains 24 places with their original IDs. At P04, P11, P16, P18, P23, P26, P31 and P32, the retained mathematical tokens use the supplied forms. P18 preserves the connector that controls the condition.
+- P11 and P16. The darker strokes cover the interiors. P11 retains the possible H and P16 the supplied tentative abbreviation.
+- P21 and P23. Two separate bars cross two lines. P21 reads the ending as autant or cela. P23 isolates the inherited doubt on the terminal form after the legible words.
+- P28 and P29. At P28 the word after the article and part of the article sit directly under the bar. At P29 the first cancelled phrase is legible and the short crossed onset on the next line remains tentative.
+- P32. The insertion leader joins the whole raised phrase to the point before d'un. The condition's initial connector retains its supplied doubt.
+- P33. At the end of the preceding line, the raised d and dark hooked ending resemble the dans at P01. The place's span begins with the crossed phrase on the following line.

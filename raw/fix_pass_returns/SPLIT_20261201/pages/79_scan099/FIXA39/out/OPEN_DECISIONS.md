@@ -1,0 +1,1 @@
+The reminder after (64) has an unpointed, descending mu with a distinct right arm before subscript one. The index equation requires i-one, recorded in MATH.md and the flag. In (65) the natural is identifiable independently of the underlying Greek letter.

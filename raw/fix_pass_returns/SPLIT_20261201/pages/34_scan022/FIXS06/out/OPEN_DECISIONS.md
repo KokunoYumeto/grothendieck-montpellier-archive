@@ -1,0 +1,5 @@
+- P04. The parenthesized letter is the open capital G. Preserve it and flag its relation to the domain of u.
+- P12. Diagonal sweeps obscure the earlier D-word or phrase; the 5.3 above it is clear. The margin note is set at P34.
+- P21. Dark hatching leaves a tall entry and short ending. Either de or le can give those traces.
+- P22–P25. The lower-left marginal figure has long overlaid sweeps. Retain the underlying editable coordinate drawing and revise only the four listed labels. Recasting it as a new tikz-cd diagram would change strokes outside the listed places.
+- P34. The upper-left prose note is distinct from the lower crossed figure; the cropped note shows quotient after the canceled group.

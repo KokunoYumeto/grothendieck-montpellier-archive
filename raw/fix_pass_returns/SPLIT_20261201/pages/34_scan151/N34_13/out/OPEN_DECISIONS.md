@@ -1,0 +1,1 @@
+P02 and P32 refer to the same boxed condition. Its loop matches the loop just before La condition b). I entered the words once at P02 and chose the empty reading at P32. The separate reference to 5.0 precedes the heading and stays in its own margin note.

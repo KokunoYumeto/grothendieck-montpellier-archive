@@ -1,0 +1,3 @@
+- P02. The raised participle has a compressed low ending beside the acute. Its agreement with celle settles the ending in the transcription. The insertion leader ends beneath l'hom, while allant is on the baseline.
+- P19. The dark lower lobe could be a retracing or a small cancellation. The printed B is kept in the deletion with a doubt mark.
+- P24. The long curve rises from the baseline to the end of the upper words in one piece. It serves as the insertion leader. The hatching and the broad sign immediately after it leave the two doubts open.

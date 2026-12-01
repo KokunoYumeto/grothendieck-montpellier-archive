@@ -1,0 +1,1 @@
+P20. Le G avec rond supérieur tombe entre deux traits de soulignement. La ligne des mots voisins recommence sous « est ». La commande de soulignement englobante est ouverte et fermée hors de la place P20 ; la décision remplace seulement le signe que cette ligne du fichier des places délimite.

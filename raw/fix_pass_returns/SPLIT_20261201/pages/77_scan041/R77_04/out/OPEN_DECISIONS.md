@@ -1,0 +1,3 @@
+- P12. The two touches are rounder than those at scan 36 P10. The lower touch still has two lobes, while the upper is a separate single touch. The local comparison before expliciter and the construction of équivaut support à.
+- P14. The compressed comm has three detached points. The mark under it bends down before C_n. The mark under loc. libre begins after C_n.
+- The script/plain distinction in the repeated-sign list occurs in mathematical notation on this scan. The G03 C_n forms share an open curve, and the mathematical readings have been carried over.

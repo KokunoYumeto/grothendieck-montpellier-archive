@@ -1,0 +1,5 @@
+- P04. Keep π, whose two downward strokes are legible, alongside the manuscript’s I in the following map.
+- P06. The cancellation above the baseline is thick. The exposed fork is consistent with U but does not establish it.
+- P14. Both deleted fragments are represented. The opening fragment is partly overwritten, and the second ends at an unfinished intersection.
+- P20. The word ends in a crossed t. The looped e has no separate acute stroke in its close view, so definit records that spelling.
+- P21 and P22. The last line is at the paper edge. Use its low digit for I₁ and the distinct high tick in the last expression for I prime.

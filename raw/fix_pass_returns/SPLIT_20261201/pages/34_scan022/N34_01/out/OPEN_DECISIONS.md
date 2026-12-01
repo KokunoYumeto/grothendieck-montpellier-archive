@@ -1,0 +1,3 @@
+# Open decisions
+
+P22–P25. The left-margin picture shows running words crossed out by tall loops. The supplied drawing represents most strokes by paths and four small pieces by positioned labels. The line references before unsealing supplied only the vertical coordinates. The node coordinates subsequently identify the four pieces as the first dark initial, the detached upper-right loop, the raised ring, and the crossing inside « constant ». Each answer is restricted to that piece. The surrounding drawn strokes carry the rest of the writing, so re-entering whole words in the nodes would duplicate it.

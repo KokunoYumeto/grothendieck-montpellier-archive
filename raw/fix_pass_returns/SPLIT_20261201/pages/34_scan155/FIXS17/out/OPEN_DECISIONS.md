@@ -1,0 +1,4 @@
+- P03. The darker line masks part of the middle of the phrase. The two retained readings are provisional.
+- P04. The first word is retraced on the line. The crossing on the next line is separate. The surviving prose carries the visible les, with its syntactic difficulty flagged.
+- P17. The stroke that appears to cross pour is continuous with the leader for the raised alors. It does not cancel pour.
+- P27. The small lighter curl below the accented form remains visible in the close-up. The slant of the upper touch and the linking syntax support à.

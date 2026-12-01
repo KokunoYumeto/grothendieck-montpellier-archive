@@ -1,0 +1,3 @@
+P02. The struck draft precedes its replacement in the transcription. The added line explicitly has c followed by the membership sign. Between « est » and « un », the final downturned flat favours « dans »; the compressed middle and the sentence also allow « donc ».
+P05, P08, P10 and P13. The ink repeats an unprimed (p) in the torsor and in its structural group. On scan 166 there is a separate high tick after the p; here only the closing curve follows it. The textual assertion that G is prime to p records the intended group.
+P15, P18 and P19. The product marks are single low touches beside the feet of the adjacent letters. Their heights vary slightly with the line of writing, and the dots over i are separately visible.

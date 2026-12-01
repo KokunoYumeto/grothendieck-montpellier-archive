@@ -1,0 +1,3 @@
+P01. The plural automorphismes is the listed word. The preceding en and following intérieurs are included in the other phrase-length reading but lie beyond the replacement boundaries. I kept the correction inside the word and flagged the resulting disagreement.
+
+Series checkpoint timing. The final-call instruction names both archive scripts. The checkpoint script writes a ZIP on every invocation, while the timing instruction permits checkpoints only at 45-minute intervals. I conditioned its invocation on reaching that interval. The completed series goes into the final ZIP within the first interval.

@@ -1,0 +1,2 @@
+In (66) a brown crossbar and foot survive beneath a darker right leg. The relative ink admits a corrected Λ over A or an A reinforced unevenly. Both are retained as readings of the same position.
+The hook below μ(i) has no central tip or second arm. Its endpoint identifies the right-margin gloss, set beneath μ(i) with \underset to retain the association. The central cusp under Or is a separate underbrace.
