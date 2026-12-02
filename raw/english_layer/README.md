@@ -18,11 +18,11 @@ please open a GitHub issue and we will take it down.
 
 | State | Pages |
 |---|--:|
-| no second pass yet | 8680 |
-| English, current | 5050 |
+| no second pass yet | 8676 |
+| English, current | 5053 |
 | English edition (grothendieck-longue-marche) | 1583 |
 | already English | 127 |
-| English from an older French: carry the changes | 52 |
+| English from an older French: carry the changes | 53 |
 | waits: a known correction | 36 |
 | held: another author's manuscript | 27 |
 | held: personal papers or other people's data | 20 |
@@ -81,7 +81,7 @@ please open a GitHub issue and we will take it down.
 | 35 | Plan [SGA 7] : notes manuscrites (s.d.), tapuscrit annoté (s.d.). | 5 | 3 | 0 | 0 | 2 |
 | 36 | SGA 7 (ma part) : notes manuscrites (s.d.), tapuscrit annoté (s.d.). | 82 | 82 | 0 | 0 | 0 |
 | 37 | Rééditions SGA, EGA [SGA 4 à SGA 7, EGA I et EGA II] : tapuscrits et copies de tapuscrit annoté (s.d.), ... | 92 | 90 | 0 | 0 | 2 |
-| 39 | Fonctions et structures " élémentaires" [Schémas formels, théorème de préparation] : notes manuscrites (s.d.). | 16 | 15 | 0 | 0 | 1 |
+| 39 | Fonctions et structures " élémentaires" [Schémas formels, théorème de préparation] : notes manuscrites (s.d.). | 16 | 16 | 0 | 0 | 0 |
 | 41 | Construction de morphismes étales (Chap. V) : notes manuscrites (s.d.). | 13 | 11 | 0 | 0 | 2 |
 | 42 | Réseaux d'anneaux locaux : notes manuscrites (s.d.). | 6 | 1 | 0 | 0 | 5 |
 
@@ -234,7 +234,7 @@ please open a GitHub issue and we will take it down.
 | Cote | Title | Pages | English, current | English, older | To translate | Other |
 |---|---|--:|--:|--:|--:|--:|
 | 150 | Espaces stratifiés et voisinages côniques (ou : déploiement des espaces stratifiés) : notes manuscrites ... | 96 | 69 | 0 | 0 | 27 |
-| 151 | Topos stratifié (1981) : notes manuscrites (s.d.). | 71 | 57 | 0 | 0 | 14 |
+| 151 | Topos stratifié (1981) : notes manuscrites (s.d.). | 71 | 60 | 0 | 0 | 11 |
 | 152 | Catégorie des types de mots [dont arbres plans] : notes manuscrites (s.d.). | 12 | 6 | 0 | 0 | 6 |
 | 154 | [Système de pseudo-droites] : notes manuscrites (1983-1984, s.d.). | 173 | 82 | 0 | 0 | 91 |
 | 155 | [Rigidité de catégories tensorielles ?] : notes manuscrites (s.d.). | 10 | 5 | 0 | 0 | 5 |
@@ -245,7 +245,7 @@ please open a GitHub issue and we will take it down.
 |---|---|--:|--:|--:|--:|--:|
 | 156-3 | [Chapitre] III. Réseaux via découpages : notes manuscrites (08/06/1986). | 40 | 40 | 0 | 0 | 0 |
 | 156-4 | [Chapitre] IV. Analysis situs (première mouture) : notes manuscrites (10/06/1986). | 88 | 88 | 0 | 0 | 0 |
-| 156-5 | [Chapitre] V. Algèbre des figures : notes manuscrites (14/06/1986). | 48 | 43 | 4 | 0 | 1 |
+| 156-5 | [Chapitre] V. Algèbre des figures : notes manuscrites (14/06/1986). | 48 | 42 | 5 | 0 | 1 |
 | 156-6 | [Chapitre] VI. Analysis situs (deuxième mouture) : notes manuscrites (18-20/06/1986). | 93 | 32 | 0 | 0 | 61 |
 | 156-7 | [Chapitre] VII. Analysis situs (troisième mouture) : notes manuscrites (23-26/06/1986). | 113 | 6 | 0 | 0 | 107 |
 
@@ -274,4 +274,4 @@ please open a GitHub issue and we will take it down.
 
 ## Held back from this copy (2 December 2026)
 
-The pages of the units redacted on 19 November 2026 (cotes 15, 68, 72, 74, 136, 146 and 155) and 3 other page(s) with numbers shaped like personal identifiers are not in this copy; they wait for a redacted translation.
+The pages of the units redacted on 19 November 2026 (cotes 15, 68, 72, 74, 136, 146 and 155) and 4 other page(s) with numbers shaped like personal identifiers are not in this copy; they wait for a redacted translation.
