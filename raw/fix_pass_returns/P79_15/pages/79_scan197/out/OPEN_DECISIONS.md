@@ -1,0 +1,5 @@
+The margin locator describes an additional note. Its text already has a single span in the base transcription. The full note was read there, including its continuation down the left edge, and replaced once. The existing band cuts were also viewed rotated at native pixel scale.
+P02 replaces only the letter inside math delimiters already present in the page. The full-sized raised C was marked as an insertion without adding a second pair of math delimiters.
+The script C in the set notation at P06, P08 and P28 has a closed upper loop. The C naming a single contour at P02 has an open bowl, as on scan 196. No separate alphabet is established for the script form.
+P31 has the same dark two-pronged high mark as the units formula at P23. The words immediately following make the intended extension clear. The contradictory mark is retained. The high mark at P24 is narrower and has no visible cross-stroke.
+The marginal D with a raised cross is kept as written. The inverse-image calculation uses the full dihedral group, and the later D in the same note is indeed unmarked.

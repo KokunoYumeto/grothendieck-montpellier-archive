@@ -1,0 +1,4 @@
+P01, P10 and P11. Each black horizontal has a short vertical remnant. The uncancelled expansion of Q fixes the surviving minus. The original plus remains uncertain. At scan 47 the corresponding overwritten signs include irregular open hatching.
+P16 and P20. The vertical and returning loop of b and the intersecting arms of γ are superimposed. Each position shows a single separate low zero. I retained that zero once, and marked the covered letter as doubtful.
+P20. The shallow square-ended strokes below the two factors group the type annotations. I represented them with underbraces and rotated each membership sign to face its type, following the manuscript’s vertical arrangement.
+P21. The low zero below 2ξ belongs to the result of the scalar inclusion. I set it as the second component above the arrow. The source dot and almost headless final stroke have been read in the exact sequence and compared with the explicitly marked element arrows.
