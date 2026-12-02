@@ -1,0 +1,3 @@
+P07 and P08 share the handwritten sur. Under the raised A the line has one continuous sweep, leading back to the place of insertion. A separate stroke through sur cannot be isolated. It is printed once, after the inserted name, in P07.
+The diagonals and long enveloping stroke cancel the whole lemma through the last formula. Its smaller horizontal cancellations, substitutions and underlining are recorded within that extent. The packet supplies separate spans for this single cancellation.
+P20 and P22 have dense marks in superscript position. The traces and the additive formula favour earlier powers overwritten during revision. The underlying letters remain uncertain.

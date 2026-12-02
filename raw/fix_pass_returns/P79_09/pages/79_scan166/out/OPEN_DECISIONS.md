@@ -1,0 +1,2 @@
+In (26b), the second G₀ in « G₀ distingué dans G₀ » retains its visible subscript. The quotient group and the labelled inclusion in (29) require normality in G. In (31) the top stroke has a detached V-shaped arrowhead, while the bottom stroke ends bluntly. The much smaller thickening at the top correspondence on scan 165 did not settle the same distinction there.
+The supplied margin picture cuts off several right-hand endings. A single crop using page.jpg locates the complete note, also viewed at its writing angle at the same scale.

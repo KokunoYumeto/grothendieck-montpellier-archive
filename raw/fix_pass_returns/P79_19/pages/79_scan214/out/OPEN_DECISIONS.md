@@ -1,0 +1,4 @@
+P02 and P04 have different ink over the second S. The triple has a thick vee with no clean transverse stroke. The target of φ has a transverse and several darker lower tips. In both places the relation identifies the intended set; the transcription keeps the material uncertainty.
+P15 has a dash exactly where multi- breaks at the edge of the sheet. I retained the visible dash. The two lettered spellings differ only in their treatment of that break.
+The margin block M01 cuts the linear example short and does not contain the lower correction. P19 is legible on its page-derived close-up and P20 on the original G04 band, viewed at its native scale turned to the slant of the note.
+For P20 the completion tool requested a close-up and the crop tool refused at 17. I re-examined the whole G04 band turned to the writing. The late l in canular and the g in page distinguish the two readings, and the mathematical clause is clear. The original B reading is retained.

@@ -1,0 +1,4 @@
+The two margin cuts were also viewed rotated, at their saved pixel scale, to put their oblique writing on a horizontal baseline. The rotated views use just the pixels in the packet cuts.
+For the repeated arrow form, P05 has a spiral set-symbol, P14 a plainer open C, and P22 a smaller open C in a subscript. Their right-tipped strokes are all set with the same over-arrow. The C at P28 has no overstroke.
+The two-dot forms were judged locally. At P25 and after commute the upper mark sits above a short thick lower stroke in the position of a preposition. By contrast the colon introducing the proposed correspondence separates the clause from its description.
+The margin shorthand before dégénérés and the adjective after définition in the NB cannot be expanded securely. The left 2 by Λ in the last line is an index.

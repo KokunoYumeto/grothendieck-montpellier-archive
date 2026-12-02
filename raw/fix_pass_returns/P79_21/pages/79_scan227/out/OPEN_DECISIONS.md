@@ -1,0 +1,7 @@
+The bar of the gauge-set symbol projects left in the definition and more widely on the second line. In (29) it joins both uprights flush, so I retained the square-cap form there. With or without a hat, Z is the subgroup from (24); the roof in the first two occurrences belongs to the family notation.
+At P04 the isolated point is physically present. It could be an exponent dot or an incidental speck; the formula uses the ordinary vertex permutation. The empty alternative preserves this uncertainty without supplying another exponent.
+The upper index sign of the S in P05 leans out to the right; the one in P06 is centred over it. They denote the same cosommet set.
+The large G of the centralizer and the indexed subset has a single returning stem throughout. The ornamental left foot distinguishes the automorphism-group A from the triangular edge-set A on the earlier scans.
+P19 preserves plain phi in the two places where a zero would be natural but no circle is present. The named gauge, several other occurrences in the same display and the final G-subscript have clear zeros.
+A time checkpoint is due only at 45 minutes of active work. The overnight suspension between portions of this run was not active work. The explicit timed-checkpoint instruction governs any final packaging before that interval.
+I used the standard LaTeX command \sqcap for the flush-topped sign in (29). The packet's earlier-macro list does not include that command.

@@ -1,0 +1,3 @@
+P05. The second reference has an overwritten loop but a descending 9-tail, after a distinct (8). The earlier digit cannot be isolated. The short sign after lui uses \overline{\mathrm m}, as on scans 180 and 181. The ink available for the b-line adjective and the first les leaves their readings open.
+P18. The tall hooked sign and the dot are both present. A superscript abbreviation with a stop and an exclamation stroke both fit. CS12's asterisk example has no counterpart in this French word.
+Checkpoint timing. The chat resumed on a second day after scan 180 had been listed. The long inactive interval is excluded from minutes of work. The instruction limiting checkpoints to 45-minute intervals governs the final packaging call if no checkpoint is due.

@@ -1,0 +1,4 @@
+P13–P15. The two crossed lines around (32) belong to distinct places. The parenthesis above belongs to P13 and the quantified line to P14. The insertion leader on the right points to the comma after identité, so P15 carries the zero exception. Its final curve stands separately after the zero; the long f-descender on the left continues from fait.
+P14. The label a″) is retraced. Two prime strokes are separate, but the thick loop of the letter gives insufficient evidence for a distinct cancelled predecessor.
+The margin diagram uses four vertex dots and three headless edges in tikz-cd. The terminal points of the segments coincide with the vertex marks.
+The work resumed after an inactive interval between the P189 blind reading and its decisions. The checkpoint interval counts time spent working.

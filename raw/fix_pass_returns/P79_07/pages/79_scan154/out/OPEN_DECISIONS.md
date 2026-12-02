@@ -1,0 +1,3 @@
+All three margin rows originally pointed to page.jpg without individual locations. In the first picture pass, the isolated word by stabilisateur was described with P07. It is the listed P13. The note first described in P13 and shown in P13_c01 is the listed P14. The Borel note and its continuation were described in P14 and P15 and together form the listed P15. The final answers follow that mapping. The independent seen.tsv retains the exact checksum recorded when the alternatives were revealed.
+
+P09 and P12 draw a vertical isomorphism as a wavy stroke beside one straight bar. Both are set with \wr\vert. The extra darkness in the upper instance does not resolve into a second bar.

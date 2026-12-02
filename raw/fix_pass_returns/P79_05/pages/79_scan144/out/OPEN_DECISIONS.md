@@ -1,0 +1,3 @@
+P21. I placed the short brace below the last part of the left argument, the equality, and the E of the right-hand Et, as in the picture. The annotation names their common set.
+P25. The two lambdas in (44) have different marks. Only the raised one has a separate dot; the close-up also shows the i on the preceding line with its own separate dot.
+P26. I inspected the packet's close-ups in their saved orientation and turned those same images in memory without a change of scale to follow the diagonal writing. The two angular marks are represented by \checkmark, with their editorial function unresolved. The horizontal (39) occurs in the main line only.

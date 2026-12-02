@@ -3,3 +3,5 @@ P20 has a forked y-like sign before a separate est. The prose suggests an explan
 P19 uses the barred m abbreviation after elle. I retained the drawn sign in math mode.
 The displayed column map has a return stroke at the left end of its arrow. Separation tests injectivity, but the arrowhead and hook are hard to distinguish.
 I use the packet's scan number in the metadata and leave its separately recorded archive-sheet number as supplied.
+On resumption, the current packet asks for the magnification of each mathematical correction. This completed page has the earlier tools, which do not accept X01 or emit a zoom column. I used the adjacent place ID P27 for the tight crop of the product of categories (P27_c02) and recorded the actual enlargement from each logged scan box by the current packet formula. The extra correction is confirmed by the close-up.
+In (7) only the rightmost definition label has an isolated accent between d and f. The first two have connected unaccented def under the higher strokes; the third reads déf. The unaccented form recurs in (8) on scan 224 and in (26)'s position on scan 227.

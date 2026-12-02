@@ -2,7 +2,7 @@
 
 Model and effort: GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run P70_03_70_065
 
-Page: cote 70, scan 65. Written by tools/done.py from out/progress.log, 2026-12-01 18:36:40 UTC.
+Page: cote 70, scan 65. Written by tools/done.py from out/progress.log, 2026-12-02 08:28:54 UTC.
 
 ## Pictures
 
@@ -20,8 +20,8 @@ Page: cote 70, scan 65. Written by tools/done.py from out/progress.log, 2026-12-
 
 | by choice | places |
 |---|---|
-| a letter | 26 |
-| mine | 4 |
+| a letter | 27 |
+| mine | 3 |
 | open | 5 |
 
 | decided by | places |
@@ -95,4 +95,7 @@ Flags (out/flags.tsv): 1.
 2026-12-01 18:34:19 UTC  CROP  P31 P31_c04.jpg scan_box=284,1650,777,1739 size=700x126
 2026-12-01 18:36:39 UTC  APPLY  places=35 changed=7 page_sha256=545748d7b81b5cc786fa0657e5abad44c14cca33e30c400975b32b4081b5bee3 answers_sha256=0f26be4fa86466e30771006c6606c5f66294610bb2086a9f1dbbc096169eb331 unknown_commands=0
 2026-12-01 18:36:40 UTC  DONE  all conditions hold
+2026-12-02 08:23:08 UTC  APPLY  places=35 changed=6 page_sha256=94c41c8132b446083da5e7e48c58ed3b542e430b5d9263bc700fe736a953b853 answers_sha256=de08c28f9ccdd8fe55996e802947e083bbfd2dc698d8ad43f07610167a127cb0 unknown_commands=0
+2026-12-02 08:23:08 UTC  DONE  all conditions hold
+2026-12-02 08:28:54 UTC  DONE  all conditions hold
 ```

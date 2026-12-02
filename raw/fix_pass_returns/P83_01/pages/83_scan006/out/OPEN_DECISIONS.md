@@ -1,0 +1,3 @@
+The determinant labels at P07 stand above one continuous boundary that turns upward at the left of the calculation. I kept bare lowered 1s there. The small independent curved strokes at P10 and P12 attach specifically to their terms, so those keep underbraces.
+The script puts the left and right columns of the lower half in separate places. I transcribed each once, assigning the left trace column to P15 and the inverse identities to P16 by their strokes and their position.
+A headless line in the small diagram joins vertices; in the algebra the separate stub and pointed end denote a map. The faint stroke after the first μ in the cancelled polynomial at P12 is a visible dot. The terminal stroke of its last cancelled line remains uncertain.

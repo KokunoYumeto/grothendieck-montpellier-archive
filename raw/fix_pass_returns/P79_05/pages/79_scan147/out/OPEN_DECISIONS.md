@@ -1,0 +1,4 @@
+P04. After les the abbreviated plural is a barred m followed by s; the same short form in the singular occurs on the preceding sheets.
+P32–P33. I attached the long interlinear explanation and the crossed older baseline writing to P32. The clear primed Z beside them belongs to P33. There is a Z diagonal under the crossing, unlike the vertical stroke of the double bracket before NB. A possible following equivalence mark remains doubtful.
+P45. The page ends immediately after the verb. I kept the readings that can end at its crossed t; the packet's next page is not part of this run.
+Run timing. The last close-up before the interruption was made at 18:43 UTC on 1 December. Work resumed at 08:02 UTC on 2 December. The 45-minute checkpoint counts both periods of active work and excludes the overnight interruption.

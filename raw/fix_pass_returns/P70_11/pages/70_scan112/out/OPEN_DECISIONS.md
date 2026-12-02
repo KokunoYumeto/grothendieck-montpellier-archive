@@ -1,0 +1,3 @@
+M01 shows only the top of the margin note. I followed the same ink into M02 and used two larger portions and one local view of the group symbol. I also viewed the full tool-supplied M02 at its saved scale, turned in memory to make the slanted lines horizontal. The dark group letter and its possible subscript remain open.
+The sign after au has a short straight stroke above a longer hooked one. I used the standard LaTeX form for the barred m from cheat-sheet entry 09.
+The preceding masculine article could have been accommodated by retaining point. I kept the higher word as section because of the internal t and following low strokes, with the original article and feminine adjectives as written.

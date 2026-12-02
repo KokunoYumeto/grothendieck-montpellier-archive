@@ -1,0 +1,7 @@
+P07 and P10. The insertion leaves les before groupe, and des stands before l'ens. Neither short word has a strike. Both remain, with agreement and determiner issues flagged.
+P16. A separate right stroke follows the barred z. The equation for the circle identifies the intended norm but cannot distinguish the two closing shapes.
+P18. The R of the quotient has two separate vertical feet. The one after ζ has strokes that meet lower down. The rotation group was named R between the lines above.
+P26. The letter following the final f is a detached, s-shaped curl; in the singular transitif one line below, the next stroke is the closing parenthesis. The revised subject is singular but the earlier plural ending remains.
+P28. As on scan 49, the longer lower stroke of the barred m hooks at the left. The isomorphism sign in the angle formula has its wavy stroke above the straight one.
+P30. The horizontal et next to the slanted note begins the main-text line et inversement. The marginal sentence continues on its own slanted baseline.
+Checkpoint timing. The execution host stopped between 1 and 2 December with scans 47–49 complete. The workspace preserved the outputs. The packet requests both a checkpoint call with the final feedback and checkpoints only at 45-minute work intervals. The final call checks active working time and runs the checkpoint writer only if an interval has elapsed. The overnight interruption is excluded.

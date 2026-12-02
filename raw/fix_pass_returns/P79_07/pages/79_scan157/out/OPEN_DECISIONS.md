@@ -1,0 +1,3 @@
+P12 and P13 differ in the ink: the first lambda has a pointed fleck above its body; the lambda in the following insertion has clear empty space above it. In (*) the upper dot is round and a separate multiplication dot sits on the line. The decision rows preserve those differences.
+The paired left and right delimiters of the star reference are much less distinct than ordinary parentheses, but the same compressed outline recurs where the formula is invoked.
+The work interval was counted from the first page log on 1 December through the last close-up before the interruption, then from resumption on 2 December. The overnight gap was excluded. The first 45-minute checkpoint falls during final packaging, so the timed checkpoint and final archive are made in the same call.

@@ -1,0 +1,3 @@
+P07. The upper p crosses the position of the article in the cancelled line. The final q and its following strokes distinguish question from opération de, so the surviving doubt is confined to the article.
+P12. The diagram and the sentence about an isomorphism are legible. The necessary finite-cardinality condition misses the infinite units ±1. The proof check and flag describe this without changing the manuscript.
+P19. The two traces resemble those at scan 34 P03, but the lower trace here is oblique and the upper one is noticeably further right. With équivaut à the preposition is preferable. Scan 34 remains open.

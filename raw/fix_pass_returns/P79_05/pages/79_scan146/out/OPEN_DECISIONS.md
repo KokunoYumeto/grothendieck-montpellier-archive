@@ -1,0 +1,4 @@
+P06. The two parallel crossed stems after pour are transcribed as the abbreviation tt. The quantifier in the middle margin has limbs that meet at the bottom.
+P11 and P12. The two raised marks have different extents. P11 has a small dense folded stroke; P12 has a projecting upper arm and two lower tips. Neither can be silently dropped on the strength of the power law.
+P23 and P24. The listed margin picture contains the octahedron note. The other note was located on page.jpg and read in the two P23 close-ups. The same saved close-ups were also turned in memory, at unchanged scale, to read the sloping baselines.
+P12. The final length check shortened the ink description by two words. The observation and its independent reading stayed the same. The readings and page checks were rerun to record the final file hashes.

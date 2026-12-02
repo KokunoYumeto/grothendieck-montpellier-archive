@@ -1,0 +1,4 @@
+The diagonal note and its junction with the main text were also inspected by turning the existing M01 and G02 images and the three saved P25 close-ups for reading. The views kept the scan scale and all pixels. No additional crop was cut.
+At P24 the vertical divider places the dots with the body text. The margin ends at suite. The rule excluding punctuation-only extra rows leaves the body text as transmitted.
+At P23 the exponent and the raised interline letter in P21 are open V forms. The separate parameter before the membership sign has a closed lower loop. The transcription retains the difference and flags it for review.
+The numbered second close-up rule in the revised workspace prompt required individual checks of the two barred m signs on scan 186 after its ordinary allowance. The packet tools accepted X01 and X02 as the first close-up of each extra row.

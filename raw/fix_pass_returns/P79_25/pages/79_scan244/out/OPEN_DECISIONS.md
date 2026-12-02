@@ -1,0 +1,2 @@
+P02. The first tall sign has two possible outlines. Opposed straight ends admit Z. The pair of subgroups in (68) selects Z. Its neighbour denoting the permutation group has the same curl as on scan 243.
+P08. The second row ends with a small turn after t. It may be the tip of t or a joined zero. I retained that local uncertainty. The third row ends in a comma with no separate closing brace. I kept its literal extent and flagged the missing delimiter.

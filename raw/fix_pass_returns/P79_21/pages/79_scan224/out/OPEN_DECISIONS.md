@@ -1,0 +1,4 @@
+The same angular power-set P has a straight stem and a box-like bowl with two projecting cross strokes wherever it occurs here and in the column diagram on scan 223. I use the Fraktur P for this form; the star-family E has two soft turns and a long lower arm.
+P06 crosses out the continuation sép on the next line only once. I gave it its single physical occurrence after the interlinear replacement.
+The cropped margins at P16 and P17 continue as single notes. The subscript at P16 has both S and a vee; the type-correct identity would have subscript S. P17's raised inclusion is written in. The abbreviation after de has a bar over its lower stroke.
+In (14) the prose starts with an opening square bracket. No separate closing bracket can be seen below the last word. I retained the open punctuation.

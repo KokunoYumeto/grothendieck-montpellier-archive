@@ -1,0 +1,6 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run P70_10, P70_10_70_110.
+The sequence printed as “supplied inemen” by the repeat index is a comparison label. At P04 and P21 the manuscript has the same raised crossed t. In the sentence about spanning E the long ending of affinement is on the baseline.
+P15 and P30 were compared to the unstruck s of the first point list and the successive vertices in G03. A sigma has a distinct horizontal cap. At P17 the overwritten stem has a different shape and the low mark is a dot.
+P15 and P27 use the manuscript's local extent inside the existing math delimiters. The final parenthesis in P15 survives the hatch. In P27 the separate upright has the loop of P and no visible closing parenthesis.
+P31 is oblique and its own margin picture ends inside the note. Two overlapping close-ups from page.jpg and a close-up of the central group were read in the writing direction at their saved scale. The middle wording admits different divisions. The location and the final geometric condition are clear.
+The five page checks were performed in sequence. The overnight interval between scans 108 and 109 was idle. Checkpoint intervals are measured in time spent working.

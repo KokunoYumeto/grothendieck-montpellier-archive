@@ -1,0 +1,3 @@
+P10. The straight-bar-over-m abbreviation with a plural s is set as on scan 150. The final Aut argument is darkly retraced; the indexed P fits its earlier occurrence in the theorem, while the additional loop leaves Phi possible.
+P18. The short mark to the upper left of g does not align with the dots on letters elsewhere. The two annotated pairs both denote alpha, and the altered second glyph still has omega's returning stroke. The captions retain their order below the two actions.
+P21. The last continuous stroke can absorb a medial n. Its turned-down tip supports a final s, so des and dans remain open.

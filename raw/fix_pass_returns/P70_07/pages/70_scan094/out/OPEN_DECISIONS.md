@@ -1,0 +1,6 @@
+The body text has two independent insertion leaders at P03. The upper one supplies the field condition. The lower one starts after alignés and carries the small parenthesis about incidence with an edge. I moved the plain words ne sont pas alignés into that row to preserve the landing point, and the matching extra row removes their former occurrence.
+P02_c01 shows an isolated touch at the height of the last numerator in the first triple. The cut locates it beside the 1. It is round enough for a dot and short enough for this writer's prime. I retained both readings there.
+P06_c01 spans 710 scan pixels, slightly wider than the 700-pixel output. I used G03 as well and made no second cut of the struck phrase.
+The comparison at P23 sometimes describes the two arrows and the margin question in its prose. They have their own drawing and their own place on this page. I transcribed the note once and corrected the visible head on the lower arrow in the drawing.
+
+This page's place list was created before the workspace prompt acquired the math column. I added the packet classifier's result to the original rows. P04_c01 is also the close-up of the first barred m and P03_c02 shows the displaced interlinear text.

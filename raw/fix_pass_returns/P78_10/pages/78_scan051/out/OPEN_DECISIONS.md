@@ -1,0 +1,3 @@
+P04. After the first square the identity has two connected signs. The second has a bowl with a tall return like d. We read Id. In the second presentation the unit has a single upright. The left upright of the finite D is heavily retraced, whereas the infinite D has a single clear outline. The ink leaves the typeface of the finite D open.
+P10–P11. One lettered alternative includes the diagram and annotation together at both places. The vertical separator and single annotation on G03 set their extent. We keep the two arrows in the existing tikz-cd and set only the incidence noun in the annotation.
+P16. Two independent rules stop at the ends of the two cancelled words. A third, shorter rule sits under fidèle.

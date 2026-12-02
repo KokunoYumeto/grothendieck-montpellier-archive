@@ -1,0 +1,5 @@
+In (34a) the lower horizontal, diagonal and upper horizontal of the overwritten letter form Z. There is no separate prime on that letter. The nearby B′ and Z′ each have a detached prime. On scan 165 a descender from the preceding line complicated D; here two uprights remain visible inside Dₙ.
+P11 in also.tsv has a compressed raised mark on the second unit group. It has fewer distinct arms than the first star, but the adjacent identical group and quotient by ±1 support the retained star (CS12). P16's literal first vowel has an outgoing foot, and only i follows p. The possible intended commonplace is a note, not a substitution.
+The qualification on (34) concerns its stated converse when c) imposes only the written inner-action restriction. CHECK_EVENTS.tsv gives the counterexample. An implicit equivariance requirement would exclude it.
+
+The packet asks for the final checkpoint and final ZIP in the same call and limits checkpoints to 45-minute intervals. The first work interval ended after scan 163 and the listing for scan 164. The overnight suspension was excluded. The final packaging was scheduled for 45 accumulated minutes in the two active intervals.

@@ -1,0 +1,4 @@
+P05. The two upper equations have the same forked ψ as the line above. An induced action on the trace and norm could fix them, whereas the previously displayed scalar functional has a different target. I retained the symbol and flagged the ambiguity of its use.
+P09. Two levels of cancelled draft and an interlinear replacement share space. I put the lower cancelled line first, then the cancelled sur T₀, then the surviving list, with δ₀ at the point of its leader before Q₀.
+P19–P21. One comparison text joins three different spans. I kept the example, the intervening verb and the equality at their distinct positions, using the visible abbreviation df at both definitions.
+P27 and P34. Both have a shared subscript and strokes of two letters. The paired restrictions in the first case and the given root in the second determine the order where the ink alone does not.

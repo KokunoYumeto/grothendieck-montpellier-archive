@@ -1,0 +1,4 @@
+P05 et P09. Le pâté entre le premier égal et sigma, puis les deux états de l'équation barrée, ne permettent pas de lever toutes les conjectures. Les signes sûrs de l'équation active restent séparés de la rature.
+P07 et P17. Le corps du texte affirme l'unicité sans qualificatif. La note marginale donne le seuil n≥5, puis qualifie de canonique la conique invariante; les deux états du raisonnement sont transcrits.
+P17. M01, ses deux gros plans et G04 ont également été lus après rotation à l'échelle 1:1, en gardant les cadres entiers. Le chevauchement avec G04 fait voir une syllabe à jambage après « marche » et rattache « d'équation » à la ligne principale. Les lectures qui omettent la syllabe ou redoublent la ligne principale perdent cette disposition.
+La construction exige cinq sommets pour l'unicité sans invariance. Comme le petit mot après « marche » reste incertain, l'accord de cette syllabe avec la restriction est laissé ouvert.

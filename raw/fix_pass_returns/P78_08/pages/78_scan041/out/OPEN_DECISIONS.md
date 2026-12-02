@@ -1,0 +1,5 @@
+P18. The central curve makes an S, distinct from the main diagonal of Z and from the doubled diagonals in the last line. The two letters occupy the same space. I used the packet’s replacement convention to record S beneath Z. Their order follows both the heavier strokes and the preceding name of the translation group.
+The unit mark at P02 has a separate transverse arm and two downward prongs. In scan 37 P32 and P33 the corresponding raised marks coalesce into small angled dabs, leaving the alternatives open there.
+Checkpoint timing. The work files survived the overnight interruption. No intermediate state was produced during that interval. Given the elapsed interval and the instruction to run both packaging scripts with FEEDBACK.md, I use the final packaging call for one checkpoint and do not backfill copies for the inactive hours.
+P05. The selected span is already inside math delimiters. I put the interlinear pi inside the insertion macro there so the rendered page enters math mode only once.
+At P16 I used the CS09 notation for the manuscript’s barred abbreviation for même.

@@ -1,0 +1,2 @@
+P06. The index on the scalar sheaf could be normalized to X to fit the preceding exact sequence. The closed left loop is distinct from the open crossing in scan 20. The page keeps α and the flag records the intended base.
+P14. The conjugation bar falls beyond the right parenthesis. The alternatives were to move it above the expression or retain the raised terminal stroke. The transcription keeps its position. The second-line u is darker at its entry, with no separately legible cancelled letter.

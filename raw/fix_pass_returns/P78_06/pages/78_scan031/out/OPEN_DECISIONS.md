@@ -1,0 +1,5 @@
+A single vertical blue rule runs in the left margin from Proposition 5 down to the last displayed product. It marks the proposition as a block. I recorded its extent here and at P16; the packet's underline macro applies only to the short line beneath Prop.
+At P01 both readings give s₀ for the first member of the frame. G01 shows its curved s and low zero. I retained it and flagged the change from the abstract vertex i₀ of the preceding page.
+At P22 the lower hook beside the second E is separate from the clear prime above it. It may be a misplaced prime or an overwritten sign. The image does not show enough crossing strokes to identify a star.
+The page ends at the second factor in the definition of u_E. The opening parenthesis before the amended où is visible and has no closing stroke on this scan.
+The run resumed after an overnight interruption with all earlier outputs intact. Idle time produced no additional work to checkpoint. I used the single checkpoint explicitly requested with the final series check; no retrospective checkpoints were made.

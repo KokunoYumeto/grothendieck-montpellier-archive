@@ -2,7 +2,7 @@
 
 Model and effort: GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run P79_27_79_253
 
-Page: cote 79, scan 253. Written by tools/done.py from out/progress.log, 2026-12-01 18:41:20 UTC.
+Page: cote 79, scan 253. Written by tools/done.py from out/progress.log, 2026-12-02 08:35:58 UTC.
 
 ## Pictures
 
@@ -66,4 +66,7 @@ Flags (out/flags.tsv): 2.
 2026-12-01 18:39:20 UTC  CROP  P23 P23_c03.jpg scan_box=532,2151,608,2224 size=700x672
 2026-12-01 18:41:20 UTC  APPLY  places=14 changed=8 page_sha256=090ba822ec5e341520dff0357e5dcaaf53a0329b6d8fdc1c876d76f7a0eed200 answers_sha256=7e35cf5cff30d4db596b573b2adc26e8df3d2381533b2fdeafc08cd8cb0141b9 unknown_commands=0
 2026-12-01 18:41:20 UTC  DONE  all conditions hold
+2026-12-02 08:01:13 UTC  APPLY  places=14 changed=8 page_sha256=4d4b8f77477e5618cafae4f111201a24ea839fd5ff5a5298a4ee87cfa22ea356 answers_sha256=45cc41acc2a79918d805d164a830e09d109565cf1fa11d745ea8ef7ec65cbe9c unknown_commands=0
+2026-12-02 08:01:13 UTC  DONE  all conditions hold
+2026-12-02 08:35:58 UTC  DONE  all conditions hold
 ```

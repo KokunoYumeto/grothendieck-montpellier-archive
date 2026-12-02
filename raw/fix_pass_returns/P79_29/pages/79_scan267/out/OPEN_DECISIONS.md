@@ -1,0 +1,6 @@
+P08. The comparison puts the insertion after the upper cas. Its curved leader actually ends beside the opening parenthesis on the line below. The ruled phrase reads « nous bornant au » and leads into the lower cas. The listed place is emptied and the phrase restored at that unique anchor in extra.tsv.
+P14–P17. One external cancellation encloses the heading, conditions and conclusions through the centralizer formula. The separate deletion macros cover these adjacent stretches. Smaller deletions inside the block remain marked.
+P16. A dollar-like combination occupies the place of the first point. Its curved s matches the following s, while the darker upright gives the replacement t. P17_c02 retains the entire raised stroke on the exponent; the tighter P17_c03 clips its top. The hooked stroke and the inversion identity favour 2.
+The upper (153) was cancelled with the block. The number recurs on the definition of N_G, followed by (154). The missing right parenthesis of (150) is retained.
+
+Checkpoint timing spans two periods of work. The workspace paused overnight after the last close-up for scan 264. Counting the first working copy through that crop and the resumed work on 2 December gives the first 45-minute interval. Both final series tools can run at that boundary.

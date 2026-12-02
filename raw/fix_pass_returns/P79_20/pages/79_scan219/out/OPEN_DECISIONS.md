@@ -1,0 +1,4 @@
+All four marginal rows point to M01. G02 supplies P16 and P17; G04 supplies the separate isomorphism note P19. P18 is the oblique note in M01. I used the content to assign the four physical notes once each, and turned the whole existing M01 in memory at its original scale for the oblique line.
+In P01 and P13 the vee is centred above S, while other instances on G01 have a raised vee to the right of S. In P01 a dark join prevents distinguishing the comma from an original multiplication sign. I have kept the doubt and the brace identifying Gamma.
+At P05 I transcribed the bar over m and the written plural s rather than expanding the abbreviation. The same abbreviated sign occurs before prégraphe in P16. P13 reaches the displayed formula only; the competing continuation is absent from G05.
+The terminal pour in the second NB has clear paper after it. P08's exclamation-like mark and the words under the heavy cancellations in (82) remain open.

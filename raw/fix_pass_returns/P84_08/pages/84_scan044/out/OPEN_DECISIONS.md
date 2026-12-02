@@ -1,0 +1,6 @@
+P15 and P30. The place list assigns the same complete margin note to both a large mathematical region and its nested margin row. The displayed membership and the note are separately legible. Retain the flanking Sym²(E), give the membership to P15, and let P30 set the note once. The original generated span of P15 was [1473,1645); P30 occupies [1500,1599). The overlap test rejects even matching text at these two distinct spans. The repair narrows the generated P15 span to its displayed membership and retains both original lettered comparisons.
+P30. Used a standard TikZ ellipse for the enclosing oval; its edge is separate from the rule under changé de signe.
+P29 and P32. The two proposed lower warnings describe the same ink. Retain the occurrence below the box and leave the proposed extra margin anchor empty.
+P20. The second sign is a single opaque patch; its layers and the sign written last cannot be determined. Minus is first because it gives the rearrangement of the first boxed formula.
+P22. The thin P bowl and low 1 remain beneath the final E. The deletion macro represents the replaced sign; there is no separate line striking the final E.
+The repaired P15 span is [1601,1645). The original P30 span and the text between the margin and membership are preserved.

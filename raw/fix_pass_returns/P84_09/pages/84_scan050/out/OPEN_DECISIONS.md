@@ -1,0 +1,5 @@
+P07. The two sides of the equality exchange z and T in darker ink, sharing their subscripts. I marked both replaced letters. This matches the shared T and z in scan 48, with the direction reversed on the left here.
+P10 and P11. I used the standard triangle sign as one possibility for the small closed mark and a vertical double bar for the two strokes connecting equal quantities written one above the other.
+P19 and P20. The handwritten x and L in the membership condition and its explanation disagree with the coordinate calculation. I kept both. The smaller shape underneath λ in the next display remains doubtful.
+P21. An angular brace labels the coset, and the star at the right refers to the starred marginal material. I kept the star in the adjacent note as in the packet. No separate closing set brace is visible.
+P34–P37. The same bottom-left picture was assigned to three marginal rows. By physical position G04 contains the half-coset NB, M01 the starred action, and G05 the large cancelled NB. They belong respectively in P35, P36 and P37. P34 would repeat P19 and P35. My preliminary rows describe the blocks as found before the comparison text was released.

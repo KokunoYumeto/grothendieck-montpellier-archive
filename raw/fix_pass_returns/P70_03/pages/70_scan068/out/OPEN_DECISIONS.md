@@ -1,0 +1,3 @@
+P09 and P11 both have a narrow raised hook running into the top of β. It can resemble a two. I used the coefficient calculation to distinguish the readings at both appearances; the earlier expansion under the crossing at P11 remains open.
+The small raised conditions in P02 belong to their corresponding order statements. The short mark in front of \(F_p\) could be a cancelled phi, and the two small strokes at the right of the second row repeat the description of \(F_p\).
+For P05 the first and last long underlines begin under x, beyond the preceding coefficient. I kept each power with its base. The last z carries a second, shorter line.

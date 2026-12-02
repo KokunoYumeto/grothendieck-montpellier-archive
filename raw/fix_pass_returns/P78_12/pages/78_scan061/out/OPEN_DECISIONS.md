@@ -1,0 +1,7 @@
+P01. The adjoining parenthesis is an independent stroke. The rounded preceding sign admits the section letter c as well as a left arrow. The proof concludes by identifying the two orientations of part c on scan 60.
+P09. The raised round mark resembles the small high mark of scan 60 P25. The diagonal from an earlier cancellation obscures the capital there. Here the inner upright is visible separately in three capitals, particularly the first.
+P26. The capital indexing the permutations has one large exterior sweep and a return stroke. Fraktur and script readings are both retained. Both use the entire orientation set as subscript.
+P33–P35. The long bent leader runs from the new G⁺ clause toward the end of « suite exacte ». It remains distinct from the horizontal strike over R est torseur. The inserted argument is read at that point, with the cancelled labels retained.
+P29. The gap before suite cannot supply an article. The flag records the ellipsis in the surviving text.
+P07 and P14 in the agreement list. The packet's required first enlargement for a changed mathematical sign shows the extra upright in each G independently. P07 also has a broader foot on its index 1.
+The places were first listed before the packet added its math column. The packet's part_of classifier was applied to the saved place spans for that column; the original place IDs and pictures still identify every row.

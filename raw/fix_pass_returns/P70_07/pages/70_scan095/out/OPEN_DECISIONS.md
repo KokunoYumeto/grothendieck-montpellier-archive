@@ -1,0 +1,3 @@
+The two primes above the subscript 3 are separate in P12_c01 and P15_c01. In the definition at the end of the line in P16_c01 they touch at the top. The pair is still raised above the same 3, and the displayed vector identifies the same point.
+At P21 the mark stands level with the b) paragraph in the margin. I recorded it there once. Its crossing is thick enough to admit either an asterisk or a cross.
+The packet asks for the final scripts in one call and also forbids checkpoints at any time other than 45-minute work intervals. The workspace was idle overnight after scan 94 was listed. I counted active work on either side of that gap and reserved intermediate checkpoints for a full interval.

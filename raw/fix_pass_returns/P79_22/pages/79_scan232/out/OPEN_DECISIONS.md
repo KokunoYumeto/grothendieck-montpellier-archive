@@ -1,0 +1,2 @@
+P14 and P26 share a slanting Z. Its dots and closing curve carry it into the margin, so the body contains no additional Z. P24 has two matching k–i–f skeletons. The French expression « kif kif » fits both groups and the switch from S to its dual. The obscured following word remains under a local doubt.
+The large crossed enclosure is one abandoned draft. Its numbering (44)–(46) is retained separately from the numbering of the active statements below.

@@ -1,0 +1,5 @@
+P01. The isolated capital before le rev. may be an abandoned start. Its vertical and foot are wholly visible without a cancelling stroke. Both starts are transcribed and the first is flagged.
+P06 and P17. The stroke starts inside the first handwritten group of each underlined expression. An exact boundary within that ligature is unavailable in word-level LaTeX. The existing underline is retained, and the decision describes its start and end.
+P07. The short detached sweep below rang in G02 could finish the g or partially underline the word. Its connection and extent are unclear, so the surrounding text is retained.
+P14. Unlike the partly straight old stroke in scan 22 P22_c01, this one extends in an arc below the triangle and loops up at both sides. A Q with its tail hidden and an open-topped O remain possible.
+Checkpoint timing. The work resumed on 2 December after an overnight interruption. More than a full checkpoint interval elapsed between the first and final page checks. The directions also require the two series scripts in one final call. One checkpoint is saved in that call, with no retrospective checkpoints for the idle hours.

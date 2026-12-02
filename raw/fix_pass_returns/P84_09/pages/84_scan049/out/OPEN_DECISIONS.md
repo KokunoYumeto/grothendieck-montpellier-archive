@@ -1,0 +1,3 @@
+P01, P02, P08 and P12. The two opposed curved arms with a medial crossbar distinguish the functor from the plain cover X′. I used the same calligraphic X as in the clear agreed instances on this page.
+P03 and P33. The marginal lines cross a horizontal Soit. I turned the existing pictures a quarter-turn at their saved resolution to follow each line. The large loop after fpqc participates in the horizontal S. I have not counted that loop again as an independent symbol in the note.
+P13. The cancelled group is above the surviving f(x). I used a stacked deletion to record that position. P16 and P33 retain doubts where the two layers of writing no longer separate.

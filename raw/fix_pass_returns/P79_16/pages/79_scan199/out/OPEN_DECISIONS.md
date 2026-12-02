@@ -1,0 +1,5 @@
+P03. The terminal slant is present after the product; its matching stroke in the preceding line introduces set difference. No further operand appears in (1). Both R's in its last equality lack the zero.
+P05. The horizontal word before que overlaps the ends of the sloping margin lines. Its tall stroke and flat ending fit alors. The separate descender of que is particularly clear.
+P14. An opening parenthesis precedes notée. No closing stroke is visible after précédemment or before the display. P16. The short tipped stroke overlaps the top of the retraced R in (7); (8) and (9) have looped or retraced stems but no separate upper shaft.
+P23. The close-up confirms the raised mark on S immediately before (9). The selected text in also.tsv already has it; the discrepancy with the formula is in flags.tsv.
+P25. The small horizontal equation number (2) from the body adjoins the sloping note after (S). It stays with the display. The long square bracket in the lower body begins before the cancelled d'où; its closing stroke is not visible at the right edge of G06.

@@ -1,0 +1,2 @@
+At P02 the brace annotation ends in s with blank paper after it, so the transcription preserves the unmatched opening parenthesis. At P14/P15 the two readings overlap the first displayed action formula differently. I assign par to P14 and both written formulas to P15 so that each occurrence appears once.
+Timing of checkpoints follows the explicit 45 minutes of active work. The overnight suspension between scans 214's first observations and their write-up is excluded. The instruction to run the checkpoint tool in the final call applies only if that interval has been reached.

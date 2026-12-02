@@ -1,0 +1,1 @@
+The run resumed after an overnight interruption with its workspace intact. I saved the first overdue checkpoint once, without backfilling the idle interval. In (23) both pi signs have long, uncurled legs. I retained the capital on the components symbol as well as on the family. For the overwritten quantifier the edge axiom determines the order of the two legible signs.

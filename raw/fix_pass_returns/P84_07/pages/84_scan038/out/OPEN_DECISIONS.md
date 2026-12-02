@@ -1,0 +1,1 @@
+P04 has a separate oblique speck below the inclusion. It does not form a horizontal equality bar, and the agreed inclusion is retained. The headless shaft in P15 is interpreted using the earlier declaration of Q on this page. In the definition of Π, the short bracket runs beneath the letters SM and its annotation identifies the starred group; the capital theta occurs three times.

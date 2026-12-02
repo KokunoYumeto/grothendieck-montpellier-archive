@@ -1,0 +1,5 @@
+P04–P05. The labels on the right have been gone over in heavier ink, unlike the light t labels on the left. Both the original middle crossing and a long upper stroke remain. The case is left open without treating the whole glyph as deleted.
+P13. The ink after (N/2) is an exclamation mark. Whether it is emphatic punctuation or a factorial is not decided by the shape, and the later conditional face count is recorded in MATH.md.
+P16. The lower edge of the box runs between the vertical equals and λ⁻¹s. The formula is split across two aligned lines to preserve that position.
+P17. The manuscript's gathering line has short upturned ends and no distinct central cusp. The packet's underbrace notation records exactly the terms it spans.
+P15. The nominal allowance was exhausted when done.py required a first close-up of this changed mathematical row. Omitting the correction would leave the numeral underlined. The explicit first-close-up exception in crop.py allowed P15_c01, which locates the endpoint under the second d of d'ordre.

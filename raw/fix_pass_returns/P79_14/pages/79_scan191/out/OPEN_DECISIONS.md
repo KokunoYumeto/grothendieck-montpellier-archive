@@ -1,0 +1,3 @@
+P02, P10, P20 and P22. I use \(\mathfrak P\) for the manuscript’s angular power-set P, whose top extends left of the staff. The form in (4) also has a return loop at the foot. The P in scan 188 (30) has a straighter, simpler stem, so its lettering remains open there.
+P18. The first letter inside Rep is cramped. Comparing its height against its own parentheses with the small s in the adjacent triple favors a capital. The dark cancelled brace is retained independently of the case decision.
+P27. The margin command already occupies the position described as missing by the locator. The note appears once. A tall opening curve at its right follows the bracketed passage down to (5); the tall parenthesis records that marginal stroke.

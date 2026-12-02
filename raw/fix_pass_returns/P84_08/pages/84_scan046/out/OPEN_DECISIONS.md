@@ -1,0 +1,4 @@
+P03 and P04. Both quadratic displays contain small cancelled groups. Their standing terms are legible, with different powers of ψ on the affine fibre and its homogenization. The letters beneath the zigzags remain doubtful.
+P15. The first object in the list was overwritten. In the heading L has one foot; the explicitly underlined L in the torsor action and in the last display has a separate lower stroke.
+P24. Read the original margin picture and its close-ups at saved size, and also turned the same images in memory without changing their scale to distinguish the two directions of writing. The plus before Tx is explicit; the product at the head of the page instead has a minus.
+X01. The agreed squaring formula has an ordinary headed arrow with no initial bar, unlike the first displayed assignment on G01.

@@ -1,0 +1,4 @@
+P04 and P06. The simple crooked stem in the argument and in P03 is ζ. The isolated equation has two heavy shelves on its stem. The numerator in P06 has thinner crossing strokes around a surviving ζ profile. The readings of these two retraced signs remain open with different preferences.
+P10. The final zigzag resembles the cancellations before the parentheses on scan 53. Its earlier sign stays doubtful. The separate plus in the numerator survives and is flagged.
+P16. The bracket preceding the lower forgetful arrow has no clear closing stroke at the right edge. The upper pair of brackets encloses the arrow and its target. The lower labels and their question marks have been kept separate.
+P20. The head and the upper horizontal are both clear. A standard overline on the arrow records the surviving upper stroke.

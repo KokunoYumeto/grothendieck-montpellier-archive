@@ -1,0 +1,1 @@
+The small trace below the beginning of métrique lies at the boundary between P17 and P18. It could be described with the overwritten initial or as an insertion. I recorded it once with the initial in P17. No second sign follows the final e or precedes non on the next line.

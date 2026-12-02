@@ -1,0 +1,1 @@
+M01 was read both as supplied and at its writing angle at the same scale. The upright discussion of transitivity cuts across the right of the note. Its words are already in the main paragraph. The final flourished S and the ending of défini remain doubtful.

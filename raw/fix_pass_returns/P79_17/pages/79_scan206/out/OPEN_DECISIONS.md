@@ -1,0 +1,4 @@
+P06 retains the low mark between R and the subset sign; its position agrees with the index in 205 (40), but its dark fill could also be a cancellation. A loop below the following capital S is inseparable from the retraced letter.
+In (50)–(52) the short legs join the roof of pi; compare the broad detached uprights in 203 (25). The notation in the cancelled torsor sentence has the same compact form as the line immediately below it.
+P23 proposes a second placement of the lower reference and equation label. The scan has one cf (55) and a separate (52) provisoire, so P23 is empty. The two references occupy P24 and P25.
+P21 is an agreed-reading row changed on mathematical grounds and visual comparison. At the first page check, done.py required a close-up of this sign itself. The unmodified crop.py explicitly allowed this first mathematical close-up beyond the usual total (24 of 23); its joined roof and bent right leg confirmed lowercase pi.

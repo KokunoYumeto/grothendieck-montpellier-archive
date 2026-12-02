@@ -1,0 +1,3 @@
+P10, P21, P23. The arrow in (78) stops above the right leg of A, with a detached zero beyond. In the raised prose insertion the arrow spans the attached ring. In (79) the crossbar ends in a solid taper and I cannot separate a zero from it. I retained these three extents. I used the rightmost turn as the head in each case.
+P10. The letter following the product dot is narrow. Its left stroke bends back from the bottom as in U_0 to the left. This also supplies the coset required by the equation. I read U_0.
+P20. The single i-mark before the terminal t has no return stroke. I kept the spelling disparait.

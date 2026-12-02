@@ -1,0 +1,2 @@
+At P14 two letterforms occupy the same space. The double diagonal still spells Z, while G's foot, the subscript and the superscript are visible together. I recorded Z as superseded and G with its indices as the replacement. Both names denote the translation subgroup, so the mathematical identification alone cannot order the pen strokes.
+At P13 and P14 the raised loops are nearly circular; at P18 and in the preceding exact sequence they are taller. The preferred digit 0 denotes the same subgroup throughout.

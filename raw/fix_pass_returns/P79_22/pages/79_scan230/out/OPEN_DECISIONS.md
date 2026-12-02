@@ -1,0 +1,2 @@
+P02 uses E for the visibly square, heavily retraced letter. The separate crossed prefix before R remains a local doubt. P13's adjoining lambda and s are separated in LaTeX so both letters print. The lower comparisons are inside the manuscript's cancelled block.
+P18's tight crop clips the tops of the letters. G06 shows the complete clause at a larger scale than G05, including the two right-hand vees and the complete D. Both pictures were used for the flag.

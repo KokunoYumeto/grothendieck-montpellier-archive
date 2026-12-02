@@ -1,0 +1,4 @@
+At P03 the manuscript uses a square-topped capital with a crossbar and two descending stems. The comparison with F at the bottom of the same page supports A despite the unusual outline.
+P02 and P18 show pairs of short isolated dabs. P06 has a sloping upper mark and a wider horizontal lower mark, compatible with the short à required by correspondent.
+At P27 the two-stroke form of m is followed by ême. The alternatives would delete the sign or remove its upper stroke. I kept one m and its upper stroke. The standard LaTeX text accent \= acts directly on the following m in the base text, giving \=même. In P25 and P29 the same shorthand stands alone.
+After le before ensemble the straight-over-hooked strokes are distinguishable from the two parallel strokes in a formula's equals sign. I used the barred m there too.

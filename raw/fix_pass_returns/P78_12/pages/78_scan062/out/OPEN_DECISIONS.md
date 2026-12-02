@@ -1,0 +1,4 @@
+P01 and P19. The curved G and diagonal Z meet. At the top the heavier surviving G still has a separate live plus. In the exercise the long straight top and diagonal of Z cross the paler G, and the old superscript is overinked. The different surviving strokes determine the two orders.
+P10. A small isolated speck above the comma between the two generators has no discernible prime stroke; the two low omega subscripts are clear. P10_c03 shows the middle stroke of the membership sign retained in the text.
+P20–P22. The first margin place covers the three arrow marks. The following proposals would repeat either these marks as editorial prose or the written-in torsor phrase already in the exercise.
+X02. A first mathematical enlargement of the possible unlisted correction shows a clear R in S×R. The result is a flag. No replacement is made in extra.tsv.

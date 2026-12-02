@@ -1,0 +1,1 @@
+P26 and P27 cross the main text diagonally. I read the allotted close-ups in both their original and reading orientations. Where characters of the two texts coincide, the uncertain readings are retained. The change to the final section number used the packet's first-close-up exception for X01 after the ordinary allowance was spent.

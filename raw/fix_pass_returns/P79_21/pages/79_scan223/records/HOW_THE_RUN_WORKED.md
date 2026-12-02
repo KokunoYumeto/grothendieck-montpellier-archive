@@ -2,7 +2,7 @@
 
 Model and effort: GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run P79_21_79_223
 
-Page: cote 79, scan 223. Written by tools/done.py from out/progress.log, 2026-12-01 18:42:05 UTC.
+Page: cote 79, scan 223. Written by tools/done.py from out/progress.log, 2026-12-02 08:34:03 UTC.
 
 ## Pictures
 
@@ -11,7 +11,7 @@ Page: cote 79, scan 223. Written by tools/done.py from out/progress.log, 2026-12
 | given | page.jpg |
 | step 1, cut by places.py | 24 place pictures, 0 `_his` pictures |
 | step 2, cut with crop.py | 31 |
-| steps 3 and 4, cut with crop.py | 0 |
+| steps 3 and 4, cut with crop.py | 1 |
 | crops refused (the page's crops used up) | 0 |
 
 ## Places
@@ -79,4 +79,12 @@ Flags (out/flags.tsv): 1.
 2026-12-01 18:41:56 UTC  APPLY-STOPPED  out/extra.tsv, row 1: that stretch lies inside a place of out/places.tsv; decide it in its row there.
 2026-12-01 18:42:04 UTC  APPLY  places=24 changed=8 page_sha256=ebdb9c96df5a9b5f8cd1711d0059909c610647f49710d400b72c607112c9fdb9 answers_sha256=d61ae922e55aed59f95e64ac2c9f3f16c1e1ab7934fd6d9f54b8b7978009350c unknown_commands=0
 2026-12-01 18:42:05 UTC  DONE  all conditions hold
+2026-12-02 08:04:39 UTC  CROP  P27 P27_c02.jpg scan_box=1128,2095,1372,2150 size=700x158 on=G04
+2026-12-02 08:05:59 UTC  APPLY  places=24 changed=8 page_sha256=ebdb9c96df5a9b5f8cd1711d0059909c610647f49710d400b72c607112c9fdb9 answers_sha256=935cd639ca75fcc96b4e71cb46ec4fbb9d670b5bf3b5ac07f62b89f3c7575454 unknown_commands=0
+2026-12-02 08:05:59 UTC  DONE  all conditions hold
+2026-12-02 08:28:34 UTC  APPLY  places=24 changed=8 page_sha256=ebdb9c96df5a9b5f8cd1711d0059909c610647f49710d400b72c607112c9fdb9 answers_sha256=da9002ef34befad2911742dee3d9c77b18aa55240b2cee8130d12cd124ff18c0 unknown_commands=0
+2026-12-02 08:28:35 UTC  DONE  all conditions hold
+2026-12-02 08:29:58 UTC  APPLY  places=24 changed=9 page_sha256=e498506c4a4ede4e5f9d464c95fb63a45030a73456ffd370a7ccc24ffee1680e answers_sha256=8be4c0477b7ab7e5cf4d29c8323c4ff728ca064e90c50fcadbef4358573aa481 unknown_commands=0
+2026-12-02 08:29:58 UTC  DONE  all conditions hold
+2026-12-02 08:34:03 UTC  DONE  all conditions hold
 ```

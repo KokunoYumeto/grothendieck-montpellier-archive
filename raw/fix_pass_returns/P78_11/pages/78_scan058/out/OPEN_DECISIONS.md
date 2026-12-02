@@ -1,0 +1,5 @@
+P14 and P15 compare pieces of the TikZ source. The drawing specifies a nearly horizontal edge, a rising edge and an upward continuation. It supplies no literal length unit or coordinate origin. I retained the existing centimetre scale and origin to reproduce those proportions.
+At P06 the horizontal stroke has exactly the width of u-sigma and lies above the tops of the parentheses around sigma-zero. I attached the rule to u-sigma. At P11 two upright strokes and sigma-one both lie inside the parentheses. The differing strokes were preserved.
+The D in scan 57 P11 has a stem that coalesces below its top. In all three intact D's here, white paper separates two uprights for most of their length; they are transcribed as blackboard D.
+P25 inherits an underline around the whole target. Its main stroke and the short continuation under 2 cover the words of the same heading. The parentheses surround Re alone.
+The feedback instruction mentions a checkpoint at finalization, while the checkpoint rule restricts saves to intervals of 45 minutes of work. I used the interval rule. The inactive gap between sessions did not count toward working time.

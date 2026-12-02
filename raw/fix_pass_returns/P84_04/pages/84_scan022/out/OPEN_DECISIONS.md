@@ -1,0 +1,3 @@
+P02. The crossing covers the end of the old relation. An inclusion and a right arrow both fit what survives, with a left-curved stroke favouring inclusion. The cancellation starts separately at the opening delimiter and resumes beyond the first algebra.
+P09 and P10. The raised phrase continues past the closing parenthesis to on. The tool treats these as two places with a comma between them. Each part is marked as inserted at its own position, and the condition is written only once.
+P22. The thin line inside the triangle bends around the bottom and partly up its right side. The older form could be O or L; the final prime is clear.

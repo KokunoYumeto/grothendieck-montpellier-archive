@@ -1,0 +1,3 @@
+The nested powerset symbols share a single-stemmed angular bowl with two distinct corners. I used the same fraktur P at both levels and retained the small 2 only on the inner symbol.
+The dark index in (54) has one dot and one letter position; the color and extent support a retraced i. The map in the last row has a tiny terminal head. The left hook in (55) is independent of its right arrowhead.
+The left-margin abbreviation before donc has a rounded first letter, a tall middle letter and final S. OPS would give “on peut supposer” in this reduction. The second bowl needed for OBS is hard to distinguish, so I retained both.

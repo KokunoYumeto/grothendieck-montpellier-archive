@@ -1,0 +1,3 @@
+P01. The mark following c′(λ) is covered by a dark blot on the diagonal. I kept the packet’s conjecture within the deletion. The short mark next to the vertical double arrow is 2-shaped and is also compatible with an isomorphism sign turned vertically.
+P06. The close-up isolates the barred abbreviation. The tiny cross-reference remains open, with (128) first because it displays the two maps being compared.
+P16. The written λ is inside the cancelled term. The expected bound argument would be μ̃; the transcription keeps λ̃. The lower placement of its parentheses was judged against the full-sized parentheses of the preceding factor.

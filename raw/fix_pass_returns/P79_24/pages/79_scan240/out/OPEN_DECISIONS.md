@@ -1,0 +1,3 @@
+P02. The first long ruling spans the whole computation, while the g-like trace before the second equality has a heavier oblique crossing of its own. It is recorded as a cancellation inside the cancelled computation. The mathematical left side after cancellation is the checked coordinate alone.
+P13. The diagonal passes through the empty-set sign only. The ink therefore gives equality; the inference would need inequality.
+P24. The tall terminal curl on the ambient group letter is continuous with its body. The permutation-group reading fits its action on S; the alternative script G could not be excluded from this one occurrence.

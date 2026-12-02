@@ -1,0 +1,5 @@
+P04. Turning the diagram reveals λs, with the tall fork before the s. The separate slant is on the other side of λ from the normal priming position. The label at P02 has an unambiguous prime after s.
+P12–P13. The alternatives align parts of TikZ path syntax with text from a different part of the sheet. The decision retains the drawing at the position of the oval and places the struck equation only at P15.
+P16. A top bar and returning foot form τ₀ over a looped descending earlier letter. The coset criterion fixes the order. The overwritten form is encoded with the packet's deletion convention, while the evidence row records that the letters overlap.
+Checkpoint timing. The final-step instruction also mentions the checkpoint script. The timing rule limits checkpoint creation to each 45 minutes of active work. The overnight suspension is excluded; a checkpoint is created only if an interval has fallen due when finishing.
+P08. The first observation picked up the scalar equation above the four-corner sketch. The reading span begins at the sketch itself. G02 shows its four vertex labels separately from the crossed expression in the adjoining figure.

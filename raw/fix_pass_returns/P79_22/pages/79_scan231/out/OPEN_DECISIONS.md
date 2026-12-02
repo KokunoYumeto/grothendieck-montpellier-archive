@@ -1,0 +1,1 @@
+P14's A-subscript has a single continuous π and a thick start, without a separate cancelling stroke. P24's group letter has both a looped outer form and a G-like medial bar. The intended permutation group and the admissible letter forms are recorded separately.

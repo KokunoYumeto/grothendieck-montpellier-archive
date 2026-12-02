@@ -1,0 +1,4 @@
+P06 uses the same permutation alphabet for both sets. One upper arm turns down and the other's turns up, but neither shows an independent G crossbar. Their occurrences with f and the indicated source sets support the symmetric group reading.
+At P10 the short hook is above and immediately after the script A, well left of the arrow's middle. I retained it in superscript position. The statement identifies the undecorated automorphism group; the ink does not settle the meaning of the hook.
+P11 is an overwritten word followed by maintenant. The separate deleted and surviving forms in the transcription represent the two layers in this one physical position. The older ending is uncertain.
+The revised packet permits one extra close-up for a mathematical term still in doubt or changed. P01 and P09 both carry the packet's mathematical mark and were checked against their own heading or transition.

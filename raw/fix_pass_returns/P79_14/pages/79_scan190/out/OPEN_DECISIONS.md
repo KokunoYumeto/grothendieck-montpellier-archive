@@ -1,0 +1,2 @@
+P03. The final low s-shape goes beyond the t and carries dark overlapping strokes. The ambiguity concerns how far the cancellation runs left. The first reading retains the verb required after alors E; the alternative covers the possible cancellation of the whole cluster.
+P08. The locator describes an absent margin note, but the base already contains a margin command in this position. The three overlapping close-ups follow the single diagonal note from On to the dash after bas. Its one existing occurrence is set from that reading.

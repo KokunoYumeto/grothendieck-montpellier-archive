@@ -1,0 +1,4 @@
+The straight vertical separator in (7) and (8) is the same sign at either TeX sizing. The printed size is matched to the set; no distinct manuscript reading is assigned to the sizing command.
+In (10) the angular Z and the round G at the kernel position overlap. The surviving low zero and the extension determine the direction of correction. The quotient denominator and the kernel symbol of (11) share the same curved, three-shaped outline.
+The large note passes through horizontal formula tags. I followed its own baselines on the original full-size crops, also turning those pixels in memory. In particular (9) is the body tag beside connaiss., (12) sits above the cancelled NB, and the supposed A after struck Soit is Z in the note's final equation.
+The square brackets in varie[nt] have separate terminals around the optional plural ending. I retain them as literal brackets. The surviving phrase le « centres » displays the writer's switch between singular and plural.

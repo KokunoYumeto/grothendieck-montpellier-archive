@@ -1,0 +1,3 @@
+In (3)–(8) the capital with a crossing stem and a transverse foot is Phi; the map letter has a descending stem and no foot. I compared the shapes on each line. Slight openings at the tops of the bowls do not change these readings.
+In P06 the leading curve meets the writing of the higher line and there is no independent closing parenthesis. I kept the gathered formula as an insertion.
+The lower edge of the sheet cuts through the index in (8). Two traces before the final bracketed group could begin I= or an abandoned (0. I kept that part open. The visible final group there and the clear codomain each have 0, comma, 2 within braces. The edge dimension missing from the target is flagged.

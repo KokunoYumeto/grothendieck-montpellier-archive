@@ -1,0 +1,3 @@
+P01. Retain the struck lower route as in diagram (145′) of scan 265. Here the brown zigzag largely obscures the head of the vertical edge. Its label u₀ has domain tilde-Z, and the surviving point near the lower node favours a downward arrow. The unstruck diagonal has a low zero, but dense ink obscures its letter and prime. The rule below the diagram explicitly gives the inverse on its argument.
+P14 and P19 both number their displays (149). Each number occupies a separate left-margin position and both are retained.
+P19. The pale left upright of the overwritten letter returns up to a second stem as in U. It has a different construction from the doubled T in CS11. Only U can be recovered independently beneath T_H.

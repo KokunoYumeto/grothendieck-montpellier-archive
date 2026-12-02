@@ -1,0 +1,3 @@
+P06/P07. A lower cancellation visible in both bands belongs to the first occurrence of donc, before « ne peut ». It was entered once at P06. The surviving second « donc pas » has no additional preliminary clause.
+P11. The inserted reference looks like (b). The preceding kernel discussion that defines the quotient parameter was labelled (c). The transcription retains (b).
+The long vertical blue rules in the left margin run beside the corollaries. They mark the assertions as blocks. They have no brace tip or connecting stroke to a term; the distinct brace in P13 is part of the mathematical display.

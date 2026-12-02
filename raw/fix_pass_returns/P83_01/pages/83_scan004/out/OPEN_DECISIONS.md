@@ -1,0 +1,4 @@
+An alternative for P08 carries the next calculation into the tensor formula. I kept its a-shaped letters where they are visible and ended the block at the primed target of the arrow. The next calculation is transcribed at P09.
+The low x’s in the wedge expressions cross themselves or have an extended returning arm. The a-shaped signs in P08 generally close around a smaller counter and fall away on the right. Comparable right-hand letters in scan 3 occur in a separate tensor fragment and are judged at that location.
+The line crossing P13 passes through the equation and stops inside its frame, so I kept the box around the deletion. The incomplete side calculation at P04 ends in Tr without a written argument.
+The place lists for this sheet were generated before the packet added its math column. I supplied it from the listed places already examined, retaining their IDs, order, pictures and first observations.

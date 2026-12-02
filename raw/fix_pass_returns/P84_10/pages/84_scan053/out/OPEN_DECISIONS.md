@@ -1,0 +1,4 @@
+P04 and P06. The membership marks between stacked labels are turned sideways. The established notation places the membership signs on their own row. The separate right-hand vee on L denotes the dual in this notebook.
+P13 and P14. The signs in the calculation disagree with the final box. The transcription follows the visible replacements. The mathematical discrepancy is recorded in the flags.
+P16–P19. The right-margin argument runs back to the lower left. It is read once in P19 and P17. The looped d and its continuation below the congruence are part of d'où in the earlier cancelled line. The short mark at the retraced λ has been left open.
+P10. The packet's completion check required a first close-up of this changed mathematical place. Its crop tool permitted that first look beyond the ordinary allowance. The closed returning loop confirms gamma.

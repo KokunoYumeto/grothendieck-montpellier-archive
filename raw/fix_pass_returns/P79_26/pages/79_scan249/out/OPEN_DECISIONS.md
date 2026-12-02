@@ -1,0 +1,3 @@
+P18 and P21. The cancelled words through gD₁ belong to the display above « déterminés ». I used the sloping baseline in G04 for « par g ». The right-margin calculation is visible in the close-up of P10 and already present in the base, although the place description calls it absent. I kept its single occurrence, separate from the page numbers.
+P13/P14. In both plural endings the dark terminal strokes survive a crossing. I transcribed the cancelled s as well as the singular that was left.
+P20. The upper évi- is legible above a cancellation. I kept the base's doubt about the lower fragment and transcribed the upper writing separately.

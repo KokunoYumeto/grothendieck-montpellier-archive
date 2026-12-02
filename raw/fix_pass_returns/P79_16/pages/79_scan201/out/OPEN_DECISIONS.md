@@ -1,0 +1,8 @@
+P01. The first visual entry recorded the folio at the top. The listed stretch is the isolated pen point to the left of Pour; 103 already stands outside it.
+P06. Below and to the right of the high star on the upper source there is a separate dark two-lobed mark. It could be a colon or an earlier low star. The transposed fibre's source in either case is the set of stars.
+P10. The isolated cancelled label is in the left margin, separate from the diagonal note. The nearby displayed equation is numbered (19). P12. The small addition above the cancelled clause has no independent strike through it.
+P14 and P18. The prohibition on self-incidence appears once with bare R and again with a distinct lowered zero in the equivalence diagram. The photographs distinguish the bare ending from the compact ring. Both differ from the defined incidence notation.
+P18. The phi above the gauge arrow extends into the preceding line. Its descender comes down to that single arrow; it has been represented once.
+P23. A descender from départ reaches the first gauge arrow. A second wave is distinguishable from the inverse gauge on the other arrow.
+P24–P27. There are four notes. The last two are at the foot of the leaf and were read on G05, outside the band shared by the margin rows.
+P16 (agreed text, final verification). The angular P in the composite resembles the other power-set letters. The same power-set operation is unambiguous. Applying the possible typeface correction required a dedicated P16 close-up at done.py, after all 33 close-ups had been used. The packet caps further cuts. The supplied P(S) has been kept in this occurrence; the possible typeface change is recorded here.

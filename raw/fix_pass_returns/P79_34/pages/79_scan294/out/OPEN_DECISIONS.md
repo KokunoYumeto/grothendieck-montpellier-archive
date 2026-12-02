@@ -1,0 +1,5 @@
+P03. The alternatives omit the relation or offer membership versus inclusion. The middle cross-stroke matches P10; the extra low line extends left of the curve. I represented both the membership sign and that line.
+P06. Two dedicated close-ups establish the absent primes in an agreed reading. I retained the unprimed right sides and flagged them. The dark crossing in the second inverse lambda might be an underlying x or part of the overwritten lambda. It does not justify adding a deleted character in an extra correction.
+P11. A short hook touches the lower equals stroke. Its identity as part of the stroke or a lowered three remains open.
+P14. Choice A includes new display delimiters inside the surrounding aligned display. I used the page’s existing alignment structure with the legible exponent two so that the reconstructed LaTeX preserves both the ink and the display boundaries.
+P15. The single-bend forms in the expansion, including P14_c01, differ from the repeated lobes of the final three signs in P15_c01–02. The letter choice follows the shapes, with the consequence for the derivation recorded in flags.tsv.

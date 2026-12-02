@@ -1,0 +1,3 @@
+P01. The opening q was traced heavily. Its descender and the uninterrupted relative clause favour the lowercase spelling.
+P04. The line pictures omit two lines in the middle of the sentence introduced by sauf. The two adjoining close-ups from page.jpg recover that part of the sentence for the line-by-line comparison.
+P09. The four short strokes bordering the two exact rows have slight rightward thickenings. Their interpretation as directed maps is inferred from the explicit words suites exactes and the neighbouring arrows. The identity on the common kernel is a downward arrow with a separate 1. The looped six agrees with the subsequent reference to (46).

@@ -1,0 +1,6 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run P79_33, P79_33_79_291
+P02–P03. Each adjacent place offers an additional est. The ink between the lowered lambda and the c has space but no letter. The transcription preserves the compressed sentence; the expected French is recorded in flags.tsv.
+P04–P05. The old word is horizontally cancelled. The raised triangles and its leader are distinct from the round parentheses around the numerical condition. The short lower slant of the inequality is visible above the longer leader.
+P06. Several strokes coincide on the same alpha. A cancelled alpha, a cancelled and repeated alpha, and a retraced single alpha were considered. The final loop and exit occupy the same position, without a stroke striking through the entire character. A single alpha records the surviving letter.
+P09. The separated flourish is short and slightly displaced to the left under the last condition. The underline represents its attachment to that condition.
+Checkpoint timing. The packet asks both for a checkpoint in the feedback call and for checkpoints only at 45 minutes of work. The session was inactive between the first and second working periods. I count the two active periods together and apply the 45-minute rule. The final archive preserves the entire run.

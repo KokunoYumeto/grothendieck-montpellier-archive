@@ -1,0 +1,2 @@
+At P20 the vertical wavy isomorphism sign above the kernel identification is transcribed with the standard LaTeX command \wr. The line passing under the first arrow ends before the kernel and supplies no underbrace there. The overwritten curve beneath the quotient Z remains doubtful.
+At P27 the locator describes a missing note. The full note already occurs in the base text at that position, and the exposed candidate agrees with the ink. Its single occurrence was retained.

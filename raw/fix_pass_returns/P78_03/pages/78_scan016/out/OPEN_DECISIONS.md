@@ -1,0 +1,5 @@
+P01. The first Γ is lowered as a whole; its small oval is high relative to its own upright. This differs from the lowered oval at the foot of the final denominator on scan 14. Preserve the same Γ⁰ notation for the cyclic action here.
+P09. Both the proposed deletion of sous and the proposed insertion of stable would ascribe the overlapping strokes to the body line. Their slopes and the retraced loops distinguish the oblique note from the body text. Keep both body words.
+P14. Bare σ in the last equality is an understandable shorthand for the quantified element. Preserve the difference and record it for the reader.
+P26. Both margin rows point to the left margin picture. The first note actually stands at the upper right of G01 and ends at cyclique; the second runs diagonally down the left in M01. Read each in its physical location.
+Checkpoint timing. Work resumed with scan 14 after the workspace had been inactive overnight. Count active work on both dates for the 45-minute interval and use its first boundary for the joint checkpoint and final run.

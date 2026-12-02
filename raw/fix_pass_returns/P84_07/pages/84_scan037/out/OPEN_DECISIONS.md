@@ -1,0 +1,1 @@
+P02 also contains an older dotted stroke under f. I kept its doubtful letter in the same formula as the arrow, since P01 covers only Alors. In P19 the two short ink groups are on a line between the heading and equation. I read the original and the reoriented display of the same allotted close-up and kept the two possible interpretations at their written position.
