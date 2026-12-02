@@ -1,0 +1,3 @@
+The generator count at P02 shows a taller shoulder and a low crossing trace. I recorded h followed by n, taking the order from the subtraction by n. The k after the equality at P12 has a distinct free arm.
+At P21 the note and main sentence almost meet. The word de belongs to the main phrase système de … hyperplans. The note independently reads de façon analogue.
+The small rightward arrow below the last part of morphisme at P25 is represented with the standard LaTeX command \underrightarrow. Its shaft starts under p and ends beneath the last e. The last line of the note reaches the bottom of the sheet, where the letters are incomplete.

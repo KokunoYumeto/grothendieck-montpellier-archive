@@ -1,0 +1,2 @@
+The left-margin note runs diagonally. I read its two packet close-ups also turned to the writing angle at unit scale. The underlines belong to the two opening lines. I retained uncertainty within the note where the abbreviated section reference and conjunction cannot be distinguished.
+In the struck equality at P19 a short line with upturned ends groups the first union. I used the existing underline command for that stroke. The darker crossed diagonals over the U-shaped forms at P17 and P18 are letter substitutions and are transcribed in their two layers.

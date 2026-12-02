@@ -1,0 +1,5 @@
+The header retains the packet's roman-numeral notation. A separate underline runs under the entire heading. The possible old digit overlapped by the 1 cannot be identified.
+In P16 the long leader lies below the letters and gathers the displayed assignment. The smaller independent stroke crosses par l' at the point where the inserted words enter the sentence. X02 records that cancellation outside the listed span.
+P26 and X03 together move the interline phrase to the point of its leader before celle. P34 is another proposed transcription of the same four lines that P25 incorporates as an addition. They are transcribed once.
+The two long overview close-ups at P29 and P30 were slightly smaller than the scan. I also used the saved G06 image and the separate P29 close-up of the number. The occluded words are marked open.
+Checkpoint 02 was saved about four minutes after its interval. A further interval had elapsed by final verification. The final call saves the next numbered checkpoint and the final series archive together.
