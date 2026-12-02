@@ -1,0 +1,5 @@
+I retained (69) in the display. The descending 9 resembles the 9 of the inserted (59) and differs from the round 0 of (60). The cross-references establish the intended number without changing the manuscript.
+The straight-over-hooked sign is the abbreviation for même after lui- and after est. I used \overline{\mathrm m}, preserving its written shape. The two-level relation in (61) has the wave above the straight line and remains an isomorphism sign.
+I kept the arrow from the superscript (2) to its gloss raised, following the height and endpoint of the ink. The repeated O in the scalar sheaf has an underline written separately or joined to the lowered S.
+The projective P in (59) on scan 78 has one upright downstroke. The three projectivizations on scan 79 have two parallel downstrokes and one bowl. This is the basis for using P on the preceding page and blackboard-bold P here.
+The final-call instruction and the 45-minute checkpoint rule are both met by running the two series scripts at the first checkpoint interval, measured from the packet’s arrival in the workspace.

@@ -1,0 +1,4 @@
+P04 is a whole cancelled passage containing earlier horizontal deletions and an insertion. The outer deletion already surrounds the replacement. I kept its nested edits inside it and retained the doubtful raised digit after one close look.
+P08 repeats the cupped sign and long descending hook of scan 7. The tangent line supplies the sense of T. The written shape still permits V. The closing curve stands immediately before the tensor product over the curve, after the tensor-power exponent.
+In P10 the compressed indices may reflect a change of variable. Reading n on just one side would mix the degree conventions. The alternatives refer to the same degree on both sides.
+In P11 the alignment assigns the short pronoun to the algebra symbol. I used that row for il and the two adjacent, non-overlapping extra rows for the rest of the clause.

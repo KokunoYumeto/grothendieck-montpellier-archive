@@ -1,0 +1,1 @@
+P22 and P24. The inclusion and comma are both visible at the same horizontal position in each list. The last line has an inclusion alone. I used \overset{\subset}{,} in the two lists to retain their vertical arrangement. The A forms are alike in all four instances. Their script or Fraktur typography remains open.

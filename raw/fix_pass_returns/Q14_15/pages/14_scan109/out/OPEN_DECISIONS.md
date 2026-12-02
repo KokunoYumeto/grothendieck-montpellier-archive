@@ -1,0 +1,1 @@
+The extra mark following 0 in the last line has a wavy exit and a crossed descender. The two close-ups of the line and the isolated mark support a possible relation or an unfinished abbreviation. Its function remains open. As on 108, the underlying J is recorded at the overwritten N in the invariant formula.

@@ -1,0 +1,5 @@
+P04. One comparison reading spans both displayed functors. G01 puts the first before the comma and starts the next with hatted A on a new line. P03 and P04 each set their own functor. The bow at the left of Hot and the upright curve after its index are paired parentheses.
+P12. The single close-up shows the strike clearly and leaves the underlying word doubtful. The struck word retains the first text's doubt mark, as instructed.
+P14. The first independent reading expanded the abbreviation. The two visible letter groups support gd, with grand as the expansion.
+P18. The two packet close-ups were also turned in memory at their original pixel scale to follow the diagonal writing. The two lettered readings and the first independent reading each miss a feature of the lower lines. The g descender runs down from argument across the t of direct. The body-text directes supplies a comparison for the latter word. The unlisted complete reading is entered as mine.
+X02 and X03. In both occurrences the apparent underline is continuous with the opening parenthesis. Both letters are transcribed as plain M.

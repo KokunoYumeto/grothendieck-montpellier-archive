@@ -1,0 +1,2 @@
+At P16 the baseline group omits the left part of the line, so the two close-ups use page.jpg. The point above E_b is isolated from the preceding line. I kept its presence certain and its interpretation open. A filled-in small opposite circle is possible; the clearer circles over j and L retain a white centre.
+The superscripts at P05 and P08 have the same triangular outline. I used the page's triangle notation for both. In P14 the separate low m strokes and the final crossed strokes permit the partial underline to be placed within the word.

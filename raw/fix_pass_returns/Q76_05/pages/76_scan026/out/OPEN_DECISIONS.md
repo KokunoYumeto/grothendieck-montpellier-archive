@@ -1,0 +1,2 @@
+P18–P19. The readings distribute the cancellation across two adjacent places. Its D-star is visible only once at the right margin, before the struck continuation. P18 contains that sign and P19 begins with Donc.
+P23–P26. The lettered stretches run through a TeX command or across successive lines of a deletion. The selected text preserves the command boundaries and locates separate strikes on their physical lines. The dark interiors remain doubtful.

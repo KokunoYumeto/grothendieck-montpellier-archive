@@ -1,0 +1,3 @@
+P03 spans only the supposed word after an existing Y. Placing the offered full Y with exponent there would duplicate the letter and put it outside math mode. Remove the phantom article in P03 and attach the visible exponent to the existing Y with X01. Both places have their own close-up.
+P08 and P12 compare a diagram command with the same map set in the next row. Preserve one copy. At P05 and P14 the surrounding text already has the circled numeral.
+P13 has a hooked lower stroke joined to an angular stem. The ink allows r and τ superposed in either order. The heavier curl favours τ visually, while the parallel restriction favours r. Preserve this local uncertainty.

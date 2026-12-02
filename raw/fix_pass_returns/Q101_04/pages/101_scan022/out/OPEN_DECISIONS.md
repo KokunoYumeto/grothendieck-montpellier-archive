@@ -1,0 +1,1 @@
+The marginal corollary runs up the left edge. I read its four overlapping packet close-ups after a quarter turn at their saved resolution. I kept its final k, since there is no preceding n-minus in that line.

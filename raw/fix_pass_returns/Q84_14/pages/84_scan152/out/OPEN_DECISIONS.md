@@ -1,0 +1,3 @@
+P01 has three horizontal strokes under each γ. I used nested standard LaTeX underline commands to preserve their count. In P03 the upturned bracket starts after the coefficient −χ. It has a different extent from the brace that names β above.
+In the boxed cancellation at P04 the central oblique might belong to the relation or to the wider scratching. At P05 the final numeral 1 has residual shorter strokes under it, and the cancelled tensor lies physically below the plus. At P08 the small angular mark is plain but has enough retracing to prevent an identification as an ordinary prime.
+The two large capped T's at lower left have different feet, one bending left and one straight. Both differ from the short, right-curling tau beside the tensor signs.

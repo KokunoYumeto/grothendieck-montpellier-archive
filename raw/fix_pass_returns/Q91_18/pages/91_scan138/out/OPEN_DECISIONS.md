@@ -1,0 +1,4 @@
+G02's source and arrow label, G04's ideal generators, and G05's boxed monomial and tuple have single continuous bars where intermediate entries or factors are understood. I use a text dash inside math for these manuscript continuation strokes. In G03's target there are distinct flecks with visible gaps, transcribed as ellipses.
+P02 shows two overlapping determinant conditions. Both express the same local-ring hypothesis. Their order and the cancellation below the constant term remain open.
+P09 leaves the pen's N or n visible. The component count would require n. P10 leaves the compressed group open because the word-sized mark and the alternatives disagree.
+The paths and node boundaries in P16, P18 and P21 are parts of one drawing. Each label occurs once at its bracket. The small unattached horizontal after the Nth power is drawn as a line, preserving its position without giving it an algebraic operand.

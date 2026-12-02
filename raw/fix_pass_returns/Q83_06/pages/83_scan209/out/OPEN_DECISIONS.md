@@ -1,0 +1,6 @@
+P08. The dark crossing is certain. The independent reading suggested c+α, while the alternatives suggest u or the standing label from the later cube. The ink does not distinguish the original word, so the first reading's doubtful struck text is retained.
+P09. The centre of the sign is solid. The repeated equation to the right supplies a same-page minus at precisely the same algebraic position.
+P12. The short mark just before the second equality is higher and fainter than the subtraction between d and b. Its role remains uncertain. The transcription preserves both possibilities.
+P13. The upper dot lies in a vertical row of three. A prime coinciding with this row would match the circled a′ in the diagram; an exclamation after a also fits the upper dot and stroke. There is no distinct prime in addition to that stroke.
+The two suspected arrows were inspected separately. X01_c01 shows a returning diagonal joining two bars before the circled a′. X02_c01 has a genuine small head at the end of the long upper edge, so that arrow was retained.
+Series timing. The page checks finished before the first 45-minute boundary. An early checkpoint and a separate final call would each miss one of the packet's timing instructions. Scheduling the checkpoint, feedback, and final packaging together at the first boundary satisfies both.

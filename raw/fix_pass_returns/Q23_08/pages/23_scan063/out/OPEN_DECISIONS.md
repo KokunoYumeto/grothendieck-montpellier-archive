@@ -1,0 +1,2 @@
+P46–P48. The undifferentiated page.jpg prompts permit several assignments of the marginal material before readings.py. The clear locations are the section reference at left, the slanted EGA note lower down, and the isolated à at right. After comparison, the EGA note belongs at P46 and à at P47. P48 proposes the reference already set at P08/P09, so no additional occurrence is inserted.
+P15/P36. A plain two-stroke exterior-algebra sign admits both Lambda and wedge notation. The same sign occurs at both places, and the base exterior-algebra notation works at each.

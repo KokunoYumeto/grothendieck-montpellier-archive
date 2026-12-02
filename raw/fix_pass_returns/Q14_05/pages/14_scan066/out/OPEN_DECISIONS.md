@@ -1,0 +1,1 @@
+P06 and P07 split diagrams inside their tikzcd environments. I kept the packet’s diagram syntax at those boundaries and recorded only the ink inside each place. The long crossing strokes run through both diagrams. P08 keeps the two local doubts under strikes inside the larger cancelled passage.

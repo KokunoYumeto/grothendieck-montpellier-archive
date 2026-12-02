@@ -1,0 +1,1 @@
+P04 and the last part of P27 carry a matching marginal reference. The main-text sign has a clear loop atop a slash. The marginal head is filled and its exact shape is left open. The sign connects normality with the marginal unibranch alternative. At P25 the packet's barred-m convention preserves the abbreviation for même after lui-.

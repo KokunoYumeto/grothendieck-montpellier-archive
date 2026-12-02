@@ -1,0 +1,6 @@
+P01. The crowded corner digits do not separate cleanly into an earlier and a later numeral. I kept the two readings of the units digit with 4 first on account of its exposed bar and foot.
+P08, P16. The definite n in P03 and P12 is open on its left stem and has one arch. The two darker impressions are crowded on the left. Their strokes allow n, and the mathematical rank comparison settles that reading at each occurrence.
+P10. The deleted repetition meets the paper edge. I kept the complete word favoured by the next line and the clipped reading supported by the surviving types.
+P15. The cancelled typewritten formula reserves a space before its subscript u. The later handwritten rhos elsewhere descend below the type line, and there is no such stroke in this space. I retained the empty base and flagged it.
+P24. The apparent opening parenthesis belongs to the insertion above the quotient. I retained the distinct mathematical underline under Norm.
+X02. The first reading already has singular « condition ». I used the remaining ordinary close-up to check the ending before flagging the agreement error. X01 is the packet's permitted first close-up of the mathematical correction to « U de s ».

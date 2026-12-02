@@ -1,0 +1,2 @@
+The endings of the three occurrences of groupe occupy different amounts of ink. P02 and P08 have another cusp after p's return, but their final run does not separate e and s. P04 has only a smooth short exit. I kept the first and third endings open.
+In G03 the first shaft has a downturned tip, while the second ends square and slightly thick. I read the first arrow from the stroke and inferred the second from the restriction of the same multiplication map.

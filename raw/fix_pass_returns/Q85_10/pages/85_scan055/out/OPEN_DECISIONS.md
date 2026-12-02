@@ -1,0 +1,1 @@
+Q85_10_85_055 — In the proof heading and the last abbreviation the accent descends to the right. I used the grave in both places. The disconnected horizontal stroke after the last l is the abbreviation point. The proof heading has no corresponding point.

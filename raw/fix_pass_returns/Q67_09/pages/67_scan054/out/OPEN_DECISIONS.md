@@ -1,0 +1,3 @@
+P01. The script cuts the row just before the existing closing parenthesis and brace of the circled label. I retained that boundary. The outer line is light on the left and the heavier right-hand arc closes it. The unusually dark central character admits both 4 and A.
+P04 and P06. One stroke lies between au and the inserted H. It is the width of H and leaves most of u uncovered. I assigned it once, to H, by comparison with the two following barred H's.
+P09. The boundary glyph has a short lower eye and a right-extending top with an angular left turn. The same construction recurs before D on scan 53, including the first sign in its contracted product.

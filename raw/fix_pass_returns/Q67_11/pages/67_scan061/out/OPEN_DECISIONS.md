@@ -1,0 +1,4 @@
+The diagonal note extends to the edge of M01. I viewed the packet picture at its original scale, also turned to put the lines horizontally. The two close-ups preserve its original orientation. The deleted opening and several overwritten words remain uncertain.
+P04 and P15 use a barred roman m for the abbreviation même. At both places the straight bar is above the longer wavy stroke. A literal equals sign would conceal that difference.
+The word immediately after the opening quotation mark before nb fini has a separate raised stroke. It could be an apostrophe or a dot, and the short final pen movement is ambiguous. I retained the base wording there because the rule for an extra correction requires a plain reading.
+P07 ends like the t of recollement. I retain the apparent active participle, read as a detached instruction to look near zero.

@@ -1,0 +1,3 @@
+P09 has a right parenthesis after the reason for cancellation. At the left, the large open curve is joined to the rest of car and there is no separate opening stroke. The underline starts under its last letter. The transcription keeps the visible extent.
+In P21, braces after the first quotient slash group the sum in the LaTeX source without printing extra parentheses. The two small ink deposits over the elements are transcribed with \dot; both denote classes modulo f.
+The P01 and P12 strikes hide parts of the old text. After one close-up per striking their doubtful readings are retained. The faint reversed type on this sheet runs through blank spaces as well and is not part of the blue writing.

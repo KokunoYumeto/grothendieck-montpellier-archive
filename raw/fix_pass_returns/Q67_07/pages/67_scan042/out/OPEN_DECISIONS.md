@@ -1,0 +1,5 @@
+Repeated sign. P06, the fixed-locus letter below it in G02, and the subject of case a') in G03 all have opposed curved limbs and a waist stroke. G02's fixed-locus letter has an additional parallel retrace. The ordinary X beside each superscript or has two plain crossing strokes. I used the packet's script X for the curved form.
+P07 and P12. The dotted i's are adjacent; the longer flat stroke follows them and supplies the n. I compared the corresponding word on scan 41, whose ending is less distinct.
+The article before the equation at P06 has the three low turns of une. The adjacent words belong to other listed places, so the extra's unique anchor is the article followed by the opening math delimiter. X01_c02 is the article close-up; X01_c01 is the comparison of the script letter.
+P18. The last coefficient is the uncrossed Latin a in the ink. Its unit norm also implies unit norm for its square root, so no mathematical flag is necessary.
+P20. The listings describe a missing note, while the base already contains its abbreviated wording. The arrow-shaped oblique leader attaches the three-line note to the fixed-line computation; its path is recorded in seen.tsv.

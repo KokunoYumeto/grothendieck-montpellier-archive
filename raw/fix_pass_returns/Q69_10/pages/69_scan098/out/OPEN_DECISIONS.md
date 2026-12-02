@@ -1,0 +1,2 @@
+The square of inclusions is continuous with the set definition on its upper right. Its cups have their open ends upward. I kept one diagram and one prime on the upper-left blackletter S.
+The end of the inserted angle calculation permits x=s or the literal λ=s. The scalar calculation gives λ=1; I retained the visible s and left the preceding letter open. CS14 describes a backslash. The subtraction here is horizontal.

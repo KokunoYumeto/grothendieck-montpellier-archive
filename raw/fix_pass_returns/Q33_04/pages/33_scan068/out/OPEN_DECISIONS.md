@@ -1,0 +1,3 @@
+The subscript on Tr in X01_c01 closes its lower loop. The smooth-map symbols in P02 and P13 have the same head and a lower return that often stays open. They are read as g on this page. Scan 66 P23 has a narrower, straight descending stroke for q in the renamed square. These letters serve the same mathematical role.
+The final parenthesis in P14 has an opening stroke. Neither the close-up nor the group picture shows a separate closing stroke after the cancelled term at the paper's edge. The transcription leaves it open.
+The end of the P14 pointer reads (a) with a low central stroke. The expected first use of (b) is recorded in the flag.

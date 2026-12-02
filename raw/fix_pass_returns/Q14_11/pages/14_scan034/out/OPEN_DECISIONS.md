@@ -1,0 +1,2 @@
+The two numerals in the first heading carry heavier ink over earlier strokes. The dark basal feet and the next headings favor 2.2, but the long final stroke survives. I retained the competing readings without assigning an order to the overwriting.
+X01_c01 tests the unlisted word “diviseur.” The close-up confirms the source word, so the discrepancy belongs in flags.tsv. The slight curved foot under the first A in the product is continuous or nearly continuous with its serif on G04. An independent underline is uncertain.

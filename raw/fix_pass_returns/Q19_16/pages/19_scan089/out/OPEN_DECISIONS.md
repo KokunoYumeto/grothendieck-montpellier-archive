@@ -1,0 +1,2 @@
+P04 has the rounded double curve used for the fibre; P28 has three straight arms in the same role. The rounded stroke alone does not distinguish a separate mathematical alphabet here. P27 and P28 also use the angular E for the chosen family and its ambient fibre; their roles are specified by the words around them.
+At P20 and P22 the lower stroke dips beneath the short straight bar. The latter case adds an s to the right. Both abbreviations are written with barred m, as on scan 88.

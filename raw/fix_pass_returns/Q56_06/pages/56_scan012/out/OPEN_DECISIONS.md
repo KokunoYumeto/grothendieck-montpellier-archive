@@ -1,0 +1,3 @@
+P02, P03. The two handwritten forms differ in the closure of the upper right loop, while both have the same left ornament and returning foot. The typed capital G in « de G » and lowercase g in « groupes » give separate case comparators. I read both inserted symbols as calligraphic T.
+P05, P06. The cancelled reference stands in the upper interline, outside the leader under « résultats faciles ». The replacement « et 6.2., » is on the baseline after 3.12. I placed each once, on its own side of that reference.
+P11. A pen boundary crosses the right-hand EGA numeral. I retained the two possible numerals. The earlier reading's doubts remain for the heavily cancelled words, with the exposed t recorded as an alternative verb ending.

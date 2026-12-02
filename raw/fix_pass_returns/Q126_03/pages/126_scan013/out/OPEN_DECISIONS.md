@@ -1,0 +1,3 @@
+The long return arrow moves (ii) and its conditions before (iii). I kept the text in the indicated reading order. Several assigned group pictures follow the physical order instead, so I located the affected lines on page.jpg and used the packet's --on option.
+The upper line at P08 includes the article un. Its original text position lies just outside P08. X02 removes that occurrence after P08 places the article inside the insertion, so there is one article in the transcription.
+At P01 the two curls below the parenthesis have their own close-up. The page allowance was exhausted when the plain T farther along the paragraph was tested against the mathematics. G02 shows its outline and the curled comparison on consecutive lines. I kept that T and flagged its consequence.

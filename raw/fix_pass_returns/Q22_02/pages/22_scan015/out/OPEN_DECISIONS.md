@@ -1,0 +1,4 @@
+At P22 the handwritten capital can be a barred I or a J with a shallow hook. The printed B/Jₙ on the next line identifies the ideal and settles the reading. The nearby zigzag farther right yields no independent legible letter.
+X02_c01 confirms the three short margin lines of P28. The fourth, more distant line bends into the large cancellation outline. The existing figure therefore stands.
+The last On lies outside the brown border at 2.3, but a separate blue stroke crosses the word at its baseline. Both cancellation stages are represented in the transcription and distinguished in P27's evidence.
+The packet requests checkpoints exclusively at 45-minute intervals and also mentions a checkpoint in the final call. I treated elapsed work time as controlling: the final call creates a checkpoint only if due, and always runs the series completion script.

@@ -1,0 +1,2 @@
+P05 has two distinguishable letters in the same position. Their relative weights and the continuation with U' favour a U rewritten over B. The nearby curve returns to the following baseline; it supplies no raised prime. The missing prime is flagged.
+P13 uses the barred m abbreviation for même after la. I used the standard LaTeX form from CS09. P18 has an emphatic P but the degree of filling does not settle the typographical distinction between double-struck and bold.

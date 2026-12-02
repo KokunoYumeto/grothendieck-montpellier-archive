@@ -1,0 +1,4 @@
+On scans 24 and 26 the class sign has a left entry rising into a descending loop with rightward exit. The separate underlines in the displayed terms are preserved. In scan 26 the beta has two open lobes and no underline. Unlike the beta in the definition on scan 24, it explicitly carries (n).
+The source of the lower coefficient cutoff is i<2d in both lines. The small fragment before quand is distinct from the fully written quand and is kept as a doubtful false start.
+The brace in the marginal note joins i to iii and is on the right of the note. The packet's two-line LaTeX reading retains that layout.
+The checkpoint program saves a ZIP on each invocation. Since the packet also specifies 45-minute intervals exclusively, the final call tests the elapsed interval before invoking the checkpoint program.

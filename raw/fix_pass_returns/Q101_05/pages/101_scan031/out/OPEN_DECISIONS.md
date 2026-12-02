@@ -1,0 +1,4 @@
+The broad diagonals cover the first Proposition 13, its conclusions, and the draft corollary through c′. They end above the replacement heading. The short downward arrow to the rewritten statement is a separate stroke.
+At P09 a diagonal belongs to the heavy cancellation and may mask an inequality slash. Equality is listed first since it repeats the earlier Ext hypothesis. The first crossed line has l'une and a doubtful plural noun; the rewritten line below supplies des conditions.
+The three strokes assigning N to Ext have no left vertical bar. Their right tips vary in thickness. The tall l, descending g and lower prime-ideal index in the length formulas repeat at the equality and in both inequalities.
+The final-call instruction mentions the checkpoint writer, which unconditionally creates a ZIP. The explicit 45-minute schedule governs it: the final call checks the clock and invokes that writer only if an interval has elapsed.

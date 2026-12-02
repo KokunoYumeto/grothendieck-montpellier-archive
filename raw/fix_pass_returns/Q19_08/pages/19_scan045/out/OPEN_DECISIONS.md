@@ -1,0 +1,4 @@
+Repères de 3) et 4). Dans G02, a, b et c sont entourés par un trait arrondi, parfois ouvert en bas. G03 porte des parenthèses droites isolées après les trois lettres. Les textes conservent cette différence.
+P03 et P10. Comparées côte à côte, les extrémités inférieures des deux signes des Hom diffèrent. Celle de 3) s’élargit en pointe comme la flèche de T sur la même ligne. Celle de 4) finit par un arrondi presque noyé dans le trait. Les deux lectures sont gardées en 4).
+P13. Le M du quotient et celui du texte ont deux arches. L’entrée du second a aussi été repassée, ce qui empêche d’en déduire une autre classe de flèches ou de fixer l’alphabet avec certitude.
+P15. La courbe au départ de u est continue avec T. La parenthèse fermante et la notation d’application motivent T(u). La finale iso est sur la ligne.

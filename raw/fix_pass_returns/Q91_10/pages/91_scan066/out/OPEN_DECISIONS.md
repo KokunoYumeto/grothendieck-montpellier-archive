@@ -1,0 +1,4 @@
+The page number and a cancelled note both lie in the margin. The blind row P31 describes the folio number 65. The close-up P19_c02, made before the readings were opened, shows the cancelled note beside the first Hom display. P31 is set at that note. The folio is already recorded above the text.
+The printed location bands span two columns. For a misplaced prompt I followed its adjacent words into the neighbouring band and named the actual crop.
+The W of X09_c01 has a separate downstroke to the left of the complete zigzag. The adjacent primed W in X10_c01 lacks it. I distinguish the doubled form with \\mathbb and retain underlines independently where they have their own stroke. X10 serves as the unchanged comparator.
+The final parenthesis in P25 meets the edge of the usable picture. Its mathematical position is clear, its ink is unresolved. The open mark is retained.

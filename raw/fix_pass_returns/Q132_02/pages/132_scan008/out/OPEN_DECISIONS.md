@@ -1,0 +1,3 @@
+P04. One offered stretch includes stray display delimiters. I kept its single-loop generator in the existing inline formula. The same rule applies to comparisons that repeat a margin note, a prose continuation or a display boundary.
+P12. The scratched line ends in a legible 1, but the hatching obscures its generator, index and sign. I retained the supplied tentative reading after its single close-up. The standing generators have a clear unbranched loop.
+P29. The upright after the first loop stands higher than the neighbouring instances of subscript i. I retained uncertainty over an elevated i, a prime or a displaced index. The extra application of v₁ at bottom right is legible and flagged.

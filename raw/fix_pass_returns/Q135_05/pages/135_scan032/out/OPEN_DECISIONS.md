@@ -1,0 +1,4 @@
+The place boundaries fall inside several tikzcd environments. I kept the packet's existing environment boundaries and its layout for the drawn frame, cropped top row and hatched lower-left trial, with decisions localized to individual labels and shafts.
+In P01 the regular pattern would continue three vertical maps in the two lowest tiers. There is blank paper at those positions in P01_c03 and P01_c04, so the transcription leaves the gaps.
+In P06 the two dots and hooks that form authorial question marks are distinct from editorial uncertainty about the foot of the bottom Omega and the ink under the cancellations.
+The feedback instruction mentions a checkpoint in the final call, while the timed rule reserves checkpoints for 45-minute boundaries. I used the timed rule and reserved the series checkpoint command for a boundary that was actually due.

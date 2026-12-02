@@ -1,0 +1,5 @@
+P06. Each cancelled s has a small round onset at its left. Preserve the alternatives of a separate a and a flourish of s. There is no defined a in the subsequent cycle.
+P17. The last curved marks at the right edge can be parsed as the hook of the brace alone or as a compressed closing parenthesis and brace. Record both. The face labels run forwards here whereas the preceding displayed triple runs backwards.
+P22 and P24. The scribbled initial of a group name and the last primed letter of the abandoned triple retain doubt marks. The latter has a distinct opening parenthesis and no surviving closing parenthesis.
+P25–P29. M01 covers the first two count labels and the intervening NB, while M02 shows the final NB. Assign each note once by its physical position. P25 is a proposed duplicate.
+Checkpoints. The feedback instruction names the checkpoint script at final assembly, but the timing rule permits a checkpoint only at 45-minute intervals. At assembly run the checkpoint script if an interval has elapsed, then run the final check. This avoids an additional early checkpoint.

@@ -1,0 +1,4 @@
+The bounding line and long diagonals of G01 run across the first paragraph. Short, separately visible cancellations inside it and the exposed equality sign have been retained. The final internal Hom stops without a closing parenthesis; a diagonal touches its last T, leaving the bar in doubt.
+P01_c01 has a many-stroke star; P01_c02 has a looped crossing in the same position, with no separate dot. Both f's carry the same raised ét. This also supplies a comparison for the following scans.
+The wavy line beneath géométrique begins and ends with that word and is distinct from its descending q. It uses the packet's underline macro. X01 was the required first close-up of this additional mathematical term after the ordinary allowance was used.
+At P09 the dotted line continues towards the main paragraph after the word beginning rais-. It is a pointer. The outer note begins with a curved stroke and ends with a square bracket.

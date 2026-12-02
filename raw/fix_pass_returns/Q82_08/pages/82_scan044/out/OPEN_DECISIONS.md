@@ -1,0 +1,5 @@
+P01. The raised terminal t is distinct from the main word and its insertion guide. I transcribe the contracted form rel with superscript roman t. The two interlocking short strokes before -gpe on G01 agree with the contraction ss in the deformation line on G05. In contrast, the initial sign on scan 43 at P25 has two angular uprights joined by a rising bar, leaving its reading open.
+P02. The upper horizontal line has two visibly different endpoints from the insertion guide below. It runs from the l in il into the contracted consonants in comm. The separate et connects the two conditions.
+P03 and P08. Both signs have the hooked lower stroke of the barred m, also seen after lui- on scan 40. I use the manuscript abbreviation after les and after faux.
+P10. The final connected stroke reaches the right paper edge. Both a complete infinitive and the contracted ending remain possible.
+Checkpoint timing. The last page was completed before the first 45-minute checkpoint. The checkpoint script creates a ZIP unconditionally. I apply the explicit timing restriction at finalization and save the series final ZIP.

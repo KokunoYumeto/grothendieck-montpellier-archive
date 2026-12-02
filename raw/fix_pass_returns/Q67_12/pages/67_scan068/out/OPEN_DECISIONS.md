@@ -1,0 +1,4 @@
+P07–P10. Le premier texte traite la courte ligne entre « déduite » et « disques » comme un début de proposition biffée. Elle commence par une parenthèse. La suite interlinéaire à gauche finit par « de centre $s_i$ ?) », avec un renvoi qui descend devant le D. La transcription réunit ces morceaux en P08, et laisse en P10 le « qui » biffé après le D. L'adjectif serré et retracé reste conjectural.
+P09. Le D possède un second contour, très chargé à la base. La lettre est reconnaissable mais le redoublement intentionnel du fût reste incertain.
+P15 et P22. Dans le premier mot, le seul petit e terminal porte l'accent. Dans le second, un e se prolonge après l'accent. La différence est conservée.
+P21. Les deux t de l'abréviation sont clairs. Le bas de la lettre qui suit le s pourrait venir d'une première rédaction. L'ordre des reprises ne se laisse pas établir.

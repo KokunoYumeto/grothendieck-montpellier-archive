@@ -1,0 +1,4 @@
+The hooked reference after cohérents and the matching marginal reference attach one clause to that position. P45 records it with its yellow sheaf underline, so P55 adds no second copy. The faint folio 3 is accounted for by the page's sheet-number comment.
+At P11 the surrounding base text already has the underlined words au-dessus de. Only X occupies the replacement span. At P48 the span starts after voi, so its prefix stays outside that decision.
+The right edge after s'écrir shows only a partial terminal impression in X01_c01; the supplied doubt is retained. The faint upright after voisinage does not furnish the two missing letters de.
+On G04 the pencil stroke below correspondre drifts across the gap and touches letters on the following line. The break within faisant is clear. The drifting tail is insufficient evidence to extend underlining across the marginal insertion and more of the next phrase.

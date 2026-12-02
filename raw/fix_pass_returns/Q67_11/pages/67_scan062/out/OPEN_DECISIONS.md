@@ -1,0 +1,3 @@
+At P08 the darker upright and a rounder initial coincide. The overlaid strokes do not establish which letter came first. I kept both word readings, favouring conique from the construction over the boundary and the contrast with the clear crossed t in torique above.
+At 61 P12 the boundary sign starts high and curves down the right of its lower bowl; at 62 P10 the upper part has a pronounced sideways loop with a return to the next letter. I kept the distinct handwritten forms.
+At P05 the GP identification is written over the line. I omitted the apparent outer parentheses because the two rising ends meet in a single insertion leader.

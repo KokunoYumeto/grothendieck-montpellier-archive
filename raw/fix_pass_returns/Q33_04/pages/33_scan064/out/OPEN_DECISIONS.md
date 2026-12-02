@@ -1,0 +1,2 @@
+The two F’s at the left of the boxed formula and of the following line each have a high dot and a heavy low spot. A retained lower dot and an overwritten earlier index are possible. The transcription records the visible low spot as a bullet in both places. No separate stroke through either spot establishes deletion.
+P01 ends the uncertain subscript with an empty group as the alternative to the star. The small crossing could belong to the incoming stroke of F.

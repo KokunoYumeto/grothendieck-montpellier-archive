@@ -1,0 +1,4 @@
+P02. The standing comparison below the scratched first attempt is complete. I retained the doubt over the crossed version, whose last slash and index cannot be resolved.
+P07. The upper right peak is as distinct as the detached hats in the summary. I kept it and flagged the discrepancy with the subject of condition (i).
+P16. I kept the group braces and the vertical implications together in the packet's tikz-cd construction. The small left-hand symbols resemble the crossed x more than the flattened a in the pair over X,Y. The caption of the low return arrow is partly obscured by its shafts.
+Checkpoints. The feedback instruction names both series scripts for the last call, while the checkpoint rule permits a checkpoint only at 45-minute intervals. I apply the elapsed-time rule to that call as well. If the run ends before an interval has elapsed, only the final ZIP is due.

@@ -1,0 +1,2 @@
+The upper-right note is already present in the base although the place locator calls it missing. P11 edits that note in place. Its last p has a large retraced loop and no detached prime. The expected prime is recorded in flags.tsv.
+The first canonical arrow in the lower diagram has two closely overlapping strokes at its tip. They meet at the end of one shaft. The ordinary arrow reading is retained. The curved pen line leading to « multiplier par g à droite » locates the margin instruction at the first equation.

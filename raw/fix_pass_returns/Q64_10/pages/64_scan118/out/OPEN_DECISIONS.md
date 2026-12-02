@@ -1,0 +1,7 @@
+# Q64_10_64_118
+P03. The lower sign has two bilateral bars. The raised sign in the same tuple and the index at P06 have a left-hooked foot. I kept I below and J above and flagged the mismatch.
+P06. The two line pictures show a small low hook at the end of donnée. It can belong to that word's retouched ending or be a prefixed 2. The crop settles J. I kept the attachment open and put the bare tuple first.
+P08. The top swash and looped foot favour a script F. I used \underset to record the separate spot directly below the letter. Whether it is a dot or a very cramped E is uncertain.
+P14. The last tag digit is flatter than the 5 immediately above; the order favours 76. I kept 75 as an alternative. The superscript after (1) has a zigzag with a flat top and pointed bottom; a xi or a retouched vee is possible. The circle and downward leader label the second relation. I used \overset with \inserted for that attachment.
+P15, P16 and P18. The locators for these three rows all said only “a note in the margin”. The first two notes already had stretches in the base. The oval I examined for P18 belongs to P14. P17 already records the single alpha note, so the second proposed copy at P18 is empty. The dot correction to P17 is in extra.tsv.
+P01 and P15. The visible plus signs disagree with the constant term of the factored cubic. I retained the signs and recorded the two algebraic checks separately.

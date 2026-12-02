@@ -1,0 +1,1 @@
+For P28 the lines run up the left edge. I read the two saved close-ups after a quarter-turn at their saved pixel size. This preserves the direction of the arrows relative to the writing. The two margin-note IDs follow the sideways note and then the crossed lower note.

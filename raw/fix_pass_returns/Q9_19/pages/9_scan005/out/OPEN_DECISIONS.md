@@ -1,0 +1,2 @@
+The lettered alternatives sometimes include a display environment, a list delimiter or the adjacent computation. I retained the local formula inside the page's existing delimiters and used each stretch of ink once.
+The detached marks over both sums at P11 have the form of a short n with a downturn. An abbreviated right arrow also fits. I retained that uncertainty separately from the visible upper stroke of the sum itself.

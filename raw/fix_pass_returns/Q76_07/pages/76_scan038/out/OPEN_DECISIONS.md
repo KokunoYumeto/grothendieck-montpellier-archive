@@ -1,0 +1,3 @@
+The upper stroke at the beginning of the long arrow remains plainly separate from the shaft. I transcribe it as a tilde above the arrow and flag the conflict with fibre cardinality. The vertical identification underneath its source has a bent left stroke and a straight right one.
+In the inserted functor line, both alternatives supply comme before composé. The line begins at the single group with the descender of composé and leaves white space before that group.
+The two lists after the boundary diagram both begin at the narrow lowered 1. The 0 on the earlier sigma is round. I keep both lists as written.

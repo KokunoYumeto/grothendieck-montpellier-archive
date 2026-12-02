@@ -1,0 +1,6 @@
+P01. The blue looped upright may be an exclamation or an annotating mark. It has no mate in the black endpoint formulas, and existence of an edge does not imply uniqueness here. The page retains the mark with a doubt. A space separates the command for the strict relation from y in the LaTeX.
+P05. The question begins with A-t-on, but the long black strike starts at transitivité. The transcription restricts the deletion to the actual lines through the predicate and the following word.
+P15 and P19. The cancelled common endpoint has no unstruck copy before the equals sign. In interpreting the two following chains, the endpoint labels in degree one are taken from the page's definition. The check events distinguish this reading from uniform omission indexing.
+P23 and P26. The long leader under moyennant ends by the end of the sentence containing D₀. The qualifier is transcribed there once.
+P33. The low word resembles pour, which does not complete the sentence. Alors would supply the missing connection, but its tall l is poorly supported. Both remain tentative.
+P41 and P44. The initial sinon argument and the common-upper-bound condition form a single slanted black block. Separating its first lines into an additional margin would reproduce them twice. The second endpoint subscript looks round; its mathematical role would require 1.

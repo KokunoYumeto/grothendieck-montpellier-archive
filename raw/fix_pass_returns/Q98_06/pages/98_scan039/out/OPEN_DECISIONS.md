@@ -1,0 +1,4 @@
+P06 uses the packet's deletion and insertion convention for letters written over one another. Each final S is substantially darker. The earlier, possibly U-shaped bodies are obscured; the prime is visible. The unindexed right-hand factors X and F are retained and flagged.
+The isolated oblique stroke after Fα and the tall mark beside the lower-left question have the same looped top. P12 and P18 reproduce it with a small TikZ path. It serves as a reference to the note. Treating it as a slash or another factor would lose the matching marginal sign.
+P18 and P19 point to a single physical marginal note. The page has a single inclined block of writing and one question mark. Its words are doubtful. P19 adds no second note; the number at the foot is already recorded as the foliation.
+In P08 two short separated touches occur between the outer letters of each family. P13 and P15 have single horizontal strokes between commas. The latter notation also occurs on scan 38.

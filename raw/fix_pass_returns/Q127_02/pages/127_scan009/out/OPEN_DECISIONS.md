@@ -1,0 +1,1 @@
+Both margin places were described identically before the lettered readings were disclosed. The slanting credit in the first visual row belongs to P30, and the isolated upper-left hook belongs to P29. The decision rows identify their pictures by name.

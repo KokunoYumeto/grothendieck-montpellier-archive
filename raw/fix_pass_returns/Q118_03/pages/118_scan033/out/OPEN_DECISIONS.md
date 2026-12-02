@@ -1,0 +1,4 @@
+P09. Only one membership curl and one distinct W can be separated at the end of the two versions. I assigned them to the higher phrase and recorded an illegible group where the lower strokes disappear into the cancellation.
+P17 and P19. The first target has overlapping curves and heavier ink over W. The second has a legible subscript A and separate enclosing curves. I retained uncertainty only at the overlap.
+P24. The abbreviation tt stands beside a mathematical variable. I used upright letters inside the formula to keep both t strokes.
+P32. The two margin close-ups were inspected in the saved orientation and turned a quarter turn in memory at the same pixel scale to read their upright letters. The diagram encodes the links to the numbered conditions. The extra word over the struck clause stays illegible.

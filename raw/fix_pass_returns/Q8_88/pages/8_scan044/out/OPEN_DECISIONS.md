@@ -1,0 +1,3 @@
+The F stands raised between π and M. Its two arms establish the letter, but the ink alone does not determine whether it is an exponent of π or a Frobenius notation attached to M. The transcription retains its position after π.
+P07 combines a cancellation and standing text. A separate close-up covers only the standing words. The initial open curve complements the closing parenthesis after the cancelled field notation. The crossed words retain the first reading's doubt.
+P12 combines a full interlinear addition and a cancellation inside it. The addition is retained with doubts confined to the covered tensor and cramped index. The standing transition reads “ce qui donne”.

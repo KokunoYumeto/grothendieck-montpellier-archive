@@ -1,0 +1,5 @@
+P09. La première présentation possède une parenthèse ouvrante après la barre de quotient. Sur X01_c01 cette place est blanche dans la seconde. Comme la parenthèse délimite la relation de l’algèbre, elle a été traitée comme un signe mathématique. La fermante reste telle qu’écrite.
+P14. Les deux indications sont au-dessus du trait, avec τ plus près de la flèche. La formule ajoutée est placée au-dessus de la flèche déjà étiquetée.
+P15. Le bord droit du feuillet coupe la fin du dernier tenseur. Le terme attendu de la base est conservé sous doute.
+P16. Le premier e a un index droit qui descend comme le 1 de x₁. Le 2 attendu n’a pas été substitué. Le groupe barré qui précède conserve la lecture douteuse du texte de départ.
+P17–P18. Les deux notes occupent le bas droit. La première a encore deux groupes plats avant « de A ». Dans la seconde le trait de gauche sépare la note des équations. Une croix et une boucle se chevauchent entre les deux noms d’algèbres, ce qui laisse incertain le signe de somme.

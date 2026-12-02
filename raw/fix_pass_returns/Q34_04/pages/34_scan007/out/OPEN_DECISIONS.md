@@ -1,0 +1,4 @@
+The two point symbols in the prose were compared with both much larger arguments in (2.3.1). At P06 the short transverse arm is visible, but neither a long eta descender nor the double curve of P07 is visible. The closed-point symbol at P07 is legible even though the prose reverses the displayed order.
+P27 records the abbreviated interlinear equation on the line beneath the first occurrence of the Tate twist. P17 records the adjacent insertion separately, so the equation appears only once. The ambiguous terminal digit is independent of the clearly numbered display (2.3.4).
+At P21 the old and new verbs occupy nearly the same baseline. The surviving high strokes support transforment, read with the following en. The obscured letters remain marked.
+P27_c01 spans 766 scan pixels in a 700-pixel image. Its context in G04 confirms the repeated twist formula. The two views leave the last digit open. The page had used its permitted close-ups.

@@ -1,0 +1,5 @@
+P02. L’exposant sur le T des facteurs remonte en v, sans point séparé. Les trois i voisins sont pointés. L’induction fonctionne à degré fixe, mais le seul sens ne permet pas de fermer cette lecture.
+P05. X01_c01, d’abord destiné à une éventuelle correction de F, montre ses deux traverses en encre forte. Les diagonales plus fines dessous ne déterminent pas la lettre antérieure. La lecture commune F reste en place. La seule correction supplémentaire est le soulignement, documenté sur X01_c02.
+P06. À la fin de l’ajout, la petite parenthèse après Y prime est distincte du long trait de renvoi en dessous. On garde la parenthèse surnuméraire et on la signale.
+P14. En haut à gauche de la flèche, le retour est joint au trait horizontal. À l’origine de la flèche basse, seul un point est visible au-dessus du trait. La représentation conserve le crochet du haut et la petite tête droite du bas. Les quatre étiquettes suivent leur emplacement sur la figure.
+P25 et P27. L’abréviation après « même » reste ambiguë. Une seule vue de la grande rayure après le second X laisse plusieurs mots indéterminés. « de plus » et « univ. japonais » sont distincts.

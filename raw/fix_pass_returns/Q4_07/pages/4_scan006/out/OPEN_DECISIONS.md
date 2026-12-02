@@ -1,0 +1,3 @@
+none
+
+The numerals and word fragments in P32 were also read in a quarter-turn without rescaling. In P19 the short anomalous sign sits over the first subscript s. The separate baseline equals sign carries the equality. P21's cancellation and the underlined note P34 share a boundary; the note is set once at P34. P30 has two layers at Coker v: DR lies under its first letters, not beneath v. The earlier label is uncertain. In G05 a short pen stroke separates les and ingrédients in the typing; it changes only the word spacing. The repeated superscript r on P has the same high type position as on scans 3 and 4.

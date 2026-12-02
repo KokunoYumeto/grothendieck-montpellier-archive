@@ -1,0 +1,4 @@
+P34 and P35 were read with G04 and their own complete close-ups also turned to the angle of the note at unit scale. No new cuts or saved pictures were made for these views. In P34 d'une from the running text passes through the marginal line following D_i. Its strokes belong to that sentence.
+P05 and X01 show the joined pair tt clearly. The heavily crossed mark at P15 lacks the exposed pair of stems, so the existing doubtful quantifier there is retained. The deletion before partie at P24 is distinct from the interlinear Pour at P23.
+X02 checked the line break in cardinal. The mathematical bound in the nearby oblique note belongs to the polygon order, and the main text's cardinal 3 is retained.
+The two agreed readings octogonal have been kept with flags. The repeated spelling is clear on both close-ups, including the descending g and final l.

@@ -1,0 +1,1 @@
+Au début du mot hypothèse, le dernier mouvement de l est épaissi. X01_c01 montre l'apostrophe et aucune seconde lettre distincte entre l et elle. Le texte de départ est conservé; le contrôle n'appelle pas de ligne dans extra.tsv.

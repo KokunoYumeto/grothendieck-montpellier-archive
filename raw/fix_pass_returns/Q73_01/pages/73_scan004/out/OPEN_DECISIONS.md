@@ -1,0 +1,3 @@
+The isolated angular sign above the chain has the connected top and bottom strokes of a single capital sigma. I retained it at the height of the first display. All unobscured L's have the same upright and foot; the wavy cancellation of the third equation conceals the start of its letter.
+P03 has a low solid dot before sigma, appreciably smaller than his looped zeros here. The preceding cancellation stays doubtful.
+In P04 the parallel lower row supports the negative index −1. The overwritten operation and terminal diagonal have no comparably clear duplicate. I retained the doubt marks for them.

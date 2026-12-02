@@ -1,0 +1,4 @@
+The two lower assertions are inverted relative to the cyclotomic tables. I turned the saved G07 and P12 crops through 180 degrees in memory at full size. The light implication crossing the final column points right under e) after this rotation.
+The two column displays align powers and numerical labels with vertical equality signs. I kept their array notation and did not add directed edges. The six radii and circular outline occupy the separate figure already present in the base.
+The first three lower labels have the same open-descending letterform. I applied the same two readings to each. The angular last letter is distinct and was preserved despite the equality of the corresponding traces.
+P13 calls the note absent, but it already occurs beside the boxed roots in the base. I matched the existing margin span and kept the note once.

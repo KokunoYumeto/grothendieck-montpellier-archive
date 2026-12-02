@@ -1,0 +1,5 @@
+The comparison of the structure sheaf on both copies of X with the relative differentials fixes the indices X and S. The script's matched readings P09, P12 and P13 have these indices at different heights because one X itself carries p/S.
+The inserted adjective at P15 has its own underline below « bilinéaire ». A second stroke descends to the gap before « canonique ». The two baseline words retain their underline.
+At P20 the straight arms of a lambda are visible inside the rounded Omega. In P16 a lambda-like sign was cancelled before a separate Omega. I represent the earlier letter in P20 as deleted, taking the Omega with its raised 1 as the final letter. A dense patch lower down beside X cannot be separated into distinct letters. The extra row changes only the identifiable overlaid sign.
+The P20 extra row quotes the unique target on one source line. The packet restores the whole multi-line formula by its listed id, so the replacement also includes the unchanged source of the map.
+P25's second proposed question mark has no separate ink. The upper-left one is P23, the low dash is P24 and the pencil number 181 is already recorded in the page comment.

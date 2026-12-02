@@ -1,0 +1,2 @@
+The ordinary looped cursive z is the same at the definition of the numerical class and in its product. No distinct Fraktur feature warrants changing the type of just one occurrence. At P15 the hatching leaves the case of the cancelled oval open; only the second oval has a separable prime. At P24 the curved marginal enclosure is represented by the existing circled-note comment and margin macro.
+At P01 the context quoted beside the place ends inside the word, but the replacement span covers the whole underlined phrase. The complete phrase is the unit to restore.

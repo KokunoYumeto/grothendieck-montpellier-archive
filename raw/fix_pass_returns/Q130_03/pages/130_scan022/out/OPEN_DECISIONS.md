@@ -1,0 +1,2 @@
+P13 and P14 cross a line break in reading order. Quadratique stands above the underlined régulier, after the unfinished clause about the point. I placed the interlinear word once, after en plus, and left X régulier as a separate assertion. The descenders and the clause both support this placement.
+The pale diagonal at the inline arrow complicates its direction. The dark turn at its left end and the blunt right end favour the written left arrow, so the incompatible direction is flagged.

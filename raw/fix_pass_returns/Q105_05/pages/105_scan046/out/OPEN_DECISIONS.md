@@ -1,0 +1,4 @@
+Two columns share the scan. I used the neighbouring bands for the lower left text, the upper right diamond and the diagonal marginal note. The two notes assigned to M01 occupy different parts of the sheet.
+At P14 the first close-ups showed the preceding tout entier. The extra row and P14 share the adjoining words and their close-ups. X01_c01 shows squelettique and the next line s'identifie, and P14_c02 shows the intervening ending. The two replacements follow the written order.
+I used an overset cancelled dash for the crossed mark over X in the diamond, with a doubt mark on its identity. The X itself stands. The corresponding lower-right arrow has one dot above its i where the lower-left label has both a dot and a prime.
+P17_c01 confirms the bare phi despite the barred source. In the margin at P32 the opening curve before ou has no separate closing stroke after dérivateurs.

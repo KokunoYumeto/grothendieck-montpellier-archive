@@ -1,0 +1,5 @@
+P01 et P03. Deux connecteurs verticaux ont une pointe inférieure plus lisible que leur terminaison supérieure. J'ai placé le doute sur le seul connecteur dans une ligne du même tikz-cd.
+P02 et P03. Une variante répète le troisième groupe à la suite du deuxième. Chaque accolade de l'encre reçoit une occurrence. Les surcharges et les mentions interlinéaires du deuxième groupe restent à leur position.
+P06. Cette place coupe une commande TikZ et la première coordonnée du tracé. Le cf est déjà à sa position en dehors de la place. J'ai retenu le fragment qui trace la flèche vue sur la page.
+P12. La note proposée est l'ovale inférieur de P05, relié au renvoi 2° de P07. L'autre cercle contient B_n. Il n'y a pas de troisième objet à transcrire.
+Fin de série. La consigne de rédaction du retour mentionne les deux scripts de série dans le dernier appel, tandis que la consigne de cadence réserve les checkpoints aux échéances de 45 minutes. Le dernier appel vérifie cette échéance et ne crée un checkpoint que s'il est dû.

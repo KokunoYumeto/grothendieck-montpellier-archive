@@ -1,0 +1,4 @@
+In P08 the close-up of the cancellation leaves the low letters after f unreadable. I retained the earlier doubt on fin. A separate close-up covers only the standing text at the beginning of the next line. Its first letters overlap, so the exact junction of « ci-dessus » and « ne doit » is hard to distinguish.
+P09 keeps the doubt inside the cancelled list. The first and third loops favour rho and g; the tall second stem is inconsistent with an isolated v. The separate underline ends at the v of the replacement.
+P17 has two isolated marks, below the prose and above the sheet number. I gave their visible shapes, with a possible short cross-stroke on the upright. P18 has an open heavy C-like form with a finer inner stroke. A closed lower lobe also allows 6; the putative surrounding circle has no independent upper-right edge.
+For the two possible shapes of the upright in P17 I used the standard LaTeX commands \vert and \dagger inside the doubt mark.

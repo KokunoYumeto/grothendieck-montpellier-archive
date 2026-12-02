@@ -1,0 +1,4 @@
+P02 and P03 share a universal abbreviation. A left descending stroke rises into a second stem that descends again, with one crossbar across the pair. Both occurrences are set as tt.
+P16, P17 and P19 have the same baseline abbreviation. Their t ascends as a letter and their s returns to line height. The compact ending is transcribed without a superscript in all three.
+P22 crosses the proposition diagonally. After inspecting the supplied groups and their close-ups at their saved size, I also viewed those same complete images turned to the writing angle at unit scale. This preserves the cuts and their allowance while letting the starts and ends of the slanting lines be followed. No additional image was saved.
+In P22 the central overlap leaves several word boundaries and the marginal qualification uncertain. Its surviving wording is recorded in the note, without applying the qualification to the proposition.

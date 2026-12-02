@@ -1,0 +1,3 @@
+P01. The crossed t is separate and raised here. On scan 17 the cross and the stem sit directly against the c on its baseline. The two placements have been transcribed separately.
+P05. Two ink paths meet immediately after the plus. I read the darker arch as the final n, consistent with the untouched next formula; the lighter loop could be part of a 2. I kept its identification doubtful.
+P09. The extra stroke on the left of the raised infinity may start a parenthesis or retrace the first loop. No separate closing curve is visible after the infinity. At the physical right edge the fraction's counterpart has a tall t and the lower oblique end of a closing curve. I transcribed those strokes and left just the ornament at infinity open.

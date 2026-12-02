@@ -1,0 +1,2 @@
+P01 includes a TeX diagram opening within a word comparison. I retained the opening and attached uncertainty to the isolated handwritten mark alone.
+P19 and P23 have an oval return to the left of the stem that the other p forms lack. I used calligraphic P for these two visibly looped forms and plain p for the short right bowl elsewhere. The small object letter on scan 28 has no left loop; its size still leaves ordinary p/P open.

@@ -1,0 +1,2 @@
+P12. The dotted upper i in the inline wedge is present even though (3) has no upper index. Its position and size identify it as a superscript. It is retained and flagged.
+P17. There is a freestanding short horizontal before the comma and a compact low stop after the second factor. Treating the first stroke as an arrow would leave it without a target. Both marks are transcribed in their observed positions.

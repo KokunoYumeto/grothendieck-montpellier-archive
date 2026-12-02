@@ -1,0 +1,3 @@
+The letterhead is upside down and cancelled in two printed blocks. The slanting strokes start or end beside some short lines, including « AVIGNON, le » and « à M ». I kept the cancellation of each whole block and recorded the actual intersections by line. The diagonals do not cancel individual letters selectively.
+The second label below the top formula has a level bracket without a central cusp. I kept the packet's underbrace convention for this grouping.
+In P04 all three bracket expressions begin alignment rows. I used empty TeX groups before their opening square brackets so that amsmath prints the brackets instead of parsing row-position or vertical-space arguments. The copied letter forms are those of reading A.

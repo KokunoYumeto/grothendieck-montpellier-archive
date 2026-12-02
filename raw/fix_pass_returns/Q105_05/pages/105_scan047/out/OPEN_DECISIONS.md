@@ -1,0 +1,2 @@
+For P07 the four strokes have a turned end at the smaller open and a long shaft without a developed arrowhead at the larger. The curl could otherwise be read as a head in the reverse direction. I interpreted it as the hook of each inclusion, using the explicit assertion about the cocartesian square.
+At P01 the broad diagonals cancel the paragraph as a unit. The darker local line and the smaller replacement above it record an earlier correction within that cancellation.

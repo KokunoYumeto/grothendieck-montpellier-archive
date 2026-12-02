@@ -1,0 +1,2 @@
+One alternative supplied the same two French words at nineteen distinct mathematical positions. Each decision was made against its own printed formula. P08_c03 compares the two blackletter forms directly. The longer foot on the second form leaves its top and its pair of verticals compatible with the maximal ideal named in the text.
+Only one pair !? occurs beside the final sentence. P21 already contains it, so P22 adds no copy. The two underlines end inside the printed word and begin inside the marginal phrase respectively. The TeX follows those endpoints.

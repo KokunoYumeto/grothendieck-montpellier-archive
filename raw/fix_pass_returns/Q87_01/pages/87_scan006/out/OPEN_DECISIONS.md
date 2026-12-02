@@ -1,0 +1,2 @@
+P10. The last domain letter in G03 has superimposed strokes. The allocated close-ups distinguish the two inequalities and the dual variables. The page allowance was exhausted before a separate view of that overprint. I kept the underlying E doubtful and the standing A clear. The right edge shows no independent closing parenthesis.
+P11. A printed equals sign and a spelled-out même each lose a feature of the manuscript. I used the barred roman m of CS09 for the abbreviation after De.

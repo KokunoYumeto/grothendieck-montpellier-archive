@@ -1,0 +1,2 @@
+P11 et P12. Le découpage des deux endroits place le même ajout tantôt avant « à », tantôt après « bord ». Le crochet aboutit avant « à ». L'ajout entier est placé en P11, et l'emplacement après « bord » en P12 reste vide.
+P21. La grande boucle de l'interligne descend à travers la biffure. « Acquise » et « engendrée » en rendent compte, sans que la fin très plate décide entre elles. Le dessous biffé conserve le doute du premier texte.

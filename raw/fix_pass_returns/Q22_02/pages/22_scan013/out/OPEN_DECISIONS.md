@@ -1,0 +1,3 @@
+The proof's typed 3.1 and the numerals in its implications have no blue correction. The section digit in 4.7, the two references to 4.6 and the heading 4.8 each have a blue angle over the black 3.
+X01_c01 checked the unlisted word isomorphisme before the base was opened. The base already preserves this slip, which is flagged. X01_c02 is the close-up for the actual extra edit, the underline under algèbr.
+P29 spans a 720-pixel strip. Its single close-up shows the complete cancellation at 0.97 times scan size. Both ends are also legible at scan size in G05. I used the prescribed one look for struck writing.

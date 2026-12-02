@@ -1,0 +1,5 @@
+The upper and lower portions of the supplied pictures run in reverse text order. The pictures were viewed upright at their saved scale, and the two sloping margin notes were also viewed along their baselines. P25 is a single note. P26 has its own separate underline.
+The second handwritten semi- crosses a long pencil diagonal belonging to the cancellation of the whole paragraph. The short leader at local and the underline beneath local belong to the addition and the printed word respectively.
+In the marked paragraph the upper bar of the product sign is unambiguous. Its index is an i. A weak, displaced lower stroke accompanies the stronger dash of the relation. The asserted equality fits the construction grammatically, while the product is mathematically wrong. The printed product is retained.
+P23_c01 confirms the plain Hom on each side in the standing proof. Local homomorphisms are the ones used immediately before. The formula is transcribed as printed and the unrestricted reading is tested in CHECK_EVENTS.tsv.
+The last word of (i) ends in a handwritten t. G01 shows it beyond the printed underline ending at soi.

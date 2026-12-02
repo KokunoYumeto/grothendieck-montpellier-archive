@@ -1,0 +1,3 @@
+At P12 the small word after finalement is longer than pr. Its accented middle and its separately accented final word match grâce à at P17 despite the open initial descender.
+At P23 the left letter matches v at the start of P04. The manuscript's equation is equivalent to the choice of u required by the assertion. I retained its written order.
+X01_c01 settles the live B-to-C sign as an arrow with a head and a tilde. This is separate from the doubtful struck relation at P24. The extra mathematical close-up P13_c01 checks a dark base letter in the agreed reading. It shows a reinforced B and a parenthesized I, with no clear separate earlier A. Both agreed readings stand.

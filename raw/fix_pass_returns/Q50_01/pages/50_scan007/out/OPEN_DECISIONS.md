@@ -1,0 +1,1 @@
+At the agreed trace formula, X01_c01 tests whether the foot of D is a separate underline. The horizontal meets the bottom of both main strokes and runs into the top of the index. It supplies no separate rule beneath the letter, so the existing D was retained and no extra correction was entered.

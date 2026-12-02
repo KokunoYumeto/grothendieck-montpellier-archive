@@ -1,0 +1,2 @@
+P03. The ink abbreviates même. The transcription uses $\overline{\mathrm m}$ to preserve the two strokes. Scan 19 P06 puts a wave above an arrow; here the straight line is uppermost.
+P15. The gloss sits under a line with a curled left edge. Unlike the brace on scan 19, its apparent central cusp is continuous with the descending subscript of the formula. An underline with the gloss beneath it preserves those two strokes. The last Y has subscript y with no prime, while the formula above distinctly primes the subscript.

@@ -1,0 +1,3 @@
+The cycle letter is tall, with a left cup and short top across its right leg. Varpi would require a longer upper bar; the isolated occurrences favour the packet's capital fraktur A. Each occurrence was compared on its own strokes.
+At P22 the order of the dark overlapping letter forms is unclear. The later occurrence of the source group favours A as the final letter, with a doubtful B under it. On scan 51 the third square instead shows the two bowls of B in the heavier ink.
+At X01 the base merges the arrow and Z into the undefined control word \leadstoZ. Empty braces terminate the standard \leadsto command so both visible signs can be typeset. This changes a mathematical token, while preserving the drawn wavy arrow.

@@ -1,0 +1,1 @@
+P20 and P21 have no anchors beyond the whole-page picture. The blind inspection recorded the diagram annotation and the pencilled folio. The lettered readings instead refer to the interlinear clause at P10 and the inline formula at P16. Both have a single physical occurrence, so neither is repeated as a margin note. P09 uses an overlined roman m as on scan 160.

@@ -1,0 +1,4 @@
+The two raised ranges after a) and b) have their own parentheses in addition to the insertion leaders. Their shared introductory form favors si by its short dotted ending. The adjacent diagram admits pr or a compressed indexed p, so its label retains a doubt.
+The cup in the trivial case could represent Latin v or Greek nu. I retain the existing Latin alphabet for that shape and flag the discrepancy with the index i.
+For the long cancelled definition one close-up records the whole brace and its three lines. The full-scale G04 retains the individual strokes. The single-look rule for a cancellation leaves its obscured phrase open.
+The packet gives a 45-minute checkpoint cadence as well as a request to invoke both series scripts on finishing. I apply the explicit timing rule to checkpoint creation and use the final ZIP for the completed state.

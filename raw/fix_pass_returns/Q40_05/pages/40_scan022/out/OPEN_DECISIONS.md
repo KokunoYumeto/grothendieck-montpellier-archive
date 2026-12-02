@@ -1,0 +1,3 @@
+The page places the square amid the sentence about principal spaces. The alternatives import portions of the surrounding prose into diagram cells. I kept the sentence in the base reading order and confined the diagram replacement to the four cells.
+In P01 the horizontal strike through the opening words has a different extent from the slashes across the argument. I gave the two cancelled passages separate deletion groups. The residual sign after the factorial coefficient remains open.
+In P03 I retained the earlier doubt on both overwritten variables. In P11, P14 and P20 I retained doubt on the cancelled words after the prescribed closer look.

@@ -1,0 +1,2 @@
+The two factors in the product at P11 carry earlier letterforms. The dark diagonals and crossbar, together with the order used for the family in 2.6, give the final order. At P08 the darker A also has interior strokes, but X02_c01 does not establish a distinct earlier letter.
+The question mark already occurs with its marginal rule at P20. I treated P22 as a proposed additional occurrence and kept the single visible mark.

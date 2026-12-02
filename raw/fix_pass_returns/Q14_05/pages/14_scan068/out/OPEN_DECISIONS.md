@@ -1,0 +1,1 @@
+P09 and P13 retain the visible Z under A. In both products X is a full letter beside the smaller multiplication sign. In P13 it reaches Y’s height more closely. The overwritten superscripts in P11 and P14 are separate from the inserted degrees above them.

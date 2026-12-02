@@ -1,0 +1,2 @@
+P18. The two commas remain below the cancellation, but its rule coincides with the expected list dash. The doubt is confined to that interval. Both standing tensor subscripts have the short form k. The flag records the field required by the described pullback.
+P22. The two-line sign could be taken for an implication arrow. Its upper stroke has a superscript-like curl and its lower stroke is independent, as in his plural abbreviation for mêmes. Other unresolved words remain marked locally.

@@ -1,0 +1,6 @@
+P03, P07, P11 and P15. Each cancellation received a look at its own strokes. I kept doubt marks where the underlying letters remain hidden. P03 is on G03, just beyond its assigned picture.
+P09, P10, P11, P17, P19 and P22. The free-standing rho has a leftward tail. When written into omega the tail returns sharply right. Both forms have a short upper bowl, whereas the f of satisfont rises from a long oblique stroke.
+P27. The assigned margin picture is lower than the theorem note. G03 contains the note, including the raised r at its end.
+P28. The marginal reference to alpha and beta supports those labels. The first is also compatible with a Latin b or a 2. The second has a lower bowl, and the final gender ending of équivalents or équivalentes remains compressed.
+P28. I tested the stated equivalence for automorphisms of the polygon, the domain of c). The square counterexample is recorded under the flags and check events. Both adjacency conditions are kept in the transcription.
+Checkpoints. The series checkpoint script saves a new archive unconditionally. I interpreted the final-call instruction subject to the explicit 45-minute interval, so it is invoked only when that interval falls due.

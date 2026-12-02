@@ -1,0 +1,3 @@
+P14 is off its group picture. The last line is visible in the close-up from page.jpg, while G05 identifies the separate folio and blank space below the text.
+The first g in the base-change clause has doubled loops. X01_c01 shows another pass on the same downstroke and foot, with no separate cross-stroke identifying a prior f. I keep g and add no extra correction.
+The packet asks for the checkpoint script in the final feedback call and also forbids checkpoints off the 45-minute schedule. The first checkpoint was saved at 45 minutes. I use the time schedule and create the final ZIP directly when the five pages are complete.

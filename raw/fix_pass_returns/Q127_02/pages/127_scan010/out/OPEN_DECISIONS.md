@@ -1,0 +1,4 @@
+The margin descriptions for P40 and P41 did not distinguish the inverted reminders from interpolated citations. Their blind rows located two visible citations. After disclosure, P40 and P41 were matched to the two reminders on G04, viewed at saved dimensions with the whole picture turned 180 degrees in memory. Their first close-ups show the citations, not the reminders. The ordinary allowance was exhausted; the indistinct names in the second reminder remain open.
+P43 describes the same bottom-left lines that continue the proof in the base text. The decision retains the single occurrence in the body.
+P12 in also.tsv was checked on X01_c01 for a possible accent. The subscript on U has no separate accent, unlike the marked subscript on the geometric fibre. There is no extra edit.
+The superscript-like mark above the later word séparable is crowded by writing from the preceding line. Its scope is uncertain, so it is not an extra edit.

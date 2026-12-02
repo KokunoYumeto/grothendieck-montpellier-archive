@@ -1,0 +1,2 @@
+P01, P03, P07 and P09 combine a diagram or display with a reading split inside its TeX. I kept its existing surrounding delimiters and set each visible sign just once. The lower and upper Hom arrows have different-sized heads, both directed right.
+P02 retains doubt over the crossed words where the strokes overlap. In P16 the black initial can be a cancelled fragment or a retraced fragment. Its identity stays unresolved. The surviving words au lieu run into des on the following line.

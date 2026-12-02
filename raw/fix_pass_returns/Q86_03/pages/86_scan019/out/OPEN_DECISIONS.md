@@ -1,0 +1,5 @@
+P02. A low touch between the first barred A and the equals sign remains visible at enlargement. It has no internal hole or clear tail. I retained the mark as doubtful punctuation; the later barred A's and the quotient identify the set.
+P07/P10. Both letters have a loop on each side of an upright and a foot. The right lobe is narrower in P07. I read both as Φ.
+P09/P12/P15–P20. Hooked two-legged π's occur in the revised pairs and the corner labels. The s-labels in P12/P20 have neither roof nor second leg. In the lower-left label P17 the gap after t is clear; the other three corners have a visible comma. I kept these local differences.
+P31. X01_c01 tests the oblique after S in the agreed margin note. It falls largely in the gap before A, as a comma can; there is insufficient evidence for an added underline.
+Checkpoint timing. The checkpoint script writes a new ZIP every time it runs. The packet also restricts checkpoints to 45-minute intervals. I apply that interval to the final call as well, so completion between intervals produces only the final ZIP.

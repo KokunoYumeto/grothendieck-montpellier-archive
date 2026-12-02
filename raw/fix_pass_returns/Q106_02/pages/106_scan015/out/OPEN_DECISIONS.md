@@ -1,0 +1,3 @@
+G01 and G02 show different parts of the sheet from several places assigned to them. The diagrams were located on page.jpg and the two printer rows at the centre of the typewritten H. The printer crops were also read after a 90° turn at their saved size. The page view identifies the header, banner and six footer lines; it does not resolve every printer character outside the close-ups.
+
+P03. The short shaft from the coproduct ends in a thickened point above the dark intermediate node. The direction is inferred from its terminal thickening and the square. In scan 13, P02 has a rounded hook at the start of the vertical arrow; the shafts here instead have two branches at the source. The option `tail` records the latter shape.

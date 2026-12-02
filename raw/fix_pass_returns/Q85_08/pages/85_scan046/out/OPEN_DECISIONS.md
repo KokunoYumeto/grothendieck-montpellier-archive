@@ -1,0 +1,4 @@
+The sharper first order symbol recurs at the same position in the rows of the case table. It is read as the unprimed member of the ν family, whose other members carry one and two ticks.
+In the middle group label the standing S and index 4 are clear. A smaller bowl with a foot and a lower curl can be read as an earlier script A with a 3. This overwritten reading remains doubtful.
+The crossed tetrahedron section begins at its number. The diagonals continue through the theorem, including its closing lines. The ink in bijection has been kept despite the conflicting cardinalities.
+The prompt places a checkpoint invocation in the final command and also restricts checkpoint files to 45-minute intervals. The final command runs the checkpoint writer only if an interval has elapsed, then runs the final series check.

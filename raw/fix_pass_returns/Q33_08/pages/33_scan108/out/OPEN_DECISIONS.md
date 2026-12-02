@@ -1,0 +1,2 @@
+P05–P06. Les places sont découpées dans l’ordre spatial. Le trait commence sous le Hom, contourne le pullback et pointe devant lui. La transcription place le Hom au renvoi et conserve une seule occurrence de chaque opération. La marque de P16 suit la graphie abrégée de même donnée en CS09.
+P09. Les groupes comprimés et la possible coupure avant divers ne permettent pas de fixer la phrase. La lecture relative aux produits figure en premier en raison du contexte de Künneth.

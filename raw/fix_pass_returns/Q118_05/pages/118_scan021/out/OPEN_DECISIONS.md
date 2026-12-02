@@ -1,0 +1,4 @@
+P10. The short horizontal crosses the descending Y' just above the subscript. Its attachment remains open between a line at the foot of the capital and a bar over the x. At the lower standing node there is only one prime, at the height of Y.
+P11. The inserted abbreviation is isom. and the hypothesis above is équiv. The distinction is retained in both places.
+P14 and P19. The black block ends after pour le premier. The following letters rise with the word diagramme in the diagonal lemma. They belong to the margin and are transcribed there once.
+P16–P19. The four generic margin prompts point at the same partial band. Their individual close-ups use the top, side, and foot of the page in reading order. At P19 the faint shaft between Y' and the integral is read as their canonical inclusion from the membership in W.

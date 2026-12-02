@@ -1,0 +1,4 @@
+P08 compares the two-dot mark with the curved, accented forms after réduit and before priori. I kept its colon and flagged the resulting French. The named point a in P05 has a distinct loop and exit.
+P12's supplied span is inside math mode, immediately after “un disque de”. I set the word centre in text type inside that span and kept the small x. The notation x differs from the name a used in the diagram.
+P04 and P17 span the interiors of TikZ diagrams. I placed the side groups between the rows so that each slanting arrow reaches the group at its head. I retained the doubt marks on the cancelled lower part of P04. The independent omega underlines vary within the page.
+P19 is labelled as an absent margin note, although the long note occurs in the base. The right edge of G02 and G03 and the close-up show one continuous note. It is set once.

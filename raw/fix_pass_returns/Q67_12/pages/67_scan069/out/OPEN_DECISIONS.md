@@ -1,0 +1,4 @@
+P03. Deux biffures de densités différentes occupent deux hauteurs. Le bas porte « conformes », le haut un premier essai dont seules les lettres initiales sont proposées. Le mot supérieur, « standards », n'est pas sous le trait.
+P08. Le signe central a une vague et un trait inférieur terminé par un léger épaississement. Le diagramme conserve la flèche proposée. Une lecture en signe d'équivalence est aussi possible au croisement des biffures. Un trait oblique subsiste après le but, possiblement le début d'un produit.
+P14. Les traits entre l'article et « relation » sont distincts et ne peuvent être lus comme un mot complet. Une seule unité illisible les représente.
+P19–P20. La même abréviation à deux hautes hampes que sur le scan 68 précède l'ajout « ponctuée ». Le signe de renvoi passe au-dessus du X, mais le petit trait horizontal sombre s'y arrête indépendamment.

@@ -1,0 +1,4 @@
+P02. The left cancellation crosses a P with the same returning foot as the one after Cat. The exact alphabet stays open as on scans 13 and 15. At the second P a series of obliques is confined to the raised sign. This supports cancellation here. Scan 15 P21 instead has a rounded lower mark and two obliques, one reaching the line above.
+P04 and P05. Neither crossing leaves enough of its small underlying sign or word to choose between the original alternatives.
+P06. The lower word remains covered. The separate left parenthesis, right parenthesis and insertion leader can all be followed. The short first word above has a final p, while the second ends without a detached stop. The lower word and the interlinear reading have separate confidence in the transcription.
+P08. The manuscript abbreviation is set as a barred m after lui-. It has the opposite vertical stroke order from the equivalences higher on scan 14.

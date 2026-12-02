@@ -1,0 +1,3 @@
+Several long diagonal strokes cancel the draft across many lines. They are distinct from the shorter horizontal cancellations, from the inserted Ext corollary, and from the strokes of individual mathematical signs. I retained the page-wide deletion where the packet represents it, with nested deletions for the separately cancelled text.
+At P07 I used the standard LaTeX form $\overline{\mathrm m}$ for the handwritten abbreviation of même. At P08 I used $\rightsquigarrow$ for the visibly wavy arrow to I.
+The two proposed margin entries refer to one inscription. P18 already carries plus bas ?, so P19 adds no text.

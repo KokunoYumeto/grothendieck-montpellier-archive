@@ -1,0 +1,7 @@
+P05. Typewriter S has full capital height in both occurrences of X/S. The s below Lambda has the height and serifs of the lowercase type. The coefficient on the base would be indexed by S. I kept s and flagged it.
+P07/P08 and extra row 2. As with the y in “philosophy” on scan 60, the handwritten descender covers the dotted i. Separate obliques strike the letters to its right. The transcription distinguishes the overwrite and the deletion.
+P21. The correction aims at “residues”, but the typed final s still stands beyond the stroke. I kept that s after the deletion and flagged the doubled ending.
+P24/P36/P37. The stroke above App.11 is part of the spacing arrow. The appendix reference stands at the left of C and appears once as a margin note at P24. Setting it through P37 placed it beside the folio at the foot, away from its line. Both instances of espacer already have entries.
+Extra row 1. The thick first digit has a left arm, horizontal join and a right upright projecting above the join. The other four photographed headings have a shorter projection or a flat join. Together the inscriptions read 43, 44, 45, 46 and 48.
+Extra rows 3 and 4. Descriptions in parentheses could serve as editorial notes, but the photographed separators each contain just three stars. The first set is below the homology formula, the second above the opening of C.
+Archive source references. P05_his.jpg and P21_his.jpg are byte-identical copies of the supplied tools/his/H02.jpg in this page folder. This reference supplies both comparison images for the returned ZIP.

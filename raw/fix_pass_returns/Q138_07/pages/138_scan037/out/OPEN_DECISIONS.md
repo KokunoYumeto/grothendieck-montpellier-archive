@@ -1,0 +1,4 @@
+P05 and X01 have two distinguishable letters in the same position. I used the packet’s deletion macro for the superseded letter. The evidence is the overlap and different ink weight. There is no separate cancellation stroke.
+On scan 36 the large π after the dot has a turned-up right foot. Both instances in (41) have nearly straight uprights ending below a cap, of the height of Γ. I used capital Π here for the same limiting group.
+At P09 the line above the second Q is independent. A reference to the algebraic closure of an already closed field is possible literally, but the following prime-field substitution identifies the intended base as Q.
+The right tick beside the first barred Q is lower and detached. It does not show a definite numerical index. P06 accounts for the nearby insertion once.

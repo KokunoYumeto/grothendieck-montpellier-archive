@@ -1,0 +1,5 @@
+P11 and P13 have overlapping location cues. The first-pass P11 observation describes the arrowed legend, and the first-pass P13 observation describes the folio. The ruled separator has its own strokes in P11_c02, the legend belongs to P13 in P13_c02, and the folio is already set by mspage. The choices use those physical locations and preserve the original blind observations.
+P05 has an angular opening crowded into the first coefficient. The clear closing bracket before the newline and the separate rules above and below support retaining the base's bracket placement. Its scope is less certain than its presence.
+P06 superposes a tall U and a descending f twice. The shared subscript is transcribed once; the finer replaced letter is recorded with the packet's deletion convention.
+P08 and P12 stack an equality sign and a label at a brace. The standard LaTeX substack records the two levels.
+P12 has a separate closing curve after the first product on the right. The bilinear expansion favours x₁*x₂; its first loop and second index remain doubtful.

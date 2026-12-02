@@ -1,0 +1,3 @@
+The margin is written obliquely. I turned the saved P44 close-up in memory at unit scale to follow its lines, retaining the original crop. The pale cancellation crosses the whole note. The loop under the star remains open because it touches the body of the sign.
+In G06 and G07 the typewriter's footed upright serves for both l and 1. The top of the subscript under the composition star is covered by the star itself (X01_c01). There is insufficient ink for a change among the agreed subscripts.
+Where a cancellation hides the old type, the surviving replacement is transcribed separately from the doubt about its predecessor.

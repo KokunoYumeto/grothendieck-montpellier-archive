@@ -1,0 +1,3 @@
+The place descriptions suggest P25 and P26 may be missing in the base. Both margin diagrams are visible and both already have positions in the base. They are set once each there. The lower drawing has a separate ink touch between the first x and arrow tail, with uncertain attachment.
+P20 crosses a paragraph break in the base. The standard LaTeX command \par retains the break before 1) in the single-line TSV reading.
+The upper and lower prime positions at P15 are recorded separately. A prime just beyond a lowered variable stays with that variable even where a primed functor or constraint would give the expected component.

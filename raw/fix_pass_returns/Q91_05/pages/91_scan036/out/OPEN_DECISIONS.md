@@ -1,0 +1,3 @@
+P14 has a standalone vertical pen stroke alongside both claims of the corollary. A bracket would add hooks that are absent. A standard LaTeX \rule in the margin records it, with its height estimated from the three manuscript lines using \baselineskip.
+P19's proposed marginal words occupy the same physical position as P20. The words are set once at P20; the distinct rule farther down is set at the corollary.
+At P15 the small mark below Spec could be a correction stroke, and the dot between the upper arms of X could be incidental. The open readings keep both placements visible. The nearly solid block before /K has an L-shaped outline.

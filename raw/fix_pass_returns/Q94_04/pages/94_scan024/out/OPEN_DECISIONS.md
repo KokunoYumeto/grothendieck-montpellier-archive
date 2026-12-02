@@ -1,0 +1,4 @@
+At P04 a headless vertical segment joins X to S. The other three arrows have visible heads. I keep the segment as drawn and identify the structure map in the mathematical note.
+At P10 the tight crop shows s with minus one and no independent prime. P05 and P09 both have a separate raised tick. I retain the unprimed inverse image and flag the change of name.
+At P14 both V's have two descending strokes on the left. In G01 the V of the same construction has one such stroke, followed by the separate parenthesis. X01 confirms the existing plain V at P01; no extra correction is needed.
+The end-of-run feedback instruction mentions running the checkpoint writer together with the final writer. The checkpoint writer always creates an archive, and the timing instruction permits one only at 45-minute intervals. I apply the timing rule to the final call: a checkpoint is written only if due, and the final ZIP is written at completion.

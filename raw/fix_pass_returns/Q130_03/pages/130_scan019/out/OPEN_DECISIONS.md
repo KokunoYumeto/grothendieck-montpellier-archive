@@ -1,0 +1,2 @@
+At P14 the first strokes of the support abbreviation coincide with a Z and a detached prime. There is no separate line of cancellation. I used the packet's replacement convention to keep the abandoned Z′ and the word written over it. The list of supports establishes their order.
+At P15 the curves run into the cut edge. Two openings and traces at two heights favour two closing parentheses. A single visible return does not settle the count.

@@ -1,0 +1,2 @@
+The folio uses a compact hooked mark below the final equality defining π. The earlier reading's expanded « déf » gives its function, but the close-up has a single unresolved small group below the bars. The letter d is left in doubt there. In π the dark transverse top and both legs recur in the two products below. The residual curved trace gives too little for a separate cancelled β.
+The enclosure at P04 has clear side and lower strokes. The existing boxed setting is kept for the enclosed relation.

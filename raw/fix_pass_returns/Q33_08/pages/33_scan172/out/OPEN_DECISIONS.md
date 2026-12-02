@@ -1,0 +1,5 @@
+P01–P02. Le loc suscrit n’a qu’un renvoi, à gauche de de. Il est donc donné à cet emplacement une seule fois.
+P04, P06, P07, P09, P12 et P24–P25. Le C peut avoir un très court coude extérieur en fin de pied. G dans (i) revient à l’intérieur de sa boucle puis descend. Il reste G à cet endroit, signalé dans flags.tsv. Le signe égal entre les conditions sur F et C est conservé tel qu’il est tracé.
+P09. Le premier nom Ext est repassé. Les traverses du E restent visibles. Le petit groupe avant le F admet un X avec séparateur ou un A remplacé. Les deux possibilités sont marquées au premier argument.
+P27. Bien que la fiche annonce une note absente, le texte de base réserve déjà sa place au-dessus du théorème. La note oblique est transcrite une seule fois.
+Le pointage final demandé avec FEEDBACK et la règle de sauvegarde toutes les 45 minutes peuvent se contredire. Une archive de pointage est créée uniquement si une échéance de 45 minutes est atteinte. L’archive finale rassemble toutes les pages.

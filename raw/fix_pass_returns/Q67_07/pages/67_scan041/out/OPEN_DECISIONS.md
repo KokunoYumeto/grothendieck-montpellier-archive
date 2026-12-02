@@ -1,0 +1,5 @@
+Repeated sign, G02. The word before conformes has a crossed t, tiny o and one flat m, as X01_c01 shows. The long descenders of invariante's neighbour métrique and of géodésique show how far below the line his unabridged words can reach. There is no p, h or second i group for morphismes. I retained autom.
+P06–P08. The cancellations each received one close-up. The standing alors and la and the raised il y en a remain clear. I kept doubts on the overwritten words only.
+P16. A separate bar over a hooked lower m is visible above the strike through De même. On scan 39 G05 the comparator has two flat lines. I retained distinct transcriptions for these distinct forms. The word above has a descending f; expansion of the cancelled fragment would require letters the line has obscured.
+P11. The underline starts beyond the p descender and ends at the s. It marks the monosyllabic negation pas.
+P03. Comparison with the two singular forms on scan 42 shows the same two successive i strokes. I removed the hyphen and kept the number open: scan 41 has an additional shallow turn at the end, but a compressed singular also fits.

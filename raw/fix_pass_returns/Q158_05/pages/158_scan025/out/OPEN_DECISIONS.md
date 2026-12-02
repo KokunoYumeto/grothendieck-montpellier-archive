@@ -1,0 +1,4 @@
+The two stages of the crossed example use small vertical waves between stacked expressions. They recur above both f and 1 with no question-mark dot. The standard LaTeX \wr renders that vertical shape here. It denotes the rotated equivalence sign in this transcription.
+The thin diagonal pen lines cancel fields of the upside-down printed letterhead. The ministry title and the date line are bracketed by the sweep but have no stroke through their type. The other fields are retained with the cancellation that actually crosses them.
+The margin locator gives the whole page. Its first close-up verifies the circled C, which already stands in the body. Comparison of the lettered note with the three bottom formulas locates the proposed duplicate. They are transcribed once at their actual positions.
+P15_c02 isolates the adjacent standing « δ est surjectif ». The letter has no subscript. The flag distinguishes the monoid map named at the top from its group extension.

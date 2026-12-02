@@ -1,0 +1,2 @@
+P10. Two diagonals form X within the bowed D. A doubled upright, a cancellation of D and a correction of X to D were considered. The right-hand X supplies both diagonals and later terms consistently use D(H). The two letters are therefore recorded as an overwritten X and a standing D; their physical order alone is unclear.
+P21. One continuous dash and two separate dashes carry the ellipsis in the subgroup description. The written strokes are retained. The hat is centred on the sigma before its subscript.

@@ -1,0 +1,4 @@
+M01 and M02 clip the oblique notes. I located all three on page.jpg and read the complete tool-cut crops at their original scale, also turning the same pixels to the writing angle. The final note needed overlapping enlarged views.
+P08, P21, P27 and P31 preserve uncertainty beneath cancellation. At P23 the diagonal note crosses the words introducing {0}. At P34 the final inflection is unresolved. At P36 the word following the quoted phrase is less clear than the phrase itself.
+P18 and P33 preserve the visible indices. In the first range the left upright has a cap and foot like capital I; the separate dot of the final lower-case i is visible in P33_c02.
+For the product map P19 the independent second stroke of the source letter matches the sphere at P17. The simple S later inside φ(S) has a single curved stroke. X01 is the first mathematical close-up for this extra correction.

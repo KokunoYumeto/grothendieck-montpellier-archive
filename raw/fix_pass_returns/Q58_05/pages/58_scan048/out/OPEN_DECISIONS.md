@@ -1,0 +1,2 @@
+The small P23 subscript has two unequal loops. A lowercase phi and a cursive p remain possible. The marginal letters stay beside the bottom row where they are written.
+The estimated loci of P20–P22 overlap in the question text. I attached the first cancellation to P20 and the cancelled est after t to P22, matching the actual replacement spans. The first X01 crop verified the dimension bound already given; the second shows the changed phrase.

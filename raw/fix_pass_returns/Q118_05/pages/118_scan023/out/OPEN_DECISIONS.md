@@ -1,0 +1,3 @@
+P12. The check over the middle C is separate from the incoming arrowhead. The short high stroke following sigma opens the argument, and the top horizontal belongs to sigma. P19 has the same angular letter followed by the same opening curve. The three bracketed arrows are set inside brackets to retain their extent.
+P14–P15. The struck curves immediately flanking Z match an opening and a closing parenthesis. They are retained in the two canceled stretches of the former expression.
+P25. M02 contains the right note, whose text already stands in P24. The listed competing readings for P25 belong to the diagonal left note. Its own close-ups use G02. The faint stroke within pourtant may cancel part of the word.

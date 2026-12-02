@@ -1,0 +1,4 @@
+P01 et P02. Le point du premier a est visible. L'encre du coefficient suivant n'en porte aucun. La notation conserve cette différence sans attribuer au point un sens différentiel.
+P04 et X01. Le premier examen d'un supplément portait sur l'exposant de ay dans P(y). Son petit crochet descendant est aussi employé pour le 2 de by sur la première ligne. Le 2 de la lecture commune est conservé. Le seul supplément retenu, se rappelant, est examiné dans X01_c02.
+P20 et P21. Une seule glose oblique accompagne le trait de marge. Elle est établie en P20. La seconde proposition créerait une répétition de la même encre.
+Checkpoint de série. L'audit voyait encore 124 secondes avant l'échéance de 45 minutes. À la vérification suivante, elle était passée d'environ cinq minutes. Le premier checkpoint est sauvegardé dès ce constat, sous son numéro réel, avant la clôture de la série.

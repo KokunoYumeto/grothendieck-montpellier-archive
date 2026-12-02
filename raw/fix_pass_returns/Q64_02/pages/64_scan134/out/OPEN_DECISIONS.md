@@ -1,0 +1,4 @@
+The upright above the first diagram is separate from L and its index. I retained the packet's figure for it. In that diagram the top line has no distinct arrowhead; its mathematical role follows from the element map on the next line. In the later diagram the element arrow visibly lacks the initial bar.
+P06 and P07 distinguish the relatively long strokes of rang and corang from the short rank abbreviation at the start of the paragraph. The cancellation at P06 remains uncertain.
+The formula at P14 and the abbreviation il f. et s. que lie in different script spans. The extra row restores the latter at its own position. The second cancelled fragment remains uncertain after its single close-up.
+The handwritten subscript at P15 and the cramped qualifier in P21 remain marked. The prime after the second omega in P21 is separate from the comma.

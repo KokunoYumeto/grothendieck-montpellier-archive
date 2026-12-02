@@ -1,0 +1,4 @@
+The scan has two columns. I followed the left-hand type A and B calculations before returning to the upper right for C and D. The oblique boundaries and insertion leaders were traced across both columns.
+The shared shape of the set initial in scans 96 and 97 is particularly clear at P23 and P38. The roots have short curled epsilon bodies, while coordinate xi continues below the baseline.
+X01 tested whether the quantifier before the moving-block condition was crossed. The enlarged strokes belong to the letters, so this produced no extra correction. X02_c01 is the close-up of the sole resulting extra, P38. Its evidence is cited by name in that row.
+P33's circled block-size note lies by the unit coordinate, beyond the closing parenthesis. Its circle and the underbrace under the zero run are separate strokes.

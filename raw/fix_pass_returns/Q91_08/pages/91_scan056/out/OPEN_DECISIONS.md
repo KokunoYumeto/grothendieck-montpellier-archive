@@ -1,0 +1,3 @@
+The long cancellation extends across the paragraph about the functor. The short stroke through fini and the leader around the later inserted finis have separate functions inside that cancellation. P13_c03 shows the two curving sides join beneath finis and point into the line.
+The barred letter in the opening phrase and in the marginal note at P15 uses the same convention. Its upper stroke is straight and the lower stroke bends. Both have been transcribed as the abbreviation for même.
+The first slanting marginal note has several runs too flat to distinguish. The central words concerning T/S fini have been kept separate from the doubtful wording around them.

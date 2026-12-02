@@ -1,0 +1,2 @@
+P06 has two visible bars and a cancelled start above the first parenthesis. The horizontal cancellation obscures whether the open ring was meant as zero or a tensor sign. I kept it open. The hand-drawn brace starts at π after the minus, but the written expansion underneath includes that minus.
+For P11 and P15 the count and shape of the subscript strokes decide independently of the expected objects. Both discrepancies are flagged. The lower operator at P13 has the same two-lobed body as varpi on scan 146; the sigma on scan 148 has a single loop tucked under its left end.

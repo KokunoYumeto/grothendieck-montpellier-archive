@@ -1,0 +1,5 @@
+The connector of P01 has a very small terminal turn. I read it as the map named in the introductory sentence. The raised α has the loop and exit found on the last two Ω's in the special case.
+At P07 the long sweep runs below the scalar identity and around the unit identity. It does not delimit an algebraic factor. A shorter curl above the last C touches the sweep, which leaves that tilde open.
+In P13 the subscript of F has a very faint interior; A and Λ remain possible. In the last line the tensor ends with the ring symbol Λ alone. The logarithmic identity above supplies the intended element.
+At P27 the older letter and the standing Z share ink. The descending loop matches the Z on scan 171. The domain of the cycle map also favors taking Z as the later letter.
+The final-call instruction mentions a checkpoint alongside series_done.py. The explicit timing rule allows checkpoints only at 45-minute intervals. I saved checkpoint 01 at 45 minutes and applied the same timing rule at final packaging.

@@ -1,0 +1,3 @@
+P03. The alternatives omit or name the dark cluster above δ₁. Its presence is certain. I kept an uncertain star in that position, because neither the pen path nor the formula identifies the mark conclusively.
+P03. The two early degree headings have lines beneath their degrees. In the general row the line stops at the start of rn, and the long broken stroke above the final row belongs to the continuation marks.
+Checkpoint timing. The feedback paragraph names the checkpoint script in the final call, and the checkpoint section limits saves to 45-minute intervals. The final call will run the checkpoint script if an interval has elapsed; if the run finishes earlier, only the complete series ZIP will be issued.

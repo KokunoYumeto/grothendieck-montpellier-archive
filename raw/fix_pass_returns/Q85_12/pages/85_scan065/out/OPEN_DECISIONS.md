@@ -1,0 +1,5 @@
+The lower working is upside down relative to the main text. I turned the packet pictures through 180 degrees in memory at their saved pixel dimensions. No new view of the scan was cut for that change of orientation.
+P01. The right branch puts couples and the first part of pythagoriciens above the cancellation. I marked this span with the insertion macro and joined the two parts of the word across the manuscript line break.
+P06, P11 and P17. Both interpretations of the overwritten coefficient sign conflict with one of the later conditions. I retained the local uncertainty at P06, the clear minus at P11 and the unsigned 2 at P17.
+P07. The older kappa survives under the darker lambda and shares its i. The deletion macro records the superseded letter; there is no separate cross-out stroke.
+P18–P23. The upright reading order of the inverted sketch puts both upper D labels at P20, the primed singleton at P21 and the linked labels at P22. The decision rows identify each supporting close-up by its actual filename.

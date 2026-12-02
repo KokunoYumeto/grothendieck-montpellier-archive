@@ -1,0 +1,4 @@
+I reserved X01 for the possible change from « tels » to « tel ». The end turns back, unlike the rightward exit of « tel » on scan 4, so I retained the original ending and flagged the agreement. The second candidate, P16, is the sole extra row. Its evidence is recorded under P16_c01 and the already allocated X02_c01.
+The two M's in (iii) and (iv) have the same scratched roof. I used the cancelled-hat notation already present on scan 3 at both places. The adjacent hats on A remain clear.
+The supplied P10 double-rule reading uses the standard TeX command \nobreak to keep its rules together. I retained that command.
+Comparing the already cut P18 with the barred m on scan 6 showed the shallow returning hook in the lower stroke here as well. I use the same abbreviated même, with medium confidence at P18.

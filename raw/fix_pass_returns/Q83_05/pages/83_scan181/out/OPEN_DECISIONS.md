@@ -1,0 +1,4 @@
+P02. A second letter lies under the target E. Only a descending stroke and a rising return can be assigned to it independent of the three bars and upright of E. V and U remain possible.
+P09 and P10. The alternatives attach the parallel ticks to the lower letters. Both pairs stand between the rows, while a distinct, lower prime follows only the second L. The two vertical equalities and that one prime are represented separately. The unprimed inverse in P14 agrees.
+P12. The first letters of the struck quotient are heavily covered; the base's doubt is retained. The change from de to d' immediately before it is separately visible.
+P07. The lettered reading joins items 1 and 2 into one paragraph when applied. The same words and numeral are set with the standard LaTeX \par so the second item starts separately as in the scan.

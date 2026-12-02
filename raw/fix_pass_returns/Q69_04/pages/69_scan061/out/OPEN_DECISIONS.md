@@ -1,0 +1,7 @@
+The inclusion on the first line has a distinct upper arm and a lower return, unlike the short shallow dash between the powersets on scan 60. The two signs are transcribed separately.
+P02. The small final point on the upper line belongs to the abbreviation ass. It is separate from the long lower cancellation.
+P19. The visible ending is feminine singular. It can attach grammatically to la cat., although the distinguished pair specifies an object of that category.
+P24 and P25. The diagonals cross the draft proposition down to its last mapping. Short local cancellations and additions are retained inside that larger deletion. The claimed transitivity and bijections in this cancelled text are not taken as proved.
+P25. In the bibase line both letters have primes, one then two. In the last parenthesis the first letter has no upper-right stroke and the second has only one. The changed names are retained.
+P26 and P27. The large descending pen stroke intersects the upper marginal calculation. It passes to the right of the lower note; the squared line beside NB is a separate bracket. The lower note is retained outside the deletion.
+X01. An extra change to the first delta of the ordered pair was considered. The heavier loop has a descending continuation, but the order or identity of an underlying letter cannot be distinguished. The clear adjacent delta and the author's later pair support retaining the base text.

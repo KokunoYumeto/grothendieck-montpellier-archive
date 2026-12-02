@@ -1,0 +1,3 @@
+The marginal lines under S in (1.6) read fppf before fpqc. Their opening parenthesis is visible; no corresponding close is visible after the third line. The crossed labels remain doubtful within the diagram. A short oblique also crosses the source opening parenthesis.
+At P05 there are several strokes in the initial syllable of principal, but nothing establishes a separate word étale. At P17 a lighter double stem, a bar and a low p remain below a heavy Λ. The earlier finite-field notation is recorded as replaced at this position; the other Λ on the same line is clean.
+The V-like abbreviation in the phrase about finite fibres has a full stop. The expression “type fini” supplies a possible expansion, while the written sign lacks a distinct crossbar.

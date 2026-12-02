@@ -1,0 +1,4 @@
+P02, P03, P08. The sign cancelled after the first phi has a narrow high stem. The cancelled trace subscript has a distinct E-foot and a staggered natural. Before pi the overwritten group has a digit over an N. The scribbles cross different surviving strokes.
+P09. The capped upright in I/U matches I in the projector sum. The boxed D has a curved right side. I kept I/U where it stands and flagged the slip.
+P11/P12. The line locator for P12 led first to the long cancelled formula. Its observed strokes belong with P11. I reassigned them there, and identified the free d'où at the right with P12. The cancelled draft ends at an opening parenthesis.
+P13. A bar on the second psi and a cancellation between lines both fit the overall placement. The short upright and two tiny points emerging from the heavy stroke on P13_c02 favor cancellation; the obliterated character stays doubtful.

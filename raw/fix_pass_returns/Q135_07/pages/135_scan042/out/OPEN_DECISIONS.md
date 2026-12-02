@@ -1,0 +1,1 @@
+The exploratory close-up X01 confirms the typescript’s plural in « champs de Picards ». The existing text already records it. P42 has a rounded index with angular ends. The action points to 1, but the overlaid ink does not distinguish the final index securely.

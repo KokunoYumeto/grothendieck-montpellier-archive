@@ -1,0 +1,3 @@
+The four raised groups at P15, P17 and P19 each have a dark straight cancellation and a remnant of lower ink. The original m remains tentative in each. P22 has a clean gap after its prime. The bars therefore belong to the revisions, not to the surviving algebra symbols.
+At P16 the initial p is retraced, while the l and the final t stand clear. Both offered readings cancel more ink than the close-up shows. Plat sur is retained.
+X01 records the unlisted phrase « A est le spectre d'un corps ». The scan writes A while the sentence treats it as a scheme. Its wording is preserved and the type discrepancy is flagged.

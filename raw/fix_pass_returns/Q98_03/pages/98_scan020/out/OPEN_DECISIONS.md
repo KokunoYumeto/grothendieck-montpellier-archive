@@ -1,0 +1,4 @@
+P03 runs across the lines of the definition. The word définition points to its equality. A separate underbrace ties the longer annotation to its arguments. I kept the packet's separate insertion for both labels. The overlaid prefix in the second label remains doubtful.
+The lower stroke at P05 covers earlier writing, with the replacement above. I kept the base's doubt about the struck word. At P12 the old and new coefficient letters share the same position, with Φ still visible inside the darker A on both occasions.
+I used the two closed B and A labels in the last paragraph to identify the circled reference attached to the boxed formula. The two facing open curves around a formula argument are separate strokes.
+P14 has a dot and a horizontal trace before the last point. They may form ou introducing the following reformulation, or belong to an ellipsis. Both readings are recorded.

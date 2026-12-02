@@ -1,0 +1,2 @@
+The formula stretch P01 already lies between math delimiters after the theorem heading. I placed the degree reading inside those delimiters, leaving the adjacent prose and heading intact. P15 similarly follows the already printed congruence.
+The two occurrences of the group symbol have different pen joins. At the theorem the crossbar breaks before the middle upright. In the later remark the line joins the two stems. Both have a shorter final peaked stroke, read as the degree with support from the torsor classification.

@@ -1,0 +1,4 @@
+P07's listed position precedes “on peut supposer”. The leader comes down after “supposer”. I carried the preceding baseline words into the P07 reading and removed their duplicate with X01. This puts the addition at the notch and keeps the sentence in one paragraph. X02 changes the separate Z outside P09's span.
+X03 identifies the parenthesized star in “les deux mbs de (*)”, with the same referent as on scan 58. X04 confirms the surviving word ouvert beside j, so that comparison needs no extra row.
+The upper bound is plausible in P05 but the first stroke of the disputed word descends. Both the compressed général and the proposed haut are recorded.
+The cohomological-dimension sentence is unfinished as it stands. Its two large cancellation strokes cover the later two-line caveat. They do not run through the whole preceding phrase.

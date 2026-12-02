@@ -1,0 +1,2 @@
+P01. The first arrow ends in a thickened upturn much like the second. The third arrow has a longer head. Read all three as maps of tuples. The first two substitutions fix the composition convention; the last written subscript conflicts with its image under that convention. Preserved the upright 1 and recorded the matching product separately.
+Checkpoints. The final-call instruction mentions the checkpoint script, while the timed rule permits a checkpoint only at 45-minute intervals. Apply the elapsed-time test in the final call and save a checkpoint only if due.

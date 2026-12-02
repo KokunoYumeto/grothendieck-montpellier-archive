@@ -1,0 +1,4 @@
+The formal F has a separate, left-drooping cap and a bent, crossed stem. I use fraktur for that recurrent form and plain F for the algebraic sheaf. The alphabet assignment is less certain than the primes.
+The two M01 rows originally pointed to the same picture. After matching their texts, P43 denotes the upper note and P44 the lower; the corresponding close-ups of each inscription confirm the assignment. Rotating the upper note without rescaling shows the bar covers the prime.
+P34 lies inside a fixed underline in the base. The one bar on the page stands over the next line's indexed point. I emptied that underline and carried the standing word “soit” at the start of P35 so the bar is printed only once.
+P19 combines a long cancelled draft and several distinct formulas. Its wide locating cut did not enlarge the first bound. P19_c02 enlarges the separate final bound and shows the intervening cancellation. The obscured words and the short extra stroke remain marked.

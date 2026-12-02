@@ -1,0 +1,2 @@
+P14 repeats the top correction already attached by its leader at P01. P15 is a second proposed transcription of the question mark already at P12. Each inscription is given once. The unaided margin inventory had also identified folio 3. P15_c01 gives the location of the actual question after the options identified it.
+The two adjacent underline commands preserve the pencil lift inside the phrase « localités analytiques ». The marginal « faux » is reported where its leader ends, without deciding the mathematical objection.

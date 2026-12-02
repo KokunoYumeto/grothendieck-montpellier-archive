@@ -1,0 +1,3 @@
+P05/P06/P13/P15. I used the musical natural for the mark with staggered stems and two crosspieces. The free loop at the left of the first occurrence contracts in the raised versions. They occur in the same position relative to the representation class.
+P12. The two separated strokes match the barred m of the cheat sheet. In X01_c01 the previous word is more contracted than the other des but still ends in a descending hook. The phrase would ordinarily be de même. The contraction does not establish a separate correction to the preceding word, so I retained des and flagged the sequence.
+P15. The first letters of the connective are partly overwritten inside the cancelled paragraph. The surviving crossed letter favors de sorte, but I retained et donc as an alternative.

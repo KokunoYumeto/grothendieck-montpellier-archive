@@ -1,0 +1,2 @@
+P05. The input of the element arrow has a heavy upper loop and a smaller lower loop. They touch. The close-up supports a retraced input, but does not isolate a second legible variable. The transcription keeps one x.
+P22–P23. The two places divide a single lower underline. It starts beneath the old prefix bi and continues to the end of quadratique. The old prefix carries its share of the underline inside the cancellation. The raised quasi carries its own insertion leader.

@@ -1,0 +1,4 @@
+The first word completes the relative clause about three of the four a_i on scan 6. The four cyclic representatives there give precisely the first three rows used here.
+At P03 the cancelled word has too little surviving ink to improve “les”. At P06 the zigzag traverses M, the lowered four and the two strokes of the relation. I kept an ordinary M here because the horizontal bars of the standing M later on the page are absent.
+The two X01 close-ups cover the five unlabelled sketches below the band. Their endpoints, diagonals, heavy segments and extensions agree with the existing drawing. They prompted no extra row.
+The feedback instruction groups both series scripts in a single call, while the checkpoint rule expressly permits a checkpoint only at 45 minutes of work. The series checkpoint script always writes a ZIP when called. I used elapsed time as the condition for running it in the final call.

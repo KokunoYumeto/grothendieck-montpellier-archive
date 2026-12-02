@@ -1,0 +1,5 @@
+The hooked Frobenius letter on G02 and G04 has two strokes along its stem. The thinner G03 instance shows a returning hook and the same crossbar. I used the packet's lowercase \(f\) for this hand. The section symbols \(f_i\) have a wider bottom loop. The opening sheaf letter has a closed oval retraced on an angular form. The target lambda has no oval.
+P03 has a compact parenthetic between the second mention of the fibre and « régulier ». « but » suits the regular target compared with the source, but the small strokes also admit « abst ». The following straight stroke above a wavy m gives the author's abbreviation for « même ».
+P05 leaves a dark f-shaped start before « fait ». Its crossing can be cancellation or retracing. P08 preserves the first reading's uncertainty inside the struck superscript.
+At P23 the two diagonals end in a loop resembling part of a barred omega. I retained the legible struck Tr because I could not separate a second letter from the return stroke.
+At P24 the detached point above the first e is rendered as an acute, by comparison with the accent of « équivaut ».

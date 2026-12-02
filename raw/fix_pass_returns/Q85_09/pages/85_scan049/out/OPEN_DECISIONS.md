@@ -1,0 +1,2 @@
+P20. The elevated group could initially be mistaken for an exponent op. Its short cross-stroke, placement at the comma and comparison with two forms of et favour an inserted conjunction.
+P28 and P31. The same two-lobed sign names the centralizer both times. Its function excludes a numeral but does not settle a typographic distinction between a fraktur Z and a handwritten Z. The page uses the same ordering for both doubts.

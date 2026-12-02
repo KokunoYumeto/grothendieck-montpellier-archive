@@ -1,0 +1,3 @@
+The heavy display f repeats the loop-and-foot construction of the lighter f in the theorem. The much straighter, top-barred category F in the cascade paragraph is distinct. The single G in the essential-image clause has its usual turned foot, followed by the hyphen; the subscript visible in the displayed target is absent there.
+At the extra upright in the first table row, a numeral and a capital letter have the same silhouette. The role of the set excludes a general cardinality-one interpretation, but does not identify a named set I. I leave the reading open.
+The low approach to the minus in the first group index of the last list is joined at its left end. I keep n−1 and the following unqualified n, and flag the order.

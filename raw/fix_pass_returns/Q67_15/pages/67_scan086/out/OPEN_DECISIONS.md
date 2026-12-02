@@ -1,0 +1,4 @@
+I viewed the supplied M01 at its saved size and turned the whole picture to align its slanting handwriting, keeping its original scale and full edges. This separates the margin from body text passing across its lines; no additional scan region was cut.
+The long line beginning b) repeats the words les sous-groupes above it. I retained the visible rule. In contrast, the horizontal connectors of the top diagram have identifiable arrowheads.
+G05/G06 have a short autom. before orientés, with no second series of ascenders or descender for -morphismes. The larger capital group sign at P02 is distinguished from that abbreviation by the raised plus and its argument.
+In P31 the separate final prime remains visible at two scales. The check of the equation is recorded separately from the transcription.

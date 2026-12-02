@@ -1,0 +1,2 @@
+The numbered headings and reference superimpose a handwritten 4 on the earlier 3. The alternatives give one layer each. I retained both digits with the deletion and insertion macros and left their shared printed point outside them. The same convention applies to comparable overtyped digits throughout the packet.
+P05 has competing typewriter impressions in two positions. Both word orders leave a duplication. I recorded the ordering as open and flagged the duplication.

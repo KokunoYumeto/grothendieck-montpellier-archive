@@ -1,0 +1,1 @@
+P05 and the final line spell the adjective differently. The first o after g carries a circumflex in P05_c01; X01_c01, cut to check the unlisted occurrence at the foot of the text, shows that its o is unaccented. Both spellings are preserved, so no extra.tsv change was needed.

@@ -1,0 +1,5 @@
+There is one upper-left diagram. P10 supplies its complete tikz-cd rendering. A second marginal description at P41 would transcribe the same ink twice.
+The lower stroke of the manuscript's abbreviation in « la même chose » has a slight initial dip under the separate bar. I used \overline{\mathrm m} to keep the abbreviation.
+The two strokes for the jet orders differ: the first has a terminal hook like the superscript n of the finite-order principal parts. The longer parenthetical stroke has no such hook or double loop. The second order is left as a dash.
+The prefix at P27 has a raised accent. The dots and short strokes at P13 and P37 sit on the baseline. The three readings follow these local differences.
+At P16, reading A already includes là, but the generated base span stopped after the verb. The adjacent two-letter word had no unique unlisted anchor. apply.py rejected a contextual extra row because it overlapped P16 and directed me to decide it in the listed row. I extended only that generated base span through « la » and included the accent in P16. The sealed base and the packet scripts retain their original contents.

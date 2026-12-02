@@ -1,0 +1,6 @@
+P01. The cancellation across the display and the local blot are distinct. The prefix could be A or an unreadable erased start. Its tentative reading is kept inside the inner deletion. The following Pf is underlined as a unit.
+P05. The footed loop agrees with the other occurrences of Φ, including the one to the left of D₀. Reading D here would explain “minimal elements” more readily. The edition keeps the repeated form and flags the phrase.
+P17. The looped label could be a retraced a or a b revised to a. The taller underlying stem and the sequence after the deleted a) favour a revision.
+P21–P22. The beside-the-line pointer glosses the witness to nonemptiness. The surviving V and the descenders of the gloss can be distinguished from the cancellations. The doubt is localized to the marks still in question.
+P27–P31. The generic locations on page.jpg do not identify which margin is meant. After aligning the alternatives, the three-level equality belongs at P27, the note on réunion at P30, and the isolated question mark at P28. Repeating it at P31 would count the same stroke twice.
+Checkpoints. The packet prescribes a 45-minute cadence and a final invocation alongside FEEDBACK.md. The final series invocation is aligned with the first 45-minute checkpoint so that both requirements are met.

@@ -1,0 +1,3 @@
+The margin candidate coincides with the sole formula label in G03. I kept it once, at the display. The isolated 83 is the foliation already recorded at the head of the transcription.
+The range after the double-struck R is written on one raised level. The grouping as a family of positive reals explains it, but there are no separate ink parentheses. The scan edge obscures the last prime count.
+P01 combines the entire brace into one row. Local doubt marks retain the uncertain struck fragment, retracing and clipped exponent while leaving the legible material usable. The label at P04 and P09 has the same crossed loop. Its stronger detached closing stroke beside the diagram is retained there.

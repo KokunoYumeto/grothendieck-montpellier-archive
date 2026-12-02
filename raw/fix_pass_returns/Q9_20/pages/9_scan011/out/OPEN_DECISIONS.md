@@ -1,0 +1,2 @@
+P37. The blind margin search found the folio 10. The lettered alternative concerns the line above “discrète”. Its leader attaches it at P04. Keep that insertion once and retain the folio in the existing page-number macro.
+P05, P13, P23 and P29. Blue overtyping or a black pen stroke obscures part of the underlying draft. Keep the first reading’s doubt on letters that one close-up does not recover. The word “importe” at the outer right of P05 can be read through the stroke.

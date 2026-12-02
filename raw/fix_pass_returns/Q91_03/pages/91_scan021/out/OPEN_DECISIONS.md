@@ -1,0 +1,2 @@
+P15 starts after a preposition already present in the base text. The extra row changes that preposition to du, and P15 supplies dit quotient. Together they reproduce the three handwritten groups without doubling the article.
+For P19 the two paths through the main letter and the raised fleck permit either an overwritten xi with a cancelled superscript or a primed eta. The preceding unprimed eta favours the first reading, but the overwriting conceals the number of cancelled strokes.

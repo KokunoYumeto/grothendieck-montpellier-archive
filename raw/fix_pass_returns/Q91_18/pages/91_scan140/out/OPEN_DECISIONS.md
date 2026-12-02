@@ -1,0 +1,3 @@
+The two strings of separated marks in G01 are ellipses. G02 instead has one continuous dash in the argument list and another between the first and last powered factors, like scan 138. Both are manuscript continuations.
+The point above the j in the linear term is short and stands left of the subscript's stem. The prime on the low g in G05 stands to the right of the letter. The mark after b is fainter and of less certain function than either.
+The bottom lines are working calculations. I retained the isolated starts, the dotted addition signs, the ordinary plus signs in the g formulas and the terminal equals sign. In P06 the darkened initial can read g although the transformation subscript looks like f.

@@ -1,0 +1,3 @@
+The degree marks at P01, P02 and P14 are compact single points and have the same function in each of the six positions. The difference between \bullet and \cdot gives no distinct mathematical reading here. The transcription uses the existing display convention \bullet for all six.
+P12. The proposed omission leaves visible ink. The small overwritten group has a detached point. A reading with i is possible, as is a compressed que introducing the list. Neither is secure.
+The terminal point beside the third upright in the reference after « sous la forme » was inspected at X01. Each of the three uprights has a corresponding dot; there is no fourth raised mark to add.

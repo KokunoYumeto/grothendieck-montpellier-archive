@@ -1,0 +1,2 @@
+P10 has writing on two levels. The upper cancelled word reads polaires and the uncancelled single stroke beside it resembles d. The lower cancellation extends through et signifie. I preserve the upper group separately and leave the isolated letter and the flattened lower ending in doubt.
+P11's offered reading includes tant que, but the replaced stretch starts after termes d'un. X02 removes those two words. Keeping them would transcribe the same ink twice.

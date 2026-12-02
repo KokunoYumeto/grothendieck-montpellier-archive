@@ -1,0 +1,2 @@
+At P12 the supplied span begins after X, while its insertion leader reaches the baseline before X. Keeping X there would put the inserted qualifier after its noun symbol. Extra row X04 removes the original X and P12 restores it with its comma after the raised words. The inserted wording stays open.
+At P24 the surviving il falls between two cancellation strokes. The passage is an abandoned calculation; the transcription marks only the runs that have ink through them. The algebraic problem in its final equality is recorded separately.

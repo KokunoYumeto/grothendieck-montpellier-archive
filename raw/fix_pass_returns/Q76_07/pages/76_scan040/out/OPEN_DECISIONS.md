@@ -1,0 +1,3 @@
+For the repeated sigma question I compared the clear signs before each comma with the next strokes. In the third row the two bowls share one upper stroke and one surviving index. In the last row the short pen start stands separately from both neighboring signs. Its natural reading is a cancelled start of sigma, but the blot does not resolve its shape.
+The first functor label has its bowl on the left of the descending stem. The two labels for the functor on group sets have a right-hand loop with a short left projection. I preserve that distinction and leave the latter name open in both occurrences.
+The NB is attached to the top row of the theorem in the manuscript. A second marginal transcription would duplicate the same ink. The separate low check mark is retained.

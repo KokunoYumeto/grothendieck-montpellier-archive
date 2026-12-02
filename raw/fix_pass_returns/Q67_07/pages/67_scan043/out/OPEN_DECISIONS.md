@@ -1,0 +1,5 @@
+P04. The manuscript X in the inserted phrase has inward-curved sides, a waist stroke and an extra parallel return. It matches the fixed-locus letter in scan 42 G02. The X after sur in this scan's G04 has two straight crossing strokes and denotes the quotient. I used the same script alphabet for the double on both scans.
+P04 and P07. Both insertions have leaders that curve back at the right. Their tips are continuous with the lines. I transcribed the inserted words and left the continuous tips as part of the insertion mark.
+P10. The cancellation has one identifiable C-like contour. I kept the doubt on its identity after the single close-up.
+P11 and P12. Both occurrences have three vertical stems in H and an independent overbar. The definition uses the single handwritten imaginary-part sign.
+Checkpoints. The packet names both scripts in its final feedback instruction and explicitly restricts checkpoint ZIPs to 45-minute intervals. I apply the interval to checkpoint creation and use the series final ZIP for delivery when completion falls between intervals.

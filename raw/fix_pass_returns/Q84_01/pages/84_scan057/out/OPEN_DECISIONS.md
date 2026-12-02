@@ -1,0 +1,2 @@
+P18. The two lettered readings cover different lines. I kept the quotient at this location, retained the earlier doubts beneath the hatching, and attached xy to the polarization indicated by the line beginning below the sum. The separate fiber formula stays in the margin.
+P25. The small inclusion and Γ X′ can be followed separately from the leader. I retained the Γ(P₁) on the baseline and placed the addition just before it.

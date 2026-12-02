@@ -1,0 +1,3 @@
+The three fraction forms before local are written with a solidus. The first is retraced but has the same upper and lower digits as the clearer second and third instances. I retained the packet's 1/2 notation.
+P06 and P07 each have an earlier cancelled label or word. I retained the existing doubt readings where the one close-up of the cancellation left their interior strokes indistinct.
+X01_c01 shows a small angled mark after the second distincts. It could be a raised word-ending or a placement mark. The word already has its plural in the base, and the mark does not establish a different reading, so I made no extra edit.

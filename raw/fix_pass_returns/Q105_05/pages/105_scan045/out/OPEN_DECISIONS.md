@@ -1,0 +1,3 @@
+At P11 the page has ces followed immediately by étant. I kept the interrupted phrase and flagged the missing noun.
+At the second base arrow of the agreed P13, X01_c01 shows a small hooked group above the zero, clear of the line above. A cancelled prime and a correction over an earlier label are both possible. The rule for extra rows requires a plain reading, so the transcription keeps the standing i with its lower zero and this note records the additional trace.
+At P20 the choices split the exponent dots, the alphabet of D, and the mark after the middle value. I combined the visible features. The two uprights and the return from the D bowl differ from the separate underline under Psi on this page.

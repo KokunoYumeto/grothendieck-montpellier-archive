@@ -1,0 +1,2 @@
+P12 lies between a projection displayed above and « fixé » below. The blue strokes can cover a short word or an abandoned start of the projection. Their placement and the underlying letters are too faint to move the cancellation confidently. The edition retains the first reading's doubtful struck word.
+P14 has a blunt pen-end on the middle shaft and two unmistakable heads on the last. The isomorphism and the thickened right end support a right arrow in the middle.

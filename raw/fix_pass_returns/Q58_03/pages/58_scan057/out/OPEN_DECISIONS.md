@@ -1,0 +1,4 @@
+Les deux quantificateurs sans signe d'appartenance n'ont pas de place numérotée. La transcription conserve les blancs du texte de départ; les repères de flags.tsv sont ceux de la ligne et de la clause. Aucun signe d'ordre n'est visible devant 2 non plus.
+P12. Les deux frappes après X sont basses et à la même hauteur. J'ai donc placé le caractère surfrappé dans l'indice; sa forme antérieure reste douteuse.
+P16 et P17. Les variantes recouvrent différemment trois expressions. J'ai gardé une occurrence de chacune. Les deux traits verticaux sur une barre basse sont le signe de coproduit du manuscrit.
+P18 et P19. La variante en prose décrit les deux dessins à la place d'une de leurs légendes. Les figures en traits de l'édition permettent d'inscrire chaque légende à sa position sans dédoubler les dessins.

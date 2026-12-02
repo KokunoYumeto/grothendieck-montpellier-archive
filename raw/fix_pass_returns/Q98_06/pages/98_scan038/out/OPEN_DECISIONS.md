@@ -1,0 +1,3 @@
+The alternative readings at P07 and P08 partly cover both displays. The two handwritten lines each enter once. The middle stroke lists intervening arguments in all four Tor expressions. P07 has a pen drop before the final F; P08 has only the level stroke there. P13 and P14 have commas on both sides.
+At P12 the short barred m is represented by \(\overline{\mathrm m}\) as in CS09. The next word is strongly contracted. Its b and dotted i survive, and the spectral sequences sharing an aboutissement explain its flat ending. P11 keeps the earlier doubts beneath the cancellation after its single look.
+At P13 the heavy S and S′ lie over earlier strokes. The overwritten forms cannot be isolated with confidence. The tensor between the parenthesis and comma is visibly canceled.

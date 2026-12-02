@@ -1,0 +1,4 @@
+P02 has two different ends on the right diagonal. The Γ end has a conspicuous head, while a short darker barb returns from the P₃ end. Both have been retained. The reverse head alone does not specify a chosen inverse.
+P03 has two long strokes crossing in empty space after P₁. A separate \times preserves the cross without introducing a third line through it.
+P08 and P10 differ physically. In the table the superscripts have an angular body or loop, while at the bottom each right τ has one free tick before the inverse. The product formula fixes the sides of the translations but cannot name every reworked superscript.
+The final-call instruction mentions the checkpoint script, while the timing instruction permits checkpoints only at 45-minute intervals. The final call tests the deadline and runs the checkpoint script if it is due. The series final is always saved.

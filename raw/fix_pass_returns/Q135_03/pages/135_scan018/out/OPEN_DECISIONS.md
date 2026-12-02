@@ -1,0 +1,2 @@
+At P14 and P15 one alternative repeats the whole local-isomorphism condition in two places. G04 shows a single such condition. The isolated loop is recorded at P14 and the complete relation, including the prime, at P15.
+The script P has a broad lower loop independent of its top bowl in X01 and X02. Plain P in objet P and in the tensor factors has a straight stem. The compact arguments inside parentheses are transcribed as in the base wherever the ink gives no independent lower loop.

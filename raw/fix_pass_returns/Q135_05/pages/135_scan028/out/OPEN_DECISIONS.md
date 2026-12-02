@@ -1,0 +1,2 @@
+The unlisted sign in the degree of the underlying champs could be a hurried plus or a minus. X01_c01 shows a horizontal stroke thickened at its right end; the plus on the same line group has a distinct descending cross-stroke in X01_c02. I retained the base's minus. The passage to the underlying degree also favours it.
+In the section comparison, the lower horizontal ends in a downward head. I used the standard \xrightarrow with the visible wave and parenthesized degree above it to preserve the direction.

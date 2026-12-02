@@ -1,0 +1,3 @@
+The unlocalized margin row and the striking row overlapped two features. P13_c01 identifies the foliation already given at the foot of the transcription. P04_c01 shows the upper-right cancelled marginal phrase. The independent seen rows retain their first localization. The answers assign the phrase to P13 and the underline in G01 to P04.
+In P07 the large comparison spans several clauses. I retained the visible two closing arcs before the next equals sign and the unfinished struck line. The parenthesis missing in the standing calculation is flagged.
+In P11 the old letter is largely obscured. I retained the base's single doubtful G after the permitted look. The close-up establishes the overwritten position and the raised replacement.

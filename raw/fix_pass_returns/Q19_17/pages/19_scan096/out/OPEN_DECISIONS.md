@@ -1,0 +1,4 @@
+At P03 the left-hand cancellation is outside G02. Its close-up from page.jpg fixes its position. The following et begins a new paragraph, expressed with the standard LaTeX command \par in the single-line TSV cell.
+At P08 the thin B and thick script E share strokes. The denominator and the later uncorrected numerator supply both forms. The deletion macro records the superseded B, without adding a separate crossing line.
+The heading at P01 has no raised ring at B. I kept its unmarked base and recorded the variance difficulty in flags.tsv.
+The final-call instruction mentions the checkpoint script, while the timing instruction permits a checkpoint only at 45-minute intervals. I apply the interval to checkpoint creation, including the final call. The final ZIP records the completed run when the interval has not yet elapsed.

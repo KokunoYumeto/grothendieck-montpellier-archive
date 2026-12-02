@@ -1,0 +1,4 @@
+P36 and P37 share a printed bottom-left locator. The note beginning Lemme is actually higher in the left margin, and the second note is next to the cohomology calculation. Their opening verbs have matching pairs of descenders. The independent vertical line beside the first note is already represented by the figure in the page.
+The whole-word underlines in the first reading of linéaire and définie were checked against both ends of each separate line. The first ends before r; the second starts after the f and its following i.
+The dry flat strokes at P30, P31 and P33 leave m possible as well as n. The limit index itself at P34 is less compressed, and the bound occurrence in U(n) refers to it.
+The closing bracket after aussi has a left-facing foot. No clear separate opening square bracket is visible before the preceding argument. P27 remains doubtful: the ink does not establish a more specific surjectivity statement on invariants.

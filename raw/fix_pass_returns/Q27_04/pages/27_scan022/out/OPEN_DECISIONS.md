@@ -1,0 +1,6 @@
+Compare G03's crossed equality, G05's framed margin and G05's second remark. The capital in the headings has a bar and an angular central V (Même si). The unbarred hand has two pointed minims in the normalizer $\mathfrak n$ and three in $\mathfrak m_a$. The distinction is visible even in the crossed equality. The central diagram has hatching over the corresponding joins and remains partly open.
+P05 shares a single initial l between congested strokes. The existing cancellation notation records the earlier article before the standing la; there is no second isolated l visible.
+P10 retains the f-like final descender. The dotted interior also admits an abbreviated reference to infra. P17's hatching belongs to the deletion, including the matrix.
+P24 is one multi-line listed margin. Its unique before excerpt identifies the first corrected equality; after supplies the entire margin as the tool requires.
+P24 retains the original frame spacing register \fboxsep. The macro scanner reports this existing standard LaTeX length because the full margin was rewritten.
+Comparison with 25 P27 gives the same two returning stems in P14. In P14 the page-long cancellation hides any short crossbar. Give abbreviated tt first and leave the universal-sign alternative open.

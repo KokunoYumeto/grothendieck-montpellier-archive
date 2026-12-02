@@ -1,0 +1,3 @@
+P05. The typed word inside the deletion could be read tentatively as Ens or declared illegible. Hatching masks its internal letters even on P05_c01. I kept the prior doubt and the legible replacement (Sets).
+P12/P28. The same handwritten appendix reference can be represented as an insertion before “Your” or as a margin note. P28_c02 shows a single inscription. P12 carries it with the three separator stars. P28 adds no second copy. The pencil 58 at the foot already has its page-number entry.
+Extra row 1. Comparing the five heading pictures revealed a repeated thick tens digit. Here the left arm has a distinct elbow and horizontal join to the right stem. The more open form on scan 61 identifies 4, giving 43.

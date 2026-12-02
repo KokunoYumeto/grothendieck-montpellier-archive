@@ -1,0 +1,4 @@
+P13. Both the reading of a stroke group as ro-i and its reading as ova-ri give a word appropriate to a functor of ordered faces. The round mark favours the former without excluding the latter.
+P16 and P17. The subscript at the first displayed evaluation has the bend and terminal downturn of n. A vertex normally requires Δ₀, but the preceding D has the round zero and the argument has n. The visible doubled left strokes on the two ordinal signs are retained.
+P20. The closing mark is in contact with the right edge, but the scan includes the entire bowed stroke. It could be a closure retraced or partly struck. A bare deletion would lose certain ink.
+P27. There is a second trace in the dark left side of D without a clear white gap. The following D₁ is looped. Both typography readings therefore remain available at the first occurrence.

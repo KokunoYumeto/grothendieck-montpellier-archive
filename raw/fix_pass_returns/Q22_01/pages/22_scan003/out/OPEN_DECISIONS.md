@@ -1,0 +1,2 @@
+The lower marginal question is accompanied by a short independent pencil stroke beside its first line. The figure keeps that stroke and the text together. The upper marginal bracket covers Propositions 4–6. P04_c01 confirms the missing D between the two arrows. The transcription retains the printed term.
+The command check initially parsed words following the TeX line break as macro names. Spaces after the line breaks preserve the note layout and let the checker read them correctly.

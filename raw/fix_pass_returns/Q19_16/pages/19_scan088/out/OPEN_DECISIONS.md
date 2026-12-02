@@ -1,0 +1,3 @@
+The F's in P12, P14 and P15 carry i on the same upright. Printing a separate deleted F would represent a separate striking. The standing text gives i and retains the individually crossed marks at its side. P13 has a separate cancelled F followed by i.
+The parenthesis around P11 is present in the surrounding text and is represented once. The last two marginal lines at P19 continue the slanted note by a drawn leader. G05 supplies them beyond M01.
+At P17 the lower hooked line after « la » and the upper straight line make his abbreviation for « même ». The crossing diagonal continues through the paragraph.

@@ -1,0 +1,4 @@
+P03. I keep the high tick before the target of the arrow. Its neighbour has a loop and broad foot. Φ with its own foot and an underlined ω both fit; the other Φ's on the line favour the former. The long line through orientation continues as the bracket of the next draft. Only the extensive diagonal cancellation is certain there.
+P05/P06. The node anchors of the diagram distinguish the upper label at O from the right-hand label at E. The close-ups show both. I assigned the low upright to the former and the closed zero to the latter.
+P10. The common prefix poly is written once. As on scan 15 a g survives below the corrected èdre, but here a flatter overwritten run continues beyond the g. The suffix of the old word remains doubtful.
+P24. The final curve beyond the second subscript E closes the marginal parenthesis. The full draft is crossed, so the cancellation includes the note.

@@ -1,0 +1,2 @@
+M01 couvre la note Attention et touche les premières lignes du calcul. Le feuillet situe OK à droite de l’adjonction non dérivée, le calcul et son carré au pied du cadre, puis une petite barre avant 105. Les entrées P18–P21 ont été rattachées à ces emplacements. Le caractère de la phrase de localisation reste douteux, alors que le carré étiquette distinctement ses deux flèches horizontales.
+P15 inclut le Cor. souligné qui précède Formule sur la même ligne. Le second Cor, devant le Hom global, est indépendant.

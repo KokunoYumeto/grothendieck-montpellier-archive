@@ -1,0 +1,3 @@
+P01 and P06. The two stems of D separate widely for the vertex group and narrowly for the face group. Each has a visible channel. The D on scan 16 P04 has a filled stem at the available enlargement, so that row records the weight of the stroke.
+P05. The mark above the second o position is a point here. The distinct rounded roof in scan 16 P23 is the reason for keeping the two spellings open here.
+P10. Both permutation signs have a returning inner tongue and an open right side, unlike the inner upright of the indexed G on scans 14–15. In the first cyclic factor the lowered 2 begins directly after the numerator, whereas the second has a separate slash. I keep both physical layouts.

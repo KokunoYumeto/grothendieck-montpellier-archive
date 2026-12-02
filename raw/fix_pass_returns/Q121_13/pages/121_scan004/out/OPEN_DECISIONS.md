@@ -1,0 +1,4 @@
+P01's long lower stroke turns into the text between § 1) and X. A plain heading and a separate underline would lose that destination. P01 carries the section mark before the inserted parenthetical heading, and the second extra row removes its former copy. Together the rows preserve the section mark once.
+The P33 locator suggests an additional note. Its base span already holds the oblique note at the left. The answer replaces that one span. The crop was also turned for reading at its saved scale, with no new cut.
+P18 is a whole cancelled line. A single close-up covers the central and final signs, with the original band supplying the start. Only the surviving label and nonemptiness strokes that remain doubtful carry uncertainty.
+The rightward stroke beside the struck A in P29 belongs to the hatching. P27 instead has a thin upright and oblique arm under the standing Λ. These are different traces in the same coefficient discussion.

@@ -1,0 +1,3 @@
+The close-up of the left margin shows one isolated fleck. Its identity stays open. It is separate from the long vertical rule and the sheet number 17.
+P11 and the later universal property name the intermediate object differently. A transcription using one uniform label would lose the raised correction and the subscript in the display. Each occurrence keeps its written marks.
+The packet asks for the final scripts together and also restricts checkpoints to 45-minute intervals. I apply the interval rule to the final call as well. If a checkpoint is due when the final validation runs, it is saved first. If the run finishes before it is due, only the final ZIP is saved.

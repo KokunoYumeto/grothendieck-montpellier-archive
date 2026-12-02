@@ -1,0 +1,3 @@
+The reference 3.7 in the interline and the cancelled 3.9 have the typewritten digit alone. At the reference to 4.8 and the standing 4.9 a separate blue diagonal and leg are visible. The interlinear 4.10 also retains a darker curved stroke.
+The large P15 comprises successive typewriter cancellations, including two distinct et's, and an overall pen cancellation. I kept its nested layers. Three details of this single merged mathematical row were examined separately: the heading, the obscured short word and a lowered zero.
+X01_c01 checks the two labels at the top beyond the first band's upper edge. The second label has overlapping impressions; the digits 1 and 2 in the base are readable and there is insufficient evidence to add an earlier character.

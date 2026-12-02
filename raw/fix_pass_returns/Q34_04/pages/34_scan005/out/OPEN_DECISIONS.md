@@ -1,0 +1,3 @@
+The smaller lines in P04 run into a continuation in the left margin, separately indexed as P25. The main text ends at sur and the marginal continuation is transcribed once in P25. The position and slope of its leader identify the join.
+P20 superposes X and a hooked f. Both orders are possible. The reading with f last is placed first because f presents the pencil. P25 leaves the degree and final barred character in doubt. The faint mark at the bottom left of the leaf is separate from this note.
+P16_c01 spans 741 scan pixels in a 700-pixel image. The full struck phrase and both ends of the continuous stroke are also legible in G03. The one-look rule for a striking governed this reading.

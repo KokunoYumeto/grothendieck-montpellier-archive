@@ -1,0 +1,3 @@
+The two long cross-line cancellations in 8.5.10 are recorded as separate strokes on each line. At P15 the curve after the struck n+1 opens toward ou and has its own heavy stroke.
+At P25 the only article is on the baseline after the leader. Preserve that order and flag the missing article. At P27, the letters et are visible after the two x's; the first has an i dot. Keep the obscured material in doubt.
+The phi on this page is an inclined stroke through an oval. The one in the diagram on scan 7 has a nearly vertical descender through its upper loop. The respective LaTeX forms follow those shapes for the same map.

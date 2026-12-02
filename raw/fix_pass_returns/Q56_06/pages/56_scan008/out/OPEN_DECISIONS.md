@@ -1,0 +1,3 @@
+P01–P05. One offered fragment begins « trois fois » and carries a list command. The corresponding lines contain typewritten prose and local corrections. I used the visible types and their pen marks throughout.
+P12. Neither offered paragraph preserves both the handwritten callout and the exposed reference beneath the lower deletion. I combined the visible parts, keeping an illegible span on either side of Exp XI.
+P13. The place description calls the margin note missing, although the base already contains it. I retained it once at its existing location. The struck word before XV remains doubtful.

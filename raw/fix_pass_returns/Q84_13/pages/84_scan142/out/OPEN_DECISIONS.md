@@ -1,0 +1,3 @@
+P13's alternatives span different amounts of the sentence. One written group intervenes between the comma and le composé. The extra row removes the base's duplicate lead-in; the uncertain connective itself is confined to the listed place.
+P22 retains four distinct bars and the repeated tensor expression below the box. A single bar across the first tensor would express the likely intended multiplicative rule, but the scan shows a gap.
+P23 and P24 split the cancelled draft from the standing note. P25 records the lower note about the involution; its alternative copies the upper equations. In P24 the scan edge truncates two subscripts. The possible completions are marked as such.

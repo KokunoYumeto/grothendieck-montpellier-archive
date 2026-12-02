@@ -1,0 +1,3 @@
+P01. Le dernier soulignement commence au milieu du titre. Le mot entier souligné ou le segment sous lequel court le trait étaient possibles comme conventions. Le segment a été retenu.
+P05, P09, P13. Le manuscrit emploie un trait continu de continuation dans les listes de variables. Il est conservé dans la notation de la base. Les traits entre modules représentent en revanche des applications et certains ont une tête visible.
+P24. Les indices attendus du second terme sont N+m ou m+N. Les deux groupes bas du manuscrit ne montrent pas de signe plus, même au grossissement. La transcription laisse ouvertes les deux lectures de leur tracé, la formule attendue figure dans la note mathématique.

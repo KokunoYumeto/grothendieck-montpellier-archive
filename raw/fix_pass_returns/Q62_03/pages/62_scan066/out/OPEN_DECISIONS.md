@@ -1,0 +1,1 @@
+P01 compares a typesetting command with empty text. The manuscript begins at “Fonction” and places (1) on the left. Retain the supplied local tag-positioning group and its matching end so both features are reproduced. Apply this convention to further left-tag groups.

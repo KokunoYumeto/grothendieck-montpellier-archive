@@ -1,0 +1,3 @@
+The right edge clips the ends of words and of the name of the parameter open. Retain doubt on wholly missing letters when the alternative reading specifically queries them. The surviving U is already present before P19, so no additional occurrence belongs in that row.
+The overwritten reference in P12 visibly ends with the diagonal of 7. Its earlier round character cannot be identified securely. P14 has a surviving comma under the final x, but the obscured word remains illegible.
+At G04 the last character of qu'aux is overtyped. Its order is unclear, so the baseline wording is retained. The final turned-up trace on the k beneath the bar in G05 is absent from both comparison k's, distinguishing the prime from the sort's ordinary arm.

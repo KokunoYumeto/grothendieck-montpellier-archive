@@ -1,0 +1,1 @@
+P26/P39 and P28/P40. Each section heading occurs once in the left margin, on its own line beside the prose. Both numbers already occur in the corresponding lines of the base. Retain them there and omit the proposed duplicate margin entries.

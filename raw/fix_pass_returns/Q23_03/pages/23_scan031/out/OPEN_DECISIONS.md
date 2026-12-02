@@ -1,0 +1,2 @@
+P17. The leading article is outside the long ruled cancellation. Its detached final e survives, and I kept une before the surviving élément. One close-up addresses the struck formula and the other the standing article.
+G05. The two shafts after composé avec are fainter at their ends than the arrow from Y to its exponential. I read the two short strokes as arrows by the required source and target of each composite.

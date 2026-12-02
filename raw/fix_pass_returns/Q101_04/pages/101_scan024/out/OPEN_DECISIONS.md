@@ -1,0 +1,1 @@
+The closing square bracket in two lettered condition labels comes from list markup. The ink closes the roman numeral with a parenthesis and then gives the trace letter alone. In the denominator of Corollaire 2 the upper and lower bars of I remain visible under A. The replacement A fits scalar multiplication.

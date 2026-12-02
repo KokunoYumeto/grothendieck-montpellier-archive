@@ -1,0 +1,3 @@
+P05. A dark low remnant survives at the lower right of the tensor-base B. The B itself has been reworked, but its strokes do not recover a separate earlier capital securely enough to print one.
+P06. The only upper strokes visible are on the Es and the final A. The expected coefficient ring for reduction of E' is A'; the unprimed tensor subscript is retained and flagged.
+P15. The three short marks before the closing bracket are separate. The lower sketch uses much heavier shafts than the arrows in the prose. All three end bluntly. The diagram retains those headless strokes, while the mathematical note identifies the maps they stand for.

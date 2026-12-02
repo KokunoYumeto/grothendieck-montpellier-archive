@@ -1,0 +1,4 @@
+P07, P16. The same sheaf name has two widths of upper cross-stroke on I. P07 joins it to the stem. P16 lifts the pen before the stem, but has only one top stroke, plus the foot and distinct underline. The bar on X has a different position above two complete diagonals.
+P25, P28. The horizontal position alone would attach à droite to Corollaire 1. Its gathering line turns down to the end of naturelle in Corollaire 2.
+P32. The double arrow points from the note toward the corollary. Its position on the second line is preserved. The putative absence of an algebra structure and the alternative absence of an augmentation have different meanings. The compressed words do not decide between the clauses. Rotation kept the close-ups at their saved linear scale.
+P29. The light writing suggested a missing underline. X01_c01 shows a separate short line under S, so no change is entered.

@@ -1,0 +1,3 @@
+On scan 15 the short terminal shafts in the two sequences were compared individually with the shaft labelled f and the visibly headed interior maps in G02 and G03. At the zeros I used arrows inferred from exactness where the ink supplies only a horizontal.
+P13 has no independently visible n beside a); I retained the shorter citation, as in his later c). P12 has ξ beside the vertical arrow without a separate n, although the element in the prose is ξ_n.
+P22 has s'il at the right of one line and again above a cancelled group at the left of the next. I retained both and flagged the doubled phrase.

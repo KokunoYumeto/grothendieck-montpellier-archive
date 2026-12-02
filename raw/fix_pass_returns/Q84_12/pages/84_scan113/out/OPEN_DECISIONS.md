@@ -1,0 +1,5 @@
+P01. The bottom connector has two shafts. The lower shaft has a small head, while the upper shaft stops bluntly. Two closely spaced TikZ paths reproduce those endpoints. The right-hand vertical N₂ is directed down by its type, with no separate head apparent in the ink.
+P02. A complete French sentence suggests supplying « commute ». The diagram, the note alongside it and the subsequent C'est leave no location with those letters. The verb is retained only as an explanation in the flag.
+P10. The magnified baseline supports one f, with possible cancellation or retracing at the end of formes. The reading keeps both possible states of the single word.
+P13. X01_c01 verifies the single vertical 1 on the agreed base-change target. G01's note visibly has 2 at the corresponding place. The former stays in the transcription and is flagged.
+P14–P15. The single points following barred y and preceding x′ have no circular pen movement. They sit close to the baseline and are transcribed as points. The mark between the two factors in t₁ is given as a product dot. The two vertical comparison strokes beneath T₂ are typeset with the same vertical equality convention as on scan 109.

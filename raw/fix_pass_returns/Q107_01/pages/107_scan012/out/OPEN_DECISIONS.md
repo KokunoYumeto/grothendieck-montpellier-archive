@@ -1,0 +1,3 @@
+Q107_01_107_012 — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q107_01
+P01 et P11. Le repère e et le folio 11 sont déjà rendus par les commandes de pagination. Le titre est à droite du dessin. Garder la commande de diagramme à P01 et le titre une seule fois à P11. P01_c01 agrandit précisément ce titre commun aux deux repérages.
+P03. Après le premier Gamma, les traits obliques passent également dans l’indice. Transcrire la biffure. Pour la légende gauche, le groupe griffé et le signe biffé au-dessous, garder les doutes de la première lecture. Les deux vues G02 et G03 montrent une fermeture après X. La seconde fermeture attendue n’est pas ajoutée.

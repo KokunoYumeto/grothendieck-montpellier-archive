@@ -1,0 +1,5 @@
+P05 covers the words before the two-stroke sign. I put the sign in X01, using its unique math span to avoid overlapping P05 and P06. It is the barred abbreviation for même.
+In P12 and P14 the fine C survives behind k in the same position. The deletion macro records the superseded letter; there is no separate cancellation line across these parentheses. On P14 the reported box ends at G(k), before the inclusion in Gl.
+In P20 the mark after G is large enough to cross the edge of the box above. Its short slanted cap could head a pointer or a T. I retained both possibilities; a superscript of that name is not required elsewhere on the page.
+P17 and P19 keep the reading's uncertainty inside the cancelled raised signs. The pointwise inverse identity uses only the standing factors.
+On P20 the command checker also reports the words after the TikZ node's ordinary double-backslash line breaks. They are the French words considéré and groupe on successive lines. The two backslashes are a line break in each case.

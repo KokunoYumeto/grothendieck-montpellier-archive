@@ -1,0 +1,4 @@
+The stroke after de in P06 is a handwritten abbreviation for même. I used the standard LaTeX form \overline{\mathrm m} given by CS09 so the two strokes remain visible.
+P29 and P30 share an interlinear correction. The lettered spans put the added words and the cancelled spot at P29, with the baseline H at P30. I assigned the observations to these spans so the insertion appears once.
+On the underlined clauses, a rule sometimes starts or ends within an abbreviated run whose individual letters cannot be located. I recorded the observed endpoints in the decision and kept the word it emphasizes. Distinct gaps and a whole word outside the rule are recorded separately.
+The feedback instruction names both series scripts for the final call. The checkpoint script unconditionally saves a ZIP, while the timing instruction permits one only at a 45-minute interval. I applied the timing condition to that command and used the final ZIP for delivery.

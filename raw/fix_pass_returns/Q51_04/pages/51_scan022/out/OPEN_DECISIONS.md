@@ -1,0 +1,2 @@
+The small Y, X, S sketch is inside the cancelled block. Its upper curve ends in a thickening without a distinct head, while the two descending strokes turn at their lower ends. I kept the packet's unheaded upper connection and the two arrows to S.
+The directions name series_checkpoint.py in the final feedback call and also prescribe checkpoints only at 45-minute intervals. I apply the elapsed-time rule in that call and save a checkpoint only when due.

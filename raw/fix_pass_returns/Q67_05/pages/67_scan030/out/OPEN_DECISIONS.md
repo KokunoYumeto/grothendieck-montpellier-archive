@@ -1,0 +1,7 @@
+P01. The reading en leaves the initial descender unexplained and the second candidate requires a second word. The oblique crossing extends across the single group. Retain the cancellation and the two readings consistent with its descender. The preceding sheet already has a raised word at its end.
+P03. The sight note includes the standing 1 beside the cancellation. Its unmatched trailing math delimiter was corrected to enclose that 1. Only the struck value belongs to the replacement span.
+P06. The visible hyphen follows auto at the end of the physical line. The continuous transcription joins the two pieces. There is no separate hyphen after anti.
+P14, P18 and P22. Doubt is retained where crossing or retracing hides the letters. At P18 elles fits the clause and has two clear l loops, but the initial descender is visible. At P22 the second upright and small dot favor rotations over the supplied doubtful autom.
+P15. The close-up requested for the uncertain position of L shows an insertion leader. The existing math delimiters enclose the replacement, so the insertion macro wraps L inside them.
+P21. The raised hol. has its own pointer. The short baseline de is crossed. The resulting shorthand leaves the relation to L implicit.
+P26. The margin is already present in the base. Replace its text only once. The last three letters of métrique start the next line. The two marks before métri look like a curved C and an upright with a point. French favors la, but the close-up leaves the alternative open.

@@ -1,0 +1,2 @@
+P01's long stroke starts by tout(e), gathers the sentence above it and turns up at the end. The second close-up shows a distinct final e beyond the crossed t. Keep the written agreement.
+P05 has a one-piece insertion leader under N. In P06 a different, longer leader passes below donc h=Lie(H) and bends down just after i.e. lisse. Place only the higher phrase at that endpoint. The standing word after the struck donc has the tall l of alors.

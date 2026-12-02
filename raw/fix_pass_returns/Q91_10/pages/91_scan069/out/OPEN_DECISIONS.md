@@ -1,0 +1,5 @@
+P07 shows a transposition mark, with the original X still first. I kept the packet's drawing of the continuous stroke and its two arguments in written order. The order it directs is W(T), X.
+The sloping continuation of the new corollary overlaps the cancelled horizontal draft. The independent curved leader from affine points immediately before de in that draft. I attached the word there, and kept the new corollary and its margin in standing ink.
+The bottom of the margin was read along its own baseline. The de at the next horizontal baseline belongs to the rejected draft. No independent soit was discernible in the marginal condition.
+The finite-type step on the preceding scan is extended here to arbitrary C by its filtered system of finite-type subalgebras. The isolated capital C here has an open curve, unlike the two overlapping shapes on scan 68.
+In the product vr, the first letter lacks the upper reversal of scan 68 P28. The product favours v as the intended second count on scan 68 without settling the different strokes there.

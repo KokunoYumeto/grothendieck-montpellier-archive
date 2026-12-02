@@ -1,0 +1,3 @@
+A single raised pen-touch represents the complex degree on G01. The printed sizes \(\bullet\) and \(\cdot\) cannot be distinguished by those strokes. Where it is present I keep the base's degree-dot notation. At P07 the faint returning arc is continuous with the parenthesis.
+At P09 the heavy capital could have been intended as F, the module in the displayed conclusion. Its closed bowl and oblique leg give R. I retain R and flag the mismatch.
+At P15 both permitted readings need the distinct underline. The inner return favours B, but it may lie under a rewritten O. At P21 overlapping strokes prevent recovery of a unique first group. I keep the uncertainty within the affected signs.

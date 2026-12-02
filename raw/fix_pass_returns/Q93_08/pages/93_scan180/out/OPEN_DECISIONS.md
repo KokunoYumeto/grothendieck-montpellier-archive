@@ -1,0 +1,4 @@
+The doubled, hooked lowercase relative \(f\) matches the forms of scan 178. The capital absolute \(F_X,F_S\) in the square has two horizontal arms and no descender. The subscripts name the large X and S at the endpoints.
+P05 retains the small detached apostrophe after the retraced article. At P07 the arrow label has a shoulder, a possible loop and a descender. The label is distinct from the starred reference at the left.
+At P08 all four diagram edges are headless. At P10 the short shaft ends in a small turned tip, and the text identifies the transpose. The upper identification is left as written and flagged.
+At P11 the final coefficient has an extra curve running inside the three bars of E. The check and the tilde are separate. A retraced E and an intentionally doubled E both fit. At P13 the crossing leaves too little of the short word to settle it.

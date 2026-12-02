@@ -1,0 +1,3 @@
+P18. The listed word sits inside an underline whose opening lies outside the listed place. The adjacent extra edit retains neutral braces and P18 places the underline after uni. Its far end touches the final contracted run.
+P25, P26, P28, P31 and P32. The two zeros of G03 and the two clear raised ovals of G05 supply comparators. P31 has a small opening and P32 is flatter than P25 and P28. The stroke at P26 intersects its cancellation. None distinguishes a numeral from a component circle decisively. I favor 0 at each occurrence and preserve the alternative.
+P34. The proposed marginal words are the interlinear insertion already set at P08. The separate pencil numeral is the archive sheet number recorded at the foot of the transcription.

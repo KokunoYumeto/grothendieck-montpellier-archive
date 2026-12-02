@@ -1,0 +1,1 @@
+The unlisted connective before “une direction” has a low loop and a flat continuation. They could represent “en” or an abbreviated “dans”. I kept the base reading because an extra correction requires a determinate replacement. The upper sentence also crosses a partly clipped line boundary. Its compressed initial strokes do not establish an omitted or superfluous article.

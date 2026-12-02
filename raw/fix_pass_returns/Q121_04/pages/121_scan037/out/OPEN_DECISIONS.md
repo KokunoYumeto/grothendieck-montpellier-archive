@@ -1,0 +1,2 @@
+P03 and P09 are inside existing math delimiters. The alternatives with literal dollar signs would duplicate those delimiters. I set the unbarred F_i directly at P03 and used \text{ ---} within the existing formula for the visible prose dash at P09.
+The margin and its matching callout are already present in the base text, although the place description suggests an omission. I retained the single margin note at its original anchor. I viewed the two packet close-ups turned through a right angle at their saved pixel size to join its three sideways lines.

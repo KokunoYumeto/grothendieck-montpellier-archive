@@ -1,0 +1,3 @@
+The diagonal marginal text crosses the main lines. I read the packet close-ups at their saved size and turned the same images in memory without reducing their scale. I assigned the upper note to P43 and the lower note to P44 since the two openings are distinct. Their overlapping ink is transcribed once in its own orientation.
+P22 has two standalone bracket strokes and a detached oblique over a point. Both an exclamation and a prime with a point remain possible.
+X01_c01 verifies the unprimed arguments of the internal Hom accompanying P36. The change to “Pour ce” in the same sentence rests on P36_c01.

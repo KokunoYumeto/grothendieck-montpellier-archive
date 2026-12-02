@@ -1,0 +1,3 @@
+The short alignment windows can include the preceding display in one candidate. I placed each display once, at its handwritten number, and assigned adjoining prose to its own line. At P06 the close-up shows (2), while et itself is visible immediately above it in G01.
+P02 and P16 each have one close-up. The dark overinking hides P02's small letter and the strike hides the end of the rank at P16. The doubt stays inside the cancellation.
+In (3) a small d lies below the equality and def above it. I used the standard LaTeX command \underset to retain the lower mark. At P04 and P23 I treated the zigzags that pass through the index as cancellations of the whole inline symbol.

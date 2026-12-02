@@ -1,0 +1,3 @@
+P08 and P10. Both labels contain a 4 and a 5 in overlapping strokes. The arrow carrying the Exactness item above When supplies the order of the corrections. The separate diagonal through the entire Exactness label is recorded in addition to the overwritten digit.
+P12. One aligned alternative repeats a whole question from above. Its two arrows belong in the display, while the duplicate prose does not. The decision uses just the display at this location.
+P25 and P26. The printed anchor assigns the bracketed insertion to item 8. The continuous leader in P25_c02 descends between the final r of modelizer and its period in item 9. P25 clears the old anchor and P26 sets the words at the point of the leader. The two square brackets have their own strokes.

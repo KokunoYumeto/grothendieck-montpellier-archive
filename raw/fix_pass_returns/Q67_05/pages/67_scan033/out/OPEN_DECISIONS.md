@@ -1,0 +1,8 @@
+P02. The first of the two marks after Herm has heavier, oblique ink. It resembles the unit mark before the plus on scan 31, but a second plus is also possible. Localize the doubt to that one sign.
+P12 and P14. The long leader beneath the square brackets returns to the comma after the hypothesis that H-plus is nontrivial. Keep the bracketed note there. The struck full line belongs before the hypothesis.
+P21. A brace and z clearly survive under the old set expression. The ink at its left merges into the striking. Keep the possible set-difference stroke in doubt and do not supply a closing brace he never reached.
+P23. The surviving e and detached accent precede the start of the strike. Preserve lé as it stands, and flag the resulting article. The continuous ink does not show a separate apostrophe.
+P25 and P26. The two interlinear additions have distinct heights and destinations. Attach de X-star to the second orbite by its leader.
+P31. The vertical line in the margin relates the underlined note to the two lines comparing invariant metrics. Preserve the words and underline as a margin note, and describe the separate vertical here.
+P09 of also.tsv. The extra review compared its raised diagonal with the ordinary prime in the first occurrence and the crossed star beside X. A separate transverse stroke makes this occurrence a crossed sign. Retain the star and flag the change of name for the pole.
+Series checkpoint timing. The instruction accompanying FEEDBACK.md mentions both series tools, while the checkpoint rule explicitly forbids saving between 45-minute intervals. Run the checkpoint tool in the final call only if a 45-minute checkpoint is due. Run the series completion tool in that call in all cases.

@@ -1,0 +1,4 @@
+P06 and P07. One lettered alternative includes parts of both the struck and the standing case heading. The underline runs only under Cas. Retain the distinct cases exactly once and assign the overwritten noun and adjective ending to P07. Its two close-ups cover two distinct overwritten words.
+P12. The first replacement is above its cancellation. On the second line the raised text continues through de la. The next line begins at normal height with surface, so close the insertion before surface.
+P15–P17. All three adjectival or nominal endings run down into short final strokes. Both number readings are grammatical after pas de. Rank the singular first in all three places. The visible t tails of P16 and P17 provide no basis to distinguish their number.
+P11. A lettered answer expands the sign to même. Use the barred m within the existing math delimiters to preserve the abbreviation, as on scan 30.

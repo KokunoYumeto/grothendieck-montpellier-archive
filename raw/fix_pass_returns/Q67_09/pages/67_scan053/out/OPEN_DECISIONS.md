@@ -1,0 +1,4 @@
+P25–P28. The margin rows all name the whole page. I matched the top-left note, the NB at the right and the diagonal anti-isom. by their ink. The proposed fourth note repeats the area already transcribed. P26_c02 and P27_c02 show the two notes in their assigned places.
+P19. The straight bar over the handwritten m is transcribed with the standard barred-letter notation of CS09. P20 appears to begin gros. I retained the doubt because the end does not yield a secure expansion.
+P23. The alternate reading wraps the T in dollar signs inside the existing math span. I retained a single pair of delimiters around the unbarred, double-primed T.
+P13. Recomparison with scan 54 P09 shows the same upper stroke extending right from a sharp left shoulder above a small lower loop. I transcribed delta on both pages. The notation denotes a boundary here.

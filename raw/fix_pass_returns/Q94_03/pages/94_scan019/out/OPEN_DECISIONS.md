@@ -1,0 +1,5 @@
+All four loop-foot degree letters are read as j. The bowl is at the bottom of the upright. The ordinary R on the first line has a single stem, whereas the two R's on the next line have doubled uprights.
+The low dot on the initial resolution L is a broad terminal bulb. The low dot after checked L is small and detached. Both high dots on K are solid. The tick centred over L has the usual meaning of dual in the displayed finite-free calculation.
+The upper label G′ is attached by a squared bracket. The lower label K has a curved brace. The square bracket uses the TikZ commands already loaded by the packet preamble so that both shapes are retained.
+The locator calls the reduction note absent. It is already present in the base text at the beginning of the proof. The decision transcribes that single note.
+The final series call is timed to the first 45-minute checkpoint, measured from the creation of the packet copy in this workspace. It saves the page work at the prescribed interval, writes the final feedback and runs the series check.

@@ -1,0 +1,6 @@
+P03 and P05 are TikZ node boundaries selected as words. The scan has three physically distinct groups and a roof; keeping the base node boundaries reproduces that placement.
+The location cues for P16–P21 and P28–P29 interleave adjacent pieces. P16 includes Ex and f=, P17 includes the unfinished equality, P19 is the isolated projection difference, P20 is the separate pair of vertical maps, and P21 is the branching tensor diagram. The choices use the actual strokes and keep each piece once. P28 is the evaluated factor and P29 is its label.
+The χ label in G03 stands just above the horizontal branch of the lower diagram. Its last descenders nearly touch that branch; the lone α is below the earlier diagram. The transcription places the label on that branch once.
+In P10 the i dot can coincide with the point of an exclamation. In P12–P15 the low numeric indices have no dots of their own and the upper points remain visible. In scan 136 the primed brackets have oblique strokes without points.
+On this sheet the kernel u₂ in P14_c02 turns back down at its right. The v₂ in P15_c01 ends on an upstroke; its other occurrence is a narrow retraced V. In P29 the short u again has its own returning stem.
+P24's outer closing parenthesis and tensor survive the partial striking. P30 has a single continuous strike; its thickened end is recorded as part of that stroke.

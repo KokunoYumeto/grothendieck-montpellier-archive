@@ -1,0 +1,3 @@
+For the repeated missing or present superscript, G01 has a distinct 2 at the upper right of the doubled P and a separate S below. The nearby written-in positif ends at its own leader. Neither it nor the cancellation around une telle équation supplies another exponent. Scan 10 has a visibly different, two-bend 3 at its corresponding projective-space notation.
+At P13 the two comparison strokes are clear and have no crossing diagonal. I retained the equality and flagged the conflict with both the unit condition and the localization.
+The doubled E and P use the standard LaTeX blackboard-bold alphabet. The last word under the long final stroke remains open.

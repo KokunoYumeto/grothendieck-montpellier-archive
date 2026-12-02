@@ -1,0 +1,3 @@
+P08. The short mark between the upper arms of X is distinct from the displaced prime of U'. A dotted X retains that touch. The example uses the unadorned source X.
+P13. The short paired strokes below the brace can repeat the upper expression or compare it to the lower one. The transcription uses \textquotedbl for their shape inside \substack. The separate touch immediately above the final capital Y stays open between a dot and a hastily made prime.
+P31. The pale word lies beside the top category name. Its final acute and separately marked i support Mimé. The pencil number at the foot already appears in the archive foliation comment.

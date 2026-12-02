@@ -1,0 +1,4 @@
+La longue diagonale est continue depuis « Enfin » jusqu’à la dernière ligne. La noter comme six suppressions contiguës, une par place scriptée, conserve son étendue sur la page entière. La rencontrer à « de supposer » ne suffit pas à y placer une seconde rature.
+P03. Avant les deux points, la descendante bouclée distingue une lettre de l'absence de texte. Le zigzag pourrait l'annuler ou en reprendre le tracé. Sous la barre après « morphismes », le texte proposé reste douteux.
+P04. L’empâtement sur « es » permet une reprise de la plume comme une rature partielle. Le t reste distinct. Les deux états du mot sont conservés.
+P06. Les bouts repliés délimitent l’incise sur la ligne de « qui permet ». La correction entre les lignes porte sur « la récurrence ». Les fins recouvertes par les barres restent en doute. Le double « donne » subsiste dans ce brouillon barré.

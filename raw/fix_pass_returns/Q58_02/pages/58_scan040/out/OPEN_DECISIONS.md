@@ -1,0 +1,2 @@
+P17 belongs beside the definition of the thickenings, above the note in M01. P18 is the lower slanted note. Its pointer extends outside M01. The supplementary cut shows the point and return stroke to the right of Pic(Y), so I left that target standing.
+For P05 and P06 I kept the identical central tag doubtful. Alpha and a star would name the same map here. In P16 the extra middle stroke is visible inside the index sign, unlike the open curve in P05 and P18.

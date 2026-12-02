@@ -1,0 +1,3 @@
+P09. For the vertical comparison I used the standard LaTeX symbols \wr and \Vert to show a heavy central line flanked by curls. The adjoining can and the determinant formula specify its meaning.
+P13–P14 and the exterior-product margin. The main letter has an additional inward turn, especially in the uncanceled introduction. The marginal letter has one bend leading into a long tail. I kept the main reading open between ξ and ζ and retained ζ in the margin.
+Checkpoint timing. The final-call instruction mentions the checkpoint script, which always writes an archive. The timing rule allows that write only at a 45-minute boundary. The final call therefore runs it if due and otherwise goes directly to the series check.

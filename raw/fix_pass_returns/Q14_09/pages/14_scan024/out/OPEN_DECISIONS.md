@@ -1,0 +1,1 @@
+At P07, P10 and after the product sign, a second letter was written over a first. The thin Y is still visible under the stronger T. I recorded the overwritten letter with the packet's deletion convention. At P11 a lone Y remains in the subscript.

@@ -1,0 +1,3 @@
+P05 and P09 both have a second-factor digit formed by a shoulder turning downward. The straight first-factor strokes on this page and on scan 72 have no comparable shoulder. The product pairing favours 2 at both ambiguous instances. The different-sized close-ups remain attached to each row.
+
+At P01 the b-bowl and the heavier foot of L share a stem. I treated this as a replacement in place, with the order supplied by the types. At P26 the sign warning has its own pointer to the coefficient in the top formula. I kept it within the transcribed margin and preserved the separate raised tick on the first L.

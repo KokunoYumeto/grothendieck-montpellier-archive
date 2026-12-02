@@ -1,0 +1,3 @@
+P01 has two adjacent instances of sont in G01. The first observation picked out the équivalences line. The listed alternatives identify the following fidèles line, which was inspected separately at P01_c01 after the readings were opened.
+P14's competing stretch includes the parenthetical comment decided at P15. Only the pictured arrow and its target name belong in P14's replacement.
+P18's upper curls on the outer S signs run farther than the short sweep on the middle S. Both the single-letter flourish and a joined tilde remain possible. The group-theoretic interpretation alone cannot decide them.

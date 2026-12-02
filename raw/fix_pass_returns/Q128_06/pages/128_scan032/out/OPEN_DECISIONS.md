@@ -1,0 +1,3 @@
+P07. The right edge cuts through the last raised numeral. The other squares and the tensor algebra suggest 2; the transcription keeps the numeral uncertain. The two vertical pairs and both braces are legible, with linear written under the g and h terms.
+At X01 the lower congruence, unlike the upper one, has both closing parentheses and a full square on the Y-block. The agreed reading at P11 is retained.
+Checkpoint timing. The final-call instruction mentions the checkpoint script, while the timing instruction permits a checkpoint only at 45-minute intervals. At completion less than one interval has elapsed. The final archive is made directly without an off-schedule checkpoint.

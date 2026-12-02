@@ -1,0 +1,6 @@
+P16/P17 and extra row 1. Treating the first typed article as standing would hide the second article. The image shows “on a” beneath “over” and a fresh “a” farther right. The adjacent edits give both complete layers in one overwrite.
+P31–P33. The overwritten and struck letters belong to adjacent script places. The pen y is over i alone. I included cal in the following deletion because the zigzag runs continuously through cal point of view.
+P34/P35. The blot allows both orders of s and z. The later typed s spellings support s in the original type, and the darker angular strokes favour z in the correction. Both letters remain marked as doubtful.
+P19. The roof on the displayed map survives the close-up. The functors appear to refer to that structural map under the name f. The page retains the discrepancy.
+P01. The first reading of the heading depended on an apparent preceding 13. Comparing the five photographed headings shows the same bent left arm and horizontal turn on each, most explicit on scan 61. The thick first 4 and thinner second 4 give 44.
+Archive source reference. The supplied comparator copied to out/crops/P19_his.jpg is tools/his/H01.jpg in this packet folder. The returned ZIP refers to that source here.

@@ -1,0 +1,4 @@
+The tag of the second display has a clear 2 before the dot. Its last digit is a hooked downstroke without a distinct foot. The following tag is (2.2′); the drawing permits a 1 or a rapidly finished 2. Both readings are retained in the tag only.
+The first F in that display has a single upright; the smaller tensor-base F's have a second upright. All denote the same field. In (2.1) the two short rules under M are separated; the earlier underline notation is retained. The underlines under O and Tor are independent of their subscripts.
+In the final End, the V and right upright of M remain inside the E. The adjacent definition supplies a clean E. Both letter layers are retained, with the shared parentheses written once.
+The final-feedback instruction names both series scripts, while the checkpoint rule limits checkpoint creation to 45-minute intervals. The final packaging call checks that interval before invoking the checkpoint writer, to preserve the stated cadence.

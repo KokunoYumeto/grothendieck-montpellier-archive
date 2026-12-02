@@ -1,0 +1,2 @@
+P12 and P16. The lettered alternatives use different math delimiters. I retained the surrounding display or inline delimiters of the base and transcribed the letters and marks within them. The case of the l follows its loop in the two group names.
+P16. A short stroke hangs under the left half of the T cap. It is shorter than the main stem and the upper right is blank. I retained both plain and doubled interpretations, with plain T first.

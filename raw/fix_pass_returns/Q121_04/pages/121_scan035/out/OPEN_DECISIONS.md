@@ -1,0 +1,1 @@
+The horizontal at the base of Φ in G06 meets its upright, as it does in the inverse-image formula and in the last insertion. X02_c01 supports keeping the letter’s foot. The separate short line under the end of fini is recorded in extra.tsv.

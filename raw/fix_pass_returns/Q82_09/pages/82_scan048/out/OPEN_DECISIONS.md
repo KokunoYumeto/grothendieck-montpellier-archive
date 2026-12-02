@@ -1,0 +1,3 @@
+P01. La petite boucle et sa tige sont distinctes à l’intérieur du triangle de Var. Le q de Var(q) au feuillet précédent favorise q, mais φ demeure possible sous la reprise. Dans le signe après « où » (X02_c01), la tige rejoint le sommet sans isoler de boucle lisible. Le Δ y reste seul dans le texte.
+P10. Le déterminant intact précède la rédaction biffée. La décision P10 le remet devant elle et la première ligne des corrections supplémentaires enlève sa répétition à droite.
+P19–P20. La note oblique est transcrite une seule fois. La condition suggérée comme seconde note se lit sous u dans (7). Le 47 au crayon est déjà signalé comme numéro du feuillet.

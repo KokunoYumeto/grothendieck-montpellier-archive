@@ -1,0 +1,3 @@
+P15. L'indication entre « puissance » et « 12 » a conduit à regarder le chiffre dans la première lecture. L'observation initiale de 12 reste dans seen.tsv. P15_c02 montre le mot puissance lui-même. Sa place sur la ligne et son p descendant excluent un ajout interlinéaire.
+X01. Avant le delta écrit en noir, un groupe séparé monte en boucle puis redescend. Il pourrait s'agir d'un article commencé ou d'un essai de signe. La lacune d'un groupe rend l'encre présente, sans décider d'une rature.
+P17 et P19. Le grand crochet devant si en G01 est un montant avec deux retours droits. Le renvoi de P17 passe sur une lettre avec une sortie à droite, et P19 garde es après la hampe hachurée. Ces deux endroits reçoivent des décisions distinctes.

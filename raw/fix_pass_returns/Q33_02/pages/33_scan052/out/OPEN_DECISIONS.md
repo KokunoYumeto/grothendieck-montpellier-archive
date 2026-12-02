@@ -1,0 +1,5 @@
+The first and second shrieks in P07 and P08 have nearly identical vertical placement below the line. I kept both downstairs and flagged the first. The Hom formula on scan 50 also distinguishes the two adjoints.
+In P05 a low dot below the first j on the adjoint side is distinct from the intact raised exclamation. It may be a remnant of an earlier lower mark. Its identity stays open.
+The abbreviated endings after ouvert look very similar; the long flatter terminal follows feminine immersion in P20, whereas P02 and P11 name the opens of a topos. I retained the latter even in the closed case and flagged it.
+The left edge of the short rule inside the struck clause P23 falls within the contracted word immersion. The split before rsion approximates its position in that flat run.
+X01_c01 was an exploratory check of the second injectifs ending. The final hook can carry the plural and the word was retained. The independent French correction from donc to alors was read on G05 itself; the script associated the earlier X01 crop by ordinal, so the generated zoom cell was corrected to show G05 at its actual scale. The full crop and log entry are retained.

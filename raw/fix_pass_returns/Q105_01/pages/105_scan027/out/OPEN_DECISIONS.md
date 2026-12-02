@@ -1,0 +1,1 @@
+P01 envelops the entire crossed sheet. Choosing either supplied text wholesale would either drop the b under I or lose diagrams under the two long diagonals. I retain the diagrams in their positions and resolve the local readings supported by the close-ups. The minute, overwritten diagram labels that could not be separated within the three close-ups keep their alternatives.

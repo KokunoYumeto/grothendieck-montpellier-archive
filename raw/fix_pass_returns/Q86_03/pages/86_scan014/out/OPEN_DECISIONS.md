@@ -1,0 +1,2 @@
+P04/P14/P19. The first two capitals have a loop and a second upright on the left. The heavy capital after sous has a squared right-hand spur. All three have an inward foot and subscript 2. I use G for the letter in all three. The hand distinguishes the two drawings, but supplies no unambiguous distinction between named typefaces.
+P08. The isolated point could belong to a displaced i or to an abbreviated middle. No separate t or raised group tes can be counted. The graph context favours arcs; the point keeps aires in consideration.

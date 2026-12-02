@@ -1,0 +1,1 @@
+P19. Reading A joins the two words across an editorial line-number comment. Applying A puts the percent sign inside a line and comments out the rest of the sentence. The independent reading bien sûr preserves both visible words and the following formula. The page uses mine for this reason.

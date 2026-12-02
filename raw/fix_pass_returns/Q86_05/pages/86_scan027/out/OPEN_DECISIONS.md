@@ -1,0 +1,1 @@
+The orientation is a single object throughout. P05 and P17 have cupped caps of about the width of the lower curl. At P15 the upper and lower strokes meet. P12 instead has a wider, straight and detached upper stroke, so its written form remains open. P13 retains the uncertain pale letter beneath the denominator; the darker underlined a agrees with P17.

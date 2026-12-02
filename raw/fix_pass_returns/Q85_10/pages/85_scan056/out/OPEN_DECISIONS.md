@@ -1,0 +1,2 @@
+Q85_10_85_056 — The sloping lines next to the face label have the same direction and are confined to the triangular face except for small overruns at the base. I reproduced all three as hatching. The cancellation strokes across the prose run in another direction and leave the outside vertex and edge labels clear.
+Checkpoint timing. The checkpoint script creates a ZIP on every invocation. I applied the explicit 45-minute interval to the final packaging call as well.

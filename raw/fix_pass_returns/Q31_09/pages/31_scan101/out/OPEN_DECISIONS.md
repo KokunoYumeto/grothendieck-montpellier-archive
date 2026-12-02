@@ -1,0 +1,2 @@
+The doubled R appears at several places in G02 and G03. I compared the two distinct uprights on each occurrence. The p contacts the following f in both versions of the E₂ term, while the high i at P04 has a separate dot.
+At P09 the upper short bar over the hooked stroke is the abbreviated même. I used the barred-m notation of cheat-sheet entry 09. The capital Y has no outgoing lower-right arm, unlike the X at the end of the immersion on this page.

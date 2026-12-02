@@ -1,0 +1,3 @@
+P12 covers a struck line and its replacement. The first subscript is partly covered by the striking. I kept its field letter and located the uncertainty on its bar. The short final word after qui appears unfinished.
+P13 and the margin use membership in the algebraic closure for a class previously taken modulo that field. I read it as the condition on a representative, which is independent of the representative.
+The internal strokes of the number-field capitals recur in the heading, arguments and subscripts. I distinguished the doubled letters wherever their separate strokes are visible, including the agreed product in P02.

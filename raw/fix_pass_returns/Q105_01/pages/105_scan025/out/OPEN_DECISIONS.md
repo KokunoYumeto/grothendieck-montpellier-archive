@@ -1,0 +1,4 @@
+P09 and P10 superpose two letters and change the height of the star. The original stems remain visible. I use the deletion macro for the superseded letter and its star, with the order fixed by the two orthogonal assignments.
+P26_c01 caught the page edge. P26_c02 covers the cancellation itself and supplies its single legible inspection. P34_c01 located a separate, already transcribed diagram. The unanchored margin row is the note by M5 on P34_c02. I retain the original independent seen entries and give the corrected identifications in the answers.
+The slant of the P33 and P36 marginalia made their line boundaries difficult to distinguish. I turned the two existing close-ups to their writing direction for inspection, preserving all pixels of the field and the saved scale.
+The extra row for P35 replaces an entire indexed margin note. Its before and after cells therefore carry the full note, changing only impose to assume.

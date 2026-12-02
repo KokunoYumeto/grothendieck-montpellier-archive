@@ -1,0 +1,5 @@
+P04. There is one curved stroke before the two shafts. Reading it as their left head gives the natural correspondence; treating it as an opening parenthesis leaves a right arrow. Neither a second left-hand stroke nor a closing parenthesis after s is visible.
+P05. The symbol has a short fork at the foot and a long recurved arm. The count of underlying lines explains the factor 2 but does not choose the letter. I retain ν first and include γ and v.
+P13–P14. The manuscript uses masculine adjectives for the two named rho symbols although it introduced each operation as a permutation. I retain the endings.
+P15. The series of oblique pencil strokes strikes the entire condition (c), which continues down to arc. The shortened ending of appartiennent and the barred abbreviation for même are transcribed as in the other pages.
+Checkpoint timing. The final-call instruction mentions series_checkpoint.py, but the checkpoint script always writes an archive. The packet also expressly limits checkpoints to elapsed 45-minute intervals. The final call runs the checkpoint command only if an interval has elapsed; the final ZIP preserves the complete work in either case.

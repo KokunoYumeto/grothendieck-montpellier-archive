@@ -1,0 +1,3 @@
+P03. Two brace strokes overlap beneath id−(pᵢ. The lower continuous brace and its label p′ᵢ attach to the parenthesized sum. I left the abandoned, crossed brace out of the standing expression.
+P08 and P11. The second coordinate has a long, simple returning curve, in contrast to the extra angular fold of ξ on 107. At P11 two different letter shapes overlap. The repeated χ-scindage supplies the order of the correction.
+P14 and P18. The annotations conflict with nearby identities. The transcription retains the signs; both issues have flags. X01 is the packet-authorized close-up for the changed mathematical margin note P19.

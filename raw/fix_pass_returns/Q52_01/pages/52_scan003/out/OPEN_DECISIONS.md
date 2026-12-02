@@ -1,0 +1,4 @@
+P24 and X01. The variant includes the preposition before valeurs, while the base span starts after the mark following pts. The close-up shows one accented baseline stroke there. I placed à at X01 and began P24 with valeurs so it occurs once.
+P26 and P28. The margin rows gave no coordinates. I retained the independent observations in seen.tsv. P28_c01 is a closing bracket in the prose and P28_c02 the folio already recorded by the base. Once the candidates identified the proposed marginal loc. noeth., P28_c03 established that it is the same insertion as P03.
+P17 and P23. Both signs have the same low hooked m and detached straight cap. I used the cheat sheet's barred-m transcription at both places.
+P08, compared with scan 4 P04. The degree mark above J in scan 3 has two crossing diagonals. In scan 4 it is a single upright with a thick head. The argument on scan 4 explicitly uses degree one. I retained the different degree mark on scan 3.

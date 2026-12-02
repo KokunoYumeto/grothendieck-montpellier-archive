@@ -1,0 +1,1 @@
+P12 and X01. A single listed alternative groups both insertions after the case number. Two leaders give different attachment points. The subject goes before dans and only the verb goes before celle. The singular following the verb is retained.

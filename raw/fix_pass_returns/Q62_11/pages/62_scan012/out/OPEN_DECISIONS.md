@@ -1,0 +1,3 @@
+P01 et P02. Le découpage place le dernier signe de la phrase abandonnée sur la ligne suivante, hors des deux barres. Les deux ratures sont rendues en P01, le signe et son point en P02. Sa boucle basse ne se résout pas en lettre indicée.
+P10 et P16. Une lettre superposée laisse son ancienne branche visible. La transcription conserve les deux états. Dans la correction de sous-espace, seul loc libre possède un trait de renvoi. Module se lit sur la ligne de de.
+P20. Le renvoi couvre la seule expression interlinéaire. Le mot plat après attribue reste douteux. Les deux verbes éventuels sont conservés sans corriger la syntaxe.

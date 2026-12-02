@@ -1,0 +1,4 @@
+P02 has a single insertion leader, which passes through the top of Il. In P04 both a 0 and a 1 occupy one position. Use the subsequent written citation to order the two sorts, keeping both.
+P06 ends physically after the slash. The choices were to complete the cyclic group from the mathematics or to keep the visible numerator and slash. Retain the surviving expression, and give the expected order in the mathematical note.
+P09 has printed cancellation x's under the handwritten diagram. No separate subscript X can be isolated under O. Two strokes below the black patch at the tensor position may be a lowered W, so both versions remain in doubt.
+The final-call instruction mentions a checkpoint alongside the final archive. The timing rule allows checkpoints only at 45-minute intervals. The first interval was saved during scan 10. Run the checkpoint tool at finalization only if the next interval is due; otherwise save the final archive alone.

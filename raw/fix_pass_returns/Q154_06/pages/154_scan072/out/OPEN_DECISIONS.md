@@ -1,0 +1,3 @@
+The row for the upper figure covers its drawing inside an existing deletion. The crossed coloured and pencil sketches stay inside that deletion. The lower figure has its own uncancelled drawing, with local overwritten labels.
+The text of the gluing argument crosses two listed places and the intervening fixed words. Their ink was transcribed continuously, with the intervening correction in extra.tsv.
+The bottom line is particularly compressed. The reading preserves evident words about the disposition of L, and marks the uncertain contraction and the word before (a,b). No equivalence formula was supplied from the mathematical argument.

@@ -1,0 +1,5 @@
+The option at P09 belongs to the lower TikZ diagram. I kept its scope and corrected the separately anchored straight dash in X01 to the manuscript's wavy assignment arrow.
+The descending curved pointers connect the additivity map to the right- and left-linearity captions. I used the standard symbol \swarrow at their destinations. The barred m followed by s at P19 transcribes the abbreviation for « mêmes ».
+I used baseline points in P03 and P05 for the solid low action marks, and composition circles for the hollow round marks. The lone horizontal under lambda-g in P05 turns continuously out of the g. The small colon in the Vu line is preserved.
+In P16 A and W share the target's subscript. I represented the shared n once and used the stated W_n-valued pairing to settle the order of the superposed capitals.
+The macro scan reported Fu and uVF at P05 and P03. In the actual TeX both follow a double backslash ending an aligned row. They are the letters of the next row and require no macro definition.

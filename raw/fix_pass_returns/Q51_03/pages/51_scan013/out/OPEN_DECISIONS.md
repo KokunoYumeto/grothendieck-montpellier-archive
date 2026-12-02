@@ -1,0 +1,1 @@
+P11 and P14 refer to the same marginal text. The alternatives were to enter the block twice, to enter it as a freestanding margin note, or to retain it at its insertion point. The single continuous leader ends before Noter, so P11 carries the text and P14 is empty. The small dimension in the lower half and several words under strikes remain open.

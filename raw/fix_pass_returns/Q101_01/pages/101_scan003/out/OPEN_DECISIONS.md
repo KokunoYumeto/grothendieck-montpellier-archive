@@ -1,0 +1,2 @@
+P17. The edits occupy the same space. The later letter was chosen from the darker bowl and the explicit reference to U′. Both visible letters are retained in the transcription.
+P21–P22. Each tool row spans an entire display, including cancelled subscripts. The securely read parts are set individually and the doubt is confined to the covered characters. The two right-hand marginal qualifications are transcribed once at their own places.

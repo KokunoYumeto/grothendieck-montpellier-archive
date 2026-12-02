@@ -1,0 +1,1 @@
+The superscript in P18 has a brace of its own to the left of the stacked abbreviations rad and add. It is represented by a one-sided LaTeX delimiter. At P20 the four terminal strokes have no legible letters. The continuation mark stays open.

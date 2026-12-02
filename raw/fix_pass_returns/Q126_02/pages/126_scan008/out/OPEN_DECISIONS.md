@@ -1,0 +1,1 @@
+P07. The left vertical has a broad upper head and a lower point with a shorter lateral stroke. An upward arrow correcting a downward one is possible. The transcription retains the two visible heads and the flag records the direction justified by the text.

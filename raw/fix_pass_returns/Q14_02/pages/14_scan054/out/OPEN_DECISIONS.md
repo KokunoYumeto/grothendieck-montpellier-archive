@@ -1,0 +1,2 @@
+The alternative at P16 is a LaTeX table specification. Its leading vertical bar draws the ink rule beside the last three lines of the lemma. I retained it in its existing position; it contributes no written word. X01 and X02 inspect the intervening prose line between picture groups; both portions confirm the base, so neither gives rise to an extra correction.
+The first mark after B in P01 has a comma's downward tail. The lower stroke within the following cancellation is not separable from the hatching, so the possible index is open.

@@ -1,0 +1,3 @@
+For P07 the two F forms on this line distinguish the extra loop of the source from the simpler target. A comparison fixing the source alphabet was unavailable, so its alternatives remain in the text.
+The two cuts at P16 cover separate formulas in the cancelled block. One records the map shafts, the other the inverse image and primes. The long diagonals cross into the following line without cancelling the new heading.
+The feedback instruction names the checkpoint script in the final call, and the timing rule permits checkpoint ZIPs only every 45 minutes. I applied the elapsed-time condition to that script in the final call. The series validator writes the final ZIP on completion.

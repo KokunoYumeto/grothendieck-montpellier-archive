@@ -1,0 +1,3 @@
+For the slanting marginal note I viewed the two original tool close-ups and also turned their display clockwise without cropping, changing scale or saving another picture. This distinguishes words in the note from the upright ss-catégorie and the G of the main text.
+The large rule at the start of the one-dimensional example crosses the height of the raised circle on E. The later diagonal cancellations begin below that rule. The cancelled formulas retain the readings still obscured after the single inspection of each portion.
+The p in the small diagram on this scan has a distinct dark low mark, unlike the continuous rising tail after p on scan 36. Its taper favors 1 over the round 0 at q.

@@ -1,0 +1,4 @@
+The three margin IDs have no position-specific wording during the visual pass. P29 and the first P30 crop together showed the upper-right block. P31's first crop showed the only left-hand note. The released readings identify the left note as P30, so its own second crop and the full P31 crop were used for that row. The proposed P31 duplicates the two lambdas in that same note.
+The first P26 crop reached the equation inserted in (iv). P26's own cancelled letter is farther right and was inspected on P26_c02. Beside Hom the leader is continuous, while the mark after the first S is detached. Its apparent prime has been kept and flagged.
+Two separate dark bars precede étales in (ii). The upper has two i dots. The lower word has two descenders but its middle is covered. The reading propres is left doubtful.
+For overwritten f/g, both sets of strokes are transcribed. The use of g on the next line determines their order.

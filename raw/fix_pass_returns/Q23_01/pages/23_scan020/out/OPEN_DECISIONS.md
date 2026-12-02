@@ -1,0 +1,2 @@
+P05, P08. An apparent crossing can be a continuation of the word. The crossing at the beginning of Algèbre cannot extend over its final letters. In P05 the final des is clear, and the continuous reading is consistent with au and groupes.
+P12, P18. The black cancellations are recorded without restoring their contents as standing letters. The comma beside the blot after X on the open-set line has its own separate stroke.

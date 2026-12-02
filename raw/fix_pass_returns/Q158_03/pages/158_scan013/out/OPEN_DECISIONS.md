@@ -1,0 +1,3 @@
+P10 and P20. One close-up of each crossing leaves part of the underlying text hidden. The original alternatives retain their doubt marks. The vertical stroke and loop in P10 favour u(E). Agreement with image favours la in P20.
+P15. Both copies name the powerset with a decorated capital P. Its angular crown favours the fraktur reading, while the returning foot also fits a script capital. The doubt is confined to the alphabet. The original aligned layout keeps the two horizontal mappings and the vertical annotations in place.
+Timing. The final-call instruction mentions the checkpoint script, which writes a ZIP on every invocation. The explicit 45-minute rule governs saves. In the final call the checkpoint runs only if an interval has fallen due.

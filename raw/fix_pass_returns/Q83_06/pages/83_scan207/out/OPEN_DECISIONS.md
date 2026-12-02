@@ -1,0 +1,4 @@
+P01. The thin loop below a suggests retracing but does not identify a different earlier subscript. The outer line is the enclosing oval.
+P02, P03, P07, P08. P02_c01 shows the split reinforced face T seen on scan 205 in X02_c01. In G01 the first T in the vertex expression is broad and the second is thin. P07_c02 and P08_c01 have single stems with simple feet, without the extended return loops on scan 205 in P17_c02. These graphic distinctions do not change the trace object.
+P03. P04_c01 places the short bracket under t and the first a′ only. The double vertical stroke underneath links t with the alternative double-primed label. The free subscript after the bracket preserves the horizontal position of the second a. The struck subscript remains doubtful after one close-up.
+P04. The long hairline to the right of the trace formula is represented by its separate drawn curve.

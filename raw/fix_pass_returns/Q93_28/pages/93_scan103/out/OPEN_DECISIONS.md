@@ -1,0 +1,5 @@
+P29 and P30 were both located only as page.jpg before the choices were revealed. P29_c01 shows the right note, P30_c01 the left. The decision rows give the actual image names. Neither note is duplicated.
+In P18 the relation has been overwritten and a dark cancellation reaches the right edge of the box. Two horizontal strokes favour a standing equality. The earlier sign and terminal cancellation remain doubtful. P23_c01 confirms the intervening zero and is recorded as a flag.
+The grades 2 and 1 belong to the brackets below the prose at P13. They are typeset with the terms at P16.
+At P21 the listing marks the connective French, while done.py treats its proposed reading as mathematical. Crop.py therefore declined a separate P21 cut. P20_c01, taken to inspect the overwritten delta and the boundary of the frame equation, contains the whole following word at twice scan scale. P21 cites that close-up. The dark delta is retained as retraced.
+The wrapper also initialized the next page when done.py first reported ‘not complete’. Its test was corrected to require the exact line ‘complete’. Scan 103 was then completed before the reading and decisions for scan 104.

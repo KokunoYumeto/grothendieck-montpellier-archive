@@ -1,0 +1,4 @@
+In P06 the parenthesis occupies the narrow line between pseudocofilt… and « mais non cofiltrant ». Its curves open and close independently. I kept its interlinear status and read the straight-over-wavy sign as the barred abbreviation for même. The letters beneath the stroke after pseudocofilt remain doubtful.
+P07's prefactor is visibly separate from u. Its oblique arm meets the letter and does not continue across it as a cancellation. I kept the extra letter in doubt and flagged the implication; erasing the letter would silently repair the argument.
+The tiny isolated speck beside the equality in P13 has no matching multiplication position. I retained the equality and the two powers. In P14 there is a normal gap after id.
+I used the same block-level cancellation for the printed address as on scan 29. Here the diagonal actually crosses the final à, while on scan 29 it ends beside the addressee line.

@@ -1,0 +1,3 @@
+P05. The lower half of an opening parenthesis remains below the dark compact prime. Unlike the independent prime on the last line, this mark occupies the entire height of the type. The transcription records both impressions.
+P07. Two curves meet the same insertion rule, one on either side of the standing a. A short trace at its top may be a grave accent. There is no independent opening round bracket. The prepositional reading fits the revised sentence.
+P15. The remaining page below the closing parenthesis is blank apart from the folio. The heading offered in one reading does not belong to this sheet.

@@ -1,0 +1,4 @@
+P06. The same stroke passes below sur and E. A separate mathematical underline would give E a second line. Kept the shared underline visible in P06_c01. In P01, by contrast, the E inside the parentheses has its own bar.
+P08. The short mark compared with a bracket elsewhere in the notebook consists here of a bead and a detached horizontal n. Compare the vertical side and two feet of the bracket before en in scan 49, G03.
+Across the page break, scan 49 ends with définit une and scan 50 begins tel système. The final group of 49 P24_c01 matches the group before structure in 50 P03_c01. The words are retained on both pages; their agreement is flagged here.
+P11. A short raised trace remains above the a of La next to struck idée de. It could survive from an earlier apostrophe. The trace is insufficient to change the standing article.

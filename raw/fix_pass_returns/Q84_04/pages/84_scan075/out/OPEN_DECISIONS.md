@@ -1,0 +1,3 @@
+The margin IDs have a common page locator. The initial observations treated the bottom coordinate calculation as two blocks. The alternatives identify P25 as comprising them both and P26 as a possible second occurrence of the upper-left note. I associated the blind observations with those places and kept the upper-left note once. I used turned views of the existing cuts for the two tilted notes.
+
+At P19 I used the standard LaTeX array, hline and multicolumn commands to box only the upper identity while aligning each ruled label under its own T. At P25 the writing goes straight from définit to scindages without a distinct des. I retained the abbreviated syntax. The third map's plain-looking shaft functions like the first two, so I read it as an arrow.

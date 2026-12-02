@@ -1,0 +1,1 @@
+The bare $A$ naming the category after $F_{\widehat A}$ has no separate place. I kept it, inspected it on the associated functor's P14 close-up and attached the domain flag to P14. A hat would make the argument work, but there is no stroke above this $A$.

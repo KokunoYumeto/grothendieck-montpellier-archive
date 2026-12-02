@@ -1,0 +1,2 @@
+Q85_10_85_052 — Additional marginal note. The page has four 12s, one at each numbered case. They already have separate entries. I omitted the proposed second group of four. The graphite 51 at the foot is already the archive sheet number.
+The first two case labels have thicker ink than 3) and 4). The first has an upright with a cross stroke and remains doubtful. The second has two closed lobes and is transcribed B).

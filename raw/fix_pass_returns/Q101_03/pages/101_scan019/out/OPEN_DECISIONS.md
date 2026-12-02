@@ -1,0 +1,3 @@
+The margin locators did not specify which notes they covered. P28_c02 resolves the top-left brown marks. P29_c02 shows the diagonal note at the definition. P29_c01 instead shows the two crossed starts of P18. I assigned each piece of ink to its textual location.
+The diagonal note was examined in its saved orientation and with the same close-up turned on screen at unit scale. This preserves the strokes and reads all five lines in their writing direction.
+The short curl below the unfinished H term in P18 meets the cancelled line below. Its attachment remains uncertain, so the transcription keeps the identifiable formula and the observation is recorded in the decision row.

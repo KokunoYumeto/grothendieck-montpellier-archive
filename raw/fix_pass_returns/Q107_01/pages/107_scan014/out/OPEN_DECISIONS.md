@@ -1,0 +1,5 @@
+Q107_01_107_014 — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q107_01
+P01, P04, P07–P13, P30. Les chevrons ont deux branches anguleuses à droite de la lettre. Les marques d’opposition ont un contour arrondi et un vide central (G01 lignes 2–4 et P04_c02). Rendre les premières par un chevron haut et les secondes par o haut, y compris après une parenthèse.
+P08. Le haut et le bas pourraient être pris pour un remplacement intégral. Le corps du A, la croix et le chapeau extérieur du haut sont épargnés. La plume est repassée au niveau des exposants intérieurs. Garder les deux produits et le petit arc entre eux; la valeur d’inclusion reste douteuse.
+P15, P16, P31. Le prétendu mot en marge se trouve entre les deux formules, sous la première évaluation. Les deux traits verticaux sont indépendants du groupe def, de même main que le def placé au sommet de la page. Le donner en affichage entre les deux formules.
+P23 et P24. Le texte comporte les traits de « deuxièmes mbs » et de « fonctions en ». Conserver ces formes même si « les deux membres, comme fonctions de » serait plus attendu.

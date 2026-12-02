@@ -1,0 +1,7 @@
+P08–P11. The witnesses divide the cancelled and restarted item differently. Transcribe the cancelled line once at P08 and the standing a, L'application and assignment at their own positions.
+P27. The second rho has a short extension touching its bowl. Keep both readings. The prime at the edge rotation is separate and stays, even though its value is unchanged by inversion.
+P32. The two short marks between de and type lie close to the cancelled formula above. Their position in the gap and their resemblance to P17 favour the abbreviated même.
+P33. Use the standard LaTeX commands \\Vert and \\substack to reproduce the centrally placed pairs of comparison strokes. For the third group \\prime records the additional shorter stroke. Its attachment to the pair or to the lower rho stays open. The primes attached to the three lower facet indices are separate.
+P35 and X01. Preserve the doubtful cancelled beginning. At orientation the close-up shows only two strokes. The compressed barred m accounts for both. The neighbouring underline at opposé ends on the previous line.
+P41. The angular strokes at bottom right lie across the cancelled sentences. There are no identifiable objects or labels to support a separate map diagram, so their disposition is recorded here.
+P43. At the end of the sloping note no independent right bracket is visible. The numeral in its cancelled lower part is crossed by a long line, so the two plausible readings are retained.

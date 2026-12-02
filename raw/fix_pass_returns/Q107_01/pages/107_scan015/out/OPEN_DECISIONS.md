@@ -1,0 +1,6 @@
+Q107_01_107_015 — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q107_01
+G03 et M01 donnent le listing de côté. Les agrandissements ont été pris avec crop.py. Pour lire les caractères matriciels, G03 et les agrandissements concernés ont aussi été tournés d’un quart de tour en mémoire, à dimensions permutées, sans recadrage ni interpolation.
+P13. La parenthèse matricielle est barrée avec 80, puis réécrite à droite de 19040. Le segment éditable se termine avant la parenthèse de la base. Garder la fermeture rayée dans la suppression; la fermeture qui suit le segment restitue celle de 19040.
+P14 et P15. Les repères de ligne TikZ sont des ordonnées de dessin. Les vues en aveugle avaient interverti les deux annotations. Les lignes du listing identifient sans ambiguïté le trait de 00110 et l’ajout sous UPDATE à 00080. Les deux agrandissements pertinents sont nommés dans les décisions.
+P11. La dernière lettre indicée est coupée au bord droit du papier. L’indice B de l’autre membre fournit la lecture proposée, sans ajouter la parenthèse hors champ.
+P16 et P17. M01 contient le listing. Les deux annotations mathématiques se trouvent en G01 et G02 respectivement; le groupe annulé après le cosquelette reste douteux.

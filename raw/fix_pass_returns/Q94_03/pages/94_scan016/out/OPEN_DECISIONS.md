@@ -1,0 +1,3 @@
+The abbreviation before conditions differs from the offered aux and les. The separate comparison with les on the first line distinguishes an open c from the closed l loop and supports ces.
+Both limit types are written with a shaft under lim. The direction is retained when the offered TeX uses different commands for the same glyph. The second occurrence of the parameter list has a shouldered final n, unlike the flat subscript on scan 15.
+At P21 the group view and the close-up place the left tip of the insertion before de. The horizontal exit from the d is continuous with the downturned e. The raised adjective has a separate striking through its letters. This supports retaining de in the phrase suite de paramètres.

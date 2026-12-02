@@ -1,0 +1,2 @@
+P12. The pointed stroke could be a formula sign or an insertion leader. The tau and its following comma both sit above the stroke, whose low point is in the list between homologique and algébrique. I used the insertion macro there.
+P21. A separate heavy arrow points left above the first alpha; the source macros have no specific shorthand for this compound. I used the standard \overleftarrow command inside the diagram label.

@@ -1,0 +1,3 @@
+There is only one two-shaft left arrow on this page. Its short lower shaft and the narrow heads of the nearby one-shaft arrows provide local comparisons. The two-shaft arrow on scan 20 extends much farther relative to the height of H.
+The upper stretch of the long diagram has a frame around its first three rows. The prime follows the entire parenthesized degree-three term. I kept the frame and the turn downward, which are absent from the continuous-line alternative.
+Neither of the two cancellations near the bottom yields a certain underlying reading. I retained the base doubts after their respective close-ups. The sign under the separate H² in the field square has a short right arm and remains open.

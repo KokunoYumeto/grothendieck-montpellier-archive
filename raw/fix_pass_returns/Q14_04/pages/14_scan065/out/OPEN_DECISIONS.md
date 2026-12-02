@@ -1,0 +1,5 @@
+P09/P11/P13. The dark L-shaped overwriting belongs to the list of bundles. The lighter middle turn under the last L is more complex than the sweeping class letters in the interline and the product. Both layers are retained at the shared subscripts.
+P14. Q and Z occupy the same space. The former angular letter is represented by the deletion convention, and the final oval is transcribed as Q. The two coefficient groups agree after the correction.
+P19. The cancellation reaches both words, and no separate replacement article can be located. The surviving words are retained despite the resulting French.
+The Cl in the line after P16 has a separate opening parenthesis after the joined C and l; on scan 63 P06 the additional loop runs straight into the preceding letters.
+Checkpoint timing. The instruction naming the checkpoint script in the final call is subject to the explicit 45-minute interval and prohibition on other checkpoints. The final call tests that interval before invoking the checkpoint script.

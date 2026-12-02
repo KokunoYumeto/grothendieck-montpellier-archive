@@ -1,0 +1,5 @@
+P05 and P20. One candidate includes a word outside its replacement span. In each case set the disputed verb once and retain the separate word where the page has it. For P05 the preceding pronoun also needs a separate correction to match the long second stroke in X01_c01.
+P13. Reusing the whole first candidate would repeat « comme dans 2 » after the second occurrence of the punctured-plane formula. G03 shows that clause only before the formula. Set just the cancellation and the following par in P13.
+P07. The two small letters attached to the target match the superscript on the orientation cover elsewhere on the page. Keep them and flag the descent target.
+P02 and P17. The dark bars hide some low letters. Retain the supplied doubts for those struck words. At P17 the second replacement is overwritten. The following soit supports the first alternative without resolving the strokes.
+The notebook's dash pair has no dedicated decision row here. After the area 1, the short horizontal separates prose. The maps lower on the page have longer shafts, and the negative sign before z is short. The base already distinguishes these functions.

@@ -1,0 +1,3 @@
+The typescript is upside down. I viewed the supplied group pictures and the tool's close-ups at their saved dimensions, turned through 180 degrees for reading. The box coordinates passed to crop.py refer to the unturned pictures. For instance, P08 is visible at the head of G04 after turning, although its assigned picture is G02.
+At P12 the dark spot could cover a final accent or be incidental. The violet acute on the preceding e is legible. I retained the two readings consistent with that acute, with the bare final e first.
+At P08 the printed v is clear even though the argument needs the restricted family w. The agreeing transcription is retained and flagged.

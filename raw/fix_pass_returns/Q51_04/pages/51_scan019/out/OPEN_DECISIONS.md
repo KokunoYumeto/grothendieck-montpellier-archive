@@ -1,0 +1,2 @@
+P03 and P04 share an interlinear note above the cancelled hypotheses. Counting its first short group as a separate et in P03 would print that group twice. I record the whole uncancelled question at P04 and the cancelled interlinear intègres within P03.
+The margin locations in the list all point to M01. I used the page order and leaders to locate P30 at the top and P33 beside the question about proper opens. P32 is the circled question and its pale reply in M01.

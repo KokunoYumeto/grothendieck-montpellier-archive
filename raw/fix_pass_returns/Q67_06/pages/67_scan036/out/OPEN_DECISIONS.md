@@ -1,0 +1,4 @@
+P05, P10 and P22. The two short horizontal traces are transcribed as a barred roman m so the abbreviation survives inside the source math delimiters. P22 has a further upright with a left foot. Its origin in an earlier f is possible, and is left open.
+P24. One offered form contains inline dollar delimiters inside the display. The decided reading keeps the surrounding display and represents the trailing donc as text within it.
+P25. The single line between the two z characters is set as the fraction bar. It could also have served as the lower letter's conjugation bar, but there is no second line. The final short bar is written at the upper right of the parenthesis and denotes conjugation.
+P26. The long left-hand boundary sets the passage apart as a margin note. It is not a letter or a part of the mathematical expression.

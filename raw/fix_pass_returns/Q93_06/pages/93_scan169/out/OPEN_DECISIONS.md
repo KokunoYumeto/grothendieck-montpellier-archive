@@ -1,0 +1,2 @@
+P08 has three fine diagonal strokes and a final heavier one. Their endpoints and the coefficient 2 identify the differential. I represented the headless strokes as maps in the same direction as the first headed stroke. I retained the small tap above x and marked the short oblique mark beside the last stroke as a possible minus. No 1 is visible there.
+At P09 the dot beyond the blackened Ω is distinct from the cancellation, so it remains on the deleted letter. At P10 one dot is over 1 and another is over the entire ruled expression, as in the original overline notation.

@@ -1,0 +1,5 @@
+The list strokes on this scan do not all have the same endpoints. In P01 and on the left of P14 a single shaft lies between two commas. The right of P14 has separate short touches, as in scan 39 P08. Map shafts turn or thicken at the right; the clearly made head in P23 supplies a comparator.
+The leader above X in P07 gathers the Y formula only. The alpha on Y has no separate closing bracket. F in P09 has visibly detached parentheses. The two lettered passages must not repeat the added formula.
+P10 contains the canceled start. The next complete line continues directly into base below. P11 and P12 each keep the words at their own position. The isolated dark fleck before T in G03 has no recoverable word beneath it.
+P20 has a prime but the preceding peaked form and lower hook cannot be divided securely into the two expected S letters. The peaked alternative is placed first; the expected reading is kept beside it.
+The two flat n bounds are distinct from the manuscript's high angular N in the corollary and the inserted lower hypothesis.

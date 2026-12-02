@@ -1,0 +1,4 @@
+P02's raised phrase has one leader that ends between the heavily retraced family symbol and “tels que”. The source spans split the phrase after its first word and place it before the sentence. I kept its physical location as a TeX source comment and set the entire insertion once at P04. Both reconstructions there read the heavy letter as mu; the ink leaves open whether a lambda was replaced underneath.
+The upper lambda-zero in P12 has an extended leg. Unlike the u row immediately below it, it has no separate horizontal cancellation. The crossed expressions retain their doubtful parts.
+The outer vertical stroke beside the two C equations runs into their initial ones. The tiny pencil 11 at the lower-left edge is the archive's sheet number, already recorded in the page comment.
+In P13 the hook and short vertical thickening in the last index allow a plus. The symbol yielded by that very row is explicitly identified underneath with u-one.

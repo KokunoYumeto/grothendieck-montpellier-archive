@@ -1,0 +1,1 @@
+P13 and P15. The packet supplies notation for one or two underlines. Both signs have three passes below the plus. I nested the existing \underline command three times. The three strokes are separate at P13 and joined at their left turns at P15.

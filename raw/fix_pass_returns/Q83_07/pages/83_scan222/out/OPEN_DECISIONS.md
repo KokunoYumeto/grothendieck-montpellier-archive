@@ -1,0 +1,8 @@
+# Q83_07_83_222
+- P01 and the correction before présent. Two characters share a type position. Both forms are recorded where their strokes survive. At P01 the resulting French determines the order q then u. Before présent the black apostrophe and the blue handwritten e distinguish the layers.
+- P02. The final n appears to belong to the abandoned mon, but its arch has no crossing. The deletion ends after mo and the n stays visible before tant.
+- P11. The beginning and ending were corrected separately. The apostrophe survives the x row, and ant or ent remains possible under the accented ending. Whether the middle cell contributes a standing e is unclear. The masculine plural énoncés favours és.
+- P13 and P17. The last x's after the first aplatissement obscure the continuation. At the end of dessèche the middle x falls on a space. The readings keep the uncertain portions local to their original positions.
+- P21. The blue sign could be transcribed as an instruction to start a paragraph or as a drawing. The supplied drawing preserves the two upright strokes and their unequal arms. The adjacent words have no independent blue underlines.
+- Additional readings. The capital Q of Quatre agrees with the text. A separate x at the line break in énoncés leaves one unreadable type position, represented by the packet's illegibility macro. The observed black apostrophe before the inserted dès à is represented alongside the blue replacement e.
+- Checkpoint timing. The closing instructions mention both scripts together, while the timing paragraph permits a checkpoint only at 45-minute intervals. The checkpoint script creates a ZIP on every invocation. It is therefore conditional on a due interval in the final call.

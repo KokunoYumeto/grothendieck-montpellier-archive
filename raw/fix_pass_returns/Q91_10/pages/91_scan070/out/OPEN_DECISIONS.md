@@ -1,0 +1,4 @@
+P07 is the display wrapper and P08 its contents. I retained one diagram. P08 begins inside the underline argument in the packet, so its replacement starts with the grouped doubled letter.
+The long rejected passage contains shorter cancellations of its own. I distinguish the bracket around the final W^a from a mathematical underline. The U after it remains standing.
+At the first family and the lower inclusion, the initial loop of script U and the transverse stroke through fraktur X differ. I retained both forms and flagged the mismatch in the rejected draft.
+The instruction to run the checkpoint writer with the feedback can conflict with the explicit 45-minute cadence. The writer unconditionally saves a new ZIP. The final call therefore checks the elapsed time and invokes that writer only if a 45-minute checkpoint is due.

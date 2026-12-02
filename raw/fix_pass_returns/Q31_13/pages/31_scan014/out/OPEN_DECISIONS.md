@@ -1,0 +1,4 @@
+P01 covers the whole cancelled typescript. Its two marginal annotations Z_s and Z are inside this span and were kept once, opposite the lemma. The manuscript page number is 29, and the separate pencil folio is 13.
+The two rightward strokes differ. S′ to S has only a turned end, whereas H′ to G′ has a distinct arrowhead and a tilde above the shaft. The predicates of the first map settle the reading of the smaller turn.
+P01_c01 shows a black overtyped cell before the standing est. The earlier word is not independently recoverable there, so the transcription gives est once. P and Z are on the line in darker ink; no additional insertion leader or crossing was drawn through them.
+In P01_c03 the vertical and horizontal serifs of I are superposed on another type. The older type could have an arm or bowl; the following printed I names the set. The text gives the standing I with the common subscript S.

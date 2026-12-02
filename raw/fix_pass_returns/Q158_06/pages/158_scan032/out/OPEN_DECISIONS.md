@@ -1,0 +1,4 @@
+The alternative marks a whole parenthetical sentence as inserted at several partly overlapping places. Its opening and closing curves are ordinary parentheses, and the text continues on the next line. I preserved each standing segment once.
+The R in the quotient has a large closed loop on its left. The prose and relation label on G02 have a stem with a short return at the foot. The forms denote the same relation; I used the script form at the quotient.
+The sign between u and M after the struck tout can look like a plus. In X01_c01 its long stroke bends to the right below the crossbar. A hurried membership sign fits the stroke and the quantification, so the existing reading stands.
+P02 has an overwritten middle without a separately recoverable former ending. I read the lengthened word as Soient.

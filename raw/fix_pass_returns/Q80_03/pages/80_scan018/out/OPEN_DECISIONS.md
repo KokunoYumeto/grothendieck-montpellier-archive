@@ -1,0 +1,5 @@
+I read the sloping cancelled note on the native P26 crop and also turned the crop without changing its scale. The broad zigzag crosses the entire note.
+In P06 the isolated point by Z cannot be assigned firmly to a subscript. P07 retains the tentative small struck sign below the long union condition. It is visible at the bottom of G01 and top of G03.
+P16 and P17 use the same pair of letter shapes throughout the order test. The winding first stroke and long second tail admit Latin and Greek readings. I keep the same preference at both listed places; the intervening unlisted occurrences give no independent basis for a change.
+At P09 and P10 the old E and the outer D have distinguishable bars. P15 has a plain outer D. P18 has a shared upright and cross stroke, with no second identifiable old letter, and a dotted subscript.
+The closing bars in P07 and P24 reach the raised star, whereas on scan 17 P33 the stroke stops before it. In P24 the separate right-hand bar sits below the star and covers the index alone.

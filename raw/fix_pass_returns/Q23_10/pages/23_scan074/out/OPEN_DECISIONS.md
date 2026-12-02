@@ -1,0 +1,2 @@
+The ovals, relocation arrows and left-hand return stroke on G04 belong to the proofreader. Omitting them loses directions that correspond to the three margin notes; treating them as mathematical delimiters changes the equalizer. The transcription draws the enclosures and keeps the arrow heads in their written positions. The oblique hatching at the far right of the two ovals has no identifiable text underneath.
+P12_c01 falls on the hatched arrow in P11. That crop supplies the struck detail for P11; P12_c02 shows P12's own left arrow on the next line.

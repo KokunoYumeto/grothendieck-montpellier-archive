@@ -1,0 +1,3 @@
+The two margin blocks clip different portions of the same diagonally written area. I followed the baselines across the packet close-ups and also viewed two of those same close-ups rotated at native scale. The Ici note ends at the long striking. Foncteur begins the next note and spécial alone is underlined.
+The inserted B belongs after A-algèbres. One lettered alternative includes it with transformant on the preceding line. I placed it once at the position of its ink.
+The formula after qu'on a has a long angular leader and distinct underlining of W. There is no continuous closed rectangle. I used the insertion macro for the leader.

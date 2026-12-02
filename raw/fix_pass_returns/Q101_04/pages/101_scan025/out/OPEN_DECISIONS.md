@@ -1,0 +1,2 @@
+The marginal bracket spans the argument for (b). I kept its two slanting lines as one note. In Corollaire 3 the trace letter has a pointed right turn and a shorter lower return than the fuller square form on scans 23 and 24. Its left spur remains open.
+The listed insertion of zero includes math delimiters, and the base already supplies them around this place. I used the insertion macro inside the existing math span.

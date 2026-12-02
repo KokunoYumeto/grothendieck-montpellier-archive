@@ -1,0 +1,4 @@
+P08 and P10 have a boundary glyph with a tall, isolated arched entry like that of 61 P12. At P11 a flat loop returns into the top of D like 62 P10. Both writings denote the same boundary. The edition preserves the difference in the written symbols.
+P13 has crossing diagonals, in contrast to the closed a in the fixed pair and the first tangent-plane index. The displayed letter is retained, and the implied a is recorded in MATH.md.
+In P16 the second point index is reduced to a dot. The first occurrence of that tangent plane shows an a with a distinct exit. A pen touch could represent a very small a here; the presence of the mark is certain. The reading retains both possibilities. The standard command \cdot represents the dot.
+The upper hyphen belongs to vectorielle-, while the long curves below the raised words are the insertion leaders. Only the baseline closing parenthesis belongs to the surrounding aside.

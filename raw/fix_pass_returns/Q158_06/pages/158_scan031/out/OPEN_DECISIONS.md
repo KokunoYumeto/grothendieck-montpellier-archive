@@ -1,0 +1,2 @@
+In P04 the upper δ labels the cancelled line from G₀. Its end runs into the cancellation. I took the line as an unfinished arrow on the evidence of the map immediately below. The base already supplies surrounding math delimiters, so the replacement uses the arrow in those delimiters.
+The pale blue spot beside the tall opening brace on G01 has neither the colour nor the path of the black brace. It is omitted.

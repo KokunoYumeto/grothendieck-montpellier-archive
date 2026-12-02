@@ -1,0 +1,3 @@
+The upper cancelled clause has a leader back to Dedekind. Its uncertain text is recorded once at the supplied position. The filled block carries no recoverable letters.
+The margin rows supply no location or words before the alternatives are opened. The blind inventory identified a block, two arrows and the folio. Comparison at step 3 locates P31 and P33 at the same upper arrow and P34 at the lower arrow already carried by P32. P33_c01 and P34_c01 show the actual two signs. Each arrow is set once.
+The close-up of P12 includes the full boundary between the cancelled and inserted clauses. Its long extent reduced the enlargement. The intact clause also appears in G03 and repeats at P17.

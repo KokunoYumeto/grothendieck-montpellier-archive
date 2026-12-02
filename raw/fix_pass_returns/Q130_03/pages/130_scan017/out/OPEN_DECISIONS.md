@@ -1,0 +1,1 @@
+The annotation à priori occurs both as an insertion candidate and as a marginal candidate. Its pointer meets the text just after the rational-number symbol. I transcribed it once at P28. The brown trace beside the opening enumeration follows a paper crease.

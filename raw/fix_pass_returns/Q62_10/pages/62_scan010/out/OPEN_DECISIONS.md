@@ -1,0 +1,3 @@
+The margin-note locations in the table are displaced. P27 is the circled formula below the affine equation in G02, P28 is the middle-left verbal note, and P29 is the bottom-left note. I used the close-ups of the corresponding physical marks and named those pictures in the rows.
+At P20 the existing single underline represents the wavy line beneath both words. The replacement span contains both words and their underline, so both belong in the row. At P22 the doubled projective-space P is rendered with the standard LaTeX command \mathbb.
+For P12 the lowered product 3·3 denotes degree nine. The writing after it is crossed. At P19 the cubic was kept as written and the missing affine coefficient was flagged.

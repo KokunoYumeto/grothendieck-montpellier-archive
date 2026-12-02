@@ -1,0 +1,3 @@
+P05/P08. I read the straight-legged sign for the local group as capital Pi. The projector on scan 45 has a right leg with a pronounced curling foot. The two local-group occurrences on this page have short, uncurled feet.
+P10. The ending of the compressed verb is clear. The short approach to the dotted i could absorb an initial re, so I retained both readings and put the shorter first. The mark after au has the same stroke order as the barred m on scan 43.
+P21/P22 and X01. Both upper leaders run to gaps in the baseline. The short shafts between the space letters have weighted right ends, especially the shaft beginning at U. The last line has the same direction with an extended head. I used the arrow on each immersion and kept the two leader strokes out of the formulas.

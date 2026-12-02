@@ -1,0 +1,2 @@
+X01 has two letters in the final tensor factor. The slanting strokes match the plain N just before the tensor sign. The more heavily completed bowls give B the later position, consistent with the displayed coaction.
+The height of the second stroke in tt varies. P14 has a long first downstroke and a short crosspiece on the second. P05 has a projecting crosspiece like scan 4 P03, but the two successive stems here can be followed separately. Scan 2's quantified signs have a tighter crosspiece.

@@ -1,0 +1,2 @@
+The upper object in the diagram and all four fibre symbols have the same two-bend E. I used the script E throughout, including in the closing projection, while retaining the manuscript's plain B.
+In the second Hom formula a curl touches f where its index could stand. The formula favours the pushforward, but the curl also fits the letter itself. I kept both readings and retained the unpaired closing brace.

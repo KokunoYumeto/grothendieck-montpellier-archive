@@ -1,0 +1,2 @@
+At P15 I considered the offered plus-minus and a barred or crossed letter. The horizontal below the f-shaped mark ends with the cancellation to its left. I kept the inserted mark uncertain and read the earlier loop and horizontal above the deletion as de. P15_c02 isolates the standing sign. Only P15_c01 was used on the struck word.
+In X01_c01 the cancellation does not reach the tall letters of bles. I marked its drawn extent and flagged the surviving word fragment.

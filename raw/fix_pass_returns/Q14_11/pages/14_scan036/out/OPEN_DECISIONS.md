@@ -1,0 +1,2 @@
+P13 uses the standard LaTeX `\overline{\mathrm m}` for the writer's abbreviated “même”. The upper bar is straight and the lower letter has a hump. The isomorphism in the pencilled margin has those strokes in the reverse order.
+The page list calls the margin note absent, but its allotted base span already holds the diagram. I set that span once and kept the doubtful raised degree within its source node.

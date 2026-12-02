@@ -1,0 +1,3 @@
+P16 has small x and y beneath the waved letters as well as an insertion above them. The edition uses \underset to retain their vertical positions. Whether the lower letters replace the upper ones is not evident.
+P27–P28 cross the manuscript line break. The accented à has a body extending to the right, unlike P09's colon. At P28 the paler y and j remain discernible under x and i. The deletion macro records the overwritten forms, without positing a separate cancellation stroke.
+P43 is upside down relative to the mathematics. After inspecting the saved crop, the same pixels were turned through 180 degrees in memory at their original dimensions to read the note.

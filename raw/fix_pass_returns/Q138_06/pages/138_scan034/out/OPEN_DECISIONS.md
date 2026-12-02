@@ -1,0 +1,4 @@
+P01. The vertical equivalence above the bracket has two strokes, represented by a wave and a neighbouring vertical bar.
+P03. The initial shaft lacks a distinct head; the final shaft has a terminal tick. Both link successive terms of the exact sequence, giving rightward arrows.
+P04–P23. Pi varies in pen pressure and curvature. The explicit reduction map joins the fine and heavy forms, with the same projecting roof, high separate legs and level indices. The also.tsv ID identifies the exact replacement where a bare formula repeats; including context inside its replacement would duplicate printed words.
+P09 and P14. The hatching obscures part of the old argument and one initial group factor. A tall upright with top arm favours Gamma in P14; the following product has Gamma written cleanly in second position.

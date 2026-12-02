@@ -1,0 +1,3 @@
+At P16 the curve at the left of petit continues underneath it. Its rightmost hook belongs to the t. I represented the raised word as an insertion. Scan 89 P03 has two separate round brackets as well as a leader.
+At P08 the opening parenthesis of the argument has an extra short stroke and a retraced curve. The outline of the argument and its closing parenthesis correspond to the display immediately above. I kept one opening parenthesis.
+P19 has the initial curl of the following dit, but the second group is compressed into a dash. The note records the competing reading without expanding that group.

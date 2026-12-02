@@ -1,0 +1,4 @@
+P18. The two outer roofs are plain, and the intervening V below the tensor product has clear paper above it. The comparison with scan 14 is local: in that margin the denominator lies in dense overwritten ink. Here the missing roof is identifiable and the corresponding issue is flagged.
+P19 and the transition to c). The words de a) et b) fall below the cancelled passage. Their separate leader reaches the end of conclut before the comma. They have been placed there with the cancelled en accounted for separately.
+P21–P24. The I arrow has a projecting right tip. On the two P maps the tip is nearly flush with the shaft. The source, target and explicit predicates identify both as arrows.
+P31. The listed replacement span covers only the letters inside an existing underline. A separate, nonoverlapping edit makes the old outer group neutral, and the P31 row sets the visible partial underline. The entire word is retained.

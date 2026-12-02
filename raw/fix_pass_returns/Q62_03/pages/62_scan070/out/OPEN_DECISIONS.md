@@ -1,0 +1,3 @@
+At P04 and P09 the ink lies directly over earlier letters. The deletion macro records the earlier form and the evidence cell describes the superposition. P10 retains doubt because its underlying letter is darker and harder to separate.
+At P16 the sign in the radical has a more prominent central tooth than the corresponding dash in P17. The possible signs and the algebraic discrepancy are recorded separately.
+The final-call instruction mentions the checkpoint script, while the timed rule permits a checkpoint only at a 45-minute interval. The final call checks elapsed time and invokes the checkpoint writer only if an interval is due.

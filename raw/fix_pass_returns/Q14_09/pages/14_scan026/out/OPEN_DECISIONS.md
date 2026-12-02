@@ -1,0 +1,1 @@
+The X03 span begins with a closing math delimiter. Its adjacent words belong to P18 and P19, so this short unique span identifies the point a without overwriting either decision. The visible sign between z and z′ on this page has a projecting vertical stroke; the corresponding sign on scan 25 is a solid patch. I used the barred roman m as on scan 25.

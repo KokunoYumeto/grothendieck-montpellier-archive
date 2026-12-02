@@ -1,0 +1,3 @@
+The subscript on the tilded symbols is deliberately inked out several times. The standing letters nr and the interpretation u underneath a deletion are different claims. The page retains the base doubt where the cancelled letters cannot be recovered.
+P16 already lies inside a display. The visible parentheses are supplied within that display. P31 has a separate cancelled opening above the long deletion, and the added Si S' est un stands above the upper edge of the cancelled block.
+In P09 the single cap covers the overwritten letter. The uncapped R-to-V corrections in the same paragraph preserve the bowl and short diagonal of R particularly clearly.

@@ -1,0 +1,4 @@
+P03 and P08. The comparison splits TeX commands and comments between places. I kept the diagram wrappers for the arrays visible on the sheet. No separate manuscript word stands at the P08 boundary.
+P04. Each candidate covers a different extent. I used the three-row diagram with the exponential above it, retaining doubt only at the unresolved labels. Its ink belongs to a different group from the ring diagrams below.
+Checkpoint timing. The instruction about the final call also mentions the checkpoint script, which always creates a ZIP. I run that script only when a 45-minute checkpoint is due, as the explicit timing instruction requires.
+The lettered P03 reading folds an editorial percent-comment and the opening diagram command onto one line. That hides the diagram in TeX. The applied row keeps the manuscript's donc and the needed diagram opening, omitting the nonprinting comment.

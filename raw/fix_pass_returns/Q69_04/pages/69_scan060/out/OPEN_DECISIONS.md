@@ -1,0 +1,5 @@
+P11. At the right of iso there are two curves. The first closes the parenthesis opened before pour. The second runs into the insertion leader. The abbreviation is therefore read without a further s or m. G03's avec iso and G05's longer Isom supply comparisons.
+P12 and P14. The first interlinear can ends with a detached upright. The second ends flat and its independent bending stroke is the leader. The different endings are retained.
+P18. The two uprights share horizontal rails. A double-struck I and a retraced I both name the set used below. The visible shape can also be transcribed as II, though a numerical two does not fit the statement.
+P19. The stroke under dans stops before the triangle and cannot delete the phrase dans Delta. The heavy initial of Alors also meets the inserted vertex name.
+P31. The short mark between the two powersets has a single blue middle and no upper arm. The surrounding parallel grey lines continue across the sheet. The ink supports a minus; the classification requires the smaller powerset to be included in the larger one.

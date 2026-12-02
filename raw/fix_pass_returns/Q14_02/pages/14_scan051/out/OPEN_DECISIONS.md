@@ -1,0 +1,3 @@
+The script groups four squares into P01. I kept the two-by-two arrangement, its captions and the separately listed margin note. The broad B and a possible underlying A in III cannot be separated confidently; the doubt is confined to that letter. The small point beside Y in II is visible and stays. The second-case X-label in the diagram and prose has the closed right loop of phi; the fourth-case psi is open.
+The margin note queried as absent at P17 already occupies its own span in the base. The braced reading replaces that span once.
+P14 uses the standard LaTeX command \textquoteleft{} for the single visible opening tick. It occurs in the base but is absent from the tool's command inventory.

@@ -1,0 +1,3 @@
+P27–P32. The six proposed margin entries are already printed as section headings beside the corresponding text. Each group image contains one occurrence. Retain the section headings and omit duplicate entries. The separate marginal ?, ! and !!! remain at their own positions.
+P34. M01 cuts the slanted pencil note short. The overlapping G04 image shows its full extent. The pencil strokes and their final exclamation remain distinct from the darker word analyse on the crossing line.
+Checkpoint timing. The instruction for the closing feedback names both series scripts, while the checkpoint rule permits a checkpoint only at 45-minute intervals. In the closing call the checkpoint is conditional on an interval falling due. The final packager runs immediately on completion.

@@ -1,0 +1,1 @@
+P04. The first close-up fell on the final words of the cancelled block. The repeated deletion in reading B spans several anchors. The connective belongs above the upper-right edge of that block. P04_c02 isolates it. I used that crop for the decision.

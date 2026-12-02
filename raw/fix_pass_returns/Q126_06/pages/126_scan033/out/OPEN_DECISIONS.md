@@ -1,0 +1,5 @@
+# Editorial decisions on scan 33
+P05. The clear primes after T in G01 and after g in G03 are short detached strokes above the baseline. The heavy mark after the second X extends down to the baseline. A cancellation is visible; the underlying prime remains doubtful. The raised star belongs to g.
+P08. As on scan 32, the smaller cross survives to the left of the larger one. G lies under the latter. The full-sized T after the small diagonal has the same baseline as the diagonal. A space after the inclusion command keeps T a distinct symbol in LaTeX.
+P02 and X01. The first apparent crossbar under the product in G01 runs continuously out of the multiplication sign and up into the loop of S. Scan 32's lower left product instead has a detached transverse stroke on the index. The readings of these two places reflect that difference. X01_c01 was an exploratory close-up for P02; it warrants no change there.
+P24 and the extra row. The listed interval covers only B.F.K.; Rives remains separately after the watermark comment in the base. X01_c02 records the actual end of the last written line. Both printed-name readings are omitted from the handwriting.

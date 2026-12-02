@@ -1,0 +1,4 @@
+P03 and P09. At both occurrences the word même is abbreviated by a low m with a separate bar. The same LaTeX form is used for both, preserving the visible abbreviation.
+P16 and X01. The apparent underline beneath objet initial extends left across the words of the cancelled line. X01_c01 shows that the shorter dark marks below it merge into the overwritten letters. There is no independent underline spanning the phrase. X01 removes the underline command and leaves a plain TeX group around the words.
+P17. One colour close-up of the crossed lines leaves parts of the example undecided. The doubtful readings of the base have been retained. The mathematical example used to check the standing text is not substituted for this cancelled example.
+P21. The relation is written with two waves and a straight line below. The standard LaTeX command \approxeq preserves all three strokes. In context it compares categories.

@@ -1,0 +1,2 @@
+P03 has a bottom edge with a plain endpoint. The companion diagram fixes its direction. I kept the headless tikz-cd edge because it records the visible shaft while representing the same map.
+P05 has a dark round superscript with an exit stroke. I kept the open reading localized to this notation. The small linking stroke before the second triangle does not clearly establish a different word from the base.

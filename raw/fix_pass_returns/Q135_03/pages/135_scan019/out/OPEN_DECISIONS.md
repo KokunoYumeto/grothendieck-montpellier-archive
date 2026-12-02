@@ -1,0 +1,3 @@
+P11 lies inside the base's outer underline. The first extra row removes its overly long rule while keeping a neutral group. P11 sets the complete word and the shorter rule visible on the ink.
+The whole draft at P12 is cancelled, including the formulas still legible underneath. In its map of two arguments, a space terminates the LaTeX command for × before G. This preserves the written product and keeps the command valid.
+In P01 the bottom group letter of the upper-right annotation has an open bowl in P01_c02. It lacks the conspicuous foot of G in P01_c03. The action calls for G, and the difference between a hasty G and C is left open.

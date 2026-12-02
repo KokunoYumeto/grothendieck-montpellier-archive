@@ -1,0 +1,1 @@
+P01. The detached oblique falls toward the left stem of the script H. It could complete a written flourish or act as a separate accent. The ordinary degree-q cohomology notation favors the flourish. The alternative \grave records the single falling stroke, whose shape has no second arm like the outer check.

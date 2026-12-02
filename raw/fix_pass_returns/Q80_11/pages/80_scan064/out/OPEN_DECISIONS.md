@@ -1,0 +1,4 @@
+P14. The angular top is superposed on a bowed D, as in the diagram correction. The small bent mark is visible low at the right. It can be the index of the old D or of the replacement gamma. The later unindexed gamma favours the former. Both attachments are retained.
+P25. My blind reading identified the adjacent u. The node coordinates in base.tex distinguish that u from the angular mark immediately above-right of it. P25_c02 shows the correct mark; the oblique pseudoline passes through it. Its form stays open.
+P30 and P43. I use $\overline{\mathrm m}$ for the barred abbreviation in both positions, following CS09. P30_c01 caught the underline below que; P30_c02 isolates the sign on G03.
+P35. The alternative prose describing the drawing has no corresponding ink at this position. The drawing already appears with its labels in the page.
