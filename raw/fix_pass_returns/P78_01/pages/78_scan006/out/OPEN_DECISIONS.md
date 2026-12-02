@@ -1,0 +1,4 @@
+P07. The upper cancelled phrase has a leader to the baseline as well as a separate crossbar. Both its insertion and cancellation are recorded.
+P11 and P12. The visible s after cotés and the word arête are kept. For the expected cycle incidence, each combinatorial side joins two vertices. The accent following t in cotés is distinct; the group shows no additional roof over o.
+P16. A single interlinear replacement runs from the opening parenthesis before Lorsque through ont. The listed interval starts after Lorsque and stops before ont. Its answer contains the complete insertion, and two uniquely anchored extra rows absorb the old outside words to avoid duplicating them.
+P17 and P18. The two higher cancellations and the cancellation before distinctes are physically separate. Neither passes through the surviving conditional clause. The erased words and one accent remain partly open.

@@ -1,0 +1,3 @@
+P14. The relation has a separate wavy stroke over two lower strokes. I used the standard \cong to preserve all three.
+P48. X01 enlarges the source of iφ. The accent has an angular left tip and a right downturn. It could be a retraced tilde. Its shape does not justify replacing the agreed accent by a bar or removing it to fit the composite. The type discrepancy is flagged.
+P53. Both the serifed I and the curve of C survive. I used \deleted{I}C for the overwritten letter and its replacement under the packet's correction convention. There is no separate striking stroke. The order follows the preceding essential-image condition.

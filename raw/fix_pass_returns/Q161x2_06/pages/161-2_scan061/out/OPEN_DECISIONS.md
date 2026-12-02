@@ -1,0 +1,3 @@
+G06 and G07 contain a canceled proof extending across three listed places. Each segment preserves the common cancellation and its own interior revisions. At P31 the arch with E below it is placed beneath Fil as it is on the page. The short crossed argument there differs in height from the clear capital X before the equality.
+P34 and P40 describe the same pointed insertion. It is transcribed once in the corollary. The unlocated margin rows became identifiable from the alternatives. The separate pencilled 60 is already the archive-sheet comment.
+At P39 the questioned equality is written at the preceding bound, and the final inequality has an empty right side. The transcription retains both placements. The lower-edge crop X01 confirms the existing last sentence.

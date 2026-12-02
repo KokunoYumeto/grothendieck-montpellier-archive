@@ -1,0 +1,4 @@
+The whole draft from Corollaire 5.3 to the foot of the sheet has a large cancellation. Short horizontal strokes and the tight zigzag on the line beginning 1+m are separate cancellations inside it. Each is transcribed within the outer deletion. Distinct baselines delimit P15–P22 where one proposed reading spans several places.
+At P10 the heavy parallel lines over the faint diagonal and the vanishing statement support the final equals sign. The earlier configuration cannot be separated confidently. At P11 a rectangular blot has no legible operator. Its possible signs stay under the doubt mark.
+X01_c01 shows one continuous baseline through the letters of donc. The first reading stands there.
+The final length check shortened the ink descriptions for P04. The independent LaTeX readings in those rows were retained verbatim.

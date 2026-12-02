@@ -1,0 +1,3 @@
+The comparison splits the two ends of a supposed parenthesis around “de hauteur”. G02 has a single leader for the inserted $G_0$ and a separate matched pair around “= rang”. I removed the surplus closing stroke at P10 and the corresponding opening stroke through X01.
+The left-hand ring squares have blunt connectors. I kept the packet's headless diagram notation. The two hooked embeddings on the line below have distinct pointed heads.
+At P11, P18 and P22 the hatching leaves too little of the cancelled symbols for a certain identification. The doubtful readings retain the packet's first guesses.

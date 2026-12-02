@@ -1,0 +1,3 @@
+The notebook writes a raised cross on the two units at P36 and at P08. At P22 the comparable mark meets the top of a closing parenthesis, so its status is less certain. P26 and P36 have a flat bar beneath a separate wavy stroke. The arrow carrying D in P22 has a distinct pointed end.
+The stroke after Γ at P32 has a loop and an oblique return, with no closing delimiter after C. Whether it cancels an abandoned letter or starts a parenthesis remains open.
+The word hom in G03 is followed by a low dot. There is no second run of letters for homom. I kept the packet's word. The scrap before D_g−D_f was examined once under its cancellation.

@@ -1,0 +1,3 @@
+P11, P12, P24 and P25. The margin prompts give no coordinates. Two pen densities and the leader locate the notes. The pencil name is transcribed once at P24. The boxed qualification in ink belongs inside the deleted passage at P10. The bottom-left 8 is already the archive sheet number.
+P15 and P23. Some lettered alternatives include words from the next place or their own math delimiters. The replacement ends at the original boundary so the page contains each formula and condition once.
+P07, P10 and P16. The cancellation strokes allow parts of the underlying text to be read. The unresolved portions keep local doubt marks within the deletion.

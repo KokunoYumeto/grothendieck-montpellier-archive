@@ -1,0 +1,4 @@
+P06 and P07 have pale letter bodies underneath darker work at the coefficients. I used the packet's deletion convention for superseded letters. The older outline on P06 is less distinctive and remains doubtful.
+For P08 I used the standard overline on a roman m to show the two strokes of the abbreviation. The opening square bracket before Ce dernier fait has no closing stroke before De plus.
+In the kernel notation, the surrounding words, period and relation signs establish the baseline of A and B. I used left subscripts F and p for the lower letters, including the two occurrences on which the earlier readings agree. The indices on t and omega, in contrast, stand on the right.
+The plural on this scan has a separate tall l arch and a falling s at both P01 and P27. The singular dual on the same scan supplies the vowel. On scan 3 the boxed word has a detached medial fleck and a joined last stroke, which left that vowel open there.

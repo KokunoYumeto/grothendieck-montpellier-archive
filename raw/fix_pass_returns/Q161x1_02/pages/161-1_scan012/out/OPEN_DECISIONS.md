@@ -1,0 +1,4 @@
+P10. The final delimiter of the displayed enumeration sweeps through a single curve. I used parentheses for the manuscript’s enumeration of the two members of J. The definition of J as a subset is explicit above.
+P14–P16. The small formula is interlinear, on the line labelled inc, and the large formula is on the line labelled res. I transferred the small formula from P14 to the position following inc in P16. Both formulas and both labels occur once in the transcription.
+P24. The bracket dips before Φ and turns up at the end of the small words above it. I treated it as an insertion line and retained the underlying formula. To read the sloping note I also held the existing G02 and P24 pictures level in memory at their saved scale, with no further cut from the scan.
+The 2) at the left of Pour lines up with 1) of the definition. Its numeral and separate curved bracket belong to the enumeration, outside the adjacent margin note.

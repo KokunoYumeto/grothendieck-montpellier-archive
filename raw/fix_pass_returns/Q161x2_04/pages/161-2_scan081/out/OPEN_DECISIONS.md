@@ -1,0 +1,5 @@
+P03. The foot of 1 in the double-primed label is unusually heavy. A second numeral cannot be disentangled from its strokes, so the transcription records the visible 1 and both primes.
+P26–P28. The later occurrence writes initial I with a cap and foot and S with a high hooked entry. The earlier inf and sup have low initial strokes. The same operations have different capitalization in these two lines.
+P31–P33. Both 5 and 6 can be traced in each overworked numeral. The curved arrow begins at the Topos label and points above the preceding item. This fixes the preferred order of the replacements. The short TikZ coordinate opener at P32 is part of the drawing instruction and is preserved.
+P35. The middle stroke is the wave, with a separate line on each side vertically. The standard LaTeX construction \mathrel{\overline{\simeq}} reproduces all three strokes in their observed order. The parenthesis belongs to the following explanation.
+P43. The place locator describes an additional margin note. Its text span is the existing note at the head of the page, and the handwritten brace joins it to the two doubly circled entries. It is recorded once.

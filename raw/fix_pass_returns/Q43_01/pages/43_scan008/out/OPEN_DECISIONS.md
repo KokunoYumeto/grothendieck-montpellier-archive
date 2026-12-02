@@ -1,0 +1,2 @@
+P42 and P43 have only page-wide locators. The page has a gloss at the right of the divisor display, an inline parenthesis beneath it, and an oblique note at lower left. Comparison with the revealed spans assigns the right gloss to P42 and the oblique note to P43; the parenthesis is already transcribed in the body.
+P34. The small de is on the raised continuation of the replacement, but lies outside the listed character span. Its placement is recorded using the adjacent extra correction.

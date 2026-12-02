@@ -1,0 +1,2 @@
+The case letter after the cancelled paragraph stood outside P10's replacement span. G02 and X01 show an open c before Supposons. I set it through the extra table. The other reading's list command would have repeated that label.
+The old equals at P17 precedes, in the raised writing, the two diagonal strokes which cancel its right-hand side. I kept its position and extent. The margin close-up was also viewed rotated at its original scale to follow the three lines.

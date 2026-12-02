@@ -1,0 +1,3 @@
+The first corollary is cancelled as a whole with a faint pencil X. Its local dark cancellations, circles, and insertions are separately indicated. The closing square bracket at the image formula is clear; the heavy opening stroke can be square or round.
+The middle-left and bottom-left locators cover multiple notes. P37 belongs to the underlined support question in G01. P38 denotes the separate hatch below it, whereas the circled 1.5? belongs to P39. The latter was cut under P38 before the variants identified these spans. The unreadable hatch is retained from the base on G01.
+In P33 the dark hat overlaps the end of a word in the paler oblique margin. Its two arms match the hat in the finite-trait insertion of 1.6.

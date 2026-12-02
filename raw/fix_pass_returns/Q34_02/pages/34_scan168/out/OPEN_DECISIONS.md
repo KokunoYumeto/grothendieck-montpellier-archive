@@ -1,0 +1,3 @@
+The page uses hom and hom. in its running text. The natural hom in G03 and the two occurrences below the section in G04 have one h and one short final run. None shows a second written om.
+For the fibre index on this sheet I used y. Its short left arm rises into a fork before a long angular return, especially in the G02 group definition and the fraction in P23. The index read η in 161 (6.5.4) has a single rounded hook. At P24 the foot of X touches the space of the bar, unlike the separated stroke in P28.
+The sloping proposal to replace U or y by T is written once, inside the left marginal outline. I kept it at P37 and left the continuous raised line for U and ξ at P07. The two verticals in the independent diagram end without arrowheads.

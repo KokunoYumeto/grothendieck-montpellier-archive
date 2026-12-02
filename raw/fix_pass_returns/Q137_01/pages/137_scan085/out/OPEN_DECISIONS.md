@@ -1,0 +1,6 @@
+P01, P03 and P04. The degree and multidegree spaces are related. In P01 and P04 the pen returns around the foot of P, leaving a long closed loop. P03 has a single downstroke. The three forms follow their individual strokes.
+P08 and P12. The two forms of « même » after De use a bar and a hooked lower stroke. Standard LaTeX \overline{\mathrm m} keeps the abbreviation on both lines.
+P14. The strike beneath the raised par un groupe has remnants of writing. A single illegible group records that ink without guessing the number of lost words. The adjacent question and the standing quelconque appear elsewhere in the page.
+P20. The proposed slot is after Γ*(M), while the leader's tip stands before sur. P20 leaves the proposed slot empty. Extra row X01 inserts the full parenthesis at that tip.
+P25. The left-margin question already has a place at P24. The 84 at the foot is preserved as the archive foliation. The vertical at right closes the bracket opened before the second De.
+The feedback instruction mentions a checkpoint alongside the final series check. The explicit 45-minute rule governs checkpoint creation. The final call checks whether an interval is due and runs the final series check in either case.

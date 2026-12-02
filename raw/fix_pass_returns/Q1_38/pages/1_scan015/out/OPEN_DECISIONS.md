@@ -1,0 +1,4 @@
+The margin places P37, P38 and P39 all point to page.jpg. The scan has two diagonal notes. In the independent reading these were provisionally indexed top to bottom as P38 and P39. Comparison with the base assigns the upper note to the existing P37 and the lower to P38. P39 would duplicate the latter.
+P37 is an agreed-reading correction. The first-line skeleton lacks the t and i of Correction. After « par » two descenders precede the flat ending of « supposer ». The final word ends at a dotted i. The separate preceding loop exits at the foot like a on this page.
+The first exponent in the first sigma pairing looks unexpected beside the L¹ compactness assertion, but P04_c01 shows two loops over each L. The bounded-set argument is recorded in MATH.md and CHECK_EVENTS.tsv.
+At P31 the original g is heavily retraced at the insertion. The leader, raised i and new g specify the replacement. The words spectralement équivalent continue on the original baseline.

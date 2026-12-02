@@ -1,0 +1,3 @@
+P24 and P26. The two short signs after lui share the barred-m abbreviation. The first is flatter, the second has a hooked lower stroke following a separate hyphen. The transcription keeps the abbreviation in both.
+P31. Both endpoints retain loops and have a second upright with a cap. I put the underlying alpha first and r second, following the subsequent use of these labels. P35. The last digit in the repeated line is a narrow, footed form. The immediately preceding underlined term has the clearer, broader 3.
+P34. The right parenthesis lies outside the box. Several strokes in this note are visible, but they do not justify a full range for the variables. I retain a local doubt instead of completing that range from the formula.

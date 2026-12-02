@@ -1,0 +1,4 @@
+The large object is a table. I retained the array inside the packet's diagram wrapper to keep each Hom entry at its row and column intersection. Small orange crosses are separate from the black entries. The narrow U subcells retain doubts where their small handwriting is ambiguous.
+The formula and both margin notes are outside the pictures assigned to them by the locator. I used G01 for the caption and vanishing statements, then G02 and G03 for the lower-right notes. The α and β paragraphs each appear once.
+P04 and the occurrence immediately after “de” both have a vertical through S. I transcribed both with the doubled alphabet. The outer brackets in P09 and P11 have oblique strokes in corresponding positions. I retained the uncertainty about cancellation in each.
+P15's two enlargements show the cancellation and the polynomial terms. A further cut of the last power was refused at the allowance, so I retained the ambiguity visible on G03 and G04.

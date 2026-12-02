@@ -1,0 +1,4 @@
+P01, P13 and P16. The section sign on this sheet is drawn with a single slender bend. In P01 its top is beside the opening parenthesis; the isolated signs below have just a short head. This is the abbreviated form of the angular ζ on the preceding scan.
+P03. The closing parenthesis is visibly crossed with the sheaf argument, although it would be required if the first expression stood alone. The following morphism states the intended meaning.
+P08. The cancelled material includes an unmistakable plus and A with a low zero. Its upper part touches the descender from the preceding line. Only the unresolved power remains doubtful in the partial formula.
+P10 and P12. The overwritten sign in the first factor is uncertain. Its replacement ±1 is clear. The short mark before the Frobenius p belongs to the opening parenthesis; there is no second mark for a prime.

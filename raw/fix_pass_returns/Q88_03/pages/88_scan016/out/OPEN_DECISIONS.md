@@ -1,0 +1,5 @@
+Q88_03_88_016 — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q88_03
+The two margin notes run diagonally. I read the original tool pictures and their close-ups, then turned those same three close-ups in memory at unit scale to follow the baselines. This retained the entire pixel field and introduced no new scan cut.
+At P22 the tall loop after finie recurs before the left-hand note. The possibilities were a literal letter and a reference sign. Its exact repetition across the page and the finite-index condition identify it as a reference sign. The two inserted passages preserve the connection without making it a mathematical variable.
+At P23 the gap between the low initial strokes and the -eille-shaped ending could fall inside a word. The two final ascenders have no distinct t-crossing. The alternatives in the transcription preserve this visible ending; the phrase remains open.
+The packet asks for the final scripts together and also restricts checkpoints to 45-minute intervals. The final call checks the clock, runs the checkpoint writer only if an interval is due, and runs the final writer immediately. This preserves the specified cadence.

@@ -1,0 +1,3 @@
+At P21–P24 the interlinear words spectre d'un lie below i.e. =1 and complete the later X soit ... anneau A. They are placed once, in the affine hypothesis. The darker fork before =V covers an X-shaped diagonal. Its order also agrees with Y denoting the closed subset. The underletters in the ideal notation remain doubtful.
+
+The scope of the strike through voit extends left of P30's text boundary, so its first word is set with an extra row. P35 retains the two inked braces beneath parts of the equalities and the two unmatched opening curves. The braces are placed under the corresponding stretches of the formula. P38 is the top-right note already present in the base text despite its automatic location description.

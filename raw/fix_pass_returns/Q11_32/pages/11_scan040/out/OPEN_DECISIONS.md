@@ -1,0 +1,1 @@
+The square in P32 has an identifiable outer shape but no readable inner product sign. The square itself and the possible boxed product are retained as alternatives. The circle in P10 has a visibly different outline. P20 is the separator extending into the left margin, and the packet’s figure encodes that stroke.

@@ -1,0 +1,4 @@
+P43 and P44. M01 recuts the central split fork and its diagonal caption. The actual marginal notes stand beside the fifth condition and the monadicity diagram. Their new close-ups use G03 and G04.
+The small raised circles on opposite categories are set as o or circle according to the existing convention. On ordinal numbers they mark the number. The small zeros in p₀ and s₀ sit below the baseline and are subscripts. No independent composition sign is inserted between adjacent letters.
+P19 and P25. The two squares are separate drawings. The right-hand lower vertex has a descending Y in each. The ambiguous mark on the left middle T in the first drawing is higher than the small, low index in the second.
+X01. The detached head and the much longer slash next to X are separate pen movements; both are reproduced.

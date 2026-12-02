@@ -1,0 +1,4 @@
+The two long thin obliques form a cross across both subject areas. I retained the supplied block-level cancellations where they cross the central vector calculation and the Hom paragraph. Local dark cancellations and insertion leaders have their own extents.
+P29 proposes another version of the lattice note already at P26. The picture has one note, so the correction is made at P26 and P29 adds nothing. The pencilled 28 is already recorded as the sheet number.
+The lattice often has a projecting upper stroke, as at P15 and P16, but P14 and P19 have bare ovals. I retained the separately written forms for the common target.
+At P09 the macro scanner reports \uv, \vw and \wu. In the actual aligned system each letter pair follows the two-backslash row separator. They are the products uv, vw and wu, so the existing TeX is retained.

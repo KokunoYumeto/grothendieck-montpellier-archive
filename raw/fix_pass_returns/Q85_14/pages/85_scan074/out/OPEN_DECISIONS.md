@@ -1,0 +1,1 @@
+The isolated sign between the article and indésirable has a long rightward bow. Its ends support a closing parenthesis or a loosely formed closing brace. Neither the line nor the mathematics supplies a missing partner; the mark stays open.

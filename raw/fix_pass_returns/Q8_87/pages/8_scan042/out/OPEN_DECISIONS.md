@@ -1,0 +1,4 @@
+In the Hom formula, the upper arrow has a detached triangular point; the lower bar stops bluntly. The overwritten upper comparison is inclusive: its lower bar is present and equal indices must fall into the first case.
+P13 uses his barred m after doubly underlined “ni”. I kept the sign as $\overline{\mathrm m}$, with the sense “même”.
+For P22 the second relation has the same wave over a bar as the first. I kept the clearly written $W$ and flagged the rational scalar issue. At P26 the coefficient and identity subscripts are retraced. X02_c01 confirms the finished notation but does not settle the earlier strokes, so I made no extra substitution there.
+The final packaging instruction also mentions the checkpoint script. That script always creates a ZIP. I followed the explicit 45-minute schedule and reserved checkpoint creation for a due interval.

@@ -1,0 +1,2 @@
+A single diagonal begins above the title and ends below item 24. Its path runs through some titles and to the right or left of others. Retain the supplied line-by-line cancellation for the entire outline. The separate typewriter x's over the first IV heading give a cancellation inside that cancellation.
+The punctuation samples in the _his pictures are handwritten. For typewriter punctuation, the comparable impressions on this sheet give a closer comparison.

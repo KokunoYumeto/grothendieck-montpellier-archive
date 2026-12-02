@@ -1,0 +1,4 @@
+P01, P07, P09, P10 and P11. At the top of G01 the H has a distinct third upright, as in the doubled H of scan 10, P09. I retained that printed form. The four heavier N's have a diagonal and a broadened right post. I read the ordinary submodule letter at each location.
+P20–P22. The older M has a full right stem where the later K has two open arms. I kept both impressions at all three locations.
+P36. The frame around the formula starts and ends on the prose line, as does the frame around the preceding Hom formula. The margin says « déployer ». I read them as directions for displaying the formulas. The raised handwritten n lies over a serifed ascender whose exposed strokes fit 1 or k.
+P12, P16, P36 and P38. The notes in flags.tsv give the conditions needed for the argument and its extension to sheaves. The page retains the actual intersection, gap, group-valued formula and support wording.

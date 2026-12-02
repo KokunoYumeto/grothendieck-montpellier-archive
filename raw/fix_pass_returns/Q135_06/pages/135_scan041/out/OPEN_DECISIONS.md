@@ -1,0 +1,7 @@
+P01 splits the two impressions in the article. The ink supports both a and e, without fixing their order, and champ takes the masculine article. P01 assigns the earlier a and X01 assigns the standing e. At P02 two adjacent cells bear both t and o. P02 and X02 together record the transposition corrected to auto.
+P33 and P34 share one cell. The tall curve runs above and below the grave-bearing a like a parenthesis, while the body has only one bowl. I retained a single à in the phrase à gauche.
+The short hyphens after F, after f+dg and between 3 and cocycle each occupy one typewriter position. The first two have spaces that distinguish their function in the sentence. No change of punctuation is needed.
+In the units formula the superscript star consists of a typed x with an added central horizontal stroke. In the cohomology passage, the second occurrence of cochaine has a pair of crossed h/a type impressions that the first occurrence lacks.
+At P16 the typescript reads « de 1_C ». The formulas below compare automorphism groups. I kept the object notation and flagged the type discrepancy.
+
+After the ordinary limit of 18, X01 and X02 duplicated the article and prefix already visible in P01_c01 and P02_c01. Both additional cuts were unnecessary for those French overtypes. The two decisions use the earlier close-ups. The log retains every cut. X03 addresses a separate correction in the mathematical term 2-cochaine.

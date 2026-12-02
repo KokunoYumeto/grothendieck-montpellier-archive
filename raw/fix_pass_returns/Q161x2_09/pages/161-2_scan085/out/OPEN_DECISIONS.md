@@ -1,0 +1,4 @@
+P06 explicitly asks about the semicolon. Its lower hook is distinct. A period immediately outside the supplied span would duplicate the upper component. I treated that adjacent period as part of this listed mark, removing it in the extra table with its text anchor. This is the only adjacent punctuation adjustment.
+P31 covers the old group alone. I kept R in its existing position. At P42 the printed locator points to the lower-left margin, although the note lies sideways beside (a). The outlined equality phrase belongs with the diagonal P43 note. P44 is on the right. I read the rotated and slanted lines from the packet close-ups, turning their display at native pixel scale.
+For checkpoints I used the 45-minute cadence from the packet, with the final scripts grouped in the feedback call.
+The table reader trims leading white space. The replacement therefore uses the standard LaTeX control word \space after the semicolon.

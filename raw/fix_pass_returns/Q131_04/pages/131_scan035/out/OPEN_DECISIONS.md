@@ -1,0 +1,1 @@
+P19's square is transcribed once in the margin at P25. In the two marginal tikz-cd diagrams the escaped column separator preserves the alignment inside the margin macro. The outer labels in the upper diagram remain under the strikings; the small upright after beta-prime equals in the lower diagram remains open.

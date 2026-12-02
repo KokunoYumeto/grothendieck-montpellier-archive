@@ -1,0 +1,2 @@
+P27. The two marginal counts are already transcribed together at P26. The gray 59 at the foot is already recorded as the archive sheet number. A second marginal entry would duplicate the only pair visible.
+P18. The positive vertex has an angular overwritten initial and two lopsided crosses. Their broad rounded ends differ from the pointed final arrows in the cycle rows. The opposite endpoint resolves their intended operation. The overwritten initial stays doubtful.

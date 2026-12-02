@@ -1,0 +1,3 @@
+The block M01 shows the Cartan paragraph. I located the P24 note in the left margin on page.jpg and used one colour close-up of the whole note. The cancelled text retains the base doubt. The lower lines and the standing target are distinguished from the cancellation.
+At P06 the raised L and et have a leader, while the obscured struck phrase allows no secure reconstruction on its one close-up. At P07 I have left open whether the descending stroke completes the word or is a separate arrow.
+P15 has a real subscript below Hom. Its rounded form favours S, although X is the expected base of the scalar endomorphisms. Both are retained. The two compressed names in G06 are alike except for the clearer second dot and the loop of the final g in the lower line.

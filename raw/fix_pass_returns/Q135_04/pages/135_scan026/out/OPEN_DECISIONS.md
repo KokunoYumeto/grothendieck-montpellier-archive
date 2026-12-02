@@ -1,0 +1,5 @@
+The swashed category letter in the sources and targets is represented by \mathcal A. Its left entry and upright right stroke recur under the hats, while the object A in the Hom arguments has a triangular body.
+P03's raised line reads “n-catégories réduites (ou minimales)”. It stands above the continuation about (n+1)-categories. The whole qualification is transcribed once as an insertion. X02_c01 was used to check the neighbouring words before 2 sens; their compressed beginnings do not warrant a separate correction.
+At P14 \approxeq represents the two waves above one straight line. P16 instead has a single wave and bar. At P13 the order of the overwritten letter forms is inferred from the later clear h at P18.
+P36 is the right-margin question with its diagram. P37 and P38 refer to two insertions already accounted for in the text. Their locations and leaders exclude second copies.
+The checkpoint script always writes a ZIP when invoked. The instruction limiting checkpoints to 45-minute intervals governs its use; the final series check is run on completion.

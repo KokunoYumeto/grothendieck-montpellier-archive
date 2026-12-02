@@ -1,0 +1,3 @@
+The strokes in the marginal sketch show a vertical inclusion by an upright cup between the two X letters. A literal cup in the middle diagram row preserves the orientation. The hatching is transcribed over the whole sketch.
+The barred m after au is the manuscript abbreviation for même. The standard LaTeX overline retains its two strokes. The bracket attached to de préschémas is an insertion leader, with a second, separate underline.
+P10 has a mark after E even though the inverse-image identity requires E. Its size permits f or i as a subscript. P11 has no low mark on the first f, so its written identity and the restriction identity are recorded separately.

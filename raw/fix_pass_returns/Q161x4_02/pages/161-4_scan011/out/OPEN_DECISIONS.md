@@ -1,0 +1,5 @@
+Several lettered alternatives at P09–P10 and P15 bring in an adjacent heading or diagram. I fitted each decision to its span in the base text. At P10 the first ink note followed the location cue to the composable pair; P10_c02 and P10_c03 establish the actual displayed axioms and indices.
+At P09 the lower shaft has a blunt end. I inferred its leftward direction from the headed arrow above and the cartesian-square label.
+The diagonal and the arrow labelled gf have a short oblique drawn across their shafts in P41 and P40. I reproduced each with a TikZ marking. The graph starts at the lower X in P40. The traces do not require assigning the oblique an extra mathematical meaning.
+After the struck word at P17 the next standing text is S-affines. The higher dedans. belongs to the earlier column. The first line of the right-hand example and its continuation were corrected separately.
+P50 is slanted across other writing. I retained the two parenthetical qualifications in the packet’s linear order; their alignment is visible in the close-ups.

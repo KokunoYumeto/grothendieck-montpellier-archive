@@ -1,0 +1,3 @@
+P22 and P23 split one interlineation across two edit locations. The old label is crossed above the line. Its leader points past the standing c) to the space before Si. I retained the crossed label at P22 and placed the added hypothesis at its destination using X02.
+P37 describes an apparent additional margin note. There are two separate notes on the sheet, one by the question and one by the proof. I transcribed them at P38 and P39 and left P37 empty.
+In X01 the two unlike strokes are the customary barred m abbreviation for même. I used the standard LaTeX form \overline{\mathrm m}, following CS09.

@@ -1,0 +1,5 @@
+P02, P03, P30, P31 and P32. The hook at the end of the opening question, the two brown traces and the barred XI occupy different positions. Each is transcribed once. The repeated margin candidate has no separate location.
+P12. The two bars are accompanied by a short crossing stroke at the left of the upper one. The torsion equality explains the favored reading. The upper cross over a lower bar also admits the graphic reading plus-or-minus. Neither a colon nor a subscript on the last H appears separately.
+P23. The two-level sign after de has the same hooked lower stroke as the one before si on scan 11. The barred m preserves the abbreviation for même.
+The long upright beside the remark begins at se bornant and continues beside the discussion into the line pour ceci. Its two ends sit in the margin without attaching to any letter. The note records the extent of this marginal rule.
+P28. The first observation correctly identified sous but reversed its position relative to la. On the picture the phrase runs sous la forme, as recorded in the decision.

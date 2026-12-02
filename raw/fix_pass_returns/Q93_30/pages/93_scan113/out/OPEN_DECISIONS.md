@@ -1,0 +1,3 @@
+The crossed alg. is raised over the first section label; its leader points behind sigma-prime. It is entered once at P25. A second struck qualifier lies at the start of the connexions continuation and is entered at P27. The determinant of the placement is each stroke's baseline and leader.
+The two left braces carry description alg. and description transcendante. P48 and P49 are empty because the labels occur in P46 and P29. The upper-right text above the final arrows is their caption.
+The isolated wedge near the definition of the one-form stands above dt. Its position and doubtful status are retained in the record; P03 does not repeat it.

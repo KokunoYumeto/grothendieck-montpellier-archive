@@ -1,0 +1,1 @@
+The unnumbered sentence at the start of G05 was checked on X01_c01 for a nonemptiness qualification. Its wording stands, with the exception recorded in flags.tsv. The subsequent proposition is read with the nonempty-face convention of scan 28.

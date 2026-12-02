@@ -1,0 +1,5 @@
+Q88_03_88_015 — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q88_03
+The page uses two kinds of case labels. The outlines at 6, a, b, c, c₁, c′₁ and 7 close across the top. The final c′₂ has a separate left and right curve and open paper above and below. Those labels keep their individual forms. The small strokes where two middle labels crowd together remain doubtful.
+The comma between the subscripts on the notation line and in the last subgroup formula has its own pen touch. It is absent from the spherical and Euclidean map names and the first finite-group test. The changes to three agreeing readings have their own close-ups, X01–X03.
+At P32 the listed span ends before the space preceding groupe. The manuscript has the prefix ss-. The TeX primitive \ignorespaces consumes the inherited space so the hyphen joins to groupe in print.
+At P39 the compressed raised strokes and connector admit a second reading of the product-order gloss. The two powers with ou between them fit the low connector. The first putative overbar meets the descending stroke from produit. Both readings are recorded.

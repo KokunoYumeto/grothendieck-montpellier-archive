@@ -1,0 +1,3 @@
+The order comparison after the least-open criterion has no listed place. X01_c01 records the second inspection for the flag. The base already reads the ink, so no extra replacement is needed.
+The topology-set glyph recurs at P01, P04, P05, P08 and P20. Its left entry varies in length and sometimes closes against the stem. Its curved foot is stable, and the same tau transcription has been used.
+P28. Two lines of writing occupy one slot. The lower word has a p-like descender, and the lower que another descender; the upper X and de are independent. I preserved the upper replacement and kept the lower wording uncertain.

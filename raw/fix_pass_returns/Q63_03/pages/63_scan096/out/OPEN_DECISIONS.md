@@ -1,0 +1,5 @@
+P03 and P42–P45. The comparison mixes TikZ coordinates and already-positioned node labels with a prose account and four marginal entries. The black dot belongs to the right projection. All four legends occur once, attached to their own strokes. The existing drawing encodes each, so no additional margin copy was set.
+P04–P05. The two displays are distinct from the drawing and the next heading. The inserted right side at c₆ has a leader. In the class formula the last infinity lacks the parentheses visible on the pole-divisor lines above.
+P07. The crossed ink above M retains a lowered 4, horizontal equals strokes and a final zero. It is an abandoned equation. P06's separate, much smaller blotted group cannot support that reading.
+P10 and P32. The brace with the localized base as its label is drawn only in the first restriction formula. The analogous second formula has inline minuses. The transcription preserves the visible delimiters.
+P34. A detached dash is present. The competing equals reading uses the lower stroke of the 3 twice. The signed count is transcribed and flagged. P26 and P40 use the same short ending of exactement.

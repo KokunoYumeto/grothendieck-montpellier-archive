@@ -1,0 +1,2 @@
+The high subject in 5.4 replaces the crossed Cela. The apparent closing parenthesis beside the inclusion sign continues into the long insertion leader. I retained the section number on its own and enclosed the subject in the insertion macro.
+P32 and P34. The object operator before psi appears to have been written twice. A diagonal cancellation crosses the first composite. The second occurrence has only retraced letters, so Ob remains standing there.

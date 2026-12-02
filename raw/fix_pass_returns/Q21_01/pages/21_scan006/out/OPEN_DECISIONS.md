@@ -1,0 +1,3 @@
+The continuous roof and end strokes around the functor of Q mark the scope of the marginal instruction “déployer” (G06, P41, P45). Its ends are attached to the same pen line. The note is retained and no extra mathematical brackets are supplied.
+In the cancelled formula at P29, the two x-overtypes between A and Ob could occupy reserved space for a relation. Neither shows a surviving membership stroke. The intended relation is given by the replacement sentence.
+X01_c01 verifies the printed circumflex in flêches. X02_c01 confirms the category error “le foncteur F”. Both agree with the base text, so neither is entered as an extra correction.

@@ -1,0 +1,5 @@
+P31–P33 have no positional words before the lettered readings. I inventoried the small crossed diagram, TSVP and the pencilled 50 as well as the marginal prose. After matching the candidates, each proposed extra passage proved to be material already transcribed. P31_c02, P12_c01/P12_c02 and P18_c01 locate the three actual passages. The first margin close-ups document the independent inventory.
+The hooked upright after loc. in P15 is separate from the raised t and the long insertion stroke. Its identity stays open. P20 has both a gathering stroke and a short medial underline. The latter is aligned with the two compressed n strokes. The dark end of the gathering stroke does not resolve into another word.
+The accent-like roof and descender in P25 favour grâce; the dot after it may compress à. The end of the earlier clause is struck and replaced by Rev Z below.
+P23 preserves the detached apostrophe after the written la. P27 preserves the standing article before the cancelled noun.
+In P04 the upper hatch belongs to a preliminary diagram. P02_c01 shows the same passage at a larger scale; the arrow inside the hatch remains uncertain.

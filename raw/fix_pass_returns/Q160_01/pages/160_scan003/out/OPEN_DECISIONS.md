@@ -1,0 +1,2 @@
+P23. The thin line from one additive group to the other could be represented as a dash or a map arrow. Its right end bends slightly down and the named map supplies the direction. The strokes inside the three polynomials have a heavy left end and a horizontal right end, so the existing omission-dash notation is retained there.
+P43. Both H labels were candidates for a margin note. Their alignment under the factors and the upward pointer locate them in the decomposition, where P17 already includes them.

@@ -1,0 +1,5 @@
+P08 and P14. The first exponent after the circled cross has an angular bend and horizontal foot. The second undulates through an additional hump. I kept 2 in the first power and n in the second, and flagged the first comparison for general n.
+P29. Placing 1 in an intermediate row preserves both observed arrow slopes. P31 places the tilde directly above the arrow and the long comparison immediately above the tilde.
+P36 and P39. The pen draws square-ended brackets beneath specified factors. I used the packet’s TikZ package with a node and a three-segment path to reproduce that shape and its extent. The short upper marks on the two middle-row factors of P39 differ in shape and density. Both remain doubtful.
+P38. The two slanted isomorphism signs point to the identification at L through their position. I used sloped labels on invisible diagram paths to preserve the two drawn signs.
+P41. The two packet close-ups were also turned to the writing angle in memory at the saved scale. The repeated kif is legible, and the middle clause remains incomplete in the ink.

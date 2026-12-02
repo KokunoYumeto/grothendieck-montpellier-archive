@@ -1,0 +1,1 @@
+The reverse-side show-through is faint and mirrored. I transcribed the two dark cancelled lines on this face. The long ruling continues across the mathematical gaps, just as at the foot of sheet 4; neither gap has an independent sign.

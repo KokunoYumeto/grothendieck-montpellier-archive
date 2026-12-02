@@ -1,0 +1,6 @@
+P03's apparent underline is the return of a descender. The separate rules under Sites and the sheaf heading run the width of those words. P16 spells the latter with a crossed f.
+P04's short loop before the indexed X allows the French le and a compressed English the. In P08 the small shoulder allows on or or. P30 has an abbreviation with no crossed terminal t.
+P13's first product and the base of its overlap are unwritten. The companion formula P20 writes the base but lacks the product on the right. The C/F under the limit is also plain. These readings were tested against the matching-family equalizer.
+P22 and P23 designate the topology differently: the raised J has its long foot turned left and an off-centre stem; the following T has a centred stem and short terminal. I retained each.
+The extra-place check X02 compared the two Cov numerals. The second has the curved onset and lower bend of the 3 in G02's Cov 3; the first has the simple stem of 1. The tool admitted this potential mathematical correction beyond the ordinary allowance. The existing range 1 to 3 stands.
+The proposed margin passage is present once in the main transcription. The left corner of G07 contains the pale folio 52 already recorded in the archive comment.

@@ -1,0 +1,5 @@
+G04 shows one handwritten paragraph and one cancelled continuation, incorporated at P13. P17 presents the same text at a different placement. I kept one occurrence at P13 and chose nothing written for the duplicate at P17.
+The upper marginal reply has two underlines and two upright rules, while the two other marginal signs have single rules. The isolated stroke before oui and the lower question sign remain uncertain.
+No leader pins en général to either side of pas; the transcription keeps both possible placements with the alignment-favoured one first.
+The instruction to save FEEDBACK with both series scripts and the instruction to save checkpoints only at 45-minute intervals coincide at the first timed checkpoint. I reserved the joint final save for that time.
+The opening qu'i\unsure{l|h} is an existing doubt outside the numbered places. G01 shows a filled lower part on the tall final type. The ordinary French il does not by itself resolve the overprint, so I retained the original doubt.

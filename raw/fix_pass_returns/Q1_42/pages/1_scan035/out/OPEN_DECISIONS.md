@@ -1,0 +1,4 @@
+All three disputed margins were initially listed against page.jpg without local words. I kept the first observations and matched the lettered readings by position afterward. P32 is the horizontal deletion above Proposition 1. P33 is the crossed formula on the right beside Corollary 2. P35 runs up the left edge from the Corollary 4 heading. P34 is a distinct diagonal note. The rotated views of the margin crops preserve their saved dimensions.
+At P35 I used the standard command \Psi for the open cup with a vertical stem. The three ordinary rearrangement symbols elsewhere in the same note have loops.
+At P09 the superscript is covered by a solid patch. The manuscript does not separate a new minus from the cancelled strokes. The minus in P07 is a single free horizontal.
+The two suprema in Proposition 1 and Corollary 1 conventionally concern unit vectors. I preserved their written domains.

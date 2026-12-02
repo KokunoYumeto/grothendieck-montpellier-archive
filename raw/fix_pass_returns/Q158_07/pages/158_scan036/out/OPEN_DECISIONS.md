@@ -1,0 +1,2 @@
+The inverted printed letterhead is cancelled as a block. Some diagonals intersect individual words, while one line, « de Vaucluse », sits between strokes. I retained the cancellation around every printed field because the enclosing stroke and long diagonals cross both columns together.
+The straight line over the wavy m at P04 abbreviates « même ». I used the barred-m notation of cheat-sheet entry 09 to preserve both strokes.

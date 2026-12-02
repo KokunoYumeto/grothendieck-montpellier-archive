@@ -1,0 +1,3 @@
+The two base-change diagrams use overlapping lines of the manuscript. P14 records the diagram only, with the bottom map supplied by the surrounding definition of f. P21 records only the ring diagram. P55, P56 and P57 contain its marginal text once each.
+The barred angular letter at P31 and P32 has the same separate upper line in both occurrences. Here the manuscript uses it as the name for the image. CS10 concerns a rounded capital from another notebook and does not determine this form.
+P36 leaves the middle argument absent in the bracketed question, exactly as on the fourth line. P39 retains the abbreviated word after Bien. P56 keeps the written unprimed u after K with a flag.

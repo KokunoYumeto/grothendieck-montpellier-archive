@@ -1,0 +1,3 @@
+P03–P04. The replacement ends with a barred A, but the unrevised right end is A intersect complement B, as X02_c01 shows. I retained that difference and flagged the unbound variable. X01_c01 verifies that the two lines under membership in F₀ are already represented in the base.
+P14 and P31. The optional fourth condition occurs twice. P14 has a simple upper loop and descending tail; the second version has an overwritten upper lobe and a longer foot. Their positions in the enumeration favour δ.
+P16. A separate comma follows an unindexed F. I kept the larger written family. Taking closures, using the dense-open property of constructible differences on scan 7, reduces its chains to closed chains.

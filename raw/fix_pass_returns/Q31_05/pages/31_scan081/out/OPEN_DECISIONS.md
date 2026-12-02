@@ -1,0 +1,5 @@
+The ν in both versions of the opening bound, in the two case computations, and in the bracketed remark has a short left arm, an open lower angle and an inward hook at the top right. At scan 80 P24/P25 the upper stroke also hooks back, but an additional thick foot runs to the right of the bottom junction. Those two places carry a separate uncertainty record.
+In the left diagram the vertical shaft ends in a small thickened dot. I retained the packet's no-head rendering of the drawn line and identified the projection in MATH.md.
+The plain E in codim(X′,E′) differs from the doubly stroked E immediately after dim. The two E's in the final projection each have a single upright.
+The narrow P07_c01 crop shows the right-hand half of P06. En effet, the actual P07 text, is clearly visible in G01 on the next line.
+The packet requests both a timed checkpoint and a checkpoint command at finalization. I applied the explicit 45-minute schedule, with a checkpoint at finalization only if its interval had elapsed.

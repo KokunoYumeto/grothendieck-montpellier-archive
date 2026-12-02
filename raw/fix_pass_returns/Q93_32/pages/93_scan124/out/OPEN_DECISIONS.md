@@ -1,0 +1,2 @@
+The locator assigns several places to the left column although the argument resumes at the top right. P22–P27 are set from G01 right, with the short marginal qualification recorded only at P27. The arrow below c on the left belongs to P10.
+P10 uses a downward arrow and a two-line underset to retain the pointer to the abbreviation. The paper has no horizontal underbrace there. P21 keeps the circle around the case label as well as the equation. X02 and X03 record visible cancellations whose underlying characters are obscured.

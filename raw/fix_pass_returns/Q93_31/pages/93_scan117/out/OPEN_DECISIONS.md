@@ -1,0 +1,3 @@
+P17 and X02. The candidate spans attach the interlinear phrase to different sentences. The leader meets the gap before « nous ». I removed the phrase at the former anchor and restored it there. Both variables resemble t. The sense would favour s for the first.
+P19. The marginal lines rise across the ruling. I also viewed its saved close-up rotated at the same scale. The opening and formula reference remain doubtful.
+P03. One candidate repeats the preceding displayed equality. Its ink stands above the cancellation and the base already has that equality. Only the small inserted reformulation belongs inside this replacement span.

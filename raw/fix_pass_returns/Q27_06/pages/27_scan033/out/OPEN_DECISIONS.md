@@ -1,0 +1,1 @@
+P24–P26 contain several layers of deleted prose. Where the diagonal strokes establish deletion but obscure the wording, the transcription retains the base doubt marks. The separate marginal cancellation is recorded once at its own position.

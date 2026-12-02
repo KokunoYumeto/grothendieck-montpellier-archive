@@ -1,0 +1,4 @@
+The pen stroke runs nearly vertically from above NOTES to below the footnote. It crosses the table in the gap on some rows and through the type on others. It cancels the table and explanation as a whole. Preserve the separate cancellation wrappers on table cells. The empty space before the section column supplies no horizontal leaders.
+The G02 suffix iv has a dotted i. The two preceding suffixes have two and three undotted strokes. Count and height are certain, while Roman numerals and prime strokes are both possible. The sequence favours the Roman numerals.
+At P61 the long tail below a ends at the height of the closing parenthesis. An earlier parenthesis or g can account for it. The capped 5 matches P05 and P64, and the next line gives 45b.
+P69 contains several separate typewriter corrections. Its outer cancellation is already in the surrounding text. Preserve that wrapper while recording the partial group at the scan edge and the local corrections inside it.

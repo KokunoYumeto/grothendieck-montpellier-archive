@@ -1,0 +1,2 @@
+The tiny o in the functor category is a raised ring. I kept o for the opposite category and used the same letter under the cancellation in the last line. The two target glyphs share the same long descender; the last one has the clearer loop and is transcribed $\mathscr G$ in both places.
+The small sign after foncteur has a dot and a short upright. Their identification remains open. P05_c02 also records the adjacent variance statement flagged under P05.

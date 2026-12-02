@@ -1,0 +1,5 @@
+The margin locator named the bottom-left block for seven entries. I matched the two-line pencil formula, box, interlinear hypothesis, sideways note, NB, and two oblique notes after the variants opened. Where an initially unlabelled item was cut under its neighbour's ID, the decision cites the picture containing the actual ink.
+P61 is the hypothesis on F and G. Its contour descends into the main line after noeth. The P61 replacement removes the independently placed copy; extra row X01 inserts the clause at its attachment. The flat ending allows the plural for the two subjects.
+At P37 the hooked insertion returns after bien; the dark cancellation is before bien. X02 places the article at the tip of its leader.
+At P56 the apparent U and superscript dash can be segmented into a parenthesis and F. The two terminal parentheses and the two separate short bars favor that segmentation.
+In the crossed proof draft I used the broad waves to identify the abandoned passage. The exact divisions of several phrases under the strike and of the pale interlinear instruction near 1.3 remain uncertain.

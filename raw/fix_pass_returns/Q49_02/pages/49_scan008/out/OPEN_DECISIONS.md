@@ -1,0 +1,1 @@
+P16. P16_c02 isolates the standing letters after the struck word. Only one short group precedes the dash. Its flat ending allows son or sous. I retained both possibilities and excluded the expansion son sous-préschéma, which would require a second s-initial group.

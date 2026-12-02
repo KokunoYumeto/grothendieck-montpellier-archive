@@ -1,0 +1,2 @@
+In G01 the lower intersection sign is overwritten. Its two arms meet at the left, while a loop crosses the lower space. Unlike the slashed sign beside the singleton on scan 92, there is no traversing vertical. I kept containment and equality open and omitted a separate underbar.
+The manuscript uses a barred m twice in prose. Its lower stroke is flatter after peut than after et. Both have a shorter upper bar, and both modify a verbal assertion. I used the barred-m notation of CS09 in both places.

@@ -1,0 +1,3 @@
+P15 and P16 have initial return hooks on the vertical arrows. The two alternatives omit them. P16's left curve is separate from the body of the primed letter, while its closing mate cannot be found.
+P23 has a single shaft on the front left and a single hooked shaft on the rising diagonal between powers. The central thickening and the hook admit the appearance of a return head. There is insufficient ink for a separate return arrow. The final square uses distinct columns for the front and back edges so that shafts do not pass through unrelated vertices.
+P27's first close-ups locate the preceding diagram. Its text slot is farther right. P27_c03 settles the two words, and extra row 2 restores the verb connecting them to the diagram.

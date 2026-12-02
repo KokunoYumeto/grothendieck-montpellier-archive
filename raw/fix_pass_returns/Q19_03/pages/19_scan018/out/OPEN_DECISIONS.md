@@ -1,0 +1,3 @@
+After De the upper arc is longer and falls below the short lower stroke. This differs from the straight upper bar and wavy lower m on scan 14. The context suggests même; the mark is left open.
+In the second triangle the left-hand arrow has a complete left head; the right-end remnant is covered by a thick stroke, unlike the pointed right end in scan 17 equation (2). The shaft at the center crosses (TS). Its effect on the middle equality is flagged.
+The packet requests both a checkpoint call with finalization and checkpoints exclusively at 45-minute intervals. The supplied checkpoint script always writes a ZIP when called. Its invocation is conditioned on a 45-minute boundary being due, including at finalization.

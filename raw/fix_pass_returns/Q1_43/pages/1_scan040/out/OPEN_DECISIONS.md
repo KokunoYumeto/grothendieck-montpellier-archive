@@ -1,0 +1,3 @@
+P37 and P38 refer to two diagonal annotations; the horizontal note in the left margin belongs to P39 when the sheet is turned clockwise. The two orientations were inspected at the sizes saved by the packet tools. The graphite name has the strokes of Dixmier.
+The tensor product in P24 and P26 is written with the standard command \otimes followed by a space and its second factor. This separates the printed operator from its argument in the supplied TeX.
+The large outer cancellation of P20 is already present around the replaceable span. The nested cancellations remain inside it. In P22 the n superscript is retained even though a general singular expansion may be infinite.

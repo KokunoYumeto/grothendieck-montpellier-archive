@@ -1,0 +1,3 @@
+P07. The generated place starts after « que »; the ink has a single « qu'on ». The adjoining extra row removes the duplicated conjunction so P07 can give the complete word.
+X01_c01 inspected the heading. The horizontal beneath « pour deux espaces » could cancel indistinct lower strokes or mark an insertion. The extent of any lower words is unclear, so the existing wording stands. The extra row for the contraction was judged on G01 and P07_c01.
+P29. I read the rotated margin in its physical line order. The diagonal cancellation covers the entire draft. Doubt marks distinguish the words obscured by local crossings from the legible formula (3).

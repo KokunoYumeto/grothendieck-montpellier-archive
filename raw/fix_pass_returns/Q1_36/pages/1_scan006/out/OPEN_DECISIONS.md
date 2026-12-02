@@ -1,0 +1,2 @@
+The three unlisted map symbols in the kernel calculation have the closed right loop of phi. The underlined conclusion has a separate middle tine and reads psi. The two shapes and both domains were compared before retaining the three phis and recording the discrepancy.
+The raised stroke over the short cancelled connective at P10 could be an accent or a compressed addition. Its shape does not establish a separate word, so the transcription keeps the doubt on the connective.

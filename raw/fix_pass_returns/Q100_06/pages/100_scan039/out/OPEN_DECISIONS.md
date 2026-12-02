@@ -1,0 +1,3 @@
+P11 is aligned to the comma after the math delimiters, although its candidate and its own close-up cover the fibre expression. Keeping the comma and adding the visible subscript in the preceding stretch avoids duplicating y. Extra row 1 cites P11_c01, the close-up of that exact place. The provisional X01_c01 checked the underline on rares, which the base already has.
+P16 has a clear closing parenthesis just beyond the cancellation. Its opening mate is crossed. The scope of the deletion follows the stroke.
+P18 is the French pronoun Il, compared with Il est immédiat lower on the same page. Its allotted span is inside math delimiters, so the transcription uses the existing text command to keep the pronoun upright.

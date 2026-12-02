@@ -1,0 +1,1 @@
+P10 covers the interior of a single cancelled block. The outer deletion already surrounds this place in the page template. The decision retains that boundary once and records the shorter horizontal cancellations inside it.

@@ -1,0 +1,3 @@
+The page continues the last line of scan 83. The first predicate is elliptical and the verb is singular. I retained the visible article and singular ending and flagged the syntax.
+P15 spans a paragraph boundary. I used the standard LaTeX command \par to keep the paragraph break while transcribing the small initial c. The underlined NB lower on the page already has its underline outside P23's span.
+The erased subscript in P22 has a triangular outline. G05 shows a clean Delta under the represented Hom and clear space under the two Hom expressions between theories. I retained the doubt on the erased index.

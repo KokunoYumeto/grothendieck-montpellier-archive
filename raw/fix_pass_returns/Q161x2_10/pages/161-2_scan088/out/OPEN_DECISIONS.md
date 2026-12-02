@@ -1,0 +1,3 @@
+P18 and P36. The I of P18 has parallel retraced stems sharing the same bars. At P36 a diagonal R-leg and a descending rho-tail remain independently visible. The discussion of rho-alpha in the lower margin favours rho as the later letter.
+P54–P56. The three left-margin notes were viewed on the page and in the packet crops, with an additional unit-scale rotation of those crops in memory. The horizontal text crossing them was assigned to its own line.
+P48. In X01_c02 the lone prime of the first delta is offset far enough to fall over the membership sign. It remains attached to delta, as the adjacent double-prime comparison confirms.

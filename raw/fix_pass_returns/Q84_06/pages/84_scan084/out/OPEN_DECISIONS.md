@@ -1,0 +1,2 @@
+P31 spans two line pictures on a slant. I read G04, G05 and the packet close-ups with their marginal baseline turned horizontal at the same pixel scale. A crossing of the main text with the group after E remains unresolved.
+The crossed, left-tailed letter in P09 and P10 has no bowl. On scan 83 P31 its short right arm curls back near the head, whereas the p in that page's margin has a distinct loop. This accounts for the open reading there and chi in these two places.

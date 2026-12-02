@@ -1,0 +1,3 @@
+P04 and P05. Their boundary falls between the interlinear action and the following quotient display. The first P04 detail lay over Q. The additional close-up shows the action at P04, and P05 has its own detail of Q. The quotient's Q has an inner upright on the left. The later polynomial Q in G06 has a single loop with an outgoing tail.
+P14. The canceled draft has X with index n−2 in the second block. The repeated display G03 has n−1 in that position. The written index stays in each display.
+P35. The sign for même is set with the standard barred roman m, following the two distinct strokes. P37 and P38 refer to items attached to the equations, already set there. The pale 7 is the archival folio.

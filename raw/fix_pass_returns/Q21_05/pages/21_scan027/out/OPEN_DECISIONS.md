@@ -1,0 +1,4 @@
+P06 and P17. The stroke across each abandoned phrase lets several completions fit. After the one close-up of each, the base's doubtful wording is retained. The position and extent of each strike are distinct from the question of what it covers.
+P10. Ink stands after Si, although « Si on Y = ∅ » is syntactically incomplete. The low trace permits « on » but does not support a supplied verb. The reading stays doubtful.
+P21. The small arrow-like trace under X is separate from the prime, the index and the equals sign. Both a rising and a level shaft fit the thickened head. The rising reading comes first. The identification of the domains gives no way to choose the shaft.
+P22. The opener is heavily retraced. Its curvature and the closing bracket justify the parenthesis. No separate word is recoverable from the retracing.

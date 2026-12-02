@@ -1,0 +1,6 @@
+P03 lists an entire aligned display as one place. I kept its alignment and used local doubt marks for the obscured expression after « au signe près ». The paired capitals match the Hom line and the tensor subscript.
+P04 and P09 both have a detached final de. G03 additionally has an initial d' before habitude and G05 begins directly at h. I joined the ending to the word in both places.
+P06 has a left-returning g in both occurrences of règle. Its return is the only low stroke on G03. The place covers the word inside an existing underline macro, so X01 removes the separate underline attributed to it.
+P08 has a tipped leader below the first factor, a curved arrow from the second and a long brace for the combined description. I used an underset label for the arrow to avoid printing a second brace at C₀. The two overwritten signs remain doubtful.
+P20 has one closing stroke at Q for two opened groups. I transcribed the visible stroke. In P22 the slant and crowded writing leave the corresponding grouping and the shape of Q uncertain.
+The faint diagonal strokes cancel the Torseurs gradués heading through the final explanatory line. The local decisions preserve the diagram positions inside that cancellation.

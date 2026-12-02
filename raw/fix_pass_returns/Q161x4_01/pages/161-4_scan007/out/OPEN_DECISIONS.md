@@ -1,0 +1,3 @@
+The two marks after ramène are short vertical points. At P09 the lower mark is wider and hooked, giving à. The quotation at P20 is closed before the word descend.
+X01_c01 was taken to check the ending of module and supports the existing reading. The next candidate became the sole extra correction. Its own enlargement is X02_c01, named explicitly in the extra row so the unchanged candidate does not become an edit. The page allowance was fully used.
+The right Y in the diagram has two ticks while X and S at the right each have one. Both L and Y in the right-hand comparison lack the primes required by scalar extension; these are recorded separately.

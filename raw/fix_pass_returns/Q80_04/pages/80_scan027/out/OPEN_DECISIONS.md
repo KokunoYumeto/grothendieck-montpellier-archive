@@ -1,0 +1,5 @@
+I compared the repeated de/du forms after Pas, before N, and in de D; each has the same short e exit. Both il f. et s. passages have one short s with a separate baseline point. Their abbreviations stay as written.
+The adverb at P18 has the same q and single flat ending as scan 23 P22. I use uniquemt for both, since the crossed t is visible and the letters en have no separate turn.
+P03 has a vertical stroke after droite, without a distinct dot. I used the standard LaTeX command \textbar as the literal-stroke alternative to the exclamation. At P20 the mark between endpoints is a single touch, encoded with \cdot; the connector implied in French is à.
+The outer diagram label P27 has the same one-cap construction as the T in the prose formula. The extra dark stroke near f in P22 has no conclusive match among the brown primes of the sentence, so both readings are recorded.
+The single long margin rule above P30 turns down beside the cancelled lemma and does not cross the four case labels. The spelling and figures in the abandoned draft have been kept separate from that standing list.

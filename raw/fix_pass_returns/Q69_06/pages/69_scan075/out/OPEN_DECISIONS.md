@@ -1,0 +1,4 @@
+The two marks after une, de and au are transcribed as the barred m of même. The local comparison that separates the two isomorphism strokes is P15: its wavy stroke is on top.
+The upper category sign at P43 has cusped subscript braces. At P46 ordinary round parentheses enclose the same numbers. P47 refers to the same sign already set at P43.
+P16 uses tikz-cd for the short interlinear diagram. The paired short strokes before its lower labels are retained as written. P34's replacement span is just bloc; the extent of the following underline is consequently set in extra.tsv. Its stroke evidence is P34_c01. X01_c01 and X01_c02 inspected the separate edge-count clause and did not establish a textual correction there.
+At P25 the article and inserted unique remain as written. At P38 the abbreviated ending of cardinal does not securely justify expanding a plural.

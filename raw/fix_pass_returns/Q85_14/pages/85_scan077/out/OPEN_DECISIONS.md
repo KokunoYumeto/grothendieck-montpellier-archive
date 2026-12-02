@@ -1,0 +1,4 @@
+I treated the top curl of ν and the low dot of its i as parts of the letter and subscript. P13, P16, P20 and the standing terms in P27 have no separate prime; in P31 a detached upper stroke and the local contrast with νᵢ=p support the primed reading. The hidden symbol in P29 remains doubtful.
+The low indexed order at the end of (c) was checked under X01 and matches the text, so no extra change was entered. The difference between the two orders is documented with P13.
+The later table uses roman labels with their own top and bottom strokes. The ticks in II′ and III′ are separate marks outside the numeral. The first three rows of the earlier list and its last isolated stub are all struck.
+I retained the heading's plural on the final downturn, and the short form s. after et. The marginal future/present ending remains compressed.

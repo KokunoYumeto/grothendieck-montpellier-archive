@@ -1,0 +1,3 @@
+P07. The terminal overprint has a legible later XIX. The previous numeral extends into the scribble at the right and its last strokes remain uncertain.
+P12. The locator describes an absent note, but the base already contains a note at these coordinates. The second slanting pencil reference was judged in its existing position. Its final character has a joined angular outline and the subdivision point is unclear.
+G02. X01_c01 was taken to test the corrected word before « variétés abéliennes ». The handwriting after the cancelled « des » does not plainly establish a different reading, so the existing text is retained.

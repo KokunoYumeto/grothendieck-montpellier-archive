@@ -1,0 +1,1 @@
+Le signe à deux traits de X01 se trouve en dehors des places proposées. Le trait inférieur présente le même retour que le m barré de la page 4, P12. L’édition conserve l’abréviation dans les deux cas.

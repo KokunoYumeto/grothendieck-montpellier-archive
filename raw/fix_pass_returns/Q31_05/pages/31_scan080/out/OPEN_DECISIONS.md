@@ -1,0 +1,5 @@
+The margin rows are aligned differently in the candidate texts. I located the pencil annotation at P30_c01 for P31, the bottom N.B. at P33_c01/c02 for P26, and the cancelled right-edge note at P29_c02 for P33. Their decision rows name those pictures. The slanted Prouvé note occurs once at the agreeing place P32.
+The original fused TeX control word \leqn in P06 represents the two written signs ≤ and n. I separated them in the edition.
+The dark bound variable in P24 and P25 has the same upper hook in both places. The d in the generic-fiber definition has a clear oval and upright stem. I retained the uncertainty in the first two places.
+The two distinct bracket shapes around ce qu'on peut tjrs supposer are retained. The pencil comment ending d'une unité is left open where its first word is faint.
+Cross-page comparison with scan 81 P06, P13 and P15 favors ν for the upper reading at P24 and P25. Scan 80 alone has the additional basal downstroke. It permits a retraced d as an alternative. I updated these two rows after the final-page comparison.

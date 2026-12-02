@@ -1,0 +1,3 @@
+The comparison of machine readings splits several TikZ options into separate places. At P13–P16 the words and numbers in those options specify the geometry of the same two straight descents and two broken upward curves. They are rendering parameters, not manuscript labels.
+P05 begins with Hom, an opening curve and two separated points before the equality. The opening curve is retained without supplying a closing one. The oval around Aut(0) and the enclosing stroke at P09 are drawn with the standard TikZ ellipse path.
+At P09 the lower horizontal ends at X, while the upper one reaches the semicolon. The two line extents are set separately. The upper, angular arrow label can be distinguished from the hooked lower one.

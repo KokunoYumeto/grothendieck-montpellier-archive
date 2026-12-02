@@ -1,0 +1,3 @@
+P13 has one thick open-bottomed C-shaped glyph, with a curled upper end; the other module-category signs descend well below the line. I retained the C and flagged the source. The proposed general equivalence was tested with an infinite-dimensional generator in MATH.md.
+The interlinear equation and the following line each have T' followed by T. The second T's crossbar turns down with no detached prime. Its shape differs from the doubled T in CS11.
+P26 and P28 address the same bottom-left words. The continuous leader assigns them to the sentence once. The middle-left diagram is independent; its return arrow bears a dark cancelled label below T'' whose letters cannot be recovered.

@@ -1,0 +1,3 @@
+The margin candidates all point to clauses already attached within the text. Their coordinates were identified provisionally in the blind pass from the unlabelled whole page. After the readings identified the three proposed notes, their leaders were checked at the actual words. P35–P37 contribute no second copy. The faint 2 belongs to the archive sheet number already recorded at the foot.
+P16 has a clear Y with a prime, despite the later specialization that calls for X'. The transcription keeps the letter and the flags give the mismatch.
+The subdued ink under the long cancellations does not settle every word. The remaining doubts mark only the obscured stretches.

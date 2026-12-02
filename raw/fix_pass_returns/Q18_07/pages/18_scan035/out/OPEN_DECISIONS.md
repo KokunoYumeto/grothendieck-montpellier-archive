@@ -1,0 +1,1 @@
+The diagram uses open inclusion signs, including two vertical cups. I retain them as labels in tikz-cd. At P17 a curved lowercase f follows V, while the two straight arms of an uppercase F stand above W. The marginal Betti tordu identifies the full-sized T beside the first Betti. Both the prose on W and the higher Q-structure addition are already transcribed at their positions.

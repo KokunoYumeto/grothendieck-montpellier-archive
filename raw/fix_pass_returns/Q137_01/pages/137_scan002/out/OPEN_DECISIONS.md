@@ -1,0 +1,4 @@
+The ink on this scan is unusually faint. I inspected the supplied images in colour at their saved sizes and also adjusted their display contrast in memory at the same sizes. The paper grain became more prominent too, so isolated specks were insufficient evidence for a mark.
+P01 includes a line at the very top of the sheet as well as the underlined heading. The incomplete upper line is transcribed where its strokes are visible. P37 and P38 refer to two narrow marginal groups, while the separate 1 at the foot is already recorded as archive foliation.
+P12's insertion appears to point just before est. The tool anchors its row after est. The wording and point of attachment are uncertain, so the addition was retained with the existing anchor.
+Some long close-ups on this faint page covered too much text to enlarge it beyond scan scale. Where the ink still failed to establish words or indices, the transcription retains a doubt.

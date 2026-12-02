@@ -1,0 +1,4 @@
+P46 and X01 share the phrase following T est. The article and noun in the base precede the fixed P46 span. X01 clears those words and P46 supplies the single reading from the image.
+The capital on G04 has a doubled stem and horizontal arms; the transcription keeps E in the affine chart name. In G04–G06 the heavy sinuous chart variable repeats as a subscript, with a lighter small s in the differential formula. No distinct second variable is introduced.
+For the difference form, the top line is clearly apart in G06 and sits closer to the lobes in G05 and G07. The same barred omega notation is used for these locally consistent forms.
+At P58 the coordinate s begins the next physical line, and its preposition is at the far right of the previous one. The close-up for P58 covers s. No further close-up of that row was available under the page allowance. The line pictures favour sur; the transcription keeps en as the alternative.

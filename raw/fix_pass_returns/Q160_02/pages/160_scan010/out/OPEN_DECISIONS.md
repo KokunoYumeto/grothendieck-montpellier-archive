@@ -1,0 +1,4 @@
+P16. A separate curled group below Cor 1 can be the equation label used on scan 9 or a short word. The central strokes run together, so its status stays open.
+P37. The first view spans the whole canceled sentence at 0.96 times scan size. The shorter second cut enlarges A and its subscript while keeping the crossing visible.
+P38. The lower Q has a straight inner vertical, like the quotient Q on scan 8. The right edge of the top arrow turns down, and the descending arrow has a small wedge at its lower end. The right branch has a much broader head.
+P40. The note runs bottom to top in the margin. Its packet close-ups were turned clockwise in memory, at unchanged pixel resolution, to follow the words and their separate underlines. Underlining starts partway through m in each word and ends near the end of u in symétriques and the start of n in homogène. Markup follows the nearest letters. P41 adds no separate note.

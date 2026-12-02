@@ -1,0 +1,1 @@
+In P19 a discrete closing square bracket is visible, while the stroke at the start of Si belongs to its letter. I kept the unmatched closing bracket. In P25 the raised est and un and the est below would yield a smoother sentence if one were silently suppressed. The two levels of ink are present, so both are retained and flagged.

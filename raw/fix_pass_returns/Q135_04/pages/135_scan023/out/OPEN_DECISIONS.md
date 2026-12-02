@@ -1,0 +1,1 @@
+P15's gloss joins a z-shaped stroke to a small o. The written abbreviation is given first; zero supplies the sense of the comment on π₀. The closing square bracket at the right spans the NB and the cancelled maps.

@@ -1,0 +1,3 @@
+P15. The agreed reading names a monomial where the sentence requires a scalar coefficient. The packet permits a first mathematical close-up beyond the ordinary allowance. That close-up confirms the visible power of x, so the transcription is retained and the discrepancy flagged.
+P36. The cancelled kernel restarts on the next line. The horizontal ends before the final G on the abandoned line, so the unstruck fragment is left standing there.
+P29, P32–P35. The generic-point letter has a fork and a left-swept descender in the clear occurrences. Its role would also allow eta, but the clear form is y. Only the overwritten index at P33 leaves its cancellation open.

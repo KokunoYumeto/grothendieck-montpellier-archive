@@ -1,0 +1,5 @@
+The two-column sheet places several left-column rows in a band earlier than the locator predicts. The neighbouring words determine the band throughout.
+The closed upper loop on the capital in 𝒳 differs from the straight crossed subscript X. P19 and P34 show both shapes together. A round subscript o has no exit, while a has a short outgoing stroke.
+In P07 the additional pair of parallel strokes is above the middle D, between the two rows. I set it vertically above D. The lowest double stroke aligns the orientation set with its associated character.
+The overlapping locators P13 and P14 split the corrected wording from its fibre formula. P13 retains the cancellation and the raised words. P14 retains the single argument in parentheses. Its apparent outer bracket is the written-in words’ leader.
+P36 follows the pointer from the parity phrase. After looking at the whole band and each native-size crop, I turned the same images to the angle of the writing for reading. I retained doubt where the cancelled and compressed words permit multiple readings.

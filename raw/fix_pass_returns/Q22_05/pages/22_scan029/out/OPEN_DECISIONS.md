@@ -1,0 +1,8 @@
+# Q22_05_22_029
+- At P08/P09 and P22/P23 a lettered reading extends across the next place. Each cancelled group is transcribed once at its actual line. The equation precedes Comme, and Il suffit follows the brace.
+- At P24 and P29 the two possible attachments of the same interlinear field change its status. The continuous leader from the words above ends after the doubled F on the next baseline. The phrase is set once as standing inserted text at P29. At P36 the corresponding leader ends immediately before en, and its turn accounts for the apparent parenthesis.
+- P24 contains cancellation on three levels. Its single close-up was used on the overwritten words and the following interlinear field. The lower index on the left, compressed word endings and final fragment remain marked according to the surviving ink on G03. No second close-up of the cancellation was taken.
+- At P06 the first of two crescent-and-bar signs has a detached middle stroke. Both signs are transcribed. The first can be read in French as the abbreviation for éléments, with the second expressing membership.
+- At P28 the candidate with subscript zero uses bold F. The loop and the two independent uprights are transcribed together as \(\mathbb F_0\). The field's cardinality is not asserted here. G04 shows the same doubled letter at all four later mentions of the ground field.
+- For P31 the bar below the first angle is independent of the numeral. The hooked numeral can be a narrow 2, which leaves the distinguished coefficient \(a_1\) available. Both lettered ranges have that effect.
+- The checkpoint script writes a ZIP on every invocation. The 45-minute timing rule governs whether it is called in the final packaging command.

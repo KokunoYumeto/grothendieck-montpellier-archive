@@ -1,0 +1,3 @@
+At P12 the final two curves form a closing guillemet. A separate small black impression before it remains unresolved. At P16 the capital F is legible; the ink does not decide whether the extra stroke belongs to a retouch or an earlier letter.
+The slanting dividers before quoted phrases in G03 and G04 have the same location and function as the slanted divider in scan 45. Preserve the existing notation for those punctuation strokes. The bracket curling around Encore is a paragraph-layout mark distinct from the parentheses of App.6.
+X01 is an unchanged but apparently inconsistent index inspected for the flags file. The close-up records the dotted i as typed.

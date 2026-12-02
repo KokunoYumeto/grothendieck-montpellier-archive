@@ -1,0 +1,3 @@
+In P20 the first X reaches the height of the Hom's H, whereas the x inside Hom is visibly lower. The same object is intended. I retained the case difference. P23 has two comparably sized crosses and uses X in both places.
+The east-pointing stroke below the middle of inductives in P24 is separate from the inscription's lower insertion line. I set a lower arrow under duct to show its actual extent.
+The packet asks for the checkpoint script in the final feedback call and also forbids checkpoints at any time other than 45-minute intervals. The script creates an archive unconditionally. I kept the scheduled 45-minute checkpoint and reserved finalization for the final ZIP.

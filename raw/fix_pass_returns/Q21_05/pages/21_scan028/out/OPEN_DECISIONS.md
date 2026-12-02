@@ -1,0 +1,4 @@
+P06. The lower limb of the first comparison is exceptionally thick. Its silhouette allows a retrace or two touching strokes. The two clear strict comparisons on the same line and the three successive cohomological ranges favor the strict sign.
+P14, P18 and P23. The cramped ending of the adverb and the two struck groups have been kept doubtful. In the adverb, one flat trace could abbreviate either one or several letters. In each strike, the pen obscures interior letters.
+P21. An accent and the position before « cause » favor « à ». The descender extends below the small body. It could survive from a correction, but a replaced letter cannot be identified.
+Opening line (X01). The faint vertical trace at the first verb and the two strokes after « de » were examined. The latter can convey « même », but both strokes run nearly straight. There is no clear lower m as in CS09, and the uncertain verb does not justify an extra change.

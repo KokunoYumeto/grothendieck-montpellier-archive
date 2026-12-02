@@ -1,0 +1,9 @@
+P65 and P66 have identical location descriptions. Before the readings were opened I recorded each margin in its own orientation. The lettered alternatives identify e–f as P65 and g–h as P66; I reassociated the two independent observations without changing their text. The close-ups of both orientations are named in the decisions.
+A superscript in P28 has the same loop and two diverging exits as the alpha immediately below it. The separate star on alpha earlier in the line provides a contrast. The page keeps the written second alpha; the reindexing notation would require a star.
+P33_c01 is the first mathematical close-up of this agreed place, permitted after the general allowance. It confirms the intersection statement that fails for the singleton example. The claim and its test are recorded separately.
+The original page labels mix visible letter strokes, outer parentheses and heavier digit-like strokes inside circles. The decisions describe the individual shapes.
+The final punctuation after the open parenthesis in P17 is not supplied where the cancellation and the final empty-set sign leave no separate closing stroke.
+In g) the shaft between X and Y has a short left tick and a thick right tip. The images of subsets of X and the clearer arrow in h) settle its direction. In h) the cancellation is concentrated on X; the arrowhead and Y stand beyond it.
+P24 uses a barred roman m to transcribe the physical abbreviation for « même ». P66 uses \underset to reproduce the manuscript's memberships beneath the source and target.
+The series checkpoint was saved at the prescribed 45-minute mark. The final validation packages the subsequently completed work.
+On G01 the permutation-group S has a long upper return and a second curved basal stroke, distinct from the ordinary S of Soit. Its indexed fraktur transcription is retained. The C of the family names on G05 instead has a single open contour and a small mark at its foot.

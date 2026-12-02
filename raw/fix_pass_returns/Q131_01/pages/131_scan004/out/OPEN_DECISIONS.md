@@ -1,0 +1,1 @@
+The separator of the circled references in G03 falls between two script-selected spans. The two graphically possible readings were a colon and the word à. Its lower stroke is horizontal, as in the other written range on this page, so X01 restores à outside the two circled labels.

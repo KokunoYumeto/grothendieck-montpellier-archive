@@ -1,0 +1,2 @@
+The two occurrences of the jet variable have the same spur and returning tail. Both ξ and ζ fit this hand and both satisfy the equations. The same ordered doubt is retained in (3) and its scalar multiple.
+The two derivatives applied to f have differently marked subscripts. The diagonal hatching in the lower annotation covers a possible E. The second E, in the square bracket, still has distinct bars and is retained and flagged.

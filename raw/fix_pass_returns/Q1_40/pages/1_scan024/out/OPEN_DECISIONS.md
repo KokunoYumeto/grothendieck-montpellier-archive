@@ -1,0 +1,3 @@
+P01 and P10 each cover many lines. I retained the earlier doubt marks in cancelled words where the strokes disappear. The last lower bound in P01 remains open; 0 agrees with (5), while a vertical remnant can also be read as 1.
+P10 has a raised flourished capital over a darker underlined b. I used script A there and plain A for the straight-sided final letter beside the overwriting at P09.
+The two notes in the left margin occupy successive, separate groups of diagonal lines. I kept each once and read their close-ups turned to the line direction at the same scale. The smallest indices and cancelled letters of the W(A) note remain uncertain.

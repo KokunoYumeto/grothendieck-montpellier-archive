@@ -1,0 +1,3 @@
+P01. The short unheaded diagonal segments of the diagram are retained as drawn. Where an end turns, the arrow takes that direction. The two strokes after B,C have the same inclination as the explicit pair after B.
+P04. The composite v touches u on the first right side, closing the gap that remains on the second line. The two relations carry the same labels. The compact curled target of the left cospan has a descending stroke absent from the b of the triangle.
+The small marks between B and C in the last diagram are the inverted printed “à M” of the letterhead, as X01_c01 and the rest of the form show. The letterhead already transcribes them.

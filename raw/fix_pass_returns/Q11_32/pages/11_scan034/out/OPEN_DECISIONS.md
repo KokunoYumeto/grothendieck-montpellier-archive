@@ -1,0 +1,3 @@
+The unlocated margin rows on this sheet give no neighboring words. P46_c01 turned out to belong to the addition in P41. The allowance was exhausted when the variants identified P46 as the heavily cancelled left note. Its existing doubtful reading is retained on G05. P37_c02 caught the adjoining article. The ordinal and its ending are on the full G05 picture.
+At P23 the second member of the tiny parenthesis could refer to the two maps from a bilinear form or to the dual. Only the d and the parenthetic boundaries are clear enough to retain without qualification.
+Where a variant includes adjoining material from another place or math delimiters outside the base span, the assigned span governs the replacement. The displaced formula labels stay with their displays.

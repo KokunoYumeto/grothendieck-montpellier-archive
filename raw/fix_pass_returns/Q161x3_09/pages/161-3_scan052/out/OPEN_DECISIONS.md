@@ -1,0 +1,5 @@
+P02 has the same crossed Z with distinct top and bottom bars as the Z in both arguments at P06. The separate earlier Z carries several lighter cancellation strokes. I therefore read the standing form as the notebook's Z without assigning it an earlier X.
+P05 and P06 superimpose Top on a B-shaped form. I used the unoverwritten Top of the later functor to determine the order. The source group letter in P06 has the flat foot of C, while P05 G bends inside and descends. The heavily inked older target letter remains doubtful.
+The horizontal stroke across P09 belongs to the f in foncteur on the line above; a short distinct stroke crosses it by Z. I retained the prime, as also required by the definition immediately below.
+The final two hooks of ss before the hyphen are visible in P05_c02. There is no intervening ou. P16's final dot contrasts with the loop and trailing stroke in scan 50's cela.
+In G02 the French false start on prend loses prend but retains on. The sixteen close-ups had been spent when the full sentence became available. I rechecked the uncropped line on G02 and kept its wording.

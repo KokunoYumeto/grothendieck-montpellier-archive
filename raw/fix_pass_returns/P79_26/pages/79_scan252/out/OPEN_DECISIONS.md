@@ -1,0 +1,4 @@
+P01. The right end of the shaft over A₀ meets a descender. I read the visible shaft with the parallel assertion on scan 249 and recorded the inference.
+P07. The flat label line has turned-up ends without a central notch. I used the base's underline with B₀G below it.
+P16. P16_c01 and P16_c03 show an isolated dot over G at s₀ and a smaller mark just to the left of G at D₀. The corresponding signs in the lower row lack these marks. Their purpose is uncertain. I used the standard dot and left superscript dot as alternatives. In the last equality G04 and G05 show a short foot on t without a clear separate circle. The page allowance was used and P16 already has close-ups. I left t and t₀ open, with the point-stabilizer condition recorded in MATH.md.
+P16/P17. The primes here are single thin strokes. In (99) on scan 251 both corresponding marks are thick, bent hooks. I kept the latter distinction in the separate decisions.

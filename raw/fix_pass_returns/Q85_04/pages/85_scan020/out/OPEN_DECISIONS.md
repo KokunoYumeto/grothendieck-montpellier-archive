@@ -1,0 +1,2 @@
+At P06, P10, P11, P16, P17 and P21 the parameter is a single loop with a long tail, as under the star on scan 19. At P08 a second dark loop is visible in the bowl, comparable to the parameter after U in scan 19 P12. The two forms name the same parameter here. I retained the local letters.
+P03 includes Proposition in its replacement span, whereas P05 covers only the word Corollaire. The separate underline and the existing numeral were kept at their ink locations.

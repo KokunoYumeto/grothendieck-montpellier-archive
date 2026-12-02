@@ -1,0 +1,4 @@
+For P42 the word sur belongs inside the second underline. The adjacent correction X05 extends the line through it, and P42 supplies the following X and comma. X06 follows the right edge of the sheet after noté. The naming formula in the first reading is absent there.
+Four P's denoting the projective-line functor show two distinct stems, as does the target of P22. By contrast P19 has one thin stem. The real model at P15 has local thickening without two spaced uprights.
+P13 has a high right stem, in contrast with the low fork of the first alpha on the page. Either the real form or its fixed circle can lead to the pair of complementary domains.
+P22 uses the packet's existing \lhook\joinrel\xrightarrow construction for the hooked arrow of reading B. Its \xhookrightarrow spelling was reported outside the supplied preamble. The target retains the doubled P.

@@ -1,0 +1,3 @@
+P01 and P02. The inclusion and d'où stand before the diagram. P01 retains its wrapper. The vertical wavy label matches the other compact-subgroup comparison and is read as an isomorphism. The lettering under the crossed label above the horizontal arrow stays open.
+P13. The ink distinguishes the extended outer box, the older division and the final slashed equality. The dark intervening relation cannot be separated confidently into original and correcting strokes. The equality required by the Euler characteristic is given first.
+X01. After trouve, a straight stroke sits over a stroke with a curved left hook. This is the same barred m as after du on scan 9. Both occurrences are set with an overline; the phrase reads « Alors on trouve même ».

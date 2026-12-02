@@ -1,0 +1,3 @@
+P28 and P41. The first boxes reached neighbouring ink or the folio number because the locations were given by context only. The boxes on the actual targets establish the standing que before the cancelled bracket and the underlined marginal que. The folio number already has its own source comment.
+P26. The listed stretch begins inside the opening delimiter. Keeping the original leading \left outside that stretch retains a single left brace in the result. The spelling in the two unfinished grammatical constructions is retained.
+P42. A separate gloss and a second copy of the addition in c) were possible interpretations of the margin query. The only such words are physically inside c)'s insertion, so the extra occurrence is empty.

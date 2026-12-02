@@ -1,0 +1,2 @@
+P20 and P24 split the point and the left-margin consequence. The first oval has a short exit obscured by the interlinear placement. The marginal σ and the point in the square have a distinct projecting stroke, unlike the zero on I. P24_c04 locates the margin row. The two separate OPS comments are already represented by the displayed condition and the text below the square.
+P12 records the visible J. Its left-facing foot differs from the right-facing foot of the Z in the next occurrence of the same pair.

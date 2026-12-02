@@ -1,0 +1,3 @@
+Notes 13 and 16 have unlisted places where the mathematics turns on a missing relation or a conditional. X02_c01 shows blank paper between n and 1. X01_c01, the mathematical close-up beyond the ordinary allowance, shows a crossed t in “it”. Both agree with the base. Their flags identify the close-ups and no extra replacement is warranted.
+P13 and P14 are two fragments of type bracketing the r of French. The upper pair differs from the ordinary quotation mark in the same line and the bottom resembles a piece of another r. Retain the supplied stacked notation and its doubts, since a whole extra letter would exceed what survives.
+P14 retains the standard LaTeX command \textasciitilde from the base to render the doubtful lower stroke.

@@ -1,0 +1,2 @@
+The margin locator describes P15 as absent, although the note is already present in the base and spans G01 and G02. I edited it once in its own row. The parallel marks under T′ align with that letter spatially and identify the whole first Hom category with rho(T′).
+In the bottom cancelled passage a single large outline gathers prose and the unfinished Hom line. P12 and P13 retain the cancellation across both pieces, without assigning another mathematical meaning to the outline.

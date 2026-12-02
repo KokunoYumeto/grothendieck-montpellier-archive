@@ -1,0 +1,3 @@
+# Open decisions
+
+P11 and P14 have two equivalent LaTeX spellings of a single hooked shaft. I retained the local spelling. At P13 a trace below TC belongs inside the display; the line starting the map has no separate cancelled word. At P16 the left line spans both manuscript lines, with no closing edges. At P18 the top edge of the following box encloses the standing words stability of above the deletion. X02 puts them inside that box. The two free-standing circle proposals are the very same digits already attached to conditions ④ and ③. The upper and lower margin diagrams are distinct. The former has the single-hook writing seen in the lower one.

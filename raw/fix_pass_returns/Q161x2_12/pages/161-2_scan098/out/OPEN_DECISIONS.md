@@ -1,0 +1,2 @@
+P08. The right edge of the sheet leaves only the beginning of the abbreviated label legible. I retained the two possible endings within the surviving brace. I treated a separate horizontal ink line as an underline only where one is visible.
+P13 and P25. Where a single overwritten or struck cluster admits multiple readings after one close-up, the doubtful wording stays inside the cancellation. No separate standing article was supplied at P13.

@@ -1,0 +1,3 @@
+The point of the quotient has the same small superscript as on scan 3. The first impression here (P04) is filled more heavily than the open-bottomed impression on scan 3 (P16). Its circle/dot distinction stays open.
+At P26 the two close-ups cover the overwritten rank and the local fibre dimension. G04 shows the standing last V, but its underlying type may be W or V. The uncertainty applies only to that earlier letter.
+The a partly covered by the handwritten opening parenthesis belongs just before P12. Its separate extra row uses X01. The acute on the unlisted word fibré is visible on G02 and is flagged in its existing transcription.

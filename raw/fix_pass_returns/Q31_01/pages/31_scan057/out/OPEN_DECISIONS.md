@@ -1,0 +1,4 @@
+P02 and P04. The manuscript draws the descending branch and the outer arc. The coordinates transcribe those strokes graphically and have no independent textual reading.
+P14. The cancellation starts after the first pair of low marks. I left the doubtful en outside it and recorded the resulting stranded preposition.
+P18–P21. The frame and diagonals cancel the whole calculation. Shorter local strokes are retained inside that cancellation. At P21 the first short stroke stops before the parenthesis. The lower stroke across the rest of the line is continuous with the frame.
+P21. The grouped picture shows a small bend below the first Y, near the line of cancellation. The two close-ups settle the end terms and the form of the coproduct. They leave the interior argument open between a low 2 and a plain Y.

@@ -1,0 +1,4 @@
+At P23 the first close-up of the cancelled line covers 763 scan pixels and was saved at 0.92 times scan scale. Its overwritten stage designation remains open. The later finite ranges and the added prime were judged from the separate enlarged details.
+P34 spans both the manuscript divider and the start of the heading across an editorial line comment. The TSV row uses the standard TeX paragraph break \par before Contr' so the line comment cannot swallow the heading.
+At P11, P20 and P33 the W on the line has two valleys. It is retained even where the proof needs a different object.
+The checkpoint script saves a new ZIP whenever run. The instruction to call it alongside the last check applies only if a 45-minute checkpoint is due, since the packet explicitly prohibits checkpoints at any other time.

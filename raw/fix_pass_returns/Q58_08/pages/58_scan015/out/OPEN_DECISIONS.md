@@ -1,0 +1,4 @@
+Q58_08_58_015 — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q58_08
+The square bracket enclosing “prendre des ...” in P08 has two ends of its own. The continuous stroke above the formula at P13 instead leads up to the interlinear words. P15's small plural subject is also what P29 locates; a separate marginal copy would print it twice.
+The radical before A in P08 and before A on the next line has the shoulder and tall crossbar A seen on scan 13. The ink does not distinguish an additional typographic alphabet reliably.
+In P14 the remaining right parenthesis is clear. No independent opening stroke before the equality could be separated from the blot at X's index. P15–P19 were revised repeatedly; the struck parts and the surviving incomplete grammar are transcribed in their actual positions.

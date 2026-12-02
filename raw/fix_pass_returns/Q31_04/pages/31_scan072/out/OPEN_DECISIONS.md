@@ -1,0 +1,4 @@
+The stored scan is upside down. I rotated the supplied pictures and close-ups by 180 degrees in memory, preserving every pixel and the saved dimensions. The crop coordinates passed to crop.py refer to the unrotated files.
+The line numbers on this face run in the opposite direction from the type. The neighbouring words located the references on G04, the graph and orbit maps on G02, and the final cancellations near the lower edge of the upright page.
+The slash at P14 can be reproduced or silently translated into a space. I retained the visible proofreader's slash within the existing handwritten wrapper.
+P11 contains two distinct details several words apart. One close-up resolves the pair of degree subscripts, and one tests the grammatical mismatch at the inserted article. The singular article and plural ending remain as typed.

@@ -1,0 +1,3 @@
+The scan contains two manuscript pages side by side. I located left-column formulas in G02 and G03 and the start of the right column in G01. P28 is the diagonally struck central note in M01. P29 is the note at the bottom right in M02. For the sloping baselines I also turned these two already viewed pictures at native scale, retaining the entire frame.
+At P12 and in the preceding sentence, the two identical abbreviated forms end before a comma. I kept comm in both places. The comparison concerns whether the diagrams commute.
+For P26 the definition at the right already has an independent margin entry, P27. The separate note is kept there once.

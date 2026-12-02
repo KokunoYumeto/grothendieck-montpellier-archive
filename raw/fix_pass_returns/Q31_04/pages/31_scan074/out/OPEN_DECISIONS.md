@@ -1,0 +1,4 @@
+The top-right addition belongs to both P02 and the proposed margin record P41. Its single leader attaches it to the hypotheses in P02. I transcribed it there once and selected the empty reading at P41. The independent slanted question is P40.
+At P04 a short raised stroke lies to the right of the overwritten local-ring symbol and above its first subscript. Its vertical separation permits a superscript or a bar displaced above X. Both placements are retained.
+In comparing P17/P18 with scan 76 P21/P22 side by side, I found the same light rounded U crossed by the same dark angular V. On scan 76 the later projection also names its source V. I revised the order to U followed by V on scan 74. The earlier form in P17 is more heavily overwritten than in P18. The N.B. on this sheet still uses U.
+The note below the first implication writes two short horizontal strokes. The text retains the equals sign. In context it introduces the corresponding family of conclusions.

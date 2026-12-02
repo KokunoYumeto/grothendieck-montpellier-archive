@@ -1,0 +1,3 @@
+The sweeping cancellation starts with the first Prop and returns below the diagram's A-row. Its diagonal strokes traverse the proof while its boundary encloses the diagram. P07 marks the labels as belonging to this cancelled block and retains the diagram's relations.
+At P09 a short fork touches the right end of f's upper stroke. It may be a pen return or a raised cross. CS12's star interpretation has no supporting third stroke here.
+P19 has a clear arrow from Y up to its product and faint shafts in the base row. Those directions are supplied from the projections implicit in the diagram. The marginal question at P36 and the bracketed criterion at P37 are each transcribed once outside the main formulas.

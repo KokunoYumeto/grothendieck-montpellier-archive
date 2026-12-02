@@ -1,0 +1,2 @@
+The subscript on the descended phi has a single leg. I retained an explicit doubt between 1 and undotted i, since the mark has no arms for K. The prime on the preceding K′ is separate and higher.
+The small circle following the quotient π touches the marginal border. Its closed outline and placement under the right edge of π distinguish it from the separate semicolon. I kept the zero and flagged the unexplained notation.

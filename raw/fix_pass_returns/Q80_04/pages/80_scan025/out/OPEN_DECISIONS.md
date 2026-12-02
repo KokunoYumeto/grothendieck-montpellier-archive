@@ -1,0 +1,3 @@
+At P06 the short descending stroke touches the right tip of the numeral's cap. On scan 23, P18, the analogous hook lies within a heavily rewritten cap below a cancelled designation. Here it is individually visible, though still attached. Both possibilities have been retained here. The primes by the single I later on this page are separate.
+P11 contains an entire diagram within the compared span. I retained its geometric TikZ paths, transcribed the small separate upper e with the standard LaTeX command \textsuperscript, and left each margin calculation at its original case.
+P36 supplies the sole lower margin note. P37 locates the same handwriting and contributes no further text.

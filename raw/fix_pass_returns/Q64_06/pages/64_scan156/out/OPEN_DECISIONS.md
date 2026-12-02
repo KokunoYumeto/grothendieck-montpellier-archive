@@ -1,0 +1,3 @@
+The first long pale stroke preceding the equation differs in length and weight from the minus within it. It is transcribed as an introductory dash. The connected line under « supposons » is an insertion leader, not the lower part of two parentheses.
+The low parenthesized letter in P19 has one bowl only. The corresponding position in P09 adds an upper arch and flat foot over a descending stem, so the possible correction to 2 is recorded locally.
+P29 has the same upper straight and lower bent strokes as the abbreviation for même in scan 154. The marginal coordinate note was also viewed turned at unchanged scale to identify the three short words before the formula.

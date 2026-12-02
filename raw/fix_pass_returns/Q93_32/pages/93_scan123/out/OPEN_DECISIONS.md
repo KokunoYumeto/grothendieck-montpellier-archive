@@ -1,0 +1,2 @@
+P10 and P11 share a long alternative that spans both displayed lines. Each row sets only its own stretch, using the line break after the sum to avoid duplicating the expansion. The sign under the solid blue block is inferred from the preceding fraction.
+P24 has a small a and superscript 2 overwritten by a larger 0. The deleted macro records the replaced term as the handwriting hint requests. There is no separate strike through the entire formula.

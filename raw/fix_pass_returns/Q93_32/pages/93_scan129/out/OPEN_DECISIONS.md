@@ -1,0 +1,3 @@
+The transition after the spherical equation is legible as est lui-même once its cancelled isomorphism is taken out; P05 and P07 spell his short même with a bar above m. In P08 the wave is the upper stroke of the relation, whereas the next equals has two straight bars.
+The word under the main stroke in P42 and the end of the verb in P43 are still open. The letter at P43 has the crossing of an X low on the arms of a V. The previous occurrence of V and the object carrying the connection favour V.
+The marginal paragraph is continuous across P44_c01–c03. For the reading of the diagonally written French each saved crop was also displayed turned to the writing direction at its saved scale. The undertext of its struck phrase is uncertain.

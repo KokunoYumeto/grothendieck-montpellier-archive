@@ -1,0 +1,1 @@
+P22 and X01. Both letters are visible in each superposition. In the diagram the outer curve closes to make D around C. At φ's source the open C extends beyond the enclosed D. I transcribed the superseded letters with \deleted; their order also agrees with the repeated pair of arguments C,D.

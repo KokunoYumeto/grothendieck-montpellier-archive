@@ -1,0 +1,2 @@
+P23. The marginal lines rise across the page. I turned the saved P23_c01 picture in memory at its original scale to follow their baselines and the three-line cancellation. The apparent uprights flanking the first word continue as cancellation strokes, whereas the parenthesized (8) on the main line has its own brackets.
+P03. X01_c01 settles the raised “of” and its insertion point. The overlapping ink against the page edge does not establish a second word to add. X02_c01 confirms the existing underline from o to s in “objects”.

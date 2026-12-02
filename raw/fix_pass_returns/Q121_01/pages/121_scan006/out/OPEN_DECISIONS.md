@@ -1,0 +1,5 @@
+P01–P03. The top correction runs across two text levels. The words dans and the first barred A stand on the baseline, and the second density clause has its own leader. I kept each occurrence once and marked the obscured cancellation locally.
+P25 and P27. The looped family letter at the end of the display differs from the upright family letter in the explanation. The display has no separate prime. The dark raised trace in the explanation could be a cancelled prime; the argument favours F at that point. The display's weaker membership is true and the following line supplies the stronger one.
+P29. The unbarred open curve is distinct from the preceding membership sign. I kept the written inclusion and flagged the intended membership.
+P50. The descending letter near the end resembles a g; neither proposed expansion as initials accounts for it. The closing words remain open.
+P15. The replacement occupies the comma immediately after a). The applicator trims leading whitespace, so the TeX control space before et preserves the word boundary.

@@ -1,0 +1,4 @@
+A single thin diagonal begins at the first heading, runs through the typed blocks and ends among the handwriting. I retained the earlier reading's block cancellations. Separate rows describe the local typewriter x's and pen changes within them.
+In P01 and P02 the rule under p extends across its descender. The localized f instead has a foot joined to its stem. I used an ordinary subscript f throughout those blocks.
+In P04 the upper replacement starts with a handwritten M. Its typed predecessor is visible below and has no separate local cancellation. The transcription preserves both.
+For P07 and P08 I retained the earlier doubtful readings wherever their single look under the cancellation did not recover the letters. The gap around the isolated A in the first draft is visible between two strokes.

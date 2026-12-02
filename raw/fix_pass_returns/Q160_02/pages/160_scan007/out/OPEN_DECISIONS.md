@@ -1,0 +1,4 @@
+P24. The proposed margin text is already in the theorem. The sole separate item is the pale 6 at the foot. The base records it as the archive sheet number, so no additional margin text is set. The same treatment applies to archival folios across this run.
+P02. The raised u has a detached point. A second point could merge into the rightward stroke. The written-in name is retained with the punctuation open.
+P06, P10, P12. The descending letter begins with a left bowl and has a long returning stem. K is written alongside it with its own subscript zero. The first t on this page is independently crossed and has K below it.
+P11. A single prescribed look at the canceled paragraph leaves internal nouns unresolved. Their first reading and doubt marks are retained. The short stroke between the Hom groups is interpreted as the restriction map indicated by surj.

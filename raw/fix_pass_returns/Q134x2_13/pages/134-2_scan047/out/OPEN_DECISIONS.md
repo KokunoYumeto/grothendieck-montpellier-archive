@@ -1,0 +1,5 @@
+P08 has a hollow centre where P07, P10 and P12 have dark stops. It is the same size, pitch and baseline as the other stops and lies in the pale right-hand part of the typewritten line. Take it as a weak typewriter impression of the same simplicial dot.
+The right leg of pi at P04 has only a small terminal turn. At P09 and P13 it curls distinctly. The lettering and the degree sheaf named in the text support the same pi in all three.
+P20 and P32 point to the same App.5. Keep it once at the break, with the marginal spacing arrows represented in P30. On this page the circled espacer ends with a legible rising stroke; scan 46 has a compact dark knot at that position. The indentation mark curls around the beginning of La, distinct from the parentheses of App.5.
+P29 initially had only a page-wide locator. Its second close-up shows the two separate faint parentheses at the right of the line. The first close-up verifies the already transcribed 31 at the top.
+At P28 the typewriter impression beneath the handwritten v is identifiable as n. The later strokes do not establish any further letters of the earlier wording.

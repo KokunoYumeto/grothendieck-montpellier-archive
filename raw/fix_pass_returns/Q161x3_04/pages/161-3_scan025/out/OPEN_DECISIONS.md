@@ -1,0 +1,5 @@
+P04. A barred upright before the retraced X could be an opening square bracket or a replaced I. Both account for a visible stroke, and neither is needed for the typing. The transcription leaves this open.
+P12–P13. Gray oblique pencil touches the dark main line. I kept the blue word uncertain at P12. The leader at P13 places its raised group after X; the separate tall T and descending first letter support « pour T ».
+P17 and P38. The slanting marginal « Ex. » meets the underline of Corollaire. Reading the packet's M01 and G02 also at their writing angle, at unchanged scale, assigns Ex. to the pencil note. No new cut was made for orientation.
+P35–P37. The cancellation strokes continue through the cases, equivalence and final sentence. The lower-left continuation « des ouverts de ... » completes the final « i.e. »; putting it before « ouverts de X » would duplicate the description while leaving « i.e. » unfinished. The base of its last category glyph approaches the page edge.
+P39. The assigned M02 is a fragment of the preceding text, so the note was read in G03 and in the close-up on that band.

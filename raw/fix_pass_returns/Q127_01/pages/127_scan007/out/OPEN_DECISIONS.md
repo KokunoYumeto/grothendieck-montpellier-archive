@@ -1,0 +1,1 @@
+The checkpoint rule specifies 45-minute intervals and explicitly excludes additional checkpoints. The scheduled checkpoint was saved at the first interval. The final packaging instruction also mentions the checkpoint script. I applied the interval rule to that invocation, so finishing between intervals produces only the final ZIP.

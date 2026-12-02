@@ -1,0 +1,4 @@
+The small mark on the final member of the complementary triple has a lower loop resembling p. The first member writes ell with a rising stem. The mathematical complement would finish with nell; only the last subscript remains open.
+The low zero after the first triangle at P30 is just outside its actual text span, which contains only dans. It is consequently applied in extra.tsv. X02 was a probe of the last boxed membership sign and supported the existing reading. The next probe, X03_c01, is the direct picture for the second extra row and is explicitly named there.
+At X01 the short vertical crosses the stroke before 2. The reading retains the positive sign, with the direct substitution and the discrepancy recorded separately.
+The checkpoint cadence is every 45 minutes of work. The series checkpoint is due only if that interval has elapsed at finalization; the final series archive is always required.

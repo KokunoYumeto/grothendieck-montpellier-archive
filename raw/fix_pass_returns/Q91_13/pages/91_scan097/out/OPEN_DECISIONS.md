@@ -1,0 +1,3 @@
+The partition label varies in size. The enlarged sign beneath the direct limit and the one raised over X both have a transverse stroke projecting left of the stem. Its smaller occurrences refer to the same partition and are written as fraktur P. The Greek alpha labelling a stratum has a quite different low loop.
+The first coproduct has a corrected, alpha-shaped bound index with a vestigial dot. The summand has an uncorrected dotted i. The mismatch is kept. X01_c01 shows the barred index-set capital of the opening family, which is retained as I.
+The partition description proposed again as a margin note lies beneath the limit in G03. The isolated marks at the top-right edge of G01 do not form that note.

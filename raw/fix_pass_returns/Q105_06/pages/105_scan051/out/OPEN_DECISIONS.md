@@ -1,0 +1,2 @@
+For P01 I retained the complete tikz-cd around the four gamma-labelled vertices. At P02 and P13 the longer alternatives duplicate a separately located formula. Each formula occurs once, where the manuscript puts it. At P06 the cancellation begins inside the opening parenthesis and passes through the closing one.
+I used the native-scale turned view of P30 to distinguish its descenders from the horizontal cancellation.

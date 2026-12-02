@@ -1,0 +1,3 @@
+After P13 the mathematical term cogénératrice conflicts with the preceding conservativity test. The potential extra change was checked on X01_c01, where co is unmistakable. The word is retained and flagged.
+P30 and P33. Overwriting is recorded with the deletion macro for an earlier discernible character. P30 has one circle and no cancellation rule. In P33 the two left variables retain crossed x arms and descending y strokes. The unaltered arguments on the right determine the order of the replacements; neither prime is cancelled.
+P45. The marginal comment switches between an adjunction and its opposite. The last abbreviation could indicate gauche or name the opposite functor. Its small final mark is too compact to settle the point.

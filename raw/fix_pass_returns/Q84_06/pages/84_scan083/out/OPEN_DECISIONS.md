@@ -1,0 +1,2 @@
+The marginal note crosses the horizontal text on a different baseline. For P38 I turned the two existing close-ups and G06 in memory at their saved pixel scale, retaining the whole picture. This separates the four marginal lines without a new cut. The two compressed nouns remain open.
+The counter declined additional views of P02, P27 and P26. I used the existing pictures. The short final index at P02 has a kink compatible with 2, and the domain identifies its factor. At P26 the cancelled start remains open.

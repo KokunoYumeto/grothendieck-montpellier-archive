@@ -1,0 +1,3 @@
+Both marginal entries were assigned M01. The first is the steep upper-left note, and the second is beside b). I used the original cuts from page.jpg, G01 and M01 and turned the viewing angle of the supplied pictures in memory for the slant. Each retains its full stroke scale and complete frame.
+At P07 I retained gauche. The domain and codomain allow a section, which splits a surjection on the right. The literal left-inverse condition is stronger. The algebraic test of b') used identity maps, satisfying either convention.
+The counterexample concerns the hypotheses printed on this folio. The additional condition in MATH.md is a check on the implication and is kept out of the transcription.

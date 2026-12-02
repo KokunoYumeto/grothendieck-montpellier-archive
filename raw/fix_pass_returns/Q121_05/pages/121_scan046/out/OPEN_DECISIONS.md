@@ -1,0 +1,3 @@
+The second initial has a short top and a continuous outer side. A rounded D fits it better than B, whose two lobes are not distinct. The apparent triangle in the first inspection has a shoulder instead of a pointed apex.
+The faint shapes below reproduce the drawings of scan 45 in reversed positions, including the pair of joined disks and the dark patch. The supplied drawing renders those traces in gray. I kept its treatment without attributing another mathematical construction to this page.
+The final-call instruction mentions the checkpoint script, while the timing instruction permits a checkpoint only at 45-minute intervals. I applied the timing rule: if no interval is due, finalization writes the final archive alone.

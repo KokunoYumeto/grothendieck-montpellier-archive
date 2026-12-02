@@ -1,0 +1,2 @@
+P16. A proposed reading at the cancelled equality also includes the entire replacement equality. The ruling and the new baseline separate them. P16 covers the cancelled line and its label, P17 the crossed connective, and P18 the replacement equality. This preserves each ink group once.
+P24. The tall letter in X(h) has one shoulder. The letter following the quantifier has two distinct oblique arms. I retain k there and record the unmatched variable and parenthesis in flags.tsv.

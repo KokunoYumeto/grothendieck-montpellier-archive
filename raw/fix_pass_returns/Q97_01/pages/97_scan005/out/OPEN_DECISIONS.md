@@ -1,0 +1,3 @@
+P19. The same words could be attached to the formula, set as a separate margin note, or printed twice. The single leader points to \(\check G\). P01 contains the words in their written position, so P19 adds nothing.
+P18. The patch in the exponent hides the earlier character. The pages distinguish a tall N from a shallow n, but the arm of the following capital-sized K is less decisive. The transcription retains the alternatives and the explicitly defined lowercase k on the right. The box ends the scan.
+P07 and P12. The struck text is partially recoverable. The surviving limits, word groups and extent are preserved with the first reading's doubts after one close look at each cancellation.

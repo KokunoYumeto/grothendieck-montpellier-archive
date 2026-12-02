@@ -1,0 +1,4 @@
+Both marginal candidates refer to the same three sloping lines next to 2). The pencil 144 below is already documented by the sheet-number comment. The marginal reference is transcribed once.
+The abbreviated section signs in the lower half have one upper turn and a descending stem. The first, in the pair after triples, has an extra middle loop, as do the doubtful forms in scan 142. Only that occurrence on this page retains both names.
+In the correction before (16), the cancellation starts after the apostrophe and grazes the beginning of par. Only signifie is above the line. The cancelled verb and the single standing par reproduce that revision.
+The new H in the interlinear description has a single left upright, while the H beginning the clean truncation map has two. Both refer to the complex; the transcription preserves the difference.

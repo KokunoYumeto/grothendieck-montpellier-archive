@@ -1,0 +1,2 @@
+The preliminary P09 and P10 descriptions included writing on adjacent lines. The alternatives identified the proper spans. P09_c02 shows the marginal de T and P10_c02 shows the primed and unprimed letters in the longer replacement. The struck sentence was read on G02 and P09_c01.
+The two extra rows correct the mathematical noun sous-type and its agreeing article and adjective. The extra-row close-ups were first views of those changes, as permitted by the mathematical-close-up rule.

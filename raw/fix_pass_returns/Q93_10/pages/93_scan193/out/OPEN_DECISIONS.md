@@ -1,0 +1,1 @@
+P23 contains nested insertions on two heights above the canceled baseline. The inner nonvanishing condition is attached to sigma. P30 covers the cancellation alone, so the adjacent standing et in the base has its own extra row for its interlinear position. The pale marginal note is retained only to the extent its strokes are visible.

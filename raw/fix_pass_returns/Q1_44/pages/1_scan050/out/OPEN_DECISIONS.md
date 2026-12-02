@@ -1,0 +1,3 @@
+P26 and P29. A short stroke passes over the last E. X01_c02 includes both lines and shows that it follows the descending p of « par » on the preceding line. Its shape matches the separate ending after the p of « pour » at P28. I restored « par linéarité » at P26 and kept E without a conjugation bar at P29.
+P10. There is ink in the pointwise norm's subscript position. It is darker and less distinct than the clear E beneath L elsewhere on the page. I retained E with a doubt mark.
+Checkpoint timing. The final-call instruction mentions both series utilities, and the separate timing rule permits checkpoint ZIPs only at 45-minute intervals. I apply the elapsed-time condition to the checkpoint utility and run the final utility when the pages are complete.

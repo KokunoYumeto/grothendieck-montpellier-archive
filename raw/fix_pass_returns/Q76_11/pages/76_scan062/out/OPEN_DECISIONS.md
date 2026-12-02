@@ -1,0 +1,3 @@
+P03. The final s of orientés lies beyond the independent straight underline. The longer curved stroke underneath is the insertion leader before dans. Only the letters reached by the straight stroke are marked.
+P15. The surviving brackets each open before a p and enclose projected faces. Moving the projecting maps outside an intersection would give a standard lift formula, but would relocate visible parentheses. That formula is recorded in MATH.md. The overworked operator and the lower canceled line remain doubtful.
+P16, P17, P19. The prime is covered in P16, touches the endpoint of the bar in P17 and is detached to its right in P19. Bar placement follows those individual extents.

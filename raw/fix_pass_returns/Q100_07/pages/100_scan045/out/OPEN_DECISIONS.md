@@ -1,0 +1,4 @@
+At P27 and P28 the candidates both lay claim to the slash or to the indexed T. I transcribed the one slash at P27 and the one indexed T at P28. The underline stops before the slash.
+At P31 and P32 the longer arrow candidate also supplied an article. The baseline letters after S make up morphisme with no preceding article. I gave the arrow its own reading and left the letters to P32.
+At P04 the upper sign has a retraced left end and a horizontal tail. A roof would need a falling right limb like the one over the completed ring. The one undivided prime by the subscript S is preserved independently of the double prime on the earlier source.
+At P09 a crossed group precedes the word before que. The initial upright of the surviving word and the small high mark leave lors and dès possible. At P20 the short connective remains doubtful.

@@ -1,0 +1,4 @@
+The crossed sentence proposing an invertible module continues with “$\Omega$ sur $A$” on the left below the rewritten line. I assigned those words to P25 once. The cancellation at the right of the rewritten line covers $M_0=\Omega$ and leaves its trailing comma visible.
+The reference module in the uncancelled equation has a single crossed upright. I transcribed $t$ at P29 and retained the graphically different $\Omega$ in the conclusion.
+The target at P33 has a dot beyond the right foot of M. The intended target is $M_\nu$, but the dot does not establish a written $\nu$. At P34 a loop and descender survive underneath $\pi$; they suggest an earlier $p$.
+The highest marginal reference has a prime and no stroke crossing it. The next conjunction is overwritten. The later reference, the words “non nul” and the underline beneath “quelconque” can be read separately.

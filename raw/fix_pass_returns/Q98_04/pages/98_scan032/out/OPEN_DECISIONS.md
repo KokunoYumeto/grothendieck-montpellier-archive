@@ -1,0 +1,5 @@
+The single horizontal marks in the argument lists have smooth ends and no arrowheads. I kept single strokes and visible following commas separately. As mathematical notation those strokes continue ordered lists.
+P14 and X01. The parenthetic range lies below alors beside A_i. It is set there at P14, and X01 removes the old version following the name of the class set. In the first comparison a second stroke is distinct. There is no such stroke below the second comparison.
+P15, P16, P17, P19 and P29. The class sign has an oval crossed by an upright, with a foot. At P29 the short foot is detached. It has the position and width of the attached feet. The plain T at the top of the page has no oval. The doubled stem and light oval on scan 31 P21 differ from this plain T.
+P31–P36. The six records point to the whole page. There are three physical inscriptions. They are transcribed in their order at P31–P33. P34–P36 mark the corresponding duplicate positions as empty.
+X02. I used the same barred m notation as on scans 28 and 30 and retained the independent plural s.

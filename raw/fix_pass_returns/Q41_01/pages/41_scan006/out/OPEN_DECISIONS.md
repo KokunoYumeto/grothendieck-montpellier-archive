@@ -1,0 +1,4 @@
+P01 et P47 ont des soulignements commençant après la première lettre. Le texte en garde les limites visibles. P47 ne contient que le mot intérieur. X03 neutralise le soulignement extérieur, ce qui permet de placer le trait au bon endroit sans changer les caractères du mot.
+P50 et P51 décrivent le même début de note. Les lignes obliques sont continues jusqu’à la dernière remarque. La note figure une seule fois en P51.
+P23 et P43 gardent deux lettres qui changent le sens. La fermeture attendue serait celle de ξ en P23, et l’argument attendu serait η en P43. Les deux écarts sont signalés dans flags.tsv.
+P36 porte un trait haut et deux mouvements au-dessous. La fraction est plus proche du tracé et A convient à l’argument de localité. Le peu de traits et l’écart entre les deux lectures justifient le maintien du doute.

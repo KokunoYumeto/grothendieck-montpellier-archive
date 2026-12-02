@@ -1,0 +1,1 @@
+Series timing. The instruction to run the checkpoint script in the final call conflicts with the instruction to save checkpoints only at 45-minute intervals. The script always saves a ZIP when invoked. I applied the timing rule throughout the series: execute it at a due interval only. The three pages finished before the first interval.

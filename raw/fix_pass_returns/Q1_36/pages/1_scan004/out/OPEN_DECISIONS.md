@@ -1,0 +1,3 @@
+At P10 and P46 the abbreviated word tout has its own underline below the crossing of its t's. Both are set in text inside the source math delimiters.
+The isolated multiplier letters sometimes nearly collapse to a dot. The closed form in the operation line and its open, trailing-foot variants were compared at each occurrence. The raised symbol in the note after the multiplier formula reaches the page edge, so its possible norm notation is marked doubtful.
+At P37 the two displayed target letters differ. The second agrees with the ambient R. The intended idealizer condition would have C as both targets.

@@ -1,0 +1,1 @@
+The first diagram variant gives a complete inline sequence, whereas the assigned span is the interior of a tikz-cd. The arrowheads and the barred label are set inside the original diagram. P19 has an incompletely formed subscript. Its attached vertical and shoulder permit B, and the domain of the functional decides that reading.

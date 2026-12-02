@@ -1,0 +1,2 @@
+At P05 the base fork determines the expected fibre names, but its upper fibre label has the small open ring of 0. I kept that label and left the superposed strokes at the source open. At P06 the distinction between the gamma in the image and the xi in the hypothesis is visible within one line.
+As on scan 49, I viewed the already cut oblique notes turned at native scale. Their heavy cancellation limits what can be recovered.

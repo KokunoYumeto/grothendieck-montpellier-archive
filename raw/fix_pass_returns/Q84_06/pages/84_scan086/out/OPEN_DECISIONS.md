@@ -1,0 +1,2 @@
+The first section sign at P33 has a rightward roof starting at its stem in X01_c01, matching the second Gamma. On scan 85 P25 the first roof projects well to the left. I kept the readings distinct.
+The finalization instruction mentions both series scripts, while the timed rule forbids saving an early checkpoint. The checkpoint script creates a ZIP on every invocation. If the run finishes before its first 45-minute interval, run only the final packager and deliver its ZIP.

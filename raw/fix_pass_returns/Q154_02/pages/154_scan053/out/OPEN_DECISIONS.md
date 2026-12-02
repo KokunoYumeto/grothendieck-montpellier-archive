@@ -1,0 +1,1 @@
+Only the second character of the minute field is obscured, so the doubt is confined to that character. The print and red sketch share the same position. The separate check X01_c01 confirms the literal printed words JOUR DE JOURNAL in the header.

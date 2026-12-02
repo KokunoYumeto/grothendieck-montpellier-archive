@@ -1,0 +1,2 @@
+I compared the clearest occurrences after the inclusions in G02 and G03 with the sign after Fil in G06. Each has a short left hook and the same long, right-hand descender turning left at its foot. All are gothic g.
+The target annotation at the foot of the page has a real 2 above the omega in an already written tensor product. I used a standard overset to retain that position and described the square identification in MATH.md. The final short stroke has no second term or clear arrowhead, so its function stays open.

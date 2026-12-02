@@ -1,0 +1,3 @@
+The angled pencil lines cross the entire upper calculation and end above the horizontal rule; the existing outer deletion is retained. The two short groupings at the right are drawn as flat-bottomed hooks; the underbrace denotes their grouping extent. The last sequence connector and the kernel map have tiny terminal turns; the source and target settle their direction.
+The barred m in « de même » is set with the standard \overline{\mathrm m}. Only its lower stroke is wavy. The ring presentation and the unusual French construction are retained as written and flagged.
+The polarity of the third example is tested separately from the sign of epsilon. Its relation is crossed and the square condition excludes 4t-1.

@@ -1,0 +1,3 @@
+P32. The dark spot between the second raised h and 16 could cover an abandoned digit or be a blot. The enlarged image shows no recoverable character or distinct cancelling stroke. The page gives the visible digits and records the blot here.
+The two orientations on the sheet were read at the saved picture dimensions. For the inverted personal notes I turned the displayed packet crops by 180 degrees.
+The feedback instruction mentions a final checkpoint, while the checkpoint rule expressly limits saves to 45-minute intervals. I apply the elapsed-time rule to the entire series, including its final call.

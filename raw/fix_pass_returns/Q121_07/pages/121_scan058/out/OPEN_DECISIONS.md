@@ -1,0 +1,4 @@
+P02 compares the two letters on the same line. The primed factor has two high peaks, like M in the next word. The later K primes have one upright and two arms. The transcription retains the M and the flag gives the required K.
+The target at the right edge of P16 is partly clipped. The final prime is favoured by the projection's coordinates but remains open. The separate right-edge n in P24 is legible in part and agrees with the projection back to the source.
+The comma and baseline word following the interlinear de M₀ in P26 are obscured by the earlier word's strokes. The overwritten form remains doubtful; the adjacent et is retained.
+The timed checkpoint was saved after 45 minutes while this page was being decided. The final-call instruction also mentions the checkpoint script. The separate instruction allows checkpoints only at 45-minute intervals, so the final call checks the clock and creates another checkpoint only if due.

@@ -1,0 +1,4 @@
+The enumeration options occupy the places labelled P15 and P22. I kept the options that print the parenthesized numerals shown on the sheet. I kept (ii) in the enumeration for the same reason.
+P07 in one comparison includes a second copy of the marginal note and the start of the next definition. The aligned lines have their own brace. I kept the note once at P34 and kept the next definition on its own line.
+P21, P27 and P30 have the same abbreviated même, with varying depth of the lower hook. I used the barred m at all three places. The lower stroke in P27 resembles an equals stroke most closely, but its left tip curls.
+The flat end of the P34 margin word after Non admits more than one division. I retained alternatives there. P32's loop supports a cursive capital, whose identity is unresolved.

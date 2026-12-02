@@ -1,0 +1,1 @@
+The recurring section letters retain their local pen forms. P06 and P11 share a heavier omega over the visible remnant of phi. P07 runs into the following parenthesis. P14, P17 and P18 have a surviving central stem as part of phi. The semantic identification is noted separately. For P02 the unexponented source Omega is the usual notation for first differentials.

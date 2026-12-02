@@ -1,0 +1,5 @@
+Where the old grey C, A, B or Y is still the standing letter and only its upper mark has been hatched out, I used the standard \overset{\deleted{\sim}}{...} notation. A visibly superimposed second letter was treated separately. The dark arch in the last TS(B) of (2) continues directly into the closing parenthesis.
+P07 and P23 have small terminal arrowheads and no initial bar. The isomorphism in (1) has a left head; (2) also has a smaller, distinct right point, transcribed with the preamble-compatible \overset{\sim}{\longleftrightarrow}.
+The margin descriptions P36 and P37 are already present once. I checked the sideways lettering in the original close-ups and also viewed those same pixels upright at unchanged scale. The terminal A in the last Hom is indeed unaccented and is flagged.
+P16 retains the mismatched delimiters. P32 retains the reversed order TS and P34 retains the comparison sign at the edge of the statement.
+P24 and P25 refer to successive occurrences of En particulier. The upper one is crossed and the lower one is standing before si. The applied text keeps both with their respective statuses.

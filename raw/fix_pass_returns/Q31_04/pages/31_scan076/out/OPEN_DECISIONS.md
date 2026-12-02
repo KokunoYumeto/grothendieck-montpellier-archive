@@ -1,0 +1,4 @@
+The two TikZ fragments refer to the unlabelled drawings. The coordinate readings reproduce the pictured edges. Replacing coordinates by the alternate prose would insert words into a drawing.
+The overwritten open has a pale rounded U and a heavier pointed V in X01, P21 and P22. The projection V to U and its abutment distinguish the two opens independently. Comparing the same two layers on scan 74 led to the same letter order there.
+I used the existing TikZ package to draw the light oval around the hypothesis at P29. It surrounds only the primed numeral and its subscript. The same convention reproduces the circled conclusion on scan 71.
+At P34 the darker angle opens rightward. The earlier thinner return goes in the opposite direction from the parallel bar of a weak inequality. I kept the original sign uncertain and read the later sign as strict.

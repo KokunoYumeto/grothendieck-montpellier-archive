@@ -1,0 +1,5 @@
+P08 renders the pointed wavy stroke with the standard LaTeX command for a wavy right arrow. The matched display has a round opening and a square closing stroke around the underlined str. ± fine. I kept the endpoints as drawn.
+P20, P27 and the sign after lui- have a short cap above a hooked or wavy stroke. I transcribed the abbreviation with a barred roman m in all three positions. The sign of relation on scan 74 lacks the long hooked lower stroke.
+The detached raised circle on B at P21 and the circle reached by B's rising stroke at P35 denote the same opposite. Neither is a composition sign between objects.
+The accents in réconstituer and réconstitue are short detached touches just above the e. G03 and G04 supply separate instances with the same placement.
+The feedback instruction couples both series scripts, while the checkpoint rule permits a checkpoint only at 45-minute intervals. At finalization the checkpoint command is conditional on a due interval, so a short run produces only its final ZIP.

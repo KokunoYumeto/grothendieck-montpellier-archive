@@ -1,0 +1,3 @@
+The marginal reading proposed at P22 belongs to the insertion above the dimension sum. Its enclosing curve comes to a point on the baseline at P17. I included the length there once. The $u=1$ parenthesis lower down is separate; its apparent underline is the long lower edge of the outer box.
+At P02 the descender of q is clear, but the terminal downstroke can finish e or add s. I kept that doubt and the undotted form sont at P04. The corrected copy preserves this grammatical difficulty.
+In the cancelled quotient sum, the index below the second r has a separate dot. The uncancelled sum later has an oval zero. I retained the difference and flagged the earlier line.

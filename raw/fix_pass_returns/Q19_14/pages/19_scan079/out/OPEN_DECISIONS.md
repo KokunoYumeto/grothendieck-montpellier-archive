@@ -1,0 +1,3 @@
+The four proposed margin slots have no individual coordinates. I located each by its wording after readings.py. The independent reading of the right-hand note recorded at P37 belongs at P34; P37 instead proposes the return arrow's existing caption a second time.
+At P05 there are two successive right brackets, with distinct lower feet on X01_c01. I kept the second at the end of the addition. At P18 the two separated points on X02_c01 do not show the loop of à in P04. The grammatical difficulty is recorded in flags.tsv.
+The O.K. and non observed when locating P35 and P36 before unsealing are the existing left-margin P32 and P33. The extra proposals instead repeat the line about noetherian topoi and the end of the right-hand question.

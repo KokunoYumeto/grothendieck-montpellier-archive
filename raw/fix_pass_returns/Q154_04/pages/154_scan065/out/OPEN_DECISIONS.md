@@ -1,0 +1,5 @@
+P03 and P08 fall inside TikZ placement syntax. The page supplies the positions of a and b beside the heavy black arcs. It supplies no literal coordinate numerals. I kept the working node commands at the observed positions.
+The position in the drawing separates P05 from P06 and P09 from P10. I used the close-up of the appropriate neighbouring label where the locator pointed to a different label. On the yellow boundary the cancelled triangle and subscript are separate from the standing D and the outside disc label.
+At P29 the first triple's third letter has a descending leg. The primed triple shows a sigma. Both forms are recorded where the pen has overlapped.
+The barred m in P33 and in the preceding sentence is written with the packet's LaTeX accent convention. The plural adds a separate s.
+The packet calls for checkpointing in the final packaging call and limits checkpoint ZIPs to 45-minute intervals. I applied the elapsed-time condition to that call, reserving the final ZIP for completion.

@@ -1,0 +1,2 @@
+The index set is cyclic on the previous pages. The dimension computation here can either count three free residues before descent or count actual period-three systems on that cyclic set. The text says two, so the transcription keeps two. The check and the flag specify the divisibility condition for this computation on the stated index set.
+P10 retains the established underbrace notation for the shallow bracket beneath the middle sum. Its horizontal span and both short end strokes are visible in P10_c02.

@@ -1,0 +1,3 @@
+P31–P34. Each place was described as a missing margin note, but the base already contains four notes. I matched the existing right-hand evaluation, horizontal index map, vertical comparison and diagonal annotation to their own ink and replaced each once. I used a quarter turn of the complete saved pictures to read the vertical writing at unchanged scale.
+P26. The lambda and hyphen are already present immediately before this word. I recorded just the letters following the hyphen so the page has one prefix.
+P28. Two wavy strokes form the label over a separate left arrow. The standard LaTeX command for that label is \approx.

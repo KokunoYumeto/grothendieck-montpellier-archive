@@ -1,0 +1,1 @@
+P22 and P23 share the same interline. P22_c01 shows the cancellation across the characteristic hypothesis, P23_c01 its relation to the standing article. Both readings use those views. The canceled layers retain the base doubts where their letters disappear.

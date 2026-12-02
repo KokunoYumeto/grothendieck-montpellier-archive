@@ -1,0 +1,4 @@
+At P06 the physical right edge cuts through the cancelled beginning of l'un. The doubtful surviving fragment is kept, followed by the word that starts afresh on the next line.
+At P08 both the tail of y and the foot of a superposed u are present. The corrected word reads retrouve; the earlier y and the c under the following l are transcribed separately.
+X01_c01 shows a tall hook over the r/f position and overlapping ink at i in noethérienne. The base already records the two possible forms, and the strokes do not justify an extra correction. X02_c01 confirms the printed ce fois-ci. X03_c01 shows offset reimpressions in Proposition without a distinct cancelled word.
+The two checkpoint instructions coincide only when the series ends on a 45-minute boundary. The explicit rule limiting checkpoint creation to each elapsed 45 minutes governs the final call as well. A final before the first boundary produces the final ZIP directly.

@@ -1,0 +1,2 @@
+In (12) the superscript over the standing H has two loops on opposite sides of its stem. The lower right loop fits p, the upper left q. Their order is settled by the bidegree and the standing p on Ω. Two separate closing curves are both retained and flagged.
+The two diagram readings differ in TeX alignment syntax. I used the form with an explicit replacement alignment character because the diagram is inside a macro argument.

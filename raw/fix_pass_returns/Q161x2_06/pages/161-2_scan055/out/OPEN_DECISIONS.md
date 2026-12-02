@@ -1,0 +1,8 @@
+The four unlocated margin rows initially point to the whole page. After the lettered readings identified P64 and P65, the reference numbers were checked on their own close-ups. The scan has one occurrence of each number. P61 and P62 already account for them. The pencilled 54 is already the archive-sheet comment.
+At P32 the cancellation covers the rank letter. Its adjoining dash has a visible tail on the baseline. Its extent is retained separately from the uncrossed adjective at P33.
+The comparisons at P23–P29 align the same long canceled draft against several shorter pieces of the standing clause. Each row sets only its own interval in the standing text.
+At P10 the strokes before the inner completion may be an abandoned start of Ind. The extra outer completion is unnecessary for the rank comparison. The doubtful ink is retained.
+At P42 the parenthetic abbreviation above proreprésentable has the descending stem of repr., which supplies the representable case.
+The term ordinale in the author's subsequent description is kept alongside the clearly written cardinale at the end of the preceding line.
+
+The extra-row checker rejects identifying context that touches a listed row, even where the changed characters are outside it. A shorter context for the G06 limit occurs five times. For this page the placement step located each full unique before string, then trimmed identical context from both ends of before and after if it touched an adjoining row. The remaining changed characters are disjoint. The packet's apply routine used those spans for its overlap checks and output; the supplied tool file is unmodified.

@@ -1,0 +1,2 @@
+P20 has a large rounded opening stroke connected to et. It can be a round opener or a cursive square opener corresponding to the closing bracket after stricts. I kept its shape open.
+The barred m after y inclus has a strong entry hook. The second, after et, has a shallower one. I read the latter in the repeated adverbial construction. The upright shared by the final line and f in the line above was not counted as another à.

@@ -1,0 +1,1 @@
+G04 and G06 have closed loops around the section numerals, while the equation number (1) has independent opening and closing strokes. I kept the two numbering conventions. At P13 and P15 the small raised words differ in the depth of their downstrokes; each has its own reading. P21 uses the surrounding aligned display and records the last brace inside it.

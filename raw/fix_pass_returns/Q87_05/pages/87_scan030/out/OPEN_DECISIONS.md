@@ -1,0 +1,5 @@
+The same straight-edged margin figure is proposed at P32 and P37. Its single physical occurrence is retained in TikZ at P32. P37_c01 provided the close-up of the actual figure. There are no separate illegible words or legible labels.
+F' in G01 and the two separated strokes above F'' in G03 supply prime comparators. The two tiny strokes in the G04 corollary look like one at line scale. X01_c01 separates them at P31, so no extra replacement is warranted. At P27 the thicker final stroke is compatible with a retraced single prime in the dimension difference.
+P06 preserves the visibly unbarred last F. The vertical connecting mark is certain and its arrowheads are indistinct. At P13 a possible prime on the name Fac is left open. The ordinary nonempty face convention and the augmented convention give different duality and interval assertions.
+
+The first timed checkpoint fell during preparation of the last page's decisions. The next packaging call saved it 49 minutes 10 seconds after the packet was copied. The format checks following that checkpoint are included in the final archive.

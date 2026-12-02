@@ -1,0 +1,1 @@
+P11's identified stretch ends before the baseline k. The answer records the raised formula and the first extra row records the cancelled k. In P29 the lettered text with the correct I encloses the expression in dollar signs although the base already supplies them. The answer gives the mathematical contents between those delimiters.

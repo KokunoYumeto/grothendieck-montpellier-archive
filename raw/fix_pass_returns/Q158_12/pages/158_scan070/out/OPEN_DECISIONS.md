@@ -1,0 +1,3 @@
+The letterhead is upright after a half-turn. The generated G01 shows the printed form, so the mathematical places were located on page.jpg and enlarged with the packet tool. Images were turned for reading at their saved size.
+P11. The faint 69 belongs to the archive pagination already recorded at the end of the page. The proposed marginal VI and page range coincide with the single reference transcribed at P04. Adding it again would duplicate that ink.
+P08. The primed-to-unprimed arrow could be assigned a functorial interpretation only with additional hypotheses. It is recorded in its drawn direction.

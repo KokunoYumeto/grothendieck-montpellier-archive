@@ -1,0 +1,5 @@
+In P06 and P07 the lower bars end flat. The lower stroke in P08 ends in a two-sided arrowhead. In P06 a standalone closing parenthesis follows X, but the only possible opening curve is continuous with omega, so that opening remains uncertain.
+The element arrow in P02 starts flat. Both element arrows in P17 have left stops. Their right ends differ in clarity, and the parallel actions resolve the second one.
+At P18 two horizontal strokes stand above a separate centered dot. The packet supplies no dedicated command for that arrangement. I used the standard LaTeX commands for a dot underneath an equals sign.
+Both nested quotients at P09 and P11 contain retraced f and g strokes. Their final readings agree with the expanded expression. The earlier order of the strokes is too uncertain for an extra correction.
+The final feedback instruction mentions a checkpoint alongside finalization, while the timing instruction permits checkpoints only at 45-minute intervals. Finalization checks the elapsed time and saves a checkpoint only if an interval has elapsed.

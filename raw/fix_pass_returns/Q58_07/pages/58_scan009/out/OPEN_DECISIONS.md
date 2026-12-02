@@ -1,0 +1,4 @@
+The coordinate names and offsets in P02–P03 and P22–P25 encode the single left-hand rule delimiting the theorem. Its endpoints are visible, with no corresponding written words. The existing drawing syntax preserves the rule.
+The margin note extends beyond M01. It was read in two overlapping packet-tool cuts from the whole-page locator. The angled cuts were also viewed turned to the writing direction at their original pixel scale. The underlined heading has a clear opening curve and a final acute-like mark, but its letters remain uncertain.
+The two horizontal marks in the range P33 are interrupted by white space. G02 has a longer continuous stroke between the first and last elements, and G04 has one short stroke between intersection signs. The transcription follows the local shapes.
+The pale arch under the first V in P34 has no isolated prime. Keeping the overwritten sign in doubt allows both an earlier intersection and an overwritten X with a buried prime.

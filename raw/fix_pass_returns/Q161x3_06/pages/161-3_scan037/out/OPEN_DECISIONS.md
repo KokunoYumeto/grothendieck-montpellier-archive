@@ -1,0 +1,2 @@
+The roof in the first line has a long shallow middle and an upturned tip. The comparable roof below has an actual dip, while the point-closure bars on scan 35 end flat. The first roof remains uncertain. The pale pair beside the first Hom might be pen marks, but their status as primes cannot be determined. The upper end of the last cohomology degree joins the opening parenthesis and has no three-way star crossing.
+The short contraction after gener is recorded locally. In the struck words I retained the earlier doubt where the dark hatching prevents reading through it.

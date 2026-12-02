@@ -1,0 +1,3 @@
+P16 splits the word from its surrounding markup. The letter choice records the legible word. The adjacent extra row records its raised position and the crossed, unreadable word below it.
+P22 combines a diagram with a prose addition. The top vertices duplicate the displayed factorization immediately above. The two faint diagonal heads lead to the double-primed object. The clearer vertical shaft rises from it. Its adjacent mark remains open.
+P46 occupies the outer margin through four successive close-ups. The doubtful deleted qualifier follows the first reading where the graphite hatching hides its letters.

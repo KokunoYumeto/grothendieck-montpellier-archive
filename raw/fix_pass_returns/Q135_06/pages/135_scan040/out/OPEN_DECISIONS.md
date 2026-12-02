@@ -1,0 +1,4 @@
+The five composite letters in the Hopf-space variant occupy one typewriter position each. Each contains the two diagonals of X and the curved back and crossbar of G. The layering alone gives no reliable chronology. The handwritten G in the margin and the separate X after « espace classifiant » identify G as the replacement.
+For partially covered typing I retained doubt on the earlier character when the surviving impression could belong to more than one type. I treated the x's used to obliterate words as a cancellation, and the crossed ring in the tensor symbol as one sign.
+In P32 the x cancels the plural s after commutatif. I preserved that cancellation and flagged the resulting agreement with groupes.
+P34 lies on G05, with its arrow directed from the note to the preceding loop example. The elbow beneath the handwritten insertions in the numbered examples is a placement mark.

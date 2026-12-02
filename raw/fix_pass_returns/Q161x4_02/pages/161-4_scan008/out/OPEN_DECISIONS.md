@@ -1,0 +1,2 @@
+P05 and P19 include list syntax or math delimiters from the alternative transcription. I used the visible c and the field-extension arrow in the base text’s existing LaTeX delimiters. Importing the neighbouring punctuation would duplicate it or move a formula outside math mode.
+At P04 and P15 the cancellations obscure the words. I kept the base text’s tentative readings after the single close-up of each.

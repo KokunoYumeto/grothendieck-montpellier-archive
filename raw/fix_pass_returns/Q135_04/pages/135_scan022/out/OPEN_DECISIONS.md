@@ -1,0 +1,3 @@
+Three long parallel blue strokes cross the sheet from the lower left towards the upper right. Their spacing and reach support cancellation of the working sheet, including the figure labels. Separate local strokes cross couples, the isolated L, and the two lateral initials.
+Several printed locators fall between diagrams. P09_c01 shows the ternary pairing at P06, P10_c01 the binary pairing at P09, P11_c01 the left ladder at P10, P15_c01 the triangle at P16, P16_c01 the tetrahedron at P17 and P17_c01 the inverse pairings at P18. The decisions cite the physical strokes in those close-ups.
+P10's subscript has one vertical stem intersected by blue ink. The product of arrow sets needs matching endpoints, but that does not supply letters for Ob.

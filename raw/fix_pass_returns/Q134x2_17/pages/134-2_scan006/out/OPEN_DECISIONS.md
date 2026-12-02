@@ -1,0 +1,5 @@
+The capital M at both ends of the wording of section 23 is checked separately against the lower humps in systematic. The arrow's target is already supplied by the unchanged following text. I kept one target and one math environment.
+The first two letters of the old text under cohomological have a serif and a dot, compatible with ri. I kept this layer open. The readings of the standing titles are distinguished from less legible overwritten letters.
+The marginal connector passes the label 32. It touches 31 at a small upper point and has a lower head by 33. The location of the packet's margin entry was kept.
+The compressed handwritten mark on the continuation of 40 is angular like the 4 of 41 but has a doubled oblique and a short lower hook. X02_c01 did not settle it; I retained the existing doubtful ampersand. The break in Verdier is at the physical right edge, beyond which no hyphen can be verified.
+A chosen option for a divided word flattened the original percent-plus-newline into a mid-line LaTeX comment. To keep every following word and the visible division, the corresponding mine rows use the standard command \linebreak{} after the manuscript hyphen.

@@ -1,0 +1,3 @@
+P31 points to a note already present at the slanted-margin position in the base text. Its existing span takes the revised reading once. The saved close-up was also turned in memory at the same pixel scale to follow the oblique lines. No additional crop was made. Punch holes interrupt several words; the mathematical argument helps rank the alternatives.
+Broad diagonals cross the bottom draft and are distinct from the short local horizontal cancellations. Text under both was retained as cancelled, together with the underbrace belonging to the upper sum. The second parenthesis and final round subscript at P29 are recorded as seen.
+The straight bar over a curved m at P07 is written with the standard roman m and overline, as on scan 48.

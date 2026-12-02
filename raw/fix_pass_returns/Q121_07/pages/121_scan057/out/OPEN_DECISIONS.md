@@ -1,0 +1,5 @@
+At P05 a long cancelling return passes under the draft object description and through its right end. The writer starts the replacement at a) Objets. The abandoned open parenthesis is retained.
+For P18 the isolated marked letter stands at the left of the alternative description, outside the aligned equations. Its position in the base transcription is retained.
+For P41 the diagonal hatching also covers the two arrows. A single deletion encloses the TikZ diagram so the arrows are cancelled with their labels.
+X02 landed on P16 while locating the neighboring membership expression at the page edge. P16 uses that view. Extra row 2 is a French abbreviation read on G05; the automatic X02 zoom label for that extra row points elsewhere. X03 confirms the point after pr.; it supplies no new reading.
+In the heading produits fibrés, the middle letters are heavily retraced. The author then cancels a cospan and discusses two objects. The ink in X04 does not establish a replacement of fibrés by finis, so the heading is retained.

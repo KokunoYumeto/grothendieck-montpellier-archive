@@ -1,0 +1,4 @@
+P05 and P08 have elevated typewriter x's. P05 has an additional dark upright compatible with an underlying r. P08 shows a clean x above a separate comma. I used the standard LaTeX command \textsuperscript for their actual position in the prose.
+P18 shows H and a short horizontal overwritten by the start of objets. The surviving jets gives the likely order. At P28 either a footed 1 or a D is compatible with the earlier type under 0.
+At P32 the tiny trace below the lower-left C could represent an upward arrow beside a zero, or remnants of a corrected subscript. I retained the tentative diagram entry and recorded its uncertainty. The regular printed o in the bidegrees is smaller than the terminal zeros.
+For right-edge losses I kept expected completions inside doubt marks. The slanting marginal reply is on the left beside the loop-space question.

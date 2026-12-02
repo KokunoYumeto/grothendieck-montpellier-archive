@@ -1,0 +1,5 @@
+The three unmatched margin-note rows share a whole-page locator. I inventoried the annotations against the case labels, keeping each physical annotation once. The ten-vertex note belongs to II_5 (P34); the two pq+2 notes already stand with the two pencils. P35 and P36 would duplicate existing annotations.
+P18 includes the crossed word at the end of the previous heading, a marginal note, and the new case label. I retained that span so each element occurs once. The horizontal strokes on the Roman numerals belong to those numerals.
+P22 and the following word have to be located together. The terminal crossing belongs to the contracted adverb, and the next word begins with a tall looped d. Both are standing. P30 preserves the uppercase N of the marginal count despite the discrepancy recorded in flags.tsv.
+The later comparison with scan 27 P18 shows the same single flat exit from q into the terminal t. Both adverbs are transcribed in their abbreviated form uniquemt.
+For the correction of déterminés the unique word with its comma is the entire extra span. Its neighbours on both sides are listed decisions and cannot be included without overlapping them.

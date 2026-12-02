@@ -1,0 +1,3 @@
+The dark raised signs in (17) and the first line of (18) each have a round body crossed by a projecting diagonal. The lower line writes the same map with no superscript. These are cancelled zeros; the overwritten boundaries of the first target remain doubtful.
+P10's tight cut contains the edge of the brace and only the top of the following d. Its unchanged reading is clear in the overlapping G02 and G03 images. I used those images after the page allowance had been spent.
+For the packet's two checkpoint instructions, the timing rule specifies a save only at each 45-minute interval. I therefore invoke the checkpoint writer only if such an interval falls due, including during the final feedback and packaging call.

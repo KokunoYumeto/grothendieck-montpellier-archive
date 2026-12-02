@@ -1,0 +1,4 @@
+The two source pictures cover almost the entire sheet and intersect. Several short place descriptions coincide spatially with other vertices. P01/P03, P07–P09, and P27/P34/P35 identify their matching close-ups by name in the answers. The sideways pictures were turned without scaling; the manuscript is also legible in that orientation on M01.
+The boxed phrase beside the large graph starts local artinien. Its reading affects both grammar and subject. The smaller bracket after it starts mais local; its next line qualifies the radical. X01 and X02 set the unlisted beginnings; P24 and P25 set their continuations.
+P28. The last column gives counts. The rough lower graph has both standing and cancelled edges. Only strokes distinguishable from the tangle are assigned to a specific label.
+P35. The macro checker reports \gf. At that location in the earlier reading and in the output, two backslashes end an aligned row and the new row starts with the product gf.

@@ -1,0 +1,3 @@
+The final argument in P03 has a loop like e. I kept C because the displayed variable supplies that argument. The thin extra upright in P30 has no separable earlier letter and stays doubtful.
+P38 has a looped S beneath angular strokes. The surviving low pF and possible replacement zero have been distinguished inside the doubt mark. P42–P44 cover one cancellation and the following standing words. I recorded the cancellation once at P42 and kept the visible Sigma and de at their own positions.
+P31 uses the barred roman m for his abbreviation of même. The straight upper bar and hooked lower stroke differ from the relation on the following line.

@@ -1,0 +1,2 @@
+The paired left and right arrow forms are distinguished by the end carrying the head. P27 has a dark return at the right end, whereas scan 33 P26 has the return at the left. The discrepancy is flagged. X01 and X02 were cut after the ordinary allowance as the packet permits for mathematical changes: the written-in condition si and the missing prime on the right residue section.
+The final-call instruction mentions the checkpoint script, but the timing rule allows checkpoints only at 45-minute intervals. The final call therefore runs that script only if an interval has elapsed.

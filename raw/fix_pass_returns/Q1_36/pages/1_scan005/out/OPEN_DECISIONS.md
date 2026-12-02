@@ -1,0 +1,2 @@
+The phrase at P39 spans two base-text anchors. The preceding word is dans and the listed place is les, so the change to the former is in extra.tsv.
+In P05 a heavily cancelled limit condition is still represented even though the same condition is legible in the revision. P07 also has a looped descender like the sign after Soit on scan 4, with a broader dark overlap at its head here. Neither trace suffices to identify the cancelled letter securely.

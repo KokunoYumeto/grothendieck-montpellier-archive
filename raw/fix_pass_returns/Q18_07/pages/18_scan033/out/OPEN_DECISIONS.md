@@ -1,0 +1,1 @@
+P13 and P42. The word les below the ruled addition has an upward leader. I attach it to filtrations. Néanmoins opens the same addition already transcribed at P10, so I omit the duplicate marginal version. The marginal X(K) and folio 32 have separate entries in the page.

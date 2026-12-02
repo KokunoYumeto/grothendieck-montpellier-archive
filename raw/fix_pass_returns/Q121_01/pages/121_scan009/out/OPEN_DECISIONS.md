@@ -1,0 +1,4 @@
+P16. The near-oval around the formula returns to the insertion point. I represented it by the insertion macro; the two marks on the A's remain explicit.
+P24. The smaller crossbarred letter and the longer intersecting diagonals share a footprint. The reduced assertion fixes the likely order as A replaced by X.
+P25. The lowest line meets the edge of the scan. The claim after d) is legible, but the opening phrase and cancellation of the lower X remain open.
+P26. Although the place label describes an absent note, the base already contains a marginal paragraph. I replaced that single paragraph. Three overlapping packet crops cover the rotated handwriting. I turned the saved crops by a quarter turn in memory at one pixel per pixel to follow the four lines. The diagonal cancellation covers the entire note.

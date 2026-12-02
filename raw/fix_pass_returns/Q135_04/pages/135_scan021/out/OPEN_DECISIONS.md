@@ -1,0 +1,1 @@
+The comparison proposes two margin additions. The face diagram already occurs at P21 and the Aut(M) gloss at P13. Each occupies a single location on the sheet, so both proposed repetitions are empty here.

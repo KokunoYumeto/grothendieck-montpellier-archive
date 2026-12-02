@@ -1,0 +1,5 @@
+G01 and G02 give clear right-pointing arrows, then shafts terminating in tiny upturns or downturns. Across those instances the target is to the right. The left-pointing limit symbol has a separate hook at its left end. At P51 the morphism label supplies the sense of the very slight right-end thickening.
+The high short marks on a' and a'' label conditions. The high mark following Hom in G07 labels the continuous functor category. The two high marks after C at P48 belong to the target category.
+The three permitted P50 crops were also read in a rotated display at their original pixel scale so the diagonal handwriting ran horizontally. Their coordinates and the original crops are preserved.
+The strokes near the end of pleinement fidèle lie beneath the middle of the phrase. The tightly joined letters do not support assigning the emphasis to a different word.
+The overdrawn last argument of Hom in G08 admits a D or a triangle. The following two evaluations both have a clear D. The two reinforced equivalence signs retain the packet's categorical equivalence notation.

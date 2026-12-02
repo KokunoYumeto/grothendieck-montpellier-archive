@@ -1,0 +1,4 @@
+P03 is a numeric fragment of a Bézier coordinate. The picture supplies a divider, not an inscribed numeral or Ψ₁. I kept its existing numeric representation after checking the direction of the curve.
+Several places span entire diagrams. I used the close-ups on individual indices, arrow labels, a cancellation and the bottom word endings. I retained the original diagram layout and the doubts under dense striking where no continuous letter could be traced.
+P04 and P06 have a lower curve with little or no head. I represented the projected direction where the corresponding projection has named source and target elsewhere in the drawings. P09 instead needed the start of the curve attached to its first summand.
+In P06 the dark tick at the shoulder of ∂ could be a pen trace or a prime. The other occurrences favor the unprimed face. P07's unclear last word in parentheses stays open.

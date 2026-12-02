@@ -1,0 +1,2 @@
+The four dense M's in the generator criterion share thicker, doubled uprights on G02. The plain M in the preceding proof (P02) and the later Hom formulas have single, lighter uprights. The same object can appear in both forms; its notation follows each impression.
+The order of the letters at P39 follows the surviving word and the half-space i at the left of the acute é. The earlier blacked-out impression remains uncertain. In P54 the later repetitions identify the effective twist, while the obscured first sign remains open.

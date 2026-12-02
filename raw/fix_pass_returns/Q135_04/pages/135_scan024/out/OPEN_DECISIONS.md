@@ -1,0 +1,3 @@
+The same overtraced component index occurs on μ at P23 and P28. The component law calls for u, but the crossed strokes also admit x, so both places keep the same doubt. At P10 the handwritten membership sign is retained as membership in the family of maps.
+
+Scan 24 close-up accounting. The page had 25 ordinary close-ups. X01_c01, the 26th, separated the lines above 2-catégorie from the word below. P03 is marked math=no in also.tsv, so this one cut exceeded the ordinary allowance. The evidence and the tool log are retained. The 27th, X02_c01, was the required separate close-up for the mathematical correction at P10.

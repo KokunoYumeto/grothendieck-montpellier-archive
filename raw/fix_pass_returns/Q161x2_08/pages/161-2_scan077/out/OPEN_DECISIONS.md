@@ -1,0 +1,3 @@
+P17. The heavy mark above the right I′ could be mistaken for an obliterated letter. It is level, covers the primed letter, and has no separate upright or foot. I kept an overbar. The two short headless slants are plain connections; the long descending diagonal has an arrowhead.
+P30 and P34. I used \overline{\mathrm m} at both places. The single bar over the contracted letter is visible, including where the group resembles an equals sign.
+X01. The detached short curve beneath the middle of catégorie may be a displaced g tail or a small underline. Its endpoints do not establish which letters are emphasized. I retained the word as it stands.

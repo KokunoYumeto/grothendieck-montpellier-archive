@@ -1,0 +1,2 @@
+P19 and P25. The long curve between the quotient formula and the preceding words is visible on G05. No explanatory marginal sentence accompanies it. The diagram and the words are transcribed in their own places. The close-up of the other marginal sign shows the III) that already stands at the opening.
+P23. The bottom horizontal arrow is labelled above its shaft. The distinct prime on each upper object has no detached counterpart on the lower left X. The name struck before the upper right object remains doubtful.

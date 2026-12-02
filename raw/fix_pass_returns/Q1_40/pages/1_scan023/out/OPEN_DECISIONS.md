@@ -1,0 +1,5 @@
+P19 and P40 describe the same diagonal marginal addition. Its leader points below (1). I transcribed the paragraph once at P19, marked the interlinear de A and définie, and chose no second block at P40. I read the packet close-ups again turned to the writing angle at the same scale. The obscured crossed words remain doubtful.
+P12 has low m on the line. There are small stems under the crossing above it in addition to the readable mu and A. I retained the base's struck name where those stems do not settle another word.
+P20 has a circled hooked 1 and two parallel strokes in the box. I kept the digit and equality and flagged them. The haze at sigma has the feathered edges of transfer, without a distinct star.
+P22 keeps the uncertain cancelled sign between the equivalence and z. A space before z separates the TeX control word from the variable.
+P24 has a long cancellation below a short interlinear replacement. I kept the uncertain underlying words and the replacement on their respective levels.

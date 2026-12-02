@@ -1,0 +1,4 @@
+P02. Le trait d'affectation ondule comme en 008, P02 et P08. Il ne présente pas la hampe initiale d'une flèche \mapsto. Le tilde qui coiffe le M a sa ligne propre.
+P04. L'ouverture de la citation de pur est faite de deux virgules hautes comme autour de remarque (X02_c01); sa fermeture est en chevrons joints. Le grand zigzag qui traverse la citation continue hors des guillemets. La parenthèse à gauche de Nous est indépendante de l'appel de N.B.; sa fermeture ne se distingue pas devant le crochet.
+P05. Le second mouvement de plume est autonome. Il passe sous la phrase qui commence par Soit et s'arrête dans les premières lettres de sections. Le doute porte sur la fonction du trait, pas sur le prime ni sur le mot sections.
+P07, P09, P12. La phrase ne suffit pas à déterminer si l'auteur tient la condition pour évidente ni à développer ses trois finales abrégées. Les alternatives restent locales.

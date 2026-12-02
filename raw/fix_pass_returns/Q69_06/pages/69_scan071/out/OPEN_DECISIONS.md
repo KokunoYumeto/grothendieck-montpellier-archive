@@ -1,0 +1,6 @@
+The two-column layout assigns several places to a band outside their actual line. I located them by column, phrase and page position. The product note belongs at P50 and the diagonal insertion about the inverse at P48. P52 and P53 describe the same inscriptions.
+The label at P44 and P46 has an oblique stroke and lowered 2 in both places. The fraction was retained first. The stroke also permits an indexed L. The diagram uses the packet's TikZ syntax and renders the solid perimeter and dashed triangles without imposing directions at their intersections.
+The singleton calculations next to the first case belong to P42. Only the category note below them belongs to P51. In P11 the descending stroke in the addition favors composantes over my initial coordonnées.
+X02_c01 inspected the end of the first five-point heading. It did not establish a further change there. The correction of dans to sur in extra row 2 is based on G01, as noted in that row.
+
+The normal close-up allowance was 45. X03_c01, the 46th close-up, checked the apostrophe in qu'ils after the base's qui ils made the relative clause ungrammatical. The tool accepted it as an extra-row crop. It was a French-only check beyond the stated allowance. The correction is extra row 3.

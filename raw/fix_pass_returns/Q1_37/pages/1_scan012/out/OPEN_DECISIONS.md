@@ -1,0 +1,6 @@
+# Open decisions
+
+The interval originally assigned to P01 is written above the line ending before une fonction. A continuous leader from the right end of its bounds curves down after the overwritten M in P03. The formula is transcribed there once. The short independent crossing through Soit is recorded as an extra correction.
+In P05 the upper and lower strokes belong to the heavy I. A thinner upright is still present on its left. The overwritten reading remains doubtful. P12 has a dark L-foot and a lighter oblique arm; the distinction between the two pen forms is retained.
+G06 contains several visually similar domain letters. The arm in P30 and in the two occurrences checked on X01_c01 and X02_c01 reaches much closer to the top of its upright than the arm of the last k in P42. P38 and P39 stay as read. Those two provisional X close-ups resolve proposed corrections that were discarded. P01_c01 is the picture of the final extra correction to Soit.
+The 45-minute checkpoint used the packet script. For packaging, 15 generated _his images were identified as byte-for-byte copies of attached comparison images and held outside out/crops. Their originals and comparison records remain available. This implements the instruction excluding unchanged source copies from returned ZIPs.

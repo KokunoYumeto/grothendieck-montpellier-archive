@@ -1,0 +1,2 @@
+The underline begins under sur in P03, runs below X and stops at the start of its raised an in P04. Both parts are recorded at their fixed places. The two-stroke sign after le is transcribed as the barred m abbreviation documented in CS09.
+At P17 the small detached accent belongs to the second of the two short letters. The accent is retained although the alternatives are joined by ou in ordinary French.

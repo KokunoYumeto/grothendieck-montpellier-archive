@@ -1,0 +1,3 @@
+P03 and P35 share the word des. Its baseline rises from Théorie and ends before the main line begins. I placed it once in the margin. P34 proposes part of P37 a second time. There is one O.K. note on the sheet.
+P38 has both an underline and a separate enclosing oval. I retained both using the packet's textcircled and uline commands. P41 begins with a square bracket. No matching closing stroke is discernible at the page foot.
+P13 has surviving heads at both ends of each branch. The thickened heads and a partly obliterated lower-left vertex document revision. I retained the visible heads and the uncertainty in the deleted vertex.

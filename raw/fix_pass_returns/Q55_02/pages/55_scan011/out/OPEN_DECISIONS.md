@@ -1,0 +1,3 @@
+P34 et P37. Les deux indices sont des ronds à hauteur de minuscule, à comparer au zéro de pleine hauteur en G03, reproduit en P34_c02. Le même o est transcrit à chaque occurrence; en tant qu'étiquette du voisinage son rôle est celui de l'habituel indice zéro.
+P43. Comparés côte à côte, le grand Phi de P43_c02 et le petit phi de P43_c01 diffèrent par les deux empattements du premier et la tige nue du second. Les deux formes sont conservées; l'indice renvoie mathématiquement à la famille qui vient d'être nommée.
+P10, P15 et P35. Les passages raturés ne permettent pas de restituer tous les signes après leur unique gros plan. Le contre-exemple et la preuve restée en place n'ont pas servi à compléter ce qui est couvert.

@@ -1,0 +1,3 @@
+In G03 the cap of varpi meets the lobed body most clearly at indices 2 and 0. At index 1 it sometimes lifts. The recurrences in the component list and below C identify the same sign. The uncapped tensor factor on the right is ordinary omega.
+The degree-zero sign in P04 is overdrawn. Here the large Omega has a raised zero and the X is on the separate O below. On scan 88 the middle term also carried a low X against the overwritten sign itself.
+The condition on characteristic was mentioned in scan 88's margin. P14 records the limitation in case the assertion about all derivations is used without that condition.

@@ -1,0 +1,4 @@
+P07 and P12. The broad upper strokes touch central uprights superposed on H. The shift from a multiplicative-type subgroup to a torus explains the replacement by T. At P16 the overbar floats free of H and its subscript. P10 and the subsequent occurrences retain the unaltered H where the manuscript still uses it.
+P06, P07, P09, P10, P14, P16 and P18. The full-sized generic-point letter has a short inward head and a returning tail. The indices compress the head into a hook and keep the return. The shape differs from a forked y.
+P15. Both proposed fonts can represent the same freely looped local-ring O. The conventional calligraphic O records the one visible letter.
+P18. The diagonal cancellation ends with the underlined Alors. On utilise un remains on the line below, followed by its separate underlined Lemme.

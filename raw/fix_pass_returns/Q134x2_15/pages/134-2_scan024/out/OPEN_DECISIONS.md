@@ -1,0 +1,4 @@
+P01. The small inner cap is attached to the composite digit. Here the darker exterior is a closed 9 with a descending tail. Scan 23 instead shows two loops with a distinct horizontal cap projecting to the right.
+P06 and P07. The ordinary lower 1 in G06 has a left head and a broad foot. Both G01 lower indices have this same impression with an added diagonal rising from below the foot to above the head. The readings preserve uncertainty between ell and chi. A literal description as a slashed 1 is in seen.tsv. There is no independent loop that would settle the intended letter.
+P18. The short mark after “in” is visible, but its extent differs from the full-size typed closing parenthesis after the categories. Its grammatical function stays open.
+P56 and P57. I turned the saved close-ups at their native scale to follow the oblique writing and the extent of the cancellations.

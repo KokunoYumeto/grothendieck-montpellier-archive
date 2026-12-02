@@ -1,0 +1,5 @@
+P05 and P08. A spill crosses several lines independently of the textual revisions. The second occurrence of Définition supplies a comparator for the heading. In the following line two traces remain, with too little of the article exposed to settle it.
+P15 and P21. The head of the restriction arrow is pointed. The short form of est has a hooked start and a crossed terminal turn, matching the end of the sideways note. I kept the verbal and mathematical signs distinct.
+P25. Separate square brackets and quotation strokes enclose the interlinear phrase. The long continuous leader beneath them locates the phrase after seul.
+P41 and P42. Both rows name the small diagonal note's picture. The longer note actually runs up the lower-left margin. I cut it from the packet's page overview and turned the resulting close-ups through a right angle in memory, at their saved pixel sizes.
+P42. The final glyph in the restriction formula has only a stem and a top bar. The F in the first argument pair has a separate middle stroke. I kept the visible gamma in the second pair and flagged the intended argument.

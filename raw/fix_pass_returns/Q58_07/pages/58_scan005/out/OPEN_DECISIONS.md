@@ -1,0 +1,3 @@
+The ends of the ruling at P15 turn on the same stroke that traverses the formula. The transcription records the cancellation without separate square brackets. The small de before dim has an independent low loop at P06, P10 and P18.
+The two proposed margin notes duplicate P16 and P20. Step 2 located the first of the otherwise unlabelled notes provisionally; the lettered comparison located it at the circled lower bound. Each note is transcribed once where its leader ends.
+P11 preserves the written sheaf indices. P28 retains two coherent readings because only a dot is visible under the prime and the word endings are flat.

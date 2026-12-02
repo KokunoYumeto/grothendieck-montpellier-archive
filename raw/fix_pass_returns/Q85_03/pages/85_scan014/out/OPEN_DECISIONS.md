@@ -1,0 +1,2 @@
+The two sides of the commutation equation have strokes at different heights. I attached the short bars to the indices on the left and the crossing bars to the rho stems on the right, following their actual positions. The mathematics requires the same factors on both sides and does not determine bar placement.
+At P34 the word sits inside an existing underline macro. The decision supplies the word at that position, leaving the abbreviation-sized underline attached to it.

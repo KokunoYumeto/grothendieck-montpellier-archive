@@ -1,0 +1,4 @@
+P04 has a transposition mark. A lower horizontal under E, a rising segment between the letters and an upper horizontal over G form one continuous stroke. The math uses \underline, \big| and \overline to show its shape over the letters in their written positions. The later pair is ordered G,E.
+At P20, P26 and P31 older descenders survive through darker, legible rank letters. I show the replaced letter with the deletion macro where it can be distinguished and leave its identity doubtful where the lower stroke alone is insufficient.
+P66 compares a putative second nonvanishing note with silence. It is the same side condition already set at P13. The upper insertion has the separate wording “tous les isos”.
+At P34 the comma is visible after the second index. The final index is blank and the upper curl is overdrawn. Neither gap has been filled from the rank computation.

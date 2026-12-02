@@ -1,0 +1,2 @@
+The two strokes after the uncertain word in P22 have slightly different profiles. A preceding omega gives a meaningful equality; the lower stroke alone does not establish a written abbreviation for même here. The original equality is retained.
+The doubtful abbreviation after dim 1 at P21 has a visible p and one more compressed group. Neither expansion accounts for enough identifiable strokes to print it as settled.

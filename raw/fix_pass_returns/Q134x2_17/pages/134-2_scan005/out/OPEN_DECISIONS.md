@@ -1,0 +1,5 @@
+At P01 the handwriting has PURSU, but the five underlying type positions are too heavily covered to identify a different title. I kept the packet's doubtful lower layer. The same rule is used for individual covered letters.
+Runs of typewriter x's in word spaces cancel the old text. I retained the original word divisions wherever the letter positions allow them.
+The auto-selected spans P29 and P30 end immediately before literal grouped delimiters. The two apparent parentheses belong to one insertion leader. The standard LaTeX command \vphantom consumes each isolated delimiter at zero width; the resulting text reads “on” followed by the inserted “standard”. This preserves the packet's spans and the visible word order.
+In the underline beneath primary the stroke runs from the bowl of p through the old descending y, stopping before the end of the new handwritten ending. X01 and P11 together record the extent.
+The old digit at 16 bis is covered. Its faint diagonal and the intact section sequence favour an original 7. I kept its identity open.

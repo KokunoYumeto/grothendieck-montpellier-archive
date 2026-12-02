@@ -1,0 +1,2 @@
+P07. The mark at the foot of the source is ink. Its letters are compressed. The alternatives retain a visible mark rather than leaving its position empty.
+P20. X01_c01 verifies the opposed arrows in the side note. A short adjoining upright cannot be attributed securely to the second limit as an exponent; the agreed reading is retained. X02_c01 shows a heavily retraced right arrow in the running text of d.

@@ -1,0 +1,3 @@
+The relation below the codimension bracket at P02 is drawn vertically. I used the packet's horizontal lower-bound notation for its label. The extra slant is present, in the same relation to the angle as the weak comparisons on the lines below.
+The P15 cancellation contains a conclusion separated from its original condition by a line break. The lone S and the dots in vide keep that conclusion distinct from the intact Si which follows it.
+At P28 the closing delimiter bends differently from the clear square brackets in Y[t] on scan 74. The pen also joins the strokes in the middle, so I retained both possibilities with parentheses first.

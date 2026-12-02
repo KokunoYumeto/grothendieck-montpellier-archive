@@ -1,0 +1,4 @@
+P21. One continuous line encloses the base-change map from above and turns out at both ends. I used the insertion macro for that stroke rather than two independent mathematical braces.
+P47. The compact final index has a hooked upright arm as in the count ν on 168. The bound at the end of the crossed section formula P33 has a short outgoing horizontal arm and is r.
+P67–P68. The upper marginal trace has a looped stem and a separate vertical stroke below it. I used the standard gathered environment and vertical-stroke symbol to keep their relative positions. The lower drawing already occurs in the base transcription. There is no additional word voir beside it.
+Checkpoint timing. The request to include a checkpoint command at finalization and the instruction to save checkpoints only at 45-minute intervals can conflict. The timed interval governs checkpoint creation. The final archive is created as soon as the series is complete.

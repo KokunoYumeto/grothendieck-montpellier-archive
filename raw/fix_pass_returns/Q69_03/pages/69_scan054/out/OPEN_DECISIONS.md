@@ -1,0 +1,2 @@
+P04. The same V-shaped stroke precedes ens on scan 53 G06 and here. Both arms meet at the foot and there is no distinct apostrophe. I retain the written sign in both places. The two passages describe different sets, so the adjoining words identify the particular set intended.
+P11. A single row spans the whole display. The first cancelled line and the separately scratched last line were each examined once. Doubt is localized to the ink hidden by their crossings.

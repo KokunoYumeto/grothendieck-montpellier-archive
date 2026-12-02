@@ -1,0 +1,1 @@
+The pairs of under-arrow commands describe the same placement. Where the ink has one arrow, the existing notation is retained. At P18 and P19, two closed marks are visible. Their form does not distinguish little zeros from circles. At P19, the heavily crossed lower mark may also be a reinforced 4. Both states are recorded.

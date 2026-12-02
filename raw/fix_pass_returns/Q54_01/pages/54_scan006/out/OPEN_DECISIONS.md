@@ -1,0 +1,5 @@
+Both the handwritten arrow on G02 and the hand-completed Γ on G03 have darker ink than the type. The other map positions are empty. The two section operators on G05 are ordinary serifed I's. I preserved each occurrence and recorded the intended mathematics in the flags.
+The small rings on G04 and G05 all match a lowercase typewriter o. The same index is reused for the initial model and for the reduction. Their roles are distinguished in MATH.md.
+At the physical right edge, P12 shows alor with the last s unavailable. I marked that letter conjectural. In P30 the edge still contains part of a character after tout, which supports the feminine ending.
+The single looks under the cancellations on P04 and P43 leave letters open. On P44 the final fork and prime identify Y′, but the earlier capital is obscured.
+The packet asks for the feedback and series scripts together and also permits checkpoints only at 45-minute intervals. I apply the elapsed-time rule to checkpoint creation, including the final packaging call.

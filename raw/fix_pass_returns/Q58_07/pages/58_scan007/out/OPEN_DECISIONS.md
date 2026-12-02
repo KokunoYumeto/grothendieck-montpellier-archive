@@ -1,0 +1,2 @@
+The upright loop of de before X' matches the de at the end of the opening line and before plus; the square bracket before en interprétant instead has corners and a long upright. The codimension-one underline starts below the latter part of connexe and continues through 1. Its initial point falls within a compressed run of letters, so the existing word-level underline is retained.
+The indices on Z in G02 and G03 have both a small dot and a lower stroke. In contrast, the disputed X at the end of scan 5 has a lone dot below the prime; that reading remains open.

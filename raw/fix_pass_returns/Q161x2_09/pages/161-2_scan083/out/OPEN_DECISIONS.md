@@ -1,0 +1,3 @@
+The noun before X01_c01 really is followed by C. I kept the text and flagged the mismatch with the represented variable I. X01_c02 shows the separate, unlisted quantifier corrected in the first extra row.
+The old letter at P09 overlaps the J at the start of the paragraph. The argument of Fl is also reworked, but its earlier strokes do not supply a definite extra reading. The two J forms are distinguished by a long free foot in the first and a shorter lower return inside the parentheses.
+P37 covers only tt. The i immediately after it already has a place in the page, so I replaced only the quantifier. In P39 I counted two closing forms in all, the first closing Hom and the last of uncertain shape.

@@ -2,7 +2,7 @@
 
 Model and effort: GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run P79_12_79_180
 
-Page: cote 79, scan 180. Written by tools/done.py from out/progress.log, 2026-12-02 08:38:48 UTC.
+Page: cote 79, scan 180. Written by tools/done.py from out/progress.log, 2026-12-02 08:45:00 UTC.
 
 ## Pictures
 
@@ -21,8 +21,8 @@ Page: cote 79, scan 180. Written by tools/done.py from out/progress.log, 2026-12
 | by choice | places |
 |---|---|
 | a letter | 6 |
-| mine | 4 |
-| open | 5 |
+| mine | 5 |
+| open | 4 |
 
 | decided by | places |
 |---|---|
@@ -76,4 +76,9 @@ Changed without a close-up: none.
 2026-12-02 08:15:24 UTC  APPLY  places=15 changed=7 page_sha256=95bc813037f2d41c951f146cf016900bb7b3e7546a16d0f16f2fec947652ad6a answers_sha256=74eb554c9aebe3cbeabb5114b80c4879bc350768117a1f84fd559226d41beb65 unknown_commands=0
 2026-12-02 08:15:25 UTC  DONE  all conditions hold
 2026-12-02 08:38:48 UTC  DONE  all conditions hold
+2026-12-02 08:41:55 UTC  APPLY  places=15 changed=7 page_sha256=6065ba6ef50c8e15be9a57949bc3c7774ebd65e15367a3d96110e672b1d2e41b answers_sha256=0f65694b0f5b95469042e7c77481290e730b81885dcab58806c8a2f6138348c9 unknown_commands=0
+2026-12-02 08:41:55 UTC  DONE  all conditions hold
+2026-12-02 08:43:52 UTC  APPLY  places=15 changed=7 page_sha256=6065ba6ef50c8e15be9a57949bc3c7774ebd65e15367a3d96110e672b1d2e41b answers_sha256=581e722b7dec96a36b82f63d3a04e71cb5ac2ec3f04c227611f884d5edfc9153 unknown_commands=0
+2026-12-02 08:43:52 UTC  DONE  all conditions hold
+2026-12-02 08:45:00 UTC  DONE  all conditions hold
 ```

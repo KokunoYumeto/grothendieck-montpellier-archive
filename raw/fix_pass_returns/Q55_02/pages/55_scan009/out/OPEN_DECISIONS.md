@@ -1,0 +1,4 @@
+Les images de cette feuille sont retournées. Elles ont été lues après un demi-tour sans réduction; les coordonnées transmises à crop.py restent celles des images enregistrées. Les lieux des premières lignes sont en G05 et G04; ceux du bas sont en G02 et G01.
+P06, P09–P11, P16. Des signes indispensables au sens manquent ou sont représentés par des caractères de machine à écrire. Les formes attendues figurent dans MATH.md; les blancs et le I typographique restent dans la page. Le F de P16 a une seule hampe fortement encrée.
+P37 et P38. Le renvoi et sa glose en marge près de Bourbaki n'occupent qu'un seul emplacement; la proposition de les copier deux fois a été écartée. La longue oblique n'est pas une lettre de la glose.
+X01. Après « qu », seul c est visible avant le bord du papier. Compléter le mot à partir du sujet de la phrase aurait introduit des lettres hors champ.

@@ -1,0 +1,3 @@
+P04. A dark prime crosses the long thin cancellation to the right of the last C. The two other nearly headless shafts have thickened right ends and carry functor labels. They are represented by right arrows.
+P24. The manuscript abbreviates the largest quotient in the ambient category as j-star F. Its interpretation uses the fully faithful direct image, which the next phrase names.
+P35–P37. Both margin IDs were mapped to the lower-left group. The bracketed N.B. occurs at the upper right in G02. Its own close-up there and the diagonal inscription in M01 identify the two notes. Nothing requires a third copy.

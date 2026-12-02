@@ -1,0 +1,3 @@
+The small sign following Conn_i has distinct ink, but its identity and function are open. I kept it after the subscript. P22 retains the grave accent even though the phrase introduces an alternative.
+At P23 the short top stroke and longer hooked bottom stroke agree with CS09 in the phrase « au même ». The standard overline on a roman m records the abbreviation.
+The second stage of the composite in G02 ends in a dark downturned tip. I used the arrow form for this map. Its tip is much smaller than the head of the first stage. The darker loop above the final jet-operator index has been kept separately from the clear underlined omega below it.

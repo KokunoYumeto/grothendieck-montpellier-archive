@@ -1,0 +1,5 @@
+Several lettered readings cover the whole formula while the indexed place contains only the subscript or arrow. I set the span that gives each observed sign once, with its handwritten capital in place.
+P11, P12, P26, P30 and P38. The lettered split-word forms contain a TeX comment marker and a space where a newline stood. Emitting them verbatim would comment out standing text. A literal hyphen followed by the standard LaTeX command \linebreak{} preserves the observed division in a one-line TSV cell. P26 also retains the following \hand marker.
+P06 and P18. The small round marks after the subscript n lie at the ordinary stop height seen after the parenthesis in G04. The raised o in P25 stands distinctly above the parenthesis baseline.
+X01_c01. The C of the printed destination (1-Cat) has overlapping ink. Its underlying impression cannot be isolated with confidence, so I retained the legible destination.
+P35. The thin serif and upturned horizontal foot extend to the right of the heavy handwritten K and identify an underlying capital L.

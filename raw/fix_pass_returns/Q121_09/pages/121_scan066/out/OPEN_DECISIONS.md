@@ -1,0 +1,2 @@
+The blue bundle calculations run across the scan at right angles to the black pushout calculations. The packet's saved images were also read after a 90-degree turn at their saved size; the crops are in the original coordinates.
+P18–P20 are fragments of TikZ drawing coordinates. The nearby alternatives belong to the perpendicular writing. The two blue drawings have no numerical labels, so the existing coordinates are retained to represent their strokes.

@@ -1,0 +1,2 @@
+P30 figure parmi les lectures concordantes. Le trait haut après Y et le i bas sont tous deux visibles. La prime est conservée dans la phrase du recollement, et son incidence sur les points au-dessus de y est signalée.
+P06 et P41 renvoient à la même précision entourée. Le trait part de la ligne après « irréductible ». L’autre indication, à gauche, est « hyp. de récurrence ». Le texte place donc la précision une seule fois, en P06.

@@ -1,0 +1,3 @@
+The first three revisions write a heavy E over M with a small zero. At P03 and P04 the ring meets the end of the new E, leaving it unclear whether the author retained the old index. The alternatives assign that single ring once. At P06 the old ring lies inside the new E and a separate crossed mark stands lower and farther right. The uncertainty concerns that outer mark.
+The upright after « où » is separated from the descender in the line above. I kept its doubtful 1 instead of silently omitting an isolated mark whose function remains unclear.
+The two horizontal signs at P21 and P37 have a hooked or undulating lower stroke. I used the barred-m notation of cheat-sheet entry 09 for both.

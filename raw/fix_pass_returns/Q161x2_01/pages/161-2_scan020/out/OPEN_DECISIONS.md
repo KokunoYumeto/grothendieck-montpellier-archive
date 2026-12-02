@@ -1,0 +1,6 @@
+P09/P12. The leader for opposée reaches the gap after catégorie, where the second leader adds familles d'. P09 clears the misplaced copy and P12 puts the words at their two leaders.
+P26. Two wavy strokes over a headless bar are rendered by standard LaTeX \overset{\approx}{\relbar}. One cannot tell the first Hom index apart from an overwritten letter. The target R is plain.
+P50. An editorial stop splits classifiant after cl. The first extra row removes its split-off beginning so the full word in P50 appears once.
+P65. The outer double-underline command lies outside the listed word. The second extra row changes it to \ensuremath and P65 uses standard \underrightarrow for the actual arrow. The letters above it remain doubtful.
+P69. The sideways pictures were turned through a right angle without scaling to read their labels. The intermediate J′₁ and its two short arrows have their own cell. The bare horizontal stage connector is read with the parallel chain in the body.
+P63. At the final word-count check, “long s-loop” condensed “long loop of s” in the blind description. The named strokes and the reading inversion are the same. The initial and final observation hashes are both in the log.

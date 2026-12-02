@@ -1,0 +1,1 @@
+The cancellation continues beyond the bounds of P19 through « rares ». P19 preserves the first part of the canceled passage. The adjacent extra row marks its final word so the entire cancellation can be represented without overlapping replacements.

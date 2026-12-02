@@ -1,0 +1,4 @@
+P01–P02. Two offered readings count the tall opening stroke. I counted it once, after the standing « soit », since its right-hand neighbour is a and the parenthetical definition closes on the next line.
+P29–P36. The rounded entries can be a script U or part of a composite-looking H. At the left of P31 and the end of P36 the two arms of F remain distinct under the sweeping U. I represented both there, using the struck-form convention for the replaced letter. At X01 the bare F has no second upright or cupped stroke.
+P05, P40 and P43. The first two caps flatten after a short rise on the left. The third is a straight, heavy oblique bar. I retained bars at these places. The tilde on the sheafification target and the category tildes in the colimit calculation turn down and rise again.
+P07 and P25. The single close-up of each striking leaves some strokes under the crossing inseparable. I retained the earlier doubt, including its scope.

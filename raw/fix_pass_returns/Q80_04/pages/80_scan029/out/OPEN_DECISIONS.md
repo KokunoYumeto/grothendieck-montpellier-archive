@@ -1,0 +1,4 @@
+P04's tall medial stem resembles the later alors and differs from the separated strokes of donc in the margin. I kept alors and recorded the problem with interpreting N≥5 as a consequence.
+P38 and P45 straddle the division between the three braced alternatives and the running note at their right. I assigned the final implication to P45 once. The dense seven-line numeral in the alternatives has a V return. The note P45_c02 instead has three unjoined uprights, so III_7 is retained and flagged.
+P28's closing mark has a crossed, reversing pen path, like the mark on scan 27 at P25. Here it stands at the end of the parenthesis begun before NB and there is no separate heavy bar across it. I retained the doubt about its shape.
+P44's label was in the agreement list. Its single upright required a change after the ordinary allowance was spent. X01 is the mathematical close-up provided for that extra correction.

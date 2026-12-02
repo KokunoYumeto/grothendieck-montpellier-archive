@@ -1,0 +1,5 @@
+P28. The supplied location spans the boundary after K=G/H. The close-up records the quotient. G04 shows the separate word est which is the entire span the page editor replaces here.
+P37 and P44. Repeating the whole barred letter as a deletion would count the central letter twice. The short struck bar is placed over the surviving letter with \overset, and the struck low zero is recorded separately. P37 also has a cancellation continuing to the end of the earlier quotient.
+P46. M01 clips part of the slanted note. The page-based P46 close-up includes its seven lines. For reading order the same untrimmed close-up was also displayed turned 32 degrees at its original pixel scale.
+P21 and X01. The first mathematical close-ups of these two places use the packet's exception after the ordinary allowance. The low mark on X is round. The K in K-pts has two high arms and differs from the looped k on the same line.
+P32. The heavy compound sign could denote the Lie algebra or reflect an overwritten letter. K-zero is on the baseline at the same height as the earlier K-zero. The reading retains alternatives for the single preceding sign.

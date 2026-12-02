@@ -1,0 +1,5 @@
+P19, P20, P22 and P24 split the commands that draw case (c). Numerical coordinates and path controls position the ink; they are not extra manuscript numerals. The existing drawing places the separate c, the existential, the outlined inclusion and the nonzero clause at their observed relative positions. The same choice was made for all four spans.
+The marginal labels in also.tsv have shifted picture assignments. The general-case label is in G02, and the three lower case names are visible together in M01. G05 and M02 carry the long oblique note.
+At P13 the mark after X can be the turn of an opening parenthesis joined to V or the first trough of W. Both are retained. The geometry on these pages specifies the target of the map.
+At P34 the locative reading would mean où. The possible letters are recorded without a grave; the alternative avec also fits the compressed ending.
+At P46 the two membership signs on the first line have the same pen movement. The transcription retains the one before the plane after the name of the line; the geometric issue is in flags.tsv.

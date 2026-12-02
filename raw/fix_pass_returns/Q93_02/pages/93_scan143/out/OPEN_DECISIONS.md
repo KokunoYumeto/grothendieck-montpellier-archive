@@ -1,0 +1,2 @@
+In (10′) the first lower S crosses short E-bars. The second lower letter has an angular S contour but no independent middle bar. Only the first receives a deleted E. The final curved superscript is read as 2 by the degree sequence and the following written Hom target.
+The raised grading point is a small deposit throughout this page. The same LaTeX dot represents its different ink densities. The open-centred circle in (10) is a separate composition sign.

@@ -1,0 +1,3 @@
+The base already places the entire stretch P14 within \deleted. The row supplies its contents, including shorter independent cancellations within the longer one. The crowded mark on the right edge of the box is outside the product of the two weights. Its identification as a star is tentative.
+At P15 the marginal prose meets strokes of the main text near the last quantifier. The two successive lines and the final inequality are secure, but the connecting words have been left open.
+The lower sideways note P16 is a separate block. The two strokes after « en » are retained as a barred m. Their written position between « en » and « temps » supplies the reading « même ». The indicated earlier word and the space in the struck heading remain uncertain.

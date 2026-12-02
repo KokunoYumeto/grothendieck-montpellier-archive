@@ -1,0 +1,3 @@
+P16 replaces only the doubtful article inside an existing \uline group. I kept an ordinary TeX group around the passage and used two nonoverlapping extra edits to put the underline under forme locale alone. The detached strokes permit either opening quotes or two small exclamation marks.
+At P26 the only further ink at the foot is the folio 77, already retained in the archive sheet comment. I did not transcribe that folio twice.
+The last abbreviation after de on scan 77 and the two after de here have hooked lower strokes. Scan 78 P09 has the clearest lower hook, while P10 has the most sloping upper bar. All three are the barred m.

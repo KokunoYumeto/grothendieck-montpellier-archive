@@ -1,0 +1,3 @@
+P07's lettered dotted-zero reading includes delimiters for two separate displays. Only its mathematical content replaces the existing inline formula, so the resulting TeX keeps balanced math delimiters.
+The arrow label and the ends of the added functions have a loop with a short rising exit. In scan 66 the index σ on D instead has a heavy straight extension. The shapes alone do not fully distinguish them; the explicitly written inverse image of zero here favours 0.
+P06 has blank paper directly above its zero, whereas P07 has a small detached mark above its zero and a separate dot above i. The distinction is preserved.

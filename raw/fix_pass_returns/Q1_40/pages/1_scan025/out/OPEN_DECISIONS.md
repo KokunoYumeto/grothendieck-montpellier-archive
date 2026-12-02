@@ -1,0 +1,3 @@
+The subscript after the second algebra really has a rightward foot at P07, unlike the triangular 1 in the next occurrence. I kept 2 and flagged the conflict. The phrase after facteur has separate de and un at P09_c02; I kept and flagged it.
+At P02 the first singleton's phi has an additional, diagonal cancelling stroke. The second singleton has bare braces. P10's dotted low i has a mark above the letter that the 1 in P12 lacks.
+I retained doubts beneath the cancellations in P10, P13, P18 and P25. The tall remnant in the subalgebra name at P16 looks like b, but its heavy lower curve can be a corrected c.
