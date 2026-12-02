@@ -13,7 +13,7 @@ holds their LaTeX sources, the masters, the shared style, the build scripts and 
   - An illegible place prints as a small […].
 - **Full edition** (`EN_full`, `FR_complet`): to check a reading.
   - Every alternative reading, deletion, insertion and marginal note of the manuscript is kept.
-  - After each scan comes an apparatus, and every page links to the archive's scan.
+  - These stand in the text itself, and every page links to the archive's scan.
 
 | Set | Cotes | Source pages | What it is (the archive's titles) |
 |---|---|---:|---|
@@ -57,6 +57,18 @@ The titles are the archive's own, as each book's title page gives them.
 **Records here:** `TERMS_CHANGED.tsv`, `TERMS_ADDED.tsv`, `EN_WRITTEN_HERE.tsv`, `SUSPECT_READINGS.tsv`, `CHECK_EVENTS.tsv`,
 `REPORT.tsv` with `REPORT_EXCEPTIONS.md` (the supplied checker's output and every flag explained), `TYPESETTING.md`,
 `OPEN_DECISIONS.md`, the per-book link tables, `style.tex`, `scripts/`, and the run's own README as `RUN_README.md`.
+
+## Rebuilt on 2 December 2026
+
+The run delivered books in which every scan began a new page, and full editions with an apparatus after each scan that repeated
+every mark of the text. On 2 December 2026, about 19:30 UTC, the books were rebuilt by Claude Opus 5.5 at effort max
+(`rebuild_readers_flow.py`) with two changes to the run's own sources, recorded at the end of `style.tex`:
+
+- **The text flows:** a new scan starts a paragraph, not a page, and its number stays in the margin as the link to the scan.
+- **No apparatus is printed in the full editions:** their marks stand in the text itself. The masters and the records keep
+  every entry.
+
+No word of the text changed.
 
 ## Rights
 
