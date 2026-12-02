@@ -1,0 +1,27 @@
+from motives_patchlib import *
+def draft(key,*pairs):
+ p,n=key.split(':');s=(OUT/'reports/motives_drafts/13'/(p+'.tex')).read_text().splitlines()[int(n)-1]
+ for a,b in pairs:
+  assert a in s,(key,a);s=s.replace(a,b)
+ line(key,s)
+draft('13_scan004:2',(r'\unsure{group ove|group}r',r'\unsure{group|group} over'))
+draft('13_scan004:34',('functorial in the . object','functorial . in the object'))
+draft('13_scan005:7',(r'as $\overline{m}$ as an','as well as an'))
+draft('13_scan005:29',('symetric','symmetric'))
+draft('13_scan006:4',('symetric','symmetric'))
+draft('13_scan006:5',(r'\unsure{We have|on a|on}',r'\unsure{We have|we have|one}'))
+draft('13_scan010:6',('comp.tble','compatible'))
+draft('13_scan011:10',(r'\unsure{to his|ave} \unsure{a|a} \unsure{structure|to hstricture}',r'\unsure{is|has} \unsure{a|a} \unsure{structure|strict}'))
+draft('13_scan012:2',('gr.p','group'))
+draft('13_scan012:4',('comp.ible','compatible'))
+draft('13_scan025:2',(r'One can $\overline{\mathrm m}$ replace','One can even replace'))
+draft('13_scan027:5',(r'\unsure{say|one $k$}',r'\unsure{say|over $k$}'),('fibre','fiber'))
+draft('13_scan027:24',('Comparons','Let us compare'))
+draft('13_scan035:33',(r'one h\unsure{as|.}',r'one \unsure{has|.}'))
+line('13_scan037:105',r'\inserted{6) $v:(\pi_1)_{\mathbb Q}\mathrel{-}(G/G^\circ)_{\mathbb Q}$ an epimorphism, i.e. $\pi_1\to\uline{(G/G^\circ)}(\mathbb Q)$ an epimorphism, and $G/G^\circ$ \deleted{\unsure{$(\mathbb Q)$|is|$\mathbb Q$}} over $\mathbb Q$ is \uuline{constant.}.}')
+draft('13_scan041:12',(r'\unsure{in|un|.}',r'\unsure{in|a|.}'),(r'and \deleted{$G$} un}',r'and \deleted{$G$} a}'))
+draft('13_scan041:29',('and un ','and a '))
+draft('13_scan041:32',(r'\unsure{G|g|et}',r'\unsure{G|g|and}'))
+draft('13_scan044:23',(r'\unsure{where|à}',r'\unsure{where|at}'))
+draft('13_scan046:18',(r'$\mathrm{p}^{\mathrm t}$','point'))
+save()

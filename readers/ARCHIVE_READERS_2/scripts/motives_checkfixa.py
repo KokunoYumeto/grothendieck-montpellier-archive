@@ -1,0 +1,11 @@
+from motives_reviewlib import *
+s=fix('10_scan060:26',(r'In terms of a system \unsure{of\deleted{o} objects|ofobjects|of objects} generators','In terms of a system of generators'))
+fix('10_scan067:13',(r'the $F$\handwritten{\unsure{(}}-crystals',r'the $F$-crystals'))
+fix('10_scan069:10',(r"\handwritten{T}ate object\handwritten{'}s inverse",r'\handwritten{T}ate inverse object'))
+k='10_scan080:14';f=(SRC/'french/10/10_scan080.tex').read_text().splitlines()[13];a=f.index(r'$(H,r)');b=f.index(r'\begin{tikzcd}',a);part=f[a:b].replace(' de son lien, tel que l\'homomorphisme de Tate ', ' of its band, such that the Tate homomorphism ').replace('soit un','is a').replace('induise un homomorphisme','induces a homomorphism')
+s=fix(k,('corresponds to the quotient '+r'\begin{tikzcd}','corresponds to the quotient '+part+r'\begin{tikzcd}'))
+fix('10_scan127:7',(r'\unsure{k}\mathrm{Projf}',r'\unsure{k}}\mathrm{Projf}'))
+fix('12_scan069:4',(r'\unsure{Same|$\overline{\text{a}}$|$\overline{u}$}',r'$\unsure{\text{Same}|\overline{\text{a}}|\overline{u}}$'),(r'$X=\unsure{\operatorname{Spec}|\operatorname{Spm}}\mathbb{Z}/p',r'$X=\operatorname{Spec}\mathbb{Z}/p'))
+fix('12_scan093:29',('cf number 12',r'cf \uline{number} 12'))
+fix('12_scan108:53',('controls (3.7,1.8)','controls (2,1.8)'),('(-.5,-4.7)','(-.5,-3.7)'))
+save()

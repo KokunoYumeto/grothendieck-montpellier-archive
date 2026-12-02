@@ -1,0 +1,17 @@
+from topology_edit import addlines
+addlines(r'''
+142_scan070:26	We shall describe the action of a $u\in\Gamma$ \inserted{on a full sub\unsure{groupoid|groupoid} of $\Pi_1(X)$} by means of the elements $f_{l}(u)$, or $g_{l}(u)$, for a suitable system of generators \unsure{of the|of the} corresponding \inserted{full \unsure{groupoid|groupoid}} \unsure{corresponding|corresponding|corresponding} of $\Pi_1(X)$. In the case of a
+142_scan071:4	subgroupoid induced on a \uline{finite} subset \deleted{\inserted{\illegible{1}}} $I$ of $X_K$, we will be able to find a finite number of such generators --- it suffices, for example, to choose an \deleted{$\unsure{x_0|x}$} $x_0\in I$, and choose for every $x\in I\setminus x_0$ a path $l_x$ from $x_0$ \unsure{to|:} $x$, and in addition a \inserted{finite} system of generators $l_i$ of $\pi_1(X,x_0)$.
+142_scan071:6	\unsure{It appears|I found} that under fairly general conditions (for example if $X$ is an anabelian algebraic curve) knowledge of the action $u$ on $\widehat{\Pi}_1(X_K,I)$ (\inserted{for a} $u\in\Gamma$) \deleted{allows \unsure{one to}}\inserted{suffices to} determine $u$ --- and the question then arises of seeing how knowledge of the invariants $g_{l_\alpha}(u)$ \inserted{say} (for a generating system of arrows $l_\alpha$ of $\Pi_1(X,\unsure{I})$) makes it possible to recover the invariants $g_l(u)$ for other \inserted{$K$-}schemes $Y\ldots$.
+142_scan071:14	When it is a question of the same scheme $X$, and we are interested \unsure{in|:} paths $l:x\unsure{\relbar\joinrel\relbar|\longrightarrow}y$ $(x,y\in I)$ other than the chosen generators $l_\alpha$, formula (6) gives in principle a means of reconstructing the $g_l(u)$ for every $l$, since it allows one to recover the ${}^u l$, and ${}^u l$ is multiplicative in $l$. In terms of the $g_l(u)$, \deleted{$\unsure{=}\unsure{f_l(u)}$}, the multiplicativity formula (6) is written, for a situation
+142_scan071:16	\margin{\uline{NB} for the moment, we look only at the $x\in X_K$ which are in $I$, the chosen finite system of points\unsure{.}}
+142_scan071:24	\qquad\text{or }g_u(ll')=g_u(l)\cdot \unsure{l(g_u l'))|l(g_u(l'))}
+142_scan072:3	and in terms of the $f$ \unsure{$\ldots$|in.|or.} the formula, is. identical but a little less friendly in appearance
+142_scan072:10	\deleted{Formula (\unsure{10|6}) can be expressed by saying that for $l$ fixed, $u\in\Gamma$ variable,}
+142_scan072:16	\deleted{is a $1$-cocycle on $\Gamma$, with values in $\widehat{\pi}_1(X,y)$, with respect to the natural action of $\Gamma$ on $\widehat{\pi}_1(X,y)$. Of course, the left $\widehat{\pi}_1(X,y)$-torsor, \inserted{\unsure{with} an action of $\Gamma$,} corresponding to this $1$-cocycle, is none other than $\operatorname{Hom}_{\widehat{\Pi}_1(X)}(x,y)$, on which $\widehat{\pi}_1(X,y)=\operatorname{Hom}_{\widehat{\Pi}_1(X)}(y,y)$ acts by composition}
+142_scan072:18	For a composite of a \deleted{finite \unsure{number}} finite composable sequence of paths
+142_scan072:34	The most \deleted{obvious} \inserted{simple} formula possible, all in all, among those one could imagine that \unsure{makes|make} sense. We are going to develop \deleted{\unsure{further}} \inserted{a} context that allows one \deleted{\unsure{better|even}} to write this formula, as well as \deleted{(11)}, the analogous formula in $f$ and the formulas
+''')
+# Keep the adjective at its marked location rather than repeating it outside the mark.
+from topology_edit import addpatches
+addpatches({'142_scan070:26': [['of the} corresponding \\inserted', 'of the} \\inserted']]})

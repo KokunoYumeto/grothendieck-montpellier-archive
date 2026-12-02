@@ -1,0 +1,15 @@
+from motives_reviewlib import *
+fix('12_scan097:9',(r'N\textsuperscript{\uline{o}}1',r'\uline{number} 1'),(r'n\textsuperscript{\uline{o}}2',r'\uline{number} 2'))
+fix('12_scan098:3',(r'justifies\inserted{already}',r'\inserted{already} justifies'),(r'varieties\inserted{in characteristic zero}',r'varieties\inserted{ in characteristic zero}'))
+fix('12_scan099:11',(r'module \inserted{pro} Galois',r'\inserted{pro-}Galois module'))
+fix('12_scan099:43',('Weil conj','Weil conjectures'))
+fix('12_scan111:34',(r'\unsure{ptt}',r'\unsure{everywhere}'))
+fix('12_scan111:93',('whose the quotients','whose quotients'))
+fix('12_scan112:25',('is at \inserted','is \inserted'))
+fix('12_scan112:42',('|ptt}', '|everywhere}'))
+fix('12_scan115:7',('of effectively admissible', 'effectively admissible'))
+fix('12_scan120:23',('stt','strictly'),('strt','strictly'))
+fix('12_scan121:4',('complexes perfect','perfect complexes'))
+# Printed English title and publisher emblem: preserve the recorded page.
+data['pages']['12_scan119']=(SRC/'french/12/12_scan119.tex').read_text()
+save()

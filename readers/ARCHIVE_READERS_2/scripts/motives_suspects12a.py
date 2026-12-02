@@ -1,0 +1,11 @@
+from motives_suspectlib import *
+whole('12_scan005',4,'mathematics: Modf(G) is the category of vector spaces with G-action, but the prose names the scalar field K as the acting object.','G acts, in place of K',cert='high')
+whole('12_scan007',26,'mathematics: the base scheme in the paragraph is S, while C denotes a tensor subcategory; the category of motives is unexpectedly written M(C).','M(S)',cert='high')
+whole('12_scan014',4,'mathematics: the invariant quotient is T/W when the group G is connected, but the condition is written C connected.','G connected',cert='high')
+whole('12_scan016',22,'mathematics: with complex lambda, conjugating the value i_1(lambda) also conjugates lambda. The relation between conjugate cocharacters should use i_2(bar lambda), or a bar on the morphism i_1 alone. The same form recurs at scan017:43.',r'overline(i_1(lambda))=i_2(bar lambda)',cert='medium')
+whole('12_scan022',7,'mathematics/language: many operators are replaced by unmarked blanks, including i:U quad X, v:F quad i (F U), and the Ass inclusions; these leave morphisms and claims incomplete. The line also says rulle, separately recorded.','At least i:U→X and v:F→i_*(F|U); review the entire typed paragraph on the scan',cert='high')
+whole('12_scan027',26,'mathematics: the object was consistently corrected from Z to Q above, but this top cohomology formula still uses Z_S(-d); line31 repeats it.','Q_S(-d)',cert='medium')
+whole('12_scan028',14,'mathematics: M(-1) is defined by tensoring with Q(+1), contradicting both the preceding definition and the transition functors immediately below.','M(-1)=M tensor Q(-1)',cert='high')
+whole('12_scan029',25,'mathematics: the arguments named in the following line are P,Q, while the displayed derived Hom has R,Q.','RHom(P,Q)',cert='high')
+whole('12_scan030',28,'mathematics: the intended comparison is between two realizations of the same endomorphism u. The right side instead changes u to u-prime and keeps ell unchanged, unlike the characteristic-polynomial formula below.','Tr T_ell(u)=Tr T_(ell-prime)(u)',cert='high')
+save_suspects()

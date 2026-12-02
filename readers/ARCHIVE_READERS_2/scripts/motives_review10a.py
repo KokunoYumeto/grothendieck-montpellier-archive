@@ -1,0 +1,11 @@
+from motives_reviewlib import *
+fix('10_scan039:8',('normal in','invariant in'))
+fix('10_scan041:12',(r'\inserted{i}bre bundle',r'\inserted{i}ber bundle'))
+fix('10_scan044:3',('reseen|seen','reviewed|seen'))
+fix('10_scan047:8',('vu','seen'))
+fix('10_scan049:16',(r'then it acts fa$G$-\linebreak ly',r'then $G$ acts faithful-\linebreak ly'))
+fix('10_scan051:7',(r'locally n\oe{} therian','locally noetherian'),(r'{\text{n}}}$ then',r'{\text{n}}}$e then'))
+fix('10_scan051:21',(r"\unsure{\deleted{G}l|\deleted{l}G}'homomor",r'\unsure{\deleted{G}t|\deleted{t}G}he homomor'))
+fix('10_scan052:15',('upward filtering','increasing filtered'))
+fix('10_scan053:14',(r'to the\\ligne',r'new\\line'))
+save()

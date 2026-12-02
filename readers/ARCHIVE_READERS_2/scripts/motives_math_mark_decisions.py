@@ -1,0 +1,46 @@
+"""Persist manual context decisions for the parent's independent marker audit."""
+import json,csv,hashlib,datetime
+from pathlib import Path
+O=Path('/workspace/scratch/11746215f628/final_work');S=O.parent/'archive_work';R=O/'reports'
+a=json.loads((R/'MATH_MARK_AUDIT.json').read_text())
+dec={
+ '13_scan030-U0011':('prose translation','The sentence says that 2i pi dot-varphi is rat/k (or rat/k-prime). TRANSLATION_RULES and glossary row28 explicitly expand rat/K to rational over K, including this exact page inside mathrm. Both k and the prime remain unchanged.'),
+ '13_scan034-U0010':('prose translation','In the deleted clause, the alternative g fixe is a subject plus the ordinary French verb fixes. It is not a symbolic exponent or an object name. The other alternative gamma Tra stays unchanged.'),
+ '13_scan041-D0012':('prose translation','The nested unsure alternatives are G, g, and the French conjunction et. Only et becomes and; both mathematical letters and the deleted/unsure structure are preserved.'),
+ '13_scan041-U0021':('prose translation','The alternatives G and g remain exactly; the third alternative et is the French word and, not two mathematical letters asserted as a product.'),
+ '10_scan010-I0002':('verbal-sign expansion','Parent-owned new page. The half sign directly before simple is the author’s semi- word prefix; mathcal M is unchanged. Semisimple is the agreed expansion.'),
+ '10_scan010-I0003':('verbal-sign expansion','Parent-owned new page. The half sign directly before simple is the author’s semi- word prefix; mathcal M is unchanged. Semisimple is the agreed expansion.'),
+ '10_scan075-D0001':('prose translation','Inside the deleted alternatives G|C|de, G and C remain exact. The third reading is the French preposition de, translated of; nested diplomatic marks remain.'),
+ '10_scan075-U0002':('prose translation','G and C remain exact. The third alternative de is an ordinary French preposition, translated of.'),
+ '10_scan103-U0010':('prose translation','The context is the second side of an equation: the superscript em/eme after numeral2 is a French ordinal ending. Both English alternatives use nd, preserving numeral2, the exponent position and the two alternatives; it is not a mathematical exponent value.'),
+ '10_scan177-U0010':('verbal-sign expansion','The phrase revient au = de se donner means amounts to the same to give oneself. Equality is the author’s word-sign même here, not a relation between mathematical expressions. The marker correctly moves from math mode to prose.'),
+ '12_scan004-U0014':('prose translation','The parenthesis is par/bon/bien l’identité after End(1_C)≃k. These are French prose alternatives; the mathematical identity and all its symbols remain exact.'),
+ '12_scan008-U0008':('prose translation','tt abbreviates tout/tout F, translated every F. The alternative forall is unchanged.'),
+ '12_scan015-U0004':('prose translation','The first alternative operatorname{Ob} is unchanged. The second de is an ordinary French preposition, translated of; mathcal C remains exact.'),
+ '12_scan034-D0002':('prose translation','The deleted standalone word poids inside the display is ordinary prose weight. The surrounding Gr/filtration/quotient formula and nested unsure mark remain exact.'),
+ '12_scan034-U0005':('prose translation','Standalone poids means weight; this is a deleted prose label, not a symbolic variable name.'),
+ '12_scan047-D0002':('prose translation','The deleted preposition de lies in the stacked prose condition U ouvert / de / dense. It becomes of. The indexing variable U and cohomology formula remain exact.'),
+ '12_scan047-U0003':('prose translation','The roman de is the deleted ordinary French preposition in the open/dense condition, translated of.'),
+ '12_scan069-U0001':('verbal-sign expansion','The first barred m is the author’s sign for même in same statement. The second alternative translates the ordinary word un to a while retaining its bar; the third barred u is retained exactly.'),
+ '12_scan076-U0007':('repaired notation; now exact French mathematics','A^{fix/fixe} is an object label/exponent. fixed|fixed incorrectly translated that symbolic label. Restored exact source alternatives mathrm{fix}|mathrm{fixe}. Adjacent plain occurrence atline16 was restored to mathrm{fixe} too.'),
+ '12_scan077-U0009':('repaired notation; now exact French mathematics','The exponent on A-bar/A-tilde names the same fixed-part object. Restored exact source alternatives mathrm{fix}|mathrm{fixe}; the plain occurrence atline14 is restored to mathrm{fixe} too.'),
+ '12_scan079-U0001':('repaired notation; now exact French mathematics','This H1(F_p,A^{fix/fixe}) reference uses the same object name as scans076–077. Restored both source alternatives exactly rather than translating the exponent to fixed.')
+}
+mode={x['source_id'] for x in a['mode_changes']}
+rows=[]
+for x in a['candidates']:
+ if x['page'].split('_')[0] not in ('10','12','13'):continue
+ sid=x['source_id'];kind,why=dec[sid];pg=x['page'];n=int(x['French line']);en=x['English'];repaired=kind.startswith('repaired')
+ if repaired:en=x['French']
+ ff=(S/'french'/pg.split('_')[0]/(pg+'.tex')).read_text().splitlines();ep=O/'english_new'/pg.split('_')[0]/(pg+'.tex');ee=ep.read_text().splitlines()
+ assert x['French'] in ff[n-1]
+ assert en in ee[int(x['English line'])-1],(pg,en)
+ rows.append({'source_id':sid,'page':pg,'macro':x['macro'],'French line':n,'English line':x['English line'],'French argument':x['French'],'English argument at audit':x['English'],'English argument now':en,'decision':kind,'reason':why,'mode_change':sid in mode,'owner':'root new10' if pg=='10_scan010' else 'translation_motives','page_sha256':hashlib.sha256(ep.read_bytes()).hexdigest(),'French context':'\n'.join(ff[max(0,n-2):n+1]),'English context':'\n'.join(ee[max(0,n-2):n+1])})
+assert set(dec)=={x['source_id'] for x in rows}
+with (R/'motives_MATH_MARK_DECISIONS.tsv').open('w',newline='') as f:
+ head=[k for k in rows[0] if not k.endswith('context')];w=csv.DictWriter(f,fieldnames=head,delimiter='\t',lineterminator='\n');w.writeheader();w.writerows([{k:x[k] for k in head} for x in rows])
+supp=[{'page':'12_scan076','line':16,'before':r'A^{\mathrm{fixed}}','now':r'A^{\mathrm{fixe}}','reason':'Adjacent unmarked object-label exponent restored to exact current French.'},{'page':'12_scan077','line':14,'before':r'\overline{A}^{\mathrm{fixed}}','now':r'\overline{A}^{\mathrm{fixe}}','reason':'Adjacent unmarked object-label exponent restored to exact current French.'}]
+result={'recorded_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'parent_audit_sha256':hashlib.sha256((R/'MATH_MARK_AUDIT.json').read_bytes()).hexdigest(),'scope':'All21 candidates and the single mode-change candidate in cotes10/12/13; includes2 root-owned new-page cases assessed without editing.','counts':{'candidate_ids':len(rows),'owned_candidate_ids':sum(x['owner']=='translation_motives' for x in rows),'root_new10_candidate_ids':2,'mode_change_ids':sum(x['mode_change'] for x in rows),'repaired_marker_ids':sum(x['decision'].startswith('repaired') for x in rows),'adjacent_unmarked_notation_repairs':len(supp),'unresolved':0},'decisions':rows,'adjacent_repairs':supp,'persistence':'Five explicit corrections are in motives_patches.json and motives_term_edits.json; the obsolete fixed-label substitution was removed from motives_review12fullb.py. Reports and FREEZE refreshed; source French unchanged.'}
+(R/'motives_MATH_MARK_DECISIONS.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+(R/'motives_MATH_MARK_DECISIONS.md').write_text('''# Mathematical marker audit: cotes10,12,13\n\nAll **21 candidate IDs** (19 owned,2 parent-owned new-page insertions) and the **one mode-change ID** were inspected in full local French/English source context. Decisions and exact arguments are recorded per ID in the TSV and JSON.\n\nThree candidates exposed object notation that had been translated: `A^{\\mathrm{fix}/\\mathrm{fixe}}` alternatives had become fixed/fixed. The source object-label exponents are now restored exactly on12_scan076:21,12_scan077:30 and12_scan079:3. Two adjacent unmarked occurrences were also restored on12_scan076:16 and12_scan077:14. The baseline English already translated the two scan076 occurrences; the later review script translated the scan077/079 occurrences, and that substitution has been removed. This is correction of English notation to the current source, not a correction of the source mathematics.\n\nThe other candidates translate ordinary prose inside math (including conjunctions/prepositions, the verb *fixe*, and an ordinal ending), or expand explicitly authorized verbal signs (half for semi-, barred m/equality for même, and rat/K for rational over K). The verb *g fixe* in13_scan034 is ordinary French prose and differs from the object-label exponent. Mathematical letters, numerals, indices and alternatives in these accepted candidates are retained.\n\nThe one mode change,10_scan177-U0010, writes out the same in the phrase amounts to the same; it is a verbal sign, not an equality of mathematical expressions.\n\nAll five notation corrections are logged in TERMS_CHANGED; reports and the frozen SHA list were regenerated. No unresolved candidate remains in this assigned subset.\n''')
+print(result['counts'])

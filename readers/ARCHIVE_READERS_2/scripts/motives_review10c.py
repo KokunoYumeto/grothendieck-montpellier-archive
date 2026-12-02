@@ -1,0 +1,16 @@
+from motives_reviewlib import *
+fix('10_scan081:21',(r'isoc\unsure{\deleted{y}r|\deleted{r}i}\unsure{\deleted{r}i|\deleted{i}r}stal',r'isoc\unsure{\deleted{y}r|\deleted{r}y}\unsure{\deleted{r}y|\deleted{y}r}stal'))
+fix('10_scan084:20',(r'\uline{Cor}ollary',r'\uline{Corollary}'))
+fix('10_scan102:7',('orgetting|forgetting','forgetting'))
+fix('10_scan107:3',(r'that on\unsure{\deleted{t}e|\deleted{l}e|\deleted{e}t|\deleted{e}l} has',r'tha\unsure{\deleted{t}t|\deleted{l}t|\deleted{e}t|\deleted{e}l} one has'))
+fix('10_scan117:20',('nécessarily','necessarily'))
+fix('10_scan119:11',(r'\deleted{and isom}orphism',r'\deleted{and isomorphism}.'))
+fix('10_scan119:21',(r'\deleted{fonct}',r'\deleted{functor}'))
+fix('10_scan120:5',('èommutative','commutative'))
+fix('10_scan121:19',('isra ','is a '))
+k='10_scan126:36';s=(SRC/'french/10/10_scan126.tex').read_text().splitlines()[35]
+for a,b in [('où les','where the'),('sont les 3 images de','are the 3 images of'),('dans','in'),('par','under'),('et les deux autres appl. analogues','and the two other analogous maps')]:s=s.replace(a,b)
+line(k,s)
+fix('10_scan127:21',('antipode','antipodism'))
+fix('10_scan051:13',('Gne can','One can'))
+save()
