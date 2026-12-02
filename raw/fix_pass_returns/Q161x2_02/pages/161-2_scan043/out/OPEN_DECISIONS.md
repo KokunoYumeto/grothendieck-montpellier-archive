@@ -1,0 +1,4 @@
+P45 and P46 propose margin notes whose text already occurs in sections 12 and 13. The small lines each have a leader into that paragraph. I marked their existing occurrences as insertions and recorded no second copy. The compressed stroke after A(U) in section 13 resembles est before la topologie in the same section.
+P47's outside question mark already occurs after the margin macro. The oval and the position of that mark are recorded as visual evidence.
+For alternatives that contain an entire neighboring equation or paragraph I judged only the characters at the listed position. This retains each equation once.
+At P16 the coproduct sign and arrow hook are visible. The closed part of the exponent permits a numeral as well as a retraced star. At P32 the two peaked accents are clear; the second subscript is too compact to settle.

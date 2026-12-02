@@ -1,0 +1,3 @@
+G04, lui-même. I wrote the barred abbreviation with the standard LaTeX command \overline. This preserves the written contraction.
+G03 and G04, Φ. X02 shows a lower stroke with a small gap below the shaft. X03 shows the long foot touching the shaft. Either can represent the underlined vertex set in this hand. I retained the agreed text in both places because the touching stroke also extends well beyond the bowl.
+P06. The D above the cancelled clause could be the end of the preceding line or part of the addition. The secure addition begins with the opening parenthesis, which is where I marked it.

@@ -1,0 +1,6 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q91_07, Q91_07_91_045.
+All four margin prompts identify only the whole page. At the independent reading I inventoried the left-hand arrow, the upper and lower halves of the diagonal note, and the pencil folio. The candidate rows subsequently identify the four intended places. P24_c02/X01_c01 show the insertion, P25_c02 the arrow, G03 the S and T, and P25_c01/P26_c01 are the two close-ups of the note at P27. The folio 44 already stands in the foliation comment.
+The alternative was to leave the qualification in a margin. Its continuous leader ends after « affine ». X01 restores it there and P24 removes the duplicate. At P17 the preceding preposition also differs; X02 and the decision together give « par rapport à ».
+At P10 the ordinary LaTeX command \textcircled{2} preserves the single drawn circle. The smaller reference (1) later on has separate parentheses.
+The two projective spaces are the same instance, though the first exponent has a doubled ending and the second is flat. Rank d versus nu stays open; a rank by itself settles neither name.
+The diagonal cancellation leaves portions of the note unreadable. The two independent close-ups show the numbered clauses, and the uncertain words have been kept separate from those visible letters.

@@ -1,0 +1,6 @@
+At P01 the two top connecting strokes carry a single wave and the lower equivalence labels are doubled waves. I used \sim and \approx to distinguish them. Only the Hom at the far lower left lacks an underline.
+P02 draws the q_A edge without a visible head. The accompanying mathematics records its target, and the diagram retains the headless stroke.
+The compact raised sign on L and M in P25–P27 turns back in successive short strokes, unlike a sharp with two separate uprights. The transcription uses \xi consistently and records medium confidence. The page supplies no definition of this decoration. The checks on arbitrary presheaves do not determine what a restricted class of decorated objects might satisfy.
+After beta in the parenthetical canonical arrow, X01_c01 shows the descender from flèche touching the space for a superscript. No separate superscript can be distinguished.
+The isolated p below the final line is an uncompleted stroke group. No word was supplied for it.
+I compared the last word before pour B in P33_c04 with scan 8 X01_c02. Both show a dotted i and crossed t. On scan 8 the following oval is independent and the u has a clear return. Here the oval runs into t and the last stroke is flatter. I favour itou and retain item as an alternative.

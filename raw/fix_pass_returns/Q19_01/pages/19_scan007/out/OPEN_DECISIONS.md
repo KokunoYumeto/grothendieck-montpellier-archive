@@ -1,0 +1,3 @@
+P17, P23 and X02. Three copies of the barred m have a continuous hooked lower stroke beneath a separate top bar. The same abbreviation appears on scan 5 before « sans ces restrictions ». The LaTeX records the abbreviated sign.
+P29. The line under « et accessible » turns into a leader at the point of insertion. A nested insertion preserves the higher addition within the replacement wording.
+Checkpoint timing. The instruction for the final call names both series scripts, while the timed rule forbids a checkpoint except at each 45-minute interval. The timed rule governs creation of checkpoint ZIPs. The final call runs the checkpoint writer only if an interval has fallen due.

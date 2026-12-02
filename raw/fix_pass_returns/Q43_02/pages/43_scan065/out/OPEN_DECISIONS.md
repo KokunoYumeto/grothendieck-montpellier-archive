@@ -1,0 +1,4 @@
+P03. A dark point is detached above and to the right of the upper tensor's last A. Its attachment is unclear even in the close-up. The two readings distinguish a stray point from a raised dot. The underlined foot of the middle capital belongs to A. A separate stroke crosses it higher up.
+P07, P09, P10 and P11. These spans contain only the TikZ commands positioning four signs. The signs stand in the manuscript in that order. Keeping the node commands records their positions without introducing new text.
+P20. The independent tensor sign is retained as written although its second factor is absent. The incomplete expression is flagged.
+P26. The middle adjective is indistinct. The separate et is visible before complet. The subsequent change from corps to anneau does not determine the adjective.

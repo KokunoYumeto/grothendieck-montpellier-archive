@@ -1,0 +1,5 @@
+# Open decisions
+
+The quotient letter has a heavy upright with upper and lower bars. In the first two instances both diagonals of a lighter X survive. In the last, only part of the thinner crossing is visible. The transcription records the earlier form with the replacement convention; the ink shows over-writing, without a separate cancellation through the whole formula.
+
+The initial blind notes divided three adjoining passages at the wrong row boundaries. Before comparison, P02 contained the first term and shaft, P03 the rest of the standing sequence, and P04 both the cancelled sequence and the attached gloss. I redistributed those previously recorded readings at the script’s replacement boundaries, without importing a lettered reading into seen.tsv. P03_c01 through P03_c04 show the parts of the standing sequence assigned to P02. P04_c01 is the close-up dedicated to the cancelled sequence now at P03, and P04_c02 shows the gloss at P04. Both close-ups of P04 were taken on different strokes. The bracket over the standing sequence has two questions above it.

@@ -1,0 +1,2 @@
+P05, P16, P17, P23. Script and plain P both occur. In P05 the bowl sweeps back across the shaft to the left. In P17 a curved return meets the f. The P in the coproduct index and the last definition has a single shaft and simple bowl. I used the packet's script P for the returning forms.
+P15–P16. A lowered ink cluster occurs twice. I retained a doubtful star at both places. The reading without a subscript would omit ink.

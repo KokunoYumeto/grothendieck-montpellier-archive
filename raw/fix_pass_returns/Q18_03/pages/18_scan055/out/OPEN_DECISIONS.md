@@ -1,0 +1,5 @@
+P05, P08 and P09. Compared the raised signs with the uncorrected Z in P16_c03 and scan 53 P04_c01. The former have a separate round loop and a projecting tail underneath the Z diagonal. Preserve the underlying Q at those four occurrences. The integral superscripts remain on the standing formulas below.
+P14. Only the single bent insertion leader passes under the written-in words. It reaches the gap following aura, so a separate underline would count the same stroke twice.
+P16. Keep the two bends in σw above and the single v under the lower M, as well as the undotted lower σ. Scan 53 uses a separate dot for its infinite action and the final cancelled line of this page does too.
+P17 and P19. The broad cancellations go through the boxed map, equations and lower marginal note. The note already has an outer cancellation in the base text, so its decision need not insert a second one.
+18.055.place-stabilizer. For a place of k≃C, the fibre of the orbit map is a coset of the stabilizer. Its size is two if conjugation fixes k₀ at the chosen embedding, and one otherwise.

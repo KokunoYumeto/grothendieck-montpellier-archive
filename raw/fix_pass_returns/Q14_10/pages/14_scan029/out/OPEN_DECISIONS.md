@@ -1,0 +1,3 @@
+The character in P03–P10 is the same one as the favoured reading on scan 28. Compare 28 P07's narrow folded shoulder with 29 P04's broad flat roof and freestanding right downstroke. The separated legs here give better evidence for the Fraktur form. The identification is of medium confidence.
+P11 covers the length argument of a LaTeX spacing command. The pen left a gap before the comma. Keeping the length reproduces the gap and does not print the characters “1em”.
+In P06 the dark X lies on angular lighter ink. There is no securely legible earlier letter to transcribe. The cleaner repetition below resolves the standing index.

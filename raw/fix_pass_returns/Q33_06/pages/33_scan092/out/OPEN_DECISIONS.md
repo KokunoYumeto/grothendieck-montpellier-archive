@@ -1,0 +1,5 @@
+P08–P09. The text span at P08 is the diagram macro. The four objects and four arrows are set once inside it. Both vertical labels are on the right of their shafts.
+P11. The lower line shows two superposed writing stages. The first upright retains an L-foot under R, and the second composite retains the older R-shape under L. The two underlines have different endpoints, so nested rules cover their respective stretches. The surviving last star has its own strokes and is flagged.
+P12–P13. The upper equation has a straight inner perimeter and a wavy outer one, with clear ink across the interior. The lower node already supplies two rules. An additional box or a deletion of all the signs would change what the picture shows.
+P16–P19. The given locations sometimes point to a diagram or marginal caption adjacent to the disputed object. Once the spans are identified, the two lower boxed identities, the diagram and the connected margin labels each occur once.
+P20. The underline begins at the second p of propre. Its endpoints are clearer than the number of the noun and adjective, so the possible endings remain open.

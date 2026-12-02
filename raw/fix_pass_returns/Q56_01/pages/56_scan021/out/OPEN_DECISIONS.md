@@ -1,0 +1,4 @@
+The folio is outside G01. P01_c01 fell on blank paper in that group. P01_c02, cut on page.jpg, supplies the evidence.
+P06. Only the initial before the typed es has been rewritten. Its curve reads C. The struck singular phrase could have continued with des deux inégalités. The older initial remains doubtful.
+The dark first digits in 2.2 and 5.10 are legible, with no separately recoverable earlier numeral. The line under Lemme stops before 2.2. Further number checks supplied no change to 2.1 or 5.10.
+X04_c01 was cut while checking several possible extra corrections. Only the heading and this overtyped fibre argument yielded changes, so the image for the second extra row is named explicitly there. The type impressions establish x and s, and the generalization from s to t establishes the final s.

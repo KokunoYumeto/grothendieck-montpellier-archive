@@ -1,0 +1,4 @@
+P19 and P20. One continuous leader starts below ouverte, curls around the section title and returns to the preceding deletion. Neither horizontal part is an independent underline. The word-only replacement at P19 leaves its surrounding macro outside the row. The third extra removes that macro and keeps the balanced TeX grouping.
+P24. The preceding article has overlapping initial strokes in X01_c01. They do not establish a correction to ses. The agreement rows for signifie use the visible g descenders as comparators.
+P20. The unreadable old heading and the compact strokes after F are kept doubtful; the legible heading extends through th. d'existence.
+X04. The same looped relation symbol follows the quotient slash here and on scan 13. The upper loop and inner upright are visible in X04_c01 and the full leg in G04.

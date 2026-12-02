@@ -1,0 +1,4 @@
+The declaration α′: X → G_Y, d'où stands on the line beginning Mais aussi un Y-morphisme. The words tel que α=cα′ are written above it with a short leader. P15 keeps only the marginal insertion and X01 restores the baseline continuation at its actual position. The head of the thin arrow turns down at the right. The packet tool allowed the first X01 close-up beyond the nominal page allowance.
+The compressed m strokes below ψ and χ are shorter than the two distinct groups below φ, but allow the same abbreviation symm. No expansion to symétrique is supplied.
+P06 has an abandoned vertical arrow and label, crossed together. The arrowhead is followed by blank paper. The added diagonal strokes indicate the cancellation without supplying a struck target.
+In the boxed subscript, dark ink follows the stem expected for Y over crossing X-like arms. The layer order remains uncertain. The preceding unboxed occurrence and the type of the two norms favor a corrected Y.

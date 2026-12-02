@@ -1,0 +1,7 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q91_07, Q91_07_91_053.
+P08, P18 twice, and P20 have a single level pen stroke between indexed variables. Its role is continuation of the list. Each occurrence was retained as a dash; no extra arrow or subtraction is inferred.
+At P07 the darker se and a low underlying trace coincide. There is no second word-length space. I retained the earlier doubt on the possible overwritten un.
+At P08 the small first arrowhead lies on the extended g1 shaft. It does not delimit a third standing object. A tick and a lower horizontal remain beside the last Y, which is the mathematical target of the projection. The prime stays uncertain.
+In P11 the wrong-factor clause is cancelled. P17 has a visibly curved index while the neighbouring g1 has a detached stroke. I kept 2 first among the possible readings and recorded which factor the proof needs.
+At P18 both the old Z and the T written over it have visible strokes. The deletion macro encodes their order. The upper horizontal is the cap of the T; its upright passes through the Z. The abandoned definition immediately below supports this interpretation.
+The final-feedback instruction mentions a checkpoint at packaging. The timing rule permits one only at each 45-minute interval. I used elapsed time to determine whether the checkpoint was due when packaging, and retained the final archive in either case.

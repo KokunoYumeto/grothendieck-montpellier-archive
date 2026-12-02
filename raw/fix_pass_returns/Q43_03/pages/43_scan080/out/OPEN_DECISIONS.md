@@ -1,0 +1,6 @@
+P01 uses two horizontal left-pointing double arrows. The lower shaft ends beneath the total Ext rather than rising diagonally. The two upright strokes above the cancelled cohomology expression are reproduced without expanding them into a claimed equality.
+P02_c02 shows a continuous insertion leader for irréd above the final parenthesis. P22 omits the same marks assigned to its lower edge by the text comparison.
+The small sign on the Jacobian is round at P03 and compact upright at P12. The two marks in the exact sequence and the one in its marginal class are short oblique strokes. The last box has a heavier irregular blot with a spur. The manuscript does not determine one typographical form throughout.
+The first word under the oval at P20 is partly covered by the diagonal crossing of the formula above. Its second line has several separate groups. The oval encloses more writing than the offered ici.
+In P21 only a short segment of the last word is underlined. The two possible endings cannot be divided at a certain letter, so the transcription marks the emphasized word in both readings.
+The P19 command warning for Jacobiennes matches a two-backslash TikZ node line break before that word. It introduces no command.

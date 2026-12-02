@@ -1,0 +1,2 @@
+The letters in P25 are superimposed. I kept the narrow l under the broader n and treated n as the later letter on the evidence of the strict case on the next line. The final t belongs to both forms.
+P11 covers the barred sign only. An additional row removes the separate m supplied before that sign in the base. X01 and X02 record the same abbreviation in adverbial and plural positions; only X02 has a separate s.

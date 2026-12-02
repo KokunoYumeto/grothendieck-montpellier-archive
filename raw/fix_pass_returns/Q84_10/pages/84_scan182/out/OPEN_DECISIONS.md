@@ -1,0 +1,5 @@
+Q84_10_84_182 — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q84_10
+The location hints left the faint repeated pairing and the optional marginal formula ambiguous in the blind pass. P11_c01 is the close-up centered on the P02 pairing; P02_c01 shows the prose that belongs to P04. The tool declined a second P02 crop at the limit. The rows cite the actual images of the strokes. At P11 the proposed separate note would duplicate P06's right-hand group.
+The crossed first capital of the map still has E bars and an A peak, as on scan 180. The first map in the table has a loop on f, the second has an open fork on x. The older crossed letters in the left column remain open.
+The lower-right tensor subscript may be a cancelled zero. The isolated touch just before the E in the common base is transcribed; it has no evident operation. The final square bracket in P09 opens into blank paper, and the two raised touches have no certain name.
+The packet's final feedback and series checks are combined with the time-based checkpoint when due, so both delivery instructions can be met.

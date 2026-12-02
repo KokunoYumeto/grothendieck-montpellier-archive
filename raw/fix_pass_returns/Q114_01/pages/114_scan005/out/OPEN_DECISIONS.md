@@ -1,0 +1,9 @@
+# Open decisions
+
+P03 and P09. The diagram and the marginal restatement locate the colon and Ob A, respectively. Their neighbours give better matches than the unrelated diagram or broken formula in the alternate alignment.
+P13 and P16–P19. The cancelled supposition runs on its own line. The first Hom line supplies its own f and argument. They do not fill the unfinished slash under the dark A above. The two strokes above the second Hom are separate and do not meet like the hatted letters.
+P15. The vertical through the equals sign continues into the q of que on the preceding line. Its right-hand x has two diagonals. In P22 the second Hom argument instead closes into a small ring with an exit. P20's last argument falls between these forms.
+P20. The initial presheaf in the target of restriction should have subscript A-hat. The visible subscript has the lower lobe of B; the transcription keeps it. The superscript on f is a small angled tick, interpreted as the star by comparison with the full stars on the line above.
+P25 and P30. The insertion leader reaches the baseline comma. The added words end at conservatif. The underline under générateur begins at the exit from the descending g and continues through r.
+P38–P39. The changing level of the cancelling stroke is visible on the whole G06 band. The two X-like variables are distinct from the looped a inside Hom. The lower line is marked as cancelled only up to the H that the line crosses. The right edge crowds the description of singleton sets and the final connective.
+P40–P42. The program assigns three notes to M01. P40_c01 and P41_c01 together show the quantified note. P42_c01 and G03 show the oblique W note below it. The partly clipped last line of G06 has a cancellation, with no independent parenthesized star. I used the close-ups of the actual shared sites together with these bands.

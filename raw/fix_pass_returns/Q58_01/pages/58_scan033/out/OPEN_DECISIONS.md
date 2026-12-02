@@ -1,0 +1,8 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q58_01, Q58_01_58_033.
+The condition following i ≤ n sits on the same baseline inside a long oval. I represented the oval by a standard inline TikZ node with the packet's TikZ library. The separate bent line at faible en X is an insertion leader.
+The restriction arrows in the first display and between categories have a small thickening at their right ends. The H⁰ isomorphism and the arrow out of the limit supply the clear directional comparators.
+The two t strokes joined by one bar in the quantifier differ from the expanded tout in the interlinear clause. In the definition across P15 and P16, si follows the crossed adjective and pour is high beside tt voisinage.
+The cancelled words in P05 do not resolve on the single close-up. The skeleton also resembles jusqu'en dim n. The page retains the earlier doubtful words under the cancellation.
+The boxed point has the same shape at all three occurrences. Both z and ξ fit. The handwritten lower-margin annotation at P31 occurs once. P27 is a duplicate suggested for the separately transcribed upper note.
+At P26 the packet's tikz-cd carries the bracketed explanatory caption and the diagonal reference arrow. The caption reads Pseudolim, with a tall l and a dotted i. The margin asks a question about depth; no answer to that question is claimed.
+Two wide boxes reached the crop tool's 700-pixel output width at 0.98× the scan (P07_c02) and 0.89× (P10_c01). I inspected each at its saved size. P07_c01 isolates the reference sign at higher magnification. For the long P10 clause I also used G03 to follow the cancellation end to end. Both boxes are documented at their measured scales in changes.tsv; the page allowance had been used.

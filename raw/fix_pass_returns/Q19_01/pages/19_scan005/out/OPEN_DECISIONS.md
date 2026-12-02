@@ -1,0 +1,2 @@
+P19. The listed interval covers the erased word alone. The replacement « foncteur » is already present immediately after it. Its raised position is recorded in seen.tsv and answers.tsv, preserving both readings without duplicating the word.
+X01. The barred m is transcribed with the standard overline and upright m used in CS09. The straight upper stroke and hooked lower stroke occur between the opening parenthesis and « sans ».

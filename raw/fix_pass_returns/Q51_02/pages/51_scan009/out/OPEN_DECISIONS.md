@@ -1,0 +1,6 @@
+P09. The line can suggest an unfinished arrow after A. Its ink is continuous with the cancellation through A, with no identifiable second shaft. Only A is transcribed below the strike.
+P30. The short upper-right lip of the denominator differs from this page's H. The written gamma is retained, and the expected H is recorded in flags.tsv.
+P33. As on scan 8 P17, standard LaTeX \overline{\mathrm{m}} transcribes the barred abbreviation. Here the word raison follows it on the baseline.
+P34–P35. Both places are assigned the whole page. There is one slanted marginal word, a vertical stroke alongside it, and an isolated foliation 8. The word belongs to P34. A second marginal word cannot be located, and the foliation is already recorded in the page comment.
+P01. Comparing the complete, separately underlined heading with the likewise discarded heading on scan 10 P23 identifies the returning diagonals across successive letters as a cancellation. The terminal hook does not securely distinguish plural from singular. This comparison revises the first decision without another cut.
+P23. The two pinpoints above the middle of etant differ from an acute over the initial letter. The unaccented reading follows the same word on scan 11 P25 and scan 8 P22.

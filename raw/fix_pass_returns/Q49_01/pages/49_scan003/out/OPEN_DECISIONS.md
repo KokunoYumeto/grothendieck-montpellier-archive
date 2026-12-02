@@ -1,0 +1,3 @@
+The margin runs diagonally beyond M01. I used the page overview for the missing ends and read the supplied crops also turned to the writing angle at the same scale. The under-strokes in the corrected A's are recorded individually. The hatched letter in the opening formula and the last words of the marginal note retain doubts.
+At P05 the sign has a straight upper stroke and a wavy lower one. I used the cheat sheet's barred roman m to preserve the abbreviation.
+At P25 the second upright and trailing e favour fibre. The short word preceding it does not distinguish du from de securely. The transcription preserves the absence of an accent on the last letter.

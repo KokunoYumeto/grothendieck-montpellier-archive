@@ -1,0 +1,3 @@
+P10, P17 et P18. Le même groupe de lignes obliques empiète sur la lecture horizontale. On peut le transcrire une fois dans la marge, ou l'insérer une seconde fois dans le corps. Le grand S se poursuit sur l'axe oblique ; le petit mot recouvert à sa droite se trouve sur la ligne de « la connexion ». Le premier appartient à P17, le second à P10. P18 reste vide.
+P11. Le trait de renvoi qui conduit unique devant est rencontre ce dernier mot. La portée du second trait sur est reste douteuse.
+P13 et P14. L'ajout suivant diagonale possède un trait de renvoi en plus de la courbe terminale. Les deux parenthèses de « de genre 0 » restent dans la ligne sans trait de renvoi commun.

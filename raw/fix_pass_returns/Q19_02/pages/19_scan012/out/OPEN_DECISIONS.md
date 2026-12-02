@@ -1,0 +1,4 @@
+P07. The dot and crossed t favour « droit ». No separate à precedes the d. The manuscript does not give a precise exactness hypothesis here.
+P14–P15. The gathering of the source spans assigns the underlined et to P15; it is fully visible to the right of u' in P14_c01. The darker cups and surviving descenders are represented as superposed u's and g's. The image criterion supplies the order.
+P23. A plain isomorphism sign would omit a stroke. The standard LaTeX construction \mathrel{\overline{\simeq}} represents the short straight bar above the wavy-over-straight relation. Its sense is equivalence of categories.
+Checkpoints. The feedback instruction calls for both series scripts in the closing call. The checkpoint script creates a ZIP on every invocation, so that call is timed to the first 45-minute interval, measured from the packet copy in this workspace.

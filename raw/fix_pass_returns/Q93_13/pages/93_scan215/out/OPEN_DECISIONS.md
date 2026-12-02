@@ -1,0 +1,3 @@
+P06 and P07 split the drawing program at decimal coordinates. The ink supplies axes, dots and faint horizontal rows. I retained the drawing instructions that reproduce them. At P36 the first low stroke is straight with upturned ends, and the second has a central cusp. I used an underline for the first and an underbrace for the second. The handwritten leader from C has its caption attached to C. The curved kernel letter on the preceding pages and the small evaluation letter on this page occur in different mathematical roles.
+
+At P15 the new paragraph places the circled b at the start of the second condition, as on the scan.

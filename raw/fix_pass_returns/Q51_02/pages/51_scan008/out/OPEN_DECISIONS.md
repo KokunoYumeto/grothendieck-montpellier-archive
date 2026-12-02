@@ -1,0 +1,5 @@
+P17. An equality sign with subscript s and the written-out word mêmes were possible encodings. The short lower hook and the following s support the manuscript's abbreviation. Standard LaTeX \overline{\mathrm{m}}\mathrm{s} preserves the two strokes and the suffix.
+P19. The strike across the first word is short. Its initial L remains visible and could have been reused. The disposition of the high apostrophe strokes and the second image supports a superscribed replacement. The original article remains doubtful.
+P29. The comparison with de before prop. favours des. The page keeps the ending, and flags.tsv records the construction expected in French.
+P22. Comparing the complete skeleton with the identical longer words on scans 9 and 11 settles the reading etant. The verb est on this same page is shorter and has a detached final tick. The accented spelling would add a mark.
+P28. The formula for the meet is legible. In the statement local to this sheet, properness and flatness allow an empty H. The two closed conditions then hold even though the required unit is absent. The flag concerns this sufficiency claim under the written hypotheses.

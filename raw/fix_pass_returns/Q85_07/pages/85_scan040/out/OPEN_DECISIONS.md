@@ -1,0 +1,5 @@
+P17/P20. The word couples is on the baseline after the canceled aux. The additional phrase et les seuls iso has a continuous curved leader at its right end. It contributes no extra parenthesis.
+P25. The two observations to preserve are the looped k with lower n here and the angular Z followed by a slash in the last formula. The mathematical identification belongs in the note.
+X01. The cross-reference par la formule précédente is retained. The inconsistency is inherited from the preceding scan's second multiplication rule, as recorded in flags.tsv. The cropped article and ending do not warrant a change to the singular.
+X02. The terminal t-stroke in équivalente has a long enough exit to absorb a final e. There is no plain change to make at this unlisted place.
+Checkpoint timing. The feedback instruction mentions a checkpoint alongside final assembly; the separate timing instruction allows one only after 45 minutes of work. Check elapsed time during final assembly and create a checkpoint only if due.

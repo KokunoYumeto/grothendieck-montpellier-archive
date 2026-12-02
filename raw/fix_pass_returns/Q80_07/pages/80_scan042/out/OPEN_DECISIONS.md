@@ -1,0 +1,3 @@
+P08 and P09 both receive (19) in one comparison reading. G02 has one equation number beneath l’ens, and the final s has no separate dot. The equation and its number are set once at P09.
+The alphabet of the two-lobed Z remains open in (19) and (20). The thicker glyphs in (20) repeat the same top diagonal and returning lower stroke. This variation in pressure does not distinguish the alphabets.
+At P13 the lower of two close strokes is the arrow on the D added beneath. It runs below the initial au. The two following short strokes and detached dot complete aussi. The next two touches, represented by a colon in the base, have the same form as à before fortiori. The extra row restores the written preposition.

@@ -1,0 +1,3 @@
+G01, G02, G03, G04 and G06 meet the black scan edge. The expected endings of nécessairement, the functor argument, classes, groupe and toute can be supplied from context. I kept local doubt where the last types were lost. The overtyped consonant of différentiables also remains open.
+P28 offers the handwritten NB as a margin note. G05 shows it once between paragraphs, where the base already prints it. I retained that occurrence and added no second copy. The two handwritten 11s are foliation.
+For the repeated low and high points I retained the packet’s bullet convention. In P04, P06, P08, P09, P10 and P24 the typewriter makes comparable filled impressions, with height specifying the variance.

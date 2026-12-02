@@ -1,0 +1,8 @@
+The title's final word has a flat ending and no blue acute or t cross. The reading normes retains the visible spelling. Normés is the likely accented form.
+P11 retains the opening curve after the membership sign. The mark after N is a semicolon. P13 reads the compatibility clause across two lines. The leader for n et tt in (v) passes through that region and accounts for apparent product signs.
+The zigzag assigned to P17 in the transcription is on the baseline immediately before le quotient in (v), above Soit deg. It is included once at P14, with the original doubtful reading.
+The top brace of (v) is crowded by the preceding line. Its visible n gives the factor count. The middle of this product has separated strokes, while the repetition mark in (v bis) is a continuous short line. The latter is printed as the written dash, functioning as an ellipsis.
+P22 retains un inside the existing double-underline convention. The lower line extends left into an upright hook and the shorter one lies only beneath the final part. A distinct cancelled le cannot be established.
+At P25 the A has its own crossbar. In the cancelled line P27 the rule itself occupies the position of a crossbar or bottom stroke. The triangular capital remains open, as do the covered words where the insertion leader meets the striking.
+P35 preserves a word before the interrupted N-. Its ending is too flat to settle. In P36 and P38 the round o and ensuing n can be compared with the full conorme. The compressed operator on scan 7 lacks as clear a separation of those strokes.
+The ochre question mark belongs to the outline beside the compatibility note. The black degree annotation has a separate insertion leader.

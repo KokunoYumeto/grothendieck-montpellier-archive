@@ -1,0 +1,5 @@
+Both margin rows point to M01 and have identical descriptions. Before the readings were opened I recorded the left note first. The readings identify P24 with the right NB and P25 with the slanting left text. I assigned the decisions and second close-ups to the identified notes. In the final table I exchanged the two blind row identifiers and preserved their original ink descriptions and readings verbatim.
+On P06 the printed candidates give an equals sign or words. The lower stroke turns upward at the left under a separate bar. I use \(\overline{\mathrm m}\) for the abbreviation after the written “au”.
+On P15 a small bent stroke is separate from the final s. Its use is unclear. The transcription retains the doubtful comma.
+On P18 the H and S share their space. Both forms are visible. I use the packet’s replacement convention, taking the S of the immediately following isomorphism as the final letter.
+Scan 3 X01_c01 and scan 7 P28_c01 both show a looped d followed by a single flat stroke with a terminal downturn. Side by side there is no distinct s on scan 3. I withdrew the proposed extra change in “une paire de deux torseurs” and kept the base reading.

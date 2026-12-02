@@ -1,0 +1,6 @@
+The two long diagonal strokes cancel the oppositely oriented diagram draft as a block. I retained the base convention of tagging its labels as deleted, including labels away from the diagonals. Heavier local scratches cancel individual trials inside the draft.
+Several row locators point to the upright equations for material on the other side of the sheet. I kept the independent first-pass observations. For the braced and parenthesized pairs (P16–P17) the relevant close-ups are P22_c01 and P23_c01. For the two Hom notes (P22–P23) they are P14_c01 and P22_c02. These are close-ups of the exact inscriptions. I recorded the corresponding filenames in the decisions.
+P04 has a partial insertion Hom(f above the struck line. Its small roof and vee align with the arguments on the preceding line. I transcribed those signs once, at P03.
+The lower case and punctuation-like marks in the diagrams have been distinguished from the underlying printed job listing. At P22 the second Hom argument was left empty.
+For P05 and P23 the standard LaTeX command \bullet records a filled spot; P05 retains a possible circle.
+Reading the line-printer rows against the scan revealed three OBJ occurrences. Each has a separate X close-up.

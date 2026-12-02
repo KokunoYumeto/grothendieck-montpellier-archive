@@ -1,0 +1,3 @@
+The small ring in the composition at P23 is separate from the preceding group letter. At P25 the narrower pointed loop is an extra delta, with no cancelling stroke. I kept it and flagged the conflict with equivariance.
+At P41 a long stroke on the staff goes through the lower characters. I retained their uncertain reading under a cancellation and put the higher restriction beside it as a replacement. A second brace would introduce a stroke.
+The 45-minute checkpoint fell between the blind reading and the final decisions of this page. The final-call instruction to run the checkpoint script again would create a second checkpoint before another 45 minutes of work. I kept the scheduled checkpoint and used the series finalizer for the completed run.

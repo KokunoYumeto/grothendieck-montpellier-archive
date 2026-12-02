@@ -1,0 +1,4 @@
+The supplied diagram uses an array whose delimiters lie outside P08. I kept its enclosing cell and set the contents in tikz-cd, preserving the slanted and vertical equalities and the rule beneath the primed row. The dense corrections are marked at their positions.
+The margin locators P21 and P22 say the notes are absent, while the base already contains them. Each note has its own row. I used the main-text-only choices at P09 and P14 to keep each note at its existing location once.
+The unlisted stability condition cannot be interpreted with the written I. I inspected it under X01 as a prospective extra. The barred I on that close-up agrees with the base, so the result belongs in flags.tsv.
+The final feedback instructions call for both packaging commands together. The checkpoint instructions set a 45-minute interval. I reserved the common packaging call for the first scheduled checkpoint boundary so that both conditions hold.

@@ -1,0 +1,2 @@
+The strokes through the words replaced by « Mais le fait que » do not resolve their letters. I retained the supplied tentative readings there. The adjacent short word can have a shared crossbar on two t’s or be cancelled; the singular proposition favours the first reading.
+Four first-look entries named just the disputed P and one stopped at M. I completed their adjacent arguments and math delimiters in seen.tsv from the same first-look observations and group pictures. Their original choices of glyph, including the tentative cancelled Z, are preserved.

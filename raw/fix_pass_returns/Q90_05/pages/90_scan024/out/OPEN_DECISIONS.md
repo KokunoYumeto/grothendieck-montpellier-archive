@@ -1,0 +1,4 @@
+P04 and P06. The pen makes small grading dots of comparable width to the Gamma strokes. I used \cdot for each, also for the isolated raised dots in P19. P20 has a longer level stroke like the baseline n after the existential, with the degree fixed by the displayed sections.
+P19. The left shelf of the cancellation reaches through « dente, en ». Both belong to the cancelled paragraph. The word beginning « const » allows a contraction or the full ending under the diagonal.
+P25. The list of agreed formulas gives only the content F'. The enclosing \uline in the base already records its separate underline, so this needs no extra row.
+P28. The place description calls this an absent note, but the base already contains a margin command. The five lines of the existing note were replaced once at that position.

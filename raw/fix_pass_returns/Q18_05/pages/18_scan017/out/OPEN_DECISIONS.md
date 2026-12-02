@@ -1,0 +1,4 @@
+Q18_05_18_017 — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q18_05.
+P09. The looped mark to the right of the first H lies below the raised i+p but higher than the zigzags at other H's. Set it in the lower position and leave its identity open. The repeated Z shapes have additional strokes; cancellations and retracings cannot everywhere be distinguished. The clear upper-left i+p determines the comparison of the overwritten degrees; no 2 is visible there.
+P10. Use \mathbb{1} for the deliberately doubled unit. P07_c01 shows a single upright on the same unit elsewhere; the second straight stroke in P10_c01 is distinct.
+X01. The word globalement qualifies the scope of the comparison. The first close-up of this extra row was allowed after the ordinary quota. It fixes the extent of the underline to the part beginning with b.

@@ -1,0 +1,4 @@
+P05. The opening parenthesis after the first f is heavily retraced. A crossed upright extends beyond its curve and could be a replaced f. Both the overwritten-f and the simple retracing readings are kept.
+P07. The two f subscripts are visible beyond the older submarks of R. The dark crossings leave the identity of those older marks doubtful. The projection formula would require a pullback of G inside the right tensor, and no separate pullback stands there.
+P15. The conjunction looked unlisted before the readings were opened. X01_c01 isolates it. The exact replacement interval includes it in P15, so the change is recorded there once.
+P19–P21. Page-location hints assign all three notes to the whole page. The right-hand cancellation and its condition share a textual anchor; the rotated left-hand draft has the other anchor. The printed ordinal references belong to the main text. The third candidate describes the left draft again.

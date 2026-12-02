@@ -1,0 +1,5 @@
+The margin rows are described as absent from the base, but its two margin macros already occupy these places. I kept one copy of each. The three struck lines belong to P34. The standing oblique column from “il faut” to the contracted product belongs to P35.
+I turned the saved margin pictures in memory at their original scale to distinguish their baselines from those of the main text. This used the existing picture boxes and preserved their full extent.
+P14 continues at the left of the next line. Its f and accent belong to the horizontal text and a stroke of the slanting marginal note passes through the closing parenthesis.
+P31 places a primed G above an insertion mark. It reuses the notation from scan 4 for a different subgroup. I retained it and recorded the change of meaning in the flags.
+P35 has a correction just before “position”. The raised writing accounts for “la trans”, the baseline for “position”. The sign after the definition of the common orientation, part of the struck wording and one small subscript remain uncertain.

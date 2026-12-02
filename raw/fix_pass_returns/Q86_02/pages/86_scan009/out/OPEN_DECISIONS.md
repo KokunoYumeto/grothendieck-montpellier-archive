@@ -1,0 +1,6 @@
+none
+
+P01 and P03 are token boundaries inside the TikZ code for the upper-left sketch. The alternatives import a subscript and prose from elsewhere. I kept the code drawing the visible junction and oval. A tiny stroke near the upper junction touches the heavy edge; it does not yield a complete additional label.
+At P05 the vertical equivalences have a wavy stroke to the left of the straight one. I used the packet's existing rotatebox convention, turned through 90 degrees. The lower horizontal sign has the form of an equivalence; the rightward correspondence of the lower element labels is inferred from the boxed map above.
+The independent reading of P44 used a,b for the two sets. The enlarged loop with its long central descender and the clearer table forms support σ,φ here. The tall extra sign before the square bracket has the shape of a closing brace but no matching opening brace. Its identity stays open. At P49 the original leader connects the enclosed second row to the lower membership annotation. Struck material still covered after the one look retains the packet's doubts.
+At P23 and P24 the label texts alone disagree with the C₂ incidences. The upper letter in C₁ is overwritten, while the lower one has a crossed upright. The individual π labels, read independently in both figures, distinguish the two intended positions.

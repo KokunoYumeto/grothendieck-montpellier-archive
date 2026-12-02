@@ -1,0 +1,3 @@
+P19 and P24. The listed spans include text inside existing underline or spacing commands. I retained the word and the spacing argument that reproduce the two underlines and the position of the degree label.
+P32–P33. The base prints R twice in adjacent math regions for a single manuscript R. I kept R_i in the first region and set the parallel strokes above D in the second with the standard LaTeX command \substack.
+P39. The terminal continuous line could be a further map or an ellipsis. It has the length and undulation of the ellipsis inside D on this page and no further trailing dots. I transcribed one ellipsis.

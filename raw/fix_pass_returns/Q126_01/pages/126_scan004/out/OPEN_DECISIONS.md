@@ -1,0 +1,2 @@
+The marginal mark at remark 2 is a straight vertical rule. A question mark adds a hook and dot that the close-up lacks. The standard LaTeX \rule inside \margin records the mark, with its height approximated from the lines it spans.
+The small isolated mark beneath « basses dimensions » has a loop and an upturned end; its function and identity are open. It is separate from the vertical rule beside remark 2.

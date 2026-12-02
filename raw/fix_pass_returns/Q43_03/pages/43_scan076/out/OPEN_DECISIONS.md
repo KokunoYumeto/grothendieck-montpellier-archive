@@ -1,0 +1,1 @@
+X01 is the ending of the first projectif. Its last strokes run short beside the underline, unlike the long terminal f in the second projectif. They do not establish an additional v and e strongly enough for an extra correction. The underlining following the word is decided in P02.

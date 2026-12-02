@@ -1,0 +1,3 @@
+P02 and P12. The line under Pf passes through the lower loop of f and serves as its crossbar. Scan 16 P17 has a second stroke below the completed f. I transcribed an underline in the latter case only. The P of the reconstruction index has a plain angular bowl, unlike the curving return in its functor heading.
+P11. A detached dot precedes a separate colon. I kept it as a point because it has no upward prime stroke.
+The lines between G05 and G06 were checked on the page overview. X01 enlarges the identification of Φ in this interval and confirmed the existing text, so no extra replacement is needed.

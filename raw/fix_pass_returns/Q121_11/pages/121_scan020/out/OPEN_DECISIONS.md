@@ -1,0 +1,2 @@
+P02, P03 and P04. The raised P in P02 and the larger P on the baseline in P04 both have a bowl extending left of the stem and a hooked top right. Neither shows a second independent angular stem to distinguish a Fraktur P. Each has a separate underline and a lower X. The scribbling at P03 conceals the underlying letter, so we keep the doubt there.
+P14. The cancelled question begins with a curved stroke. After the question mark there is no corresponding closing stroke. We keep the parenthesis after the label e only.

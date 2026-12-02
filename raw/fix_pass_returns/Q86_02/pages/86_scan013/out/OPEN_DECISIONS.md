@@ -1,0 +1,6 @@
+none
+
+The group capital has a second stroke joining the left arc to the foot at all three occurrences. The G in Géom. has the same outline without that stroke. P06 has a shorter enclosed loop, while P01 and P10 show the inner diagonal distinctly. I transcribed the doubled G as \mathbb G throughout this page. It matches the preferred form on scan 12 P24. The symmetry-group S on scan 8 P11 has an inward horizontal curl instead of the left diagonal.
+The rank signs Φ₀,Φ₁,Φ₂ have a closed bowl, a central vertical and a horizontal foot. The isolated poset name at scan 11 P06 has an open left bowl and a separate small loop at the upper right, which is why that earlier reading stays open.
+X01_c01 shows the end of Cela and the final R together. The extra row corrects the accent; the flag records the separate mathematical difficulty at the R on the following line. The unmistakable R and full stop stay in the page.
+The packet calls for the checkpoint script in the final feedback call and also forbids checkpoints at any time other than a 45-minute interval. The script always writes a ZIP when called. The timed rule governs: the final call checks elapsed time and runs the checkpoint script only if an interval has fallen due.

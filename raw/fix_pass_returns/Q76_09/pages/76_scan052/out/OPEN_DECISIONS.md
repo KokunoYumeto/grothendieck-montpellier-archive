@@ -1,0 +1,2 @@
+The product at P09 has no inked parentheses around n−1. A TeX space after the multiplication command keeps n a separate letter, and preserves the written marks. The descending-product interpretation is tested in MATH.md.
+For the two additions above drapeau(x) the small initial stroke has no ascender. Their common form rep. is used at both sites. The large overdrawn name at P02 retains a doubt about its earlier layer.

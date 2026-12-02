@@ -1,0 +1,3 @@
+The whole-page locator for P17 could describe the speck at the descent triangle or the bracketed prose on the right. The blind P07 observation already included the prose on P07_c02. Once the readings identified P17, I assigned that original observation to P17 and used P17_c02 to judge the difficult noun. P17_c01 instead documents the doubtful label in P03.
+Some lettered diagram readings include a second copy of neighbouring material. I kept each drawing and the marginal note once, in the space occupied by its own ink.
+The crossed diagram combines an enclosing curve and a separate wavy stroke through the objects. I used the existing TikZ drawing convention for both, preserving the visible labels beneath them.

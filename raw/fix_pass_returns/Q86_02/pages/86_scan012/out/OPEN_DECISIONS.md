@@ -1,0 +1,6 @@
+none
+
+The broad G02 location contains two different diagrams. The independent readings for P04 and P05 were initially entered in geometric reading order. After the released coordinates identified the anchors, I reattached the original observations to their proper rows. P04 uses P05_c01 and P05_c02 plus its own close-up of the cancellation. P05 uses P04_c01.
+P01's cancellation traverses the old sketch. The final TikZ keeps its cancelled labels and traces the zigzag across the branches. Spaces after the commands for inclusion and multiplication separate them from the following S and F in P01 and P04.
+P24 is the only instance on this page of the disputed group capital. The lower-case σ generators in G05 and the ordinary S in the product in G02 have no second left stroke. Compared with scan 8 P11, the scan 12 name has a closed left compartment and an open, scalloped lower stroke; the symmetry-group S on scan 8 has an inward horizontal curl and an angular upper terminal. The doubled G is certain as a letter, while its typographical rendering remains open.
+The narrow suffix on the abbreviation for point in G03 may incorporate a plural ending. No independent correction to that abbreviation was made.

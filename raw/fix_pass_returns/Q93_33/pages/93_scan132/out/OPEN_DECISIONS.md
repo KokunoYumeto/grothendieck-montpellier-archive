@@ -1,0 +1,6 @@
+P16. The scratched connector is the only part of the parenthetical first expression visibly crossed. Its small argument could be x or a compressed X. Compare the larger X in the second argument. The raised df over the equals sign and the wave above X are separate marks.
+P24. The short word after iso carries the force of an equivalence. Its last two loops resemble a pair of f's. Preserve both written forms.
+P32. The only right parenthesis closes the parenthetical phrase opened before en supposant. The tuple has no second visible pair.
+P37. The clearer raised words terminate at des. The next baseline disques is outside the insertion. Keep the uncertain earlier wording under the cancellation.
+P40. The source has a low cross beside P and further ink at the bracket foot. The upper stroke on the overwritten P could be a 1 or a retracing. An empty alternative expresses the latter.
+P41–P43. Two marginal notes occupy the page. Match the upper, crossed NB to P41 and the continuous lower OK note to P42. P43 offers the upper NB again and takes the empty reading. For the sloping lower note, turn its already inspected crops at native scale for reading direction. No further scan area is introduced.

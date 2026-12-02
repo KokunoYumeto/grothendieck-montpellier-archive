@@ -1,0 +1,4 @@
+The right trim removes the ends of donné, aussi, associe and the second point index. Their visible portions and grammatical or mathematical completions are recorded separately.
+P16 is a layout-only variant. I kept the grouping commands because the label is at the far left of the line.
+The o-shaped sorts have distinct uses. The raised complete letter on B in G03 names the opposite category. The low rings on Z and s in G07–G08 index the first of two fibres. The s index is a complete lowercase-sized ring, and the Z index in the boundary formula is broken. I retained the visible o shape or its local ambiguity.
+In P26 the text says cobordant au dessus de X. The displayed map immediately following is over the product. I preserved both statements, since the argument proceeds with that stronger data.

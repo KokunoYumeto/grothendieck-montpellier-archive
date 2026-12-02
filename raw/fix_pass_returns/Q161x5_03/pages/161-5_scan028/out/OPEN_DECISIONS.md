@@ -1,0 +1,4 @@
+P01. The ink continues beyond the final 1 of the extension. The last line has no distinct arrowhead and the small ring admits a circle or a zero. The diagram keeps the line and marks the ring open. The separate parenthesized label remains at the right.
+P11/P12. The revision reuses the initial L and changes the subject to a singular noun. The following plural verb is still legible and has its own flag.
+P16. The text returns to the left margin, with the 1 below « est coh. à ». The existing drawing records the nearby long pen stroke. Its shape is preserved and the small numeral is read with the interlinear clause.
+P19. The argument here lacks both the broad left return of S elsewhere and the square foot of L in the equality below. Both readings are retained, with S first on mathematical grounds.

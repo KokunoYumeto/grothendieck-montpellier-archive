@@ -2,7 +2,7 @@
 
 Model and effort: GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run P84_03_84_015
 
-Page: cote 84, scan 15. Written by tools/done.py from out/progress.log, 2026-12-01 18:44:41 UTC.
+Page: cote 84, scan 15. Written by tools/done.py from out/progress.log, 2026-12-02 08:43:25 UTC.
 
 ## Pictures
 
@@ -11,7 +11,7 @@ Page: cote 84, scan 15. Written by tools/done.py from out/progress.log, 2026-12-
 | given | page.jpg |
 | step 1, cut by places.py | 27 place pictures, 0 `_his` pictures |
 | step 2, cut with crop.py | 22 |
-| steps 3 and 4, cut with crop.py | 5 |
+| steps 3 and 4, cut with crop.py | 7 |
 | crops refused (the page's crops used up) | 0 |
 
 ## Places
@@ -74,4 +74,14 @@ Flags (out/flags.tsv): 1.
 2026-12-01 18:42:47 UTC  CROP  P30 P30_c03.jpg scan_box=35,2000,119,2083 size=700x692 on=G04
 2026-12-01 18:44:41 UTC  APPLY  places=27 changed=12 page_sha256=9c8525618f6a5475e9454a01411533016ced140a9ae442a037992f177e15180c answers_sha256=1ee011275ad41c3da83c332087eacc9ac831bd38846a86c2fe5e0b217d6c44e1 unknown_commands=0
 2026-12-01 18:44:41 UTC  DONE  all conditions hold
+2026-12-02 08:12:01 UTC  DONE  all conditions hold
+2026-12-02 08:16:36 UTC  APPLY  places=27 changed=12 page_sha256=9c8525618f6a5475e9454a01411533016ced140a9ae442a037992f177e15180c answers_sha256=1ee011275ad41c3da83c332087eacc9ac831bd38846a86c2fe5e0b217d6c44e1 unknown_commands=0
+2026-12-02 08:16:36 UTC  DONE  all conditions hold
+2026-12-02 08:38:59 UTC  DONE  all conditions hold
+2026-12-02 08:40:59 UTC  CROP  X02 X02_c01.jpg scan_box=595,1935,1142,2032 size=700x124 on=G04
+2026-12-02 08:40:59 UTC  CROP  X03 X03_c01.jpg scan_box=1287,1892,1503,1953 size=700x198 on=G04
+2026-12-02 08:41:41 UTC  APPLY  places=27 changed=12 page_sha256=9c8525618f6a5475e9454a01411533016ced140a9ae442a037992f177e15180c answers_sha256=9db829eb5b16008bd951c1110acc641362cd9f6c1d1a4bec74dcbca80641185e unknown_commands=0
+2026-12-02 08:41:42 UTC  DONE  all conditions hold
+2026-12-02 08:41:43 UTC  DONE  all conditions hold
+2026-12-02 08:43:25 UTC  DONE  all conditions hold
 ```

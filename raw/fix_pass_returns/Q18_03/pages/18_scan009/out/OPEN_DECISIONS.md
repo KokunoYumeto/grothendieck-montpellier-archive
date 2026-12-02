@@ -1,0 +1,3 @@
+P03. The place covers only the inserted word. One insertion leader was encoded as a second pair of parentheses in adjacent text. The two extra rows restore the extent of the insertion mark, preserving the outer parenthesis of the prose. The tie after Tate preserves word separation at the macro boundary.
+P05 and P08. Use the standard overline on a roman m for the handwritten abbreviation. Its full French reading is « même ».
+P09 covers only the comma after E. The row preserves this punctuation once. P15 tests whether the interlinear correction at P07 occurs a second time in a margin. It occurs only at P07.

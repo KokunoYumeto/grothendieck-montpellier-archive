@@ -1,0 +1,3 @@
+# Open decisions
+
+P01. The printed locator ends before the reference. I used the page overview to locate it, then read the digit with its comma on a tight crop. Its nearly straight stem weakens my first reading 2; the shallow inward turn leaves 3 possible beside 1. P18. The distinction between one and two i strokes survives the crossing; the right parenthesis does not. P31. The compact mid-margin sign and a separate faint pair below the final line are in different positions. Only the mid-margin sign fits the note alongside the implication. The lower traces do not establish another standing formula.

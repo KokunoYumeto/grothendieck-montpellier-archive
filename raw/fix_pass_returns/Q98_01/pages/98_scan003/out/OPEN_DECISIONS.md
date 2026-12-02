@@ -1,0 +1,4 @@
+The twice-underlined Normes at upper right serves as the heading. P01 actually replaces the inside of that heading, although its locator led to the blank before A. P19 points to the same ink. Retain the heading once at P01 and add no second marginal copy.
+At P10 and P11 one proposed span contains both the cancelled tensor and the succeeding wedge. Give each sign to its own base span. Likewise keep the lower sketches in their separate diagram environments when a proposed reading joins them.
+P04 and P14 retain doubt only on the obscured character. The dark overstroke makes a more specific reconstruction unsafe. P05 uses \xleftarrow{\sim} for the separately visible wave over the left arrow.
+At P18 the short stroke and dot beside the upward arrow are compatible with i. Keep the doubt there. The final opening parenthesis is unpaired on the sheet.

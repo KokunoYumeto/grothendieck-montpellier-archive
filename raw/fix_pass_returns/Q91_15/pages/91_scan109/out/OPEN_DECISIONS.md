@@ -1,0 +1,4 @@
+P14 replaces the inner doubt inside the existing underline. The inner \uuline requests both strokes visible below tte. The outer \uline shares the upper rule in the supplied LuaLaTeX preamble. The expanded list syntax in one alternative would repeat the previous insertion.
+P20 and P21 split the baseline on either side of U⊂X. The long leader attaches before U, so the insertion is placed there exactly once.
+At P19 the boundary of the marginal enclosure intersects the main line. The obscured material is left doubtful; the visibly cancelled last group is recorded separately.
+P32 and P33 are separate notes. The former is a diagonally struck corollary with an arrow; the latter is the enclosure of hypotheses for the marginal proof. The cancelled outer paragraph at P01 already has its outer deletion in the base.

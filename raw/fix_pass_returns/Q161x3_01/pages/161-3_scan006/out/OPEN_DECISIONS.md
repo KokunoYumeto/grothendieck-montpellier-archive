@@ -1,0 +1,5 @@
+P07. The mark above C has a rising left part and a flattened right part; the two Cs on the next line also carry flattened waves. The scan 4 P16 mark runs level with a blunt end. I preserved that bar there and read the abbreviated sheaf mark here.
+P08 and P11. The blue-black blot crosses several lines with an irregular common edge. Only the visible beginnings and ends support reconstructions beneath it; I did not transcribe the blot as a deletion.
+P33. I used \overline{\mathrm m} within the existing math delimiters to retain the written abbreviation for même.
+
+X04. The first projection is the full display line; its entire text also begins the longer display at P34. The original apply.py rejected that prefix. No unique single-line base substring contains this change. To preserve both exact locations and a single TSV row, before and after encode the following physical newline as literal backslash-n before the closing display delimiter. For this row only, decode that sequence to a newline on input to apply.py. The resulting exact multiline span must occur once; the usual uniqueness and overlap checks still apply.

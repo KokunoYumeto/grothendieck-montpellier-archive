@@ -1,0 +1,4 @@
+P06 and P07. The two strokes could be printed as an equals sign or as the author's shorthand. In both phrases the low stroke hooks back on itself under a shorter bar. We transcribe the abbreviation as $\overline{\mathrm m}$, following CS09.
+P11. The underline starts among the l's of feuilles and ends within connexes. Both words are marked. The transcription retains the phrase-level underline, with its endpoints described in the answer.
+P12 and X01. In régulières the stroke returns left from the bowl of g without a pen lift, as in grande. Only the section number has a separate underline. The long, lighter stroke under the whole title is the insertion leader.
+P17. The stroke inside the enclosure is certainly present. Its heavy B-shaped outline covers lighter strokes; the order of those strokes does not resolve a separate original letter. We retain the B/S doubt.

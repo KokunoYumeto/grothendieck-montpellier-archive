@@ -1,0 +1,3 @@
+P14. Its comparison span ends at the apostrophe in qu'à; the à lies outside. I used an explicit TeX space group after grâce to preserve the word boundary.
+P23. The two options differ in the position of une. The extra-site close-up X01 tests the preceding article and supports keeping it as written. There is no correction to enter in extra.tsv there. The second P23 close-up ends at c'est, before the baseline resumes with relation. I flagged the resulting French.
+The packet asks for the checkpoint script in the final feedback call and also forbids checkpoints away from 45-minute boundaries. I treated the specified time interval as controlling checkpoint creation. The final archive includes the complete records and feedback.

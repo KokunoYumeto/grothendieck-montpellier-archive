@@ -1,0 +1,5 @@
+In P01 and P10 the indexed letter has the same inward return seen at scan 18, P09 and P20. At P10 a heavy correction touches the foot beside the index. The shape does not separate Fraktur S from G in this use. The interpretation by permutations favors S here, so both remain, S first. The ordinary S in the two SOB labels has a different two-turn stroke.
+The note under the left branch, the hatched box, and the final boxed formula occupy different parts of the sheet. I retained each once where it is written. The thin leaders in P01 show their connections.
+In P02 the crossed adjective starts a new line beneath the Teichmüller phrase, with spéciaux below it and the product to its right. I placed the correction at that point. The contracted name of the combinatorial structure remains open where the inner tall stroke is unclear.
+P21 is written directly above the top edge of the final frame. I kept alternative readings of the same cluster because the page does not show two separable complete words there.
+At P24 a distinct 1- stands at the right edge before the final qualified adjective; its position is independent of the doubtful beginning of the preceding compound.

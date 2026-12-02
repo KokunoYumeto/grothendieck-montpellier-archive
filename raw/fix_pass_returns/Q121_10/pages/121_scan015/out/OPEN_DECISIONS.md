@@ -1,0 +1,3 @@
+P09. The initial capital combines the two horizontals and diagonal of Z with the other diagonal of X. A single prime survives both letters. The later complement and restriction determine the reading order. The deleted-letter macro records the overwritten Z.
+P24. The closest pictures confirm a positive intersection of these sets. The counterexample and the corrected assertion with relative complements are recorded in CHECK_EVENTS.tsv; the passage keeps the wording of the ink.
+P28. The insertion leader and the short bar over U are separate strokes. The family index at the physical lower edge is retained with a doubt mark.

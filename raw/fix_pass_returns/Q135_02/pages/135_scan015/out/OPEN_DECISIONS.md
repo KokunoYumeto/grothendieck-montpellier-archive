@@ -1,0 +1,3 @@
+P03 has three looped s shapes, although the usual logical abbreviation is « ssi ». I transcribed the shapes and interpreted the condition on uniqueness in MATH.md. P11 has a more compressed ending after OK.
+The two horizontal marks after « ni » in X01 are flatter than the pair in P11. Both qualify « loc. » and agree in position and spacing with the barred m on scans 12–14.
+The feedback instruction mentions both series scripts in the final call, while the checkpoint rule bars saving outside the 45-minute intervals. The final call checks elapsed work time before invoking the checkpoint writer, so a finish before the first interval produces only the final ZIP.

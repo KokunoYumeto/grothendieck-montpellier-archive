@@ -1,0 +1,2 @@
+The incidence definition straddles the sheet break. The preceding close-up P26_c01 on scan 56 reads F after the quantifier; G01 on this sheet has a terminal x after majorent. I kept each letter and recorded the mismatch under the incidence formula P02. The terminal x is outside its crop and the general allowance was spent.
+The consequence called euclidiens makes sense after choosing a group-invariant metric. The page specifies no fixed metric here. I retained the word and gave the condition in MATH.md.

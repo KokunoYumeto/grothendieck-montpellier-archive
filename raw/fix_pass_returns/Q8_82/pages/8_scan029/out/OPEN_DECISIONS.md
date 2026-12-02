@@ -1,0 +1,6 @@
+The page-wide divider passes through the short E-to-E diagram at P05. Its ends are in the margins. The transcription retains the separate divider and the diagram. The following E has its own diagonal cancellation.
+The upper diagram and its connection identity share a three-sided frame at the scan edge. The two places preserve the diagram followed by the framed formula.
+P08 and P10 contain unheaded connecting strokes. The lower F_W arrow has a separately hooked head. The short stroke at P24 thickens and turns down at its right end, and the declared type of Ψ supplies the arrow direction.
+P13 and P17 both use a vertical wave at the left of a vertical bar. The standard LaTeX command \rotatebox{90}{$\simeq$} retains their orientation. The dot on the diagonal at P13 is separate from the arrow label.
+At P16 the old low S and closing parenthesis are clear under the new endomorphism term. The partly covered initial can be a round O or an E. At P21 the preceding identity determines the later of two coincident letters.
+The attachment of the ruled-out group below F_S at P09 is unclear. It stays next to the same marginal calculation. The separate E at P12 carries a high tick, and only its own detached upper bar lies between the upright and that tick.

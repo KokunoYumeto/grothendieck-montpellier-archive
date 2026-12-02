@@ -1,0 +1,2 @@
+X01. On scan 4 the mark after « adjoint » has a slanting upper fleck and a detached lower touch. Scan 7 supplies the same grave fleck above a compressed a in « essentiellement à la donnée » (P06_c02), and the still shorter form between the two limit signs (P20_c02). This comparison settles the reading « adjoint à droite ».
+P14. Only the digits after each decimal point carry overlapping ink. The common prefixes are transcribed once. The older suffixes and the possible Y beneath X retain their doubt marks.

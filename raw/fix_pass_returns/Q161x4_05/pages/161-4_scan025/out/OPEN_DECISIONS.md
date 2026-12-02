@@ -1,0 +1,7 @@
+P22. The detached slant favours fixé. The fini further down this page has two distinct i dots. The insertion is conditional on the test category detecting radicals for the given I.
+P25. The two superposed letters have no independent cancellation line. The deletion macro records the displaced k, with the category C read as the later letter using its repetition below.
+P29. The tail of the first word and the compressed group before the colon allow more than one reading. The restriction to k alone favours the abbreviated wording.
+P38 and P39. The same location was supplied for both marginal notes. G05 supplies the ruled note on ideals. M01 supplies the slanted note on evaluation. The latter was also viewed upright by rotating its existing close-ups at unit scale.
+X01. The heavy baseline of de might be a cancellation or a retracing. No separate cancelling stroke can be followed across both letters, so the existing de is retained.
+P39. In the product the two letters run straight into the argument; the unit has no independent enclosing parentheses.
+P40. In G06 the first underline starts at the a of anneau, and the next begins inside fonctions and ends before its final s. X01 had already been used to check the possible cancellation of de. For the accepted correction the script granted P40 its own first mathematical close-up; extra.tsv cites P40_c01 so the change points to the exact evidence.

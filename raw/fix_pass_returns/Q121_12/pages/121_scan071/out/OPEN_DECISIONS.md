@@ -1,0 +1,4 @@
+P03. The darker open c is written over the loop of b; adding b) on the first line explains the change of label. I marked the earlier letter as replaced.
+P06. The two printed hook-arrow alternatives represent the same left hook and right head. The u arrow and the transition arrow in G01 provide plain-arrow comparators. I kept the original notation.
+P12. The two arches stand vertically between the images and their ambient spaces. I used the packet's tikzcd convention to retain those columns.
+P41–P43. M01 locates the long left note. G05 shows the long bottom note and a separate underlined corner note. I set each once, with the corner at P41. Reading before comparison mistook the compressed description of the family of scalar functions for a canonical insertion; the Sigma, the words following it and the arrows in M01 identify that family.

@@ -1,0 +1,3 @@
+At P26 the two candidate spans both treat leur as a separate word. The l is shared by the struck ending and the surviving article. I chose no separate word and marked the struck letters inside l'ordre at X01.
+The doubled μ in the raised equality at P23 and in the following displayed group name at P25 has the same two long parallel stems as on scan 4. I used the same bold form at all three places. The P25 close-up is the first for this correction.
+I retained the literal group names in P16, P22 and P24 and the stated summit in the lemma. The expected objects are identified in the flags and mathematical note.

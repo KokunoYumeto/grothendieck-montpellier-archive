@@ -1,0 +1,4 @@
+P13. The upper interline ends in the start of « ensembles » and the lower line resumes with « bles » after a cancellation. I kept the base doubt under the cancellation and joined the two visible parts of the word.
+P19 and X01. The apparent vertical drawing beside the example has a central notch and spans three lines. I represented the single stroke once as the left brace of the display.
+P07. The ambient letter after « fermée de » is outside the agreed formula P07. Its attempted detail landed to the right of the letter. G01 at the end of line 6 and G02 line 2 show A clearly. The flag records the mathematical issue without changing the letter.
+P01. The independent reading cell stopped at U. Its accompanying ink description explicitly records U, two bars and X. The completed formula U=X is set in the decision and the page. I kept the original observation table intact.

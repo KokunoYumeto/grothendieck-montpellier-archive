@@ -1,0 +1,3 @@
+At P23 the rapid raised glyph has several turns but no sequence of three full letters. I retained a sign-level doubt. Only P14 has the free left-to-right diagonal of the replaced X; P23 doubles the right leg of A. The underline reaches the é and stops before r.
+X01_c01 verifies the separate le before ouvert in the bracketed comment. It can introduce the cited predicate « ouvert », so the supplied wording remains.
+The close-up of the marginal abbreviation was read with the writing level. The initial letter of the note bears a mark of the same descending inclination. I used grave accents at both places.

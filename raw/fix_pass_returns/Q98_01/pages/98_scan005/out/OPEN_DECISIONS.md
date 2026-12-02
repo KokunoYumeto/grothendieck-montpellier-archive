@@ -1,0 +1,4 @@
+The locators for P08 and P09 cover both neighboring diagrams. The two independent visual observations have been reassigned to the correct rows after the alternatives identified the spans. Their wording and readings are unchanged. P09_c01 is the close-up of the square in P08, and P08_c01 shows the chain in P09.
+P07 is a diagram command in the base, at the break after the isolated G^r. Keep one diagram boundary there. A competing span covering several sketches is used only for the ink inside each assigned stretch.
+A headless connector in a diagram is drawn without a head when its direction is carried by the diagram and both ends of the ink are blunt. The norm between section groups has a bent right tip and a definite direction from its typed source to target.
+P14 retains the uncertain cancelled letter before U. The surrounding three-sided rule is already drawn separately in the base.

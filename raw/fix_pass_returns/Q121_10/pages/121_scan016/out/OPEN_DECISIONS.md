@@ -1,0 +1,3 @@
+P07. The words rare dans are both written, and the longer cancellation is independent of the inner replacement of décroissante by the indexed chain. The capital T of Toute remains after the raised Pour.
+P13 and P15. Both added capitals are open on the right, with a connection between their upper and lower arms. The left connector distinguishes them from the two separate strokes of a barred abbreviation; the second capital has a longer lower arm.
+P16. Read along the slope of the marginal hand, the word with descending f is on the d'une line, above the word dimension. The two parallel rules at the edge of (Dim) cross this note without cancelling its lines.

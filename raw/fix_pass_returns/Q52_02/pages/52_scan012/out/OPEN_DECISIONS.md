@@ -1,0 +1,4 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q52_02 — Q52_02_52_012
+P26. Deux contours sont lisibles avec un seul indice. L'arc peut orner le J, ou un C a pu remplacer J. L'épaisseur au croisement ne date pas les traits, d'où les deux lectures.
+P32 et P33. Le signe après la factorielle de P32 et celui avant la factorielle de P33 se ressemblent mais ne sont pas à la même place. Le premier est surnuméraire, le second a le rôle d'une parenthèse. L'encoche de chacun est conservée comme doute entre accolade et parenthèse.
+Calendrier de sauvegarde. La consigne de fin mentionne le script de checkpoint, mais ce script crée toujours une archive et la consigne horaire exclut toute archive anticipée. Le contrôle final n'enregistre le checkpoint que si l'échéance de 45 minutes est atteinte.

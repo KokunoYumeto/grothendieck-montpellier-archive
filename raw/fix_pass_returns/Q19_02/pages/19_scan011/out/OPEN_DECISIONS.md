@@ -1,0 +1,2 @@
+P05. Two low, nearly parallel strokes inside the second repeated φ'' argument resemble a ditto sign; a compressed X' also fits. The preceding factor and the domain identify the intended argument as X'. The text-mode double quote records the two touches without supplying an extra prime.
+P17. The generated place description says that the margin note is absent from the base, although the opened base already contains a doubt mark for it. The physical sign below (3.18) is present. Its cross-foot favours a perpendicular sign, but there is no adjoining formula to identify its use.

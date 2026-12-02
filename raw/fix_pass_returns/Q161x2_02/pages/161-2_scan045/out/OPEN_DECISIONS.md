@@ -1,0 +1,3 @@
+P05 is the interior of a tikz-cd already opened in the base text. I kept its scope, attached the algebra labels to their variables, and read the lower hooked line as pointing toward Ann. Its faint right tip alone would not settle direction.
+At P30 the identification with T(Ens) in the opposite category stands below Pro R. The canceled group and exact à g. stand under the inclusion. I attached both annotations at their positions and kept the lower marginal prose at P41.
+The long vertical line associated with P42 marks an existing main-text passage; reproducing the proposed margin text there would print the same words twice. At P36 the overlaid older letter remains uncertain.

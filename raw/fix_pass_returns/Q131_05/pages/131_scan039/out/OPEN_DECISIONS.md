@@ -1,0 +1,4 @@
+The cancelled draft is one place. P02_c01 isolates the raised mark below the horizontal cancellation. The two ordered pairs on G02 are legible, with (x,y) preceding (a,b). The remaining obscured words and the crowded superscript retain doubts.
+The lemma's point and its arrow have the same dipped entry and elongated leftward tail as y on scan 2. This spelling is used at the introduction, evaluation, specialization and arrow. The argument of F is separately read as S and flagged.
+The upper label on each projection is a two-letter abbreviation pr. P10 keeps the existing two-arrow TikZ diagram and sets the labels visible above and below it.
+The supplied crop of the slanting marginal note was also viewed turned to its writing direction at the same scale, in memory. The entire saved crop stayed in view. This identified the accent in à peu près and the two ascenders of celles without cutting a second close-up.

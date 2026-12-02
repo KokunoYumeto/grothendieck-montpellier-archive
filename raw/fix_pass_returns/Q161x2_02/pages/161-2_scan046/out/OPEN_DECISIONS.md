@@ -1,0 +1,5 @@
+I read the three packet close-ups of the sideways note at their saved size and turned them through a quarter-turn without cutting or scaling them. The continuation runs from the foot of the page towards its head. The small arrows label terms of the long intersection formula.
+P05 contains a left square stroke before the canceled words. I kept its unpaired opening because the whole phrase is crossed out.
+At P13 the quantified letter is appreciably taller and heavier than the argument of Hom immediately beside it. I retained the case difference. Both occurrences of the topos as an arrow endpoint have the same two open turns. The closed-loop sign at P08 is less conclusive.
+P48 and P50 occupy one overwrite. I placed the raised pro-object formula and the following canceled words before d'où, and removed the later occurrence introduced by the baseline reading order. Its own close-up P50_c01 shows this layout.
+X04_c01 shows a closed oval with a spur at the head of the morphism. It does not settle the existing O/sigma notation, so no additional correction was made there.

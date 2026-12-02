@@ -1,0 +1,3 @@
+In P02 and P07 the recurring letter has an upward loop followed by a low right foot. Both proposed alphabets name the same datum here. The page supplies two matching shapes but no independent alphabet key. The doubt is confined to the letter, leaving the primes in place.
+P03, P06 and P18 use the standard $\overline{\mathrm m}$ for the barred abbreviation of même. The terminal s is separate only in P18. The inserted strokes in P03 supply no second article.
+P04 retains the earlier doubtful wording beneath the cancellation after its single close-up. The descender and the terminal cross cannot be assigned more precisely.

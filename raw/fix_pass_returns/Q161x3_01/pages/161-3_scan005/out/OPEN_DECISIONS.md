@@ -1,0 +1,3 @@
+P13–P15. The first square, intervening prose and abandoned continuation share a long cancellation. I kept its scope, including the separately struck first row of the square. The following E presentation and last square stand outside it.
+P07 and P21. The compared texts use different display wrappers. I kept the existing outer aligned and tikzcd environments once, and replaced only the interiors.
+The short forms of the product sign sometimes curve at the foot of the second stem, unlike the taller initial at G01. The common cap, two stems and explicitly typed source and target identify the same product here.

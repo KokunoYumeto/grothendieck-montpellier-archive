@@ -1,0 +1,1 @@
+The partial underline at P01 starts under the interior of torseur. Only the letters above it carry the underline. In P12 the curved mark next to produit has no counterpart to the right of direct. The gloss keeps its single opening mark.

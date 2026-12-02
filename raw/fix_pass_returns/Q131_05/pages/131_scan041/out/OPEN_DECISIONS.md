@@ -1,0 +1,4 @@
+The sign after the struck y in P04 has two strokes meeting low and an upright right arm. A Latin v and a Greek nu both fit. Neither the nearby y_x nor the final ξ determines what this correction says. Both parenthesized x marks and the deletion are retained.
+The star in P03 has a distinct side spur at the dark crossing, like scan 39. P04 has a flatter, two-diagonal x on the first component and a clear four-ended x on the second. The x in the lower X of P07 has two obliques and no independent side arm. The x after recoller in G04 also has just two diagonals.
+X01 preserves the barred m itself between de and de. On scan 2 at P32 the curved stroke is above the straight stroke, the reverse order, supporting the equivalence sign there.
+The closing-call instruction mentions the checkpoint script. The timing rule allows checkpoint ZIPs only at 45-minute intervals. The closing call tests the elapsed time and saves a checkpoint only if due, then saves the final ZIP.

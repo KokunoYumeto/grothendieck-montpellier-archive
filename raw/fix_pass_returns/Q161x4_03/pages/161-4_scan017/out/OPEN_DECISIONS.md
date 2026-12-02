@@ -1,0 +1,3 @@
+P19. The word « faisceau » in the conclusion of the affine corollary is clear on P19_c02. Applying the written criterion would impose local representability on all sheaves. The noun stays as written, with the intended representability conclusion in the flag.
+The dark taper above « un foncteur » in the proposition is continuous with the first stroke of f. X01_c01 shows variable ink deposits along it, without a distinct prefix to add. The proposition has no written opposite-category exponent although the heading has one.
+P29. The marginal oval has a diagonal connector to c). Its three lines are one note. No second occurrence of « disjointes » is visible.

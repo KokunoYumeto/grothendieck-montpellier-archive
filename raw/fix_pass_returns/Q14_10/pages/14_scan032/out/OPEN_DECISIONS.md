@@ -1,0 +1,4 @@
+P02 keeps the dark X and marks the lighter overwritten peak and high stroke as a doubtful A′. P04 separates the low A′ from the longer leader to the note.
+P23 and P25 occupy overlapping lines in G04. One reading cancels a phrase after the displayed equation. The upper phrase is untouched by either horizontal cancellation and continues on the next line as la forme U(a), above a struck line. Both pieces belong after on in Car pr le voir, on. P23 contributes no separate clause before Car. P25 records the words once, with the older writing underneath. The flattened ending after not- remains open.
+The vertical strokes at P26 are an equality. The packet's aligned setting preserves the missing closing parenthesis with invisible spacing.
+The prompt requests a checkpoint in the final call and also forbids checkpoints outside the 45-minute intervals. The interval governs checkpoint creation. The final archive is saved as soon as the series is complete.

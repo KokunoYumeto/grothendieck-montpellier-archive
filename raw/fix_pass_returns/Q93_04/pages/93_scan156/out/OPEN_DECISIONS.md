@@ -1,0 +1,2 @@
+P05, P09 and neighbouring places. Some lettered readings include later formulas, cancellations or a margin note. Each stroke is transcribed once at its manuscript position. Each equation uses its own place, and the existing separate margin note is retained.
+P22. The first denominator has a crossed upright immediately after delta. Both an earlier parenthesis and an earlier v fit the covered ink. The last denominator reaches the right edge, where delta and the start of u(E') remain visible. The projection used in (38) is recorded in the mathematical note.

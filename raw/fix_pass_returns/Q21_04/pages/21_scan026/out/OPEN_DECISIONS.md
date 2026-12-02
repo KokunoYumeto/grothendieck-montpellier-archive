@@ -1,0 +1,3 @@
+# Open decisions
+
+P01. The source V has a rounder vertex than the intersection's V. Both end on an upstroke. The two U forms have an additional descending stroke and a foot. P05. I used the packet's deletion convention for the replaced A under P; its left diagonal and bar are visible without a separate cancellation line. P17. The bare subscript x may abbreviate (x), but only the latter was introduced for the category evaluated on local opens. Checkpoint timing. The final-call instruction names both series scripts; the checkpoint script always creates a ZIP. I give the explicit 45-minute-only rule precedence and run that script at finalization only if an interval is due.

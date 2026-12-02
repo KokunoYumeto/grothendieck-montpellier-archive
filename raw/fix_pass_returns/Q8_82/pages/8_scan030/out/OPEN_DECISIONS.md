@@ -1,0 +1,4 @@
+The locators for the upper figure refer chiefly to TikZ coordinates. Its top is above G01. The page overview supplied the locations for the full-scan close-ups. The node at the far right is P09, and the difference of dimensions nearer the middle is P10.
+P05, P07, P11 and P26 split drawing or spacing commands. Their choices keep the commands that place the marks actually visible. The numeric coordinates and indentation are editorial measurements.
+P15 contains the family and its braces. The class at its right and the inclusion lower down are separate at P16 and P19. P16_c01 shows that inclusion; P16_c02 shows the exponent on C.
+At P38 the shorter raised contour is compatible with n, but its first turn is thick enough to hide part of an m. The label lies beside the axis in an ambient-space drawing. Both readings are retained.

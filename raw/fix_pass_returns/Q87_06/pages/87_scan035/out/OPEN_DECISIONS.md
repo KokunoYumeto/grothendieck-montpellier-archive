@@ -1,0 +1,2 @@
+none
+P11 uses an overline over the written ms to preserve the abbreviation for « mêmes ». In P19 the little interlinear « une arête » stands between the edge in the preceding sentence and « non incidente » in the following one. There is no clear leader for those two words. Their local position is retained and the attachment remains open. In P27 a preceding curved stroke reaches the site of a possible prime. The placement cannot distinguish a separate tick there.

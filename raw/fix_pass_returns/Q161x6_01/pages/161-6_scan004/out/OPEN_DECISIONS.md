@@ -1,0 +1,3 @@
+The two margin rows have the same location prompt. I inventoried the sketch, equality note and sheet number before seeing the alternatives. Their lettered readings point to the existing insertions at P02 and P14. Each is transcribed once at its attachment.
+For P14, the crossed word shows a descending initial and two t-like uprights. I favour « pour tout » and retain the uncertainty because the crossing obscures the middle. At P16 the second cancellation leaves its Z-like outline uncertain.
+The phrase « doublement transitive » follows the decomposition by the two central signs. I retained the phrase and flagged its literal meaning for the action on frames.

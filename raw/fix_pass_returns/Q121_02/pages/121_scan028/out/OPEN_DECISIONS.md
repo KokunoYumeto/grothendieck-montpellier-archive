@@ -1,0 +1,2 @@
+P07 and P08 have the same upper marginal ink. M01 includes both parts of the diagram, with the distinct lower arrow to Prop B. Set the complete diagram at P08 and leave the duplicate P07 anchor empty.
+The request to call the checkpoint script in the final call is subject to the 45-minute interval and the instruction to save at no other time. The script always writes a ZIP when called. Check elapsed time in the final call and invoke it only if due.

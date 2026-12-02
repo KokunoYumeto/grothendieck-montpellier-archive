@@ -1,0 +1,4 @@
+Q84_10_84_180 — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q84_10
+The common bases begin below and to the right of each circled plus; I used subscripts consistently in the two definitions and the diagrams. In P01 the horizontal E bars survive beneath the A; in P06 the peaked A survives beneath E.
+The raised marks in the definitions and pairing have opposite terminals on a single shaft, as on scan 178 P19. The baseline sigmas on this page instead have a round body with a rightward roof. Scan 176 P13 has a fuller parallel return ledge and its graphic reading remains open.
+The bare second f in the expanded trace is preserved. The last row's rewritten variables were ordered using their domains; overlapping strokes at the final scalar letter leave the change open. The small curve before “en posant” has no matching closing stroke visible on this page.

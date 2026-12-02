@@ -1,0 +1,6 @@
+P06–P09. The intervals include parts of the existing drawing code. The ink is a case distinction whose two lower entries are exchanged by pen arrows. The drawing keeps both entries opposite the conditions as written and shows the correction. These arrows correct the rows rather than mapping one cohomology group into another.
+The margin IDs initially all pointed to the same whole-page picture without line anchors. Comparison with the revealed intervals identifies P29 with both upper right displays, P30 with the lower right twists, P31 with the diagonal note, and P33–P34 with the adjacent bracketed notes. The decision rows name the close-ups that show the relevant parts across those interval boundaries.
+P13. The short struck formula lies above the long sequence. P13_c02 is the single close look at the cancelled writing. The first crop at that ID shows the start of the standing sequence.
+P15. The final exceptional list has a dark cancellation. The preceding injectivity test accounts for the probable erased 1. The separate note handles i=1 when both terms vanish.
+X02. The packet preamble loads ulem. Its \uwave command records the single wavy underline under sauf.
+X03. The small word before the pairing continues the line ending in tel. The two lines already yield tel que, so there is no additional condition to insert.

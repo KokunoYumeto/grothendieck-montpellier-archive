@@ -1,0 +1,5 @@
+P14. The last letter differs visibly from its q counterpart on the same line. Its right bowl matches p, so the page keeps the slip. On the lower, unprimed display two distant pinpoints after q do not form the continuous oblique of a prime. X01_c01 verifies that agreement row P19 needs no correction.
+P18. The bar runs on to the plural s, as in scan 8 P17. The abbreviation is set with standard LaTeX \overline{\mathrm{m}}\mathrm{s}.
+P25. The two upright strokes and long middle also occur on scans 8 and 9. The clearly shorter est after qui on this page and before majoré on scan 8 distinguishes them. The longer word is etant, written without a separate acute.
+P33–P35. The coordinates conflate two notes. P34 is the oblique theorem note. P35 is the canceled, sideways lower-left word captured at P33_c01. Its saved picture was also viewed turned a quarter-turn without resampling. P33 would duplicate a note, so that slot remains empty.
+P32. The terminal after l is compressed. The first word on scan 12, conclusion, settles the agreement and permits la.

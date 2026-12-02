@@ -1,0 +1,3 @@
+The generic margin locators cover several distinct objects. The left-hand diagram is P36, the right-hand citation is P37, and the bracketed lower-right argument is P38. The blind P34 observation included the last of these. Its words are assigned only to P38. The slashed oval initially considered at P38 already has its own figure in the page.
+The adjacent locator for P14 also spans d'un and qui est. The latter is the disputed group, visible before comparison in G02 and confirmed on P14_c01.
+The small oval over the U/F gap gathers a reference and points into the note. I used the insertion convention. The tall curve at P04 likewise gathers an insertion and has no independent round brackets.

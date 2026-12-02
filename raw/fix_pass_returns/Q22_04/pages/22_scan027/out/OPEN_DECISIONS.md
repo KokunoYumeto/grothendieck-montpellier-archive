@@ -1,0 +1,5 @@
+# Open decisions
+
+P03 and P05 both have capital-height arms. The differential sentence distinguishes the first ambient k from the second K. The text retains the first written capital, with a flag. At P11 the wavy rule starts under f. I used the standard ulem command \uwave for its shape. At P21 the rule below the small writing bends down beside the qualification (x in k∩K^p). I treated it as the insertion leader and kept the accompanying drawing. At P29 the last parenthesis is visibly empty and functions as a reference to the generator in the preceding line. At P30 the two proposed readings span different kinds of material. I kept x=1cm as the scale of the existing drawing and located the pen-written N.B. at P34. The marginal first denominator at P31 has a stroke after the slash but its letters cannot be recovered. The last note uses the abandoned alpha and beta presentation.
+
+The explicit checkpoint interval governs the final packaging instruction. The 45-minute checkpoint was made under its own name while this page was in progress. A further checkpoint at completion would be due only if another full interval had elapsed.

@@ -1,0 +1,3 @@
+P12. The second source has two upright primes and a separate smaller round mark. A dot is favoured over a tiny circle. Neither a third upright prime nor a changed source category is established.
+P25. The cancelled word after ait has a descender but the close-up does not securely distinguish its remaining letters. The original possible reading is preserved and the resulting French is flagged.
+P30 and P31. The standing and cancelled attempts are on adjacent lines. Their two blind observations and close-ups were initially assigned the opposite IDs. The observations have been transposed without changing their text. The answers name the saved close-ups of the corresponding physical lines, preserving the single close-up of the cancellation.

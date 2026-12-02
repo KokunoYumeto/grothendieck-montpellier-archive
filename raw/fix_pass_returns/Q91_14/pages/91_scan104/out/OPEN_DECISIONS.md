@@ -1,0 +1,2 @@
+At P08 and P42 an alternative joins the diagonal marginal cancellation to the proposition heading. I recorded it once in the margin and kept the heading's own underline.
+P33, P38 and P40 have different strokes under T. P38 has the distinct bars of E. The doubled angular trace at P33 and the simpler foot at P40 do not justify the same determination. The prose identifies X as the intended ambient space.

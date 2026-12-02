@@ -2,7 +2,7 @@
 
 Model and effort: GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run P84_03_84_018
 
-Page: cote 84, scan 18. Written by tools/done.py from out/progress.log, 2026-12-02 08:22:43 UTC.
+Page: cote 84, scan 18. Written by tools/done.py from out/progress.log, 2026-12-02 08:43:26 UTC.
 
 ## Pictures
 
@@ -74,4 +74,7 @@ Changed without a close-up: none.
 2026-12-02 08:21:40 UTC  CROP  P14 P14_c02.jpg scan_box=709,1648,788,1724 size=700x673
 2026-12-02 08:22:43 UTC  APPLY  places=13 changed=5 page_sha256=121fdfcaad0e602a03a50710560d20a109d8fd5e480bda1782996b4d712adbe4 answers_sha256=1aa34e67950692a1fc40014674ca682500dd83854c82f32c094c83a4ab823bda unknown_commands=0
 2026-12-02 08:22:43 UTC  DONE  all conditions hold
+2026-12-02 08:38:59 UTC  DONE  all conditions hold
+2026-12-02 08:41:44 UTC  DONE  all conditions hold
+2026-12-02 08:43:26 UTC  DONE  all conditions hold
 ```

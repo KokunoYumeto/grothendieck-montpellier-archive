@@ -1,0 +1,2 @@
+P29 to P31 all point to the same lower-left band in the list. The note about relative projectivity is at the right, shown by P30_c01. The first left note is on P30_c02, and the second on P31_c02. The provisional descriptions in seen.tsv follow the visible blocks before the readings identified their alignment. Each note is set once.
+The scratch after the phrase about Ext in P21 is distinct from the marginal leader. Its underlying words remain unreadable.

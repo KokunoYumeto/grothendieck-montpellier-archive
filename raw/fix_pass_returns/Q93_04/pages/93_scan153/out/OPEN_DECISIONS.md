@@ -1,0 +1,2 @@
+P09. The capital could be described as a single J-shaped letter or as a correction. The uninterrupted dark T crosses a separate, paler S-shaped trace. The transcription records the earlier S and the final T using the packet’s convention for overlaid letters.
+P17. Neither supplied reading accounts for the intact words above the cancellation. The upper reading is recorded separately and the first reading’s uncertainties are retained beneath the striking.

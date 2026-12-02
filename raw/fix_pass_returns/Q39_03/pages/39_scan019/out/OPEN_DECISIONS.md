@@ -1,0 +1,6 @@
+P22 and P23. Each surviving N is separated from a cancelled suffix. The repeated suffixes could be n or +1; the upper occurrence on the first Z retains the clearest intersecting strokes. They are marked separately.
+P27. The quotient-ring notation needs only A with subscript zero, but a mark stands above the first A. Dot and acute remain alternatives; the wave above the central horizontal is retained as an isomorphism.
+P30. The page skeleton already encloses both numbered clauses in \deleted. The row supplies their contents, including the narrower interior cancellations, without striking the preceding i.e. a second time.
+Two independent verticals in the left margin mark the heading/hypotheses and the whole conclusion respectively. A marginal \rule with length in \baselineskip units records their line spans. These are separate from the continuous descenders of g in régulier and signifie.
+The final records check shortened P27's ink description by one word. Its first-pass reading stands as recorded before the readings were opened.
+For the packet's two timing instructions, the required final checkpoint and series validation share the first 45-minute checkpoint time, measured from the packet copy. This avoids an additional checkpoint at a page boundary.

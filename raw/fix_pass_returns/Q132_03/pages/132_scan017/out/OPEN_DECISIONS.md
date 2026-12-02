@@ -1,0 +1,4 @@
+At P01, P36, P38 and P40 the discrete quotient has an enclosing stroke returning inward along its base. The last sequence has the clearest G; none of these letters has the opposed turns of the initial S of Soit. At P24 and P32 the tilde touches the extension letter; at P39 it is detached. I kept G at each return stroke.
+At P34 the first part of the adverb and its final raised t occupy different heights. I used the standard LaTeX \textsuperscript to retain this abbreviation.
+The circled A at the top is already represented by \mspage{A}. The reference at P42 is the right end of P11, with one closing parenthesis on the scan; adding it again as a margin note would count the same strokes twice.
+At P30 the crossed beginning is followed by enough strokes for a long word. I kept the original doubt beneath the crossing and gave the two readings consistent with the surviving ascender and descender.

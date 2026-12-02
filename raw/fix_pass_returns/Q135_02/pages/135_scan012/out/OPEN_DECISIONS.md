@@ -1,0 +1,2 @@
+P10 and P24 locate the same marginal addition. The brace connects it to the end of paragraph c), so the transcription sets its six lines once, at P10. The curve at the lower right is the end of the brace; the text immediately before it is indistinct. I left the closing parenthesis unsupplied.
+In P19 the underline starts at the hyphen after the 2. Its terminal word is AUC. The word crossed in its middle remains tentative.

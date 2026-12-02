@@ -1,0 +1,2 @@
+P17. G03's first x is a small cross within the parentheses; the second left-hand X is considerably taller. The right-hand product again has small crosses. I kept those size distinctions. The last roof reaches the multiplication sign and has its peak between C and D; I read the product under it.
+P18. The curled line from the proof points to the whole lower addition. The inner leader places the caution after gauche. The last right bracket or parenthesis runs into the edge; I retained the local uncertainty. The abbreviation after de uses a bar above an m as on scan 6.

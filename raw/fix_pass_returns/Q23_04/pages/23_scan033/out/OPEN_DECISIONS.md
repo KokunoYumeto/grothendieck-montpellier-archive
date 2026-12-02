@@ -1,0 +1,4 @@
+The page has one continuous word across three printed entries at X01, P19 and P20. After the hyphen the early transverse t precedes the descending p of morphis. The dotted i and low s lead into me. I read « un S'-automorphisme de ». The apparent comma belongs to the s. X01 records the prefix and P19 and P20 record the rest.
+The generated character limits excluded the intervening space and comma, which would split that word even with three correct decisions. I extended only P19's generated application interval from the space after “-section” through the space after “couplée},”. Its lettered comparisons and the attached sources are unchanged.
+P14 has the manuscript's barred abbreviation for même after le. I give its strokes with \overline{\mathrm m}; the two connections share v.
+The margin and the foot have distinct writing: the diagram is P31 and the faint 32 is the archive sheet number already recorded at the foot.

@@ -1,0 +1,2 @@
+P43. An opening parenthesis is visible below the insertion leader. The edge cuts the last value and any closing curve. The transcription keeps the visible parenthesis and marks the dimension suggested by the parallel problem as doubtful.
+P30. The close-up settles the quotient letter J. The heavily crossed words retain the first reading’s uncertainties after the single inspection of the cancellation.

@@ -1,0 +1,3 @@
+The G01 labels (α,α′) lie below Spec Z but continue the marginal baseline after « deux générateurs ». They are set in the margin once. The lower connector has a filled body and a right hook. Containment is favoured, with a rightwards arrow still possible. The two-pen shapes under the dense strikes were retained as doubtful where their strokes could not be separated.
+
+At P22 the comparison with the uninterrupted leading stroke of 1 in P20_c01 and the detached minus in P23_c01 resolves the numeral inside the parentheses. The separate block before the coefficient is still opaque. Its mathematically consistent reading is listed first.

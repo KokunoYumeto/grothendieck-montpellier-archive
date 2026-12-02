@@ -1,0 +1,3 @@
+P01–P03 are successive parts of one cancelled trial. The enclosing line crosses the superscript at P01. At P05 the raised stroke has an additional dark inward curl, like the superscripts on scan 44. Each formula is transcribed once.
+The preamble distinguishes drawings in the figure macro from algebraic diagrams. P13 is the polygonal drawing, with six arrowed sides and the labels i and u₀(i)=i+1. Its existing TikZ drawing reproduces these marks. P27 is the separate cancelled phrase at the bottom of the sheet.
+In (28) the first short shaft and the one in P25 have square ends under their tildes. The last map of (28) has an explicit two-sided arrowhead. The different ends are preserved.

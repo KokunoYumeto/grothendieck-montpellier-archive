@@ -1,0 +1,2 @@
+P05 and P10 both have a thickened fork. At P05 the extra stroke runs down the left to the foot of the fork, as in a retraced V. At P10 a separate stroke runs out to the lower right, completing an X. The diagram needs the same Y as the vertical inclusion, and the definition mentions Y as its locus.
+P07 has two distinct lines below the cancelled synonym. One is straight and underlines the word. The other curls beneath ou and ends at the insertion point. The apparent parentheses arise from that second line.

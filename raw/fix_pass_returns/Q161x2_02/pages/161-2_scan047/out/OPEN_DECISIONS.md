@@ -1,0 +1,4 @@
+The circled numbers mark the sections. The longer strokes in section 20 also cancel its paragraphs. I preserved earlier local erasures inside the outer deletion, including those in the last pair of X subscripts.
+For the parf/perf abbreviation I compared each low vowel with parfait and parfaits in the running text. The compressed forms vary in width, and the reading parf also depends on those comparison words.
+In P35 the c∈C on the following baseline belongs under the coproduct. It is not a second condition after et. The thick e before the equivalence has its own lowered topos letter. Some ink at the restriction to U_c remains unresolved.
+For series finalization, the instruction to save checkpoints only at 45-minute intervals determines the timing. A final ZIP between checkpoints is packaged without an extra off-schedule checkpoint.

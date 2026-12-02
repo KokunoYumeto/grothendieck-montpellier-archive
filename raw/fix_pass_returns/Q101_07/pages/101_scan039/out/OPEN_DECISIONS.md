@@ -1,0 +1,1 @@
+P15 and the singular sign before corang are written with a short bar above the lower stroke. The plural has a pronounced entry hook and a separate s. The singular lower stroke is flatter. Both are set as barred m, retaining the plural s.

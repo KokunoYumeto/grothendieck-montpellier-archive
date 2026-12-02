@@ -1,0 +1,1 @@
+P26. Trois groupes biffés se superposent à droite de « à bord ». Leur ordre chronologique est incertain. La transcription les range du bas vers le haut, où le papier conserve leurs étages. Le second gros plan de cette longue place porte uniquement sur « déduit », à la ligne suivante, pour en vérifier l'accord.

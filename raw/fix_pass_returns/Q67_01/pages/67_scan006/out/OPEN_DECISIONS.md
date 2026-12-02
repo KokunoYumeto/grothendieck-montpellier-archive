@@ -1,0 +1,4 @@
+Le bloc principal est retourné sur la feuille et les formules marginales sont obliques. Les images du paquet ont été lues à leur taille enregistrée, puis orientées en mémoire à la même échelle pour suivre les traits. Les coordonnées de chaque gros plan restent celles du fichier du paquet.
+P01 et P03. Le rapprochement automatique met en regard un morceau de coordonnée TikZ et une formule écrite ailleurs. Conserver la coordonnée préserve le dessin. Les formules disposent de leurs propres places P06 et P07.
+P02. Le K tildé indicé se trouve sous la formule, décalé à gauche. Deux lignes restituent sa place sans en faire une borne de somme.
+P09. Sous l'intégrale centrale, un court trait horizontal rappelle l'expression radicale de la ligne précédente. La formule transcrite garde le trait et la vérification porte sur son interprétation.

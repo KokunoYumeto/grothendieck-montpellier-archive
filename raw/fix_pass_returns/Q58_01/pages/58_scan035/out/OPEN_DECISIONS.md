@@ -1,0 +1,6 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q58_01, Q58_01_58_035.
+The P04 reference is much more heavily overwritten than the enclosed mark at Q58_01_58_033 P07. The upper-right dot is detached from the body and has no separate i stem that can be isolated. A superscript dot records the touch without supplying a letter.
+The diagram has clear unprimed α and β in its first two columns and definite raised ticks in the fourth and fifth. Both L arrows also carry a separate curled sign. The tiny tips of the horizontal arrows vary in weight, as in the restriction maps on scan 33.
+At P20 one can distinguish the low alpha shape from a long intersecting upright. The final prime is independent of both. The five-column argument identifies α′ as the standing map; the earlier letter remains tentative.
+The initial ring of the short exact sequence has a hollow centre and touches the shaft of the arrow to F. X02 tested the other repeated form, hom or homom. One tall h and one short group follow the apostrophe. There is no second om or terminal point, so hom stands.
+The longer cancellations at P18 obscure the syntax. I retained the visible reference a) above the ruling and the text that can be distinguished beneath each stroke.

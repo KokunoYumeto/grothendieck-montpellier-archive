@@ -1,0 +1,1 @@
+The locator describes P15 as a missing margin note, although base.tex already contains all three explanations. Each is aligned with one box on G03. P13 retains the equations and P15 retains the explanations once. The overwritten form at « définie par » has the loop of ω. The separate striking before Fil remains doubtful.

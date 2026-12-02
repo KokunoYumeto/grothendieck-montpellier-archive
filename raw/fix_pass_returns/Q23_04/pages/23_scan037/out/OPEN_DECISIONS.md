@@ -1,0 +1,4 @@
+P13 is the note to the right of the field diagram, visible in the close-up P09_c02. Before the readings were unsealed, P13_c01 had been aimed at the crossed question already represented by P05. The decision uses the close-up of the actual note, cited in its row.
+X01_c01 verifies plat in the unlisted clause following P05 for flags.tsv. The subsequent X02_c01 verifies the unlisted differential. The latter is the first actual replacement in extra.tsv, which apply.py numbers X01. Its row explicitly names X02_c01.
+The attached preamble has no command \deltaf. A control-word delimiter in the extra row restores the two mathematical symbols visible in the ink.
+For P02 the pen runs once under fini and twice under nul. The outer line enclosing P11 has a leader to the table and does not continue either underline. The lower curved double shaft of P09 has one head at the algebraic-element label.

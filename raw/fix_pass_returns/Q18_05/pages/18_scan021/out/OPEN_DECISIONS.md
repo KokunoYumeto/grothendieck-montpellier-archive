@@ -1,0 +1,5 @@
+Q18_05_18_021 — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q18_05.
+P01. The upper-left arrow has an independent small mark with a double bend and no separated dot. Preserve the alternatives ? and a vertical wave. In P01_c02 the low index is more heavily canceled than the comparable zigzags on scan 17. The last part of the underlying letter is obscured.
+P07/P08. The printed span for P08 begins inside the underline macro. To put the start of the stroke beneath n in transforme without changing the word, the adjacent unlisted span supplies tra before the opening brace and P08 continues with nsforme pas. X02 shows the negation and prefix together. P07 likewise starts its first rule within image.
+P11/P12. The factor in the sentence has no fraction bar. The tiny following qualifier is present but unresolved; do not use the reciprocal in the diagrams to rewrite the prose.
+Timing of the last call. The feedback instruction mentions both series scripts, while the checkpoint rule explicitly forbids off-schedule saves. Run the checkpoint script only at a 45-minute boundary. If the series finishes before the first boundary, deliver the final archive alone.

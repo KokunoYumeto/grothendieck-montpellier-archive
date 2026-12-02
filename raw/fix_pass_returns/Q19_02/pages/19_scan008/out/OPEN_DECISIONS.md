@@ -1,0 +1,4 @@
+P01. The outline includes the equation number on the writing line. It could enclose a later addition, but no interlinear text or separate insertion point identifies one. The transcription retains the base's frame notation.
+P08. P08_c02 shows a dark point apart from both the i and its dot, immediately before the argument. A middle dot records the pen touch in the application without assigning it a multiplication law.
+P09 and P12. The two formulas carry (3.6). P12_c02 shows a complete 6. References in the checks distinguish the definition from the product comparison without renumbering.
+P14 and P15. A superposed j and k, or j and i, can be represented by the surviving index alone or by the change of index. The lower j-loops remain visible. The deletion macro records the earlier letter in each superposition and does not imply a separate cancellation stroke.

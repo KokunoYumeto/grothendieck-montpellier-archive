@@ -1,0 +1,4 @@
+P02, P06 and P08 do not show identical corrections. At P02 several angular strokes cover the exponent alone. At P06 the old P and the exponent both have extra strokes and another P stands below. At P08 a narrower high upright and a side stroke remain without the first example's hatching. The last cancellation is left open.
+P03's span starts at the dot immediately after non. The dot and a space are retained before sing. to avoid fusing the two abbreviations.
+At P25 the first close-up treats the struck letter. The second isolates the standing mathematical description of c, which calls it the normal sheaf.
+The marginal diagram is already transcribed with its left-pointing arrow. It is preserved and flagged at P27. The separate rightward strokes in the projection and zero-section formulas have small but distinct terminal turns.

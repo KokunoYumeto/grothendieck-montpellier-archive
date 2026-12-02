@@ -1,0 +1,3 @@
+P23 and X01. The comparison span lies inside an existing underline. To set its visible extent without moving the correction to another word, X01 puts E before the unique underline opener and P23 sets the remaining letters. Together the rows spell Exemples.
+P34 and P38. The first hatted X is raised between lines; its two crossing strokes lack the inward middle arm of the later hatted X in the section–projection pair. G04 shows that extra arm twice on the uncompleted scheme. The later letter's exact ornamental alphabet remains open.
+P38. The cancelled word on the main line is separate from the inserted clause above. Its reading stays doubtful.

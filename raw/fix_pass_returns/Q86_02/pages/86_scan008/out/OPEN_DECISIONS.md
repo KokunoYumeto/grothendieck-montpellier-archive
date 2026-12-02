@@ -1,0 +1,4 @@
+none
+
+The blind locator named TikZ anchors L, R, J, K and M without displaying their coordinates. The initial observations P03–P07 followed upper left, upper right, lower left, lower right, bottom. Only the released coordinate definitions fixed their row order as lower left, lower right, bottom, upper right, upper left. The original observations and independent readings are attached to the corresponding rows without textual changes. The crop filenames retain the original order and each answer cites the image of its actual vertex.
+P13's locator pointed at the end of the lower drawing. The badge could be read from page.jpg, while G03 showed only an edge. Once the readings revealed the full extent, I compared the whole construction and its labels on page.jpg and P13_c02–c04, and retained the drawn version.

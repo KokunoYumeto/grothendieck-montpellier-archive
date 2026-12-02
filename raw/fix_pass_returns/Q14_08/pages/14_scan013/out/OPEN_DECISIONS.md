@@ -1,0 +1,3 @@
+At P06 the dark patch immediately follows the dotted stem. It may hide part of that sign or an erased adjoining mark. No second letter is independently legible, so the transcription preserves the choice of i or j and the observation records the patch.
+At P19 the first coordinate is a short dark upright with a thick foot and no separate raised stroke. It could resemble a zero, but zero cannot be a coordinate in the multiplicative group. The upright admits 1. The rest of the cancelled reduction remains partly open.
+P17 has two crossed t strokes and an accented ending, although the preceding paragraph concerns polarisation. The different word positivité is retained in the inheritance statement.

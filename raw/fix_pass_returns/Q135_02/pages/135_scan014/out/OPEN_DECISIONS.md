@@ -1,0 +1,2 @@
+P07 and P11 both omit the prime on the target sigma, although the initial triple and P23 have it. I retained each occurrence on its own strokes. P11 has a weaker head than P07, and the map's direction decides it.
+The upper phrase of P24 has an opening curve. The following curve is the baseline comma before « cas ». Scan 15 begins « auquel on se ramène) », completing the example. The curved initial and the attached small loop in « cas » differ from the separate o-dot and n-dash in the two occurrences of « on » on the next line.

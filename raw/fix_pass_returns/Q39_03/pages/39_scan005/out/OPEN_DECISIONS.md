@@ -1,0 +1,2 @@
+P22 and P23 were both located only as page.jpg. The left-margin title belongs to P22 (P22_c02). The text below the tangent-bundle diagram belongs to P23 (P23_c02). The underlined time-axis label is already present in P02.
+P04. The choice includes the baseline conjunction et. It is typeset within the existing math delimiters with \text, while the oblique lettering at its left stays with the margin note.

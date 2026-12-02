@@ -1,0 +1,1 @@
+For a formula containing both legible amendments and an obscured cancellation, I kept uncertainty local to the obscured strokes. In (3.6) the raised insertion, the independent tilde over C and the folio’s sequence of equation numbers give a composite reading. In the final line the two separated strokes below and through « des » are both transcribed.

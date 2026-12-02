@@ -1,0 +1,4 @@
+P12/P13. The alternatives attach the same interlinear condition at different points. The two leaders on G02 meet the text immediately after the dihedral covering and before the polygons. P12 carries it once; P13 suppresses the displaced copy. The multiple emphasis strokes under si are represented by \uuline.
+P15 and extra X02. The base divides one manuscript word between an undisputed prefix and a disputed ending. P15 sets principaux and X02 removes the duplicated prefix.
+P37/P38. The oblique lines run across the presumed margin-block boundary. Keep the struck lines with the cyclotomic condition, and the quoted «polygône régulier» with the weaker definition that follows it.
+P07. The blue cross-outs largely obscure the superseded formulas. Retain the first reading's doubts there; the literal even-parity branch is flagged separately.

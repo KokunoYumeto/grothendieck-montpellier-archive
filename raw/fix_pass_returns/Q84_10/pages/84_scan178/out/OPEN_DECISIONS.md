@@ -1,0 +1,5 @@
+Q84_10_84_178 — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q84_10
+P02 spans the first diagram and the command opening the second. Both diagram commands are retained; the intervening editorial position comment is omitted so a one-line answer does not comment out the second diagram.
+The signs after “qui donne” and before the crossed “chose pour” can stand for repetition. The first is nearly parallel, with a bend at its right end (X01_c01); an expansion outside the listed span was not clear enough for an extra row. The second has a distinctly waved lower stroke under the straight one and is recorded as a barred m.
+The exponent at P19 has one long shaft and two opposite terminals, unlike the two extended ledges at scan 176 P13. The small central nub on the sign between the f's permits a plus, selected by the trace identity. Only T and its argument are visible; G01 has a distinct r in the trace arrow.
+The dense low mark at P21 is retained. It has no hollow center like the tensor subscript at P17. The last two graphic fragments have no sufficient context to settle their readings.

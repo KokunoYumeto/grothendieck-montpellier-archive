@@ -1,0 +1,1 @@
+The second line of the proof contains material assigned to several lists by one candidate. I kept the proof, the displayed bound and the margin in the separate positions the ink gives them. In P10, the crowded first x can be read as two overwritten letters or as one reinforced letter. Its heavy strokes share a single indexed position and bar, so I recorded a single barred x.

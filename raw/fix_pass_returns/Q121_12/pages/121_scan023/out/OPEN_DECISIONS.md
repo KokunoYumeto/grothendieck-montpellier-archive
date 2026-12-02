@@ -1,0 +1,3 @@
+P12. The G03 underline ends before U. The following question mark has a dark zigzag through it with a separate comma below (X01_c01). It is outside P12. The tool needs a longer nonoverlapping span for an extra row, and the instructions exclude punctuation-only extras. I retained the supplied punctuation in page.tex and recorded its cancellation here.
+P17. The stroke preceding the underlined F has the small rising loop of de on this page. I kept it and flagged the needed conjunction.
+P26. The locator says the margin note is absent, but the unsealed base already contains it. Its existing location is the one intended; the note was read in place.
