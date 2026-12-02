@@ -1,0 +1,57 @@
+# Editorial and build decisions
+
+1. The authoritative archive contains 11 book sets (13 cotes), despite the prompt’s incidental reference to “six sets”. All 11 rows of BOOKS.tsv control the build: 44 books and 22 annotated masters.
+2. HUNKS.tsv has no data rows. CHANGES_EN.tsv therefore has its header and zero hunk rows. Missing translations and terminology/source-fidelity corrections are logged separately.
+3. The records identify 246 missing English pages; these are translated here. The 840 supplied English files are the initial working copy. A page already written in English is retained verbatim, including British spelling, because the explicit preservation rule takes priority over terminology normalization.
+4. First-reading status is taken from the state field, even when the French-base field mentions a fix pass. A first-reading label appears at the scan mark and the front matter defines it.
+5. Every record is accounted for in scan order. Clearly third-party printed text is omitted from book bodies, with a linked placeholder at its scan position and an entry in the omissions list. The complete English page remains in english_new as explicitly required. Uncertain authorship is identified as uncertain; no attribution is invented. Grothendieck’s annotations on printed substrates remain.
+6. The supplied French is not edited. Necessary LaTeX syntax/layout repairs are applied only in generated masters and are logged with the source location; mathematical readings remain unchanged.
+7. The source checker is run unmodified from the supplied archive. Any limitations in its regular-expression treatment of linguistic signs, translated words, or line-break commands are recorded explicitly rather than hidden by altering the checker or by mistranslating the text.
+8. The supplied rights notice is reproduced as requested, as an editorial notice, without an independent legal conclusion.
+9. No scans accompany the input. All suspected readings remain proposals for a later scan review; no manuscript reading is settled in this run.
+
+## Completion decisions and resolved conflicts
+
+10. **Term identity is identity of meaning in context.** The alternatives were to impose one English string on every French surface form, or to respect the glossary’s explicit family and semantic distinctions. We follow the glossary: EGA/SGA inductive/projective limits and category-family direct/inverse limits are retained; bundle, fibered and fiber product distinguish grammatical uses of *fibré*. Original-English pages retain their own wording and spelling. The chosen ordinary expansion of *ssi/sss* is “if and only if.”
+
+11. **Opaque alternatives remain distinguishable.** Translating a readable alternative while silently normalizing its malformed neighbor would settle a reading. The malformed form is therefore retained verbatim beside the translated readable alternative, with the original separator and mark. This includes the unresolved *bonbinage|bombinage* pair. Translator notes identify these cases; no invented expansion is supplied.
+
+12. **The final checker has 42 disclosed lexical/parser flags.** The competing instructions require expansion of word signs and a clean heuristic check except for malformed French. Rewriting the checker or mistranslating the word signs would conceal the conflict. We instead keep the supplied checker unchanged, preserve the required translation, and name every flag, source line and exact difference in REPORT_EXCEPTIONS.md and audit/EXCEPTION_INDEX.tsv. These 42 flags are not described as 42 French defects. Genuine inherited mathematical/layout mismatches were repaired in the English to match the supplied French.
+
+13. **An omitted reading cannot carry a visible text link.** Reading editions omit deletions and nonselected alternatives, including any doubt or illegible marks inside them. Adding visible placeholders for every omitted mark would violate that reading policy. The scan-number link therefore also represents those source IDs; visible doubt/illegible glyph runs have their own links. Zero-ink readings receive the same scan-link backstop. The link audit reports source-marker coverage and actual URI annotations separately; one wrapped mark can produce several annotations, while one scan annotation can cover several omitted source IDs.
+
+14. **Full apparatus entries cover every variant kind.** The body already prints illegible counts. The full apparatus also gives their manuscript/count form, reading placeholder and kind, alongside entries for doubts, deletions and insertions. audit/APPARATUS_COVERAGE.tsv verifies one entry for every distinct variant ID represented in each master. The two languages use the same source-ID inventory; English word order can change the order of occurrence without changing that inventory.
+
+15. **Compilation repairs are distinct from reading decisions.** The options for malformed supplied TeX were to omit the material, decide a manuscript reading, or repair only its presentation. We chose the last. Repairs include grouping marked macro arguments, preserving valid empty TikZ labels, using legal ellipse syntax with the same radii, giving bare arrays math mode, dropping duplicated delimiter-sizing commands, supplying invisible blank diagram cells, and selecting a font containing the requested diagonal glyph. All source words and mathematical characters remain, except nonprinting redundant TeX control syntax. Exact patches and per-occurrence normalization logs are delivered.
+
+16. **The out-of-grid arrow in 43_scan053 is not reinterpreted.** It points upward from the first grid row. Changing it to a horizontal arrow would choose a reading. An unlabelled blank row is supplied above the existing grid so the same direction, labels and nodes compile. The target uncertainty remains in SUSPECT_READINGS.tsv; no claim about the scan is made.
+
+17. **Four run-in metadata comments suppressed manuscript content.** The source has a comment prefix immediately followed by already transcribed manuscript text in 34_scan058 line 24, 77_scan038 line 25, 70_scan099 line 5 and 83_scan092 line 13. The English already translates those fragments. Treating the whole line tail as metadata would omit manuscript words/notes and, in two cases, disagree with the source record’s doubt count. The masters remove only the metadata-comment prefix, retaining the text on its original source line. The French and English page files remain unchanged. This is a typesetting repair, not a new reading.
+
+18. **Wide material is handled locally.** Forty-three identified source pages receive local layout settings: 24 use 9.5pt text, 13 use A4 landscape, and 6 use A3 landscape foldouts. The A3 pages are 43_scan084,086,165,173,176,193. The rest of each book remains in its regular layout. Pre-existing drawing scales below 70% were raised to 70%; unchecked resize wrappers were removed. The 9.5pt setting is above 86% of the 11pt class size. On 70_scan076 the separate TikZ scale 0.7 affects coordinates only, without `transform shape`; it does not multiply the 9.5pt label font. No formula or drawing is newly reduced below 70%.
+
+19. **Landscape margins are reserved explicitly.** Early renders showed that merely shortening the landscape line moved the text origin but did not make room for margin notes. The final landscape geometry reserves the outer margin through its page layout. All final PDF text, drawing and link rectangles are checked against the physical sheet, in addition to the TeX box log. The reversed note in 109_scan022 does not fit its left margin; it is set inline at its source place with the marginal-note label, retaining all words and strokes.
+
+20. **Continuation is allowed when it preserves the source.** The small note and separate vertical rule following 34_scan205’s large diagram may continue onto the adjacent physical page. Both remain complete and in source order. The alternative of shrinking or rearranging the drawing was unnecessary for the required readable, unclipped edition; the continuation is recorded in visual review.
+
+21. **French editorial labels are localized.** Archive titles, provenance text and the exact requested credits retain their supplied wording. New page-type headings and omission reasons are editorial material, so the French books use French labels. The shared map is scripts/editorial_labels.json; it does not change manuscript text. Omission lists distinguish a whole excluded sheet from an excluded printed substrate whose manuscript annotations are retained.
+
+22. **Suspect confidence concerns the supplied text.** A high-confidence inconsistency is not a high-confidence reading of unavailable handwriting. Where the text does not distinguish a transcription error from the author’s slip, the classification says so. Proposed readings are never applied to the page files or to the printed mathematical text.
+
+23. **Mathematical checking is explicitly limited.** CHECK_EVENTS.tsv contains only the targeted local comparisons, computations and narrow checks actually recorded by the reviewers. Reading a statement during translation is not promoted to a proof check. No full independent re-proof, scan verification or general formal certification is claimed. Statements without an event were read but are not represented as checked.
+
+24. **Reproducible baseline and final checks use the same content.** The complete layout baseline uses the same content/syntax repairs but omits the local page-fit settings. It supplies before counts for all 44 books. Early failure logs remain as history; they are not substituted for complete before counts. The final report names every rendered/inspected physical page and the final PDF hashes.
+
+25. **Source adjacency is retained.** The supplied `pas\inserted{certes,}` at 83_scan216 and `textes\inserted{ou discours}` at 83_scan204 join adjacent words when the insertion is integrated in the reading edition. The options were to supply an editorial blank or preserve the literal supplied adjacency. We preserve it and record the readability limitation in the reviewer’s visual report; the words and insertion boundaries remain available in the full edition. No silent source spacing or reading correction is made.
+
+26. **The rendered evidence uses lossless storage encoding to fit the transfer limit.** The ordinary complete ZIP is 456,144,870 bytes. Library storage is full, and the authorized Drive transfer has a 100 MiB per-file limit. Splitting the deliverable would conflict with the requested single ZIP, and discarding review images would discard evidence. The final ZIP therefore keeps every core deliverable directly accessible and carries every original rendered PNG in a lossless reconstruction bundle. Every original image path, pixel and encoded PNG SHA-256 is preserved and verified; the shared restoration script expands `qa/` when needed. This changes storage only. The exact failures, authorization check, chosen encoding and receipts are documented in audit/DELIVERY_TRANSPORT.md.
+
+## Reviewer decisions
+
+The complete scope-specific decisions, unresolved fragments, exact original-English protections and terminology reasoning are retained in:
+
+- audit/a/decisions.md and audit/a/extra83_findings.tsv;
+- audit/b/decisions.md and audit/b/extra121_decisions.md;
+- audit/c/decisions.md and audit/c/notes.tsv.
+
+The extra83 and extra121 suspect/check records were consolidated by reviewer C. The global reports do not count those independent review logs twice.

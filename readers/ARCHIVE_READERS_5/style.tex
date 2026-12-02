@@ -1,0 +1,115 @@
+\errorcontextlines=60
+% Shared presentation of both languages and both editions.
+\usepackage[a4paper,left=19mm,right=31mm,top=21mm,bottom=22mm,marginparwidth=22mm,marginparsep=5mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,mathtools,mathrsfs}
+\usepackage{unicode-math}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}
+\setmathfont{Latin Modern Math}
+% These two AMS diagonal symbols are absent from this OpenType math font.
+\DeclareSymbolFont{ARdiagonal}{U}{msb}{m}{n}
+\DeclareMathSymbol{\ARamsdiagdown}{\mathord}{ARdiagonal}{"1F}
+\DeclareMathSymbol{\ARamsdiagup}{\mathord}{ARdiagonal}{"1E}
+\AtBeginDocument{\let\diagdown\ARamsdiagdown\let\diagup\ARamsdiagup}
+\usepackage{graphicx,xcolor,tikz,tikz-cd,enumitem}
+\usetikzlibrary{calc,positioning,matrix,decorations.pathmorphing,decorations.pathreplacing,arrows.meta,shapes.geometric}
+\tikzset{every matrix/.append style={nodes in empty cells}}
+\usepackage[normalem]{ulem}
+\usepackage{lua-ul,luacode,luatexbase,needspace,pdflscape,longtable,array,xurl,newunicodechar}
+\usepackage[hidelinks,unicode,hypertexnames=false]{hyperref}
+\newunicodechar{½}{\ensuremath{\frac12}}
+\newunicodechar{°}{\ensuremath{{}^{\circ}}}
+\newunicodechar{º}{\ensuremath{{}^{\circ}}}
+\newunicodechar{→}{\ensuremath{\to}}
+\newattribute\ARattr
+\newif\ifARtrial
+\newif\ifARapparatus
+\ARtrialfalse\ARapparatusfalse
+\newcommand\ARcote{}
+\newcommand\ARscanname{}
+\newcommand\ARurl{}
+\newcommand\ARfirstlabel{first reading}
+\newcommand\ARnotelabel{Marginal note}
+\newcommand\ARappheading{Manuscript and reading text}
+\newcommand\ARmanuscript{Manuscript}
+\newcommand\ARtextlabel{Text}
+\newcommand\ARomitted{\textit{omitted}}
+\newcommand\ARempty{\textit{empty}}
+\newcommand\ARappsize{\small}
+\newcommand\ARkind[1]{\ifcsname ARkind#1\endcsname\csname ARkind#1\endcsname\else#1\fi}
+\newcommand\ARexclusionlabel{Printed material by another author omitted}
+\def\ARfrench{FR}
+\ifx\ARlanguage\ARfrench
+  \renewcommand\ARfirstlabel{première lecture}
+  \renewcommand\ARnotelabel{Note marginale}
+  \renewcommand\ARappheading{Lecture du manuscrit et texte de lecture}
+  \renewcommand\ARmanuscript{Manuscrit}
+  \renewcommand\ARtextlabel{Texte}
+  \renewcommand\ARomitted{\textit{omis}}
+  \renewcommand\ARempty{\textit{vide}}
+  \expandafter\def\csname ARkinddoubt\endcsname{doute}
+  \expandafter\def\csname ARkinddeletion\endcsname{suppression}
+  \expandafter\def\csname ARkindinsertion\endcsname{ajout}
+  \expandafter\def\csname ARkindillegible\endcsname{illisible}
+  \renewcommand\ARexclusionlabel{Imprimé d’un autre auteur omis}
+\fi
+\directlua{dofile('scripts/reader.lua')}
+\newcommand\ARmark[2]{\directlua{AR.mark("\luaescapestring{#1}","\luaescapestring{#2}",tex.inputlineno)}}
+\long\def\var#1#2#3#4{\ifARreading#2\else#1\fi}
+\newcommand\ARomission[1]{\ifmmode{}\else\leavevmode\hbox{}\fi}
+\newunderlinetype\ARdotline{\cleaders\hbox{\pdfextension literal direct{0.65 g}\kern.7pt\vrule width .45pt height -.62ex depth .69ex\kern.7pt\pdfextension literal direct{0 g}}}
+\newcommand\ARmathdot[3]{\hbox{\ARmark{unsure}{#1}\ARdotline$#3#2$}}
+\long\def\ARdotted#1#2{\ifmmode{\mathchoice{\ARmathdot{#1}{#2}{\displaystyle}}{\ARmathdot{#1}{#2}{\textstyle}}{\ARmathdot{#1}{#2}{\scriptstyle}}{\ARmathdot{#1}{#2}{\scriptscriptstyle}}}\else{\ARmark{unsure}{#1}\ARdotline#2}\fi}
+\protected\long\def\ARdoubtfull#1#2{\ifmmode{\mathord{\ARmark{unsure}{#1}#2{}}^{\scriptscriptstyle ?}}\else{\ARmark{unsure}{#1}#2\textsuperscript{?}}\fi}
+\long\def\ARillegiblefull#1#2{\ifmmode\text{\ARmark{illegible}{#1}[illeg.\ #2]}\else{\ARmark{illegible}{#1}[illeg.\ #2]}\fi}
+\newcommand\ARillegibleread[1]{\ifmmode\text{\ARmark{illegible}{#1}\small[...]}\else{\ARmark{illegible}{#1}\small[...]}\fi}
+\makeatletter
+\long\def\ARdeleted#1#2{\ifmmode{\mathchoice{\hbox{\@strikeThrough$\displaystyle#2$}}{\hbox{\@strikeThrough$\textstyle#2$}}{\hbox{\@strikeThrough$\scriptstyle#2$}}{\hbox{\@strikeThrough$\scriptscriptstyle#2$}}}\else{\@strikeThrough\relax#2}\fi}
+\long\def\ARinserted#1#2{\ifmmode\langle#2\rangle\else\ensuremath{\langle}#2\ensuremath{\rangle}\fi}
+\newunderlinetype\ARsecondline{\leaders\vrule height -1.05ex depth 1.15ex}
+\protected\def\uline{\bgroup\@basicUnderLine\let\ARnext=}
+\protected\def\uuline{\bgroup\@basicUnderLine\ARsecondline\let\ARnext=}
+\newcommand\handwritten[1]{#1}
+\newcommand\cotefile[1]{}
+\newcommand\scanpage[1]{}
+\newcommand\ARpendingnotes{}
+\newcommand\ARpendingpages{}
+\newcounter{ARnote}
+\newsavebox\ARnotebox
+\newdimen\ARnotewidth
+\newdimen\ARnoteheight
+\newcommand\ARnotestyle{\footnotesize\raggedright\parindent=0pt\def\margin##1{[##1]}}
+\long\def\ARblocknote#1{\par\smallskip\begingroup\ARnotestyle\noindent\textit{\ARnotelabel.}\enspace#1\par\endgroup\smallskip}
+\long\def\ARqueuenote#1{\stepcounter{ARnote}\ifmmode{}^{\scriptscriptstyle\text{m\theARnote}}\else\textsuperscript{m\theARnote}\fi\g@addto@macro\ARpendingnotes{\ARblocknote{#1}}}
+\long\def\margin#1{\ifARtrial[#1]\else\ifmmode\ARqueuenote{\(#1\)}\else\ifinner\ARqueuenote{#1}\else\begingroup\ARtrialtrue\directlua{AR.measure=true AR.maxw=0}\setbox\ARnotebox\vbox{\hsize=\marginparwidth\@parboxrestore\ARnotestyle#1\par}\ARtrialfalse\directlua{AR.measure=false tex.setdimen('ARnotewidth',AR.maxw)}\ARnoteheight=\dimexpr\ht\ARnotebox+\dp\ARnotebox\relax\ifdim\ARnotewidth>\marginparwidth\ARblocknote{#1}\else\ifdim\ARnoteheight>31pt\ARblocknote{#1}\else\marginpar{\ARnotestyle#1}\fi\fi\endgroup\fi\fi\fi}
+\newcommand\ARflushnotes{\ifinner\else\begingroup\let\ARnextnotes\ARpendingnotes\global\let\ARpendingnotes\@empty\ARnextnotes\endgroup\ARpendingpages\global\let\ARpendingpages\@empty\fi}
+\newcommand\mspage[1]{\ifinner\g@addto@macro\ARpendingpages{\marginpar{\footnotesize\raggedright\ARmark{mspage}{\ARcote-\ARscanname-ms}p.\ #1}}\else\marginpar{\footnotesize\raggedright\ARmark{mspage}{\ARcote-\ARscanname-ms}p.\ #1}\fi}
+\long\def\diagram#1{\ifmmode\vcenter{\hbox{#1}}\else\ifinner#1\else\par\begin{center}#1\end{center}\par\ARflushnotes\fi\fi}
+\let\figure\diagram
+\newcommand\ARscan[6]{\par\ARflushnotes\clearpage\gdef\ARcote{#1}\gdef\ARscanname{#2}\xdef\ARurl{\detokenize{#4}}\directlua{AR.at("\luaescapestring{#1}","\luaescapestring{#2}","\luaescapestring{#4}","\luaescapestring{#5}",\ifARreading true\else false\fi,"\luaescapestring{#6}")}\noindent\marginpar{\footnotesize\raggedright\ARmark{scan}{#1-scan#2}scan #2\ifnum#3=1\par\textit{\ARfirstlabel}\fi}\ignorespaces}
+\newcommand\ARpageheading[1]{\noindent\textit{#1}\par\medskip}
+\newcommand\ARexcluded[1]{\noindent\textit{\ARexclusionlabel.}\par\medskip #1\par}
+\newenvironment{ARapparatus}{\par\ARflushnotes\smallskip\begingroup\ARapparatustrue\ARappsize\parindent=0pt\Needspace{4\baselineskip}\noindent\rule{.25\linewidth}{.3pt}\par\nobreak\textbf{\ARappheading}\par\smallskip}{\par\endgroup}
+\long\def\ARentry#1#2#3#4{\par\noindent{\scriptsize\texttt{\detokenize{#1}}\enspace(\ARkind{#2})}\par\nobreak\noindent\textit{\ARmanuscript:}\enspace#3\par\noindent\textit{\ARtextlabel:}\enspace#4\par\smallskip}
+\long\def\ARappmath#1{\(\displaystyle\begin{aligned}{}#1\end{aligned}\)}
+\AddToHook{env/equation*/after}{\ARflushnotes}
+\AddToHook{env/equation/after}{\ARflushnotes}
+\AddToHook{env/align*/after}{\ARflushnotes}
+\AddToHook{env/gather*/after}{\ARflushnotes}
+\AddToHook{env/center/after}{\ARflushnotes}
+\output\expandafter{\expandafter\unsetattribute\expandafter\ARattr\the\output}
+\AtEndDocument{\ARflushnotes\clearpage\directlua{AR.summary()}}
+\makeatother
+\setlength\parindent{1.25em}
+\setlength\parskip{2pt plus 1pt}
+\setlength\headheight{14pt}
+\setcounter{tocdepth}{0}
+\allowdisplaybreaks[2]
+\tolerance=1400
+\emergencystretch=3em
+\hfuzz=0pt
+\vfuzz=0pt
+\tracinglostchars=3
+\raggedbottom
+\pagestyle{plain}
