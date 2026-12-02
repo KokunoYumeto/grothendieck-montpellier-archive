@@ -1,0 +1,3 @@
+The upper sloping note belongs to P32. The short NB beside (b) belongs to P33, and the long oblique completion of the plane to P34. To identify their separate lines I turned the display of the existing crops, preserving their pixel scale and all their contents.
+I assigned the horizontal below pt to the top of the following capital I: the matching bottom bar and upright align with it. In P31 the long upright after exact descends from que in the preceding line.
+For P07 and P29 the main text retains the quantifiers and hypotheses visible on the page. The two flags describe their mathematical consequences.

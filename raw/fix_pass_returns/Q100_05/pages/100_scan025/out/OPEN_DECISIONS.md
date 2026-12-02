@@ -1,0 +1,4 @@
+P06 and P08. Two drafts alternate across the same group of lines. I followed the rules through the earlier writing and retained the words in the clear interlines as standing text. A doubtful word remains marked inside the cancelled layer where crossings defeat the reading.
+P12. The first box fell on an earlier ruled line. The one close-up of the actual cancelled word is P12_c02, directly below que X.
+P17. The doubtful word and the preceding barred abbreviation fall in different script intervals. X01 restores the abbreviation and P17 supplies fini sur, keeping the following stalk once.
+X02. The cancelled interlinear qualification after propre begins de and ends finie. The middle term may abbreviate présentation, but its letters are covered. I retained the visible insertion and cancellation with one unreadable word.

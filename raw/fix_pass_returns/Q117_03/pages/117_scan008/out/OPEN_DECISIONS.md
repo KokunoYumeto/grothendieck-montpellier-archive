@@ -1,0 +1,4 @@
+P09. The page-wide locator initially led to Hot 3. The lettered reading identifies a different note, the cancelled label beside (7). Its own close-up P09_c02 shows the surviving right-hand curve. The draft keeps the doubt about the first letter. Hot 3 occurs once in its original paragraph.
+P06. Several detached wedges stand high to the right of a category letter. The wedge under f in (8) sits below the star. The transcription preserves these positions.
+
+P06 encloses P08 and P09 in the supplied spans. The stock overlap check rejected these rows even though each child reading occurs exactly once in the decided parent. Applied them as one stretch in the README fallback, with separate evidence and change rows for each child. Used the supplied apply routine in memory with containment and exact agreement checked before writing the parent once. All other checks and the supplied tools on disk are intact.

@@ -1,0 +1,1 @@
+The strike across the old word and the thin leader from the interlinear wording occupy different levels. I retained the tentative old word under the strike and used the insertion macro alone for the leader. The surviving dans belongs to the baseline.

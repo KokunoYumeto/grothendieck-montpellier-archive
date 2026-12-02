@@ -1,0 +1,2 @@
+X01_c01 checked the numeral in “for i=1” against the degree of the adjacent maps. The scan confirms the base there, so the discrepancy belongs in flags.tsv. The extra edit for “i-object” is documented by X01_c02.
+P23. Both middle type positions have superposed impressions. The outlines and the continuation “ding” support the final order el. The earlier round trace in the second position may be an e and remains marked as doubtful.

@@ -1,0 +1,2 @@
+P07. The first subscript shows the digits 2, 3, 4 and two dividers in X01_c01. Its compact transcription 234 already denotes the same ordered triple. I recorded the dividers here because the extra-row rule excludes punctuation-only changes.
+P16. I compared the last x in P16_c01 with the terminal letter of scan 191, X02_c01. Both have a small left loop. Here a separate long arm rises to the right of the crossing; in 191 the upper edge closes back onto the loop and the only exit turns down to the right. This accounts for x here and the flagged a there.

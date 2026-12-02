@@ -1,0 +1,4 @@
+P08 and P09 are successive layers of one footnote call. The older mark remains doubtful beneath the dark correction. The outer parentheses around the replacement are already in the base, so the P09 span needs only the two digits.
+P27, P29 and P30 all point to the whole page. There is one marginal (26) and one marginal (27), the latter with a lighter cross cutting its opening curve. P26 and P27 account for those two marks. I left the two proposed end-of-page additions empty.
+The folio on this sheet is 42, with a handwritten 4 before the typed 2. It supplies contextual support for the alternative 41 at the top of scan 57. It cannot resolve the last digit on that other sheet.
+The feedback instruction mentions a checkpoint in the finishing call, while the timing instruction permits a checkpoint only at each 45-minute interval. I used the interval as the condition for running series_checkpoint.py in that call and finish.py to save the complete run.

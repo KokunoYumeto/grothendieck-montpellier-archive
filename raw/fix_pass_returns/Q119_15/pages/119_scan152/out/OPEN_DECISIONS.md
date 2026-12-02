@@ -1,0 +1,4 @@
+Le Y à la troisième place du système recouvre le premier phi sur sa ligne. La lettre remplacée est conservée comme supprimée. Le Y est donné à sa place, sans en faire un ajout entre les lignes.
+En P02 le signe en tête de la projection a un rond du côté droit avec un petit crochet à gauche. Le phi de la même page a deux lobes beaucoup plus ouverts en P02_c05. La projection peut porter le nom de phi, mais la première forme peut être un p.
+La vue de marge M01 et le close-up P19_c01 ont aussi été tournés en mémoire à échelle égale pour repérer les deux extrémités de la barre d’adhérence.
+En P15, les deux accents, la boucle du l et la finale en t conduisent à « légèrement ». « Ou de » reprend « qque chose du genre suivant » en introduisant le raffinement envisagé. La parenthèse reste ouverte au bord de cette page.

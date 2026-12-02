@@ -1,0 +1,2 @@
+# Open decisions
+The computed span of P07 runs past the class figure through P10, both lower diagrams, and the opening of P11. As on scan 9, overlapping replacements prevent apply.py from setting the separate readings. I limited the generated P07 endpoint to the end of the class figure. P10, P08, P09 and P11 retain their own positions and ink-based readings. The lower diagrams and the marginal identity appear once each.

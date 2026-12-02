@@ -1,0 +1,5 @@
+In (iv), each ambient X′ is written over an earlier sign. Only one high tick survives at each position. The older projective and affine symbols retain the packet's doubt marks. The first unprimed X also has a distinct older upright and foot, consistent with L.
+For the coefficient in (v), the surviving diagonal and long foot establish 2. A rounded lobe below the cap suggests an earlier 3. I marked that earlier digit as doubtful. The curve at its left is continuous with the f of the struck line above.
+At “de une” in (iv), X01_c01 shows de followed by a detached high stroke, and a reworked initial u with another high mark. The intended contraction is d'une. The picture does not establish a different complete standing word, so I retained the two words and flagged the elision.
+
+The next scan supplied a second example of the multiplicative-group letter. Comparison with P04_c01 confirmed the extra downstroke inside G, also visible inside its field subscript. G02 distinguishes the single-line C on each right-hand side. I amended this agreed formula and reran the page check. Its own close-up P04_c01 records the lettering. X01_c01 records the separate elision flag.

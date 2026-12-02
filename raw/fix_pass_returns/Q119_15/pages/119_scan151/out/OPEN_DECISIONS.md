@@ -1,0 +1,3 @@
+P15 et P16 localisent en partie les mêmes mots. La marge oblique ne porte qu’un seul « Noter que » suivi d’un V pointé. La note entière est donnée en P16. Le 4 et le 150 figurent déjà dans l’en-tête du fichier.
+La marge monte à environ 46 degrés. Après examen des trois close-ups de P16 à leur taille enregistrée, les mêmes images ont été tournées en mémoire, à échelle égale et sans nouvelle découpe, pour suivre les lignes.
+En P12, la tache sur le premier V pourrait couvrir un point annulé ou renforcer un point. Le V simple vient en premier car le complément enlève le voisinage privé de son bord. Les signes hachurés près de I et du grand vee conservent les doutes de la première lecture.

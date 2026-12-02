@@ -1,0 +1,3 @@
+The anonymous margin locators P25–P29 all point into M02. They cover separate notes. The projection and its direct image are visible together in P25_c01 above M02. P26 belongs to the direct image and P27 to the NB. The two delimiters of Hot 3 appear in P27_c01. The answers use those physical locations; each note is set once.
+P02. The descending f of the live line overlays the cancelled letters. The cancellation is clear across the whole expression; the name before (A) remains open.
+P27. The connector after H(A) is compressed and the letter beneath the neighbouring cancellation is obscured. The separate heavy f with a low ! further along the note remains legible.

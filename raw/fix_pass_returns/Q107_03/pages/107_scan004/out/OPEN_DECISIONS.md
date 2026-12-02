@@ -1,0 +1,2 @@
+P16 has no location clue beyond the whole page. The blind row recorded the note about functoriality beside P10. Its location became unambiguous in the readings. P16_c02 records the isolated mark at left and P16_c01 supplies the words included once in P10.
+In P07 the broad arrow passes over an earlier hatted B. A deleted label at the middle of the arrow records its position. In P13 the darker a loops cross the earlier b stems. The Hom adjunction determines the order where the two inks meet.

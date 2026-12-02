@@ -1,0 +1,4 @@
+P09, P19 and P32. The three instances of T have a single cap with a separate upright. The right-hand horizontal at P32 begins the word's hyphen. I used the same letter in the diagram, the definition and the compound.
+P39. The ending resembles the freestanding lemme in G03. I retained a doubt between a repeated-lemma annotation and the existing candidate. The terminal runs alone cannot settle the word.
+X01 and X02. The heavier strokes of prendre stop within the word and show no independent crossing of it. The comparison-theorem clause is too compressed to establish an extra replacement.
+Cross-page comparison after scan 31. P19_c01 has two low pen movements between p and f. Scan 31 P22_c01 separates them as e and c, with X01_c01 of that page intermediate in form. I revised the spelling at P19 to Specf. The single cap of T is clear in all three instances on scan 29.

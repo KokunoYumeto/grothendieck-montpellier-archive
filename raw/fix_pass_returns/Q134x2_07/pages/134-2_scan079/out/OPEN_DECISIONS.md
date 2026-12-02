@@ -1,0 +1,6 @@
+P02 and P18. The arrow around the two paragraphs supplies their intended order. The physical order of the paragraphs is preserved. Each row transcribes the older digit inside its assigned overlay and records the raised position of the label.
+P09, P11 and P15. Each cancellation had one close-up. The visible stems and dots are recorded in the rows. The older wording at P09 and P15 remains doubtful, and the clipped end at P11 prevents identifying the whole word.
+P23 and P28. At the end of fami the high hyphen is legible above an obscured character. The section reference reads 12 in the replacement, with only the final 2 secure in the earlier pair.
+P38–P40. The denominator has a closed pen loop. The overwritten glyph in the order term has a printer's cap and flat foot shared by l and 1. The oblique pen stroke is interpreted as 1 in the sentence. Nothing on this leaf proves the estimate.
+P33. The lower G provides a comparison for the curved outline behind the B. The order of the two impressions is inferred from the classifying topos named in the sentence.
+Checkpoint timing. The checkpoint script writes a ZIP on every invocation. The packet also limits checkpoints to 45-minute intervals. The run is finishing before the first interval, so the finishing call writes FEEDBACK.md and runs finish.py, as the dispatch specifies.

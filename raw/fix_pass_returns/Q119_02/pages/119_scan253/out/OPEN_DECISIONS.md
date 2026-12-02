@@ -1,0 +1,3 @@
+P05. Both proposed readings begin with A. I transcribed the three distinct pen marks as (-), without expanding their meaning. The printed A. below belongs to the typed name. The existing handwriting wrapper already identifies the signature line.
+
+Checkpoint timing. The feedback instruction mentions series_checkpoint.py in the finishing call, while the checkpoint rule permits a checkpoint only at 45-minute intervals. This packet reached its last page before the first interval. I give the interval rule precedence and condition the checkpoint command on its being due. The finishing call writes FEEDBACK.md and runs finish.py, which saves the complete record.

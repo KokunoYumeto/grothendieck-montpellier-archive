@@ -1,0 +1,5 @@
+P02, P06–P09. The page superimposes a tall f and numeral 1 on an earlier g. Both stages are represented where the earlier bowl or tail is visible. At P06 the two short horizontals and a second tail prevent a unique reading of the whole earlier group.
+P12 retains 3 on the last arrow. The upper and lower lobes differ from the 2 attached to the adjacent X. P13 retains the terminal soit after checking the subject on a separate close-up.
+P22. The cancellation reaches a curved sign beyond the separately underlined word. Its form fits 5 or S. The number of the lemma is uncertain.
+P29. The only clear downward connection is at the right-hand comparison of stages. On the lower line a horizontal crosses the preliminary et i-zero before X-infinity. The earlier parenthesis-like mark after the last upper X-zero remains open.
+P33. The incomplete pair of strokes below X is recorded in its physical position without supplying a lower object. P34's blue inscription was read with the saved close-up turned upright. The brown cancellation obscures the name.

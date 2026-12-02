@@ -1,0 +1,1 @@
+P02. The singly stemmed, angular P carries a clear subscript 2. Neither its outline nor another comparable P here distinguishes a plain from a calligraphic capital. I kept the two readings, with the usual set-of-pairs notation first. The struck glyph before the second t remains doubtful.

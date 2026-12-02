@@ -1,0 +1,1 @@
+P03–P04. The first reading placed the two endings in a single \over construction. Its two letter slots can each carry their own packet markup. The adjacent extra row removes the old construction so the page reads the black r followed by the burgundy replacement nt, as for the other overstrikes in this run.

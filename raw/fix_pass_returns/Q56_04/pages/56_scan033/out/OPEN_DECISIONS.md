@@ -1,0 +1,3 @@
+The alternative fragments beginning “Sa main” and “item” describe the document. Their character sequences have no counterpart at these positions. I compared their suggested marks with the scan and excluded the editorial wording throughout.
+The prescribed X identifier is the only one available for a close-up of unlisted type. X01 records the blank between G and U as a flag. The printed gap remains in the transcription.
+At P23 the black script T lies directly on a lighter typed F with a prime. I used the packet’s replacement convention to preserve both layers. The margin repeats only the script letter.

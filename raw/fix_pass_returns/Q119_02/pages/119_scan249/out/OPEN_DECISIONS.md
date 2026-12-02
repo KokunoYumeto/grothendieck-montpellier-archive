@@ -1,0 +1,3 @@
+P05–P07. The tools split a single corrected word across three places. The letters on the typed line read « subordinant ». A burgundy o covers its i and a burgundy n sits between its n and a. A normalized « subordonnant » would lose both layers. The page uses the packet’s replacement convention: subord\deleted{i}\inserted{o}n\inserted{n}ant. The three adjacent unlisted spans in extra.tsv allow apply.py to put each letter in its observed position without overlapping the decisions.
+
+P02. All readings agree on « loins ». Its final s is clear in the full-size G01 line. The French adverb calls for a flag. The page’s eight close-ups had been used, so I retained the observed spelling and recorded the slip from G01.

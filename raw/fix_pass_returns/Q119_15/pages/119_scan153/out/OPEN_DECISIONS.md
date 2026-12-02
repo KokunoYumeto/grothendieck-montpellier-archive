@@ -1,0 +1,3 @@
+L’ajout entre « paires » et « catégorie » a été attribué à deux endroits possibles. Le trait quitte « de systèmes » par la droite, se recourbe sous les mots et atteint la ligne inférieure juste avant la parenthèse de X'. P03 libère la première ligne et X01 dépose le même ajout sur la seconde.
+Le mot moins recouvre plus en P07. La convention de correction superposée conserve le premier mot supprimé et le second sur la ligne. En P05, aucune rature distincte ne traverse la finale ait.
+En P06, l’abréviation p.ex. se lit séparément du mot précédent. La position de l’accent dans ce dernier demeure incertaine.

@@ -1,0 +1,4 @@
+The comparison split the first drawing at TikZ coordinates. For P05, P07 and P08 I retained the coordinate fragments that draw the visible caption and the two-headed arrow. The three equations already occupy their own right-margin block. P35 likewise duplicates the beginning of that block. The pencil folio 155 is already recorded in the page header.
+In P11 and P15 the ink gives two superposed letters without a cancellation line. I used the packet’s replacement convention, taking the names V and E in the following formulas to establish their order.
+For P18 the leader meets the line between the pair of twos and de E. I put only its parenthetical gloss in the insertion. At P39 the common Sylow subgroup can be read, while the cancellations leave the middle phrases open.
+The close-up X01 checks “d’ordre 10”. Orbit–stabilizer suggests “d’indice 10” for an orbit of size three. The manuscript says “d’ordre”, so the page keeps it.

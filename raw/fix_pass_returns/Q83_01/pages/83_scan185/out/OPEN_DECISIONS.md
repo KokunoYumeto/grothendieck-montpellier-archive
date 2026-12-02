@@ -1,0 +1,3 @@
+The right-hand orientation gloss has two possible attachment points in the comparison. G01 shows one gloss beginning with « où ». I kept the main display through its first \(\varepsilon_0\) at P02 and transcribed the entire gloss once at P12. Likewise, the sole marginal question mark belongs to P13.
+At P05–P09 the alternatives treat the fractions as standing or as replacements for single numerators. The zigzags extend through the denominators. I recorded the fractions as struck, kept the unaltered factor 2 outside the box and flagged the resulting discrepancy.
+Under the P06 brace the equality is written vertically, with « déf » beside the two strokes and \(\Delta\) underneath. I used \(\Vert\) in a \(\substack\) to retain their arrangement.

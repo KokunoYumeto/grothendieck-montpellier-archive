@@ -1,0 +1,3 @@
+P02. The readings disagree independently on several signs in a single display. Their combinations do not include the strokes together: the definition label lies over equality, the middle direct-image letter has the bowl of g, and the final comparison points left. A composite reading preserves those features.
+P14. Cancellation is certain. The long cancelling stroke leaves an initial l and a low trace but does not securely delimit the letters beneath it. The original doubt is retained.
+P23. A detached dot distinguishes the exponent of the cancelled C from the undotted surviving exponents. The dark retracing of the last nu supplies no separable earlier letter. F is copied without the star that occurs in both the definition and the boxed conclusion.

@@ -1,0 +1,1 @@
+P14. The manuscript puts the t triple before the c triple on the baseline, with one continuous transposition mark below t and above c. The alternatives were to print the physical order, mark c as supplied, or read the indicated interchange. I used the indicated order b, c, t. P18 carries the shared caption once, as on the sheet.

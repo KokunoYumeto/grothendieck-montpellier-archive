@@ -1,0 +1,2 @@
+## Timing of the final checkpoint
+The feedback instruction names the checkpoint script in the finishing call. The checkpoint instruction specifies one ZIP per 45 minutes of work. The two possible readings were to save an additional ZIP at completion or to run the checkpoint command only when its interval was due. I followed the explicit interval. The finishing call writes FEEDBACK.md and runs finish.py.

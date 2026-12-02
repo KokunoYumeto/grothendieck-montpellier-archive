@@ -1,0 +1,3 @@
+The row list does not isolate a separate disputed de. In G04 and G05 the standing occurrences in de G, de sorte and d'opérations de Z' have their own typed positions. The cancellation at P14 is a different four-position cluster.
+P23 has the bottom hook of an opening parenthesis, whereas the stroke after the primed T on scan 29 continues straight below the line. Both stand between a formula and a verb. The line here has no closing parenthesis, so its function stays open.
+X01 identifies a check outside the listed rows. The faint b immediately after est in the quotient paragraph is in the typescript. The base already has estb, so there is a flag and no replacement.

@@ -1,0 +1,1 @@
+P02. Two impressions occupy successive heights above the same star. Both match the short typewritten stem of i in “which”. The lower impression nearly touches the star. I read the upper impression as a repositioning of the lower one and retained the packet’s deletion convention for the duplicate. The relative typing order cannot be recovered from their contact.

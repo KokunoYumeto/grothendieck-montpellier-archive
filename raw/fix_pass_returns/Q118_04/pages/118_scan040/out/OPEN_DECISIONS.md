@@ -1,0 +1,5 @@
+The page contains three marginal additions despite their generic place descriptions. The colimit is P21, the corollary at the foot is P23, and the short chain beside the square is P24.
+P18 includes the capital A in the tool's replaceable span. The reading retains A after the written abbreviation tt.
+At P12 the number alone belongs to the listed span. The neighbouring extra closes the underline at the last e and groups the upright 1 outside it.
+P24 retains the primed objects in their written order. The flag records the different types in the neighbouring square.
+P20 contains P24 in the base text (offsets 1239–2903 and 2377–2536). The packet's apply script rejects these offsets regardless of the decisions. Under the manual fallback, the apply routine was run in memory with one change. It checked the precise nesting and required the full P24 reading to occur exactly once inside the decided P20 after whitespace normalisation. It then applied the outer text once and recorded both original spans in changes.tsv. The supplied script and offsets were preserved. All its other validations and the page checker ran normally.

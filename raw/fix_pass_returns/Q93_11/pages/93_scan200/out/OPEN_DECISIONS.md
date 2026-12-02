@@ -1,0 +1,2 @@
+P01. The outline cancels the draft as a whole; the heavier internal strokes and the raised replacement also carry information. Their inner deletions and insertion are retained. The right edge of the cancellation is not a separate closing parenthesis.
+The verb required before un épimorphisme and the adjective plat have no separate strokes. The tentative local abbreviation and p-base remain doubtful under the strike after the single close-up. A separate S-shaped onset after the final abbreviated libre suggests an unfinished sur.

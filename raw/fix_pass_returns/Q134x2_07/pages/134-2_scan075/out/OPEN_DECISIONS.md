@@ -1,0 +1,1 @@
+The same continuous insertion leader that follows described on G02 also follows compact on G06. P04 permits deciding that stroke with the two paired replacements. At P09 changing only the comma would be a punctuation-only extra, so the existing punctuation is retained there.

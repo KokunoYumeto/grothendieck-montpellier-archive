@@ -1,0 +1,3 @@
+P07. The pale oblique strokes run into the later, darker formula. I retained the legible standing letters and the base's doubts under the cancellations. The closing parenthesis immediately before γ completes the argument of f_*.
+P14. The last line points back to the label at the left of the functor. Its inner stroke resembles the numeral in that label, but is crossed in the reference. I kept an asterisk as the alternative.
+P17. The possible second marginal “2” is the very digit already recorded at P15. I chose no additional inscription there. The lower-left pencil number visible in P17_c01 is already recorded as sheet 216.

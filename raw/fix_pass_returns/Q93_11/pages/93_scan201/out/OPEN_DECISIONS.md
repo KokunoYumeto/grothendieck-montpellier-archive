@@ -1,0 +1,4 @@
+P04. After the dots there is one f with a blackened superscript. A possible p can be preserved with the original cancellation and doubt. The second complete factor of one alternative has no separate stem on the page.
+P07. The upper stroke after the cancelled X’s p can be a short i or an unfinished slash. The star of the separately cancelled f is visible. Both cancelled groups end before the standing g.
+P17. The phrase retains its stated iterate and the independently visible superscript on F. The expected uniterated F_X is recorded only in the mathematical note and flag.
+The rule for elementwise arrows was applied separately: the scalar arrow in G04 has a left bar, whereas the scalar arrow of scan 199 has a bare left end. The object arrows in G01, G03, and G04 each have a right-end turn or thickening.

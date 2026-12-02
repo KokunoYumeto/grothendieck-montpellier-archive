@@ -1,0 +1,4 @@
+X01_c01 tests the index of inv in G02. Its short left serif and raised central ink fit the dotted i used in the adjacent formula. The base reading stands.
+The doubtful ending in “definition o…” falls outside the listed rows and above the full line in G07. The page overview does not settle r or f, so I retained the existing doubt.
+P21. Under the first C a round overprint touches the underline. I represented it as a doubtful cancelled index followed by the legible 0. At the other end of the chain the short dash is visible in the position where continuation is expected.
+The feedback paragraph mentions series_checkpoint.py in the finishing call, and the checkpoint paragraph limits its use to 45-minute intervals. I applied the elapsed-time condition to checkpoint creation in that call and used finish.py for the final archive.

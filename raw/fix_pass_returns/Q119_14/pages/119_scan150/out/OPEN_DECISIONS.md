@@ -1,0 +1,5 @@
+P02 and P03. The two forms have the same open arms and central prong. Scan 149 P19 has a closed right loop. The open forms on this page read ψ, even though the cone parametrization on the preceding page is called φ.
+P08 and P14. Each tilde lies beside a single comparison shaft. The diagrams use ordinary named arrows with overset labels. In the lower drawing β has a tick at each end of its inclined shaft; it is set as bidirectional there. The lower α region has a blot and the dark stroke does not give a secure letter.
+P13 and extra X01. The generated place excludes un. Choosing the reading ens. d'indices while keeping that earlier word would print two groups where the scan has one. The extra removes the duplicate, and P13 supplies the whole surviving phrase.
+P16. A separate end-of-page addition would repeat the label of the upper left arrow. The P16 close-up on G02 shows that both endpoint expressions run on from recoller. P18 already accounts for the independent note on the right.
+P19. The second barred and struck numeral is at the left of the lower diagram, beyond M01. Its close-up was taken on G04.

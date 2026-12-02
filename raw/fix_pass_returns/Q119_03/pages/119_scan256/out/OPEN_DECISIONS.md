@@ -1,0 +1,1 @@
+The rule under « variété non seule- » ends beneath the final e, just before the line-end hyphen. It resumes under « ment » and continues through the first « enseignées ». The separate rule from « mais » through the second « enseignées » excludes the commas. The transcription retains the base grouping of the underlined words across the line break.

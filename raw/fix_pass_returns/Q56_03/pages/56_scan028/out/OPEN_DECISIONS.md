@@ -1,0 +1,4 @@
+On Q56_03_56_028 the grid is sideways. I compared the tool's picture in a quarter-turn at its saved resolution. It is a grid of classes with no arrows.
+P01 has an inked-out superscript. Its digit cannot be distinguished on P01_c01, so I kept the original alternatives under the striking. The note that one reading attaches to the array is a separate marginal line on G01; M01 instead shows part of the table.
+Throughout the run, sources for examples are the packet's cheat-sheet images. Multiple applicable entries are listed separately in the decision cell.
+The supplied diagram macro opens a text-mode center. The inherited math-only array also puts a bracketed class immediately after a row break, where it could be read as a spacing argument. The two extra rows replace just the outer environment with the prescribed tikzcd, and the first bracketed cell is grouped. This preserves the seven columns and all the ink.

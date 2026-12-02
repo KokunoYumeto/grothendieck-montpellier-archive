@@ -1,0 +1,1 @@
+The diagram at P10 and the prose starting at the group symbol in P11 have separate diagonal cancellations. The two lines closing the bracket over S stand above the right-hand cancellation, so their text remains standing. The grouped rows retain local doubt marks where the cancellation conceals individual letters.

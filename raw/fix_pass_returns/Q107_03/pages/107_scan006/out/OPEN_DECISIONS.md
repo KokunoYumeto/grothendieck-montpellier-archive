@@ -1,0 +1,3 @@
+P12_c01 shows a small detached asterisk high to the right of the double-prime gamma, between that display and the preceding line. Its location identifies neither an exponent nor a note referent. It is recorded here without attaching it to either expression.
+The two prime strokes in P11 and P12 are shorter than the single strokes on both X's in P08. Scan 4 also uses a single tick on the functor out of A-opposite. The local change of notation is preserved.
+The right and left curved shafts at the foot of the diagram have two heads pointing left, but only one distinct head pointing back up. Both curves are kept. The shortened marginal word ends at t.

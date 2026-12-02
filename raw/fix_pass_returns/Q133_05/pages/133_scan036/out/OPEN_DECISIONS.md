@@ -1,0 +1,12 @@
+The margin rows are all located on the undifferentiated page.jpg. Before the readings were opened I recorded the left note, the circled numeral and the two right notes in physical order. The lettered rows associate P53 with the close-up P54_c01 and P54 with P55_c01. Their decision rows name the appropriate pictures. The circled I already belongs to the text. There is only one right-hand NB.
+P52. I inspected the vertical close-up as saved, then viewed the same pixels turned clockwise in memory, without resizing or making another cut. The adjacent horizontal NB belongs to the main text.
+P03–P04. Produit direct is one raised replacement, followed on the next line by a free-standing opening bracket. The full replacement is in P03 and the bracket in P04.
+P30. The two-level abbreviation matches the two examples on scan 33. The standard LaTeX form $\overline{\mathrm m}$ preserves its lower hook and upper line.
+P31–P32. The alternative whole clause spans surrounding short words in the base as well as both numbered places. Ne contient pas de is recorded together at P31 and the subscripted group separately at P32. The letters in the weak ink are consistent with a containment test. The doubled stem leaves the group letter open.
+P34–P39. The subscripts distinguish the source and target throughout. The wide Pi in the diagram and conditions and the smaller, slightly hooked Pis in the cohomology lines share their straight top and two upright legs. The braces beneath the three terms overlap. Two rows of braces reproduce their respective endpoints without duplicating any term.
+P49, P54 and P55. The generated P49 span includes the two independently listed margins. Each note is decided in its own row and P49 records only the underlined heading. The nested offsets have to be disjoint for application.
+P54. Large blue pen loops cross the left sides of two formulas under the marginal condition. The right sides survive beyond the crossing. Their original left-hand grouping and indices remain uncertain.
+
+Application of the decisions. The supplied overlap check stops on nested spans even when replacement texts agree. I corrected the following two generated base-text offsets by hand against their unique literal anchors, then reran the original application and page checker.
+- P49: [3565, 3808] to [3782, 3808], anchored by '\\uline{Condition pour que}'.
+- P31: [2247, 2263] to [2244, 2270], anchored by 'un \\unsure{contenu} par du'.

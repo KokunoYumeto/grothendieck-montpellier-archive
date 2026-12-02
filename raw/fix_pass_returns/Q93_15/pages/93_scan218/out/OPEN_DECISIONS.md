@@ -1,0 +1,5 @@
+The packet's photographs are sideways. I read full-size quarter-turns in memory and converted coordinates back to the saved photographs for crop.py. The sweeping obliques across the draft are a passage-wide cancellation that ends above “cas”. Local corrections were read separately from it.
+P01, P03, P11. The looped test-object sign recurs. It differs from the upright T of each diagram, but the ink admits both a calligraphic T and a tau. I used the same ordering throughout.
+P04. Both dashed-arrow labels have a second low undulation, unlike the single scooped v on scan 217.
+P08. The short straight-over-hook signs have the stroke order illustrated by CS09. I transcribed the manuscript abbreviation with the standard LaTeX form \overline{\mathrm m}. The lower line has ordinary equals signs farther to the right for comparison.
+P11. I used the standard LaTeX arrow \rightsquigarrow for the wavy assignment stroke. P14. The ochre margin mark has no secure orientation or value. I retained the two plausible numerals.

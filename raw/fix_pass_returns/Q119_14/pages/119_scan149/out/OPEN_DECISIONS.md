@@ -1,0 +1,2 @@
+P02. As in scan 148, both wave and map label are above the arrow. The standard overset inside xleftarrow preserves their order. The overwritten argument contains both Y and dotted C; the return to Cone(Y) in the conjecture helps order them.
+P09. The full Cone in G01 ends with a closed e-loop. Its recurrence in G02 ends in a short descending terminal stroke after n. Each spelling follows its own occurrence.

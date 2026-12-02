@@ -1,0 +1,2 @@
+P04. The raised label lies before the second parenthesis and has an index j. Its lower arm barely turns down, while the first G has a pronounced foot. The parallel names favour G′ but the smaller capital also permits C′.
+P06. The circled numeral is crossed at the head of the same cancelled passage. Its final displayed T has a top bar as well as a thickened stem. The standing comparisons use lowercase t.

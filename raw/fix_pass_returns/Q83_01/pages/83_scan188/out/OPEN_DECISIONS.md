@@ -1,0 +1,2 @@
+The two proposed margin notes have no more precise locator than page.jpg. The pencil folio 187 is already present at P08. The only other group is beside the product formula. Its grave and long join match où on the following line, as the two P09 close-ups show. I entered that word once at P07, with its possible cancellation, and omitted the proposed additional arrow at P09.
+The final equals sign in the polar-form definition stands without a continuation on X01_c01. It was already transcribed, so I flagged the unfinished equality without adding a term.

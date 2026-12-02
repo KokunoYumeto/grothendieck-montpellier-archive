@@ -1,0 +1,1 @@
+P05 and P06 divide a single correction across the two arguments of the existing overlay. P05 retains the command, the intervening comma supplies its first argument, and P06 supplies the r and the handwritten ending.

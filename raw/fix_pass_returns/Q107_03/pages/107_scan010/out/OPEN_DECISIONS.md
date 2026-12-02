@@ -1,0 +1,3 @@
+The character in P02 has two joined uprights and a cross only on the last stroke. Scan 8 P18 has a bar across both arms of the quantifier. These local forms support tt here and the quantifier there.
+At P18 the short bracket under X(b) has a straight base with raised ends. The underline records its extent. In P22 the vertical placement of the three pieces of the arrow label is retained. The upper two could give the English words ‘not an’; the competing reading has a separate wavy sign.
+The finiteness clause following P16 is not a listed place. X01_c01 was taken under the mathematical exception because this clause controls the size of the coproduct. Its compressed middle group does not settle a replacement for eux-mêmes finis. No extra edit was made.

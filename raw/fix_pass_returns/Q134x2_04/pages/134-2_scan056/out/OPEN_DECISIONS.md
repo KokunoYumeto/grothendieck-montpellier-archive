@@ -1,0 +1,1 @@
+P02 is one word divided at the right edge. The base has au- followed by a percent and a real newline before tre. In the flattened lettered reading the percent comments out tre. I used the standard LaTeX command \linebreak{} after the printed hyphen to preserve both lines in a single TSV cell.

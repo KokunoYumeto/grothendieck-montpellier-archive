@@ -1,0 +1,1 @@
+The year at the end of reference [3] is outside the list and the small overview compresses its last numeral. X01_c01 shows 1961. The exact printed year is retained and the comparison produced no extra correction.

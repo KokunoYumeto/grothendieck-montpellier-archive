@@ -1,0 +1,4 @@
+At P03 the descending tail of the 2 above passes into the parenthesis. The x and the compressed participle belong to the inserted weight explanation. I set that explanation only once.
+At P07 the upper replacement ends with a plus, and the lower continuation begins with another plus. I kept both at their respective line ends. The short struck row retains doubt at the initial coefficient and the damaged t terms. The final standing coefficient has the descending arch of \(\eta\), although it is absent from the following list.
+In X01_c01 the first commutator delimiter after \(z_0=\) has a top and an upright with no bottom hook. Its mate closes after \(y_0\), and the previous page defined this commutator. I retained the square bracket.
+At P14 a cancelled raised mark remains above the middle t. Its strokes do not distinguish a loop from overwritten ticks. I retained the original doubt within the cancellation.

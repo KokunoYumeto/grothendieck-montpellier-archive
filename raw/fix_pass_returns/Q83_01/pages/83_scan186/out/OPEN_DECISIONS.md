@@ -1,0 +1,3 @@
+The comparison attaches multilin. and the struck pair x,y to overlapping places. G01 shows one insertion before alternée, and G05 shows one cancellation before the list of four basis elements. I set them once, at P02 and P13.
+At P10 the final parenthesis of the crossed product survives in the ink, but there is no opening parenthesis beside its x. I used an unpaired \(\bigr)\) there.
+At P11 the final two orders could be normalized to subscripted matrix units. The earlier zeros are detached strokes below the letters. Those strokes disappear in both orders at the right margin, so I kept the unindexed letters. A detached dot above the first minus in P11_c02 has no lower mate. I retained it above the minus without assigning it a separate operation.

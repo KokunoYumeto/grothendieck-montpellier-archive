@@ -1,0 +1,2 @@
+At P01 the upper mark sits over the cancelled article. It could modify the a of « la » or be part of a correction to « l' ». The close-up does not support a separate mathematical times sign. Both article readings remain under the local cancellation.
+The packet asks for the checkpoint script in the finishing call and also limits checkpoints to 45-minute intervals. The script always saves a ZIP when invoked. The finishing call therefore tests the elapsed time before invoking it, to keep the specified cadence.

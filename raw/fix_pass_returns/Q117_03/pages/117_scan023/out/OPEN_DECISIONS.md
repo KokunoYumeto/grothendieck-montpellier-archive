@@ -1,0 +1,5 @@
+P01. The isolated initial stroke is retained as a closing curve. The picture does not show the letter of a section label alongside it.
+P09–P10. Scan 22, P15_c01, has several dark turns before the descending stroke. The corresponding sign here, particularly the standalone one in P09_c01, has only one inflection. Xi is the first reading throughout this page; zeta remains possible.
+P11 and P13. The short alternatives u and r refer to arrow directions in another representation of the drawings. The manuscript also has separate outlines and the label at the right. The existing drawing instructions preserve these features.
+P16 and P18. Both group locators have been compared with the whole page. The underlined NB and the enclosed Hot 7 each occur once.
+Checkpoint timing. The feedback instruction mentions the checkpoint script in the finishing call, while the checkpoint rule permits a checkpoint only at 45-minute intervals. The finishing call tests the elapsed interval and runs that script only if a checkpoint is due.

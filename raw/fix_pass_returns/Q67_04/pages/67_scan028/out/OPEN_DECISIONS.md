@@ -1,0 +1,5 @@
+The angular leader above the section title inserts an article after des. The final movement of the raised article is compressed. I retained the visible des and marked the article itself as uncertain.
+The bottom title is the text inside an underline already supplied by the packet. Its stroke starts where M joins é. I used the standard LaTeX command \llap{M} inside the existing wrapper so the capital extends left of the line.
+The section number 1 has a single surrounding loop. The page number 2 has a curved enclosure of its own. The separated parentheses around the covering-space clause each turn back into the line. I kept those different functions in the packet's notation.
+The G in the multiplicative group has an interior downstroke that also occurs in the field subscript. Scan 27 has the same downstroke at P04. Both occurrences are set as double-struck.
+The feedback paragraph mentions the checkpoint script in the finishing call, while the checkpoint rule permits a checkpoint only at a 45-minute interval. I used the elapsed-time rule for checkpoint creation and reserved the verified final archive for completion.

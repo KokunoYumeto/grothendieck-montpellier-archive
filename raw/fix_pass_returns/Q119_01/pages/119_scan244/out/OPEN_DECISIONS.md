@@ -1,0 +1,3 @@
+P01, P02 and P06. The comparison offers whole words for spans which start or end inside those words. The rows supply only the letters inside each span. The surviving page reads élevées, complément and années.
+
+P01 and P06. At P01 the diagonal cuts the printed accent and runs as far as the neighbouring v. It can act as a cancellation, which accounts for the unaccented e of élevées. The shorter marks on 243 P07 lie immediately over their two e’s. At P06 the short transverse mark on the second e contrasts with the long, separate acute on the first. The evidence cells preserve these corrections at accent level.
