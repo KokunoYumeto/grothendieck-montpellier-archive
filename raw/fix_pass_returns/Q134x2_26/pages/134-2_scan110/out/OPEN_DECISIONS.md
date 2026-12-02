@@ -1,0 +1,1 @@
+The composite type impressions in the second occurrence of “operation” (X01) and the last letter of “many” (X02) do not distinguish a separate cancelled word or a sequence of replacements. I retained the base text at those unlisted places.

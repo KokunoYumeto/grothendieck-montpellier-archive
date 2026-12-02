@@ -1,0 +1,2 @@
+The margin note P49 is already present in the base transcription despite the locator describing a missing note. I kept one copy at the marked paragraph. The vertical pen line extends from “constructed before” to the line beginning “composable elements”. The last two letters have no visible stops and their case remains open.
+X01_c01 shows f after both boundary operators. I kept both occurrences and flagged the mismatch with h. The author’s qualification about automorphisms is a manuscript correction. This reading makes no independent proof claim.

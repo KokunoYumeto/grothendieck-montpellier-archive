@@ -1,0 +1,5 @@
+The manuscript folio has two writing layers. Its final digit is a 5, and the bold upright reads 1. The overwritten loops are compatible with 8 but their order is obscured.
+At P05, the interior of the cancelled reference remains unreadable. Its two surviving parentheses are transcribed separately from the leader for the replacement labels.
+The pale vertical sweeps through the large margin note cross each line, while a separate dark cross-out singles out “these”. Both extents are retained. The final handwritten word is “respected”, with a descending p and a tall final d.
+The raised references after “products”, “these” and “fiberproducts” include pen marks resembling exclamation points. The extra-row rule excludes punctuation-only changes. The neighboring margin commentary and its category name are transcribed where listed.
+At X01 the raised pen stroke completes d over s, comparable to the hand-corrected d on scan 29. X02 and X03 concern the mathematical terms “element” and “isomorphism”. Each was enlarged under the mathematical exception.

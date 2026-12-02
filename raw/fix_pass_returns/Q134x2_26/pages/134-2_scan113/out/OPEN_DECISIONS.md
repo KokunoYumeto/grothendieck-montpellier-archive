@@ -1,0 +1,3 @@
+The base group at P04 encloses an overtype. The lower impression is typescript, probably “word” from the shoulder and tall final d. The surviving pen word is “name”. I recorded both layers and left the obscured word open.
+At P07 the fine crossing on C meets the typed hyphen to its right. Its endpoint cannot be followed independently along that hyphen. I kept both typed separators and marked the letter crossed.
+The penultimate year digit in X01_c01 shows two right-hand lobes. The light left edge does not firmly distinguish 3 from an incompletely printed 8. I retained the existing doubt and the heavier final 3.

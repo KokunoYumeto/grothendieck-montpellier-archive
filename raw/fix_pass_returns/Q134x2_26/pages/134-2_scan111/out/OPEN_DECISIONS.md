@@ -1,0 +1,1 @@
+At P17 the gap between K and K′ could be supplied from condition a), or retained as typed. X01_c01 shows blank paper throughout the gap. I kept the space and flagged the missing arrow. At the unlisted ending of “in terms” the last type impression fades out in X02_c01. I retained the existing doubt.

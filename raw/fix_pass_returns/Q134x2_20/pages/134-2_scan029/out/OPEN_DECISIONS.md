@@ -1,0 +1,5 @@
+The two margin rows have the same location hint. Their observations in seen.tsv identified the adjacent objects in reverse order. The lettered readings fix their identifiers. P61 receives the parenthesized call visible at the upper left of P61_c01. P62 receives the shaded asterisk note in P62_c02. P62_c01 missed that note.
+At P02 the small low curl is visible below the cancellation. It might be part of an older number. The ink does not establish its relation to the crossed figure, so the superseded reading stays doubtful.
+For completely effaced type or pen in a cancellation, the explicit struck-writing instruction keeps the supplied illegibility marker after one close-up. Low confidence refers to the unrecoverable substrate.
+The crowded letters in “awkward” occupy six typewriter positions in G05. An overprint could account for the narrow word, so the scan does not justify deleting a letter.
+The margin note's pencil hatching spans all four lines. The separate (13!) at its head stands outside the hatching.

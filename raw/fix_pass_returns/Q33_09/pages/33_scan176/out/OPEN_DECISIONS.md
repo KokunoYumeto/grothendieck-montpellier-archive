@@ -1,0 +1,4 @@
+The curved E in the upper Ext terms and the inner Ext in the last local-to-global display has two lobes. The lower global Ext has a stem and three distinct bars. I used the script E where the curved form is visible, including the three agreement rows, without inserting functors to regularize the displays.
+P09 and P10 share a group picture with P11. P10_c01 contains the right inequalities and underlined bound, and P11_c01 shows the full struck Ext. The rows cite the actual deciding pictures.
+The separate feet on the upright H in the standing H^n are part of the glyph. The struck superscript could be n or q. The incomplete parenthesis at that line's left and the final unfinished formulas are retained.
+The final format check shortened P11's ink description to the twelve-word limit. Its original LaTeX reading is preserved.

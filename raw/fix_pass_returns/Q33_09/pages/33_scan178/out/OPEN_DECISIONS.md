@@ -1,0 +1,4 @@
+The prompt for P13 suggests a missing margin note. Its ink was first described with P09 because it lies next to the plot on G03–G04. The first-pass marginal observation at P13 refers to the distinct upper-right drawing, which already has its own row P12. The P13 decision uses the full right-hand note and adds it only once.
+The low mark under the first F in the derived tensor is a thin slash-like dab without a bowl. The next F has a thick wedge with a projecting tail, so its possible q is retained. The final raised mark at R is a solid dot, unlike the dotted i after Ext.
+The spectral sequence's subscript has the cap and straight downstroke of 1. Its identifying terms would often be called E2, but the written page number is transcribed.
+On the graph, 2d is written without a minus even at the lower end of the vertical axis. It can label the depth of the rectangle. No sign has been supplied.

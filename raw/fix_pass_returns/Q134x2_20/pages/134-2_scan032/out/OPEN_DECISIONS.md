@@ -1,0 +1,4 @@
+P01 occupies only the interior of a pre-existing xout command. The close-up shows superposed characters and three surviving letters, so the adjacent extra row removes the xout command while preserving the place's brace structure. The lower type cannot be separated into three certain letters.
+The header shows 17 over the old number. The base records the earlier form as 9 prime. Its loop is visible beneath the 1. The strokes at the 7 no longer isolate an earlier prime, so the original reading of the substrate is retained.
+The repeated C subscript is a typewriter lowercase o used as the zero index. The shape here matches scan 29 and scan 30. The page retains the letter shape, and the mathematical note gives its meaning.
+The hyphen of grou-poid marks the margin note's line break. The asterisk stands outside the swath of pale cancellation. The two circled crosses elsewhere in the left margin have their own closed outlines.

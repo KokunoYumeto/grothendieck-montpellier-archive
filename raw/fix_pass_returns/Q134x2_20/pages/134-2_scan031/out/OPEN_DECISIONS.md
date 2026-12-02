@@ -1,0 +1,4 @@
+The unspecific margin hints led the initial observations to the upper-left 9 and the central revised 16. The base anchors locate P24 and P25 at the new section. P24_c02 and P25_c02 show those requested sites. The initial P25 close-up also resolves the superseded numeral at P23.
+P25 is a displaced n below the line at the right edge. The marginal convention keeps the secondary impression without doubling n in the running word.
+The listed P08 span contains only the apostrophe. Its observed position before n cannot be set inside that span. Two adjacent extra edits relocate the existing n across the decided mark, preserving the original four typed letters and the single pen stroke. This records the spelling wo'nt.
+The right edge cuts through the typed ending of “mathematicia” before the following line's “an”. The surviving group does not establish a different final key, so the repeated letters remain as in the base.

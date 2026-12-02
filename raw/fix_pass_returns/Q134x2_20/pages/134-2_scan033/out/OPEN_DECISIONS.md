@@ -1,0 +1,3 @@
+The superscript after S has ink with several protruding strokes and a flat dark base. One close-up resolves the subscript n and favors a cancelled character above it. A heavy star remains a possible reading. The restriction to both hemispheres explains the preference for a source with no standing superscript, without identifying what was cancelled.
+At P09 a faint short mark below o might be the foot of an earlier letter. It does not show enough of a p to transcribe a second letter there. The added final s is clear.
+B has a separate underline at the later occurrences of the category with infinity subscript. In the first object-set equality the lower bowl of B is its final stroke. This difference is visible in G01 and P04_c01.
