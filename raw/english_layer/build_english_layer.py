@@ -5,7 +5,9 @@ Claude Opus 5.5 at effort max, 22 Nov 2026. Rebuild after each run or intake:
 It reads, and never edits, the runs and the text of record. A run is a folder translations_en_<date> with files.tsv
 (id, cote, scan, source, sha256, ...) and en/<cote>/<id>.tex; the run of 17 Nov 2026 has an older layout and is read
 separately. A page held for its content is never copied, whatever run translated it. Where the French has changed
-since a page was translated, STATUS.tsv says so: that is the list of pages to translate again.
+since a page was translated, STATUS.tsv says so: that is the list of pages whose English takes the changes of the French. They are
+never translated again (the user, 1 Dec 2026: "You're not allowed to retranslate that. That's insane."); a Pro prompt carries the
+changes line by line (pro_prompt_builds/ARCHIVE_READERS_20261201).
 """
 import collections
 import csv
@@ -74,7 +76,7 @@ for key in sorted(state, key=lambda k: (int(info[k[0]]["order"]), k[1])):
         run, src, french = english[key]
         now = T / "text_of_record/pages" / c / ("%s_scan%03d.tex" % key)
         same = bool(french) and now.is_file() and sha(now.read_bytes()) == french
-        status = "English, current" if same else "English from an older French: translate again"
+        status = "English, current" if same else "English from an older French: carry the changes"
         dst = L / "pages" / section / c / ("%s_scan%03d.tex" % key)
         data = src.read_bytes()
         if not dst.is_file() or dst.read_bytes() != data:
@@ -128,7 +130,7 @@ for c in sorted(count, key=lambda c: int(info[c]["order"])):
                 "| Cote | Title | Pages | English, current | English, older | To translate | Other |", "|---|---|--:|--:|--:|--:|--:|"]
     n = sum(k.values())
     cur = k["English, current"]
-    older = k["English from an older French: translate again"]
+    older = k["English from an older French: carry the changes"]
     todo = k["second pass done: to translate"]
     title = re.sub(r"\[[0-9]+\]", "", info[c]["title"]).replace("|", "/")
     title = title if len(title) <= 110 else title[:107].rsplit(" ", 1)[0] + " ..."
