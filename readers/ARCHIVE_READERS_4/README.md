@@ -12,7 +12,7 @@ holds their LaTeX sources, the masters, the shared style, the build scripts and 
   - A doubtful reading shows its first alternative, with a faint dotted underline that links to the scan of its page.
 - **Full edition** (`EN_full`, `FR_complet`): to check a reading.
   - Every alternative reading, deletion, insertion and marginal note of the manuscript is kept.
-  - After each scan comes an apparatus, which quotes the source markup of each mark literally.
+  - These stand in the text itself: deletions struck through, insertions between angle brackets, alternatives side by side.
 
 | Set | Cotes | What it is |
 |---|---|---|
@@ -55,6 +55,18 @@ holds their LaTeX sources, the masters, the shared style, the build scripts and 
 `SUSPECT_READINGS.tsv`, `CHECK_EVENTS.tsv`, `REPORT.tsv` with `REPORT_EXCEPTIONS.md` and `.tsv` (the supplied checker's output and
 every flag explained), `REVIEW_COVERAGE.tsv`, `TYPESETTING.md`, `OPEN_DECISIONS.md`, the per-book link and scale tables, `style.tex`,
 `scripts/`, and the run's own README as `RUN_README.md`.
+
+## Rebuilt on 2 December 2026
+
+The run delivered books in which every scan began a new page, and full editions with an apparatus after each scan that repeated
+every mark of the text. On 2 December 2026, about 19:30 UTC, the books were rebuilt by Claude Opus 5.5 at effort max
+(`rebuild_readers_flow.py`) with two changes to the run's own sources, recorded at the end of `style.tex`:
+
+- **The text flows:** a new scan starts a paragraph, not a page, and its number stays in the margin as the link to the scan.
+- **No apparatus is printed in the full editions:** their marks stand in the text itself. The masters and the records keep
+  every entry.
+
+No word of the text changed.
 
 ## Rights
 
