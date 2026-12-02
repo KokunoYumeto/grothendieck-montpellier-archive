@@ -1,0 +1,7 @@
+## Ink recorded before the editor's questions
+Pro 618, line 8. P12_c01: f with a low α, immediately followed by g with a low β and (x). The left upturn of the line below is at the right edge of α, in the gap before g, well right of the stem of f. It runs under gβ(x) to the closing parenthesis. A separate λ is below. G04 continues =λgβ(x) ≠ fαgβ(y) = λgβy), with a cramped left-hand curve at the last y.
+Pro 619, line 13. G04 and the foot of the page: « M1 à M4 et M11 » with the 4 retraced, « pour tte partie », an overwritten word with « modérée » above it, then Y. The text describes common zeros of a finite family on X. At the bottom the family « sépare les pts de X », followed immediately by a parenthesis, and the next line starts « X/Y est un espace modéré ». X01_c01 leaves white space after X, without a set difference or a following Y there.
+
+Pro 618. P12_c01 shows the left upturn at the right edge of α and the right upturn under the closing parenthesis. Keep the agreed underbrace beneath gβ(x). λ below it is certain. The previous definition gives the intended scalar, fα(x).
+Pro 619. X01_c01 and X02_c01 show « les pts de X », then « (donc X/Y …) ». The earlier X∖Y has a separate oblique stroke and a Y in G03. Neither follows this X. Keep the wording and flag its scope.
+G04 has a clearly crossed 4 in the axiom range. A heavier cap on the upright may be retracing or an earlier digit, whose identity cannot be distinguished. The competing paragraph-length readings for P14–P16 are treated at their local sites.

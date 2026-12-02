@@ -1,0 +1,10 @@
+# Open decisions — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q156x5s_03, Q156x5s_03_156-5_023
+
+Blind record for 114. The standing lines give A′° contained in A contained in B, then A′° contained in B′° intersect B, then B′° intersect B unequal to a long-tailed empty sign (P16–P18). In the conclusion the B on the left has a clean prime followed by a kinked high loop, apparently crossed. The relation has an open outline with a small internal nub that the plain inclusions just above do not show clearly. The right B is bare (P19_c01–c02).
+Blind record for 115. Condition a) has an inserted F-double-angle-G and says “Il n'existe pas de raffinement de G autre que F, parmi ceux dont F soit [or est] une sous figure”. The summary after “F est” shows a flat opening, a small crossed middle before the only clear i dot, and a final tall l. I read maximal (P23_c01). The order is a less-than sign with a second bar, glossed as the relation de sous-figure. Condition b) has a second F-double-angle-G insertion and equal supports (G02, P22_c01, P25_c01–c02).
+
+114. The script's offered membership reading has a plausible basis in the tiny inward turn. The two close-ups show no independent horizontal middle stroke. I read it as the cramped inclusion required by the target written above; this part of the decision uses sense. The separate raised prime survives, followed by a crossed loop. Both features remain in the transcription.
+115. The choice minimal/minimum omits the word permitted by the crossed middle, single i dot and terminal l. I read maximal, as recorded before opening the editor's question. It describes the absence of a proper larger refinement containing F for the written subfigure order. No order has been reversed.
+The automatic crop for P12 sampled an earlier cancellation in the same line. Its own marks are visible at the lower right of P10_c01 as well as at the right edge of G01. Where their earlier shapes cannot be distinguished they remain doubtful.
+
+The first 45-minute checkpoint was saved in the closing call at approximately 53 minutes after packet staging. The five completed page records were then verified by finish.py.

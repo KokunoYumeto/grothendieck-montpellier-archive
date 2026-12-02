@@ -1,0 +1,7 @@
+# Ink observations and decisions
+
+Pro 497, line 26, recorded before opening the question. G03 spells out the model A×B → B×C, labelled inj₁ ∘ pr₂, then “Pour vérifier (ii) … considérons R=P×Q”. Just below, the struck little group before v looks like pr with a short terminal stroke. After the equals sign P08_c02 shows dot over i, a long hooked j, a lowered angular 2, an open u, descending p followed by r, and a second lowered angular 2. Thus the page reads v = inj₂ u pr₂. The last 2 and the first 2 have the same baseline drop and rising start. In G04 the next part ends “pour v, donc on est ramené au cas où P=Q.”
+The second construction at the foot is R=P+S, v=u⊕[dark oval over upright] with subscript S. The doubled zero-shaped oval has a thinner vertical within it and a detached point just to its left (P14_c01). The first construction's repeated 2 is independent of this overstrike.
+
+497 stands. P08_c02 shows two low 2s; the one following pr has the same short foot as the one after inj. The upper model in G03 uses inj₁ ∘ pr₂ for different source and target products. The written endomorphism on P×Q fails its domain check before u. No change was made to the final pr₂. P08_c01 concerns only the cancelled start.
+P14 is a separate overstrike: the small mark to the left of the oval and the vertical through it account for id before the heavier zero. Only one lowered S is present. P04's spaced flat stroke differs from the two compact successive s strokes on scan 140, G06. This favours “sous” locally but does not settle it.

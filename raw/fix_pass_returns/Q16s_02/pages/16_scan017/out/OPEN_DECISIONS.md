@@ -8,4 +8,4 @@ Pro 541 specifically asks about the projector below (w_i L^{n−i}−1). P08_c02
 
 P26 is the interlinear word déjà and is entered once, at its leader in P06. The final word beside P27 continues with de on the next body line, so P13 joins those two fragments. P29 would repeat the one 16 already in P28.
 
-The standard LaTeX command \textcircled records the oval around Non. This edit is supported by G05 and G06. X02_c01 inspected an unrelated possible reading by the second E*, which has insufficient evidence for an edit; it is not evidence for the oval.
+The packet’s TikZ figure convention fits an oval to the full word Non. This edit is supported by G05 and G06. X02_c01 inspected an unrelated possible reading by the second E*, which has insufficient evidence for an edit; it is not evidence for the oval.

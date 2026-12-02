@@ -1,0 +1,6 @@
+none
+## Ink observations before the comparison (scan 20)
+At the band for 648, the second list of data gives X with a small * at the upper right, Y, then X with a single centred dot, and X_i with an upper-right star. The words immediately following are « parties fermées de X, »; the final X has clear paper above and to its right. The next line explicitly starts with dotted X followed by a horizontal arrow to Y. In the lower criterion, the X after « bord de » has a separate dark overhead mark as well as an upper-right star. The added transversal aux is above the crossed compatible avec les. Both occurrences of the necessity/sufficiency formula have an f-stroke followed by a point, a small t or et and « s. ».
+## Decisions
+For Pro 648 I kept bare X in « parties fermées de X ». X01_c01 covers the exact two-letter end of the phrase. P08_c01, P09_c01 and P10_c01 show the contrasting decorations at its beginning. No extra replacement is warranted at row 648. The repeated bord/bordant pair was checked on G03: bord ends with the ascender of d, without a subsequent n or crossed t.
+The timed checkpoint was saved when the first 45-minute interval elapsed. The packet also explicitly calls for series_checkpoint.py in the closing call with FEEDBACK.md and finish.py. I treat that last checkpoint as part of final packaging.

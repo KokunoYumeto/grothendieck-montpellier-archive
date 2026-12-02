@@ -1,0 +1,12 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q16s_02, Q16s_02_16_038
+
+Ink before the editor's questions. Pro 546, line 9. G01/G02 contain two different nearby sums. In the first kernel display the returned j on the underlined P and on the next P differs from the dotted i below the latter coproduct (P04_c01–02). In the parenthesis P05_c01 shows a short level n before ≤i, with no separate −1 there, then ≤2(n−1). A short earlier lower index is crossed through above the new bound.
+Pro 547, line 15. The sum after « coïncide » (P08_c01) has i+j followed by two short nearly level strokes at n−1. L_X has a hooked j, P a dotted i. In the next kernel display P13_c01–02 show raised i on both P's, a retraced left range and two crossed strokes followed by a dark terminal stroke in the right upper limit, apparently n+1. The left upper limit is n−1.
+Pro 548, line 36. P19_c01 shows id with low Y, a sum, then a p with two crossing diagonals below, X. The raised letter has the closed return of j. Beside it the first projector line in G05 has p_X^j, and the next line gives p_Y with the forked tail of Y (P19_c02).
+Pro 549, line 47. At the final equation P20_c01 shows raised stars on both of the first φ's, after the two Λ_X's. The last φ, before Λ_Y, has a low star in G05. The p's have small i above, X below on the left and last ones, Y below the middle one. The formula just above has low stars after φ throughout.
+
+Pro 546–549. In 546 retain the bound i and the summand P^j (P04_c02). In 547 retain n+1 on Y (P13_c02). In 548 retain X under p next to id_Y (P19_c01). In 549 retain the first two raised stars (P20_c01) and the last lowered one (G05). Their mathematical conflicts are flagged. The possible terminal sum above the corrected bound in P05 has too little uncrossed ink to resolve.
+
+G03 places the left relation of P16 outside the detailed index crop. The group picture shows the stroke but leaves its curvature doubtful. P08_c01 supplies a separate comparator: the level-ending j in the bound joins the upper of the two short strokes of =, while the letter above P is a separate dot. The agreed equality is retained.
+
+The checkpoint instructions call both for a checkpoint in the final call and for exactly one every 45 minutes. Checkpoint 01 was made at the first elapsed interval. Apply the 45-minute cadence through finishing, without duplicating that checkpoint a few minutes later.

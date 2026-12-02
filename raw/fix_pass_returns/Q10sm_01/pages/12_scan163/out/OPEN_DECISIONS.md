@@ -1,0 +1,5 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q10sm_01, Q10sm_01_12_163
+
+Pro 505, scan 163, line 10. Under the Hom formula, the long underline runs from « la forme » through the second « forme ». The following sign has a looped head and a long descending stem, with a much darker low return and a detached point just to its right. The first reading is phi-subscript-i (P05_c01). Compare the looped phi before the comma and open-forked psi after it in P11_c01, and the crossing strokes of chi at the start of G01. « définie » and the following « positive » have separate underlines.
+
+Pro 505. The clear upper 2's on the preceding line bend back into a distinct foot. At P05 the dark return joins the tail of phi and there is a single dot to its right. Retain φ_i and record the potential degree-index slip. G01/G02 distinguish the looped phi, open psi and crossing chi. The upper first h in P04 is overwritten in two densities; case and order cannot be recovered with confidence. X03_c01 confirms the indicative « est » in the underlined requirement. X02 preserves the barred-m shorthand seen after « au » as a barred Roman m.

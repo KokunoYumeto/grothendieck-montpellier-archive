@@ -1,0 +1,8 @@
+# Q149s_06_149_105
+
+Pro row 173, TeX line 9, before opening the editorial question. G03 describes the fundamental group as a profinite outer group, then reads « et si » followed by a tilded X. The tilded X is « un rev. universel profini de » followed by a two-lobed script E and a smaller cross at its lower right. P06_c01 shows both characters: the E has an open top and returning foot, the X has two intersecting diagonals. In formula (2), P07_c01 shows the subscript X and parenthesized raised tilded X on E, then π₁(X; X-with-tilde) and Aut with a lowered X applied to X-with-tilde.
+
+Pro row 173. The two-lobed letter in P06_c01 matches the group letter of (1) and (2). The lowered cross is its subscript X. Keep both. Formula (2) identifies the deck transformations over X, so X is the expected base of the cover. The mismatch is flagged.
+P10 and P11. The upper X of the added equality is visible without an independent tilde; ink higher up belongs to « souvent ». The comparison with formula (2) is flagged. Above the A after si, a second short curved stroke shares a point with the rising insertion leader but ends separately. That A carries a tilde.
+The repeated base point has a short top turn and one main descending bend. A hasty ξ can have the outline seen here. ζ is listed first; the same alternatives apply inside formula (3), the cover label and the prose.
+Checkpoint timing. The 45-minute checkpoint was saved and offered when due. For the final call, apply the instruction to save checkpoints only at 45-minute intervals and run the checkpoint script only if another interval has elapsed. The final archive includes the later work.

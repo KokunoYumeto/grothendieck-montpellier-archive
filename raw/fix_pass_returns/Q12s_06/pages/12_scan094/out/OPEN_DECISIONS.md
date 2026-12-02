@@ -1,0 +1,10 @@
+# Open decisions
+
+Scan 94, Pro 469, ink before the editor's question. After « est dual de », G01 shows H with a raised zero, X, looped Hom, F and doubled Q with a lowered looped ell. In P06_c01 exactly two right parentheses follow n before the equals sign. In P06_c02 the right side is H with raised zero, X, F with a shallow caron, then (n), with no minus in the twist.
+
+Pro 470, also before the editor's question. The small inserted donc has its own leader (P07_c01). The following word begins with a deep p, ends in crossed t, and reads purement (P08_c01). The line gives weight 2n, then « D'autre part » followed by H carrying raised 2n−1 and lowered ! (P09_c01). The next line gives the dual H with raised 1 and the internal Hom into Q_ell(n). The comparison of weights has 2n−1, underlined et, and 2n−2. The slanting note is distinct from the Modulo conjectures de Tate note below it.
+
+Pro 469 stands. P06_c01 and G01 show two separate closing curves after n and then an equals sign. The mathematically required third closer has no stroke. P06_c02 confirms the entire right member, including the caron over F.
+Pro 470 stands on the weight, and the transcriptional doubt on purement is resolved. In G01/G02 the period follows 2n directly. P07_c01 shows the inserted donc, P08_c01 shows purement, and P09_c01 shows the next exponent 2n−1. No coefficient weight is added in the text. The later constant-coefficient case and the general weight calculation are distinguished in MATH.md.
+P11's first impression principe would require a second descender. The two accents, single descender and higher final l in P11_c01 support général. At P25 the two close-ups were also read in a quarter-turn without rescaling to follow the angled lines.
+The timed checkpoint fell while this page was being decided. The packet requests both a checkpoint at finalization and saves only at 45-minute intervals. The single timed checkpoint was saved and offered when due. The final archive will include the subsequent decisions.

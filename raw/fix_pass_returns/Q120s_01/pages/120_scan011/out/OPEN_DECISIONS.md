@@ -1,0 +1,6 @@
+none
+## Observations before consulting the editor
+Pro 615, line 16. The first map has X with a low 1, a shaft thickening at its right, and R carrying a tall I with top and bottom bars (P10_c01). There is no second leg or middle bar on that I. In parentheses, the second exponent has an I-shaped frame plus a right slant and a middle crossbar, giving A (P10_c02). The same amended-looking A follows the quantifier over α in P04_c01. The two exponents differ in the ink.
+
+Pro 615. Retain the distinct exponents. The barred I on the left has one vertical and two serifs. The A on the right has an additional oblique leg and a mid-bar (P10_c01–02), like the A specifying the family in P04_c01. Its form could incorporate an earlier I; the stroke sequence is insufficient to encode a separate deletion there. The shared coordinate set in the proposition is A. The extra row changes both arrows.
+Checkpoint timing. The interval instruction prohibits an extra checkpoint on finishing a page or the series. The other instruction names the checkpoint script in the finishing call. Having saved checkpoint 01 during the last page, the final call checks the interval and runs that script again only if the next 45 minutes have elapsed. The final archive includes all later work.

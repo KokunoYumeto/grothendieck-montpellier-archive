@@ -1,0 +1,7 @@
+none
+## Observations before consulting the editor
+Pro 613, line 14. In item b, X is followed by a short vertical start, a shaft with a tiny terminal bend and the two bars around X (X01_c01). After the rounded category letter, a second rightward stroke leads to (Ens); directly below I read « exact à gauche ». In item c, R and the rounded category letter in R ∈ Ob E are different (X02_c01). The continued line in M01 reads « de R se plonge dans un R^n », with a bowl and diagonal leg in the R after de.
+For the three sloping notes I also viewed the existing packet close-ups turned into reading orientation, at unchanged pixel scale and without clipping or an additional cut.
+
+Pro 613. X06_c01 shows de followed by R, with the same bowl and diagonal leg as the power in P10_c01. The rounded E in G01 and item c has neither feature. Retain the R and flag the category mismatch.
+The neutral anchors for P12–P14 mingle three notes. The upward-sloping left-hand paragraph recorded under P12 in seen.tsv belongs to P13 in the base. The right-hand paragraphs recorded under P13 and P14 together belong to P14. P12 in the base is the horizontal Parler aussi note. X07_c01 is its first close look on the correct lines. X06_c01 documents the unlisted word in Pro 613. For these two mathematical locations, the extra-place prefix makes the crops addressable outside the original locations. At P09 the ink favours the anomalous de la; du fits the sentence. No change was made to the gender of système.

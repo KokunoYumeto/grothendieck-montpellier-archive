@@ -1,0 +1,6 @@
+# Ink observations and decisions
+
+Pro 498, line 25, before opening the question. G02 shows “Pour ceci il f. et s. que M soit fidèle”. One line extends beneath “Pour … que”; a separate line starts under M and continues under “soit fidèle”. X01_c01 shows a dark M with two upright strokes of comparable height, a curved middle and a short lower right end. It differs from T, with its single shaft and wide cap, immediately above (“T fidèle”; “T conservatif”). The word “soit” has been written more heavily. There is no separate top bar or upright of T in the subject.
+
+498 stands. X03_c01 isolates the two uprights and the angular valley of M. Compare H at the top of G01, whose distinct middle stroke runs across the stems, and M in T(M) on G02. The underlined subject has neither H's crossbar nor T's cap. Keep “M soit fidèle” and flag the change of mathematical role.
+The wider X01_c01 established the position of the phrase. X02_c01 inspected part of the upper shaft. Those identifiers were already in use when the comparison with the base text disclosed the two barred abbreviations; the tool declined second cuts under those names. The dedicated close-ups of the two extra rows are X04_c01 and X05_c01, named in each decision. Both show a horizontal above a hooked stroke. Only the plural has the following s. CS09 identifies this notebook shorthand in context.
