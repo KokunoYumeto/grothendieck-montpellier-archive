@@ -1,0 +1,3 @@
+Pro 632, before consulting the question. G01 begins « La donnée de un polygone combinatoire P à n côtés » and leads to a D with a lowered n and a baseline hyphen before « torseur T ». Above that T the ink has (P = ᵀPₙ), with two distinct parentheses and a separate leader. The result after « on associe » has three heavily retraced bars below a raised T with an oblique tick.
+
+Pro 632. P03_c01 resolves the mark as a prime. Retain the written twist and flag the unidentified torsor. The large P08 spans two diagrams. Localize surviving doubts within their labels so that the rest can still be read. The narrow angular forms in the deleted label and evaluation subscript do not distinguish all of their letters.

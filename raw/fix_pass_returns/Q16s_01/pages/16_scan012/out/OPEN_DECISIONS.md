@@ -1,0 +1,5 @@
+# Open decisions
+
+Independent record for Pro 538. In G02 the displayed isomorphism reads $L^{n-i-2\alpha}:P^{i-2\alpha}\Rightarrow L^{n-i+2\alpha}P^{i-2\alpha}\subset M^{2n-i+2\alpha}$. Both horizontal strokes in the left exponent are short and un-crossed (X02_c01). The right power has a visible plus. The broad headed arrow has an extra short stroke under the centre of its shaft (X02_c02). In the preceding map from $M^i$ in G01 the other horizontal stroke has a small upturned thickening at its right end (X01_c01); compare the more prominent head under $L^\alpha$ on G02.
+
+Pro 538 is the agreed place P07. Both sides of the comparison have legible signs. Keep the written minus and flag the degree discrepancy. X02_c01 and X02_c02 were cut for the Pro locator before identifying its row. They show P07; the added French subject in extra row 2 is visible at the far right of G02. The comparisons for P01 are the near-headless arrow of G01, the small but distinct head under $L^\alpha$ in G02, and the heavily retraced head in P07.

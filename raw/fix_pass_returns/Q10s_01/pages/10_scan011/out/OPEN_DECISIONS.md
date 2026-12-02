@@ -1,0 +1,4 @@
+Pro 348, before the editor's question. P15_c01–c02 show two braces labelled with delta of the underlined multiplicity vectors. The first summand has \(m_i d_i\). On the right each factor, including the tall d, has a distinct high tick as well as a low i. I read \(m'_i d'_i\). The right sum has no written bounds.
+After comparison the suggested unprimed d is the expected fixed degree, but the high stroke on d matches the prime over m. The existing prime stands. P15 remains open only for other marks in the longer place.
+P35_c01–c02 distinguish a low, curved stroke from a high prime. I transcribed the former as a right parenthesis and flagged the missing prime and opening parenthesis. The writer may have intended a displaced prime.
+The sign after de in X01 has the same hooked lower stroke as scan 8.

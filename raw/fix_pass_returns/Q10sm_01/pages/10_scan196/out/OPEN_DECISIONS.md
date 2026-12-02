@@ -1,0 +1,5 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q10sm_01, Q10sm_01_10_196
+
+Pro 429, scan 196, line 7. Above the ordinary line « sur Z » has a separate leader. The two factors have low n and n′; the product subscript has n, one short horizontal without a transverse stroke, and n′. At the right stands sigma with subscript zero equals one. In the following embedding phrase the starred map is a plain upright without a visible hook; the displayed map below has a looped descending j. Compare G01–G02 and P05_c02, P06_c01.
+
+Pro 429. Keep the written minus, flag the failed character product, and distinguish it from the plus needed for multiplication. The comparison on X01_c01 also settles the bare upright of P06 as j. Repeated n/q: the weight n has a short horizontal hump, whereas the power q has a heavy descending right stem in G04 and the coefficient at the far right of G05 (P22_c01). The small separate hook in P18 and the obscured trace in P20 remain unresolved. X01_c01 and P22_c01 were made under the packet's first mathematical close-up allowance for the changed diagram and the cropped-off terminal coefficient respectively.

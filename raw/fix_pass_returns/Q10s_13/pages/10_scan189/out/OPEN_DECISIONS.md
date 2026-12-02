@@ -1,0 +1,4 @@
+Pro 425, scan 189, line 3, before the editor’s note. The exponent on ξ is n. The last argument of L_n is E_n, the upper limit of the sum is a lone flat n, and two lowered n’s appear under c in the double-underlined c_nn=1. There is no +1 at any of the three positions (P01_c01–c03).
+Pro 426, line 20, before the editor’s note. The right-hand last row reads E₅=ξ⁴−3ξ²+5. The final numeral has a cap above the hooked body, like the lowered 5 of E₅. In the corresponding left row ξ⁴=2E₁+3E₃+E₅ (P03_c01–c02).
+
+Pro 425. All three top-line indices agree with the preceding page’s written n. Keep them, including the double underline, and flag the conflict with the table. Pro 426. The cap and hooked body of the final 5 differ from the single downstroke of 1 in the first right-hand entry. Keep +5 and flag the arithmetic. The hooked 2 in E₃ also repeats the form at scan 188 P08.

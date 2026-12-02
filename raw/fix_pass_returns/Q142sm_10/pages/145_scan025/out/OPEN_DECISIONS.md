@@ -1,0 +1,7 @@
+## Pro 634, cote 145 scan 25, line 30
+Before the editorial question: the left of (24) has gamma with a low i, then two tilded letters in parentheses. A horizontal strike crosses the lower right-hand expression; oblique hatching crosses the one above it. The standing expression at the right of G05/G06 is enlarged in P24_c02. There is one opening parenthesis after the leading tilded v, then \(\gamma_i(\tilde u)\) and \(\gamma_i(\tilde v)\). I see a single closing curve after u and another after the final letter, with no second close at either position. A long leader passes beneath the expression.
+Immediately below, the text calls the gammas a 1-cocycle; a struck word lies under the replacement group sign with two hats and an exclamation.
+
+Decision after the editorial question. P24_c02 shows exactly one close after the u. A second close there would give the expected cocycle identity, but the manuscript does not supply it. Preserve the standing text and flag (24).
+The upper stroke over the double chevrons differs by occurrence. P12, P21, P26 and P31 have overtraced or hatched waves. At P30 the high hook runs directly into the exclamation stroke (X01_c01); no separate wave can be distinguished there. The struck exponent at the first g in P09 is less clear than the second one (P09_c01 and P09_c02).
+P15_c01 does not separate every letter of the two layers. The earlier doubtful words are retained under the strike. At the far right of P32_c01 the edge obscures the end of the repeated set of indices. The explicit product at its left supplies the set.

@@ -1,0 +1,5 @@
+Pro 561, scan 10, ligne 17. Le contre-exemple de G03 porte $X=\mathbb R[x,y]/(x^{7}+y^{2})$, $Z=\mathrm{Spec}\,\mathbb R$. Dans X01_c01, la marque de x part à l'horizontale vers la droite puis retombe presque verticalement, sans reprise à droite à la base. Dans X01_c02, celle de y descend en courbe puis repart nettement à droite. Je lis 7 pour la première et 2 pour la seconde. Au-dessous, le diagramme envoie x et y sur 0.
+
+Pro 561. L'édition garde 7. X01_c01 et X01_c02 séparent les deux exposants et leurs terminaisons. L'exposant 2 conviendrait au contre-exemple et ne correspond pas à la terminaison du premier chiffre. L'absence de changement en P24 ne demande aucune ligne dans extra.tsv.
+P36. La ligne donnée par le repérage se termine à droite par une parenthèse. Le numéro est en réalité tout en bas à gauche de page.jpg; le premier agrandissement a suivi la ligne et non le folio. L'allocation des agrandissements ordinaires était atteinte. Lecture 9 sur le petit original, de confiance moyenne.
+Comme sur le scan 8, le red abaissé de G01 n'a pas d'accent séparé.

@@ -1,0 +1,4 @@
+Pro 559, scan 6, ligne 17. Avant la question de l'éditeur, G04 donne c) ∃ un point maximal, petit x ajouté avec un renvoi, « de G tel que », puis $u^{-1}(x)\ne\varnothing$. P19_c01 montre la capitale ouverte, à panse arrondie et retour court, comme G dans u(G) ligne suivante. Le H de l'énoncé de u (P07_c02) a deux hampes et une traverse. P20_c01 isole le moins et le 1 en hauteur et le signe d'inégalité surchargé.
+
+Pro 559. Garder G. Son contour ouvert n'a ni deuxième montant ni traverse de H. La lecture proposée H rétablirait le type de la fibre, comme dans le corollaire biffé au-dessus. La discordance est signalée dans flags.tsv. Pour a) en P25 le petit rond fermé a pesé davantage que l'ordre attendu de la démonstration.
+Le repérage initial de P39 avait pris le début de la longue note de gauche (P40). P39_c02 retrouve la courte addition rayée en marge droite de la ligne sur la spécialisation. P07_c02 retrouve l'étiquette au-dessus de la flèche.

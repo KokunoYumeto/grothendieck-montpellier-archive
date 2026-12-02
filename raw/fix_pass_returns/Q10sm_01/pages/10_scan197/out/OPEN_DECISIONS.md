@@ -1,0 +1,5 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q10sm_01, Q10sm_01_10_197
+
+Pro 430, scan 197, line 31. G03–G04 show a standing c with subscript p,p+1 and a low alpha on sigma. The last line has sigma-subscript-alpha times e with 0 and p+1 beneath it, followed by e with alpha and p+1 beneath it. The weight after « est » is alpha, a crossed plus, a long descending looped p, and a separate shallow n, on the same baseline (X01_c01). After the comma a horizontal crosses et. The final word after le begins p and a tall looped l.
+
+Pro 430. The subscript p after the comma descends on the left like the p of the coefficient on the preceding line. In X01_c01 the p has a deep stem and a loop; n has only a shallow arch. Both block lengths are therefore p+1 on the ink, even though n+1 is needed. The X01 close-up checked the unlisted weight expression, which already stands correctly. For the degree letter, compare the long right-hand descender of q on 196 (G04 and P22_c01) with the short two-legged exponent on 197 (P08_c01). A remnant under the n at P13 remains in doubt.

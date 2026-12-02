@@ -1,0 +1,3 @@
+Scan 28, repère neutre 50, l. 2. La condition écrite contient $X,Y\in F$, puis $Y\in F'$ avec prime nette. Le X devant le signe ≤ a une troisième traverse, distincte du signe. Après la flèche on lit $X\in F)$, sans aucune prime entre F et la parenthèse. L'objet déclaré figure à la ligne suivante est bien F prime. Photos G01 et P05_c01–P07_c01.
+
+Pro 50. La prime attendue après le dernier F ferait de l'implication une condition de fermeture. Les primes de P03, P05 et P07_c02 sont isolées et nettes, alors que P07_c01 montre un espace vide avant la parenthèse. Conserver le F de P06 et signaler le lapsus. Les variantes qui englobent toute la proposition n'ont pas de signe de doute correspondant sur le feuillet; leur portée a été ramenée au fragment de chaque ligne.

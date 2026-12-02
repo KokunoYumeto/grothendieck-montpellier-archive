@@ -1,0 +1,3 @@
+Pro 89, line 38, before the editorial note. Beneath the equality F=G, the line « suffit de prouver » has F, an open angle with a short distinct low bar, then G (X01_c01). After i.e. there is a correction before X ∈ M. The condition reads X ≤ F ⇒ X ≤ G. The last comparator is retraced (P09_c01). The sharper angle after « prouver » differs from the deeply curved subdivision sign above in (**).
+
+Pro 89 is the comparison in the running prose before the automatic slots for i.e. and the implication. The lettered whole-paragraph alternative extends across several local slots. Each automatic answer resolves its own stretch, and X01 corrects the comparison where the base actually contains it.

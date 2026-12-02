@@ -1,0 +1,9 @@
+none
+
+Ink observations before the editor, 204, lines in G06/G07. In « et de » \(\xi+\eta\in\cdots_2\), the common stem has a T crossbar and a separate, broad L foot (P23_c01). The foot meets the low hooked 2. In the following line a small cross at the exit of \(\xi\) precedes \(\eta\) in parentheses. A distinct upper curl follows the parenthesis. Then come \(-4\xi\wedge\eta\ne0\) and a short crossed word. P24_c01 isolates the first group. At « Notons » the next line begins a wholly cancelled expression, \(\xi^2+\eta^2-2\xi\eta\ne\), with no 0 after the final bars (P26_c01).
+G01 has two long underlines in the heading, an insertion of \(\Sigma\), a separate insertion of « un K de », and another underline under « pts marqués ». P02_c03 shows a comparison colon on that second line. G04/G05 have leaders for « (distinctes) », the line identifying \(L_2\), and the pair. In G07 the final sum in parentheses is struck. The star-like fleck on the last \(\mathbb C\) touches its upper arc (P28_c01).
+
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q148s_03, Q148s_03_148_038
+204 (P23). Changed the reading to \(\xi+\eta\in\deleted{T}L_2\). The crossbar survives above a shared stem, and the long lower foot runs toward the subscript. The stroke order is inferred from the sum's type. The CS11 doubled T has a second upright inside a bowl, absent here.
+P24. The short transversal joins the exit stroke of \(\xi\); it contrasts with the wedge in the second product. P25/P26. A single close-up of each cancelled passage leaves a word and a product sign unresolved. P29. The crossed ending favours choix in the hand, while élt is idiomatic. P28_c01 shows a fleck attached to the C in the last line. Its strokes do not establish an independent superscript.
+The last line joins « au » before « signe près » in one movement, with an open a leading straight into u. There is no separate un.

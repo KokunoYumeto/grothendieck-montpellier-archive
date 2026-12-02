@@ -1,0 +1,6 @@
+# Open decisions
+
+Independent record for Pro 534, before the editor's question. Near three-quarters height the last vanishing formula reads $\pi_\beta u\pi_i=0$ si $\beta\ne i+\nu$. The index following the crossed equality has a short bowed body and a detached dot. Compare the long downstroke and lower loop of the j in the orthogonality condition above. G05 and X01_c01. The adjoining marginal brace gathers four lines beginning « Regarder les modules sur » and ending « comme dessus » (G06, P29_c01).
+
+Pro 534 corresponds to P18 in the preceding line of the same band. The full equation, including its initial product and equality, was independently recorded in P18 and enlarged in P18_c01. Its long low stroke is j in both left projectors, unlike the short i under the sum. The written sum is retained and flagged. X01_c01 tests the following inequality, which stands and needs no extra correction.
+The initially assigned M01 misses most of the left note and all the right note. P30_c02 and P31_c02 locate them on the page and G06. Because the right note's article and cancellations remain doubtful, its original brace layout is retained with the doubt scoped to the words. P31_c01 sampled a body line, outside the note, and supplies no evidence.

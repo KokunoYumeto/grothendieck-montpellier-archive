@@ -1,0 +1,5 @@
+# Open decisions
+
+Before the editor’s question, the base scheme is S. In G02 the functor sends X along a plain-tailed rightward arrow to X_et. After « la 2-catégorie des … topos au dessus de » the initial has two crossing arms: X_et (P05_c01). After the pair X_et ⇉ Y_et, the phrase « au-dessus de » instead has the curved S_et (P09_c01). The first « pleinement » is crossed. The two maps of schemes are named f,g and the two maps of topoi have et below them. After « égaux ) et » there is a hooked lower stroke beneath a bar. The final example uses a rounded E indexed by K, and an interlinear re before trouverait.
+
+Pro 157 contains two questions. The first occurrence is plainly X_et (P05_c01); comparison with the later S_et (P09_c01) identifies the mathematical slip. The declaration of f and g has two right-hand heads, so the extra correction is a parallel pair, visible in X01_c01. The terms « pleinement » and « fidèle » later each have a separate underline. The abbreviated autom has the same short body in the two lower lines and at the foot; there is no basis to expand it.

@@ -1,0 +1,4 @@
+Ink observations at the neutral locator before opening the editor’s TSV.
+Pro 508, line 25, G04, P09_c01/c02. The display reads 1, an open membership sign and B with two negative-unit twists. The second letter is a two-stroke Λ, separate from its opening parenthesis. In the first argument a peaked letter slopes right, then curves up to meet the side of the opening parenthesis. This makes the joined group look like M. The other M’s inside B on G02 have two high stems and their own following parenthesis. The next line has Ψ with a low Λ(-1).
+
+Pro 508, line 25. P09_c01 shows the first letter joined to the curved opening parenthesis. P09_c02 has the angular Λ and the same parenthesis separated. The canonical form and Ψ subscript favour the two-Λ reading. The defective first argument in the base changes to Λ(-1). Letter A gives the meaning in words; the answer uses the corresponding mathematical LaTeX.

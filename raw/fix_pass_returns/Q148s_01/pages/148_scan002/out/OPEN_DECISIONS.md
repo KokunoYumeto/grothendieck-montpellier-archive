@@ -1,0 +1,7 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q148s_01, Q148s_01_148_002.
+Before opening the editor’s note, I recorded X in P08 and described the square at the same height. Its left-hand crossed words are P18. The two notes are horizontally separated. P18_c02 also caught the kernel annotation.
+Pro 189, line 40. The focused P08_c02 shows a closed left loop on α and a separate high tick to the right of the permutation sign. Compare the open crossing of X directly above in P08_c01 and the plain indexed permutation sign in P03_c02. The base reading stands for both signs. The expected X and unprimed target belong in the mathematical note.
+The upper-right corner of the sheet cuts through the separate closing parenthesis of P01. Its two tips remain. In P09 the diagram uses two unequal dots and a diagonally crossed curved mark. The direction of its upper edge is unresolved. The paper’s low left hook and top head mark the vertical inclusion.
+For P18 the strike lies above cocart. The shape below it remains too compressed to settle the struck word. P19 has no separate marginal star visible before NB.
+P15 and P16 carry dark cancellation marks at exponent height. Their former content, possibly !, cannot be recovered securely. The starred S subscript is separately visible at both places.
+P11 uses the standard LaTeX command \downharpoonright for the downward shaft with a single right barb.

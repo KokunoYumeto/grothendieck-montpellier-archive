@@ -1,0 +1,6 @@
+# Open decisions
+
+Ink note saved before the editor's question. Pro 102, line 9, G02–G03. C2 says Φ is the sup of the irreducible objects below it; its formula has a low X on Φ, then {Y∈Φ | Y≤X}. At the right edge after « pour », the letter has an oblique stem and a separate short upper arm: Y∈Φ (P04_c02). This differs from the two crossing obliques of subscript X (P04_c01) and the X after ≤. The terminal family letter has a looped stem and foot like Φ in G01. The class letter in G01 and near the end of G03 has a long sweeping head across the stem. The plain F of X∈F in G04 has short arms to the right. The dark G02 form has an additional lower hook.
+
+Pro 102. The two forms are on one line: P04_c03 shows the crossing X after the order sign; P04_c02 shows a Y with its left arm stopping at the sloping stem. Keep « pour Y∈Φ » and flag the free index. No extra edit is justified there.
+At P03 the lighter bar and head are F-shaped and follow the dark upright. A second family letter was considered, but there is no separate bowl, foot or strike. At P07 the detached high tick can belong to either layer. At P20 the last bowl lacks the full downstroke of the Ψ elsewhere on G05, so the intended family is not supplied as certain.

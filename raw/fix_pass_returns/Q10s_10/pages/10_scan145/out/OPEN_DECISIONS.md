@@ -1,0 +1,1 @@
+Pro 404 and 405. Before opening the companion I recorded the right endpoints i(q+1) and σ(i)(q+1) in seen.tsv. P20_c01 and P20_c02 settle the order. The block-length test calls for moving q outside both parentheses; the transcription keeps the ink. The (18) line in P18_c01 has a separate typing problem. The folio 144 is recorded once.

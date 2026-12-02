@@ -1,0 +1,4 @@
+Repère neutre 53, l. 37. Le titre Fig 1 est entouré. La phrase commence « Si X ∈ M, l'ens », puis une insertion donne F avec indice X, égal à M indice ≤X. Juste dessous, les trois caractères après « des » sont une fourche Y, le signe ∈ et une grande croix X. Celle-ci a deux diagonales, alors que le M de « X ∈ M » et le M de la formule ajoutée ont des jambages hauts. Le signe taché à la ligne suivante conserve un chevron et une barre basse entre Y et X. G03, G04, P23_c01, P25_c01.
+
+Pro 53. L'inclusion proposée dans M rétablit le domaine voulu, mais P23_c01 montre bien « Y ∈ X » au-dessous de l'ajout, à droite. La croix finale ne présente aucune des hampes du M de l'ajout. Laisser le X et signaler le lapsus de domaine.
+Abréviation après « quand ». L'égalité littérale et le m barré ont été comparés sur X01_c01. La petite vague sous le trait supérieur décide pour le m barré de CS09. La notation conserve la forme abrégée.

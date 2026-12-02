@@ -1,0 +1,8 @@
+# Open decisions
+
+Before the editor's questions. Row 288: X01_c01 shows a small rounded 3 on the source group and a longer descending J with a left foot on the target. Each group has a tilde. Row 289: the line after « On trouve de [double stroke], pour un » continues « autom. qui renverse l'orientation de » followed by a small loop with a straight top running right (X02_c01). It is shaped like σ; the capital group or surface symbols elsewhere have a different outline. Row 290: P28_c01 shows r′ = rσ∞ with a blank above this σ. The preceding g₀ has a tilded σ∞ in G05. In the tuple the first entry is patched, the second is ω′ and the last sign has a roof and a prime. In (41) the left ψ has a prime on its upper ω but a plain low ε.
+
+Pro 288 falls in the agreement list (P01). X01_c01 shows a short double-curved 3 at left and a longer descending J with a left foot at right. Corrected the target in extra.tsv.
+Pro 289: the letter after « l'orientation de » is the small loop and horizontal of σ, matching the σ of P27_c01; X02_c01 shows neither the size nor the angular strokes of the surface's Σ. Keep σ and flag the discrepancy. In that same line G05 shows the barred abbreviation for même after de. The same compact form occurs in the insertion on G01; it is recorded with the standard overline command.
+Pro 290: P28_c01 confirms plain σ in rσ∞. G05 has a distinct tilde over σ in g₀ just to its left. Preserve both and flag the apparent omission. The changed first entry of the following tuple is a separate open decision.
+The diagonal first note and the long NB were photographed together in M01. P35_c02 also covers the NB prose; P36_c01 covers its accompanying drawing.

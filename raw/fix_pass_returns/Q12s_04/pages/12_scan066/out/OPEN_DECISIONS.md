@@ -1,0 +1,3 @@
+Ink before the editorial question · Pro 450, line 6. P01_c01 shows separate dark primes after initial B and final A in B′=B⊗ₐA′. P01_c02 shows a blank after h and a page-long diagonal passing through the following B. P01_c03 shows B with only a low h, « projectif » x-ed through with « libre » above, and A with only a low h after « sur ». Neither localized letter has a prime.
+
+Pro 450. Letter B in readings.tsv matches the typescript. The freeness condition suggested by the editor is recorded in MATH.md and flags.tsv. The diagonal through B also crosses several other lines on the page and supplies no membership sign.

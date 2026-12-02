@@ -1,0 +1,5 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q10sm_01, Q10sm_01_10_193
+
+Pro 428, scan 193, line 9. G04–G05 before the editorial question: « Soit n le plus » is raised over « petit entier ». The minimum uses a low, flat n beneath V. Later V has a small two-humped m, then n+pk under V twice. A short d-initial word after « non nuls » is crossed. The maximal k is followed by a crossed word and k ≥ 1. In the definition of u the low index on X contains two weights separated by a comma. P17–P24 preserve the details. Under the congruence, X01_c01 shows a separate struck line ending in « le plus ».
+
+P17 was first glossed without a prime. A direct comparison with P15_c01 makes its detached, raised ink tick identifiable as the shorter version of the same prime. Retain the written n′ and flag the intended n. The almost horizontal n itself is the same at both places. The older phrase below P15 belongs to the single automatic place P15 and was decided there using X01_c01. Some alternatives repeat the entire paragraph at successive places. Only the local span was set at each place.

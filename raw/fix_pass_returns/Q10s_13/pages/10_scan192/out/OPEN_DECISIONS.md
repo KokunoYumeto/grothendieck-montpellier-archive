@@ -1,0 +1,5 @@
+Pro 427, scan 192, line 3, before the editor’s note. The action is σ_p(λ)t=λ^p t. In P04_c02 the subscript has a loop on a descending stem. P04_c01 shows another p as exponent. In the following parenthesis X01_c01 shows a squat n before entier, with no stem below the line. The later bracket [Y,X]=pX and the last condition j−i=p use p.
+
+Pro 427. Keep the letter n after the opening parenthesis. The action formula and bracket use p; the n in the parenthesis lacks the loop and descender of p and is written outside P04. Flag X01 records the slip. Since the transcription already has n, the close-up calls for no replacement in extra.tsv. At P07 the Lie-algebra letter has a square foot and an angular top; the G in scan 176 ends in a lower loop. The Lie-algebra identifications in G02 have the waviness on the upper stroke of ≃ (CS09).
+
+The feedback instruction mentions running the checkpoint script at the end, while the checkpoint rule limits it to 45-minute intervals. The first interval has not elapsed. The final call therefore writes feedback and runs finish.py, saving the verified final series archive without an early checkpoint.

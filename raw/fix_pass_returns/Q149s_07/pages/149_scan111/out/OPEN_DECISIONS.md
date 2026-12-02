@@ -1,0 +1,9 @@
+none
+
+Pro 177, scan 111, line 10, before the questions. G01 shows X → Y′ → Y. The argumentative line in G02 has E, lowered X and a lone raised short stroke, then a headed arrow to E indexed by Y′. There is no horizontal cap on the raised stroke and no such exponent over the target (P03_c01–02). In (15) the left base is X/Y and the right base X/Y′, with T above both.
+Pro 178, scan 111, line 18, before the questions. The first product following « non plus » has base Y and the second, after « mais », also has Y. Neither lower Y has an adjoining prime in P09_c01 or P11_c01. Both have a long forked leg. By contrast the intervening raised condition begins with a visibly primed Y (P10_c01), and there is a separate short prime in (16), between the lower Y and T (P06_c01).
+
+Pro 177. The raised tick on the source stands. P03_c02 isolates it from both the surrounding line and the subscript X. The target's own prime is beside Y in P03_c01. The mark on the source has no cap from which to read a T. The local prose correction to étant is independent of these two primes.
+Pro 178. The second product has the same unprimed Y as the first. Compare the clear space to the right of Y in P11_c01 with the ink in precisely that position in P06_c01. The base change that is wanted is over Y′. Both discrepancies are flagged.
+The close-up X01_c01 checks a possible cancellation of can. after factorisation. The loops are retraced at the start. The horizontal joins the final letter, and there is no distinct cancelling stroke across the word. Retain can. The extra row for the French participle was decided on G02, not on this provisional close-up.
+In P20 the first reading of the diagonal note followed the last line too early. The grouping of its four lines in P20_c01 places avec fibres after mais and pas néc. conn on the final line. The final abbreviation point is unresolved.

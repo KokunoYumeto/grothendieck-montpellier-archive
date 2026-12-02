@@ -1,0 +1,5 @@
+Pro 149, line 4, observed before opening the question. G03, X02_c01: after f,g and the colon there are two parallel rightward strokes between X and Y, each darker at its right tip. They differ from the single stroke after f in X01_c01 and from the two strokes of equality between the induced maps in P15_c01. Both induced maps have a lowered 1. P18_c01 shows a bare Y in parentheses after π₁, with no bar. The line ends with f=g after alors.
+
+Pro 149 changes at X02. The proposed direction X to Y is supported. Preserve both shafts with the standard LaTeX command \rightrightarrows. The adjacent actual equality in P15_c01 has neither of the terminal ticks visible at X02. X01 is the single-arrow comparator.
+P11 retains the uncertainty between a handwritten universal sign and his abbreviation for tout. Both quantify the following morphisme. P27 preserves the packet's doubtful transcription under the cancellation after its one close-up. P29 is a duplicate proposal for the single folio P28.
+The bar above the wavy m at X03 spells même. Its upper stroke differs from the two shafts between X and Y.

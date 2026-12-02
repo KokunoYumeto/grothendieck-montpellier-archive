@@ -1,0 +1,6 @@
+# Open decisions
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q156x3s_03, Q156x3s_03_156-3_034.
+Pro 30, independent ink record. Ceci dit is followed by a braced pair. The second member has a light crossed X under a darker forked Y; its upstroke returns at its tip (P08_c01). After modéré a short word is struck, then the pair contains Fr X and Fr Y. On the next baseline the consequence has Fr X, rounded union, Fr X (X01_c01). Both X's in the union have clear crossed arms. The Y in the brace pair above has a descending fork.
+M01 contains only fragments of the slanted marginal note. P14_c01 from G02 shows the whole note. It was also viewed turned at unchanged scale to determine the extent of both underlines.
+Pro 30 stands at the queried union, a likely slip. G01 has Y in the preceding pair, but the two letters in X01_c01 are crossed X's. The mathematical analogy supplies Fr Y only as an editorial note. The earlier overwritten variable remains separately qualified at P08.
+The base includes a metadata line comment between (a) and (b). A TSV decision occupies one physical line; omitting that comment in P11 keeps the second case visible to TeX. Both rows and their formulas remain present.

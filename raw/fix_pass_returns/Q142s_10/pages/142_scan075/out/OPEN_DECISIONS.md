@@ -1,0 +1,5 @@
+Before consulting rows 305 and 306: in (25), X01_c01 shows a small dot beside the short low exit of the right-hand pi leg. This resembles the dotted i attached to \(T_{iK}\) in the crossed-out line. There is no crossed loop like the dark alpha in (24). Read the target \(\pi_i\).
+In (26), P14_c01 shows black beta under the left pi and black alpha under the right pi, where a paler j-hook protrudes. The small head is at the right end. On the following line the left g has a raised beta and the inner g a raised alpha.
+After comparison with the suggestions, retain the dotted i in (25), which is already the reading of P10 in also.tsv. The opaque black alpha in the nearby subscript has a closed crossing absent from this target. No extra change is warranted there.
+Retain the written endpoints in (26) and transcribe the rightward tip. The paler j beneath the right-hand alpha has its own long hook. The left beta does not expose a comparably legible underlying letter.
+The two occurrences of the induced map in (22) and (23) have the same pen form. They are set consistently as \(\pi_1(f)\). The outer closing delimiter in (23) reaches the scan edge.

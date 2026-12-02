@@ -1,0 +1,4 @@
+Pro 443 (line 2). The written value is 1. P01_c01 and P01_c02 distinguish the nonnegative-degree insertion from the following degree statement. Keep the line; a rescaling would be an interpretation.
+Pro 444 (line 16 and its continuation). G03 and P05_c01 show M raised pair and M₀(X)[ξ], with a bare ξ between the brackets. Negative powers are relevant to the mathematical reading, but adding them would change the ink. The original stands, with a flag.
+The first ink notes for these two lines were saved before opening the companion. G04 contains the small multiplication gloss directly above the pairing. Their two independent observations were initially labelled in reverse order. Only those two IDs were exchanged; P12 uses P13_c02, and P13 uses P12_c01 and P13_c01.
+P20 retains doubt about a possible cancellation after the right brace. P22 has no second page number.

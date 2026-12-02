@@ -1,0 +1,1 @@
+Pro 407 and 408, before the companions. In (26), P27_c04 shows A(u)I(u) on the first line and I(u)A(u) on the second. Both continue multiplication par. P27_c03 shows the same bracketed [G′:G] on both lines. The heavier lower left bracket leaves the group letter and its prime standing.

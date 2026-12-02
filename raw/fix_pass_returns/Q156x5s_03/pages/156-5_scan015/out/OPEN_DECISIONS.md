@@ -1,0 +1,8 @@
+# Open decisions — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q156x5s_03, Q156x5s_03_156-5_015
+
+Ink recorded before opening the two editor questions. At 107 the displayed Z has three entries before the vertical divider. The second is B union a braced x. The third is a separate braced x, crowded against the divider. To the right are B, membership, X and a lower A (P08_c01).
+At 108, X and a forked character appear under F and G. The class letters are overworked. In the first support bars the F has an extra top stroke, with no identifiable X underneath. The supports meet in a long-stemmed small open loop. The set-builder runs A union B, A in F, B in G. A two-line addition below it reads “A et B pas tous deux” and a slashed oval. The two boundary terms carry their own parentheses. Three raised circles occur in the preceding interior identity (P09–P13).
+
+The paragraph-wide alternative recurs against P09–P20. Each row sets its own local stretch. The two support bars and the penwork at the top of F are distinct in P11_c01. The knot above F in P12_c01 is less legible and may cover X. The empty-set marks denote the same object. G02 has a long, descending shaft through an open loop, whereas P12_c01 has a more horizontal oval crossed by a short slant.
+The header 14 is already numbered. The marginal readings target two tiny marks at the right edge, visible separately in P28_c02 and P30_c01. Each is represented once. The repeated marginal alternatives add no further mark.
+The two tests of admissibility and of the proposed product are recorded as Pro107 and Pro108. The formulas stand as written. The missing empty-component convention and the boundary identity are separate difficulties.

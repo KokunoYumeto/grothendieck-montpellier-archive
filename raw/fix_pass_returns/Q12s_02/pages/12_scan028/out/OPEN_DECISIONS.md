@@ -1,0 +1,4 @@
+Pro 438, line 14. Before the alternatives were opened, X02_c01 showed the undulating assignment arrow and the same minus on both sides. X02_c02 separates the first minus from the returning stroke of the parenthesis. The tensor factor changes from Q(+1) to Q(−1), with its earlier Z preserved. The change is row 2 of extra.tsv.
+P11 retains the uncertainty about the effaced upper word. The replacement M(X) sits on the main line. P12 has too little surviving ink to distinguish a cancelled de from a compressed le.
+The margin is transcribed once. Its raised ending after app and the small words before the category and between the two occurrences of fibre are indistinct. The completeness of the underlining is visible independently of these readings.
+In the prose before the last Q(−1), the short form transcribed ds could also be compressed running writing. The two separated strokes did not warrant changing that word.

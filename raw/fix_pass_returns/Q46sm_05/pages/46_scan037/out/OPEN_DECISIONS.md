@@ -1,0 +1,5 @@
+## Independent ink reading
+
+Pro row 579, cote 46 scan 37, TeX line 26. The long lower paragraph begins with the injectivity of the second horizontal arrow. Two degree-zero sections on X have the same image on Y and on barred X. There are blank operator positions in “X = Y   (barred X)”, in the displayed restriction on degree-zero sections, in “une injection F   G” and in “couple de flèches G   H”. The typewritten word in G05 is **conoyau**: c and o precede noyau (X01_c01 and G05). The example has a superposed F and G, then a lowered F and a final G, with a vacant position for the amalgamation sign (P17_c01). After “le foncteur” the ink is a heavy H with no visible exponent (X02_c01). The terminal wording reads “est exact”, one struck character, comma, struck “on obtient alo…”, then “et”.
+
+Pro 579. Retain “conoyau” and flag the mathematical slip. The co- prefix is visible in X01_c01. G05 gives the whole noun. The two maps from G into the amalgamated sum have F as their equalizer. The alternative enclosing the entire paragraph in a doubt mark does not correspond to a single uncertain span in the ink. I judged each of its components at its own position.

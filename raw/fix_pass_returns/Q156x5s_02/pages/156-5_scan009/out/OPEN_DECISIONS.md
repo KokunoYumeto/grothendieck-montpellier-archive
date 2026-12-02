@@ -1,0 +1,6 @@
+# Open decisions
+
+Ink note saved before the editor's question, Pro 99, line 4 (G02–G03). After the union over B∈Φ∩Ψ, a black line crosses « que A », a reversed E and an upright. The parenthesis begins « comme les B dans Φ » before « que ∃ B∈Φ∩Ψ tel que A⊂B ». A second, three-line cancellation begins « Appliquons ce » and includes B, membership in Φ∩Ψ and the equality of supports. The live clause below begins « Mais comme Φ∩Ψ est »; a new fork lies over a descending f before « fermé dans Ψ ». In the first family sign the left curve crosses a looped stem with a foot, e.g. G01 at A∈Φ and in |Φ|, and G02 below the union. Ψ has two open arms and a long unfooted stem.
+
+Pro 99. G03 shows a fork where the text says Ψ-fermé and another after « dans ». In contrast, the Φ immediately before ∩ has a loop and foot. Keep the two Ψ and flag the inference. The proposed Φ-fermé dans Φ gives the required direction of closure, but neither position has that letter in the ink.
+The scratched middle of P18 and the raised letters at P16 stay doubtful after their single examination. The short sign after « le » or « de » is written as a barred m where the lower hook survives (CS09). The earlier letter under B in P12 has triangular sides. There is no comparably distinct predecessor under its final A.

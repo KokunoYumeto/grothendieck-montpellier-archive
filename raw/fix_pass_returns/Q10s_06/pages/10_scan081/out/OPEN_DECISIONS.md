@@ -1,0 +1,3 @@
+Pro 384, line 25, before comparison. G07 and P28_c01 give E = ∑_{i∈ℤ} E_i(−i). The final range reads 0 < i ≤ 1: the first lower arm is thick but has no separate bar (P30_c01). The right sign has a second stroke below it and the endpoint is a serifed 1 (X01_c01). The pale intervening letter has a dot and the same curved foot as the i under the sum. A fine arc runs above it.
+
+Pro 384 stands at P31 in also.tsv. The inserted letter has the dot and foot of the summation index (P28_c01), unlike the tall undotted λ on G06. X01_c01 confirms the separate lower stroke of ≤. There is no supported change of the inserted i. The adjacent automatic row P30 resolves the lower bound as strict.

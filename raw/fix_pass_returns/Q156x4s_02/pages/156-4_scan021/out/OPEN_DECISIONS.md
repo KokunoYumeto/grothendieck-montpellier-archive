@@ -1,0 +1,6 @@
+Scan 21, ink observations recorded before the editor's questions.
+Pro 43, line 5, G01. The first heavy hat has two sloping sides, the subscript is X and the sign before P(X) is open without a middle arm. The repetition has a middle arm and two nested P signs around a crossed X (P04_c01, P05_c01). After the cancelled group the unaccented script L has a lower Y, naming the Y in Y ≤ X (P07_c01).
+Pro 44, line 18, G03. The union indexed by X ∈ F ends in a middle-barred sign and a plain script L. Both indexed Ls on this line are unaccented (P12_c01).
+Pro 45, line 19, G03. A pointed hat stands above L with subscript F. Inside braces stands L subscript X. The sign following the closing brace has a clear middle arm, before one P(L). The lower explanatory line also has membership, before two nested P signs (P12_c03).
+
+Pro 43 stands at line 5 and in the two displayed targets on lines 10 and 26. P04_c01, P05_c01, P09_c01 and P13_c01 distinguish crossed X from the looped L on this page. Pro 44 stands: P12_c01 shows a short middle arm entering the curve before L. Pro 45 stands: P12_c03 shows the middle arm and only one P. The explanatory line immediately below has the mathematically expected second P. These discrepancies are flagged. The post-limit checks of P09 and P13 were the first close-ups of those mathematical places, to test the two displayed map targets.

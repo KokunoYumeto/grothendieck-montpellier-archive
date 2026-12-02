@@ -1,0 +1,4 @@
+Pro 88, line 18, before the editorial note. Three short lines above the proposition read « Je vais poser [F tilde] ald [F barré] pour l’ens des X ∈ M tels que X ≤ F (pour éviter confusion avec notation d’adhérence) ». The abbreviation has an a, a tall looped l and a short d. The sign over the first F bends both ways, the second is straight. G03, P25_c01–c02.
+
+Pro 88 belongs to the hypothesis below the marginal definition. P13_c01 records the signs independently. The heavy second sign has the same curved lower stroke as both instances of the subdivision relation in G02. Keep it and flag its disagreement with the prose. The earlier overwritten comparators remain doubtful.
+The two anonymous margin slots both pointed to page.jpg. Their lettered readings identify P24 as the definition examined in P25_c01–c02 and P25 as the sloping note at the foot, visible in G03 and P21_c01. The crossed heading is part of the main text. The initial observations are preserved.

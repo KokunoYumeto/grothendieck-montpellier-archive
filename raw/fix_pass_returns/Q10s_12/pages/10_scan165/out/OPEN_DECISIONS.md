@@ -1,0 +1,3 @@
+Pro 417, ink first. G03 shows two separately underlined quotient numerators and k below the circled crosses. The first L has a lowered k and a parenthesized V. X01_c02 shows a clear gap between the second subscripted L and a continuous two-valley W, then a closing parenthesis. X01_c03 shows the same gap before the two-valley W in the last term, followed by tensor V and a closing parenthesis. Neither gap contains a separate opening arc.
+
+Pro 417. The two W's and both unmatched closing parentheses stand in P12 (X01_c01–c03). The X01 pictures tested a possible extra correction; the supplied line matches the strokes, so there is no replacement in extra.tsv. The mathematically natural tensor square with V is given in MATH.md. P22 adds no second page number.

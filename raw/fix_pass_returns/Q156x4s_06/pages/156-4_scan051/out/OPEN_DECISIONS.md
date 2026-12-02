@@ -1,0 +1,10 @@
+# Open decisions
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q156x4s_06, Q156x4s_06_156-4_051.
+Independent record for Pro 69. In G03 the proposition defines G′ = {X ∈ F′ | X ≪ G}; its first assertion « elle raffine G » ends in a bare G. At the end of « la plus grande sous-figure de F′ qui raffine », P18_c01 has G′, then a separate low full stop.
+Independent record for Pro 70. The diagonal note (P38_c01) underlines « raffinement », « induit » and « NB ». Both initial compared capitals have F arms over curves, with upright strokes after the first. The conclusion starts « G′ n'est autre que l'intersection »; a thin F and raised stroke precede the intersection and final round letter. Above this region, P07_c01 shows a barred, hooked sign between the article and « subdivision ».
+Independent record for Pro 71. G04/G05 distinguish the bars over the auxiliary figures from the detached primes on F′ and G′. In P35_c01 the running equation reads G′ = F′ ∩ G′, with an unbarred, singly primed G on the right. P37_c01 has a heavy bar over the following G with a small double-shaped mark to its right. P32_c01 shows X ∈ barred F without a detached prime.
+
+Pro 69. The prime after the characterization's last G is distinct from the period in P18_c01. Retain it and flag its change of target.
+Pro 70. P38_c02 separates the diagonal F′ ∩ G′ from « de » in the crossing main text. Both letters have their own high tick. Retain and flag the last G′. In the premise, P38_c03 favours a prime on each of the successive G/F letters rather than two primes on the standing F. Leave their attribution open. The thickened inclusion has no unambiguous independent middle bar.
+Pro 71. P32_c01 has no detached primes after barred F; P35_c01 gives a single prime and no bar on the last G. The diagram and P30/P37 distinguish the auxiliary figure. Retain both written forms, with their intended referents in the flags.
+P07 only spans the article. Extra X01 restores the adjacent barred m from its two separate strokes. P30 and P37 place the visible high strokes to the right of the bar's endpoint; P25 has them under the long bar.

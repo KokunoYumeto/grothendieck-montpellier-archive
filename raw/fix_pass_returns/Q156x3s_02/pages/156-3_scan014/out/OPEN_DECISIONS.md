@@ -1,0 +1,3 @@
+Pro 22, first sight, G01 and P01_c01. The lemma names x, y, u, v, then writes « trois » with a dotted i and terminal s. The next word has an accented opening, a tall l, another accent, a flat run, crossed t and a tail. I read « trois élémts ». I retain the count as written while distinguishing the four names in the mathematics.
+
+Pro 22, after comparison. The suggested « quatre » gives the number of named variables. The initial t, dotted i and final s in P01_c01 support « trois ». Keep the ink and flag the numerical slip. The duplicated full-line doubt in reading A is editorial. The only local change is resolution of the abbreviated « élémts ».

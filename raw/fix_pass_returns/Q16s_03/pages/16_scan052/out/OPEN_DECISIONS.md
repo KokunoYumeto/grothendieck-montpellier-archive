@@ -1,0 +1,9 @@
+## Ink notes saved before consulting this scan’s editor questions
+- Pro 554. The heading in G01 reads “Idéaux de Filting d'un module M”. The first tall letter between the two dotted i's has a top serif and baseline foot, with no crossbar; only the next letter is a crossed t (P01_c01). The underline ends at module before M. The next occurrence in the prose and the occurrence in G02 have the same spelling.
+- Pro 555. G02 prints “est un B-module” above the presentation. On the arrow line both base letters are triangular capital A with crossbars, \(A^p\xrightarrow{u}A^q\to\Omega_A(B)\to0\) (P07_c01). The exterior-power exponent in \(\operatorname{Im}(\Lambda^q u)\) is q.
+- Pro 556. In G03 the first adjective after “alors R” begins with m and reads “monogène”. The word after “les idéaux maximaux de R sont” has a tall h followed by o-m-o-g-è-n-e-s (X01_c01): “homogènes”.
+- The upper line carries “Algèbres étales et la différente (4)” and “Tribu n° 65”. There is a faint pencil 51 at lower left. Neither side margin shows further verbal annotations.
+
+Pro 554 stands as Filting in all three occurrences (P01_c01, G01, G02). Pro 555 stands as A on both free modules (P07_c01). Pro 556 stands as homogènes (X01_c01); compare monogène earlier in G03. Each is flagged as printed, with its mathematical difficulty stated separately.
+The blind margin locators supplied no anchoring words. The initial margin observations therefore describe the actual upper header and lower folio. The released positions distinguish P12, the small marks at p. f. (open on G02), from P13, an otherwise empty location after the folio. CS09's barred-m example has no counterpart in the separated strokes here.
+The running title looked like “la différente” on the small overview. The grouped pictures start below it and the article is too small there to support changing the supplied le. The title is left for inspection; the enlarged look X01 was used on the mathematical adjective in Pro 556.

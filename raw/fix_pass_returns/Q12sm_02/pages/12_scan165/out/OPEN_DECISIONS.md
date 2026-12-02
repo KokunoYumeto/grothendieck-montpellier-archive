@@ -1,0 +1,6 @@
+Ink observations at the neutral locator, before opening the editor’s TSV.
+Pro 507, line 21, G02/G03. At the diagram the lower labels have small round zeros, with crossed ink next to the primed lambda. To the right, a line crosses the material around « que φ est », « définie » and « positive ». Below, a strike crosses a short group after « deuxième », and the next line begins « exprime que la forme ». The added u ∈ End(M) has a continuous leader ending just after « définie ». The next line shows u′, φ with a small low round mark and ψ with a low round mark.
+
+Pro 507, line 21. P14_c03 shows the hooked end of μ and the two-sided head of μ′ both at the lower left. P14_c02 shows both λ heads at the lower right. The transcription of the directions stands. The trace products explain the intended reversal of the two unprimed arrows. P14 retains a doubt only about the scratched label. Its raised j has a narrow loop unlike the i over the first h.
+The neutral rule applies to extras as well as listed sites. X01 records the barred m. X03 grazes the end of the quantifier before « motif effectif »; neither that crop nor G04 securely distinguishes a replacement for « des ». No extra is set there.
+The « fait que » passage is a layered false start. Separate bars and their extent can be transcribed more securely than all the letters under them.

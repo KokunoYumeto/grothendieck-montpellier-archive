@@ -1,0 +1,4 @@
+Pro 558, scan 3, ligne 36. Avant consultation de la question, G06 montre « c′) Si U,V qu. cpcts (et X [qu. en ajout] séparé), ou [X surchargé] loc. noeth, U × V est fermé ». À la fin, X01_c01 isole deux traits qui se croisent entre U et V. P30_c01 montre deux diagonales au-dessus d'un tracé antérieur. P31_c01 montre dans « noeth » deux hampes terminales et aucune suite après h.
+
+Pro 558. La forme proposée U.V conviendrait à l'image dans X. X01_c01 montre la croix, alors que le point de U.V en a) et b) est une seule touche. Conserver $U\times V$ et signaler le glissement dans flags.tsv. L'agrandissement X01 documente une suggestion hors liste qui ne donne donc pas de ligne dans extra.tsv.
+En P30 le X actuel est lisible. Le trait antérieur ne donne pas une lettre certaine. En P39 le petit 2 est déjà indiqué comme numéro de feuille en fin de transcription. Le seul grand point d'interrogation est compté en P38.

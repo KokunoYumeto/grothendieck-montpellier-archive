@@ -1,0 +1,4 @@
+Pro 350, before the editor's question. P18_c01 shows angular z in the first Weil equivalence. P18_c02 shows two light epsilon-shaped superscripts in the compatibility equivalence. P20_c01 repeats the latter shape three times in the tensor identity. P02_c01 and P11_c01 give z controls and P18_c03 the symmetry sign.
+After comparison the suggested z is the defined operator, but the page distinguishes these strokes. P18 and P20 stand and are flagged, as is the raised epsilon in P25. The first exponent in P18_c02 is compressed; its upper notch opens on the same side as the clearer second exponent.
+The two margin-note slots P30 and P32 refer to the same marks. P32 is beside the free-action paragraph; P30 would insert a second note after the sheet number. I kept only P32, using the full foot-of-page crop P30_c01.
+P05 keeps the small letters below L as a subscript in the earlier transcription's layout. Their skeleton reads L inv.; the downstroke a g would need is absent.

@@ -1,0 +1,5 @@
+none
+
+Pro 492, scan 136, line 4, before opening the editorial question. In G01 the typewriter underlines “Soient”, “une chambre”, “ses murs”, “Les réflexions”, “engendrent”, “Le groupe”, then “opère transitivement sur l'ensemble des chambres définies”. The rules break at C, the indexed H and s lists, and G. G02 shows “par” underlined, then H with its own short rule. The H's of the wall list have a lowered 1 and m. The proposition label has no underline. G01–G02 and CS04, example 4.
+
+The saved pre-question description above locates Proposition 1, below the intended prose of Pro 492. The page overview also shows the opening paragraph. On the targeted second inspection X01_c01 and X01_c02 show “composantes connexes de” ending a line and “la réunion des hyperplans” starting the next. There is no intervening word, overtype, insertion or skipped line. The complementary set is needed in the definition. Retain the typescript and flag the slip. CS13, example 1. X01 labels this inspection of an unlisted stretch, which required no replacement.

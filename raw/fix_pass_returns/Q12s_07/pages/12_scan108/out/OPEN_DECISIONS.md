@@ -1,0 +1,8 @@
+none
+
+Pro 476 before consultation, G03–G04. The first numbered paragraph begins ‘On suppose que les coefficients envisagés proviennent d'un motif lisse sur X, et ...’. P11_c01 shows a small interlinear ‘par dévissage (possible loc.?)’. On the principal line the sequence looks like ‘on va regarder le[s] cas où ce dernier est un facteur direct d'un R^j f_*(Q_{ℓY})’. The short word between ‘on’ and the g-descender has little more than a shallow cup and a flat exit.
+Pro 477 before consultation, G05–G06. In the i≤n case I see ‘il n'y a ... de poids qui [on/ont] les dimensions i+j, i+j+1, ...’, with a circled 2(i[sign]j). X01_c01 shows a short horizontal stroke with a small downward thickening at its right; a plus and a minus must be compared here. The adjacent margin asks whether 2i+2j can be replaced by 2i+j. Above the struck level list stand i+j, i+j−1, …, 0. The words ‘poids’ and ‘niveaux’ are on different baselines, with poids struck.
+
+Pro 476. P12_c01 and X02_c01 support ‘on va regarder le cas’. The ink has a shallow v joined to a compressed a; there is no separate que before the article. The automatic verb and the separate ne/va correction are recorded in their respective rows.
+Pro 477. The smaller opening curve before i in X01_c01 belongs to the formula, independently of the broad oval around it. The circled bound reads 2(i+j), hence 2i+2j. The adjacent question ‘peut-on remplacer 2i+2j par 2i+j ?’ distinguishes the proposal from the main text. The changed expression uses the extra-correction mechanism.
+P36_c01 records the interlinear heading annotations considered while locating the margin note. P36_c02 shows the isolated letter itself. The early observation of the heading and both crops have been retained.

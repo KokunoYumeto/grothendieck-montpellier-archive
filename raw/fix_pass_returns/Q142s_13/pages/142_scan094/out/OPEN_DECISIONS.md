@@ -1,0 +1,10 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q142s_13, Q142s_13_142_094
+Ink observations saved before consulting the editorial questions.
+323. Upper left, P29_c01 and M01. I read « en effet, il faudra que Θ(Π′₀) soit Im(Π₁(C̃,x′₁) → Π₁(C,x₀)) », then « où x′₁ = Θ̃(x′₀), or si x′₁ = g(x′₀) avec g ∈ Π₀, l'Im en question n'est autre que int g(Π′₀) ». The target is gathered by a brace towards Π₀. Its C is overwritten. A small bundle of strokes below is less clear.
+324. Lower left, X02_c01 and M01. « Bien sûr, les façons de remonter Θ : Θ′ de C′ ⊂ C̃ correspondent aux Θ̃ qui veulent bien laisser C′ ⊂ C̃ invariant. » The word before « bien » has a tall internal l. The next word begins with a joined loop, has an i dot and a compressed double s. Some strokes in the last C group are retraced.
+The two slanting notes were read along their writing direction by turning the saved pictures, retaining their scale.
+Matching the saved observations to the released line texts resolves the marginal ordering. The neutral heights also cover two left-hand notes. The actual row 323 is the right note recorded initially at P28/P31, here P30. Row 324 is the right-hand action note P32, present in G03. P28 is the possible duplicate of the written page number, P31 the cancelled note. The blind observations above are retained as recorded.
+323. P28_c01 and M02 distinguish the prime on Π′₀ and the shorthand for même. The last cramped words stay doubtful, including the relation of underlined pas to the surrounding lines. Π₀ may be intended. The written prime stays, with a flag.
+324. P32_c01 shows α ∈ Π₀, with no prime, against Π′₀ in the preceding line. The subgroup is required by the quotient. The manuscript reading stands and is flagged.
+The brief barred m after the lifted theta is set as $\overline{\mathrm{m}}$, the writer's abbreviation for même.
+The once-per-45-minute checkpoint rule and the final-step instruction to invoke the checkpoint script are reconciled by calling it at finish only if an interval has elapsed. The final archive otherwise covers the entire short interval.

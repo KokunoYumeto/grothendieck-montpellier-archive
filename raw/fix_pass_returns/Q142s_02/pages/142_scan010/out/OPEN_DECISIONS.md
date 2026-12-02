@@ -1,0 +1,4 @@
+At P17 the first group argument could be flattened to Y or left as an undifferentiated Z/Y. P17_c03 preserves the horizontal arms of Z and the fork and longer stem of Y. Both forms are recorded, with the type of g determining that Y is the replacement.
+The packet's fixed reading of the second argument makes (14) a map. Its weak arrowhead is visible at P13_c01. The crossed final words of P09 leave the sentence without a verb, so they remain inside the deletion.
+P18 offers a second marginal 9. The one visible in the lower left already has a transcription at P20.
+The final instruction names a checkpoint in the finishing call while the schedule limits checkpoint creation to 45-minute intervals. The finishing call will invoke the checkpoint script only if the interval is due, and always run finish.py.

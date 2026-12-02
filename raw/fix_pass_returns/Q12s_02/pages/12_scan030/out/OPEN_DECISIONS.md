@@ -1,0 +1,1 @@
+Pro 440, line 28. X01_c01 fixes the prime immediately after u and before the closing parenthesis. The subscript ℓ has no prime here. The proposed move to ℓ would express the intended comparison but is unsupported as a transcription. The boxed trace stands, with the slip flagged. The extra row restores the earlier Z beneath Q on its continuation line (X01_c02).

@@ -1,0 +1,8 @@
+# Open decisions
+
+Ink notes saved before the editor's questions. Pro 103, line 13, G03 and P15_c01: the left X is written over an F and has a low A; the singleton {A} is followed by ≤ and a standing F with a vertical and two arms. There is no crossing diagonal on that final F. Pro 104, line 17, G04 and P21_c01–c02: an outer brace encloses three terms. The first is {A}, the second {{x}}. The last begins with bare A and a cup, then has two opening braces, x, two closing braces, then the outer closing brace. My reading is \(\{\{A\},\{\{x\}\},A\cup\{\{x\}\}\}\).
+G02 comparators: the small sign after A≠, before ∉Φ, and after A°≠ has a loop and a long descending oblique. The upper end meets the loop. It is the small phi-shaped empty-set sign. Capital Φ instead has a crossing full-height upright with a foot. F in P15_c01 is open on its right with two straight arms, unlike either.
+
+Pro 103. Retain the final F of X_A={A}≤F. P15_c01 shows both straight arms. X is the live name at the start of the formula, where it is written over an older F. The expected bound X goes in the flag only.
+Pro 104. P21_c01 shows the single pair around A and both pairs around x inside the outer brace. P21_c02 shows a bare A before the cup and two inner pairs after it. The transcription stands. Lowering the brace levels throughout would still leave the top open stratum empty, so the intended upper bound stays unresolved.
+The L in « comp connexe de L » has the low loop and oblique ascender shown on X06_c01. The space in which these components are being considered is M. Retain L and flag it. The small empty-set glyph has a descending oblique that joins the top of the oval, e.g. P04_c01. I retain the base notation for this phi-shaped form.

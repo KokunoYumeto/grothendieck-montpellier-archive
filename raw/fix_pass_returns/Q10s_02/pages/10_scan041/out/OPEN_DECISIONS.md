@@ -1,0 +1,5 @@
+# Open decisions
+
+Pro 356 before the editor’s question. G02 and P15_c01 show “un indice j ∈ J,”. The capital has a single top serif and a lower hook turning left, unlike the foot of the capital I in G01. In G03 a handwritten arrow above the typed ru in opératerus points left and a second arrow below it points right (X01_c01). The two underlying letters are intact.
+
+At P24 the typed order and the manuscript's correction both matter. The two curved arrows transpose ru to ur. The ordinary amssymb command \curvearrowleft, rotated through 180 degrees for the lower arrow, represents the actual marks. Recording only the corrected spelling would lose the keystrokes and their correction. At P23 the duplicated n is plain in P23_c01, with no cancelling mark. The short hyphens after 10.15 and 10.16 are distinct from arrows. G03's pointwise action has a wavy shaft with a right head; the product map arrows in G03 and G05 have straight shafts. The direct-limit arrow in P12_c01 has a distinct right head. The small comparison picture for J is handwritten; the clearer same-typeface comparator is the I in G01.

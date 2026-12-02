@@ -1,0 +1,6 @@
+none
+
+Pro 187, line 14, before the editorial note. In and around (32), G05 and P12_c01 show upper barred L, lower L, outer raised gamma and a small hollow ring. The parenthesis below says one can replace gamma with a high ring by another gamma with a raised round mark. After the second gamma lies a separate bent zigzag stroke, then two low horizontal strokes near a closing parenthesis and a crossed-out form beyond it (P13_c01, P14_c01). The last complex is uncertain.
+
+Pro 187. Retain L in (32), on the foot of the subscript in P12_c01. Retain L in (33), on P17_c02. Both differ from the open bowl of U in G03. The editor's U interpretation concerns the rational-point section, while the written L concerns its lift. The superscript on gamma remains open.
+The marginal paragraph continues beyond M01. Three overlapping crops follow the writing down the original page. They and the bands were also turned on screen mathematically to align the text, at unit scale with their full fields preserved. The fourth crop isolates a late cancellation. In this hand the bars on capital I are part of the capital. The relation after the second gamma is retained in doubt because the angular mark does not separate cleanly into an operator and operand.

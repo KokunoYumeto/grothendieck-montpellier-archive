@@ -1,0 +1,7 @@
+The two similar insertion marks in G01 have different endpoints. The short upper mark adds “= Σ” after the difference. The long lower one begins immediately after “cercles de découpage,” and collects the clause about boundary circles. P13 and the extra row put both in those positions. Their bends do not supply parentheses.
+At P10–P11 the mark resembling des comes between the abbreviation and connexes. A flat trace and an ascender could finish the abbreviation; standing des would interrupt the sentence. Both the stroke and the doubt remain.
+The earlier digits or letters in several overwritten spots are less clear than their replacements. In the table I have kept the open earlier labels, including the low trace under the first TD of the last row, which looks like the earlier subscript top.
+At P22 the second row agrees with the image even though a nonempty arbitrary R would contradict the object definition. The table keeps its statement.
+The note above “spéciaux” is on a collecting stroke. The stroke itself supplies no parentheses around “ou rigidifiés”. The final singular adjective forms have no separate terminal s.
+In P20 the first line has a hook on the left and a blunt right end. It denotes the inclusion. The second line has a distinct arrowhead.
+For P25 the second S-index on this page is tick-shaped, unlike the crossing strokes at P19. The position and groupoid name support the same star, by inference (CS12).

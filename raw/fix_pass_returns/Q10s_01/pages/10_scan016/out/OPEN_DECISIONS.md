@@ -1,0 +1,4 @@
+Pro 349, before consulting the editor. In G02 the last term reads \(\varphi^C(g^{-}x,g^{-1}y)\). X01_c01 shows a bare raised dash over the first g, white space after it, and an upright after the dash over the next g.
+After comparison the suggested 1 is required by invariance but has no stroke. P06 is an agreed-reading row; I retained it and recorded the lost numeral in flags.tsv.
+The abbreviated sign after trouve is outside the list. X02_c01 missed its left edge; the group pictures do not firmly distinguish a hooked m from two straight strokes there. I retained the base.
+P16 retains unprimed Z in the gloss beside primed Z in the formula. P36 retains the drawn enclosure, reads the double arrow to the left, and infers the second group name from the C-shaped stroke and the connectedness assertion.

@@ -1,0 +1,4 @@
+## Q142s_01_142_006 — observations before the editor’s question
+Pro 227, line 12, G03. « Dans cette question, on peut bien sûr supposer f₀ = id, donc la question est si un autom d'ordre fini ». A separate γ is written above the gap before d. The next group looks literally d'e, with a short detached upright between d and e in P11_c01 and P12_c01. A stroke crosses the following « une » with « la » above. Then « surface orientée Y′ de type fini, qui est isotope à l'identité, est l'identité. » The prime of Y′ is separate in P13_c01.
+
+Pro 227. P11_c01 and P12_c01 both show the short, detached apostrophe between d and e. The striking starts on une after e. Keep d'e and flag the grammatical slip. The suggested de is the intended construction. The alternative marginal 5 at P17 would duplicate P16.

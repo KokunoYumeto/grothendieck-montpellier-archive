@@ -1,0 +1,5 @@
+Ink observations at the neutral locator for row 304, before consulting its question. G02 shows \(T=[0,1]\), a map written \(p\) from \([0,1]\) to \(X\), and « chemin \(l\) (plutôt, … la classe de chemins …) ». G03 has \(\varphi_x,\varphi_y\) in (20), \(g^T\) indexed by \(y_0,x_0\), and \(x_0=0,\ y_0=1\in T=[0,1]\). The marks before « la formule » and « la classe » have a shorter lower stroke and a dot displaced above it.
+For the steep marginal lines the saved G03 and P23 crops were also turned in memory at the original pixel scale. No additional scan area entered the view.
+After the editor's question, P23_c03 isolates the X and its following comma. The two round lowered zeros beside x in the same marginal note are different strokes. The taller crossed X stands in the transcription. The intended center is recorded in flags.tsv.
+Only part of the punctuation at the right edge after the interval is visible. Its oblique stroke and detached dot permit a question mark or an exclamation mark.
+The folio 73 occurs once, at P24. The clear paper above the o of plutot is recorded through extra.tsv because the accent inside the word has no listed decision.

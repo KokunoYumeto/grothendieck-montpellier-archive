@@ -1,0 +1,7 @@
+## Scan 7, ink recorded before the editor's question
+
+Pro 35, line 23. G03 contains a cancelled opening about the intersection, then « Soit » at left. The small x and membership stroke are above the hatched start of the discarded U expression. The standing « Considérons » has $X_i\cap X'_j$ to its right. After a crossed « et le », « Comme » precedes the same intersection. The interlinear « fermé » points before $F_{X_i}$-saturé. Below, « contient » is followed by $x\in U_i$, then the writer concludes $X_i\subset X_i\cap X'_j$; the rightmost X in this last occurrence has two nearly parallel short pen traces where the other occurrences have one prime. A separate crossed line between these clauses begins « et que » and includes the intersection. P19_c01, P20_c01, P22_c01 through P26_c01 show the individual groups.
+The three slashed-loop signs (P09_c01, P15_c01, P17_c01) all have a small loop high on a long diagonal with a long descending tail. In context they denote the empty set.
+
+Pro 35 stands as $X''_j$ in P26. The two short parallel traces are both visible in P26_c01, unlike the single uninterrupted prime in P20_c01 and P22_c01. The proof uses $X'_j$ here and in the very next inclusion. The extra prime is a likely slip. The three diagonal empty-set glyphs all have the long-tailed phi form; retained the packet's notation.
+G04's two strokes following De were checked against CS09. The lower one dips and rises and the upper one is short and straight. The added row restores the manuscript abbreviation for même in the statement of the reverse inclusion.

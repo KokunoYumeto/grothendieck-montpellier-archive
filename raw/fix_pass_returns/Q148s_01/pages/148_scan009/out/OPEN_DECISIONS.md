@@ -1,0 +1,3 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q148s_01, Q148s_01_148_009.
+Pro 192, line 162. I recorded V_S twice in the paragraph before comparison, then Γ_S in the displayed denominator. P12_c01 and P14_c01 show the same two sloping arms. The standing Γ in G04 has a single upright and horizontal top. Keep the written V_S where the lattice is named. The quotient supplies its intended name.
+The unusually long candidate at P10–P15 encloses the paragraph as a whole. Each row handles only its own word or symbol. The repeated local uncertainties about earlier cancelled words stay local. For the tiny oval in the diagram the center and the label 1 decide 0.

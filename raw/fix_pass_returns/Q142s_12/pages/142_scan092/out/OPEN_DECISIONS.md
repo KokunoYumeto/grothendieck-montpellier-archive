@@ -1,0 +1,6 @@
+Ink observed before opening Pro 320 and 321.
+320, G03–G05. The sentence puts the primed x with low zero in a plain primed script C. Its image is x with a low zero in a C with a wave. The following automorphism is of unmarked C and fixes unprimed x₀. The erased words and added revient au lead into a barred m. The word “sommet” stands above the indexed object, and the torsor is Hom in C from x₀ to xᵢ. The lifting sentence uses C with a tilde and x′₀, then primed Π₀ as subgroup of unprimed Π₀.
+321, G06, P33_c01–c03. The formula has Hom-torsor H indexed xᵢ,x₀, a wedge with Π₀ below it, and Π₀ divided by Π′₀. The annotation under the quotient reads “espace hom … des classes à droite, sur lequel Π₀ opère à g.” The unprimed numerator, primed denominator, droite and g are visible.
+Pro 321. G06 at the left of the fibre display and G05 at its foot show the same numeral (45) as the top label in P01_c01. The probable next number (46) is editorial.
+P02. The terminal C is clearly formed below the concentrated dark strokes. I represented the cancelled overmark and superscript separately. Their exact original forms remain doubtful.
+P03 and X02. The short shaft and the barred m lie outside the compulsory decisions. Both are set through extra.tsv. The notation for the barred m follows CS09.
