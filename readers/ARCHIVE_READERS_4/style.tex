@@ -1,0 +1,118 @@
+% Shared style for all Archive Readers 4 editions. LuaLaTeX, TeX Live.
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[a4paper,left=24mm,right=31mm,top=23mm,bottom=24mm,marginparwidth=19mm,marginparsep=4mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathrsfs,mathtools}
+\usepackage{tikz,tikz-cd,graphicx,xcolor,enumitem,longtable,array,pdflscape,needspace,xurl,newunicodechar}
+\usetikzlibrary{decorations.pathmorphing,decorations.pathreplacing,arrows.meta,calc,positioning,shapes.geometric,matrix,fit}
+\tikzcdset{ampersand replacement=\&,nodes in empty cells}
+\usepackage[hidelinks,unicode,hypertexnames=false]{hyperref}
+% Explicit Type 1 maps also support minimal TeX Live installations without updmap.
+\pdfextension mapfile{+lm.map}
+\pdfextension mapfile{+cm.map}
+\pdfextension mapfile{+symbols.map}
+\pdfextension mapfile{+rsfs.map}
+\pdfextension mapfile{+euler.map}
+\pdfextension mapfile{+latxfont.map}
+\newunicodechar{œ}{\oe}\newunicodechar{Œ}{\OE}
+\newunicodechar{–}{\textendash}\newunicodechar{—}{\textemdash}
+\newunicodechar{…}{\ldots}\newunicodechar{’}{'}\newunicodechar{‘}{`}
+\newunicodechar{“}{``}\newunicodechar{”}{''}
+\newunicodechar{ }{\,}\newunicodechar{ }{~}
+\newunicodechar{·}{\ensuremath{\cdot}}
+\newif\ifARfull
+\newif\ifARfrench
+\newif\ifARinApp
+\newif\ifARtrial
+\newattribute\ARattr
+\newattribute\ARdecor
+\directlua{dofile('scripts/ar_links.lua')}
+% Audit existing source-local resizing without typesetting its content twice.
+\let\ARoriginalresizebox\resizebox
+\newsavebox\ARresizebox
+\newdimen\ARresizetarget
+\long\def\resizebox#1#2#3{\begingroup\setbox\ARresizebox=\hbox{#3}%
+ \def\ARtargetwidth{#1}\def\ARbang{!}%
+ \ifx\ARtargetwidth\ARbang\else\ARresizetarget=#1\relax
+ \directlua{AR.scale(\number\wd\ARresizebox,\number\ARresizetarget,tex.inputlineno)}\fi
+ \ARoriginalresizebox{#1}{#2}{\usebox\ARresizebox}\endgroup}
+\newcommand\ARcurrentpage{}
+\newcommand\ARcurrenturl{}
+\newcommand\ARsourceid{}
+\newcommand\ARmark[2]{\directlua{AR.mark('\luaescapestring{#1}','\luaescapestring{#2}')}}
+\newcommand\ARdec[1]{\directlua{AR.decorate(#1)}}
+\long\def\ARfirstoftwo#1#2{#1}
+\long\def\ARsecondoftwo#1#2{#2}
+\long\def\var#1#2#3#4{\ifARfull\expandafter\ARfirstoftwo\else\expandafter\ARsecondoftwo\fi{#1}{#2}}
+\long\def\ARdoubt#1#2{{\ifmmode\expandafter\ARdoubtmath\else\expandafter\ARdoubttext\fi{#1}{#2}}}
+\long\def\ARdoubtmath#1#2{{\ARmark{#1}{unsure}{{#2}^{?}}}}
+\long\def\ARdoubttext#1#2{{\ARmark{#1}{unsure}#2\textsuperscript{?}}}
+\long\def\ARdotted#1#2{{\ARmark{#1}{unsure}\ARdec{1}#2}}
+\newcommand\ARillegible[2]{{\ARmark{#1}{illegible}\ifmmode\text{\footnotesize[illeg.\ #2]}\else{\footnotesize[illeg.\ #2]}\fi}}
+\newcommand\ARgap[1]{{\ARmark{#1}{illegible}\ifmmode\text{\footnotesize[\ldots]}\else{\footnotesize[\ldots]}\fi}}
+\long\def\ARdeleted#1{{\ARdec{2}#1}}
+\long\def\ARinserted#1{{\ifmmode\expandafter\ARinsertedmath\else\expandafter\ARinsertedtext\fi{#1}}}
+\long\def\ARinsertedmath#1{{\langle#1\rangle}}
+\long\def\ARinsertedtext#1{\(\langle\)#1\(\rangle\)}
+\long\def\uline#1{{\ARdec{4}#1}}
+\long\def\uuline#1{{\ARdec{12}#1}}
+\long\def\sout#1{{\ARdec{2}#1}}
+\long\def\handwritten#1{#1}
+\long\def\deleted#1{\ifARfull\ARdeleted{#1}\fi}
+\long\def\inserted#1{\ifARfull\ARinserted{#1}\else#1\fi}
+\long\def\unsure#1{\ARdoubt{fallback-\ARcurrentpage-\the\inputlineno}{#1}}
+\newcommand\illegible[1]{\ARillegible{fallback-\ARcurrentpage-\the\inputlineno}{#1}}
+\newcommand\ARscanbegin[3]{\par\ARflushnotes\clearpage\normalmarginpar\gdef\ARcurrentpage{#1}\xdef\ARcurrenturl{\detokenize{#2}}\gdef\ARfirst{#3}\directlua{AR.at('\luaescapestring{#1}','\luaescapestring{#2}')}\typeout{AR-SOURCE #1}}
+\newcommand\cotefile[1]{}
+\newcommand\scanpage[1]{\noindent\marginpar{\footnotesize\raggedright{\ARmark{\ARcurrentpage-scan}{scan}\textsf{scan #1}}\ifnum\ARfirst=1\par\emph{\ifARfrench première lecture\else first reading\fi}\fi}}
+\newcommand\mspage[1]{\ifinner\ARqueuepage{#1}\else\marginpar{\footnotesize\raggedright{\ARmark{\ARcurrentpage-ms-\detokenize{#1}}{mspage}\textsf{p.\ #1}}}\fi}
+\newcommand\ARpageheading[1]{\par\noindent\textit{#1}\par\smallskip}
+\newcommand\ARnotelabel{\ifARfrench Note marginale\else Marginal note\fi}
+\makeatletter
+\newcommand\ARpendingnotes{}
+\newcommand\ARpendingpages{}
+\newcounter{ARnoteref}
+\newsavebox\ARnotebox
+\newdimen\ARnotewidth
+\newdimen\ARnoteheight
+\long\def\ARnotestyle{\footnotesize\raggedright\parindent=0pt\def\margin##1{[##1]}\let\ARsavedbreak\\\def\\{\leavevmode\ARsavedbreak}}
+\long\def\ARblocknote#1{\directlua{AR.blocknotes=AR.blocknotes+1}\par\smallskip\begingroup\ARnotestyle\noindent\textit{\ARnotelabel.}\enspace#1\par\endgroup\smallskip}
+\long\def\ARmargin#1{\begingroup
+ \ARtrialtrue\directlua{AR.measure=true AR.maxw=0}
+ \setbox\ARnotebox\vbox{\hsize=\marginparwidth\@parboxrestore\ARnotestyle#1\par}
+ \ARtrialfalse\directlua{AR.measure=false tex.setdimen('ARnotewidth',AR.maxw)}
+ \ARnoteheight=\dimexpr\ht\ARnotebox+\dp\ARnotebox\relax
+ \ifdim\ARnotewidth>\marginparwidth\ARblocknote{#1}
+ \else\ifdim\ARnoteheight>30pt\ARblocknote{#1}
+ \else\directlua{AR.shortnotes=AR.shortnotes+1}\marginpar{\ARnotestyle#1}\fi\fi\endgroup}
+\long\def\ARqueuenote#1{\ifARtrial\else\stepcounter{ARnoteref}\ifmmode{}^{\scriptscriptstyle\text{m\theARnoteref}}\else\textsuperscript{m\theARnoteref}\fi\g@addto@macro\ARpendingnotes{\ARblocknote{#1}}\fi}
+\long\def\margin#1{\ifmmode\ARqueuenote{\(#1\)}\else\ifinner\ARqueuenote{#1}\else\ARmargin{#1}\fi\fi}
+\long\def\ARqueuepage#1{\ifARtrial\else\g@addto@macro\ARpendingpages{\marginpar{\footnotesize{\ARmark{\ARcurrentpage-ms-\detokenize{#1}}{mspage}p.\ #1}}}\fi}
+\newcommand\ARflushnotes{\ifinner\else\begingroup\let\ARnext\ARpendingnotes\global\let\ARpendingnotes\@empty\ARnext\ARpendingpages\global\let\ARpendingpages\@empty\endgroup\fi}
+\newcommand\diagram{\ifmmode\expandafter\ARmathdiagram\else\expandafter\ARtextdiagram\fi}
+\long\def\ARmathdiagram#1{\vcenter{\hbox{#1}}}
+\long\def\ARtextdiagram#1{\ifinner#1\else\par\begin{center}#1\end{center}\par\ARflushnotes\fi}
+\let\figure\diagram
+\output\expandafter{\expandafter\unsetattribute\expandafter\ARattr\the\output}
+\makeatother
+\AddToHook{env/equation*/after}{\ARflushnotes}
+\AddToHook{env/align*/after}{\ARflushnotes}
+\AddToHook{env/center/after}{\ARflushnotes}
+\newenvironment{ARapparatus}{\ifARfull\par\ARflushnotes\smallskip\begingroup\ARinApptrue\footnotesize\Needspace{4\baselineskip}\noindent\rule{.25\linewidth}{.35pt}\par\noindent\textbf{\ifARfrench Apparatus de cette page\else Apparatus for this scan\fi}\par\smallskip}{\par\endgroup\fi}
+\long\def\ARentry#1#2#3#4{\ifARfull\par\noindent\textsf{#1}\quad\textit{#2}\par\noindent\textit{\ifARfrench Manuscrit\else Manuscript\fi:}\enspace#3\par\noindent\textit{\ifARfrench Texte\else Text\fi:}\enspace#4\par\smallskip\fi}
+\newcommand\ARomitted{\textit{\ifARfrench omis\else omitted\fi}}
+\newcommand\ARline[1]{\typeout{AR-LINE #1}}
+\newcommand\ARendScan{\par\ARflushnotes}
+\tolerance=1200
+\emergencystretch=2.5em
+\hfuzz=0pt\vfuzz=0pt
+\tracinglostchars=3
+\errorcontextlines=60
+\raggedbottom
+\setlength\parindent{1.25em}
+\setlength\parskip{2pt plus 1pt}
+\setcounter{tocdepth}{0}
+\allowdisplaybreaks[2]
+\pagestyle{plain}
+\AtEndDocument{\ARflushnotes\clearpage\directlua{AR.summary()}}
