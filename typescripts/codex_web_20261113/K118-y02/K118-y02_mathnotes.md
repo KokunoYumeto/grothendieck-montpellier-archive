@@ -1,0 +1,94 @@
+# Mathematical notes on cote 118, scans 019–034
+
+## What the pages do
+
+**019 · A closed subcategory and its open complement.** Starting from \(Y'\subset X'\) and its inverse image in \(X\), Grothendieck asks when the resulting square is cocartesian. Assuming \(f\) cofibré, he writes a comparison of Hom sets for \(u'\in U'\), \(y'\in Y'\). The last two lines describe the data of a functor on \(Y'\) and an assignment from these Hom sets to its objects.
+
+**020 · The integral of a span.** The map from the integral category of \(Y\to X,\ Y\to Y'\) to the pushout \(X'\) is tested under base change. Beside the cancelled cube are the comparison square and two further drawings. A direct argument identifies a point-like fibre over the open part and a cone over a fibre over the closed part.
+
+**021 · A fibre criterion, leaf “2 bis”.** The theorem starts with a cartesian square of cofibrations. At each \(x'\), one of two fibres is assumed equivalent to the point. In the fibre of the integral functor, the product of those fibres maps by its two projections. The two resulting model spans lead to the conclusion “donc asphériques”. A marginal deformation retraction replaces part of the crossed argument. A further marginal lemma precedes the two implications of the corollary.
+
+**022 · Pushouts in a presheaf category.** A monomorphism on one side of a pushout gives a square of categories of elements. The text invokes preservation of colimits and fibre products by \(i_A\) and identifies the horizontal maps as open immersions. It applies the dual situation to carry weak equivalences across the square in the two indicated cases.
+
+**023 · A counterexample in categories.** The two cocartesian squares in the cone and suspension drawing compare a map to a point with the induced map out of \(\Sigma(Z)\). Grothendieck considers a connected \(Z\), then a one-object groupoid with nontrivial \(\pi_1\). This is his objection to transferring the pushout assertion to ordinary categories. A weaker assertion about fundamental groupoids stands in the margin.
+
+**024–025 · Fractions after homotopy.** The stated aim is a left calculus of fractions for the image of \(W_A\) in the homotopy quotient. A factorization followed by an amalgamated sum produces the proposed common square. For the parallel-arrow condition he draws a cylinder diagram containing \(I\times X'\), \(M\), \(Y\) and \(Y'\).
+
+**025–026 · Conditions used by that construction.** The list introduces a class of arrows, a factorization, a pushout condition, intervals with a condition on the two ends, and a finite-colimit and coproduct condition. On the next leaf he singles out a separating interval compatible with \(W\), discusses its two endpoints and the local test-category hypothesis, and invokes “Loc. 3” over the index category for the coproduct condition.
+
+**027–028 · Finite sums.** Corollary 1 states existence and preservation of finite sums in the homotopy category. One lemma concerns localization with a right calculus of fractions. The next treats the quotient by interval homotopy. For a finite family the text chooses a common interval and a common bound \(N\) for the component homotopies. Universality of the sums supplies the displayed decomposition of \(I\times X\).
+
+**029 · An infinite family of increasingly long homotopies.** A pair \(f_n,g_n\) requires at least \(n\) elementary homotopies. The example uses points in a zigzag \(I_\infty\). The missing uniform bound is the objection to computing an infinite sum in the homotopy quotient. The author then asks about arbitrary sums after localization at weak equivalences.
+
+**030–031 · Common targets for representatives.** Grothendieck expresses preservation of a coproduct by a map from one Hom set to a product of Hom sets. To represent the components together, he takes amalgamated sums over finite subsets \(J_0\) and then their colimit. A lemma states that a family of weak equivalences with common source admits a common weak-equivalence target. After the injectivity question the text returns to the distinction between componentwise homotopy and equality after localization.
+
+**032–034 · Finite products.** Corollary 2 formulates existence and preservation of finite products. For surjectivity the component representatives go to \(Y'_j\) and are assembled into a map to their product. For injectivity, the common comparison \(\varphi=(\varphi_j)\) leads to “\(\varphi f\sim\varphi g\), donc \(\pi(f)=\pi(g)\)”. Both parts use a hypothesis on the product of the comparison arrows.
+
+**033–034 · Asphericity and the product hypothesis.** A tentative lemma sets total asphericity beside stability under finite products, the special case \(f\times\mathrm{id}_Z\), and preservation of products by localization. The subsequent argument uses strong saturation, a check over \(a\in\operatorname{Ob}A\), and the projections \(X\times a\to X\), \(Y\times a\to Y\). Asphericity of \(A\) is explicit in the final converse.
+
+## Statements left without proof
+
+- **019.** For the Hom comparison he writes “Oui, car … (i) Surjectif et … (ii) pour … fixé”. The second part trails off before a fibre argument is given.
+- **020–021.** “Les conditions sont … stables par tout chgt de base” is stated. The margin of 021 proposes “au lieu de ponctuelle, il suffit qu'elles soient … asphériques”. The two point-like model spans in the main text address the stronger written hypothesis.
+- **023.** The example uses “en général, \(\operatorname{Hom}(e_{u'_0},e_{y'_0})\simeq\pi_0(Z)\)” without a separate calculation on that leaf.
+- **024–026.** “On va factoriser … avec \(h\) homotopisme (cf plus bas)” is used to reduce to a mono. The later list and discussion give the conditions needed for the factorization and interval.
+- **027.** The localization lemma says the canonical functor “commute aux \(\varinjlim\) finies, … et en particulier aux sommes finies”. The next argument addresses sums in the homotopy quotient.
+- **030–031.** “On aura \(Y\to Y'\in\underline W\)” invokes passage to the limit. The lemma adds that for open or closed immersions “on peut prendre pour \(Y'\) la somme amalgamée des \(Y'_j\)”. At the foot he still writes “On est ramené à prouver ceci” about componentwise homotopies.
+- **033–034.** “Pour le moment, on suppose vérifié (ii)” sets aside the lemma while proving the product comparison. On 034 “est évident quand on sait que … est fortement saturé” gives the reason for one implication. The infinite-product version remains conditional.
+
+## Questions and conjectures
+
+- **019.** “le carré est-il néc. cocartésien ? Non bien sûr” is followed by the more restrictive “supposons que \(f\) soit cofibré, le carré est-il cocartésien ?”
+- **020.** “On voudrait que … soit \(\in\underline W\)” introduces the integral comparison. “Ce diagramme est-il cartésien ? À vérifier !” concerns its base-change square.
+- **023.** “Il semblerait pourtant que si \(g\) induit une … 1-équivalence …” proposes a conclusion for \(f\) on fundamental groupoids. “Si \(i\in\underline W\), a-t-on pourtant \(i'\in\underline W\) ?” has the underlined answer “Non”.
+- **025.** The margin asks how far (ii) can be weakened. The legible clause is “dans (ii) il suffise de supposer \(i\) (resp \(f\)) \(\in\underline W\)”. The connective introducing it is uncertain.
+- **027, 029.** Beside the finite-sum corollary he writes “finies inutile”. On 029, “Il semble faux” concerns the homotopy quotient, while “Je soupçonne pourtant … les sommes quelconques existent … y commute ??” concerns \(\mathrm{Hot}(\underline W)\).
+- **030–031.** “ni … l'injectivité ni la surjectivité n'est claire” introduces the possible lack of representatives with a common target. After “a-t-on \(\pi(f)=\pi(g)\) ? Mais oui”, the qualification is “on n'aura pas \(f\sim g\) !”. He calls for “une condition du type” followed by the uncertain reading “Kan”, on \(Y\) or a weakly equivalent \(Y'\).
+- **032–034.** “si on … que \(\prod Y_j\to\prod Y'_j\) est \(\in\underline W\)”, “Lemme (?)”, “Conditions équiv. (?)” and “Injectivité ?” mark successive stages of the question. “Cela marcherait pour les produits infinis, si on savait qu'un produit infini d'éléments de \(\underline W_A\) est encore dans \(\underline W_A\)” gives the exact outstanding hypothesis.
+
+## Slips
+
+- **034, penultimate line · high confidence in the punctuation.** The aside opens with a square bracket before “prendre” and closes with a round parenthesis after \(e_{A^{\wedge}}\). A matched pair would end in \(\,]\). The opening has two short horizontal feet and the closing is a continuous curve. Crops `034_bottom.png` (667, 2360, 1244, 2454) and `034_lowerend.png` (1183, 2333, 1684, 2444).
+- **028, last diagram · apparent target mismatch, medium confidence in its interpretation.** The two targets read \(X\) and \(X_j\). Both letters cross through the middle, and the second carries a descending \(j\). If the arrows exhibit the homotopies just constructed between maps to \(Y\), both would need target \(Y\). The drawing can also be read as showing the cylinder projections themselves. Crops `028_lasta.png` (1001, 1719, 1096, 1793) and `028_lastb.png` (1017, 1832, 1110, 1911).
+
+## Pointers
+
+- **021–022.** “par propriété de recollement” occurs inside the cancelled proof. The application on 022 points to “la situation duale de celle énoncée”.
+- **024–026.** “(cf plus bas)” follows the homotopism in the factorization. “Dans cet argument” and “(cf condition (iii))” point back to the separating interval. “Loc. 3 (condition de localisation)” is the named reference for the application over \(J\). The pages supply no bibliographic identification.
+- **027, 030.** The finite-sum margin refers to an argument “plus bas”. “par les … de passage … la limite” points to a result used for the finite-subset construction. Part of the wording is marked in the transcription.
+- **031.** “du type” followed by “Kan” in quotation marks refers to a kind of condition. The word is doubtful and there is no title or citation attached.
+- **033–034.** “On va revenir à ce lemme tantôt”, “on vient de le prouver”, “Venons-en au lemme plus haut” and the slanted “raisonnement déjà fait plus tôt” refer to the product discussion on these leaves.
+
+## Remarks of the model
+
+- **Model, high confidence · 020–021.** The upper “2 bis” helps place the fibre theorem. The preceding leaf ends with two kinds of fibre, and the inserted leaf starts with the more general square that gives these two cases.
+- **Model, high confidence · 024 and 027.** The direction attached to the calculus of fractions is “à gauche” on 024 and “à droite” in the lemma on 027. The statements concern differently described functors. These two occurrences alone do not establish a change of convention.
+- **Model, medium confidence · 028–031.** The common bound \(N\) in the finite-family proof explains the choice of pairs needing at least \(n\) elementary homotopies. On 031 the proposed common target \(Y'\) is part of an argument about equality after localization.
+- **Model, low confidence · 019, first counterexample.** The final reading \(X'|X=U'\) has a doubtful prime. The inclusion \(f\) and the empty inverse image \(Y\) make \(X=U'\) attractive. The detached upper stroke is the reason to retain both.
+- **Model, low confidence · 021, slanted lemma at the foot.** The transcription reads “alor”. Turned to its baseline, the final hook could represent the contracted ending of “alors”. The word is too short to identify a spelling slip. Crop `021_lemma_word_review.png` (790, 2025, 1070, 2240).
+- **Model, medium confidence · 029, immediately below the zigzag.** “de \(X_n\)” has a crossing and a short low \(n\). Earlier \(X_n=\Delta_0\), whereas the underbraces group pairs of nonidentity arrows. The drawing raises a question about which interval pieces are being amalgamated. It gives no name for a replacement. Crop `029_copies_target_review.png` (270, 1367, 478, 1468).
+- **Model, low confidence · 031, first line.** The summand subscript is transcribed \(J_0|j_0|j\). A varying \(j\) would agree with the coproduct index and the preceding \(Y'_j\). The conspicuous low return makes the subscript genuinely hard to identify. Crop `031_sum.png` (1009, 75, 1490, 211).
+- **Model, low confidence · 032–033.** The product comparison has a doubtful handwritten label, read “(1)” or “(A)”. The later “surjectivité de \(\ast\)” appears to refer to the same comparison. A point of reference is clear from the argument, but the graphic relation between its labels is uncertain.
+
+### Cheat-sheet comparisons by scan
+
+Each entry names the feature compared with an exemplar. The cited scan supplied the reading.
+
+|Scan|Entry and place|
+|---|---|
+| 019 | **CS01** upper and lower hooks, dotted square · **CS02** leader to le carré · **CS03** le carré above f · **CS04** Mais and cocartésien · **CS05** three heavily overwritten forms · **CS06** prime above counterexample X · **CS07** Phi over lower arrow · **CS08** superscript of constant functor · **CS13** left-open hooks in the closed/open square |
+| 020 | **CS01** wedge in upper limits, front edges of cube · **CS03** leader from the question up to the square · **CS04** tout, universellement and cofibré · **CS05** left cube and elles · **CS06** indices on cube and on final fibres · **CS07** i/1 at corners · **CS08** direct superscript t · **CS09** double stroke after et · **CS13** unheaded sides in two cubes |
+| 021 | **CS01** edges of the integral diagrams and implications · **CS02** parentheses and insertion brace over cofibrations · **CS03** id_A and above-line wording before their form · **CS04** ou, fibration interpretation and Corollaire · **CS05** bracketed and crossed lower proof · **CS06** x primes below product · **CS07** i in final corollary · **CS08** slant of the side notes · **CS13** subscript under the integral |
+| 022 | **CS01** upper and lower span arrows · **CS02** gathering line beneath above-line sentence · **CS03** Il est aussi cartésien · **CS04** Corollaire and Thm · **CS05** sont and cartésien crossed · **CS06** prime on monomorphism source · **CS07** i_A and slice lettering · **CS08** two compressed words at the end of the hypothesis · **CS13** repeated possible integral at A/X′ |
+| 023 | **CS01** links and hooks in cone diagram · **CS03** addition around closed immersion · **CS04** Mais attention, Non · **CS05** superseded cofibration word and bracket · **CS06** indices of the objects of the last category · **CS07** Z, upper/lower cone decorations, alpha · **CS08** first left note and abbreviated condition at the foot · **CS09** short même in prose · **CS13** arrows outside square brackets |
+| 024 | **CS01** reduced corners and factorization · **CS02** place at end of new dans A with overbar · **CS03** factorization written over mono · **CS04** pencil test locale and itou · **CS05** opening words and cylinder crossed · **CS06** hat, bar and inverse on W_A · **CS07** 5 over older number · **CS08** slanted conditions on A · **CS13** same-looking sources of the two triangles |
+| 025 | **CS01** Ends of the parallel pair and of h · **CS02** Square brackets around membership of the cylinder arrows · **CS03** Location of homotopismes below the upper margin · **CS05** Strike through lower two lines of (0) · **CS06** Prime at the upper-left crossed corner · **CS07** f/g written over each other at the square · **CS08** Rotated note on the right, conditions · **CS13** No third factor drawn in IαX |
+| 026 | **CS02** The hanging brace above utiliser and square bracket around the alternative · **CS03** Words above utiliser, notion and plus fine q · **CS04** Double line under univᵗ · **CS06** End numerals of δ and raised t · **CS07** J and j in the family and triangle · **CS08** Mod... at head, stricter weakened clause · **CS13** Possible underlined J versus double vertical |
+| 027 | **CS01** terminal ticks in arrows out of A-hat and (Cat) · **CS03** diagonal leader to A-hat · **CS04** lim, finies, and the heading · **CS05** Si dans M les, Donc · **CS06** first notation Hot(underlined W) · **CS08** n'apprend pas grd chose |
+| 028 | **CS01** Ends of the f,g pair, then both implications · **CS02** Irregular square brackets around finies · **CS03** Tuple below first family · **CS05** Overwriting at Soit and before lower diagram · **CS06** Indices under the tildes; script-like mark after composée · **CS07** Final targets X and subscript j · **CS09** Shallow tilde over equality sign between products · **CS13** Targets of final arrows |
+| 029 | **CS01** parallel links from X_n · **CS03** replacement above Mais · **CS04** faux and n'est pas · **CS05** Mais and crossed line · **CS06** subscript of the relation · **CS07** n and N · **CS08** él. and pt · **CS13** names of copies in zigzag |
+| 030 | **CS01** Hom comparison and representation · **CS03** X definition and split words · **CS04** communs and neighbouring words · **CS05** opening and bijec · **CS06** subscripts, primes, and accents · **CS07** indices on phi and f · **CS08** heading at the upper right and abbreviated même · **CS09** two strokes in au =, =s · **CS13** functions removed in Hom |
+| 031 | **CS01** upper maps and lower splitting diagram · **CS02** parenthetic alternative Y to Y-prime · **CS03** correction at telle que · **CS04** double underline in the slanted bref ! and underlining on the last line · **CS05** Soit, head of last proposition and tildes · **CS06** J0 primes and alpha index · **CS07** r, i, j and pi · **CS08** brief words in the margin and conclusion · **CS09** quand = near top · **CS13** summand Y' indexed J0 |
+| 032 | **CS01** links into Hot, arrow from comparison · **CS02** brackets around Hot · **CS03** margins and shifted Considérons · **CS04** W and underlined final condition · **CS05** Dans and bottom correction · **CS06** -1 index A and set J · **CS07** pen figure (1), J · **CS08** contracted slanted note · **CS13** forms of X and Y_j in the handwritten comparison |
+| 033 | **CS01** vertical chain at left and Hom square · **CS02** parenthetic lemma heading and replacements · **CS03** upper right more general clause, replacement of (iii) · **CS04** test label and W at bottom · **CS05** whole upper condition edits · **CS06** bis, superscripts and star · **CS07** phi, pr, beta labels · **CS08** side note in rotated writing · **CS12** asterisk after surjectivité · **CS13** double Y prime and beta condition |
+| 034 | **CS01** upper triangle and lower square · **CS02** right-hand leaders after (ii bis) and Y×a · **CS03** margin gloss at bottom and insertion over X · **CS04** NB, last numbered conditions · **CS05** Examinons, f times id, bottom paragraph · **CS06** double prime, beta_j · **CS07** last e index A-hat and (ii bis) · **CS08** two left margin notes · **CS13** (ii bis) versus (i) in final implication |
