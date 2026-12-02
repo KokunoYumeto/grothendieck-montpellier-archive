@@ -1,0 +1,2 @@
+The raised ! occurs in the inserted name, the target of the map and the fibre condition. We read the upright and dot separately at all three locations. The leftmost cancelled attempt is too overwritten to establish an additional exponent.
+For P14 an isomorphism is intended, but the horizontal stroke ends without the two obliques visible on the triangle below. The packet's long headless relation reproduces the drawing.

@@ -1,0 +1,2 @@
+The under-arrow limit spellings and the two triangle commands denote the same drawn signs. I followed the page's notation where it matches their placement, distinguishing the triple-stroke relation in P07 from the two-stroke relation in P10.
+In P02 the low mark lies left of the barred E. I placed it there with a preceding empty group because its attachment is uncertain. In P18 I retained the unmatched initial bracket and the cancellation on the middle exponent.

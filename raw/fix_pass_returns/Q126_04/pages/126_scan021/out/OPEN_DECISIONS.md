@@ -1,0 +1,2 @@
+The first strokes on line four could be taken for an extra adjective after complémentaire. X01_c01 has a crossed upright, a dot over the following short run and a flat ending. The line above runs to the edge during the word. Reading the continuation -taire accounts for these strokes, so the existing complémentaire de is retained.
+The unprimed product base has the same isolated fork as scan 19 P06. The final field argument differs: scan 19 has a raised stroke, while this page runs straight into the closing parenthesis.

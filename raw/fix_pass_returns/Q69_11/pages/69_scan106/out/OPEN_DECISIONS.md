@@ -1,0 +1,2 @@
+P03. One index after i,j might be h, k, or a compressed pair. Its two arms share an upright, with no comma between them. The high angled arm and projecting lower stroke favour k, unlike the low shoulder on the h after j in the monomial. The intended contraction is described in MATH.md.
+P05. The large initial is one continuous looping script L. Use \mathscr for that letter. Between the script L and End the short shaft has a darkened end and a target; the sketch of an action favours an arrow. The long line after the 8 below has a flat end and no target.

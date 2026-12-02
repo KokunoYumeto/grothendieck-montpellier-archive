@@ -1,0 +1,2 @@
+P06 and P18. Some lettered readings include prose or a display already transcribed at its own position. I counted each passage at the position of its ink and kept the marginal diagram within its existing environment.
+P17 and P19. The standing expressions are legible, but hatching obscures the preceding abandoned arguments. I retained the base doubts inside the deletions and resolved the standing symbols independently.

@@ -1,0 +1,2 @@
+The comparison assigns an entire product display and the Albanese line to both P05 and P06. I used the brace and the intervening cancellation to set only the product rows at P05 and the struck label at P06. The Albanese line has its own row at P07.
+At P07 the compact upper mark has a loop under heavier slants. A canceled letter and a standing symbol both fit. I retained the mark as a local doubt so that its uncertainty does not extend to the map.

@@ -1,0 +1,3 @@
+P07–P08. The old prose and the replacement occupy two levels. The horizontal cancellation reaches beyond the old membership sign. The curved end there supplies no identifiable set letter. The whole new set-builder stands higher, from its opening brace to its closing brace, and is marked as a written-in replacement.
+P15. The proposed variants differ only in typesetting dim. The three written letters are clear, so the existing text form is preserved.
+X01. The right edge of the paper interrupts the side of the final bracket. Its upper stroke and lower foot survive opposite the opening square bracket before Pour. The enclosing bracket is restored as a structural manuscript mark; the transcription’s punctuation is retained.

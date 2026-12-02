@@ -1,0 +1,3 @@
+P20 is the small four-arrow diagram at the left of the sequences. P28 is the question beneath it, as confirmed by the words of both alternatives. I used G05 for their separate close-ups.
+The first relation in each right-hand brace has points at both ends. In the lower brace much heavier ink fills the right point. I represented the surviving outline in both places without assigning an order to the pen strokes.
+The packet names the checkpoint script in the final call and also reserves checkpoints for 45-minute intervals. I apply the elapsed-time condition in the final call, so that only a checkpoint actually due is saved.

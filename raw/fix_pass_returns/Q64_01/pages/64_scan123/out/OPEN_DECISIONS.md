@@ -1,0 +1,4 @@
+P02. A numeral-shaped upright with a broad foot shares the first coordinate sign. The isolated 1 at right is its closest comparator. The overwritten form is tentative and the surviving name is ζ₁.
+P08. The separate group looks as much like two joined digits as a word. The transition to the formulas favours Or, and the alternative 01 is retained.
+P09. The thin inner line and the heavy outer line cover the same three differences. The inner line has a central cusp and passes through the first e in each row. Two close braces record the two outlines, with the three leading terms standing.
+P11–P12. The listed spans begin inside tikzcd. The cancelled shafts are written within math cells so that the deletion includes each shaft. In P12 the standard TeX combination \mapstochar\relbar represents the vertical bar and unheaded horizontal stroke. The opening parenthesis and the expression to the right of that shaft stand.

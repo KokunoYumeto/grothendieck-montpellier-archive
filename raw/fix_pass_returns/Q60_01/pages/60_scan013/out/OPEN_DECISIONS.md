@@ -1,0 +1,2 @@
+P02 and P05. The two numerator signs have the same low joining stroke. The explicit plus in P05 between n and ρ crosses its horizontal. Neither of the two left-hand numerators has that crossing. Both retain the minus, with the intended positive-weight calculation recorded in MATH.md.
+P13. The small strokes above the canceled final word are separated vertically from the cancellation, so they have an insertion with a doubtful reading.

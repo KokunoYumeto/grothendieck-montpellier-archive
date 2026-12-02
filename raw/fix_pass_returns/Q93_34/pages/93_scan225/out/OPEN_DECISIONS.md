@@ -1,0 +1,3 @@
+The horizontal over ω is clear of both lobes in (10), touches the left lobe in (11), and meets the returning right stroke in (9) and the phrase following (11). In each the underlying form is the same. Scan 224, standing (8), shows the right contact as well; its row retains the alternative ϖ.
+X01_c01 shows one low, extended ending after the second l in localement. With no distinct raised abbreviation, the earlier spelling stands.
+The timing rule allows checkpoints only at 45-minute intervals. If the run finishes before the first interval, the packaging call tests the deadline and writes the final archive without creating an early checkpoint.

@@ -1,0 +1,2 @@
+P09. The W and the thinner script H share strokes. The dark W completes the class of arrows denoted below by W with index A. I used \deleted for the superseded H as the packet prescribes for an overwritten letter. There is no separate cancellation line.
+P16. To distinguish the small i under the product from I on the next line, I also viewed the three packet close-ups turned to the writing angle. The entire saved field and its pixel scale were preserved.

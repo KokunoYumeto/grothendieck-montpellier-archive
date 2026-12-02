@@ -1,0 +1,5 @@
+# Decisions for Q122_04_122_034
+The alternative displays for P02 and P03 include material belonging to the next listed place. Each manuscript display is set once, within the boundaries of its own place. The outer brackets and the margin condition already have their own positions.
+In P02 and P03 the small leading shoulder and left-curving descent are consistent with an eta. The paired special-fibre s and the recurrence in the same maps favour that reading over gamma or a Latin g. The close joins of ( and V are the same in both degree-2n sources.
+The solid initial mark of the sequence has the outline of a zero. Exactness suggests zero, but the ink fills its interior. In P07 the darker angular subscript and the clear s at the right differ; the upper stroke of the former could belong to xi or touch an s as a bar.
+All three margin queries pointed to the whole page without anchors. The independent reading recorded the folio at P08. The supplied spans distinguish the separate dash below the diagram from the folio 33, which is already transcribed. Only the dash belongs to P08.

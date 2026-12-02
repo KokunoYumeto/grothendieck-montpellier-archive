@@ -1,0 +1,2 @@
+P05 and P07 each combine several formulas into one place. A lettered reading identifies the visible cancellations but leaves ink beneath them uncertain. The choice is open, with doubt marks confined to those signs. The single close-up of each cancelled group did not justify adding a different underlying character.
+P07 has a faint projecting stroke below the black operator and a separate cancelled character. The negative sign is favoured by differentiation. The absence of the second sum prime is visible independently of those blots.

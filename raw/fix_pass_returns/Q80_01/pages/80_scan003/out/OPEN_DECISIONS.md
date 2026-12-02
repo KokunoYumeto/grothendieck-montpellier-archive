@@ -1,0 +1,3 @@
+The two upright pairs in P19 could be printed as quotation marks or as vertical equalities. Each stands between corresponding entries of two mathematical rows. We use \(\parallel\) above the lower entry, preserving both alignments within the existing display.
+P03 is one place covering the entire diagram. Its reading retains the packet's tikz-cd frame and records the three distinct cancellations in their own labels or node, rather than cancelling an arrow.
+The two marks after p.r. in P10_c01 are aligned, with a solid oval below. The à before l’aide in scan 4 P12_c03 has its upper point displaced to the right of a smaller curled basal stroke. The third scan keeps the colon.

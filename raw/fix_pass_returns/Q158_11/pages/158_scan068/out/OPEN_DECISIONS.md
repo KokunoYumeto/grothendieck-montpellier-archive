@@ -1,0 +1,3 @@
+The three page-length pen curves are already transcribed as full-sheet marks. Their paths continue beyond several unrelated sketches. I retained those curves and removed the separate local deletions from P02 and P05. The short zigzag at the y of P03 is local.
+P02_c01 shows a neighbouring open diamond with an isolated dot and a filled terminal point. P02_c02 locates the actual product row. P04_c03 resolves the direction of the upper-right edge independently of the shape of the diamond.
+The P05 TSV replacement spans two blocks of LaTeX. I omitted their intervening percent layout comment so that both blocks remain visible on a single replacement line.

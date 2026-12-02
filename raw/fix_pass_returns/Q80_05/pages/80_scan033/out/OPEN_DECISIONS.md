@@ -1,0 +1,2 @@
+P09. The cancellation precedes the apostrophe in G02. Its assigned span begins after the apostrophe in the base. I kept the prescribed doubt about the struck letters in that span and recorded their physical position in the row.
+P19. The two offered spans either repeat the comma around the correction or absorb following legible words. I kept the unquoted addition above the deletion and used the existing comma after the span, corresponding to the one comma in G04.

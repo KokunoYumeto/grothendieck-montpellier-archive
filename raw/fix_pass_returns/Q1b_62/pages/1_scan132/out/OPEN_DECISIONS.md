@@ -1,0 +1,4 @@
+In the numbered proof the light diagonals cross the block as a whole; darker horizontal strokes and zigzags also cancel individual phrases and intermediate expressions. Both extents are retained where their ends are visible.
+The closing curve at the end of « continu » stands alone. The opening region after K has a crossed C but no clearly separate tall opening parenthesis beyond it; the base's punctuation is left in place.
+P19 is the formula written to the right of the scratched calculation. Several comparison spans repeat it in the body. It is included once, in the margin. The three rewritten arguments have similar oblique joins and exits; their individual pen paths are uncertain.
+Under the strike in P17 a dark group comes before a clearly primed r; its genuine strokes do not resolve a factor or an exponent. In the last display the low final stroke differs from the looped, descending ρ in the argument and denominator. I retain the differential as a local doubt.

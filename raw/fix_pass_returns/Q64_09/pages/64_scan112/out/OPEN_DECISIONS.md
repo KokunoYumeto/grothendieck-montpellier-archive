@@ -1,0 +1,3 @@
+P09. The round hook after 4 and the smaller hook to its right can be a closing parenthesis and comma, as after (47), or a bent digit and a closing parenthesis. The transcription leaves the number open. The earlier numbered equation is outside this page.
+P11. X01_c01 was taken to test a possible extra prime. The kink touches the arm of y; the detached high stroke is its prime, displaced rightward. There is no independent second prime for the first x. No extra edit was made there. The first actual extra row, the crossed à in G03, was read on G03 itself.
+P24. The short word could begin with a looped d or with a joined a and l. The single view beneath the strike does not establish a replacement for the base's doubtful alors.

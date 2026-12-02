@@ -1,0 +1,1 @@
+The repeated-sign list calls for comparisons of def and the multiplication point. Each occurs once on this sheet. I used the clear lower register of both 2s and the upper register of Tr and the prime to locate the point and check the space over def. The right edge of G01 omits the V below 1; P01_c04 recovers it from the whole-page locator.

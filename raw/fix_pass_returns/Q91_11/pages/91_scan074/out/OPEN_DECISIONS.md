@@ -1,0 +1,2 @@
+P20–P21. One lettered alternative includes inline-math delimiters inside a stretch already in math mode. The reading uses \mathrm{II}^{*} in that stretch to represent the raised sign without breaking the existing delimiters.
+P07. Two separate words « les pour » remain. An editorial deletion of « les » would repair the sentence, but its letters stand clear and uncancelled in P07_c02. The flags file records the resulting syntax.

@@ -1,0 +1,4 @@
+P35 is labelled as a missing margin note, but the base already has that note. Its existing span receives the reading once. To distinguish the two hands' directions, I turned the saved G04 and P35 pictures in memory at the same scale, retaining each whole frame. The large M running diagonally in that view belongs to the main text. The order and wording of the cancelled middle clauses remain difficult to separate.
+P06–P08 have repeated old descenders under new w's. I represented visibly superimposed p and w as a deleted p followed by w. For the heavily cancelled group before the universal equation I kept the original doubtful reading.
+P09's short stroke follows par. The argument uses assertion 1°, but the scan does not supply a distinguishable 1 and circle here.
+P33's cancellation leaves an imperfect relative clause. The final short upright before il is transcribed as an apostrophe.

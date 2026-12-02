@@ -1,0 +1,4 @@
+Three margin rows have the same generic locator. After identifying their lettered readings I associated the independent upper-left mark, R note, and lower diagram with P25, P26, and P28 respectively. References to the original close-up filenames preserve that order of observation.
+The sign between adjacent U labels is written vertically. It could be rendered by parallel strokes, a single wr, or the two strokes actually visible. I use the standard LaTeX command \rotatebox to set \simeq with its straight stroke at left and curved stroke at right.
+The leader under A with subscript S double-prime goes to the existing marginal “image inverse de $A_R$”. It supplies no words to the cancelled group on the next line.
+P13_c01 caught the whole replaced clause. P13_c02 isolates its raised prime and lowered s. X01 is the first mathematical close-up for the additional correction, under the packet's explicit exception.

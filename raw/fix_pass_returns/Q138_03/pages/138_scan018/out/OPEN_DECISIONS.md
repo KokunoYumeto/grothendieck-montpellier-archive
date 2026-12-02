@@ -1,0 +1,1 @@
+P05. On scan 16 the P in the normalization of the line has two upright strokes. Here P has a single upright and the usual bowl. I kept the simpler letterform. The two round delimiters enclose a list of punctures.

@@ -1,0 +1,3 @@
+P02–P03. Each small cup overlaps the upper bar of its E, before the index. The checked-E notation in the offered readings records that position. The algebra and dual action identify its meaning.
+P10–P16. In V and beside the unit the second arm ends around the writing line while a single curved tail descends left. The same hand appears before trivialisation and P. This favours gamma. The shortened arm in the isolated occurrences gives less evidence on its own.
+P18. The first group looks overtraced and is followed by a clear exclamation mark. The separate word before cas has one high stem. Bon fits it best, and tous remains possible. The additional tall letter needed for Dans le is absent. The lower layer of the initial group cannot be separated confidently.

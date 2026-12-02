@@ -1,0 +1,6 @@
+P02–P04 each group several revisions in a passage crossed by one diagonal. The outer deletion and the legible local changes are transcribed together. The original doubts survive locally where pen hatching or typed x's cover letters.
+P05 and P07 refer to the layout at the break before Les égarements. There is one sign at the left edge and a second within the line. P05 retains the marginal one and adds the drawn in-line one. Adding P07 as a further marginal note would count the first twice. The pale 88 recorded during the blind margin inspection is the separate archival folio already present in the base comment.
+The circled spacing instruction is identified as a margin note. Its enclosure and leader are recorded in the evidence. The open letter after par looks most like a question mark struck over a point.
+The diagonal crosses the body and the footnote. Keep the two paragraphs, footnote and rule in the base order.
+
+Packaging. The two comparison pictures P02_his.jpg and P03_his.jpg are exact copies of the supplied tools/his/H01.jpg. They remain available in the local page folder. The offered archive omits these unchanged input copies, while retaining every newly cut picture and decision record.

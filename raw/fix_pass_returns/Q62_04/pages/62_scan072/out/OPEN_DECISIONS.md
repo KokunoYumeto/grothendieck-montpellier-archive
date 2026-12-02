@@ -1,0 +1,4 @@
+The aligned reading in P01 includes (6) as well as (5). The two braces and the two numbers separate them, so (6) is set only at P02.
+The bare cn on the right in (7) is kept. The repeated omission of its index differs from the clearly written 1 under dn on the right. The last dn shift has a thick terminal dab rather than a clear crossing. Either sign gives a period.
+The four heading underlines stop before their z. At P18 the listed place contains only the formula inside the existing underline. P18 and extra row X02 therefore put the index inside the rule and its argument immediately outside it. All four extents were read independently.
+The plus before the cancelled translate at P20 is entirely clear of the zigzag. At P29 the cancellation reaches into the addition sign itself. Their different scopes follow those endpoints.

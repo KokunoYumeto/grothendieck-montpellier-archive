@@ -1,0 +1,3 @@
+P01 has two traces for the opening evaluation bracket. They converge at both ends and share one set of horizontal feet. I transcribed one retraced bracket. I kept the centered point above the next subtraction as a mark on the sign; the evaluation uses ordinary subtraction.
+P03 has a pointer from the factored summand into the space after the next sum. The supplied drawing preserves its bends and direction. The dark cancelled group to the left of the denominator remains uncertain.
+For P10 the compact cancellation could also resemble the start of a word. The close-up does not establish a sequence of letters. I retained the earlier alternatives under the striking.

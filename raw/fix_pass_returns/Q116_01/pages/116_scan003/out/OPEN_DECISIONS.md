@@ -1,0 +1,5 @@
+The estimated text boundaries in the diagram bands fall between TeX commands. The initial visual notes for P05–P07 follow the diagrams spatially. After the lettered readings disclosed the boundaries, the decisions assign the two comparison arrows to P05, the three adjoint arrows to P06, and the bracketed list to P07. The notes from the blind pass are preserved.
+P02 meets the upper edge of the surviving paper. The matching j and its lower star identify the second line. The first superscript remains uncertain.
+P05 has a raised crossing after a broad loop. Its lower loop and upper lip allow G or theta, but not a plain dotted i. P06's compact eye is closer to a zero than to the clearly radiating stars. The conventional restriction notation is recorded as the second possibility.
+P07's small glyph before the bracket is obscured by crossing ink. P08 has one detached mark above u; the right upright may absorb a second. Neither spot supports a unique expansion.
+P11's two hooked uprights have independent feet. I read the common cross-stroke as the abbreviation tt for tout. This preserves the written strokes and gives the quantifier used in the sentence.

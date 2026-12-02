@@ -1,0 +1,1 @@
+X01. The ink changes the ending of given to ing. The typed n remains visible beside the altered e and the added descender. The existing overtyping notation already conveys the resulting word giving, so no extra replacement is needed.

@@ -1,0 +1,2 @@
+The three oblique pen strokes cancel the reused printed form in blocks. I kept its printed lines inside the existing deletion macros, including the two short lines that a diagonal does not cross directly.
+P01 contains a revision and a separate standing verb. The overlapping loops before vu do not establish which letter was written last. I retained the original doubt there. The additional close-ups of P01 show just the standing verb and the mathematical adjective.

@@ -1,0 +1,4 @@
+The lettered readings occasionally align different diagrams on this sheet of freehand sketches. I used the printed letterhead and the labelled vertices to locate each drawing. In P01 the bottom edge is headless on its right arm. In P02 the curl at the outgoing tail touches the shaft and a separate dot is visible.
+The P14 locator calls this a missing margin note. The base already contains it beside the central square. The numbered corners serve only to locate the sheet. I retained the note once in its original position. Its two-stroke comparison is vertical, entered with the standard graphicx command \rotatebox.
+P03 and P04 retain ambiguities in isolated pen trials and in the feet of the fibre letters. The lower unstruck X at P03 has two plain crossing strokes.
+The intermediate shaft at X in G01 has the same thickened terminal flick as the short arrows elsewhere. I used a right arrow.

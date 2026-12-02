@@ -1,0 +1,2 @@
+P02. The denominator bears ink below its first x. Both a remaining subscript and a cancelled subscript account for that stroke. The limit requires the variable x, so the transcription preserves the mark and the alternatives.
+P12 and P13. The open parenthesis and queried box belong to the scratch calculation. They are retained, and the mathematical discrepancies are recorded under their own place IDs.

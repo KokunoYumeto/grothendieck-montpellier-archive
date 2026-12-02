@@ -1,0 +1,2 @@
+At P03 the quotient names the residue field. The raised 2-shaped mark is visible even though a power is unexpected here. Its top is darkened enough to allow a cancellation, so both readings are recorded.
+X01 compares the repeated product in P04 with the two unaccompanied m's in G01. The first stroke of the factor m is retraced. The next capital A has its own two full-height strokes and prime. The supplied mA' fits the ink, so there is no extra substitution.

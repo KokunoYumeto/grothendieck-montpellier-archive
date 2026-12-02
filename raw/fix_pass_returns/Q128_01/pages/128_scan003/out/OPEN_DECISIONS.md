@@ -1,0 +1,4 @@
+P01. After de, a straight stroke stands over a bent lower one. The choices were an equals sign, the expanded word même, and the manuscript abbreviation. The barred m preserves the strokes. The cancelled word after I remains open.
+P02 and P08. One heading lies below Comme, left of the continuing definitions and immediately above On a. It can introduce the preliminary observation or the exact sequence. Its placement over the second incipit and the preceding words on trouve favour the latter. The heading is transcribed there once.
+P14. Some shafts have little or no visible head. The parallel exact rows determine their direction. In contrast, the bottom right E has a visible third arm, so the transcription keeps E and flags its disagreement with the target of σ.
+P16 and P18. The internal letters of the obliterated group and the first strokes after f remain unresolved after their individual close-ups.

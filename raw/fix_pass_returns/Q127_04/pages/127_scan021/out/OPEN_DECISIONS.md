@@ -1,0 +1,3 @@
+A single diagonal begins in the opening line and runs past the last line. I kept the page-wide cancellation using the base's separate text and display wrappers. Short, horizontal cancellations and the overlaid C/F were recorded inside them.
+P03. Two abbreviated readings of the right-hand expression fit the flattened ending. I kept the paired singular and plural readings together rather than expanding the abbreviation.
+P02 and P06. Reading A of each matches the manuscript. The packet's one-line representation of A incorporated source line comments, which made TeX hide the remaining content. I selected mine with exactly A's manuscript text and display structure, omitting only the comment markers, and regenerated the page through apply.py.

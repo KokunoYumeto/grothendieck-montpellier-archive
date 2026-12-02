@@ -1,0 +1,3 @@
+P08 and P22. The first crossed letter has both the bowl and returning descender of g. In the later crossed word only a q-like descending loop and a flat end remain. I keep the doubt on qui after its single close-up.
+P16 and P21. The raised signs on O and R have two oblique arms on the right, like the crosses in scan 43’s quotient. The mark on Φ has an additional lateral stroke like the clear scan 43 stars. The target has one looped body and its foot. No second letter F can be recovered. The two flags record the mathematical difficulties without altering the ink.
+P18. The dark lower edge follows the joined letters of être. I treat this as the standing verb; the strike through séparables has an independent nearly straight path across the letters.

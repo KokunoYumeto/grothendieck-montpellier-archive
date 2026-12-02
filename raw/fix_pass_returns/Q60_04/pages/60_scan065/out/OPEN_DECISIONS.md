@@ -1,0 +1,1 @@
+At P17 the text is sideways. The two packet close-ups were also viewed after a quarter-turn at their saved pixel size. At P07 and P13 the same two-stroke abbreviation is set as a barred roman m following the packet’s hand example. The accent at X01 is retained even though the sentence requires a verb.

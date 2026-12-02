@@ -1,0 +1,3 @@
+P14 and P15 both point to the whole page. I inspected the two pencil locations in page order. The alternatives reveal that P15 proposes a second lexical note. The lower-left 42 already has its own folio command. The only lexical note is P14 beside the lemma, so P15 contributes nothing. In P14 the pencil leader is separate from the abbreviation. The closed-up writing supports a terminal g, while a compressed medial vowel remains doubtful.
+
+X01 identifies a grammatical slip outside the listed places. The close-up records the typed singular feminine « telle » for the flag. The page already has that spelling.

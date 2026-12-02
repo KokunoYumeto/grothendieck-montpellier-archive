@@ -1,0 +1,1 @@
+P11. To follow the full extent of the single struck line, its one permitted close-up covered 899 scan pixels. At 700 pixels it leaves the internal letters unresolved. The transcription retains the base doubt.

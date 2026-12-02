@@ -1,0 +1,3 @@
+The stroke between F′ and E has a slight swelling at its right end. The surjective G-homomorphism and the direction F′ to E resolve the arrow. The short dashes joining G to hom and to module have no such mathematical endpoints.
+The crossed stems of tt at P07 stand apart. At P12 the first stem loops back into the second. Both have a shared crossbar. The wavy stroke at P14 lies above its straight stroke, while the check on B at P04 is a single V.
+The counterexample concerns the quantifier as written. G02 and P13_c01 show module sur X without a finite-type qualification, so the possible intended restriction is recorded in MATH.md.

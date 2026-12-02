@@ -1,0 +1,2 @@
+P55 is already present in the base transcription despite the locator describing an absent note. I edited its one existing occurrence. The reference before p.12 remains open because the first sign is cramped against the page edge and no distinct dot separates it from the second.
+In P48 the index has the same tall serifed shape as scan 106 P25. Here equation (2) fixes the single dimension step from i+1 to i. This supplies the additional reason for reading 1 on this page.

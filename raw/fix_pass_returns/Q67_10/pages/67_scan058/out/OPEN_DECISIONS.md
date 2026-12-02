@@ -1,0 +1,2 @@
+The last formula in the cancelled P02 stops after the opening parenthesis of the second f. Both lettered variants complete the right-hand argument. The clear paper to its right warrants preserving the unfinished expression, with the sign under the first cancellation left in doubt.
+The repeated list-marker distinction appears in the layout. The letters a, b and c have a closing parenthesis only, while the 3 of Recollement has an enclosing oval. These forms agree with the first reading.

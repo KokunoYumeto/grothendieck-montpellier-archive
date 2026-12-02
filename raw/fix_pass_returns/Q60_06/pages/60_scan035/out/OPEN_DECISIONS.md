@@ -1,0 +1,6 @@
+P01 and P02. The reinforced left sign in the box shows the extra inward bend of ξ. The thinner opening sign has the same succession of turns. These give more detail than the tiny mark above A on scan 31.
+P06–P08 and P13. Short shafts occur between sheaves, between derived images and inside Coker. Clearly headed neighbours and the required maps fix their reading. The upper star and lower η on the third i of P07 are separately visible. The direct-image interpretation is flagged without moving either mark.
+P09. The line that crosses the last two characters continues across the enclosing outline. The shorter open bend can start a parenthesis or an inclusion sign. There is no distinct closing stroke next to the last character, and the summand remains doubtful.
+P10. Only the cramped small group following the dark aux-like strokes is given as nb with doubt. The picture does not establish two further independent words before it.
+G02, before conclut. The conspicuously dark low group was inspected on X01_c01 after comparing the line with the base. Its narrow retracing gives no certain additional word or separate striking for extra.tsv.
+P14–P15. The alternate margin records do not delimit two separate notes on this sheet. The lower line seen at P15 completes the upper line seen at P14. Both lines, the two overbars and the arc are recorded once, at P14.

@@ -1,0 +1,2 @@
+P09. Both the C curve and the two diagonals of X survive. Writing the two possible overwrite orders preserves them; the known family of Fermat curves makes C the favoured standing letter.
+P10. I used the standard notation \(\mathbb{\Pi}\) for the left-doubled capital visible in this crop. On scans 41 and 42 the corresponding capitals have a single upright on the left. The heavy cancellation covers the X-shaped part of the index; the 2 has its own ink to the right.

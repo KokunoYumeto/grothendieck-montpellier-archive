@@ -1,0 +1,2 @@
+P01 and P11. Both heavy signs are compact horizontal strokes distinct from the preceding equals. The mark inside the first numerator factor has an additional short upright trace, unlike these two signs. I read its active sign from the intact repetition just below.
+P08. The pen enters the intermediate b by a low horizontal, whereas an a loop is distinct on the last line. The stroke supplies a possible compressed a and the expansion favours ab. Each of the two cancellations after 27 remains uncertain.

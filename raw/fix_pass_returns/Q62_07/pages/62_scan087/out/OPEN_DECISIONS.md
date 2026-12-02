@@ -1,0 +1,3 @@
+P02–P03. One offered reading spans both the connective and the inequality. The two rows keep their respective base extents. The manuscript uses a single looped R for the real-part operator both here and before a.
+P04. The minus at the old lower limit survives. Its right end is blackened by the correction. The sine series supports 1 for the later upright. The black horizontal after πT still obscures the two struck symbols.
+The close-up tool declined further views after the allowance was reached. The affected places already had individual close-ups. The repeated derivative ratio on G04 and P11_c01 supplies a comparator for the arguments in (8).

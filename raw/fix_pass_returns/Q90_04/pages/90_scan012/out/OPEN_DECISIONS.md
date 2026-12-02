@@ -1,0 +1,2 @@
+Pour P01 et P02, G01 commence après les mots visés. Les coupes viennent de page.jpg. X01 et X02 vérifient les deux dernières lignes, absentes de G01.
+L'instruction sur FEEDBACK.md nomme ensemble les deux scripts de série. Celle sur la sauvegarde réserve les checkpoints aux intervalles de 45 minutes et exclut une sauvegarde à la fin d'un feuillet. J'applique la cadence à la série entière. Si la série finit avant la première échéance, seul le ZIP final est créé.

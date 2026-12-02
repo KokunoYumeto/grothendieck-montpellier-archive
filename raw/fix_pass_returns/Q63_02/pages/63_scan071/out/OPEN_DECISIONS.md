@@ -1,0 +1,3 @@
+P02 has a plus sign above the left end of the brace. I included it in the braced expression. The equivalent exceptional fraction below the brace fixes the role of both terms.
+P04 ends at the physical right edge. The raised minus is visible, the following digit is unavailable, and the reciprocal term supports −1. The endpoint remains open.
+P06 has a short stroke before the crossed barred period. A minus and an equals with its upper line covered both fit, with the one visible horizontal favouring minus. The small heavy stroke above the next minus is recorded locally without assigning it a separate operation.

@@ -1,0 +1,5 @@
+The margin rows give the whole sheet as their locator. I matched the physical marks to the standing notes before deciding whether another note should be added. In order down the sheet these are the question and rule, underlined Err, the slanted underlined phrase and its separate curve, a question by the example, and the exclamation with a curve by the last formula.
+P15. The competing top note calls for the word original. The paper before the salutation shows a pale fold and no discernible word. The question and rule inspected during the blind inventory belong to P16.
+P18. The lower hook of the initial and the two small loops support Ça va. The final p has a short exit, without a clear stop or a full ending. The page retains the two possible completions under the underline.
+P10. The extra near-parallel trace allows a second minim as well as a retracing of one. The shorter marks in the numbered paragraphs and the reference back favour i.
+P11 and P12. The two overwritten capitals have the same standing P. The upper valley of the old M can be traced at P11. The second bowl largely covers that valley at P12.

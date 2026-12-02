@@ -1,0 +1,2 @@
+P15. The location hint points to the whole page. The first impression recorded both the raised o in the header and the diagonal pencil. The alternatives identify the diagonal note as the listed place. The header has its own transcription already. The shortened pencil groups are retained with local doubt marks where the joins are faint.
+P03. Empty braces carry the isolated typed apostrophe immediately before A. The extra stroke is transcribed and flagged.

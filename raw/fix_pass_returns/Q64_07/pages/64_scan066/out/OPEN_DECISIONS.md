@@ -1,0 +1,3 @@
+P20–P21 share a parenthesis at the foot of the sheet. The long horizontal belongs to the insertion above section. The opening curve beside the abbreviation and the closing curve at the outer edge are separate. The closing curve is transcribed with the final capital. Its short arms resemble E; P is the torsor named above.
+In (38) the excluded word is visible although the base omits it. Its descender admits qui and pour. The two alternatives remain inside the deletion.
+At the P20 boundary a literal dash survives immediately after the replacement. It accounts for the one low terminal stroke after trivialis. The assembled line therefore represents that stroke only once.

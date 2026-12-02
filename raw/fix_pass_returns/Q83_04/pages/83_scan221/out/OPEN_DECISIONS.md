@@ -1,0 +1,4 @@
+P02. The sole close-up of the cancellation shows a loop under a dense patch; I kept the original doubtful beta. The adjoining b may supply the entire little loop after the horizontal in B′. I left minus first and plus second.
+P03. The final crossing projects on both sides of the heavy horizontal. Before c the small upstroke at the end of the bar admits a compressed plus. The displayed definitions and the final crossed sign decide the addition; the thin inner bar alone would not.
+X01–X02. Two separate stretches of the existing drawing omit visible marks. I took the permitted first close-up of each mathematical extra and used the original drawing coordinates to place them.
+Series timing. The instruction about a checkpoint in the feedback call and the instruction to save checkpoints only at 45-minute intervals overlap. I kept the stated interval, with the series final ZIP providing the deliverables when completion falls before the first interval.

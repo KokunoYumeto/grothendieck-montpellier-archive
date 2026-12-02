@@ -1,0 +1,3 @@
+The typescript is upside down in the stored scan. I read the packet pictures rotated through 180 degrees in memory at their saved dimensions. The folio 12 is upright in the stored orientation. Where the proposed group missed a place, I used the group or page overview that actually contained it and passed those original coordinates to crop.py.
+The overtyped final digits of the three references all have a clear new 2 and a covered older digit. I retained the supplied doubt about the older 1 at each place. The lower heading at P21 also keeps its doubt after the single colour close-up.
+The printed membership sign belongs to the line after P09 and has no separate place ID. The flag uses P09 and names the close-up of the line itself.

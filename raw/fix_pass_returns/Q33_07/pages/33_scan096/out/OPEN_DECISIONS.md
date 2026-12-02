@@ -1,0 +1,2 @@
+P01. The ends of both thick arms turn down on the retraced F. I did not count the upper turn as a separate prime.
+P05–P06. The same thin upright that denotes a prime in the diagram is present on the inner pullback below the brace. After the second subscript X in P06 there is no corresponding upright. I retained and flagged both local slips. The final X touches the opening parenthesis, so its status as a cancellation remains open.

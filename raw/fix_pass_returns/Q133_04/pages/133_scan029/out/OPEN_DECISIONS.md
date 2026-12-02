@@ -1,0 +1,2 @@
+P07. A tiny blue cross stands high in the gap after doute. It is separate from the terminal letter and has no visible line connecting it to the phrase. The lexical reading is sans doute. The role of the isolated mark is undetermined.
+P09 and P10. The raised words between lines could be taken for a summation limit. Their continuous leader points to the gap before engendré. They occur once, as an insertion in the question.

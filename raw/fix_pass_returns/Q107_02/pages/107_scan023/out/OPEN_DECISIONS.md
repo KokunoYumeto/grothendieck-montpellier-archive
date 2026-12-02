@@ -1,0 +1,2 @@
+P11 and P12 both point to the same bottom-left block without giving any words. At the blind stage I recorded the isolated crossed sign under P11 and the adjacent diagram under P12. The lettered spans identify the marginal sentence as P11 and the sign as P12. The answers use those spans and name the close-ups of the actual ink. P09 contains the lower lifting diagram.
+The upper end of the solid diagonal resumes above an arc after a gap for labels. I represented it as one map. The lower short vertical beside the h arrow belongs to the prime in the label below it.

@@ -1,0 +1,1 @@
+P22 and P23 were both located on page.jpg by the list. The left margin contains a single continuous note on (6 bis). A second parenthesis sits at the right of (7). I assigned each note once, using the existing locations in the base. I turned the two left-margin close-ups upright for reading at their saved pixel dimensions.

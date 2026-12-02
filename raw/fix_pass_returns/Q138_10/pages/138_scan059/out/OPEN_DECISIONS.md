@@ -1,0 +1,2 @@
+P01. The first f has a low ink blot. A live zero would apply the object function to an arrow; a cancelled zero would leave the functor. The blot hides its path, so both readings remain, with f first. The thin line carrying φᵢ is set under its actual span, from the first Aut to the second Aut.
+P08. The quantifier has two sloping sides meeting at a point and a distinct following dotted i. On scan 58 the two initial-letter abbreviations have upright, linked t stems with a rounded turn at the left foot. The forms were read separately.

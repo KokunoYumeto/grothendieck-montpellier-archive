@@ -1,0 +1,1 @@
+The bottom sentence falls outside G01. P08_c01 landed on “exact”; page.jpg shows the preceding functor, and P07_c02 supplies its clear lower-star comparator. I kept the agreed i_* and used the enlarged word to compare P05. P09_c01 shows the lowered bang in the same sentence.

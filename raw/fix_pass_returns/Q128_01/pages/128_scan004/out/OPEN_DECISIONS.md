@@ -1,0 +1,2 @@
+P05 and P06. The two bowls of B under H and the curve of 3 under 4 identify earlier letters or digits. The deletion macro records the replacements. The overlays themselves supply no independent horizontal striking. The small crossed label before b) stays doubtful.
+P10. The short baseline ends at the left stem of M. It could be the foot of an earlier I or a partial underline. The first reading favours the former from the position of the stroke. The choice of notation does not affect the kernel.

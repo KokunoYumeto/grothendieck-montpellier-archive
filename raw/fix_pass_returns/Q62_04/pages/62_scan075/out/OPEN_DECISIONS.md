@@ -1,0 +1,5 @@
+The added subtitle occupies the line between the boxed title and section 1. Its long leader bends down at the right edge of Généralités. The transcript keeps this raised line in its written position and records its attachment here.
+The Riemann insertion has a leader above générale. Since that word itself lies below the line, it is retained before de Riemann. The short group after the first pour and the two later cancellations are read independently from their different strokes.
+The residue paragraph sits at the right of a′), above the end of b). It is recorded once as P27. The thin line of b) continues below the heavier note. Their overlap obscures the end of each. The two counts are clear, but no claim about distinct poles is inferred from the last word.
+At P24 the tight crop caught only an edge. Following the one-close-up rule for cancelled writing, G06 supplies its location and the earlier doubt is retained.
+In (2) and (3), a cross-like shape results where a short minus ends against the next 2. The clearer positive sign in the lattice counterterm crosses through its own vertical. The readings of the compressed signs also use the stated period basis.

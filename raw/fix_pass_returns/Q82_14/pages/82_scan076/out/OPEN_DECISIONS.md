@@ -1,0 +1,4 @@
+The margin locator describes P16 as missing from the base. The base already contains a matching note. I keep it once, as a deleted two-line note, and retain the uncertainty under the hatching.
+At P14 the manuscript writes angular > in the running text for containment, then a rounded subset sign in (56). The older C is visible beneath the heavier X. I retain both successive letters.
+The bars over u in (55) and its proof are separate, nearly level strokes. The crowded tilde on the g in P11 spans the curved shoulder of the letter. On scan 75 the shorter marks over X and the final g of the section space rise at their tips.
+The packet calls for final feedback together with the two series scripts and also restricts numbered checkpoints to 45-minute intervals. For completion within the first interval I use the final ZIP for intake. A separately numbered checkpoint is due only at an elapsed interval.

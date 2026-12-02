@@ -1,0 +1,4 @@
+The barred m at P06 uses the standard LaTeX command \overline. The ink shows the abbreviation by itself after et. The lower stroke and the upper bar match CS09.
+At P14 the primed letter has the long diagonal and lower foot of z. In the parenthesis of (10) the short returning stroke and its prime can represent the transformed tau. The period formulas identify the intended invariant. P18 and P20 have filled dots where the earlier formulas have hollow composition circles.
+The packet calls for the feedback and final tools together, and limits checkpoint ZIPs to 45-minute intervals. The checkpoint tool always writes a ZIP when called. The elapsed-time condition therefore controls its invocation in the final call.
+Equation (10) retains the page's equation environment and tag. Inserting the literal number from the lettered transcription inside that environment would print a second equation number.

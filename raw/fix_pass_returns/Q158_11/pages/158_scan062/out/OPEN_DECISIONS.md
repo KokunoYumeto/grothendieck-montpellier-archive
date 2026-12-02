@@ -1,0 +1,5 @@
+G01 and G02 include different parts of neighbouring diagrams. At P02 the hatching near B,C belongs to the large drawing. The cancelled vertex is in the smaller, central diagram, examined in P02_c02.
+For the diagonal note at P24 I also turned the existing G03 and two packet close-ups in memory, at their saved scale, to follow its baselines. This changes their orientation only. The note already occurs in the base and is set there once.
+The two middle arguments read B in P10 and β in P11. P11 has a long free descender unlike the short stem at P10. P17's small e forms a loop that the cited C lacks. I kept both written forms and flagged the incompatibilities.
+The lower stroke in the pair of component maps has a blunt end. The terminal flick on its companion and the two arrows directly above settle the pair.
+P01 spans a diagram, a layout comment and a display. The TSV reading preserves both math blocks and omits the intervening layout comment so that the percent sign cannot hide the display.

@@ -1,0 +1,2 @@
+P02's upper f descends through the earlier writing. The lower word could include dé; the strike hides enough of its start that neither spelling can be excluded. The later phrase strictement croissante and the visible run favor the shorter struck reading.
+P06 has an external star, while the formula on scan 33 G03 has a star before its closing parenthesis and a ring beyond it. Their different positions are retained.

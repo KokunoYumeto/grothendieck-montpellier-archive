@@ -1,0 +1,1 @@
+The sheet is typewritten in English with manuscript corrections. I applied the word and striking rules to the visible type and pen layers. For the two lower sorts in P25, both 1 and l fit the typeface and 1 fits successive faces. The marks in the two positions differ in ink weight only, so I retained the same alternatives in each.

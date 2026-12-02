@@ -1,0 +1,4 @@
+En P04 et P05, la lettre fonctionne comme un nom arbitraire de zéro-cycle. L'argument n'en choisit pas l'alphabet. Les deux contours ont la même seconde jambe recourbée, plus visible en P04. Je conserve le même ordre de lectures aux deux endroits.
+Le signe de P03 porte la barre droite au-dessus du m ondulé, celui de P12 place l'onde au-dessus de la barre de relation. Ces deux positions expliquent les lectures différentes.
+X02_c01 vérifie la finale d'équi. Le point du i est au-dessus du dernier geste, et aucun nouveau creux de v ne suit. Dans les deux occurrences en toutes lettres d'équivalence en G02, la plume poursuit le mot après le i. La forme abrégée de la base demeure en place.
+La consigne de fin mentionne le script de checkpoint avec celui de clôture. La cadence prescrite réserve les checkpoints aux intervalles de 45 minutes. Lors de la clôture, le script de checkpoint est donc conditionné à l'échéance effective.

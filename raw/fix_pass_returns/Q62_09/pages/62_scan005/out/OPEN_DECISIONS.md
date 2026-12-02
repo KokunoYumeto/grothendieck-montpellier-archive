@@ -1,0 +1,6 @@
+P04 and P05. The standing n and the following Le are clear. The two heavily cancelled groups each received one close-up; their first reading’s doubts are retained. The isolated tall stem in P05 has no independent top stroke belonging to a bracket.
+P08. The returning cancellation stroke passes below the letters. Only the lower, detached line is encoded as an underline.
+P13. The crossing and initial d are clear, but the terminal fleck does not establish a longer ending. The doubtful cancelled donc is retained.
+P14. The algebra explains the abandoned correction −(g−1). The black zigzag ends at the 1; the closing parenthesis is visibly outside the strike. It is kept standing and flagged.
+P16. A separate low return is visible beneath the angle immediately before the looped zero. The sentence keeps the non-strict degree inequality and receives a flag. The interlinear argument is distinct from the original two lines below; the remaining obscured words of the cancelled draft retain doubts.
+P21 and P27. The short introductory word admits Ceci and Cela. The marginal preliminary proposition is one oblique note alongside a long grouping stroke. M01 truncates it; P27_c01 from the overview includes its five lines. The grouping stroke does not supply a literal bracket or a word in the sentence.

@@ -1,0 +1,2 @@
+P01 has an independent stepped rule between the underlined continuation and the new paragraph. It could be treated as an insertion sign or as layout. Both horizontal arms end in blank space, with no added text above either arm, so it is recorded here as a paragraph divider.
+At P10 all four connectors are headless. Their visual appearance allows either drawing direction. The diagram retains headless strokes and uses the projection labels and base S to orient the TikZ paths.

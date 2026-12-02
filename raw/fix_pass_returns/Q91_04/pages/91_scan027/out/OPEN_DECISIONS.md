@@ -1,0 +1,2 @@
+The margin coordinates repeat. The four distinct texts occur from top to bottom at P36_c01, P33_c01, P34_c01 and P35_c01. After comparison, the corresponding rows are P33, P34, P35 and P36. Each row cites its actual close-up. The standing fibre note occurs once.
+The bracket/de comparison uses the freestanding bracket in P12, the crossed initial bracket of P17, and the loop of de in the body and in P23. The two-humped reading in P31 is set as a barred m, following the packet convention.

@@ -1,0 +1,6 @@
+P05 has a discrete dot immediately above a horizontal dash. A bare minus would suppress the point, and writing a separate i would supply a stem the close-up lacks. The standard LaTeX command \dot{-} records the shape, with a doubt mark for its function.
+In the same row the 2 has a low foot of its own to the left of K. The heavy contact between the strokes does not show a cancellation. The final dn coefficient has no minus. The two conflicts with translation by K″ are recorded separately from what was seen.
+The table shares a line with headings for abandoned fourth columns. Their body cells are empty. The adjacent imaginary-argument formulas have a separate place and are typeset only there.
+The three margin IDs had identical location descriptions. Their order on page.jpg and the three vertical rules identify them, from top to bottom, with sn, cn, dn. Each note is written once.
+The modulus k in the first note has a short upper arm, like the small letter on scan 94 after the minus in K″. The period letters here have longer upper arms, including the K followed by the detached prime on each poles line.
+The packet pairs the last call with checkpointing but also forbids checkpoints off the 45-minute cadence. The final call runs the checkpoint script only if the next 45-minute checkpoint is due.

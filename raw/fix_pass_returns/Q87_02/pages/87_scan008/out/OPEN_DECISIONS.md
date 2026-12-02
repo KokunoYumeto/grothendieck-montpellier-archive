@@ -1,0 +1,1 @@
+P02 includes a reading that repeats the underlined heading. G01 shows one heading followed by a separate expression. The heading already occupies its own stretch in the base, so the doubtful reading covers only the expression. Its recurrence at P10 has the same unresolved middle strokes.

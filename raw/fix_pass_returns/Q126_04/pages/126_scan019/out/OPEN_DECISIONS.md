@@ -1,0 +1,3 @@
+The two whole-page margin prompts gave no anchors before the readings were opened. The first look recorded the oblique instruction and the folio. The lettered proposals actually repeat the insertions beside the fibre criterion and the final argument. P08 and P09 carry each once in its physical position. The folio 18 is recorded in the source comment.
+Long oblique strokes run across successive lines. Their extent is a cancellation of this draft. Local crossings and insertions are recorded within it.
+A flattened final word under the lemma's striking and the erased first letter after f are left in doubt after one close look at each.

@@ -1,0 +1,2 @@
+P04 and P19. Thin H uprights and crossbars remain under heavier exterior-power signs. Used the packet’s deletion macro for a replaced letter, as the hint prescribes. The strokes are superposed writing, with no separate cancellation line. The less legible overwritten exponent stays doubtful.
+P10. The replacement covers only d inside an existing underline around d fois. Selecting the single letter preserves the full visible underline exactly once.

@@ -1,0 +1,4 @@
+P05–P17. Letter η and Latin y can approach one another in this hand. P05 has a distinct shoulder connecting two legs, P08 compresses the shoulder, and P16 has the same shoulder above a faster descending stroke. The bent return is shared. Each occurrence was compared with these forms, including the overwritten source of i at P10.
+P12 and P14. Cancelled letters remain partly hidden after their close-ups. The double descent at the end of P12 favours suppose, while the blotted argument at P14 keeps the existing doubt.
+P13 and P15. The lettered η variants supply inline-math delimiters inside an existing display or flatten two manuscript lines. The η readings are set inside the original display structure.
+P17. A close-up to the right edge shows blank paper after ρ. The unmatched opening parenthesis is retained and flagged.

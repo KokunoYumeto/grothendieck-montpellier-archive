@@ -1,0 +1,4 @@
+P04. The abbreviated label is outside the large oval. The upright triangular mark at its left is the head of the upward arrow already drawn in the figure.
+P07. The letter after Soit admits a decomposition into an angular Z below a T. The diagonal belongs to the Z. The condition introducing Z later in the paragraph and the repeated plain T support that order.
+P09 to P11. Before the alternatives were opened, the three locations had the same undifferentiated margin prompt. The close-up labelled P09_c01 is of the left-hand sketch, used for P10 and P11. P09_c02 shows the lower part of the boxed note. The other margin close-ups show the right boundary of that box. The sketch and boxed text are each transcribed once.
+The outer rule around the marginal text is represented by the standard LaTeX commands \fbox and \parbox. The inner square brackets follow the shorter handwritten enclosure.

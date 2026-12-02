@@ -1,0 +1,3 @@
+The two interline additions at P01 have different destinations. Keeping both after « fonctions » would leave « dans » immediately before G. I kept the sloping B leader at P01 and attached the F clause at P03, where its long leader comes down before the script A. The heavy baseline of « sur » and the competing prepositions favour cancellation there.
+The B's are retraced. Two visible bowls support B, but there is no independently recoverable earlier letter to transcribe. The open c forms in the list and the definitions have no stroke that settles their case. I used the same localized doubt in both places.
+The one close-up of the struck passage at P12 leaves its middle group unreadable. I kept the supplied doubtful « et » inside the striking.

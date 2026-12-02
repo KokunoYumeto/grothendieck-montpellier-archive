@@ -1,0 +1,2 @@
+P06–P07. The two leaders interrupt the baseline around « non archimédien ». Reading their tails as parentheses would count the same strokes twice. The extra row removes the tails from the baseline transcription and P07 carries the separate comma after the insertion.
+P02. Two occurrences of « pour top. diff. » occupy different heights at the right edge. The upper one continues c), the lower one continues item 2. The struck word in a) stays doubtful.

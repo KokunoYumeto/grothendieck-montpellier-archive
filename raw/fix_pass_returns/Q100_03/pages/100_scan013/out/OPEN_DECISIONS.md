@@ -1,0 +1,5 @@
+Both margin rows have generic page locators, and the framed note also lies beside P24. The pre-comparison observations include the frame at P24, the diagram at P37, and the separate lemma note at P38. The lettered rows place the frame at P37 and the diagram at P38. I reassociated those observations, keeping their original crop references. The lemma note has its own agreed row P39.
+The large curve before the standing S′ is the insertion leader for the framed note. Its lower edge in G02 returns to that point. I transcribed the note once at P37.
+The shafts P02 and P06 have minute terminal nibs. P35 has a bent right end. I compared them separately with the strong heads at P13 and P33. At the bottom right of the diagram the diagram on scan 11 has heads which scan 13 barely traces. The projection reading there is inferred.
+For the three open inclusions I used \rotatebox{-90} to reproduce the drawn open side. Unlike scan 11 there is no p below the horizontal S′ to S arrow here.
+P36_c01 clipped the cancellation at its upper edge. P36_c02 locates the same sign at full height. The word below the zigzag stays open.

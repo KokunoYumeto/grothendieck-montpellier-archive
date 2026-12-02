@@ -1,0 +1,3 @@
+P01/P13. The short caption lies beside the vertical base map. The alternatives distribute it between two overlapping descriptions. Set the vertical diagram once in P13 and the two words once in P01.
+P14/X01. The apparent margin note can be placed separately or at the point of its leader. The fine stroke reaches the end of « différentiels ». Removed the misplaced note at P14 and transcribed its words at that point in X01.
+P07/P08. The two superscripts beside the indexed delta have the same dense strokes. E fits the traces, but their interior cannot be separated confidently. Kept the same local doubt on the superscript both times. The label under the striking retains the first reader's doubt after one close-up.

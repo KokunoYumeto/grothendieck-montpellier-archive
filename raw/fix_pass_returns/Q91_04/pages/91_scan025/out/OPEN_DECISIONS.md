@@ -1,0 +1,3 @@
+P01 and P14 overlap in subject in the alternatives. The thin enclosing line puts the second diagram in the margin. Keep it there once and decide the isolated vertical label in the first diagram separately.
+P17 has no specific margin coordinates. The pale 24 found in the initial inspection is the recorded foliation. The candidate comment would duplicate the single note attached to clos, so no additional margin is set.
+The right diagram uses the ellipse shape supplied by the packet preamble for the circle around surj. Braced arrow labels keep each ordered pair together, and escaped column separators let the matrix sit inside the margin macro.

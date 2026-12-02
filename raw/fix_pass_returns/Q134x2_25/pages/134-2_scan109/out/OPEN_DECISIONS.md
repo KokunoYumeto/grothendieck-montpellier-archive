@@ -1,0 +1,2 @@
+P21 has two complete impressions on different levels. The lower n was abandoned when the same letter was typed on the One baseline. I used the packet's deletion convention for the superfluous impression and recorded its displacement in seen.tsv. There is no separate x or pen-stroke through it.
+X02_c01 shows the upper-right mark on the second U meeting the insertion leader. The upper end stands at prime height, so the picture permits the existing prime on P14. I made no extra edit there.

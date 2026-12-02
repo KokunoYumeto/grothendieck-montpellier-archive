@@ -1,0 +1,8 @@
+P05. The proposition number follows the end of the underline. The nearby heading is independent of the three-term equality, so it is recorded just once.
+P09–P10. Ink thickens the numerator index beyond the shape of the neighbouring n. No separate +1 can be isolated there; n remains doubtful. The distinct, cancelled quotient on the next line really does have n+1 above n. The interlinear addition has a leader, a parenthesized range and an invertibility clause before the older cancellation.
+P11 and P29. A straight separator, not a curled brace, stands to the left of the stacked conditions. A vertical delimiter with a two-row LaTeX matrix preserves its shape. G03 shows a second stroke under the angle, whereas G06 shows a single angle. The two ranges are therefore transcribed separately.
+P17. There is a raised two-lobed mark in addition to the subscript star. The cross-stroke prevents a secure identification with script E; omission would lose ink.
+P21. The listed interval stops before associé, which already stands in the base text. Only gradué is supplied.
+P29. The index operation has a small loop crossed by a horizontal, whereas P18 has an ordinary open plus. The loop may be a circled plus or a retraced ordinary plus; the degree is their sum.
+P31. The heavily crossed lower draft was inspected once in close-up. The letter groups are too incomplete to reconstruct a new sentence, so the surviving base doubts remain.
+The end-of-series instructions mention a checkpoint in the final call and separately restrict all checkpoints to 45-minute intervals. The elapsed-time rule governs the checkpoint call: the final archive is made immediately on completion, and a checkpoint is saved only if an interval falls due.

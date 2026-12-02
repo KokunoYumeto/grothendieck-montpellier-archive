@@ -1,0 +1,3 @@
+The dark theory abbreviation is Str. The paler D and R shapes beneath its first letters belong to an earlier state of the ink. There is no separate line cancelling those letters. The longer strat on scan 55 has a distinct terminal t. On this page the dark r ends without that stroke.
+The O flourish can be followed continuously around the lower left into the horizontal return, as on scan 55 P13. The case is recorded as a calligraphic O with subscript X.
+For P07 the blind reading described de at the endpoint of the underline. The comparison locates the replacement span immediately after de. Its letters are car, beyond the endpoint. The stop after car belongs to the surrounding text.

@@ -1,0 +1,4 @@
+The diagonal marginal notes were read on the supplied crops at their saved size. Turning the same images on screen without changing their scale made the writing horizontal. P23 is the slanted note beside Theorem 3 in G02, while P24 is the short upright note in M03.
+At P23 the heavy strokes lie beneath the two legible words. The longer, thinner sweep below them has curved ends and obscured traces. I kept the legible underlined words and did not supply a word beneath the sweep.
+At P19 the two alternatives respectively retain the doubled stem and the overhead position of the ring. I recorded both features together. No object other than the interior of the D defined one line below is required.
+At P09 a small high trace beside faisceau could be a quotation mark or a separate sign. Its identity is insufficiently clear for an additional correction.

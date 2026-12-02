@@ -1,0 +1,1 @@
+The margin candidate and the interlinear candidate refer to one enclosure. I entered it at P04, where the tip meets the sentence. The pencil 81 at the lower left is already recorded by the sheet-number comment.

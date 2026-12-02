@@ -1,0 +1,2 @@
+X01_c01 portait sur l'ouverture de l'argument après a en P05. Le mouvement descendant, puis remontant jusqu'au γ, peut réunir la parenthèse et la lettre. Faute d'écart certain avec la base, P05 reste tel quel. La seconde vérification, X02_c01, établit le double trait de P16. Cette seule correction figure dans extra.tsv avec le nom de sa véritable image.
+En P15, une lecture proposée englobe le groupe des coefficients, qui a son propre emplacement P16. Le nombre du nom est décidé en P15 et le dessin du Z en P16, pour restituer une seule occurrence du groupe.

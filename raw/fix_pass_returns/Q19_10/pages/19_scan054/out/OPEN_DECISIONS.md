@@ -1,0 +1,2 @@
+Where a lettered alternative includes a leading square bracket or a math delimiter carried over from adjacent text, I used the visible strokes and the surrounding LaTeX delimiters. On this page the closing parentheses belong to the item labels. The curve at (b) belongs to the insertion.
+The extra inspection of the underline at the end of the page confirmed both its levels. The original reading stands.

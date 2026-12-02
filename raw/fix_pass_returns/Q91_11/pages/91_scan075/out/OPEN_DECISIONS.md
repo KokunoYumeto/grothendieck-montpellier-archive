@@ -1,0 +1,3 @@
+P28–P29. Both proposals locate a note at Théorème 1. There is one outlined block. Its visible word strokes are transcribed at P28, retaining the supplied contour notation. The last line has no secure reading. P29 adds nothing.
+G04, agreed formula P18. A small looped trace stands to the left of the unmistakable right arrow (X01_c01). It could be an abandoned letter or the beginning of a pen stroke. Its identity is insufficiently clear for an extra correction. The functor arguments have the same script U and cross-stroked X as in the two immediately preceding formulas.
+P15 contains two separately cancelled passages on different lines. Each was inspected once in close-up, the barred cases above and the functor with its argument below.

@@ -1,0 +1,7 @@
+P06 and P11. The upper ring sign in the first Tor expression is made in one inward curve with a separate underline. The index below has a stem as well as a point. The later Tor has only a single raised touch after r, and no low stem.
+P15. The rule through the old prose and the lower rule with two upturned ends surround the new display. I retained the packet's boxed-display convention and placed the cancellation after défini. Parts of the old text are still covered.
+P16. A downstroke from the formula above reaches the expected position of a superscript beside the first f. A bare f and a star obscured by that descender remain possible. There is only one horizontal shaft below, with no certain head.
+The two agreed readings corrected in extra.tsv both change mathematical marks. Their X01 and X02 close-ups use the packet’s exception for the first close-up of each mathematical correction.
+
+In scan 94 the Y′ to Y shaft has a thick upturned right end. On scan 100 the L′ to L shaft ends in a barb. P16 here is thin on the right, and the slight thickening is nearer the left end. This is why its direction remains uncertain.
+For P20 the close-up caught the q of the following compound. The unchanged en is visible immediately before it on G03, and in the overlapping G04. For the first tensor in G01, the white channel between the two uprights of L distinguishes it from the thinner, forked but largely merged form in scan 100 P25.

@@ -1,0 +1,2 @@
+At P02 there is a separate dark tick between the square bracket and ℘. It sits to the left of the letter. A broken bracket tip and an independent raised tick both fit; the ordinary shifted ℘ is favoured by the identity. The alternative puts the prime exactly on the left.
+At P15 the upper-left mark is independent of the boxed equation. The place list describes a missing margin note, but the base already has the note there. Its stroke is recorded once at that position. The pale 72 at lower left agrees with the existing folio comment.

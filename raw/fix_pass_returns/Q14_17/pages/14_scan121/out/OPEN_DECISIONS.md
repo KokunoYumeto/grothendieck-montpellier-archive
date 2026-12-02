@@ -1,0 +1,3 @@
+P15 and P16 share a long comparison reading. The upper replacement belongs at P15 and the class with its membership sign belongs at P16. At P17 the new sum follows the canceled sum on the same baseline. I set it as standing text.
+At P23 the cancellation crosses a word beginning with p, then ζ and two uprights. The last upright might be the start of an abandoned letter. The reading preserves that local uncertainty.
+The underline in P22 extends back into the preceding formula. The extra row uses the whole affected stretch to preserve the continuous line. Its first close-up used the packet’s mathematical exception after the ordinary allowance was spent.

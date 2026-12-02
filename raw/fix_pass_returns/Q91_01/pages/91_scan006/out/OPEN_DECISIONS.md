@@ -1,0 +1,1 @@
+The packet's scan and crops have the writing upside down. I viewed the same pixels rotated 180° at their saved dimensions, using page.jpg to locate the close-up at the line end beyond G01. The stored crops retain their original orientation.

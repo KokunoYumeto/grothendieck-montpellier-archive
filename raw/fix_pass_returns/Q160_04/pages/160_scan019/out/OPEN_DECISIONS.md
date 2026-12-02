@@ -1,0 +1,1 @@
+P18 and P19 each offer a second copy of words already beside their objects in P01 and P09. I retained each inscription once, following its position and leader. At P16 the loop of the tall single stroke points left. I used an opening brace. In P15 the pool touches the character before Ψ and covers most of the target; the surviving strokes do not show a line of cancellation.

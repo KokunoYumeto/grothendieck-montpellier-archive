@@ -1,0 +1,5 @@
+P02 and P06 break at the cut right edge. Both words are certain. P02_c01 shows a short middle-height impression touching the edge after duali; P06_c01 shows white after localiza. Preserve the visible line division in the first case and join the word in the second.
+P03 has multiple impressions in the same three positions. The deleted text is unreadable. The surviving outlines and the continuation allow canonically as the corrected word; the space after the deletion in the transcription does not indicate a second run of type on the paper.
+At 135 the top of an f matches the following f, but the darker overtyping fills its body. X02_c01 does not establish a clear replacement letter, so the existing doubt on the o remains.
+
+For a visible line-end hyphen inside a single word, the lettered spelling with -% loses its newline when applied and comments out the rest of the line in LaTeX. Use the standard discretionary hyphen \- at the observed break (duali\-ty). The word reads duality when reflowed.

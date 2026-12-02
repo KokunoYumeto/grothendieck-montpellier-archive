@@ -1,0 +1,2 @@
+P10. The raised old apostrophe and baseline a occupy the gap between the standing l and the struck opération. Assign the apostrophe to the abandoned word and the small a to the surviving la. Transcribing the whole article as struck would lose the uncrossed a.
+P03. Each dark superscript exists, but the little diagonal strokes might cancel or retrace a 2. Keep the two stroke-level possibilities at each site. Give cancellation precedence because the ideal and differentiation formula on this page both use a linear term.

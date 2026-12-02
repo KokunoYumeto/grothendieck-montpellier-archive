@@ -1,0 +1,5 @@
+P01. The crossed uprights remain visible under the stronger sigma. The alternatives are sum and product. The associated graded description and the separate completion favour sum, but do not determine the sequence of pen strokes.
+P06 and P11. Some alternatives include the surrounding math delimiters or the adjacent line. The decision gives où once and retains the opening parenthesis under the cancellation, within the base file's existing delimiters.
+P07 (agreement row). The final low hook in X01_c01 could suggest zero. Its upper end remains open, like the i of the adjacent R expression, whereas the zero in i≥0 closes. The agreed subscript i stands.
+P08. The own close-up resolves the lower index of the sum. The small second argument of R at the left of the group image is indistinct, and the allowance is used. It retains its doubt.
+P14. The right edge of the paper interrupts the final delimiters and exponent. The expected last power is recorded as doubtful. A single handwritten stroke within a block and three separate points between its last two variables have different shapes and are kept distinct.

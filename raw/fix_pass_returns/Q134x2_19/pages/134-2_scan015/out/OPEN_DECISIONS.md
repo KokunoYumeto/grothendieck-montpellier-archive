@@ -1,0 +1,4 @@
+The stated margin location for P34 is only « page.jpg ». P34_c01 and P34_c02 locate the separate top folio and the mark beside the numbered opening. The base text places the actual disputed mark above the salutation on the pasted strip. P34_c03 is the one close-up of that mark. Only this last mark is transcribed at P34.
+The diagonal after the insertion « anyhow, » in G05 is physically continuous with its leader. The extra row removes its duplicate transcription as a slash.
+At P29 the heavy ink beneath the two raised tips hides their junction. Quotation marks and a 4 fit the visible strokes differently; the first reading also supplies the closing quotation opened before « stratified ». No separate bracket strokes can be identified.
+The few unequivocal typewriter slips listed in flags.tsv remain in the English text.

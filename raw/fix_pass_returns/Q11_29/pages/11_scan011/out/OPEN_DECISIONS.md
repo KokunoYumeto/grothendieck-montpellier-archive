@@ -1,0 +1,4 @@
+P05 and P06 have a crossed raised stroke where the later diagram has an unmarked lambda. The sign could be a cancelled prime or an asterisk. Preserve the mark in both places. The neighbouring lambda-prime has a simple separate tick.
+P09 has a second stroke under the unit with a short connection to its first foot. It is represented as an underline because it extends independently to the right.
+The last coordinate on the first row points back to the pair, as seen at X03_c01. Projection of the triple also gives that pair. The forward assignments in the second row have distinct tail bars.
+The series instructions require a checkpoint and the final check in one call, and permit checkpoints only every 45 minutes. Align the combined call with the first 45-minute checkpoint, measured from the packet's arrival in this workspace.

@@ -1,0 +1,5 @@
+P02 and P11. The common subscript E stays in place under a rewritten t in P02. The top bar and new right leg belong to pi. P11 instead has two straight legs of full capital height beneath a single roof, as does P04. The t-remnant is represented by the packet's deletion convention.
+P06. The two superposed letters have distinguishable loops, but the subscript of the earlier T is darkened. The quotient presentation needs the later D. I transcribed both layers.
+P11 and P14. Both (27) labels are on the page. X03_c01 shows a single 1 after rang. I retained both the numbering and the stated rank, and flagged each discrepancy.
+P18. The ruled boundary separates the note from the third corollary. I followed its oblique lines at native scale and left the intersected adjective open.
+Checkpoint timing. The packet requests a checkpoint in the final call and limits checkpoints to 45-minute intervals. I scheduled the final call's checkpoint for the first 45-minute mark, measured from the creation of the packet's working copy.

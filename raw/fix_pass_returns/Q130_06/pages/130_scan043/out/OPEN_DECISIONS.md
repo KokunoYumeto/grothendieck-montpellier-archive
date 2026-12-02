@@ -1,0 +1,4 @@
+P03 and P09. The superscript after f and the numeral under the standing 1 are overwritten. Each received one close-up of the struck ink. I retain a doubt on the original character or characters while identifying the standing terms.
+P04 and P15. The cramped unit signs with doubled-back left arms have two crossing directions; P01 and P14 also have a transverse ray. The readings retain these local differences. P17 has a separate fleck and remains open.
+P07, P10, P11 and P14. I used the core readings in the surrounding math mode, preserving the page’s roman QF throughout. In P10 the alternative which supplies an extra pair of math delimiters and a comma would duplicate the delimiters. The argument separator is reworked; the terminal letter has no crossbar.
+P06 and P13. The small plural sections were inserted above both kernel statements. The following est formé stayed singular at both places; the two close-ups of the verbs are the basis of the flags.

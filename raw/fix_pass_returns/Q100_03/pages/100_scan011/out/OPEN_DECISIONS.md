@@ -1,0 +1,6 @@
+P01 to P04 overlap in the alternative reading. The single oblique cancellation starts below the conclusion. I kept its three standing fragments and transcribed the subsequent struck passage only at P04.
+At P24 the annotation is stacked vertically below the denominator $R(U)$. I use \substack to preserve the two vertical strokes over $R(S)$ in the insertion following the displayed field notation.
+P17 has overwritten curves in the two U letters, but no independently identifiable earlier letter. I kept the legible U's. P16 shows a retraced 3, with neither a second legible numeral nor a comparison sign.
+At P27, P36 and in the diagram I compared the ends of the shafts with the full heads at P17 and P26. The marginal U-to-S relations on this page have a single curved crown. The vertical relations between U terms on scan 9 have a separate straight stroke alongside a wave.
+P38 and P40 offer different readings/placements of the same pencilled oval. My preliminary margin inventory also noted O.K. That is already present at P13. I retained one oval and one O.K.
+The restriction to $S''_s$ at the foot of the handwritten proof on scan 9 sets the scope of constancy. The present line writes no fibre index after the double prime.

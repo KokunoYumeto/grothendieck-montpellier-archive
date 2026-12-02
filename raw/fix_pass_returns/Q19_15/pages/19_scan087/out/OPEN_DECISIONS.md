@@ -1,0 +1,4 @@
+The word span at P07 excludes the surrounding underline command. I put the ink's partial underline in the word decision and removed the broader command immediately before that span in extra.tsv. Its braces continue to group the same word.
+The physical direction of the lower inclusion agrees with its type, but the drawn line has no distinct head on the right. I kept its tail hook and the headless rendering in the packet's diagram.
+At P14 one faint but distinct point stands above the plus, beyond the usual dot of i. I marked its nature open. The right-adjoint composite supplies no interpretation for an additional superscript.
+The closing instructions require both series scripts in one call and a checkpoint only at 45-minute intervals. I aligned that call with the first interval measured from the workspace packet copy.

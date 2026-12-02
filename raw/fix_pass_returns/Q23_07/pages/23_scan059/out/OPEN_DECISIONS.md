@@ -1,0 +1,1 @@
+The section sign after EGA I in X02_c01 has curved sides with an inner loop, as it does after IV on scan 56. The Roman I immediately before it has straight end bars. The three uprights in the heading are distinct and even. The reference on scan 56 has one short upright, and the heavier reference on scan 58 has overlapping traces.

@@ -1,0 +1,1 @@
+P08. The locator singles out the equivalence arrow, while the replacement in the page spans the chain of three conditions. I used the reading that preserves the three labels and both arrows visible in G03.

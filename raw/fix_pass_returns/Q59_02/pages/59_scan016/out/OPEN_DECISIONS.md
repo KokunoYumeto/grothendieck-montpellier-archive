@@ -1,0 +1,6 @@
+P01. The dispute spans several lines. The lower brace and both lines it connects are visible. Keep them once and place doubt marks on the two-footed sign, obscured cancellations and superposed lettering. The overlap above X×B is represented by the earlier ch followed by exp.
+P04. The degree labels sit below the formula. Its rank is identified by the legend; the last crossed word is only partly legible. The specialization to rank one is recorded in MATH.md and flags.tsv.
+P07 and P09. The page has both standing and struck words within a single listed place. Keep the standing words and limit uncertainty to what the crossing conceals.
+P12. The two upright strokes above the third product can be a Π or a hastily formed B. The next B has an unmistakable bowl; the contracted product calls for B. Keep both readings on this particular sign.
+P14. The small closed e is followed by the comma already outside the replacement span. Preserve that comma once.
+Series checkpoint timing. The feedback instruction mentions both series scripts at the end, while the checkpoint rule permits a checkpoint only at 45-minute intervals. Run the checkpoint script when an interval falls due, and always run the final validator after writing the feedback.

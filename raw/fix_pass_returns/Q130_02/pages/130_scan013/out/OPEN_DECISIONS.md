@@ -1,0 +1,4 @@
+P12, P21, P22. G01 line 1, the map after the crossed l’image de in G03, and the final Picard map in G04 show arrowheads. The small tip at P12 survives. The head at P21 is lost in a striking, and P22 is nearly flat. Those two arrows follow from the source, target and explicit surjectivity assertion.
+P13. The upper ξ on this page carries a wave with clear extrema. The later ξ has a nearly straight upper stroke. Both refer to the fibre generator; the two written signs have been distinguished.
+P19. The foot of the opener points right, unlike a bare T; it introduces the two field definitions. The closing sign after the second definition is round. Both shapes are retained.
+P21 and P24. The short terminal words in the deletions are too covered to settle after one close-up of each. The doubt stays within each deletion.

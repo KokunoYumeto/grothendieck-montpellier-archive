@@ -1,0 +1,4 @@
+P04 and P05. The three instances of the normalization letter share a short zigzag over a long descending curve. They receive the same ordered alternatives. There is no separately identified specimen of ξ or ζ on the page.
+P12. The two parenthesized arguments differ. The first is a low separate n, the second is a single upright joined to the curve of the opening parenthesis. The insertion and the words it explains are both preserved.
+P14 and P17. The last occurrence of X has no overstroke. The last E has its own three arms and no fourth stroke. The boxed line immediately above has separate bars on both letters.
+Run-level timing. The final-call instruction mentions both series scripts, while the checkpoint rule restricts saves to 45-minute intervals. At finalization the checkpoint command is conditional on an interval falling due. An earlier finish therefore saves only the final ZIP.

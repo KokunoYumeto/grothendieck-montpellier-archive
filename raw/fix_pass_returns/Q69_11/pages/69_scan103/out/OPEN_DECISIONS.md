@@ -1,0 +1,6 @@
+P03. Use the standard graphicx command \rotatebox for the vertical form of ≃ between Q and R. It has the same orientation as the identification on scan 102.
+P08. An isolated superscript minus could abbreviate an inverse or be unfinished. It is transcribed as a superscript minus, with the multiplication check recorded separately.
+P09. Two partially overlapping curves start at different premises. Nested right parentheses keep both strokes with their respective groups. The question is placed on the right, where its dot stands.
+P11. A single blue sweep crosses the second trial through the exponent on its last parenthesis. The crowded lower trial retains its doubt. The two possible group simplifications give conflicting guidance about the overworked exponent.
+P06. The comparison tool joined the lines of the TikZ reading and left two TeX end-of-line comment signs inside the resulting line. Remove those formatting comments so the drawing and its labels survive in page.tex. The geometry is that of reading B.
+P07, P09 and P10. The command scan reports xy, xbz and bca at the starts of rows. These are products after a double backslash line break. The TeX uses ordinary letters and the line breaks are retained.

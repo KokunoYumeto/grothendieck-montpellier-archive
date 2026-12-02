@@ -1,0 +1,4 @@
+P04, P07, P08, P18. Each IV has two framing strokes. They belong to the numeral as on scan 56. In the three references to chapter zero the whole numeral is lower than the oval. The original notation is retained at each occurrence.
+P21. Fine strokes survive under Ext. Two uprights and a high loop with a descending tail favour an overwritten $H^q$; a bar with a central stem also permits the earlier reading Tor. The operator and its possible superscript stay under one doubt mark. The standing $\operatorname{Ext}^q$ is clear.
+P22. The small heavy upper letter matches the n after si. There are insufficient independent strokes to recover a different letter beneath it.
+P25–P26. The grey theorem attribution has a parenthesis at each end. The circled oui higher in the margin appears once on the sheet and already has its own entry.

@@ -1,0 +1,5 @@
+Q133_02_133_021, P02. The final argument of the first displayed line meets the physical edge of the sheet. The surviving strokes and the second line support F. I put the clipped ending under the doubt mark.
+P03. One closing curve follows F. I kept the missing outer parenthesis visible in the transcription and recorded it in flags.tsv. The wide opening delimiter uses the standard command \bigl.
+P04. The degree mark after k is present but its shape merges with the following loop. The comparison with scan 20 establishes the intended target while leaving the mark open.
+P12. The homogeneity flag concerns ordinary scalar homogeneity of the stated map on the Burnside group. The degree calculation still holds.
+Checkpoint timing. The 45-minute-only rule and the instruction to invoke the checkpoint script in the final call conflict if no checkpoint is due. I use the elapsed-time rule: the final call saves a checkpoint only if a 45-minute boundary has been reached, and always saves the final archive.

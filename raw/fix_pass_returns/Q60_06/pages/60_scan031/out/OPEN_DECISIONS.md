@@ -1,0 +1,2 @@
+P01. The two large signs have the same upper bends and tail. The small crossed curl above A differs from the flat two loops above L on the next line. Both ξ and ζ remain possible for the compressed letter. The uncrossed link between n and ρ is kept as part of the handwriting.
+P02 and P03. The alternatives were to reconstruct the cancelled characters or retain the existing doubtful readings. The black crossings cover the middle of the first exponent and the upper part of the letter before X. The original doubts are retained after one close look at each cancellation.

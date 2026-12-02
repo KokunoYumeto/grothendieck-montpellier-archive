@@ -1,0 +1,1 @@
+P03 has a low pencil stroke beside the lower left exponent that is absent from the model upper row. I retained the possible index as a local doubt. P07 and P08 propose marginal versions of material already present beside the determinant and below the quotient. Each inscription is placed once. The incomplete parenthesis at xy and the end of the last line remain as written.

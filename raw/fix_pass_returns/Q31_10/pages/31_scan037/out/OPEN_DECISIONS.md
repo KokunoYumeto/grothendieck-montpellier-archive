@@ -1,0 +1,2 @@
+P12. The two lettered readings divide the visible features. The lowered gamma-equals is an insertion and the dark stroke to the right of g is its index 1. There is no additional multiplication point.
+P19. The outer light curves and the repeated expression following the erasure support a parenthesized path pair. The cancellation still leaves the earlier reading's words possible. Both readings are recorded under the single strike.

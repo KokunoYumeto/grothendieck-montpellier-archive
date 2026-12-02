@@ -1,0 +1,3 @@
+P10 uses the same ornamental capital as scan 31 P15, with the same two possible alphabets. Here the f meets the right side of the P and rises at least as high as its top. On scan 31 the f stands separately and slightly lower. The m+1 on scan 32 sits distinctly below the f.
+P14's marginal repetition meets the black edge of the scan just after the start of the final subscript. Its visible low stroke and the complete definition one line above favor n. No closing parentheses are visible. Retained the marginal colon, the unmatched opening marks and the visible portion, rather than completing the display.
+X01 uses the barred m abbreviation described in the packet for même. The two strokes coalesce at the left and separate at the right.

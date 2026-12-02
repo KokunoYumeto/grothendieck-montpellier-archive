@@ -1,0 +1,2 @@
+P04's lower-right corner reaches the edge of the scan. The stem and dot under i are distinct, but the tiny space at F does not securely show a complex dot. The visible first part of the final G and its raised point agree with the other right-hand vertex. The cut closing delimiter is retained from the base to enclose the argument.
+All four Ext initials have two parallel uprights. The short cancelled label below the lower-left coefficient has an equality mark followed by Ri!R. The coefficient above that label stays standing.

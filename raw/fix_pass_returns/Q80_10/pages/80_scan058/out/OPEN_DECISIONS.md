@@ -1,0 +1,1 @@
+The two verbal alternatives describe the figure. Neither phrase is written on the sheet. I kept the graphical encoding and tested its orientation and the filled point against the drawing. The anchor for P02 located a preceding path on the first pass. The explicit coordinates in the lettered reading located the point on P02_c02.

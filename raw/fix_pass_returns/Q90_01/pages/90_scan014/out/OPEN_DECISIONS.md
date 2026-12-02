@@ -1,0 +1,3 @@
+P01 has one cancellation across the whole proposition and local corrections inside it. The long diagonals also pass through est. I kept its letters within the outer cancellation and retained the supplied doubt at the separately covered word.
+At P06 the two s-shaped strokes before the hyphen abbreviate sous. The transcription keeps ss-module. The following de F is clear on P07_c02. I left the missing containment condition for the mathematical note because the literal sentence still has a reading.
+At P14 a ruled enclosure gathers two formulations. The first is crossed and the opening of the second admits Soit or Si. The one close-up spans 843 scan pixels and gives less detail than G04 at the original scale. I used both and kept the uncertainty.

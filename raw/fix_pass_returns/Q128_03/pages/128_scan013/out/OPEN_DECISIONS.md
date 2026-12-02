@@ -1,0 +1,2 @@
+The heading is above the first group picture. The additional close-up X01 shows its final letters. In the heading the compressed last curve tapers without the separate sharply hooked terminal of P06. I retained the supplied heading and made no extra substitution.
+P10 has a short residual trail after the second p. The cancelled word could have been begun and abandoned there. I kept its short forms open.

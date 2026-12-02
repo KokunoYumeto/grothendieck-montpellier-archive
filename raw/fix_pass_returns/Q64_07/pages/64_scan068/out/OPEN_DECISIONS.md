@@ -1,0 +1,3 @@
+The agreed set difference in G04 has a short backslash between M and M₀, as in CS14. The J after épingler has just its foot; J in the displayed lift has a separate underline. The same geometrical object can be written both ways.
+G05 ends before the target of (48). P16_c01 recovers it from page.jpg, and X02_c01 confirms the equation references in the continuation. The page ends mid-sentence after (48).
+The final-call instruction mentions the checkpoint script, while the timing instruction permits checkpoints only every 45 minutes of work. The final call tests the elapsed interval before invoking that script, so the final ZIP can be saved immediately without an off-schedule checkpoint.

@@ -1,0 +1,6 @@
+The apparent list brackets in some readings are transcription markup. Separate enclosing strokes were recorded only where visible. The circles around 62 and 65 are set with \textcircled.
+The diagonals cancel the whole block from IV through 71. The larger deletion retains local deletions and insertions within 70. Its correction arrow leads from the cancelled ending toward “Does”.
+For superposed type, \over{old}{new} follows the notation already used on this leaf. At P02 the final word is clear, but the pale underlying type is ambiguous. At P08 the overstrike hides its interior, so the existing doubt is retained.
+Section 65 has a slanting page reference that continues on the far side of the circled number. The final digit resembles an open 9 or 4.
+The checkpoint instructions specify both a 45-minute interval and a final invocation of series_checkpoint.py. The script writes unconditionally. Its invocation will be guarded by the specified elapsed time, so that a checkpoint is saved only when due.
+At P11 the lettered line division became a percent sign followed by inline text when applied. The answer uses a literal hyphen and a TeX line break so the following word fragment and sentence remain readable.

@@ -1,0 +1,3 @@
+P04. One cancellation crosses both words. The first loop and high strokes allow stable par. Telle que remains possible under the line, so both readings remain in the doubt mark after the single close-up.
+P07–P09. The underlying angular strokes could be written as separate deleted letters or described as overwriting. The rounded dark C is the standing letter. An earlier upright beneath it has no separate cancellation stroke. P08 also has a distinct crossed K before the unit, which is transcribed.
+P13. The small mark on the second λ and two obliterated signs admit competing readings. The next line and the side condition use different indices. They cannot settle the obscured mark. The unambiguous b₁ at the start is retained and flagged.

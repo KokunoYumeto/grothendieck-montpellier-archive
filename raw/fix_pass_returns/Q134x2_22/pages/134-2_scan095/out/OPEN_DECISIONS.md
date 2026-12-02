@@ -1,0 +1,6 @@
+P01 is clipped by the physical edge of the copy. A closing curve and the end of a numeral are plausible, so the manuscript folio stays open.
+P13 has two vertically displaced impressions of i−1. The upper one is entered as superseded in the base convention and the lower one is the active exponent. The close-up shows no separate horizontal deletion stroke.
+P19 has a crossed upright with a bent right foot above the product, while i on the first factor has a dot and a level foot. The upper mark is also aligned with the terminal t of thought in the preceding line. Its shape is transcribed where it sits and its mathematical role is flagged. The source and target condition determines the order of the superposed s and t at the first factor.
+At P21 the surviving final on is a separate word under the typed insertion. The alternatives in the offered reading and the blind provisional reading each leave typewriter cells unexplained. The complete phrase takes mine.
+At P23 the initial cancellation and the extra lower impression remain marked. Their relation to the working identities is distinguished in MATH.md.
+The end-of-series feedback instruction mentions running the checkpoint script in the final call. The timed checkpoint instruction explicitly permits saves only at 45-minute intervals. The elapsed-time condition governs checkpoint creation in that call.

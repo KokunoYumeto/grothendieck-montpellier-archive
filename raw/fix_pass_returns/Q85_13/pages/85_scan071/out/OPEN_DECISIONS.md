@@ -1,0 +1,2 @@
+The letter under the two radicals has a short joined upper arm and bent lower arm. This differs from the longer detached strokes of scan 69 P04, although the parameter plays the same role. The two forms are transcribed individually.
+The labels under the case calculations apply numerically to full products. Where the ink falls short, the page follows the actual extent of the arrow or rule. The tiny stroke to the right of the last half-angle in P02 remains open.

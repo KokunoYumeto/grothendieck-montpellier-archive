@@ -1,0 +1,3 @@
+In P08 the small Et and si both stand over the rightmost portion of the struck draft. P09 starts beyond that portion, so the equation has its own single occurrence. At P23 the cancelled words stay doubtful. The raised modifier has a dotted i and an accented ending without the descenders required for conique or corresp.; I read associé.
+
+The full quotient is the next, agreed place after P21. Only the preposition has to be replaced there. The second P in the diagram has its own raised 1 and lower S, independently of the adjacent row of coordinates. The lowest arrow is read from its thickened tip and its role in the map.

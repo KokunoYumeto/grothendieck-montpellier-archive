@@ -1,0 +1,1 @@
+P09. Three small ink strokes stand above the dash. The lettered forms offer a pair of quotation strokes, a plain dash or a dot. To keep the separated single stroke and pair without identifying them as mathematical derivatives, the transcription places three prime-shaped strokes in a doubt mark above the dash.

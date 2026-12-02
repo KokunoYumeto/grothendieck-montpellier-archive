@@ -1,0 +1,1 @@
+Q133_02_133_018, P02. The pale printing is visible through the sheet and has no corresponding handwritten table. I used the empty reading. The page tool delimits the cells as its replacement span, leaving an empty LaTeX array wrapper. It contributes no signs to the transcription.

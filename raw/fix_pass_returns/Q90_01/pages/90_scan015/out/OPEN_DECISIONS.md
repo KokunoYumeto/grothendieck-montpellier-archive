@@ -1,0 +1,1 @@
+The stored typescript is upside down, and G01 covers the last lines. I read the packet pictures rotated at their saved size and located the two canceled passages and the equation on page.jpg. Each canceled passage received one colour close-up. The supplied doubts remain because the overtyping conceals the underlying letters.

@@ -1,0 +1,1 @@
+The archive foliation 140 is already recorded in the page comment. P14 addresses the separate brown cancellation at the upper right. The strike obscures the exact label, so its original doubtful reading is retained. The second P01 crop isolates the unstruck article, whose ending affects the grammar.

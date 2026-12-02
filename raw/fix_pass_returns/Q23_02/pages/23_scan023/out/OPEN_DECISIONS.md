@@ -1,0 +1,1 @@
+P06 — The initial margin observation read the pencilled 22 at the lower left. The location comment in the base identifies a second mark midway up the left edge. P06_c02 confirms a single dash there. The answer records the dash and the existing archive-number comment accounts for 22. The initial observation is retained.

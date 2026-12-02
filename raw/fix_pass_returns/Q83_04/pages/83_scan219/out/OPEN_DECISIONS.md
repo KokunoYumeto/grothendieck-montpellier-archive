@@ -1,0 +1,2 @@
+P01. The first 1 has a darkened upright and an underlying loop whose original identity is unclear. The later 2 in the box overlies a complete 8, recorded as the replaced digit. The factor separators are low pen contacts, so the transcription keeps low dots.
+P04. After its single close-up the cancelled group still admits the base suggestion 27. The separate dark horizontal and tall footed stroke favour −1; both readings are kept.

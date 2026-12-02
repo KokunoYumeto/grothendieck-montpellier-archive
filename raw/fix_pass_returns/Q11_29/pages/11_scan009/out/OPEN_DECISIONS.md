@@ -1,0 +1,3 @@
+P03 has a distinct raised s over a bent letter. It may pluralize the symbol after les. There is no closing side of a triangular capital delta. The open lower turn leaves delta and gamma possible.
+P07 and the preceding declaration have a diagonal with a rightward return at the bottom. The final phi has a second index without this foot. Preserve Z at the first two places, Y in the last, and the actual Y in the Hom arguments.
+In the first diagram the two lower projections have extremely weak or absent heads. They are encoded as directed maps on the evidence of their shared target and the projection square.

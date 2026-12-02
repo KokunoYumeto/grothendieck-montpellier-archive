@@ -1,0 +1,3 @@
+At P14 the thin G loop survives under a distinctly heavier X. I retained both, as at the overwritten capitals on scan 7. P17 instead has the struck H and the replacement Y side by side.
+In the cancelled application I transcribed the straight bar above the wavy m after De as $\overline{\mathrm m}$, following CS09. The separatedness parenthesis stays at the end of the centralizer expression where its leader points.
+The final feedback instruction names the checkpoint script, while the timing instruction permits a checkpoint only at a 45-minute interval. I apply the timing rule to the final call as well, so it saves a checkpoint only if one is due.

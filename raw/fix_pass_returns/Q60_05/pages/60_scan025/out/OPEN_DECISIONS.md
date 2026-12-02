@@ -1,0 +1,4 @@
+P04, P06 and P07. The two horizontal brackets have different starts. The first takes the j-star term to an empty pair of parentheses. The second begins under j of the exceptional term and reaches its outer closing parenthesis. I printed that operand once on P06 and its shifted label on P07. The faint offset marks at far left of G02 lack the ink density of the equalities above.
+P10. The small overwritten accent above E is rendered with a struck vee in a standard LaTeX overset. The standing check on E farther down supplies the comparison, while the actual small strokes remain uncertain.
+P17. An L-shaped outline with a zigzag precedes the functional equation. It could be a cancelled initial or a marginal pointer. The strokes are clear and have no unique letter value. An inline TikZ drawing records them apart from the first factor.
+P20. The possible second marginal note would repeat P05 and add words describing the drawing. I kept one occurrence at the actual brace.

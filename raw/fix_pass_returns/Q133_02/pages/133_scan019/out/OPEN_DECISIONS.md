@@ -1,0 +1,1 @@
+Q133_02_133_019, P01/P06/P10/P12. Several lettered alternatives include mathematics from adjacent places or supply their own display wrappers. I kept each formula at its position in the page and used its actual replacement span. The ink distinguishes the flag-shaped P from the rounded script E by the mast, angular bowl and extended cross-stroke.

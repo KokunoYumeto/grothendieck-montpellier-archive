@@ -1,0 +1,2 @@
+P04. Each argument of the source Hom carries strokes of two letters. The target fixes the common diagram shape A and the second argument is M. I used the packet’s overwritten-letter convention, with the superseded letters first. The crossed lower label of f remains doubtful.
+P06–P07. The base puts the abbreviation alone between math delimiters. I placed the standing word aux after satisfont in P06 and the barred m with its baseline s in P07. This keeps the words and signs in their manuscript order.

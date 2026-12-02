@@ -1,0 +1,4 @@
+P08 begins with an indexed triangle. Its i and the outline of Δ are distinct from the shape of et later in the same insertion.
+At P21 and P28 the same raised position is heavily inked. P28 also touches the thin leader from the previous insertion. Neither dark core resolves the status of the prime, so both places keep the same alternatives. The unprimed option represents an obliterated mark, with the distinct primed line through t as comparator.
+At P23 the final t stems stand at essentially the same height. A short connecting stroke leaves the abbreviated ending uncertain. P24 has a visible curved delimiter whose upper end has been retraced.
+P39 was read along the slant of the margin. The ps.dr. below its first line continues the main line with D″. The exponent in the note has the joined strokes of 4. The intended reference is flagged. P37_c01 confirms separate primes on both letters of the final inequality.

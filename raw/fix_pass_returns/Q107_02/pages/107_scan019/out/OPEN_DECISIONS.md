@@ -1,0 +1,2 @@
+The detached limit pair on G04 could be set as a final column or as the separately listed marginal diagram. The wide gap and matching baselines support keeping the marginal diagram at its original place. The main diagram therefore ends at the ellipses.
+The superscript wedge beside a capital denotes the presheaf category. At an occurrence already transcribed with a hat, the typographic position alone does not warrant a change.

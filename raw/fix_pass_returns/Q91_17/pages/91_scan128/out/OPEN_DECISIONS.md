@@ -1,0 +1,4 @@
+P01. The comparison isolates “maximal” after the one existing $x$. Taking A literally duplicates the letter. The reading appends its visible index with \unskip and an empty math nucleus, so the typeset line has one indexed point. The possible source/target slip is flagged.
+P03. The alternatives distribute the diagram and marginal prose differently. Preserve the drawn frame, arrows and their labels here. Transcribe the upper-right prose only in P19. The word after “unicité” has a descending initial; the underlining ends at x.
+P15. The span begins inside a TikZ dimension. The ink supplies an oval divided by a stroke. Retain the supplied drawing coordinates for that shape.
+P23. The blind prompt located neither of the two unanchored margin notes. P23_c01 shows the arrow label of P03. The lower-right note identified by the later lettered reading is on G05 and P18_c01. Use that already-cut close-up, keep the doubtful words, and respect the page's spent allowance.

@@ -1,0 +1,3 @@
+The alternative tokens R. Brown, 19, 7 and 1975 occur against unrelated lines. Their alignment supplies no local stroke evidence. Each place was read at its stated position in the typescript.
+The B′ check uses the usual category-valued local systems at n=1 and the hypotheses stated on this sheet. The original equivalence and the shorthand F in the lower right of the diagram are retained.
+The feedback instruction mentions a checkpoint alongside the final run. The separate timing rule permits one only at 45-minute intervals. The final call checks whether an interval is due before invoking the checkpoint writer.

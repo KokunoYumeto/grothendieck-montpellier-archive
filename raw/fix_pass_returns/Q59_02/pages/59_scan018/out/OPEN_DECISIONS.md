@@ -1,0 +1,4 @@
+P09 and P18. The two-line D legend shares the height of the comparison formula but stands in the right margin. Give the main line to P09 and the legend to P18 so that each appears once.
+P10. The arm of the first ψ in (*) closes further than its mate. Both have a returning arm and descending stem; the nearby definition uses this shape for the map to Alb¹. The class bracket has no visible right mate; preserve its single written end.
+P16. The enlarged subscript X01_c01 has a single angular bowl. The B in P10_c01 and in the preceding NS display has two lobes. This agrees with the single-bowled target letter on scan 17 P21_c02. Record the written D and flag the expected B.
+P17. Two lines are crossed, with individual strokes through the Albanese notations. The word satisfaisant and the short unfinished phrase below the ruling remain outside the deletion.

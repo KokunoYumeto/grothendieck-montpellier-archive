@@ -1,0 +1,5 @@
+P03 has two superposed letters after the slash. The lower horizontal belongs to Z. The darker descending stroke belongs to Y, as in the X/Y on the next line. Both layers are retained.
+At P04 and P06 he put a new closing parenthesis before the old shift and moved the shift into the degree. The hatching continues into the old closing curve. The latter is recorded with the deleted shift.
+The point at F varies in weight from source to target, but it is elevated and detached in each case. The same complex-dot notation is used across the three formulas.
+P08's middle strokes leave the word open. The sequence of statements favors d'abord. The end strokes also allow the shorter tout.
+The checkpoint script saves a new archive unconditionally. The instruction about running it with the feedback conflicts with the instruction to save checkpoints only at 45-minute intervals. The final invocation is gated on elapsed work time so that finishing before the first interval produces only the final archive.

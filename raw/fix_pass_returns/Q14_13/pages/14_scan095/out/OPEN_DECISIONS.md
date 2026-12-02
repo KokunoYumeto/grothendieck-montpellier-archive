@@ -1,0 +1,3 @@
+P05 and P12 both have a dark open c over the remains of an upright. Stroke density alone does not date both letters. Cancelling the d-implications and resuming the argument from c″ determines the order. The pair of ticks belongs to the single shared position. G01 b′ and c′ have one tick each, whereas their final labels have two.
+P28 is an oblique note extending towards the lemma. The explicit equality on its third line is retained. The adjective has a low ending, while the masculine projectif in the last question finishes with a tall f.
+X02_c01 was considered for P15. Its loop and heavy base overlap. A distinct change to the letter or its underline cannot be established, so the agreed reading stands.

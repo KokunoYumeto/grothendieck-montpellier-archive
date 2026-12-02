@@ -1,0 +1,3 @@
+P21. One could append the circled note as a margin note, or keep it once in the existing figure. Its single leader and oval identify the text already in the figure, so the proposed additional copy is omitted.
+P12. The thin left angle beside the heavy stop might be a separate chevron or a pencilled converse head. Both readings are retained at that position; the blue rightward implication and the question mark are distinct.
+P17. There is a thin upright by a thicker 3-like trace at the end of the degree. The correction order cannot be recovered, so the expression keeps the two allowed digits with 1 first on degree grounds.

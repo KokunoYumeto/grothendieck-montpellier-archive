@@ -1,0 +1,3 @@
+The initial dark subscript differs from the curled, cancelled indices on scan 22: here there is just a filled upright. The upper star is distinct. The candidates' full stop and comma were checked against the separate curved punctuation.
+G01 and X01_c01/c02 give donne un followed by the clearly primed, starred Y. Replacing it by a mathematically expected object would change identifiable ink, so the wording remains and P05 records the difficulty.
+The final isolated descending oblique is reproduced with the packet's existing standard LaTeX command for a backslash. Its function is unresolved. The printed-stock watermarks have been distinguished from the author's running text throughout.

@@ -1,0 +1,4 @@
+P02. A detached dot lies between a cancelled term and the triangle defining Δ₀. Its placement allows an overdot, although the two later occurrences have bare triangles. The alternatives are recorded locally.
+P03. The ink before the second Δ₀ is a small low point. It is set as a separate graphic point. The retraced coordinates in the first identity have doubled portions of the same descending contour and refer back to the three cyclic differences.
+P04. The manuscript's two separate points give a colon introducing the display. The telegraphic phrase is retained.
+Checkpoint timing. The feedback instruction mentions running the checkpoint writer at finalization. The separate timing rule permits a checkpoint only at each 45-minute interval. Finalization checks the elapsed time and calls that writer only if an interval has fallen due.

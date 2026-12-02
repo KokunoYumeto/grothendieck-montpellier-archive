@@ -1,0 +1,1 @@
+P07. The two offered readings close the pencil oval or omit it. The ink leaves a gap at the upper right. The existing inline TikZ notation is used with a grey elliptical arc so both endpoints and the black underline are represented.

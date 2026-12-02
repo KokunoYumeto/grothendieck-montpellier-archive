@@ -1,0 +1,2 @@
+At P01 the lettered reading with the overlaid Q and Z carries its own math delimiters. The base already supplies delimiters. The decision uses the same letters in the surrounding math mode with the earlier Q inside \deleted{}.
+At P17–P19 one lettered alternative includes the same valuation display at three positions. The scan has a single display. Its text belongs at P18, with the cancelled block before it and the words “Or on” after it.

@@ -1,0 +1,4 @@
+P01. The opening words were outside G01. Used page.jpg to cut the two low groups before M and compared on in G02.
+P12. The returning stroke excludes zero, but the page supplies no independently labelled j. Its stem is shorter than that of the f in fini, so j precedes f in the doubt mark.
+P24 and X01. Two apparent mathematical slips were tested against close-ups. The absent prime and the non-strict inequality both stand as written. The unlisted hyperplane phrase needed a picture for the flag and no change in extra.tsv.
+Checkpoints. The feedback paragraph mentions invoking the checkpoint script at finalization. The explicit cadence permits a checkpoint only at 45 minutes of work. If finalization falls before the first interval, save the final ZIP directly; if a checkpoint falls due, save and offer it on schedule.

@@ -1,0 +1,1 @@
+P07 spans the contents of a tikz-cd environment. The diagram reading supplies its layout. I kept its independently visible overwriting, arrows and labels and confined doubt marks to the unresolved strokes. The heading proposed by the prose reading has no ink below the diagram.

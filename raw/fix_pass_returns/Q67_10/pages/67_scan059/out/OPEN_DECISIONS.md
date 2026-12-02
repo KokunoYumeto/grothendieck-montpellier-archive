@@ -1,0 +1,3 @@
+The boundary has two handwritten forms here. In P03 the small upper hook drops into one oval. At P08 there is a second, upper loop with a rightward tail. In P09 the upper tail runs almost to X. I retained the visible distinction between partial and delta while reading all three as boundary signs in the mathematical account.
+P11 has a retraced baseline and a pale diagonal under the two lobes of 3. These traces do not independently identify an earlier numeral. The text records the legible reference rather than a conjectured sequence of replacements.
+The script R of P13 sits under the same insertion guide as the quotient. Neither lettered reading preserves both aspects, so the transcription combines them.

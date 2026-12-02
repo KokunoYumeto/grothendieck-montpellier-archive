@@ -1,0 +1,2 @@
+P02 is an agreed reading. Its own close-up shows the crossbar on the left arm of a V-shaped universal quantifier. I kept it in the page and recorded the discrepancy with the definition of R as a flag and a check event.
+The final-call reference to series_checkpoint.py and the explicit 45-minute-only checkpoint schedule have different implications for a short run. I used the 45-minute schedule, so the final call creates a checkpoint only if one is due.

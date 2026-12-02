@@ -1,0 +1,3 @@
+P07 and P08. Both raised marks qualify the same curved category letter in successive statements of the embedding. The first is filled in; the second has a visible hole. Both are transcribed \circ for the opposite category.
+P02, P03, P07, P09, P11, P12 and P13. The full-sized f extends upward alongside Ens and loops below the line. Ensf preserves that placement. Where a candidate encloses an entire display in inline math delimiters, the existing display delimiters are retained.
+At the top, the stroke above « les applications » is the tail of g in « catégorie » on X03_c01. Only « injectives » is underlined there.

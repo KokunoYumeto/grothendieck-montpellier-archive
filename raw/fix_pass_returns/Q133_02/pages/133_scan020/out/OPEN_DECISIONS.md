@@ -1,0 +1,3 @@
+Q133_02_133_020, P05/P12/P13. The small parenthesized arguments sit beside G. The genuine lowered n and 0 in k_n, k_0 and the symmetric groups provide distinct comparators. Scan 18 has a straight capital K stem; the k on this page has a looped stem and a short right arm.
+P10 and P28 overlap in subject but occupy different lines. I placed graduée once, at the end of the visible leader after algèbre, and retained the struck-and-replaced words in the preceding margin note.
+Comparison of the function name on scans 20 and 21. Scan 20 has an overworked angular initial with a transverse bar. Scan 21 repeats a clearer M with a low central junction in Mon. This supports Mon in the scan 20 doubt mark without removing the ambiguity of the overwritten strokes.

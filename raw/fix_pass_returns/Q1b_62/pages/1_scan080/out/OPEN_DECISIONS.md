@@ -1,0 +1,4 @@
+The diagonal strokes extend across paragraphs, formulas and the turned marginal writing. I retained the page-wide deletion as well as the darker local cancellations. The boundaries of P04 already lie inside the outer deletion.
+P09 and P10 refer to the same sideways note. I kept it at its manuscript position in P09 and left P10 empty. Displaying the existing pictures a quarter-turn clockwise allowed their lines to be read from left to right with the original pixels.
+The two short strokes after « elle » abbreviate « même ». I used the standard LaTeX \(\overline{\mathrm m}\) shown in CS09 so the bar survives transcription. In P04 the upper bend of the reference numeral is visible but its foot does not securely distinguish 2 from 1.
+The dark revision at both eigenvalue letters in P05 leaves z and lambda viable. P06 has a taller independent lambda stroke and P07 has an exposed rounded z head. A single uniform letter would discard those differences.

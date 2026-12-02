@@ -1,0 +1,4 @@
+P02. The leader identifies a cover already written in the formula. I kept its annotation in the existing position below the display and transcribed only words actually present there.
+P03–P05. The clear permutation labels have an ample outer loop, an upturned top and an inward lower curl. The unindexed capital and the (n) group label lack an equally decisive name. The long-tailed G of the preceding scan and of this scan's automorphism group has a different lower stroke.
+P04. There is a pi-shaped form inside the replacement letter. Both lettered variants omit it. I retained the visible earlier letter and left its obscured index open. The standing brace is counted once.
+P07. The two delimiters of the triple each have a retraced inner stroke. The outer parentheses are clear. A complete independent pair of curly braces is too uncertain for an extra correction.

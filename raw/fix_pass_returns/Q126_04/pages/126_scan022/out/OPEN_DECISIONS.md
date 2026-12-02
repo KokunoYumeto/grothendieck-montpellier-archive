@@ -1,0 +1,4 @@
+The underline in P07 crosses the boundary of the listed place. Retaining the old heading as well as the full underlined reading would repeat Lemme. An adjacent extra edit absorbs the old word into P07. The same boundary issue leaves Voiron outside P32; the second extra edit removes that unsupported remainder.
+The lettered P32 diagram is a second placement of the P33 drawing. P33 alone carries it. In the first-look prose six arrows were counted, while its LaTeX already shows all seven. Three leftward, two downward and two obliquely upward strokes can be followed in P33_c01.
+The unsubscripted X before de Y and the unprimed Y after degré séparable 1 were checked in P24_c02 and P13_c02. Their expected indices or primes were kept in the notes.
+Lemme 2 provides a comparator for the isolated stroke after Lemme on scan 20. The series supports a numeral there, although the earlier stroke has no distinctive numeral foot.

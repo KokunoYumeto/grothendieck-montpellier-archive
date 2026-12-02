@@ -1,0 +1,1 @@
+P08 and P09. The unbarred lettered readings include words or math delimiters outside the base span. Copying them verbatim pluralizes the singular phrase or doubles the delimiters. Use mine for the unbarred formula alone, as in seen.tsv, preserving each surrounding span. Use the same span rule for later places.

@@ -1,0 +1,1 @@
+P36 proposes a second marginal exclamation. There is one beside the lines comparing the two circle actions. P35 already supplies it. The separate lower-left 17 is the archive foliation, already recorded. At P34 only the mark after the final s belongs to this place. I kept its status doubtful because its ink merges with the underlying type.

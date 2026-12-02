@@ -1,0 +1,2 @@
+En P03 la fenêtre de localisation conduit jusqu'au Z après de. L'alternative porte sur l'ajout d'un signe avant de. G02 permet de distinguer les deux emplacements. Le petit signe biffé après de est entièrement enregistré en P04.
+P06_c01 montre deux diagonales croisées à l'indice de φ dans la preuve. À gauche du carré, P01_c01 montre au contraire deux bras qui se rejoignent et une seule jambe inférieure, Y. Le texte garde les deux indices à leurs places.

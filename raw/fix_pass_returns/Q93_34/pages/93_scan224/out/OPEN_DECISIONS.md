@@ -1,0 +1,4 @@
+At both occurrences of Φ the upright meets a horizontal foot. I kept the packet's underlined Φ for this repeated shape. The independent lines below Ω and script O in (6) are clear.
+P19 combines three different equations in one cancelled rectangle. I followed the diagonals on G03, then inspected disjoint details on the three formula lines. The cancellation applies to the whole frame. The small earlier index and the mark after the last equals sign remain uncertain.
+In the standing (8), the U-shaped stroke gathers the lowered barred D back into the line. It is continuous at the bottom, so I used the insertion macro. The new 8 is legible over an unreadable earlier numeral.
+At P16, X01_c01 shows a full-size X inside Ω as well as a separate small X outside. The star and the operator's domain settle which letter came last.

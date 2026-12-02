@@ -1,0 +1,3 @@
+P04 has a plain top arrow and a lower triangle overlaid by a continuous zigzag. A second horizontal map and a separately written similarity label would assign independent meanings to stretches of the same sweep. The TikZ path reproduces the visible crossing over the two oblique shafts. Whether he intended to cancel the whole lower sketch is uncertain; the top map remains clear.
+P06 gives the two objects in the reverse of the order on scan 4. In P08 the small closed index on X differs from the upright subscript 1 on F earlier in the very same line. Both are kept and flagged.
+P19 retains the standing de above the cancellation. No additional letter of the cancelled group can be established.

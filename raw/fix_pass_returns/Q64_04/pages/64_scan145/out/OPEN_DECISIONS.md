@@ -1,0 +1,1 @@
+In (7) the D has a distinct loop at its lower left. In the last display the low D consists of a straight stem inside an open bow. Both refer to the upper half-plane, and the transcription retains the difference in the strokes. At both occurrences the crossbar of the family letter is visible, but the page does not furnish two identifiable X alphabets.

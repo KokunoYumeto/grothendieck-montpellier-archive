@@ -1,0 +1,2 @@
+P06 and the candidate margin note at P13 refer to overlapping words of one addition between lines. Its beginning, end and crossed start are recorded at P06. The lettered absence at P13 avoids printing a second copy.
+The abbreviated même is set as a barred roman m. The horizontal lower stroke begins with a small hook in P06_c03, unlike the straight lower stroke of the equals after F. The neighbouring de on either side fixes its function.

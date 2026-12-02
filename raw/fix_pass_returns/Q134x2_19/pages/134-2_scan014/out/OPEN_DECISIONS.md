@@ -1,0 +1,3 @@
+The four line-specific choices preserve the four lines of one cancelled passage. Choosing the whole-passage variant at every location would print the dedication four times.
+At P05 the small dark à belongs to the first wording « et à ». A larger capital was written over it when « et » was struck. Its acute apex and crossbar are visible, with no freestanding accent above the new capital.
+At P17 the hook after père falls below the baseline. Its overlap with the descending hatching from commun prevents a firm choice between a comma and a cancelled s. The separate cancellation after Sascha remains unreadable.

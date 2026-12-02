@@ -1,0 +1,4 @@
+P05. The cancelled ending may supply either a t or an s. The separate raised article and its leader are visible before cas. Its flattened ending remains open.
+P09 and P21. The straight strokes through the earlier criterion cancel it, including its α(E) label. The shallow stroke under the coefficient in the last paragraph has F₂ centered below it. I used the underbrace only for this labelled grouping.
+P18. The tall right bracket has a matching opening bracket beside NB. The base already places it after the display, so it is counted once.
+Timing. The instruction to run the checkpoint script at final packaging also specifies that checkpoint ZIPs are saved only at 45-minute intervals. I apply the elapsed-time condition in the packaging call, with the final ZIP serving as the durable deliverable if the interval has not elapsed.

@@ -1,0 +1,4 @@
+P03 repeats the ornamental capital joined to f from scan 32. The script or blackletter classification remains undecidable on its outline; the N, plus sign and degree can be settled separately. The unlisted Pf later in the paragraph has no uniquely determined replacement for its P alphabet, so the extra-change rule leaves its existing notation.
+P08's listed stretch contains only the exponent. The two surrounding underline boundaries are recorded separately in extra.tsv. An ordinary TeX group spans both edits to preserve the tool's brace signatures.
+P14's source and that of P09 were compared directly. Only P09 has an external raised circle. P14 keeps the missing opposite mark and has a flag.
+P16 retains the short label leader and the singular croissante. One offered reading also repeats the preceding formula, which stands above the diagram only once.

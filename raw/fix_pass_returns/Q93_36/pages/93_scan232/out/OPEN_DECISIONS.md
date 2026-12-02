@@ -1,0 +1,3 @@
+P02/P15. One alternative includes the marginal gloss inside the diagram. Kept the hook and script H in the diagram and the two-line gloss at its existing separate anchor, so it is read once.
+P03. The denominator has the same indexed delta as on 231, twice there with a dense raised sign. Here the raised ink is nearly solid with a small opening. Retained the local doubt on E. In the definition just below, the space above delta is clear.
+P07/P10. One look at each crossed group separates a struck word before « op. » and two levels of deletion before « deviennent ». The beginnings survive better than the ends. Used a local doubt where the horizontal stroke conceals a word, retaining the supplied doubtful upper reading in P10.

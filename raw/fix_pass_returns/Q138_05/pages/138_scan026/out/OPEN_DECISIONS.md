@@ -1,0 +1,2 @@
+In (4) a low compact pen trace follows the target index. Its position and lack of crossed rays distinguish it from the raised stars in (5). I treated it as a pen trace and retained \(C_n\).
+In (6) the mark above the first tensor subscript could be a hat retraced or cancelled. The integral lattice selects the order of the two readings. The struck group before the dot remains doubtful after its close-up.

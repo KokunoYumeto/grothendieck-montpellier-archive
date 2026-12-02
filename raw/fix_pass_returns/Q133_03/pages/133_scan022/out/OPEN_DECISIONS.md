@@ -1,0 +1,3 @@
+P14. The locator gave the whole page. The lower-left 21 is the folio already represented by \mspage{21}. The qualification following the first display is the right-edge note. P01_c02 and P14_c02 show its writing. Its last visible curve closes the argument G; the scan ends before a second closing curve can be established.
+P12. The black cancellation hides its former characters. The transcription retains the base's tentative bound. The comma and second subscript below the brace are visible, while the first subscript is retraced.
+P13. The full-page view fixes the extent of the cancellation. Its one close-up was used on the product at the cropped right edge. The displayed operation is recorded as crossed, including the incomplete index range in its total sum.

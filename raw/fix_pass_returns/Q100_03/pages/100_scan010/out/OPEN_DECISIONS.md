@@ -1,0 +1,3 @@
+The group pictures follow the inverted scan. I used G01 for iii and iv, page.jpg for the complete displayed map, and M01 with the whole-margin close-up for the pencil note. Rotating the display preserved the saved dimensions.
+In the three copies of the action-map sign the short top and bottom strokes cap the central shaft. The slight gaps at ii and iv are absent at iii. I treated all three as the same capital Psi. The broader overline of X in G02 spans the underlying letter.
+The French margin proposes the English expression “proper and free”. The separate boxed monomorphism is already transcribed as an insertion. I kept its single occurrence, as with the marginal replacement on scan 8.

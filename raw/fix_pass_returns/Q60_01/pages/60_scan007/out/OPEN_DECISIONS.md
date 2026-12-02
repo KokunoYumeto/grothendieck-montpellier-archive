@@ -1,0 +1,2 @@
+P02. A long top stroke and two downstrokes can be an abandoned product sign underneath det or a stroke through det. The product reading preserves the determinant that the scalar equality needs. Both remain visible alternatives. The separate dash centered over the lambda belongs to the canceled trial line.
+P09. The two small horizontal strokes have separate endpoints. A literal raised equals and an abbreviated plus-minus are recorded in that order. The rough upper stroke does not settle the intended operation.

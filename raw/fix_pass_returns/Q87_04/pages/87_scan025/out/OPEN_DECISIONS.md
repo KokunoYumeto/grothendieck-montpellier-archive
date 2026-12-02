@@ -1,0 +1,5 @@
+P02. The second index has the single bowl of D. The neighbouring first sum has a clearly pinched B, and the basis needs B in both sums. The transcription and the mathematical note preserve this distinction.
+P05, P16 and P19. The clear on before veut and On at the next restart have a round onset and a low continuation. The crossed groups are judged individually. The point before distinctes belongs to an insertion leader, and the bracket in a proposed LaTeX list opening has no separate manuscript stroke.
+P13 and P14. The assigned G02 misses the interval. G03 contains all three dots and labels, so the two close-ups use G03.
+P18. The looped index preceding membership differs from the b on the coefficients. Its first close-up was needed to check this discrepancy after the ordinary allowance was spent.
+Checkpoint timing. The final-call instruction and the 45-minute-only rule coincide when a checkpoint is due. Otherwise the latter governs checkpoint creation, since series_checkpoint.py writes a new ZIP unconditionally.

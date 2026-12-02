@@ -1,0 +1,2 @@
+P06 and P07. The two adjacent targets can both be found near the brace. The short horizontal deletion on the d'où line belongs to P06. The two tall braces on the next line belong to P07. Their strokes have different heights and do not touch.
+P10. Three detached horizontal ticks below the last line resemble an end ornament. I kept the box and the adjacent line and circle in the supplied drawing and read the faint points within the sentence as an ellipsis.

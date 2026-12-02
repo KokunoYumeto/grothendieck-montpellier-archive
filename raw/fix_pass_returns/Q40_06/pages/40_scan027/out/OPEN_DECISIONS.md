@@ -1,0 +1,4 @@
+P05. The place spans the word inside an existing underline. The final downstroke in P05_c01 supports the plural. Setting the word alone preserves the single manuscript underline.
+P13. The short wedge above and to the right of the cancelled A might be a prime or an unfinished mark. The transcription records the visible mark as a doubtful prime and retains the doubt on si. No second stroke establishes an equals sign there.
+P21. The dark clipped fragment beside the paragraph and the pale 26 at the foot are distinct. P21 replaces the marginal fragment in the base text. The 26 is already recorded as the archive sheet number.
+P09. X01_c01 was used to check the small denominator of the fractional exponent against the raised p in G03. Its stem and bowl support the existing p, so no extra correction is needed.

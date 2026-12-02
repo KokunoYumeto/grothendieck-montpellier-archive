@@ -1,0 +1,1 @@
+P17 est annoncé comme une note absente du texte de départ, mais ce texte porte déjà la note. Les deux lectures ne divergent que sur l'accent initial. J'ai transcrit une seule fois les trois lignes visibles dans la marge, à l'emplacement déjà réservé.

@@ -1,0 +1,5 @@
+The group D has two parallel left stems in the group line, quotient, orbit sentence, contracted product and stabilizer. The line D in the final Aut has one. We use \(\mathbb D\) for the group and \(D\) for the line.
+The diagram has one common target. We keep it once and transcribe the leader and marginal gloss at P17. The leading column option in P01's letter B belongs to a competing diagram layout, not to the formula.
+The target and the membership line both omit st in \(C_{\mathrm{aff}}(n)\); the labelled source and the quotient numerator include st. The count is tested for the stable class under discussion, keeping the written target.
+Each superscript on the unlabelled class has a left upper and right lower extension from a small quadrilateral. This is distinct from the q in que, which has a single descender.
+For P06, apply.py replaces the identified formula span even if before quotes neighbouring words. The row therefore uses the anchored formula alone; the sentence reads est une orbite sous followed by that group exactly once.

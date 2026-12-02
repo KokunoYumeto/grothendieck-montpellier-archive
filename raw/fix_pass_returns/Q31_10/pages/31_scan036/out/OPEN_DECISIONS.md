@@ -1,0 +1,3 @@
+P03. Comparison with scan 35 P12 supports different readings of the initial face symbols. Here a thin leftward hook extends beyond the top of the thick stem. There the top of the upright is blunt. The two signs serve the same mathematical role.
+P04 and P25. The unlisted words naming the ambient spaces follow the listed formulas. Close-ups attached to those formulas show B in each place. The flags identify the adjacent prose so the formulas themselves can be kept.
+P22. The light group at the beginning of the cancellation can complete the phrase with soit. The underlying g and final de are clearer than the opening, so both compatible extents are recorded.

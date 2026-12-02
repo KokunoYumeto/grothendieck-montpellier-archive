@@ -1,0 +1,2 @@
+P25. M01 cuts off the foot of the diagonal note. The continuation is visible in G06 and in the close-up from page.jpg. For reading the oblique lines I also turned these existing pictures at their saved scale, without making a new cut. The parenthesis and final s stand beyond the uncertain compatibility phrase.
+P07 and P08. The distinct cancelled drafts interleave. I keep their uncertain wording under the cancellation and include the visible 1) at the head of P08. The lower standing s opère is outside the return stroke.

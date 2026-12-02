@@ -1,0 +1,4 @@
+The alternatives at P01, P03 and P04 sometimes include the following numbered display. Its separate number and vertical gap fix the boundary. Each display is transcribed once in its own place.
+At P04 the heavy mark after the raised ω has a foot but no recoverable interior. The translation by ω₁ favours 1 over 2. The two legible e₃ subscripts are retained and flagged.
+At P27 the lower σ denominator meets the physical edge. Its short visible index may be 2, although substitution requires 3. Only this index stays open.
+The faint margin stroke beside the last group is visible in G05. X02 was intended to locate its beginning beside the list, but stops above it. Its full extent could not be established, so no additional grouping was imposed. The paired strokes beside the two final equalities are clear.

@@ -1,0 +1,3 @@
+P01 and P26. The cancelled text above Lemma 2 could be treated as a separate marginal addition or as one draft in the text column. Its continuous stepped cancellation encloses one draft. It is transcribed once at P01. The pencilled 70 is already recorded in the foliation.
+P15. The choices expand the two joined t strokes or replace them with a quantifier. The edition retains the abbreviation in roman letters inside the existing math delimiters.
+Timing. The final-call instruction mentions a checkpoint, but the checkpoint script always creates one. The explicit 45-minute interval governs: invoke it only when due and write the feedback with the final series check.

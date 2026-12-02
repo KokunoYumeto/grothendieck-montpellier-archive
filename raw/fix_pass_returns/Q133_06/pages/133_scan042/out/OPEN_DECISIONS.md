@@ -1,0 +1,7 @@
+P06–P13. The comparison lists fragments of TikZ syntax as words. The diagram itself determines the number of columns traversed, the hooks, the dashed shafts, and the tag. Each fragment is set where it completes that particular arrow without duplicating its neighbour.
+P01, P03 and P22. Dark overwriting leaves parts of former letters visible. L and M are the standing kernel and quotient in their respective sequences. The mark raised after the later L is preserved without assigning it a duality operation.
+P17–P18. The lower opening curve belongs to the cancelled wording. The upper replacement stops at du. Début and the hyphenated équi-vaut stand on the main lines.
+P23 and P28. The ending of the same inserted abbreviation meets a continuous leader. No independent period is visible at either place, so both insertions read alg.
+X01. The connector before G=Z.L could be an abbreviated donc or an overwritten i.e. The close-up shows a looped entry unlike the later clear i.e. and does not establish a replacement. The base is retained.
+Checkpoints. The feedback instruction mentions both series scripts together, while the timing instruction permits checkpoints only at 45-minute intervals. The checkpoint was saved at the interval. At finalization the checkpoint command is conditional on the next interval falling due.
+P18. The lettered text flattens the manuscript's line break into a space inside équivaut. A LaTeX line break after the visible hyphen keeps the two parts in their actual positions.

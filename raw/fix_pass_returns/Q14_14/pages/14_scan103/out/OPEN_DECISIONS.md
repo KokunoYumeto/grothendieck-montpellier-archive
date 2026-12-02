@@ -1,0 +1,5 @@
+Q14_14_14_103 — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q14_14
+Both initial numerical-group symbols have a lighter rounded form underneath a heavy N. There is no separate line cancelling that lighter form, whose identity is uncertain. I kept N and described the overlap.
+The terminal of rho rises into a horizontal segment at minus height. I read it as a connected minus before 1 in the rank calculation. At P08 the foot and diagonal leg differ from the oval A of the preceding restriction map, so both A and R remain possible.
+The two group abbreviations have the same two descents. Their flat endings differ slightly, and fini versus finis supplies the number. The adjective at the bottom has a small detached high mark. I left généraux tentative and read contenant separately on the following line.
+The alternatives sometimes reproduce the preceding rank expression, the next bracket, or a full neighbouring map. I kept each once at the position of its ink and preserved the diagram's TikZ form.

@@ -1,0 +1,2 @@
+P03 is a canceled arrow between two separately braced diagrams. The lower head survives. The upper endpoint coincides with the return of the blue cancellation, so both permitted directions remain in the doubt mark.
+P04_c01 has a dotted i and a separate high tick. The range to the right binds i. The transcription retains the apparent prime, with the mismatch recorded in flags.tsv. The canceled H later in that diagram has a dotted raised i and a separate crossing stroke.

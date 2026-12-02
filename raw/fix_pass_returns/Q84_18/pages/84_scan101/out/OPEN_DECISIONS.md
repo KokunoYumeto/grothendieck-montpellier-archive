@@ -1,0 +1,4 @@
+At P02 the obliterated operator contains the strokes of both a circled plus and a coproduct. P10 and P15 give clear, distinct comparators for the two notations; neither determines the order of overwriting in P02. Both orders are retained.
+At P14 \natural is the standard LaTeX form for the observed staggered uprights and their two connectors. The small label remains open against the lettered reading. The bottom element rule shares the arrow's dark ink and has no insertion leader.
+At P15 the shared subscripts remain standing. Each deletion macro records an E replaced in place by a script A; the overlying letters carry no separate stroke of cancellation.
+X02_c01 tests the second raised mark in the later prose occurrence of the quotient. It bends more sharply than the first vee, but the strokes do not establish another exponent. P08 is kept as supplied.

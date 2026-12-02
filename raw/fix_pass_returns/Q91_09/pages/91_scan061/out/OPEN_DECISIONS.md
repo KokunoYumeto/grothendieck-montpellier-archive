@@ -1,0 +1,1 @@
+The alternatives for the three item labels contain fragments of list markup. Each label is already present in the surrounding text. I removed the preceding fragment where the scan shows blank paper. The margin beside these conditions is transcribed once at P31.

@@ -1,0 +1,4 @@
+The upper edge in P15 ends in a thickened horizontal stroke. Both lower edges have discernible arrowheads. I kept the headless upper connector with its tilde. A written-out description would discard the lower vertex and the two separate arrows.
+In P09 the tiny detached spot above s has none of the length of the marked primes. The argument in P09 and P15 is drawn as a small x, whereas the X on the prose line is full height. I kept the common small form and flagged its intended reference.
+P06 and P18 retain the base doubts for obscured lower writing. P13 distinguishes the certain letters from the uncertain second prime.
+For P28 I viewed the intact packet crops turned to the slant of the margin, preserving scale. Main-text strokes cross the diagonal writing at a different angle. The raised 1 on K belongs to the margin.

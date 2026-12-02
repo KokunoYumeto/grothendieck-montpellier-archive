@@ -1,0 +1,3 @@
+The two P(s) forms on G03 have one right-hand bowl. G05 has a distinct left lobe and a footed stem, so the plain P alternative drops out, but the script P and phi both fit.
+G04's free-standing capital Pi has tall, widely spaced legs. The four indexed letters in G02 stand lower, and their right legs curl in or join the index. The first is squarer than its neighbours, but still small relative to its brace. Each retains lowercase pi.
+The little terminal sweep of the strike in P15 could resemble another T in isolation. It joins the hatching, while the actual standing T has a separate cap and stem to its right. Only the readable discarded group is transcribed.

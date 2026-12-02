@@ -1,0 +1,4 @@
+At P03 both the dark right-angled letter and the larger S survive. I used the correction convention to retain Γ before S₃, whose action is the one on the lattice.
+At P12 I transcribed the two physically distinct peaks, one touching the Z. The surrounding equation uses the profinite lattice; the raised second peak appears to repeat the first more legibly.
+The labels on the two equals signs in (13) share the same downturned stroke after f. I read it as the flat n of dfn in both instances. The factors before the definitions are plainly mu's. At level one an automorphism description also depends on the marked triple and on geometric base change.
+In §1.5 the darker pi overlies a mu-shaped cup. The common subscript infinity is written once. The adjacent small sign remains open. The vertical wave beside a straight stroke is typeset by rotating the isomorphism symbol in the diagram.

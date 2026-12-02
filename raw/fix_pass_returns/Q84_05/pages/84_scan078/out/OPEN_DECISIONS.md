@@ -1,0 +1,2 @@
+P21. The lower bracket could conventionally be extended to include the coefficient of x₀. Its left hook is under x₀, while the upper brace visibly starts over λ. The transcription preserves the different extents.
+X01. The distinct roof and legs of π survive beneath χ. The packet's convention for overwritten letters records the replaced π with the deletion macro; the scan has no separate cancellation line.

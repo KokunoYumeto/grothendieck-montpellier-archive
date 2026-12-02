@@ -1,0 +1,4 @@
+P04. The cancellation is thin enough to exclude the descending f of définition. The mark before the first tall stroke favours situation but leaves relation possible. I kept the doubt on the word under the line.
+P05. The two short horizontal strokes project away from the first M’s uprights. A continuous underline would run across the blank between them, so I retained M with an account of its feet in the decision row.
+P06. The final stop stands clear of both cancelling strokes. It stays outside the deletion.
+Checkpoint timing. The instruction about the feedback call mentions both series scripts, while the timed checkpoint instruction allows a checkpoint only at 45-minute intervals. I applied the elapsed-time condition to the checkpoint command in the final call. The final archive is unconditional.

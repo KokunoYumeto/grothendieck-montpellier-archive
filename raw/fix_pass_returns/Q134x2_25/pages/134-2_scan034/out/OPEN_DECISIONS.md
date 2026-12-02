@@ -1,0 +1,2 @@
+The locator for P45 describes a missing note, while the central number already occurs as a margin note. P01 refers to the distinct numbering at upper left. I used the two positions and kept one occurrence of each. The two traces at the centre permit either final digit, without establishing an order of correction.
+The final-call instruction mentions the checkpoint script, while the timing instruction permits a checkpoint only at each 45-minute interval. I give the explicit interval precedence whenever the final call falls between checkpoint times.

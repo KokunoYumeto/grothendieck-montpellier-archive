@@ -1,0 +1,2 @@
+The compact group before tt in P06 allows an overwritten false start. Its crossing ends inside the initial p, before the remaining letters. The transcription retains the readable word without guessing an earlier letter.
+P05's blind ink description exceeded twelve words. Deleting the adjective “final” brings it to twelve; the reading in that row is the one recorded before the alternatives were exposed.

@@ -1,0 +1,3 @@
+P16–P17. The display has two clear horizontal dashes. The same product below has a much smaller isolated mark, lower and immediately after the first S. The latter remains open between a dot and a very short dash. The different renderings reflect those different strokes.
+P16. The displayed equality naturally tests subsets in a single fibre. The lemma as written quantifies over subsets of the whole space. The printed signs and quantifier have been retained, and the precise defect in the equivalence is flagged without changing the assertion of the lemma.
+P19. The long note at the bottom is present only once. The last line reaches the lower physical edge of the leaf and its final small traces do not yield a word. The cropped remainder is recorded as unreadable.

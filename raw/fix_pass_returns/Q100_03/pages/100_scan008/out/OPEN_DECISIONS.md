@@ -1,0 +1,5 @@
+The scan and its group pictures are inverted. I read them at their saved pixel dimensions after turning the display through 180 degrees. I located passages by the ink and supplied the original picture coordinates to crop.py.
+P19 and P20 both have the same generic page locator. Before the readings were revealed I read the upper and lower marginal items in visual order. The lettered rows associate the lower note with P19 and the upper sign with P20. I exchanged the two independent observations' IDs, preserving their wording and the tool's original crop names.
+P20 could be printed a second time as a margin note. G04 shows only one marginal psi, on the line of the cancelled phi. The insertion at P01 already transcribes it, so P20 contributes no additional text.
+The lower note has two parallel lines. The final d is detached as often happens at a word ending. The small fleck above the first e of separated is too faint to settle its accent.
+The plural adjective in “closed invariants subsets” is present on G03. The empty-set glyph has the same typewriter phi outline as the map. I kept both forms.

@@ -1,0 +1,3 @@
+P02 and P03. The ink at the first left parenthesis and the ink at the script E each have a low residual stroke. A displaced I in the first case and an index 1 in the second are possible. The alternatives are confined to the affected factors.
+P03 and P09. The side note occurs once in the ink, separated by a vertical rule, and already occupies the margin field of the base. I set it there once. Candidate B at P03 spans the preceding display and that note as well as the group formula.
+P08. The lower-left label stays doubtful after the single inspection of the hatching. The sequence gives maps, so the transcription supplies conventional arrowheads where only shafts are visible. It supplies no label to the first internal map.

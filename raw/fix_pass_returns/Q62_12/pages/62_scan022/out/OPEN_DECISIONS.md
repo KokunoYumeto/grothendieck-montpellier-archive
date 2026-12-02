@@ -1,0 +1,2 @@
+The typescript is upside down and the named bands for several agreed places are on the opposite part of the sheet. I used the supplied bands and page view after a half-turn at their saved scale, and read the diagonal pencil close-ups in the direction of their lines. P03 was located directly on page.jpg; the positive index range and both endpoints are visible.
+The superscript o of the page number is the same printed sign in n° 276 and in its TeX transcription. The catalogue's two renderings do not require a change.

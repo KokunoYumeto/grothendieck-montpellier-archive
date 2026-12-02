@@ -1,0 +1,4 @@
+The X with the middle arm is rendered in fraktur as at (7) on scan 63 and (8) on scan 64. In (15) its low zero has a closed eye, unlike the open right foot of the unindexed X in (18).
+At P21 the paper edge hides the middle of a large closing parenthesis. Its two surviving tips bracket the unit vertically and resemble the right boundary of (17). They are assigned to the line of the unit. There is no independent overbar or second closing curve visible. P24 consequently ends at the dots.
+At P22–P24 the smaller writing forms one baseline above (20). It has no leader into the preceding note and is transcribed once as the lead-in to (20).
+The feedback instruction mentions a checkpoint alongside finalization, while the timed instruction limits checkpoints to one per 45 minutes. The timed checkpoint was saved during work on this page. At finalization another checkpoint is due only if another interval has elapsed.

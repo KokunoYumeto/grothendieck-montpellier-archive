@@ -1,0 +1,3 @@
+P02 spans only the first of two words in the base. Its replacement and X01 together give the two words read before objet. The small question mark after final is visible on P02_c02. The extra-row rule excludes a punctuation-only edit.
+P12 has two levels of ink. The upper letters support identifie. The lower group is masked, so the existing tentative reading is retained there.
+P18 names the whole-page view. The isolated 2 in the lower margin is the folio, already transcribed. The verbal note is under the slanting arrow in G02. Its sole omega labels the arrow, so the separate note contains the gloss only.

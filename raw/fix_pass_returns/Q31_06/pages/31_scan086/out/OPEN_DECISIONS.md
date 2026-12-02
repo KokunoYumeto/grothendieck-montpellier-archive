@@ -1,0 +1,3 @@
+The typescript is upside down, so I viewed the packet bands and the six official close-ups turned 180 degrees in memory. The page-wide cancellation and the smaller typewritten or pen corrections have separate extents. The last line ends after « le » at the physical edge.
+The monospaced word between « de » and « finie » in the proof spans thirteen typewriter cells. Its repeated t is retained. The final overtype permits an earlier X; the heavier upright and the corollary favour U as the operative letter.
+The packet gives a fixed 45-minute checkpoint interval and also mentions a checkpoint alongside finalization. I apply the interval to checkpoint creation: a checkpoint is included in the finalizing call only if the interval is due.

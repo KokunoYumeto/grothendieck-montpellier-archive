@@ -1,0 +1,3 @@
+The lower margin runs at a right angle to the main text. The saved G03 pixels were turned through 90 degrees in memory, at their saved size, to follow that note. Its underlined NB belongs with Critère numérique; 93 is the separate folio.
+P02 has two separate cancellations on different lines. A close-up of each shows the lower subscheme phrase and the paired descenders of the upper deletion. The short ending of that deletion remains open.
+P14 uses the outline with a downward point to attach the entire dimension clause. The final 1 is legible even though b″ has 2 at the corresponding position. P17 has a separate local strike and an underline within a clause cancelled by diagonal lines.

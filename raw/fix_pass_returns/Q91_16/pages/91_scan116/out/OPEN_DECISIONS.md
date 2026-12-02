@@ -1,0 +1,3 @@
+# Q91_16_91_116
+P01/P05. A single cluster stands to the left of the second line. One may attach it to the manuscript-number slot or to the margin. It is separate from the first line and from the folio 115; record it once in the margin. The ordinal-like and numerical readings remain open.
+P02. The entire passage occupies a single comparison row inside an outer deletion. Preserve that deletion once, and retain the inner deletions, additions and doubts. The two close-ups of this long row address different formulas (the indexed family and complementary opens), without further attempts to recover erased words.

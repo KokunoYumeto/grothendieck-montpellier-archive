@@ -1,0 +1,3 @@
+P02. The terminal mark next to the exceptional class is separate both from the class and from the following comma. The index is retained in doubt. The geometry identifies the summand without identifying that extra stroke.
+P07, P11, P12 and P14. The cancelled outer mark, the isolated letter before fixe and the obscured field arguments are localized in doubt. In P12 both outer parentheses are drawn. I kept k and the visible η descender, with the uncertainty on its overwritten shoulder.
+X01. The remark following P16 repeats the field k(η) after de. The repetition is distinct on X01_c01. I kept it and flagged the missing link in the stated reason for equality of rational points.

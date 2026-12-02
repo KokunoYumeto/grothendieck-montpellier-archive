@@ -1,0 +1,5 @@
+P03, P24 and P28. The first limit has a pronounced arrowhead. The primed limit has a shorter raised shoulder with a fall at the right tip, and the marginal limit has the same one-sided head. The colimit reading follows these individual strokes.
+P04 and P28. The last dark group stands at the ordinary left margin, on the line beginning with the stage G_n. It matches the second “où” on that line. Place it after the marginal macro. Keep the two lines to its left in the margin.
+P16. A tiny raised curl precedes the deleted relations. It may convert the earlier les to l', but the lower strokes do not settle how the letters were revised. The unlisted article is left as supplied; its disagreement with idéal is flagged.
+P18. The stated zero relation applies to positive n. The page also discusses stage zero, where its constant coefficient is a unit. The annotation records the scope; the formula keeps the ink.
+The instructions require a checkpoint in the final feedback call and allow checkpoints only every 45 minutes. Align the final packaging call with the first scheduled checkpoint.

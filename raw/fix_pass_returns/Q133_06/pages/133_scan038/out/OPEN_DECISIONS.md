@@ -1,0 +1,2 @@
+P02, P04, P06 and P07. Some lettered alternatives include neighbouring displays or put inline math delimiters inside a display. Only the pictured stretch is set in the matching math environment. The lower cancellation is transcribed once, at P07.
+P03, P05 and P07. A competing completion beneath a cancellation would require obscured strokes. The existing doubt is retained after the single inspection of each struck passage.

@@ -1,0 +1,5 @@
+The page-wide diagonal strokes cancel the handwritten draft below the upright letterhead. I represented that cancellation as in the base and distinguished it from the shorter strokes through individual words and the bottom lines of the diagonal marginal draft.
+The group paragraph lists u and v, then a comma. The loop beside them is continuous with the g of groupe on the line above. I kept the incomplete list and flagged it.
+For P08 I turned the saved band and its close-ups at their original scale. The longitudinal cancellations cross several lines of the same note.
+The final instruction names the checkpoint script, but that script always creates a ZIP. The explicit 45-minute interval governs its invocation, including in the final series command.
+P06: the lettered reading flattens a location comment and the following manuscript text onto the same line. TeX hides that text after the percent sign. The custom reading omits that location comment and retains all the manuscript text, its display and its original markings.

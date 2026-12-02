@@ -1,0 +1,2 @@
+P02 has two legible words under a single ruling followed by one descending loop. Retaining the tentative coho. for that loop would supply a tall h and a dot absent there. Only the identity of the last letter stays open.
+P08 writes D and a barred m. The literal signs stand for De même. P11 has a bent and a straight stroke side by side, unlike the single wavy stroke on scan 87. The tikz-cd label rotates the same isomorphism sign that stands horizontally in this formula.

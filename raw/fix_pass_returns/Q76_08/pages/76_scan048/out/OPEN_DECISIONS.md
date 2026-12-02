@@ -1,0 +1,3 @@
+The handwriting in scan 42, G02, supplies two comparisons for the quantifier before convexe. Its first stroke is joined there and detached here. The peaked and crossed second stroke is shared. I retained the abbreviation tt.
+The two overview close-ups of topics 1 and 2 confirm the text between the generated line pictures. They required no extra correction.
+The packet names a checkpoint script in its final feedback instruction and separately restricts checkpoint ZIPs to elapsed 45-minute intervals. I apply the explicit timing rule at finalization and invoke the checkpoint script only if an interval has elapsed.

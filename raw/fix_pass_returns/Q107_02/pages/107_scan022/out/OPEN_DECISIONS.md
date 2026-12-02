@@ -1,0 +1,2 @@
+The printed statements run at right angles to the handwritten squares. I turned the tool's pictures at their saved pixel dimensions to read the listing and kept it once. G02 shows the page number, and M01 shows the listing. G01 contains the four arrows of P06–P09 and the fib label of P10.
+At P03 the listed characters are control points in the existing drawing. Both pairs of arcs and their downward arrows are visible. I kept the graphical representation. At P05 the small cross sits low beside Y and the oblique mark stands on its own.

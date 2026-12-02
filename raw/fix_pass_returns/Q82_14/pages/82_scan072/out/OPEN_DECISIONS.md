@@ -1,0 +1,4 @@
+The O of the structure sheaf is an oval with a separate baseline stroke that joins the low S. I use \(\underline O_S\) where that distinction is at issue. A calligraphic O denotes the same object. The initial and final Phi symbols likewise need to be distinguished by their ductus, but their horizontal strokes belong to the letters.
+The notebook uses a straight bar over a flattened m for « même ». I retain that written abbreviation as \(\overline{\mathrm m}\) at both occurrences. In P06 the overwritten pair permits the named variables or the strokes of an earlier x,y. Only the uncertain arguments are bracketed. At P22 the second digit is 2 even though (42) already occurs above. The two labels are transcribed as written.
+
+The replacement spans for P06 and P22 begin immediately after the opening LaTeX sizing command. Their answer cells start at the brace so that each completed display has one opening delimiter.

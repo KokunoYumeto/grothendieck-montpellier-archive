@@ -1,0 +1,3 @@
+P15–P17. All three rows initially point to the whole page. The properness qualification sits level with the second equation in G02. Its one close-up of the actual cancellation is P05_c02. The circled NB is lower left. The arrow and its note are beneath the middle box in G04. Each is transcribed once at its own position.
+P16. A TikZ ellipse retains the handwritten oval, and the short separate underline belongs to NB. The alternatives give a rectangular frame or explanatory prose.
+P11. A small plus with two directions over the exclamation differs from the free multi-ray star over the following dot. I retained that distinction even though the established notation in the two functions might suggest parallel superscripts.

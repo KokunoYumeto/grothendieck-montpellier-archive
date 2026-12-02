@@ -1,0 +1,3 @@
+P05. À droite du cadre le trait inférieur est continu et il reste deux morceaux du trait supérieur. Ils ne ferment pas un deuxième rectangle. J'ai conservé le soulignement du second membre. Les deux indices 1 du premier produit restent diplomatiques.
+P10. Les flèches des deux premières lignes et celles des images ont des têtes réduites à un crochet terminal, sans barre au départ. J'ai transcrit des flèches simples, en gardant la seconde boucle du nom de la troisième application.
+X01–X02. Deux agrandissements du passage entre G01 et G02 ont permis de vérifier la parenthèse du texte continu; aucune correction certaine n'en résulte.

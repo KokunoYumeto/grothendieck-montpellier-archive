@@ -1,0 +1,3 @@
+On the two folded S's after π₀ the opening parenthesis runs into the top of S. The isolated b above the fork has a stem and a lower bowl. The lowered /x and the low double-backslash prefixes are visible at different places.
+The complement's final letter in P05 has the same backward foot as J at the start of that line. I preserved J and flagged it. The two uncertain marks within this box retain their doubt marks.
+The unlisted mathematical line above P02 appeared to conflict with the pair (u,β). The first close-up X01, permitted for a doubtful mathematical change after the ordinary allowance, confirmed the base. No extra edit was entered. The two lines could belong to an argument by contradiction.

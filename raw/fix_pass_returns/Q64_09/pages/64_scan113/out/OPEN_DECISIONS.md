@@ -1,0 +1,3 @@
+P01. The upper z-shaped cluster is visible in addition to the two prefixes with low zeros and equals signs. Neither its cancellation nor the earlier letter under the first x can be separated securely. Both the uncertain status and the clear final abscissae are recorded.
+P05. The sign is a retouched dark oblong. The formula on the immediately preceding line settles its algebraic reading, without establishing the shape underneath.
+P09 and P10. Both places are the argument of a spacing command. The alternative empty argument would leave an invalid dimension in the supplied TeX. Retained the working parameter because the two manuscript continuations are indented; no letters or numerals are transcribed at either gap.

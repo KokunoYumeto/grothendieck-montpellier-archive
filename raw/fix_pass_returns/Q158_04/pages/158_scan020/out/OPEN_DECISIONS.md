@@ -1,0 +1,3 @@
+P05 has a right parenthesis, a curve touching the d at the left, and a separate insertion leader. I read the touching curve as the opening parenthesis. No point appears between the last n and the closing parenthesis.
+P28 has two densities in the final factor. They can come from an overwritten letter or retracing. I kept the two possible final letters in a doubt mark, since the traces do not establish two successive legible letters.
+P30 has one mark at the boundary between the target and the supplied comma. The two readings reflect a small second x or a retraced separator. The ordinary separator in the surrounding text is retained.

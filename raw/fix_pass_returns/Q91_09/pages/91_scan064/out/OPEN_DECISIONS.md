@@ -1,0 +1,1 @@
+The two occurrences of abbreviated même are transcribed with the standard barred roman m so the straight upper stroke and hooked lower stroke are retained. The isolated ink patch before the first W in G01 is visible in X01_c01, but its shape does not establish a separate letter or an erasure. It did not supply a plain correction for extra.tsv.

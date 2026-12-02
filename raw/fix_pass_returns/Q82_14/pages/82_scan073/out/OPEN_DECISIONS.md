@@ -1,0 +1,2 @@
+The last factor of (43) shows the underline of O ending before the S, more clearly separated than on scan 72. This comparison supports the same transcription of the marked letter. At P05 the upper x's have a diagonal crossing. Below, only the first letter has it. The next u and the u in q each make a simple return. The missing plus is recorded with the other discrepancy of (44).
+P11 admits two expansions of the flattened strokes after p. Both concern the determinant of (35′). The more idiomatic « en passant au dét » is first.

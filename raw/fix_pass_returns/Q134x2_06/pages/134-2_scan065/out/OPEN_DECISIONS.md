@@ -1,0 +1,4 @@
+P08. The comma could be transcribed inside the cancelled ending or after the replacement. Its tail is clear of the cancellation and the insertion leader in P08_c01, so the comma follows the new closing quotes.
+P17–P18 and P23–P24. The listed fragments occur inside the two arguments of an existing \over macro. The ink superposes the new letters directly on the old ones. Keeping the two arguments plain records each overwrite once.
+G03, X01_c01. The middle of “Thus” has both a dotted i and a full u in one type space. The shape identifies both letters. The connective needed here supplies their order.
+G05, X02_c01. Compared the two independent curves after Q/Z with the single typewritten closing parenthesis after “known” in G03 and after J(k) in G04. The first is black type and the second is taller and handwritten. Both remain, with the unmatched one flagged.

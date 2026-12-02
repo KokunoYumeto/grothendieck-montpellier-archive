@@ -1,0 +1,3 @@
+The oblique strokes in the first and third frames run through the whole height of a row and terminate at its borders. I treated each as cancellation of that row. The open corners of the four adjacent frames are represented by the supplied box convention.
+At P04 two overdrawn letters have distinct upper and lower contours. The surviving primes are written once. The older shapes remain doubtful, while the final c and delta give the equality repeated in the fourth frame.
+The joined pair above the final delta in P09 differs from a numeral 4 by its two downstrokes with a short return between them. The detached primes in P08 and the joined forms on scan 213 denote the same double-primed difference.

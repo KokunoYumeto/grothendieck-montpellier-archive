@@ -1,0 +1,3 @@
+P05. One wave covers the overwritten left letter. The transcription places the older, uncertain ξ and its replacement x under that same wave. The right b form has no detached prime.
+P06. Two tips survive on each lower diagonal. The return tip at b on the left has crossing ink. Both directions are drawn to preserve the visible endpoints; only the arrows out of b enter the written composites.
+P08. Assigning the whole dark membership and E to the cancellation would leave the thin descender unused and duplicate the E of E(x). The transcription retains the dark signs and leaves the older word under them doubtful.

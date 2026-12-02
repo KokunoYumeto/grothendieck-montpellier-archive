@@ -1,0 +1,3 @@
+P17. The annotation is oblique to the main text. I viewed the two tool-cut portions turned to its writing direction at their original scale. The oval ends at the insertion point and is represented by the insertion macro. The cancelled article remains uncertain.
+P17. The final line explicitly identifies the coefficient ring here with a product of local integer rings. I retain that local definition of the symbol.
+P04 and P07. One correction replaces Q with Z under a shared hat, as in scan 49. In the later formula the interior curve before Z is an independent opening parenthesis. Both are transcribed, with the unmatched one flagged.

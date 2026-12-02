@@ -1,0 +1,4 @@
+P12 and P18. Some lettered readings include math delimiters belonging to the surrounding base text, or supply only the closing half of a delimiter pair. Where the ink determines their contents, the replacement uses the delimiters needed at that exact site. The same rule applies throughout the packet.
+P14. The dark crossing hides the original end of the tuple. The one enlarged look settles cancellation but leaves its letters uncertain. I kept the earlier doubt marks for the cancelled text.
+P16. A colon is clear. The compressed verb admits a wider reading than the listed alternatives, so the transcription records both readings favoured by the ink and sentence.
+P08. The lettered insertion places P_i in running French outside math mode. The packet's text-mode insertion macro needs inline math delimiters for its index. The final row supplies those delimiters while keeping the insertion at the same place.

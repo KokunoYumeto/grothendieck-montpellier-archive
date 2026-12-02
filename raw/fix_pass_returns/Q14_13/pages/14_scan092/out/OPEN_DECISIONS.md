@@ -1,0 +1,4 @@
+P03 includes the entire drawing in one place. The right-hand nodes and arrows are inked underneath a continuous zigzag. Both deleted node readings retain their doubts. The pointed stroke before the integral subscript lines up with the incoming dashed arrow below the box.
+The circled label near the integral comparison is faint. Its first tall stroke, small intermediate curve and open final capital admit k ⊂ C; the nearby car. 0 supports the reading without settling every letter. The pencil word after ou is also uncertain.
+P04 repeats a note already present as a margin in the base. The other diagram reading embeds it again and appends an unseen section title. The diagram and the marginal note are each set once.
+The command notices for \qui, \isom and \surjectives come from the second backslash of a TeX line break before ordinary French words. The diagram retains those line breaks.

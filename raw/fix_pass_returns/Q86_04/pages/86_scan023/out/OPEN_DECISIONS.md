@@ -1,0 +1,2 @@
+The preamble assigns perspective drawings to the figure macro and TikZ. I kept the packet's drawn edges, positions and hatching and resolved its doubtful inner label from P01_c04. The description-only alternative would discard the geometry.
+At P06 the replacement verb is readable. Its complement, « une orientation paire », is plain in G02, while the generators act by even permutations. The page retains the wording and the flag records the distinction.

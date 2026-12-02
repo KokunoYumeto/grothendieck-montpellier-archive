@@ -1,0 +1,3 @@
+P11 and P13 fall inside TikZ commands. Using the circled formula as an internal node name or suppressing the brace would mix a typesetting identifier with visible ink. The original node name g and its brace command are retained. P14 supplies the visible label.
+P12_c06 shows crossed diagonals underneath a heavy U. The packet distinguishes overwriting from a separate striking and asks for both recoverable letters. The deleted-letter convention records the superseded X. The restriction from X to U settles their order.
+P07's single low stroke before the full stop permits an abbreviation. The subject of est and the length of that stroke favor l'hom.

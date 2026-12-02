@@ -1,0 +1,3 @@
+At P09 the sign after lui- is the barred abbreviation used on scan 23. I used the same \overline{\mathrm{m}} notation. The lower stroke is flatter here.
+At P24 a single visible subscript serves the overwritten letter. I retained one δ after D. At P17 the original and revised letters stand apart, each with a separate visible subscript.
+For the final call, the instruction to invoke the checkpoint script together with the completion script overlaps with the instruction to save checkpoints only at 45-minute intervals. The checkpoint script writes a new ZIP unconditionally. I give the explicit interval precedence and run it in the final call only if a checkpoint is due. The final archive includes all five pages.

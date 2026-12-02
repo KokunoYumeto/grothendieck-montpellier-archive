@@ -1,0 +1,4 @@
+P03/P04. The last row's source prime has a thin trace beside a much heavier tick. Retained both counts, favouring the double prime. In the equations the third u has a right shoulder, absent from the three v's on the preceding line. The written domain issue is flagged.
+P07/P15/P17. Some alternatives include display delimiters or repeat a full neighbouring diagram. Kept the mathematical words and signs in their existing environment. G05 has one complex, beginning at the two zero terms.
+P15. The horizontal runs through traces below the word torseurs. Its lower reading is only a fragment after one close-up. The upper word remains standing.
+Checkpoint timing. The feedback instruction mentions both series scripts at finalization, and the checkpoint paragraph specifies an exclusive 45-minute interval. Applied the latter timing to checkpoint creation, with a final timing check in the feedback-and-packaging call.

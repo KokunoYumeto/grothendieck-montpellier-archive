@@ -1,0 +1,1 @@
+At P11 the blue foot under the first square’s lower-left F curves farther right than the feet of the other F's. Both horizontal arms remain visible. I retained F, the argument of both units, and recorded the curl rather than assigning a separate erased letter. In the smaller square, G has a flattened terminal stroke where the category labels C′ and C″ turn upward.

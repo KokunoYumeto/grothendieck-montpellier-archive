@@ -1,0 +1,2 @@
+G03 has one conventional transposition stroke below localement, through the gap and over représentable. It records an exchange of standing words. Since P12 covers only the second word, its row gives the corrected order and the matching extra row removes the former position of localement. This accounts for the mark without inventing a deletion or insertion.
+The difference between demeure and devrait changes whether a proposed extension is asserted. X04 is the mathematical close-up for that modal verb.

@@ -1,0 +1,2 @@
+At P10 the compared stretches differ in whether they include the standing C. The cancellation ends before C, so the complete replacement preserves C and confines the doubt to the cancelled capital.
+At P19 the compared stretches likewise include different amounts of the following equation. The replacement keeps the visible equality once. The closing square brackets in the text correspond to separate strokes on the page. The circles on b and c both close around their letters.

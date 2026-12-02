@@ -1,0 +1,3 @@
+The small natural can run into ξ or its closing parenthesis. Its two projecting staffs match the separated form in P06 and the instances on scan 6. The dark index under Δ in P01 has no comparably clear match; it remains open.
+The G04 group has a double-stemmed D and the index I₀. The upper diagram identifies the acting group of the double polygon as the one indexed by S. We keep the index I₀ as written in the example and flag the order discrepancy.
+The run requests the final feedback and both series commands together, and independently forbids checkpoints at any time other than a 45-minute interval. We apply the elapsed-time condition to the checkpoint command on finalization, with no additional checkpoint at a page boundary.

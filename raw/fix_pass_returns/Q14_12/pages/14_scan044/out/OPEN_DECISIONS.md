@@ -1,0 +1,3 @@
+Top left (X01). The diagonal brown trace has isolated dark flecks but no legible sequence of letters. No extra text is supplied.
+X02. The unlisted phrase qu'il implique has the masculine pronoun in a clause parallel to Cette conjecture implique. The close-up confirms il. The wording is retained and the agreement issue flagged.
+Series checkpoint timing. The finalization paragraph mentions both series scripts, while the timing paragraph permits a checkpoint only at 45-minute intervals. The checkpoint script writes a ZIP on every invocation, so the final call uses the elapsed-time condition for that script.

@@ -1,0 +1,1 @@
+P04–P06 propose as marginal matter the same words that label three implication signs. Each leader ends below its own arrow, so each label is transcribed there once. The folio 122 stands separately at the foot of the page.

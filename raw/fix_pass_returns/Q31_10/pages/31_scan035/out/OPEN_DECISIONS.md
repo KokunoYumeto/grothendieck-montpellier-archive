@@ -1,0 +1,2 @@
+P01. G01 shows the name already indexed in the margin. The upper-left streak has brown edges and punctures. A second search on the whole page located the faint central character. Its upper hook and lower bend leave both 5 and S possible.
+P12. The initial letter has a straight d stem even in the tight crop. Its role agrees with the subsequent face operators. The transcription records the d and the notation change is flagged.

@@ -1,0 +1,5 @@
+P01 and X01. The separate display in the base repeats the labels of the braced link. G01 shows one row of labels. The diagram therefore draws the brace between named nodes, and X01 removes the duplicate display.
+P04. Each middle glyph contains a complete form of the other letter. The packet's replacement convention sets H followed by D on the left and D followed by H on the right. The lighter strokes and the extension description establish the order. The hat belongs to the final H.
+P06. The two sides of the oval round lisse join. A TikZ ellipse preserves that enclosure and the word's own baseline.
+P08 and P12. The leader and its small right-hand wording could be transcribed as an insertion or as a margin note. P08 follows the leader and sets it once. P12 suppresses only the duplicate.
+P11. The top of this blue line lies outside the scan. The first descender is retained as doubtful and the remaining clipped stretch as illegible. The faint numeral in the opposite corner is already recorded as manuscript page 38.

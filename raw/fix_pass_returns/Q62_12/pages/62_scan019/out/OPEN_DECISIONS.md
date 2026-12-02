@@ -1,0 +1,3 @@
+P12–P16. Some nearby places name figure coordinates and bands that do not contain the disputed sign. The close-ups on adjacent rows were compared at their saved sizes. The decisions cite the particular image where it supplies the comparison.
+P14. The illustration places the numeral above and to the right of a separate filled point. The standard LaTeX form \bullet^{1} reproduces their relative positions in the existing figure node.
+P24–P27. The margin rows give the same unspecific page.jpg locator. The initial observations inventoried visible marginal marks; the alternatives identify the corresponding physical inscriptions. P24 is the underlined note. The other three inscriptions already occur once in the body or a diagram.

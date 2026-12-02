@@ -1,0 +1,3 @@
+P06. The index contains both a crossed t and the long hooked right limb of η. The diagram needs one fibre index. I recorded the overwritten t followed by η under the single bar, using the correction convention.
+P12. The internal superscript could be a cancelled prime or a star. Its dark strokes run together. The clean prime outside the parenthesis and the preceding definition favour the cancelled prime. The uncertainty stays local to the obscured mark.
+P13. The upper words could be classified as an insertion or as a margin note. Their leader points to the gap after surface, so P01 carries them once. The existing folio comment accounts for the lower-left 9.

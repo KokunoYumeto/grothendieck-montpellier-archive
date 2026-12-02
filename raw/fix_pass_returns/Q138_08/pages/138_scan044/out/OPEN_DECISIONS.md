@@ -1,0 +1,5 @@
+P08. The leading turn inside the opening parenthesis could represent a joined equals or part of the opening stroke. I kept both forms of the inserted product.
+P10 and P19. An insertion slash ends before the script S. The script letter itself has interior retracing. At P19, the occurrence of autodual inside the NB supplies a comparison for the disputed adjective.
+P21. The candidate describing both drawings would repeat the upper sphere, already drawn earlier in the base. The lower figure has its own field and is set there once. The missed portion of the upper axis is recorded separately as X01.
+P22. The marked note ends at the physical scan edge. The close-ups support caractérise and suggest annulé par 2. The sign after autodual and the last traces after 2 remain doubtful; the page supplies no continuation.
+On G05 the right leg of the pi before subscript 2 bends out toward the numeral. The capitals in scan 41 X01_c01 and scan 42 P02_c01 have relatively straight right legs. The existing lowercase form on this line preserves that difference.

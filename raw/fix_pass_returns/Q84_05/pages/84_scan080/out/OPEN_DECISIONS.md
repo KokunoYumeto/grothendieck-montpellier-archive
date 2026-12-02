@@ -1,0 +1,5 @@
+P08. The separate short curve below the first O of the E₀ line has no partner and does not touch the O or ×. It is recorded here as an isolated opening stroke. The small crossed sign on the line itself is distinct from the larger ×.
+P10. The packet puts a line-number comment inside the lettered text spanning prose and display. The manuscript reading includes the surrounding words. Omitting that editorial comment in the replacement keeps it from swallowing the following sentence in TeX.
+P11. The diagonal note already occupies the corresponding place in base.tex despite the generic question saying it is missing. Its existing span receives the single transcription.
+The note crosses the unit diagram. The four overlapping official close-ups were each inspected as saved, then turned for reading without a reduction in pixel scale. A joined view used those same four rectangles, each slightly enlarged, to follow their line continuations.
+The possible negative tensor exponent and adjoining words cut across the ruling and symbols of the main display. Their identity stays open. The 2 before χx is visible separately and is retained.

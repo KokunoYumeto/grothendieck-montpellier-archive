@@ -1,0 +1,1 @@
+The boxed inequality and the crossed continuation are on the manuscript. A proposed typescript heading beyond them has no strokes on this sheet. For the lattice sketch I used the supplied axis geometry and drew its three filled baseline points separately from the crosses above.

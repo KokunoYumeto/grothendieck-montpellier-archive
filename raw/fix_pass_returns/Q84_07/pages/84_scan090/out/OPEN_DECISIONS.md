@@ -1,0 +1,5 @@
+P01. The first exponent is hooked where it touches the circled cross. The raised 2 in the first discriminant below has the same short hooked profile, unlike the simple low 1 of L.
+P06–P07. The two definitions have been kept separate. The first Q has no visible subscript. The second c is followed by a heavy equality and the section space directly. The mathematical readings are supplied in MATH.md.
+P13. The short word in the added phrase is level throughout, favouring en. In the baseline parenthesis the separate en before telle survives in X01_c01. Its syntax is flagged and the word is retained.
+P14–P15 and P20. One inspection of the cancellation in each place left the subscript of the abandoned L, the little sign before soit and part of the aside unresolved.
+P17–P19, P26. The oblique note and the main line overlap. The original pictures and the note's own close-ups were turned at their full scale in memory. The low word une belongs to the body. The body corrects E to P at its hypotheses. The oblique note deliberately uses E for the homogenised identity. In each correction the index is shared by the two forms of the capital.

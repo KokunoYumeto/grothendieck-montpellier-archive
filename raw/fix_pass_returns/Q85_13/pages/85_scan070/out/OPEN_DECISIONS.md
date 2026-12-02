@@ -1,0 +1,3 @@
+The thin and heavy strokes after the leading square are distinct. We retain the equality and flag it. The original coefficients under the corrections remain doubtful, although the two possible normalizations can be checked algebraically.
+The bare and indexed angles share a crossed oval. The root symbols have a single hook, unlike the extra upper turn in scan 68 P25. The small variation in the first hook does not warrant two root alphabets.
+Under the sine product the manuscript has a shallow rule starting past the leading 2. The vertically written comparison is reproduced in its physical orientation. The grouping strokes in the list of seven have central cusps.

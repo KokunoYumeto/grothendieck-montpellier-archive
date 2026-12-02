@@ -1,0 +1,1 @@
+P24. The listed place includes the whole underlined phrase. The two pen lines leave the correction between them clear. The first stops below the a of local, so the transcription closes the underline there and resumes it at systems.

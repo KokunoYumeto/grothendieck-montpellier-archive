@@ -1,0 +1,1 @@
+P01–P02. One supplied reading spans both displayed lines. Each equation is transcribed once at its own position. The second implication has a pointed right tip; the rounded return in the first is less decisive.

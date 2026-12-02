@@ -1,0 +1,5 @@
+P02 and P03. The alternatives split the evidence between different encodings. The first arrow stays inside the page's tikz-cd; the second retains both lower Q labels and uses the direction of the named map.
+P07. The two rulings stop to the left of the isolated et. It can be read with the abandoned sentence, but it bears no stroke, so it stands between the two recorded deletions. The visible French discontinuity is flagged. The obscured draft keeps the first reading's doubts.
+The added can belongs immediately after homo. A unique anchor at the start of the diagram places it there without overlapping P01.
+The extra close-ups concern the canonical character of the morphism and the assertion that the modules are free. Each used its first permitted mathematical close-up after the ordinary allowance.
+For the final parenthesis, X02_c01 is 700 pixels across a 733-pixel scan strip (0.95×). It separates the four words at a larger size than G03. The ordinary allowance was exhausted and the first extra close-up had been used. The visible word breaks and the crossed t support ce sont des modules.

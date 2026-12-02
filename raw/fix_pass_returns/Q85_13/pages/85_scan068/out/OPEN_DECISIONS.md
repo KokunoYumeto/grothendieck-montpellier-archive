@@ -1,0 +1,2 @@
+The table comparisons cut across TeX column boundaries. The decision at each fragment follows the count underneath the next or previous triple in the complete row. A subscript transcription would lose that vertical alignment. The braces and visible overworking in the icosahedral table are retained, with the obscured earlier digits left doubtful.
+The last isolated Greek sign lacks the upper folds of the earlier xi. The surviving hook supports zeta, while repetition of the same quantity supports xi. Both are retained.

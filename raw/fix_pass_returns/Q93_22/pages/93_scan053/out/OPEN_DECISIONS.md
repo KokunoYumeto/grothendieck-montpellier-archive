@@ -1,0 +1,5 @@
+P01 has two dark, retraced limits. The lower total is clear. No independent cancellation line can be isolated from the graphite in the limits, so both limits retain doubt. The existing outer array and its opening delimiter govern the replacement.
+P08 shows both V and L. The following two references to filtration over L favour L as the final type, although the ink does not distinguish the order and an integral filtration over V makes sense.
+P14 and P15 have conflicting locations in the readings. The two-line Hodge annotation points to the primed slopes. The faint title lies behind the typed heading. Each is transcribed once at its own position. The first P15 close-up examined the alternate location, and the second shows the title.
+P13 lies within existing math delimiters. The deletion and insertion are set in that math context so that both render correctly.
+The run prompt ties checkpoints to 45 minutes of work. The final packaging call checks that interval before invoking the checkpoint writer, to avoid saving an early checkpoint.

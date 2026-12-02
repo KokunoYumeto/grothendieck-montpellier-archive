@@ -1,0 +1,3 @@
+IV has the two customary horizontal strokes of the numeral. The packet treats the bar convention as equivalent, so its original notation is retained. The continuous underline under the title is represented on either side of the existing boundary after Asphericity.
+The free horizontal rules separate numbered entries. Closed pencil ovals around numbers are represented with \textcircled. The especially pale oval around 73 was checked against the adjacent uncircled 74.
+At P07 and P11 the lettered strings flattened line breaks after hyphens and percent signs. The chosen text keeps the hyphens, closes each handwritten group and uses TeX line or paragraph breaks so the continuation and the next headings remain readable.

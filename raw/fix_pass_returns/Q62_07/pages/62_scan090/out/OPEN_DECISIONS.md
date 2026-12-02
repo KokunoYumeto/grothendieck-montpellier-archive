@@ -1,0 +1,3 @@
+P08–P09. One reading combines adjacent displays with prose. Their original boundaries keep the derivative formula, the transition ou aussi and the three-line display in their respective places.
+The three primes over the indexed theta are separate from the dot belonging to its subscript i. The visible derivative orders and the final factor 1/2 are retained and flagged.
+The packet calls for the checkpoint script in the final call and also limits checkpoints to 45-minute intervals. The final call tests the elapsed interval before invoking the checkpoint script. The final archive contains the complete run.

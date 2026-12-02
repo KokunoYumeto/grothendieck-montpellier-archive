@@ -1,0 +1,3 @@
+The ellipse around “en $X_K$” is represented by the existing TikZ node. No further parentheses or insertion mark are needed in its contents.
+P02 compared with scan 128 P03. On this page É has a distinct acute above its top stroke, and p begins alongside its lower half. In 128 P03_c03 the short stroke is the top of E and the p sits below and to the right. The two forms are transcribed separately.
+P08 compared with the hyphen after K in the next line. The inter-capital shaft ends in a dark downturned tip; the hyphen has no head. P14 and P16 have the same bar and argument, though the latter's opening parenthesis touches S.

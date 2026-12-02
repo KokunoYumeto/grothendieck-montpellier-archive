@@ -1,0 +1,3 @@
+The scan stores the typescript upside down. All coordinates refer to the packet's original pictures. The existing images were viewed upright by a lossless half-turn at their saved dimensions. The folio 60 runs in the opposite direction to the typescript.
+The spaces between s and S in a) and c) contain no type. The blank before 2 in the depth condition also has no visible comparator. These spaces are retained. The words « de profondeur 2 » can be read literally.
+The two stems under S permit an M-like outline. The two independent indices in the displayed cases identify pq. The pencil bound in P16 has no comparable defining equation on this page and stays open.

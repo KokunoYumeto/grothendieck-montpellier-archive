@@ -1,0 +1,1 @@
+P13. Reading B places its own opening delimiter and tag inside a span beginning just after the existing \left. I retained the surrounding aligned display and set the resolved lower injection there, using mine. The diagram and its single number then match G05.

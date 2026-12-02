@@ -1,0 +1,3 @@
+P02–P05 and P07. The lettered stretches differ in whether they include display delimiters and alignment. The transcribed fragments retain the surrounding display from the base. Marks covered by corrections stay doubtful where their strokes do not separate, including the raised scuffs in the kernel computation.
+P07. The lower brace starts close to the u after the initial alpha. I placed the alpha just outside its left edge and kept the doubtful label as written under the brace. Its first stroke is displaced left of the brace.
+P09 and P10. The packet's small whole-page image locates both quotient names beyond the right edge of G04. The close-ups from that location distinguish the heavier rewritten unhatted name from the separate caret on the second name.

@@ -1,0 +1,3 @@
+P17 and P18 both point to the whole page with the same generic margin prompt. The blind rows inventoried the left-hand oval and the absence of another marginal paragraph. The word anchors released at step 3 assign P17 to the leader under Γ and P18 to the oval. Their decisions use P17_c02 and P18_c01 respectively; the three-line gloss is transcribed once.
+The circled D has one horizontal series of waves. Use \overset{\sim\!\sim}{D} for the longer accent, distinct from the short tilde on the adjacent map.
+The tensor formula in G03 was also inspected at X01_c01. Its slender raised 1 can join the right foot of Ω; there is insufficient evidence for an extra correction.

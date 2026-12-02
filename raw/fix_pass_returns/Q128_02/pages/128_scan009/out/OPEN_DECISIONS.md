@@ -1,0 +1,3 @@
+P09. The inner strokes have the crossbar and legs of A, as in P07_c01. A separate oval covers them. I transcribed the superposition as a replaced A followed by the underlined O. The isolated point to its upper right has no directional stroke like the primes on this page.
+P21. The cancelled shaft admits either direction. The final upper arrow and the fiber product favor a map from Y to X; the head of the cancelled shaft cannot be separated from the zigzag.
+P24. The running article la is shared by the two readings. The possible previous on occupies the same space; the doubt belongs to the former writing.

@@ -1,0 +1,4 @@
+P01. The division into standing and struck words differs from the aligned readings. I kept the original indexed ratio below and the complete replacement above, leaving the obscured part of the old line unreadable.
+P06. The retouched short bars can be standing conjugation signs or cancellations. I kept that doubt and the separate stroke through the final membership. The explicit reciprocal in the margin has a distinct 1.
+P15. X01_c01 confirms the separate bar in the displayed family. I kept the agreed reading and recorded the analytic discrepancy under P15.
+P21. The marginal lines cross the main text at a slant. I inspected the supplied bands and the four permitted close-ups separately at their native scale, also turning their display without cropping or magnification. This locates the underlining and isolates the running words where the two directions of writing cross on the sheet.

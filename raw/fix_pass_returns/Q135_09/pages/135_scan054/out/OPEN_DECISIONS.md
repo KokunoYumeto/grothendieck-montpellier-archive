@@ -1,0 +1,2 @@
+P03, P04, P09. All three phi signs have the same construction. Their stems extend below the adjacent capitals, favouring lowercase, but there is no distinct uppercase or lowercase exemplar. The same ordered alternatives are retained at each occurrence.
+P16. A close-up at the right edge shows the high tick and low 1 of the last factor despite the clipped outer edge. The subscript, the next node and the upper path identify TC′₁. The inverse on the final bottom edge is fully visible and is retained.

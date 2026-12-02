@@ -1,0 +1,2 @@
+The small separate check immediately above the opening parenthesis of the first coefficient at P09 is positioned with standard LaTeX overset and checkmark. It does not change λ. At P11 a darker crossbar hides the earlier letter at the end of each coefficient. I kept local doubts there and retained the underlying Greek forms where a separate pale loop or stem survives.
+The upper-right calculation uses a constant b, while the initial polynomial has bx. I kept both forms and flagged the point where subtracting the first two root equations would require an additional term.

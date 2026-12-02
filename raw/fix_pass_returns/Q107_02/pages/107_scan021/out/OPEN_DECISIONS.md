@@ -1,0 +1,2 @@
+The margin locator describes P39 as absent, but its full text occupies a place in the base. The row replaces that existing note once. To read the sideways lines, I viewed the tool's cuts both upright as saved and turned clockwise at identical pixel dimensions. The figure already records the large surrounding braces.
+The Roman numeral has upper and lower strokes. I kept the base's outer underline and resolved the two uprights as II.

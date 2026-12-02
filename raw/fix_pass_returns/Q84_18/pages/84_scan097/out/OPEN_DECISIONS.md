@@ -1,0 +1,5 @@
+The three margin rows were all assigned the lower-left picture. Their contents and leaders locate P21 beside the diagram, P22 at the minus sign, and P23 beside the quadratic forms. Each was read at its actual position.
+At P02 the membership sign points down under g(x). The standard LaTeX command \rotatebox preserves that orientation. The P22 oval and upward leader use TikZ so the arrow still points away from the circled word.
+The paired readings at P05 and P14 absorb adjacent standing prose and marginal material to different extents. Only the displayed mathematics and the omitted “on a” at P05 belong in those replacements. The other words and the oblique note are retained at their own positions.
+X01 was cut to test the putative correction of the final x to L. Its strokes support the written x, which is flagged. X02 was the next candidate, the rule under N and et. It is the only accepted extra and its close-up is named in that row.
+In “en quo” the short stroke before the abbreviation admits en or au. It falls outside the listed quo and the picture does not establish a correction to en.

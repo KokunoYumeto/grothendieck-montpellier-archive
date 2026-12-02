@@ -1,0 +1,2 @@
+The printed messages and both handwritten diagrams are sideways in the scan. I used the packet's page-picture coordinates for the diagrams and viewed the saved cuts turned clockwise at identical pixel dimensions. On the first diagram the two φi labels and reversed lower endpoints are visible, so their discrepancy is recorded as a flag.
+Several volume identifiers follow the same printed words. The blind row for P06 lists the visible serials in order. The lettered location selects SYSRES on the SYS1.MACLIB line.

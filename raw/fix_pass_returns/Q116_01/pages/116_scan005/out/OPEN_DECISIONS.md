@@ -1,0 +1,3 @@
+The two typesettings in REPEATED_SIGNS.md draw the same lim with a left arrow below. G02 has one such lim. Its arrow was compared with the heads in the inclusion and the exact sequence; the transcription keeps the base's notation.
+P02's small final un above the leader and the original un below are both visible on P02_c01. The page retains the repetition. P13 writes str. followed by a raised t, a contraction of strictement. P17's obscured middle and terminal upright do not permit a fuller reading.
+P25 would duplicate the question mark already at P24. The 4 at the foot is the folio. No second marginal question mark was added.

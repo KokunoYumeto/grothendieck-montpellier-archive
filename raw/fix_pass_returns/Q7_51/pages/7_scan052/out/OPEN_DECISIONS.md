@@ -1,0 +1,2 @@
+G02, G03 and G04 show the same small, detached raised point after Ω. Both TeX dot sizes can denote this complex. The transcription uses \cdot for the fine point each time. The larger star beside f has a different position and shape.
+P07’s right parenthesis falls outside G03. P07_c02 shows its separate arc beyond S. P09 has a loop through a single R stem, unlike the two parallel uprights in P06 and P07. The alternative setting this ordinary R includes its own math delimiters inside the base’s existing ones. The manuscript reading is set inside the existing delimiters.

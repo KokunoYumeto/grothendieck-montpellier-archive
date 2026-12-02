@@ -1,0 +1,1 @@
+At P09 the lower product begins with a right angle with short extra ink at its ends. The standard command \llcorner records its outline inside a doubt mark. The long curve beside the intervening prose is a separate headless connector. The check of the reciprocal substitution uses the factorization transcribed on scan 65.

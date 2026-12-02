@@ -1,0 +1,1 @@
+The place description could refer to any cover annotation. The comparison and the three close-ups locate P01 beneath the title. The central 22 p and bottom sheet number already have their own entries. I retained the supplied pencil abbreviation provisionally and left the low final character open, with 19 first because the loop follows a digit and the cote is 19.

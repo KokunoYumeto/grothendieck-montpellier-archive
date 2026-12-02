@@ -1,0 +1,2 @@
+P11. A separate sign is directly under de. The close-up separates its two legs and rules out the first impression of an arrowhead. A pi-like form and an open R remain possible. Its position is preserved with \underset, without supplying sur.
+P16 and P17. The possible additional margin notes coincide with the two lines to the left of the bracket and the caption below right. Both are already present and are recorded once.

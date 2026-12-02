@@ -1,0 +1,3 @@
+P13 and P14. The longer alternative duplicates the projection equality in two adjoining places. The first strike covers the single zeta before n; the second is a different group after n zeta. Each is recorded at its own location.
+P14 and P17. The closest permitted view establishes an erasure in each case. The fragments do not identify the word, so the existing illegible notation is retained.
+The series instructions call for a checkpoint in the final feedback call and also prescribe checkpoints only at 45-minute intervals. The final call tests the elapsed interval before invoking the checkpoint writer. If the run finishes before the first interval, the final ZIP is the first archive offered.

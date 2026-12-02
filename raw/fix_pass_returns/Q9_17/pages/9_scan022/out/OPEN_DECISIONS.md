@@ -1,0 +1,1 @@
+P10 covers the whole underline argument. The context words in places.tsv identify its middle. The rules stop under transforme, en, et, cas and ordinaire. X02_c01 was taken for a proposed extra row on the isolated A before determining that P10 already includes it. The entire correction is recorded once under P10.

@@ -1,0 +1,1 @@
+P08. The tiny diagonal is below the t, close to the descender level of j. A low comma and a stray stroke both fit the close-up. The empty reading is listed first because the ordinary position after the word is clear.

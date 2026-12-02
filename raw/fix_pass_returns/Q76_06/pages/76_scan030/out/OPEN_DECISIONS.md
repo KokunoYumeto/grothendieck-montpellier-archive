@@ -1,0 +1,3 @@
+P12 covers a clear infinitive and an obscured cancellation. A single doubt around the entire phrase would put the clear infinitive in doubt. Kept the doubt only on the last words under the strike, preserving the base suggestion after the one allotted look.
+P14's longer alternative includes words already visible before the cancelled passage. Kept the separate reading à l'aide at the start of the next line.
+The series instructions ask for scheduled checkpoints only every 45 minutes and also name the checkpoint script in the final call. Apply the 45-minute restriction to the final call as well. If a checkpoint is due there, save it before the final ZIP.

@@ -1,0 +1,5 @@
+P03 and P04 have a separate type cell with broken curves. At P03 two narrow aligned impressions allow a colon. At P04 the upper and lower curves span more of the cell and precede a separate horizontal, so the round letter stays open.
+The marginal hooks are located by G04 and P20_c01, where their relative positions and counts can be compared. The top-left 1 with a high tick inspected at P19_c01 is already the manuscript folio. The two hooks before achieved and the single hook before The share the same opening direction.
+At P14 the crossbar of the pen capital is lost in the copy. The double left leg agrees with the five other occurrences. The surviving forks and foot of Y match typed Y in the preceding line. The overbar-like top on the clearer forms belongs to the capital.
+The reported homotopy-class correspondence is left in the author's own generality. P14_c02 confirms for general X,Y. The counterexample in MATH.md and CHECK_EVENTS.tsv applies to this unrestricted reading.
+At X01 a crossbar and high t remain above the x-height arch of m. The order of the impressions is inferred from may not think. The neighbouring to ggod is preserved as written.

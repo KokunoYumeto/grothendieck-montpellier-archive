@@ -1,0 +1,1 @@
+The barred m after et has the same short upper bar and hooked lower stroke as the four cases on scan 67. I use the same \overline{\mathrm m} transcription. P20's proposed margin text is already present in the insertion at P04. The isolated pencil 68 is the existing archive sheet number.

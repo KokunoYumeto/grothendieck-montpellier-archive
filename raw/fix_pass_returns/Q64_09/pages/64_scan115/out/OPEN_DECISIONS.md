@@ -1,0 +1,4 @@
+The first z of (60) is broader than the two following it but of the same height. In the fractional transformations, z after σᵢ can also be broader than z beside a coefficient. Read these as the same lower-case coordinate. The dot of k.1 is low.
+P23. The first coordinate after a/c has a second short bend, visible beside the smoothly descending coordinate after −d/c in the same close-up. This is the same ξ/ζ difference as (57)/(58) on scan 114. Both name the i-th branch value in this calculation.
+P24 and P26. The extra turns of a heavily retraced head can belong to the earlier layer. Kept the affected letters open. The plain h in P15 and P25 ends in a shoulder; the index immediately following the first equality of P26 has a less distinct angular exit.
+P02, P16, P19. Kept the base's doubtful reading wherever the single close look did not separate the older text. The raised l'écrivant in P19 is clear in its own right.

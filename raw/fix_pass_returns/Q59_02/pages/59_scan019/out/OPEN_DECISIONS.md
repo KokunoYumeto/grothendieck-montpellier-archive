@@ -1,0 +1,6 @@
+P01–P02. Retracing is visible around the initial β. The operator in (**) is a solid square with no recoverable inner stroke; the subsequent explicit minus sign ranks the readings but cannot supply that stroke.
+P03–P05. The left edge, long crossing strokes and diagonal ruling cancel one argument. The replacement spans divide it into three places, so each retains its own deletion. The following On est ramené lies below the last ruling.
+P09 and P11. Wβ is above the earlier parenthetic designation. In the next line the raised wording reads celui défini par. The preceding short word transcribed sur stands outside this correction; its abbreviated strokes do not support a secure independent change.
+P14. Compare the two operators on G04. Both ovals are pierced by a descending stem. The first dark straight bar is separate from the small script L; the second foot bends straight into its subscript. Preserve the first underline. Only the first dét has a discrete acute. The isolated dot in the final parameter is transcribed with the standard mathematical dot.
+P15–P16. The oblique sign-convention note and the legend gathered by the underbrace are both represented once. The second proposed prose margin note has no separate ink on the page.
+The audit restored the closing LaTeX brace of the P03 stroke-reading deletion. Its wording and the adjudicated text are unchanged.

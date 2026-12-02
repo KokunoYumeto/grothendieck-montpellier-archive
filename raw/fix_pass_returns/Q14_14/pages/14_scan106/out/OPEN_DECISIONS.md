@@ -1,0 +1,4 @@
+Q14_14_14_106 — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q14_14
+The separate closed ovals at the left of the two tables enclose the numerals 1 and 2. In the J table each raised exception has a single lower insertion stroke. In the N table the author also draws rounded outlines around the words and leads back down to their insertion points. I preserved all three distinctions.
+The first comparison and the subscript of the first N were heavily retraced. Neither equality nor a weak inequality can be excluded there. The lower note has two visible strokes in its final relation and a single compact mark after the zero, whose punctuation remains open.
+The feedback instruction mentions a final checkpoint, while the timed checkpoint instruction allows one only at a 45-minute boundary. I use the timed rule for intermediate ZIPs and the series final ZIP for completion before the first boundary.
