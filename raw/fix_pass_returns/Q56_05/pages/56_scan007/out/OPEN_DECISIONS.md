@@ -1,0 +1,4 @@
+P02. A thinner X remains visible within the Z. The deletion macro represents the replaced sign underneath the later one.
+P05. The two degree-i+1 fibre names were checked on separate close-ups. The earlier U has two upright limbs; each later X has crossed diagonals. The written sequence and its intended affine interpretation are recorded separately.
+X01. The isolated inequality beside the underlined vanishing statement has a fine slash through two bars. The base already reads it correctly, so no extra correction was entered.
+Checkpoint timing. The feedback instruction names both final scripts while the checkpoint rule permits a saved checkpoint only at 45-minute intervals. At final packaging the checkpoint command is conditional on an interval falling due. The final archive already preserves every page, and completing a short run requires no early checkpoint.

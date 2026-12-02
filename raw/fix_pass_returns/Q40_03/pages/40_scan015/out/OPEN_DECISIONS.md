@@ -1,0 +1,3 @@
+P05/P13. Both names have a hooked ascender and a transverse pen stroke on a long left-turning descender. The head is open in both. The crossing is flatter in P13, but gives no basis for naming two different maps. Both places carry the same alternatives.
+P09. The last tensor expression was evidently abandoned. The hatching physically ends under the first C inside Hom. Its remaining comma, C and closing parenthesis are kept outside the deletion.
+P13. A short fleck sits unusually high above and to the right of ε. A prime and a stray ink touch are possible. The previously defined ε has the required source and target.

@@ -1,0 +1,3 @@
+P05 and P10 each have two spatially separate components. The marginal bracket fell outside G02, and the second cancelled line fell below the first. Each component received one look in close-up. The bracket has no visible partner.
+P07. Reading A supplies the arrow with inline dollar delimiters. The base already encloses the formula in display math, so the transcription uses the same arrow inside the existing display.
+P13 and P21. Pale marks near running words occur elsewhere in the paper. Only a separable ending was changed. At P21 the d-shaped second group is visible, but the first ending and the number of the following word are unresolved.

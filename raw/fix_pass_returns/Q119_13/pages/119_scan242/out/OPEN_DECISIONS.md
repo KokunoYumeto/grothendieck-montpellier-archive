@@ -1,0 +1,4 @@
+P01. The handwritten phrase extends the typed title on the same baseline. The existing hand annotation suffices to mark its medium. A separate insertion mark has no graphic counterpart.
+P06. The s is close against the final e of the participle. Comparing the gaps on both sides of à shows no full blank type position before it. The transcription keeps the type spacing, and the flag identifies the word boundary.
+P07. The pen cancels only the middle acute. The e is intact. The standard LaTeX command \overset places the separately deleted accent over a standing text e, preserving both its position and the extent of the correction.
+Run checkpoint. The final-call instruction mentions series_checkpoint.py, which unconditionally saves a checkpoint. To observe the explicit 45-minute interval, the final call invokes that script only if a checkpoint is due.

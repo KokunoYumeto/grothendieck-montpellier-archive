@@ -1,0 +1,2 @@
+G02 on scan 228 and G04 on scan 227 both refer to the vanishing in (3). In X01_c01 on this scan the opening parenthesis is separate from the near-vertical digit with a returning lower tip. At X03_c01 on scan 227 the preceding curve joins its top and makes a closed loop. The comparison supports keeping the reference on both pages.
+P12. The stroke under the clause and the top of the frame are a single line. Its ends align with the frame, and the transcription gives it to the frame once.

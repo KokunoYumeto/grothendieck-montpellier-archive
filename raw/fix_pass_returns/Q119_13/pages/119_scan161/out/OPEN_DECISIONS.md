@@ -1,0 +1,2 @@
+P08 spans the ellipsis after ailleurs and the struck numeral on the following line. The numeral alone was described at step 2. Both parts are included in the replacement to preserve the three dots.
+A faint trace in the left margin before Pour could be a marginal sign or an ink offset. X02_c01 shows separate spots with no continuous, identifiable character. There is no secure extra reading to enter.

@@ -1,0 +1,3 @@
+X01. An isolated oblique stroke lies directly above the φ at b(s). A prime would normally sit to the right. The transcription uses the standard \acute{\varphi} to preserve its position and direction. The intended endpoint calculation uses the same primitive twice.
+
+The reference after nullité on G04 can look like 9 in isolation (X03_c01). On scan 228, X01_c01, the corresponding (3) has the same low-returning digit and a separate opening parenthesis. Here the opening curve runs up into the top of the digit. With both instances beside one another, the ink does not establish a different reference, so the base (3) is retained.

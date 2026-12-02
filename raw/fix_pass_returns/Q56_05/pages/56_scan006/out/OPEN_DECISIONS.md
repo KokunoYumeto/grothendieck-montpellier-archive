@@ -1,0 +1,3 @@
+P01. The body is a single comparison interval. Global diagonals cancel the typescript, while heavier strokes cancel particular words inside it. The comparison's editorial description is not additional text. Paragraph breaks use \par in the TSV cell.
+Two references to reduction, after “un sous-groupe de” and after “un élément de”, use G: the long diagonal at the former continues across other lines. Handwritten G before “un groupe algébrique” has a curved body and short inward bar, distinct from the descended g of groupe. T has the high crossbar also seen in the typed T de G.
+The stroke between algébrique and lisse buries its letters. The transcription records the cancellation without completing the word. The upper-right folio 1 already has its own macro.

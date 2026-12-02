@@ -1,0 +1,2 @@
+P01. The detached short stroke above the folio was kept with the retraced numbering. The last digit permits both 3 and 8.
+P02. The listed interval spans the entire typescript. Its three broad cancellation strokes are recorded by the existing outer deletion. The short local overstrike before conditions remains doubtful. The manuscript capital I in I.e. is distinct from the dotted i in paragraph d. Paragraph breaks are represented by the standard LaTeX command \par within the single TSV cell.

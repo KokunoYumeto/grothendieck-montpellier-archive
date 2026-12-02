@@ -1,0 +1,2 @@
+P04. Hatching crosses the arrow as well as its label and final C in the fourth column. A slash marking on the tikz-cd arrow indicates that extent. The crossed letters above the fifth and sixth sources and the older subscript under g's C remain uncertain.
+P07. Two retouched final Cs have surplus strokes compatible with older Bs. The distinct, standing Bs after v in the middle chains are retained as written.

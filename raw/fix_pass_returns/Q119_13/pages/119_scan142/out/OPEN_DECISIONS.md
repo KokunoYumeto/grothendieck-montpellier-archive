@@ -1,0 +1,2 @@
+P05. The end of the guide places the overtyped word before a. Its strongest letters suggest parfois. The impressions do not support a reliable reconstruction of every letter or of an underlying word, so the lexical reading remains open.
+P19. The parenthesis and e occupy one type position. Either could have been typed last. P19_c02 shows a comma alone after seulement, where a live parenthesis would close. The transcription uses the replacement convention and gives et as the later reading.

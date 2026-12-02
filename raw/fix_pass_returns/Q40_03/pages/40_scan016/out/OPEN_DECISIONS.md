@@ -1,0 +1,3 @@
+P02. The contraction name has a more inclined descender here than on scan 15. Its hooked foot, open shoulder and transverse stroke recur there. The same two readings are retained. The slight downturn at the end of B's long stroke and its position between source and target justify an inferred arrow.
+P05. One group of three dotted hooks occurs at the left. P04 already records it. Adding the margin reading at P05 would duplicate it.
+Checkpoint timing. The final-call instruction mentions the checkpoint script, which unconditionally writes a ZIP. The checkpoint rule permits a checkpoint only at 45-minute intervals. The five pages finished before the first interval; the final call checks the time and runs only the archive work then due.
