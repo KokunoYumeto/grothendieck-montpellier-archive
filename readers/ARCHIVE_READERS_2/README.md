@@ -10,7 +10,7 @@ their LaTeX sources, the masters, the build scripts and the records of the run.
 - **Reading edition** (`EN_reading`, `FR_lecture`): to read the mathematics. The best reading as plain text; a doubtful word has a faint
   dotted underline that opens the scan of its page; an illegible place prints as a small [...].
 - **Full edition** (`EN_full`, `FR_complet`): to check a reading. Every doubt, deletion, insertion and alternative reading of the
-  manuscript is kept, with an apparatus after each scan and a link to the archive's scan of every page.
+  manuscript is kept in the text itself (struck, between angle brackets, or as alternatives), with a link to the archive's scan of every page.
 
 | Set | Cotes | What it is |
 |---|---|---|
@@ -38,6 +38,18 @@ Checks: every book compiles with no box more than 2 pt too wide and no missing c
 Records here: `CHANGES_EN.tsv`, `TERMS_CHANGED.tsv`, `TERMS_ADDED.tsv`, `SUSPECT_READINGS.tsv`, `EN_WRITTEN_HERE.tsv`,
 `CHECK_EVENTS.tsv`, `TYPESETTING.md`, the per-book link and scan tables, and `scripts/`. Rows and files that touch the units redacted on 19
 November 2026 (cotes 15, 68, 72, 74, 136, 146, 155) are not in this copy.
+
+## Rebuilt on 2 December 2026
+
+The run delivered books in which every scan began a new page, and full editions with an apparatus after each scan that repeated
+every mark of the text. On 2 December 2026, about 19:30 UTC, the books were rebuilt by Claude Opus 5.5 at effort max
+(`rebuild_readers_flow.py`) with two changes to the run's own sources, recorded at the end of `style.tex`:
+
+- **The text flows:** a new scan starts a paragraph, not a page, and its number stays in the margin as the link to the scan.
+- **No apparatus is printed in the full editions:** their marks stand in the text itself. The masters and the records keep
+  every entry.
+
+No word of the text changed.
 
 ## Rights
 
