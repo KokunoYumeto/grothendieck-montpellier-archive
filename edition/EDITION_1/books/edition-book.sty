@@ -1,0 +1,43 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{edition-book}[2026/12/02 Montpellier book presentation]
+% Presentation only. All transcription semantics belong to archive.sty.
+\RequirePackage[a4paper,left=20mm,right=28mm,top=21mm,bottom=22mm,marginparwidth=21mm,marginparsep=4mm]{geometry}
+\RequirePackage{longtable,array,multicol,graphicx,pdflscape,needspace,xurl}
+\RequirePackage{fancyhdr}
+\RequirePackage{etoolbox}
+% On a rotated chart leaf the ordinary running head would cross the horizontal
+% scan marker. Apply plain style after landscape's initial page flush; the
+% environment group restores the ordinary running head afterward.
+\apptocmd{\landscape}{\pagestyle{plain}\thispagestyle{plain}}{}{\PackageError{edition-book}{Cannot install landscape page style}{The standard lscape environment is required.}}
+\setlength\parindent{1.2em}
+\setlength\parskip{2pt plus .6pt minus .4pt}
+\setlength\marginparpush{4pt}
+\setlength\emergencystretch{2em}
+\tolerance=1400
+\hfuzz=0pt
+\vfuzz=0pt
+\tracinglostchars=3
+\errorcontextlines=60
+\allowdisplaybreaks[2]
+\raggedbottom
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{-1}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Alexander Grothendieck}
+\fancyhead[R]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{0pt}
+\setlength\headheight{14pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand\headrulewidth{0pt}}
+\makeatletter
+% Compact chapter starts: a chapter still starts a fresh page, with no recto filler.
+\def\@makechapterhead#1{\vspace*{5pt}{\parindent\z@\raggedright\normalfont\Large\bfseries #1\par\nobreak\vskip15pt}}
+\def\@makeschapterhead#1{\vspace*{5pt}{\parindent\z@\raggedright\normalfont\Large\bfseries #1\par\nobreak\vskip15pt}}
+\newcommand\EditionChapter[2]{\chapter*{#1\quad #2}\markboth{#1}{}\addcontentsline{toc}{chapter}{#1\quad #2}}
+\newcommand\EditionPlanned[2]{\addtocontents{toc}{\protect\contentsline{#1}{#2}{}{}}}
+\newcommand\EditionText[2]{\par\addvspace{9pt}\Needspace{5\baselineskip}\phantomsection\noindent{\large\bfseries #1\par}\addcontentsline{toc}{section}{#2}\nobreak\smallskip}
+\newcommand\EditionPageHeading[1]{\par\smallskip\Needspace{3.5\baselineskip}\noindent{\small\itshape #1\par}\nobreak\smallskip}
+\newcommand\EditionBackHeading[1]{\par\addvspace{10pt}\Needspace{3\baselineskip}\phantomsection\noindent{\large\bfseries #1\par}\addcontentsline{toc}{chapter}{#1}\smallskip}
+\newcommand\EditionContents{\par\addvspace{12pt}\Needspace{6\baselineskip}\noindent{\Large\bfseries\contentsname\par}\smallskip\begingroup\footnotesize\parskip=0pt\@starttoc{toc}\endgroup}
+\makeatother
