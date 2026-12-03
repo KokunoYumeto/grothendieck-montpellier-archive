@@ -1,0 +1,1 @@
+P16 offers the bracketed finiteness note as an additional margin entry. The sheet has a single inscription beside the Tate module, already transcribed around P04. I kept it there once. The two notes beneath the limit diagram stay attached to their own leaders in P14.

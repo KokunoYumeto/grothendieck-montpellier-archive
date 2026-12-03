@@ -1,0 +1,2 @@
+The crossed sign after C with subscript 1728 has two heavy levels. Its previous shape remains open. In the Case 1 radical the top and bottom right coefficients were compared on the same close-up. The lower prime is visible and the top one has no corresponding detached stroke.
+The application tool treats the agreement ID as the entire expression. A trial replacement using only the radical omitted the preceding equivalence. I restored the full agreement entry with the single prime removed and checked the complete expression after applying it.

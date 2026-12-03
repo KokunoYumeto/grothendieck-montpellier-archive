@@ -1,0 +1,3 @@
+I retain the typed line-end hyphens as on scan 305. At P05–P07 the alternative encodings give the same visible signs, so I keep the base LaTeX. The flags identify the two displaced tildes. The unlisted spelling in title [9] is flagged under a dash, with its location supplied in the flag. X01 verified fasceaux and X02 verified Techniques. Both agree with the base text.
+
+At P01, P02, P04, readings.py folded the source newline following a LaTeX percent sign into a space. This made the next words a TeX comment. I restored the source newline in each selected entry of out/.internal/letters.json, keeping the single-line TSV notation. I ran apply.py again and compared the regenerated page with the source text selected at these places.

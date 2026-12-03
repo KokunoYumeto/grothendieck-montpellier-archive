@@ -1,0 +1,3 @@
+P05 was located only as “a note in the margin”. The first pass recorded the pencil folio 63. The candidate then identified the crossed label beside the diagram, already enlarged in P01_c04. That close-up settles P05. The folio already appears in the page metadata. The crossed label is transcribed once in the existing margin macro.
+For P03 the coordinates on G02 fell below the quotient. P03_c02 on G01 covers the actual mark.
+P01–P04 include cuts within LaTeX environments. The chosen text retains each environment’s existing boundaries and reproduces the diagram once. One candidate extends beyond the visible last formula into a heading. The sheet ends with the diagram and formulas.

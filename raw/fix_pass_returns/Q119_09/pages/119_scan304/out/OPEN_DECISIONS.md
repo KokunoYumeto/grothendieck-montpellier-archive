@@ -1,0 +1,6 @@
+P01. The strip across the slip could initially be taken for a cancellation. Its two parallel edges, rust colour and bent right tip in P01_c01 resemble a fastener. X01_c01 shows two dark punctures and an elongated brown stain in the upper left margin. I read « des titres et travaux » with et standing. The fastening is an inference from the physical marks.
+P04. An inner curve in the d could be a retracing or part of a correction. No separate earlier letter or insertion sign can be isolated. I kept the legible du in the existing handwritten span.
+P02, P03, P05, P07 and P08. Each first line ends with a visible hyphen. I kept the packet's LaTeX line-break convention in all five places.
+X02. The close-up puts the tilde squarely over the o of Saõ. I preserved that spelling and recorded the discrepancy with São.
+X03. The top right margin has faint oblique strokes and a sweep. They do not form an identifiable word or numeral. I recorded their location here.
+Run close. The feedback paragraph names the checkpoint script, which unconditionally writes a ZIP. The checkpoint rule limits these ZIPs to 45-minute intervals. All five pages were reviewed before the first interval elapsed, so the final call writes feedback and runs finish.py without an early checkpoint.

@@ -1,0 +1,2 @@
+At P13 the middle capital has an additional inner path. Its outer curl matches the other S on this line. The overdrawn shape does not separate into two independently readable letters.
+At P17 the lettered reading with the written S includes outer math delimiters and a stop. The place already lies between math delimiters. I set its signs within the existing formula and kept the page’s punctuation. The same convention applies to split math spans throughout this packet.

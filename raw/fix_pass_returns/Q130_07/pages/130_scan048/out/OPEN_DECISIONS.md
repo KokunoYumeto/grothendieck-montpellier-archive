@@ -1,0 +1,1 @@
+The two lettered versions each account for part of the mark over the first function's K. P02_c01 shows both the horizontal stroke over the letter and the descending stroke to the right of its upper arm. I transcribed the bar over the primed K. The final arrow has a shallow right-hand turn like the arrow of restriction.

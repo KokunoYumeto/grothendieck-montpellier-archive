@@ -1,0 +1,1 @@
+The six comparisons concern words divided at the right margin of the typescript. Each pair has identical letters. The joined lettered reading gives the word in running LaTeX. The alternative puts a percent sign and the continuation on one line, which would hide the continuation in TeX. The ink and decision rows preserve the positions of all six printed division hyphens.

@@ -1,0 +1,1 @@
+P24 — The oval after φ could encode composition typographically or denote a literal subscript zero. X01_c01 shows a tall oval on the same low baseline as the n under Π. I kept the printed subscript and flagged the undeclared index. The sources and targets explain the intended composition.

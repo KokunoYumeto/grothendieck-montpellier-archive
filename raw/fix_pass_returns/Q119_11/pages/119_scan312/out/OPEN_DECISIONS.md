@@ -1,0 +1,1 @@
+The base has an unlisted doubt on the o of naturalisation. The character is pale on page.jpg. The surrounding letters identify the word, but do not establish that the o printed fully. The existing doubt is retained.

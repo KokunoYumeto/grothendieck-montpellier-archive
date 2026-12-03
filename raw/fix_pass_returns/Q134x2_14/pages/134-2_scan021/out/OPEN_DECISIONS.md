@@ -1,0 +1,4 @@
+P19 uses the conventional LaTeX spelling \mathbb{\Pi}_{\infty} for the capital with a visibly doubled left stem and the lowered infinity. The curve below is the insertion leader.
+P15 has a vee and a long slash. A cancellation may have been intended. The slash passes between the vee and the following word, so the transcription sets it separately and the flag records the resulting types.
+The apparent i in “an i-object” was tested on X02 against the numeral 1 on P05_c01. A separate dot identifies i. The context specializes the example to a 1-cell.
+The finishing paragraph mentions the checkpoint command, while the timed rule permits a checkpoint only every 45 minutes. The command creates a ZIP unconditionally. The finishing call will invoke it only if the interval is due, and will write FEEDBACK.md and run finish.py together.

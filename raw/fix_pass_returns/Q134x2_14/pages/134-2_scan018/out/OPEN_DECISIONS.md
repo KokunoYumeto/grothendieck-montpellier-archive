@@ -1,0 +1,2 @@
+P23 has u,v on the intermediate line, directly beneath the first F. It could also annotate the i-objects mentioned below. With no leader assigning it to that sentence, the edition preserves its position under F. The short curve after the assignment arrow is visible, but its medial spur and missing closing mate leave its identity open.
+P25 has a second, lower canceled type beneath the right-hand composition index. The deletion is recorded within that index, followed by its standing value. Its buried character cannot be recovered.

@@ -1,0 +1,2 @@
+At P01–P04 both readings give the same lexical word. The typescript puts a hyphen at the physical break in each one. The base records it with a hyphen and a TeX line continuation, so that form is retained. The percent sign belongs to the encoding.
+X01 and X02 are two checks outside the listed places. X01 confirms the existing spelling « excécrable » and is recorded in flags.tsv. The upper-right folio at X02 is 6. Neither check requires a replacement.

@@ -1,0 +1,2 @@
+The class letter in scan 47 and the letter here have a single inward notch. On scan 47 the upper stroke forms a deeper cup and the long lower stroke trails off to the left. Here the shallow top cap, unbroken middle and completed return of the tail give ζ.
+The finishing instructions mention the checkpoint script alongside feedback, but also restrict checkpoint ZIPs to 45-minute intervals. That script creates a ZIP unconditionally. The run is finishing before its first interval, so feedback and finish.py are run together and the separate timed checkpoint is omitted.

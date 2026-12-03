@@ -1,0 +1,1 @@
+P01. The blue loop could represent a letter rho or call attention to the marginal « section e ». The close-up establishes the loop and the descending stroke. Its use is uncertain. I kept the original doubtful rho inside the insertion and transcribed the marginal words in their own position.

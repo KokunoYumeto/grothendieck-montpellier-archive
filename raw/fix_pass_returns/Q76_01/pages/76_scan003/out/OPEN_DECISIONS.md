@@ -1,0 +1,4 @@
+Q76_01_76_003 — The alternative readings attach a single margin block to several rows. The sheet has one optional axiom, one oblique NB, one vérifier, and one drapeau note. Each is transcribed once at its physical position. The numeral 2 is the existing foliation.
+The overwritten letter in the face definition has both the foot of I and the middle arm of F. The face family above and the crossed family below determine their order.
+The horizontal dot and trailing stroke between successive minima are represented by horizontal ellipsis. In the flag definition I keep the upright I as written. The lower edge cuts the last word.
+The dot and raised trace following et and the final strokes of the margin note remain uncertain. The upper F in the chain gloss has a low open loop like alpha, while the F at the end of the crossed line has a dark crossing like the star in G04.

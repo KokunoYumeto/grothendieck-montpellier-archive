@@ -1,0 +1,3 @@
+P06. The two sides of the curved leader converge below the inserted words. A drawn oval and an insertion leader were possible representations. The insertion macro alone records the pen movement and its attachment.
+P06–P08. The heavily rewritten capitals and subscripts have separate ink layers. The standing letters can be read while earlier layers remain doubtful. Doubt marks enclose only the unresolved portions of these long formula places.
+P08–P10. One comparison text groups the marginal glosses with the kernel equations. Both glosses stand at the right of their respective equations. They are transcribed once in their margin rows.

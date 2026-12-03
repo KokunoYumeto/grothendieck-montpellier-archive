@@ -1,0 +1,1 @@
+At P04 the alternatives concern different spans. The canceled position is between é and the surviving tat. The close-up resolves the extent of the ink but does not identify the canceled type. The original tentative t is kept inside the existing cancellation, with no second conjecture.

@@ -1,0 +1,1 @@
+The separator after C with subscript zero was compared directly with scan 37 after C with subscript 1728. Both have a broad upper blot and a short horizontal edge below it. A cancelled equals is plausible in both. The clearer separation on this page also permits a colon. The close-up X01 confirms the existing exponent 3/2 and produces no extra correction.

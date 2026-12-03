@@ -1,0 +1,1 @@
+P12. The manuscript abbreviates or misspells cohomology as cohomoly before [12]. P12_c01 shows a point after y. I retained the spelling and point, treating the adjacent citation bracket as a separate sign.

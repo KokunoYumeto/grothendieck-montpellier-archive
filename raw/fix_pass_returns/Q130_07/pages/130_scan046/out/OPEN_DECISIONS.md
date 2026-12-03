@@ -1,0 +1,2 @@
+The oblique strokes run across successive lines of the main text. I kept its existing block cancellations and distinguished the short, horizontal deletions within them. The unattached marginal question mark lies outside those strokes. P05 and P06 refer to the same hook and dot, so the transcription gives it once at P05.
+The two t stems of « pour tt » are visible. The adjacent covered wording and the short erased start before « Une fonction » retain their doubts.

@@ -1,0 +1,5 @@
+P01 covers the body inside the three long diagonal cancellation strokes. Each of P03–P05 also falls wholly inside P01. Their individual decisions are repeated verbatim inside the enclosing answer. P02 tests a proposed second copy of the heading. The circled 3 is at the head of the body only.
+
+The three margin rows point to the same M01. It shows P03. The actual enlarged evidence for P04 and P05 is P01_c03 and P02_c01, respectively. Their positions on G01 distinguish them. The faint word in the lower underline and the crossed marks remain open.
+
+The stock apply.py rejected P03 inside P01 before examining the readings. Its overlap test depends only on positions, so giving the rows identical readings would still fail and would misidentify the individual margins. For this page the same script ran with an in-memory containment check. It required each chosen marginal text exactly once in the enclosing answer, in manuscript order, retained all five change records, and applied the enclosing replacement once. All other validation and the packet files were left as supplied.

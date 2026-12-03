@@ -1,0 +1,1 @@
+The crop for P08 includes two numbers at different heights. The higher, clear 3 and its dot already stand in the body text. The marginal reading records only the lower, heavily retraced sign and its dot. Its original figure stays open.

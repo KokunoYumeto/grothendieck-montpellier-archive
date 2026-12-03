@@ -1,0 +1,1 @@
+P30. The notation for multiplication of classes affects the left-action claim. P30_c01 puts −1 over δ, followed by γ, with X below both. I kept that order and flagged its consequence under [X][Y]=[X⊗Y]. The opposite product would give the stated handedness. See CS13.

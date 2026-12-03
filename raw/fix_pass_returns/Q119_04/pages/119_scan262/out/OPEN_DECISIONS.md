@@ -1,0 +1,1 @@
+P04 locates the l before étudiant inside a passage which one candidate takes as a single underlined span. The letters already appear on either side of this slot. P04 retains the bare l. A separate edit outside the slot records the one-character break in the underline at the hyphen of maître-enseignant.

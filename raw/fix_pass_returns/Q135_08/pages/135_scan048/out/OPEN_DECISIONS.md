@@ -1,0 +1,1 @@
+The page transition invoked places.py a second time on scan 48. It regenerated the same two places and six group pictures. I retained the original observations, decisions and six close-ups, then reran apply.py and done.py before starting scan 49.

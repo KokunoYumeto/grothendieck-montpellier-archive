@@ -1,0 +1,1 @@
+X01_c01 tests the compact gamma immediately before the subscript four. Its left branch is very short but the descending loop is visible. The agreement reading stands. P21_c01 confirms the distinct raised 3 and 2, so the extra summand is recorded as a mathematical flag.

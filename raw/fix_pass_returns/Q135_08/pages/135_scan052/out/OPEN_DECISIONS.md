@@ -1,0 +1,3 @@
+P03. The plus at the right edge after −[y,z] recurs at the left of the continuation. Both are visible in P03_c03 and P03_c04. I kept both signs and the line break. The boundary calculation counts the continued term +[x+y,z] once.
+
+Checkpoint timing. The feedback paragraph names series_checkpoint.py in the finishing call, while the checkpoint paragraph limits saves to 45-minute intervals. That script creates a ZIP on every invocation. I used the interval as the condition for running it and the packet's finish.py for the final ZIP. The five pages were completed before the first checkpoint was due.

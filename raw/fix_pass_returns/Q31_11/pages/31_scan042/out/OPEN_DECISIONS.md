@@ -1,0 +1,5 @@
+P04. The last condition has one closing curve after q; the earlier strokes of its label are retraced. The form b(q) is also visible in the proof. The horizontal stroke in the qualifier column repeats the preceding line.
+P19. The loop under the sum coincides with the d in médian on the following line, and lacks a separate descending g. The sum is left unindexed. Its range is understood from the group ring.
+P33–P35. The long cancellation and the final scratched group are distinct. The quotient between them is standing. The short bar below its denominator is separate. The cancelled words that the strokes conceal retain their doubts.
+P36–P37. Only one sideways note accompanies the brace. Its lines are combined at P36. The separate A local is already transcribed as an insertion in the bottom corollary. The two sideways crops were viewed upright by rotation at their saved size.
+X01. The abbreviated même is set with a bar on roman m. The single tall h and short remainder of chose support this reading even though the lower stroke of the abbreviation is nearly straight.

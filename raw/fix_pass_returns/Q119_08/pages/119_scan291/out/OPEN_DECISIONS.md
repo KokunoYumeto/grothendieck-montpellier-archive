@@ -1,0 +1,1 @@
+P27 and P29 each have two oblique points. In P27 the lower point falls below the feet of the adjacent n's, so the pair can be a broken comma or a low colon. In P29 the lower point is at the foot of the 1 and both points are visible above the bottom of the closing parenthesis. I kept the doubt at P27 and read a colon at P29.

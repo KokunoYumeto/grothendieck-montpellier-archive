@@ -1,0 +1,2 @@
+X01_c01 verifies that the underline under Assemblée du département de Mathématique ends before the comma. The base already records that extent.
+The feedback instruction mentions a checkpoint in the finishing call. The checkpoint rule limits saves to 45-minute intervals. The last page was reached before the first interval, so the finishing call makes the checkpoint conditional on elapsed time and runs finish.py with the feedback.

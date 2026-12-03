@@ -1,0 +1,2 @@
+P06. The cancellation covers the second initial, with the supplied S still possible. Its following period is exposed. The upward turn of the guide under the written-in surname belongs to the guide.
+X01. A short raised diagonal lies immediately to the upper right of the plus. A prime represents the visible stroke. The page gives the definition of the named groupoid but does not explain the stroke separately.

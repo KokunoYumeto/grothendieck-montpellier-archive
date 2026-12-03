@@ -1,0 +1,1 @@
+The visible line-end hyphens are retained with the typescript's line divisions. P03_c01 confirms the existing spelling « tradionnels ». The unlisted agreement problem at X01_c01 also reproduces the typescript. Both are recorded in flags.tsv.

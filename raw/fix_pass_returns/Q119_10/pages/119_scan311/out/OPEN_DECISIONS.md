@@ -1,0 +1,3 @@
+At P01 the two dark points, parallel edges and bright centre identify a staple through the slip. I read the letters under it as standing. At P02 the projecting ascender supports du. The superposed strokes do not establish which letter, if any, previously occupied that position. In the title, X02 confirms the D in DE by comparison with the D of ALEXANDRE.
+
+The feedback paragraph mentions calling the checkpoint script at finish. That script creates an intermediate ZIP every time it runs. The separate timing rule reserves checkpoints for 45-minute intervals. This run reached the finishing step before the first interval, so I use finish.py for the final archive.

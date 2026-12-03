@@ -1,0 +1,4 @@
+P08. The locator reaches the next matrix, but the variant repeats the isomorphism above remplaçant. The ink has one isomorphism and a lower-case initial on the next line.
+P14. The three left arms favour a Gothic X. The alphabets overlap in this hand, so both permitted forms remain. The two D forms each have leftward curls.
+P15. The curve before the cancelled tau rises well above a composition circle. An unfinished parenthesis is the first reading; the crossing leaves the original circle reading possible.
+P16. The numbered place is the square at left and its oblique note. The two definitions at the bottom right already belong to (14). The short label on the vertical arrow turns right at its foot, unlike the long-tailed zeta in the equations. The written period ratio settles this abbreviated form.
