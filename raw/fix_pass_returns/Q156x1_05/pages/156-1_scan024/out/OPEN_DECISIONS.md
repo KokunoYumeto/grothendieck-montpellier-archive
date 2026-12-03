@@ -1,0 +1,3 @@
+Dans P02 la lettre du bord a un cou replié à gauche qui relie le delta au I. Dans l'interligne P20 la courbe part à gauche, monte en arche et redescend à droite, sans repli supérieur ni liaison au I. Les graphies $\delta$ et $\partial$ rendent cette différence pour le même objet.
+Pour les deux ensembles de parties, le P porte une panse anguleuse et son retour croise la hampe. La graphie fraktur est employée aux deux endroits. Les L du même texte gardent la forme ordinaire du premier L.
+La petite trace suivant « segment » sous la rature P14 pourrait être un à comprimé; aucune lecture plus longue n'utilise ses seuls traits. En P15, la masse à droite ne permet pas de trancher entre la fin de ssi et une reprise après si.

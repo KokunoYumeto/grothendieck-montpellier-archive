@@ -1,0 +1,6 @@
+P11. X01_c01 shows two level strokes and a third short oblique stroke hanging from the lower one. It is less complete than the slashes in G04. Since the stroke is present, the agreed inequality is retained and flagged. The deduction would require equality.
+P13. The last hook of the dark hatching resembles a 3. It runs into the canceling ink. There is too little to add a separate numeral to Corollaire.
+P19. The connector does not end after « on a ». It reaches between « et » and « le deuxième ». The loop with a short upright and low terminal turn fits his compressed « ds » there. The misplaced insertion is removed in answers.tsv and set at the landing in extra.tsv.
+P20. The handwritten union has an additional horizontal crossing its mouth. The ordinary union is required by the argument. Standard LaTeX \mathop{\overline{\bigcup}} represents the two strokes; the scan places the line slightly inside the bowl.
+P17. There is a short thick stroke above the gap before the union. Neither a separate operand nor a readable canceled letter can be identified there.
+P37. The folio is already in the page metadata. The putative margin note is the conditional actually set at P16, so no second copy is added.

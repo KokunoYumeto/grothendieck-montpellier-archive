@@ -1,0 +1,7 @@
+P06/P32. In scan 5 the numeral of F₁ sits low. In scan 6 the 1 and the 2 are shorter than F but their feet are level with its foot. The page uses baseline labels F1 and F2.
+P19. The two overwritten signs share their cap and subscript; the support has one common tilde. Retain the hooked old J with the deletion macro and the straight-footed I as the later letter. There is no separate horizontal cancellation.
+P20. The revised clause reuses the first tilded I and circle on the line. Setting both complete versions would repeat this one occurrence. The marginal NB belongs to P44.
+P25–P27. P25_c01 has a free heavy wave above J. P27_c01 has clear paper above the head of J. The later restatement in Corollary 2 has tildes on both. The manuscript's local asymmetry is retained.
+P43/P45/P46. The margin close-ups were turned at their saved scale. The labeled heading, the NB and the dated note are three distinct inscriptions. P46's alternative repeats P45. The note beside Corollary 1 is already part of that corollary.
+Cross-page comparison. The close-ups on scan 3 P01, scan 4 P09/P15 and scan 6 P15 show the same curved return into a low endpoint loop. The scan 3 decisions and the order of the alternatives on scan 2 were reconciled using their own saved pictures.
+Checkpoints. The feedback paragraph names the checkpoint script in the finishing call, while the timed rule forbids a checkpoint at any time other than a 45-minute interval. The finishing call tests the elapsed interval before invoking the checkpoint script. The final ZIP records the completed pages.

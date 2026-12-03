@@ -1,0 +1,4 @@
+La note de marge a des lignes obliques. Après examen des images enregistrées, M01 et deux de ses gros plans ont aussi été tournés à l'échelle 1:1 pour la lecture. Le champ entier a été conservé, sans nouvelle découpe ni fichier supplémentaire.
+P03 : le gros plan tranche le signe du bord. Le point qui le précède n'y entre pas. G01 montre une boucle qui favorise a, avec un départ assez court pour laisser x possible. Le quota ordinaire était pris; les deux formes sont gardées.
+Les k liés au delta ont une oblique courte en boucle. Les K isolés de la quantification et de l'inclusion ont une oblique ouverte haute. La graphie est distinguée aux deux occurrences malgré l'identité de l'objet attendu.
+En P22, les deux marques sous les ratures ne peuvent être identifiées avec certitude. La citation finale est lisible; le mot qui la précède contient un jambage de g. Les lectures qui suppriment ce jambage ont été écartées.

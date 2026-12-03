@@ -1,0 +1,1 @@
+The label in the canceled sentence resembles the small parenthesized label to the left of the square on scan 296. Here the heavy diagonal passes through its center, so an asterisk also remains possible. The top arrow in (b′) has an extra low tick, whereas the following prose has plain i. The diagram retains the local doubt.

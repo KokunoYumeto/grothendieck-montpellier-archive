@@ -1,0 +1,4 @@
+P09/P10. The first digit of (4.4.1) combines a separate round bowl and top bar with the diagonal of 4. The chronological order comes from the heading and following display. In X01_c01, taken to check the second tag, both main digits read 4. The low trace at the second digit is insufficient to identify a different earlier numeral, so the existing (4.4.2.) stands.
+The pre-existing doubt on the ending of problème follows the separate revision from deux to un. G03 shows a short final downturn that can belong to the running e or to a compressed s. With no plain change to record, the doubt stays.
+
+The feedback paragraph mentions series_checkpoint.py at finish. The checkpoint paragraph reserves that command for each 45 minutes of work. The series reached its final verification before the first interval elapsed, so I applied the timing rule and used finish.py for the final archive.

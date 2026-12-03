@@ -1,0 +1,4 @@
+The long P24 span includes the oblique note catalogued again as P37. Both readings include the same wording for that one physical note. The manuscript contains it once.
+The paired descenders spell supp throughout the page. After the dash between the two numbered conditions the French word boundaries and ending are less certain than the two condition names.
+The diagonal note and the upside-down typescript were also read in their writing direction by rotating the supplied crops at their original scale.
+The supplied apply.py rejects overlapping intervals even when their readings agree. Its merge was run in memory with a containment check for the listed pair: the outer reading must contain the inner reading exactly once. Both decisions remain in changes.tsv, and the interval is written once. The supplied tool file was left intact.

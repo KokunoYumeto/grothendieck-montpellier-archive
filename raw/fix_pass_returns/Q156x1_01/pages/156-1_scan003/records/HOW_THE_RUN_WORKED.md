@@ -2,7 +2,7 @@
 
 Model and effort: GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q156x1_01_156-1_003
 
-Page: cote 156-1, scan 3. Written by tools/done.py from out/progress.log, 2026-12-03 19:09:48 UTC.
+Page: cote 156-1, scan 3. Written by tools/done.py from out/progress.log, 2026-12-03 19:30:11 UTC.
 
 ## Pictures
 
@@ -55,4 +55,7 @@ Changed without a close-up: none.
 2026-12-03 19:09:31 UTC  APPLY-STOPPED  rows P01 and P02 cover the same stretch of the page; decide them as one: give both the same reading of the whole stretch.
 2026-12-03 19:09:48 UTC  APPLY  places=2 changed=1 page_sha256=cefddd31040a4a8fb652e7c6f2be48b5ae27c131e56794aa5855099c7be71aac answers_sha256=5efc8b8282ddcf235819bcbb71ec19c5ee31bb1af0f99f84a418eb17d8cbaa66 unknown_commands=0
 2026-12-03 19:09:48 UTC  DONE  all conditions hold
+2026-12-03 19:26:36 UTC  APPLY  places=2 changed=1 page_sha256=c2b8a68561b2995352b1d47f2a42f6429eff9e58d44c271d280e467aafe4be15 answers_sha256=0807e25f2d9566c71e3f3a69080428d3c666cc0102f08f07cbcdc4921e837846 unknown_commands=0
+2026-12-03 19:26:37 UTC  DONE  all conditions hold
+2026-12-03 19:30:11 UTC  DONE  all conditions hold
 ```

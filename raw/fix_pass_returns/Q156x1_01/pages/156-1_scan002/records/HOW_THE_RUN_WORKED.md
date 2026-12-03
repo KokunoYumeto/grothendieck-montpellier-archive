@@ -2,7 +2,7 @@
 
 Model and effort: GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q156x1_01_156-1_002
 
-Page: cote 156-1, scan 2. Written by tools/done.py from out/progress.log, 2026-12-03 19:06:58 UTC.
+Page: cote 156-1, scan 2. Written by tools/done.py from out/progress.log, 2026-12-03 19:30:11 UTC.
 
 ## Pictures
 
@@ -63,4 +63,7 @@ Changed without a close-up: none.
 2026-12-03 19:05:13 UTC  CROP  X01 X01_c01.jpg scan_box=1518,858,1658,947 size=700x445 on=G03
 2026-12-03 19:06:58 UTC  APPLY  places=7 changed=7 page_sha256=8258d2e2e50e1598fa3c59972b555da27eac3e5f09044585abb00ae500622532 answers_sha256=6c420c9223efc9a408fe35f009df4a646421ac4df2d72039e1184333f4786f70 unknown_commands=0
 2026-12-03 19:06:58 UTC  DONE  all conditions hold
+2026-12-03 19:26:36 UTC  APPLY  places=7 changed=7 page_sha256=8974eaa63c1c279e11839edd3415b41daba30f696c3710662947cc9c516fd906 answers_sha256=14da54dcf82bd8e9b97ca92deb33535b9200c21d4cd727ec545a0243e26ef02c unknown_commands=0
+2026-12-03 19:26:36 UTC  DONE  all conditions hold
+2026-12-03 19:30:11 UTC  DONE  all conditions hold
 ```

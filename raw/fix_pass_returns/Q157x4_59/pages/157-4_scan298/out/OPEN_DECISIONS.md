@@ -1,0 +1,3 @@
+The locator for P20 shows the middle-right conditional annotation. That annotation belongs to P06, and its words are visible on P20_c01. The heading for P20 is on the other side, on a slant. P06_c03 includes the whole word and its underline. I used these two existing close-ups at their saved scale, with an upright view of the slanted heading.
+The dark glyph after the point of 3.4. is separate from the alteration under 4. Its identity stays illegible, so it has its own sign in the text.
+The final-call instruction names the checkpoint script while the timing instruction permits a checkpoint only at a 45-minute interval. The finishing call tests the elapsed interval before invoking the checkpoint writer, then runs finish.py.

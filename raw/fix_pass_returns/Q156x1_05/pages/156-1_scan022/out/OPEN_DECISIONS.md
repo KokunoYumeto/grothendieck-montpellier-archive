@@ -1,0 +1,3 @@
+Les deux abréviations plurielles gardent la barre sur le m aplati et le s extérieur ($\overline{\mathrm m}$s). Le mot développé et le signe égal perdraient chacun une partie de l'écriture.
+Dans l'exemple abandonné, les diagonales traversent texte et mathématiques. Une seule suppression enveloppe l'essai, avec les suppressions de mots à l'intérieur. Les deux applications superposées sont disposées sur deux lignes du diagramme.
+En P09, la petite reprise rayée au-dessous de « dans » pourrait être un premier « cet ». Le second « cet » et son trait d'insertion sont distincts et lisibles. Seul le mot sous la rature porte la marque de doute.
