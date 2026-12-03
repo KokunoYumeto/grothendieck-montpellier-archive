@@ -1,0 +1,2 @@
+P35 and P36. The blind inspection distinguished two diagrams. The lettered rows group both at P35 and ask at P36 about a separate marginal word. I kept both diagrams together at P35. The encircled word belongs to the bracketed text at P27.
+P28 and P33. Both groups consist of a point followed by a low dash. An ellipsis is possible at each pause. I kept the readings open because the second stroke is continuous.

@@ -1,0 +1,4 @@
+P18. The parenthesis before en regardant is rounded. The closing stroke after the nonempty-fibre formula has square ends. I kept the two shapes individually.
+P29–P31. The three sideways close-ups were inspected at their saved sizes and turned a quarter turn in memory, without resampling. They show successive lines of one note. P29 contains the whole note. The interlinear chaque belongs to P10.
+P07. The intersection sign contains retracing. There is no separable, legible former sign, so the agreed intersection symbol stands.
+Checkpoints. The feedback paragraph names the checkpoint script in the finishing call, while the timed rule forbids a checkpoint at any time other than 45-minute work intervals. The finishing call tests the elapsed interval and saves a checkpoint only if due, then runs finish.py with the feedback.

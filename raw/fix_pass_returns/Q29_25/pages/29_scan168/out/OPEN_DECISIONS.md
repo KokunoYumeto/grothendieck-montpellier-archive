@@ -1,0 +1,2 @@
+P01/P11. The base puts the square inside the cancelled draft. The margin has one square and a further arrow from the marked point. I transcribed all five arrows there and did not add a second copy at P11. The long cancellation strokes run across the surrounding draft, while the little square itself is unobscured.
+P04/P06. The same small round superscript names the component in both places. The parenthesized model indices earlier on the page have a different written form.

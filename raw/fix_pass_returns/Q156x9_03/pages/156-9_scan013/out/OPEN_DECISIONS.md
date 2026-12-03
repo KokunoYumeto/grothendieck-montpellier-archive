@@ -1,0 +1,1 @@
+P11 and P35. The small Φ above the display could be a superscript or the end of the marginal aux Φ. The slope of the marginal words continues straight to it, and T is bare when the same flag is expanded below. I placed Φ in the note. The looped exclamation-like mark identifies the note.

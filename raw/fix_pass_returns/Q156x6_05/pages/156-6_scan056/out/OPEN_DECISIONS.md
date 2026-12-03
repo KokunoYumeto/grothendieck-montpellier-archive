@@ -1,0 +1,3 @@
+P07. The axiom ends with an unlisted F. P07_c02 shows a right-armed plain F, unlike the looped family letter at the start. The earlier reading already has F. The flag therefore records the type mismatch without an extra edit.
+P15. The hook immediately above the join also follows F in the higher line. Its shape and position match the comma there. It has not been counted a second time as a dot over the join.
+P20–P25. The first axiom has a short left rule, and the remaining two share a long one. The existing separate LaTeX rule segments preserve that extent. The sharp in the second label is the comparator for the reworked signs in the first and third.

@@ -1,0 +1,3 @@
+Les deux grandes flèches du diagramme des images sont attendues épimorphes. Leur pointe inférieure est simple sur la photographie. La transcription emploie la flèche descendante simple et conserve le crochet nettement tracé aux deux inclusions du dessous.
+Le tiret entre $X_i$ et $X$ se termine par une dent. Celui qui suit $X'_\alpha$ est émoussé. Le carré de changement de base et le verbe « couvrant » établissent le sens du second trait.
+Le renvoi attaché au signe de somme dans le passage barré est une seule courbe qui mène aux mots « somme effective ». Aucune deuxième courbe ne ferme une parenthèse.

@@ -1,0 +1,6 @@
+Orientation and location. The printer's proof is upside down in the packet. Its small overview and seven bands were viewed upright by rotating in memory through 180 degrees at their saved dimensions. The close-ups were cut by crop.py from the actual bands, with coordinates converted to the orientation of the saved images. Only the views were turned.
+The grouped lines run in reverse reading order. Where a listed band's wording belonged elsewhere, the location was found from the surrounding printed words. P47 and P56 used the adjoining band or the whole-page overview to retain the lower indices.
+Several alternatives consist only of Dans or an empty span. The continuous printed formulas are present at their independently located positions. P10 instead compares two actual readings of the handwritten insertion above the print.
+The last variable index in P50 and P56 is faint in the same part of the type. The right arch, surviving left foot and the clear n in the repeated ring at P51 support n.
+The page ends with the composite β. The record for 6.5.1(ii) checks that setup only.
+The finishing instructions request a checkpoint in the feedback-and-finish call and limit checkpoint saves to 45-minute intervals. The call was timed for the first 45-minute interval, measured from the packet copy.

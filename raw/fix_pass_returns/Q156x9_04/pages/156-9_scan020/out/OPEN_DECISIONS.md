@@ -1,0 +1,4 @@
+The original P16 close-ups were also viewed turned through 90 degrees, pixel for pixel in memory. The curved leader runs under the middle equality of Cor 1. Its repeated equals is kept on the continuation line. Cor 2 stops at Om, so I did not supply the rest of Cor 1 there.
+The first pair in P03 has two arrowheads and several close traces. I drew one arrow towards each visible head. The thickened union sign and the retracings have no independent arrowheads.
+At P04 the heavy low lettering retains parts of the old labels. The small pair at upper right occupies the exponent position and fits the two stars of the iterated dual. The cancelled lettering is left doubtful.
+The P13 strike has a small open hook after Il y a. One close-up did not distinguish an additional letter from the turn of the strike; I kept the listed reading.

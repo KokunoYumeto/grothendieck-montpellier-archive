@@ -1,0 +1,2 @@
+The lower-left words belong to the two braces of the diagram. Treating them as another margin note would print the same ink twice, so P31 is empty. The handwritten extent is clearer than several compressed words inside the braces. X02 examined the final paragraph, where the strokes did not establish a replacement for the base wording.
+P10 covers the standing word Mag. The adjacent deletion already lies outside the replacement span and is retained there once.

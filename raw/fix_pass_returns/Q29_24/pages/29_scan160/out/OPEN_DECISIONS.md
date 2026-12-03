@@ -1,0 +1,3 @@
+The oblique note crosses the horizontal conditions. Four margin IDs point to the whole page. I used the two physically distinct notes once each, under P30 and P31. At the note's writing angle the apparent inserted D of P06 ends the words par D and carries the closing square bracket of P30. P32 and P33 add no independent note. I inspected the tool's existing P30 and G02 images also at the writing angle, preserving pixel scale and making no additional cut.
+The anchors for P10 refer to the second occurrence of (D) on the line. The first close-up showed On peut. P10_c02 isolates the preposition before un f, which determines the answer.
+The three detached strokes following cf. in P23 are kept in the notation of the supplied reading.

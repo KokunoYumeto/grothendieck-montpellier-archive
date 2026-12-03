@@ -1,0 +1,2 @@
+P23 spans a line break. The end of the upper line contains a short word and comma after the indexed segment. The following line begins a fresh d-word before the inequality. The two close-ups preserve the distinction. The short word remains open.
+The superscript-like mark on scan 101 P22 rises above M. The tiny spot in P18 here lies beside the left foot. The central ring in P12 does not close, but its curved path matches the closed rings in P02 and P05.

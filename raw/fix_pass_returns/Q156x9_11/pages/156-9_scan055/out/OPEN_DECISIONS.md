@@ -1,0 +1,4 @@
+P01 and P02. The large early ovals overlap the lettering of At. The one-stem D in CS11 does not identify these earlier headings. The doubt marks are retained.
+P09. The dot or accent over the cancelled pair aligns with the ending of the running word Considérons, continued over the pair. It is not a prime attached to Phi.
+P16. The bracket outlines differ in weight but are inseparable at their ends. The close-up shows no free comma. The smaller cross in the inline explanatory singleton is left open in case; the first larger singleton and its rho subscript denote the input X. The inserted word starts considerably higher than the body text.
+P16, P18 and P19. The manuscript gives all of Sigma as the domain. The singleton at zero fails the earlier nonzero axiom; the written domain is retained, and the final arrows follow the indicated maps.

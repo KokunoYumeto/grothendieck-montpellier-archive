@@ -1,0 +1,2 @@
+On G04 the cancelled relation has a solid point between its bars. On the standing line of G05 the centre is hollow. The readings distinguish the two pen forms. The small mark above M at the foot of G05 rises separately from the M, whose basic form matches the undecorated M earlier on the same line.
+X01_c01 tests the apparently single rule beneath Cor 1. Two passes are visible, with narrow light gaps, so the existing double underline stands. The barred m following de matches CS09. The backslash in Cor. 3 is a set difference as in CS14.

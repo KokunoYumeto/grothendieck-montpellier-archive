@@ -1,0 +1,2 @@
+All four margin rows point to M01. Three notes instead run sideways along the left edge. I used the page overview and the overlapping group pictures to locate them. P14 and P15 had identical location prompts. I matched the two independently transcribed notes to their identifiers once their anchors were available. Their original close-ups keep their filenames.
+P03 and P05 retain the first reading's doubts where a single examination of the cancellations did not settle the earlier wording. The unclear overwritten letters in P12, P13 and P16 retain localized doubt marks.

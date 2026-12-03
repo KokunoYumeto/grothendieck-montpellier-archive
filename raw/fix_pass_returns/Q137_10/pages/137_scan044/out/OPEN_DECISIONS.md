@@ -1,0 +1,1 @@
+At P13 the vertically written membership sign under b is set with a quarter-turn and the word Ob underneath. Its placement distinguishes the annotation from a subscript on Hom. P17 and P18 share the same line, with the complex at P17 and its condition at P18.

@@ -1,0 +1,5 @@
+P06 et P27. Les deux abréviations portent un t supérieur. La seconde comporte après le i un mouvement de plume supplémentaire et un point bas, visibles sur P27_c01. La première s'achève au i sous le t.
+P21. La traverse indépendante du premier groupe biffé peut appartenir à un pi avec un indice. La comparaison avec le pi du passage récrit ne permet pas de restituer tous les mots supprimés.
+P23. La première tige du dernier mot croise la ligne comme f. Les deux i sont pointés. L'exemple du morphisme fini étale éclaire le sens, sans autoriser à déplacer fini sur la page.
+P29–P30. Les deux lignes de gauche sont obliques. Les gros plans ont aussi été lus tournés d'un quart de tour à leur taille d'origine. Le trait biffant la deuxième ligne est indépendant du trait vertical qui borde le texte.
+Calendrier des sauvegardes. Les consignes prévoient le contrôle final dans le même appel que FEEDBACK.md et réservent les sauvegardes intermédiaires aux tranches de 45 minutes. Le contrôle de l'échéance est placé dans l'appel final afin d'éviter une sauvegarde intermédiaire anticipée.

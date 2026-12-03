@@ -1,0 +1,3 @@
+P01. The cancellation beneath X obscures the exact vertical comparison. The surviving upper row and the isolated y remain standing. I retained the doubt within the cancellation.
+P26. The margin’s corrected letter has an open rounded outline, unlike the straight diagonal in the corrected z signs above. Its descending y stroke runs into the next line. I recorded the doubtful former letter beneath y and kept the left marginal rule.
+The checkpoint paragraph requires 45-minute intervals, and the FEEDBACK instruction explicitly calls for series_checkpoint.py together with finish.py. The work reached its closing step before the first interval. I used the named closing call for the single checkpoint.

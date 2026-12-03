@@ -1,0 +1,3 @@
+P03, P05 and P13 use visibly different forms of P for the same family. The straight stem, angular bowl and left foot of the defining and output symbols differ from the returning oval on the inputs and on the later bifunctor. Their forms are recorded individually.
+P08_c01 landed below the reference. X01_c01 was taken for a possible omitted word at the end of the line and also shows the full reference. The lettered P09 reading groups that word with the following phrase, so it is included there.
+P21 and P25 refer to black ink on an exposed lower sheet. The oblique edge, change of ink and end of the ruling identify the boundary. The black words have been excluded. The pale diagonal note is recorded at P23 beside the pair of marginal rules.

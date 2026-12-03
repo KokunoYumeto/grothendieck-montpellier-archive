@@ -1,0 +1,5 @@
+The interlinear sentence about a begins before the standing c-clause. P08 records it there, P10 records the continuation about c, and P26 adds no duplicate marginal version. Two small traces before the cancelled capital On leave the replacement pronoun uncertain.
+P16 retains the visible layers. The long descender and dot under the freshly drawn braces match the word qui written again immediately to the right.
+At the first C in the opening formula, X01_c01 shows a narrower curve inside the heavy final letter. It does not identify the earlier letter securely enough to change P02, an agreement place. X02_c01 shows an unambiguous c in the final puncture. The unchanged formula is flagged under its close-up identifier.
+The next sheet begins with a new NB. The unfinished relative clause at the end of scan 5 is clarified by its own marginal note.
+The finishing paragraph also mentions a checkpoint in the feedback call, while the timing paragraph permits a checkpoint only at a 45-minute interval. The finishing call tests the elapsed interval before invoking the checkpoint command, so no additional page-end or run-end checkpoint is created early.

@@ -1,0 +1,4 @@
+G01's boundary signs can begin with a small loop extended into the next phi. At the definition the gloss sommets-bord fixes partial. In the first cancelled display the upper return of the second operator also permits delta; the reading remains open there.
+P11 includes the detached equals to the left of s'échangent on the same line in G04. No operands surround it. I retained that mark and the short trailing dash in the NB line of P12 as written.
+At P12 the two stars have two sets of diagonal arms with a horizontal running from one centre through the other. I retained both. The term labels, corrected endpoint letter and the surviving point about biduality agree with that reading.
+The adverb crosses the end of the altered clause in the picture. The P04 span ends before it in the base, so the separate correction in extra.tsv supplies nécessairement once.

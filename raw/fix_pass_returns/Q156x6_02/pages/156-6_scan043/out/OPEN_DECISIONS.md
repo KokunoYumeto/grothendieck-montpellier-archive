@@ -1,0 +1,3 @@
+The body and the diagonal marginal note overlap in the supplied margin band. I followed the oblique baseline through the complete close-up and turned that picture at the same scale.
+In P11 the small sign at the end of the first deleted line lies below Y. I used the standard LaTeX command \textsubscript to preserve its position as a reference sign. The superscript at the start of the continuation is distinct. The longer slant through the membership sign belongs to the cancellations through the adjacent letters.
+In P23 the leader carries the struck word above the line. The script F and its prime stand on the line with partie and de. I placed the insertion around the struck word.

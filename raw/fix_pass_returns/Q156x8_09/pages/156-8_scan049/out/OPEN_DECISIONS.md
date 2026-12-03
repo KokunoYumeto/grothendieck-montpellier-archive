@@ -1,0 +1,6 @@
+P01 retains the thin return of the earlier inclusion inside the heavy intersection arch. All three right-hand subscripts share the old descending j foot and later i. The missing nonemptiness predicate is recorded separately.
+In P20 a barred I and the diagonal of an X share a stroke. Their order uses the quantified domain of the same family immediately below. At P22 the distinctive angular P with the return crossing its stem is written in the same alphabet as on scan 45.
+P24 has both the thin double arrow and the thicker inclusion. The smooth outside arc belongs to the correction. The order-embedding assertion tests this order of the strokes.
+At P26 the two apparent brackets belong to one leader. In P28 the old une survives under the family, so both versions appear locally. The first verb at P27 and the canceled aside at P31 retain local doubts.
+In the last canceled block the inserted restriction on x belongs after the raised x of I in the second sentence. The low ending favors minimum, although minimal is the word required for coverage alone.
+The packet asks for the final scripts in one call and permits checkpoints only at 45-minute intervals. The final checkpoint and finishing command are scheduled together at the first 45-minute mark.

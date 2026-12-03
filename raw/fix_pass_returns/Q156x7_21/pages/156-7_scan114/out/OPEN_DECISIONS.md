@@ -1,0 +1,3 @@
+La première lettre ancienne sous Phi en P09 est un A à traverse. Dans la seconde occurrence, le sommet et la traverse se confondent avec le pied du Phi. J'ai laissé la seconde lettre ouverte indépendamment de la première.
+P03 conserve la position des lettres primées dans l'explication ajoutée. La longue barre sur la rédaction ancienne commence après les deux appartenances initiales. Le premier X et le premier Y servent donc encore la phrase.
+L'indice f de P descend à droite de la lettre de la même manière que dans la notation manuscrite des familles. J'ai conservé l'indice sans développer son nom dans la transcription.

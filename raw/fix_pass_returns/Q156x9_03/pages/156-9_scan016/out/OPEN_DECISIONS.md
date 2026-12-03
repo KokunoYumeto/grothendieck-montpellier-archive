@@ -1,0 +1,2 @@
+P05–P06. The thin insertion leaders dip before the original Si in each case. Their terminal hooks are continuous with the rule, so they supply no separate commas. The oblique cancellation covers both layers.
+P08 and P10. Flat u followed by two pointed p-descenders is visible inside supposons (P03_c01). The operators on this page and on scan 12 P03 repeat that sequence. Under the packet’s cross-page comparison rule I reconciled the one earlier open operator from its saved close-up, without repeating the blind pass.

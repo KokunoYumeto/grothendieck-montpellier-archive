@@ -1,0 +1,6 @@
+P02. The light R has a preserved bowl and leg. The darker upright and horizontal top coincide with Γ elsewhere in the torsor descriptions. I transcribed the overwritten R and its replacement.
+P04 and extra row 2. The cancellation ends before the two-tier sign. Its lower stroke is wavy and its straight stroke is above. I used the barred roman m for the abbreviation of même.
+P05. The upper arrow has the left bar of a mapsto and a separate lower shaft. I used the standard TeX combination \mathrel{\mapstochar\Rightarrow} for this compound arrow. The next arrow has a single shaft.
+P13. The full comparison of the two dual formulas suggests an index 2, but the parenthesis immediately follows the bowl in X01_c02. I retained that omission and flagged its consequence.
+P28. The horizontal cancellation lines sweep across the sloping earlier writing. I retained the original local doubts wherever the close-up leaves the underlying words unresolved.
+P30–P31. Both anonymous rows pointed to page.jpg. Before the alternatives were revealed, the lower-left diagram was cut as P30_c01 and the upper-right fork as P31_c01. The lettered rows enumerate them in reverse. Each decision names the close-up of its own diagram.

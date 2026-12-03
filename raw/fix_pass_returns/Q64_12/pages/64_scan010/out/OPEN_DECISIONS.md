@@ -1,0 +1,5 @@
+P01. The crossed opening still contains a straight stroke above a low m after un. I used the same barred m as on scan 9. The cancellation has its own diagonal across the word.
+P17 and P19 of also.tsv. The first close-up exposes a cancelled V below the replacement F; the second exposes a separate dark group after the equivalence. There is enough ink to count the latter as one unread group, but not to identify a letter or assert a striking.
+P18. The first cancelled word lies above via. The second follows via on its own line. I used the decision row for the first and extra row 3 for the second to preserve their order.
+P28, P34, P35, P37 and P38. The raised cross recurs alongside low ab. I retained both, including P35 where the ambient group is mathematically wrong.
+P41–P42. The oblique note, its cancelled NB, and the shorter commutator comment share the same area. Both were inspected as saved and turned upright without changing scale. P42_c01 shows the NB belonging to P41, while P41_c03 shows P42's commutator. I set each once and restricted uncertainty to obscured words and factors.

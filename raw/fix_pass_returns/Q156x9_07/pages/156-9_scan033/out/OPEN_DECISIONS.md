@@ -1,0 +1,4 @@
+P07 has two distinct left-facing angles and an additional vertical connecting the sides of the first. The separate lower bar of a clear $\trianglelefteq$ on this page is absent. The triangle is therefore offered without adding a lower bar.
+At P08, P09, P11, P13, P15, P19 and P21, $\gtrless$ transcribes the two opposed angles. The pen overlaps them to produce a small central diamond. At each occurrence both corners and both crossings were compared.
+P15 preserves the uncertainty in the alphabet of the primed M. P28 distinguishes the final ring between uprights from a possible earlier form underneath it. P30 coincides with the existing slanting marginal note and is transcribed once.
+The possible extra at « préfigure » was checked against its close-up. No second ascender or other clear stroke warrants changing the word.

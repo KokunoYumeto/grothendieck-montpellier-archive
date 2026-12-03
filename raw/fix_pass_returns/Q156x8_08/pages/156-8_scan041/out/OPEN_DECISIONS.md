@@ -1,0 +1,1 @@
+At P12 the E and both diagonals occupy the same space. The surviving prime belongs after the replacement. The induced map at the foot of the page settles the order of the two letters. The terminal curl after Figél at P01 has no counterpart in the underlined occurrence at P03, so that ending stays open.

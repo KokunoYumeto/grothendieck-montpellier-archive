@@ -1,0 +1,5 @@
+P04. The first atelier name shows the horizontal arms of F behind A; later occurrences of Atspat have the usual angled A without these arms.
+P12. The line over the small crossed words is continuous with the insertion guide. The crossed words remain doubtful; the new definition and its subscript are clear.
+P13. The tall leader by the inserted hom d'ateliers belongs to Posons on the line above. The letter following d' starts low; the two rules are distinct.
+P14 and P17. In both formulas the input is written with a large X and the parenthesized argument with a smaller x. The equivalence uses the same variable in sense. Neither occurrence in the equivalence has the distinct accent of Dép in the definition.
+Run checkpoint. The feedback paragraph mentions the checkpoint command at finishing, while the checkpoint rule explicitly restricts checkpoint ZIPs to 45-minute intervals. The run is finishing before its first interval. The timed rule governs checkpoints; FEEDBACK.md and finish.py are handled together as requested.

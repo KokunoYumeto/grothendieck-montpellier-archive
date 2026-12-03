@@ -1,0 +1,1 @@
+P01 covers only aussi. I restored the product index in an extra row so the page contains just one product. The dark group at the end of the first line shares P02 with automatique on the following line. The available picture does not resolve its letters. In P12 and P23 I rotated the membership symbol to open downward, towards the category written below.

@@ -1,0 +1,5 @@
+P13 lies to the left of the supplied G03 picture. The first word on the next line was located and enlarged using page.jpg.
+The degree-k wedge in P20 has a very faint left leg. The other wedge and the direct-summand argument identify it. At P22 the small letter has a detached dot and lacks the arms of k. The different written exponent is retained and flagged.
+P17 contains writing on three levels. The free-module formula and the references to the corollaries have separate leaders. Uncertain fragments under cancellations are marked within their own groups. The low fork after the first L differs from the plain point following the primed L.
+In the last reduction the sign after donc consists of a short upper bar over a hooked lower stroke. It is rendered as a barred m, the shorthand for même. The three letters OPS remain unexpanded in the transcription.
+The start-to-finish instructions call for a checkpoint only at 45-minute intervals, while the feedback paragraph mentions the checkpoint command in the finishing call. The finishing call tests the elapsed interval before invoking the checkpoint command, preserving the stated schedule.

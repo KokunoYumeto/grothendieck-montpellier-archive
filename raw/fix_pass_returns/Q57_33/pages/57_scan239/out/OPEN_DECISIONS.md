@@ -1,0 +1,3 @@
+The margin rows supply no location besides page.jpg until the lettered readings appear. The four physical groups were enlarged in their spatial order. For P27 both first cuts belong together, P29_c01 shows the three objects for P28, and P30_c02 shows the unfinished formula for P29. The decision rows identify the saved close-up of each actual mark. Cutting the same strokes a second time would exceed the page allowance.
+P03. Two horizontal bars survive; the lower bar has been darkened over an arrowhead. I used the equality in the standing formula and described the earlier tip in the decision.
+P29. I kept the unmatched opening parenthesis in the cancelled fragment, since the cancellation ends just beyond it and there is no written argument.

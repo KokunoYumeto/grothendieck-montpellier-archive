@@ -1,0 +1,3 @@
+The written multidegree in the divided-power label has a final small n, while the matching tuple in the earlier formula ends in r. The short shoulder in X03_c01 and the trailing stroke in P21_c01 differ. The unusual index is retained and flagged.
+The parenthesis at the transition to the final unfinished sentence stands after définir, not before On. The replacement at P31 accounts for the cancelled word, and P32 supplies the opening curve in its observed position.
+The initial part of the qualifier interlined above stricts and some words inside its parenthesis are overlaid or flattened. Their doubtful forms are retained. The final si runs into the next page, outside this packet.

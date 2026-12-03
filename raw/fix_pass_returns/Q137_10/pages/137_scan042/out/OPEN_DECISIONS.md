@@ -1,0 +1,1 @@
+The formula bands combine standing diagrams with heavily cancelled former labels. I kept doubt marks local to the obscured letters. The marginal description occurs beside the diagram and is transcribed once in its own row. I kept the drawn directions of the two horizontal arrows even where they disagree.

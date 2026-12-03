@@ -1,0 +1,3 @@
+The author gives the symmetry the pair subscript X,Y in its name and tensor-product subscripts in the composite. The latter have crossed circles visible in G03. The ink is preserved in both places.
+The small addition after il is certain, but the few compressed strokes do not distinguish its letters. In the extra row illegible records the one inserted word without introducing an alternative spelling.
+At the two degree-zero objects, a darker gamma with a raised zero overlays P with a lower zero. The deletion macro records the superseded form. No separate crossing stroke is implied. X03 and X04 were the first close-ups of these two changed mathematical places, under the packet's mathematical exception.

@@ -1,0 +1,5 @@
+P02 says trois before ss-groupes de Sylow. Read as a count, it fails. The construction singles out the subgroups for the prime 3, of which there are four. I retained the word as written and flagged the count.
+The margin locations for P39 and P41 direct the reader to the block beside d). The order and contents of the four blocks on page.jpg assign translations to b), rotations to c), réflexions to d), and rotations-faces to e). I cut the full corresponding notes on page.jpg.
+At P28 the repeated p-strokes at the beginning of paires merge. Only one ending ires is present. The short word below the raised en is the cancelled par. The 3 stands between en and paires.
+The quantifier at X01_c01 shares the crossed uprights and low exit of tte on scan 4. In X02_c01 the first orientation argument has a reinforced upright and a left hook. The strokes support the J already in the text. The following I has two distinct serifs.
+The checkpoint script writes a new archive on every invocation. For the finishing call I applied the explicit 45-minute interval to checkpoints and used finish.py for the final archive.

@@ -1,0 +1,3 @@
+Les pointillés sous « catégorie fibrée » et « sous-objets de X » rétablissent le texte de la ligne. Les ratures des expressions ajoutées au-dessus sont conservées séparément.
+La note « et pour laquelle tout objet… » et le renvoi inférieur gauche décrivent un seul passage. Il est lu à P70 et transcrit une fois à P62, où le renvoi l'attache à « topologie ».
+Après « il sera », les deux traits de P25_c01 pourraient abréger « même ». Le trait inférieur ne montre pas de jambage distinct. La coupe supplémentaire X01 atteint le bord du signe, et l’ensemble des traits ne justifie pas une correction supplémentaire.

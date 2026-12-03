@@ -1,0 +1,3 @@
+P07–P10. Two drafts run almost along the same baseline. The lower words trail beneath the new sentence and across its right-hand addition. I recorded the lower words where the packet locates them and retained doubts where the strokes coincide.
+P09, P11 and P18. The lightly written cupped points have a descending right limb. The unprimed point before them is much more heavily retraced. Its shape does not justify changing its name to y.
+P30/P32. A single sloping, cancelled prose note and a separate group-quotient map are visible. P31 already transcribes the map. The alternative at P32 would print it twice.

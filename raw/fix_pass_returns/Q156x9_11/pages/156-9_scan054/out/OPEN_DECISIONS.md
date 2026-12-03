@@ -1,0 +1,3 @@
+P05. The locator repeats “La relation” from successive clauses. The first look found the triangle in item 1. The lettered readings and the printed right-hand anchor locate this row at the circle above the first chevron in item 2, checked on P05_c02. The blind row records the original observation.
+P10. The raised tick of the replacement survives beside the covered psi, and the argument was cancelled separately. Their relative positions are kept in the transcription.
+P24 and P28. The character at P24 closes a triangular loop on the left. Both the large X of P27 and the narrow second cross at P28 have open left arms. The transcription preserves the difference.

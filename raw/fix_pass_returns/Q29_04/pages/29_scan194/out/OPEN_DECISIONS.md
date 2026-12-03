@@ -1,0 +1,2 @@
+Les diagonales annulent les deux paragraphes. La rature horizontale de la dernière ligne est une intervention locale distincte. L'équivalence proposée est transcrite et son défaut de surjectivité est consigné séparément.
+La première abréviation de « sous-objet » comporte deux petits s disjoints avant le tiret. La seconde a un segment médian plus long, et donne « sous-objet ». La dernière flexion après « deux » est contractée; le pluriel est donné par l'accord.

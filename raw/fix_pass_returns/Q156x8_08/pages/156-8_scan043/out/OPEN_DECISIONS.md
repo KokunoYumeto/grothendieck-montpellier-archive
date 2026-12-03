@@ -1,0 +1,1 @@
+P12 has two dark waves over the Ys, heavier and more irregular than the simple tilde over the index X below. A cancelled tilde and a tiny written word both fit. Both overmarks remain explicit. The short struck group under the union index stays in the base position. P16 and P18 share the same interline; its continuous leader places it after (ii bis).

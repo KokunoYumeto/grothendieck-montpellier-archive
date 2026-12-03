@@ -1,0 +1,3 @@
+The leader under \(X\longrightarrow X_i\) could be mistaken for an insertion of the words beneath it. Its left end points between the comma after \(M\) and « définisse ». I moved the mapping and its comma there. Extra row X01 includes the math delimiters around agreed place P14 so the move leaves no empty formula.
+At P23 the centre mark is much smaller than the open ring in the corresponding relation on the X's. The image does not settle whether the pen closed a loop. The relation in context favours a circle.
+The packet gives a 45-minute checkpoint interval and separately names a checkpoint in the finishing call. I treat that named call as the required final checkpoint and use the elapsed-time rule for intermediate checkpoints.

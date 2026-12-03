@@ -1,0 +1,6 @@
+P01. The first two group initials each show a brown D with a darker V over it. Only the initial was overwritten; I kept each common subscript, S or A, once. Both tables start directly with image inverse de.
+P04 and P12. Each D has actual dark ink at its upper right. G02 has two dark angular knots and a shorter third wedge. P12 has an extra return stroke. A star is compatible with the three nonidentity fibers, while the sentence at P12 counts the identity and favors cancellation. I kept the marks local and open.
+P07 of also.tsv. The left ends of the two bars touch, prompting comparison with inclusion. X01_c01 shows each bar projecting left of that contact. Equality agrees with the parallel formula for D and is retained.
+P18–P19. The insertion leader meets the right of the original 4. I retained the digit, inserted the partition into two pairs just after it, and recorded the interlinear phrase once.
+P24. The visible S matches the vertex-set S on this page. The two-element set suggested by the mathematics is C. I kept the letter and recorded the discrepancy.
+P25–P26. The long note contains two consecutive paragraphs; the short brace alongside the first connects it to b) and c). The typeset right brace records that link. The isolated 4 before the final list is a separate marginal mark on G06. P26_c03 shows its crosspiece and foot.
