@@ -1,0 +1,5 @@
+The sign following formule closely matches the tag at the left of the box on scan 436. At this occurrence the right stroke turns back inwards. I recorded a possible parenthesized a first, and the continuous word shape cas second; the strokes do not support bis.
+The small isolated loop above the left of the insertion in P04 has no leader of its own. Its affiliation is unclear. I recorded its position without expanding it into another word.
+In P13 the mark before the last point is continuous. The ellipsis is a possible reading of the gesture; a compressed unreadable word is also possible.
+In P10 I kept the written index s. The finite example in MATH.md tests the interpretation as a comma category over S; an implicit f on the index gives the intended expression over T.
+The closing instructions name the checkpoint command alongside finish.py, while the timed checkpoint rule permits a checkpoint only at 45 minutes. I apply the time condition to the checkpoint command in the finishing call, so that an early finish creates only the final ZIP.

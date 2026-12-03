@@ -1,0 +1,2 @@
+The right-hand three-line note begins beside a vertical stroke. One gray diagonal crosses its upper words and another continues the cancellation of item 1 into its left edge. I treated the note as part of that cancelled item and retained its separate marginal position.
+The outline has a sequence of revised numbers. I retained the earlier digits individually where their own strokes survive and kept doubts where a loop is shared with the new digit or its circle. The unassigned letters in the heading remain open where a longer mathematical expression might have identified them.

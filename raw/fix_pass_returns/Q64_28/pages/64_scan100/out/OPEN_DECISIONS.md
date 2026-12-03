@@ -1,0 +1,3 @@
+For the second reference after (75), the close-up has a short downstroke with a curved entry. Its lower part does not establish a 2, although (72) is the homogeneity formula used in (77). The numerical reading remains open.
+The low dot in the membership assertion before (78) has no separate stem. It is rendered with the standard subscript \cdot. The scalar coordinates in (78) each have a full i. The two forms are kept distinct.
+The finishing instructions require both scripts in the feedback call and limit checkpoint creation to 45-minute intervals. The checkpoint script writes a ZIP on every invocation, so the final call is scheduled for the first 45-minute checkpoint.

@@ -1,0 +1,2 @@
+The locator calls P13 an absent note. The page picture and the matching stretch of the base both contain it. I retained one note at that location and used its slant to distinguish it from the NB heading. The underlying word at the start of its second line remains uncertain.
+The two-dot form after usage resembles a colon in isolation. Its shape recurs for à before faire in the same line and before la forme on G02. I preserved that preposition and recorded the French construction in flags.tsv.

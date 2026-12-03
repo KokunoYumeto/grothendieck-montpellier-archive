@@ -1,0 +1,5 @@
+P04. The raised tick after the underlined word has a slight foot. A prime and a small 1 remain possible. The cancelled parenthesized marking before 4 is independent of this tick.
+P05. The two l ascenders and the b before the ending are visible between passes of the cancellation. This leaves « plausible » readable inside the parentheses.
+P08. The large left head and the right terminal darkening differ in shape. The raised tips at the right ends of arrows on scan 216 have no competing left arrowhead. The smaller terminal here cannot be distinguished securely from retracing.
+P13. Scan 215 has the same initial oval, pointed s and central downstroke. On scan 217 the triangular upper bowl of the p is more open. Both phrases read OPS, consistent with « on peut supposer » before specifying the representative.
+P17 and P18. Although the locator labels these as omissions, the base contains two margin slots. P17 is the oblique note at the left of the cases. P18 is the block of three lines to the right. Both are struck. The full left close-up was also displayed turned at unchanged scale to follow its lines.

@@ -1,0 +1,2 @@
+The oblique notes extend beyond the margin pictures. I followed them on the adjoining group pictures and turned the supplied pictures in memory without rescaling. The compact left-facing head and separate right hook in the lower note allow two readings of its implication.
+The leader of « couvrants » moves it across several words. One extra row gives its old and new position together. The wording and underline travel with the insertion. The reference cf p.25 stands outside the rule enclosing the note on part c, so the two marginal entries are set separately.

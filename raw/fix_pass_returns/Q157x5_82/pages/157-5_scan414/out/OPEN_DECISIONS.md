@@ -1,0 +1,4 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q157x5_82 — Q157x5_82_157-5_414
+P26. Both left endpoints have long return strokes. Both right endpoints also turn back, as in the single arrow on the same page. Its two labels have the same rightward type, deciding the orientation. The short line above τ′ can belong to the prose hyphen or to the transition, so the two readings remain in the formula.
+The first word, fait, completes the sentence begun on scan 413. The recorded decision for that article was updated using the original close-up. The independent reading in seen.tsv remains as first observed.
+Timing. The finishing instructions request the series checkpoint and the final ZIP in one call. The checkpoint rule permits a save only at 45 minutes. Both archives will therefore be written in that call at the first scheduled checkpoint.

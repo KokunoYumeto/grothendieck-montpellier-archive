@@ -1,0 +1,2 @@
+P03. Two star-shaped patches stand at the first restriction on the right. One touches the end of the overwritten W-shaped letter. It may belong to a prior starred w. The surviving w has its own separate star.
+P13. The ink underlines localisation from c through the final n. The script fixes the surrounding single-word underline outside the editable place, with a nonunique opening on its line. I kept its word-level markup and recorded the precise endpoints in the observation and answer.

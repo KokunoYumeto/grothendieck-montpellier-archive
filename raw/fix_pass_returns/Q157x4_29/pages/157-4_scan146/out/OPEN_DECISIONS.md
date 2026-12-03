@@ -1,0 +1,1 @@
+In P12 the sign below the brace has a wavy stroke on the left and a straight stroke on the right. Two straight bars would omit the wave, and a lone vertical wave would omit the straight stroke. I used \rotatebox[origin=c]{90}{$\simeq$} to reproduce the relation's orientation.

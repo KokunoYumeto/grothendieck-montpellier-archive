@@ -1,0 +1,2 @@
+(23) : la flèche vers le dernier 1 est presque sans tête. L'alignement vertical et la suite exacte déterminent sa direction. Les deux traits des diagonales qui identifient les copies des noyaux sont conservés par des flèches doubles. « cart » se lit dans le carré, sans chiffre ni parenthèse.
+P03 : le début de la parenthèse et le signe d'isomorphisme sont repassés. La trace épaisse ne délimite pas un « de » rayé distinct.

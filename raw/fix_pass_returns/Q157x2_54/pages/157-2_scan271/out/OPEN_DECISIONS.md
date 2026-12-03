@@ -1,0 +1,2 @@
+P10. A small ochre fleck lies between the diagram rows. Its diffuse tail and vertical offset differ from the black arrows and dots on either baseline, so the corresponding diagram cell is empty.
+P02 and P11. Each second crop concerns a different, uncancelled detail, the next-line verb and the inserted words non seulement respectively. At X01 the abbreviation and the repeated conjunction are both visible. I use the same barred m as on scan 270 and retain the duplication.

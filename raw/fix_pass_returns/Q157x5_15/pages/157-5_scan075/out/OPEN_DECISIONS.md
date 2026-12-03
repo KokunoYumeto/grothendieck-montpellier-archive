@@ -1,0 +1,2 @@
+P07. The arrow crosses a short descending hook in the middle of its shaft. The hook resembles the comma in a list of the two categories, consistent with the struck wording immediately after it. I read the revised arrow as \(\to\). Its left endpoint carries no mapsto bar.
+P14. The first enlargement settled the left index. A second enlargement of the argument after the alternatives were revealed shows a separate dotted i in \(C(ui)\). I revised the provisional reading and flagged the mismatch with the domain of v.

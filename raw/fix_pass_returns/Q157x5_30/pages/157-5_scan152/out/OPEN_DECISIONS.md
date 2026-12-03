@@ -1,0 +1,3 @@
+P06 and P07 divide a cancelled sentence at a manuscript line break. The visible beginning of assertion in P06 and its continuation in P07 are kept on their respective sides of the later insertion.
+At P11 the old letter has a surviving shaft and bars. At P12 the heavier hatching hides the bars. At P13 the new order is clear even where the old second argument is obscured.
+P16 crosses the boundary of the supplied margin picture and runs diagonally into the main writing. I used the packet's close-ups of its ends and centre, and turned those same pictures and the overlapping bands to the writing angle at their original pixel scale. The leader below petites joins the line about preservation of limits. The short group after est remains doubtful.

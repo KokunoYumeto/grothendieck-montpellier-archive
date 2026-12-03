@@ -1,0 +1,2 @@
+P34. The supplied margin block ends midway through the note. A crop from page.jpg includes the underlined endpoint words. Viewed with the two lines horizontal, the intervening de is visibly part of the differently inclined main-text de X. I retain the missing du before chemin and the lower-case terminal label, with the intended endpoint recorded separately.
+P03 and P12 both end in rightward arrowheads. The first head is solid and triangular, the second is only a downward barb; P02 has two t strokes enclosing a separate low trace.

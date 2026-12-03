@@ -1,0 +1,3 @@
+# Open decisions
+
+The first crossed group near the bottom can be assigned either to the marginal sentence after est or to the slice on the preceding line. Its height and position against the main I′ match the crossed group against the second I′. I assigned each crossing to its own slice. For the main-line extra I used an illegible cancelled sign, since no new doubt mark may be introduced in an extra row. The possible letters at both sites are the same. The two vertical strokes beside NB mark the margin of the note. G02 also repeats the reference to proposition 1 on page 45 and supplies the comparison recorded on scan 65.

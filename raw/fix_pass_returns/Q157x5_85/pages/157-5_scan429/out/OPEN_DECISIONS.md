@@ -1,0 +1,5 @@
+P13 and P21. When the saved G02 and its three margin close-ups are turned to the writing angle, the diagonal stroke through the body I falls along the marginal arrow after Ind_pi(C,N). There is one I with a single alpha index. The turned views kept the scale of the original images and did not add a cut.
+P21. The places list describes a missing note, while the base already includes one version of this same marginal paragraph. The decision gives one complete transcription of it.
+P03. The final curly mark follows an independently closed parenthesis. The transcription retains the literal brace and flags its unmatched opening.
+P17. The inserted qualifier spans 719 scan pixels in a 700-pixel close-up. The ending remains open on that strip and G03. A further close-up of this place would exceed the page allowance.
+Series timing. The final-call instruction names the checkpoint script, which always writes an archive. Since the first 45-minute interval has not elapsed and the packet expressly limits checkpoint saves to those intervals, the final call tests the interval before invoking the checkpoint writer.

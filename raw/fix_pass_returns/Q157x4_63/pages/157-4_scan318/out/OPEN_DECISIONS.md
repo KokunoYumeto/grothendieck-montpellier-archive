@@ -1,0 +1,3 @@
+The first word continues «par un argument formel bien» on scan 317. The one trailing curved punctuation mark is represented by the punctuation already present in the base.
+The ring after q lies inside the factor's own bracket and recurs low beside q in the preceding equality. The same index is used in both places. The visibly open zero beneath W in this display differs from the solid dot after W in the prose and the crossed star in the list.
+The feedback instruction mentions a checkpoint alongside finishing. The timing rule allows checkpoints only at 45-minute intervals. The finishing call will run the checkpoint script only if the interval is due, and will run finish.py with the feedback in either case.

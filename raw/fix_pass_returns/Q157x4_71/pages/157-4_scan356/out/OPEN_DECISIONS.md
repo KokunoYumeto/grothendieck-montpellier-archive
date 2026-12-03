@@ -1,0 +1,1 @@
+P09 ends with the incomplete hypothesis « que W soit ». I compared the start above the cancelled Alors in P09_c01 with the endpoint in X02_c01. Its three surviving letter groups support soit. I kept the unfinished text and flagged it. In P01 the wide view shows the two cramped lines together; the abbreviation at the right was read on G01.

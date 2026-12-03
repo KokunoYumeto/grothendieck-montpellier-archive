@@ -1,0 +1,4 @@
+The single listed place covers the typed page. The oblique cancellation passes through the entire block, independently of the shorter horizontal deletions. The existing outer deletion is kept.
+In the handwritten insertion T carries a small round subscript. Its shape alone permits o or 0. The typed T₀ and the description of T lifting the special-fibre torus favour 0. The locator joins all five A superscripts, but each has the offset stems of a natural sign.
+The first black stroke through the type begins at the e of une. The remaining un therefore belongs to schéma. After the handwritten tel que A the old typed continuation is still visible. The text retains the unfinished join and the single closing parenthesis after 7.1.1.
+The dots and original characters under the earliest typewriter cancellations cannot be separated securely. Their existing doubt marks remain.

@@ -1,0 +1,5 @@
+In (40) the cube and hatched octahedron are standing ink. The packet's two geometric figures are retained beside their respective column text. The dark earlier symbol at the first heading and part of the wording beside the lower figure remain uncertain.
+In (41) the independent bracket beneath omega has upturned ends and no text below it. The packet's underbrace convention records its extent. A different, inked label belongs below the similar stroke in (44).
+The vertical wavy and straight strokes in (42) are rendered as a rotated comparison sign with \rotatebox. The note about the sum is attached to the horizontal arrow.
+P07 carries the Delta-plus inserted into the sentence. P11 carries the right-hand determinant note and P10 the short left-hand note. The three-sided rule around the determinant identity is set as an array with side and bottom rules.
+The single open C in this table and the orientation notation or support the favoured readings of the darker note on scan 35. The marginal mu on this page is bare before the separately underlined omega.

@@ -1,0 +1,4 @@
+P01 keeps the separate opening curve. The expected closing parenthesis after the equivalence has no independent stroke.
+At P04, P05 and P07 the bottoms of hot and mult align. In P10 and P14 the parenthesized hot sits above the operator. The two placements are transcribed separately.
+The two large signs in the left margin share the curved top and basal sweep of scan 209 P24. The listed P28 keeps both 2 and Z. The agreed P29 has Z, which its strokes permit. The rule for extras calls for a plain discrepancy before changing an agreed place.
+For P22 and P30 I viewed the entire supplied marginal picture and its full close-ups turned to the writing angle at their original pixel scale. A level view alone interleaves parts of two sentences. Slanted and horizontal letters still share ink at the end of the note. The uncertainty marks are limited to those readings and the flattened ending after l’.

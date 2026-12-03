@@ -1,0 +1,1 @@
+P05 and P06 use the packet’s deleted-letter notation for readable overwritten indices, as on scan 55. The ink shows superposition. P03 has two close-ups because it is a three-line insertion. The apparent diagonal crossing the disputed word descends from the y of « symétrique » above. At P01 a point over 2 is clear, but its status as a diacritic is unresolved.

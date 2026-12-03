@@ -1,0 +1,2 @@
+The three separate hooks between the two inequalities on G05 give sss. This supplied the later comparator for scan 346 P13. Its three joined strokes end with the same hook.
+The packet calls for the checkpoint script in the finishing call and also restricts checkpoint ZIPs to 45-minute intervals. The script always saves a ZIP when invoked. The finishing call therefore tests elapsed time before invoking it, to preserve the stated checkpoint schedule.

@@ -1,0 +1,1 @@
+The slanted note crosses the boundary between M01 and G02. I read both supplied pictures at native scale and turned their views to follow the same lines. X01 checks the second occurrence of the high mark against P18. It supports the existing reading 4 and requires no extra change.

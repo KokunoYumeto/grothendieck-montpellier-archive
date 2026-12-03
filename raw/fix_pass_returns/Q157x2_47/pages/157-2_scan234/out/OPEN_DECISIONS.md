@@ -1,0 +1,1 @@
+P08. The text names two inclusions, but an additional diagonal shaft has its own tip and no object name. The diagram retains the unlabelled branch. At P23 the final low sign has two open cups. The comparison with the angular W on the line above is recorded without identifying the two categories by assumption.

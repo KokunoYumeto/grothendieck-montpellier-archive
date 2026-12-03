@@ -1,0 +1,2 @@
+P06 and P13. The last arrow of (2.1.8.2) visibly ends at zero. The circled group in the left margin has no leader to that arrow. The displayed two-term complex is a flat resolution with its augmentation implicit, so the zero and the marginal group keep their respective positions.
+P11. The formula letters show retracing. No earlier pair of letters can be isolated reliably in those strokes. The overwritten prefix of the equation number can be read separately.

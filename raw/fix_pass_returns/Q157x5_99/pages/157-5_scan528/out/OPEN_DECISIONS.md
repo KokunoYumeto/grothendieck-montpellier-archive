@@ -1,0 +1,1 @@
+The place labeled as a doubtful French word at P07 contains a parenthesized indexed family followed by est. I replaced the entire doubtful word with the mathematical notation visible on its own crop. The right edge of P24's first crop cuts the lower return short. The second crop reaches the paper edge and shows its extent.

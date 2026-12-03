@@ -1,0 +1,2 @@
+In (5.14) the open-downward stroke between barred R and the product is the vertically arranged inclusion sign. The base's stacked cap notation preserves its shape and position.
+The first B in the condition overlaps a triangular A. Both letter shapes are present. The parallel condition and the domains distinguish their order. The subscript s beside Cl agrees in shape with the separate prescript on R in the next line and on scan 217.

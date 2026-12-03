@@ -1,0 +1,4 @@
+The overwritten folio admits both 5 and 4. The heavy angled 4 and the cancellation of “pas de page 4” support recording the previous 5 and its replacement.
+The short stroke between fibre categories has a blunted right end. Its reading as an arrow is inferred from the functor explicitly named on the same line. By contrast P11 has a distinct upright barb.
+I turned the saved marginal picture for reading, at its existing scale. The terminal curve of the word above faible matches the better-spaced directe before forte in P15.
+The finishing paragraph mentions the checkpoint script in the final call. The checkpoint rule restricts saves to 45-minute intervals and the script creates a ZIP whenever invoked. I use the elapsed-time condition in the final call and reserve the terminal archive for finish.py.

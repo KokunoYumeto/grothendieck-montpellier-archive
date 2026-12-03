@@ -1,0 +1,3 @@
+(6.2.3). The square is identified in the text with the pushout (6.2.1). On scan 118 the prefix co has a separate rounded letter before cart. Here the corresponding area is thickened and shorter. The transcription retains the reading cart first on shape, and cocart as the reading required by the construction. The partly hatched middle index and the dotted stroke at the last node remain localized doubts.
+
+The feedback step names series_checkpoint.py and finish.py in the same finishing call, while checkpoints are restricted to the 45-minute boundaries. The finishing call uses the first such boundary, timed from the initial page work.

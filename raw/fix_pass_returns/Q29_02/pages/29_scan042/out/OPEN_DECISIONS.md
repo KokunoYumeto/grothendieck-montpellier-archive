@@ -1,0 +1,3 @@
+The gray strokes of the oversized drawing pass continuously across text, arrows and blank paper. The separate figure already records those strokes. Local deletions require a stroke confined to the writing in question. This distinguishes P02–P05 from the short ink cancellation at P09.
+The drawing’s lettering has a tall barred A after M, a dotted i and an arched n. The transcription preserves the change in letter form.
+P07 and P08 bound different exponents. At P07 the compact first exponent has a pinched loop, unlike the wider alpha at P08. Both share the rising right arm and pair with the same coefficient index.

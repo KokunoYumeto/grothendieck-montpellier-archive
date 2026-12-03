@@ -1,0 +1,1 @@
+P08 has a downward tail as well as a two-loop 8. The successive labels and the distinct 9 in (4.9) settle the standing digit. The tail alone does not identify a previous numeral. In P16 the struck opening cluster has the position of « et » in the insertion below, but only the following primed c and final D can be read separately.

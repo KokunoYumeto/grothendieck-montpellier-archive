@@ -1,0 +1,3 @@
+P12. The comparison close-up of the parenthesis (=S_pi) confirmed a plain S. This photograph was first saved under X01 in error. It is now P12_c01.jpg, with the original scan box 240,1190,440,1317. The log retains the original event. X01_c01.jpg in the finished page is the close-up of the changed word after « au », box 386,1867,476,1923. Both cuts count toward the recorded total.
+P22. The comma is already supplied by the surrounding text. The high mark beside the descending q has its own doubt mark.
+P23. The two-line abbreviation has the same body as the singular barred m and an additional rightward s-turn. The plural is written with an s after the barred m.

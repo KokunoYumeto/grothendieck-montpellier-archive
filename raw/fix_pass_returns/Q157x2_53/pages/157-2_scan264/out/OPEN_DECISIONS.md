@@ -1,0 +1,3 @@
+La note oblique croise les lettres du texte principal. Les mêmes images ont été orientées suivant l’écriture, à leur échelle enregistrée et sans nouvelle découpe. La lecture « dans la » donne une phrase complète. La rencontre avec le grand I laisse incertaine une biffure de « dans ».
+La sous-écriture au début d’« extrémités » fournit une hampe seulement. Une amorce de « bouts » serait plausible, mais seul son b possible est transcrit.
+Dans la proposition biffée, les lettres du petit groupe raturé après « standard » restent incertaines. La prime du couple et le Θ transversal restent distincts des grandes diagonales.

@@ -1,0 +1,3 @@
+The second margin note runs obliquely into the main writing. I followed its baselines on the original M01 and M02 pictures and on the two P17 close-ups, also viewed turned at native scale. The intersecting word cofinal(e) belongs to the main line. I kept the square bracket on the marginal afterthought because both ends have their own strokes.
+
+The repeated equation on scan 518 supplied a clearer comparison for the label in the cancelled draft. At native scale both labels have two dark strokes projecting across a join. On 517 the right-hand exit curls up, making the group resemble w. I revised P01 to (**) after comparing the two pictures and regenerated the page.

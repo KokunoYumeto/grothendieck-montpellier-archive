@@ -1,0 +1,2 @@
+P18. The isolated spot before the closing parenthesis in the left vertex is visible on P18_c01. Its mathematical function is unspecified, so it is transcribed as the visible point. The canceled diagram label remains doubtful under the packet's one-look rule.
+The page reference after i,j looked crossed in G03. On X01_c01 the apparent cross-stroke follows the letters of “page” into the exit of g. There is no independent line of cancellation, so the reference stands and no extra row is entered.

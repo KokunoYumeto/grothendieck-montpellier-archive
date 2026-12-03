@@ -1,2 +1,4 @@
 P05 and P14 extend across a line break. The initial observations cover the visible anchors; after the readings were released, the continuations were checked in P05_c02 and P14_c02–c03 against G02 and G04. The first observations are retained. The strokes under the two cancellations that remain ambiguous are left doubtful.
 P16 has a separate short dash before topos. The first group can be read pro; there is no securely identifiable first t for proto. Both possible expansions are retained in that order.
+
+Cross-page comparison requested in the packet, made on scan 244. The small eye at the base of t in P16_c01 corresponds to the second a in the much clearer para of 244 P08_c01. This favours paratopos over the earlier provisional pro-topos; the considerably flatter middle still permits the latter. The blind seen.tsv entry is retained.

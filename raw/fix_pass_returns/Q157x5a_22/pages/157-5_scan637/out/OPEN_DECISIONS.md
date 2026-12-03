@@ -1,0 +1,6 @@
+The page carries text in several directions. I turned the supplied pictures in memory at their existing scale to follow each line across the upright text. No additional pieces of the scan were cut for these views.
+P03. Only the line following les limites stays straight through the letters. I retained the two standing words and kept the doubt on the cancelled word.
+P17–P18. Several digits are retraced. The strokes do not separate the superseded digits. I give the legible final tags in sequence with 2.6.1.
+P19. The place lies inside an existing whole-word underline. The second extra row removes its command while preserving its grouping, so that P19 can set exactly the visible part.
+P22. The comma at the next letter position is distinct from the small round subscript on the W₀ elsewhere. The manuscript's W is retained and flagged.
+P28–P29. The locator describes both notes as middle left. At the picture-only stage the right-hand reference was entered under P28 and the groups note under P29. The revealed texts identify the opposite order. The answers use P29_c01 for the groups note and P28_c01 for the right-hand reference, each a dedicated close-up of the actual note. The initial observations are preserved.

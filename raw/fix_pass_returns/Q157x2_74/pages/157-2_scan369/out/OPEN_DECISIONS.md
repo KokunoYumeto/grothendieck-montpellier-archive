@@ -1,0 +1,2 @@
+P14. Both versions of petites are above the line between de and catégories. The lower version has a crossing and two short brackets. The long returning stroke starts farther right and leads to the baseline. I grouped both versions within the insertion and kept the short brackets with the deleted word.
+P11 compared with preceding scan 368 P24. Here the H has two prominent uprights and a detached short dash follows t. On 368 the initial h has a single tall stem and the last part of hoto continues from the t.

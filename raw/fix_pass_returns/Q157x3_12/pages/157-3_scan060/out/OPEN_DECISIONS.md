@@ -1,0 +1,3 @@
+P31 is the short « id » next to the section argument, visible on page.jpg; P32 is the subsequent note about the weakened form. The automatically named bands point one note too far down. Both were located on the whole page and read on their own tool-made close-ups, also turned at the saved scale.
+P10 has a distinct small closed oval above the surviving S. Its position allows a raised zero on the earlier p. The page marks that value as doubtful separately from the standing identity.
+P23 and the last margin note both have a final v. The preceding sentence names the arrow in the product only as u, so the transcription preserves the notation and flags the missing identification.

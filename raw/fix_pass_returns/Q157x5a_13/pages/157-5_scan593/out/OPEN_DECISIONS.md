@@ -1,0 +1,3 @@
+P15. The note slopes across the ordinary lines. I read the saved margin picture and its two close-ups at their original sizes, then turned those same pictures in memory at the same scale to follow each line. No further scan area was taken and no rotated file was saved.
+P10. The raised reference after corps looked like a plus on the band. X01_c01 separates an upright, a diagonal and a cross stroke. This agrees with the existing star and the marker beside NB, so the proposed extra change was discarded.
+P12. Successive crossings obscure the inner expression after de. The outer deletion and the inserted partition are legible, and the original doubt is confined to the inner group.

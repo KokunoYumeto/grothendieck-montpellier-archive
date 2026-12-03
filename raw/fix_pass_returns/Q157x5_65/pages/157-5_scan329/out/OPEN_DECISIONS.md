@@ -1,0 +1,3 @@
+The superscript on the base-change functor looks like a short crossing with a filled left side (X01). Its arms and the displayed variance support the agreed star. It differs from the longer left-hand stroke of the baseline α.
+The last digit in the functor's tag has the top of a 7. A hurried 2 would fit the preceding tag (4.10.2.1). I kept the alternatives with the visual reading first.
+The packet calls for series_checkpoint.py in the feedback call and also restricts checkpoints to 45-minute intervals. The run is finishing before its first interval. The finishing call tests the elapsed time, preserving the interval and producing the final ZIP immediately.

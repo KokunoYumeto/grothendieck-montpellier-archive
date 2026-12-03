@@ -1,0 +1,4 @@
+P04. The hook at the left of the two equality bars is real. It can be an earlier membership or inclusion sign over which the author wrote the equality used in the parallel clause.
+P14. An earlier plural article is covered by loops that can form a singular article. The singular catégorie and est favour the rewritten la. The extra l and oval are more distinct here than in the deletion before l'hyp. at P03.
+G01, example after « soient finis ». X01_c01 has a faint detached dash after the last dotted position. Scan 45 has a clear final i followed by the comma. Here the extra trace can belong to a final e, so I retained finie and made no extra substitution.
+Run timing. The feedback instruction calls for the series checkpoint and finish in the same call, while checkpoints are confined to 45-minute intervals. The two commands will run together at the first 45-minute boundary measured from copying the packet.

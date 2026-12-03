@@ -1,0 +1,1 @@
+P29 spans a diagonal note beside a horizontal display. The final et could be attached to either in linear text. X01_c01 shows it upright on the baseline of the opening C, so the margin ends with its struck words and et introduces the displayed equality.

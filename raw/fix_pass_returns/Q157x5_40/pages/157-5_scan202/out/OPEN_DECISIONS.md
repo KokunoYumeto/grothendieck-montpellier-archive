@@ -1,0 +1,2 @@
+In P04 the little group by the opening parenthesis could be a comparison still in force or the remains of its cancellation. The definition of C on the preceding page determines the intended size bound, but not the status of the mark.
+P27 is already present in the base, despite the row description. I corrected that existing note. I kept its separate insertion, its crossed text and the parenthesis that begins with bas.

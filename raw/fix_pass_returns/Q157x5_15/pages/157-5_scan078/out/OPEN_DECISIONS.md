@@ -1,0 +1,1 @@
+P13. This place spans two distinct cancellations on different lines. I used one enlargement for each cancellation. The short standing word after the first has no p-descender. I kept aux and flagged the resulting construction.

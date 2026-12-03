@@ -1,0 +1,2 @@
+P20 has two long strokes for the input of an assignment. The left has a curled head, the right is nearly straight. Their positions require the same argument. I retained the visible difference and ranked the vertical placeholder first in both.
+P21 spans the right margin and the beginning of the next line. Its leader attaches the marginal words after transitivité. The individual shapes support non commutative on the line. The middle consonants of the marginal noun are less secure.

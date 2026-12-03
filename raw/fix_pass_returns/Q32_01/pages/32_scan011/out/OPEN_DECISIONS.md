@@ -1,0 +1,2 @@
+P04. After the other details of the diagrams had been enlarged, crop.py refused an additional crop of the first H because the allowance was exhausted and P04 already had close-ups. The grouped picture and the enlarged H at Z_i favour a star but leave r possible. I kept the doubt.
+P05. The end of the upper equality reaches the edge of G02. Its continuation is visible in the crop from page.jpg. The arc on the lower line and the adjacent n_i id are kept as drawn.

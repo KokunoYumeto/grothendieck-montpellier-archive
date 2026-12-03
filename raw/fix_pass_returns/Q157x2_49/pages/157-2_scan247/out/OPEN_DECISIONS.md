@@ -1,0 +1,2 @@
+P04. The visible s-shaped sign and point can be transcribed literally as s. Its expansion in the sentence remains unclear.
+Checkpoints. The feedback instruction mentions running the checkpoint tool with the finalizer; the timing instruction permits a checkpoint only at a 45-minute interval. No interval has elapsed at the end of the page work. Apply the checkpoint command only if an interval is due and run finish.py with the feedback.

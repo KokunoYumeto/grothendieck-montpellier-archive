@@ -1,0 +1,3 @@
+P14 retains the explicitly doubled right arrow. The crossed small sign over the base Y admits a cursive product sign, and the objects identify a pullback. Only the overwritten X is marked replaced, as the subscript belongs to the standing Y as well.
+P20 differs from the plain X in P13 and from the following X. Its extended lower arm ends in a second, short low stroke, which is transcribed as 1 and flagged.
+The two shorthand signs in X01_c01 and X02_c01 have the same curved lower stroke as the one on scan 246. I transcribed each as a barred m. In contrast the two bars in W(4c′) = Loc (4c′) separate mathematical expressions.

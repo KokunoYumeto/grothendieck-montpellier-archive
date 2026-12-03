@@ -1,0 +1,2 @@
+The manuscript uses a musical natural on P, including in the three formulas listed among the agreed readings. I used the standard LaTeX command \natural at each occurrence after checking its own strokes. The conventional reading of the barred m is « même » and its shape is retained with \overline{\mathrm m}.
+The script declined a second P01 crop after the allowance was spent. P01_c01 establishes the low mark, G01 shows the shaft, and the typed map and the separate P14 arrow comparisons settle its direction by sense.

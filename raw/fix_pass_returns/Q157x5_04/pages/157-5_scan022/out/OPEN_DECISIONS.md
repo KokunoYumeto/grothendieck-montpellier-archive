@@ -1,0 +1,2 @@
+At P29 the lettered reading raised a question about a possible prime below the middle limit. Its own close-up covered the first limit. A second cut was refused at 18 of 18, so the middle index was compared on G05 and left open, with i first because it binds X_i.
+At P30 the lower ink is separate from the inclusion cup. It may show a crossed lower bar. Both readings retain it, and the argument does not require strictness.

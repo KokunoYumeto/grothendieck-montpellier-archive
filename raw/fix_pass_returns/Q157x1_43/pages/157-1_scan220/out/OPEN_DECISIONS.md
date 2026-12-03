@@ -1,0 +1,3 @@
+In (5.16) the point-valued arguments follow unindexed beta and alpha. The enlargement P07_c01 shows clear space where each zero would stand. Both forms are kept and the singleton convention is noted.
+The last two shafts differ at their right ends. The first turns slightly down and the second ticks upward. The word applications and (5.15) identify them as arrows, with the explicit capitals retained in their written order.
+For the final checkpoint instruction, an unconditional run of series_checkpoint.py would create a ZIP before the specified 45-minute interval. The finishing call tests that interval and saves a checkpoint only if due, then runs finish.py with the feedback.

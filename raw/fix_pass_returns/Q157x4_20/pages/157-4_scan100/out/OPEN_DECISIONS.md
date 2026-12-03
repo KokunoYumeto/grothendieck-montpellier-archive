@@ -1,0 +1,3 @@
+P06 and P07 meet at an insertion made across two lines of the main text. The parenthetical hypothesis closes after a). The lower clause starting comme is gathered by a long line that lands after « Il en résulte, ». It is set in P07 at that point, immediately before the crossed word. Each fragment appears once.
+The y after the tilded C has its own descender on the text baseline. It is supplied outside the math delimiters. The apex immediately above C belongs to the tilde.
+The rotated view of the existing G01 picture separates the accessibility note from the heading and avoids assigning the underline of Lemme to the marginal sentence.

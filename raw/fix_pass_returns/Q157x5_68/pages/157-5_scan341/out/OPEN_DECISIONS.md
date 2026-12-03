@@ -1,0 +1,2 @@
+At P05, P08, P09 and P12 the small target mark has two short oblique descents joined by a return stroke. This differs from the wider, repeatedly crossed black cancellations on scan 340. I read the joined pair as double prime. P19 has only a compact spot with one short leg; both counts remain possible there.
+At P16 the reading ordinal is secure, but the elevation of its compressed ending is uncertain. I kept the two graphic readings local to the word.

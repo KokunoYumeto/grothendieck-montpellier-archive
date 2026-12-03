@@ -1,0 +1,1 @@
+Les petits yeux à l'intérieur de certaines coupes et calottes peuvent être des reprises du tracé ou les restes d'un signe antérieur. Les deux branches extérieures et les autres occurrences de la page établissent les signes actifs. Je ne sépare pas une ancienne lettre dont le contour ne se détache pas.

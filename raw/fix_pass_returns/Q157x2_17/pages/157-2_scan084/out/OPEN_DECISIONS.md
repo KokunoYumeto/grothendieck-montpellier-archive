@@ -1,0 +1,2 @@
+P06 and P11. Both Greek letterforms remain in the ink. Their overlap does not determine the sequence of pen strokes. The slices over s, explicitly identified as fibres of Ψ on scan 83, favour Φ followed by Ψ at all four occurrences.
+P12. The small stroke after the overwritten source index is separate. Its assignment to the discarded or surviving letter remains open. The former gives the same s in both fibres.

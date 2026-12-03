@@ -1,0 +1,2 @@
+In P04, the curved stroke touching the equality has the shape and height of a closing parenthesis. The writer appears to have enlarged the parenthesis to include the slice formula. The first closure is shown as overwritten and the closure after the denominator is retained.
+In P14 the joining stroke belongs to the word above bien. In P23 the separate pale stroke below the body of C could be an underline or the remnant of a correction. The page leaves this open. The mathematical distinction between fibrewise and total cofinality is recorded in MATH.md.

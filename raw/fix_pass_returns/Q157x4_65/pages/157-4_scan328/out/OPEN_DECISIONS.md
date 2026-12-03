@@ -1,0 +1,3 @@
+The standing lower triangle has plain oblique edges in P12_c01. In the struck upper triangle P08_c01 shows hooks at the corresponding endpoints. The transcription follows those differences.
+At P14 a heavy C touches internal strokes whose earlier letter cannot be distinguished. The surrounding agreed C(G) is retained. At P22 the tall dark d over the thin ending of pour, together with the surviving e stroke, supports recording the replacement de.
+The final-call paragraph names the checkpoint script, which creates a ZIP unconditionally. The checkpoint rule permits a checkpoint only at a 45-minute interval. I test the elapsed time in the final call and invoke the checkpoint script if an interval is due; finish.py packages the completed series in that same call.

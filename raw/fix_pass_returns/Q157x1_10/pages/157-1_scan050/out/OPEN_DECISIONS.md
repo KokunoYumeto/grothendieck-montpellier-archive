@@ -1,0 +1,3 @@
+The abbreviation in de même is a straight line above a hooked lower stroke. I used the standard LaTeX form \overline{\mathrm m} given by CS09.
+The corollary proof overlaps the lighter opening of the theorem. I placed the heavy headed horizontal with the corollary and the single light de with the theorem. Several words and subscripts in the intervening proof remain open.
+The two D’s have the same doubled stem. Only the second has an independent line extending beyond the bowl. The top arrow of the square has both a light left head and a dense right head. Their order of writing is uncertain, so both visible heads are retained.

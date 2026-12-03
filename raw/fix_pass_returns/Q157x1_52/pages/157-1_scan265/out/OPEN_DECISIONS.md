@@ -1,0 +1,4 @@
+P08. The abbreviation for même has a detached final trace here. On scans 261 and 264 the lower m has a continuous, visibly wavy exit. The standard LaTeX overline preserves the bar in each case. Only the identity of the detached trace remains open here.
+P10. P10_c01 shows the two inclined strokes and foot of 1 after the triangle. Scan 262 G01 shows a small closed oval at the same position. Each page keeps its own subscript.
+P11. To retain the position of the article, its surviving letters are set before the cancelled noun. The extra row removes its duplicate after the cancellation. The exact noun under the strike remains open.
+Checkpoint timing. The finishing paragraph names the checkpoint script, while the timed-checkpoint rule permits a checkpoint only at 45 minutes. The final call tests that interval before invoking the checkpoint script and runs finish.py with the feedback. The final archive includes the work completed before the first interval.

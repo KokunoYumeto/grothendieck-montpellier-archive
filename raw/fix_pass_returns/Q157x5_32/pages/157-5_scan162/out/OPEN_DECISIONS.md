@@ -1,0 +1,3 @@
+The locator says that the margin note is absent, although the base contains it. G01 shows one slanting note at upper left. I treated P18 as its sole transcription.
+The note crosses the first two lines of the main text. In their own orientation the two legs and bar of ≤, then π, belong to « de cardinal ≤π ». They do not form a separate ≠ in the note. The other intersection, with the P of « Prouvons », leaves the cancellation of « pas » unresolved.
+At P13 the closing parenthesis immediately after the replaced stretch remains in the base. The alternatives in the row count only a possible additional curve.

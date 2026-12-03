@@ -1,0 +1,2 @@
+The inclusion and its following membership refer to the same class. The upper F is looped, whereas the F following the membership sign has a straight stem and two bars. The page preserves both written forms.
+The two diagonal sides of the triangle are drawn without distinct heads. The transcription keeps the visible lines and supplies the direction of their labelled maps in MATH.md. The upper side has a visible terminal head.

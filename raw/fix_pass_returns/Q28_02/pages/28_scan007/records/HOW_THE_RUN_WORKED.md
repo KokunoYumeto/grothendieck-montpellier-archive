@@ -2,7 +2,7 @@
 
 Model and effort: GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q28_02_28_007
 
-Page: cote 28, scan 7. Written by tools/done.py from out/progress.log, 2026-12-03 15:24:01 UTC.
+Page: cote 28, scan 7. Written by tools/done.py from out/progress.log, 2026-12-03 16:03:30 UTC.
 
 ## Pictures
 
@@ -21,21 +21,21 @@ Page: cote 28, scan 7. Written by tools/done.py from out/progress.log, 2026-12-0
 | by choice | places |
 |---|---|
 | a letter | 6 |
-| mine | 3 |
-| open | 4 |
+| mine | 2 |
+| open | 5 |
 
 | decided by | places |
 |---|---|
 | INK | 4 |
-| PAGE | 1 |
+| PAGE | 2 |
 | SKELETON | 1 |
-| STROKE | 7 |
+| STROKE | 6 |
 
 | confidence | places |
 |---|---|
-| high | 9 |
+| high | 8 |
 | low | 1 |
-| medium | 3 |
+| medium | 4 |
 
 Flags (out/flags.tsv): 0.
 
@@ -75,4 +75,7 @@ Changed without a close-up: none.
 2026-12-03 15:21:54 UTC  CROP  P19 P19_c03.jpg scan_box=1041,1889,1185,1964 size=700x365
 2026-12-03 15:24:01 UTC  APPLY  places=13 changed=5 page_sha256=e25f6771962141a0e0fae5c310e90e2c75987df902cda6dac438dae944d99dff answers_sha256=bc8dfa38971b77843be6e12807ab974fda12fd4f5fc75984285df2d3e8f79ee0 unknown_commands=0
 2026-12-03 15:24:01 UTC  DONE  all conditions hold
+2026-12-03 15:45:27 UTC  APPLY  places=13 changed=5 page_sha256=4f700279a9a984433ce2e504ebcc8995477d187d5b31e271588b4691e79b3ec4 answers_sha256=fa2a2d1b987bdd7d2c12c5cc6c2ffd5736226b69f5801fdbd5d5c7500c8f5542 unknown_commands=0
+2026-12-03 15:45:28 UTC  DONE  all conditions hold
+2026-12-03 16:03:30 UTC  DONE  all conditions hold
 ```

@@ -1,0 +1,1 @@
+Closing checkpoint. The general schedule allows a progress checkpoint every 45 minutes. The specific FEEDBACK instruction also names series_checkpoint.py in the finishing call. All five pages were complete before the first timed checkpoint. I took the single checkpoint requested in the finishing call and made no intermediate checkpoint.

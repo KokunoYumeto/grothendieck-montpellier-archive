@@ -1,0 +1,3 @@
+P13. The upper aside starts with one curved stroke and closes at a square foot on the right. A second opening mark has no separate ink; the two different delimiter shapes have been preserved.
+P14. There is ink between the low star on q and the dot preceding the fundamental class. Its loop and short descender could represent a second q. Neither the pen path nor composition of pushforwards identifies it securely.
+P20. The dense cancellation admits h without resolving it. A separate short stroke at the left of the second display's D sits lower than the clear primes in the same formula. The alternatives are a stray pen touch and a prefixed mark. The unprimed D is favoured. The ξ subscripts in the pullbacks are E; the last fundamental class has a separate prime on E′.

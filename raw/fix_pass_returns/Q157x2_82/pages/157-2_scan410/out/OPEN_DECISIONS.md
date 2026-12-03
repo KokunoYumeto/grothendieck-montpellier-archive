@@ -1,0 +1,3 @@
+P10. Both occurrences on G03 have the same T, descending right-hand stroke and underline. They favour the reading Ty already placed first at 408 P10. In 408 the line also crosses the diagonal at about mid-height, which made a crossed 7 locally possible.
+P20 and P22. At P20 the dark lower stroke runs through additional letter strokes. At P22 the lower stroke curls back as part of the one l and there is no independent strike. I retained the earlier letters only at P20.
+The two contractions for même have a hooked or wavy stroke below a separate bar. I used the cheat sheet’s barred-m notation at both the quoted le même and the inserted De même.

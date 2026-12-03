@@ -1,0 +1,2 @@
+At P09 the backslash adjoining the primed index is smaller than the I, and its upper end is below the foot of I. The entire slice prefix is placed at the lower left. In the lower right cell only the earlier label is struck. The singleton and product to its right stand.
+The short group between Z and Cat is partly overwritten. Its first stroke admits more than one division, so the surrounding text supplies no additional correction there.

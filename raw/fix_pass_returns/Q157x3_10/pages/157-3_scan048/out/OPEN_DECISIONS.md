@@ -1,0 +1,1 @@
+The equality before the empty-set sign is outside both place lists. X02_c01 was cut to test a possible change to inequality. Both horizontal strokes are clear and the slash belongs to the empty-set sign alone. The flag uses the unlisted-place id « - ». The text keeps the equality. The barred m in X01 is written as on scan 47.

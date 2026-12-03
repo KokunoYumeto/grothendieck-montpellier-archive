@@ -1,0 +1,1 @@
+The sign after « avant » is unlisted. X01_c01 and G03 show two approximately straight strokes. A barred m is conceivable, though its lower hook is much clearer after « au » on scan 157 and under the striking at P17. Kept the drawn sign in the text because the rule for an extra correction requires clear ink. A literal equality leaves the sentence incomplete.

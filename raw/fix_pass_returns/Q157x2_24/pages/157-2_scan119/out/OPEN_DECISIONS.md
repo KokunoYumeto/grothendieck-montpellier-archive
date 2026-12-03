@@ -1,0 +1,1 @@
+The same functor is named on scans 118 and 119. In 118 P14_c02 the upper stroke returns all the way to the body of the letter. In 119 P06_c01 the upper hook terminates in open space. The readings preserve this difference in form.

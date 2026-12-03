@@ -1,0 +1,1 @@
+P06 represents the interlinear words at the old anchor. Its leader points to the gap before l’existence. I removed the old anchor and used X01 to place the words at that gap. The second close-up at P18 locates the cancelled group immediately left of the f shown in the first. X02 checks the standing word fait after the cancellation. No pas follows it.

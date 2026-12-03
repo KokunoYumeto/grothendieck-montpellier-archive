@@ -1,0 +1,1 @@
+P15 retains both layers. The long shaft passes under the short equality and ends in a head through Tg. I used the deletion macro for the superseded arrow. The relative order follows the repeated equality on G04. At P19 the T covers a rounded initial whose identity stays doubtful.

@@ -1,0 +1,3 @@
+P11. The source index on scan 238 has shallow troughs with outward ends. This one turns both ends inward, while the nearby capital W rises higher. I retained w and omega as alternatives here. The other Parf subscripts on this sheet lack enough distinguishing detail for a further change.
+P19. The short group beneath the bracket is centered over the lower name and its index. Its position and two low strokes support the separate word ou. The lower name's final stroke and index are less distinct than the upper Fib and W.
+P21. As on scan 239, I also viewed the saved marginal crops turned to the writing angle at the same scale. The assigned block ends at 192. The second crop from page.jpg includes the separate de on the upper line and ff. on the lower line.

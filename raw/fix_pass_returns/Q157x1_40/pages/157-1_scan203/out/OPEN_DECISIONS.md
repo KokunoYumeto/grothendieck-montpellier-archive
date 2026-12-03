@@ -1,0 +1,2 @@
+P05. The clear universal sign following the erasure has a joined V and a cross. The two upright strokes at the start of the final formula on scan 202 were separate, as in the abbreviation tt before F on scan 205. The latter comparison settles scan 202 P23.
+P22. The long curved stroke runs below the small inserted word and turns down before the article. Its upper crossing is independent of the heavy baseline of the article. I kept uncertain whether that baseline is the body of les or a cancellation of des.

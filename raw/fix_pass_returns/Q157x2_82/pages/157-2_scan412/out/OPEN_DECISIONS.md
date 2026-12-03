@@ -1,0 +1,4 @@
+P01. The upper arrow’s closed loop and long stem favour rho. The lower phi has a left arm that the upper label lacks. Under the primed letter at lower right the earlier form remains obscured. I kept the second, short mark beside the right vertical as a doubtful dash.
+P16. The last rise in peut matches the crossed triangular t of autant in P18. The usual expression un peu is recorded in flags.tsv.
+P19. The standing (*) identifies the square. A brown blot overlaps dark strokes below the closing parenthesis. I kept the earlier struck subscript and its alternatives without treating it as part of the standing label.
+The feedback paragraph mentions a final checkpoint call, while the checkpoint paragraph restricts checkpoint ZIPs to 45-minute intervals. I apply the elapsed-time rule to the finishing call and save a checkpoint there only if an interval has fallen due.

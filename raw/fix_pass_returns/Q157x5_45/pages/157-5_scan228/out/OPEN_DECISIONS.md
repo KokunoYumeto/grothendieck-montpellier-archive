@@ -1,0 +1,3 @@
+P11. X03_c01 shows a small return at the left of the lower line and a thick right end meeting the upright of M on the following line. The precise head is obscured at their intersection. The agreed reading in the added phrase is retained.
+P14 and P16. The long cancellations cross both the overwritten words and adjacent additions. Unreadable underlying words retain their existing alternatives. The underlining of strictement génératrice is distinct from the rising line above it.
+P24. The short terminal turn of the last π does not resolve into the separate low zero seen in the functor above. The written index and category are retained.

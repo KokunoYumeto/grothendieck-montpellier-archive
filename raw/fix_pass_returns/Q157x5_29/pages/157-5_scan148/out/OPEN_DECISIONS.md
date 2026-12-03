@@ -1,0 +1,3 @@
+P18. The two orientations of writing overlap. I viewed M01 and the recorded P18 crops in their original orientation and turned those same pictures at unchanged scale to follow the diagonal sentences. The small page locates « les topos » at the start of the final margin line. The crossing leaves the pronoun and the status of the first word open.
+P04. Comparing the crossed word with the intact « ne transforme » lower on G01 resolves the order of its t and f without supplying the obscured strokes from grammar.
+P06. The open part of the capital and the small separate circle (P06_c01) give N opposite. The variable held fixed and the value that remains require M opposite here. The page keeps N and carries a flag.

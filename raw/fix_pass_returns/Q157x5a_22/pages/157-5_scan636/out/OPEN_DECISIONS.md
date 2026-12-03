@@ -1,0 +1,2 @@
+P05. The terminal short horizontal meets the page edge after the last visible upright. The next line begins pour les couples. I kept the interrupted spelling factorisabili-; the noun required is factorisabilité.
+P06. I compared the mark beneath the arrow with the 4 of 2.4 on the same scan. Both have a left corner and a downturned foot. The additional fork makes a letter ζ possible. The pair of classes identifies neither reading uniquely. For the equation number I kept 2.5.2: its last mark has a curved head, unlike the straight 1 in 2.5.1.

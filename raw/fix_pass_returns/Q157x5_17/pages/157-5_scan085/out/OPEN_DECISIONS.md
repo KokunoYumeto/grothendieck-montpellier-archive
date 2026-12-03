@@ -1,0 +1,3 @@
+P06. The curve below Cof could be read as an underline. Its right end bends up into the point that locates the insertion. I kept one leader. The two interlinear glosses after Cof₁ and Cof₃ also have leaders, but their short curved boundary marks remain visible in X01_c01 and X02_c01. I kept their parentheses.
+P28. The margin runs diagonally. I turned the display of the complete tool-made close-up at its saved scale to read its two lines. The separate star next to Cof₀ gives its attachment.
+A sole lettered reading sometimes encloses several alternatives in a doubt mark. Where the ink settles one alternative, mine sets its literal text. Where the ink remains ambiguous, open preserves the doubt.

@@ -1,0 +1,2 @@
+The cancelled phrase at P01 has the tall initial and two consecutive descenders of type. One subscripted group is partly legible and the last is covered. At P14 the two passes on the shaft of I share both bars and do not establish a separate deleted I.
+The diagonal note was read in G02 and its two close-ups, also turned at the saved scale. The underlined quantifier is clipped by the physical edge. The subscript in the first occurrence of coasphériques was compared on X01_c01 and agrees with the recorded W₀.

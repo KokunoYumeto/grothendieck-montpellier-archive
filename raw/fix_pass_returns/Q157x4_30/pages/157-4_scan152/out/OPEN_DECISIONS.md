@@ -1,0 +1,1 @@
+At P02 the script lists the word inside its underline macro. The outer command and the word are separate edit spans. Extra row X01 removes the command and leaves the TeX group around the word, preserving the brace balance.

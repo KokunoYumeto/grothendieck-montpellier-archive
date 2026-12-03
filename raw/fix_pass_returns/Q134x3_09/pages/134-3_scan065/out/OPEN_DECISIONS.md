@@ -1,0 +1,3 @@
+P05 and P09. The cancellation conceals some of the original typing. The curves after “sense” enclose no distinguishable letter. For the reference, the p and point and the handwritten replacement can be read separately. The two curved digit feet favour 33, but their tops are covered. Only the hidden parts carry doubt.
+P16. The scan stops within the second cancelled character. The next line begins “val”, which supports the tentative “va” without resolving the clipped type.
+P33. Although the margin row is tagged as prose, cancelling the comparison with T1 to T3 changes its mathematical status. The required mathematical extra close-up shows the cancellation across the whole note.

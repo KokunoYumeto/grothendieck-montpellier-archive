@@ -1,0 +1,1 @@
+The P26 span stops before la. I included both raised words in its insertion and used X01 to remove the duplicate article from the following line. P23_c01 and P27_c01 show the prime next to the base in one power and beside the raised exponent in the other.

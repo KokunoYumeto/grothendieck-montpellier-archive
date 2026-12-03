@@ -1,0 +1,3 @@
+P07. The zero is low and the circumflex is high at the right of Hot, as in G02 and in the preceding line of G03. I retained the packet's notation $\widehat{\mathrm{Hot}_0}$ in all three places. The alternative $\mathrm{Hot}_0^{\wedge}$ locates the pen mark more literally and denotes the same target.
+
+P13. The ink at the lower edge initially suggested s'app. Its two tapering trails can also be ink dragged below a flat n. Only when scan 389 was reached in order did its opening tenir supply the other half of the phrase. I updated the answer to s'en on this evidence and retained the original independent observation in seen.tsv.

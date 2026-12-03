@@ -1,0 +1,2 @@
+Where a listed formula includes cancelled prose or a diagram, a remaining illegible local cancellation is marked within the full stretch. For P09 the open reading preserves the earlier tentative (i) under the hatching. For P14 the lack of a separate prime is visible against the standing f′ immediately below.
+The checkpoint interval and the instruction to invoke a checkpoint alongside feedback can diverge. The explicit 45-minute cadence governs checkpoint creation; the finishing call will run the checkpoint command if one is due.

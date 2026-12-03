@@ -1,0 +1,7 @@
+The manuscript references repeatedly show the printed 5 changed to 7, with the same square upper corner as on scans 42 and 44. The heading and hypothesis references on this page show the corresponding shifts 7 to 9 and 6 to 8. All layers are retained.
+P06 has a row of cancelling x’s after en. The empty first alternative denotes no recoverable underlying letter. No ξ was supplied. At P17 a raised fragment reaches the scan edge. The possible terminal g is marked separately from the certain superscript.
+The clear lower line at P15 is typed close above the obsolete sentence at P16. The generic-étale sentence stands as the replacement. The parenthesized numeral in the lower sentence and the opening of the last cancelled clause at P32 are left open.
+The superscripts at P10 are attached to the two distinct underlined Y’s of the interlinear addition. The raised terminal strokes of points are compressed. Des supports the plural.
+The map at P28 is handwritten μ. Its long left leg and the other upright are also present in the slashed typewriter u of the two following formulas. The bare returning stroke used for the normal ν on scans 41–43 lacks that second upright.
+P27 has two cancellation cells between V and the final capital. Although V ⊂ U follows from the margin note, no separate inclusion symbol can be read under those x’s.
+The checkpoint script saves an archive on every invocation. To run it in the feedback-and-finish call while preserving the 45-minute interval, that call is synchronized with the first scheduled checkpoint.

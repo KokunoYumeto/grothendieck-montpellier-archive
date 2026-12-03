@@ -1,0 +1,2 @@
+The sign following Donc takes up one line and contains a dark retracing over a curl. Its original shape stays open. I kept its position at the first algebra and used invisible array delimiters to avoid extending the sign across both descriptions.
+The two halves of the pair of identities at the foot of the sheet extend beyond G04. X01_c01 and c02 confirm the arguments and multiplication order already present, so they require no extra correction.

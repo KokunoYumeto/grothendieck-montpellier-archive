@@ -1,0 +1,2 @@
+P02. After the subscript infinity a separate low hook remains. The page uses the same functor with an unadorned infinity elsewhere. I retained both interpretations of the hook in the subscript.
+P04. Hatching passes through the opening parenthesis as well as the right suffix. I set the deleted parenthesis as a literal character so that the surviving membership is represented separately from the cancellation.

@@ -1,0 +1,3 @@
+P10 and X01. The place falls inside a pre-existing underline whose opening is too early. X01 puts fi outside the underline and P10 sets ltrante within it, yielding a single continuous word and the stroke from l through gauche.
+P08. The curved tail below the empty-set sign, the insertion leader, the opening parenthesis and the C of Cela are distinct on X02_c01. The added parenthesis pairs with the one before the closing square bracket.
+P15. The first crop covers all three struck groups. A further tight crop was used only for the two standing words c donne. The uncertain words beneath the other two crossings retain the first reading's doubts.

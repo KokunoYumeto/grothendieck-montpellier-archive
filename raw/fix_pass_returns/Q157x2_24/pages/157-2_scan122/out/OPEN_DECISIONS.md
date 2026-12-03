@@ -1,0 +1,2 @@
+P05 and scan 120 P12. The p on this page has an open triangular bowl and ends against the shaft. On scan 120 the small vertical runs through and below the shaft, and its upper thickening has no clear opening. The latter remains doubtful.
+The final-call instruction names both the series checkpoint and the final check. The cadence instruction allows checkpoints only at 45-minute intervals. The finishing call is timed to the first such interval so that both instructions are met.

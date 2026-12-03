@@ -1,0 +1,2 @@
+P26. The four-line margin note slopes across the corner. I read the packet's entire close-up at its saved size and turned the same pixels to align the lines. The display kept the original scale and full extent.
+X01. An isolated f before “dans M(I)” could have been part of the end of “flèche”. The close-up separates the letter from both adjoining words. The base already has it, so there is no extra correction.

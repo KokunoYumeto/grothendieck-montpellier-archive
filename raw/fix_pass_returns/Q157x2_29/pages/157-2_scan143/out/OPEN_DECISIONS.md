@@ -1,0 +1,3 @@
+P04. The raised ink could be a compressed star or a numeral with a retraced corner. No detached point supports a question mark. The subsequent bare C fixes the functor but cannot supply the superscript.
+P13 and P15. The surrounding diagram and transformations are legible, with a possible C obscured at each correction. The open marker applies only to the covered letter.
+P05 and P06. The two labelled horizontal strokes have the same endpoints as the component arrows drawn below. The second subscript in the prose has a long continuous arm, with no detached prime as in the diagram. The prose retains that discrepancy.

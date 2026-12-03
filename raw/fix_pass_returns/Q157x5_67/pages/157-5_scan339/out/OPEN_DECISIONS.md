@@ -1,0 +1,5 @@
+P02. The dark head of the argument has no visible interior. Either a j with pooled ink or a g with a filled bowl would leave this outline. The product of fibres favours j. The cancellation starts after the outside α.
+P09 and P10. In both places the source has a distinct prime and the terminal j has an additional dark stroke in prime position. The direction in the margin supports j as the corrected target. The exact character beneath the correction remains doubtful.
+P11. A tucked right foot favours τ, but does not exclude a handwritten capital T. In (4.10.6.5) the upright extends well above its bar. The two labels therefore have different readings.
+P12. The note already occurs in the base and is replaced in place. The lower part of its E is retraced. There are insufficient independent strokes to identify a second letter there.
+The finishing paragraph mentions the checkpoint program alongside finish.py, while the timing paragraph permits a checkpoint only at a 45-minute interval. I used the interval as the condition for running the checkpoint program in the finishing call.

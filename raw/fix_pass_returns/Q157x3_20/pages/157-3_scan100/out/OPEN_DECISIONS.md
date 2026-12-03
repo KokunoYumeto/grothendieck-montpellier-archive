@@ -1,0 +1,2 @@
+P10 replaces a doubt about a hyphen or a blank between celle and ci. A literal space alone would be stripped by apply.py. I used the standard LaTeX \space{} to preserve the visible word break.
+P22 groups a separately cancelled paragraph and diagram. One close-up covered the small marks in the equation, and one covered the start of the diagram where the different cancellation passes through the first arrow label.

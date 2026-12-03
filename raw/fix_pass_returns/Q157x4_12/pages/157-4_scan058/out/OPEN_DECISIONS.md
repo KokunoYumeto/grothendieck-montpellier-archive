@@ -1,0 +1,1 @@
+P19 is labelled as missing from the base, but the base contains the five-line oblique note. I treated that existing margin block as its anchor. Turning the same saved crops made the end of « ensembles » legible. In P11 the single raised dot is set with \bullet, as in the localization formula below.

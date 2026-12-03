@@ -1,0 +1,3 @@
+P05 and scan 313 P13. Both second-arrow labels show a dark loop and a returning lower stroke. Here a separate epsilon and its i precede the crossed sign. On 313 no separate epsilon stands to its left. The two labels therefore retain different local uncertainties.
+P14. A zero-shaped enclosure and a heavy upright occupy one position at the start of the interval. The comparison [1,0] above and the domain of the weighting favour zero corrected to one.
+P20. The word produit is followed by a small looped sign. The star in the displayed product gives the best reading, but its three arms cannot be distinguished here.

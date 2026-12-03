@@ -1,0 +1,5 @@
+P19 concerns a punctuation correction already listed for judgment, but the row's replaceable text is only the first argument of an overprint. The crop shows two penned dots and no separately readable second impression. Two adjoining entries in extra.tsv allow the listed answer to render as \hand{:}.
+At P46 the localized row likewise covers only the first argument. The ink places the correction over h, while e occupies a separate type space. Two adjoining entries move the existing group to its visible position.
+P24 and P27 use the typewriter's footed l-shaped glyph for the second endpoint, just as on scan 40. The indices are transcribed o and 1 following this packet's endpoint convention.
+At X04 the long freehand slash is an editorial mark like the handwritten separators on scan 41. The extra row restores the physical stroke. The printed word “asperic” retains its spelling.
+The packet asks for the checkpoint script in the finishing call and also forbids checkpoints outside 45-minute intervals. The finishing call tests the elapsed interval before invoking the checkpoint script. The verified final ZIP preserves the completed run when an interval has not elapsed.

@@ -1,0 +1,1 @@
+The comparison close-up X01 of the agreed formula P15 shows an isolated dot below the preceding line and above the beginning of the arrow. There is no identifiable letter with it. The left leg of the delta is retraced. Neither feature supplies a definite additional symbol for extra.tsv.

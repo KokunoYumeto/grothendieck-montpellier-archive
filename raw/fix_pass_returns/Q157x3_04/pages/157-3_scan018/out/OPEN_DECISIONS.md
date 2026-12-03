@@ -1,0 +1,1 @@
+P02 and P04. Both listed spans lie inside existing LaTeX groups. The outer diagram and the outer cancellation are retained from the base. Dark overtracing hides the original marks at two b vertices. Their doubtful readings remain under the standing b’s.

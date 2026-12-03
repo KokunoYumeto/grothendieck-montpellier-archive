@@ -1,0 +1,3 @@
+The two margin pictures overlap. The underlined NB and its colimit lie on the steeper baseline. C'est un point crucial and the accessibility condition lie on the shallower one. Existing pictures were turned at their saved scale to trace each sentence separately.
+X02 identifies the unlisted target letter after « à valeurs dans ». The close-up confirms the base text, so its discrepancy with the preceding square is recorded only in flags.tsv.
+The horizontal stroke above the cancelled paragraph divides the two arguments. Local diagonal cancellations, the underline at filtrantes and the separate underline starting at elle belong to the lower argument.

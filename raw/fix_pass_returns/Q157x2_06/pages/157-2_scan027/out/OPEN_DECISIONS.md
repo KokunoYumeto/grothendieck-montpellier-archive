@@ -1,0 +1,3 @@
+P01. The first large letter can be a phi drawn with a broad foot or a looped script L. Its alphabet cannot be inferred from the functor's type on this page. The reading retains that uncertainty and uses the supplied drawing for the target's visibly doubled side. The connector has a turn at the right end.
+P09 and P17. Both bounds contain round strokes. Only P09 has a distinct high entry and full upright crossing the oval. There the old 0 and replacement 1 are transcribed in revision order. P17 has a retraced zero.
+P13. The ink gives the same dotted i seen elsewhere on the page. The sign system calls for a minus. The text keeps the i and the discrepancy is flagged.

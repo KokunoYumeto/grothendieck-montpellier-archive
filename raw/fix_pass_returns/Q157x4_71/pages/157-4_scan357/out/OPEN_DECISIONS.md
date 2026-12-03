@@ -1,0 +1,1 @@
+The roof and legs of π in the written accessibility bound differ from the three strokes of ℵ in scan 355 P15. I kept π₀ at every such place on this page. In π₀(f) the same glyph denotes connected components. P15 has the left bracket and no visible companion on the right. P20 has both parentheses, separately from the leader.

@@ -1,0 +1,2 @@
+none
+The looped group letter is identical in the group scheme, its even subgroup, and the fixed-locus exponent. The group is identified mathematically, but this page gives no unambiguous distinction between the two alphabets. The vertically written equality is set once as a marginal note; its enclosing freehand outline groups the expression. At X01 the first word is retraced and the last stroke of section is flat; the wording already present is consistent with the ink.

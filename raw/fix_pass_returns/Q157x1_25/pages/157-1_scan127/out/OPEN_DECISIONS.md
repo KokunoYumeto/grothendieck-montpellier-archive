@@ -1,0 +1,1 @@
+The typescript uses capital I at the start of the year. Its numeric interpretation is 1986. In the address a minute speck sits below and close to the s of Les. The distance to the following V is an ordinary word space. A LaTeX control space preserves that gap when the doubtful stop is removed.

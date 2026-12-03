@@ -1,0 +1,3 @@
+In P23 the pencil oval encloses two lines and leaves the separate word plus to its right. The packet preamble loads TikZ, so I used a pale ellipse node with a zero-width box for plus at the height of the first enclosed line. Both words inside the oval retain their independent reading doubts.
+I located the two oblique notes on the whole page and viewed their existing close-ups at reading angle with pixel scale preserved.
+The finishing paragraph calls for the series checkpoint and finish scripts in the same call, while the timing paragraph forbids off-schedule checkpoints. I reserved the first 45-minute checkpoint for the closing call, measured from the local packet copy.

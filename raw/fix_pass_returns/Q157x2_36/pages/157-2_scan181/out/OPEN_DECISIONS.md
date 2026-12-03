@@ -1,0 +1,1 @@
+The marginal-looking mark after b in P33 belongs to the label. It could be an active or cancelled prime, so both readings retain a record of the ink. For P03 the high stroke crosses the final t of tout, leaving the low letters intact. X01_c01 supplies the separate occurrence of devrais used at P07. The compressed verb after that comparator did not support a definite correction.

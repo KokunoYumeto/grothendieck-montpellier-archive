@@ -1,0 +1,2 @@
+In the diagonal note, the large apparent sign between « grd » and « devant » belongs to the underlined pi-zero of the main text. The main and marginal lines were read at their respective orientations on the packet images. The letter D in the counting paragraph and in the subscript of u has one bowl at both scales; scan 253 uses B in the corresponding construction.
+The final instructions require a checkpoint in the feedback-and-verification call and reserve checkpoints for 45-minute intervals. That call is scheduled for the first 45-minute mark measured from the packet copy.

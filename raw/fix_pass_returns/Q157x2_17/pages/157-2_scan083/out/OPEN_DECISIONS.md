@@ -1,0 +1,2 @@
+P05. Two separately marked tentative r's in the supplied text occupy a single ink cluster between où and the definition of r. A superposition and a retraced character are both possible. One doubtful deleted r records the visible cluster without assigning two positions.
+P21. The left crossing retains both diagonals of X under Y. At the target the retraced slash has no independently legible first sign, so its possible upright remains marked as doubtful.

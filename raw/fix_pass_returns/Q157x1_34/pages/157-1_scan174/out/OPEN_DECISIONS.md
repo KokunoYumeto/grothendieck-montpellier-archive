@@ -1,0 +1,3 @@
+P10. The category letter and the running object have distinct forms in this formula. The category subscript and the last Hom argument are angular crossed capitals; the x beginning x(a) has a curved body. The last argument is preserved and flagged. The gloss on the singleton is compressed.
+P10 and P15. The index sign can be reduced to a near-vertical curve with a short cross-stroke. The clearer membership sign in (2.15.1) and the repeated indexing category support the reading in both limits.
+P13. The short backslash separates the lower a from the following X. The construction and the following fibre calculation identify an undercategory. The set-difference example in CS14 supplies no interpretation for this construction.

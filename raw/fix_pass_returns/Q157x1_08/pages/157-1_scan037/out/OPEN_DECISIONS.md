@@ -1,0 +1,3 @@
+The overwritten initial in P05 and P12 combines the closed loop of d with the bowl and descender of p. I used the packet's deletion convention for the replaced d in both places. The one accent belongs to the surviving prefix.
+For P03 the foot identifies the retained index. The lighter diagonal can be a retrace, as in the final I in P15. Its strokes do not isolate an earlier letter, so I did not transcribe a prior sigma.
+In P17 the hook is continuous with the cancellation through I. The short extra upright inside the capital A is less distinct than the second stem of D, so its alphabet stays open.

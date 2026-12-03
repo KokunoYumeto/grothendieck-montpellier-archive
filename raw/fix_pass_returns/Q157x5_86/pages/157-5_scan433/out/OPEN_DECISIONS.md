@@ -1,0 +1,4 @@
+P04. Les grossissements portent sur l'indice souligné et le renvoi étoilé; la forme très courte entre x et Ob reste lue sur G02. L'appartenance se déduit de ce trait et de l'équivalence. Le nombre d'étoiles reste douteux.
+P06. Le segment fourni pour la biffure précède les deux chiffres de « 24 ». P06 et la correction contiguë de « 24. Soient » placent ensemble l'unique 2 avant la reprise du chiffre des unités. P06_c01 est la pièce pour les deux segments. La vue X01_c01 avait servi à examiner un autre emplacement, la seconde somme Σ, qui reste sans prime.
+P11/P14. Le trait indépendant de P11_c02 est un prime. L'autre Σ de G03 (X01_c01) n'en porte aucun. Les traits sous le premier Σ sont repris, sans lettre antérieure identifiable avec assurance.
+Note marginale. La portée de « ici » reste ouverte. La bijection et la phrase accessoire sur les facteurs directs ne font pas le même usage de l'hypothèse sur l'ordinal.

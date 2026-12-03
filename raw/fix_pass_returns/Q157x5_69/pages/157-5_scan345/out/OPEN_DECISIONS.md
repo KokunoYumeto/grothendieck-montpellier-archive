@@ -1,0 +1,1 @@
+The X01 crop tests the unlisted ending of « une λ-flèche ». A final hook occurs in nearby singular words as well. It leaves the possible s unresolved, so the existing doubt stays in the text. At P11 the final loop has its own heavy return, separate from the long cancellation. The whole abandoned start is retained with the doubt confined to that loop.

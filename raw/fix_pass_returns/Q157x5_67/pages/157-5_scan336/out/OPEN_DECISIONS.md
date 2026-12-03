@@ -1,0 +1,2 @@
+P08. A short separate down-and-back stroke stands directly below the source j. Its position and direction fit a restart of the descender. It has no branches or cross-stroke to identify an index. I kept it with the reworked letter.
+P07. The exploratory X01_c01 shows an ink trail beside the foot of G. It could be a dot drawn out by the pen. It has no fork like the source α. I retained G. The correction to the underline is decided on P09_c01 and P10_c01, which show its two ends.

@@ -1,0 +1,1 @@
+The tag in P19 and its second occurrence in G05 have a loop against an upright at the last digit. The numbering favours 1. The second occurrence received close-up X01 and retains its existing doubt because the order of the strokes cannot be established.

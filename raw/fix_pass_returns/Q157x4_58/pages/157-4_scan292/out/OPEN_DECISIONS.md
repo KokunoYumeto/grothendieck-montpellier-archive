@@ -1,0 +1,2 @@
+The first line completes the factorization flagged at the end of scan 291. The comparison there concerned the object-level composite. Here the quotient map gives β its stated source.
+At P08 the darker, standing X and the thinner loop underneath can be separated. The exact earlier letter cannot. P20 covers two physically separate strikings, at opposite ends of successive lines. Each was inspected once in its own close-up.

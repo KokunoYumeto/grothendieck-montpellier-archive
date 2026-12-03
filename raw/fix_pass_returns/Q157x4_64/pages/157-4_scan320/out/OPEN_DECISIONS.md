@@ -1,0 +1,3 @@
+M01 contains only the middle of the marginal note. The three overlapping packet close-ups from page.jpg restore its ends. Their display was rotated at its saved scale for reading, with the original cuts retained. Numbered hypotheses running across the main text were assigned by their baseline when they intersected the note.
+At P13 the loop and separate tail of the cancelled zero in P12 provide a comparison. The B-term has a filled spot with a hairline extension. Its cancellation remains uncertain. X01_c01 checks the last W-index of the second triple: its open returning stroke supports the zero already in the text.
+At P10 the allotted close-up locates the following accented à. The separate comma belonging to the listed place is visible to its left in G04.

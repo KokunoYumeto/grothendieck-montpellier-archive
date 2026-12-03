@@ -1,0 +1,1 @@
+For P18 the upright and the two shafts can be seen separately. I read the upright as 1, with the axiom list immediately above as comparator. The final numeral has an S-like upper arc. I left its value open and put 3a first because the list has just ended there. X01 is the first mathematical close-up for an unlisted change. It shows the small right-hand barb in f:X→S.

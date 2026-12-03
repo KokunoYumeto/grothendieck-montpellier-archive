@@ -1,0 +1,1 @@
+The margin-note locators describe additions, but both notes already occur in the page texture. Each was edited in its existing position. For their sloping lines the saved close-ups were turned on screen at their native scale in memory, retaining the whole frame. The close-ups on disk are exactly those made by crop.py.

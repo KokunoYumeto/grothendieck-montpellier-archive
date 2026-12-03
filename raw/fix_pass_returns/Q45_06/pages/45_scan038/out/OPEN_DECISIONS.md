@@ -1,0 +1,3 @@
+The mathematical content of P05 distinguishes an infinitesimal criterion from an unrestricted monomorphism. The compressed words admit both a shortened infinitesimal qualification and non ramifié. I kept that lexical choice open.
+The margin note runs obliquely beyond M01. I also viewed M01 and the two saved P32 crops rotated in memory at the same scale, retaining every pixel of each picture's extent. This introduced no new scan cut. Its two proper names have the same pen skeleton. Neither has a separately identifiable circumflex.
+X01_c01 tests the short condition word after isom. The thick middle does not establish a second s independently, so I retained si and made no extra correction.

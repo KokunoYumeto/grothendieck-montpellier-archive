@@ -1,0 +1,1 @@
+P04 and P08. Two intervening crossed groups lie on different baselines. P08_c01 shows the proposed Hom expression beside the displayed equation. P08_c02 shows the separate ligature after the localization sentence. Each was assigned to its position in the final reading. The form I saw first for P08 is preserved in the independent observation.

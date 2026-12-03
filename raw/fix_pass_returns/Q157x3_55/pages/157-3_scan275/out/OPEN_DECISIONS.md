@@ -1,0 +1,1 @@
+X01. An equals sign and a barred m would both occupy this space. The dip and rise belong to the lower stroke. I used $\overline{\mathrm m}$ to retain the written abbreviation for même, as in CS09, between peut-être and dans.

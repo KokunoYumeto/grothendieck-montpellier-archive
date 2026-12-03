@@ -1,0 +1,1 @@
+The left marginal example continues beyond M01. Its continuation is visible in the adjoining group pictures. The crossed-out NB at right is visible on G02. I followed both in their written directions. In the implication diagram the short label erased beneath the horizontal equivalence overlaps the diagonal implication, whose two shafts continue down to PS1.

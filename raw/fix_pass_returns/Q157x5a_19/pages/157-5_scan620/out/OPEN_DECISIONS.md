@@ -1,0 +1,3 @@
+P03. The stroke under lim has a small thick upturn at the right. A bare underline is possible in isolation. I read it as the abbreviated direct-limit arrow in the small-colimit hypothesis.
+P09. The second low star has a separate short oblique stroke to its left. I kept it as a dash and flagged the extra sign. It lies below the parenthesis, unlike the raised closure tilde.
+The checkpoint directions specify a 45-minute interval and also name the checkpoint script in the finishing call. That script always creates a ZIP. I run it at finishing only if an interval has elapsed, so a short run does not publish an extra checkpoint.

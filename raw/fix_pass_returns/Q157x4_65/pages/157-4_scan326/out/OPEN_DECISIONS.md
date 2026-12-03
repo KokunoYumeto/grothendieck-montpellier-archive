@@ -1,0 +1,2 @@
+The preceding page ends with an overwritten word. The opening “W₀ = W, on trouve donc” on this page gives grammatical support to “Faisant” in scan 325, P25. The crossing strokes there leave the order of the lettering uncertain.
+For P14 the visible dot sequence is retained. The next sentence supplies the name Fib for the mathematical note. The two f's in P17 and P18 have their own close-ups, including the membership sign for orientation.

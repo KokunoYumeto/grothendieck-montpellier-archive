@@ -1,0 +1,2 @@
+P07. The mark after de is narrower than a normal numeral and has no visible loop. The comparison allows a small zero or a point. The parity condition favors zero, which is listed first.
+Timing. The instruction about the final call names the checkpoint script, while the checkpoint rule allows a ZIP only at a 45-minute work interval. The final call runs the checkpoint command only if an interval has elapsed.

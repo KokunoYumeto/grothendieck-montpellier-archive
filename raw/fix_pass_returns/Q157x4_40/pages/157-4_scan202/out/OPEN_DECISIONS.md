@@ -1,0 +1,2 @@
+P21 and P23 were both assigned to M01. G03 contains the note by the theorem heading, and G04 contains the complete starred note. The authorised close-ups were taken there. The diagonal lines were also read in turned views of the complete saved images, retaining the scale and the full frame.
+The word « particulièrement » spans the page break. Its continuation and the repeated cas resolve scan 201 P09, and condition e supplies the comparator for scan 201 P02. Both changes are recorded with their original close-ups on scan 201.

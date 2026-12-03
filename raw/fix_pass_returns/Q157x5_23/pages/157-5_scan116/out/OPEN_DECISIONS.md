@@ -1,0 +1,1 @@
+P15. The crowded mark on u could be flattened into a pair of subscripts. P15_c01 places the crossed loop above the surviving zero, with a small hook beneath that zero. The transcription keeps the raised cancellation and treats the hook as an insertion mark. The identity of the cancelled sign remains open.

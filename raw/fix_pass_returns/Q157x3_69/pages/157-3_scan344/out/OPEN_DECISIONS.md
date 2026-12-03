@@ -1,0 +1,1 @@
+X01 locates an unlisted agreement problem. The page overview gives the plural subject, and the two close-ups confirm « Les » and « fait partie ». Because the base preserves the typescript, I used a flag and left extra.tsv empty.

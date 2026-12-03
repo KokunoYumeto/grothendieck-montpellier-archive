@@ -1,0 +1,4 @@
+P03. Three marks follow c. Two form a vertical colon. The separate lower stroke curves left, with no fourth dot to make it a semicolon. I kept the extra comma in the listed place.
+P10. At the paper edge the final subscript of epsilon has the flat turn of n. A small isolated terminal trace stands above its level. I retained the terminal punctuation and did not extend the index to n−1. The sign-word calculation is recorded separately from the ink.
+P15. The last subscript of the top type has been heavily worked over. The upper and lower arrow strings identify the intended minus, but the solid ink can cover a plus. Both readings remain.
+P21. The note slopes across two lines of upright writing. I followed its baseline from inutile to the two signs at the foot of the note. The quoted adjective crosses the running text and remains unresolved.

@@ -1,0 +1,2 @@
+P21. The low mark under the one is fully crossed. A separate ell follows it and the marginal definition fixes the domain. The earlier index and the putative plus under the source epsilon stay doubtful.
+P22. The replacement word stands above the cancelled one. The long slash to its right is detached from the word and from the leader over the following clause; its editorial function cannot be determined.

@@ -1,0 +1,2 @@
+P14's label is well to the left of the two terms. The two close-ups cover the overwritten brackets and the direction of the arrow. G02 alone leaves the small label open. In X01 I used the barred m for the handwritten abbreviation of même after de; the upper and lower lines have different contours.
+The feedback paragraph mentions a checkpoint alongside finish.py, while the checkpoint rule permits a checkpoint only at 45-minute intervals. For a run finishing before the first interval I kept the scheduled-checkpoint condition and used the final ZIP as the end-of-run delivery.

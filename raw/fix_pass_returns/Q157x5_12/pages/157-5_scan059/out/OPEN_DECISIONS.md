@@ -1,0 +1,2 @@
+The missing prime in the inline intersection precedes P06. I used that adjacent insertion as its flag location. The square supplies the intended K′, but the close-up shows no prime after the inline K.
+The two K′ restrictions and the direction of extension merited a check against the diagram. P09_c01 shows the three primes and the final unprimed K in context. The direction is retained and flagged. The canceled wording at P10 is retained with its doubt mark because the stroke hides its middle.

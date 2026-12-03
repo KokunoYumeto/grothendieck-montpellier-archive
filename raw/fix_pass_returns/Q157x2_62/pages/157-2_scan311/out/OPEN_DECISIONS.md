@@ -1,0 +1,4 @@
+P04. The first low group under the stroke has a curl followed by a comma-like descender, also compatible with part of a word. Both the possible pair and the earlier verbal reading are retained.
+P08. The prose uses n for the length while the corrected display and its power expansion use ell. These name the same counting parameter; each occurrence keeps its written letter.
+P13. The upper word's tall initial favors deux. Aux and the following crossed group appear separately on the baseline, so only the latter is enclosed in the deletion.
+P20. The generic place description called this margin note absent. It is present in the base and was revised in place. The three allotted crops were also viewed rotated at unchanged scale to follow the diagonal writing. The two obscured words retain the earlier conjectures.

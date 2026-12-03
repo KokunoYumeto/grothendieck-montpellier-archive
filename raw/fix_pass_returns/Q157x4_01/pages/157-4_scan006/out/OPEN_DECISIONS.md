@@ -1,0 +1,6 @@
+none
+P01 and P02. The zigzag is confined to the first diagram. I kept its crossed-out labels and preserved the standing square separately. The very short terminal on i′ warranted the mathematical extra row X01. Its first close-up was accepted after the ordinary page allowance.
+P06, P07 and P16. Where two forms occupy one position, the deletion macro records the superseded form. At P07 the later I has its own cap and foot. At P16 the surviving tall l and the darker low letters are both visible. The plural endings cancelled on the following line determine the order les, then une.
+P09. The agreed reading strikes système. The group pictures G02 and G03 leave un and inductif standing on either side. I retained that extent and flagged the resulting phrase.
+P21. The insertion leader ends on the old et. Its stroke is continuous with the leader, with no separate cancellation across that word. I kept the old et and flagged the repetition that results.
+Run timing. The finishing instructions call for series_checkpoint.py in the same call as FEEDBACK.md and finish.py. The checkpoint script writes a new ZIP unconditionally, and checkpoints are restricted to 45-minute intervals. I scheduled that combined call at the first 45-minute boundary measured from copying the packet.

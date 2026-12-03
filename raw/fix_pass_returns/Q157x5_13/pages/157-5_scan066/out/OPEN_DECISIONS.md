@@ -1,0 +1,1 @@
+P06 has a short upright sign to the right of the identity arrow, distinct from its shaft. Both a vertical isomorphism sign and a small downward arrow fit the hooks. The open label preserves its position. The lower f′ has an unprimed U, retained as written.

@@ -1,0 +1,2 @@
+P06. The old hypothesis contains both an illegible expanse of struck French and a separately raised, cancelled fibre symbol. One close-up addresses the old wording. The other isolates the mathematical sign \(X_{\bar s}\) and its leader; the unresolved adjectives keep the existing doubts.
+P23. The green arrow has its head above b and its tail at the lower paragraph. Place a there once. The last digit of the cancelled reference has a diagonal entry like 1 and a second thick stroke consistent with 4. The live references are legible.

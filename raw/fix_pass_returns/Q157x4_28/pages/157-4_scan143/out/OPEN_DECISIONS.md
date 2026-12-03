@@ -1,0 +1,4 @@
+The overworked comparison at P07 does not distinguish an original oblique from the remnant of a correction. The page retains both readings supported by its strokes. Fixed points and singular cardinals give separate tests of the two universal readings; the tests do not supply a replacement sign.
+The point directly above p in (3.4.) resembles the i dot below and the point above the lower p in (2.3.) of scan 139. It could survive from a correction. I rendered the visible dot with the standard LaTeX accent and recorded the unexplained notation.
+The deleted prefix before X in (3.4.) and the first letter before Filt in (3.2 bis) are too heavily crossed to recover beyond the indicated possible readings.
+The final instructions require the checkpoint and finishing scripts in one call and restrict checkpoints to 45-minute intervals. The final call is timed for the first 45-minute boundary measured from copying the packet into this working folder.

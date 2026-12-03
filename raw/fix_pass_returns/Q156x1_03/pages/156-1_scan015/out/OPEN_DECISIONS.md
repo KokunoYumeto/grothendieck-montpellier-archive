@@ -1,0 +1,3 @@
+In P07 the enlarged final raised word has an uncrossed ascender. On the baseline the verb has no medial l. These observations lead to cela équivaut, with only cela and the condition gathered by the insertion marker.
+The letter of the model occurs once, inside the component notation in G04 (repeated in the overlap of G05). The curved, crossing strokes support the supplied calligraphic X. The other x’s on the page label points and are smaller.
+The two distinct closing strokes after the heading's regularity condition in X01_c01 are its parenthesis and its square bracket. The following corollary has its own pair of square brackets.

@@ -1,0 +1,1 @@
+P29 has a diagonal with a flat foot and a second figure with two bowls. A single doubtful digit would lose the visible overwrite. I used the packet's replacement convention, \deleted{2}3. There is no separate strike through the number. Its position after Corollary 2(b,c) determines the order.

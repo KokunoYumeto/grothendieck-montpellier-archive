@@ -1,0 +1,3 @@
+The superposed type labels on scans 353 and 354 have different surviving outlines. In 354 P14_c01 a separate triangle has two distinct sloping sides and its own base. In 353 P03_c01 there is only a small eye in the retraced foot of the tau. The deleted delta is recorded only on 354.
+For the canonical contraction, the source subscript may be a tau or a capital I. Its wide lower stroke resembles I, but turns right as in tau, and the contracted type is tau. Both readings are retained.
+The degree-circle and prime in the first opposite Hom are in the reverse argument order from the subsequent Hom. P06_c01 confirms the written order.

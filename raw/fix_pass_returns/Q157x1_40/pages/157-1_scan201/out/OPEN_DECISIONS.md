@@ -1,0 +1,3 @@
+P01. The location hint between the empty prefix and the opening formula also fits the manuscript page number above that formula. I first recorded “Horizontal stroke thickens and turns down at its right end” and $I'\to I$ for P01. On identifying the scope after readings.py, I corrected that row from P01_c02; P01_c01 documents the arrow in P02. The earlier figure under the final 7 cannot be identified separately.
+P14. The numbers are written once. The square ends and surviving curly waists are represented as corrections to the individual delimiters.
+X01 and X02. I used $\overline{\mathrm m}$ for the barred abbreviation, retaining its two strokes. The overwritten group in P16 has different, converging strokes. Its identity stays open.

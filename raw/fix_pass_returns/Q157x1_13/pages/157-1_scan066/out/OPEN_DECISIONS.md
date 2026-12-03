@@ -1,0 +1,5 @@
+At P03 the two loops identify an overwritten f and p. The order follows the two alternative hypotheses in the base-change statement.
+The letter at P09 is written more widely than the letter after Ob. In each the stem traverses the oval and ends on a foot. At the diagram apex the same form has heavier retracing. This supports Φ at all four occurrences.
+In P10 the high mark may belong to the overwritten p or to the standing q. Both short prefixes sit above the line and are followed by a hyphen. The right one touches the descender from fibrant. The strokes allow u or W without supporting a different letter on each side.
+The standing horizontal pointer beside Cat-fibrant has a left terminal thickening with a short upturn. The auxiliary arrow drawn in the transcription points from that annotation toward the right-hand projection label.
+The last archival instruction calls for a checkpoint in the finishing call as well as a 45-minute checkpoint interval. Both are honoured by aligning the finishing call with the first interval.

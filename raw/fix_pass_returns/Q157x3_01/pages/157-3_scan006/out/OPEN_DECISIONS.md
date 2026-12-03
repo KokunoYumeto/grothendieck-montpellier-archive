@@ -1,0 +1,4 @@
+In the square both horizontal lines have a minute terminal turn, and each is labelled with composition by v. I restored the right arrowheads in the agreed diagram.
+In P06 the insertion leader passes just above the following word. The dark lower line can be the compressed letters of isom. Its extent does not establish a separate deletion. I kept the abbreviation open. The isomorphism conclusion uses invertibility of both arrows.
+At P14 a short line enters the doubled raised loop. Scan 5 P22 has a simple raised o in the same position. An opposite category is required here, but the older ink cannot be isolated as a second sign.
+The checkpoint paragraph reserves periodic saves for 45-minute intervals, and the feedback paragraph explicitly calls for the checkpoint script in the finishing call. I treated that final invocation as the closing checkpoint.

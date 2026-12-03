@@ -1,0 +1,2 @@
+P05 and the unlisted prose « Comme f ∈ C ». The same bare C occurs in both. P05_c01 and X02_c01 confirm each separately. Since the base reproduces both, they have flags and no extra correction. X01_c01 confirmed both tildes in the written-in definition.
+P15. The upper dot can be the correction of f to i, as on the lower side. The crossbar survives. The right side is a single upright ending in an h-shaped curve; no independent arrowhead resolves whether it carries a label.

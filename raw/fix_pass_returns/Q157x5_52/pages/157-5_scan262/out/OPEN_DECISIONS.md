@@ -1,0 +1,1 @@
+P08. The mark following M lies below the baseline and is separate from the letter’s terminal stroke. I kept its position and left its identity open. Its shape differs from both long waves above the arrow.

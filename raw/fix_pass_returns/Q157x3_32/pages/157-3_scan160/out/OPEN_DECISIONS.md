@@ -1,0 +1,2 @@
+P24 and P26. The source of the unopposed map has a cap and turns left at the foot. The opposed source has an additional stroke across its base, so the latter alone retains the J/I doubt. The small loop at the upper right of the first X touches its arm. At the second X the raised mark is detached.
+P17. The smaller cat. above the last preposition belongs with the preceding comma-category formula. I kept its single occurrence and flagged the dangling preposition.

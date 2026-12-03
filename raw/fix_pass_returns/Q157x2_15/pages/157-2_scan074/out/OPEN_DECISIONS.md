@@ -1,0 +1,1 @@
+P17. The annotation traverses two body bands. I used the two overlapping page-based close-ups at their saved scale, viewed level to distinguish the two directions of writing. The short crossed character before X-morphisme and the compressed parenthetical word remain open.

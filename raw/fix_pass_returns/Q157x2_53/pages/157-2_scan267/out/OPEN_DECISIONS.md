@@ -1,0 +1,4 @@
+La lecture de la note se fonde sur M01, G02, G03 et les découpes P18, vues aussi suivant la direction de l'écriture à leur échelle enregistrée. Les obliques qui se prolongent dans la marge ne sont pas des ratures du texte principal.
+Le point ou a après le second exposant opp et la graphie abrégée ou non de « sous-jacente » restent ouverts. Le petit rond de la catégorie opposée est rendu par le même \circ que dans la dernière ligne. Le m barré est rendu par \overline{\mathrm m} comme en 263.
+X02 conserve le chiffre initial de la base, dont le tracé est repassé. Les deux signes de comparaison, strict puis large, sont distincts.
+Le script de checkpoint crée toujours un nouveau fichier. Pour concilier la commande finale avec l'intervalle imposé de 45 minutes, il n'est exécuté dans l'appel de clôture que si un checkpoint est dû.

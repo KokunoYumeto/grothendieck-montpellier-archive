@@ -1,0 +1,2 @@
+P01. Retaining the old 9-tail allows two readings of the revised folio. The ring may have been darkened as a new zero or left as the head of the 9. I put 110 first from the sequence and kept 119.
+P03. The final index on H has both a lower foot and a short, thick top. An overwritten letter is possible, but the image does not separate two complete letters or establish their order. The component comparison on scan 368 favours C. The first verb's internal strokes also intersect the descender from the line above.

@@ -1,0 +1,1 @@
+P10. The raised stroke after the loop could be an apostrophe in l'on, which supplies the idiomatic introduction to the formula. The extra initial downstroke favours plus. Fibre lacks a distinct b-ascender here. I retained the graphical and grammatical readings as alternatives.

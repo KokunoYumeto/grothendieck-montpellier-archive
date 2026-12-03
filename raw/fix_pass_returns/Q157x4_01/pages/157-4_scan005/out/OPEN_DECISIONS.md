@@ -1,0 +1,2 @@
+none
+P05 and P08. After a large closing parenthesis, one low mark and one high mark have a closed oval and a right arm. I transcribed both as α. They differ from the small forked stars and from the three-stroke stars on this same page. Interpreting them as hurried stars gives the identities in MATH.md. At the final Ψ the low and high stars both have visible ink. I retained both. The speck beside the first Φ in P05 is much shorter than the definite prime and shows no pen stroke like that prime.

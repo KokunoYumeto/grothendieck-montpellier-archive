@@ -1,0 +1,1 @@
+P07. The abbreviation could be rendered conventionally as i.e. or diplomatically as ie. Neither stop is visible in the close-up, so the first alternative records the two undotted strokes. The continuous second group also permits ou.

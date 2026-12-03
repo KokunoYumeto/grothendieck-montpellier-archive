@@ -1,0 +1,3 @@
+P01. The mark at the bottom of S lies inside its parentheses. The clear underline under Fib ends before them. Local doubt records the possible shorter underline without putting a second S outside.
+P17, X01_c01. The old ne stands to the left of the stroke through « dépend pas ». Retaining it gives « ne est indépendant ». The flag records the effect of the uncompleted cancellation.
+P18–P21. Several oblique strokes run from the line beginning « Supposons » through the diagram. Every intervening segment, including the line of prose P20 and the diagram labels, is cancelled. The short local strike in P19 is distinct.

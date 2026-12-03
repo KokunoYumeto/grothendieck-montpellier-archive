@@ -1,0 +1,2 @@
+P01. The supplied place ends before the two digits of the standing number. The common tens digit is untouched on the paper. P01 and the adjacent extra row together set one 4, the doubtful overwritten 3, and the standing 4, in manuscript order.
+P25 and P28. I turned the two saved close-ups of the margin to its line angle at unchanged scale. The horizontal que, f and soit pass between or across the diagonal cancellations. Those words belong to the main text only. The margin’s obscured final lines retain their uncertainties.

@@ -1,0 +1,4 @@
+P06. Le Φ dans « de cardinal Φ » et le π de l'indice de l'ordinal sont distincts sur la même ligne. Le second n'a pas servi à corriger le premier.
+P10/P16. Un seul amas se trouve au croisement des deux directions. La boucle inférieure et la longue sortie appartiennent à la rédaction horizontale. Les deux traits courts alignés avec la note peuvent recouvrir une ancienne relation. Leurs lectures demeurent douteuses dans les deux contextes. Le signe < qui suit en marge a ses propres branches.
+P16. Les vues entières des lignes obliques ont également été orientées à échelle constante. La note corrige la portée de l'inégalité pour les cardinaux non limites; le signe ≤ du texte principal est conservé.
+Fin de série. La consigne finale demande de lancer le script de point de reprise et finish.py dans le même appel que la rédaction de FEEDBACK.md. Cet appel est placé à la première échéance de 45 minutes pour satisfaire également la fréquence de sauvegarde imposée.

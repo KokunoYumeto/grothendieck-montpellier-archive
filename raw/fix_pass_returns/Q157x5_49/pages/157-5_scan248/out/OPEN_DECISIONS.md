@@ -1,0 +1,2 @@
+The third b in the braced display carries a horizontal stroke across its shaft. The repeated display lower on this page has a plain ascender and no prime. On scan 246 the dotted return reaches a b with a separate raised tick. The three forms are recorded at their own positions.
+The little mark immediately after C° in the functor category sits on the baseline and has no descending comma tail. The point serves as the separator of the arguments.

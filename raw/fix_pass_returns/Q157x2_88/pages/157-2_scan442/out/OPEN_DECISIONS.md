@@ -1,0 +1,5 @@
+P05 and P08. Both show a surviving T bar and a retraced S. The restriction and its target are over S_t. On scan 441 the object after ∀ belongs instead to T; the surviving cap and the following S/t determine the order there.
+P14. Compared with scan 438 P02, there is no extended flat run between these two t stems, and an e follows the second. I read tte here.
+P25. I also viewed the two tool-cut pictures a quarter-turn clockwise. The main line's le intersects the marginal writing near Z and belongs to the main text.
+P18 and X01. The inserted Z- and the numeral 1 in the base hypothesis are legible in their respective close-ups. The typed wording stands; the two mathematical issues are recorded in flags.tsv.
+Timing. The feedback instruction names the checkpoint script in the finishing call, while the checkpoint rule permits a save only at 45-minute intervals. The script always saves when invoked. The finishing call therefore tests the elapsed time before invoking it, so it only creates a checkpoint when due.

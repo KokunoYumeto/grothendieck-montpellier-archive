@@ -1,0 +1,1 @@
+P01 has two independent questions. One close-up records the cancelled letters, the other the two ends of the standing arrow. P14 contains two distinct struck lines, each shown once. Their long rules establish the extent of the replacements. The obscured opening words remain doubtful.

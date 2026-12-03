@@ -1,0 +1,2 @@
+P02 and P09. The first low X has a doubled arm at the same height. In the diagram the overwritten character has its own i-dot and a smaller separate X at lower right. The first is retraced, the second is a correction from i_X.
+P17. The place list describes an absent note, but the base already contains a marginal lemma. The ruled-off block is present once. Its row replaces that block in place. In the right-hand annotation the curved stroke under =Fib points into the baseline. Its left end belongs to that leader. The two damaged earlier labels keep local doubt marks.

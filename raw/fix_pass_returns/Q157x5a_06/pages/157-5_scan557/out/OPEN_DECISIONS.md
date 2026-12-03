@@ -1,0 +1,2 @@
+The margin cuts across the definition of S. Its digit group was viewed at unchanged scale along the direction of the writing. The grey 466 and the clean 467 are separated by text on a different baseline. I record a correction; no independent et is visible between the numbers.
+The barred shorthand after « Avec le » has the same gently bowed lower stroke as 556 P21. It is rendered with $\overline{\mathrm m}$ following CS09. The extra low a at P13 has no discernible accent and is kept as written.

@@ -1,0 +1,1 @@
+The ending of the word before 1986 fades. A second close-up isolates its right end. It shows a detached high tick and no following full-height l. The transcription retains the doubtful visible form avri without expanding the month.

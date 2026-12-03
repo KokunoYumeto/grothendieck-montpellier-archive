@@ -1,0 +1,5 @@
+P14. The compact reference at the left of the chain has two outer curves and a joined inner sign. Alpha and 3 remain possible. The rightmost shaft has the same tiny terminal thickening as the interval morphism on G03.
+P15 and P17. In the exponent on the inserted map, the mark after the dotted i ends in a dark near-vertical. At the end of the length equality the comparable stroke turns up and stays joined. The first index remains open; the latter reads i.
+P17. The annotation below the length has pi_i and ell_i, where the length above uses pi_(i-1). The interval has no closing bracket. Both features remain in the transcription.
+P20. The second pi ends against two low loops. The left loop could belong to the pen's return from pi or could be an extra zero. The singleton formula favours one zero.
+Checkpoint timing. The explicit finishing instruction calls for series_checkpoint.py with FEEDBACK.md and finish.py. That final invocation is retained in addition to the 45-minute rule for intermediate checkpoints.

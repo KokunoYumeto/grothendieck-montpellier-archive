@@ -1,0 +1,1 @@
+P18 et P19. Le L à boucle et son indice n se comparent directement avant et après « intervalles ». La rature du premier laisse voir une queue d’indice. Les deux fontes proposées pour le L rendent ici la même forme manuscrite, sans trait local qui les départage.

@@ -1,0 +1,2 @@
+P13 is the two-line marginal equation by the opening display. Its listed M01 shows the long note, so the close-up was taken on page.jpg. The looped l is rendered within the name Fl.
+P14 runs diagonally across the body and beyond the top of M01 into G03. I read the supplied pictures in both orientations at the same scale. The small star lies above and just beyond the closing parenthesis in the margin. Its attachment to either text is unresolved. The standard LaTeX command \textsuperscript preserves its position without prescribing an operation on the loop object.

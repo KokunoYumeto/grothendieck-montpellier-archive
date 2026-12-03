@@ -1,0 +1,1 @@
+At P02 and P10 the same high crossbar joins both t stems in tout. A cancellation through the word and a shared t cross were considered. The letters ou remain below the bar at both places, so both occurrences are standing. The final readings record this comparison under mine and the preliminary observations remain in seen.tsv.

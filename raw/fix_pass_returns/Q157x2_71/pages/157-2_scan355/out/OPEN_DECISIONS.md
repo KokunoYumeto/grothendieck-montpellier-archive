@@ -1,0 +1,3 @@
+In P12 the dark raised hook after the first Sigma has its own ink. A bent prime and a small epsilon fit its contour. The fixed admissible set would normally have no such index. The hook remains open, as do the shape cancelled after the next tau and the obscured strokes before the lower b.
+The superscripts on phi in P09 and P11 vary in weight. P09_c01 shows crossing strokes, P09_c02 has only two distinct points, and P11_c01 puts equivalent small marks over both inverse images. Their use as stars on the two arrows is partly inferred.
+The two legs to Ty end differently in X01_c01. The left one has a small barb. The straight-cut end on the right is kept as drawn.

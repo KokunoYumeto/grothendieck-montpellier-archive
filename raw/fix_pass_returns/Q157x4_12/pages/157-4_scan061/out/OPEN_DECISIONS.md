@@ -1,0 +1,3 @@
+The count of primes in P01 differs from P18 and from the preceding page. P01_c01 has two separate marks to the right of I; the other targets have one. I kept I'' here and recorded the discrepancy.
+The oblique P19 note crosses the body text at P16 and P17. The two saved P19 crops were also aligned in their scan positions and turned at full scale to follow its lines across the overlap. I kept the readings open where the two sets of strokes could not be separated.
+For P19 the two uncertain agreements « la structure associée » and « les structures associées » are given together so their alternatives preserve the number agreement.

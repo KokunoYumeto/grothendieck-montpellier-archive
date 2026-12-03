@@ -1,0 +1,2 @@
+P20. The marginal draft has an arrow pointing to it as well as three independent oblique cancellation strokes. I kept its position as a margin note, its overall cancellation, and the separate local striking at the start of its second line. The final clause stops after the arrow to phi-X.
+P01 and P03. The two Hom subscripts differ. The upper formula has a contiguous inward curl on the middle C, while the triangle has a plainly bare upper-right C. I used the argument types only to settle the curled form and flagged the bare index.

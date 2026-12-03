@@ -1,0 +1,2 @@
+The finite-degree obstruction test addresses the general property asked about, and the page retains its interrogative form. The three short dashes and the separate closing bracket are both visible.
+The final instructions call for series_checkpoint.py in the same call as FEEDBACK.md and finish.py, and restrict checkpoints to 45-minute intervals. To satisfy both, the final call saves its checkpoint at the first 45-minute mark, measured from the packet copy.

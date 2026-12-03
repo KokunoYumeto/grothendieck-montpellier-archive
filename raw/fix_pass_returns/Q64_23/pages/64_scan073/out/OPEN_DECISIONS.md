@@ -1,0 +1,4 @@
+P04 and P29. The small un between the two layouts completes the diagonal line Pour X′,t′,G fixés, un. I placed it once in the margin. The main formula begins at its opening parenthesis.
+P12 and P21. The tuple ends with a k whose oblique arms meet at the upright. The prose letter has a transverse bar and a separate leg descending from it. I retained k and κ respectively. They name the same map. Earlier cancelled impressions in the tuple retain doubts where the ink cores obscure them.
+P13 and X01. The scripted span for the inserted definition precedes the integer, but its leader lands after the integer's comma. I removed the text at P13 and set the same insertion at its indicated position in X01.
+P19. The low doubled trace after n could be a retraced comma or a closing quotation mark. The continuation favors the comma.

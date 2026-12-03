@@ -1,0 +1,4 @@
+P25–P26. M01 contains only fragments of the central lines. Both diagonal marginal notes are on G04; the two close-ups use their positions there. The notes support the base readings.
+P11 and P24. The short top and bottom shafts converge in the enlarged final symbol. The upper-left hook and lower-right hook are clearest in P11_c02. Both independent comparisons support the opposed-arrow convention used in the marginal definition.
+P15. X01_c01 settled the first inclusion. The place's own P15_c01 shows the separate written-in phrase, where the bar over a hooked m strengthens the inclusion.
+After « ont », G04 also shows two small horizontal strokes. X03_c01 fell just above them. I kept the base sign there: unlike the signs after « au » and « et », its lower hook could not be decided on a close-up within the allowance.

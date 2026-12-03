@@ -1,0 +1,1 @@
+The sign after the subscript C at P27 is smaller than C and centered beside it. Its strokes coalesce at scan resolution. The transcription retains the tentative star in that position. The three abbreviated instances of même range from a visibly hooked lower stroke to a nearly flat one; each has its own comparison in extra.tsv.

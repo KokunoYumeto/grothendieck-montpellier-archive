@@ -1,0 +1,1 @@
+The shared shaft in P22 has a dotted left head and a solid right one. Two consecutive implication signs would give it two shafts. The inline TikZ path records the two heads on the one shaft. In P18 the check on the surviving French required a close-up of the far end of the cancellation, in addition to the one on the struck formula.

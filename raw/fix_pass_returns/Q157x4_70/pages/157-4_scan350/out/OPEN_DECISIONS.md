@@ -1,0 +1,1 @@
+P12. The two words occupy the same space. The surviving C, small a and crossed t allow the earlier Cat to be read under Fl. A single physical underline runs beneath their common footprint. The transcription prints the superseded Cat first and attaches the underline to the standing Fl, as in the preceding occurrence of the arrow category.

@@ -1,0 +1,6 @@
+P05 has an accented ending and a central upright followed by two low groups. The prefix of the adjective stays open. The insertion gives the name \(I_\alpha\) independently of that word.
+For P11 the diagram close-up shows the foot of the i-arrow. The margin label is outside that detail. G02 and G03 show it as a compressed form that admits alpha and a.
+For P23 the insertion clearly supplies “provient”. The last strokes of the earlier word overlap, while its initial c is free of a striking. The alternatives retain the uncertainty about the cancellation.
+In P25 a separate short horizontal lies below one dash of the transition. A short lower label reproduces its position without assigning it an operation. The direction of that faint shaft follows the indicated transition.
+P25_c02 shows a separate prime above the successor subscript of X. The p-label on G05 and the repeated equality on X03_c01 have clear space there, so their unprimed indices stand. The type check is in flags.tsv.
+The feedback instructions name a checkpoint in the finishing call, while the checkpoint instructions restrict saves to 45-minute intervals. The finishing call tests whether the interval has elapsed before saving a checkpoint, then runs finish.py.

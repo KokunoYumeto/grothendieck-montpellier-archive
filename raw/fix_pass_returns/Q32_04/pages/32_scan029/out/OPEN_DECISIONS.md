@@ -1,0 +1,4 @@
+The archive image is upside down. I viewed the packet's group pictures and close-ups rotated by 180 degrees in memory, at their saved pixel dimensions. I used the original coordinate system with the crop tool's --on option. The three long, parallel grey strokes cancel the working face. The blue rewrites, outlines, rules and diagram connectors retain their local extents.
+P01 has an opening parenthesis before the abandoned V. Its blue cancellation finishes in a descending stroke with no separate closing parenthesis.
+At P15 the same vertical line that runs down to the lower χ extends up between k and g. The tikz-cd connector records it once. Reading an additional divisibility sign would give the same physical stroke two functions.
+At P24 I used the standard LaTeX command \lbrace as the first alternative for the curved left-hand mark. The adjacent circled g is clear.

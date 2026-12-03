@@ -1,0 +1,2 @@
+P31 lies inside an underline supplied by the base text. The manuscript's rule ends before the abbreviation point. P31 sets the letters under the rule and extra row 2 places the original point outside it.
+At P10 the insertion leader meets the curve before the cancelled word. There is no clearly independent opening stroke at the join. The closing parenthesis after importe supports the existing parenthetical extent.

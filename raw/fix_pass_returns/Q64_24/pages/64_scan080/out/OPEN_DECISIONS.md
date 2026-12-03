@@ -1,0 +1,5 @@
+P04, P08, P11, P15 and P21 use the musical natural. Its left stroke extends above the two connections and its right stroke below. The single upright with a low bowl at P15 is rendered as its companion flat. The letters def above the equality have no accent.
+P11 has a heavier wedge drawn over a lighter round form. The contracted-product definition settles the order; the earlier form stays doubtful. The separate hooked line under Q gathers the crossed label. NB sits at the right and is retained once at P21.
+The paired left shafts of mu are represented by the packet's bold Greek notation. They can be followed independently in (22), (23), (24) and the surrounding prose.
+At P15 the rank discrepancy is retained and flagged. The enlarged intervening operator has a circle with interior strokes, and the M on the right carries no square.
+The finishing paragraph names a checkpoint command while the timing paragraph permits a checkpoint only at each 45-minute interval. The final call gates that command on the interval and runs finish.py after writing the feedback.

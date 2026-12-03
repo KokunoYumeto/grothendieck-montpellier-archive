@@ -1,0 +1,3 @@
+P01, P16–P18. The centralizer has a taller looped initial than the short z on an edge, as on scan 29. The fixed-point exponent has a rising right arm visible separately from the straight prime. The same γ names the generator in the lower note. I kept each note at its own leader.
+P04. There is one legible κ/K candidate in the sentence. Its height relative to T and D, and the comparable κ in the Kostant-pair caption on scan 27, favour the small angular letter. The blot after normalise supplies no independent comparison.
+P12. The subscript that would make the determinant proof work differs from the written subscript. The page retains the 2 and the two r subscripts. The counterexample and the column-constant identity have separate check-event identifiers.

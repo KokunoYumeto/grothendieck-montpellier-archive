@@ -1,0 +1,2 @@
+The ending of s’identifient carries a doubt in the first text but has no decision row. I treated it as an unlisted stretch, using its own close-up. The plural ending and the surviving singular tout are both preserved.
+In the margin the last stroke of suivante approaches the f of the main text. Reading the saved picture in the direction of the note keeps the two strokes with their respective lines. The abbreviated corollary reference is transcribed without expanding ds.

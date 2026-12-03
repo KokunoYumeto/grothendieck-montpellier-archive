@@ -1,1 +1,1 @@
-none
+P16. Scan 604 P14 supplied a standing tout with a long returning crossbar on the final t. Here the return is longer and crosses both t's. A cancellation would leave the clause without a determiner. The separate low ou and the endpoints at the two t's support reading the word continuously.

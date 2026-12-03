@@ -1,0 +1,2 @@
+P07 and P11. Both occurrences correct a parenthesized argument by writing the index below sigma. Both carry the inserted X. In P07 two ends of the old crossed X emerge from the zigzag. In P11 the black strokes close over the old letter and its reading remains uncertain.
+X02. The gap after les alone would not warrant a row. The single l in the following group changes the written inflection as well, so the transcription preserves both the masculine form and the observed word division.

@@ -1,0 +1,1 @@
+For an underline starting at the tail of a joined letter I placed the TeX boundary at the next distinguishable sign and recorded the exact start in extra.tsv. The extra close-ups beyond the ordinary allowance concern the scope of negation, compatibility up to homotopy, and vrais inverses.

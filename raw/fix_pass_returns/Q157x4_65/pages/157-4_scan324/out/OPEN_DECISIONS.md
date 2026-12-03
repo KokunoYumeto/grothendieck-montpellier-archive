@@ -1,0 +1,1 @@
+The first three places cover entire tikzcd fragments. The final readings retain the supplied layout and change individual signs within it. In P03 the small stroke by the last edge remains doubtful after the single close-up of the struck grid. The overlaid initials in P14 and P15 likewise retain their doubts where the underlying strokes coalesce.

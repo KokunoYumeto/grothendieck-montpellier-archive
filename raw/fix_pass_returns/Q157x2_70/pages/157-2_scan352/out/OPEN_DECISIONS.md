@@ -1,0 +1,5 @@
+The first box has a barred capital I. The adjacent raised τ′ and the τ in the following box have a top stroke and curved foot. The mathematical role here is the source interval.
+The raised n at P37 has a rounded shoulder and rightward foot. The doubtful N/n on scan 350, P09 has two straighter uprights joined across the top. I kept that distinction.
+At P38–P39, a closing brace at the end of the range makes cancellation of the earlier closer possible. The earlier black loops also permit a retraced brace. Both readings are recorded there.
+X01 shows two round brackets independent of the leader under the insertion at P19. X02 shows a darkened lower arm on the comparison before 1. Its companion case treats length 1 separately. Neither crop establishes a correction to the base.
+The packet requires a checkpoint every 45 minutes during work and also specifically calls for series_checkpoint.py with FEEDBACK.md and finish.py at the end. I followed the timed rule for interim saves and the named command for the closing save.

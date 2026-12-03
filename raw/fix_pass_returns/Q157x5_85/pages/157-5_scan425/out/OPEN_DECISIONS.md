@@ -1,0 +1,3 @@
+P02. The listed interval ends immediately before the standing d'. Only one d is visible. P02 supplies that shared letter and the cancelled e, and the adjoining extra row removes its duplicate so that the apostrophe follows the correction.
+P05. One listed interval covers the contents of the entire cancelled corollary. Its outer cancellation is already supplied by the surrounding text. The local cancellations and unresolved readings remain inside it.
+P01. Scan 428 names the implication and explicitly refers to manuscript page 337. Its unretouched a has the right-hand return visible on the overwritten oval here. The expected final reading moves first, while both possible orders of the superimposed letters remain visible in the transcription.

@@ -1,0 +1,3 @@
+Several loci lie within the single cancelled block P06. I used its two close-ups for the order of the adjoint signs and the interlinear prefix. M02 independently shows both the curved subject S and the digit in the heading at the marginal crop's scale. The terminal diagonal obscures the article before hom.
+P05_c02 includes the page's physical right edge. The ink has a small pair around F and only one larger closing arc after it. I retained that count, using the existing sized outer delimiter.
+For the diagonal margin I viewed M02 at reading angle in memory after viewing the saved picture at native size.

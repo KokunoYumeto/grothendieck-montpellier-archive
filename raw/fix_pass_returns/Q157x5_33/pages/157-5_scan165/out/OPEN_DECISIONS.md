@@ -1,0 +1,1 @@
+The two script-U renderings in P05 describe the same handwritten universe letter. I used the calligraphic U for its hooked left entry. In X02 I used a roman m with an overline to retain the abbreviation after lui-. The bottom stroke hooks up at its left end. The numerical references in P04 and P29 were judged from the ink without consulting the cited pages.

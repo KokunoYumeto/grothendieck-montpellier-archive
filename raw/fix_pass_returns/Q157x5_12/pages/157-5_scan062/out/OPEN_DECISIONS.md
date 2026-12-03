@@ -1,0 +1,2 @@
+The alternatives at P17 distinguish a retraced p from a q replaced by p. Only the amount of ink at the left of each head differs; neither choice changes the standing factor. At P16 the separate, abandoned descender is less informative, so its original doubt is retained.
+The references (*) on G02 have crossing strokes. They provide a likely identification by sense for the marginal tag on scan 60, whose G03 shows a small, humped group by the opening parenthesis.

@@ -1,0 +1,2 @@
+In P03 all occurrences of the category letter on this page have the same curved hand. I kept E throughout, including inside the Ind construction. In P11 the first raised natural sign is legible, while the separately canceled mark over the later C remains open.
+The finishing paragraph mentions the checkpoint script, which always creates a ZIP. The timing rule allows checkpoints only at 45-minute intervals. I reserved that script for a due interval and used finish.py for the final archive.

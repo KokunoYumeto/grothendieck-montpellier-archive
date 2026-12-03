@@ -1,0 +1,4 @@
+At P13 one pen line underlines the struck adverb and the replacement term. The supplied place boundary cuts that line. Adjacent underline spans in the transcription cover both sides, and the first extra row records the raised prefix.
+At P10 the dark initial admits more than one letter form. There is no separate bar through the entire word. The term changement de base settles the standing word.
+P24 is already present in the supplied text although the location cue describes it as absent. The marked span is replaced once. Rotating its supplied pictures at native scale distinguishes the marginal triangle over S from the horizontal text. The final phrase remains open.
+The D below H on this page is doubled, visibly unlike the single-stem subscripts of scan 63. The category name after dans at P15 is also visibly doubled.

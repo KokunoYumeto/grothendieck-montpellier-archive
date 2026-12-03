@@ -1,0 +1,4 @@
+P05. The margin arrow from 3° ends after 2°. Within 3° a second leader inserts the type of the left extension just before “est conservatif”. I followed the two destinations independently.
+P15 and P22. The first H of the first formula has an interior upright; the next three H's are single. The first marginal label is heavily retraced. The second has two low crossings, also present in the reference after “dire que”.
+P16. Before F in “pour tt F” the two t stems are detached, only the second prominently crossed. This is the comparison for scan 202 P23. Here before i there is additional low writing for ou.
+The packet calls for the checkpoint script in the finishing call and also forbids checkpoints before 45 minutes of work. The finishing call tests the elapsed interval; if none is due, the verified final ZIP is the first archive offered.

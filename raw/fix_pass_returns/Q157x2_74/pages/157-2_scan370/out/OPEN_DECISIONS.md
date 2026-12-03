@@ -1,0 +1,2 @@
+P13. The upper letter could look doubled if read in isolation. Its top bar agrees with the T of C=T on the previous line. A complete curved foot below belongs to C, beside a filled two-lobed subscript. I retained the earlier C-infinity as replaced and the later T as standing.
+Unlisted ending on G04, X01. The cross of the last t in filtrante extends in a downward hook. It can carry the final e. I retained the supplied ending because the ink does not plainly exclude it.

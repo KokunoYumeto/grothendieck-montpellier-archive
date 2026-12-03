@@ -1,0 +1,2 @@
+P11 omits the independent words “on a” at the right edge of the cancelled formula. The adjacent anchor “une suite” occurs twice and a longer exact anchor overlaps P11 or P12. I restored the words in P11 itself and cut P11_c02 specifically for them.
+In P25 the marginal f and membership sign had also been transcribed into the crossed horizontal sentence. M01 and P41_c01 show the diagonal baseline and the separate horizontal cancellation. The signs remain once, in the margin.

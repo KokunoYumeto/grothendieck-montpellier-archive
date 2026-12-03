@@ -1,0 +1,3 @@
+P01. The reading 2.7.1 gives the last layer. A previously drawn loop survives in the middle place and a separate zigzag survives below the 1. I recorded the possible earlier 6 and left the other overwritten digit illegible.
+P07 and P13. The upper occurrence continues beyond h with a descending g and a terminal t. The lower occurrence stops with a detached point. I retained the two different manuscript abbreviations; only the compressed interval after g remains in doubt.
+P05. The two nearly headless shafts label morphisms in a cocartesian square. Both end with small right-hand turns, the lower one less pronounced. The direction is confirmed by the statement with f and f′ immediately underneath.

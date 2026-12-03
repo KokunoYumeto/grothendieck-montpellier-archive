@@ -1,0 +1,2 @@
+The unlisted phrase “au seul objet” required a close-up because the two visible braces change the mathematical object. X06 follows the five extra corrections. It identifies the flag and its own picture; the ink matches the base, so it has no replacement in extra.tsv.
+P07 uses the packet's underbrace convention for the long grouping line. The line itself has short upturned ends and spans both names; P07_c02 also distinguishes the two parallel strokes beneath it from the bracket.

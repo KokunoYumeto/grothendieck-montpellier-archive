@@ -1,0 +1,4 @@
+P02 has visible strokes inside and outside the rectangular outline. The two readings keep the proposed older psi or treat the inner strokes as part of the boxed sign. G02 and G03 have plain squares where no older stroke is visible.
+P06 ends at the physical paper edge. I kept the visible abbreviated stem and the uncertainty about a terminal stop. At P11 the next line supplies the rest of the split word.
+P03 spans more than 700 scan pixels. Its first crop locates the ends of the deletion. The second isolates the diagram name and its index. At P11 a first edge locator reached the preceding line, and the next crop reached the intended line.
+The cross-page comparison of the barred m also changed the unlisted occurrence on scan 475. Both close-ups show an upper straight line above the bend in the lower stroke.

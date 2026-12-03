@@ -1,0 +1,3 @@
+The curl at the foot of the initial I in P02 has no separately traceable cancellation. I kept it as the letter's foot. The cancelled word in P12 keeps the supplied illegibility macro because the initial descender alone does not identify it.
+P24 has a small detached mark above the two equality strokes and below the cancelled annotation. I used the standard LaTeX command \doteq. The product comparison has a curved left end and no separate lower rule.
+P25_c02 landed in the blank right margin. I used P25_c01 for the changed comparison and product subscript, G03 and G04 for the factor bracket, and the complete page.jpg for the final raised c.

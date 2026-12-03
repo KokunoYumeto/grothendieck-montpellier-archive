@@ -1,0 +1,3 @@
+The abbreviated même after elle- uses the same standard $\overline{\mathrm m}$ as scan 44. The pen drew a straight upper bar and a separate wavy lower stroke.
+P08 has a definite short stroke at superscript height, horizontally over the first subscript letter. Both attachments are recorded. The Y below b has a fork and falling stem, unlike the crossing strokes of the X under a.
+The feedback instruction mentions series_checkpoint.py at finish, while the checkpoint rule expressly limits saves to 45-minute intervals. I apply the interval rule to intermediate archives and the feedback instruction to the specifically named final handoff checkpoint. Both finishing commands run together; the handoff does not start another interval.

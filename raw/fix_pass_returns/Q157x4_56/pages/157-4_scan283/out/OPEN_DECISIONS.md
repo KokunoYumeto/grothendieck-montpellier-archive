@@ -1,0 +1,3 @@
+The sideways hypothesis continues the words « tel que ». The saved P18 crops were also read after a quarter-turn at their original scale. The lower, scratched diagram stays inside the cancellation and the intact upper diagram supplies the standing arrows.
+The occurrence of Fl C is outside the numbered places. X02_c01 documents the letter for the flag after the change from C to M at P06. The text retains C here.
+The feedback instruction requests both series scripts in one call. The checkpoint rule fixes a 45-minute interval. The finishing call is timed to the first checkpoint so that the two instructions can both be followed.

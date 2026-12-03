@@ -1,0 +1,3 @@
+The strokes through the central implication cross several neighbouring elements. The two vertical shafts reach its arrowhead. The crossing strokes extend into neighbouring cancellations, so the transcription leaves the arrow label empty. The cancelled D in the left branch has one upright, while the D before asphérique has two.
+
+The finishing instructions mention the checkpoint program and also set a 45-minute interval with no intervening checkpoints. The finishing call tests that interval before invoking the checkpoint writer. The final archive includes the work completed before the first interval expires.

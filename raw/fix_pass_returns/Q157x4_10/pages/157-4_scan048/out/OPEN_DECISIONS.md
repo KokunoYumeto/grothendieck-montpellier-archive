@@ -1,0 +1,2 @@
+X01. Isoler la touche noire en haut à droite de I par un point en exposant. Son emplacement est lisible, sa fonction reste inconnue. Les I voisins se terminent à leur barre. Le petit trait n’a ni la longueur d’un prime ni le contour d’un cercle.
+P03. Employer la notation de la lecture fournie pour le point inférieur de f. Sa position et la continuité de la phrase favorisent la lecture comme indice.

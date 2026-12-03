@@ -1,0 +1,2 @@
+P14 is the end of slanting writing among two horizontal body lines. The longer crop establishes the separate lower bar and the direction of the fragment. Its attachment remains uncertain, so it is recorded as a marginal fragment at the supplied position. Both complete group views were aligned in memory at their saved scale or larger to trace the lines.
+The finishing instructions request a checkpoint in the same call as FEEDBACK.md and finish.py. The release is timed to the 45-minute checkpoint, so that one archive serves both instructions.

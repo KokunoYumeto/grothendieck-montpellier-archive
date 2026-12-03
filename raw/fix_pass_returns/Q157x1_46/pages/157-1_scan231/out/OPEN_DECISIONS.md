@@ -1,0 +1,1 @@
+At P12 the heavy patch to the left of the N lies on the cancellation. It could conceal an abandoned initial. The strokes give no separate letter there, so the transcription records the legible struck words. At P10 a triangular outline survives inside the darker patch, which supports the existing doubtful A.

@@ -1,0 +1,2 @@
+The checkpoint instructions give a 45-minute interval and also expressly put series_checkpoint.py in the final call with FEEDBACK.md and finish.py. The pages took less than one interval. The final call follows the explicit closing instruction and supplies the single checkpoint for this run.
+One adjective was removed from the original P19 ink description to meet its twelve-word limit. Its recorded first reading is preserved.

@@ -1,0 +1,2 @@
+P18 leaves the existence of the short cancellation open. The word et is legible, and both the crossed and the standing word fit before « a fortiori ». The doubt therefore concerns the stroke alone.
+The feedback instruction mentions a checkpoint alongside finish.py, while the checkpoint section expressly limits checkpoint ZIPs to 45-minute intervals. I apply the timing rule and run the checkpoint helper with the final command only if an interval is due. The final ZIP records the whole run.

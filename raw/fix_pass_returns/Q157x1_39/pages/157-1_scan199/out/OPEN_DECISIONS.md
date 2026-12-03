@@ -1,0 +1,1 @@
+The catalogue gives a single-letter label at the first display and its doubled form at the second. I used x and xx after comparing the references in the text with the crossed marks and the separate stars on u. At P04 the initial short curl under the restriction could also be an abandoned pen movement for the brace. The earlier reading of the cancelled u remains in doubt.

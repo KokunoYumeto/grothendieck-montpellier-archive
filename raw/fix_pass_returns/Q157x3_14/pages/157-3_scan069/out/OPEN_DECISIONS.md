@@ -1,0 +1,1 @@
+The row P28 covers the adjective but excludes the surrounding underline command. The only lower stroke in the close-up is the return of the g. The separate extra removes the underline command from the preceding stretch and leaves its braces as an ordinary TeX group, so the two edits have disjoint extents.

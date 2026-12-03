@@ -1,0 +1,4 @@
+P03 and P04. Both forms have a lambda-shaped fork and an extra lower hook. The second is written more lightly. Nothing in the character distinguishes the two letters, so the same alternatives are retained.
+P07. The extra S-shaped stroke is superimposed on the first mu stem under the product. I used the deletion macro for the superseded letter; its curve remains visible on both sides of that stem.
+P13. The ordinary group adjective runs into the physical right edge. The thin tall strokes are at the edge, so I retained the reading beginning ensem- as doubtful instead of adding an early ascender.
+The feedback clause also mentions a final checkpoint, while the timed checkpoint instruction restricts those archives to 45-minute intervals. This run reached its last page before the first interval. The finishing call tests the interval before invoking the checkpoint script and produces the final archive immediately.

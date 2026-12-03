@@ -1,0 +1,1 @@
+The discrete-object inclusion also occurs on scan 631. There the I label touches the exit of the bowl in P25, and P29 is written diagonally. Here both bowls in P16 end upwards in isolation. Against the downturned u of (2.3.5), these favour v. The earlier open readings include v.

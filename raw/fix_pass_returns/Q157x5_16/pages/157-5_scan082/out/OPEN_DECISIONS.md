@@ -1,0 +1,2 @@
+The lower cancelled word at P03 has an underline shorter than the word itself. Its individual letters cannot be aligned with the two ends of the line under the cancellation. The underline is retained on that word and ends before the replacement above.
+The final nasal stroke in cofibrations at P02 has a substantial downward return. At scan 80 P11 it is a separate flat dash. The respective plural and singular readings follow those different endings.

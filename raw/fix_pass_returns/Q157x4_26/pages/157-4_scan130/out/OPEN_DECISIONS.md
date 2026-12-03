@@ -1,0 +1,2 @@
+In P08 two full-height strokes group the display. The outer one starts before p. Two dots coincide with the upper part of the inner one. Its lower loops join its cusp and foot, so the transcription gives a colon and the two braces. A separate canceled letter at the cusp cannot be distinguished.
+In P12 the short upright on the left of the two-row list is transcribed as a vertical line. The hand draws a curly brace on the right. The parenthesized “def” is centered over the equals sign. The mark above the last M is canceled.

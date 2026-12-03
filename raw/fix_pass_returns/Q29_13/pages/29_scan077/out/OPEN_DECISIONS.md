@@ -1,0 +1,2 @@
+P08. The supplied margin band shows the separate lower note. The diagram is higher in the left margin, and the two close-ups from page.jpg show both downward arrows and the complete subscript. Its inner letter can be u or omega.
+The finishing paragraph also mentions the checkpoint command. That command writes an archive each time it runs. The explicit 45-minute rule governs checkpoint creation, and the final ZIP is verified by finish.py.

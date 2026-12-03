@@ -1,0 +1,5 @@
+The three margin IDs all point to the left-hand band. The upper-right note belongs to (30), the diagonal left note discusses an intrinsic description, and the middle-right NB accompanies (31). The appropriate group or full-page picture supplied each actual location. The existing left-hand pictures were also viewed at the same scale with their lines horizontal.
+In (30) the lower t-shaped strokes and the curved 2 occupy the same space. The separate raised t, the smaller notation in the margin and the doubling map favour 2 as the final lower mark.
+Before morphisme the earlier apostrophe remains above the new e, and the horizontal cancellation passes through applic. The original article and added e record the revision.
+The mark following ens could punctuate a short nominal phrase or supply the reduced preposition à. The two points and the three-element interpretation are preserved.
+In (32) the cancelled clause was read once under its stroke. Its doubtful portion retains the base reading. The narrow open space between the joined strokes before section is still visible in the close-up.

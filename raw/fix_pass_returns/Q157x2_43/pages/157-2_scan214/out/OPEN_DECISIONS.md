@@ -1,0 +1,7 @@
+All four margin rows are assigned the same picture by the locator. Their physical anchors are distinct. P29 is the upper right note (P32_c01), P30 the short reference underneath (P32_c02), P31 the upper oblique note on the left (P29_c01), and P32 the longer NB below it (P30_c01, P31_c01, P32_c03).
+The saved pictures were inspected in their original orientation. The same complete images were also displayed rotated at unchanged scale to follow the diagonal writing. This reveals where the body's f-star crosses the marginal sentence. No additional area of the scan was cut in rotating them.
+P01. The letter pair matches the notch and long tail on 213 P18. Here the definitions under the two letters distinguish them from the capitals S′ and S. The label under the dense cancellation stays doubtful.
+P03. The heading carries two full sets of strokes. The dark p descender and digit with a top bar support Proposition 5 over Théorème 3. The reference « prop. 5 » on this page is consistent with that order.
+P26. The baseline se and the raised fera occupy different levels. The prior crossed t remains visible. The older whole word is uncertain.
+P31. The paired strokes after et can express an abbreviated même. The lower stroke is unusually flat, so the alternative remains.
+P32. The slant of the body text distinguishes its f-star from the words « que la validité ». Several short stretches where the two baselines cross remain open.

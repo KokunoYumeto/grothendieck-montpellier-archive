@@ -1,0 +1,4 @@
+P03. The zigzag crosses the direct c-to-x arrow. The diagram notation for this row represents the cancellation; the square conditions are read from the surviving arrows.
+P14. Its first close-up caught a word of the slanting note. I used G03 and G04 to follow the baseline of ou d'exemples.
+P20 and P23. M01 includes two intersecting directions of writing. I inspected the packet cuts at their saved size and turned those same pictures in memory for reading. The long horizontal leader belongs to the interlinear qualification at P13. The inclined comparison with a groupoid belongs in the margin. Several words of its last example remain conjectural.
+Checkpoints. The feedback instruction mentions the checkpoint script in the finishing call. The timing rule allows checkpoint ZIPs only at 45-minute intervals. The finishing call will invoke that script if an interval has elapsed. The final ZIP is saved on completion.

@@ -1,0 +1,4 @@
+At P09 the word ens recurs after the full word ensembles. Its low strokes match the abbreviation before des flèches on G03, so both occurrences in the sentence stand.
+At P21 the mark under X has a second descending exit, whereas the mark under Y is a single returning curve. The cropped forms distinguish u and v. The two diagonal signs belong to bilocalization. The backslash and tick examples in CS14 and CS12 describe different constructions.
+At P25 the initial ascender and absence of a q descender weigh against équivalences. The internal contraction leaves the proposed expansion uncertain.
+At P27 the cap arches over a clearly separated short upright. On scan 231 P09, the bowl instead curls back across a heavy stem. These are different constructions of P. The style, and hence the interpretation of the operator on this page, remains open.

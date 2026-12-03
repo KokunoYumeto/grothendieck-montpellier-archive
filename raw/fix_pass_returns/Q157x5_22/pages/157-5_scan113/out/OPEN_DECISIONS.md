@@ -1,0 +1,2 @@
+P07. The upper open curve agrees with the c on each category. A darker loop below it might be an earlier f. The written alternatives localize that doubt to the subscript. The second line of (6.1.14) supplies a clear comparison for « localiseurs ».
+P08. The middle superscript is the least complete of the three. It merges with the parenthesis. Its interpretation as a star uses the repeated restriction operation and is marked SENSE.

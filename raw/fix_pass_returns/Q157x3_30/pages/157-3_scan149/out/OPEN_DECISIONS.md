@@ -1,0 +1,4 @@
+Les marges se prolongent sur plusieurs vues. Les vues entières G03, G04, M01 et M02 ont été alignées dans leurs positions enregistrées et orientées suivant la marge, sans prendre de nouveaux pixels du scan ni réduire les images. Les textes courant et marginal se croisent en P17, P38 et P39.
+Dans la deuxième note, plusieurs mots supposés (« effet de… ») appartiennent à « suffit de l'existence » sur les lignes principales. Les mots de la marge illisibles au croisement restent indiqués comme tels.
+L'ovale barré suivi d'un point d'exclamation en P22 n'a pas d'interprétation mathématique assurée. Le texte en garde les deux formes graphiques possibles, à sa position haute.
+Pour les signes ressemblant à une égalité après « de », le m barré note l'abréviation de même. Le signe se retrouve avec les mêmes courbures que sur la page 148.

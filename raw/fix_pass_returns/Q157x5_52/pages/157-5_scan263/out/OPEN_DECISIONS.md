@@ -1,0 +1,1 @@
+X01. A thick downstroke could be an attempted correction of 9 to 1. The bowl and stem together form a legible 9 and a separate replacement stroke cannot be distinguished. The transcription keeps 93 and the flag records the expected 13. At P18 the overlapping contours do not identify the last digit with the same certainty.

@@ -1,0 +1,4 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q157x1_23, Q157x1_23_157-1_113.
+P12's assigned M01 shows the cartesian square. At step 2 I identified the legible gray marginal number and arrow in G04. The readings distinguish a separate sign. Checking the lower-right position named in the list shows a dark fleck; the upper margin check is blank. I recorded only a doubtful dot. The gray 113 and arrow at the opposite edge belong with the archive foliation.
+X01 checks the apparent mismatch in Définition 4. Its digit has the low loop of 6, while the proposition heading has 7 written over that loop. I left the reference as written and flagged it.
+For P05 the tall l in the middle and the final t can be read independently of the opening. The written ending is retained, with a doubt around the proposed opening only.

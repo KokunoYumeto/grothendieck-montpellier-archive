@@ -1,0 +1,1 @@
+The loop before « où » could be a rewritten comma or an abandoned sign. Only the comma has an identifiable trace, so the single-candidate doubt records that limit. For overwritten variables, the doubt is confined to the obscured earlier letter.

@@ -1,0 +1,2 @@
+P01 and the unlisted in-text reference name the same equality. In P01_c01 the interior mark has one white eye. In X01_c01 the reference runs into the ends of its parentheses. The second occurrence supplies no plain correction and the form of the display label remains open.
+In P14 the stroke through the top wording and the diagonals through the paragraph affect different lengths of text. The elevated replacement survives. The last displayed implication stands below the enclosing stroke; the two flecks at its left remain uncertain.

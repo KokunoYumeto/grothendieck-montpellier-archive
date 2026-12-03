@@ -1,0 +1,3 @@
+At P23 the letter groups admit a different word division from the single supplied reading. The form induite in G02 gives an on-page comparison for n'induisant, and the following words « pas un iso … des π₀ » specify what the map fails to induce.
+P34 has a single shared suffix jectif. I retained the supplied readings of the old and new prefixes, limiting the revision to the ink on the left of the shared j. The underline under pas on the preceding segment is separate.
+P40 crosses the main writing obliquely. The two orientations of the packet crops, viewed at their original scale, distinguish the note's component counts from the cancellations on the lemma line.

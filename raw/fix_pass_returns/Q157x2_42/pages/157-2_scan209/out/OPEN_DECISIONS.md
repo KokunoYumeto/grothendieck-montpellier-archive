@@ -1,0 +1,4 @@
+P01 and P11 contain legible surrounding text and dense cancellations. The marked doubt is confined to the covered characters. The double left side of the standing interval symbol is especially clear in P05_c01 and X01_c01. P11 also has interior crossing ink, which cannot be identified as a separate earlier letter.
+P20 has one written Cat at the source. Its slanting horizontal meets the t, leaving its status as a cancellation unresolved. Both alternatives use that single word.
+P24 could be a numeral or a capital. The rounded upper turn favors 2. The detached speck down-left gives little support for reading punctuation.
+At P19 a mark near the end of the preceding line prompted a check of the slice index. The clear slash and S agree with the first reading. No additional exponent can be identified.

@@ -1,0 +1,4 @@
+P03. Both supplied alternatives have or. The enlargement separates i, its dot, the stops and the low e. The transcription keeps i.e. and flags the consequence if read as a general assertion about quasi-coherent modules.
+P06. The numbered place cuts through a TikZ coordinate. The two diagonal strokes cross blank paper beside items 5 and 12. Preserving the coordinate keeps this mark at its actual position.
+P11 and P12. The two faint notes are legible in their own close-ups. The subscript 3 is marginal and is kept out of the sentence about S₁ and S₂.
+Run close. The feedback instruction names the checkpoint script in the finishing call, while the timed-checkpoint instruction permits a checkpoint only at 45-minute intervals. The finishing call tests the elapsed time, runs the checkpoint script if due and then runs finish.py. This avoids saving an early checkpoint or delaying the final archive.

@@ -1,0 +1,4 @@
+P01. The right diagonal of the diamond points down. Its element annotation has a thick left head as well as a right head, while the two x-to-x annotations below have plain starting bars. I kept the distinction without treating the diagonal as an isomorphism.
+P10. The raised remnant is a top serif joined to a stem inside m. I recorded an overtyped character with its identity open. The visible multiplier and the following point are clear.
+P19, P27 and P35. The prime is printed as a serifed l crossed diagonally. In both handwritten level labels the pen makes a distinct loop, transcribed as script ℓ. They denote the same prime.
+P31. I considered an equals sign, two dashes and paper discoloration. The two unequal brown traces have diffuse edges and no adjoining text. I recorded their appearance in seen.tsv and omitted a mathematical margin note.

@@ -1,0 +1,4 @@
+P01 has both a round G and a forked K at the ends of the multiplication arrow and on the fibre. Their order is less clear than their presence. The continuous argument in K determines the order used in the transcription.
+P03 has a distinct stroke over Ker with one oblique at the left. I used the standard overleftarrow and overline alternatives to preserve the mark without assigning it a new algebraic operation.
+The two margin rows have the same location description. Once the readings identified them, I assigned the example to P06 (P04_c01) and the sideways words to P07 (P06_c01). A quarter-turn of that same close-up made the sideways strokes legible at their saved scale. The example has a leader into the text after S.
+The allowance was exhausted with each mathematical place enlarged. Further cuts were refused. The abbreviated qualifiers and crowded fibre indices that the existing pictures leave unresolved retain doubt marks.

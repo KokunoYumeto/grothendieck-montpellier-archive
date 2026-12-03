@@ -1,0 +1,2 @@
+P20 has a vertical wavy isomorphism mark alongside the double arrow. I used the standard LaTeX command \wr to retain its orientation. The separate looped character before alpha remains doubtful.
+In scan 296 P12 the small cross after Cr runs into the opening parenthesis. Here the raised marks stand after the closing parentheses, and the freestanding star in the display above the diagram supplies the comparison.

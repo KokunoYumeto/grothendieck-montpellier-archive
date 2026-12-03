@@ -1,0 +1,4 @@
+P01. The body line and the slanting marginal note share ink at the possible negation. I left pas and absence open, with pas first from the question about examples.
+P13. The two corners do not join. I retained the supplied doubtful bracket as a possible reading and did not add a partner to it.
+P18. The further close-up X01 was taken to test the numerical reference alongside this place. The final digit has an angled head and descending stem: the ink confirms 107. This manuscript page is itself 107 and has no définition 2. I kept the reference and flagged it, so no extra replacement is warranted.
+P24. The whole proposal is crossed diagonally. Smaller horizontal cancellations and the intervening replacement belong inside that outer cancellation. Both exclamation marks and the low X remain legible across the obliques.

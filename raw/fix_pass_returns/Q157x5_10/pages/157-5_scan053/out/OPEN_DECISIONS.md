@@ -1,0 +1,3 @@
+The marginal note crosses P15 almost at right angles. I inspected G03 as saved and also turned the same pixels through a quarter turn at native scale. This follows the contested stroke through the f of the marginal cofibrations. The word in the main line stays in place with its reading open.
+The examples introduced by “(tels” have no matching closing stroke after “donné.” I kept the manuscript punctuation and identified the omission at P10.
+The final-call paragraph asks for both series_checkpoint.py and finish.py, while the checkpoint rule permits a checkpoint only at a 45-minute boundary. To satisfy both, the two scripts will run together at the first such boundary.

@@ -1,0 +1,3 @@
+P01, P03–P05. The cancelled lower labels can resemble stars in isolation. Their ink is denser than the separate star between factors; the standing arrows use f, f′ and g. The conjectured old subscripts remain in doubt.
+P07. Two lower strokes after the first g and f favor the originally indexed version. The diagonal cancellation obscures the opening of the last factor.
+P13. X01_c01 shows a small incidental-looking point above and to the right of the heavier point between the c's. Its relation to the product dot is unclear. There is insufficient ink to assign a different operator, so no extra change is made.

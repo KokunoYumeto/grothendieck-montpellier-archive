@@ -1,0 +1,1 @@
+P01 is the small cancelled diagram at the top of page.jpg. G01 begins below it, so its single close-up uses the page locator. The bar over a cursive m in the lower-right diagram label and the last body line is rendered with \overline{\mathrm m} in both places.

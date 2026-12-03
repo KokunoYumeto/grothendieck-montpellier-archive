@@ -1,0 +1,3 @@
+The small note about which Sylow subgroups come first is beside the heading. The assigned M01 mainly shows the triangle. P09_c01 is a packet close-up from the corresponding region of page.jpg.
+For P08 I turned each entire oblique close-up to the direction of its arrow, preserving scale and borders. Both arrow labels are tildes. The digit-like shapes arose from reading the slanted writing horizontally.
+In (3) the outside bowl and stem give D. The heavier internal curl can be retracing and does not securely identify an earlier letter. In P05 the marked capital's inner loop differs from the smaller G beside it, but its alphabet remains open.

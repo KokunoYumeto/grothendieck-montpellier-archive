@@ -1,0 +1,1 @@
+P11's two lines require different placements. I put the small parenthesized mark on the display in X01, writing its compact crossed centre as \ast, and retain d'où on the next line. The precise central strokes merge. The opposing curves and the display baseline determine the placement.

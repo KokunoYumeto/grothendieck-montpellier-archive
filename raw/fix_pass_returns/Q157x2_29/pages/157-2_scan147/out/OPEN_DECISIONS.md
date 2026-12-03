@@ -1,0 +1,3 @@
+P02. Two visibly different forms occur on this sheet. After « Corollaire » the additional horizontal run gives « Soient ». Beneath « Dém » the short continuous form is « Soit ». The singular noun in the first sentence does not change the written ending.
+P25 and P26. The missing r and the low comma both survive close inspection. The notation earlier on this page identifies the projection and the category, so the transcription keeps these marks and flags their contexts.
+Checkpoint timing. The finishing paragraph names a checkpoint command, while the checkpoint rule reserves numbered archives for 45-minute intervals. The run is finishing before its first interval. The final call guards the checkpoint command by elapsed time and runs finish.py with the feedback.

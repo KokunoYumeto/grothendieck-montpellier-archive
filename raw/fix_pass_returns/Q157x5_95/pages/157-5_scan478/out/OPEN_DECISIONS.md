@@ -1,0 +1,1 @@
+At P06 the standing Fl is reinforced over an earlier initial with two uprights. Its continuation runs across the foot of the l. I retained Hom as a doubtful undertext, using the clear Hom to the right as a comparator.

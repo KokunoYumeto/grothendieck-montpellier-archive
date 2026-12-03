@@ -1,0 +1,3 @@
+P03 and extra row 1. The base puts the added clause before the description of M. The leader ends after the comma of « pseudo-topos », before N. The noun phrase is carried into P03 and its old occurrence removed together, so the addition can be printed at its landing point without duplicating text.
+P07. The two comparisons each have two waves above a separate straight line. The standard command \approxeq prints these three strokes.
+P05 and P09. The cancellation covers the distinguishing strokes. The transcribed digits and words under those lines keep the supplied alternatives. The separate final 1 and the following word « foncteur » stand clear.

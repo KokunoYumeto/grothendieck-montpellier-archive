@@ -1,0 +1,1 @@
+I checked three possible corrections outside the listed readings. X01 does not establish a final x in the word before classes. X02 shows the descending curve of L in Le risque, and X03 shows the endings in tes lettres. I retained the base text at all three places.

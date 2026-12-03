@@ -1,0 +1,2 @@
+At P09 the upper peak has the same meaning as the clear wedges after A on this and the preceding page. The close-up separates a lower dark impression from the upper peak. Its strokes do not establish another mathematical symbol. The open reading places the illegibility directly underneath the known wedge.
+At P04 the assignment arrow has an upright at its left end. The corresponding arrow on scan 39 (P21) starts with a free shaft. This visible difference accounts for the two transcriptions.

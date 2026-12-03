@@ -1,0 +1,2 @@
+The handwritten title and the pale reverse-side printing overlap. I kept the packet's reading orientation for the print and compared its characters within the printed listing.
+For P07–P12 the blind reading associated the traces with the terminal field. The bounded place in each line is the preceding three-character field, between M06 and the doubtful terminal field. Its close-up yields no continuous outlines sufficient to identify the three characters, so each retains the illegibility macro.

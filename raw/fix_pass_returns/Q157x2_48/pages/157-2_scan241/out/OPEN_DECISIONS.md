@@ -1,0 +1,4 @@
+P05. The two nearly parallel strokes before W resemble the sign after elle- inside P16. The latter is read as elle-même in context. The lower stroke in P05 has little of the internal turn of CS09, so I retained the supplied graphic notation for this adjacent sign.
+P16. The enclosing deletion and the subsequent standing arrow are outside this row's replacement span. I retained the internal cancellations in their places. The close-up on objet shows both a looped descending f and a crossed t. Their order of writing is uncertain.
+X01. An apparent car in the parenthesis would reverse the implication. I used the mathematical extra-row close-up to check it. The large curve is the opening parenthesis; a separate looped d begins donc. The first reading stands, so there is no extra change to enter.
+P26. I also read the saved crop turned to its writing angle at the same scale.

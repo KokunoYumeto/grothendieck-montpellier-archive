@@ -1,0 +1,3 @@
+The two rows located only by page.jpg did not distinguish the margin positions before the readings opened. The first sighting recorded the sideways pencil under P22 and the separate sheet numeral under P23. The revealed text places P22 at XIX and P23 at the sideways note. The answers retain the original independent sightings, cite the matching crops across rows, and identify the sheet numeral separately. The faint mark at XIX remains open on G04.
+
+P15 is embedded inside a parenthesis whose final stroke the base supplies outside the place. The close-up shows two closing curves in all. Writing (3) at the place retains both at the intended positions.

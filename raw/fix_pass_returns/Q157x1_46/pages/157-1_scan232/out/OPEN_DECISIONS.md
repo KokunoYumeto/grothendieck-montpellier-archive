@@ -1,0 +1,2 @@
+At P02, P06, P07 and P08 the two horizontal bars close a slanted cell. Only its upper-left and lower-right strokes project. The page uses this natural-shaped sign in the role paired with flat. Each occurrence was judged on its own close-up.
+At P04 the upper bowl and upright of P remain visible under the strokes producing A. The shared subscript is transcribed once. At P08 the residual straight leg and bar under beta belong to A. For both overwritings the cancellation macro represents the replaced letter.

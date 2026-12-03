@@ -1,0 +1,1 @@
+The two extra close-ups tested possible corrections outside the listed places. X01 shows the singular vide and X02 the target a. I kept the readings and recorded the discrepancies in flags.tsv. The mark immediately before dans at P05 may repeat its beginning in abbreviated form.

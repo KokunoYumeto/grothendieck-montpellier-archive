@@ -1,0 +1,4 @@
+P10's right-hand parenthesis is a separate curve before the tip of the insertion mark. The corresponding left curve is missing, so the transcription preserves the unmatched delimiter.
+P11 is a cancelled paragraph. Separate rulings and diagonal cuts extend from its first words to its last line. The final argument G protrudes beyond a horizontal ruling but belongs to the same withdrawn comparison. I retained the paragraph as a deletion and kept unreadable groups doubtful.
+P16 and P17 use a short arched u where the diagram has U. G04 shows the two forms next to the two Fs in the same display. I recorded the letterforms and identified their common intended object in MATH.md.
+For the diagonal marginal note P26 I also turned the existing G01 and P26 pictures to reading angle in memory, maintaining pixel scale and the full extents. The opening parenthesis is visible; no separate closing stroke can be distinguished beside the writing of the main text.

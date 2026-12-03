@@ -1,0 +1,5 @@
+The note crosses the lower body on a diagonal. The saved M01 and P21 pictures were also viewed turned to its writing angle at unchanged pixel scale, with no new scan cut or saved file. This separates the brown body text from the darker continuation of the note and recovers (39) underneath.
+In (35) a wavy stroke beside a straight one is rendered with a rotated \simeq using \rotatebox. The two comparisons on the left of (38) include downward arrows.
+The où clause has its own row P11 and appears once. The low star beside i in P10 is visible; no cancellation reaches beyond its strokes. Its mathematical interpretation remains unresolved.
+The cursive capital for subsets has the long upright and folded bowl of scan 33 P16. Both places retain the same uncertainty about its alphabet. The six-point star on primitive vectors agrees with scan 33.
+The last dark marginal capital has a broad open mouth and no clear middle arm. The favoured transcription is C with subscript Delta. The smaller omega at the end has its own underline.

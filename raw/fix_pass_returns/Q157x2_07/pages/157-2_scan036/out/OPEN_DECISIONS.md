@@ -1,0 +1,2 @@
+P02. I read the free-standing dotted group before catégorie as « ind. » and left the article and obscured cancellations open. The descending arm of the interlinear K ends at its baseline; the lower sweep meets the insertion stroke. The punctuation around the interlinear phrase is obscured, including its proposed closing parenthesis.
+P11. A curved stroke separates H= from the raised o and ends at the indexed H. I treated H= as written in there. The small circle belongs to the source category.

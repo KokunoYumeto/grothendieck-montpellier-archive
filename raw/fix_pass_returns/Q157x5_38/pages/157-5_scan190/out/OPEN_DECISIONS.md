@@ -1,0 +1,2 @@
+P01 covers the diagram, including its cancelled label. The answer retains the diagram arguments and crossed lines within the supplied TeX span. The ink supports C in the lower middle object but does not distinguish retracing from an overwritten C.
+P09 begins inside a revised line. The interlinear dit seen in the first inspection belongs to the preceding anchor. Only the words within the listed place are replaced.

@@ -1,0 +1,2 @@
+The margin question describes an absent note although the base includes a doubtful closing parenthesis. The full closing curve and two clipped strokes are visible at the physical edge. I retained the curve and marked the preceding character illegible.
+The caret in the explanatory line has no letter below it. I retained the base's phantom-letter notation. The left relation in the diagram has a wavy upper stroke and straight lower stroke, while the right relation has two short straight strokes.

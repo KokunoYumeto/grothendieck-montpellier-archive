@@ -1,0 +1,1 @@
+The relation at P24 has a pointed shaft, another bar and traces of an oblique. I kept an underlined arrow and an inequality as alternatives. In P25 the long return of the first j is clear. The short retraced inner index is less definite, so only that index retains alternatives.

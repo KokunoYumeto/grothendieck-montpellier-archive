@@ -1,0 +1,3 @@
+At P08 both left objects and their arrow are crossed by the same zigzag. The f between columns belongs to the standing right arrow. The diagram retains the supplied phantom-arrow convention to display the cancelled arrow alone.
+At P28 the diagonal note is also visible at the edge of P29_c03. The one-look rule retains the doubtful struck reading. At P29 the images were also viewed sideways at native scale. The fork of Y in the phrase about the origin of coefficients matches Y in the following functor, despite the type issue in the flag.
+The main text has “Les notions … est stable” in G04. The manuscript’s singular agreement is retained.

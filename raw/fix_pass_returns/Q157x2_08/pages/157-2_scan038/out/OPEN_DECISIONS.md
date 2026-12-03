@@ -1,0 +1,3 @@
+P14. The marginal lines run diagonally. I inspected the tool's two saved close-ups upright and turned them in memory at the same pixel scale to read their line endings. There was no additional cut. The long stroke crosses three lines and ends in a hook below the text. Its function is uncertain, so I retained the margin note and recorded the stroke in the evidence.
+P13. The place spans the interior of a pre-existing deletion. I kept its single enclosing deletion and confined the remaining doubt marks to the affected words. The faint final strokes allow both endings of « provient / provienne ».
+P12. The curve after Hot has a zigzag across it. I retained the two possible states of the closing parenthesis. The following full stop is separate.

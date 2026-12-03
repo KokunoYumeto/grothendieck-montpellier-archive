@@ -1,0 +1,4 @@
+At P01 the place lies inside an already underlined heading. I kept its retraced de, with the underline running from Liste through manquantes as in the manuscript.
+The black cancellation at P09 and the longer green cancellation overlap on the first Rf. I separated Non from the longer deletion and nested the deletion of the first Rf there. The opening parenthesis is visible on the left. No separate closing parenthesis follows the right-hand term.
+At P10, \blacktriangleleft is the standard AMS triangle used twice in the lettered reading. The shaft joins two distinct filled heads pointing left, one at each end. I retained that construction.
+The checkpoint instructions call for a checkpoint in the finishing call and also restrict checkpoints to 45-minute intervals. The run is finishing before its first interval. I give the interval rule priority and run the checkpoint command only if an interval has elapsed, then run finish.py in the call that writes FEEDBACK.md.

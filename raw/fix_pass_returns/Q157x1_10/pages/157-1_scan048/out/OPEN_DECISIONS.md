@@ -1,0 +1,2 @@
+The lower margin runs diagonally into cancellations in the body. I viewed the complete saved close-ups at their native scale in the direction of writing. The strokes entering from the body retain their original scope. The dark horizontal in n’est has the same position as the lighter one in the other marginal note. The group following que remains doubtful.
+P03 is in the agreement list. Its forked capital Y is clear on its mathematical close-up. I left the letter in place and recorded the discrepancy with the relative dual in the flags.

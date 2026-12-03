@@ -1,0 +1,2 @@
+The margin crosses the main text at a steep angle. The three crops of P16 were read in their saved orientation and turned at the same scale for a continuous reading of the marginal lines. Both views use the same cuts.
+Before the second « La catégorie », X01_c01 shows a closing curve beside letters of the marginal « satisfait » and its citation. An additional numbered condition is possible. Its identifying strokes cannot be assigned uniquely to the main line, so the existing paragraph division is retained.

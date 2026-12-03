@@ -1,0 +1,5 @@
+The lower index of the second u in (2.2.) is overwritten. A surviving curl after α could be part of the older index or another character. I kept the readings open and transcribed the clear upper indices and the arrow independently.
+The β before (2.4.) runs into the comparison sign. I retained the two possible comparisons. In (2.3.) the plain vertical identity at Y is legible as an identification, while the comparison uβ in (2.4.) has a thickened foot.
+The extra for (2.4.) is keyed to the entire agreed diagram. Its replacement includes all four objects and the three other arrows around the corrected uβ edge.
+Scan 142 repeats the transformation from the identity to Pα. Comparing its cap and long stem with the target on this page supports the capital P here. The component p at the bottom of (2.3.) has a lower, closed bowl.
+The bottom p in (2.3.) has a detached dot centred above its stem, to the left of the superscript C₁. The top p has no such mark. Scan 143 has the same point above p in (3.4.) without a superscript to account for it. Both dots are transcribed; their mathematical function is uncertain.

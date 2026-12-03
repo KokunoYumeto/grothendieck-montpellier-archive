@@ -1,0 +1,2 @@
+P01 uses the same replacement sign as the category map immediately below it. Here the returning upright crosses the right of the oval and has a clear foot; in the isolated sign on scan 254 it follows the contour more closely. The clearer instance supports Phi here.
+The underline in the long cancelled clause can be followed under its middle group. Since the cancellation hides letters at its ends, its attachment to « il faut prouver » remains part of the doubtful reading.

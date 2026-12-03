@@ -1,0 +1,3 @@
+The diagonal marginal text occupies both P31_c01 and P32_c01. I read the two adjacent paragraphs as P31 because their successive formulas discuss the same bound. I viewed the same two saved cuts tilted back to the horizontal in memory at their saved scale, with all four corners preserved.
+M02 shows lines of the main text. For P32 I used page.jpg and G01 to locate the isolated query beside the lemma. A small hook below the diagonal note gives no clearer identification.
+The two overlaid letters at P06 and P11 allow either writing order on the ink alone. The unaffected K in the intervening cardinality supplies the order used at both occurrences.

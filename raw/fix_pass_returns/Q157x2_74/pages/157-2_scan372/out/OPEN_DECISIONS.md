@@ -1,0 +1,5 @@
+P01. The overwritten last numeral has both a loop and the diagonal entry of a 1. I read the surviving oval as the former 0 and the upright as the new 1, using the first two digits as comparators. Scan 371 P01 has a trailing 9 stroke absent here.
+P07. The second letter has a more angular head than its counterpart in scan 371 P05. Its position beside T and its descender through the common underline support the same reading in both places.
+P16. A cancellation confined to the initial H could be encoded letter by letter. Since the readable Hot, is immediately replaced by Cat, I marked the superseded name as a unit and recorded the actual extent of the ink in its row.
+P27. The listed interval also includes the adjective on the main line. I supplied it after checking its separate close-up and kept the insertion limited to the raised words.
+Run checkpoints. The feedback instruction mentions series_checkpoint.py in the finishing call, while the timed rule permits a checkpoint only after 45 minutes. The finishing call tests the deadline and runs the checkpoint command only if one is due, then runs finish.py.

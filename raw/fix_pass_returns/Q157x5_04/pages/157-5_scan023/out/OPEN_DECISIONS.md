@@ -1,0 +1,3 @@
+The margin locator assigns M02 to both long notes. The slanted note is P21. The sideways note and its diagram are P22, read in two close-ups from G04. Turning the saved pictures to their writing angle retained their scale.
+At P01 the main group stops near the sheet edge in the pushout annotation. The phrase supports somme amalgamée, but the ending and any closing bracket cannot be traced; only the opening parenthesis is transcribed.
+On G05 the slash below the first I has a single descending stroke. The following strict inequality has a separate lower arm, as does P06 on scan 20. The two index sets in this sentence are therefore written differently.

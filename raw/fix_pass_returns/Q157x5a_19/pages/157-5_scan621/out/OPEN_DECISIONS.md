@@ -1,0 +1,2 @@
+P09. The cancellation clearly removes a high source mark. Its strokes can hide a prime or a more elaborate sign; retained the original natural-sign reading first, with prime as an alternative.
+P02 (also). X02_c01 shows a small low return at the right of the foot of the final Φ. Compared with the plainly separate zero above it and with the ordinary flat feet, it supports the attached zero already in the text. No extra row was needed.

@@ -1,0 +1,1 @@
+P10 and P27. The strike hides part of each expression, but the terminal strokes are visible. I retained uncertainty over the initial words at P10 and the relation at P27, and transcribed the final tall l and the low π at their visible positions.

@@ -1,0 +1,4 @@
+The two potential extra diagram corrections were cropped consecutively. X01_c01 settles P01: the upper dotted leg ends in a plain dash, whereas the lower one ends in a hook. I retained that distinction. Only P03 needed an extra row, and its evidence cell names the actual second crop, X02_c01. Keeping the original crop identifiers preserves the log.
+P04 and P18 have a single upright above i. I read it as the dot in both places. The lower v on P04 has its own separate prime and takes a flag.
+The shallow grouping strokes at P13 are given the same underbrace convention as the base, starting after the first f and stopping beneath the second argument. The angular overstrike on the first w′ has been left unresolved.
+The packet asks for the checkpoint script in the finishing call and allows checkpoints only at 45-minute intervals. To satisfy both, I reserved the finishing call for the first 45-minute boundary measured from copying the packet into this workspace.

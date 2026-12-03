@@ -1,0 +1,1 @@
+The feedback instruction groups both finishing commands in one call, while the checkpoint rule explicitly forbids saving at times other than the 45-minute marks. The supplied checkpoint script saves unconditionally. I apply the elapsed-time condition to that command in the finishing call, and run finish.py there with the feedback.

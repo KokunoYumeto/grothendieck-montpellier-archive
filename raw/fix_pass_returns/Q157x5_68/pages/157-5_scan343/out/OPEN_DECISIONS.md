@@ -1,0 +1,3 @@
+P03 has two separate points in the variable slot. I used a dot over the usual dot to record their positions. At P10 the argument is a much heavier blot with a tiny curved remnant; its earlier form cannot be recovered.
+The rightmost j in P18 carries a low sideways mark like the cancellations in 340, unlike the distinctly elevated, narrow returns in 341. The earlier tick count remains open. The left tag is read provisionally as (iv) on G03; 4 is also possible.
+At P14 the small stroke is directly beneath the equals, separate from the leader of the next line. I kept its position and the doubt about its identity.

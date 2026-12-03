@@ -1,0 +1,3 @@
+The first line has a separate point and an angular L-shaped sign before the lighter La. Their function is uncertain. I kept the marks in front of the word.
+The mark above the lower-left y of the sections square is a grey blot with a hairline tail. Its colour and outline differ from the discrete black primes elsewhere in G03. The top-right X is unprimed in both diagrams and can be read using the canonical fibre identification.
+The packet limits periodic checkpoints to 45-minute intervals and separately requires a call to series_checkpoint.py together with FEEDBACK.md and finish.py. I treated that final invocation as an explicit additional requirement. No periodic interval elapsed before the final page check.

@@ -1,0 +1,6 @@
+P03. One dark group occupies the r position. Its short lower loop could belong to an abandoned p or to a retracing. Only the following p has a full separate descender.
+P10. The raised replacement starts at the opening parenthesis and reaches the end of « commute » above the cancellation. « aux » continues on the writing line and « petites » starts the next. The transcription marks that visible extent.
+P13. The ink at the left end of the last double shaft is a cancellation. A former left head fits its position, but the left-pointing strokes cannot be distinguished inside the blot. The right head stands.
+P18 and P21. The hats on the quantified s and t are plain. The inclusion and final Hom formula are recorded as written, with the representability qualification in the flags.
+P20. Its close-up reaches the left edge of the disturbed area. G04 shows the rest, contiguous with overlying strokes. The one-look limit for a cancellation leaves the earlier doubt in place.
+Timing of the series checkpoint. The feedback instruction names the checkpoint script in the finishing call, while the timing instruction permits a checkpoint only at a 45-minute interval. The finishing call tests the elapsed time before invoking that script, so an early finishing call creates only the final ZIP.

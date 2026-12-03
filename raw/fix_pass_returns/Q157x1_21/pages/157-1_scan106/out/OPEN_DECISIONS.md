@@ -1,0 +1,2 @@
+P06 and P09 both place a small sign on f. The first is a rounded 2 with a leftward descending stroke and a flat foot. The second has the crossed strokes of a star. I retained the difference and flagged P06.
+M01 cuts off the ends of the slanting marginal lines. I read the complete saved page-based close-ups, also turning them at their saved scale to follow the handwriting. This changes neither the area nor the magnification read.

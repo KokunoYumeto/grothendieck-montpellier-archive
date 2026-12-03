@@ -1,0 +1,5 @@
+The old and new letters in “that”, “main” and “with” occupy two neighbouring cells. One cell of each pair was outside the listed doubt. Its own residual bowl, shoulders or dot identifies the other half of the transposition, recorded as an extra.
+P31. Both s and z survive. Their type impressions do not establish priority. The instruction on indistinguishable layers assigns s to the later layer on the evidence of “precise sense”. The old letter and the resulting letter are in separate spans of the base, so the two edits express a single decision.
+P04. The scan edge cuts off the punctuation. A full stop fits the new sentence, but the exposed tip also admits a comma.
+P06 and P35. The added letters are legible, but their heavy strokes mask parts of the underlying type. The alternatives concern the earlier layer only.
+P14. The upturn after “relevant” is continuous with the insertion leader in P14_c01. Its possible reading as a comma affects only punctuation, outside the permitted extra edits.

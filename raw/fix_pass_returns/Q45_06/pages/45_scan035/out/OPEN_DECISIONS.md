@@ -1,0 +1,2 @@
+The underlining of inclusion starts partway through the word and ends within the shared terminal stroke for on. I grouped that continuous ending and left the initial incl outside the underline.
+In the proof the higher word une aligns with the replacement X définit. I included it in the insertion. The dark crossing over the abandoned formula hides its internal letters, so its original doubt remains.

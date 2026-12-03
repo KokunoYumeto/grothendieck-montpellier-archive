@@ -1,0 +1,3 @@
+The main line after Legendre runs into the final lines of the right-margin note. The singular donnée is legible separately. The short connecting words and the note’s last revision remain uncertain where the two lines cross.
+In the family preceding (74) there is ink below the superscript omega even though only two indices are bound. The close-up supports an i or its cancellation. The clear coordinate i in (74) has a detached dot. The two forms are recorded separately.
+The interrupted participle after the product exponent is crossed only through f. The final separate group has the strokes and grammatical position of est. The next-line fragment ments after the different cancellation is retained.

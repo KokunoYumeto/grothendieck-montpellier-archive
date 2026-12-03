@@ -1,0 +1,2 @@
+The first file-write command rejected a typographic apostrophe and displayed base.tex during its subsequent reads. All twelve visual observations and readings had already been composed. I kept those rows verbatim, wrote them with UTF-8 byte encoding, ran readings.py, then read the base for adjudication. Later page commands stop on a write error.
+P26. The detached 6 could be ordinary raised writing or an insertion. The short independent curved leader reaches the baseline between les and catégories, so the transcription marks just 6 as inserted.

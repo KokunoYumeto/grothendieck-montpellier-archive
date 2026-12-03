@@ -1,0 +1,2 @@
+The first marginal discussion and the NB below it meet a diagonal divider. At their own writing angle the first ends at the inclusion, and the NB starts independently. The final subscript of the first note remains doubtful where the inks cross. Turning the saved crops used the same pixels at unchanged scale.
+P04. The visible independent underline and the repeated heading on the following line support the cancelled phrase “saturation de W”. I kept the lowercase s of the first occurrence.

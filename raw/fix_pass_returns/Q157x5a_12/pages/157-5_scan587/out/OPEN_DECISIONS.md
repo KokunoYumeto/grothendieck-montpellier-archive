@@ -1,0 +1,2 @@
+In the product and the following Hom the first argument shows an angular earlier capital inside a broad C. The low entry and inner return agree with M on the same line, whereas the C inside Ind is drawn once. I represented the two layers in both places using the manuscript's correction convention.
+The small hook between particulier and the accessibility label can be read as a separate sign or as the word's last lifted letter. Its low entry and exit, together with the complete expression in parentheses, favour final r.

@@ -1,0 +1,5 @@
+P01 continues the earlier citation, where « que » would fit the syntax. The initial letter lacks the prolonged downstroke of the other que on this same line. I left Car and Or open.
+The extra crossed letters on the diagram are lower than the main i and p, beside their infinity indices. After i a descender from « factorise » overlaps the old letter; after p the crossed X is unobstructed. The small left-hand reference admits alpha or a star on its group picture.
+At P05 and in the last paragraph the first factor has the longer hook of j. In the diagram and immediately after the inclusion on G04 it has the short body of i. I retained both forms.
+The feedback instructions name the checkpoint script in the finishing call. The checkpoint instructions limit saves to 45-minute intervals and the script creates a ZIP on every invocation. The finishing call therefore runs it only if the interval is due, and always runs finish.py.
+For the final W, apply.py replaces the math span named by P18. The two surrounding words are recorded in the evidence column so the replacement occupies only that span.

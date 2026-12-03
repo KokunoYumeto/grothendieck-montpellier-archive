@@ -1,0 +1,2 @@
+P03. On the left of c the I has top and bottom strokes and a detached third stroke. On the right, the next horizontal can also be the cap of the cancelled I on the line below. Both possibilities have been retained for that I only.
+P06 and P15. Each equivalence has two waves and a bar. In contrast with the pointed shafts on scans 461 and 463, there is no separate head at either end here. The packet's notation with a bar under the approximation sign records the visible relation.

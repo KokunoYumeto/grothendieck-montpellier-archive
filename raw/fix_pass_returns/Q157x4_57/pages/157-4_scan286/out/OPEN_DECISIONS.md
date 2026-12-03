@@ -1,0 +1,1 @@
+P07. Two superposed readings occupy one word's width. The first oval and tall loop give the earlier alors. The surviving upright and final curl do not establish the whole replacement, so its possible readings remain marked.

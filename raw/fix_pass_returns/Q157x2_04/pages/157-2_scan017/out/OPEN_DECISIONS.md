@@ -1,1 +1,2 @@
 P18. The elevated blot is visibly separate from a. A prime and an overwritten sign are possible. The bare endpoint required by (3) does not identify the strokes, so the transcription retains the doubt.
+P21. Compared side by side with scan 18 P03, the two-lobed signs have nearly the same width in the scan. The broader upper curl and greater height here allow a script E, while the compact form on the following sheet favors epsilon for the same object. The first occurrence retains both readings.

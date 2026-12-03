@@ -1,0 +1,3 @@
+At P17, P20 and in the insertion formerly at P21, the extra rounded stroke is clearest in X02_c01. It turns back below the peaks of M. I read C under M at each site. The inclusion and the later use of the name Mπ supply the order of writing. A separate C survives after Ind in P22.
+The base puts the insertion before the equation. X01_c01 shows « muni de » and the map gathered under one line, pointed into the sentence immediately after C. The P21 extra removes the old placement and P22 supplies the whole insertion once in its ink position.
+P27_c03 shows a short raised stroke carried past the top of the right-hand M. The M of the first Hom and the M inside P15 have no equivalent projection. The transcription retains the prime and flags the source mismatch.

@@ -1,0 +1,2 @@
+The target of the system map has a complete horizontal foot ending in a thick dot, unlike the tails of the Ys in the diagram. I retained Z with the terminal component dot and flagged the mismatch.
+The two dark bars between J and the principal open are legible over a residual curved stroke. I kept the latter as a doubtful earlier membership sign. The manuscript asks about the sufficiency of (a) and (b); the pushout check does not settle that question.

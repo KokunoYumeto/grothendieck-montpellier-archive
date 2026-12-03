@@ -1,0 +1,2 @@
+P02. The category of arrows is meant. The full line shows a closing parenthesis after M, with no clear separate opening stroke between Fl and M. I kept the written delimiter and flagged it.
+P12. The crossing masks the middle of the first verb. An intended « soit une str. » fits the singular tuple, but a dotted i cannot be isolated. The deletion and the uncertainty remain; the surviving syntax is flagged.

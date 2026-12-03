@@ -1,0 +1,3 @@
+P17 is described as absent in the place list, although the base contains a doubtful marginal interjection. G02 identifies the interjection below the calculation. I transcribed it once at the existing position. The pale 198 is separately recorded as the archive folio.
+At X01 the group before est égal may be a compressed reference. I kept the base reading ces there and corrected only the two words separately visible after it.
+The finishing instructions call for a checkpoint in the feedback-and-finish call and restrict checkpoints to 45-minute intervals. I reserved that call for the first 45-minute boundary, measured from the packet copy, so both instructions can be met.

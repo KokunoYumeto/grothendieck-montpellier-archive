@@ -1,0 +1,1 @@
+At the upper right node of the first square an angular J is written over a still legible K. There is no separate line of cancellation. The hand notes distinguish overwriting from striking, while HINTS asks to preserve both letters in their order. I kept the packet’s deleted-letter notation for the superseded K and recorded the physical correction here.

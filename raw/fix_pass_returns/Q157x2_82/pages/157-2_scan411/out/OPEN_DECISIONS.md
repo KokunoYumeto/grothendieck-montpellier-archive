@@ -1,0 +1,4 @@
+P14. The high tangle at the right of the struck phrase could be a cancelled note call. Its position and crossing strokes favour a star over a comma. The sign itself stays open.
+P15, P19, P22, P23. The two margins cross body lines. I also looked at the supplied crops turned into the direction of their lettering, with the original pixel scale preserved. This separates the body’s dans from the two dotted i’s of marginal infirme.
+P22. The horizontal p.ex. could be assigned to the adjacent slanting resp. or to the body’s à dire. Its writing and its leader face the latter. The extra row places it before à dire, and the marginal line reads cartésiens resp. cocartésiens.
+P23. A single star stands after lisse in the body. A long pen line connects it to the dated note. There is a dark endpoint by Mais but no second star by 12.11.

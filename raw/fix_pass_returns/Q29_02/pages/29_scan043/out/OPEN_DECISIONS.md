@@ -1,0 +1,4 @@
+At P03 the two apparent brackets belong to the continuous insertion leader. The square bracket before qui donne is a distinct stroke on the main line.
+P06 compares two versions of the closing punctuation. The preceding letter has overlapping loops compatible with a retraced b or an a written over it. Only one label and one parenthesis stand here. A change to the preceding letter would require a distinguishable second letter, so its existing reading is retained.
+At P23 the initial inspection found the lower marginal note. The alternatives point to Prouvé; P23_c02 shows it above Modulo with a leader. Printing it again in the margin would duplicate P01.
+The feedback paragraph mentions a final checkpoint, while the timed rule specifies a checkpoint only at each 45-minute interval. The timed rule governs whether the finishing call runs the checkpoint script. The final archive includes every completed page.

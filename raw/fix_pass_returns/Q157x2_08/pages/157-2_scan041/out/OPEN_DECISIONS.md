@@ -1,0 +1,4 @@
+P02. The isolated K is above the complete displayed unit. Its doubled arm could be a retracing or a cancellation of a false start. Both states are recorded.
+P06 in also.tsv. The extra upright after the prime is at the same elevation, unlike a baseline comma. X01_c01 separates both from the two vertical strokes of the equality above. I transcribed the double prime and flagged the discrepancy with the subsequent definition.
+G04 following P13. The two factors in the product and the two factors cited in the reason were checked separately. X02_c01 compares the cited i with a clear p just above it. The repeated i was already in the base and only needed a flag.
+P19. The two marks are outside the closing curve. I transcribed their placement. The immediate conclusion is (ii'), and (ii'') is equivalent by the preceding argument.

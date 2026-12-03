@@ -1,0 +1,1 @@
+La consigne de retour d’expérience associe le checkpoint au dernier appel, tandis que la règle de cadence interdit d’en écrire entre deux échéances de 45 minutes. Le dernier appel teste l’échéance : il crée le checkpoint si elle est atteinte et lance finish.py dans tous les cas. Cela conserve la cadence et la vérification finale demandées.

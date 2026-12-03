@@ -1,0 +1,3 @@
+P13. The upper sign duplicates the asymmetric two-leg u on the same line. I preserved that shape and recorded the star required by the unit in flags.tsv. The lower star is a compact point with a projecting side stroke.
+P21. The extra high tick is separate from the i-dot, the subscript numeral, and the line above. I kept it on the endpoint and recorded the discrepancy with the factorization category.
+Opening line. The final crossed t of voudrait is visible on G01; the spelling stays as written. P25 overlaps the long canceling strokes from the preceding lines, making the extent of the erased letters uncertain.

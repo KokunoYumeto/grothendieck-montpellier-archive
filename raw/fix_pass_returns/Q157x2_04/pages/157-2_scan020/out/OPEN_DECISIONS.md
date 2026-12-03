@@ -1,0 +1,1 @@
+P15. The wide outer bowl is superimposed on a footed Phi already on the line. The standard command for Psi records the replacement. The subscript l stands once. The rounded raised mark on the right can denote the opposite category, but its top is open, so the transcription preserves the graphic doubt.

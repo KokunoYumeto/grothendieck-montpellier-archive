@@ -1,0 +1,1 @@
+The second wave at P21 is separate from the bottom bar, so I used the standard symbol \approxeq. At P17 the rightmost compactness index is at the edge beyond the grouped image. The allotted pictures distinguish the earlier π₀ but leave the last zero doubtful. At P18 the underlying ink does not distinguish an earlier letter securely enough to transcribe it separately.

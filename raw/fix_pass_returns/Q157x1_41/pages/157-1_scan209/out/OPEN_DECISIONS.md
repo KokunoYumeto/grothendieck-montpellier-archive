@@ -1,0 +1,3 @@
+The margin crosses several lines of the main text. M01 and the P20 close-ups were also viewed turned to the writing angle at their original pixel scale. No further area of the scan was introduced. The two orientations separate the two texts.
+The line above the inserted phrase in P18 and the shaft of the slice projection are separate. The three short shafts in the corollary have the same terminal turn as the coproduct arrow.
+The doubled curve after $a'$ resembles the crossed sign before $\alpha$ on 208. Here it follows a complete label, with no second letter visible, whereas the sign on 208 lies beside the replacement arrow name. The underlying shapes remain uncertain on both pages.

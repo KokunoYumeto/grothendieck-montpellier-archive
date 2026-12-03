@@ -1,0 +1,2 @@
+Lighter letter strokes survive inside the heavy revised M. At the membership test the older F, dotted i, l and crossed t can be read separately, and the common exponent is written once. Where the old strokes cannot be separated, only the visible upper letter is supplied. The independent blot before the numerator keeps its doubt.
+P09_c02 has a lower-case crossed x after the colon. Its right-hand formula and the commutative square identify the intended argument i. The page keeps the crossed letter and the flags file records the mismatch.

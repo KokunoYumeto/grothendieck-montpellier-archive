@@ -1,0 +1,1 @@
+The two marks after lambda in the underbrace of P07 can form a subscript i or a colon. I retained both and recorded the intended composite in the mathematical note. The margin note crosses text written horizontally. I kept its doubtful endings where the two hands of writing share strokes.

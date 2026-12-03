@@ -1,0 +1,3 @@
+The isolated sign after On prend may be an abandoned first attempt at the P of the display. Its bowl remains open; both plausible letters are retained. The next P has a full returning bar, and the text also uses the fraktur letter in the membership statement.
+X01_c01 tests the possibility of a transposed transcription in the RLP clause. The first letter has the closed bowl of phi and the second the open fork of psi. The existing text is retained and the mathematical reversal is flagged.
+The upper mark in P19 has one rounded crest. I used the supplied widehat for that curved hat, retaining the separate flat at its right.

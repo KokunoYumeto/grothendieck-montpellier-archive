@@ -1,0 +1,1 @@
+The inner index in the first formula repeats the overlaid pi and j at the end of scan 347. Both have a visible pi-bar and a separate deep j-foot. I recorded the overwritten letter in both places. The final standing relation has two waves, whereas the corresponding display on scan 347 also has a straight bar beneath them.

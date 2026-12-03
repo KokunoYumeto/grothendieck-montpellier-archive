@@ -1,0 +1,3 @@
+P04. The higher d-word could supply the inset or the main sentence. Its size, height and alignment continue bel et bien; the inset already has its own dans. The article is restored once in the main text.
+P24–P25. The margin-note locator says the notes are absent, but both occur in the base. Their existing positions are retained. The supplied close-ups were also turned to the writing angle in memory at the same scale, with no further cut. The uncertain name of the product stays in the margin rather than being replaced by its customary notation.
+P21. Loc is a possible reading of the loop at the foot of the capital and the small c-like curl. The second stroke is too low to establish h.

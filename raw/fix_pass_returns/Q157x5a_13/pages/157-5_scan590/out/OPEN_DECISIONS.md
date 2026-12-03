@@ -1,0 +1,2 @@
+P01 and X01. Two leaders attach two additions at different points. Keeping the parenthesis inside P01 would put it before « à ». The second leader meets the line after « finie ». P01 carries the first addition and X01 places the complete parenthesis at that second point.
+P03. The darker f uses the lower foot of an angular 1. The underlying 1 is retained as replaced, as distinct from the still-standing 1 in the display above. The upper bar of the defining equality is retraced across a hump. The accent on def has no separate stroke.

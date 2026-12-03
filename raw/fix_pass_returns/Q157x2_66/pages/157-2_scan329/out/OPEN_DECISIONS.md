@@ -1,0 +1,1 @@
+The inverse named immediately after P19 has no separate place. Its left stem descends like the displayed beta on G04. The alpha on the preceding line has a low loop and no descending stem. I retained beta and attached the flag to P19, whose close-up includes the end of the sentence.

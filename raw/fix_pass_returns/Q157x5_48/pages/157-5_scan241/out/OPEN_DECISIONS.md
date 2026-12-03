@@ -1,0 +1,5 @@
+The margin is diagonal. P27_c01 was first read as saved, then the same pixels were displayed turned at unit scale to distinguish the two underlines, question marks and intersecting body text. The slant of the body text distinguishes it from the note.
+X01 tested the apparent return at the left of the colimit stroke above P21. Its full right end has a clear triangular head, so the existing direct-limit notation stands and no extra row is needed.
+The relation in P04 has one visible undulating trace. The alternatives in the page distinguish a relation with that single stroke from the compressed written word it resembles.
+
+The comparison with 244 P08_c01 resolves para in both the marginal name and the underlined body text. The body occurrence is a different mathematical place from the discarded arrow query labelled X01. The tool declined a further X01 and accepted the first close-up of this distinct place as X02. The sole extra row names X02_c01, the picture of the word; X01_c01 shows only the already-confirmed arrow.

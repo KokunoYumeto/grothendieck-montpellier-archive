@@ -1,0 +1,2 @@
+P04. The first line has two s strokes in $\mathrm{Liss}_W$. The superscript in P04_c02 has only one between the dotted i and the lowered W. I retained $\mathrm{Lis}_W$ in this superscript. Both spellings refer to the smooth arrows in this comparison.
+P18. G02 repeats the short L and ss of the earlier $\mathrm{Liss}_W$ before the sentence introducing $\underline{\mathrm{Prop}}_W S$. I kept that repeated name. The complementary roles may suggest $\mathrm{Prop}_W$ here, but the ink has neither its initial P nor its final descending p.

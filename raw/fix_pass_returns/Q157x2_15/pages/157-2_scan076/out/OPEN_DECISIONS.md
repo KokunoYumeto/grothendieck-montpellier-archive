@@ -1,0 +1,3 @@
+P13. Three distinct pen touches occupy the position of a possible opening quotation. I used the standard LaTeX command \because for their triangular arrangement and retained the quotation reading as an alternative. The two functor arrows are legible separately.
+P18. The square stands above the note baseline just beyond the circled 1. I used \textsuperscript with \blacksquare for this spatial relation, after viewing the same crop turned level without a scale change.
+P05. The short high cap at the right arm of the first Psi follows the arm. Unlike P02 there is no distinct older curved bowl inside it. The listed insertion and cancellation were retained.

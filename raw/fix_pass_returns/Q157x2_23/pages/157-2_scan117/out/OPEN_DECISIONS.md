@@ -1,0 +1,1 @@
+The feedback paragraph names both series_checkpoint.py and finish.py for the closing call. The checkpoint paragraph reserves checkpoint ZIPs for 45-minute intervals and explicitly excludes every other time. This run reached its last page before the first interval. I used the timed rule for checkpoints and the requested same-call feedback and finish procedure for the final ZIP.

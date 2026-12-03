@@ -1,0 +1,2 @@
+P03–P04. The subject printed at the start of this fragment is plural, but the pronoun has only i and l and the verb ends in a. I kept the singular pair. The preceding page could supply a singular antecedent, so this fragment alone does not establish an error of agreement.
+P23. The two high, detached quotation strokes belong to the word. The dark stroke lies on its letter joins from b to the end. I recorded both the struck and standing readings with the quotes, with the struck form first.

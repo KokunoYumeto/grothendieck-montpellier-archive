@@ -1,0 +1,1 @@
+P05. The small stroke beside the input A is real. It could survive from a dotted i overwritten by A, but the remaining ink does not isolate a complete earlier i. I kept A and A′ as alternatives, with A first because the output and the caption both use A.

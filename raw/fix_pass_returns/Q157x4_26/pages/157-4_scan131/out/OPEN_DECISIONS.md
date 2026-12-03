@@ -1,0 +1,3 @@
+In P12 the corrected nodes are ordered by comparison with the second diagram. Ink alone does not date the crossing strokes. In P21 the old contour has a rounded triangular return like the corrected A in P12. The earlier Sigma on scan 129 has long, distinct horizontal ends. A stays first among the old readings for P21.
+At the right vertex of P15 the corrections occupy one subscript position. The surviving stage index is entered once, as in the superposed letters on scan 129.
+In P21 a short dark mark is separate from the D and from the following comma. A prime and an incidental trace of the correction are both possible. The square elsewhere is denoted by D.

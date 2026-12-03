@@ -1,0 +1,3 @@
+The faint stroke between r and d in the subscript of the definition of the redundant part is a dot, with no identifiable slanted accent in X01_c01. The other red labels support retaining the base's spelling.
+P16 and P17 point to a single crossed-out marginal group. I retained it and its downward arrow at P16.
+The feedback instructions name the checkpoint script in the finishing call, while the checkpoint instructions restrict saves to 45-minute intervals. The closing call tests whether a checkpoint is due before running the final verifier. This preserves the requested interval without delaying delivery.

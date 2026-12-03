@@ -1,0 +1,3 @@
+P01. The first upper mark is a dot without a stem. I used the same graded-cohomology notation for the five occurrences. The compact wedge on p admits a prime-like shape, but the comparison calls for pullback and the author's other pullback stars range down to a hook.
+P10. The shared reading records a struck verb. I kept it and flagged the resulting elliptical clause. G04 shows the extent of the strike; the allowance had already been spent on the listed places.
+P12. The opening sign is crossed beyond identification. I retained the supplied doubt there. I transcribed the distinct comma-shaped trace before the first lower y and flagged its unexplained position.

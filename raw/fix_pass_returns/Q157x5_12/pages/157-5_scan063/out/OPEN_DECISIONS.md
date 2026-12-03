@@ -1,0 +1,2 @@
+At P01 the short operator stroke meets the much longer insertion leader. Its darkened segment and terminal turn, compared with the underlined limits in (b), favour the direct-limit notation. There is no separate pair of brackets around the addition.
+The first letter of Esp has a doubled stem and a projecting top bar. The final E is readable, but the strokes do not isolate an earlier letter. At P15 the tag is retained as drawn and its mismatch with the heading is flagged.

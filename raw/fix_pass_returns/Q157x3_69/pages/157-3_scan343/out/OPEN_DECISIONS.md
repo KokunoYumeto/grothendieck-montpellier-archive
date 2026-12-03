@@ -1,0 +1,3 @@
+The one offered reading at several places encloses alternatives. I used mine for a resolved alternative and open when part of an overwritten or struck group remains doubtful.
+At P13 the source, target and direction are legible, although applying the proposed retraction to the written relation gives a contradiction. The page retains the map. The flag and check events give the mathematical reason.
+At X01 the abbreviation is written with \(\overline{\mathrm m}\) to preserve its upper bar and the hooked lower stroke. At P21 the grave accent and the following terminal object's name are both legible, despite the syntax.

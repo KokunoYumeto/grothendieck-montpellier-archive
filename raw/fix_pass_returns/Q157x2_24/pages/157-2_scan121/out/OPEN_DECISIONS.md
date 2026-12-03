@@ -1,0 +1,2 @@
+P18. The canceled definition ends in A with a low zero, although the inclusion in the diagram immediately below has target A. The zero is retained.
+P19. The locator suggests that the note is missing. Both the writing beside the asterisk and the note already present in the base identify a single note. Its existing span is corrected once. G03 and the two saved close-ups were also viewed aligned with the note at the original pixel scale.

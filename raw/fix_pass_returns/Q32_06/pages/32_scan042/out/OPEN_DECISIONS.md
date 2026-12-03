@@ -1,0 +1,7 @@
+P04 and P34 name the same TikZ coordinate. There is no corresponding ink word. Omitting either name would break the rendering of the long pencil stroke across the lower sheet, so both calls keep the coordinate. The distinct forked signs at the left margin and after 5.2 have their own strokes.
+
+The body and margin give different truncation marks. P09_c01 shows a filled raised mark over the body tau and a clear lower bound written as an index, ≤ d. The marginal tau has two separate ticks and the index ≤ 2d followed by a question mark. I retained both at their own locations. The preceding fiber-dimension inequality in X01_c01 really is ≤: a short blue bar lies beneath the angle independently of the long grey pencil diagonal. That exploratory crop prompted no edit.
+
+X01_c02 and X02_c01 independently preserve the blue 9 beneath the two green references to 3.1.12, so the two extra rows restore it. X03_c01 also shows earlier blue ink behind the black 10 in the procedure reference. Its remaining short strokes do not identify a digit. I retained the legible 10 there, since an extra correction requires a plain reading. The single circled pencil note beside it is P37, also proposed at P41.
+
+The four-stage work finished before the first 45-minute checkpoint fell due. I interpreted the separate, explicit closing command as requiring one checkpoint with FEEDBACK.md and finish.py at the end; no intermediate checkpoint was taken.

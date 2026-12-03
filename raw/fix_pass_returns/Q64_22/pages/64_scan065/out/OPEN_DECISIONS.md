@@ -1,0 +1,4 @@
+The extra close-up X01 tests the exponent on 2 before the identity. The long descending stroke comes from qui above, but an independent short horizontal stroke at its foot occupies the exponent position. Its flat form agrees with n in the neighbouring 2ⁿ labels. The base reading stands.
+The ordinal has a baseline point and a small arched accent over e. The transcription keeps the visible abbreviation with the masculine article of itéré.
+The sign check distinguishes the ratio from its square in (37). In the last remark, the distinction between an image of points and an equality of schemes is recorded without altering the sentence.
+The feedback instruction mentions a checkpoint alongside the final command, while the timing instruction permits checkpoints only at 45-minute intervals. This run reached its final page before the first interval. The finishing call will invoke the checkpoint script only if the interval is due, and will run finish.py with the feedback.

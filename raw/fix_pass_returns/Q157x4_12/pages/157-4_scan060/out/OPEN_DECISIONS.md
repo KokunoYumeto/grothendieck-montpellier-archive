@@ -1,0 +1,2 @@
+The two upright exclamation marks and the following oblique note share the margin block P19. I kept them together. The final K carries a compact crossed sign with a long trailing pen movement, but no zero. I read it as the bounded-below category already named at the head of the note. The overlapping adverb remains open.
+The extra closing parenthesis in P13 closes the prose parenthesis opened before the display. P07 retains the handwritten barred m with its plural s, as in the other occurrences of « même » in this packet.

@@ -1,0 +1,2 @@
+P13. The ink between the dotted i and the two primes is a blot. The two primes are legible, but assigning any particular deleted character to the blot would add information the scan does not give.
+P06 in also.tsv. X01_c01 was taken to distinguish the small open inclusion sign from membership. The stroke has no separate middle bar, and the inclusion in the base text stands. No extra row was needed.

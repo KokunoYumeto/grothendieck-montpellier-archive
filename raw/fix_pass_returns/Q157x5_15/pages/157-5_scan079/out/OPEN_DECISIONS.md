@@ -1,0 +1,5 @@
+P08. The provisional X01 close-up shows a thin stroke beside the heavily retraced prime and a closed oval touching the foot of the heavily retraced I. The oval could be a return loop or a lowered zero. There is no secure independent subscript, so I kept the agreed text.
+The partial underline of the quantifier quelconque is the sole extra change. The tool had reserved X01 for the preceding investigation and refused a further X01 at the limit. I used X02_c01 for the quantifier and named it in the extra row. X01_c01 concerns P08 alone.
+P09. The extra low stroke across the tall initial permits a correction from d to s. I kept that graphical uncertainty distinct from the French construction with soit.
+P13. The larger image, compared with the short i on either side, shows a deeper return to the left. I revised the provisional i to j and flagged the change of index.
+Series timing. The checkpoint script writes a ZIP unconditionally. When the finishing call falls before the first 45-minute checkpoint, I apply the explicit timed-only rule and run the checkpoint command only if due, with FEEDBACK.md and finish.py in that call.

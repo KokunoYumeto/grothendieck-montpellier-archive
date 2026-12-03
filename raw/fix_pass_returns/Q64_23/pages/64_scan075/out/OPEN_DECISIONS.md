@@ -1,0 +1,2 @@
+P04. The denominator closes with a single unnotched curve; the left curve lies against the slash. I used parentheses from the second reading and retained the raised replacement and tentative struck noun from the first.
+P05. The zero at the start is followed by a short shaft with no distinct arrowhead. The kernel and summation maps supply its direction. The later shafts have visible terminal turns. Each is recorded as a map.

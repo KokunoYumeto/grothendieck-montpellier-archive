@@ -1,0 +1,1 @@
+La finale -s de W-cartésien en G01 garde une marque de doute dans le texte de départ, sans ligne attribuée. Le trait final tombe mais ne sépare pas un s de la fin de -ien. J’ai conservé la marque existante selon la règle des corrections supplémentaires certaines.

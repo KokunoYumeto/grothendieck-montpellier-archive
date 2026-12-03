@@ -1,0 +1,3 @@
+P18. The question locates a marginal addition, while the base already sets it at the asterisk. Its single slanted block is transcribed once at that position. I turned the two saved close-ups and G04 in memory at their existing scale to follow its lines across the body. The obscured words and the struck inverse-image notation retain local doubt marks.
+P15. The exponent is present. The short joined strokes favour a natural sign. The mark is too compact to settle the comparison with the angular numeral.
+The word sign for « même » is set as \(\overline{\mathrm m}\) in the running text and in the marginal note, following CS09.

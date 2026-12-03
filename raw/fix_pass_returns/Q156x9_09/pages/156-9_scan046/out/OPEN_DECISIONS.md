@@ -1,0 +1,5 @@
+P05 and P09. The underlined label occurs to the left of the quantified condition. The base records it with a single display tag. I kept that tag and the separate universal quantifier, so the label is transcribed once.
+P07. The abbreviation néc. and the second-line equality T = ψ(S) are clear. I retained a local doubt on the one short intervening word.
+P13. The extra low strokes under the X have the shape and width of the following en. I recorded the overwritten word as deleted and the X with its circle as standing, following the packet convention for superimposed writing.
+P16 and P20. I followed the two directions of writing separately. I reoriented the supplied pictures at native scale after viewing their originals. The underlined NB and its opening bracket belong to the body, while fermée belongs to the marginal sentence. The preceding adjective remains uncertain.
+The instructions reserve intermediate checkpoints for 45-minute intervals and also explicitly require a checkpoint in the final feedback-and-finish call. I treat the latter as the requested closing checkpoint.

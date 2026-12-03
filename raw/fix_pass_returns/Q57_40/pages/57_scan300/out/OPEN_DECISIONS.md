@@ -1,0 +1,6 @@
+P01–P02. The first cancelled formula is unfinished. The separate dark group after the low stroke beside g on the next line is recorded in doubt, without supplying another equation.
+P05 and P19. The verb and the geometric noun were decided with the adjoining articles; the article changes lie just outside the numbered replacement spans and are recorded separately.
+P17. Two different words were cancelled on successive lines. The raised replacement has a late descending f, unlike the earlier descender of the crossed trajectoire. Its two groups are read as partie finie.
+P21–P24. All three barred, curved X shapes have the same structure; the ink distinguishes them from ordinary X but leaves the ornamental alphabet open. The high last group in P22 may be the equation of the axis or the word zéro.
+P25–P26. The oblique writing is shared by the margin candidates. The one physical note is transcribed at P25 with its interrupted underline.
+Run-level checkpoint. The finishing paragraph mentions the checkpoint script and the interval rule permits checkpoints only at 45 minutes. The final call tests elapsed time and runs the checkpoint script only if the interval is due, before the final verifier.

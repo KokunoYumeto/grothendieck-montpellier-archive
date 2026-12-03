@@ -1,0 +1,4 @@
+P15. The second close-up lands one line above the right end of the unit formula. G04 shows the standing Hom expression and its indices. P15_c01 shows the obscured expression that prompted the close-up.
+P16 and P21. The low two-valley W in the gloss and the two-loop H in the later assignment have different strokes. The transcribed symbols and the mathematical objections are recorded separately.
+P23. The margin and its two close-ups were turned a quarter turn for reading, preserving every saved pixel. The long descender and the mark after it leave the separator in p.r. uncertain.
+The finishing instruction requires a checkpoint in the same call as FEEDBACK.md and finish.py. The call is timed to the first 45-minute boundary, measured from the packet copy, to satisfy the stated checkpoint interval.

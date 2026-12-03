@@ -1,0 +1,1 @@
+P15 in the agreement list has Ho with a retraced first letter. X01_c01 shows a sloping numeral with a foot inside the parentheses. The curved line at the upper right continues into the closing parenthesis. The image supplies no plain correction to the given 1, so the agreement row stands.

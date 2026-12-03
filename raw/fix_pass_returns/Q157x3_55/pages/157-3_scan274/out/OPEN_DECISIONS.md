@@ -1,0 +1,2 @@
+P01 and P05. Both expressions refer to the same category. In the first line of G01 the o is small and the final t rises from it. P05_c01 shows a full-height loop and a broad capital crossbar. The transcription retains Hot in the first occurrence and HOT in the second.
+P15. The short rising stroke after t does not have a detached dot. Fractions and foncteurs both fit the compressed centre. The two displayed classes of arrows to invert favour fractions.

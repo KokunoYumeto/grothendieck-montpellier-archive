@@ -1,0 +1,3 @@
+P10. Ink colour distinguishes the two directions of each natural transformation. The two green arrows are set in dark green as well as thick. The hooked foot of the lower parenthesis is preserved as a parenthesis, with no free-standing inequality in front of it.
+P12. The lower shaft has a visible vertical crossing. The alternatives record a small p on the arrow or a marked-out arrow. The standard LaTeX form \not\longleftarrow denotes the latter without assigning a name to the stroke.
+P13. The note was read on M01 and its two permitted close-ups. The same saved views were also oriented along the writing for display at unchanged pixel scale, without another cut.

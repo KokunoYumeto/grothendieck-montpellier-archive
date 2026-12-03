@@ -2,7 +2,7 @@
 
 Model and effort: GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q157x5_44_157-5_220
 
-Page: cote 157-5, scan 220. Written by tools/done.py from out/progress.log, 2026-12-03 15:32:47 UTC.
+Page: cote 157-5, scan 220. Written by tools/done.py from out/progress.log, 2026-12-03 15:59:33 UTC.
 
 ## Pictures
 
@@ -37,13 +37,13 @@ Page: cote 157-5, scan 220. Written by tools/done.py from out/progress.log, 2026
 | low | 2 |
 | medium | 1 |
 
-Flags (out/flags.tsv): 0.
+Flags (out/flags.tsv): 1.
 
 ## Close-ups by place (out/changes.tsv, column zoom)
 
 | places | count |
 |---|---|
-| changed, on a close-up | 14 |
+| changed, on a close-up | 15 |
 | kept, on a close-up | 1 |
 
 Changed without a close-up: none.
@@ -73,4 +73,7 @@ Changed without a close-up: none.
 2026-12-03 15:21:07 UTC  DONE  all conditions hold
 2026-12-03 15:32:46 UTC  APPLY  places=14 changed=14 page_sha256=77f03bcf89bf5d96b12f80db2774f0132fb580bb172e2993cff7ab3c74952c2e answers_sha256=1d2da65badfdb5308b0b51ce414629d4e2ff60f53358ba1057eb0bfb50cb5797 unknown_commands=0
 2026-12-03 15:32:47 UTC  DONE  all conditions hold
+2026-12-03 15:53:37 UTC  APPLY  places=14 changed=15 page_sha256=bf7e5e3f32efd1a8d0d516e6c717a1130bfafc7c9aaf44fae60a24b46cd9309a answers_sha256=1d2da65badfdb5308b0b51ce414629d4e2ff60f53358ba1057eb0bfb50cb5797 unknown_commands=0
+2026-12-03 15:53:37 UTC  DONE  all conditions hold
+2026-12-03 15:59:33 UTC  DONE  all conditions hold
 ```

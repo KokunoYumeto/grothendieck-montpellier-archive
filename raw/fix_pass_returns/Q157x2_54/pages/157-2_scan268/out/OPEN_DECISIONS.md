@@ -1,0 +1,2 @@
+P06 and P15. The upper-right marks occupy the same position. P06 has a separately made oval. At P15 the cancelling zigzag runs into its tip. P06 also has a detached angle below the left foot. The picture does not establish that it is an index, so the transcription records the upper mark and the ink description records the lower one.
+P07 and P24 each contain two distinct details. Separate crops inspect the uncancelled abbreviation at P07 and the final heavy de at P24. Each obscured word received one close-up. The final de shows no second, local strike.

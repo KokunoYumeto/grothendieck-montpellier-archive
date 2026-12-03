@@ -1,0 +1,1 @@
+X02. The standard LaTeX form $\overline{\mathrm m}$ records the abbreviation for même, as on scan 261. At P06 the 0 in braces has a rising tail and a dot above it. A previous letter cannot be distinguished from retracing. The vertex marked 0 beside it confirms the standing label.

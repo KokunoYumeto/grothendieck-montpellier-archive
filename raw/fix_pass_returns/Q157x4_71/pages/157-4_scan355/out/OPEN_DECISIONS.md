@@ -1,0 +1,1 @@
+The margin runs diagonally into the main text. I read the two saved P17 close-ups both as cut and turned at unchanged pixel scale, using G03 for the line continuations. Two short cancellations and the vowels inside the long adjective remain open. The packet's supplied wording resolves the rest against the same strokes.

@@ -1,0 +1,1 @@
+P17 has a legible F partly overwritten by the left stroke of W. I retained it as the replaced letter. In P23 the isolated tick above f has one oblique stroke, unlike the crossing strokes above f in P17 and P22. I kept the prime and flagged the notation. P25's margin note was read along its own baseline by turning the saved cut.

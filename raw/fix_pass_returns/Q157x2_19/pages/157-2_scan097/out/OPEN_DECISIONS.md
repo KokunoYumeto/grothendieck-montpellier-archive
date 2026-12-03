@@ -1,0 +1,3 @@
+P14. One closing parenthesis serves both the superseded d and the new c′. I recorded the overwritten letter in \deleted{} and put the single parenthesis after the new label. The correction does not cross the parenthesis.
+P15. The lowered backslash is written with s to the left of f, X, and Y. CS14 describes a backslash for set difference before a set. The adjoining s and the comparison with the right-hand /s notation on the previous line support the existing comma-category notation here.
+Finishing time. The packet requires the checkpoint and finishing scripts in the same call as the feedback, and allows checkpoint ZIPs only every 45 minutes. I reserved that call for the first scheduled checkpoint so that both requirements can be met.

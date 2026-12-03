@@ -1,0 +1,2 @@
+The NB runs diagonally through the proposition. I viewed the packet crops at their original pixel scale, also rotated for reading. I assigned the intersecting strokes by writing direction and kept local doubts where they could belong to either line.
+The row P31 describes an absent note, but the base already contains that note. I edited it once at its existing position. In P24 the raised blot may cancel a prime. The two levels of ink are preserved among the alternatives.

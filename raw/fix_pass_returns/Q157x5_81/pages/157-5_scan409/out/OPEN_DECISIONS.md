@@ -1,0 +1,1 @@
+The feedback paragraph groups the checkpoint script with the finishing command. The checkpoint rule expressly limits checkpoint ZIPs to elapsed 45-minute intervals. This series reaches its final page before the first interval. The finishing call tests the elapsed time and saves a checkpoint only if due, then runs the prescribed final verification.

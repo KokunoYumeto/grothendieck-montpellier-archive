@@ -1,0 +1,1 @@
+In P13 the obsolete index and its replacement occupy the same space. The deletion notation records the replaced beta; the visible crossing belongs to the newer alpha. In P27 the object pair and the argument of Hom were compared on their own strokes. The mismatch is retained and flagged.

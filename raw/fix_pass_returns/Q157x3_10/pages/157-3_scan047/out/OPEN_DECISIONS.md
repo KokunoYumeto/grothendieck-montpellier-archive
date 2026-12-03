@@ -1,0 +1,1 @@
+For the abbreviation after « et de », the printed equals sign and a barred cursive m were possible. The low turn in X01_c01 and the same assertion about i′ give the latter. The transcription uses the barred m of CS09.

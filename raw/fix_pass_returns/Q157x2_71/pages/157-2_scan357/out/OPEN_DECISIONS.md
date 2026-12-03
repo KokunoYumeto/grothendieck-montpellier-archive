@@ -1,0 +1,4 @@
+The target Sigma in X04_c01 has a shallow upper diagonal joined to the top arm. In scan 356 X01_c01 the same two strokes are detached. The subscript forms in 356 P18_c01 confirm plain Sigma in both places. The curled script E shown in CS10 has a different contour.
+The line between type symbols in P02_c01 has almost no head. Its reading as an arrow relies on the morphism declaration. X01_c01 and X02_c01 have definite upper barbs, and X03_c01 has a short downward return.
+The interval index in X03_c01 bends into a foot on the right. The much broader doubled foot in 354 P20_c01 projects on both sides and leaves the capital-I alternative open there.
+The instructions mention the checkpoint command in the feedback call and also prescribe checkpoints only at 45-minute intervals. The run is finishing before its first interval. The timed checkpoint condition governs, and the feedback call runs the final verification.

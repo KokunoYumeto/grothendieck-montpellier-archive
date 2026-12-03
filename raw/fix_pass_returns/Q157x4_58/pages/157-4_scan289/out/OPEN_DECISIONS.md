@@ -1,0 +1,2 @@
+The margin was written diagonally across the main text. To assign its words to their lines I turned the existing M01, G02 and P13_c01 pictures in memory, at unchanged scale, after inspecting them in the supplied orientation. The last marginal line and the main verb use the same area. Their doubts are recorded separately.
+The large display includes running prose. I retained the four rows under the original brace and marked doubts at the individual words and the cut paper edge. The compressed aside fits « un prêté pour un rendu » but does not justify an unqualified expansion.

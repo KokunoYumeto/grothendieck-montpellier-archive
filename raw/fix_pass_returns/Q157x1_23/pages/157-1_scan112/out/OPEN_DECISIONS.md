@@ -1,0 +1,5 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q157x1_23, Q157x1_23_157-1_112.
+The sideways continuation of the corollary and the oblique NB intersect other lines. To distinguish the two writing directions, I turned the saved pictures in memory at their original pixel scale. The crops supplied by the packet remain the evidence. In P11 the single-line TSV rendering of the editorial TeX comment would hide the continuation; the open reading carries the manuscript words without that comment.
+P12 has words below the main baseline. They fit the phrase before faire. I kept that attachment and left the overlapping pronoun and verb open.
+P15 and P16 have the same pen contour. A canceled letter and a repeated pen sign were both possible. The single close-up of each does not identify a different letter, so each retains the first reading's canceled alternatives.
+X01 examines the mathematical noun fibré with its article. The image confirms the acute and the form un used earlier in G05. It is the first mathematical extra close-up beyond this page's allowance.

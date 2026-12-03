@@ -1,0 +1,4 @@
+P01. The dimension phrase is entirely above the running line. Its leader points after fini and extends beyond the zero. The low final continuation after cd does not identify an expansion. The alternatives remain literal abbreviations.
+P03. The very small mark beside the unit is genuinely forked. The example of a tick-like star makes a compressed star possible, but the degree formula needs no exponent. Its star on h′ is independently visible below h′. I retained the small mark as doubtful.
+P05. Two ink paths meet at the result of the restriction. One has the ascender and rightward foot of d; the enclosing oval favours zero as the result. A retracing of zero alone also fits, so the prior layer remains open.
+P20. The diagonal close-up was also read with the same pixels turned level. The short word after le has no i dot or v corner, and the formula beside the note strengthens the lemma above. The reading is lemme.

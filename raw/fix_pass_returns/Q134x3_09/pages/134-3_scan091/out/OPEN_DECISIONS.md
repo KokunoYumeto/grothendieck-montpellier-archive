@@ -1,0 +1,3 @@
+The oval in the opening formula and in note 11 has a second bowed left side. A plain circle loses that stroke, and a slashed circle introduces a transverse stroke. The standard LaTeX form \(\mathbb{O}\) represents the doubled oval at both locations. The opening instance has a separate hat.
+P10. The place covers the first argument of the typescript’s overprint command. The pen exclamation is beside the printed 8. A separate edit removes the surrounding overprint command and preserves both arguments in their original order.
+P02 and P08. An x-strike covers the first character before “dwelled” and the ending before “some rather”. Their readings retain the visible portions and mark the residual uncertainty.

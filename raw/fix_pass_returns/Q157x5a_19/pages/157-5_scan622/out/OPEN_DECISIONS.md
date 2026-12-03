@@ -1,0 +1,1 @@
+P12 (also). X01_c01 shows separate opening curves before v, Φ and I, but only two curves close after I₀. The existing text matches that count, so I retained it and recorded the unmatched delimiter in flags.tsv.

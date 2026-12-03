@@ -1,0 +1,3 @@
+P22. The place list describes an absent marginal note, while the scan and the released base both contain it. Its actual extent and text were decided on the margin itself. To read its oblique reference, the saved close-up was also turned a quarter turn in memory at one pixel per pixel. The long descender of cf encroaches on the numeral, so the transcription marks only the end of the number as doubtful.
+P09. The first close-up caught et, the preceding word. The second isolates the target word on G03. Its neighbour's long descender belongs to the line above.
+P17. Scan 351 P01 has a distinct backward return at the foot of the third s. Here the final stroke stops upright. Both abbreviations left in the text express the same logical relation.

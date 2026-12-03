@@ -1,0 +1,4 @@
+P27 crosses the horizontal text at a steep angle. The supplied pictures and close-ups were also viewed rotated at native scale to follow each line. This distinguishes the final diagonal parenthesis from P02. Several strokes at the intersection still support more than one reading.
+P14 has struck writing at the line end and a standing connective on the next line. One close-up examines the erasure. The second isolates the standing word, whose reading changes the syntax.
+At P15, P20 and P26 the D under H has one stem and a bowl. P02 and the coefficient category at the right of P15 have an extra upright. The mathematical notes identify the common derivator while the transcription follows these different forms.
+At P20 the cap and crossbar of F survive in both G’s. The added round outline and right-hand return match the separate G in the following sentence.

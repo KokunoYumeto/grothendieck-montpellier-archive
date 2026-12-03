@@ -1,0 +1,4 @@
+At P30 the hooked stroke below the equality has no separation from its lower bar. Reading a subscript J accounts for the foot, while reading the whole as a pen flourish also fits. The page leaves both possibilities open.
+At P31 the lower arrowhead survives to the right of several crossing strokes. Only the arrow is cancelled. Both ranges and their vertical identifications stand.
+
+The later comparator in scan 347, G05 and X01_c01, settles the shorthand at P13. The alternatives were the conventional expansion ssi and the written sss. Here the letters join, whereas in scan 347 the pen lifts between them. The third stroke in both turns back at the foot and lacks an i dot. The comparison required by the packet therefore changes the decision to sss, while the independent first observation remains on record.

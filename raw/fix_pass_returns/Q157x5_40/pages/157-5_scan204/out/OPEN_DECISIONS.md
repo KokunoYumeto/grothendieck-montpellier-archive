@@ -1,0 +1,4 @@
+P03 and P08 have the same raised star but different lower corrections. The lower mark on G02 is compact; on G03 a line extends to its right. I left the first cancellation open and recorded the rule through the second.
+In P11 the final two-armed F is clear despite the type error. The choice remains open only for the short cancellation after Hom. Its replacement sits directly below it, and the transcription uses the existing underset convention to show both levels.
+The curved line beside P18 also gathers the interlinear cardinal hypothesis. I described its intersection with the word and retained the base's surrounding punctuation under the instruction on punctuation-only changes.
+The finishing paragraph mentions the checkpoint command while the timing paragraph forbids checkpoints before 45 minutes. I apply the 45-minute interval to checkpoint creation, including the final call. The final ZIP is produced by finish.py.

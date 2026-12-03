@@ -1,0 +1,1 @@
+P02 combines a readable bound variable and an obscured struck phrase in one place. I used open for the place, with the doubt confined to the struck words. The short i binds the argument already written. I use this local placement of doubt throughout the packet.

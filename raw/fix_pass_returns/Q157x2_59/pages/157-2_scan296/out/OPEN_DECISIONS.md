@@ -1,0 +1,1 @@
+P18's cue describes an absent note. The revealed text already contains it, so its decision replaces the existing margin entry once. I also read its two packet close-ups rotated in memory at their saved pixel scale to follow the three oblique lines and their cancellations.

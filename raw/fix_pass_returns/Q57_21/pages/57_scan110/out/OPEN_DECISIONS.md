@@ -1,0 +1,4 @@
+The paragraph headed Cas général is one small interlinear addition. The diagonal note alongside it has its own bracketed last line and a long brace pointing to the argument. Its words were also viewed turned at unchanged scale.
+After the S' to S arrow the manuscript continues directly with simple surjectif. The smooth-locus check tests only whether nonemptiness alone implies the stated surjectivity. It does not impose an amendment on the text.
+The two short underlines under foncteur are centred under the latter part of that single word. The double underline of the functor symbol starts separately.
+The final-call wording mentions a checkpoint, while the checkpoint rule expressly permits a save only at a 45-minute interval. For a run finishing before the first interval, use the requested joint FEEDBACK.md and finish.py call without creating an early checkpoint. If an interval is due at finishing, save and offer that checkpoint too.

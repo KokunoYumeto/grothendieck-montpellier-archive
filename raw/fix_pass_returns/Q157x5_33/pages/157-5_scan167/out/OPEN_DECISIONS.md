@@ -1,0 +1,1 @@
+For P10 the short strokes identify membre in the phrase premier membre, but separate superscript letters cannot be distinguished. I used the word without supplying a typographical superscript. In P11 the complete close-up covers the space above fleche and shows no separate accent.

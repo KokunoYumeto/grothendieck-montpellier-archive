@@ -1,3 +1,3 @@
-P08. The crossed capital has features of a doubled X and a doubled Z. I retained both forms because the designation of an abstract category cannot choose between them.
+P08. The initial reading on this page alone allowed a doubled X or Z. When scan 85 was reached, the required comparison of the two close-ups showed the same X under an independently formed Z. The isolated Z in the fibre cohomology settles their order. I updated this row and reran the page checks while preserving its original observation in seen.tsv.
 P14. The extended deletion crosses separately listed material at P12, P13 and P15. Each row represents its own consecutive portion of the same cancellation.
 P27. The stain above G has feathered brown edges like the smaller transfer above the slash. I transcribed the one distinct subscript and no cancelled duplicate.

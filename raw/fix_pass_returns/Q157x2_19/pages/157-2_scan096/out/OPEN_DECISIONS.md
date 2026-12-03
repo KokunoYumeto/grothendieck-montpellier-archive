@@ -1,0 +1,1 @@
+P05. The joins in the displayed chain could denote unspecified arrows or directional arrows drawn without heads. G03 gives three short horizontal strokes without terminal turns. I kept the direction-free strokes of the base. The prose imposes cartesianness and membership in W on the arrows, and leaves their orientations unspecified. CS01.

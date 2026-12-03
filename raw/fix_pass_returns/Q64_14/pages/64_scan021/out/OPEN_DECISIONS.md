@@ -1,0 +1,4 @@
+The note labeled P27 is written diagonally between the paragraphs. Turning its entire close-up to its baseline distinguishes the index's top bar and left-hooked foot from a 3. I read J there. The indexed capital has the same return as on scan 20 and at both occurrences in G01. The inward curl is more open at the end of the question, but I have retained the same alphabet alternatives.
+P18 shows a single ending eux. If the high loop is the initial d of an earlier reading, only that initial was overwritten. The counts favor ceux as the standing word.
+P24's long cancellation coincides with the middle of the relation sign, preventing a decision between inclusion and membership.
+The packet gives a fixed 45-minute checkpoint interval and also mentions the checkpoint script in its finishing-call instruction. A checkpoint is saved in that call only if the interval is due; the final archive is always made by finish.py.

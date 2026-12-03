@@ -1,0 +1,2 @@
+The two margin blocks end inside the notes. I followed them on the full-page locator and the adjoining text bands. To follow the oblique baseline I also turned the existing pictures for viewing at their saved scale.
+In the displayed pullback, both W subscripts cover earlier strokes. I retained the visible S on the left and left the prime of the earlier right subscript open. The ink in the bottom margin crosses the main text, so unresolved words on either baseline keep individual doubt marks.

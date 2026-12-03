@@ -1,0 +1,4 @@
+P10 and P12. Each horizontal isomorphism arrow has a single wave above its shaft. Both ends of the diagonal arrow in the Picard diagram have heads. The diagram and the X in the preceding display retain their ink.
+P24–P25. The thickened coefficient before f cannot be distinguished from a cancelled m. The outer right curve on the following formula is continuous with the insertion leader, so it is recorded once as an insertion. The possible redundant m is marked locally.
+P27 and P29–P33. The marginal rows point to overlapping or displaced blocks. G01/M01 contain the three upper notes. M02 contains the circled note and the question below it. Each appears once. The existing close-ups were tilted for display at unit scale to follow the sloping baselines.
+P30, P31 and P33. In the marginal prose the short upper stroke and lower m-shaped turn are transcribed as a barred m. In P10 and P12 the wave lies above a headed shaft.

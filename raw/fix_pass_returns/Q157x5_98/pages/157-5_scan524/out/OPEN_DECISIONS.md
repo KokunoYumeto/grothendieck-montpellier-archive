@@ -1,0 +1,4 @@
+P06. Two complete letter paths cross. The order f then E is fixed by the following independent assertion about f and by the two open bowls of the upper writing.
+P08. The stroke adjoining 2 is a plus. A separate low hook could be a comma or part of the unusually broad opening parenthesis. Both possibilities have been retained.
+P22. The angled note was viewed at native scale, turned to follow its lines. The close-up from page.jpg includes the left margin cut off by M01. Three traces can be followed near the right end below faux. The top trace ends under u; the lower pair aligns with et de on the next line. The edition uses one underline and a barred m. Their exact junction at the descender is uncertain.
+The finishing paragraph requires a checkpoint in the same call as FEEDBACK.md and finish.py, while the cadence permits checkpoints only at 45-minute intervals. That call is timed to the first 45-minute boundary.

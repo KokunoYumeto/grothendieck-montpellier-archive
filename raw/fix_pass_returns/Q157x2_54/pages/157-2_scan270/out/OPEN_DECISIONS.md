@@ -1,0 +1,2 @@
+At X01 the hooked lower pen stroke and straight upper stroke form the abbreviated même. The transcription uses the standard LaTeX barred roman m illustrated in CS09. P28 has a hyphen and further baseline writing, so I read elle-même there.
+At P28 the diagonal text crosses several lines of the proposition. I turned the displayed close-ups without reducing their size. The final words entre intervalles occupy their own line. The manuscript's unqualified fullness claim is retained, with its counterexample in MATH.md.

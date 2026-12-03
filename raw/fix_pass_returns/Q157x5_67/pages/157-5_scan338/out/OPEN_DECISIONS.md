@@ -1,0 +1,3 @@
+P01. The labelled vertical under the first object is drawn as a plain stroke to its very end. Its label supplies the downward map. I kept its headless rendering and restored heads on the four horizontal strokes with visible terminal turns.
+P08. The separate mark over j fits a dot on the letter. The reading j agrees with the arrow label. In the equation number the curve before 6 may be a 2 or part of the retraced middle group. Both numbers remain in the transcription.
+P09. The page superimposes X and F. The material of both letters is visible, but their chronological order is clearer from the types: the previous formula starts at X, while the composite here starts at F. I put X first as the replaced letter.

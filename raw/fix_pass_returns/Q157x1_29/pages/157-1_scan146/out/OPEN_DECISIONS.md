@@ -1,0 +1,2 @@
+P08 and P12 form one crossed-out paragraph around a diagram. I retained the packet’s division at the diagram, including the three cancelled vertices. The long diagonals cross the block and the shorter horizontal strokes cancel words within it.
+P08 has a detached top stroke above a zigzag. I read it as the upper stroke of the capital sigma naming the set of arrows. The shape does not establish a second bar on the letter.

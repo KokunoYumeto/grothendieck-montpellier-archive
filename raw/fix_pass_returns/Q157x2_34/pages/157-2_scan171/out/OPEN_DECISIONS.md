@@ -1,0 +1,2 @@
+After « revient au », G02 and X01 show a short bar over a baseline with an initial hook. The two candidates were an equals sign and the abbreviated même. The lower stroke matches the barred m in CS09, so the transcription uses the standard overline on a roman m.
+The base map was labelled t on scan 170 and is called f throughout this page. The source and target agree; both written labels are retained.

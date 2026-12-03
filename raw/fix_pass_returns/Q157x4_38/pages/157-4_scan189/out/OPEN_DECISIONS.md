@@ -1,0 +1,2 @@
+P03. The elevated π lies at the intersection of the old and new object labels, with a second π plainly lower. Moving it onto a reconstructed deleted M would fix its attachment beyond the ink. Both positions and the old-letter doubt have been retained.
+P04. A loop with a descending tail stands below I′. It may read 9 or g. The page uses I′ alone afterwards, so no index or mathematical role has been inferred beyond its written position.

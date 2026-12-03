@@ -1,0 +1,1 @@
+The packet requests both a checkpoint in the finishing call and a checkpoint only at 45-minute intervals. The checkpoint script creates a ZIP on every invocation. The finishing call therefore schedules it only if the interval is due and always runs finish.py with the feedback. This preserves the specified checkpoint cadence.

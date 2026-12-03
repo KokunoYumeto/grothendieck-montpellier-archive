@@ -1,0 +1,3 @@
+P22. M01 omits the right side of the diagonal note. The two permitted close-ups from page.jpg were read individually, then aligned at enlarged pixel scale and rotated for reading, using only those pictures and M01. Horizontal lemma strokes for ssi, k and the struck word after foncteurs cross the note, and have been recorded only in the lemma.
+P23. The second marginal text sits to the right of the definition in G04. The close-up there gives both lines of the set-builder expression.
+P11. A strict reading of the abbreviation would exclude the contractions explicitly described below. The visible abbreviated letters have been left in doubt.

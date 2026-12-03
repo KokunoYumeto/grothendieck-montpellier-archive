@@ -1,0 +1,2 @@
+The parenthetic description of the power set is written on the display line. I placed it after the formula in P12 and removed its earlier position in extra.tsv.
+For the initial dark cluster in enveloppe, either a previous article was cancelled or the beginning of the word was retraced. A separate article cannot be identified. I transcribed the legible word and described the cluster in the correction row.

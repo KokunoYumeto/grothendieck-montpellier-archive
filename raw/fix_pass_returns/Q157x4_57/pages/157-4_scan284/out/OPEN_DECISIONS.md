@@ -1,0 +1,1 @@
+P07. Heavy hatching below the superseded diagram could include a subsidiary branch. Its endpoints and label cannot be separated from the long cancellation. The edition retains the legible horizontal draft and leaves the obscured symbols doubtful.

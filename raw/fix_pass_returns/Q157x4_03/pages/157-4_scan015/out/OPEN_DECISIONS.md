@@ -1,0 +1,1 @@
+At P21 and P23, a short bar stands above a separate hooked or wavy stroke after de. Both occurrences use the standard LaTeX form $\overline{\mathrm m}$ for the manuscript abbreviation même (CS09). At P13 the two points lie after the end of the strike, so the transcription places the colon outside the deletion.

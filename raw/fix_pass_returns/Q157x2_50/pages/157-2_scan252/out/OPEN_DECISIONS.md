@@ -1,0 +1,4 @@
+X01 and P02. The opening S has only a low comma after it. In the first displayed target, a short stroke belongs to the top of the closing parenthesis. The next target has a freestanding prime. I preserved the two unprimed readings and flagged them.
+The first extra candidate X01 proved to agree with the base and only needed a flag. The accepted underline correction cites its own picture X02_c01.
+P17. The short group after the opening parenthesis resembles the compressed reference in scan 250, P26. Neither picture distinguishes its characters. I retained a doubt and supplied no closing parenthesis without a distinct stroke.
+The finishing instructions request a checkpoint in the same call as FEEDBACK.md and finish.py and prescribe a 45-minute checkpoint interval. I used the first 45-minute checkpoint for that call.

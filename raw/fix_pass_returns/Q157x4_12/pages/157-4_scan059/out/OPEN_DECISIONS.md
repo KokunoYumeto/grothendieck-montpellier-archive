@@ -1,0 +1,3 @@
+G02 gives both inclusive vanishing inequalities on the opposite sides of zero to those required by the two category names. X02_c01 shows the first and P03_c02 the second. I kept the written inequalities and attached the flags to the corresponding categories P03 and P04.
+The lower stroke of the first barred m is shallower than the one after « et », but both have the same initial dip below a separate upper bar. X01 records the actual endpoints of the underline, including the detached final i lying beyond the line.
+The short sentence « Il y aussi » has no separately identifiable a between y and aussi on G01. I left its wording as written.

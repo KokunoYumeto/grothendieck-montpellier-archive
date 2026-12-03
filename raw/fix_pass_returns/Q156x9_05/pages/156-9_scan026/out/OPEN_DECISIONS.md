@@ -1,0 +1,6 @@
+P03. The place covers the word inside an existing underline macro. The outer rule is the cancellation of segments. The extra row removes the underline command from the preceding text, leaving one neutral group around the replacement. P03_c01 decides that row.
+P06 and P07. X01_c01 and X02_c01 were exploratory crops of retouched J's. The free interior strokes do not identify a separate earlier letter with certainty. I retained both agreement rows. The automatically numbered extra row X01 concerns P03's wrapper, as its evidence cell specifies.
+G03. On scan 25 a separate dot after m supported moquette. X03_c01 shows no comparable detached vowel before q here. I retained maquette because the extra-row rule calls for a plain correction.
+Continuation from scan 25. The verb est on this sheet favours a singular introduction at the preceding page break. The preceding sheet's short endings had left the possessor and number open.
+P18. The two long lines on either side of grand repeat words from the preceding condition. I kept their form and left the obscured contents of the two cancellations in doubt.
+Finishing. The feedback paragraph also names the checkpoint script, whereas the checkpoint paragraph limits its use to 45-minute intervals. I apply that timing condition to the final call as well.

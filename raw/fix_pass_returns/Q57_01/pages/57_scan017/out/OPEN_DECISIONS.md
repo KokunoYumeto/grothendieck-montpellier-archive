@@ -1,0 +1,2 @@
+I used the same letter h in the diagram and case distinction after comparing its shaft and right hump at each site. At P10 I separated the TeX command for ≠ from its following j. The earlier unseparated command would hide the written index.
+The thin oval in P09 is recorded by the page's existing comment. The slashed-ring basepoint occurs in that marginal specialization and in the boxed and subordinate formulas. I kept its existing notation.

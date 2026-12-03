@@ -1,0 +1,4 @@
+P01. There is ink below the isomorphism sign. Its small returning strokes admit an abbreviated label or an arrow. I marked the subscript itself as doubtful and left the later occurrence of n=2 in its own sentence.
+P06. Unlike the two f's on scan 72, the ring meets the lower part of f and the crossed stroke is high beside the opening parenthesis. I kept that vertical order and flagged the direct-image mismatch.
+X01. The unlisted statement about étaleness becomes incompatible with ramification if X is unstarred. I used an X close-up to check the possible missing star under the mathematical exception. The stroke above the X comes from the previous line. I kept the text and recorded a flag.
+The packet asks for the checkpoint at 45 minutes and for the checkpoint and finishing commands in one call. The same command session saved the timed checkpoint and accepts the feedback after the last page, immediately before running finish.py.

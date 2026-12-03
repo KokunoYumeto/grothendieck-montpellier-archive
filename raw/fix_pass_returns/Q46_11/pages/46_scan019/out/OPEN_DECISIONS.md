@@ -1,0 +1,4 @@
+P04. The comparison span starts after the capital I. Its head bar and foot bar are both integral to the letter; X02 removes the separate underline markup, and P04 supplies the rest of the same word.
+P08. The text says identique and names an infinitesimal neighborhood of order p^ν. With the ideal of elementwise Frobenius powers its statement holds. The flag records the different result for the ordinary ideal-power convention; the wording is preserved.
+P10. M01 cuts off parts of the sloping margin. The page-based close-up includes the full note; it was also viewed turned to its writing angle with no reduction in scale.
+Series checkpoint timing. The finishing paragraph mentions the checkpoint command while the timing paragraph permits a checkpoint only at each 45 minutes of work. The series checkpoint script has no time guard. The finishing call tests the elapsed time and runs that command only if an interval has fallen due.
