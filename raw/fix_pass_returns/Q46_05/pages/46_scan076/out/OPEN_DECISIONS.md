@@ -1,0 +1,2 @@
+P06 and P14 contain heavy retracing. I retained the visible alternatives at the field letter and the uncertainty on the sign after L. The ink gives insufficient separation to order an erasure and replacement. In P06 the diagonal favours k, while the preceding definition over L explains the competing reading.
+P25–P29. The winding cancellation crosses several lines of a first calculation. I kept its expressions in their manuscript order and the second calculation at P30–P33 in its own place.

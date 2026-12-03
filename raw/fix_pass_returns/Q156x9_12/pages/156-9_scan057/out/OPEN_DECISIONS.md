@@ -1,0 +1,1 @@
+At P03 and P07 the ink distinguishes two superposed letters more readily than their order. The phrase noté encore and the repeated designation of the subatelier support B replaced by A. At P19 the four dashes below the struck word are retained in the packet’s notation for the restoration.

@@ -1,0 +1,2 @@
+P01 and P06. The same row of typed x’s passes through letters and their intervening spaces. A cell showing only the cancellation x is transcribed as a space in the deleted text. A second x below it would require ink independent of the striking.
+P02. The short rule could be read as a fraction bar or as an underline on the superscript L. Its width is exactly one typed character, and the lower label X/S extends beyond it. The transcription retains the separate underline on L.

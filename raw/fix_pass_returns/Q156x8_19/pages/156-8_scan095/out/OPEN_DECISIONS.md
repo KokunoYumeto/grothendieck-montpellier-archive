@@ -1,0 +1,2 @@
+P09 and P10 contain two different cancellations of “donc”. P10_c01 magnifies the longer cancellation attached to P09’s brace. G04 shows P10 itself at the left before the next display. The two decision rows follow those physical positions.
+P06 and P23 combine long displays with overwritten signs. Local doubt marks retain the unresolved signs within the otherwise legible displays. P06’s struck draft and P23’s crossed continuations are retained in place.

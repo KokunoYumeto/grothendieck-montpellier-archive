@@ -1,0 +1,1 @@
+P05. The two high ticks differ in weight but are separate, and the crossed strokes lie below the baseline. I retained both ticks and set the abandoned X/S as a deleted subscript. P07 retains the clearly written ambient superscript despite the mathematical discrepancy.

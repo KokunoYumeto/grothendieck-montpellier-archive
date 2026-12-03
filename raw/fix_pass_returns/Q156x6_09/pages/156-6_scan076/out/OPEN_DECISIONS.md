@@ -1,0 +1,3 @@
+The fine stroke on the upper line of P08 crosses « deux » only. The lower, longer stroke runs through « que » and ends below the upper words. The resulting repetition stays on the page.
+P11 and P15 both show heavier strokes following the letters of Sup. Neither has a separate stroke cancelling a whole Sup. The upper relation in P26 has a curved outer contour and an earlier angular stroke inside it. The earlier sign remains doubtful.
+P20 uses the barred m from the same construction on scan 74. In P05 the full group shows the small mark under the brace. Its available close-up resolves the crossed equality but does not distinguish the two readings of that lower mark.

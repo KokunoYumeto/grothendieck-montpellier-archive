@@ -1,0 +1,2 @@
+The alternative excerpts for P16 and P18 overlap. I kept the displaced replacement beside the struck text only once, retained the target prime in P18 and assigned the visible colon to P17. The curled sign before et is unreadable under the bar.
+The rising line at P12 runs from before the lower S to the end of Scholie. I treated it as an insertion leader. The two lettered alternatives both mark a deletion, but no stroke crosses the entire lower word.

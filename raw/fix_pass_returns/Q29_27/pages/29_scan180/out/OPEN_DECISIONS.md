@@ -1,0 +1,2 @@
+P05–P06. The word between the cancelled sentence and the next line has its own leader pointing before proreprésentable. P05 keeps the cancelled words. P06 places the interlinear qualification at the end of its leader. The abbreviation remains uncertain.
+P23. The upright scribble at the right of noeth has no separable letters. The surrounding curve points loc into the text. The transcription records the insertion and leaves the unreadable opening word explicit.

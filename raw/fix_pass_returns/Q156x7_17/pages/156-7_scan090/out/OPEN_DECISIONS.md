@@ -1,0 +1,3 @@
+P28–P30 share the same printed margin locator. I matched the warning to the upright note on the right, the entire NB to the long slanted paragraph, and the corollary to the short note below it by their distinct first words. The independent seen rows preserve the initial placement. To follow diagonal lines I also turned already inspected pictures for display at their original scale.
+P17 uses a space after the LaTeX spacing command so the following Y is read as a letter. The manuscript’s extra raised ring is retained and flagged.
+P08 lies inside math delimiters in the base. The barred roman m preserves the written abbreviation in those delimiters.

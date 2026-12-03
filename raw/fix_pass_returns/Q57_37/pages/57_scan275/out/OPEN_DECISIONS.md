@@ -1,0 +1,2 @@
+P09 and P24. The source-side superscript could be a retraced prime or a cancellation. Each close-up shows a filled mark. I retained a doubtful prime there and the separate, legible target prime in P24.
+P24 and P26. A proposed reading included the separately placed margin diagram, and another included the following comma. I kept each decision within its manuscript span and retained the diagram in the margin and the comma after the formula.

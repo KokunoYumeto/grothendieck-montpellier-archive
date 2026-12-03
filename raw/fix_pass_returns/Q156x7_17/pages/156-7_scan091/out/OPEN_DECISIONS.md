@@ -1,0 +1,3 @@
+P01 uses the standard slanted comparison in a rotated tikz-cd label. Rotation preserves the right-hand slash visible in all three vertical signs. The diagram and the following prose are both retained.
+P06 gives the verbal alternative inside the existing math delimiters with a text command. The differently delimited lettered version would duplicate the enclosing dollars.
+The repeated square-bracket/on pair has no independent bracket stroke at the crossings considered here. The affected words were read separately. The marginal hand was viewed at its original scale with the baseline turned for reading.

@@ -1,0 +1,1 @@
+P39/P40. Both proposals refer to the same slanting marginal line. I transcribed it once at P39, kept the uncertain wording, and chose absence at P40. The faint 74 at the foot is the sheet number already recorded in the page comment.

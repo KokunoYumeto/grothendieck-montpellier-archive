@@ -1,0 +1,3 @@
+The broad cancellation of the intermediate calculation includes its introductory i.e. Several spaced diagonal lines run across the mathematical block. Within that block the first letter of « sous- » is dark, but no separate line cancels the word through its hyphen.
+The H′ in the first cube and the H′ with subscript G in the second diagram have the same kind of displaced, heavier second H. Both are recorded as retracing. The separate F above the first cube has a different zigzag across it and is struck.
+The margin crops land in the diagrams. The crossed marginal definition is visible in G01. The longer right-hand note is visible across G04 and G05. In the first cube a small detached rightward, descending stroke is retained with its two plausible arrow forms.

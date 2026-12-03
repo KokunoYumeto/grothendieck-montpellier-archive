@@ -1,0 +1,3 @@
+P09 and scan 125 P13. The full equation on this page gives an isolated sigma, then the same angular body with the lower diagonal doubled and A subscript. The second diagonal is shorter and the top cap detached on scan 125. Both subscript shapes begin with a low left curl and end in a crossed peak. The same indexed sigma is the best reading in both places.
+P14–P15. The C of Cet overlies the P of Peut, and the first strokes of the verb also overlap. The surviving inversion and the noun ens. settle the order. The earlier verb cannot be recovered from its descender.
+The beginning of the question on this page supplies the continuation of scan 125. Its auxiliary and trompé support the ink reading « Ou mon flair » across the page break.

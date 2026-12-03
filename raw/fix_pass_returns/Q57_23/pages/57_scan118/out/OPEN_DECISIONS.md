@@ -1,0 +1,2 @@
+P14. The thin curves pass across several rows and outline a drawing. I kept their unheaded paths, the portrait and the circled upper I. The short bottom horizontal joins two groups and turns back at the tip, so it receives an arrowhead. The overwritten lower exponent keeps its doubt mark.
+The comparison with the same heading on scan 121 settled the extent of the underline in G01. It stops before the numeral. The extra row records this cross-page check on the previously viewed picture.

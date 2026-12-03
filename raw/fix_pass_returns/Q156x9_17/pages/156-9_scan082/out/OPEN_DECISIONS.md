@@ -1,0 +1,1 @@
+The group before A in G02 and before « au moins » in G03 could be expanded as « tout » or represented by its two crossed t strokes. Both marks have the same continuous crossbar, with no separate cancellation stroke. I kept « tt » in both places. The open lower word at P04 retains the packet's doubt after its single close-up.

@@ -1,0 +1,2 @@
+P09. The two diagonal retracings cover thin strokes at the right of the two forks. The alternatives are paired because the map applies u to its input. X01 shows the final Y of condition (ii) separately. It already stands in the base text, so the discrepancy in the target is recorded in flags.tsv.
+P17. The marginal lines include two cancellations. Their uncertain interiors retain the packet's doubtful readings after the permitted look. The plural in the last line is supported by the ending of subordonnés.

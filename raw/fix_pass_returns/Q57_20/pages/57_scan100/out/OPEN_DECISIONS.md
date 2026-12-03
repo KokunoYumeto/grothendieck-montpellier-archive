@@ -1,0 +1,3 @@
+The strike across the first line includes both the formula and running text. I kept its single outer deletion and the smaller insertion inside it. In P02 and P08 the overwritten letters could not all be separated after one close-up. The page retains the base's doubtful struck words and records the legible replacements independently.
+In P14 the indexed alternatives cover different amounts of text. I transcribed the whole base span so the underline can start under the g where the pen line begins.
+X01 was inspected for a possible change in the number of « la suite exacte ». The small intermediary word has no clear x and the endings do not establish plurals, so there is no extra edit.

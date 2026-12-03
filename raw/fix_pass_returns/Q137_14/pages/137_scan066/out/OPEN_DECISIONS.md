@@ -1,0 +1,2 @@
+The P04 insertion lies after the tensor in the base but its leader on G01 ends before that symbol. X01 removes the baseline tensor at the old location and P04 restores it after the insertion. The leader before foncteurs lies outside P11, so X03 supplies the inserted bi at its actual position.
+In P16 and P18 the faint strokes carry named morphisms with definite sources and targets. I represented these by directed diagram edges, recording the faint or indistinct heads in the rows.

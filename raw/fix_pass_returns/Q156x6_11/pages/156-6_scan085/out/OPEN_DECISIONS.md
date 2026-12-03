@@ -1,0 +1,4 @@
+The crossed condition (iv) spans three listed places. I kept its three adjacent deleted portions so that the label, display and prose each occur once.
+P11 received a second cut in the batch intended to enlarge the standing contrapositive. This exceeded the one-close-up instruction for a striking. I retained the original doubt on the first numeral and made no further cuts of that deletion.
+For P19 the short rising arm at the left of the upper stroke forms an angle. In P27_c01 the rising return instead goes to the top of the slash above two flat bars. The join relation settles the first as strict inequality; the second remains ordinary disequality.
+The scribble above the opening of considérons is local to the middle letters. Its earlier vowel stays doubtful, with cons retained from the surrounding text. The three detached words at G04 read strate par strate.

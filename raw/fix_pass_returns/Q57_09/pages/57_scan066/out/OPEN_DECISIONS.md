@@ -1,0 +1,2 @@
+The comparison treats several pieces of TikZ syntax as manuscript words. I judged each on the visible endpoints and on the grid used by the base text. In that grid the arrow from 6 to 7 goes two rows down and one column right. The dashed arrow from 4 to 6 belongs after the vertical arrow in the code and is drawn just once.
+Some numbered headings superimpose an old and a new digit. I transcribed the old digit as deleted when its outline is recoverable and kept a doubt where the intersecting strokes obscure it. The numeral already outside P08 and P12 is retained once.

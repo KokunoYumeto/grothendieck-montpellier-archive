@@ -1,0 +1,2 @@
+P13–P14. The insertion leader ends before the printed position of the subscripted G. Keeping it after G would detach the article from its noun phrase. Extra row 2 places the whole insertion before G, and P14 suppresses the misplaced copy. The ruled phrase and its position are both visible on X02_c01.
+P34. The dotted Si and bare nb give an incomplete construction. The page retains both, with the syntactic difficulty flagged.

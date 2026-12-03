@@ -1,0 +1,3 @@
+P05 and P06. The overdrawn words admit partial readings. The one-look rule preserves the unresolved alternatives. On P06 the distinct lower stroke stops below the upright in the middle, so the underline is confined to the first group in each alternative.
+P11. The upper, middle and lower bars share the spine now used for the I of Il. I recorded the overwritten existential quantifier with the replacement, following the handwriting convention for superposition.
+P13. The lettered reading with the correct three strokes runs the command name into the following C. A control-word delimiter preserves both signs in LaTeX.

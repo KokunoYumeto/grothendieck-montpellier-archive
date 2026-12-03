@@ -1,0 +1,4 @@
+The multi-line diagonal strokes cancel the draft from En fait through continûment. They cross the normal writing and end above Il resterait. The two bottom implications have local darker pen strokes of their own.
+The dot and short oval between (i) and (iii) in G03 also occur in égal à in G04. This favours à over a colon. The two barred m signs have the straight stroke above a hooked lower stroke; the first has a plural ending.
+In the first standing implication the second stroke of the source is much more heavily retraced than its counterpart in the last line. Three dots identify iii at the first target. At the second target a dark oblique covers the last position. The order and number of the underlying strokes there remain uncertain.
+The group pictures allocate some nested phrases and the words beside the final implications to the same location. The answer for each uses the exact span revealed in readings.tsv and the relevant neighbouring close-ups.

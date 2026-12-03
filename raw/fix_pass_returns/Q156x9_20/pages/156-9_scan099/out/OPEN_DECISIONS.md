@@ -1,0 +1,4 @@
+P21 lists tokens inside a TikZ command. I chose the candidate that draws the two observed rules. A literal 7 at this position would break the command and would transcribe a numeral absent from the drawing.
+P22 lies inside the base's outer underline. The extra row removes this outer command while retaining its grouping braces. P22 reinstates the underline starting at t, where the pen line begins.
+The compact subscript on α in P03 is identified from the transversely crossed star on the same variable in G01. The product cross on the preceding scan names relations and has no transverse stroke. The raised support marks on this page include open hooks (P12, P17), a ring with a white centre (P27), and a flattened solid-looking mark (P09), which stays open.
+The ordinary equality sign suggested after ont would leave the French without its modifier. Its lower stroke is hooked. I recorded the observed shorthand for même.

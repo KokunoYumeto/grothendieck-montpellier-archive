@@ -1,0 +1,3 @@
+P04–P06 fall within TikZ node names. The suffixes are needed to draw the three leaders, although they are not words on the manuscript. I retained each suffix at its corresponding endpoint.
+The three margin rows share M01 as their locator. I located the top left correction and the struck top right comment in G01 and on the page overview. For P25 I turned the saved picture at its original scale.
+P16 initially appeared to have two identical relations when the upper part of its second sign was outside the tight crop. A higher box shows the bar centred over the two posts, separate from the line of prose above.

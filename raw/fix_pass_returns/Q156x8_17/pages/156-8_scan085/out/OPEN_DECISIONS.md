@@ -1,0 +1,4 @@
+The comparison aligns the whole phrase « dans toute sa force » with two different spans. P03 records the first word and deletion. P04 records the two standing words after the deletion so the phrase occurs once.
+P31 runs obliquely beyond M01. I used the page overview to select overlapping boxes, then turned the displayed copies of those boxes at their original scale to follow the baselines. Only the packet's crop tool selected scan pixels.
+
+P01 includes the page header as well as C. The lettered reading flattens the header comment and the first sentence onto one line, so TeX would skip the sentence. I kept the scan and manuscript page numbers, the original paragraph boundary and the visible C in the decision, and omitted the redundant archive-number comment. The page was regenerated with apply.py.

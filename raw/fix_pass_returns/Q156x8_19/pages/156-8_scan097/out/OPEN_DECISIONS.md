@@ -1,0 +1,2 @@
+The paired margin rows describe one physical block. Each of its three slanting lines is struck once, and the complete block is transcribed at P20.
+P18’s three support labels repeat a thick S with a fine circular stroke. A deliberately ornamented capital and an S written over P both fit. In contrast, the point signs to the right of supp have a straight upright and right bowl. The uncertainty is kept at each affected label.

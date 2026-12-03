@@ -1,0 +1,3 @@
+The surcharged qualifier before normal (P05) is above the baseline with its own underline and a raised t. I broke up the heading's original continuous underline at the visible gaps, including the space occupied by X.
+Some of the extended cancellations (P11, P16, P21) have a legible beginning or replacement but an unresolved middle. The edition retains a local doubt inside the deletion. P12's first qualifier likewise remains open.
+The label for P34 describes a note missing from one reading although the base includes it. I identified it by the right-hand boxed mathematical note, and P35 by the left-hand prose note. The colon-like strokes following U in P34 are preserved.

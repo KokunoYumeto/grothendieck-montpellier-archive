@@ -1,0 +1,3 @@
+The three oblique lines pass across the diagram, labels and adjacent draft, independently of the shorter arrow shafts. The diagram keeps all three cancellations. Its central primed vertex reads H′. The K–F shaft shows heads facing both ways.
+In the overwritten restriction formulas, record the earlier H beneath the later K. The earlier central relation stays doubtful. In the deleted calculation, the mark before F′ in the triple infimum remains ambiguous between G and a curved parenthesis.
+After « de » in the proof and final line, transcribe the barred m in its written form. In the inserted converse the detached terminal prime is clear even though the proposition uses K.

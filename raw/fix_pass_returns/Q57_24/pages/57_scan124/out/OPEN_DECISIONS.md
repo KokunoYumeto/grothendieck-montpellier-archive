@@ -1,0 +1,4 @@
+P10 and extra row 1. The standing “est” precedes the struck “pas le cas” on G02. The base puts the standing copy after the cancellation. Both adjacent spans are edited together to retain exactly one standing “est” in its written position.
+P18. The inserted clause has two levels. The outer leader gathers the hypotheses; the words “Soit pour tt y∈Y” underneath it replace the struck introduction to n(y). The insertion is transcribed in reading order.
+P31. X02_c01 shows the subscript Y in the tensor product, the prime on its right factor and the unprimed standing Y after “sur”. The sheaf on the base change would compare to a trivial sheaf there. The final Y is retained and flagged.
+P35. The superscript has a positive ink trace, but its identity is unresolved. The doubt applies only to this mark. There is no comparable underline beneath the first L; compare the two-stroke underlined L in P31.

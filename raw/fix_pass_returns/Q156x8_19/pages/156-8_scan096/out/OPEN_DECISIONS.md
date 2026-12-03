@@ -1,0 +1,3 @@
+The upright in the first case has an extra short diagonal below the later X. Both letters are represented, with the point label x printed in the heavier hand seen at the left.
+At P12 and P20 the low rounded character supports both a and cursive x. Its enclosed loop is clearer than in scan 95, P11, whose disputed free variable has a crossing comparable to the preceding x. The mathematical preference for x is recorded separately.
+P37's proposed definition repeats the two lines placed under Drap(L) at P06. Its physical position determines a single transcription there. The diagonal NB at P36 is distinct. Reading the existing close-up after a rigid rotation kept its original scale.

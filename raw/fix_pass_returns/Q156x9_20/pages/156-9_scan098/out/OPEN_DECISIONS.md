@@ -1,0 +1,3 @@
+The set-builder in P20 runs off the right edge of the sheet. Two return strokes are visible against the edge. I kept x and marked the grouping that follows it open. The rest of the line, including the cancelled early brace at ∈, is legible.
+The upper cross on Corr and the erased alpha has the two oblique arms of the product sign in G03. The star of the map in G05 has a transverse third stroke. The small forks on scan 97 occur below alpha with the explicit starred spelling elsewhere in the same equation or proof. I kept these distinctions.
+The marked cells P18 and P20 start within LaTeX environments. Their replacements use the surrounding diagram and left brace already present in the base.

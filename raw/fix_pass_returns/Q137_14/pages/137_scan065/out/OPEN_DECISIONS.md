@@ -1,0 +1,3 @@
+The two margin rows refer to overlapping readings of one diagonal note. I kept its single occurrence at P32. The numeral at the foot is already supplied by the foliation comment. I turned the existing P32 close-up at its saved scale to read its slant.
+At P14 and P15 the alternatives divide the correction over different lines. I retained the base text's splice at « co-idéal » and used the pale writing and the blue cancellations to determine the extent on either side.
+P06 alone has a detached peaked stroke above the P. I retained it as a hat. The other script Ps have the looped stem but lack this stroke.

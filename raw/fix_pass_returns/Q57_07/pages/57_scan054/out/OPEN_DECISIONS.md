@@ -1,0 +1,3 @@
+P05 and P09. The new words above P05 are legible, but parts of the cancelled clauses still admit two readings. The old wording is retained as an alternative where the crossing masks the decisive stroke.
+P25. The margin rises diagonally. I read the two permitted cuts both as saved and turned to the writing angle at the same scale. The displayed turn used the entire cut, without recropping. The heavy diagonals obscure the old relation. Only the raised containment and the double stroke before ensemble are clear enough to settle. I used the barred m from CS09 for the latter.
+P07. The words flanking the place were included in the first cut, which clipped its last stroke. The second cut covers the whole word.

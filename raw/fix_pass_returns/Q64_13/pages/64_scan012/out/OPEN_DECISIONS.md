@@ -1,0 +1,3 @@
+P12. La phrase barrée est inachevée à droite. J’ai conservé les signes identifiables dans leur ordre, sans fermer l’ensemble inachevé. Le doute porte sur le groupe obscurci après où. La seconde vue ne montre que le mot intact sur la ligne suivante.
+P14 et P21. Le S de l’explication ne ferme pas la boucle du Q de (*). Le texte garde S aux deux endroits, avec un signalement.
+P21 à P23. Les trois notices sont présentes dans le texte de base bien que leur description automatique les dise absentes. Leurs positions sont, dans l’ordre, la marge droite de (*), le bas droit et le bas gauche. Le trait noir au-dessous de « opposé » est le bord continu du scan.

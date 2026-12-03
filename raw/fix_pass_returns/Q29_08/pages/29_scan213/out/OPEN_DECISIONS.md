@@ -1,0 +1,4 @@
+The Arabic numerals 3, 2, 1 and 0 have continuous surrounding ovals. The lettered labels beside properties have a short lower rule and a separate closing parenthesis. Where the rule stops under the letter, only the letter is marked as underlined.
+The hatched label between 1 and 0 is separate from the following intact circled 0. Its adjacent letter has two densities and a closed inner loop. Retouching e and overwriting it with C remain possible.
+At the right edge the insertion after degré n has its own enclosing leader and a shorter line under morphisme. Some ink after trivialise reaches the physical edge; X is plausible from the pen trace and the object under discussion.
+At the beginning of the proof the isolated tick is neither attached to a letter nor part of a formula. Its function remains open.
