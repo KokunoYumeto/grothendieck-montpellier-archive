@@ -18,13 +18,13 @@ please open a GitHub issue and we will take it down.
 
 | State | Pages |
 |---|--:|
-| English, current | 9238 |
-| no second pass yet | 4520 |
+| English, current | 9244 |
+| no second pass yet | 4488 |
 | English edition (grothendieck-longue-marche) | 1583 |
 | already English | 127 |
+| English from an older French: carry the changes | 51 |
 | waits: a known correction | 36 |
 | held: another author's manuscript | 27 |
-| English from an older French: carry the changes | 25 |
 | held: personal papers or other people's data | 20 |
 | nothing to translate | 11 |
 | held: printed matter on the back, not his text | 10 |
@@ -45,7 +45,7 @@ please open a GitHub issue and we will take it down.
 | 5 | Cristaux et cohomologie de De Rham : généralités, correspondances Deligne et Berthelot (1965-1969) : notes ... | 51 | 51 | 0 | 0 | 0 |
 | 6 | Lettre Tate (mai 66) (Cristaux) : lettre (1966), tapuscrit (s.d.), notes manuscrites (s.d.). | 63 | 63 | 0 | 0 | 0 |
 | 7 | Notes laïus novembre-décembre 1967 (Cristaux) : notes manuscrites (1966-1967). | 69 | 69 | 0 | 0 | 0 |
-| 8 | Cristaux (1970). Gribouillis et calculs divers : notes manuscrites (s.d.). | 76 | 76 | 0 | 0 | 0 |
+| 8 | Cristaux (1970). Gribouillis et calculs divers : notes manuscrites (s.d.). | 76 | 75 | 1 | 0 | 0 |
 | 9 | Groupe de Barsotti-Tate et cristaux (jusqu’en été 1969) : notes manuscrites (s.d.). | 28 | 28 | 0 | 0 | 0 |
 
 ## 03 theorie des motifs
@@ -56,7 +56,7 @@ please open a GitHub issue and we will take it down.
 | 11 | Formalisme des correspondances : notes manuscrites (s.d.). | 54 | 53 | 1 | 0 | 0 |
 | 12 | Généralités (sous-groupes de Galois motiviques) (1964 ?) : notes manuscrites (s.d.), tapuscrit (s.d.). | 163 | 161 | 0 | 0 | 2 |
 | 13 | Groupe de Galois motivique : notes manuscrites (s.d.), lettre (1965). | 44 | 44 | 0 | 0 | 0 |
-| 14 | Théorie des cycles algébriques : conjectures de Hodge, Tate, Lefschetz, Weil : notes manuscrites (s.d.), ... | 122 | 122 | 0 | 0 | 0 |
+| 14 | Théorie des cycles algébriques : conjectures de Hodge, Tate, Lefschetz, Weil : notes manuscrites (s.d.), ... | 122 | 119 | 3 | 0 | 0 |
 | 15 | Théorie arithmétique. Théorie de Galois des motifs (1965) : notes manuscites (s.d.), tapuscrit (s.d.). | 211 | 108 | 0 | 0 | 103 |
 | 16 | Formalisme algébrique des correspondances et algèbres de Poincaré-Hodge (cf conjectures standard) : notes ... | 53 | 46 | 0 | 0 | 7 |
 | 18 | Motifs et théorie de Hodge : notes manuscrites (s.d.). | 60 | 60 | 0 | 0 | 0 |
@@ -66,7 +66,7 @@ please open a GitHub issue and we will take it down.
 
 | Cote | Title | Pages | English, current | English, older | To translate | Other |
 |---|---|--:|--:|--:|--:|--:|
-| 21 | [Chapitre] 0 III : tapuscrit et copies de tapuscrit annotés (s.d.), notes manuscrites (s.d.). | 27 | 27 | 0 | 0 | 0 |
+| 21 | [Chapitre] 0 III : tapuscrit et copies de tapuscrit annotés (s.d.), notes manuscrites (s.d.). | 27 | 25 | 2 | 0 | 0 |
 | 22 | [EGA IV]. [Chapitre] 0 IV. Cohen, différentielles, algèbres formellement simples (Compléments) : tirés à ... | 29 | 29 | 0 | 0 | 0 |
 | 23 | EGA IV. Compléments : notes manuscrites (s.d.), lettres (1966, 1968), tapuscrit (s.d.). | 91 | 91 | 0 | 0 | 0 |
 | 24 | [EGA V, traduction en anglais] : copies de tapuscrit annoté (s.d.), notes manuscrites (s.d.). | 76 | 76 | 0 | 0 | 0 |
@@ -80,7 +80,7 @@ please open a GitHub issue and we will take it down.
 | 27 | SGA D [SGA 3]. Compléments XII à XVII : tapuscrit annoté (s.d.), notes manuscrites (s.d.). | 34 | 34 | 0 | 0 | 0 |
 | 28 | [Groupes algébriques (SGA 3)] : notes manuscrites (s.d.). | 10 | 10 | 0 | 0 | 0 |
 | 29 | Groupe fondamental [Autour de SGA 4 et SGA 7] : lettres (1959, 1967, 1969), tapuscrits et copies de ... | 213 | 196 | 0 | 0 | 17 |
-| 31 | SGA A [SGA 4] (Résidus de rédaction) : notes manuscrites (s.d.). | 93 | 93 | 0 | 0 | 0 |
+| 31 | SGA A [SGA 4] (Résidus de rédaction) : notes manuscrites (s.d.). | 93 | 92 | 1 | 0 | 0 |
 | 32 | Corrections (références, rajouts) [dont SGA 4] : tapuscrit (s.d.), notes manuscrites (s.d.). | 46 | 46 | 0 | 0 | 0 |
 | 33 | SGA  1965. MS [Manuscrit] brouillon : notes manuscrites (s.d.). | 179 | 179 | 0 | 0 | 0 |
 | 34 | SGA 7 : notes manuscrites (s.d.). | 203 | 203 | 0 | 0 | 0 |
@@ -130,15 +130,15 @@ please open a GitHub issue and we will take it down.
 | Cote | Title | Pages | English, current | English, older | To translate | Other |
 |---|---|--:|--:|--:|--:|--:|
 | 62 | Courbes elliptiques (généralités - vieille rédaction) : notes manuscrites (s.d.). | 92 | 92 | 0 | 0 | 0 |
-| 63 | Formulaire courbes elliptiques : notes et copies de notes manuscrites (s.d.), tapuscrit (s.d.), copies ... | 91 | 66 | 0 | 0 | 25 |
-| 64 | Modules courbes elliptiques en caractéristiques ≠2 : notes manuscrites (s.d.). | 153 | 153 | 0 | 0 | 0 |
+| 63 | Formulaire courbes elliptiques : notes et copies de notes manuscrites (s.d.), tapuscrit (s.d.), copies ... | 91 | 61 | 5 | 0 | 25 |
+| 64 | Modules courbes elliptiques en caractéristiques ≠2 : notes manuscrites (s.d.). | 153 | 151 | 2 | 0 | 0 |
 
 ## 10 autour de lenseignement themes lies cours et direc
 
 | Cote | Title | Pages | English, current | English, older | To translate | Other |
 |---|---|--:|--:|--:|--:|--:|
 | 66 | Problèmes : notes manuscrites (1964). | 4 | 3 | 0 | 0 | 1 |
-| 67 | Chirurgie des surfaces conformes : notes manuscrites (s.d., 1983-1984), lettres (1984). | 93 | 93 | 0 | 0 | 0 |
+| 67 | Chirurgie des surfaces conformes : notes manuscrites (s.d., 1983-1984), lettres (1984). | 93 | 92 | 1 | 0 | 0 |
 | 68 | Jeux de position : notes manuscrites (s.d.). | 51 | 10 | 0 | 0 | 41 |
 
 ## 11 geometrie et topologie combinatoire
@@ -152,25 +152,25 @@ please open a GitHub issue and we will take it down.
 | 73 | Polygones : notes manuscrites (s.d.), lettre (s.d.). | 24 | 24 | 0 | 0 | 0 |
 | 74 | Complexes cubiques : notes manuscrites (s.d.). | 125 | 75 | 0 | 0 | 50 |
 | 75 | Cours C4, DEA : notes manuscrites (s.d.), lettre (1978), tapuscrit (1977-1978). | 31 | 30 | 0 | 0 | 1 |
-| 76 | n-cartes cellulaires : notes manuscrites (s.d.). | 55 | 55 | 0 | 0 | 0 |
+| 76 | n-cartes cellulaires : notes manuscrites (s.d.). | 55 | 54 | 1 | 0 | 0 |
 | 77 | Quadriques affines, extensions quadratiques : notes manuscrites (s.d.). | 157 | 157 | 0 | 0 | 0 |
 | 78 | [Polygones réguliers et polynômes cyclotomiques] : notes manuscrites (s.d.). | 129 | 129 | 0 | 0 | 0 |
 | 79 | 2-polyèdres réguliers triangulés, et modules libres de rangs 2 sur les anneaux ... | 293 | 293 | 0 | 0 | 0 |
 | 80 | Systèmes de pseudo-droites : notes manuscrites (s.d.). | 64 | 64 | 0 | 0 | 0 |
 | 81 | Immersions du disque et de la circonférence : notes manuscrites (s.d.). | 52 | 46 | 0 | 0 | 6 |
-| 82 | SO(3) ≃ GP(1) : notes manuscrites (s.d.). | 75 | 75 | 0 | 0 | 0 |
+| 82 | SO(3) ≃ GP(1) : notes manuscrites (s.d.). | 75 | 74 | 1 | 0 | 0 |
 | 83 | [Icosaèdres, bi-icosaèdres et algèbres d'Azumaya de rang 4] : notes manuscrites (1982-1983, 1986, s.d.). | 213 | 204 | 9 | 0 | 0 |
 | 84 | [Formes quadratiques] : notes manuscrites (s.d.). | 190 | 190 | 0 | 0 | 0 |
-| 85 | 2-polyèdres et 1-polygônes : notes manuscrites (s.d.). | 97 | 97 | 0 | 0 | 0 |
+| 85 | 2-polyèdres et 1-polygônes : notes manuscrites (s.d.). | 97 | 95 | 2 | 0 | 0 |
 | 86 | [Polyèdres réguliers] : notes manuscrites (s.d.). | 32 | 32 | 0 | 0 | 0 |
 | 87 | Polyèdres convexes : notes manuscrites (s.d.). | 36 | 36 | 0 | 0 | 0 |
 | 88 | Cartes standards : notes manuscrites (s.d.). | 14 | 14 | 0 | 0 | 0 |
 | 89 | [Hexagone] combinatoire. [Ensembles 3-3] : notes manuscrites (s.d.). | 20 | 20 | 0 | 0 | 0 |
 | 90 | KG (X) : notes manuscrites (s.d.). | 24 | 24 | 0 | 0 | 0 |
 | 91 | Autour de Néron / Greenberg-Néron. Foncteurs Hom (méthodes non-projectives) : notes manuscrites (s.d.), ... | 129 | 129 | 0 | 0 | 0 |
-| 93 | Connexions de Gauss-Manin et équations de Picard-Fuchs. Opération de Cartier : copies de tapuscrit annoté ... | 227 | 227 | 0 | 0 | 0 |
+| 93 | Connexions de Gauss-Manin et équations de Picard-Fuchs. Opération de Cartier : copies de tapuscrit annoté ... | 227 | 224 | 3 | 0 | 0 |
 | 94 | Dualité des modules / Construction de faisceaux de modules : notes manuscrites (s.d.). | 23 | 23 | 0 | 0 | 0 |
-| 97 | Classes de Chern des représentations : lettre (1966), notes manuscrites (s.d.). | 16 | 14 | 0 | 0 | 2 |
+| 97 | Classes de Chern des représentations : lettre (1966), notes manuscrites (s.d.). | 16 | 11 | 3 | 0 | 2 |
 | 98 | Schémas de Hilbert. Normes : notes manuscrites (s.d.). | 43 | 43 | 0 | 0 | 0 |
 | 100 | Bonne réduction des variétés abéliennes via bonne réduction de Barsotti-Tate Tp (A) (base quelconque) : ... | 51 | 51 | 0 | 0 | 0 |
 | 101 | Cohomologie locale : notes manuscrites (s.d.). | 42 | 42 | 0 | 0 | 0 |
@@ -193,7 +193,7 @@ please open a GitHub issue and we will take it down.
 | 114 | Asphéricité : notes manuscrites (s.d.). | 5 | 5 | 0 | 0 | 0 |
 | 115 | " Correspondances " fonctorielles. Dualité des topos : notes manuscrites (s.d.). | 14 | 14 | 0 | 0 | 0 |
 | 116 | Mapping-cône etc. : notes manuscrites (s.d.). | 9 | 9 | 0 | 0 | 0 |
-| 117 | Théories homotopiques : notes manuscrites (1983, s.d.). | 25 | 24 | 1 | 0 | 0 |
+| 117 | Théories homotopiques : notes manuscrites (1983, s.d.). | 25 | 23 | 2 | 0 | 0 |
 | 118 | Cohomology properties of maps in (Cat) : notes manuscrites (s.d.). | 38 | 37 | 1 | 0 | 0 |
 
 ## 13 autour desquisse dun programme
@@ -214,7 +214,7 @@ please open a GitHub issue and we will take it down.
 | 126 | Descente fidèlement plate. Divers : notes manuscrites (s.d.). | 31 | 28 | 0 | 0 | 3 |
 | 127 | Descente non plate : notes manuscrites (s.d.). | 23 | 21 | 0 | 0 | 2 |
 | 128 | Descente non plate. Modules formels. Cf Notes Murre-Levelt : notes manuscrites (s.d.). | 30 | 29 | 0 | 0 | 1 |
-| 129 | Notes séminaire Montréal (Delale, Labute, Hakim, Messing) : copies de tapuscrits annotés (s.d.), notes ... | 111 | 108 | 0 | 0 | 3 |
+| 129 | Notes séminaire Montréal (Delale, Labute, Hakim, Messing) : copies de tapuscrits annotés (s.d.), notes ... | 111 | 111 | 0 | 0 | 0 |
 | 130 | Hauteurs et symboles locaux : notes manuscrites (s.d.). | 44 | 30 | 0 | 0 | 14 |
 | 131 | Foncteurs représentables par schéma quasi fini : notes manuscrites (s.d.). | 38 | 23 | 0 | 0 | 15 |
 | 132 | Plongements dans surfaces (Ladegaillerie) : notes manuscrites (s.d.), tirés à part (1974). | 27 | 17 | 0 | 0 | 10 |
@@ -247,7 +247,7 @@ please open a GitHub issue and we will take it down.
 | 144 | [Suite autour de Teichmüller dont] Teichmülleries, 1981-1982 : notes manuscrites (1981-1983, s.d.), ... | 175 | 87 | 0 | 0 | 88 |
 | 145 | Printemps 81 (vieille rédaction) : notes manuscrites (s.d.). | 37 | 36 | 0 | 0 | 1 |
 | 146 | Groupoïdes de Teichmüller et les S0 Tg,!ν, S0 TG : notes manuscrites (s.d.). | 122 | 48 | 0 | 0 | 74 |
-| 147 | Structure à l'infini des Mg,ν [pages 1 à 90, dont table des matières] : notes manuscrites (s.d.). | 189 | 162 | 0 | 0 | 27 |
+| 147 | Structure à l'infini des Mg,ν [pages 1 à 90, dont table des matières] : notes manuscrites (s.d.). | 189 | 189 | 0 | 0 | 0 |
 | 148 | Teichmüller (1983) : notes manuscrites (1983). | 71 | 58 | 0 | 0 | 13 |
 | 149 | [Autour de La "Longue Marche" à travers la théorie de Galois, pages 1 à 67] : notes manuscrites (s.d.). | 135 | 135 | 0 | 0 | 0 |
 
@@ -284,9 +284,9 @@ please open a GitHub issue and we will take it down.
 | Cote | Title | Pages | English, current | English, older | To translate | Other |
 |---|---|--:|--:|--:|--:|--:|
 | 161-1 | Catégories : notes manuscrites (s.d.). | 15 | 15 | 0 | 0 | 0 |
-| 161-2 | Algèbre universelle [ou catégories] : notes manuscrites (s.d.). | 99 | 98 | 0 | 0 | 1 |
+| 161-2 | Algèbre universelle [ou catégories] : notes manuscrites (s.d.). | 99 | 99 | 0 | 0 | 0 |
 | 161-3 | Topos : notes manuscrites (s.d.). | 46 | 46 | 0 | 0 | 0 |
-| 161-4 | Introduction à géométrie algébrique : notes manuscrites (s.d.). | 28 | 27 | 0 | 0 | 1 |
+| 161-4 | Introduction à géométrie algébrique : notes manuscrites (s.d.). | 28 | 28 | 0 | 0 | 0 |
 | 161-5 | Barsotti-Tate : tirés à part annotés (1967-1969), notes manuscrites (s.d.). | 27 | 5 | 0 | 0 | 22 |
 | 161-6 | Graphes, icosaèdre [etc.] : notes manuscrites (s.d.). | 28 | 22 | 0 | 0 | 6 |
 | 162-1 | Papiers prêtés [liste de noms et de références documentaires] : notes manuscrites (s.d.). | 9 | 8 | 0 | 0 | 1 |
@@ -296,4 +296,4 @@ please open a GitHub issue and we will take it down.
 
 ## Held back from this copy (2 December 2026)
 
-The pages of the units redacted on 19 November 2026 (cotes 15, 68, 72, 74, 136, 146 and 155) and 6 other page(s) with numbers shaped like personal identifiers are not in this copy; they wait for a redacted translation.
+The pages of the units redacted on 19 November 2026 (cotes 15, 68, 72, 74, 136, 146 and 155) and 7 other page(s) with numbers shaped like personal identifiers are not in this copy; they wait for a redacted translation.
