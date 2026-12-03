@@ -1,0 +1,5 @@
+The preceding page's last word is followed by « axiomes qui vont suivre » here, giving linguistic support to « Parmi ».
+At P04, P06 and P10 the rounded older stroke retains a small interior dash even where the open region is narrowed by the darker replacement. The handwriting shows membership overwritten by the triangle or double chevron. No horizontal stroke runs beneath the triangle as in a barred relation.
+P04 and P08 have a boundary glyph with a long horizontal top feeding a closed low loop. At P13 the upper tip turns back on the left, its lower hook remains open, and no horizontal cap crosses it. Both glyphs denote the same boundary. The transcription preserves the difference visible in the ink.
+P13 has a faint inclined touch as well as a large comma at the right edge. P13_c05 resolves the presence of the faint stroke, while its status as a punctuation mark remains uncertain.
+The higher line in P16 visibly shortens the adjective. The first of the two crossed p-groups below it stays doubtful after its close-up.

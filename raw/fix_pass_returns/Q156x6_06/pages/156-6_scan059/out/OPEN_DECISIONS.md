@@ -1,0 +1,1 @@
+In (1,57) « au » precedes a straight upper stroke and a hooked lower stroke. Following CS09, the transcription retains the abbreviation as $\overline{\mathrm m}$. The alternative « même » expands the handwriting and an equality sign leaves the hook unexplained.

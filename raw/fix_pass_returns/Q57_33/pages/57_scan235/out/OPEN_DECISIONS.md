@@ -1,0 +1,3 @@
+P18. The two lettered choices expand the shorthand or turn it into an equality. I transcribed its lower cursive m and upper bar with \(\overline{\mathrm{m}}\) in the existing math delimiters.
+P23 and P28. The first b) has a heavy bowl that could cover an earlier a. Its earlier shape cannot be isolated. I kept b) where it is written, to the right of que. I also kept the second b) on the added bottom line.
+P14. The first connector has at most a downturn. I represented it as a right arrow because it joins the first two objects in the exact sequence. The large overdrawn cokernel contains no independently recoverable earlier formula.

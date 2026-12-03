@@ -1,0 +1,4 @@
+The date at the end of the heading and the two left-margin notes each occupy one physical location. Some comparison rows offer these again. P30 contains the upper sloping note, P31 the underlined NB and boundary equations. P32 and P33 add no second copies.
+In the two cone-base names, the dark S follows the path of a lighter two-bowled B. The replacement is represented by a deleted B followed by the script S. The B in the complement and boundary equations has its own unaltered form.
+The small sign before propriétés is written as an overlined upright m followed by s. In the first insertion the raised t of pt uses the packet's notation.
+The last digit of the title date is retraced. Its arc favours 6, but the return also permits 5. The compact upper-right label favours GF II, with the initial still open to C.

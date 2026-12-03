@@ -1,0 +1,1 @@
+P32. The lower-left 65 is the archive number already recorded in the page header. The darker line below the last sentence runs through (**) and supplies the margin note. P19 and P20 form one cancellation across prose and mathematics. Their separate rows retain the manuscript order.

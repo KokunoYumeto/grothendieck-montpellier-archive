@@ -1,0 +1,3 @@
+At P15 the darker two bars and upright make F, over a round G with an interior corner. At P16 and P17 the open Cs have only a very short low return. They differ from the nearby G with a pointed inner right angle. The intended closure condition would conclude membership in the subatelier, as the marginal note does for loci.
+At P19 the two L stems turn into pronounced basal loops, and the right primed L has a turned cap. The locus letter on scan 46, P05, has a simpler oblique with only a small return at its foot. Its alphabet remained open there.
+P29 starts with « il suffit » on the oblique baseline. The stars by « plein » and « dans ce cas » are present in the main text. The margin has no separately visible initial star.

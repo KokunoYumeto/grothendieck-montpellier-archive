@@ -1,0 +1,2 @@
+The margin box contains the lower halves of several slanting lines and fragments of two notes. I followed the baselines across G02 and G03, turning the same pictures and their close-ups at their saved scale. The underlines end with finiment and spacieuse. The next note starts with a capital R. Its first line crosses the descender from finis above.
+In P05 a star in a typesetting command or comparison label has no counterpart in the equation. I retained the visible point after the overwritten subscript. In P32 only the latter strokes of the word lie under the dark horizontal.

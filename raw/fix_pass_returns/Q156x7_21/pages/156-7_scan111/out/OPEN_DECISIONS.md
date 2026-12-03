@@ -1,0 +1,3 @@
+Les cadres de l'autre lecture pour P10 englobent les délimiteurs des deux formules. J'ai placé chaque formule dans l'alignement déjà présent dans la page afin de conserver les deux définitions sans doubler les délimiteurs.
+Le signe relationnel à petite maille a deux pointes latérales à la même hauteur et deux croisements. Les trois occurrences de ce scan concordent. Les cercles de Mag 2 et Mag 3 se comparent aussi directement avec ceux du scan 110.
+X01_c01 suit le trait situé au-dessus du X de « Si c'est X ». G02 en donne la suite sous « plus petit élément ». Il ne reste aucun trait distinct à ajouter à X.

@@ -1,0 +1,3 @@
+P11, P26–P28. One diagonal note crosses horizontal prose near (2). I looked at the saved close-ups both as cut and turned upright at the same pixel scale, using only the pixels those crops contain. The note reads sans pts fixes; the upright prose does not supply an x or V-star for it. I retained this note once. The isolated marks by (3) are a separate doubtful annotation.
+P12. The small, low, thick flick after cardinal 2 recurs at the parallel clause below. Neither instance has a clear superscript or a distinct three-stroke star; I treated the flicks as punctuation.
+P15, P17. The stroke below autre is separate from the word. In the following interlinear gloss the stroke on côtés meets the descender from famille, so the scope of any cancellation stays open.

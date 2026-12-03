@@ -1,0 +1,4 @@
+The sideways writing was read by turning the tool-produced G03 and two close-ups through a quarter turn in memory. All source pixels were retained, without cropping or resizing. The two oblique notes belong to P35 and P36.
+The quotient equation begins the body line after Soit. P25 sets it there, and P38 adds no duplicate. The barred U, the singleton definition and the implication each have just one occurrence. The top-left Mais note and the horizontal bottom NB remain distinct.
+A second P36 close-up landed at the right edge. The marginal clause is visible in P36_c01 and in full across G03 and the adjoining P38_c01. The first pair separates A and B with a comma, while the last two letters run together.
+The opening bracket before Donc stands on its own. No independent closing stroke was found after the two nonempty-link inequalities or before the erased sign in Fic b.

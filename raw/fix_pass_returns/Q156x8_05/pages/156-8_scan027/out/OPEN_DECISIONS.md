@@ -1,0 +1,5 @@
+P27 and extra row X02 describe one insertion. Its cusp is between définit and essentiellement. To preserve both the words and their order in the existing slots, X02 removes essentiellement at its old position and P27 restores it immediately after the insertion.
+The vertical rule by On devrait ... propositions pertinentes spans the two manuscript lines. I represented it with \rule in the margin. The right brace beside the proposition belongs only to its first three conditions.
+P02 and P10 have nearly level vertices where other occurrences show a higher right vertex. I kept the common notation of the compatibility sign there because its arms cross in the same pattern and both passages explicitly invoke that relation.
+As on scan 26, small pol written beside Fig is set on the line. The pol directly beneath the opposed angles is set as a subscript.
+The first page check requested a close-up of the vertical rule because its TeX representation was classified as mathematics. The scan 28 place list had already been generated when that message was recognized. I returned to the rule and completed scan 27 before judging any scan 28 reading.

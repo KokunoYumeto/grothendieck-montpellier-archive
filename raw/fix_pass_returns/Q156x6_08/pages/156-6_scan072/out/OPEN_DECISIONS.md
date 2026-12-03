@@ -1,0 +1,1 @@
+P13_c03 places the straighter upper stroke and the lower curved stroke beneath the canceled line. Both are retained at this occurrence of Φ. The P05 and P09 close-ups have only one wave. P19 would duplicate one of the two canceled Cor headings, so no additional margin text is supplied.

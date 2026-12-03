@@ -1,0 +1,4 @@
+The diagonal marginal note was also viewed turned to its reading direction, at the group picture's saved scale. This preserves its six-line order and the full extent of the note. The two tool close-ups were read at their own saved sizes.
+The locator for P06 points to the numeral. Only Lemme is underlined. P07 spans two separate cancellations on successive lines. The intervening ens has no line through it, and each actual cancellation was examined separately.
+The fine stroke below the first membership in P16 may be a surviving negation stroke or a remnant under the heavier membership. Both readings are retained. The α-shaped loop to the right of the equivalence is kept and flagged.
+In P18 the round movement between the uprights is transcribed with the base text's circle. A curved trace touches the left upright in the second occurrence.

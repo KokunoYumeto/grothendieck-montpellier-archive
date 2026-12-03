@@ -1,0 +1,3 @@
+P48. Both margin rows were initially localized from the unspecific page.jpg locator. The lower-left graphite 57 is the folio number already recorded in the source comment. The other margin note is the homomorphism at upper right, enlarged in P14_c01 and visible on G01. I used that close-up for P48 and kept the formula in the margin only.
+
+P46. The competing readings extend over different spans. The base fixes the preceding On outside P46. The ink allows On aura and Or une as whole phrases. I kept the preferred base opening and recorded the complete alternative here to avoid doubling its first word.

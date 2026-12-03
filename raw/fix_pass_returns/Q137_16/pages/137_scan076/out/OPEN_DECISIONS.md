@@ -1,0 +1,3 @@
+The sideways marginal note was read by turning the saved pictures a quarter turn, at their saved pixel dimensions. Its abbreviated même has a bar and an independent underline. The second index is Z, despite the intended endomorphism of P.
+The left-looped category sign on scan 75 and at the top of this page differs from the straight-stem P in G02. At P02 a heavy upright covers an earlier lighter loop. The lettering follows the final visible strokes in each occurrence.
+P14 contains a whole cancelled proof. The diagonal through the action letter is part of the cancellation. The underlined Lemme and the primes remain legible; doubts remain on the internal cancellation and preliminary labels.

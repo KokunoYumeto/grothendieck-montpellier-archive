@@ -1,0 +1,4 @@
+In Cor 2 the raised replacement and the cancelled first formulation cross the boundaries of P14 and P15. The preceding wording and the words after the formula are supplied as extra rows, so the standing sentence reads “pour que L ... soit à degrés bornés”. The dark printed ruling continues across the entire page, unlike the local cancellation strokes.
+P11 retains the visible correction at the right end of the second product bound. No earlier lower endpoint was identified securely beneath the initial 0.
+The final display has two potentially inconsistent letter forms. P31 keeps their graphic alternatives. The coefficient letters and the range written just above the line support the intended indexing recorded in MATH.md.
+At P35 the outer underline in the base spans two separate strokes. A surrounding TeX group lets the ment stroke end before the separate stroke below spécia. The letters ux stand after its endpoint.

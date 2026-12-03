@@ -1,0 +1,3 @@
+I distinguished the script T by its returning entry and hooked stem, most clearly at the quotient and the inclusion. The thinner straight T in the base-change formulas lacks those strokes. The dark T when the descended torus is named has an independent underline.
+At P07 the small oblique over the center of T is distinct from the caret to its right. It could be an abandoned first stroke of a hat. I transcribed its visible shape with standard LaTeX \\acute and retained the separate wedge. The asserted equality still concerns the character lattice.
+The outline and returning leader place the marginal Non next to the question about normality or flatness. I set the answer before the bracketed explanation; the two rules under it are distinct from the outline.

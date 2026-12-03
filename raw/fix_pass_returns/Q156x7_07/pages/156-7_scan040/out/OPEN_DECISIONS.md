@@ -1,0 +1,3 @@
+P06. The listed alternatives treat the tabular column specification as if it were a word. The manuscript has a left rule. I retained the existing column specification to typeset it.
+P31. The assigned bottom-left picture has the density label instead of the bracketed note. The right edge of G04 shows the note and was used for this row. P32 records the separate density label on M02.
+P22–P23. The revised variables sit on top of the earlier letters. I used the packet’s deletion convention for the replaced Zs and kept the still-standing Ys on the line. The close-ups leave two of the underlying signs obscure.

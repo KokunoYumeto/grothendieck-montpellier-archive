@@ -1,0 +1,2 @@
+P15 and P20. The first oval encloses light ink-free space. The second has a small lateral curve running into an apparently solid pool. The deduction uses the circled relation, but the darker impression in its second occurrence keeps the dot reading open.
+P25. The dot is detached immediately above the initial peak of M. I kept it with the lower-set notation; the page identifies the set by its equality to Omb(X).

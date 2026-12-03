@@ -1,0 +1,1 @@
+P08 preserves the isolated Γ-shaped stroke before the display. P17 retains the canceled layouts and the parts hidden by their long strokes. P19 records the short headless dash beyond the target separately from the headed arrow entering it.

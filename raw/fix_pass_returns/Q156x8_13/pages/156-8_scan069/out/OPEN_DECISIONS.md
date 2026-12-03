@@ -1,0 +1,3 @@
+P03. The reference is transcribed from its pen strokes. The cited manuscript page 37 is outside the packet. P17. The long horizontal through the second t has the same extent as the terminal crossbar on scan 66 P05. P19. The fresh line begins Par (i). The previous line’s horizontal stops before the last q, so only the preceding words are enclosed in the deletion.
+
+Checkpoint timing. The finishing paragraph calls for the checkpoint script in the final call, while the checkpoint rule permits a checkpoint only every 45 minutes. The script creates an archive unconditionally. The final call therefore invokes it only if the 45-minute interval has elapsed, then runs finish.py.

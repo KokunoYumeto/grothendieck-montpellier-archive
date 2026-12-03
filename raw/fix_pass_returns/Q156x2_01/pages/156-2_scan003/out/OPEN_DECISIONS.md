@@ -1,0 +1,3 @@
+The top-left note belongs to P28 although its listed picture M01 is the lower margin. P27_c01 shows its full formula. The diagonal lower note belongs to P29. The supposed extra cl/i is the et c' of the interlinear text, already transcribed at P08.
+The cone-base name has an S drawn over a B in the main equations. The upper marginal B has a single narrower outline and no S-shaped return. Each revised letter retains both forms in their visible order.
+The projected p of the word before triangulé shares space with the line below. The cancelled word stays doubtful. At the right edge compact sits below the descriptive word and above the underlined heading. Its position and the absence of a leader attach it to the example.

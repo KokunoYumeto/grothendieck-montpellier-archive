@@ -1,0 +1,3 @@
+P08. The top and bottom horizontals of each sigma belong to the letter. I kept its single indexed form even where the upper diagonal begins slightly below the top stroke.
+P18–P20. The common picture assignment covers only the slanting left margin. I used G04 for the independent right-hand warning and kept the two left-hand passages at their separate textual anchors. The page's original cutouts were also read in their writing orientation without changing scale.
+P20. The dense patch near the empty set could be a struck F or the intersection of the marginal line with seule in the body. The latter reading matches the baselines in P20_c02 and P20_c03, so there is no deleted F following the empty set.

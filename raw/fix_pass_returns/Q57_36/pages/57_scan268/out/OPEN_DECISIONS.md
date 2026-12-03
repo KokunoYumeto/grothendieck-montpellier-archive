@@ -1,0 +1,4 @@
+P02. La virgule se trouve au niveau de l'ajout. Le segment fourni se termine avant la virgule déjà présente, qui est conservée une fois.
+P24–P25. Le petit dépassement à la jonction des branches ne permet pas de restituer un X antérieur. À la différence de l'A sous le Y de la page 264, il manque une structure indépendante lisible.
+P34. Un indice bien visible a été chargé d'encre. Les deux lectures conservées rendent soit un 1 repassé, soit son annulation. Après le remplacement de Y par le schéma fini, la conclusion vise le critère de profondeur de l'anneau ainsi obtenu.
+P38. La note oblique a été lue sur ses deux découpes puis sur les mêmes images tournées à échelle égale, sans nouvelle découpe. La longue ligne fine qui traverse plusieurs lignes continue dans la marge. Seul le mot en noir à la fin porte une rature certaine, et la lecture ancienne y reste douteuse.

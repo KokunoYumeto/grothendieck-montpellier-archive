@@ -1,0 +1,2 @@
+P21 and P22. Comparing the complete left margin with the three references shows one occurrence each of corollaries 1, 2 and 3. P25 and P26 already carry the second and third references. I left the extra occurrences empty. Several suggested margin blocks miss their text, so the cited neighbouring picture or page crop supplies it.
+P19 and P20. Three long diagonal strokes cancel the body of MΛ4. I retained the local changes and the insertion inside the cancelled block, with the original diagram layout. The heading lies outside the long strokes.

@@ -1,0 +1,2 @@
+P02, P08 and P20. The printed between sign and the packet’s crossed-chevron drawing were alternatives. Both angular paths cross twice on the scan, so the existing drawing is retained. The mathematical M and L have the long entering stroke or looped foot visible in the enlarged instances.
+P04. One candidate is a TeX layout command. The numeral is on the left in G02, so the command is kept with the numbered formula.

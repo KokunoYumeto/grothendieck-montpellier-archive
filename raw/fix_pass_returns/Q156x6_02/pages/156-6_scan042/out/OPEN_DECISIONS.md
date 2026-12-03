@@ -1,0 +1,2 @@
+I preserved the absent closing set brace at the end of the slanting margin note. P31_c03 extends beyond the final prime and shows no closing stroke. In the diagram, TikZ supplies the arrow lines; the map labels retain their distinct primes. The raised definition label has an outgoing flat stroke in both occurrences.
+The large G introducing At3 has a return and a descending terminal. The two later forms have a much shorter return and still turn down; their identification as G also uses their role in At3.

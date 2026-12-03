@@ -1,0 +1,2 @@
+P01 groups a whole brace of hypotheses into one place. The two vee signs have matching angled strokes, distinct from the dense cancellation over the target G. The unreadable parts of the cancelled hypotheses retain the first reading’s doubts. CS12's star example does not fit the unary vee repeated on this page.
+P15 has superimposed letterforms. The visible loop and b stem are recorded beneath the darker x and y. The order follows the two free variables in the displayed argument. The short mark before membership is read a from its role as the third argument.

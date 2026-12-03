@@ -1,0 +1,1 @@
+P12. The two strokes after de could look like a narrow angle. Their order and the sentence identify the notebook’s abbreviation for même. The transcription uses a bar over roman m. P19. The knot joins the preceding line’s f descender. The separate ticks in M′, F′ and Y′ provide the test for a standing prime here.

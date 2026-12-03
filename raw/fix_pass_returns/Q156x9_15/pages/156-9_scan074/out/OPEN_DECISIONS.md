@@ -1,0 +1,3 @@
+The complement has the unadorned round C in the first two formulas. The narrower curve in the third could open an argument or be another C. No balancing curve was supplied. The upward sign beneath the brace was transcribed in its written orientation.
+The crossed label after condition corresponds to the doubled label on scan 73. Here the two strokes have very shallow crossings and no clear alpha loops. The following abbreviation has the force of ssi, but its last written stroke curls like s.
+In the Scholie the t above the image of the arrow is raised. The t's of the double applications almost touch the common baseline. They are rendered in that position.

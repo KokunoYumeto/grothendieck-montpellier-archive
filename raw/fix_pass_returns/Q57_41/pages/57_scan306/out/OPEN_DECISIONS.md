@@ -1,0 +1,4 @@
+P04 and P10 each have one low action point between x and D. The point is visibly higher than the sentence stop at P10. The strike through xD at P08 prevents a comparable reading there.
+At P09 several cancellations occupy different baselines. Their contents remain partly open; the three ranges are transcribed in their physical order, with système linéaire standing to the right of the last cancellation.
+At P11 the left-margin tangle has no secure lexical reading. It is recorded once at that location. The supposed diagram at the foot instead follows the insertion leaders and cancellation strokes in the body; it would duplicate them.
+The stray drawing is multiline and the TSV requires one physical line per row. Its drawing commands are removed individually. The opening and closing wrapper are reduced to a balanced empty TeX group.

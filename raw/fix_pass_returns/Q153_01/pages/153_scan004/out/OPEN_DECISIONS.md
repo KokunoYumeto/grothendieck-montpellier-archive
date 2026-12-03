@@ -1,0 +1,4 @@
+P08. The printed alternatives respectively strike the entire first equation or omit it. The two patches have visible space between them, leaving (x), the equals sign and the following scalar legible. The earlier guesses are retained for the obscured writing; the separate « ou » introduces the standing equation.
+P12–P13. Both definition labels have joined d, e, f and no detached acute. The dark raised crossing at the multiplicative delta is distinct from the top of F. The additive delta has no such crossing; its separate line runs under the entire operator.
+P17. On the right of the diagram the curved inclusion sign has no central prong. This distinguishes it from the rotated membership between T and its algebra on scan 2. A middle row and \rotatebox preserve its direction.
+P19–P20. The left marginal « OK si… » is already present in its own place. The two right-hand notes are distinct, separated by a long line. The crossed words in the first note remain doubtful.

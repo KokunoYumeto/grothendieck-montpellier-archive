@@ -1,0 +1,3 @@
+Several marginal rows share M02. I followed the baselines of the diagonal notes across the numbered pictures, turning their display at unchanged scale to keep the two writing directions distinct. The longer alternative combines five blocks which occur once each. I kept each block at its own position.
+P25. The initial inventory located the circled-star reference as well as a horizontal date. The alternatives identify this row as a possible second copy of the date. The star belongs to P30 and the date is already set before the proposition.
+P27. X≠Y and alors share the raised baseline above the cancelled clause. I marked both as inserted. The two small empty rings after the shadow expressions have the same size and position.

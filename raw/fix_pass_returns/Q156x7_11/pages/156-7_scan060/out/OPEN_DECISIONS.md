@@ -1,0 +1,3 @@
+P23. The relation between the vertically arranged letters could be linearized or drawn as on the sheet. I kept the diagram and used \rotatebox{90}{$\leq$} for the downward point and the bar on its right.
+P38–P43. Several rows name the same margin block. G04 and the whole-page view locate each note by its arrow. I kept one transcription per visible note and treated the two proposed duplicate labels as absent. For the slanting NB I also turned its existing close-ups to reading orientation in memory at unchanged scale.
+P26. The small prime in the argument of omb and the separate high and low ticks in the union index remain in the transcription. The preceding definition suggests an unprimed indexed family.

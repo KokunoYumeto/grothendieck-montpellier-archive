@@ -1,0 +1,4 @@
+The index forms in (i) and the opening diagram combine A-shaped obliques with E-shaped horizontal bars. The order of correction is inferred from the maps on E and E′. In P10 there are only the obliques and crossbar of A.
+The upper-right block belongs to P01. Listing it again in P26 would duplicate it. The small crossed marginal heading P27 is left of (i), whereas P28 is lower down. The diagonal close-ups were additionally turned at their saved scale to distinguish their strokes from the main lines.
+In P28 the stroke beside the equals sign belongs to the main text's la. The extra stroke underneath each index E is distinct from the foot of the letter. For the abbreviated connector after Validité both readings are recorded.
+The equation labels look like a single and a double cursive alpha, but could be the author's crosses used as asterisks. They are left open as a pair. The bar-and-circle relation uses the same notation as on scan 72.

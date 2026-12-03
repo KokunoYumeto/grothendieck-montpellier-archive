@@ -1,0 +1,1 @@
+At X01 the word after I est has two i-dots and a very short terminal trace. A final e for feminine agreement with famille cannot be isolated with enough certainty to change the base. At P14 the strengthened first angle still has one apex. At P26 the canceled angle has a distinct apex projecting left from the parallel bars.

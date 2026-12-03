@@ -1,0 +1,3 @@
+The same encircled comment is offered at P04 and P26. The tail of its enclosure points directly after the semicolon. I set it there once. The D in pencil belongs to the lower diagram, where both outlines are retained.
+The letter g has the same open shoulder as on scan 5. On P07 its rising return continues directly into the exponent. On scan 5 the diagonal return in the upper left corner of the square has the same construction. Neither requires a cancellation.
+At P10 the author struck the raised letters on the right, left the slash, and left the exponent on the opposite side. These are retained separately. The roof of f is visibly wavy in the middle diagram, much shallower in the lower diagram and the line below it.

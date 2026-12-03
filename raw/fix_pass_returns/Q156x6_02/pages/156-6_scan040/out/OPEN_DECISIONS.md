@@ -1,0 +1,1 @@
+At P04 the insertion reaches the right paper edge at At1. I preserved the visible opening parenthesis and the absence of a separate closing stroke. At P32 and P37 the hooked lower stroke supports the barred-m abbreviation also read on scan 39. The superscript t in P21 has its own crossbar, so the tick-shaped-index example is inapplicable.

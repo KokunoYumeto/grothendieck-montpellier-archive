@@ -1,0 +1,6 @@
+The margin IDs share M01 in the list. The individual notes were located beside the questions to which they point, using G01, G03, G04, G05 and page.jpg. P32 and P45 record separate occurrences of O.K.
+P10 uses the standard LaTeX underbrace to place the author's question mark below its wavy line. Its ends fall inside tous and ouvert. P35 removes the duplicate marginal occurrence in the transcription.
+At P16 the flat upper bar covers a lower m with a hooked entry. The upper stroke in the actual comparison at P29 undulates; both strokes of P18 are level. At P30 the arrow head is broad; P31 has a narrow terminal turn.
+For P26 a raised loop abuts the closing parenthesis. The marks support competing readings of the fibre invariant, none established by the surrounding mathematics. At P31 the heavy shape may cancel a tau; keeping that possibility avoids supplying a target component from the mathematics alone.
+The X01 check of P33 does not establish a different reading of the middle of géométriquement where the lighter word meets the blue f of the preceding line. Its agreed reading is retained.
+The existing outline drawings preserve, among other connections, the long stroke between b and its later label and the link to the right-hand explanatory note. These longer connections are visible independently of the local transcription macros.

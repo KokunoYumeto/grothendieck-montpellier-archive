@@ -1,0 +1,2 @@
+P02. The mark under the coefficient could be set as an arrow or as vertical membership. The curved outside stroke encloses a detached middle stroke and opens down toward Z, reversing the upward-facing sign between T and its algebra on scan 2. The standard command \rotatebox[origin=c]{-90}{$\in$} preserves its shape and direction.
+P01 and P13. The short unbroken dash in the numerator and the single closing parenthesis before the product-law equals sign are retained as drawn. Their mathematical interpretations are recorded separately.

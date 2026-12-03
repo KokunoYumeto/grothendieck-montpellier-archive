@@ -1,0 +1,1 @@
+P19. The note crosses the paragraph on a different baseline. I followed its own lines across the existing close-ups, also viewed upright at the same scale, to recover the clause about using the term as a synonym.

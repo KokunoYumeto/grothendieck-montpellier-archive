@@ -1,0 +1,4 @@
+P08. The locators bracket two adjacent features, the punctuation after « canonique » and the following displayed map. The first inspection identified the map. P08_c02 isolates the punctuation in the preceding line. Its single vertical touch favours a stop, though a compressed colon remains possible. P09 carries the map.
+P10 and P11. One witness puts the same words and M in both spans. The ink shows one retraced « dans » followed by a single M. Each place carries its own span.
+After « Ainsi », X01_c01 shows a detached top stroke above a small returning loop. This can be the top and crossed lower stroke of a hastily drawn F. The lower stroke closes in a ring, unlike the open m of CS09. The page has introduced no barred sigma. The evidence does not justify replacing the F of the base.
+P15. The single close-up resolves the feminine « petites » but leaves the compressed word after « la » and part of « ombres » masked. The base's doubt marks are retained.

@@ -1,0 +1,4 @@
+The two margin rows point to the same lower-left block. P45 is the oblique note beside the connected-spectrum hypothesis and P46 is the braced note beside the growth bound. Both were cut in their actual positions from page.jpg.
+The index of the first factor in b) is a fork in P16_c01 and the second has projecting arms in P18_c01. The isolated lower touch at P27 has no fork. The edition retains that difference even though the notations have the same simplicial role.
+At P13 and P24 the slots are inside math delimiters. The reading closes math for the baseline word est and re-enters it for the inserted relation.
+The line with the implication from b) and the numbered reference runs above the deleted start of the proof. Its last words ci-dessus are on the next line. P40–P42 retain this physical succession; the reference reads continuously as (cor. 1 et 2 ci-dessus), with the first word uncertain.

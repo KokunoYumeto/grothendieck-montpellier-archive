@@ -1,0 +1,3 @@
+The strokes between Lie algebras at P20, P37 and P55 have right-end thickening of differing strength. At P37 the second is clearest. I used the stated source and target to interpret the almost headless shafts as arrows.
+At P32 the two-letter group has a baseline point and no visible accent. I read it as the written abbreviation for étant. P53 is the overdrawn marginal sign beside question c). The separate f) note remains at P54.
+The final word of g) starts with a descending f and a dotted i, and has a later crossed t. I read fixateur. The marginal question asks about the dimension of the stabilizer.

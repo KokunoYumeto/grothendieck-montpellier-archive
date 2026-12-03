@@ -1,0 +1,5 @@
+P06 and P23. The lettered alternatives identify T and the struck F. Their literal strings would respectively join T to the next word and introduce text-mode delimiters inside mathematics. The decisions supply the same visible letters in their enclosing LaTeX contexts.
+P12. The black stroke covers a longer group than a secure reading of « un » would explain. The surviving loops do not establish its ending. The struck-text rule retains the earlier doubt, while the higher replacement is legible.
+X01. The page places the set above the element. The standard command \rotatebox[origin=c]{90}{$\in$} keeps the direction as well as the membership relation.
+P32. The formula stops immediately after a diagonal pen stroke. The standard \backslash describes that stroke inside a doubt mark, without completing an unknown operand.
+P39–P40. The two provisional marginal observations overlap. The released readings identify the fraction as part of the expansion note and the reformulation beginning « plutôt » as a separate note; each is set once.

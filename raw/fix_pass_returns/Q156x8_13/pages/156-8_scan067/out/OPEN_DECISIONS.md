@@ -1,0 +1,1 @@
+P02. As on scan 66, the barred m represents même. Here its lower stroke begins with a deeper hook. P23. The cancelling strokes cover the discarded letter. The label has the same abbreviated crossed form as the stars in (***). P24. The short mark inside the target was left open, with the apparent F first and the expected X second.

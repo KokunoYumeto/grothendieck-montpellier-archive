@@ -1,0 +1,3 @@
+P14. The display ends with a comma already present in the base. The following line starts directly with je. Removing the supplied closing parenthesis preserves those two features.
+P17–P22. The insertion line under the quantified i points down to the last baseline. The heavy cancellation above it belongs after membre. The interlinear d'où lies immediately above the cancelled connective, below a different cancellation following M. The last word of the interlinear phrase remains uncertain.
+P24. The diagonal note extends beyond M01. Its page-based close-up was also read turned to the writing angle at the same scale.

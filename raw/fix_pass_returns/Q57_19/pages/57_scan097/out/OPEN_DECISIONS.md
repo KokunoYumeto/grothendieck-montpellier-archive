@@ -1,0 +1,5 @@
+# Open decisions
+
+The row-spacing tokens P12, P26 and P29 describe vertical layout. I kept them to separate the rows. At P17 the superscript marker attaches the annotation, and its visible down-left pointer is transcribed with P18. The arrow commands and the wavy underline reproduce strokes of the manuscript; the barred roman m in the extra row is the usual abbreviated même. The second ordinary close-up requested for P50 was refused at the page limit: the supplied locator led to the corollary at the foot of the page, and P50_c01 belongs visually to P51. I used G02 and the two already-cut P05 close-ups for the actual Pic annotation and retained its two uncertain words. The two extra-row close-ups above the ordinary count are the packet's permitted first mathematical close-ups.
+
+The checker requested a P49 close-up in addition to the extra-row X02 close-up for the same underline. I supplied it and ran apply and done again. The first page-99 inventory had already been generated on seeing the word complete in the negative result; its inventory is regenerated after the affirmative page-97 result and its readings are then made.

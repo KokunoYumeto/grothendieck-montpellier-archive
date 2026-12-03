@@ -1,0 +1,5 @@
+P03–P04 and P12–P13 share text in one lettered alternative. Each row sets only its span of the base. This keeps the point label separate and places the local-ring quotient once, above the cancelled words as on the scan.
+P05 retains the diagram's bracket. Its label has a descender and a final short stroke. The abbreviation gr. and the earlier G remain open. The tiny marks within the heavy last product are level with its legs and do not supply a lower index.
+P12 leaves the tall overwritten sign open. Its bowl favours P on the ink, while a dimension of A fits the calculation. Neither a second P in the subscript nor a unique order of rewriting can be established.
+P15 keeps the algebra within the reach of the long oblique cancellation, the independent margin outside it and the terminal explanatory lines below it. A single cut of the ruled calculations did not settle the overwritten variable.
+G01 has a dark patch beneath sur. No earlier letters can be recovered with confidence from the band, so it supplies no extra reading.

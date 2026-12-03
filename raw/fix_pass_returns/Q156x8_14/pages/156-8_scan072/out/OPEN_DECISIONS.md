@@ -1,0 +1,2 @@
+P16. The article resembles des elsewhere on the page but has a retouched first loop. Le is compatible with the visible tall stroke and with magasin in the singular. The plural letter forms remain in the doubt.
+P21–P24. The short stroke visually above X is the descender from signifie. The raised fidèle and its star belong after fonction support, and the date-like numerals after the diagonal note belong to the separate horizontal page reference.

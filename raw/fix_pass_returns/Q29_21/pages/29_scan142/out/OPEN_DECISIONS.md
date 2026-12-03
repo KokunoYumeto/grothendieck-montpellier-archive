@@ -1,0 +1,3 @@
+P08. Le corps est repris et le petit crochet inférieur reste visible. Une simple lettre S rendrait bien la phrase, mais perdrait le crochet. Les lectures qui le conservent restent ouvertes.
+P38. La reprise au pied du premier P du produit peut cacher un 1. Le dernier S sur la flèche a un trait haut nettement séparé. Le groupe sombre sous la croix touche le S souscrit et ne fournit pas une seconde lettre identifiable.
+P45. Le numéro 141 figure déjà dans l'indication de foliation. Les trois traits verticaux sont rendus auprès de l'assertion qu'ils bordent. Les mots sur le point marqué sont écrits une seule fois, à l'intérieur d'une accolade d'insertion.

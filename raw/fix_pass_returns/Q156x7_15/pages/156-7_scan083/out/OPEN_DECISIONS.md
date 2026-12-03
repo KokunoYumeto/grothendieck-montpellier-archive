@@ -1,0 +1,3 @@
+P23–P28. The old angular z is separately visible under the x in the first upper and both outer lower labels. The other upper label has an ink loop, without the separately projecting foot seen at the first one. Each label retains the subscript or prime shared by the old and new letter.
+P31 and P32. The open intervals use angular z forms, in contrast to the crossed coordinate letters in the closed intervals below. The flags give the corresponding coordinate names.
+P08. The comparison crop shows a waisted opening brace and a smooth closing parenthesis. The transcription retains the mismatched delimiters.

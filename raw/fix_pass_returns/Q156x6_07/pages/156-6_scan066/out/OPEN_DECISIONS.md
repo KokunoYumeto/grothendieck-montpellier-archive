@@ -1,0 +1,2 @@
+P12. The two short arms and descending stem of the superscript survive where the long accent meets them. The second, isolated tick is a prime. I retained both Y and the prime even though the set comprehension calls for F′.
+P21 and P30. In the phrase élément de F, the letter has no separate accent. In the inclusion, F carries a convex cap ending downward. Immediately afterwards its accent has a clear trough with an upturn. I retained these three forms separately and flagged the effect on the inference.

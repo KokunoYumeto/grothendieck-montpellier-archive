@@ -1,0 +1,4 @@
+P13. The short subscript has a foot and no separate dot. Both 1 and i fit parts of the form. I kept 1 first and restricted the doubt to the subscript. The brace and the cancelled factor are independently visible.
+P14–P15. The row boundaries suggest two instances of de and J. The line contains one de under the insertion leader and one heavily traced J. I kept the already standing de and J, inserted total, and left the alleged second J empty.
+P18–P21. All four entries point to the same upper-left picture. The dividing strokes on the whole page distinguish two notes at upper left and two diagrams below. I used G04 for the diagrams. Unreadable underlying strokes carry a local doubt or illegible count.
+P20. The upper forward label reads Cent, and the target says cyclic subgroups of order four. Enumeration gives eight commuting permutations. I preserved the diagram and flagged the mismatch.

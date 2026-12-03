@@ -1,0 +1,2 @@
+P07 and P13 have narrow, two-sided peaks. P30 in the agreed list has a broad semicircular arc between Fᵢ and Fⱼ. I retained the wedge for both of the first expressions and the cap for the last, despite their common interpretation as intersections.
+P25. The two crossed strokes above φ have four endpoints even on the tight crop. I transcribed a plus. The formula itself identifies the operation as inverse image.

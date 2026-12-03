@@ -1,0 +1,1 @@
+The vertical after Cor may be the end of its rule or a numeral. The independent left margin rule, the brackets of the inserted axiom label and the surviving digit under the correction are retained separately. The higher stroke after the later axiom number is left open because its shape differs from the detached straight prime in that label.

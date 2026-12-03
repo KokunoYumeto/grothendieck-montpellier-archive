@@ -1,0 +1,4 @@
+The diagram place begins inside the options of tikzcd and stops inside its last node. I retained the surrounding environment from the base and edited the interior. The margin notes have their own places. Each occurs once, beside the class to which it refers.
+The names \unlhd and \trianglelefteq, and \triangleleft and \lhd, each describe one drawn shape here. I retained the base name where that shape is clear. Only a separate lower stroke distinguishes the two incidence relations.
+The looped power-set letter has a descending stem and angular return throughout the diagram. I used \mathfrak P consistently. The mark above Omb in the faithful branch is darker than the open ring above omb in the points note. The circle and star remain alternatives only at this overinked occurrence.
+The circumflex-shaped top and long point at the end of the last line read as a question mark. The grave in « où si » is visible, although coordinating « ou » is expected.

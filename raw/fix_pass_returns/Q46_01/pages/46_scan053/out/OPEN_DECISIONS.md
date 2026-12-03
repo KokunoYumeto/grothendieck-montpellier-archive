@@ -1,0 +1,4 @@
+P04. The first word of the new line belongs with the pair of systems. The place boundary lies inside math delimiters, so the text command retains tels and the supplied pair of delimiters.
+P20. Several curved trials surround the surviving lower G_i. Only the duplicate product above has a continuous strike through it. The flanking letters are left doubtful.
+P22–P25. The short prime-like stroke and long horizontal following pour could be an index with an arrow or part of running French about precomposition. The adjoining written-in product has its own downward leader. The underlined or belongs to the lower line immediately before the crossed-out single map. The prime after the second pour is too small to distinguish securely on its group picture within the allowance.
+P26. The sign after the apostrophe resembles a triangle, but its upper side could be a joined word. Neither the drawing nor the syntax settles it.
