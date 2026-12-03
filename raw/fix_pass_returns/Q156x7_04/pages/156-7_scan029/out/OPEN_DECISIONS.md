@@ -1,0 +1,3 @@
+P01–P04 divide the abandoned corollary into four manuscript spans. Each span is retained once, with its own cancellation.
+P13 has two readings of the same family name. In (iv) the curved stroke over X runs continuously down from the empty-set slash on the preceding line. In (v) a separate tilde sits above X. The formula keeps this difference.
+At P09 and P15 the manuscript has om where other occurrences have omb. The latter have a separate raised stem before the opening parenthesis, as in G03 (i bis) and G05 after i.e.; the former run straight from m to the parenthesis. The same distinction occurs on scan 27 at P01.

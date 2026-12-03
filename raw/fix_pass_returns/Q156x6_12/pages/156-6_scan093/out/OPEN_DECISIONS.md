@@ -1,0 +1,5 @@
+P03. The final word of the minimality criterion is on the next line. Its own crossbar identifies the ambient family F, although a condition involving L would address the proposed equality. The text retains F.
+P18. The span to be replaced includes the numeral 3. The arrow candidate by itself would delete that numeral, so the complete span includes both.
+P31 and P32. The automatic location for both notes was the whole page. The isolated capped sign and dash occur beside the first criterion. The separate slanting sentence belongs beside Sous-at 4. The two notes are recorded once each at those places.
+P21. Only the middle barred m of the cancelled group can be identified independently of the overlapping upper line. The last group remains unreadable.
+The page checks finished before the first scheduled checkpoint. An immediate checkpoint would fall outside the specified cadence, while omission would skip the named checkpoint command. Scheduling the single closing call for the 45-minute mark satisfies both instructions.

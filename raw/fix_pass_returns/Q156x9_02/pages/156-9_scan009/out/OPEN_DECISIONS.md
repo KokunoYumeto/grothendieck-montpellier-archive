@@ -1,0 +1,2 @@
+P21. The cancelled right-ray calculation lies between two equals-shaped marks. The final mark is separate from the hatching but closes into a small loop. Its reading remains open. The two definitions below it use the same endpoint a.
+X01. An equals sign and a barred cursive m look similar here. The top stroke is short and straight, the lower one begins with a turn and runs longer. After de, the manuscript abbreviates même this way. The transcription retains the abbreviation.

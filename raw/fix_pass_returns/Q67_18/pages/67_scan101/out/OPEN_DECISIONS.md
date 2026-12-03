@@ -1,0 +1,5 @@
+P05–P06. Two crossing strokes make X before sur, followed by Spec ℝ and a closing parenthesis. The ink supplies no separate opening stroke. I kept the unmatched closing curve, flagged it, and used \space to separate X from sur.
+P10. The place starts inside the existing math delimiters. I put the small word où in \text{} before the group definition.
+P27. P26 already records the single marginal 9.2.; the additional, empty source position is left empty.
+X05–X08. The inserted group between the final equality and torseurs has a visible leader but unreadable letters. The small loop below the equality and the dark angled trace after the later E_a (X06_c01) do not securely identify a symbol. I retained the legible formula at both points. The next two extra rows name X07_c01 and X08_c01, their actual inspection pictures.
+Checkpoints. The packet names series_checkpoint.py in its finishing paragraph and also restricts checkpoints to 45-minute intervals. I apply the elapsed-time condition to that script in the finishing call. FEEDBACK.md and finish.py share that call.
