@@ -1,0 +1,3 @@
+P30–P37 are coordinate fragments. The full overlay identifies their endpoints with the doubled rules beside marginal parts a) and b). The body contains a separate cancelled arrow. The coordinate fragments retain the drawing of the margin.
+P45 and P46 share a narrow assigned margin picture. The steep note beginning « En fait » is P45. The note beginning « NB a) » and continuing with b) is P46. Their reference marks and the long connecting arrow fix this assignment.
+P44 has a clear right arrowhead but the left end lies at the edge of the picture. The page marks the distinction between implication and equivalence as open.

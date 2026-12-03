@@ -1,0 +1,4 @@
+The overview shows three marginal blocks. The last two words of the lower block cross the main text. I followed its oblique lines at unit scale through the underline beneath primitive. P59's proposed heading describes the block already transcribed at P57.
+P02, P05 and P28 have an M formed by two pointed uprights joined by a trough. The first crest of P26 turns back slightly, while the much more looped example in scan 10 P17 has a sweeping entry. I retained M for the ambient set on this page. In the repeated Z formulas the free Z is as tall as Sup; the bound letter has the same head and foot.
+P35 and P47. Their neighbouring guide strokes belong to other lines. The second P47 view is on the baseline after figures. P50's second view concerns only the standing words below the cancellation.
+The paragraph reflected by P07, P09, P30 and P32 defines K and then writes L. I kept all four subscripts and recorded the discrepancy.

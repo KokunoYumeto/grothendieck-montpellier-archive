@@ -1,0 +1,2 @@
+P04. The last stroke of complexe(s) turns slightly down on G02, with less separation than the s in fonctions. Either number fits the abbreviated var. The two endings are retained in that order.
+Series checkpoint timing. The feedback instruction mentions the checkpoint command at finishing, while the checkpoints paragraph restricts checkpoint creation to 45-minute intervals. At finishing the checkpoint command is conditional on an interval being due. The final archive is created immediately.

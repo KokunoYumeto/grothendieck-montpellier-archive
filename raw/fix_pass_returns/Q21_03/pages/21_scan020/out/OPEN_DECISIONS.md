@@ -1,0 +1,3 @@
+# Q21_03_21_020
+The generated span of P25 was [838, 1091) in the base transcription. It included the body paragraph, the entire margin note independently listed as P33 at [983, 1062), and the short doubtful word after the note. The page tool rejected both independent readings and its suggested remedy of assigning the same combined reading to both rows.
+I corrected the P25 base-text span in the generated placement table to [838, 971), ending at the body paragraph. P33 then sets the slanted note once. I retained the original alternatives for the short word after the note because the joining stroke does not distinguish them. Both listed places have their observations, answers, and changes. The supplied scripts produce the corrected page and its record from these positions.

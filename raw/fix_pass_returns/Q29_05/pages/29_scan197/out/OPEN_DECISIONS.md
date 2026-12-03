@@ -1,0 +1,1 @@
+At P23 the target's raised blot is distinct from the clean source prime. The comparison one line below repeats the same inclusion with an unmarked target. I retained the cancellation and the unresolved underlying shape.

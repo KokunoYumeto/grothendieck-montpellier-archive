@@ -1,0 +1,4 @@
+The unhooked vertical stroke left of all three axiom labels in G02 groups the display from Mog 1 to the last continuation line. It has no matching closing delimiter and supplies no additional mathematical sign.
+P06 leaves the old prefix uncertain under its one striking. P19 records both lines of the cancelled sentence; the qualifier on the first is too covered for a secure expansion.
+In G03 the cursive sequence before ens is a q, a low run and a terminal speck (X02_c01). The speck could mark the abbreviated end rather than an i displaced to the right. The isolated letters of that ending are too uncertain for an extra correction. Two crossed curves interrupt the parenthetical text, one after ens and one before ici. The standing parenthesis closes after ici.
+The script's candidates for P25 bring material from outside the display into its first reading. The retained display starts with its inked a) and keeps the separate preceding family membership only once.

@@ -1,0 +1,3 @@
+The full address at first suggested “Les Aumettes”. In P01_c02 the extra low group has a fresh entry stroke between the m and the loop of e. I read it as n. The four added lines retain separate \inserted groups, with the standard LaTeX \\ marking the visible line breaks. The number reads 8470.
+In G07 the sentence shifts from an individual graph to its category. X01_c01 confirms the words “category and hence a topos”. The page preserves the printed subject, and the mathematical note supplies the categorical reading.
+In G08 “all edge sets I(x,y) are bijective” can express the existence of bijections between the edge sets. No individual bijection is specified in the letter.

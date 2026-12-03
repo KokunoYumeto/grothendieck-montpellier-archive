@@ -1,0 +1,4 @@
+P02, P04, P12, P14 and P16 cover only a diagram introducer in the base. The circled numbers and following groups have their own positions. I kept one copy of each inscription. P08 is the vertical space between braces and retains the existing typesetting.
+P18–P23 split two subscripts, two opening parentheses, an arrow label and its shaft across comparison spans. Each ink mark is set once in the assembled equation.
+P26/P31. The pale three-line note is connected to the lower diagram. I set its text at the end of that leader and declined the second copy offered as a margin note. P31_c01 separately identifies the darker caption below the circled question.
+P09. The page twice identifies the same written target with different groups. I kept the low a and absence of an outer mark in the second brace and flagged the conflict.

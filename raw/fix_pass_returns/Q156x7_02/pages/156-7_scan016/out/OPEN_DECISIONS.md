@@ -1,0 +1,4 @@
+The first diagram uses headless segments throughout. In the second, the six inclusion arrows have curled tails. The other four arrows have plain tails; a doubled part of a shaft has no independent endpoints.
+G05 uses short variable bodies beside the capital figure letters. G06 begins a new criterion with free-standing crosses and forks matching its intersection operands and the preceding scan's criterion. Some primed copies there are compressed. This supports capitals in the criterion with less certainty than the visible primes.
+The raised stroke beside the replacement y-prime in P17 is continuous with the q of que above. Only the short separate stroke counts as a prime.
+At P12 the deletion is placed above the variable with \(\backslash\mathrm{overset}\), preserving the position of the retraced mark.

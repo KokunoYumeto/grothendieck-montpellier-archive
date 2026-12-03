@@ -1,0 +1,3 @@
+P01 is a single place for the whole drawing. Its three permitted enlargements were used for the two tensor marks, the closed subscript in the top row, and the overlaid M/E. The general picture preserves a cancelled F-like label beside the question mark, but does not resolve its buried strokes. I kept its existing doubt.
+
+The short oblique or vertical stroke next to a downward shaft is the label 1. In the lower overwritten tensor factor a single subscript 1 belongs to the corrected letter. The letter M is recognizable by its diagonals and E by its three cross-strokes. Their order follows the target of the map. The two tensor decorations retain the packet's zero notation.

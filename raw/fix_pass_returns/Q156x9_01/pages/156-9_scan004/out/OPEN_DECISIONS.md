@@ -1,0 +1,4 @@
+P04–P16 and P26. The comparison sometimes aligns French descriptions with pieces of TikZ options. The graph determines the node, its outlines and its endpoints. The corresponding pieces of the existing TikZ syntax supply their representation. In P14 the capital E in the standing FLS=E is rectangular, like the E in EM; the cancelled group beneath the junction is less distinct.
+P15. The isolated two-part mark sits to the right of D, above v and p. It has no edge. Its possible reading as 52 is kept separate from the bottom class labels.
+X03 is a flag-only location. The base already has the legend's literal words for SF, so its close-up documents the discrepancy without an extra textual change.
+P32–P33. Parentheses and the clipped right edge have been retained as far as the ink permits. The comma and the closing stroke at the edge do not provide a secure reconstruction.

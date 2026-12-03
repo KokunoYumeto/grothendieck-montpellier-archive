@@ -1,0 +1,3 @@
+P53–P55. The locator names the bottom-left block for both P54 and P55. The overview shows one oblique heading beside At CD and one lower marginal corollary. I put the heading at P54 and the complete corollary at P55. Adding the proposed corollary at P53 would print it twice. I also viewed the two oblique blocks turned to the direction of their lines, at their original scale.
+P02 and P11. Both zero subscripts have an overwritten mark above them. I kept the possibility of a cancelled prime alongside a standing prime. The plain prime beside Cor. 1 has a single stroke.
+P55. The vertical inequality has its vertex toward the lower L and a separate bar. I retained the supplied TikZ drawing, which preserves that orientation. The overwritten letter underneath L remains doubtful.

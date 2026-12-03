@@ -1,0 +1,6 @@
+The comparison sometimes selects a dimension, part of a TikZ path, or a node instruction. I kept the code that produces the visible gap, edge, or label. Its numbers are drawing coordinates.
+The labels at (82,79) and (40,77) follow different leaders. Their close-ups were named in the opposite order during the blind pass. The decision rows identify each physical label and the close-up that shows it.
+The lower block faces the opposite edge. I turned the saved pictures 180 degrees in memory, and deskewed the sloping note at the same scale. The full-page diagonals and the local crossing through the sums have different extents.
+The generic delta has both a looped base and an open, nearly straight base in P31_c05. This supports the open-ended form of the indexed letter. P14 has a particularly clear top curl but no diagnostic foot. The grey tick above the 14 label and the blue prime on the single 6 have different weights.
+A small separate blue speck sits above and right of the bracket of Z[C]. The available pictures do not distinguish a superscript from an ink spot. I retained the bracket as written in the base.
+The heavy 8 and 2 in the first table have retracing within their outlines. I retained their legible final shapes. The equality containing 8 is flagged.

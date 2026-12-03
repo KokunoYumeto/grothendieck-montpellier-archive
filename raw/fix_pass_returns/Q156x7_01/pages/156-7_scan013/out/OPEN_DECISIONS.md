@@ -1,0 +1,3 @@
+P20. Scan 12 P02 has a low unaccented first vowel in spacieux. Here a separate high stroke stands before the i dot. The class referred to is that of the ateliers spacieux, while the written vowel group remains doubtful.
+P26 and P28 overlap spatially but run at different inclinations. I took plus and the exclamation on the main line, and the compact reference ending p.52 as one marginal note.
+P27. The unobscured second occurrence lacks a separate crossed t after the l; the letter there is a small closed ring. The final angular stroke permits more than one reading, which I recorded identically in both occurrences.

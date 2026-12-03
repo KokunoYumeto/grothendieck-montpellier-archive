@@ -1,0 +1,1 @@
+The sign after De has the same short upper bar and longer hooked lower stroke as on scan 195. I used the same barred m here. The close-up X02_c02 belongs to the S in Proposition 4. X02_c01 and X03_c01 document the agreement question about exact.

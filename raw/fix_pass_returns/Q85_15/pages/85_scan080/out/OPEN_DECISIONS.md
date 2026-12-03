@@ -1,0 +1,3 @@
+P01 and P07 refer here to the rotational groups. The first capital in G03 on this page has an open A shoulder. In G03 of scan 79 the first projective image has a large outer curl with the inner return of S. The passing strokes over the lower generator indices on scan 80 prevent a single identification of their lettering.
+P02 occupies a whole zigzagged line. Its first close-up reduced the extent to 700 pixels. I relied on the larger original G02 for the word outlines and retained the unresolved text under the single permitted look at the cancellation.
+P13 has an extra ray at the final comparison. Its junction could be a joined lower bar or a retraced arm. Both readings give the same admissible parameters in the simultaneous conditions.

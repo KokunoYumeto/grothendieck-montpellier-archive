@@ -1,0 +1,5 @@
+The two readings sometimes align drawing coordinates with words from another figure. I kept the code for the visible sketches, including the very faint graphite strokes under the group-order line.
+In P08 the lower v in the first operator is a full dark cup, as in P09. The u under the second w is a shallow stroke with a terminal shoulder. The first hook of the indexed letter can descend without closing, as on scan 78. Two separate dark points lie higher than the blue indices; their status is unresolved.
+The two annotations below the betas have opposite orientations. The dot lies above the first stroke and below the second. I used the standard text glyph ¡ as an alternative for the shape of the first.
+In P41 the extra pair of short diagonals has distinct arrowheads and stops inside the cell. The longer diagonal remains headless. In P42 the wavy and straight strokes stand side by side under J; I set the comparison turned 90 degrees.
+The prose shortens the first isomorphism as « iso. », with a low terminal loop, and the second as « isom. », with a further flat stroke. Both agree with the base.

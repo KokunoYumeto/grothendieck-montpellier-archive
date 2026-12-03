@@ -1,0 +1,4 @@
+At P03 and P06 the argument has longer, cleaner diagonals than the small x of the quantifier or P08. It is the same X named with Y at the start. In P25 the M has the rounded entry and high right stem found after Soient in G02. Scan 55's X01 showed a more angular M with a long left foot. The forms alone do not establish two different objects.
+The P07 sign is crossed out before a second, intact occurrence between the two figures. At P21 the older strokes lie directly under the surviving sign and cannot be identified as confidently.
+The comma and return line at P22 place the added a,c inside (i). The discrepancy with the preceding page and the open c in P30 are retained.
+The word after au in the last sentence is represented by the barred m of CS09. The displayed tilde above the following F is a separate stroke on the next line.

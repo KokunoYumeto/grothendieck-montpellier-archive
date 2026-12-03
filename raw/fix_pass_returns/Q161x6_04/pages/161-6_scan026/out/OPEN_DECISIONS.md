@@ -1,0 +1,7 @@
+# Open decisions
+
+P02 and P11 are alignments in which the longer alternative would print an already visible symbol twice. The raised alpha is present over Pl in the first line and the later problem statement. There is no such mark over Pl applied to the neighborhood in the second line.
+I kept the writing around the half-open interval, including the 1 in the later neighborhood filter (P12_c01). The inconsistent endpoint and the proposed marginal boundary count are identified separately in the flags. The two question marks in the margin remain questions in the transcription.
+The first J before the product has a conspicuous returning foot. The second capital has an additional downturned stroke at the left of its cap and a flatter foot at the right. The component-set formula identifies the intended index, but the second written form remains open.
+The general location given for P42 points to the same upper-left block as P41. Only the lower-left NB passage matches P42; its prime, subscript and wording are present there. I used the page-based crop for that note. At P28 the scale token belongs to the larger upper sketch and the annular figure is independently present below.
+On scan 23 the page writer’s overlap fallback and its exact containment check are recorded with that page. Across the packet, I used the scheduled 45-minute checkpoint and a single finishing process that writes the final feedback and runs the finisher after the last page.

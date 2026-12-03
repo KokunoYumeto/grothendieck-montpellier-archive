@@ -1,0 +1,1 @@
+P16. A faint speck may be a printing blemish. Step 2 recorded no letter. The enlargement locates the point halfway up the e, so the transcription preserves its height as a centered dot and flags its position in « tel que ». A baseline period would place it too low.

@@ -1,0 +1,1 @@
+P23 keeps the suffix on the line of p. In P22 it is tucked high against the right edge of a crowded insertion. P24 keeps the unlike opening and closing delimiters. P27 has joined letters without a cancellation separate from their strokes. The dark terminal group at P28 gives less information than section does.

@@ -1,0 +1,5 @@
+P11, P19 and P21 use the overlapping, opposed chevrons also seen separately in scan 57 X01_c01. The page retains the earlier packet's LaTeX construction for that glyph.
+A diagonal annotation crosses the statements about the boundary and the image figures. Its clause labels and final mais were read along the diagonal. The isolated oval near (ia,c) is the a of On a ici on the horizontal line. It is not a degree mark. P18_c01 and P29_c03 were also viewed turned at unchanged scale to follow the two baselines. No additional image was cut for that view.
+The note ends with a doubled shaft and a loop at its left end. A negated reverse implication fits mais, but the crossing cannot be isolated with certainty. No separate closing parenthesis is visible beyond it.
+At P26 the curve may join the clause letter. The close after déjà and the earlier proof of (a) favor the parenthetical reading. X01 corrects the adjacent word across the listed span boundary.
+X02 is the additional close-up of the assertion On a ici, which also decides whether the mathematical margin formula carries a superscript.

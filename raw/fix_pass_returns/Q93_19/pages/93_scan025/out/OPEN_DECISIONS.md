@@ -1,0 +1,1 @@
+The feedback instruction mentions a checkpoint alongside the final command. The checkpoint rule limits checkpoint ZIPs to 45-minute intervals. This series reached its last page before the first interval, so the finishing call runs the checkpoint command only if an interval has fallen due, then runs finish.py.

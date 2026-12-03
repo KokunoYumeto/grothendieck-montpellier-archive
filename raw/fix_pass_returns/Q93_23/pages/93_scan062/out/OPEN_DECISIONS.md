@@ -1,0 +1,4 @@
+P11 and P27. Both signs consist of a high mark and a low curved trace. P11 has a rounded point introducing the lemma, P27 a narrower upper tick offset from the low hook in réduit à. P11 has room for only one sign. I kept its single colon.
+P07 and P35. There is blank paper between the two middle cap signs and under the union, respectively. Their conventional ellipsis and index can be understood. Only the visible caps and the index attached to C are set.
+P38 and P42. The alternatives cross text and math delimiters differently from the base. I kept the second soit inside a text group and set the restored X membership inside one inline formula.
+P53. The grouping line runs below le cas cpt. The cancellation across the preceding line ends before this continuation. The abbreviated E₄ description remains abbreviated.

@@ -1,0 +1,3 @@
+The supplied bracket begins at the first-person question. On G04 the vertical stroke begins beside Il faut, below the circled condition, and its foot sits beside atelier. I retained the supplied drawing and reset its upper coordinate at Il faut so it follows the actual extent.
+In P09 the second lowered family has no visible prime. I retained the two different labels and noted the later pair in MATH.md, since the ambient order can also denote its restriction.
+In P48 and P60 the right tip of each short shaft thickens slightly. The maps have identifiable sources and targets, but the ink permits both a small arrowhead and a plain shaft, so both readings remain in the text.

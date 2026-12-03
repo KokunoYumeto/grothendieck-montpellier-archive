@@ -1,0 +1,5 @@
+P02. One comparison describes the entire drawing against the numeral and again against the graph. The corresponding pieces are the title and the existing tikz-cd span. The circled A and the A of the lower power set have the same pen form. The slash through Atelier divisible continues between nodes and does not cancel the words. The diagram retains unresolved ink at the spatial A and under the last striking.
+P08. The two interlinear groups enter on opposite sides of proche. That baseline word is outside the listed span. The first addition is set in P08 and the second in X01.
+P16. A faint opening parenthesis is clear. The page figure and the possible closing curve remain uncertain.
+X02. The four-letter turning instruction is handwritten on the page. A marginal transcription retains it where the input had an editorial comment.
+P11. The lettered reading ends in d' immediately before a space outside its replacement span. The standard LaTeX command \ignorespaces joins it to the following une, giving d'une in the rendered page. The reading is otherwise that of A.

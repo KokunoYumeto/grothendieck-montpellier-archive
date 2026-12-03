@@ -1,0 +1,7 @@
+The page-wide striking and the local cancellations are separate. The outer deletion already surrounds P01. The opening Comme clause and the closing fragment retain their own strikes.
+The margin rows initially pointed only to the whole page. After the readings identified their anchors, P02 was located beside the determinant product and P03 beside the numbered conditions. The elevated de Serre is an insertion in P01.
+The two margin spans fall inside P01. Its text includes each at the manuscript position exactly once. P02 and P03 independently record the strokes at the same positions.
+The name E follows the upper letter and the unmistakable lower arm in the repeated E*. The mark under the equals, the adjective after th., and the words under the final local striking remain uncertain.
+The checkpoint script saves a new ZIP unconditionally. The explicit 45-minute rule governs whether it is called in the finishing command.
+
+Step 4 fallback. The supplied apply.py rejects overlapping spans before comparing their readings. Giving the rows identical text cannot resolve that test. The complete P01 edit contains both independently decided marginal texts. The in-memory fallback checked that P02 and P03 were disjoint inside P01, that both chosen note texts occurred exactly once in the parent and in manuscript order, then applied the parent once. The supplied writer produced page.tex, all three change records and their hashes. The packet tools and span data were left intact.

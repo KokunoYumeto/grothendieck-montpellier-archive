@@ -1,0 +1,4 @@
+P06, P07 and P35. Two sequences of oblique ink cross the horizontal definitions. The tail ≤b} directly above the equals of M₁ terminates the margin's set comprehension; the slanted I with endpoints near M₁ in the union line completes the margin's case X=Iₐ,ᵦ. Neither mark is duplicated on the horizontal lines. The flowing two-upright M recurs in the definitions and the incidence formula.
+P22. The small closed mark sits lower than the endpoint b. It has been placed there in the transcription. Reading it as an interior marker would fit the subject but would not explain its position.
+P35. The mark at the upper edge of the first support expression could be a ring or a cancelled ring. A standing interior marker before the closed interval would conflict with the following subtraction of the boundary. The mark remains open.
+P36. The assigned M01 shows the diagonal support note. G05 instead shows the enclosed order reference, including its cancelled character.

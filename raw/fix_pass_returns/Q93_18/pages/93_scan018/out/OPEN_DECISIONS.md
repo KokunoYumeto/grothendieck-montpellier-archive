@@ -1,0 +1,3 @@
+Les emplacements P04 et P05 sont tous deux décrits comme une note absente. La lecture de base contient déjà les deux notes. P04 correspond aux deux lignes à droite du tableau et P05 à la ligne isolée en bas, dans l'ordre de la feuille.
+
+P04_c01 laisse ouverte la fonction des deux traits initiaux. La transcription privilégie leur forme parallèle et garde II en alternative. Dans P05_c01, la tête fermée et la longue queue oblique du premier signe permettent rho ou 9. La note ne donne pas de clef pour cette marque isolée. Le Z de la première fraction est retracé sur lui-même sans barre de radiation distincte. La lettre finale dans les accolades a le retour droit plus court que le k du cycle. Les formes sont compatibles et l'action cyclique départage k et h.

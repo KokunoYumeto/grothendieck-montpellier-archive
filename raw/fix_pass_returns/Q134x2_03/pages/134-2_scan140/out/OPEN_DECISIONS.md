@@ -1,0 +1,1 @@
+The packet’s language check refers to French. This page is typewritten English. For P01 the alternatives were to supply the English article or preserve the three typewritten letters. The enlarged middle letter has the height and shoulder of n. The page keeps “tne” and the flag gives the intended article.

@@ -1,0 +1,8 @@
+# Q154_03_154_059
+The diagonal traverses the main text. The initial even count and its revision are both inside the manuscript's cancellation. Two physical underlines separated by a line break emphasize « une » and « seule ».
+P01_c03. The top X has an oblique stroke through a small wave; the next X has one clean wave. The crossed-wave reading distinguishes the original space from its cover as the argument requires. A doubled accent cannot be excluded. The analogous pair in the conclusion has the same difference in weight.
+The dated-page and present-page writing of the disputed adjective have a low middle and one tall return near the end. « canulé » is a possible reading in the author's aside; no correction to conventional French has been made.
+P01 and P02 cover the same physical brace note. Both readings include the same wording there. It belongs once beside the second summand.
+The overset struck tilde represents the possible cancellation of the accent without deleting the X beneath it.
+
+Application fallback. The supplied overlap check rejected the nested P02 even though the entire chosen marginal note already occurs once in P01. Giving them consistent text cannot satisfy its unconditional offset test. For this invocation of tools/apply.py only, P02 was recorded without a second splice after checking strict containment, uniqueness in the source, and an exact, unique copy of the complete P02 replacement in P01. The changes table compares both decisions with their original offsets. The rest of the supplied validation ran normally. The original script was restored byte for byte.

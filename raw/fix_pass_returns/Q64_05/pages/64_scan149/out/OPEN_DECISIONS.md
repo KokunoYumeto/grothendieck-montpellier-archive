@@ -1,0 +1,4 @@
+P09 and P15. Each X has a third arm at the left, also seen on scan 147. Gothic X is favoured in both places. The brown D on G01–G02 has curls at both left ends; the black D in G03 has a straight stem and an unlooped foot. The transcription distinguishes them.
+P11. A paler loop underneath the initial of sous supports an overwritten f. The rest of a separate faux cannot be distinguished.
+P15. The third ray on the superscript distinguishes the star from the four-ended plus in the nearby subscript. A separate point stands above the input z. The dark output has a diagonal and a flat lower bar. The flag records the intended projection to τ.
+P18. The central words can be read under the line. The crossing masks parts of the opening abbreviation and the last adjective, so the doubt is confined to those two stretches.

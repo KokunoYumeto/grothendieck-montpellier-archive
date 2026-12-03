@@ -1,0 +1,1 @@
+P21. F and L occupy one position with a single detached prime. Only the body of the letter was replaced, so the shared prime is written once after L. This also distinguishes the earlier plain F's crossbar from a double stem on L.

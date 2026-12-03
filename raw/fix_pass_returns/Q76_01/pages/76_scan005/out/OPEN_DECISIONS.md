@@ -1,0 +1,2 @@
+Q76_01_76_005 — The small index at the realization heading has the two right-pointing arms of alpha in G01. The functor's index is more compact and includes a short transverse. The last, overdrawn F has a taller spike and dark joined strokes at the index. Its former shape and index remain open.
+The parenthetical gloss on incidence reaches the edge of the page. I kept its secure opening and the distinction between the interlinear gloss and the baseline entre.

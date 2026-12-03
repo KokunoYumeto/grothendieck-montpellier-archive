@@ -1,0 +1,3 @@
+P06. The alternate layout omits a low index that can be seen under the corrected braces. It is transcribed within its cancellation. The direction of the adjacent brace remains open.
+P25. The two numerals occupy the same space. Both orders of replacement are possible at this resolution, so the transcription records both orders with the shared subscript outside the doubt mark.
+P28. The comparison exposed the middle of a LaTeX table specification as a word. The original shows a vertical grouping rule. Retaining the table specification renders it. The interlinear words are transcribed once at P29.

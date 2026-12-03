@@ -1,0 +1,8 @@
+# Editorial decisions
+
+- **P01, P35 and P36.** The top-centre 72 belongs to the folio. The separate three-line note slopes across the upper left. I read the saved P35 close-up upright at the same scale and kept the note once at P35. Both inscriptions are already accounted for when P36 is reached.
+- **P17.** A nearly vertical stroke at the left of the agreed \(G'\) could be a false start or a former letter. The first close-up of this mathematical place was allowed after the ordinary quota. It shows a short lateral stub and a single bowl. A complete second letter cannot be distinguished, so the agreed reading stands.
+- **P23.** A detached hook just before C7 could be the start of an s. Its identity stays open. It has no transverse cancellation stroke.
+- **P25–P34.** The local zigzag covers the heading, and its separate underline ends to the left of the possible numeral. The three broad diagonals cancel the draft through the sketch and the assertion ending in C6. That assertion also has its own horizontal striking. The final assertion ending in \(C7_0\) lies wholly below the endpoints. I read that line as standing, with medium confidence about the extent of the block cancellation.
+- **P31–P32.** The contracted word after pas is compatible with a denial of necessity. Its exact length remains open. In the sketch the added curves join the upper relation and may include a prime. I retained that uncertainty and flagged the direction visible in both readings.
+- **Checkpoint timing.** The feedback paragraph names the checkpoint script, which writes a ZIP on every invocation. I used the specified 45-minute interval to decide when to call it during finalization.

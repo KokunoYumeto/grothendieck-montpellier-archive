@@ -1,0 +1,3 @@
+The recurring capital for the acting group has an upper hook turning back and a lower stroke returning into the bowl. At P13 and P18 the return is flatter than at P11–P12. Neither has the descending stem of the G in G₀ on scan 79. I used the same S throughout these separately inspected instances.
+The script E in P03 is more heavily retraced than its later forms. X01–X03 show the same two-curve outline in running text and at the target of the inclusion. At P20 three tiny flecks stand to the upper left, away from the head of E. There is no attached accent stroke.
+P20 encloses the base and the exponent together; unlike P14 and P21 it has no separate parentheses around the exponent.

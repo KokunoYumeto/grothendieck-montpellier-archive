@@ -1,0 +1,5 @@
+P05, P09, P39 and P49. The right tips vary in size, but are visible even on the short arrows. A plain arrow records the missing left bar in the elementwise action at P05. The two letters there have the same pointed bottom and right sweep.
+P10 and P16. The insertion leaders separate the raised replacements from the baseline text. At P10 the first S(1) survives. At P16 the old product is hatched and the formula above it is enclosed.
+P14, P16 and P19. The two loops and broad sweep of the standing torsor letter match the calligraphic T on scans 23 and 25. The small tau in the cancelled conjugation on scan 25 has a short single top stroke.
+P23, P33, P38 and P58. The existing underline or diagram command supplies the enclosing notation. The long dividing rule and the marginal loop below it each occur once.
+P53 and P59. The rising line beneath the field pair ends at the gap after Le. The two extra edits put the pair at this insertion point and remove its isolated copy. The last line has no independent drawing after the final group.

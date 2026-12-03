@@ -1,0 +1,3 @@
+Q76_01_76_007 — Across this page F with a low alpha has a short loop or wedge. The star between the realization bars has an extra transverse. A single blurred horizontal after x in P06 was read from its rank context and the form in P02.
+At P24 the symbol for même is retained in its handwritten abbreviated form. At P27 corrections occupy both the baseline and the line above; the lower cancellation makes the surviving sentence fragmentary. At the foot, the parentheses and the separate pieces G n, si X, de dim n occur only once.
+The qualifying margin on the Poincaré hypothesis is transcribed as an assertion of the manuscript. This run checked the face order and the indices of successive differences.

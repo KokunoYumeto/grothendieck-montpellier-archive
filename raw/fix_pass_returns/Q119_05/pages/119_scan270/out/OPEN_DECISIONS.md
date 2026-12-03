@@ -1,0 +1,2 @@
+The three paired readings divide single words at the margin, as on scan 266. The running text joins both pieces in each case. The unfinished ensei- at the page foot has no continuation on this scan and is preserved.
+X90_c01 shows a space after the e of rôle. X91_c01 confirms the feminine plural pronoun Elles. Both forms remain as typed. The underline in G02 runs from Commission through interdépartements, ending before the comma.

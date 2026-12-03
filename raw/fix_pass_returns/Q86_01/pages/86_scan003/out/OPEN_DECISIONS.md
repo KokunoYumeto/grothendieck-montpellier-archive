@@ -1,0 +1,5 @@
+The location hints for P29 and P31 lay across overlapping lines. The second group picture separates the cancelled draft from the standing line. Only the close-ups containing each target were used to read its strokes.
+At P32 the short barred m sits above the cancellation. Its abbreviated form is kept with the standard LaTeX overline instead of expanding it to même.
+The upper marginal labels and the long lower marginal note were read in their own writing directions. The heading of the lower note and the obscured words in the two upper notes remain uncertain.
+The index at P48 touches the closing parenthesis. Both digit readings are retained. The distinct double arrow belongs to the adjacent diagram.
+P15 and P16 originally overlap at base offsets 1772–1802. Giving both the whole reading, as apply.py requests, fails its single-row brace check and its overlap check is unconditional. The generated P15 end was trimmed from 1802 to 1772, assigning the common thirty characters to P16. Both row decisions are retained and the full two-clause display is applied once.

@@ -1,0 +1,5 @@
+Q76_01_76_004 — The page is in two columns. Several location hints interleave their lines. P74 through P80 are assigned by the physical notes and the wording of the alternatives, with each inscription transcribed once.
+P15 has a small dark 1 under x. The requirement on the intervening rank calls for the upper face, ordinarily denoted by its rank alpha; the written argument is retained.
+P29 cites axiom 2 although the two vertices of a rank-one face are counted in the following axiom. P72 retains the alpha in the group superscript. Its shorter crossed form differs from the long descending delta on the same line.
+X02 checked whether Drapeaux was canceled. The darker line runs above the word under the interlinear clause, so Drapeaux stands.
+The first apply reported an overlap between P06 and P76. Its overlap check uses offsets alone and rejects identical wording too. The generated P06 span included the P76 margin and its own canceled symbol. I narrowed the generated P06 base offsets to that symbol, kept the margin at P76, and reran the supplied tools. The sealed text and scripts were preserved.

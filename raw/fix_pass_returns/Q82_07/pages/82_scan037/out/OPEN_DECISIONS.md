@@ -1,0 +1,1 @@
+The small horizontal above the oval in the quoted name of the quadric is retained as a bar, with the dimension fixing the numeral. The tiny tag on (1) is present, but its original shape under the doubling remains open. The crossing after s'identifie stops at the end of au. No punctuation is supplied after the binary form.

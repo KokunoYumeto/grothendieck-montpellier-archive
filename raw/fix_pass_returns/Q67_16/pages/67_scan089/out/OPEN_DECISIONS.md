@@ -1,0 +1,4 @@
+Point letter. Comparing scan 88 P23 and scan 89 P06 and P17 shows the same long tail. At P17 a second return is clear above it. At P07, P08 and P15 the upper part consists of a single curve. The fuller indices support xi as the first alternative at these places.
+P18. The first point in the margin has a shallow upper elbow and an interrupted tail, the second has a small rounded return. The agreed reading remains possible on X01_c01 and X01_c02. The rule for extra corrections requires a clear discrepancy, so this margin keeps its text.
+Immediately before P07, X02_c01 shows one diagonal across the barred I of the inclusion. A retouch or an earlier Z could account for it. The strokes do not establish both letters separately, so the agreed I stands.
+P10. There is an opening curve at the scribble. No matching closing parenthesis is visible at the end of the page. The opening is retained as written.

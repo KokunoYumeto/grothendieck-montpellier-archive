@@ -1,0 +1,2 @@
+At P38 the two possible p. 47 references already have places. I counted the insertion at right at P26 and the slanting left note at P39. I viewed the existing marginal close-ups rotated at their saved pixel scale to distinguish their baselines.
+At P35 the raised star might be a call to a note. Its attachment remains visible in the formula, and the flag records why it cannot be identified as a new quantified variable.

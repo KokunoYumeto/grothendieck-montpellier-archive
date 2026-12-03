@@ -1,0 +1,3 @@
+At P28 a raised stroke survives, at P30 two survive, and at P33 the rightmost Y has none detached. The equality at P32 has heavier overwriting than any of these. Its original arguments remain uncertain. The right end of the second L at P29 bears a bent comma-like mark, unlike the straight prime on the preceding L.
+After mais the crossed relation in X01_c01 has the same two chevrons as the relation in the final conditional. The mathematics would call for a negation at the first one. No independent negating stroke crosses it, so the positive sign is kept and flagged.
+The supplied prose abbreviation ens in G01 ends directly at a comma. The period in applic. later on that line is a separate baseline point.

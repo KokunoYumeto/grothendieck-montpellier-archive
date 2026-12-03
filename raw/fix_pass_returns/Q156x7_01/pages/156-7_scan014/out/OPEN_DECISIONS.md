@@ -1,0 +1,4 @@
+P08 and P43. I used the standard TeX overline on a roman m for the handwritten abbreviation. The lower stroke in P43 is shallower, but its hooked beginning and its position after au match P08.
+P26 and P27. The right edge splits the underlined word after figu. Its short underlined ending on the following line is represented once, with the whole word at P26. The alternative of printing a second term would duplicate these strokes.
+P46 and P47. Both locators point to the lower-left note. The longer topological note runs through the left edge of G02. Its continuation in the larger group resolves the final certes. The lower note beside the atelier condition belongs to P47.
+P44. The four-element counterexample concerns the full sentence as written on this page. The unfinished induction continues beyond the packet, so I made no claim about that continuation.

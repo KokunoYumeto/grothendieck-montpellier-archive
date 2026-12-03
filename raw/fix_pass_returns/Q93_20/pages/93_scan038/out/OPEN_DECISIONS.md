@@ -1,0 +1,6 @@
+P03, P06, P08 and P27. The typewriter capitals S in the arguments match the clear S of the definition of S zero. The smaller s in the name Crisloclib stays at x-height. A raised oval on BT designates the opposite category. The final display leaves that position blank.
+P14. An overprint crosses the S in « sur S zéro ». An earlier separate base letter and a cancellation impression are both possible. The S and the lowered zero are legible, and the crossing does not identify a second letter for the transcription.
+P24. The neighbouring arrows fix the domains of the composites when read right to left. The opposite convention would exchange those domains. The page preserves the typed order and the flag states its convention.
+P28. A p descender occupies the second of five cancelled slots. The alternatives pouve and prouve both put it in the first. The first slot may have an r or only the cancellation x. The uncertainty is confined to that group.
+The feedback instruction mentions series_checkpoint.py together with finish.py. The checkpoint script writes a new archive on every invocation, and the timing instruction permits one only after 45 minutes of work. The finishing call tests the elapsed interval before invoking the checkpoint script.
+The P31 command warning matches the line break before Chapitre inside the stacked marginal label.
