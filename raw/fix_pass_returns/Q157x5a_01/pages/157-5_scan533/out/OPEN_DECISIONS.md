@@ -1,0 +1,2 @@
+P13. X02_c01 shows one short dark prime at the level of I. A much longer fine stroke starts under appliquer on the line above. Its height and weight differ from the prime, so there is insufficient evidence for a second prime on the target.
+P40. The long leader joins the sideways note to the starred qualification in the main text. Reading the brace as an insertion into the last sentence would detach it from that callout. The innermost index runs up to the black edge of the scan.

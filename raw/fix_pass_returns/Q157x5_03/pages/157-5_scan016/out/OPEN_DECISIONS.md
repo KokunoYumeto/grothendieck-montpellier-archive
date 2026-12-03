@@ -1,0 +1,2 @@
+P18_c01 shows one open curve for C after membership. G03 shows W a few words above with two distinct stems. I kept C and flagged the mismatch with the displayed conclusion.
+The abbreviated même in the three prose positions has the hooked stroke below the bar. At the ordinal isomorphism in G04 the wave is above the line. I kept the isomorphism and used the cheat sheet’s barred roman m in the three prose positions.

@@ -1,0 +1,1 @@
+P08 is tightly compressed above the line. The final hook could look like a comma in isolation, but it is at letter height. Reading it as the s of « dans » gives « dans la formule fondamentale (*), l’élmt … s’écrit … ». The initial loop has only a short rise.

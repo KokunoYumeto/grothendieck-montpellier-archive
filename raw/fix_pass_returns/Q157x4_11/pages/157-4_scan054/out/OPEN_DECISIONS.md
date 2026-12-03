@@ -1,0 +1,3 @@
+P22. The margin runs diagonally through the height of the text. After viewing the three close-ups as saved, I turned their views to reading orientation at unchanged scale to follow the leaders and the sequence of lines. The body text crossing the marginal lines has a different baseline.
+P04. An added T would give the expected lifting pair, but the photographed capital lacks a second body. The text retains the two graphically possible readings and the flag records the mathematical discrepancy.
+P13. The marks before the two Cs occupy the same position and have similar angular remains. The cancellations obscure the first underlying sign particularly heavily. The uncovered extra closing parenthesis is retained.

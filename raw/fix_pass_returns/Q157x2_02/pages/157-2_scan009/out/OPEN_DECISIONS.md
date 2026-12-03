@@ -1,0 +1,2 @@
+P09 has two enlarged portions of the chain. The requested third box at the A₁–A₂ shaft was refused after 13 of 13 cuts. The group picture suggests an arrowhead and the direct path requires an arrow, but the short shaft stays open, with the arrow first.
+P14 agrees with the base text. Its parity was checked on P14_c01 because the preceding page gives the opposite parity. The discrepancy is recorded in flags.tsv.

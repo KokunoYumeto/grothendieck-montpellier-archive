@@ -1,0 +1,1 @@
+P11. Le contrôle porte sur la comparaison (*) écrite sur la page, avec Δ¹ compris comme la catégorie de la flèche et sans extrémités fixées. Cette précision délimite la portée du signalement. P07. La barre commence entre le a et le premier p. Le manuscrit abandonne le mot entier pour « flèche ».

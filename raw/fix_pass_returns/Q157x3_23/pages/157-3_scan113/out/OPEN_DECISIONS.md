@@ -1,0 +1,2 @@
+P02, P08, P09. At P02 and P09 the heavy strike leaves only parts of the proposed word. At P08 the hatching leaves a loop and a capped upright whose division into letters is uncertain. Kept the base doubts after one close-up each.
+P11 (extra). The ink permits reading both a script X followed by equals and the word est across those strokes. The overwritten formula is given first and est second: this supplies the verb of the surviving sentence.

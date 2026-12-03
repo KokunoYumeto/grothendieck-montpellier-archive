@@ -1,0 +1,1 @@
+P19. The slanting note crosses the main text. I read the packet’s existing pictures turned to the note’s baseline at their saved scale. The reference star stands after existent, with no second call sign before Dire. The margin transcription begins with Dire.

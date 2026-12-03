@@ -1,0 +1,3 @@
+P14. The previous text assigns both A and a second illegible item to the stain. The two feet may belong to A, but the photograph gives only one continuous mass in one letter position. The transcription keeps one uncertain A and does not infer a second word.
+P15 and P19. At P15 the triangular opening survives inside a crossed letter, unlike the completely filled patch at P14. At P19 only a small tip emerges from a broad stain. The deletion and the two obscurities therefore receive different readings.
+X01 and X02. The sign after de is represented by a barred roman m following CS09. The neighbouring superlative has two distinct examples of plus. Both are kept and the duplication is flagged.

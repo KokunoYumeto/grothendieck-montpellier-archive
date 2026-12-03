@@ -1,0 +1,1 @@
+On the first pass through this page, the joined opening parenthesis in P04 suggested y or g. Scan 543 supplies the same evaluation and repeats the argument of Hom with the parenthesis separate. The upper turn and long descending curve agree. I amended P04 to $\xi$ on this comparison and kept the original observation in seen.tsv.

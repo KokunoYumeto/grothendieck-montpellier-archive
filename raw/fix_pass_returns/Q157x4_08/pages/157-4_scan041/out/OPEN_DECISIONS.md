@@ -1,0 +1,1 @@
+Le paquet demande à la fois un intervalle de 45 minutes pour les sauvegardes et un appel explicite à series_checkpoint.py avec FEEDBACK.md et finish.py. Aucun intervalle n’était écoulé. J’ai réservé l’unique sauvegarde à cet appel final prescrit.

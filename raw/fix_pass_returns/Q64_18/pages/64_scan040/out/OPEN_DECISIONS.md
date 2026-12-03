@@ -1,0 +1,3 @@
+P01. The heading supplies no context for the long low stroke after underlined I. Its curved beginning favors a cursive c. A one-sided arrow remains possible.
+P02 and P08. Two layers of writing meet near the right edge. The P08 close-ups and the existing G02 were also read after a quarter-turn at their saved pixel scale. The horizontal map V_J(M) to a term in M₀ is distinct from the main diagram's inserted text. The curved end of the last sideways (M₀) also sits over the last Σ in P06.
+P06. The final downward tick agrees with the small terminal heads of the sequences on scan 37. The strokes on the index of f do not settle the earlier letter.

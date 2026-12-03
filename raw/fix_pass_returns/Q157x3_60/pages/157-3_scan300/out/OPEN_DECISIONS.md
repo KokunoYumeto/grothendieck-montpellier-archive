@@ -1,0 +1,1 @@
+P01. The comparison shafts have faint or blunt tips, as at P15 on scan 299. I read the missing direction from the labelled comparison of squares. A distinct two-sided head points toward X₁ on the S edge, so that edge keeps its written direction. The difference is recorded in flags.tsv.

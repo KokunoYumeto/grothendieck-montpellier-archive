@@ -1,0 +1,1 @@
+P02 and P14. Each lowered symbol looked arrow-like in its group picture. X01 and X02 show an oblique extending below the horizontal crossing and another short descending leg. This supports the small star in both readings. The two mathematical close-ups produced no extra change. CS01, CS06, CS12.

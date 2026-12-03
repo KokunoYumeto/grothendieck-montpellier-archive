@@ -1,0 +1,2 @@
+P03. The initial could be retraced or written over an earlier capital. Its underlying word cannot be isolated. The surviving uprights, final t and the localization clause support Hot. No separate canceled word is recoverable.
+P07. The mark after « près » admits an emphatic stroke or the start of a bracket. There is no matching closing bracket before the question mark. The reading gives grammatical sense first and preserves the doubt.

@@ -1,0 +1,1 @@
+At the foot of the first diamond the overwritten stem has one fork and one surviving subscript. Its earlier pen motion supplies no separate identifiable letter. In (6) the visibly cancelled labels retain their own indices, including zeros on edges where a prime might have been expected.

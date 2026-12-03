@@ -1,0 +1,1 @@
+The lower horizontal in G02 can be typeset with an inferred arrowhead because it is an identity. Its square-cut end in X02_c02 differs visibly from both heads in X02_c01. The edition preserves this difference and identifies the arrow by its written label.

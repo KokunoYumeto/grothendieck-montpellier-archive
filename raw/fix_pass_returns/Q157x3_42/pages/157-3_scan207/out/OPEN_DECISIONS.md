@@ -1,0 +1,1 @@
+The two bottom notes overlap the horizontal text. I followed the direction and extent of each line separately, viewing the same M01 at its saved pixel scale turned to the writing angle. Its two paragraphs are the standing warning and the cancelled alternative. The overwritten upper-right label is left open even though the running text names the arrow.

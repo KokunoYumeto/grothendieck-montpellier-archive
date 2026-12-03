@@ -1,0 +1,1 @@
+The place list locates both marginal notes on M01, which shows only the upper note. Their vertical order on the whole page and the two separate passages identify P37 with the upper note and P38 with the note beside b′. P38 was cut from G04. For the sloping script I also turned the two existing tool-made close-ups in memory, retaining the whole image at the saved pixel scale.

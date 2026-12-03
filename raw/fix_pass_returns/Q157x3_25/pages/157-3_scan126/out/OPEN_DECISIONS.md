@@ -1,0 +1,4 @@
+The two entries designated as missing marginal notes have corresponding text in the base. They are read as the photographed notes, with one occurrence of each. The four saved parts of the sideways Proposition 5 were turned through a right angle for reading, preserving every pixel and the saved scale.
+The underline in the proposition stops before 5. The leader for the abbreviated parenthesis crosses « alors » and does not settle whether a separate cancellation was intended. At the close, the proposition number, page number and reference to a corollary are clearer than their surrounding words.
+At P17 the period is clear and the preceding ink patch has no separable letters. One illegible unit records the patch without assigning it a word.
+At X01 the heavily reworked end of the axiom label following 7b does not give a separate, reliably countable star. The agreement text is retained because there is no plain replacement for this unlisted place.

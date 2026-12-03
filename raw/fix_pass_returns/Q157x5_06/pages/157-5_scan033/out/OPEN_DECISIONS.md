@@ -1,0 +1,2 @@
+The final inflections of composition and transfinie are read together. Only the two grammatically agreeing combinations are retained; the detached final exclamation has its own stroke.
+The feedback paragraph calls for the checkpoint script in the finishing call, while the checkpoint rule restricts new checkpoints to 45-minute intervals. This run reached its finishing checks before the first interval. The timed checkpoint rule governs the interim ZIP; FEEDBACK.md and finish.py go together in the final call.

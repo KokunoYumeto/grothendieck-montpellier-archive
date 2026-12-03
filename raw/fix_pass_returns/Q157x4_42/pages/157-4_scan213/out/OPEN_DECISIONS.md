@@ -1,0 +1,5 @@
+The continuation “somme amalgamée” supplies the grammatical reading “la” for the final stroke of scan 212. That scan's entry records the uncertainty visible before this page was opened.
+P11–P14. The clues for the crowded conditions led to two close-ups of the braced equations under P13. They show P11. P14_c01 and X01_c01 show the insertion discussed at P13. The answers name the pictures of the actual ink. P14's crossed words remain unresolved in G02. I kept the recorded crops and the page's ordinary close-up limit.
+P13 and X01. The standing “et si” follows the old cancellation and precedes the line about stability. I moved it once, placing it at the start of P13 and using its unique unlisted occurrence for the deletion. The short rule under the end of “et” is separate from the long leader.
+P31. I also turned the saved pictures at unchanged scale to follow the diagonal writing. The short sideways note on G02 is a separate note.
+The checkpoint script saves a new ZIP unconditionally. I applied the finishing-call instruction subject to the 45-minute interval, so a checkpoint is produced only if due when the feedback and final ZIP are written.

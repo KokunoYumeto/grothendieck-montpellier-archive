@@ -1,0 +1,4 @@
+P05 retains uncertainty only in the heavily cancelled second group. P07 keeps the ambiguity in the compressed French noun while recording the visibly unpointed sα.
+P10 has a letterlike U and names the operation drawn by union signs in the formulas. P16 instead has the curved ends of a formula reference, as in the other occurrence of (*).
+P14 preserves 68 as written. P15 preserves both quantifiers in their inferred order: the inner barred V was overwritten by the existential required by the union. P19 provides another example of that revision on this page.
+The finishing instructions mention a checkpoint in the final call and separately forbid checkpoints outside the 45-minute schedule. The first interval has not elapsed. The finishing call tests the interval, saves a checkpoint only if due, and runs finish.py.

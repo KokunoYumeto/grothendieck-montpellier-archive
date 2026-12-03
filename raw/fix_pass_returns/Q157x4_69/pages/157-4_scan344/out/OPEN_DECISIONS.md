@@ -1,0 +1,3 @@
+The next folio supplied a comparator for the initial digit of 58 or 68. The lower return on scan 344 permits 6 despite the flatter top stroke. With the next folio explicitly 69, I read 68 and reapplied this page. The observation made before the readings were opened remains in seen.tsv.
+
+Scan 348 supplied a clear comparator for an open omega below a plain W. On scan 344 both D formulas have the two open bowls; the marginal reference has the same shallow open mark in less space. I set those three subscripts individually from their close-ups. The looped forms beside a doubled W on scans 345 and 346 are different.

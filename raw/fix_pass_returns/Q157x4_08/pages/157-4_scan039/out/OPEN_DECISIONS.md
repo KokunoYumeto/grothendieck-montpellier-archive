@@ -1,0 +1,2 @@
+Le bloc M01 ne contient que les débuts de la note oblique. Les trois vues de P12 prises sur page.jpg se recouvrent. Leur orientation a été tournée à échelle constante pour suivre l’enchaînement. La fin de la référence reste incertaine.
+L’abréviation de « même » est transcrite sous la forme du m barré donnée en CS09, aussi bien dans l’insertion que dans « de même ». Le chevron appartient seulement à la première occurrence.

@@ -1,0 +1,3 @@
+P19 straddles the boundary used by the script. It treats the old number and the adjacent 190 as two complete tokens. The ink has one shared 19 and an overwritten units digit. P19 therefore supplies the combined reading, and X01 removes the adjacent duplicate. X02 retains the angular middle digit of 171 in the later section-3 range even though 191 would make the pagination consecutive.
+
+The feedback instruction mentions a checkpoint alongside finish.py, while the checkpoint rule permits a checkpoint only at a 45-minute interval. I use the elapsed-time rule in the finishing call and run finish.py with the feedback. This preserves the requested cadence without manufacturing an early checkpoint.

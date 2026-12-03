@@ -1,0 +1,1 @@
+P18 is described in the locator as absent from the base. The slanting note is present in G02 and already occupies a margin block in the base. I set that block once. Turning its own close-up at the saved scale separates the note from the horizontal text. In P11 the interior cancellations belong to the two parallel faces. Their positions in the diagram follow the picture.

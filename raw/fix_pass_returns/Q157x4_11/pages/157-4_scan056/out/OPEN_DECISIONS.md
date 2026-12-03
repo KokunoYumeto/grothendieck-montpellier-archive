@@ -1,0 +1,2 @@
+P11. A short stroke at the left of je could be part of the letter or a cancellation. Unlike the rising entry into je on scan 52, this one closes a wedge across the j. Its exact extent is unclear. The agreed deletion is retained, and its effect on the sentence is flagged.
+Checkpoint timing. The feedback instruction mentions the checkpoint script in the finishing call, while the checkpoint paragraph permits a ZIP only at 45-minute intervals. The finishing call tests the elapsed interval before invoking that script. The verified final ZIP preserves the complete run.

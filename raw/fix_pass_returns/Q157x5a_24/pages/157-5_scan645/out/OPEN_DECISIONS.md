@@ -1,0 +1,1 @@
+P09. The listed interval stops before facultatif. The leader on G02 runs under facultatif and its comma as well. The extra row marks this adjoining stretch as inserted, preserving both the words and the extent of the single handwritten addition.

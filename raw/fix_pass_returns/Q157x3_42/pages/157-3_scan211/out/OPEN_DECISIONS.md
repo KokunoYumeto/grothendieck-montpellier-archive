@@ -1,0 +1,3 @@
+P03 and scan 210 P07 refer to the same square. In both, the left parenthesis runs into the sign. Here the intersection also has a tiny closed-looking centre, which favours alpha. Both readings remain open. On scan 210 the small component symbol in the margin forms a compact joined arch. Here P11 and the later occurrence have a projecting roof and two long upright legs, so both are set as capital Pi.
+
+The feedback instruction mentions a checkpoint in the finishing call, while the timing instruction permits checkpoints only at 45-minute intervals. The run is finishing before its first interval. The finishing call will test the interval and run the checkpoint command only if due, then run finish.py.

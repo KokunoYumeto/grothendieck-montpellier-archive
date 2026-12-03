@@ -1,0 +1,2 @@
+The archival folio 28 is upright on the scan, while the cancelled heading is upside down. I read the single close-up after a half-turn at its saved size and treated the diagonal lattice as one cancellation. The obscured stroke before X stays separate from that lattice. I kept the packet's representation of the barred numeral.
+The packet mentions series_checkpoint.py in the finishing call and also expressly limits checkpoint ZIPs to 45-minute intervals. I applied the time condition to the checkpoint command in that call and used finish.py for the verified final archive.

@@ -1,0 +1,3 @@
+P12. Coincident contours could describe two Cs or one retraced C. The contours share their field and opening, with no cancelling stroke. I read one C. In P24 the rule crosses the corresponding trial expression and continues into the abandoned diagram.
+P05. The short horizontal might be a deletion or a joint t-crossbar. Its endpoints are the two t stems, above the intervening letters, as in the paired t's of admette. I keep tout standing.
+The supplementary close-ups X02 and X03 concern a mathematical notation and a diagram arrow. They are the first close-ups for those extra decisions, as allowed by the packet.

@@ -1,0 +1,3 @@
+P01. The lower right identity has a blunt tip only at the right. Kept its direction and flagged the conflict with the top row. The nearly headless vertical identity follows the other vertical components.
+P07. The extra upright stands before encore at full letter height. Record the uncertainty on this stroke alone. The following low letters can be read independently.
+P09 and P16. Both capitals have a single curved left side and an inward curl at the top. The calligraphic form distinguishes them from the independently doubled left stem on scan 428, P17. The subscript N has a doubled stem in all three places.

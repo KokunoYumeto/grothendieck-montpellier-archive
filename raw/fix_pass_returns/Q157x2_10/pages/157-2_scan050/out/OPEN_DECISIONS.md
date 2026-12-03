@@ -1,0 +1,3 @@
+P02 and P04. Both long cross-strokes can be traced to a t, and neither covers the start of the word. A single situation and a standing tout account for the surviving letters.
+P06. The mark beside the second double-underlined K could have been partly overwritten. Its surviving loop resembles the colimit indices on this page and has no separate strike across it. The edition retains the visible index and flags the unexpected notation.
+P13 and P14. The crossed letters before sur and soient do not have enough independent strokes for an expanded French word. The alternatives preserve the surviving outlines. P21 leaves the punctuation open because the two traces do not make a clear question mark.

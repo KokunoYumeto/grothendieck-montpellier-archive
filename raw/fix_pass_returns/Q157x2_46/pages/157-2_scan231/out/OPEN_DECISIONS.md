@@ -1,0 +1,1 @@
+P01. The close-up isolates the retraced W under Fib. For the style of the full subcategory's F, the useful comparison is the independent F and the first letter of Fib side by side in G01. The page's close-up allowance was spent on the cancellations and indices.

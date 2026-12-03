@@ -1,0 +1,2 @@
+The sideways gloss at P14 was read by turning the two packet close-ups and G02 through a right angle at their saved dimensions. The curve at the left of the added lines connects to an insertion. No separate opening parenthesis follows « nécessaire » and no closing parenthesis follows the final inequality.
+The high word « pour » at P15 lies on the same rising line as « satisfaites » and « la deuxième filtration ». I assigned it to that sentence, which already includes it.

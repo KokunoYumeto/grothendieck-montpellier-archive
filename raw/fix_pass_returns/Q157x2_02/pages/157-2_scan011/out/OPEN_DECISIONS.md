@@ -1,0 +1,4 @@
+P14 has an enlarged view of the smeared endpoint. A further request to enlarge its left length was refused at 10 of 10 cuts. G04 shows a flat trace compatible with n or m. The two lengths need to agree, but this does not settle what the left trace says.
+In G02 the wave lies above the straight line in the amalgamation formula, giving the relation ≃. On scan 10, X01_c01 has the wave below the straight line, giving the word même in the parity condition.
+P15 has long deletion strokes across the entire paragraph. The lower hook on the first b could be part of an earlier letter, but it does not separate clearly enough to transcribe a second letter there.
+The finishing instructions mention the checkpoint command together with FEEDBACK.md and also require checkpoints only at 45-minute intervals. The supplied checkpoint script always writes a ZIP. I use the elapsed-time condition in the finishing call so an early finish does not create an off-schedule checkpoint.

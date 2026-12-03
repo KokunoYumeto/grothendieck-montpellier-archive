@@ -1,0 +1,3 @@
+P04 and P05. At P04 the upper and middle horizontal strokes can be an old T with a cancellation or an old F. At P05 the darkening is confined to the limb of U without comparable cross strokes. The two places therefore receive different readings.
+P07. Two leaders converge at the break between the standing soit and équivalent. The small second soit completes the restatement after i.e.; the underline belongs to paradisiaque.
+P16. The construction cancels the attempted first F. The comma is separated from the end of the zigzag by white space. Kept it standing and flagged the resulting punctuation.

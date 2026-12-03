@@ -1,0 +1,4 @@
+P04. A plain parenthesis and a two-lobed brace share an upper endpoint but separate at the bottom. They could be rendered as replacement parentheses or as superposed grouping signs. Retain both shapes in reading order and preserve the separate bottom brackets. They indicate the two products used in reassociation.
+P05. The lower f remains legible. The dotted upper hook can suggest i, but its continuation into the obliterated downstroke also fits the supplied q. Keep the struck doubt after the one permitted look.
+P01. The opening noun supplies the context for the last word of scan 431. The clear le on that page and projection here are retained, and the agreement issue is flagged here.
+Run checkpoints. No 45-minute checkpoint fell due during the reading. The finishing paragraph specifically calls for series_checkpoint.py in the same invocation as FEEDBACK.md and finish.py. Use that single closing checkpoint and the final ZIP.

@@ -1,0 +1,4 @@
+P05. The phrase une Hot-équivalence can be read with the barred f or supplied with an unexpressed alpha. G01 and P05_c01 show the comma before the standing alpha. The transcription keeps the written attachment. Its failure for the empty category is recorded in flags.tsv.
+P07. The extra upright retraces the start of Mais. No independent cancelled capital is set before it.
+P20. The descending stem and loop under the written t can be an overwritten p. Their order is inferred from the componentwise opposition. The identity of the earlier letter stays open.
+P25. The margin runs obliquely along the bracket for 3°. The two saved close-ups were also viewed turned to the writing angle at the same pixel scale. A distinct ink direction separates the body text beyond the bracket. The linking word, smeared cancellation and reference abbreviation remain uncertain.

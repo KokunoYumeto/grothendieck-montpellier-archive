@@ -1,0 +1,3 @@
+Both margin ids pointed at the same upper-left picture. Only P30 is there. The second note begins with underlined NB at the lower right of G04. For P31 I used page.jpg as the coordinate source to include the last strokes at the scan edge. The notes were turned for reading without a change of scale. On the last two lines of P31, « ons » completes « majorati- ».
+At P14 the small zig below the replacement 2 is below the entire base and detached from its superscript. It may be a correction cue. I did not attach it to the nested cardinal power.
+At P29 the smaller curl beside the raised pi differs from the clean prime to the right of the inequality. It is recorded as doubtful. A textual reading of the lemma favours the unprimed stage.

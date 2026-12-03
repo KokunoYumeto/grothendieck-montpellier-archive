@@ -1,0 +1,1 @@
+P25. Le petit arrondi ouvert après le signe égal ressemble davantage au zéro qu’au n étiré de la même ligne. Le 2 de « j ≥ 2 », examiné en G02, a un pied qui manque ici. La restriction n ≥ 2 est conservée et l’écart signalé.

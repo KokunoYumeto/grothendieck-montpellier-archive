@@ -1,0 +1,5 @@
+P08_c02 has a looped raised mark joined to the parenthesis. The corresponding mark in P12_c01 is a detached, much shorter tick. The first is extended on its right, but both stand on p in the repeated pullback formula. The star is inferred from that construction.
+P09_c02 shows a separate small sign immediately below and to the left of dans. Its right-facing strokes suggest membership and a darker oblique stroke may cancel it. Both treatments are retained. The distinct rubbed sign preceding the left-hand equation tag remains uncertain.
+P17 uses a barred m within a word. Together with the standing b and s it abbreviates membres. P18 uses the standard LaTeX command for superscript text to retain the raised t of the written-in abbreviation.
+The ending's two forms of S have different weights but the same curvature in P30_c01. They may rename the base generically. The transcription keeps both and flags the unexplained switch.
+The packet gives a 45-minute interval for interim checkpoints and also explicitly calls for series_checkpoint.py in the closing command. The closing checkpoint is treated as part of the final handoff.

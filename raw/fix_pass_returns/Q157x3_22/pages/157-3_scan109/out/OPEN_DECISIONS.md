@@ -1,0 +1,1 @@
+P03. The place list names the whole page for a possible marginal note. The upper-left dark return could belong to b, but its connection with the upright is damaged. The foot of the sheet carries 109 in a different, pale hand and the transcription already records that foliation. Only the upper mark remains in doubt.

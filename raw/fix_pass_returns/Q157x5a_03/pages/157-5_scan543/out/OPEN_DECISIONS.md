@@ -1,0 +1,1 @@
+The compact $\xi$ in $F(\xi)$ and in the Hom under the target has a smoothly descending stroke. Where it overwrites $x_0$, its bends are more pronounced. The same abbreviated shape touches the opening parenthesis in 542 P04. Both evaluations now use $\xi$.

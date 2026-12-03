@@ -1,0 +1,2 @@
+P02. The deletion and the replacement share the initial l. The original apostrophe and oval can be represented either with the whole cancelled word or at the overwritten letter. I kept the common l once, represented the o revised to e on the baseline, and placed only yoga above it. The long cancelling stroke starts after the oval.
+P06. The original look suggested vi. The enlargement shows a dot but only one short body, insufficient to identify two letters. The two single-letter readings remain open.

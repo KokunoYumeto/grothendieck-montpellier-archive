@@ -1,0 +1,4 @@
+P01/P07. The two arrow labels have the same single shaft, left tail and short right turn. The upper diagram has a three-sided frame. The left Ch is bare; the little touch at the left of its exponent t sits beside the pen stroke and is not placed as a second index.
+P12. The comparison with « dans ce diagramme » immediately below is unusually close. The written « comme dans page 38 » is kept even though the phrase is elliptical.
+P18/P19/P20. The outer part of the upper margin note is clipped in M01. P18_c01 confirms 143 and the raised dash. The bottom-left note was also viewed turned to its writing angle at the same scale. The separate note on the effect on homotopy components is visible at bottom right of G03, although also.tsv assigns M02 to it.
+X02. The phrase uses a quotation-marked barred m. The literal abbreviation is retained, with the intended word même recorded in extra.tsv.

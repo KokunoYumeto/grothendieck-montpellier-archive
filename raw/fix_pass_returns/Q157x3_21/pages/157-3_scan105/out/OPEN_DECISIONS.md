@@ -1,0 +1,3 @@
+The location given for the agreement row P18 is M02. M01 contains the note attached to the implication arrow. Its tall strokes show affaiblir. M02 contains the separate starred qualification P19.
+The quoted word of P19 ends before de la. The three dots and closing parenthesis on the neighbouring baseline belong to P07. The two slanted notes were read at saved-pixel scale after turning the supplied pictures to the direction of their writing.
+In P14 the separate rubbed stroke over the deleted W favours a cancelled bar. Its texture also permits an extra cancellation stroke. Kept both readings. In the proof below, the two-part sign after sans matches the barred m on scan 103.

@@ -1,0 +1,9 @@
+P01. The page-wide diagonal strokes cover the opening assertion, both lettered parts, the marginal bounds and the last comparison. The printed outer deletion represents this common extent. In c) the line rising under « Sous les hypothèses » gathers the insertion before « Pour tout cardinal ». The latter words stay on the main line. The separate stroke crosses « formée des ».
+
+The first two shafts after E_s have very small endpoints on G01. The corresponding inclusion on scan 513 has a terminal tick. The signature of i_s settles both as arrows. The doubtful S-shaped capital after Ob is less secure. Its range would be C. In the later bound the narrow capped character has the small lower 1 of π₁, as in the earlier copy of the inequality. The old lower limit in the crossed supremum remains partly hidden. The new s∈Ob C sits above it.
+
+P02. I turned the saved picture and the margin close-up through a right angle, at their saved pixel dimensions. Only one closing parenthesis follows the innermost fibre cardinal. The two inequalities remain at their position within the cancelled draft.
+
+The packet assigns almost the entire page, including its internal block comments, to a single TSV cell. Copying the percent comments into that cell would comment out the following transcription. I kept the text, displays and margin, omitted the internal editorial comment lines and used the standard LaTeX command \par to retain paragraph divisions. The outer deletion and the folio metadata stay in their supplied positions.
+
+The feedback instruction mentions a checkpoint alongside finish.py, while the timed checkpoint instruction expressly excludes every time other than a 45-minute interval. I applied the timed rule to recovery archives and the final handoff instruction to finish.py. A recovery archive is due only if the interval is reached before completion.

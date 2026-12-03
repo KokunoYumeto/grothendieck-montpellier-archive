@@ -1,0 +1,3 @@
+The stroke after the barred I descends into the written-in formula. I read it as the tail of 9 and assigned the small pi at F to the formula. X02 was cut for a possible omitted or spurious numeral in « SGA 4 ». It confirms the 4, so no extra correction was entered there.
+At P08 a separate parenthesis closes the gloss. I kept the unindexed right-hand pi because its foot lacks the distinct low zero in G02 and G04. The intended threshold is recorded in MATH.md.
+At the last line the barred m is transcribed with the standard LaTeX overline from CS09. The alternatives were an equals sign and his abbreviation for même. The lower stroke undulates, and the word follows « et » before an adjective.

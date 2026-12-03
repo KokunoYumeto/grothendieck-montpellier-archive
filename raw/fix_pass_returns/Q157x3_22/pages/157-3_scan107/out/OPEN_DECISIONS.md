@@ -1,0 +1,3 @@
+P01. The mark following the doubtful verb belongs to the neighbouring base text. A letter à and a colon would give different words in the transcription. The enlargement shows only two vertically separated dots. The extra row removes the spurious word and gives the ink in its place.
+P05 and P10. The isolated k on the first H and the membership-shaped sign above the second Hom could have been suppressed to regularise the formulas. Both have distinct strokes. They remain in the text, with their mathematical difficulty in flags.tsv.
+P12, P14, P16. The upper curl on y, the number of compressed stars, and the little loop after W(4b) remain unresolved. The doubted punctuation at P16 does not warrant adding a new axiom index.

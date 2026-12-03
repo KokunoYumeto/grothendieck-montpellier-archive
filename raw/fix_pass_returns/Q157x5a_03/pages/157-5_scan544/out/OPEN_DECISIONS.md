@@ -1,0 +1,2 @@
+The M-to-M line in P18_c02 has a small downward tooth. The comparable identity line on 540 has a square-cut end. Their transcriptions preserve this difference.
+The feedback instruction groups a checkpoint with finishing, while the timing instruction permits checkpoints only at 45-minute intervals. The pages were complete before the first interval. The finishing call tests whether a checkpoint is due before running the final packager.

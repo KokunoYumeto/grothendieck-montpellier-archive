@@ -1,0 +1,1 @@
+Les notes obliques coupent les dernières lignes du texte. J’ai regardé leurs images aussi tournées à échelle constante pour suivre chaque ligne jusqu’à son terme. La dernière parenthèse horizontale est traitée avec P18, la fin oblique « du cylindre choisi » avec P20. Les traits communs ne permettent pas de lever tous les doutes de P18 et P19.

@@ -1,0 +1,6 @@
+P05. The enlarged Hom notation supplies only the object b×b. The arrows named in the same line have target b; the omission is flagged without supplying a second argument.
+P21. The final letters T and F remain legible over the earlier signs. Their earlier layers are retained with local uncertainty. The assertion is explicitly provisional.
+P24. The preceding display has open G's with short hooked ends, while the disputed target is formed with two narrow loops. The raised signs on the two p's are angular. Both the local shapes and the competing interpretation supplied by the preceding display are retained.
+P28. A small loop meets the end of T's top bar; the circle on S is detached. Whether T itself has an exponent remains open.
+Across scans 327 and 329, the final abbreviated article on 327 was read « les » on its strokes. The continuation « classe d'homotopie … est égale » requires the singular.
+The finishing paragraph names the checkpoint script, which always creates a ZIP, while the timing paragraph permits a checkpoint only every 45 minutes. The final call runs the checkpoint command only if an interval has elapsed. The final archive and its verified Downloads copy are produced by finish.py.

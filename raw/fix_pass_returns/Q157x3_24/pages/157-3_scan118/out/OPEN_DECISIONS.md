@@ -1,0 +1,2 @@
+P09. The pushout in this specialization is over U. A separate small looped character follows the U in the manuscript. Its identity stays open and no separate comma is visible. The mark is kept in the subscript.
+P17. An isolated raised character has a left-returning foot and a leader sloping down to the end of flèches. Its shape and the g labels below favour an inserted g. The mark has no separate question-mark dot.

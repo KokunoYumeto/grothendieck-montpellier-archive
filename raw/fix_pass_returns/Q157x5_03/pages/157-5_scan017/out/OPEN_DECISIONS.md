@@ -1,0 +1,2 @@
+At P09 a tall closing curve is crossed by two short strokes. An earlier closing parenthesis before the appended apposition is plausible. I left it doubtful because the ink does not establish the order of those strokes.
+At P18 and in X02_c01 the first index stroke has a thick angular start, a detached dot and a zero below. Only the first u in X01_c01 retains a separately traceable alpha eye and both arms underneath the steeper correction. For that position I used the packet’s replacement convention. The other thickened stems are read by their dotted i and following zero.

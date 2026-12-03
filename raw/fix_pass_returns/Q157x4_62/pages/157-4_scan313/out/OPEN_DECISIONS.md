@@ -1,0 +1,2 @@
+X02. Before “même Loc(7)”, the short word could resemble ou on the group picture. The separate dot belongs to i, supporting the existing ni.
+Series checkpoint timing. The instruction to include the checkpoint command in the finishing call coincides with the rule to save checkpoints only at 45-minute intervals. The checkpoint script unconditionally saves a ZIP when called. The finishing call therefore tests the elapsed interval before invoking it, then runs the prescribed final verifier.

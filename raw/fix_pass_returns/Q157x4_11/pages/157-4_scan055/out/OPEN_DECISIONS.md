@@ -1,0 +1,2 @@
+P16. A common crossbar and a cancellation would produce different French. As on scan 53 in pas du tout, the bar connects the uprights and the low middle strokes survive beneath it. The right upright here loops back, while on scan 53 it ends bluntly. I read du tout standing on both pages.
+P05. The name of the indexing arrow is arbitrary. The coproduct and the category verify its type without settling the overwritten lambda or h. The missing prime on the summand is left as written.

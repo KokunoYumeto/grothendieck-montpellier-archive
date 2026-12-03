@@ -1,0 +1,4 @@
+398 P09 and 399 P03. In the 398 close-up the opening parenthesis rises into the crossed stem, forming a visible left leg. In 399 P03_c01 there is white space after the parenthesis and just one crossed stem. The separate $t_n$ after « parmi les » supports $t$ as the intended name of the terms.
+P05. The two upright strokes allow several beginnings, including Il. The diagonal cancellation obscures their joins. The supplied illegibility mark is retained.
+P08. The round endpoint of the outer right-hand curve and the blot before p are both visible. The symbol under the blot stays doubtful. In the first identity there is no distinct cancelled tau between beta and tau.
+P12. The trace above the first alpha is higher and more hooked than the prime on $X'$. It might be stray ink or a prime. No second alpha is introduced, and the other alpha in the same equality is bare. The types favour bare alpha.

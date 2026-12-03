@@ -1,0 +1,1 @@
+P07 is the isolated hook to the left of the second « carrés ». The loop near the bottom of the sheet has its own figure in the base and is not another instance of this marginal sign. For the repeated « carrés » I retained both visible words and flagged the restart at the line break.

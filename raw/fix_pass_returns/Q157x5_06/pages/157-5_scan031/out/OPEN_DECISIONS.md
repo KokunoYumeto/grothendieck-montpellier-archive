@@ -1,0 +1,2 @@
+The marginal note runs nearly vertically. Its two authorized close-ups were also viewed turned through a right angle, with every original pixel retained. The final angled stroke after I could point back into the text or be a check mark; neither interpretation adds another open subset.
+The target Y has no separate dot. The shaft between X and Y has only a thickened end, and the words une flèche determine its direction.

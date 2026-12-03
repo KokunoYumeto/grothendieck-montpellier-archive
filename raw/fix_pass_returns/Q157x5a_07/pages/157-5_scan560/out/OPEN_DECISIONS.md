@@ -1,0 +1,1 @@
+The two margin notes rise diagonally through the horizontal text. I also viewed the supplied group picture and one of the recorded close-ups turned to the writing angle at their saved scale. This preserves the same field and made it possible to follow each line. I kept doubts where crossing strokes could belong to either line.

@@ -1,0 +1,5 @@
+P08. The uncrossed first hook resembles j, but has no dot. Its preimage must lie in X′; the f displayed above defines both preimages. This settles a hasty hook without adding a stroke to the description.
+P10 and P11. Both earlier starts are submerged in later or heavier penwork. Kept their doubts after a single close-up each.
+P19. The tall l has a separate short tick just at its right, higher than the start of the final e. The word is triple in sense; the ink also permits an acute accent.
+P20. The label of the transformation has a rounded trough and a second hump. Neither the name u nor v affects its type. The opposite-functor mark here is an oblique oval with a closing nib stroke, distinct from the rounder superscript left open on scan 112.
+Finishing. The feedback instruction names the checkpoint program alongside finish.py, while the checkpoint rule permits a ZIP only at 45-minute intervals. The supplied checkpoint program writes a ZIP on every invocation. With the first interval still in the future, the finishing call applies the interval condition and runs finish.py immediately.

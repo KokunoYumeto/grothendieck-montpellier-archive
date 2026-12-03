@@ -1,0 +1,1 @@
+P20 is described as absent in the place list, although the base already contains a marginal B. G01 shows one heavily overwritten mark and a separate diagonal underneath. I edited that one marginal group in place. Adding a second note would duplicate the same ink.

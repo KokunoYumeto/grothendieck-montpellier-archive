@@ -1,0 +1,2 @@
+P09 and P31. Following the horizontal strike in G02 accounts for the slant crossing the marginal wording when M01 is viewed in its writing direction. The struck formula is transcribed once in the main text. The same-scale rotated displays keep the original strokes of both passages visible.
+P11. At X01_c01 the object-assignment arrow has a short downstroke at the left endpoint and a heavier head at the right. The existing mapsto is compatible with both the ink and the assignment.

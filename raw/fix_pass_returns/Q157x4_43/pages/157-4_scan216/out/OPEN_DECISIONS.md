@@ -1,0 +1,1 @@
+The strokes give the unrestricted quantifier in (7.2). I retained it and recorded the identity case in flags.tsv. The lower reference gives just (2), a local abbreviation for the displayed condition. The prime and the direction of the upper map are visible both in the insertion and in the square.

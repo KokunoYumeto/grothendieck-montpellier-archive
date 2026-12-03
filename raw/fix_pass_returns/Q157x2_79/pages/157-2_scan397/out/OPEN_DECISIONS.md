@@ -1,0 +1,3 @@
+P05. Le trait horizontal porte un crochet arrondi à gauche. La lecture comme pointe de flèche vers A₀ et celle comme crochet d’inclusion ont été comparées à la flèche gauche de G03. La courbure et le problème de prolongement font préférer l’inclusion de A₀ dans A. La direction est donc en partie inférée.
+P12. Le petit ajout avant « de Thomason » peut nommer l’application i du dessin ou marquer une interrogation. Le texte garde les deux lectures. Le contrôle par adjonction dégage la condition de stabilité sans la supposer acquise.
+Clôture. La consigne finale demande series_checkpoint.py dans l’appel de finish.py, tandis que les checkpoints sont réservés aux échéances de 45 minutes. Le premier checkpoint et l’appel de clôture sont réunis à la première échéance.

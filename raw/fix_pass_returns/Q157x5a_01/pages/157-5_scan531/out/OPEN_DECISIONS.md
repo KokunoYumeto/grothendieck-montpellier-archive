@@ -1,0 +1,2 @@
+P19 and P20. Both marginal readings were made on the full-size tool crops. Rotating their display in memory made the sloping baselines horizontal enough to distinguish the words. No new scan area was cut.
+X01. The crossed text above has a broken underline. Its dashes are already described in the base. The distinct two-stroke sign directly before x belongs to the lower line and is transcribed as the barred m.

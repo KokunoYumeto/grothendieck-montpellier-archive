@@ -1,0 +1,1 @@
+P31. The source and target names in the prose and formula conflict. The ambient letter has two lobes in P30_c01, whereas the lowered letter in P31_c01 has a crossbar and apex. I kept both forms and flagged the mismatch. P32. The last article is incomplete in the picture; this page was decided before opening its successor.

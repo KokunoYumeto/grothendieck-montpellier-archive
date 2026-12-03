@@ -1,0 +1,2 @@
+P15. The first square is for a general s. A dark vertical survives beside its upper-left subscript; at the other three vertices a loop is contiguous with the foot of s. The labels f_s and f_/s are clear. The suppressed digit and the ambiguous loops are recorded separately rather than made into uniform subscripts from the type of the square.
+P21 and P23. The raised apostrophe is visible after the darkened low strokes. The ambiguity concerns the status of es and the flattened verb ending. The page retains the apostrophe in both alternatives.

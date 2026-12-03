@@ -1,0 +1,3 @@
+P05 and P07. The two strikings obscure letters even in the respective close-ups. The readable outside limits and the original internal doubts are retained.
+P17. G05 shows a small triangular thickening on the lower shaft and a separate, clear arrowhead at its far end. The first could be a secondary head or a dot. The crop tool refused a further enlargement of this place after the allowance, so the interior sign stays open.
+P17 convention. The inherited diagram uses \blacktriangleright for the possible second arrowhead on the lower shaft. Its alternative is a centered dot. Both remain within the uncertainty macro.

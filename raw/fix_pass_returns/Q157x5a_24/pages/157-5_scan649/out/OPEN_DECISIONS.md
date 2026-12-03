@@ -1,0 +1,3 @@
+The slot P13 includes the base's deleted les. The single line on G03 leads from the insertion to the gap before les and crosses only its ascender. There is no second horizontal through the letters, so les remains on the line.
+X03 checks the uncertain shapes in the final two page references. The open zero followed by a comma and the single upper stem of 6 support the supplied 50 and 60. No corresponding extra change was needed.
+The closing instructions mention a checkpoint with the final call as well as a strict 45-minute schedule. The checkpoint script always creates a ZIP. With the run inside its first interval, the finishing call applies the time rule and runs finish.py with the feedback.

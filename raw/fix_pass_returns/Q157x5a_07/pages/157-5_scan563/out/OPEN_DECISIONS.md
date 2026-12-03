@@ -1,0 +1,1 @@
+The exclamation lies on the last line of the diagonal note at P14. The main and marginal lines were also viewed at their respective reading angles at the saved scale. The packet leaves the inline math delimiters outside P10. Its replacement is an empty TeX group so they produce no mark in the main line and do not become a display delimiter.

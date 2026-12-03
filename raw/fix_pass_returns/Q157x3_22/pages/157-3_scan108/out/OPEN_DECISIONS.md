@@ -1,0 +1,3 @@
+P12, P15 and X01. The X and Z share their position. The X has its own two diagonals, one visible beyond the Z. The corrected name recurs in the application. We represent the displaced X with the packet's deletion macro, followed by Z. The top and bottom bars belong to Z.
+X02. The structural-map formula has no listed ID. The close-up checks the upright forked Y against the Z inside the other Phi. The page retains Y and the flag records the source mismatch. No extra row changes it.
+P11. A hollow vertex, the letter o and zero were considered. The same small ring can write a label o or 0. Both are retained in the diagram; the arrowheads are clear.

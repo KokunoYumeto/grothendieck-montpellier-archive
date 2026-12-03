@@ -1,0 +1,3 @@
+P01. The place ends immediately before the standing word dans. The dark initial can be read as a retracing or a cancelled letter. Its strokes occupy the same loop and ascender. Only the standing dans is set.
+P07. The upper horizontal could be mistaken for an overbar. X01_c01 shows one upper horizontal, two obliques and one lower horizontal, the four strokes of the capital sigma. The reading stands and no extra row is needed.
+P09. The closing parenthesis runs into a lowered n. At the other parenthesis the pen rises to a crossed upright. This gives either A with its left leg joined to the parenthesis or a joined t. The terminal n is clear in both cases.

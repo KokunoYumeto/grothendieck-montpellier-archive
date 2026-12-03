@@ -1,0 +1,4 @@
+P05 and P06. The two versions of the terminal sign have the same raised r with a short upright and a right arm. At r=2 it gives the opposite of the explicit second sign. Both occurrences keep the written exponent. The earlier marks under the first formula are not supplied from the expected pattern.
+P08. The two very short marks between n and the sum differ in length, with a broader curved upper one. They fit the compressed equals sign used in the displays and the stated total length. No change was made.
+P11. A surviving upright under une favors a shorter earlier article. The overlap prevents a secure count of the older stems.
+Run timing. The packet requests the feedback, series checkpoint and finishing command in one call, and permits checkpoints only at 45-minute intervals. The finishing call is timed to the first such interval, measured from the packet copy. No page boundary triggers a separate checkpoint.

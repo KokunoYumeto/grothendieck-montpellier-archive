@@ -1,0 +1,1 @@
+P12 has a separate prime after the C-shaped stroke. Both readings retain it. The two lower strokes could belong to an underlined letter or to a revised relation. The repetition at the line break gives too little evidence to suppress either stroke.

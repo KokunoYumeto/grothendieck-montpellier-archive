@@ -1,0 +1,3 @@
+The left side of delta has a second, separate parallel stroke in P11, P14 and P22. I transcribed it with \mathord{\diagup\!\!\!\Delta}, using the preamble's diagonal stroke and standard delta as one symbol. Its upper-right mark is the numeral one, clearest in b').
+At P17 the two lobes of a script E coincide with f. The written overprint establishes both forms. The declaration of the functor supplies their order.
+X04 identifies the unlisted cross-reference in b) by its close-up. The 5 there has a separate cap and an open lower stroke; the 6 in P16 closes a loop. The printed reference agrees with the ink, so the discrepancy with the proposition's number is recorded in flags.tsv.
