@@ -1,0 +1,3 @@
+P11, P16 and P17 repeat the shape seen at 286 P12. Compared with the thin open c in P16 directly below the first input, all three have a projecting top stroke. Compared with the thin tau after type, all three have a heavier curved body. The stroke is certain but a correction is not. I retained both readings instead of inventing a deletion or treating the type error as certain.
+P13 ends in a loop like e. The small mark to its right could be an accent or separate from the word. I put the finite verb first because the formula supplies its subject.
+P18 gives no secure independent outline beneath the first letter of but. I kept the doubtful cancelled s. The question about endpoint functors is conditional, not an assertion that every interval map preserves endpoints.

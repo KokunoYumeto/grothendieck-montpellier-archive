@@ -1,0 +1,2 @@
+The left category label in the first double colimit ends after the low pi. The corresponding label in (**) continues with a visible C. I retained that difference. The short upright after Psi in (**) is less clearly separated from the parenthesis than a distinct prime would be. I kept both readings.
+The compact arrow after J in P01 has a small turn at the right end as does the map from the product below. The syntax of the diagram and the two right ends support the given directions.

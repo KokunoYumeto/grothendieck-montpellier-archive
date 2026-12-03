@@ -1,0 +1,3 @@
+The circular faces the other way. I inspected the supplied bands and a same-size half-turn for reading. G04 carries P03, G02 carries P06 and the page view locates P07. I used those views instead of treating the mismatched bands as evidence of absence.
+P01 option B incorporates the separately standing diagram. I retained the doubtful cancelled X according to the one-look rule and kept the diagram once at P02.
+The final call mentions a checkpoint while the specific timing rule forbids checkpoints except at 45-minute intervals. I follow the timed rule for this run and use finish.py alone at completion unless an interval falls due.

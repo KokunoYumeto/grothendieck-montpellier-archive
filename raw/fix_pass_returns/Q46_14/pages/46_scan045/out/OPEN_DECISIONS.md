@@ -1,0 +1,2 @@
+Both margin rows were directed to the same M01 note. The proposed texts separate the bracket at the right of G02 from the oblique lines at bottom left. I assigned the bracket to P25, preserving its unread canceled group, and used the overlapping M01 details for P26. The allowance had already been spent on the indicated regions.
+The term comp. fixe outside the quoted abbreviation has its own correction. I kept the quotation marks of the base around the revised words.

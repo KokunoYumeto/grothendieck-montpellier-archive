@@ -1,0 +1,3 @@
+The lower arrow in (5) has a slight thickening and upturn at its right tip. I used the parallel upper arrow and the stated target to read it as an arrow. The final D of the lower Hom has a broad ink-filled stem. Unlike the thin single stem in the last identity on scan 248, this stroke could conceal a second upright. The mathematical D is favoured and the graphic form stays open.
+
+The general checkpoint rule specifies 45-minute intervals. The separate finishing instruction explicitly names series_checkpoint.py in the call that writes FEEDBACK.md and runs finish.py. I treated that as the one requested closing checkpoint, distinct from the timed checkpoints. No interval checkpoint was due during the reading.

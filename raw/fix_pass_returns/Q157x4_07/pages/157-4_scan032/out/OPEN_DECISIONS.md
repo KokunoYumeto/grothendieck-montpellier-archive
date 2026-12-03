@@ -1,0 +1,3 @@
+P04 rassemble le diagramme entier. La lecture préalable en donne la structure, la décision reproduit les quatre blocs avec leurs détails et garde ouverts les fragments masqués. Les numéros romains gardent leurs barres conventionnelles. Le trait après TC ne revient pas fermer la parenthèse de III, donc aucune fermeture n’est suppléée.
+P13. La boucle impose α. Le X attendu est indiqué dans les notes et la marge le reprend. Les deux graphies se distinguent par la fermeture à gauche.
+La consigne des 45 minutes réserve les points de reprise aux échéances atteintes. La mention du script dans la consigne de retour final s’applique si une échéance tombe à ce moment.

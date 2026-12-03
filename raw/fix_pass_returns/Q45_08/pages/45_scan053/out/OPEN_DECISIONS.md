@@ -1,0 +1,5 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q45_08, Q45_08_45_053
+Several alternatives include neighbouring list markup or math delimiters. I use only the visible local reading inside the existing delimiters, and keep the two distinct marginal notes separate. The last line of the main text fades before the lower note.
+P21 includes cancelled arrows and attested heads in two dimensions. I retain the diagram structure with uncertainties instead of folding its two rows into the following prose. P22's est resembles an arrow, but it repeats the terminal v-shaped tick of est after T₁ on G05, unlike the attached bent tips of the maps.
+P35 has an apparent article before the inserted words. The flattened ending could belong to le or les. I keep the surrounding text and the uncertain insertion without repairing the syntax.
+P38 is in also.tsv. The enlarged I, ensuing low strokes, underline and exponent support the given reading, so I flag the mathematical difficulty without replacing Isom with Hom.

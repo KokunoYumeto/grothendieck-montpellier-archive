@@ -1,0 +1,2 @@
+I read the large opening stroke of P09 together with the closing parenthesis after the presheaf category. That parenthesis already stands outside the place in the base text.
+X01 and X02 were checks for possible extra corrections in the opening lines and in the claim above the last display. Both agree with the base, so no extra replacement was entered. P15 records the problem with the unrestricted claim. I have not supplied missing indices to repair it.

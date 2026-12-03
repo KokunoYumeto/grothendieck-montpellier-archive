@@ -1,0 +1,3 @@
+In P11 the first cancellation meets the S. I read the fork as a crossed closing parenthesis beside the S, matching the clearer correction in the parallel expression. The alternative would introduce another base X.
+P17 has the crossed t of Hot beside an unusually tall O. I preserved the mixed case and noted the expected spelling separately.
+The slanted marginal text shares its call sign with the asterisk on the line ending tantôt. I kept the editorial repetition of that call sign at the start of the note. The two low circles and the last question are clearer than the abbreviation on its first line.

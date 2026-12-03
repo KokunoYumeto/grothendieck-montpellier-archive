@@ -1,0 +1,3 @@
+La frappe est à pas fixe. J’ai distingué les accidents du support des signes frappés par leur intensité, leur place et l’espace occupé. Cette distinction porte uniquement sur les trois lieux signalés.
+Le trait sur « de » peut être accidentel ou marquer une suppression. Son trajet continu à travers les deux lettres fait conserver la suppression malgré la rupture syntaxique. Les graphies « carricature », « domaine », « distingué » et « tater » restent celles de la feuille.
+X01 vérifie la fin de « distingué » et X02 la ligne « créatrices » entre deux bandes. Ces contrôles confirment le texte et ne donnent donc pas de ligne supplémentaire.

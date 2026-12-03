@@ -1,0 +1,2 @@
+The single lettered readings include doubt macros. I used mine for a resolved part of such a reading and open where a visible form remained undecidable. I kept the supplied struck reading at P08 because the baseline and cancellation merge. The extra stroke at P14 cannot be isolated as an accent.
+The numbered choices near the top extend beyond the group pictures. I compared that portion on page.jpg. For the whole run I use the explicit instruction to run series_checkpoint.py with finish.py as the end-of-run exception to the timed checkpoint rule.

@@ -1,0 +1,4 @@
+P24. The locator describes an omitted note, but the base already has one in the correct place. I resolved the relation in that single diagram instead of adding a duplicate.
+P19. The first cut spanned 710 scan pixels, just over the 700 target. The allowance was spent on adjoining parts and the more crowded indices. I retained the full saved image alongside G03 rather than taking an additional unpermitted cut.
+P19. For the short solid vertical below the separate i I used \vert in the existing stack. Dots would change the visible stroke, and a superscript would lose its location above the connector.
+Timing. The feedback paragraph names both finishing scripts, whereas the checkpoint rule forbids an early checkpoint. The checkpoint script always saves a ZIP. I applied the 45-minute condition to that command and left the final verification unconditional.

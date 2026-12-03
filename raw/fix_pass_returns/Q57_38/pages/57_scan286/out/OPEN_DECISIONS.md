@@ -1,0 +1,4 @@
+The generic margin questions gave no locations. I first grouped the oblique note as P19 and read the isolated d'où at P22. The readings associate the loop before N.B. with P19, the right bracketed note with P21, the slanted text with P22, and d'où with P14. I followed those locations and named shared cuts. The allowance was spent, so the loop is open on G01, without its own enlargement of that detail.
+In P06 the older letter may be recoverable under the later one. I used the supplied replacement notation for the two layers, without implying a separate pen stroke of cancellation. The earlier primes remain doubtful.
+At P13 I kept the second closing arc and flagged it. The opening bracket of the long note survives to the bottom because the earlier closing bracket is struck.
+At P10 I shortened the stroke description to meet the word limit after consulting the readings. Its original reading stands in seen.tsv.

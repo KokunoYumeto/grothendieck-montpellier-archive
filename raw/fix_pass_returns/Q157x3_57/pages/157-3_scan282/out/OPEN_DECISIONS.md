@@ -1,0 +1,4 @@
+Le repère P19_c01 visait le carré avec les coordonnées de G05 sur G04. J’ai repris le segment sous X01 sur G05 pour la correction du diagramme. X02 vérifie le signe mathématique « = » de la base, lu comme m barré selon la convention de la consigne.
+P21 : texte abandonné ou début de phrase encore actif sous le renvoi. La superposition ne sépare pas les deux états. Je garde la suppression et le doute de la base.
+Pour les pages de cette série, le contrôle des types et des accords internes sert à la lecture seule, sans preuve de l’énoncé. CHECK_EVENTS reste à none en l’absence de vérification de fond.
+La consigne de clôture demande un checkpoint avec finish.py et la règle horaire les exclut hors échéance. Je réserve les sauvegardes intermédiaires aux échéances de 45 minutes et la clôture à finish.py.

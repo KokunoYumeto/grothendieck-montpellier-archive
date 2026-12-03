@@ -1,0 +1,4 @@
+P05 plainly has a tall l. I retained égales and flagged the apparent agreement with objets.
+At P14 the two forms occupy the same position. I retained the existing convention for a possible overwritten delta with doubt, without inferring a separate cancellation stroke.
+P17 shares its beginning with the diagonal note. With the allowance spent I used both overlapping groups and the margin close-up. The preceding words and the reading of non remain uncertain. In P24 the short final marks are above the horizontal body text and continue the diagonal reference. I kept the numeral uncertain. The oblique text was also viewed turned at full scale.
+The left brace in P16 follows the existing outer left command. In the shortened G02 heading I retained the existing partial underline where the stroke is visible.

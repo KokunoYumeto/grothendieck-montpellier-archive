@@ -1,0 +1,5 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q45_08, Q45_08_45_055
+P05 has both a hooked shaft and a dark low group at the target. I combine the arrow with the alternatives for the possibly cancelled subscript.
+The leader after the question and the matching oblique loop at the margin could be read as two rhos. Their long shafts and matching layout support reference marks. I separate the two notes by ink weight and angle and preserve the base doubts where the cross-hatching masks the text.
+P12 has an actual pair of parentheses inside the insertion outline. I preserve the supplied figure and insertion together. P27's long line joins the text after G and gathers the quotient, independently of the question title.
+P30 has a prominent doubled upright and foot absent from the other T's. I use blackboard bold for this occurrence, preserving the subscript. X03 checks the singular ending of spécial beside P24. It confirms the base, so it produces a flag only. The plural would be spéciaux.

@@ -1,0 +1,3 @@
+The first two lines lie above G01. I used the two spare cuts P01_c02 and P01_c03 on page.jpg for the opening context and the comparison of localisées. The four names look repetitive, but no additional distinguishing decoration is secure, so I kept the two pairs as written.
+P10 already lies inside an underline. I set just the word in the answer to avoid duplicating that stroke. At P05 the replacement belongs to the same tool span as the deleted letter, so the answer includes both.
+The timing instructions mention a checkpoint beside the final command and also prohibit any checkpoint outside the 45-minute intervals. I follow the explicit timing rule and reserve series_checkpoint.py for elapsed intervals.

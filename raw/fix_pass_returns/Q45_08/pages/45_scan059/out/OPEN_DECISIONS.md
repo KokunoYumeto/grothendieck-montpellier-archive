@@ -1,0 +1,5 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q45_08, Q45_08_45_059
+Both marginal prompts are identical before unsealing. I assigned the upper and sloping notes in visual order. The alternatives identify them in reverse order, so P04 uses P06_c01 and P06 uses P04_c01. Both have their own enlargement, cross-referenced without renaming the logged pictures. G03 supplies the end of the diagonal note.
+The short upper-left note is already in P01's first column. I keep it beside its brace and choose no additional copy at P06. The sloping note stays separate.
+The three spans split the LaTeX wrappers across their boundaries. I use the supplied array and tikz-cd boundaries and change what is inside. In P02 the outline gathers the addition and points after Borel, so I use the insertion macro alone. The first cancelled noun group also has writing above it.
+The two fine lines under the last equivalence could stand for a repeated map. I retain the lines. The alternative heading has no corresponding ink below them.

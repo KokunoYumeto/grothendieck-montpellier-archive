@@ -1,0 +1,1 @@
+P17. The single cut covered 785 scan pixels and scaled them to 700. The rule for long lines favours splitting, but the allowance was exhausted and struck writing gets one look. Used the saved cut at full size with G03 and kept the unresolved word open.

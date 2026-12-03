@@ -1,0 +1,3 @@
+P07. L’initiale reprise et une lettre rayée isolée donneraient deux transcriptions différentes. Les traits occupent la même place, sans barre indépendante. On a donc conservé un seul h.
+P17. Le groupe pr et les signes voisins sont obliques et proches de la ligne de α. Leur rôle pourrait être un renvoi à la projection. On garde la place du groupe dans le texte de départ, sans en faire des indices de f.
+P23. La note monte de la marge au β_X du corps du texte. La reproduire séparément avec ce repère rend les deux passages lisibles. La jonction ne permet pas de certifier les deux points. Le petit trait avant X se lit i par le sens de l’inversion. Le renvoi à 143 reste sans parenthèse fermante visible.

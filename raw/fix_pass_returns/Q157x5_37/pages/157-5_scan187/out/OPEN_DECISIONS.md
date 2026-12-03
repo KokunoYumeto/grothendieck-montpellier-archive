@@ -1,0 +1,3 @@
+I kept a possible superscript i beside the prime in P04. Both marks are high, unlike the lower i of the explicit indexing groups. The left delimiter starts outside the replacement and was retained there.
+For P07 I represented the underlying figure before its replacement, since the old and new shapes occupy the same space. P10's final French letters were read on G02, while the close-up resolves the formula immediately before them.
+In P12 the unhooked line between two categories has a slightly thickened end and the syntax calls for an arrow. P13 instead has a pronounced left hook and no separate right barb. I retained the hooked form already given for P13.

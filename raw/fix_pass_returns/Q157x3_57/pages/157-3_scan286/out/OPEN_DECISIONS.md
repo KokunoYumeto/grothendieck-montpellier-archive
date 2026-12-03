@@ -1,0 +1,5 @@
+P02 : l’extrémité haute à droite peut appartenir à un état abandonné des flèches. La pointe reste distincte au-dessus de la hampe repassée. Je conserve les deux sens tels que dessinés. Les trois surcharges ne permettent pas d’isoler les anciennes primes.
+P05 et X02 : le signe de la base a été vérifié séparément en G05. L’écriture correspond à celle de la catégorie totale, contrairement au I de la ligne du diagramme. Je le signale sans correction. X02 désigne ce contrôle sans ligne de changement.
+P12 : j’ai raccourci la description visuelle après saisie sans modifier la lecture. La différence de hauteur délimite l’ajout avant le premier X.
+P18 : malgré le libellé automatique, la note figure déjà dans la base. J’ai lu la prise de vue dans son orientation originale puis inclinée à taille conservée pour suivre les lignes. Les deux mots au croisement restent illisibles.
+P12_c01 : la boîte de 710 pixels du scan donne 700 pixels enregistrés, soit environ 0,99 fois la source. Le mot barré et les deux hauteurs d’écriture ont été examinés à la taille intégrale de cette image et sur G05 et G06. La limite des prises ayant été atteinte, je n’ai pas refait cette coupe.

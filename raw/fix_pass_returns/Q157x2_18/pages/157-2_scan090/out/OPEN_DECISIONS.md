@@ -1,0 +1,3 @@
+P05 exceeds a single enlarged box. Two adjoining cuts cover the single inspection of the cancellation, including the two ends of the enclosing line. A first guess of par valeurs gives way to pas seulement on comparison with the flat middle strokes. The covered words retain the supplied doubts.
+P08 reaches the lower paper edge. I kept the interlinear placement of diagramme through S and read type de as standing because the apparent cross does not extend through de.
+G01 begins below the first display. The overview and the first contextual cut show its position and direction. The sequence des ces across the first break of G01 remains as supplied. The last turn in des resembles the ending of des before objets farther down the same picture.

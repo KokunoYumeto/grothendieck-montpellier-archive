@@ -1,0 +1,3 @@
+The diagram row starts after the environment opening and stops before its final empty cell. I kept the supplied cell boundaries and placed the lower category between the two upper ones.
+The prose instance of the dashed arrow label was a candidate for a second correction. X02_c01 confirms the loop seen in the diagram, so I retained P06 unchanged. The second extra row uses the already enlarged P07 for the displaced opening of the parenthesis.
+The mark after le is the same abbreviation as on scan 89 after de. Both lower strokes dip on the left and run farther than the upper bars. In the diagram the two strokes between the Greek letters are short, straight and nearly aligned.

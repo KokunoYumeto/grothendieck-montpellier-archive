@@ -1,0 +1,4 @@
+The cues and proposed spans overlap at P08/P10, P23/P24 and P41/P42. I assigned the replacement before Gamma to P08, the material following Gamma to P10, the underlined words to P23, the arrow alone to P24 and one diagonal paragraph to each margin row. This preserves their locations without duplication.
+In P20 the lower numeral looks like 1 where the definition would suggest 0, or no further twist on G_1. I retained both visible levels and flagged the difficulty.
+At P38 and P39 the same dark raised hook survives above an independent low stroke. Omitting it would silently resolve a possible correction. Both formulae show it with a doubt mark. H has uprights protruding above the crosspiece in P26 and at the end of P40. I took the rather high join in the definition of ad in the same sense.
+The ordinary point in the last margin identity is low. I have not inferred a particular product law from it.

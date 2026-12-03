@@ -1,0 +1,3 @@
+P08. The older stroke under Ob need not be a deliberate cancellation. Represented the apparent replacement by the existing deletion convention, keeping the uncertain prime.
+P09 and P20. Compared the isolated primes in P09_c01, P17_c01 and X01_c01 with the bare U at right in P09 and the two continuous cups of P20. Preserved both apparent slips. In P20 the two joined cups resemble the W used for the class, though the writing here is narrower.
+P11 and P12. Both lines thicken at the target. Used arrows as for P08 and 138 P25. The two functor types run in opposite directions between the same categories.

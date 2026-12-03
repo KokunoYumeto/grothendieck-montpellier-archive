@@ -1,0 +1,4 @@
+P05. La première description comptait treize mots. Après ouverture des lectures, j’ai condensé « prime above 01 » en « primed 01 » pour tenir dans les douze mots. La lecture initiale reste intacte.
+P08. Le cadrage sur le point plein a d’abord donné le 0 du bas. La vue voisine P07_c01 contient en entier le signe demandé, au-dessus de la rature. Une seconde coupe P08 ayant été refusée, je retiens le 1 de cette vue et laisse le 0 au point plein.
+P14. Une rature sur la flèche et une étiquette barrée ne disent pas la même chose. Le trait est traversé de bout en bout. Je reproduis la rature sur le segment par un tracé TikZ entre les deux sommets, car la commande de suppression ne porte que sur du texte.
+P15. Le second trait parallèle au côté gauche du triangle appartient au dessin de Δ. Je conserve la notation du texte, sans imposer un alphabet distinct.

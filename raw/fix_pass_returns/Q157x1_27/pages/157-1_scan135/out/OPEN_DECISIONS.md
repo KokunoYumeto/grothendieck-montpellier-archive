@@ -1,0 +1,2 @@
+Au centre du premier hexagone, le croisement des trois flèches peut simuler une rature. Je garde X car ses deux bras inférieurs ressortent et aucun trait ne se poursuit hors des flèches. La boucle de gauche devant 01 demeure ambiguë. L’indice inférieur 0,2 porte une petite virgule sous le niveau des deux chiffres, contrairement au 1 droit de 012 dans le dessin suivant.
+Le long trait qui descend à gauche du dernier diagramme sépare deux dessins. Il ne barre aucun de leurs sommets.
