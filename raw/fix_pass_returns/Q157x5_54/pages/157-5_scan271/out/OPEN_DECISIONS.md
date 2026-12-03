@@ -1,0 +1,3 @@
+The reference words put P04 before déduite. My visual reading includes the whole retraced word, already standing just outside that slot. I therefore leave the putative extra word empty.
+The label before les belongs to the end of P11 and the label next to the new a to P13. The numbered crops caught the adjacent U and the beginning of the inserted line respectively. P13_c01 shows the π and its lower zero independently of the label. The tool refused a further P11 cut at the allowance. I used the shared detail and G02 for the insertion, G02 for the lower label.
+For the cancelled description in P22 the low loop survives under the two-legged sign. I retain doubt over the qualification as a whole. The rewording above it is clear.

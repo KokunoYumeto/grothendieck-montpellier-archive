@@ -1,0 +1,4 @@
+# Décisions de lecture
+Les trois notes annoncées sans localisation précise existent déjà dans le texte fourni. L'ordre retenu est gauche haute, gauche basse, puis droite. Après examen des images entières, une seconde vue à échelle inchangée orientée suivant les lignes obliques a permis de distinguer les deux écritures. Aucun fichier d'image supplémentaire n'a été enregistré.
+P13 : le e final occupe la ligne voisine du W en indice, sans preuve suffisante d'exposant. On garde l'espacement de la première lecture. P14 : après Brown, le groupe se lit d'un seul tenant et atteint le bord. La lecture Anderson reste conjecturale, sans identification externe.
+Pour les deux énoncés de factorisation, la pointe est réduite à un épaississement. La direction est confirmée par les deux décompositions écrites dessous.

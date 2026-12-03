@@ -1,0 +1,4 @@
+The two brackets underneath the summands end in upright hooks. I retained the rule construction of the first transcription, including the paired short strokes above ψ(j). The marginal diagram has only the two arrows out of J. I left its unfinished final words as written.
+For P20 the left overhang of the roof and locally repeated bound support a compressed π. The more separated legs in P16_c01 and P19_c01 explain why k was a possible first reading.
+The x in P07_c01 and the subscript in P17_c01 have an entry stroke above a low loop that leads right. In P18_c01 the oval closes directly against an upright with a short foot. I kept a only at this last, clearly different form and noted the intended object x.
+The upper curve near Il belongs to the insertion leader from prise dans M. It does not cancel Il. P22_c01 resolves the very short right tip below lim.

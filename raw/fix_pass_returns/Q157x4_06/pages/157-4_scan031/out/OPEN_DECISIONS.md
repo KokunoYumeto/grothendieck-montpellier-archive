@@ -1,0 +1,6 @@
+P01. The horizontal over W starts left of its first downstroke, runs across it and stops at its right edge. The smaller zigzags and their own cross-stroke are above that line and extend much farther right. In G04 the corresponding W has clear white space above it. I kept the bar at the top only. Reading the bar on the indexed class explains both the transposition in (b) and the later words “plus faible”.
+P04 and P05. The rule under triple extends under the cancellation. A second segment runs from de through Quillen. I retained the established continuous emphasis in the text. The initial F of the triple is overwritten without a separate crossing line. The transcription marks the old letter by the replacement convention.
+P07. The small dash is isolated. I took it as a pause before the subject of the clause.
+P08. The low mark has a loop with two projecting ends. It might be a crossed punctuation mark or a sign like a star. The isolated relation would have no second operand. I did not supply one.
+P15. No enlargement remained for the short French deletion. The visible dark horizontal and descending stroke do not settle the letters. I kept the original doubt.
+X01. A straight bar above a low double curve between ni and la writes the abbreviation for même. I used the barred roman m of example 09.

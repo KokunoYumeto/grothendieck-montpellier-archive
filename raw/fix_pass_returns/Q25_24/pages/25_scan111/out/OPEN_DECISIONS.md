@@ -1,0 +1,4 @@
+The typescript superposes corrections and uses rows of x's for cancellation. I kept both identifiable letters of an overprint, using the displayed functor to order P10. The x's occupying the empty index slots in the cancelled draft were retained like its other visible filler x's. They are not lowered like the stars in standing formulas.
+At the number omitted from the list, the raised arch and long returning foot are additional to a complete typed 1. I read a handwritten 2 over it. I used the existing deletion convention for the underlying digit.
+I kept the original spelling, including débarasse and intégres. The scan and sheet numbers follow the supplied transcription. The figure in the folder name is the PDF page.
+The instruction to save checkpoints only at 45-minute intervals controls the reference to running a checkpoint together with the final check. No extra checkpoint is due solely because a page or the series ends.

@@ -1,0 +1,4 @@
+M01 covers only part of the oblique note. I located both notes on page.jpg, viewed the cuts at their saved sizes and turned the views for reading. The long diagonal passes across several lines of the second note without cancelling a word.
+The two strokes before si are almost straight, so I kept the drawn equals sign and interpret it as même. The low hook after the second M matches f.
+I checked two possible extra changes. The short low stroke after Z fits the index 1, so the preliminary wide X01 view led to no edit. X02 showed only part of the diagonals. The more local P11 view settled the first head. The second direction is inferred as recorded. The extra row uses the listed diagram ID.
+The task calls for a checkpoint with the closing feedback and also limits periodic checkpoints to 45-minute intervals. I treat the explicitly requested closing checkpoint as separate from those intervals.

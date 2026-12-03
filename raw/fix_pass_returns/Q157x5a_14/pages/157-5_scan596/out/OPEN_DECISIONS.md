@@ -1,0 +1,3 @@
+All four margin prompts name M01 without distinct anchors. Before release I grouped the notes spatially. The lower left note first called P18 corresponds to P20, and the long right note spans the first P19 and P20 crops. I used the released order in answers, citing the actual close-ups. P19_c02 covers the separate upper right deletion. The edge of the scan cuts some diagonal writing and the allowance was exhausted, so obscured wording stays open.
+The initial two bars in P07 may reflect a changed initial. They share a stem with the bowl and do not run through the word, so I left the word doubtful without a separate deletion.
+I kept the two disjoint points after donc open. A colon can introduce the displayed condition and an accented preposition can resume équivaut.

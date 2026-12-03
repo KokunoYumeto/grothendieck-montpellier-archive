@@ -1,0 +1,3 @@
+At X01 the little sign between puisse and être has the stroke order of the abbreviation for même in CS09. I keep a barred m rather than expanding it.
+The request to recheck apparent slips applies also outside the numbered places. I used X02 and X03 for two prospective corrections to French agreement. The closer views confirmed the base in both cases, so these are flags only. They used the tool's extra-row exception beyond the ordinary allowance.
+The source of the first map is X and the subscript of its standing label matches the f on the next line. I left the underlying overwritten strokes open. The line in G03 and the membership test distinguish the unadorned W from the later W with a small low loop.

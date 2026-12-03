@@ -1,0 +1,4 @@
+P03. The final hook starts at the lower vertex. Its far end merely thickens. I rendered the inclusion toward C by inference from I and the reversed edge in II′.
+P04. The small oval at the lower right of Cof on this page and the raised oval after Fib on scan 28 (P07_c04) each close against a descending leg. By contrast, P04_c01 here shows a dark crossed foot with a projecting arm. I kept alpha for the two oval forms and flagged the intended star.
+P07. The dark C encloses lighter TF where the two letters were rewritten. The exterior curved strokes flank both readings. The kinks meet the parenthesis and do not establish another superscript. I preserved the trailing dash.
+P03_c03 and P03_c04 cover the introductory lines missing from the group pictures. I checked those lines as the lead-in to the diagrams.

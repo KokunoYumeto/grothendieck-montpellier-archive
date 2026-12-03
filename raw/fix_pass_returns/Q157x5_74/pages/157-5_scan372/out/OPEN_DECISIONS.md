@@ -1,0 +1,2 @@
+La ligature barrée après « au » est rendue par la commande standard \overline{\mathrm m}, sans développer l'abréviation. Contrairement aux deux barres du signe d'égalité, le trait inférieur commence par un crochet et ondule.
+P13_c01 inclut les deux extrémités du foncteur. Sa largeur de 773 pixels du scan donne un facteur 0,91. La pointe est lisible, le quota ne permet plus de seconde découpe de P13.

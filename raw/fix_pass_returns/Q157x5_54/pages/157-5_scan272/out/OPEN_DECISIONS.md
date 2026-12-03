@@ -1,0 +1,2 @@
+For the membership below x, the open ends point down and the middle stroke descends. I use the existing rotatebox convention with a negative angle, since positive 90 degrees would leave the opening above. The M after dans appears reinforced. The crossed mark before F fits the page's abbreviation tt more closely than the open V of the quantifier in G02.
+P10_c01 covers the marginal chain and was scaled by the tool from 728 to 700 pixels. The arrowheads are distinct on it and page.jpg. No change to the chain is needed.

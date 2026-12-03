@@ -1,0 +1,3 @@
+P13 et P14 — Les lettres ont deux tracés reconnaissables, un pied recourbé et une traverse de f, une boucle de p. Pour éviter d’attribuer deux primes à une seule marque, je conserve la prime sur la lecture finale seule. Le contexte donne l’ordre des reprises.
+P19 — Le second F n’a pas de prime visible. Il peut désigner le groupe transporté sur X′ par abus de notation.
+P22 — L’agrandissement prévu pour la fin de « ess. » tombe sur la ligne suivante. G04 montre le petit t haut. X02 confirme le m barré sur cette autre ligne. X04 confirme le filet sous le quantificateur, sans raison suffisante de changer « tout ».

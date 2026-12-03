@@ -1,0 +1,4 @@
+P12 — Une correction en limite inductive rendrait la comparaison naturelle. P12_c01 sépare deux pointes gauches, dont celle sous lim. Garder les deux et signaler la seconde (CS01, CS13). Le même contrôle à droite de P14 montre une pointe opposée.
+P08 et P10 — Les figures sous les ratures peuvent suggérer d’autres mots ou une flèche. Les traits de suppression ne permettent pas de les isoler. Conserver les doutes de départ dans les passages supprimés.
+P22 — Le bord de la feuille coupe la ligne. La petite boucle ne suffit pas à introduire une variable e. Garder les lectures françaises en suspens.
+Calendrier — La consigne finale mentionne les deux scripts ensemble, mais réserve expressément les points de contrôle aux intervalles de 45 minutes. Exécuter le script de sauvegarde intermédiaire seulement si une échéance tombe pendant le travail, puis terminer avec finish.py.

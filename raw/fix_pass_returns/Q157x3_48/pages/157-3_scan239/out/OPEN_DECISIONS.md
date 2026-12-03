@@ -1,0 +1,1 @@
+At P07 and P08 the horizontal top and short middle arm form F under M. On scan 238 P22 and P23 the residual left stroke is curved and no comparable pair of straight arms remains. At P20 I take the two points as traces of the old abbreviation and the connected ce as the surviving replacement. The two points are distinct from the exit stroke of e.

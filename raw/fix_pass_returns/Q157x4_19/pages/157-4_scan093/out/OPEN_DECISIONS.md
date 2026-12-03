@@ -1,0 +1,4 @@
+P07 — Le petit départ noir pourrait être un guillemet ou l’attaque du a. Aucune place pour un adverbe entre représentations et adaptées. Retenir l’absence d’adverbe sans ajouter de ponctuation.
+P14 — Le mot partie finit à droite, la rature est au début de la ligne suivante. Le gros plan de la fin du mot et le retour visible en G03 ne permettent pas de rétablir avec sûreté la lettre biffée. Maintenir le doute.
+P16 — Un trait sous la proposition et une ligne d’insertion au-dessus se croisent avec le M. Pour respecter les limites des plages du script, répartir le soulignement continu entre P16 et X01. Il ne s’agit pas du seul trait court qui distingue la sous-catégorie.
+P17 — La fin oblique montre encore des lettres après petites. Leur disposition favorise existent. Le chevauchement avec les lignes horizontales empêche de fixer toute la parenthèse.

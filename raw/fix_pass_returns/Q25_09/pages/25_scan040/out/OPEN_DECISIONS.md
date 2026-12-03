@@ -1,0 +1,4 @@
+P02. The typebar impressions each occupy one cell. I retained both letters in an overtype with the order inferred from the second sorites in G02.
+P06. Normal and conormal projectivizations are different here. The mark is present but too faint to decide whether it is intended or a remnant. The normal reading comes first as on scans 38 and 39, where no separate cup appears above the normal letter.
+P08. The grouped comparison omitted the outer cancellation. The base already encloses the entire block from Pour vérifi through the final Z, matching the crossed outline. I kept it and flagged the two visible index slips, including the exponent on X01_c01.
+Timing. The feedback instruction mentions running the checkpoint command at the end, while the checkpoint rule expressly excludes all times except 45-minute intervals. Less than one interval elapsed. I apply the interval restriction and use the final archive for the completed work.

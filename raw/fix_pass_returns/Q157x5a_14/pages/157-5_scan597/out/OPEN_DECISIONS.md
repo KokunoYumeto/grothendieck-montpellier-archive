@@ -1,0 +1,4 @@
+P01's first independent reading located the prominent 6. The revealed span is the separate dot left of Reste. I retained the dot and left the existing page number alone.
+P06, P12 and P18 show an older vertical or slant through reinforced bars with darkened terminal ones. The common change is from testing a nonzero class to testing equality to one. I recorded the old strokes as doubtful deletions and kept the two heavier bars as the final equality.
+At P09 the first cut on G02 used coordinates from G01. The second cut locates the actual insertion. The long cancellations in P13, P22 and P27 are read together with G02 and G03 for their extent. Where the strokes obliterate the words I preserved the supplied doubts.
+P22 could use A as a generic ring without introducing it locally. I retained both A's and flagged the change of notation.

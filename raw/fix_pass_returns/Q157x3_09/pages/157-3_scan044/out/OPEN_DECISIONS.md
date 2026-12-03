@@ -1,0 +1,3 @@
+P05 — Le texte monte dans la marge. Une rotation d’affichage de 90° du même agrandissement, sans réduction, permet de suivre les lignes. Le signe de même est transcrit par une lettre m surmontée d’une barre.
+P07 et P12 — Les deux X ont des marques hautes dans le triangle. La ligne sur les fibres passe à X et Y. Je conserve les deux notations locales plutôt que d’uniformiser les sommets.
+Après la proposition 1, X01_c01 vérifie la possibilité d’un signe près du second f qui donnerait un sens non tautologique au critère. Seule sa traverse ressort. Aucune correction supplémentaire n’est justifiée.

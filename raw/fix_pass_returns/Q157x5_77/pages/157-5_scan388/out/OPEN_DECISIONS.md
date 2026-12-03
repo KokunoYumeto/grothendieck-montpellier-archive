@@ -1,0 +1,1 @@
+La barre peut annuler administrativement toute la colonne de droite. Pour transcrire son étendue matérielle, je marque les trois lignes imprimées traversées, en laissant « à M » au-dessous de son extrémité et le texte de date de part et d’autre de son passage dans le blanc. Le point est détaché du trait. À gauche, la diagonale traverse le bloc depuis Référence jusqu’à NATIONALE.

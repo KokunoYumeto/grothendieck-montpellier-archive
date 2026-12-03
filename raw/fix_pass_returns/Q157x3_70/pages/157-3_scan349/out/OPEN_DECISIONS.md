@@ -1,0 +1,3 @@
+The position of P05 within the diagram only became clear after release of the text. The initial view described the empty vertex. The closed sign to its left is the label decided in the answer. Likewise P09 retains the given diagram layout for the four visible arrows.
+P14 and X02_c01 show distinct letters. I retained F and V and flagged the switch. X02 was the check of this possible extra correction and yielded no extra edit. The first heading has a retraced initial. It remains doubtful in its existing underline.
+The curved mark at P16 is continuous with the insertion line. No parenthesis is supplied. At X01 the pen dips then rises under a level bar, giving the abbreviation for même.

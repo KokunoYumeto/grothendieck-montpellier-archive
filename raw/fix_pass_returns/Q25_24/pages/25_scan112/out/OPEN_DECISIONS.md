@@ -1,0 +1,3 @@
+The sloping stroke on the u of P01 completes ψ, as on 111 G06. Neither place has a row of cancellation x's. In contrast the U at X02 covers another letter with its own closed bowl, matching the d immediately following it. I show d as replaced and leave U without an underline.
+The surviving x's at P08 and P11 mark the extent of the cancellation. I transcribed the legible underlying words within the existing xout groups. I left the typed replacement above P11 in its own insertion.
+I used the standard LaTeX accent \^ on c for the second circumflex. I kept the visible sedtion and the cropped line ending vrai without supplying another letter.

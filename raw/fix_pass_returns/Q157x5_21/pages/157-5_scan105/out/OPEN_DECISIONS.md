@@ -1,0 +1,2 @@
+P08. The T and C overlap without a separate cancellation stroke. I retained both stages using the replacement convention. Their order follows the left closure assertion. P10 has a low right stroke ending on the insertion line. I read g. for gauche in light of that same assertion.
+The instruction to run the checkpoint script at the end conflicts with the explicit 45-minute-only schedule. I reserve checkpoints for elapsed intervals and use finish.py for the final archive.

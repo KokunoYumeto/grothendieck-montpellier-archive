@@ -1,0 +1,4 @@
+P23. A cancellation of the old parenthesis and a mathematical overtype are both possible. The later closing arc supports cancellation. I kept the doubtful overtype because the strokes do not identify an independent sign.
+P29–30. The edge cuts the lines after f(R) and points. I kept the doubtful tail and parameter without supplying the comparison from the cancelled version.
+P36. Comparing the loops with a struck word, there is no letter body between the two versions of the underline. I kept the existing underline and removed the duplicate illegible item.
+The first extra close-up confirms a repeated cancellation, extending the formula line. A second attempted check of the bound landed in blank margin. Neither it nor the cut lower edge of G02 warrants changing the bound. Both were accepted as extra cuts after the ordinary allowance. I used the supplied extra-row rule only for the clear omission.

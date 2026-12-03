@@ -1,0 +1,1 @@
+P14 est un lieu concordant. Le r de gauche est dessiné avec le même départ et le même bras que celui de droite (P14_c01), contrairement au paquet noir en P15. Conservation de la lettre et signalement, sans correction de la définition. Pour P19 la longue rature se poursuit à droite du détail. Le groupe G04 donne sa fin, le détail porte sur les conditions réécrites.

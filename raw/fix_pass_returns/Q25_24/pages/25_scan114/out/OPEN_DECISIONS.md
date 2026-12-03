@@ -1,0 +1,3 @@
+The strokes in P16 and P21 superpose s and x. I recorded both and used the unambiguous neighbouring fibre formulas to infer their order. P12_c01 has blank paper where an intersection sign would normally go. P24_c01 shows an unmistakable T in the prose after the displayed Z.
+P11 includes the closing brace of the existing cancellation and the standing ending. Its replacement closes that same group. At P15 the tiny overlapping last type is unclear, so the existing cancellation and doubt remain.
+At P31 I retained the separate slanted separator between que and son as a handwritten stroke. The curve beneath tel and the right upturn beyond D are the ends of the insertion line. The two small dark groups bordering soit are distinct from that line.

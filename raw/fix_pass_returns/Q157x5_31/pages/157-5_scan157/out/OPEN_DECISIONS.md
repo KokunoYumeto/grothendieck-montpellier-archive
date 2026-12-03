@@ -1,0 +1,5 @@
+The same tag (4.3.6.3) occurs on 156 and 157. I retained the visible numeral on both, because the second passage compares definitions. The prime stands beside Filt in each primed expression.
+At P01 the closed eye without the two freely crossing strokes is a. It matches the low letter on 156, while the x's in the family and on G02 open on the right. I kept the conflict visible. The first inclusion on G02 touches M but the curve is discernible in P06_c01.
+The P15 leader reaches the end of the line. The inserted abbreviation and the next word could be continuous or a false start. I have kept the visible line-end dash and separate doubts. P16 is a literal brace, escaped in LaTeX.
+The two halves of bon gré, mal gré have differently extended g loops. The first closes locally below the line and the second sweeps left. Both return to an r and a raised accent. I used the two word boundaries for P19 and the intervening unlisted word.
+The power example is checked for positive π₀ and infinite c. No conclusion about absent assumptions elsewhere in the notebook is drawn.

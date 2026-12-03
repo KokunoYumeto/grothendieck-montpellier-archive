@@ -1,0 +1,2 @@
+Les agrandissements de contrôle X01 à X03 portent sur les difficultés du raisonnement restées après lecture (numérotation identique, liaison de l'assertion et dernier indice). Les marques sont confirmées, donc aucune correction supplémentaire. La consigne de revoir les incohérences a primé sur le plafond pour ces contrôles.
+P07 commence après la commande de soulignement et finit après la fermeture de l'environnement. Seul le fragment correspondant figure dans answers.tsv, l'observation décrit toute l'égalité.

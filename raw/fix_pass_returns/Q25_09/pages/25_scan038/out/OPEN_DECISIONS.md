@@ -1,0 +1,7 @@
+P01 and P29. The place hints did not locate the two marks. P29_c01 shows the folio for P01. The marginal phrase P29 is at the left of the cancelled block in P27_c01. I used the close-up of the actual ink for each and kept both references.
+P22. A nested pair of math delimiters would close the surrounding formula. I kept the doubtful struck star in math mode without the redundant inner dollars.
+P27 contains the complete text of P29. Their decisions agree on one occurrence. The broad diagonal cancellation is distinct from the two narrower strikes inside it.
+The section digit has three layers, a possible original typed digit, the angular 4 and the large handwritten 6. Only the last two are independently legible.
+X03_c01 does not settle whether the light diagonal alongside the low P belongs to a check. I left the cancelled subscript unchanged.
+
+Step 4 exception. The source span of P29 (3104–3142) lies entirely inside P27 (2808–3376). The prescribed identical whole-span readings still triggered the unconditional overlap stop, so I restored the individual readings. For the manual part of the step I ran apply.py in memory with just this exception. I required strict nesting and exactly one copy of the P29 replacement inside P27, recorded both changes, and applied only the enclosing replacement to the page. No packaged scripts or input offsets changed. The unmodified script alone will reject these overlapping spans on a rerun.

@@ -1,0 +1,4 @@
+P13 was anchored at the set difference, which I read before release. The actual addition starts there and wraps round the lemma. P11_c01 shows its upper words, G01 and G02 its continuation. I used those views together and kept doubtful compressed wording.
+P29's locator says the note is absent, but the released text includes it. I treated the note as a single existing span, using the three diagonal views. The short underline begins after non and ends at nuls. Text at the intersection with the diagram is left doubtful.
+At X02 I tested whether the right operand was B or A. Both have the same pointed top and crossbar in X02_c01. The intervening short backslash is visible (CS14). No extra replacement is warranted. The flag uses the close-up id since this formula has no listed id.
+As on 595 I used $\overline{\mathrm m}$ for the abbreviation of même.

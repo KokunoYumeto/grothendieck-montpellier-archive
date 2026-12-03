@@ -1,0 +1,1 @@
+P01 ends at the black edge. The detached arch repeats the top of the earlier E, and there is a separate comma below it. I left the last parenthesis absent as on the image. The mathematical note supplies the balanced expression for comparison. P14 uses a double stroke as a word divider. I keep both bars, distinct from the single short stroke following zero on the line with Ω.

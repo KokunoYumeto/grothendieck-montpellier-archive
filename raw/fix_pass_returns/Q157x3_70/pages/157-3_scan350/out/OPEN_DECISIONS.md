@@ -1,0 +1,3 @@
+The first node of W looks like a with a short exit. A second a would duplicate its neighbor. The earlier square and the present fork favor o, with the alternative retained because the exit is real.
+P15 contains an abandoned narrow column beside the square. The jagged deletion crosses its vertical connector as well as the two letters. It does not touch p. The connector belongs only to the abandoned column.
+In the last relation the ink is thicker on β. I see no separate legible earlier character, so represent the retracing by the single letter. The prose mentions V′ where the displayed initial map has target V′₀. The construction is introduced as a first step, so the two targets may refer to different stages.

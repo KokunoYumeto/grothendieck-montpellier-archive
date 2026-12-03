@@ -1,0 +1,2 @@
+The allowance covered the two clusters of indices in (**) but left no further crop for the old V on the arrow. The small stroke could belong to the retracing or be a prime. I retained the doubt on G01. The strike through the word before membre leaves a dotted i below the raised replacement. I kept the first text's doubtful deletion as instructed.
+The time rule expressly excludes a checkpoint before 45 minutes. I follow that rule for intermediate ZIPs and use finish.py for the final archive.

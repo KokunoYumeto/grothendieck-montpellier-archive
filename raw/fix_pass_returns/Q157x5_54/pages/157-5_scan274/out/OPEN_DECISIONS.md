@@ -1,0 +1,3 @@
+The visual note for P01 covered the last word before the parenthesis. The slot also takes the preceding word, visible at left in P01_c01. I have given both in the answer.
+P11 identifies the first inclusion in the negative sentence, which is distinct from the positive assertion by the second inclusion P14. P09_c01 confirms the negation and P11_c01 the direction. The flag concerns the claim about inheritance if read as a mathematical denial. It may instead express a worry about a particular proof. The manuscript retains both passages.
+I use 274.density as the refined statement for the negative inference. The argument relies on the full subcategory and restricted Hom criterion on 272, independently of the proposed enlargement of arbitrary families.

@@ -1,0 +1,4 @@
+I kept the capital I in P12 and P16. One could supply J at all three occurrences to match the name of the total category. Its curved foot in the diagram and in the bound on G03 differs from the three flat feet. The repeated notation could be an implicit name for the fibres, so I record it without silently relabelling them.
+The vertical φ in P10 has a tiny terminal kick and the displayed functor immediately above supplies its direction. I used the ordinary downward arrow. The symbol between S and M has a distinct hook but no sharp tip, and remains open.
+The first line of the marginal note and the following abbreviation are cramped. I kept the alternatives, including a possible ou, without asserting precisely which additional hypothesis suffices.
+The step-two P19 placeholder recorded the obscured central patch. Its strokes do not isolate a further word, so I retained the supplied doubts and did not count another token.

@@ -1,0 +1,3 @@
+Les deux marques de P09 et P11 sont traitées ensemble parce que la forme et l'emploi coïncident. Une prime repassée ou annulée reste possible. Le zigzag ne suffit pas à imposer un nouveau symbole.
+P04 emploie \overset{\approx}{\leftarrow} pour placer les deux vagues au-dessus du trait. Dans P16 la rature d'ensemble appartient au contexte extérieur, les ratures internes sont conservées séparément.
+Les deux lignes de marge ne sont pas repérées individuellement par le tableau. P21 est la note oblique de gauche, P22 la glose sous le dernier terme du supremum. Les deux chiffres isolés proposés à la suite de P21 ne se détachent pas des zigzags de la rature.

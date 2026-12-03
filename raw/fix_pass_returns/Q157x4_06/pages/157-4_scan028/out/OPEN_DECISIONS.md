@@ -1,0 +1,4 @@
+P07. The left raised mark has an angular, dark lower projection like the star in square I. The right one has a clear oval and leg like the label of the lower left arrow in II. I kept that alpha and flagged the expected star.
+P11. The two horizontal feet touch their stems. Neither a script Q nor a D explains the two lobes as well as phi. The first character could be cursive and underlined.
+P15. The rule stops short of the parenthesis and does not pass through the initial word. I left “les” standing and recorded the incomplete older phrase under the rule with doubts. The raised replacement is cramped.
+P17. The connecting mark at the end of the sloping equations is less clear than the brace in the main text. I retained the supplied doubt. The compact last line favours the existing wording over my initial expansion.
