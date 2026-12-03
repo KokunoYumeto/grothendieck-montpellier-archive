@@ -1,0 +1,1 @@
+P06 and P12 both show an angular A and a squared E sharing strokes. At P06 the source index and the corresponding target index identify E as the surviving letter. At P12 the crossed triangle matches the argument A on the left. I represented the replaced forms inside the indices and arguments, keeping the less distinct earlier index doubtful.

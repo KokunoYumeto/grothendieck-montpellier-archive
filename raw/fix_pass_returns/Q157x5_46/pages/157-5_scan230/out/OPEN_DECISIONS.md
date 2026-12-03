@@ -1,0 +1,2 @@
+P01. The lowered symbol has both a loop and a deeper upright. The alternative was a single ambiguous digit. I transcribed the zero overwritten by one, with their order determined by the later distinction between the two bounds.
+P03. The final numeral also has overlapping strokes, but its return resembles the preceding 2 and no independent earlier numeral can be isolated. The alternatives remain in the text.

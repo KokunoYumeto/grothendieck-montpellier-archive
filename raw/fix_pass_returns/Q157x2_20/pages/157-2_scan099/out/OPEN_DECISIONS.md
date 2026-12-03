@@ -1,0 +1,3 @@
+Three marginal notes occupy different heights. The generated margin pictures omit some of their text. The cross-reference was read on G01, the short fibration hypothesis on M01, and the long lower note on its two close-ups and G05. I also turned these saved views to the writing angle at unchanged scale to distinguish their strokes from the main text.
+P27 and P29 can assign the same cancelled word twice. The heading line has a gap before Soit. The single cancellation at the beginning of the next line continues the cancelled une from the preceding right edge, so it is recorded only in P29.
+The prime of the pullback map could be hidden by the insertion leader. X01_c01 shows its separate stroke above the leader and the two colon dots below. The agreed reading of P30 stands.

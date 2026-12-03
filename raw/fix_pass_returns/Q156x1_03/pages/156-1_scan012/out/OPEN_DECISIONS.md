@@ -1,0 +1,3 @@
+The bar and shallow m in P03 and P15 are transcribed with the standard LaTeX \overline{\mathrm m}. P18 adds the visible b and contracted ending. The horizontal over the m is part of the abbreviation.
+In P02 the tilde sits right of the stem of the indexed I. Its displacement does not distinguish an additional accent or a different indexed object. The crowded L in the preceding case remains readable, but the earlier strokes beneath it do not identify a separate character.
+The packet asks both for a final call that runs the checkpoint script and for checkpoints only at 45-minute intervals. At finishing time the checkpoint script will be invoked with its own time gate.

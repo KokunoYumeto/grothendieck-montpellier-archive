@@ -1,0 +1,3 @@
+The oblique note is the same block in both margin rows. I read it once at P24, turning the existing close-up at its saved scale. The isolated numeral is the folio.
+The ruled paper passes through the possible crossbars of P07. The angular script category name remains open. In P10, P12, P14 and P18 a second upright distinguishes a generator from the plain C written below F. At P10 and P18 a hooked j can be followed; at P12 and P14 the comparable positions are occupied by spots.
+At P19 I retained the small unread mark by the first C. The upper and lower braces have separate labels. I left the number of dots in the upper label open because of the adjoining heavy strokes.

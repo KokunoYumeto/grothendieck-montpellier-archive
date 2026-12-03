@@ -1,0 +1,2 @@
+The overwritten composite in P29 uses the same two i stems before and after the correction. I marked the displaced stars and the canceled equality at their own positions. The doubled stem with a foot in the unit is rendered by the standard blackboard-bold numeral.
+The low stars in both G04 prose references checked in X01_c01 and X02_c01 agree with the base text. The slanting bars beneath the two order signs are part of the relation.

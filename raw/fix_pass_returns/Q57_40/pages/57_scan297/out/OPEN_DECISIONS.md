@@ -1,0 +1,4 @@
+P01–P03. The picture for the first two places contains both the large diagram and the circled product. The crossed label and tangent subscripts were enlarged under P02; the circled product was enlarged under P03. The answers name the relevant close-ups alongside the group picture.
+P01 and P08. The high angular sign on B and on the X-Pic has a long left upright and shorter right serif. The low sign on the tangent subscript is too compressed to settle. The high Y-Pic signs also differ: the lower diagram has an additional transverse stroke.
+P03. The word before the small à and t_B appears to have an internal descender. The phrase corresponding to the projected-away factor fits, but the complete word is left open.
+P07. Two undulating shafts have opposite heads. Inside the existing tikz-cd, a rotated standard LaTeX right squiggle renders the upper left-pointing one.

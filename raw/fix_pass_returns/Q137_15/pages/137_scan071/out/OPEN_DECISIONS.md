@@ -1,0 +1,1 @@
+P19 is written at right angles to the body. The three overlapping close-ups and G04 were also read after a quarter-turn at their saved pixel dimensions. The long leader at the end of the body is already represented by the figure command.

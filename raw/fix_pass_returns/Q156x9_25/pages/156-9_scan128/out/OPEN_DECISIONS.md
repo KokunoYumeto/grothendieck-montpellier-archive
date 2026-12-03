@@ -1,0 +1,3 @@
+P13. The upper touch has a curved accent shape, as before l'intuition on this page. The lower touch is comparable with the tiny a of a des forts relents. The heading was therefore read as « choses à regarder ».
+P14–P16. A single alphabetic enumerate label prints a), b) and c) once apiece. The first list line passes beneath the left margin's morphismes. The word and its underline stay in that note, where they complete les morphismes d'ateliers.
+P18. The end of relation crosses the upright of list label b). Its lower strokes cannot all be assigned independently. The note preserves the doubt at that word.

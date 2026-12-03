@@ -1,0 +1,2 @@
+P11. A finished weak sign would require a distinct bar parallel to its lower limb. At the second and fourth vertices in particular, fine strokes project in the opposite direction and meet a vertex on the other side. I transcribed the thick, alternating chevrons as the replacements and kept the readings of the earlier forms open.
+P25. The first word has a low bowl at the left foot of the tall stem, as in his d. The last group separates qu', a flat on and a little a. The middle compression can look like seul in isolation. I read the continuous phrase de sorte qu'on a.

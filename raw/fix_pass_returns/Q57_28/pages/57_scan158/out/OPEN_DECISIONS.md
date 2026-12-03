@@ -1,0 +1,4 @@
+The left-hand group labelled A₁ and the slanting note ending in A′ occupy different positions. The upper right note asks “inutile ?”. The words directly below i form its continuation “soit défini”, so they appear once, at P07; a separate “sens ordinaire” would duplicate those strokes.
+The heavy E in the first two isomorphisms covers a previous target. The first retains the visible end of a pushforward expression; the second retains the base's doubtful old argument. The isolated stroke at P22 is certain, its function is open.
+The shaft from X has a small head in both versions of j. In P17 a loop-headed letter has an almost straight descender; at P28 its tip curves farther left. Both can denote the projection q, but g remains possible at the latter occurrence. The pullback j instead has its loop at the foot.
+The X01 edit and P28 together give the underbrace its extent from hom. through un isom. P11's flag depends on the dimension convention for projective space.

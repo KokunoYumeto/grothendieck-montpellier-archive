@@ -1,0 +1,3 @@
+The small mark on the second summand of J retains a circular outline with a stronger low upright over it. I recorded 0 replaced by 1. The doubled strokes in the capitals can be retracings of J, so they do not justify introducing an earlier letter.
+At P32 the equality and both indices are in the close-up. The isolated French letter farther to the right is visible on both G03 and G04. I kept its d and flagged the apparent false start of donc.
+The feedback instruction mentions a checkpoint alongside the finisher. The checkpoint rule permits a checkpoint only at 45 minutes of work. The five pages were read before that interval expired. I applied the time rule to checkpoint creation and reserved the last call for feedback and the verified final archive.

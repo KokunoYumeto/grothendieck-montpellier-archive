@@ -1,0 +1,3 @@
+The raised mark on scan 32 (P11_c02) has a compact squared-off lower edge under the transverse stroke. In (29) the lower ends splay apart beneath one crossing, also visible on the two numerators in (30). The doubtful hash in the margin of scan 32 and the stars on this page refer to primitive vectors.
+The crossed group-action clause occurs once, above the pair notation, although one alternative repeats it in P16. P15 carries the clause. The second ruled stroke in the heading starts at the right tip of the v in avec; underlining resumes with the following e.
+The close-up of dont shows the cross of the final t; there is no separate line cancelling that word.

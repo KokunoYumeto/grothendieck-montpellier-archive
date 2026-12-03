@@ -1,0 +1,3 @@
+At P18 the element arrow has no transverse tail. The map in (iii) supplies a clear barred-tail comparison on this page. The only power-set capital here has angular strokes, so the two plausible alphabets are retained.
+At P19 the amended prefix suggests sur-, while the density argument gives injectivity. The stroke order in the prefix stays open. The note about an isomorphism refers to the support lattice of E′.
+P20, P22 and P25 use a horizontal bar over a reduced m for « même ». The page keeps the abbreviation in all three places. At P07 the raised ring is distinct from the shape of the underlying order sign.

@@ -1,0 +1,7 @@
+P02. The supposed word is a TikZ option. The pencil sketch has positions for overlapping ovals and arrows rather than a matrix of objects. The given coordinate units are retained as a way to set the picture.
+P03. The ink says Objet simplicial and visibly gives coface directions. Both are retained and their usual variance is flagged.
+P18 and P25. The stroke at P18 closes a loop in a crossed word. At P25 a continuous leader has a notch and distinct inner strokes remain at both ends of quasi. Their precise delimiter shape stays open.
+P20. The word suffisantes is clear under magnification and stays in the transcription. The flag and check events distinguish the claim about the canonical inverse-limit space from the weaker condition on its projections.
+X01. An extra change from dans la forme to sous la forme was considered. The word starts with a looped ascender on X01_c01, consistent with dans, so the passage is retained.
+Finishing procedure. The general checkpoint rule has a 45-minute cadence. The more specific final-call instruction also requires series_checkpoint.py together with FEEDBACK.md and finish.py. The final-call checkpoint is saved once as directed.
+P27. The command checker reports \Bourb because the reference begins immediately after the TeX line break \\ in reading A. The two backslashes are one line-break command, followed by the printed name Bourb. Reading A is retained without introducing a macro.

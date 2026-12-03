@@ -1,0 +1,2 @@
+The same loop occurs centred between two bars in P06 and P11, and raised over the double angle in P04 and P11. Its placement and the repeated tuple identify these as named relations. The low rings used as numerical indices on scan 27 differ in position.
+P14 has several passes along the arms of an angle, but the ink does not distinguish an abandoned start from a standing angle. The following line has a separate, fully formed inclusion and double angle. The uncertainty is confined to the first mark.

@@ -1,0 +1,1 @@
+P14. The horizontal under L'ens coincides with the baseline. It could cancel a false start or underline it. The page keeps the single low stroke as an underline; adding a second stroke would misrepresent the image. Soit starts the completed sentence.

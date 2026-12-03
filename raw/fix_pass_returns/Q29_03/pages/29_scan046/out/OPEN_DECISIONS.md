@@ -1,0 +1,3 @@
+The diagonal starts on the line about reduction modulo the closed scheme, traverses the discussion and example, and tapers just above the bracket's last line. I retained the collective cancellation of these passages; the opening definition and the separate marginal reminder stand outside it.
+P02 has two almost headless shafts. P04_c01 has a more distinct thickened right tip, and P03_c02 has a clear left head. By contrast the minus in X minus X-zero merely separates the scheme and its closed fibre. Each inter-object shaft was read with its own direction and endpoints.
+P03_c01 has two isolated touches; the following occurrence of à has a connected body and an accent. The colon has been kept in the transcription.

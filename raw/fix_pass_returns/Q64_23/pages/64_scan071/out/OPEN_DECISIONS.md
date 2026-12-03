@@ -1,0 +1,2 @@
+P01. The first struck word may begin with a shallow v or c. The stroke hides the middle letters. Following the rule for struck writing, I kept the original tentative word under the deletion.
+P06. Two identifiable letters occupy one position. I used the packet's replacement convention for the lighter S under X. At P13 and P16 some ink is retraced, but no second complete letter can be identified there.

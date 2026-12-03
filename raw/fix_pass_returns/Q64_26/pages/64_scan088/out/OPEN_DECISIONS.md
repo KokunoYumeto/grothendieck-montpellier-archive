@@ -1,0 +1,3 @@
+P06 and P07. The two superpositions have opposite ink order. The first retains a dark script L across a paler Q. In the paragraph the dark tailed Q covers a pale script L. Deletion macros record the superseded letters while the shared E/S stays once.
+P14. An insertion and a factor transposition were possible. The continuous curve goes under the entire left factor and over the entire right, which are on the same baseline. The final product in (44) confirms the exchange. The reading gives the directed order; the initial order was underlined omega_J, wedge, starred mu-four.
+P06. The visible extra stroke is higher than the minus one and centered over Q. Standard LaTeX overset preserves that position while leaving its identity open.

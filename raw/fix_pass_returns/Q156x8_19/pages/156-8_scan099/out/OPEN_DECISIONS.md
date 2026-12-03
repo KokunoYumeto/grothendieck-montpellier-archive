@@ -1,0 +1,3 @@
+P03 and P12 use the same looped family letter as both occurrences below the union display. The plain member T has a straight crossbar; the final name of the set of figures has a single bowed F with an overhanging top. Neither arrow has a left bar.
+At P19 the extra strokes of the thickened F may be a pen return or an earlier E. The doubt is confined to the capital; the index has the same T crossbar and hooked foot as P14.
+The feedback paragraph lists the checkpoint script in the finishing call, but the checkpoint paragraph allows a checkpoint ZIP only at a 45-minute interval. Since the checkpoint script always creates a ZIP, the finishing call tests the elapsed interval before invoking it. The verified final ZIP supplies all five pages before the first interval expires.

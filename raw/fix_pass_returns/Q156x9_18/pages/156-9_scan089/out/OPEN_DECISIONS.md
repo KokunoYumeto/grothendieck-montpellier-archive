@@ -1,0 +1,4 @@
+The upper and lower margin close-ups were read at their saved scale and then turned in memory to follow the sloping lines. Turning the same pixels adds no field of view. The brace alongside the lower note is retained.
+P06 begins inside the base word. X01 removes its preceding apostrophe and the P06 replacement supplies the remainder, so their combined result reads « se met ».
+The P in the second quantified power set of P16 has a shorter upper arm than the first. Its flat returning bottom distinguishes it from the pointed open lower curve of β in the line below.
+P14 has a separate round point where the heading of scan 88 has a joined vowel before t. I kept both forms open here and the visible i-dot in both readings. At P18 the existential bears both a diagonal negation and an overbar. Both mark the single negation in the argument.

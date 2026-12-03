@@ -1,0 +1,3 @@
+P20 shows an uncrossed inequality immediately before the compatibility sign. Compare P05, where the revised marks actually overlap. The P20 transcription keeps the adjacent relations and the flag records the mathematical problem.
+P31 has a closed ring at the sentence boundary. It is set with \mathord{\circ} to reproduce the outline. Its position serves as a stop. The much smaller marks at the diagram chevrons are raised, with visible looped strokes.
+At P26 the descender from « qui » in the line above meets a low stroke in « en retour ». The detached upright after the word is retained as a possible exclamation. In P36 the last tick may complete the i or supply punctuation.

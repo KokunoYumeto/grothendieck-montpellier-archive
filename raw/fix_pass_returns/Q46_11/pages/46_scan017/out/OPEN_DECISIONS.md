@@ -1,0 +1,2 @@
+P17 and P20. A curved sign at the left of noté also lies on the diagonal line in the margin. Turning the saved marginal picture at its native scale places it directly after U and the inclusion sign. It is the G of the margin, so it appears only there.
+P19. The slash marks cross the full proposition. The smaller cancellations and the raised surjectif belong inside that deletion. The hook under surjectif leads down into the line, so I have represented it as an insertion without added parentheses.

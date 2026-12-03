@@ -1,0 +1,2 @@
+P77. The location supplied is the lower-left margin, where the independent inspection found 129. The text span belongs to the faint note above the first letterhead. P77_c02 locates that note. Its central X is clear, and the weaker last impression allows X or V. The page uses this reading and keeps 129 as the archive number. The first observation remains in seen.tsv.
+P15. P15_c01 landed on the neighbouring typed paragraph in the sideways image. P15_c02 contains the word and its three following dots. The second crop grounds the decision.

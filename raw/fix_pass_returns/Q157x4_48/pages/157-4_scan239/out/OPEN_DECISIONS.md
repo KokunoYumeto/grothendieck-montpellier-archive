@@ -1,0 +1,2 @@
+P17. The source mark looks like a short crossbar with a small prong. Both the barred arrow and a tailed arrow are retained. The hatching hides part of the overwritten first summand.
+P19. The angular capital has a separate round C beneath it. The diagram records the visible replacement. The section digit could be a question mark or a crossed 7; its dot has no parallel in the clearer reference (8.6.1).

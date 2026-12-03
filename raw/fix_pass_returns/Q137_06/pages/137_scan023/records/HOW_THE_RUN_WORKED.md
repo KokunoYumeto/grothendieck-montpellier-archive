@@ -2,7 +2,7 @@
 
 Model and effort: GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q137_06_137_023
 
-Page: cote 137, scan 23. Written by tools/done.py from out/progress.log, 2026-12-03 14:22:13 UTC.
+Page: cote 137, scan 23. Written by tools/done.py from out/progress.log, 2026-12-03 14:50:21 UTC.
 
 ## Pictures
 
@@ -21,8 +21,8 @@ Page: cote 137, scan 23. Written by tools/done.py from out/progress.log, 2026-12
 | by choice | places |
 |---|---|
 | a letter | 19 |
-| mine | 16 |
-| open | 12 |
+| mine | 15 |
+| open | 13 |
 
 | decided by | places |
 |---|---|
@@ -117,4 +117,7 @@ Changed without a close-up: none.
 2026-12-03 14:15:37 UTC  CROP  P44 P44_c02.jpg scan_box=2281,1374,2909,1463 size=700x99 on=G04
 2026-12-03 14:22:13 UTC  APPLY  places=47 changed=28 page_sha256=8817e5f791e4e858fe809d6c9c977fc4c5a14945e74e3a81aae5a430fae57092 answers_sha256=38bfce94d90b5ab30fa0f90406d3d907ab6f36d797f582f0db5a957557cbe749 unknown_commands=0
 2026-12-03 14:22:13 UTC  DONE  all conditions hold
+2026-12-03 14:46:29 UTC  APPLY  places=47 changed=28 page_sha256=35e5102d36187c5b62d3a0ac178dce062d5ef3305a8c9a63a08b4e06c985e6f7 answers_sha256=6575e1b805db4c5c6c25195f4f19665a616cc8889369b0fbe3002a580bb61d3b unknown_commands=0
+2026-12-03 14:46:29 UTC  DONE  all conditions hold
+2026-12-03 14:50:21 UTC  DONE  all conditions hold
 ```

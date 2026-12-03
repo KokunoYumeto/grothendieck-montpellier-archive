@@ -1,0 +1,3 @@
+The brace and upward arrow move the paragraph beginning with the cancelled label ahead of « Dans ces conditions ». The transcription follows that instruction and leaves the unreadable earlier numeral in doubt.
+At P10 the underbracket spans only the middle of the first inclusion. The TeX places its hooks under the two visible endpoints.
+At P26 the short arc under the central point is distinct from the high prime on the left. The alternative using the standard LaTeX commands \overset, \cdot and \smile represents its position without giving it a separate algebraic meaning. The unindexed S′ at P29 is recorded as written.

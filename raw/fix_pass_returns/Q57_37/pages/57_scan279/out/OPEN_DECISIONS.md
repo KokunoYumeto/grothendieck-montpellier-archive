@@ -1,0 +1,1 @@
+P20. The label is a curved initial joined to a low group, then a separate 1 and a closing parenthesis. I kept its two possible divisions. P02 and P18 have proposed readings which import a different marginal block into the running text. The visible leaders and margins determine where those blocks belong.

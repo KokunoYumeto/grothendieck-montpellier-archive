@@ -1,0 +1,2 @@
+The margin locator assigns both notes to the bottom-left block. The upper tilted NB beside the degenerate examples belongs to P23; the separate note beside the order definition belongs to P24. Their texts were placed once at their respective anchors.
+At P14 the third stroke is a hooked s with no dot, compared with the s in P19. At scan 97 P06 the cancellation lies directly through the same abbreviation, preventing an equally secure reading there. The weakly drawn inner star, by contrast, has a fully written outer comparator at P22.

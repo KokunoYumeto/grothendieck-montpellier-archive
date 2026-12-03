@@ -1,0 +1,3 @@
+P01. L'enchaînement avec « étant » à la fin de la transcription précédente appellerait « déterminé ». La boucle du second d et le t final conduisent à garder « déduisant ».
+P03 et P07. Dans ces deux fibres un x plus noir recouvre une tige beaucoup plus fine dont le pied subsiste. Sur la page 56 le croisement de la tige est presque entièrement empâté. La différence de poids se voit mieux ici et motive la lecture des deux couches. Dans la formule rayée P06 il n'y a pas de tige distincte après la barre.
+P07. Au-dessous de la deuxième formule l'image de la page entière montre une grande plage blanche jusqu'à la foliotation. La rubrique proposée par une lecture n'a pas d'emplacement ici.

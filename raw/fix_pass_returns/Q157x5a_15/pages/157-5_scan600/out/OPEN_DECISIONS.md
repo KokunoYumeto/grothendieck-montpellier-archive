@@ -1,0 +1,2 @@
+P07. The older subscript has the two lobes and foot of the clear $\Phi$ in X01_c01. A second stroke caps the lobes, descends on their right and returns left, like the $J$ in P03_c02. Either stroke could have been later. The addition “si $J\ne\varnothing$” followed by the second map identifies $J$ as the correction. The page records the overwritten letter using the packet's correction convention.
+P27. The manuscript distinguishes a script capital from an ordinary F. The two offered typefaces both represent its single loop and crossbar, so the typographic choice stays open.

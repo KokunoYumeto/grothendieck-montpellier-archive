@@ -1,0 +1,2 @@
+The notebook comparator for p is typescript. P07_c01 gives a local handwritten comparison. Its subscript curls back left below the line. In P13_c01 the bowl is above an unreturned descending stem; in P12_c01 the adjacent closing parenthesis touches the bowl. I retained p in the clearer place and a local doubt in the other.
+The weight and overlap of the opening problem number in the last sentence permit 4 or 1. Its closed cross-stroke favours 4. The second number is a separate, clear 3.

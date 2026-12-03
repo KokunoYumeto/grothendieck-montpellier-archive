@@ -1,0 +1,1 @@
+P09 is a start of a diagram to the left of the square. A trailing horizontal stroke could signal an unfinished arrow, but it does not cancel the tuple. I retained the tuple and marked only that stroke doubtful. P14 occurs among the agreed readings. I recorded the noncommutative error against its existing place ID and kept the formula as written.

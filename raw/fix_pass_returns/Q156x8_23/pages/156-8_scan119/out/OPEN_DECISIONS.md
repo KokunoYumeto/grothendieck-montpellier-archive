@@ -1,0 +1,4 @@
+The thin diagonals traverse the upper-right paragraph and stop above Rappels. They differ from the short heavy hatchings on the left-hand point prefixes. The vertical divider leaves the diagram and its three equations standing.
+At P23 the initial s-like and a-like strokes overlap. The predicate’s a settles the order of the correction, as recorded under SENSE. At P24 the bound s and argument a are distinct, and P28 has two s forms. No uniform replacement has been made.
+The condition at P16 has an opening set brace and only a closing parenthesis after X, as in the cancelled P07 line. The transcription preserves the visible delimiters. The two vertical strokes under Φ₁ belong to its interlinear identification.
+There is a brace spanning the intersection and equality at P27. The lower domain notes at P24 and P28 have no joining brace. The supplied interval drawing is retained for its point labels and endpoint shapes.

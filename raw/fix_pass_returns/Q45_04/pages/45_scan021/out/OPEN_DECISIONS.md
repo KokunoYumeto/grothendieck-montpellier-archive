@@ -1,0 +1,4 @@
+P01. The fine rising and returning line beside the first Lie-algebra letter points to the added inclusion. The long falling diagonals cross several lines and cancel the draft. I distinguished the two directions and transcribed the abbreviation after aux as a barred m.
+P02–P04. The long diagonal ends within the last paragraph. I kept its paragraph-level cancellation, and retained the separately crossed words under their own strikings.
+P03. The close-up after the normalizer shows a small angular loop. The check-shaped example in CS12 has three intersecting strokes; this mark does not. Both notations for the identity component fit the remaining ink.
+P04. The center is a group in the sentence. Its three written signs nevertheless have the same low head and descending curl, including the final one next to a clearly round 0. I used the lowercase fraktur sign in each place.

@@ -1,0 +1,1 @@
+P26 has two adjacent raised strokes in addition to the dot of j. The single prime in the standing prose is retained too. In P27 the vertical stroke ending above the last label belongs to the diagram. Reading it as a prime or as the bar of the upper object would add a mark to the label.

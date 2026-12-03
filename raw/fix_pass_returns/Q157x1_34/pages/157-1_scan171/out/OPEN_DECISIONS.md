@@ -1,0 +1,4 @@
+P23. The first enlargement landed on cofiltrante one line above. The tool declined the corrected box after the allowance was spent. G03 shows the intended line and the crossing marginal hand. The remaining doubt is kept.
+P25. The leader descends beside the later occurrence of the topos letter. Its cramped wording and attachment allow more than one construction. The insertion stays at the supplied textual anchor, with the disputed words marked.
+P27–P29. The listing calls these missing margin notes, but the base already contains all three. Their existing occurrences are edited in place. The two oblique blocks were also read in their writing direction at the scale of the saved pictures.
+The repeated two-stroke sign after au is rendered with a barred roman m following the packet convention. The lower stroke turns at the left in both running-text examples.

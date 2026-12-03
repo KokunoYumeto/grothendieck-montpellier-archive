@@ -1,0 +1,2 @@
+The cap of the freestanding sigma in G02 is slightly detached. On comparison with the attached cap in its own second line and in G04, each sigma has just one cap. I used the same letter for the codomain and for the order supporting the join.
+P12 keeps a curved opening delimiter and the square-footed closing one. The intended power-set expression is clear, while the alphabet of the initial P is less certain.

@@ -1,0 +1,3 @@
+G01–G04 show one grey stroke beginning above the opening line, cutting the successive paragraphs and tapering within the diagram. I retained the earlier reading's block cancellation through the diagram. The component words, including « Alors », have no separate horizontal cancellation unless one is independently visible. The final line stands below the stroke.
+P03 combines most of a paragraph and several independent corrections. Doubt marks are local to the individual strokes. The dark closing mark after the quotation and the two short crossings remain doubtful.
+P08 has two undulating lines above a straight line. The standard amssymb command \approxeq preserves all three; the arrow higher on the page has only two waves.

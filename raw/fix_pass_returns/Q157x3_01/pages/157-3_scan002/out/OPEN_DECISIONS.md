@@ -1,0 +1,2 @@
+The cover carries both handwriting and a reversed printer listing. I read the latter in the order of its type and kept only the visible terminal letters at the edge. For P08 and P11 the handwriting covers parts of the identifiers.
+At P01 the short numeral sits close to the baseline. Its size permits an exponent, but the cover gives no equation that decides the placement. The separate title rule turns up to the left of Retour and stops under W.

@@ -1,0 +1,3 @@
+The three doubled signs in prose are written as barred m. X01_c01 has a nearly level lower stroke. X02_c01 and X03_c01 show the lower hook, as do the two instances on scan 254. The syntax « à la … comp. conn. » identifies the flattened occurrence. X06_c01, by contrast, has a distinct stroke crossing both bars before \(\varnothing\), and reads \(\ne\).
+In P21 the two levels are both cancelled. The mathematical expression is above the prose and the longer cancellation runs through the prose alone. The uncertain verb retains a local doubt mark.
+The underline in X05 ends at the small o of Hot. The two math fragments meet without a space to keep Hot as one printed name, with the t and W outside the underline.

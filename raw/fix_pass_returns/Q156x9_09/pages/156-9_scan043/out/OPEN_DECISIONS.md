@@ -1,0 +1,2 @@
+P09. The isolated stroke ends well to the left of X and has no term on its left. I represented it as a separate dash, preserving its position. The smaller exponent in the interlinear annotation is filled, whereas the two larger circles have visible openings. The local doubt retains both readings.
+P02 and P08. One enlarged look at each cancellation did not recover its obscured letters. The base doubts remain under their respective strikes.

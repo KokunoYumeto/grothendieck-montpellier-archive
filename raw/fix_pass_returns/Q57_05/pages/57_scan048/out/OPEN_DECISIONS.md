@@ -1,0 +1,3 @@
+P05 and P06 split one cancelled proof on either side of P16. The marginal note has its own three diagonal cancellations. Each occupies its physical position once, and the final standing Or follows the last horizontal rule.
+In P05 the crop tool took 719 and 720 scan pixels for the two broad boxes. The page allowance was exhausted. The obscured index at the tensor factor remains open. The change from unprimed A_i to primed A′_i is retained as written.
+The finishing paragraph also mentions a checkpoint alongside FEEDBACK.md, while the timed-checkpoint rule permits one only after 45 minutes of work. The series is ending before its first interval. The final call checks the interval and saves the verified final ZIP without an early checkpoint.

@@ -1,0 +1,3 @@
+P07. The dark trace before the clear de has no independent underline or recognizable complete G. I recorded the trace in seen.tsv and kept the one legible word.
+P17 and P20. A small o and a circle can have the same pen path. All three marks on f are round and name the same restriction. I used the offered circle notation throughout.
+P25. The diagonal note crosses a horizontal line of prose. Following the diagonal gives On suppose and the next line begins que. The short stroke after the subscript X follows the slant of the hyphen before torseur. I read the group pulled back to X, then restricted over the stated open.

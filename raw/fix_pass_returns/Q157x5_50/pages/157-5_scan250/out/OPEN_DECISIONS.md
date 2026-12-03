@@ -1,0 +1,2 @@
+P20 is described as absent in the location hint. The sideways lemma already occupies the corresponding margin in the base. The row sets that occurrence once. The short note with the arrow has separate ink and is already P19.
+The sideways lines were read by rotating the packet’s existing group images and close-ups a quarter turn at their saved dimensions. This preserves the pen strokes across the group boundaries.

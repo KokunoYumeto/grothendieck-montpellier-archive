@@ -1,0 +1,1 @@
+P01 and P02 lie inside the title's shared underline macro. The physical rule starts below the hyphen after p and ends beneath the full stop. I kept the packet's single title underline and recorded its endpoints here. P06 is a handwritten French abbreviation inside the source's math delimiters, so the transcription sets its two t's in roman type.

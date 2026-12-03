@@ -1,0 +1,2 @@
+P01. The comparison isolates the command at the start of the drawn heading. Replacing that command alone with IX would leave its drawing instructions in the text. The existing drawing reproduces the left upright and the two bars around X. I retained it under the convention for barred Roman numerals.
+Several comparison spans take in list syntax and neighbouring references. I judged the ink at each listed position and kept the existing table notation where the readings represent the same line abbreviation.

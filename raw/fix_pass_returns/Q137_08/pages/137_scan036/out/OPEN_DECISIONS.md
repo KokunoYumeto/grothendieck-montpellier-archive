@@ -1,0 +1,3 @@
+P08. The slant after alpha is a single low comma-like stroke. The start of the upper word and the canceled target each receive a separate reading. The roof and ab on that target are visible; the body of the letter is damaged by the cancellation. Both plausible bodies are kept in the doubt mark.
+P12. The proposed reading « quand on connaît » begins one word to the left of the script's replacement boundary. Leaving the earlier reading's par in place would transcribe the first group twice. The second extra row removes it, while P12 supplies the whole phrase.
+P13. The full subscript add is visible. There is no separate scalar letter or fractional numerator and denominator of the kind present in both subscripts of G01. The reading keeps the locally written shorter notation.

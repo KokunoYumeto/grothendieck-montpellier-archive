@@ -1,0 +1,1 @@
+The attempted proof has page-wide diagonal cancellation and a few separate local cancellations. I keep both levels where both strokes are legible. In the dual formula the overwritten letter is read as B from the quantifier; in the derivation the sharper A apex projects from the B and the substitution calls for A.

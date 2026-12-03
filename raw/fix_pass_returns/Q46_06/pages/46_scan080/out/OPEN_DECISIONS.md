@@ -1,0 +1,3 @@
+P19. The scan edge cuts through the final application of T on the first line. The four lower grouping strokes are visible in full or up to the paper edge. I kept them and confined the open reading to the parentheses around the final alpha.
+P20 and P30. The phrases “est 1” and “de G dans G” are legible. The flags give the distinction required by the lifting equation. The text retains the unprimed letters and the numeral.
+P31. The extra list calls this French underline nonmathematical, but the completion check requests its own close-up. X01 shows both endpoints. Page 81's group pictures had been generated when the page 80 checker reported this outstanding close-up. Page 80 was finished before any page 81 readings were recorded.

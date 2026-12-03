@@ -1,0 +1,4 @@
+P05. The border changes height beside the last line. The diagonals cancel the entire argument, while the little returning line at déployé points between maximal and de G. Both occurrences of the script L have the double loop and curled foot of scan 20; the root-space g has a long descender. The written initial of semi-simple here lacks the tall d on scan 20.
+P09. The first close-up treats only the cancelled words and the words above them. The second isolates the standing abbreviation on the next line.
+P12. The two lighter left-hand loops survive inside and below the dark B. Following the packet's convention for overwritten letters, I encoded the earlier script L as replaced and left the dark B standing.
+P15. I used a barred m to preserve the shape of the abbreviation. The same two strokes occur in the cancelled argument on this page and after aux on scan 21.

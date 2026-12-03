@@ -1,0 +1,2 @@
+The margin question describes an absent note, but the base already locates a deletion at the slanted marginal stroke. I retained that single note with its doubt. The pencil number 347 is separately recorded in the page header.
+The last subscript of the strict inequality resembles the preceding 2 down to its low rightward exit, unlike the hooked s attached to the last u. I kept 2 and flagged the conflict with the sequence.

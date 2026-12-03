@@ -1,0 +1,5 @@
+P13. A loop with a descender follows le soit, and a distinct small black cancellation stands farther right. The descending stroke from the line above has been excluded. The isolated loop could be a p or a phi. The close-up does not support a slashed oval.
+P22. The word next to the comma shows the same S as in the earlier phrase paramétrées par S′, without its prime. The preposition that the phrase would need was left unwritten.
+P31. The slope of the underlined Scholie differs slightly from the marginal paragraph. I transcribed it at the end of the same margin row because it stands between that paragraph and En d'autres termes. The internal wording of the degree clause remains open.
+P32. The outlines enclose an insertion after Si. The displayed copies of both marginal notes were turned at their saved scale to follow their lines. The two-level isomorphism sign here has the wave above, the reverse of the sign for même on scans 54–56.
+P19. The first close-up clipped the abbreviation at the lower edge. The second covers the word including its full ending.

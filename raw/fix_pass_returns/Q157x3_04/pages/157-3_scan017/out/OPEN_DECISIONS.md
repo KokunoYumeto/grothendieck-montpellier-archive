@@ -1,0 +1,1 @@
+P23. The enlarged black cancellation conceals the sign over Ch. The earlier, doubted alternatives are retained under the deletion. The letters and arrow labels of the replacement above the second cancellation remain legible.

@@ -1,0 +1,1 @@
+P01. The detached 2 could be read from its height as an exponent. It stands at the center of the top margin, well to the right of the fraction. I retained the manuscript page number 2 and left the exponent off the fraction. The epsilon-shaped character before −1 stays doubtful because its strokes survive and no value for it is supplied.

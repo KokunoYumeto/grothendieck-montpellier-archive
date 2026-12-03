@@ -1,0 +1,1 @@
+P01. The overwritten initial has a slender returning loop under the darker Ch. The two offered L styles are indistinguishable there. The adjacent M is identifiable from the next line, so the doubt is confined to the overwritten initial.

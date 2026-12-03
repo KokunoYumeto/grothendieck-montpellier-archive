@@ -1,0 +1,2 @@
+P28/P29. Les deux notes se trouvent déjà dans le texte de base malgré l'intitulé de leur question. Chacune a été transcrite une seule fois.
+P29. Les lignes en biais ont été lues aussi par rotation intégrale des vues de la page, à échelle constante. L'ovale et le trait descendant près du dernier composé rencontrent une virgule de la ligne précédente et les lignes du texte principal. La suite « accessible » se lit dans la direction de la note. Aucune lettre supplémentaire certaine n'a été isolée avant son trait d'union.

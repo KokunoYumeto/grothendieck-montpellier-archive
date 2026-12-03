@@ -1,0 +1,2 @@
+The objects at the beginning and the endpoints of the parallel shafts show two superposed alphabets. Either pair could have been written last. I used the explicit I and J below to order the two layers in both places, preserving the earlier forms with the replacement convention.
+The added suffix and the replacements pointes and forte can be read independently of the letters beneath the cancellations. I retained the supplied doubtful readings under the three cancellations after their single close-ups.

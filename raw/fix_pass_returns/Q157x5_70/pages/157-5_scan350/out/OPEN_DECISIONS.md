@@ -1,0 +1,3 @@
+P13. Les traits communs permettent une lecture 8 corrigé en 10 ou l’ordre inverse. Les deux états restent explicitement liés. Le numéro de la question suivante favorise 10 en dernier.
+P19. À la coupure de page, le retour de plume pouvait servir de barre médiane à un signe d’existence ou former le e de « Je ». Les premiers mots du feuillet suivant, « conjecture que », décident la lecture « Je ». Le petit tiret détaché est conservé. Cette précision ne change pas le relevé visuel initial.
+P05–P06. Les traits figurent aux places de flèches de type. Le premier a une pointe épaissie. Le second a un très petit retour. Le sens de l’adjonction décide son orientation.

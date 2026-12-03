@@ -1,0 +1,3 @@
+P02. The pair of hooks can function as a quotation or repetition sign. I kept the packet’s notation for those two strokes. The outline does not supply a matching opening sign.
+P09. The high part of the last digit reads 5. The single close-up of the cancellation leaves the earlier digit under the dark stroke open. The parenthesis has its own continuous stroke.
+Run checkpoint timing. The feedback instruction names series_checkpoint.py in the finishing call, while the checkpoint rule allows a save only once per 45 minutes. The finishing call tests the elapsed time and runs that script if a checkpoint is due. The final archive is made by finish.py.

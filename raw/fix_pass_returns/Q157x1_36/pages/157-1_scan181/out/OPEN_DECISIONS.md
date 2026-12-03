@@ -1,0 +1,2 @@
+The strokes above the zeros at P02 and P03 are cancellations, as is the attachment at the foot of X in P11. Their former characters stay doubtful. The separate blurred mark at P12 admits a pi but its components cannot be recovered individually.
+The hooked numeral at P14 agrees more closely with the page’s 1 than with its closed zeros. The intended reference to W₀ is recorded in flags.tsv. The bare I in (3.2) is also retained.

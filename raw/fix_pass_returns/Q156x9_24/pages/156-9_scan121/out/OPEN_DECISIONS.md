@@ -1,0 +1,2 @@
+P15 and P23 compare spans of unequal length. Each double-primed symbol stands once, immediately before the listed word, and is already supplied by its preceding span. P19 and P21 likewise describe two displays separated by a cancelled designation.
+P17 retains the open c in the predicate and flags its free index-bearing object. The cancellation before the standing zero does not settle whether its predecessor had a subscript.

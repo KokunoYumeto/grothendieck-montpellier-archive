@@ -1,0 +1,4 @@
+P01. The crossed words lie above two separate underlines. The conspicuous late descender supports marquée, but the zigzags also cover enough of the strokes to leave the base words possible. The alternatives stay inside the cancellation. Maille has its own unbroken underline.
+P04 and P20. Each cancellation had one close-up. The blots do not resolve the cancelled index or the small triangular letter. The base doubts are retained in place.
+P25 and P27. The margin rows had identical location prompts. In the independent inventory the last was provisionally associated with the pale 16 below the text. Comparison shows that P27 proposes a second transcription of the word at P25. The single word is recorded at P25, and the folio already has its own command.
+P24. The location prompt pointed after projection can. The second crop takes in the complete line below it. A small return at the right end and the specified projection support a right arrow.

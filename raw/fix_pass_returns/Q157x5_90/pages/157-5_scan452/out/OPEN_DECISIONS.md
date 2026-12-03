@@ -1,0 +1,4 @@
+P07. The close-up covers the subscripts, circle and parenthesis. The faint tip of the arrow in the condition is visible only in G02 after the allowance was spent. The arrow remains first in the doubt mark.
+P11–P12. The script puts the inserted diagram before the baseline flèches. In G03 the surviving flèches starts the line to the left of the raised composées and diagram, directly over the cancelled formula. P11 clears the earlier slot and P12 transcribes the insertion after flèches. This keeps both the word and the diagram once.
+P16. A dark label under the bent arrow resembles p. The ink also permits a blot. Interpreting it as p would demand more than the displayed identity p(v₁u₂)=p. The doubtful label remains visible.
+P21. Turning the two saved marginal crops at their original scale separates the conditions written beneath the arrows from the arrow labels.

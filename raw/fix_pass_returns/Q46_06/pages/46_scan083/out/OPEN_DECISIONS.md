@@ -1,0 +1,4 @@
+P02–P03. One marked M precedes one parenthesis. The two places do not represent two occurrences of the group.
+P14. The word and the underline wrapper belong to different spans of the base. The first extra row removes the old wrapper, keeping the braces as an ordinary group. The answer sets the two visible underline lengths.
+P20. The word is équation. In coordinates, invertibility is a nonvanishing determinant condition; introducing an inverse allows it to be expressed by equations.
+P21–P22. The list describes absent marginal material even though the base already contains both marginal blocks. The curved enclosure turns toward the words below it. I retained each block once and marked the upper formula as written in. The ink after its dot and the small words after the comma remain uncertain.

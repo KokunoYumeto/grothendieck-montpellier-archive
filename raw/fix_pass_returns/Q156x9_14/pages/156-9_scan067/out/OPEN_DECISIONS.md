@@ -1,0 +1,1 @@
+The relation in G01 and G06 has a small loop centered between two taller uprights. I kept the packet’s circle notation in each instance. At P05 the struck sign above supp is uncertain independently of the plainly unmatched parenthesis. The transcription retains both features.

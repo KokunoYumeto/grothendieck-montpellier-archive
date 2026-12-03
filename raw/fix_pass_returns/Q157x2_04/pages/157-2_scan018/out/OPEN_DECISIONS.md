@@ -1,0 +1,3 @@
+P01. The isolated pair above the end of the inserted formula has the position of folio 15 on the preceding scan. Its upright and loop read 16. The insertion stops at X, and the number is recorded once as manuscript foliation.
+P03. Compared with 017 P21_c02, this endpoint symbol has a tightly folded upper lobe and stands distinctly below capital X height. The preceding diagram has a more open capital-sized form. Both denote the same discrete category.
+P06 and P07. The two subscript runs have the same compressed junction. P06 retains the two possible readings. For the unlisted correction at P07 the identifiable letter and arrow are changed, and the uncertain junction is left as supplied.

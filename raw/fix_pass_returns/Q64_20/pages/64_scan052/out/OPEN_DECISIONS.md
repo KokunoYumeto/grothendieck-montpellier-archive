@@ -1,0 +1,1 @@
+X01_c01 verifies icosaédrales in c), already present in the base text. Its record belongs in flags.tsv. At P14 the stroke crosses the old text only. I retain fixes at the start of the following line once, outside the replacement.

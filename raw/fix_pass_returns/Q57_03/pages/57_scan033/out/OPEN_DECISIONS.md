@@ -1,0 +1,4 @@
+The subtitle's leader turns down immediately before the corrected S, after the heading at the left. I placed the heading once before the insertion at P01 and started P02 with the overwritten letter.
+The listed P05 starts after the printed word abélien. The ink has a single word abélisable. I removed the supposed separate suffix and recorded the correction to the preceding word as X01.
+The thin oval round the section designation at P16 is separate from both the lettering and the covering diagonals. I used the standard LaTeX command \textcircled to retain it.
+The large diagonal cancellation covers Théorème 2, its English corollary and the final square. The short horizontal deletions inside the draft remain distinct. At P22 I enclosed the whole diagram in \deleted, including both arrow labels.

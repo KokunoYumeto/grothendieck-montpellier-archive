@@ -1,0 +1,3 @@
+P11 and P12. The display has ord above a continuous insertion stroke leading to the end of Figél. The following interlinear definition writes ord on the line after Figel. I transcribed the display with an insertion at that point and kept its visible acute. The second occurrence has neither the leader nor a visible acute.
+P13. The long thin line that reaches left of the final abbreviation can be followed up to the g on the preceding line. I kept the abbreviation inside the insertion and marked its ending as doubtful.
+P09 and P14. The star is a call to the diagonal marginal note. Its raised position and the corresponding star in the note are both kept.

@@ -1,0 +1,1 @@
+At P13 the struck word and the detached mark closing the quotation occupy different heights. The first close-up covers the strike. The second isolates the quotation mark and does not revisit the struck word.

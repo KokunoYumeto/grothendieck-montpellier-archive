@@ -1,0 +1,3 @@
+P18 has visibly different first and second comparisons. The first can be a crossed equality or a distorted lower bound. I kept both at that position. The elementary cardinal check is recorded separately.
+For P27 only the interior of the supplied tikz-cd environment is replaced. The left bracket in the lower row begins on the shaft leading to c′. The vertical ink below a is cancelled, and its original direction is uncertain.
+The two marginal notes cross the horizontal body text. I turned the complete saved pictures in memory at their existing scale to follow their lines and kept the doubtful ending of the first note.

@@ -1,0 +1,2 @@
+The quadratic kernel equations have coefficients in $k$. The final sentence has a consistent reading for the reduced geometric centre or radical, whose linear equation has coefficient $\sqrt a$. The manuscript does not spell out this distinction and the transcription keeps its wording.
+At P06 the extra verb is visible in the same hand twice on the line. The expected conjunction « et » is recorded here as the intended sense.

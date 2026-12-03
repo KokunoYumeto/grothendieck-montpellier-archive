@@ -1,0 +1,3 @@
+P06, P40 and P42. The upper left note has one leader into the finiteness paragraph. Represent it once at P06 using P40_c01 and P42_c01. P40's proposed second copy has no separate ink. P42's short right-hand addendum lies on G03 in P10_c01. The independent location estimates in seen.tsv are kept.
+P12. The general extra.tsv rule excludes new doubt marks, but CS13 example 2 explicitly records this very agreed place as unresolved. X01_c01 shows both the dot and the joined crossing. Preserve that specific reading in the page, with i first, instead of promoting either mark to certainty.
+X02. The last I after l'action de is unprimed on X02_c01. Its text already agrees with the base. Record the mathematical discrepancy in flags.tsv.

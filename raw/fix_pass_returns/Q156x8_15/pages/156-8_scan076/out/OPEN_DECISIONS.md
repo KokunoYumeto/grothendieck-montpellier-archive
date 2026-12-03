@@ -1,0 +1,1 @@
+On G01 and G05 the empty double stroke is written the same way. The typesettings \parallel and \mathrel{\|} both denote that handwritten relation here. I retained the base convention in both places. The extra circle between the verticals at the left of the identity on G05 is visible independently of this convention.

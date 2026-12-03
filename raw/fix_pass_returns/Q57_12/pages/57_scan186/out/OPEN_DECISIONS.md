@@ -1,0 +1,3 @@
+P10. Both E and D with a small prime occupy the same space. The stroke crossings leave their order uncertain. The sentence identifies the induced divisor of the hatted D, so the transcription treats D′ as the standing name.
+P11. A detached high tick follows the E-like letter of the ambient space. It is still visible on the close-up after allowance for the retracing at the left of the letter. The text keeps the prime and flags its unexplained change from E.
+X01_c01. The last line's E could resemble F on the line picture. Its bottom arm is distinct in the close-up. The existing E was retained, so there is no extra change at that location.

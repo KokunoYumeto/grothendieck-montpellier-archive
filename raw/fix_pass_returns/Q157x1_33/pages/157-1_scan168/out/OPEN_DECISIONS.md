@@ -1,0 +1,1 @@
+P15. M01 covers the left-hand equation labels and running text. The slanting cancelled lemma is on the right of G03. I used P15_c02 for its words and underline, and P15_c01 to verify the two labels in the body.

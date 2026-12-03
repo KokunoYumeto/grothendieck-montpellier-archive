@@ -1,0 +1,3 @@
+The pencilled 2 in the right margin supplies the replacement digit in (1.1.9); P17 already records it. The two candidate notes at P21 and P22 overlap material present in the body. The separate parenthetical reference is retained at P21, and the particular case at P18 appears only once.
+At P06 the open three-sided stroke leads from Enfin and ends at the lower right; the insertion macro records it. At P18 the short form retains the second c visible between p and t.
+The finishing paragraph mentions the checkpoint script in the last call, while the timed rule forbids a checkpoint at any time other than 45 minutes of work. The finishing call tests the 45-minute interval and invokes that script only if due, so the final ZIP can be offered immediately.

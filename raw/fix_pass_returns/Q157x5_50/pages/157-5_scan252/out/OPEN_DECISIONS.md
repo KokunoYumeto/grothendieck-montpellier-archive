@@ -1,0 +1,1 @@
+P15 has a full-sized J before K. A deletion, a prime, and a superscript were considered. The letters have separate feet and nearly equal heights, and neither a cancellation line nor a separate prime is visible. The page retains both letters; the flag records the mathematical difficulty.

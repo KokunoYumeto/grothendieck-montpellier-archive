@@ -1,0 +1,1 @@
+P06 and P15. A typeface must be chosen for a handwritten sign. The curved return of P permits both script forms, and the heavy C permits doubling or retracing. Each doubt is confined to the letter whose style remains unresolved.

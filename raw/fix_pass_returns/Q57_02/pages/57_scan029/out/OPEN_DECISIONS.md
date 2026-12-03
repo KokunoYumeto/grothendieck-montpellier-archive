@@ -1,0 +1,3 @@
+P03 and P12. The two prefixes before hom and the word before the standing soit carry visible cancellation, but their underlying letters are only partly distinguishable. I retained the original localized doubts.
+P15. The last index has the bent stroke and horizontal foot of 2. Both the preceding projection and the constant term are therefore printed with p₂. The type mismatch belongs in the flag.
+Series checkpoint. The feedback paragraph mentions the checkpoint command at finishing, while the timed rule permits a checkpoint only at a 45-minute interval. The supplied checkpoint command saves a ZIP on every invocation. I apply the timed rule and invoke it at finishing only if an interval has elapsed.

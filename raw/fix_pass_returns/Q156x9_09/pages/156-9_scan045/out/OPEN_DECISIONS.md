@@ -1,0 +1,2 @@
+P04 and P10. Both defining labels have contiguous def with no independent acute, including the first one under the zigzag. The two Dép labels in G02 have visible accents; the instance in G04 does not. I kept each local spelling.
+P09. This place crosses a line break and contains two physically separate cancellation strokes. Each received one close-up. The si lies above the first cancelled group, whose full wording remains open; the second strike allows peut avoir.

@@ -1,0 +1,4 @@
+P01. The printed place consists of the words inside an existing underline. Its generated interval was widened by the surrounding \uline{...} alone, so that apply.py can end the rule before the numeral as P01_c01 shows. The original source and the place list retain their packet contents.
+P10. Scan 109 ends the related label with a stroke dotted below. Here the last upright is raised and the preceding uprights are retraced. The form of the citation remains open.
+P12, P13 and P15. The apparent index, ambient letter and first argument have been kept as written. The expected notation is recorded in MATH.md and flags.tsv.
+P14. The locator joins terminal punctuation to the following block's opening commands. The manuscript's paired left rules are retained using the packet's quote commands, and the reading stops at the closing parenthesis on the preceding line.

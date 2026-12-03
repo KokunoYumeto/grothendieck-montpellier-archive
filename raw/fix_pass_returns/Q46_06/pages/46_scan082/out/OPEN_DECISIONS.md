@@ -1,0 +1,4 @@
+P04–P05. The two quantifying signs differ in the joining stroke. The first, like the tt near the foot of the page, has a crossbar. The boxed sign has a diagonal link and stays open.
+P08 and P11. Both lower strokes have a small hook. I used the standard overline on a roman m to preserve the abbreviation; the full word is même.
+P15–P16. The feminine article has an independent final e. The noun retains an ascender compatible with an earlier cochaîne and a descender compatible with cocycle. The article would disagree with the latter reading.
+P19 and P22. The solid marks beside f differ from the clear source primes. A cancelled prime best fits their positions; the heavy ink prevents a certain reconstruction. I used a superscript prime to show the options. The two strokes between γ(a) and γ(m) are distinct from the main bodies of those letters.

@@ -1,0 +1,1 @@
+The slanted marginal formula belongs beside the pointwise cosupport identity. The text already has a place for it there. The upward arrow at P11 comes from « annoncée » on the following line and points to the questioned equality. P12 has a second, vertical equality leading down to another expression; the facing pair of short strokes is retained in that position.

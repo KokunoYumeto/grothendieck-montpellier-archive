@@ -1,0 +1,3 @@
+P02, P09 and P10. The tilted Si beside sur K starts the diagonal remark. The whole remark is set once in P10. To follow the changes of line direction I also tilted the already inspected packet pictures for display at unit scale, with no new cut.
+P03. The final group omits the base point which appears explicitly earlier on the same line. Its shorthand is retained.
+P10. The extra raised tick before the first semicolon of the isomorphism belongs to X. The other X has the semicolon alone. The following family is written with primes. The two-part mark after normal and some words under the cancellations remain open.

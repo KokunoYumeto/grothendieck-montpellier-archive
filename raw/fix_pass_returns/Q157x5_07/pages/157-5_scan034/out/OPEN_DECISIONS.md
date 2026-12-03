@@ -1,0 +1,2 @@
+The small slashed oval lies below and to the right of the primed I inside the box. It could recall the special case or be a surviving revision. I placed it at its visible lower position and flagged its unexplained role.
+The enclosed passage contains local cancellations as well as two diagonals through the whole block. I retained both levels and kept doubts on the obscured words and small marks. The angular superscript could be a 4 or a turned arrow; the star example provides no matching crossing.

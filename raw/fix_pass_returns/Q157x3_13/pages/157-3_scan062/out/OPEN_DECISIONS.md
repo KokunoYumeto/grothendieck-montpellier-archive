@@ -1,0 +1,3 @@
+P32, P33 et P35. Les notes penchent fortement. Pour distinguer des lettres de lignes différentes, j’ai aussi regardé les images déjà coupées en les tournant à leur échelle d’origine, sans recadrage. Le trait entre les deux alinéas de P32 les sépare. Le filet sous la fin du mot de la troisième ligne s’arrête avant « sur W∞ ».
+P34. M03 montre la dernière note de gauche. La note sur la proposition 3 est à droite, au bout du trait partant de son étoile dans G03. J’ai pris son gros plan à cet endroit.
+P03, P24 et P29. Là où le trait de biffure se confond avec la lettre, je conserve la lecture douteuse de départ, conformément à la règle des ratures.

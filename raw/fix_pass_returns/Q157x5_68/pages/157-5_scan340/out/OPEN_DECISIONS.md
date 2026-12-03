@@ -1,0 +1,2 @@
+The zoom allowance was exhausted when a second view of P13’s argument was sought. Its existing close-up shows the complete j, a short curved stroke and a separate closing parenthesis. I transcribed the middle stroke as a prime and recorded the resulting type conflict.
+In the diagrams a very short terminal turn counts as an arrowhead. A horizontal whose endpoint is flat is read as a transition from its parallel neighbours. The dotted continuation keeps its own form. The dense black cancellations above j leave the original number of ticks uncertain; the surviving object is j.

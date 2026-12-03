@@ -1,0 +1,1 @@
+I use \complement for the unary C-shaped operation in the upper calculation. Lower down the separately defined set C has the same initial shape, but it stands as an argument or on the left of its definition. The S-shaped sign after « compatible avec » has a reversed lower curve and is retained as S.

@@ -1,0 +1,2 @@
+The insertion after donné falls outside P15, whose span contains only on. X01 places the inserted n on the left of the manuscript comma. A mathematical close-up of this extra place was required after the ordinary allowance was spent.
+The small raised label in the final display reaches towards the superscript n. Its last strokes resemble the horizontal-degree abbreviation earlier in the text, but the ruling hinders a decision. It remains a separate inserted note.

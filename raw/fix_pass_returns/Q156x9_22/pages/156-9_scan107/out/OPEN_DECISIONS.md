@@ -1,0 +1,2 @@
+P15–P16. The construction « l'occasion de reparler » would require de. X01_c01 shows a distinct final downturn like the s in des before hypothèses, while the nearby de before l'hypothèse has a shorter exit. Retained the written des and flagged the construction.
+P21. Turning the supplied close-up to read the sloping note leaves the shapes under two blots indistinct. The numeral has bars intrinsic to VIII. Only the unresolved parts of the reference carry doubt marks.

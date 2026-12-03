@@ -1,0 +1,3 @@
+The typewritten paragraphs are crossed by long pen strokes spanning several lines and paragraph boundaries. I preserve the paragraph-level deletions. The small strokes after “abstraite”, above “nourrir”, and after “de” in the footnote were examined individually within that cancellation.
+The mark after “de” is a fine handwritten downstroke. I transcribe it as a handwritten comma because it falls below the baseline in the gap before “site”; it is thinner and closer to the preceding letter than the typewritten punctuation.
+At “nourrir”, a raised mark is certain. Its outline allows a wave or one illegible handwritten sign.

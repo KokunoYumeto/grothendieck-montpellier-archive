@@ -1,0 +1,2 @@
+P14. The middle of the label has overlapping dark strokes. Its previous digit cannot be distinguished from the retouch. I transcribed the final label using the section and the next two labels, without reconstructing the earlier pen state.
+P20 and the last two lines. I used the barred roman m illustrated in CS09 for the three written abbreviations. The same close-up shows the last two, which form a single continuous replacement.

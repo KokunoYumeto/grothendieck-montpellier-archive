@@ -1,0 +1,2 @@
+The lettered readings divide the diagram differently. I kept its existing TikZ node positions and drawing commands and transcribed each caption once. The existing drawing describes a chapter plan. Recasting it as a commutative diagram would change the meaning of its braces and arrows.
+P15 and P21 have overlapping old and new titles. Where a single close-up did not recover the cancelled letters, I retained the earlier doubt. For P31 the alternatives include a page number and unrelated heading text. I left the page-number field empty because the edges show no ink digit.

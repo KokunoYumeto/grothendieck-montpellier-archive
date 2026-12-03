@@ -1,0 +1,5 @@
+P01 covers the entire cancelled passage, including the diagram. The long vertical stroke runs from the opening sentences to the bottom line. The crossing horizontal rule separates two paragraphs. The surrounding deletion in the base already records the vertical stroke.
+Neither offered text accounts for all the local marks. I kept one open row with doubt marks around the unresolved parts and used all three close-ups. The repeated raised strokes are primes. The curves at the top of the vertical arrows are hooks continuous with their shafts. The central X′ is retraced in heavier ink. The dashed arrow ends beside the lower base change. The two shafts in the prose have a very small terminal thickening; their endpoints and the labelled arrows of the diagram settle their direction.
+The cancellation made parts of the prose ambiguous, especially the abbreviation after « un » and the words adjoining T′. The heading proposed in one reading has no ink on this leaf.
+
+The arrow leaving S′ in the bottom row goes one row up and two columns left to S. This follows the arrowhead at S in P01_c01.

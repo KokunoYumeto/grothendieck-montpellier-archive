@@ -1,0 +1,3 @@
+P26. The margin runs diagonally into the main writing. I turned the existing group picture and the three packet close-ups at their original pixel scale, keeping their full extents. This separates the marginal map and both numbered assertions from the upright incidence paragraph. No additional picture file was made.
+P07. The long cap over the last n runs into the paper edge. The two shorter strokes before it can be read independently as the barred m for même.
+P20. Both numerals survive at the same position. Their order follows the distinction between the preceding Corollaire 5 and this special case. P24 ends at the paper edge, where the closing parenthesis is not distinct.

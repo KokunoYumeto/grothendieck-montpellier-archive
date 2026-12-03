@@ -1,0 +1,1 @@
+The tool asks for a single decision on a whole display and on a whole marginal note. Each contains both legible writing and unresolved marks. I used open for the row and limited the doubt macros to the particular marks still in question. I use this convention throughout the packet.

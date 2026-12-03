@@ -1,0 +1,3 @@
+P17: The lighter cl(L) is still identifiable beneath the darker lambda. The original class expression is recorded first and the replacement second. A curved leader below the expansion places its final term after the ellipsis.
+P18: The words following Chern are elles-mêmes. The thickened first part of mêmes does not reveal a separate cancelled word. The displayed coefficients stay as written, with the binomial discrepancy in flags.tsv.
+P26 and the marginal punctuation: M01 shows the Mumford note. G03 contains the note defining D′; page.jpg locates the question mark and the later exclamations further down the left margin.

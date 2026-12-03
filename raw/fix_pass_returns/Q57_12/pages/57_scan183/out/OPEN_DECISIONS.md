@@ -1,0 +1,3 @@
+P01. The body needs « de X/S ». The descender and closed bowl instead match « que » on the next line. The transcript retains the letters and flags the syntax.
+P03 and P09. The alternatives were to normalize to Div or to preserve the two crossed endings. The cup of the v in (i) and (ii) is visible on the same page. Both earlier occurrences keep Dix, with the intended object identified in MATH.md.
+P24. The diagonal note was read in its original close-up and with the same pixels turned level for reading. Two g descenders favour Dégager. The middle strokes admit more than one division into words, so only the legible parts of the note are set without doubt marks.

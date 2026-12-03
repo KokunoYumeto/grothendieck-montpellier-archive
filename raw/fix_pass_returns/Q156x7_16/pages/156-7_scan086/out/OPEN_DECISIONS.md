@@ -1,0 +1,3 @@
+P08–P13. One alternative repeats the entire deleted criterion for each fragment. Following the continuous diagonals, I marked each local fragment as deleted once. The diagonal through the first double bar belongs to that cancellation.
+P14. The high upright and rounded closed bowl give a b. The next displayed formula compares with the open stratum. I kept b and flagged the discrepancy.
+P15–P19. The first three instances of the operator begin with an isolated o. The replacement at P19 has a rightward exit into m. The repeated object supports comparing the spellings but does not erase the difference in the strokes.

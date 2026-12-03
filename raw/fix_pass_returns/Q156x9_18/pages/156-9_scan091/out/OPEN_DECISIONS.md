@@ -1,0 +1,3 @@
+The overmark on the pointwise β is real. Its obliques meet on the left and could belong to an arrowhead or to a cancellation of a mistaken bar. The pointwise formula requires ordinary β. The lower α(A) has clear white space above it and is retained without a bar.
+At P02 the large diagonal cancellation includes smaller horizontal cancellations made within the draft. The leader of « ou α′ » supplies the apparent opening parenthesis, while the stroke after donné descends beneath the line like a comma.
+The checkpoint program writes an archive on every invocation. The instruction limiting checkpoints to 45-minute intervals and the request to run the finishing commands together are reconciled by testing the checkpoint deadline in the feedback-and-finish call.

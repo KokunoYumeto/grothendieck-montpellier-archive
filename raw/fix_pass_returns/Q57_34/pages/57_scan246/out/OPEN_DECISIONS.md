@@ -1,0 +1,1 @@
+The question is upside down relative to “Me dire”. The saved pictures were viewed after a half-turn at their original sizes. G01 omits the beginning of the lines, so the one close-up of the canceled writing was taken there from page.jpg.

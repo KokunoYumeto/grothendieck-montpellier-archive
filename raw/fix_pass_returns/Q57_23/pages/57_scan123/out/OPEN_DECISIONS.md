@@ -1,0 +1,4 @@
+P22–P27. G03 cuts off most of the drawing. G02 shows it whole. The six coordinate positions in the lettered TikZ reading identify each label with its own close-up; the text under the solid point remains doubtful.
+P38–P41. The first reading divides the barred m from its printed equals sign and puts an interlinear underline in the preceding sentence. X01 and P39 together encode the single sign after de, using the standard LaTeX command \ensuremath. P41 carries the doubly underlined continuation where the leader joins it to the formula.
+P28. The two x forms in the component tuple look like capitals, as do several handwritten lower-case x's in the same equation. The preceding x in A and the following tuple of f's favour the element and its restrictions.
+P44. The pen changes angle after the first short word. The crossing and two low strokes thereafter fit the diagram label X_ij.

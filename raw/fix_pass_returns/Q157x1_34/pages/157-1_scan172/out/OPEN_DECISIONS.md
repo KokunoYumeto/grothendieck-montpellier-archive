@@ -1,0 +1,3 @@
+P13. The short locators also fit a later clause containing iso and the terminal map. Its enlargements disclosed that passage. The readings identify the first occurrence of the summand terminology on G04, where the complete first occurrence can be compared with the second occurrence on P15_c01. The tool declined a further cut at P13. The d/t reading in the compressed ending stays open at both occurrences.
+X01. An old X and the stem of T meet beneath the top bar. The following plain T identifies the later letter.
+The hook at the source of the diagonal was verified on X02, and the final S in the phrase about opens was verified on X04. The hook and S remain as written.

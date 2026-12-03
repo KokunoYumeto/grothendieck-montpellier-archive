@@ -1,0 +1,1 @@
+P09 et P16 désignent la même propriété de l'ordre. La courbe initiale de P09 reste ouverte sur la ligne, alors qu'en P16 la première lettre possède une boucle descendante. Le contexte seul ne justifie pas de donner aux deux mots la même transcription.

@@ -1,0 +1,2 @@
+P04–P05. Two proposed readings assign the interlinear equality to different places. The baseline X_u stays in P04 and the whole addition is set once in P05. The dark mark before car has two bars with a short diagonal. It may be an abandoned non-equality or a cancelled equals sign. Its possible missing operand is not supplied.
+P12. The two versions place the marginal fork differently. Its strokes lie outside the cancelled paragraph, so it remains in the separate margin. Only the pre-existing local doubts are retained under the cancellation.

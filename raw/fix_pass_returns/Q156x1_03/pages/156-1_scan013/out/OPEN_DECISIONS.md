@@ -1,0 +1,3 @@
+The footnote was written across the main text at a steep angle. For P18 the complete G04 frame and the two authorised close-ups were also viewed rotated at their saved scale, with no further crop. This separates the footnote's lines from the surrounding text.
+P08 and P09 divide one insertion across the base reading's word order. The baseline has divisible after d'ordre, and the gathering line includes sur L after bifiltrante. P08 therefore removes the displaced words and P09 restores them at the leader.
+In P05 the tilde sits above the indexed name as a whole; the below-line xy is contiguous, unlike the separated x,y on the boundary line. The final index of the witness interval in P18 preserves a legible descender beneath a heavier correction.

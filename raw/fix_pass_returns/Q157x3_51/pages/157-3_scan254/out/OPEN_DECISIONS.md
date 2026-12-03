@@ -1,0 +1,4 @@
+The group example is flagged under the ordinary one-object meaning of $B_G$. The manuscript neither restricts $G$ to an abelian group nor says that it is nontrivial.
+At P06 there is room for a single « tout ». Its final t has the same long crossbar as 252 P14, while the independent short cross of its first t remains visible.
+The standing exponents at P13 and P14 are short-footed straight crossed stems like the final t of « tout ». The struck display at P12 has extra thick ink and an upper loop, so its possible f is retained separately. The lower S at P13 has a squarer foot than at P14.
+The left diagram labels both contain compressed crossings caught in the surrounding curves. The single and double forms clearly correspond. Asterisks fit the extra transverse strokes slightly better than x's, but the strokes do not distinguish them securely.

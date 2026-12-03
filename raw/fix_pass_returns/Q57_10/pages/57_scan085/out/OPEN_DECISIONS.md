@@ -1,0 +1,2 @@
+P03, P10, P14. The same mark occurs three times. Its two stems end at different heights, most visibly in P10_c02. At P03 the ink extends farther sideways and at P14 the centre is dark. I retain natural and sharp as alternatives throughout. The supplied hash is a second rendering of the crossed form.
+P10. The square-ended stroke starts at Im and ends past the parenthesis. I kept the packet's underbrace convention to place the handwritten caption under exactly this denominator.

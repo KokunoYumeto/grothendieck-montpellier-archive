@@ -1,0 +1,5 @@
+The half symbol already stands immediately before P02 in the base. I replaced only the abbreviated word in its slot so the page contains one fraction.
+P05 and the upper brace on scan 68 both have heavy strokes after the superscript. A second degree cannot be isolated with confidence. The bottom label here has a tall stem returning to a lower loop, unlike the open u over the final arrow on scan 68.
+In the two K occurrences in the remark the extra upright is fully detached on the left, above and below. In the K before the functor arrow on scan 67 the returning stroke meets the first at the foot. The forms are recorded locally.
+P16 and P17 share an initial swelling joined to a horizontal stroke. It is smaller than the freestanding final zero in P16. Both sequences retain the same uncertainty there.
+The feedback instruction mentions the checkpoint command at finishing, while the checkpoint rule explicitly limits its output to 45-minute intervals. The checkpoint script unconditionally saves a new ZIP. I apply the interval rule to that command and use finish.py for the verified final archive.

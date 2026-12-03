@@ -1,0 +1,5 @@
+# Q29_28_29_187
+The short rightward strokes between schemes at P02, P20, P26 and P34 thicken or turn at their right tips. P08's short hyphen ends flat beyond an overlapping diagonal and joins Y to an adjective. At P03 two strokes after qu'un form nb, with a second, taller bent stroke. The long vertical rules at the left of the proposition are separate from that abbreviation.
+At P09 there is one group between ouvert and un. Its high turn and returning loop belong to d' and leave no second token for a primed U. I used an empty TeX group inside the base's math delimiters to preserve valid inline TeX. U' is used later for the image of U.
+The original margin is one drawing. Its two diagonal arrows carry fini. A much shorter word under the lower label has a long returning final stroke and a thick horizontal crossing; its reading and cancellation are uncertain.
+The word surjectif before the normalization arrow is cancelled in the manuscript. Even existence of the stated morphism does not follow from the preceding birationality. The counterexample in CHECK_EVENTS concerns this inference alone.

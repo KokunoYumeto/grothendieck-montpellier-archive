@@ -1,0 +1,1 @@
+P13. The small isolated touch above the space between the opening parenthesis and C does not sit on a letter. The vertex in U−a has an extra descending trail, but its bowl and rightward exit agree with a on the same scan. The diagram keeps a and the literal lim, with the printed vertical relation in its manuscript position.

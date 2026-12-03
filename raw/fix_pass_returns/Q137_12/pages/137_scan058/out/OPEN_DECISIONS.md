@@ -1,0 +1,7 @@
+P10. The square opener gathers the final left arrow and Hom. At the right edge only the short ends are visible. I supplied its closing bracket and recorded the weaker evidence here.
+P11, P21 and P23. The interior upright distinguishes many doubled Cs from some plain Cs naming the same degree. I transcribed each location separately. In the pairing the order of the dark corrections is fixed by the types of u and v; the older ink at the first argument is indeterminate.
+P28. The Soit clause is interlined. The long curve begins as a leader and supplies no independent opening parenthesis. The remainder continues below the cancelled b) and c) clauses. The lower ring beside Psi survives in the later list of objects.
+P29. The b of the cancelled La famille and the later b of Les suites occupy different lines. P29_c02 shows the latter. The line from the margin runs above that label.
+P40–P44. The generic locations all name the whole page. There is one rising functor note, one plus bas with a leader near On a and a separate drawing of three angled paths. I assigned these respectively to P41, P42 and P43. P40 and P44 would duplicate ink. The 57 is the foliation.
+X03 and X04. The raised star is visible in the reference to the whole complex. The isolated Ho. is a likely abandoned start before the three Hom expressions. I kept its surviving letters and flagged the resulting sentence.
+The supplementary mathematical close-ups revisit unlisted or agreed passages where the page shows a different symbol or formula fragment.

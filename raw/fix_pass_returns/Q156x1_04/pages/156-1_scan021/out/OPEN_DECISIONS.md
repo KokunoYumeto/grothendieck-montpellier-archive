@@ -1,0 +1,4 @@
+P01 and P04–P07. The lettered readings distribute the TikZ options differently. I preserved the existing row and column keys and the headless solid edges of the upper zigzag. The two forks below have small but distinct arrow tips. Only the two edges meeting t are drawn in the second fork.
+P12. The lower a can be a replacement placed beside the original primed x, or its subscript. The dark diagonal across x and the finer rising stroke beside the lower a favour a replacement. The last two letters have bowls and no long crossing diagonal.
+P14. The last parenthesis already surrounds the listed place. The curves inside it favour dessin, possibly plural; the ink supplies no distinct terminal o.
+Checkpoint timing. The packet names the checkpoint script in the finishing call and also forbids checkpoints away from 45-minute intervals. I apply the interval test in that call and use finish.py to save the complete run.

@@ -1,0 +1,2 @@
+P01 and P08 use different B shapes. P01 has one loop beside the stem and the next line gives a plain B for the same factor. P08 adds a lower returning loop across the stem. I use a script capital for P08 and leave the style of P01's B open.
+At P17 the barred m is transcribed as an abbreviation. The ink in P17_c02 has the same c on both sides of the equality. The group assertion is retained and flagged.

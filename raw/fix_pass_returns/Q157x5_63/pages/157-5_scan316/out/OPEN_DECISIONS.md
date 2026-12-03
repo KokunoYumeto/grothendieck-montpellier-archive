@@ -1,0 +1,1 @@
+The dashed labeled arms at P08 and the two shafts at P11 and P13 stand for morphisms with specified source and target. The last two close-ups show how small a head can be here. The vertical strokes joining each object to its image serve as correspondences. At P14 the hooked subscript is transcribed j₀. Its required object is recorded in MATH.md.

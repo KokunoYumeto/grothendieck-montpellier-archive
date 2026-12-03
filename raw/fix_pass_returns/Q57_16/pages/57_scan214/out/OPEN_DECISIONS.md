@@ -1,0 +1,5 @@
+P18 includes the crossed c) beside Corollaire 1. Its close-up was cut under P36 before the rival readings identified the last two rows as variants of the same lower-margin note. The note was read on P37_c01, transcribed at P36 and counted once.
+The short central stroke in P19 has less head than the next one. Its exact-sequence position and the slight terminal thickening support an arrow. The tikz-cd drawing retains the single open-bottom outline and the normalization mark on the fiber.
+The first P31 box clipped the lower edge of the cancellation. Its complete span was read on overlapping G06 and P31_c02.
+The missing target star in (*) is preserved. The unit-sheaf interpretation used to test the later ranks is recorded in MATH.md and CHECK_EVENTS.tsv.
+The finishing paragraph also mentions a checkpoint in the feedback call. The checkpoint script writes a new archive on every invocation, while the timing paragraph permits one only every 45 minutes. The finishing call runs it only if the interval is due.

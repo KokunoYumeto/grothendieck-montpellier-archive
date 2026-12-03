@@ -1,0 +1,3 @@
+The uncrossed images remains under the addition applications. This layout suggests that applications was meant to replace it, although the visible strokes preserve both words. In the clause below, the guide around the interlinear words accounts for the large curve at their left. I left the indistinct short word after celles open.
+The sole loop after on in P02 is transcribed as a. The colloquial negative is completed by pas. The masculine resumption in P16 and P18 is retained and flagged.
+The interlinear pourtant on scan 59 provides the comparison for the long double-t crossbar. Once that occurrence was read on its own ink, I resolved the same form at P24 and reran the page tools.

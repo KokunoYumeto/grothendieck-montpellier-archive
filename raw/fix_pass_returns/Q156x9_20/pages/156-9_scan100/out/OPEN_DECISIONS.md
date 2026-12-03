@@ -1,0 +1,1 @@
+The first occurrence of disjoncteurs runs off the right edge. Its visible skeleton agrees with the full second occurrence and rejects the offered dispositions; P03 uses that comparison. I left the less secure coined name P08 open between the endings supported by its strokes.

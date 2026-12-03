@@ -1,0 +1,2 @@
+In (27) the long lower brace spans the entire quotient. The digit has the open foot of 2. The count of pairs and the degree of the quotient map give different numbers, so the transcription keeps 2 and flags the scope.
+In (29) the first part of dessus is superposed on a darker barred I, with a second, clear underlined I following de. The diagram records the displaced letter as deleted and the label in its final position.

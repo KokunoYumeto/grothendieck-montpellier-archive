@@ -1,0 +1,4 @@
+All four marginal notes were assigned the same locator. Their separate lines start NB, NB, Plus and Mieux. I used the whole-page locator for their respective cuts and turned the cut pictures in memory without reducing their scale. The alleged word between Soit and G belongs to the diagonal flèches of P37.
+The numeral in Corollaire 1 is standing. X01_c01 shows the underline ending to its left, including its separate final dash. At 13 in P35 has its own initial upright; the isolated comparison sign in P38 has no corresponding numeral. The dimensions in the existing TikZ drawing describe the two sidestrokes.
+An open curve is visible behind each overwritten F in the square. I used the packet's deletion convention for the replaced letters although the changes are made by overwriting.
+The small sign after F in the Mieux note has no right-hand operand if read as membership. Its identity stays open.

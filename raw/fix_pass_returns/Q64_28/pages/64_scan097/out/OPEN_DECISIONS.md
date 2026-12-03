@@ -1,0 +1,2 @@
+The strokes above F in (63) and (67) are dark and compact. The check in (62) has two unbroken arms. In (63) a diagonal crosses the small mark, while in (67) its filled angle permits either state. The transcription marks only the raised sign at issue.
+The angular superscript in (64) resembles a natural sign. Its short cross strokes cannot distinguish the two readings decisively. The indexed isomorphisms have a short unlooped kappa throughout, whereas the field k has an ascender with a loop in M01.

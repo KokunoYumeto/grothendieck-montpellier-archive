@@ -1,0 +1,2 @@
+At P09 the possible cancellation has the shape and extent of the long t cross-stroke in « tout » on scan 252. Here it exits into a final e. I kept « toute » on the line. At P07 and P11 independent strokes actually pass through the writing.
+In P10 the slant is the manuscript's under-category notation. The same handwritten X is repeated in the subscript and both Hom arguments, so I retained the letter style already used for the arguments.

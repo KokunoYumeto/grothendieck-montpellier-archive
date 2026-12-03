@@ -1,0 +1,3 @@
+P05–P06. Two distinct pen paths are visible where a line crosses an upper ornament. Its shape before cancellation is uncertain. I kept the cancellation and the doubt on the ornament. At the first gamma of the proof the short line joins the letter without a separate surviving loop. At the identity the dark strokes overlap the e itself.
+P15. The single point after qu'on interrupts the sentence. I kept that start and the following nous avons as written.
+P18–P19. The two formulas occupy successive lines with the connecting words in a right-hand column. I kept the aligned formulas and the words in the packet's separate right-hand text block; the second line is the expression for the second member.

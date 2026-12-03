@@ -1,0 +1,1 @@
+The long brown strokes cross whole paragraphs and continue into the notes. I kept one deletion around each affected block. P01 already has that enclosure outside the script’s replacement span. The two faint low specks were assessed separately from the page-wide cancellation and from the dark raised mark before celui.

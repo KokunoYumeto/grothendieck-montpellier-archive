@@ -1,0 +1,3 @@
+P01. G01 begins below the interlinear qualification. The first observation records the baseline. The additional close-up from page.jpg resolves the parenthesized inequality above grand.
+P12 and the earlier lui-. Both places have a bar over a hooked m. The alternatives were to expand the word même or retain its abbreviation. The transcription uses \overline{\mathrm m} for the visible strokes in both places.
+P21. Several horizontal strokes have little or no arrowhead. The complete head in the middle row and the repeated arrangement support right-pointing arrows. The overwritten element before λ_m remains doubtful.

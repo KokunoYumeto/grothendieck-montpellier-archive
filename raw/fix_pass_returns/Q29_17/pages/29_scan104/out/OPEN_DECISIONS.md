@@ -1,0 +1,3 @@
+none
+
+P01 covers all 24 lines inside one outer deletion. A whole-page alternative would suppress the legible parts of the other reading. I kept one row, retained the surrounding deletion already in the base, and confined doubt marks to individual strokes or words. The three close-ups were used for the first Z, the marked spectrum, and the ordering of the indices. The extra ink on the first Z is certain; its shape and the status of the darkened prefix of morphismes are less secure. The conclusion about all eigenvalues uses the automorphism reading. In the proof the lower of the two short strokes following le is hooked like an abbreviated m, twice.

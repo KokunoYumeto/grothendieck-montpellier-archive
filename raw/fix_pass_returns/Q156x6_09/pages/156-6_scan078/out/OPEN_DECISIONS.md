@@ -1,0 +1,4 @@
+The comparison of the two « tel que » clauses uses the final upstroke and the parallel « tout Y″ ». The compressed medial letter also looked like a second l on the first inspection. Neither ending has an independent s.
+In the axiom list, the leaders distinguish the inserted variants from the standing continuations « par les lieux » and « des lieux ». The compressed A12 is retained in its written form. In condition (i) the wave covers a single corrected letter. Two separate horizontal bars of the old F remain visible below it.
+The slanting marginal note appears once at its own position. It is not part of the struck draft at P19. The preliminary opening of that draft remains uncertain.
+The finishing paragraph mentions the checkpoint command while the timing paragraph permits a checkpoint only at 45-minute intervals. The finishing call tests the elapsed interval before invoking the checkpoint command, so the final ZIP can be saved immediately.

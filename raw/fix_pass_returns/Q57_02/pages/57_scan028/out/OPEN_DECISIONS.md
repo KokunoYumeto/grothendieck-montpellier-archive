@@ -1,0 +1,3 @@
+P09. The supplied replacement covers only the five letters inside an existing underline macro. The separate stroke under fermé starts beneath r and ends beneath é. I retained the word-level underline in the typeset page and recorded its exact extent in seen.tsv and answers.tsv.
+P13 and P29. Both letters have the same low shoulder and long descender. The marginal one has additional intersecting ink and a dot. Neither form justifies ruling out y or eta.
+P26. The source joins the composition command and the following u into one command name. The ink has a small circle and a separate indexed letter. I used the standard composition command followed by a space and u_i.

@@ -1,0 +1,1 @@
+X01. An isolated loop lies between the X of the upper line and the Φ below, offset from the upper X to the left of the usual index position. It could be a residual correction or an annotation. Its attachment and meaning are unclear, so the surrounding text was retained.

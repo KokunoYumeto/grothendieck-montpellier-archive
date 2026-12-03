@@ -1,0 +1,2 @@
+The long brace beside (3.8) ends at the third entry. The fourth entry is set immediately below the braced display so the brace has its written extent. The two shorter vertical marks remain beside entries two and three.
+At the upper parenthesis in the properness clause, a stroke from the row above approaches the last I. Both readings of its prime remain. The final equality has a clearer prime attached to its left member.

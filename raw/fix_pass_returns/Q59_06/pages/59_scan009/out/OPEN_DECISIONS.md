@@ -1,0 +1,2 @@
+P18 has a shallow gathering line below the expression for the map as well as a wavy line above. The existing underbrace, tilde and stacked label reproduce the three distinct elements. The lower B in the product would give the wrong layout: B is directly above the multiplication cross.
+For the repeated relative subscripts, the intact X/S after Alb and Pic on G03 has three distinct strokes. Only the space beneath P at P14 is cancelled and unread. The adjacent exponent is untouched.

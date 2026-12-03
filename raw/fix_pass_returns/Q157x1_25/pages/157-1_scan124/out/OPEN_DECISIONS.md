@@ -1,0 +1,3 @@
+The three margin rows share M01, which shows only the two right-hand notes. The brace descriptions exposed at step 3 distinguish the positions. P09_c01 is the upper-right unbraced note for P08, P08_c01 is the left braced note for P09, and P10_c01 is the lower-right note. The answer rows name the close-ups by physical position. The barred m is transcribed in its abbreviated form throughout.
+
+P02 contains several uncertain marks within one diagram. Its open reading preserves the diagram, including the two separate prime counts, and keeps the doubt marks local to the central words and the isolated upright.

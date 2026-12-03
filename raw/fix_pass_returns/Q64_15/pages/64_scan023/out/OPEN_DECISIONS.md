@@ -1,0 +1,6 @@
+P02. The target J is retraced. Its interior curve could come from an earlier V, but it does not separate into a second complete letter. The target is written once.
+P04 and P05. One proposed diagram includes the prose gloss inside its first cell. The current text puts that same gloss immediately after the diagram. Preserving that split keeps the description once. The objects are transpositions, but a mark before the first p makes the word actually written doubtful.
+P13. The cancelled capital resembles the P of the two-subset notation in G03. Its overwritten bowl leaves the distinction between the calligraphic and Fraktur forms unresolved.
+P17 and P28. The marginal lines approach the interlinear phrase about antipodism. The horizontal leader returns to the comma after Circ(I), so this phrase is transcribed there once.
+P19 and P20. One leader spans the whole parenthesis. The replacement spans leave its punctuation between or outside the two rows. Each row marks the words above the baseline, and their shared extent is recorded here.
+P25. The standing word ends the first line. The crossed words open the next line and the dimension list follows them on the baseline. This order keeps the correction in its physical position.

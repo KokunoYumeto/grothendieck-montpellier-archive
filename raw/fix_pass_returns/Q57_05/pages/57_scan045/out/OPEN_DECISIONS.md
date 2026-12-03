@@ -1,0 +1,2 @@
+P03 and P25 describe the same slanted insertion. Its leader points back into the proof and there is only one equality on the scan. I transcribed it in P03 and left the independent margin slot empty.
+At P23 the crossed group and the following low abbreviation are visible, with no distinct au between them. The strokes allow more than one expansion of the abbreviation. Only the clearly visible de before pts is changed outside the listed place.

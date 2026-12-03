@@ -1,0 +1,4 @@
+P04 and P05. The same kind of hooked line labels two different stretches. In P04 its left hook clears the phi stem and loop. In P05 it starts to the left of the stem. I kept the two visible extents while interpreting the first label as the value of the summand.
+P06. The two-loop B persists under the new X. The subsequent bare X is clearly separate from the crossed condition. I kept both writing stages and flagged the missing image in the standing condition.
+P11. The surviving side strokes of the struck group look like absolute-value bars. I used the standard \lvert and \rvert so a side bar cannot be confused with the separator in \unsure. The hatching also allows the packet's doubtful P.
+P12. The short top line and shallow lower curve can resemble an equals sign. With de legible in P13, the manuscript abbreviation for même fits both strokes and the clause. I set the barred m within the existing math delimiters.

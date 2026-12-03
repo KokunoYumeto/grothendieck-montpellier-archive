@@ -1,0 +1,1 @@
+The two angular intersection signs under R_s match; I transcribed the pointed shape in both places. The single low points after t and T mark multiplication; the sign before the argument t of the action has crossing strokes. In the margin the stem triv- survives although the compressed ending cannot be expanded securely. Its mathematical conflict is flagged.

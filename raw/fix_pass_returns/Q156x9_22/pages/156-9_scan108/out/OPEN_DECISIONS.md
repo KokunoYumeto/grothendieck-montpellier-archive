@@ -1,0 +1,3 @@
+P07–P08. The printed locator for P08 ends at the barred circle. The first observation records that landmark. The alternatives reveal that the editable span is the preceding verb. Its decision is based on the verb visible on G02.
+P14. The last tall joined strokes can carry the abbreviation bl. No following es is distinct. The adjective is printed to the end of the visible ink.
+P22. The only lower curve before inverses continues into the leader of the raised addition. The raised opening bracket is independent. The extra row removes the duplicate lower bracket as a correction to the leader's extent.

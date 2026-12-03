@@ -1,0 +1,3 @@
+The three superscripts after support bars are round, high, and uninterrupted. The manuscript calls the object the internal support, which supports the circle reading throughout this page. Scan 27 P18 instead marks Omb; there the comparable elevated ring has no equally explicit gloss, so its zero/circle distinction stays open.
+At P23 and P24 the inequality and membership group both retain the descender beneath b. The thicker replacement letters are read as the a,b used immediately afterwards in a<c<b.
+P36 is the left-hand note beside the lexicographic sum. After the lettered readings were opened, description gave the tall and descending strokes of its first line, and tjrs valable gave the second.

@@ -1,0 +1,2 @@
+Two margin candidates refer to the same diagonal words. The close-up on G01 shows one compatibility note with the relation between bars, already transcribed at P12. A second occurrence at P15 would duplicate it. The small marks by the lower rule do not form that note.
+P10 ends in a round sign. The slant of the title accounts for part of its elevation. I kept its position at the upper right and left its identity as zero or circle open. In P11 the same round pen movement is centred between two bars, as on scan 29.

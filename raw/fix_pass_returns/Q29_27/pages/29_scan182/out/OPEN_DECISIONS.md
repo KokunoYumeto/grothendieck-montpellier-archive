@@ -1,0 +1,2 @@
+P02. Two interlinear additions have different endpoints. The apostrophized article travels with espace, while the long leader under simplicial points after ponctué. Extra rows 1 and 3 allow the words to be set in this order while retaining the uncertainty under the strike.
+X02. The preposition reads de even though the earlier revient à would normally govern both infinitives. The page retains the preposition and the flag identifies the construction.

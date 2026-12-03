@@ -1,0 +1,4 @@
+P03 and P11. Both passages have several stacked versions. I retained the visible long cancellations, distinguished their surviving interlinear replacements, and kept doubtful the words still covered. P11_c02 isolates the uncancelled fibre subscript below an earlier crossed line.
+P08. The lower arrow head is clear; the heavy strokes above it obscure the earlier sign. The superscript records that cancelled ink without guessing its letter.
+P23. The first shaft rises to a small head. The three basepoint letters have successively fewer visible turns. Their compatibility tests the sequence but does not restore a loop or determine a Greek letter.
+P31 and P33. Both rows give the whole page as their location. The light barred II is already the manuscript page number. Only one dark group stands beside the long bracket, so it is recorded once at that location.

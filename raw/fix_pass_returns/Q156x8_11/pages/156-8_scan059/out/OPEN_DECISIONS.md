@@ -1,0 +1,3 @@
+The comparison of the first F with the inserted nonemptiness hypothesis and both product occurrences leaves a doubled prime only at P21. The transcription keeps the two strokes and flags the inconsistent name.
+At P28 the base places the doubtful material in math mode. The script keeps those outer delimiters, so the surviving French word is set with the standard text command inside them.
+The scan edge cuts into the final small line. I retained the visible multistrates and marked the words around it as doubtful. The descender from the line above gives no secure opening parenthesis, and the image supplies no continuation beyond the edge.

@@ -1,0 +1,1 @@
+P18. The elevated blot is visibly separate from a. A prime and an overwritten sign are possible. The bare endpoint required by (3) does not identify the strokes, so the transcription retains the doubt.

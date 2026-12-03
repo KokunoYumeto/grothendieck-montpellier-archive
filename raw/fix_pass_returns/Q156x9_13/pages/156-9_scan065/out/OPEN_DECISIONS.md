@@ -1,0 +1,1 @@
+G04 draws the source sigma of the map with two lower diagonals and the target with one. Both sigmas in the preceding power-set identities have the doubled diagonal. I kept each written form. In the disjunction relation the centre sign sits at mid-height between the uprights, visibly smaller than a baseline o.

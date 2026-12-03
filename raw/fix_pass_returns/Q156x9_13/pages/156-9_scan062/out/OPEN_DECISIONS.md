@@ -1,0 +1,1 @@
+G03–G05 use one hooked, angular P for the power set. Its bowl and single projecting stem recur unchanged in both arguments and diagrams. I use the packet’s \mathcal P throughout. The extra upright in the first subscript of G05 is local to that occurrence.

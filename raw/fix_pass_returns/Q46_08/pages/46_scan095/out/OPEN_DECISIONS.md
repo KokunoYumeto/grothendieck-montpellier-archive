@@ -1,0 +1,3 @@
+The middle relation in P05 has a slightly curved upper stroke, which meets the left parenthesis. Both equality in the manuscript’s bundle notation and an isomorphism sign fit the strokes and the twist. They remain open, with equality first.
+The square bracket after “sur W” has a distinct stroke. The end of the hypersurface argument shows the round parenthesis belonging to m>0. A separate closing square bracket is not visible.
+The English block has a cancellation across the whole draft and local cancellations and replacements within it. Those levels are preserved. In P17 the large corner surrounds the margin heading and is recorded as framing rather than a character in its text.

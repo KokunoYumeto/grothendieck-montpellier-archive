@@ -1,0 +1,4 @@
+P09. The cancelled sentence occupies a long line. The single close-up shows the whole striking at reduced scale. I used G01 at its native scan scale for the letters and retained the uncertainty in the opening label.
+P13–P17. The possible readings mix manuscript marks with TikZ syntax. The preamble already loads the ellipse shape. The small contour points to the gap before « donné », so it is an insertion marker. The large contour encloses the map only. I set the question in a separate tikz-cd cell to preserve its position outside the contour.
+P24–P25. « égal à » is written above the struck words. I assigned it to P24 once and kept just the product at P25.
+P31. The final capital has the two right lobes of the B higher on G04, unlike the nearby script L in the same line. I kept B and flagged the gap in the injectivity argument.

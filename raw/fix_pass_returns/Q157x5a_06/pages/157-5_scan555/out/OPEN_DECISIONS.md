@@ -1,0 +1,2 @@
+The lower margin blocks end before some oblique writing. The full-page locator supplied the coordinates for those notes. For P16 and P18 the complete saved picture was also viewed turned to the writing angle, at unchanged scale. The ambiguous numeral and the heavily hatched note retain doubt marks.
+The barred shorthand for « même » is set with the standard LaTeX form $\overline{\mathrm m}$ shown in CS09. X01 was taken to test the potential extra at P05. Its two legs and short joining stroke confirm the existing $\pi$, so there is no replacement row.

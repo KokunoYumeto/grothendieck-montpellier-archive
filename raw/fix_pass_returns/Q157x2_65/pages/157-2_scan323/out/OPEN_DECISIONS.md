@@ -1,0 +1,3 @@
+P07. The long horizontal through the second character can resemble the crossbar of a 7. It starts beneath T, as the underline of Ch does beneath C. The second character descends through the underline and curls left. I read the underlined name Ty.
+P08. The first x and its comma are retraced. A separate deleted x would need a second letter body. I retained the visible pair of endpoints without a deletion.
+P12. The initial reading as French words did not account for the vertical at the start of the shaft and its small arrowhead. The separate right parenthesis is clear. The tall curve following c leaves the division between letter and opening parenthesis uncertain.

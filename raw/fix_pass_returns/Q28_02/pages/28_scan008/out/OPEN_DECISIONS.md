@@ -1,0 +1,1 @@
+In the diagram the two loops at the start of the upper label can form Ps or B. I kept Psaut first because the maps act rationally on the torus. The nearby projective group name begins with G in both places, while its middle letter in the second place is less clear. I retained both forms there. In the summation index I kept the pointed wedge he drew for the intersection.

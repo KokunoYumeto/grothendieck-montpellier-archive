@@ -1,0 +1,5 @@
+The typescript leaves spaces where its prose determines arrows, object assignments and membership. I preserved each gap and used the order of the printed objects to explain the maps in MATH.md. At P07 the listed alternatives compare TeX layout commands. The diagram occurs once, so I kept the wrapper that produces that single diagram.
+The three particularly clear products in G03, G04 and G05 have a lowercase serif x on the baseline, shorter than X. It denotes the fibre product. This is the comparison used for each occurrence on this sheet.
+At P10 the old impression above the right-hand index cannot be identified securely. I retained the earlier doubt on the replaced type and the legible S. At P13 a rounded top and a straighter impression overlap. I could not isolate two complete letters or establish their order, so I recorded the two possible cases, lowercase first.
+At P18 both upper labels occupy three heights. I combined the lowered parenthesized indices with the arrowless layout because neither offered version has both features.
+The terminal edge cuts off the typewriter line immediately after vérifié. The page records the visible spelling.

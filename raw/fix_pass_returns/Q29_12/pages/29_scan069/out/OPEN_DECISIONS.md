@@ -1,0 +1,3 @@
+P02. The U and X share a subscript and overlap. The strokes distinguish the two capitals while the subsequent U_0 supplies the order of the revision.
+P07 and P14–P17. Several candidates insert the drawings in the text. Their physical positions and separate margin rows allow each drawing to be set once. The cancelled draft keeps the low closed 0 after its first U.
+P15–P16. The far right U of the upper inclusion diagram has a closed 0, whereas the bottom right fundamental group in the next drawing has a narrow 1. The middle index in the first drawing is filled. The two diagrams keep their respective marks.

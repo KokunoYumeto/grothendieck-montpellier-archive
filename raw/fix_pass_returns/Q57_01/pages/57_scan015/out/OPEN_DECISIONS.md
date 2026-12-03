@@ -1,0 +1,3 @@
+P18–P20 all point to the whole page. I matched the proposed notes after the readings were released. The pair-index gloss belongs inside the oval in P07 and the note “expliciter ce cas” occurs once in the left oval. I retained each in its physical position. The separate pencil 14 is already recorded as the sheet number.
+At P04 the two blackened groups cannot be deciphered in the allotted look. I kept the earlier tentative readings of those groups and set the surviving n² between them.
+At P05 the very faint downward arrow lies well to the right of both rows. I set it in its own empty column so it has no labelled source or target.

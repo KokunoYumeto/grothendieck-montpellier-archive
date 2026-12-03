@@ -1,0 +1,1 @@
+The sign before “si” has a straight cap above the hooked abbreviation for “même”. I used \(\overline{\mathrm m}\) for the sign and retained the longer underline under the entire qualification. The wavy stroke in the component formula is above the shaft, whose right end turns down.

@@ -1,0 +1,2 @@
+The margin note runs obliquely to the very bottom of the sheet. I read the original M01 and the native-size packet close-ups, then turned the same close-ups on screen in memory at unit scale to follow the baselines. No additional scan region or saved image was introduced. The word crossed by the descending p of hyp. remains doubtful.
+At P03 the dot does not lie on the prolonged axis of the oblique, unlike the (!) in the prose below. A prime with a stop and a slash with a stop both fit. The page gives the first reading first.

@@ -1,0 +1,2 @@
+The crop X01_c01 tests the small sign between the two verticals on G04. Its enclosed white centre confirms the circle, so the relation needs no extra correction. The extra correction to the pronoun is visible on G04, G05 and P12_c01.
+At P06 the short horizontal lies above a separately waved m. The literal barred m records the abbreviation for « même » after « au ». At P07 the short middle ascender of the replacement permits more than one adverb. At P11 the insertion leader ends after the abbreviated qualification. The descending letter is clear, its expansion uncertain.

@@ -1,0 +1,3 @@
+P01, P04, P10 and P11 contain writing under black cancellation strokes. The single close-up of each cancellation leaves some original strokes inseparable from the crossing. The page retains the earlier doubtful readings. At P11 a separate a and the end of the f both fit the small loop.
+At P07 the darker X occupies the same space as S. The next line calls the small category X. The two letters are recorded in correction order.
+At P10 the closed superscript could typographically be set as a circle or a letter o. Both denote the opposite category here. The page retains o and the variance issue is flagged.

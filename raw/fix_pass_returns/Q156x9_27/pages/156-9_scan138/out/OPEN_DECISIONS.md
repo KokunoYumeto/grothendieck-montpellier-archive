@@ -1,0 +1,3 @@
+The margin and the beginning of the conditional sentence overlap. The approved margin close-ups were also viewed rotated at their saved scale, with their full bounds retained. The final line of the note reads et satisfaisant l'axiome; uncertain words and the cancelled noun retain doubt marks.
+The first words of the conditional could be read Si on admet across the margin ink. The lone clear terminal t favours admet; the overlap does not establish a replacement for the existing lead-in En.
+At P20 the mark over the left support is denser than the right ring. Their vertical alignments and the immediately preceding fibre condition favour two instances of the open support. At P22 the mark lies between upright bars and has its own small light center.

@@ -1,0 +1,1 @@
+P02. A horizontal roof and straight stem are still visible through Delta. The existing deletion macro records the superseded T; the triangle itself overwrote it. P02, P10–P12 all use the same short k-shaped hand, once unprimed and then primed. I retained the same alternatives because neither version changes the map and the page offers no contrasting Latin k.

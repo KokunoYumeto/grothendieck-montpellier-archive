@@ -1,0 +1,2 @@
+The locator for P33 names a missing marginal note without locating it. The base anchors it to “Les conditions”. The isolated unpointed upright there is transcribed as 1. The differently shaped top numeral and pencilled foliation already have their own entries.
+For P32 the second diagonal is parallel to the left side of the triangle and joins its extended base. I use \(\mathbb{\Delta}\) for the double-stroked capital and retain its superscript.

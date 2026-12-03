@@ -1,0 +1,2 @@
+none
+For the repeated numbering sign I compared the closed rings around 1 and 2 with the open labels a), b') and c). The second ring belongs to the oblique note on reversal of orientation. In the upper note the cancellation reaches the left head of a double arrow. Its right head and both shafts remain visible, so I kept the arrow and flagged the interrupted syntax. The short sign after it has a straight bar over a low m; the transcription preserves this abbreviation.

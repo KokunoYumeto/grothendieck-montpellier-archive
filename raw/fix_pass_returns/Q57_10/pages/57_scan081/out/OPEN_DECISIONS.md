@@ -1,0 +1,2 @@
+P08. The shallow brace runs beneath the right edge of the divisor term and the boundary arrow. Its point faces the marginal comment. I set it as a lower TikZ-CD label on that arrow and kept the comment at its existing margin location.
+P18. The suggested marginal copy of the flatness hypothesis and the main-text version refer to the same strokes beside f. The page carries them once. The boxed N.B. and the comment below the boundary arrow each have their own ink.

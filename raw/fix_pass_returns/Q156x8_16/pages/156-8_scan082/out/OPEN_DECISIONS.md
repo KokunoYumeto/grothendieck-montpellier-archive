@@ -1,0 +1,3 @@
+P03. The two opposing angles of the compatibility sign interlock. I used the packet's \gtrless for the sign whose rightward vertex stands slightly higher. The separate diagonal belongs to the cancellation of the opening paragraph.
+P12 in also.tsv. X01_c01 shows a thinner C-shaped path under the second X of the equality. A curved start, C and an open inclusion sign are all possible. An extra row requires an identifiable change and admits no doubt mark, so I retained X and recorded the underdrawing here.
+P14. The same barred-m abbreviation on scan 80 has a shallower lower curve. Here the lower hook is distinct. The manuscript goes directly from the abbreviation to dire.

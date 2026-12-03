@@ -1,0 +1,2 @@
+The supplied group pictures show the two marginal paragraphs at a steep angle. I read each assigned close-up at its saved dimensions and also turned it in memory at the same scale to follow its lines. The last reference digit and the saturation superscript stay open.
+In the long interlinear remark the outer sweeps meet at the insertion point. I transcribed the distinct parentheses around the axioms and left out the curves of the leader.

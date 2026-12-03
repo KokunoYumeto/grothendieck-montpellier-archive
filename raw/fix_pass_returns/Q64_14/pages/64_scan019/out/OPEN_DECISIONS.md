@@ -1,0 +1,2 @@
+The first look at P13 identified the neighboring display of C, D and the underlined orientation sign. The comparison located the listed place in the parenthesis below. I corrected the observation after examining P13_c03, which isolates the connective and the 4. The adjacent display agrees with the standing page.
+P06 has an upper par in a different position from the lower crossed words. Both levels are recorded separately.

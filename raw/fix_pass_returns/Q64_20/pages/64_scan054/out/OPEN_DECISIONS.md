@@ -1,0 +1,1 @@
+P17_c02 is the comparison with the earlier star on the same line group. P17_c01 shows the mark attached to the torsor's acting object. Its greater weight leaves a visible arm and no distinct cancellation. The written star is retained and the degree mismatch flagged.

@@ -1,0 +1,3 @@
+The single underline in G04 starts partway through « deux » and continues to the end of « disjoints ». The listed span P28 begins at « ouverts ». The extra row sets the visible portion under the preceding word as a contiguous stretch of the same underline in the manuscript.
+The first box for P15 landed on the cancellation belonging to P17. The corrected box shows « et un » at P15. P17 also uses the first box to identify the extent of its cancellation.
+At P06 the dark enclosing stroke and the strokes of the corrected letter cannot be separated completely. The transcription retains the first-letter uncertainty within the struck formula.

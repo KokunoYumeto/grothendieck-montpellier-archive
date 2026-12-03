@@ -1,0 +1,7 @@
+# Q57_39_57_291
+P02 and the later group letters. A single ornate M and two superposed letters were considered. X05_c01 and X06_c02 show the round back and inward hooked end of G, independent of the two uprights and valley of M. The lighter outside arc changes position relative to the darker M from word to word. Both layers are represented where visible. The older sign at P02 is less distinct. The clean M in P29 and the bottom transition formulas has no such loop or inner hook.
+P10. The abandoned sentence begins on the lower of two short lines and continues across the next line. The words higher on the right are clear of both cancelling strokes. Their last group has two descending strokes and a stop, consistent with the abbreviation p-gpe. The beginning of the higher line stays doubtful.
+P15–P16. A barred character remains beneath the exponent n. The following struck phrase may refer to a finite index set before the change to n. Its full notation is unresolved.
+P25. The assignment stroke undulates, ends with a small head, and has no vertical at the left. The standard LaTeX command \leadsto records it.
+P33. The location image labelled M01 contains the end of the bottom marginal note. The page view locates the diagonal Dedekind note separately, and P33_c01 shows its words. No fourth note was added.
+The detached drawing in the base reproduces the single bent stroke that separates the torsion formula and the following revision. Its corner is visible in X09_c01. There is no separate drawing after the final formula.

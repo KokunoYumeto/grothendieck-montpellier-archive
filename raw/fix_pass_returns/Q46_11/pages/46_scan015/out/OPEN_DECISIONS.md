@@ -1,0 +1,3 @@
+P03. One offered span repeats the entire display. Only the word after degrés occupies this place, so the page keeps the display once and reads multiples in the gloss.
+P04–P05. The strike and the two standing words straddle the comparison spans. The struck start stays in P04, the standing words in P05, and X01 removes the intervening faisceau for which there is no second group of strokes.
+P25. The margin row describes new material although the base already contains its text. I set the note once at its existing location. The saved sideways close-ups were also viewed after a quarter-turn without scaling.

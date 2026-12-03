@@ -1,0 +1,2 @@
+P06 groups the legible second index and an obscured terminal relation. The reading retains the written 2 and puts the doubt only inside the cancellation. The comparison crop shows the corresponding subscript under A.
+P10 groups struck, interlinear and standing writing. The single close-up of the cancellation preserves the earlier doubtful word. A separate crop of the standing words resolves nous allons. The extra row removes bien outside the listed span because the next line starts with interpréter.

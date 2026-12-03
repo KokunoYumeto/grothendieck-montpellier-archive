@@ -1,0 +1,5 @@
+P08. The printed alternatives vary in both layout and arrow notation. The visible lower M is directly below the first M₀. Both dotted arrow labels lie to the left of their rising shafts. The dot after the digit 2 is collinear with the other shaft dots.
+P12. The two joined strokes after Pour are read as the abbreviation tt. Within the existing math delimiters a text span preserves those two written letters.
+P18 and P19. The phrase preceding (4) ends after on. Its expected a has no visible stroke. In X01_c01 the next display number has one ascending stem with a closed lower bowl. The numeral is 6. The gap in numbering supplies no basis for adding a display or changing it to 5.
+P20. The first xi has a retraced crown. The summand's upper hook is simpler but its descending stroke and separate index are visible. The sum of the coordinates settles the reading. The long upright at membership follows its left edge.
+P21. The low word under the third arrow aligns with the map from the product. It labels addition there. The separate word sous below and to the left belongs to the following sentence.

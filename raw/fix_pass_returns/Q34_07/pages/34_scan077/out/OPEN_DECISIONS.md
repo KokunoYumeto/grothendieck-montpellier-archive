@@ -1,0 +1,1 @@
+P18. The arrowhead and upper bar are distinct. The shorter stroke inside the foot of C could be a separate underline or a second pass along the foot. The transcription leaves only that distinction open.

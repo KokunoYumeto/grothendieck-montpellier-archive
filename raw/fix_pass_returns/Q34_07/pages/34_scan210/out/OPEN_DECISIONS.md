@@ -1,0 +1,3 @@
+P06. The visible fragment at the extra typewriter position has the bottom of an e. The ink does not decide whether a duplicate remained in the text or was imperfectly erased. Both readings are retained.
+X01. The printed line begins “be k-valued point”. Keep the absent article as written and record it in flags.tsv.
+Series checkpoint timing. The finishing paragraph names a checkpoint in the final call, while the checkpoint rule permits one only at a 45-minute interval. Apply the time condition in that call and finish immediately when no interval has elapsed. The final archive preserves all five pages.

@@ -1,0 +1,1 @@
+At P22 the final t is shared by the possible old and new verbs. The heavy baseline can conceal a correction of son to es or a cancellation of the full word. I kept both readings because the required singular alone does not establish a second set of letters.

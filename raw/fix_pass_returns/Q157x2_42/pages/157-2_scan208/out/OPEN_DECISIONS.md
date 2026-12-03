@@ -1,0 +1,2 @@
+P01 groups a cancelled paragraph with several formulas. Its pictorial evidence settles the two subscripts W and the raised d’s. The dense rewriting before « compatible » still permits « est » without clearly separating its letters. The doubt stays on that word alone.
+P02 has a clear crossing and first word. The closest view does not separate the end under the bar, so the existing doubt on « pour » is retained.

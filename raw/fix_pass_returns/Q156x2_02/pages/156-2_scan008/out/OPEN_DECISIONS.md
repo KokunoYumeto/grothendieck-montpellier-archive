@@ -1,0 +1,2 @@
+none
+The isolated doubled strokes below each brace in P22 are vertical, beside déf, with the reversed endpoint names underneath. I kept their orientation. The final displayed relation on G05 has two clear horizontal bars and a heavier loop immediately above them (X03_c01). CS09 does not identify that loop; it could be a retraced first stroke or part of a compound relation. I kept the agreed equality under the rule for additional corrections.

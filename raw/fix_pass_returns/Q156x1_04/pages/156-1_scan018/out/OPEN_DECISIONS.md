@@ -1,0 +1,3 @@
+P05. The point-set letter in the interlinear gloss curls left at the foot and turns back to the right, like the label of the second coproduct on scan 17. In the later phrase “pour chaque x”, the written L has a tall near-vertical stem and a simple baseline foot.
+P13–P15. The added words could be attached to segment or to branche sortante. The leader descends after sortante; its end is visible at the far right of G03. I placed both words there and retained the shorter underline under croissante alone.
+P19. The equality would normally repeat x. In P19_c03 its first letter has a closed left bowl and a plain downstroke. The x's on either side have crossing strokes. The transcription keeps a.

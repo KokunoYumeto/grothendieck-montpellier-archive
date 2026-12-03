@@ -1,0 +1,2 @@
+none
+P03_c01 landed on the line ni C instead of the cancellation. P03_c02 supplies the one close reading of the struck line. P26 and P27 prompted a location check: the sloping endpoint cases are one note, and the parenthesised title addition already belongs to P02. The separate lower folio is recorded alongside the upper one, as on scan 8. The second F subscript in the quintuplet is an inference from its slight return and the two maps; the following occurrence of the middle index is clearer.

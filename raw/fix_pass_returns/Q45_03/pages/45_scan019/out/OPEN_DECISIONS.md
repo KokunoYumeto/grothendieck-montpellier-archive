@@ -1,0 +1,4 @@
+In G01 and G04 a near-vertical line in the left margin singles out the continuation of each statement. It starts at « de t. multiplicatif » in the corollary and at « affine » in the lemma. A standard tabular left rule reproduces each mark through its last line. The long diagonals cancel the draft itself.
+P01 has one cramped annotation above the inclusion. The legible « schéma fermé » is retained and the shorter cluster is left in doubt. P06 would repeat it as a different note. The isolated left-margin traces do not supply a second sentence.
+The written star in $V^*$ and the bar in $\bar x$ are recorded separately. The stabilizer statement makes the bar a projective class without requiring an expansion of the author's star notation.
+The finishing paragraph asks for the series checkpoint and the final check in one call. The checkpoint rule gives the first 45-minute boundary. Both commands are scheduled for that boundary so that the archive has one timed checkpoint.

@@ -1,0 +1,3 @@
+P06 and P21. The note writes L followed horizontally by a membership sign and a script F. Over the corrected L in the premise, F stands above a cup with a central stroke. I used \rotatebox to preserve the vertical membership and \substack for the two levels. The wave above the final Y of the margin is separate.
+P07. The lowest correction contains two upright bars, a baseline letter, a cancelling zigzag and a lower L. I represented the surviving restriction and kept the obscured former index doubtful.
+P21. The place list describes an absent note, but the base already has it. I used its existing location for the reading of the right-hand note.

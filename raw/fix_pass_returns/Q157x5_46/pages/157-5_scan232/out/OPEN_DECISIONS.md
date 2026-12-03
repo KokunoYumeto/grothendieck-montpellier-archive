@@ -1,0 +1,3 @@
+P06. Below the inclusion is a curved, descending stroke tapering to the left. A second bar for subset-or-equal would run along the base. I retained the comma at its actual position with \underset{,}{\subset}.
+P08 and P09. The hooked sign recalls scan 231 P02, where it follows a separate d. No such d precedes it here. The terminal 9 in 139 has a cupped shoulder and long straight stem, unlike the shorter single curve on scan 231 P03.
+P17 and P20. The closed entry loop and interior stem distinguish the calligraphic U in the theorem's premise from the open entry of U before the hyphen in its first condition.

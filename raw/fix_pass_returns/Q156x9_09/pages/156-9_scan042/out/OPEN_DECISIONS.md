@@ -1,0 +1,5 @@
+P12, P20 and P21. The candidate descriptions distribute diagonal ink between an arrow label and two marginal texts. The underlines, words and numbered clauses form one diagonal block. I set it once in P20. I reoriented the supplied pictures for reading at their native scale after inspecting them in the supplied orientation. The heading and the end of the category name retain local doubts.
+P07 and P11. Both indices have the same pen path. The designation of the magasin favours a script M, but this page alone also permits mu. I kept the same two readings at both sites.
+P10. The strike masks the central letters even in the close-up. The page retains the base doubt under the cancellation.
+P13. The first close-up landed on the following formula because both formulas share G05. The second shows the intended complement and primed S.
+P16. Its place includes the qualifier at the right edge and the capital on the next line. The close-up resolves the capital; the two plausible readings of the compressed qualifier remain open.

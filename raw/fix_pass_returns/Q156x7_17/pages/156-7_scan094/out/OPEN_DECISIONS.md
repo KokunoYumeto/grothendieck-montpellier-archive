@@ -1,0 +1,4 @@
+Both power-set P's here have a separate, sharply angular flag on a straight mast. I used the Fraktur form. The comparable P on scan 93 has a much longer curled lower-left stroke, leaving its alphabet open there.
+At P17–P18 the lower tip of the C-shaped body turns down, more plainly at the second occurrence. The C of the complement in P10/P12 has a round shoulder and an unhooked lower arm. The fully drawn G in the support formula resolves the short forms in context.
+At P20 I kept the downward-opening arch directly below A and the M below it using a substack. This preserves the vertical presentation of A as a subset of M.
+The finishing instruction requests a checkpoint in the feedback-and-finish invocation. That invocation is timed for the 45-minute checkpoint, so it also satisfies the restriction on checkpoint frequency.

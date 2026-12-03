@@ -1,0 +1,6 @@
+G01 has a faint upright and shoulder immediately after est. The close-up X01_c01 supports h but does not recover its entire body. The existing doubt was left in place, so no additional correction was entered.
+The blank relation signs and blank names of points were treated as on scan 27. I used the printed letters and the spaces between them for the transcription and the surrounding sentence for the direction of the maps.
+At P11 the old clause has room for la donnée between pour and the underlined R. Its lower (T has no separate closing parenthesis that I can trace. The replacement above it has both parentheses, with (T) set lower than R.
+At P18 both alphabetic forms remain at each of three source positions. I took T as the later type because this is the group on T. The displaced, repeated left parenthesis has the same shape at both heights and was treated as a retyped delimiter. The target impressions on S are single.
+At P27 the dot over i and the n beneath it are independent. The rounded preceding cell does not establish a separate o as securely. Both possibilities for the underlying type are retained.
+At P34 the right side is faint after the onset of u. At P36 and P38 portions of whole letters have dropped out. The visible ends of words and the limited restorations are specified in the decision rows.

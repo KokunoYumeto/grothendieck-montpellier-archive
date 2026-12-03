@@ -1,0 +1,1 @@
+The two left-pointing arrows under lim in the last line duplicate one another. G05 shows both, and X01 isolates the second arrowhead. The transcription keeps both projective limits. The usual finite-colimit requirement would change the direction of one plainly written arrow.

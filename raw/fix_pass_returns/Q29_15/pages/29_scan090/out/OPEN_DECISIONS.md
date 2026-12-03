@@ -1,0 +1,4 @@
+P05 and P24 retain the two written forms recorded in flags.tsv. The notation one would expect is supplied by the preceding lines on this leaf.
+The upper horizontal path of the large diagram has an ink stroke through its arrow as well as through the group on its right. The transcribed deletion encloses both. In its lower right corner I is written over the former μ. Some matter under the cancellation and the small group before the equals sign of the quotient remain doubtful.
+The locator called P26 an additional note. Its complete text belongs at the existing position beside the large diagram. I retained one note there. In X03_c01 the small curl before the upper cohomology term joins a line; it does not supply enough letters for a separate word « composé ».
+The short underline under μ in the first coefficient is distinct from its two descenders. The standard LaTeX command \underline records that stroke.

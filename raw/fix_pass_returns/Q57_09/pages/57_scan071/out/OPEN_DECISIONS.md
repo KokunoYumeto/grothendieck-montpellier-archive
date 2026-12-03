@@ -1,0 +1,3 @@
+The pencilled Commentaires stands alongside the heading, where the base already includes it. I retained it once. The pair of strokes alongside the underlined paragraph is a separate marginal mark.
+On G03 the source index of the first Pic is much heavier than the plain X in the inverse-image equality. X is legible, but a former Y cannot be distinguished from retracing. The right end of the horizontal shaft is slightly thickened; its direction also agrees with the clearly headed NSL arrow.
+The terminal feedback instruction names the checkpoint script, which saves a ZIP on every invocation. To preserve both that instruction and the 45-minute cadence, the closing call is timed to the first checkpoint.

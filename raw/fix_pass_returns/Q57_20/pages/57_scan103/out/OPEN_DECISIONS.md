@@ -1,0 +1,1 @@
+The first Pic argument superposes the diagonal strokes of X and the curved bottom of U. Keeping both accounts for the crossing. Their order follows the corollary's source and target; the ink alone does not date the strokes.

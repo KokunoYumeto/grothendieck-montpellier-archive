@@ -1,0 +1,5 @@
+P05. The two-stroke sign after ou has a level top and a shallow dipped lower stroke. Its lower contour matches the abbreviated même in the margin of scan 258. I use \(\overline{\mathrm m}\) for the visible abbreviation.
+P08. The observational reading recorded the absence of an article. The alternative that preserves the surrounding drawn stroke is the one that fits the paper.
+P14. The generated place is inside the argument of an existing underline. I retained that outer group as plain braces through X01 and set the underline inside P14. This keeps the complete phrase and its T in their original positions.
+P15. The final diagonal reads Z rather than a sigma. It crosses a finer central upright shaped like the stem of the preceding T. The overwritten-letter reading and the single retraced Z remain alternatives. The dark marks around en could be cancelled or retraced quotation marks.
+The packet requires its checkpoint program in the feedback-and-finish call and otherwise restricts checkpoints to 45-minute intervals. No periodic interval elapsed during the reading. I treated that separately prescribed closing checkpoint as part of the final call.

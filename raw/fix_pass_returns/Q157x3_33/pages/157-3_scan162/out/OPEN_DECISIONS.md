@@ -1,0 +1,1 @@
+The margin sign after peut-être and the sign after revient au have a straight bar over a hooked lower stroke. Both are set as the barred m abbreviation for même. The asterisk occurs beside the main text. The slanting note begins directly with et.

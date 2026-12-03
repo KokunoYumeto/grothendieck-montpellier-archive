@@ -1,0 +1,2 @@
+The two diagrams offer a linear rendering with arrows and a diagram rendering with dashes. The text calls them exact sequences, and at least one shaft in each has a thickened tip. Their arrows are set in the supplied tikz-cd form, retaining the existing notation for the handwritten ideal.
+P13 has a second star and a stroke that meets it from the upper left. Both cancellation and retracing fit the overlap. Cancellation leads because the coefficient already carries a star.

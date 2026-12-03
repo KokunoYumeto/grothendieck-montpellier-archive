@@ -1,0 +1,3 @@
+none
+
+The mark at P06 has a separate middle bar. I kept membership and interpreted the later ideal notation as applying to the principal ideals of these elements. This leaves the compressed qualifier at P07 uncertain. The rule starts partway through its ink, so its precise start among the uncertain letters cannot be assigned. At P12 a short free stroke lies below the plus and the second Q; I represented the extra line over that extent without assigning it another algebraic operation. At P17 the horizontal connector has a right-hand head. I retained it and flagged the mismatch with the earlier explicit product. The crossed letters after surjectif stay doubtful.

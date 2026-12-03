@@ -1,0 +1,3 @@
+P01. The first band's top cuts through the display. P01_c01 and P01_c02 were taken from page.jpg. The right Hom has an index but no localized underline distinct from the printed music ruling. It is transcribed plain.
+P11/P12. The two sides of the comparison are a ring name with a retraced arm, and an interlinear k-hyphen. Neither has a detached subscript zero. The low hooked digit in the half-additive indices is separated from its numerator by a slash.
+P18. The lower arc runs below the line of text « d'où ». It has a left head and the same two-waved comparison mark as the upper arrow, and belongs with the two objects of the last diagram.

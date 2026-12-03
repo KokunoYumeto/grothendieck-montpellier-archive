@@ -1,0 +1,2 @@
+The old letters and indices of the two left-hand vertices overlap the initial-object signs. The long diagonals belong to those ovals. I have distinguished the earlier strokes from each standing empty set, leaving their exact readings open.
+The parenthesized crossing before p. 1 has two independent flanking curves. I read it as the diagram label (*). The later proposition reference has only a descending arc and remains open.

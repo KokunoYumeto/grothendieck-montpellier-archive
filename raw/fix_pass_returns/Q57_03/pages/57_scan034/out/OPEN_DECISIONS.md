@@ -1,0 +1,2 @@
+The insertion leader passes under and as it turns toward the gap after Unicity. A separate stroke begins beneath the first c of commutativity. The longer ruling starts at the foot of the f in of, turns back below the i in abelian, and resumes under schemes on the next line.
+The finishing paragraph calls for the checkpoint script and finish.py together. The checkpoint schedule permits a ZIP at 45 minutes. I aligned the final call with that first scheduled checkpoint.

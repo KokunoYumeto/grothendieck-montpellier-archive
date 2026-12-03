@@ -1,0 +1,2 @@
+P04–P05. The independent curve before the accented e opens the aside. At the right edge a parenthesis belongs to the argument of the last Omb, and I could not distinguish a second closing stroke. I kept the visible opening and recorded the edge here.
+P12. The two short horizontal strokes stop between the two verticals. I transcribed an overwritten equality followed by the parallel relation. The long diagonal cancellation applies to the whole argument through P13.

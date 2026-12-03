@@ -1,0 +1,2 @@
+P01. The comparison treats both diagrams and their captions as one place. I kept the original diagram layout and placed the doubts at the individual labels. The single view of the cancelled heading leaves parts of its two lines unreadable. I retained their existing doubt marks. The enclosing line leads to the three-line note below the diagram.
+P02. The two star-keyed entries form a single marginal note. The circle over the second Isom is distinct from the disputed cross after μ.

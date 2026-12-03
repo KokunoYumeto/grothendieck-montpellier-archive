@@ -1,0 +1,1 @@
+The repeated d-label has a hatching in its upper-right corner, of varying density, at the statement and three times in the proof. The final diagram writes d alone. I kept the old mark as a doubtful struck prime and the standing label as d throughout. Both consequents in the formula retain the overwritten d beneath c. Their uncancelled primes are legible.

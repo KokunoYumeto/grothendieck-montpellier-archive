@@ -1,0 +1,3 @@
+For the recurring F reading, the unretouched capital in F=X and the right F in the diagram each have two arms. P01 has the same capital plus the older round G at the left. The older trace is not a second adjacent letter. The narrow, pointed M in F=X has the same form as the M following X on scan 84.
+The two margin candidates point to one diagonal question. P22 records it; P23 is empty. The two upright marks that remain in P23_c01 already have their own rules in the base text.
+P03 lies inside an existing math span. I retained that span around the single retraced occurrence of omb. The agreed final parallel relation and the preceding barred relation have different ink; I flagged the resulting conflict without changing either sign.

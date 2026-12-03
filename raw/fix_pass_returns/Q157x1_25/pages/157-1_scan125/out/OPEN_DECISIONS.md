@@ -1,0 +1,1 @@
+The manuscript hand and the printed footer supply different evidence. Clear white space over the handwritten Correze supports its unaccented spelling. In the footer, parts of several uprights and dots disappear with the upper part of the impression, so the affected accent readings remain open. The signature is a single connected flourish.

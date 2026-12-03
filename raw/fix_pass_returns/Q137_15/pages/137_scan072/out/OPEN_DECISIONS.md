@@ -1,0 +1,3 @@
+The staff ruling passes through several indices. P01 and P03 preserve upper traces as doubts because the ink does not distinguish an abandoned mark from a standing one. P12 has two separate crossed blue marks. P13 has two separate round zeros and a lower star.
+P10 and the functor subscripts in P18 use a simple C. The universal-complex arguments in P11, P15, P17 and P18 have an inner upright. The reading preserves this difference even in the middle row, where the lower stars cease.
+The downward arrow from Tot leads to an explanatory two-line caption. The phrase at the right of that diagram is part of the body and has no separate marginal copy.

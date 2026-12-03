@@ -1,0 +1,4 @@
+P20. The hatching is at shaft height across the whole first upper link. I used a phantom TikZ arrow bearing a struck arrow label to show this cancelled link. The hatching conceals the old arrowhead.
+P32 and the following three lines. The two horizontal deletions belong to earlier wording. Four oblique strokes cover the revised passage as a block. They cross the first label, the two size conditions and reach fidèle in the conclusion. The affected text is set in adjacent balanced deletion groups because P34 has its own row.
+P41 and P42. For the sloping notes I also viewed the two existing tool close-ups rotated at native pixel scale. P41 is actually in the upper left of G01. P42's enclosing curve returns under the last word, while ordonnée has a separate underline.
+P27. A missing opening math delimiter in the preliminary reading of the slice was restored without changing its words or signs.

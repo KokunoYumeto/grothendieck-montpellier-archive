@@ -1,0 +1,2 @@
+The margin reference has « cf » at the right of the slanting line after S. Its continuation (*) p. 202 starts at the left. The mark beside the brace in the main text belongs to this note.
+The three prose signs resembling an equals sign have the hooked lower stroke of the abbreviation for même. I used the same barred m for all three. The compact prefix at P26 has no clearly separable pair of such strokes.

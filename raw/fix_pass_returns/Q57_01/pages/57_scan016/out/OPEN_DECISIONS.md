@@ -1,0 +1,2 @@
+The lower-left diagram is written upside down relative to the definition. I viewed the same G02, G03 and P15 close-ups rotated 180 degrees at their saved pixel dimensions. No new portion of the scan was cut for that view. I transcribed the diagram in its own reading direction.
+At P17 the physical edge removes the lower parts of two characters. I retained the visible alternatives locally and supplied no relation between them.

@@ -1,0 +1,2 @@
+The abbreviation after « de » occurs twice. At P07 its lower stroke visibly curves. In « et de … pour les deux autres » it is flatter, with a short rising middle. Both stand in the same grammatical construction. I used $\overline{\mathrm m}$ for the barred m in both places, following CS09.
+At P13 the end of one line reads « des » and the next begins « ces ». Removing the first determiner would regularize the sentence but would suppress visible strokes. Both remain, with a flag.

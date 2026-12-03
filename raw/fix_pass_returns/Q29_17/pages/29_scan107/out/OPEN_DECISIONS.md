@@ -1,0 +1,3 @@
+none
+
+The coordinates selected at P02 and P11 are drawing instructions. I retained them and read the actual branch labels and pen marks on their pictures. For X01 and X02 the missing marks lie within mathematical drawing code (the latter adjoining P11, tagged math); crop.py provided their first close-ups beyond the ordinary allowance. The note at P05 uses an oval and two upright strokes to identify the ring with A. For P07–08 the large hats extend over the start of the subscripts, and the two p's have the same pen skeleton as the p's in the residue fields; the first is more heavily retraced. The difference between space and ring in those two equalities is recorded in flags.

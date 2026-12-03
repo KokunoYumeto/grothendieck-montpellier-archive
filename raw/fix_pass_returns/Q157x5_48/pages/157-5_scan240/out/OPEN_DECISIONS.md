@@ -1,0 +1,2 @@
+P05 and P14 extend across a line break. The initial observations cover the visible anchors; after the readings were released, the continuations were checked in P05_c02 and P14_c02–c03 against G02 and G04. The first observations are retained. The strokes under the two cancellations that remain ambiguous are left doubtful.
+P16 has a separate short dash before topos. The first group can be read pro; there is no securely identifiable first t for proto. Both possible expansions are retained in that order.

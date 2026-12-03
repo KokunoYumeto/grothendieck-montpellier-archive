@@ -1,0 +1,3 @@
+P05, P07 and P11. Both M and C contribute visible strokes. P05 and P11 have the open C continuing beyond the inner letter. P07 has a stronger M-upright descending beyond the C-arc. I recorded both letters. Where the strokes do not establish which was later, the source of Ind and the subject of the conclusion settle the order.
+P12 and P24. The underline of équivaut starts beneath q. The underline of rigide surrounds the listed stretch in the base, so the answer gives the word alone.
+X02 and X03. Both listed changes replace mathematical equals signs with the barred-m abbreviation on their own close-ups. The lower hooks agree, including at the beginning of the line before faux.

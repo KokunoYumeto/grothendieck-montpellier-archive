@@ -1,0 +1,2 @@
+P02 and P10. I considered cancellation and retracing separately. In OPS the loops account for the crossing, as on scan 167. In n'ai the thickening lies within the single first letter. Neither requires an additional struck word.
+P19 and P23. The first subscript is heavily traced, the second is a much flatter, shorter stroke. Both stand under the product sign, where the object x is the common target.

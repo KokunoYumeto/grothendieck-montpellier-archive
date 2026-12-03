@@ -1,0 +1,3 @@
+P09. The closing stroke after the endpoint turns at its foot only. I retained the parenthesis and flagged the mismatch. The compact third stroke beneath the equality and the surviving central stem in J are recorded separately.
+P23 and P24. The locations provided were the entire page. The equation J = I ∖ ∂I is already in the display. P23_c03 and P24_c01 show the same three-line note. Turning P24_c01 level in memory at its original scale helped read the diagonal text. I set it once at the ray formula.
+G04 last line. The crossing between qui and tient ends at a descending g, with no following ure. I retained the written fragment fig.

@@ -1,0 +1,2 @@
+The formula number lies at the lower edge of the scan. After the two close-ups of the limit indices and the overwritten argument, the crop tool declined a further cut of the number because the page allowance had been used. G05 and page.jpg leave its internal punctuation unresolved. I kept both forms, with the series of full stops first in view of Proposition 3.2.
+The two low curves around the enlarged F face each other. I treated them as parentheses and left the obscured first letter doubtful.

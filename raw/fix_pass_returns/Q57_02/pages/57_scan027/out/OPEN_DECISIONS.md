@@ -1,0 +1,2 @@
+P20 and P21. The relation directly following h_*(A) has a continuous C-shaped left side. The final relation in the same display has several intersecting loops and stays doubtful. The next line at P21 has a distinct left barb under the wave, as does P03.
+P05. Two successive forms occupy the source-map name and its target. The diagram and the two remaining dark strokes support h and Y as the later forms. The canceled target is only partly recoverable.

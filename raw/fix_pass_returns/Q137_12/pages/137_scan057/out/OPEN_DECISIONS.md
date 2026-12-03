@@ -1,0 +1,2 @@
+The supplied group cuts off both ends of the formula. I used the page overview to select native scan details of each argument and of the last word. X01 covers the opening prose, which agrees with the text.
+The high strokes on the two right-hand arguments have two limbs without a cross-stroke. Their paired position and the reversed Hom arguments identify the dual signs. The checkmark example in CS12 has a different construction.

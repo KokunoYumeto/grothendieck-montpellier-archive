@@ -1,0 +1,2 @@
+The three margin rows initially point only to the whole page. I recorded the left-hand identity-arrow note before the right-hand cardinal inequality. The lettered rows order them the other way. P40 is decided on P41_c01 and P41 on P40_c01. Each shows the corresponding note at scan detail.
+At the bottom a curve that the base prints as an opening parenthesis is joined to the insertion leader. I recorded that misidentified pen stroke in extra.tsv because the curve falls just outside P38.

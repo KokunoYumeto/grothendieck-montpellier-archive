@@ -1,0 +1,2 @@
+The four free-standing two-stroke signs each have a hooked lower stroke under a bar. I used the cheat sheet's $\overline{\mathrm m}$ for the abbreviation of même. After fb in P11 the strokes are small, raised, and curve alike. I kept the superscript sign there.
+P03 and P07 each combine several edits in one row. I kept the supplied doubt marks under the opaque strikes and decided the visible replacement words separately. At P19 the close-up shows the insertion leader above par. Its lower word has no independent crossing stroke.

@@ -1,0 +1,3 @@
+P02 and P25. The callout after catégories lies below its baseline. I used a lowered star there and kept the parenthesized star in the slanted note. Its independent curved leader points down and right toward 4.9.6.2. I represented that direction with \searrow.
+P08. The slanting marks just left of the display continue the marginal note, including its parenthesized callout. I excluded them from the left-hand product. X01 shows the first lower prefix again in the prose.
+P18. The first index, arrow and last part of the product index are crossed out too heavily to separate. I retained the supplied tentative reading within the deletion.

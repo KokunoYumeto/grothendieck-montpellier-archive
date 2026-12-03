@@ -1,0 +1,2 @@
+G01. X02_c01 checks the parenthesis p ≠ ℓ in the first case. X04_c01 shows a clear > in the second p > 0. Keep it despite the transition to the characteristic-zero base and flag the repetition.
+Extra row 2. Its reading of the French abbreviation for même comes from G02 with P26_c01 as comparator. The earlier picture named X02_c01 shows the check of the characteristic on G01; it supplies no evidence about this word.

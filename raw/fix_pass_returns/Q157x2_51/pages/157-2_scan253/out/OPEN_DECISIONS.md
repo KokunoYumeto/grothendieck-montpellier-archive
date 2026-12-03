@@ -1,0 +1,2 @@
+Both margin rows point to M01. M01 contains the oblique NB only. I used G02 for Oubli, M01 and the adjoining lines for NB, and viewed the same M01 pixels upright to follow the diagonal writing. The two superscripts beside the proper pullback have comparable loops and stems. The ink does not decide d against q in both.
+The interlinear words before inclusion begin at the tall f. I retained the visible insertion and flagged the missing preposition.

@@ -1,0 +1,3 @@
+P13. The upper stroke and hooked lower stroke after lui are the abbreviation illustrated in CS09. I used the standard overline on a roman m to retain the written sign.
+Heading. X01 shows an upright ending above a broken underline. The stroke at the foot could absorb the dot of the existing exclamation mark; a numbered lemma is possible. The rule for extra.tsv requires a plain correction, so I retained the heading.
+P04/P15/P16. The cancelled label above the definition is smaller and crossed on a slant. The four standing labels in the identity and the image notation have broad ovals and horizontal bars. I kept the doubt on the cancelled label alone.

@@ -1,0 +1,2 @@
+The title continues below G01. The page overview located its remaining lines; X01 shows the separate down-and-back ending after the n of Transformations.
+Checkpoint timing: the feedback paragraph mentions series_checkpoint.py in the finishing call, while the checkpoint rule explicitly forbids saving at other than 45-minute intervals. That script always saves when called. The finishing call will run it only if the interval is due, and will write FEEDBACK.md and run finish.py together.

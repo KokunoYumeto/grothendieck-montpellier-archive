@@ -1,0 +1,3 @@
+P09. The brace ends after its second line. The isolated Sous-g falls outside the comparison span, so its ending is corrected separately.
+P10–P14. Bare z has two compact bends. Before (μ) the sign is taller and has a long returning foot. I used the small fraktur letter for the first form and the calligraphic capital for the second. The three overlaid vertical passes on P10_c05 occupy one band; the adjacent equality edges have two separated strokes. The overwritten label below the last horizontal was kept on that edge.
+P23. The five pen touches stand on their own line under the sentence. I set them as a short centred divider.
