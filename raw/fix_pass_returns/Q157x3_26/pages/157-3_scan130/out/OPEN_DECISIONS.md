@@ -1,0 +1,2 @@
+In X03_c01 the underline starts and stops partway across letters. Whole-word emphasis would cover the initial s and final if, which are visibly outside it. The transcription marks the letters it touches, from u to t, and the extra row describes the endpoints.
+P16. A dotted i supplied from the preceding formula would restore the advertised inverse. The close-up has a continuous v-shaped return where the neighbouring i has separate ink for its dot. The visible v is retained and the discrepancy is flagged.

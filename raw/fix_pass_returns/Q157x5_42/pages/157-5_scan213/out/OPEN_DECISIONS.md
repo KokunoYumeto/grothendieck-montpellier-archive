@@ -1,0 +1,1 @@
+At the first finite-limit sign the rule ends in a thick cap (X01_c01). The alternatives are an underline and a right arrow. The explicit colimit signs on G01 have a return stroke. I kept the underline where no distinct return was visible.

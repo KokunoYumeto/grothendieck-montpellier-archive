@@ -1,0 +1,5 @@
+P05 and P08. Both first arrows had been rendered headless in the agreed readings. The tips have different shapes: u₁ ends in a thick point, u₂u₁ in a short upturn. Each points right and is consistent with the named composite.
+P10. One distinct parenthesis survives before the equality. The earlier smaller strokes in the first Ch overlap the standing letters. The candidate for what was rewritten keeps its doubt mark.
+P11. A closer look was needed because the category named after the representing interval seemed incompatible with the functor’s domain. The mathematical close-up allowance supplied P11_c01 and confirms a plain X.
+P13. Both τ's and the prime are visible. The insertion describes the reverse of the displayed operation. Its order is preserved.
+P20. Two short vertical strokes lie above the middle of the lower Hom and below the source in the line above. A double prime after the lower word would need to stand farther right. The transcription uses the standard commands \underset and \Vert for the vertical equality between these expressions.

@@ -1,0 +1,3 @@
+P19. The tool isolates the article. Its ending is overworked and the singular verb settles the article. The adjacent noun ends in a single stroke with a small downturn, which does not independently establish a plural s. Its existing uncertainty is retained.
+P23. The two words under the cancellation sit above the line and have leaders below them. The surviving la is aligned with par and plus. The insertion markup therefore covers the cancelled upper words.
+P24. The extra comparison X01_c01 tested the priming of the two lower clause labels. They have one heavy prime and two primes crossed by a diagonal respectively. It supplied a comparator for the standing reference. The clause labels themselves needed no edit.

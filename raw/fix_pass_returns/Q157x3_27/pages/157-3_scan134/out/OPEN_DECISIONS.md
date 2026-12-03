@@ -1,0 +1,2 @@
+P02. The low mark after q could initially look like an index. Its teardrop and short tail differ from the upright subscript 1 of X on the same page. It is transcribed as an intrusive comma.
+P12. The comparison with the d in id on the same page resolves the second label. The faint curved trace above the final X meets its black stroke and differs from the heavy, freestanding bars above U. The final object is X₁.

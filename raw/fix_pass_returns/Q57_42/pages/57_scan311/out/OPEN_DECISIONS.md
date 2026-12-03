@@ -1,0 +1,2 @@
+The two raised loops in the existence question are distinct. Its Artinian qualifier begins with a descender like the p of plat on the line above. Local has a different initial, and plat has a different ending. The intervening strokes suggest ponctuel without resolving all its letters, so the doubt is confined to that word.
+The right-hand arrow reaches a single marginal note already represented in the base. Its text is recorded once at that location.

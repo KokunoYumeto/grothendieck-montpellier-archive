@@ -1,0 +1,1 @@
+The curved line through the tops of C'est la on G03 continues unbroken under Pour and its formula. I treated it as an insertion leader and preserved C'est la. For P18 the line starts and line ends are split across M01 and the rest of the lower margin. Two overlapping close-ups, also viewed turned at their saved pixel scale, establish the order of the three Quillen classes.

@@ -1,0 +1,3 @@
+Two listed spans start one cell too far to the right in the base text. At P13 the last l of qu'il belongs to a single o/l overtype. At P22 the last s of passes is itself crossed out. Each adjoining extra row removes the duplicate character, while the listed row supplies the complete correction.
+At P09 several impressions share the cell of the v in Recevez. The old g and the final v can be distinguished. The tall stem of a possible b is less secure, as is the relative order of the discarded impressions.
+At P39 one close-up covers the cancelled last word and the other covers the preceding standing addition, including the number. The old reading of the covered word remains doubtful.

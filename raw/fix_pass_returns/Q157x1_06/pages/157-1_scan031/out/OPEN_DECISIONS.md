@@ -1,0 +1,3 @@
+P08. The listed span covers only the doubtful word; its underline begins in the surrounding base text. X01 removes that outer underline command and leaves its balanced grouping in place. P08 restores the stroke from q through the ending, as shown by its close-up. This divides the two edits at the boundary the page tool uses.
+
+The feedback paragraph pairs series_checkpoint.py with finish.py, while the checkpoint rule permits a checkpoint only at 45-minute intervals. This run reached its last page before the first interval. The finishing call tests the elapsed time for a checkpoint and runs finish.py with the newly written feedback.

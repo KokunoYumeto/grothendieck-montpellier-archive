@@ -1,0 +1,2 @@
+P10. The reference following induise has a detached, multiply crossed star (P10_c02). After définir the opening parenthesis joins a single looped crossing (P10_c01), as in the compressed references on scan 257. Both refer to the pullback construction. Their different shapes are retained.
+P14/P16. A retracing without a recoverable separate letter is described in the decision. In P16 a thinner curved letter is independently visible beneath M, so the overwritten reading is retained with a doubt mark.

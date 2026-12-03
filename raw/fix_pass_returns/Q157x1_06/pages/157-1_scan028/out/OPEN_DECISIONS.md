@@ -1,0 +1,1 @@
+P18 has a closed pen loop below and just left of the definitional equality. It could be a small circle or zero. The strokes establish neither its grammatical role nor attachment to the preceding parenthesis. An empty LaTeX base with a subscript places the open reading where the ink lies. The lettering above the equality is a separate abbreviation.

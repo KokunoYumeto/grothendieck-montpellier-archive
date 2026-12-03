@@ -1,0 +1,3 @@
+The first homological degree point at the agreed place P13 is much fainter than the second. X01_c01 checked a possible missing subscript under the mathematical close-up allowance. It shows a dark point and a minute adjacent fleck, so the existing single degree dot stands and there is no extra row.
+The page ends mid-discussion without defining p and p'. The variance flag at P14 uses the usual assignment of p to S and p' to S'. An isomorphism may of course be displayed by its inverse.
+The final-call wording mentions the checkpoint script, but the timing rule permits checkpoint ZIPs only every 45 minutes. The script always saves when invoked. I use the elapsed-time test in the finishing call, so a checkpoint is made only if due, and feedback and finish.py stay together.

@@ -1,0 +1,4 @@
+P04 and P05. The cancelled words were each inspected once. Both low zeros and the two primes are distinct. Neither comparison with the standing clause nor the syntax supplies the lost endings.
+P07. « Clair » in G03 and the word agreeing with « équivalence » in G01 have different exits. The longer, bent exit can absorb an e. The agreement settles that reading at medium confidence.
+P22. The word after Si has no separately raised abbreviation letter. The flat ending is read in its sentence as « finalement ». In the same orientation as the note on scan 296, the large mark has the curved stroke of 2. Two rules stand under prouvé on this page and one on 296.
+The references on 296 and 297 were placed side by side at their saved scale. The ambiguous middle digit in the former turns back up inside its bowl, unlike the zero of 10. The two clear sixes in 462-63 here and the identical section number support 463 on 296. Its decision was updated and the page scripts rerun.

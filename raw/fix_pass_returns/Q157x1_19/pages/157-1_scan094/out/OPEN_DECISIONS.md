@@ -1,0 +1,1 @@
+P01 et P03. Au premier renvoi, un a repassé est lisible, mais les deux pieds de la marque haute se rejoignent. Au second, les primes sont distinctes et un a et un b se superposent. Leur ordre est déduit du b'' lisible au bas de la page. Pour P10, à figure déjà dans le texte avant la plage à remplacer. La suppression porte donc sur la finale de l'ancien aux.

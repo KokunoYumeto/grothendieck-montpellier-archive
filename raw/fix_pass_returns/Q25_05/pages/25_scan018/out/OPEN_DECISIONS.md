@@ -1,0 +1,3 @@
+La lettre manuscrite qui désigne la famille a une panse arrondie et un retour horizontal intérieur aux trois endroits. G et S de fantaisie restent compatibles. Le E de CS10 a une taille resserrée au milieu que ces trois formes n’ont pas. J’ai conservé la même alternative avec les particularités de chaque tracé.
+Dans 3.2, G04 coupe le bas de l’inégalité. X08_c01, pris sur la page, montre la barre oblique sous >. La correction vers ≥ était déjà consignée dans la première lecture et ne demande aucune ligne supplémentaire.
+Dans f(Z), le Z sombre est certain. Je lis le trait diagonal secondaire comme une ancienne frappe X et je conserve les deux frappes selon la convention de la page.

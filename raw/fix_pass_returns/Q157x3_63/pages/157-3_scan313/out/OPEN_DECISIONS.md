@@ -1,0 +1,1 @@
+P24. The provided margin picture omits several line endings. I located the complete note on page.jpg and read the resulting close-ups along the slant of the handwriting. The bars meet the length of the Roman numeral; the preceding words do not have a separate underline.

@@ -1,0 +1,4 @@
+P05 and P15 both have a struck looped stem immediately before the untouched coefficient F_X. The lower loop is longer in P15. In both, the upper crossings prevent a decision about a separate star.
+At P13 the short uncrossed base-point wave is less distinct than the x in P11 and the compact crossed x in P15. The three formulas refer to the point x chosen in the fibre. The z in P05 has a zigzag and a returning stroke.
+X01_c01 shows two short equality strokes in y=f(x). The longer line below them crosses f. I kept the original equality. The detached brown mark above the end of « interpréter » has no clear connection to the last letter or to a note.
+The feedback instruction names the checkpoint writer at the end, while the checkpoint rule reserves separate archives for 45-minute intervals. I applied the interval rule in the finishing call. The complete final archive and its verified Downloads copy are produced by finish.py.

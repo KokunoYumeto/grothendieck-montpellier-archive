@@ -1,0 +1,1 @@
+The margin runs diagonally across the corollary heading. I inspected M01 and each of the three overlapping P13 close-ups as saved, then turned those same whole pictures at unit scale to follow the note. No new scan area was taken for that change of orientation. The final digit of the locator remains open.

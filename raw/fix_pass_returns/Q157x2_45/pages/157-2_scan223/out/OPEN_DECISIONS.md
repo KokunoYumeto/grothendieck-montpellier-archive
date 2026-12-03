@@ -1,0 +1,2 @@
+P17. Both script fonts offered can represent a handwritten capital. I used \(\mathscr X,\mathscr Y\) for the shapes repeated in the displayed substitutions on G05. Their curved arms distinguish them from the plain \(X,Y\) on the same line.
+P20. The horizontal at the fork before \(X\) could be an arrow or the cancellation of a \(Y\). The single close-up of this struck place leaves both possible, so I retained the supplied doubt.

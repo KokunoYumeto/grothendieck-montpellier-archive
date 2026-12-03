@@ -1,0 +1,3 @@
+P01. Les deux indices épais figurent à la place du même coefficient. Au premier, la reprise retourne en crochet; au second, elle s’étale en trois traits. J’ai conservé la surcharge en exposant et laissé le nombre de primes sous-jacents ouvert.
+P09. Le e de l’article est visible avec une petite touche haute à sa droite. Un repentir d’élision et une touche étrangère au mot restent possibles, sans trait qui autorise à biffer le e.
+G04. Le premier Hom et le second ont deux cibles matériellement différentes. Le premier chapeau est biffé, le second intact. La ligne supplémentaire vise la première occurrence.

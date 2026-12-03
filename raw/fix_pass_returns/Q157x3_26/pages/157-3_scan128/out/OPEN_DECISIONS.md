@@ -1,0 +1,1 @@
+P17. Two readings can be placed in a doubt mark, or the overwritten number can be transcribed in sequence. P12_c02 gives a clear comparator for the thin 8 and P17_c01 shows the heavier crossed 7. Both digits are recorded in that order. The adjacent reference still reads W(8), so the discrepancy is flagged without assigning a new numbering to the whole page.

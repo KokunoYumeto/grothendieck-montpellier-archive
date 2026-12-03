@@ -1,0 +1,2 @@
+At P07 the scan distinguishes two overlapping digits but does not date the strokes. I used the separately inserted component condition to order the old 0 and the standing 1. In contrast, the 1 at the end of the bound on scan 227 has no closed lower loop.
+The superscript on f in the agreed cohomology row P10 is a compressed raised mark. X01_c01 shows it next to the opening parenthesis. Its trace and the pullback comparison give no grounds for changing the supplied star.

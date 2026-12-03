@@ -1,0 +1,2 @@
+P23. The N.B. runs diagonally beside the paragraph. Its two lower signs could both have been taken as dots. The closer view shows white enclosed in the first and a filled second sign. The separate little oval above the second right-hand class belongs to the line above.
+P22. The compact mark between the comma and « et » has a loop and a tail. Both the ampersand and a compressed question sign are recorded because the scan does not separate a dot.

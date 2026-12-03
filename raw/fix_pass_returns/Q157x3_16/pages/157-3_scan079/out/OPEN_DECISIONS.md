@@ -1,0 +1,4 @@
+P03. The ink at the first reference runs into its opening parenthesis. The reference after « l'inclusion » on the same page shows a clearer star. The earlier label on scan 77 has a detached bracket and only a three-armed fork.
+P16. A tall cancelling or retraced stroke covers most of the abandoned prefix. The short terminal stroke could be the end of a letter or a hyphen. The underlying word keeps the first reading's doubt.
+P20. The generic locator calls the margin note absent. The neutral reading and the base both include it. Its wording has been corrected at its existing location. The same saved close-up was also displayed at its native pixel scale with the writing turned horizontal. The underline of Proposition 4 crosses the area beside it.
+P20. The question near « Im f » is retained as a qualification in a marginal proposal. The final abbreviation is « id. » followed by « pour propre ».

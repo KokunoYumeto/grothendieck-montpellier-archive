@@ -1,0 +1,4 @@
+P03. There is an independent, retraced C-shaped mark between fc and the start of the underline. Reading a capital, a false start or a correction is possible. The transcription records the visible curve as uncertain. The outline does not establish a cancellation.
+P05. Comparison with 298 P17 and the repeated object variable on G06 favours a Greek letter. The wider shoulder and rightward foot here do not reliably distinguish xi and zeta. Both readings are kept.
+P16. The listed span includes standing words beyond the cancellation. Its first close-up covers the cancellation once. The second covers only the standing words. Their strokes and the following adjective yield « D'une façon précise ».
+P20. The slant puts the end of line two against the main heading. The margin close-up and its orientation at the same scale distinguish « non prouvé » and « cf dém 4.11 ». The short intervening word and the end in parentheses remain uncertain.

@@ -1,0 +1,2 @@
+P01. The two initial uprights serve the overwritten folio and the final 117. The edit site contains the earlier folio alone. Its final digit is obscured, so the existing whole-folio convention and the doubt on 116 are retained.
+P06. The first impression of a bar over sigma was tested against the enlarged zigzag. Beneath the horizontal there are two obliques and a foot. The detached horizontal supplies the letter’s top stroke.

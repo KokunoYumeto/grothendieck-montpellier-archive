@@ -1,0 +1,1 @@
+P09. At first sight the left-hand tag resembles a short word. Its outer curves sit on the formula line. The later par $\alpha$) on G04 identifies the short inner sign. The same grouping on scan 159 belongs beside the display there and recurs after l'hyp. Its two positions were corrected on that page.

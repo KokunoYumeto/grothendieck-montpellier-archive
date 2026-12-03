@@ -1,0 +1,2 @@
+P07 and scan 267 P01. On 267 the two high strokes share a crossbar with no intervening low letters. Here the first stroke has a looped foot and a low run before the second t. The forms read « tte » and « toute » respectively.
+P17 and scan 267 P06. The two l strokes on this page give way directly to a short ending. On 267 the ending continues to a separate, loop-crossed t. The awkward adjective here is retained.

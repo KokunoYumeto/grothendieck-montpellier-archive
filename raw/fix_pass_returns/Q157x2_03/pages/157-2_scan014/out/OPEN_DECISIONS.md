@@ -1,0 +1,1 @@
+A possible change to the agreed composition circle at P14 was tested on X01_c01. Its narrow, light centre is enclosed by ink, so the circle remains. The low stroke at P15 is separate from the prime and matches a comma on the same line. Its shape differs from both that circle and the three-stroke star at P12.

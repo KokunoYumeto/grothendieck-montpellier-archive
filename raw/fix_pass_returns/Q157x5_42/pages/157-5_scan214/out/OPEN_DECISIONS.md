@@ -1,0 +1,3 @@
+X01_c01 checks the words after the inserted B. They read « ayant comme » and require no correction. By then the ordinary close-ups were exhausted. For the distinct mathematical sign before « stricts », the tool accepted X02 as the first close-up of that place. The first and only extra correction cites X02_c01 explicitly so that its evidence can be found.
+
+The instructions prescribe a 45-minute interval between intermediate checkpoints and specifically name a checkpoint in the finishing call. I followed the timed rule for intermediate saves and treated the checkpoint named with FEEDBACK.md and finish.py as the terminal save.

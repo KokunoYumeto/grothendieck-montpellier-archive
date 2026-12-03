@@ -1,0 +1,2 @@
+P04 and P15. The long note crosses several body lines. Aligning the three packet close-ups at their saved scale or larger separates the two writing directions. The cf belongs after Brown. The loop beside ingrédients belongs to the inset body formula g:S→T. Each is transcribed once.
+P15. The first coproduct has primes on its two outside terms and none on its base. The overwritten words and final reference retain doubts.

@@ -1,0 +1,3 @@
+P08. The compressed ending also suggested an abbreviated « colocalisation » on the first look. The detached short line can be the accent of « colocalisés », and the final pen turn can carry s. A singular article and a barred n are not separately established. Both readings of the short preposition remain possible.
+P10. The abandoned doubled triangle uses the drawing already used twice in line c, without their superscript 1. Its crossing stroke belongs only to the abandoned sign.
+P20. A detached high tick follows the looped capital. The shape can be a script capital or a retouched X. The raised tick is retained in both possibilities.

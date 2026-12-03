@@ -1,0 +1,2 @@
+The margin changes direction relative to the body. I inspected the packet pictures both as saved and turned to the writing angle at the same scale. The displayed rotation used their full frames. It introduced no new cut.
+In the diagram the continuous diagonals pass through two paler labels and have identifiable arrow ends. I kept the labels on the dashed paths. The separate hatching over the central sign is a cancellation. Its undertext and the compressed end of the left grey label remain open.

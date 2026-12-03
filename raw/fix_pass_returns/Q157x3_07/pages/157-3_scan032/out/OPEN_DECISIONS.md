@@ -1,0 +1,3 @@
+P17 and P18 are both indexed to the upper left. The two distinct paragraphs are visible on page.jpg, so I used the upper diagonal for P17 and the lower diagonal for P18. To read across their lines, I also viewed the tool's saved close-ups turned at the same pixel scale, retaining the whole frame. The continuous prose crossing the marginal writing supplies no superscript for P14.
+P17 has a full word at the start of the final marginal line. I kept notions there, and retained uncertainty where the preceding compressed strokes admit two readings.
+P04 ends at the physical edge. A distinct oblique stroke follows the Y. The second projection gives independent support for reading it as a displaced prime.

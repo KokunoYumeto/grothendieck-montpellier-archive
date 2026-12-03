@@ -1,0 +1,1 @@
+The inequality following the definition of the ordinal index set has no listed place of its own. I checked for a subscript on X01_c01 and attached the flag to P19, which names the set being defined. The scan has a bare alpha followed by the opening parenthesis. The base already gives this reading.

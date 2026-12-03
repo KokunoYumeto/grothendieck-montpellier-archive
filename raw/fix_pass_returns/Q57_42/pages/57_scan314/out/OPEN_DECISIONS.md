@@ -1,0 +1,3 @@
+P17 has no prime after viii. Alternative A represents that reading, but the listed span is the apostrophe alone inside a pair of TeX dollar signs. A literal deletion would join the two dollar signs and start display mathematics. The decision uses an empty TeX group inside the existing delimiters so that the printed reference reads (viii b′).
+P15 has a single rounded start at the end of the crossed phrase. Its short extent supports the abandoned o of an intended ouvert.
+The two struck lines at P28 retain doubts on their wording. One ruling lies separately below the second line, and the heavier stroke through the writing belongs to the cancellation. P30 refers to the same lower question mark already in P29, so only P29 is printed.

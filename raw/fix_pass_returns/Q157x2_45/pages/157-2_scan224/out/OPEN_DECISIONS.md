@@ -1,0 +1,2 @@
+P08. In the diagram, three structural lines end in turned-back points. The other downstroke and the bottom horizontal have no comparable hook. I changed the three marked ends and retained the unheaded lines elsewhere, since extra corrections require visible ink.
+X02 and X03. I used the barred roman m from cheat-sheet entry 09 for the repeated abbreviation of « même ». The same hooked lower stroke occurs after « suffirait » and « de ».

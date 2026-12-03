@@ -1,0 +1,1 @@
+La marque avant « .3. » comporte un 2 et un o dactylographiés qui se recouvrent. La lecture pouvait développer un signe de paragraphe ou conserver les deux empreintes. Je conserve les deux empreintes et l’ordre de la macro de la première lecture. L’encre ne date pas les deux frappes.

@@ -1,0 +1,2 @@
+The two oblique strokes after M′ at P08 have no paired delimiter or identified mathematical function. I transcribed their shape.
+After the lettered readings disclosed the possible dot after T, I requested a further P05 close-up and one on the second inverse-image argument of P03. The tool reported that all nine close-ups were used. I kept the dot open on G04. The second W is visible in both G03 and G04 and is flagged.

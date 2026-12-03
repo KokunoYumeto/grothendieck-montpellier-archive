@@ -1,0 +1,3 @@
+Q25_25_25_116 — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q25_25.
+P01 groups two insertions with distinct landing points. The first ends at X-Z, the second at S before the stop. The decision retains the first at P01 and sets the second at X01. Its rising right end belongs to the leader.
+P19's printed locator led the first close-up to the opening bracket after projectif. G04 shows the separate leader ends at the second rationelle, before its closing bracket. The decision removes the misplaced insertion and restores it at X03. The unreadable deletion travels with it. The thin insertion stroke serves a different purpose from the thick striking above it.

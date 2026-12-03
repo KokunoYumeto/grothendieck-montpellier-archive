@@ -1,0 +1,3 @@
+The oblique marginal writing crosses the main text. I turned the packet's existing pictures in memory at their saved scale to follow each line. The long slash by filtrante is the underline from « 2-connexes ». The letters of the direct-image formula pass across the side note at a different angle.
+The main text has y ∖ Y and a descending p in the composite. I retained both, with flags. The missing interpretation of the margin's page reference and the cancelled symbols is recorded in their individual rows.
+The independent checks concern the commutative square and the coslice identity object. « Faux » and « C'est faux » are the author's marginal judgments.

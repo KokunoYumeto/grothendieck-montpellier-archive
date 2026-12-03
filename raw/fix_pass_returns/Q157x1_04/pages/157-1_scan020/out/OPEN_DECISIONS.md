@@ -1,0 +1,2 @@
+P05 has a distinct dark mark before the two f stems; the short vowel beneath it allows a dotted i or accented e. I preserved the mark in both readings. The plural on the preceding line has a separate terminal return.
+The arrow label D is single-stemmed beside the double-stemmed derivator symbol. Its mathematical role is stated in MATH.md. P18_c01 confirms the scope of the final localization exponent on the left.

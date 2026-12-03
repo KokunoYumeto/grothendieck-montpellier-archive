@@ -1,0 +1,2 @@
+Before en pratique, the old upright has a projecting crossbar of its own. I represented the single replaced letter as deleted and retained the heavier en. An expansion of the abandoned word would have no ink to support it.
+The feedback instruction mentions series_checkpoint.py in the finishing call. The checkpoint rule permits a checkpoint only at 45-minute intervals, and series_checkpoint.py creates a ZIP unconditionally. The finishing call therefore runs it only if an interval is due; otherwise finish.py immediately produces the verified final ZIP.

@@ -1,0 +1,1 @@
+At P12 the dark group abuts a hyphen, while a recognizable a stands to its left. It could be a restarted syllable or a correction of one letter. The one close-up leaves the extent uncertain, so the doubtful deletion is retained.

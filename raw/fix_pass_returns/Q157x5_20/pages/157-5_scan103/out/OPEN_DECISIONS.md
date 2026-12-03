@@ -1,0 +1,3 @@
+P11. A short lower arm returns from the left point. The right end carries a thick head and downward barb. Either one-way limit sign loses a visible feature, so the transcription sets the two-headed arrow below lim with standard LaTeX. The ink does not establish whether one head corrects the other.
+P12. The first circled letter combines a tall upright with an open c-shaped body. The generation condition suggests c; whether b was intended or corrected is unresolved.
+P15. The first relation retains the thin curved left edge of an inclusion beneath the heavier equals sign. Both stages are recorded.

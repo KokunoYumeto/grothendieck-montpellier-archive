@@ -1,0 +1,2 @@
+The typescript has corrections made by striking two different letter keys in one cell. Where both outlines survive, the first letter is marked deleted and the replacement stands beside it in the transcription. Where the superposition gives no chronology, the French word determines the order. On P24 the g of « griffonner » provides a plain comparison for the g with v typed over it.
+The x-block in P10 leaves the wording more legible than its punctuation. P16 leaves one cancelled sign. In both places the surviving strokes warrant retaining the original doubt.

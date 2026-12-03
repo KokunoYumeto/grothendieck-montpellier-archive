@@ -1,0 +1,2 @@
+P14 has a canceled wave over an intact c'. Deleting the entire accented letter would duplicate c. The transcription places the deleted tilde alone above c' with the standard LaTeX command \overset.
+In the triangle at P19 the two oblique legs have smooth tips, unlike both legs of the corresponding diagram on scan 424. They are drawn as lines. Their directions follow from w'=w'₁α. The top edge has a visible terminal head.

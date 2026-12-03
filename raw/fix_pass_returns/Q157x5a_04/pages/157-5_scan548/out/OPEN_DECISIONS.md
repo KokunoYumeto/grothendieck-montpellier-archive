@@ -1,0 +1,1 @@
+The P23 locator describes the margin note as absent, but the base already contains it beside the transition formula. I revised that occurrence using the note within G01 and P23_c01, preserving the vertical divider and a single copy of the note.

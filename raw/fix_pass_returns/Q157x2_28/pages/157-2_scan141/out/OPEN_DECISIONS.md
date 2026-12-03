@@ -1,0 +1,3 @@
+P01. The fibration class has the same meaning on scans 140 and 141. Its ink differs. The heavy character on 140 has a left entry and a looped foot. Here the plain F has a detached top arm and an open foot.
+P03. The single close-up of the apparently struck word was made under its existing also.tsv ID. The enlargement under X01 is of « à droite », the separate mathematical point at issue in the restored assertion. Its direction is preserved and flagged using current left/right lifting terminology.
+P10 and P17. The label in the left margin connects its strokes. The later reference has a small dark retracing of the middle letter and a detached closing parenthesis. Both designate the same inclusion.

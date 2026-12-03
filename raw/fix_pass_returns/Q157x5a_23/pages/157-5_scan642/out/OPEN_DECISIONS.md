@@ -1,0 +1,1 @@
+P08. The first close-up resolved the star and the exclamation. Once the alternatives identified the relation as the doubtful part, crop.py refused a second close-up at the page limit. I used G04 at scan size and the matching inclusion on G03. The open C-shaped stroke has no independent middle arm. I read inclusion and kept both marks as seen in the first close-up.

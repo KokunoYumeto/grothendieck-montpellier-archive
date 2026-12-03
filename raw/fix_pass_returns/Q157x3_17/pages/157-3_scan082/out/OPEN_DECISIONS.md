@@ -1,0 +1,4 @@
+P04. Each horizontal connector carries an f label. Both shafts have blunt ends. The headless-arrow notation records the drawn shaft and its map.
+P10–P11. The cancellations cover several words. Each received its single close-up. Where the strokes still merge, the earlier doubt remains.
+P14 and P19. The prose switches from s′ to y′ and later writes X over X subscript /y. The letter shapes are clear in their close-ups, so the flags carry the mathematical difficulty.
+Comparison across the packet resolves the overwritten capitals. The old Y has a fork and a straight diagonal independent of the two curves of S. Scan 86 G02 separates these strokes particularly well. In P15 only the heavily inked lower-left capital still conceals its earlier form. The folio digit can also be distinguished from the later 4 by its straight lower end.

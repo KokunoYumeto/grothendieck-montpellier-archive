@@ -1,0 +1,4 @@
+P08. The letter skeleton settles surtout. An isolated curved stroke over the next word could be an accent or a trace of its correction. I retain a doubt on aux and describe that mark separately.
+P10. The heavy low word could be a retraced article. The image does not separate a new letter from the crossing with enough certainty to discard the earlier doubtful deletion.
+P14. The upper head has one strong chevron and a faint retracing. The lower head is a short terminal tick. The extreme-right punctuation remains open.
+G02. The short line under iso visibly runs under its last letters. The precise start within the word and whether the mark singles out those letters remain uncertain, so I have retained the existing word-level underline. X01_c01 checks the slanted note on the product. Its reading agrees with the text.

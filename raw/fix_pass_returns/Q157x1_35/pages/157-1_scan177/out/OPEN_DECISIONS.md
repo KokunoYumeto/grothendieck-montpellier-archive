@@ -1,0 +1,2 @@
+The two baseline signs before « une catégorie filtrante » have a straight upper bar and a wavy lower body. Both are transcribed as the barred m abbreviation for « même ». The stroke gathering « elle » is a third, higher line.
+In the last paragraph the words « d'une » precede the second cancellation. The grammar suggests that the author meant to remove them too. G04 shows a white gap before the strike at « famille ». With the French close-up allowance exhausted, the visible endpoints determine the transcription and the dangling words are flagged.

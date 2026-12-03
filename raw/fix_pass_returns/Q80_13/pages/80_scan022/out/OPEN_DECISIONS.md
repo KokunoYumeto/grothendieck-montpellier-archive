@@ -1,0 +1,1 @@
+The linguistic test on this notebook uses German, the language of the manuscript. At P08 the bar crosses only the end of sichtbar. I kept sich in the sentence and retained the doubt on the cancelled suffix. The upper zur begins before the cancellation ends.

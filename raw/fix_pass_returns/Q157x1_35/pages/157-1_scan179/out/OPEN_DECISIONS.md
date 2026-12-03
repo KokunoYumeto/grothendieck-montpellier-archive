@@ -1,0 +1,1 @@
+The notebook number has one clearly free I after a thick, crossed V. A second I sharing that V and a reinforced V are both compatible with the strokes. The overwritten corollary number likewise remains open. The packet supplies no independent resolution of either reference.

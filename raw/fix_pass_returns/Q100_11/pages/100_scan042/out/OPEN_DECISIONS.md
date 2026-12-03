@@ -1,0 +1,1 @@
+P03. Each middle typewriter cell contains both r and o. The order of the impressions cannot be dated by ink density. I transcribed the superseded pair together and used the French adverb alors to settle the final order. This preserves the impressions of both letters in both positions.

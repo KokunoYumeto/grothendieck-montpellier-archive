@@ -1,0 +1,1 @@
+The additional close-up X01 shows the letterhead's reference number 2724 and initials AM/MD. Both agree with the base text, so no extra correction was needed there. At P27 the typed name supports Gentil but cannot establish whether the detached upper stroke in the signature spells A.

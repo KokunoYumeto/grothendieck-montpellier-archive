@@ -1,0 +1,2 @@
+P08. The blind reading was an opening brace. Its first TSV serialization had an extra closing LaTeX delimiter. I removed that delimiter alone and reran readings.py. The observed strokes and the blind interpretation are the same in both runs.
+Checkpoints. The feedback instruction mentions running the checkpoint script at the finish. The timing rule limits checkpoint creation to 45-minute intervals. An unconditional call would create an early ZIP, so the final call runs the checkpoint script only if the interval is due. It writes feedback and runs finish.py together.

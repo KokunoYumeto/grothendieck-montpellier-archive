@@ -1,0 +1,3 @@
+P05. A detached black hook above the crossed equality might be a query or a stroke of the cancellation. Both possibilities have been retained. The standard LaTeX command \overset puts the possible query where it stands.
+P08. The lower left connector ends in an upward tick on this scan. The isolated dot at the tail of the upper right connector is preserved in position with its function open.
+The separate sign to the right of the lower row resembles the mark below the upper arrow on scan 304. In 304/P01_c02 the right side ends in a separate descending stroke and the lower arm sweeps left. In 306/P08_c03 the short return meets the central downstroke and closes a small second triangle. The free sign here stays open between 4 and a star.

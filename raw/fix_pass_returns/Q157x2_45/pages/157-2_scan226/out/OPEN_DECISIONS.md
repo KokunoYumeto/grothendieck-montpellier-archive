@@ -1,0 +1,4 @@
+P08. The single small glyph could start an unfinished « etc. ». Its visible loop is sufficient for e, and the rest of the abbreviation has no separate strokes.
+P21. The earlier label has its prime inside the parentheses. Here the short branch is attached to the outside edge of the closing parenthesis, so I kept the prime outside.
+P32. The locator describes an absent marginal note, while the lettered text and base already contain one. I treated the visible marginal paragraph as that place and edited it in situ. The existing G03 and G04 pictures were also viewed turned at unchanged scale to distinguish the marginal lines from the crossing main text.
+P32. After the later numeral 4 there is a small ink mark. A point and a compact a fit it. The nearby mathematical description does not settle it.

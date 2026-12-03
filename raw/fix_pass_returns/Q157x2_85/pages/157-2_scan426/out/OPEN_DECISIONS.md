@@ -1,0 +1,3 @@
+The small trace below the annotation in P15 could be a dash or a stray pen stroke. G06 shows it detached from any diagram vertex. The page allowance prevented a further close-up of this trace after the triangle and annotation had been enlarged. Its function stays open.
+P14 has a detached comma after the flat end of du. On scan 424 the final downturn at P01 joins the word itself, so the two endings carry different evidence.
+At P01 the single canceled group remains illegible. The open-choice format requires a doubt mark, so it encloses the illegible group without adding a conjectured folio number.

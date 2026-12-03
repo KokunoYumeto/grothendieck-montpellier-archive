@@ -1,0 +1,3 @@
+P01. The page has a clean S at the foot of the large diagram in G04. The first square adds S curves to forked Y forms and leaves the old descending strokes under the new indices. The primes are separate and shared by the revised letters.
+P02. The first part stops at a z and a dash at the paper edge. Some strokes coincide there. A prior stem cannot be reconstructed. The stroke across tales on the next line is distinct.
+P07. The cross-page comparison requested in the packet resolves the abbreviation. The low g in P07_c01 follows a separately formed ch on G02, as in scan 86. The second de, before base, is visible. The earlier segmentation counted the initial ch twice.

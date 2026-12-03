@@ -1,0 +1,1 @@
+P14. La note oblique croise les lignes du texte principal. J’ai relu les mêmes trois gros plans tournés à l’horizontale, à leur échelle. Les traits après le premier « fidèle » appartiennent au a') du corps de texte.

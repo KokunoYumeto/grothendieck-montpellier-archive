@@ -1,0 +1,4 @@
+P10 meets the physical right edge. The original uncertainty stays on the struck letters. P15 has distinct angular ends of the leader at both dark cancellations. No unambiguous original callout survives, so the existing doubtful reading is retained. The whole addition is legible apart from the struck material.
+The raised 29 here introduces the derivator of ordinary homotopy types. It supports the preferred reference 29 on scan 74 without resolving the overwritten strokes of that other reference.
+X02_c01 tested the spelling « commuative » on a line missing from the bands. The base already has the spelling. The second extra row concerns the separate underlines visible on G06. X02_c01 is not evidence for those rules.
+The break in the typescript title and in the base requires two single-line extra rows. The P/p typing order is indeterminate. The overlay retains the base's capital P for the resulting title and records the lower impression.

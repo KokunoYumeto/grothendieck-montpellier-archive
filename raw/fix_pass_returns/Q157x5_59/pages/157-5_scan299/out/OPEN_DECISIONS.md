@@ -1,0 +1,6 @@
+P04. The first subscript has a middle inflection before its tail, clearer still inside the singleton in G02. On 298 P17 the stem is straighter and the lower foot points left. Xi can be identified here by comparison with the singleton. The earlier, less differentiated form retains its alternatives.
+P09 and the unlisted occurrence in G02. The writer uses the same straight bar over a wavy m after « un » and after « de ». Both places use the TeX form in CS09 so that the abbreviation remains visible.
+P10. The raised C with subscript 0 and the equals sign are legible. The lower loops are overwritten and do not support identifying an additional original letter. The uncertain struck xi is retained.
+P11. A square opening fits the cap and angular stem. A rounded parenthesis fits the closing curve at the end of the explanatory sentence. The mark is certain and its shape remains open.
+The scope of « grand devant » matters for the cofinality argument at equality. The packet supplies the assertion but no definition settling that convention. The transcription keeps the weak bound and the mathematical note states the hypothesis used.
+The finishing paragraph names a checkpoint while the schedule expressly restricts checkpoint ZIPs to 45-minute intervals. The finishing call tests the elapsed interval and creates a checkpoint only if due.

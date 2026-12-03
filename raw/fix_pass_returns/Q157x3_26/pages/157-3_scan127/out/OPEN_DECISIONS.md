@@ -1,0 +1,2 @@
+P01 and P06 each include a second feature outside the tight crop used for the initial reading. The blind rows are retained. The final choices also use P01_c03 on the square label and P06_c02 on the standing word before the deletion.
+P19. The number could be printed as a single digit, as a deleted digit followed by its replacement, or with a doubt mark. The cap, loop and long stem overlap in the same dark ink. Their order cannot be recovered, so the transcription keeps a doubt mark.

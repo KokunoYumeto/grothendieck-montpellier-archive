@@ -1,0 +1,2 @@
+Q25_25_25_117 — GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q25_25.
+P27 is marked no in also.tsv; done.py identified the recovered negation as mathematical. I cut X07 on the cancelled words and verified the reading. The next page's group pictures had already been generated when the first completion check reported this item; all decisions on that page followed the successful check here.

@@ -1,0 +1,5 @@
+P26 and P27. The packet assigned M01 to both marginal notes. M01 contains the upper note. The page overview places the other note across the lower body text in G05 and G06. I used the two positions separately. To follow the oblique baselines I also viewed the existing packet pictures turned at their saved scale, without another cut.
+P09. The separate dark group after the first cancellation can be read as a retraced standing « trois » or as a second deletion. Its interior loops are continuous with its letters, and only the initial t has a crossbar. I kept « trois » standing.
+P13. A prime would duplicate the weaker heading and the compact mark could be a star, but its outline has filled in. The alternatives remain in the text.
+P26. The ending refers to page 43. In the dark short word after « au », « bas » fits the tall stem, bowl and the phrase. The alternative of a crossed « dans » is still visible enough to keep open.
+P27. The portion crossing the main text does not support a continuous certain reading. I retained local alternatives and marked the covered stretches.

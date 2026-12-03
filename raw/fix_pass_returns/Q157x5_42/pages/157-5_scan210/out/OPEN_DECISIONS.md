@@ -1,0 +1,1 @@
+The foot of the page has several loops beneath the hatching before the second item. A longer cancelled word and a cancelled label are both possible. I kept the original doubtful text there and at other unresolved cancellations, following the one-close-up rule.

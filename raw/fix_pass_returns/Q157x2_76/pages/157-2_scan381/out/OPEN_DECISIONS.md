@@ -1,0 +1,3 @@
+P11 and P13. The formula close-ups settle the arrow and the directed limit. The crop tool refused separate enlargements of the marginal labels at 15 of 15. G03, G04 and the explicit reference to the first arrow support α there. The second label remains open at its right edge.
+P11 and P16. Both left-facing heads are clear. At the right ends, P11 has a rounded knot with small white gaps and P16 has a tighter angular blot. Both may cover a discarded right-facing head. The doubt stays on the concealed stroke.
+P16 and P17. The last close-up includes both lines. The small low wave sits at the midpoint of the colimit arrow and matches the n on C. It is assigned to the colimit. The lower Hot carries its own subscript zero.

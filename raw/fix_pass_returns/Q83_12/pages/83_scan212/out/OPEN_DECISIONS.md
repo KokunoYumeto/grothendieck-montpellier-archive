@@ -1,0 +1,3 @@
+A typed x straddles the top of the final e in « enquête ». Its function is undecidable. The standard LaTeX command \stackrel preserves the superposition without supplying a lost accent or a reference to a note.
+The p-shaped impression between â and c in P03 is present even in the agreed reading's picture. The shaft continues below the line. Its ribbon density does not distinguish an additional cancelling character.
+At P16 the page border cuts into the second cell after the hyphen. The original doubt is retained. The blue outline in G05–G06 carries the already typed words « vis-à-vis d'autrui » up to « complaisance »; its lower side is part of the insertion mark.

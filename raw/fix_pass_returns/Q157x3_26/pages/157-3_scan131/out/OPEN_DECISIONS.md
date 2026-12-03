@@ -1,0 +1,3 @@
+P07. The compact form could be expanded as même or kept as the written mark. The upper cap and the hooked lower stroke after du match CS09. The page uses the standard LaTeX command \overline on a roman m to preserve the abbreviation.
+P15. The second mark of the diagram label is separate and raised. A lone star would omit it, and the hook has insufficient strokes for a certain second star. The text retains a prime and a second star as alternatives.
+Run closure. The feedback instruction names the checkpoint script in the finishing call, while the checkpoint rule permits a checkpoint only at 45-minute intervals. The finishing call tests the elapsed time, creates a checkpoint only if due, and writes FEEDBACK.md with the required invocation of finish.py.

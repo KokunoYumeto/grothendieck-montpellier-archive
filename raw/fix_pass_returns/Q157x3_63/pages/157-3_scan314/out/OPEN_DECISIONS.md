@@ -1,0 +1,1 @@
+P05. The horizontal inclusions carry left-hand hooks and nearly plain right ends. I kept the packet's hook-only notation for those two strokes. The dark return at the left of the π label does not separate into an identifiable earlier letter.

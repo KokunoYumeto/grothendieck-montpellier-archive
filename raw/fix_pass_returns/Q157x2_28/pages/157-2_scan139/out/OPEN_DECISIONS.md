@@ -1,0 +1,2 @@
+P02. The first word may be a replacement written over an earlier initial. No stroke establishes two complete words at that spot, so the alternatives share one doubt. The two words under the long ruling retain the first reading's doubt.
+P13. The ink beside HOT supports a taller and a shorter upper letter. The category labels are densely retouched. Both plausible identities of the small strokes are kept. The right-hand sides can be read independently of those names.

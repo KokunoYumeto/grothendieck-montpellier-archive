@@ -1,0 +1,1 @@
+The overwritten word at P09 admits two treatments, recording only the doubtful earlier du or also printing the legible later Si. The tall S, separate dot and short i belong to the standing text. The earlier word keeps its doubt mark. The same distinction between earlier and standing ink is used throughout.

@@ -1,0 +1,4 @@
+GPT-6.2 Astra at reasoning effort max (ChatGPT Work), run Q123_02 — Q123_02_123_012
+The diagonal marginal note has its own row P40. P38 also spans that note in the automatic comparison; its reading describes the crossed paragraph alone. The punctuation and marginal note preceding the paragraph belong at their original positions.
+P39 has the same barred abbreviation as scan 11 P17. Here a separate wave over a left-headed shaft connects the Pic groups below it. The two signs differ in stroke order and in the head on the lower line.
+The page writer rejected overlapping intervals for P38 (2884–3367) and P40 (2886–2926). Its overlap test rejects equal readings at these intervals as well. I corrected the generated P38 interval by hand to begin at the opening of the deleted paragraph after P40. P40 retains its full original interval. This allows the unmodified page writer to set each piece of ink once.

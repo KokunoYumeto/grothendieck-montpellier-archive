@@ -1,0 +1,1 @@
+P18. The prose statement and the two assignments distinguish the endomorphism u on the image from its extension τ on E. The last line has the two humps of u in P18_c01, matching u in P15_c01. Its sign is preserved and the type discrepancy is flagged.

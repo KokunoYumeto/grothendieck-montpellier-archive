@@ -1,0 +1,1 @@
+P10. Le grand trait du bloc ajouté se poursuit sur la gauche dans G02 et laisse une ouverture à droite. J'ai gardé l'insertion et ses deux états sans ajouter deux parenthèses au texte. En P02 et P03, les traverses des f ont des terminaisons différentes. Le doute reste en P02.

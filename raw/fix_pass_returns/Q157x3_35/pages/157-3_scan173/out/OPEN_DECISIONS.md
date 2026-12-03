@@ -1,0 +1,2 @@
+M01 cuts off the axiom references. I read the two page-based crops at their saved scale and also turned each complete crop upright at the same pixel scale to follow the three sloping lines. I retained both digit alternatives where the lower strokes overlap.
+The diagram references have the low eye, rising stroke and right tail of the tag in scan 172, P03_c03. The final reference on scan 172, P03_c04, has additional pointed strokes, so its star remains.

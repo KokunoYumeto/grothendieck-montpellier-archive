@@ -1,0 +1,1 @@
+The small continuation directly above (π₀,π₁) is absent from the first text. X01 supplies it at the pair. G01 shows it completing géné- at the far right of the preceding line. I retained the physical break between the two parts of the insertion. There is no separate Alors at this junction.

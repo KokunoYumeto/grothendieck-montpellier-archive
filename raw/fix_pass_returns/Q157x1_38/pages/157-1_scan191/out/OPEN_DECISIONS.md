@@ -1,0 +1,1 @@
+P34. On pourrait dédoubler le mot en « soit » biffé et « sort » ou y lire une reprise de la plume sur « sort ». Les boucles et la traverse du t se superposent sans qu’un i antérieur soit isolable. J’ai transcrit « sort » une fois.

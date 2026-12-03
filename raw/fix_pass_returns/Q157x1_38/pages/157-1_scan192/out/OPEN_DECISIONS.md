@@ -1,0 +1,2 @@
+P09. L’arche sur la hampe peut être la queue d’une flèche à crochet ou la rencontre de la flèche avec le pied du I. Le crochet vient en premier à cause du retour visible. La seule cofinalité ne décide pas la forme.
+P11 et P13. Le j et le i se superposent en P11, où le départ de t′ permet d’ordonner la correction. En P13, le j dans u(j′) conserve son jambage propre. La transcription garde la discordance.

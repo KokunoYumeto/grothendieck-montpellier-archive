@@ -1,0 +1,2 @@
+The apparent short word before the displayed slice functor and the group at the end of the insertion both have bounding curves and one central bump. I read them as the same formula tag. The two-bump tag occurs beside the square and in its later citation.
+The isolated mark left of the second square has no operand. Its curved spine and internal crossbar allow either epsilon or a membership sign; I left the mark open. The headed stroke above the equals belongs to the abandoned start of the diagram.

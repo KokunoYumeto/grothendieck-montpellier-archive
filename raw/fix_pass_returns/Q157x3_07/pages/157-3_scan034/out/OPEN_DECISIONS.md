@@ -1,0 +1,1 @@
+P05 comprises two separate cancellations. Each received one close-up. The second f was overwritten in Cela, with its descender still visible. In P06 I followed the insertion leader before du, which preserves du fait on the baseline. P27's locator describes a missing note, while the base already contains its text. I set the single existing note to the reading of the diagonal ink.

@@ -1,0 +1,2 @@
+The two margin notes run diagonally through the main text. I inspected each original close-up at its saved size and turned the same pixels to reading angle, preserving scale and all four corners. This separates the handwriting along the two axes.
+P07 contains two independently inspected shafts in a single diagram. The detail files X01_c01 and X02_c01 are cited together on its one extra row so that the diagram is replaced once.

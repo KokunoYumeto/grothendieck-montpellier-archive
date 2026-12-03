@@ -1,0 +1,3 @@
+P10. A dot and a b bowl survive beside the path of a looped l. The writing supports superposed Fib and Fl. Their time order is unclear, so the definition of the class of arrows decides Fl as the standing operator.
+P14. Compare the earlier overwritten slice-category letter at 259/P16. Here the low curve continues to a cross-stroke past the final upright of M, supporting Cat underneath. The earlier picture does not show that extension.
+P19. The lower dark patch admits the preceding reading of a struck star, but its rays cannot be counted. The upper star is separate. The two loops after H were kept as a doubtful earlier O overwritten with o.

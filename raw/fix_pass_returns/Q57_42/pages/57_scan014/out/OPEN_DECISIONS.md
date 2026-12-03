@@ -1,0 +1,2 @@
+The upper-left pale strokes on X01_c01 do not form a securely readable word. No addition is made there. X02_c01 confirms the existing archive sheet number 13.
+The feedback instruction names the checkpoint script in the finishing call, while the checkpoint schedule allows saves only at 45-minute intervals. The finishing call tests the scheduled interval and saves a checkpoint only if due. The final archive goes through finish.py in either case.

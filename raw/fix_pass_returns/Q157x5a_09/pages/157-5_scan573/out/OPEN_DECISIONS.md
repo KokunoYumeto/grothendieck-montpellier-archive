@@ -1,0 +1,1 @@
+P15. The margin block cuts off parts of the note. I used the close-up from page.jpg, viewed it at its saved size, and also turned that same view to align the marginal lines. The second view kept the full field and the same scale. Only the packet's close-up supplied scan detail.

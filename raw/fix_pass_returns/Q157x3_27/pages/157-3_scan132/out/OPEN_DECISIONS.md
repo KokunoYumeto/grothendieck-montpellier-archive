@@ -1,0 +1,2 @@
+P01. The location between « Le grand » and « qu'il » covers both the word on the line and the insertion. The first look isolated the insertion. The additional close-up of the baseline word supports traquenard, so both are given in the decision.
+P10. A single cancellation runs through the two objects and obscures the connecting sign. The isolated tick favours a comma, while a head on the lost portion of an arrow remains possible.

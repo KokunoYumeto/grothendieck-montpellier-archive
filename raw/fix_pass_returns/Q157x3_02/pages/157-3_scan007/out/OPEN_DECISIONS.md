@@ -1,0 +1,2 @@
+P13. The two margin rows initially pointed to the whole sheet. My blind second margin observation recorded the foliation. The base locates P13 beside the formula beginning Si. G03 and P13_c02 there show an upright with a detached dot, so the final margin reading is an exclamation mark.
+P06. Two letters overlap at the right of the target. The upright and bowl survive inside a tailed Q. Their order follows the named target P*Q. The subscript on the last identity is independently legible as a lowercase p. The intended P is recorded in MATH.md and flags.tsv.

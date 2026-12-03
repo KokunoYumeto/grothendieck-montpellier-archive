@@ -1,0 +1,3 @@
+The raised second ξ is smaller than the baseline letter and well above it. It is retained at that height even though its mathematical role is unclear. The later shafts in both displays are read as arrows on the evidence of the stated composite and the parallel pair.
+Before « la catégorie » a separately obliterated sign is visible. Its outline cannot identify its letter. The slash and lowered exclamation inside the longer deletion remain legible.
+At the foot, the f-shaped group and following b-shaped glyph are visible, but their expansion is uncertain. The preceding word is crossed, while the connectedness condition is written on the line beneath. The text keeps those changes and leaves the abbreviated groups open.

@@ -1,0 +1,1 @@
+P09. Scan 22, G03, has strokes after the o of Kernperiode, including the rising d. Scan 24, P09_c02, fades to white immediately after o. I transcribed the letters visible in each copy. At P08 the surviving sich and the doubtful cancelled suffix are recorded separately.

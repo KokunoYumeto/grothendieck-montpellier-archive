@@ -1,0 +1,4 @@
+P07. The two rising strokes after t were compared with telles on this same page. The second remains visible through the dark retracing of the ending. The spelling is retained and the agreement with un hom is flagged.
+P10. The extra upright touches the baseline. It might belong to the formation of the last letter or stand for a displaced accent. Both spellings stay at the word.
+P15. The first group photograph crops the very end of the last stroke. The second close-up, taken from the whole-page coordinates, follows it to its end before the paper edge.
+Run checkpoint. The in-progress cadence is 45 minutes, and this packet reached finalization before the first interval. The feedback instruction separately names series_checkpoint.py and finish.py in the same final call. I treated that named finishing checkpoint as the single end-of-run exception to the cadence.

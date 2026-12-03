@@ -1,0 +1,1 @@
+The place list locates the watermark in the picture of the handwriting. It runs along a different axis and extends into the blank part of the sheet. I used the page overview for the three P05 cuts and turned the whole saved pictures at unit scale so the outline letters could be followed across the handwriting.

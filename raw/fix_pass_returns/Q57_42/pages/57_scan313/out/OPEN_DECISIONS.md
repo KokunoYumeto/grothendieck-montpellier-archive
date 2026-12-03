@@ -1,0 +1,1 @@
+At P14 the faint ending of the example may be la or S. The image favours la by the trailing stroke, while the statement would be complete with S. There is no separate trace of base before the next heading, so the transcription keeps a local doubt without supplying that word.

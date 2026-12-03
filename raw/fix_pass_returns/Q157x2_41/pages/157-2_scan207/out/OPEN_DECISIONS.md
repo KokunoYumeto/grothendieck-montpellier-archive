@@ -1,0 +1,7 @@
+# Open decisions
+
+P10. The two freely drawn short lines emphasize the middle of Faux. The lowest dark segment follows the insertion guide, so it is counted with that guide. The exclamation remains uncertain; the parentheses have separate strokes.
+P17. An extra return closes part of the first S. Reinforcement of S fits, and a distinct earlier zero cannot be traced; the transcription keeps one S. P23, by contrast, has two materially different forms of x on the same close-up. The lowercase form after the slash is retained and flagged.
+P26. The general locator called this an absent note; the base text actually contains it. The one margin note was edited in place. The complete permitted close-ups were turned at their saved scale to follow its diagonal lines. The adjacent heading and its underline belong to the main text. The counterexample reference reads p. 153. In the later reference the last angular figure differs from the preceding 5, favoring 154; the group after it has too little surviving ink to certify the cancelled digits. A long stroke crossing that group belongs to rectifié in the line above.
+The corollary's double-underlined rejection and its later correction reference are reported as the author's. The check of its attempted proof stops at the disputed base-change premise on this scan.
+The series checkpoint program always writes a ZIP when invoked. To follow the required 45-minute cadence and the joint checkpoint-and-finish instruction, the finishing call is timed to the first checkpoint.

@@ -1,0 +1,2 @@
+The thick spots beside the last S of the forward cofibred functor were checked on X02_c01. Stray marks extend to the neighbouring letters. They do not identify an additional index or a pair of brackets, so the agreed text was retained.
+The two loops used in composition and the separate equation tag are distinct problems. The full line shows two crossed forms in the tag, but the available pictures do not distinguish both stars from x's; the preceding single-star label favours double stars.

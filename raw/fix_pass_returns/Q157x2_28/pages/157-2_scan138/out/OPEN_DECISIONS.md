@@ -1,0 +1,3 @@
+P02. The group after « plus » could represent a word in shorthand. Neither a lexical expansion nor two ordinary t's account securely for its bars. The doubt encloses a facsimile in standard LaTeX, using \lvert, \equiv and \rvert. The intention is undetermined.
+P09 and X02. Both signs have a short lower hook and a bar. Only the sign before plural « résultats » has a terminal s-shaped return. I represented the abbreviation by a barred roman m and wrote the plural stroke separately.
+P11–P13. The overstruck words retain the first reading's doubts after their single enlarged inspection. At P12 a lighter group above the low cancellation may continue the interlinear replacement with « lui ». Its reading is marked separately.

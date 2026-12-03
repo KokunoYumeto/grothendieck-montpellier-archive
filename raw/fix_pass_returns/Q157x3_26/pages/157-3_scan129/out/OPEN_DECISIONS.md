@@ -1,0 +1,3 @@
+The page overview showed the opening proposition above G01. X01_c01 confirms the open lower curl of 6; X02_c01 settles the adjacent revised axiom number. The single extra row spans the heading and this reference and cites both pictures.
+The parallel reference in the proof (X03_c01) has a readable 7 and a thickened crossing. The fore- and back-loops which distinguish the earlier 8 in the heading are not separately legible here. The extra list allows only plain changes, so the proof retains its 7.
+At P08 the unpaired sign could be represented as a delimiter or as a looped ampersand. The extra lower loop is real and the formula supplies no operator for it; the doubt mark retains both shapes.

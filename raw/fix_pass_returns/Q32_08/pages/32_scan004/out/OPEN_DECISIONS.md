@@ -1,0 +1,2 @@
+P03. The darker strokes of the crossed title and the rules on XVII differ from the faint broken marks to their right. I left the latter open as a separate group. The low point is visible, but neither a complete pair of digits nor the loops of a section sign can be recovered.
+The pencil 3 at lower left, seen on X01_c01, already appears as the archive sheet number. A second occurrence in the body would duplicate it.

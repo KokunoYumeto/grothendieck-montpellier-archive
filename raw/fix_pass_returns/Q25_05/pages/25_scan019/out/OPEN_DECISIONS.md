@@ -1,0 +1,3 @@
+La marque avant « .4. » a deux empreintes dans la seconde position après le 2. Le contour de pleine hauteur et la haste à panse supérieure donnent 0 et P. Je les enregistre en surfrappe. Leur ordre matériel est incertain. À la page 16 le petit o, plus bas et décalé contre le 2, a une autre forme.
+Au bas de la page, les neuf x sous « générique » occupent la ligne du soulignement. Leur position est visible, mais leur fonction exacte (annulation ou renforcement du trait) reste ouverte. La composition standard \underset les place sous le mot. Le texte ne restitue aucun mot sous ces x.
+Le trait oblique entre « une » et « propriété » est un séparateur manuscrit dans un mot tapé sans espace. Je conserve le signe de séparation de la première lecture.

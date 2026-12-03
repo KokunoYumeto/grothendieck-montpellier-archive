@@ -1,0 +1,1 @@
+The paired strokes after et recur in the canceled paragraph and in the standing sentence. Both are rendered with the standard barred roman m for the abbreviation même. At P05 the final downturn supports the plural by the ink even though the earlier singular théorie also suggests an antecedent.

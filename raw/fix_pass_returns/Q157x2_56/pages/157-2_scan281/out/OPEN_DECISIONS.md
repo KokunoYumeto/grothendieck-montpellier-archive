@@ -1,0 +1,4 @@
+P01. The crossed sign in the exponent is retained as a cross. Its lower branches are shorter than those of the running variable X but both are present. The right-hand side defines the category in question.
+P05. The first group photograph of the diagram omits the detached stroke on the right. The whole-page picture shows one rising stroke in that space and the lower edge of G01 shows its upper end. The close-ups establish the diagram, but neither a label nor a connection to an arrow settles the stroke’s role. It retains its doubt mark.
+P11. A second reading of the same word in darker ink is represented once, as on scan 279.
+P13. The upper line belongs to the insertion. The small lower group is cancelled separately. The remaining les has a complete baseline below the leader. This makes the final upper group dans before les, consistent with the earlier dans in the sentence.

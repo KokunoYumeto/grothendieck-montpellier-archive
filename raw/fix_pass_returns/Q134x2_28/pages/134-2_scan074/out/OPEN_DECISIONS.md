@@ -1,0 +1,2 @@
+P11's last digit has both a looped lower part and a long heavy stroke on the right. The page number supplies a clear 8, but it does not determine the sequence of strokes in the reference. The doubt is confined to the second digit.
+P18 and P19 separately select the old and new endings inside a single overlay. P19_c01 covers both. Additional deletion and insertion macros inside that overlay would count the same correction twice.

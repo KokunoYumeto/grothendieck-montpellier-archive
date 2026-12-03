@@ -1,0 +1,2 @@
+P22 is beside 4.12.3, outside M01. I used the G04 close-up and turned the same whole image at its saved scale to read its two lines.
+The feedback instruction names a closing checkpoint command, while the checkpoint section repeatedly reserves checkpoint ZIPs for 45-minute intervals. I apply the checkpoint command in the closing call only if an interval has elapsed, then run finish.py with the feedback. The final ZIP preserves the complete work when no timed checkpoint is due.

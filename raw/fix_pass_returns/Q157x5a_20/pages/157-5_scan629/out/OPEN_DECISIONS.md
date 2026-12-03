@@ -1,0 +1,2 @@
+X01, X02 and X03 are mathematical second looks at the cited condition, the first Quillen pair and the two saturation signs. Each confirms the base. The discrepancies are in flags.tsv.
+The feedback instruction mentions series_checkpoint.py in the finishing call, while the timed-checkpoint instruction forbids checkpoints at any time other than a 45-minute interval. Since the script saves a checkpoint on every invocation, I used the 45-minute condition for it in that call and finish.py for the verified final archive.

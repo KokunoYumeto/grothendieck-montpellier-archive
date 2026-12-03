@@ -1,0 +1,2 @@
+P13. The upper horizontal could at first be taken for a hook with a missing right head. Its pointed left end and small lower lip contrast with the rounded hook and separate head on the lower arrow. The diagram retains the visible direction, and flags.tsv records the conflict with the announced inclusion.
+P23. The strike is sufficiently dense to hide the original letter after the barred p. Its lower position and shape favour U. The more legible subscripts on the two preceding q’s were transcribed separately.

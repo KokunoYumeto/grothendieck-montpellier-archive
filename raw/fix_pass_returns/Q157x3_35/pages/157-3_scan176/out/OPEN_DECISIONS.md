@@ -1,0 +1,4 @@
+G01 and G05 show alpha with a trailing curve. X02_c01, cut to test the unlisted middle reference in G03, instead has the transverse strokes of a star. That reference remains as written; X02_c01 is a comparison picture, not an extra edit.
+In P13 a single large C might serve both the abandoned beginning and the continuation Comme. The low strokes after it do not distinguish a shared C from a replacement running into the first word. I kept the packet’s overlapping-word transcription and recorded the possible shared capital here.
+P22 gives the two possible orders of the overwritten digits as paired alternatives. Each has one old digit and one replacement.
+The feedback instruction mentions a checkpoint in the finishing call, while the checkpoint instruction permits these archives only at 45-minute intervals. This run reached the last page before the first interval. I used the 45-minute condition for checkpoints and the final ZIP for delivery.

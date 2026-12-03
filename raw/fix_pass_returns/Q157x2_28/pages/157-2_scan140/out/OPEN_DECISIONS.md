@@ -1,0 +1,3 @@
+P01. The target's open second letter can be compared with the unobscured lc in this page's second display. On scan 139 the corresponding stroke ran into the opening parenthesis beside a retouched T, so that reading remained open there.
+P02. The cancellations cross several lines. One enlargement was used on the final line, where the wording was least clear. Only the securely identifiable words were released from doubt.
+P12. The note is present midway down the right margin, level with a separate diagonal separator. The list calls it absent from the base, but its margin macro is already there. I used that position, kept the whole note once and left the interpretation of its letter and digits open.

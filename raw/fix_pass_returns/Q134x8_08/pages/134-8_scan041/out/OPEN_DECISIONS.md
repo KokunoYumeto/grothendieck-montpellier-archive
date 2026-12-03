@@ -1,0 +1,1 @@
+The lower margin has two inks. The pale 40 is already identified in the archive sheet comment. I kept that entry once and assigned P07 to the separate dark pair of loops on its right. The larger loop and descending stem favor p, while the raised loop permits o or 0.

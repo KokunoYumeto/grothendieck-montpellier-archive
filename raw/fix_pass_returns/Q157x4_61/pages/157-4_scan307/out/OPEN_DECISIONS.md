@@ -1,0 +1,2 @@
+Between the names of the two classes, X01_c01 could at first suggest an intersection sign. Its low initial return precedes the high arch and differs from the single arch of $\cap$ in 304/P23_c02. The plural « sont eux aussi contenus » refers to the two classes separately. I kept « et ».
+P15. Two distinct downstrokes make the last, cancelled initial closer to a doubled F, but its mid-stroke coincides with the strike. Both letter forms remain in the reading.

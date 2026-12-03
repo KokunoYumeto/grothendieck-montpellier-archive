@@ -1,0 +1,3 @@
+The first X of the conjecture has an extra short stroke and a dot between its upper arms. The second X is plain. The role of the dot is uncertain, so both a retraced ordinary X and a marked X are recorded. The word « tot. » itself is legible.
+The close-up of « tout » shows the high crossbar of the terminal t and a shorter lower stroke for the middle letters. There is no separate cancellation to transcribe.
+The run reached its last page before the first 45-minute checkpoint. The feedback instruction explicitly calls for series_checkpoint.py in the finishing call. I treated that final checkpoint as part of finishing and made no interim checkpoint.

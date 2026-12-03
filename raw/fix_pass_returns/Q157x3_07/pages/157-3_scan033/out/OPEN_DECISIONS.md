@@ -1,0 +1,1 @@
+P04 has two separate crossed groups. I used one close-up on each group. P06 has heavy rewriting along the letters, with a separate final t. I retained the word as standing. The article before conditions was checked against the looped initials on G01 and left as written in the base.

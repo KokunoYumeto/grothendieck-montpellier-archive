@@ -1,0 +1,1 @@
+P11–P13. M01 ne montre que la marge gauche. La continuité des lignes obliques sur page.jpg et G01 situe les deux autres notes à droite. Les gros plans ont été lus aussi dans le sens de ces lignes. Le c apparent sous Hom appartient au mot horizontal « condition ».

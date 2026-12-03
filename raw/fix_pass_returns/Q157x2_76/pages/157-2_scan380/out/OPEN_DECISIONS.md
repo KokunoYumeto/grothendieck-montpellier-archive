@@ -1,0 +1,1 @@
+P13 and 379 P12 both show a capped T beside a long left-hooked descent. On 379 the head is exposed; here two cancellation strokes run across it and the preceding relation. The doubtful struck reading is retained without supplying the hidden head from the other scan.

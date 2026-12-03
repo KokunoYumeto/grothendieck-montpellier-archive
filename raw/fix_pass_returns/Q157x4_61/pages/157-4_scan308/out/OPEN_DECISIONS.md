@@ -1,0 +1,4 @@
+P09. The small sign after the closing quotes could initially resemble an abandoned parenthesis. Its taper lies below the line; the full parenthesis is on the next line. I read a cancelled comma.
+P13. The ink distinguishes the single terminal turn of « utile » from the separate final s of « elles ». The page keeps the author's number mismatch.
+P18. The long lower cancellation received one full-span view. A separate close-up isolates the upper replacement, where letters from below obscure its onset. The cancelled words retain the doubt in the first reading.
+Finishing schedule. The feedback instruction mentions both series scripts in the last call, while the checkpoint instruction permits a checkpoint only at 45-minute intervals. The checkpoint script creates a ZIP whenever invoked. I use the elapsed-time condition in the final call so an early completion does not generate an unscheduled checkpoint.

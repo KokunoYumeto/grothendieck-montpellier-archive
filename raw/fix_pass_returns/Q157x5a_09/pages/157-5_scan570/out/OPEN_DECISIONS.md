@@ -1,0 +1,1 @@
+P08. The two close-ups show the index and the tip of the functor arrow. The group picture leaves the end of x and a possible attached comma indistinguishable. The page allowance was spent. Both readings of the separator remain in the formula, with the visibly unseparated form first.

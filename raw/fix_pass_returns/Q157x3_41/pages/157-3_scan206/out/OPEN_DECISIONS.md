@@ -1,0 +1,3 @@
+The horizontal shaft above the standing source in P04 still has its own ink. The zigzag through the abandoned source stops before that shaft. I retained both visible shafts and struck only the earlier source.
+In P05 the final numeral of the object set has a rightward return at the foot, unlike the straight descending digit in the second singleton at scan 202 P18. The two forms support different readings.
+For the finishing call the packet names both series_checkpoint.py and finish.py. I treated that specific instruction as the exception to the 45-minute checkpoint interval. No interim page-boundary checkpoint was made.

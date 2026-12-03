@@ -1,0 +1,1 @@
+The prose indexes h by (n,m) and the upper diagram labels its factors m,n. These are separately visible. I kept each order in place. At P08 only the initial flè and a small terminal curve survive the cancellation. The shorter reading comes first.
