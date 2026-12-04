@@ -89,7 +89,7 @@ literature in LaTeX where a source exists (EGA, SGA and FGA included); the Hexag
 ## 4. The rounds
 
 0. **First versions (3-4 December, done).** One survey per part. They are the maps. On GitHub since 4 December 17:3x UTC:
-   https://github.com/KokunoYumeto/grothendieck-algebraic-geometry-series (`first_versions/`).
+   https://github.com/KokunoYumeto/grothendieck-montpellier-archive/tree/main/series (`first_versions/`).
 1. **Research directions, per part.** A run over the claims of the part that no research took further: the open questions in them, sorted
    and pushed, and the results with proofs that no volume took in, placed. Book II's is built (5,848 claims, 1,799 unplaced results;
    `TO_SEND/PRO/00_Hexagon_series/01_...`). IV (3,618 claims), VI (3,866), V (2,297), III (2,725) and I (1,928) follow when the user wants them. Their results
