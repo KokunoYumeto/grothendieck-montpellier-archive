@@ -1,0 +1,874 @@
+\section{Positional strategies and finite reachability}
+\label{sec:positional-games}
+
+A local rule for a game is easy to write: at my turn, one good continuation
+should suffice; at somebody else's turn, every continuation must be good.
+The difficulty is to make the strategies behind those continuations agree
+when their paths meet. A further difficulty is hidden in the word
+\emph{good}. Staying among positions from which a win is possible does not
+ensure that the play ever reaches its winning end.
+
+The game manuscripts in cote~68 address both difficulties. The first
+version develops the local rules under a termination hypothesis and tries
+to remove it. The second version completes a positional patching argument
+using a well order. Its conclusion separates a forced finite win from the
+coalition's ability to prevent that win. These are the reachability and
+safety objectives of modern graph games. Their distinction explains why
+an infinite play, a drawn terminal position, and a delayed victory require
+different treatment.
+
+Our account follows the two arguments together, with the hypotheses
+exposed at the point where they enter. The finite-depth counterexample,
+the failure of a largest permissive winning strategy, and the terminal
+qualification below are already present in the modern commentary of
+Michel Hua's Grothendieck project, Sections~I--III
+\cite{HuaCote68}. That commentary is an AI-assisted reading, not a
+refereed source of new game theory. For the classical comparison we use
+Diekert and Kufleitner's actual proof of positional reachability
+determinacy, Theorem~1 and Proposition~2, and Berwanger's attractor proof,
+Theorem~1 and Corollaries~2--3
+\cite{DiekertKufleitner2022,Berwanger2013Games}.
+\archive{68}{002--014, 024--034, 048}
+
+\subsection{Positions, awards, and strategies}
+\label{subsec:game-data}
+
+Let \(C\) be a set and let \(R\subset C\times C\) be a directed relation.
+Write
+\[
+ R(x)=\{y:(x,y)\in R\},\qquad
+ T=\{x:R(x)=\varnothing\}.
+\]
+The elements of \(T\) are terminal positions. A set \(J\) of players and
+a controller map
+\[
+ a:C\setminus T\longrightarrow J
+\]
+specify who chooses the next move. Put
+\(C_j=a^{-1}(j)\) and
+\(C_{\ne j}=(C\setminus T)\setminus C_j\).
+Finally, choose an award set \(T_j\subset T\) for each player. Reaching
+\(T_j\) is a win for \(j\).
+
+The awards are independent of the controller. In particular, the
+controller is not initially defined at a terminal position. Nor do the
+sets \(T_j\) have to partition \(T\): an outcome may be shared or awarded
+to nobody. The convention that a player unable to move loses is an
+additional choice of awards after the notion of whose turn it is has
+been extended to terminals.
+
+A finite play is a path \((x_0,\ldots,x_n)\), with
+\(x_{k+1}\in R(x_k)\); its length is the number \(n\) of moves. An
+infinite play has the same condition at every index. A play is maximal
+if it is infinite or if its final vertex lies in \(T\). A win for \(j\)
+is a maximal \emph{finite} play ending in \(T_j\). Thus an infinite
+play is not a win for any player under these awards.
+
+There is a useful categorical observation in scan~024. Finite paths,
+including length-zero paths, are the morphisms of the free category on
+this directed graph. Concatenation is its composition. Infinite paths
+are not morphisms of that category; they are maximal plays of a different
+kind. This distinction makes the restriction arguments below precise.
+
+\begin{definition}
+A positional permissive strategy for \(j\) assigns to every \(x\in C_j\)
+a set
+\[
+ \varnothing\ne S(x)\subset R(x).
+\]
+At an opponent's turn we extend the notation by \(S(x)=R(x)\).
+A play follows \(S\) if every move from a \(j\)-controlled vertex is
+allowed by \(S\). The strategy wins from \(x\) if every maximal play
+from \(x\) following it is a finite \(j\)-win. Write
+\[
+ W_j=\{x\in C:\text{some positional strategy for }j
+                         \text{ wins from }x\}.
+\]
+\end{definition}
+
+Permissiveness means that several moves can be allowed at the same
+position; every allowed choice must be successful. It does not mean that
+one favorable play suffices. Deterministic positional strategies select
+one move. In ordinary set theory with choice, a winning permissive
+strategy can be refined to a deterministic one. The manuscript's
+set-valued formulation is convenient because avoidance regions often
+have a largest allowed set of moves.
+
+Compatible finite paths form a subcategory with all the objects of the
+path category. In particular, compatibility survives concatenation.
+If \(S\) wins from \(x\) and a finite \(S\)-compatible path joins \(x\)
+to \(z\), then \(S\) wins from \(z\). Indeed, prepend that path to any
+maximal compatible play starting at \(z\). The resulting maximal play
+starts at \(x\), hence terminates with the required award. This is the
+restriction principle of scan~026. At a terminal vertex it gives the
+boundary condition
+\begin{equation}\label{eq:game-terminal-boundary}
+ W_j\cap T=T_j.
+\end{equation}
+
+Strategies belonging to distinct players can be followed together:
+their prescriptions apply to disjoint sets of nonterminal vertices.
+Starting at any vertex, choose an allowed successor until a terminal is
+reached; if that never happens, dependent choice gives an infinite
+compatible play. Thus a common maximal play always exists. If a nonempty
+set \(J'\subset J\) of players all have winning strategies from the same
+position, such a common play must be finite and must end in
+\(\bigcap_{j\in J'}T_j\). Consequently
+\begin{equation}\label{eq:game-award-intersections}
+ \bigcap_{j\in J'}T_j=\varnothing
+ \quad\Longrightarrow\quad
+ \bigcap_{j\in J'}W_j=\varnothing
+ \qquad(J'\ne\varnothing).
+\end{equation}
+This recovers the simultaneous-winner observation of scan~025, with
+its player indices kept consistent. The nonempty qualification matters:
+a terminal-free loop need not have any terminal outcome at all.
+
+\subsection{Three different meanings of finite play}
+\label{subsec:game-depth}
+
+The first draft introduces
+\[
+ D_{-1}=\varnothing,\qquad
+ D_n=\{x:R(x)\subset D_{n-1}\}\quad(n\geq0).
+\]
+Thus \(D_0=T\). An induction gives the exact interpretation:
+\(x\in D_n\) if and only if every path beginning at \(x\) has at most
+\(n\) moves. The sets increase. Their union consists of the positions
+with a finite bound on the lengths of \emph{all} their continuations,
+without any player choosing a strategy.
+
+The equality \(C=\bigcup_{n\geq0}D_n\) is equivalent to the existence
+of a function \(h:C\to\mathbb N\) satisfying
+\(h(y)<h(x)\) on every edge \(x\to y\). In one direction take the
+least stage of entry; in the other, induct on \(h(x)\). Such a function
+rules out infinite play. If \(C\) has \(m\) elements, the absence of
+infinite plays also rules out a repeated vertex on any path, so every
+path has length at most \(m-1\). On a finite graph, therefore, the
+following properties agree: no directed cycle, no infinite path, and
+\(C=D_{m-1}\).
+
+They need not agree on an infinite graph. Consider
+\[
+ C=\{r\}\cup\mathbb N,
+ \qquad R(r)=\mathbb N,
+ \qquad R(n+1)=\{n\},
+ \qquad R(0)=\varnothing.
+\]
+A play from \(r\) chooses a natural number \(n\) and then makes exactly
+\(n\) further moves to \(0\). Every play is finite, but its length can
+be \(n+1\) for any \(n\). Directly,
+\[
+ D_k=\{0,1,\ldots,k\},\qquad
+ r\notin\bigcup_kD_k.
+\]
+This is the counterexample in Hua's commentary to reading the first
+draft's finite-depth exhaustion as a consequence of termination alone.
+The same mechanism appears in Diekert and Kufleitner, Example~2,
+p.~8 \cite{HuaCote68,DiekertKufleitner2022}.
+
+The appropriate height on a well-founded relation may take ordinal
+values:
+\[
+ h(x)=\sup_{y\in R(x)}\bigl(h(y)+1\bigr),\qquad
+ \sup\varnothing=0.
+\]
+In the example, \(h(n)=n\) and \(h(r)=\omega\). Under dependent choice,
+absence of an infinite forward path is precisely the well-foundedness
+needed for this recursion. Every move strictly decreases the ordinal,
+although no single integer bounds the moves from \(r\).
+
+Two further examples separate the remaining notions. The path
+\(0\to1\to2\to\cdots\) has no directed cycle and is itself infinite.
+A single vertex \(c\) with \(R(c)=\{c\}\) has both a cycle and an
+infinite play. These examples prevent the finite-graph implications
+from being carried unchanged to an arbitrary configuration set.
+\archive{68}{002--003, 013--014}
+
+\subsection{The local winner rule and its return argument}
+\label{subsec:game-successors}
+
+\begin{theorem}[The manuscript's successor criterion]
+\label{thm:game-successors}
+For a nonterminal position \(x\),
+\begin{align}
+ x\in C_j:\quad
+ x\in W_j&\ \Longleftrightarrow\ R(x)\cap W_j\ne\varnothing,
+ \label{eq:game-existential}\\
+ x\in C_{\ne j}:\quad
+ x\in W_j&\ \Longleftrightarrow\ R(x)\subset W_j.
+ \label{eq:game-universal}
+\end{align}
+Together with \eqref{eq:game-terminal-boundary}, these hold on arbitrary
+sets of positions. The patching proof below uses choice.
+\end{theorem}
+
+The nonterminal qualification cannot be dropped from the universal
+rule: all successors of a losing terminal belong to \(W_j\), vacuously,
+but the terminal itself does not. The revised definitions in
+scans~024--026 remove this ambiguity of the first draft.
+
+For both forward implications, use the restriction principle. At
+\(j\)'s turn a winning strategy allows at least one successor, and each
+of its allowed successors is winning. At an opponent's turn it must
+succeed after every legal first move.
+
+Now suppose \(x\in C_j\), choose \(y\in R(x)\cap W_j\), and let \(S\)
+win from \(y\). It is tempting simply to change \(S(x)\) to \(\{y\}\).
+There is a possible difficulty: the play might return to \(x\), where
+the changed rule could interfere with \(S\). The manuscript deals with
+exactly that difficulty. If \(S\) already wins from \(x\), use it and
+stop. Otherwise no finite compatible path can lead from \(y\) to
+\(x\), since the restriction principle would then say that \(S\) wins
+from \(x\). Define \(S'\) by
+\[
+ S'(x)=\{y\},\qquad S'(z)=S(z)\quad(z\in C_j,\ z\ne x).
+\]
+If an \(S'\)-play from \(x\) had a first return to \(x\), the segment
+from \(y\) to that first return would follow \(S\), contradicting the
+preceding observation. Hence there is no return. After its first move,
+the play follows \(S\) from \(y\), so it is a finite win. This proves
+the converse in \eqref{eq:game-existential} without assuming that all
+plays in the graph terminate.
+\archive{68}{004--005, 026--027}
+
+\subsection{Patching without remembering the first move}
+\label{subsec:game-patching}
+
+For the converse in \eqref{eq:game-universal}, let
+\(x\in C_{\ne j}\) and suppose that every \(y\in R(x)\) belongs to
+\(W_j\). Choose a strategy \(S_y\) winning from each such \(y\), and
+well order the set \(R(x)\). Following \(S_y\) after the opponent's
+first move to \(y\) would give a history-dependent rule. To obtain a
+positional rule, the choice of strategy must be recoverable from the
+current vertex alone.
+
+For every vertex \(z\), define
+\[
+ E(z)=\{y\in R(x):\text{a finite }S_y\text{-compatible path
+                                joins }y\text{ to }z\}.
+\]
+Let \(U=\{z:E(z)\ne\varnothing\}\). If \(z\in U\), put
+\(e(z)=\min E(z)\). At a controlled vertex in \(U\), use
+\[
+ S_*(z)=S_{e(z)}(z),
+\]
+and at a controlled vertex outside \(U\), allow every legal move.
+This defines a positional permissive strategy on all of \(C_j\).
+
+There are two assertions to check. First, every \(z\in U\) is winning
+for the specific strategy \(S_{e(z)}\): its membership in \(E(z)\)
+provides a compatible path from the starting point for which that
+strategy was chosen. Second, if \(z\in U\) is nonterminal and
+\(z\to z'\) is allowed in a play following \(S_*\), then
+\begin{equation}\label{eq:game-index-decrease}
+ e(z)\in E(z'),\qquad z'\in U,\qquad e(z')\leq e(z).
+\end{equation}
+At a controlled vertex this follows by appending the prescribed
+\(S_{e(z)}\)-move. At an opponent vertex, every legal move is compatible
+with that same strategy, so the argument still applies.
+
+Every first successor \(y\) of \(x\) belongs to \(U\), by the path of
+length zero. Thus a maximal \(S_*\)-play from \(x\) stays in \(U\)
+after the initial move. If it is finite, its terminal vertex is winning
+for its selected strategy and therefore lies in \(T_j\). If it were
+infinite, the indices
+\[
+ e(x_1)\geq e(x_2)\geq e(x_3)\geq\cdots
+\]
+would eventually be constant. To see this directly, take the least
+value occurring in the sequence and its first occurrence; subsequent
+values can neither increase nor fall below that minimum. Let the
+constant value be \(y_0\). The corresponding tail follows \(S_{y_0}\)
+and begins at a vertex from which \(S_{y_0}\) wins. It must therefore
+be finite, a contradiction. This completes the theorem.
+
+The reachability in \(E(z)\) is essential. Ordinary reachability would
+not show that the strategy indexed by \(e(z)\) wins from \(z\). That is
+the missing point in the cancelled attempt of scan~007 and the precise
+repair in scans~027--029.
+\hispassage{G068PATCH}
+\archive{68}{006--008, 027--029}
+
+\begin{example}[A change of strategy index at a meeting point]
+\label{ex:game-patching}
+Let the opponent's initial vertex \(o\) have successors \(a,b\), let
+\(a,b,c\) be controlled by \(j\), and let \(t\in T_j\). The moves and
+two deterministic strategies are
+\[
+\begin{array}{c|c|c|c}
+ z&R(z)&S_a(z)&S_b(z)\\\hline
+ a&\{c,t\}&c&t\\
+ b&\{c\}&c&c\\
+ c&\{a,t\}&t&a.
+\end{array}
+\]
+The strategy \(S_a\) wins from \(a\) along \(a,c,t\), while \(S_b\)
+wins from \(b\) along \(b,c,a,t\). Order the starting successors by
+\(a<b\). Their compatible reachable sets are
+\[
+ U_a=\{a,c,t\},\qquad U_b=\{b,c,a,t\}.
+\]
+Consequently \(e(a)=e(c)=e(t)=a\), whereas \(e(b)=b\). The patched
+rule uses \(a\to c\), \(b\to c\), and \(c\to t\). On the play
+\(o,b,c,t\), the chosen index drops from \(b\) to \(a\) at \(c\);
+the rule then continues with \(S_a\). No record of whether the first
+move was to \(a\) or \(b\) is required.
+
+Allowing the union of the two prescriptions would instead permit
+\(a\to c\to a\to c\to\cdots\). The least-index construction uses a
+coherent choice at the meeting point; simply collecting individually
+winning moves does not provide that coherence.
+\end{example}
+
+\subsection{When a largest permissive winning strategy exists}
+\label{subsec:game-permissive}
+
+Order permissive strategies by pointwise inclusion. Fix
+\(\Gamma\subset W_j\) satisfying
+\begin{equation}\label{eq:game-stable-region}
+ \begin{aligned}
+ R(z)\cap W_j&\subset\Gamma &&(z\in\Gamma\cap C_j),\\
+ R(z)&\subset\Gamma &&(z\in\Gamma\cap C_{\ne j}).
+ \end{aligned}
+\end{equation}
+In particular \(\Gamma=W_j\) is allowed, by the successor theorem.
+If the graph has no infinite plays, define on controlled vertices
+\[
+ S_\Gamma(z)=
+ \begin{cases}
+ R(z)\cap W_j,&z\in\Gamma\cap C_j,\\
+ R(z),&z\in C_j\setminus\Gamma.
+ \end{cases}
+\]
+It is nonempty where required. A compatible play starting in
+\(\Gamma\) stays there by \eqref{eq:game-stable-region}, and it ends
+because of the termination hypothesis. Its endpoint belongs to
+\(\Gamma\cap T\subset T_j\), so this single strategy wins from every
+point of \(\Gamma\).
+
+It is also the largest strategy with that property. If \(S\) wins
+from every point of \(\Gamma\), every move allowed by \(S\) at a
+controlled vertex of \(\Gamma\) leads to \(W_j\), by restriction.
+Hence \(S(z)\subset S_\Gamma(z)\) there, and the inclusion outside
+\(\Gamma\) holds because every legal move is allowed. This is the
+content of the first draft's largest-strategy argument, with its
+termination and stability assumptions made explicit.
+
+Both assumptions have visible roles. Without stability, even an
+acyclic game can fail. Let \(a,b\) be controlled by \(j\), with moves
+\(a\to b\) and \(b\to t,\ell\), where \(t\in T_j\) and
+\(\ell\notin T_j\). The set \(\Gamma=\{a\}\) is contained in \(W_j\),
+but the displayed rule allows both moves from \(b\), since \(b\) lies
+outside \(\Gamma\). It therefore permits the losing play
+\(a,b,\ell\).
+
+Without termination, a largest winning strategy need not exist even
+on the whole winning region. Take controlled vertices \(a,b\), winning
+terminals \(t,u\), and
+\[
+ R(a)=\{b,t\},\qquad R(b)=\{a,u\}.
+\]
+The prescriptions
+\[
+ \bigl(S_1(a),S_1(b)\bigr)=(\{b,t\},\{u\}),\qquad
+ \bigl(S_2(a),S_2(b)\bigr)=(\{t\},\{a,u\})
+\]
+each win from both \(a\) and \(b\). Any strategy containing them both
+allows the infinite alternating play between \(a\) and \(b\). Thus
+there is no largest winning strategy, although both positions are
+winning and uniform winning strategies exist. This is Hua's
+permissiveness counterexample \cite[Section~I, discussion of manuscript
+pp.~5, 7--8]{HuaCote68}.
+\archive{68}{006, 008--009}
+
+\subsection{The complement is a safety region}
+\label{subsec:game-safety}
+
+The coalition of all players other than \(j\) controls \(C_{\ne j}\).
+Call its strategy safe against \(j\) from \(x\) if every compatible
+maximal play either is infinite or ends outside \(T_j\). This is an
+avoidance objective. It does not require the coalition to reach a
+terminal position of its own.
+
+\begin{theorem}[Reachability--safety duality]
+\label{thm:game-safety}
+The complement \(L_j=C\setminus W_j\) is exactly the set from which
+the coalition has a positional strategy safe against \(j\). A single
+such strategy works throughout \(L_j\): at a coalition-controlled
+vertex put
+\begin{equation}\label{eq:game-safe-strategy}
+ B(z)=
+ \begin{cases}
+ R(z)\cap L_j,&z\in C_{\ne j}\cap L_j,\\
+ R(z),&z\in C_{\ne j}\cap W_j.
+ \end{cases}
+\end{equation}
+\end{theorem}
+
+For \(z\in C_{\ne j}\cap L_j\), the universal successor rule says
+that at least one successor remains in \(L_j\), so \(B\) is a legal
+strategy. For \(z\in C_j\cap L_j\), the existential successor rule
+says that \emph{every} successor remains there. It follows that every
+play starting in \(L_j\) and following \(B\) stays in \(L_j\).
+A finite terminal outcome cannot lie in \(T_j=W_j\cap T\), and an
+infinite outcome is permitted. Hence \(B\) is safe.
+
+Conversely, if a safe coalition strategy and a winning strategy for
+\(j\) existed from the same vertex, follow them together. The common
+maximal play would have to be a finite \(j\)-win by the second
+strategy and not a \(j\)-win by the first. This contradiction proves
+the asserted equality. The argument is the complete theorem of
+scans~029--030 and completes the earlier version in scans~009--012.
+
+There is a useful maximality consequence. If a coalition strategy is
+safe from \emph{every} vertex of \(L_j\), it cannot allow a move from a
+coalition vertex in \(L_j\) to \(W_j\). After that move, combine the
+coalition's prescriptions with a winning strategy for \(j\) from the
+successor; this produces a forbidden finite target outcome. Thus
+\eqref{eq:game-safe-strategy} is the largest coalition strategy safe
+throughout \(L_j\). Safety has the closure under permissive choices
+that finite reachability lacked in the preceding examples.
+
+The same proof compares positional strategies with strategies that
+can depend on the entire finite history. Outside \(W_j\), the
+positional coalition strategy keeps every play outside \(W_j\),
+regardless of how \(j\) chooses its moves. A history-dependent winning
+strategy for \(j\) is therefore impossible there. Inside \(W_j\), a
+positional winning strategy exists by definition. Memory does not
+enlarge the winning region for this perfect-information reachability
+objective. This is the form of positional determinacy used in
+Diekert and Kufleitner, Theorem~1 \cite{DiekertKufleitner2022}.
+\hispassage{G068SAFETY}
+\archive{68}{009--012, 029--030}
+
+For two players \(0,1\) with disjoint terminal awards, their winning
+regions are disjoint by \eqref{eq:game-award-intersections}. Put
+\[
+ N=C\setminus(W_0\cup W_1).
+\]
+Then \(C=W_0\sqcup W_1\sqcup N\), and \(N\) consists of positions
+from which each player can prevent the other's finite win. It need
+not mean that a player can force an infinite play: a terminal awarded
+to neither player belongs to \(N\) too.
+
+If \(T=T_0\sqcup T_1\) and every play is finite, a strategy safe
+against one player is a winning strategy for the other. In that case
+\(N=\varnothing\). Both qualifications are needed. A terminal-free
+loop has \(W_0=W_1=\varnothing\) and is safe for both players. An
+unawarded isolated terminal gives the same winning regions even
+though every play has length zero.
+
+For a finite example with complementary awards, let \(r\) be
+controlled by player~0 and have successors \(p,q\), both controlled
+by player~1. Give \(p\) only the successor \(t_0\), and give \(q\)
+the two successors \(t_0,t_1\), with \(T_i=\{t_i\}\). The local rules
+give
+\[
+ W_0=\{t_0,p,r\},\qquad W_1=\{t_1,q\}.
+\]
+Player~0 wins from \(r\) by choosing \(p\). Player~1 wins from \(q\)
+by choosing \(t_1\). Thus safety and the opponent's finite win agree
+here for the precise reason that every continuation terminates and
+one of the two players receives every terminal award.
+
+\subsection{Which fixed point is the winning region?}
+\label{subsec:game-attractors}
+
+For a fixed player \(j\), define the monotone operator on subsets of
+\(C\)
+\begin{equation}\label{eq:game-predecessor}
+ F_j(X)=T_j
+ \cup\{x\in C_j:R(x)\cap X\ne\varnothing\}
+ \cup\{x\in C_{\ne j}:R(x)\subset X\}.
+\end{equation}
+The successor theorem says \(F_j(W_j)=W_j\). Fixed-point equations
+alone are not enough: for a terminal-free controlled loop, both
+\(\varnothing\) and its one-element vertex set are fixed points,
+whereas the winning region is empty.
+
+The classical attractor is the \emph{least} fixed point. With a
+consistent stage convention, put
+\[
+ A_0=T_j,\qquad A_{\alpha+1}=F_j(A_\alpha),\qquad
+ A_\lambda=\bigcup_{\beta<\lambda}A_\beta
+ \quad(\lambda\text{ a nonzero limit ordinal}).
+\]
+These sets increase. Since \(C\) is a set, they stabilize at some
+ordinal: an indefinitely strict succession of new stages would
+require more distinct vertices than \(C\) has. Let \(A\) be the
+stable value. Monotonicity shows that \(A\) is contained in every
+fixed point containing the target, hence in every fixed point of
+\(F_j\).
+
+Here is the proof mechanism that identifies \(A\) with \(W_j\).
+Give \(z\in A\) its least entry stage \(r(z)\). A positive entry stage
+is a successor \(\alpha+1\), because a limit stage is only a union.
+At a controlled nonterminal \(z\), allow exactly the moves to vertices
+of smaller entry stage. At an opponent nonterminal, every successor
+already has smaller entry stage. The resulting rule is legal and
+strictly decreases an ordinal on every move until the target is
+reached. No infinite play can obey it. A finite maximal play ends in
+\(A\cap T=T_j\). It is therefore one positional strategy winning
+from all of \(A\).
+
+Outside \(A\), the fixed-point equation says that controlled vertices
+have no successor in \(A\), while opponent vertices have a successor
+outside \(A\). The coalition can stay in the complement and avoid
+\(T_j\). A vertex there cannot belong to \(W_j\), by the common-play
+argument. Thus
+\begin{equation}\label{eq:game-least-fixed-point}
+ W_j=A=\mu X\,F_j(X).
+\end{equation}
+This is the classical least-fixed-point characterization: Diekert and
+Kufleitner prove it as Proposition~2 after their arbitrary-graph
+positional determinacy theorem; Berwanger's Theorem~1 presents the
+finite attractor-rank proof and its complementary safety construction
+\cite{DiekertKufleitner2022,Berwanger2013Games}. The ordinal description
+explains how the manuscript's finite iteration fits that theory.
+
+For finite \(n\), \(A_n\) is precisely the region from which \(j\)
+can force the target in at most \(n\) moves. The assertion follows by
+induction using a decreasing-stage strategy for one direction and
+restriction of a strategy with that bound for the other. The first
+draft asks whether \(A_\omega=\bigcup_nA_n\) always equals \(W_j\).
+It proves the equality on each finite-depth part \(D_m\): the
+successor rules and induction on \(m\) give
+\[
+ A_\omega\cap D_m=W_j\cap D_m.
+\]
+Consequently it is correct when \(C=\bigcup_mD_m\).
+
+In general, the earlier unbounded-chain example answers the question
+negatively. Let every nonterminal be controlled by the opponent and
+let \(T_j=\{0\}\). Every play from \(r\) is a finite \(j\)-win, so
+\(r\in W_j\), but
+\[
+ A_n=\{0,\ldots,n\},\qquad
+ A_\omega=\mathbb N,
+ \qquad r\in A_{\omega+1}\setminus A_\omega.
+\]
+The graph height of \(r\) was \(\omega\); its first attractor stage
+under our union-at-limits convention is \(\omega+1\). These are two
+related rank conventions and should not be confused.
+
+There are two useful positive cases beyond the source's bounded-depth
+hypothesis. If \(C\) is finite, the increasing finite stages stabilize
+and therefore already give the least fixed point, even when the
+original graph has cycles. More generally, suppose that every
+opponent-controlled vertex has finitely many successors. If all those
+successors lie in \(A_\omega\), some single finite stage contains them
+all. The existential predecessor condition also commutes with the
+increasing union, since a single successful successor has some finite
+stage. Thus \(F_j(A_\omega)=A_\omega\) and \(A_\omega=W_j\).
+No finite branching assumption is needed at \(j\)'s own vertices.
+Hua's commentary, Section~I at manuscript p.~12, already states these
+extensions and the counterexample \cite{HuaCote68}.
+
+The heading on scan~014 announces a treatment of circular plays on
+finite configuration sets but supplies no argument. Finite attractors
+now explain why cycles outside a chosen winning strategy cause no
+problem for the finite-stage computation; this is a classical
+completion of the question, not a reconstruction of unwritten
+manuscript pages.
+\archive{68}{013--014}
+
+\subsection{A finite computation and its algorithm}
+\label{subsec:game-computation}
+
+Consider the following nine vertices, with terminal awards
+\(T_0=\{t\}\) and \(T_1=\{\ell\}\):
+\[
+\begin{array}{c|c|c|c}
+ \text{vertex}&\text{controller}&\text{successors}&
+        \text{first stage for player }0\\\hline
+ t&--&\varnothing&0\\
+ \ell&--&\varnothing&\infty\\
+ p&0&\{t,\ell\}&1\\
+ q&1&\{p,t\}&2\\
+ r&0&\{q,u\}&3\\
+ w&1&\{r,q\}&4\\
+ d&1&\{p,\ell\}&\infty\\
+ u&0&\{v\}&\infty\\
+ v&1&\{u\}&\infty.
+\end{array}
+\]
+Starting with \(A_0=\{t\}\), the successive new vertices are
+\(p,q,r,w\), one at each stage. The iteration then stops:
+\[
+ W_0=\{t,p,q,r,w\},\qquad
+ W_1=\{\ell,d\},\qquad N=\{u,v\}.
+\]
+The winning rule for player~0 takes \(p\to t\) and \(r\to q\).
+All moves from \(q\) and \(w\) decrease the stage. From \(w\), the
+opponent can delay the target along \(w,r,q,p,t\), so four moves
+really are needed in the worst case. The other allowed choice
+\(r\to u\) remains legal in the original graph but is excluded by
+the winning strategy.
+
+For safety against player~0, retain \(d\to\ell\) and \(v\to u\).
+The positions \(u,v\) support an infinite draw; \(d\) permits a finite
+win for player~1. This computes both types of safe outcome in the
+same graph. It also exhibits the fixed-point ambiguity:
+\(W_0\cup\{u,v\}\) is another fixed point of \(F_0\), but is not a
+region of forced finite victory.
+
+On a finite graph, the attractor need not be computed by rescanning
+all edges at every stage. Maintain a queue of newly won vertices,
+a predecessor list for each vertex, and for each opponent vertex a
+counter of successors not yet processed. Initially only the target
+vertices are marked, with distance zero. Process the queue in
+first-in-first-out order. For an as yet unmarked predecessor controlled
+by \(j\), the first processed winning successor supplies a move and
+marks it. For an unmarked opponent predecessor, decrement its counter;
+mark it only when the last successor has been processed. The initial
+out-degree is positive for every such predecessor, so a losing terminal
+is not marked by a vacuous universal test. Already marked vertices,
+including all targets, are left unchanged.
+
+Queue order gives the optimal finite distance \(d\). At a controlled
+vertex the first successful successor has least distance, while at an
+opponent vertex the last processed successor has greatest distance.
+Thus, off the targets,
+\[
+ d(x)=
+ \begin{cases}
+ 1+\min_{y\in R(x)}d(y),&x\in C_j,\\
+ 1+\max_{y\in R(x)}d(y),&x\in C_{\ne j},
+ \end{cases}
+\]
+with \(d=\infty\) outside the attractor and at losing terminals. The
+rank-decreasing strategy realizes this bound. For the reverse bound,
+let the opponent choose a successor of greatest finite distance when
+inside the attractor. At a controlled move the distance can fall by
+at most one, whatever winning choice is made. Along a finite play
+ending at distance zero, this forces at least \(d(x)\) moves. This is
+the minimax meaning of the computed number.
+
+Each vertex is enqueued once and each edge is processed once through
+its target's predecessor list. The total running time is
+\(O(|C|+|R|)\). The winning-distance and queue constructions are
+explained in Diekert and Kufleitner, Section~4, Lemmas~1--2 and
+Proposition~3, pp.~7--10; the guarded predecessor algorithm also appears
+in Berwanger, Algorithm~1, p.~5
+\cite{DiekertKufleitner2022,Berwanger2013Games}. Here the targets are
+terminals, and the explicit marking guard also makes the implementation
+valid if a more general reachability target is chosen.
+
+\subsection{Alternation requires a boundary convention}
+\label{subsec:game-alternation}
+
+Return to two players with disjoint awards. At a nonterminal position
+it makes sense to ask whether the player about to move can force a
+win, or whether the other player can. Write
+\[
+ G^*=\{x\in C\setminus T:x\in W_{a(x)}\},\qquad
+ P^*=\{x\in C\setminus T:x\in W_{1-a(x)}\}.
+\]
+Together with the awards, these recover the absolute winning regions:
+\[
+ W_j=T_j\ \cup\ (G^*\cap C_j)\ \cup\ (P^*\cap C_{1-j}).
+\]
+This notation by itself does not say that the players alternate.
+
+An alternating extension is a map
+\(\widehat a:C\to\{0,1\}\) extending \(a\) such that
+\begin{equation}\label{eq:game-alternating-controller}
+ \widehat a(y)=1-\widehat a(x)\qquad(y\in R(x)).
+\end{equation}
+It exists exactly under two conditions. An edge whose target is
+nonterminal must switch the two given controllers. In addition, for
+every terminal \(t\), all its predecessors must have the same
+controller. In that case a nonisolated terminal receives the opposite
+controller to its predecessors. At a terminal with no predecessor,
+either value may be chosen. These choices prove sufficiency as well as
+necessity, and show uniqueness away from isolated terminals.
+
+For example, let \(a\) be controlled by player~0 and \(b\) by
+player~1, and give both the sole move to the same terminal \(t\).
+There are no edges between nonterminal positions, so alternation at
+such edges imposes no condition. But \(a\to t\) demands
+\(\widehat a(t)=1\), while \(b\to t\) demands
+\(\widehat a(t)=0\). This is the terminal obstruction of scan~032.
+Splitting the terminal into two states remembering whose turn would
+be next would give a different, alternating state space.
+
+Once an alternating extension has been chosen, define on all of \(C\)
+\[
+ G=\{x:x\in W_{\widehat a(x)}\},\qquad
+ P=\{x:x\in W_{1-\widehat a(x)}\}.
+\]
+Then \(G\) extends \(G^*\), \(P\) extends \(P^*\), and their complement
+is the neutral region \(N\). For a nonterminal \(x\), the successor
+theorem becomes
+\begin{equation}\label{eq:game-relative-recursion}
+ x\in G\ \Longleftrightarrow\ R(x)\cap P\ne\varnothing,
+ \qquad
+ x\in P\ \Longleftrightarrow\ R(x)\subset G.
+\end{equation}
+Indeed, after one move the player currently controlling \(x\) is the
+other player at the successor. Thus a successor in \(P\) is winning
+for that original player. The universal statement applies when asking
+whether the player not currently in control can force a win.
+The terminal boundary remains
+\[
+ t\in G\ \Longleftrightarrow\ t\in T_{\widehat a(t)},\qquad
+ t\in P\ \Longleftrightarrow\ t\in T_{1-\widehat a(t)}.
+\]
+\archive{68}{031--033}
+
+\begin{proposition}[Certification in a terminating alternating game]
+\label{prop:game-relative-certification}
+Suppose that every play is finite and that an alternating extension
+\(\widehat a\) is fixed. Let \(\widetilde G,\widetilde P\subset C\)
+satisfy
+\begin{align*}
+ x\in\widetilde G\setminus T
+   &\ \Longrightarrow\ R(x)\cap\widetilde P\ne\varnothing,\\
+ x\in\widetilde P\setminus T
+   &\ \Longrightarrow\ R(x)\subset\widetilde G,\\
+ t\in\widetilde G\cap T
+   &\ \Longrightarrow\ t\in T_{\widehat a(t)},\\
+ t\in\widetilde P\cap T
+   &\ \Longrightarrow\ t\in T_{1-\widehat a(t)}.
+\end{align*}
+Then \(\widetilde G\subset G\) and \(\widetilde P\subset P\).
+If the two candidate sets partition \(C\) and the awards are disjoint,
+then they equal \(G,P\). In particular, when
+\(T=T_0\sqcup T_1\), these four conditions uniquely characterize the
+partition \((G,P)\).
+\end{proposition}
+
+Fix a player \(j\). At a \(j\)-controlled vertex in
+\(\widetilde G\), prescribe a move into \(\widetilde P\); elsewhere
+make any legal prescription. Beginning either in
+\(\widetilde G\) with \(j\) in control, or in \(\widetilde P\)
+with the other player in control, the play alternates between these
+two descriptions. The first condition supplies the chosen move;
+the second handles every opponent move. Termination ensures a final
+vertex. In the first description the third boundary condition awards
+it to \(j\), and in the second the fourth does. This proves the two
+inclusions. If the candidates partition \(C\), those inclusions and
+\(G\cap P=\varnothing\) force equality. Finally, complementary awards
+and termination give \(G\cup P=C\) by the safety theorem, so the
+claimed characterization applies to the actual winning regions.
+
+The source's existential condition on scan~034 is printed for all of
+\(\widetilde G\), rather than its nonterminal part. That condition
+would exclude any winning terminal, and the stated necessity would
+fail. A one-vertex game \(C=\{t\}\), with
+\(\widehat a(t)=0\) and \(T_0=\{t\}\), has \(G=\{t\}\) but has no
+successor to offer. The boundary conditions in the proposition are
+what permit this example. The qualification is already made in Hua's
+commentary, Section~II, manuscript p.~33 \cite{HuaCote68}.
+
+Termination also cannot be suppressed. Let \(x\to y\to x\), give the
+two vertices opposite controllers, and have no terminals. Then
+\(\widetilde G=\{x\}\), \(\widetilde P=\{y\}\) satisfy all four
+candidate conditions, but the actual finite winning regions are
+empty. The recursion has certified a perpetual exchange, not a win.
+\archive{68}{034}
+
+\begin{example}[Removing one or two counters]
+\label{ex:game-counters}
+Use positions \((i,n)\), where \(i\in\{0,1\}\) records whose turn it
+is and \(n\in\mathbb N\) is the number of counters. If \(n>0\), the
+legal moves are
+\[
+ (i,n)\longrightarrow(1-i,n-1),
+ \qquad
+ (i,n)\longrightarrow(1-i,n-2)\quad\text{when }n\geq2.
+\]
+Set \(\widehat a(i,n)=i\). Award the terminal \((i,0)\) to player
+\(1-i\), so a player with no available move loses. Each terminal is
+therefore in \(P\). Every move reduces \(n\), giving termination.
+The first values are
+\[
+\begin{array}{c|rrrrrrr}
+ n&0&1&2&3&4&5&6\\\hline
+ \text{relative class}&P&G&G&P&G&G&P\\
+ \text{winning removal at a }G\text{ position}
+  &--&1&2&--&1&2&--.
+\end{array}
+\]
+For \(n=3k\), either legal removal gives a number congruent to \(1\)
+or \(2\) modulo~3. For \(n=3k+1\) remove one, and for \(n=3k+2\)
+remove two; the successor is divisible by~3. These two observations
+and the terminal convention verify the four certification conditions
+for
+\[
+ P=\{(i,n):3\mid n\},\qquad G=C\setminus P.
+\]
+The proposition therefore proves the classification for every \(n\).
+The turn coordinate is part of the position: erasing it while retaining
+a fixed controller would not describe this alternating game.
+
+In this normal-play convention, \(P\) is also a kernel of the directed
+graph: no edge joins two elements of \(P\), and every vertex outside
+\(P\) has an edge into \(P\). The example computes those two properties
+directly. The game's terminal award and termination hypotheses explain
+why this kernel describes the losing region.
+\end{example}
+
+\subsection{Cyclic turn schedules and the present scope}
+\label{subsec:game-scope}
+
+The separate template on scan~048 has an initial position and a
+controller \(a:C\to J\) on every vertex. Its cyclic condition is the
+existence of one cyclic permutation \(\rho\) of the finite player set
+such that
+\[
+ a(y)=\rho(a(x))\qquad(y\in R(x)),
+\]
+with \(a\) surjective. If each player controls a nonterminal position,
+any edge out of such a position determines the value of \(\rho\) at
+that player, so \(\rho\) is unique when it exists. For two players,
+this is the alternating-controller condition.
+
+A cyclic turn schedule does not imply a directed cycle of positions.
+For three players take \(J=\mathbb Z/3\mathbb Z\),
+\(C=J\times\{0,1,\ldots,m\}\) with \(m\geq1\), and
+\[
+ (i,n)\longrightarrow(i+1,n-1)\quad(n>0),\qquad a(i,n)=i.
+\]
+The schedule is \(\rho(i)=i+1\), but every play stops after at most
+\(m\) moves. Conversely, the three positions \(c_0,c_1,c_2\) with
+\(c_i\to c_{i+1}\) modulo~3, controlled by their indices, have the same
+schedule and an infinite periodic play. The template supplies no
+terminal awards, so it has not yet posed a question about who wins.
+These are scheduling data awaiting an objective.
+\archive{68}{048}
+
+The mathematical status of the source questions can now be stated
+precisely. The unrestricted successor criterion is proved by the
+second draft's strategy-compatible patching argument. The claimed
+finite-stage exhaustion needs a bounded-depth or suitable branching
+hypothesis and is false without one. A global permissive safety
+strategy exists on the complement of the reachability region; a largest
+permissive strategy forcing a finite win need not exist. The
+alternating certification theorem holds with the nonterminal
+restriction and the separate terminal boundary. These are comparisons
+with established reachability theory and with the earlier commentary,
+not new research claims of this book.
+
+A nearby current development illustrates the importance of retaining
+the information hypothesis. Pan, Wang, Arun, McMillan, and Dillig's
+\emph{Solving Partially Observable Safety Games via Symbolic Memory
+Abstractions}, arXiv:2611.36583v1, submitted 26 November 2026, is listed
+as a POPL~2027 research paper. Its abstract describes synthesizing a
+memory representation before solving an induced perfect-information
+game \cite{PanEtAl2026Safety}. That setting concerns a player who
+cannot see the complete state. Here the position supplied to a
+strategy is the entire configuration, and the safety theorem allows
+the coalition to test membership in the full losing region. The
+partial-observation synthesis theorems and benchmark claims are not
+inputs to this account; the current paper is included only to delimit
+this neighboring direction, on the basis of its primary abstract and
+venue listing checked on 4 December 2026.
+
+The practical output of the manuscript's argument is therefore exact:
+a set of moves and terminal awards yields a least reachability fixed
+point, a positional strategy decreasing its entry rank, and a
+complementary positional strategy that keeps the target inaccessible.
+Which of those strategies also guarantees termination is a property
+to prove, rather than a consequence of its being positional.
