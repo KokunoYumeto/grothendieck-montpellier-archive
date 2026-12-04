@@ -1,0 +1,24 @@
+# Thematic handoff from the primary reader
+
+The companion TSV contains seventy proposed substantive units, authored after all 258 pages in this reader's retained twenty-two cotes were read and their records completed. It is an inventory for the global outline, not drafted book sections. Several rows should become subsections within one mathematical section; rows are separated where the constructions, examples or proof obligations differ. The exact archive page coverage remains in the per-cote records.
+
+## Required joins and boundaries
+
+- **GIT:** Cote 34 supplies the early numerical criterion and the valuative proof at printed 2.3, 2.5, 2.10–2.12; cote 11 continues 2.13–2.14 and the later instability and configuration constructions. These form one mathematical narrative. Read the actual reused Mumford source to recover ground-field, characteristic, and historical reductivity conventions. The building-center claim and optimal one-parameter-subgroup theorem are distinct and need separate modern locators.
+- **Sheaf foundations:** The product-of-stalks Hom assertion has a complete Sierpinski counterexample already in prior notes. Sheafification does not fall with that assertion: the reflector can be constructed and proved universal by the appropriate fiber-product argument. Do not frame the whole source as refuted.
+- **Lie representations:** Tensor reciprocity on 91_scan090 requires a quotient in its second term or a splitting hypothesis. The explicit two-dimensional affine Lie counterexample is already prior work. Jordan decomposition, PBW separation, restricted PBW, and the formal semidirect-product example are separate lines and remain valid with their own hypotheses.
+- **Local algebra:** Weierstrass requires completeness and a coefficient-field formulation; equicharacteristic regularity alone does not provide either. The draft's ramification “local algebra” means localization of a finite algebra, not general finite type. Preserve these conventions before using multiplicity formulas.
+- **Quadratic forms:** Cote 56 is Delzant’s public 1962 paper. Rank accompanies the total characteristic class. The ordinary Brauer difference of two full Clifford algebras does not automatically equal w2; the source’s Springer normalization needs a primary-source check before classifying the printed claim as an error. Parent has a Merkurjev source in the cache for the later degree-two story.
+- **Quillen:** Cote 162-5 is the complete six-page public 1968 paper. The primary argument has been read in full, including Gaussian identities and the Nullstellensatz application. There are genuine normalization/index questions already recorded; the binomial lower-bound repair should be stated, not concealed by a generic positivity summary.
+- **Graph embeddings:** Cote 132 contains two public 1974 Ladegaillerie notes. Rotation systems plus complementary regions classify up to ambient homeomorphism, whereas other assertions concern isotopy or neighborhood equivalence. Keep those equivalence relations separate. A second literature stage should check later results only at their original sources.
+- **Nonmathematical matter:** Do not import adjacent Azumaya, constructible-category, Isbell-duality, or incidence results into reused recipe, letter, printer, or philosophical faces. Exact-page index hits repeatedly span such faces and are not proof locators. The repeated witnesses were all read.
+
+## Results requiring restrained status language
+
+The Godement Hom counterexample and affine-Lie tensor-reciprocity counterexample were independently reconstructed here and then found in earlier supplied notes. They are rechecks of existing corrections. The degree-shift issue for a general monoid in 58, the target-ring typing of the formal-group differential in 91, and the Clifford normalization test in 56 are editorial/hypothesis audits; any claim of a newly proved result must be reserved for NEW_FINDINGS.md and independently checked rather than promoted inside the monograph.
+
+The philosophic prose in 83 and 157-1 gives methodological context and experiments with conceptual relations; no theorem about dynamics, cognition or formal semantics follows from it. Retrospective judgments are testimony. Personal material is not reproduced and no passages are selected from it. The older English of 83_scans196,202,204 does not share exact line divisions with the current French, despite semantic correspondence; passage extraction by matching line numbers is unsafe there.
+
+## Verification of the handoff
+
+The author's own coverage check found exactly258 rows for258 supplied page files, no duplicates, and no empty five-column fields, across cotes33,35,135,136,157-1,157-3,158,11,162-1,36,44,56,113,58,132,162-5,91,134-8,79,115,34,83. The untouched tail beginning116 was reassigned to the middle reader and is not included in this claim.

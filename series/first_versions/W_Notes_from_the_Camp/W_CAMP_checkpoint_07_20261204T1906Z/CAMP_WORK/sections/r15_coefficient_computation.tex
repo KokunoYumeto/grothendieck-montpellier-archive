@@ -1,0 +1,257 @@
+\section{Exact arithmetic and coefficient complexity}
+\label{sec:coefficient-computation}
+
+The computational discussion in 63/054--055 belongs to the
+mathematics of the preceding sections. A conjecture involving
+thousands of coefficients becomes useful only if those
+coefficients can be obtained economically and if the calculation
+has a precise logical endpoint. The public account distinguishes
+sparse products, general products, modular reduction and
+independent consistency checks \citep[§8]{Atkin1968}.
+Those distinctions remain useful even though the hardware
+limitations described there no longer apply.
+
+\subsection*{Sparse products and a reproducible partition table}
+
+Euler's pentagonal expansion is
+\[
+ f(q)=\prod_{m\ge1}(1-q^m)
+ =1+\sum_{r\ge1}(-1)^r
+ \left(q^{r(3r-1)/2}+q^{r(3r+1)/2}\right).
+\]
+The number of nonconstant terms of degree at most \(N\) is
+\[
+ \left\lfloor\frac{1+\sqrt{1+24N}}6\right\rfloor+
+ \left\lfloor\frac{-1+\sqrt{1+24N}}6\right\rfloor
+ =2\sqrt{\frac{2N}{3}}+O(1).
+\]
+Multiplying a dense series by this sparse series through degree
+\(N\) therefore takes \(O(N^{3/2})\) additions. More precisely,
+a nonzero term of degree \(g\) contributes \(N-g+1\)
+coefficient additions. Summing over the pentagonal exponents
+has leading growth
+\[
+ \frac43\sqrt{\frac23}\,N^{3/2}+O(N).
+\]
+The estimate counts ring operations. It does not pretend that
+arbitrarily large integers can be added in constant bit time.
+
+Since the constant coefficient of \(f\) is \(1\), division by
+\(f\) obeys the same triangular recurrence over \emph{any}
+coefficient ring. For the partition numbers, it reads
+\[
+ p(n)=\sum_{r\ge1}(-1)^{r+1}
+ \left(
+ p\!\left(n-\frac{r(3r-1)}2\right)+
+ p\!\left(n-\frac{r(3r+1)}2\right)
+ \right),
+\]
+where \(p(0)=1\) and negative arguments contribute zero.
+For example,
+\[
+ p(7)=p(6)+p(5)-p(2)-p(0)=11+7-2-1=15.
+\]
+There is no division by \(n\), so the recurrence can be performed
+directly modulo a composite integer.
+
+A second computation comes from the logarithmic derivative:
+\[
+ q\frac{d}{dq}\log f(q)^{-1}
+ =\sum_{n\ge1}\sigma_1(n)q^n,
+ \qquad
+ np(n)=\sum_{r=1}^n\sigma_1(r)p(n-r).
+\]
+Using exact integers, the sum on the right is divisible by \(n\).
+This gives an independent route to the following values:
+\[
+\begin{array}{c|rrrrrrrr}
+n&0&5&7&10&15&20&30&50\\ \hline
+p(n)&1&7&15&42&176&627&5604&204226 .
+\end{array}
+\]
+Both recurrences agree through \(n=243\), including the exact
+value and \(7\)-adic valuation in
+Section~\ref{sec:modular-congruences}.
+Working only modulo \(m\), the logarithmic-derivative recurrence
+cannot be divided by \(n\) when \(\gcd(n,m)>1\).
+One must retain sufficient integer information, increase
+precision with a justified division, or use the pentagonal
+recurrence instead.
+
+The same calculation applies to an eta-product
+\[
+ H(q)=\prod_{d\in D}\prod_{m\ge1}(1-q^{dm})^{e_d}
+      =\sum_{n\ge0}h_nq^n,\qquad h_0=1,
+\]
+where \(D\) is finite and \(e_d\) may be negative:
+\[
+ nh_n=-\sum_{r=1}^n
+ \left(\sum_{\substack{d\in D\\d\mid r}}e_d\,d\,\sigma_1(r/d)\right)
+ h_{n-r}.
+\]
+This formula produces the two operator matrices and the initial
+seven eta-product coefficients used in the \(13\)-adic argument.
+The determinant checks there are small exact computations with
+large integer entries. Their role is a finite base case in an
+induction whose valuation bounds have been proved separately.
+
+\subsection*{Why a long successful list is not yet a theorem}
+
+Testing the Hecke relation for all prime indices \(\ell<N\)
+against coefficients through \(N\) costs, at the direct counting
+level,
+\[
+ O\!\left(\sum_{\ell<N}\frac N\ell\right)
+ =O(N\log\log N).
+\]
+This is inexpensive compared with a naive dense product,
+which costs \(O(N^2)\). A failed test disproves a proposed
+universal coefficient identity. A successful test establishes
+only the tested finite range unless a structural bound reduces
+the infinite assertion to that range.
+
+For holomorphic modular forms of fixed weight and level, Sturm's
+theorem supplies such a bound. If \(F,G\) have weight \(k\),
+level \(\Gamma_0(N)\), the same Dirichlet character, and
+coefficients integral at a prime ideal \(\mathfrak p\), set
+\[
+ B=\left\lfloor
+ \frac{k}{12}\,
+ N\prod_{\ell\mid N}\left(1+\frac1\ell\right)
+ \right\rfloor.
+\]
+Equality of the coefficients for \(0\le n\le B\) modulo
+\(\mathfrak p\) implies equality of all coefficients modulo
+\(\mathfrak p\)
+\citep[Theorem9.18 and Corollary9.20, pp.171--174]{Stein2007}.
+The constant term is included. The hypotheses on modularity,
+weight, level, character and integrality are part of the
+certificate, not conclusions of the coefficient comparison.
+
+The proof idea starts in level one. Dividing a suitable power of
+a form by a power of \(\Delta\) gives a weight-zero function
+whose only possible pole is at the cusp, hence a polynomial in
+\(j\). Excessive vanishing forces every coefficient of that
+polynomial to vanish modulo \(\mathfrak p\).
+For a subgroup, the product over coset translates reduces to
+level one, multiplying the weight by the index. A power removes
+the character. This explains the factor
+\([\mathrm{SL}_2(\mathbf Z):\Gamma_0(N)]\) and why merely
+knowing a formal power series is not enough.
+
+Here is a complete finite certificate for a familiar congruence.
+The Eisenstein series of weight \(12\) is
+\[
+ E_{12}=1+\frac{65520}{691}\sum_{n\ge1}\sigma_{11}(n)q^n.
+\]
+The form
+\[
+ H=691E_{12}-65520\Delta
+\]
+has integral coefficients and weight \(12\), level one.
+Its constant coefficient is \(691\); its coefficient of \(q\)
+is \(65520-65520=0\). The Sturm bound is \(B=1\).
+Thus \(H\equiv0\bmod691\). Since \(65520\) is a unit modulo
+\(691\),
+\[
+ \tau(n)\equiv\sigma_{11}(n)\pmod{691}
+ \quad(n\ge1).
+\]
+For \(n=2\), the two sides are \(-24\) and
+\(1+2^{11}=2049\), whose difference is \(2073=3\cdot691\).
+The infinite conclusion follows from the modular-form bound,
+not from having computed that particular coefficient.
+
+For a meromorphic form, one must first control and clear its
+poles. Clearing a pole changes the weight and possibly the
+level, so it changes the bound. For a congruence involving
+\(U_p^a\), the coefficient range needed before applying \(U_p^a\)
+also expands by \(p^a\). These bookkeeping requirements explain
+why an empirical table can be convincing evidence while falling
+short of a proof.
+
+\subsection*{From sparse arithmetic to controlled spectral truncation}
+
+Fast multiplication changes the practical comparison with
+Atkin's quadratic dense convolution. If multiplication of
+truncated series costs \(M(N)\) ring operations, inversion of
+a unit series can be computed by Newton doubling:
+\[
+ b_{\mathrm{new}}=b(2-ab)\pmod{q^{2r}}
+ \quad\hbox{when }ab\equiv1\pmod{q^r}.
+\]
+The error squares, and summing the costs over the doubling
+lengths gives the usual fast inversion bound. The only required
+inverse is the constant coefficient of \(a\); no division by
+the integer \(2\) occurs. Thus the method works in residue
+rings as well as over fields.
+
+For the spectral problem, the decisive improvement is to
+compute a small rigorously sufficient part of an infinite
+operator. \citet[Theorem1.6; Algorithm1 and its proof,
+pp.216--222]{Lauder2011} gives an algorithm for the Fredholm
+series of \(U_p\) modulo \(p^m\), with polynomial dependence
+on \(p,m\) and linear dependence on \(\log|k|\), at level one.
+His general-level statement includes an assumption about the
+availability of classical modular-form bases; its precision
+qualification is stated in Note3.7. These are bit-complexity
+statements, unlike the earlier ring-operation counts.
+
+The construction makes the truncation bound visible.
+Write
+\[
+ k=k_0+j(p-1),\qquad0\le k_0<p-1,\qquad
+ G(q)=\frac{E_{p-1}(q)}{E_{p-1}(q^p)}.
+\]
+Multiplication by \(E_{p-1}^j\) identifies the weight-\(k_0\)
+and weight-\(k\) Banach spaces. The identity
+\[
+ U_p\bigl(F(q^p)H(q)\bigr)=F(q)\,U_pH(q)
+\]
+then conjugates the operator in weight \(k\) to \(U_pG^j\)
+in weight \(k_0\). Repeated squaring computes \(G^j\) with
+logarithmically many multiplications. This is how the large
+weight enters the algorithm.
+
+In the Katz basis indexed by \(i\), the coefficient in output
+degree \(u\) satisfies a lower valuation bound
+\[
+ v_p(A_{i,s}^{u,v})\ge u(p-1)v_p(r)-1.
+\]
+Once this exceeds the target precision, those rows contribute
+nothing modulo \(p^m\). Lauder takes
+\[
+ n=\left\lfloor\frac{p+1}{p-1}(m+1)\right\rfloor,
+ \qquad m'=m+\left\lceil\frac n{p+1}\right\rceil,
+\]
+and computes the required complementary spaces only through
+weight \(k_0+n(p-1)\). The extra precision \(m'-m\)
+compensates for solving a triangular coefficient system with
+scaled basis vectors.
+
+For example, at \(p=13\), weight \(0\), target precision
+\(13^2\), these parameters are \(n=3\), \(m'=3\).
+The classical weights used are \(0,12,24,36\), of dimensions
+\(1,2,3,4\). The retained Katz space has four basis elements.
+To recover four coefficients after applying \(U_{13}\), the
+input expansions are taken modulo \(q^{52}\), with coefficients
+modulo \(13^3\). A finite matrix then represents the required
+truncation.
+
+There is an integrality qualification: the general estimate
+guarantees an integral matrix for \(pU_p\), whereas an integral
+matrix for \(U_p\) in the chosen basis needs justification.
+Lauder's algorithm permits the former and recovers the desired
+Fredholm coefficients using a larger precision bound; it does
+not silently cancel \(p\) from a matrix known only modulo
+\(p^m\). At general level, nonunit leading coefficients can
+cause an additional, computable loss of precision.
+
+This supplies the mathematical replacement for an unbounded
+coefficient experiment. A computation has a declared coefficient
+ring, a truncation theorem, a precision budget and a final exact
+comparison. The recent partition theorem in
+Section~\ref{sec:modular-congruences} uses a different but
+related certificate: finite initial data plus proven valuation
+growth under two alternating operators. Both approaches explain
+why a finite calculation can control infinitely many coefficients.

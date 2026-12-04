@@ -1,0 +1,114 @@
+from pathlib import Path
+import csv
+B=Path('deliverables')
+rows=[
+(41,'Formulates the unfinished construction as a bordered surface with exceptional free edges.','After capping ordinary quadrangular holes, the remaining boundary circuits consist of exceptional specialization arcs; a base line is treated relative to the arrangement with that line removed.'),
+(42,'Tries attaching a supercritical disk by sweeping a corridor across its base line.','The coincident-line disk has n−1 chords and 2(n−1) boundary vertices, but the resulting generization arcs overlap, obstructing a direct simultaneous attachment.'),
+(43,'Resolves overlapping supercritical attachments by marking a contact vertex.','Replace each base line by copies indexed by its vertices; each contact copy attaches as a bigon at a simple vertex or as a square otherwise.'),
+(44,'Begins a new axiomatic deployment description using the green graph K and red graph L.','K has four-valent vertices and exceptional circle components; L has even valences, prescribed crossing patterns, and total reduced boundary multiplicity 2n on each ordinary face.'),
+(45,'Indexes the cells of K by relative positions, transitions and pairs of compatible specializations.','Ordinary vertices encode commuting pairs of triangle specializations; exceptional vertices encode oriented edges or flags of the base arrangement, and exceptional circle components are indexed by base lines.'),
+(46,'Proposes a structural folding map to the original projective surface and recovers affine charts by contour correction.','The map is immersive on faces, folds along K, and double-folds at its vertices; L as the inverse image of the original lines requires an exception near exceptional corridors.'),
+(47,'Suggests reflection symmetries around green edges and reconstruction from numerical weights.','Local edge reflections should preserve K∪L and commute near a common vertex; reconstruction and indexing by oriented base lines remain a program here.'),
+(48,'Introduces on 7 February a subdivision of K into red and black vertices and face reflections.','Each face has two dual 2n-gonal subdivisions, hence 4n alternating vertices; bank signs obey edge and vertex compatibility, and a reflection fixes a common large edge.'),
+(49,'Retains a canceled 2 January attempt to insert colored subdivision points.','The abandoned rule inserts midpoint and multiplicity-dependent points along K; its formula ends unfinished and is superseded by later structural data.'),
+(50,'Adds weighted critical points and transition arcs to the colored map.','Every large edge has one critical point; its weight parity matches its color, and a positive bank sign is characterized by a critical antipode of equal weight.'),
+(51,'Retains another canceled colored-subdivision construction with accompanying local diagrams.','The draft tries to recover red points from K∩L and multiplicities; it is not an independent finished definition.'),
+(52,'Describes how critical points change under reflection to an adjacent face.','The shared critical point changes sign, its positive antipode disappears, and zero, one or two new negative critical points can appear in the complementary interval; reduced face order changes by at most one.'),
+(53,'Combines computer print with two detailed colored local transition diagrams.','The drawings compare zigzag boundary passages and replacement dashed paths through red crossings; no independent mathematical proposition is written.'),
+(54,'Rewrites the reflection rule without using critical arcs.','The part where the large-edge subdivisions differ has counts (3,2), (3,3) or (3,4); corresponding outer-edge signs agree and the internal signs reverse.'),
+(55,'Derives uniqueness of sign propagation and flags the missing exceptional-face analysis.','Signs on one face determine signs on adjacent ordinary faces and hence on a connected ordinary region; extending the argument across supercritical faces is explicitly left to examine.'),
+(56,'Computes compositions of cyclic reflections and a tentative exceptional-circuit translation.','For σj(t)=ℓj−t, p reflections give (−1)^p(t−χp), with χp the alternating length sum; the sheet obtains a translation t−(n−1) using the line-multiplicity sum.'),
+(57,'Records arithmetic and polygon-transition sketches on reused computer print.','The corrected displayed sum is ν(n−1)+ν(n−3)=2ν(n−2); the remaining labeled polygons and arcs are exploratory diagrams, not a proof of monodromy.'),
+(58,'Cancels a 3 January monodromy argument through supersingular positions.','The putative translation t−(n−1) would generate rotations according to gcd(n−1,2n), but a 4 January margin says those positions are excluded from the fixed-order polygon system.'),
+(59,'Revises and cancels a pivot-loop parity calculation.','The initially always-even count is replaced by twice the number of unaligned vertices plus the multiplicity at the pivot, but the whole paragraph is canceled.'),
+(60,'Separates a full turn from a half-turn and begins another surjectivity attempt.','A full turn preserves polygon orientation; the old parity discussion is canceled, and the proposed near-line reflection construction continues into the canceled opening of061.'),
+(61,'Restarts on 4 January with intrinsic polygon transport and three dihedral characters.','Composed face reflections give transport; orientation, alternating-vertex and alternating-edge torsors define characters, distinct from the surface-orientation comparison.'),
+(62,'Displays the comparison between polygon transport and surface orientation.','Polygon and moving-line orientation transports agree; surface transport differs by the parity of the number of elementary operations, to be corrected for exceptional weights.'),
+(63,'Relates the five orientation and coloring characters and corrects exceptional crossing weights.','The polygon orientation torsor is the contracted product of the vertex and edge color torsors; χ_surface=χ_polygon χ_c, with exceptional crossings counted twice.'),
+(64,'Gives the corrected circuit calculations and a coboundary proof that combinatorial parity is trivial.','Weight(c)≡sing(D′)−sing(D) mod2, so every loop has even weight and χ_surface=χ_polygon; half-turns are claimed to realize all dihedral reflections.'),
+(65,'Enumerates eight elementary disk gluings and reduces them to four surface conventions.','Two choices of transition arc on each disk and two endpoint matchings give eight possibilities; simultaneous antipodism pairs them, leaving four underlying constructions.'),
+(66,'Analyzes two gluings that admit a natural map into the original surface.','Facing-bank gluing gives an immersion, while same-bank gluing needs boundary adjustment and yields a fold; choosing a natural target map does not uniquely fix the construction.'),
+(67,'Corrects an earlier orientation error and studies the same-bank alternative.','Continuously transporting the disk orientation across either target-compatible gluing gives the opposite moving-line orientation to ordinary parallel transport.'),
+(68,'Separates the two earlier errors in generization-arc identification and orientation transport.','The choice of the bank representing generization and the sign of orientation transport are independent choices; conflating them produced the earlier mistaken construction.'),
+(69,'Lists the two target-compatible gluing conventions A1 and A2.','A1 matches facing banks and immerses into X; A2 matches transported banks and folds across the seam. Both use orientation transition opposite to moving-line transport.'),
+(70,'Lists the remaining conventions B1 and B2 and records difficulty interpreting their cycles.','The B choices use the same orientation transport as the moving line and lack a natural map to X; the writer reports unsatisfactory face circuits without proving nonexistence.'),
+]
+with (B/'reading_rows/154.tsv').open('a') as f:
+ w=csv.writer(f,delimiter='\t',lineterminator='\n')
+ for n,a,b in rows:w.writerow(['154',f'his_french/154/154_scan{n:03}.tex',a,b,'sec:deployment'])
+flags=[
+(44,'3','31.11.83 or 31.12.83','31.12.83 is the plausible calendar reading.','November has no31st; nearby2January sheets support late December but do not prove the ink reading.','medium'),
+(44,'10','All L points have even order; the four issuing edges are distinct.','The four-edge condition likely concerns vertices of K.','L may have any even valence; K is the four-valent graph in the preceding sentence.','medium'),
+(46,'35','The preimage of an old vertex is itself a vertex of K, hence a critical point corresponding to an ordinary edge.','Distinguish original four-valent K vertices from critical degree-two points in ordinary edges.','The sentence conflates two notions that the later subdivision separates explicitly.','high on distinction; medium on intended wording'),
+(47,'61','An involution σ_a of a having a as fixed-point set.','An involution of T_a fixing a.','The neighborhood T_a was just defined and is the domain of the proposed local reflection.','high'),
+(48,'41','σ_a fixes both endpoints but transforms red vertices into black vertices.','Color preservation is forced by fixed colored endpoints; the final color-changing sentence is incomplete or erroneous.','An isomorphism of an even alternating polygon fixing a vertex cannot interchange its two color classes.','high'),
+(52,'11,34,38,44','β contains s; x′=σ_a(F); ε_F(x′) on F′.','Use α=usv containing s, β=utv containing t, x′=σ_a(x), and ε_{F′}(x′) for the adjacent-face sign.','The diagram and the later case list determine these repairs; the displayed formulas mix points, faces and subscripts.','high'),
+(52,'41','No positive critical points on β*=u*sv*.','Exclude s or restrict to the appropriate open portion.','s is explicitly a positive critical point and lies on the displayed arc.','high'),
+(54,'13','The two edge counts are between3and5; possibilities (3,2),(3,3),(3,4).','The stated possibilities use counts between2and4.','The range contradicts the explicit enumerated pairs.','high'),
+(56,'26','ℓ_s−ℓ_a=ν_t−1=1.','The final equality holds only at a simple vertex ν_t=2.','The preceding expressions permit arbitrary multiplicity.','high'),
+(56,'105','σ_{p−1}σ_p⋯σ₀ is denoted ρ_p.','σ_{p−1}⋯σ₀.','The complete recurrence elsewhere on the page has p factors; the last unfinished line inserts an extra σ_p.','high'),
+(58,'6','gcd(2(n−1),n) is always2.','gcd(2(n−1),2n)=2.','The literal gcd is1when n is odd; the intended modulus is the2n-gon. The whole surrounding argument is canceled.','high'),
+(58,'9,13','canulée or combinée; Canulé or Général','Likely annulée / annulé, in context.','The body is canceled and the dated margin explains its invalid use of excluded supersingular positions.','medium'),
+(61,'33','χ_X=+1 or−1 according as orientation has changed or not.','+1if preserved,−1if changed.','The automorphism-to-sign character and later reflection calculation use the conventional opposite assignment.','high'),
+(63,'23,38','χ_X ρ_s χ_a=1; χ_surface=χ_o χ_c.','χ_X χ_s χ_a=1; χ_surface=χ_X χ_c.','The neighboring definitions introduceχ_sandχ_X,notρ_sorχ_o; the final display gives the latter formula correctly.','high'),
+]
+with (B/'flags/154.tsv').open('a') as f:
+ w=csv.writer(f,delimiter='\t',lineterminator='\n')
+ for n,l,t,p,r,c in flags:w.writerow(['154',f'his_french/154/154_scan{n:03}.tex',l,t,p,r,c])
+p=B/'READING/154_working.md'
+s=p.read_text();s+='''
+
+## Scans 041–047: exceptional completion and the two-graph description
+
+The ordinary gluing gives a compact bordered surface, with exceptional transitions represented by free graph edges. After ordinary quadrangular boundary components are capped, the exceptional boundary circuits still need filling. Treating a base line Δ as a relative position for Σ\\{Δ} gives a disk with n−1 chords and a 2(n−1)-gon boundary. Pulling a corridor across Δ identifies its transition interval with an interval of this smaller polygon. The obstacle is explicit: the intervals for the different vertices of Δ overlap. Scan043 proposes replacing Δ by contact elements (Δ,s). A simple old vertex gives a bigon attachment, while a higher-multiplicity vertex gives a square with two exceptional and two ordinary generization arcs. This contact-marked completion is a different convention from a single supercritical face.
+
+The next dated draft (plausibly31December1983, with the month uncertain) describes a compact surface carrying green K and red L. K is four-valent before later subdivision. Some green edges are exceptional because they carry no red vertex; their union K₀ forms circle components. Opposite exceptional branches continue into one another, and ordinary branches have a selected bank. Red L has even valence and constrained transversal intersections with K. At an ordinary green crossing, the red multiplicities in the four neighboring strips agree. The reduced red intersection count on an ordinary face boundary is2n. Several statements are overwritten or syntactically incomplete; they describe a proposed structure, not a clean axiomatization.
+
+Scan045 gives the incidence interpretation. Faces are non-supercritical relative positions. Ordinary edges are immediate specializations; exceptional edges are sweeps between nearby positions on opposite sides of a base line. An ordinary four-valent vertex represents two compatible specialization triangles: its four faces correspond to doing neither, either, or both moves. Exceptional vertices correspond to flags (s,a), equivalently oriented edges of the original arrangement. Each base line supplies an exceptional component, related to its lift in the orientation cover; this must be distinguished from its bank cover without an orientation choice.
+
+The proposed structural map φ:𝓧→X is immersive in face interiors, folds across green edges, and double-folds at green vertices. The formula L=φ⁻¹(⋃D_i) is qualified in the margin: it only applies away from the exceptional corridors. Critical red intersections require small bulges in the face boundary to recover the intended affine arrangement chart. The suggested criterion for the preferred bank is that all red branches through the critical point meet again at the corresponding opposite boundary point. Scan047 then proposes local reflection symmetries, red-line indexing by the oriented set Ĩ, and reconstruction of Σ from K and its numerical weights. Those are tasks to establish, not fully executed reconstruction theorems on this sheet.
+
+## Scans 048–055: colored subdivisions, critical arcs, and sign propagation
+
+A7February1984 sheet is interleaved with canceled2January drafts. Its new K has degree-two subdivision points in addition to the original degree-four crossings. Red and black vertices alternate along each face, furnishing dual2n-gonal subdivisions of a4n-gon. A chosen bank gives signs ε_F(a)=±1. Signs reverse across a shared edge, agree along a degree-two continuation, and satisfy the stated opposite-branch rule at a degree-four crossing. Equal face orders determine a polygon reflection σ_a fixing the endpoints of the common edge; it fixes the whole common large edge. The final statement that it exchanges red and black colors is incompatible with fixed colored endpoints and is flagged, not adopted.
+
+Critical points are degree-two points, one per large edge in this revised model. Their positive integer weight ν has even parity at black points and odd parity at red points. A critical arc has total combinatorial amplitude2ν, red endpoints andνblack vertices; its center is the critical point. Such arcs are disjoint, and the degree-four green crossings sit halfway between neighboring critical arcs. The preferred sign is encoded intrinsically: ε_F(a)=+1 precisely when the antipode of its critical point is also critical, of the same weight. There are at least three critical points per face, and a positive pair forces another on each intervening open half-boundary, giving at least four.
+
+For adjacent ordinary faces, the local reflection preserves the critical data except in a controlled interval. The shared critical point s remains but changes sign. Its positive antipode t ceases to be critical on the other face. In the complementary interval there may appear zero, one or two new negative critical points. Thus the number of large sides changes by−1,0or+1. The source has several coordinate slips: α is the interval through s, β the one through t; x′must beσ_a(x), notσ_a(F); adjacent-face signs require the F′subscript. Its claimed absence of positive points on the antipodal interval also needs excluding s itself.
+
+Scans054–055 recast this without critical-arc positions. Let A be the union of large sides that remain large sides after reflection; its complement B supports the change. The two subdivisions of B have lengths(3,2),(3,3)or(3,4), up to exchange. The specialized side is the one with three intervals. Corresponding outside signs agree. The interior intervals, numbering(1,0),(1,1)or(1,2), have one common sign on one face and its opposite on the other. Hence the signs on one ordinary face determine those on an adjacent ordinary face. Connectedness gives uniqueness of a global sign assignment if such an assignment exists and if every relevant adjacency is covered. The writer explicitly says the supercritical-face case was omitted. The following suggestion that the bare colored map determines all signs therefore remains provisional.
+
+Scans049and051are canceled subdivision attempts, not additional compatible axioms. Scan053contains mathematical local-transition drawings on reused computer output; all printed material was read but has no mathematical role.
+
+## Scans 056–064: reflection arithmetic, canceled loops, and corrected parity
+
+The useful algebra on056is independent of the later geometric cancellation. If a sequence of polygon reflections isσ_j(t)=ℓ_j−t onℤ/Nℤ, then
+
+ρ_p(t)=σ_{p−1}⋯σ₀(t)=(−1)^p(t−χ_p),  χ_p=ℓ₀−ℓ₁+⋯+(−1)^{p−1}ℓ_{p−1}.
+
+This follows directly by composition. The sheet uses the standard incidence identityΣ_{s∈D_i}(ν(s)−1)=n−1, because every other line meetsD_iat one vertex. It proposes a circuit translationt↦t−(n−1). One auxiliary equalityν_t−1=1holds only for a simple vertex. The last displayed product has an extraσ_pand is unfinished. Scan057contains the corrected elementary sumν(n−1)+ν(n−3)=2ν(n−2), plus exploratory polygon diagrams.
+
+The3January text058–059is canceled. Its first group-theoretic observation is arithmetically correct: gcd(n−1,2n)is1for evenn and2for oddn. Its next gcd statement needs modulus2n, notn. More importantly, the geometric circuit passes through supersingular polygons of order2(n−1), outside the fixed2n-gon transport system. The4January margin explicitly explains this invalidity. The pivot count is also revised: instead of an always-even quantity it becomes twice the number of vertices unaligned with the pivot plus the pivot multiplicity. None of these canceled claims should be used to assert surjectivity.
+
+Scan061restarts on4January. Polygon transport is the composition of intrinsic reflections between adjacent faces. It induces three two-element torsors: polygon orientationΩ, alternating vertex classesε_s, and alternating edge classesε_a. There is a canonical contracted-product identityΩ≃ε_s∧ε_a, henceχ_X=χ_sχ_a. The source also distinguishes the orientation characterχ_𝓧of the deployment surface and a parity characterχ_c. Their relation isχ_𝓧=χ_Xχ_c. Several symbol slips are flagged. The prose convention assigning+1to reversed orientation is also reversed relative to its own later formulas.
+
+The crucial correction is that an exceptional sweep has weight2, while an ordinary specialization/generization has weight1. Define sing(D)to be the number of original vertices lying on a non-supercritical relative positionD. Along one ordinary transition this number changes by1; along an exceptional sweep it has the same parity. Therefore for any pathc:D→D′,
+
+weight(c)≡sing(D′)−sing(D) mod2.
+
+This is a coboundary calculation, so every closed path has even weight andχ_c=1. Consequentlyχ_𝓧=χ_X. Unlike the preceding canceled parity calculations, this argument states the correct weights and telescopes edge by edge.
+
+Scan064also describes two geometric circuit families: a half-circuit near an exceptional component, giving translation byn−1(up to orientation), and a half-turn around a point in a face, edge or vertex, said to fix its corresponding facet and induce the appropriate reflection. If all these loops exist in the chosen completed deployment and the stated transport follows them, they realize all dihedral reflections and generateAut(Pol(D)). The source asserts surjectivity on this basis. A rigorous exposition must still specify the chosen completion and establish the geometric loop construction; the group-theoretic generation step alone is straightforward. The word“fundamental”here is not a proved presentation of the whole fundamental group.
+
+## Scans 065–070: four distinct disk-gluing conventions
+
+A3January return to elementary gluing explains why the earlier construction had become confused. There are two transition arcs on each relevant boundary and two endpoint matchings, giving eight local choices. Simultaneous antipodism on both disks pairs these into four underlying surface conventions; the red embedded graph can still differ. Fix the specialization arcb on the first disk. The second disk has a transported banka and its facing antipodea′.
+
+TheAconventions use orientation transition opposite to ordinary moving-line transport and admit a natural map toX. A1gluesbtoa′, continuing facing banks, and gives a local immersion. A2gluesbtoaafter adjusting disk boundaries through the old vertex; the resulting map folds along the shared seam. TheBconventions use the same orientation transition as moving-line transport and do not have that natural target map; B1usesa′andB2usesa. The writer reports that their iterated face circuits are hard to interpret and can move away from a nearby exceptional line. These observations are not a proof that such combinatorial maps cannot be formed.
+
+The explicit correction on067–068has two parts: the orientation of a disk transported continuously through a seam induces the opposite line orientation, and the arc encoding a generization depends on whether one uses the bank that pulls the line or the bank that pushes it. These choices must not be conflated. The draft's self-corrections are essential to reconstructing the later January variants; a single final-looking construction assembled from incompatible pages would be misleading.
+
+**Current primary coverage:** all supplied scans001–070except absent011;69authoredpage rows. Next unread:154_scan071.tex. Secondary material remains deferred.
+'''
+p.write_text(s)
+print('Added',len(rows),'authored rows and',len(flags),'flags.')

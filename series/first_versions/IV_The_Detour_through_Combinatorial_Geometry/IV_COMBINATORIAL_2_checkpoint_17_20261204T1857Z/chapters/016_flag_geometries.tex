@@ -1,0 +1,811 @@
+\section{Typed flags and quotient gluing}
+\label{sec:flag-geometries}
+
+A complete flag is useful because every elementary change has a name.
+A partial flag is useful because it records only the incidence relevant
+to a particular question. Passing between the two requires more than
+counting vertices, edges and faces. We must know which occurrence of an
+edge belongs to which occurrence of a face, and how the different ways
+of forgetting entries agree.
+
+Consider a tetrahedron. Its twenty-four complete flags give four
+vertices, six edges and four triangular faces after suitable entries
+are forgotten. A vertex--edge flag and an edge--face flag can be joined
+when their edges agree. This assertion has an elementary group-theoretic
+proof that continues to work far beyond tetrahedra. The proof gives
+existence of a joint flag. A separate condition governs uniqueness and
+the behaviour of flags inside a cell. We develop these two arguments
+alongside a language that retains multiple incidences.
+\archive{76}{012,014,016--034}
+
+\subsection{A simplex has actual faces}
+
+Let $P$ be an ordered set. For $d\in P$, write
+\[
+ P_{\leq d}=\{e\in P:e\leq d\},\qquad
+ I(d)=\{v\leq d:v\text{ is minimal in }P\}.
+\]
+We call $P$ a \emph{flag geometry} here if every principal lower ideal
+$P_{\leq d}$ is the ordered set of nonempty subsets of a finite nonempty
+set. In this definition a member of $P$ is a simplex of the flag
+geometry. It can itself represent a chain of faces of an original
+polyhedron. These two uses of ``face'' should be kept distinct.
+
+The minimal members of $P_{\leq d}$ are exactly the elements of $I(d)$. Consequently
+the isomorphism in the definition has no remaining choice: it sends a
+face $e\leq d$ to $I(e)\subseteq I(d)$. For every nonempty subset
+$B\subseteq I(d)$ there is a unique face of $d$ with vertex set $B$.
+Denote it by $d|_B$. Restricting twice gives
+\[
+                 (d|_B)|_C=d|_C\qquad
+                 (\varnothing\ne C\subseteq B\subseteq I(d)).
+\]
+The uniqueness is local to $d$. Two different members of $P$ may have
+the same vertices.
+
+For example, take two vertices $u,v$ and two edges $e,e'$ with
+\[
+             u<e,\quad v<e,\quad u<e',\quad v<e'.
+\]
+Each edge has the required three-element lower ideal. Nevertheless
+$e$ and $e'$ remain different edges. Their realization consists of two
+intervals joined at both endpoints, hence is a circle. Replacing an
+edge by its vertex set identifies the two intervals and gives a single
+interval. This small example explains why the identities of faces
+must survive every subsequent quotient construction. Guillot's
+triangulation of a dessin makes the same distinction: its triangles
+are indexed by occurrences in face boundaries, including repeated
+occurrences of a dart. \cite[\S1.3]{Guillot2014}
+
+Let $\Phi$ be the set of minimal elements of $P$. For each finite
+nonempty $A\subseteq\Phi$, set
+\[
+                  D(A)=\{d\in P:I(d)=A\}.
+\]
+The maps $d\mapsto d|_B$ make $D$ a contravariant functor on the
+inclusion order of finite nonempty subsets of $\Phi$. Thus $D$ is a
+presheaf on this order. Moreover $D(\{v\})$ consists of the single
+vertex $v$.
+
+Conversely, suppose these sets and restriction maps are given, with
+one prescribed member of each singleton fibre. Form the disjoint union
+\[
+                \Theta(D)=\coprod_{A\ne\varnothing}D(A),
+\]
+remembering the tag $A$, and put $x\leq y$ when the tag of $x$ is
+contained in the tag of $y$ and restriction sends $y$ to $x$.
+Functoriality proves transitivity. If two such inequalities go in
+opposite directions, the tags agree and the restriction is the
+identity, proving antisymmetry. The lower ideal of $y\in D(A)$ has
+exactly one member for every nonempty subset of $A$. It is therefore
+Boolean, as required. The two constructions undo one another.
+\archive{76}{016--017,021}
+
+The \emph{strict} case is the case in which every $D(A)$ has at most
+one member. Its nonempty supports form an ordinary abstract simplicial
+complex on $\Phi$. There is also an intrinsic formulation:
+\begin{equation}\label{eq:typed-atom-join}
+                    d=\bigvee_{v\in I(d)}v.
+\end{equation}
+Under the Boolean-lower-ideal hypothesis, strictness and
+\eqref{eq:typed-atom-join} are equivalent. Indeed, in the strict case
+any upper bound $z$ of $I(d)$ has a face with precisely these vertices;
+strictness identifies that face with $d$, so $d\leq z$. Conversely,
+two faces with the same vertices would both be their least upper
+bound and hence would coincide. In the two-edge example $u,v$ have
+two incomparable minimal upper bounds, so their join does not exist.
+
+A useful order calculation clarifies this language. For a subset
+$A$ of any ordered set, let $U(A)$ be the set of its upper bounds.
+Then
+\[
+       \sup A\text{ exists}\quad\Longleftrightarrow\quad
+       \inf U(A)\text{ exists},
+       \qquad \sup A=\inf U(A).
+\]
+If $a_*$ is the supremum, it is the least member of $U(A)$ and hence
+its infimum. In the other direction, every member of $A$ is a lower
+bound for $U(A)$; it is therefore below $\inf U(A)$. That infimum
+is itself an upper bound for $A$, and is the least one. This proves,
+for example, the equivalence between existence of all nonempty
+bounded joins and of all nonempty bounded meets. The word ``bounded''
+means bounded above for joins and below for meets. The empty cases
+have their own content: an empty join is a least element, and an
+empty meet is a greatest element. None of these existence statements
+replaces the local Boolean condition in our definition.
+\archive{87}{036}
+
+\subsection{Types, restrictions and morphisms}
+
+For applications the vertices of a flag geometry carry types in a set
+$T$. A type map $\delta:\Phi\to T$ is required to be injective on
+$I(d)$ for every $d$. A flag cannot contain two vertices of the same
+type. Its type is the finite subset $\delta(I(d))$.
+
+Now the presheaf is indexed by finite nonempty subsets of $T$, and
+$D(A)$ is the set of faces of type $A$. A singleton fibre $D(\{i\})$
+may contain many vertices. This is the only change from the previous
+construction. Given any such presheaf, its actual vertex set is
+\[
+                    \Phi=\coprod_{i\in T}D(\{i\}).
+\]
+Restriction of $d\in D(A)$ to the singletons of $A$ gives its vertices,
+one of each type. The tagged category of elements $\Theta(D)$ is again
+a poset with Boolean lower ideals. In particular, the category of
+elements is an ordinary category of incidences; it is not a category
+of all presheaves over $D$.
+
+This gives an exact statement about morphisms as well as objects.
+For fixed $T$, a natural transformation $D\to D'$ induces a
+type-preserving order map $\Theta(D)\to\Theta(D')$. Conversely,
+such an order map must take the face of $d$ of type $B$ to the unique
+face of its image of type $B$. It therefore commutes with all
+restrictions and gives a natural transformation. An arbitrary order
+map, without type preservation, is not the morphism used in this
+equivalence.
+
+The whole geometry is finite exactly when only finitely many types
+occur and all the sets $D(A)$ are finite. Here a type occurs if its
+singleton fibre is nonempty. Necessity is immediate. For sufficiency,
+there are only finitely many nonempty subsets of the finite set of
+occurring types, and their finite fibres have finite disjoint union.
+The empty subset is deliberately omitted. Its addition would insert
+extra minimal objects and change the vertex convention.
+\archive{76}{018,031--034}
+
+Even when fibres contain several members, their nonemptiness defines
+an ordinary support complex on the set $I_0$ of occurring types:
+\begin{equation}\label{eq:typed-support-complex}
+              \mathcal S(D)=\{A\subseteq I_0:
+                           0<|A|<\infty,\ D(A)\ne\varnothing\}.
+\end{equation}
+If $A$ belongs to this family, restriction of any of its members to
+a nonempty $B\subseteq A$ proves that $B$ also belongs. Adding the
+empty simplex gives the usual abstract simplicial complex. It records
+which types occur together, and forgets the multiplicity of each
+fibre. When $T\subseteq\mathbb N$, the source's dimension label is
+$\sup I_0$; for finite nonempty $I_0$ it is its largest label. This
+is different from the dimension $|A|-1$ of a simplex of type $A$.
+A simplex whose two vertex labels are $0$ and $4$ has dimension one,
+although its largest occurring label is four. \archive{76}{018}
+
+Surjectivity of restrictions is additional data, with three explicit
+strengths in scans~012 and~014. For nonempty finite sets of ordered
+types, the terminal-segment condition is
+\begin{equation}\label{eq:typed-terminal-extension}
+ D(B)\twoheadrightarrow D(A)\quad\text{if }A\subseteq B
+ \text{ and every member of }B\setminus A\text{ is below every member of }A.
+\end{equation}
+For instance it requires $D(\{0,1,3\})\to D(\{1,3\})$ to be
+surjective. The initial-stratum condition requires
+\begin{equation}\label{eq:typed-initial-extension}
+           D(\{0,\ldots,i\})\twoheadrightarrow D(A)
+                 \quad\text{whenever }\max A=i.
+\end{equation}
+This extends a flag to every lower type up to its own largest type.
+It also implies surjectivity for every restriction between two type
+sets with the same maximum: lift first to $\{0,\ldots,i\}$ and then
+restrict to the desired intermediate set. Finally, with no types
+above $n$, the full extension condition is
+\begin{equation}\label{eq:typed-full-extension}
+       D(\{0,\ldots,n\})\twoheadrightarrow D(A)
+                  \qquad(\varnothing\ne A\subseteq\{0,\ldots,n\}).
+\end{equation}
+By the same factorization, it is equivalent to surjectivity of every
+restriction $D(B)\to D(A)$ for nonempty $A\subseteq B\subseteq
+\{0,\ldots,n\}$. Full extension implies initial-stratum extension,
+which implies terminal-segment extension. None is automatic for an
+arbitrary presheaf. Throughout, the restriction goes from the larger
+type set to the smaller one; this fixes the reversed inclusion in
+the compressed full-extension line of scan~014.
+
+The small count at the foot of scan~012 counts types rather than
+flags. Let $b_i$ be the number of subsets of $\{0,\ldots,i\}$ whose
+largest member is $i$. There is the singleton $\{i\}$; every other
+such subset is obtained by adjoining $i$ to a nonempty subset with
+some largest member $j<i$. Hence
+\[
+                    b_i=1+\sum_{j<i}b_j=2^i.
+\]
+The successive values are $1,2,4,8$, and the cumulative numbers of
+nonempty types are $1,3,7,15$. These counts say nothing about the
+cardinalities of the fibres $D(A)$.
+
+A two-element fibre of the map that deletes type $j$ supplies an
+alternate flag and hence a switch. For the initial segment
+$\{0,\ldots,i\}$, the source first considers the deletions $j<i$,
+retaining the final type. Cardinalities alone do not supply a proof
+of all relations between the switches. In Section~\ref{sec:flag-actions}
+the thin ordered incidence structure supplied that proof. Below we
+start instead from an action of the group with the required relations,
+so the relations are explicit hypotheses.
+More explicitly, the source's initial deletion requirement is
+\[
+ D(\{0,\ldots,i\})\longrightarrow
+ D(\{0,\ldots,i\}\setminus\{j\})
+             \quad\text{has two elements in every fibre},\qquad j<i.
+\]
+It then asks whether the corresponding condition propagates to
+other type sets, giving $D(\{1,2,3\})\to D(\{1,3\})$ as an example.
+That is a question on the page, not a consequence we assume for an
+arbitrary presheaf. The accompanying reconstruction question asks
+which conditions recover all $D(A)$ from the initial fibres
+$D(\{0,\ldots,i\})$, their lower switches and their transitions.
+\archive{76}{012,014}
+
+\subsection{Ordered simplices and the underlying space}
+
+Suppose that the vertices of each face are totally ordered, and that
+passing to a subface uses the induced order. Let $X_m$ be the set of
+faces with $m+1$ vertices. If
+$a:[k]\hookrightarrow[m]$ is increasing, where
+$[m]=\{0,\ldots,m\}$, restricting to the positions in its image gives
+\[
+                         a^*:X_m\longrightarrow X_k.
+\]
+Restriction along a composite is the composite restriction. These
+sets and maps form a \emph{semisimplicial set}: there are face maps
+but no repeated-vertex degeneracy maps. The manuscript calls this
+structure quasi-simplicial.
+
+The converse requires a local separation condition. For every
+$x\in X_m$ and fixed $k$, require
+\begin{equation}\label{eq:typed-separated-faces}
+ a^*x=b^*x\quad\Longrightarrow\quad a=b
+ \qquad(a,b:[k]\hookrightarrow[m]).
+\end{equation}
+An object $(k,y)$ of the category of elements lies below $(m,x)$
+when some increasing injection pulls $x$ back to $y$.
+Condition~\eqref{eq:typed-separated-faces} makes that injection
+unique. The category is then a poset, and the nonempty subsets of
+$[m]$ enumerate its lower ideal at $x$. This recovers the flag
+geometry and the compatible vertex orders. Semisimplicial maps
+correspond precisely to order maps whose map on the vertices of
+each face is an order isomorphism onto the vertices of its image.
+In particular they preserve face cardinalities. This is the
+morphism qualification needed for the equivalence.
+\archive{76}{019,021--022}
+
+For a finite geometry, attach to each face $d$ a standard simplex
+whose vertices are indexed by $I(d)$, and identify its subfaces using
+the actual restrictions $d|_B$. The resulting space will be denoted
+$\|D\|$. Within each simplex, ordinary barycentric subdivision has
+one vertex for each nonempty face and one simplex for each chain
+of such faces. These subdivisions agree on every gluing face.
+They therefore identify the subdivision of $\|D\|$ with the order
+complex of $\Theta(D)$, whose vertices are actual members of
+$\Theta(D)$ and whose simplices are nonempty chains. The
+cellwise barycentric homeomorphisms agree on the identifications,
+and their inverses agree as well. Thus the two realizations are
+canonically homeomorphic.
+
+Changing a compatible ordering changes the coordinate enumeration
+of a simplex, while leaving its points, indexed by barycentric
+weights at its actual vertices, unchanged. The realization is
+therefore independent of this enumeration. Reversing all local
+orders is a particularly simple instance. In the two-edge example,
+the order complex has four edges, joining each of $e,e'$ to each
+of $u,v$; it is the barycentric subdivision of the circle already
+described.
+
+There is a further question about a \emph{global} order on the vertices.
+Write $u\prec v$ if some ordered edge has first vertex $u$ and last
+vertex $v$. With the convention that $d_i$ deletes vertex $i$, the
+first and last edges of an ordered triangle are $d_2$ and $d_0$.
+If every composable pair of ordered edges is the first and last
+edge of a triangle, then $\prec$ is transitive: that triangle also
+has its edge from the first vertex to the third. Its three vertices
+are distinct, so a pair $u\prec v\prec u$ is impossible. Adding
+equality therefore gives a partial order.
+
+This triangle-extension condition is sufficient, and should not be
+confused with the weaker assertion that the edge relation already
+is a partial order. More generally one may start with a partial
+order on the vertices that is total on each face, asking also that
+every comparable pair occur as an edge. The induced edge relation
+then recovers the given order. The source explores these separate
+compatibility requirements before the final completeness condition.
+\archive{76}{023--025}
+
+That final condition matters even for three vertices. Give the
+boundary of a triangle the order $0<1<2$. It is strict, each face
+inherits a total order, and every comparable pair is an edge. Yet
+the three-element chain is not a face. To recover the order complex
+of the vertex order, one must require that \emph{every finite
+nonempty chain} occur as a face. Together with strictness, this
+gives exactly one face for each chain, which is the desired order
+complex. The source's last qualification on scan~026 points to
+this additional requirement.
+
+Types may themselves form an ordered set $N$. If each face uses
+a finite chain of distinct types, the indexing category is the
+order $\operatorname{Ch}(N)$ of nonempty finite chains under
+inclusion. Increasing enumeration sends a chain of size $m+1$
+to $[m]$ and sends its inclusions to the corresponding increasing
+injections. This explains the two successive maps in the source:
+from actual typed faces to their chains of types, then to their
+ordered position sets. The first retains incidence multiplicity;
+the second records the semisimplicial face operation.
+\archive{76}{026,032--034}
+
+\subsection{Why overlapping flags can be joined}
+
+Let $T=\{0,\ldots,n\}$ and let a group $W$ be generated by
+$s_0,\ldots,s_n$, with
+\[
+                    s_i s_j=s_j s_i\quad\text{if }|i-j|\geq2.
+\]
+For the moment involutivity is unnecessary. Let $F$ be a right
+$W$-set. Given $A\subseteq T$, define the omitted-type subgroup
+and its orbit set by
+\[
+ U_A=\langle s_i:i\notin A\rangle,
+ \qquad D_F(A)=F/U_A.
+\]
+For $A\subseteq B$ we have $U_B\subseteq U_A$, so there is a
+restriction $D_F(B)\to D_F(A)$. These are surjective maps: a
+representative in $F$ represents a lift at every larger type.
+For nonempty types they form the presheaf just discussed. The
+rank-$i$ objects are $D_F(\{i\})$, and its full flags are
+$D_F(T)=F$. This is the omitted-generator convention used for
+maps by Jones. \cite[\S\S2--3]{JonesOperations}
+
+\begin{proposition}[Ordered overlap]\label{prop:typed-overlap}
+Let $A,B\subseteq T$ be nonempty. Suppose $C=A\cap B$ is
+nonempty, is a final segment of $A$, and is an initial segment
+of $B$. Then restriction induces a surjection
+\[
+ D_F(A\cup B)\longrightarrow
+ D_F(A)\mathbin{\times}_{D_F(C)}D_F(B).
+\]
+\end{proposition}
+
+\begin{proof}
+Put $p=\max C=\max A$. The generators of $U_C$ separate into
+those with index below $p$ and those with index above $p$.
+The two groups they generate commute, because any two such
+indices differ by at least two. An omitted index below $p$
+is absent from $B$, since the initial segment $C$ contains
+every member of $B$ at or below $p$. Every index above $p$
+is absent from $A$. Hence each element of $U_C$ can be
+written as a product $ab$ with $a\in U_A$ and $b\in U_B$.
+The reverse containment is immediate, giving
+\[
+                              U_C=U_AU_B.
+\]
+This factorization does not assert that arbitrary elements of
+$U_A$ commute with arbitrary elements of $U_B$.
+
+Represent compatible elements of $D_F(A)$ and $D_F(B)$ by
+$x,y\in F$. Compatibility means $y=xg$ for some $g\in U_C$.
+Write $g=ab$ as above. The element $z=xa$ has the same
+$A$-orbit as $x$, and $y=zb$ has the same $B$-orbit as $z$.
+The class of $z$ in $D_F(A\cup B)$ is the required lift.
+\end{proof}
+\archive{76}{027--030}
+\hispassage{c76-gluing-lemma}
+
+For $A=\{0,1\}$ and $B=\{1,2\}$, the common type is $1$.
+Only $s_0$ and $s_2$ are needed in the corresponding rank-three
+calculation. They commute, so an adjustment below the common
+edge and an adjustment above it can be performed separately.
+Iterating the proposition joins a consecutive chain of compatible
+incidences. It gives existence; replacing the displayed surjection
+by a bijection requires further information.
+
+The tetrahedron makes the calculation concrete. Write a complete
+flag as an ordering $(a,b,c,d)$ of its four vertices, representing
+the vertex $a$, the edge $ab$ and the face $abc$. Its partial
+flag counts are
+\[
+\begin{array}{c|rrrrrrr}
+ A&\{0\}&\{1\}&\{2\}&\{0,1\}&\{0,2\}&\{1,2\}&T\\
+ \hline
+ |D_F(A)|&4&6&4&12&12&12&24.
+\end{array}
+\]
+Fix the edge $ab$, and let $c,d$ be the remaining vertices.
+The four compatible pairs and their joint flags are
+\[
+\begin{array}{c|cc}
+ & (ab,abc)&(ab,abd)\\\hline
+ (a,ab)&(a,b,c,d)&(a,b,d,c)\\
+ (b,ab)&(b,a,c,d)&(b,a,d,c).
+\end{array}
+\]
+Here the overlap map is bijective: the retained vertex, edge
+and face determine the ordering. The table displays the
+independent actions of $s_0$ on rows and $s_2$ on columns.
+
+\subsection{Residual flags and the exact orthogonality condition}
+
+Now let $F$ be finite and nonempty, and assume that the $s_i$ are involutions, as in the universal
+cartographic group $W=\Gamma_{n+1}$. Put
+\[
+ L_i=\langle s_0,\ldots,s_{i-1}\rangle,
+ \qquad H_i=\langle s_{i+1},\ldots,s_n\rangle,
+ \qquad F_i=F/H_i.
+\]
+An empty generating list gives the trivial group. Elements of
+$F_i$ retain a lower flag through type $i$. Its operators
+$s_0,\ldots,s_{i-1}$ are well defined because they commute
+with $H_i$. There is no such general assertion about $s_i$:
+it is adjacent to $s_{i+1}$.
+
+An $L_i$-orbit in $F_i$ is the proposed lower flag set of one
+rank-$i$ cell. Its image in
+\[
+                        F/(L_iH_i)=D_F(\{i\})
+\]
+specifies that cell. Dually, $F/L_i$ retains upper flags with
+the higher operators. Between fixed ranks $i<j$, quotienting
+by $L_iH_j$ retains the internal changes
+$s_{i+1},\ldots,s_{j-1}$; subsequent restriction to the
+chosen endpoints selects the desired interval residue.
+The group calculation constructs these objects before any
+claim about their topology.
+The first two interval sizes explain the source's local numerical
+invariant. If $j=i+2$, only $s_{i+1}$ remains; when its induced action
+is free, the residue over fixed endpoints consists of a two-point
+orbit. If $j=i+3$, two internal involutions remain. When both are
+free, their connected orbit is the flag set of a polygonal contour:
+the flags alternate under the two changes. Its length is
+\[
+                  p(d_{ij})=\operatorname{ord}
+                       (s_{i+1}s_{i+2})\in\mathbb N_{>0}\cup\{\infty\},
+\]
+with the order taken on that orbit. In the finite case there are
+$2p(d_{ij})$ flags, and the product has two cycles of length
+$p(d_{ij})$. This is the successor-length convention of
+Section~\ref{sec:contours}; the two-flag case gives length one.
+An infinite orbit gives the corresponding infinite contour. For
+finite $F$ the invariant is necessarily finite. As with the other
+quotients, the induced freeness is a condition to verify, rather
+than a consequence of the quotient notation.
+\archive{70}{039--042}
+
+There is a precise test for a switch on a quotient to have
+a fixed class:
+\begin{equation}\label{eq:typed-fixed-orbit}
+                     [f]_{H_i}s_k=[f]_{H_i}
+                     \quad\Longleftrightarrow\quad
+                     fs_k\in fH_i,
+                     \qquad k<i.
+\end{equation}
+Commutation makes the action well defined. Freeness is the
+separate orbit-membership question in
+\eqref{eq:typed-fixed-orbit}. The source explicitly qualifies
+its expectation of freeness at this point. The condition
+that supplies the needed conclusion is classical
+\emph{orthogonality}:
+\begin{equation}\label{eq:typed-orthogonality}
+             fL_j\cap fH_j=\{f\}
+             \qquad(f\in F, 1\leq j<n).
+\end{equation}
+Equivalently, if a product of a lower-group element and an
+upper-group element fixes $f$, both factors fix $f$. It is a
+condition on their action at every flag.
+\hispassage{c70-s040-l17}
+
+We give its quotient formulation in full, since this is the
+residual condition used in the current recognition manuscript.
+If $O\subseteq F_i$ is an $L_i$-orbit and $j<i$, there is a
+natural map
+\begin{equation}\label{eq:typed-residue-map}
+ q_{i,O,j}:
+ O/\langle s_{j+1},\ldots,s_{i-1}\rangle\longrightarrow F_j.
+\end{equation}
+The map commutes with $L_j$. We say that \textup{(R)} holds
+if its restriction to every $L_j$-orbit is a bijection onto
+the image orbit.
+
+\begin{proposition}[Residual compatibility]\label{prop:typed-residual}
+Condition \textup{(R)} is equivalent to
+\eqref{eq:typed-orthogonality}. It is enough to check
+\textup{(R)} for $j=i-1$.
+\end{proposition}
+
+\begin{proof}
+Assume orthogonality. Two members of a single $L_j$-orbit
+in the domain of \eqref{eq:typed-residue-map} can be
+represented by $f$ and $fb$, with $b\in L_j$. If they
+have the same image, then $fb\in fH_j$. Orthogonality
+gives $fb=f$, proving injectivity. Equivariance gives
+surjectivity onto the image orbit. When $j=0$, the group
+$L_0$ is trivial, so the assertion is immediate.
+
+Conversely, suppose only the adjacent cases are known.
+Fix $b\in L_j$ with $fb\in fH_j$. At level $i=j+1$,
+the classes of $f$ and $fb$ in $F_i$ belong to the same
+$L_{i-1}$-orbit and have the same image in $F_{i-1}$.
+There are no intermediate generators in the domain of
+the adjacent map, so its assumed injectivity gives equality
+of these two classes. Thus $fb\in fH_i$.
+
+Repeat this step for $i=j+2,\ldots,n$. At every step
+$L_j\subseteq L_{i-1}$, so the same two classes lie in
+one of the orbits on which injectivity is assumed. At
+the last step $H_n$ is trivial. Therefore $fb=f$, which
+is orthogonality. The first part of the proof now gives
+all the nonadjacent instances of \textup{(R)} as well.
+\end{proof}
+
+Remark~1.4 of the supplied current recognition manuscript gives
+this quotient reformulation of the
+orthogonality axiom of Cardoze, Miller and Phillips in these
+successive-quotient terms. It is not claimed there as a new
+orthogonality theorem. The current manuscript is an unrefereed
+AI-authored work whose stated checks are separate checks by
+the same model; it reports no human checking.
+\cite[Remark~1.4]{HexagonFlagsCurrent}
+\cite[Definition~3; Theorems~1--3; Lemmas~7--8]{CMP2006}
+
+The source's freeness expectation now has a direct sufficient
+hypothesis. If the original switches are fixed-point-free and
+orthogonality holds, a fixed class under $s_k$ in $F_i$ would
+give $fs_k\in fL_i\cap fH_i$. For $i<n$ this intersection
+is $\{f\}$, contradicting the freeness of $s_k$; for $i=n$
+the quotient is $F$ itself. The same argument works for any
+element of $L_i$ known to have no fixed flag.
+
+Orthogonality also passes to the lower residual action.
+For $0<j<i$, suppose $b\in L_j$ and
+$c\in\langle s_{j+1},\ldots,s_{i-1}\rangle$ have a product
+fixing $[f]_{H_i}$. Then $fbc=fh$ for some $h\in H_i$,
+and therefore $fb=fhc^{-1}\in fH_j$. Orthogonality at
+$j$ gives $fb=f$. Consequently $fc\in fH_i$; since
+$c\in L_i$, orthogonality at $i$, or $H_n=\{1\}$ at
+the top level, gives $fc=f$. Both factors thus fix the
+quotient class separately. This is the descent mechanism
+in Cardoze--Miller--Phillips' free closure of a cell.
+
+For the tetrahedron, the only nontrivial separation in
+\eqref{eq:typed-orthogonality} is between $s_0$ and $s_2$.
+The first exchanges $a,b$ and the second exchanges $c,d$.
+Their two orbits through $(a,b,c,d)$ meet only there.
+The successive lower flag sets have sizes
+\[
+                           |F_0|=4,\qquad |F_1|=12,
+                           \qquad |F_2|=24.
+\]
+At a fixed edge, the lower orbit consists of its two endpoint
+flags. At a fixed triangular face, the lower orbit has six
+flags, obtained by permuting its three vertices. Within this
+six-element orbit each $s_0$-pair maps bijectively to the two
+flags of its edge in $F_1$. This verifies the adjacent
+instance of \textup{(R)} directly. The three edge pairs
+around the face are distinct, and their six flags form its
+normalized triangular boundary.
+
+In the language of cell-chains, the classical argument has
+the same two stages. Distant commutation joins consecutive
+incidences; orthogonality makes their containing simplex
+unique. If a lower and an upper adjustment returned a
+chamber to itself without fixing it separately, the two
+resulting chambers would have the same lower and upper
+incidence chain. Conversely, uniqueness of that chain forces
+the two chambers to coincide and gives orthogonality.
+Theorems~1--3 of Cardoze, Miller and Phillips prove precisely
+this equivalence. Their argument retains incidence edges,
+so a cell-chain need not be merely a tuple of cell names.
+It supplies a combinatorial compatibility test; the ball
+and manifold conditions will be separate requirements in
+Section~\ref{sec:conical-maps}.
+
+\subsection{A geometric realization is a natural family}
+
+Let $E$ be an affine space with translation space $V$.
+Write $\operatorname{Flag}_A(E)$ for chains of affine flats
+whose dimensions are the types in $A$. A realization of
+the complete flag data is a map
+\[
+ \phi:F\longrightarrow\operatorname{Flag}_T(E),\qquad
+ f\longmapsto(A_0(f)\subset\cdots\subset A_n(f)),
+\]
+with the compatibility
+\begin{equation}\label{eq:typed-geometric-compatibility}
+                    A_j(fs_i)=A_j(f)\qquad(i\ne j).
+\end{equation}
+Thus changing the $i$th combinatorial entry preserves every
+other geometric entry. For $A\subseteq T$, the subchain
+$(A_j(f))_{j\in A}$ is constant on the $U_A$-orbit of $f$,
+by \eqref{eq:typed-geometric-compatibility}. It descends to
+a map
+\[
+                     \phi_A:D_F(A)\longrightarrow
+                     \operatorname{Flag}_A(E).
+\]
+These maps commute with every restriction. Conversely,
+such a natural family has \eqref{eq:typed-geometric-compatibility}
+at its full-type component, and all its other components
+are determined by that component because $F\to D_F(A)$
+is surjective. This proves the equivalence between the
+single compatible full-flag map and the compatible family
+on all types.
+\archive{70}{006--007,044--046,056}
+
+The formula makes the source's proposed diagrams explicit.
+Take the tetrahedron with vertices
+\[
+                    P_0=0,\qquad P_1=e_1,
+                    \qquad P_2=e_2,
+                    \qquad P_3=e_3
+\]
+in a three-dimensional affine space. The flag $(a,b,c,d)$
+is sent to
+\[
+ P_a\ \subset\ P_a+\langle P_b-P_a\rangle
+ \ \subset\ P_a+\langle P_b-P_a,P_c-P_a\rangle.
+\]
+Forgetting the last entry gives its point--line flag;
+forgetting the middle entry gives its point--plane flag;
+forgetting the first gives its line--plane flag. From the
+full flag, restriction first to types $\{0,1\}$ and then
+to $\{0\}$ gives $P_a$. Restriction first to $\{0,2\}$
+and then to $\{0\}$ gives the same point. This equality
+is one of the naturality squares, with the other squares
+proved by the same deletion of entries.
+
+The construction also works over a commutative ring $k$,
+using $k^3$ and the same four points. Each difference
+frame at a vertex is a basis: its determinant is $1$ or
+$-1$. The spans in the display are therefore direct
+summands of ranks one and two, over every such ring.
+For general ring-valued realizations, affine flats must
+likewise be translates of locally direct summands with
+the specified locally free quotient ranks. Dimension of
+an arbitrary submodule would be insufficient data.
+
+Regularity adds a symmetry requirement. Let $G$ be the
+group of automorphisms commuting with the switches, and
+suppose it acts simply transitively on $F$. Choose a base
+flag $f_*$. For each $i$ there is a unique $a_i\in G$
+such that $a_i f_*=f_*s_i$. If $f=gf_*$, commutation
+gives $fs_i=ga_i f_*$: symmetries act on the left and
+the switches act by right multiplication in this
+identification.
+
+A homomorphism $\rho:G\to\operatorname{Aff}(E)$ and a
+base affine flag $A_{0,*}\subset\cdots\subset A_{n,*}$
+produce an equivariant realization precisely when
+\[
+                     \rho(a_i)A_{j,*}=A_{j,*}
+                     \qquad(i\ne j).
+\]
+Indeed, define $A_j(gf_*)=\rho(g)A_{j,*}$ and substitute
+$ga_i$ to check \eqref{eq:typed-geometric-compatibility}.
+Conversely that compatibility at $f_*$ gives the displayed
+condition. Equivalently, the stabilizer of each base
+combinatorial face must preserve its corresponding affine
+flat. For a positive-dimensional flat this is setwise
+preservation.
+
+In the tetrahedron example, any permutation $g$ of the four
+vertices has a unique affine representative. It has
+translation part $P_{g(0)}$ and matrix whose $i$th column is
+$P_{g(i)}-P_{g(0)}$, for $i=1,2,3$. The determinant is
+the sign of the permutation. These maps form the affine
+$S_4$-action, since their composites agree on the four
+affinely independent vertices. The same formulas work
+over $k$ and prove invertibility there.
+
+More generally, an affine map is determined by its values
+on an affinely spanning collection of vertices. Whenever
+each combinatorial symmetry has an affine representative,
+this uniqueness makes the representatives a homomorphism:
+the two candidates for a composite have the same vertex
+values. Over a ring, for finitely many vertices in a finite
+locally free affine space, spanning in every residue-field
+fibre is enough. The cokernel of the map generated by the
+vertex differences is finitely generated and vanishes in
+every such fibre; localization and Nakayama's lemma make
+it zero. Faithfulness additionally requires that no
+nonidentity combinatorial symmetry fix every realized
+vertex.
+\archive{70}{006--007,044--046}
+
+\subsection{Lower cells and upper quotients}
+
+Fix a realized rank-$i$ face with affine flat $A_i$ and
+translation subspace $V_i$. Its lower flags realize inside
+$A_i$ by retaining the entries of ranks at most $i$.
+The restriction is independent of the forgotten upper
+flag by the naturality already proved. The lower
+permutation action is the one on the corresponding
+$L_i$-orbit of $F_i$; when orthogonality holds, its
+freeness and residual compatibility have also been proved.
+\archive{70}{047}
+
+For upper flags, take the affine quotient $E/V_i$.
+The image of $A_i$ is a single point, providing a
+distinguished origin in this quotient. Thus its
+translation space $V/V_i$ describes it canonically as
+a pointed affine space. Every coface $A_j\supset A_i$
+gives a linear subspace $V_j/V_i$ of rank $j-i$.
+After projectivization this is a flat of dimension
+$j-i-1$. In particular, the first cofaces give
+projective points. This construction explains why the
+upper realization is naturally projective.
+
+At the vertex $P_0=0$ of the coordinate tetrahedron,
+the three incident edges give $[e_1],[e_2],[e_3]$ in
+$\mathbb P(V)$. The three incident triangular faces
+give their three joining projective lines. Their
+incidence is the triangular vertex link. If both
+endpoints $A_i\subset A_j$ are fixed, the intermediate
+flags live in $\mathbb P(V_j/V_i)$; the retained ranks
+are $i+1,\ldots,j-1$. Relabelling subtracts $i+1$,
+so there are $j-i-1$ internal types. Any assertion
+about their being a sphere, a ball boundary or a
+polytope requires the corresponding further hypothesis.
+\archive{70}{048}
+
+Over $k$, projectivization is made for the relevant
+locally free quotients, and the summand conditions ensure
+that these subspaces define the prescribed projective
+flats. The construction commutes with scalar extension,
+since the split inclusions and their quotients do.
+Thus the lower and upper operations belong to the
+realization data themselves, rather than being choices
+made after a drawing has been found.
+
+\subsection{What the categorical language supplies}
+
+For a fixed small type category $\mathcal C$, all
+presheaves of sets form the presheaf topos
+$\operatorname{Set}^{\mathcal C^{\mathrm{op}}}$.
+SGA~4 explains this example by placing the coarsest
+Grothendieck topology on $\mathcal C$: every presheaf
+is then a sheaf. \cite[Expos\'e~IV, \S2.6]{SGA4IV}
+The type category used above is the inclusion category
+of finite nonempty subsets, or of finite chains when
+the types are ordered. Its objects record possible
+types, not actual flags.
+
+There is also the action topos of all $W$-sets, proved
+explicitly in Section~\ref{sec:flag-actions} using the
+surjective-cover descent argument of the Stacks
+Project. \cite[Tags~00VZ and 03NP]{StacksGsets}
+An equivariant map $F\to F'$ induces maps on all
+$U_A$-orbit sets, hence a natural transformation
+$D_F\to D_{F'}$. This gives a concrete functor from
+actions to typed presheaves. The Boolean construction
+then gives the poset of actual faces and its realization.
+Each stage has been specified; no equivalence between
+these entire categories follows merely from writing
+the functors.
+
+In particular, finiteness, extension of partial flags,
+twofold deletion maps, orthogonality, spherical lower
+boundaries and manifold topology are distinct restrictions
+on the objects. The presheaf topos contains all diagrams,
+including those that fail these restrictions. The
+ordinary sheaf topos of a realized space is yet another
+construction. The categorical vocabulary organizes the
+data and their compatible maps; the next section must
+still decide when the proposed cells have the required
+normalized topology.
+
+Scan~030 also leaves an intrinsic gluing question. Given a flag
+geometry with its face order and compatible vertex orders, which
+conditions imply surjectivity of
+\[
+ D(A\cup B)\longrightarrow
+       D(A)\times_{D(A\cap B)}D(B)
+\]
+for nonempty ordered overlaps $A\cap B$, final in $A$ and initial
+in $B$? The ordered-overlap proof above answers this for the
+specified family coming from distant-commuting group actions.
+An intrinsic characterization for an arbitrary ordered flag
+geometry is a further question in the manuscript.
+\archive{76}{030}
+
+Its next question is the conical recognition problem.
+From flags and omitted-generator
+orbits we can construct the chamber space, and from
+orthogonality we can control its residual incidences.
+Which additional conditions make the lower residues
+the boundaries of normalized cells, and make the total
+space a manifold? Answering that question is the work
+of the conical realization construction.
+

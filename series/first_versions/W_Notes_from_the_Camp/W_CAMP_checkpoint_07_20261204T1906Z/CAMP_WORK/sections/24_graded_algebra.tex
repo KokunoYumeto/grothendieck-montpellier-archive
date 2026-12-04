@@ -1,0 +1,327 @@
+\section{Degrees, shifts and homogeneous generators}
+\label{sec:graded-algebra}
+
+A grading records where an element lives before it records how that
+element multiplies.  The elementary typescript in cote~58, scans~016--004
+in its internal order, starts with a decomposition of an abelian group
+and builds rings, modules, maps and quotients on top of it.  Its choice
+of an arbitrary commutative monoid of degrees exposes exactly which
+familiar constructions need cancellation and which need subtraction.
+A separate continuation, cote~33, scan~011, uses positive degrees to
+recover the degrees of polynomial generators from a Hilbert series.
+Together these leaves explain both the bookkeeping and the information
+that the bookkeeping preserves.
+
+\subsection{The degree monoid is part of the structure}
+
+Let $\Delta$ be a commutative monoid, written additively with identity
+$0$.  A $\Delta$-grading of an abelian group is a direct sum
+$M=\bigoplus_{\lambda\in\Delta}M_\lambda$.  Thus each element has a
+unique decomposition into finitely many homogeneous components.  A
+nonzero homogeneous element belongs to one component and has a unique
+degree; zero belongs to every component.  This assertion uses directness,
+not cancellation in $\Delta$.
+
+A ring grading additionally requires
+$A_\lambda A_\mu\subset A_{\lambda+\mu}$, and a compatible left module
+grading requires $A_\lambda M_\mu\subset M_{\lambda+\mu}$.  The right
+module convention reverses the order of multiplication.  For a ring
+concentrated in degree zero, compatible module gradings are simply
+direct-sum decompositions by submodules.
+
+The source derives $1\in A_0$ when $\Delta$ is cancellative.  Indeed,
+write $1=\sum e_\lambda$.  For homogeneous $x\in A_\mu$, compare the
+degree-$\mu$ components of $x=x1$: cancellation makes $\mu+\lambda=\mu$
+possible only for $\lambda=0$, so $x=xe_0$.  This holds for every $x$,
+hence $1=e_0$.  Every $M_\lambda$ is then a unital $A_0$-module.
+Modern definitions often impose $1\in A_0$ from the outset; the draft's
+proof explains why that extra axiom is automatic in the cancellative case.
+
+For a counterexample without cancellation, take
+$\Delta=\{0,e\}$ with $e+e=e$ and a nonzero field $k$.  Set
+$A_e=k$, $A_0=0$.  Multiplication respects degrees because
+$A_eA_e\subset A_e$, but $1$ has degree $e$.  This is a grading under
+the draft's multiplicative-decomposition definition, and is excluded
+by the modern unital convention.  The distinction is a convention
+with mathematical consequences, not a contradiction between the two
+definitions.
+
+Polynomial rings give the basic positive grading:
+$B[X]=\bigoplus_{n\geq0}BX^n$.  The Clifford example on scan~010 gives
+a different degree group.  The relation $v^2=q(v)1$ mixes tensor
+lengths two and zero, so tensor length normally gives a filtration,
+not an $\mathbb N$-grading of the Clifford algebra.  Their parities
+agree, however, yielding its even and odd decomposition as a
+$\mathbb Z/2\mathbb Z$-graded algebra.  In one dimension with
+$v^2=1$, the two homogeneous pieces are $k1$ and $kv$, and the product
+of two odd elements is even.  The detailed quadratic-form applications
+appear in Section~\ref{sec:quadratic-forms}.
+
+\subsection{Coarsening degrees and combining gradings}
+
+A homomorphism of monoids $\rho:\Delta\to\Gamma$ coarsens a grading:
+\[
+ M^{\rho}_\gamma=\bigoplus_{\rho(\lambda)=\gamma}M_\lambda.
+\]
+The direct sum is legitimate even when a fiber of $\rho$ is infinite,
+because each individual element still has finite support.  Additivity
+of $\rho$ preserves multiplication and module actions.  With the
+$\mathbb N^2$-grading of $k[x,y]$, $\deg x=(1,0)$ and
+$\deg y=(0,1)$, the maps $(a,b)\mapsto a$, $(a,b)\mapsto b$ and
+$(a,b)\mapsto a+b$ give the two partial gradings and the total grading.
+The map $(a,b)\mapsto2a+3b$ gives the weighted grading used below.
+
+Conversely, two decompositions do not automatically define a bigrading.
+If $M=\bigoplus_pE_p=\bigoplus_qF_q$, they combine exactly when
+\[
+ M=\bigoplus_{p,q}(E_p\cap F_q).
+\]
+Equivalently, all their component projections commute.  Under that
+condition, applying the two projections to an element produces its
+common homogeneous components; conversely, projections onto sums of
+bigraded components commute.  The compatibility condition is explicitly
+present on scan~014.
+
+Over $\mathbb Q$, take $M=\mathbb Q^2$ with components the two coordinate
+lines for the first grading and the lines
+$\mathbb Q(1,1)$, $\mathbb Q(1,-1)$ for the second.  Each is a direct
+sum decomposition, but every intersection between a component of the
+first and a component of the second is zero.  They cannot form a
+bigrading.  In contrast, the two partial gradings of $k[x,y]$ above
+intersect in the one-dimensional spaces $kx^py^q$.  This comparison
+is useful whenever two independently introduced weights are later
+treated as simultaneous weights.
+
+\subsection{A shift reindexes all degrees only when translation permits it}
+
+For a grading by an abelian group, define
+\[
+ M(\delta)_\lambda=M_{\lambda+\delta}.
+\]
+Translation is a bijection of the degree set, so this is a grading of
+the same underlying module.  The shifts satisfy
+$M(\delta)(\epsilon)=M(\delta+\epsilon)$ and are invertible, with
+inverse shift $-\delta$.
+
+For an arbitrary monoid, the same formula need not describe the same
+module.  If $\Delta=\mathbb N$, $M_0=k$ and $M_n=0$ for $n>0$, then
+$M(1)_n=M_{n+1}=0$ for every $n\in\mathbb N$.  These components sum
+to zero, not to $M$.  This is the missing support condition in the
+unqualified construction on scan~010.  A standard repair allows
+module degrees in $\mathbb Z$, even when the ring is nonnegatively
+graded.  The shifted module then has its nonzero piece in degree $-1$.
+This is the convention in the Stacks Project, Section~10.56, Tag~00JL
+\cite{StacksGraded00JL}.
+
+A module map $u:M\to N$ is homogeneous of degree $\delta$ when
+$u(M_\lambda)\subset N_{\lambda+\delta}$.  Degrees add under
+composition.  A bijective map of degree $\delta$ has an inverse of
+degree $-\delta$ when that inverse degree exists.  The category of
+graded modules uses degree-zero maps; an invertible homogeneous map
+of another degree becomes a degree-zero isomorphism after shifting
+the target appropriately.
+
+For a nonzero map, uniqueness of its degree requires a cancellation
+condition.  Choose a homogeneous $x$ with $u(x)\ne0$.  If $u$ has
+both degrees $\delta$ and $\epsilon$, directness gives
+$\deg x+\delta=\deg x+\epsilon$; cancellation then gives
+$\delta=\epsilon$.  Without it, let a trivially graded field act on
+$M_e=k$ for the idempotent monoid above.  The identity of $M$ has
+both degree $0$ and degree $e$.
+
+Multiplication by a central homogeneous element $a\in A_\delta$ is
+an $A$-linear homogeneous endomorphism of any left graded module,
+of degree $\delta$.  Centrality cannot be omitted for an arbitrary
+left module: $a(bx)$ need not equal $b(ax)$.  These elementary
+observations account for the ring-map, module-map, composition and
+inverse conventions on scans~008 and~006.
+
+Shifts also identify the free objects correctly.  If $A$ is
+$\mathbb Z$-graded, a degree-zero map $A(-d)\to M$ is determined by
+the image of $1$, which can be any element of $M_d$.  Thus
+\[
+ \operatorname{Hom}_{\mathrm{gr}}(A(-d),M)=M_d.
+\]
+Taking a component is exact, so $A(-d)$ is projective in the graded
+category.  Choosing homogeneous generators gives a surjection from
+a direct sum of these shifts, and a projective graded module is a
+direct summand of such a sum.  This is the construction in the Stacks
+Project, Section~22.15, Tag~0FQA \cite{StacksGradedProjectives0FQA}.
+It explains why a free resolution records the degrees of its generators
+as well as their number.
+
+\subsection{Homogeneous submodules and quotient gradings}
+
+For an abelian group of degrees, the following properties of a submodule
+$N\subset M$ are equivalent: $N$ is the sum of its intersections with
+the $M_\lambda$; $N$ contains every homogeneous component of each of
+its elements; and $N$ has homogeneous generators.  The nontrivial
+implication is visible by expanding a relation.  If
+$x=\sum_i a_ix_i$, with $x_i$ homogeneous of degree $d_i$, then
+\[
+ x_\lambda=\sum_i(a_i)_{\lambda-d_i}x_i\in N.
+\]
+This is the component argument on scan~006.  If $N$ is finitely
+generated, splitting finitely many generators into their finitely
+many components gives a finite homogeneous generating set.
+
+For such an $N$, the quotient grading is
+\[
+ (M/N)_\lambda=(M_\lambda+N)/N
+       \simeq M_\lambda/(M_\lambda\cap N).
+\]
+A relation among distinct degrees lifts to an element of $N$;
+its homogeneous components already belong to $N$, proving directness.
+The action preserves the quotient degrees, and the quotient map has
+degree zero.  This applies to left or right graded ideals and to
+graded subrings, with the appropriate side convention.
+
+For $A=k[x,y]$ in total degree, $I=(x^2,xy)$ is homogeneous.  Its
+quotient has vector-space basis
+\[
+ 1,\ x,\ y,\ y^2,\ y^3,\ldots .
+\]
+The Hilbert series is consequently
+\[
+ H_{A/I}(t)=\frac1{1-t}+t
+          =\frac{1-2t^2+t^3}{(1-t)^2}.
+\]
+The numerator also follows from the graded free resolution
+\[
+ 0\longrightarrow A(-3)
+  \xrightarrow{\binom{y}{-x}}A(-2)^2
+  \xrightarrow{(x^2\ \ xy)}A
+  \longrightarrow A/I\longrightarrow0.
+\]
+Indeed, $x^2a+xyb=0$ implies $xa+yb=0$, and coprimality of $x,y$
+gives $(a,b)=(yc,-xc)$.  The shifts make both arrows degree zero.
+Additivity of dimensions in each degree gives the displayed numerator.
+
+By contrast, $(x-1)\subset k[x]$ is not homogeneous: it contains
+$x-1$ but neither $x$ nor $1$.  In its quotient, the classes of $x$
+and $1$ are equal and nonzero.  They cannot simultaneously have
+degrees one and zero in a direct-sum grading for which the quotient
+map preserves degree.  The quotient exists as a ring, but the
+proposed inherited grading does not.
+
+\subsection{Recovering polynomial degrees from a Hilbert series}
+
+Let $A=k[x_1,\ldots,x_r]$ with positive integer weights
+$d_i=\deg x_i$.  Positivity ensures finite-dimensional homogeneous
+pieces.  Counting monomials gives
+\begin{equation}
+ H_A(t)=\sum_{n\geq0}(\dim_kA_n)t^n
+       =\prod_{i=1}^r\frac1{1-t^{d_i}}.
+ \label{eq:graded-polynomial-hilbert}
+\end{equation}
+This is the computation on cote~33, scan~011.  It assumes the
+generators are algebraically independent.  For an algebra with
+relations, the numerator carries additional information, as the
+preceding quotient example shows.
+
+For weights two and three, a monomial $x^ay^b$ has degree $2a+3b$.
+The first coefficients are
+\[
+ H_A(t)=1+t^2+t^3+t^4+t^5+2t^6+t^7+2t^8+2t^9+\cdots.
+\]
+Degree six has basis $x^3,y^2$, whereas degree seven has only $x^2y$.
+The periodic arithmetic visible in these coefficients is why weighted
+Hilbert functions should not automatically be called ordinary
+polynomials in the degree.
+
+The product determines the multiset of weights.  Let $a_d$ be the
+number of generators of degree $d$ and put
+$b_n=n[t^n]\log H_A(t)$, taking the formal logarithm over $\mathbb Q$.
+Expanding $-\log(1-t^d)$ gives
+\[
+ b_n=\sum_{d\mid n}d\,a_d,
+ \qquad
+ a_n=\frac1n\sum_{d\mid n}\mu(n/d)b_d,
+\]
+where $\mu$ is the integer M\"obius function.  For the two weights above,
+$b_2=2$, $b_3=3$, $b_6=5$, so $a_2=a_3=1$ and
+$a_6=(5-3-2)/6=0$.  Equivalently, one can remove the factor
+corresponding to the smallest nonzero coefficient repeatedly.
+
+There is an intrinsic interpretation.  For
+$\mathfrak m=A_+=\bigoplus_{d>0}A_d$, the graded vector space
+$\mathfrak m/\mathfrak m^2$ has the classes of the variables as a
+homogeneous basis.  Its degree-$d$ dimension is $a_d$.
+Any homogeneous polynomial generating system which is algebraically
+independent gives another basis of the same graded space, so its
+degree multiset is unchanged.  This is the second argument beginning
+at the end of the preserved leaf.  The finite-generation step is the
+graded Nakayama argument: a finite graded module equal to $A_+$ times
+itself would have a nonzero component of least degree, which is
+impossible.  See Lemma~10.56.1, Tag~00JL
+\cite{StacksGraded00JL}.
+
+\subsection{The homological calculation at the edge of the leaf}
+
+The beginning of scan~011 concludes an earlier proposition by
+localizing Tor and invoking regular local rings.  Its missing
+hypotheses are not reconstructed from the Hilbert-series formula.
+The standard facts behind that fragment can be stated independently.
+Localization is flat and carries a free resolution to a free
+resolution, so
+\[
+ \operatorname{Tor}_j^A(M,N)_\mathfrak p
+ \simeq\operatorname{Tor}_j^{A_\mathfrak p}
+                   (M_\mathfrak p,N_\mathfrak p).
+\]
+For $M=N=k=A/\mathfrak m$ at the homogeneous maximal ideal, Tor is
+already a $k$-vector space, so localizing at $\mathfrak m$ changes
+nothing.
+
+For a Noetherian local ring $(R,\mathfrak m,k)$, the
+Auslander--Buchsbaum--Serre criterion states
+\begin{equation}
+ R\text{ regular}
+ \quad\Longleftrightarrow\quad
+ \operatorname{pd}_Rk<\infty
+ \quad\Longleftrightarrow\quad
+ \operatorname{gldim}R<\infty.
+ \label{eq:graded-regular-criterion}
+\end{equation}
+In that case all three numerical dimensions
+$\operatorname{pd}_Rk$, $\operatorname{gldim}R$ and $\dim R$ agree.
+The Stacks Project gives this as Proposition~10.110.5, Tag~00OC
+\cite{StacksRegularCriterion00OC}.  Its proof compares a minimal
+resolution of $k$ with the Koszul complex: the comparison is injective
+after reduction modulo $\mathfrak m$ in every exterior degree, giving
+$\dim_k\mathfrak m/\mathfrak m^2\leq\operatorname{pd}_Rk$.
+The depth bound on the last nonzero differential in a finite minimal
+resolution gives $\operatorname{pd}_Rk\leq\dim R$.  Krull's opposite
+inequality between dimension and embedding dimension forces regularity.
+The regular case supplies finite free resolutions by taking syzygies
+until a maximal-depth module is free; its depth interpretation is
+developed in Section~\ref{sec:local-algebra}.
+
+For the polynomial ring, the Koszul resolution on $x_1,\ldots,x_r$
+has basis $e_{i_1}\wedge\cdots\wedge e_{i_j}$ in homological degree
+$j$, of internal degree $d_{i_1}+\cdots+d_{i_j}$, and differential
+\[
+ d(e_{i_1}\wedge\cdots\wedge e_{i_j})
+ =\sum_{a=1}^j(-1)^{a-1}x_{i_a}
+       e_{i_1}\wedge\cdots\widehat e_{i_a}\cdots\wedge e_{i_j}.
+\]
+After tensoring with $k$, the differential is zero.  Thus
+$\operatorname{Tor}_j^A(k,k)\simeq\Lambda^jk^r$, vanishing for $j>r$.
+The homological Poincar\'e series is $(1+s)^r$; it must be distinguished
+from the Hilbert series \eqref{eq:graded-polynomial-hilbert}, also
+called a Poincar\'e series in the older leaf.
+
+For $R=k[\epsilon]/(\epsilon^2)$, the resolution instead continues
+indefinitely with multiplication by $\epsilon$:
+\[
+ \cdots\xrightarrow{\epsilon}R\xrightarrow{\epsilon}R
+ \xrightarrow{\epsilon}R\longrightarrow k\longrightarrow0.
+\]
+The image and kernel of every multiplication map are both
+$(\epsilon)$, so the sequence is exact.  Tensoring with $k$ again
+annihilates every differential, now giving
+$\operatorname{Tor}_j^R(k,k)=k$ for every $j\geq0$.
+This zero-dimensional ring has embedding dimension one and is not
+regular.  The example makes the homological boundary visible: a
+grading records the terms of a resolution, but does not itself make
+the resolution terminate.

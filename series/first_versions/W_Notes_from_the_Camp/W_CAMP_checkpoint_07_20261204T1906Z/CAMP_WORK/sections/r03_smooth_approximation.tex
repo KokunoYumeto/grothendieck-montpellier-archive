@@ -1,0 +1,147 @@
+\section{Smoothing with support and error control}
+\label{sec:smooth-approximation}
+
+The teaching text at cote~119, scans~163--165, begins complex analysis with
+a real-variable construction.  Continuous functions can be smoothed while
+their supports move by an arbitrarily small amount.  The construction
+separates three properties that are easily conflated: infinite
+differentiability, real analyticity and complex analyticity.  We supply the
+derivative argument left to the reader on the page, quantify the
+approximation, and make the complex obstruction explicit.  The modern
+reference for the convolution estimates is
+\citet[Theorems~1.11--1.14, pp.~19--23]{Dyatlov2022}.
+
+\subsection{A bump with every derivative under control}
+
+Set
+\[
+ b(t)=
+ \begin{cases}
+ \exp\bigl(-1/(1-t^2)\bigr),&|t|<1,\\
+ 0,&|t|\geq1.
+ \end{cases}
+ \qquad
+ \rho(t)=\frac{b(t)}{\int_{-1}^{1}b(s)\,ds}.
+\]
+The denominator is finite and strictly positive.  Every derivative on
+$(-1,1)$ is a finite sum of rational functions, with possible poles only
+at the endpoints, multiplied by $b(t)$.  For every integer $m\geq0$,
+$s^{-m}e^{-1/s}\to0$ as $s\downarrow0$; for instance the exponential series
+shows that $e^{1/s}$ grows faster than $s^{-m-1}$.
+Therefore every derivative tends to zero at both endpoints.  Induction
+using the difference quotient at the endpoint proves that extension by
+zero is smooth and that all its derivatives there are zero.
+The function is nonzero inside its support, so its Taylor series at either
+endpoint does not recover the function on an interior neighborhood.
+It is smooth and fails to be real analytic there.
+
+For $\varepsilon>0$, put
+$\rho_\varepsilon(t)=\varepsilon^{-1}\rho(t/\varepsilon)$.
+It is nonnegative, has integral one and is supported in
+$[-\varepsilon,\varepsilon]$.  If $f\in C_c(\mathbb R)$, define
+\[
+ f_\varepsilon(x)=(f*\rho_\varepsilon)(x)
+     =\int_{-1}^{1}f(x-\varepsilon t)\rho(t)\,dt.
+\]
+Although the second expression is convenient for approximation, the first
+is convenient for differentiation: differentiation acts on the smooth
+kernel and gives
+\[
+ f_\varepsilon^{(j)}=f*\rho_\varepsilon^{(j)},\qquad
+ \|f_\varepsilon^{(j)}\|_\infty
+ \leq\varepsilon^{-j}\|f\|_\infty\|\rho^{(j)}\|_1.
+\]
+On a compact set of $x$ values, the integrands and their derivatives have a
+common compact integration region and an integrable bound.  Difference
+quotients and dominated convergence justify each derivative.
+
+Let $K=\operatorname{supp}f$ and let
+$\omega_f(\delta)=\sup_{|x-y|\leq\delta}|f(x)-f(y)|$.
+Compact support implies uniform continuity, hence
+$\omega_f(\delta)\to0$.  The two central estimates are
+\begin{equation}
+ \operatorname{supp}f_\varepsilon
+ \subset K+[-\varepsilon,\varepsilon],\qquad
+ \|f_\varepsilon-f\|_\infty\leq\omega_f(\varepsilon).
+ \label{eq:mollifier-control}
+\end{equation}
+The support assertion follows because the kernel cannot connect two
+points farther apart than $\varepsilon$.  For the error estimate, subtract
+$f(x)\int\rho= f(x)$ inside the integral and use positivity of $\rho$.
+Given a prescribed support enlargement $\alpha>0$ and error $\eta>0$,
+choose $\varepsilon<\alpha$ with $\omega_f(\varepsilon)<\eta$.
+The page's single-parameter formulation is the special case $\eta=\alpha$.
+
+\begin{example}[A corner rounded at a known rate]
+Let $f(x)=(1-|x|)_+$.  It is Lipschitz with constant one, so
+$\|f_\varepsilon-f\|_\infty\leq\varepsilon$ and
+$\operatorname{supp}f_\varepsilon\subset[-1-\varepsilon,1+\varepsilon]$.
+For $0<\varepsilon<1$,
+\[
+ f_\varepsilon(0)
+ =1-\varepsilon\int_{-1}^{1}|t|\rho(t)\,dt.
+\]
+Thus the decrease at the peak is exactly linear in $\varepsilon$, with a
+fixed positive coefficient less than one.  The construction preserves the
+integral, since Fubini gives $\int f_\varepsilon=\int f=1$.
+The example measures the local error, global support and total mass
+simultaneously.
+\end{example}
+
+The same method works in $\mathbb R^d$, using a nonnegative smooth kernel
+supported in the unit ball and the scaling $\varepsilon^{-d}$.
+If $K$ lies inside an open set $\Omega$ with positive distance from its
+boundary, choose $\varepsilon$ smaller than that distance.  The smoothed
+function then still has compact support in $\Omega$.
+For $f\in C_c^m$, integration by parts transfers derivatives to $f$, so
+$D^\beta f_\varepsilon=(D^\beta f)*\rho_\varepsilon$ for $|\beta|\leq m$;
+the same modulus estimate gives convergence of all these derivatives.
+For $1\leq p<\infty$, the bound
+$\|f*\rho_\varepsilon\|_p\leq\|f\|_p$ and approximation by compactly
+supported continuous functions give convergence in $L^p$.
+The density step uses regularity of Lebesgue measure to approximate
+finite-measure indicators from compact subsets and open supersets, followed
+by simple functions.  Uniform approximation of arbitrary bounded
+measurable functions does not follow: a step function with a jump of size
+one has essential-supremum distance at least $1/2$ from every continuous
+function near the jump.
+
+\subsection{What changes for analytic approximation}
+
+On a compact real interval, polynomials approximate every continuous
+function.  One direct construction on $[0,1]$ is the Bernstein polynomial
+\[
+ B_nf(x)=\sum_{j=0}^n f(j/n)\binom njx^j(1-x)^{n-j}.
+\]
+View this as the expectation of $f(X/n)$ for a binomial random variable
+$X$ of mean $nx$.  For $\delta>0$, split according to
+$|X/n-x|\leq\delta$ and use
+$\operatorname{Var}(X/n)\leq1/(4n)$ to obtain
+\[
+ |B_nf(x)-f(x)|\leq
+ \omega_f(\delta)+\frac{\|f\|_\infty}{2n\delta^2}.
+\]
+First make $\delta$ small and then $n$ large.  This proves uniform
+approximation, but supplies no compact support for the approximating
+polynomials: a polynomial vanishing on a nonempty interval is zero.
+The support conclusion in \eqref{eq:mollifier-control} is therefore a
+specifically smooth construction.
+
+In the complex plane there is an additional obstruction.  On the circle
+$|z|=R$, direct parametrization gives
+\[
+ \int_{|z|=R}\overline z\,dz=2\pi iR^2.
+\]
+If $g$ is holomorphic on a neighborhood of the closed disk, Cauchy's
+theorem gives $\int g(z)\,dz=0$.  The length estimate for the difference
+therefore yields
+\[
+ \sup_{|z|\leq R}|\overline z-g(z)|\geq R.
+\]
+Thus arbitrary continuous functions on a disk cannot be uniformly
+approximated by functions holomorphic near that disk.  The choice of set
+is part of the statement: on a real interval $\overline z=z$, which is
+already polynomial.  Cauchy's theorem, established next, supplies the
+rigidity that distinguishes the complex problem.  The current search
+located no replacement for these classical estimates; later smoothing and
+formalization work uses, rather than removes, these distinctions.
