@@ -1,0 +1,11 @@
+# Placement in the series
+
+| Part | Material carried forward | Connection established here |
+| --- | --- | --- |
+| The View from the Gate | The archive map, the editorial status of the projected continuation of EGA, and the distinction between a page, a result and a public posting. | Book I begins with the single test family in cote 26. A series-wide account of the edition belongs at the entrance. |
+| II · The Climb to the Motives | The standard-conjecture and cylinder questions, the relation between the sign of an incidence correspondence and a polarization, and the motive of the primitive third cohomology. | At cote 34 and in the chapter on Jacobians, the part needed here is the cohomological map, the sign, and the hypotheses for specialization. A full motivic realization requires the cycle and its projectors. |
+| III · The Long March through Galois Theory | Anabelian reconstruction and profinite paths beyond the geometric and arithmetic fundamental-group sequences. | The chapters on covers identify the kernels and the effect of inertia. They stop at the hypotheses for products, specialization and marked covers. |
+| IV · The Detour through Combinatorial Geometry | The general combinatorics of flags, strings, fans, and incidence complexes as independent objects. | The group chapter computes a reflection and its root string. The simplicial chapter computes the homological error in a nerve comparison. |
+| V · The Crossing of Tame Country | Tame structures beyond normal-crossings boundary data, and the comparison with stratified or topological categories. | This book computes prime-to-residue-characteristic Kummer inertia and shows where wild inertia persists on an exceptional divisor. |
+| VI · The Pursuit of Stacks | The general higher-stack and homotopy machinery behind effectivity, equivariant nerves and descent. | Here the classifying stack tests the flatness of a subgroup, and the mapping stack retains automorphisms of marked torsors. |
+| Notes from the Camp | Fresh checks of manuscript formulations, disputed readings, the scope of formal certificates, and questions needing physical scan review. | The page flags and the separate mathematical observations identify the precise text or calculation to revisit. |

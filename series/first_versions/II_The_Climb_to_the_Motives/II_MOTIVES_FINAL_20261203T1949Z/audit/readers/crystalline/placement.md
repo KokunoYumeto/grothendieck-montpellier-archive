@@ -1,0 +1,9 @@
+# Placement and cross-references
+
+- The five fragments can be placed near the front of Book II in their current order. The first supplies de Rham, crystalline, Gauss–Manin and site foundations; the next two supply BT realizations and integral formal-group calculations; the fourth joins them to Lefschetz and varying realizations; the fifth completes map chapter II.9.
+- The inertia subsection should remain here as a bridge to the actual crystalline character. Book III should own the complete wild ramification case analysis, finite-flat extension bounds, all elliptic defect classifications, and the optimal-index questions outside the proved small-prime ranges.
+- The stable Lefschetz exact sequence and Frobenius polynomial should cross-reference the finite-field realization discussion and the standard-conjecture section. The maps explain what rationalization and stable extraction retain.
+- The theta/Heisenberg combinatorics, prime-power radical classification and assignment certificates belong in Book IV. This contribution states the geometric ranks and images needed for Book II; no universal full-image assertion on all fixed nonordinary surfaces is made.
+- The finite-monodromy/co-Lie example should cross-reference deformation theory and derived structures in Books I and VI; the K0 image forgets the displayed extension class by a specified alternating-sum map.
+- The operations/cochain section retains the exact GW→W quotient, the signed-tensor natural map, and the prescribed weighted-product obstruction. Book VI should develop positive binomial and integral cochain constructions with their own explicit comparison maps. No global exclusion of such theories is inferred.
+- The numerical-operation observations from cote 153 and finite-set decompositions from cote 133 can be revisited alongside polynomial functors and lambda operations in Book IV.

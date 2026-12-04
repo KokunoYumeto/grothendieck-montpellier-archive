@@ -1,0 +1,17 @@
+% Removable bilingual layer. Implements the series hislayer interface.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{hislayer}[2026/12/04 Bilingual reader for Book III]
+\newif\ifhislayer
+\hislayerfalse
+\DeclareOption{on}{\hislayertrue}
+\ProcessOptions\relax
+\ifhislayer\RequirePackage{archive}\fi
+\newcommand{\hispassage}[1]{\ifhislayer
+  \IfFileExists{his/#1.tex}{\input{his/#1.tex}}{\PackageError{hislayer}{Missing passage #1}{Generate the passages with fill_his.py.}}\fi}
+\newenvironment{hisblock}[1]{%
+  \par\addvspace{.8\baselineskip}\begin{list}{}{\leftmargin=.85em\rightmargin=.5em\parsep=4pt\topsep=2pt}\item[]%
+  \long\def\margin##1{\par\smallskip\noindent{\scriptsize\sffamily MARGINAL NOTE}\par\nobreak ##1\par}%
+  {\footnotesize\sffamily #1\par}\nobreak\small\normalfont}{\end{list}\addvspace{.6\baselineskip}}
+\newenvironment{hisfrench}{\par\noindent{\scriptsize\sffamily FRENCH}\par\nobreak\noindent\ignorespaces}{\par}
+\newenvironment{hisenglish}{\par\smallskip\noindent{\scriptsize\sffamily ENGLISH}\par\nobreak\noindent\ignorespaces}{\par}
+\endinput

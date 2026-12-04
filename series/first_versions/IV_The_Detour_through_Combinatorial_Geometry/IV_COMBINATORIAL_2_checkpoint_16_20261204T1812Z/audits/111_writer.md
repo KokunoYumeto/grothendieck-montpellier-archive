@@ -1,0 +1,13 @@
+# Unit111 writer completion record
+
+Writer: GPT-6 Astra Pro, inherited effort, continuation quadratic_writer,4December2026. Main: `chapters/111_modular_gonality.tex`; SHA256:c05d63d296ddde4b3ac52aba4a5fac6d3adc1fbe09188992ecdd31a258806fe4.
+
+The chapter treats all three assigned outline rows and the five supplementary result rows QF-GON-DENSITY/TAME/MODDENSITY/LIFTS/IGUSA. The actual complete01082source and the classical source portions recorded in `work/111_quadratic_source_reading.md` were read. Every recent result remains explicitly an unrefereed posted claim. Definitions, exact quantifiers, proof mechanisms and numerical examples are in the prose, including the factor-two density distinction, full-determinant auxiliary model, Hodge incidence argument, index cancellation, non-CM isogeny tower and Katz–Mazur's ramification computation.
+
+`checks/111_gonality.py` was rerun after final edits and passes. It verifies only the displayed finite arithmetic/group examples, without pretending to certify the geometric theorems. The mandated ten-word normalizer reports zero matches in `checks/111_ten_words.txt`.
+
+The final standalone LuaLaTeX build succeeds with zero overfull boxes and zero missing characters. All nine rendered pages of the final hash were personally viewed in full-page images; seven carry section prose, one is the book-class blank verso and one the temporary bibliography. Equations and the prime-coefficient table are readable without collisions. The sole cross-reference to the forthcoming isolated-point unit is intentionally unresolved in this standalone wrapper. Final bibliography and full-book cross references remain assembly checks.
+
+The original1994Frey andFaltingsfulltexts could not be retrieved from the publisher. This is disclosed in the source/events fragments. Frey's precise divisor proof is read directly in00884Lemma3.1; FaltingsMordell–Lang remains an explicit classical background theorem, with its application checked in01082Lemma4.1. No full original proof audit is claimed for either inaccessible text. Other used classical proofs were consulted at the originals listed.
+
+Root independently reviewed the chapter and the original source portions, requested the missing cusp-count justification for the strict Igusa descent threshold, and recorded PASS at this final hash in `audits/111_independent.md`. The repair explicitly proves u>8 for N>=5 and cites Poonen AppendixA PropositionA.1(v). The revised standalone remains nine pages, and the writer personally viewed the changed page7 after the rebuild; the remaining page content was unchanged from the fully inspected earlier rendering. Root's independent arithmetic and source/row records are separate from this writer report.

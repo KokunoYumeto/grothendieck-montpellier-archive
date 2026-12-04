@@ -1,0 +1,17 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{hislayer}[2026/12/04 Montpellier bilingual reader]
+\newif\ifhislayer
+\DeclareOption{on}{\hislayertrue}
+\ProcessOptions\relax
+\ifhislayer\RequirePackage{archive}\fi
+\newcommand{\hispassage}[1]{\ifhislayer
+  \IfFileExists{his/#1.tex}{\input{his/#1.tex}}{\PackageError{hislayer}{Missing passage #1}{Run the supplied passage generator before compiling the reader.}}%
+\fi}
+\newenvironment{hisblock}[1]{\par\addvspace{1.25\baselineskip}\begingroup
+  \small\noindent\rule{2.4em}{0.6pt}\par\nobreak\vspace{.32em}%
+  {\footnotesize\raggedright\sffamily #1\par}\nobreak\vspace{.5em}%
+  \setlength{\parindent}{0pt}\setlength{\parskip}{.33em}%
+}{\par\endgroup\addvspace{.9\baselineskip}}
+\newenvironment{hisfrench}{\par\ArchiveSetFrench\noindent\textit{Français}\par\nobreak\ignorespaces}{\par}
+\newenvironment{hisenglish}{\par\smallskip\ArchiveSetEnglish\noindent\textit{English}\par\nobreak\ignorespaces}{\par}
+\endinput

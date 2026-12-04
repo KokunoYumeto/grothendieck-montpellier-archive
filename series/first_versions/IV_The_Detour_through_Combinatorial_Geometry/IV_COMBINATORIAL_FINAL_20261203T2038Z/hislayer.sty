@@ -1,0 +1,23 @@
+% Book IV integration of the supplied removable-passage interface.
+% The default edition never opens a passage file. Missing reader passages are fatal.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{hislayer}[2026/12/03 Book IV two-edition integration]
+\newif\ifhislayer
+\hislayerfalse
+\DeclareOption{on}{\hislayertrue}
+\DeclareOption{off}{\hislayerfalse}
+\ProcessOptions\relax
+\ifhislayer\RequirePackage{archive}\fi
+\newcommand{\hispassage}[1]{\ifhislayer
+ \IfFileExists{his/#1.tex}{\input{his/#1.tex}}{\PackageError{hislayer}{Missing selected passage #1}{Run tools/fill_his.py against the supplied text of record.}}
+\fi}
+\newenvironment{hisblock}[1]{\par\medskip\begingroup\small
+ \setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+ \noindent\rule{\linewidth}{.35pt}\par\nopagebreak
+ {\sffamily\footnotesize #1\par}\nopagebreak\smallskip
+}{\par\noindent\rule{\linewidth}{.35pt}\par\endgroup\medskip}
+\newenvironment{hisfrench}{\par\begingroup\ArchiveFrenchtrue\let\figure\ArchiveSourceFigure
+ \noindent\textsf{French transcription}\par\nopagebreak\ignorespaces}{\par\ArchiveFlushNotes\endgroup}
+\newenvironment{hisenglish}{\par\smallskip\begingroup\ArchiveFrenchfalse\let\figure\ArchiveSourceFigure
+ \noindent\textsf{English translation}\par\nopagebreak\ignorespaces}{\par\ArchiveFlushNotes\endgroup}
+\endinput

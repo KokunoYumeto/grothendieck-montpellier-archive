@@ -1,0 +1,9 @@
+# Final visual check, band 3
+
+Signed for POST, physical pages 187–279 of 372 (93 pages), and POST_WITH_HIS_TEXT, physical pages 198–295 of 394 (98 pages). Visually inspected all 49 contact sheets covering these intervals. The physical page numbers in the notes below include front matter.
+
+**Standard edition.** The enlarged Picard opening fits its chapter opener on 207. The Jacobian references and new determinant argument wrap within the measure on 235–239. The shortened Lefschetz headings fit at 249 and 262. The dense historical argument on 250–257 maintains continuous page breaks. The last paragraph on 267 is followed by the intended chapter opener on 268. All page headers, displays and margins inspected in this band retain adequate clearance.
+
+**Passage edition.** The French portion at the foot of 201 already contains the source credit and the substance of the reading, with its English counterpart at the top of 202. The two texts and their equations fit on 230, 235 and 244. The cancelled transgression question and both marginal notes on 249 remain inside the column. The two residue statements with their corrected multiplicity on 259 retain their credit and both language labels. The formerly stranded 58/034 credit, French, English and equations are now all on 279, and 58/040 fits on 275. The short end of chapter on 284 precedes the chapter opener on 285. The passages on 291 and 294, including the final Hom products, fit within the page. No cropped formulas, overlapping notes, unintentional blank pages or stranded source credits observed in the assigned ranges.
+
+**Live proof links.** The former shared destination for numbered concordance items 8 and 32 has been repaired. Clicking them now reaches distinct proof anchors and vertical positions on pp. 250 and 251 in POST and pp. 266 and 267 in POST_WITH_HIS_TEXT.

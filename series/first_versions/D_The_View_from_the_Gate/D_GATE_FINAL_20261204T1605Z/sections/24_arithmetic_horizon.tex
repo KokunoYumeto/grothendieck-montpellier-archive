@@ -1,0 +1,154 @@
+\section{The arithmetic horizon as of 4 December 2026}\label{sec:arithmetic-horizon}
+
+Some recent theorems change the hypotheses under which arithmetic examples in this book can be computed. They do not all concern the same \(L\)-functions. This section explains the distinction and the common determinant argument, so that a reader can identify exactly which result an application requires.
+
+\subsection{The certified Dirichlet theorem}\label{proof:rh}
+
+Alp\"oge with Claude proved the Riemann hypothesis and its extension to every Dirichlet \(L\)-function in November 2026. The Lean FRO and Mathlib Initiative certified the original statement and proof on 21 November. A shorter formalization was released on 25 November; its readable guide and standard-function statements are in the \emph{grh-lean} repository \cite{AlpogeGRH,GRHCertification}. Andrew Sutherland's MIT verification record reports independent checks of this shorter formalization using additional kernel implementations \cite{GRHIndependent}. We treat this as a theorem. This book did not rerun those certificates.
+
+The half-plane statement is particularly clean. For any Dirichlet character \(\chi\), including imprimitive characters,
+\[
+ L(s,\chi)\ne0\qquad(\operatorname{Re}s>1/2),
+\]
+with the pole \(s=1\) excluded for a principal character. The functional equation gives the usual critical-line formulation in \(0<\operatorname{Re}s<1\). For the zeta function, the negative even trivial zeros are separately excluded. These are the standard analytic functions in the certified statements; the theorem is not a statement about a newly defined surrogate function.
+
+The proof's organizing principle is an arithmetic comparison familiar in a simple form: a nonzero integer cannot have more prime divisibility than its absolute size permits. Here the object is a determinant of theta lifts, with several archimedean and nonarchimedean sizes. The product formula replaces the elementary inequality for an integer.
+
+\paragraph{A prime sum encoded in derivatives.}
+Fix a suitable even modulus \(q_0\), divisible by \(18480\), and a prime \(d\equiv q_0/2-1\pmod{q_0}\). Let \(\chi_d\) be the associated quadratic character. A smoothed remainder is
+\[
+ R_{q_0}(x)=
+ \sum_{\substack{n\le x\\n\equiv1\;(\mathrm{mod}\ q_0)}}
+ \Lambda(n)(1-\chi_d(n))
+          \left(\frac1n-\frac1x\right)
+ -\frac{\log x}{\varphi(q_0)}-c_{q_0}.
+\]
+The constant \(c_{q_0}\) is the corresponding logarithmic-derivative constant. Derivatives of theta functions on CM data acquire finite-place divisibility governed by these prime powers. Their complex sizes are controlled by periods. Choosing the normalization correctly is essential, since the period term must cancel the expected value of the prime sum.
+
+\paragraph{The parameters of the construction.}
+For each large integer \(x\), the construction uses a CM field
+\(E=\Q(\sqrt{-d},\zeta_{q_1})\), with an auxiliary cyclotomic modulus \(q_1\) divisible by \(q_0\). Put \(f=[E:\Q]/2\), the number of its complex infinite places, represented by one embedding from each conjugate pair. The distinguished set \(\Phi_a\) consists of the places with cyclotomic coordinate \(1\) modulo \(q_0\); a sparse selected set \(\Phi_b\) has coordinate \(-1\). The positive integer \(b\) is the weight on \(\Phi_b\), while \(a=xb\) is the order of differentiation at \(\Phi_a\). Write \(L=\log b\). The construction supplies
+\[
+ f=\varphi(q_0)|\Phi_a|,\qquad
+ |\Phi_a|\le L|\Phi_b|.
+\]
+These quantities depend on \(x\); in particular, \(fa\) is not a fixed error constant. Its cancellation below is essential. The definitions and scales are in the readable guide, Sections 2--3 \cite{AlpogeGRH}.
+
+\paragraph{Produce enough short integral vectors.}
+A chain of \(m\) theta lifts takes algebraic modular forms between definite unitary spaces. The first main estimate supplies integral source forms whose normalized images are short at every conjugate complex embedding and gives a bound for their finite denominators. A second-moment argument shows that translated images span almost all of the target: if its dimension is \(D\), one can select \(n\) independent images with
+\[
+ (1-4/b^2)D\le n\le D.
+\]
+This spanning statement is indispensable. One short vector would say little about the determinant of an entire lattice.
+
+\paragraph{Show that integral vectors cannot all be too short.}
+The second side of the comparison bounds the same determinant from below. Theta exchange identities reduce the chain to individual lifts. Congruence and Selmer estimates produce twists that control projections and denominators at each finite prime. Height estimates for ratios of the twisted determinants then let the product formula compare their finite integrality and their complex covolume. The guide separates these ingredients as the short-form, spanning and long-form theorems.
+
+Let \(A\ge0\) be the main expected size, let \(\Delta\) be the prime-sum remainder encoded by the construction, let \(V\) be the logarithm of the squared covolume, and let \(I\) be the finite index correction. Up to explicitly bounded errors, the two estimates read
+\[
+ DA\ \le\ V+2I
+ \ \le\ n(A-m\Delta)+\text{errors}.
+\]
+Since \(n\le D\), \(A\ge0\), and \(n\ge D/2\), the main term can be eliminated, giving
+\[
+m\Delta\le faL^5.
+\]
+The precise statement and its proof are \texttt{star\_inequality} in the source's main-inequality file \cite{AlpogeGRH}. The index occurs twice because the determinant is a squared covolume.
+
+\paragraph{Choose the scales and close the analytic argument.}
+First convert the total remainder \(\Delta\) into the prime remainder actually being estimated. The construction gives the identity
+\[
+ \Delta=a\bigl[|\Phi_b|\bigl(R_{q_0}(x)-R_{q_0}(x_1)\bigr)
+                  +|\Phi_a|R_1(x_1)\bigr],
+\]
+where \(R_1\) is the same normalized remainder with congruence modulus one. Divide by \(a|\Phi_b|\), apply \(m\Delta\le faL^5\), and use the two cardinality relations above. This yields
+\[
+ R_{q_0}(x)\le\frac{\varphi(q_0)L^6}{m}
+                   +|R_{q_0}(x_1)|+L|R_1(x_1)|.
+\]
+Thus the sixth logarithm comes from the ratio of the two sets of places. This is the source's \texttt{Data.primeRemainder\_le} in \emph{OneSidedBound} \cite{AlpogeGRH}.
+
+For \(0<\varepsilon<1/100\), the number of lifts and the other scales can be chosen with
+\[
+ \sqrt{x}\le m\le2\sqrt{x},\qquad L\le2x^\varepsilon,
+ \qquad \log x_1\ge x^{\varepsilon/12}.
+\]
+The prime number theorem makes each of the two tails at \(x_1\) at most \(x^{-2}\), for sufficiently large \(x\). Substitution gives
+\[
+ \begin{aligned}
+ R_{q_0}(x)&\le64\varphi(q_0)x^{-1/2+6\varepsilon}
+                       +x^{-2}+2x^{-2+\varepsilon}\\
+           &\le(64\varphi(q_0)+3)x^{-1/2+6\varepsilon}.
+ \end{aligned}
+\]
+The exponent is \(6\varepsilon-1/2\) because \(L^6/m\le(2x^\varepsilon)^6/\sqrt{x}\); neither \(f\) nor \(a\) remains in this estimate. The bound holds for all sufficiently large integers \(x\). The source bounds the difference between a real argument and its floor by \(26/x\), so the estimate extends to real arguments. Shrinking \(\varepsilon\) absorbs the fixed constants and yields
+\[
+ R_{q_0}(x)\le x^{-1/2+\eta}
+\]
+eventually, for every \(\eta>0\).
+
+This is a one-sided estimate. To turn it into nonvanishing, the analytic criterion examines the transform of the smoothed remainder. A hypothetical zero to the right of \(1/2\) contributes a pole with a prescribed residue. A suitable quadratic twist is chosen so that its own zero multiplicity does not cancel the pole. Landau's principle for an eventually nonnegative transform then contradicts the residue and convergence forced by the one-sided estimate. The final reduction induces an arbitrary character to modulus \(18480q\); the extra finite Euler factors are nonzero in the half-plane, so nonvanishing descends to the original character.
+
+For orientation, if a proposed zero had real part \(0.6\), one would choose a number \(\beta\) strictly between \(0.5\) and \(0.6\), and an exponent in the remainder bound corresponding to \(\beta-1\). The transform would be regular where that zero demands a pole. The construction of the twist and the residue sign are what make this intuitive contradiction rigorous; an arbitrary upper bound on an oscillating prime sum would not do so.
+
+The source reading for this account includes the complete readable guide, the standard-function statements, the main determinant inequality and the final one-sided reduction. It is not a claim that the many underlying Lean files were independently re-proved in prose here. The certified proof establishes the theorem; the explanation identifies the mathematical objects and the successive estimates that make it work.
+
+\subsection{What changes over totally real fields}\label{proof:totally-real-rh}
+
+Axiom Math's November preprint claims an extension to a totally real number field \(k\) \cite[Theorem 1.1 and Corollary 1.2]{AxiomTotallyReal}. If \(\chi\) is a Dirichlet character, then the finite Hecke \(L\)-function for \(\chi\circ N_{k/\Q}\), with its principal-character pole removed, is nonzero for \(\operatorname{Re}s>1/2\). In particular \(\zeta_k\) has no zero there. The paper further claims the corresponding result for finite-order Hecke characters with the same parity at every real place, and for Dedekind zeta functions of CM fields \cite[Theorems 1.3--1.4]{AxiomTotallyReal}. It does not assert arbitrary mixed-parity Hecke GRH or GRH for every number field.
+
+The standing differs from the certified Dirichlet theorem. The paper is unrefereed and reports a Lean deduction from three explicit imported mathematical assertions. Its main statement, central determinant comparison, odd and dyadic Selmer dependency, analytic closure and formalization boundary were read for this book. The full 73-page derivation of every local estimate was not independently audited here.
+
+The determinant strategy is the same, but its normalization and denominator bounds need new input. Choose a totally positive prime generator \(\delta\) so that
+\(F=k(\sqrt{-\delta})\) has the prescribed CM and dyadic behavior. Independence of its conjugate square classes makes the Galois action transitive on the relevant marked CM types. Thus an average over CM types computes the height of each marked direction used in the determinant. Without this transitivity, an average formula would not control an individually chosen derivative.
+
+The averaged Colmez formula evaluates those heights. At a cyclotomic stage \(E_j\), the relevant normalization has the form
+\[
+ \Omega_j=\frac{2\pi}{\operatorname{rd}(E_j)}
+ \exp\left(\gamma-\frac1{[k:\Q]}
+             \frac{L'_k(1,\eta)}{L_k(1,\eta)}\right),
+\]
+where \(\eta\) is the quadratic character of \(F/k\). The root discriminant, the factor \(2\pi\), and the use of primitive integral tangent directions are all part of the identity. Isogeny changes contribute a transported ideal and a polarization norm; their average cancels by the product formula. This is how the correct logarithmic-derivative constant reaches the prime sum.
+
+Algebraicity of theta derivatives follows from CM similitude equations. The comparison must distinguish coefficients under \(\sigma\) and \(c\sigma c\); they are not generally identical. Exterior-power Cauchy--Schwarz controls the mixed Gram determinant instead. To clear finite gains while retaining the averaged complex gain, the proof chooses a scalar in a fractional ideal of the maximal real subfield of the normal closure and uses Minkowski's theorem. Using too small a field would replace the required averages by minima and lose the estimate.
+
+The other major input bounds odd Selmer groups along the cyclotomic tower. Restriction turns the relevant cocycles into ray-class data. Away from \(2\), the strong Brumer--Stark theorem controls the \emph{contragredient dual} through a Fitting ideal, with the involution on the Stickelberger element retained. At \(2\), one cannot divide by two to form the usual minus idempotent. Integral minus-quotients and Brumer--Stark units supply a separate argument. These bounds control the denominators of the twists and projections; they do not themselves prove nonvanishing of \(L\)-functions.
+
+In the totally real construction the letters \(f,a,b,L\) have the same roles, with
+\(f=|\Phi_j|=[E_j:\Q]/2\) for \(E_j=k(\sqrt{-\delta},\zeta_{q_1(j)})\), \(a=xb\), and \(L=\log b\). Here \(\Phi_j\) chooses one embedding at each complex place. In the distinguished real row the selected sets satisfy
+\[
+ |\Phi_a|\le L|\Phi_b|,\qquad
+ f=\nu h_{q_0}|\Phi_a|,\qquad
+ \nu=[k:\Q],\quad h_{q_0}=[k(\zeta_{q_0}):k].
+\]
+These are the degree and sparsity identities of \cite[Table 1; \S5.2, equation (5.4)]{AxiomTotallyReal}. The three displayed comparison inequalities in the paper have the shape
+\[
+ C_\infty\le r(A-m\Delta+V),\qquad
+ 2I_{\mathrm{fin}}\le D_TU,\qquad
+ D_T(A-3V)\le C_\infty+2I_{\mathrm{fin}},
+\]
+where \(D_T\) is the target-space dimension, \((1-4/b^2)D_T\le r\le D_T\), \(U=faL^3\), \(V=faL^4\), and \(A\ge0\). Eliminating the determinant and index gives \(m\Delta\le7V+2U\le faL^5\); the last step uses \(7L^4+2L^3\le L^5\), valid for \(L\ge8\) and hence on the selected scales. The marked-height formula cancels the expected constant. Dividing the paper's prime-remainder identity (5.13) then leaves a main error \(\nu^2h_{q_0}L^6/m\), with tails at most \((1+\nu L)x^{-2}\) \cite[Propositions 5.4--5.5, pp.~63--64]{AxiomTotallyReal}.
+
+The actual scale choice here is explicit and differs from the earlier \(\varepsilon\)-dependent choice. Keep \(P=(\varsigma_0,q_0,\delta)\) fixed, where \(\varsigma_0\) is the distinguished real place of \(k\). With the prime \(d=N_{k/\Q}(\delta)\), put
+\[
+ c_P=\sqrt{100q_0d+2},\qquad
+ W=\exp\!\bigl(c_P\sqrt{\log x\log\log x}\bigr).
+\]
+The source takes \(x_1=\lfloor e^W\rfloor\), chooses \(b\) so that \(W^6\le L\le W^6+1\), and again has \(\sqrt{x}\le m\le2\sqrt{x}\) \cite[Lemma 5.1, pp.~49--50]{AxiomTotallyReal}. Consequently the main error is bounded by a constant depending on \(P\) times
+\[
+ x^{-1/2}\exp\!\bigl(36c_P\sqrt{\log x\log\log x}\bigr)
+       =x^{-1/2+o(1)}.
+\]
+This gives the asserted eventual bound with any exponent \(-1/2+\varepsilon\), after absorbing the tails and passing to real arguments.
+
+The analytic closure again needs a suitable quadratic parameter after a hypothetical zero is chosen. A zero-density estimate makes the bad parameters sparse, and narrow ray-class prime distribution supplies a permissible \(\delta\). The transform's residue then contradicts Landau's theorem. The remote truncation uses the independently established \(31/32\) zero-free input cited by the paper; it does not assume the desired \(1/2\) bound in order to prove itself.
+
+The three imported assertions in the formal development are the averaged Colmez formula \cite[Theorem 1.1]{YuanZhangColmez}, with its published correction \cite{YuanZhangColmezErratum}; the Dasgupta--Kakde strong Brumer--Stark statement \cite[Theorem 1.3]{DasguptaKakdeBS}; and the Dasgupta--Kakde--Silliman--Wang Brumer--Stark units theorem \cite[Theorem 1.1]{DKSW2023}. The last cited version is a preprint. The paper's dyadic prose uses a Fitting formulation, while the actual formal adapter imports the units theorem and derives the needed annihilation. Our source check inspected these declarations and their primary statements, including the dual, smoothing conditions and inverse prime translation. It did not rebuild the Lean project or certify the entire adapter. The status attached to this result reflects that boundary.
+
+\subsection{Which theorem does a class-number computation need?}
+
+For an abelian extension \(F/\Q\), its Dedekind zeta function factors into Dirichlet \(L\)-functions. The certified Dirichlet theorem therefore suffices for its critical-line assertion. This already covers a real cyclotomic field such as \(\Q(\zeta_m+\zeta_m^{-1})\).
+
+A class-number proof can nevertheless require more. The analytic bound used in the shadow calculations of Section~\ref{sec:finite-quotients} passes to a Hilbert class field. Even if the starting field is abelian over \(\Q\), that class field need not be abelian over \(\Q\). If its relevant extension is totally real, the broader totally real claim supplies the required Dedekind input; Dirichlet factorization alone does not. This is the reason for retaining the distinction when stating the computed ranges and their dependencies.
+
+Nor does Dirichlet GRH identify the absolute Galois group with a Grothendieck--Teichm\"uller group, settle every section conjecture, or supply all missing algebraic cycles. Its contribution here is exact analytic control in the arithmetic constructions that invoke it. The programme links these subjects through specific theorems and constructions, not by making their remaining conjectures interchangeable.

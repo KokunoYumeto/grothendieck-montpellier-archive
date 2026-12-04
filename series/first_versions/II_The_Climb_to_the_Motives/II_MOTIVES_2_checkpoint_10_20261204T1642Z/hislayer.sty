@@ -1,0 +1,31 @@
+% hislayer.sty: the removable layer of Alexander Grothendieck's own text, for the series
+% "The algebraic geometry of Alexander Grothendieck and its development" (3 Dec 2026).
+% Hexagon build (layer off, the default): \hispassage{<id>} prints nothing, and the folder his/ is not part of the posted source.
+% GitHub build (layer on): \PassOptionsToPackage{on}{hislayer} before \documentclass (POST_WITH_HIS_TEXT.tex does this), and
+% \hispassage{<id>} inputs his/<id>.tex, written by fill_his.py from HIS_PASSAGES.tsv and the text of record.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{hislayer}[2026/12/03 removable layer of the author's own text]
+\newif\ifhislayer
+\hislayerfalse
+\DeclareOption{on}{\hislayertrue}
+\ProcessOptions\relax
+\ifhislayer
+  \RequirePackage{archive}
+\fi
+% A projection-only compatibility setting may be registered for one excerpt.
+% It is evaluated inside that excerpt's group; the source bytes are unchanged.
+\newcommand{\hispassagesetup}[2]{%
+  \expandafter\gdef\csname HIS@setup@#1\endcsname{#2}}
+\newcommand{\hispassage}[1]{%
+  \ifhislayer
+    \begingroup
+    \ifcsname HIS@setup@#1\endcsname\csname HIS@setup@#1\endcsname\fi
+    \IfFileExists{his/#1.tex}{\input{his/#1.tex}}{\PackageWarning{hislayer}{his/#1.tex not found}}%
+    \endgroup
+  \fi}
+\newenvironment{hisblock}[1]
+  {\par\medskip\Needspace{12\baselineskip}\noindent{\small\itshape #1}\par\nopagebreak\begin{quote}\small}
+  {\end{quote}\medskip}
+\newenvironment{hisfrench}{\par\noindent\ignorespaces}{\par}
+\newenvironment{hisenglish}{\par\smallskip\noindent\ignorespaces}{\par}
+\endinput

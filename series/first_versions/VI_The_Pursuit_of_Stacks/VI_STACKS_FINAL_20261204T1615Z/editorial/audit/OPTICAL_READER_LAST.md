@@ -1,0 +1,11 @@
+# Companion reader proof, second half
+
+I inspected physical pages 163–326 inclusive, 164 pages, of the final POST_WITH_HIS_TEXT.pdf. Their printed folios are 141–304. SHA-256 of this 326-page PDF is a7e664b7542be937a44ac2bc545cd344e072bcd9a97652cb68c44ac7b4173c2c. The concordance of this proof with the chapter text uses POST.tex SHA-256 76eb660d648c4d2baa86b2c0f4d3f8327c345c29ab49d4e8cc0eca99f3d02e9c.
+
+I inspected the complete preceding proof through nineteen consecutive nine-page (or final partial) contact sheets, beginning at physical 163. I enlarged physical 200, 251 and 309 to inspect a diagram, the folio and handwritten annotations. After the next typesetting I checked the changed sheets across 163–171 and 181–189. Comparing the resulting rasters with the final official proof left 132 identical images in the assigned range. I viewed the other 32 final page images in six newly assembled contact sheets, including each of the following physical pages:
+
+173, 176, 178, 181, 184, 189, 190, 192, 198, 199, 215, 216, 244, 245, 250, 251, 265, 267, 279, 288, 304, 305, 309, 311, 312, 320, 321, 322, 323, 324, 325, 326.
+
+The paired formula boxes on 189 and the comparison diagram on 190 fit their columns. The two depictions of barycentric subdivision on 199–200 are distinguishable, and the continuation onto 200 keeps its folio and margins. The bilingual passages across 215–216, 244–245, 250–251 and 304–305 continue in the correct order. The quotation rules and labels on 265, 267, 279, 288 and 309 are distinct from the main argument. The sparse page 309 contains separate margin notes and leads into the next chapter.
+
+I reported the duplicate “Chapter 7” above the bibliography in the earlier proof. I checked physical 320 enlarged in the final PDF: the standalone “Bibliography” heading begins above the first entry and the added categorical-models census appears in the same column. The bibliography continues through physical 326. Its last folio is visible with several entries above it. The previous one-entry spill onto physical 327 disappeared in recomposition. The page geometry check reported no clipped elements and no unresolved “??” pairs in these 164 pages. I found no further visual correction in the assigned final range.

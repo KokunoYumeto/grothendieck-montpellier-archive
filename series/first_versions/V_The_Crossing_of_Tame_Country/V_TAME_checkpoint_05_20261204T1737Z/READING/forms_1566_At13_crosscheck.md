@@ -1,0 +1,7 @@
+# Personal primary cross-check for the workshop subdivision comparison
+
+4 December 2026; forms reader. All five supplied French pages 156-6/082–086 and their supplied English counterparts were read completely in two bounded batches before finalizing W14. This is supplementary reading; it does not replace the root-owned full cote ledger.
+
+082 proposes replacing an external disjunction witness by a refining witness. 083–084 reduce to an elementary target using the restriction lemma and the older locus axioms. The displayed At13 on084 explicitly requires a locus under the target disjoint from the smaller refinement. 085 proves the support/locus/maximality equivalence; its displayed unprimed F in the contrapositive is resolved by the surrounding F-prime argument. 086 defines subdivision, explicitly retains its support-based definition without At13 in the margin, and proves transitivity and restriction stability. The margin is particularly important: the comparison does not imply that the author was unaware of the extra hypothesis.
+
+The four-object countermodel has external witness Q against {P} below X, but neither P nor R under X is disjoint from P. It therefore fails precisely the earlier At13, while satisfying the later common-Boolean conditions. The source formulas match the recovered SA21 witness proposition used in W14. Root independently verified the same countermodel and its required source axioms in audit/1569_subdivision_independent_root.md.

@@ -1,0 +1,754 @@
+\section{Distribution functions and decreasing rearrangements}
+\label{sec:rearrangements}
+
+A function has a location and a size.  Integration is often sensitive only to
+the second: moving the values of a function without changing how much measure
+they occupy preserves every integral formed from those values.  The opening
+measure-theoretic pages of cote~1 turn this observation into a method.  They
+first record the distribution of values, then put the largest values first,
+and finally integrate this ordered list.  The resulting quantities will become
+singular-value sums, symmetric norms and determinants when functions are
+replaced by operators.  This section constructs that first step carefully.
+Atoms, zero values and infinite ambient measure each matter; overlooking any
+one of them changes some of the formulas.
+
+The manuscript source is cote~1, scans~007--011, with the weighted comparison
+in scan~017.\footnote{The page-by-page edition and its English translation are
+available in the Montpellier archive project,
+\url{https://github.com/KokunoYumeto/grothendieck-montpellier-archive}.
+The references to cote and scan identify the source pages independently of
+the exposition here.}  Its published development is
+\citet[\S1, pp.~127--129]{Grothendieck1956Rearrangements}.  Some statements in
+the working pages are stronger than the valid results: the pointwise sum and
+product bounds need different arguments, and the proposed equivalence of two
+integrability conditions fails.  We give the corrected statements and compute
+the failures explicitly.  The published exposition already corrects the
+integrability assertion.  For the conventions that also survive in the
+operator setting, the relevant later source is
+\citet[\S2 and \S4]{FackKosaki1986}.
+
+\subsection{Which distribution is being remembered?}
+
+Let $(X,m)$ be a $\sigma$-finite measure space, and regard measurable functions
+as equal when they agree almost everywhere.  Functions in this section are
+finite almost everywhere.  For a complex-valued function $f$, its distribution
+away from zero is the measure
+\[
+ \nu_f(B)=m\{x:f(x)\in B\},\qquad B\subset\mathbb C\setminus\{0\}
+ \quad\hbox{Borel}.
+\]
+It is locally finite precisely when
+\[
+ m\{a\leq |f|\leq b\}<\infty\qquad(0<a<b<\infty).
+\]
+Equivalently, a continuous test function $h$ with compact support away from
+zero satisfies
+\[
+ \int_{\mathbb C\setminus\{0\}}h(z)\,d\nu_f(z)
+ =\int_X h(f(x))\,dm(x),
+\]
+where $h(0)$ is set equal to zero.  The exclusion of zero is useful when $X$
+has infinite measure: a function may vanish on an infinite set while all its
+nonzero values occupy finite amounts of measure.
+
+\hispassage{camp-spectral-measure}
+
+This distribution retains complex arguments.  On a space of measure one, the
+constant functions $1$ and $-1$ have distributions $\delta_1$ and
+$\delta_{-1}$.  Their distributions of absolute values are nevertheless the
+same.  Rearrangement will describe that latter information.  It can therefore
+recover $L^p$ sizes, but cannot by itself recover the integral of a complex
+function.  This distinction will reappear when singular values and eigenvalues
+are compared.
+
+Local finiteness away from zero is weaker than the condition needed for a
+finite, decreasing size function that tends to zero.  For example, take
+$X=(0,\infty)$ with Lebesgue measure and $f(x)=x$.  Every annulus
+$a\leq f\leq b$ has finite measure, but $m\{f>a\}=\infty$ for every $a>0$.
+No finite initial segment of the decreasing ordering can contain these
+infinitely many values above $a$.  We therefore impose, until explicitly
+stated otherwise, the \emph{finite-tail condition}
+\begin{equation}
+ m\{|f|>a\}<\infty\qquad\hbox{for every }a>0.
+ \label{eq:rearr-finite-tail}
+\end{equation}
+Replacing $>$ by $\geq$ in this condition makes no difference, since
+$\{|f|\geq a\}\subset\{|f|>a/2\}$.  A function supported on a set of finite
+measure satisfies the condition even when it is unbounded; this does not
+imply that it is integrable.
+
+\subsection{A generalized inverse, with its endpoint convention}
+
+\begin{definition}[Distribution and decreasing rearrangement]
+For $a\geq0$, put
+\[
+ d_f(a)=m\{|f|>a\}.
+\]
+The decreasing rearrangement is the function on $(0,\infty)$ defined by
+\begin{equation}
+ f^*(t)=\inf\{a\geq0:d_f(a)\leq t\}.
+ \label{eq:rearr-quantile}
+\end{equation}
+The value of an infimum over the empty set is $+\infty$.  Under
+\eqref{eq:rearr-finite-tail} the values in
+\eqref{eq:rearr-quantile} are finite for $t>0$.
+\end{definition}
+
+The strict inequality in the definition of $d_f$, and the non-strict one in
+\eqref{eq:rearr-quantile}, fix a right-continuous representative.  It is
+nonincreasing, tends to zero as $t\to\infty$, and satisfies the exact
+equimeasurability identity
+\begin{equation}
+ \bigl|\{t>0:f^*(t)>a\}\bigr|=d_f(a)\qquad(a\geq0).
+ \label{eq:rearr-equimeasurable}
+\end{equation}
+Here $|\cdot|$ denotes Lebesgue measure.  To see the inverse relation, note
+that $f^*(t)>a$ is equivalent to $d_f(a)>t$.  Right continuity of $d_f$ supplies
+the implication that could fail for an arbitrary decreasing function with
+unspecified endpoint values.  Its finite positive-level tails decrease to the
+empty set as $a\to\infty$, because $f$ is finite almost everywhere; this makes
+$f^*(t)$ finite.  Conversely, the finiteness of $d_f(a)$ at every positive $a$
+forces $f^*(t)$ below $a$ for all sufficiently large $t$.
+
+At an atom of the value distribution, inversion gives inequalities, rather
+than an equation.  If $c=f^*(t)>0$, then
+\begin{equation}
+ m\{|f|>c\}\leq t\leq m\{|f|\geq c\}.
+ \label{eq:rearr-atom-bracket}
+\end{equation}
+The possible interval between these two quantities is exactly the mass of the
+level set $|f|=c$.  A formula identifying $t$ with a single tail mass loses
+this entire interval.  These are the scalar versions of
+\citet[Proposition~2.2 and Lemma~2.5(i), pp.~274--276]{FackKosaki1986}.
+
+\begin{example}[Two atoms]
+\label{ex:rearr-two-atoms}
+Give one point mass $2$ and a second point mass $1$, and let $f$ take the
+values $3$ and $1$, respectively.  Direct counting gives
+\[
+ d_f(a)=
+ \begin{cases}
+ 3,&0\leq a<1,\\
+ 2,&1\leq a<3,\\
+ 0,&3\leq a,
+ \end{cases}
+ \qquad
+ f^*(t)=
+ \begin{cases}
+ 3,&0<t<2,\\
+ 1,&2\leq t<3,\\
+ 0,&3\leq t.
+ \end{cases}
+\]
+In particular, $f^*(2)=1$, while its left limit at $2$ is $3$.  The original
+space has two indivisible points; its rearrangement has two intervals whose
+lengths record their masses.  For every $0<p<\infty$,
+\[
+ \int_X |f|^p\,dm=2\cdot3^p+1
+ =\int_0^\infty f^*(t)^p\,dt,
+ \qquad \|f\|_\infty=3.
+\]
+Thus fractional values of $t$ in the new interval are meaningful even though
+the original points cannot be split into measurable subsets.
+\end{example}
+
+The inverse has a second interpretation: discard a set of controlled measure
+and minimize what remains.  With the same right-continuous convention,
+\begin{equation}
+ f^*(t)=\inf_{m(E)\leq t}\|f\,1_{X\setminus E}\|_\infty.
+ \label{eq:rearr-minimax}
+\end{equation}
+Indeed, outside $\{|f|>c\}$ the function is bounded by $c$, whereas any
+exceptional set leaving an essential bound $c$ must contain $\{|f|>c\}$ up
+to a null set.  Taking thresholds approaching the infimum proves the formula.
+If the constraint is changed to $m(E)<t$, the answer becomes $f^*(t-)$.
+In Example~\ref{ex:rearr-two-atoms}, the atom of mass $2$ can be discarded at
+$t=2$ under the first constraint and cannot under the second.  The distinction
+is visible in the manuscript's two competing endpoint conventions.
+
+\hispassage{camp-rearrangement-quantile}
+
+Equimeasurability gives more than the power integrals in the example.  For
+every nonnegative Borel function $\Phi$ on $[0,\infty)$ with $\Phi(0)=0$,
+\begin{equation}
+ \int_X\Phi(|f|)\,dm
+ =\int_0^\infty\Phi(f^*(t))\,dt,
+ \label{eq:rearr-integration}
+\end{equation}
+with $+\infty$ allowed on both sides.  Indicators of intervals away from zero
+give the identity first; approximation by simple functions gives the general
+case.  The condition at zero prevents the extra zero interval, or an infinite
+zero set, from contributing a spurious mass.  If $\Phi$ is also continuous
+and nondecreasing, then
+\[
+ (\Phi(|f|))^*=\Phi(f^*).
+\]
+In particular this holds for $\Phi(u)=u^p$ with $p>0$.  For a nonnegative $f$
+on a space of finite measure $M$, translation gives
+$(f+c)^*(t)=f^*(t)+c$ only on $0<t<M$, when $c\geq0$; after $M$ both
+rearrangements are extended by zero.  This domain restriction is necessary.
+The integral identities and their functional-calculus form are developed in
+\citet[Proposition~2.7, Corollary~2.8 and Remark~3.3,
+pp.~277--280]{FackKosaki1986}.
+
+\subsection{The largest amount that a prescribed mass can carry}
+
+Pointwise values of $f^*$ record a cutoff.  Integrating them records the total
+size of the largest part of a function.  Define
+\begin{equation}
+ F_f(t)=\int_0^t f^*(s)\,ds,\qquad t\geq0.
+ \label{eq:rearr-integrated}
+\end{equation}
+When $f^*$ is integrable near zero, $F_f$ is finite, continuous,
+nondecreasing and concave.  Its slopes decrease because $f^*$ does.  Under
+the finite-tail condition, integrability near zero is equivalent to
+$\int_{\{|f|>1\}}|f|\,dm<\infty$.  The part of $f^*$ below any fixed finite
+height is harmless on a finite interval, so only this upper tail is at issue.
+An unbounded function on a probability space can fail this condition.
+
+For $t>0$, there is a useful variational description that works equally well
+with or without atoms:
+\begin{equation}
+ \begin{split}
+ F_f(t)
+ &=\inf_{a\geq0}\left(at+\int_X(|f|-a)_+\,dm\right)\\
+ &=\sup\left\{\int_X |f|w\,dm:
+             0\leq w\leq1,\ \int_Xw\,dm\leq t\right\}.
+ \end{split}
+ \label{eq:rearr-variational}
+\end{equation}
+These are classical threshold formulas; compare
+\citet[\S1, formula~(2~bis), p.~128]{Grothendieck1956Rearrangements} and the
+operator version in \citet[Theorem~4.4, pp.~289--290]{FackKosaki1986}.
+For their mechanism, fix a height $a$.  The pointwise bound
+$|f|w\leq aw+(|f|-a)_+$ gives the upper estimate.  To attain it, use weight
+one above the cutoff and zero below it, with a fractional constant weight on
+the cutoff level if that level has too much mass.  Formula
+\eqref{eq:rearr-atom-bracket} tells exactly which fraction is needed.  If the
+positive support has mass below $t$, use weight one on that support.  Limits
+of cutoffs cover the remaining endpoint cases.
+
+On a nonatomic space the fractional weight can be replaced by a subset of
+the level set, and the supremum is
+$\sup_{m(E)\leq t}\int_E|f|\,dm$.  That set formula is false on general
+atomic spaces.  One point of mass $1$, carrying the value $1$, has
+$F_f(1/2)=1/2$, but the only measurable subset of mass at most $1/2$ is empty.
+The unqualified set formula printed in Expos\'e~113 therefore needs the
+nonatomic hypothesis.  The weight formula needs no such amendment.
+
+For the two atoms of Example~\ref{ex:rearr-two-atoms}, the entire profile is
+\[
+ F_f(t)=
+ \begin{cases}
+ 3t,&0\leq t\leq2,\\
+ t+4,&2\leq t\leq3,\\
+ 7,&t\geq3.
+ \end{cases}
+\]
+At $t=1$, put weight $1/2$ on the first atom and zero on the second; the
+weighted mass is $1$ and the weighted integral is $3$.  At $t=5/2$, put
+weight one on the first atom and $1/2$ on the second; the integral is
+$6+1/2=13/2$.  The first expression in
+\eqref{eq:rearr-variational} gives the same value at cutoff $a=1$:
+$a t+\int(f-a)_+=5/2+4=13/2$.
+
+This description also identifies the quantity with an interpolation
+construction.  If $f\in L^1(X)+L^\infty(X)$, define
+\[
+ K(t,f;L^1,L^\infty)
+ =\inf_{f=u+v}\bigl(\|u\|_1+t\|v\|_\infty\bigr).
+\]
+Then $K(t,f;L^1,L^\infty)=F_f(t)$.  The weighted supremum gives the lower
+bound for every decomposition.  Truncating $|f|$ at height $a$ gives the
+opposite bound: take the bounded part with magnitude $\min(|f|,a)$ and the
+integrable excess with magnitude $(|f|-a)_+$, keeping the phase of $f$.
+The infimum over $a$ is precisely
+\eqref{eq:rearr-variational}.  This interpretation explains why the same
+profile is suited both to convexity and to interpolation.
+
+\subsection{What addition and multiplication actually preserve}
+
+Ordering is monotone: $|f|\leq|g|$ implies $f^*\leq g^*$.  Scalar
+multiplication also commutes with rearrangement.  Addition and multiplication
+need a different statement, because the places where two functions are large
+need not coincide.
+
+\begin{proposition}[The two-parameter bounds]
+\label{prop:rearr-sum-product}
+For measurable $f,g$ on the same space satisfying
+\eqref{eq:rearr-finite-tail}, and for $s,t>0$,
+\begin{align}
+ (f+g)^*(s+t)&\leq f^*(s)+g^*(t),
+ \label{eq:rearr-sum}\\
+ (fg)^*(s+t)&\leq f^*(s)g^*(t).
+ \label{eq:rearr-product}
+\end{align}
+\end{proposition}
+
+The proof uses the meaning of the cutoff.  Discard an exceptional set of
+measure at most $s$ for $f$ and another of measure at most $t$ for $g$.
+Outside their union the sum and product have the asserted bounds.  Thresholds
+arbitrarily above $f^*(s)$ and $g^*(t)$ suffice, so no attainment assumption
+is needed.  The union has measure at most $s+t$, which is the reason for the
+argument on the left.  These are the commutative cases of
+\citet[Lemma~2.5(v) and (vii), pp.~276--277]{FackKosaki1986}.
+
+\begin{example}[Opposite locations of the large values]
+\label{ex:rearr-sum-product-failure}
+On $(0,1)$ let $A=(0,1/2)$ and set
+\[
+ f=1+1_A,\qquad g=1+1_{A^c}.
+\]
+Both rearrangements equal $2$ on $(0,1/2)$ and $1$ on $[1/2,1)$.
+But $f+g=3$ and $fg=2$ everywhere.  At $t=3/4$ this gives
+\[
+ (f+g)^*(t)=3>1+1=f^*(t)+g^*(t),
+ \qquad
+ (fg)^*(t)=2>1\cdot1=f^*(t)g^*(t).
+\]
+Thus the equal-argument versions recorded in scan~008 cannot hold.  In
+\eqref{eq:rearr-sum}--\eqref{eq:rearr-product}, choosing $s=t=3/8$ instead
+gives the valid estimates $3\leq4$ and $2\leq4$.  Those bounds allow the
+large-value sets to occupy different portions of the space.
+\end{example}
+
+Integration recovers a strong same-argument statement for addition:
+\begin{equation}
+ F_{f+g}(t)\leq F_f(t)+F_g(t).
+ \label{eq:rearr-integrated-sum}
+\end{equation}
+For each admissible weight $w$ in
+\eqref{eq:rearr-variational}, integrate
+$|f+g|w\leq|f|w+|g|w$, bound the two terms separately, and take the
+supremum.  This argument does not attempt to integrate a false pointwise
+bound.  The corresponding multiplicative profile uses logarithms; we return
+to it below.
+
+\subsection{Pairing two functions, including signs and integrability}
+
+For nonnegative measurable functions, the Hardy--Littlewood comparison is
+\begin{equation}
+ \int_X fg\,dm\leq\int_0^\infty f^*(t)g^*(t)\,dt.
+ \label{eq:rearr-hardy-littlewood}
+\end{equation}
+Both sides are permitted to be infinite.  The proof makes clear why putting
+large values together maximizes this pairing.  Express $f$ and $g$ through
+their level sets and apply Tonelli's theorem.  The integrand in the resulting
+double integral is
+$m(\{f>a\}\cap\{g>b\})$, which is at most
+$\min(d_f(a),d_g(b))$.  For the rearranged functions, those two level sets
+are initial intervals, and their intersection has exactly that smaller
+length.  This gives the inequality.  In particular,
+$\int f^*g^*<\infty$ is a sufficient condition for $fg\in L^1$.
+
+It is not a necessary condition.  On $(0,1)$, put
+\[
+ f(x)=x^{-1/2}1_{(0,1/2)}(x),\qquad
+ g(x)=(x-1/2)^{-1/2}1_{(1/2,1)}(x).
+\]
+Their supports are disjoint, so $fg=0$ almost everywhere.  Each decreasing
+rearrangement is $t^{-1/2}$ on $(0,1/2)$ and zero thereafter.  Consequently
+\[
+ \int_0^1 fg\,dx=0,
+ \qquad
+ \int_0^1 f^*(t)g^*(t)\,dt
+ =\int_0^{1/2}\frac{dt}{t}=\infty.
+\]
+The draft's proposed equivalence in scan~011 is refuted by this computation.
+The published Proposition~2 states the sufficient condition instead
+\citep[p.~129]{Grothendieck1956Rearrangements}.
+
+The same manuscript also rearranges real values with their signs.  This is a
+different operation from taking $f^*$.  If $m(X)=M<\infty$ and $f$ is real,
+define, for $0<t<M$,
+\[
+ f^{\downarrow}(t)
+ =\inf\{a\in\mathbb R:m\{f>a\}\leq t\}.
+\]
+It puts positive values first, then zero values, then negative values in
+decreasing order.  For example, if $f=1$ on one half of a probability space
+and $f=-2$ on the other, then $f^{\downarrow}$ is $1$ followed by $-2$,
+whereas $f^*$ is $2$ followed by $1$.  The ambient mass must be specified:
+the nonzero-value distribution alone cannot distinguish a function equal to
+$-1$ on a space of mass one from the same function extended by zero to a
+space of mass two.  Their signed decreasing rearrangements differ.
+
+For real $f,g$ on a finite measure space, a convenient precise form of the
+signed inequality is
+\begin{equation}
+ \int_X fg\,dm\leq\int_0^M
+       f^{\downarrow}(t)g^{\downarrow}(t)\,dt,
+ \qquad\hbox{provided }\int_0^M f^*(t)g^*(t)\,dt<\infty.
+ \label{eq:rearr-signed}
+\end{equation}
+The condition makes both displayed products integrable.  For bounded real
+functions, add constants to make them nonnegative and apply
+\eqref{eq:rearr-hardy-littlewood}; the extra linear and constant integrals
+cancel by equimeasurability.  Truncation then gives
+\eqref{eq:rearr-signed}.  The absolute-value rearrangements in its hypothesis
+provide the domination needed for this passage.  Thus the signed and unsigned
+constructions fit together, but they should not share a symbol without an
+explicit convention.
+
+\subsection{Logarithmic size and a commutative determinant}
+
+The additive profile $F_f$ sums large values.  Multiplicative size is obtained
+by summing their logarithms.  Assume
+\begin{equation}
+ \int_X\log^+|f|\,dm<\infty,
+ \qquad \log^+u=\max(\log u,0).
+ \label{eq:rearr-log-assumption}
+\end{equation}
+Set $\log0=-\infty$, and define
+\begin{equation}
+ L_f(t)=\int_0^t\log f^*(s)\,ds,
+ \qquad D_f(t)=\exp L_f(t),\qquad \exp(-\infty)=0.
+ \label{eq:rearr-log-profile}
+\end{equation}
+The positive part of the logarithmic integral is finite; its negative part
+may be infinite.  These conventions therefore define $L_f$ unambiguously in
+$[-\infty,\infty)$.
+
+The hypothesis is substantially weaker at large values than integrability
+of $f$.  Take $f(x)=x^{-2}$ on $(0,1)$.  Then
+\[
+ \int_0^1 f(x)\,dx=\infty,
+ \qquad
+ \int_0^1\log f(x)\,dx
+ =-2\int_0^1\log x\,dx=2.
+\]
+For $0<t\leq1$ one has
+\[
+ L_f(t)=2t(1-\log t),\qquad
+ D_f(t)=\exp\bigl(2t(1-\log t)\bigr).
+\]
+Even adding one does not restore an equivalence with ordinary integrability:
+\[
+ \begin{split}
+ \int_0^1\log(1+x^{-2})\,dx
+ &=\int_0^1\log(1+x^2)\,dx-2\int_0^1\log x\,dx\\
+ &=\left[x\log(1+x^2)-2x+2\arctan x\right]_0^1+2\\
+ &=\log2+\frac{\pi}{2}<\infty.
+ \end{split}
+\]
+The parenthetical implication from logarithmic integrability to ordinary
+integrability in scan~009, and the necessity assertion concerning
+$\log(1+f)$ in scan~010, are therefore false.  The valid sufficient
+implication follows from $\log^+u\leq u$.
+
+Where finite, $L_f$ is concave, because $\log f^*$ is nonincreasing.
+Accordingly $D_f$ is \emph{log-concave}.  It need not be concave.  A constant
+value $c>1$ on an interval of measure $M$ gives
+$D_f(t)=c^t$ for $0\leq t\leq M$, which is strictly convex.  Continuity also
+requires an endpoint qualification.  If $f=1_{(0,1)}$ on $(0,\infty)$, then
+\[
+ D_f(t)=
+ \begin{cases}
+ 1,&0<t\leq1,\\
+ 0,&t>1.
+ \end{cases}
+\]
+The value of $f^*$ at the single endpoint $1$ is zero, but that one point
+does not affect the integral up to $1$.  Once $t>1$, an interval of zeros
+does affect it, and the logarithmic integral is $-\infty$.  More generally,
+$L_f$ is finite and continuous on
+$0<t<m\{|f|>0\}$ under \eqref{eq:rearr-log-assumption}; at a finite support
+endpoint its value is the possibly infinite improper limit from the left.
+It equals $-\infty$ strictly beyond that endpoint.  This specifies exactly
+what survives from the draft's proposed continuity assertion.
+
+The logarithmic counterpart of
+\eqref{eq:rearr-integrated-sum} is valid:
+\begin{equation}
+ L_{fg}(t)\leq L_f(t)+L_g(t),
+ \qquad D_{fg}(t)\leq D_f(t)D_g(t),
+ \label{eq:rearr-log-submajorization}
+\end{equation}
+when $f,g$ satisfy \eqref{eq:rearr-log-assumption}.  Unlike the false
+equal-argument pointwise product bound, this statement compares the best
+\emph{total logarithmic size} on a prescribed mass.  For $0<t\leq m(X)$
+the threshold principle, now for possibly negative logarithms, reads
+\[
+ L_f(t)=\sup\left\{\int_X w\log|f|\,dm:
+                   0\leq w\leq1,\ \int_Xw\,dm=t\right\}.
+\]
+Exact mass is essential here: allowing mass less than $t$ could omit all
+negative values.  Fill the mass using the highest logarithms, and, if
+necessary, a fraction of their cutoff level.  Truncation from below handles
+$-\infty$ values.  For any such weight, add
+$\log|f|$ and $\log|g|$ and bound each weighted integral by its own
+supremum.  Their positive parts are integrable, so this addition has no
+undefined $+\infty-\infty$.  Taking the supremum proves
+\eqref{eq:rearr-log-submajorization}; beyond a finite $m(X)$ it holds
+trivially with zero profiles.  The operator extension of this logarithmic
+comparison requires the later Weyl inequalities
+\citep[Theorem~4.2, pp.~286--288]{FackKosaki1986}.
+
+On a space of finite measure $M$, the full logarithmic size is
+\begin{equation}
+ \mathcal D(f)=\exp\left(\int_X\log|f|\,dm\right)=D_f(M).
+ \label{eq:rearr-commutative-det}
+\end{equation}
+It is a number in $[0,\infty)$ under
+\eqref{eq:rearr-log-assumption}.  With the same hypothesis on $f$ and $g$,
+\[
+ \mathcal D(fg)=\mathcal D(f)\mathcal D(g),\qquad
+ \mathcal D(1)=1.
+\]
+This includes zero determinants: a negative logarithmic integral may be
+infinite, but it cannot be cancelled by an infinite positive integral under
+the stated hypothesis.  As a concrete calculation, let $f=1/2$ on half of a
+probability space and $1$ on the other half, and put $g=1/f$.  Then
+\[
+ \mathcal D(f)=2^{-1/2},\qquad
+ \mathcal D(g)=2^{1/2},\qquad
+ \mathcal D(fg)=1.
+\]
+For the preceding unbounded example, $\mathcal D(x^{-2})=e^2$ and
+$\mathcal D(1+x^{-2})=2e^{\pi/2}$, despite the infinite ordinary integral.
+
+There is a further distinction when $m(X)=\infty$.  For $f\geq0$ satisfying
+\eqref{eq:rearr-finite-tail}, the generalized inverse for $1+f$ still makes
+sense, and equals $1+f^*(t)$ at finite $t$.  It tends to $1$, so it is outside
+the vanishing-at-infinity class with which we began.  The integral of
+$\log(1+f)$ may still define a determinant.  Replacing a direct logarithmic
+integral by an integral of a decreasing profile in an infinite background
+must, however, be justified for the class of perturbations in question.
+Section~\ref{sec:determinants} examines precisely that issue and its
+noncommutative correction.  The elementary finite-measure multiplicativity
+above is the starting model, not a proof of that extension.
+
+\subsection{From a profile to weighted comparisons}
+
+Scan~017 asks how a whole family of size measurements can be controlled by
+one comparison.  For nonnegative functions with finite integrated profiles,
+write
+\[
+ f\prec\!\prec g\quad\hbox{when}\quad
+ F_f(t)\leq F_g(t)\quad\hbox{for every }t>0.
+\]
+This is submajorization.  It means that every initial amount of the ordered
+mass of $f$ carries no more total size than the corresponding amount for
+$g$.  It implies comparison against every nonnegative decreasing weight.
+For example, on $(0,M)$ a decreasing step weight can be written
+\[
+ w(s)=c+\sum_{j=1}^r a_j1_{(0,t_j)}(s),\qquad c,a_j\geq0.
+\]
+Consequently
+\[
+ \int_0^M f^*(s)w(s)\,ds
+ =cF_f(M)+\sum_{j=1}^r a_jF_f(t_j)
+ \leq cF_g(M)+\sum_{j=1}^r a_jF_g(t_j).
+\]
+Positive approximation gives the general decreasing-weight statement whenever
+the integrals are defined.  This is the integration-by-parts idea behind the
+manuscript calculation, without a hidden boundary-term assumption; see
+\citet[Proposition~4, pp.~131--132]{Grothendieck1956Rearrangements}.
+If $F_f(M)=F_g(M)$, the constant term $cF_f(M)$ equals $cF_g(M)$ even when
+$c<0$.  The same proof therefore works for every bounded real decreasing
+step weight.  Truncation then allows arbitrary real decreasing
+$w\in L^1(0,M)$ when $f,g$ are bounded.  Equal total mass is exactly what
+removes the sign restriction on the weight.
+
+Scan~017 also has a functional consequence.  Following scans~012--013,
+a \emph{P\'olya functional} on real $L^\infty(0,M)$,
+with Lebesgue measure and $M<\infty$, is a finite real-valued convex
+functional $P$ that has the same value on functions with the same signed
+value distribution and is lower semicontinuous for
+$\sigma(L^\infty,L^1)$.  This is the topology tested by integrals against
+$L^1$ functions.  It is called increasing if $h\leq k$ almost everywhere
+implies $P(h)\leq P(k)$.
+
+\begin{proposition}[P\'olya comparison]
+\label{prop:rearr-polya-majorization}
+Let $u,v\in L^\infty(0,M;\mathbb R)$ be decreasing, with
+\[
+ \int_0^t u(s)\,ds\leq\int_0^t v(s)\,ds
+ \qquad(0\leq t\leq M).
+\]
+Then $P(u)\leq P(v)$ for every increasing P\'olya functional $P$.
+If the two full integrals are equal, the conclusion holds for every
+P\'olya functional, without the increasing hypothesis.
+\end{proposition}
+
+The proof combines the weighted comparison with a support representation.
+Separation of the weakly closed convex epigraph expresses $P$ as a supremum
+of continuous affine forms.  Symmetry and the signed rearrangement inequality
+allow their linear coefficients to be decreasing weights, giving
+\[
+ P(h)=\sup_\alpha\left(b_\alpha+
+          \int_0^M h^{\downarrow}(s)w_\alpha(s)\,ds\right),
+ \qquad w_\alpha\in L^1(0,M)\ \hbox{decreasing}.
+\]
+For increasing $P$, the weights can be chosen nonnegative.  Apply the
+step-weight comparison to each affine form and then take the supremum.
+When the full integrals agree, the cancellation of the constant weight
+permits signed $w_\alpha$ as well.  These are
+\citet[Proposition~3 and its corollary, pp.~129--130; Proposition~4 and its
+following remark, pp.~131--132]{Grothendieck1956Rearrangements}.
+Section~\ref{sec:symmetric-functionals} develops the representation
+construction and its logarithmic counterpart; the comparison conclusion is
+stated here once.
+
+For an explicit comparison on $(0,1)$, take $f=1$ and
+$g=2\,1_{(0,1/2)}$.  Their total integrals are both $1$, but
+\[
+ F_f(t)=t,\qquad F_g(t)=\min(2t,1)\qquad(0\leq t\leq1).
+\]
+Thus $f\prec\!\prec g$: the second function concentrates the same mass more
+strongly.  With weight $w=2$ on the first half and $1$ on the second,
+\[
+ \int_0^1 f^*w=\frac32,\qquad
+ \int_0^1 g^*w=2.
+\]
+The constant weight cannot distinguish the functions, whereas a weight that
+emphasizes the largest values does.  For a functional example, let
+$P(h)=\int_0^1 h^2$.  It is convex and symmetric, and the identity
+\[
+ P(h)=\sup_{v\in L^\infty(0,1)}
+       \left(2\int_0^1 hv-\int_0^1v^2\right)
+\]
+shows its weak lower semicontinuity: each expression in the supremum is a
+continuous affine form, and $v=h$ attains the supremum.  This $P$ is not
+increasing on all real functions, since $-2<-1$ but $P(-2)=4>1=P(-1)$.
+The equal-total-mass case nevertheless applies to the present $f$ and $g$,
+and computes $P(f)=1\leq2=P(g)$.  This is how an integrated comparison yields
+more than an equality of ordinary integrals.
+
+\hispassage{camp-majorization-weight}
+
+\subsection{A 2026 clarification: permutation invariance is not the definition}
+
+For a finite vector, arranging absolute values in decreasing order is a
+permutation.  An infinite sequence introduces an obstruction that is easy to
+miss.  Consider
+\[
+ x=(1,0,2^{-1},0,2^{-2},0,\ldots).
+\]
+Its decreasing rearrangement is
+$x^*=(1,2^{-1},2^{-2},\ldots)$.  No bijection of the coordinate set can
+turn $x$ into $x^*$, because a bijection cannot remove all the zero
+coordinates.  Nevertheless, every usual $\ell^r$ size agrees:
+\[
+ \sum_n|x_n|^r=\sum_{j=0}^\infty2^{-jr}
+ =\frac{1}{1-2^{-r}}=\sum_n(x_n^*)^r
+ \qquad(0<r<\infty).
+\]
+For $r=1$ the norm is $2$, for $r=2$ it is $2/\sqrt3$, and the supremum
+norm is $1$.  These computations show the desired equality, but permutation
+invariance alone has not yet proved it for an arbitrary sequence norm.
+
+\begin{definition}[Solid permutation-invariant $p$-norm]
+Let $0<p\leq1$, and let $E$ be a vector subspace of $c_0$, the sequences
+converging to zero.  A $p$-norm is a positive definite, absolutely homogeneous
+function $\|\cdot\|_E$ satisfying
+\[
+ \|x+y\|_E^p\leq\|x\|_E^p+\|y\|_E^p.
+\]
+Solidity means that $x\in E$ and $|y_n|\leq|x_n|$ imply $y\in E$ and
+$\|y\|_E\leq\|x\|_E$.  Permutation invariance means that every coordinate
+bijection acts isometrically on $E$.
+\end{definition}
+
+\begin{theorem}[Zanin--Nessipbayev--Sukochev, 2026]
+\label{thm:rearr-2026-sequences}
+A solid permutation-invariant $p$-normed subspace $E\subset c_0$ is exactly
+invariant under decreasing rearrangement: for every $x\in E$,
+\[
+ x^*\in E,\qquad \|x^*\|_E=\|x\|_E.
+\]
+If $y$ has the same decreasing rearrangement as $x$, then $y\in E$ and
+$\|y\|_E=\|x\|_E$.  Completeness of $E$ is not required.
+\end{theorem}
+
+This is \citet[Theorem~3.1, p.~75]{ZaninNessipbayevSukochev2026}, a published
+2026 result whose full proof has been checked for this exposition.  The paper
+uses ``rearrangement-invariant'' for the permutation-and-solidity definition
+and ``symmetric'' for invariance under equal decreasing rearrangements.  The
+theorem proves their equivalence in the stated class; it does not identify
+the two definitions without argument.
+
+The construction resolving the zero-coordinate obstruction has three parts.
+First reduce to nonnegative sequences using solidity.  If infinitely many
+zero coordinates occur together with infinitely many nonzero coordinates,
+a permutation puts the sequence in the form
+\[
+ (x_1^*,0,x_2^*,0,\ldots).
+\]
+Let $y$ move its nonzero values into the intervening zero positions.  Then
+$y$ is a permutation of $x$.  For $\varepsilon>0$, the sequence
+$z=x+\varepsilon y$ has no zero coordinates and
+\[
+ \|z\|_E^p\leq(1+\varepsilon^p)\|x\|_E^p.
+\]
+Since $z\in c_0$ and all its coordinates are positive, sorting it is now an
+actual permutation.  Moreover $x^*\leq z^*$ coordinatewise.  Solidity gives
+$x^*\in E$ and
+$\|x^*\|_E\leq(1+\varepsilon^p)^{1/p}\|x\|_E$; letting
+$\varepsilon\downarrow0$ yields one inequality.  With only finitely many
+zero coordinates, fill those coordinates by $\varepsilon$ instead.
+The finite filling belongs to $E$ because any nonzero solid permutation
+space contains the coordinate vectors.  Finite support and the absence of
+zeros are already covered by ordinary permutations.  This is the content
+of Lemmas~3.2--3.3, pp.~73--74.
+
+Second, one must show that inserting zeros cannot increase the norm.
+Suppose $a=x^*\in E$.  Split its coordinate indices into two infinite sets
+$A$ and $A^c$.  Each piece $a1_A$ and $a1_{A^c}$ has infinitely many vacant
+positions.  It can therefore be transported by a genuine permutation into
+the corresponding positions of $x$, including any extra zeros.  The two
+transported pieces add to $x$.  The $p$-triangle inequality gives
+\begin{equation}
+ \|x\|_E^p\leq
+ \|a1_A\|_E^p+\|a1_{A^c}\|_E^p.
+ \label{eq:rearr-sequence-split}
+\end{equation}
+This both proves membership of $x$ and supplies the preliminary estimate
+$\|x\|_E\leq2^{1/p}\|a\|_E$
+\citep[Lemma~3.4 and Corollary~3.1, pp.~74--75]{ZaninNessipbayevSukochev2026}.
+
+Finally, the factor $2^{1/p}$ is removed using $a_n\to0$.  If $a$ has
+infinite support, choose a strictly increasing sequence of even indices
+$k_j$ so sparse that
+\[
+ a_{k_j}\leq\varepsilon\,2^{-1/p}a_j.
+\]
+For $A=\{k_j:j\geq1\}$, both $A$ and $A^c$ are infinite.  Sorting $a1_A$
+and using the preliminary estimate and solidity gives
+\[
+ \|a1_A\|_E\leq
+ 2^{1/p}\|(a1_A)^*\|_E\leq\varepsilon\|a\|_E.
+\]
+For finite support, choose $A$ disjoint from that support.  Inserting this
+choice into \eqref{eq:rearr-sequence-split} yields
+\[
+ \|x\|_E^p\leq(1+\varepsilon^p)\|a\|_E^p.
+\]
+Letting $\varepsilon$ decrease to zero proves the reverse inequality.
+This is the sparse-coordinate argument in Lemmas~3.5--3.6, p.~75.  No
+sequence is asserted to converge in $E$: only numerical norm bounds are
+passed to the limit.  This explains why completeness is absent from the
+hypotheses, and also why convergence of the coordinates to zero is used.
+
+The boundary of this theorem is part of the current picture.  The same
+authors prove that a solid permutation-invariant $p$-normed subspace of
+$\ell^\infty$ containing a sequence outside $c_0$ must be all of
+$\ell^\infty$, with a norm equivalent to the supremum norm
+\citep[Proposition~3.2, p.~76]{ZaninNessipbayevSukochev2026}.  The idea is to
+extract an indicator of an infinite set from a sequence bounded away from
+zero on that set.  Choose an infinite subset $B$ of that set whose complement
+in the full coordinate set is also infinite.  Solidity gives $1_B$, and a
+permutation then supplies $1_{B^c}$; their sum is the constant sequence $1$,
+and solidity gives
+every bounded sequence.  Coordinate vectors supply the lower supremum-norm
+bound, while domination by $\|x\|_\infty1$ supplies the upper bound.
+
+Equivalence of norms does not settle exact rearrangement invariance of the
+given norm.  The paper leaves open its corresponding question for
+$\ell^\infty$ and for general quasi-normed sequence spaces, without the
+specified $p$-triangle inequality.  Passing to an equivalent $p$-norm would
+change the object whose exact invariance is being asked about.  We retain
+that question as posed, and use Theorem~\ref{thm:rearr-2026-sequences} only
+with its stated hypotheses.  In Section~\ref{sec:functional-ideals}, its
+role is to justify moving from coordinates to singular-value sequences
+without quietly treating deletion of infinitely many zeros as a permutation.

@@ -1,0 +1,24 @@
+% hislayer.sty: the removable layer of Alexander Grothendieck's own text, for the series
+% "The algebraic geometry of Alexander Grothendieck and its development" (3 Dec 2026).
+% Hexagon build (layer off, the default): \hispassage{<id>} prints nothing, and the folder his/ is not part of the posted source.
+% GitHub build (layer on): \PassOptionsToPackage{on}{hislayer} before \documentclass (POST_WITH_HIS_TEXT.tex does this), and
+% \hispassage{<id>} inputs his/<id>.tex, written by fill_his.py from HIS_PASSAGES.tsv and the text of record.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{hislayer}[2026/12/04 gate companion removable layer of the author's own text]
+\newif\ifhislayer
+\hislayerfalse
+\DeclareOption{on}{\hislayertrue}
+\ProcessOptions\relax
+\ifhislayer
+  \RequirePackage{archive}
+\fi
+\newcommand{\hispassage}[1]{%
+  \ifhislayer
+    \IfFileExists{his/#1.tex}{\input{his/#1.tex}}{\PackageError{hislayer}{his/#1.tex not found}{Run the supplied fill_his.py with the original source package.}}%
+  \fi}
+\newenvironment{hisblock}[1]
+  {\par\medskip\noindent{\small\itshape #1}\par\nopagebreak\begin{quote}\small\setlength{\emergencystretch}{3em}}
+  {\end{quote}\medskip}
+\newenvironment{hisfrench}{\ArchiveFrenchtrue\let\over\overtyped\tikzcdset{ampersand replacement={}}\par\noindent\textbf{French.}\quad\ignorespaces}{\par}
+\newenvironment{hisenglish}{\ArchiveFrenchfalse\tikzcdset{ampersand replacement=\&}\par\smallskip\noindent\textbf{English.}\quad\ignorespaces}{\par}
+\endinput

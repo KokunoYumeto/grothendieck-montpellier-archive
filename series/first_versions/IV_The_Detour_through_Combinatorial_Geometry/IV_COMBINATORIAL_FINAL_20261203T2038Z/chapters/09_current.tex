@@ -1,0 +1,117 @@
+\chapter{The surrounding field in December 2026}
+\label{ch:current}
+
+The preceding chapters integrate recent work where it changes the mathematics being developed: modern map operations, cubic-graph coverings, arithmetic modular curves, extension spaces, quadratic forms, and conformal sewing. A few developments deserve to be seen together because they connect several chapters or substantially change the background against which their questions are asked. The cutoff here is 3 December 2026. A dated preprint, a checked finite certificate, and a complete formal proof are different kinds of evidence; the descriptions below preserve those differences.
+
+\section{Convex polytopes: incidence, distance, and realization}
+\label{sec:convex-current}
+
+The word polyhedron has carried several meanings through this book. For a bounded real convex $d$-polytope, three especially natural questions concern its face lattice, the graph distance between its vertices, and the geometric realizations of the same incidence structure. The recent results below address those distinct questions. None changes the definition of regularity over a ring in Chapter~\ref{ch:rings}.
+
+\subsection{Small-dimensional and asymptotic diameter obstructions}
+
+\resultid{F-HIRSCH14}The original Hirsch bound would have limited the graph diameter of a $d$-polytope with $n$ facets to $n-d$. A new explicit example in \citet[Theorem 3 and Proposition 4; verification section]{rootHirsch14} has dimension $14$, exactly $28$ facets, $27{,}968$ vertices, and diameter $15$. Its $28$ defining inequalities have integer coefficients of absolute value at most $4{,}626$. The two coordinate poles are a pair at distance $15$. The source is Hexagon~2611.01335v2, dated 29 November 2026, and explicitly unrefereed.
+
+The starting object is a five-dimensional prismatoid: a polytope whose vertices lie in two parallel facet bases. The source gives $19$ vertices and proves that the bases are six ridge crossings apart. Repeated suspension and perturbation increase dimension and width; polarity turns the final width into vertex distance. The written verification of the explicit inequalities also works directly. At a simple vertex the active slacks are local coordinates; releasing one tight inequality and applying an exact ratio test finds the adjacent vertex. Exhausting these pivots from one vertex gives the entire graph, because the graph of a polytope is connected. A separate local certificate proves completeness of a proposed vertex list by showing that every local edge direction ends at another listed vertex.
+
+The source reports Lean proofs from the printed data of boundedness, simplicity, facet and vertex counts, exact pole distance, and diameter. It also reports the two starting prismatoid widths. Its account expressly leaves the suspension construction and some ancillary experiments outside that formalization. For this book the geometric verification argument and formal-scope description were read; the large graph enumeration and Lean build were not replayed. The claim is therefore reported with its publicly specified formal certificate, rather than as an independent computation of this monograph.
+
+\resultid{F-HIRSCH-POLY}A separate development concerns the much weaker possibility of a universal polynomial diameter bound. \citet[Theorems 1.1--1.2]{rootOpenAIHirsch} report bounded simple rational polytopes $P_n$ with exactly $n$ facets for every sufficiently large $n$, dimension $n^{o(1)}$, and diameter $n^{\omega(1)}$. Thus the reported conclusion refutes the polynomial Hirsch conjecture. More strongly, for every prescribed positive integer-valued $s(n)=n^{o(1)}$, the family can be chosen so that even a move between two vertices of any common face of dimension at most $s(n)$ requires superpolynomially many moves between suitable endpoints. The same paper gives a quantitative result: for every $a,b>0$ there are $c,\delta>0$ such that, for all sufficiently large $d,E$, a simple rational $d$-polytope with $d+E$ facets has two vertices requiring at least
+\[
+                    cE\min\{E^a,d^b\}
+\]
+moves through faces of dimension at most $\lfloor\min(d,E)^\delta\rfloor$.
+
+The construction is organized around a linear coordinate measuring progress through a polyhedron. Convex piecewise affine lower bounds force a path in low-dimensional faces to bend at prescribed levels. Nested crossing problems multiply the required number of bends, while shared auxiliary coordinates keep the number of inequalities under control. A compactness argument preserves the crossing cost under a small generic perturbation; rational approximation preserves the resulting simple face lattice. Products with polygons and simplices then give the exact facet and dimension counts. The proof of this last passage, including its diagonal choice of parameters, was read here; the recursive crossing construction was not re-proved in full. The 24 November 2026 release is an unrefereed preprint. Its public formalization-scope document includes the diameter and low-dimensional-face assertions, and the accompanying comparator statements are the appropriate objects to audit before claiming a fresh formal replay \citep[formalization scope, result family 380]{rootOpenAIHirschScope}.
+
+The practical distinction matters. A long shortest edge path obstructs methods restricted to such paths. It is not by itself a lower bound for every algorithm that solves linear inequalities. We do not infer a complexity theorem about general linear programming from the diameter statements.
+
+\subsection{The full cocircuit graph can be longer than its expected bound}
+
+\resultid{F-COCIRCUIT}The orientation data in Chapter~\ref{ch:relative} also have a natural graph. For a rational matrix $A$ of rank $r$, its cocircuits are the nonzero sign vectors $\operatorname{sgn}(Ax)$ of minimal support. Uniformity means that every maximal row minor is nonzero. A cocircuit then has $r-1$ zero coordinates; adjacent cocircuits have $r-2$ common zeros and no conflicting nonzero signs. One must retain both antipodal signs as separate vertices.
+
+\citet[Theorem 1; \S\S2--4]{rootCocircuit} reports a rationally realizable uniform rank-$41$ oriented matroid on $80$ elements with two cocircuits at distance at least $42$. This exceeds $n-r+2=41$ and refutes the general proposed diameter bound. The source is Hexagon~2611.00740v1, dated 20 November 2026, without expert review.
+
+The key estimate is transparent. Suppose the endpoint zero sets are complementary sets of size $d$ in a uniform rank-$(d+1)$ matroid on $2d$ elements, and both endpoints are positive elsewhere. Each edge changes exactly two coordinates by one unit. Every coordinate must change by at least one overall; a coordinate that becomes negative must change by at least three. If $k$ coordinates ever become negative on a walk of length $L$, then $2d+2k\le2L$. At $d=40$, a hypothetical walk of length at most $41$ can use at most one negative coordinate. It is therefore trapped in the nonnegative affine section and one singly reversed section. The construction preserves those sections through rational perturbations and compares them with a product of two factors, each requiring $21$ edges. Projection then forces $L\ge42$.
+
+The public Lean endpoint establishes existence and the lower walk bound for a separately constructed rational realizing matrix. It does not certify the printed Vandermonde perturbations as that same matrix. The written argument for those perturbations, the negative-coordinate estimate, and the product projection were read for this account; the certificate build was not rerun. The full diameter of the example remains unspecified by the lower-bound theorem. This is a useful instance of why a proved existence statement and a fully certified numerical realization should not be conflated.
+
+\subsection{Few facets can force projective inscribability}
+
+\resultid{F-INSCRIBABILITY}\citet[Theorem 1; \S\S2--7]{rootInscribability} reports that every bounded full-dimensional real $d$-polytope, $d\ge1$, with at most $d+3$ facets has an admissible projective image with all vertices on a sphere. Admissibility requires a positive projective denominator throughout the polytope, so the transformation preserves its face incidences. The dual assertion is that every realization with at most $d+3$ vertices can be transformed so that all facets touch an interior ball. This is stronger than existence of one inscribed realization of a combinatorial type. Hexagon~2612.00247v1 was posted on 2 December 2026 and states that expert review has not occurred.
+
+The proof is especially relevant to an algebraic geometer because it replaces coordinates by positive slack vectors. If there are $n$ facets, the space of relations among their homogeneous normals has dimension $n-d-1\le2$. In the rank-two case, a positive affine section of the slack cone becomes a pair of probability distributions on a line with equal means. Write
+\[
+ D(\mu,\nu)=\sum_{i,j}|t_i-t_j|\mu_i\nu_j.
+\]
+A suitable quadratic expression $D(p,p)+D(q,q)-D(p,q)$ vanishes at the vertices. On zero-mass directions its expression through cumulative sums $A_i,B_i$ is
+\[
+             -2\sum_i(t_{i+1}-t_i)(A_i^2+B_i^2-A_iB_i),
+\]
+which is negative away from the kernel caused by coincident sites. A small correction within the coincident-site classes removes that kernel. The zero locus is then an ellipsoid through the vertices. Separate rank-zero, rank-one, and pyramidal cases complete the argument. Its written proof was read in full for this account. The source's Lean component verifies the one-dimensional distance identity and its estimate, not the whole geometric theorem. Its finite example checks are supplementary evidence, not a proof by enumeration.
+
+These developments reinforce a theme already visible in the archive: an incidence description can interact fruitfully with quadratic geometry, but different realization questions require their own hypotheses. A sphere through vertices after a projective transformation is not an integral regular-polyhedron model, and neither statement determines graph diameter.
+
+\section{Weyl chambers, lattice points, and arithmetic disks}
+\label{sec:root-recent}
+
+\resultid{F-BOATS}The passage from the $E_6$ configuration to Coxeter geometry has a recent affine counterpart. \citet[sections on lattice slices and the prescribed face-volume formula]{rootBoats} study specific lowest-cell Bruhat intervals in affine Weyl groups for arbitrary reduced crystallographic root systems. The supplied version is Hexagon~2612.00198v1, posted 2 December 2026. It is a mixed human and AI work with mathematical proofs and separately reported exact consistency checks.
+
+Here is the counting conclusion in its precise setting. Let $W$ be the finite Weyl group, $Q^\vee$ the coroot lattice, and
+$\lambda=\sum_i m_i\omega_i^\vee$ a dominant integral coweight. Fix the two fundamental factors $A,b$ whose alcoves lie in the negative fundamental coweight parallelotope. With the length-zero adjustment $\sigma_\lambda$ that makes the endpoint affine, consider
+\[
+        J_{A,b}(\lambda)
+        =[e,A^{-1}t_\lambda w_0b\sigma_\lambda^{-1}].
+\]
+For $J\subseteq\{1,\ldots,n\}$, let $U_J(\lambda)$ be the $|J|$-dimensional volume of $\operatorname{conv}(W_J\lambda)$ divided by the covolume of $\sum_{j\in J}\Z\alpha_j^\vee$, with $U_\varnothing=1$. The claimed formula is
+\[
+ |J_{A,b}(\lambda)|=\sum_J\nu_{J,A,b}U_J(\lambda),
+ \qquad \nu_{J,A,b}\in\Q,\qquad\nu_{[n],A,b}=|W|,
+\]
+with unique coefficients independent of $\lambda$, its coweight coset, and fixed length-zero conjugations. Volume is measured in the stated fixed dimension, so a face that degenerates on a wall has zero volume in positive ambient face dimension. The formula includes all nonnegative $m_i$.
+
+The proof of this counting step was read at the source. Its geometric input is a decomposition into lattice slices obtained by adding fixed polytopes to the Weyl orbit polytope, all on the same Coxeter fan. On the smooth toric variety of that fan, the lattice-point count is a Riemann--Roch intersection. Expand the fixed Todd class multiplied by the fixed deformation class in orbit closures. Intersecting with powers of the variable nef divisor gives the volumes of the prescribed parabolic faces. Uniqueness follows because $U_J$ is homogeneous in precisely the variables indexed by $J$ and has a positive squarefree coefficient. The source's interval-slice theorem remains an input to this targeted reading; the entire affine-Bruhat construction is not independently certified here. The result is a particularly direct bridge between combinatorial enumeration and the methods of Book~I.
+
+\resultid{F-LEOPARD}A different bridge returns to binary quadratic forms. In \citet[Theorem A and the form--circle correspondence in \S5]{rootLeopard}, the hyperbolic disks associated to perpendicular geodesics in Bianchi orbifolds have centres at CM points of the modular surface. The source is Hexagon~2611.00976v1, posted 24 November 2026. Its author describes the geometric idea as understood, but does not claim to have checked every number-theoretic detail line by line.
+
+For an imaginary quadratic field of discriminant $D<0$, the equivariant correspondence associates to a circle a positive definite integral binary quadratic form of discriminant $-N$, where
+\[
+                           N=\frac{4(n^2-1)}{|D|},
+\]
+and $n$ is the hyperbolic cosine of the perpendicular length. Forms need not be primitive. Counting modulo $\PSL_2(\Z)$ with stabilizer weight gives the Hurwitz class number $H(N)$ when $n$ is admissible and zero otherwise. Here $n>1$, $2n\in\Z$, $N\in\Z$, and the explicit congruence is: if $D=-4m$, then $N\equiv0\pmod4$ and $n\equiv\pm1\pmod{2m}$; if $D=-m$, then $2n\equiv\pm2\pmod m$. These restrictions are part of the result, not a suppressed density factor.
+
+The form--circle computation and the source's assembly of this correspondence were read here. This account does not promote the same paper's heuristic modular-surface derivation of Euler's identity to a proof. The attraction of this dictionary is already clear: the class of a binary quadratic form becomes the location of a geometric disk, while its discriminant determines a length. It offers an accessible arithmetic continuation of the quadratic algebra chapter.
+
+\section{The arithmetic background has changed}
+\label{sec:arithmetic-current}
+
+\resultid{F-DIRICHLET-GRH}A reader returning to this subject in December 2026 must update one large piece of background. The Riemann hypothesis and GRH for all Dirichlet $L$-functions were proved by Levent Alp\"oge with Claude on 20 November 2026. The Lean FRO and Mathlib Initiative certified the formal statement and proof on 21 November. The readable condensed formalization is the version published by Luke Sernau and collaborators, with an independent verification record maintained by Andrew Sutherland \citep{rootGRHCommunity,rootGRH,rootGRHVerify}.
+
+The scope can be stated without shorthand. For every Dirichlet character $\chi$ of every positive modulus, $L(s,\chi)$ has no zero in $\operatorname{Re}s>1/2$, with the principal-character pole at $s=1$ excluded from the formulation. Consequently every zero in $0<\operatorname{Re}s<1$ lies on $\operatorname{Re}s=1/2$. The corresponding nontrivial-zero statement for $\zeta$ is included. This statement does not assert GRH for arbitrary automorphic $L$-functions.
+
+The final statement file uses Mathlib definitions. The last reduction combines nonvanishing to the right of the line with the functional equation; if $s$ were a zero to the left, its reflected zero would be to the right. The main formal argument obtains the needed one-sided bound through spaces of forms, chains of theta lifts, and opposing bounds on integral forms. The repository's guide separates three central inputs: enough short forms, a spanning assertion, and a lower bound for integral forms. This account read the external statement file, the final theorem assembly, the guide to those inputs, and the independent certification report. It did not rebuild the large formal dependency graph or independently reconstruct the entire proof. The theorem's status rests on the reported external formal verification, not on a claim that the present authoring run repeated it.
+
+For this book, the immediate relevance is to quadratic and cyclotomic arithmetic: the associated Dirichlet $L$-functions are within the proved scope. None of the integral polyhedron or quadratic-form equivalences above required GRH, so their hypotheses do not change. Analytic consequences that had only this form of GRH as an assumption may now use it as a theorem; a result requiring a different $L$-function needs a separate scope check. The longer geometric interpretation of the proof belongs with the motivic and Galois books.
+
+\resultid{F-CL5}On 3 December 2026, Carlo Pagano and Google DeepMind released \emph{The average 5-torsion in class groups of imaginary quadratic fields}. Its Theorem~1.1 claims
+\[
+ \lim_{X\to\infty}\frac{1}{|\mathcal F^-(X)|}
+ \sum_{-D\in\mathcal F^-(X)}
+ \bigl|\operatorname{Cl}(\Q(\sqrt{-D}))[5]\bigr|=2,
+\]
+where $\mathcal F^-(X)$ consists of negative fundamental discriminants $-D$ with $0<D\le X$ \citep[Theorem 1.1; \S6.7]{rootCL5}. This is the predicted first moment for this particular prime and signature, not the full Cohen--Lenstra distribution. The proof assembly counts order-five subgroups via relation data for quadratic forms, separates regional contributions, and takes the auxiliary limits in a specified order. The displayed average is one plus four times the average number of order-five subgroups, which explains the conversion from the counting theorem to the constant two.
+
+\resultid{F-CL3}The companion paper, \emph{The second moment of the 3-torsion in class groups of quadratic fields is bounded}, claims an absolute bound
+\[
+ \sum_{-D\in\mathcal F^-(X)}
+       \bigl|\operatorname{Cl}(\Q(\sqrt{-D}))[3]\bigr|^2\ll X,
+\]
+and transfers it to real quadratic fields by Scholz reflection \citep[Theorem 1.1, Corollary 1.2; final proof in \S7]{rootCL3}. Its last reduction partitions ordered pairs in an elementary abelian $3$-group by their span. Rank-two subgroups have $|\GL_2(\F_3)|=48$ ordered bases; pairs spanning rank at most one contribute $4|G|-3$. An $O(X)$ bound for the rank-two count and the classical first moment then give the result. A bounded second moment is not an evaluation of its conjectural limiting constant.
+
+Both releases are unrefereed claims at this cutoff. The public README says that the mathematics was obtained semi-autonomously with an internal Gemini~4 model in the Cogentic and Aletheia2 systems, and that formal Lean proofs exist without custom axioms. The public directory inspected for this book contained the two PDFs and README, while the Lean code was promised for later release. The main statements and final proof reductions were read here; the lengthy analytic estimates were not checked in full, and no formal replay was possible from that directory \citep{rootCLRelease}. Their relevance is substantial because quadratic-form parametrizations now address new class-group statistics. Their present evidential status is correspondingly stated, rather than made into an unstated foundation for the algebraic classifications above.
+
+\section{What the reader can take forward}
+
+The durable lesson of this part is methodological as well as mathematical. A map should be identified together with the local incidence and morphism conditions that make its reconstruction valid. A regular figure over a ring should be studied with its faithful orbit, its cyclotomic relations, and its descent data. A quadratic form should carry its value line, discriminant information, and any orientation needed by the intended equivalence. A surface assembled from relative positions should come with its actual local links. A concentration theorem should specify every partial sum it controls.
+
+These requirements are what make the detour useful to algebraic geometry. They turn an appealing analogy into an object that can be transported, reconstructed, or tested. The recent results enlarge the available landscape, but the same discipline applies to them: identify the object, retain the hypotheses, follow the proof at the level being used, and distinguish a computational certificate from a general argument. With those distinctions in place, the reader can move between the combinatorial models and the geometric theories in the other books without losing the structure on either side.

@@ -1,0 +1,7 @@
+# Build runtime record
+
+The host supplied LuaHBTeX1.18.0 and the main TeX Live2024 package tree, but lacked a usable LuaLaTeX format and Lua font-loader components. A local format was generated using the independently retrieved Debian texlive-luatex package. The reader also needed ulem.sty, retrieved from CTAN. Their exact URLs and SHA-256 identities are recorded in audit/runtime_dependencies.json. Neither downloaded package, source dependency, font cache, nor generated binary format is redistributed.
+
+The local environment overrides are retained as documentation in texruntime/env.json. They contain this temporary host’s absolute paths and should not be used unchanged on another machine. A complete standard TeX Live installation should build with tools/build.py without an override. The plain cache directory is writable and is excluded from all archives. The tiny texcheck files document the environment validation, not additional mathematical content.
+
+The final publication log gates are in audit/publication_audit.json. Every final page was rendered at a fixed scale and visually inspected. Render identities are retained; duplicate page images are reproducible and omitted from the archive. The last reader locator edit changed only the twelve page images listed in audit/reader_locator_render_comparison.json; those were individually inspected, and the other106 pages were exactly identical to inspected images.

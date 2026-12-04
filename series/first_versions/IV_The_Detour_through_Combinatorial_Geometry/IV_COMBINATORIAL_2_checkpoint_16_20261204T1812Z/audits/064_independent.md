@@ -1,0 +1,13 @@
+# Unit 064 — independent PASS
+
+Reviewer: root, a distinct instance from the quadratic writer. Date:4December2026. **PASS for the whole unit, unchanged.** No mathematical or editorial repair was required.
+
+The complete571-line chapter, complete187-line actual current proof, precise current statement/status ranges, complete predecessor C3 proof and both original bilingual leaves were read directly. Both original appearances and all nine final PDF pages were personally inspected. Exact reading scopes and source hashes are in work/064_root_source_reading.md and its associated receipts.
+
+The theorem's finite-label necessity uses only convolution closure and nesting. Both converse gradings include every positive generator product and a single translation aligning the entire family; the index-two and trivial-indexing cases are correct. Reflection is equivalent to an actual r-torsion element in v²K, which is strictly stronger than quotient parity in the C9example. The nonnormal S4example uses only the required normalizer assumption. The odd-order result correctly distinguishes an odd-order label, a finite odd-order indexing group, injective indexing, finite even-kernel counting, and exact two-torsion data even when finiteness of the indexing group was not initially assumed. C3/C6attains the smallest even kernel with all positive cardinalities. The general odd-cyclic interval construction remains visibly assigned to067.
+
+Nine manually assessed row decisions and23independent events are complete. The fresh checker imports neither writer nor source code. Its17records reconstruct228normalizer cosets and2736label models in13groups, with label orders1--12. It directly verifies11396complete convolution-power vectors,407462generator products,81138alignment pairs,41808actual lift tests and37000generator reflections. These finite counts supplement the general proof; they do not substitute for it.
+
+The final nine-page PDF has seven authored pages, a blank wrapper verso and temporary bibliography. All were rendered and viewed independently. There are zero overfull boxes, zero missing characters and zero normalized ten-word matches. Final main SHA543e1bf566026be58d3b317ecd17842f06a80d6c605954c1df499214a32585ba; PDF SHA08f442cb99d525aef29cdc135d6a2acdc121e7c4a63cbef41149285774e03ca9,153710bytes. Cross-unit hyperlink targets and actual bibliography are tracked for assembly.
+
+Both relocated ideas, I68-coset-labels and I68-odd-index-obstruction, are now fully developed and independently passed at064. The collective064--068destination merge gate remains; no baseline inventory or global outline has been changed. No new mathematical finding or suspected source discrepancy arose from this review.

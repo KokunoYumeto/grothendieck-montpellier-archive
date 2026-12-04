@@ -1,0 +1,5 @@
+# Independent review of reader 57’s exclusion decisions
+
+I compared the full canonical READING and FIELD tables with reader 57's assigned cotes and both of that reader's field fragments. There are 672 distinct assigned leaves, all with live subsection labels. Counts by cote are 57=262, 102=11, 126=30, 94=21, 131=38, 91=111, 6=5, 59=26, 36=71, 58=45, 49=9, 50=8, 51=22 and 52=13. There is no explicit READING exclusion in this set. This does not make an incomplete or cancelled argument on a routed page into a proved assertion.
+
+The 15 assigned field-state sources and six additional dated sources yield 21 distinct source keys, all included. Across all routes they match 22 canonical included rows because Du, 2612.02411v1, is used in both arithmetic monodromy and good reduction; both addresses exist. The other five additional keys are arXiv:2611.38445v1, arXiv:2611.40838v1, arXiv:2612.00336v1, arXiv:2612.02652v1 and arXiv:2612.06158v1. No FIELD exclusion is attributable to this reader. I verified each of the 672+22 target addresses against the actual subsection labels. The independent review by reader 57 covers explicit exclusions from the remaining strands.

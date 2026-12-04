@@ -1,0 +1,238 @@
+\section{Gluing all dimensions of homotopy}\label{sec:homotopy}
+
+The passage from paths to paths between paths is the mathematical center of pages 119:045--048/121--124. A fundamental group is a useful extract of a space, but it does not retain the ways in which homotopies themselves fit together. The proposed weak higher groupoid is meant to retain that entire hierarchy. The insistence on weakness is essential: strict higher groupoids cannot model even the homotopy type of the two-sphere.
+
+There are now several precise comparisons to distinguish. Simplicial sets and other presheaf models have long modeled spaces. Strict categories, with an appropriate notion of weak equivalence, also do so. The problem for a fixed Grothendieck coherator is more specific: do its freely generated globular operations and coherences recover the same homotopy theory? A September 2026 OpenAI preprint claims an affirmative answer in the Ara--Henry convention, by proving the elementary-expansion assertion isolated by Henry. Its reported Lean formalization covers that assertion; the subsequent semi-model structure and comparison with spaces are outside the formalized scope. The proof and that boundary will both be made explicit below.
+
+\hispassage{weak_groupoids}
+
+\subsection{What ordinary groupoids retain}
+
+The fundamental groupoid $\Pi_1(X)$ has points of $X$ as objects and homotopy classes, relative to endpoints, of paths as arrows. All arrows are invertible. It retains the component set and the fundamental groups, without requiring one base point to be selected in each component.
+
+Conversely, the nerve $N\mathcal G$ of a groupoid has as its $r$-simplices the composable strings of $r$ arrows. If $\mathcal G$ is connected, choose an object $x$. The inclusion of its automorphism group $G=\operatorname{Aut}(x)$, regarded as a one-object groupoid, is an equivalence of categories. Its realization is $BG$. The usual bar construction supplies a contractible free $G$-space $EG$ over $BG$, so
+\[
+\pi_1(BG)=G,\qquad \pi_i(BG)=0\quad(i>1).
+\]
+Thus ordinary groupoids model homotopy $1$-types: spaces with no higher homotopy groups. The higher information has not merely been compressed into a complicated presentation of $G$; it has been removed. The precise classical comparison is recalled in \cite[Introduction and \S3]{late-ara-strict}.
+
+\begin{example}[Two disks]
+Glue two disks along their boundary:
+\[
+S^2=D^2\cup_{S^1}D^2.
+\]
+The inclusions are cofibrations, so this pushout also computes the homotopy pushout. The fundamental-group pushout is
+\[
+1*_{\Z}1=1.
+\]
+This is the correct fundamental group of the sphere. It has no record of the sphere's two-dimensional class.
+
+Mayer--Vietoris displays the missing datum:
+\[
+0=H_2(D^2)\oplus H_2(D^2)
+\longrightarrow H_2(S^2)
+\xrightarrow{\ \partial\ }H_1(S^1)
+\longrightarrow0.
+\]
+The connecting map is an isomorphism $\Z\to\Z$. Geometrically, the equatorial loop has one null-homotopy in each disk; putting those null-homotopies together gives the sphere. A higher groupoid retains the two null-homotopies and their comparison. This is the basic shape of the higher van Kampen problem suggested in the manuscript: gluing should recover all these dimensions, under the appropriate homotopy-colimit hypotheses.
+\end{example}
+
+\subsection{Why strict globular groupoids lose the sphere}
+
+A globular set has sets $G_n$ of $n$-cells, with source and target maps
+\[
+s,t:G_n\rightrightarrows G_{n-1}
+\]
+satisfying the globular identities: the source and target of a cell have the same lower source and the same lower target. Two cells with the same immediate boundary are called parallel. A strict globular infinity-groupoid equips these cells with compositions in all lower dimensions, strict units and strict inverses, and imposes associativity and interchange as equalities.
+
+Ara proves that, under a realization preserving the groupoid's homotopy groups, the simply connected homotopy types obtained from such groupoids are exactly products of Eilenberg--Mac Lane spaces \cite[Theorems 4.17 and 5.4, pp.~17--18]{late-ara-strict}. Here $K(A,n)$ denotes a connected space with $\pi_n=A$ and all other positive homotopy groups zero. The proof explains precisely where excessive strictness enters.
+
+Start with a nonempty simply connected strict groupoid. Choose one object and retain only its identity $1$-arrow, together with all higher cells whose $1$-boundaries are that arrow. The resulting $1$-reduced strict groupoid is weakly equivalent to the original: it has the same higher based homotopy groups, and the original has only one component and trivial fundamental group.
+
+For $n\geq2$, the set $G_n$ now has two everywhere-defined products, coming from composition in dimensions zero and one. They have the same unit and satisfy interchange. The Eckmann--Hilton calculation gives
+\[
+a\star b=(a\circ e)\star(e\circ b)
+=(a\star e)\circ(e\star b)=a\circ b,
+\]
+and interchanging the positions of $a$ and $b$ gives commutativity. Hence every $G_n$ is an abelian group. The face, unit and higher composition maps respect this abelian structure.
+
+Put $C_n=\ker(s:G_n\to G_{n-1})$. The unit splits $s$, so
+\[
+G_n\cong C_n\oplus G_{n-1}.
+\]
+The target restricted to $C_n$ defines a differential $d_n:C_n\to C_{n-1}$, and the globular identities give $d_{n-1}d_n=0$. Conversely, a chain complex concentrated in degrees at least two reconstructs the groupoid by
+\[
+G_n=C_n\oplus C_{n-1}\oplus\cdots\oplus C_2;
+\]
+the source forgets the first component and the target adds its differential to the next component. A cell is a based loop precisely when its leading component is a cycle, and two such loops are joined precisely when their difference is a boundary. Therefore
+\[
+\pi_n(G)=H_n(C).
+\]
+These are the explicit constructions in \cite[Propositions 4.5, 4.7 and 4.8]{late-ara-strict}.
+
+The remaining step is special to abelian groups over $\Z$. Every abelian group has a free resolution of length at most one, since subgroups of free abelian groups are free. Thus $\operatorname{Ext}^j_{\Z}(-,-)=0$ for $j\geq2$. The connecting maps that could join successive truncations of a chain complex therefore vanish in the derived category. Choosing splittings gives, noncanonically,
+\[
+C\simeq\prod_{n\geq2}H_n(C)[n].
+\]
+One can obtain this map degree by degree: split a truncation triangle to lift $H_n(C)[n]$ into $C$, and sum these lifts. In each fixed degree there is only one nonzero summand in the source, so its direct sum and product coincide. The map is a homology isomorphism. Realizing the corresponding groupoids yields the product of $K(H_n(C),n)$'s. This is the splitting argument of \cite[Proposition 4.14]{late-ara-strict}; it makes no claim of a canonical splitting.
+
+\begin{example}[An explicit obstruction from the Hopf fibration]
+The map
+\[
+S^3\longrightarrow\mathbb{CP}^1\cong S^2,
+\qquad(z_0,z_1)\longmapsto[z_0:z_1],
+\]
+has fiber $S^1$. Its homotopy exact sequence gives
+\[
+\pi_3(S^3)\xrightarrow{\ \simeq\ }\pi_3(S^2),
+\]
+because $\pi_3(S^1)=\pi_2(S^1)=0$. Thus $\pi_3(S^2)=\Z$.
+
+If $S^2$ were a product of its Eilenberg--Mac Lane factors, the factor $K(\Z,3)$ would be a retract of that product. Its third homology is $\Z$, by the first nonzero-degree Hurewicz theorem. The inclusion and projection of the factor would inject this $\Z$ into $H_3(S^2)$. But $H_3(S^2)=0$. This contradiction is the $S^2$ case of \cite[Proposition 5.5]{late-ara-strict}. The obstruction is not the absence of the correct list of homotopy groups; it is the forced splitting of the relations between them.
+\end{example}
+
+\subsection{Several established models, several different comparisons}
+
+Weak coherence replaces a strict equation, such as associativity, by a specified higher cell, and then supplies higher cells comparing the possible ways those comparisons compose. A model must organize this unending process. A Kan simplicial set does so using fillers of horns: a compatible simplex with one face missing can be filled. Realization and the singular complex give the classical equivalence between the homotopy theory of simplicial sets and that of spaces.
+
+Grothendieck's test-category programme asks which other categories of shapes support the same theory through their presheaves. For a presheaf $X$ on a small category $A$, its category of elements has objects $(a,x)$ with $x\in X(a)$, and arrows recording restriction. One can define weak equivalences by the homotopy type of the nerve of this category. A test category is a category of shapes for which this construction recovers spaces, with an appropriate local compatibility. Cisinski proves that these presheaf homotopy theories admit model structures with monomorphisms as cofibrations; his accessibility theorem constructs the model structure, and his fundamental correspondence identifies the relevant weak equivalences \cite[Theorem 1.4.3; Theorem 4.2.15 and Corollaries 4.2.18--19]{late-cisinski}. These are established background results, distinct from a comparison for one algebraic theory of globular groupoids.
+
+Strict \emph{categories} must also be distinguished from strict \emph{groupoids}. The poset of nonempty proper faces of a tetrahedron is a strict ordinary category. Its nerve is the barycentric subdivision of the tetrahedron's boundary and realizes to $S^2$. The arrows need not be invertible. Formally inverting them at the ordinary groupoid level gives a connected groupoid with trivial fundamental group and loses the sphere. There is therefore no contradiction between the strict-groupoid obstruction and a category nerve realizing $S^2$.
+
+Ara--Maltsiniotis establish a Thomason model structure on strict $2$-categories, with weak equivalences detected by the Street nerve, and a Quillen equivalence with simplicial sets \cite[Theorem 6.27 and Corollary 6.32]{late-ara-maltsiniotis}. Their adjunction uses $c_2\operatorname{Sd}^2$ and $\operatorname{Ex}^2N_2$, where subdivision and its right adjoint allow the lifting conditions to transfer. The abstract transfer proof reduces the issue to the behavior of subdivided boundary and horn inclusions; the geometric work proves the required stability for strong oplax deformation retracts. This theorem concerns strict $2$-categories with their specified nerve equivalences. It neither asserts that strict $2$-groupoids model all spaces nor supplies the missing elementary-expansion argument for Grothendieck's globular models.
+
+\subsection{A coherator and the new elementary-expansion claim}
+
+Fix the following convention. Start with the category $\Theta_0$ of finite globular pasting schemes, formed by joining globes along compatible source and target faces. A globular theory has the same objects and retains these designated globular sums. Construct a tower of such theories by freely adjoining fillers
+\[
+D_j\longrightarrow S
+\]
+for chosen parallel pairs $D_{j-1}\rightrightarrows S$, with
+\[
+\dim S\leq j.
+\]
+Require that every such admissible pair eventually receives a filler. A theory with this free presentation and filling property is a coherator in the Ara--Henry convention used here. The height restriction is on generating fillers. Composite operations can have more complicated arities.
+
+A model of the coherator $C$ is a presheaf $C^{\mathrm{op}}\to\mathrm{Set}$ taking the designated globular sums to limits. In elementary terms, it is a globular set equipped with all the stipulated operations, satisfying their boundary equations. There are no additional equations identifying independently chosen fillers. This freeness is what makes it possible to define operations one stage at a time.
+
+Now use $D_j$ for the free model on a $j$-globe, and $\partial D_j$ for its boundary. A model is \emph{boundary-cellular} if it is obtained from the initial model by a possibly transfinite sequence of attachments $\partial D_j\to D_j$. These attachments occur in the category of algebraic models, so they create all composites and coherences required by the theory, not merely one cell in the underlying set.
+
+\begin{theorem}[Elementary expansion, OpenAI's 2026 preprint]\label{thm:homotopy-expansion}
+Let $C$ be a coherator in the preceding convention, let $X$ be a boundary-cellular $C$-model, and let $a:D_n\to X$ be any cell. If
+\[
+X^+=X\amalg_{D_n}D_{n+1},
+\]
+where $D_n\to D_{n+1}$ is the source-face inclusion, then $X\to X^+$ is a weak equivalence: it induces a bijection on components and isomorphisms on every based homotopy group.
+\end{theorem}
+
+This is Theorem 1.1 of \cite{late-openai-homotopy}, an unrefereed preprint dated 24 September 2026. Its statement allows $a$ to be an arbitrary composite or coherence cell. The repository's scope document reports a Lean formalization of this theorem for boundary-cellular models \cite{late-openai-homotopy-scope}. The published comparator specifies an actual pushout of the source inclusion and the component and based-homotopy tests. It is a statement target, not a local compilation certificate; no Lean build is claimed for this volume.
+
+For $n=0$, the expansion adds a new object and an arrow connecting it to the selected object. At $n=1$, it adds a new parallel arrow and a $2$-cell joining it to the selected arrow. Sending the new arrow back to the old one and the joining cell to a unit gives a retraction. A retraction alone would not prove the theorem: the map $X\to X\vee S^2$ has a retraction and can change homotopy groups. Here the free algebraic closure creates infinitely many additional cells, whose classes must all be controlled.
+
+\subsection{The proof: exact boundaries and three orders of construction}\label{proof:homotopy-coherator}
+
+The argument in \cite[\S\S2--4, pp.~3--22]{late-openai-homotopy} can be followed through three nested orders. First fix a dimension cutoff. Next descend in the expansion dimension. Within each step construct cylinders in increasing dimension, interpreting their operations in the coherator's original free-stage order. These orders cannot be substituted for one another.
+
+\paragraph{The exact-boundary test.}
+A map $f:X\to Y$ is a weak equivalence precisely when the following cell test holds in every dimension. Given a prescribed boundary $b:\partial D_r\to X$ and an $r$-cell $y$ of $Y$ with boundary $fb$, there is an $r$-cell $x$ with \emph{exactly} boundary $b$, and an $(r+1)$-cell joining $f(x)$ to $y$. In dimension zero the boundary is empty.
+
+Surjectivity of the homotopy maps gives existence up to homotopy; the groupoid division and change-of-boundary operations move the representative to the prescribed boundary. Conversely, the test yields surjectivity immediately. To get injectivity in dimension $r$, apply the test one dimension higher to a homotopy between two images. Thus the same condition controls both directions of the homotopy-group comparison. It also shows that weak equivalences are stable under filtered colimits: any tested boundary, disk and witnessing homotopy use finitely many cells. These are Proposition 2.4 and Lemma 2.5.
+
+\paragraph{Cut off dimensions above $q$.}
+The reflector $R_q$ leaves all cells through dimension $q$ unchanged and makes every boundary in higher dimension have a unique filler. The generating arity bound ensures that the retained lower operations do not require new higher input. This reflector respects the cellular presentations and the pushouts under consideration.
+
+At fixed $q$, prove the assertion for expansion indices $n=q,q-1,\ldots,0$. The top case is direct. Below $q$, an expansion at index $q$ leaves cells unchanged. In dimension $q$, use its retraction to find a cell with the correct boundary; the unique $(q+1)$-filler joins its image to the target cell. Above $q$, all required fillers are already unique. This is Lemma 3.5.
+
+\paragraph{Use only expansions already proved.}
+At the step for $n$, call attachments of index greater than $n$ upper attachments. The induction hypothesis says that upper source-face attachments preserve weak equivalences. Lemma 3.6 shows that an upper boundary-cell extension which is already a weak equivalence has a retraction and remains a weak equivalence after cellular pushout.
+
+Here is why. Factor such an extension by the small-object construction using upper source-face attachments. Its first factor is a weak equivalence by the induction hypothesis. The second factor lifts upper source-face maps and is a weak equivalence by two-out-of-three. The exact-boundary test lets an approximate boundary lift be corrected using one higher homotopy, so this second factor also lifts upper boundary inclusions. The original boundary-cell extension is consequently a retract of the first factor. Source-face attachments each have a unit retraction; choosing these successively, including at limit stages, gives a retraction of their composite. Retracts and pushouts now give the two assertions. No case of the expansion theorem at the current index $n$ has been used.
+
+\paragraph{A tree becomes contractible without assuming the desired result.}
+A tree diagram at depth $n$ has, in each relevant slot, parallel $n$-cells as vertices and generating $(n+1)$-cells as edges. Replace the finite tree in each slot by a linear string on the same vertices. The resulting globular pasting scheme has a contractible free model $L$: the coherator's admissible filling property fills any boundary after replacing the shape by a sufficiently low-dimensional globular spine.
+
+Let $A$ be the free model on the tree. Connecting paths in the tree and in the string give model maps
+\[
+f:A\longrightarrow L,\qquad g:L\longrightarrow A
+\]
+fixing the generating cells through dimension $n$. On an edge $e$, the composite $gf(e)$ is a walk with the same endpoints as $e$. Backtracking cancellation, associativity and inverse coherence give an $(n+2)$-cell from $e$ to $gf(e)$.
+
+These edge comparisons do not yet constitute a comparison of all generated operations. To achieve that, adjoin for every edge $e$ a duplicate $e'$ and a cell $e\to e'$. These are attachments at index $n+1$, already covered by the induction. If $Q$ is the resulting model, the first inclusion $a_0:A\to Q$ is a weak equivalence. There is a second map $a_1:A\to Q$ sending edges to their duplicates, and a common retraction $r$ sending the duplicates back. Since
+\[
+ra_0=ra_1=1_A,
+\]
+two-out-of-three shows that both $r$ and $a_1$ are weak equivalences. The chosen comparisons $e\to gf(e)$ define $h:Q\to A$ with
+\[
+ha_0=1_A,\qquad ha_1=gf.
+\]
+Therefore $gf$ is a weak equivalence. It factors through the contractible $L$, so $A$ must itself have one component and trivial positive homotopy groups. This is Proposition 3.7. The use of index $n+1$, rather than the index currently being proved, is the crucial prevention of circularity.
+
+\paragraph{Represent paths, then interpret every operation.}
+The next step constructs partial cylinder objects. In dimensions below $n$ the cylinder is unchanged; in dimension $n$ the object is $D_{n+1}$, so an $n$-cell moves while its lower boundary remains fixed. Higher cylinders are built by upper boundary attachments that fit their endpoints and shared faces together.
+
+A skeletal gluing formula describes the object representing a compatible tuple of such cylinders over any pasting scheme. The tree result and the upper-cell lemma show that the needed representing objects are contractible. One can therefore fill the boundary required to interpret the next operation of the coherator. This must be done in the original free-stage order: an operation's source and target may involve previously adjoined operations of higher output dimension, so sorting operations merely by output dimension would not justify the induction.
+
+For a model $Y$, define its partial path cells by maps from these representing cylinders into $Y$. The choices are made on the representing objects, so the resulting operations are natural in $Y$. The free universal property extends them through every stage of $C$. This produces a functor $P$ on the full category of models and endpoint maps
+\[
+p_0,p_1:PY\longrightarrow Y.
+\]
+Each endpoint lifts every boundary inclusion and hence is a weak equivalence. The pair $(p_0,p_1):PY\to Y\times Y$ lifts the current source inclusion $D_n\to D_{n+1}$. These are the precise conclusions of Proposition 4.3, rather than a blanket assertion that every possible path object has been constructed.
+
+\paragraph{Close the induction by a retract calculation.}
+Write $i:X\to Y=X^+$ for the current expansion and $r:Y\to X$ for its elementary retraction. Since $X$ is cellular and $p_0:PX\to X$ lifts boundary inclusions, choose a section $h:X\to PX$ of $p_0$. Put $u=p_1h$. Both endpoint maps are weak equivalences; from $p_0h=1_X$, two-out-of-three gives that $h$, and then $u$, are weak equivalences.
+
+The joint endpoint lifting property, applied to the actual pushout defining $i$, produces $f:Y\to PY$ satisfying
+\[
+p_0f=1_Y,\qquad p_1f=iur.
+\]
+Thus $iur$ is a weak equivalence. In the arrow category, $iu:X\to Y$ is a retract of $iur:Y\to Y$: use $i$ and $r$ on the domains and the identity on the codomain. The equations
+\[
+(iur)i=iu,\qquad(iu)r=iur,\qquad ri=1_X
+\]
+verify the retract. Hence $iu$ is a weak equivalence, and so is $i$, because $u$ is. Every map used here respects all the operations of the fixed theory. This is the point at which the infinitely many generated composites and coherences are finally controlled.
+
+\paragraph{Remove the cutoff.}
+An exact-boundary test in dimension $k$ needs cells only through dimension $k+1$. Choose
+\[
+q\geq\max\{n+1,k+1\}.
+\]
+The reflected expansion satisfies the test by the fixed-cutoff argument. Its boundary, disk and witnessing homotopy all lie in dimensions unchanged by $R_q$, so they are genuine cells of the original models. Every finite-dimensional test is therefore satisfied before reflection. This proves the claimed all-dimensional elementary-expansion theorem.
+
+\subsection{From expansions to the comparison with spaces}
+
+The theorem supplies the missing hypothesis in Henry's construction. Let
+\[
+I=\{\partial D_j\to D_j:j\geq0\},\qquad
+J=\{D_j\to D_{j+1}:j\geq0\}.
+\]
+Let $W$ denote the homotopy-group weak equivalences. The exact-boundary calculus gives
+\[
+I\text{-inj}=W\cap J\text{-inj}.
+\]
+The small-object argument for $I$ produces cofibration--trivial-fibration factorizations for all maps. Cofibrant objects are retracts of boundary-cellular objects. The expansion theorem extends to these retracts, and then to transfinite $J$-cell extensions with cofibrant source. Applying the small-object argument for $J$ therefore gives trivial-cofibration--fibration factorizations when the source is cofibrant.
+
+This is a \emph{left semi-model structure}. Its second factorization and corresponding lifting axiom are required only for maps with cofibrant domain. Omitting that restriction would state a stronger result than the proof supplies. Every object is fibrant: a unit on a cell extends it across a source-face inclusion. The detailed transfer is Corollary 5.1 of \cite{late-openai-homotopy}, using the same structure as Henry's Theorem 5.3.5 \cite{late-henry}.
+
+The final comparison packages the finitely cellular models into a cylinder category. The cylinder for a generating cell is particularly visible:
+\[
+D_j\amalg_{\partial D_j}D_j
+\longrightarrow D_{j+1}\longrightarrow D_j.
+\]
+The first map attaches the connecting cell, while the last collapses it to a unit. One endpoint is an elementary expansion and is therefore a weak equivalence; the collapse is a weak equivalence as well. Finite cellular induction constructs relative cylinders for all finite models.
+
+Henry's completion of this small cylinder category consists of presheaves taking its initial object to a singleton and cofibration pushouts to pullbacks. The free construction of the coherator identifies that completion with its original algebraic models, not with a differently chosen weak-groupoid theory. The distinguished globe $D_0$ is homotopically terminal: boundaries in it can be filled. Together with the free-stage lifting argument, this makes the finite-model category a cylinder coherator \cite[Proposition 5.3.7 and Corollary 5.3.12]{late-henry}.
+
+Henry's recognition theorem then compares its completion to spaces. The proof compares cylinder coherators with a model built from finite semisimplicial objects equipped with freely chosen horn fillers. Realization of each such horn attachment is an acyclic cell attachment. Cellular induction verifies the realization comparison, and the homotopical uniqueness of cylinder coherators transfers it to the chosen globular theory \cite[Theorem 5.1.2 and \S5.2, pp.~74--81]{late-henry}. The resulting assertion is the Quillen equivalence
+\[
+|{-}|:\operatorname{Mod}(C)\rightleftarrows
+\mathrm{Spaces}:\Pi_\infty,
+\]
+and therefore
+\[
+\operatorname{Mod}(C)[W^{-1}]\simeq\operatorname{Ho}(\mathrm{Spaces}).
+\]
+This is Corollary 5.2 of the 2026 preprint, applying Henry's conditional implication rather than replacing it by a new definition of ``space.''
+
+The scope document explicitly excludes the semi-model construction and this full comparison from its Lean formalization. Their status in this volume is a reading of the written arguments and the cited recognition proof, with the 2026 source retained as an unrefereed claim. The formalized elementary expansion is a precise and substantial intermediate assertion; it is not itself a formal certificate of every step in the displayed equivalence.
+
+For the programme, the resulting distinction is useful. Ordinary groupoids already organize paths without arbitrary base points. Weak higher coherence is needed to retain spheres and the relations among higher cells. Presheaf and category models establish that many combinatorial languages can describe spaces. The coherator comparison asks whether the particular freely generated globular language proposed in the programme has that same expressive power. The elementary-expansion argument addresses exactly the step where a seemingly harmless algebraic extension could otherwise create uncontrolled homotopy.

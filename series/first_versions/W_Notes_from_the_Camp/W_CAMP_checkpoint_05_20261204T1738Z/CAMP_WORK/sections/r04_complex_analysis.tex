@@ -1,0 +1,238 @@
+\section{Primitives, Cauchy's theorem and power series}
+\label{sec:complex-analysis}
+
+The course preserved in cote~119, scans~166--177 and~184--185, builds the
+rigidity of complex differentiation from line integrals.  Its order is
+significant.  Periods first detect primitives; a shrinking-rectangle
+argument then proves Cauchy's theorem using only the existence of the
+complex derivative.  The Cauchy kernel produces power series, after which
+Morera's converse becomes legitimate.  Reversing the last two steps would
+hide an unproved assertion about derivatives of holomorphic functions.
+We follow this mathematical order, with modern notation; compare
+\citet[\S\S1--3]{Tao2016Cauchy}.
+
+\subsection{Periods are the obstruction to a primitive}
+
+For a piecewise $C^1$ path $\gamma:[a,b]\to U\subset\mathbb C$ and a
+continuous function $f$, define
+\[
+ \int_\gamma f(z)\,dz
+   =\int_a^b f(\gamma(t))\gamma'(t)\,dt,
+ \qquad
+ \left|\int_\gamma f(z)\,dz\right|
+   \leq \operatorname{length}(\gamma)\sup_\gamma|f|.
+\]
+The integral is the sum over the finitely many smooth pieces; refinement
+of the subdivision does not alter it.  The one-variable substitution
+formula proves invariance under orientation-preserving changes of
+parameter.  Reversing orientation changes the sign, and concatenation
+adds integrals.  These elementary rules explain the cancellation of
+internal edges in every later subdivision argument.
+
+The same definition applies to a continuous one-form
+$\omega=P\,dx+Q\,dy$, by integrating
+$P(\gamma)x'+Q(\gamma)y'$.  On a connected open set, such a form has a
+$C^1$ primitive exactly when its integral around every piecewise smooth
+closed path is zero.  To understand the sufficiency, fix a base point and
+integrate along a path to the variable endpoint.  Polygonal paths exist:
+the set reachable from the base point is both open and relatively closed,
+since a sufficiently small disk permits one more straight segment.
+Vanishing periods make the integral independent of the chosen path.
+Varying the last endpoint along a horizontal or vertical segment gives
+$F_x=P$ and $F_y=Q$, using continuity of the coefficients.
+The necessity is the fundamental theorem of calculus along a path.
+Two primitives differ by a constant on a connected domain.
+
+For the special form $f(z)\,dz$, these derivatives become
+$F_x=f$ and $F_y=if$, so $F$ has complex derivative $f$.
+For a general real-differentiable complex-valued function, complex
+differentiability is equivalent to
+\[
+ F_y=iF_x;
+ \quad F=P+iQ\ Longrightarrow\ P_x=Q_y,\quad P_y=-Q_x.
+\]
+Existence of partial derivatives at a point alone does not establish real
+differentiability; continuous partial derivatives in a neighborhood do.
+This distinction is explicitly part of the teaching text.
+
+The course calls a continuous form \emph{closed} when it has local
+primitives.  With merely continuous coefficients one should not silently
+replace this by an expression involving derivatives of $P,Q$ that need not
+exist.  The useful equivalent test is vanishing of the integral around
+every axis-parallel rectangle together with its interior in the domain.
+Locally this constructs a primitive by the two paths around a rectangle.
+Conversely, cover a compact rectangle by neighborhoods with primitives;
+a sufficiently fine rectangular grid lies in that cover, and internal
+edges cancel.  A Lebesgue number for the finite open cover supplies the
+required common mesh.  On a disk, the two axis-parallel paths from its
+center to a point remain in the disk, so this test constructs one
+primitive throughout the disk.
+
+\begin{example}[A locally exact form with a nonzero period]
+On an annulus $r<|z|<R$, the form $dz/z$ has local logarithmic primitives.
+For $\gamma(t)=\rho e^{it}$, $0\leq t\leq2\pi$, direct substitution gives
+\[
+ \int_\gamma\frac{dz}{z}=\int_0^{2\pi}i\,dt=2\pi i.
+\]
+Thus no global primitive exists on that annulus.  Local differentiability
+does not remove the topological obstruction measured by this period.
+\end{example}
+
+\subsection{Why the shrinking-rectangle argument works}
+
+Let $f$ be complex differentiable at every point of an open set containing
+a closed rectangle $R$.  No continuity of $f'$ is assumed.  Write
+$I(R)=\int_{\partial R}f(z)\,dz$, with positive orientation.
+Bisect both sides of $R$.  Cancellation of common edges expresses $I(R)$
+as the sum of the four smaller integrals.  At least one of them has
+absolute value at least $|I(R)|/4$.  Repeating this choice gives nested
+rectangles $R_n$ with
+\[
+ |I(R_n)|\geq4^{-n}|I(R)|,
+ \qquad
+ \operatorname{diam}R_n=2^{-n}\operatorname{diam}R,
+ \qquad
+ \operatorname{length}(\partial R_n)=2^{-n}\operatorname{length}(\partial R).
+\]
+Compactness and shrinking diameters give a single common point $z_*$.
+Complex differentiability at that point writes
+\[
+ f(z)=f(z_*)+f'(z_*)(z-z_*)+r(z),
+ \qquad |r(z)|\leq\eta|z-z_*|
+\]
+on a sufficiently small neighborhood, for any prescribed $\eta>0$.
+The constant and linear terms have polynomial primitives and integrate
+to zero.  Consequently, for all sufficiently large $n$,
+\[
+ |I(R_n)|\leq
+ \eta\,4^{-n}\operatorname{diam}R\,
+                   \operatorname{length}(\partial R).
+\]
+Comparison with the lower bound cancels $4^{-n}$.  Since $\eta$ is
+arbitrary, $I(R)=0$.  This is Goursat's mechanism in the rectangular form
+used on the page.  Keeping the absolute values on both sides is essential;
+the integral itself is complex.
+
+The rectangle criterion now says that $f(z)\,dz$ has local primitives.
+There is a useful intermediate extension.  If $g$ is continuous on a disk
+and holomorphic except possibly at one point, its rectangle integrals
+still vanish.  Split a rectangle by the horizontal and vertical lines
+through the exceptional point; it is now a corner of each affected piece.
+Move an edge a distance $\varepsilon$ to avoid that corner, apply Goursat,
+and pass to the limit by continuity.  A locally finite exceptional set is
+handled in the same way, one neighborhood at a time.
+This argument concerns continuous functions across the exceptional
+points; a pole is not covered by it.
+
+\subsection{The Cauchy kernel produces analyticity}
+
+Suppose $f$ is holomorphic near the closed disk $|\zeta-a|\leq R$ and
+$|z-a|<R$.  The function
+\[
+ g(\zeta)=
+ \begin{cases}
+ \dfrac{f(\zeta)-f(z)}{\zeta-z},&\zeta\ne z,\\
+ f'(z),&\zeta=z
+ \end{cases}
+\]
+is continuous, and is holomorphic away from its one exceptional point.
+The preceding argument gives a primitive on a slightly larger disk, so
+its integral around the circle is zero.  Meanwhile, a geometric expansion
+of $1/(\zeta-z)$ around $a$ shows directly that
+$\int_{|\zeta-a|=R}d\zeta/(\zeta-z)=2\pi i$.
+This proves Cauchy's formula
+\begin{equation}
+ f(z)=\frac1{2\pi i}\int_{|\zeta-a|=R}
+                      \frac{f(\zeta)}{\zeta-z}\,d\zeta.
+ \label{eq:cauchy-formula}
+\end{equation}
+No assertion about analyticity of $g$ at the exceptional point was used.
+
+For $|z-a|\leq r<R$, expand the kernel as
+\[
+ \frac1{\zeta-z}
+  =\sum_{n\geq0}\frac{(z-a)^n}{(\zeta-a)^{n+1}}.
+\]
+The ratio is bounded by $r/R<1$, uniformly along the integration circle.
+Absolute uniform convergence therefore permits integration term by term,
+giving
+\begin{equation}
+ f(z)=\sum_{n\geq0}a_n(z-a)^n,
+ \qquad
+ a_n=\frac1{2\pi i}\int_{|\zeta-a|=R}
+                     \frac{f(\zeta)}{(\zeta-a)^{n+1}}\,d\zeta,
+ \qquad
+ |a_n|\leq\frac{M_R}{R^n},
+ \label{eq:cauchy-coefficients}
+\end{equation}
+where $M_R=\max_{|\zeta-a|=R}|f(\zeta)|$.
+Different choices of $R$ yield the same coefficients, by uniqueness of a
+power series near its center.  Thus the expansion converges on every disk
+centered at $a$ contained in the domain.  Termwise differentiation on
+smaller disks now proves that all complex derivatives exist and that
+$a_n=f^{(n)}(a)/n!$.
+
+\begin{example}[The series and its primitive]
+For $f(z)=1/(1-z)$ on $|z|<1$, the geometric series gives $a_n=1$.
+Its primitive vanishing at zero is
+\[
+ F(z)=\sum_{n\geq0}\frac{z^{n+1}}{n+1}=-\log(1-z),
+\]
+with the logarithm branch defined by that series.  On $|z|\leq r<1$,
+the tail after degree $N$ of the first series is bounded by
+$r^{N+1}/(1-r)$; the corresponding primitive tail is at most
+$r^{N+2}/((N+2)(1-r))$.
+The singularity at $z=1$ explains why a single series centered at zero
+cannot extend its radius past one.
+\end{example}
+
+Morera's theorem can now be read without a circular step.  If $f$ is
+continuous and has zero integrals around all sufficiently small triangles
+(or the rectangle test above), it has a local primitive $F$.
+Then $F'=f$, so $F$ is holomorphic.  The power-series theorem already
+proved says that its derivative is holomorphic; hence so is $f$.
+In particular, a continuous function holomorphic off an isolated point
+extends holomorphically across that point.  Also, a sequence of
+holomorphic functions converging uniformly on compact sets has a
+holomorphic limit: continuity and vanishing small contour integrals pass
+to the limit, after which Morera applies.  This gives another formulation
+of the obstruction to complex approximation in
+Section~\ref{sec:smooth-approximation}.
+
+\subsection{Global conclusions from local coefficient bounds}
+
+If an entire function is bounded by $M$, let $R\to\infty$ in
+\eqref{eq:cauchy-coefficients}.  Every coefficient of positive degree is
+zero.  This proves Liouville's theorem.  More generally, an entire function
+bounded by $C(1+|z|^m)$ is a polynomial of degree at most $m$, since the
+same estimate kills every coefficient of degree greater than $m$.
+For a nonconstant polynomial $P$, absence of zeros would make $1/P$
+entire.  Its leading term bounds it near infinity, and compactness bounds
+it on the remaining disk.  Liouville would make it constant, a
+contradiction.  This is the course's route to the fundamental theorem of
+algebra.
+
+Taking $n=0$ in the coefficient formula yields the mean identity
+\[
+ f(a)=\frac1{2\pi}\int_0^{2\pi}f(a+Re^{it})\,dt.
+\]
+The identity does not characterize holomorphic functions among continuous
+complex-valued functions.  For example, $f(z)=\operatorname{Re}z$ has the
+mean property but violates the Cauchy--Riemann equations.
+It nevertheless implies the local maximum principle for the modulus.
+If $|f(z)|\leq|f(a)|=M$ near $a$ and $f$ has the mean property, rotate its
+values so that $f(a)=M\geq0$.  On every small circle,
+$\operatorname{Re}f\leq|f|\leq M$ and its average is $M$.
+Continuity forces $\operatorname{Re}f=M$ everywhere on that circle; the
+modulus bound forces its imaginary part to vanish.  Varying the radius
+shows that $f$ is constant near $a$.  For a holomorphic function on a
+connected domain the identity theorem extends that constancy throughout
+the domain.  The equality case, rather than a bare triangle inequality,
+is what supplies the conclusion.
+
+The current literature search found formal treatments of these contour
+arguments and their residue consequences, but no change to the hypotheses
+of the classical theorems used here.  The value of the archived sequence
+is pedagogical and mathematical: topological periods, differentiability
+at one limiting point, and uniform convergence of the Cauchy kernel play
+different roles, and each can be checked separately.

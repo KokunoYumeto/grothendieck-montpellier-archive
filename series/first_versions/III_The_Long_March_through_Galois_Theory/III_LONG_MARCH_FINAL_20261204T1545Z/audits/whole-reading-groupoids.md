@@ -1,0 +1,60 @@
+# Whole-book reading by the groupoid and arithmetic reader
+
+Read the continuous plain-text assembly, with the revised section texts for author corrections. The early pass asks whether statements follow with their actual hypotheses. The later pass follows a reader meeting the objects for the first time. Where I wrote a section myself, the comparison by another reader is recorded separately in the 64/146 and 149 and result-by-result audits. The row receipts for the independent III.1–2 checks are in `galois-ledgers-iii1-iii2-groupoids.tsv`. Page appearance after typesetting has its own record.
+
+## III.0 and closing matter, expert reading
+
+- **Reference to the programme.** The opening fixes a date, credits the heirs and the Montpellier holdings, and identifies which edition includes transcribed quotations. Both routes into the book have named destinations.
+- **New findings.** I compared the second cluster of arithmetic results with its proof groups. Nine strict Volume I-B repetitions were identified for consolidation in the front index. The remaining Volume statements differ in hypothesis or conclusion, even where they share a proof page. The ledger preserves both source identities. Status language distinguishes deposited versions from rewritten studies in preparation.
+- **What the reader can do.** Moving two sheets simultaneously gives a specific promise for the ensuing circle calculation. The later questions about descent and an unlabelled drawing are picked up in the book itself.
+- **How this book was made.** The French file counts add up: 1,191 current partners, 85 older partners and 21 absent partners account for 1,297 leaves. Attribution leaves unspecified translation settings unspecified. A finite test of a quotient and verification of a full lifting statement receive different descriptions.
+
+## III.1, expert reading
+
+- **A path is part of the gluing data.** The action by a single turn has two orbits of length twelve on the 24 possible pairs of marks. The component stabilizer solves the integer equality of the two winding numbers; the generalization records the possible contribution from the second homotopy of the base.
+- **The turns one can make at the boundary.** The cyclic-centralizer proof requires the absence of a proper root of the peripheral word. The one-boundary commutator case supplies the point missed by an abelianization argument. The annulus has a common rotation which removes one relative parameter.
+- **Lifting multiplication across a cover.** The nontrivial and trivial maps from the two-element group yield the cyclic group of order four and the split group of that order. Reading on to the associator identifies which compatibility identity supplies a degree-three obstruction.
+- **Reading a surface from the circuits of a graph.** The boundary walk alternates the edge reversal and the cyclic successor. Reordering the four ends of two loops can change three boundary circuits to one, accounting for the difference between the pair of pants and the punctured torus.
+- **Graph paths and symmetries.** I traced the half-edge paths before passage to a chosen vertex group. The same-vertex loop and a path between different vertices impose different endpoint conditions. The construction copying normalized components says exactly where the proposed converse stops.
+- **Four markings.** The full level-four linear group and its central/projective quotient must be distinguished before the octahedral orbit count. The square and its four involutions expose the difference between automorphisms and inner automorphisms. The restored eigenlines locate the character on the stated tautological quotient.
+- **Five markings.** Dropping the moving fifth point yields the four-point parameter; dropping the fourth marking is a different map. The diagonal collision meets a boundary section, and the choice of which stable component survives matters at that point.
+- **Generization.** I traced the homotopy term in the Hopf example, then compared local inertia multiplied by a contact order with a putative splitting across a whole base. The passage from one puncture to several branches explicitly requires an extension result.
+- **The Galois category.** A lifting transporter compares two chosen fibres only up to conjugacy until it is framed. In the quadratic example zero is omitted for the intermediate square covering and filled later; the specialized equal critical values both equal four. This checks the corrected legacy anchor against its actual computation.
+- **Inertia.** I followed conjugation on a based peripheral generator through the passage to an outer action. The even multiplier-one displacement on the three-cusp example is tested using the cyclotomic field's square root of two and the failure of the corresponding higher pure real root field to be normal.
+- **Galois paths.** The two ways of concatenating transported paths give the cocycle law. I checked the dyadic depth-one leading terms separately from the calculation of a finite truncation; the source receipts identify where integral sharpness enters.
+- **Half-turns, poles and the equations on three cusps.** The norm example evaluates the two distinct cyclic operations before imposing invariant lifts. The final pentagon test is an additional condition. The finite-level calculation and the graded literature comparison both preserve the stated level of their conclusions.
+
+## III.2, expert reading
+
+- **Choosing a model.** Replacing the origin of a bitorsor by its right translate conjugates the resulting group isomorphism. This explains why an unpointed transporter yields only its outer class. Effective descent is a separate hypothesis in identifying an actual rational model.
+- **Kummer paths.** The revised classifying fibration places the discrete symmetry group in the quotient of the fundamental group sequence. Its vanishing second classifying homotopy justifies injectivity at the preceding term. The angular covering of the collar supplies a local example.
+- **Spring and comparison of the models.** The sixfold holomorphic quotient and the extension arising from three reflections use different parity groups. I multiplied two distinct involutions by a fixed one to identify the two generators of the even free subgroup; the revised text puts the presentations together.
+
+## III.4, newcomer reading
+
+- **Stable graphs.** Normalizing a node produces two flags even when both lie on one component. Starting with that picture made the genus formula readable: cutting a loop changes the cycle count, while splitting two vertices does not create an extra handle.
+- **Boundary strata.** Keeping track of the chosen node distinguishes the normalization of the boundary from its image. In the four-pointed example one can follow the stabilizer contributions at the three labelled degenerations through the quotient and see why an effective action would give a different weight.
+- **Deformation.** The two branches of a node yield the two factors in the smoothing line. The later reconstruction of flags and normalization explains why one must also remember the incidence maps after components are cut. I checked the placement of the corresponding 147 leaves after the revision.
+- **Normal crossings.** In a bidisk, puncturing one direction leaves one independent loop; puncturing both leaves two. The example of the sphere marked at infinity shows exactly where discarding the link loses the degree-two class. Its primary page 147/180 is assigned here.
+- **Mixed gluing.** Starting with two trivial endpoint groups and integer group on the link separates the contractible space from the suspension of the circle. The elementary example gives a reader a reason to retain the higher gluing rule even when the recovered fundamental group is the same.
+
+## III.8, newcomer reading
+
+- **Faithfulness.** I located the field, its smaller models and the points removed before applying the tripod comparison. Repeated puncturing and gluing enter explicitly. A torus translation explains the need for an arithmetic comparison before recovering a map.
+- **Sections.** A cusp packet is first described by its observable choices. I moved the definition of a point-or-cusp Selmer section to its first occurrence to identify what the local witness does before the comparisons begin. The simple quadratic example checks the equality demanded of the two image sections.
+- **Recovering morphisms from relative étale topoi.** The opening defines the small étale topos and the closed-point condition on maps. Identifying the affine line as a test target makes it possible to follow the Kummer reduction; later calculations distinguish field recognition from the numerical structure with an extra choice of scale.
+- **Separating points over finite fields.** The worked collision begins with two rationally labelled points rather than an unqualified pair of closed points. A first reader can follow how residue-field degrees enter the finite count and why testing a given pair with one cover asks a different question.
+- **Torsion in a theta divisor.** The elementary obstruction is the bound of two on the intersection with a nonzero translate. Three points in one short torsion progression violate it. On a finite fibre the conclusion is positive primitive rank, while ordinarity is the stronger geometric generic result.
+- **Which boundary controls finite generation?** The definition of the quotient lists the original divisors at which wild inertia is killed. Blowing up can introduce a new divisorial valuation; the two quotients and the scope of the single-curve criterion can consequently be kept apart from the beginning.
+
+## III.5, newcomer reading
+
+- **Realization.** Starting from the finite discrete example reveals why a geometric quotient of orbits can throw away a stabilizer. The classifying-space construction later in the section supplies an actual fibre carrying the group.
+- **Arithmetization.** Tracking how a symmetry acts on the constants before asking it to lift makes sense of the two projections. The comparison between a splitting and a fibre-product description now has a test object for each operation.
+- **Cellular maps.** Following the two colors of a bipartite map around an edge specifies how its third permutation is obtained. In the polygon quotient the two branch indices two and the remaining index equal to the polygon order account for its exceptional orbits.
+- **Elliptic cells.** The square model distinguishes a map of degree four from the number of fixed points of a rotation. On the hexagonal lattice the norm of the rotation minus the identity gives three fixed points. Counting on the lattice made both claims accessible without a figure.
+- **Low moves.** The Euler calculation gives 22−48+28=2. The arc comparison explains the permission for certain repeated endpoints and why connectivity in a larger complex does not settle completeness for a restricted list of moves.
+- **Five configurations.** The stabilizer orders 10, 6 and 4 give sizes 12, 20 and 30 for the three labelled orbits. An explicit antiholomorphic example squares to a cube-root rotation and demonstrates why one must assume an involution to deduce a real circle.
+- **Tower operations.** With six equally spaced marks, the formula that reverses the cyclic numbering leaves six possible phases. Sewing two cuffs of one pair of pants produces one loop and one leg and raises the genus to one; matching only the number of positions would lose the phase.
+- **Pants.** Multiplicities 3, 5 and 4 give cuff degrees 9, 7 and 8. The nine bigons and two triangular regions independently verify the twelve edges. The adjoining seven-valent cuff can be matched before choosing a phase.
+- **Class field.** The quadratic example first identifies which of the three downstairs loops switches the sheets, and the list of four punctures upstairs then has a direct geometric meaning. The framed Tate-module and reciprocity calculations are signposted as a subsequent arithmetic extension of this exercise.

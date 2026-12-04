@@ -1,0 +1,39 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{archive-portable}[2026/12/04 portable reading projection for Book VI]
+% This branch is used only when the archive's specialist Lua font and
+% annotation packages are absent. Text uses the fonts of the parent book.
+\RequirePackage{amsmath,amssymb,mathtools,mathrsfs,graphicx,xcolor}
+\RequirePackage{newunicodechar,enumitem,array,tikz,tikz-cd}
+\usetikzlibrary{arrows,arrows.meta,calc,positioning,matrix,decorations.pathreplacing}
+\tikzcdset{ampersand replacement=\&,nodes in empty cells}
+\pdfextension mapfile{+rsfs.map}
+\newcommand{\ArchiveFrenchName}{\ifArchiveFrench Note en marge\else Marginal note\fi}
+\providecommand{\cotefile}[1]{}
+\providecommand{\scanpage}[1]{}
+\providecommand{\mspage}[1]{\textsuperscript{\scriptsize #1}}
+\long\def\deleted#1{}
+\let\xout\deleted
+\let\sout\deleted
+\newcommand{\inserted}[2][]{#2}
+\ExplSyntaxOn
+\NewDocumentCommand{\handwritten}{m}{\ifmmode\tl_if_in:nnTF{#1}{$}{\text{#1}}{#1}\else#1\fi}
+\ExplSyntaxOff
+\let\hand\handwritten
+\renewcommand{\figure}[1]{#1}
+\long\def\BookVIFirst#1|#2\BookVIEnd{#1}
+\newcommand{\unsure}[1]{\BookVIFirst#1|\BookVIEnd\ifmmode{}^{?}\else\textsuperscript{?}\fi}
+\newcommand{\illegible}[1]{\ifmmode\text{[\ldots]}\else[\ldots]\fi}
+\newcommand{\margin}[1]{\ifmmode\text{\scriptsize #1}\else\par\smallskip\noindent\emph{\ArchiveFrenchName.} #1\par\smallskip\fi}
+\newcommand{\diagram}[1]{#1}
+\newcommand{\abbr}[1]{\ifmmode{}^{\mathrm{#1}}\else\textsuperscript{#1}\fi}
+\newcommand{\wordsign}[1]{\ensuremath{#1}}
+\providecommand{\uline}[1]{\ifmmode\underline{#1}\else\emph{#1}\fi}
+\providecommand{\uuline}[1]{\ifmmode\underline{\underline{#1}}\else\textbf{#1}\fi}
+\let\dashuline\uline
+\let\dotuline\uline
+\let\uwave\uline
+\newcommand{\ArchiveMark}[1]{}
+\newcommand{\ArchiveFlushNotes}{}
+\newcommand{\ArchiveEndScan}{\par}
+\newcommand{\ArchiveCheckNotes}{}
+\endinput

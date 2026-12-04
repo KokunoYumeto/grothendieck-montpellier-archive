@@ -1,0 +1,5 @@
+# Author layout inspection: expanded rearrangements pilot
+
+Rebuilt on 4 December 2026 after the independent mathematical audit and its Pólya-functional repair. The temporary driver is outside the deliverable at `PILOT_EARLY_BUILD/pilot.tex`; it suppresses source-layer calls, which the final book must render with the full package. The expanded standalone pilot has 11 pages. The two-section driver `combined.tex` has 17 pages and includes `sections/02_symmetric_functionals.tex`.
+
+The author rendered all 17 combined-preview pages and visually inspected the three six-page sheets, including all 11 pages occupied by the expanded pilot. The layout has no overlapping formulas, clipped text, or visible missing glyphs. Both fresh LuaLaTeX logs have zero overfull boxes and zero missing-character warnings. Future section references remain unresolved in these isolated drivers and must resolve in the complete book. This is a layout check, not an additional independent mathematical audit; the latter is recorded in `PILOT_REARRANGEMENTS_INDEPENDENT.md`.

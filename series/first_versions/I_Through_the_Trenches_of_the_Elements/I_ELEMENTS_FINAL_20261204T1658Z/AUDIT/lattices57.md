@@ -1,0 +1,15 @@
+# Independent reading of the Poincaré pairing and its local theta coefficients
+
+Read the whole section with the seven cited-result records and their actual theorems (current F1 main source lines 441–646 and local harmonic Theorem 34.3), and 62/085 in French and English. The analytic passage's numerical theta discussion first removes the factor of one period; this is appropriate contextual evidence, not the source of the formal theorem. No distinct FIELD, IDEA or LITERATURE record is assigned to this subsection. Checked the neighboring formal-group convention for the actual Cartier dual and the seven page destinations in the section.
+
+- I. The two initial terms give respectively p! times ∓1/p, hence unit derivatives. This works also at two. Requested explicit origin of the rational splitting and the correct all-prime denominator proof for arbitrary gauges and tensor powers, as the first unit derivatives only obstruct integrality and the precise positive odd-prime contraction computation is for a special frame.
+- J. At scale a≥p the pure normalized exponential has infimum zero; the boundedness conclusion remains for a surviving nonzero integral prefactor, but its infimum need not be zero. The distinction appears in the text.
+- K. For p=h=3 and j=1,2 one has k=2,1, S=4,1 and the weights 9/20,3/8. Subtracting from s=1/2 gives 1/20,1/8. The path condition requires a unit scalar and a first unit dual coordinate.
+- L. At N_m=p^k q^m+1 the additive integer a has zero contribution to the limiting ratio. At p=h=3 the pure slopes p^j/(q−1) equal 3/26 and 9/26; for an arbitrary nonvanishing prefactor only the lower bound is asserted.
+- M. Comparing v_p(c)+2w to s forces max(w_k,(s−v_p(c))/2). For integer valuation −M the resulting slope is (s−M)/2, as given. The unramified restriction is explicit.
+- N. Positive mixed weight, absence of XY, and integral coboundaries are all present. Honda and dual slopes differ for h>2. Integral Hom is torsion-free, so rational vanishing of the map suffices. The digit-sum error is kept in the bound.
+- 34.3. The two differential contractions in consecutive summands cancel by (a−i)(b−i) times the binomial pair equalling (i+1)^2 times the next pair. For p=h=3, j=1,r=1 the predicted valuation is 1 on bidegree (3,27); its limiting ratio is 1/20.
+
+Pending source-level amendment for I and author recheck. No private text was used in the selected extract.
+
+Rechecked the replacement argument. Rational integration first solves the scalar logarithmic cocycle, then the closed differential gives the dual correction. The invariant ambiguity is distinguished from change of integral frame. For a bounded series with negative least coefficient valuation ν(B), substitution by [p] cannot decrease that valuation, whereas the p-power cocycle identity forces the valuation of its right side to equal pν(B), a contradiction. Nonzero k has nonzero characteristic-zero differential, so the argument applies to every tensor power specified. The revision has passed independent audit, SHA-256 c9e96ac33b135ea63bc13590e54981ec6680eeb3c9d3067682a148122597404e.
