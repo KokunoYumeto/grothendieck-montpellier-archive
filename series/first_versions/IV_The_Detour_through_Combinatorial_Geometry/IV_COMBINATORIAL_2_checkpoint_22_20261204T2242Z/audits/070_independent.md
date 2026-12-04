@@ -1,0 +1,13 @@
+# Unit 070 — whole independent audit
+
+**PASS**, 4 December 2026. Root is a distinct instance from quadratic_writer. The entire original mathematical chapter and every adopted primary proof were independently read, checked and tested. The writer then made a bounded current-status revision; root read its complete diff against the captured original, checked the actual later primary statements and reviewed every final appearance.
+
+Main SHA-256: `bd2fc33834ddcacc68ab4c2b593a104b12101e957b8eb463663ffd1b3c905c25`. PDF SHA-256: `9b4ec16d7805f2fe966202f22d1081326d33190c524e32440882019d5c2490f3`, 185739 bytes, thirteen pages. All twelve authored pages and the temporary bibliography were reviewed. Revised pages9–13 were freshly personally viewed; unchanged pages1–8 were independently rendered at the original scale and proved pixel-identical to the previously personally viewed images, whose hashes were also verified. The final build has no overfull boxes or missing characters; the final normalized ten-word check has no matches.
+
+The 28 manual decisions and 42 independent events are individual records of completed work. The thirteen fresh exact certificate records cover complete small spectra, all small plane scores, actual higher-dimensional constructions and the entire rational algebra of the older spectral argument. They are separate from the writer's nine-record certificate and do not claim formal replay or proof of the newly reported broader results.
+
+The adopted four/five-translation proof is fully explained and unchanged. The later dossier is accurately reported with exact ranges, its separate pin, fifty residues and explicit status limits. The used module was read completely, but imported dependencies of the later reports were not adopted. No local Lean execution or measured axiom certification is claimed. The older printed theorem's exact title and the generated-page merge-date provenance were corrected in the supporting records.
+
+Actual independent primary consultation totals thirty-two original PDF images: all twenty Johnson–Ravi pages, seven Lee pages and five Samotij–Sudakov pages. The complete used proofs and precise unread scopes are recorded in `work/070_root_source_reading.md`. All three cross-unit labels exist. Five bibliography records and the associated amendments await controlled whole-book merge.
+
+The newly observed Lee expectation identity has a separate actual-source confirmation by the writer and an independent 379-subset check. It changes neither the used theorem nor the chapter and is confined to the findings amendment. This whole independent unit audit is closed; whole-book assembly and its final two readings remain separate gates.

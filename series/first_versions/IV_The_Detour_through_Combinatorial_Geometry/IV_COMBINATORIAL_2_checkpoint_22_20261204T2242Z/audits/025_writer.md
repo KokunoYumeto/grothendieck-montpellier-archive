@@ -1,0 +1,11 @@
+# Unit 025 — writer closure
+
+Date: 4 December 2026. Writer: GPT-6 Astra Pro, inherited effort, root instance. Status: **writer complete; independent audit pending**.
+
+The complete unit develops all nine original destinations: seven manuscript leaves and two ideas. It reads the three additional bilingual leaves needed for the latter idea. The chapter treats the elliptic multiplicative cover, oriented and unoriented pole data, trace test, both real lattice norm quotients, circle torsor/Hermitian duality, the canonical pointed-disk tangent gauge, reciprocal sewing phase, polar gauge reconstruction and the normal line of a node. Examples compute modulus and twist, a free half-period real involution, conformal radius at an arbitrary point of a disk, two different radius pairs with one tensor, and branch-coordinate covariance. Higher cap reconstruction remains a stated question for the assigned later units, not an inference from first-order data.
+
+The final standalone PDF has seven pages, all personally viewed. It has no overfull boxes and no missing characters; the unmodified normalized ten-word comparison found zero matches. The final source and PDF hashes are in `025_writer_receipt.json`. There are 15 manually authored coverage rows and 14 writer check events. The fresh exact certificate passes 67 records, including 1,240 finite phase pairs. Its scope is algebraic identities and finite models, not a purported computer proof of analytic uniformization or deformation theory.
+
+The complete actual consultation scopes are in `work/025_writer_source_review.md`. All ten bilingual leaves were read, all ten French render pages were viewed, and the initially clipped 053 diagram was separately rerendered and viewed at full width. The used Webb and Wolpert proofs were read at their supplied sources and checked against actual primary PDFs. Current Hexagon sewing results were reviewed only for their landing-page scope and provenance here; their proofs remain assigned to later complete units. The two exact bilingual passage ranges are recorded separately.
+
+The independent reviewer must check the orientation/multiplier convention, integral norm computation, inverse dual pairing, tangent-disk invariance, and first-order versus finite plumbing distinction, as well as every coverage row. No independent PASS is inferred from this writer closure.

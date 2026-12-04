@@ -1,0 +1,20 @@
+# Unit 029 — whole-unit writer audit
+
+Writer: root, GPT-6 Astra Pro, inherited effort. Date: 4 December 2026. **Whole unit complete and frozen for a different-instance independent audit.** Exact source and PDF hashes are in `029_writer_receipt.json`.
+
+The two baseline assignments are fully developed: CAP-C, the exact graph image theorem, and the used inverse-grafting result of Mondello. Twenty-six individually authored row decisions additionally cover nine complete bilingual source dependencies, two historical hook groups, the actual November-2026 Yu comparison, two precise source-version records and ten worked developments. Twenty-seven events record actual source, proof, example, boundary, computation and page checks. The baseline Part A/Part B registers remain unchanged.
+
+The chapter proves every part of its graph theorem. Distinct flags give the incidence Gram matrix with multiplicities two for edges and one for legs, including loops. The pulled-back positive component Hessians imply local invertibility and global injectivity. Compact-simplex support margins and the summed area defect then prove properness into the support domain and full surjectivity. Normalized cap derivatives recover each intrinsic tensor and all phases. The common preferred-modulus torus gives both strong retractions, intrinsic frame covariance, finite equivariance and variation over marked-normalization charts. An all-positive length ray supplies the compact-target counterexample to properness in the unrestricted fiber. The sharp separating and loop ranges,16 and1, are derived from the actual extremal maps. The external-domain and finite-type-algebraic-curve qualifications receive complete proofs.
+
+Actual sources were consulted at the precise fresh and reused scopes in `029_writer_source_review.md`. Both complete versions of the used graph proof were read. The current combined manuscript is distinguished from the publicly posted componentv1; the baseline v2 attribution is staged for correction rather than silently propagated. The whole used published Mondello section was freshly reconsulted. The current Yu preprint is used only through its complete §§2–5, all thirteen corresponding original pages being viewed. Its later chain/homotopy comparison proofs are not relied upon. No new mathematical finding was made during029, and no earlier finding has entered the chapter.
+
+The fresh eleven-record certificate checks1,278 connected small graph configurations,5,718 positive leading minors of explicit algebraic test Hessians, every displayed incidence and mixed derivative formula, both actual slit/half-plane pullbacks, dimension/Euler identities and exact frame covariance. Its scope is explicit: these test matrices are not numerical calculations of unknown canonical-cap Hessians, and the analytic theorem is established by its proof, not by finite extrapolation.
+
+All nine final PDF pages have been personally read and viewed: seven authored pages, the intentional standalone-wrapper blank and the temporary bibliography. The final build has no overfull boxes and no missing characters; the mandated normalized ten-word check is zero. Cross-unit reference placeholders and temporary bibliography text are properties of the standalone wrapper and remain for final assembly, where the actual already-present labels and bibliography keys must resolve. The two exact bilingual hook groups have been checked for complete passages and nonoverlap with earlier selections.
+
+Frozen source: `0fc55906cf9b953f42085ee06582b99323ea02fa9873e55e45064a5aa61038a2`.
+Frozen nine-page PDF: `bb9100e59e7d9266e7ccf4afeda4e9bf8df2b1f3427cc661699703e90d36dcde` (162,014bytes).
+
+## Independent closure —4December2026
+
+Maps completed the whole distinct-instance independent audit at unchanged source/PDF hashes, with26manual decisions,15events,11fresh independent certificate records, all used proof sources and all9final pages inspected. No repairs or new findings. See029_independent_receipt.json. Writer status and row decisions are synchronized; baseline registers remain unchanged.

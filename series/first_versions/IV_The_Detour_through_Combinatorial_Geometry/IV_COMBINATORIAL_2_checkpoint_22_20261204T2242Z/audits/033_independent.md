@@ -1,0 +1,15 @@
+# Unit 033 — whole independent audit: PASS
+
+Reviewer: maps_writer. Date: 4 December 2026. Writer: root.
+
+The complete convex toric-fiber chapter passes at unchanged main SHA-256 `350c4fbe543f525361ae5e3c60af033d623bcc7e1d10cd8f51345f02e06b7553` and PDF SHA-256 `16fc199b617cc5e9cee80e31c5967b848598145ea4099931b5fd90789ed1c80e`. The PDF contains nine pages and 157,935 bytes. All final appearances were personally inspected. No chapter repair was needed.
+
+The review covers the original CAP-G assignment and all twenty-four additional historical, primary-source, classical-dependency and worked-development destinations. Twenty-five manual decisions and twenty-one review events are separately recorded. The actual consultation and proof analysis are in `work/033_maps_source_reading.md`; the source receipt contains thirty-five precisely scoped original/reuse objects. All seven used original public-paper pages and both historical reinspections were personally viewed.
+
+The actual public v1 definitions and entire Theorem A proof through Lemma 2.1, Proposition 2.2 and Corollary 2.3 were independently read, together with the complete supplied current Theorem G proof. The public record was opened independently. The consolidation notice is treated as a supplied provenance document, not a verified public version. The already independently checked Mondello, radius, recession, graph-image and exact-radius proofs are reused at their exact scopes and hashes; the precise current dependencies were reconsulted.
+
+The common image, dimension of the logarithmic fiber, sum/difference decomposition, translated orthant, positive restricted Hessian, normalized-sequence recession argument, finite closed minimum and strict exclusion of a boundary minimum all check. The endpoint continuity argument needed before integrating the negative inward derivative is explicit. Joint analytic inversion, balancing deformation, arclength identification, frame covariance, finite stabilizers and coarse quotient qualifications are correct. All one-seam interval endpoints, numerical rows, elementary-model roots and full-disk distinctions are fully worked and consistent with the sources.
+
+The fresh independent nine-record certificate imports no writer implementation. It includes every oriented partial pairing through six flags, coupled Hessian controls, both an infinite-barrier and a finite-boundary convex model, stable connected multigraph dimensions, frame and quotient controls, and independent length-variable bisection of the actual gamma-radius fibers. All printed values are confirmed. Numerical portions are explicitly noninterval and do not replace the global proof.
+
+There are no new mathematical or source-only findings from this audit. The exact normalized ten-word scan is zero. All fourteen labels and three bibliography keys exist; eleven external targets and the temporary bibliography await ordinary assembly. The seven authored pages, standalone blank verso and references are clean. Final structured receipt: `033_independent_receipt.json`.

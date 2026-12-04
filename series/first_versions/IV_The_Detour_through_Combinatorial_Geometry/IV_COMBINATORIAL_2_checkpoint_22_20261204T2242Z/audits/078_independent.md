@@ -1,0 +1,15 @@
+# Unit 078 — independent audit PASS
+
+**Reader:** GPT-6 Astra Pro; inherited effort; continuation quadratic writer independent reader. **Date:** 2026-12-04.
+
+The entire unit is independently approved at main SHA-256 `74aa1616072b176122e32f220e8a6f3e25cdeba7fe0c930d0927c8e3d84c65ac` and PDF SHA-256 `3ce5987ba55b035e887187e0549a2b94ff709de94140ed20acb15c79c7c59fb9`. All **46** individually written coverage decisions are in `078_independent_rows.tsv`: the 43 original destinations, two Jones additions and one passage hook. The 22 audit events are in `078_independent_checks.tsv`; exact source hashes and consultation scopes are in the separate source receipt and hash manifest.
+
+I read all 36 assigned bilingual source leaves and the three dependencies, viewed all 41 original-source rendered pages, and consulted every used primary proof. Beauville's actual centralizer-kernel/normalizer argument and Faber's fixed-pair/descent arguments were freshly read, with the complete earlier 077 proof and image work explicitly reused. Jones's complete used Section 3 was read on the actual PDF and both source pages viewed. Official arXiv metadata was independently checked, and the published Faber proof is not falsely claimed to have been accessed.
+
+Seven small repairs were requested and accepted: the missing two-involution step before S4 parity; visible versus doubled normalized counts; invariance under every nontrivial power; separation of the 070 discriminant question from the 071 larger-root comparison; an explicit finite realization answering 074; derivations of all internal subgroup counts; and the trivial-centralizer exclusion of an identity powered product. The complete revised text was read again.
+
+The fresh independent certificate has **65 passing records**, importing no writer results. It independently constructs the complete 156-subgroup lattice of S5 and checks all nineteen class representatives and normalizers, nine abelian classes, six internal class counts, seven element centralizers and the square identities. It independently obtains all 96 tetrahedral and 216 octahedral generating triples, marking and conjugacy classes, a separate Mobius inversion, all three flag-fiber models, projector and power identities, and all seven exact golden-root rows. These finite computations corroborate the chapter's written proofs.
+
+The new bounded positivity observation has a separate nine-check confirmation and remains solely in the findings fragment. The earlier Part A A5 recount is not promoted into a new exhaustive chapter theorem. No source witness, completed reading record, global register or OUTLINE was edited by this audit.
+
+All **13 final PDF pages** were personally viewed at the frozen hash. There are no overfull boxes, missing characters or historical ten-word matches. Cross-unit references left to the whole-book assembly are: eq:pgl2-class-invariant, subsec:finite-projective-groups, subsec:projective-galois-descent. There is no unresolved mathematical or coverage repair within unit 078.

@@ -1,0 +1,15 @@
+# Unit 031 — whole independent audit: PASS
+
+Reviewer: maps_writer. Date: 4 December 2026. Writer: root.
+
+The complete exact cap-radius chapter passes at unchanged main SHA256 `31287a239b7574a6014e3f37f098a7bb85ffa44fb8fa6542cf04af1f7f8349c7` and PDF SHA256 `b01202c460a734e4bb0114215bd1f01f068b54a08d5cee20298daafc95dd40d5`. The PDF has seven pages and 148,547 bytes. All final appearances were personally inspected. No chapter repair was needed.
+
+The audit covers both baseline destinations and all twenty additional manuscript, passage, literature, current-work and worked-development obligations. The twenty-two independently written decisions are in `031_independent_rows.tsv`; twenty detailed review events are in `031_independent_checks.tsv`. The actual source consultation and its limitations are recorded in `work/031_maps_source_reading.md`, with hashes and scopes in `work/031_maps_source_receipt.json`.
+
+The complete current and predecessor exact-radius proofs were independently read. All five complete bilingual manuscript leaves were freshly read, the original appearances were reused from this same reviewer's completed unit 026 audit, and scan 076 was personally viewed again. The actual 2021 monodromy/cap-coordinate argument was consulted in full through Sections 3.2–3.4. The 2023 comparison uses the actual arXiv v2 formula and tangent frame; its global numerical/conformal-block construction is not adopted as a proof. Every DLMF input was checked at its precise formula and parameter/branch scope. Twenty-three fresh primary appearances, including three additional source-candidate context pages, were personally viewed.
+
+The Wronskian, the continuous cusp lift, the adjacent geodesic, the reciprocal cap derivative, the continuous gamma bracket and duplication factor, both strict-positive integral arguments, both endpoint constants, the analytic inverse, the Cartesian determinant and the full-twist generator all check. The fresh independent thirteen-record certificate passes. Its exact algebra and numerical corroboration are clearly separated; it does not replace the analytic proof with finite sampling. All displayed numerical values agree with independent evaluation and bisection.
+
+The original source identity/version amendment is accepted: the public radius-domain component is not relabelled as a posted explicit-gamma successor. The two existing Tadpole v2 source observations are independently confirmed in a separate findings file; two additional bounded unused display candidates remain separate pending a second reader. None enters the chapter. No human or formal verification of the supplied manuscript is asserted.
+
+The normalized ten-word scan is zero. All thirteen reference labels and five citation keys are present, with staged bibliography entries accounted for. The three external section targets and temporary references remain ordinary whole-book assembly dependencies. Main text, equations and table have no layout defect. Final structured receipt: `031_independent_receipt.json`.

@@ -1,0 +1,246 @@
+# Quadratic forms, lattices and modular curves: manual field inventory
+
+Reader: GPT-6 Astra, inherited parent effort, `/root/read_quadratic`. Sources below are the actual supplied TeX, read in full unless a different boundary is expressly stated. A posted claim is not converted into a refereed theorem by our reading. Detailed checks describe what this reader did; external rational universality theorems are dependencies, not newly re-proved results.
+
+## Hexagon2611.00953v1 — Kim's universal octonary form over real quadratic orders
+
+**Complete source read:** `source/field/hexagon/2611.00953v1/kim_octonary_orders.tex`, including all proofs, source comments, provenance and bibliography. Published on Hexagon23 November2026 according to the supplied registry. The registry's author field names Scott Kominers, but the actual paper credits **Mira Dot** as author and **Scott Duke Kominers** as communicator. Its provenance explains that Mira Dot is the publication name of Kominers's OpenAI assistant, which formulated/proved the extension and wrote the manuscript; Kominers checked it, edited it and accepts responsibility. Preserve this distinction in attribution. The registry's `no-human-author-claimed` describes the authorship category, not the absence of a named responsible communicator.
+
+**Decision:** Include in `sec:quadratic-universality`, as an arithmetic continuation of the quadratic-order and lattice discussion. The fundamental discriminant versus order discriminant distinction gives a particularly direct link to the integral quadratic-algebra strand. Standing: posted on Hexagon without refereeing; complete targeted proof reading by us, no fault found in the three stated results. Do not describe it as independently refereed or formally verified.
+
+### Theorem1, `thm:main`: exact classification
+
+Let R be an order in a real quadratic field and ε>1 its fundamental totally positive unit. The form
+
+\[
+Q(x,y)=x_1^2+\cdots+x_4^2+\epsilon(y_1^2+\cdots+y_4^2)
+\]
+
+represents every totally positive element of R if and only if R=Z[ε]. Equivalently the order discriminant is T²−4 for an integer T≥3. “Totally positive” means positive in both real embeddings; “universal” here concerns represented elements, not embeddings of all higher-rank lattices, which is the different notion in2611.00952.
+
+The sufficiency argument uses the lattice basis (εʲ,εʲ⁺¹). Its rays divide the positive quadrant into unimodular cones, so each positive element is εʲ(a+bε) with nonnegative integers a,b. Lagrange's four-square theorem represents a+bε. The invertible change of variables (x,y)↦(εy,x) multiplies Q byε, so all j follow.
+
+For necessity, put δ=√Δ and choose the least integer m>δ of the same parity asΔ. The element α=(m+δ)/2 generates the order and has conjugate between0 and1. In a hypothetical positive decomposition ofα, each summand's α-coordinate would be a positive integer, impossible because the coordinates add to1. Thusα is indecomposable. If its norm were1, it would be a power ofε and generate the whole order, contradicting R≠Z[ε]. Its norm is a positive integer belowδ.
+
+Any representation of an indecomposable by Q has only one nonzero summand. Hence every indecomposable must be a square orε times a square, and must have square field norm. Choose a nonunit indecomposable of smallest norm and use z↦εz′ to put it in the form u². If u were totally positive, indecomposability of u² would imply indecomposability of u, with smaller norm. Thus u has mixed signs. It is primitive, so complete it to an integral basis(v,u). The functional F(z)=z|u′|+z′u takes its smallest positive lattice valueδ on every point v+ru. Consequently every positive norm value on that line is the norm of an indecomposable.
+
+The norm polynomial is P(r)=−kr²+βr+C, with k=|Nm(u)|≥2 and β²+4kC=Δ. Translation and sign reversal arrange0≤β≤k. The earlier norm bound yields Δ≥k⁴+4>k(k+1)². Ifβ<k, adjacent positive values P(0),P(1) differ by at most k but lie above a point where consecutive squares are more than k apart. Ifβ=k, compare C and C−2k; the paper checks k=2,3,4 separately and uses the ordinary square-gap bound for k≥5. A positive nonsquare norm therefore occurs, contradicting the square-norm consequence of universality. The integrality, positivity and square-gap estimates have all been checked in the supplied proof.
+
+For the final discriminant equivalence, a norm-one generator has polynomial x²−Tx+1. Conversely a generator of discriminant T²−4 is the fundamental positive unit: every nonzero conjugate difference in its order is an integer multiple of√Δ, whereas any smaller positive unit would have a smaller positive difference. This uses the order lattice, so it applies to nonmaximal orders as asserted.
+
+**Worked comparison for the book.** In K=Q(√2), ε=3+2√2 is the fundamental positive unit. The order Z[2√2]=Z[ε] has discriminant32=6²−4, so Q is universal there. The maximal order Z[√2] has discriminant8 and is not generated byε; its element2+√2 is indecomposable of norm2 and cannot be a square orε times a square. The same eight-variable expression therefore fails universality over the larger order. This example demonstrates why field-level information alone does not settle an integral representation question.
+
+### Corollary2, `cor:conductors`: a fixed field
+
+If D_K is the fundamental discriminant and η the fundamental positive unit of the maximal order, the admissible orders are exactly Z[ηʲ], j≥1. Their conductors are
+
+\[
+f_j=\frac{\eta^j-\eta^{-j}}{\sqrt{D_K}},\qquad
+\#\{j:f_j\le F\}=
+\left\lfloor\frac{\operatorname{arsinh}(F\sqrt{D_K}/2)}{\log\eta}\right\rfloor.
+\]
+
+The conjugate-difference argument proves thatηʲ is already fundamental in Z[ηʲ]; the conductor formula follows from the discriminant of its basis. Strict monotonicity then gives the counting formula. The source comment also records the useful recurrence f_{j+1}=Tr(η)f_j−f_{j−1}, f₀=0. Across all fields, the number of such orders of discriminant≤X is floor√(X+4)−2. These are consequences of the classification and elementary order arithmetic, not separate computational claims.
+
+### Theorem3, `thm:criterion`: sharp criterion sets
+
+Take the rational15-theorem criterion C in the classical case, with b=1 and max C=15, or the rational290-theorem criterion in the integer-valued case, with b=2 and max C=290. If R=Z[ε], T=Tr(ε) and T>b²(max C)²+2, then C∪εC is the unique minimal criterion up to replacing elements by unit-square multiples. It has18 classes in the classical case and58 in the integer-valued case. Thus the integral thresholds are T≥228 and T≥336403 respectively. The theorem allows nonfree lattices; its minimality witnesses are free.
+
+For sufficiency choose vectors representing a andεa for each a∈C. Cauchy–Schwarz bounds both embeddings of their pairings. A nonrational element of Z[ε] has conjugate difference at least√(T²−4). The threshold forces same-block pairings to be rational integral and mixed-block pairings to vanish. The two resulting rational lattices are universal by the rational criterion. Their orthogonality represents a+bε; multiplying by suitable unit squares and using the unimodular cone subdivision reaches all totally positive elements.
+
+For minimality start with a rational lattice whose smallest missing positive value is a∈C. Extend it toR and add lines iε for1≤i<a. Below field norm a², only the classes i andiε occur, since a combination with two positive coefficients has norm≥T+2. The extended lattice represents all those smaller classes but still misses a: embedding bounds force a coordinate on an added line to be a rational integer and then0; averaging the two conjugate values of a putative vector u+εv gives
+
+\[
+a=Q(u+(T/2)v)+\tfrac14(T^2-4)Q(v),
+\]
+
+which forces v=0. Scaling gives a witness missingεa. Adjoining lines for any proposed criterion that omits this unit-square class cannot repair the missing value, because a nonzero added summand bounded by it in both embeddings must have equal norm and hence differ by a unit square. Distinct a have distinct norms. Finally ε can be a unit square in this order only in the norm−1-unit exception T=3, outside the range. This verifies both necessity of every indicated class and the stated disjointness.
+
+The unnumbered conclusion after the proof gives rank≥8 in the same ranges, attained by Kim's form. Each orthogonal rational universal block has rank≥4, and its rank is unchanged on extension fromQ toK. At rank8 the quadratic space splits into two four-dimensional orthogonal subspaces. This is a statement about the quadratic space, not a claim that every rank-eight integral lattice splits as a direct sum overR.
+
+### Dependencies and status limits
+
+The rational15/290 theorems and their sharpness witnesses are the external dependencies used as established background. The paper builds on Kala–Man–Visser–Yatsyna, arXiv:2611.21117v1, for the recent maximal-order criterion and method, but writes out its extension to arbitrary orders. That current source has been retrieved from arXiv; its full proof reading is a separate pending work item, not a completed check disguised by this paper's citation. The complete argument of this Hexagon paper was checked directly and no fault was found. Its proper reported standing remains a posted claim with this targeted check recorded.
+
+## Hexagon2611.00952v1 — Completing the Kim–Kim–Oh classification
+
+**Complete source read:** `source/field/hexagon/2611.00952v1/Completing_the_KKO_Classification.tex`, all1635 lines, including both verification appendices and bibliography. The manuscript is dated20 November2026; the supplied Hexagon registry gives posting date23 November2026. Author: **Scott Duke Kominers**, who takes responsibility for the problem, methods and final writing. The AI disclosure credits GPT-6.2 Astra, GPT-5.* Pro, Claude Fable5, Claude Opus5.5 and4.*, Gemini3 Pro, and Refine.ink; some access was through Poe. Preserve the named human author and the specific disclosure, rather than assigning authorship to a generic AI system.
+
+**Decision:** Include in `sec:quadratic-universality`. This is a recent resolution of three remaining integral-lattice candidates, with a compact negative example and a substantial arithmetic/computational positive proof. Unlike the preceding paper, n-universal means representing every positive-definite integral lattice of rank n by an isometric embedding, which need not be primitive. It is not universality for scalar values in a number ring.
+
+### Theorem1.2, `thm:main`, and its precise effect
+
+The three assertions are:
+
+1. L₆=I₃⊥A₁⊥A₂ is3-universal.
+2. L₉=I₃⊥A₂⊥⟨3⟩ is3-universal.
+3. I₆⊥A₂ is not5-universal.
+
+Here roots have norm2, I_n is the standard sum-of-squares lattice, and the subscripts6,9 are determinants, not ranks; both positive hosts have rank6. Combined with the earlier Kim–Kim–Oh candidate list, these yield exactly eleven minimal-rank3-universal lattices of rank6 and two minimal-rank5-universal lattices of rank8. The old classification and its other ranks are background from Theorem1.1, not new results of this paper. The formal terminal statement below proves the three assertions, not the entire previously known candidate classification.
+
+### Positive proof: a single integral covector controls every local condition
+
+Write L₆=K₃⊥⟨2⟩ and L₉=K₉⊥⟨1⟩, where K₃=I₃⊥A₂ and K₉=I₂⊥A₂⊥⟨3⟩ have rank5, determinant j=3 or9, and class number1. Every integral ternary lattice is contained in a maximal integral overlattice: adding an index-p overlattice reduces the determinant byp², so the process stops. A norm-one vector splits off integrally, and its orthogonal complement is binary; the two needed binary universality results are established cases of the old classification. It remains to embed maximal ternaries of minimum≥2.
+
+For such a ternary Gram matrix G and a chosen covector λ=(x,y,k), the proposed coefficient of the embedding along the extra line isλ. The remaining Gram matrix is
+
+\[
+C_G(\lambda)=G-s\lambda\lambda^{\mathsf T},\qquad s=2\text{ or }1.
+\]
+
+If this is positive definite and represented by K_j at every prime, class number1 and the genus representation theorem give a representation overZ. Adding the λ-components back along the extra line reconstructs G. The proof therefore needs **one** λ satisfying all real and p-adic conditions; choosing unrelated local covectors would not suffice.
+
+Lemma2.1 explains the local-global step and the large primes. For p≥5 the unimodular rank-five host splits as H⊥H⊥⟨j⟩ up to a unit square. If C modulo p represents j, Hensel lifting gives a norm-j vector and splits it off; each of the two remaining diagonal directions embeds in one hyperbolic plane. Rank at least2 modulo p is already enough to represent every nonzero residue. The underlying local classification and class-number-one inputs are cited at O'Meara102:5, Schulze-Pillot6.15–6.16 and the exact Nipp genera (discriminants48 and144 under that table's16-times convention).
+
+At2 and3, the host is given by the explicit diagonal forms (1,1,3,3,3)/(1,3,3,3,3) and (1,1,1,2,6)/(1,1,2,3,6). Lemma2.2 takes three columns independent modulo p whose Gram polynomial agrees with C modulo8 at2 or9 at3. Extend them to a basis, replace their leading Gram block by C, and orthogonalize the perturbed host. The diagonal ratios lie in1+8Z₂ or1+3Z₃ and are squares; off-diagonal elimination preserves the required divisibilities. This upgrades the finite congruence witness to a primitive p-adic embedding. The distinction between a norm polynomial's mixed coefficients and Gram entries is essential: at2 the off-diagonal Gram entries need agree only modulo4 while diagonal entries agree modulo8.
+
+### Reduced geometry and the finite bounds
+
+In a Hermite–Korkine–Zolotarev reduced basis write G in a2+1 block form with B=[[a,b],[b,c]], δ=ac−b², D=det G, β=δ/a, γ=D/δ and μ=(x,y)B⁻¹r. The reduction inequalities give0≤2b≤a, β≥3a/4 andγ≥3β/4. Completing squares gives the exact positivity condition
+
+\[
+s\lambda^{\mathsf T}G^{-1}\lambda
+=s\left(\frac{x^2}{a}+\frac{(y-bx/a)^2}{\beta}
++\frac{(k-\mu)^2}{\gamma}\right)<1.
+\]
+
+With α=(x,y), let Δ=det(B−sααᵀ)>0. Then k must lie in the open interval centered atμ of radius√(DΔ/(sδ²)). If every g successive terms of a progression k₀+mZ contain a locally acceptable k, failure to represent G implies the determinant bound D≤sδ²(mg)²/(4Δ). This explains why an unbounded classification becomes a finite certificate, rather than merely asserting that a search was performed.
+
+The local tables record coefficient classes modulo p for which **every integral lift** is accepted; this quantifier prevents an invalid passage from a convenient residue lift to an arbitrary global λ. Certificate4.1 produces x∈{0,1,2,3,6} and progressions for y andk with steps dividing6. If x=0, a signed divisor of6 is chosen for y, with an explicit square-class condition at primes dividing a. At p≥5 the rank-drop equation is quadratic ink; Lemma3.1 gives at most two forbidden residues, and the specific y choice reduces the main bound to at most one forbidden residue per prime. The identity aΔ=(a−sx²)δ−s(ay−bx)² is what controls primes shared byδ andΔ.
+
+A gap bound g_t avoids forbidden residue classes for at most t prime factors≥5. For t<27 it is the least g with Σceil(g/q_i)<g. For t≥27 inclusion-exclusion gives g_t=(t+4)2^{t−2}; comparison against the primorial rules out this whole tail. The remaining determinant intervals contain536 pairs(a,t) for L₆ and1136 for L₉, with a≤494 and855 respectively (Certificate4.2).
+
+Certificate4.3 treats534827 and8521181 binary blocks. Most have a single pair(x,y) covering every maximal completion. The remaining836 and5147 blocks are divided by last-column residues modulo24 and bounded individually. Only99 and162 blocks leave matrices to test, yielding10905 and7556 ternary Gram matrices. Each has a recorded λ and local witnesses. The inequalities and residue conventions include all possible maximal reduced lattices, although they may include extra matrices. Completeness of the coverage, not minimality of those lists, is what the proof needs.
+
+The entire mathematical reduction, local lifting argument, finite coverage specification and certificate verification algorithm have been read and checked for logical role. The millions of coverage cases were **not** recomputed by this reader. Their evidence is the separate source/certificate and formalization record described below. The distinction is retained in the standing field.
+
+### Proposition5.1, `prop:exception`: an independently checked negative example
+
+The proposed nonrepresented lattice has Gram matrix
+
+\[
+G_{117}=\begin{pmatrix}
+2&-1&0&1&0\\-1&2&-1&0&1\\0&-1&2&0&0\\
+1&0&0&6&-1\\0&1&0&-1&7
+\end{pmatrix}.
+\]
+
+Its leading principal minors are2,3,4,21,117, so it is positive definite. In any embedding into I₆⊥A₂, the first three norm-two vectors lie wholly in one summand and their adjacent pairing−1 puts them in the same summand. Rank excludes A₂. Their supports in I₆ form the A₃ chain; the alternative repeated support is ruled out modulo2 by the fourth vector's prescribed pairings. Coordinate permutations and sign changes therefore make them e₁−e₂,e₂−e₃,e₃−e₄.
+
+The first four coordinates of the remaining two vectors must then be (ξ+1,ξ,ξ,ξ) and(η+1,η+1,η,η), withξ,η∈{−1,0} from their norm bounds. In the remaining I₂⊥A₂, the fifth vector has norm5. The fourth has norm5 with inner-product absolute value1 or2 ifξ=0, or norm3 with inner-product absolute value0 or3 ifξ=−1. A₂ has no positive norms below6 except2. Hence a norm-five vector in I₂⊥A₂ lies in I₂, and a norm-three vector has I₂-projection of norm1. The two projected vectors would have Gram determinant24 or21, or5 or−4, respectively. An integral2×2 coordinate matrix has squared determinant, so none is possible.
+
+This obstruction was independently rechecked in exact arithmetic by `work/kko_quinary_check.py`. It verifies all five principal minors and enumerates the bounded complement vectors: there are24 norm-three vectors and8 norm-five vectors. Their possible inner products are{−2,−1,1,2} for norm3 against norm5, and{−5,−4,−3,0,3,4,5} for norm5 against norm5. Both miss the required sets. The mathematical support reduction was checked separately above; the enumeration verifies precisely its finite terminal obstruction. It does not pretend to check the positive universality certificates.
+
+### Formalization source and verification boundary
+
+The external primary source is releasev4 of `https://github.com/scduko/Kim-Kim-Oh-Classification`; its retrieved tree is28ae6da5c11eb31ff8a559cd9b60ed2c853359ae. Thirteen relevant files were fetched, hashed and read completely: Statement, Main, Quinary, Lattices, GramLattice, AxiomAudit, CheckAxiomsMain, the pinned toolchain and Lake configuration, STATUS, PAPER_CORRESPONDENCE, PROVENANCE, and the expected Python checker transcript. Exact URLs and SHA-256 values are in `work/kko_external_sources.json`. Fetched source copies remain outside the deliverables.
+
+The actual formal proposition is L6.IsUniversal3∧L9.IsUniversal3∧¬I6A2.IsUniversal5. `GramLattice` is a positive-definite integer Gram matrix, `Represents` means an integer X with XᵀG_LX=G_S, and `IsUniversal n` quantifies over every rank≤n positive-definite integral Gram matrix. The host definitions agree with the paper. Thus the displayed terminal theorem is not a weakened or unrelated formulation. `KimKimOh.mainTheorem` has no additional hypotheses and assembles the two minimum-at-least-two results with the already proved norm-one reduction and quinary obstruction.
+
+The release pins Lean4.36.0/Mathlibv4.36.0. The audit command actually traverses theorem dependencies with `collectAxioms` and rejects anything outside `propext`, `Classical.choice`, `Quot.sound`; it is not merely a printed assertion. The recorded finite checks use `decide +kernel`. The source/provenance record identifies the class-number-one input with Hanke's QuadFormsKB0.6.1, including genus representation and the mass computations1/576 and1/192 matching the automorphism-group orders. Those vendored proof modules were not all read in this targeted inspection.
+
+The author's STATUS record reports a22 November clean build, both axiom audits, every one of200 modules replayed separately, regenerated data matching byte-for-byte, and the Python checker passing all18461 terminal witnesses. It also records a monolithic leanchecker segmentation fault; the per-module kernel replay is explicitly the replacement, not a concealed successful monolithic run. The expected Python transcript agrees with every quoted certificate count. This reader inspected those records and the formal statement/definitions but did not execute the multi-hour full build or replay. Report the work as a **posted result with an available formalization and inspected author verification record**, together with the independent quinary check; do not attribute a fresh full kernel verification to this run.
+# 2611.01082v1 — Filip Najman, Lower bounds for the gonality and minimum density degree of modular curves
+
+## Source, credit, and standing
+
+The full supplied `source/field/hexagon/2611.01082v1/main.tex` (405 lines, many long paragraphs) and `refs.bib` have been read. A truncated display of lines246–325 was discarded and replaced by complete displays of246–280 and281–315, followed by316–350 and351–405; no truncated text is counted as read. The supplied version is dated2026-11-26. Najman is the mathematical author. The disclosure credits GPT6.2Astra for obtaining some results and ClaudeOpus5.5 for review, rechecking and drafting, with Najman guiding, rewriting and taking responsibility. This is a posted, unrefereed claim whose complete argument has been read and locally assessed; no formalization is claimed or independently executed here. The earlier isolated-point manuscript is a related source, not an independent proof of this paper's strengthened statements.
+
+Provisional placement: `sec:modular-gonality`, with the finite-field incidence proof also usable in `sec:finite-field-counts`. The full-level, wild-level and sporadic-point conclusions must keep their different hypotheses. In particular, `6∤N` means that N is not divisible by6; it is weaker than being relatively prime to6.
+
+## Exact statements and what each bound measures
+
+For a curve C/Q, δ(C) is the least degree d for which C has infinitely many closed points of degree d. A point is sporadic when its degree is strictly less than δ(C). The paper recalls Frey's inequalities `gon_Q(C)/2 ≤ δ(C) ≤ gon_Q(C)`. The upper gonality here is arithmetic gonality over Q; it must not be silently replaced by geometric gonality. For a congruence subgroup Γ the normalized index is DΓ, the degree to X(1). For N≥3, `D_N = N² ∏_{q|N}(1−q⁻²)/2` is the degree for X1(N).
+
+The main theorem, `thm:main`, concerns any smooth projective geometrically integral C/Q with good reduction C0 at a prime p. Put q=p^e and let τ be any geometric automorphism of C0, not necessarily defined over Fp. If S is the number of distinct geometric points satisfying `Φ^e(x)=τ(x)`, then
+
+`δ(C) ≥ S/(√q+1)²`.
+
+The identity specialization is `δ(C) ≥ #C0(Fq)/(√q+1)²`. The denominator is genuinely `(√q+1)²`, not q+1. The source's sharpness example is the positive-rank elliptic curve77.a1, whose reduction at2 has nine F4-points and gives equality1. Its rank/torsion identification is an LMFDB dependency rather than a database computation repeated here.
+
+The separate geometric theorem `thm:gonality` says that, if ℓ does not divide the level N,
+
+`gon_C XΓ ≥ (ℓ−1)DΓ/[12(ℓ²+1)]`,
+
+and the same lower bound holds for the geometric gonality of the good reduction in characteristicℓ. This denominator is `ℓ²+1`. If6∤N, choosing ℓ=2 or3 gives DΓ/60. Equality holds when Γ is contained in a conjugate of Γ(5), under the stated level restriction. In particular, for all n≥1 with6∤n,
+
+`gon_Q X1(25n) = gon_C X1(25n) = D_{25n}/60`.
+
+The upper map is over Q: the quotient of X1(25) by the diamond subgroup d≡±1 mod5 has group Γ0(25)∩Γ1(5), conjugate to Γ(5), genus zero and a rational cusp. Thus the equality is stronger than a geometric upper bound obtained merely by extending constants. The comparison with the Kim–Sarnak-derived spectral constant and the listed former upper-bound cases is historical context; no novelty is assigned to the preparatory spectral bound itself.
+
+The density theorem `thm:delta` gives, for N≥5 and ℓ∤N,
+
+`δ(X1(N)) ≥ (ℓ−1)D_N/[12(ℓ+1)²]`.
+
+It also applies to the Q-model X_G for a subgroup G⊂GL2(Z/NZ) containing−I and with full determinant, with D_G the corresponding geometric degree. The useful coefficients at ℓ=2,3,5,7 are respectively1/108,1/96,1/108,1/128. Corollary `cor:DS` consequently gives `p²−1 ≤192d` if infinitely many distinct elliptic j-invariants over fields of degree d admit a p-torsion point. For p≥5 the proof uses ℓ=3 and D_p=(p²−1)/2; p≤3 is immediate. Applying only geometric gonality and Frey would yield240 instead, so192 relies on the stronger density argument.
+
+## Finite-field coincidence and supersingular counting proof
+
+Lemma `lem:frobenius` proves the elementary geometric inequality `S ≤ (q+1)gon(C0)`. Choose a rational function f of minimal degree over the algebraic closure. Its composites with q-Frobenius and τ have unequal degrees qd and d, hence differ nontrivially. After a Möbius change, neither has a pole at any coincidence point. Their difference has at least S zeros and at most(q+1)d poles. The argument does not require f or τ to be Fq-defined; that point is crucial to the geometric gonality conclusion.
+
+Lemma `lem:supersingular` counts precisely `(ℓ−1)D_N/12` supersingular points on X1(N), N≥5, and shows that Φ² acts there as the diamond operator〈ℓ〉. One chooses supersingular models with Frobenius−ℓ, uses the identification of P and−P in the coarse moduli problem, and combines the `2D_N` exact-order-N points with the mass `Σ_E1/#Aut(E)=(ℓ−1)/24`. The automorphism action is free on the relevant structures at these levels. The corresponding `lem:supersingular_G` obtains a lower bound for general X_G, using the central scalarℓ and possible stabilizers. For geometric full-level curves the source uses the Q-model with `G_N=±diag(1,d)` and fixed Weil-pairing geometric component; an auxiliary full level reduces the general Γ statement to it. The degree factors cancel in the pullback of a gonal function. These reductions explain why the statement concerns all congruence Γ of level prime toℓ, rather than only X1(N).
+
+## Density proof: moving divisors, specialization, and intersection
+
+Lemma `lem:faltings` uses Faltings's theorem on rational points in a subvariety of an abelian variety. If d is below geometric gonality and infinitely many degree-d points exist, the locus W_d⊂Pic^d(C) contains a translate a+A of a positive-dimensional abelian subvariety with dense A(Q). Every class on W_d has a unique effective divisor because a moving degree-d linear system would give a smaller gonal function. This converts the arithmetic abundance of points into a genuinely moving family of effective divisors.
+
+Lemma `lem:specialize_family` specializes that family at p. Good reduction of Jac(C) gives good reduction of its isogeny factor A. A complementary-isogeny relation `ρi=[m]` ensures that the special-fibre map i0 has finite kernel, even when it need not remain an embedding. The translate extends by properness, and the relative effective locus is closed. When d is below the geometric gonality of the special fibre, the Abel map from Sym^d(C0) to Pic^d(C0) is a closed immersion: its nonempty geometric fibres are reduced projective spaces of dimension zero. It follows that the specialized translate lifts to Sym^d(C0), producing an Fp-defined effective divisor family D on C0×A0, finite flat of degree d over A0. The proof works with this unique effective divisor construction and does not assume a nonexistent universally chosen Poincaré divisor on every Picard torsor.
+
+The central intersection estimate is `lem:hodge`. Let r=dim A0, choose an ample class H pulled back from A0, write M=H^r, and let V={x}×A0. A reduced effective divisor Z over Fp, whose geometric components form one Galois orbit, is assumed finite over A0 with degree b>0 and dominant over C0. Put `h=(Z,V)>0`, using the intersection form `DD'H^{r−1}`. Translating Z generally in A0 gives no common component, hence Z²≥0. Decompose
+
+`Z = bV + (h/M)H + U`, with U perpendicular to V,H.
+
+The Hodge index theorem on a general surface section gives `−U² ≤2bh`. For `u=τ×Frob_A^e`, the pullback scales H by q, fixes V and scales the intersection form by q. Cauchy–Schwarz for the negative form bounds the cross term by `√q(−U²)`, giving
+
+`(Z,u*Z) ≤ (√q+1)² bh`.
+
+The source checks that Z and u*Z have no common geometric component: all components of Z have the same degree ratio h/b by their Galois orbit, whereas pullback changes that ratio by q. At any x with Φ^e(x)=τ(x), the Fp-definition of Z relates the two fibre restrictions by q-power Frobenius. A local intersection-length calculation yields a contribution at least the length of Z_x; summing the S fibres gives `(Z,u*Z)≥Sh`. Cancelling h gives `S≤(√q+1)²b`.
+
+Finally suppose `d<S/(√q+1)²`. The elementary coincidence bound places d below both special-fibre and characteristic-zero geometric gonality. The Faltings and specialization lemmas therefore apply. The family varies because i0 has finite kernel and A0 has positive dimension, so some irreducible component dominates C0. Taking its Galois orbit with reduced structure supplies Z with b≤d, contrary to the intersection estimate. This proof was read through the local multiplicity argument and its hypotheses, rather than inferred from the theorem statement. The classical Faltings, Hodge-index, good-reduction, and Néron-model inputs remain cited dependencies, not independently re-proved in this review.
+
+## Sporadic lifts and the isogeny construction
+
+Proposition `prop:lifts` says that if x∈X1(M), M≥5, and
+
+`deg x < (ℓ−1)D_M/[12(ℓ+1)²]`,
+
+then every point of X1(N) over x is sporadic whenever M|N and ℓ∤N. The proof multiplies deg x by at most the forgetful-map degree D_N/D_M and applies the density theorem. Strict inequality is necessary.
+
+Theorem `thm:lifts` uses a degree-six point of X1(37) with j=−9317. Since D37=684, the lower thresholds at ℓ=2,3,5 are684/108,684/96,684/108, all greater than6. Thus every lift to X1(N) is sporadic for37|N and30∤N. The condition is not claimed when30|N. The source explicitly records the first obstruction N=1110: the degree upper bound3456 exceeds the available density lower bound3078. These levels remain outside this argument.
+
+Theorem `thm:isogeny` constructs infinitely many distinct j-invariants in the algebraic-closure isogeny class of1225.b2, with sporadic points on X1(37·2^k). Starting over the degree-six residue field, choose nested cyclic subgroups C_k of order2^k, quotient E_k=E0/C_k, and add the image of the37-torsion point to a generator of the dual2^k-kernel. There are `3·2^{k−1}` possible cyclic subgroups and `2^{k−1}` generators of the dual kernel, giving point degree at most `6·3·4^{k−1}=D_N/114`. The density bound with ℓ=3 is D_N/96, so the constructed point is sporadic. Repeated j-invariants would give a nontrivial endomorphism of a non-CM elliptic curve with a cyclic kernel; multiplication by an integer has a noncyclic kernel unless its degree is1. This proves distinctness. A separate remark explains an analogous37-power tower using the prior Bourdon–Najman construction.
+
+## Wild Igusa levels: what is new and what remains open
+
+Section `sec:igusa` works over the algebraic closure of Fp. The curve X(p^e;N) records full prime-to-p level N and a generator of the Verschiebung kernel of order p^e. For N≥3 the action of `(Z/p^eZ)×` is faithful; its quotient is X(N), it is étale over ordinary points, and it is totally ramified at the `(p−1)D_{Γ(N)}/12` supersingular points. At the e-th wild step, e≥2, the different exponent is `(p−1)p^{2e−2}` (the Katz–Mazur input).
+
+Lemma `lem:igusa_step` turns this ramification into a degree bound without genus estimation. If h on X(p^r;N) fails to descend one step, take an automorphism σ of that step with hσ≠h. The ramification formula gives order at least p^{2r−2} for the difference of uniformizers when r≥2, and at least1 when r=1. After moving poles away from supersingular points, hσ−h has that vanishing order at every supersingular point and at most2deg h poles. Hence
+
+`deg h ≥ (p−1)p^{2r−2}D_{Γ(N)}/24`.
+
+Corollary `cor:igusa_pullback` chooses the least level of definition and multiplies degrees through the tower: every function on X(p^e;N) of degree strictly below `φ(p^e)D_{Γ(N)}/24` descends to X(N). Theorem `thm:igusa` then proves, for every subgroup H of `(Z/p^eZ)××SL2(Z/NZ)` containing diagonal±1,
+
+`gon(X(p^e;N)/H) ≥ [(p−1)/(12(p²+1))] D_H`.
+
+One may enlarge the prime-to-p level to at least3 without changing the quotient. A function on the full curve either descends and is controlled by the tame bound, or has the stronger1/24 bound; pulling back from a quotient cancels the covering degree. The constant is linear in D_H for every fixed p but tends to zero as p tends to infinity. A constant independent of p is still open here.
+
+Proposition `prop:igusa_tower` sharpens this for N≥4:
+
+`gon X(p^e;N)=φ(p^e)gon X(N)`.
+
+For N≥5 every gonal function descends to X(N). The genus formula and the general upper bound `gon≤floor((g+3)/2)` give `gon X(N)≤D_{Γ(N)}/24`, strict for N≥5; at N=4 equality is checked separately from genus zero. The strict1/24 separation then forces descent. For any H the normalized quotient gonality is at least `gon X(N)/D_{Γ(N)}`. Consequently the infimum of normalized gonality over all Igusa and prime-to-p levels equals the infimum over the prime-to-p levels alone. This reduces the constant-independent-of-p problem to tame levels; it does not solve that remaining problem.
+
+The bound is sharp for p=2,3 along the N=5 tower. The source also makes Poonen's function-field Galois-index bound explicit as `floor(24(p²+1)d/(p−1))`, using precisely the group with special-linear prime-to-p factors and p-adic Igusa factor. Replacing these factors by general-linear ones would change the statement and can give infinite index. Existing stronger results for pure Igusa curves N=1 are credited to Schweizer and Poonen, with their small-level exceptions retained.
+
+## Disposition and limits of this review
+
+Include the finite-field coincidence lemma and the stronger moving-divisor density theorem as two distinct tools, then use the latter for sporadic points. The wild-level descent argument is a useful additional pole-count construction, and the exact25n and Igusa-tower equalities should retain their stated hypotheses. The source has been read in full, including its bibliography, and its reductions, inequalities, and potential hypothesis conflations have been checked. No independent rerun of modular models or external databases was needed to understand the general proofs; conversely, the source's cited degree-six point, database identifications, classical moduli/ramification facts, and Faltings theorem have not thereby become independently reproduced computations.
+
+# 2611.00884v2 — complete review in companion file
+
+The full supplied manuscript and bibliography have been read. The detailed original inventory is `deliverables/field_inventory/00884.md`, covering all main classifications, divisor and Hecke estimates, isolated and sporadic constructions, all nine exceptional composite levels, the two unresolved prime levels, exact computational dependencies and three local corrections. Independent finite Brandt-matrix and CM residue-ring checks are saved in `deliverables/work/modular_finite_checks.py` and its JSON output. Standing retains Najman's explicit statement that he has not yet fully checked the proofs; no full Magma/Sage certificate rerun is claimed.
+
+# 2611.00443v1 — complete review in companion file
+
+The full supplied automorphism manuscript, both tables and bibliography have been read. Detailed theorem/proof/status inventory is `deliverables/field_inventory/00443.md`. The pinned normalizer formalization's actual Parts2/7 statements, relevant definitions, axiom scripts/outputs and Comparator configurations were inspected; the global algebraic-geometric five-exception classification is explicitly outside that formalization. No independent full Lean or finite-classification rerun is claimed.
+
