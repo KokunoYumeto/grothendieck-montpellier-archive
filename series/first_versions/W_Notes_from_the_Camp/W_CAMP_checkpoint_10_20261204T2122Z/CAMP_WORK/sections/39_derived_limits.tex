@@ -1,0 +1,296 @@
+\section{Inverse limits and their derived obstruction}
+\label{sec:derived-limits}
+
+Scan~296 of cote~57 is the second page of an argument. It contains two spectral-sequence constructions, the end of an induction involving functors $L_k$, and a warning that filteredness and finite generation matter. The earlier definitions of $L_k$ and the quoted filtration properties are absent. We can reconstruct the spectral sequences and the exact boundary of the displayed degeneration argument without assigning an invented definition to those functors. Throughout the elementary part, $R$ is a commutative ring and all diagrams are small. The derived-functor framework is developed in Section~\ref{sec:derived-functors-bridge}.
+
+\subsection{The difference map for a countable tower}
+
+An inverse sequence is a family of modules with bonding maps $u_n:M_{n+1}\to M_n$. Put
+\begin{equation}
+ \Delta:\prod_{n\ge0}M_n\longrightarrow\prod_{n\ge0}M_n,
+ \qquad \Delta((x_n))=(x_n-u_nx_{n+1})_n.
+ \label{eq:limits-difference}
+\end{equation}
+Its kernel is the inverse limit. Its cokernel measures the obstruction to solving all the difference equations simultaneously.
+
+\begin{proposition}[The two-term derived limit]
+The complex in~\eqref{eq:limits-difference}, in degrees zero and one, represents $R\varprojlim M_n$. Consequently
+\[
+ \varprojlim M_n=\ker\Delta,\qquad
+ \varprojlim{}^1 M_n=\operatorname{coker}\Delta,\qquad
+ \varprojlim{}^q M_n=0\quad(q\ge2).
+\]
+If the tower satisfies the Mittag--Leffler condition, its first derived limit is zero. In particular this holds when every bonding map is surjective.
+\end{proposition}
+
+\begin{proof}
+The kernel and cokernel of $\Delta$ form a cohomological functor because products of modules are exact. Every tower embeds in the tower
+\[
+ B_n=\prod_{0\le j\le n}M_j
+\]
+with projection maps, by sending $x\in M_n$ to all its images in earlier terms. For this latter tower the difference map is surjective: recursively lift $b_n-a_n$ along the surjective bonding map to obtain $b_{n+1}$ and solve $b_n-u_nb_{n+1}=a_n$. Thus the positive-degree cohomological functor is effaceable and computes the right derived functor. This also proves the assertion for a surjective tower.
+
+For the general Mittag--Leffler condition, the images of $M_m\to M_n$ stabilize as $m$ grows, for each fixed $n$. Denote their stable value by $I_n$. The maps $I_{n+1}\to I_n$ are surjective: choose a common stage at which both images have stabilized and lift from that stage. The quotient tower $Q_n=M_n/I_n$ is pro-zero, meaning that for each $n$ some later map $Q_m\to Q_n$ is zero. For such a tower, $\Delta$ is an isomorphism: the inverse sends $(a_n)$ to
+\[
+ b_n=a_n+u_na_{n+1}+u_nu_{n+1}a_{n+2}+\cdots,
+\]
+where each coordinate is a finite sum. Apply the cohomology exact sequence to $0\to I\to M\to Q\to0$. This gives the claim. These arguments agree with \citet[Tag 07KV, Lemmas~15.88.1--2]{StacksEarlyLimits}.
+\end{proof}
+
+The words ``finitely generated'' do not imply the Mittag--Leffler condition. The tower $(\mathbf Z,\times p)$ has strictly decreasing images in every fixed term. Identifying its $n$th term with $p^n\mathbf Z$, the short exact sequences
+\[
+ 0\longrightarrow p^n\mathbf Z\longrightarrow\mathbf Z
+   \longrightarrow\mathbf Z/p^n\mathbf Z\longrightarrow0
+\]
+give, on taking derived limits,
+\begin{equation}
+ \varprojlim(\mathbf Z,\times p)=0,
+ \qquad \varprojlim{}^1(\mathbf Z,\times p)
+       \cong\mathbf Z_p/\mathbf Z.
+ \label{eq:limits-p-adic-defect}
+\end{equation}
+Here $\mathbf Z_p=\varprojlim_n\mathbf Z/p^n\mathbf Z$; the constant middle tower and the surjective quotient tower have zero first derived limit. In contrast the tower of finite groups $\mathbf Z/p^n\mathbf Z$, with reduction maps, has limit $\mathbf Z_p$ and first derived limit zero. Over an Artinian ring, a tower of finite-length modules is Mittag--Leffler because the descending images in each fixed term must stabilize. These are three distinct reasons for the behavior of a limit.
+
+\subsection{The Roos complex and the first spectral sequence}
+
+Let $I$ be a small category and $M:I^{\mathrm{op}}\to R\text{-}\mathrm{Mod}$ an inverse system. Its Roos complex has
+\[
+ C^p(I,M)=\prod_{i_0\to\cdots\to i_p} M_{i_0},\qquad p\ge0.
+\]
+For $c\in C^p$, its differential on a chain of length $p+1$ is
+\begin{align*}
+ (dc)_{i_0\to\cdots\to i_{p+1}}
+ &=M(i_0\to i_1)c_{i_1\to\cdots\to i_{p+1}}\\
+ &\quad+\sum_{j=1}^{p+1}(-1)^j
+   c_{i_0\to\cdots\widehat{i_j}\cdots\to i_{p+1}}.
+\end{align*}
+Deleting two vertices in either order gives terms with opposite signs, so $d^2=0$. Degree-zero cocycles are compatible families. Products are exact, and the standard coinduced diagram resolution is acyclic for this complex: the extra vertex in a coinduced diagram gives a contracting homotopy. Embedding an arbitrary diagram into a product of coinduced diagrams therefore identifies $H^pC^\bullet(I,M)$ with $\varprojlim_I{}^p M$. For a poset one may omit chains containing identity arrows. The construction and the distinction between ordinary and reduced nerves are described explicitly in \citet[\S1.3]{AlonsoAlviteJeremias2026}.
+
+\begin{proposition}[Ext out of a filtered colimit]
+For a filtered direct system $(A_i)_{i\in I}$ and an $R$-module $B$, there is a first-quadrant spectral sequence
+\begin{equation}
+ E_2^{p,q}=\varprojlim_I{}^p\operatorname{Ext}_R^q(A_i,B)
+ \quad\Longrightarrow\quad
+ \operatorname{Ext}_R^{p+q}(\varinjlim_I A_i,B).
+ \label{eq:limits-ext-colimit}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Take an injective resolution $B\to J^\bullet$ and form the double complex
+\[
+ D^{p,q}=\prod_{i_0\to\cdots\to i_p}
+                  \operatorname{Hom}_R(A_{i_0},J^q).
+\]
+Its horizontal differential is the Roos differential. First taking vertical cohomology yields the Roos complex of $\operatorname{Ext}_R^q(A_i,B)$, since products of modules are exact. This gives the displayed $E_2$ page.
+
+For the other filtration, use the augmented bar complex
+\[
+ \cdots\longrightarrow
+ \bigoplus_{i_0\to i_1}A_{i_0}
+ \longrightarrow\bigoplus_{i_0}A_{i_0}
+ \longrightarrow\varinjlim_I A_i\longrightarrow0.
+\]
+It is exact for a filtered index category. Indeed, each finite cycle and every relation needed to make it an augmented cycle are contained in finitely many stages; filteredness supplies a common later stage, and adjoining that stage contracts the finite calculation. Applying $\operatorname{Hom}_R(-,J^q)$ preserves exactness. Thus horizontal cohomology is concentrated in degree zero and equals $\operatorname{Hom}_R(\varinjlim A_i,J^q)$. Its vertical cohomology is the asserted abutment. Each total degree contains only finitely many bidegrees, so convergence has no unbounded-totalization ambiguity.
+\end{proof}
+
+For a direct sequence, only columns zero and one remain. The resulting exact sequence is
+\begin{equation}
+ \begin{split}
+ 0\longrightarrow\varprojlim{}^1\operatorname{Ext}_R^{n-1}(A_i,B)
+ &\longrightarrow\operatorname{Ext}_R^n(\varinjlim A_i,B)\\
+ &\longrightarrow\varprojlim\operatorname{Ext}_R^n(A_i,B)
+ \longrightarrow0.
+ \end{split}
+ \label{eq:limits-ext-milnor}
+\end{equation}
+For $A_i=\mathbf Z$ with direct maps multiplication by $p$ and $B=\mathbf Z$, the colimit is $\mathbf Z[1/p]$ and the higher Ext groups of each term vanish. Equations~\eqref{eq:limits-p-adic-defect} and~\eqref{eq:limits-ext-milnor} give
+\[
+ \operatorname{Hom}_{\mathbf Z}(\mathbf Z[1/p],\mathbf Z)=0,
+ \qquad \operatorname{Ext}_{\mathbf Z}^1(\mathbf Z[1/p],\mathbf Z)
+       \cong\mathbf Z_p/\mathbf Z.
+\]
+Passing to a colimit of free modules has created an Ext obstruction.
+
+\subsection{Two filtrations with a common abutment}
+
+For a fixed module $A$ and an inverse system $(M_i)$, there are two spectral sequences
+\begin{equation}
+ \begin{aligned}
+ E_2^{p,q}&=\varprojlim_I{}^p\operatorname{Ext}_R^q(A,M_i),\\
+ {}'E_2^{p,q}&=\operatorname{Ext}_R^p(A,\varprojlim_I{}^qM_i),
+ \end{aligned}
+ \qquad\Longrightarrow H^{p+q}.
+ \label{eq:limits-two-spectral-sequences}
+\end{equation}
+No filteredness assumption on $I$ is needed here. This answers the manuscript's marginal question beside Proposition~2. Choose a projective resolution $P_\bullet\to A$ and apply the Roos construction to $\operatorname{Hom}_R(P_q,M_i)$. Taking cohomology in the two orders gives precisely the two pages. Projectivity makes $\operatorname{Hom}_R(P_q,-)$ exact, and this functor commutes with products; hence it commutes with the cohomology of the Roos complex. The common total complex computes
+\[
+ H^n=H^n R\operatorname{Hom}_R(A,R\varprojlim_I M_i).
+\]
+This is the bounded-below instance of the derived Hom/limit compatibility.
+
+For a concrete check, let $A=\mathbf Z/p\mathbf Z$ and $M_n=\mathbf Z/p^n\mathbf Z$ with reduction maps. The groups $\operatorname{Hom}(A,M_n)$ are all cyclic of order $p$, but their bonding maps are zero: the order-$p$ subgroup in $M_{n+1}$ reduces to zero in $M_n$. Their limit and first derived limit both vanish. The groups $\operatorname{Ext}^1(A,M_n)=M_n/pM_n$ have identity bonding maps and limit $\mathbf Z/p\mathbf Z$. Thus $H^1=\mathbf Z/p\mathbf Z$ and all other $H^n$ vanish. The second spectral sequence gives exactly the same result from
+\[
+ \operatorname{Hom}(A,\mathbf Z_p)=0,
+ \qquad \operatorname{Ext}^1(A,\mathbf Z_p)=\mathbf Z_p/p\mathbf Z_p.
+\]
+Keeping the bonding maps is essential even when all individual groups look identical.
+
+\subsection{What the surviving vanishing argument actually proves}
+
+Write $d=\dim R$, and suppose that $R$ has global dimension $d$. This is the intended finite-dimensional regular Noetherian setting. The page uses
+\[
+ A_i=\operatorname{Ext}_R^k(L_k(M_i),R)
+\]
+and invokes earlier results to assert
+\begin{equation}
+ \begin{aligned}
+ E_2^{p,q}&=0 &&(q<k),\\
+ E_2^{p,k}&=\varprojlim{}^p L_k(M_i),\\
+ E_2^{p,q}&=0 &&(q>k,\ p>d-q-2).
+ \end{aligned}
+ \label{eq:limits-manuscript-region}
+\end{equation}
+These are hypotheses of the following reconstruction, because their quoted proofs and the definition of $L_k$ are missing from the leaf.
+
+Fix $p\ge d-k$ and total degree $n=p+k\ge d$. Every term on that diagonal above row $k$ vanishes by~\eqref{eq:limits-manuscript-region}; every term below it vanishes by the first condition. A differential leaving $(p,k)$ lands below row $k$. A differential entering it on page $r\ge2$ comes from $(p-r,k+r-1)$, a term above row $k$ of total degree $n-1\ge d-1$, which also lies in the stated vanishing region. Thus the sole surviving filtration quotient is the whole abutment, and
+\begin{equation}
+ \varprojlim{}^p L_k(M_i)
+ \cong\operatorname{Ext}_R^{p+k}
+       \bigl(\varinjlim_i\operatorname{Ext}_R^k(L_k(M_i),R),R\bigr),
+ \qquad p\ge d-k.
+ \label{eq:limits-grade-edge}
+\end{equation}
+The right side vanishes for $p>d-k$ by global dimension. This checks both the boundary index and the strict inequality in the manuscript; it does not reconstruct the missing induction hypotheses from regularity alone.
+
+The final paragraph uses two further assertions from that induction: $\varprojlim{}^q M_i=0$ for $q>d$, and $E_2^{p,q}=0$ for $p+q>d$ in the first sequence of~\eqref{eq:limits-two-spectral-sequences}. They imply $H^s=0$ for $s>d$. In the second sequence, when $d=1$, the position $(1,1)$ has no possible incoming or outgoing differential and therefore
+\[
+ \operatorname{Ext}_R^1(A,\varprojlim{}^1M_i)=0.
+\]
+For $d>1$, the position $(d-1,d)$ is similarly isolated: incoming terms have second coordinate greater than $d$, and outgoing terms have first coordinate greater than the global dimension. Its total degree $2d-1$ exceeds $d$, so
+\[
+ \operatorname{Ext}_R^{d-1}(A,\varprojlim{}^dM_i)=0.
+\]
+If these vanishings hold for every finitely generated $A$ over a Noetherian ring, Baer's criterion and dimension shifting make the first derived limit injective when $d=1$, and bound the injective dimension of the top derived limit by $d-2$ when $d>1$. The unfinished sentence on the page points toward precisely such an interpretation. The general finite-generation vanishing theorem itself remains dependent on the missing earlier page.
+
+\subsection{Complexes and the unbounded formulation}
+
+The product totalization of the double complex $C^p(I,K^q)$ defines a homotopy limit for a diagram of complexes. Products, rather than sums, occur along an unbounded total diagonal. \citet[Theorems~2.6--2.7 and Corollary~3.2]{AlonsoAlviteJeremias2026} study this construction for filtered posets of cardinality less than $\aleph_\omega$. Their derived-limit identification extends the preceding calculations to unbounded complexes. The cardinal hypothesis supplies a finite cohomological-dimension bound for the index category: Goblot's bound, stated there, gives $R^j\varprojlim=0$ for $j\ge m+2$ when the poset has cardinality at most $\aleph_m$.
+
+The finite-to-infinite passage can be described precisely. Let $\mathcal P$ be the poset of finite subsets $E\subset I$ having a maximum $\mu_E$. There is a natural augmentation
+\[
+ K(\mu_E)\longrightarrow \operatorname{holim}_{i\in E}K(i).
+\]
+Its degree-zero components are the transition maps from $\mu_E$ to the other vertices; its higher Roos components are zero. This direction of the map is natural as $E$ grows. Appending $\mu_E$ to each chain contracts the augmented Roos direction, so the map is a homotopy equivalence. The complexes on the right form a degreewise flabby diagram on $\mathcal P$: restriction to a lower set merely forgets factors indexed by chains, and the forgotten factors can be filled with zero. Their inverse limit is the full product totalization.
+
+The finite cohomological-dimension bound justifies passing from degreewise acyclicity to acyclicity of an unbounded complex. To see the key point, let a left exact functor $T$ have cohomological dimension at most $N$, and let $C^\bullet$ be an exact complex of $T$-acyclic objects. Its cycle sequences give
+\[
+ R^1T(Z^nC)\cong R^{N+1}T(Z^{n-N}C)=0.
+\]
+Consequently $T(C^\bullet)$ is exact. Comparing with an injective resolution then shows that any complex of $T$-acyclic objects computes its derived image. Apply this to the flabby diagram above and the cone of its natural augmentation. Derived cofinality for $E\mapsto\mu_E$ identifies the other derived limit with $R\varprojlim_I K$: the relevant index fibers are filtered and their augmented nerves contract on every finite collection of chains. This proves the claimed homotopy-limit comparison using the stated cohomological-dimension input.
+
+Finally the universal properties of sums and products identify, with the usual totalization signs,
+\[
+ \operatorname{Hom}^\bullet(\operatorname{hocolim}A_i,J)
+ \cong\operatorname{holim}\operatorname{Hom}^\bullet(A_i,J).
+\]
+Taking $J$ to be a K-injective resolution gives the derived Hom/colimit identity of their Corollary~3.2. In the bounded first-quadrant situation it reduces to~\eqref{eq:limits-ext-colimit}; in the unbounded situation the totalization and cohomological-dimension arguments are essential.
+
+\subsection{When products themselves have higher derived functors}
+
+The formula with two ordinary products depends on exactness of products in module categories. In a Grothendieck category $\mathcal A$, the general formula is instead a distinguished triangle
+\begin{equation}
+ R\varprojlim X_n\longrightarrow R\prod_n X_n
+ \xrightarrow{\,1-\sigma\,}R\prod_n X_n
+ \longrightarrow(R\varprojlim X_n)[1].
+ \label{eq:limits-derived-product-triangle}
+\end{equation}
+To verify it, resolve the tower by injective towers. Evaluation preserves injectives, and the bonding maps of an injective tower split: embed it in the product of the coinduced towers that are zero below stage $n$ and constant thereafter, and use injectivity to split that embedding. For a fixed degree of the resolution, choose sections $v_n$ of the bonding maps. The recursive morphisms
+\[
+ b_0=0,\qquad b_{n+1}=v_n(b_n-\operatorname{pr}_n)
+\]
+supply a section of $1-\sigma$ on the product. Thus the degreewise short exact sequence of complexes gives~\eqref{eq:limits-derived-product-triangle}. If $R^q\prod=0$ for $q>r$, the triangle yields
+\[
+ R^{r+1}\varprojlim X_n
+ =\operatorname{coker}\bigl(1-\sigma:R^r\prod X_n\to R^r\prod X_n\bigr),
+ \qquad R^q\varprojlim X_n=0\quad(q\ge r+2).
+\]
+This is \citet[Proposition~2.2]{ZengDai2026Top}.
+
+Their October~2026 calculation makes the upper degree visible by explicit Laurent series. Fix a nonzero commutative ring $B$, put $C=B[s]$, and glue two copies of $\operatorname{Spec}C[t]$ along $\operatorname{Spec}C[t,t^{-1}]$. Let $X_r$ be the product of $r\ge1$ such doubled affine lines over $\operatorname{Spec}C$, and let $\mathcal A_r=\operatorname{QCoh}(X_r)$. For a $B$-module $M$, set $F_M=\mathcal O_{X_r}\otimes_BM$. Write
+\[
+ L_S(M)=M[s,t_1,\ldots,t_r,t_i^{-1}:i\in S],
+ \qquad
+ \widehat L_S(M)=M[t_1,\ldots,t_r,t_i^{-1}:i\in S][[s]],
+\]
+where $S\subset[r]$. Let $j:T\hookrightarrow X_r$ be the common open torus. Define
+\begin{equation}
+ \begin{aligned}
+ W_r(M)&=\frac{\prod_{n\ge1}L_{[r]}(M)}
+ {\displaystyle\sum_{h=1}^r
+       \bigl(\prod_{n\ge1}L_{[r]\setminus\{h\}}(M)\bigr)[t_h^{-1}]},\\[2mm]
+ V_r(M)&=\frac{\widehat L_{[r]}(M)}
+ {\displaystyle L_{[r]}(M)+\sum_{h=1}^r
+                  \widehat L_{[r]\setminus\{h\}}(M)[t_h^{-1}]}.
+ \end{aligned}
+ \label{eq:limits-geometric-obstructions}
+\end{equation}
+Each localization in a denominator gives a uniform lower bound on the corresponding $t_h$ exponents. Completion in $s$ occurs before that localization in the second formula.
+
+\begin{theorem}[Top obstructions on doubled affine lines]
+\label{thm:limits-doubled-lines}
+There are natural isomorphisms
+\[
+ R^r\prod_{n\ge1}^{\mathcal A_r} F_M\cong j_*\widetilde{W_r(M)},
+ \qquad
+ R^{r+1}\varprojlim{}^{\mathcal A_r}(F_M,\times s)
+       \cong j_*\widetilde{V_r(M)}.
+\]
+Both coefficient modules contain $\prod_{n\ge1}M/\bigoplus_{n\ge1}M$ as a natural $B$-module direct summand. Consequently the exact product dimension of $\mathcal A_r$ is $r$; Mittag--Leffler inverse sequences have derived limits zero above degree $r$, and some split surjective sequence has a nonzero derived limit in degree $r$. Arbitrary inverse sequences have the sharp bound $r+1$.
+\end{theorem}
+
+\begin{proof}
+For each doubled coordinate, the two-chart restriction sequence is an exact sequence of functors
+\[
+ 0\to\operatorname{Id}\to (j_+)_*j_+^*\oplus(j_-)_*j_-^*
+       \to(j_\cap)_*j_\cap^*\to0.
+\]
+All the open immersions involved are affine, so these functors are exact on quasi-coherent sheaves. Tensoring the $r$ two-term constructions, in the sense of composing their exact functors and totalizing the resulting cube, gives an exact coresolution of length $r$. Its degree-$p$ terms are sums over charts in which $p$ coordinates have been inverted. Each term is an exact right adjoint applied to modules on an affine chart and is therefore acyclic for products. The coresolution bounds product dimension by $r$.
+
+For a constant family $F_M$, restrict the product of this coresolution to any standard affine chart. The top term is $\prod L_{[r]}(M)$. The two adjacent terms missing inversion of $t_h$ contribute the ordinary product on that chart and the localized product from the opposite chart. Their sum is exactly the $h$th denominator in $W_r(M)$. Thus top cohomology is $W_r(M)$. On chart overlaps the identifications are localizations of the same top-term presentation. Every $t_h$ already acts invertibly on the quotient, so these local descriptions glue to $j_*\widetilde W_r(M)$.
+
+For the scalar tower $(L_S(M),\times s)$, multiplication by $s$ is injective and its iterated images have zero intersection. The difference-map computation gives
+\[
+ \varprojlim(L_S(M),\times s)=0,
+ \qquad
+ \varprojlim{}^1(L_S(M),\times s)
+       =\widehat L_S(M)/L_S(M).
+\]
+Explicitly, $(a_n)$ is sent to $\sum_{n\ge0}s^na_n$ modulo polynomials. If this series equals a polynomial $b_0$, the finite divisions
+\[
+ b_n=s^{-n}\Bigl(b_0-\sum_{k<n}s^ka_k\Bigr)
+\]
+are polynomials and solve $b_n-sb_{n+1}=a_n$. The finite coresolution now has only this first-derived-limit row; its top cokernel is exactly $V_r(M)$, with the same gluing argument.
+
+To check nonvanishing rather than merely an upper bound, map a sequence $(a_n)$ into the two quotients by
+\[
+ (a_n)\longmapsto\bigl(a_n(t_1\cdots t_r)^{-n}\bigr)_n,
+ \qquad
+ (a_n)\longmapsto\sum_{n\ge1}s^na_n(t_1\cdots t_r)^{-n}.
+\]
+Finite-support sequences map to zero. Retractions extract the coefficient of $s^0t_1^{-n}\cdots t_r^{-n}$ in the $n$th component for $W_r$, and of $s^nt_1^{-n}\cdots t_r^{-n}$ in the series for $V_r$. Every denominator contributes only finitely many nonzero extracted coefficients, because it has a uniform lower exponent bound in at least one $t_h$; the extra polynomial denominator in $V_r$ has finite $s$-degree. These operations therefore descend to the reduced product and compose with the embeddings to the identity. A nonzero constant sequence survives there.
+
+Finally a Mittag--Leffler tower remains so after exact restriction to each affine chart; its derived limit is computed by the length-$r$ coresolution, with no first-derived-limit row. This gives the upper bound $r$. The split surjective tower of finite partial products of $F_B$ has derived limit equal to the derived product of the full family, so it attains degree $r$. The scalar tower $(F_B,\times s)$ attains degree $r+1$ by the second explicit quotient. This proves the theorem, following the full computation in \citet[Theorem~3.1 and Corollary~3.2]{ZengDai2026Top}.
+\end{proof}
+
+The two top obstructions are themselves related. With $\sigma(f)_n=f_{n+1}$, the series map gives an exact sequence
+\[
+ W_r(M)\xrightarrow{\,1-s\sigma\,}W_r(M)
+ \xrightarrow{\Theta}V_r(M)\to0,
+ \qquad \Theta[(f_n)]=\Bigl[\sum_{n\ge1}s^nf_n\Bigr].
+\]
+It is well defined by the uniform exponent bounds and is surjective by taking the coefficients of a formal series. If the series lies in the denominator of $V_r$, subtract the coefficient sequences of its localized formal-series terms. Those sequences lie in the denominator of $W_r$, leaving a polynomial series $P$. The elements
+\[
+ b_n=s^{-n}\Bigl(P-\sum_{1\le k<n}s^kf_k\Bigr)
+\]
+then belong to $L_{[r]}(M)$ and satisfy $b_n-sb_{n+1}=f_n$. This proves exactness in the middle. It also shows concretely how a completion defect produces the additional derived degree. The separately numbered earlier completion preprint, arXiv:2610.34022, was withdrawn for substantial revision on 30~October~2026; no theorem from that withdrawn version is needed here.

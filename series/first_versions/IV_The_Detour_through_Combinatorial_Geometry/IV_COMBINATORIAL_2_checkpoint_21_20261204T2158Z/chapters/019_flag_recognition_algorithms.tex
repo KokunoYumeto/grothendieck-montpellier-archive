@@ -1,0 +1,450 @@
+\section{Recognition and its algorithmic boundary}
+\label{sec:flag-recognition-algorithms}
+
+At the end of cote~76, Grothendieck asks which finite cartographic
+sets come from the geometric objects under discussion. Recognizing
+the spheres that should bound their cells is part of that question.
+The criterion in Theorem~\ref{thm:normalized-recognition} gives an
+exact answer in the normalized-ball category, through conditions
+(S), (R), and (M). An exact criterion need not be an algorithm: its
+topological conditions must themselves be decidable on finite input.
+\archive{76}{043}\hispassage{c76-recognition-question}
+
+Here an algorithm must terminate with the correct answer for every
+input in its specified class. An enumeration which eventually
+certifies every positive instance, but may run forever on a negative
+one, does not meet that requirement. The input consists of a finite
+set and explicitly listed permutations. The dimension is fixed before
+the algorithm is chosen.
+
+\begin{theorem}[The established range of the flag decision problem]
+\label{thm:flag-recognition-algorithms}
+Fix $n\geq1$. For a nonempty finite set with specified permutations
+$\sigma_0,\ldots,\sigma_n$, ask whether these are the incidence
+switches of an admissibly filtered compact topological
+$n$-manifold without boundary, as defined in
+Section~\ref{sec:conical-maps}.
+For $1\leq n\leq4$ there is a decision algorithm.
+For each fixed $n\geq6$ there is no decision algorithm, even when
+the inputs already have free involutory switches and distant
+commutation. The arguments here give neither conclusion for $n=5$.
+\end{theorem}
+
+This is Theorem~B of the supplied current flags manuscript, with its
+low-dimensional testing proposition. Both results were already in
+the prepared recognition paper. Their status is that of an
+unrefereed manuscript; the classical sphere-recognition and
+undecidability theorems used in their proofs have a separate status.
+The proof below describes the finite operations and the two
+topological dependencies. It supplies no complexity estimate and
+does not claim to implement a three-sphere recognizer.
+\cite[Theorem~B, Proposition~5.1, and the suspension lemma in
+\S5]{HexagonFlagsCurrent}
+
+\subsection{The finite part: residues, actual faces, and integer chains}
+
+The relations can be checked directly in the permutation tables:
+$\sigma_i^2=1$, $\sigma_i(f)\ne f$, and
+$\sigma_i\sigma_j(f)=\sigma_j\sigma_i(f)$ when $|i-j|\geq2$.
+A failed check is a negative answer. For a selected collection of
+switches, an orbit is computed by starting with one flag and repeatedly
+adding all its images until no new flag appears. Finiteness ensures
+termination. Repeating on the unused flags gives the orbit partition.
+
+In particular, compute the cascade
+\[
+ F_i=F/\langle\sigma_{i+1},\ldots,\sigma_n\rangle,
+ \qquad L_i=\langle\sigma_0,\ldots,\sigma_{i-1}\rangle.
+\]
+Each lower switch acts on $F_i$ because it commutes with the switches
+being divided out. For each $L_i$-orbit $O$, and each $j<i$, form
+\[
+ p_{i,O,j}:
+ O/\langle\sigma_{j+1},\ldots,\sigma_{i-1}\rangle\longrightarrow F_j.
+\]
+The map sends a representative to its larger quotient class. Compute
+the $L_j$-orbits in its domain and image, and check that every target
+element in the image orbit has exactly one inverse image in the
+chosen source orbit. This is condition (R); it is an entirely finite
+test. No test for equality of words in an infinite group is required.
+
+To test (S) and (M), one needs an honest ordinary simplicial complex.
+For a chamber space $\mathcal K_d(Q)$ with switches
+$r_0,\ldots,r_d$, a face whose nonzero coordinate colors are the
+nonempty set $I$ has the identity
+\begin{equation}\label{eq:recognition-face-identity}
+       \left(I,\ [q]_{\langle r_k:k\notin I\rangle}\right).
+\end{equation}
+If $I\subset J$, the quotient map for the omitted colors determines
+whether the face with colors $I$ is incident to a given face with
+colors $J$. Make one vertex for each identity in
+\eqref{eq:recognition-face-identity}, then one simplex for each
+nonempty chain of these incidences. This is the actual-face
+barycentric subdivision proved to triangulate the chamber space in
+Section~\ref{sec:conical-maps}.
+
+The quotient identity cannot be replaced by the set of geometric
+vertices of a face. Take $Q=\{a,b\}$ and let both switches exchange
+$a,b$. There is one vertex of each of the two colors, but there are
+two distinct closed edges between them, one from each chamber.
+Their union is a circle. Merging the two edges because they have the
+same endpoints would produce an interval and change the recognition
+answer. The actual-face subdivision has four vertices and four
+edges, an ordinary four-cycle.
+
+For a finite ordinary complex, order its vertices and orient every
+simplex by that order. Its integral boundary matrices are given by
+\begin{equation}\label{eq:recognition-chain-boundary}
+ \partial_k[v_0,\ldots,v_k]
+       =\sum_{a=0}^k(-1)^a[v_0,\ldots,\widehat v_a,\ldots,v_k].
+\end{equation}
+They satisfy $\partial_{k-1}\partial_k=0$: each twice-deleted face
+occurs twice with opposite signs. Integer row and column operations
+give Smith normal forms. Keeping the corresponding basis changes
+computes $\ker\partial_k/\operatorname{im}\partial_{k+1}$, including
+its finite cyclic factors. The augmentation $C_0\to\mathbb Z$, which
+sends each vertex to $1$, gives reduced homology. These finite integer
+calculations also apply to every simplex link.
+
+Torsion is material. For the chain complex with $C_i=\mathbb Z$ for
+$0\leq i\leq3$ and
+\[
+            \partial_1=0,\qquad\partial_2=(2),\qquad\partial_3=0,
+\]
+one obtains $H_0=H_3=\mathbb Z$, $H_2=0$, and
+$H_1=\mathbb Z/2\mathbb Z$. Rational arithmetic would erase the
+last group and report the rational homology of a three-sphere.
+This elementary chain calculation explains why rational ranks alone
+cannot implement the integral conditions of the recognition theorem.
+
+\subsection{Sphere tests with their input classes verified}
+
+\begin{proposition}[The low-dimensional subroutines]
+\label{prop:flag-low-recognition-tests}
+On arbitrary finite ordinary simplicial complexes, sphere recognition
+is decidable in dimensions $0,1,2,3$. The conditions $\mathcal M_d$
+of Section~\ref{sec:conical-maps} are decidable for $1\leq d\leq4$.
+\end{proposition}
+
+\begin{proof}
+Dimension and purity are finite checks: list the maximal simplices
+and compare their dimensions. A wrong dimension is rejected in each
+sphere test. The tests for $S^0$ and $S^1$ are especially direct.
+Require respectively two isolated vertices, or a connected graph
+with degree two at every vertex. In the latter case, following edges
+from any vertex gives a cycle; connectedness forces it to exhaust
+the graph.
+
+For $S^2$, require connectedness and check that every vertex link is
+a cycle. The open star of each vertex is then a disk, so the input
+is a closed surface. Its Euler characteristic must be $2$; equivalently
+at this stage, it has the integral homology of $S^2$. The elementary
+surface argument behind sufficiency is useful. Choose a spanning
+tree $T$ in the one-skeleton and retain in the dual graph $X$ the
+edges crossing edges outside $T$. A small neighborhood of $T$ is a
+disk, so its complement is connected and $X$ is connected. Counting
+vertices, edges, and faces gives $\chi=1+\chi(X)$. If $\chi=2$,
+$X$ is also a tree. Regular neighborhoods of the two trees are disks
+whose common boundary glues them to a sphere. This is the sphere
+criterion proved by Putman before the full surface classification.
+\cite[Theorem~5.1 and proof, pp.~15--16]{PutmanSurfaces}
+
+For $S^3$, first require a connected pure three-dimensional complex
+$T$. For every nonempty simplex $\tau$, compute the integral reduced
+homology of its link and require the homology of
+$S^{3-\dim\tau-1}$. These tests establish the input hypothesis for
+the final subroutine. Indeed, a vertex link $B$ has the homology of
+$S^2$. Its vertex links are one-dimensional links of edges of $T$;
+their own vertices have degree two, and their homology makes them
+connected. They are cycles. Thus $B$ is a closed connected surface,
+and the surface test makes it $S^2$. Every vertex of $T$ consequently
+has a three-ball neighborhood. Only now invoke the three-sphere
+recognition algorithm, on a verified closed three-manifold.
+
+The classical subroutine is Thompson's Theorem~1. Its mechanism uses
+normal spheres, cut out in tetrahedra by triangular and quadrilateral
+pieces. Cutting along a maximal compatible collection separates
+vertex balls, components with several boundary spheres, and the
+remaining one-boundary components. Her Lemma~2 identifies the
+second kind as punctured balls. Lemma~4 detects a ball of the last
+kind by an almost-normal sphere, allowing one octagonal exceptional
+piece. Compression and normalization prove one direction; a
+thin-position argument for the one-skeleton produces the exceptional
+piece in the other. The final search is finite: matching equations
+give finitely many fundamental integer solutions for each possible
+octagon position. The preliminary test
+$H_1(M;\mathbf Z/2)=0$ excludes closed nonorientable and
+nonseparating surfaces; additivity of Euler characteristic then
+forces a sphere among the fundamental summands of any almost-normal
+sphere. In a remaining one-boundary component, a normal sphere is
+boundary-parallel and can be pushed apart from the other summands
+without changing their normal coordinates, contradicting connectedness
+of a nontrivial sum. Thus the sphere summand must be almost normal,
+and Lemma~5 supplies the fundamental witness needed for a terminating
+search. Its domain verification above is part
+of our algorithm, not an assumption about the incoming complex.
+\cite[Theorem~1; Lemmas~2, 4--5; \S5, pp.~628--629]{Thompson1994}
+
+It remains to decide $\mathcal M_d$. Its local homology clauses are
+already finite. In dimensions one and two there is no further clause.
+In dimension three the preceding link argument makes every vertex
+link $S^2$, hence simply connected. In dimension four, apply that
+argument first to edge links: they are two-dimensional integral
+homology spheres whose links are cycles, hence are $S^2$. A vertex
+link is therefore a closed three-manifold. Its required simple
+connectivity is equivalent to being $S^3$, by the
+three-dimensional Poincar\'e theorem. Run the verified three-sphere
+test on each of these finitely many links. The precise classical
+Poincar\'e input and its proof mechanism were stated in
+Section~\ref{sec:conical-maps}.
+\cite[Corollary~0.2(a)]{MorganTian2007}\cite{MorganTian2015Correction}
+
+Every operation described terminates. The tests are necessary for
+spheres and for $\mathcal M_d$, while the link arguments and the
+classical recognition theorem prove their sufficiency. This proves
+the proposition on arbitrary finite complexes, rather than only on
+inputs already certified to be manifolds.
+\end{proof}
+
+For $n\leq4$, the positive part of
+Theorem~\ref{thm:flag-recognition-algorithms} now follows. Every
+boundary $A(i,O)$ in (S) has dimension $i-1\leq3$. Build its
+actual-face subdivision and apply the appropriate sphere test. Test
+(R) by the orbit calculations above, and apply the $\mathcal M_n$
+procedure to the subdivision of $\mathcal K_n(F)$. Accept precisely
+when all tests pass. Theorem~\ref{thm:normalized-recognition}
+establishes that this answer is equivalent to the requested
+filtered-manifold realization.
+
+\subsection{A complete finite example: the tetrahedral sphere}
+\label{ex:tetrahedral-flag-recognition}
+
+Let the vertices of a tetrahedron be $0,1,2,3$. A full flag of its
+boundary can be encoded uniquely by an ordered tuple $(a,b,c,d)$
+containing those four numbers: the vertex is $\{a\}$, the edge is
+$\{a,b\}$, and the face is $\{a,b,c\}$. Hence there are $24$ flags.
+The three switches are
+\[
+ \sigma_0(a,b,c,d)=(b,a,c,d),\quad
+ \sigma_1(a,b,c,d)=(a,c,b,d),\quad
+ \sigma_2(a,b,c,d)=(a,b,d,c).
+\]
+Each switch is free and involutory, and $\sigma_0$ commutes with
+$\sigma_2$ because the two exchanges use disjoint positions.
+The orbit calculations give
+\[
+\begin{array}{c|c|c|c}
+ i&|F_i|&\text{number of }L_i\text{-orbits}&\text{size of each orbit}\\\hline
+ 0&4&4&1\\
+ 1&12&6&2\\
+ 2&24&4&6
+\end{array}
+\]
+For $i=1$, a lower orbit consists of the two endpoint incidences of
+one edge. Its proposed boundary is two points, so (S) holds there.
+For $i=2$, a lower orbit consists of the six vertex-edge incidences
+around one triangular face. Alternating the endpoint and edge
+changes gives a six-cycle, its chamber realization $A(2,O)$.
+This is the required circle.
+
+Condition (R) is equally visible. For a fixed edge, its two singleton
+zero-orbits map separately to its two distinct vertices. Within one
+triangular face, quotienting its six flags by $\sigma_1$ leaves
+three singleton zero-orbits, mapping to the three vertices. Without
+that quotient, its three $\sigma_0$-orbits are the three pairs of
+endpoint incidences, each mapping bijectively to the corresponding
+two-element edge orbit in $F_1$. There are respectively
+$6\cdot2$, $4\cdot3$, and $4\cdot3$ checks, all $36$ successful.
+
+Here $\mathcal K_2(F)$ is already an ordinary simplicial complex:
+it is the barycentric subdivision of the tetrahedral boundary.
+Its vertices are the nonempty proper subsets of $\{0,1,2,3\}$;
+its simplices are their increasing chains. Thus its face vector is
+\begin{equation}\label{eq:tetrahedral-chamber-counts}
+                 (f_0,f_1,f_2)=(14,36,24).
+\end{equation}
+For example, the $14$ vertices comprise $4$ original vertices,
+$6$ edge centers, and $4$ face centers. The $36$ edges comprise
+$12$ vertex-edge incidences, $12$ edge-face incidences, and
+$12$ vertex-face incidences. The maximal chains give the $24$
+triangles. An additional actual-face subdivision, if used uniformly
+by the algorithm, has face vector $(74,216,144)$; it represents the
+same space.
+
+The integral calculation can be carried out on the smaller ordinary
+triangulation in~\eqref{eq:tetrahedral-chamber-counts}. Its boundary
+matrices have sizes $14\times36$ and $36\times24$.
+Using~\eqref{eq:recognition-chain-boundary}, their nonzero Smith
+entries are respectively thirteen $1$'s and twenty-three $1$'s.
+Consequently $H_0=\mathbb Z$, $\ker\partial_2\cong\mathbb Z$, and
+$H_1=0$. For the last assertion, $\ker\partial_1$ has rank $23$,
+as does $\operatorname{im}\partial_2$. The unit Smith entries make
+$\operatorname{im}\partial_2$ primitive in $C_1$, so the rank-zero
+quotient has no torsion. This proves $H_2=\mathbb Z$ as well as the
+absence of hidden finite groups.
+
+Finally, the links of the four original vertices and four face
+centers are six-cycles; those of the six edge centers are four-cycles.
+Every edge lies in two triangles. These checks verify (M) directly.
+The complete example therefore passes all three tests. The finite
+certificate accompanying this chapter enumerates the orbits, all
+$36$ residual checks, both integer matrices, and every vertex link;
+it certifies this example, not the general topological subroutines.
+
+\subsection{The hard family and why its flags retain the singularity}
+
+The negative proof needs a stronger input than a slogan saying that
+sphere recognition is difficult. For each $d\geq5$, Novikov's
+construction supplies an effective family of connected closed
+triangulated smooth $d$-manifolds $P$ with an undecidable alternative:
+\begin{equation}\label{eq:novikov-hard-alternative}
+ P\cong S^d\qquad\text{or}\qquad\pi_1(P)\ne1.
+\end{equation}
+The encoded group is specified by a finite presentation.
+In the exposition by Volodin, Kuznetsov, and Fomenko, the construction
+begins with an undecidable family whose groups have $H_1=H_2=0$.
+Generators and relators become one- and two-handles of a
+$(d+1)$-dimensional handlebody. Three-handles kill the remaining
+second homology without changing its fundamental group. The
+dimension bound allows the required embedded attaching spheres.
+The boundary retains the encoded fundamental group; in the trivial
+case the resulting handlebody is a disk. Its boundary therefore has
+exactly the alternative~\eqref{eq:novikov-hard-alternative}.
+The group-theoretic undecidability and high-dimensional disk theorem
+are classical inputs to that proof, not results proved by the
+present finite calculation.
+\cite[\S10, Lemmas~1--2, pp.~169--171]{Novikov1974}
+
+Given a triangulation of $P$, form its ordinary suspension
+\[
+                       L=P*\{a_-,a_+\}.
+\]
+Its maximal simplices are the cones on the maximal simplices of $P$,
+one on each side. Enumerate the full flags of $L$ and the ordinary
+rank changes. This is an effective operation on finite face lists.
+Each codimension-one face belongs to exactly two top simplices:
+a top simplex of $P$ belongs to its two cones, and a cone on a ridge
+of $P$ belongs to the two cones on that ridge's adjacent facets.
+At every lower missing rank, the retained neighboring faces bound a
+Boolean interval with two intermediate choices. Therefore the rank
+changes are free involutions. Distant changes commute because each
+leaves the neighboring faces that determine the other choice intact.
+
+It is essential to prove
+\begin{equation}\label{eq:suspension-flag-recovery}
+             \mathcal K_{d+1}(F(L))\cong
+                    |\operatorname{sd}L|\cong |L|.
+\end{equation}
+For a general pseudomanifold, a chamber reconstruction from flags
+can separate branches at singular points. Voevodsky's report
+explicitly warns of this normalization phenomenon after defining
+its flag construction. His manifold recovery statement does not
+authorize applying it to every singular suspension.
+\cite[\S\S2.0, 3.3, 3.5--3.6]{Voevodsky1990}
+
+Map each chamber to the barycentric simplex given by its full flag.
+The facet identifications prescribed by the switches certainly hold.
+To show that these are all the identifications, fix a partial flag
+and join any two of its completions using only missing-rank changes.
+Between consecutive prescribed faces, choices form Boolean
+intervals; ordering the new vertices describes their maximal chains,
+and adjacent transpositions join all such orders. The remaining
+issue is adjacency of facets above the last prescribed face.
+
+The relevant link connectivity follows directly from the suspension.
+For a nonempty face $\tau$ of $P$,
+\[
+ \operatorname{lk}_{L}(a_\pm)=P,\qquad
+ \operatorname{lk}_{L}(a_\pm*\tau)=\operatorname{lk}_{P}(\tau),
+ \qquad
+ \operatorname{lk}_{L}(\tau)
+       =\operatorname{lk}_{P}(\tau)*\{a_-,a_+\}.
+\]
+Positive-dimensional links in a triangulated manifold are connected
+by local homology; links inside those links satisfy the same condition.
+The displayed formulas give this recursive connectedness for $L$.
+Zero-dimensional ridge links have the two points already checked.
+
+For clarity, recursive connectedness implies the needed facet
+adjacency by induction. Edges in a connected graph can be joined
+through successive common vertices. In higher dimension, facets
+through one vertex are connected through ridges by induction in its
+link. An edge path in the connected one-skeleton joins these
+families, since adjacent vertices lie in a common facet. Apply the
+same argument within each positive-dimensional link. It joins the
+possible top simplices of a completion while keeping the prescribed
+partial flag. The Boolean interval argument then joins the orders
+inside each facet. Thus every completion lies in the same residue
+under the permitted missing switches.
+
+Exactly one quotient face now lies over each barycentric face of
+$L$. The chamber map is bijective after the quotient, and it is a
+homeomorphism because its source is compact and its target is
+Hausdorff. This proves~\eqref{eq:suspension-flag-recovery}, including
+the point where information could otherwise have been lost.
+
+When $\pi_1(P)\ne1$, the suspension fails to be a manifold at either
+apex. Conical neighborhoods $U_\epsilon$ of an apex have punctured
+forms $P\times(0,\epsilon)$; their inclusions induce isomorphisms
+on fundamental groups. If a manifold chart existed, a sufficiently
+small chart ball $V$ and two conical neighborhoods could be nested as
+\[
+                      U_\delta\subset V\subset U_\epsilon.
+\]
+Deleting the apex makes the induced isomorphism
+$\pi_1(P)\to\pi_1(P)$ factor through the fundamental group of a
+punctured $(d+1)$-ball. That group is trivial for $d+1\geq3$,
+contradicting $\pi_1(P)\ne1$. The argument uses local topology at
+the apex; the global simple connectivity of a suspension does not
+remove this obstruction.
+
+\begin{proof}[Negative part of
+Theorem~\ref{thm:flag-recognition-algorithms}]
+Fix $n\geq6$ and use the hard family with $d=n-1\geq5$.
+Send its triangulation $P$ to the finite permutation input $F(L)$
+constructed above. If $P$ is the standard sphere, $|L|$ is $S^n$.
+The ordinary simplicial filtration of $L$ is admissible: normalized
+cells are simplices, boundaries have their finite face filtrations,
+and the nonempty sheets over open faces are homeomorphisms. Hence
+$F(L)$ is a positive input to the flag problem.
+
+In the other case, $|L|$ has the singular apex just proved. By
+\eqref{eq:suspension-flag-recovery} it is the chamber space of those
+very flags. Proposition~\ref{prop:normalized-cascade-recovery}
+forces any filtered-manifold realization with the same flags to
+have that underlying chamber space. No alternative realization can
+replace it by a manifold. Thus $F(L)$ is a negative input.
+A flag decision algorithm in this fixed dimension would distinguish
+the two alternatives of~\eqref{eq:novikov-hard-alternative}, contrary
+to their undecidability. This proves the claimed negative range.
+\end{proof}
+
+\subsection{What remains between the two ranges}
+
+The positive proof stops at $n=4$ because its cell boundaries have
+dimension at most three and its ambient vertex links have dimension
+at most three. In dimension five the same criterion involves
+four-spheres as possible normalized boundaries and simple
+connectivity of four-dimensional vertex links. The subroutines
+proved here do not decide those conditions. The negative proof needs
+$d=n-1\geq5$ in Novikov's hard family and therefore starts at
+$n=6$. Neither observation is an equivalence between the
+five-dimensional flag problem and any particular four-manifold
+recognition problem.
+
+A recent result illustrates why the input class matters. Bastl
+et~al. give an orientation-preserving homeomorphism algorithm for
+closed, oriented, simply
+connected topological four-manifolds represented by framed links
+with unimodular linking matrix. Attaching two-handles and capping
+with a contractible topological piece gives the represented manifold.
+Their algorithm computes the intersection form and the
+Kirby--Siebenmann invariant, then uses Freedman's classification.
+Indefinite forms are compared by their classification data; definite
+forms admit a bounded integral search. This promised representation
+does not decide simple connectivity for arbitrary triangulated
+inputs. The same paper explicitly leaves recognition of $S^4$ among
+closed triangulated four-manifolds open. Its theorem therefore does
+not fill the dimension-five gap of the flag argument.
+\cite[Theorem~3.6; Propositions~5.6 and 6.1; Theorem~7.1, p.~3034;
+Question~1.4, p.~3020]{BastlEtAl2026}

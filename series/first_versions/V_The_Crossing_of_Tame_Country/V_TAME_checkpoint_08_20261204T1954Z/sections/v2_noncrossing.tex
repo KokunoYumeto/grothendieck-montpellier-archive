@@ -1,0 +1,459 @@
+\section{Noncrossing blocks, segment cores, and the missing exterior}
+\label{sec:noncrossing}
+
+The second half of cote 81 retains the ends of cuts and puts them
+in a cyclic order. This removes most of the topology while
+preserving a decisive obstruction: endpoints from different
+blocks may alternate. The resulting segment calculus is quite
+effective. Its core construction produces noncrossing
+partitions, and its minimal saturated segments can be recognized
+intrinsically. Recovering the enclosing segments is a different
+problem, because the partition can forget which gap was exterior.
+
+\subsection{Cyclic segments and the geometric crossing test}
+\label{subsec:v2noncrossing-cyclic}
+\archive{81}{041--044}
+
+Let $S$ be a finite cyclic set, with the cyclic order considered
+up to reversal. A segment is a nonempty proper string of
+consecutive elements. If $|S|=N\geq2$, choosing an orientation
+and a starting point gives $N$ segments of each size
+$1,\ldots,N-1$, hence $N(N-1)$ segments.
+Complementation exchanges segments. Intersections behave as
+ordinary intervals when the segments lie inside a common
+proper segment. The union of intersecting segments is a
+segment whenever that union is proper. Without such
+qualifications, a cyclic intersection or union need not have
+the corresponding interval property.
+
+For a proper subset $A$, its component segments are the
+maximal segments contained in it. The complementary gaps
+give the minimal segments containing $S\setminus A$.
+This duality is useful because an enclosing segment is
+specified by the gap that it omits.
+
+Two disjoint nonempty subsets $A,B\subseteq S$ are
+\emph{noncrossing} when no four cyclically ordered elements
+\[
+ a,b,a',b',\qquad a,a'\in A,\quad b,b'\in B,
+\]
+occur. The elements in such a quadruple are distinct.
+A singleton is therefore noncrossing with every disjoint
+subset. This is equivalent to saying that $B$ lies in one
+component segment of $S\setminus A$; it is also equivalent
+to the symmetric assertion with $A$ and $B$ exchanged.
+
+For the equivalence, if $B$ meets two gaps of $S\setminus A$,
+choose one of its points in each. There is a point of $A$
+on each of the two arcs between them, producing an
+alternating quadruple. Conversely an alternating quadruple
+puts the two selected $B$-points in different gaps.
+The unique gap of $S\setminus A$ containing $B$ determines
+the least segment containing $A$ and avoiding $B$:
+take the complement of that gap.
+Doing the same with $A,B$ interchanged gives disjoint
+enclosing segments. Their disjointness can be checked by
+cutting the circle at one of the gaps between the two
+blocks; the two enclosing intervals then occur consecutively.
+
+There is a geometric test, but its realization hypothesis
+is part of the statement.
+
+\begin{proposition}[Convex-hull criterion]
+\label{prop:v2noncrossing-hulls}
+Realize the elements of $S$ as distinct points in strictly
+convex position in the plane, in their prescribed cyclic
+order. Disjoint nonempty blocks are noncrossing if and
+only if their convex hulls are disjoint.
+\end{proposition}
+
+\begin{proof}
+An alternating quadruple gives two diagonals with
+alternating endpoints, and these meet in their interiors.
+Their containing hulls therefore meet.
+
+Conversely, no vertex of this strictly convex configuration
+can lie in the convex hull of other vertices: a supporting
+line at that vertex separates it from the convex hull of
+all the others. If two disjoint-block hulls meet, neither
+can contain a vertex of the other. When neither hull is
+a singleton, their boundaries must consequently have
+intersecting edges. A shared segment or a tangency through
+an endpoint would give three collinear vertices or place
+a vertex in the other hull, both excluded by strict
+convexity. Hence two edges cross properly, and their
+four endpoints alternate in the cyclic order. The
+singleton case is already excluded by the supporting-line
+observation.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=1.05]
+\foreach \ang/\lab in {90/0,0/1,270/2,180/3}{
+ \coordinate (p\lab) at (\ang:1);
+ \fill (p\lab) circle (1.5pt);
+ \node at (\ang:1.28) {$\lab$};
+}
+\draw[gray] (0,0) circle (1);
+\draw[very thick] (p0)--(p2);
+\draw[very thick,dashed] (p1)--(p3);
+\node at (0,-1.7) {$\{0,2\}\mid\{1,3\}$};
+\begin{scope}[xshift=4.2cm]
+\foreach \ang/\lab in {150/0,90/1,30/2,330/3,270/4,210/5}{
+ \coordinate (q\lab) at (\ang:1);
+ \fill (q\lab) circle (1.5pt);
+ \node at (\ang:1.28) {$\lab$};
+}
+\draw[gray] (0,0) circle (1);
+\draw[very thick] (q0)--(q5) (q1)--(q4) (q2)--(q3);
+\node at (0,-1.7) {$\{0,5\}\mid\{1,4\}\mid\{2,3\}$};
+\end{scope}
+\end{tikzpicture}
+\caption{Alternation produces a crossing on the left. The
+three paired blocks on the right are nested after a cut
+between $5$ and $0$, and their chords are disjoint.}
+\label{fig:v2noncrossing-pairs}
+\end{figure}
+
+Strict convexity cannot be replaced by an arbitrary
+placement in a convex disk. Even keeping boundary order
+but allowing collinearity can fail: place cyclic points
+$0,1,2,3$ at
+$(0,0),(1,0),(2,0),(0,1)$, respectively.
+The singleton $\{1\}$ is noncrossing with $\{0,2\}$,
+but lies in its line-segment hull. This example explains
+the scope of the margin's geometric criterion.
+The broader hull and partly collinear configuration
+problems found during the field search were excluded
+from the proof here; their enumeration and
+decomposition results are not needed for this strict
+cyclic statement.
+
+\subsection{Laminar families and the core map}
+\label{subsec:v2noncrossing-cores}
+\archive{81}{045--048}
+
+A partition of $S$ is noncrossing if its distinct blocks
+are pairwise noncrossing. The one-block partition is
+included. The intuition on scan 045 proposes a
+functorial reduction to a pairing on a smaller even
+cyclic set; the leaf supplies neither the construction
+nor a proof. The following segment construction is
+more explicit.
+
+Let $\Sigma$ be a finite family of cyclic segments with
+two properties:
+
+\begin{enumerate}[label=(\roman*)]
+\item intersecting members are nested;
+\item if $B\subsetneq A$ are members, $B$ contains
+      neither endpoint of $A$.
+\end{enumerate}
+
+Define the core
+\[
+ A^*=A\setminus
+       \bigcup_{\substack{B\in\Sigma\\B\subsetneq A}}B.
+\]
+Endpoint avoidance gives $\partial A\subseteq A^*$,
+so every core is nonempty.
+
+\begin{proposition}[Cores give a noncrossing partition]
+\label{prop:v2noncrossing-cores}
+The cores of distinct members of $\Sigma$ are disjoint
+and pairwise noncrossing. Their union equals
+$\bigcup\Sigma$. Adjoining the residue
+$R=S\setminus\bigcup\Sigma$ when it is nonempty gives
+a noncrossing partition of $S$.
+\end{proposition}
+
+\begin{proof}
+Disjoint parent segments give disjoint cores.
+If $B\subsetneq A$, the definition deletes all of $B$
+from $A^*$, so again the two cores are disjoint.
+For noncrossing, the disjoint case is immediate from
+the segment enclosure test. In the nested case $B$
+lies in a component gap of $S\setminus A^*$, because
+its own segment misses $A^*$; its core therefore
+cannot alternate with $A^*$.
+
+For any point $s\in\bigcup\Sigma$, the finite family
+of segments containing it is totally ordered by
+inclusion. Its smallest member has $s$ in its core.
+This proves equality of the two unions.
+Finally $R$ misses each entire parent segment $A$,
+and lies in its complementary segment. The core
+$A^*\subseteq A$ and $R$ thus have disjoint segment
+enclosures and are noncrossing.
+\end{proof}
+
+The map $A\mapsto A^*$ is injective \emph{within a
+fixed family}, since the nonempty cores are disjoint.
+It does not follow that the family can be recovered
+from its partition. Even the further condition that
+$R$ not be a segment, allowing $R=\varnothing$, does
+not make the family-to-partition map injective.
+The author identifies the difficulty explicitly:
+minimality of an enclosing segment and saturation
+under the partition do not determine it.
+
+\hispassage{v2-81-core-ambiguity}
+
+On the cyclic set $0,1,2,3$, consider
+\[
+ \Sigma=\{\{0,1,2\},\{1\},\{3\}\},\qquad
+ \Sigma'=\{\{2,3,0\},\{3\},\{1\}\}.
+\]
+In $\Sigma$, the first segment has endpoints $0,2$
+and its only proper contained member is $\{1\}$.
+Its core is $\{0,2\}$; the other two cores are
+$\{1\},\{3\}$. In $\Sigma'$, the first segment has
+the same endpoints in the other cyclic direction
+and its contained member is $\{3\}$.
+Its core is again $\{0,2\}$.
+The singleton cores are unchanged.
+Both families are laminar, satisfy endpoint
+avoidance, cover $S$, and have empty residue, but
+they are different families.
+
+The six-point example on scan 048 makes the same
+loss visible with three paired blocks. Put the cyclic
+order
+\[
+ a_1,b,a_2,a_2',b',a_1'
+\]
+and abbreviate $A_i=\{a_i,a_i'\}$ and $B=\{b,b'\}$.
+The families
+\[
+ \Sigma_1=\{A_1,A_2,A_1\cup B\},\qquad
+ \Sigma_2=\{A_1,A_2,A_2\cup B\}
+\]
+both yield the partition $\{A_1,B,A_2\}$.
+For $\Sigma_1$, the large segment is the consecutive
+string $b',a_1',a_1,b$ and has endpoints $b',b$.
+Deleting its contained segment $A_1$ leaves $B$;
+$A_2$ is disjoint from it. The other family uses the
+opposite enclosure $b,a_2,a_2',b'$.
+All conditions, including the empty-residue condition,
+are checked by those two cyclic strings.
+The later edition reconstructs this same primary
+example and provides its finite verification
+\citep[Part 21, cote 81, statement and proof for
+archive p.~47]{V2Hua2026}.
+The four-point calculation above is a smaller
+transparent witness, with no novelty claim.
+
+\subsection{Saturated segments and the attempted peeling procedure}
+\label{subsec:v2noncrossing-peeling}
+\archive{81}{049--051}
+
+For a partition $\mathcal R$, a subset is saturated
+if it is a union of whole blocks. Saturated segments
+remain saturated under complementation, and under
+unions or intersections whenever those operations
+give a segment.
+If $B$ is a block of a noncrossing partition, each
+component gap of $S\setminus B$ is saturated. A
+second block meeting two gaps would alternate with
+$B$. The complementary minimal enclosures of $B$
+are consequently saturated as well.
+
+The word \emph{onglet} on the page denotes a block
+which is itself a segment.
+
+\begin{proposition}[Minimal saturated segments]
+\label{prop:v2noncrossing-onglet}
+The minimal nonempty saturated segments are exactly
+the onglets. Every saturated segment contains one.
+Every noncoarse noncrossing partition has at least
+two onglets.
+\end{proposition}
+
+\begin{proof}
+A segment block contains no proper nonempty
+saturated subset, hence is minimal.
+Conversely let $A$ be a minimal saturated segment,
+and cut the cyclic order outside $A$ to regard it
+as a linear interval. Choose a block $B\subseteq A$.
+Its linear hull is saturated: a different block
+with a point inside that hull and a point outside
+would alternate with the extreme points of $B$.
+If the hull were smaller than $A$, it would
+contradict minimality. If its hull is $A$ but
+$B\ne A$, an interior gap between consecutive
+points of $B$ is a nonempty proper saturated
+segment, giving the same contradiction.
+Thus $A=B$ is an onglet.
+
+Finiteness supplies a minimal saturated segment
+inside any given one. In a noncoarse partition
+choose a proper block; a gap of its complement
+is a nonempty proper saturated segment.
+It and its complement each contain an onglet,
+and the two onglets are distinct.
+\end{proof}
+
+Remove all the onglets at once, and call the
+remaining subset $S_1$.
+If it is nonempty, it has at least two component
+segments in the original cyclic set: a single
+component would itself be a saturated segment
+containing an unremoved onglet.
+If it has two points, they form one block,
+because singleton blocks would already have
+been removed. If it has at least three points,
+the induced cyclic order and the restricted
+partition remain noncrossing. A remaining block
+cannot lie wholly in one original component
+segment of $S_1$: its saturated enclosure there
+would again contain an original onglet.
+These are valid finite consequences of the
+preceding proposition.
+
+The six-point example computes one complete
+first peeling step. Initially the onglets are
+$A_1$ and $A_2$; the separated pair $B$ is not
+a segment in the six-cycle. Removing the
+onglets leaves the two-point set $\{b,b'\}$,
+which is one block. To lift that residual
+block to a segment of the original set, one
+must choose between the enclosures through
+$A_1$ and through $A_2$.
+They give exactly $\Sigma_1$ and $\Sigma_2$.
+The residual partition has forgotten which
+of those intervals should be used.
+
+Scan 051 attempts to continue by lifting the
+onglets of each residual cyclic set back to
+pairwise disjoint segments of the original
+set. A lifted segment should contain a
+previously removed component and have its
+endpoints outside the removed part.
+The array of families $\Sigma_i$ and unions
+$T_i$ is intended to keep those layers.
+Its written recurrence does not yet define
+an algorithm: one displayed family consists
+of nonempty segments of $S_2$ while its
+members are simultaneously included in
+$T_2$, with $S_2=S\setminus T_2$.
+Changing that index to the preceding residual
+set is plausible, but does not choose the
+missing enclosures or prove their compatibility.
+
+The uncertain marginal note on scan 050 reads
+as a construction or conclusion marked false.
+Its scope is not specified. The finite
+proofs above establish the stated saturation
+facts directly; the note is instead decisive
+warning against treating the following
+unfinished recursion as a proved inverse.
+Neither global uniqueness nor a functorial
+pair-block reduction is supplied by these
+leaves.
+
+\subsection{What a linear order repairs, and what it does not}
+\label{subsec:v2noncrossing-linear}
+\archive{81}{052--053}
+
+Let $I$ be a finite linearly ordered interval with
+at least two points. For disjoint pairs, noncrossing
+means that their hull intervals are disjoint or
+nested. For arbitrary disjoint blocks one again
+tests every pair of pairs. A block $B$ may lie in
+one gap of $I\setminus A$; it may also meet both
+extreme gaps when $A$ avoids the endpoints of
+$I$. The latter case is a legitimate enclosure
+of $A$, and must not be discarded.
+
+Use laminar interval families with the same
+endpoint-avoidance condition, and require
+\[
+ \partial I\subseteq\bigcup\Sigma.
+\]
+The core definition subtracts \emph{proper}
+subintervals:
+\[
+ A^*=A\setminus
+       \bigcup_{\substack{B\in\Sigma\\B\subsetneq A}}B.
+\]
+The plain subset symbol in the displayed
+formula on scan 052 cannot be read inclusively:
+subtracting $A$ itself would make every core
+empty, contrary to its asserted endpoint
+containment. This is an explicit mathematical
+interpretation of the formula, not an
+alteration of its transcription.
+
+The same proof as for cyclic segments shows
+that the cores and nonempty residue partition
+$I$ noncrossingly. Here every noncrossing
+partition has a particularly simple
+representation: take the ordinary linear
+hull of each block. Those hulls are laminar.
+If two overlapped without containment, their
+extreme points would alternate. A proper
+nested hull avoids the outer hull's
+endpoints, since the blocks are disjoint.
+Deleting the proper sub-hulls from a block's
+hull leaves exactly that block: each point
+in the hull belongs to some block, and
+noncrossing forces the hull of any other
+such block to stay inside the first hull.
+The blocks containing the endpoints of $I$
+ensure the required coverage of $\partial I$.
+Thus the construction is surjective.
+
+For a full computation take $I=\{0,1,\ldots,8\}$
+and
+\[
+ \Sigma=\{[0,6],[1,5],[2,4],\{8\}\}.
+\]
+Here intervals mean subsets of this finite
+ordered set. The proper nested intervals
+avoid the endpoints of their containers,
+and $0,8$ are covered. The cores and residue
+are
+\[
+\begin{array}{c|c}
+ \text{parent}&\text{core}\\ \hline
+ {}[0,6]&\{0,6\}\\
+ {}[1,5]&\{1,5\}\\
+ {}[2,4]&\{2,3,4\}\\
+ \{8\}&\{8\}\\ \hline
+ \text{residue}&\{7\}.
+\end{array}
+\]
+Adjoining the isolated interval $\{7\}$ to
+$\Sigma$ leaves the resulting partition
+unchanged; it merely converts its residue
+into a listed core. The smaller example
+$I=\{0,1,2\}$ already exhibits this:
+$\{\{0\},\{2\}\}$ and
+$\{\{0\},\{1\},\{2\}\}$ both give the
+singleton partition.
+
+For a fixed core in a linear family,
+$A=\operatorname{hull}(A^*)$, because the
+core retains the two endpoints of $A$.
+Thus one cannot change that parent's
+outer endpoints while preserving its own
+core. The remaining nonuniqueness concerns
+which block, if any, is the residue, as in
+the examples above. Taking all block hulls
+is a distinguished representation, but it
+is a section of the family-to-partition
+map, not an inverse to every input family.
+The source's phrase that a partition can
+arise in several ways should therefore be
+read as nonuniqueness in general; it does
+not say that every individual partition
+has multiple representations.
+
+Finally the maximal members of a finite
+laminar family are disjoint, and their
+union equals the union of the whole family:
+every member is contained in a maximal
+one. Scan 053 ends at this observation,
+with the lower part blank. It supplies
+no additional canonical reconstruction.

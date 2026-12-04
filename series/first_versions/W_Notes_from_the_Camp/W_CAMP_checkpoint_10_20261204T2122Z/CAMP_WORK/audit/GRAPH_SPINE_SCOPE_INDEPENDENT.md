@@ -1,0 +1,4 @@
+# Independent scope check of the spine criterion
+Reader:GPT-6 Astra Pro,/root;4December2026; not author of graph-embedding section.
+Paired raw132/026 read directly. If closed surfaces are admitted under the phrase surface with boundary, the standard cellular bouquet K=S1∨S1⊂T² satisfies H1(K;A)≅H1(T²;A) and H¹(T²;A)≅H¹(K;A) for every nonzero ring A. But H2(K;A)=0,H2(T²;A)=A. It is not a homotopy equivalence. Nonempty boundary (equivalently H2=0 for connected compact oriented surfaces) is therefore necessary for the homology formulation.
+For standard two-sided tubular embeddings also retain the convention K⊂interior X. A boundary circle of an annulus is a homotopy equivalence but cannot be sent by a surface homeomorphism to an interior core. These are scope diagnostics; the unavailable original terminology is not assumed to permit either counterexample.

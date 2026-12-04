@@ -1,0 +1,40 @@
+% hislayer.sty: the removable layer of Alexander Grothendieck's own text, for the series
+% "The algebraic geometry of Alexander Grothendieck and its development" (3 Dec 2026).
+% Hexagon build (layer off, the default): \hispassage{<id>} prints nothing, and the folder his/ is not part of the posted source.
+% GitHub build (layer on): \PassOptionsToPackage{on}{hislayer} before \documentclass (POST_WITH_HIS_TEXT.tex does this), and
+% \hispassage{<id>} inputs his/<id>.tex, written by fill_his.py from HIS_PASSAGES.tsv and the text of record.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{hislayer}[2026/12/03 removable layer of the author's own text]
+\newif\ifhislayer
+\hislayerfalse
+\DeclareOption{on}{\hislayertrue}
+\ProcessOptions\relax
+\ifhislayer
+  \NewCommandCopy\hislayer@floatfigure\figure
+  % The archive's Cyrillic fallback is declared even in books with no Cyrillic
+  % passage. Preserve archive.sty, while allowing a standard installed font
+  % when its preferred Libertinus file is unavailable in the build environment.
+  \RequirePackage[no-math]{fontspec}
+  \IfFontExistsTF{LibertinusSerif-Regular.otf}{\RequirePackage{archive}}{%
+    \NewCommandCopy\hislayer@savednewfontfamily\newfontfamily
+    \RenewDocumentCommand\newfontfamily{m m O{}}{%
+      \hislayer@savednewfontfamily#1{DejaVu Serif}[#3]}
+    \RequirePackage{archive}
+    \RenewCommandCopy\newfontfamily\hislayer@savednewfontfamily
+  }
+\fi
+\ifhislayer
+  \NewCommandCopy\hislayer@archivefigure\figure
+  \RenewCommandCopy\figure\hislayer@floatfigure
+  \tikzcdset{ampersand replacement=}
+\fi
+\newcommand{\hispassage}[1]{%
+  \ifhislayer
+    \IfFileExists{his/#1.tex}{\input{his/#1.tex}}{\PackageWarning{hislayer}{his/#1.tex not found}}%
+  \fi}
+\newenvironment{hisblock}[1]
+  {\par\medskip\noindent{\small\itshape #1}\par\nopagebreak\begin{quote}\small}
+  {\end{quote}\medskip}
+\newenvironment{hisfrench}{\let\figure\hislayer@archivefigure\tikzcdset{ampersand replacement=\&}\par\noindent\ignorespaces}{\par}
+\newenvironment{hisenglish}{\let\figure\hislayer@archivefigure\tikzcdset{ampersand replacement=\&}\par\smallskip\noindent\ignorespaces}{\par}
+\endinput

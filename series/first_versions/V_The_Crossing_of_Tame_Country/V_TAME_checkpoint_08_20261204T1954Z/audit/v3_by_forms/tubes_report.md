@@ -1,0 +1,33 @@
+# Independent Part E audit: neighbourhood germs and tube descent
+
+Auditor: /root/read_forms; author: read_v3. Date:4 December2026. **Final verdict: PASS after the bounded primary-coverage additions were directly reread.** The ledger contains32 records:20 READING,3 IDEAS,8 RESULTS_CITED,0 separately destination-matched LITERATURE rows and1 FIELD row. The operative volume and recovered proofs were read through the RESULTS/FIELD source links; the zero LITERATURE count is not a claim that the section has no mathematical dependencies. Shared general foundations have their existing earlier proof placements.
+
+## Primary and source coverage
+
+Every French page in the20 destination-matched reading rows and every supplied English counterpart was personally read in full. The full IDEA ranges were also read: all existing150072–099 and151027–075, as well as the earlier deployment drawings and definitions. Missing translations are recorded in primary_read_progress.md, including151059. Canceled claims, diagrams, marginal index changes and incomplete arguments were read as such. The prose was read in full before revision; every added passage and the unchanged closing proof blocks were then reread directly.
+
+The complete supplied tubes manuscript, including its bibliography, and the complete current-source diff were personally read. The supplied source SHA256 is1447f77469ec90a548423d463e801058cae7ffda4a26c8b3129606a42f0d0bda; current tubes.tex SHA256 is8b2d45b0354268ede850c8aa4cfbd87a4c5a3ca2275941e1c239ddf73550f357. The relevant mathematics and numbered locators are unchanged. The current work is Hexagon2612.00412v1, posted4December2026 without human refereeing. Reported AI checks are distinct from this direct proof reading.
+
+The exact recovered SA10 A1.3 source, sections_A.tex186–300, was read completely, including both successor and all-incidence obstructions, the explicit nine-piece bookkeeping, the ambiguous triple indices and the connected higher-dimensional version. The synchronized-descent coefficient input is the already independently checked membership theorem in hypercoverings; its original operative proof and scope are retained there. No statement about arbitrary disconnected or nonuniform families is imported from a source merely by title.
+
+## Checked mathematics
+
+The inverse-limit theorem uses regular Hausdorff separation to kill the entire complementary open subterminal and hence force factorization through the closed-subspace topos. Puncturing then forces the degenerate topos. This is correctly distinguished from the retained pro-object. The neighbourhood pullback criterion is exactly the complement-of-a-closed-set argument, and closed maps satisfy it. The separate three-point restriction example shows why properness cannot fix a containment predicate that has changed after pullback.
+
+The fixed-index removal convention agrees with the primary support convention only under order reflection. Its middle-index extension now computes both endpoints from the union of index families. The extra intersection formula is explicitly refuted by the three-point chain. The source's remaining local triviality assertions for arbitrary middle-index tubes are kept as geometric expectations.
+
+The simultaneous neighbourhood choices give an actual open cover by least membership indices. The finite pseudocone argument retains all actual intersections and represents its finitely many categorical data after a common shrink. It does not confuse infinitely many cover members packaged in one coproduct with an infinite list of equations in the descent shape. The constructive deployment formulas now distinguish the increasing closed skeleton from the decreasing exterior, give every higher flag as an intersection of retained boundaries, and correct the wrong primary subscript. Coverage, compatible retractions and simultaneous triviality remain explicit requirements.
+
+Both normal-map counterexamples were independently followed. In the all-pair example, two-point constant and identity maps have invariant ranks1 and2 on an actual common normal half-ray; all prescribed incidence restrictions nevertheless agree. The two-sided successor example forces contradictory values on a connected small upper half-disk. The elementary-arrow discussion is now expressly conditional on nonempty/dense strata and additional germ recognition. The three displayed arrows generate a category: their chain composites are included, preventing the false assertion that the generating graph lists all nonidentity arrows. Rank grouping and branching source maps retain their separate typing restrictions.
+
+Parallel circle rotations give a complete conjugacy obstruction. Over arbitrary real closed fields the argument uses exact finite orders of algebraic roots of unity, not real-density reasoning on infinitesimal intervals. This is correctly distinguished from marked inclusions and Hardt triviality.
+
+The uniformity criterion separates extension of local systems from representation of attaching arrows. Taking the terminal open-side system proves necessity of the first clause; the fixed-pair fibres are the actual Hom sets in the second clause. Naturality verifies morphisms as well as objects. The Hawaiian earring gives individually represented germs without one common representative; the infinitely many origin stalk elements are essential and no finite-rank assertion is substituted.
+
+The forward-tame proof uses metrizable path space, a locally finite partition of unity to choose continuous shortening times, and cofinal track-contained neighbourhoods for the given deformation. The endpoint compatibility, continuity at the shortened path's zero corner, and synchronized finite homotopy-pushout passage were checked. The hedgehog example proves that this is weaker than an actual cone chart.
+
+## Coverage and routing corrections
+
+The primary conical actions, radial-copy germs and marked-core restoration are developed in collars; their records now point there. Compact-core band interfaces point to stratified-topoi, and the full source-composition/corner calculations point to stratified. These are destination changes only. The46-change ledger tubes_collars_routing_changes.tsv retains every old and new field. All added destination rows were separately added to the already passed stratified and stratified-topoi ledgers.
+
+Definitions precede use, examples compute actual distinctions, and the proposed historical statements are not promoted to established theorems. The fresh exposition does not closely reproduce the sources' wording. Root retains whole-book integration and typography; no mathematical or record-coverage item remains open in this section.

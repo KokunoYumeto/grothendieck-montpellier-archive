@@ -1,0 +1,476 @@
+\section{Winning, safety and positional strategies}
+\label{sec:positional-games}
+
+Cote~68 contains two substantial drafts of
+positional game theory, 002--014 and 024--034,
+and a further formulation for several players
+on 048. The revised draft proves a result
+that the earlier one only established under
+a termination hypothesis. Its central device
+is a well-order that controls changes between
+local winning strategies. This allows a
+complete treatment without assuming that
+the graph is finite or acyclic.
+
+\subsection{Positions, owners and maximal plays}
+
+Let $C$ be a set, $R\subset C\times C$
+a directed successor relation, and
+$T=\{x:R(x)=\varnothing\}$ the terminal
+positions. Partition $C\setminus T$ into
+sets $C_j$, indexed by players $j\in J$;
+the owner of a nonterminal position chooses
+its next successor. Specify a set
+$T_j\subset T$ of winning terminals for
+each player. The $T_j$ need not be
+disjoint or cover $T$.
+
+A finite play is a path
+$x_0,\ldots,x_n$ with $x_{i+1}\in R(x_i)$.
+A maximal play is either an infinite path
+or a finite path ending in $T$.
+Concatenation of finite paths gives the
+path category with objects $C$; its
+identities are the paths of length zero.
+This makes precise the categorical remark
+on 68/024--025. Infinite plays are not
+ordinary arrows with a final vertex in
+that category.
+
+A positional strategy for $j$ assigns a
+nonempty subset $\Sigma(x)\subset R(x)$
+at every $x\in C_j$.
+At all other nonterminal positions extend
+it by $\Sigma(x)=R(x)$.
+The strategy is deliberately set-valued:
+every retained choice must work.
+It wins from $x$ if every compatible
+maximal play from $x$ is finite and
+ends in $T_j$. Denote the region of
+positions admitting such a strategy by
+$W_j$. A compatible continuation of a
+winning strategy from a reachable vertex
+is again winning: prepend the finite path
+that reached that vertex. In particular,
+$W_j\cap T=T_j$.
+
+We work in ordinary set theory with choice.
+The selections of strategies and well-orders
+below use that convention. A maximal path
+compatible with one strategy for each of
+any selected players exists: at a
+nonterminal position only its owner imposes
+a restriction, and the allowed set is
+nonempty. There is no need to intersect
+competing restrictions from two owners
+at one vertex.
+For a nonempty collection $J'\subset J$,
+it follows that
+\[
+ \bigcap_{j\in J'}W_j\ne\varnothing
+ \quad\Longrightarrow\quad
+ \bigcap_{j\in J'}T_j\ne\varnothing.
+\]
+Choose all the winning strategies and one
+compatible maximal play. Any one selected
+player forces it to be finite; every
+selected player then requires its endpoint
+to lie in that player's terminal set.
+The nonempty-collection qualification matters:
+for $J'=\varnothing$ no strategy forces
+termination. The repeated $J$ and $J'$
+in the draft's intersection formula must
+refer to the same selected collection.
+
+\subsection{The local recursion and its nonlocal proof}
+
+\begin{theorem}[Positional reachability recursion]
+\label{thm:positional-recursion}
+For every player $j$,
+\[
+\begin{split}
+ W_j\cap C_j
+   &=\{x\in C_j:R(x)\cap W_j\ne\varnothing\},\\
+ W_j\cap((C\setminus T)\setminus C_j)
+   &=\{x\in(C\setminus T)\setminus C_j:
+                         R(x)\subset W_j\}.
+\end{split}
+\]
+Moreover one positional strategy wins
+simultaneously from every vertex of $W_j$.
+\end{theorem}
+
+\begin{proof}
+If a strategy wins from $x$, every successor
+it permits is winning for that same strategy.
+At an opponent-owned vertex it permits all
+successors. This proves both necessary
+conditions.
+
+Suppose next that $x\in C_j$ has a successor
+$y\in W_j$, and choose a strategy $\Sigma$
+winning from $y$. If $\Sigma$ already wins
+from $x$, there is nothing to prove.
+Otherwise retain $\Sigma$ everywhere except
+at $x$, where only the move to $y$ is allowed.
+A compatible path cannot later return to
+$x$: its initial segment from $y$ to the
+first such return would follow $\Sigma$,
+making $x$ winning for $\Sigma$ by the
+continuation observation. Thus the remainder
+of every play follows $\Sigma$ from $y$,
+so the patched strategy wins. This first-return
+argument is the substantive correction
+on 68/004--005 and 026--027.
+
+For the universal case we need an amalgamation
+lemma. Suppose that for each element $s$
+of a set $I$ we have a strategy $\Sigma_s$
+winning from a specified starting vertex $s$.
+Well-order $I$. Let $E(x)$ be the set of
+indices $s$ for which a finite
+$\Sigma_s$-compatible path goes from $s$
+to $x$. Whenever $E(x)$ is nonempty,
+write $\varepsilon(x)=\min E(x)$ and use
+$\Sigma_{\varepsilon(x)}(x)$ at positions
+owned by $j$; elsewhere leave all legal
+moves available.
+
+If $E(x)\ne\varnothing$, then $x$ is
+winning for $\Sigma_{\varepsilon(x)}$.
+For each move $x\to y$ permitted by the
+new strategy, appending this move to the
+path witnessing $\varepsilon(x)\in E(x)$
+shows
+\[
+ \varepsilon(x)\in E(y),\qquad
+ \varepsilon(y)\leq\varepsilon(x).
+\]
+At other owners this is valid because
+$\Sigma_{\varepsilon(x)}$ also permits
+all legal moves.
+Along a hypothetical infinite compatible
+path, these indices form a nonincreasing
+sequence in a well-order. They are eventually
+constant: otherwise its strict drops would
+give an infinite descending sequence.
+The resulting tail follows one fixed
+winning strategy, a contradiction.
+A terminal reached with $E(x)\ne\varnothing$
+belongs to $T_j$, because it is winning
+for one of the $\Sigma_s$.
+The amalgamated strategy therefore wins
+from every vertex of $I$.
+
+If $x$ is opponent-owned and
+$R(x)\subset W_j$, apply this construction
+to $I=R(x)$, choosing a winning strategy
+at each successor. The initial move from
+$x$ enters $I$, which proves the universal
+sufficiency. Finally take $I=W_j$ to obtain
+one strategy winning throughout the entire
+winning region.
+\end{proof}
+
+Reachability in the definition of $E(x)$
+must be reachability under the particular
+$\Sigma_s$. Plain reachability in the
+underlying graph does not ensure that the
+eventually stationary tail follows that
+winning strategy. This is the improvement
+from the crossed-out draft on 68/007 to
+the completed argument on 027--029.
+
+\subsection{Safety for the coalition of other players}
+
+A strategy of the coalition $J\setminus\{j\}$
+is \emph{safe against $j$} if every compatible
+maximal play either is infinite or ends
+outside $T_j$. Safety does not require
+termination.
+
+\begin{theorem}[Winning region and safe complement]
+\label{thm:positional-safety}
+A vertex is outside $W_j$ exactly when the
+other players have a positional strategy
+safe against $j$. One such coalition strategy
+works simultaneously on all of $C\setminus W_j$.
+\end{theorem}
+
+\begin{proof}
+At a coalition-owned vertex outside $W_j$,
+the second part of
+Theorem~\ref{thm:positional-recursion} gives
+at least one successor outside $W_j$.
+Retain all such successors there and
+retain all legal moves elsewhere.
+At a $j$-owned vertex outside $W_j$,
+the first part of the recursion says that
+every successor remains outside $W_j$.
+Thus every play starting in the complement
+stays there. A finite maximal one cannot
+end in $T_j$.
+
+Conversely, a winning strategy for $j$ and
+a safe strategy for the coalition can be
+followed simultaneously. The former forces
+a finite endpoint in $T_j$, while the latter
+forbids it. They cannot both exist from
+the same vertex.
+\end{proof}
+
+For two players with disjoint terminal
+winning sets, $W_1$ and $W_2$ are disjoint.
+The third region
+\[
+ D=C\setminus(W_1\cup W_2)
+\]
+consists exactly of positions where each
+player can prevent the other from winning.
+An infinite path with a unique legal move
+at every vertex is an example of a drawn
+region with no repeated vertex. An unassigned
+terminal is another example, with no infinite
+play at all. Thus a draw is not synonymous
+with a directed cycle.
+If there are no infinite plays and the
+terminal sets partition $T$, safety against
+one player is winning for the other, so
+$D$ is empty. The qualification on 68/012
+is necessary for that last implication.
+
+\subsection{Finite heights and transfinite attraction}
+
+The early draft defines
+$H_{-1}=\varnothing$ and
+\[
+ H_n=\{x:R(x)\subset H_{n-1}\}.
+\]
+Induction shows that $H_n$ consists exactly
+of vertices from which every play has at
+most $n$ moves. Hence
+$C=\bigcup_{n\geq0}H_n$ is equivalent to
+the existence of an integer-valued function
+$h:C\to\mathbb N$ strictly decreasing on
+every edge: use the least $n$ with
+$x\in H_n$ in one direction, and bound
+the path length by $h(x)$ in the other.
+A finite graph without directed cycles
+has path length at most $|C|-1$.
+
+For an infinite graph, termination alone
+does not give a finite bound at each
+starting vertex. Take a root with one edge
+to each of a collection of finite chains,
+one chain of every positive length.
+All plays terminate, but lengths from the
+root are unbounded. If all their terminal
+vertices are winning for $j$ and the root
+is owned by the opposing coalition, the
+root is still in $W_j$.
+
+The manuscript's finite-stage construction
+starts with $A_0=T_j$ and repeatedly
+adds $j$-vertices with a successor in the
+previous set and opponent vertices with
+all successors there. It gives the entire
+winning region under the stated condition
+$C=\bigcup H_n$. For an arbitrary set-sized
+graph the appropriate completion is
+transfinite; the following is an explicit
+extension of the manuscript's construction,
+not a transfinite argument present on 68/013.
+Define
+\[
+\begin{split}
+ A_{\alpha+1}={}&A_\alpha
+ \cup\{x\in C_j:R(x)\cap A_\alpha\ne\varnothing\}\\
+ &\cup\{x\in(C\setminus T)\setminus C_j:
+                         R(x)\subset A_\alpha\},\\
+ A_\lambda={}&\bigcup_{\alpha<\lambda}A_\alpha
+                  \quad(\lambda\text{ a limit ordinal}).
+\end{split}
+\]
+Because these are subsets of the set $C$,
+the sequence stabilizes. At a first-entry
+successor stage, a $j$-vertex has a move
+to an earlier stage, while all successors
+of an opponent vertex lie in an earlier
+stage. Retain the decreasing-stage moves
+for $j$. The first-entry ordinals strictly
+decrease along compatible plays, so these
+plays terminate in $A_0$. Thus the
+stable attractor $A$ is contained in $W_j$.
+Its complement is safe by the same
+predecessor argument as above, whence
+$W_j\subset A$.
+
+In the unbounded-chain example, $A_\omega$
+contains all vertices on the finite chains,
+but not the root; the root enters at
+$A_{\omega+1}$. The usual well-founded
+height of the root is $\omega$, whereas
+its first-entry stage in this particular
+attractor indexing is $\omega+1$.
+No finite iteration captures it.
+If the whole graph is finitely branching,
+an infinite tree of arbitrarily long paths
+would, by successively choosing a child
+with arbitrarily long extensions, give an
+infinite path. Therefore termination and
+finite branching do imply a finite bound
+from each vertex. The example fails
+precisely at the root's infinite branching.
+
+\subsection{Why a greatest winning strategy can fail}
+
+Keeping all successors in $W_j$ proves
+invariance of the winning region, but it
+does not prove progress toward a terminal.
+A $j$-owned vertex $v$ with a loop and an
+edge to a winning terminal $t$ is winning.
+The choice $v\to t$ wins; keeping both
+successors permits an infinite loop.
+
+Even the union of two strategies that
+each win from the whole winning region
+may fail. Let $a,b$ be owned by $j$,
+and give each the two successors consisting
+of the other vertex and a winning terminal
+$t$. One strategy uses $a\to t$, $b\to a$;
+the other uses $a\to b$, $b\to t$.
+Each forces termination in at most two moves.
+Their union permits the cycle $a,b,a,b,\ldots$.
+A greatest winning strategy would contain
+both and hence that cycle, so none exists.
+This distinguishes a uniform winning
+strategy, which always exists, from a
+greatest one ordered by retained moves.
+
+If the ambient graph admits no infinite
+play, retaining all winning successors at
+$j$-vertices in $W_j$ does give the
+greatest strategy winning on all of $W_j$;
+outside that region leave all legal moves
+available. Invariance now implies termination,
+and every strategy winning on all of $W_j$
+must retain only winning successors at its
+vertices. The early draft's termination
+hypothesis is therefore a real hypothesis,
+not a dispensable editorial aside.
+The heading on 68/014 about eliminating
+circular plays supplies no further
+construction. The attractor proof provides
+a rigorous way to extract terminating
+choices without treating that heading as
+an already written algorithm.
+
+\subsection{Alternating ownership and relative outcomes}
+
+For two players let $\alpha:C\setminus T\to
+\{1,2\}$ be the owner map. It extends
+to $\widehat\alpha:C\to\{1,2\}$ switching
+value along every edge exactly when:
+edges between nonterminal vertices switch
+owner, and all predecessors of any fixed
+terminal have the same owner.
+Necessity follows by looking at each edge;
+for sufficiency give a terminal the opposite
+value to its predecessors. At an isolated
+terminal choose either value.
+
+With such an extension and disjoint
+terminal rewards, define
+\[
+ G=\{x:x\in W_{\widehat\alpha(x)}\},
+ \qquad
+ P=\{x:x\in W_{3-\widehat\alpha(x)}\}.
+\]
+These mean winning or losing relative
+to the player whose turn the extension
+assigns. At nonterminal vertices,
+\[
+ x\in G\ \Longleftrightarrow\
+             R(x)\cap P\ne\varnothing,\qquad
+ x\in P\ \Longleftrightarrow\
+             R(x)\subset G.
+\]
+The terminal values are separately prescribed
+by their rewards. The named-player regions
+are recovered by
+\[
+ W_j=(G\cap\widehat\alpha^{-1}(j))
+       \cup(P\cap\widehat\alpha^{-1}(3-j)).
+\]
+
+In a graph without infinite plays, proposed
+regions $\widetilde G,\widetilde P$ satisfying
+the corresponding existential and universal
+conditions, and the correct terminal reward
+conditions, lie in $G,P$. Follow the proposed
+move to $\widetilde P$ whenever the
+player under consideration has the turn;
+all intervening opponent moves return
+to $\widetilde G$. Termination gives the
+required endpoint. If the proposed regions
+partition $C$ and the rewards are disjoint,
+the two inclusions are equalities.
+The existential condition must be imposed
+only at nonterminal vertices. Otherwise
+it forbids a terminal declared winning
+for its assigned player, contrary to the
+separate terminal clause on 68/034.
+Without termination, local fixed-point
+equations alone need not select the
+winning regions: a two-cycle with no
+terminal permits a spurious assignment
+of alternating $G$ and $P$. The least
+attractor resolves this ambiguity.
+
+Finally, the several-player notation on
+68/048 uses a cyclic permutation $\rho$
+of the players with
+$\alpha(y)=\rho(\alpha(x))$ on every move.
+This describes a cyclic turn schedule,
+not a play returning to its initial vertex.
+The permutation is forced by the edge
+data only if every player owns at least
+one position with an outgoing move.
+This is the precise extra condition
+written beside the uniqueness remark.
+
+\subsection{A current certificate formulation}
+
+\citet[Definition 2 and Theorems 3--4]{ChatterjeeGames2026}
+use a real-valued ranking certificate $f$:
+it is nonnegative initially, and outside
+the target its nonnegative region satisfies
+\[
+\begin{array}{ll}
+ \text{opponent's turn:}&
+   \forall y\in R(x),\quad 0\leq f(y)\leq f(x)-1,\\
+ \text{winning player's turn:}&
+   \exists y\in R(x),\quad 0\leq f(y)\leq f(x)-1.
+\end{array}
+\]
+The unit decrement supplies a finite move
+bound. Their completeness theorem assumes
+finitely many choices at each opponent
+position; the unrestricted formulation
+suggested by the abstract is not the theorem.
+After fixing a deterministic winning strategy
+and stopping at the first target visit,
+the compatible path tree is finitely branching.
+The finite-height argument above gives a
+certificate by maximum remaining path length,
+with value $-1$ outside the relevant region.
+This also clarifies the stopping convention
+needed in the appendix's accessibility argument.
+Their example with an arbitrarily large
+initial countdown has the same unbounded-length
+obstruction as our root-and-chains example.
+The primary appendix proofs of soundness and
+finite-choice completeness were read.
+Their polynomial synthesis algorithm is a
+further direction; its complexity and
+semi-completeness proof are not used here.

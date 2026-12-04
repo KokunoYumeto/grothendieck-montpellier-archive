@@ -1,0 +1,2 @@
+The original Lin–Xie–Zhang work is operative both in sec:low-dimensional-concordance and in the whole-boundary relative concordance comparison. Root appended sec:concordances to its existing LITERATURE and FIELD rows on4December2026 after the independent concordance source audit; no duplicate result statement or new ID was created.
+The existing result IDs R:LIN:AB and R:LIN:CD receive the same additional application destination, sec:concordances. Their source statements are reused without a second theorem statement.

@@ -1,0 +1,33 @@
+# Independent Part E audit: collar data and recursive cuts
+
+Auditor: /root/read_forms; author: read_v3. Date:4 December2026. **Final verdict: PASS after direct recheck of all bounded additions.** The ledger contains34 records:26 READING,2 IDEAS,2 RESULTS_CITED,3 LITERATURE and1 FIELD. The final prose hash and counts are in collars_hashes.json.
+
+## Primary and exact source reading
+
+All existing French pages150012–037 and every supplied English counterpart were read completely before the corresponding proof comparison. English018,019 and033 are absent; the complete supply-gap log is primary_read_progress.md. The surrounding primary flag and boundary ranges were already personally read in the stratified audit. The sphere-cut page156-2/014 and its English counterpart were also read: its full discussion belongs to realization, so its obsolete collar destination was removed without changing the row's mathematical description.
+
+Hua2611.00125v3, Part26 sec:150 lines99–213, was read in full. The exact marked-core counterexample, its narrower interval repair, and the chain/ordinal-sum boundary calculation were followed. They do not prove an unrestricted equivalence of arbitrary cone categories or a manifold-fibre criterion. The recovered SA10 C2.03 and C2.05 operative proofs were directly read and compared.
+
+ALMP2012, The signature package on Witt spaces, original printed pp248–258, was read in full: all relevant definitions, Lemma2.1, Propositions2.2–2.7 and the full printed proofs. Local file external_sources/v3_classical/ALMP2012.pdf, SHA2562903cc35bea9eeac8c4154e9af189fa0ef9fec56b41f6c9241d01c0608b744f9,1064742bytes; DOI10.24033/asens.2165. Proposition2.5 explicitly provides a sketch and leaves the full axioms verification to the reader. Proposition2.6 imports the local isomorphism-lifting theorem. The book states these boundaries honestly.
+
+Albin2016, On the Hodge theory of stratified spaces, arXiv1603.04106v1, complete operative Section6 pp38–49, was read directly. Local file external_sources/v3_classical/Albin2016.pdf, SHA2564f57005813af27ed51e36ac71e27280540eefed70319e362a4074f274a9525e3,869304bytes. The reading includes the control convention, proper-stratified-submersion isotopy import, radial blowups, corner definition, collective fibrations, the full two-stratum construction, Theorem6.3 and the normalization caveat. The wider Hodge-theoretic chapters are not claimed read for this comparison.
+
+## Mathematical checks
+
+The mapping-cylinder presentation retains three different structures: its image, its action and its map to the core. A conically invariant closed marking has two independent closed traces A and B with q(A) contained in B. The interval calculation correctly distinguishes the empty marking from a core-only marking, and the compact equipped reconstruction restores both traces. Compact Hausdorff and closed-quotient hypotheses are supplied where closedness and quotient separation are used. The result is a statement about equipped presentations and their isomorphisms, not arbitrary underlying maps.
+
+The new radial subsection computes T_lambda, its designated interior and the annulus. At a strict interior radius the unused annulus gives an actual exterior collar. Compactness of the link supplies a uniform radius inside each given core neighbourhood. Same-action radial copies define the literal germ relation; multiplying shrink factors proves transitivity. The action is retained, so this relation is not silently replaced by the arbitrary neighbourhood pro-object. Marked local triviality is simultaneous, and the connected-core dichotomy explicitly assumes clopen core traces. Independent core marks are not controlled by link triviality alone.
+
+The restoration proof is now pointwise complete. Distinct minimal closed strata are disjoint by the common-lower formula, while disjoint chosen tubes remain a geometric hypothesis. Each remaining stratum meets an incident tube in the radial link trace plus the core; it misses nonincident tubes. The incident-index subset is upper. For intersections, core points come from the common lower index beta; positive-radius points use the exterior common-lower formula on the link. Monotonicity gives the reverse inclusion. Thus the original intersection axiom is actually preserved.
+
+Old collar coordinates persist through these constructions because the new cone action is a product with the old interval coordinate. Several collars require one common cubical coordinate system and compatible restrictions. The recursive step retains old and new faces, lowers the finite number of indices, and has the explicit empty-index base case. The canceled021 draft remains identified as abandoned. No arbitrary existence or contractibility-of-choices conclusion is inferred from this definition.
+
+The one-level perturbation is a genuine smooth local product: it remains positive, has positive radial derivative, fixes the chosen level and its inverse image, but changes other radii. The repair quantifies over all small levels for one fixed retraction on one common domain. Its truth does not follow from a separate choice of retraction at each level.
+
+The smooth resolution statement matches Albin's precise compact Thom–Mather convention. Actual bundles, commuting corner projections and compatible radial collars supply the geometric hypotheses omitted by a mere flag incidence diagram. The blowdown order is largest base dimension first, equivalent to the original fibre-dimension convention. The doubling/depth induction and two-stratum commuting triangle were checked against both sources. Collective boundary components are essential for disconnected links; otherwise the construction can normalize and separate branches. The published sketch/import limitations remain visible immediately beside the proof mechanism.
+
+The final flag criterion proves only the actual finite-chain bijection in the ordinal sum of the open intervals. The geometric boundary identification and effectiveness of its pieces are additional premises; manifold structure requires actual local models. Existence, equisingular existence, filtration independence and replacement by local cylindrical data remain separate questions.
+
+## Reader and record adequacy
+
+The concrete computations precede the smooth comparison and give the working reader the maps and hypotheses needed to assess it. Necessary shared source-composition and Boolean-interval arguments are referenced at their single full proof placements. All26 page rows have individual evidence; the routing changes preserve their original authored descriptions and are logged. No mathematical or row-coverage item remains open here, subject to the explicitly named classical proof boundaries.

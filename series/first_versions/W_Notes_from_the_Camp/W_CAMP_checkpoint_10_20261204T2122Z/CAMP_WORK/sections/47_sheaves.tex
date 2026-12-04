@@ -1,0 +1,436 @@
+\section{Sheaves, exact reflection and injective objects}
+\label{sec:sheaves}
+
+The categorical typescript in cote~33, scans~039--073, develops the
+existence of associated sheaves from a category of coefficients rather
+than from a space of germs with a topology.  Its supplied printed pages
+are~24 and~26--40; the construction breaks off at the bottom of
+page~40.  The central idea is useful: put every presheaf into a sheaf
+of unrestricted families of germs, and take the smallest subsheaf
+through which its germ map factors.  The argument needs a precise
+smallness hypothesis and a correct adjunction.  In particular, a
+displayed assertion about all morphisms between two such product
+sheaves is too strong.  We give the construction, a counterexample to
+that assertion, and the proof of exactness that completes the surviving
+argument.
+
+The source is an unidentified reused English typescript.  Its
+terminology of ``right roots'', ``right perfection'' and ``right
+reflection'' means, respectively, colimits, exact filtered colimits and
+a left adjoint to a full inclusion.  These conventions are translated
+below.  Mitchell's later treatment gives closely related proofs,
+explicitly drawing on Gray, but this resemblance does not establish
+the authorship of the Camp leaves \cite[Chapter~X]{Mitchell1965Categories}.
+
+\subsection{Limits, smallness and the coefficient category}
+
+For a topological space $X$, write $\mathcal O(X)$ for its poset of open
+sets ordered by inclusion.  A presheaf with values in a category
+$\mathcal A$ is a functor
+\[
+ F:\mathcal O(X)^{\mathrm{op}}\longrightarrow\mathcal A.
+\]
+For a cover $U=\bigcup_iU_i$, the sheaf condition says that
+\begin{equation}
+ F(U)\longrightarrow\prod_iF(U_i)
+       \rightrightarrows\prod_{i,j}F(U_i\cap U_j)
+ \label{eq:sheaves-matching}
+\end{equation}
+is an equalizer.  It includes the empty cover, so $F(\varnothing)$ is
+terminal.  A presheaf is \emph{separated} if the first arrow in
+\eqref{eq:sheaves-matching} is monic for every cover.  This is the
+uniqueness part of gluing.
+Closing a cover under finite intersections gives the source's
+``strong covering'' and the equivalent matching-limit formulation.
+By the universal property of a limit, $F$ is a sheaf exactly when
+$\operatorname{Hom}_{\mathcal A}(A,F(-))$ is a sheaf of sets for
+every object $A$.
+
+Limits of presheaves are computed at each open set.  Limits of sheaves
+are again sheaves: the limit of their matching equalizers is the
+matching equalizer for their limit.  The fact used here is that two
+limits commute,
+\[
+ \varprojlim_i\varprojlim_jD(i,j)
+       \simeq\varprojlim_{(i,j)}D(i,j)
+       \simeq\varprojlim_j\varprojlim_iD(i,j).
+\]
+It follows directly by comparing compatible cones.  This is the
+content of Proposition~4.17 on scan~061 and the first assertion of the
+sheaf theorem on scan~045.  It is not a claim that arbitrary limits
+commute with arbitrary colimits.
+
+The smallness convention on scans~059 and~067 is particularly easy to
+misread.  For a directed system $(A_i)$ the natural map is
+\begin{equation}
+ \varphi_G:\varinjlim_i\operatorname{Hom}_{\mathcal A}(G,A_i)
+       \longrightarrow
+       \operatorname{Hom}_{\mathcal A}
+                (G,\varinjlim_iA_i).
+ \label{eq:sheaves-weak-small}
+\end{equation}
+The source calls $G$ small when this map is \emph{injective}.  We will
+say \emph{weakly small} to keep that convention distinct from the
+usual finite-presentation condition, which requires bijectivity.
+Injectivity says that two maps already defined at finite stages and
+equal in the colimit become equal at a common later stage.  It does
+not say that every map into the colimit comes from a finite stage.
+
+For modules, every finitely generated module is weakly small: equality
+of two maps can be tested on finitely many generators, and a directed
+index set supplies a common stage at which those finitely many
+equalities hold.  The distinction from finite presentation can be
+computed explicitly.  Let
+\[
+ R=k[x_1,x_2,\ldots],\qquad
+ G=R/(x_1,x_2,\ldots),\qquad
+ B_n=R/(x_1,\ldots,x_n).
+\]
+The cyclic module $G$ is weakly small and $\varinjlim_nB_n=G$.
+However, $\operatorname{Hom}_R(G,B_n)=0$: the image of $1$ would have
+to be annihilated by $x_{n+1}$, which is a nonzerodivisor in the
+polynomial ring $B_n$.  Therefore
+\[
+ \varinjlim_n\operatorname{Hom}_R(G,B_n)=0,
+ \qquad \operatorname{Hom}_R(G,\varinjlim_nB_n)=k.
+\]
+Thus \eqref{eq:sheaves-weak-small} need not be surjective.
+
+The source also gives a useful criterion in an abelian category with
+exact filtered colimits.  Suppose every map from $G$ into a directed
+union of subobjects factors through one member of that union.  Given
+$h:G\to A_i$ that becomes zero in $\varinjlim_jA_j$, exactness gives
+\[
+ \ker(A_i\to\varinjlim_jA_j)
+       =\bigcup_{j\geq i}\ker(A_i\to A_j).
+\]
+The map $h$, rather than its already zero composite into the colimit,
+factors through this kernel, and hence through one kernel on the
+right.  This proves weak smallness.  If $G$ is also projective, a map
+from $G$ into the colimit first factors through the image of some
+$A_i$ and then lifts across $A_i\twoheadrightarrow\operatorname{im}A_i$.
+This gives surjectivity as well.  It explains the extra projectivity
+hypothesis in Proposition~6.4 and corrects the misplaced composite in
+its printed proof.
+
+For the general abelian construction below, assume that $\mathcal A$
+is a locally small, complete and cocomplete abelian category, that
+filtered colimits are exact, and that there is a small generating
+family $(G_\alpha)$ of weakly small objects.  The standard examples
+$\mathbf{Ab}$ and $R$-modules satisfy these conditions, with generators
+$\mathbb Z$ and $R$.  A generating family detects equality of
+morphisms.  Its coproduct is a generator; in an abelian category this
+also makes subobjects of a fixed object a set up to isomorphism.
+Indeed a subobject is determined by the maps from the generator whose
+images it contains.  This set condition will justify an intersection
+of all relevant subsheaves.
+
+\subsection{The product of stalks and its adjunction}
+
+The stalk and the product presheaf are
+\begin{equation}
+ F_x=\varinjlim_{x\in U}F(U),\qquad
+ PF(U)=\prod_{x\in U}F_x.
+ \label{eq:sheaves-stalk-product}
+\end{equation}
+Restriction in $PF$ forgets coordinates.  A compatible family on a
+cover specifies one coordinate at every point, independently of
+which member of the cover contains it.  Thus $PF$ is a sheaf.  Sending
+a section to all its germs defines a natural map
+$\rho_F:F\to PF$.
+Projection onto the $x$ coordinate over neighborhoods of $x$ induces
+$\epsilon_x:(PF)_x\to F_x$, and
+$\epsilon_x(\rho_F)_x=\operatorname{id}_{F_x}$.  Thus the original
+stalk is a retract of the stalk of the product sheaf, although these
+two stalks need not coincide.
+
+If $F$ is separated, $\rho_F$ is monic under the weak smallness
+hypothesis.  To see this, take two maps $a,b:G_\alpha\to F(U)$ that
+have the same composite into $PF(U)$.  At each $x\in U$, their germs
+are equal.  The injectivity in \eqref{eq:sheaves-weak-small} gives a
+neighborhood $V_x\subset U$ on which the two restrictions agree.
+The $V_x$ cover $U$, and separatedness gives $a=b$.  The generators
+then show that $F(U)\to PF(U)$ is monic.  The proof works for
+separated presheaves, not only for sheaves; this slight strengthening
+will be needed for exactness.
+
+For $A\in\mathcal A$ and $x\in X$, define the point-supported sheaf
+\[
+ E_x(A)(U)=
+ \begin{cases}A,&x\in U,\\0,&x\notin U.\end{cases}
+\]
+Its nonzero restriction maps are identities.  A map $F\to E_x(A)$ is
+exactly a compatible family of maps $F(U)\to A$ over neighborhoods
+of $x$.  The universal property of the stalk therefore gives
+\begin{equation}
+ \operatorname{Hom}(F,E_x(A))
+       \simeq\operatorname{Hom}_{\mathcal A}(F_x,A).
+ \label{eq:sheaves-point-adjunction}
+\end{equation}
+Here $F$ can be a presheaf.  Taking a product over all $x$ gives
+\begin{equation}
+ \operatorname{Hom}\left(F,\prod_xE_x(A_x)\right)
+       \simeq\prod_x\operatorname{Hom}_{\mathcal A}(F_x,A_x).
+ \label{eq:sheaves-product-adjunction}
+\end{equation}
+The inverse sends a family of stalk maps to its coordinatewise
+composite with $\rho_F$.  This is the adjunction used in the
+Godement construction and in the proofs of
+\citet[pp.~420--423]{KleisliWu1964}; see also
+\citet[Chapter~X, Lemma~7.1]{Mitchell1965Categories}.
+
+Substituting $F=PF_0$ in \eqref{eq:sheaves-product-adjunction} gives
+\begin{equation}
+ \operatorname{Hom}(PF_0,PF_1)
+       \simeq\prod_x
+       \operatorname{Hom}_{\mathcal A}((PF_0)_x,(F_1)_x).
+ \label{eq:sheaves-correct-hom}
+\end{equation}
+The source instead prints $(F_0)_x$ in the first argument on
+scans~051 and~043.  In general $(PF_0)_x$ contains more than the
+original stalk, and that replacement is false.
+
+The two-point Sierpi\'nski space makes the difference visible.  Let
+$X=\{c,\eta\}$ have opens $\varnothing$, $\{\eta\}$ and $X$.
+A sheaf of abelian groups is an arrow $A\to B$, with stalks $A$ at
+$c$ and $B$ at $\eta$.  Its product sheaf is
+\[
+ PF=(A\oplus B\xrightarrow{\operatorname{pr}_B}B).
+\]
+A map between two such product sheaves has the form
+\[
+ \begin{array}{ccc}
+ A\oplus B&\xrightarrow{\left(\begin{smallmatrix}a&b\\0&d\end{smallmatrix}\right)}
+                  &A'\oplus B'\\
+ \big\downarrow&&\big\downarrow\\
+ B&\xrightarrow{d}&B'.
+ \end{array}
+\]
+The off-diagonal map $b:B\to A'$ is allowed.  For example, with all
+four groups equal to $\mathbb Z$, the matrix
+$\left(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\right)$ and the
+identity on the open point define a sheaf automorphism.  It is not
+obtained by applying $P$ to a pair of maps of the original two stalks.
+This verifies the obstruction already identified in the supplied
+reading notes.  The failure of fullness does not obstruct the
+reflection construction, whose universal property uses a pullback
+instead.
+
+\subsection{Constructing the associated sheaf}
+
+Consider all subsheaves $H\subset PF$ through which $\rho_F$ factors.
+There is a set of these, and their intersection is a sheaf because
+limits of sheaves are sheaves.  Put
+\begin{equation}
+ aF=\bigcap_{\rho_F\text{ factors through }H\subset PF}H.
+ \label{eq:sheaves-reflection-intersection}
+\end{equation}
+Write $u_F:F\to aF$ for the resulting factorization of $\rho_F$.
+To prove the universal property, let $f:F\to G$ with $G$ a sheaf.
+Naturality gives $Pf\,\rho_F=\rho_Gf$.  Form the pullback
+\[
+ H=PF\mathbin{\times}_{PG}G.
+\]
+This is a sheaf, since it is a limit of sheaves.  As $\rho_G$ is
+monic, $H\to PF$ is monic.  The pair $(\rho_F,f)$ maps $F$ into
+$H$, so the definition of $aF$ gives an inclusion $aF\subset H$.
+Projection onto $G$ supplies a factorization $f=\bar f u_F$.
+If two factorizations existed, their equalizer in $aF$ would be a
+subsheaf of $PF$ through which $\rho_F$ factors.  Minimality forces
+that equalizer to be all of $aF$.  Hence $\bar f$ is unique.
+
+We have therefore proved the adjunction
+\begin{equation}
+ \operatorname{Hom}_{\operatorname{Sh}(X,\mathcal A)}(aF,G)
+       \simeq
+ \operatorname{Hom}_{\operatorname{PSh}(X,\mathcal A)}(F,G).
+ \label{eq:sheaves-reflector-adjunction}
+\end{equation}
+This completes the construction at which scan~039 stops.  It is also
+the pullback proof in Mitchell's Theorem~X.3.1.  His chapter obtains
+monicity of the germ map from a distributivity axiom related to
+Grothendieck's AB6; the weakly small generating family used above
+supplies that same lemma directly.  We retain that hypothesis rather
+than claiming that AB5 alone proves the detection lemma.
+
+For modules, \eqref{eq:sheaves-reflection-intersection} has a familiar
+elementwise description.  The sections of $aF$ over $U$ are precisely
+the families $(s_x)_{x\in U}$ of germs that are locally represented
+by sections of $F$.  Such families glue, they contain the image of
+$F$, and every subsheaf of $PF$ containing that image contains them
+by gluing.  This proves the equivalence with the intersection
+construction.  For example, if $X$ is a discrete two-point space and
+$F(U)=M$ for every nonempty $U$, with identity restrictions, then
+$aF(X)=M\oplus M$.  A section can choose independent values on the
+two open points.  The original diagonal map $M\to M\oplus M$ records
+the failure of the original presheaf to glue arbitrary such choices.
+
+The unit preserves stalks in the general categorical construction as
+well.  Since $E_x(A)$ is a sheaf, the two adjunctions give, naturally
+in $A$,
+\[
+ \operatorname{Hom}_{\mathcal A}((aF)_x,A)
+  \simeq\operatorname{Hom}(aF,E_x(A))
+  \simeq\operatorname{Hom}(F,E_x(A))
+  \simeq\operatorname{Hom}_{\mathcal A}(F_x,A).
+\]
+Yoneda identifies the induced map $F_x\to(aF)_x$ as an isomorphism.
+Thus the associated sheaf changes global compatibility while retaining
+the local stalk data.
+
+\subsection{Why sheafification is exact}
+
+Exactness of filtered colimits makes each stalk functor exact on
+presheaves.  Products preserve kernels, so the composite $P$ in
+\eqref{eq:sheaves-stalk-product} is left exact.  Products need not
+preserve cokernels in a general coefficient category; no stronger
+claim about $P$ is required.
+
+One elementary lemma supplies the missing step between stalks and
+exact reflection.  If
+\[
+ 0\longrightarrow F'\longrightarrow F\longrightarrow F''
+       \longrightarrow0
+\]
+is an exact sequence of presheaves, then: if $F'$ is a sheaf and $F$
+is separated, $F''$ is separated; if $F''$ is separated and $F$ is a
+sheaf, $F'$ is a sheaf.  To prove both statements, place the three
+matching diagrams \eqref{eq:sheaves-matching} in a commutative diagram.
+The column at $U$ is exact and the two product columns are left exact.
+For the first assertion, a section of the quotient that vanishes on
+the cover lifts to sections of $F'$ locally; their uniqueness and
+gluing remove the lift.  For the second, a matching family in the
+kernel glues in $F$, and separatedness of the quotient forces the
+glued section into the kernel.  The same finite diagram argument works
+in an abelian category.  These are Mitchell's Lemma~X.6.1 and its
+proof, which do not require exact products.
+
+Consequently, a map $v:F\to Q$ from a sheaf to a separated presheaf
+is an isomorphism if all $v_x$ are isomorphisms.  The kernel is a
+sheaf and has zero stalks, hence is zero by its monic germ map.
+After that, the preceding lemma makes the presheaf cokernel separated;
+its stalks are also zero, so it too is zero.  Thus $v$ is an
+isomorphism in the presheaf category.
+
+Now take an exact sequence $0\to K\to F\to G$ of presheaves, and
+let $L=\ker(aF\to aG)$, computed pointwise.  The sheaf condition is
+limit-closed, so $L$ is a sheaf.  The universal property supplies a
+map $aK\to L$.  Passing to stalks, the isomorphisms
+$(aH)_x\simeq H_x$ and exactness of filtered colimits show that this
+map is an isomorphism at every $x$.  The previous paragraph therefore
+gives $aK\simeq L$.  This proves that $a$ preserves kernels.
+
+The reflector also preserves colimits, in particular cokernels.
+The sheaf category is abelian: its kernels are the presheaf kernels,
+its cokernels are the associated sheaves of the presheaf cokernels,
+and the ambient coimage--image identification survives after applying
+the kernel-preserving reflector.  Equivalently, a monomorphism is the
+kernel of its reflected cokernel, and an epimorphism is the cokernel
+of its kernel.  This is the general reflection argument of
+\citet[Proposition~V.5.3]{Mitchell1965Categories}, corresponding to
+scans~073--069.  Hence $a$ is exact, and a sequence of sheaves is
+exact if and only if its sequences of stalks are exact.
+
+Colimits of sheaves are obtained by taking the presheaf colimit and
+applying $a$.  Exactness of filtered colimits in the presheaf category,
+followed by exactness of $a$, proves AB5 for the sheaf category.
+The inclusion of sheaves into presheaves need only be left exact:
+an epimorphism of sheaves is locally surjective in the module case,
+and need not be surjective on sections over every open set.
+
+\subsection{Generators and the existence of injectives}
+
+The generator argument on scan~069 is explicit.  For an open set $U$
+and $G\in\mathcal A$, let $L_U(G)$ be the free presheaf represented
+by $U$ with coefficient $G$:
+\[
+ L_U(G)(V)=\bigoplus_{\operatorname{Hom}_{\mathcal O(X)^{\mathrm{op}}}(U,V)}G.
+\]
+For this poset, the value is $G$ if $V\subset U$ and zero otherwise.
+Its defining adjunction is
+\[
+ \operatorname{Hom}(L_U(G),F)
+       \simeq\operatorname{Hom}_{\mathcal A}(G,F(U)).
+\]
+Therefore the coproduct of $L_U(G_\alpha)$ over all opens and all
+generators detects morphisms of presheaves.  Reflecting this coproduct
+gives a generator of the sheaf category, by
+\eqref{eq:sheaves-reflector-adjunction}.  Together with AB5, this
+puts sheaves under Grothendieck's theorem that an abelian category
+with exact filtered colimits and a generator has enough injectives
+\cite[Theorem~1.10.1, pp.~135--137]{Grothendieck1957Tohoku}.
+
+The proof is constructive at the categorical level.  With generator
+$G$, an object $I$ is injective if every map $V\to I$ from a
+subobject $V\subset G$ extends to $G$.  For sufficiency, take a
+maximal partial extension along a monomorphism.  If its domain is
+proper, some map from the generator has image outside it.  Pulling
+back to a subobject of $G$ and using the extension property enlarges
+the partial extension, a contradiction.
+
+Starting with an object $A$, form one pushout that adjoins extensions
+for all pairs $(V\subset G,f:V\to A)$.  In additive notation the new
+object is the cokernel of
+\[
+ \bigoplus_{(V,f)}V\longrightarrow
+       A\oplus\bigoplus_{(V,f)}G,
+ \qquad v\longmapsto(-f(v),v).
+\]
+The map from $A$ into this object is monic.  Iterate the construction,
+taking unions at limit ordinals.  Choose a regular ordinal whose
+cardinality exceeds the number of subobjects of $G$.  A map from
+$V\subset G$ into the resulting union factors through an earlier
+stage: the inverse images of those stages form a chain of subobjects
+of $V$, and AB5 makes their union all of $V$; the chain cannot acquire
+new subobjects throughout that ordinal.  The next stage extends the
+map to $G$.  The resulting object is injective and contains $A$.
+This describes the size and exactness inputs in the theorem, rather
+than treating the existence of injectives as a formal consequence of
+having a left adjoint.
+
+There is also a direct stalkwise construction.  Choose monomorphisms
+$F_x\hookrightarrow I_x$ with each $I_x$ injective in $\mathcal A$.
+Then
+\begin{equation}
+ F\xrightarrow{\rho_F}PF
+       \longrightarrow\prod_xE_x(I_x)
+ \label{eq:sheaves-injective-embedding}
+\end{equation}
+is monic.  The target is injective: the stalk functor is exact, so
+\eqref{eq:sheaves-point-adjunction} turns a lifting problem into the
+injectivity of $I_x$; the product of these lifting problems can be
+solved coordinatewise.  This proves enough injectives whenever the
+coefficient category already has them under the stated sheaf
+hypotheses.  For a ringed space, the same argument uses an injective
+$\mathcal O_{X,x}$-module at each point and its point-supported
+$\mathcal O_X$-module.  Grothendieck gives this product construction
+in Proposition~3.1.2, and Kleisli and Wu develop its adjoint transfer
+form \cite[pp.~155--156]{Grothendieck1957Tohoku}
+\citep[pp.~420--423]{KleisliWu1964}.
+
+On the Sierpi\'nski space, take the sheaf
+$(\mathbb Z\xrightarrow{0}\mathbb Z)$ and embed both stalks into
+$\mathbb Q$.  Formula~\eqref{eq:sheaves-injective-embedding} is the
+map into
+\[
+ (\mathbb Q\oplus\mathbb Q\xrightarrow{\operatorname{pr}_2}\mathbb Q),
+ \qquad a\longmapsto(a,0)\text{ on }X,
+ \quad b\longmapsto b\text{ on }\{\eta\}.
+\]
+It is a monomorphism into an injective sheaf.  By contrast, $PF$ is
+only automatically flabby in the module case, because its
+restrictions are coordinate projections.  It need not be injective:
+on a one-point space $P\mathbb Z=\mathbb Z$, and the homomorphism
+$2\mathbb Z\to\mathbb Z$, $2n\mapsto n$, does not extend to a
+homomorphism $\mathbb Z\to\mathbb Z$.  Injective stalk coefficients,
+rather than the product construction alone, supply the lifting
+property.  Finally, every injective sheaf is a direct summand of a
+product of this form, since its monomorphism
+\eqref{eq:sheaves-injective-embedding} splits.
+
+The supplied pages thus contain the ingredients of an exact
+sheafification theorem and a route to homological algebra.  Their
+validity rests on local detection, the stalk adjunction and exact
+filtered colimits.  The completed argument retains those ingredients
+while dispensing with the false assertion that every morphism of
+product sheaves comes from the original stalk family.

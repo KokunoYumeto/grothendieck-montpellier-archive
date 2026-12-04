@@ -1,0 +1,45 @@
+from middle_independent_audit import rows
+items=[
+ ('163','sec:complex-analysis','PASS','The complex-differentiability-to-series motivation is stated and proved, alongside the separate smoothing chapter.'),
+ ('165','sec:complex-analysis','PASS','The full P dx+Q dy pullback, parametrization and length estimate appear before primitives.'),
+ ('166','sec:complex-analysis','PASS','Orientation, substitution, subdivision and polygonal connectedness are all explained.'),
+ ('167','sec:complex-analysis','PASS','Vanishing periods construct a path-independent primitive; necessity and uniqueness are supplied.'),
+ ('168','sec:complex-analysis','PASS','Horizontal/vertical increments prove the partial derivatives; the two rectangle paths stay in the disk.'),
+ ('169','sec:complex-analysis','PASS','Closedness means local exactness for continuous coefficients; the Lebesgue-number grid justifies the compactness exercise.'),
+ ('170','sec:complex-analysis','REPAIRED','Added the omitted real-linear remainder definition, the xy/(x²+y²) counterexample, and the proof that nearby partials continuous at the point suffice.'),
+ ('171','sec:complex-analysis','REPAIRED','Cauchy–Riemann and rectangle subdivision are correct; repaired malformed LaTeX Longrightarrow in the displayed implication.'),
+ ('172','sec:complex-analysis','PASS','Both 4^(−n) bounds, the unique limiting point and the little-o argument are explicit; the source missing absolute-value issue is corrected.'),
+ ('173','sec:complex-analysis;sec:winding-homotopy','REPAIRED','Continuous exceptional-point removal is in r04; the index definition, integrality, local constancy and exterior vanishing are in r05. Added the second section locator.'),
+ ('174','sec:winding-homotopy','REPAIRED','The exponential quotient proof, exterior estimate and circle calculation are in r05. Replaced the broad complex-analysis locator.'),
+ ('175','sec:complex-analysis','PASS','The divided difference is continuous at the distinguished point, so local exactness gives the disk formula without a circular analyticity assertion.'),
+ ('176','sec:complex-analysis','PASS','Uniform geometric expansion, coefficient integrals, radius independence and differentiation are all provided.'),
+ ('177','sec:complex-analysis;sec:winding-homotopy','REPAIRED','Morera is proved after the series theorem; local removability is included. The transition from disk primitives to homotopy is completed in r05; added its locator.'),
+ ('178','sec:winding-homotopy','REPAIRED','Fixed and moving endpoints, star-shaped contraction, slit-plane logarithm and annular obstruction all occur in r05. Corrected section locator.'),
+ ('179','sec:winding-homotopy','REPAIRED','The grid proof compares primitive differences on connected edge images, avoiding the false union-intersection inference; it also constructs the full primitive along H. Corrected locator.'),
+ ('180','sec:winding-homotopy','REPAIRED','Endpoint increments for continuous paths are well defined by refinement and connected-image constancy; uniqueness along the path is explicit. Corrected locator.'),
+ ('181','sec:winding-homotopy','REPAIRED','Square boundary signs, free-loop invariance and global primitives on simply connected domains all check. Corrected locator.'),
+ ('183','sec:winding-homotopy;sec:complex-analysis','REPAIRED','The missing null-homotopic-loop Cauchy formula is now eq:homotopy-cauchy, with divided-difference proof and double-circle example; coefficient estimates continue in r04. Corrected locator.'),
+ ('184','sec:complex-analysis','PASS','Cauchy estimates, Liouville and the rootless-polynomial contradiction are proved, with the exponent transcription interpreted correctly.'),
+ ('185','sec:complex-analysis','PASS','The Re(z) example distinguishes mean values from holomorphy; equality of the real-part average gives the continuous mean-value local maximum result.'),
+ ('186','sec:residues','REPAIRED','Local order factorization and cancellation give removable points/poles and the meromorphic definition in r06. Corrected locator.'),
+ ('187','sec:residues','REPAIRED','The connected-domain meromorphic field and two Laurent radii are explained in r06. Corrected locator.'),
+ ('188','sec:residues','REPAIRED','Both normally convergent pieces and coefficient extraction are given; the derivative of the negative tail is justified by normal convergence. Corrected locator.'),
+ ('189','sec:residues','REPAIRED','The radial-cut annular formula uses the correct outer/inner inequalities and opposite orientation, then the two small kernel ratios. Corrected locator.'),
+ ('190','sec:residues','REPAIRED','The residue is the unique nonprimitive Laurent monomial; the differential-coordinate factor and arbitrary winding are explained. Corrected locator.'),
+ ('191','sec:residues','REPAIRED','Removable/pole/essential classification and the winding-weighted residue theorem occur with closed-discrete singular set and a compact filling. Corrected locator.'),
+ ('192','sec:residues','REPAIRED','The z^(−2) counterexample is explicit. The complete proof subtracts whole principal parts, which converge away from their centers, and handles essential singularities. Corrected locator.')]
+for page,sec,status,assessment in items:
+ repair='None' if status=='PASS' else assessment
+ rows(['READING_119.tsv','119_scan'+page+'.tex',sec,status,'119/'+page+' full FR/EN','r04,r05,r06 complete as applicable',assessment,repair])
+rows(
+ ['IDEAS_ROOT.tsv','W-R23','sec:complex-analysis','REPAIRED','119/166–173 full FR/EN','r04 complete','The annular period and nested rectangle estimates fulfill the row; real differentiability now has its actual definition before use.','Added real-linear remainder definition and partial-derivative counterexample; rechecked the new formulas.'],
+ ['IDEAS_ROOT.tsv','W-R24','sec:complex-analysis','PASS','119/174–177 full FR/EN','r04 complete, r05 winding proof','The kernel expansion, coefficient computation for1/(1−z), primitive tail estimate and noncircular Morera order all check.','None'],
+ ['IDEAS_ROOT.tsv','W-R26','sec:complex-analysis','PASS','119/184–185 full FR/EN','r04 final subsection','Every claimed estimate and consequence is proved; maximum modulus uses the equality case, not an insufficient triangle-inequality assertion.','None'],
+ ['LITERATURE_ROOT.tsv','Tao2016Cauchy §§1–3','sec:complex-analysis','PASS','119/166–177,184–185 full FR/EN','r04 complete','Cited classical mechanisms are actually explained and independently checked; appendix reliance is not implied. This audit does not claim a fresh full reading of Tao.','None'],
+ ['FIELD_ROOT.tsv','Current Cauchy, smoothing and Banach searches','sec:complex-analysis','PASS','119/163–177,184–185 full FR/EN','r04 complete','Current formalization is a bounded lead only; no unread recent proof is used.','None'],
+ ['IDEAS_ROOT.tsv','W-R25','sec:winding-homotopy','REPAIRED','119/173–174,178–181,183 full FR/EN','r05 complete','All promised winding, contraction and edge-cancellation computations check; the page183 Cauchy extension was initially omitted.','Added eq:homotopy-cauchy with a full reduction to the regular divided difference; checked all hypotheses and the multiplicity example.'],
+ ['LITERATURE_ROOT.tsv','Tao2016Cauchy §§1–3','sec:winding-homotopy','PASS','119/173–174,178–181,183 full FR/EN','r05 complete','The homotopy mechanism is fully reconstructed and the manuscript gluing defect is correctly bounded.','None'],
+ ['FIELD_ROOT.tsv','Current Cauchy, smoothing and Banach searches','sec:winding-homotopy','PASS','119/173–174,178–181,183 full FR/EN','r05 complete','The contemporary lead is not inflated into a new mathematical claim.','None'],
+ ['IDEAS_ROOT.tsv','W-R27','sec:residues','REPAIRED','119/186–192 full FR/EN','r06 complete','The e^z/z² calculation and z^(−2) counterexample occur. The fully written proof uses whole principal parts, while the row originally promised excision.','Made the row describe the actual full principal-part proof; the prose still identifies excision as an equivalent route.'],
+ ['LITERATURE_ROOT.tsv','Tao2016Singularities named portions','sec:residues','PASS','119/186–192 full FR/EN','r06 complete','Annular kernels, coefficient estimates, Casorati reduction and corrected residue proof are all developed; no Picard proof is asserted.','None'],
+ ['FIELD_ROOT.tsv','Current Cauchy, smoothing and Banach searches','sec:residues','PASS','119/186–192 full FR/EN','r06 complete','Classical proof reliance and limited formalization lead match the record.','None'])
