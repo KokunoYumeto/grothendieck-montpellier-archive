@@ -1,0 +1,66 @@
+# Root verification of Chapter 1
+
+5 December 2026. TOME_II_A/root, GPT-6 Astra (OpenAI), ChatGPT Pro mode designated by the task; numerical effort not exposed. This record distinguishes reconstruction, source comparison, computation and publication gates.
+
+## Derivations before comparison
+
+ROOT_PD_BLIND.md contains the root's independent finite-ring, elementary PD and transport arguments before the current chapter or canonical preceding DP/TR proofs were opened. It explicitly treats general Beck/Kähler existence and single-operation sufficiency as classical-input gates at that phase, rather than claiming that a free example proves a general theorem.
+
+The fresh same-model worker then preserved PD_STATEMENT_ONLY_REPROOF.md, SHA256 ad9e9c66fcc52d3fe6874cc80f9d7e2a8a7f921f28fcc5d248e96b516517c6b5. Its complete reconstruction covers DP1–23 and TR1–6, including a direct ordinary differential presentation, semidirect construction and quotient descent for the general Beck theorem. The root read this preserved record afterwards and found the proof steps consistent. The general known theorem will be credited to its exact classical source; the full independent derivation remains a verification record.
+
+The root subsequently read the entire canonical earlier03_divided_power_algebra.tex (875 lines) and the TR1–6 portion of01_infinitesimal_transport.tex (through line344), comparing them with the preserved arguments. The quotient-stability step, both lattice inclusions, all-r ordinary quotient scope, noncanonical base-PD behavior, pointwise versus weighted nilpotence, full derivation formula, independent differentials, order shift, and signed compatible contraction all agreed. This was a targeted source-proof comparison, not another source-blind reconstruction. CI1–6 were not reviewed in this phase and retain their Chapter2 handoff.
+
+ROOT_PD_EXTRA_BLIND.md precedes opening the extra indexed proofs and exact Liu/Fiorot source proofs. Its additions EX1–9 and TR7 are separated from the narrower initial packet. The fresh worker preserved PD_EXTRA_STATEMENT_ONLY_REPROOF.md, SHA256728f29fb20b0a2ddf86131625021d1b07560e7d39a066b4907d9e239d6b6b28f, independently reconstructing the same assertions, the exact principal-ideal criterion, and the arbitrary-module rational transport equivalence. Its EX9 proof actually needs only a finitely generated ideal. The later exact Stacks05GG opening confirms that stronger classical scope. Root's earlier Artin-Rees reduction used unnecessary noetherian hypotheses; it was a valid narrower proof, not the reason for the strongest final statement.
+
+## Computations written from definitions
+
+Four independent programs now supplement the proofs. They use no supplied implementation.
+
+1. `check_pd_coefficient_rings.py` constructs the free divided basis using binomial products and exact factorial coefficients. Actual multiplication matrices are conjugated by the full translated box basis. Equality with the proposed diagonal p-local relation lattice is tested by coefficient integrality and full rank modulo p. An independent SymPy Smith normal form of multiplication by X-p verifies its invariant p-valuations and length. Eleven rings and twenty-five ordinary quotients pass. A wrong scalar annihilator one p-power too high is rejected in every case. The first binary non-PD-stable theta quotient is computed from the PD addition and iteration definitions, not assumed from the proposed normal form. Exact canonical weights are checked against ordered compositions and factorial valuations, with the binary nontermination and nonmonotone weight as adverse controls.
+
+2. `check_pd_elementary_from_definitions.py` constructs four finite free PD truncations over Z/2, Z/3, Z/5 and Z/4. Across334 ideal elements it verifies668 exponential/logarithm inverse identities,334 pointwise cutoff identities and60,756 group-law identities. It also checks750 digit-unit residues and12,800 product/iteration identities in the square-zero nonterminating structures. The canonical binary ideal in Z/4 rejects the inference from a weighted logarithm cutoff to a finite exponential or inverse logarithm.
+
+3. `check_transport_from_definitions.py` builds cofaces by inserting a coordinate and the contraction by setting the last ordinary difference to zero with its prescribed sign. It verifies917 integral homotopy identities,917 squares of the differential,1,824 transition compatibilities and24 equalizer dimensions. It checks1,521 Hasse product coefficients,1,701 iterativity coefficients and168 commutators as integer equalities. Five characteristic-p matrix cases verify the higher transport cocycle and the nonzero p-curvature connection obstruction. The3,675 prolongation monomials test the actual order shift. The unsigned homotopy, same-level derivative, common-left augmentation and coefficient-derivative/contracting-map commutation have explicit adverse controls.
+
+4. `check_pd_differentials_from_definitions.py` computes ordinary differentials from the characteristic-p truncated polynomial presentation in three p-typical variables. For p=2,3,5, the16,418 ordinary Leibniz checks and157 full PD convolution checks pass. The coefficient of du_2 in phi_p(d gamma_p x)=phi_p^2(dx) is1, rejecting PD-indecomposable factorization. Five rational derivative tests reject the missing product term. A rational degree-two test also detects the wrong sign in the v2 presentation relation described below.
+
+These are exact bounded calculations, not a Lean execution, independent-model review or formal certificate. The general mathematical arguments are written separately.
+
+## Kmail–Kozak–Miller: exact version and correction scope
+
+The root opened arXiv2502.05956v2 HTML, dated20October2025, and the author's dp5.pdf. Local fetch receipts are ROOT_CHAPTER01_FETCHES.json. The HTML SHA256 is fb6d4689bfa34a2f40c3a31994a3e0da76fa076aaecdc91ad563f03662baa33a; the author PDF SHA256 is53cfa89373ec6e31f43f024a77cf32a83a0eadbcdab008d2bd5dfa04a4eab3b3. The chapter writer separately opened the exact arXiv-v2 PDF and preserved its distinct hash. These files are not identified as byte-equal versions.
+
+The exact mathematical inputs are Proposition3.1 p4, Lemma3.2 p5, Proposition4.2 pp5–6, Lemma5.2 pp6–7, Theorem5.4 pp7–8, Lemma6.1 pp8–9, Corollary6.2 p9 and Example6.3 pp9–10 in the12-page preprint layout. The following corrections concern specific printed formulas, not the general theorem.
+
+- The sentence immediately following the proof of Lemma5.2, printedp7, specializes the prime operation without the product term. Over a p-local base the corrected formula is s(gamma_p(a))=gamma_(p-1)(a)s(a)+phi_p(s(a)). The rational polynomial ideal xQ[x], with ordinary derivative and zero higher coefficient operations, makes the missing term nonzero.
+- Remark6.4, printedp10, says the operators on da depend only on the PD-indecomposable quotient in which all higher divided powers vanish. Over F_p on a free divided variable, phi_p(d gamma_p x)=phi_p^2(dx) is nonzero. The operations do factor Frobenius-semilinearly through ordinary indecomposables A/A^2. The correct full lemma and theorem remain in use.
+- In the display generating the relation submodule S just before Theorem5.4, printedp7, the sign preceding the sum must be negative. Its displayed plus sign is visible in the exact v2 PDF as checked independently by the writer. Under the ordinary derivative over Q, the printed n=2 relation maps to2x dx; with the corrected minus sign it maps to zero. This supplies a new targeted source correction found during the current comparison.
+
+An incidental unitization multiplication in Remark2.2 is printed as an ill-typed component pair in the opened HTML and author PDF extraction. The chapter uses the correct definition (a,r)(b,s)=(ab+rb+sa,rs); no mathematical dependence is placed on that incidental expression, and no new-priority claim is made. Its visual confirmation is not included among the three mathematical diagnostics above.
+
+## An analytic proof of the Stacks07LJ binary repair
+
+The root reopened Stacks Example60.22.1, Tag07LJ, and compared its detector formula with the preserved external source note. In characteristic two, the quotient ring has monomial basis1,x,y,x^2,xy,y^2,u,v,uv, and its displayed ideal has basisx^2,xy,y^2,u,v,uv. The only nonzero product of two basis elements of this ideal is u v=uv (and its symmetric order).
+
+For z=a x^2+bxy+c y^2+d u+e v+fuv define pi(z)=a u+c v+de uv. For z and z', its addition defect is (de'+d'e)uv, exactly zz'. If a scalar r has constant term alpha, then rz is alpha z plus a multiple of uv; hence pi(rz)=alpha^2 pi(z). The square r^2 can differ from alpha^2 only by terms in the span of x^2,y^2, which annihilate pi(z). Thus pi(rz)=r^2 pi(z). These are the two-operation conditions of the p=2 criterion, proving existence and uniqueness of the full PD structure.
+
+Iteration and the digit formula give gamma_3(z)=(dc+ea)uv, gamma_4(z)=acuv and gamma_n(z)=0 for n>=5. In contrast, the displayed source pi without de uv sends u+v to zero, although the addition axiom requires uv. This repairs the detector. It does not by itself establish every crystalline-cohomology conclusion in the surrounding example, or a later reduced-base Dieudonné comparison. The separately preserved exhaustive check counts203,328 finite identities and agrees with this analytic proof.
+
+## The presentation question and its current gate
+
+ROOT_PD_ENVELOPE_PRESENTATION.md preserves a new complete derivation of the exact ring-presentation assertions PE1–3. The crucial step is K intersect J=KJ in Gamma_A(I), obtained from the A-linearity of the degree-one map and the fact that I is an actual ideal of A. The p-local presentation reduces all module-relation divided powers to prime-power differences and uses the digit-box basis for the adjacent carry relations. A separate worker receives only BLIND_STATEMENTS_PD_ENVELOPE_PRESENTATION.md. Publication waits for that reconstruction and source-scope comparison. The overwritten final box on cote5/035 is not silently assigned a meaning by this result.
+
+## Publication gate still open
+
+This record verifies mathematical steps and source boundaries. It does not claim that the current Chapter1 draft is complete, fully mapped, compiled, visually reviewed or accepted by the separate referee. Those gates remain distinct. The complete tome remains INCOMPLETE.
+
+
+## Post-checkpoint scope completion: cartesian systems and all-prime detector
+
+The root cartesian proof was frozen at SHA2561d78b080acb3d4fd99ba15a928cd3f7bd5f31885da43c0825604ab321754e9f3 before the new source/writer proof was read. The separate fresh worker then preserved CARTESIAN_STATEMENT_ONLY_REPROOF.md at SHA256faa027d0fbf56904ec0e0e390ed3293aae0cb8eed5a359087a07ecb84d786bda. Root subsequently read the entire latter record. Both derivations identify the actual base-change quotient, prove F=H+L, use the same uniform cofinal bound2n, and retain every scalar-action and arbitrary-sheaf qualification. The fresh worker additionally proves directly from the bounded-shift Hom definition that the surviving kernel transitions obstruct a left inverse, so that conclusion does not depend on citing the Serre-quotient description. Its CQ4 commutator proof retains the explicit global order bound and uses TR6 stationary-section exactness only as the authorized stated input.
+
+The independently written check_cartesian_from_definitions.py computes actual tensor powers of (Z/q)[t]/t² forq=2,3,4, including every monotone map between degrees0–2 and coefficient modules A,A/(t), andA/(2) atq4. Integer Hermite normal forms retain composite-base torsion. All651 quotient cases satisfy both required lattice containments;264 reject the stronger same-level equality. All4617 coefficient-derivative/vertex-map identities pass. Thirteen fixed-shift controls retain their explicit kernel monomials, and the control moving the coefficient vertex fails as required. These are exact finite checks supporting, not replacing, the general proof.
+
+The all-prime finite-detector proof in ROOT_CHAPTER01_SCOPE_COMPLETIONS.md derives the complete generating polynomial and uniform K^[2p+1]=0, rather than only individual eventual vanishing. Its odd-prime operation is the known Stacks07LJ construction; its binary operation retains the already proved mixed-term correction. The new check_finite_pd_detector_polynomials.py uses the actual nine-dimensional monomial quotient with independent polynomial coefficients. Forp=2,3,5,7 it verifies72 addition,38 scalar,348 product and348 iteration identities, plus191 overweight pair products and864 triple-basis products. The omitted binary mixed term fails its addition control. These1861 symbolic identities are finite-prime checks, not an all-prime formal certificate.
+
+The nondiscrete valuation statement is separately derived for a real-valued normalized valuation. The proof does not silently extend the phrase “valuation” to an arbitrary ordered group, and it keeps ideal membership in a valuation ring distinct from ambient integrality in a subring. Exact scalar/local-Artinian source specializations, coefficient refinements, source-domain corrections and attribution changes remain successor printed-scope checks.

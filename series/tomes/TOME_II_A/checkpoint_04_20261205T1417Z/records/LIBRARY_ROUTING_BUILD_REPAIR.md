@@ -1,0 +1,5 @@
+# Results-library routing build repair
+
+The first successor build failed at 13:21:43 UTC on the first libraryresult macro, with “Illegal parameter number in definition of Hy@tempa.” The URL fragment marker was doubled in a stored macro but retained TeX parameter-token category on expansion. The generator now reads URL punctuation as ordinary-character tokens within a local category-code group and globally stores the unchanged destinations. Both builds then succeeded. Actual PDF URI extraction confirms all four expected URLs, including their fragments, without substitutions.
+
+The failed-build counts and exact log hash are in typesetting_history.jsonl. Its full latest raw log was overwritten by the subsequent build before the new historical-log preservation was added; a retained full raw failed log is not claimed. Current successful logs have been preserved separately. The build driver now archives every future raw log and console under an individual timestamp before overwriting convenient latest outputs.

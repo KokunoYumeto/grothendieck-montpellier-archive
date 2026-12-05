@@ -1,0 +1,218 @@
+# Universal PD-envelope presentations: statement-only re-proof
+
+## Exposure, identity and scope
+
+Worker: **GPT-6 Astra (OpenAI)**, ChatGPT Pro mode designated by the task; numerical effort is not exposed. This is a fresh independent **same-model** derivation, not an independent-model review or a formal certificate.
+
+The only new input opened for this task was `BLIND_STATEMENTS_PD_ENVELOPE_PRESENTATION.md`, with recomputed SHA-256 `e521457d8bb52e4ca8a60296938e7e760d60a4f0dcc6a439d657a411ca2dceac`. The previously frozen statement-only records remain unchanged. I have not opened `ROOT_PD_ENVELOPE_PRESENTATION.md`, the current manuscript, original source discussions, or any other worker's derivation. No external primary source was opened.
+
+The prior independent arguments for free divided-power algebras, module quotients, the quotient criterion, and the digit formula are mathematical inputs already derived in my earlier statement-only record. The proofs below give the additional algebra needed for PE-1 through PE-3 and test the distinction between ordinary universal-envelope maps and operations on a fixed ideal.
+
+## PE-1 — the ordinary quotient and its intersection with the PD ideal
+
+Let \(F=\Gamma_A(I)\), \(J=\Gamma_A^+(I)\), and let \(j:I\to\Gamma_A^1(I)\subset J\) be its linear degree-one map. The grading gives an \(A\)-module splitting \(F=A\oplus J\), with augmentation \(\epsilon:F\to A\). Write
+
+\[
+r_x=j(x)-x,\qquad K=(r_x:x\in I).
+\]
+
+The inclusion \(KJ\subset K\cap J\) is immediate. For the other inclusion, write an arbitrary element of \(K\cap J\) as a finite sum
+
+\[
+z=\sum_{k=1}^h r_{x_k}f_k,
+\qquad f_k=a_k+g_k,
+\quad a_k\in A,\ g_k\in J.
+\]
+
+Its augmentation is \(-\sum_k a_kx_k\). Since \(z\in J\), this sum is zero in \(A\), hence zero in its submodule \(I\). The \(A\)-linearity of \(j\) therefore gives
+
+\[
+\sum_k a_kr_{x_k}
+=j\left(\sum_k a_kx_k\right)-\sum_k a_kx_k=0.
+\]
+
+It follows that \(z=\sum_k r_{x_k}g_k\in KJ\). Thus
+
+\[
+K\cap J=KJ.
+\tag{PE1.1}
+\]
+
+This calculation used no cancellation by an element of \(A\), no injection into a rational algebra, and no flatness.
+
+For any ordinary ideal \(K\) and PD ideal \(J\) in the same ring, the ideal \(KJ\) is PD-stable. For a product \(kg\), \(k\in K\), \(g\in J\), scalar homogeneity gives \(\gamma_n(kg)=k^n\gamma_n(g)\in KJ\) for \(n\ge1\). On finite sums of such products, every term of positive total index in the PD addition formula has a positive-index factor in \(KJ\). Therefore (PE1.1) is stable, and the quotient criterion supplies divided powers on the image \(\overline J\subset F/K\).
+
+Let \((B,L,\delta)\) be any PD pair receiving a ring map \(f:A\to B\) with \(f(I)\subset L\). The restriction \(I\to L\), \(x\mapsto f(x)\), is \(A\)-linear. The free PD property gives a unique PD \(A\)-algebra map \(F\to B\) carrying \(j(x)\) to \(f(x)\). It kills every \(r_x\), so factors uniquely through \(F/K\). Conversely, the latter ring receives \(A\) and its ideal \(\overline J\) contains the image of \(I\), since \(j(x)=x\) there. This is exactly the required initial property.
+
+Thus PE-1 holds over every commutative \(A\), with the category and lack of preassigned base PD structure exactly as stated. Using \(I\) as a module in the initial free algebra is essential to the short intersection argument: it already includes the linear relations among the elements of the given ideal.
+
+## A presentation lemma for the proof of PE-2
+
+I spell out how prime-power relations recover the ordinary ring of a free PD algebra on a presented module. This argument takes place inside an already constructed free PD algebra; it does not presume that a proposed family of functions on another ring has divided powers.
+
+Let \(A\) be \(p\)-local and let \(L\) be free with basis \(e_s\), indexed by a set. Put \(Z_i(s)=\gamma_{p^i}(e_s)\), including \(Z_0(s)=e_s\). The underlying ordinary ring of \(\Gamma_A(L)\) is
+
+\[
+A[Z_i(s):s,\ i\ge0]/
+\bigl(Z_i(s)^p-c_iZ_{i+1}(s)\bigr),
+\quad c_i=\frac{(p^{i+1})!}{((p^i)!)^p}.
+\tag{L1}
+\]
+
+To verify this, the PD product formula gives the displayed relations. Repeated base-\(p\) carries reduce polynomial monomials to boxes with each exponent less than \(p\). Such boxes map to unit multiples of the distinct divided basis elements, by
+
+\[
+\gamma_n(e_s)=u_n\prod_i Z_i(s)^{a_i},
+\qquad
+u_n=\frac{\prod_i((p^i)!)^{a_i}}{n!},
+\quad n=\sum_i a_ip^i.
+\tag{L2}
+\]
+
+The coefficient is a \(p\)-local unit: numerator and denominator have equal \(p\)-valuation by Legendre's formula. These same boxes generate the quotient in (L1), so their independent images prove injectivity as well as surjectivity. Each monomial has finite weight, so its carries terminate even with infinitely many variables. No assumption on torsion in \(A\) is used.
+
+Suppose a module presentation is obtained by imposing linear relations \(h=v-w\) in \(L\), where \(v,w\) are elements of \(L\). The PD relation ideal for this module quotient is the ordinary ideal generated by all \(\gamma_n(h)\), for all relations and all \(n\ge1\). It is enough to use any module-generating list of relations: the ordinary ideal generated by their divided powers is PD-stable and contains their \(A\)-span, hence contains the divided powers of every relation in that span.
+
+Instead consider the ordinary ideal \(P\) generated, for every chosen relation \(h=v-w\), by the differences
+
+\[
+q_i(h)=\gamma_{p^i}(v)-\gamma_{p^i}(w),\qquad i\ge0.
+\tag{L3}
+\]
+
+I claim that this is precisely the PD relation ideal. Each \(q_i(h)\) belongs to that ideal by expanding \(v=w+h\). In the other direction, prove \(\gamma_n(h)\in P\) by strong induction on \(n\). At \(n=1\), it is \(q_0(h)=h\). At a prime power \(n=p^i\), the expansion gives
+
+\[
+q_i(h)=\gamma_{p^i}(h)+
+\sum_{k=1}^{p^i-1}\gamma_k(h)\gamma_{p^i-k}(w).
+\tag{L4}
+\]
+
+All terms in the sum belong to \(P\) by induction, so the first term does too. If \(n\) is not a power of \(p\), the digit formula (L2), now applied to the element \(h\) of the free PD ideal, writes \(\gamma_n(h)\) as a unit times a product of divided powers with indices \(p^j<n\). Every such factor is already in \(P\). This proves the claim.
+
+In particular (L3), together with (L1), is a complete **ordinary ring presentation** of the module quotient's free PD algebra. Its PD structure follows from the identified quotient; it was not inferred by checking only ordinary powers of a candidate family in a target ring.
+
+## PE-2 — all prime-power scalar and addition relations suffice for the envelope ring
+
+Take \(L\) free on the underlying set of \(I\), with basis \(e_x\) for \(x\in I\), and map \(e_x\mapsto x\). Its module kernel is generated by
+
+\[
+e_{ax}-a e_x,
+\qquad e_{x+y}-e_x-e_y,
+\quad a\in A,\ x,y\in I.
+\tag{PE2.1}
+\]
+
+Indeed these are the scalar and addition relations presenting the underlying module \(I\); they include \(e_0=0\), and reduce a linear combination \(\sum a_ke_{x_k}\) to \(e_{\sum a_kx_k}\).
+
+Use the preceding lemma for the two types of \(v-w\) in (PE2.1). For a scalar relation, (L3) is
+
+\[
+Z_i(ax)-a^{p^i}Z_i(x).
+\tag{PE2.2}
+\]
+
+For an addition relation, the PD addition formula in the free algebra identifies (L3) with
+
+\[
+Z_i(x+y)-\sum_{r=0}^{p^i}
+E_r^Z(x)E_{p^i-r}^Z(y),
+\tag{PE2.3}
+\]
+
+where \(E_r^Z\) is the digit expression (L2) in the \(Z\)'s. These identities include \(i=0\). Along with the adjacent powers (L1), they therefore present \(\Gamma_A(I)\) exactly, with no remaining module relations or divided-power relation ideal to be added.
+
+By PE-1, the envelope is the further ordinary quotient imposing \(Z_0(x)=x\), for every \(x\in I\). These relations eliminate all the degree-one variables. At \(i=0\), equations (PE2.2) and (PE2.3) become identities in the coefficient ring \(A\), because \(I\) is its actual ideal. At \(i\ge1\), they become exactly relations 1 and 2 of PE-2. The adjacent relation at index zero becomes \(x^p=p!T_1(x)\), and those at higher indices become relation 3. Thus the presented ordinary ring is precisely the PE-1 envelope.
+
+The image of its positive ideal is generated by all images of \(\gamma_n(j(x))\); these are exactly \(E_n(x)\), \(n\ge1\), by the digit identity. It therefore is the distinguished ideal in PE-2. The quotient has the canonical PD structure supplied by PE-1, and its values on the image of \(I\) are \(\gamma_n(x)=E_n(x)\).
+
+The structure is also uniquely determined by these values among PD structures on this distinguished ideal: iteration determines the operations on each generator \(E_n(x)=\gamma_n(x)\), and scalar homogeneity and addition determine the operations on arbitrary finite sums of their multiples. This uniqueness uses the PD axioms on the enlarged ideal, rather than adding any missing ordinary operation symbols to the presentation.
+
+PE-2 is therefore true as the stated ordinary ring-presentation assertion, for arbitrary \(p\)-local \(A\) and arbitrary ideal \(I\).
+
+## PE-3 — principal ideals, scalar relations and the p-local reduction
+
+The module map \(At\to(\lambda)\), \(t\mapsto\lambda\), has kernel \(\operatorname{Ann}(\lambda)t\). The free-module quotient formula gives
+
+\[
+\Gamma_A((\lambda))=
+A\langle t\rangle/
+\bigl(a^n t^{[n]}:a\lambda=0,\ n\ge1\bigr).
+\tag{PE3.1}
+\]
+
+Every linear element of \((\lambda)\) is a multiple of \(\lambda\), so the relations \(j(x)-x\) of PE-1 are generated, after this module quotient, by \(t-\lambda\). Applying PE-1 proves the first displayed presentation in PE-3. This also supplies its PD structure and universal property; no PD structure on the smaller ordinary ideal of the original ring is assumed.
+
+The alternative scalar-relation family gives the same ordinary ideal. One inclusion follows by taking \(b=0\). Conversely, if \((a-b)\lambda=0\), put \(c=a-b\in\operatorname{Ann}(\lambda)\). The binomial theorem and the divided product formula give
+
+\[
+(a^n-b^n)t^{[n]}
+=\sum_{k=1}^n\binom nk c^k b^{n-k}t^{[n]}
+=\sum_{k=1}^n
+\bigl(c^k t^{[k]}\bigr)\bigl(b^{n-k}t^{[n-k]}\bigr).
+\tag{PE3.2}
+\]
+
+Every term lies in the ideal of (PE3.1). This proves equivalence of the two families over an arbitrary coefficient ring. It is an equality of the ideals generated across all degrees, not a division by an integer within one degree.
+
+When \(A\) is \(p\)-local, use (L1) for the one-variable algebra, with \(T_0=t\). The annihilator relations at prime-power indices generate all the others: for \(a\in\operatorname{Ann}(\lambda)\) and \(n=\sum_i b_i p^i\),
+
+\[
+a^n t^{[n]}=u_n
+\prod_i\bigl(a^{p^i}t^{[p^i]}\bigr)^{b_i}.
+\tag{PE3.3}
+\]
+
+Thus one may retain exactly \(a^{p^i}T_i\), \(i\ge0\). Eliminating \(T_0=\lambda\) makes the index-zero annihilator relations tautological. The remaining relations are precisely
+
+\[
+\lambda^p-p!T_1,
+\qquad T_i^p-c_iT_{i+1}\ (i\ge1),
+\qquad a^{p^i}T_i\ (a\lambda=0,\ i\ge1).
+\]
+
+Every positive divided monomial is a polynomial in \(\lambda,T_1,T_2,\ldots\), and each of these is a positive divided power, proving the description of the distinguished ideal.
+
+### A direct witness against replacing the power-annihilator relations
+
+Take \(A=\mathbf F_p[\epsilon]/\epsilon^2\) and \(\lambda=\epsilon\). Then \(\operatorname{Ann}(\lambda)=(\epsilon)\). For every annihilator \(a\) and \(i\ge1\), \(a^{p^i}=0\), while every \(c_i\) and \(p!\) is zero in the coefficient ring. The just-proved presentation therefore becomes
+
+\[
+B=A[T_1,T_2,\ldots]/(T_i^p:i\ge1).
+\]
+
+Its box monomials form a free \(A\)-basis. Consequently \(\epsilon T_1\ne0\): it is the basis monomial \(T_1\) with nonzero coefficient \(\epsilon\). Imposing \(aT_i=0\) instead would kill this element and change the ring. This proves the claimed warning with an explicit target and no torsion-free assumption.
+
+## Why these presentations do not classify arbitrary families on a fixed ideal
+
+An ordinary \(A\)-algebra map from the presented ring to a ring \(C\) is exactly an assignment of its symbols satisfying its ordinary relations. If \(C\) is equipped with a chosen PD ideal, being a **PD** map is an additional condition. In particular, even if a map is surjective and carries the distinguished ideal onto a prescribed ideal of \(C\), its kernel must satisfy the PD quotient criterion before the operations descend.
+
+Here is an explicit test already at \(p=2\). Set \(A=\mathbf F_2[\epsilon]/\epsilon^2\), \(I=(\epsilon)\). On this fixed ideal define symbol values, for all \(x\in I\), by
+
+\[
+T_1(x)\longmapsto0,
+\qquad T_2(x)\longmapsto x,
+\qquad T_i(x)\longmapsto0\quad(i\ge3),
+\]
+
+and keep all coefficient elements of \(A\) fixed. These assignments satisfy every ordinary relation of PE-2. They are additive and Frobenius-semilinear; all positive \(E_n(x)\) lie in the square-zero ideal, so every mixed term in a prime-power addition relation is zero. Adjacent power relations have both sides zero, because the relevant coefficients are even and the assigned values have square zero. Thus they define an ordinary \(A\)-algebra map \(f:B\to A\), whose image of the distinguished ideal is \(I\).
+
+In the canonical PD structure of \(B\), however,
+
+\[
+\gamma_2(T_1(\epsilon))
+=\gamma_2(\gamma_2(\epsilon))
+=3\gamma_4(\epsilon)=3T_2(\epsilon).
+\]
+
+Here \(T_1(\epsilon)\in\ker f\cap J_B\), but its divided square maps to \(\epsilon\ne0\). The kernel is not PD-stable. Accordingly the family on the fixed ideal fails iteration: its second operation is zero, while its fourth operation takes \(\epsilon\) to itself.
+
+This example verifies the statement's distinction. It does not contradict PE-2: the ordinary presentation constructs a universal ring with its own generally enlarged PD ideal. Its ordinary quotients need not inherit that structure. The same issue explains why the principal envelope in PE-3 is not a claim that all its displayed generators already remain in \((\lambda)\subset A\).
+
+## Pre-comparison conclusions and limits
+
+PE-1, PE-2 and PE-3 have all been independently proved under exactly the hypotheses in the packet. No counterexample to these three assertions was found. The ordinary-map/fixed-ideal distinction has been tested by the explicit non-PD quotient above, and the stronger linear annihilator replacement has been disproved by a nonzero basis coefficient.
+
+The proof of PE-2 resolves the precise clean prime-power presentation stated in this packet. It does not identify an overwritten source formula or claim that an unspecified selection of relations is term-by-term the same presentation. PE-3 covers its stated principal-ideal presentation and scalar relations, with no interpretation assigned to an unavailable final source box.
+
+This file was completed before any source or current-proof comparison. It is a same-model mathematical reconstruction with explicit arguments, not a formal verification, independent-model certificate, primary-source opening, or final publication gate.
