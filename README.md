@@ -6,7 +6,7 @@ https://grothendieck.umontpellier.fr/archives-grothendieck/ and are not copied h
 AI-transcribed text, AI-written research notes, AI-produced checks and corrections. It is work in progress, published as
 it is made, with the prompts that produced it.
 
-**Where the work stands (5 December 2026):** the manuscripts are set as an edition by books (a front door, six books and a workshop), each in four forms: French and English, a reading edition and a full one. The newest is the release [edition-2](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-2): the front door checked against the scans, Books II to VI and the workshop with every page of their part (Book I as in [edition-1](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-1)); [readers/BY_BOOK.md](readers/BY_BOOK.md) links every book. One ChatGPT Pro run per book (GPT-6 Astra, ChatGPT Pro mode) is now deciding every doubtful place against the scans, reading again against its scan every page read only once, and rebuilding the book; each book is released again when its run is done. As they stand: the runs' text and records in `raw/clean_book/<book>/`, our text of record of every page in `raw/text_of_record/`, the English in `raw/english_layer/`.
+**Where the work stands (5 December 2026):** the manuscripts are set as an edition by books (a front door, six books and a workshop), each in four forms: French and English, a reading edition and a full one. The newest is the release [edition-2](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-2): the front door checked against the scans, Books II to VI and the workshop with every page of their part (Book I as in [edition-1](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-1)); [readers/BY_BOOK.md](readers/BY_BOOK.md) links every book. One ChatGPT Pro run per book (GPT-6 Astra, ChatGPT Pro mode) is now deciding every doubtful place against the scans, reading again against its scan every page read only once, and rebuilding the book; each book is released again when its run is done. As they stand: the runs' text and records in `raw/clean_book/<book>/`, our text of record of every page outside *La Longue Marche* in `raw/text_of_record/`, the English in `raw/english_layer/`.
 
 **An earlier snapshot (17 Nov 2026):** [status/STATUS_2026-11-17.html](status/STATUS_2026-11-17.html), a snapshot of the whole project on that date (an HTML page: download it and open it in a browser).
 
@@ -145,8 +145,9 @@ The notes of each release open with the same list for its own books.
   [edition-1](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-1).
 - `readers/`: `BY_BOOK.md` places every text in the edition's map and links its books; `ARCHIVE_READERS_2` to `_6` are the readers
   made cote by cote on 2-3 December 2026.
-- `raw/text_of_record/`: our best reading of every page (14,047 pages on 5 December 2026), one file per scan, with the reading each
-  page comes from (`MANIFEST.tsv`).
+- `raw/text_of_record/`: our best reading of every page outside *La Longue Marche* (14,047 pages on 5 December 2026, the
+  Dérivateurs manuscript included), one file per scan, with the reading each page comes from (`MANIFEST.tsv`). *La Longue
+  Marche* (1,583 pages) has its own edition.
 - `raw/english_layer/`: the English, one English line for each French line (11,254 pages), with its status table.
 - `raw/clean_book/<book>/`: the runs now checking each book against the scans, as they stand: every page of the book, their
   decisions on the scans, their changes, the places still in doubt, and the LaTeX of the books in the newest release.
@@ -163,7 +164,7 @@ The notes of each release open with the same list for its own books.
 
 ## The first packages (November 2026)
 
-The table lists the first packages as of mid-November 2026. Since then the transcription has reached 14,047 pages, read a second time against the scans where the records say so; the current text of every page is in `raw/text_of_record/`.
+The table lists the first packages as of mid-November 2026. Since then every page with writing has been transcribed, about 15,600 pages: 14,047 in `raw/text_of_record/` (every cote but *La Longue Marche*, the Dérivateurs manuscript included) and the 1,583 pages of *La Longue Marche* in its own edition. The university's count of 16,074 also counts cover sheets and blank sheets.
 
 | Package | First pass | Prompt as sent | Second pass |
 |---|---|---|---|
