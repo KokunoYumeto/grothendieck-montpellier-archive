@@ -6,6 +6,21 @@ The readers of this repository were made cote by cote, in the order their pages 
 
 ## The edition by books
 
+**The second release, [edition-2](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-2) (5 December 2026), is the newest:** the front door checked against the scans, and Books II to VI and the workshop with every page of their part, in the forms finished so far. One run per book is now deciding every doubtful place against the scans; each book is released again when it is done. Their text and records as they stand: `raw/clean_book/<book>/`.
+
+| Book | Title | English | French |
+|---|---|---|---|
+| D | Front door: Sketch of a programme | [reading](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/D_EN_reading.pdf) · [full](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/D_EN_full.pdf) | [lecture](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/D_FR_lecture.pdf) · [complet](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/D_FR_complet.pdf) |
+| I | Elements, continued: schemes, groups and cohomology | in [edition-1](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-1); being checked against the scans | |
+| II | Cohomology and motives | [reading](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/II_EN_reading.pdf) · [full](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/II_EN_full.pdf) | [lecture](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/II_FR_lecture.pdf) · [complet](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/II_FR_complet.pdf) |
+| III | The Long March: Galois, Teichmüller and anabelian geometry | to come | [lecture](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/III_FR_lecture.pdf) |
+| IV | Maps and polyhedra | to come | [lecture](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/IV_FR_lecture.pdf) · [complet](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/IV_FR_complet.pdf) |
+| V | Tame topology and the geometry of forms | [reading](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/V_EN_reading.pdf) · [full](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/V_EN_full.pdf) | [lecture](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/V_FR_lecture.pdf) · [complet](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/V_FR_complet.pdf) |
+| VI | Stacks and derivators | [reading](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/VI_EN_reading.pdf) | [lecture](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/VI_FR_lecture.pdf) · [complet](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/VI_FR_complet.pdf) |
+| Workshop | Workshop: early work, documents and other writings | [reading](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/W_EN_reading.pdf) · [full](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/W_EN_full.pdf) | [lecture](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/W_FR_lecture.pdf) · [complet](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-2/W_FR_complet.pdf) |
+
+### The first release (3 December 2026)
+
 Since 3 December 2026 the texts of 32 cotes are also set as books of the edition, by the parts of the programme (sources in `edition/EDITION_1`). Each book holds every text of its part whose pages are finished and lists the others as to come.
 
 | Book | Title | English | French |

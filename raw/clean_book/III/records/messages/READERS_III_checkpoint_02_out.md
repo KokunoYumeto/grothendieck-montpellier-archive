@@ -1,0 +1,15 @@
+# READERS III — checkpoint 02
+
+No incoming telegram was available: Google Drive has no callable access in this session, and no setup or approval was opened. Work continues under the original scope.
+
+Part A is complete. All 72 current cote/language/form standard tests pass; all 5,782 page files pass normalization and lint. The source-preservation index now traces every file from frozen Part A through the recorded markup changes to current bytes, with no gaps or unmatched differences. No mathematical statement or manuscript reading has been checked or corrected; CHECK_EVENTS remains `none`.
+
+The first French reading PDF has been rebuilt and audited: 1,407 physical pages, all 2,891 source identities, no overflow above 2 pt, no missing character, 22,298 of 22,298 visible marks linked, and 72 of 72 contents/heading destinations correct. The printed scale floor remains above 71.58%. Short-page incidence has fallen from 20/1,405 to 16/1,407. Its visual review is not yet accepted, and the later three forms have not been started.
+
+Rendering defects found since checkpoint 01 include crossing diagram labels, a long edge passing through an intervening node, notes stranded after a large landscape chart, and two tall marginal strokes blocking otherwise usable prose space. Reviewed repairs preserve all source tokens, edge endpoints and stroke geometry and have four-form tests. Single-token uncertainty arguments in cote 138 now have explicit braces, preserving TeX's original arguments while making the mark inventory complete. Repeated institutional footer blocks are relocated literally in reading editions only: 180 active blocks per language, with all source words and folios retained in a linked appendix; 57 already commented LM blocks remain unprinted. Every appendix payload and its 180 backlinks has passed the PDF audit.
+
+The current visual recheck has also found a separated diagram number (115), a remaining diagram (116) edge through G_m, and degree-label crossings in cote 144. These are recorded as open layout issues; exact candidates are being prepared and will be checked before rebuilding. A whole-PDF terminal-number scan supplies additional candidates for actual inspection. No issue is waived by the clean compiler log.
+
+The first complete compile was initially rejected because two new font-cache inputs appeared during the run. Its artifacts were retained and the unchanged master recompiled with stable input provenance before the historical baseline was captured. Preview observations are now tied to that accepted before PDF by exact full-page pixel equality, retaining every original issue and creating no fictitious inspection.
+
+No supplied statement was proved or refuted. The later scan-reading run could resolve the precise source questions already listed in READING_FLAGS.tsv, including the unbarred/barred word-sign alternatives at 140-2/440. No reply is needed to continue this typesetting run. All cumulative deliverables, scripts, records, current audits and review evidence are in this checkpoint; the task continues toward the four completed books and the final ZIP.

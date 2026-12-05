@@ -1,0 +1,333 @@
+<!-- BEGIN CLEAN_BOOK_IV CONTINUATION STATUS -->
+# CLEAN_BOOK_IV — continuation status
+
+Updated 2026-12-05T14:01:15.344064+00:00.
+
+**Current stage: Part R. 1 of four forms have current continuation acceptance.**
+
+The remaining forms still require their current build, audit or authored visual review. Part A scan decisions have not been opened by this report.
+
+## Input availability
+
+At initial intake, `CLEAN_BOOK_IV_part02.zip` was unavailable: it contains 1,095 scan files needed by 8,834 TODO places and 83 first-only pages.
+
+The present inventory has **0 missing scan files**, affecting **0 of 14,309 TODO rows** and **0 of 148 first-only pages**. Every manifest file is present; content verification is recorded separately.
+
+The inventory uses exact cote/scan joins against `MANIFEST.tsv`, `TODO.tsv` and `records/PAGES.tsv`. The inherited English and markup work remains in place. No scan-reading check event is added by this report.
+
+## Current rebuilt forms
+
+| Form | Physical pages | Source pages | Boxes >2 pt | Missing characters | Low-fill pages | Low-fill share | Minimum local scale | Current acceptance |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| IV_FR_lecture | 968 | 1818 | 0 | 0 | 4 | 0.413% | 71.528% | Accepted |
+| IV_FR_complet | 1055 | 1818 | 0 | 0 | 4 | 0.379% | 70.321% | Pending |
+| IV_EN_reading | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | Pending |
+| IV_EN_full | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | Pending |
+
+Current figures require an after-audit whose PDF, master, log and sidecar hashes match, together with a compile manifest and all language-source hashes matching the latest frozen prepared pages and support. A PDF compiled before the current freeze is superseded even while its bytes remain at the canonical path. Acceptance additionally requires the corresponding current continuation-acceptance record. The inherited checkpoint audits alone do not populate this table.
+
+## Before measurements and provenance
+
+Inherited READERS_IV figures are carried with exact manifest hashes; its original baseline PDFs and images were omitted from the transport. An English-full baseline created during CLEAN_BOOK_IV is reported after its frozen files and audit inputs pass their recorded hashes. The provenance of each available baseline is listed below.
+
+| Form | Physical pages | Source pages | Boxes >2 pt | Missing characters | Low-fill pages | Low-fill share | Minimum local scale |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| IV_FR_lecture | 968 | 1818 | 25 | 0 | 7 | 0.723% | 49.810% |
+| IV_FR_complet | 1055 | 1818 | 0 | 0 | 4 | 0.379% | 66.087% |
+| IV_EN_reading | 976 | 1818 | 0 | 0 | 3 | 0.307% | 71.527% |
+| IV_EN_full | baseline not bound | baseline not bound | baseline not bound | baseline not bound | baseline not bound | baseline not bound | baseline not bound |
+
+IV_FR_lecture: Carried READERS_IV baseline audit, exact supplied manifest hash; audit SHA-256 `070a8ffcbcf2f3e268ef7c67621359c3a754e96d32e4e47576cb827df15f66e9`.
+
+IV_FR_complet: Carried READERS_IV baseline audit, exact supplied manifest hash; audit SHA-256 `1ad2ec9c144025b554813dff46da410a582c91aeaf0b3645ccbe030f76bcfaed`.
+
+IV_EN_reading: Carried READERS_IV baseline audit, exact supplied manifest hash; audit SHA-256 `8081a4793cf0f74aec884e028c8522e3f194e13e45df70d6637c7b516d78fa77`.
+
+## Current image inspections and bindings
+
+### IV_FR_lecture
+
+Current-freeze PDF, SHA-256: `7e2ecfb4526118204ead09b3fbf367d0266507fe9f27a52308e1eb24c8912e72`.
+
+Latest source freeze: `out/records/SOURCE_FREEZE_012.json`; page/support tree SHA-256 `46010023952ad493cf6fa7dfed87b04b5fe6f8dd1b01f4ea57649b26ae200b98`.
+
+Preserved preceding candidate: **superseded_accepted**, PDF SHA-256 `7e2ecfb4526118204ead09b3fbf367d0266507fe9f27a52308e1eb24c8912e72`, record `out/continuation/candidates/IV_FR_lecture_005/CANDIDATE.json`. It retains 2 direct observations and 221 explicitly reused observations under its original source-freeze identity.
+
+Audit: `out/quality/after/IV_FR_lecture.json`; SHA-256 `d803b3cfe662d9b6c50b48ba724993fff5b210b186768f6631ca4e415f0e12ed`. Maximum logged box excess: 0.04054 pt. Runtime local-scale events: 87; events below 70%: 0.
+
+Low-fill physical pages: 3, 46, 88, 968.
+
+Current continuation acceptance: `out/continuation/quality_audit/IV_FR_lecture_CONTINUATION_ACCEPTANCE.json`.
+
+Direct inspected physical pages for the current-freeze PDF (2): 14, 15.
+
+Earlier inspections carried by independently verified exact raster identity for that PDF (221 physical pages): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 33, 34, 35, 36, 37, 38, 39, 40, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 119, 120, 121, 122, 129, 130, 131, 132, 133, 134, 183, 184, 185, 186, 194, 195, 196, 197, 198, 199, 200, 205, 206, 207, 208, 209, 220, 221, 222, 223, 224, 225, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 314, 315, 316, 317, 339, 340, 341, 342, 343, 344, 345, 349, 350, 351, 352, 353, 361, 362, 363, 364, 365, 366, 367, 368, 405, 418, 419, 420, 421, 422, 423, 518, 519, 520, 564, 566, 567, 600, 601, 602, 645, 646, 647, 655, 656, 657, 673, 674, 675, 676, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 699, 700, 701, 706, 707, 708, 723, 724, 725, 726, 736, 737, 738, 739, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 858, 859, 860, 897, 898, 899, 934, 935, 936, 937, 945, 946, 947, 952, 953, 954, 966, 967, 968.
+
+### IV_FR_complet
+
+Current-freeze PDF, SHA-256: `467a862653c9d82dd1b74d6c7717b25e7060c3e37df92192d58db16e15a61bc0`.
+
+Latest source freeze: `out/records/SOURCE_FREEZE_012.json`; page/support tree SHA-256 `46010023952ad493cf6fa7dfed87b04b5fe6f8dd1b01f4ea57649b26ae200b98`.
+
+Preserved preceding candidate: **rejected_for_visual_defects**, PDF SHA-256 `467a862653c9d82dd1b74d6c7717b25e7060c3e37df92192d58db16e15a61bc0`, record `out/continuation/candidates/IV_FR_complet_002/CANDIDATE.json`. It retains 17 direct observations and 245 explicitly reused observations under its original source-freeze identity.
+
+Preserved rejected-candidate defect pages: 140, 141, 142, 143, 283.
+
+Audit: `out/quality/after/IV_FR_complet.json`; SHA-256 `7e9606260599f3169646c5a24870d05bfa7e3ff060e07701d41cdf1607818aeb`. Maximum logged box excess: 1.69324 pt. Runtime local-scale events: 104; events below 70%: 0.
+
+Low-fill physical pages: 3, 50, 96, 1055.
+
+Direct inspected physical pages for the current-freeze PDF (17): 15, 16, 17, 18, 140, 141, 142, 143, 214, 218, 226, 283, 328, 329, 746, 821, 831.
+
+Earlier inspections carried by independently verified exact raster identity for that PDF (245 physical pages): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 25, 26, 37, 38, 39, 40, 41, 42, 43, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 128, 129, 130, 131, 132, 144, 145, 146, 147, 148, 166, 201, 202, 203, 213, 215, 216, 217, 219, 225, 227, 228, 241, 242, 243, 244, 245, 277, 278, 279, 280, 281, 282, 284, 285, 286, 287, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 330, 331, 332, 333, 334, 335, 336, 337, 338, 342, 343, 344, 345, 346, 369, 370, 371, 372, 373, 374, 375, 380, 381, 382, 383, 384, 392, 393, 394, 395, 396, 397, 398, 399, 441, 442, 444, 445, 446, 456, 457, 458, 459, 460, 466, 467, 468, 469, 470, 560, 561, 562, 609, 610, 611, 612, 613, 649, 650, 697, 698, 699, 700, 707, 708, 709, 710, 727, 728, 729, 730, 737, 738, 739, 740, 741, 742, 743, 744, 745, 747, 748, 754, 755, 756, 781, 782, 783, 784, 794, 795, 796, 797, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 822, 823, 824, 825, 826, 827, 830, 832, 841, 842, 843, 844, 853, 854, 855, 856, 897, 898, 899, 927, 928, 929, 930, 931, 932, 951, 952, 953, 968, 969, 970, 971, 972, 973, 1009, 1010, 1011, 1012, 1021, 1022, 1053, 1054, 1055.
+
+Current observations recording a defect: 140, 141, 142, 143, 283.
+
+### IV_EN_reading
+
+Direct inspected physical pages for the superseded PDF, retained historical evidence (0): none recorded with verified current bindings.
+
+Earlier inspections carried by independently verified exact raster identity for that PDF (0 physical pages): none recorded with verified current bindings.
+
+Outstanding evidence: Current PDF is absent.
+
+### IV_EN_full
+
+Direct inspected physical pages for the superseded PDF, retained historical evidence (0): none recorded with verified current bindings.
+
+Earlier inspections carried by independently verified exact raster identity for that PDF (0 physical pages): none recorded with verified current bindings.
+
+Outstanding evidence: Current PDF is absent.
+
+## Evidence scope
+
+Direct observations are read from `continuation/review/OBSERVATIONS_*.tsv`, with current PDF/image hashes and timestamps after the current render. Marked reuse rows preserve the original reviewer, time and finding and are counted separately only after their current independent lineage-verification record and receipt bindings pass. Rendering supplies an image or an equivalence computation; it does not author an inspection. Publication measurements here cover typesetting and traceability. The scan-reading ledgers retain their own task requirements.
+
+The full inherited report remains below as dated READERS_IV checkpoint 05 history. Earlier generated CLEAN_BOOK_IV status blocks are preserved in `continuation/status/history/` when superseded.
+
+<!-- END CLEAN_BOOK_IV CONTINUATION STATUS -->
+
+---
+
+# Preserved READERS_IV checkpoint 05 history
+
+The text below is retained verbatim from the supplied checkpoint report; its status statements describe that earlier run.
+
+# Book IV — Typesetting record
+
+Generated from the exact complete PDF audits, compiler manifests, runtime ledgers and explicitly authored visual observations. Rendering alone is never counted as viewing. These checks do not verify manuscript readings or mathematical statements.
+
+## Method
+
+Before means the first complete, successful, reference-settled build of each form, frozen before its subsequent publication repairs. Earlier compiler/runtime failures remain separate. After means the current rebuilt PDF and its current audit; acceptance additionally requires complete visual review and the final verification gates.
+
+The page-fill measure is the lowest body-text, drawing or image ink divided by physical page height. Running headers, folios and the scan-reference margin are excluded from the ink measurement. Every physical page, including title and closing pages, remains in the denominator. A page is flagged when that endpoint is below 60%. This is an endpoint measure, not ink-area coverage. Necessary chapter endings, contents/closing tails, and remainders before indivisible diagrams or tables retain explicit observed reasons.
+
+Every logged overflow is selected for image review, including harmless values at or below 2 pt. Every value above 2 pt must be repaired. The plan additionally includes ten consecutive physical pages from each of the six chapters, all low-fill pages, undersized objects, repaired sources and neighboring context. The 70% floor is enforced by runtime scale ledgers; no book-wide fitting is used. Physical ink bounds and exact uncertainty/scan-link coverage are checked separately.
+
+When a later build renders an already inspected page to exactly the same complete PNG bytes, its existing authored finding may be rebound to the new PDF only after SHA-256 equality of both canonical rasters and the original inspected image is verified. The original reviewer and inspection time are retained, and IDENTICAL_IMAGE_BINDINGS records the correspondence. A changed image or a prior defect always requires a fresh actual inspection. This is reuse of an inspected identical image, not a claim that rendering constitutes review.
+
+## Per-form measurements
+
+| Form | Physical pages before → after | Overfull >2 pt before → after | Missing characters before → after | Low-fill pages before → after | Low-fill share before → after | Minimum local scale before → after | Actual views before → after |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| IV_FR_lecture | 968 → 968 | 25 → 0 | 0 → 0 | 7 → 4 | 0.723% → 0.413% | 49.81% → 71.53% | 131 → 0 |
+| IV_FR_complet | 1055 → 1055 | 0 → 0 | 0 → 0 | 4 → 4 | 0.379% → 0.379% | 66.09% → 70.32% | 133 → 210 |
+| IV_EN_reading | 976 → 976 | 0 → 0 | 0 → 0 | 3 → 3 | 0.307% → 0.307% | 71.53% → 71.53% | 166 → 166 |
+| IV_EN_full | pending → pending | pending → pending | pending → pending | pending → pending | pending → pending | pending → pending | pending → pending |
+
+## IV_FR_lecture
+
+### Before
+
+**PDF SHA-256:** `8d13f1a152674868ba562ec1cba5e11d62a68f56fb9c54bead090780aff85eec`. Source pages: 1818.
+
+Actual pages viewed: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 33, 34, 39, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 118, 121, 195, 196, 198, 199, 206, 207, 208, 221, 222, 223, 224, 225, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 298, 299, 304, 305, 306, 307, 308, 309, 315, 316, 339, 342, 343, 349, 350, 351, 365, 366, 404, 420, 421, 518, 563, 565, 566, 600, 645, 654, 655, 681, 682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 699, 706, 723, 736, 737, 738, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 761, 829, 858, 859, 860, 934, 935, 946, 953, 966, 967, 968.
+
+Of these, 0 retain an earlier actual inspection through verified exact raster identity; the other 131 have direct observations for this PDF hash.
+
+Required pages without a current recorded view: none.
+
+Linked visible marks: 6523 / expected 6523. Missing expected IDs: 2; linked suppressed IDs: 2.
+
+Low-fill observations:
+
+- Physical 3: The contents tail ends in the upper half before the required chapter opening on4; all six chapter entries and back-matter entries remain legible.
+- Physical 46: The course-programme tail and its two finite-group identities end naturally before chapterIV.2; adjacent45 is full and47 begins the next chapter. No detachable heading is stranded.
+- Physical 88: The affine-flag discussion closes chapterIV.2 around mid-page. Its preceding page is full and the next page beginsIV.3, so the low-fill remainder is a chapter ending.
+- Physical 118: The basis-classification corollaries end above60percent. Viewed neighboring117–119 confirms that the next indivisible table needs more space than remains; no avoidable source-page break is inserted.
+- Physical 681: A short numerical calculation, coordinate relations and three line sketches occupy the upper half, leaving substantial lower whitespace. The next reviewed sheet begins chapterIV.5, so this is a chapter-ending partial page; no content is clipped.
+- Physical 749: Only the short continuation diagram and its quotient line occupy the top of this sheet, leaving almost the entire page blank before chapterIV.6. This is the flagged severe underfill; no clipping occurs.
+- Physical 968: The short Rights and Absent or unreproduced pages sections are readable and contained. The substantial lower whitespace is on the terminal back-matter page; no content is clipped.
+
+Observed defects in this measured state:
+
+- Physical 39: The final inline drawing in the Cor paragraph forces the words about the combinatorial polygon beyond the body right edge; the local newline candidate addresses this visible defect.
+- Physical 98: The final authorial heading Graphes cubiques C à sommet marqué u is left alone at the bottom, with its source69/18 discussion on99. A local keep-with-following reservation is needed.
+- Physical 195: The long hexagon/triad classification display in source74/73 extends into the right gutter. It is the logged18.9003pt overflow being repaired locally.
+- Physical 207: The large central correspondence chart is complete but its labels are undersized; runtime identifies the0.68917 reduction. The local spacing candidate restores the required minimum.
+- Physical 299: A long source72/53 formula in the right margin extends beyond the physical sheet and is visibly clipped. The body equations remain intact; the marginal-note reflow is required.
+- Physical 305: The coefficient continuation and institutional notice are readable, but the marginal f(a_0), f(a_1) condition at mid-right runs beyond the physical sheet and is clipped.
+- Physical 306: The thesis notice and lower transformation equations remain visible; the right-margin f(a_1) condition beside the lower display crosses the physical page edge and is cut off.
+- Physical 308: The bracketed t-system and university cover are intact, but the marginal Theta identity beside the middle paragraph runs past the physical right edge. Confirmed in the individual page image.
+- Physical 309: The dated council table runs into the outer margin, with the rightmost council wording reaching the physical edge; lower coefficient equations and the diploma notice remain within the page.
+- Physical 315: The long two-row subspace chain intrudes into the outer margin beyond the paragraph edge, although its final C and X labels remain on the physical sheet. The surrounding theorem and formulas are readable. Confirmed in the individual image.
+- Physical 342: The large sparse matrix is contained, but the long sigma_i coordinate tuple directly beneath it extends beyond the paragraph right edge into the outer margin.
+- Physical 343: The nilpotent systems and lower restriction cases are readable. The long sigma_0 sigma_1 composition tuple reaches beyond the text block at the right, creating a visibly overwide equation line.
+- Physical 351: The ruled sigma coordinate block near the top extends into the outer margin, especially its long middle row. The subsequent titled subsection and face/edge incidence text fit normally.
+- Physical 518: The brace labeled (57) runs from beyond the top paper edge almost to the lower formulas, while the intended a–d group occupies only the upper and middle page. A separate small brace is visible below source79/177. Keep these manuscript objects distinct; repair only the oversized margin-brace geometry. All displayed a–d text remains readable.
+- Physical 645: Confirmed in the individual image: the diagram for83/136 has substantial collisions among Q_B, Psi_B and the top-row map formulas, plus overlapping explanatory labels below. It remains on the sheet but the collisions impair reading.
+- Physical 683: The polygon sketch and main calculations fit, but the three-line C_i condition note from73/005 is visibly tiny in the outer margin, corresponding to the recorded0.4981 scale. This has a verified natural-size local repair.
+- Physical 686: The continuation names note from73/009 at the top is visibly undersized, matching the recorded0.63262 scale. The subsequent sieve equations and configurations subsection are readable; the note has a verified natural-size local repair.
+- Physical 699: The course-introduction prose and following Polygones réguliers heading remain readable and continuous. The remembered marginal path identified by the physical-bounds audit is not fully visible within the rendered sheet; its recorded leftmost segment lies outside the paper. Repair the local overlay anchor and horizontal placement, preserving the prose and trace paths.
+- Physical 706: The unbreakable inserted sentence from78/021 visibly runs beyond the physical right edge, cutting off its transitivity ending. Surrounding corollaries and later source pages remain readable. A tested breakable-wrapper repair is applied.
+- Physical 723: The ruled continuation from78/077 shares the heading line and extends beyond the physical right edge near the bottom. Its final words are clipped. A tested next-line placement repair is applied.
+- Physical 749: Only the short continuation diagram and its quotient line occupy the top of this sheet, leaving almost the entire page blank before chapterIV.6. This is the flagged severe underfill; no clipping occurs.
+- Physical 761: The full-width horizontal separator from45/062 is shifted right by paragraph indentation and protrudes beyond the paragraph edge. Its bracket diagrams and arrows are readable. The tested noindent repair restores alignment.
+- Physical 934: The lower framed tensor-product identity from84/138 extends beyond the normal right text edge into the outer margin. The preceding exact-sequence diagram and separated identities are legible.
+- Physical 935: The continuation contains a wide boxed multiplication formula near the bottom that extends beyond the text block into the margin. The middle commutative diagram and its labels remain visible on the sheet.
+- Physical 946: The large multi-row exact-sequence diagram extends slightly beyond the normal right text edge, although all zero endpoints remain on the physical sheet. Its vertical connectors and lower Cartesian square remain visible.
+- Physical 967: The final concordance rows are aligned. In the Credits text, the long EN_WRITTEN_HERE.tsv identifier extends into the outer margin, producing the reported back-matter overwide line; remaining paragraphs are readable.
+### After
+
+**PDF SHA-256:** `454da6644e5f68ca2b8183bd3390a4353fae08cd800e44a276571eb1c47f201e`. Source pages: 1818.
+
+Actual pages viewed: none recorded yet.
+
+Of these, 0 retain an earlier actual inspection through verified exact raster identity; the other 0 have direct observations for this PDF hash.
+
+Required pages without a current recorded view: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 33, 34, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 121, 198, 199, 208, 221, 222, 223, 224, 225, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 350, 351, 366, 367, 405, 421, 422, 564, 566, 567, 601, 646, 656, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 737, 738, 739, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 858, 859, 860, 935, 946, 953, 966, 967, 968.
+
+Linked visible marks: 6521 / expected 6521. Missing expected IDs: 0; linked suppressed IDs: 0.
+
+Low-fill observations:
+
+- Physical 3: actual review pending.
+- Physical 46: actual review pending.
+- Physical 88: actual review pending.
+- Physical 968: actual review pending.
+
+## IV_FR_complet
+
+### Before
+
+**PDF SHA-256:** `1c7f60843e8d044fe6d4835e5249978c65354c8e96f8fe690bc4010b90397ea0`. Source pages: 1818.
+
+Actual pages viewed: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 25, 26, 37, 38, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 128, 129, 130, 131, 166, 202, 217, 218, 227, 242, 244, 245, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 316, 317, 320, 321, 322, 324, 371, 372, 381, 382, 397, 398, 441, 442, 457, 458, 459, 460, 467, 468, 469, 609, 610, 611, 612, 613, 649, 650, 698, 699, 709, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 795, 796, 797, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 825, 826, 831, 842, 843, 898, 928, 929, 930, 931, 1009, 1010, 1021, 1022, 1053, 1054, 1055.
+
+Of these, 0 retain an earlier actual inspection through verified exact raster identity; the other 133 have direct observations for this PDF hash.
+
+Required pages without a current recorded view: none.
+
+Linked visible marks: 14276 / expected 14276. Missing expected IDs: 0; linked suppressed IDs: 0.
+
+Low-fill observations:
+
+- Physical 3: Short contents continuation is intentional front matter; provenance and backmatter entries are readable without crowding.
+- Physical 50: Short chapter-ending body and group identities are readable; the remaining space results from the following mandatory new chapter page.
+- Physical 96: Short ending of chapter II includes its final display and prose; low fill is caused by the required chapter III page break.
+- Physical 1055: The final short catalogue block and Pages absentes ou non reproduites notice are complete and readable. The large remaining whitespace is the intentional closing-notice page, explaining the recorded below60percent fill rather than a lost body block.
+
+Observed defects in this measured state:
+
+- Physical 202: Viewed the contact, full page and a close actual-PDF render. In the bottom 74/44 diagram, long horizontal arrows run directly through the intervening canceled (tri?) and Tritria? node labels. The lower-left 2 and tribus labels are also crowded. These are interior routing/label defects despite clean external bounds; the upper sketches and formulas are otherwise clear.
+- Physical 242: Viewed the contact and full page. The 74/121 table uses notably small, dense type; the baseline runtime records its resize scale as 0.69580076996929, below the required 70-percent floor. The table remains inside the margins, but needs the already-assigned enlargement/layout repair. The lower 74/122 diagram and equations are complete.
+- Physical 795: The polygon-morphism discussion, Polygones cyclotomiques heading and recurrence definitions are complete on this page. This is the beginning of source78/110, whose continued full-form display is recorded at scale0.66086826741229, below the required0.70; the corresponding visibly small polynomial expansion is on796. Retained as the known baseline scale defect, not approved as final.
+- Physical 796: The upper F_i/X-prime marginal lists and recurrence proposition are complete, but the full-form polynomial expansion across the middle uses conspicuously small text and cancellations. The78/110 runtime ledger confirms scale0.66086826741229, below0.70. The subsequent proof and prose are visible; the known undersized display remains a baseline defect.
+### After
+
+**PDF SHA-256:** `61ae04feae52c00d4f1900022446a874d7f5d94dfbcbe09b301d4a84636f84f3`. Source pages: 1818.
+
+Actual pages viewed: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 25, 26, 37, 38, 39, 40, 41, 42, 43, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 128, 129, 130, 131, 132, 166, 201, 202, 203, 217, 218, 225, 226, 227, 241, 242, 243, 244, 245, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 370, 371, 372, 373, 374, 380, 381, 382, 383, 395, 396, 397, 398, 399, 441, 442, 444, 445, 446, 456, 457, 458, 459, 460, 466, 467, 468, 469, 470, 560, 561, 562, 609, 610, 611, 612, 613, 649, 650, 697, 698, 699, 700, 707, 708, 709, 710, 728, 729, 730, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 754, 755, 756, 794, 795, 796, 797, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 821, 822, 823, 824, 825, 826, 827, 830, 831, 832, 841, 842, 843, 844, 853, 854, 855, 856, 897, 898, 899, 927, 928, 929, 930, 931, 932, 951, 952, 953, 968, 969, 970, 971, 972, 973, 1009, 1010, 1011, 1012, 1021, 1022, 1053, 1054, 1055.
+
+Of these, 208 retain an earlier actual inspection through verified exact raster identity; the other 2 have direct observations for this PDF hash.
+
+Required pages without a current recorded view: none.
+
+Linked visible marks: 14276 / expected 14276. Missing expected IDs: 0; linked suppressed IDs: 0.
+
+Low-fill observations:
+
+- Physical 3: Exact raster identity with the previously inspected candidate (SHA-256 fe449b3df86e1379833166bd311b16cfe6d5cb48fba8f099d4f01ef5a7d6f5e0); original inspection finding: Exact raster identity with the previously inspected candidate (SHA-256 fe449b3df86e1379833166bd311b16cfe6d5cb48fba8f099d4f01ef5a7d6f5e0); original inspection finding: Short contents continuation is intentional front matter; provenance and backmatter entries are readable without crowding.
+- Physical 50: Exact raster identity with the previously inspected candidate (SHA-256 984ddc3713ed936cda5ab6dfb570d5cd7a93181c606e36089b3916b293f2c666); original inspection finding: Exact raster identity with the previously inspected candidate (SHA-256 984ddc3713ed936cda5ab6dfb570d5cd7a93181c606e36089b3916b293f2c666); original inspection finding: Short chapter-ending body and group identities are readable; the remaining space results from the following mandatory new chapter page.
+- Physical 96: Exact raster identity with the previously inspected candidate (SHA-256 cd2c9397e0bb0acfe0b4675716d8d871708ded4e93c207ef0f1f9385902434b6); original inspection finding: Exact raster identity with the previously inspected candidate (SHA-256 cd2c9397e0bb0acfe0b4675716d8d871708ded4e93c207ef0f1f9385902434b6); original inspection finding: Short ending of chapter II includes its final display and prose; low fill is caused by the required chapter III page break.
+- Physical 1055: Exact raster identity with the previously inspected candidate (SHA-256 a721d248fd4e36d91aaee66a7ba16ba9478c9377e09fa06ec79a9adf92b89e5a); original inspection finding: Exact raster identity with the previously inspected candidate (SHA-256 a721d248fd4e36d91aaee66a7ba16ba9478c9377e09fa06ec79a9adf92b89e5a); original inspection finding: The final short catalogue block and Pages absentes ou non reproduites notice are complete and readable. The large remaining whitespace is the intentional closing-notice page, explaining the recorded below60percent fill rather than a lost body block.
+
+## IV_EN_reading
+
+### Before
+
+**PDF SHA-256:** `96f0926744b60db722a69725c347f799951d9dbee524790983f564250d362e32`. Source pages: 1818.
+
+Actual pages viewed: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 33, 34, 35, 36, 37, 38, 39, 40, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 119, 120, 122, 131, 132, 133, 134, 135, 184, 185, 186, 187, 199, 200, 207, 208, 209, 222, 223, 224, 225, 226, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 352, 353, 363, 364, 365, 366, 367, 368, 369, 407, 416, 417, 421, 422, 423, 424, 425, 511, 512, 513, 514, 521, 522, 523, 567, 569, 570, 604, 624, 625, 626, 627, 628, 629, 649, 650, 651, 678, 679, 680, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 703, 704, 705, 740, 741, 742, 743, 744, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 863, 864, 865, 866, 867, 868, 904, 905, 906, 907, 942, 943, 944, 945, 961, 974, 975, 976.
+
+Of these, 0 retain an earlier actual inspection through verified exact raster identity; the other 166 have direct observations for this PDF hash.
+
+Required pages without a current recorded view: none.
+
+Linked visible marks: 6521 / expected 6521. Missing expected IDs: 0; linked suppressed IDs: 0.
+
+Low-fill observations:
+
+- Physical 3: The short contents continuation holds chapters V and VI plus scan index, credits and notices; its low fill is a structural contents ending and the entries remain clearly spaced.
+- Physical 46: This is the intentional short end of chapter IV.1: final prose and two group identities finish before the following chapter starts on a new page.
+- Physical 976: Opened contact and full page explicitly. The Rights and Pages absent or not reproduced headings and their text are complete and legible. The notice identifies 72/070 and 74/012 and the supplied exclusion date. The large remaining blank area is intentional closing matter, not a missing-content or accidental pagination defect.
+
+Observed defects in this measured state:
+
+- Physical 13: The enlarged upper-left drawing ROOT_DETAIL_0013_TOP.png confirms a thick diagonal crossing the second literal 0≤i≤4 label, through its final inequality sign and 4. The underlying label and ray must be retained while their presentation is separated. The following equation column otherwise fits.
+- Physical 92: Enlarged ROOT_DETAIL_0092.png confirms that the downward edge in the first unstruck lower polyhedron of69/007 passes through the literal s label. Repair only that presentation. The next lower drawing and upper canceled-pairs sketch have explicit supplied cancellation strokes, confirmed in source comments, and must remain untouched.
+- Physical 97: Source69/014 small polyhedron: thin edges cross the complete alpha4, beta4 and gamma4 annotations; enlarged ROOT_DETAIL_0097 confirms the collisions. Canceled upper sketch and crossed lower table are supplied literal strokes and remain unchanged.
+- Physical 131: Source69/082 enlarged labeled polygon: upper-left literal2 is crossed by its curve, right literal3 by a bold edge and xi35 subscript by an incident diagonal; adjacent xi34 and xi23 placements require the same finite local inspection. The separate upper unlabeled sketch is retained.
+- Physical 133: Source69/085 large three-fan diagram: several complete alpha, gamma and central z-alias annotations intersect rays, and right beta4 equals annotation meets the open vertex circle. Enlarged ROOT_DETAIL_0133 confirms the finite label-position defects; vertex geometry must remain intact.
+- Physical 200: Source74/078 enlarged covering network: lower G-to-F opp/2 annotation is crossed by the diagonal from lower trortria toward E. The central G-to-B literal2 also needs finite clearance inspection near its crossing. Preserve arrow endpoints and the existing >=70-percent scale.
+- Physical 208: Opened the full page and enlarged the 74/090 diagram. The diagonal He-to-Hsx arrow crosses the literal u in the adjacent vertical arrow label containing 3 and u. The exact enlarged label crop confirms the shaft/glyph collision; reported to the lead agent.
+- Physical 209: Opened the full page and enlarged the 74/091 graph. The central vertical arrow from the lower hex_d group toward Car passes through the intervening two-line S3 hex_tror / approximately trgep triaor node label. This concrete collision was reported.
+- Physical 259: Opened the full page and enlarged the A2 diagram with five outward rays to o-prime. The rays cross the five nearby primed vertex labels s-prime_0 through s-prime_4, most clearly the vertical ray through s-prime_0. Reported the confirmed collision.
+- Physical 265: In the shaded-triangle polygon diagram of source 86/016, the bold polygon edges pass through the sigma_0 label at the lower-right vertex and sigma_2 at the left vertex. The enlarged actual-book detail confirms both crossings; sigma_1 above the triangle is clear.
+- Physical 678: The enlarged source 83/201 cube drawings show edge-label collisions: in the upper cube the lower horizontal back edge crosses the interior f-double-prime/a-prime label and the right-face diagonal runs through the f-prime label area; in the lower cube a horizontal back edge crosses the prime of a-prime. The full page and both enlarged cube crops were inspected.
+- Physical 696: Opened contact, full page and a 4x diagram detail. Confirmed layout defect in source 73/019: strokes of the tall wireframe cross u3 and its retained uncertain 3, the uncertain suffix after s4, s3 and s7; u0 also sits across a diagonal. These are label/path collisions, not a reading change. The surrounding formulas and coordinate list are otherwise within bounds.
+- Physical 768: Opened contact, full page and a 4x detail. Confirmed source 45/066 layout defect: the curved lower Module-to-lambda-ring arrow passes through the final letters of the intervening Module node, and its pi label touches that word. The remaining displayed quadratic/bilinear formulas and lower source marks are readable.
+### After
+
+**PDF SHA-256:** `96f0926744b60db722a69725c347f799951d9dbee524790983f564250d362e32`. Source pages: 1818.
+
+Actual pages viewed: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 33, 34, 35, 36, 37, 38, 39, 40, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 119, 120, 122, 131, 132, 133, 134, 135, 184, 185, 186, 187, 199, 200, 207, 208, 209, 222, 223, 224, 225, 226, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 352, 353, 363, 364, 365, 366, 367, 368, 369, 407, 416, 417, 421, 422, 423, 424, 425, 511, 512, 513, 514, 521, 522, 523, 567, 569, 570, 604, 624, 625, 626, 627, 628, 629, 649, 650, 651, 678, 679, 680, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 703, 704, 705, 740, 741, 742, 743, 744, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 863, 864, 865, 866, 867, 868, 904, 905, 906, 907, 942, 943, 944, 945, 961, 974, 975, 976.
+
+Of these, 0 retain an earlier actual inspection through verified exact raster identity; the other 166 have direct observations for this PDF hash.
+
+Required pages without a current recorded view: none.
+
+Linked visible marks: 6521 / expected 6521. Missing expected IDs: 0; linked suppressed IDs: 0.
+
+Low-fill observations:
+
+- Physical 3: The short contents continuation holds chapters V and VI plus scan index, credits and notices; its low fill is a structural contents ending and the entries remain clearly spaced.
+- Physical 46: This is the intentional short end of chapter IV.1: final prose and two group identities finish before the following chapter starts on a new page.
+- Physical 976: Opened contact and full page explicitly. The Rights and Pages absent or not reproduced headings and their text are complete and legible. The notice identifies 72/070 and 74/012 and the supplied exclusion date. The large remaining blank area is intentional closing matter, not a missing-content or accidental pagination defect.
+
+Observed defects in this measured state:
+
+- Physical 13: The enlarged upper-left drawing ROOT_DETAIL_0013_TOP.png confirms a thick diagonal crossing the second literal 0≤i≤4 label, through its final inequality sign and 4. The underlying label and ray must be retained while their presentation is separated. The following equation column otherwise fits.
+- Physical 92: Enlarged ROOT_DETAIL_0092.png confirms that the downward edge in the first unstruck lower polyhedron of69/007 passes through the literal s label. Repair only that presentation. The next lower drawing and upper canceled-pairs sketch have explicit supplied cancellation strokes, confirmed in source comments, and must remain untouched.
+- Physical 97: Source69/014 small polyhedron: thin edges cross the complete alpha4, beta4 and gamma4 annotations; enlarged ROOT_DETAIL_0097 confirms the collisions. Canceled upper sketch and crossed lower table are supplied literal strokes and remain unchanged.
+- Physical 131: Source69/082 enlarged labeled polygon: upper-left literal2 is crossed by its curve, right literal3 by a bold edge and xi35 subscript by an incident diagonal; adjacent xi34 and xi23 placements require the same finite local inspection. The separate upper unlabeled sketch is retained.
+- Physical 133: Source69/085 large three-fan diagram: several complete alpha, gamma and central z-alias annotations intersect rays, and right beta4 equals annotation meets the open vertex circle. Enlarged ROOT_DETAIL_0133 confirms the finite label-position defects; vertex geometry must remain intact.
+- Physical 200: Source74/078 enlarged covering network: lower G-to-F opp/2 annotation is crossed by the diagonal from lower trortria toward E. The central G-to-B literal2 also needs finite clearance inspection near its crossing. Preserve arrow endpoints and the existing >=70-percent scale.
+- Physical 208: Opened the full page and enlarged the 74/090 diagram. The diagonal He-to-Hsx arrow crosses the literal u in the adjacent vertical arrow label containing 3 and u. The exact enlarged label crop confirms the shaft/glyph collision; reported to the lead agent.
+- Physical 209: Opened the full page and enlarged the 74/091 graph. The central vertical arrow from the lower hex_d group toward Car passes through the intervening two-line S3 hex_tror / approximately trgep triaor node label. This concrete collision was reported.
+- Physical 259: Opened the full page and enlarged the A2 diagram with five outward rays to o-prime. The rays cross the five nearby primed vertex labels s-prime_0 through s-prime_4, most clearly the vertical ray through s-prime_0. Reported the confirmed collision.
+- Physical 265: In the shaded-triangle polygon diagram of source 86/016, the bold polygon edges pass through the sigma_0 label at the lower-right vertex and sigma_2 at the left vertex. The enlarged actual-book detail confirms both crossings; sigma_1 above the triangle is clear.
+- Physical 678: The enlarged source 83/201 cube drawings show edge-label collisions: in the upper cube the lower horizontal back edge crosses the interior f-double-prime/a-prime label and the right-face diagonal runs through the f-prime label area; in the lower cube a horizontal back edge crosses the prime of a-prime. The full page and both enlarged cube crops were inspected.
+- Physical 696: Opened contact, full page and a 4x diagram detail. Confirmed layout defect in source 73/019: strokes of the tall wireframe cross u3 and its retained uncertain 3, the uncertain suffix after s4, s3 and s7; u0 also sits across a diagonal. These are label/path collisions, not a reading change. The surrounding formulas and coordinate list are otherwise within bounds.
+- Physical 768: Opened contact, full page and a 4x detail. Confirmed source 45/066 layout defect: the curved lower Module-to-lambda-ring arrow passes through the final letters of the intervening Module node, and its pi label touches that word. The remaining displayed quadratic/bilinear formulas and lower source marks are readable.
+
+## IV_EN_full
+
+This form has not yet been built; the prescribed preceding-form review remains in progress.
+
+## Evidence and scope
+
+The per-page fill and overflow TSVs, exact PDF/source/mark bindings and runtime scale events are in `quality/`. The preserved first builds are in `baseline/`. Individual PNGs, contact sheets, review plans and timestamped authored findings are in `review/`. Each original reviewer ledger is retained; the consolidated ledger does not invent a viewing from a render. Local layout probes and their exact repair journals are in `evidence/`, `FIXES.tsv` and `records/`.
+
+The source catalogue contains 1,818 Book IV pages, including 148 pages marked first reading. Typesetting does not upgrade that status. The two retained reading flags await a later scan/statement review; `CHECK_EVENTS.tsv` records none for mathematical checking.

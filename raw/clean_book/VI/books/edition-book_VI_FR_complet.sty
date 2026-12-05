@@ -1,0 +1,218 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{edition-book_VI_FR_complet}[2026/12/02 Montpellier book presentation]
+% Presentation only. All transcription semantics belong to archive.sty.
+\RequirePackage[a4paper,left=20mm,right=28mm,top=21mm,bottom=22mm,marginparwidth=21mm,marginparsep=4mm]{geometry}
+\RequirePackage{longtable,array,multicol,graphicx,pdflscape,needspace,xurl}
+\RequirePackage{fancyhdr}
+\RequirePackage{etoolbox}
+% On a rotated chart leaf the ordinary running head would cross the horizontal
+% scan marker. Apply plain style after landscape's initial page flush; the
+% environment group restores the ordinary running head afterward.
+\apptocmd{\landscape}{\pagestyle{plain}\thispagestyle{plain}}{}{\PackageError{edition-book}{Cannot install landscape page style}{The standard lscape environment is required.}}
+\setlength\parindent{1.2em}
+\setlength\parskip{2pt plus .6pt minus .4pt}
+\setlength\marginparpush{4pt}
+\setlength\emergencystretch{2em}
+\tolerance=1400
+\hfuzz=0pt
+\vfuzz=0pt
+\tracinglostchars=3
+\errorcontextlines=60
+\allowdisplaybreaks[2]
+\raggedbottom
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{-1}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Alexander Grothendieck}
+\fancyhead[R]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\headrulewidth{0pt}
+\setlength\headheight{14pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand\headrulewidth{0pt}}
+\makeatletter
+% A settled previous-pass folio count identifies four-digit contents numbers.
+% Short books retain the inherited geometry exactly; long books reserve an
+% honest number box instead of allowing the folios to protrude into the gutter.
+\providecommand\ArchiveEditionFinalPage{0}
+\AtBeginDocument{\ifnum\ArchiveEditionFinalPage>999\relax
+ \renewcommand\@pnumwidth{2.6em}\renewcommand\@tocrmarg{3.6em}\fi}
+\AtEndDocument{\immediate\write\@auxout{\string\gdef\string\ArchiveEditionFinalPage{\number\c@page}}}
+% Compact chapter starts: a chapter still starts a fresh page, with no recto filler.
+\def\@makechapterhead#1{\vspace*{5pt}{\parindent\z@\raggedright\normalfont\Large\bfseries #1\par\nobreak\vskip15pt}}
+\def\@makeschapterhead#1{\vspace*{5pt}{\parindent\z@\raggedright\normalfont\Large\bfseries #1\par\nobreak\vskip15pt}}
+\newcommand\EditionChapter[2]{\chapter*{#1\quad #2}\markboth{#1}{}\addcontentsline{toc}{chapter}{#1\quad #2}}
+\newcommand\EditionPlanned[2]{\addtocontents{toc}{\protect\contentsline{#1}{#2}{}{}}}
+\newcommand\EditionText[2]{\par\addvspace{9pt}\Needspace{5\baselineskip}\phantomsection\noindent{\large\bfseries #1\par}\addcontentsline{toc}{section}{#2}\nobreak\smallskip}
+\newcommand\EditionPageHeading[1]{\par\smallskip\Needspace{3.5\baselineskip}\noindent{\small\itshape #1\par}\nobreak\smallskip}
+\newcommand\EditionBackHeading[1]{\par\addvspace{10pt}\Needspace{3\baselineskip}\phantomsection\noindent{\large\bfseries #1\par}\addcontentsline{toc}{chapter}{#1}\smallskip}
+\newcommand\EditionContents{\par\addvspace{12pt}\Needspace{6\baselineskip}\noindent{\Large\bfseries\contentsname\par}\smallskip\begingroup\footnotesize\linespread{.88}\selectfont\parskip=0pt\@starttoc{toc}\endgroup}
+\makeatother
+
+% BEGIN FINITE TEXTCIRCLED PRESENTATION PROPOSAL
+\makeatletter
+\let\ARCH@legacytextcircled\textcircled
+% The encoding dispatcher calls the public command again after changing font
+% encoding.  Restore that dispatcher locally while calling the saved command.
+\long\def\ARCH@uselegacycircle#1{\begingroup
+  \let\textcircled\ARCH@legacytextcircled
+  \ARCH@legacytextcircled{#1}%
+\endgroup}
+\newbox\ARCH@circlepayload
+\newbox\ARCH@circleempty
+\newdimen\ARCH@circleglyphheight
+\newdimen\ARCH@circleclearance
+\newdimen\ARCH@circleradius
+\newdimen\ARCH@circletotalwidth
+\newdimen\ARCH@circletotalheight
+\newdimen\ARCH@circlebottom
+\newdimen\ARCH@circlerise
+\newdimen\ARCH@circlestroke
+\newif\ifARCH@circlewide
+% The empty ooalign box's outer height is only the raised empty first row.
+% Read its one actual circle glyph, in the font selected by the saved command.
+\directlua{
+  ARCHcircle = ARCHcircle or {}
+  function ARCHcircle.measure_empty(boxnumber, dimennumber)
+    local found = {}
+    local function walk(head)
+      for n in node.traverse(head) do
+        if n.id == node.id('glyph') then
+          found[\string#found + 1] = n
+        elseif n.id == node.id('hlist') or n.id == node.id('vlist') then
+          walk(n.head)
+        end
+      end
+    end
+    walk(tex.box[boxnumber].head)
+    if not (\string#found == 1) then
+      tex.error('Expected one glyph in the measured legacy empty circle')
+    else
+      tex.dimen[dimennumber] = found[1].height + found[1].depth
+    end
+  end
+}
+\protected\long\def\textcircled#1{\leavevmode\begingroup
+  % Exactly one occurrence/evaluation of the original argument.
+  \setbox\ARCH@circlepayload\hbox{\upshape#1}%
+  \setbox\ARCH@circleempty\hbox{\ARCH@uselegacycircle{}}%
+  \ARCH@circlerise=\ht\ARCH@circleempty
+  \directlua{ARCHcircle.measure_empty(\number\ARCH@circleempty,'ARCH@circleglyphheight')}%
+  \ifdim\ARCH@circleglyphheight>0pt\else
+    \PackageError{archive}{Measured circle glyph height is zero}{The measured font glyph must have positive height plus depth.}%
+  \fi
+  % Reserve 15 percent of the measured circle advance on each side, and
+  % 7.5 percent of its actual glyph height+depth above/below the total payload.
+  \ARCH@circlewidefalse
+  \ifdim\wd\ARCH@circlepayload>.70\wd\ARCH@circleempty\ARCH@circlewidetrue\fi
+  \ifdim\dimexpr\ht\ARCH@circlepayload+\dp\ARCH@circlepayload\relax>.85\ARCH@circleglyphheight\ARCH@circlewidetrue\fi
+  \ifARCH@circlewide
+    % A capsule has a straight middle containing the complete payload box,
+    % with font-relative top/bottom clearance and semicircular ends.
+    \ARCH@circleclearance=.12\wd\ARCH@circleempty
+    \ARCH@circlestroke=.035\wd\ARCH@circleempty
+    \ARCH@circletotalheight=\dimexpr\ht\ARCH@circlepayload+\dp\ARCH@circlepayload+2\ARCH@circleclearance\relax
+    \ARCH@circleradius=.5\ARCH@circletotalheight
+    \ARCH@circletotalwidth=\dimexpr\wd\ARCH@circlepayload+2\ARCH@circleradius\relax
+    \ARCH@circlebottom=\dimexpr-\dp\ARCH@circlepayload-\ARCH@circleclearance\relax
+    \raise\ARCH@circlerise\hbox{\begin{pgfpicture}
+      \pgfsetbaseline{0pt}%
+      \pgfsetlinewidth{\ARCH@circlestroke}%
+      \pgfsetcornersarced{\pgfpoint{\ARCH@circleradius}{\ARCH@circleradius}}%
+      \pgfpathrectangle{\pgfpoint{0pt}{\ARCH@circlebottom}}{\pgfpoint{\ARCH@circletotalwidth}{\ARCH@circletotalheight}}%
+      \pgfusepath{stroke}%
+      \pgftext[left,base,at={\pgfpoint{\ARCH@circleradius}{0pt}}]{\box\ARCH@circlepayload}%
+    \end{pgfpicture}}%
+  \else
+    % The saved standard command retains its circle glyph and placement.
+    \ARCH@uselegacycircle{\box\ARCH@circlepayload}%
+  \fi
+\endgroup}
+\makeatother
+% END FINITE TEXTCIRCLED PRESENTATION PROPOSAL
+
+% Flowing-page traces for the ruled correction lists of cote 109.
+% Positions are recorded at shipout, when both the folio and y position are known.
+\makeatletter
+\newcommand\CVIStoredPosition[3]{%
+  \expandafter\gdef\csname CVIpage@#1\endcsname{#2}%
+  \expandafter\gdef\csname CVIy@#1\endcsname{#3sp}}
+\newcommand\CVIRulePosition[1]{%
+  \savepos\write\@auxout{\string\CVIStoredPosition{#1}{\the\c@page}{\number\lastypos}}}
+\newdimen\CVIleft
+\newdimen\CVIright
+\newdimen\CVItop
+\newdimen\CVIbottom
+\newdimen\CVIstart
+\newdimen\CVIend
+% A manuscript segment may cross a typeset page break. Draw only the part
+% between this folio's text top and bottom and its recorded end positions.
+\newcommand\CVIsegment[7]{%
+  \ifcsname CVIpage@#1\endcsname
+    \ifcsname CVIpage@#3\endcsname
+      \ifnum\c@page<\csname CVIpage@#1\endcsname\relax\else
+        \ifnum\c@page>\csname CVIpage@#3\endcsname\relax\else
+          \CVIstart=\CVItop \CVIend=\CVIbottom
+          \ifnum\c@page=\csname CVIpage@#1\endcsname\relax
+            \CVIstart=\dimexpr\csname CVIy@#1\endcsname-\paperheight+#2\relax
+          \fi
+          \ifnum\c@page=\csname CVIpage@#3\endcsname\relax
+            \CVIend=\dimexpr\csname CVIy@#3\endcsname-\paperheight+#4\relax
+          \fi
+          \ifdim\CVIstart>\CVIend
+            \draw[#7] (#5,\CVIstart) -- (#6,\CVIend);
+          \fi
+        \fi
+      \fi
+    \fi
+  \fi}
+\newcommand\CVIatposition[2]{%
+  \ifcsname CVIpage@#1\endcsname
+    \ifnum\c@page=\csname CVIpage@#1\endcsname\relax
+      \CVIstart=\dimexpr\csname CVIy@#1\endcsname-\paperheight\relax #2%
+    \fi
+  \fi}
+\AddToHook{shipout/foreground}{%
+  \begingroup
+  \CVIleft=\dimexpr1in+\hoffset+\oddsidemargin-6pt\relax
+  \CVIright=\dimexpr1in+\hoffset+\oddsidemargin+\textwidth+3pt\relax
+  \CVItop=-\dimexpr1in+\voffset+\topmargin+\headheight+\headsep\relax
+  \CVIbottom=\dimexpr\CVItop-\textheight\relax
+  \ifcsname CVIpage@21T\endcsname
+    \ifnum\c@page<\csname CVIpage@21T\endcsname\relax\else
+    \ifcsname CVIpage@32B\endcsname
+    \ifnum\c@page>\csname CVIpage@32B\endcsname\relax\else
+      \put(0,0){\begin{tikzpicture}[overlay]
+        \CVIsegment{21T}{1ex}{21B}{-2ex}{\CVIleft}{\CVIleft}{thin}
+        \CVIsegment{21T}{1ex}{21B}{-3ex}{\CVIright}{\CVIright}{thin}
+        \CVIsegment{21FT}{0pt}{21FB}{3ex}{\dimexpr\CVIleft-12pt\relax}{\dimexpr\CVIleft-12pt\relax}{gray,very thin}
+        \CVIsegment{22T}{1.8ex}{22B}{-1ex}{\CVIleft}{\CVIleft}{line width=.25pt,opacity=.7}
+        \CVIsegment{22T}{1.9ex}{22B}{-1ex}{\CVIright}{\CVIright}{line width=.25pt,opacity=.7}
+        \CVIsegment{22T}{.5ex}{22F}{.7ex}{\dimexpr\CVIleft-11pt\relax}{\dimexpr\CVIleft-11pt\relax}{line width=.2pt,opacity=.4}
+        \CVIsegment{23T}{1.6ex}{23B}{-1ex}{\dimexpr\CVIleft+36.7pt\relax}{\dimexpr\CVIleft+36.7pt\relax}{}
+        \CVIsegment{23T}{1.6ex}{23B}{-1ex}{\CVIright}{\CVIright}{}
+        \CVIsegment{24T}{1.6ex}{24B}{-1ex}{\dimexpr\CVIleft+36.7pt\relax}{\dimexpr\CVIleft+36.4pt\relax}{line width=.3pt}
+        \CVIsegment{24T}{1.6ex}{24B}{-1ex}{\CVIright}{\dimexpr\CVIright-1.4pt\relax}{line width=.3pt}
+        \CVIsegment{24F}{0pt}{24B}{0pt}{\dimexpr\CVIright+4pt\relax}{\dimexpr\CVIright+5pt\relax}{gray,line width=.18pt}
+        \CVIsegment{27T}{1.3ex}{27G}{-2.1ex}{\CVIleft}{\CVIleft}{line width=.35pt}
+        \CVIsegment{27R}{1.7ex}{27B}{-3ex}{\CVIleft}{\CVIleft}{line width=.35pt}
+        \CVIsegment{27T}{1.3ex}{27B}{-3ex}{\CVIright}{\CVIright}{line width=.4pt}
+        \CVIsegment{32T}{1.15ex}{32B}{-1.7ex}{\CVIleft}{\CVIleft}{line width=.35pt}
+        \CVIsegment{32T}{1.15ex}{32B}{-.4ex}{\CVIright}{\CVIright}{line width=.35pt}
+        \CVIatposition{32T}{%
+          \foreach \x/\first/\second/\radius in {\CVIleft/55/80/.025,\CVIright/60/85/.03}{%
+            \fill[black!\first] (\x,\dimexpr\CVIstart+1.4ex\relax) circle (.025ex);
+            \fill[black!\second] (\x,\dimexpr\CVIstart+1.28ex\relax) circle (\radius ex);}}
+        \CVIatposition{32B}{%
+          \coordinate (CVIendleft) at (\CVIleft,\dimexpr\CVIstart-4ex\relax);
+          \coordinate (CVIendright) at (\CVIright,\dimexpr\CVIstart-4ex\relax);
+          \draw[black!35,line width=.3pt] ([yshift=2.3ex]CVIendleft)--(CVIendleft);
+          \draw[line width=.3pt,black!45] ([yshift=3.6ex]CVIendright)--([yshift=2.7ex]CVIendright);
+          \draw[black!22,line width=.25pt] ([yshift=2.3ex]CVIendright)
+            ..controls([xshift=.12em,yshift=1.5ex]CVIendright)and([xshift=.05em,yshift=.7ex]CVIendright)
+            ..([xshift=.08em]CVIendright);}
+      \end{tikzpicture}}%
+    \fi\fi\fi
+  \fi
+  \endgroup}
+\makeatother

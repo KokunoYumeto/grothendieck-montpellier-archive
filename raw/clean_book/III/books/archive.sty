@@ -1,0 +1,390 @@
+% archive.sty v2, 2026-12-02. Based on archive_standard_draft_v7_20261202.tex.
+% The source record is invariant; reading/full are two projections of its marks.
+\NeedsTeXFormat{LaTeX2e}[2022-06-01]
+\ProvidesPackage{archive}[2026/12/02 v2 Montpellier archive transcription]
+\newif\ifARCHIVEreading
+\newif\ifArchiveFrench
+\DeclareOption{reading}{\ARCHIVEreadingtrue}
+\DeclareOption{full}{\ARCHIVEreadingfalse}
+\DeclareOption{french}{\ArchiveFrenchtrue}
+\DeclareOption{english}{\ArchiveFrenchfalse}
+\ExecuteOptions{full,english}
+\ProcessOptions\relax
+\RequirePackage[no-math]{fontspec}
+\pdfextension mapfile{+rsfs.map}
+% mathtools is tested under the TeX Live build used by this edition.
+\RequirePackage{amsmath,amssymb,mathrsfs,mathtools}
+\RequirePackage{tikz,tikz-cd}
+\tikzcdset{ampersand replacement=\&,nodes in empty cells}
+% arrows (the old o and * tips) and decorations.pathreplacing (brace) added in draft 6: pages use them (147/119, 152/010; 3 braces)
+\usetikzlibrary{decorations.pathmorphing,decorations.pathreplacing,arrows,arrows.meta,calc,positioning,shapes.geometric,matrix}
+\RequirePackage{enumitem}
+\RequirePackage{xcolor}
+% Source color is retained diplomatically; reading output uses gray ink.
+\AtBeginDocument{\ifARCHIVEreading\selectcolormodel{gray}\fi}
+\RequirePackage[normalem]{ulem}
+\RequirePackage{luacolor,lua-ul}
+% Declare before cached underline prototypes: a prototype must never capture a
+% source mark from the first place at which that underline style is used.
+\newattribute\ArchiveLinkAttribute
+\RequirePackage{newunicodechar}
+\RequirePackage{graphicx,etoolbox,needspace,longtable,array,pdflscape,xurl}
+\RequirePackage[hidelinks,unicode,hypertexnames=false]{hyperref}
+% Unicode text letters occurring literally inside legacy math alphabets retain
+% their glyphs through math accents; text keeps the original Unicode character.
+\newunicodechar{é}{\ifmmode\acute{e}\else\char"00E9\relax\fi}
+\newunicodechar{à}{\ifmmode\grave{a}\else\char"00E0\relax\fi}
+\newunicodechar{è}{\ifmmode\grave{e}\else\char"00E8\relax\fi}
+\newunicodechar{ù}{\ifmmode\grave{u}\else\char"00F9\relax\fi}
+\newunicodechar{ê}{\ifmmode\hat{e}\else\char"00EA\relax\fi}
+\newunicodechar{ç}{\ifmmode\text{\char"00E7\relax}\else\char"00E7\relax\fi}
+\newunicodechar{ô}{\ifmmode\hat{o}\else\char"00F4\relax\fi}
+\newunicodechar{ï}{\ifmmode\ddot{\imath}\else\char"00EF\relax\fi}
+\newunicodechar{î}{\ifmmode\hat{\imath}\else\char"00EE\relax\fi}
+\newunicodechar{â}{\ifmmode\hat{a}\else\char"00E2\relax\fi}
+\newunicodechar{û}{\ifmmode\hat{u}\else\char"00FB\relax\fi}
+\newunicodechar{ü}{\ifmmode\ddot{u}\else\char"00FC\relax\fi}
+\newunicodechar{É}{\ifmmode\acute{E}\else\char"00C9\relax\fi}
+\newunicodechar{À}{\ifmmode\grave{A}\else\char"00C0\relax\fi}
+\newunicodechar{Ç}{\ifmmode\text{\char"00C7\relax}\else\char"00C7\relax\fi}
+\newunicodechar{ö}{\ifmmode\ddot{o}\else\char"00F6\relax\fi}
+\newunicodechar{œ}{\ifmmode\text{\char"0153\relax}\else\char"0153\relax\fi}
+\newunicodechar{ä}{\ifmmode\ddot{a}\else\char"00E4\relax\fi}
+\newunicodechar{Č}{\ifmmode\check{C}\else\char"010C\relax\fi}
+\newunicodechar{æ}{\ifmmode\text{\char"00E6\relax}\else\char"00E6\relax\fi}
+\newunicodechar{í}{\ifmmode\acute{\imath}\else\char"00ED\relax\fi}
+\newunicodechar{á}{\ifmmode\acute{a}\else\char"00E1\relax\fi}
+\newunicodechar{ë}{\ifmmode\ddot{e}\else\char"00EB\relax\fi}
+\newunicodechar{È}{\ifmmode\grave{E}\else\char"00C8\relax\fi}
+\newunicodechar{ú}{\ifmmode\acute{u}\else\char"00FA\relax\fi}
+\newunicodechar{°}{\ifmmode\text{\char"00B0\relax}\else\char"00B0\relax\fi}
+\newunicodechar{½}{\ifmmode\text{\char"00BD\relax}\else\char"00BD\relax\fi}
+% Cyrillic proper name in cote 142: use the TeX Live Libertinus font.
+\newfontfamily\ArchiveCyrillic{LibertinusSerif-Regular.otf}[Scale=MatchLowercase]
+\newunicodechar{Б}{{\ArchiveCyrillic Б}}
+\newunicodechar{е}{{\ArchiveCyrillic е}}
+\newunicodechar{л}{{\ArchiveCyrillic л}}
+\newunicodechar{ы}{{\ArchiveCyrillic ы}}
+\newunicodechar{й}{{\ArchiveCyrillic й}}
+\newunicodechar{ᵗ}{\textsuperscript{t}}
+\newunicodechar{′}{\ensuremath{\prime}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{⊗}{\ensuremath{\otimes}}
+\newunicodechar{∈}{\ensuremath{\in}}
+
+\makeatletter
+% A supplied slashed-o letter remains that letter when used as a math symbol.
+% The LaTeX text command otherwise selects an absent cmmi glyph in mathematics.
+\let\ARCH@originalo\o
+\protected\def\o{\ifmmode\text{\ARCH@originalo}\else\ARCH@originalo\fi}
+\newif\ifARCH@inbox
+\g@addto@macro\@parboxrestore{\ARCH@inboxtrue}
+\newcommand\ARCH@marginok{\ifmmode\@tempswafalse\else\ifinner\@tempswafalse\else\ifARCH@inbox\@tempswafalse\else\@tempswatrue\fi\fi\fi}
+\newsavebox\ARCH@trash
+\newif\ifARCH@indel
+% an array, a matrix or cases met in text is set in mathematics: the transcription prompts ask for "an array for a table" inside
+% \diagram, and LaTeX allows arrays only in mathematics (270 pages failed on this under the packet preamble of 18 Nov)
+\newif\ifARCH@mathopened
+\def\ARCH@mathenvs{array,matrix,pmatrix,bmatrix,vmatrix,Vmatrix,smallmatrix,cases,aligned,gathered}
+\@for\ARCH@env:=\ARCH@mathenvs\do{%
+  \AddToHook{env/\ARCH@env/before}{\ifmmode\ARCH@mathopenedfalse\else\ARCH@mathopenedtrue$\fi}%
+  \AddToHook{env/\ARCH@env/after}{\ifARCH@mathopened$\fi}}
+\colorlet{ARCHdoubt}{black}
+\colorlet{ARCHhand}{black}
+% ---- doubt
+% \unsure: Uncertain transcription, with alternative readings separated at the outer level.
+\protected\def\unsure{\ifARCHIVEreading\expandafter\ARCH@unsure@read\else\expandafter\ARCH@unsure@full\fi}
+\def\ARCH@unsure@full{\ifmmode\expandafter\ARCH@unsure@fullmath\else\expandafter\ARCH@unsure@fulltext\fi}
+\long\def\ARCH@unsure@fullmath#1{{\ArchiveMark{unsure}{#1}\mathord{\text{\textsuperscript{?}}}}}
+% in text the doubt is a group, not an argument: a doubtful diagram, display or paragraph break is read as ordinary input.
+% Every mark below that opens a group falls back to taking the next token when no brace follows (\unsure1, \deleted r,
+% \handwritten8: unbraced_census.py, 2 Dec 2026), as the packet's argument form did.
+\def\ARCH@unsure@fulltext{\@ifnextchar\bgroup\ARCH@unsure@group\ARCH@unsure@one}
+\def\ARCH@unsure@group{\bgroup\ArchiveMark{unsure}\aftergroup\ARCH@qmark\let\ARCH@next=}
+\long\def\ARCH@unsure@one#1{{\ArchiveMark{unsure}#1}\textsuperscript{?}}
+\def\ARCH@qmark{\textsuperscript{?}}
+\long\def\ARCH@first#1|#2\ARCH@stop{#1}
+\newunderlinetype\ARCH@faintdots{\unsetattribute\ArchiveLinkAttribute\leaders\hbox{\color{black!40}\kern.7pt\vrule width .6pt height -1pt depth 1.5pt\kern.7pt}}
+% Distinct cancellation depths retain separate, geometrically identical
+% strike types. Nested source strokes are never suppressed or flattened.
+\newcount\ARCH@deldepth
+\newunderlinetype\ARCH@strike[\number\ARCH@deldepth @\number\dimexpr1ex\relax @\number\LuaCol@Attribute]{\unsetattribute\ArchiveLinkAttribute\leaders\vrule height .55ex depth -.45ex}
+\newunderlinetype\ARCH@underline{\unsetattribute\ArchiveLinkAttribute\leaders\vrule height -.65ex depth .75ex}
+\long\def\ARCH@readprint#1{\ifmmode\expandafter\ARCH@readmath\else\expandafter\ARCH@readtext\fi{#1}}
+\long\def\ARCH@readmath#1{{\ArchiveMark{unsure}\ARCH@faintdots#1}}
+% Zero-width kern boundaries retain separate logical marks when adjacent source
+% letters would otherwise shape into one font ligature (for example f + i).
+\long\def\ARCH@readtext#1{\ifhmode\kern0pt\fi{\ArchiveMark{unsure}\ARCH@faintdots#1}\ifhmode\kern0pt\fi}
+\long\def\ARCH@unsure@read#1{\ARCH@readprint{\ARCH@first#1|\ARCH@stop}}
+% \illegible: An illegible passage; argument is its supplied count or description.
+\protected\def\illegible#1{{\ArchiveMark{illegible}\ifARCHIVEreading\ifmmode\text{\small[...]}\else{\small[...]}\fi\else\ifmmode\text{[illeg.~#1]}\else[illeg.~#1]\fi\fi}}
+% ---- deletion: struck through in the full form, left out in the reading form
+% \deleted: A cancellation in the manuscript.
+\long\def\ARCH@omit#1{\ifmmode{}\else\leavevmode\fi}
+\protected\def\deleted{\ifARCHIVEreading\expandafter\ARCH@omit\else\expandafter\ARCH@del@go\fi}
+\def\ARCH@del@go{\ifmmode\expandafter\ARCH@del@math\else\expandafter\ARCH@del@text\fi}
+\def\ARCH@del@text{\@ifnextchar\bgroup\ARCH@del@group\ARCH@del@one}
+\def\ARCH@deletestrike{\advance\ARCH@deldepth by1\relax\ARCH@strike\ARCH@indeltrue}
+\def\ARCH@del@group{\bgroup\ARCH@deletestrike\let\ARCH@next=}
+\long\def\ARCH@del@one#1{{\ARCH@deletestrike#1}}
+\long\def\ARCH@del@math#1{{\ARCH@deletestrike#1}}
+
+% Protect the existing vertical list of a canceled direct/inverse-limit operator.
+% The wrapper evaluates its body once and retains the original math operator,
+% limits, style arguments, font-dependent spacing, and all source strike types.
+\long\def\ARCH@shieldvtop#1{\hbox{\vtop{#1}}}
+\let\ARCH@originalvarlim\varlim@
+\let\ARCH@boxedvarlim\varlim@
+\patchcmd{\ARCH@boxedvarlim}{\vtop}{\ARCH@shieldvtop}{}{\PackageError{archive}{Unsupported varlim construction}{The expected amsmath vertical box was not found.}}
+\protected\def\varlim@#1#2{\ifARCH@indel\expandafter\ARCH@boxedvarlim\else\expandafter\ARCH@originalvarlim\fi{#1}{#2}}
+% ---- insertion: between angle brackets in the full form, plain in the reading form
+% \inserted[typed]{...}: the typescripts' optional argument (an insertion typed rather than written; 1,012 times on 483 pages) is accepted
+% and not printed
+% \inserted: An insertion; optional `[typed]` records typed versus handwritten insertion.
+\protected\def\inserted{\@ifnextchar[\ARCH@ins@opt\ARCH@ins@go}
+\def\ARCH@ins@opt[#1]{\ARCH@ins@go}
+\def\ARCH@ins@go{\ifmmode\expandafter\ARCH@ins@math\else\expandafter\ARCH@ins@text\fi}
+\def\ARCH@ins@text{\@ifnextchar\bgroup\ARCH@ins@group\ARCH@ins@one}
+\def\ARCH@ins@group{\ifARCHIVEreading\bgroup\else\ensuremath{\langle}\bgroup\aftergroup\ARCH@rangle\fi\let\ARCH@next=}
+\long\def\ARCH@ins@one#1{\ifARCHIVEreading#1\else\ensuremath{\langle}#1\ensuremath{\rangle}\fi}
+\def\ARCH@rangle{\ensuremath{\rangle}}
+\long\def\ARCH@ins@math#1{\ifARCHIVEreading\expandafter\@firstofone\else\expandafter\ARCH@ins@mathfull\fi{#1}}
+\long\def\ARCH@ins@mathfull#1{\langle#1\rangle}
+% ---- underlining (lua-ul: works across math, paragraph breaks and nested marks)
+\newunderlinetype\ARCH@lowerline{\unsetattribute\ArchiveLinkAttribute\leaders\vrule height -1.05ex depth 1.15ex}
+\newunderlinetype\ARCH@dashline{\unsetattribute\ArchiveLinkAttribute\cleaders\hbox{\kern.15em\vrule height -.25ex depth .35ex width .3em\kern.15em}}
+\newunderlinetype\ARCH@dotline{\unsetattribute\ArchiveLinkAttribute\cleaders\hbox{\kern.12em\vrule height -.25ex depth .4ex width .1em\kern.12em}}
+% \uline: Single manuscript underline.
+\protected\def\uline{\ifmmode\expandafter\ARCH@ul@math\else\expandafter\ARCH@ul@text\fi}
+\def\ARCH@ul@text{\@ifnextchar\bgroup{\bgroup\ARCH@underline\let\ARCH@next=}\ARCH@ul@one}
+\long\def\ARCH@ul@one#1{{\ARCH@underline#1}}
+\long\def\ARCH@ul@math#1{{\ARCH@underline#1}}
+% \uuline: Double manuscript underline.
+\protected\def\uuline{\ifmmode\expandafter\ARCH@uul@math\else\expandafter\ARCH@uul@text\fi}
+\def\ARCH@uul@text{\@ifnextchar\bgroup{\bgroup\ARCH@underline\ARCH@lowerline\let\ARCH@next=}\ARCH@uul@one}
+\long\def\ARCH@uul@one#1{{\ARCH@underline\ARCH@lowerline#1}}
+\long\def\ARCH@uul@math#1{{\ARCH@underline\ARCH@lowerline#1}}
+% \dashuline: Dashed manuscript underline.
+\protected\def\dashuline{\@ifnextchar\bgroup{\bgroup\ARCH@dashline\let\ARCH@next=}\ARCH@dash@one}
+\long\def\ARCH@dash@one#1{{\ARCH@dashline#1}}
+% \dotuline: Dotted manuscript underline, distinct from an editorial doubt.
+\protected\def\dotuline{\@ifnextchar\bgroup{\bgroup\ARCH@dotline\let\ARCH@next=}\ARCH@dot@one}
+\long\def\ARCH@dot@one#1{{\ARCH@dotline#1}}
+\newunderlinetype\ARCH@waveline{\unsetattribute\ArchiveLinkAttribute\leaders\hbox{\raisebox{-1.2ex}[0pt][0pt]{\scriptsize\ensuremath{\sim}}}}
+% \uwave: Wavy manuscript underline.
+\protected\def\uwave{\@ifnextchar\bgroup{\bgroup\ARCH@waveline\let\ARCH@next=}\ARCH@wave@one}
+\long\def\ARCH@wave@one#1{{\ARCH@waveline#1}}
+% A scribal deletion encoded with the established strikethrough alias.
+% \sout: Compatibility cancellation name.
+\protected\def\sout{\deleted}
+% ---- handwriting on a typescript (one macro; \hand is the typescripts' older name for it)
+% The pages use it in three ways (handwritten_census.py, 2 Dec 2026): around a passage or a symbol; around one lone command whose
+% argument follows outside (\handwritten{\underline}{G}: a handwritten stroke over typed G; 769 times on 66 pages, and 7,211 lone
+% symbols such as \handwritten{\in}); around a tikz-cd diagram (82 times). A lone command passes through untouched (no group, so its
+% argument and its spacing are kept); a diagram keeps the group (tikz-cd's & works); anything else is taken as an argument and coloured.
+\ExplSyntaxOn
+\cs_new_eq:NN \ARCH@ifsingle \tl_if_single:nTF
+\ExplSyntaxOff
+% \handwritten: Handwriting within a typescript, including a lone operator whose argument may follow outside.
+% \hand: Legacy alias for handwritten.
+\protected\def\handwritten{\ifmmode\expandafter\ARCH@hand@math\else\expandafter\ARCH@hand@text\fi}
+\def\ARCH@hand@text{\@ifnextchar\bgroup{\bgroup\afterassignment\ARCH@hand@peek\let\ARCH@next=}\ARCH@hand@grab}
+\def\ARCH@hand@peek{\@ifnextchar\begin\ARCH@hand@keepgroup\ARCH@hand@regrab}
+\def\ARCH@hand@keepgroup{\ifARCHIVEreading\else\color{ARCHhand}\fi}
+% close the group just opened and take the content as an argument: the left brace is put back with the \iffalse}\fi device
+\def\ARCH@hand@regrab{\egroup\expandafter\ARCH@hand@grab\expandafter{\iffalse}\fi}
+\long\def\ARCH@hand@grab#1{\ARCH@ifsingle{#1}{#1}{{\ifARCHIVEreading\else\color{ARCHhand}\fi#1}}}
+% in mathematics the handwriting passes through untouched, as in the packet preamble: it wraps delimiters whose partner lies outside it
+% (\handwritten{\left\{} on pages 63/018 and 63/031), and any group there would split them; the colour is given up in mathematics
+\long\def\ARCH@hand@math#1{#1}
+\let\hand\handwritten
+% ---- the typewriter: struck out with x, and overtyping (old under new)
+\newunderlinetype\ARCH@xline{\unsetattribute\ArchiveLinkAttribute\cleaders\hbox to .42em{\hss\raisebox{.05ex}{\footnotesize x}\hss}}
+% \xout: Typewriter cancellation with x characters.
+\protected\def\xout{\ifARCHIVEreading\expandafter\ARCH@omit\else\expandafter\ARCH@xout@go\fi}
+\def\ARCH@xout@go{\ifmmode\expandafter\ARCH@xout@math\else\expandafter\ARCH@xout@text\fi}
+\def\ARCH@xout@text{\@ifnextchar\bgroup\ARCH@xout@group\ARCH@xout@one}
+\def\ARCH@xout@group{\bgroup\ARCH@xline\let\ARCH@next=}
+\long\def\ARCH@xout@one#1{\ifARCHIVEreading\else{\ARCH@xline#1}\fi}
+\long\def\ARCH@xout@math#1{{\ARCH@xline#1}}
+% \overtyped: A typewriter substitution, old and replacement as two arguments.
+\protected\long\def\overtyped#1#2{\ifARCHIVEreading#2\else\deleted{#1}\inserted{#2}\fi}
+% ---- marginal notes: short notes fit in at most three lines; longer notes at text place.
+\newsavebox\ARCH@mbox
+\newdimen\ARCH@mh
+\newdimen\ARCH@mw
+\newif\ifArchiveTrial
+\let\ARCH@pendingnotes\@empty
+\newif\ifARCH@flushingnotes
+\newif\ifARCH@flushok
+\newcommand\ArchiveNoteLabel{\ifArchiveFrench Note marginale\else Marginal note\fi}
+\long\def\ARCH@notestyle{\footnotesize\raggedright\parindent=0pt\def\margin##1{[##1]}}
+\long\def\ARCH@blocknote#1{\par\smallskip\begingroup\ARCH@notestyle\noindent\textit{\ArchiveNoteLabel.}\enspace\nopagebreak[4]#1\par\endgroup\smallskip}
+% A long note has already ended the surrounding paragraph.  A source line break
+% immediately after it adds no content and would otherwise fail in vertical mode.
+\def\ARCH@afterblocknote{\@ifnextchar\\\ARCH@eatnotebreak{}}
+\def\ARCH@eatnotebreak\\{\@ifstar\ARCH@eatnotebreakopt\ARCH@eatnotebreakopt}
+\def\ARCH@eatnotebreakopt{\@ifnextchar[\ARCH@eatnotebreakspace{}}
+\def\ARCH@eatnotebreakspace[#1]{}
+% Macro-formatting line ends must not insert spaces into a word containing a
+% short marginal note. Source whitespace outside the macro is unchanged.
+\long\def\ARCH@shortorlong#1{\begingroup\footnotesize%
+ \ArchiveTrialtrue\directlua{ARCH.measure=true ARCH.maxw=0}%
+ \setbox\ARCH@mbox\vbox{\hfuzz=\maxdimen\vfuzz=\maxdimen\hsize\marginparwidth\@parboxrestore\ARCH@notestyle\leavevmode#1\par}%
+ \ArchiveTrialfalse\directlua{ARCH.measure=false tex.setdimen("ARCH@mw",ARCH.maxw)}%
+ \ARCH@mh=\dimexpr\ht\ARCH@mbox+\dp\ARCH@mbox\relax
+ \ifdim\ARCH@mw>\marginparwidth\ARCH@blocknote{#1}\aftergroup\ARCH@afterblocknote\else\ifdim\ARCH@mh>3\baselineskip\ARCH@blocknote{#1}\aftergroup\ARCH@afterblocknote\else\marginpar{\ARCH@notestyle\leavevmode#1}\fi\fi
+ \endgroup}
+% A mathematical or boxed insertion cannot break its enclosing construct.  Hold
+% its note only until that construct ends; never print an apparatus reference.
+\long\def\ARCH@queuenote#1{\ifArchiveTrial\else\g@addto@macro\ARCH@pendingnotes{\ARCH@blocknote{#1}}\fi}
+\newcommand\ArchiveFlushNotes{\ARCH@flushokfalse
+ \ifArchiveTrial\else\ifARCH@flushingnotes\else\ifmmode\else\ifinner\else\ifARCH@inbox\else\ifx\ARCH@pendingnotes\@empty\else\ARCH@flushoktrue\fi\fi\fi\fi\fi\fi
+ \ifARCH@flushok\expandafter\ARCH@flushnotes\fi}
+\def\ARCH@flushnotes{\begingroup\ARCH@flushingnotestrue\let\ARCH@next\ARCH@pendingnotes\global\let\ARCH@pendingnotes\@empty\ARCH@next\endgroup}
+% \margin: An authorial marginal note at this source location.
+\protected\long\def\margin#1{\ARCH@marginok\if@tempswa\expandafter\ARCH@shortorlong\else\expandafter\ARCH@noteinbox\fi{#1}}
+\long\def\ARCH@noteinbox#1{\ifmmode\expandafter\ARCH@queuemathnote\else\expandafter\ARCH@queuenote\fi{#1}}
+\long\def\ARCH@queuemathnote#1{\ARCH@queuenote{\(#1\)}}
+\AddToHook{para/after}{\ArchiveFlushNotes}
+\@for\ARCH@env:=equation,equation*,align,align*,gather,gather*,multline,multline*,displaymath,minipage\do{\AddToHook{env/\ARCH@env/after}{\ArchiveFlushNotes}}
+\newcommand\ArchiveEndScan{\par}
+\newcommand\ArchiveCheckNotes{\ifx\ARCH@pendingnotes\@empty\else\PackageError{archive}{Marginal note did not reach a safe containing-block boundary}{A paragraph, display, diagram, or minipage must finish before the source context changes.}\fi}
+% Scan/marginal numbers are link-bearing metadata and never cause a page break.
+% \mspage: The author's own page number, not the scan ordinal.
+\protected\def\mspage#1{\ARCH@marginok\if@tempswa\marginpar{{\footnotesize\raggedright\ArchiveMark{mspage}\textsf{p.~#1}}}\else\ifmmode\text{{\footnotesize\ArchiveMark{mspage}\textsf{[p.~#1]}}}\else{\footnotesize\ArchiveMark{mspage}\textsf{[p.~#1]}}\fi\fi}
+% \scanpage: The ordinal of a page in the archive PDF. Some supplied marker
+% arguments use an earlier website ordinal. Retain that argument in the source,
+% but print the explicit record context shared by the URL and scan index.
+% A context-free specimen still prints its original argument.
+\newcommand\ArchiveScanLabel[1]{\ifdefempty{\ArchiveCurrentScan}{#1}{\ArchiveCurrentCote/\ArchiveCurrentScan}}
+\protected\def\scanpage#1{\par\noindent\ArchiveScanAnchor{#1}\marginpar{{\footnotesize\raggedright\ArchiveMark{scan}\textsf{scan \ArchiveScanLabel{#1}}\ifnum\ArchiveFirst=1\par\emph{\ifArchiveFrench première lecture\else first reading\fi}\fi}}}
+% Cote headings are supplied by the edition map; the source marker is structural.
+% \cotefile: Structural cote-start marker in transcription.
+\newcommand{\cotefile}[1]{}
+
+% ---- diagrams and drawings: a centred block in a paragraph of their own, a box in mathematics, a group elsewhere
+% (a centred block works in minipages and margin notes too, also at their start, in internal vertical mode, where \ifinner is true:
+% only restricted horizontal mode, inside an \hbox such as a TikZ label, takes the plain group)
+\newif\ifARCH@tempa
+\newcommand\ARCH@ifrestricted{\ifhmode\ifinner\ARCH@tempatrue\else\ARCH@tempafalse\fi\else\ARCH@tempafalse\fi
+  \ifARCH@tempa\expandafter\@firstoftwo\else\expandafter\@secondoftwo\fi}
+% \diagram: A diagram, table, or drawing encoded by its source contents.
+\protected\def\diagram{\ifmmode\expandafter\ARCH@dia@math\else\expandafter\ARCH@dia@nonmath\fi}
+\def\ARCH@dia@nonmath{\ARCH@ifrestricted\ARCH@dia@inner\ARCH@dia@par}
+% A canceled diagram retains its strike; ordinary diagrams reset source underlines.
+\def\ARCH@dia@look{\ifARCH@indel\ARCH@strike\else\LuaULResetUnderline*\fi}
+\def\ARCH@dia@par{\par\smallskip\noindent\begingroup\centering\bgroup\ARCH@dia@look\aftergroup\ARCH@dia@end\let\ARCH@next=}
+\def\ARCH@dia@end{\par\endgroup\smallskip\ArchiveFlushNotes}
+\def\ARCH@dia@inner{\bgroup\ARCH@dia@look\let\ARCH@next=}
+\def\ARCH@dia@math{\vcenter\bgroup\hbox\bgroup\ARCH@dia@look\aftergroup\egroup\let\ARCH@next=}
+% \figure: Compatibility name for the source drawing macro; not a LaTeX float.
+\let\figure\diagram
+% ---- abbreviation endings and words written as signs
+% \abbr: Explicit abbreviation ending (proposed source convention).
+\protected\def\abbr#1{\ifmmode^{\mathrm{#1}}\else\textsuperscript{#1}\fi}
+% \wordsign: A word represented by a mathematical sign (proposed source convention).
+\protected\def\wordsign#1{\ensuremath{#1}}
+\makeatother
+
+% Source context is explicit, never inferred from the physical page at shipout.
+\newcommand\ArchiveSourceID{}
+\newcommand\ArchiveCurrentCote{}
+\newcommand\ArchiveCurrentScan{}
+\newcommand\ArchiveCurrentURL{}
+\newcommand\ArchiveFirst{0}
+\long\def\ArchiveSourceMark#1#2{{\def\ArchiveSourceID{#1}#2}}
+\newcommand\ArchiveMark[1]{\directlua{ARCH.mark("\luaescapestring{#1}","\luaescapestring{\ArchiveSourceID}",tex.inputlineno)}}
+% Change margin side without clearing LaTeX's live note-collision boundary.
+\newcommand\ArchiveContext[4]{\ArchiveEndScan\ArchiveCheckNotes\csname @reversemarginfalse\endcsname\gdef\ArchiveCurrentCote{#1}\gdef\ArchiveCurrentScan{#2}\xdef\ArchiveCurrentURL{\detokenize{#3}}\gdef\ArchiveFirst{#4}\directlua{ARCH.at("\luaescapestring{#1}","\luaescapestring{#2}","\luaescapestring{#3}")}\typeout{ARCHIVE-SOURCE #1 scan #2}}
+\providecommand\ArchiveScanAnchor[1]{}
+\directlua{dofile(kpse.find_file('archive_links.lua','tex') or 'archive_links.lua')}
+\makeatletter
+\output\expandafter{\expandafter\unsetattribute\expandafter\ArchiveLinkAttribute\the\output}
+\makeatother
+\AtEndDocument{\ArchiveEndScan\ArchiveCheckNotes\clearpage\directlua{ARCH.summary()}}
+\hfuzz=0pt\vfuzz=0pt\tracinglostchars=3
+\tolerance=1200\emergencystretch=3em\raggedbottom\allowdisplaybreaks[2]
+% Generated masters use this exact projection when a math bar must stay literal.
+% Both token lists are retained in the .tex; one common switch chooses the form.
+\makeatletter
+\protected\long\def\ArchiveDoubt#1#2{\ifARCHIVEreading\expandafter\ARCH@doubtread\else\expandafter\ARCH@doubtfull\fi{#1}{#2}}
+\long\def\ARCH@doubtread#1#2{\ifblank{#2}{}{\ARCH@readprint{#2}}}
+\long\def\ARCH@doubtfull#1#2{\ifmmode\expandafter\ARCH@unsure@fullmath\else\expandafter\ARCH@doubtfulltext\fi{#1}}
+% Generated contents are already tokenized.  Keep the question mark within the
+% marked group so an empty supplied doubt still has linked visible ink.
+\long\def\ARCH@doubtfulltext#1{{\ArchiveMark{unsure}#1\textsuperscript{?}}}
+\makeatother
+
+% Audit each explicit graphicx resize once, preserving the original dimensions.
+% The report is a gate; an undersized object must be repaired locally before delivery.
+\makeatletter
+\let\ARCH@originalresizebox\resizebox
+\let\ARCH@originalscalebox\scalebox
+\newsavebox\ARCH@resizebox
+\newdimen\ARCH@resizetargetw
+\newdimen\ARCH@resizetargeth
+\newdimen\ARCH@resizeheight
+\protected\def\resizebox{\@ifstar\ARCH@resizestar\ARCH@resizenormal}
+\long\def\ARCH@resizenormal#1#2#3{\ARCH@resize{0}{#1}{#2}{#3}}
+\long\def\ARCH@resizestar#1#2#3{\ARCH@resize{1}{#1}{#2}{#3}}
+\long\def\ARCH@resize#1#2#3#4{\begingroup\setbox\ARCH@resizebox\hbox{#4}%
+ \def\ARCH@bang{!}\def\ARCH@targetw{#2}\def\ARCH@targeth{#3}%
+ \ifx\ARCH@targetw\ARCH@bang\ARCH@resizetargetw=-1sp\else\ARCH@resizetargetw=#2\relax\fi
+ \ifx\ARCH@targeth\ARCH@bang\ARCH@resizetargeth=-1sp\else\ARCH@resizetargeth=#3\relax\fi
+ \ARCH@resizeheight=\ht\ARCH@resizebox\ifnum#1=1\advance\ARCH@resizeheight\dp\ARCH@resizebox\fi
+ \ifArchiveTrial\else\directlua{ARCH.resize(\number\wd\ARCH@resizebox,\number\ARCH@resizeheight,\number\ARCH@resizetargetw,\number\ARCH@resizetargeth,tex.inputlineno)}\fi
+ \ifnum#1=1\ARCH@originalresizebox*{#2}{#3}{\usebox\ARCH@resizebox}\else\ARCH@originalresizebox{#2}{#3}{\usebox\ARCH@resizebox}\fi\endgroup}
+\protected\def\scalebox#1{\@ifnextchar[{\ARCH@scale{#1}}{\ARCH@scale{#1}[#1]}}
+\long\def\ARCH@scale#1[#2]#3{\ifArchiveTrial\else\directlua{ARCH.scale('scalebox',tonumber('\luaescapestring{#1}') or 1,tonumber('\luaescapestring{#2}') or 1,tex.inputlineno)}\fi\ARCH@originalscalebox{#1}[#2]{#3}}
+% Explicit local fitting, used only at individually reviewed source objects.
+% Construct the material once so a measurement cannot duplicate source marks.
+% Math-only counterpart for a locally fitted display; its source argument
+% remains mathematical material, and an outer display keeps its own tag.
+\protected\long\def\ArchiveFitMath#1{\ArchiveFit{$\displaystyle#1$}}
+\newsavebox\ARCH@fitbox
+\protected\long\def\ArchiveFit#1{\begingroup\setbox\ARCH@fitbox\hbox{#1}%
+ \ifArchiveTrial\usebox\ARCH@fitbox\else
+  \ifdim\wd\ARCH@fitbox>\linewidth
+   \ifdim\linewidth<.7\wd\ARCH@fitbox\PackageError{archive}{Local ArchiveFit would scale below 0.7}{Reduce internal spacing, break the object, or use a local landscape page.}\fi
+   \resizebox{\linewidth}{!}{\usebox\ARCH@fitbox}%
+  \else\usebox\ARCH@fitbox\fi
+ \fi\endgroup}
+% A locally oversized original chart may need its own physical sheet.  The
+% surrounding book geometry is restored immediately afterward; no scaling is
+% imposed by this environment.  The document must have loaded geometry.
+\newdimen\ARCH@savedpagewidth
+% A generated display/drawing whose entire ink is canceled keeps its literal
+% full payload, but contributes no display skips to the reading presentation.
+\protected\long\def\ArchiveFullBlock{\ifARCHIVEreading\expandafter\@gobble\else\expandafter\@firstofone\fi}
+\newdimen\ARCH@savedpageheight
+\newenvironment{ArchiveWidePage}[2]{\par\clearpage\begingroup
+ \@ifpackageloaded{geometry}{}{\PackageError{archive}{ArchiveWidePage requires geometry}{Load geometry with the ordinary book dimensions before archive.}}%
+ \ARCH@savedpagewidth=\pagewidth\ARCH@savedpageheight=\pageheight
+ \newgeometry{layoutwidth=#1,layoutheight=#2,top=21mm,bottom=22mm,left=20mm,right=28mm,marginparwidth=21mm,marginparsep=4mm}%
+ \pagewidth=#1\relax\pageheight=#2\relax
+ \ifcsname headwidth\endcsname\headwidth=\textwidth\fi
+}{\par\clearpage\restoregeometry\global\@colht=\textheight\global\@colroom=\textheight\global\vsize=\textheight\pagewidth=\ARCH@savedpagewidth\pageheight=\ARCH@savedpageheight\endgroup}
+\makeatother
+
+% Supplement the AMS blackboard alphabet only where its font has no glyph.
+% Capital letters and control-sequence arguments keep the inherited renderer.
+\newfontface\ArchiveDoubleStruckFont{latinmodern-math.otf}
+\ExplSyntaxOn
+\cs_new_eq:NN \archive_original_mathbb:n \mathbb
+\cs_new_protected:Npn \archive_mathbb:n #1
+ {
+  \regex_match:nnTF { \A [a-z0-9]+ \Z } {#1}
+   {\text{\ArchiveDoubleStruckFont
+     \tl_map_inline:nn {#1}
+      {\char_generate:nn
+        {\int_compare:nNnTF {`##1} < {58}
+          {120792+`##1-48}{120146+`##1-97}} {12}}}}
+   {\archive_original_mathbb:n{#1}}
+ }
+\RenewDocumentCommand\mathbb{m}{\archive_mathbb:n{#1}}
+\ExplSyntaxOff
+
+\endinput

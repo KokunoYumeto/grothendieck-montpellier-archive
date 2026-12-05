@@ -62,6 +62,41 @@ for run in sorted(T.glob("translations_en_2*")):
             english[key] = (date, f, r["sha256"])
             checked[key] = marks.get(r["id"], "")
 
+# 4 Dec 2026 (archive session 7e9ad6fc): the CLEAN_BOOK runs (clean_book_returns/<RUN>_FINAL_<stamp>_unzipped/out/pages/en): their English
+# is the newest of their pages. It was made from the run's French (out/pages/fr), which the text of record takes in (rank -1 of
+# STATE/build_text_of_record.py): where the two agree apart from line endings, the English is current.
+for d in sorted((T / "clean_book_returns").glob("CLEAN_BOOK_*_FINAL_*_unzipped")) if (T / "clean_book_returns").is_dir() else []:
+    for f in sorted((d / "out" / "pages" / "en").rglob("*.tex")):
+        m = re.search("([0-9]+(?:-[0-9]+)?)_scan([0-9]{3})[.]tex$", f.name)
+        if not m:
+            continue
+        fr = d / "out" / "pages" / "fr" / m.group(1) / f.name
+        now = T / "text_of_record/pages" / m.group(1) / f.name
+        lf = lambda b: b.replace(bytes([13, 10]), bytes([10]))
+        if fr.is_file() and now.is_file() and lf(fr.read_bytes()) == lf(now.read_bytes()):
+            french = sha(now.read_bytes())
+        else:
+            french = sha(fr.read_bytes()) if fr.is_file() else ""
+        key = (m.group(1), int(m.group(2)))
+        english[key] = (d.name.split("_FINAL_")[0], f, french)
+        checked[key] = "clean-book run"
+
+# 4 Dec 2026 ~22:3x UTC (archive session 7e9ad6fc): the READERS runs (readers_returns/READERS_<K>_FINAL_<stamp>_unzipped/out/pages/en):
+# they set every page of a book in the edition's four forms and brought its English up to date; they changed no reading, only markup,
+# so their English is current for the text of record as it stands. A clean-book final (above) of the same page stays newer.
+_cb = {k for k, v in english.items() if "CLEAN_BOOK" in str(v[1])}
+for d in sorted((T / "readers_returns").glob("READERS_*_FINAL_*_unzipped")) if (T / "readers_returns").is_dir() else []:
+    for f in sorted((d / "out" / "pages" / "en").rglob("*.tex")):
+        m = re.search("([0-9]+(?:-[0-9]+)?)_scan([0-9]{3})[.]tex$", f.name)
+        if not m:
+            continue
+        key = (m.group(1), int(m.group(2)))
+        if key in _cb:
+            continue
+        now = T / "text_of_record/pages" / m.group(1) / f.name
+        english[key] = (d.name.split("_FINAL_")[0], f, sha(now.read_bytes()) if now.is_file() else "")
+        checked[key] = "readers run"
+
 table, count, wanted = [], collections.defaultdict(collections.Counter), set()
 for key in sorted(state, key=lambda k: (int(info[k[0]]["order"]), k[1])):
     c, n = key

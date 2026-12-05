@@ -6,7 +6,9 @@ https://grothendieck.umontpellier.fr/archives-grothendieck/ and are not copied h
 AI-transcribed text, AI-written research notes, AI-produced checks and corrections. It is work in progress, published as
 it is made, with the prompts that produced it.
 
-**Where the work stands (17 Nov 2026):** [status/STATUS_2026-11-17.html](status/STATUS_2026-11-17.html), a snapshot of the whole project on that date (an HTML page: download it and open it in a browser).
+**Where the work stands (5 December 2026):** the manuscripts are set as an edition by books (a front door, six books and a workshop), each in four forms: French and English, a reading edition and a full one. The newest is the release [edition-2](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-2): the front door checked against the scans, Books II to VI and the workshop with every page of their part (Book I as in [edition-1](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-1)); [readers/BY_BOOK.md](readers/BY_BOOK.md) links every book. One ChatGPT Pro run per book (GPT-6 Astra, ChatGPT Pro mode) is now deciding every doubtful place against the scans, reading again against its scan every page read only once, and rebuilding the book; each book is released again when its run is done. As they stand: the runs' text and records in `raw/clean_book/<book>/`, our text of record of every page in `raw/text_of_record/`, the English in `raw/english_layer/`.
+
+**An earlier snapshot (17 Nov 2026):** [status/STATUS_2026-11-17.html](status/STATUS_2026-11-17.html), a snapshot of the whole project on that date (an HTML page: download it and open it in a browser).
 
 ## Comment ce travail a été fait : les défaillances de l'IA, et ce que nous faisons contre elles
 
@@ -98,6 +100,8 @@ right to expect them. The method is built against each of them, and we measure w
 
 ## Readers
 
+**The edition by books** is the way to read the archive: [edition-2](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-2) (5 December 2026) and [edition-1](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-1) (3 December 2026); [readers/BY_BOOK.md](readers/BY_BOOK.md) places every text in it. The readers below were made work by work before it.
+
 ### Which book to read
 
 Each work comes in several books, all made from one checked transcription. **Start with the reading text** (the English one where there is one): the clean corrected text, for reading the mathematics.
@@ -135,23 +139,31 @@ The notes of each release open with the same list for its own books.
 
 ## What is here
 
-- `packages/<package>/first_pass/`: the transcription of one package of scans (cote and scan range in its name), as
-  returned: `*_transcription.tex` (all pages), `pages/` (one file per scan), `*_notes.md` (research notes written after
-  the transcription was frozen), `*_doubts.md`, `*_inventory.csv`, `progress.log`. A folder named
-  `first_pass_checkpoint_<NNN>` holds a checkpoint of a package still being transcribed.
-- `packages/<package>/PROMPT.md`: the prompt as sent.
-- `packages/<package>/second_pass/`: the line-by-line check against the scans: corrected page files, `*_changes.md`
-  (every change with the first reading, the corrected one, what the scan shows and a confidence) and
-  `*_notes_checked.md` (the research notes checked), with the prompts in `second_pass/prompts/`.
-- `typescripts/api_20261112/`: typed and printed pages transcribed through the Anthropic API (Pursuing Stacks, both EGA
-  V versions, two copies of the Esquisse d'un programme, the Montreal seminar of 1970, Tapis de Quillen, the typed part
-  of cote 119, Brown's translations of two letters), with the run records.
-- `typescripts/codex_web_20261113/`: typed letters, lists, tables and the cote 10 typescript transcribed in Codex web,
-  one folder per batch with its prompt.
-- `research/plans/`: the archive plan, the section map and the reading of the archive as one programme.
-- `research/prompts/`: research prompts on the archive's mathematics (their returns are published with La Longue Marche).
+- `edition/`: the edition by books. `EDITION_1` holds the sources of the first release (the map, the macro standard, the LaTeX
+  masters, the build tools); `EDITION_2` describes the second. The PDFs are in the releases
+  [edition-2](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-2) (the newest) and
+  [edition-1](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-1).
+- `readers/`: `BY_BOOK.md` places every text in the edition's map and links its books; `ARCHIVE_READERS_2` to `_6` are the readers
+  made cote by cote on 2-3 December 2026.
+- `raw/text_of_record/`: our best reading of every page (14,047 pages on 5 December 2026), one file per scan, with the reading each
+  page comes from (`MANIFEST.tsv`).
+- `raw/english_layer/`: the English, one English line for each French line (11,254 pages), with its status table.
+- `raw/clean_book/<book>/`: the runs now checking each book against the scans, as they stand: every page of the book, their
+  decisions on the scans, their changes, the places still in doubt, and the LaTeX of the books in the newest release.
+- `raw/` (its other folders): the returns of the earlier passes as they came (first readings, second passes against the scans, fix
+  passes, the settling of doubtful places, research returns, notes), each with its prompt.
+- `packages/` and `typescripts/`: the first transcriptions of November 2026, package by package and batch by batch, each with its
+  prompt as sent.
+- `series/`: the series *The algebraic geometry of Alexander Grothendieck and its development*: its program, first versions and
+  prompts.
+- `research/`: the archive plan, research prompts on the archive's mathematics, notes.
+- `prompts/`, `methodology/reading_aids/`, `notes/agents/`, `reports/doubt_marks_20261120/`: the transcription templates, the
+  reading aids, the agents' notes and the report on doubtful places.
+- `status/`: a snapshot of the whole project on 17 November 2026.
 
-## Packages
+## The first packages (November 2026)
+
+The table lists the first packages as of mid-November 2026. Since then the transcription has reached 14,047 pages, read a second time against the scans where the records say so; the current text of every page is in `raw/text_of_record/`.
 
 | Package | First pass | Prompt as sent | Second pass |
 |---|---|---|---|

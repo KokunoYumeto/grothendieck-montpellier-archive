@@ -1,0 +1,5 @@
+# The edition by books, second release (5 December 2026)
+
+The PDFs are in the release [edition-2](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-2): the front door (D) checked against the scans; Books II to VI and the workshop with every page of their part, in the forms finished on 5 December; Book I as in [edition-1](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-1). They were made by GPT-6 Astra (ChatGPT Pro mode), one run per book, by the map, the standard and the tools of `edition/EDITION_1`.
+
+The LaTeX masters, style files and build logs of each book are in `raw/clean_book/<book>/books/`, its pages in `raw/clean_book/<book>/pages/` and the run's records (its decisions on the scans, its changes, the places still in doubt) in `raw/clean_book/<book>/records/`; `SOURCE.md` there names the run and the checkpoint each part comes from. The runs go on: each book is released again when its run has decided its places on the scans and rebuilt its four forms.

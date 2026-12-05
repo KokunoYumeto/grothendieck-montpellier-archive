@@ -1,0 +1,397 @@
+<!-- BEGIN CLEAN_BOOK_IV CONTINUATION STATUS -->
+# CLEAN_BOOK_IV — continuation status
+
+Updated 2026-12-05T14:01:15.344064+00:00.
+
+**Current stage: Part R. 1 of four forms have current continuation acceptance.**
+
+The remaining forms still require their current build, audit or authored visual review. Part A scan decisions have not been opened by this report.
+
+## Input availability
+
+At initial intake, `CLEAN_BOOK_IV_part02.zip` was unavailable: it contains 1,095 scan files needed by 8,834 TODO places and 83 first-only pages.
+
+The present inventory has **0 missing scan files**, affecting **0 of 14,309 TODO rows** and **0 of 148 first-only pages**. Every manifest file is present; content verification is recorded separately.
+
+The inventory uses exact cote/scan joins against `MANIFEST.tsv`, `TODO.tsv` and `records/PAGES.tsv`. The inherited English and markup work remains in place. No scan-reading check event is added by this report.
+
+## Current rebuilt forms
+
+| Form | Physical pages | Source pages | Boxes >2 pt | Missing characters | Low-fill pages | Low-fill share | Minimum local scale | Current acceptance |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| IV_FR_lecture | 968 | 1818 | 0 | 0 | 4 | 0.413% | 71.528% | Accepted |
+| IV_FR_complet | 1055 | 1818 | 0 | 0 | 4 | 0.379% | 70.321% | Pending |
+| IV_EN_reading | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | Pending |
+| IV_EN_full | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | Pending |
+
+Current figures require an after-audit whose PDF, master, log and sidecar hashes match, together with a compile manifest and all language-source hashes matching the latest frozen prepared pages and support. A PDF compiled before the current freeze is superseded even while its bytes remain at the canonical path. Acceptance additionally requires the corresponding current continuation-acceptance record. The inherited checkpoint audits alone do not populate this table.
+
+## Current review evidence
+
+### IV_FR_lecture
+
+Current-freeze PDF, SHA-256: `7e2ecfb4526118204ead09b3fbf367d0266507fe9f27a52308e1eb24c8912e72`.
+
+Latest source freeze: `out/records/SOURCE_FREEZE_012.json`; page/support tree SHA-256 `46010023952ad493cf6fa7dfed87b04b5fe6f8dd1b01f4ea57649b26ae200b98`.
+
+Preserved preceding candidate: **superseded_accepted**, PDF SHA-256 `7e2ecfb4526118204ead09b3fbf367d0266507fe9f27a52308e1eb24c8912e72`, record `out/continuation/candidates/IV_FR_lecture_005/CANDIDATE.json`. It retains 2 direct observations and 221 explicitly reused observations under its original source-freeze identity.
+
+Audit: `out/quality/after/IV_FR_lecture.json`; SHA-256 `d803b3cfe662d9b6c50b48ba724993fff5b210b186768f6631ca4e415f0e12ed`. Maximum logged box excess: 0.04054 pt. Runtime local-scale events: 87; events below 70%: 0.
+
+Low-fill physical pages: 3, 46, 88, 968.
+
+Current continuation acceptance: `out/continuation/quality_audit/IV_FR_lecture_CONTINUATION_ACCEPTANCE.json`.
+
+Direct inspected physical pages for the current-freeze PDF (2): 14, 15.
+
+Earlier inspections carried by independently verified exact raster identity for that PDF (221 physical pages): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 33, 34, 35, 36, 37, 38, 39, 40, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 119, 120, 121, 122, 129, 130, 131, 132, 133, 134, 183, 184, 185, 186, 194, 195, 196, 197, 198, 199, 200, 205, 206, 207, 208, 209, 220, 221, 222, 223, 224, 225, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 314, 315, 316, 317, 339, 340, 341, 342, 343, 344, 345, 349, 350, 351, 352, 353, 361, 362, 363, 364, 365, 366, 367, 368, 405, 418, 419, 420, 421, 422, 423, 518, 519, 520, 564, 566, 567, 600, 601, 602, 645, 646, 647, 655, 656, 657, 673, 674, 675, 676, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 699, 700, 701, 706, 707, 708, 723, 724, 725, 726, 736, 737, 738, 739, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 858, 859, 860, 897, 898, 899, 934, 935, 936, 937, 945, 946, 947, 952, 953, 954, 966, 967, 968.
+
+### IV_FR_complet
+
+Current-freeze PDF, SHA-256: `467a862653c9d82dd1b74d6c7717b25e7060c3e37df92192d58db16e15a61bc0`.
+
+Latest source freeze: `out/records/SOURCE_FREEZE_012.json`; page/support tree SHA-256 `46010023952ad493cf6fa7dfed87b04b5fe6f8dd1b01f4ea57649b26ae200b98`.
+
+Preserved preceding candidate: **rejected_for_visual_defects**, PDF SHA-256 `467a862653c9d82dd1b74d6c7717b25e7060c3e37df92192d58db16e15a61bc0`, record `out/continuation/candidates/IV_FR_complet_002/CANDIDATE.json`. It retains 17 direct observations and 245 explicitly reused observations under its original source-freeze identity.
+
+Preserved rejected-candidate defect pages: 140, 141, 142, 143, 283.
+
+Audit: `out/quality/after/IV_FR_complet.json`; SHA-256 `7e9606260599f3169646c5a24870d05bfa7e3ff060e07701d41cdf1607818aeb`. Maximum logged box excess: 1.69324 pt. Runtime local-scale events: 104; events below 70%: 0.
+
+Low-fill physical pages: 3, 50, 96, 1055.
+
+Direct inspected physical pages for the current-freeze PDF (17): 15, 16, 17, 18, 140, 141, 142, 143, 214, 218, 226, 283, 328, 329, 746, 821, 831.
+
+Earlier inspections carried by independently verified exact raster identity for that PDF (245 physical pages): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 25, 26, 37, 38, 39, 40, 41, 42, 43, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 128, 129, 130, 131, 132, 144, 145, 146, 147, 148, 166, 201, 202, 203, 213, 215, 216, 217, 219, 225, 227, 228, 241, 242, 243, 244, 245, 277, 278, 279, 280, 281, 282, 284, 285, 286, 287, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 330, 331, 332, 333, 334, 335, 336, 337, 338, 342, 343, 344, 345, 346, 369, 370, 371, 372, 373, 374, 375, 380, 381, 382, 383, 384, 392, 393, 394, 395, 396, 397, 398, 399, 441, 442, 444, 445, 446, 456, 457, 458, 459, 460, 466, 467, 468, 469, 470, 560, 561, 562, 609, 610, 611, 612, 613, 649, 650, 697, 698, 699, 700, 707, 708, 709, 710, 727, 728, 729, 730, 737, 738, 739, 740, 741, 742, 743, 744, 745, 747, 748, 754, 755, 756, 781, 782, 783, 784, 794, 795, 796, 797, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 822, 823, 824, 825, 826, 827, 830, 832, 841, 842, 843, 844, 853, 854, 855, 856, 897, 898, 899, 927, 928, 929, 930, 931, 932, 951, 952, 953, 968, 969, 970, 971, 972, 973, 1009, 1010, 1011, 1012, 1021, 1022, 1053, 1054, 1055.
+
+Current observations recording a defect: 140, 141, 142, 143, 283.
+
+### IV_EN_reading
+
+Direct inspected physical pages for the superseded PDF, retained historical evidence (0): none recorded with verified current bindings.
+
+Earlier inspections carried by independently verified exact raster identity for that PDF (0 physical pages): none recorded with verified current bindings.
+
+Outstanding evidence: Current PDF is absent.
+
+### IV_EN_full
+
+Direct inspected physical pages for the superseded PDF, retained historical evidence (0): none recorded with verified current bindings.
+
+Earlier inspections carried by independently verified exact raster identity for that PDF (0 physical pages): none recorded with verified current bindings.
+
+Outstanding evidence: Current PDF is absent.
+
+## Evidence scope
+
+Direct observations are read from `continuation/review/OBSERVATIONS_*.tsv`, with current PDF/image hashes and timestamps after the current render. Marked reuse rows preserve the original reviewer, time and finding and are counted separately only after their current independent lineage-verification record and receipt bindings pass. Rendering supplies an image or an equivalence computation; it does not author an inspection. Publication measurements here cover typesetting and traceability. The scan-reading ledgers retain their own task requirements.
+
+The full inherited report remains below as dated READERS_IV checkpoint 05 history. Earlier generated CLEAN_BOOK_IV status blocks are preserved in `continuation/status/history/` when superseded.
+
+<!-- END CLEAN_BOOK_IV CONTINUATION STATUS -->
+
+---
+
+# Preserved READERS_IV checkpoint 05 history
+
+The text below is retained verbatim from the supplied checkpoint report; its status statements describe that earlier run.
+
+# READERS_IV — Book IV of the Montpellier archive edition
+
+Production is continuing in the prescribed order. Parts A and B have completed their full-corpus work; publication acceptance currently covers 0 of 4 forms. Current candidates, rejected builds and actual findings remain explicitly distinguished below and in TYPESETTING.md. No unfinished form is represented as accepted.
+
+## The four forms
+
+The requested editions set all 1,818 supplied Book IV source pages in the order of the edition map.
+
+| File in `books/` | Intended use | Printed pages in current bound audit | Acceptance |
+| --- | --- | --- | --- |
+| `IV_FR_lecture.pdf` | Follow the French text with insertions incorporated, cancellations suppressed, and the first supplied uncertain reading marked by a faint linked dotted underline. | 968 | Candidate; not accepted |
+| `IV_FR_complet.pdf` | Read all supplied French alternatives, deletions, insertions, and marginal material. | 1055 | Candidate; not accepted |
+| `IV_EN_reading.pdf` | Read the corresponding English translation with the reading-form choices and marks. Material already written in English retains its supplied language. | 976 | Candidate; not accepted |
+| `IV_EN_full.pdf` | Read the English translation with all supplied alternatives and editorial marks, alongside the full French edition. | Not yet established | Pending preceding form |
+
+Each final PDF is accompanied by its LaTeX master, log, support files, and bound compilation evidence. Source scan identifiers, manuscript page numbers, uncertain readings, and unread places link to the Montpellier archive viewer. A source scan can occupy more than one printed page, and more than one source scan can occur on a printed page. The source-page counts below therefore differ from the final PDF page counts.
+
+## Scope and stable counts
+
+| Item | Count |
+| --- | ---: |
+| Supplied source-page records | 1,818 |
+| Cotes | 23 |
+| French output page files | 1,818 |
+| English output page files | 1,818 |
+| Pages recorded as `first only` | 148 |
+| Pages recorded as `places` | 1,626 |
+| Pages recorded as `full` | 44 |
+| Pages recorded as `clean-book` | 0 |
+| Supplied manifest entries verified | 3,836 |
+| Stale English pages synchronized in Part A | 7 |
+| Missing English files supplied | 2 |
+| Additional English files given whitespace-only line alignment | 43 |
+| Rows in `CHANGES_EN.tsv` | 99 |
+| Complete-cote standard trials per phase | 92 |
+| Expected final page/form inclusion rows | 7,272 |
+
+The cotes are 119, 161-6, 45, 64, 69, 70, 72, 73, 74, 75, 76, 77, 78, 79, 81, 82, 83, 84, 85, 86, 87, 88, and 89. The supplied `records/PAGES.tsv` is the run's source-page authority; the map controls their book order.
+
+`first only` means that the supplied record reports one reading of that page. `places` reports decisions at specified places rather than a complete second reading of the whole page. `full` reports the supplied full second-reading basis. In the task, `full` and `clean-book` both denote a page reread against its scan before this run; they do not mean that this production run reread the scan or checked its mathematics. This Book IV transport has 44 `full` records, each with `record_base = Pro second pass`, and no `clean-book` record. These inherited categories remain unchanged.
+
+## What this run changed
+
+### English maintenance
+
+Part A synchronized 45/062, 45/064, 45/066, 45/068, 45/070, 83/038, and 83/195 with their supplied current French. It reused 161 unchanged English lines exactly and changed only the spans corresponding to changed French, including their formulas, diagrams, and editorial marks. The two missing English files, 72/070 and 74/012, contain already-English notices; their existing text was supplied verbatim.
+
+Thirteen additional English files required internal whitespace alignment and thirty required terminal-newline alignment. These edits preserve every non-whitespace character and the prose paragraph boundaries. All 1,818 language pairs had equal physical line counts at the Part A gate. Subsequent paired source-layout changes are separately journaled and checked for line-count preservation.
+
+`CHANGES_EN.tsv` has 42 synchronization-span rows, two supplied-notice rows, and 55 whitespace-alignment rows. Multiline TeX fields are valid quoted TSV fields: read them with a TSV-aware parser, such as Python's `csv` module with `delimiter="\t"`.
+
+### Standard and presentation
+
+Part B applied the supplied normalizer and linter, repaired syntax in the shared standard where the construct recurs, and recorded exact page-level markup repairs. Part C repairs overflowing equations, diagrams, tables, marginal notes, physical-ink defects, and justified low-fill cases while retaining source readings and marks. Local explicit reductions are measured against the 70% floor.
+
+The finite word-sign review accepted 471 lexical signs on 345 French pages for the reading expansion `même` or `mêmes`. Each wrapper preserves the exact diplomatic source span for the full form. The other candidate dispositions and exact contexts are recorded in `records/WORD_SIGNS.tsv`.
+
+The warning review retains all 322 mathematical uncertainties with three or four supplied alternatives, including empty alternatives and nested cancellations. It repaired two mistaken splits of a mathematical restriction bar in the two language versions of 72/033. Its ledger binds every disposition to the exact current source bytes.
+
+## Contents of this output directory
+
+| Path | Purpose |
+| --- | --- |
+| `books/` | Current accepted publications and build candidates, with LaTeX masters, logs, style files and build records. Only the forms marked Accepted above have completed their gates. |
+| `pages/fr/`, `pages/en/` | Every final requested page transcription and translation. These are the prepared source files for an ordinary rebuild. |
+| `CHANGES_EN.tsv` | English synchronization, supplied missing files, and inherited whitespace alignment. |
+| `FIXES.tsv` | Consolidated normalization and markup/layout repair journal. |
+| `SUPPORT_FIXES.tsv` | Changes to the shared rendering support. |
+| `STANDARD_TESTS.tsv` | Before/after results for each cote, language, and form. |
+| `PAGES_IN_BOOK.tsv` | `page`, `form`, `present` records generated from built-book audits as they become available. Completion requires all 7,272 expected rows. |
+| `PAGES_IN_BOOK_EVIDENCE.tsv` | Unique master-section counts, PDF page locations, and bound PDF/audit hashes supporting inclusion. |
+| `TYPESETTING.md` | Per-PDF overflow, missing-character, fill, scale, and viewed-page evidence before and after repair. |
+| `READING_FLAGS.tsv` | Suspected transcription or mathematical issues left unchanged for a later scan-reading task. |
+| `OPEN_DECISIONS.md` | Cases requiring an explicit production or provenance decision, with the adopted treatment and reason. |
+| `CHECK_EVENTS.tsv` | The requested statement-check ledger. This run records `none`: production and translation maintenance do not certify mathematical assertions or scan readings. |
+| `FEEDBACK.md` | What supported this run and what additional source records or tooling would have helped. |
+| `records/` | Derived catalogue, source verification, effective provenance/credits, word-sign decisions, runtime dependencies, and checkpoint/telegram records. |
+| `evidence/`, `baseline/`, `quality/` | Bound tests, retained failed/intermediate diagnostics, frozen baselines, PDF audits, rendered review pages, and observations. |
+| `scripts/` | Build and audit adapters, exact repair replay, source verification, diagnostic probes, and checkpoint tooling. |
+| `PART_A*.tsv`, `PART_A.md` | Immutable evidence for the completed translation-maintenance stage. |
+| `LINT_REVIEW.tsv`, `LINT_REVIEW.md` | Explicit dispositions for every reviewed remaining lint warning. |
+
+Specialist diagnostic ledgers, such as `FIXES_PUBLICATION_EN_AGENT.tsv` and `PUBLICATION_EN_AGENT_PROBES.tsv`, remain as detailed evidence in addition to the consolidated records. Packaging writes the final inventory of exact file counts and hashes; dynamic repair counts are read from `records/LEDGER_COUNTS.json` after the last consolidation.
+
+## Validation and its limits
+
+The complete-cote after-standard gate covers 92 certificates: 23 cotes in both languages and both forms. It requires zero compilation errors, zero missing characters, exact scan order, and all 1,818 source pages reached in each language/form. The latest source-bound summary is `evidence/standard_after/CURRENT_CERTIFICATE_SUMMARY.json`; its currentness claim applies to its recorded page/support hashes. Changed cotes require refreshed certificates before publication acceptance.
+
+5 raw-standard boxes above 2 pt remain in the latest article-format tests: 161-6/002 French full; 78/022 English full; 79/091 English full; 84/043 English full; 84/043 French full. Their individual publication-layout proofs are linked in `RAW_STANDARD_OVERFLOW_DISPOSITIONS.tsv`. These raw cote warnings and local proofs are distinct from complete-publication acceptance: every final PDF must itself have zero boxes above 2 pt.
+
+For final acceptance, every form must have all 1,818 unique source identities, the correct map order, zero boxes above 2 pt, zero missing characters, no local scale below 70%, complete intended mark links, no clipped physical ink, and a completed visual-review record. The review set includes every page with a logged overflow, ten consecutive pages from each chapter, and the low-fill pages with their neighbors. Rendering produces review material; authored observations record what was actually inspected.
+
+Current bound publication measurements follow. A candidate row does not imply acceptance; the ordered acceptance ledger is `records/FORM_ACCEPTANCE.json`.
+
+| Form | Included source pages | Boxes >2pt | Missing characters | Minimum local scale | Low-fill pages and share | Direct observations for this PDF | Earlier inspections reused by exact PNG hash | Status |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| IV_FR_lecture | 1818 | 0 | 0 | 71.528% | 4/968 (0.413%) | 0 | 0 | Not accepted |
+| IV_FR_complet | 1818 | 0 | 0 | 70.321% | 4/1055 (0.379%) | 2 | 208 | Not accepted |
+| IV_EN_reading | 1818 | 0 | 0 | 71.527% | 3/976 (0.307%) | 166 | 0 | Not accepted |
+
+Only audits matching the current PDF SHA-256 contribute measurements. The observation counts concern the reviewed sample, not every printed page. Low fill means the lowest body ink ends above 60% of physical page height, excluding running headers, folios and scan-reference margins; all physical pages remain in the denominator.
+
+The before/after figures, complete lists of inspected pages, specific retained low-fill reasons and all rejected-candidate findings are in `TYPESETTING.md`. Exactly identical rebuilt PNGs may retain an earlier actual observation only through the explicit hash binding in `review/*/after/IDENTICAL_IMAGE_BINDINGS_*.json`; its original reviewer, finding, image and inspection time remain recorded. This is reuse of an earlier inspection, not a new direct view. Changed images and previously defective pages receive new actual inspections.
+
+## Rebuild from the prepared source
+
+Restore the attached `READERS_IV_part01.zip` package, then place the final `out/` overlay in that package directory. The supplied `edition/` tools, map, terminology, and `tools/check_readers.py` remain in the original attachment. They are intentionally reused from that attachment rather than duplicated as unrelated source copies in the result.
+
+Use Python with the recorded PDF/image dependencies and a working LuaLaTeX installation. `records/TEX_RUNTIME.json` and `records/TEX_DEPENDENCIES.tsv` document the execution environment and any isolated dependency repairs. A complete suitable TeX Live installation can provide these dependencies directly. The optional `out/scripts/install_runtime.py` accepts named TeX packages; `out/scripts/bootstrap_runtime.py` builds the isolated format/font map when that host repair is needed. Runtime distribution archives are not part of the deliverable.
+
+From the package root, the ordinary rebuild uses the prepared `out/pages/` and `out/support/`:
+
+```bash
+python out/scripts/build_readers.py --catalog-only
+python out/scripts/standard_readers.py run --phase after --support out/support --jobs 2 --timeout 600
+python out/scripts/build_readers.py --form FR_lecture --passes 2
+python out/scripts/audit_readers.py audit out/books/IV_FR_lecture.pdf --phase after --fail
+```
+
+The audit command produces a bound audit at `out/quality/after/IV_FR_lecture.json`. Render its required review pages with:
+
+```bash
+python out/scripts/render_publication.py IV_FR_lecture
+```
+
+Open the required images and author an `observations.json` array containing one object per actually inspected planned page, with keys `page`, `status`, `finding`, and `inspected_image`. The finding must describe the actual inspection; the image path must identify the PNG or contact sheet viewed. Append those observations to a separate reviewer ledger, then merge and accept the form:
+
+```bash
+python out/scripts/record_review.py --plan out/review/IV_FR_lecture/after/IV_FR_lecture_review_plan.tsv --output out/review/VISUAL_OBSERVATIONS_REBUILD.tsv --reviewer rebuild < observations.json
+python out/scripts/merge_reviews.py
+python out/scripts/report_typesetting.py
+python out/scripts/accept_form.py IV_FR_lecture
+```
+
+If a defect is found, repair and rebuild that form, refresh its audit and required image review, and obtain acceptance before proceeding. An old observation cannot be reused merely because the printed page number is unchanged. The frozen original complete baseline remains under `out/baseline/`; preserve its before audit and review evidence during an ordinary rebuild. Then use the same build/audit/review sequence for `FR_complet`, `EN_reading`, and `EN_full`, in that order. Their master/PDF stems are respectively `IV_FR_complet`, `IV_EN_reading`, and `IV_EN_full`. The builder checks its compile-input manifest for a stable, reference-settled result; a first-use runtime discovery rerun is recorded when needed.
+
+After all four forms have current successful acceptance records, regenerate the inclusion table and execute the supplied finish check:
+
+```bash
+python out/scripts/audit_readers.py inclusion
+python out/scripts/merge_reviews.py
+python out/scripts/report_typesetting.py
+python out/scripts/write_readme.py --final
+python out/scripts/verify_deliverables.py --report out/records/FINAL_REVIEW_CHECK.json
+python tools/check_readers.py out
+python out/scripts/package_readers.py --plan
+python out/scripts/package_readers.py --build
+```
+
+The required final result is the literal output `complete`, together with the stronger bound publication and visual checks documented above. Historical Part A and normalization scripts reconstruct earlier processing stages; an ordinary rebuild of the delivered sources starts from the prepared page tree so those earlier stages do not overwrite final layout work.
+
+## Attribution, decisions, and communication
+
+This run's maintenance and composition actor is GPT-6 Astra Pro (ChatGPT); the reasoning-effort setting is not exposed. Earlier page-level bases and identifiable contributors come from the supplied records. The reduced Book IV transport lacks complete page-level attribution for inherited English translations, so unspecified inherited translators remain explicitly unspecified. An `original_english` coverage status is not evidence that Grothendieck composed that page in English.
+
+The exact rights notice and effective credit roster are carried by the book builder and its records. Suspected readings remain flags for a later scan-based decision. No mathematical statement was proved or refuted by these production checks.
+
+Last consumed incoming telegram number: 0 (zero means none). Actual folder listings, message numbers and outcomes are recorded in `records/TELEGRAM_CHECKS.jsonl`. Timed cumulative checkpoints saved so far: 4. Their receipts and inventories are in `records/`; previous checkpoint ZIPs are retained separately and are never nested in this archive. The final package contains the cumulative deliverables and work documentation.
+
+## Current consolidated ledger counts
+
+```json
+{
+  "markup_fix_events": 3877,
+  "by_rule": {
+    "N12": 1448,
+    "N15": 1468,
+    "N14": 28,
+    "N10": 4,
+    "MATH_MODE": 14,
+    "COMPACTED_COMMENT": 4,
+    "MATH_MODE_IN_TEXT": 2,
+    "TIKZCD_LABEL_MATH": 12,
+    "DUPLICATE_LEFT": 2,
+    "PROTECT_RESTRICTION_BAR": 2,
+    "IV-Q01": 2,
+    "IV-Q02": 2,
+    "IV-Q03": 2,
+    "IV-Q04": 2,
+    "IV-Q05": 2,
+    "IV-Q06": 2,
+    "IV-Q07": 2,
+    "IV-Q08": 2,
+    "IV-Q09": 2,
+    "IV-M01": 2,
+    "IV-M02": 2,
+    "IV-M03": 2,
+    "IV-M04": 2,
+    "IV-M05": 2,
+    "IV-M06": 2,
+    "IV-M07": 2,
+    "IV-M08": 2,
+    "IV-M09": 2,
+    "IV-M10": 1,
+    "IV-M11": 2,
+    "IV-M12": 10,
+    "IV-M13": 12,
+    "IV-M14": 2,
+    "IV-L01": 12,
+    "IV-L03": 2,
+    "IV-L04": 2,
+    "IV-L05": 2,
+    "IV-L06": 2,
+    "IV-L78-130": 4,
+    "IV-P01": 4,
+    "IV-P02": 4,
+    "IV-L83-203": 2,
+    "IV-L83-203A": 2,
+    "IV-L78-130B": 2,
+    "IV-P03": 1,
+    "IV-P04": 2,
+    "IV-P05": 12,
+    "IV-P05R": 2,
+    "IV-P06": 2,
+    "IV-P03A": 1,
+    "IV-P07": 2,
+    "IV-P08": 2,
+    "IV-P09": 1,
+    "IV-P10": 2,
+    "IV-P11": 4,
+    "IV-PB84-002A": 2,
+    "IV-PB84-002B": 2,
+    "IV-PB84-002C": 2,
+    "IV-PB119-155": 2,
+    "IV-PB119-157": 2,
+    "IV-PB79-105": 2,
+    "IV-PB79-162": 2,
+    "IV-PB83-070": 2,
+    "IV-PB83-078": 2,
+    "IV-PB83-156": 2,
+    "IV-PB84-072": 2,
+    "IV-PB84-072B": 2,
+    "IV-P11R": 2,
+    "IV-P12": 2,
+    "IV-V004-83-136": 2,
+    "IV-V004-85-073": 2,
+    "IV-PQ01": 4,
+    "IV-PQ02": 2,
+    "WORD_SIGN": 471,
+    "IV-BND01": 2,
+    "IV-BND02": 12,
+    "IV-BND03": 2,
+    "PUB_REFLOW_EQUIVALENCE_ROW": 2,
+    "PUB_REDUCE_DIAGRAM_GAPS": 4,
+    "PUB_REFLOW_MARGINAL_MATH": 8,
+    "PUB_STACK_BOXED_IDENTITY": 2,
+    "PUB_BREAK_LONG_SYSTEM_ROW": 2,
+    "PUB_STACK_EDITED_INDEX_RANGES": 2,
+    "PUB_WRAP_TABLE_DESCRIPTION": 18,
+    "PUB_WRAP_SYSTEM_EXPLANATION": 2,
+    "PUB_STACK_INDEX_RANGE": 2,
+    "PUB_BREAK_COORDINATE_TUPLE": 2,
+    "PUB_STACK_DERIVATION_LABEL": 2,
+    "PUB_BREAK_EDITED_COORDINATE_EXPRESSION": 2,
+    "PUB_STACK_COORDINATE_MAP_LABEL": 2,
+    "IV-ENR-74-090": 2,
+    "IV-ENR-74-091": 10,
+    "IV-ENR-83-201": 8,
+    "IV-ENRADD-69-082": 18,
+    "IV-ENRADD-74-078": 2,
+    "IV-FAN69-085": 36,
+    "IV-FULL-SCALE-78-110": 2,
+    "IV-L69-007": 2,
+    "IV-L69-014": 6,
+    "IV-L70-075": 6,
+    "IV-L86-016": 4,
+    "IV-LABEL-73-019": 10,
+    "IV-LABEL-86-007": 10,
+    "IV-LABEL-161-6-018": 2,
+    "PREFLIGHT_INDIVIDUAL_DISPLAY_FIT": 14,
+    "PREFLIGHT_EQUIVALENCE_NODE_REFLOW": 2,
+    "PREFLIGHT_CASE_TABLE_REFLOW": 12,
+    "PREFLIGHT_INDIVIDUAL_ARRAY_FIT": 2,
+    "IV-R45-066": 2,
+    "IV-R74-044": 6,
+    "IV-R74-090": 8,
+    "IV-R74-090EN": 3,
+    "IV-S74-121A": 2,
+    "IV-S74-121B": 2,
+    "IV-VIS-EN-01": 4,
+    "IV-VIS-EN-02": 2,
+    "IV-VIS-EN-03": 2,
+    "IV-S01": 1,
+    "IV-S02": 1,
+    "IV-S03": 1,
+    "IV-S04": 1,
+    "IV-L02": 1,
+    "IV-S05": 1,
+    "IV-S06": 1
+  },
+  "reading_flags": 2,
+  "english_change_rows": 99
+}
+```
+
+
+## Independently recovered scan inputs
+
+All 1,818 expected scan JPEGs are now present with matching MANIFEST byte lengths and SHA256 values. The 1,095 files unavailable at intake were recovered from official Montpellier PDF image streams through a transformation first reproduced byte-for-byte against four supplied calibration files. Each recovered target passed its own manifest gate before installation; no existing image was overwritten. Complete source URLs, hashes, transformation, per-target checks and the final independent inventory are in `continuation/input_recovery/RECOVERY_COMPLETE.md` and `FINAL_RECOVERY_VERIFICATION.json`. The recovery displayed no manuscript image and made no reading decision. Historical missing-input counts describe intake; the current inventory is complete.

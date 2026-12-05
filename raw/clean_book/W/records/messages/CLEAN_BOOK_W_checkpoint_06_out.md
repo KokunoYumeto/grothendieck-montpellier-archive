@@ -1,0 +1,2184 @@
+# CLEAN_BOOK_W_checkpoint_06 outgoing message
+
+No incoming numbered message has been received; the authorized TELEGRAMS listing has not contained a CLEAN_BOOK_W folder. See TELEGRAMS.tsv for the timed checks.
+
+This checkpoint records 2543/5343 decisions, 1043 paired French–English line changes and 344 full-page rereads. Work continues. The missing attachment's 774 scans were recovered exactly, with all3516 manifest entries matching; no source-access request remains.
+
+The error and test inventory since the previous checkpoint is in the following per-item ledger appendix. Each item gives the source location, observed text, proposed reading or disposition, and the actual check. DECISIONS.tsv and CHECK_EVENTS.tsv carry the statement ids and detailed proof or image evidence; the flags below preserve concerns that are still open rather than presenting them as proved errors.
+
+Useful additional material: the original, untruncated claim reports named in TODO.tsv would settle the scope of several cut-off mathematical allegations; the pending ids and actual source locations appear below. Higher-contrast witnesses of the exact overwritten/canceled marks in REMAINING.tsv could move the ink-open items. No request suspends the work.
+
+## Per-item findings and tests
+
+- **1 / 1_scan075.tex / line 33** — A\prime(r)=\sum\frac{r}{1+r\rho_i(u)}
+  Reading/disposition: \sum\frac{\rho_i(u)}{1+r\rho_i(u)} is the derivative; written numerator r remains. Check: W-000001/W-000005/W-000739: transcription matches the numerator ink. The derivative of log(1+2r) at r=0 is2, whereas r/(1+2r) is0. This verifies the slip without altering it. Certainty: sure; classification: his slip.
+
+- **1 / 1_scan071.tex / line 71** — \vert\det(1+u)\vert\leq\det(1+\vert u\vert)
+  Reading/disposition: \leq (already current). Check: W-000003/W-000004: current transcription agrees with the angled relation in the crop. Prior S71 report quoted equality; that quote is contradicted by this scan. The stated u=-1 example gives0<=2 for the actual expression. Certainty: sure; classification: earlier report misreading; current transcription correct.
+
+- **1 / 1_scan092.tex / line 136** — les deux mb. de (35)
+  Reading/disposition: Intended reference (40); written (35) retained. Check: W-000006: crop plainly shows35; the inserted proof cue names40 and the two absolute determinants are the sides of the immediately preceding equality40. Certainty: sure; classification: his slip.
+
+- **1 / 1_scan147.tex / line 22-23,30** — \unsure{\geq|>} at upper-range cutoffs
+  Reading/disposition: Strict upper cutoff gives a disjoint boundary split; actual sign remains open. Check: W-000009/W-000010: at the boundary the two non-strict branches count the same rho^p twice. Closeups show thick merged lower ink, so the proposed manuscript error is not established. Certainty: possible; classification: reading question; authorial slip unestablished.
+
+- **1 / 1_scan001.tex / line 0** — No Book W transcription; pointer outside supplied page inventory
+  Reading/disposition: No text at the alleged locus. Check: W-000011: Pointer is an institutional cover; cotes5+6 quotation is misallocated. Certainty: sure; classification: source pointer error; no authorial error established.
+
+- **1 / 1_scan001.tex / line 0** — No Book W transcription; pointer outside supplied page inventory
+  Reading/disposition: No text at the alleged locus. Check: W-000012: Repeated misallocation of absent localization sentence. Certainty: sure; classification: source pointer error; no authorial error established.
+
+- **1 / 1_scan002.tex / line 0** — No Book W transcription; pointer outside supplied page inventory
+  Reading/disposition: No text at the alleged locus. Check: W-000013: Pointer is a blank leaf; quoted ledger formula absent. Certainty: sure; classification: source pointer error; no authorial error established.
+
+- **1 / 1_scan012.tex / line 0** — ClaimW-000017 relocated to133/012: s in U(A_0)
+  Reading/disposition: Literal printed subscript0 retained. Check: A=B=M_2(Q), A_0=diagonal matrices, A_1=offdiagonal matrices, S=[[0,1],[1,0]], f=id, g(X)=SXS. The article133/11 explicitly uses Z/2 grading. g preserves it and g(E11)=E22. Every even unit diag(a,d) fixes E22 under conjugation, giving s^-1g(E11)s=E22 while f(E11)=E11. M_2(Q) is central simple; the exact idempotent calculation refutes the printed even-conjugator assertion for this example. Retain the printed0. Certainty: sure; classification: printed authorial slip at relocated source; no1/012 edit.
+
+- **1 / 1_scan019.tex / line 0** — ClaimW-000027 actual138/023: S_2 belowS_0
+  Reading/disposition: LiteralS_2; exact inverse-image calculation givesS_infty. Check: The written inversion z↦1/z extends on P1 as[x:y]↦[y:x]. It sends0=[0:1] to[1:0]=infty. The definition19 hasS0={0},S_infty={infty}; therefore the exact image ofS0 isS_infty. Retain the literalS2 as a source slip. Certainty: sure; classification: authorial subscript slip at relocated source; no1/019 edit.
+
+- **1 / 1_scan001.tex / line 0** — W-000011/W-000012: il est inoffensif de se localiser sur S
+  Reading/disposition: retain the literal source reading. Check: The sentence belongs to6/12 section1.13;1/1 is the IMAG cover. The claim is explicitly an unpursued implication and its supplied text is truncated. Reading verified, no authorial error established. Certainty: sure; classification: report location or scope.
+
+- **1 / 1_scan014.tex / line 0** — W-000020: f) (Condition intégrale) La réciproque est vraie
+  Reading/disposition: retain the literal source reading. Check: Actual39/16–17 inspected. The nominal1/14 page has Weyl-function examples. The report quotes a condition and a heuristic discussion without furnishing a mathematical refutation. Certainty: sure; classification: report location or scope.
+
+- **1 / 1_scan018.tex / line 0** — W-000025: \mathcal O(1)
+  Reading/disposition: retain the literal source reading. Check: Actual146/18 inspected at3.7x. The report truncates the asserted sixth-power observation; the exact μ6 character calculation shows that sixth-power triviality and order6 occur together. No alteration to the literal O(1) is justified. Certainty: sure; classification: report location or scope.
+
+- **1 / 1_scan022.tex / line 0** — W-000028: run-level absence of cues
+  Reading/disposition: retain the literal source reading. Check: The supplied note does not identify a manuscript assertion to amend;1/22 and159/22 were viewed and no text was changed. This does not claim an exhaustive absence check across cote159. Certainty: sure; classification: report location or scope.
+
+- **1 / 1_scan023.tex / line 0** — W-000033: il reste à vérifier (52)
+  Reading/disposition: retain the literal source reading. Check: Actual82/17 inspected; the literal number52 and the inserted range53–56 are retained. The report provides no complete falsity claim. Certainty: sure; classification: report location or scope.
+
+- **93 / 93_scan029.tex / line 0** — W-000112: extension orbit claim
+  Reading/disposition: Claim identifies cote161-5 scan029. Check: Transcription of the inspected leaf describes orientations and has no cited extension passage. The evidence records a different cote; no authorial slip established. Certainty: sure; classification: claim-location error.
+
+- **93 / 93_scan032.tex / line 0** — W-000113: outside-disk cosine bound
+  Reading/disposition: No such passage on this page. Check: Inspected upright typescript page6; it contains convex norm estimates and finitely additive measures. Cosine bound absent. Certainty: sure; classification: claim-location error.
+
+- **93 / 93_scan032.tex / line 0** — W-000114: ## Slips
+  Reading/disposition: Concrete report retained under W-000115. Check: The evidence supplies a run section heading rather than a manuscript expression; this heading makes no separately checkable mathematical claim. Certainty: sure; classification: metadata heading.
+
+- **93 / 93_scan032.tex / line 0** — W-000115: +3(df)^2
+  Reading/disposition: No such expression on scan032. Check: The reported G(t,exp f) formula and overwritten coefficients are absent from this typed leaf; report itself says36. Certainty: sure; classification: claim-location error.
+
+- **93 / 93_scan032.tex / line 5** — \|\theta(y)=\sum\alpha_it_i(y)\|<\varepsilon/(M+1)
+  Reading/disposition: \|\theta(y)-\sum\alpha_it_i(y)\|<\varepsilon/(M+1). Check: W-000874: two printed bars are clear on the crop; the preceding convex-hull approximation and next estimate concern the vector difference. Preserve the source equals sign. Certainty: sure; classification: source typing slip.
+
+- **93 / 93_scan029.tex / line 11** — \delta_{\mathrm V}(\omega)
+  Reading/disposition: \delta_{\mathrm V}(\omega). Check: W-000872: literal V confirmed. The displayed sheaf morphism on boundary V restricts to boundary U; this local-section interpretation accounts for the domain. The proposed U correction is not imposed. Certainty: possible; classification: source notation; no slip established.
+
+- **138 / 138_scan002.tex / line 0** — Claim: K138-01, ## Slips
+  Reading/disposition: No proposition supplied. Check: W-000116 contains only a metadata heading. Source138/2 has a Structural Topology bulletin prospectus; no erroneous proposition can be attributed from that heading. Certainty: sure; classification: claim metadata without an assertion.
+
+- **138 / 138_scan002.tex / line 25-55** — Two TikZ figure reconstructions
+  Reading/disposition: Two source halftone photographs. Check: Full-page view shows photographed interlocked polygonal frames above and an irregular polyhedral aggregate below. Existing TikZ strokes and repeated polygon grid do not reproduce the photographed arrangements; figure fidelity remains a build task. Certainty: sure; classification: edition figure fidelity.
+
+- **57 / 57_scan095.tex / line 4** — normal coordinates of Im(w) tending to -\infty; line8 Im(w) to \infty
+  Reading/disposition: Keep both printed limits. Check: W-000117: each sign matches the actual typescript. A verdict on compatibility requires the map between the earlier normal coordinates and Im(w), absent on this leaf; no sign repair is justified here. Certainty: possible; classification: source coordinate convention requires wider context.
+
+- **57 / 57_scan095.tex / line 10** — We shall not try to give a precise form to this statement.
+  Reading/disposition: Same wording. Check: W-000118: quotation confirmed on the source. It states the limitation itself; no mathematical error is identified by the report. Certainty: sure; classification: explicit source qualification.
+
+- **93 / 93_scan029.tex / line 0** — W-000112 nominal pointer93/29
+  Reading/disposition: Source161-5/29 has revised espace homogène. Check: Explicit cited source was viewed. The transitive-orbit statement is preceded by an injectivity question; the source itself revises its stronger phrase. The stabilizer computation a alpha(gamma) a^-1=alpha(gamma) gives A^Gamma. No change belongs on unrelated93/29. Certainty: sure; classification: claim location error; authorial revision confirmed.
+
+- **93 / 93_scan032.tex / line 0** — W-000115 nominal pointer93/32; actual93/36 writes +3(df)^2
+  Reading/disposition: Coefficient1 under the displayed normalization. Check: Actual93/36 crop confirms3. Direct substitution into -2g'''/g'+3(g''/g')^2 yields increment(df)^2; f=t supplies a concrete counterexample to coefficient3. Cancellations below do not determine the intended final revision. No change made to unrelated93/32. Certainty: sure; classification: claim location error; source coefficient slip verified.
+
+- **57 / 57_scan255.tex / line 0** — W-000119: one should be able to determine whether or not
+  Reading/disposition: Actual source57/231 research question. Check: The phrase is absent from the cancelled Madame letter at255 and present in the English typescript231. Its interrogative whether-or-not formulation does not assert an intrinsic distinction. Certainty: sure; classification: claim location error; explicit research question.
+
+- **57 / 57_scan255.tex / line 0** — W-000120 duplicate note
+  Reading/disposition: See W-000119 at source57/231. Check: The actual leaf and wording were checked together; this note adds no proposition to the question already recorded under W-000119. Certainty: sure; classification: duplicate claim note.
+
+- **57 / 57_scan296.tex / line 0** — W-000121 nominal pointer296; actual132 grading starts at i_1
+  Reading/disposition: Literal grade needs the denominator factor indexed i_0. Check: The photographed132 leaf was read. Its previous denominator has p+1 factors indexed0 throughp; the last degree sum starts at1. Degree of a product is the sum of factor degrees, yielding m-n*sum_{j=0}^p d_{i_j}. The explicit x^-1 test has degree-1 rather than0. The unrelated BookW296 text stays unchanged. Certainty: sure; classification: claim location error; source grading index omission.
+
+- **57 / 57_scan296.tex / line 0** — W-000122 duplicate typed-definitions note
+  Reading/disposition: W-000121 at source57/132. Check: Actual typed warning was found and visually checked. This note duplicates the longer record, including its incorrectly assigned296 pointer. Certainty: sure; classification: duplicate claim note.
+
+- **33 / 33_scan007.tex / line 0** — W-000123: n in Z
+  Reading/disposition: Source34/7 explicitly writes Z. Check: Both the nominal printed root-system leaf and actual34/7 handwriting were viewed. Integer tensor powers need the dual convention; no false calculation is stated on the leaf. The missing convention and unfinished equivariance sentence are recorded rather than completed. Certainty: sure; classification: claim location error; unstated convention and unfinished wording.
+
+- **33 / 33_scan013.tex / line 0** — W-000124 cancellation report
+  Reading/disposition: Reordered sections on33/14,16,18. Check: Read cancelled13 on14, its crossed continuation and new constructible-sheaf13 on16, then live compact-support14 on18. These physical revisions do not state a mathematical retraction. Certainty: sure; classification: claim location error; section reordering.
+
+- **33 / 33_scan013.tex / line 7** — un réseau L_0-prime dans V
+  Reading/disposition: Full span is V-prime. Check: BareV is certain on the scan. The differences epsilon_i-epsilon_{i+1} span ker(sum), dimensionell, while V has dimensionell+1; the source itself next puts the root system inV-prime. Record the ambient-space shorthand without adding a prime. Certainty: likely; classification: source ambient-space wording.
+
+- **33 / 33_scan013.tex / line 19** — (tilde-alpha|alpha_1)=(tilde-alpha|alpha_ell)=1
+  Reading/disposition: At ell=1 the pairing is2. Check: EXTRA-B-0002: both header ell>=1 and terminal1 were read on native crops. For ell=1, tilde-alpha=alpha_1=epsilon_1-epsilon_2, so the dot product equals1+1=2, already the norm stated on the leaf. The source endpoint oversight is retained. Certainty: sure; classification: source endpoint slip.
+
+- **33 / 33_scan015.tex / line 0** — W-000125 Il faut vérifier
+  Reading/disposition: Actual source33/114 following112. Check: Viewed the nominal printed list, source112 construction and114 continuation. The underlined verification request concerns descent/functoriality of the displayed comparison; it is not evidence that the source comparison is false. Certainty: sure; classification: claim location error; explicit verification obligation.
+
+- **33 / 33_scan015.tex / line 0** — W-000126 two applications of projection
+  Reading/disposition: Actual33/116 Kunneth note. Check: Photograph116 contains the boxed comparison, twofold-projection phrase, and revisions of the flat-sheaf assumptions below. The composition also contains the Cartesian base-change comparison, as displayed on the preceding calculation. The report names a compressed argument, not a demonstrated false statement. Certainty: sure; classification: claim location error; compressed proof and revised hypotheses.
+
+- **11 / 11_scan045.tex / line 25** — (p_2\circ\psi)^*
+  Reading/disposition: (p_2\circ\phi)^*. Check: Source psi has open arms; the component is named p_2 composed with phi immediately above and below. Retain the ink; possible author notation slip. Certainty: likely; classification: his slip (notation; ink retained).
+
+- **11 / 11_scan045.tex / line 29** — \underline{o}_{\mathbb{A}_R}
+  Reading/disposition: \underline{o}_{U_R}. Check: The source visibly writes A_R. For f=p_2 composed with phi, f-sharp: O_A_R to f_*O_U_R gives the displayed coordinate pullback on U_R. Retained source wording. Certainty: likely; classification: his slip (notation; ink retained).
+
+- **11 / 11_scan047.tex / line 0** — W-000160 points to 11/47 but cites MPL_134-8_043-087_unzipped.
+  Reading/disposition: Source heading concerns 134-8 opening diagram leaves; no explicit error statement.. Check: 11/47 was read line by line. Actual source PDF 134-8 page43 was inspected and contains handwritten diagrams on computer paper. URL/hash/page/xref retained in work/reviewer_c/actual_sources/PROVENANCE.jsonl. Certainty: sure; classification: our metadata pointer; no author error established.
+
+- **11 / 11_scan045.tex / line 0** — W-000157 nominal pointer 11/45
+  Reading/disposition: Actual-source observations recorded; no author error established.. Check: Both competing page images inspected: 11/45 phi coordinate construction and 16 PDF45 cohomological conditions. No explicit theorem quotation to identify the named claim. Source URL/hash/page/xref in work/reviewer_c/actual_sources/PROVENANCE.jsonl. Certainty: sure; classification: our metadata pointer; no author error established.
+
+- **11 / 11_scan045.tex / line 0** — W-000158 nominal pointer 11/45
+  Reading/disposition: Actual-source observations recorded; no author error established.. Check: Nominal 11/45 has no such margin; actual 11 PDF57 confirms both verifier notes, first OK, and question-mark leader. Source URL/hash/page/xref in work/reviewer_c/actual_sources/PROVENANCE.jsonl. Certainty: sure; classification: our metadata pointer; no author error established.
+
+- **11 / 11_scan045.tex / line 0** — W-000159 nominal pointer 11/45
+  Reading/disposition: Actual-source observations recorded; no author error established.. Check: Truncated duplicate of W-000158; actual 11 PDF57 inspected and annotations confirmed. Source URL/hash/page/xref in work/reviewer_c/actual_sources/PROVENANCE.jsonl. Certainty: sure; classification: our metadata pointer; no author error established.
+
+- **11 / 11_scan052.tex / line 0** — “Slips” is a notes heading; related actual annotation is W-000163.
+  Reading/disposition: Actual scan57 annotations; nominal scan52 transcription matches ink.. Check: INTEGRATED heading and source annotations | The evidence quotes only a heading. W-000163 records the concrete scan57 verifier annotations; scan52 itself has no such marginal note. Original source URL/hash/page/xref recorded in actual_sources/PROVENANCE.jsonl. Certainty: sure; classification: our metadata pointer; no author error established.
+
+- **11 / 11_scan052.tex / line 0** — Truncated duplicate of W-000163, located at actual scan57.
+  Reading/disposition: Actual scan57 annotations; nominal scan52 transcription matches ink.. Check: INTEGRATED paired annotation records | This truncated sentence is repeated more fully in W-000163; both point to the same actual scan57 margins, verified on the recovered PDF image. Original source URL/hash/page/xref recorded in actual_sources/PROVENANCE.jsonl. Certainty: sure; classification: our metadata pointer; no author error established.
+
+- **11 / 11_scan052.tex / line 0** — At actual 11/57: verifier notes, OK, and linked question mark.
+  Reading/disposition: Actual scan57 annotations; nominal scan52 transcription matches ink.. Check: STROKE actual scan57 closeups and nominal scan52 | The leader reaches the coefficient/class expression in the k=s+s-prime case. The marker gives no narrower scope; scan52 contains the affine-neighbourhood proof instead. Original source URL/hash/page/xref recorded in actual_sources/PROVENANCE.jsonl. Certainty: sure; classification: our metadata pointer; no author error established.
+
+- **80 / 80_scan026.tex / line 0** — W-000164 nominal pointer80/26
+  Reading/disposition: Actual source annotations on 80/27 and80/36; no stated error.. Check: Both cited leaves were fetched and visually inspected. Crossed lemma is at PDF27 and cf(9) at PDF36. Source URL/hash/page provenance is in evidence/EXTRA_SOURCE_PAGES.tsv. Nominal26 is German prose. Certainty: sure; classification: our metadata pointer; no author error established.
+
+- **80 / 80_scan026.tex / line 0** — W-000165 nominal pointer80/26
+  Reading/disposition: Actual source annotations on 80/27 and80/36; no stated error.. Check: Both cited leaves were fetched and visually inspected. Crossed lemma is at PDF27 and cf(9) at PDF36. Source URL/hash/page provenance is in evidence/EXTRA_SOURCE_PAGES.tsv. Nominal26 is German prose. Certainty: sure; classification: our metadata pointer; no author error established.
+
+- **80 / 80_scan026.tex / line 7** — Verhältnis mit bis zu ihrem Tod
+  Reading/disposition: Object after mit is unwritten or absent from the available image.. Check: Full line-end crop has no H strokes. The existing conjectural H/illegible token was removed and the incomplete source phrase retained in both languages. Certainty: sure; classification: our unsupported token removed; source gap retained.
+
+- **83 / 83_scan196.tex / line 0** — W-000166: paired L17/L19 witness note classified as author error.
+  Reading/disposition: Distinct revision witnesses; concrete additions verified on the scans.. Check: Compared196,198,204,222. The et poids addition belongs to204; both L19 sheets include the mépris/Siegel passage at different page positions. No author error is stated by this collation note. Certainty: sure; classification: our claim classification; no author error established.
+
+- **83 / 83_scan196.tex / line 0** — W-000167: paired L17/L19 witness note classified as author error.
+  Reading/disposition: Distinct revision witnesses; concrete additions verified on the scans.. Check: Compared196,198,204,222. The et poids addition belongs to204; both L19 sheets include the mépris/Siegel passage at different page positions. No author error is stated by this collation note. Certainty: sure; classification: our claim classification; no author error established.
+
+- **83 / 83_scan196.tex / line 28** — était perdu
+  Reading/disposition: été perdu. Check: Source196 has unmistakable typed était; preceding inserted n-avait calls for the participle. Corresponding222 prints été perdu. Retain the source196 verb. Certainty: likely; classification: his grammatical slip; source retained.
+
+- **83 / 83_scan198.tex / line 0** — W-000168 identifies internal titles and references.
+  Reading/disposition: Editorial description verified on198 and208; no author error named.. Check: The phrase poursuivie dans Récoltes et Semailles is part of198 prose.208 is a numbered note sheet containing bibliographic and internal note references. Preserve those occurrences in their page context. Certainty: sure; classification: our claim classification; no author error established.
+
+- **83 / 83_scan198.tex / line 0** — W-000169 identifies internal titles and references.
+  Reading/disposition: Editorial description verified on198 and208; no author error named.. Check: The phrase poursuivie dans Récoltes et Semailles is part of198 prose.208 is a numbered note sheet containing bibliographic and internal note references. Preserve those occurrences in their page context. Certainty: sure; classification: our claim classification; no author error established.
+
+- **83 / 83_scan198.tex / line 33** — l'enquêté
+  Reading/disposition: l'enquête. Check: Final acute visible in the enlarged source. The prose discusses reflection and an inquiry pursued in the work; feminine poursuivie supports enquête. Source accent retained. Certainty: likely; classification: his typographic slip; source retained.
+
+- **83 / 83_scan198.tex / line 36** — asses stupéfiant
+  Reading/disposition: assez stupéfiant. Check: The source types final s, confirmed against its other s letters. The intensifier is likely assez. Existing English also carries literal asses; no French source change made. Certainty: likely; classification: his typographic slip; source retained.
+
+- **83 / 83_scan208.tex / line 0** — W-000170: circulation of resignation letter
+  Reading/disposition: Account verified on208; no faulty author reading specified.. Check: The footnote names the relative date, two subsequent requests, eighteen coeditors and explicit1984–85 references. They remain attached to this account. Certainty: sure; classification: our claim classification; no author error established.
+
+- **83 / 83_scan208.tex / line 0** — W-000172: circulation of resignation letter
+  Reading/disposition: Account verified on208; no faulty author reading specified.. Check: The footnote names the relative date, two subsequent requests, eighteen coeditors and explicit1984–85 references. They remain attached to this account. Certainty: sure; classification: our claim classification; no author error established.
+
+- **83 / 83_scan208.tex / line 0** — W-000171: λ-extension, invariant presentation, integral cube-image topics
+  Reading/disposition: Unlocated mathematical source; absent from nominal208.. Check: The row supplies no quoted proposition or exact source scan beyond the83_178-222 bundle. The inspected nominal page is the numbered footnote sheet; no theorem verdict is recorded. Certainty: sure; classification: our pointer and claim metadata; exact mathematical source unresolved.
+
+- **83 / 83_scan208.tex / line 0** — W-000173: λ-extension, invariant presentation, integral cube-image topics
+  Reading/disposition: Unlocated mathematical source; absent from nominal208.. Check: The row supplies no quoted proposition or exact source scan beyond the83_178-222 bundle. The inspected nominal page is the numbered footnote sheet; no theorem verdict is recorded. Certainty: sure; classification: our pointer and claim metadata; exact mathematical source unresolved.
+
+- **1 / 1_scan014.tex / line 0** — W-000021: Δ est elliptique and6.2
+  Reading/disposition: Editorial E and5.3 are supported by the explicitly matching local referents.. Check: Actual93/14 was viewed with reviewer A’s crops; the local model on93/13 is5.3. Literal symbols retained; the nominated1/14 is an operator-algebra page. Certainty: sure; classification: literal source with editorial concern.
+
+- **1 / 1_scan024.tex / line 0** — W-000034: Δ est elliptique and6.2
+  Reading/disposition: retain the literal source reading. Check: Duplicate source-location claim for93/14; actual1/24 concerns spectral measures. Same literal readings and local cross-references as W21. Certainty: sure; classification: literal source with editorial concern.
+
+- **1 / 1_scan023.tex / line 0** — W-000029/W-000031: overwritten V/W in R_i,Q_i subset expressions
+  Reading/disposition: \unsure{V|W}. Check: Actual142/111 inspected at2.5x/2.4x. Ink is overtraced and does not settle both letters. The explicit quotient and Γ expression have clear V. Certainty: possible; classification: open overwritten letter.
+
+- **1 / 1_scan023.tex / line 0** — W-000030/W-000032: -P_{ω²i}^{ω,ζ}
+  Reading/disposition: retain the literal source reading. Check: Actual142/113 inspected. A concrete vector realization gives the scalar ζ. The source’s point/lift normalization is not fully fixed by the supplied truncated report, so its written minus remains unchanged. Certainty: sure; classification: literal source with mathematical question.
+
+- **1 / 1_scan026.tex / line 0** — W-000035: eventual component bijections
+  Reading/disposition: retain the literal source reading. Check: Actual133/26 was viewed; inverse and pullback formulas verify the listed closures. The supplied note names no false statement. Certainty: sure; classification: report location or scope.
+
+- **1 / 1_scan027.tex / line 0** — W-000036/W-000037: vérifiés; faux; à vérifier; faux
+  Reading/disposition: retain the literal source reading. Check: Actual6/27 has the quoted typed assertion and the later annotations; both stages are preserved, with no theorem status invented from the truncated report. Certainty: sure; classification: author annotation status.
+
+- **134-4 / 134-4_scan084.tex / line 14** — W-000079 cites only ## Slips
+  Reading/disposition: No specified error; cancelled age suffix remains open under W-004952. Check: The page was inspected. The claim contains no quotation or proposition; its header cannot substantiate an attribution of a mathematical error. The footnote deletion is recorded separately. Certainty: sure; classification: claim contains no localized statement.
+
+- **134-4 / 134-4_scan084.tex / line 10** — est apparu en moi cette intuition soudaine
+  Reading/disposition: est apparue en moi cette intuition soudaine. Check: The typescript has apparu without final e; the postposed subject cette intuition soudaine is feminine singular. Keep the printed form. Certainty: sure; classification: his grammatical slip; transcription matches scan.
+
+- **134-4 / 134-4_scan084.tex / line 14** — qui m'avait beaucoup frappée
+  Reading/disposition: qui m'avait beaucoup frappé. Check: The typed participle ends in e. In this first-person passage by Grothendieck, the preceding direct-object pronoun m' refers to the author; the supplied ending remains transcribed. Certainty: likely; classification: his grammatical slip; transcription matches scan.
+
+- **84 / 84_scan151.tex / line 45** — n°39
+  Reading/disposition: n°39. Check: W-000082: transcription matches the clear scan. The claim reports36 elsewhere, but supplies no exact second source location; this page establishes39 and no authorial error here. Certainty: sure; classification: reported variant; present transcription correct.
+
+- **84 / 84_scan151.tex / line 45** — n°39
+  Reading/disposition: n°39. Check: W-000083: transcription matches the clear scan. The claim reports36 elsewhere, but supplies no exact second source location; this page establishes39 and no authorial error here. Certainty: sure; classification: reported variant; present transcription correct.
+
+- **84 / 84_scan007.tex / line 0** — Claim points to scan007; no incidence table there
+  Reading/disposition: Source scan004: B_2\subset A_1\prime,B_1\prime,B_0\prime; table supports A_2\prime,B_2\prime,B_0\prime. Check: W-000080: public scan004 inspected at native resolution. Two lower single-stem indices contradict the explicit upper monomial table. BookW scan007 contains prose and has no corresponding transcription to amend. Finite computation in parity84.py/json. Certainty: sure; classification: wrong page pointer; source shows authorial subscript slips.
+
+- **84 / 84_scan007.tex / line 0** — Claim points to scan007; no incidence table there
+  Reading/disposition: Source scan004: B_2\subset A_1\prime,B_1\prime,B_0\prime; table supports A_2\prime,B_2\prime,B_0\prime. Check: W-000081: public scan004 inspected at native resolution. Two lower single-stem indices contradict the explicit upper monomial table. BookW scan007 contains prose and has no corresponding transcription to amend. Finite computation in parity84.py/json. Certainty: sure; classification: wrong page pointer; source shows authorial subscript slips.
+
+- **84 / 84_scan163.tex / line 26** — quasiment universelle
+  Reading/disposition: literal generalizing phrase. Check: W-000084: The phrase is readable. This scan records an assertion; it supplies no independent evidence establishing its scope. Certainty: sure; classification: claim scope; preserved wording.
+
+- **84 / 84_scan163.tex / line 6** — elle a même quasiment disparue
+  Reading/disposition: elle a même quasiment disparu. Check: Typed final e is visible; the intransitive verb with avoir conventionally has disparu. Preserve the typed witness. Certainty: sure; classification: authorial grammatical slip; preserved.
+
+- **84 / 84_scan163.tex / line 19** — où à disparu
+  Reading/disposition: où a disparu. Check: The printed a carries a grave accent although it functions here as the auxiliary. Preserve the typed witness. Certainty: sure; classification: authorial grammatical slip; preserved.
+
+- **84 / 84_scan163.tex / line 32** — et de d’extraordinaire dispersion
+  Reading/disposition: et de l’extraordinaire dispersion. Check: The second initial has a closed bowl and stem: literal d, repeated after de; crop 84-163-extra32.jpg. Preserve the typed witness. Certainty: sure; classification: authorial grammatical slip; preserved.
+
+- **84 / 84_scan163.tex / line 35** — de d’écho
+  Reading/disposition: de l’écho. Check: The initial of écho is visibly preceded by d apostrophe, producing de d’écho; crop 84-163-extra35.jpg. Preserve the typed witness. Certainty: sure; classification: authorial grammatical slip; preserved.
+
+- **84 / 84_scan169.tex / line 7** — Il me semble
+  Reading/disposition: Il semblerait is actually on84/125. Check: W-000085: nominal pointer169 is a later passage; the quoted earlier qualification and childhood mechanisms are directly visible on125. No text from125 was changed. Certainty: sure; classification: wrong pointer; actual scan inspected.
+
+- **84 / 84_scan193.tex / line 33** — le nom m’échappe à présent
+  Reading/disposition: preserve unnamed author. Check: W-000086: the source names neither the French orientalist nor a title here; the reading is explicit. Certainty: sure; classification: attribution unresolved; no conjectural identity.
+
+- **84 / 84_scan193.tex / line 7** — mon appréhension ... était resté ... superficielle
+  Reading/disposition: était restée. Check: A final e is absent from the printed resté although appréhension is feminine; preserve the literal spelling. Certainty: sure; classification: authorial grammatical slip; preserved.
+
+- **84 / 84_scan193.tex / line 37** — antagonime
+  Reading/disposition: antagonisme. Check: The typed noun lacks s after ni, while the next paragraph prints antagonisme; preserve this witness. Certainty: sure; classification: authorial spelling slip; preserved.
+
+- **91 / 91_scan085.tex / line 0** — ## Slips
+  Reading/disposition: No proposition in imported claim. Check: W-000087: generic heading-only record superseded after source inspection; no mathematical falsehood inferred. Certainty: sure; classification: claim lacks a proposition.
+
+- **91 / 91_scan143.tex / line 0** — ## Slips
+  Reading/disposition: No proposition in imported claim. Check: W-000090: generic heading-only record superseded after source inspection; no mathematical falsehood inferred. Certainty: sure; classification: claim lacks a proposition.
+
+- **91 / 91_scan127.tex / line 5** — montrer que; source116 cancellation
+  Reading/disposition: documentary observations confirmed. Check: W88/89:127 fully read and no à vérifier/admis there. Source116 cancellation is direct ink evidence, but faint deleted words were not fully transcribed; no blanket absence claim over116 is certified. Certainty: sure; classification: cancellation and exercise status; qualification.
+
+- **98 / 98_scan004.tex / line 0** — W-000091 pointer4
+  Reading/disposition: actual source98/6 printed35: trace sur f(B). Check: The quoted criterion is absent from nominal4. Actual6 contains literal B at the trace base; the proof requires f(A)∩f(D). Scan6 is outside this owned group and its corpus text is unchanged. Certainty: sure; classification: wrong pointer with relocated literal trace-base typo.
+
+- **98 / 98_scan025.tex / line 9** — séparé les points
+  Reading/disposition: sépare les points. Check: Two distinct acute marks are visible, including the final e. The expected present-tense verb is noted without altering the literal participle. Certainty: sure; classification: author grammatical slip.
+
+- **98 / 98_scan025.tex / line 8** — sur A une variété V
+  Reading/disposition: sur une variété V. Check: The visible extra A remains in the typescript and both languages; no deletion mark licenses removing it. Certainty: sure; classification: author wording slip.
+
+- **98 / 98_scan025.tex / line 9** — ample; birationnelle et biholomorphe
+  Reading/disposition: retain the explicit local definition. Check: W92 identifies this definition; no modern replacement word is inserted. The coordinate map and both predicates are read directly. Certainty: sure; classification: historical terminology preserved.
+
+- **133 / 133_scan012.tex / line 41** — s\in U(A_0)
+  Reading/disposition: even conjugator fails in the explicit M2(Q) example. Check: The printed zero is unambiguous in both occurrences. The Z/2 convention on133/11 and the exact matrix calculation are recorded in W96; literal text remains. Certainty: sure; classification: author mathematical error; concrete counterexample.
+
+- **133 / 133_scan012.tex / line 33** — C(y_1)
+  Reading/disposition: C(y·1). Check: The digit1 is lower and smaller than the baseline1 in the next C(1). The intended left-linearity calculation is recorded separately from literal ink. Certainty: sure; classification: author typographical slip.
+
+- **133 / 133_scan012.tex / line 22** — Idéaux à gauche minimaux
+  Reading/disposition: Idéaux à gauche maximaux. Check: The word minimaux is explicit. The ensuing proof selects an arbitrary maximal ideal, then concludes with a finite family of maximal ideals. The apparent proof-class slip is recorded without altering the word. Certainty: sure; classification: author mathematical wording slip.
+
+- **133 / 133_scan012.tex / line 52** — B_i V_i\subseteq V_{i+j}
+  Reading/disposition: B_i V_j\subseteq V_{i+j}. Check: Both left i glyphs are clear. The mixed-index convention is explicit on133/11, directly inspected. Certainty: sure; classification: author index slip.
+
+- **133 / 133_scan034.tex / line 0** — W-000097 pointer133/34
+  Reading/disposition: actual137/34: marginal à vérif… and canceled equivalence clause. Check: Nominal page is Go endgame. The explicitly named137 source has the documentary qualification described by the claim. Its faint marginal ending is not expanded into unobserved letters; no out-of-group corpus edit. Certainty: sure; classification: wrong pointer with relocated marginal qualification.
+
+- **93 / 93_scan014.tex / line 7** — \Delta est elliptique
+  Reading/disposition: E est elliptique. Check: The triangular Δ is explicit. The proposition and the displayed gradient calculation concern nonsingularity of the curve E, measured by Δ=a6; no silent subject replacement. Certainty: sure; classification: author subject slip.
+
+- **93 / 93_scan014.tex / line 13** — partie principale en(0,0): y²+a4x+a6
+  Reading/disposition: translate to x0²=a4,y0²=a6; tangent cone Y²+x0X². Check: W862 records the exact translation and subsequent Z=Y+bX, b²=x0, producing Z²=X³. Literal formula and origin remain. Certainty: sure; classification: author local-coordinate slip.
+
+- **93 / 93_scan014.tex / line 7** — (6.2)
+  Reading/disposition: (5.3). Check: The relevant cubic is explicitly numbered5.3 on93/13;6.2 on93/15 instead defines j. Both original sixes remain in the text. Certainty: sure; classification: author cross-reference slip.
+
+- **93 / 93_scan014.tex / line 13** — (6.2)
+  Reading/disposition: (5.3). Check: The relevant cubic is explicitly numbered5.3 on93/13;6.2 on93/15 instead defines j. Both original sixes remain in the text. Certainty: sure; classification: author cross-reference slip.
+
+- **93 / 93_scan014.tex / line 0** — W108 also cites source93/16:(3.6)
+  Reading/disposition: source93/11 proposition3.5. Check: Actual16 reference3.6 read directly; the matching a2a4−9a6 moduli presentation is labeled proposition3.5 on11, followed by section4 on12. No out-of-group text edit. Certainty: sure; classification: claim extension to additional source reference.
+
+- **93 / 93_scan024.tex / line 0** — W110/111 nominal24
+  Reading/disposition: W110 explicitly cites actual14; W111 is heading-only. Check: The actual14 text was inspected and recorded;24 concerns proposition7.2. The generic heading is superseded with links to the substantive rows. Certainty: sure; classification: wrong pointer and header-only report row.
+
+- **93 / 93_scan020.tex / line 11** — forme(6.1)
+  Reading/disposition: forme(5.1). Check: Source13 labels the characteristic3 exceptional cubic5.1, with s=t=0 transformation5.2 matching this proof. Literal6.1 retained. Certainty: sure; classification: author cross-reference slip.
+
+- **93 / 93_scan020.tex / line 24** — forme(6.3)
+  Reading/disposition: forme(5.3). Check: Source13 labels the characteristic2 exceptional cubic5.3, with r=s² transformation5.4 matching this proof. Literal6.3 retained. Certainty: sure; classification: author cross-reference slip.
+
+- **93 / 93_scan007.tex / line 0** — W106 nominal93/7
+  Reading/disposition: actual159/7 homogeneous-degree calculation. Check: The source explicitly named159 is inspected. Its denominator sign and overwritten naf coefficient remain visually unresolved, although the report’s plus-denominator truncation can be calculated exactly. Nominal93 page unchanged. Certainty: sure; classification: wrong pointer with unresolved actual-source signs.
+
+- **93 / 93_scan013.tex / line 0** — W107 nominal93/13
+  Reading/disposition: actual159/13 car.≠2;159/15 car.0. Check: Actual restrictions directly read. The report’s incomplete opening-question/intent wording is not certified; nominal13 concerns different printed Weierstrass calculations. Certainty: sure; classification: wrong pointer with characteristic qualifications.
+
+- **93 / 93_scan020.tex / line 0** — W109 nominal93/20
+  Reading/disposition: actual159/20: incompatible generator/general and bracket values. Check: The explicit substitution gives−1 while the generator line prints1. Two appearances of the same bracket are labeledω and−2ω. This is recorded as source-draft inconsistency without changing any outside-book text. Certainty: sure; classification: wrong pointer with relocated algebraic inconsistencies.
+
+- **8 / 8_scan043.tex / line 14** — c(k,p)=binomial(k+p,p); |β|≤k
+  Reading/disposition: q[binomial(k+p,p)−1] and 1≤|β|≤k. Check: The explicit coefficient map sends an origin-preserving jet to its nonconstant Taylor coefficients. For R→R one-jets it is the bijection j¹₀(ax)↦a, while the printed count includes1. Original dimension and range retained. Certainty: sure; classification: author mathematical slip; constant term.
+
+- **8 / 8_scan043.tex / line 18** — a∘c∘b⁻¹
+  Reading/disposition: b∘c∘a⁻¹. Check: The concrete domains R and R² make the printed composition undefined. The displayed alternative has exact domain/codomain compatibility and the left-action computation is recorded in W852. Original order retained. Certainty: sure; classification: author mathematical slip; composition order.
+
+- **8 / 8_scan045.tex / line 21** — applications canoniques surjectives
+  Reading/disposition: literal assertion retained; finite coefficient projection checked. Check: The report calls the assertion unproved. The words are present; the explicit projection and zero-coefficient section are documented in W105, including invertible-jet truncation. No source-word correction is warranted. Certainty: sure; classification: claim checked by explicit jet maps.
+
+- **157-3 / 157-3_scan342.tex / line 0** — W98–W102 nominal342
+  Reading/disposition: actual350–352 construction; π₁ assertion on351. Check: Nominal typed41 is fully read and unchanged. Actual350 four-object nerve has trivial fundamental group by explicit inversion and spanning-tree reduction, despite351 relating π₁ to Z. Dot function and exact relation glyph remain open; the whole localizer counterexample is not certified. Certainty: sure; classification: wrong pointer with relocated finite-category discrepancy.
+
+- **8 / 8_scan043.tex / line 0** — W103/W104 opening NB assigned to8/43
+  Reading/disposition: actual100/43; qualifier partly open. Check: The supplied bundle names both8 and100. Actual100/43 contains the abelian/para-abelian NB and projectivity sentence; the original8/43 jet page is unchanged. The bracket qualifier remains partially unresolved and the complete theorem is not certified. Certainty: sure; classification: wrong pointer with unresolved qualifier.
+
+- **33 / 33_scan023.tex / line 42** — (12+1)
+  Reading/disposition: The preceding exponent list and integer product require11+1. Check: The literal factor12+1 makes the integer left product divisible by13; 2^7*3^4*5=51840 has remainder9 modulo13. The remaining factors would require (m+1)(m-prime+1)=540/13. The preceding list prints11. Replacing12 by11 yields45 and, with m+m-prime=12, gives4 and8; this diagnostic is recorded without altering the source. Exact arithmetic is reproduced in work/reviewer_b/e6_certificate.py and .txt. Certainty: sure; classification: source numerical slip.
+
+- **33 / 33_scan023.tex / line 24** — mu=(e8-e7-e6)/3; 3mu in root lattice
+  Reading/disposition: Generator2mu supplies the stated order-three quotient. Check: Let v=(e1-e2-e3-e4-e5-e6-e7+e8)/2. It is an E8 root from the source33/77 description, orthogonal to e7+e8 and e7-e6, hence an E6 root. The printed mu has mu.v=1/2 and3mu.v=3/2. Every projected E8 lattice vector pairs integrally withv, as does every E6 root-lattice vector; thus the printed representative and membership fail these exact tests. The projection of e8-e7 is2mu, and6mu=4v+2(e2-e1)+2(e3+e4)+(e5+e1)+(e5-e1). This gives an order-three class; the exact E6 Gram determinant3 proves the quotient Z/3. The certificate enumerates the source240 roots and72-root section and records the explicit Gram/Smith matrices. None of these corrections is inserted into the photographed wording. Certainty: sure; classification: source lattice representative slip.
+
+- **33 / 33_scan023.tex / line 0** — W-000128 deleted henselian hypotheses
+  Reading/disposition: Actual31/23 cancellation. Check: The photographed31/23 leaf has the crossed adjective and crossed bracket, including its question mark. The nominal33/23 E6 leaf has no such wording. Source31.pdf provenance is in SOURCE_PAGES.tsv; the outside-book leaf is unchanged. Certainty: sure; classification: claim location error; author cancellation.
+
+- **33 / 33_scan031.tex / line 0** — W-000129 qu'il reste à calculer
+  Reading/disposition: Calculation continues on actual33/23. Check: Viewed23 and31. The phrase is followed immediately by the projection computation. The local mu issue is explicitly recorded under W-000892 rather than declaring the paragraph wholly verified. Certainty: sure; classification: claim location error; calculation supplied with separate source slip.
+
+- **33 / 33_scan031.tex / line 0** — W-000130 later case checks
+  Reading/disposition: Actual33/19 followed by explicit13 and31 cases. Check: Exact sentence read on19. The named checks are a stated part of the ensuing program, with actual A and E7 examples read; the report supplies no false assertion. Certainty: sure; classification: claim location error; announced proof tasks.
+
+- **33 / 33_scan033.tex / line 0** — W-000131/W-000132 future-exposition phrases
+  Reading/disposition: Actual33/7,19,15; duplicate S16 report. Check: All three explicitly named pages and nominal33 were viewed. The future phrases organize the printed root-system source; the actual nominal33 proof is different text. W-000132 is the same report as W-000131. Certainty: sure; classification: claim location error; duplicate programmatic note.
+
+- **33 / 33_scan049.tex / line 11** — V=R^4
+  Reading/disposition: V=R^8 in the displayed E8 construction. Check: SectionIV on this same leaf explicitly uses R^8 and e7+e8. The source33/77 E8 root set contains e_i+e_j and e_i-e_j for every distinct pair; their half-sum is e_i, so its real span has dimension8. The literal R^4 atVI cannot be that same ambient real vector space. The flagged dimension is retained as a source slip. Certainty: sure; classification: source dimension slip.
+
+- **33 / 33_scan049.tex / line 7** — (highest root|alpha8)=-1
+  Reading/disposition: Computed pairing is+1. Check: Both the minus sign here and alpha8=e7-e6 on source75 were visually checked. (e7+e8).(e7-e6)=1 under the source orthonormal basis. The negative source value is retained. Certainty: sure; classification: source sign slip.
+
+- **33 / 33_scan099.tex / line 0** — W-000134 gamma_n parity integrals and18a
+  Reading/disposition: Actual33/177; preceding result and bibliography still needed. Check: Viewed actual177 at native resolution after rotation, including the two branches, citation and start of4.5. Nominal99 contains4.6.6 and4.6.7. The source-context omission is documented without labelling the unevaluated formulas erroneous. Certainty: sure; classification: claim location error; bibliographical context missing.
+
+- **33 / 33_scan099.tex / line 0** — W-000135 mixed shriek/ordinary direct image
+  Reading/disposition: Actual33/48 has an uncancelled! only in the explanation. Check: Read actual48, including the proper-smooth parenthetical example and both corrected displays. The canonical forgetting-support comparison has degree0 map0 toLambda for A1 overC, so a displayed ordinary-direct-image isomorphism cannot be turned into its shriek version solely by notation. The source revision remains unchanged outside BookW. Certainty: sure; classification: claim location error; incomplete functor-notation revision.
+
+- **33 / 33_scan099.tex / line 0** — W-000136 same-solutions requirement
+  Reading/disposition: Actual33/179 explicitly imposes it; proof continues beyond the leaf. Check: Actual179 and candidate181 were viewed;181 is another text. The exact residual relation and rank-one example identify what the continuation must address. No claim that the full theorem or complete proof fails is made. Certainty: sure; classification: claim location error; unlocated proof continuation.
+
+- **33 / 33_scan125.tex / line 0** — W-000137 plainR at actual173 in three loci
+  Reading/disposition: The proof uses barredR for approximation and ideal extension. Check: All three bareR forms and one barred comparator were viewed. The bareR approximation statement is merely weaker; the ideal equalities fail in R=Q[t]_(t) inside Q[s]_(s-1),t=s^2-1, because t^q*s belongs to the extended ideal but not the original ring. The scan173 wording is outside this owned page and remains unchanged. Certainty: sure; classification: claim location error; source omitted overbars.
+
+- **33 / 33_scan125.tex / line 8** — Lemma6 introducesK-prime but its hypothesis printsK-star/V
+  Reading/disposition: PossiblyK-prime intended; retain sourceK-star. Check: Every line of125 was read. The new extension is namedK-prime, the hypothesis visibly hasK-star/V, and the conclusion returns toK-prime/V-star. This is a source notation inconsistency on the leaf; no inferred replacement is inserted. Certainty: possible; classification: source extension-field notation.
+
+- **34 / 34_scan210.tex / line 0** — W-000174: si conj. standard; Modulo identification
+  Reading/disposition: Actual leaf unlocated; quotes absent from210 and inspected12.. Check: Nominal210 is the typed Iwahori proof; original34/PDF12 contains valuation and inertia base-change diagrams. The Work K34-12 label alone does not identify the quoted independence passage. Extra-source provenance is in evidence/EXTRA_SOURCE_PAGES.tsv. Certainty: sure; classification: our pointer and claim metadata; exact source unresolved.
+
+- **34 / 34_scan210.tex / line 0** — W-000175: si conj. standard; Modulo identification
+  Reading/disposition: Actual leaf unlocated; quotes absent from210 and inspected12.. Check: Nominal210 is the typed Iwahori proof; original34/PDF12 contains valuation and inertia base-change diagrams. The Work K34-12 label alone does not identify the quoted independence passage. Extra-source provenance is in evidence/EXTRA_SOURCE_PAGES.tsv. Certainty: sure; classification: our pointer and claim metadata; exact source unresolved.
+
+- **34 / 34_scan210.tex / line 8** — theree is
+  Reading/disposition: there is. Check: The extra typed e is visible in the enlarged source and is retained in both language pages. Certainty: likely; classification: his typographic slip; source retained.
+
+- **100 / 100_scan014.tex / line 0** — W-000176: Slips
+  Reading/disposition: Generic heading superseded by actual page checks W568–571 and line10 flag.. Check: No error proposition is quoted. The whole page has been compared with its rotated scan, including every formula and the following lemma. Certainty: sure; classification: our claim metadata; heading supplies no independent proposition.
+
+- **100 / 100_scan014.tex / line 10** — The image under [barred underlined psi] is the above point is:
+  Reading/disposition: The image under [barred underlined psi] of the above point is:. Check: The source types is twice around the above point; the first occurrence likely represents of. The literal wording is already transcribed and is retained. Certainty: likely; classification: his typographic slip; source retained.
+
+- **100 / 100_scan028.tex / line 0** — W-000177: canceled-letter proof revision record
+  Reading/disposition: Actual leaf100/PDF40, dated7 April1967; nominal28 is Definition0.4.. Check: The actual letter describes the stated proposed adjustments and verification. Its words are preserved as authorial statements, without treating the metadata error classification as a proved flaw. Source URL/hash/page provenance recorded in evidence/EXTRA_SOURCE_PAGES.tsv. Certainty: sure; classification: our pointer and claim metadata; author letter retained.
+
+- **100 / 100_scan028.tex / line 0** — W-000178: canceled-letter proof revision record
+  Reading/disposition: Actual leaf100/PDF40, dated7 April1967; nominal28 is Definition0.4.. Check: The actual letter describes the stated proposed adjustments and verification. Its words are preserved as authorial statements, without treating the metadata error classification as a proved flaw. Source URL/hash/page provenance recorded in evidence/EXTRA_SOURCE_PAGES.tsv. Certainty: sure; classification: our pointer and claim metadata; author letter retained.
+
+- **100 / 100_scan028.tex / line 0** — W-000179: canceled-letter proof revision record
+  Reading/disposition: Actual leaf100/PDF40, dated7 April1967; nominal28 is Definition0.4.. Check: The actual letter describes the stated proposed adjustments and verification. Its words are preserved as authorial statements, without treating the metadata error classification as a proved flaw. Source URL/hash/page provenance recorded in evidence/EXTRA_SOURCE_PAGES.tsv. Certainty: sure; classification: our pointer and claim metadata; author letter retained.
+
+- **100 / 100_scan028.tex / line 13** — If is called the stabilizer of f.
+  Reading/disposition: It is called the stabilizer of f.. Check: Typed final f is visible in the source; grammar points to It. The source typo and existing literal text are retained. Certainty: likely; classification: his typographic slip; source retained.
+
+- **68 / 68_scan036.tex / line 0** — W-000180/W-000193: margin exp1=0
+  Reading/disposition: log1=0. Check: Actual original36, outside Book W, has exp0=1 and exp1=0 in the margin. Its displayed logarithm series gives0 at y=0. Source remains unchanged. Nominal48 is games and nominal0 does not exist. Source provenance: evidence/EXTRA_SOURCE_PAGES.tsv. Certainty: likely; classification: his literal marginal slip; source retained; our pointer corrected in evidence.
+
+- **68 / 68_scan044.tex / line 0** — W-000181: Θ loc nilpotent; expΘ induces identity on reduction
+  Reading/disposition: Retain wording; precise nilpotence convention requires surrounding definitions.. Check: Actual44 is the globalization leaf. Q[x] with D=d/dx gives D(x)=1,D^2(x)=0 and exp(D)(x)=x+1; the ring has no nilpotents, so this translation differs from identity on its reduction. The word loc alone does not state the uniform convention asserted by metadata H68. No source correction made. Certainty: possible; classification: his convention requires clarification; source retained; nominal0 pointer replaced by44 evidence.
+
+- **68 / 68_scan056.tex / line 0** — W-000182/W-000194 diagram claim
+  Reading/disposition: Actual56; central W|V remains open; lower-left V1 restored.. Check: The page0 placeholder and old20/56 citation point to this actual diagram. The H68 alternate is not supplied. Current-book regularization of center and lower-left object was reversed by EXTRA-C-0001/0002. Certainty: sure; classification: our pointer and transcription regularization; literal source restored.
+
+- **68 / 68_scan056.tex / line 10** — catégorie additive (graduée); morphismes iso
+  Reading/disposition: Retain direct-sum terminology, with the isomorphism-only morphism convention.. Check: The inclusion into finite free modules preserves each object and invertible map. For k=Q, Hom(0,Q) is empty in the stated groupoid and contains a zero map in the full module category; the usual Hom-group meaning requires qualification. Certainty: likely; classification: his terminology; source retained.
+
+- **68 / 68_scan056.tex / line 33** — \Delta(V_1) at lower left
+  Reading/disposition: Likely Delta(W1), from the explicitly declared phi(W1,W2).. Check: The source single-trough V1 is clear. Phi(W1,W2):Delta(W1+W2) to Delta(W1) tensor Delta(W2) is the comparison in the definition. The source typo remains as V1, restored by EXTRA-C-0002. Certainty: likely; classification: his notation slip; source retained.
+
+- **68 / 68_scan056.tex / line 33** — leftward id tensor Delta(lambda); right phi(W2,W2prime)
+  Reading/disposition: Opposite arrow or lambda inverse; phi(W1,W2prime).. Check: lambda:W2 to W2prime gives Delta(lambda):Delta(W2) to Delta(W2prime), hence the labelled tensor map goes left-to-right. The source arrow points left. The written phi(W2,W2prime) starts at Delta(W2+W2prime), whereas the drawn top-right object is Delta(W1+W2prime). Literal marks retained. Certainty: likely; classification: his diagram type mismatch; source retained.
+
+- **1 / 1_scan028.tex / line 0** — W-000038: 27Mars1979 and JEUDI2MARS1978
+  Reading/disposition: retain the literal source reading. Check: Actual146/25 and146/30 inspected; dates are clear. The report’s name-redacted placeholders conceal weekday/month words; no mathematical error is named. Certainty: sure; classification: report transcription of dates.
+
+- **1 / 1_scan028.tex / line 0** — W-000039:26février1982;4MARS1982à15h
+  Reading/disposition: retain the literal source reading. Check: Actual140-1/28 viewed with upright issue-date crop. This is the specifically named printed notice; its date is not transferred to other manuscript pages. Certainty: sure; classification: metadata scope.
+
+- **1 / 1_scan031.tex / line 0** — W-000040: je n’ai pas essayé de tirer au clair
+  Reading/disposition: retain the literal source reading. Check: Actual6/31 explicitly leaves the meaning of the formal group associated with G_a open. The report is truncated and no mathematical counterexample is given. Certainty: sure; classification: author qualification.
+
+- **1 / 1_scan032.tex / line 0** — W-000041: lim de type \unsure{T′|T}
+  Reading/disposition: \unsure{T′|T}. Check: Actual137/32 viewed with same-page prime comparators. Faint contact between the terminal upward stroke and possible prime does not settle the mark; the quoted Hua footnote is truncated. Certainty: possible; classification: open small mark.
+
+- **1 / 1_scan033.tex / line 0** — W-000042: canceled question followed by local component formulas
+  Reading/disposition: retain the literal source reading. Check: Actual159/33 is the quoted location. The written Leibniz rule yields ω_i(λs)=λω_i(s)+δ_i1s⊗dλ under the displayed projections. The canceled question is not a new uncanceled assertion. Certainty: sure; classification: source cancellation and direct calculation.
+
+- **1 / 1_scan035.tex / line 0** — W-000043: integral invariant; métabélienne; hypersingular conjecture
+  Reading/disposition: retain the literal source reading. Check: Actual6/35 inspected for this full claim record. The triangular-matrix calculation verifies the metabelian group description at that level. The potential-reduction criterion and full hypersingular statement remain unproved here; literal wording retained. Certainty: sure; classification: unproved report scope.
+
+- **1 / 1_scan035.tex / line 0** — W-000044: integral invariant; métabélienne; hypersingular conjecture
+  Reading/disposition: retain the literal source reading. Check: Actual6/35 inspected for this shortened notes record. The triangular-matrix calculation verifies the metabelian group description at that level. The potential-reduction criterion and full hypersingular statement remain unproved here; literal wording retained. Certainty: sure; classification: unproved report scope.
+
+- **157-1 / 157-1_scan131.tex / line 7** — puis qu'elle
+  Reading/disposition: puis / qu'elle at the physical line break. Check: W-000094 and W-000095: both pieces are plainly visible at successive line ends/starts. The existing space records that division; the scan alone supplies no independent basis for attributing a spelling slip or silently joining the pieces. Certainty: sure; classification: physical line division; transcription retained; alleged authorial slip unestablished.
+
+- **157-1 / 157-1_scan131.tex / line 0** — W-000093: ## Slips
+  Reading/disposition: Localized wording examined under W-000094/W-000095. Check: The generic heading contains no separate quoted reading or proposition. Its actual spacing claim has been inspected and recorded. Certainty: sure; classification: generic claim heading superseded by localized decisions.
+
+- **136 / 136_scan216.tex / line 18** — l'immersion donné
+  Reading/disposition: l'immersion donnée. Check: The last paragraph visibly prints donné without final e. The noun immersion is feminine singular; preserve the printed ending in the transcription. Certainty: sure; classification: his grammatical slip; transcription matches scan.
+
+- **33 / 33_scan145.tex / line 0** — W-000138 editorial reference request at actual155
+  Reading/disposition: Reference and meaning of B(N) remain to be identified. Check: Actual155 was read upright after rotation180. The visible request supplies neither intended citation nor definition; nominal145 contains a different text. Certainty: sure; classification: claim location error; bibliographical task.
+
+- **33 / 33_scan145.tex / line 0** — W-000139 Hom(P_XF,P_XFprime)=product Hom(F_x,Fprime_x) at actual43
+  Reading/disposition: The componentwise map is not surjective for the two-point indiscrete space. Check: 41 defines P_XF(U)=product stalks. For X={a,b} indiscrete and constant sheafk, the exact map k^2->M_2(k) sends(a,b) to diag(a,b); the swap endomorphism lies outside its image. The source assertion is outside the nominal145 page and is retained. Certainty: sure; classification: claim location error; author Hom assertion.
+
+- **33 / 33_scan145.tex / line 32** — Lemme4(c): kappa(y)=O_y/m_y finite separable overkappa(x)
+  Reading/disposition: The later condition m_y=m_xO_y is needed in addition. Check: The two source formulas are clearly legible. The dual-number algebra D=C[epsilon]/epsilon^2 satisfies finite presentation, flatness, and the residue-field condition, but its maximal ideal is nonzero while the base maximal ideal extends to0. Distinct lifts epsilon->0 and epsilon->epsilon refute formal unramifiedness. Certainty: sure; classification: author omitted fiber condition.
+
+- **58 / 58_scan004.tex / line 0** — W-000141 limit comparison and purity remark at actual38-39
+  Reading/disposition: Retain the source qualifications and author correction surjectif to bijectif. Check: The explicit claim pointer44 was checked and concerns a different remark;45 is blank. The named source run was followed to38 and39, where both the displayed limit and Nous verrons plus loin are visible. The natural composite pi1(Y)->lim pi1(U)->pi1(X) records precisely the comparison involved. Certainty: sure; classification: claim location error; qualified forward reference.
+
+- **58 / 58_scan012.tex / line 0** — W-000142 actual19 dash followed by pi with a bent index
+  Reading/disposition: Intended pi1(Xprime) supported by the connected-covering argument; literal index remains open. Check: The nominal12 is a typed graded-ring leaf. Actual19 was viewed with same-leaf pi1 and2 comparators; the target has a downstroke and rightward foot but lacks a secure discriminating top contour. No mathematical slip is declared from this ambiguity. Certainty: possible; classification: claim location error; unresolved index.
+
+- **50 / 50_scan004.tex / line 0** — W-000145 sigma(x) at actual6 afterxi=(x)
+  Reading/disposition: sigma(v_A(x))=sigma(xi) is the typed composition intended. Check: The actual6 text expressly gives v=sigma o v_A and domainGamma_A for sigma. The quotient map v_A:K^*->K^*/A^* makes the representative reading precise. No source glyph is changed and no substantive failure of the factorization is inferred. Certainty: likely; classification: claim location error; representative notation.
+
+- **50 / 50_scan004.tex / line 11** — x_k(1+sum_{i!=k} y_k)
+  Reading/disposition: The factorization requires y_i under the sum. Check: Literalk confirmed by native crop. The exact substitution xi=xk*yi produces sumyi. With ord_2 onQ, x1=1,x2=2 gives3 on the left and2 in the printed expression. Certainty: sure; classification: author summation-index slip.
+
+- **50 / 50_scan004.tex / line 25** — Third row lacks an equivalence sign beforev(x)=0
+  Reading/disposition: An equivalence connective is mathematically intended. Check: The source gap is genuinely blank. Set subtraction of v>=0 andv>0 givesv=0; the source typography remains as printed. Certainty: sure; classification: author omitted connective.
+
+- **67 / 67_scan008.tex / line 0** — W-000148 à vérifier at actual33 beside invariant metrics
+  Reading/disposition: Author marks the correspondence for checking. Check: Actual33 and its enlarged marginal note were viewed; the nominal8 contains no such discussion. This confirms the reported qualification but leaves the metric-orbit argument for a check with its preceding definitions. Certainty: sure; classification: claim location error; author verification note.
+
+- **67 / 67_scan008.tex / line 24** — 43.000 à48.000Nrs
+  Reading/disposition: Nrs is visibly printed; its expansion is not supplied. Check: Native crop distinguishes the N from nearby F forms. The surrounding price entries do not authorize replacing the source abbreviation. Certainty: sure; classification: literal unusual currency abbreviation.
+
+- **68 / 68_scan002.tex / line 21** — On ne suppose pas $G_0(j)\subset C_0(j)$
+  Reading/disposition: Possibly a remnant of an earlier initiative convention on all positions.. Check: The page visibly revises the domain of i to C\C0, supplies its fibers C(j), and does not define C0(j). The source note remains uncancelled. The later scan24 defines alpha and complements entirely on C\C0; no semantic correction made. Certainty: possible; classification: his convention development; source retained.
+
+- **68 / 68_scan022.tex / line 24** — les E_alpha(f) in S0; nearby condition K
+  Reading/disposition: Keep the source; the proposed Z/3 example fails its displayed K condition.. Check: In Z/3 write u=1_G and c_n=(4^n-1)/3. The exact identities u*u=3u and delta_a*u=u give (delta_a+c_m u)*(delta_b+c_n u)=delta_(a+b)+c_(m+n)u. Thus the proposed S is closed under convolution and translation. For n>=1 its peak is c_n+1>=2, so its only indicator members are the n=0 singletons. Every rearrangement of delta_a+c_n u merely moves its distinguished point, and the convolution peak 1+c_m+c_n+3c_mc_n is unchanged. The level set of f=delta_0+u at threshold1/2 is G, absent from S0. But source21 explicitly writes condition K requiring indicator members of every cardinality n<=cardG; this S has no cardinality2 or3 indicator. The example verifies a failure after dropping K and does not settle the passage with that displayed condition retained. Certainty: sure; classification: claim scope and omitted hypothesis; source retained.
+
+- **1 / 1_scan035.tex / line 0** — W-000045: Generic absence claim for a cote64 packet
+  Reading/disposition: No manuscript correction identified. Check: The nominal scan was inspected. The report names no positive reading or equation; no packet-wide absence is certified. Certainty: sure; classification: unlocalized report.
+
+- **1 / 1_scan044.tex / line 0** — W-000046: à vérifier; est pl fidèle
+  Reading/disposition: Retain the explicit qualification and cancellation. Check: The actual source is137/34. Its verification cue and surviving full-faithfulness wording are clear; the stronger continuation is canceled. No proof of the underlying claim is supplied by the truncated report. Certainty: sure; classification: author qualification.
+
+- **1 / 1_scan045.tex / line 0** — W-000047: R¹f_*(O_S)
+  Reading/disposition: R¹f_*(O_A), retaining literal S in the source. Check: Actual93/45 is clear. The degree-zero quotient Ω•/Ω≥1 is O_A; the exact pullback coefficient isomorphism f*O_S→O_A is given in W47. This supports an editorial index correction, without changing an external source page. Certainty: likely; classification: his index slip.
+
+- **1 / 1_scan055.tex / line 0** — W-000048: const with uncertain raised terminal
+  Reading/disposition: \unsure{const^t|const.}. Check: Actual34/63 and64 inspected. The enlarged terminal remains thickened and ambiguous, and the low-confidence source report is truncated. Certainty: possible; classification: open source abbreviation.
+
+- **1 / 1_scan057.tex / line 0** — W-000049: R_i with canceled j; R_ij
+  Reading/disposition: Retain the revised R_i and second R_ij. Check: Actual151/57 inspected. The two-point closed-family computation in W49 satisfies the revised equation and fails with R_j substituted. The report’s own counterexample is absent from the supplied truncation. Certainty: sure; classification: report scope and canceled index.
+
+- **1 / 1_scan060.tex / line 0** — W-000050: 1/n! antisymmetrization; scalar product multiplied by n!
+  Reading/disposition: retain both factors. Check: The explicit map e₁∧e₂↦a₂(e₁⊗e₂)=(e₁⊗e₂−e₂⊗e₁)/2 has squared tensor norm (1+1)/4=1/2, since the two tensor basis vectors are orthogonal. The written scalar product multiplication by2! gives squared wedge norm2×1/2=1. This agrees with (e_J,e_J)=1 on the slip1/63 and supplies no error. Certainty: sure; classification: report misclassification; source calculation verified.
+
+- **1 / 1_scan060.tex / line 0** — W-000051: averaged alternating tensor squared norm1/2
+  Reading/disposition: wedge squared norm1 after the written2! factor. Check: The independent rational-coordinate calculation yields1/2 and1 exactly; this note establishes no manuscript error. Certainty: sure; classification: report misclassification.
+
+- **1 / 1_scan060.tex / line 18** — W-000729: A₁∈L(E₁,E₂)
+  Reading/disposition: A₁∈L(E₁,F₁), retaining literal E₂. Check: The scan is clear. The exact tensor map x⊗y↦A₁x⊗y has target F₁⊗E₂; its first factor requires A₁:E₁→F₁. Certainty: likely; classification: his target-index slip.
+
+- **1 / 1_scan061.tex / line 0** — W-000052: canceled Le foncteur assertion in actual8/61
+  Reading/disposition: retain the cancellation and the later reconstruction display. Check: The actual source and its two local crops were inspected. The report truncates the implication and does not provide hypotheses for an independent reconstruction proof. Its placement in an error list does not supply a mathematical refutation. Certainty: sure; classification: report scope; author cancellation.
+
+- **1 / 1_scan062.tex / line 18** — $n$-ième de $\overset{n}{\bigwedge}E$
+  Reading/disposition: $n$-ième de $E$; preserve the literal source in the transcription. Check: For E=R² with orthonormal e1,e2, determinant formula4 gives ||e1∧e2||²=1 and Λ²E is one-dimensional. The iterated Λ²(Λ²E) is zero, since every vector is a multiple of e1∧e2 and v∧v=0. The explicit map e1∧e2↦(e1⊗e2−e2⊗e1)/2 realizes the nonzero completion being constructed. Thus E is the supported intended final argument; the literal ΛⁿE remains in both languages. Certainty: likely; classification: author argument slip; exact exterior-square test.
+
+- **1 / 1_scan062.tex / line 0** — W53/W55: ordered wedge basis on the supporting slip
+  Reading/disposition: retain the supplied basis argument. Check: The determinant of the basis-pairing matrix equals δ_JJ′ for increasing n-element tuples. Let P=(1/n!)ΣσεσUσ on the Hilbert tensor power. P is a continuous projection and the finite basis tensor span D is dense. For z=Pz and d_k→z, Pd_k→z. Its image is exactly the finite span of the displayed e_J, under the map x_1∧…∧x_n↦P(x_1⊗…⊗x_n), with norm multiplied by sqrt(n!). This proves the stated totality. Certainty: sure; classification: report claim checked by explicit projection.
+
+- **1 / 1_scan063.tex / line 0** — deux régions; $\omega\wedge\varepsilon=\omega_+$
+  Reading/disposition: preserve the actual source wording; see individually located external witness. Check: For the two orientation choices ε and −ε, the map ε↦ω∧ε sends them to opposite surface orientations. Fixing ω_+ selects exactly one, equivalently ε=ωω_+ after identifying the orientation torsors with signs. This verifies the explicit selection relation. The truncated report contains no complete further assertion or counterexample about the fundamental-group identifications. Certainty: sure; classification: source orientation check; truncated report.
+
+- **1 / 1_scan063.tex / line 0** — $-1+\frac13+\frac12=-\frac1{24}$
+  Reading/disposition: preserve the actual source wording; see individually located external witness. Check: Exact arithmetic gives −1+1/3+1/2=−1/6. The permutation action S4→S3 on the three pair partitions has kernel {1,(12)(34),(13)(24),(14)(23)}, verified by enumerating24 permutations. Dividing the effective sum by4 gives −1/24. On U=P1 minus0,1,∞, the special orbits have sizes2 and3; the complement has Euler characteristic−6, so the S4-weighted sum is −6/24+2/24+3/24=−1/24. The source arithmetic line lacks this factor4. See root_w58_arithmetic_certificate.json. Certainty: sure; classification: author arithmetic mismatch; explicit factor4 map.
+
+- **1 / 1_scan063.tex / line 0** — pl. fidèle; $G$ est l’enveloppe algébrique de $\alpha$
+  Reading/disposition: preserve the actual source wording; see individually located external witness. Check: The explicit certificate uses G=SL2/Q3, B upper triangular, π=B(Z3), α inclusion. π is Zariski dense in B. For H a G-module, a B-fixed vector defines a regular map G/B=P1→H, constant since Q3[t]∩Q3[t^-1]=Q3. Thus H^B=H^G and Hom_π(V,W)=Hom_B(V,W)=Hom_G(V,W), proving restriction fully faithful while its image closure is B. The concrete lower-unipotent matrix with entry21=1 lies outside B. The certificate checks this formal implication, without claiming this example realizes every Hodge-theoretic datum in the source. Certainty: sure; classification: formal implication checked by explicit restriction functor.
+
+- **45 / 45_scan031.tex / line 14** — le condition
+  Reading/disposition: la condition. Check: The enlarged native crop plainly prints la condition. The French article is corrected; the matching English phrase already expresses it. Certainty: sure; classification: our misreading; corrected from scan.
+
+- **45 / 45_scan031.tex / line 17** — deux demi-droites distinctes; une base formée de leurs deux vecteurs
+  Reading/disposition: Literal wording retained; preceding definition of demi-droite is needed to assess the basis step. Check: The source clearly contains distinctes and the two-vector basis parenthesis. The exact columns (1,0),(-1,0) have determinant0 and relation v1+v2=0. Distinct opposite rays therefore supply this rank-one test. Adjacent archive scans29–30 concern hyperalgebras, not the missing preceding printed page20; the source convention admitting or excluding opposite rays remains unverified. No false theorem attribution or text repair is made. Certainty: possible; classification: local proof-step scope unresolved; exact rank computation recorded.
+
+- **45 / 45_scan041.tex / line 3** — \mathrm I(U,\underline O_X)=\quad\underline O_x\quad(x\quad U)
+  Reading/disposition: \mathrm I(U,\underline O_X)=\bigcap_{x\in U}\underline O_x. Check: W-000806: the source leaves the operator slot visibly blank, as it leaves many membership and map slots blank. Restriction to R and gluing local representatives identify sections with the intersection, but that mathematical identification does not supply missing ink. Retain the source blank. Certainty: sure; classification: unfinished source notation; transcription matches blank.
+
+- **45 / 45_scan041.tex / line 7** — refernce
+  Reading/disposition: reference. Check: The typescript reads refernce, with the e after the second r absent. The native crop confirms the supplied literal spelling. Certainty: sure; classification: his spelling slip; transcription matches scan.
+
+- **45 / 45_scan041.tex / line 11** — un fonction rationnelle
+  Reading/disposition: une fonction rationnelle. Check: The source prints un before the feminine noun fonction. Preserve the printed article. Certainty: sure; classification: his grammatical slip; transcription matches scan.
+
+- **45 / 45_scan041.tex / line 5** — Soient X un preschema
+  Reading/disposition: Soit X un preschema. Check: The proposition begins Soient with final ent although the following subject is singular X. The printed form is retained. Certainty: sure; classification: his grammatical slip; transcription matches scan.
+
+- **45 / 45_scan067.tex / line 18** — &=\langle z,{}^{\mathrm t}(\bigwedge(f))(u'\llcorner(\bigwedge(f))(t)\rangle
+  Reading/disposition: One closing parenthesis after (t) would balance the opened argument. Check: The native full-line crop ends with (t) followed directly by the angle bracket. The displayed argument opened before u-prime has no closing parenthesis. The transcription preserves the source punctuation; the explicit count has one more opening than closing parenthesis. Certainty: sure; classification: his delimiter slip; transcription matches scan.
+
+- **45 / 45_scan069.tex / line 17** — u\in(\bigwedge^q M)
+  Reading/disposition: u\in(\bigwedge^q M)^*. Check: W-000815: the source has no star at this occurrence, whereas its later corresponding membership visibly has one. The surrounding construction uses u as a functional paired with q-vectors. Preserve the missing-star occurrence as written. Certainty: sure; classification: his omitted dual marker; transcription matches scan.
+
+- **45 / 45_scan069.tex / line 17** — K\text{ complémentaire de }H\text{ dans }[1,q]
+  Reading/disposition: K\text{ complémentaire de }H\text{ dans }[1,p]. Check: W-000815: the endpoint is visibly q. Exact test p=2,q=1,H={1}: [1,q] minus H is empty, so its wedge factor has degree0, whereas the source specifies the first tensor factor of degree p-q=1. The complement in [1,p] is {2} and has degree1. Literal q is retained. Certainty: sure; classification: his complement-index slip; transcription matches scan.
+
+- **84 / 84_scan161.tex / line 22** — \unsure{insissolublement|indissolublement}
+  Reading/disposition: Third letter remains s/d unresolved. Check: W-001327: native enlargement shows a dark curved body with a faint upright projecting above it. The scan does not settle the order or identity of an apparent overprint. The doubt stays in both language lines. Certainty: possible; classification: unresolved overprint; no normalized spelling substituted.
+
+- **84 / 84_scan189.tex / line 40** — $\cdot$64
+  Reading/disposition: Detached point before64; purpose unresolved. Check: W-000241: the native crop clearly contains a short detached point at mid-height before6. The six-sign binary count equals64; no multiplication operand is present to its left. Preserve the mark rather than deleting it for prose sense. Certainty: sure; classification: source stray or intentional mark; transcription follows ink.
+
+- **84 / 84_scan189.tex / line 39** — d'une. grande
+  Reading/disposition: d'une grande. Check: W-001371: a small dark baseline point appears in the source gap after une. It remains literal in both language lines; no syntactic cleanup removes it. Certainty: sure; classification: his stray punctuation or printing mark; transcription matches scan.
+
+- **91 / 91_scan100.tex / line 13** — e_{\unsure{\delta|\alpha}}
+  Reading/disposition: e_\alpha. Check: W-000244: the closed oval and upward neck permit delta; adjacent alpha has a separate right arm. The map f_alpha,beta:G_beta -> G_alpha gives f_alpha,beta(e_beta)=e_alpha, but this does not restore a weak stroke. The doubt now records both candidates. Certainty: possible; classification: unresolved subscript; possible source index slip.
+
+- **91 / 91_scan129.tex / line 7** — \mathbf N^{(L)}
+  Reading/disposition: \mathbf N^{(\Lambda)}. Check: W-000823: the source has an upright L with a bottom horizontal bar. Its basis b_lambda and exponent family alpha_lambda use Lambda, via the map from finitely supported exponent functions on Lambda to ordered basis monomials. Keep the printed L. Certainty: likely; classification: his index-letter slip; transcription follows ink.
+
+- **91 / 91_scan129.tex / line 9** — D(x^p)=(\mathrm{ad}\,x)^{p-1}.dx
+  Reading/disposition: D(x^p)=(\mathrm{ad}\,x)^{p-1}D(x). Check: W-000824: lowercase dx is literal although the derivation is named D. The exact free-associative F_3 example in check_91_formulas.json verifies the equation with D(x); bracketed versus unbracketed restricted power is left as the source convention. Certainty: likely; classification: his derivation-letter slip; literal equation retained.
+
+- **91 / 91_scan141.tex / line 14** — G' de dimension n; (F_j)_{1<=j<=m}; (T'_j)_{1<=j<=m}
+  Reading/disposition: G' de dimension m. Check: W-000825: n is clearly printed. Both target coordinate count and target tangent-basis count are m; no m=n equation is stated in the paragraph. Preserve n and record the notation mismatch. Certainty: likely; classification: his dimension-letter slip; transcription follows ink.
+
+- **91 / 91_scan141.tex / line 14** — v\longrightarrow D(v\circ F)
+  Reading/disposition: D o F* = F* o Dprime; Dprime obtained from the tangent functional at the identity. Check: W-000826: the literal formula takes v through F* to the source ring. For F(X)=2X over Q and D=d/dX, its values on T,T^2 are2,8X; after the explicit rename T->X, ordinary Leibniz would require4X on T^2. The target invariant derivation2d/dT is related by D o F*=F* o Dprime, checked coefficientwise on T^j. Source formula retained. Certainty: sure; classification: source formula omits the target identification; exact morphism calculation recorded.
+
+- **11 / 11_scan012.tex / line 0** — W149 nominal11/12; actual56/14 Il reste à vérifier
+  Reading/disposition: Finite-type step proved on the same actual source leaf. Check: Actual56/14, Corollary1.10: after fpqc localization the proof chooses a maximal torusT, identifies the representing scheme of maximal tori with G/Norm_G(T), and uses the surjective map G→Tori(G), g↦int(g)(T). The displayed surjection from a quasi-compact S-scheme makes Tori(G) quasi-compact overS; the already proved smoothness supplies local finite presentation. The same leaf ends ce qui achève la démonstration. This confirms a completed proof step, without turning its introductory Il reste à vérifier into an unresolved objection. Source56/12 was also inspected and contains Remarques1.11, not the quoted proof. Certainty: sure; classification: claim location error; completed proof step.
+
+- **11 / 11_scan014.tex / line 0** — W150/W151 nominal11/14; actual56/14
+  Reading/disposition: Finite-type step proved on the same actual source leaf. Check: Actual56/14, Corollary1.10: after fpqc localization the proof chooses a maximal torusT, identifies the representing scheme of maximal tori with G/Norm_G(T), and uses the surjective map G→Tori(G), g↦int(g)(T). The displayed surjection from a quasi-compact S-scheme makes Tori(G) quasi-compact overS; the already proved smoothness supplies local finite presentation. The same leaf ends ce qui achève la démonstration. This confirms a completed proof step, without turning its introductory Il reste à vérifier into an unresolved objection. Source56/12 was also inspected and contains Remarques1.11, not the quoted proof. Certainty: sure; classification: claim location error; completed proof step.
+
+- **11 / 11_scan016.tex / line 0** — W152 actual56/16: W(R) quotient of a subgroup ofW(T) for arbitraryR⊂T
+  Reading/disposition: Literal assertion fails for the explicit SL4 subtori; source unchanged. Check: Actual56/16 Lemma2.3 permits arbitrary subtoriR⊂T and claimsW(R) is a quotient of a subgroup ofW(T). OverC takeG=SL4, diagonalD, R:s↦diag(s^3,s,s^-1,s^-3), T=kerχ_a witha=(1,2,-7,4). a·b=0 and q(s)=diag(s^-1,s,1,1) splitsχ_a; the inverse maps d↦(d q(χ_a(d))^-1,χ_a(d)) and(t,s)↦tq(s) identifyD withT×Gm, soT is a connected2-dimensional torus. DistinctR-weights forceC_G(R)=D; R⊂T⊂D then givesC_G(T)=D. Normalizers preserveD and map toS4 with kernelD. All24 permutations were checked: b=(3,1,-1,-3) is sent to±b only by identity and(14)(23), whereas a is sent to±a modulo the all-ones vector only by identity (sum a=0 makes the possible constant shift0). ThusW(R)=C2 andW(T)=1. Every subgroup/quotient ofW(T) is1, while the uniqueC2→1 has kernelC2, so the asserted isomorphism fails. Full maps and exact certificate: work/reviewer_b/torus_certificate.md/.py/.txt. Source17 and18 were viewed but are unrelated/earlier leaves, not a proof continuation. The actual source statement is retained without silently adding maximality. Certainty: sure; classification: claim location error; author mathematical error.
+
+- **11 / 11_scan016.tex / line 19** — for every subset S
+  Reading/disposition: The existence ofx0 requiresS nonempty; literal source retained. Check: The displayed counterexampleGm acting onSpecC andS=∅ satisfies the stated geometric setup, while there is nox0∈∅. Source and transcription agree. Certainty: sure; classification: author omitted nonempty condition.
+
+- **11 / 11_scan018.tex / line 0** — W-000153 actual42 diagonal-class reconstruction
+  Reading/disposition: Author explicitly leaves axioms and verification to be completed. Check: Actual11/42 describes a functor sending a simplicial graded bivariant objectA(*) to its underlying graded algebraA and a diagonal classDelta in(A tensor A)^d(A). Its claim of full faithfulness is immediately qualified by the bracket il convient de préciser les axiomes à mettre sur ceDelta and the marginal à vérifier. These two qualifications are visibly present. No precise target-category axioms or reconstruction inverse are supplied in the inspected paragraph, so this record verifies the author’s qualification and leaves the reconstruction claim open; it does not assert a counterexample or a categorical separation. The nominal11/18 and11/37 are source-English invariant-theory pages and contain neither quotation. Certainty: sure; classification: claim location error; author verification note.
+
+- **11 / 11_scan037.tex / line 0** — W-000155 actual42 diagonal-class reconstruction
+  Reading/disposition: Author explicitly leaves axioms and verification to be completed. Check: Actual11/42 describes a functor sending a simplicial graded bivariant objectA(*) to its underlying graded algebraA and a diagonal classDelta in(A tensor A)^d(A). Its claim of full faithfulness is immediately qualified by the bracket il convient de préciser les axiomes à mettre sur ceDelta and the marginal à vérifier. These two qualifications are visibly present. No precise target-category axioms or reconstruction inverse are supplied in the inspected paragraph, so this record verifies the author’s qualification and leaves the reconstruction claim open; it does not assert a counterexample or a categorical separation. The nominal11/18 and11/37 are source-English invariant-theory pages and contain neither quotation. Certainty: sure; classification: claim location error; author verification note.
+
+- **138 / 138_scan002.tex / line 25** — Supplied TikZ photograph surrogate
+  Reading/disposition: Use exact native photograph crop; no geometry reconstructed. Check: Native photograph shows a large interlocked wooden-frame model, a smaller frame model at lower left and another partly visible at right; the supplied rendered polygon paths alter the central crossings. Both the source crop and a render of the supplied TikZ were actually viewed. Asset pixel provenance is in FIGURE_ASSETS.tsv; the diagnostic twofold detail is closeups/EXTRA-B-0004.jpg. Certainty: sure; classification: figure fidelity correction.
+
+- **138 / 138_scan002.tex / line 44** — Supplied TikZ photograph surrogate
+  Reading/disposition: Use exact native photograph crop; no geometry reconstructed. Check: Native photograph shows a dense polyhedral aggregate with varied projected cell shapes and overlaps; the supplied rendered repeated polygon construction changes those cells and their arrangement. Both the source crop and a render of the supplied TikZ were actually viewed. Asset pixel provenance is in FIGURE_ASSETS.tsv; the diagnostic twofold detail is closeups/EXTRA-B-0005.jpg. Certainty: sure; classification: figure fidelity correction.
+
+- **57 / 57_scan165.tex / line 8** — $(A/N$-module
+  Reading/disposition: $(A/N)$-module. Check: The source crop visibly lacks the closing parenthesis before the hyphen. Punctuation slip retained. Certainty: sure; classification: author punctuation slip retained.
+
+- **57 / 57_scan223.tex / line 7** — J_x described as transport from E_x to E_y
+  Reading/disposition: J_y. Check: The source prints x, while the same-leaf section formula and displayed naturality equation name J_y; J_x is explicitly the identity. The two-point product example distinguishes their actual outputs. Certainty: sure; classification: author index slip retained.
+
+- **57 / 57_scan267.tex / line 12** — f'_j\ne0
+  Reading/disposition: f'_i\ne0 in the running local notation. Check: The ink has a descending j after a string of i-indexed restrictions. The stated unit property makes every relevant restriction nonzero, so the mathematical nonvanishing alone does not justify replacing the literal j. Certainty: likely; classification: author index variation retained.
+
+- **57 / 57_scan295.tex / line 5** — X determines a diangle of order2 iff 2xi eta=0
+  Reading/disposition: The scalar identity satisfies the condition but has quotient order1. Check: For X=1_E, xi=1, eta=0, the condition holds and q(X)=H is the identity. This is an explicit counterexample to the literal exact-order equivalence. Certainty: sure; classification: author assertion slip retained.
+
+- **57 / 57_scan299.tex / line 7** — Coprime a,b and s(a/b)=a/b imply s(a)=a and s(b)=b
+  Reading/disposition: A common nonzero scalar remains until normalization. Check: With a=iX,b=i and complex conjugation fixing the real transcendental X, the ratio is fixed while both polynomials change sign. The diagonal scalar action preserves a/b; monic denominator normalization removes that freedom. Certainty: sure; classification: author proof gap retained.
+
+- **68 / 68_scan028.tex / line 18** — E(y) contains epsilon(x)
+  Reading/disposition: Current final epsilon reading is supported; earlier E was overwritten.. Check: W-000189/190: darker two-lobed epsilon overlays lighter straight E strokes. Adjacent E and the proof-ending epsilon were compared directly. Appending y to the displayed path preserves its initial epsilon(x), agreeing with the membership statement. Certainty: sure; classification: our older uncertainty resolved in current base; source retained.
+
+- **68 / 68_scan030.tex / line 21** — G0(j) intersection G0(jprime)=empty; N admissible against both
+  Reading/disposition: Finite neutral positions allowed; retain the written definitions.. Check: W-000191/192: the actual previous-page definition includes finite terminal non-wins. The explicit game C={t}, R=empty, both G0 targets empty has one maximal play of length0 and t in N. The claim is a correction to an imposed convention, not a demonstrated slip in his statement. Certainty: sure; classification: claim interpretation; no source error found at this locus.
+
+- **68 / 68_scan005.tex / line 10** — return from y to x; par le lemme on a aussi x in G(j)
+  Reading/disposition: The quoted return-case split is present.. Check: W-000185/186: direct source reading confirms the reported division and lemma reference. The claim does not name a false statement; no mathematical repair is made. Certainty: sure; classification: claim accurately reports source; no error specified.
+
+- **68 / 68_scan022.tex / line 0** — unfinished work named at14,17,32
+  Reading/disposition: Actual named loci verified; nominal22 is a pointer mismatch.. Check: W-000187:14 has only a heading;17 has an unfinished bracket in its rotated portion;32 ends in an incomplete line. No wording of doubt is inserted. Certainty: sure; classification: our metadata pointer; source extent retained.
+
+- **94 / 94_scan012.tex / line 8** — f(x)=0 entraîne x=0; f(x-y) is a distance
+  Reading/disposition: The definition needs f(0)=0 as well.. Check: W-000195/W-001110: on Q the constant function1 satisfies all three printed clauses but has d(x,x)=1. The one-way implication is correctly transcribed; the omitted normalization is flagged without insertion. Certainty: sure; classification: his omitted normalization; source retained.
+
+- **94 / 94_scan012.tex / line 22** — tout élément n.1 est une racine de l’unité
+  Reading/disposition: The root-of-unity argument applies to the nonzero prime-field elements; zero requires its own case.. Check: W-000195/W-001111: in F2,2.1=0 and every positive power of0 remains0 rather than1. The universal wording is visibly printed and remains unchanged. Certainty: sure; classification: his omitted zero case; source retained.
+
+- **94 / 94_scan012.tex / line 6** — deleted C before Valeurs
+  Reading/disposition: C overtyped by V in the same character cell.. Check: W-005327: the two letter outlines occupy the same position. The supplied overtyped macro represents that substitution and preserves the uncertain-free old and replacement letters; the translated initial is handled in the aligned English line. Certainty: sure; classification: our markup represented overtyping as preceding deletion; corrected.
+
+- **54 / 54_scan008.tex / line 17** — Gamma / barred Gamma in the intersection paragraph
+  Reading/disposition: Both current language lines already match the Greek source labels.. Check: W-000196/W-001113: the earlier English T mismatch is absent from the current base; image strokes support Gamma. No author error is established by the generic heading. Certainty: sure; classification: earlier translation discrepancy already corrected.
+
+- **62 / 62_scan051.tex / line 7** — des disperser; auxilliaires
+  Reading/disposition: Literal source spellings retained.. Check: W-000197: enlarged typewritten source has des before disperser and the doubled l in auxilliaires. These source wordings are preserved; the generic Slips heading supplies no specified mathematical error. Certainty: sure; classification: his source grammar and spelling retained.
+
+- **62 / 62_scan051.tex / line 0** — On montrerait facilement l’uniformité; facile à vérifier
+  Reading/disposition: Actual source62/PDF67 contains these remarks.. Check: W-000198/W-000199: nominal51 was read in full and contains the completion paragraph. On actual67 the quoted remarks and double-zero explanation are visible; the displayed e-values give the recorded k-squared constant. The remarks do not identify an author error. Certainty: sure; classification: wrong nominal pointer; actual-source remark verified.
+
+- **158 / 158_scan081.tex / line 0** — eta-like indices and extra alpha on actual77
+  Reading/disposition: Retain the observed indices and alpha; intended correspondences are unresolved.. Check: W-000200/W-000201/W-000206: actual77 has the stated ink, while nominal81 is a complete printed meeting announcement. The lower drawing names eta in X; no explicit equality on this sheet proves a global xi-prime replacement. The parallel slice terms do not establish that the visible alpha must be deleted. Certainty: sure; classification: wrong nominal pointer; possible source notation discrepancy left open.
+
+- **158 / 158_scan081.tex / line 0** — asph. (à vérifier) on actual72
+  Reading/disposition: The literal qualification is present.. Check: W-000202/W-000203/W-000204/W-000205: actual72 confirms the annotation beside the two slice terms. Its words explicitly reserve verification; the quoted remark supplies no proved error. Certainty: sure; classification: wrong nominal pointer; actual-source qualification verified.
+
+- **60 / 60_scan008.tex / line 9** — mu nonzero; witness(M/m)sum epsilon_si
+  Reading/disposition: The zero function needs a separate nonzero witness.. Check: W-000207/W-000208: the literal clauses are correctly read. For G={e},g=1,f=0, K is empty; the nonnegative supremum convention gives M=0 and the displayed witness is zero. The nonzero atom epsilon_e instead belongs to A(0,g). No source correction applied. Certainty: sure; classification: his omitted zero case in witness; source retained.
+
+- **60 / 60_scan010.tex / line 37** — gamma(mu)f=0 only if mu=0 et f=0
+  Reading/disposition: The finite-positive-sum calculation gives the disjunction ou.. Check: W-000209/W-000210/W-001138: et is visibly typed. The one-point-group examples with exactly one zero factor contradict the conjunction. A positive summand evaluated at s_j y proves positivity for two nonzero positive factors. The source et remains in both languages. Certainty: sure; classification: his conjunction slip; correct literal reading retained.
+
+- **60 / 60_scan020.tex / line 5** — C=Z+pB and quotient-dimension conclusion
+  Reading/disposition: The all-orders degree bound is supported.. Check: W-000211/W-000212: the quantifier is on22; explicit conductor, trace-dual and multiplication maps give dimensions1 and n-1. Quadratic trace-dual bases give the other direction. Detailed exact quotient maps and calculations: out/work/reviewer_c/CHECKS_60_020_030.md. Certainty: sure; classification: correct reading; proposed error not established.
+
+- **60 / 60_scan022.tex / line 15** — All nonzero primary ideals pseudo-invertible; hint p squared
+  Reading/disposition: The criterion follows at the stated height-one localizations.. Check: W-000213/W-000216: localizing prime ideals makes maximal ideals principal and yields DVRs; the reverse direction uses the normal semilocal rings. The hint is retained. Detailed exact quotient maps and calculations: out/work/reviewer_c/CHECKS_60_020_030.md. Certainty: sure; classification: correct reading; local criterion verified.
+
+- **60 / 60_scan022.tex / line 9** — (q:p)/q is a simple C-module
+  Reading/disposition: Simplicity must be checked in the local socle context.. Check: W-000214/W-000215: C=Q[x,y],q=p=(x) is prime and irreducible with q:q=C, but its quotient Q[y] has the proper submodule yQ[y]. The exact localization map to Q(y) explains the missing qualification. Detailed exact quotient maps and calculations: out/work/reviewer_c/CHECKS_60_020_030.md. Certainty: sure; classification: his omitted localization; source retained.
+
+- **60 / 60_scan022.tex / line 9** — (A/p)-module
+  Reading/disposition: The natural socle scalar quotient is C/p.. Check: W-001139: A is visibly typed. The map C->C/p acts on the socle; restriction to a subring A factors through A/(p intersect A). The literal algebra letter is retained. Detailed exact quotient maps and calculations: out/work/reviewer_c/CHECKS_60_020_030.md. Certainty: sure; classification: his algebra-letter slip; source retained.
+
+- **60 / 60_scan022.tex / line 11** — q_i component of C; pi C:m_i=q_i:m_i
+  Reading/disposition: The decomposition is of pi C and the asserted global ideal equality fails.. Check: W-001140: the Gaussian-integer example gives m2 versus C. Multiplication by2-i identifies the socle quotients and localization makes the factor a unit. Neither source wording is silently repaired. Detailed exact quotient maps and calculations: out/work/reviewer_c/CHECKS_60_020_030.md. Certainty: sure; classification: his omitted factor and false global colon equality; source retained.
+
+- **60 / 60_scan024.tex / line 13** — Non-height-one support gives chi0; height1 uses degree_A(q)
+  Reading/disposition: The support vanishing is verified; the minimum-power coefficient can fail.. Check: W-000217/W-000218: explicit local unit arguments give zero local lengths for nonzero higher-support ideals. The cusp ideal t4C has A-length4 but source degree3. Both original clauses remain. Detailed exact quotient maps and calculations: out/work/reviewer_c/CHECKS_60_020_030.md. Certainty: sure; classification: correct vanishing branch; his height-one coefficient error retained.
+
+- **60 / 60_scan030.tex / line 9** — Least symbolic exponent defines the primary degree
+  Reading/disposition: The cusp quotient has least exponent3 and colength4.. Check: W-000219/W-000220/W-001141: source words and raised exponent match the transcription. The ideal t4C is explicitly invertible, yet the displayed criterion compares3 with4. The degree definition is not replaced. Detailed exact quotient maps and calculations: out/work/reviewer_c/CHECKS_60_020_030.md. Certainty: sure; classification: his least-power definition invalidates criterion; source retained.
+
+- **60 / 60_scan034.tex / line 11** — 1<=k<=n in e_k<=e_(k+1)
+  Reading/disposition: The adjacent-term comparison needs a last supplied index.. Check: W-000221/W-000222/W-001145: at k=n the right side is e_(n+1), whose definition needs d_(-1). The ink is clear and the endpoint remains literal. Certainty: sure; classification: his endpoint overshoot; source retained.
+
+- **60 / 60_scan034.tex / line 11** — d_k(N,M)>=d_(k+1)(N,M) for arbitrary lattices
+  Reading/disposition: Signed fractional-lattice divisors need not satisfy this order.. Check: W-001144: the exact example M=Z,N=(1/2)Z,c=2 gives d0=-[2] and d1=0, using the printed definition. The source greater-or-equal remains in both languages. Certainty: sure; classification: his signed-divisor overstatement; source retained.
+
+- **60 / 60_scan048.tex / line 0** — Nominal semilocal module argument; alternate rational-coefficient letter
+  Reading/disposition: The quoted parity paragraph needs a different source location.. Check: W-000223/W-000224: full nominal page agrees with the current transcription. Actual16/PDF47-50 and60/PDF16 were also inspected; the claimed determinant sentence was not found. Source error cannot be adjudicated from the notes alone. Certainty: sure; classification: wrong or insufficient pointer; source claim unresolved.
+
+- **60 / 60_scan064.tex / line 22** — d_k(M/N) subset d_k(M)
+  Reading/disposition: The literal relation has the opposite direction from the computed example.. Check: W-000225/W-001149: the sign is correctly read. For A=Q[x], the explicit quotient A/(x^2)->A/(x) gives d0 ideals(x^2) and(x); x is absent from(x^2). Literal source relation retained in both languages. Certainty: sure; classification: his reversed inclusion; correct literal reading retained.
+
+- **44 / 44_scan007.tex / line 0** — Nominal Commentaires on graph and root terminology; jets paragraph on actual60/14
+  Reading/disposition: The claim describes an editorial directive on another sheet.. Check: W-000226: the full nominal transcription agrees with the image. Actual60/PDF14 is byte-identical to the inspected recovered image, hash74e7d60405321ce233c763d3b6efad4946377926f6a4fc0a1bc9fdcf3c6a5c40. The source phrases about jets, the algebraic case and finite support are directly read. No theorem-error claim is supplied; actual source left unchanged. Certainty: sure; classification: wrong nominal pointer; actual directive verified; no demonstrated author error.
+
+- **98 / 98_scan015.tex / line 19** — (X_{-i}-X)\times u
+  Reading/disposition: (X_{-u}-X)\times u. Check: W-000316 and W-000831: the native crop has a detached dot and serifed i, confirmed against the same-page i=1. The preceding formula has X_-u. The explicit composite A -> A times A -> A, a -> (a,u) -> a+u, gives the translate indexed by -u. Keep the second printed -i. Certainty: sure; classification: his translation-index slip; corrected transcription follows dotted ink.
+
+- **98 / 98_scan023.tex / line 16** — \unsure{\mathfrak{o}|\theta}
+  Reading/disposition: \mathfrak{o}. Check: W-000317: a horizontal stroke crosses the first closed oval, unlike the later open-tailed o signs. The local-ring role suggests o, but the literal crossed form remains an explicit theta/o doubt. Certainty: possible; classification: unresolved first local-ring sign.
+
+- **98 / 98_scan023.tex / line 20** — \sum_{j=\infty}^{\infty}
+  Reading/disposition: \sum_{j=0}^{\infty}. Check: W-000835: two connected loops are clear in the lower bound. The preceding monomial enumeration starts0 and the later vanishing conditions include c_0. Evaluation at P sends the constant function1 to1, represented by c_0=1. Preserve the printed infinity bound. Certainty: sure; classification: his summation-bound slip; transcription follows ink.
+
+- **133 / 133_scan011.tex / line 45** — (\mathrm M_i)_{i\in i}
+  Reading/disposition: (\mathrm M_i)_{i\in\mathrm I}. Check: W-000320: a separate dot and short stem show lowercase i in the index-set slot. The next line explicitly uses J subset I. The literal lowercase i is retained. Certainty: likely; classification: his index-set case slip; transcription follows ink.
+
+- **133 / 133_scan011.tex / line 48** — \mathrm N_j
+  Reading/disposition: \mathrm M_j. Check: W-000837: N has one diagonal between two stems. The family earlier in the lemma is M_i, and the selected index set is J subset I; no N family is supplied. Preserve the printed N. Certainty: likely; classification: his summand-name slip; transcription follows ink.
+
+- **133 / 133_scan015.tex / line 17** — \prod_{v\in\Omega}\operatorname{LW}(\mathrm K)
+  Reading/disposition: \prod_{v\in\Omega}\operatorname{LW}(\mathrm K_v). Check: W-000842: the closing parenthesis directly follows K; no v is printed. The preceding two clauses explicitly calculate LW(K_v), and their product is the stated r real-place factors. Keep the missing local subscript as source ink. Certainty: sure; classification: his omitted local-field subscript; transcription follows ink.
+
+- **33 / 33_scan009.tex / line 13** — mod. deg.2
+  Reading/disposition: Recover the source cutoff convention before any change. Check: The quadratic term xy maps to zero in A/I^2 but remains nonzero in I^2/I^3. The additive and matrix-multiplicative laws have the same first-order image and different brackets. This establishes the needed information without assigning the source abbreviation an unverified meaning. Certainty: possible; classification: convention unresolved; source retained.
+
+- **33 / 33_scan009.tex / line 7** — \Delta:U(M)
+  Reading/disposition: \Delta:\unsure{\breve U|\widetilde U}(M). Check: There is a separate curved stroke above the U, with a pronounced rising right end. Its presence is certain; its accent type and role are not established on this leaf. Certainty: sure for presence; open for type; classification: omitted source mark restored with doubt.
+
+- **33 / 33_scan053.tex / line 16** — f_{V'}
+  Reading/disposition: f'_V. Check: The prime is visibly at the V level in the family, although the preceding restriction definition primes f. The precise restriction map is (f,f-prime)->(r_VU f,r_VU f-prime). Certainty: sure for placement; likely for intended notation; classification: author prime-placement slip retained.
+
+- **33 / 33_scan053.tex / line 20** — and hence f=f-prime
+  Reading/disposition: and hence tilde-f=tilde-f-prime at this fixed-point step. Check: The observed equality omits the tildes. Injectivity is applied to classes in the neighborhood colimit. Projection Q^2->Q gives an explicit fixed-point restriction that identifies distinct global arrows; the following cover step addresses global equality. Certainty: sure; classification: author notation shortcut retained.
+
+- **33 / 33_scan075.tex / line 16** — 3<=i<=8 for (alpha_i|alpha_{i+1})
+  Reading/disposition: 3<=i<=7. Check: Eight roots are defined. The exact8x8 Gram matrix verifies the consecutive pairings3 through7; the printed endpoint8 invokes an undefined ninth root. Certainty: sure; classification: author index-bound slip retained.
+
+- **33 / 33_scan075.tex / line 16** — coefficients tous >0
+  Reading/disposition: coefficients >=0. Check: The basis matrix has determinant-1. The source-positive simple root alpha1 has unique coordinate tuple(1,0,0,0,0,0,0,0), exhibiting zero coefficients. Certainty: sure; classification: author strict-inequality slip retained.
+
+- **33 / 33_scan075.tex / line 16** — alpha1+alpha2 is alpha1 with epsilon1 and epsilon2 interchanged
+  Reading/disposition: alpha1+alpha3. Check: The explicit coordinate-swap matrix P12 sends alpha1 to alpha1+alpha3; its norm squared is2. The printed sum alpha1+alpha2 has norm squared4. Certainty: sure; classification: author root-index slip retained.
+
+- **33 / 33_scan077.tex / line 6** — 2rho=5epsilon1+3epsilon2+epsilon3+9epsilon4
+  Reading/disposition: coefficient11 on epsilon4. Check: The four source79 weight identities give twice their sum as epsilon tuple(5,3,1,11) and simple-root tuple(16,30,42,22), the latter matching source77. The printed9 is retained. Certainty: sure; classification: author coefficient slip retained.
+
+- **33 / 33_scan101.tex / line 5** — \sum_{\in G_I}
+  Reading/disposition: \sum_{\sigma\in G_I}. Check: The crop shows the membership sign immediately before G_I, with no sigma. The summand and preceding quantified sentence make the intended variable recoverable; the source abbreviation is retained. Certainty: sure; classification: source summation-variable omission retained.
+
+- **68 / 68_scan028.tex / line 18** — E(y) contains epsilon(x)
+  Reading/disposition: Current final epsilon reading is supported; earlier E was overwritten.. Check: W-000189/W-000190: darker two-lobed epsilon overlays lighter straight E strokes. Adjacent E and the proof-ending epsilon were compared directly. Appending y to the displayed path preserves its initial epsilon(x), agreeing with the membership statement. Certainty: sure; classification: our older uncertainty resolved in current base; source retained.
+
+- **68 / 68_scan030.tex / line 21** — G0(j) intersection G0(jprime)=empty; N admissible against both
+  Reading/disposition: Finite neutral positions allowed; retain the written definitions.. Check: W-000191/W-000192: the actual previous-page definition includes finite terminal non-wins. The explicit game C={t}, R=empty, both G0 targets empty has one maximal play of length0 and t in N. The claim is a correction to an imposed convention, not a demonstrated slip in his statement. Certainty: sure; classification: claim interpretation; no source error found at this locus.
+
+- **68 / 68_scan005.tex / line 10** — return from y to x; par le lemme on a aussi x in G(j)
+  Reading/disposition: The quoted return-case split is present.. Check: W-000185/W-000186: direct source reading confirms the reported division and lemma reference. The claim does not name a false statement; no mathematical repair is made. Certainty: sure; classification: claim accurately reports source; no error specified.
+
+- **11 / 11_scan052.tex / line 0** — Slips heading and truncated verifier remark
+  Reading/disposition: No erroneous expression is supplied by the heading; actual verifier note is on scan57.. Check: W-000161/W-000162: the complete nominal page is correctly transcribed. The heading supplies no concrete mathematical claim. The actual57 annotation was read directly and requests verification; it does not assert a falsehood. Linked detailed check W-000163. Certainty: sure; classification: generic heading superseded; duplicate source annotation; no demonstrated author error.
+
+- **68 / 68_scan002.tex / line 12** — Inserted domain C minus C0; early and later barred complements
+  Reading/disposition: Each written convention is preserved literally.. Check: W-000183/W-000184: scan2 adds C minus C0 to the domain of i, scan3 gives C minus C(j), and scan24 gives(C minus C0) minus C(j). Their exact relation is the disjoint addition of C0, because C(j) lies in C minus C0. Current readings agree with these sources. No erroneous expression is established; the separate Hua text was not checked. Certainty: sure; classification: correct literal conventions; revision compared; no demonstrated author error.
+
+- **68 / 68_scan022.tex / line 0** — Level-set assertion with condition K
+  Reading/disposition: The proposed counterexample fails the displayed condition K.. Check: W-000188: the reading is correct. The proposed family on Z/3 is closed under the computed convolutions but has only singleton indicator members. Actual scan21 requires indicator members of every finite cardinality up to cardG, so the proposed family omits its cardinality2 and3 requirements. This supplied example does not establish an error in the source statement with K. The proof of the complete source assertion is not certified. Certainty: sure; classification: correct literal reading; metadata counterexample lacks the source hypothesis; no author verdict.
+
+- **1 / 1_scan064.tex / line 0** — Repeated source labels22 and5 retained.
+  Reading/disposition: preserve literal source; use explicit source location and map calculations. Check: Scan56 has two circled22 labels, attached to the positive-square-root trace formula and the dual supremum formula. Scan62 labels the determinant norm formula5; the overlying slip on63 labels its ordered wedge-basis formula5. Unique locators are the explicit tuples (cote1,scan56,line48), (1,56,58), (1,62,norm display), (1,63,basis display). The source labels remain unchanged. Certainty: sure; classification: source numbering and locator check.
+
+- **1 / 1_scan064.tex / line 0** — Photographed corner sequence and fragment boundaries retained.
+  Reading/disposition: preserve literal source; use explicit source location and map calculations. Check: The individually enlarged lower corners give scan51→52,52→53,53→54,54→55,55→56,56→57,57→58,58→59,59→60,60→61,61→62,62→63; scan63 exposes supporting63 and slip64; scan64 bears65. The top of51 contains a continuation fragment before Théorème1, and64 ends En particulier, si G est un. This establishes the photographed numbering and page boundaries; the supplied report provides no further complete mathematical allegation. See EXTRA-ROOT-0001 for the enlarged glyph and adjacent-page comparison. Certainty: sure; classification: source numbering and locator check.
+
+- **1 / 1_scan064.tex / line 23** — $\frac1{\sqrt{n!}}a_n$; $\sqrt{n!}\varphi_n$
+  Reading/disposition: preserve literal source; use explicit source location and map calculations. Check: Write j_avg(w)=1/n! times the signed tensor sum, j_sum=n!j_avg, q(simple tensor)=simple wedge, and q_scaled=q/n!. Direct basis calculation gives norms1/sqrt(n!),sqrt(n!),sqrt(n!),1/sqrt(n!) respectively, q j_avg=q_scaled j_sum=id, and q_scaled T j_sum=q T j_avg. Thus the literal factors realize (j_sum,q_scaled). The referenced Chapter1 map definitions have not been located. Complete calculation: work/root_w731_normalization_certificate.md. Certainty: possible; classification: normalization convention needs Chapter1 witness.
+
+- **1 / 1_scan065.tex / line 0** — Remarque1.17; il est plausible; $1\to H\to\pi\prime\to\pi_0\to1$
+  Reading/disposition: preserve literal source with individually recorded uncertainty. Check: The exact sequence drawn in the canceled block has H as the written kernel object and π0 as quotient object. The following page returns to the proof of1.9. The supplied TODO ends mid-sentence after with a s and contains no complete proposed mathematical statement or counterexample. This decision records the located source and its cancellation; no proof of the larger contemplated extension is claimed. Certainty: sure; classification: located canceled source; truncated report.
+
+- **1 / 1_scan065.tex / line 24** — \unsure{,\ldots,}
+  Reading/disposition: preserve literal source with individually recorded uncertainty. Check: The subset-indexed polarization identity is proved in root_w65_formula_certificate.md. Its explicit n=2 check gives1, while unrestricted ordered tuples give7; the source punctuation is retained without supplying an unseen distinctness convention. Certainty: possible; classification: polarization indexing or canceled formula check.
+
+- **1 / 1_scan065.tex / line 24** — p
+  Reading/disposition: preserve literal source with individually recorded uncertainty. Check: The source bound now reads i_p literally. The argument still ends in i_(n−p). The exact subset polarization formula binds n−p indices for sign(−1)^p; this binding discrepancy is flagged, with no silent substitution of n−p into the ink. Certainty: sure; classification: polarization indexing or canceled formula check.
+
+- **1 / 1_scan065.tex / line 41** — \unsure{$u\longrightarrow\overset{n}{\Lambda}u$}
+  Reading/disposition: preserve literal source with individually recorded uncertainty. Check: The same map u↦Λ^n u occurs in the preceding live paragraph and is multiplicative and adjoint-compatible by the explicit q/j_avg computation. The relation stroke remains under uncertainty because the deletion crosses it. Certainty: possible; classification: polarization indexing or canceled formula check.
+
+- **1 / 1_scan070.tex / line 0** — $f_\ell(\sigma)=\ell^{-1}\sigma(\ell)$; $g_\ell(\sigma)=\sigma(\ell)\ell^{-1}$
+  Reading/disposition: preserve literal source; exact maps and convention checks recorded. Check: The K-isomorphism t↦t/x sends endpoints to1 and a=y/x. Lifting through z↦z^n from1 gives α_n^n=a and α_n^(n/m)=α_m. Finite fiber transport sends f_l and g_l to σ(α_n)/α_n; inverse loops give its reciprocal. Direct multiplication proves the cocycle law, and changing α_n by ε_n changes it by σ(ε_n)/ε_n. See root_w66_kummer_certificate.md. The truncated ending after co supplies no further complete allegation. Certainty: sure; classification: located cocycle convention; truncated report.
+
+- **1 / 1_scan070.tex / line 6** — $\rho_1(uv)\cdots\rho_n(uv)$
+  Reading/disposition: preserve literal source; exact maps and convention checks recorded. Check: Source65 formula10 uses Λv Λu=Λ(v∘u), fixing the local composition convention. Here u:E→F and v:F→G give v∘u:E→G. Concrete matrices u=(1,0)^t of size2×1 and v=[[1,0],[0,1],[0,0]] of size3×2 yield vu=(1,0,0)^t, while the written order has inner sizes1 and3. The displayed uv is retained and flagged. Exterior submultiplicativity gives ||Λ^n(vu)||≤||Λ^n v|| ||Λ^n u|| for the stated domains. Certainty: sure; classification: author product-order mismatch for stated domains.
+
+- **1 / 1_scan082.tex / line 3** — \unsure{degrés}
+  Reading/disposition: degrés remains plausible; middle letters unresolved. Check: The native enlarged title and an independent visual reading do not separate the middle letters of the heading noun. The exact log-coordinate calculation does not determine this word. Certainty: possible; classification: checked title uncertainty.
+
+- **1 / 1_scan089.tex / line 78** — $\sum_i\rho_i^p=\|u\|_p$
+  Reading/disposition: preserve literal source; exact variable and formula calculation recorded. Check: Source41 defines ||u||p=(Σrho_i^p)^(1/p). The scalar map t↦t^p gives Σrho_i^p=||u||p^p. For u(x)=2x and p=2, the displayed equality reads4=2. Source spelling preserved; root_w89_formula_checks.md records the calculation. Certainty: sure; classification: checked literal source formula.
+
+- **1 / 1_scan089.tex / line 16** — n
+  Reading/disposition: preserve literal source; exact variable and formula calculation recorded. Check: For u=diag(2,1), f(t)=t, n=2 and k=1, the written left n-sum is3 and the right k-sum is2. The actual source index is retained and flagged; see root_w89_formula_checks.md. Certainty: likely; classification: checked literal source formula.
+
+- **1 / 1_scan089.tex / line 35** — a
+  Reading/disposition: preserve literal source; exact variable and formula calculation recorded. Check: The literal source reads f(a)=r^p. Under the explicit coordinate renaming r=a the power function gives f(a)=a^p; the source itself retains the differing variable names. Certainty: likely; classification: checked literal source formula.
+
+- **1 / 1_scan089.tex / line 131** — Corollaire4: written function assumptions and displayed comparison
+  Reading/disposition: symmetry restriction required for the written general comparison. Check: Native hypothesis lines introduce f and give convexity of f∘exp without a symmetry word. For u=[[1,3/2],[0,1]], eigenvalues are1,1 and singular values2,1/2. The actual f(s1,s2)=s2 has f∘exp=e^t2 with positive-semidefinite Hessian and yields1≤1/2 in the written comparison. Exact matrix calculation and coordinate transposition are in root_w89_formula_checks.md; source preserved. Certainty: sure; classification: additional mathematical check of written assumptions.
+
+- **105 / 105_scan017.tex / line 26** — TAILLE MINIMUN
+  Reading/disposition: TAILLE MINIMUM. Check: A105-017-minimun: the last character is a clear N, with one diagonal; the ordinary French word is MINIMUM. Preserve the printed MINIMUN. Certainty: sure; classification: source spelling slip; transcription follows ink.
+
+- **105 / 105_scan026.tex / line 22** — ELLES NE DOIVENT DONC UTILISEES
+  Reading/disposition: ELLES NE DOIVENT DONC ETRE UTILISEES. Check: A105-026-omitted-etre: the image prints DONC UTILISEES with no ETRE. The finite modal DOIVENT takes an infinitive, while UTILISEES is a passive participle agreeing with ELLES; ETRE supplies that passive infinitive. Keep the omitted verb as printed. Certainty: sure; classification: source grammatical omission; transcription follows ink.
+
+- **8 / 8_scan035.tex / line 8** — y=f(x)
+  Reading/disposition: y=\varphi(x). Check: W-000845: clear printed f. The immediately introduced map is phi:X to Y, and x belongs to X_y=phi^-1(y) precisely for y=phi(x). The later f:Y-prime to Y has a different stated domain. Preserve f. Certainty: sure; classification: source map-name slip; transcription follows ink.
+
+- **8 / 8_scan035.tex / line 16** — P^k(X/Y,E)\otimes_{Y\prime}X\prime
+  Reading/disposition: q^*P^k(X/Y,E), q:X\prime\to X. Check: W-000846: literal lower Y-prime. The explicit projection q(y-prime,x)=x pulls back the X-based relative jet bundle. On each fiber q and x maps to(y-prime,x) are inverse and induce the matching maps on jets by composition. The source subscript is retained. Certainty: sure; classification: source pullback-base slip; transcription follows ink.
+
+- **118 / 118_scan004.tex / line 27** — 6\ 262{,}09
+  Reading/disposition: 5\ 762{,}09. Check: W-000855: exact sum of977.71,1238.10,1750.00,319.57,144.90,765.85,212.45,353.51 is5762.09. Printed subtotal6262.09 exceeds it by500.00. The following11878.09 carries that500.00 into the combined total. Preserve both printed totals; arithmetic certificate118_4_arithmetic.json. Certainty: sure; classification: source addition discrepancy; transcription follows ink.
+
+- **119 / 119_scan072.tex / line 42** — G est un groupe si et seulement si C possède des objets Hom
+  Reading/disposition: The source Hom definition needs an additional hypothesis for the stated conclusion; retain literal wording.. Check: W-001157: actual footnote7 defines only representability. In the concrete category of finite nonnegatively graded Q-vector spaces, H(V,W)_n=direct sum_i Hom(V_i,W_{i+n}) represents it by currying/evaluation. Tensor endomorphisms of the exact faithful forgetful functor are v_n maps to a^n v_n;0 is noninvertible. Full explicit equivalence to representations of the multiplicative affine line and comparison0→Hom(Q,Q) in119_72_Hom_check.md. No replacement theorem is asserted. Certainty: sure; classification: source mathematical claim fails in explicit example; transcription follows ink.
+
+- **119 / 119_scan072.tex / line 22** — la proposition4.2
+  Reading/disposition: la proposition2.2. Check: Source clearly prints4.2; same-page Proposition2.2(b) gives the local fiber-functor isomorphism followed by the stated torsor reformulation. Retain the printed number. Certainty: likely; classification: source cross-reference slip; transcription follows ink.
+
+- **119 / 119_scan139.tex / line 37** — La structure de ces derniers ... ont été déterminés
+  Reading/disposition: La structure ... a été déterminée. Check: The singular subject La structure is followed on the actual next line by plural ont été déterminés. The cancelled a été remains readable above; preserve the revised source wording and note its agreement. Certainty: sure; classification: source grammatical agreement slip; transcription follows ink.
+
+- **119 / 119_scan164.tex / line 21** — d'où $|$
+  Reading/disposition: d'où. Check: The isolated vertical mark is visible after d’où. The next displayed expression already has both absolute-value bars. Retain the unmatched source mark as a likely typing remnant. Certainty: likely; classification: source extra vertical mark; transcription follows ink.
+
+- **119 / 119_scan164.tex / line 18** — l’intégration à lieu
+  Reading/disposition: l’intégration a lieu. Check: The actual a before lieu has a visible grave accent. The source phrase uses the verb avoir; keep the printed accent and record the grammatical slip. Certainty: sure; classification: source accent slip; transcription follows ink.
+
+- **119 / 119_scan165.tex / line 34** — x=x(t))
+  Reading/disposition: x=x(t). Check: Two closing curves are visible after t, while this expression has one opening parenthesis. The coefficient formula directly above uses the coordinate functions x(t),y(t). Retain both source closings. Certainty: sure; classification: source extra parenthesis; transcription follows ink.
+
+- **119 / 119_scan165.tex / line 28** — continues dans D
+  Reading/disposition: continues dans U. Check: Source D is clear. The same definition starts with an open set U and evaluates P(gamma(t)),Q(gamma(t)) for gamma taking values in U. No identification of D with U is written on this page. Preserve D; likely domain-label slip. Certainty: likely; classification: source domain-letter slip; transcription follows ink.
+
+- **119 / 119_scan165.tex / line 30** — par la famille
+  Reading/disposition: par la formule. Check: The type clearly reads famille, including double l. What follows is the single displayed integral defining the preceding integral. Preserve the source noun; likely formule was intended. Certainty: likely; classification: source word slip; transcription follows ink.
+
+- **119 / 119_scan165.tex / line 8** — n’importe qu’elle fonction
+  Reading/disposition: n’importe quelle fonction. Check: A visible apostrophe divides qu’elle in the actual type. Preserve it; the noun fonction follows the indefinite adjective quelle. Certainty: sure; classification: source apostrophe slip; transcription follows ink.
+
+- **119 / 119_scan171.tex / line 15** — O(|u|$^\circ$
+  Reading/disposition: O(|u|). Check: The last mark is a small closed raised oval, not the descending curve of a closing parenthesis. The opening parenthesis after O therefore remains unmatched in the literal line. Keep the circle; W-000655 has the actual closeup. Certainty: sure; classification: source unmatched parenthesis and raised circle; transcription follows ink.
+
+- **119 / 119_scan171.tex / line 17** — (u .=)h+ik
+  Reading/disposition: u=h+ik. Check: The actual thin paired curves close after the equality sign, and a separate point precedes that sign. Preserve this source grouping. The following comparison uses the coordinate assignment(h,k) maps to h+ik, whose real and imaginary parts are h and k. Certainty: likely; classification: source assignment punctuation; transcription follows ink.
+
+- **119 / 119_scan172.tex / line 17** — 4^{-k}\alpha(R); \alpha(R)\leq\epsilon K
+  Reading/disposition: 4^{-k}|\alpha(R)|; |\alpha(R)|\leq\epsilon K. Check: W-001162: both later source occurrences omit the modulus bars present in the first two subdivision inequalities. Their actual iteration is |alpha(R)|/4^k≤|integral_gamma(k)f dZ|≤epsilon K4^-k, K=2(a+b)sqrt(a²+b²). Thus the combined scalar bound is |alpha(R)|≤epsilon K. Keep the source expressions. Certainty: sure; classification: source omitted modulus bars; transcription follows ink.
+
+- **119 / 119_scan172.tex / line 12** — |\alpha(R^{(1)}|
+  Reading/disposition: |\alpha(R^{(1)})|. Check: The enlarged source contains the raised close after1 and then the absolute-value bar. No separate baseline close for alpha( appears. Retain the source omission. Certainty: sure; classification: source unmatched parenthesis; transcription follows ink.
+
+- **119 / 119_scan172.tex / line 15** — sere
+  Reading/disposition: sera. Check: The source last letter is e with its middle bar, not a. Keep the typed future-tense slip. Certainty: sure; classification: source word slip; transcription follows ink.
+
+- **119 / 119_scan172.tex / line 21** — désuit
+  Reading/disposition: déduit. Check: The source has a clear s between accented e and u. Keep that typed letter. Certainty: sure; classification: source word slip; transcription follows ink.
+
+- **119 / 119_scan172.tex / line 26** — d’iù
+  Reading/disposition: d’où. Check: The source letter after the apostrophe is i, followed by grave-accented u. Keep the printed typo. Certainty: sure; classification: source word slip; transcription follows ink.
+
+- **119 / 119_scan172.tex / line 27** — quelque soit Z
+  Reading/disposition: quel que soit Z. Check: The source line visibly joins quelque before soit Z. Retain that spelling; the grammatical construction here separates quel and que. Certainty: sure; classification: source word-spacing slip; transcription follows ink.
+
+- **119 / 119_scan170.tex / line 23** — (h,k) maps to ak+bk
+  Reading/disposition: (h,k) maps to ah+bk. Check: Read-only neighboring-source finding for W-001160. Both k glyphs are clear in A119-170-linear-map.jpg. Compare the explicit maps L(h,k)=ak+bk and M(h,k)=ah+bk in the next display: at a=1,b=0,(h,k)=(1,0), L=0 and M=1. Preserve source text; its owner can record the TODO alias. Certainty: sure; classification: source linear-map coordinate slip; transcription follows ink.
+
+- **119 / 119_scan170.tex / line 9** — Les fonctions dérivables rencontrés
+  Reading/disposition: Les fonctions dérivables rencontrées. Check: Actual type ends rencontrés with one e before s. The feminine plural subject fonctions calls for rencontrées; retain the literal source form. Certainty: sure; classification: source grammatical agreement slip; transcription follows ink.
+
+- **33 / 33_scan117.tex / line 21** — and V
+  Reading/disposition: and U. Check: The inserted character is visibly V, whereas the proposition introduces U and then uses U->US->(US)_p. The literal V is retained with the name mismatch identified. Certainty: sure for glyph; likely for intended variable; classification: author variable-name slip retained.
+
+- **33 / 33_scan131.tex / line 3** — a^s in I and a^(s+1) not in I
+  Reading/disposition: the excluded power likely s-1. Check: Multiplication m_a:I->I sends a^s to a^(s+1), proving the printed pair of assertions incompatible. The crop confirms plus1; no formula has been silently corrected. Certainty: sure for inconsistency; likely for intended cutoff; classification: author ideal-power slip retained.
+
+- **33 / 33_scan131.tex / line 7** — final y_1^*
+  Reading/disposition: final y_b^*. Check: The final subscript is visibly1. The source coefficient family has indices1 through b; the monic-polynomial coefficient map sends coordinate b to its constant term. Certainty: sure for glyph; likely for intended index; classification: author coefficient-index slip retained.
+
+- **33 / 33_scan139.tex / line 5** — minimal basis of R
+  Reading/disposition: minimal basis of M in the proof. Check: The source explicitly reuses z1,...,zn as a basis of M. The displayed generator map R^n->R has image M and excludes1, so it is not a module generating set of R. Ring-basis shorthand remains a possible source convention; literal R retained. Certainty: sure for glyph and module map; convention open; classification: author ring-for-ideal wording retained.
+
+- **33 / 33_scan139.tex / line 27** — M1=NS
+  Reading/disposition: M1=NS_N=NR1. Check: The factor is visibly plain S. Under S->S_N the extended ideal is NS_N. For R=Q[x,y]_(x,y), S=R[y/x], t=y/x and N=(x,t), t/(1+t) lies in NS_N but not S, by reduction x->0 and evaluation t=-1. The source localization notation is retained. Certainty: sure for literal factor; likely for intended extension; classification: author localization notation omission retained.
+
+- **33 / 33_scan173.tex / line 6** — given x in R
+  Reading/disposition: given x in barred R. Check: The source glyph has no bar. The literal statement is witnessed by y=x; the stronger proof statement quantifies over barred R. Both the scan and the distinction in quantified domains are recorded without changing the source. Certainty: sure; classification: author omitted-bar wording retained.
+
+- **33 / 33_scan173.tex / line 6** — M^qR=bar M^q
+  Reading/disposition: M^q barred R=bar M^q. Check: Under t->s^2-1 from Q[t]_(t) to Q[s]_(s-1), the element t^q*s lies in the extended ideal but not in Q(t). The source has no bar; the proof opening has the expected barred factor. Certainty: sure; classification: author extension-ring bar omission retained.
+
+- **33 / 33_scan173.tex / line 8** — bar M^(q-1)=M^(q-1)R
+  Reading/disposition: bar M^(q-1)=M^(q-1) barred R. Check: The second bare factor is independently visible in W-000919_second. The same explicit extension t->s^2-1 demonstrates the discrepancy for q>1. Certainty: sure; classification: author repeated extension-ring bar omission retained.
+
+- **33 / 33_scan177.tex / line 8** — C without subscript n in odd integrand
+  Reading/disposition: C_n. Check: The enlarged C has blank space beneath it; n is present in the denominator and even integrand. This flags the missing family index without asserting an integral value or resolving reference18a. Certainty: sure for glyph; likely for intended family member; classification: author subscript omission retained.
+
+- **33 / 33_scan179.tex / line 19** — KL=Kf
+  Reading/disposition: KJ rho=Kf. Check: The source has capital L. For J=K=I, f=0, L=0, the literal equation is true for every rho while the source original equation has only rho=0. The source typo is retained. Certainty: sure; classification: author equation-name slip retained.
+
+- **33 / 33_scan179.tex / line 15** — KJ=Kf
+  Reading/disposition: KJ rho=Kf. Check: The crop shows no rho between J and equals. The same page gives the full equation KJ rho=Kf and the residual map rho->K(J rho-f). Certainty: sure; classification: author equation-argument omission retained.
+
+- **117 / 117_scan011.tex / line 10** — 830,70; written right total3095,90
+  Reading/disposition: Right-column arithmetic total3595,90; source total retained. Check: All five amounts were read in the native rotated scan and1.4x column crop. Their exact decimal sum is3595.90,500.00 above3095.90. The source8 is physically clear against same-leaf3/8 comparisons. Certainty: sure; classification: source arithmetic discrepancy retained.
+
+- **63 / 63_scan072.tex / line 8** — sum lower bounds u=1, with powers n
+  Reading/disposition: Consistently bound exponent index; literal u retained. Check: For e=1 and x=1/2, at the fixed free exponent n=1 the literal summand indexed by u is constantly1/2; its firstN terms sum toN/2 and diverge. In the corresponding geometric sequence indexed by its exponent, the firstN terms sum to1-2^(-N). The source writes u at every lower bound and n in every power. That precise mismatch is retained rather than silently binding the free n. Certainty: sure; classification: author repeated summation-index mismatch retained.
+
+- **63 / 63_scan072.tex / line 10** — sum lower bounds u=1, with powers n
+  Reading/disposition: Consistently bound exponent index; literal u retained. Check: For e=1 and x=1/2, at the fixed free exponent n=1 the literal summand indexed by u is constantly1/2; its firstN terms sum toN/2 and diverge. In the corresponding geometric sequence indexed by its exponent, the firstN terms sum to1-2^(-N). The source writes u at every lower bound and n in every power. That precise mismatch is retained rather than silently binding the free n. Certainty: sure; classification: author repeated summation-index mismatch retained.
+
+- **63 / 63_scan072.tex / line 12** — sum lower bounds u=1, with powers n
+  Reading/disposition: Consistently bound exponent index; literal u retained. Check: For e=1 and x=1/2, at the fixed free exponent n=1 the literal summand indexed by u is constantly1/2; its firstN terms sum toN/2 and diverge. In the corresponding geometric sequence indexed by its exponent, the firstN terms sum to1-2^(-N). The source writes u at every lower bound and n in every power. That precise mismatch is retained rather than silently binding the free n. Certainty: sure; classification: author repeated summation-index mismatch retained.
+
+- **63 / 63_scan089.tex / line 21** — 2a2
+  Reading/disposition: 2r*a2. Check: The literal source omits r. Expanding a2*(u²X+r)² gives X coefficient2*a2*u²*r. The full displayed transformation was checked symbolically; the identity substitution already exposes the printed excess2*a2. See elliptic_checks_63.txt. Certainty: sure; classification: author omitted coefficient factor retained.
+
+- **63 / 63_scan091.tex / line 21** — b8=a4²-a2*a6
+  Reading/disposition: b8=a2*a6-a4². Check: The source87 defining polynomial reduces through Z[a_i]->F3[a2,a4,a6],a1=a3=0, to a2*a6-a4². The printed signs are reversed. Literal source retained; exact reduction and a smooth F3 example are recorded in elliptic_checks_63.txt. Certainty: sure; classification: author invariant sign reversal retained.
+
+- **63 / 63_scan091.tex / line 23** — c6=a2³
+  Reading/disposition: c6=-a2³. Check: The source88 formula starts -c6. Reduction modulo3 with a1=a3=0 leaves -c6=a2³. The source91 sign omission is visibly confirmed and retained. Certainty: sure; classification: author omitted invariant minus retained.
+
+- **63 / 63_scan091.tex / line 40** — y composed with f=u³*x-prime
+  Reading/disposition: y composed with f=u³*y-prime. Check: For the smooth C/F3:y²=x³+x²+1, the literal u=1 map(X,Y)->(X,X) sends(0,1) off C to(0,0). Source x-prime is physically clear and retained; the exact map and smoothness calculation are in elliptic_checks_63.txt. Certainty: sure; classification: author coordinate-name slip retained.
+
+- **107 / 107_scan026.tex / line 26** — \unsure{5302|5802}
+  Reading/disposition: 5802 supported locally; actual worn digit unresolved. Check: Both neighboring L rows begin5821. Direct prefix comparison supports5802. The18x physical digit has broken left loops, so no numerical replacement is imposed. Certainty: high for local consistency; medium for glyph; classification: source print ambiguity retained.
+
+- **58 / 58_scan006.tex / line 7** — Bijective map of nonzero degree excluded from graded isomorphisms
+  Reading/disposition: The regularity premise is needed for uniqueness of degree.. Check: W-000922: opening58/16 permits the two-element idempotent monoid. The explicit identity on Q in degreee is both degree0 and degreee and has the same degree0 inverse.58/8 locally states regularity for uniqueness; no premise was inserted into the literal text. Certainty: sure; classification: source scope overstatement without its local regularity premise.
+
+- **58 / 58_scan008.tex / line 13** — u-prime composed with u after introducing u and v
+  Reading/disposition: The declared arrows give v composed with u.. Check: W-000923: literal u-prime is clear. The exact given source and target produce x->v(u(x)):M->M-double-prime; the later inverse has target M. Retain the source variable clash. Certainty: sure; classification: his map-label slip; correct literal reading retained.
+
+- **58 / 58_scan016.tex / line 15** — lambda such that x belongs to G
+  Reading/disposition: The component index is absent after G.. Check: W-000925: the printed bare G is clear. In Q direct-sum Q, the nonzero vector(1,0) belongs to G regardless of lambda, whereas its only nonzero homogeneous component is at0. The omitted subscript is not supplied. Certainty: sure; classification: his missing degree index; correct literal reading retained.
+
+- **58 / 58_scan018.tex / line 14** — W assigned the induced K-prime structure
+  Reading/disposition: W must admit the stated induced structure.. Check: W-000926: the irrational real line R(1,sqrt2) intersects Q^2 only in0, so its scalar-extension map0->W is not an isomorphism. The wording can carry an implicit restriction through its assigned structure; no unrestricted theorem-error verdict is claimed. Certainty: possible; classification: implicit rationality prerequisite; source wording retained.
+
+- **50 / 50_scan006.tex / line 6** — v=K-star->Gamma
+  Reading/disposition: The source equals sign is literal; the line declares the composite map.. Check: W-000930: The two printed bars are clear. The exact composite x->sigma(q(x)) identifies the map whose domain and codomain follow the equals sign. Preserve the source notation slip. Certainty: sure; classification: his map-declaration notation slip; correct literal reading retained.
+
+- **50 / 50_scan006.tex / line 6** — sigma(x)=v(x) after xi=(x)
+  Reading/disposition: sigma(q(x))=v(x), where q(x)=xi is the quotient class.. Check: W-000931: The quotient q:K-star->K-star/U is explicit. Since v vanishes on U, sigma(q(x))=v(x) is well-defined. The literal x is representative notation or an omitted class symbol; the mathematical identity is related by this exact map. Certainty: possible; classification: implicit quotient map; correct literal reading retained.
+
+- **122 / 122_scan004.tex / line 7** — x^n=1+z has a root for every n>0
+  Reading/disposition: The unrestricted quantifier fails.. Check: W-000932: The reduction Z_2->Z/8Z sends every odd square to1, while z=2,n=2 requires3. The literal source assertion is thereby refuted. Certainty: sure; classification: his unrestricted Hensel hint; correct literal reading retained.
+
+- **122 / 122_scan010.tex / line 5** — The integral-closure/example clause is repeated
+  Reading/disposition: Literal duplicated clause.. Check: W-000933: Both consecutive source lines visibly repeat the same unfinished clause; no deletion made. Certainty: sure; classification: his repeated source clause; correct literal reading retained.
+
+- **122 / 122_scan010.tex / line 13** — Strict linear compactness iff field or DVR
+  Reading/disposition: Completeness issue; cited historical definition still unverified.. Check: W-000934: The nested closed cosets approximating sqrt2 in Z_(7) have empty total intersection, by the explicit reduction and inclusion maps recorded in DECISIONS. The definition cited from chapterIII exercise21 has not been inspected. Certainty: possible; classification: definition-sensitive completeness omission; literal source retained.
+
+- **122 / 122_scan021.tex / line 10** — PGL(n)/beta(g)
+  Reading/disposition: The displayed pair uses the image subgroup beta(G).. Check: W-000938: The exact map h->h beta(G) gives the pair coordinate. The printed lower-case g is literal, and a single beta(g) is not generally a subgroup, as beta(2)^2=beta(4) in the explicit diagonal example. Certainty: sure; classification: his group-name case slip; correct literal reading retained.
+
+- **122 / 122_scan025.tex / line 20** — sigma alpha sigma-inverse = minus alpha-inverse
+  Reading/disposition: The dash is literal; its scalar/parameter role remains qualified.. Check: W-000939: Conjugation fixes the identity, while t->-t-inverse does not over Q. The scalar quotient GL(V)->PGL(V) identifies A and -A. Those exact maps explain why a projective scalar reading can erase the dash without licensing an ink deletion. Certainty: possible; classification: projective scalar or torus-parameter sign; literal source retained.
+
+- **11 / 11_scan026.tex / line 3** — Distinct positive rays imply a character killing only the first
+  Reading/disposition: The local inference fails on opposite cocharacters.. Check: W-000943: For T=G_m, lambda-one(t)=t and lambda-two(t)=t-inverse, every character t^a kills both precisely for a=0. This verifies the local mathematical gap while leaving possible earlier case exclusions unverified; printed2.21 has not been localized. Certainty: possible; classification: local proof gap with preceding-context qualification; correct literal reading retained.
+
+- **11 / 11_scan026.tex / line 4** — restriction of chi-prime to T
+  Reading/disposition: The just-defined restriction uses T-double-prime.. Check: W-000944: The exact maps are pullback chi-prime composed phi|_T on T and restriction chi-prime composed j on T-double-prime. The following extension paragraph uses the second map; the source bare T is clear and retained. Certainty: likely; classification: his omitted subgroup primes; correct literal reading retained.
+
+- **46 / 46_scan023.tex / line 19** — W\circ W\in V
+  Reading/disposition: W\circ W\subseteq V. Check: W-000964: For the one-point set X={0}, with 0 the empty set and ordered pairs encoded by Kuratowski pairs, let Delta={(0,0)} and U={Delta}. The only available W and V are Delta; Delta composed Delta and Delta inverse both equal Delta. The written membership asks Delta in Delta, which is false (their set ranks are incompatible). The actual inclusion Delta subseteq Delta holds. Thus the literal membership excludes this explicit discrete uniformity. The epsilon-shaped middle bar is retained as source ink. Certainty: sure; classification: his literal formula slip; correct source reading retained.
+
+- **46 / 46_scan023.tex / line 34** — W\circ W^{-1}\in V
+  Reading/disposition: W\circ W^{-1}\subseteq V. Check: W-000965: For the one-point set X={0}, with 0 the empty set and ordered pairs encoded by Kuratowski pairs, let Delta={(0,0)} and U={Delta}. The only available W and V are Delta; Delta composed Delta and Delta inverse both equal Delta. The written membership asks Delta in Delta, which is false (their set ranks are incompatible). The actual inclusion Delta subseteq Delta holds. Thus the literal membership excludes this explicit discrete uniformity. The epsilon-shaped middle bar is retained as source ink. Certainty: sure; classification: his literal formula slip; correct source reading retained.
+
+- **46 / 46_scan050.tex / line 6** — p^{-n}\mathbb Z_p
+  Reading/disposition: p^n\mathbb Z_p. Check: W-000970: For p=2,n=1, the written subgroup contains1/2 outside Z_2; reduction Z_2 to Z/2 has kernel2Z_2 and two cosets. The printed minus is clear and retained. Certainty: sure; classification: his literal formula slip; correct source reading retained.
+
+- **46 / 46_scan050.tex / line 6** — si f ne prend qu’un nombre fini de valeurs
+  Reading/disposition: The preceding g is the likely intended finite-value function.. Check: W-000971: The explicit p=2 construction in the decision gives epsilon=1/2<1, f with values0 and1, and f(2)=0 versus g(2)=1/2. The initial f is clear and retained. Certainty: sure; classification: his literal formula slip; correct source reading retained.
+
+- **46 / 46_scan023.tex / line 9** — d'une structures uniforme
+  Reading/disposition: d'une structure uniforme. Check: The source final s is clear in the heading, while the singular article and adjective surround it. Certainty: sure; classification: his agreement slip; correct literal reading retained.
+
+- **46 / 46_scan023.tex / line 21** — la structures uniforme
+  Reading/disposition: la structure uniforme. Check: The source repeats the plural noun under the singular article and adjective in the entourage sentence. Certainty: sure; classification: his agreement slip; correct literal reading retained.
+
+- **46 / 46_scan050.tex / line 6** — d'une ensemble X
+  Reading/disposition: d'un ensemble X. Check: The source has the feminine article before ensemble in the indicator-function sentence; the transcription correctly retains it. Certainty: sure; classification: his agreement slip; correct literal reading retained.
+
+- **100 / 100_scan032.tex / line 6** — the induced X-morphism
+  Reading/disposition: the induced S-morphism. Check: The source X is a clear two-diagonal handwritten letter, retained in the transcription. Take S=Spec(Q), X=Spec(Q(sqrt(2))), and Y_1=Y_2=S, with f and g the structure morphisms. Their product target Y_1 times_S Y_2 is S. An X-scheme structure on that target would require a Q-algebra map Q(sqrt(2))->Q; the image of sqrt(2) would square to2 in Q, which is impossible. Thus the literal X-morphism wording fails for these explicit S-morphisms. The actual pair map is the S-morphism X->S. closeups/100_032_induced_X.jpg (upright bbox752,1187,787,1226;13x;455x507). Certainty: sure; classification: his base-letter slip; correct literal source reading retained.
+
+- **119 / 119_scan178.tex / line 19** — \gamma_1 et\gamma_1
+  Reading/disposition: \gamma_0 et\gamma_1. Check: The two prose subscripts are visibly1. The actual boundary maps on the page are delta(t,0)=gamma0(t) and delta(t,1)=gamma1(t), so the named pair for that homotopy is(gamma0,gamma1). Retain the source duplication. Certainty: sure; classification: source duplicated path index; transcription follows ink.
+
+- **119 / 119_scan178.tex / line 45** — siopour tout
+  Reading/disposition: si pour tout. Check: The source type includes an extra round o between si and pour. Preserve it; it has no role in the French phrase introducing the segment condition. Certainty: sure; classification: source extra letter; transcription follows ink.
+
+- **119 / 119_scan179.tex / line 24** — U_{i,j}\cap U_{i\times1,j}
+  Reading/disposition: U_{i,j}\cap U_{i+1,j}. Check: W-000660/W-001165: actual middle glyph is a diagonal multiplication cross. The following gluing equation uses F_(i+1,j) on the adjacent cell. The two index maps i↦i×1 and i↦i+1 give0 and1 at i=0. Preserve the source cross. Certainty: sure; classification: source adjacent-index slip; transcription follows ink.
+
+- **119 / 119_scan179.tex / line 33** — intersection des unions V_j et V_(i,j+1) connexe
+  Reading/disposition: Use the difference of the strip primitives along their common parameter edge.. Check: W-001166: exact admissible disk cover in119_179_connectedness_check.md. With delta(t,u)=(t,0), omega=0, ten width1/5 cells and radius11/100 small disks, two exceptional radius11/10 disks centered(-1,1),(1,1) add an isolated upper lens. The full union intersection is separated by y=1/3; corresponding pairs still cover the common edge. The global primitive in this example is0. The note gives the explicit difference h_j(t)=f_j(t,u_(j+1))-f_(j+1)(t,u_(j+1)) and constant adjustment used on the parameter edge. Certainty: sure; classification: source connectivity inference fails for explicit cover; transcription follows ink.
+
+- **119 / 119_scan179.tex / line 33** — V_{i,j+1}
+  Reading/disposition: V_{j+1}. Check: The source V has a two-part subscript i,j+1 although the preceding definition supplies only V_j. Preserve the extra i. Certainty: sure; classification: source index or delimiter slip; transcription follows ink.
+
+- **119 / 119_scan179.tex / line 32** — \bigcup_{i=0}^{n}U_{i,j}
+  Reading/disposition: \bigcup_{i=0}^{n-1}U_{i,j}. Check: The source union runs i=0 through n. Its subdivision lists t0 through tn, and the earlier cells[t_i,t_(i+1)] run through i=n-1; no t_(n+1) is introduced. Preserve the upper n. Certainty: likely; classification: source index or delimiter slip; transcription follows ink.
+
+- **119 / 119_scan179.tex / line 29** — f_j(t,u= =F_{i,j}
+  Reading/disposition: f_j(t,u)=F_{i,j}. Check: The source prints f_j(t,u= =F_(i,j)(delta(t,u)). The first equality occupies the missing closing-parenthesis position; both signs are visible. Preserve both. Certainty: sure; classification: source index or delimiter slip; transcription follows ink.
+
+- **119 / 119_scan179.tex / line 34** — [\delta([a,b]\times\{u_{j+1}\}
+  Reading/disposition: \delta([a,b]\times\{u_{j+1}\}). Check: The last edge-image expression has an extra initial square bracket and lacks the final closing parenthesis and bracket before est connexe. The right brace around u_(j+1) remains. Preserve all literal delimiters. Certainty: sure; classification: source index or delimiter slip; transcription follows ink.
+
+- **119 / 119_scan183.tex / line 22** — f(x)\,dz
+  Reading/disposition: f(z)\,dz. Check: The source prints x inside f while the corollary and the integration variable use z. The renaming map x↦z sends f(x) to f(z), but with x fixed these coefficients need not agree: for f(w)=w and x=0, evaluation at z=1 gives f(x)=0 and f(z)=1. Preserve the literal x and record the variable slip; no change to the statement of the corollary. Certainty: sure; classification: source variable slip; transcription follows ink.
+
+- **119 / 119_scan183.tex / line 27** — 6.1.1.
+  Reading/disposition: 6.11.. Check: The actual heading has a dot between its two ones, while its formula is numbered (6.11.1) after corollary6.10. The heading is preserved as printed; 6.11 is the likely intended proposition label. Certainty: likely; classification: source numbering slip; transcription follows ink.
+
+- **63 / 63_scan088.tex / line 10** — 2^{2'}*3
+  Reading/disposition: 2^2*3 is the numerical factorization of12; side stroke retained. Check: The25x native crop resolves a detached short upright at the upper right of the exponent2. Arithmetic gives2^2*3=12, but does not explain or erase that physical stroke. Certainty: sure for ink and arithmetic; classification: unexplained source side mark retained.
+
+- **78 / 78_scan094.tex / line 14** — GROMIYKO
+  Reading/disposition: Reader-run candidate GROMYKO. Check: The native4.5x crop shows the entire I between M and Y. The suggested spelling deletes this visible character; the source spelling is retained. Certainty: sure for literal ink; classification: source name spelling retained.
+
+- **102 / 102_scan010.tex / line 5** — v(z-a_lambda)
+  Reading/disposition: w(z-i(a_lambda)) in the named extension notation. Check: The scan clearly prints v. The specified maps satisfy w∘i=v for i:K→E. For z outside i(K), subtraction of i(a_lambda) remains outside i(K), so the displayed expression uses the extension. Source reuse of v is retained rather than silently renamed. Certainty: sure for ink and restriction relation; classification: possible extension-notation reuse retained.
+
+- **102 / 102_scan010.tex / line 9** — v(P(X))
+  Reading/disposition: v-prime(P(X)) under the paragraph’s explicit naming. Check: The source has no prime at this occurrence. The constant inclusion j:K→K(X) obeys v-prime∘j=v; the argument X of P(T)=T is outside j(K), as X-a is a nonzero polynomial for every a. Unprimed source notation is retained. Certainty: sure for ink and restriction relation; classification: possible extension-notation reuse retained.
+
+- **60 / 60_scan038.tex / line 10** — Residual factorization is asserted to lift under the listed assumptions.
+  Reading/disposition: The printed hypotheses do not support the stated lifting conclusion.. Check: W-001146: Take K=Q_2, A=Z_2, k=F_2, one variable, P=X^2+2, d=2, Q=R=X and s=1. The coefficient of X in Q is1 and the reductions satisfy Pbar=X^2=Qbar Rbar. Over K-prime=Q_2(sqrt(-2)), P has two linear factors. A factorization into degree-one polynomials over Z_2 would give a root r in Q_2 with r^2=-2, forcing2v_2(r)=1, impossible for integer-valued v_2. Thus the literal lifting assertion fails on this fully specified example; the source text is retained. Certainty: sure; classification: his missing hypothesis; correct literal reading retained.
+
+- **60 / 60_scan036.tex / line 13** — les éléments de L sont les séries formelles F in B telles que Delta F=F^2
+  Reading/disposition: The second L appears to name the logarithmic-derivative group rather than the earlier whole fraction field.. Check: Both source positions use an ordinary printed L: the fraction-field definition and the later phrase identifying its elements with F in B satisfying Delta F=F^2. The set of such F includes into the fraction field, but1 belongs to that field and satisfies Delta1=0, whereas1^2=1. Thus this set is not the whole field named earlier. Exercise23 may supply a second group with the same label; its definition is not on this sheet. Record a local notation collision with that context limit, not a verdict on the class-group result. Inspected closeups/60_036_L_field.jpg (upright bbox450,1140,540,1210;6x;540x420) and60_036_L_hint.jpg (bbox650,1500,740,1568;6x;540x408). Certainty: possible; classification: literal notation collision with preceding-exercise qualification.
+
+- **1 / 1_scan092.tex / line 116** — red query beside39; pencil annotation petits caractères
+  Reading/disposition: source and report scope established; no unquoted mathematical error asserted. Check: W-000068: the original RGB witness confirms a red question mark with detached point. A separate pencil annotation becomes petits caractères under the documented native crop rotation. Neither mark specifies a proposition claimed false; the former tight pencil-curl ambiguity has been resolved with retained history. Certainty: sure; classification: checked tier1 report disposition.
+
+- **1 / 1_scan089.tex / line 0** — report heading Slips
+  Reading/disposition: source and report scope established; no unquoted mathematical error asserted. Check: W-000069: the quoted report fragment supplies only its heading. Native89 was reviewed through its actual source places; no separate reading or error claim is supplied by the quoted heading. The formula checks are recorded as W748, W1900 and EXTRA-ROOT-0002. Certainty: sure; classification: checked tier1 report disposition.
+
+- **1 / 1_scan089.tex / line 0** — report confidence-description sentence
+  Reading/disposition: source and report scope established; no unquoted mathematical error asserted. Check: W-000070: the quoted sentence describes how that earlier report assigns confidence and supplies no additional source locus. The actual native89 decisions and mathematical calculations are separately recorded, without inventing an additional allegation. Certainty: sure; classification: checked tier1 report disposition.
+
+- **1 / 1_scan092.tex / line 132** — $\prod\rho_i(uv)=\prod\rho_i(u)\rho_i(v)$
+  Reading/disposition: preserve inspected source; apply the explicit scope or calculation in the review record. Check: Orthonormal isomorphisms a,b,c give A=b^-1ua,B=c^-1vb and BA=c^-1(v∘u)a. The product is sqrt(det((BA)*BA))=|detBA|=|detB||detA|. Explicit invertible approximants and continuous coordinate transport are recorded in root_w92_formula_checks.md. The supplied excerpt establishes no additional erroneous source reading. Certainty: sure; classification: checked report passage; determinant proof verified.
+
+- **1 / 1_scan092.tex / line 7** — $f(s)\equiv1$
+  Reading/disposition: preserve inspected source; apply the explicit scope or calculation in the review record. Check: The constant substitution gives two sums of k ones. The explicit identity substitution gives Σrho_i(uv) and Σrho_i(u)rho_i(v). The literal1 is preserved; see root_w92_formula_checks.md. Certainty: sure; classification: literal source function substitution.
+
+- **1 / 1_scan092.tex / line 113** — $f$ une fonction \deleted{\unsure{sym.}}
+  Reading/disposition: preserve inspected source; apply the explicit scope or calculation in the review record. Check: For u=diag(4,1),v=diag(1,4),f(s1,s2)=s2, f∘exp=e^t2 has PSD Hessian and f is coordinatewise nondecreasing. Ordered singular values give4≤1. The transposition map sends f to the first coordinate. Source cancellation retained; root_w92_formula_checks.md. Certainty: sure; classification: literal live assumptions; explicit matrix counterexample.
+
+- **1 / 1_scan092.tex / line 19** — \inserted{$E=G$}; $u:E\to F$, $v:F\to G$, $|\mathrm{Tr}\,uv|$
+  Reading/disposition: preserve inspected source; apply the explicit scope or calculation in the review record. Check: With E=G, uv=u∘v acts onF and vu=v∘u onE, so the trace has its endomorphism domain. For an independentG the explicit bridge h:G→E gives Tr_F(uhv); E=F=R,G=R²,u=1,v=(1,0)^T,h=(a,b) givesa. The preceding equality is retained in the scope assessment, without an operator-order error claim; root_w92_formula_checks.md. Certainty: sure; classification: scope clarification using the preceding E=G insertion.
+
+- **1 / 1_scan092.tex / line 33** — $p,q,s\geq0$; $\rho_i(uv)^r$ with $\unsure{1/r|1/s}$
+  Reading/disposition: preserve inspected source; apply the explicit scope or calculation in the review record. Check: The reciprocal surface is exactly(p,q)↦(p,q,pq/(p+q)) forp,q>0. For outer1/r, p=q2,s1,r1/2,u=v=I2 gives4≤2. For outer1/s, p=q2,s1,r2,u=v=diag(2,0) gives16≤4. The later consistent norm line is related bys=r; both present marks are preserved. No infinity convention is inserted; root_w92_formula_checks.md. Certainty: sure; classification: literal exponent notation; reciprocal domain and fixed examples.
+
+- **1 / 1_scan092.tex / line 37** — 34
+  Reading/disposition: preserve inspected source; apply the explicit scope or calculation in the review record. Check: Equation34 contains1/p+1/q=1/s, as recorded in the source-preserving reference check. The printed reference34 is retained; root_w92_formula_checks.md. Certainty: sure; classification: literal source reference after digit comparison.
+
+- **1 / 1_scan092.tex / line 54** — \uline{Corollaire 2},
+  Reading/disposition: literal2 followed by comma. Check: The main-body corollary heading ends in a numeral2 and one low hooked comma. Native crop ROOT_1_92_corollary_digit.jpg at9.5x separates both shapes; it supplies no renumbering. Correct the existing full stop to the visible comma in both aligned languages. Certainty: sure; classification: our punctuation transcription corrected.
+
+- **1 / 1_scan092.tex / line 136** — les deux mb. de (35)
+  Reading/disposition: literal reference preserved; actual referenced formula recorded. Check: The source proof calls the two sides of35 absolute determinants; enlarged native digits read35. For u=v=I2,p=q2,r=s1, formula35 gives2≤2 while both determinant products equal1. The explicit sum and product maps and actual40 context are recorded in root_w92_formula_checks.md. Preserve the source35. Certainty: sure; classification: additional checked source reference.
+
+- **1 / 1_scan092.tex / line 37** — (34) donne
+  Reading/disposition: literal reference preserved; actual referenced formula recorded. Check: The resolved reference34 points to the displayed reciprocal relation1/p+1/q=1/s. The next displayed line is a singular-value inequality. The same-page34/31 digit comparisons establish the literal34; preserve it and record the precise reference targets. Certainty: sure; classification: additional checked source reference.
+
+- **1 / 1_scan098.tex / line 29** — N(u)\leq+\infty
+  Reading/disposition: literal source preserved; finite-norm predicate and polar map calculated explicitly. Check: For N=N1 and u=diag(1/i) on ell2, rank-m truncations have error1/(m+1), while dyadic harmonic blocks give N(u)=infinity. The same value satisfies the source weak predicate and fails the finite-domain predicate. Exact maps and calculations: root_w98_formula_checks.md. Certainty: sure; classification: checked literal source formula and exact mathematical effect.
+
+- **1 / 1_scan098.tex / line 7** — N(|x|_n)N(|x'|_n)
+  Reading/disposition: literal source preserved; finite-norm predicate and polar map calculated explicitly. Check: The polar of N-infinity under the coordinate pairing is exactly N1, by the explicit sign-vector maximizer. For x=x-prime=(1,1),n=2 the source estimate gives2<=1; the polar-factor value is2. Source unprimed N preserved; root_w98_formula_checks.md. Certainty: sure; classification: checked literal source formula and exact mathematical effect.
+
+- **119 / 119_scan215.tex / line 32** — applications intégrales et ses variantes
+  Reading/disposition: applications intégrales et leurs variantes. Check: The page visibly types ses after the plural applications intégrales. Preserve that literal possessive; leurs is the likely grammatical agreement. Certainty: likely; classification: source grammatical agreement slip; transcription follows ink.
+
+- **119 / 119_scan229.tex / line 28** — Théorème de Lefschetz locaux et globaux
+  Reading/disposition: Théorèmes de Lefschetz locaux et globaux. Check: The source heading visibly ends Théorème without s while locaux et globaux are plural. Preserve its singular word as printed; the plural is the likely agreement. Certainty: likely; classification: source grammatical agreement slip; transcription follows ink.
+
+- **119 / 119_scan235.tex / line 20** — Sa\~o Paulo
+  Reading/disposition: S\~ao Paulo. Check: The accent is visibly above the final o. The familiar place-name spelling São would move that tilde to a, but this typescript has it over o. Preserve the observed placement and flag the likely accent-position slip. Certainty: likely; classification: source accent placement; transcription follows ink.
+
+- **119 / 119_scan295.tex / line 22** — (4.1)- théorème de simplification de Witt)
+  Reading/disposition: (4.1)- théorème de simplification de Witt. Check: The source contains both the bracket after4.1 and the bracket afterWitt. The latter has no corresponding additional opening bracket in this heading. Both visible brackets are retained; removing the latter would be an editorial repair. Certainty: sure; classification: source unmatched closing bracket; transcription follows ink.
+
+- **36 / 36_scan066.tex / line 10** — \Delta_{U_1}\cap\cdots\cap\Delta_{U_n}=\Delta_{U_1\cap\cdots\cap U_n}
+  Reading/disposition: \Delta_{U_1}\cap\cdots\cap\Delta_{U_n}=\Delta_{U_1\cup\cdots\cup U_n}. Check: All visible signs are caps. The exact counting-Haar example and identity correspondence in36_66_intersection_check.md verify the mismatch using this page's own definition. Preserve the literal caps and record the source set-operation slip. Certainty: sure; classification: source mathematical slip; transcription follows ink.
+
+- **66 / 66_scan004.tex / line 8** — catégorielles abéliennes
+  Reading/disposition: catégories abéliennes. Check: The handwritten word visibly contains the double tall loops of elles. The noun catégories fits Structure des ... abéliennes; that grammatical suggestion is kept separate from the literal ink. Certainty: likely; classification: grammar.
+
+- **162-5 / 162-5_scan052.tex / line 52** — E(\zeta,v), twice
+  Reading/disposition: E^\wedge(\zeta,v), twice. Check: The exact symbol map and the preceding prolongation definition on scan 51 supply both missing wedges; the bare printed E letters are preserved. See work/reviewer_a/1625_symbol_and_norm_checks.md for the explicit maps and calculations. Certainty: sure; classification: mathematical notation.
+
+- **162-5 / 162-5_scan053.tex / line 29** — C depending only on q
+  Reading/disposition: C may also depend on the previously fixed dimension n. Check: The exact family u=1,q=1 gives n on the left of the upper bound and C on the right. Scan 51 fixes T beforehand; this flag concerns dimension-uniform formulations and preserves the original statement. See work/reviewer_a/1625_symbol_and_norm_checks.md for the explicit maps and calculations. Certainty: sure; classification: scope of constants.
+
+- **162-5 / 162-5_scan054.tex / line 27** — C_i{}^{i+N}
+  Reading/disposition: C_i{}^{m+N}, or explicit further rescaling of C prime. Check: Lemma 2 applies to u of degree m+N for each derivative order i. The two coefficients differ at (m,i,N)=(2,1,0); the product inequality in the proof record supplies the explicit rescaling that relates the bounds. Literal i+N retained. See work/reviewer_a/1625_symbol_and_norm_checks.md for the explicit maps and calculations. Certainty: sure; classification: mathematical notation.
+
+- **162-5 / 162-5_scan055.tex / line 25** — E^\sim(\zeta)
+  Reading/disposition: E^\wedge(\zeta). Check: The nearby scalar-symbol definition uses a wedge. The evaluation Etilde(exp(z dot zeta))(0)=Ehat(zeta) gives the precise relation; the literal printed tilde remains. See work/reviewer_a/1625_symbol_and_norm_checks.md for the explicit maps and calculations. Certainty: sure; classification: mathematical notation.
+
+- **162-5 / 162-5_scan055.tex / line 23** — E^\sim(f) with derivatives of u
+  Reading/disposition: Use f in those derivatives, by the explicit renaming u to f. Check: The printed left variable is f and each differentiated variable is u. Their direct renaming is recorded without silently altering the source. See work/reviewer_a/1625_symbol_and_norm_checks.md for the explicit maps and calculations. Certainty: sure; classification: variable naming.
+
+- **162-1 / 162-1_scan006.tex / line 2** — Compliments Woodshole
+  Reading/disposition: Compléments Woods Hole. Check: The initial word has a dotted i after l, so Compliments is retained. The mathematical-note context motivates the proposed wording, but this flag does not claim that spelling is what the ink shows. Certainty: possible; classification: wording.
+
+- **162-1 / 162-1_scan006.tex / line 12** — equivalens
+  Reading/disposition: equivalence. Check: The final down-turn is retained as the literal s in this handwritten English title; the standard spelling is recorded separately. Certainty: likely; classification: spelling.
+
+- **162-1 / 162-1_scan006.tex / line 46** — standart
+  Reading/disposition: standard. Check: The final crossed t is visible in the cancelled French adjective. The literal spelling remains; the English translation uses its regular adjective. Certainty: likely; classification: spelling.
+
+- **162-1 / 162-1_scan006.tex / line 64** — limite projectives
+  Reading/disposition: limites projectives. Check: The noun ends in a flat e while the adjective has a terminal s. The number mismatch is retained in the French transcription; the English line reads inverse limit. Certainty: likely; classification: grammar.
+
+- **134-8 / 134-8_scan082.tex / line 11** — sceaux (also line 28)
+  Reading/disposition: seaux. Check: The two occurrences both visibly include c. The washing containers supply the intended meaning seaux. EN 82 literally says seals whereas EN 85 says buckets; this translation discrepancy is recorded without silently changing the French spelling. Certainty: sure; classification: spelling and translation.
+
+- **134-8 / 134-8_scan085.tex / line 11** — sceaux (also line 28)
+  Reading/disposition: seaux. Check: The two occurrences both visibly include c. The washing containers supply the intended meaning seaux. EN 82 literally says seals whereas EN 85 says buckets; this translation discrepancy is recorded without silently changing the French spelling. Certainty: sure; classification: spelling and translation.
+
+- **48 / 48_scan004.tex / line 36** — Hom_X(X_j,X_i)
+  Reading/disposition: Hom_X(X_j\prime,X_i). Check: The preceding source is barX(xi prime)=lim X_j prime. Its explicit projection p_j gives [f_j]->f_j composed with p_j; the corresponding unprimed construction has source barX(xi). See work/reviewer_a/48_4_prime_map.md. The literal missing prime remains. Certainty: sure; classification: mathematical notation.
+
+- **48 / 48_scan004.tex / line 54** — les lim finies sont représentable
+  Reading/disposition: représentables. Check: The source ends the adjective with e and a comma; the plural agreement suggested by the sentence is recorded separately. Certainty: likely; classification: grammar.
+
+- **48 / 48_scan004.tex / line 45** — La comparaison de (*) est (**)
+  Reading/disposition: La comparaison de (*) et (**). Check: The source visibly prints est. The conjunction et supplies the indicated two objects of comparison, but the source word and its literal English is remain. Certainty: likely; classification: grammar.
+
+- **43 / 43_scan085.tex / line 10** — Ann. of Math. 78, no.3, 1956, pp.412–444
+  Reading/disposition: Annals of Mathematics 53(3), May 1951, pp.412–444. Check: The literal 78 and 1956 are clear in separate enlargements. The primary publisher issue contents at https://www.jstor.org/stable/i307250 identifies the same author, title and pages in volume 53, number 3, May 1951; article DOI 10.2307/1969564. The source numerals remain. Certainty: sure; classification: bibliography.
+
+- **43 / 43_scan085.tex / line 4** — Redu\v{c}tion
+  Reading/disposition: Reduction. Check: The mark above c is visible and retained. The ordinary English word in the title would omit that mark. Certainty: likely; classification: spelling.
+
+- **45 / 45_scan039.tex / line 12** — \mathrm I(U,\underline O_X)=\underline O_x\quad(x\quad U)
+  Reading/disposition: \Gamma(U,O_X)=\bigcap_{x\in U}O_{X,x}. Check: The source display has blank gaps rather than an intersection and membership sign. The precise generic-germ map, inverse gluing construction and explicit Spec Q[t] calculation are recorded in work/reviewer_a/45_39_sections_map.md. No mathematical symbol is inserted into the edition. Certainty: sure; classification: mathematical notation.
+
+- **45 / 45_scan043.tex / line 18** — Zahldörper
+  Reading/disposition: Zahlkörper. Check: The source second noun has d, whereas the first noun in the same title clearly has k. The literal second spelling remains in both language files. Certainty: sure; classification: spelling.
+
+- **45 / 45_scan043.tex / line 34** — S\={a}o
+  Reading/disposition: São. Check: The source accent appears as a short nearly horizontal bar, retained by the existing macron command. The usual Portuguese place name uses a tilde. Certainty: likely; classification: spelling.
+
+- **45 / 45_scan058.tex / line 28** — j(x\prime)
+  Reading/disposition: j\prime(x\prime). Check: The prime is absent here and in formula (8), while the preceding paragraph defines j on E and j prime on E prime. The exact maps and reconstruction for E=C, E prime=C^2 appear in 45_58_60_hermitian_checks.md. The ink remains. Certainty: sure; classification: mathematical notation.
+
+- **45 / 45_scan058.tex / line 33** — (x,x\prime\in E)
+  Reading/disposition: x\in E, x\prime\in E\prime. Check: The literal common domain is retained. The source has just defined separate modules and operators, and the exact C times C^2 example documents their domains. Certainty: sure; classification: mathematical notation.
+
+- **45 / 45_scan058.tex / line 33** — K-espace vectoriel
+  Reading/disposition: K-module. Check: The source explicitly allows a commutative ring K. The invariant forms for K=Z and E=Z[i] have matrices [[a,b],[-b,a]], a,b in Z; their scalar-extension map into Q^2 misses (1/2,0). See 45_58_60_hermitian_checks.md. The literal terminology remains. Certainty: sure; classification: mathematical terminology.
+
+- **45 / 45_scan060.tex / line 20** — \Phi_2(x,j\prime(x\prime))+i\Phi_2(x,x\prime)
+  Reading/disposition: -\Phi_2(x,j\prime(x\prime))+i\Phi_2(x,x\prime). Check: The clear absent unary minus is preserved. The exact Phi(z,w)=z conjugate(w) evaluation at (1,1) gives printed right side -1 and left side 1; formula (8) on scan 58 has the minus. Certainty: sure; classification: mathematical sign.
+
+- **45 / 45_scan060.tex / line 8** — formule (5) (resp. (4)) du no2
+  Reading/disposition: formule (3) (resp. (4)) du no2. Check: The literal digit 5 is retained. The two real/imaginary reconstruction formulas printed on scan 58 are numbered (3) and (4). Certainty: sure; classification: reference.
+
+- **45 / 45_scan060.tex / line 22** — (resp. 10) et (12))
+  Reading/disposition: (resp. (10) et (12)). Check: The source omits the opening parenthesis directly before 10. The literal punctuation remains. Certainty: sure; classification: punctuation.
+
+- **45 / 45_scan060.tex / line 5** — K-espace vectoriel
+  Reading/disposition: K-module. Check: This continues the vector-space wording from scan 58 under the stated commutative-ring convention. The exact invariant-form module Z^2 and scalar-extension map into Q^2 are in 45_58_60_hermitian_checks.md. Certainty: sure; classification: mathematical terminology.
+
+- **45 / 45_scan063.tex / line 10** — sur E une structure d'anneau
+  Reading/disposition: sur F une structure d'anneau. Check: The literal E is clear. F is the space whose new ring structure is being constructed, but restriction along the explicit direct-sum inclusion recovers the ring structure on E, so the E statement itself is valid. See 45_63_completion_map.md. Certainty: likely; classification: mathematical reference.
+
+- **45 / 45_scan063.tex / line 19** — sur B (resp. E) la topologie produit
+  Reading/disposition: sur B (resp. F), or the induced product topology on E. Check: The literal E is retained. The coordinate initial topology on E is exactly the pullback of the product topology of F, and E is dense by truncation. Thus the printed E has a valid induced-topology interpretation; F is also a plausible intended reference. See 45_63_completion_map.md. Certainty: possible; classification: mathematical reference.
+
+- **45 / 45_scan065.tex / line 20** — (i_k)_{1\leq i\leq p}
+  Reading/disposition: (i_k)_{1\leq k\leq p}. Check: The i in the range is clear. The explicit enumeration map {1,2}->{2,4}, 1->2 and 2->4, exhibits k as the argument of i_k; the printed range uses another letter. The literal range remains. Certainty: sure; classification: mathematical index.
+
+- **35 / 35_scan005.tex / line 30** — sectioń
+  Reading/disposition: section. Check: A separate acute-like mark above the final n is visible. The literal accent is retained in both files; the usual French spelling has unaccented n. Certainty: sure; classification: spelling.
+
+- **35 / 35_scan005.tex / line 22** — Ext(P;G')
+  Reading/disposition: Ext(P;G). Check: The prime-like stroke is retained. The next sentence describes extensions of P by G and the functor sends such an extension to its underlying G-bitorsor, so the isolated prime is a likely notation slip. No equivalence between differently specified groups is asserted. Certainty: likely; classification: mathematical notation.
+
+- **35 / 35_scan005.tex / line 13** — (g\in G(S)
+  Reading/disposition: (g\in G(S)). Check: The source has a single closing parenthesis after S. The missing outer closure is retained as a literal punctuation omission. Certainty: sure; classification: punctuation.
+
+- **62 / 62_scan033.tex / line 5** — pui sque
+  Reading/disposition: puisque. Check: A complete monospace gap is visible between i and s. The literal French split is retained, and the English conjunction remains since. Certainty: sure; classification: source word spacing retained.
+
+- **62 / 62_scan037.tex / line 9** — sedond
+  Reading/disposition: second. Check: The third character has a complete d ascender, matching the final d in the same word. The typographical slip is retained in French. Certainty: sure; classification: source spelling retained.
+
+- **62 / 62_scan037.tex / line 11** — lo
+  Reading/disposition: le. Check: The13x crop shows a closed round o after l. The likely article le is a grammatical repair, and the printed lo is retained. Certainty: sure; classification: source vowel retained.
+
+- **62 / 62_scan037.tex / line 11** — en'fait
+  Reading/disposition: en fait. Check: A short raised slanted mark is independently visible at24x. Its unexplained punctuation is retained, including the corresponding in'fact in English. Certainty: sure; classification: source punctuation retained.
+
+- **62 / 62_scan053.tex / line 31** — \hat A(F+G)=.\hat AF+\hat AG
+  Reading/disposition: The sum identity without the leading point. Check: The source point is clear at25x. The explicit two containment maps a(f+g)↦af+ag and af=a(f+0), ag=a(0+g) prove the module-extension identity without supplying any operation for this point; the point is retained. Certainty: sure; classification: source point retained.
+
+- **62 / 62_scan053.tex / line 15** — \mathrm m^{\mathrm p}=\hat{\mathrm A}.\mathrm m^{\mathrm p}
+  Reading/disposition: \widehat{\mathrm m^{\mathrm p}}=\hat{\mathrm A}.\mathrm m^{\mathrm p}, or reused completed-ideal notation. Check: No hat is visible over the first m. The explicit map Q[x]_(x)→Q[[x]] sends m to xQ[x]_(x), whose extension contains x∑x^n/n! outside that image by the rational-derivative degree argument. A completed-ideal abbreviation remains possible; the source is preserved. Certainty: sure; classification: possible completion notation slip retained.
+
+- **62 / 62_scan053.tex / line 31** — Prop., ??
+  Reading/disposition: Prop. ??. Check: A separate comma follows the abbreviation period at18x. This unusual double punctuation is retained with the source question marks. Certainty: sure; classification: source reference punctuation retained.
+
+- **62 / 62_scan055.tex / line 6** — (\hat{\mathrm A},\mathrm m)
+  Reading/disposition: (\hat{\mathrm A},\hat{\mathrm m}) or reused ideal-extension notation. Check: The7x pair shows no accent above m. The exact ideal extension is Ahat i(m); the explicit localization-to-series map and witness in completion_checks_62.md show a strict inclusion of the original ideal image into its extension. The source abbreviation is retained. Certainty: sure; classification: possible completion notation reuse retained.
+
+- **62 / 62_scan055.tex / line 32** — topologie \quad -adique
+  Reading/disposition: topologie m-adique. Check: The native crop shows a blank. The map e↦(e mod m^nE) has kernel∩m^nE, identifying the topology used for injectivity; the likely missing m is documented without filling the source blank. Certainty: sure; classification: source omitted topology label retained.
+
+- **57 / 57_scan234.tex / line 23** — \S2 for the graded-module section
+  Reading/disposition: \S3. Check: The last two top-level contents entries carry the same visible2, confirmed by9x crops. The final title occupies the third section position; its literal numbering is preserved. Certainty: sure; classification: source repeated section number retained.
+
+- **57 / 57_scan240.tex / line 15** — un élément non nul x de A
+  Reading/disposition: un élément non nul x de M. Check: The4x crop clearly prints A. Under Z→Z/2Z, ann(q(1))=(2), while every nonzero integer has annihilator0. This verifies the domain slip through the explicit quotient map, and A is retained. Certainty: sure; classification: source module/ring letter slip retained.
+
+- **57 / 57_scan240.tex / line 19** — (a_1,...,a_n), then i≤q and n(q)
+  Reading/disposition: One fixed length n or q throughout. Check: The tuple ends in n and the later bound in q. The annihilating-monomial calculation uses the same finite generator set throughout; the source gives no identification of these two length labels. Literal letters are retained. Certainty: sure; classification: source indexing change retained.
+
+- **57 / 57_scan244.tex / line 11** — f0∈Rm, f∈Rm; associated divisors indexed by Rn
+  Reading/disposition: A single fixed degree for the numerator, denominator and associated system. Check: The crops confirm m,m,n. The ratio X1²/X0 changes under the coordinate scaling(1,1)→(2,2), whereas equal-degree ratios descend; the explicit degree1 and degree2 divisor calculation is recorded in checks_57_scope04.md. Literal source indices remain. Certainty: sure; classification: source homogeneous-degree change retained.
+
+- **57 / 57_scan265.tex / line 10** — kernel precisely L(D)
+  Reading/disposition: kernel f^(-1)L(D), identified with L(D) by multiplication by f. Check: The written domain is rescaled by f-inverse. On P1 with f=t and D=0, restriction at infinity has kernel span(1/t); multiplication byt identifies it with span(1)=L(0). The literal source uses that identification without naming the map and is retained. Certainty: sure; classification: source implicit kernel identification retained.
+
+- **57 / 57_scan273.tex / line 17** — un pôle d’ordre m under m<0
+  Reading/disposition: Positive pole order −m, or the explicitly defined signed order m. Check: The native phrase has no minus. The exact inversion map z↦z^(-1) negates the exponent in z=p^mR; t^(-2) has signed order−2 and its inverse zero order2. The source may be using the signed convention it has just defined, and its m remains. Certainty: sure; classification: possible signed pole-order terminology retained.
+
+- **57 / 57_scan312.tex / line 13** — G\otimes_A B\prime
+  Reading/disposition: G\otimes_B B\prime. Check: The4x source subscript is A. The written right-action formula is B-balanced. For C as a(C,R)-bimodule with identity extensions, the multiplication map C⊗R R→C is an isomorphism; balancing that same formula overC would equate i with a real number. The literalA is retained. Certainty: sure; classification: source tensor balancing subscript retained.
+
+- **33 / 33_scan035.tex / line 13** — n(u,v)=-1 gives ratio1 and reflection order3
+  Reading/disposition: A length ordering or both Cartan integers must enter the stated rule. Check: The native text is clear. For u=e1-e2,v=e2 in the explicit B2 system, the single Cartan integer is−1, but the ratio is1/sqrt2 and the reflection product has order4, computed by its2×2 matrix. No ordering of the two roots is stated in this paragraph. Certainty: sure; classification: source omitted qualification retained.
+
+- **33 / 33_scan035.tex / line 28** — All simple-root lengths are lambda, lambda sqrt2, lambda sqrt3
+  Reading/disposition: Prior irreducibility or component-normalization convention needs to be identified. Check: The full native page clearly gives these three lengths. The reduced system{±e1,±2e2} has lengths1,2, signed-coordinate reflections and integral Cartan pairings. Scaling just its second orthogonal component by1/2 identifies its roots with two equal A1 components, but this is not a uniform Euclidean scaling. The earlier normalization convention has not been established here; the text is retained. Certainty: possible; classification: source scope/normalization qualification.
+
+- **33 / 33_scan041.tex / line 15** — r_{x\prime U}
+  Reading/disposition: r\prime_{xU}, meaning the restriction for F-prime. Check: The prime is physically after the loweredx. The naturality square uses F(U)→F_x and F-prime(U)→F-prime_x; both composites send a section to the germ of its image. The source position is retained as a displaced prime rather than introducing a new point. Certainty: sure; classification: source prime placement retained.
+
+- **33 / 33_scan043.tex / line 13** — \prod_{x\in U}\mathrm{Hom}(F_x,F\prime_x)
+  Reading/disposition: The indexing set for a global map is X; the asserted inverse still fails on the explicit indiscrete example. Check: The7x crop confirms U. On the two-point indiscrete space, the exact map k²→M2(k) sends(c,d) to diag(c,d) and misses the swap. The proposed reverse map reconstructsI from that swap. The literal display is retained, independently of its index correction. Certainty: sure; classification: source Hom assertion retained.
+
+- **33 / 33_scan043.tex / line 21** — (\rho_{F\prime})_x in the previous transcription
+  Reading/disposition: (\rho_F)_x. Check: The13x crop shows no prime, unlike the5x same-page primed-F comparator. The unprimed source map has domainF_x and codomain(P_XF)_x, exactly the input of phi_x; both language files now follow the scan. Certainty: sure; classification: our added prime corrected.
+
+- **33 / 33_scan055.tex / line 9** — r_{xU} on F(V)→F_x
+  Reading/disposition: r_{xV}. Check: The8x crop reads U. The actual germ maps satisfy r_xU=r_xV∘r_VU; on functions on the discrete two-point space these are pr_a=id_k∘pr_a, with domains k² and k respectively. The arrow after F(V) therefore needs the V-indexed map. Literal source U retained. Certainty: sure; classification: source domain index retained.
+
+- **33 / 33_scan063.tex / line 15** — F(U_i) at the right endpoint
+  Reading/disposition: F(U_j). Check: The5x crop confirms the dot and upright of i. On U1={a,b},U2={b,c}, the two maps to the intersection evaluate distinct sections at b; the pair(0,0),(1,0) has difference−1. Reusing the first section at both ends gives0 and loses the second-section condition. The source i is retained. Certainty: sure; classification: source covering index retained.
+
+- **33 / 33_scan065.tex / line 5** — A→B iff B\supset A
+  Reading/disposition: B\subset A for the subsequent restriction convention. Check: The6x crop confirms the source sign. The printed inclusion category C has Hom_C(A,B) when A⊆B. Its opposite satisfies Hom_Cop(A,B)=Hom_C(B,A), precisely B⊆A, and supplies the U→V arrow used by the later restriction maps. This exact opposite-category correspondence identifies the direction issue; the text is retained. Certainty: sure; classification: source arrow direction retained.
+
+- **33 / 33_scan067.tex / line 5** — k_i h factors through Ker k_i and Ker k_ji
+  Reading/disposition: h factors through the kernel inclusions into B_i. Check: Both enlarged clauses read k_i h. The kernel universal property supplies h=κ hbar for κ:Ker(k_i)→B_i. Factoring hbar through a finite kernel gives h=κ_ji a and then k_ji h=0. The printed zero composite targets the colimit, so it does not name this factorization of h through the inclusions into B_i. Certainty: sure; classification: source factorization map retained.
+
+- **33 / 33_scan067.tex / line 5** — Ker k_ji are subobjects of A_i
+  Reading/disposition: B_i. Check: The10x crop shows the capital A with its crossbar. The page defines k_ji:B_i→B_j, so each kernel inclusion has codomain B_i. No A_i occurs in this directed system; the A_i in the preceding theorem belongs to its separate family of subobjects. Literal source A_i retained. Certainty: sure; classification: source ambient object retained.
+
+- **33 / 33_scan105.tex / line 3** — lemma4.5
+  Reading/disposition: lemma3.5 on native33/107. Check: The8x crop reads4.5. The9.5x comparator and native107 statement read3.5 and identify exactly the two prime-indexing conditions exchanged in the105 sum. This is a grounded reference identification, not a renumbering of the printed source. Certainty: sure; classification: source reference retained.
+
+- **33 / 33_scan109.tex / line 24** — S^f\underline m\,\overline S inside Tor
+  Reading/disposition: The two arguments S^f and Sbar require a separator. Check: The6x crop confirms an underlinedm, not a comma. The neighboring scalar-extension expression and the resolution construction H_i(P_bullet tensor_S Sbar) identify the two inputs; no third operation m is specified. Literal m retained. Certainty: sure; classification: source Tor punctuation retained.
+
+- **33 / 33_scan111.tex / line 39** — Finite weak dimension followed by the Tor Euler equality
+  Reading/disposition: Earlier dimension or multiplicity convention needs to be established. Check: The actual111 text and109 proof were fully read. For Q[[t]]→Q, multiplication by t gives the length-one free resolution, Tor lengths1,1 and Euler0. Intrinsic multiplicities give ratio1, while the degree-one coefficient convention gives0. The introduction fixing the convention is absent from the located sequence; the literal statement is retained without calling the publication erroneous. Certainty: possible; classification: source scope/convention question.
+
+- **33 / 33_scan135.tex / line 7** — is tangential to z
+  Reading/disposition: is non-tangential to z. Check: The expanded phrase confirms no non prefix. For z=t=x2 in Q[[x1,x2]], both initial forms vanish on x2=0, so tangency of z does not give non-tangency of its factor. The product identity for initial forms gives the intended implication from non-vanishing on the axis. Literal source wording retained. Certainty: sure; classification: source omitted negation retained.
+
+- **33 / 33_scan135.tex / line 3** — \bar y=\bar M^q
+  Reading/disposition: \bar y\in\bar M^q. Check: The4.8x crop has two straight equals strokes. The same paragraph earlier gives the membership ybar∈Mbar^q. Multiplication by ybar sends Mbar into Mbar^(q+1), while y=ybar*z lies outside Mbar^(q+1); hence z lies outside Mbar and is a unit. This exact map uses membership, not the later printed equality between the element and ideal. Literal equals retained. Certainty: sure; classification: source membership sign retained.
+
+- **33 / 33_scan143.tex / line 12** — x_1b\in M^q
+  Reading/disposition: x_1^q b\in M^q. Check: The5.5x crop confirms a blank superscript slot. In the actual chart R[x2/x1], b=(x2/x1)^2 makes x1*b outsideR but x1²*b=x2² inM². The next displayed product already contains x1^q*b. Literal omitted exponent retained. Certainty: sure; classification: source missing exponent retained.
+
+- **33 / 33_scan143.tex / line 25** — Cancelled exponent formerly guessed m
+  Reading/disposition: Cancelled a below the circled u insertion. Check: The16x target has a lower closed bowl, upper hook and right foot matching the13x source-a comparator. The neighboring cancelled first variable is m, but their old-draft inconsistency is retained. The final circled u is unaffected. Certainty: sure; classification: our cancelled-letter reading corrected.
+
+- **33 / 33_scan155.tex / line 22** — L_D sont filtrant décroissants
+  Reading/disposition: The displayed separation construction increases L_D and decreases the complementary slices. Check: The1.9x crop confirms décroissants. The complement bijection C_D=A∩D↦A minus C_D=L_D reverses inclusion, and hull separation yields L_new containing both previous L sets. This does not disprove downward directedness of the entire family, which also contains the empty set via a half-space containing compactA. The literal words are retained with this narrower proof-direction clarification. Certainty: sure; classification: source construction direction clarified.
+
+- **33 / 33_scan155.tex / line 22** — L\cap\bar D
+  Reading/disposition: A\cap\bar D appears to serve the stated neighborhood role. Check: The14x crop clearly shows capitalL. This paragraph defines A and the indexed sets L_D but no unindexedL. For the concrete model A=[0,1],x=0,D_a=(-infinity,a), the sets A∩closure(D_a)=[0,a] intersect to{0}. This identifies the natural local role of A without assuming that an unlocated earlier notation L could not supply it. LiteralL retained. Certainty: possible; classification: source unintroduced local name.
+
+- **79 / 79_scan292.tex / line 6** — AMATHEMATIQUES
+  Reading/disposition: MATHEMATIQUES is the expected institutional word. Check: The9.5x crop clearly shows a complete initialA before MAT, sharing its type and baseline. All three duplicate flags are source-typography issues, not an added transcription character. The literal heading is retained. Certainty: sure; classification: source extra initial letter retained.
+
+- **63 / 63_scan017.tex / line 9** — looalement
+  Reading/disposition: localement is the intended word. Check: The3.4x whole-word and15.8x third-letter crops show two closed round letters, including the disputed right closure. The literal source typo is retained; English locally already translates the intended adjective. Certainty: sure; classification: source spelling retained.
+
+- **63 / 63_scan017.tex / line 32** — R^1p^!O_S
+  Reading/disposition: Cohomological H^(-1), or homological H_1 after reindexing. Check: The8x crop confirms the positive1. Under K=omega[1], K^n=omega^(n+1), the nonzero sheaf is in degree−1; the exact reindexing J_n=K^(−n) puts it in homological degree1. The source convention is not fixed by this leaf, so the positive index is retained without declaring its mathematical statement false. Certainty: possible; classification: source degree convention retained.
+
+- **60 / 60_scan054.tex / line 10;16** — lemme 4 (twice)
+  Reading/disposition: Intended reference: lemma5 on printed4-36, while both printed4 citations are retained.. Check: W-001147: The first cited sequence starts with I=Ker(M1 tensor_A B to M2 tensor_A B), and the later sequence starts with I=Ker(H tensor_A B to M tensor_A B). Lemma5 on60/56 explicitly gives a pseudo-null kernel for the scalar-extension map f tensor1_B of an injection. Those are exactly its two displayed applications. Lemma4 on60/58 instead displays the intersection identity (R_[A])_p=intersection over P|p of R_P. The source headings and the actual maps identify the intended citation as5 in both locations, without changing either literal4. Certainty: sure; classification: his wrong internal lemma reference; correct literal reading retained.
+
+- **58 / 58_scan010.tex / line 11** — M'_\lambda=M_{\lambda+\lambda_0}
+  Reading/disposition: The same-module grading assertion needs a scope restriction; the displayed shift is retained.. Check: W-000924: Take Delta=N, A=Q concentrated in degree0, M=Q concentrated in degree0, and lambda-zero=1. Every proposed M-prime_n=M_(n+1) is0. The canonical sum map from the direct sum of those components to M is the zero map0 to Q and misses1. Thus the literal assertion that these pieces grade M fails in this fully specified case; retain the printed shift formula and record the missing scope restriction. Certainty: sure; classification: correct literal reading; source assertion or omission flagged.
+
+- **58 / 58_scan063.tex / line 21** — \underset{\lambda}{\quad}
+  Reading/disposition: Summation over lambda is intended, although the operator position is blank.. Check: W-000927: The paragraph explicitly multiplies12 by chi to obtain13, whose first right side is sum n_lambda phi-star_lambda chi. Formal distributivity gives that displayed right side from a sum n_lambda phi-star_lambda in12. This identifies the omitted operator without inventing ink. The TODO flag was exposed before the upright full reread; the blank and the comparator were then independently inspected, and no blind-to-flag claim is made. Certainty: sure; classification: correct literal reading; source assertion or omission flagged.
+
+- **122 / 122_scan012.tex / line 6** — tout $A$-module monogène est isomorphe à un sous-module de $K/A$
+  Reading/disposition: Likely omitted torsion qualification on the cyclic module.. Check: W-000935: Set A=Z_2 and K=Q_2. An A-linear map f:A to K/A is determined by f(1)=q+A. Some2^n kills q+A, so f(2^n)=0 although2^n is nonzero in A; no such f is injective. For the torsion example A/2A, the explicit map a+2A to a/2+A is injective. These exact maps explain the likely omitted torsion qualification without changing the source. Certainty: sure; classification: correct literal reading; source assertion or omission flagged.
+
+- **122 / 122_scan014.tex / line 7** — (u^{-1}(Q))^\circ\cap M'={}^tu(Q^\circ)
+  Reading/disposition: The printed annihilator equality fails for the explicit continuous maps recorded.. Check: W-000936: Use A=Z_2, k=F_2 and iota:k to Q_2/Z_2 given by a to a/2+Z_2. First take M=N=direct-sum_{n>=1}k with its subspace topology inside the product k^N, u=identity and Q=0. The algebraic functional L(x)=iota(sum x_n) belongs to Q-circle and its algebraic transpose image, but L is not continuous: every basic zero neighborhood constrains only finitely many coordinates and contains some e_n with L(e_n)=1/2+Z_2. Hence L is absent from the left side M-prime. For the alternative reading in continuous duals, take the same direct sum with discrete topology as M, take N=product k^N, and let u be inclusion, Q=0. The same L belongs to M-prime and annihilates ker u, but every continuous N-to-Q_2/Z_2 homomorphism depends on finitely many coordinates: its open kernel contains all vectors vanishing on a finite set. Such a restriction cannot equal L. Thus adding the intersection with N-prime alone does not establish the asserted equality. Both examples have Hausdorff linear topologies and continuous u; retain the printed formula. Certainty: sure; classification: correct literal reading; source assertion or omission flagged.
+
+- **122 / 122_scan016.tex / line 17** — x\in U
+  Reading/disposition: The quotient-separation hint needs x notin U; retain the printed in sign.. Check: W-000937: For the quotient map q:M to M/U, the printed x in U gives q(x)=0, and every homomorphism v:M/U to K/A then has (v composed q)(x)=0. It therefore supplies no functional nonzero on x. In the fixed example M=Z_2, x=1 and U=2Z_2, the quotient sends1 to its nonzero residue and the map a+2Z_2 to a/2+Z_2 detects it. The exact quotient calculation identifies the intended x notin U in this hint while preserving the visible in sign. Certainty: sure; classification: correct literal reading; source assertion or omission flagged.
+
+- **122 / 122_scan016.tex / line 15** — Pour un A-module topologique M de rang fini, M-prime=M-star
+  Reading/disposition: A separatedness convention or qualification is needed for the printed finite-rank assertion.. Check: Clause10(d) on122/16 says topological module of finite rank without the separation adjective that is explicit in(e). With A=Z_2 and M=A/2A carrying the indiscrete topology, the algebraic functional a+2A to a/2+A is nonzero, but every continuous map from M to the discrete K/A is constant and thus zero. This M is one of the rank-one forms explicitly listed in122/12(a), and the action A times M to M is continuous because the target topology is indiscrete. Thus the unseparated reading of(d) fails on a fixed example. A general convention excluding unseparated topological modules is not supplied on these sheets, so record the scope concern as possible rather than assign an unqualified author-error verdict. Literal text retained; full line read in the native source, with closeups/W-000937_d.jpg (122/16 bbox281,1394,647,1449;1.5x;549x82) documenting its opening. Certainty: possible; classification: scope qualification from actual full reread.
+
+- **11 / 11_scan039.tex / line 9** — x=(x^{(0)},x^{(0)},\ldots,x^{(m)})
+  Reading/disposition: Likely intended second coordinate x^(1); the actual second0 is retained.. Check: W-000945: The product has coordinate projections pi0 and pi1. At ([1:0],[0:1]) in P1 times P1 these give different points, so an arbitrary product point is not forced onto the diagonal pi0=pi1. Repeating x^(0) therefore narrows the initial tuple notation instead of enumerating all coordinates. This supports intended x^(1) as an indexing repair, with the printed second0 retained. Certainty: likely; classification: correct source reading; indexing or scope issue recorded.
+
+- **11 / 11_scan058.tex / line 21** — a linear functional $\ell$
+  Reading/disposition: The intended separating functional must be nonzero.. Check: W-000948: Take n=1,m=2 and the three projective points [1:0],[0:1],[1:1] over an algebraic closure of Q. All three pair determinants are nonzero. Their degree vectors are v01=(1,1,0),v02=(1,0,1),v12=(0,1,1). The matrix with these three columns has determinant -2, and (1,1,1)=(v01+v02+v12)/2 has strictly positive coordinates in that basis, hence is interior to their cone. The zero linear functional nevertheless vanishes on (1,1,1) and has value0 on every generator. This fixed cone disproves the literal separation equivalence when zero is allowed. Certainty: sure; classification: correct source reading; indexing or scope issue recorded.
+
+- **11 / 11_scan058.tex / line 30** — some set of $\lambda_i$
+  Reading/disposition: The intended nontrivial step-vector argument needs the nonzero qualifier; the beta-range gap prevents an unqualified literal refutation.. Check: W-000949: In the fixed three-point cone of W-000948, zero weights satisfy the printed premise. For m=2, the displayed step with beta=0 is(-2,1,1), negative on v01; beta=1 gives(-1,-1,2), also negative on v01. The endpoint beta=2 gives the zero vector with an empty second block, and this sheet does not exclude it. Thus the intended nonzero two-block conclusion needs the missing nonzero premise and a nonempty-block range, while the literal statement with the zero endpoint remains a different, vacuous possibility. Preserve the text and do not claim a refutation without that range qualification. Certainty: likely; classification: correct source reading; indexing or scope issue recorded.
+
+- **83 / 83_scan005.tex / line 4** — abhevé
+  Reading/disposition: Likely intended achevé; the visible b is retained.. Check: W-000951: STROKE the malformed word in the opening sentence enlarged | The second letter rises to the same ascender height as the following h and has a closed lower bowl. The visible type therefore gives b in abheve, rather than the open short c of the expected French word. Retain the source spelling and flag its likely typing error. The surrounding sentence concerns completion of the three journeys. Its expected lexical form is acheve, but that contextual repair does not replace the visibly printed b. Certainty: sure; classification: correct literal reading; source typing slip.
+
+- **83 / 83_scan005.tex / line 4** — que ma recueillir mon témoignage
+  Reading/disposition: Likely intended va in the verbal construction; the visibly read ma is retained.. Check: W-002964: HIS the word after que compared with the same-page ma in sur ma lancee | The first glyph has the broad upright structure and paired upper humps of the clear comparator m. Its lower edge has full feet instead of the single pointed base of v. Read the literal ma at medium confidence despite the heavy ink, and retain its grammatical oddity as a source issue. The printed ma is retained literally in both languages; the expected verbal construction would use va before recueillir. Certainty: likely; classification: correct literal reading; source typing slip.
+
+- **83 / 83_scan013.tex / line 5** — je suis en train là digresser
+  Reading/disposition: Likely missing de before digresser in the revised insertion; retain the written là.. Check: W-000952: The enlarged insertion ends with an independently visible l, a and grave accent. Its brace runs directly to the typed digresser without a following de. This records a source construction issue; no preposition is silently inserted. Certainty: likely; classification: correct literal reading; possible omitted preposition.
+
+- **83 / 83_scan129.tex / line 55** — liidée
+  Reading/disposition: l’idée; retain the literal duplicated i inside the cancelled paragraph.. Check: W-000954: The crop shows a separate l and two successive dotted i characters before d. The source typing is correctly transcribed; the noun phrase indicates an accidental duplicated i in place of the apostrophe. No cancellation is restored. Certainty: sure; classification: correct literal reading; source typing slip.
+
+- **83 / 83_scan129.tex / line 20** — je ne me suis pas trop laisser troubler
+  Reading/disposition: The compound verbal construction calls for laissé; retain source laisser.. Check: FULL-83-129: The physical line ends lais- and the next begins ser troubler, verified in closeups/83_129_laisser.jpg (bbox1510,695,1684,750;3x;522x165) and closeups/83_129_laisser_end.jpg (bbox165,750,450,807;2x;570x114). The infinitive r is plainly typed. The whole passage remains cancelled. Certainty: sure; classification: correct literal reading; source verbal-form slip.
+
+- **83 / 83_scan204.tex / line 35** — personelle
+  Reading/disposition: personnelle; retain the observed source form.. Check: W-000958: Single n is plainly typed between o and e; preserve the source spelling. Certainty: sure; classification: correct literal reading; source spelling or typing slip.
+
+- **83 / 83_scan204.tex / line 40** — l’enquêté
+  Reading/disposition: l’enquête; retain the observed source form.. Check: W-000959: A separate acute is visible over the last e; the noun in this sentence calls for enquête. Certainty: sure; classification: correct literal reading; source spelling or typing slip.
+
+- **83 / 83_scan204.tex / line 45** — asses stupéfiant
+  Reading/disposition: assez stupéfiant; retain the observed source form.. Check: W-000960: The final character has the curved shape of s; the adverb intended here is assez. Certainty: sure; classification: correct literal reading; source spelling or typing slip.
+
+- **83 / 83_scan212.tex / line 3** — disgrâpces
+  Reading/disposition: disgrâces; retain the observed source form.. Check: W-000961: The inserted p has a distinct descender and closed bowl; retain the malformed source noun. Certainty: sure; classification: correct literal reading; source spelling or typing slip.
+
+- **83 / 83_scan216.tex / line 5** — solutionnqui
+  Reading/disposition: solution qui; retain the observed source form.. Check: W-000962: An extra n joins the two words; the source impression is preserved. Certainty: sure; classification: correct literal reading; source spelling or typing slip.
+
+- **83 / 83_scan218.tex / line 7** — elle se résoud
+  Reading/disposition: elle se résout; retain the observed source form.. Check: W-000963: The final d is directly visible, but the third-person present spelling is résout. Certainty: sure; classification: correct literal reading; source spelling or typing slip.
+
+- **83 / 83_scan204.tex / line 40** — en fil corrected to literal an fil
+  Reading/disposition: Source an fil; intended au fil. Preserve the visible a and n.. Check: EXTRA-C-0003: Enlargement shows a two-storey a followed by a top-arched n. This corrects the transcription e to a; the source still contains an apparent n/u typing slip. The already aligned English over days and months remains the contextual translation and is logged unchanged in CHANGES_EN. Certainty: sure; classification: our a/e misreading corrected; source n/u slip retained.
+
+- **46 / 46_scan035.tex / line 16** — G=h h(F) x (\quad(F))
+  Reading/disposition: Unfilled functor/operator positions in the typescript; preserve the literal spaces.. Check: W-000966: Enlarged G formula has no raised/lowered signs beside the two h letters and no operator at the second factor opening. The later maps likewise have visible blank positions. This is source incompleteness, not an unobserved repair to be supplied from sheaf theory. Certainty: sure; classification: correct literal reading; incomplete source notation.
+
+- **46 / 46_scan037.tex / line 26** — conoyau of a pair G to H
+  Reading/disposition: noyau/equalizer; retain source conoyau.. Check: W-000967: On the one-point space take F={0} included in G={0,1}. The specified pushout H=G⊔_F G is {0,1L,1R}; jL(0)=jR(0)=0, jL(1)=1L and jR(1)=1R. The equalizer inclusion is {0}→G, exactly F→G. The coequalizer is q:H→{0,1}, q(0)=0 and q(1L)=q(1R)=1. Every map out of H equal on jL,jR factors uniquely through q by these values. Its target has two elements, whereas F has one. Thus the literal conoyau claim fails even in this explicit sheaf category; noyau/equalizer supplies the intended construction. The source word remains unchanged. Certainty: sure; classification: correct literal reading; source equalizer/coequalizer slip.
+
+- **46 / 46_scan037.tex / line 26** — conoyau of a pair G to H
+  Reading/disposition: noyau/equalizer; retain source conoyau.. Check: W-000968: On the one-point space take F={0} included in G={0,1}. The specified pushout H=G⊔_F G is {0,1L,1R}; jL(0)=jR(0)=0, jL(1)=1L and jR(1)=1R. The equalizer inclusion is {0}→G, exactly F→G. The coequalizer is q:H→{0,1}, q(0)=0 and q(1L)=q(1R)=1. Every map out of H equal on jL,jR factors uniquely through q by these values. Its target has two elements, whereas F has one. Thus the literal conoyau claim fails even in this explicit sheaf category; noyau/equalizer supplies the intended construction. The source word remains unchanged. Certainty: sure; classification: correct literal reading; source equalizer/coequalizer slip.
+
+- **46 / 46_scan037.tex / line 5** — \overline{B}(\overline{F})
+  Reading/disposition: Visible B retained; nearby base-change notation uses barred h, but no replacement is made.. Check: W-002357: Two closed right bowls distinguish the observed B-shaped capital at this locus. No B definition is on this sheet, while line9 explicitly has barred h. The missing surrounding definitions limit this to a possible source notation discrepancy. Certainty: possible; classification: literal glyph resolved; contextual notation concern.
+
+- **46 / 46_scan042.tex / line 16** — transformations de poulcrier
+  Reading/disposition: Likely transformations de Coxeter; preserve literal poulcrier.. Check: W-000969 and W-001499: The nine-letter word is plainly typed and has now lost its uncertainty wrapper. The next sentence names the common order the Coxeter number, supporting the proposed intended name without rewriting the source. Certainty: likely; classification: correct literal reading; probable source name slip.
+
+- **46 / 46_scan042.tex / line 14** — Il reste donc à montrer ... T ... est égal à S_n
+  Reading/disposition: Explain the passage from the current-order commuting move to the generated permutation group; retain the proof text.. Check: FULL-46-042: The displayed group-generation calculation is correct: conjugating adjacent transpositions by c=(1...n) yields the next adjacent transposition, and the written left multiplier of π sends π(1) to1. The preceding allowed move b nevertheless requires the two currently adjacent reflections to commute. In S4 put s1=(12), s2=(23), s3=(34): s3 commutes with s1 at the cyclic boundary of (s1,s2,s3). After cyclically moving to (s2,s3,s1), that same position swap encounters s1 and s2; s1s2 sends1 to2 while s2s1 sends1 to3. Thus the local commutation justification does not automatically give an unrestricted action of that fixed transposition on all orderings. The sheet supplies no explicit extension argument between this local move and T=S_n. This records a limited proof-scope concern, not a counterexample to the final Coxeter-order assertion or to unviewed preceding lemmas. Closeup46_042_group.jpg, rotated180 bbox1000,1036,1316,1090;2x;632x108. Certainty: possible; classification: source proof-scope concern; surrounding lemmas not re-proved.
+
+- **34 / 34_scan204.tex / line 22** — strict μ>0 for all1-PS
+  Reading/disposition: Need the missing convention excluding the constant subgroup; preserve the literal criterion.. Check: W-000972: The constant homomorphism λ:G_m→G, t↦e, acts on the linearized line fiber by v↦v. Its weight is0, so μ=0 under either weight-sign convention; the written strict inequality would be0>0. The displayed sheet gives no nontrivial qualifier. Physical34/202, printed2.12, explicitly uses non-trivial1-PS in Proposition2.4, but supplies no opening definition. Physical34/198 and200 are unrelated material; the opening convention remains unlocated. Preserve this local convention concern without asserting a source theorem error. Certainty: possible; classification: correct literal reading; opening convention not localized.
+
+- **100 / 100_scan008.tex / line 6** — both final intersections equal a phi-shaped symbol
+  Reading/disposition: Both symbols denote the empty set in this proof; preserve the observed glyphs.. Check: W-000973: The first equality follows from W_i=X\ψ^{-1}(V_i): intersection W_i equals X\union ψ^{-1}(V_i)=empty because the preimages cover X. The final conclusion that Y\φ(W_i) cover Y likewise uses an empty intersection of their complements. At these slots φ is the written empty-set notation; elsewhere the same shape names the quotient map. Preserve the two glyphs and explain the local notation. Certainty: sure; classification: correct literal reading; local empty-set notation explained.
+
+- **100 / 100_scan008.tex / line 16** — φ_*O_X tensor O_Y and φ′_*O_X; analogous ψ formula
+  Reading/disposition: Write explicit pullback to Y′ and the changed source sheaves in an editorial explanation; preserve literal formula.. Check: W-000974: The page explicitly sets X′=X×_Y Y′. With p:Y′→Y and q:X′→X, the expected comparison has p*(φ_*O_X) on Y′ and φ′_*O_X′, with the analogous product source for ψ′. The written tensor factors and right subscripts have no primes in the four inspected slots. In the fixed affine example Y=X=Spec(Q), φ=id and Y′=Spec(Q[t]), the original algebra Q tensored over Q with Q remains Q; the changed source X′=Spec(Q[t]) has Q[t]. The natural map a↦a misses t. This checks why the changed-base algebra must enter, while leaving any implicit pullback shorthand a contextual possibility. Flatness is in the prose and quasi-compact/quasi-separated is already in the margin; neither is claimed absent. Certainty: sure; classification: correct literal reading; source base-change notation omits primes.
+
+- **100 / 100_scan010.tex / line 7** — SGA8
+  Reading/disposition: Possibly SGA1, ExposéVIII; a full historical bibliography is still needed.. Check: W-000975: The cited paragraph concerns faithfully flat quasi-compact descent. SGA1 contains ExposéVIII, Descente fidèlement plate; see authored BIBLIOGRAPHIC_CHECK_W000975.md for the primary-book and publisher records. The supplied fragment has no full bibliography establishing identity, so the expansion remains possible and no bibliography correction is made. Certainty: possible; classification: correct literal reading; incomplete bibliographic identification.
+
+- **68 / 68_scan004.tex / line 9** — universal-successor RHS over all barred C(j)
+  Reading/disposition: Exclude terminal opponent positions on the RHS; preserve source.. Check: W-001079: Take the one-vertex game C={t}, with t assigned to the opponent, R(t)=empty, no moves, and terminal outcome losing for j. Then barred C(j)=barred C_0(j)={t} and G(j)=empty. The displayed left side is empty. The right side contains t because every successor of t belongs to G(j) vacuously. Thus the literal unrestricted right domain fails even with no infinite play. The required nonterminal restriction appears on the left but not the right; preserve the source text and flag it. Certainty: sure; classification: correct literal reading; source mathematical notation slip.
+
+- **68 / 68_scan004.tex / line 9** — left nonterminal restriction absent from right domain
+  Reading/disposition: Same source domain concern as W-001079.. Check: W-001080: Take the one-vertex game C={t}, with t assigned to the opponent, R(t)=empty, no moves, and terminal outcome losing for j. Then barred C(j)=barred C_0(j)={t} and G(j)=empty. The displayed left side is empty. The right side contains t because every successor of t belongs to G(j) vacuously. Thus the literal unrestricted right domain fails even with no infinite play. The required nonterminal restriction appears on the left but not the right; preserve the source text and flag it. Certainty: sure; classification: correct literal reading; source mathematical notation slip.
+
+- **68 / 68_scan008.tex / line 16** — Σ(x_i)=R(z)∩G(j)
+  Reading/disposition: Intended R(x_i) by explicit evaluation; retain z.. Check: W-001081: The branch definition on this same page is Σ(z)=R(z)∩G(j). Evaluating that formula at z=x_i gives Σ(x_i)=R(x_i)∩G(j), whereas the later written equality retains z. This explicit substitution identifies a template-variable slip; the transcription correctly preserves the visible z. Certainty: sure; classification: correct literal reading; source mathematical notation slip.
+
+- **68 / 68_scan008.tex / line 16** — Σ(x_i)=R(z)∩G(j)
+  Reading/disposition: Duplicate flag confirmed at same actual equality.. Check: W-001082: The branch definition on this same page is Σ(z)=R(z)∩G(j). Evaluating that formula at z=x_i gives Σ(x_i)=R(x_i)∩G(j), whereas the later written equality retains z. This explicit substitution identifies a template-variable slip; the transcription correctly preserves the visible z. Certainty: sure; classification: correct literal reading; source mathematical notation slip.
+
+- **1 / 1_scan103.tex / line 0** — Report heading Slips: no separate formula or contrary reading quoted.
+  Reading/disposition: preserve inspected source or its unresolved ink; see the exact mathematical correspondence. Check: This disposition does not assign an additional error to an unspecified source location. Certainty: sure; classification: report heading without a quoted formula allegation.
+
+- **1 / 1_scan103.tex / line 15** — L^N(E,F)
+  Reading/disposition: preserve inspected source or its unresolved ink; see the exact mathematical correspondence. Check: The explicit matrix-unit bijection V->(U->Tr(VU)) uses V:F->E. The forward bridge A->A* is conjugate linear overC; transpose is a basis-dependent linear bridge. For N1 andV=I2 the trace functional has dual norm1 while N1(V)=2. No abstract nonisomorphism claim is made; root_w103_formula_checks.md. Certainty: sure; classification: literal duality formula; exact trace and norm correspondence.
+
+- **1 / 1_scan103.tex / line 23** — N(xy)\leq N'(x)N'(y); vu\in L^N(E,F)
+  Reading/disposition: preserve inspected source or its unresolved ink; see the exact mathematical correspondence. Check: N=N1,N-prime=N2,N-double-prime=N-infinity satisfy the written scalar hypothesis. For u=v=I2 the later bound is2<=sqrt2. The explicit u:R->R2,v:R2->R3 composite lands inR3, and projection toR2 kills the chosen image. Source notation preserved; root_w103_formula_checks.md. Certainty: sure; classification: literal norm factors and target; explicit operator checks.
+
+- **1 / 1_scan103.tex / line 31** — \unsure{''|'}
+  Reading/disposition: preserve inspected source or its unresolved ink; see the exact mathematical correspondence. Check: For N=N-prime=N1,N-double-prime=N-infinity andu=v=p=I2, the double-prime product has value1 and the single-prime product2 against the left side2. These values leave the ink choice open; root_w103_formula_checks.md. Certainty: possible; classification: open upper mark; both norm values calculated.
+
+- **1 / 1_scan103.tex / line 31** — \unsure{\circ|'}
+  Reading/disposition: preserve inspected source or its unresolved ink; see the exact mathematical correspondence. Check: For the fixed triple N=N-prime=N1,N-double-prime=N-infinity,u=v=I2, the polar-factor candidate gives1 and the single-prime candidate2. The polar map N1->N-infinity is proved explicitly; the image remains unresolved. Certainty: possible; classification: open upper mark; polar and prime values calculated.
+
+- **1 / 1_scan103.tex / line 28** — N(pup)
+  Reading/disposition: literal same-letter compression; exact common-space bridge documented. Check: The source limit uses p on both sides of u amid general E,F notation. On H=E⊕F, u-tilde(e,f)=(0,u(e)) and R=diag(Q,P) give R u-tilde R(e,f)=(0,PuQ(e)); u-tilde* u-tilde=diag(u*u,0). This supplies an explicit common-space compression bridge without asserting the source states it. See root_w103_formula_checks.md; preserve the current line. Certainty: sure; classification: additional operator-domain notation check.
+
+- **1 / 1_scan107.tex / line 20** — p_n=p,\ p\leq k;\quad z^k/(ka_n^k)
+  Reading/disposition: permitted specialization p=k; exact exponent change documented. Check: E_k(w)=E_p(w)exp(sum_{j=p+1}^k w^j/j) gives the exact finite-product map and g_k=g_p-H. Atp=k,H=0. The explicit roots a_n=n,p1,k2 yield P2=P1exp(Sz²/2), S=sum1/n², with uniform tail bounds. Qualified report retained; root_w107_factor_correspondence.md. Certainty: sure; classification: checked qualified report remark; no additional proved error.
+
+- **1 / 1_scan107.tex / line 11** — p_n>=0 and exponent ending z^{p_n}/(p_n a_n^{p_n})
+  Reading/disposition: finite-sum endpoint convention S0=0 explicitly recorded. Check: Native crops ROOT_1_107_nonnegative.jpg and ROOT_1_107_final_pn.jpg show p_n>=0 and the abbreviated final term with denominator p_n. The explicit finite-sum index set1<=j<=0 is empty, giving S0=0 and E0(w)=1-w; no j=0 term is evaluated. Source display preserved; root_w107_factor_correspondence.md. Certainty: sure; classification: additional endpoint-index convention check.
+
+- **1 / 1_scan121.tex / line 0** — Report heading Slips: no separate formula or contrary reading quoted.
+  Reading/disposition: preserve inspected source or its open mark; exact calculation in the review note. Check: The whole native page was checked; this generic heading supplies no additional localized mathematical assertion. Certainty: sure; classification: report heading without a quoted formula allegation.
+
+- **1 / 1_scan121.tex / line 13** — \alpha_n\leq M(R)/R^{n+1}
+  Reading/disposition: preserve inspected source or its open mark; exact calculation in the review note. Check: The parameterizationz=R exp(it) supplies dz=iR exp(it)dt and givesR^-n. For lambda1=1,lambda_i=2^{-(i-1)}/16(i>=2), alpha1=17/16 while M(2)/4<=6/7. The exact m=n andm=n+1 index maps and resulting growth proof are in root_w121_cauchy_index_check.md. Supplied locator131727 corresponds to physical lines13,17,27; literal source retained. Certainty: sure; classification: literal source coefficient bound; explicit counterexample and index map.
+
+- **1 / 1_scan121.tex / line 22** — \rho_n
+  Reading/disposition: preserve inspected source or its open mark; exact calculation in the review note. Check: The denominator1 remains literal. Forn>=1, rho_n>=rho_(n+1)/(n+1), so this first-factor replacement gives an upper bound. The subscript decision uses actual shape comparison, not a demanded mathematical index; root_w121_cauchy_index_check.md. Certainty: possible; classification: inferred source rho subscript; upper-bound check.
+
+- **1 / 1_scan121.tex / line 27** — \unsure{2|0|1}
+  Reading/disposition: preserve inspected source or its open mark; exact calculation in the review note. Check: The explicit corrected epsilon map delta_(j+1)=rho_j+j lambda_j gives the coherent product delta2...delta_(m+1)/m!. This calculation leaves the source subscript unresolved. Certainty: possible; classification: open epsilon subscript; explicit index correspondence.
+
+- **1 / 1_scan121.tex / line 26** — \unsure{\rho_n\leq 0|\rho_n\to 0}
+  Reading/disposition: preserve inspected source or its open mark; exact calculation in the review note. Check: The live tail definition proves rho_n->0. For the concrete positive example rho_n>0 at every finite n. These values document the two readings without assigning a hidden relation through the overstrike. Certainty: possible; classification: open canceled relation; live tail calculation retained.
+
+- **1 / 1_scan121.tex / line 21** — e^n
+  Reading/disposition: literal n; exact written-radius substitution gives n+1. Check: Native ROOT_1_121_e_power.jpg reads e^n. The written R=(n+1)/rho_(n+1) substitutes to exponentn+1. For lambda1=1 andlambda_i=2^{-(i-1)}/16, n1 givesrho2=1/32,R64; the first two tail factors already give3>e, with remaining factors>1. Source e^n preserved; exact calculation and coherent index maps are in root_w121_cauchy_index_check.md. Certainty: sure; classification: additional source exponent substitution check.
+
+- **1 / 1_scan104.tex / line 14** — N^\circ(u)\leq1
+  Reading/disposition: preserve inspected source; exact calculations in root_w104_formula_checks.md. Check: For E=F=R,N=absolute value,u=1/2, the displayed constraint permits v=2m and trace value m; the supremum is infinite while N(u)=1/2. The constraint on v gives1/2. Exact calculation in root_w104_formula_checks.md; source retained. Certainty: sure; classification: literal source variable in supremum constraint.
+
+- **1 / 1_scan104.tex / line 44** — Literal N(xy)<=N′(x)N′(y); consequent v in L^{N″}(E,F), vu in L^N(E,F).
+  Reading/disposition: preserve inspected source; exact calculations in root_w104_formula_checks.md. Check: N=N1,N′=N2,N″=N∞ satisfies the written scalar hypothesis; u=v=I2 gives2<=sqrt(2) in the conclusion. The exact involution tau(x,y)=(y,x) preserves coordinate multiplication and exchanges two gauge arguments. For u(t)=(t,0),v(a,b)=(0,0,a), vu lands inR3; projection toR2 makes it zero. Source retained; root_w104_formula_checks.md. The compressed locator445053 means lines44,50,53. Certainty: sure; classification: literal source scalar hypothesis; exact exchange and domain maps.
+
+- **1 / 1_scan104.tex / line 50** — N'(v)
+  Reading/disposition: preserve inspected source; exact calculations in root_w104_formula_checks.md. Check: The glyph decision uses the actual neighboring opening curve and lower letter bodies. The mathematical counterexample uses u=v and hence does not choose this argument; root_w104_formula_checks.md. Certainty: likely; classification: inferred opening parenthesis from adjacent source comparator.
+
+- **1 / 1_scan104.tex / line 53** — G
+  Reading/disposition: preserve inspected source; exact calculations in root_w104_formula_checks.md. Check: This keeps v:F->G in the trace-norm inequality. The later scalar trace is qualified by its explicitly demonstrated contraction dependence. Certainty: sure; classification: resolved source G with trace-domain qualification.
+
+- **1 / 1_scan104.tex / line 59** — G
+  Reading/disposition: preserve inspected source; exact calculations in root_w104_formula_checks.md. Check: The source gives v in L^{N°}(F,G). For E=F=R,G=R²,u=1,v(t)=(t,0), a bridge h_a(x,y)=ax gives Tr(h_a vu)=a; no such bridge is supplied here. Certainty: sure; classification: resolved source G with trace-domain qualification.
+
+- **1 / 1_scan104.tex / line 59** — G
+  Reading/disposition: preserve inspected source; exact calculations in root_w104_formula_checks.md. Check: The source gives vu in L¹(E,G), followed by Tr(vu). The exact contraction family and absence of an explicit local E=G identification are recorded in root_w104_formula_checks.md. Certainty: sure; classification: resolved source target G with contraction dependence.
+
+- **1 / 1_scan104.tex / line 32** — N(uv) in both lines of (21)
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: Both native enlarged arguments read uv. With u:R²->R³ and v:R³->R⁴ the matrix juxtaposition uv has inner dimensions2 and4; vu is the inclusionR²->R⁴. The explicit bridge h:R⁴->R² gives uhv=diag(1,1,0) onR³. The source uv is retained in both lines; see root_w104_formula_checks.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan104.tex / line 28** — L_N^c(E,F)
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: The native enlarged left norm space has a raised c. The preceding paragraph defines L_N as the finite-rank closure. The exact conjugate-linear adjoint involution takes rank-one R_(f,e) to R_(e,f), preserves singular values and N-distances, and maps the closures bijectively. The extra c has no definition on this page and is preserved pending the separate preceding-page convention check; root_w104_formula_checks.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan105.tex / line 12** — Live u in L_0(E,F) and L^N(E,F), followed by lambda_i(u).
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: For u:R->R²,t->(t,0), g_a(x,y)=ax gives g_a u=a id, while u*u=id; the block embedding has eigenvalues0 and the self-adjoint dilation has1,-1,0. These exact maps and the a2 norm-bound calculation are in root_w105_domain_and_norm_checks.md. Source E,F retained; locator1218 means physical lines12 and18. Certainty: sure; classification: literal live E,F in eigenvalue expressions; exact bridge and dilation maps.
+
+- **1 / 1_scan105.tex / line 22** — \not\simeq
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: The explicit gauge N=max(sup,3K2/4) has N(e1)=1 and sup<=N<=1.5sup while N(1,1)=1.5. Identity maps identify the norm topologies; the finite-support completion is c0 and bounded extension is ell-infinity. The source relation is assessed from ink; exact calculations in root_w105_domain_and_norm_checks.md. Certainty: likely; classification: inferred crossed norm-equivalence sign; explicit identity isomorphism.
+
+- **1 / 1_scan105.tex / line 10** — F
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: The incomplete canceled argument is preserved as written; the live duality statement above supplies both F,E explicitly. Certainty: likely; classification: inferred incomplete canceled domain.
+
+- **1 / 1_scan105.tex / line 12** — E
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: The deleted E,E is recorded independently of the two live E,F occurrences and does not change their qualification. Certainty: sure; classification: resolved canceled E,E alongside live E,F.
+
+- **1 / 1_scan105.tex / line 10** — \ell_{N\prime}
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: The actual enlarged live d-item has a prime on its lower N. Later clauses use the polar circle. The explicit formal substitution N′->N° sends this clause to the polar-space condition; no local N′:=N° definition is supplied on this page. Literal prime and repeated d-labels preserved; root_w105_domain_and_norm_checks.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan105.tex / line 25** — L_N(E,R)
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: The final target letter has a loop and descending right arm and reads R. For a fixed unit f in real Hilbert F, i(phi)(x)=phi(x)f and p(T)(x)=<Tx,f> satisfy pi=id; the rank-one norm is N(e1)||phi||. Every E->R bounded map has rank at most one, so this target space equals E-prime, explicitly related by the Riesz map. Source R preserved alongside the preceding F-valued spaces; root_w105_domain_and_norm_checks.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan075.tex / line 0** — Report heading Slips; no separately quoted formula.
+  Reading/disposition: retain the previously inspected source and existing decision; no new manuscript error is inferred by this metadata addition. Check: Tier1 linkage audit04: W-000002. Existing actual-source disposition: CLAIM K1-02 heading ## Slips supplies no individual manuscript expression; its named S75 and S71 claims are separately checked under W-000001 and W-000003. | section heading versus a localized manuscript reading Recorded check: No separate mathematical assertion is specified by the report heading; derivative and determinant claims have their own checked rows. Certainty: sure; classification: explicit Tier1 report-heading disposition.
+
+- **1 / 1_scan092.tex / line 136** — \unsure{26|16}
+  Reading/disposition: retain the previously inspected source and existing decision; no new manuscript error is inferred by this metadata addition. Check: Tier1 linkage audit04: W-000008. Existing actual-source disposition: STROKE 1_scan092 last parenthesis: the first numeral turns left at the top and has a faint low return;2 is favored, but the return does not exclude1 securely. | bent2 base versus the short foot of1 Recorded check: The full-product determinant identity labelled26 in the current scan090 text matches the proof. That context orders the visible alternatives; it does not erase the faint first numeral. The same current slot is rechecked underW-002729 and remains26|16; neither numeral is imposed by the reference calculation. Certainty: possible; classification: explicit Tier1 actual-source disposition linked after coverage audit.
+
+- **159 / 159_scan006.tex / line 0** — Vérifions … OK !
+  Reading/disposition: retain the previously inspected source and existing decision; no new manuscript error is inferred by this metadata addition. Check: Tier1 linkage audit04: W-000014. Existing actual-source disposition: PLAIN Source159/006 contains the verification cue and completed calculation; nominal1/006 is an inverse-map proof ending CQFD. The actual lower calculation visibly ends OK. | completed calculation beside159/6 cue versus an unresolved proof obligation Recorded check: The displayed substitution gives (a+1)(omega/(a+1)u_a(f)+u_a(g))=omega*u_a(f)+(a+1)u_a(g), the previously obtained expression. The cue is followed by this calculation. Certainty: sure; classification: explicit Tier1 actual-source disposition linked after coverage audit.
+
+- **138 / 138_scan009.tex / line 0** — oubli à réparer ds rédaction au propre !
+  Reading/disposition: retain the previously inspected source and existing decision; no new manuscript error is inferred by this metadata addition. Check: Tier1 linkage audit04: W-000015. Existing actual-source disposition: STROKE Actual138/009 beside23 has oubli, a deep p in réparer, abbreviated ds, rédaction, and au propre. The leveled crop retains every line; nominal1/009 has integral expressions. | the written repair request versus an unspecified alternative reported in the notes Recorded check: The note requests repair during rewriting and supplies no equation claimed false. No authorial mathematical error follows from this textual request. Certainty: likely; classification: explicit Tier1 actual-source disposition linked after coverage audit.
+
+- **138 / 138_scan009.tex / line 0** — oubli à réparer ds rédaction au propre !
+  Reading/disposition: retain the previously inspected source and existing decision; no new manuscript error is inferred by this metadata addition. Check: Tier1 linkage audit04: W-000016. Existing actual-source disposition: INTEGRATED W-000016 refers to the same138/009 note viewed underW-000015. Its four handwritten lines were turned level and read directly. | actual abbreviated wording versus the earlier unquoted alternative Recorded check: This row describes competing editorial readings without supplying an alternative formula. The source documents an editorial omission cue, not a proved contradiction. Certainty: likely; classification: explicit Tier1 actual-source disposition linked after coverage audit.
+
+- **6 / 6_scan013.tex / line 0** — nécessairement localement libre
+  Reading/disposition: retain the previously inspected source and existing decision; no new manuscript error is inferred by this metadata addition. Check: Tier1 linkage audit04: W-000018. Existing actual-source disposition: PLAIN Relocated to6/013, lower paragraph: the subject is a coherent module stratifié. The immediately following sentence names characteristic zero for the connection description. Nominal1/013 contains Weyl definitions. | written stratification requirement versus the specific connection example in the claim Recorded check: For M=F_2[x]/(x^2), d(x^2)=0 and d^2=0. An order2 Hasse operator on the proposed stratification would give D^[2](x^2*1)=x^2 D^[2](1)+2xD^[1](1)+1=1, whereas x^2*1=0 gives0. This exact obstruction prevents that proposed example from supplying the written stratification. Certainty: sure; classification: explicit Tier1 actual-source disposition linked after coverage audit.
+
+- **6 / 6_scan013.tex / line 0** — nécessairement localement libre
+  Reading/disposition: retain the previously inspected source and existing decision; no new manuscript error is inferred by this metadata addition. Check: Tier1 linkage audit04: W-000019. Existing actual-source disposition: INTEGRATED This repeats the6/013 freeness remark, whose literal text and adjacent characteristic-zero discussion were inspected. Both5/013 and6/013 were viewed to resolve the cotes5+6 ambiguity. | the quoted subject stratifié versus the claim’s proposed k[x]/(x^p) example Recorded check: The concrete characteristic2 example has d^2=0 but cannot admit the order2 Hasse identity: applying it to x^2*1=0 yields0=1. The claim therefore does not establish an error in the scanned assertion. Certainty: sure; classification: explicit Tier1 actual-source disposition linked after coverage audit.
+
+- **87 / 87_scan013.tex / line 0** — <
+  Reading/disposition: retain the previously inspected source and existing decision; no new manuscript error is inferred by this metadata addition. Check: Tier1 linkage audit04: W-000022. Existing actual-source disposition: STROKE Actual87/013 b lower comparison has a single angle with dark pooled lower arm; the adjacent upper comparison has a separately visible equality stroke. Nominal1/014 has Weyl examples. | one-angle lower comparison versus the adjacent independently barred upper comparison Recorded check: For the displayed x≤y, the inclusive interval is the disjoint union{x}∪{z:x<z≤y}; the strict reading omits exactly the endpointx. This exact endpoint calculation explains the report’s concern without proving an authorial slip in the surrounding definition. Certainty: likely; classification: explicit Tier1 actual-source disposition linked after coverage audit.
+
+- **43 / 43_scan009.tex / line 0** — \geq0
+  Reading/disposition: retain the previously inspected source and existing decision; no new manuscript error is inferred by this metadata addition. Check: Tier1 linkage audit04: W-000023. Existing actual-source disposition: STROKE Actual43/009 real-place note has an angle plus lower bar before0; nominal1/016 is a cancelled Pólya passage. The supplied claim truncates its further H-exponent sentence, so that missing qualification is not reconstructed. | the visible inclusive sign versus a proposed strict-positive editorial replacement Recorded check: The real embedding of a∈K× remains nonzero. Thus {t∈R×:t≥0}={t∈R:t>0}; order trichotomy removes only the excluded zero. The literal≥0 expresses the same positive subset in this written multiplicative-group context. Certainty: sure; classification: explicit Tier1 actual-source disposition linked after coverage audit.
+
+- **6 / 6_scan018.tex / line 0** — marche en car.0, et pas en car.p>0
+  Reading/disposition: retain the previously inspected source and existing decision; no new manuscript error is inferred by this metadata addition. Check: Tier1 linkage audit04: W-000024. Existing actual-source disposition: PLAIN Actual6/018 has the marginal negative qualification; the typed open question is on6/019, both directly viewed. Nominal1/018 contains Weyl-function inequalities. | preserved question-plus-margin layers versus a single settled positive assertion Recorded check: The source itself juxtaposes the typed question with a negative positive-characteristic annotation. This is a textual-layer finding; no proof of the general cohomological comparison has been manufactured. The typed question is at6/19 and the marginal qualification at6/18; both source layers remain. Certainty: sure; classification: explicit Tier1 actual-source disposition linked after coverage audit.
+
+- **6 / 6_scan018.tex / line 0** — marche en car.0, et pas en car.p>0
+  Reading/disposition: retain the previously inspected source and existing decision; no new manuscript error is inferred by this metadata addition. Check: Tier1 linkage audit04: W-000026. Existing actual-source disposition: INTEGRATED This repeats the6/018 marginal qualification and6/019 typed question inspected forW-000024. The negative word pas remains visibly underlined. | the author’s retained qualification versus erasing either textual layer Recorded check: The row identifies the same historical question and annotation; its wording alone establishes no new mathematical conclusion. The typed question is at6/19 and the marginal qualification at6/18; both source layers remain. Certainty: sure; classification: explicit Tier1 actual-source disposition linked after coverage audit.
+
+- **1 / 1_scan062.tex / line 0** — arranger; supprimer ou mettre comme …; Ajouter au théorème pour …
+  Reading/disposition: retain the previously inspected source and existing decision; no new manuscript error is inferred by this metadata addition. Check: Tier1 linkage audit04: W-000054. Existing actual-source disposition: INK The three actual margins on53,58,62 were viewed upright or rotated, with separately enlarged pieces. | the observed editorial verbs versus the report’s unverified page-wide absence assertion Recorded check: The cited report supplies editorial remarks rather than a mathematical formula to test. No global claim that all verification language is absent is adopted; the uncertain continuation on62 is separately recorded. The actual inspected margin set is1/53,1/58,1/62; the uncertain continuation on62 remains separately marked. Certainty: likely; classification: explicit Tier1 actual-source disposition linked after coverage audit.
+
+- **1 / 1_scan062.tex / line 0** — supprimer ou mettre comme …; Ajouter au théorème pour …
+  Reading/disposition: retain the previously inspected source and existing decision; no new manuscript error is inferred by this metadata addition. Check: Tier1 linkage audit04: W-000056. Existing actual-source disposition: PAGE The quoted note repeats the margins on53,58,62; its last word is truncated in TODO. | those locally visible instructions versus extrapolating the missing end of the report Recorded check: The notes concern the surrounding exposition and contain no complete mathematical proposition in this report entry. The local words are documented; the unfinished report is not extended. The actual inspected margin set is1/53,1/58,1/62; the uncertain continuation on62 remains separately marked. Certainty: likely; classification: explicit Tier1 actual-source disposition linked after coverage audit.
+
+- **1 / 1_scan064.tex / line 0** — Report heading Slips replaced by individually checked local records.
+  Reading/disposition: retain the previously inspected source and existing decision; no new manuscript error is inferred by this metadata addition. Check: Tier1 linkage audit04: W-000060. Existing actual-source disposition: INTEGRATED Native64 and its individually enlarged marks were examined; the TODO text itself supplies a report heading. | the heading alone versus the concrete claims W61–W64 and W731 Recorded check: The complete claims carried by the neighboring records are separately decided below. No additional mathematical statement is reconstructed from the heading. Certainty: sure; classification: explicit Tier1 report-heading disposition.
+
+- **1 / 1_scan092.tex / line 136** — \unsure{26|16}
+  Reading/disposition: retain the previously inspected source and existing decision; no new manuscript error is inferred by this metadata addition. Check: Tier1 linkage audit04: W-000071. Existing actual-source disposition: INTEGRATED W-000071 points to scan090 but quotes the parenthesis on1_scan092 line136, checked under W-000008; current26-first alternatives remain supported. | old frozen16 certainty versus the visible faint first numeral Recorded check: Scan090 contains the marginal determinant identity26 relevant to this proof; the faint numeral still retains16 as an ink-permitted alternative. The same current slot is rechecked underW-002729 and remains26|16; neither numeral is imposed by the reference calculation. Certainty: possible; classification: explicit Tier1 actual-source disposition linked after coverage audit.
+
+- **91 / 91_scan088.tex / line 11** — pour tout z in U; pi(z) nonzero
+  Reading/disposition: pour tout z nonzero in U. Check: The missing exclusion is literal. Additivity forces pi(0)=0 for every representation, as shown in 91_88_90_checks.md. The source remains unchanged. Certainty: sure; classification: mathematical quantifier.
+
+- **91 / 91_scan088.tex / line 20** — \beta(x\prime_i,x\prime_j)=\delta_{ij}
+  Reading/disposition: \beta(x\prime_i,x_j)=\delta_{ij}. Check: The two primes are clear. The exact map T:M->M*, T(v)=beta(v,-), and its tensor inverse give the paired-basis formula. A one-dimensional rescaling check gives distinct literal outputs e and 2e. See 91_88_90_checks.md. Certainty: sure; classification: mathematical basis.
+
+- **91 / 91_scan090.tex / line 12** — M2 isomorphic to a submodule of M1 tensor N dual
+  Reading/disposition: M2 isomorphic to a quotient of M1 tensor N dual. Check: The literal word sous is retained. The explicit two-dimensional example, inclusion and adjoint evaluation surjection are proved in 91_88_90_checks.md and verified by check_91_90.py. The tensor module has no nonzero vector annihilated by both operators, so it has no trivial submodule. Certainty: sure; classification: mathematical assertion.
+
+- **91 / 91_scan098.tex / line 8** — base de filtre sur E
+  Reading/disposition: base de filtre sur G. Check: The source capital E is retained. The actual subgroup inclusions H_alpha->G, x->x, and all displayed quotient maps use G. This is a local reference mismatch; no unrelatedness of a possible ambient E is claimed. Certainty: likely; classification: mathematical reference.
+
+- **91 / 91_scan123.tex / line 16** — \bigwedge(M_1) pour p\geq1
+  Reading/disposition: \bigwedge^p(M_1) pour p\geq1. Check: The missing p is literal. The exact augmentation map and the explicit Q[e]/(e^2) calculation identify the positive-degree ideal; the natural summation map from copies of the whole algebra includes the scalar unit. See 91_123_augmentation_map.md. Certainty: sure; classification: mathematical degree.
+
+- **91 / 91_scan123.tex / line 5** — u_i=M_i\to N_i
+  Reading/disposition: u_i:M_i\to N_i. Check: The declaration visibly uses two horizontal bars rather than a colon; the surrounding words call u_i an A-linear application. The equality sign is retained. Certainty: likely; classification: mathematical notation.
+
+- **22 / 22_scan003.tex / line 10** — (\widehat A)
+  Reading/disposition: D(\widehat A). Check: No D is visible before the opening parenthesis. The immediately preceding lemma supplies the map Ahat tensor_A D(A)->D(Ahat); on generators a-hat tensor da maps to a-hat d(iota(a)). The printed middle term is preserved. Certainty: sure; classification: mathematical module.
+
+- **22 / 22_scan008.tex / line 10** — L_a est separable sur L_b
+  Reading/disposition: L_b est separable sur L_a. Check: Both printed subscripts are clear. The actual field map is a+m_A -> f(a)+m_B from L_a to L_b; its kernel is zero since it is a unital field map. Page 7 explicitly prints L_b separable sur L_a and page 8 uses the degree {L_b:L_a}. The literal reversed wording is retained. Certainty: sure; classification: mathematical field direction.
+
+- **157-4 / 157-4_scan272.tex / line 23** — quelque mots
+  Reading/disposition: quelques mots. Check: The singular-looking quelque is literal before plural mots. The transcription retains the source spelling. Certainty: sure; classification: grammar.
+
+- **98 / 98_scan006.tex / line 15** — trace sur f(B) de f(D)
+  Reading/disposition: trace sur f(A) de f(D). Check: The B is literal. With B=A intersection D and D saturated, the quotient map f(x)=[x] gives f(B)=f(A) intersection f(D), by the two direct inclusions in 98_6_19_21_checks.md. The literal trace on f(B) is true but does not state the ambient f(A) criterion. Certainty: sure; classification: mathematical reference.
+
+- **98 / 98_scan019.tex / line 15** — sum from i=1 to n
+  Reading/disposition: sum from i=0 to n. Check: The one is clear. The exact coefficient map and basis (1,t), lambda=(1,0), give 1 rather than the printed sum value 0; details in 98_6_19_21_checks.md. The source endpoint is preserved. Certainty: sure; classification: mathematical summation.
+
+- **98 / 98_scan019.tex / line 19** — mu=0,...,s
+  Reading/disposition: mu=0,...,s-1. Check: The s endpoint is literal. The exact transposed coefficient map has zero kernel at the displayed full rank, whereas the first previous prefix has a one-dimensional kernel. Both maps and the (1,t) calculation are given in 98_6_19_21_checks.md. Certainty: sure; classification: mathematical rank.
+
+- **98 / 98_scan019.tex / line 9** — expension
+  Reading/disposition: expansion. Check: The typed e is clear. The literal source spelling is preserved. Certainty: sure; classification: spelling.
+
+- **98 / 98_scan021.tex / line 11** — (f+cf\prime)g=X_c-Y
+  Reading/disposition: div((f+cf\prime)g)=X_c-Y. Check: The missing outer parentheses are literal. The principal-divisor map h->sum ord_Z(h)[Z] and its product identity give the displayed divisor; this exact relation is detailed in 98_6_19_21_checks.md. No source correction is made. Certainty: likely; classification: mathematical notation.
+
+- **98 / 98_scan021.tex / line 13** — augmente.d’une
+  Reading/disposition: augmente d’une. Check: The small printed dot is visible in the interword space; retained as source punctuation. Certainty: sure; classification: punctuation.
+
+- **98 / 98_scan021.tex / line 17** — les condition
+  Reading/disposition: les conditions. Check: The noun ends at n without a final s in the visible source line, while the next occurrence prints conditions. The source wording is retained. Certainty: likely; classification: grammar.
+
+- **133 / 133_scan013.tex / line 10** — \mathrm B\otimes\mathrm A
+  Reading/disposition: \mathrm B\otimes\mathrm A^*. Check: The missing star is literal. The exact tensor map and matrix-unit multiplication E12E21=E11 versus opposite multiplication E21E12=E22 are proved in 133_13_tensor_checks.md. The source remains unchanged. Certainty: sure; classification: mathematical tensor factor.
+
+- **133 / 133_scan013.tex / line 24** — C_Astar(1 tensor Astar)=1 tensor Z(Astar)=A tensor k
+  Reading/disposition: C_(A tensor Astar)(1 tensor Astar)=A tensor Z(Astar)=A tensor k. Check: The source prints A-star as ambient subscript and 1 before tensor Z. In the admitted entirely even example A=M2(Q), the exact T map identifies the centralizer with A tensor 1, while 1 tensor centre gives scalars only. The distinction is proved by L_E11 on E11,E22 in 133_13_tensor_checks.md. Certainty: sure; classification: mathematical centralizer.
+
+- **133 / 133_scan013.tex / line 7** — deux isomorphismes
+  Reading/disposition: deux homomorphismes injectifs. Check: For B=Q, A=M2(Q), f=g the scalar inclusion, f tensor identity has image I tensor Aop and misses E11 tensor I. Under T this is right multiplication versus the explicit left multiplication L_E11, with different values on E12. The complete finite calculation appears in 133_13_tensor_checks.md. Certainty: sure; classification: mathematical map assertion.
+
+- **133 / 133_scan013.tex / line 54** — Skolem-Nother
+  Reading/disposition: Skolem-Noether. Check: The literal printed surname lacks the e after o; the source spelling is preserved. Certainty: likely; classification: proper name spelling.
+
+- **133 / 133_scan030.tex / line 11** — Q for white prisoners
+  Reading/disposition: Qprime for white prisoners. Check: The absent prime is literal. The exact displayed substitutions Q=N-P and Qprime=Nprime-Pprime identify the two counts. No source symbol is changed. Certainty: sure; classification: mathematical label.
+
+- **133 / 133_scan030.tex / line 21** — \unsure{\nu|v}^2-D'
+  Reading/disposition: \unsure{\nu|v}^2+D'. Check: The D-prime and preceding minus are literal. Substitution of Dprime=-D into the derived identity n-D=2(Pprime+Tprime)+epsilon gives n+Dprime. The complete substitutions and numerical check appear in 133_30_score_check.md. Certainty: sure; classification: mathematical sign.
+
+- **133 / 133_scan030.tex / line 19** — (Q'-Q+(T-T')
+  Reading/disposition: (Q'-Q)+(T-T'). Check: The opening parenthesis before Qprime has no closing mate before the following plus. The underlying expansion D=(Qprime+T)-(Q+Tprime) is distributed explicitly in 133_30_score_check.md; the punctuation remains literal. Certainty: sure; classification: mathematical delimiter.
+
+- **133 / 133_scan030.tex / line 19** — three minus signs before epsilon at physical lines 19,21,27
+  Reading/disposition: minus, inferred from the displayed count identities. Check: The three original operators are dense dark blocks, not visually clear minus glyphs. The exact substitutions in 133_30_score_check.md force the negative epsilon coefficients; W-001405 records status inferred rather than read. Certainty: likely; classification: reading inference from algebra.
+
+- **8 / 8_scan037.tex / line 19** — \varpi:Y\prime\to X\prime
+  Reading/disposition: \varpi\prime:Y\prime\to X\prime. Check: The original projection has no prime in the ink. Its relation to the pullback projection is the explicit square f(p(x,yprime))=varpi-prime(q(x,yprime)); the continuation at scan35 uses the prime. The shared symbol is retained as a notation mismatch, not asserted to destroy the construction. Certainty: likely; classification: mathematical projection notation.
+
+- **8 / 8_scan037.tex / line 19** — (\qquad)
+  Reading/disposition: unfilled parenthesized placeholder. Check: The source contains two separated parentheses with no intervening writing; the blank is preserved. No missing reference is supplied. Certainty: sure; classification: unfinished source notation.
+
+- **8 / 8_scan039.tex / line 14** — \varpi(X)\times Y,\quad\varpi(X)
+  Reading/disposition: \{(\varpi(y),y):y\in Y\},\quad\varpi(Y). Check: The two X glyphs and product sign are literal. The exact graph parametrization y->(varpi(y),y) is forced by varpi compose section=id. For projection R²->R, the product point (1,(0,0)) is absent from the source-target image. See 8_scope04_maps.md. Certainty: sure; classification: mathematical jet bases.
+
+- **8 / 8_scan041.tex / line 10** — J^1(K,X)
+  Reading/disposition: J^1_0(K,X). Check: No zero subscript appears in the second expression. The exact curve-jet map and source-translation projection identify the zero-source fibre with TX, with unrestricted jets carrying the additional source parameter. The explicit maps are in 8_scope04_maps.md; shorthand remains possible, so the literal source is retained. Certainty: likely; classification: mathematical jet restriction.
+
+- **8 / 8_scan041.tex / line 16** — P_{y\prime}^k\circ u\circ P_x^k(f)
+  Reading/disposition: j_{y\prime}^k(g)\circ u\circ j_x^k(f). Check: The omitted (g) and printed P symbols are clear. Exact pre/postcomposition of representative germs gives the stated jet formula; the two g maps at fixed f,u yield distinct derivatives. See 8_scope04_maps.md. Certainty: sure; classification: mathematical composition.
+
+- **8 / 8_scan041.tex / line 14** — x\longrightarrow j^{k\prime}(f)
+  Reading/disposition: x\longrightarrow j_x^{k\prime}(f). Check: The lower x is absent. The map x->j_x^(kprime)(f) has source projection x, as in the preceding section construction. This is a local omitted-subscript flag; the printed abbreviation remains. Certainty: likely; classification: mathematical section notation.
+
+- **8 / 8_scan055.tex / line 16** — s\in G
+  Reading/disposition: s\in S. Check: The G is clear. The exact identity-section map e:S->G, e(s)=1_Gs, obeys varpi compose e=id_S; its input parameter lies in S. The source letter remains unchanged. Certainty: sure; classification: mathematical domain.
+
+- **8 / 8_scan057.tex / line 8** — (f,g)_S
+  Reading/disposition: (u,v)_S. Check: The letters f and g are literal. The unique map with the displayed projections is j(t)=(u(t),v(t)); the point-base example shows that fixed f,g do not determine the pair. Both projections and the explicit comparison are in 8_scope04_maps.md. Certainty: sure; classification: mathematical universal-map notation.
+
+- **93 / 93_scan003.tex / line 37** — diviseur de Cortier
+  Reading/disposition: diviseur de Cartier. Check: The o is a fully closed printed round letter in the actual scan. The proper-name spelling is retained and flagged; no replacement is made from the mathematical context. Certainty: sure; classification: source spelling.
+
+- **93 / 93_scan004.tex / line 28** — c_6=(du/u)^{\otimes6}(1\cdots)
+  Reading/disposition: c_6=-(du/u)^{\otimes6}(1-504\sum\sigma_5(n)q^n). Check: The absent leading minus is clear independently of the obscured internal sign. The exact uniformization and differential comparison, together with the actual93/8 convention, give c6=-1+504S5. The constant-term and full-series computations are written in 93_4_8_formula_checks.md; the source remains literal. Certainty: sure; classification: mathematical sign.
+
+- **93 / 93_scan004.tex / line 45** — \lambda=
+  Reading/disposition: j=. Check: The lambda is visible. In characteristic5 the actual Hasse polynomial is lambda²-lambda+1, with H(0)=1; the source Legendre J map sends its two roots to0 with invertible denominator. This exact comparison supports j for the table heading without altering lambda in the transcription. Certainty: sure; classification: mathematical table heading.
+
+- **93 / 93_scan004.tex / line 10** — c_6=H^0
+  Reading/disposition: c_6\in H^0. Check: The two bars are visible. The same line writes c4 as a member of its section space. Evaluation at an elliptic curve sends a section h to its value h(E) in the corresponding omega power; this is the local relation intended by the notation. The printed equals is retained. Certainty: likely; classification: mathematical declaration.
+
+- **93 / 93_scan004.tex / line 10** — \Delta=H^0
+  Reading/disposition: \Delta\in H^0. Check: The equals sign is literal, as with c6 in the same line. Evaluation of the discriminant section at E yields Delta(E) in omega(E)^12. The surrounding c4 declaration supplies the membership notation; no equals sign is silently replaced. Certainty: likely; classification: mathematical declaration.
+
+- **93 / 93_scan004.tex / line 10** — \Delta=H^0(\overline{\Pi},\omega^{12}
+  Reading/disposition: \Delta=H^0(\overline{\Pi},\omega^{12}). Check: The blank immediately following the exponent contains no closing-parenthesis stroke. The source omission is retained. Certainty: sure; classification: unfinished source notation.
+
+- **93 / 93_scan008.tex / line 18** — -F(r,t)-sF_t(r,t)
+  Reading/disposition: -F_x(r,t)-sF_t(r,t). Check: The missing first derivative subscript is visible. Exact substitution of x=u²xprime+r and y=u³yprime+su²xprime+t into the source polynomial yields the derivative expression. The finite specialization gives3 against the literal1; see93_4_8_formula_checks.md. The ink is retained. Certainty: sure; classification: mathematical derivative.
+
+- **93 / 93_scan008.tex / line 18** — (t+rs)'a_1
+  Reading/disposition: (t+rs)a_1. Check: The raised stroke is literal. The exact polynomial coordinate substitution produces (t+rs)a1 without an operation on t+rs. The prime is preserved as a local source slip. Certainty: sure; classification: mathematical prime.
+
+- **93 / 93_scan015.tex / line 10** — j_E=j_F
+  Reading/disposition: j_E=j_{E\prime}. Check: The F is printed clearly in this occurrence. The introduced second curve is E-prime; the exact relabelling F:=E-prime identifies j and the isomorphism functor. This local name mismatch is preserved. Certainty: likely; classification: mathematical name.
+
+- **93 / 93_scan015.tex / line 12** — j_E=j_F
+  Reading/disposition: j_E=j_{E\prime}. Check: The F is printed clearly in this occurrence. The introduced second curve is E-prime; the exact relabelling F:=E-prime identifies j and the isomorphism functor. This local name mismatch is preserved. Certainty: likely; classification: mathematical name.
+
+- **93 / 93_scan016.tex / line 7** — (3.6)
+  Reading/disposition: (3.5). Check: The citation6 is literal. The directly viewed earlier statement with the cited normal-form coefficient relation is Proposition3.5 on scan11; both labels have closeups. Certainty: sure; classification: source cross-reference.
+
+- **93 / 93_scan016.tex / line 3** — Isom(E,F)
+  Reading/disposition: Isom(E,E-prime). Check: The second curve introduced at the bottom of scan15 is E-prime. The identity relabelling F:=E-prime gives the explicit comparison of the two isomorphism functors in93_15_30_checks.md. The undeclared F alias remains literal. Certainty: likely; classification: mathematical name.
+
+- **93 / 93_scan017.tex / line 6** — a_2x
+  Reading/disposition: a_2x^2. Check: The exponent is absent. The referenced source93/12 displays a2x², and direct substitution gives its actual a2 transformation. The F4 calculation in93_15_30_checks.md relates the two expressions explicitly. The source omission remains. Certainty: sure; classification: mathematical exponent.
+
+- **93 / 93_scan017.tex / line 27** — (6.1), (6.2)
+  Reading/disposition: (5.1), (5.2). Check: The two6 glyphs are literal. The corresponding characteristic-three equation and coefficient transformations visibly bear5.1 and5.2 on scan13; those exact labels were cropped. Certainty: sure; classification: source cross-reference.
+
+- **93 / 93_scan017.tex / line 27** — sour la forme
+  Reading/disposition: sous la forme. Check: The final r is clear; this source spelling is preserved. Certainty: sure; classification: source spelling.
+
+- **93 / 93_scan018.tex / line 10** — j\sim t^2
+  Reading/disposition: j-1728\sim t^2. Check: The missing constant is literal. The explicit formal family and centered-coordinate map in93_15_30_checks.md send j-1728 to a series of order2, while j itself has constant1728. Possible shorthand is retained rather than expanded in the transcription. Certainty: likely; classification: mathematical local coordinate.
+
+- **93 / 93_scan019.tex / line 6** — (6.3), (6.4)
+  Reading/disposition: (5.3), (5.4). Check: The printed references are retained. The source normal form y²+a3y=x³+a4x+a6 and its transformations are visibly labelled5.3 and5.4 on scan13. Certainty: sure; classification: source cross-reference.
+
+- **93 / 93_scan019.tex / line 6** — sour la forme
+  Reading/disposition: sous la forme. Check: The final letter is visiblyr, agreeing with the preserved transcription. Certainty: sure; classification: source spelling.
+
+- **93 / 93_scan019.tex / line 6** — on résoud
+  Reading/disposition: on résout. Check: The finald is clear in the source; the literal conjugation is preserved. Certainty: sure; classification: source spelling.
+
+- **93 / 93_scan019.tex / line 19** — (6.6.)
+  Reading/disposition: reused label6.6 for the automorphism-character map. Check: The source labels this map6.6 and repeats that map reference below; source93/17 already uses6.6 for y²=x³-x. Both source uses are retained, and no new intended number is inferred. Certainty: sure; classification: source numbering.
+
+- **93 / 93_scan022.tex / line 5** — u's+t'
+  Reading/disposition: u's+s'. Check: The t-prime is clear. Exact affine composition produces u-prime*s+s-prime. The within-family identity test on y²+y=x³ overF2 is recorded in93_15_30_checks.md and violates the page equation under the literal multiplication. Certainty: sure; classification: mathematical composition.
+
+- **93 / 93_scan030.tex / line 40** — \partial:\mathcal V_m\to\mathcal V_{m-1}
+  Reading/disposition: \partial:\mathcal V_m^\bullet\to\mathcal V_{m-1}. Check: The upper dot is absent. The actual full inclusion, interior functor, boundary restriction and their component maps are exhibited in93_15_30_checks.md. The dotted domain matches the displayed Stokes transformation; the undotted version is its empty-boundary restriction. Source ink is retained. Certainty: likely; classification: mathematical functor domain.
+
+- **93 / 93_scan030.tex / line 21** — fourni
+  Reading/disposition: fournit. Check: The source word ends ini before the next wordun. The literal grammar slip is retained. Certainty: sure; classification: source spelling.
+
+- **93 / 93_scan030.tex / line 44** — (cf. [3].
+  Reading/disposition: (cf. [3]).. Check: The closing round parenthesis is visibly absent after[3]; the source punctuation is preserved. Certainty: sure; classification: unfinished source punctuation.
+
+- **1 / 1_scan004.tex / line 8** — Cx\subset R
+  Reading/disposition: Cx\subset C. Check: The final R is clear. The explicit matrix embedding and adjoint calculation in1_4_6_7_checks.md disprove involution closure for the written conditions and compute the effect of the proposed C condition. Literal ink is retained. Certainty: sure; classification: mathematical idealizer condition.
+
+- **1 / 1_scan006.tex / line 4** — \varphi(xy)=\varphi(x)y=0
+  Reading/disposition: \psi(xy)=\psi(x)y=0. Check: The two phi loops are clear. The preceding actual scan defines psi:C-double-prime→R and takes its kernel. The exact restrictions on C and their pairings are given in1_4_6_7_checks.md; the source map name is retained. Certainty: likely; classification: mathematical map name.
+
+- **1 / 1_scan007.tex / line 28** — t=\int_s^\infty d\mu(s)\ (s=\varphi(t))
+  Reading/disposition: \mu((s,\infty))\le t\le\mu([s,\infty)). Check: The source writes equality. The explicit positive decreasing plateau example and exact pushforward in1_4_6_7_checks.md show failure for either endpoint convention. The set inclusions there prove the related inequalities; the historical equality remains in the transcription. Certainty: sure; classification: mathematical rearrangement equality.
+
+- **63 / 63_scan018.tex / line 6** — \unsure{\mathrm{e}|\mathrm{o}}^{*}
+  Reading/disposition: e is favored by the explicit section definition on16. Check: Source16 was actually viewed and explicitly defines e:S→E and omega=e*Omega¹. Calling the same section o=e gives exactly o*=e*, so the alternate letter is not by itself a mathematical contradiction. The source18 target lacks a secure dark crossbar; notation favors e, but the physical trace also supports o. Certainty: possible; classification: uncertain source letter.
+
+- **63 / 63_scan020.tex / line 25** — (t+rs){}\prime a_1
+  Reading/disposition: (t+rs)a_1. Check: The actual source19 defines F=y²+a₁xy+a₃y−x³−a₂x²−a₄x−a₆. Substitution x=u²X+r, y=u³Y+su²X+t gives u⁴a₄′=a₄−sa₃+2a₂r−(t+rs)a₁+3r²−2st=−F_x(r,t)−sF_y(r,t). The exact polynomial expansion is recorded in checks_63_18_22.py/.md. The visible raised tick is preserved as an apparent source slip. Certainty: sure; classification: source formula slip retained.
+
+- **63 / 63_scan020.tex / line 26** — -F(r,t)-sF_t(r,t)
+  Reading/disposition: -F_x(r,t)-sF_y(r,t). Check: The actual source19 defines F=y²+a₁xy+a₃y−x³−a₂x²−a₄x−a₆. Substitution x=u²X+r, y=u³Y+su²X+t gives u⁴a₄′=a₄−sa₃+2a₂r−(t+rs)a₁+3r²−2st=−F_x(r,t)−sF_y(r,t). The exact polynomial expansion is recorded in checks_63_18_22.py/.md. For a₄=1, all other a_i=0, r=s=t=0,u=1, the coordinate map is the identity and a₄′=1, whereas −F(0,0)=0. This explicitly checks the unsubscripted expression without substituting a corrected glyph into the source. Certainty: sure; classification: source derivative omission retained.
+
+- **63 / 63_scan021.tex / line 52** — C; schéma est
+  Reading/disposition: Ce schéma est. Check: The9x target clearly contains a semicolon after C. The source punctuation is retained and its grammatical intent recorded. Certainty: sure; classification: source spelling retained.
+
+- **63 / 63_scan021.tex / line 52** — Spec(Z[2^-1,3^-1]
+  Reading/disposition: A closing parenthesis after the square bracket. Check: Both displayed ring expressions are retained with the source’s unmatched opening parenthesis. Source16 explicitly permits reduced irreducible nodal and cuspidal geometric fibres, so the full parameter plane is read with that convention; no localization at Delta is added. Only the absent closing punctuation is flagged. Certainty: sure; classification: source delimiter omission retained.
+
+- **63 / 63_scan021.tex / line 54** — Spec(Z[2^-1,3^-1][g2,g3]
+  Reading/disposition: A closing parenthesis after the final square bracket. Check: The5.2x second endpoint shows only the final square bracket and comma; the unmatched parenthesis is retained. Certainty: sure; classification: source delimiter omission retained.
+
+- **63 / 63_scan022.tex / line 2** — homogò\`nos
+  Reading/disposition: homogènes. Check: The2.7x full word and5.4x final segment show the unbarred closed bowls and raised accent marks. The literal French type is preserved; the existing English nonhomogeneous already conveys the intended adjective. Certainty: sure; classification: source spelling retained.
+
+- **63 / 63_scan026.tex / line 8** — \Delta est elliptique
+  Reading/disposition: E est elliptique. Check: For the actual source24 equation y²+xy=x³+a₂x²+a₆ in characteristic2, F_y=x and F_x=y+x² have common zero(0,0), with F(0,0)=−a₆; the projective point at infinity has F_Z=1. This computes the smoothness criterion for E used in the surrounding proposition. The visibly printed subject Delta is retained as a source notation slip; see checks_63_26_30.md. Certainty: sure; classification: source subject slip retained.
+
+- **63 / 63_scan026.tex / line 8** — (6.2)
+  Reading/disposition: (5.3). Check: The actual source25 equation(5.3) is y²+a₃y=x³+a₄x+a₆, with Delta=a₃⁴. Source27(6.2), actually viewed, is the subsequent j-formula. The source26 references visibly say(6.2); the relevant curve-equation label(5.3) is recorded in the flag without altering those digits. Certainty: sure; classification: source reference slip retained.
+
+- **63 / 63_scan026.tex / line 14** — (6.2)
+  Reading/disposition: (5.3). Check: The actual source25 equation(5.3) is y²+a₃y=x³+a₄x+a₆, with Delta=a₃⁴. Source27(6.2), actually viewed, is the subsequent j-formula. The source26 references visibly say(6.2); the relevant curve-equation label(5.3) is recorded in the flag without altering those digits. Certainty: sure; classification: source reference slip retained.
+
+- **63 / 63_scan026.tex / line 14** — partie principale en(0,0): y²+a₄x+a₆
+  Reading/disposition: Translate the singular point and then take the quadratic tangent cone. Check: Over algebraic closure of F2, take y²=x³+x+1. Here c₄=Delta=0, the singular point is(1,1), and(0,0) is not on the curve. The explicit invertible substitution x=X+1,y=Z+X+1 carries its polynomial to Z²+X³; its inverse is X=x+1,Z=y+x. The intermediate x=X+1,y=Y+1 gives tangent cone(Y+X)². This computes the omitted translation and quadratic-cone step, with the printed source left intact. Certainty: sure; classification: source omitted coordinate step retained.
+
+- **63 / 63_scan027.tex / line 12** — j_E=j_F
+  Reading/disposition: j_E=j_Eprime after naming F:=Eprime. Check: The proposition explicitly names E and E′. Writing F:=E′ is an exact renaming with the identity map on the second curve; on every test scheme it identifies Isom(E,F) with Isom(E,E′), and j_F with j_E′. The passage does not state that renaming locally. The visible F is retained with this limited notation flag, rather than a claim that the objects cannot be related. Certainty: likely; classification: source curve-name slip retained.
+
+- **63 / 63_scan027.tex / line 14** — j_E=j_F
+  Reading/disposition: j_E=j_Eprime after naming F:=Eprime. Check: The proposition explicitly names E and E′. Writing F:=E′ is an exact renaming with the identity map on the second curve; on every test scheme it identifies Isom(E,F) with Isom(E,E′), and j_F with j_E′. The passage does not state that renaming locally. The visible F is retained with this limited notation flag, rather than a claim that the objects cannot be related. Certainty: likely; classification: source curve-name slip retained.
+
+- **63 / 63_scan027.tex / line 3** — j=0 iff c₄=0; j=1728 iff c₆=0
+  Reading/disposition: Pointwise field interpretation of the margin. Check: For A=Q[e]/(e²), the family y²=x³+e x+1 has c₄=−48e≠0, c₆=−864, Delta=−432 unit and j=0. The family y²=x³+x+e has c₄=−48, c₆=−864e≠0, Delta=−64 unit and j=1728. These exact examples show why the handwritten equivalences are read pointwise over fields, not automatically as equalities of sections on all bases. The author’s intended scope is unstated in the margin; its ink is unchanged. Certainty: possible; classification: source scope qualification retained.
+
+- **63 / 63_scan028.tex / line 3** — Isom(E,F)
+  Reading/disposition: Isom(E,Eprime) after naming F:=Eprime. Check: The proposition explicitly names E and E′. Writing F:=E′ is an exact renaming with the identity map on the second curve; on every test scheme it identifies Isom(E,F) with Isom(E,E′), and j_F with j_E′. The passage does not state that renaming locally. The visible F is retained with this limited notation flag, rather than a claim that the objects cannot be related. Certainty: likely; classification: source curve-name slip retained.
+
+- **63 / 63_scan029.tex / line 5** — a₂x
+  Reading/disposition: a₂x². Check: Actual source24(4.1) has a₂x². Substitution x=u²X,y=u³Y+su²X,u=1+2s into that equation gives u²a₂′=a₂−s−s², exactly the next equation on29. The6x target has no raised2 after x, whereas the6.5x actual4.1 comparator does. The source’s missing exponent is retained and flagged. Certainty: sure; classification: source exponent omission retained.
+
+- **63 / 63_scan029.tex / line 19** — homothétic
+  Reading/disposition: homothétie. Check: The3.8x ending has an open c with no crossbar; the neighboring é provides a same-word barred comparator. Literal source spelling retained. Certainty: sure; classification: source spelling retained.
+
+- **63 / 63_scan029.tex / line 27** — sour
+  Reading/disposition: sous. Check: The correctly localized6.4x crop has an upright terminal r with a right shoulder; source typo retained. The earlier W1025_sour crop landed on la forme and is not cited as evidence. Certainty: sure; classification: source spelling retained.
+
+- **63 / 63_scan029.tex / line 27** — (6.1),(6.2)
+  Reading/disposition: (5.1),(5.2). Check: Source25 actually labels y²=x³+a₄x+a₆ as(5.1), and u⁴a₄′=a₄, u⁶a₆′=a₆+ra₄+r³ as(5.2). The native labels were read at6x and6.5x. The cited(6.1),(6.2) on29 are physically6.1 and6.2; they refer to the later classification proposition and j identity instead of these coordinate formulas. They remain as source miscitation flags. Certainty: sure; classification: source reference slips retained.
+
+- **63 / 63_scan029.tex / line 27** — a₄′=1 before model y²=x³−x
+  Reading/disposition: An additional scaling connects the intermediate plus model to the announced minus model. Check: The actually viewed source25(5.1) gives y²=x³+x from a₄′=1,a₆′=0, while source30(6.7) displays Y²=X³−X. In F9=F3[i]/(i²+1), u=1+i has u⁴=−1; the invertible map x=u²X,y=u³Y carries y²−x³−x to u⁶(Y²−X³+X). Thus an additional explicit scaling connects the displayed forms. The source transition omits that step; its visible positive1 is preserved. Certainty: sure; classification: source omitted coordinate step retained.
+
+- **63 / 63_scan030.tex / line 7** — sour; (6.3),(6.4)
+  Reading/disposition: sous; (5.3),(5.4). Check: Source25 was actually viewed: its characteristic-two model is labeled(5.3), and its u,s,t coefficient relations are labeled(5.4). The target on30 clearly cites(6.3),(6.4), which name the later isomorphism propositions. The actual5.3 and5.4 label crops support the source-reference flags, while the printed6 digits remain unchanged. The7.4x preposition independently confirms the printed r. Certainty: sure; classification: source spelling and reference slips retained.
+
+- **63 / 63_scan030.tex / line 28** — d'ur corps
+  Reading/disposition: d'un corps. Check: The4.5x crop confirms the final narrow r outline. The existing English already translates the intended article; literal French source spelling retained. Certainty: sure; classification: source spelling retained.
+
+- **63 / 63_scan031.tex / line 6** — parleur; défini
+  Reading/disposition: par leur; définit. Check: Actually viewed4.7x joined word and5.9x final dotted i; no added space or terminal t is supplied to the source transcription. Certainty: sure; classification: source spelling slips retained.
+
+- **63 / 63_scan031.tex / line 12** — (6.1)
+  Reading/disposition: (5.1). Check: The characteristic-three model referred to in the automorphism proof is actually labeled5.1 on source25; the6x source31 target clearly says6.1, the label of the classification proposition on26. Certainty: sure; classification: source reference slip retained.
+
+- **63 / 63_scan031.tex / line 26** — (6.3)
+  Reading/disposition: (5.3). Check: The characteristic-two model used with r=s² is actually labeled5.3 on source25; the6x source31 target clearly says6.3, which labels the isomorphism proposition on27. Certainty: sure; classification: source reference slip retained.
+
+- **63 / 63_scan032.tex / line 6** — u\prime s+t\prime
+  Reading/disposition: u\prime s+s\prime. Check: Direct composition of T_(u,s,t):(x,y)↦(u²x+s²,u³y+su²x+t) gives second parameter u′s+s′ and third u′³t+t′+u′²s²s′. On y²+y=x³ in characteristic2, g=(1,0,1) is the involution(x,y)↦(x,y+1). The source law applied to g after identity gives(1,1,1), which fails t²+t=s³ because0≠1. The source t′ is retained with this exact counterexample; checks_63_30_33.py also verifies the24 valid triples under the derived law. Certainty: sure; classification: source composition slip retained.
+
+- **63 / 63_scan033.tex / line 7** — Divisor of b₂ smooth over F₂
+  Reading/disposition: F₃ as the base of this characteristic-three divisor. Check: The lower note lies in the characteristic-three case. Its b₂=0 divisor has the F3-valued point y²=x³−x, with Delta=1. A morphism of that divisor to Spec F2 would compose with this point to give a unital map F2→F3, sending0=1+1 to2≠0, impossible. This exact map obstruction identifies the base-label slip; the visibly written2 is retained and intended3 appears only in the flag. Certainty: sure; classification: source field-label slip retained.
+
+- **63 / 63_scan050.tex / line 6** — prggrams
+  Reading/disposition: programs. Check: The computing discussion suggests programs as the intended spelling, but the4.3x word has a descending g in the third position and another g after it. The source English spelling prggrams is retained in both language files. Certainty: sure; classification: source spelling retained.
+
+- **63 / 63_scan050.tex / line 10** — (3:10)
+  Reading/disposition: (3.10). Check: The6.2x native reference shows two vertically separated dots. The literal separator is retained; the equation-reference interpretation supplies the likely intended punctuation only. Certainty: likely; classification: source reference punctuation retained.
+
+- **63 / 63_scan063.tex / line 6** — x+sum_{n=1} a_alpha(n)x^n
+  Reading/disposition: The proposed normalized first coefficient requires a_alpha(1)=0 under the literal formula.. Check: The actual coefficient sequence is c(n)=a(n)+delta(n,1). Exact substitution in the displayed p-recurrence gives R(a;n,p)-R(c;n,p)=delta(n,1)c(p)-p^-1 delta(n,p), with noninteger-index coefficients zero. At n=p the difference is -p^-1, nonzero modulo q^alpha because p and q are distinct primes. This is a coefficient-change calculation, not a proof or disproof of the author’s conjecture. The source expression stays unchanged; checks_63_50_63_94.md contains the full algebra. The page does not impose that additional value beside this display. Certainty: possible; classification: source coefficient normalization ambiguity retained.
+
+- **63 / 63_scan094.tex / line 21** — s^4+1=0; t^2+t+s^3+s^2=0
+  Reading/disposition: s^4+s=0; t^2+t+s^6=0. Check: Putting a3=a3′=1 and a4=a4′=a6=a6′=0 into the three equations on the same source page gives u³=1,s⁴+s=0,t²+t+s⁶=0. The identity(1,0,0) satisfies these but fails literal s⁴+1=0. In characteristic2, the literal system has only s=1, then two t roots and three u roots:6 geometric triples. The directly substituted equations have24 triples in F4. Both enumerations and the exact substitution are in checks_63_50_63_94.py/.md. Visible source relations remain unchanged. Certainty: sure; classification: source automorphism relation slips retained.
+
+- **132 / 132_scan026.tex / line 16** — x
+  Reading/disposition: X. Check: The theorem names its surface X. The exact interpretation x:=X uses the identity homeomorphism of that same surface; this supplies the intended label without changing the object. The clearly lowercase source character is retained as a case slip. Certainty: sure; classification: source case slip retained.
+
+- **132 / 132_scan026.tex / line 18** — surface à bord; X not homeomorphic to S²; H1(i) an isomorphism
+  Reading/disposition: The nonempty-boundary convention needs to be explicit for the supplied torus test to be excluded.. Check: The cited earlier paper was actually viewed at132/30, section2: surface à bord means2-variété à bord, with no explicit nonempty-boundary clause;2.1 puts the graph inside the interior. For X=R²/Z² and K its two coordinate circles, the square CW complex has d1=d2=0, and inclusion induces identity on H1=Z² but0→Z on H2. Therefore that inclusion has no homotopy inverse, while X has H1=Z² and S² has H1=0. This exact test identifies the consequence of allowing empty boundary. The source’s boundary convention remains a possible scope qualification; checks_132.md gives the explicit chain maps. Certainty: possible; classification: source boundary convention qualification.
+
+- **132 / 132_scan026.tex / line 20** — H¹(i) from H¹(K;A) onto H¹(X;A)
+  Reading/disposition: The induced pullback goes X-to-K; its inverse has the printed direction.. Check: For i:K→X, C(i) sends sigma to i∘sigma; precomposition f↦f∘C(i) constructs i*:H¹(X;A)→H¹(K;A). The source prints the reverse K-to-X direction. Its relation to the induced pullback is the inverse map in the isomorphism situation, with both compositions identity. On the explicit torus graph inclusion the degree-one chain map and its dual are identity on A², exhibiting both directions directly. Thus this is a likely induced-map naming/direction slip, not a claim that the two groups cannot be isomorphic; see checks_132.md. Certainty: likely; classification: source induced-map direction notation retained.
+
+- **132 / 132_scan027.tex / line 22** — omega_prime_s0 / omega_prime_s0
+  Reading/disposition: omega_prime_s0 / omega_s0. Check: On the three-edge graph between degree-three vertices v0,v1, reverse the circular order only atv0. Then r(v0)=−1,r(v1)=1. With phi(−1)=1,phi(1)=0 in Z/2, the literal second self-ratio is1, so chi(v0→v1)=0 and chi(v1→v0)=1, failing the page’s gamma sigma=gamma. The unprimed denominator gives1 in both directions. This exact comparison in checks_132.md verifies the source extra-prime slip without editing it. Certainty: sure; classification: source coboundary prime slip retained.
+
+- **132 / 132_scan028.tex / line 14** — W′
+  Reading/disposition: W. Check: The proposition introduces W and h:boundary(W)→boundary(W), and no separate W′. The exact renaming W′:=W is the identity homeomorphism of W, giving the intended target of the extended self-map. The flag concerns this locally unintroduced primed label; it does not assert the absence of an extension or of an identification between surfaces. Source prime retained. Certainty: sure; classification: source local label slip retained.
+
+- **132 / 132_scan029.tex / line 6** — J. R. Edmond
+  Reading/disposition: J. R. Edmonds. Check: Source29 at7x ends EDMOND directly before a comma. The actually viewed earlier paper32 at6.5x writes EDMONDS for the same Notices of the AMS volume7, year1960, page646. Source28 also names the algorithm Edmonds. The matching bibliographic data provide a direct source comparison; the literal missing final s on29 is retained. Certainty: sure; classification: source bibliographic spelling retained.
+
+- **64 / 64_scan124.tex / line 40** — non destructice
+  Reading/disposition: non destructrice. Check: The3.6x typewritten adjective spells destructice: its second t is followed immediately by i,c,e. The intended non-destructive observation method is already conveyed in English. The visible French omission is retained and recorded as a source spelling slip. Certainty: sure; classification: source spelling retained.
+
+- **1 / 1_scan042.tex / line 7** — u=sum rho_i e_i_bar tensor f_i; (u,v)=sum rho_i
+  Reading/disposition: The test without rho_i has the claimed trace and contraction bound.. Check: For E=F=R and rho=2, the written test u=2 id and v=2 id give Tr(vu)=4 rather than2, with norm(u)=2. The test u0=id gives trace2 and norm1. In the displayed orthonormal spans, the written maps give vu(e_i)=rho_i²e_i; the test without rho_i gives rho_i e_i. Thus the extra factor is an exact source slip and remains in the transcription; checks_1_42.md supplies the maps. Certainty: sure; classification: source test-operator coefficient slip retained.
+
+- **1 / 1_scan042.tex / line 16** — w=(vv*)^(1/2); v=Ww; w=Vv
+  Reading/disposition: Left-factor formulas v=wU,w=vU*, or right-positive-factor r with v=Ur,r=U*v.. Check: The1.5x root expression writes vv* on E, and the1.7x following identities write v=Ww,w=Vv. Take E=F=R², v=[[0,1],[0,0]], w=sqrt(vv*)=diag(1,0). Every Ww has zero second column, contradicting v; every Vv has zero first column, contradicting w. This remains an obstruction even in the author’s later F=E parenthetical. With U=v and r=diag(0,1), exact multiplication gives v=Ur=wU,r=U*v,w=vU*. All relations and the explicit correspondence are in checks_1_42.md; no source factor order is repaired. Certainty: sure; classification: source polar-factor order slip retained.
+
+- **68 / 68_scan009.tex / line 18** — x_N outside G0(j)
+  Reading/disposition: Likely j0 as the declared selected player; preserve plain j.. Check: W-001083: The defined opponent is j0. Restricting its winning set to terminal vertices gives G0(j0)=C0∩G(j0); it does not change the selected player to an unspecified j. The earlier nearby argument’s1/0 stroke is separately unresolved in W-002417. Certainty: likely; classification: correct literal reading; source label slip.
+
+- **68 / 68_scan010.tex / line 8** — finiteness from Sigma winning for x,j; terminal conditions G(j)
+  Reading/disposition: Use the already-assumed winning Sigma-prime for j-prime in the editorial explanation; retain all source labels.. Check: W-001084: The source names Σ the coalition avoidance strategy and Σ′ the distinguished j′-player winning strategy. A fixed safety example separates their roles: at a coalition-controlled vertex a with moves a→a and a→t, let terminal t lose for j′ and take Σ(a)={a}. Every completed Σ-play avoids a j′-win vacuously, while a,a,... is an infinite compatible maximal play. Thus safety alone supplies no termination. In the written contradiction argument the disjoint player controls combine by using Σ on C(J′) and Σ′ on C(j′); termination comes from the assumed winning Σ′, and its terminal winner is j′. The written unprimed Σ,j and G(j) are retained as source notation slips, not repaired in transcription. Certainty: sure; classification: correct literal reading; source label slip.
+
+- **68 / 68_scan010.tex / line 8** — Sigma winning for x and j
+  Reading/disposition: Duplicate source role/label concern confirmed.. Check: W-001085: The source names Σ the coalition avoidance strategy and Σ′ the distinguished j′-player winning strategy. A fixed safety example separates their roles: at a coalition-controlled vertex a with moves a→a and a→t, let terminal t lose for j′ and take Σ(a)={a}. Every completed Σ-play avoids a j′-win vacuously, while a,a,... is an infinite compatible maximal play. Thus safety alone supplies no termination. In the written contradiction argument the disjoint player controls combine by using Σ on C(J′) and Σ′ on C(j′); termination comes from the assumed winning Σ′, and its terminal winner is j′. The written unprimed Σ,j and G(j) are retained as source notation slips, not repaired in transcription. Certainty: sure; classification: correct literal reading; source label slip.
+
+- **68 / 68_scan011.tex / line 9** — barred G(z-prime)
+  Reading/disposition: The selected player is j-prime; retain source z-prime.. Check: W-001086: The previous sentence fixes z in the complement of G(j′); the next displayed set is intended to characterize those same positions, yet twice writes G(z′). Substitution of the fixed selected player j′ into the winning-set family recovers G(j′), whereas z is the position variable quantified on that line. No player z′ is declared in the local argument. The ink is retained and the bound-variable mismatch flagged. Certainty: sure; classification: correct literal reading; source notation concern.
+
+- **68 / 68_scan011.tex / line 11** — repeated barred G(z-prime)
+  Reading/disposition: Same local source variable mismatch at the repeated display.. Check: W-001087: The previous sentence fixes z in the complement of G(j′); the next displayed set is intended to characterize those same positions, yet twice writes G(z′). Substitution of the fixed selected player j′ into the winning-set family recovers G(j′), whereas z is the position variable quantified on that line. No player z′ is declared in the local argument. The ink is retained and the bound-variable mismatch flagged. Certainty: sure; classification: correct literal reading; source notation concern.
+
+- **68 / 68_scan011.tex / line 9** — J strategy
+  Reading/disposition: Likely omitted prime in coalition label; retain J.. Check: W-002418: The construction is explicitly for z∈C(J′) and earlier calls the strategy one for J′. This makes the plain J a likely omitted-prime source label, retained after resolving the ink. Certainty: likely; classification: correct literal reading; source notation concern.
+
+- **68 / 68_scan017.tex / line 14** — gamma superscript k times F subscript h
+  Reading/disposition: Use one consistently bound index in an editorial explanation; preserve ink.. Check: W-001088: The displayed coefficient has superscript k while the corresponding F has subscript h. A consistent bound-index renaming is k↦h applied simultaneously to γ_ij^k and F_k, taking sum_k γ_ij^k F_k to sum_h γ_ij^h F_h. The printed display does not give that common index or a relation h=k. This is a local binding/notation concern; no unsupported coefficient identity or substantive product counterexample is asserted. Certainty: likely; classification: correct literal reading; source notation concern.
+
+- **68 / 68_scan017.tex / line 11** — beta superscript k times E subscript h
+  Reading/disposition: Same binding concern in this expansion, exposed by the resolved k.. Check: W-002432: This resolution exposes the same index mismatch in the F_i*F_j expansion: coefficient superscript k versus E_h, with the following nonnegativity term using beta^h. Record the inconsistency without changing source indices. Certainty: likely; classification: correct literal reading; source notation concern.
+
+- **68 / 68_scan019.tex / line 11** — last scalar product <f,g>
+  Reading/disposition: Likely missing primes on both entries; retain source.. Check: W-001089: On G={a,b}, take f=(1,0) and g=(0,1). The transposition sigma exchanges a,b, giving f-prime=f composed with sigma=(0,1), hence the first supremum is 1. In the last written supremum the inner product stays <f,g>=0 for every permitted f-prime,g-prime. Thus the literal displayed equality gives 1=0. Both functions have finite support and nonnegative values. Retain the unprimed source pair and flag the missing primes. Certainty: sure; classification: source formula concern; literal ink retained.
+
+- **68 / 68_scan019.tex / line 11** — same supremum with unprimed integrand
+  Reading/disposition: Duplicate source-error concern confirmed on the same display.. Check: W-001090: On G={a,b}, take f=(1,0) and g=(0,1). The transposition sigma exchanges a,b, giving f-prime=f composed with sigma=(0,1), hence the first supremum is 1. In the last written supremum the inner product stays <f,g>=0 for every permitted f-prime,g-prime. Thus the literal displayed equality gives 1=0. Both functions have finite support and nonnegative values. Retain the unprimed source pair and flag the missing primes. Certainty: sure; classification: source formula concern; literal ink retained.
+
+- **68 / 68_scan021.tex / line 29** — g with dot-or-prime in the right-hand testing norm
+  Reading/disposition: The earlier fixed-g formula supplies the intended comparison; mark remains open.. Check: W-001091: The enlarged g has a separate short upper mark, but its round head and small stem do not securely distinguish a centered dot from a near-vertical prime. The preceding right-hand convolution uses fixed g, and only A-prime varies below this norm. A locally unintroduced marked g is a notation concern; the report that specifically asserts a prime exceeds what this crop establishes. Link the still-open ink decision W-002442; retain both candidates. Certainty: possible; classification: source formula concern; literal ink retained.
+
+- **68 / 68_scan025.tex / line 11** — j\in J
+  Reading/disposition: Retain the literal source and document the explicit local indexing or strategy mismatch.. Check: W-001092: The lemma gives the indexed family (Sigma_j) for j in the selected subset J-prime, and then writes compatibility for j in J. Restriction along the explicit inclusion J-prime→J recovers precisely the supplied family; no strategy value Sigma_j for j outside that subset is supplied. This is a local domain-of-indexing omission, not a proof that maximal compatible play fails for a fully specified family. Preserve the unprimed written J. Certainty: likely; classification: correct literal reading; source notation concern.
+
+- **68 / 68_scan025.tex / line 11** — j\in J
+  Reading/disposition: Retain the literal source and document the explicit local indexing or strategy mismatch.. Check: W-001093: The lemma gives the indexed family (Sigma_j) for j in the selected subset J-prime, and then writes compatibility for j in J. Restriction along the explicit inclusion J-prime→J recovers precisely the supplied family; no strategy value Sigma_j for j outside that subset is supplied. This is a local domain-of-indexing omission, not a proof that maximal compatible play fails for a fully specified family. Preserve the unprimed written J. Certainty: likely; classification: correct literal reading; source notation concern.
+
+- **68 / 68_scan025.tex / line 25** — \bigcap_{j\in J}G_0(j)
+  Reading/disposition: Retain the literal source and document the explicit local indexing or strategy mismatch.. Check: W-001094: Take J={a,b}, J-prime={a}, C=C0={t}, no moves, G0(a)={t}, G0(b)=empty. The unique maximal play at t has length zero and ends in G0(a), so t belongs to G(a). The premise intersection over J-prime is nonempty, while the written conclusion intersection over all J is empty. The later contrapositive uses J-prime throughout. Retain the source J and flag the missing restriction. Certainty: sure; classification: correct literal reading; source notation concern.
+
+- **68 / 68_scan025.tex / line 25** — j\in J
+  Reading/disposition: Retain the literal source and document the explicit local indexing or strategy mismatch.. Check: W-001095: Take J={a,b}, J-prime={a}, C=C0={t}, no moves, G0(a)={t}, G0(b)=empty. The unique maximal play at t has length zero and ends in G0(a), so t belongs to G(a). The premise intersection over J-prime is nonempty, while the written conclusion intersection over all J is empty. The later contrapositive uses J-prime throughout. Retain the source J and flag the missing restriction. Certainty: sure; classification: correct literal reading; source notation concern.
+
+- **68 / 68_scan029.tex / line 10** — x_0
+  Reading/disposition: Retain the literal source and document the explicit local indexing or strategy mismatch.. Check: W-001096: The local strategy is explicitly named Sigma-prime, while x0 names the starting vertex. On the fixed graph a→b and a→c, with b,c terminal and only b in G0(j), the two permitted coalition strategies Sigma_b(a)={b} and Sigma_c(a)={c} start at the same x0=a but produce opposite outcomes for j. The path restriction requires the displayed strategy values; the initial vertex alone does not provide them. Preserve literal x0 and flag the likely substitution Sigma-prime. Certainty: likely; classification: correct literal reading; source notation concern.
+
+- **68 / 68_scan029.tex / line 10** — x_0
+  Reading/disposition: Retain the literal source and document the explicit local indexing or strategy mismatch.. Check: W-001097: The local strategy is explicitly named Sigma-prime, while x0 names the starting vertex. On the fixed graph a→b and a→c, with b,c terminal and only b in G0(j), the two permitted coalition strategies Sigma_b(a)={b} and Sigma_c(a)={c} start at the same x0=a but produce opposite outcomes for j. The path restriction requires the displayed strategy values; the initial vertex alone does not provide them. Preserve literal x0 and flag the likely substitution Sigma-prime. Certainty: likely; classification: correct literal reading; source notation concern.
+
+- **68 / 68_scan031.tex / line 19** — G
+  Reading/disposition: Retain the literal source and document the explicit local indexing or strategy mismatch.. Check: W-001098: The displayed map alpha sends nonterminal positions to J, and the definitions G(j),G0(j) use j in J. Substitution of that explicit codomain J into the repeated index range gives the coherent local notation; no unprovided player set G or relabeling map to G is declared. Certainty: likely; classification: correct literal reading; source notation concern.
+
+- **68 / 68_scan031.tex / line 17** — \backprime
+  Reading/disposition: Preserve the raised mark; its mathematical role is unprovided.. Check: W-002449: The equality follows directly from the definition of G-star by restricting to C(j), where alpha(x)=j. The extra raised mark has no separate local definition; retain its literal shape and flag the possibility of a stray pen mark, rather than silently deleting it. Certainty: possible; classification: correct literal reading; source notation concern.
+
+- **68 / 68_scan033.tex / line 16** — =\deleted{\{x}\in\hat C(j)\cap G
+  Reading/disposition: Preserve the manuscript wording and record the precise formula or corollary-scope concern.. Check: W-001099: After the crossed opening {x, the surviving display has an equality sign followed immediately by membership in hat-C(j) intersect G. Its deleted set-builder variable no longer supplies the left argument of membership. The direct identity is verified pointwise: for x in hat-C(j), hat-alpha(x)=j, hence membership in global G means membership in G(j), giving G(j) intersect hat-C(j)=G intersect hat-C(j). This identifies the intended set formula without asserting that sets can never be elements of other sets. Retain the actual extra membership stroke. Certainty: sure; classification: correct literal reading; source notation or corollary concern.
+
+- **68 / 68_scan034.tex / line 6** — \forall x\in\widetilde G,\ \exists y\in R(x)
+  Reading/disposition: Preserve the manuscript wording and record the precise formula or corollary-scope concern.. Check: W-001100: Use C=C0={t}, R(t)=empty, J={a,b}, hat-alpha(t)=a, G0(a)={t}, G0(b)=empty. There is no infinite play; the two terminal winning sets partition C0 and the alternating-move requirement is vacuous. The true G={t}, P=empty are complementary. Condition1 nevertheless demands a successor of t, which does not exist. Thus the necessity direction of the final corollary fails literally. The preceding page explicitly excludes terminals from this recursion. This example does not refute the proposition’s sufficient implication, and condition2 is vacuous at terminals rather than independently contradicted. Certainty: sure; classification: correct literal reading; source notation or corollary concern.
+
+- **68 / 68_scan034.tex / line 6** — \forall x\in\widetilde G
+  Reading/disposition: Preserve the manuscript wording and record the precise formula or corollary-scope concern.. Check: W-001101: Use C=C0={t}, R(t)=empty, J={a,b}, hat-alpha(t)=a, G0(a)={t}, G0(b)=empty. There is no infinite play; the two terminal winning sets partition C0 and the alternating-move requirement is vacuous. The true G={t}, P=empty are complementary. Condition1 nevertheless demands a successor of t, which does not exist. Thus the necessity direction of the final corollary fails literally. The preceding page explicitly excludes terminals from this recursion. This example does not refute the proposition’s sufficient implication, and condition2 is vacuous at terminals rather than independently contradicted. Certainty: sure; classification: correct literal reading; source notation or corollary concern.
+
+- **68 / 68_scan033.tex / line 5** — G^\times
+  Reading/disposition: Earlier G-star is the likely intended notation; retain the written cross.. Check: W-002450: The earlier G-star denotes the nonterminal part of the global winning set. The current G-cross has no separate local definition, so its likely intended identification is G-star; the visibly different written mark is retained rather than normalized. Certainty: likely; classification: correct literal reading; source notation or corollary concern.
+
+- **68 / 68_scan050.tex / line 35** — \mathrm{St}_V
+  Reading/disposition: Likely St indexed by V-prime; retain the written unprimed index.. Check: W-001102: The preceding map is St indexed by the chosen half-space V-prime, with domain Omega(V) and codomain Omega(W). The opposite-half-space axiom then writes an unprimed V on its right. In dimension one, V=R and W={0}, the two half-spaces give the two maps from {+1,-1} to {+1,-1}: s↦s and s↦-s. They differ by the antipodal map, while the whole V alone does not select either one. This explicit model explains the likely missing prime; the source subscript V is retained. Certainty: likely; classification: correct literal reading; source notation concern.
+
+- **68 / 68_scan052.tex / line 28** — \mathbb R^+
+  Reading/disposition: R-star is the preceding character domain; retain literal plus.. Check: W-001103: The preceding line explicitly declares epsilon-one on R-star, with a visibly three-stroke star. The next displayed identification instead writes a plus. In the actual block formula, n=1 and lambda=-1 give epsilon-one(-1)=sign(-1) epsilon-zero(identity)=-1; epsilon-zero(identity)=1 for the identity on the zero space. This input belongs to the preceding R-star domain and is omitted from R-plus. Restriction of sign to positive scalars is a valid map, but the manuscript does not insert a restriction in its identification of the same character. Retain the literal plus and flag the local domain mismatch. Certainty: likely; classification: correct literal reading; source domain notation concern.
+
+- **68 / 68_scan052.tex / line 28** — \mathbb R^+
+  Reading/disposition: R-star is the preceding character domain; retain literal plus.. Check: W-001104: The preceding line explicitly declares epsilon-one on R-star, with a visibly three-stroke star. The next displayed identification instead writes a plus. In the actual block formula, n=1 and lambda=-1 give epsilon-one(-1)=sign(-1) epsilon-zero(identity)=-1; epsilon-zero(identity)=1 for the identity on the zero space. This input belongs to the preceding R-star domain and is omitted from R-plus. Restriction of sign to positive scalars is a valid map, but the manuscript does not insert a restriction in its identification of the same character. Retain the literal plus and flag the local domain mismatch. Certainty: likely; classification: correct literal reading; source domain notation concern.
+
+- **68 / 68_scan054.tex / line 20** — \Omega(V\wedge V')
+  Reading/disposition: Direct-sum orientation via the explicit determinant isomorphism; source operation convention unresolved.. Check: W-001105: The source target contains an actual wedge. The later concatenated basis has an explicit interpretation via det(V) tensor det(V-prime)→det(V direct-sum V-prime): (e1 wedge ... wedge ep) tensor (f1 wedge ... wedge fq) maps to (e1,0) wedge ... wedge (ep,0) wedge (0,f1) wedge ... wedge (0,fq). This is an isomorphism of one-dimensional determinant spaces and induces the contracted product of the two orientation torsors; reversing both factors leaves the resulting orientation unchanged. Swapping the two blocks makes pq transpositions and gives the displayed (-1)^(pq). Thus exterior algebra supplies the precise direct-sum orientation construction. The notation V wedge V-prime could be an undeclared draft convention for that object; the visible page does not settle it. Record a qualified notation concern, not a proof of an erroneous exterior-algebra construction. Certainty: possible; classification: correct literal reading; qualified notation concern.
+
+- **68 / 68_scan054.tex / line 20** — \Omega(V\wedge V')
+  Reading/disposition: Direct-sum orientation via the explicit determinant isomorphism; source operation convention unresolved.. Check: W-001106: The source target contains an actual wedge. The later concatenated basis has an explicit interpretation via det(V) tensor det(V-prime)→det(V direct-sum V-prime): (e1 wedge ... wedge ep) tensor (f1 wedge ... wedge fq) maps to (e1,0) wedge ... wedge (ep,0) wedge (0,f1) wedge ... wedge (0,fq). This is an isomorphism of one-dimensional determinant spaces and induces the contracted product of the two orientation torsors; reversing both factors leaves the resulting orientation unchanged. Swapping the two blocks makes pq transpositions and gives the displayed (-1)^(pq). Thus exterior algebra supplies the precise direct-sum orientation construction. The notation V wedge V-prime could be an undeclared draft convention for that object; the visible page does not settle it. Record a qualified notation concern, not a proof of an erroneous exterior-algebra construction. Certainty: possible; classification: correct literal reading; qualified notation concern.
+
+- **94 / 94_scan014.tex / line 13** — $(K:N(L))\quad L:K$
+  Reading/disposition: A comparison relation is absent; its direction is not supplied by the visible mark.. Check: W-001112: The tight source crop is blank between the two written terms, although the surrounding sentence calls the expression an inequality. This is a visible omission, with no mathematical direction inferred. Certainty: sure; classification: correct literal reading; missing source comparison operator.
+
+- **1 / 1_scan108.tex / line 12** — \unsure{r a_n|r a_n^r}
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: At r2,a_j=j, the candidate factors with denominator2j have quotient exp[z²/2 sum(1/j-1/j²)] relative to the convergent degree2 factors; atz1/2 it diverges. The clipped source power remains uncertified. The explicit coefficient embedding C³->C⁶ appends three zeros and preserves polynomial evaluation, so a larger final polynomial index alone does not force a wrong polynomial. Full calculation in root_w108_canonical_factor_checks.md. Certainty: possible; classification: source-edge uncertainty; fixed canonical-product divergence test.
+
+- **1 / 1_scan108.tex / line 12** — \unsure{n|r}
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: The candidate factor calculation does not select this clipped exponent; the visible polynomial n is separately retained with its exact coefficient-padding map. Certainty: possible; classification: open exponent at photographed edge.
+
+- **1 / 1_scan108.tex / line 24** — \unsure{=|\leq}
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: For f(z)=2exp(z), the explicit disc and circle suprema both equal2exp(r), so that calculation cannot decide the relation. The operand’s radial interpretation is recorded separately as EXTRA-ROOT-0013. Certainty: possible; classification: open relation in the maximum definition.
+
+- **1 / 1_scan108.tex / line 28** — (\lvert z\rvert^k)
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: The bound’s large-radius qualification is supplied explicitly on the next source page and is preserved as a separate contextual finding; f=2exp(z) gives the exact origin and large-radius values. Certainty: sure; classification: resolved modulus bars with growth-context qualification.
+
+- **1 / 1_scan108.tex / line 24** — Supremum subscript has one curved operand before the relation to r
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: Native W-001980_context.jpg and the separate operand comparison show no pair of modulus bars around the subscript operand. The existing z is retained; the radius map pi(z)=|z| identifies the relevant circle/disc domains. For f(z)=z-1,r1, evaluation atz1 gives0 while both circle and disc suprema give2, attained at-1. The source relation remainsopen and the curved variable form is not forced; root_w108_canonical_factor_checks.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan108.tex / line 28** — |f(z)|<=exp(|z|^k)
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: The source108 sentence has no attached large-radius quantifier; actual source109 top says pour r assez grand. For f=2exp(z), M(r)=2exp(r), order1, and the bound atz0 reads2<=1 for everyk>0. For|z|=r>=2 it satisfies2exp(Re z)<=exp(r²). Both textual stages are preserved with this exact calculation; root_w108_canonical_factor_checks.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan108.tex / line 26** — log log M(r)
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: The actual enlarged numerator has two successive logarithms. The constant entire f=1/2 satisfies the preceding f(0)!=0 assumption and has M=1/2. The real log map sends1/2 to-log2, outside its own positive domain for the second application. The page has no stated constant-function exception; source formula retained with this exact domain computation. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan109.tex / line 31** — omega andg respectively genus andorder; boxed omega-1<=g<=omega; later gamma integer, thenp=omega orgamma=omega-1.
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: Phi(gamma,rho)=(omega=rho,g=gamma), with explicit inverse, carries the box to gamma<=rho<=gamma+1. The source declaration uses the exchanged assignment. The entire product F(z)=product(1+z/j²) has genus0 and order1/2 by direct convergence and two-sided growth bounds; the written assignment gives1/2<=0. All source symbols retained; root_w109_genus_order_map.md. Locator3145 refers to the declaration and final alternatives. Certainty: sure; classification: literal source genus/order assignment; exact permutation and fixed growth example.
+
+- **1 / 1_scan110.tex / line 8** — Product(1-z/n^alpha), alpha>1, has order1 (sauf erreur) and genus0.
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: The disc-preserving involution z↦−z identifies the maximum with product(1+R/j^alpha). Splitting at floor(R^(1/alpha)) yields explicit lower and upper logarithmic bounds and order1/alpha; alpha2 gives1/2. The tentative source numeral1 remains unchanged. root_w110_product_order_check.md. Certainty: sure; classification: tentative literal product order; explicit rotation and growth bounds.
+
+- **1 / 1_scan110.tex / line 3** — e^{(z^\omega)} has order and genus omega
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: Actual exponential crop shows the raised omega. At omega2, maximum exp(R²) and polynomial exponent z² give order and genus2. At omega1/2 the cover pi(w)=w² has deck w↦−w, while e^w takes unequal values e ande^-1 over z1, so that expression has no descent through pi. Record the integer-range context supplied by genus, preserving the example; root_w110_product_order_check.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan110.tex / line 23** — the order-bounded entire functions form an algebra
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: The actual scalar operation0·exp(z)=0, with exp(z) of order1<mu2, leads to M_zero(R)=0 outside the positive-real logarithm domain of the formula on108. Record the zero-function convention used by the algebra statement; source preserved. root_w110_product_order_check.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan110.tex / line 28** — n^alpha root_n|c_n|→0; genus≤1/alpha
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: The actual previous product states alpha>1; the theorem paragraph reuses alpha without repeating the range. For the fixed excluded value alpha=-1 andf=exp(z), n^-1(1/n!)^(1/n)≤1/n→0 but genus1 exceeds-1. This documents the role of the inherited positive range and makes no error claim under the preceding alpha>1. Source coefficient and reciprocal crops inspected; root_w110_product_order_check.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan111.tex / line 7** — k^te times sum_(i=1)^infinity(1+alpha_i z)
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: For alpha_i=2^-i, S_N=N+(1-2^-N)z while P_N=sum_k e_k(alpha)z^k. Their exact coefficient relation has S_N(0)=N and P_N(0)=1; the products converge locally uniformly. Source sum retained; root_w111_majorant_rotation_checks.md. Certainty: sure; classification: literal sum in product-majorant representation; exact coefficient expansion.
+
+- **1 / 1_scan111.tex / line 12** — Theta=beta/|beta|; replace f(z) by f(Theta z).
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: R_theta f=f(theta z), inverse R_conjugate(theta), sends beta to beta theta and zeros to z_i/theta, preserving coefficient moduli. At beta=i the source theta=i gives coefficient-1; theta=-i gives+1. The exact conjugate quotient gives|beta|. Source retained; root_w111_majorant_rotation_checks.md. Certainty: sure; classification: literal rotation quotient; exact substitution and fixed beta=i.
+
+- **1 / 1_scan111.tex / line 7** — positive genus-zero coefficient majorant, including an origin factor
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: The inspected later source has z^m. The explicit coefficient construction h=exp(a)z^m product(1-z/a_j) ↦ H=exp(Re a)(1+z)^m product(1+z/|a_j|) bounds every coefficient modulus by expansion over subsets and the coefficient1 of z^m in(1+z)^m. The positive factor parameters sum to m+sum1/|a_j|. Source preserved; root_w111_majorant_rotation_checks.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan111.tex / line 14** — epsilon arbitraire in the genus-zero exponential bound
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: Actual raised epsilon and absolute-value bars inspected. The fixed genus-zero polynomial1+z obeys |1+z|≤exp(|z|), while its values1+R have no constant bound for epsilon0 or-1. Record the arbitrary-positive-epsilon convention used by this passage, preserving all source wording; root_w111_majorant_rotation_checks.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan112.tex / line 4** — theta between pi/3 andpi; x>=c|z|, c>0.
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: Polar coordinates give x=r cos t. The permitted theta2pi/3 includes z=i, with x0 and|z|1. The explicit choice theta5pi/12 gives positive cosine and three rotated arcs covering the angle circle. This qualifies the stated range without claiming every choice fails. Source retained; root_w112_sector_and_majorant_checks.md. Certainty: sure; classification: sector range qualification with explicit angle covering.
+
+- **1 / 1_scan112.tex / line 24** — |f(z)|<=|h(z)|, repeated in the margin.
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: With zeta=e^(i pi/3),h=1+z andf=h(conjugate(zeta)z), coefficient moduli agree. Atz=zeta within theta5pi/12, |f|2>|h|sqrt3 while h(|z|)=2. The rotation and radial evaluation maps are explicit; both source comparisons retained. root_w112_sector_and_majorant_checks.md. Certainty: sure; classification: literal pointwise majorant; unitary rotation countercalculation.
+
+- **1 / 1_scan112.tex / line 43** — -3m
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: Direct multiplication gives z^m(omega z)^m(omega²z)^m=z^(3m). Withg=z,m1 and empty factors, the product atz2 is8 while z^-3 is1/8; multiplierz^6 relates the powers on C*. The literal source minus remains. root_w112_sector_and_majorant_checks.md. Certainty: likely; classification: literal negative multiplicity power; exact rotated-product identity.
+
+- **1 / 1_scan112.tex / line 22** — the lower bound exp(c|z|)|g(z)| omits the prior positive prefactor
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: The enlarged formula and prior111 constant give the direct transported expression A exp(beta c0|z|)|g(z)|. The explicit invertible scalar map(f,h)↦(f/A,h/A) preserves coefficient domination and zero data and subtracts logA from the constant exponent; c=beta c0 accounts for the slope. No rescaling step is written on111–112; this records the exact map and omitted prefactor without changing the source or alleging a counterexample to the full contradiction branch. root_w112_sector_and_majorant_checks.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan113.tex / line 10** — 1/rho = limsup_n log(1/alpha_n)/log n.
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: For N_k=2^(2^k),alpha_n=N_k^-2 on N_k≤n<N_k² andalpha1=1, the sequence is positive decreasing to0; rho=sigma=1, while the logarithmic quotient has limsup2 andliminf1. The reciprocal map t↦1/t and both block endpoints are explicit. Source preserved; root_w113_decay_threshold_check.md. Certainty: sure; classification: literal limsup; explicit decreasing block sequence.
+
+- **1 / 1_scan113.tex / line 26** — numerator1 in the iterated recurrence
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: The inspected numerator is1. Exact telescoping gives n_i=n0/product_(j=1)^i(1-epsilon_j); n0=2,n1=4,epsilon1=1/2 yields4 versus2 for numerator1. The maps r_i=n_i/n0 and the explicit alternative sentinel n0=1 are recorded; no initial value is stated here, and covered subscripts remain open. Source preserved; root_w113_decay_threshold_check.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan113.tex / line 21** — B_n=alpha_n^s and the threshold-one little-o proof
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: The actual source power map P_s has inverse P_(1/s), preserves order, and n^(1/s)alpha_n=(nB_n)^(1/s). D_delta(B)=B/delta has inverse deltaB and transports the threshold nD_delta(B)≥1 to nB≥delta, preserving summability. These are the exact correspondences for the source reduction and arbitrary-threshold conclusion; no source edit. root_w113_decay_threshold_check.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan113.tex / line 17** — isolated inserted greater-than-or-equal sign
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: Both the tight and contextual native enlargements show a right-pointing angle with a separate lower stroke above the cancelled lemma wording. The current insertion has no adjacent operand pair; preserve the isolated relation and position without supplying operands. root_crop_specs_29_initial.json andsupp01; root_w113_decay_threshold_check.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan114.tex / line 24** — r
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: The diagonal map r↦(r,z=r) identifies the mixed variables. Forf=1+z, independent(r,z)=(1,2) gives2 versus3; on the diagonal both equal2. Literalr retained; root_w114_growth_reduction_checks.md. Certainty: likely; classification: literal mixed series variables; exact diagonal map.
+
+- **1 / 1_scan114.tex / line 25** — D
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: The exact label substitution D↦B, inverseB↦D, carries the defining supremum into the final expression. Both actual source labels remain; root_w114_growth_reduction_checks.md. Certainty: likely; classification: literal maximum-term label; explicit relabeling.
+
+- **1 / 1_scan114.tex / line 16** — integral du/x^beta
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: The native crop has du and crossed x^beta. On the positive quadrant, omega=x^-beta du pulls back along u↦(u,u) to u^-beta du, giving nu^(1-beta)/(beta-1); the fixed-x path gives an infinite integral. The exact pullback states the needed variable identification; source preserved. root_w114_growth_reduction_checks.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan114.tex / line 25** — sup_n(a_n r^n) in the actual positive-product context
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: The displayed positive factors give nonnegative elementary-symmetric coefficients. For this sequence,D(r)≤f(r)≤2D(2r); r↦2r has inverse r↦r/2 and becomes a translation of log r. This verifies the maximum-term growth comparison with its actual coefficient context and preserves the source labels. root_w114_growth_reduction_checks.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan114.tex / line 10** — reduction to a pure power sequence at the order-one endpoint
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: The explicit decreasing summable alpha_n=1/[(n+1)log²(n+1)] has rho1 and no majorization by C n^-beta for any beta>1. Its product nevertheless has order1 by the direct bounds cR/log³R≤logF(R)≤CR. The radial dilation R↦CR states the exact constant transport in the pure-power reduction. This records the endpoint argument, preserving the source equality. root_w114_growth_reduction_checks.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan115.tex / line 3** — The product f=product(1+lambda_i z) is called genus1; alpha_i=|lambda_i| definesF.
+  Reading/disposition: preserve inspected source with the explicitly recorded map or qualification. Check: For lambda_i=(-1)^(i+1)/i the ordered product is entire of genus1 by the exact identity P_N=exp(z sumlambda_i)productE1(-lambda_i z). Its absolute positive product diverges at every R>0 by the harmonic lower bound. Thus the plain product and genus1 coexist; the F comparison needs the absolute-sum data present on114. Literal1 retained; root_w115_genus_and_ordering_checks.md. Certainty: sure; classification: literal genus1; explicit conditionally convergent product and absolute-product obstruction.
+
+- **1 / 1_scan115.tex / line 14** — rapidly decreasing sequence = order zero
+  Reading/disposition: preserve literal source with the explicit map in the review note. Check: The explicit sequence a_(2^(k²))=2^-k and a_n=2^-n elsewhere has every positive-power sum finite but n_k a_(n_k)=2^(k²-k) unbounded. The explicit decreasing permutation pi sorts exponents and ties by original index; b_j=a_pi(j)≤2^-j/2 has every indexed power-decay limit0. T_pi is invertible and preserves all nonnegative power sums. Record the role of the earlier decreasing arrangement without assigning an unstated meaning to the phrase; source retained. root_w115_genus_and_ordering_checks.md. Certainty: sure; classification: additional source notation and map check.
+
+- **1 / 1_scan008.tex / line 30** — \varphi_{f+g}\leq\varphi_f+\varphi_g
+  Reading/disposition: literal pointwise sum bound fails in the explicit two-atom example. Check: The less-or-equal sign is clear. The same-space positive functions f=(2,1),g=(1,2) give3<=2 on1<t<2 after explicit rearrangement; see1_8_rearrangement_checks.md. No replacement theorem is inserted. Certainty: sure; classification: mathematical rearrangement inequality.
+
+- **1 / 1_scan008.tex / line 31** — \varphi_{fg}\leq\varphi_f\varphi_g
+  Reading/disposition: literal pointwise product bound fails in the explicit two-atom example. Check: The less-or-equal sign is clear. The exact pushforward calculation in1_8_rearrangement_checks.md gives2<=1 on1<t<2 for f=(2,1),g=(1,2). Source ink is retained. Certainty: sure; classification: mathematical rearrangement inequality.
+
+- **1 / 1_scan008.tex / line 2** — (1)
+  Reading/disposition: (3). Check: The source citation is1, with a single upright. The preceding inverse-tail equality whose exceptional points are discussed is visibly labelled3 on scan7. Both actual labels have closeups; the citation is retained. Certainty: likely; classification: source cross-reference.
+
+- **1 / 1_scan009.tex / line 11** — quand ν est bornée
+  Reading/disposition: bounded total mass does not imply the written first-moment condition. Check: The inserted bornée is literal. The exact pushforward of1/t from(0,1) has mass1 but infinite first moment, as computed in1_9_measure_and_log_checks.md. The source claim remains unchanged. Certainty: sure; classification: mathematical moment condition.
+
+- **1 / 1_scan009.tex / line 19** — continue
+  Reading/disposition: décroissante is the cancelled source adjective; continuity fails in the explicit example. Check: The source inserts continue over the crossed word. For f=(2,1) on two unit atoms, the computed logarithmic rearrangement jumps from log2 to0 at1. The inserted source word is preserved. Certainty: sure; classification: mathematical continuity.
+
+- **1 / 1_scan009.tex / line 20** — (a fortiori \varphi_f le soit)
+  Reading/disposition: the parenthetical integrability comparison needs clarification. Check: The literal parenthesis follows the assumption of logarithmic integrability. The exact1/t calculation in1_9_measure_and_log_checks.md gives an integrable logarithm and nonintegrable function. Because the source sentence is elliptic, no missing grammatical connector is supplied. Certainty: likely; classification: mathematical integrability comparison.
+
+- **1 / 1_scan009.tex / line 22** — \int_0^t\log\varphi_f(t)
+  Reading/disposition: \int_0^t\log\varphi_f(s)\,ds. Check: The displayed differential is absent and the argument is t. The two exact integrand interpretations in1_9_measure_and_log_checks.md differ. The neighbouring(7) uses s,ds, but that context does not replace the source ink. Certainty: likely; classification: mathematical bound-variable notation.
+
+- **1 / 1_scan009.tex / line 30** — continue \unsure{convexe|concave}; s’annule constamment à partir de t_0
+  Reading/disposition: the literal continuity, curvature and endpoint assertions fail in the explicit examples. Check: The curvature word remains open. On the genuine primitive, phi=exp(1-t) gives Delta-second-derivative t(t-2)Delta, changing sign. For f=1 on(0,1), Delta jumps from1 to0 at support mass1. See1_9_measure_and_log_checks.md; no source wording is repaired. Certainty: sure; classification: mathematical determinant function.
+
+- **1 / 1_scan009.tex / line 24** — à partir duquel Ψ_f(t) est égale à −∞
+  Reading/disposition: the endpoint value requires a qualification. Check: For the explicit unit-interval indicator, the integral of log phi over[0,1] is0, while it is−∞ for every t>1. A single endpoint value does not change that integral. The source claim including t0 is retained; see1_9_measure_and_log_checks.md. Certainty: sure; classification: mathematical support endpoint.
+
+- **1 / 1_scan010.tex / line 22** — (et dans ce cas seulement)
+  Reading/disposition: the only-in-this-case clause fails in the explicit1/t example. Check: The parenthesis is literal. On(0,1), the integral of1/t diverges but the integral of log(1+1/t) is exactly2log2; see1_10_log_and_shift_checks.md. The word seulement remains in the source text. Certainty: sure; classification: mathematical integrability converse.
+
+- **1 / 1_scan010.tex / line 24** — \Delta_{\lambda+f}(t)=\exp\int_0^t\log|1+\varphi_f(u)|\,ds
+  Reading/disposition: \Delta_{1+f}(t)=\exp\int_0^t\log(1+\varphi_f(s))\,ds. Check: The exponential is present and must not be reported missing. The lambda-versus1 and u-versus-s mismatches are visible. The exact constant-function pushforward and parameter specialization are in1_10_log_and_shift_checks.md; the source formula is retained. Certainty: sure; classification: mathematical shift and variable names.
+
+- **1 / 1_scan010.tex / line 37** — \mu_\varphi=\mu
+  Reading/disposition: \mu_\varphi=\nu. Check: The equality’s right-hand mu is clear, while the paragraph introduces nu. The exact comparison is the identity renaming mu(B):=nu(B) for each Borel set B, documented in1_10_log_and_shift_checks.md. No such alias is written locally, so the literal name is retained. Certainty: likely; classification: mathematical measure name.
+
+- **1 / 1_scan011.tex / line 4** — il faut et il suffit que φ_f φ_g le soit
+  Reading/disposition: the necessary direction fails in the explicit disjoint-support example. Check: The equivalence is literal. Both original factors in1_11_product_check.md are integrable on a finite-measure space and have product0, while their explicitly computed rearranged product is1/t on(0,1). The source assertion is retained. Certainty: sure; classification: mathematical integrability equivalence.
+
+- **1 / 1_scan012.tex / line 18** — toute suite (f_i) ... tendant ... en mesure
+  Reading/disposition: a uniform L-infinity bound is used later but absent from this condition. Check: The missing bound is a literal omission from P3, while the proof writes suite bornée. The explicit integral functional and shrinking negative spikes in1_12_bounded_sequence_check.md satisfy the other named properties and violate the unbounded-sequence inequality. No condition is inserted into the source. Certainty: sure; classification: mathematical convergence hypothesis.
+
+- **1 / 1_scan014.tex / line 4** — α(exp s) convexe (i.e. multiplicative α bound)
+  Reading/disposition: the parenthetical bound is stronger than the written convexity condition. Check: The exact maps β=α∘exp and h=logβ, with their inverses, and the explicit α(x)=(log x)_+² example yielding4≤3 are in1_14_convexity_and_domain_checks.md. The literal formula is retained. Certainty: sure; classification: mathematical convexity claim.
+
+- **1 / 1_scan014.tex / line 21** — et W y est convexe
+  Reading/disposition: the p=1/2 example violates functional convexity. Check: The page explicitly includes all positive p. The exact linear map c↦c1_E yields W(c1_E)=√c and midpoint failure1/√2>1/2. No assertion about failure of domain convexity is made. Literal words retained. Certainty: sure; classification: mathematical convexity claim.
+
+- **1 / 1_scan014.tex / line 15** — L∞ function is restriction of K∞ function
+  Reading/disposition: the natural pullback along compact-support inclusion has the opposite direction. Check: The actual K is restored from its two diagonal arms. The exact map q sends compactly supported bounded functions to their L∞ classes; after quotienting zero-almost-everywhere functions it is injective, and W_L∘q is the restriction on K∞. This source direction issue is detailed in1_14_convexity_and_domain_checks.md and is left literal. Certainty: likely; classification: mathematical restriction direction.
+
+- **1 / 1_scan022.tex / line 9** — c est l’idéal de définition ... c une sous-algèbre commutative
+  Reading/disposition: a is the likely first symbol. Check: Actual scan21 introduces a as the ideal; scan22 clearly has c. The explicit diagonal inclusion and matrix E12 in1_22_spectral_projection_check.md exhibit both roles without identifying them. Literal c retained. Certainty: likely; classification: mathematical notation.
+
+- **1 / 1_scan022.tex / line 5** — U_φK=U_φK′, on a K⊂K′; compact K open and closed
+  Reading/disposition: operator equality does not give the written pointwise inclusion. Check: The exact *-isomorphism, projection-valued measure, faithful finite trace, and free-ultrafilter singleton are constructed in1_22_spectral_projection_check.md. Principal points are dense, proving continuous faithfulness, while the singleton has zero spectral projection. The literal argument is retained. Certainty: sure; classification: mathematical spectral implication.
+
+- **1 / 1_scan027.tex / line 9** — sup over all x∈(1−E)H of (Ax,x)
+  Reading/disposition: unit-vector normalization is absent. Check: For H=C,A=1,t=1/2 only E=0 is admissible. Values at x=n grow as n², whereas the next norm equals1. Exact polar coordinates relating normalized and unnormalized expressions are in1_27_normalization_check.md. Literal formula retained. Certainty: sure; classification: mathematical normalization.
+
+- **1 / 1_scan027.tex / line 29** — sup over all x∈(1−E)H of ||Ax||
+  Reading/disposition: unit-vector normalization is absent here too. Check: The exact same H=C,A=1,t=1/2 gives sup|x|=∞ and ||A(1−E)||=1; see1_27_normalization_check.md. The second occurrence was independently cropped and remains literal. Certainty: sure; classification: mathematical normalization.
+
+- **1 / 1_scan028.tex / line 9** — φ_|A*|²=φ_A*A
+  Reading/disposition: AA* is the immediate square input; the written equality also follows through the stated spectral relation. Check: The actual star is attached to the first A. The source immediately asserts φ_A*A=φ_AA*, which makes the written value compatible by transitivity. The exact finite-matrix conjugation and eigenspace maps are in1_28_determinant_and_spectrum_checks.md. The equality is retained; no false identity is asserted. Certainty: possible; classification: formula provenance.
+
+- **1 / 1_scan028.tex / line 26** — Δ(A)=exp ∫₀^{T(1)}log φ_|A| with the later multiplicativity
+  Reading/disposition: the literal infinite-trace formula fails the later product identity on an explicit rank-one perturbation pair. Check: The exact scalar embedding j(z)=I+(z−1)P is multiplicative and lands in1+trace-class. Source-defined values are D(j(1/2))=1,D(j(2))=2,D(I)=1. Spectral tails and the relation to expTrlog are fully computed in1_28_determinant_and_spectrum_checks.md. The literal definition is retained. Certainty: sure; classification: mathematical determinant definition.
+
+- **1 / 1_scan029.tex / line 6** — Δ(A)<∞ ⇔ B∈a under preceding Φ/b class
+  Reading/disposition: the class glyph and its definition remain required for a verdict. Check: The explicit diagonal computation and compactness proof are in1_29_domain_and_corner_checks.md. The preceding underlined Φ/b glyph is now explicitly open. The example is not claimed to belong to an undefined class. Certainty: possible; classification: mathematical domain unresolved.
+
+- **1 / 1_scan029.tex / line 18** — Δ(AB)=Δ(A)Δ(B), A,B∈1+a
+  Reading/disposition: the stated rearrangement definition gives a product failure on this domain. Check: The exact embedding j and spectral-tail calculations give D(j(1/2))D(j(2))=2 while their product isI and D(I)=1. Both differences fromI are rank one, hence trace class. Literal identity retained. Certainty: sure; classification: mathematical multiplicativity.
+
+- **1 / 1_scan029.tex / line 28** — A_E et1_E désignent E et A
+  Reading/disposition: the second list likely reverses A and E. Check: The actual lists read in the transcribed order. Under the exact compression X↦EXE with A=2E, the corresponding values are A_E=2E and1_E=E. This explicit calculation is in1_29_domain_and_corner_checks.md. Cancelled sentence retained. Certainty: likely; classification: mathematical naming order.
+
+- **1 / 1_scan030.tex / line 4** — Δ(1+A)=Δ^E(1_E+A)
+  Reading/disposition: ambient and corner values differ in the explicit negative rank-one example. Check: The exact *-isomorphism z↦zP computes the rank-one corner value1/2; the ambient rearrangement is identically1 and gives1. Both maps and calculations are in1_30_corner_checks.md. The source equality is retained. Certainty: sure; classification: mathematical corner determinant.
+
+- **1 / 1_scan030.tex / line 22** — A∈A_E, B∈A_E for A,B∈1+a
+  Reading/disposition: A−1 and B−1 are the likely intended corner elements. Check: The source contains bare A,B. The explicit multiplicative map j_E(X)=I−E+X identifies a corner unit with the ambient unit and carriesE+a toI+a. The I example and norm lower bound are given in1_30_corner_checks.md; no unsupported categorical distinction is used. Certainty: likely; classification: mathematical corner notation.
+
+- **1 / 1_scan031.tex / line 33** — sup over Tr(E)≤t of Δ^E(EAE)
+  Reading/disposition: the written ≤ domain fails even for a positive two-dimensional scalar operator. Check: The nonzero rank-one E in1_31_trace_bound_check.md contributes1/2, whereas A=(1/2)I₂ hasΔ_A(2)=1/4. The corner map and inclusion of the exact-trace domain into the larger set are explicit. Literal inequality retained. Certainty: sure; classification: mathematical optimization domain.
+
+- **1 / 1_scan054.tex / line 26** — h=Vu, où U est une application ... de F dans E
+  Reading/disposition: V for the second map; V=U* in the explicit example.. Check: Take E=R,F=R²,u=U=column(1,0),h=id_R,V=row(1,0)=U*. Exact multiplication gives u=Uh,h=Vu. The U defined above has domain E and codomain F; V is its explicitly related adjoint F→E. The source labels the second domain F→E by U, and that visible label is retained with a flag. See checks_1_54.md. Certainty: sure; classification: source partial-isometry label slip retained.
+
+- **1 / 1_scan056.tex / line 13** — U=sum rho_i bar a_i tensor b_i
+  Reading/disposition: u has the displayed expansion in the explicit scalar example.. Check: For E=F=R,a1=b1=1,rho1=2,h=2id,U=id,u=2id, the preceding u=Uh and b1=Ua1 hold exactly. The displayed sum with coefficient rho1 is2id=u, whereas U=id. The literal capital U is retained as the reserved W725 source-label slip. See checks_1_56.md. Certainty: sure; classification: source capital operator label retained.
+
+- **1 / 1_scan056.tex / line 10** — sqrt(u*u) et sqrt(uu*) ont les mêmes valeurs propres
+  Reading/disposition: Same nonzero values are verified in the explicit example; the source zero-value convention needs context.. Check: For u:R→R²,x↦(x,0), sqrt(u*u)=(1) has spectrum{1}, while sqrt(uu*)=diag(1,0) has spectrum{0,1}. The1-eigenspaces are explicitly related by x↦(x,0), inverse first-coordinate projection; the zero eigenspaces have dimensions0 and1. The source may be enumerating nonzero values of compact operators, but that convention is not established here. The exact wording is retained; checks_1_56.md documents the scope qualification. Certainty: possible; classification: source eigenvalue scope retained.
+
+- **1 / 1_scan056.tex / line 62** — B(\unsure{E''},F)
+  Reading/disposition: The second raised mark after E needs source or convention confirmation.. Check: The direct tensor-dual map is ell↦((f,y)↦ell(f tensor y)), with inverse beta↦(sum f_j tensor y_j↦sum beta(f_j,y_j)). It places the first-dual variable f in the construction. In E=F=C with epsilon(z)=z and j(e)(f)=f(e), K(c epsilon)=c j(e) explicitly identifies E-prime with E-double-prime; precomposition with K relates the corresponding bilinear spaces. These exact maps do not establish the author’s raised notation. The second visible mark remains uncertain, as documented in checks_1_56.md. Certainty: possible; classification: new source doubt in dual-space label.
+
+- **1 / 1_scan057.tex / line 15** — L^{\unsure{2|1}}(E,G)
+  Reading/disposition: The trace-norm extension uses the1 target; source raised digit remains uncertain.. Check: The identity-on-operators inclusion from the trace-class space to Hilbert-Schmidt is bounded by the rank-one norm equality and triangle inequality. For T_N=diag(1,1/2,...,1/N,0,...) on l², the Hilbert-Schmidt error to T=diag(1/n) has square at most1/N, while the trace norms sum_{n≤N}1/n diverge. Thus a Hilbert-Schmidt target alone does not record trace-norm completion. This explains the report’s expected1 without proving which digit the author wrote; checks_1_57.md gives the exact inclusion and sequence. Certainty: possible; classification: open source codomain with exact inclusion check.
+
+- **1 / 1_scan058.tex / line 41** — \|u\|_2=\|v\|_2=\sqrt{\|u\|_1}
+  Reading/disposition: The factor w has the first norm in the displayed construction; the source writes u.. Check: For E=R, u=4 id, U=id, h=4 id and w=2 id, one has v=Uw=2 id and vw=u. The factor norms are2 and sqrt(||u||_1)=2, whereas ||u||_2=4. Thus the written first-u chain gives4=2=2. These exact maps realize the subsequent factorization and identify the expected w norm without changing the source u; checks_1_58.md. Certainty: sure; classification: author norm-letter discrepancy retained.
+
+- **1 / 1_scan066.tex / line 7** — \overset{n}{\Lambda}(h^{1/\alpha})
+  Reading/disposition: The preceding power identity and scalar calculation use h^alpha.. Check: Take n=1, E=R, h=4 id and alpha=2. Under the identity Lambda^1 E=E, the written sides are16 id and2 id; replacing the reciprocal by alpha gives16 id on both sides. The previous-page identity12 visibly has h^alpha. Source1/alpha is retained; checks_1_66.md records the exact maps. Certainty: sure; classification: author reciprocal exponent retained.
+
+- **1 / 1_scan066.tex / line 9** — \overset{n}{\Lambda}^{(1)}E
+  Reading/disposition: The immediately preceding Hilbert extension names its source with superscript(2).. Check: The map proved on64 is the bounded extension of T=u_1 wedge ... wedge u_n from algebraic exterior vectors to their Hilbert completions: [z_k]↦[Tz_k], with ||T(z_k-z_l)||≤product||u_i|| times||z_k-z_l||. Its source and target there are labelled(2). The66 source digit is retained as inferred1; the flag records the label change in restating that exact extension, without assigning an unverified independent definition to(1). Certainty: likely; classification: source completion label compared with the explicitly constructed map.
+
+- **1 / 1_scan066.tex / line 5** — la formule (11)
+  Reading/disposition: The power identity being extended has the preceding-page label(12).. Check: The first66 reference visibly reads11, while the positive-power identity on65 bears12. Formula11 on65 is adjoint compatibility; together with multiplicativity it gives Lambda(k*k)=Lambda(k)*Lambda(k), which explains positivity. The equality being extended over positive exponents is specifically formula12. The source11 is retained. Certainty: sure; classification: author formula-reference discrepancy retained.
+
+- **1 / 1_scan085.tex / line 26** — f(1/\sigma)\leq f(1/\rho)
+  Reading/disposition: The fixed two-coordinate example gives5/4≤1; reverse the comparison only in editorial discussion, preserving source ink.. Check: W-000746: The directly viewed antecedent on1/82 writes rho-prefix≤sigma-prefix and equal nonzero full products. Fix n=2,rho=(2,2),sigma=(4,1),f(s1,s2)=s1+s2. Both sequences are decreasing and positive, the first products satisfy2≤4 and the full products equal4. f is symmetric, and f(exp(t1),exp(t2)) has Hessian diag(exp(t1),exp(t2)), positive definite. The literal85 formula10 gives5/4≤1, which fails. Its tail comparison atM=2 gives2≤1, and its later claimed prefix premise gives4≤2, also false for these antecedents. The explicit inverse-and-reversal map R(x1,x2)=(1/x2,1/x1) sends the vectors to(1/2,1/2) and(1,1/4); the first reciprocal-prefix inequality1/2≤1 and equal product1/4 agree with the final reciprocal comparison direction. All photographed comparison signs remain in the text. Certainty: sure; classification: correct literal reading; source comparison/premise slip.
+
+- **1 / 1_scan085.tex / line 34** — \rho_M\cdots\rho_n\leq\sigma_M\cdots\sigma_n
+  Reading/disposition: The fixed M2 tail gives2≤1; the source tail direction does not follow from the actual82 antecedent.. Check: W-000746: The directly viewed antecedent on1/82 writes rho-prefix≤sigma-prefix and equal nonzero full products. Fix n=2,rho=(2,2),sigma=(4,1),f(s1,s2)=s1+s2. Both sequences are decreasing and positive, the first products satisfy2≤4 and the full products equal4. f is symmetric, and f(exp(t1),exp(t2)) has Hessian diag(exp(t1),exp(t2)), positive definite. The literal85 formula10 gives5/4≤1, which fails. Its tail comparison atM=2 gives2≤1, and its later claimed prefix premise gives4≤2, also false for these antecedents. The explicit inverse-and-reversal map R(x1,x2)=(1/x2,1/x1) sends the vectors to(1/2,1/2) and(1,1/4); the first reciprocal-prefix inequality1/2≤1 and equal product1/4 agree with the final reciprocal comparison direction. All photographed comparison signs remain in the text. Certainty: sure; classification: correct literal reading; source comparison/premise slip.
+
+- **1 / 1_scan085.tex / line 37** — \sigma_1\cdots\sigma_{M-1}\leq\rho_1\cdots\rho_{M-1}
+  Reading/disposition: The source proof reverses82’s written prefix hypothesis; the fixed first prefix would give4≤2.. Check: W-000746: The directly viewed antecedent on1/82 writes rho-prefix≤sigma-prefix and equal nonzero full products. Fix n=2,rho=(2,2),sigma=(4,1),f(s1,s2)=s1+s2. Both sequences are decreasing and positive, the first products satisfy2≤4 and the full products equal4. f is symmetric, and f(exp(t1),exp(t2)) has Hessian diag(exp(t1),exp(t2)), positive definite. The literal85 formula10 gives5/4≤1, which fails. Its tail comparison atM=2 gives2≤1, and its later claimed prefix premise gives4≤2, also false for these antecedents. The explicit inverse-and-reversal map R(x1,x2)=(1/x2,1/x1) sends the vectors to(1/2,1/2) and(1,1/4); the first reciprocal-prefix inequality1/2≤1 and equal product1/4 agree with the final reciprocal comparison direction. All photographed comparison signs remain in the text. Certainty: sure; classification: correct literal reading; source comparison/premise slip.
+
+- **1 / 1_scan085.tex / line 12** — (a_i-a_{i-1})
+  Reading/disposition: The positive forward difference in display9 uses i+1; the actual prose retains i−1.. Check: EXTRA-C-0004: At the newly noticed middle coefficient, the native tight crop clearly shows i−1. For the concrete decreasing positive coefficients a=(3,2,1), indexi=2 givesa2−a1=−1, contrary to the following positivity claim. The actual Abel display9 uses consecutive forward differences; its n3 expansion is (3−2)x1+(2−1)(x1+x2)+1(x1+x2+x3)=3x1+2x2+x3. Retain the source’s i−1 in prose and flag the local index slip. Certainty: sure; classification: correct literal reading; source coefficient-index slip.
+
+- **1 / 1_scan088.tex / line 11,15** — sous les conditions de b); prefix sums up to k
+  Reading/disposition: The fixed reciprocal example refutes the unrestricted b-prefix attribution; retain the written b.. Check: W-000747: The directly read82 antecedent b requires equal nonzero full products. Fixrho=(2,2),sigma=(4,1),f(s)=1/s. The first products satisfy2≤4 and the full products equal4. The lifted symmetric sum is1/s1+1/s2, with exponential-coordinate Hessian diag(exp(−t1),exp(−t2)), positive definite. The full inequality13 reads1≤5/4, while the written k1 instance of14 reads1/2≤1/4 and fails. The explicit first-coordinate projection sends the two vectors to2 and4, whose products are unequal; hence its one-dimensional case does not retain b’s equality premise. Native87’s power-prefix display separately writes p≥0. The source88 letterb and its prefix comparison are preserved, with no silent substitution of a. Certainty: sure; classification: correct literal reading; source prefix-hypothesis slip.
+
+- **1 / 1_scan091.tex / line 14,26,34** — rho_i(uv) with u:E to F, v:F to the third space
+  Reading/disposition: Literal uv retained; composition order conflicts with the native65 formula10 convention.. Check: W-000749: The native65 formula10 was directly viewed: (Lambda^n v)(Lambda^n u)=Lambda^n(v circle u). At n=1 the canonical maps Lambda^1 E=E, Lambda^1 u=u identify its left side with vu, fixing the local written order. For E=R,F=R^2,G=R^3, take u(t)=(t,0) and v(a,b)=(a,b,0). Then v circle u(t)=(t,0,0), a 3-by-2 matrix times a 2-by-1 matrix. The reverse u circle v cannot be evaluated because v has values in R^3 whereas u has domain R. Source91 nevertheless writes uv in29/30/31; retain that literal notation and flag the order relative to65. The uncertain name of the third space does not affect this explicit typed comparison. Certainty: sure; classification: correct literal reading; source composition-order slip relative to local convention.
+
+- **1 / 1_scan091.tex / line 18** — _{i=n}
+  Reading/disposition: Retain the literal source; source index mismatch.. Check: EXTRA-C-0005: The source’s second sequence has a clear i followed by two horizontal bars and n. closeups/EXTRA-C-0005.jpg (1/91 bbox1507,1582,1624,1630;5x;585x240). The first sequence on the same line has i less than or equal to n. Fix n=2. The explicitly written first index set is {1,2}; the second is {2}. The projection (a1,a2) to a2 removes the first coordinate, so this written indexing does not present two equally indexed pairs for the displayed two-variable application. The apparent intended i<=n is not substituted; both source index expressions remain literal. Certainty: sure; classification: source index mismatch.
+
+- **1 / 1_scan091.tex / line 18** — hyp. b n°2°) du th1
+  Reading/disposition: Retain the literal source; source proof-reference slip.. Check: EXTRA-C-0006: The inserted hypothesis letter has a tall stem and lower right bowl, directly read as b. closeups/EXTRA-C-0006.jpg (1/91 bbox698,1595,835,1649;5x;685x270). Native82 antecedent b was independently viewed for W746/747 and requires equal nonzero full products. Take E=F=G=R^2, u=diag(2,1),v=diag(1,2),n=1,f(s)=s. Both maps are compact, f is increasing and f(exp(t))=exp(t) is convex. The composite has first singular value2, while rho1(u)rho1(v)=4. Thus the two length-one full products are2 and4, and hypothesis b’s equality fails. The actual conclusion2<=4 remains true in this example. This flags the proof reference to b, not the final convexity inequality. The source citation is preserved. Certainty: sure; classification: source proof-reference slip.
+
+- **1 / 1_scan095.tex / line 27** — N(u+y)<=N(u)\unsure{+|\mathord{-}}N(y)
+  Reading/disposition: Plus is favored by the small visible upward nub, but the compressed sign remains explicitly uncertain.. Check: W-000754: The supplied minus transcription fails for the finite sequence norm N(z)=sum_i|z_i|, u=0, y=(1,0,...): it reads1<=-1. The proof on this same page directly writes the finite inequality N(|x+y|_n)<=N(|x|_n)+N(|y|_n); at x=0,y=e1 it reads1<=1. The photographed display sign has a short upward nub attached to its right end. Three actual same-page plus signs were enlarged, showing similarly compressed crossings, but the target lacks a clearly exposed lower vertical branch. Favor plus as a reading candidate while preserving minus explicitly; do not label a definite author error from the old transcription. Certainty: possible; classification: previous certain sign reopened; source error not established.
+
+- **1 / 1_scan096.tex / line 14** — N'<=N''; ell^(N') subset ell^(N''); the norm of ell^(N') is finer
+  Reading/disposition: Literal source preserved. The fixed endpoint example gives the identity ell^1 to ell^infinity, opposite the first displayed inclusion.. Check: W-000755: The source explicitly writes N'<=N'', ell^(N') subset ell^(N''), and says the first norm is finer. Take N'(z)=sup_i|z_i| and N''(z)=sum_i|z_i| on finite sequences, with the displayed truncation extensions. The constant sequence z=(1,1,...) has N'(z)=1 and N''(z)=infinity, so it lies in the first displayed space and outside the second. The actual identity map ell^1 to ell^infinity has norm1, since sup_i|z_i|<=sum_i|z_i|, with equality at e1. On the common space ell^1, z_m=(1/m repeated m times, then0) has N'(z_m)=1/m and N''(z_m)=1; the asserted finer N' topology therefore fails. The later inclusion(6) and identity maps on this same page have the correct explicit ell^1 to ell^N to ell^infinity directions. Preserve every source sign and word. Certainty: sure; classification: source inclusion and norm-topology comparison reversed; exact identity map and sequence witnesses.
+
+- **1 / 1_scan097.tex / line 15** — N'<=N''; ell_N' subset ell_N''; identity ell_N' to ell_N'' has norm<=1
+  Reading/disposition: Literal source preserved. The endpoint completions give the contractive identity ell^1 to c0 in the opposite direction.. Check: W-000756: Take N'=N_infinity and N''=N_1 on finite sequences. Their completions under the displayed norms identify with c0 and ell^1 respectively: truncation tails tend to0 in the supremum norm exactly for sequences tending to0; in the sum norm their absolute tails tend to0 exactly for absolutely summable sequences. The sequence (1/j) lies in c0 and outside ell^1, so the written inclusion c0 subset ell^1 fails. The actual identity map ell^1 to c0 has norm1, since sup|z_i|<=sum|z_i| with equality at e1. On the finite vector with m entries equal to1 the opposite identity has norm ratio m, refuting the written contractive bound as well. Preserve the literal N'<=N'', inclusion and arrow. Certainty: sure; classification: source completion inclusion and contractive bound reversed; fixed endpoint map.
+
+- **1 / 1_scan097.tex / line 55** — Norm denominator N(\unsure{y|x})<=1
+  Reading/disposition: x gives the actual polar unit-ball supremum; the overwritten source glyph remains unresolved.. Check: W-001937: The denominator glyph is overwritten and remains y|x. With N(z)=sum|z_i|, y'=e1 and the literal y fixed to0, the condition N(y)<=1 holds while x=t e1 makes |<x,y'>|=|t| unbounded. Under the candidate N(x)<=1 the same supremum is1, attained by x=e1. This distinguishes the two written candidates in the exact displayed formula; it does not decide the obscured glyph or establish a definite source error. Certainty: possible; classification: open denominator reading; exact formula consequences without source-error claim.
+
+- **1 / 1_scan097.tex / line 5** — ell^N is the dual of ell_N
+  Reading/disposition: A polar-norm exponent is needed for the displayed coordinate-pairing identification; literal unadorned N is retained.. Check: EXTRA-C-0007: The tight rotated source crops show ell superscript N and ell subscript N with no visible polar circle on either N. For the concrete Schatten norm N_1, ell_N1=ell^1. The coordinate pairing sends z=(1,1,...) to T_z(u)=sum_i u_i, a bounded functional on ell^1 with norm1. Its values on every e_i equal1, so any sequence representing it in this pairing must be z, which is not in ell^1=ell^(N1). Thus the literal claimed identification fails for this fixed norm. The polar norm is N_infinity on finite sequences; the exact map z in ell^infinity to T_z identifies the required coordinate functionals, and ||T_z||=sup|z_i| by evaluation at the coordinate vectors and the absolute-sum bound. Source words and exponents are retained. Certainty: sure; classification: literal marginal duality claim fails at the sum norm; exact coordinate functional witness.
+
