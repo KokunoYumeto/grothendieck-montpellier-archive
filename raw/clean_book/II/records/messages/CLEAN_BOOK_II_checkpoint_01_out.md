@@ -1,0 +1,15 @@
+# CLEAN BOOK II · checkpoint 01
+
+The incoming telegram check found no CLEAN_BOOK_II folder under PRO_SOURCES/TELEGRAMS. No incoming message was available.
+
+The two unavailable ZIP uploads account for 1,917 scans. I recovered each from the corresponding Université de Montpellier PDF and matched its supplied SHA-256. All 7,216 manifest entries now verify, including all 2,193 scans. Nothing further is needed to replace those uploads (CLEAN-R-CATALOGUE).
+
+The supplied French and English full masters each had 2,159 of the required 2,193 source blocks. The French full proof now contains all 2,193 with 21,733 visible linked marks (CLEAN-R-BASE-FULL). The historical French reading master already held all the pages. Recovered word-sign substitutions reproduce its entire text byte for byte (CLEAN-R-WORD-SIGNS). The checkpoint evidence authenticates 4,386 prepared files and 45 separately reconstructed layout journals (CLEAN-R-PREPARED).
+
+All 104 English updates were checked against the earlier and current French. Cote 137, scan 72, split “défini à homotopie près” across a diagram and the next paragraph. The two revised English lines now say “defined up to homotopy” and continue with “whence a homomorphism”. The same-page repetition checks the sense. Both whole-cote English tests reach all 84 pages (CLEAN-R-ENGLISH-104, EN-137-072-7-9).
+
+I found typesetting errors in the supplied and reconstructed proofs. On cote 10, scan 84, an inserted note split “absolues”, and the Fr./Fl. alternative touched “provenant”. On cote 43, scans 178 and 180, labels obscured other labels and edges. On scan 187 an arrow passed through “isomorphisms”. Local fixtures preserve all node text, directions and endpoints (CLEAN II 005–006, CLEAN-R-FR-LECTURE-187). The accepted French reading PDF has 1,103 physical pages, 13,011 viewer links, no missing glyph, no overflow above 2 pt and a minimum measured scale of 70.0958%.
+
+The French full proof began with 31 boxes over 2 pt and 95 spans beyond the sheet. Its first correction has zero of either, with 16 leaves under 60% fill against 21 before. Subsequent local proofs restored clearance for the full alternatives, drew the three-line 43/174 table back onto the preceding sheet, and removed a nearly empty computer-listing sheet on 153/7. The large note on 15/44 and the two-column comparison on 15/170 now fit. The French baseline review covered 221 physical pages. I retained 250 visual dispositions for the first corrected proof and 251 for the intermediate revision. The latest French full build includes 48 local presentation records. The English forms have tested layouts and are awaiting their turns for whole-volume production (CLEAN-R-FR-COMPLET-AFTER). No manuscript claim or first-only page has been marked as decided at this stage.
+
+The omitted READERS II individual historical whole-cote build logs, if available, would provide the exact console traces behind its recorded 132 passes. The existing inventory, the restored prepared files and the new build proofs suffice to continue. No response is needed.

@@ -1,6 +1,6 @@
 # Book VI typesetting
 
-Part R is in progress. The table identifies the PDFs currently in books/ by their acceptance records. Later proofs remain under verification/ until their printed pages have passed review.
+The four Part R forms passed the supplied reader check. The dated receipt is verification/part_R_complete.json. The complete bilingual source inventory is under verification/part_r/.
 
 The initial measurements come from the first recovered or settled proof of each form. A short sheet has its last body text above 60% of the physical page height. Page numbers below count the cover as physical sheet 1.
 
@@ -9,10 +9,11 @@ The initial measurements come from the first recovered or settled proof of each 
 | French reading | Initial | 1,811 | 37 | 334.05045 | 0 | 14/1,811 (0.77%) |
 | French reading | Published 14 | 1,807 | 0 | 1.44067 | 0 | 9/1,807 (0.50%) |
 | French full | Initial | 1,932 | 49 | 349.54834 | 0 | 14/1,932 (0.72%) |
-| French full | Published 08 | 1,937 | 0 | 1.44067 | 0 | 15/1,937 (0.77%) |
+| French full | Published 09 | 1,937 | 0 | 1.44067 | 0 | 15/1,937 (0.77%) |
 | English reading | Initial | 1,811 | 37 | 334.05045 | 0 | 20/1,811 (1.10%) |
 | English reading | Published 07 | 1,815 | 0 | 1.44067 | 0 | 19/1,815 (1.05%) |
 | English full | Initial | 1,936 | 56 | 349.54834 | 0 | 15/1,936 (0.77%) |
+| English full | Published 07 | 1,943 | 0 | 1.92929 | 0 | 16/1,943 (0.82%) |
 
 ### French reading, publication 14
 
@@ -30,9 +31,9 @@ The PDF has 3,565 manuscript leaves. Its smallest compounded scale is 0.70. The 
 | 865 | 33.9% | The displayed induction triangle and paired sequence terminate the chapter. The short tail retains the required new page for VI.6. Each pixel of this settled page matches the earlier inspected rendering. |
 | 1509 | 34.7% | The late triangular fork and Les Dérivateurs XVII title occupy the upper area. An immediately following full-width landscape printer/table sheet explains the low fill. |
 
-### French full, publication 08
+### French full, publication 09
 
-The PDF has 3,565 manuscript leaves. Its smallest compounded scale is 0.70. The review covered 283 required sheets. PDF SHA-256 `b5af7c443cbf3f975c1011a27f8a120bb89856a7a94909b4cec7433405828b9b`.
+The PDF has 3,565 manuscript leaves. Its smallest compounded scale is 0.70. The review covered 283 required sheets. PDF SHA-256 `24e666beecd12da7f5740989164b7b430adb449e5c594038a1058d4f22f784b4`.
 
 | Physical sheet | Body ends at | Printed reason |
 |---:|---:|---|
@@ -78,9 +79,28 @@ The PDF has 3,565 manuscript leaves. Its smallest compounded scale is 0.70. The 
 | 1515 | 34.7% | The Derivators XVII contents begins below the fork at the tail of the preceding source. The next sheet switches paper format for the original GUTS printer listing. |
 | 1815 | 57.4% | The preceding sheet finishes the scan index and begins the credits. This final sheet completes the credits, the rights statement and the notice naming 123/019 and 123/028. The final line is followed by the end of the book. |
 
-## Open typesetting findings
+### English full, publication 07
 
-The french full PDF in books/ has a subsequent inspection finding on physical sheet 814. The closing angle around IBMUPDATE touches the original listing's number column at 00090/00100. The four comparison crops are in verification/reader_handoff/107_15_printer_label/. A local correction is in progress.
+The PDF has 3,565 manuscript leaves. Its smallest compounded scale is 0.70. The review covered 342 required sheets. PDF SHA-256 `0086ad530294909955ee34c55241017037c93725c1a455afd3eb2b3cb4a964b4`.
+
+| Physical sheet | Body ends at | Printed reason |
+|---:|---:|---|
+| 34 | 56.8% | The G and Hom formulas on 161-2/35 close with the long hand-drawn rule. The following 161-2/37 diagram is an entire 807.87 × 1048.82 pt illustrated sheet, wider and taller than the current 595.28 × 841.89 pt sheet. Its ring hierarchy and lower branching captions need the next folio. |
+| 192 | 50.8% | The paragraph on Thom and the marginal Karoubi reference conclude VI.2. VI.3 opens on the following sheet. |
+| 227 | 59.1% | The composition diagram and definitions end before the next indivisible eight-level tensor diagram, which occupies most of the following sheet. |
+| 230 | 35.7% | The bibliography ends with the Spanier entry. VI.4 begins on the next sheet. |
+| 695 | 38.0% | The M and λ diagrams and the five subclauses finish this block. The next sheet holds the sideways printer form with its border. |
+| 713 | 38.7% | The six PREDDT job lines and final log update complete the upright printer block. The following block is rotated and joins the diagram lower on its own sheet. |
+| 748 | 13.0% | The manuscript title Pursuing Stacks VII closes the preceding chapter. VI.5 opens on the next sheet. |
+| 839 | 46.2% | The 316–334 correction entries end beside the scan 109/28 mark. The following tall, ruled page of numbered corrections occupies the available body height. |
+| 862 | 51.1% | The short variance diagram, its brace fragments and crossed expressions end before a second tall diagram with its surrounding curved arrows and crossed-out lower field. |
+| 889 | 46.9% | The SprF and SprC endpoints finish the first lattice. The next relationship lattice uses a separate wide sheet to preserve its dotted paths and labels. |
+| 891 | 34.7% | The WSC/WSF boxes, map types and marginal questions are followed by a separate large lattice extending from B=F∩C to FI(Cat). |
+| 915 | 18.7% | The directed-system formulas and marginal alternatives conclude VI.5. VI.6 begins with the Derivators manuscript on the next sheet. |
+| 1035 | 34.4% | Cases a and b close the weakly cofiltering discussion. The large branching 157-1/242 chart starts on the next, wider sheet. |
+| 1038 | 31.5% | The intact ministry letterhead belongs to 157-1/244. The two charts, cancelled letterhead and paired sketches of 157-1/245 fill the next, wider sheet. |
+| 1054 | 21.3% | The elementary path and its dual introduce a horizontal sequence. The next sheet uses the long narrow format needed for all of its braces and arrows. |
+| 1603 | 40.1% | The branching drawing and opening title of Derivators XVII precede a landscape printer schedule and section list on the following sheet. |
 
 ## Earlier production notes
 

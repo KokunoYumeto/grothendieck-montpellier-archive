@@ -1,3 +1,7 @@
+# Continuation at scheduled checkpoint20
+
+Current status is work in progress. See checkpoint_reports/progress_20.json, the actual supplied_checker_20.txt, CLEAN_BOOK_V_checkpoint_20_out.md, and checkpoint_reports/DELTA_FROM_19_FOR_20.json. Those current records supersede historical counts below. The four final editions and remaining TODO/full-read work are not complete. Source images restored: all1285 match the original manifest. Telegram002 is incorporated; see OD-015.
+
 # CLEAN_BOOK_V — work in progress
 
 Run: CLEAN_BOOK_V_20261205. This is not a finished edition. The supplied checker has not printed complete. The 84 first-only pages and the four edition builds remain unfinished. Numbered checkpoint reports give current counts.

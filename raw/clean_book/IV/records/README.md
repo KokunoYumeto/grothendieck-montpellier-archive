@@ -1,7 +1,21 @@
+# Current reconstruction status — 2026-12-05
+
+The execution workspace was lost. This working branch starts from the exactly recovered checkpoint05/sourcefreeze013, including its complete deliverables and original-input references. The user directed reconstruction of later unavailable work from the surviving agents and immediate saving of completed packages on Google Drive.
+
+Checkpoint09's archive bytes are unavailable in this workspace. The retained metadata, exact outgoing06–09 messages and historical hashes remain recorded; they do not establish that its missing records, images or private trials have been restored. Fresh proofs and actual image reviews are dated as new work. The exact69/082 paired source bytes are recovered separately;69/078 and69/079 and the28 pending targets are being rebuilt and rechecked.
+
+Part R remains incomplete. The books currently in this base are historical checkpoint05 outputs. No current whole-book acceptance or manuscript-reading decision is asserted. Part A begins only after the supplied readers checker literally prints complete. No final ZIP is claimed.
+
+Drive mirror05 and the supplemental recovery archive have verified copies. Full cumulative reconstruction checkpoints resume at number10. Every checkpoint includes all available deliverables, the reconstruction records and the explicit unavailable-history boundary. Earlier checkpoints are preserved.
+
+The original checkpoint05 README follows unchanged.
+
+---
+
 <!-- BEGIN CLEAN_BOOK_IV CONTINUATION STATUS -->
 # CLEAN_BOOK_IV — continuation status
 
-Updated 2026-12-05T14:01:15.344064+00:00.
+Updated 2026-12-06T00:57:54.731584+00:00.
 
 **Current stage: Part R. 1 of four forms have current continuation acceptance.**
 
@@ -20,7 +34,7 @@ The inventory uses exact cote/scan joins against `MANIFEST.tsv`, `TODO.tsv` and 
 | Form | Physical pages | Source pages | Boxes >2 pt | Missing characters | Low-fill pages | Low-fill share | Minimum local scale | Current acceptance |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | IV_FR_lecture | 968 | 1818 | 0 | 0 | 4 | 0.413% | 71.528% | Accepted |
-| IV_FR_complet | 1055 | 1818 | 0 | 0 | 4 | 0.379% | 70.321% | Pending |
+| IV_FR_complet | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | Superseded; rebuild pending |
 | IV_EN_reading | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | Pending |
 | IV_EN_full | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | pending current audit | Pending |
 
@@ -30,41 +44,43 @@ Current figures require an after-audit whose PDF, master, log and sidecar hashes
 
 ### IV_FR_lecture
 
-Current-freeze PDF, SHA-256: `7e2ecfb4526118204ead09b3fbf367d0266507fe9f27a52308e1eb24c8912e72`.
+Current-freeze PDF, SHA-256: `23f4d6cad113a0f333a9e6d7b9d12aa904f286be744a38a406fa88c1ada4e13e`.
 
-Latest source freeze: `out/records/SOURCE_FREEZE_012.json`; page/support tree SHA-256 `46010023952ad493cf6fa7dfed87b04b5fe6f8dd1b01f4ea57649b26ae200b98`.
+Latest source freeze: `out/records/SOURCE_FREEZE_017.json`; page/support tree SHA-256 `bf009d53914fa1dc763a65b125342e60c7ab1b8bf671b5df0030f97e9f221bcc`.
 
-Preserved preceding candidate: **superseded_accepted**, PDF SHA-256 `7e2ecfb4526118204ead09b3fbf367d0266507fe9f27a52308e1eb24c8912e72`, record `out/continuation/candidates/IV_FR_lecture_005/CANDIDATE.json`. It retains 2 direct observations and 221 explicitly reused observations under its original source-freeze identity.
+Preserved preceding candidate: **rejected_for_visual_defects**, PDF SHA-256 `eac8b8602e979244ce0003a137c5441889b97bb334a246bce69fa4369705fced`, record `out/continuation/candidates/IV_FR_lecture_007/CANDIDATE.json`. It retains 52 direct observations and 194 explicitly reused observations under its original source-freeze identity.
 
-Audit: `out/quality/after/IV_FR_lecture.json`; SHA-256 `d803b3cfe662d9b6c50b48ba724993fff5b210b186768f6631ca4e415f0e12ed`. Maximum logged box excess: 0.04054 pt. Runtime local-scale events: 87; events below 70%: 0.
+Preserved rejected-candidate defect pages: 201, 266, 672, 676.
+
+Audit: `out/quality/after/IV_FR_lecture.json`; SHA-256 `efc20e845a9a1773e83d2dfdd65441b27f9d0bd22797d7a3fcb3e186db902e21`. Maximum logged box excess: 0.04054 pt. Runtime local-scale events: 87; events below 70%: 0.
 
 Low-fill physical pages: 3, 46, 88, 968.
 
 Current continuation acceptance: `out/continuation/quality_audit/IV_FR_lecture_CONTINUATION_ACCEPTANCE.json`.
 
-Direct inspected physical pages for the current-freeze PDF (2): 14, 15.
+Direct inspected physical pages for the current-freeze PDF (7): 201, 202, 266, 267, 670, 672, 676.
 
-Earlier inspections carried by independently verified exact raster identity for that PDF (221 physical pages): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 33, 34, 35, 36, 37, 38, 39, 40, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 119, 120, 121, 122, 129, 130, 131, 132, 133, 134, 183, 184, 185, 186, 194, 195, 196, 197, 198, 199, 200, 205, 206, 207, 208, 209, 220, 221, 222, 223, 224, 225, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 314, 315, 316, 317, 339, 340, 341, 342, 343, 344, 345, 349, 350, 351, 352, 353, 361, 362, 363, 364, 365, 366, 367, 368, 405, 418, 419, 420, 421, 422, 423, 518, 519, 520, 564, 566, 567, 600, 601, 602, 645, 646, 647, 655, 656, 657, 673, 674, 675, 676, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 699, 700, 701, 706, 707, 708, 723, 724, 725, 726, 736, 737, 738, 739, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 858, 859, 860, 897, 898, 899, 934, 935, 936, 937, 945, 946, 947, 952, 953, 954, 966, 967, 968.
+Earlier inspections carried by independently verified exact raster identity for that PDF (242 physical pages): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 33, 34, 35, 36, 37, 38, 39, 40, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 118, 119, 120, 121, 122, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 181, 182, 183, 184, 185, 186, 187, 194, 195, 196, 197, 198, 199, 200, 205, 206, 207, 208, 209, 220, 221, 222, 223, 224, 225, 226, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 314, 315, 316, 317, 339, 340, 341, 342, 343, 344, 345, 349, 350, 351, 352, 353, 354, 361, 362, 363, 364, 365, 366, 367, 368, 405, 413, 414, 415, 418, 419, 420, 421, 422, 423, 518, 519, 520, 564, 566, 567, 600, 601, 602, 645, 646, 647, 655, 656, 657, 671, 673, 674, 675, 677, 682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 699, 700, 701, 706, 707, 708, 723, 724, 725, 726, 736, 737, 738, 739, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 858, 859, 860, 897, 898, 899, 934, 935, 936, 937, 945, 946, 947, 952, 953, 954, 966, 967, 968.
 
 ### IV_FR_complet
 
-Current-freeze PDF, SHA-256: `467a862653c9d82dd1b74d6c7717b25e7060c3e37df92192d58db16e15a61bc0`.
+PDF presently at the canonical path; current-freeze binding pending, SHA-256: `467a862653c9d82dd1b74d6c7717b25e7060c3e37df92192d58db16e15a61bc0`.
 
-Latest source freeze: `out/records/SOURCE_FREEZE_012.json`; page/support tree SHA-256 `46010023952ad493cf6fa7dfed87b04b5fe6f8dd1b01f4ea57649b26ae200b98`.
+Latest source freeze: `out/records/SOURCE_FREEZE_017.json`; page/support tree SHA-256 `bf009d53914fa1dc763a65b125342e60c7ab1b8bf671b5df0030f97e9f221bcc`.
 
 Preserved preceding candidate: **rejected_for_visual_defects**, PDF SHA-256 `467a862653c9d82dd1b74d6c7717b25e7060c3e37df92192d58db16e15a61bc0`, record `out/continuation/candidates/IV_FR_complet_002/CANDIDATE.json`. It retains 17 direct observations and 245 explicitly reused observations under its original source-freeze identity.
 
 Preserved rejected-candidate defect pages: 140, 141, 142, 143, 283.
 
-Audit: `out/quality/after/IV_FR_complet.json`; SHA-256 `7e9606260599f3169646c5a24870d05bfa7e3ff060e07701d41cdf1607818aeb`. Maximum logged box excess: 1.69324 pt. Runtime local-scale events: 104; events below 70%: 0.
+Superseded PDF measurements, retained as history: 1055 physical pages; 1818 source pages; 0 boxes above 2 pt; 0 missing characters; 4 low-fill pages (0.379%); minimum local scale 70.321%. These measurements do not establish acceptance on the latest freeze.
 
-Low-fill physical pages: 3, 50, 96, 1055.
+Direct inspected physical pages for the superseded PDF, retained historical evidence (0): none recorded with verified current bindings.
 
-Direct inspected physical pages for the current-freeze PDF (17): 15, 16, 17, 18, 140, 141, 142, 143, 214, 218, 226, 283, 328, 329, 746, 821, 831.
+Earlier inspections carried by independently verified exact raster identity for that PDF (0 physical pages): none recorded with verified current bindings.
 
-Earlier inspections carried by independently verified exact raster identity for that PDF (245 physical pages): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 25, 26, 37, 38, 39, 40, 41, 42, 43, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 128, 129, 130, 131, 132, 144, 145, 146, 147, 148, 166, 201, 202, 203, 213, 215, 216, 217, 219, 225, 227, 228, 241, 242, 243, 244, 245, 277, 278, 279, 280, 281, 282, 284, 285, 286, 287, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 330, 331, 332, 333, 334, 335, 336, 337, 338, 342, 343, 344, 345, 346, 369, 370, 371, 372, 373, 374, 375, 380, 381, 382, 383, 384, 392, 393, 394, 395, 396, 397, 398, 399, 441, 442, 444, 445, 446, 456, 457, 458, 459, 460, 466, 467, 468, 469, 470, 560, 561, 562, 609, 610, 611, 612, 613, 649, 650, 697, 698, 699, 700, 707, 708, 709, 710, 727, 728, 729, 730, 737, 738, 739, 740, 741, 742, 743, 744, 745, 747, 748, 754, 755, 756, 781, 782, 783, 784, 794, 795, 796, 797, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 822, 823, 824, 825, 826, 827, 830, 832, 841, 842, 843, 844, 853, 854, 855, 856, 897, 898, 899, 927, 928, 929, 930, 931, 932, 951, 952, 953, 968, 969, 970, 971, 972, 973, 1009, 1010, 1011, 1012, 1021, 1022, 1053, 1054, 1055.
+Observation-binding issues requiring resolution: 262; details are retained in `continuation/status/STATUS.json`.
 
-Current observations recording a defect: 140, 141, 142, 143, 283.
+Outstanding evidence: Publication requires current-freeze rebuild: Compilation predates the latest source freeze; 38 compiled source files differ from the current freeze.
 
 ### IV_EN_reading
 

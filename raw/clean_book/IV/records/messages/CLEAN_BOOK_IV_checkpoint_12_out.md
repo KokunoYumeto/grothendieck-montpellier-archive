@@ -1,0 +1,43 @@
+# CLEAN_BOOK_IV checkpoint 12 — continued reconstruction
+
+## Incoming messages and the preservation boundary
+
+The fresh direct listing of TELEGRAMS/CLEAN_BOOK_IV contains only CLEAN_BOOK_IV_in_001.md. Telegram001 remains the last consumed incoming message. The exact listing response is retained as recovery_admin/CHECKPOINT12_TELEGRAM_LIST_RECEIPT.json and is copied into this checkpoint's preparation evidence. The user's later chat instructions authorize direct reconstruction through surviving agents and immediate Google Drive preservation of completed work. No further checkpoint09 retrieval or browser authentication is being pursued.
+
+Checkpoint11 was captured at 2026-12-05T22:23:52.741304+00:00 and is durably saved. Its original ZIP contains 689,744,154 bytes with SHA256 52f7944981e8870dd92d02da10f8f1de251cd57521f617f74d89876f4d786788. Seven ordered Drive parts, the manifest, exact reassembly helper and outgoing report have verified provider names, sizes, SHA256 checksums and My Drive parent folders. The first 100,000,000-byte part also passed an actual raw download and second local hash check. The complete ordered local rejoin matches the original ZIP. Its verified derived local transfer payloads were subsequently retired under a finite hash-bound plan; the original checkpoint11 ZIP and all transport metadata and receipts remain retained.
+
+The checkpoint12 timer is due at 2026-12-05T23:08:52.741304+00:00. The existing timer-enforcing packager records its actual snapshot time and validates every actual member's byte count, SHA256 and CRC32 before publication. This outgoing report is authored before that operation; it does not claim that packaging or the later remote save has already succeeded. Their separate receipts record the results.
+
+## Exact cumulative evidence included
+
+This reconstruction continues from the exactly recovered checkpoint05/sourcefreeze013 tree. Checkpoint09's original archive bytes and lost later local evidence remain unavailable. Surviving historical text and hashes, exactly recovered source bytes, and freshly reconstructed layout work retain their respective provenance. No lost historical acceptance receipt is fabricated.
+
+Additive capture005 closed at 2026-12-05T23:04:15.787147+00:00. Its COPY_MAP.json SHA256 is ba29cfcb63fcf043535322cbb9243dbab161aa10bddbb7c5d011a0cb96c0b6f6. It binds 12,204 workspace paths: 2,167 newly copied files containing 216,140,760 bytes, 9,973 exact prior/current content references, and 64 exact original-source references. It explicitly defers 70 paths, comprising 68 probe outputs lacking a final RESULT and two capture execution streams. No producer change was observed during its stable reads. Captures001 through004 remain unchanged and supply the recorded exact reference targets. The capture005 closure and execution records are included.
+
+Capture005 includes the completed 76/012 package, its independent review and verified Drive save, the five-pair checkpoint agent application manifest, the 74/125 final review/save supplement, and the 86/007 independent source/projection audit at its recorded pending-visual stage. Work completed after this boundary remains outside capture005 and is reserved for the next additive capture006. In particular, the later 69/086 closed package and its new save receipt have not been copied into this snapshot's stable capture005 tree.
+
+## Current repair state
+
+At this outgoing report's authoring boundary, 29 of the 31 paired local repair/recovery packages are closed and saved on Drive. Two paired targets remain pending: 69/012 and 86/007. Source69/086 has now closed separately: its 3,128,566-byte ZIP has SHA256 ea29ba939dd454d67cb77bbe55be748bed69e7c10afe8799c8e6d3871db4b1fd and 287 verified members. Its Drive provider ID is 1m14HAnkmdDdHwFNL45h5fAnj1mgLlHu6, with save receipt SHA256 6af0f4e277db2dc3e4d14eb4f72c62719d6ddda6e6cfa884ce4c3dafaae3f4bb. This paragraph records the parent's observed completion; its complete new evidence is reserved for capture006.
+
+The five packages owned by the checkpoint agent are closed and their downloaded archives verified: paired 69/078, 69/079, 161-6/017, 69/082 and 76/012. APPLICATION_MANIFEST_002.json has SHA256 30c6d5a2c5bb5afeed83c6f622df748fac047702dc33cb48d6c44271f3ea06e5 and binds ten canonical source preimages, selected after bytes, exact inverses, strict four-mode probes, finite PDF maps, actual image reviews and Drive save receipts. No private proposal has been applied to canonical source pages.
+
+The recovered 69/082 pair retains the exact historical after-source SHA256 410a0e9afea952c4483cf68b3f434e352c0a839384b97e4e6eec9ef9b0da95f4. Its current four-mode probes, finite maps and actual reviews were repeated. The reconstructed 69/078, 69/079 and 161-6/017 packages carry fresh source transformations and evidence; they make no claim to reproduce unavailable checkpoint09 evidence or the full lost freeze014 tree.
+
+The completed 76/012 package retains all source cell and arrow payloads and all 59 source arrow incidences. Its selected proposal changes finite diagram spacing and label placement and adds exactly three zero-extra-dimension opaque backgrounds beneath existing wedge glyphs. All source inverses, four-mode strict probes, explicit glyph/path/link maps and bounded raster deltas pass. The evidence discloses the changed diagram geometries, rotated text matrices, page-flow displacements, preserved original slash glyph and three added white paths. Thirty-eight selected candidate/diagnostic images were actually opened, and the parent's independent six-image review and numerical/source checks are preserved as a supplement. The 8,577,671-byte archive SHA256 is 7096201f30646cc402404d102da20026d2d366c3a89be29a89888ee940df9856; its complete downloaded archive and all 417 members passed SHA256/CRC32 checks.
+
+Source86/007's paired source proposal is unchanged from the independent source/projection audit captured in005. Its later four-mode finite PDF maps and French actual review have now closed privately; English candidate review and final package closure remain pending at this message boundary. Those later records will enter capture006. Source69/012 remains in private baseline/candidate work.
+
+## Retained failures and precise qualifications
+
+All rejected trials and stopped finite proof attempts remain retained. For 76/012, the initial finite raster proof omitted the lower endpoints of vertical interval ticks from path bounds. Its stopped result and script are preserved. The next finite method uses every original recorded endpoint and control-point coordinate and the same stroke padding, without changing source or probe bytes. All four corrected bounds contain the exact observed raster delta. The report retains the original path-summary and rotated-font qualifications rather than asserting blanket object identity.
+
+The independent 74/125 source inventory initially encountered the literal every node/.style option. The stopped output is retained, and the bounded parser adapter excludes only that bare style-key occurrence from node declaration recognition. Original source bytes remain unchanged. The later visual/save supplement binds the owner's 29 actual images, 18 explicitly equal-PNG context carries and verified downloaded archive; it leaves the earlier chronological pending-status audit unchanged.
+
+Each package's local acceptance is restricted to its documented source and rendered diagrams. Historical canonical book outputs from checkpoint05 remain preserved. Fresh whole-book acceptance has not yet been established on the reconstructed branch.
+
+## Continuation order
+
+Part R remains incomplete. No manuscript scan has been newly read for Part A/B during reconstruction. The 14,309 TODO rows, inherited RF1/RF2 handling and 148 first-only pages retain their required order. The original source-image recovery has individually verified all 1,818 expected image bytes; no scan-reading determination is made here.
+
+Finish the two pending local packages and preserve them immediately. Close the four owner application manifests and independently verify the combined 62 unique canonical targets, exact preimages, selected after bytes, inverses, package closures and durable save receipts. Apply only the closed verified source set under the parent's coordinator, create a new source freeze, refresh the required standards, and build/review French reading, French full, English reading and English full in the required order. The supplied readers checker must literally print complete before Part A starts. Both supplied checkers must literally print complete before CLEAN_BOOK_IV_FINAL.zip. This timed checkpoint preserves ongoing work; it does not terminate the task.

@@ -1,0 +1,13 @@
+# Checkpoint 12
+
+Incoming telegram001 remains the latest incorporated message. The designated folder was listed again before this timed boundary; no newer message was present.
+
+Part R continues with original readings preserved. Production remains at the applied023–025 batch. The current French reading native build has1,406 physical pages and all2,891 source bindings, stable references, no box above2pt and no missing character. Strict and physical coverage checks pass. Its355-page allocation is complete with348 PASS and7 ISSUE pages; the immutable observations remain in the capture. A further actual review of physical1323 confirms source138/047 circle and oval/stamp contacts. The local026–029 proposals have source, compile and visual checks; each folder states its exact final seal status. None has been applied to production and no whole form is newly accepted.
+
+The current circle review covers57 compound/raised/word labels across44 source pages. Each completed target is individually bound to actual whole-page context and an enlarged PDF detail. A neighboring single Roman I also touches its outline, so the remaining123 singles have been enumerated;2 lie in existing contexts and121 across72 further sources are undergoing a finite current-only review. These are layout observations, not scan decisions. Circle030 will contain only individually confirmed defects; distinct geometry031 preserves the oval curves and stamp content while separating colliding labels/frame.
+
+No manuscript scan or cheat-sheet image has been viewed. All11,440 TODO rows and258 first-only pages remain to be read after the genuine Part R gate. No new mathematical statement or manuscript reading is proved/refuted in this checkpoint interval. The earlier algebraic concern67/007 remains its existing tier-three itemIII-001682, with candidate exposure recorded. No additional source or reply is required for work to continue.
+
+This timed capture contains all current deliverables, work records, evidence and scripts, excluding original input scans/archives and earlier checkpoint archives. Active private proofs are captured as provisional where their completion receipt is absent. Work continues from the exact state recorded in this capture.
+
+Boundary update: local026–029 final seals are now complete. The second current-only circle proof has74 local pages in each French form, four clean native passes and stable RGB. Actual review is in progress; the first root source distinguishes clear a/c/e from contacting b/d, so clear circles are explicitly retained. No production application or whole-book acceptance has occurred.

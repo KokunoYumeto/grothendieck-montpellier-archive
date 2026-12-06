@@ -1,3 +1,20 @@
+# CLEAN_BOOK_III current typesetting account
+
+**Part R: 0 of four current forms accepted.** No scan-reading decision is claimed by typesetting. Historical accounts below remain identified with their earlier versions.
+
+| Form | Current status | Physical pages | Source pages | Boxes >2 pt | Missing characters |
+|---|---|---:|---:|---:|---:|
+| III_FR_lecture | current native, strict and physical coverage PASS; completed355-page actual review retains seven ISSUE pages; unaccepted | — | — | — | — |
+| III_FR_complet | historical acceptance retained; applied paired layout changes require fresh current build and acceptance | — | — | — | — |
+| III_EN_reading | initial unaccepted diagnostic retained; reviewed English and paired source changes applied; fresh build pending after French acceptance | — | — | — | — |
+| III_EN_full | not started; current English reading acceptance required | — | — | — | — |
+
+Acceptance verifies current source bytes and physical destinations, native build provenance, all visible marks, navigation, printed scales and the complete current visual obligations. Current observations carried between builds require identical full decoded 144 dpi RGB pages; rendered pages alone never count as viewed.
+
+---
+
+## Retained checkpoint09 typesetting account
+
 # Book III typesetting report
 
 **0 of 4 forms currently complete for delivery.** Generated 2026-12-05T04:04:57+01:00. Historical acceptance is preserved separately from current source validity and the later literal all-overflow review. Missing, stale or incomplete records remain unfinished. Local probes and rendered images alone do not establish acceptance.
@@ -281,3 +298,15 @@ Complete source text and mathematical readings are retained. The source-preserva
 ## Reproduction
 
 Run `python out/scripts/typesetting_report.py` after each completed-form certificate is created. Use `--require-all` for the final four-form publication gate. Missing forms remain unfinished in incremental reports. The companion `out/evidence/TYPESETTING_REPORT.json` binds the certificate, frozen audits, visual events and historical evidence used for this report.
+
+
+### Focused outline review after the 020–022 reading build
+
+The current French reading native and strict checks pass, but its complete 291-page required review retains two ISSUE rows. The subsequent precise compound-circle assessment adds actual detail findings across 13 source identities; it does not retroactively alter the earlier 289 PASS observations. Private geometry023 moves alpha0 clear of its ellipse; private geometry024 fits four individually observed lower labels and retains the prior021 uncertainty ellipse. Both have local and independent print PASS evidence. Geometry025 is in preparation for exactly 25 further observed labels; production remains at applied020–022 until all proposal evidence and the combined handoff are verified. No whole-book acceptance or manuscript-reading claim follows from these local proofs.
+
+
+### Final local checks for private batches 023–025
+
+Batches 023 and 024 retain their completed local proofs. Geometry025 revision 002 now has a completed four-form local print seal: 16 bound native passes, including eight fresh after-passes and eight exact reused before-passes, with no overflow and no missing character. All 244 native input bindings revalidate. Each form has 15 current after-page assessments; each reading form has 24 visible target details, and each full form has 25. Every current local after-assessment passes. Exact whole-image or same-clip RGB carry is distinguished from a fresh actual view. Revision 001 remains unaccepted because its full-form h-prime-zero ellipse met the following deleted-label strike. The revision adds only the paired external 2 pt gap, retaining the deletion and all other source payloads.
+
+The current French reading whole book is still the earlier 1,406-page result with unresolved recorded contacts; local success does not replace its required fresh native and physical-page checks. The final local print seal is `clean_work/build/geometry025_002/FINAL_FREEZE.json`, SHA-256 `cec6cbcf6588b1b34bfa83c3d6f07c095c0f166e196758b03d57bb161f170dde`. Root source scope and final local observations are additionally bound by `FINAL_ROOT_BOUND_FREEZE.json`, SHA-256 `2dead6c283b746ce3a3f76c8fe40ef6a720b60b6ecc46dc05732344b2ee54156`. No manuscript scan or reading change is claimed.

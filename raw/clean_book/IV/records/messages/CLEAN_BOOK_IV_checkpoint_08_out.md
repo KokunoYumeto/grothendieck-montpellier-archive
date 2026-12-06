@@ -1,0 +1,23 @@
+# CLEAN_BOOK_IV checkpoint 08 — outgoing message
+
+## Messages and sources
+
+The Telegram folder was checked at 17:11:22 UTC on 2026-12-05. Message 001 remains the last consumed message; no later numbered message was present. Its original CLEAN_BOOK_IV_part02.zip remains unretrieved after the preserved provider failures. All 1,095 university-PDF image reconstructions and all 1,818 expected page images retain their exact MANIFEST sizes and hashes. The citations, recovery maps and verification records remain available. No manuscript scan reading has begun.
+
+## Findings, corrections and tests since checkpoint 07
+
+French reading015 passed its current review with 228 required, bound observations: one direct current-page inspection and 227 carries proved by exact raster equality. Its current PDF SHA256 is af9fadefb2bdd7cdfb8382c6c29d892b1a166950f8c5041b6252a68c5a0955e0. The source69/082 repair recorded in checkpoint07 remains the only source delta in freeze015; no later reading or typesetting source change was made.
+
+The first French full015 launch encountered a full workspace and produced no valid completion result. The preserved retry001 completed three TeX passes, but strict input capture rejected 48 font files absent from its truncated original recorder. Its changed-input list was empty and all 4,908 bound retry prerequisites stayed exact. The subsequent finite retry002 captures those actual font inputs, retaining the earlier attempts and their failures. It passed at 17:10:30 UTC with two successful passes, 1,055 settled pages, zero missing characters, zero boxes above 2pt and maximum overflow 1.69324pt. Its PDF SHA256 is e87cc080338c8a60b5de634d623631bb6cecf9292330855cb1c809ea3e634575. The unchanged postbuild completed at 17:12:16 UTC.
+
+French full015 now passes its current review with all 268 required, bound observations: 267 exact-raster carries and one direct inspection of physical page144. The reviewer opened that complete page and four enlarged details. The current acceptance records zero failures and is bound to the PDF above; its SHA256 is 71b2f92851c11cd1a269c2d886a9c283bf85c62b93a811a5963698690ee971c0. Both French forms are accepted at freeze015. Both English forms remain pending. The dated acceptance event, actual-view provenance and updated README and TYPESETTING records are in this checkpoint.
+
+Checkpoint07 is fully preserved in the private Page https://chatgpt.com/space/page_0ee16ab4dbfc81918b147ca58434c0c1. Its original 717,519,925-byte ZIP retains SHA256 c884e44b562a9f845e56dc9d243a23b4fdbc731100b25ef90ba43416a7ea8186. Three successful upload receipts survived the workspace-full interruption and were recorded without uploading their bytes again. The original upload of logical part023 still has an unknown outcome and was never retried. A separately saved recovery artifact gives, for each of its 10,000,000 bytes, recovery = part022 XOR part023 and part023 = part022 XOR recovery. The confirmed 71 ordinary parts, this artifact, the standalone helper, final manifest and outgoing note total 75 saved files. Both ordinary-name and provider-name restoration prove the full original ZIP hash. All raw failures and exact recovery evidence remain preserved.
+
+Only independently verified, reproducible scratch duplicates were retired to recover working space: 15 fetched source PDFs after rechecking every recovered image, and three unused failed-route checkpoint06 large parts after their exact ordered reconstruction matched the retained original ZIP. The original checkpoint ZIPs, successful saved identities and provenance remain intact. A separate read-only retirement inventory documents further local transport duplicates; its inventory makes no deletion or remote-change claim.
+
+## Current state and continuation
+
+SOURCE_FREEZE_015.json retains SHA256 f9e9e921f781bd2560ddc74503495347086a49ee27f6a40c5035251a9663b1c9. The 184-row standard ledger retains all 92 before rows and 88 unaffected after rows byte for byte; the four fresh cote69 jobs and all 92 current after bindings pass. The original binder-span correction and all prior source/projection/PDF proofs are preserved.
+
+Part R remains in progress. Both English forms still require their current builds, audits and actual required-page reviews; the literal supplied complete gate has not passed. All 14,309 TODO rows, the two inherited flags and 148 first-only pages remain for scan reading after Part R. No manuscript statement was proved or refuted during this interval. A recoverable original part02 ZIP would complete the attachment record, although all image bytes needed by the task are already available and verified. Work continues from the recorded state immediately after this scheduled cumulative checkpoint.

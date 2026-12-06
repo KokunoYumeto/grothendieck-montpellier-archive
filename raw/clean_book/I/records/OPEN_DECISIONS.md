@@ -213,6 +213,252 @@ A later inspected decision may refine a previous decision on the same line (for 
 Root has completed the54 individually required rows on36/013–016;36/018 has preliminary cropped context only and no decision claim. During the pre-checkpoint audit, four external-source plaintext files inherited from checkpoint07 were found among scratch material. SOURCE_EXCLUSIONS.tsv records them and their hashes; they are excluded from returned ZIPs, while authored notes and citations remain. A targeted page completion is not a full reading. Four helper-generated FULL_READ rows from resume08_scan_0003 were removed after the reader confirmed that the unlisted lines were not exhaustively compared; the82 actual per-ID crop checks stand. The506 required full readings carried from checkpoint07 remain unaffected.
 
 
+## Checkpoint 11 packaging and save, 2026-12-05
+
+Case: the first local ZIP was 576,355,915 bytes, above the 536,870,912-byte single-file limit. Identical working-copy deduplication (all unique bytes retained, exact hash/size restoration map) reduced it to 300,139,512 bytes. The next Library create explicitly failed: insufficient account storage, exceeding the remaining capacity by 95,472,660 bytes. No durable success was claimed from either failed call.
+
+A Google Drive upload then received an automatic approval review rejection, citing unverified destination/audience and private working records. It was not retried. This occurred despite the task authorizing Drive only where no review is needed; future Drive writes are omitted. No approval question was sent. An authorized ChatGPT Space named CLEAN_BOOK_I was created to examine the permitted alternative; its root-directory upload failed before action invocation because the destination was not recognized. No file was saved there, and no sharing settings changed.
+
+Independent packaging audit then found that MANIFEST.tsv covers the first four supplied archives, not the continuation attachment. The packager had consequently included 15,900 unchanged physical files from supplied checkpoint 07, including 9,323 close-ups. The options were to change source evidence, remove newly authored work, or remove unchanged supplied copies with exact restoration references. The last option follows the no-unchanged-attachment rule and the requirement to restore from this checkpoint plus supplied attachments. No image was resampled or recompressed. The repack retained every original logical file through physical members, SUPPLIED_REUSE.tsv and DEDUPLICATED_PATHS.tsv; all 34,909 original logical hashes and sizes were verified. This corrects packaging only, not readings or manuscript evidence.
+
+The resulting 101,311,708-byte checkpoint was saved successfully as libfile_c1381bd94f8481919f2260b287cfff3f (SHA-256 4f52005f6778ba81ad49c59b8663bda9c387a7e3ae1ecde3498b9e2a25b12a60). Earlier published checkpoints 08–10 were not overwritten, renamed or deleted. Their supplied-copy redundancy is documented here but not repaired by violating immutability. Future checkpoints use this content-preserving supplied-file reuse policy. The 45-minute schedule remains anchored at 10:57 UTC, next checkpoint 12 at14:42 UTC; failed-save repair did not create an extra snapshot.
+
+
+## Telegram002: source recovery information, 2026-12-05T14:40:00.542607+00:00
+
+Read the authorized incoming SOURCE message002. All five attached ZIPs were reported available by the environment and were used successfully at continuation intake; none was missing or reported broken. The initial MANIFEST check verified8792 indexed entries. Attached copies currently present:
+
+- CLEAN_BOOK_I_CONTINUE_CP07_part01(1).zip: 404315650 bytes, SHA-256 7cb36395567bf68a9fe24af523a92e91a004c6d1da73a93317254c3a4e4ba412
+- CLEAN_BOOK_I_part01(1).zip: 22327143 bytes, SHA-256 8eb569e23bf937702b10b27b7c921e56d187b80d7cc5aae167e613b22bff7c52
+- CLEAN_BOOK_I_part02(1).zip: 471508556 bytes, SHA-256 9345f767f100715f0bc26f5f08482137b4bdd54ef9c3467a07eaf16447c3bfee
+- CLEAN_BOOK_I_part03(1).zip: 471729915 bytes, SHA-256 96578565a7ea7a4fb91d22b34fd587e88efcddf9d4816b160da56bcccc7d109b
+- CLEAN_BOOK_I_part04(1).zip: 389592044 bytes, SHA-256 98a063f8599ec73345daff53a688baa8a0275056858b61d4aaed2c42cd488a84
+
+The message supplies the mirror PRO_SOURCES/ARCHIVE/30_CLEAN_BOOK_I_CONTINUE_CP07/ and the university PDF image-extraction recipe (largest embedded page image, grey L, autocontrast cutoff1, JPEG quality85 at native size, accepted only when size and SHA-256 match MANIFEST.tsv). These are retained as recovery instructions. No replacement source was needed or downloaded; no page was reread merely because the same source became available elsewhere. This SOURCE message changes neither task scope nor completion criteria.
+
+
+## Checkpoint12 explicit save failures
+
+The scheduled snapshot was created at2026-12-05T14:42:05.656583+00:00. It contains10499 original decisions and109 added decisions, with281 new original IDs since11; the supplied checker reports10301 missing original decisions plus the intentionally not-yet-built four final PDFs, and no other failure category. The complete local ZIP is126401279bytes, SHA-2565196020cd9d1ce7a8a29fa9238708789cfe725622c905536f8acce2d2e33a5a4. It represents36322 logical original paths, with15801 identical working-copy aliases and15900 unchanged supplied-checkpoint paths restored by exact SHA-256 maps. It includes every unique new or modified byte; no new image was recompressed or resampled.
+
+Before attempting the authorized Space alternative, the root Page was read again and its current sharing snapshot checked: the owner is the current user, shares are empty, inherited access is complete and empty, and file-write permission is present. The exact observed canonical library_container_id fde3_cGFnZV82YjE0MWFiOTdlMzA4MTkxYTFmMmM1M2Y2YTIzZTdkYQ_8f6c6ca092448191aea8739607b77714 was passed as destination. The upload action failed explicitly before invocation: HTTPException404, Destination folder was not found. This is a different observed destination identifier from the prior raw FileDrive identifier, not a bypass of an access rejection. No Space file or sharing change resulted.
+
+The ordinary private Library save then failed explicitly before invocation with library_storage_limit_exceeded: saving the126401279-byte file would exceed storage by125188045bytes. This implies only1213234bytes of available capacity at that time. The prior remaining-capacity estimate is superseded by this actual result. The failed host transfer reported file_0000000057c48246942a0aa43b834642, which is not a successful Library save or durable Library ID.
+
+Options considered: deleting older checkpoints or unrelated files is unauthorized and violates checkpoint immutability; dropping newly authored work violates completeness; recompressing/resampling evidence changes the evidence; splitting or encoding the ZIP to evade a tool's upload limit does not satisfy the requested one-file checkpoint. Those options were not taken. A Google Drive write was not retried after the prior automatic-review rejection. The complete local checkpoint is retained, no earlier checkpoint is overwritten or deleted, no uncertain write is retried, and the task continues. Checkpoint11 remains the latest confirmed durable save. The next scheduled checkpoint is13 at15:27UTC; saving will be tried then using the permitted routes and current conditions. A local ZIP alone is not represented as a successful durable save.
+
+
+## Checkpoint13 scheduled snapshot and explicit save failure
+
+Snapshot created2026-12-05T15:27:13.565701+00:00:10870 original IDs+109 added IDs;371 new original IDs since12. The supplied checker reports9930 missing original decisions and the not-yet-built four final PDFs, with no other failure category. The complete final local ZIP is149714513bytes, SHA-25660e91c87d1b25ca08777bbbcd1a226d471c5ae697a1bf34e334ae06761a0c2cb. Its37797 logical paths include16483 byte-identical working aliases and15900 unchanged supplied-checkpoint paths restored by exact SHA-256 maps. All unique authored bytes remain; no evidence image was resampled or recompressed. The initial staging archive was670222186bytes, intermediate deduplicated archive348546602bytes, and final source-filtered archive149714513bytes. Neither an earlier checkpoint nor its ZIP was changed or nested.
+
+The direct private save returned an explicit pre-invocation400 storage-limit failure: this file would exceed storage by148501279bytes, leaving the same inferred1213234bytes available as at12. Host transfer idfile_00000000f7a481f4a4d6c60fe1c289b9 is not a successful Library save. The previously observed Space root identifiers have both returned404; with no new valid destination or route, those known failed calls were not repeated. The prior Drive automatic-review rejection remains binding; no Drive write was retried.
+
+Deleting earlier checkpoints or unrelated files, dropping authored content, or splitting/encoding the file around an upload limit would not satisfy the requested immutable complete checkpoint. The full local snapshot remains intact and the scan work continues. Checkpoint11 remains the latest confirmed durable save, idlibfile_c1381bd94f8481919f2260b287cfff3f. Next scheduled checkpoint14 is16:12UTC; readers freeze at16:10. The checkpoint13 telegram listing found001,002 and the001 attachment folder only, with no continuation token and no new message.
+
+
+## Checkpoint14 scheduled snapshot and explicit save failure
+
+Snapshot created2026-12-05T16:12:00.077171+00:00:11145 original IDs+109 added IDs;275 new original IDs since13. The supplied checker reports9655 missing original decisions and the not-yet-built four final PDFs, with no other failure category. The complete final local ZIP is170699221bytes, SHA-256ee1d19775cfadb6b89e74150c739c568cb24c61b2f452666c0e600d309332c10. Its39111 logical paths include17100 byte-identical working aliases and15900 unchanged supplied-checkpoint paths restored by exact SHA-256 maps. All unique authored bytes remain; no evidence image was resampled or recompressed. The initial staging archive was711383408bytes, intermediate deduplicated archive369531825bytes, and final source-filtered archive170699221bytes. Neither an earlier checkpoint nor its ZIP was changed or nested.
+
+The direct private save returned an explicit pre-invocation400 storage-limit failure: this file would exceed storage by169485987bytes, leaving the same inferred1213234bytes available as at12 and13. Host transfer idfile_00000000d65c81f4ac943b2828bb463a is not a successful Library save. The previously observed Space root identifiers have both returned404; with no new valid destination or route, those known failed calls were not repeated. The prior Drive automatic-review rejection remains binding; no Drive write was retried.
+
+Deleting earlier checkpoints or unrelated files, dropping authored content, or splitting/encoding the file around an upload limit would not satisfy the requested immutable complete checkpoint. The full local snapshot remains intact and the scan work continues. Checkpoint11 remains the latest confirmed durable save, idlibfile_c1381bd94f8481919f2260b287cfff3f. Next scheduled checkpoint15 is16:57UTC; readers freeze at16:55. The checkpoint14 telegram listing found001,002 and the001 attachment folder only, with no continuation token and no new message.
+
+
+## Checkpoint15 scheduled snapshot — successful durable save
+
+Snapshot created2026-12-05T16:57:00.037796+00:00:11427 original IDs+109 added IDs;282 new original IDs since14. The supplied checker reports9373 missing original decisions and the not-yet-built four final PDFs, with no other failure category. The complete final ZIP is189981030bytes, SHA-256ce1607bd9d0a313e97ae1eded44105dce02ca8d6c7d4deb1432389195abe2d63. Its40358 logical paths include17673 byte-identical working aliases and15900 unchanged supplied-checkpoint paths restored by exact SHA-256 maps. The final physical archive has6794 entries. All unique authored bytes remain, and no evidence image was resampled or recompressed. The initial staging archive was749099288bytes and the deduplicated intermediate388814040bytes.
+
+The scheduled direct private save succeeded this time: Library filelibfile_fa2622dee504819180f86127c4ee50c4, host filefile_0000000070548243a8112215d95081f7, version0, reported size189981030bytes. The returned user.library-file-version attribute was applied to the original local ZIP and read back successfully. No assumption is made about why this save succeeded after the explicit quota failures of12–14. Those failed local snapshots remain unchanged; their content is included in the cumulative15 snapshot, and they were not separately retried outside the requested schedule.
+
+The known invalid Space destinations were not retried, and the earlier Drive automatic-review rejection was not bypassed. The checkpoint15 telegram listing found001,002 and the001 attachment folder only, with no continuation token and no new message. Checkpoint15 is now the latest confirmed durable save. Readers resumed after the initial source snapshot was closed, while compaction and saving completed independently. Next scheduled checkpoint16 is17:42UTC; readers freeze17:40UTC.
+
+
+## Checkpoint16 save outcome — 2026-12-05T17:44:05.668493+00:00
+
+Snapshot created 2026-12-05T17:42:00.776216+00:00; final ZIP 210822918 bytes; SHA-256 b218d7885f7cd28fdc34083003291a43cd615656a054d3643d0eae5124cfca7d. The complete scheduled save succeeded: libfile_db34fdbfd480819194168ec58ebef6c7, host file file_0000000018b881f4943b91172d7b1c7c, version 0, 210822918 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+
+Next scheduled checkpoint is 17 at 2026-12-05T18:27:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
+
+
+## Authored historical crop inclusion —2026-12-05 aftercheckpoint16
+
+Inspection of the packaging predicate found five authored prior crop versions stored under fragment evidence_history outside closeups. The old filter admitted images only under closeups, so those historical bytes were not included by that predicate. They remain locally available; no original input, external source or previously published ZIP is changed. The next scheduled cumulative snapshot also admits images under evidence_history, preserving these documented crop revisions. This is a package-completeness correction, not a scan-reading event.
+
+- resume08_scan_0038/evidence_history/I-006003_initial_clipped.jpg — 38779 bytes, SHA-256 ca941b951ac6e384406e2a60ffe76daf040e793d885627372eef4ab8069479a5
+- resume08_scan_0038/evidence_history/I-006017_initial_clipped.jpg — 75832 bytes, SHA-256 e72b7f4d1b4364799f5904714a9d1d4503d295e636abf1fcf1cd51733732f5c4
+- resume08_scan_0038/evidence_history/I-006018_initial_clipped.jpg — 61521 bytes, SHA-256 e4addb93bb1297bb1f74b20bfd9e6ccd2d2450d6ff4f458a2a88d6099b247f9f
+- resume08_scan_0038/evidence_history/I-017557_initial_edge_stop.jpg — 40781 bytes, SHA-256 731a67eae01015a7647bf6ce56411a6656dca7b9fb320050bf204031f275d06b
+- resume08_scan_0042/evidence_history/I-011985-initial-crop.jpg — 46490 bytes, SHA-256 7a803badbf8cc3b9163bffe36554a953a3e3b86a7c194089cadf81924a2c6fb7
+
+
+## Checkpoint17 save outcome — 2026-12-05T18:29:11.752171+00:00
+
+Snapshot created 2026-12-05T18:27:00.039934+00:00; final ZIP 229437950 bytes; SHA-256 1402b48e35f9ee0e1c46c2e06a7b18b09ae15648a2fd352f93489905544b6a0e. The complete scheduled save succeeded: libfile_8553d4fb64508191bf7c451604370690, host file file_000000000f9082438b082f2684fb2ae2, version 0, 229437950 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+
+Next scheduled checkpoint is 18 at 2026-12-05T19:12:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
+
+
+## Checkpoint18 save outcome — 2026-12-05T19:14:55.505384+00:00
+
+Snapshot created 2026-12-05T19:12:04.670462+00:00; final ZIP 254689633 bytes; SHA-256 3f6ef5b94ae8e6e8f5ae099bf7ea1f341bcf82242a47f1f9bf27f3f43fc9fdd2. The complete scheduled save succeeded: libfile_cf1f5a67b7b881918b12e14e702f3e93, host file file_000000008e1081f481a7fa433356024a, version 0, 254689633 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+
+Next scheduled checkpoint is 19 at 2026-12-05T19:57:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
+
+
+## Checked-description mathematics in the final typesetting pass —2026-12-05
+
+Reading edition/archive.sty exposed a concrete syntax issue: in the full forms, illegible always typesets its argument as text, including when the mark itself occurs inside mathematics. Some newly authored checked descriptions contain bare mathematical commands or scripts. Those candidate fragments require explicit inline math delimiters (or equivalent literal wording) in the final source/typesetting pass. This is a markup correction only, not a reading or additional scan check. Root notified all three readers to delimit new mathematical candidate fragments henceforth. Historical descriptions must be audited and corrected with before/after provenance and paired FR/EN handling during PartD; no book build is started before the readings finish. The syntax correction must not alter any status, candidate, uncertainty, source reading or check-event credit.
+
+
+## Checkpoint19 save outcome — 2026-12-05T19:59:25.523207+00:00
+
+Snapshot created 2026-12-05T19:57:00.033825+00:00; final ZIP 275786531 bytes; SHA-256 67483ba0314f95dbcc3fa77cc7e8b43dcc59fc7cacd704befb96e6849d1deda8. The complete scheduled save succeeded: libfile_64a1ed5d6ba48191a2910a90f845684f, host file file_00000000c3a481f4ad6c247f8a212dfa, version 0, 275786531 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+
+Next scheduled checkpoint is 20 at 2026-12-05T20:42:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
+
+## Checkpoint20 packaging size-gate correction
+
+The deduplication step previously enforced the single-file limit on an intermediate ZIP that still held exact unchanged supplied-checkpoint07 copies. That could reject a future snapshot before the already-required supplied-copy exclusion made its final ZIP smaller. The scheduled pipeline now defers that gate until the complete final ZIP exists; standalone compact_checkpoint use keeps its original default gate. remove_supplied_copies enforces the same536,870,912-byte limit after retaining the exact final archive and receipt. No new content is omitted, no image is recompressed, no limit is changed, and no earlier published ZIP is modified. The scheduled checkpoint20 run performs the existing full integrity and manifest checks.
+
+The first copy of this note was inadvertently appended to the assembled out/OPEN_DECISIONS.md, which the integration step regenerates. Before the scheduled snapshot, the note was placed here in the authoritative continuation document so subsequent integrations retain it. The source-code edits were never lost.
+
+
+## Checkpoint20 save outcome — 2026-12-05T20:44:27.393600+00:00
+
+Snapshot created 2026-12-05T20:42:00.031940+00:00; final ZIP 300017907 bytes; SHA-256 498cd52ee0b879e245ac3b676fbf172b576843d4d90ace7100931f1badc23382. The complete scheduled save succeeded: libfile_5d8a9f02bd0481918a2a1a8bc3806d0a, host file file_00000000f89881f487b94961f6e0de7a, version 0, 300017907 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+
+Next scheduled checkpoint is 21 at 2026-12-05T21:27:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
+
+## Post-checkpoint20 historical short-fragment reconciliation
+
+Checkpoint20's finish check recorded one stale after-cell for historical I-004936 on91/037 line25. The checked I-015364 refines the unread inner span while preserving4936's established cancellation and following word. The old short after-fragment therefore ceased to be a literal substring of the page. Both French and English canonical after-cells now follow the exact recorded15364 transition to the final line.
+
+The raw step ledgers preserve every original row. CHANGE_CONTEXT_BRIDGES.tsv authorizes only the two reviewed exact bridges, anchored to the same recorded French physical line. The integrator validates both unique recorded endpoints and exactly one occurrence of the old fragment in the newer before-line; it never substitutes an arbitrary current page. Wrong-line, nonexistent-endpoint and ambiguous-fragment cases were tested and rejected. The complete before/after record and unchanged page/DECISIONS hashes are in work/continuation/evidence_history/change_context_4936/RECONCILIATION.json.
+
+No manuscript reading, status, page content or image-review credit changed. A documentary check event links4936 to15364. Checkpoint20 remains immutable with its accurately recorded earlier failure; the live repair is for checkpoint21 and the final edition.
+
+## Checkpoint21 historical repeated-fragment reconciliation
+
+Preflight found stale canonical after-cells for historical I-005094 and I-005095 on32/014 line6. Both old short fragments are identical, but one is the argument after the opening parenthesis and one is the coefficient index after A_{. Newly checked inner targets I-010923 and I-010924 preserve their established deletion wrappers and active handwritten Y. The exact combined newer before/after line is recorded under I-010922, I-010923, I-010924.
+
+CHANGE_CONTEXT_BRIDGES.tsv now records four paired bridges with explicit unique local context anchors. The integrator still requires unique exact raw endpoint rows and the same recorded French physical line. A repeated short fragment is allowed only when its reviewed surrounding anchor occurs exactly once and contains that fragment exactly once. Without that anchor the repeated fragment is rejected. Negative checks cover missing/ambiguous anchors, wrong lines and unknown endpoints. Full evidence and unchanged page/DECISIONS hashes are in work/continuation/evidence_history/change_context_5094_5095/RECONCILIATION.json. No historical reading, status, page content or image credit changed. This is documentary reconciliation, not a new scan decision.
+
+## Checkpoint21 interrupted by local disk exhaustion
+
+The scheduled21:27 UTC checkpoint attempt failed while writing the initial source ZIP with Errno28 (workspace disk full). The899362816-byte artifact was not a valid ZIP, had no receipt, and was never uploaded or reported saved. Its SHA256 is735232e4cad33b9aa181f4f20fc0e965c94ce6aa2f77360d17bec8fdb2d17c12. An exact verified diagnostic copy was moved to a separate temporary filesystem, reclaiming only the invalid current attempt; no earlier completed checkpoint, source, image or authored work was removed or renamed. PACKAGING_FAILURE_21.json records the actual failure and handling.
+
+The retry remains checkpoint21, the same scheduled45-minute snapshot. The packager now accepts an explicit temporary staging directory for the large intermediate ZIPs. Its existing deduplication, source-copy exclusion, hash validation and final512MiB gate remain unchanged. After all checks, it copies the final ZIP back to the requested workspace path, verifies size and SHA256, then removes only the temporary finished staging copy. The receipt records the scheduled time, actual retry creation time, final path and verified transfer. This is a recovery from an incomplete attempt, not an additional checkpoint or a change to the user's retention rules. All readers remained frozen until a source archive successfully closed. Future scheduled snapshots may use this temporary staging option to avoid exhausting the workspace with reproducible intermediate copies.
+
+
+## Checkpoint21 save outcome — 2026-12-05T21:34:29.150483+00:00
+
+Snapshot created 2026-12-05T21:29:35.786923+00:00; final ZIP 318382230 bytes; SHA-256 5b1aca08c4ceb810fa260bda7139adf3fef5f2bb48e8f8a6661487d7fade1df3. The complete scheduled save succeeded: libfile_a071e1b1880c8191860b3ff02246e4c2, host file file_0000000032f482439e2ffaa136c3f330, version 0, 318382230 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+
+Next scheduled checkpoint is 22 at 2026-12-05T22:12:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
+
+
+## Checkpoint22 save outcome — 2026-12-05T22:14:35.115118+00:00
+
+Snapshot created 2026-12-05T22:12:00.038118+00:00; final ZIP 341071369 bytes; SHA-256 f3fee5e58dd189f897d2421a8090f722d7515b59ae8457fb9c8718d3be45fe31. The complete scheduled save succeeded: libfile_a9506e9351e88191bc3f4b56636ad1de, host file file_00000000022c81f49534643f495987c1, version 0, 341071369 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+
+Next scheduled checkpoint is 23 at 2026-12-05T22:57:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
+
+## Post-checkpoint22 historical nested-fragment reconciliation
+
+Checkpoint22 accurately records two stale historical after-cells: I-005010 on91/122 line13 and I-005017 on91/136 line21. The new checks refine their unread inner patches while preserving the older established words and deletion status. The former uses the exact short inner replacement I-015658; the latter uses the exact full-line transition I-008155. Both French and English canonical after-cells are reconciled, with every raw original step retained.
+
+The context-bridge validator now also accepts an explicitly reviewed inner-substitution mode. It requires unique exact raw endpoint rows, the same recorded French physical line, one occurrence of the later before-fragment within the former after-span, and an explicitly recorded result equal to that one substitution. It never takes an arbitrary current page as a transition. Negative checks reject a wrong line, unknown endpoint, altered result, repeated inner fragment and unknown mode. The full before/after evidence and unchanged page/DECISIONS hashes are in work/continuation/evidence_history/change_context_5010_5017/RECONCILIATION.json.
+
+No reading, candidate, status, source page or image-review credit changes. Checkpoint22 remains immutable with its earlier honest validation result. This repair will persist in the next scheduled checkpoint and the final edition.
+
+
+## Checkpoint23 provenance gate — 2026-12-05T22:57:42+00:00
+
+The scheduled integration stopped before source ZIP creation at I-015828 because the cropped-image replacement lacked a previous/replacement SHA record. No archive or upload was created. Exact failure and both hashes are in PACKAGING_FAILURE_23.json. A read-only global crop-conflict inventory found only this one conflict. The owning reader is checking and preserving the historical bytes; no reading or visual credit is being manufactured by this documentary repair. Retry the same scheduled checkpoint after that narrow repair; all other source writes remain frozen.
+
+
+## Checkpoint23 save outcome — 2026-12-05T23:01:16.214984+00:00
+
+Snapshot created 2026-12-05T22:58:58.469715+00:00; final ZIP 366673782 bytes; SHA-256 c1db389aef89e4205cf8681e7d990453646f82b30c512c7d61ac2a79bdfe1936. The complete scheduled save succeeded: libfile_8a41c089e5e881919212c38f3e83d94e, host file file_000000006e0c8243b5153d1d4f227fe3, version 0, 366673782 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+
+Next scheduled checkpoint is 24 at 2026-12-05T23:42:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
+
+
+## Future checkpoint output location — 2026-12-05T23:05:23.354936+00:00
+
+After checkpoint23 the workspace filesystem has499MiB free. Earlier checkpoints must remain intact. Added an optional final-directory argument to package_resume.py so future verified archives can be placed on the separate root temporary filesystem while preserving their names and then saved by the same direct persistent-file route. The existing staging-directory flow, exact SHA/size check, no-overwrite guards, source-exclusion maps and512MiB final archive gate remain in force. No earlier checkpoint was moved, renamed, overwritten or deleted. A temporary zero-content diagnostic confirmed user-xattr support at /clean_book_deliverables and was removed; no checkpoint was created by that check. The destination had5224480768 free bytes at the check.
+
+The previous snapshot is now found through its exact receipt path, falling back to the original workspace path if that copy is available after restoration. If a known previous receipt has no available archive, packaging refuses instead of falsely comparing to checkpoint07. Existing22 and23 receipt paths and sizes were checked; CLI accepts the new option. Future call: python work/continuation/package_resume.py 24 --staging-directory /tmp/clean_book_checkpoint_staging --final-directory /clean_book_deliverables. The next scheduled checkpoint remains23:42UTC; this change does not authorize an extra snapshot.
+
+## Additional final-typesetting notes before checkpoint24
+
+Documentary only, no reading/status credit:0064 preserves exact FR/EN161-4/010 line6 `f\inS_n`;0068 records29/061 line32 `\longrightarrowP_k^r` and29/062 line47 `\longrightarrowP_k^n`. During PartD, separate the known control sequence from its following accepted symbol, with exact before/after provenance in both languages. These join the existing checked-math-wrapper audit; no PDFs have been built early.
+
+## Checkpoint24 preflight historical after-text repair
+
+Preflight found one stale historical French after-cell, I-005324 on29/061 line20, because I-008418 replaced the inner unread patch with its actually inspected checked marker. Reviewed exact paired raw endpoints and added explicit French/English outer-context bridges. The previous au/in-the choice and all surrounding words stand. Both raw transitions, the old canonical cells and validation are preserved in evidence_history/change_context_5324. This changes canonical after-text provenance only, with no new reading, candidate, status or image credit. The shared-patch co-attribution I8419 remains documented separately.
+
+
+## Checkpoint24 save outcome — 2026-12-05T23:48:09.462826+00:00
+
+Snapshot created 2026-12-05T23:42:00.052624+00:00; final ZIP 386739540 bytes; SHA-256 4d53d8c4a7e94b7b00a33123f95f39ff57bcdf9832629cf409c624548d1e7000. The complete scheduled save succeeded: libfile_7f35f17dfba48191a3ce19047ceadad1, host file file_000000006a5c82439b77ef3613ee743c, version 0, 386739540 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+
+Next scheduled checkpoint is 25 at 2026-12-06T00:27:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
+
+## Documentary final-stage note from0072
+
+29/147 English TikZ lines29/41 contain escaped ampersands in the fragment base where French has alignment separators. Inspect the final master environment during PartD before any markup fix; document exact before/after if needed. No source-reading or status credit is attached and no change is made at this stage.
+
+
+## Checkpoint25 save outcome — 2026-12-06T00:30:28.082891+00:00
+
+Snapshot created 2026-12-06T00:27:00.079967+00:00; final ZIP 406010879 bytes; SHA-256 bfba3f4e20afb5bc67d85bbb5ee6abf45fd059a622377bb9c64941d3fc66a511. The complete scheduled save succeeded: libfile_98d75ee3099081918ddfae0674b8c81f, host file file_00000000215081f49101db8b4d65fb81, version 0, 406010879 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+
+Next scheduled checkpoint is 26 at 2026-12-06T01:12:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
+
+## Final-stage typesetting locator added after checkpoint25
+
+Root0072 also observed English29/163 line6 escaped TikZ ampersands, alongside the earlier29/147 lines29/41. Inspect the final master environment and repair only the markup during PartD with exact before/after provenance. No source-reading or decision credit is claimed.
+
+
+## Continuation from CP26 on6December2026
+
+# CP26 continuation intake and recovery
+
+## Missing attachments and actual recovery
+
+At intake the environment reported: “The following user attachments could not be made available in the workspace.” Their metadata status was `unavailable`. The affected uploaded names were CLEAN_BOOK_I_part01(1).zip; CLEAN_BOOK_I_SCANS_REMAINING_part01.zip; CLEAN_BOOK_I_SCANS_REMAINING_part02.zip; CLEAN_BOOK_I_SCANS_REMAINING_part03.zip; CLEAN_BOOK_I_CONTINUE_CP26_part01.zip; CLEAN_BOOK_I_CONTINUE_CP26_part02(1).zip. The only delivered local attachment was upload/PROMPT(20261206-163500).md,23501bytes. No unavailable attachment was claimed as read.
+
+The six matching Drive originals were located in PRO_SOURCES/ARCHIVE/38_CLEAN_BOOK_I_CONTINUE_CP26, folder1WN57DEyAKAGWGUTl0akSCPAvY88v0I5t. Base part01 was fetched (22327143bytes, SHA2568eb569e23bf937702b10b27b7c921e56d187b80d7cc5aae167e613b22bff7c52); CP26part02 was fetched (12122399bytes,SHA256a0600ffeee2e68788388038be14125f682ed403fa3c4be1eae0a1407eed6580f). CP26part01 and scanparts01/02 were rejected by the connector before download: “HTTP error prior to action invocation. HTTPException:413: File too large to download”, with sizes425554486,471524179,471683608bytes respectively, each exceeding268435456bytes. Scanpart03 (222770792bytes) returned a file reference but was not materialized.
+
+An existing prior source tree at /workspace/scratch/f5980b0d3afb/work supplied all2690 original scan files. Every scan was independently verified against original MANIFEST.tsv for both size and SHA256. All6102 base-source archive members also match. See the fresh SOURCE_ARCHIVE_INTEGRITY and SOURCE_INTEGRITY records in work/continuation27/source_integrity. The working TODO.tsv is a verified CP26 overlay containing109 added IDs; its difference from the original base manifest is intentional and separately documented.
+
+The authoritative continuation state was recovered from the previously saved original CLEAN_BOOK_I_checkpoint_26.zip, Library IDlibfile_e967954c1ee88191a6811f46f2a9a9ac. Its427320845bytes and SHA25657cf00ab7fb3f89e36d4c49e49dbc2d637d6c79bdd659769729fcd8c2561e843 exactly match the prior receipt26. The original source-copy and duplicate-path maps were restored, then all stored/reused pages passed work/scripts/restore_checkpoint.py. The added checker and23-kind cheat sheet were installed only after verifying their CP07 index hashes.
+
+## Execution loss and telegram003
+
+The execution environment disconnected during initial CP26 extraction. Exact failures included “exec-server transport disconnected; failed to resume exec-server session: recovery timed out after45s” and “HTTP error:502 Bad Gateway”. Repeated availability retries failed. At17:00:39UTC on6December2026 execution returned, but the current working symlink target /home/agent/.codex/tmp/clean_book_i_ea57fb274546 did not exist. The prior source tree survived. No new manuscript decision, translation, page change or checkpoint had been made in the lost current-run tree.
+
+Telegram003 (1031bytes,SHA2562e73cd65e09d89d5a71e571b2fe08005e1f7f2bd43d61630fad4c7b5b3526b20) was taken in on resumption. Because the current-run working files were actually gone, its conditional agent-memory procedure applied. RECOVERED_FROM_AGENTS.md preserves both agents’ notes. The scan/base checks were rerun, not accepted from recollection; restore/preflight/checker findings were rechecked against surviving sources. The only lost work was recovery and verification documentation. No remembered manuscript reading was reconstructed or counted as a new targeted check. Telegrams001–003 are now incorporated; no higher message was present at the completed new-turn listing.
+
+## Baseline and continuation boundaries
+
+Restored CP26 has14597 original and109 added decisions. Its supplied checker reproduces6203 missing decisions plus one four-books failure (zero PDFs), total6204. BASELINE_VALIDATION.txt records the actual output. This baseline is incomplete. All506 full-page readings and440 historical English reconciliations remain carried from accepted CP07 work; they are not counted as new scan checks here.
+
+The surviving later tree reports15132 original decisions and contains535 additional assembled rows, plus separately staged work. It was kept separate from CP26 until exact ledger, source, crop, page and English provenance could be checked. Any later import must preserve historical check provenance and distinguish it from new visual examination. Earlier CP27/28 archives and receipts are not overwritten or claimed as new saves. This run starts checkpoint numbering27 in its isolated output location and retains the original45-minute timing anchor16:38:30UTC.
+
+The supplied checker is a required final gate but not sufficient evidence for every prompt obligation. Its final output line must equal complete; exit status alone is not a completion certificate. Actual crop existence/provenance, each paired English edit, all2690 page files, valid current PDFs, typography and visual inspection, the required documentation, source exclusions and durable saving remain explicit gates.
+
+The recovered original CP07 dependency archive is404315650bytes, SHA2567cb36395567bf68a9fe24af523a92e91a004c6d1da73a93317254c3a4e4ba412. Every required reused member was checked by its supplied index during restoration.
+
+
+## Telegram004, taken in at checkpoint27
+
+The message supplies a split/ subfolder with200MiB parts and a SPLIT_MANIFEST.json for over-limit Drive ZIPs. Its clarification is applied: agent memories were used only to recover this run’s lost inspection notes; all source files and previous decisions were recovered from actual files and checked against source bytes, never reconstructed from recollection. The new split-source transport will be fetched and verified next; the exact original saved CP26 archive already supplies the verified baseline.
+
+
 ## resume08_added_early
 
 # Boundaries and retained uncertainty
@@ -505,20 +751,513 @@ I-004467 on165 favors nu from a bent curve with no long p descender, compared wi
 
 ## resume08_scan_0023
 
-# Scoped unresolved matters — partial0023
+# Scoped unresolved matters — batch 0023
 
--37/067 and37/068: overlapping typewriter letters/digits do not establish typing order; neighboring citation syntax is not evidence of physical correction chronology.
--37/071: two faint traces above final e and two spots after et are physically confirmed; origin, authorship and semantic role remain open. Existing drawings retained without the doubt wrapper.
--45/017: terminal hom/homo cannot be distinguished from the flat m exit.
--45/018: ensemblist endings do not establish a separate raised t. The crossed-out pts and imm abbreviations remain terminal, even though their semantic expansions are plausible. The fraktur g before D_x is inferred from the same-page Grass glyph.
--45/022: the live fidèl abbreviation ends in a point. The canceled fid-with-raised-t candidate, se versus canceled de, and le/les remain terminal after enlargement.
+All 85 assigned IDs were checked. Indecipherable readings are terminal outcomes after viewed closeups, not unchecked work.
 
-All39 later batch targets are pending, not implicitly checked.
-
--131/025: double rings are physically established, but the nearby R-zero is also a round loop; repeated notation cannot establish zero versus circle semantics. Keep the four superscript choices terminal. I-005642 also includes a distinct small mark below the first ring, whose role remains unassigned. I-016740 may be a canceled1 or the downward end of an enclosing stroke; guide02_6 confirms why the connected line must not be silently promoted to a numeral.
+- 37/067–068: superposed typewriter letters/digits do not establish typing order. Nearby citation syntax can support a semantic inference for O/zero, but cannot identify which key or correction layer came last.
+- 37/071: physical traces and spots are confirmed. Origin, authorship and semantic role remain open; the existing drawings preserve their shape.
+- 45/017–018: hom/homo, raised abbreviation endings, and letters covered by cancellation borders remain unresolved where their full skeleton cannot be recovered. The fraktur g inference uses the same-page Grass glyph.
+- 45/022: the live fidèl abbreviation has a terminal point. The canceled fid-with-raised-t candidate, se versus canceled de, and le/les remain terminal.
+- 131/025–031: repeated double rings and the R-zero comparator do not distinguish zero notation from circle notation. Extra lower fragments are retained as uncertainties rather than assigned to primes or digits. The left arrow on 031 is literal; intentional relabeling and author notation slip remain alternatives.
+- I-005648 rechecks the earlier stagemore128 inference: cancellation is certain, the numeral 4 is not. The original 4 remains a candidate within the checked marker.
+- I-008685: the clipped word is still plat/fini. The finite Artinian flat-test obstruction over k[[t]] is conditional on the note restricting algebras finite over A and supported at the closed point. An arbitrary Artinian A-algebra can be a generic-point field and flat without being finite over A. The parent independently re-proved this scoped obstruction; no unconditional source error is claimed.
+- I-005655 preserves the accepted I-ADD-0059 alternatives. Only the common de dim 1 is newly isolated as clear. Neither the old nor new check supplies a one-dimensional substitute criterion.
+- I-005656/I-005657: literal M(T-prime,eta) and T-a are clear. The local clause binds T and t and uses eta-t; M(T,eta) and T-t are candidate refinements. A prior convention for a has not been established here, so the latter flag allows an unstated base-point convention.
+- I-005658: beta-prime equals a single thick upright; the actual neighboring i is dotted, but an undotted i is not excluded. No distinguished element 1 is supplied for the general set-valued F.
+- I-011457/I-016750 share one canceled physical interval. The nested placeholder does not certify one missing word or a numeral 1. Replacement exprimera above the strike is not evidence for the old letters below.
+- I-005659: the V-shaped replacement after canceled y cannot independently be assigned to Greek nu or Latin v.
+- 101/004: hooked annotations lack detached dots; the raised two-shaped mark may be a digit or a hasty question mark. The displayed comparison is not certified as an isomorphism by resolving its annotation. The crossed-out support subscripts cannot be reconstructed from their mathematical role.
 
 
 ## resume08_scan_0024
 
 
 101/005: Alpha in the two compressed twist arguments is inferred from individual source contours and the separately viewed clearer right-hand labels; the second tiny mark is not reported as plainly read. Earlier integer n grading in the surrounding transcribed setup does not prohibit renaming the degree alpha. These checks do not certify the full spectral-sequence construction. The old support subscript is checked-indecipherable; the old U-prime beneath the live X-prime is inferred from the surviving paler curve and raised stroke.
+
+
+## I-008699: conditional marginal incompatibility, 101/015
+
+The small word after g pris may be nul or compressed non nul; native enlargement does not establish a separate non. The next explanation requires (f,g) m-primary. In a dimension-two regular local ring, a generic point x_i of V(f) corresponds to a height-one prime p. If g is zero at x_i, then g belongs to p and (f,g) is contained in p, so its radical cannot equal the height-two maximal ideal. In A=k[[x,y]], f=g=x is the direct test: g vanishes on the generic point of V(x), whereas (x,x)=(x) is not m-primary. This is a conditional consistency check, not a refutation of an established source reading. The text retains checked uncertainty.
+
+
+## EXTRA-RESUME-0024-101-022-THRESHOLD
+
+The rotated marginal Corollary5 literally reads cocodim M <= k iff Ext_A^i(M,Omega)=0 for i>n-k. The >= intended by the usual depth interpretation is not substituted into the transcript. The direction is false independently of the meaning assigned to a fixed numerical invariant cocodim: set A=F[[x,y]], n=2, Omega=A and M=A direct-sum A/(x). The resolution 0 -> A --x--> A -> A/(x) ->0, after Hom(-,A), gives Ext^1(M,A)=A/(x) and Ext^j(M,A)=0 for j>=2. For k=1 the RHS is true; for k=2 it is false. No fixed number c(M) has c(M)<=1 true and c(M)<=2 false. This reuses the already independently checked algebraic test on101/029, with this page's distinct native inequality and range actually inspected. The first clause was not among the prior recorded flags on this page. Historical I-001666 concerns the later i!=k and remains intact, including its original proof and classification. The new EXTRA has identical before/after formula because the source is transcribed correctly; it records the newly checked mathematical fault without correcting the author's ink.
+
+
+## resume08_scan_0027
+
+# Scoped unresolved matters — batch 0027 complete
+
+All 86 targets are complete. The 57 indecipherable outcomes are terminal after actually viewed closeups, not unchecked work. There are no pending IDs in this assignment.
+
+52/003: the heading has extra curved/upright strokes between Th and1; the clear parts remain outside the marker. The canceled lower paragraph does not permit reliable segmentation or recovery of the Jacobian subscript. No source mathematical-error claim was added on this page.
+
+52/006: the live inserted verb remains définit/induit. The parenthetic qualification lacks a securely separate opening bracket and is crossed by the D of Démonstration below. The geometric-point abbreviation is clipped at the right edge. The marginal one-point wording and adjacent erased text overlap, and their inherited placeholder counts do not certify words or numerals.
+
+The quotient numerator K[t] is retained, but the denominator remains a compressed candidate t-squared. A one-geometric-point observation does not determine the exponent or length. The earlier radicial-versus-two-inverse-markings flag already in out is background; it was not duplicated as a new mathematical discovery.
+
+Literal d with a raised mark is inferred as d-with-raised-o; the abbreviation's role in the interrupted sentence remains open. Isom followed by a colon is an inference from the stacked marks and actual colon/a-with-grave comparators, not an absolute character certainty or proof of the quotient formula.
+
+The canceled variable labels retain nu/v uncertainty. The earlier argument T is clear while its prime remains obscured. The old F-prime(T) times-sub-F fragment is canceled and superseded on the source by the functor fibre product, so it is not read as a live assertion.
+
+The right-side phrase initially suspected as extra banalisons wording belongs to the already transcribed active Considérons le, outside the canceled rectangle. Its initial curve can be C plus o, with i/accent marks around a d rise; the broader source layer/order matters. No extra omitted sentence was added. The separate banaliser and lower-left faisons readings were independently reviewed by root.
+
+52/007: de versus a correction to cas is a genuinely retraced word; the edit does not invent a revision order. A filled raised mark after the case label cannot be named o or star securely. The standalone hooked ]/J has no insertion line, but the letter/bracket identity remains unresolved. The inserted pt is clear with no preceding un; autre que is inferred and unfinished. Its expected nonhyperelliptic complement is not supplied and no unconditional theorem error is asserted. The canceled P initial is clear, but P alone versus Pour is not.
+
+52/009: the extra mark below equals is a looped correction-like shape, not a securely read tilde. The adjective keeps its common infinitési prefix while me/male remains unresolved against the same-page comparator. Positivement is an inference from its undotted p and crossed t, not a theorem interpretation. The canceled H/C are clear around an obscured degree/delimiter; the later k/Im overlap remains terminal.
+
+52/011: the short néc abbreviation has no visible raised mt continuation. A canceled C matches the nearby C; its middle bar is the continuing strike. The old reduction phrase remains unread. Construi is clear enough to retain, but t/ra is crossed. Directement is an inference checked across the physical line break, with direct on the first line and flattened ment on the next.
+
+52/012: the long J stem and C-shaped overlay do not determine their order; eta remains clear. The first overdrawn closing delimiter has two loops and remains unresolved. The second is inferred as a round parenthesis by its outer bow and the same-page factorial comparator; expected algebra was not used alone. Pas, unité, Comme and the negative prefix in n'était are inferences with their limitations recorded individually. The parenthetical and abandoned conditional claims are not completed beyond the source.
+
+52/014: the mark above S meets the preceding que return; an independent tilde/bar cannot be separated confidently. The parenthetical wording favors a marked S and la normalis... but its full ending is not expanded to normalisation. The underlined normal/connexe word also permits a possible final e; both our ending crop and the independent review failed to settle that ending. No author agreement slip is asserted from grammar. Old canceled subscripts are not read from the clear replacement s. The author's existing false-in-this-form note is retained and not counted as a new mathematical discovery.
+
+
+## resume08_scan_0029
+
+
+57/011 typed overprints: guide15 permits the sense to select the intended member when both letters are present but ink order is not visible. The unambiguous English completions irreducible, together, under, stated, following, Problem and closed therefore give inferred corrections. The deletion macro records the coincident older impression, not a separate struck letter before the live one; each row explicitly says its ordering is inferred. At Spec, the intended S is recoverable from the name, but the old A/R remains checked-indecipherable. The count-only historical row is documentary supersession, not28 new eye checks. Original English is identical in FR and EN and is preserved in both.
+
+## Required mathematical context on spelling rows
+The TODO source labels eleven word-level targets on57/020-021 as mathematical. Their initially empty math cells were filled with a separate, specific account of the unchanged mathematical phrase and the limits of this orthographic check. No reading, status, page text or visual-check credit was changed. complete_math_fields.py preserves the exact additions.
+
+
+## resume08_scan_0031
+
+# Open decisions — batch 0031
+
+## Completed page 57/048
+
+I-005845: the upper mark on S is one connected corner. A hooked single prime and two primes touching remain distinguishable candidates. Actual nearby single/double-prime comparisons and an independent two-crop review do not certify its count. The common base of the two projection pullbacks is S-double-prime. Thus only a conditional missing-prime author slip is recorded; no unconditional attribution follows from the ink.
+
+Other canceled fragments retain their individually documented unresolved letters rather than receiving expansions from the intended algebra.
+
+## Completed page 57/051
+
+I-005847: retain underlined plats. Its own underline is separate below the word; the upper inserted étales underline only meets the old ending and does not establish a deletion across the p/l/a body. Étale implies flat, so redundancy is not deletion evidence.
+
+## Completed page 57/054
+
+I-005848: inferred simple sur k from its i dot, p descender and l rise; do not normalize the adjective from the theorem. I-008832: inferred tous by its final downward stroke. I-008834: inferred des from native strokes, actual guide comparison and independent crop review. Its relation to the single field k-prime remains a wording question; no mathematical error is established solely by this contraction.
+
+The parenthetical bien entendu/ceci entraîne remains unresolved. The crossed S-prime adjective may be rigide or réduit; the separate placeholder beneath it overlaps this cancellation, so it is not a second independently recovered phrase. The older crossed product formula is not reconstructed from the clear replacement above it.
+
+I-017125: inferred espace from the initial e/s skeleton, clear p descent and extended flat continuation; no abbreviation point or following tall h is present. I-017127: inferred pt g from the actual same-line pt gén. comparator. The other canceled f-continuation and final La/le remain terminal.
+
+## Completed page 57/056
+
+I-005849: plain G is read; the actual same-page G-zero comparator has a detached lower oval missing here. I-005850: upper prime on the tensor symbol is read literally, separate from the lower unprimed k. The local base-change construction suggests an ordinary tensor and thus a stray/displaced source prime; no silent normalization.
+
+The canceled quotient labels G-two and G are inferred from surviving independent shapes; the later corresponding crossed label remains unresolved. The old plat is inferred with the actual rewritten plat as comparator. The affin/affine ending stays unresolved.
+
+Additional actual closeups confirm plain H without a prime in the majoration clause. H-prime is the likely intended containing subgroup; the source H stays unchanged. Two adjacent short bars beside the corrected S-prime may be active equals or cancellation, and remain unresolved.
+
+An actual abélien closeup and paired text comparison identified an English omission: line 6 now says abelian scheme. French is unchanged. This EN-only repair has its own CHANGES_EN and CHECK_EVENTS provenance.
+
+## Completed page 57/057
+
+I-005851: p inferred by actual same-page p comparison; its role after the completed flatness iff clause remains an unresolved draft remnant, not an invented phi map. Active des is read separately from the deleted subgroup wording on the next line.
+
+I-008840: en question inferred in the leveled margin. I-008841: the next visible group after l’exposant starts with construct-; no separate étant is located. Its ending/abbreviation remains unresolved after wider and split detail crops. I-008842: (i) inferred from actual adjacent-page (i), same-page (ii), and same-page four comparisons; the target dot is not separately clear. Canceled Et is read.
+
+The old degree sentence supports puissance and l’exposant car. by surviving p descents, apostrophe and actual car-point detail. Other covered wording and the H/exponent parenthesis remain terminal. I-017146’s short-word boundary is provisional within the canceled properness sentence; it is not certified as an additional sur. The abbreviation la pr keeps its visible letters but not an invented final point.
+
+All fragment crop hashes were compared with out after the page preparation; no conflicts were found.
+
+## Completed page 57/058
+
+I-005853 has no independent cancellation, but its dense short fork does not distinguish k from an insertion mark. A nearby-page k and an independent two-crop review do not settle it. I-005854 retains active Alors: the A crossbar and final outgoing line are separate, with no strike across the middle letters. Préschém. and unaccented ref are read literally; the final s in groupe(s) and inutile(s) remains unresolved.
+
+The surjectif implies flat claim is literally confirmed by separate native crops. Under ordinary topological scheme-surjectivity, Spec(k) to alpha_p in characteristic p is a counterexample even with finite flat source and target over k: I=(t) in R=k[t]/t^p gives nonzero I/I^2 whose map to k vanishes. Parent independently verified this test. A stronger sheaf-surjectivity or schematic-dominance convention excludes the example; no verified local convention has been established, so this is a conditional mathematical flag. The manuscript separately mentions assuming u flat a priori.
+
+## Completed page 57/060
+
+I-005855: literal e inferred after X/ from same-page e and S comparators. The earlier parallel condition uses X to S and local finite flat quasi-sections, so a source letter slip for S is likely; retain e in the transcription. I-005856 has h without an independent raised zero. I-005857 supports cts by a separate right-hand hook after the crossed t. The uneven trailing points and short dashes stay unresolved.
+
+Several compressed marginal words remain terminal. The final des is preserved after the unresolved ou plutôt segment. The hom abbreviation has a separate final point in its local context and is inferred as hom. The crossed projectif is inferred from its surviving descenders and ending.
+
+I-008851 was relocated from an initial off-target considérons window to the comm insertion above the circled proj; only the final corrected source window is the decision crop. Its abbreviation ending remains unresolved. The English principal variable homomorphism wording was corrected to principal homogeneous bundle from the unchanged French, recorded as a documentary translation check within the paired line.
+
+## 57/061
+
+I-005859 and I-005861 retain the repeated crossed/overwritten functor symbol: actual comparison and an independent two-crop review cannot choose pi versus h or a final overwritten layer. The complete capital at I-005862 likewise retains B/A layering uncertainty. I-005860 keeps the compressed pointed/group qualifier unresolved; rigidity does not choose its literal word.
+
+The first three canceled old description spans (I-017160–I-017162) cannot be reconstructed through the old alors/upper angular overlaps, and their boundaries remain provisional. I-017163 supports inferred point from its p descent, detached dot and terminal hook. I-011657 supports inferred phi-alpha through an actual same-page phi comparator; I-017159 supports inferred groupe from surviving descenders.
+
+The literal product in the early factorization clause is confirmed. An unstated group multiplication or difference map can make the product factorization meaningful, so no false assertion or author slip is concluded. The existing Pic-zero dual-base flag on line17 remains intact and is not claimed as a fresh check.
+
+The English-only duplicate pro-object and subgroup words were removed within the paired final-line changes, with documentary provenance. All final CHANGES_FR after strings equal the current final page lines.
+
+
+## resume08_scan_0036
+
+# Open decisions and scoped notes
+
+Page167: I-005966 is the nested numeric opening locator inside I-005965; co is recovered once by the parent edit. I-017363 is the nested numerical three-word locator inside I-011747; the count and wording remain unknown, represented once by the parent uncertainty. Both nested IDs have actually viewed individual windows and independent per-ID records, without invented duplicate words.
+
+Page174: the final low star beside X is confirmed against an earlier corrected high-star coefficient. The literal leading transcription remains, with a scoped likely source-placement slip; no mathematical normalization in the page.
+
+Page187: the extra q-like mark remains unresolved after comparison, so its possible duplication in the pushforward formula is conditional only. A real separate leading tick before D is preserved; its role is open. The previously accepted canonical-immersion X-versus-E flag remains intact and is not claimed as a new independent check.
+
+Page162: the script-capital target remains unresolved after two same-page P comparators. Marginal condition, que, and speciales-type ending are inferred from actual leveled strokes; no semantic expansion of the unread fragment or stabilizer word is made.
+
+Page188: the d/zero collision is an actual overprint, represented by the existing deleted-old/new convention and documented as overlapping physically. The final zero is inferred; no effective-divisor theorem is inferred from this draft correction.
+
+Page190: the literal bar on C is distinct from a nearby wavy tilde. Its use may be a flattened notation variant for the same curve; the retained bar is not itself a false mathematical assertion.
+
+Page193: the right-hand abbreviation is de la dte., not a numeral 2 or an expanded full word. Word endings in the other targets remain unresolved after detail crops; agreement is not used to supply letters.
+
+Page196: the filled superscript does not establish whether zero was canceled. The revised quantifier keeps the visible i but not reconstructed on a; the t/s overlap does not establish the final layer. Canceled relations and phrases remain checked uncertainty. A same-page f comparator supports the canceled function name f. The locally abbreviation retains its visible final point.
+
+Page198: separable is inferred without supplying an acute accent absent from the expanded first-vowel detail. Standard French separable with an acute accent is explanatory only. The opening words and old dimension label remain unresolved under overprinting.
+
+Page201: the inserted affine/sym word remains unresolved after a limited independent two-crop image comparison. Repeated identity-component marks are individually inspected; the better-preserved oval does not license recovering the fully blackened repetitions. Same-line plat and same-page numeral 2 comparators support two inferences. The partial clear conjunction and initial d remain without invented endings.
+
+Page202: the active word has a readable transp stem but an unresolved compact ending. The alleged old que is not separately spaced before par; a possible overlap beneath its looped p remains open. The canceled component phrase is inferred singular from its letter endings, and decompose has no separately visible se before it. The displayed y=x z^{-1} leads pointwise to U cap x U^{-1}; the printed U cap xU is compatible with a symmetric U. Because the preceding insertion remains affine/sym, this is a conditional hypothesis/notation question only, not a confirmed source error or refutation of the existence argument.
+
+Page204: the zero beside the quotient denominator lies at an intermediate height; an independent actual two-crop comparison confirms that neither superscript nor subscript placement is secure. The bottom active Gamma_0 index is separately read as zero; its following canceled a/k is unresolved. The short s. abbreviation is visible without an extra u and the English expresses the necessary-and-sufficient condition fluently. The punctuation has a joined upper loop and lower tail, so comma/semicolon remains open. In the leveled marginal phrase the middle point can be o or the dot of i; preserve clear des without choosing on voit versus un mot. The canceled mor. is inferred as an abbreviation. No new unconditional mathematical source error is asserted on this page.
+
+
+## resume08_scan_0039
+
+# Open decisions and scoped notes
+
+## Scope and stable progress
+
+The84 completed assigned targets have individual DECISIONS and CHECK_EVENTS. The59 terminal uncertainties each retain a checked marker and a scoped reason. A historical numeric placeholder is never read as a numeral or a reliable word count. The nested I-011854 is the same physical mark as I-006027, independently enlarged and recorded; its checked uncertainty is represented once by the parent replacement.
+
+## Material findings
+
+- 262: infer a physical T-to-Z overwriting, preserving both layers; the preceding prefix of utilisant stays uncertain.
+- 266: retain the literal shorter Gag rather than completing Gaga. The script L/E and Evident/Evidemment endings remain open.
+- 268: infer canceled epi from its visible descender; the two older formula fragments, lower index cancellation and marginal qualifier remain open.
+- 272: retain the shorter Ag. abbreviation. The apparent double arrow and adjacent phrase remain uncertain. An additional actual-image recheck confirms the literal right-hand Y-hat already flagged by I-001712; the small detached fleck above-left of the left X is not a secure circumflex, so no additional hat was inserted. The existing scoped source flag is retained.
+- 275: literal/inferred primes are distinguished from unread overwritten earlier names. A clear same-page element comparator supports abbreviated elemts, but the equivalent ending remains unsegmented. The lower canceled qu. cpts ending overlaps the inserted type and remains partial.
+- 279: the two dense raised blocks are single primes by explicit local-notation inference, not read stroke counts. Old Pol labels remain individually checked uncertainties. Root actually reviewed I-017586 and its wider ending: neither qui est nor a full equivalent-like word is recoverable, and no word count is invented. The canceled add is inferred from two distinct looped ascenders. Added_early actually reviewed I-017588 and its wider margin: the three groups support at most a bounded inference of a partir des, while the initial accent, covered middle joins and final s remain unresolved. The inferred status is retained with that explicit qualification.
+- 280: literal l'i is read without expansion. The small raised point after Pic remains prime/stray-mark uncertainty. A same-line rel. comparator supports the canceled rel, without adding an absent point.
+- 284: I-006034 is literally pr_1 on the diagram arrow A times_S B to B. Under usual factor numbering this would be pr_2; an alternative local convention has not been ruled out. The flag is conditional and does not allege an incorrect geometric map. Severi is retained with the two visible accents. The horizontal line after est is recorded as a line without claiming that no earlier word lies beneath it. The inserted final word translations is supported; its preceding opere par remains uncertain.
+
+- 286: the lower Albanese argument is literally M, distinct from the same-line A comparator. The immediate clause has Alb(A) and no newly introduced M, so a likely argument-letter carryover is flagged while M is preserved. The marginal phrase supports correspondance plus an unresolved final s, followed by divisorielles. The first marginal word before les and both adverb endings remain unresolved; their expected meanings do not justify expanding the written forms. The first overwritten A is partly readable but its prime overlaps the replacement i dot; the second older label remains wholly unresolved. The canceled tout retains only its two t endpoints.
+
+## Completion and follow-up
+
+All84 assigned targets are complete. No full-page reading credit is generated. The separate observation about Gamma_S to B on57/285 has not yet been checked against its native scan; parent has authorized that source check, to be handled after the next standard queue assignment establishes ownership. It is not counted among this batch's image checks or source flags.
+
+
+## resume08_scan_0043
+
+# Open and qualified readings — final83/83
+
+The complete per-target reasons and mathematical tests are in records/DECISIONS.tsv. All59terminal uncertainties are in records/REMAINING.tsv and READING_FLAGS.tsv. They are checked unresolved readings, not deferred guesses.
+
+-33/124:seule final s and the abbreviated pro... ending remain open; the canceled Kunneth name and nous are not reconstructed from adjacent live words.
+-33/126:plus before infinity is inferred from its rising arm and increasing-exponent context; des/dans and the dense canceled coefficient fragments remain bounded uncertainties.
+-33/172:I-006117 preserves X,F versus overwritten old A as unresolved. An independent actual two-crop review confirmed crossed left diagonals, raised F with two bars and an ambiguous lower blot; it did not recover an old A or layer order.
+-33/176:the raised n is inferred from native comparisons; canceled exponent and both covered minus signs in the old inequality remain open. The old inequality is not treated as a live bound.
+-33/178:three G occurrences are supported by actual same-page G comparators. The canceled old relation direction remains open; it is not promoted into an active theorem.
+-33/180:plain R is read from the one-stem/two-stem comparison; the isolated curved relation and heavily overprinted E/H remain open. The old D-script-H pair is inferred as draft text only.
+-58/005:the margin reads radical A without parentheses. The final X-prime has a high prime and lower point but no certified i stem; the verb/adjective endings do not settle number. Preserve the clear formula and connexe stem with bounded uncertainty. Canceled prose is not restored from the connectedness argument, and the old numeric2 placeholder supplies no reliable word count.
+-58/011:the final Z itself is supported, but deletion status is checked unresolved after independent actual comparison with the native plain and canceled Z forms. Its extra left stroke is continuously joined to the lower turn and does not establish a later strike layer. The earlier inferred deletion and page states are retained in evidence_history; records/DECISION_REVISIONS.tsv records old/new readings and reasons. No missing replacement or active empty-intersection assertion is supplied. The recurrence abbreviation is inferred from its low c/u/r skeleton and the explicit smaller-k induction; no abbreviation point is added. The second vowel in d...sconnecterait and old overwritten subscript remain open.
+
+No new source-theorem error is asserted in these completed pages. Mathematical comments are limited to the exact target and its local role. Earlier accepted flags outside these targets remain intact without claiming they were independently rechecked.
+
+## Final pages added after checkpoint17
+
+-58/013:the last intersection is separately underlined; X-prime in the canceled opening is readable. The crowded marginal et, shortened elements ending, old inequality layers and canceled prose stay qualified. The existing line6<=k-1source flag is confirmed by its own closeup and retained without a duplicate new finding. The canceled Excluons is inferred using the live native comparator above.
+-58/017:the nested terminal-blot entries identify one physical place, recorded in NESTED_TARGETS.tsv. The explanatory abbreviations, montré/montrer ending, shortened elements, preposition and dense deleted paragraph remain bounded uncertainties. Vide, the numeral2and the canceled car are inferred from native forms/comparators. The large old les/l-like group does not establish a layer order. LiteralYwith a low comma contrasts with the precedingYof dimension2and following dimension0bracket. The source note identifies a likely omitted prime or implicit restriction to the punctured section; the k[[u,v]],f=u example checks only that scope. The bracket may already refer to the implicitly restricted section, and the construction is not declared false. Root reviewed text/algebra only.
+-58/019:vaudra and the canceled Question heading are inferred from their visible skeletons. The generation-ending placement, bracketed method, old pi-index layers and canceled l...continuation remain open. The pre-existing conjectural-scope note is preserved and not newly proved or broadened.
+
+
+## resume08_scan_0044
+
+# Scoped findings
+
+## EXTRA-R08-57-285-isom
+
+The literal word is isom: a dotted i, separate curled s, closed o and flat m are visible in the enlarged source. The next line has Gamma_S→B. The same source describes Gamma=Z/2Z acting by translation by a section of order exactly2, and later allows B to be elliptic. The word was therefore not a transcription error for imm or hom.
+
+The section defines the two-section subgroup of B. Over any geometric point of a nonempty base, the constant group has two discrete points while an abelian-variety fiber B is connected; in the stated elliptic case their dimensions also differ. Thus the literal parenthesis cannot describe an isomorphism onto all of B. The likely intended wording is an embedding or an isomorphism onto its image. This is a local terminology/omitted-qualification flag. The source wording is retained, and the Igusa construction and later Pic identities are not refuted by this note.
+
+## Remaining canceled text
+
+I17603 retains the candidate separe, with the middle joins and tall final stroke unresolved. I17604 preserves readable Cela but keeps the second word etant uncertain because its first join and accent are covered. I17605 remains an unsegmented canceled fragment; the old numeric extent was not interpreted as content or a word count.
+
+## Review scope
+
+Three individual assigned target checks and one additional source/algebra event, with12 actually viewed closeups. No FULL_READ credit. No earlier57/285 flag matching this wording was found in the assembled READING_FLAGS table before this addition.
+
+
+## resume08_scan_0048
+
+# Open decisions and limits
+
+Completed pages retain ten checked uncertainties after native closeup, including the isolated V/wedge role, canceled labels, torn letter and compressed projection labels. See each DECISIONS row for its exact stroke account.
+
+EXTRA-R08-50-003-map-convention preserves literal two minus signs. If pi is difference, restricting a non-2-torsion Pic0 line bundle to(s,0) detects L^(-2); if pi is addition, the signs are correct. The nearby translation note does not settle the map. Root confirmed only the algebra and did not inspect the images.
+
+50/008 is pending; its old marginal word boundaries are uncertain. The proposed missing nonzero-map hypothesis has not been made into a flag. No assertion about source mathematical error follows merely from its canceled candidate text.
+
+## Page50/008 committed
+
+The eight canceled marginal inventory candidates share one fully viewed corrected region and remain unresolved; the old three/two-word placeholders have no independently recoverable word count. Old narrow cuts are retained as provisional history, and the wider replacements are explicitly ledgered.
+
+EXTRA-R08-50-008-zero-map preserves the literal strict inequality with one pulled-back first factor. If zero morphisms are allowed and no exclusion survives, the zero map on an elliptic curve produces class0 and intersection0. The active/canceled condition boundary and whole-category convention remain open; this is not a refutation of the construction. Root supplied algebra only. The adjacent009 transcription was read solely for context during the checkpoint pause and did not settle the convention; no source-image credit was taken for that documentary read.
+
+An independent actual-image review of I-006199 supports preserving pour un with an unread middle group and final sign, without reconstructing the full phrase.
+
+
+## Final 51/013 review
+
+All 32 assigned targets were inspected against native closeups. The slanted addition was rotated and its word/numeral alignment checked in overlapping context strips. I-006203 remains 1/2 or overprinting uncertainty: the independent tall left stroke does not match the simple nearby dimension2 comparator, while the arched right side and broad bottom return exceed a plain1. Added_early reviewed only the two supplied target/context crops; later source-flow and comparator inspections are the owner’s checks. Neither the rank-p construction nor an ambient-dimension test was used as ink proof.
+
+The bottom marginal prose has insecure letter and word boundaries. I-009217 is kept as a checked candidate phrase; visible main-text Noter and the insertion arrow are excluded as letters of that candidate. I-009212 is localized above the canceled pour, correcting the initial provisional crop location before any final record. All final widened/corrected crops were actually re-viewed. There is no fresh full-page comparison claim.
+
+
+## resume08_scan_0052
+
+# Open decisions and limits — scan0052
+
+All 60 unresolved targets have individual reasons and checked markers. Viewing credit is limited to VIEWED.json and the explicitly bounded peer/historical events. No every-line French-versus-scan comparison was performed or claimed.
+
+On 43/055, overlapping interlinear text prevents certification of the old multiword segmentation. The numeric three-word canceled placeholder is not retained as a word count. In the canceled face formula, first partial-i and final sigma are visible, while the middle operator/index remain checked. On 43/065 the raised point beside canceled A is preserved without assigning a graded meaning. On 43/076 the group abbreviation overlaps the lower J label. On 43/169 the existing gamma base-change flag was found and preserved without a duplicate new finding. The Serre reference word is inferred as groupes from two descenders and a local comparator; no citation identification is claimed.
+
+The letter on 37/014 is in a different hand. Its seminar spelling is inferred from an extra middle rise; its signature does not establish one versus two n forms. Initial case in37/028 remains unresolved. On 37/033 a separate period after p is absent in the widened interval, the accented reference abbreviation has a local comparator, and 18 is inferred from a crossed upper turn unlike the local zero. The deeply canceled adjacent number remains unread.
+
+On 91/005 both preschem abbreviations have separate final points. Crossed operators and words remain partly or wholly unread. The marginal D-like beginning favors Difficulté over fidèle, but owner and peer cannot recover its complete middle or ending. On 91/007 earlier local strikes are kept separate from the broad cancellation of the whole draft corollary; the abandoned ending is not reconstructed from a desired theorem.
+
+On 91/008 the repeated neighborhood qualifier remains uncertain. The quoted methodological word has a longer skeleton than localité and is consistent with constructibilité, but neither owner nor peer can certify the central sequence. On 91/009 literal finie is an inference from an extra post-i stroke; its possible agreement residue after revision to type is conditional, and the mathematical finite-type condition is unchanged.
+
+On 91/012 the live marginal irreduc abbreviation/full word cannot be delimited securely from its terminal strokes. A singleton Ass is stronger than irreducibility when embedded associated points are allowed; the example in that decision only tests a possible interpretation and does not establish a source error. The existing generic-fiber versus closed-fiber flag on this page is preserved without a new duplicate finding.
+
+Historical evidence:37 old cp07 midbook8 crop files were matched by hash and preserved before replacement. The old I-015278 image was actually inspected and shows underlined la fibre, a different location from the assigned first canceled adjective before Z. The other36 historical images were not reread in this audit. The new source crop and lower-left flow support the corrected location, while the adjective itself remains checked.
+
+
+## resume08_scan_0056
+
+# Open decisions
+
+All 65 newly unresolved targets have enlarged source evidence and explicit checked descriptions in DECISIONS, READING_FLAGS and REMAINING. No source-error attribution follows solely from an unread word. Unknown word counts are kept unknown, including the canceled fragments and boxed margin.
+
+Five inherited unassigned open IDs are preserved exactly: I-004960 at 91/059 line22; I-004964 and I-004965, the two C/B occurrences at 91/068 line7; I-004966 at 91/068 line9; and I-004974 at 91/076 line18. Each has old status open, changed=no and confidence medium. Their exact archived rows, occurrence-specific ledger and documentary events prevent any fresh image/decision credit. Validation allows only these precise inherited occurrences.
+
+I-008061 at 91/064 overlaps the already accepted dash of I-004961. The current native check confirms two level traces and changes no text. OVERLAPPING_TARGETS identifies the shared physical place, and the prior decision remains intact.
+
+At 91/059, I-008054 consists of two separated horizontal traces in an unfinished fragment. Neither a complete formula nor a word count is reconstructed. The canceled H of I-010836 is preserved as the clear prefix, with its crossed continuation unresolved.
+
+At 91/061, annelé versus annulé remains a letter-reading uncertainty even though the ringed-structure context favors the former. At 91/062, the two-word margin remains checked after a limited independent peer comparison; the lower descender overlaps another written run. At 91/066–068, strike layers and very compressed abbreviations leave several old formulas and words unresolved.
+
+At 91/072, the canceled cocycle is not reconstructed from the live diagram. Existing diagram-index flags and I-ADD-0032 remain unchanged; identity-comparison reasoning applies only after the common overlap identification. At 91/074, literal Les is retained in the noetherian aside. Finite maps are closed without noetherian assumptions, but the terse aside does not itself assert necessity and receives no false-theorem attribution. The canceled Roman-numeral count remains uncertain.
+
+At 91/075, the boxed margin is separated into four actual visible groups, without supplying complete words from the old transcription. The canceled numeral overlaps an insertion, so the raised mark cannot be assigned securely. At 91/076, the geometric-fiber argument explains the proof but does not choose the unresolved verbs, abbreviations or canceled component wording. The deleted paragraph and lower margin retain explicit uncertainty after enlarged and rotated inspection.
+
+
+## resume08_scan_0060
+
+# Open decisions and preserved history
+
+All 65 newly indecipherable targets have actual enlarged crops and explicit checked descriptions. They concern covered typed characters, hidden correction layers, punctuation, physically clipped margin signs, pale pencil joins and canceled handwritten endings. Source semantics is not used to reconstruct hidden former letters.
+
+The eleven inherited open records are I-005092, I-005093, I-005096, I-005099 and I-005102 on 32/014; I-005104, I-005108, I-005112, I-005114 and I-005116 on 32/015; I-005119 on 32/037. Their exact prior DECISIONS rows are archived. Earlier changed=yes values remain earlier facts. English counterparts are mapped explicitly; I-005108 had no corresponding English overtype marker in the supplied base and remains unchanged.
+
+I-005093 retains its outer insertion-versus-overwrite question. Its assigned nested child I-010922 now carries an explicit checked lower-layer X/Y description. INHERITED_OPEN_MARKS records exact bilingual strings and the sole authorized child ID. The validator derives the final marker from that exact replacement and rejects other alterations. No new image or decision credit is claimed for the inherited outer ID. Parent separately documented the historical I-005094/I-005095 change-row bridges during CP21; this fragment does not revise their readings or statuses.
+
+The early peer confirmed a separate point in I-015703 but did not settle the preceding abbreviated ending. The parent supported inferred piger from actual native i/g comparison. Pencil I-008175 remains unresolved; the separate I-008180 manque inference has a bounded four-image peer check including tonal derivatives. Parent supported le nouveau on four actual images; early supported Videz on two. Each scope is recorded as limited image comparison rather than page or mathematical review.
+
+I-015734 is a nested candidate placeholder inside I-010950, with a narrower overlapping crop. The two inventory targets do not establish two independent source words. I-015744 on 22/017 has an s-e-p-like abbreviated skeleton but no securely separable initial i-n; insép./sép. remains checked. Parent actually inspected the two named crops at 22:07 UTC and independently retained that uncertainty; this adds only a bounded peer event. I-015745 lacks independently traceable final n-t-e-s strokes. The surviving clear one in I-015743 is retained between checked number fragments.
+
+Existing mathematical flags encountered in context remain documentary background. This batch does not add a new mathematical-error finding or select an abandoned hypothesis by requiring the draft to match the live theorem.
+
+
+## resume08_scan_0062
+
+# Scope and decisions
+
+I-008231 refinement: the first conservative verdict required letter bodies which his actual guide example reduces to point/flat/point. Reopened example08_5 and actual local on-a comparison justify inferred on a. The initial indecipherable state is preserved in REVISION_I008231.json, not silently discarded.
+
+98/014 G/Gamma: preserve the manuscript notation after actual enlarged inspection; flag a likely incomplete rename. The old opening letter is overwritten in place, represented by the inherited deleted-old/new convention; no false claim of two separate spatial letters.
+
+98/014 first/second morphism: the endings differ. Literal first singular is retained and noted despite the general plural sense.
+
+
+## resume08_scan_0064
+
+# Open decisions and preserved history
+
+Eighty-three targets remain indecipherable after actual enlarged inspection. They include pale abbreviated words, covered formula signs, overlaid heading layers and the shared slanted marginal ending. Each has a specific stroke account and bounded alternatives in its decision row.
+
+I-008298 and I-015876 map to one uncertain physical span. The source does not establish an independent extra deleted word after the construct-like run; deletion scope and order remain open. The old serialized pair is replaced once, under I-008298, by a shared checked marker. I-015876 receives no independent second-word claim or duplicate text replacement. The parent actually reviewed four named images at the prior prefix extent; the later full target extension has own actual viewing only.
+
+The native car comparator and the independent two-image peer support inferred cas for I-008300, although a pen-return explanation cannot be completely excluded. The abbreviated surrounding sentence is not repaired from expected grammar, and no false-theorem claim is made. The actual live injective comparison supports the initial b of inferred bijective and the final f of the old inferred injectif.
+
+The earlier K=ker(u) mathematical flag on161-4/004 and accepted I-005170 membership reading remain unchanged. No new mathematical error is asserted from the abandoned saturation formula or its unread equivalence/equality signs.
+
+Page 005 adds nineteen checked uncertainties after enlarged inspection. Dense canceled entries retain only specific surviving loops, descenders or rises; no whole word is supplied from descent theory. The live donc/donnent group remains unresolved after an actual native donc comparison and a bounded two-image peer. A literal dash is retained in the unfinished resp. slot without supplying a missing property. The formal-word ending remains uncertain between an abbreviation and full spelling, also stated in English.
+
+I-005172, I-005173 and I-005174 remain exactly open/no in their historical decisions. Their diagram and S-morphism markers are preserved unchanged, with exact old rows in evidence_history and a precise INHERITED_OPEN_MARKS ledger. These three documentary events give no new ink-check or decision credit. The prior I-001587 notation flag is not counted again.
+
+Page006 retains sixteen checked uncertainties after actual target and native-comparator inspection. The parent comparison leaves categorie/cat-cart unresolved; the early comparison does not certify par/pas or the full abbreviated immersion phrase. Four historical open markers now remain unchanged: I-005172, I-005173, I-005174 and I-005176. Their exact statuses are archived, without new reading credit.
+
+Page007 retains checked epij/epi ending and a retraced old list-number outline. The existing missing-prime and quasi-compact/coherent flags remain unchanged documentary background. The page009 qualifier is resolved as checked wording/layer uncertainty below, without choosing its layer from mathematics.
+
+Post-CP23 page009 resolution: the dense qualifier before ferme is one checked wording/layer span, replacing the former unsupported firm deleted-wrapper serialization. Neither propre nor univ nor their order is recovered. The A1 closed-map example is conditional only and is not an author-error flag. The header hyphen is inferred from a new attachment detail and native quasi-affine comparator; the earlier provisional no-hyphen reading remains archived.
+
+Page010 preserves seven checked uncertainties and adds bounded inferred ait and sss from native comparators. For sss, the independent peer supports only the final s-like continuous curve over a detached dotted i; the first two covered bodies remain qualified in the decision. The prior exponent concern and accepted S_n/implication readings remain unchanged. The f\inS_n tokenization note preserves exact FR/EN and is documentary only.
+
+Page011 retains seventeen checked uncertainties. The old leftward connector has a clear leftward head but unresolved single-versus-double shaft. I-015909 is located on the traces after id; its long continuing strike does not establish a separate whole word. I-015917 includes both outer parenthesis boundaries after a widened final crop. The old lists and headings are not restored from the live quasi-separated statements, and earlier flags on lines57 and61 receive no new source-check credit.
+
+
+## resume08_scan_0069
+
+# Open decisions and preserved history
+
+Twenty-one current targets remain indecipherable after enlarged inspection. Each decision distinguishes its visible strokes, bounded alternatives and the particular unrecovered part. A d-like rise favors a redressement-family word in074, but neither own nor independent peer viewing recovers the entire compressed spelling. On075, the flat marginal word has no independently recovered accent; the canceled words remain checked.
+
+On079, one typed I is inferred from its symmetric lower serif compared with the same-page t. The two other I/l/1 impressions lack discriminating upper serifs and remain unresolved; the intended English pronoun does not establish a literal typewritten character. Prior I-005351 remains open/yes with its exact current marker. On081, the period/insertion-leader boundary remains unresolved, while a lower curved stroke supports an inferred closing parenthesis over a raised apostrophe. Prior I-005362 remains open/yes unchanged.
+
+The080 archive-sheet comment is unassigned metadata and is preserved exactly, without a new foliation reading. Its validator exemption is restricted to that exact unchanged comment line, not all comments or body markers.
+
+On086, native views and a bounded parent peer do not isolate an independent cancellation stroke on the X-like label. The actual entry16 Fraktur-X comparison positively matches its curved body, upper-right loop and short middle bar. The checked marker favors Fraktur X while retaining overwrite/deletion uncertainty; no absence of cancellation is asserted. The two finite-word comparisons remain compressed and do not decide fnt versus fully written finite. Existing mathematical flags remain unchanged background.
+
+On088, the two canceled xi places have separate target evidence and separate reasons. The lower mu argument retains a bar and tail but no secure zero index. The old union sign and old mu/I predecessor remain covered. The marginal rho is inferred from its closed head and long left-curving tail, with the crossed head connection qualified. The following can. abbreviation remains checked; its interpretation is not supplied from the expected spectral-sequence map.
+
+## 29/090 after checkpoint24
+
+Thirteen assigned places were individually checked after release. The native page and full text had been inspected read-only during the freeze and are explicitly outside its frozen prefix. The prior I-000192, I-000193 and I-ADD-0052 argument/qualification flags remain background history, without revision of their status or new proof credit. The new marginal qualifier remains checked. I-011149 replaces an unsupported firm deleted `:=` wrapper by a checked looped-sign and layer marker; both the actual native outline and the parent two-image peer leave its identity and deletion unresolved. The separate equals and accepted numerator are unchanged.
+
+## 29/092
+
+Twelve assigned spans are checked individually. The presumed aussi is two visibly separated groups; neither aussi nor the possible on aura is certified. The last canceled word has a looped ending, leaving loisir/laisse unresolved. Early inspected exactly the two target/context pairs and confirmed these bounded grouping and ending limits. The five canceled spans on physical line27 have separate targets, including the lower main-line and higher far-right on-peut candidates. Prior I-005372 remains open/no with exact r/n marker and old record preserved. Existing I-000194 and I-ADD-0053 reduction/verification flags are background only; no new realization proof or counterexample is claimed.
+
+## 29/094
+
+Nine assigned places were individually checked. Si is inferred from the actual same-page comparator, retaining the joined-body qualification. The small associates-word ending remains unresolved without grammatical normalization. In the second canceled bottom formula, the clearly visible equals is kept literally while both sides remain checked. The final beta-index target meets the source paper edge, preventing a secure upper/lower index choice. Prior I-005375 and I-005376 remain open/no with exact old records and unchanged markers. Existing Picard-lifting, unique-divisibility and boxed-verification flags were read as background only; no new proof, counterexample or recheck credit is claimed for them.
+
+## 29/096
+
+Five assigned places were individually checked. The initial egal skeleton is retained as a bounded partial reading, with the following possessive/article unresolved. The old two-word blank under the inserted box is replaced by a checked overlap description; the native context does not justify a word count or separate old letter for every tall stroke. Earlier I-005377 and I-005379 remain open/no with exact old records and unchanged markers. The existing final-group prime and trivial-extension flags are documentary background only, without new source-error or theorem credit.
+
+## 29/098
+
+Six assigned places were individually checked. The marginal plus gen. and ttes forms are inferred from their short native outlines and visible terminal point or adjacent tall strokes. The transition retains a checked upper-overlap description rather than inventing an older word or correction order. The ramified/ramifies ending remains unresolved after a separate enlarged detail. Earlier zero-degree qualification and pi-two-versus-pi-one source flags remain unchanged background history; no new arithmetic example or proof is claimed.
+
+## 29/100
+
+Fifteen assigned places were individually checked. The canceled index j is inferred from its long lowered left-returning hook, against the short right-footed live i on the same page; its point remains covered. Canceled O.K. is inferred from the lower oval, two separate points and branched second letter, without treating it as proof. Both diagram arguments remain independently checked after hatching, and the inserted henselian-condition wording remains bounded by its crossing strokes and source edge. The Z-prime target was first mislocated on pi-zero, then corrected and actually viewed; no final decision uses that initial wrong crop. The earlier live Z-prime/X-prime slip remains background history.
+
+The optional index peer returned after queue completion: early actually viewed the old index, live i detail and old context, and supported inferred j from the longer left-returning descender. Recorded as a bounded peer event, with no change to reading/status/page and no additional whole-page credit.
+
+
+## resume08_scan_0073
+
+# Open decisions — batch0073
+
+29/191 complete. Eleven targets remain checked after actual closeups; on donne is a bounded inferred canceled reading. The upper-wavy/lower-flat sign in R1 is not securely the guide meme sign. The last soit la fragment has unresolved cancellation extent, so its firm deleted wrapper was removed in favor of a checked layer marker. Prior I-005518 remains open/no without new credit. No mathematical author error is inferred from these uncertain words.
+
+29/192 completed after CP25 release. Five assigned targets remain checked; the article le is retained as a bounded partial inference and the following word ending remains unresolved. Two separate enlarged mathematical label loci preserve the literal product subscript alpha and unprimed covering target X_alpha. The expected pullback base/target from the displayed maps is X/X_prime_alpha, but times_alpha may be indexed-arrow shorthand; no false theorem is asserted. Parent review was algebra/documentary only.
+
+29/193 completed. Slanted margin un has a bounded inference from native/leveled crops and same-page un comparator. Four canceled targets remain checked; lower loops belonging to a later script-R line were not attributed to the old munis candidate. I-005520 remains exactly open/no.
+
+29/195 completed: dans and canceled rev. are bounded inferences using native comparisons; the canceled opening remains checked. The earlier automatiqu-superscript-t decision is retained as background, with no new check.
+
+29/198 completed. Four targets remain checked after actual closeups: the covering abbreviation ending, canceled r(P), the lower canceled sur-P-prime run and on-supp fragment. The eight-image output that was truncated supplied no view credit; each target/detail was separately reopened. I-005522 remains exactly open/no on line 15.
+
+29/204 completed. All nine assigned places remain checked after actual individual crops and rotated margin contexts. Native supposerons supports the opening family of suppose but does not restore all bodies or the target ending. The alleged particulariser may be shorter; a bounded two-image peer also could not recover either full candidate. The earlier final script-R/G.R. I-005531 remains exactly open/no. No author error is inferred from these uncertain words.
+
+29/212 completed. Eight places remain checked. The alleged pi-J and isolated old-N groups have unresolved character/cancellation layers; firm local deleted wrappers were replaced by checked layer descriptions while the independent outer paragraph cancellation remains. The upper sommand and inserted recurrence wording are kept separate from earlier covered runs. A bounded two-image peer supports the pi-J local-layer uncertainty.
+
+29/213 completed. Leading apostrophe-like tick is retained as a literal bounded inference without assigning a role. Circled old numeral remains checked. The alleged deleted ou meets a descending leader, so its independent local deletion and full letters remain checked inside the insertion. Prior I-005535 and I-005536 remain exactly open/no on the edited physical line.
+
+29/215 completed. The written accent/stop support bounded inferred néces.; the positive terminal p-like return supports abbreviated corresp, with no supplied final stop and qualified middle joins. Quotient/epimorphisme and morphe remain checked. The older English uncertainty was incorrectly attached to diagonal; it is now aligned with the same canceled noun as French, with exact paired provenance and no extra source credit. Earlier subscript-s decision remains accepted background.
+
+29/216 completed. Four targets remain checked. The label has a detached point above a doubled V-like arm; the opening word has a looped capital and flattened separate groups. The canceled qualifier visibly has an underline below its left part, but its words and exact lettering scope remain unresolved. The isolated small old group lacks independently separable local cancellation endpoints, so its firm deleted wrapper became a checked layer marker.
+
+I-011333 partial revision: the later separate short group is now bounded inferred cons. including its visible stop; exact remains checked under the visibly bounded first underline. This follows the actual four-image root peer and our already viewed wider context. Prior local records/pages are retained under evidence_history/I-011333_partial_revision; status stays indecipherable and no new own image credit is added.
+
+127/003 completed. Fourteen assigned places remain checked; qu. is a bounded partial reading before the unresolved cpct/cpt ending. The two univ. runs have distinct crops and descriptions. The et and bottom ou places have unresolved local cancellation extent. The earlier open I-005541 outer choice remains, with only assigned inner I-016505 refined and exact child provenance retained. Earlier I-001651 base-S and I-001652 unprimed-Y flags remain accepted documentary background; no duplicate source or author-error claim.
+
+## 127/004 — completed with bounded uncertainty
+
+All 27 target crops and 42 contexts/details were actually inspected. The NB continuation I-008590 remains a physical grouping/attachment problem: wider overlapping native tiles show a lower sequence beside the local-rings note, but do not recover the complete serialized on-voit/On-peut phrase or establish its order. Its existing editorial position is retained with an explicit checked wording/order marker, without inventing a word count or assigning a mathematical claim. Root reviewed only three earlier locator images; the subsequent wider views are our own.
+
+I-008589 retains the positively visible v. without expanding it. I-011338 retains a bounded closing square bracket, matched to a native final bracket; the following equality remains covered by the long cancellation. I-011337, I-016523 and I-016524 replace firm local deletion scope with checked identity/layer descriptions because the crossing cannot be independently separated from the letter or insertion stroke. This does not assert that deletion was absent. All other unresolved old words retain their bounded candidates and actual stroke descriptions; the full canceled lower draft is not treated as an active theorem.
+
+
+## resume08_scan_0077
+
+# Open reading decisions and scoped notes — batch 0077
+
+## 131/017
+
+The extra lower loop in the c/d label cannot be ordered against its open upper cup; only the separate prime is retained. The canceled name has a bounded inferred Seshadri prefix, but its final M-like peaks overlap a descender from the insertion and its stop remains unresolved. The long top line no longer asserts a definite two-word deletion. Accent attachments in Sévéri and irréd remain inferred from actual extra marks, without normalization to conventional spelling.
+
+## 131/023
+
+The first long marginal word remains checked. Both short parenthetical abbreviations retain ouf/aff candidates without expanding them from the affine argument; their enclosure and first-body boundaries remain unresolved. Earlier I-005640 is still open/no, with exact prior decision and unchanged French/English markers recorded separately. No fresh parent-target image credit is claimed.
+
+## 131/027
+
+The indui-like opening is supported by a same-page comparator, but the two terminal strokes do not recover the complete ending. The small R-loc label and the F-like group retain unresolved local layers. The parenthetical old run has real curved group boundaries but no recoverable complete phrase or independent cancellation endpoints; this does not establish that it was not canceled. The lower struck connector remains unread under its distinct bar. Earlier I-000259 and I-ADD-0057 proof-gap flags concerning application of the local injectivity argument to the completed overlap are preserved as background, without a new theorem-error claim or duplicate source-check credit.
+
+## 131/037
+
+The quotation-like sign, initial canceled clause, loc./loc. de and fini si remnants remain checked. The final S in the clause is a bounded native-comparator inference. The des/de hook is real extra ink below the bar, but its attachment does not establish an independent final-s layer. Toute remains inferred from its two-stem skeleton, without using the mathematical conclusion to read the canceled word.
+
+## 101/008 and 101/012
+
+The opening donc/donne remains unresolved. Notons is inferred from its positive N/ot-like/terminal-s skeleton with compressed middle divisions; the prior checked state is retained transparently. On 012, the continuous insertion leader contains no separately recoverable par, so the duplicate word marker is removed. The overwritten small le candidate and the étant/est middle remain checked. No mathematical statement is corrected from these targeted word checks.
+
+## 101/016
+
+All five places remain checked: s/punctuation versus a dotted-letter group, classifier/clarifier, an old hatched H-like group, a low trace beneath the upper insertion, and a canceled word with a real descending initial. The latter is not reconstructed by repeating the live sur. The existing editorial-heading disposition is unchanged and supplies no new physical target. The displayed Ext line remains a question in the manuscript; no author-error attribution is made from it here.
+
+## 101/018 and 101/020
+
+The abbreviation Coh./Ch., cup-produit plural, and older numeral layer overlapping7 remain checked. On020 the opening Soit-M candidate is one crossed overlap with unresolved word count and hypothesis scope. Local inner deletion wrappers are replaced by checked layer descriptions only where no independent cancellation can be established; the inherited outer canceled paragraphs remain. The last condition has one shared unresolved ending, with no claim of two separate words or independent second image.
+
+X-0077-101-020-EXT-CONDITION records a literal transcription confirmation and a conditional mathematical concern. If q is dim(M) or depth(M) and M is merely finite, the Koszul example over k[[x,y]] with M=k contradicts the nonzero-premise implication. It does not apply to q=dim(A), maximal-Cohen–Macaulay or flat restrictions. The crossed opening and revised-draft scope are explicit, and no equality-sign repair or replacement theorem is asserted. Root's contribution was algebra only; its separate final-clause peer covered exactly two local images.
+
+## 101/025, 101/026 and 101/033
+
+The025 right-edge ending cannot be completed beyond the photographed leaf. Its three isolated older groups retain unresolved word/graphic and layer distinctions. On026 the pale old Omega-family candidate is under the live first A; its index and correction order remain open. The old verification run has a continuous baseline and positive loop/point/descender features, but no secure three-word segmentation or independent cancellation extent.
+
+On033 the denominator after A/ remains q/N/m; expected residue-field mathematics is not used to select it. The co-prefix of the old cocyclic candidate is probable from a live native comparator, while the rest stays checked. The old heading, imperative/leader overlap, short en/on and canceled parenthetical remain unresolved. The final equidim abbreviation is inferred from its actual short extent and skeleton rather than expanded to equidimensionnel; its i/m joins and absence of an independently recovered stop remain explicit.
+
+
+## resume08_scan_0082
+
+# Open reading decisions and scoped notes — batch 0082
+
+On33/028, si is inferred from a native comparator with compressed body and displaced point qualified. The old Z-family glyph, universal-qualifier candidate, short su ending, old ce-like run and le-compa span remain checked. Their actual strokes are described without supplying complete familiar words or a correction order. The capital C is read literally in the canceled phrase; no bibliographic identity is inferred.
+
+On33/032, the flattened a/ou in pour/par remains unresolved despite a native par comparator. The old hom body stays checked under its visible crossing bar. The accepted upper hom insertion and the earlier orientation-sheaf/relative-dimension note are unchanged. No new author-error claim is made from these targeted words.
+
+Next pending page is 33/034. Its native page and base text/TODO have now been inspected for preparation only; no target reading, closeup or full-page comparison credit is claimed. PENDING_034.json records the exact boundary.
+
+On 33/034 the positive Ext stem is retained with a checked ending/boundary; the old doubled-stem symbol, extension candidate and two-group la-classe candidate remain checked after enlargement. Their cancellation scope is preserved. The next pending page is 33/048; no source/target credit is claimed for it yet.
+
+
+## resume27_recovery
+
+# Recovery of later completed work
+
+The audited535 assembled and16 unintegrated prior decisions were imported from actual surviving files. Earlier rows and their scan-check attribution are unchanged. This fragment adds only transparent recovery events; it creates no reading decision. Supporting audit tables are in work/continuation27/post_cp26_audit.
+
+
+## resume27_scan_0003
+
+# Editorial decisions — continuation batch 0003
+
+The TODO locator text was available before target examination; no blind-reading claim is made. Stroke descriptions were made from the actual displayed crops before choosing a disposition. On33/104 the initial word has an unresolved retraced body/descender, so neither the expected grammar nor an invented overwrite order determines it. The lower verbal target is kept separate from the preceding cancelled K-minus. Both checked markers are decisions after viewing close-ups, not unresolved work assignments.
+
+The initial wider crop named I-009116.jpg was renamed33-104-cancelled-k-and-verb.jpg before any decision was committed. Its bytes and coordinate row were retained. A tighter independently displayed crop now carries the canonical ID, with its own coordinate row. No decision or prior published evidence was overwritten.
+
+
+## resume27_scan_0004
+
+# Local reading decisions
+
+58/032 has seven assigned places. Every target and the relevant wider source context was viewed; all seven have individual saved closeups and source-coordinate records. Six remain indecipherable after the closeups, each with its own local obstruction. The du/des alternative remains open: des is favored by the same-page comparator, but the shorter target bend does not exclude a returned u. English explicitly retains plural/singular alternatives. The provisional read row was withdrawn before central integration and preserved in evidence_history/58_032_before_peer. The slanted note was cropped, rotated -28degrees, and independently enlarged without shrinking. Its final e/r allocation remains checked.
+
+Two extra direct transcription errors were corrected after individual4x/5x crops: the colon following Application and the two upright strokes of RomanII. The following label2 is retained as written; enumeration consistency was not used to invent a reading. There is no authorial mathematical-error claim on this outline page.

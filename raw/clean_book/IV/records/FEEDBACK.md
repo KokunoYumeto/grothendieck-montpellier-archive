@@ -33,3 +33,31 @@ The first English reading volume's complete 166-page planned review identified t
 Very small annotation backgrounds require evidence at the glyph and vertex scale. For example, one 86/007 candidate used 0.125 pt padding to preserve nearby dots. Exact glyph boxes, original vector paths and dot neighborhoods provide stronger, more specific invariants than a broad claim that a picture is unchanged. Nested TikZ options also exposed a heuristic source-walker context-tag difference for four uncertainty records on 73/019. The report records that metadata difference explicitly while checking exact payloads, projected mark inventories and actual PDF links; it does not alter the parser to hide it.
 
 Final transport should be tested against the actual extracted ZIP, including resolution of archived review images and immutable observation snapshots. The release verifier now follows exact-image reuse evidence back to the original actual inspection and rejects missing extracted files even when their live-workspace originals still exist. This tests the portability of the evidence, not just the success of the working directory. A durable upload failure also demonstrated the need for exact-byte transport pieces with individual and ordered-rejoin hashes while retaining the one unchanged cumulative ZIP.
+
+
+## CLEAN_BOOK_IV Part R — complete local label inventories, batch013
+
+The final local review inspected the full node inventories of 69/080, 69/081 and 86/009, including nested and outer cancellation rules, marginal arrays and unlabelled diagrams. The paired source inverses, glyph/path/link maps and actual enlarged views are retained together. A root concern about two adjacent parentheses was resolved by an actual larger view and a bound pixel-distance check; its original source positions are retained.
+
+The font metric-box check and embedded-ink check have separate outcomes in the evidence. Fourteen unchanged baseline/candidate metric-box cases remain failed, while all 120 recorded actual-ink containment checks pass with explicit embedded-font transforms. The source parsers' context differences are mapped to their unchanged balanced payloads. No cheat-sheet picture or manuscript scan was opened during these typesetting checks.
+
+
+## CLEAN_BOOK_IV reconstruction016 — Preservation and finite evidence
+
+The completed repair packages now reach Drive immediately, each with a provider metadata check, an actual raw download, and every ZIP member checked by size, SHA256 and CRC. Timed cumulative checkpoints retain the complete available deliverable tree and the records needed to resume it. The lost09 binary required fresh computations and actual image observations wherever its earlier checks had no surviving evidence. Exact source preimages, selected afterbytes, reversible hunks and the available prior observations made the reconstruction reproducible.
+
+On69/012, a first inset/roof candidate was rejected after enlarged views exposed a remaining contact. The final candidate retains the source scope, coordinate, literal labels and cancellation paths while recording the five finite label translations. Repeated identical w payloads also required explicit source spans and multiplicities for the inverse proof. The final package retains the rejected candidate, stopped substring-based inverse check, revised span-bound computation, all actual views, and the final exact source inverse. Other packages retain changed endpoint composites, extractor metadata differences, font-outline transforms and any failed earlier measurements with their exact domains. The records permit checking each claimed correspondence directly. No cheat-sheet entry or manuscript image was opened during these typesetting checks.
+
+
+## CLEAN-IV-RECON017 — Complete-book review and durable repair evidence
+
+The52 fresh required-page observations in the complete French reading book exposed four label/path contacts. Each affected French and English source pair now has a closed local four-mode proof and actual review, with the selected source bytes applied only after the combined independent audit passed. The full-book rebuild checks those same sources in their publication context.
+
+All four completed repair archives and the rejected complete-book review archive were saved on Drive immediately and actually downloaded back. The octahedron evidence retains both the rejected trial and the selected trial, including the original triangle clipping and raw endpoint exception. Source collector metadata, glyph/underline transformations and receipt-schema correspondences remain explicitly mapped in their individual proofs. Timed cumulative checkpoints preserve the continuing record.
+
+
+## CLEAN-IV-RECON018 — Complete-book review and durable repair evidence
+
+The69 fresh required-page observations in the complete French full017 book exposed four label/path or cancellation contacts. Each affected French and English source pair has a closed local four-mode proof and actual review. The selected bytes were applied after the combined independent audit passed. Their current publication context is checked in the following complete-book builds.
+
+All four completed repair archives and the rejected full017 complete-book review archive were saved on Drive and actually downloaded back with all member SHA256/CRC checks. The85/062 packet retains the earlier ellipse-only closure, the later eight-spill correction, and its original EN-full storage stop plus unchanged-source retry. The85/065 packet retains its original missed-spill finding and correction. The83/209 rejected first trial and the69/087 full-only translation map remain explicit. Timed cumulative checkpoints preserve the continuing record.

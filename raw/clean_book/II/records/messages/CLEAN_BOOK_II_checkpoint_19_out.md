@@ -1,0 +1,13 @@
+# CLEAN BOOK II checkpoint 19
+
+Checkpoint 18 accepted the incoming receipt at 07:15:01 UTC and acquired the canonical writer lock at 07:15:01.067878 UTC with II-006044 last. The executor then went offline; its temporary filesystems were empty when service resumed at 07:45 UTC. The durable checkpoint 17 and the disk-backed edition preserve the signed history and accepted decisions. No complete, verified checkpoint 18 ZIP was recovered. Its timing and the subsequent working-file audit are recorded in out/evidence/recovery_after_6044.
+
+The ordered decision ledger reaches II-006106, with 543 numbered decisions since checkpoint 17. The French and English ledgers gained 420 and 428 rows. There are 43 new reading flags, 4 incidental entries and 2007 check events. Both supplied checkers were run. Readers: complete. Clean book: not complete: 15589 failures.
+
+The 481 post-checkpoint-17 places ending at II-006044 have 1036 original source-evidence bodies verified against the historical transaction SHA-256 values, out of 1,443. 324 places retain all three exact bodies. 300 paths have a different current body and 107 of the recorded original bodies were unavailable at this cut. The inventory separates byte-identical recovery, independently reexamined substitutes and missing proofs. Next numbered place: II-006107; 15,071 numbered places and 503 first-only leaves remain.
+
+The annex CHECKED_SINCE_17.tsv includes every retained decision and flag, with its attribution and mathematical grounds. An audit found a missing LaTeX command delimiter in both language pages at II-005942 and II-006067: the merged command rightharpoonupG impeded compilation. The source editions and recorded corrections give the disposition. On 10/191 the general rational torus character expansion needs negative powers, as λ⁻¹ illustrates. On 13/25 even a flat connection can have a coefficient subspace which is not closed under Lie brackets. For d+(E+tF)dt over Q(t), the Q-linear coefficient plane of the two elementary nilpotents does not contain [E,F]. Paris Musées inventory 2023.3.271 supplies the paper-industry comparator for EXTRA STRONG / Maunoury 1808 on cote 13, scans 29, 30, 32 and 38.
+
+Checkpoint 19 is cumulative against the signed checkpoint 17 and the original manuscript bundle. The four reader PDFs remain directly readable, with 4,648 physical pages. Public and secondary close-ups after II-005563 with a surviving body are direct members. Earlier represented images and PDFs can be restored at their exact checksums using the included restore program.
+
+The timed incoming-folder result is in telegram-boundary-19.json.

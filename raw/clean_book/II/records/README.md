@@ -101,3 +101,159 @@ The two English cote-137 standard tests were rerun after translation correction.
 The updated French reading PDF has 1,103 physical pages and contains all 2,193 source scans. It retained 13,011 verified viewer links. The independent regeneration exactly matched the 6,853,872-byte master, SHA-256 c68b691c9c5ab0352c37faf05b9eff04f1416095f3285f0563c58f55c14cfbfc. Its detailed coverage, page-fill, glyph, geometry, visual observations and PDF hash are in `evidence/II_FR_lecture/ACCEPTANCE.json`. The full French proof and both English forms have their own production states in the continuation directories.
 
 The first French full acceptance records 1,208 physical pages, 21,733 checked viewer links, no overflows above 2 pt and fourteen pages below the 60% fill threshold. English typesetting has since revealed additional places where text and lines touched in more than one form. The source-specific repairs and their successor proofs are documented by edition. Four notebook-level entries cite three physical leaves outside the Book II selection. Their citations and original-image hashes are in `evidence/context_scans/`.
+
+## December 5 manuscript revision, through II-000444
+
+Part R passed the supplied readers checker. Each of its four forms contains all 2,193 manuscript leaves. The four PDFs together cover 4,648 physical pages. The later manuscript readings belong to Parts A and C. The Part R books preserve the point at which manuscript revision began. The final four corrected books belong to Part D.
+
+The tables currently contain 444 consecutively numbered manuscript decisions, 159 incidental findings, 78 French amendment rows, 718 English revision rows including inherited changes, and 674 check events. No first-only leaf has yet received a Part B full-reading credit. Per-place physical observations, crop coordinates, comparisons, source checks and transaction receipts are filed under `evidence/`. The outgoing telegram gives the individual decisions up to its checkpoint boundary. Incoming telegram 001 was read and incorporated.
+
+The original SA09 research bundle and the separate SA15 study and SA15_Cristaux transcription archives supplied textual witnesses for the cotangent-complex and crystals entries. Individual source receipts identify their members and checksums. Where an exact historical report was unavailable, the ledger distinguishes attribution from the mathematical test the present edition performed.
+
+## Checkpoint 12 of the December 6 continuation
+
+The accepted sequence reaches II-002819. The original checkpoint 11 ends at II-001578. Its 902 successor records through II-002480 were authenticated against the earlier run’s evidence. This continuation has made 339 further scan assessments. The next listed place is II-002820. Of 21,177 numbered TODO entries, 18,358 still await a decision. The 13 additional READERS flags have 0 recorded RF decisions. Part B has 0 full-reading rows for 503 first-only leaves.
+
+The current ledger contains 983 French amendment rows and 1,589 English change rows. The fresh assessments account for 10 French amendments across 10 numbered decisions. Their English changes and 3 English-only adjustments account for 13 English amendments altogether. The separate Part R English verification covers all 104 entries in ENGLISH_TODO.tsv.
+
+| Reader | PDF pages | Manuscript leaves | Largest box overflow | Missing glyphs |
+|---|---:|---:|---:|---:|
+| II_FR_lecture | 1,107 | 2,193 | 0.35095 pt | 0 |
+| II_FR_complet | 1,209 | 2,193 | 0.33832 pt | 0 |
+| II_EN_reading | 1,112 | 2,193 | 1.52962 pt | 0 |
+| II_EN_full | 1,220 | 2,193 | 1.52962 pt | 0 |
+
+The four files in `books/` are the hash-verified Part R readers. Their PDF and master fingerprints are in `../r_verified/PART_R.json`. The later French and English readings are in `pages/fr/` and `pages/en/`. The Part D build from those corrected pages remains pending. The supplied readers checker reports “complete”. The clean-book checker reports “not complete: 18864 failures”. Both verbatim logs are in `evidence/continuation_20261206/`.
+
+`evidence/continuation_20261206/CHECKED_SINCE_11.tsv` gives every subsequent numbered disposition and incidental finding, its provenance, literal reading, ink observation, mathematical test, proposed correction and the evidence supporting it. It also records the French and English changes and check events for each ID. The top-level `READ_CHECKPOINT.md` gives the single-archive restoration command.
+
+## Checkpoint 13 of the December 6 continuation
+
+Since II-002819, the readers have recorded 551 numbered decisions through II-003370. The new records contain 258 French amendment rows and 261 English amendments, including 3 English-only adjustments. The reading-flags ledger gained 290 rows and the check-events ledger gained 552 rows.
+
+The four Part R PDFs each cover 2,193 original leaves and together contain 4,648 physical pages. Their hashes still match the Part R freeze. The corrected French and English pages are stored separately under `out/pages/`. The supplied readers checker reports “complete”. The clean-book checker reports “not complete: 18315 failures”.
+
+The annex `out/evidence/continuation_20261206/CHECKED_SINCE_12.tsv` identifies every new disposition, original claim and error by ID, together with the ink actually observed, the proposed correction or qualification, its mathematical test, attribution, bilingual changes and check events. Rows for separately recorded statements retain their original IDs. The previous annex through II-002819 is `CHECKED_SINCE_11.tsv`. Earlier versions of the small number of working documents updated since the last checkpoint have their own retrieval paths under `work/checkpoint_versions/12/`. All current-session decision close-ups and their secondary details have ordinary ZIP member paths. Some pre-session manuscript details use source rectangles and exact JPEG encodings, independently verified against their original SHA-256.
+
+The next numbered place is II-003371. Of the 21,177 listed places, 17,807 remain. The additional READERS flags have 0 of 13 decisions, and 503 first-only leaves still await an entry in FULL_READ.tsv. The final English concordance and the Part D rebuild remain pending.
+
+## Checkpoint 14 of the December 6 continuation
+
+Since II-003370, 449 numbered places have been accepted through II-003819, together with 13 additional reader-flag dispositions. The French ledger gained 380 rows and the English ledger 385, including 5 English-only adjustments. There are 69 new flags, 470 check events and 6 incidental findings.
+
+The four verified Part R PDFs still cover 2,193 original leaves each and 4,648 physical pages in total. Their SHA-256 values match PART_R.json. The amended language files are under `out/pages/`. The readers checker reports “complete”. The clean-book checker reports “not complete: 17868 failures”.
+
+The annex `out/evidence/continuation_20261206/CHECKED_SINCE_13.tsv` gives each new place, prior claim, ink observation, decision, confidence, mathematical test, bilingual amendments, likely correction, attribution and check event. Additional ledger flags have their own rows when their wording was recorded separately.
+
+Current public and secondary close-ups after II-002947 have ordinary ZIP paths. Earlier images use literal members, exact duplicates or byte-verified source-crop recipes. Run the instructions in READ_CHECKPOINT.md to produce all of the ordinary historical filenames from this archive and the original inputs. The earlier checkpoint ZIPs and the relocated local image folder are unnecessary for recovery.
+
+The next numbered place is II-003820. There are 17,358 listed places remaining, 0 additional READERS flags without a decision and 503 first-only leaves still awaiting full reading. The final English concordance and Part D rebuild remain open.
+
+## Checkpoint 15 of the December 6 continuation
+
+Since checkpoint 14, 650 tier-4 places have reached the ordered ledger, through II-004469. The new French ledger contains 554 amendment rows and the English ledger 552, including 1 English-only adjustments. Readers added 25 flags, 657 check events and 7 incidental findings. All 13 additional flag decisions preceded II-003820.
+
+The four verified Part R PDFs each cover 2,193 original leaves and have 4,648 physical pages in total. Their byte streams match PART_R.json. The newly edited French and English pages are under out/pages. Supplied checkers report “complete” and “not complete: 17220 failures”.
+
+The per-place annex out/evidence/continuation_20261206/CHECKED_SINCE_14.tsv records all 663 disposition, flag, incidental and additional check entries. It gives the exact retained reading, the old assertion, the observed ink, status and confidence, amendment in each language, any likely correction, and the reason for assigning the difficulty to the source or the transcription.
+
+The four active PDFs and the latest public and secondary close-ups after II-003370 have ordinary ZIP entries. Earlier views may share bytes or use lossless, checksum-verified reconstruction from a supplied scan. Running READ_CHECKPOINT.md restores the complete file tree, including earlier outgoing telegrams and cases, from this cumulative ZIP and the original volumes. The six active evidence roots were verified by relative path, size and SHA-256 during local storage relocation (28,315 files, 385,762,322 bytes). The archive restores ordinary directories and files at the public paths. The file-level proof is in out/evidence/storage_relocations.
+
+The next listed place is II-004470. There are 16,708 listed places remaining and 503 first-only leaves awaiting full reading. The English concordance and final synchronized Part D rebuild remain open.
+
+## Checkpoint 16 of the December 6 continuation
+
+Since checkpoint 15, 575 tier-4 places have reached the ordered ledger, through II-005044. The new French ledger contains 436 amendment rows and the English ledger 444, including 8 English-only adjustments. Readers added 33 flags, 580 check events and 5 incidental findings. All 13 additional flag decisions preceded II-003820.
+
+The four verified Part R PDFs each cover 2,193 original leaves and have 4,648 physical pages in total. Their byte streams match PART_R.json. The newly edited French and English pages are under out/pages. Supplied checkers report “complete” and “not complete: 16649 failures”.
+
+The per-place annex out/evidence/continuation_20261206/CHECKED_SINCE_15.tsv records all 585 disposition, flag, incidental and additional check entries. It gives the exact retained reading, the old assertion, the observed ink, status and confidence, amendment in each language, any likely correction, and the reason for assigning the difficulty to the source or the transcription.
+
+The four active PDFs and the latest public and secondary close-ups after II-003819 have ordinary ZIP entries. Earlier views may share bytes or use lossless, checksum-verified reconstruction from a supplied scan. Running READ_CHECKPOINT.md restores the complete file tree, including earlier outgoing telegrams and cases, from this cumulative ZIP and the original volumes. The six active evidence roots were verified by relative path, size and SHA-256 during local storage relocation (28,315 files, 385,762,322 bytes). The archive restores ordinary directories and files at the public paths. The file-level proof is in out/evidence/storage_relocations.
+
+The next listed place is II-005045. There are 16,133 listed places remaining and 503 first-only leaves awaiting full reading. The English concordance and final synchronized Part D rebuild remain open.
+
+## Checkpoint 17 of the December 6 continuation
+
+Since checkpoint 16, 519 tier-4 places have reached the ordered ledger, through II-005563. The new French ledger contains 438 amendment rows and the English ledger 440, including 2 English-only adjustments. Readers added 33 flags, 1,891 check events and 5 incidental findings. All 13 additional flag decisions preceded II-003820.
+
+The four verified Part R PDFs each cover 2,193 original leaves and have 4,648 physical pages in total. Their byte streams match PART_R.json. The newly edited French and English pages are under out/pages. Supplied checkers report “complete” and “not complete: 16131 failures”.
+
+The per-place annex out/evidence/continuation_20261206/CHECKED_SINCE_16.tsv records all 1,895 disposition, flag, incidental and additional check entries. It gives the exact retained reading, the old assertion, the observed ink, status and confidence, amendment in each language, any likely correction, and the reason for assigning the difficulty to the source or the transcription.
+
+The four active PDFs and the latest public and secondary close-ups after II-004469 have ordinary ZIP entries. Earlier views may share bytes or use lossless, checksum-verified reconstruction from a supplied scan. Running READ_CHECKPOINT.md restores the complete file tree, including earlier outgoing telegrams and cases, from this cumulative ZIP and the original volumes. The six active evidence roots were verified by relative path, size and SHA-256 during local storage relocation (28,315 files, 385,762,322 bytes). The archive restores ordinary directories and files at the public paths. The file-level proof is in out/evidence/storage_relocations.
+
+The next listed place is II-005564. There are 15,614 listed places remaining and 503 first-only leaves awaiting full reading. The English concordance and final synchronized Part D rebuild remain open.
+
+## Checkpoint 18 of the December 6 continuation
+
+Since checkpoint 17, 231 tier-4 places have reached the ordered ledger, through II-005794. The new French ledger contains 192 amendment rows and the English ledger 194, including 2 English-only adjustments. Readers added 18 flags, 756 check events and 3 incidental findings. All 13 additional flag decisions preceded II-003820.
+
+The four verified Part R PDFs each cover 2,193 original leaves and have 4,648 physical pages in total. Their byte streams match PART_R.json. The newly edited French and English pages are under out/pages. Supplied checkers report “complete” and “not complete: 15901 failures”.
+
+The per-place annex out/evidence/continuation_20261206/CHECKED_SINCE_17.tsv records all 759 disposition, flag, incidental and additional check entries. It gives the exact retained reading, the old assertion, the observed ink, status and confidence, amendment in each language, any likely correction, and the reason for assigning the difficulty to the source or the transcription.
+
+The four active PDFs and the latest public and secondary close-ups after II-005450 have ordinary ZIP entries. Earlier views may share bytes or use lossless, checksum-verified reconstruction from a supplied scan. Running READ_CHECKPOINT.md restores the complete file tree, including earlier outgoing telegrams and cases, from this cumulative ZIP and the original volumes. The six active evidence roots were verified by relative path, size and SHA-256 during local storage relocation (28,315 files, 385,762,322 bytes). The archive restores ordinary directories and files at the public paths. The file-level proof is in out/evidence/storage_relocations.
+
+The next listed place is II-005795. There are 15,383 listed places remaining and 503 first-only leaves awaiting full reading. The English concordance and final synchronized Part D rebuild remain open.
+
+## Checkpoint 19 of the December 6 continuation
+
+Checkpoint 18 accepted the incoming receipt at 07:15:01 UTC and acquired the canonical writer lock at 07:15:01.067878 UTC with II-006044 last. The executor then went offline; its temporary filesystems were empty when service resumed at 07:45 UTC. The durable checkpoint 17 and the disk-backed edition preserve the signed history and accepted decisions. No complete, verified checkpoint 18 ZIP was recovered. Its timing and the subsequent working-file audit are recorded in out/evidence/recovery_after_6044.
+
+The ordered decision ledger reaches II-006106, with 543 numbered decisions since checkpoint 17. The French and English ledgers gained 420 and 428 rows. There are 43 new reading flags, 4 incidental entries and 2007 check events. Both supplied checkers were run. Readers: complete. Clean book: not complete: 15589 failures.
+
+The 481 post-checkpoint-17 places ending at II-006044 have 1036 original source-evidence bodies verified against the historical transaction SHA-256 values, out of 1,443. 324 places retain all three exact bodies. 300 paths have a different current body and 107 of the recorded original bodies were unavailable at this cut. The inventory separates byte-identical recovery, independently reexamined substitutes and missing proofs. Next numbered place: II-006107; 15,071 numbered places and 503 first-only leaves remain.
+
+Checkpoint 19 is cumulative against the signed checkpoint 17 and the original manuscript bundle. The four reader PDFs remain directly readable, with 4,648 physical pages. Public and secondary close-ups after II-005563 with a surviving body are direct members. Earlier represented images and PDFs can be restored at their exact checksums using the included restore program.
+
+## Checkpoint 20 of the December 6 continuation
+
+The ordered numbered register now reaches II-006419, with all 13 original reader-flag decisions retained. This interval adds 313 numbered decisions, 213 French and 214 English changes, 22 reading flags, 2 incidental findings and 1035 checks. 103 new numbered readings remain open. There are 14,758 numbered places and 503 first-only leaves remaining. The next numbered place is II-006420.
+
+The current scan-evidence audit for the 481 numbered places II-005564 to II-006044 found 1,037 of 1,443 active bodies byte-identical to their historical transaction digests, 406 active replacements and 0 absent bodies. 325 places have all three original streams. Each changed or absent path and both digest fields appear in out/evidence/recovery_after_6044/checkpoint-20-optical-audit.tsv. Newly photographed and enlarged details have their actual reinspection date, source box and output digest.
+
+The four directly readable PDFs have 4648 physical pages in total. II_FR_lecture 1107 pp., II_FR_complet 1209 pp., II_EN_reading 1112 pp., II_EN_full 1220 pp..
+
+Each eligible prior crop is represented by a verified recipe only after reproducing its original JPEG digest. New public and secondary decision crops after II-006106 have ordinary archive paths. The checksum-indexed restoration program recreates the cumulative edition from this archive and the original source files.
+
+## Checkpoint 22 of the December 6 continuation
+
+The serial register reaches II-006819 with all 13 earlier reader flags retained. Since checkpoint 20 the team examined 400 more numbered cases, recorded 312 French and 314 English changes and added 28 reading flags, 9 incidental findings and 1136 check events. 186 newly decided places retain alternative readings. II-006820 is next. 14,358 numbered places and 503 first-only leaves remain.
+
+The preceding native cut occurred at 08:45:00.975770 UTC on 6 December 2026 at II-006419. Its complete authenticated logical inventory comprises 150,243 paths and 78,909 unique objects. The six live evidence roots were recovered using its immutable tables and the verified checkpoint 19. All 49,377 restored paths passed SHA-256 verification. The recovered ZIP is byte-identical to the 524,412,933-byte native transport, SHA-256 fe89257b4744bb479356bac70e5c31ebe6596b5e10c334eae7d6afc798eff74f. Independent cold regeneration verified every logical file and every unique object, the 3,171 PDF raster pages, and all four final PDFs.
+
+At 09:30:00 UTC the native checkpoint 21 probe received a gateway error. The independent incoming-folder query completed at 09:30:03.402 UTC and found only the previously read message 001. The last confirmed numbered decision prior to that interruption was II-006469. The recovered incoming receipt is preserved in telegram-boundary-21.json.
+
+The four PDFs span 4648 physical pages. II_FR_lecture 1107 pp., II_FR_complet 1209 pp., II_EN_reading 1112 pp., II_EN_full 1220 pp.. complete not complete: 14879 failures.
+
+Ordinary archive entries retain the four books and the new public and secondary decision crops after II-006419. Earlier byte streams can be reconstructed using this archive and the original source files. Each emitted byte stream has a recorded SHA-256 digest.
+
+## Checkpoint 23 of the December 6 continuation
+
+The serial register reaches II-007219 with 13 earlier reader flags. The team examined 400 numbered cases since checkpoint 22, made 319 French and 319 English changes, and recorded 34 reading flags, 15 incidental findings and 417 check events. 175 new decisions retain alternative readings. II-007220 is next. 13,958 numbered places and 503 first-only leaves remain.
+
+Four reader PDFs contain 4648 physical pages. II_FR_lecture 1107 pp., II_FR_complet 1209 pp., II_EN_reading 1112 pp., II_EN_full 1220 pp.. Reader checker: complete. Clean-book checker: not complete: 14479 failures.
+
+The four PDFs and new public and companion close-ups after II-006819 are ordinary ZIP entries. Earlier crops and ledger versions encoded as recipes are reconstructed with their exact recorded SHA-256 values. Many earlier objects are also directly accessible as ordinary members. Earlier per-decision administrative transaction receipts are held in small internal blocks, with a digest and exact address for every individually restored receipt. The two large plain-text inventory tables use bzip2 ZIP compression. The originals together with this single ZIP suffice for restoration.
+
+## Checkpoint 24 of the December 6 continuation
+
+The serial register reaches II-007319 with 13 earlier reader flags. The team examined 500 numbered cases since checkpoint 22, made 384 French and 384 English changes, and recorded 38 reading flags, 15 incidental findings and 691 check events. 227 new decisions retain alternative readings. II-007320 is next. 13,858 numbered places and 503 first-only leaves remain.
+
+Four reader PDFs contain 4648 physical pages. II_FR_lecture 1107 pp., II_FR_complet 1209 pp., II_EN_reading 1112 pp., II_EN_full 1220 pp.. Reader checker: complete. Clean-book checker: not complete: 14380 failures.
+
+The four PDFs and new public and companion close-ups after II-006819 are ordinary ZIP entries. Earlier crops and ledger versions encoded as recipes are reconstructed with their exact recorded SHA-256 values. Many earlier objects are also directly accessible as ordinary members. Earlier per-decision administrative transaction receipts are held in small internal blocks, with a digest and exact address for every individually restored receipt. The two large plain-text inventory tables use bzip2 ZIP compression. The originals together with this single ZIP suffice for restoration.
+
+## Checkpoint 25 of the December 6 continuation
+
+The serial register reaches II-007619 with 13 earlier reader flags. The team examined 300 numbered cases since checkpoint 24, made 217 French and 217 English changes, and recorded 12 reading flags, 11 incidental findings and 1078 check events. 145 new decisions retain alternative readings. II-007620 is next. 13,558 numbered places and 503 first-only leaves remain.
+
+Four reader PDFs contain 4648 physical pages. II_FR_lecture 1107 pp., II_FR_complet 1209 pp., II_EN_reading 1112 pp., II_EN_full 1220 pp.. Reader checker: complete. Clean-book checker: not complete: 14083 failures.
+
+The four PDFs and new public and companion close-ups after II-007319 are ordinary ZIP entries. Earlier crops and ledger versions encoded as recipes are reconstructed with their exact recorded SHA-256 values. Many earlier objects are also directly accessible as ordinary members. Earlier per-decision administrative transaction receipts, crop and ink metadata, and historical proof tables are held in small internal blocks, with a digest and exact address for every individually restored receipt. 482 historical PNG inspection sheets have lossless WebP pixel payloads and individually verified recipes for the original PNG streams. This saved 9,872,368 bytes. Current public JPGs preserve their requested encoding. The two large plain-text inventory tables use bzip2 ZIP compression. The originals together with this single ZIP suffice for restoration.
+
+
+## Checkpoint 30 recovery
+
+Checkpoint 30 restores the authenticated checkpoint 25 base plus the recovery evidence present at 2026-12-06T16:15:01.760019+00:00. Its official ledger ends at II-007619. See CLEAN_BOOK_II_checkpoint_30_out.md and CHECKED_SINCE_25_AT_30.tsv under evidence/continuation_20261206.
