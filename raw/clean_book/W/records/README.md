@@ -1,21 +1,68 @@
-# CLEAN_BOOK_W — work in progress
+# CLEAN_BOOK_W — completed edition
 
-Checkpoint 19, prepared 2026-12-06T04:19:38.386060+00:00. This is a scheduled preservation point. The requested book review remains active; completion has not been asserted.
+The four books are built from the checked French corpus and its line-aligned English. The supplied, unchanged checker printed `complete`; its saved output is [work/continuation_cp20/integrity/FINAL_CHECKER.stdout.txt](work/continuation_cp20/integrity/FINAL_CHECKER.stdout.txt). The final reports were prepared at 2026-12-06T21:11:25.409176+00:00. Final archive acceptance, file hashes and the exact payload are recorded in `work/FINAL_ACCEPTANCE.json` and `FINAL_PAYLOAD_INVENTORY.json`. Under telegrams 005–006, the complete payload is delivered in a few independent ZIP volumes, beginning with `CLEAN_BOOK_W_FINAL.zip` and followed by numbered evidence volumes. Extract every volume into the same directory: each member belongs to exactly one volume, and their union reconstructs the complete recorded payload. The per-volume seal and publication receipts accompany the saved volumes, outside the payload, to avoid recursive archive hashes.
 
-## Recorded work
+## The four books
 
-5343 of 5,343 checklist decisions are recorded. Decisions by tier: {'1': 226, '2': 446, '3': 981, '4': 1398, '5': 2292}. There are 1963 French endpoint change records and 1963 aligned English endpoint change records, 596 extra records, 871 full-page reading records, 1400 reading flags, and 7130 check events. All 2,639 chronological paired transitions are retained with their exact replay and endpoint mappings under work/final_change_export_20261206. Of the 628 required first-only pages, 628 distinct pages have full reread records. Every page remains in pages/fr and pages/en as the task requires. Copying a page into this working corpus establishes no review.
+| Edition | PDF | Physical pages | Assigned pages reviewed |
+| --- | --- | --- | --- |
+| French reading | [books/W_FR_lecture.pdf](books/W_FR_lecture.pdf) | 582 | 164 |
+| French full | [books/W_FR_complet.pdf](books/W_FR_complet.pdf) | 620 | 191 |
+| English reading | [books/W_EN_reading.pdf](books/W_EN_reading.pdf) | 580 | 156 |
+| English full | [books/W_EN_full.pdf](books/W_EN_full.pdf) | 621 | 203 |
 
-The FULL_READ ledger is the authoritative list of pages actually read in full. Reading and scan-localization records do not establish a blinded history: some early observations were entered after the supplied candidate text had already been read.
+The reading forms print the selected reading, faint dotted scan links at doubtful places and small unread-place marks. The full forms carry alternatives, deletions, insertions and apparatus. All forms contain the title and reading guidance, contents, scan index, credits and rights notice. Their exact final page inspections, overflow checks and link counts are in [TYPESETTING.md](TYPESETTING.md).
 
-## Contents and continuation
+## Text and review coverage
 
-DECISIONS.tsv contains actual per-item decisions; CHANGES_FR.tsv and CHANGES_EN.tsv record exact paired endpoint edits with complete historical replay mappings. EXTRA.tsv records additional findings. REMAINING.tsv contains the installed current uncertainty inventory: 3,081 rows, comprising 2,365 open and 716 indecipherable sites. Historical rows, exact mappings, external-source qualifications and original metadata remain under work/uncertainty_inventory and work/final_remaining_export_20261206. READING_FLAGS.tsv gives literal-source concerns and source-location corrections. CHECK_EVENTS.tsv identifies the checks actually performed. OBSERVATIONS.tsv and closeups contain recorded image evidence. FULL_READ.tsv records completed full rereads. TELEGRAMS.tsv records the authorized message checks.
+The package contains all 1,039 French page files and all 1,039 English page files. All 5,343 listed places have their decision rows. All 628 required first-only pages have recorded completed full readings; `FULL_READ.tsv` contains 871 full-reading events across the wider review. The paired endpoint journals contain 1,963 French and English rows. Replaying all 2,639 preserved chronological transitions reproduces those endpoints exactly. `EXTRA.tsv` contains 596 entries and `READING_FLAGS.tsv` contains 1,400 flags.
 
-OPEN_DECISIONS.md records scope decisions. FEEDBACK.md and the reviewer notes record the cheat-sheet entries used. work contains authored recovery provenance, integrity audits, preflight logs, calculations, review scripts, private reviewer shards, and continuation state. Canonical TSVs are merged by scripts/merge_review_records.py; a reviewer shard owns only its assigned ids. Source PDFs, supplied scans, whole-page rotated scan copies, dependencies, caches, and previous ZIPs are excluded from the checkpoint. Requested full post-run transcriptions/translations are included under the prompt's explicit deliverable exception.
+| Decision status | Rows |
+| --- | --- |
+| already in the text | 12 |
+| indecipherable | 727 |
+| inferred | 453 |
+| not on the page | 63 |
+| open | 2340 |
+| read | 1543 |
+| superseded | 205 |
 
-The unavailable second ZIP was not read. All 774 missing scan entries were recovered from university PDFs and verified byte-for-byte against the supplied manifest; the recovery ledgers record URLs, hashes and transformations. All 3,516 manifest entries were reverified after the working-environment recovery. The original source documents are not packaged.
+The continuation checked and preserved the completed checkpoint19 reading work. A documented metadata amendment supplied place-specific explanations for 92 repeated `decided_by` cells; all other decision cells, the 2,078 page files and the 51 figure assets remained byte-identical across that amendment. All 5,343 decision reasons are distinct. Its predecessor, exact cell mapping and successor freeze are retained under `work/continuation_cp20/integrity/`.
 
-The working environment was reconstructed from the unchanged checkpoint 11 and the original reviewers' surviving records after an offline interruption. Completed historical reconstruction bundles were immediately duplicated to Drive. The new provenance distinguishes retained bytes, reconstructed explanations and fresh image views. See work/recovery_20261205/RECOVERY_STATUS.md and its receipts for source integrity, reviewer boundaries, duplication links and the resumed checkpoint schedule. The later Drive download-size rejection for part02 is documented separately from the original unexplained attachment handoff failure.
+`FULL_READ.tsv` retains the record of pages actually read in full. Some early observations were entered after the supplied candidate text had already been read. The original observation chronology and the continuation's exact preservation and amendment records remain explicit; the final audits add only their documented computational or actual-view checks.
 
-The source corpus is frozen after all checklist decisions and all required first-only rereads. Integration of the four book masters is under work/reviewer_c/master_integration. Each candidate manifest binds its reviewed-page snapshot, source blocks, status markers and referenced assets. Real strict compilation receipts record each current outcome, including halted attempts. The final layout and image-inspection gates remain active. work/final_visual_review distinguishes rendered pages from actually viewed pages and retains superseded candidates, open findings and their bounded repair evidence. Continue the assigned visual reviews and exact master-only corrections, then complete the rendering, overflow, glyph, fill, link and image-inspection gates. Run the unchanged supplied checker during substantive final verification. See work/CP19_CONTINUATION.md for this checkpoint's exact boundary and TYPESETTING.md for the recorded build state.
+The current text contains 3,081 explicitly recorded uncertainty sites:
+
+| Current uncertainty status | Sites |
+| --- | --- |
+| indecipherable | 716 |
+| open | 2365 |
+
+Each current site is located by its page, physical source line and exact mark in `REMAINING.tsv`; multiline and graphical sites have their own exact bindings. The decision table records the historical decision for each listed place, while the current uncertainty inventory is obtained through the preserved endpoint and inventory maps. The closeup audit verified 8,394 decision references to 6,908 distinct images, including the required paths and dimensions. `CHECK_EVENTS.tsv` contains 7,240 events at this final records audit.
+
+## Files and evidence
+
+| Path | Contents |
+| --- | --- |
+| `pages/fr/`, `pages/en/` | Every post-run transcription and translation, with line alignment preserved. |
+| `DECISIONS.tsv`, `EXTRA.tsv`, `FULL_READ.tsv` | Decisions, additional corrections and full-reading records. |
+| `CHANGES_FR.tsv`, `CHANGES_EN.tsv` | Paired published endpoint changes; their complete chronological history and reversible maps remain under `work/final_change_export_20261206*`. |
+| `REMAINING.tsv`, `READING_FLAGS.tsv` | Current marked uncertainty and the recorded transcription or mathematical concerns. |
+| `closeups/`, `figures/` | Required evidence closeups and edition figure assets. |
+| `books/` | Four final PDFs, TeX masters, logs, runtime input manifests and strict PDF audits. |
+| `work/final_visual_review/` | Assigned images, actual observations and exact-image transfers with their bound historical witnesses. |
+| `work/reviewer_c/master_integration/` | Integration programs, inverse maps, bounded trials, preserved earlier builds and their diagnostic evidence. |
+| `OPEN_DECISIONS.md`, `CHECK_EVENTS.tsv`, `FEEDBACK.md` | Recorded choices, checks and reading-method feedback. |
+| `scripts/`, `work/continuation_cp20/` | Recovery, preservation, validation, checkpoint, transport and final packaging programs and receipts. |
+
+## Source recovery and correspondence
+
+All 1,039 required scan files were recovered and checked against the supplied manifest's exact sizes and SHA-256 values. The recorded routes include the original Drive package and deterministic reconstruction from the university's cote PDFs. Telegram003 supplied the split copy of the previously unavailable consolidated scan archive; its reconstructed bytes and all 765 contained images were verified. Addresses, hashes, selected pages and the exact attachment failures are recorded in `OPEN_DECISIONS.md` and `work/continuation_cp20/scan_recovery/`. After the final scan-dependent reading work, the temporary original-input scan cache was released under OD038 to provide archive memory. A fresh audit verified all 1,039 original JPEG sizes and SHA-256 values first; all 2,078 authored pages, 51 figures, current books and central ledgers remained byte-identical across the release. The original archive identities, exact member/transform routes, recorded metadata and executable restoration utility are preserved in `work/continuation_cp20/integrity/cp24_scan_cache_disposition/`. The current compiler, checker and source-guard input inventories establish their dependencies without that temporary cache.
+
+Incoming telegrams through 006 have been read and recorded. Message 006 requires the complete final archive data on Drive as well. Each final ZIP volume has its whole-file identity and exact Drive reconstruction recorded in the external publication receipts; the individual saved PDFs supplement those complete archive copies. Outgoing checkpoint messages and publication receipts document the actual save results. The final volumes collectively contain every authored deliverable and work-evidence member selected by the audited payload rule. Supplied archives, whole source scans and external papers remain represented by their provenance records. The expressly requested post-run transcription and translation files are included in full, with exact identity or change mappings to their predecessors. Checkpoints 20 through 23 were completed and preserved. The attempted checkpoint 24 archive ended with exit 137 and the diagnostic `Killed`; its verified partial-file disposition and the complete failed-attempt records remain in this package. The final publication follows that delayed checkpoint attempt and includes the subsequent work.
+
+## Reproducible final checks
+
+The source audit is [work/continuation_cp20/integrity/FINAL_RECORDS_AUDIT.json](work/continuation_cp20/integrity/FINAL_RECORDS_AUDIT.json). The final image-evidence audit is [work/continuation_cp20/integrity/FINAL_ALL_FOUR_06_08_11_10_VISUAL_EVIDENCE.json](work/continuation_cp20/integrity/FINAL_ALL_FOUR_06_08_11_10_VISUAL_EVIDENCE.json). Its current images were independently rendered again with the recorded commands and matched byte for byte; every visual observation is bound to the exact PDF, assigned page, image and observation file. Exact-image transfers recursively preserve the earlier actual-view evidence and claim no new display.
+
+The unchanged command `python tools/check_clean_book.py out` was run from the task package containing the supplied manifest and checker. The strong source freeze guards, endpoint replay, compile input capture, source coverage, marker-link audit, physical bounds checks and completed visual assignments are preserved with that result. The programs retain their original package context for reconstruction from this archive and the supplied inputs.

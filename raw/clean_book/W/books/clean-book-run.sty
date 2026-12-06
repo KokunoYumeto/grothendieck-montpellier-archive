@@ -1,0 +1,57 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{clean-book-run}[2026/12/06 Book W recorded scan checks]
+% Narrow addition to the supplied book style; no transcription macro changed.
+\newcommand\ArchiveRunLevel{0}
+\newcommand\ArchiveRunChecked[1]{\def\ArchiveRunLevel{#1}}
+\newcommand\ArchiveRunLabel{\ifnum\ArchiveRunLevel>0\relax
+  \par{\scriptsize\itshape
+    \ifArchiveFrench scan vérifié\else scan checked\fi
+    \par\ifnum\ArchiveRunLevel=2\relax
+      \ifArchiveFrench page entière\else whole page\fi
+    \else\ifArchiveFrench passages ciblés\else listed places\fi\fi}
+  \fi}
+\makeatletter
+\patchcmd{\scanpage}{\ifnum\ArchiveFirst=1}{\ArchiveRunLabel\ifnum\ArchiveFirst=1}
+  {}{\PackageError{clean-book-run}{Expected scan marker contract changed}{Review the supplied archive.sty before integrating the run marker.}}
+\makeatother
+
+% These wrappers are used only at individually hash-bound full-form sites.
+% Their argument is the original source-mark command, evaluated once.
+\newcommand\ArchiveBreakIllegible[1]{{\let\nobreakspace\space#1}}
+\newcommand\ArchiveWrappedIllegible[2]{%
+  \ifmmode
+    \text{\parbox[c]{#1}{\raggedright\let\nobreakspace\space\strut#2\strut}}%
+  \else
+    \hspace{0pt}\parbox[c]{#1}{\raggedright\let\nobreakspace\space\strut#2\strut}\hspace{0pt}%
+  \fi}
+% Only enumerated numeric textcircled sites use this geometry wrapper.
+% The node measures exactly the unchanged argument and encloses its text box.
+\newcommand\ArchiveNumberCircle[1]{\ifmmode\else\leavevmode\fi\hbox{\tikz[baseline=(archiveNumber.base)]{%
+  \node[draw,circle,inner sep=.8pt,outer sep=0pt,line width=.35pt]
+    (archiveNumber) {\normalfont#1};}}}
+
+% Enumerated long-label enclosures retain their complete argument once.
+\newcommand\ArchiveLabelOval[1]{\ifmmode\else\leavevmode\fi\hbox{%
+  \tikz[baseline=(archiveLabel.base)]{%
+    \node[draw,ellipse,inner xsep=.8pt,inner ysep=1.1pt,outer sep=0pt,line width=.35pt]
+      (archiveLabel) {\normalfont#1};}}}
+% The live year and its three-sided frame share one baseline-aligned node.
+\newcommand\ArchiveYearFrame[1]{\ifmmode\else\leavevmode\fi\hbox{%
+  \tikz[baseline=(archiveYear.base)]{%
+    \node[inner sep=0pt,outer sep=0pt,minimum width=1.2cm,minimum height=.42cm]
+      (archiveYear) {#1};
+    \draw (archiveYear.north west)--(archiveYear.south west)--
+      (archiveYear.south east)--(archiveYear.north east);}}}
+% Preserve an overlay's exact path and content origins, and reserve their union.
+% Picture is evaluated before content because it measures the existing box0.
+\newcommand\ArchiveReserveOverlay[2]{\begingroup
+  \setbox2=\hbox{#1}%
+  \setbox4=\hbox{#2}%
+  \dimen0=\wd2\ifdim\wd4>\dimen0\dimen0=\wd4\fi
+  \dimen2=\ht2\ifdim\ht4>\dimen2\dimen2=\ht4\fi
+  \dimen4=\dp2\ifdim\dp4>\dimen4\dimen4=\dp4\fi
+  \advance\dimen2 by .6pt\advance\dimen4 by .6pt
+  \hbox{\kern.6pt\vrule width0pt height\dimen2 depth\dimen4
+    \hbox to\dimen0{\rlap{\copy2}\copy4\hss}\kern.6pt}%
+  \endgroup}
+
