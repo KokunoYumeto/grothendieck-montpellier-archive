@@ -25,7 +25,7 @@ the line **newest** below names the one to read.
 
 Each tome's newest return; checkpoints are work in progress, a final is the finished tome.
 
-- **TOME_II_A**: newest **checkpoint 07** -> `tomes/TOME_II_A/checkpoint_07_20261205T1633Z`
-  PDFs: [TOME.pdf](tomes/TOME_II_A/checkpoint_07_20261205T1633Z/TOME.pdf) (123 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_A/checkpoint_07_20261205T1633Z/TOME_WITH_HIS_TEXT.pdf) (131 pp)
-- **TOME_II_B**: newest **checkpoint 06** -> `tomes/TOME_II_B/checkpoint_06_20261205T1628Z`
-  PDFs: [TOME.pdf](tomes/TOME_II_B/checkpoint_06_20261205T1628Z/TOME.pdf) (135 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_B/checkpoint_06_20261205T1628Z/TOME_WITH_HIS_TEXT.pdf) (139 pp)
+- **TOME_II_A**: newest **checkpoint 13** -> `tomes/TOME_II_A/checkpoint_13_20261205T2103Z`
+  PDFs: [TOME.pdf](tomes/TOME_II_A/checkpoint_13_20261205T2103Z/TOME.pdf) (203 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_A/checkpoint_13_20261205T2103Z/TOME_WITH_HIS_TEXT.pdf) (216 pp)
+- **TOME_II_B**: newest **checkpoint 21** -> `tomes/TOME_II_B/checkpoint_21_20261206T0749Z`
+  PDFs: [TOME.pdf](tomes/TOME_II_B/checkpoint_21_20261206T0749Z/TOME.pdf) (480 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_B/checkpoint_21_20261206T0749Z/TOME_WITH_HIS_TEXT.pdf) (485 pp)
