@@ -36,6 +36,8 @@ One run per book checks every listed doubtful place against the scan, reads agai
 
 A snapshot of the whole project on 17 November 2026: [status/STATUS_2026-11-17.html](status/STATUS_2026-11-17.html) (download it and open it in a browser).
 
+<!-- end of the books' front, written by the archive session's readme_front script; what follows is kept as it is -->
+
 ## Comment ce travail a été fait : les défaillances de l'IA, et ce que nous faisons contre elles
 
 Tout ce qui se trouve ici a été produit par IA. La transcription par IA de mathématiques manuscrites échoue de façons
