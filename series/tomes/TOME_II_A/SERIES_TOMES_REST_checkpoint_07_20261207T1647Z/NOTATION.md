@@ -1,0 +1,194 @@
+# Notation and normalization crosswalk
+
+This crosswalk is being extended as the tome is written; it does not yet cover the whole supplied corpus. The mathematical chapter numbers follow TOME_PLAN.md. Labels are descriptive and remain stable when chapter order changes.
+
+## Cartier and curve duality
+
+| Source notation or choice | Tome notation | Convention |
+| --- | --- | --- |
+| X^(p/S), X^(p), X^(1) | X′ | X ×_(S,F_S) S, the relative Frobenius twist |
+| f_(X/S), F_(X/S) | F:X→X′ | Relative Frobenius; F on rings sends b⊗a to b^p a |
+| image of O_(X^(p/S)) | Lambda | A[B^p], the coefficient/image ring in a p-basis chart |
+| source Q | Q=B/Lambda, or F_*O_X/O_X′ | Rank p−1 over Lambda or O_X′, not over the arbitrary base ring A |
+| C tilde, top Cartier | C | Top coefficient of bounded p-basis monomials |
+| source bracketed differential line | L | Omega^1_(B/A) tensor_(B,F_B) Lambda; coefficient map is Frobenius |
+| phi(f,g), b(f,g) | beta or b | C(f dg), with f in the first position |
+| e_i | e_i=x^i mod Lambda | Indices 1 through p−1 |
+| anti-diagonal source index p−1 | i+j=p | Derivative contributes exponent i+j−1 |
+| source margins Delta=±1 | Delta=(−1)^((p+1)/2) | Odd p; not a constant sign as p varies |
+| half-determinant | Pf(b), psi | r=(p−1)/2; c_p=(−1)^r r!; psi=c_p^(−1)Pf(b) |
+| normalized square | psi^2=Delta^(−1)delta_b | Pf(b)^2=delta_b |
+| B^j for boundaries | B_ex^j | Avoid confusion with coefficient algebra B |
+| boundary pairing | b_i(d alpha,d beta)=C(alpha wedge d beta) | Swap sign (−1)^(i(n+1−i)) |
+| H^(1,0), f_*Omega^1 | W | Rank-g Hodge subbundle |
+| H^(0,1), R^1f_*O | V | Rank-g coherent quotient |
+| H^1_DR | H | Relative degree-one de Rham cohomology, rank 2g |
+| prime on W,V,H | W′,V′,H′ | Frobenius pullback F_S^* |
+| F on R^1f_*O | F_V=q alpha | Coherent Frobenius, possibly rank less than g |
+| F_(H^1) | F_H=alpha q′ | Full de Rham Frobenius, rank g |
+| transpose of F_(H^1) | V_H=iota′ beta | Adjunction uses z↦⟨−,z⟩ |
+| total differential | D=delta+(−1)^r d | r is Cech degree |
+| total product | sign (−1)^(s r′) | s is first form degree, r′ second Cech degree |
+| Serre pairing | S(v,w) | V precedes W; ⟨z,iota w⟩=S(qz,w) |
+
+## Label map for the first verified unit
+
+The existing descriptive source labels prop:c-trace-quotient-pairing, prop:c-trace-pfaffian, ex:c-trace-imperfect-conic, thm:c-trace-curve-sequences, prop:c-trace-curve-transpose and prop:c-trace-higher-boundaries are retained. The inline imperfect-field quantifier correction is given the stable label prop:c-trace-imperfect-quantifier. Source finding CT9 identifiers remain inventory provenance and are not printed as theorem numbers.
+
+## Divided powers and coefficient rings
+
+| Source notation or choice | Tome notation | Convention |
+| --- | --- | --- |
+| Gamma^n(x), x^[n], gamma_n(x) | gamma_n(x), or x^[n] in a free algebra | gamma_0(x)=1; positive operations take values in the specified ideal |
+| free nonunital Gamma(M) | Gamma_R^+(M) | Gamma_R(M)=R direct-sum Gamma_R^+(M) is the unital graded algebra |
+| A+ in the Beck source | A_+=R direct-sum A | A is nonunital here; multiplication is (r,a)(s,b)=(rs,rb+sa+ab) |
+| repeated p-operation | pi^i | Composition, not an ordinary power; pi=gamma_p |
+| factorial reconstruction coefficient c_n | (p!)^(v_p(n!))/n! | Used with iterated pi; a p-local unit |
+| digit reconstruction coefficient | u_n=product_i((p^i)!)^(a_i)/n! | Used with gamma_(p^i); residue product_i(a_i!)^(-1) |
+| adjacent carry coefficient | c_i=(p^(i+1))!/((p^i)!)^p | v_p(c_i)=1; distinct from the reconstruction coefficient |
+| source finite PD ring A | A_nu | Free truncated algebra before setting Lambda_0=p |
+| source truncated coefficient ring | W^(nu) | Initial for the cutoff on the distinguished element p; canonical-base PD compatibility is not automatic |
+| Lambda_i | gamma_(p^i)(X) | Weight p^i before the coefficient quotient |
+| lambda_i | p^(p^i)/(p^i)! | Scalar in pW; m_i=v_p(lambda_i) |
+| Theta_i | Lambda_i−lambda_i | Translated basis variable |
+| scalar-annihilator exponent | C_nu=nu+p m_nu | Exact exponent; not deduced from module length alone |
+| first nonzero index | i(a)=min{i:a_i nonzero} | Determines p^i(a) coefficient ideal in the ordinary quotient |
+| further quotient index r | (Theta_0,...,Theta_r) | Ordinary quotient; PD stability requires a separate test |
+| J^[n] | ideal of products of total divided weight at least n | Different from exact weight n and from ordinary J^n |
+| e_(p,t)(m) | tm−v_p(m!) | Exact-weight valuation; not assumed monotone in m |
+| b_p(i) | min_(n>=i)(n−v_p(n!)) | Exponent of the whole canonical tail ideal |
+| exponential/logarithm | Exp(x)=sum gamma_n(x); Log(1+x)=sum(−1)^(n−1)(n−1)!gamma_n(x) | Finite under pointwise eventual vanishing of divided powers; logarithm linear term +x |
+| coefficient prime operators | phi_p | Additive, p-torsion, Frobenius-semilinear on R, annihilate positive-algebra multiples |
+| ordinary PD-algebra differentials | Omega_(A/R) with U(A)-action | Represents Beck derivations, including higher target operations |
+| crystalline-compatible differentials | quotient with all phi_p=0 | d gamma_n(a)=gamma_(n−1)(a) da |
+| principal normalized sequence | d_n=pi^[n], d_n=pi b_n | Iteration is d_m b_n^m=((mn)!/(m!(n!)^m))d_(mn); no division by pi |
+
+## Principal parts and transport
+
+| Source notation or choice | Tome notation | Convention |
+| --- | --- | --- |
+| principal parts of order n | P^n_(A/R) | (A tensor_R A)/I^(n+1), with two scalar actions |
+| principal-parts module | P^n(M)=P^n tensor_(A,right) M | Its displayed A-module structure is the unchanged left action |
+| coordinate displacement | u=y−x | Transport from the second vertex to the first gives the positive connection sign |
+| Taylor coefficient | partial^[alpha] | Hasse derivative; ordinary repeated derivative divided by alpha! only when invertible |
+| stratification coefficients | D_alpha | D_alpha D_beta=binom(alpha+beta,alpha)D_(alpha+beta) |
+| higher diagonal with order n | P_n^q | q+1 vertices; q is a cosimplicial index and n a truncation index |
+| coefficient extra vertex | Q_n^q(M)=P_n^(q+1) tensor_(A,last) M | q+1 ordinary vertices plus one coefficient vertex |
+| contraction | s_q=(−1)^q h_q | h_q merges the last ordinary vertex into M |
+| order-r prolongation | P^(n+r)(M)->P^n(N) | No same-index or final-scalar-linearity assertion |
+| sequence shift | X[r]_n=X_(n+r) | One uniform shift for every n |
+| AR(C) | colim_r Hom_Seq(X[r],Y) | Quotient by uniformly shift-zero systems; distinct from the usual pro-category |
+| ordinary Pro(C) | usual pro-category in the indicated coefficient category | May allow cofinal reindexing not achievable by a fixed additive shift; arbitrary module sheaves need not be coherent |
+| cartesian base-change comparison | beta_n:P_n^j tensor_(P_n^i) Q_n^i(M) -> Q_n^j(M) | The monotone map fixes the additional coefficient vertex; scalars vary with the cosimplicial ring |
+| cartesian cofinal bound | 2n -> n | Uniform on all affine charts; no quasi-compactness or coefficient flatness required |
+| derivative of coefficient systems | Q_(n+r)^q(M) -> Q_n^q(N) | One global differential-order bound r; coefficient operators and induced cochains are R-linear |
+| adic completion | hat(M)=lim M/I^nM | Quotient recovery uses finitely generated I; not arbitrary-system recovery |
+
+The packet-to-current-label map is records/CHAPTER_01_PRINTED_LABELS.tsv. Original indexed labels, alternate source versions and exact source IDs remain in the row-specific inventory maps. The three original finite-ring labels and the two differently named reconstruction coefficients are never merged by typography alone.
+
+## Infinitesimal sites, formalization and coefficients
+
+| Source notation or choice | Tome notation | Convention |
+| --- | --- | --- |
+| Historical cris with ordinary thickenings | (X/S)_inf | Actual nilpotent closed immersions, without a PD structure; different from modern PD crystalline cohomology |
+| Small ordinary test | U→T | U is open in X; T is an S-scheme, and U→T is a nilpotent closed immersion |
+| Big ordinary test | (V,T) | V is an arbitrary X-scheme; the same nilpotent immersion and base conditions apply |
+| Crystal transition | f*E_T→E_T′ | Ordinary tensor pullback, required to be an isomorphism; coefficient flatness is a separate hypothesis or conclusion |
+| Full crystalline test | Compatible PD ideal J with p locally nilpotent on T | A power of J need not vanish; literal ordinary forgetting applies only to the nilpotent-underlying subsite |
+| Completed higher formalization | Q-hat^a(M)=lim_n Q_n^a(M) | Actual inverse limit of sheaves; a+2 vertices, with the last carrying coefficients |
+| Prolonged order-r differential | Q_(n+r)^a(M)→Q_n^a(N) | Fixes the a+1 ordinary algebra vertices and acts on the last coefficient vertex |
+| Formalization total differential | d_h+(−1)^a d_v | a is horizontal/cosimplicial degree; the vertical complex is bounded below |
+| Vertical cohomology | W^(a,q)=H^q(Q-hat^a(M^bullet)) | Cohomology sheaf of the actual completed complex |
+| Initial vertical coefficient | V^q=W^(0,q) | Its ordinary stratification and completed pullback comparisons are extra data until proved |
+| Completed stratum | C_str^a(V)=lim_n(P_n^a tensor_(A,0) V) | The coefficient is transported to vertex zero; no replacement by ordinary tensor with an arbitrary infinite limit |
+| Finite projection kernel | a_n=ker(Q-hat^a→Q_n^a) | The actual kernel, not an unproved identification with an ordinary ideal power |
+| Universal wedge comparison | a_0e tensor da_1 wedge ... wedge da_a | No factorial factor; exterior algebra includes its torsion |
+| Completed graph algebra | H^q=B tensor_R A^(tensor(q+1)), J_q=ker(H^q→B/I), C^q=lim_n H^q/J_q^n | Both vertex scalar actions are retained |
+| Evaluation flatness | E_X flat over O_X | Under locally Noetherian base and flat locally finitely presented X/S, proved to imply all-test flatness |
+| Horizontal Hom | Hom_Strat(E_X,F_X) | Full ordinary stratification morphisms, not merely maps preserving the induced connection |
+| Frobenius twists | X^(n)=X×_(S,F_S^n)S | F_n:X^(n)→X^(n+1) is relative Frobenius |
+| F-divided coefficient | (M_n,F_n* M_(n+1)≅M_n) | The entire infinite sequence is data; one Frobenius descent is insufficient |
+| Pure ring morphism | A→B with N→B tensor_A N injective for every N | Module purity, not merely universal injectivity of spectra |
+| Infinite test-detectable coefficient | V=F_p[t,t^(−1)]/F_p[t] | Every element has finite t-height; no uniform height is assumed |
+| Ordinary de Rham complex of a singular ring | Full exterior Omega^bullet | Its degree-two torsion is retained; early truncation changes the complex |
+| Legendre first-order basis | omega=dx/y, eta=x dx/y | Relative first-order simple-pole reduction uses only 2 as a denominator before characteristic-three curvature |
+| Right hypersurface resolution | P=[D --(−L_f)→ D] in degrees −1,0 | Right D-modules; multiplication is left multiplication on the chosen free modules |
+| Degree −1 endomorphism | a↦−L_a | Gives d(a)=(fa,af) in degree zero |
+| Degree +1 endomorphism | c↦L_c | Gives d(alpha,beta)=alpha f−f beta |
+| H^1 derived hypersurface operators | D/(fD+Df) | Additive quotient; no quotient algebra is asserted |
+
+## Integral Witt cohomology
+
+| Source notation or choice | Tome notation | Convention |
+| --- | --- | --- |
+| W, W_n | W(k), W(k)/p^n | k perfect; algebraic closure is stated separately when required |
+| Absolute ordinary point | (Spec k/Spec Z)_inf | Distinct from a point relative to k or W(k); its coefficient classification uses perfect Witt vectors |
+| Elementary semiperfect chart | C=B[x_1^(1/p^infinity),...,x_m^(1/p^infinity)]/(x_1,...,x_m) | B perfect and m finite |
+| Ordinary local test | Spec(A_n/J^r), A_n=W_n(C^flat), J=ker(A_n→C) | Spec A_n itself need not be an ordinary nilpotent test |
+| Perfection covering sheaf | h_Y(V,T)=Hom_X(V,Y) | Depends on the closed part; not the representable ambient test (Y,Y) |
+| Perfection-cover topology | Auxiliary fpqc topology | Infinite presentation is allowed; it is not silently called fppf |
+| Ordinary/crystalline comparison limit | Rlim_F RΓ_crys | A derived limit in D(Z_p), with the Witt scalar twist stated explicitly |
+| Witt action on an F-compatible sequence | a(m_r)=(sigma^(−r)(a)m_r) | sigma is the Witt Frobenius automorphism |
+| Integral bijective-Frobenius summand | M^0 | Constructed through finite-length Fitting summands, retaining p-torsion |
+| Topologically nilpotent complement | N | For each n, a high F-power kills N/p^nN; F need not kill N itself |
+| Continuous étale cohomology | RΓ_et(X,Z_p)=Rlim_n RΓ_et(X,Z/p^n) | The possible lim1 term is part of the definition and checked at the top-degree endpoint |
+| Dimension vanishing | H^i((X/Spec W(k))_inf,O)=0 for i>dim X | X smooth proper over any perfect field; no ordinarity; not a modern PD crystalline vanishing assertion |
+
+The exact Chapter2 packet map is records/CHAPTER02_PACKET_LABEL_MAP.tsv. The legacy label question:witt-base-vanishing is retained as an alias of the resolved historical remark; its mathematics is now cor:ordinary-witt-dimension. All scope changes and physical source versions remain in the inventory records.
+
+
+## Actual-sheaf comparison counterexample
+
+| Object | Tome notation | Convention |
+|---|---|---|
+| Original differential | D=t d/dt+1 | First-order Q-linear, two rank-one free terms in degrees0,1 |
+| First ordinary vertex | x=t^(0) | Scalar action used for completed-complex cohomology |
+| Final coefficient displacement | u | t^(1)-x at degree0; t^(2)-x at degree1 |
+| Outer displacement | v=t^(1)-x | Degree1 ordinary-vertex formal parameter |
+| Actual coefficient sheaf | B=O_X[[u]] | Sections on D(h) are Q[x]_h[[u]]; no quasi-coherent replacement |
+| Prolonged differential | script D=(x+u)partial_u+1 | Equals partial_u composed with multiplication by x+u |
+| Completed comparison | beta:W→V[[v]] | Induced by finite outer projections; direction opposite the inverse alpha when an isomorphism exists |
+| Origin local ring | R=Q[x]_(x) | Rhat=Q[[x]] |
+| Common-neighborhood series | T=union_{h(0)≠0} Q[x]_h[[v]] | Coefficients have poles in a common finite set; denominator exponents may increase |
+| Exact obstruction | R[[v]]/T | Nonzero, with v acting bijectively |
+| Positive coefficient category | Arbitrary O_X-module sheaves with ordinary finite stratification | Completed cohomology need not be quasi-coherent |
+
+
+## Frobenius, Cartier, restricted PD sites and operator topoi
+
+| Source symbol or construction | Tome notation | Fixed convention |
+| --- | --- | --- |
+| Relative twist and its projection | X^(p/S), pr_1 | Relative Frobenius is S-linear; pr_1 lies over F_S and need not be S-linear. |
+| Frobenius power of an ideal | I^⟨p^n⟩=(a^(p^n):a∈I) | Distinct from ordinary I^(p^n) and divided-power I^[m]; kernel-neighborhood comparison takes n≥1. |
+| Image coefficient ring | Lambda=A[B^p] | B′→Lambda can have a nonzero kernel outside the smooth case. |
+| Cartier source over the image | E_Lambda^•=Omega^•_(B′/A) tensor_(B′,F) Lambda | Graded exterior algebra; no quotient de Rham differential is asserted. |
+| Basis size | finite or arbitrary p-basis I | Infinite forms and monomials have finite support; the matrix algebra, dual tensor and projector use finite I. |
+| Restricted power | xi^[p]=xi composed p times | Different from scalar p-linearity; the scaled derivation includes its Ore correction. |
+| p-curvature | psi(xi)=nabla_xi^p−nabla_(xi^[p]) | Integrable connection; intrinsic additive Frobenius-semilinear map. |
+| Tensor target | F_B*Omega^1 tensor End(M) | Requires finite locally free cotangent module here; not the ordinary pth tensor power. |
+| Horizontal projector | P=product_i sum_(j<p)(−x_i)^j N_i^j/j! | Coefficient extraction, not substitution x_i=0. |
+| Relative fixed-form equation | C omega=kappa omega | kappa is Frobenius semilinear; it equals C_abs omega=omega over a perfect reduced coefficient field. |
+| Line variation | psi_(nabla_0+omega)−psi_(nabla_0)=iota(kappa omega−C omega) | Flat reference connection; its own p-curvature need not vanish. |
+| Positive local logarithm | omega=dlog v for d−omega | For d+omega a horizontal unit u gives omega=−dlog u. |
+| Picard p-torsion | Pic(X)[p] | Group of line-bundle classes; not the whole possibly nonreduced torsion group scheme. |
+| Finite-target differential | Omega^f=Omega/intersection of finite-target kernels | Finiteness is an extra property; continuity does not identify it with unrestricted algebraic differentials. |
+| Weighted cutoff | mJ^[r]=0, equivalently some N!J^[N]=0 | Distinct from eventual vanishing of every single divided-power operation. |
+| Weighted quotients | D_N=D/(N!J^[N]) | Use their actual differential modules; differentiation can lower the filtration. |
+| Uniform operation cutoff | gamma_m(z)=0 for all m>N and all local z∈J | Polarization implies J^(N+1)=0; this is the restricted DR-site convention. |
+| Locally retracting test | DRst | Existence of local S-retractions; no selected retraction in object data. |
+| Higher diagonal | Delta^(nu)(i,j) | nu+1 vertices, ordinary diagonal order i and uniform PD-operation cutoff j. |
+| Global diagonal coefficient | E^nu=lim_n O_(Delta^(nu)(n,n)) | Actual Zariski sheaf limit; quasi-coherence is not inferred. |
+| Parallel-arrow topos | L(alpha,beta) | theta:alpha*E→beta*E; L^times requires theta invertible. |
+| Outgoing universal datum | phi:X→Y, alpha*phi*→beta*phi* | Inverse-image variance determines the corresponding geometric 2-cell. |
+| Single-operator category | L_f=L(f,1) | theta:f*E→E; exact free object is direct-sum_(n≥0)(f*)^n A. |
+| Underlying direct-image mate | U_Y v_*→g_0* U_X | Always defined; invertibility requires the stated single-operator/mate hypotheses. |
+| Formal finite-order operators | union_d lim_r D_(≤d,r) | One order bound precedes the inverse limit; different from lim_r union_d. |
+| Rational operator coefficients | O_formal[1/p]-coherent modules | Distinct from coherence only over Dhat or Ddagger. |
+| Integral torsion example | Q_T=O_T/p | Actual finitely presented crystal on every test; End_Inf(Q)=k and End_Crys(Q)=k[x^p] on A1_k. |
+| Frobenius transform | zeta=dF/p; E=F*E′ | Chosen compatible lifts, complete coefficient category, quasi-nilpotence for equivalence/strict comparison. |
+| Strict quasi-isomorphism | reduction modulo every p^n is a quasi-isomorphism | Ogus Definition7.2.2; not an unrestricted derived-complete replacement. |
+
+Exact current label maps: records/CH03_CARTIER_SECTION_TARGET_MAP.tsv; records/CHAPTER03_CRYSTALLINE_FRAGMENT_LABEL_MAP.tsv; records/CHAPTER03_AP_FT_LABEL_TARGET_MAP.tsv. Physical source versions retain their separate identities in records/CHAPTER03_SOURCE_PHYSICAL_VERSIONS.tsv.
+
+
+Chapter3 added crosswalk: Berthelot P^n_(X,(m)) and D^(m) retain fixed level m and all finite orders n; their scalar directions are specified at rem:ch03-ct-fixed-level-operators. In ex:ch03-two-frobenius-lifts, angle brackets mean 2-adic restricted series and double brackets the t-adic formal ring; T is the explicit coordinate 2-connection operator, not a declaration of a stronger published quasi-nilpotence convention. In ex:ch03-ct-elliptic-two, eta=dx/x, s=y+1 at (0,1), and u=X/Y,v=Z/Y at infinity.
