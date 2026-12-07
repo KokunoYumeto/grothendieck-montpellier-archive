@@ -462,3 +462,11 @@ Entries08/20 prevented grammatical completion of the low word endings and preser
 The small right arrowhead was resolved only by a tight4x crop after the wider separate reading had missed it. Keep the two limit occurrences distinct. Word-ending disagreements remain explicit and candidate order is not presented as unanimous. No cropped guide or earlier failed observation is upgraded by a later successful display.
 
 The diagnostic fixture filename must remain reconstructible without silently omitting it or relaxing normal exclusions. The failed01 actual result and every original sealed packet remain unchanged. The independent reviewer's first readonly-copy timing assertion failure is also preserved separately from its successful later check.
+
+##114/006 native-method feedback51
+
+The triangular outline alone does not establish Delta: a crossbar is also visible in the enlarged overdrawn capital. The category label must remain abbreviated and uncertain instead of allowing an expected simplicial example to determine the ink. Cancellation extent and letter strokes are separate questions; grammar does not choose the weak verb ending.
+
+## Final checkpoint 51 — explicit user stop
+
+The latest user instruction requests a final checkpoint now and closure of this run, superseding continued work until completion. The manuscript remains incomplete: 26,923 main TODOs have no decision; 1,115 first-only FULL_READ records are missing; six 114/006 French change-history after-text checks fail. Pending443/444 native commits and seven incidentals remain unapplied, with four mathematical events already present. The resolver fix, 113/012 ink packet, incomplete113/013 root packet, and 445–460 proof preparations are retained without completion credit. Current validator results are preserved as actual outputs; no manuscript correction is made during closure. C001 of root113013 is excluded without backfilling. No new independent, FIRST, FULL_READ or complete-book credit is claimed.

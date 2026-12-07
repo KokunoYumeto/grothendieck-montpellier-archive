@@ -23,3 +23,15 @@ No mathematical proof or independent reading of an archive scan was performed. C
 
 ## CLEAN_BOOK_III continuation — Part R in progress
 The supplied manifest and exact source bindings made it possible to resume without repeating completed readings. The isolated native TeX runtime and full RGB page hashes separate real fresh visual checks from mere file presence. The current review caught one arrow-label contact and a mathchoice side effect that printed one note four times; source-level probes distinguish these layout faults from manuscript readings. An explicit table of the 23 inherited new English pages avoids a provenance error when the new package already includes those translations. No cheat-sheet picture has yet been used to settle a new reading; Part A has not begun. The 85 affected English pages and 23 inherited new translations have been checked, and all 2891 bilingual source-line counts now agree.
+
+
+## Continuation44 — first manuscript decisions
+The first two full pages were read with individual native crops. Entry07 and its sigma/omicron comparison reinforced checking local letter skeletons for the repeated omega. Entry06 prevented replacing a visible minus with the mathematically desired plus; the transcription keeps the authorial sign slip. Entry05 helped separate cancellation strokes from the visible omega products, but did not make the heavily crossed operator on159/006 readable. Entry08 supported the rounded connective and demonstrative skeletons. Entry09 and image09_2 were actually viewed beside the upright connector on159/007: its vertical placement between formulas supports an inferred equality, while the sheet's horizontal barred-m examples do not fit. No entry resolved the blackened sign before naf; it is marked checked-indecipherable with both candidates and the mathematical constraint stated separately.
+
+The first two tier1 records are checking cues or explanatory remarks, not allegations of an actual error. Treating every tier1 entry as an error would misdescribe the supplied evidence; each decision first checks the actual wording and formula on the scan. Claim-location retrieval is a location aid only, because several supplied cotations point away from their quoted passage.
+
+
+### Independent page review 159/20
+- 05_struck_writing.md: Actual picture compared; surviving under-layer was distinguished from cancellation. Several old coefficients remain open, while the separated 2Dtomega sequence is readable.
+- 06_small_marks.md: Actual picture compared; attention to separate raised/low marks supported retaining the prime and explicit live numeral rather than algebraic normalization.
+- 13_the_sign_makes_no_sense_at_its_place.md: Actual picture compared; preserves ink-confirmed conflicting signs and records authorial inconsistency, rather than repairing from sense.

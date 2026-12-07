@@ -374,3 +374,27 @@ The final rebuild must still resolve whole-book boundaries for1147,1151–1152,1
 
 Record the four current builds and007 provisional workflow acceptance separately with their actual PDF/master/log/source hashes and real check outputs. `tools/check_readers.py` and `tools/check_clean_book.py` remain unchanged. An actual `complete` result from either checker must be reported only if it is produced by that checker. No strict current-reader PASS certificate or final Part R completion marker is implied by this deferred-layout account.
 
+
+
+## Continuation 44: current four-form baseline accepted for scan work
+
+Actual acceptance recorded 2026-12-07T21:25:41.955471+00:00. The four current forms were each built successfully by native LuaLaTeX, with all 2,891 source identities in exact MAP order and all 2,891 source labels resolving to actual PDF destinations. This implements the current prompt’s Part R order override. Part A may proceed.
+
+| Form | First-pass PDF pages | Boxes over 2 pt | Missing-character warnings | References require follow-up |
+|---|---:|---:|---:|---|
+| III_FR_lecture | 1410 | 0 | 0 | yes |
+| III_FR_complet | 1509 | 0 | 0 | yes |
+| III_EN_reading | 1422 | 0 | 0 | yes |
+| III_EN_full | 1517 | 0 | 0 | yes |
+
+The complete accepted baseline PDFs and actual native pass-1 transcripts are retained under `resume44/first_pass_complete/`. Per-form `resume44/*first_pass_audit.json` files give their hashes, native warnings, exact current scan-to-physical-page destinations and the structural checks performed. The ordinary `books/` outputs may receive already queued convergence passes; those are reported separately and do not postpone scan work.
+
+The preceding Telegram007 backlog remains open for the final rebuild: all 22 deferred layout cases, the six source-reading flags, and the two marker-context observations retain their recorded status. Its old physical page numbers refer to the earlier reviewed PDF; use each stable source identity and the new destination audit to locate it in these baselines. No old ISSUE or PENDING observation is changed to PASS by native compilation. Any baseline warnings in the table are additional final-rebuild items.
+
+Final work still includes the corrected-source rebuild, reference convergence, measured page fill, and the prescribed actual visual review. This workflow acceptance is not final editorial completion and does not replace either supplied completion checker.
+
+Additional native font warning: both French forms report `charset data possibly broken (too many glyphs)` while embedding the inherited `BookIIIJapaneseLabelsCompact-Regular.otf` subset used by source `67/014`. No missing-character warning was emitted. Check the actual twelve Japanese label characters at final visual review before treating this warning as harmless. No font or source-reading substitution was made in this baseline.
+
+
+## Continuation44 second-pass baseline audit
+All four native second passes completed and their actual PDF destinations were audited. Physical pages: FR reading1410; FR full1509; EN reading1422; EN full1518 (one more than its first pass1517). All forms have2891 source identities, zero boxes above2pt and zero missing characters. EN full still requests a further label pass; this is queued with the final corrected rebuild. The unchanged original reader checker printed complete. This checker result does not replace the deferred visual layout work or the outstanding manuscript task. Source-bound baseline captures predate active page changes. Full page-fill arrays are in resume44/*.baseline_audit.json.

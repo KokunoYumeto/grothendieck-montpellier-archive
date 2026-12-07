@@ -1,3 +1,9 @@
+# Continuation44 — current manuscript work
+
+All four actual baseline forms are accepted under the current prompt order. The unchanged original check_readers.py printed `complete` on 7 December2026 at21:40UTC. This is baseline reader completion, not completion of the manuscript task: check_clean_book.py correctly remains incomplete. Latest native PDFs have1410,1509,1422 and1518physical pages respectively, all2891 source identities each, zero boxes above2pt and zero missing characters. English full retains a rerun warning for the final corrected rebuild.
+
+PartA now has 47 individual decisions, 3 first-only full reads and 29 paired French/English changes. Every decision is tied to actual scan inspection and its own evidence; uncertain ink stays marked. The baseline PDFs intentionally predate these new reading changes. See CONTINUATION44.md, resume44/, DECISIONS.tsv and CHECK_EVENTS.tsv for current work. Earlier snapshots below are retained as history and do not state current completion.
+
 # Checkpoint41 complete — current007 builds next
 
 2026-12-07T13:43:24.051137+00:00

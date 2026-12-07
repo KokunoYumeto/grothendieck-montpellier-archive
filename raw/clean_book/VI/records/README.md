@@ -652,3 +652,23 @@ Continue the remaining114/006 native issues (crowded i* soit cancellation, lower
 ### Preserved attempt01 and attempt02 correction
 
 Attempt01 failed at locked_inventory on2026-12-07T20:43:51.657402+00:00 because the collector excludes the immutable one-byte refusal-test filename rollback.sqlite3-wal. No canonical post50_work, snapshot, capture, partition or remote save was created by that attempt. The original fixture and all failure records remain preserved. A separately reviewed attempt02 retains the exact fixture through a hash-bound eligible alias and explicit original-path restoration mapping, without changing collector/writer exclusions. All nine failed01 originals have exact readonly preservation copies and remain pinned. The original20:46:39UTC due floor remains unchanged; preparation and review have delayed checkpoint50, with no idle-time exclusion. Actual capture and saving remain to be performed.
+
+## Checkpoint 50 saved; continuation
+
+All three ordinary ZIP parts were durably confirmed at 2026-12-07T21:00:44+00:00. Exact member-union verification, complete physical-source exclusion and saved-byte readbacks passed. Whole capture: 1,327,385,466 bytes, SHA-256 8e9446cb7c04a4c510fbb5ae757f037de95a234217d3faae68d661e51de0414c. Saved parts total 1,333,387,010 bytes. Actual receipts and the hash-verified outgoing copy at the top level of My Drive are documented in post50_work/checkpoint50_delivery. Earlier completed checkpoints were not overwritten, renamed or deleted.
+
+Counts: DECISIONS 442, EXTRA 689, CHANGES_FR 315, CHANGES_EN 8962, FULL_READ 0, READING_FLAGS 1188, REMAINING 194, CHECK_EVENTS 1996. Resume the remaining114/006 native issues, then VI-000443–444 at115/011 and445–450 at113/012–013. Continue unresolved114/005 raised-f/chain interpretation and115/004 lines39 and77. Keep French/English paired and preserve source exposure, failures and unresolved alternatives. No FULL_READ or final-complete credit is inferred. The latest post-save Telegram poll was consumed through 6. Checkpoint 51 is due at 2026-12-07T21:45:44+00:00.
+
+##114/006 remaining native checks51
+
+Four incidental records now preserve the deletion extent at i* soit, the lower supposer/supposons ending, the overdrawn Delta/A capital and the compact simpl/ind descriptor. All remain open; six acknowledged bounded root views did not justify selecting one reading. The two line29 uncertainties are independent. English carries the alternatives; ind remains unexpanded and the awkward lower verb alternative is not repaired by grammar. Four paired change events affect three physical lines, leaving35lines in both languages. Earlier separate ink and root preferences remain unchanged. The initial wrapper-path error preceded any display and is preserved separately from the six valid observations. No failed physical account was backfilled; no FIRST, independent or FULL_READ credit is claimed. Continue ordered443–450 at their positively bound115/011 and113/012–013 leaves.
+
+## Final checkpoint 51 requested; manuscript work stopped
+
+The user explicitly requested a final checkpoint of the current state and closure of this run. The current state is preserved without further manuscript edits. This pre-capture note does not claim that later capture or saves have already succeeded. The separately labeled CLOSEOUT.zip carries actual post-capture/save/registration evidence and terminal closure metadata. No checkpoint 52 or automatic continuation is scheduled after final confirmation.
+
+Counts: DECISIONS 442, EXTRA 693, CHANGES_FR 319, CHANGES_EN 8966, FULL_READ 0, READING_FLAGS 1192, REMAINING 198, CHECK_EVENTS 2004.
+
+Current supplied checks: check_readers.py reports complete; check_clean_book.py reports not complete:28044 failures. The manuscript remains incomplete: 26,923 main TODOs have no decision; 1,115 first-only FULL_READ records are missing; six 114/006 French change-history after-text checks fail. Pending443/444 native commits and seven incidentals remain unapplied, with four mathematical events already present. The resolver fix, 113/012 ink packet, incomplete113/013 root packet, and 445–460 proof preparations are retained without completion credit.
+
+Future work requires a new user instruction. Retain all failed/excluded observations and the exact partial443/444 boundary; never repeat the four already-appended mathematical events. See the final handoff in messages/CLEAN_BOOK_VI_checkpoint_51_out.md.
