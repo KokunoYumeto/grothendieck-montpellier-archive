@@ -221,7 +221,7 @@ A Google Drive upload then received an automatic approval review rejection, citi
 
 Independent packaging audit then found that MANIFEST.tsv covers the first four supplied archives, not the continuation attachment. The packager had consequently included 15,900 unchanged physical files from supplied checkpoint 07, including 9,323 close-ups. The options were to change source evidence, remove newly authored work, or remove unchanged supplied copies with exact restoration references. The last option follows the no-unchanged-attachment rule and the requirement to restore from this checkpoint plus supplied attachments. No image was resampled or recompressed. The repack retained every original logical file through physical members, SUPPLIED_REUSE.tsv and DEDUPLICATED_PATHS.tsv; all 34,909 original logical hashes and sizes were verified. This corrects packaging only, not readings or manuscript evidence.
 
-The resulting 101,311,708-byte checkpoint was saved successfully as libfile_c1381bd94f8481919f2260b287cfff3f (SHA-256 4f52005f6778ba81ad49c59b8663bda9c387a7e3ae1ecde3498b9e2a25b12a60). Earlier published checkpoints 08–10 were not overwritten, renamed or deleted. Their supplied-copy redundancy is documented here but not repaired by violating immutability. Future checkpoints use this content-preserving supplied-file reuse policy. The 45-minute schedule remains anchored at 10:57 UTC, next checkpoint 12 at14:42 UTC; failed-save repair did not create an extra snapshot.
+The resulting 101,311,708-byte checkpoint was saved successfully as [private Library file id removed] (SHA-256 4f52005f6778ba81ad49c59b8663bda9c387a7e3ae1ecde3498b9e2a25b12a60). Earlier published checkpoints 08–10 were not overwritten, renamed or deleted. Their supplied-copy redundancy is documented here but not repaired by violating immutability. Future checkpoints use this content-preserving supplied-file reuse policy. The 45-minute schedule remains anchored at 10:57 UTC, next checkpoint 12 at14:42 UTC; failed-save repair did not create an extra snapshot.
 
 
 ## Telegram002: source recovery information, 2026-12-05T14:40:00.542607+00:00
@@ -277,7 +277,7 @@ The known invalid Space destinations were not retried, and the earlier Drive aut
 
 ## Checkpoint16 save outcome — 2026-12-05T17:44:05.668493+00:00
 
-Snapshot created 2026-12-05T17:42:00.776216+00:00; final ZIP 210822918 bytes; SHA-256 b218d7885f7cd28fdc34083003291a43cd615656a054d3643d0eae5124cfca7d. The complete scheduled save succeeded: libfile_db34fdbfd480819194168ec58ebef6c7, host file file_0000000018b881f4943b91172d7b1c7c, version 0, 210822918 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+Snapshot created 2026-12-05T17:42:00.776216+00:00; final ZIP 210822918 bytes; SHA-256 b218d7885f7cd28fdc34083003291a43cd615656a054d3643d0eae5124cfca7d. The complete scheduled save succeeded: [private Library file id removed], host file file_0000000018b881f4943b91172d7b1c7c, version 0, 210822918 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
 
 Next scheduled checkpoint is 17 at 2026-12-05T18:27:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
 
@@ -295,14 +295,14 @@ Inspection of the packaging predicate found five authored prior crop versions st
 
 ## Checkpoint17 save outcome — 2026-12-05T18:29:11.752171+00:00
 
-Snapshot created 2026-12-05T18:27:00.039934+00:00; final ZIP 229437950 bytes; SHA-256 1402b48e35f9ee0e1c46c2e06a7b18b09ae15648a2fd352f93489905544b6a0e. The complete scheduled save succeeded: libfile_8553d4fb64508191bf7c451604370690, host file file_000000000f9082438b082f2684fb2ae2, version 0, 229437950 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+Snapshot created 2026-12-05T18:27:00.039934+00:00; final ZIP 229437950 bytes; SHA-256 1402b48e35f9ee0e1c46c2e06a7b18b09ae15648a2fd352f93489905544b6a0e. The complete scheduled save succeeded: [private Library file id removed], host file file_000000000f9082438b082f2684fb2ae2, version 0, 229437950 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
 
 Next scheduled checkpoint is 18 at 2026-12-05T19:12:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
 
 
 ## Checkpoint18 save outcome — 2026-12-05T19:14:55.505384+00:00
 
-Snapshot created 2026-12-05T19:12:04.670462+00:00; final ZIP 254689633 bytes; SHA-256 3f6ef5b94ae8e6e8f5ae099bf7ea1f341bcf82242a47f1f9bf27f3f43fc9fdd2. The complete scheduled save succeeded: libfile_cf1f5a67b7b881918b12e14e702f3e93, host file file_000000008e1081f481a7fa433356024a, version 0, 254689633 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+Snapshot created 2026-12-05T19:12:04.670462+00:00; final ZIP 254689633 bytes; SHA-256 3f6ef5b94ae8e6e8f5ae099bf7ea1f341bcf82242a47f1f9bf27f3f43fc9fdd2. The complete scheduled save succeeded: [private Library file id removed], host file file_000000008e1081f481a7fa433356024a, version 0, 254689633 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
 
 Next scheduled checkpoint is 19 at 2026-12-05T19:57:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
 
@@ -314,7 +314,7 @@ Reading edition/archive.sty exposed a concrete syntax issue: in the full forms, 
 
 ## Checkpoint19 save outcome — 2026-12-05T19:59:25.523207+00:00
 
-Snapshot created 2026-12-05T19:57:00.033825+00:00; final ZIP 275786531 bytes; SHA-256 67483ba0314f95dbcc3fa77cc7e8b43dcc59fc7cacd704befb96e6849d1deda8. The complete scheduled save succeeded: libfile_64a1ed5d6ba48191a2910a90f845684f, host file file_00000000c3a481f4ad6c247f8a212dfa, version 0, 275786531 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+Snapshot created 2026-12-05T19:57:00.033825+00:00; final ZIP 275786531 bytes; SHA-256 67483ba0314f95dbcc3fa77cc7e8b43dcc59fc7cacd704befb96e6849d1deda8. The complete scheduled save succeeded: [private Library file id removed], host file file_00000000c3a481f4ad6c247f8a212dfa, version 0, 275786531 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
 
 Next scheduled checkpoint is 20 at 2026-12-05T20:42:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
 
@@ -327,7 +327,7 @@ The first copy of this note was inadvertently appended to the assembled out/OPEN
 
 ## Checkpoint20 save outcome — 2026-12-05T20:44:27.393600+00:00
 
-Snapshot created 2026-12-05T20:42:00.031940+00:00; final ZIP 300017907 bytes; SHA-256 498cd52ee0b879e245ac3b676fbf172b576843d4d90ace7100931f1badc23382. The complete scheduled save succeeded: libfile_5d8a9f02bd0481918a2a1a8bc3806d0a, host file file_00000000f89881f487b94961f6e0de7a, version 0, 300017907 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+Snapshot created 2026-12-05T20:42:00.031940+00:00; final ZIP 300017907 bytes; SHA-256 498cd52ee0b879e245ac3b676fbf172b576843d4d90ace7100931f1badc23382. The complete scheduled save succeeded: [private Library file id removed], host file file_00000000f89881f487b94961f6e0de7a, version 0, 300017907 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
 
 Next scheduled checkpoint is 21 at 2026-12-05T21:27:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
 
@@ -354,14 +354,14 @@ The retry remains checkpoint21, the same scheduled45-minute snapshot. The packag
 
 ## Checkpoint21 save outcome — 2026-12-05T21:34:29.150483+00:00
 
-Snapshot created 2026-12-05T21:29:35.786923+00:00; final ZIP 318382230 bytes; SHA-256 5b1aca08c4ceb810fa260bda7139adf3fef5f2bb48e8f8a6661487d7fade1df3. The complete scheduled save succeeded: libfile_a071e1b1880c8191860b3ff02246e4c2, host file file_0000000032f482439e2ffaa136c3f330, version 0, 318382230 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+Snapshot created 2026-12-05T21:29:35.786923+00:00; final ZIP 318382230 bytes; SHA-256 5b1aca08c4ceb810fa260bda7139adf3fef5f2bb48e8f8a6661487d7fade1df3. The complete scheduled save succeeded: [private Library file id removed], host file file_0000000032f482439e2ffaa136c3f330, version 0, 318382230 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
 
 Next scheduled checkpoint is 22 at 2026-12-05T22:12:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
 
 
 ## Checkpoint22 save outcome — 2026-12-05T22:14:35.115118+00:00
 
-Snapshot created 2026-12-05T22:12:00.038118+00:00; final ZIP 341071369 bytes; SHA-256 f3fee5e58dd189f897d2421a8090f722d7515b59ae8457fb9c8718d3be45fe31. The complete scheduled save succeeded: libfile_a9506e9351e88191bc3f4b56636ad1de, host file file_00000000022c81f49534643f495987c1, version 0, 341071369 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+Snapshot created 2026-12-05T22:12:00.038118+00:00; final ZIP 341071369 bytes; SHA-256 f3fee5e58dd189f897d2421a8090f722d7515b59ae8457fb9c8718d3be45fe31. The complete scheduled save succeeded: [private Library file id removed], host file file_00000000022c81f49534643f495987c1, version 0, 341071369 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
 
 Next scheduled checkpoint is 23 at 2026-12-05T22:57:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
 
@@ -381,7 +381,7 @@ The scheduled integration stopped before source ZIP creation at I-015828 because
 
 ## Checkpoint23 save outcome — 2026-12-05T23:01:16.214984+00:00
 
-Snapshot created 2026-12-05T22:58:58.469715+00:00; final ZIP 366673782 bytes; SHA-256 c1db389aef89e4205cf8681e7d990453646f82b30c512c7d61ac2a79bdfe1936. The complete scheduled save succeeded: libfile_8a41c089e5e881919212c38f3e83d94e, host file file_000000006e0c8243b5153d1d4f227fe3, version 0, 366673782 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+Snapshot created 2026-12-05T22:58:58.469715+00:00; final ZIP 366673782 bytes; SHA-256 c1db389aef89e4205cf8681e7d990453646f82b30c512c7d61ac2a79bdfe1936. The complete scheduled save succeeded: [private Library file id removed], host file file_000000006e0c8243b5153d1d4f227fe3, version 0, 366673782 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
 
 Next scheduled checkpoint is 24 at 2026-12-05T23:42:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
 
@@ -403,7 +403,7 @@ Preflight found one stale historical French after-cell, I-005324 on29/061 line20
 
 ## Checkpoint24 save outcome — 2026-12-05T23:48:09.462826+00:00
 
-Snapshot created 2026-12-05T23:42:00.052624+00:00; final ZIP 386739540 bytes; SHA-256 4d53d8c4a7e94b7b00a33123f95f39ff57bcdf9832629cf409c624548d1e7000. The complete scheduled save succeeded: libfile_7f35f17dfba48191a3ce19047ceadad1, host file file_000000006a5c82439b77ef3613ee743c, version 0, 386739540 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+Snapshot created 2026-12-05T23:42:00.052624+00:00; final ZIP 386739540 bytes; SHA-256 4d53d8c4a7e94b7b00a33123f95f39ff57bcdf9832629cf409c624548d1e7000. The complete scheduled save succeeded: [private Library file id removed], host file file_000000006a5c82439b77ef3613ee743c, version 0, 386739540 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
 
 Next scheduled checkpoint is 25 at 2026-12-06T00:27:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
 
@@ -414,7 +414,7 @@ Next scheduled checkpoint is 25 at 2026-12-06T00:27:00+00:00; readers freeze two
 
 ## Checkpoint25 save outcome — 2026-12-06T00:30:28.082891+00:00
 
-Snapshot created 2026-12-06T00:27:00.079967+00:00; final ZIP 406010879 bytes; SHA-256 bfba3f4e20afb5bc67d85bbb5ee6abf45fd059a622377bb9c64941d3fc66a511. The complete scheduled save succeeded: libfile_98d75ee3099081918ddfae0674b8c81f, host file file_00000000215081f49101db8b4d65fb81, version 0, 406010879 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
+Snapshot created 2026-12-06T00:27:00.079967+00:00; final ZIP 406010879 bytes; SHA-256 bfba3f4e20afb5bc67d85bbb5ee6abf45fd059a622377bb9c64941d3fc66a511. The complete scheduled save succeeded: [private Library file id removed], host file file_00000000215081f49101db8b4d65fb81, version 0, 406010879 bytes. Returned extended attributes were applied to the original local ZIP and read back. No reason for any change from earlier save failures is assumed.
 
 Next scheduled checkpoint is 26 at 2026-12-06T01:12:00+00:00; readers freeze two minutes before it. The snapshot itself remains immutable, so this post-save outcome is recorded outside it for the next cumulative snapshot.
 
@@ -494,7 +494,7 @@ Checkpoint28 first packaging attempt stopped before staging because added/CHEATS
 
 ## Checkpoint28 save outcome — 2026-12-06T18:10:20.733322+00:00
 
-The immutable77,404,673-byte whole ZIP was saved once successfully as libfile_c1b996504cf8819183befaffbad3536b, host file file_000000003e5c824399b9e3e5a4165a5e, version0. SHA256cee1a16664cb8a63e18710fd8bae2daf590f2c2e2fb1625078a0597f82794a39. All returned extended attributes and the Library identity were applied and read back. The archive was not modified after saving. Readers resumed immediately after the immutable ZIP passed payload/CRC/name checks. Next scheduled checkpoint29 remains2026-12-06T18:53:30UTC.
+The immutable77,404,673-byte whole ZIP was saved once successfully as [private Library file id removed], host file file_000000003e5c824399b9e3e5a4165a5e, version0. SHA256cee1a16664cb8a63e18710fd8bae2daf590f2c2e2fb1625078a0597f82794a39. All returned extended attributes and the Library identity were applied and read back. The archive was not modified after saving. Readers resumed immediately after the immutable ZIP passed payload/CRC/name checks. Next scheduled checkpoint29 remains2026-12-06T18:53:30UTC.
 
 
 ## Checkpoint29 continuation — 2026-12-06T18:52:40.817662+00:00
@@ -522,7 +522,7 @@ Telegrams001–005 remain incorporated. The checkpoint-time listing contains no 
 
 ## Checkpoint29 save outcome — 2026-12-06T18:54:18.813981+00:00
 
-The immutable cumulative ZIP was saved once successfully:94757978bytes,SHA25684ea16314b13c8bc6899fd8f35f2ed3a896b0fab41cc6d2cb55593e69df8c818;Library libfile_23b587b5c9d08191b753b896ebadfdf1,backing file_0000000062a481f4ab669ff2cdd0cf51,version0. Its97682 logical files are represented by2998 payload files,92461 exact supplied-source references and2223 exact duplicate references. ZIP member uniqueness,CRC,and every payload size/SHA passed. Returned extended attributes and the Library identity were applied to the original local ZIP and read back. The immediate save-time telegram listing still contained001–005 only. No Drive write was attempted. This post-save receipt remains outside the immutable archive for the next cumulative snapshot. Readers resume from their pending whole pages; next checkpoint30 is due2026-12-06T19:38:30UTC.
+The immutable cumulative ZIP was saved once successfully:94757978bytes,SHA25684ea16314b13c8bc6899fd8f35f2ed3a896b0fab41cc6d2cb55593e69df8c818;Library [private Library file id removed],backing file_0000000062a481f4ab669ff2cdd0cf51,version0. Its97682 logical files are represented by2998 payload files,92461 exact supplied-source references and2223 exact duplicate references. ZIP member uniqueness,CRC,and every payload size/SHA passed. Returned extended attributes and the Library identity were applied to the original local ZIP and read back. The immediate save-time telegram listing still contained001–005 only. No Drive write was attempted. This post-save receipt remains outside the immutable archive for the next cumulative snapshot. Readers resume from their pending whole pages; next checkpoint30 is due2026-12-06T19:38:30UTC.
 
 
 ## Checkpoint30 continuation — 2026-12-06T19:37:08.678229+00:00
@@ -552,7 +552,7 @@ Unfinished pages in active batches0012–0015 remain explicitly pending. Prepara
 
 ## Checkpoint30 successful save — 2026-12-06T19:39:23.640952+00:00
 
-The immutable cumulative ZIP contains 115293489 bytes, SHA256 a69db8c23a3d5d32bf15262e26257157e83d58b99b7754f0e719da576ccced1e. Its save succeeded as libfile_6917391b70b881919fc75337f24cc25d, backing file file_00000000e43c8243976dce9f0be68175, version 0. Every returned extended attribute and the identity attribute were applied and read back. No Drive write or approval retry was made. This post-save receipt remains outside the immutable archive for the next cumulative snapshot. Next scheduled checkpoint31: 2026-12-06T20:23:30+00:00; work resumes at the pending whole pages.
+The immutable cumulative ZIP contains 115293489 bytes, SHA256 a69db8c23a3d5d32bf15262e26257157e83d58b99b7754f0e719da576ccced1e. Its save succeeded as [private Library file id removed], backing file file_00000000e43c8243976dce9f0be68175, version 0. Every returned extended attribute and the identity attribute were applied and read back. No Drive write or approval retry was made. This post-save receipt remains outside the immutable archive for the next cumulative snapshot. Next scheduled checkpoint31: 2026-12-06T20:23:30+00:00; work resumes at the pending whole pages.
 
 
 ## Checkpoint 31 continuation — 2026-12-06T20:20:51.243536+00:00
@@ -588,7 +588,7 @@ Pending assigned work: resume27_scan_0016: 44 pending, next 42/005; resume27_sca
 
 ## Checkpoint31 successful save — 2026-12-06T20:24:33.872418+00:00
 
-The immutable cumulative ZIP contains 133572684 bytes, SHA256 a3ff6a9f6e6dbb4b9df11721e9fd89188326b87e67eaedc4ddcf7af3687a2bd7. Its save succeeded as libfile_7270e3b469ac8191b7a0647a98802b4d, backing file file_000000002fb88243a6c8e4ff7d809942, version 0. Every returned extended attribute and the identity attribute were applied and read back. No Drive write or approval retry was made. This post-save receipt remains outside the immutable archive for the next cumulative snapshot. Next scheduled checkpoint32: 2026-12-06T21:08:30+00:00; work resumes at the pending whole pages.
+The immutable cumulative ZIP contains 133572684 bytes, SHA256 a3ff6a9f6e6dbb4b9df11721e9fd89188326b87e67eaedc4ddcf7af3687a2bd7. Its save succeeded as [private Library file id removed], backing file file_000000002fb88243a6c8e4ff7d809942, version 0. Every returned extended attribute and the identity attribute were applied and read back. No Drive write or approval retry was made. This post-save receipt remains outside the immutable archive for the next cumulative snapshot. Next scheduled checkpoint32: 2026-12-06T21:08:30+00:00; work resumes at the pending whole pages.
 
 ## Telegram006 — 2026-12-06T20:39:51.393564+00:00
 
@@ -639,7 +639,7 @@ CP33 was originally due 21:53:30 UTC. Failed packaging and subsequent file losse
 
 ## CP33 actual save receipt
 
-Cumulative checkpoint 33 was actually saved at 2026-12-06T23:12:14.176667+00:00. Its 151,280,467 bytes have SHA256 38591b029977945a556f8ea052282b87396039535d8b88817cad89da0b9c3291. The actual Library file ID is libfile_25ec2dfbdbf48191b7c392842d3f72b8. All 101,539 CP32 logical paths and all 5,209 original payload identities are preserved within 101,562 logical files; all 5,236 ZIP members passed CRC/size/SHA checks. No new manuscript row is credited by this checkpoint. The next future original anchored window is 2026-12-06T23:23:30Z. Continue the task. This post-save receipt is outside the already saved immutable ZIP and will be included in the next cumulative snapshot.
+Cumulative checkpoint 33 was actually saved at 2026-12-06T23:12:14.176667+00:00. Its 151,280,467 bytes have SHA256 38591b029977945a556f8ea052282b87396039535d8b88817cad89da0b9c3291. The actual Library file ID is [private Library file id removed]. All 101,539 CP32 logical paths and all 5,209 original payload identities are preserved within 101,562 logical files; all 5,236 ZIP members passed CRC/size/SHA checks. No new manuscript row is credited by this checkpoint. The next future original anchored window is 2026-12-06T23:23:30Z. Continue the task. This post-save receipt is outside the already saved immutable ZIP and will be included in the next cumulative snapshot.
 
 
 ## Current checkpoint 34 status
@@ -662,42 +662,42 @@ Read at 2026-12-06T23:27:30.999273+00:00. Exact original1320bytes saved at work/
 
 ## CP34 actual save receipt
 
-The cumulative checkpoint was actually saved and verified at 2026-12-06T23:29:16.209151+00:00: 161,299,248 bytes, SHA256 737470685570722b5aa09107b5500b9a410269a8694f753225da3e3330f95030, Library file libfile_1e26f1de644c8191bf64549befd9e36b. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T00:08:30Z. Continue the task; this save is not a claim of manuscript completion.
+The cumulative checkpoint was actually saved and verified at 2026-12-06T23:29:16.209151+00:00: 161,299,248 bytes, SHA256 737470685570722b5aa09107b5500b9a410269a8694f753225da3e3330f95030, Library file [private Library file id removed]. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T00:08:30Z. Continue the task; this save is not a claim of manuscript completion.
 
 
 ## CP35 actual save receipt
 
-The cumulative checkpoint was actually saved and verified at 2026-12-07T00:13:06.819692+00:00: 188,414,904 bytes, SHA256 39f6d10946f697514f3a2cbc29fb35dc86569ba4827c89e1140b4de8bc3bf362, Library file libfile_c2787b06d18481919ae10d991e312398. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T00:53:30Z. Continue the task; this save is not a claim of manuscript completion.
+The cumulative checkpoint was actually saved and verified at 2026-12-07T00:13:06.819692+00:00: 188,414,904 bytes, SHA256 39f6d10946f697514f3a2cbc29fb35dc86569ba4827c89e1140b4de8bc3bf362, Library file [private Library file id removed]. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T00:53:30Z. Continue the task; this save is not a claim of manuscript completion.
 
 
 ## CP36 actual save receipt
 
-The cumulative checkpoint was actually saved and verified at 2026-12-07T00:54:52.682981+00:00: 212,357,011 bytes, SHA256 71a70679bb44c93c60451fd914c0cad40ff5c3a601d4409cf763a5d9fe8df3bd, Library file libfile_32e6303538848191ba52fdd786122787. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T01:38:30Z. Continue the task; this save is not a claim of manuscript completion.
+The cumulative checkpoint was actually saved and verified at 2026-12-07T00:54:52.682981+00:00: 212,357,011 bytes, SHA256 71a70679bb44c93c60451fd914c0cad40ff5c3a601d4409cf763a5d9fe8df3bd, Library file [private Library file id removed]. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T01:38:30Z. Continue the task; this save is not a claim of manuscript completion.
 
 
 ## CP37 actual save receipt
 
-The cumulative checkpoint was actually saved and verified at 2026-12-07T01:39:57.549219+00:00: 237,692,667 bytes, SHA256 d1c3a5f0233c2c6d554748a00b88c9528497a0eab00fd3439448e5d024cee49b, Library file libfile_e28d0192a9208191a47fc70d11516e04. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T02:23:30Z. Continue the task; this save is not a claim of manuscript completion.
+The cumulative checkpoint was actually saved and verified at 2026-12-07T01:39:57.549219+00:00: 237,692,667 bytes, SHA256 d1c3a5f0233c2c6d554748a00b88c9528497a0eab00fd3439448e5d024cee49b, Library file [private Library file id removed]. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T02:23:30Z. Continue the task; this save is not a claim of manuscript completion.
 
 
 ## CP38 actual save receipt
 
-The cumulative checkpoint was actually saved and verified at 2026-12-07T02:24:59.327330+00:00: 263,055,831 bytes, SHA256 599fcd9e0c0f489095783b9fe45ba3df344a9bdd2b73653bf303048ebc26c8dc, Library file libfile_851f873b7f0c8191ac86448d07beed8d. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T03:08:30Z. Continue the task; this save is not a claim of manuscript completion.
+The cumulative checkpoint was actually saved and verified at 2026-12-07T02:24:59.327330+00:00: 263,055,831 bytes, SHA256 599fcd9e0c0f489095783b9fe45ba3df344a9bdd2b73653bf303048ebc26c8dc, Library file [private Library file id removed]. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T03:08:30Z. Continue the task; this save is not a claim of manuscript completion.
 
 
 ## CP39 actual save receipt
 
-The cumulative checkpoint was actually saved and verified at 2026-12-07T03:10:30.779379+00:00: 293,456,459 bytes, SHA256 9854534863b17601b2c092ab4d16047e0a15f15a1409996a5756c70d324ed65e, Library file libfile_0ef7b2deef888191ae0935b65904a53a. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T03:53:30Z. Continue the task; this save is not a claim of manuscript completion.
+The cumulative checkpoint was actually saved and verified at 2026-12-07T03:10:30.779379+00:00: 293,456,459 bytes, SHA256 9854534863b17601b2c092ab4d16047e0a15f15a1409996a5756c70d324ed65e, Library file [private Library file id removed]. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T03:53:30Z. Continue the task; this save is not a claim of manuscript completion.
 
 
 ## CP40 actual save receipt
 
-The cumulative checkpoint was actually saved and verified at 2026-12-07T03:55:09.433791+00:00: 327,768,846 bytes, SHA256 a9d6520436a4b09165631e1c44aba3e8ca1142d4fca84c9ae9ef9701ad6fab69, Library file libfile_78d1ccfe05508191b3a8d7a14fabe115. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T04:38:30Z. Continue the task; this save is not a claim of manuscript completion.
+The cumulative checkpoint was actually saved and verified at 2026-12-07T03:55:09.433791+00:00: 327,768,846 bytes, SHA256 a9d6520436a4b09165631e1c44aba3e8ca1142d4fca84c9ae9ef9701ad6fab69, Library file [private Library file id removed]. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T04:38:30Z. Continue the task; this save is not a claim of manuscript completion.
 
 
 ## CP41 actual save receipt
 
-The cumulative checkpoint was actually saved and verified at 2026-12-07T04:40:16.886086+00:00: 371,315,423 bytes, SHA256 6d019ac136417be2bfb09db40508caf61f201b72b9fb98e24762d743a69907a7, Library file libfile_2aba3dc0a9748191af785af545ee4074. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T05:23:30Z. Continue the task; this save is not a claim of manuscript completion.
+The cumulative checkpoint was actually saved and verified at 2026-12-07T04:40:16.886086+00:00: 371,315,423 bytes, SHA256 6d019ac136417be2bfb09db40508caf61f201b72b9fb98e24762d743a69907a7, Library file [private Library file id removed]. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T05:23:30Z. Continue the task; this save is not a claim of manuscript completion.
 
 
 ## CP42 later storage preparation
@@ -707,12 +707,12 @@ The initial archive-only preparation above is historical. The actual later root 
 
 ## CP42 actual save receipt
 
-The cumulative checkpoint was actually saved and verified at 2026-12-07T05:44:09.987643+00:00: 417,132,053 bytes, SHA256 0a22f7297618383a63c2527a988d90b1c0a81cdfdc7059a8398168a80a17bcf6, Library file libfile_238d7fe264b88191a99c0391c117f191. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T06:08:30Z. Continue the task; this save is not a claim of manuscript completion.
+The cumulative checkpoint was actually saved and verified at 2026-12-07T05:44:09.987643+00:00: 417,132,053 bytes, SHA256 0a22f7297618383a63c2527a988d90b1c0a81cdfdc7059a8398168a80a17bcf6, Library file [private Library file id removed]. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T06:08:30Z. Continue the task; this save is not a claim of manuscript completion.
 
 
 ## CP43 actual save receipt
 
-The cumulative checkpoint was actually saved and verified at 2026-12-07T06:17:03.531579+00:00: 468,845,020 bytes, SHA256 9ac6d5fc86092f8273e24dad2702f6317efa0983b766105773abbd9d4aea0e1f, Library file libfile_18150b8457d8819185898c3c7d6a2e46. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T06:53:30Z. Continue the task; this save is not a claim of manuscript completion.
+The cumulative checkpoint was actually saved and verified at 2026-12-07T06:17:03.531579+00:00: 468,845,020 bytes, SHA256 9ac6d5fc86092f8273e24dad2702f6317efa0983b766105773abbd9d4aea0e1f, Library file [private Library file id removed]. Its ZIP was already immutable before this post-save receipt was written. The next future original anchored window is 2026-12-07T06:53:30Z. Continue the task; this save is not a claim of manuscript completion.
 
 
 ## resume08_added_early

@@ -4,7 +4,7 @@
 
 The fresh direct Drive listing at2026-12-06 01:19:05 UTC contains only the already consumed CLEAN_BOOK_IV_in_001.md. Its exact receipt is recovery_admin/CHECKPOINT15_TELEGRAM_LIST_RECEIPT.json, SHA2565cae817a68b75941ece144f285375440ba92775a9b00d97263e65b845bfa4607. No later message was present. The user has authorized immediate direct Drive preservation of completed work.
 
-Checkpoint14 was captured at2026-12-06T00:39:31.600507+00:00 and is fully saved. Its original951,825,998-byte ZIP remains at /tmp/CLEAN_BOOK_IV_checkpoint14_archive/CLEAN_BOOK_IV_checkpoint_14.zip, SHA256bd003baed371c68a7be87de257722e7a0ad3221a103d6748d2cc6970b84185cc. Its ten ordered remote parts and control files have verified identities. The actual first part was downloaded and checked; every staged part was included in the continuous complete-size/SHA calculation and checked against the retained original before derived transport retirement. The index is https://docs.google.com/document/d/1o4lqmzvPMaPiHtKIDS-GafgYzw25_b08/edit and verification is https://drive.google.com/file/d/1OUrRIdoXGbAskqTFgGbAQqzY5XPBGDeE/view . Checkpoint15 is due at01:24:31.600507 UTC; its later snapshot and transport receipts record the actual results.
+Checkpoint14 was captured at2026-12-06T00:39:31.600507+00:00 and is fully saved. Its original951,825,998-byte ZIP remains at /tmp/CLEAN_BOOK_IV_checkpoint14_archive/CLEAN_BOOK_IV_checkpoint_14.zip, SHA256bd003baed371c68a7be87de257722e7a0ad3221a103d6748d2cc6970b84185cc. Its ten ordered remote parts and control files have verified identities. The actual first part was downloaded and checked; every staged part was included in the continuous complete-size/SHA calculation and checked against the retained original before derived transport retirement. The index is [private Drive link removed] and verification is [private Drive link removed] . Checkpoint15 is due at01:24:31.600507 UTC; its later snapshot and transport receipts record the actual results.
 
 ## Applied repairs and standards
 
@@ -18,9 +18,9 @@ The current French reading PDF has968 physical pages and all1,818 required sourc
 
 The complete accepted-form package, standalone PDF and save postamble are saved and actually downloaded back from Drive. All724 ZIP members passed SHA256/CRC, and the standalone PDF matches its ZIP member exactly:
 
-- Package: https://drive.google.com/file/d/1ZH2G2Pr8RBCwS8q45o2vGgossdhsqwsn/view ;72,764,752bytes, SHA256e2b134a511c4f172e4e7c674ec9ecf02fdb71eb605cdaa7037cdcd78ecc2d9f2.
-- PDF: https://drive.google.com/file/d/1NdZZmu1RkixeKemBhWJ6-Vuc4QprvW9v/view ;6,692,761bytes, SHA25623f4d6cad113a0f333a9e6d7b9d12aa904f286be744a38a406fa88c1ada4e13e.
-- Save postamble: https://drive.google.com/file/d/1cZj5shzwI9lMyGyuPQHciNSU-sGNvSE6/view .
+- Package: [private Drive link removed] ;72,764,752bytes, SHA256e2b134a511c4f172e4e7c674ec9ecf02fdb71eb605cdaa7037cdcd78ecc2d9f2.
+- PDF: [private Drive link removed] ;6,692,761bytes, SHA25623f4d6cad113a0f333a9e6d7b9d12aa904f286be744a38a406fa88c1ada4e13e.
+- Save postamble: [private Drive link removed] .
 
 ## French full017 review completed with four defects
 

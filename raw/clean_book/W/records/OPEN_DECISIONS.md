@@ -20,7 +20,7 @@ It also stated:
 The exact file metadata supplied with that status was:
 
 ```json
-{"attached_files":[{"uploaded_name":"CLEAN_BOOK_W_part02.zip","status":"unavailable","library_file_id":"libfile_ef531a52807c8191a3b2162c2f0f034b"}]}
+{"attached_files":[{"uploaded_name":"CLEAN_BOOK_W_part02.zip","status":"unavailable","library_file_id":"[private Library file id removed]"}]}
 ```
 
 This was the environment's attachment listing/materialization handoff, before this run opened or unpacked an attachment. It did not supply a workspace path for part02. It did not report a ZIP parsing error, a decompression error, an exception code, or a cause for the unavailable status. The original part02 ZIP has never been available to this run, and it has not been read or unpacked. The quoted status words remain visible in the session's attachment record; they have not been reconstructed from a later filesystem error.
@@ -96,7 +96,7 @@ The attachment handoff reported these exact words:
 
 > See file entries with status unavailable below.
 
-The missing file was `CLEAN_BOOK_W_SCANS_REMAINING_part01.zip`, metadata status `unavailable`, Library file id `libfile_d357a511a90c8191b568265fdb7465f9`; no local path or byte count was provided. This status preceded opening or unpacking the archives. The environment supplied no cause for that handoff failure. Its later authenticated Drive copy is 446,145,751 bytes, and the connector returned: `HTTP error prior to action invocation. HTTPException: 413: File too large to download: 446145751 bytes exceeds the 268435456-byte limit.` No approval window was requested. The attachment record and each available file's measured bytes and SHA-256 are in `work/continuation_cp20/ATTACHMENT_AND_RESTORE_RECEIPT.json`.
+The missing file was `CLEAN_BOOK_W_SCANS_REMAINING_part01.zip`, metadata status `unavailable`, Library file id `[private Library file id removed]`; no local path or byte count was provided. This status preceded opening or unpacking the archives. The environment supplied no cause for that handoff failure. Its later authenticated Drive copy is 446,145,751 bytes, and the connector returned: `HTTP error prior to action invocation. HTTPException: 413: File too large to download: 446145751 bytes exceeds the 268435456-byte limit.` No approval window was requested. The attachment record and each available file's measured bytes and SHA-256 are in `work/continuation_cp20/ATTACHMENT_AND_RESTORE_RECEIPT.json`.
 
 | Available attachment | Measured bytes |
 |---|---:|

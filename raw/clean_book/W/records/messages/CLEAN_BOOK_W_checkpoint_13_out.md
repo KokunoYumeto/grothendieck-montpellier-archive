@@ -25,7 +25,7 @@ It also stated:
 The exact file metadata supplied with that status was:
 
 ```json
-{"attached_files":[{"uploaded_name":"CLEAN_BOOK_W_part02.zip","status":"unavailable","library_file_id":"libfile_ef531a52807c8191a3b2162c2f0f034b"}]}
+{"attached_files":[{"uploaded_name":"CLEAN_BOOK_W_part02.zip","status":"unavailable","library_file_id":"[private Library file id removed]"}]}
 ```
 
 This was the environment's attachment listing/materialization handoff, before this run opened or unpacked an attachment. It did not supply a workspace path for part02. It did not report a ZIP parsing error, a decompression error, an exception code, or a cause for the unavailable status. The original part02 ZIP has never been available to this run, and it has not been read or unpacked. The quoted status words remain visible in the session's attachment record; they have not been reconstructed from a later filesystem error.

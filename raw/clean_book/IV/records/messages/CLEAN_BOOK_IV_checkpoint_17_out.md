@@ -6,8 +6,8 @@ The direct Drive folder listing recorded at 2026-12-06 02:51:24 UTC contains onl
 
 Checkpoint16 was captured at 2026-12-06T02:10:39.757191+00:00 and is fully saved as thirteen ordered parts and its control files. Its retained complete archive is 1,231,269,302 bytes, SHA256 89d320ed507b07c6a05d726d4dea67f2a9e75c0ab4ee092dc4a1a877a5c6e040. Checkpoint17 is due at 02:55:39.757191 UTC. Its separate packaging and transport receipts will record the actual capture time, archive identity and completed saves; this report does not claim a future upload.
 
-- Checkpoint16 download index: https://docs.google.com/document/d/1bmG5rK7LLval7Rhy6ZI0QQIpMH8kw0b0/edit .
-- Checkpoint16 transport verification: https://drive.google.com/file/d/1UmajIepOvJI-PQ1HpAEYUomwHnx6LrdS/view .
+- Checkpoint16 download index: [private Drive link removed] .
+- Checkpoint16 transport verification: [private Drive link removed] .
 
 ## Current canonical source state
 
@@ -17,12 +17,12 @@ The application completed at 02:31:23.171122 UTC. APPLIED.json has SHA256 83df46
 
 | Source | Applied presentation repair | Preserved completed packet |
 |---|---|---|
-| 69/087 | Move the full-mode unsure 4-prime label by +3 TeX pt in x. Reading pixels and all original drawing commands retain their recorded exact correspondences. | https://drive.google.com/file/d/1ndNuaJOLtHCHUsMeY4RI2WWQ2QsjMK9n/view |
-| 83/209 | Four fixed-metric label translations clear the cube/projection contacts, including the separately observed equals/a-prime contact. The selected trial moves 17 glyphs per mode with its other object maps retained. | https://drive.google.com/file/d/1sL96ikaPd_jrkAXx0v7vNd4YOYWWO1QX/view |
-| 85/062 | Selected candidate003 retains the ellipse vertical-radius change .50cm to .72cm, with the original center and horizontal radius. Eight empty-atom insertions before unchanged deletion wrappers confine the measured full-mode cancellation extents. Original glyphs, fonts and links retain their identities. | https://drive.google.com/file/d/1o_L644g2dAaj9U72OOB5MHoZkBiHZ0U5/view |
-| 85/065 | One empty ordinary math atom confines the cancellation stroke to the unchanged deleted C, leaving live C_0 clear. Original glyphs, fonts and links retain their identities; reading pixels remain exact. | https://drive.google.com/file/d/1eSw159uzslSJ--EpVsj89jA2SFCEl6K8/view |
+| 69/087 | Move the full-mode unsure 4-prime label by +3 TeX pt in x. Reading pixels and all original drawing commands retain their recorded exact correspondences. | [private Drive link removed] |
+| 83/209 | Four fixed-metric label translations clear the cube/projection contacts, including the separately observed equals/a-prime contact. The selected trial moves 17 glyphs per mode with its other object maps retained. | [private Drive link removed] |
+| 85/062 | Selected candidate003 retains the ellipse vertical-radius change .50cm to .72cm, with the original center and horizontal radius. Eight empty-atom insertions before unchanged deletion wrappers confine the measured full-mode cancellation extents. Original glyphs, fonts and links retain their identities. | [private Drive link removed] |
+| 85/065 | One empty ordinary math atom confines the cancellation stroke to the unchanged deleted C, leaving live C_0 clear. Original glyphs, fonts and links retain their identities; reading pixels remain exact. | [private Drive link removed] |
 
-All four packet archives were actually downloaded and checked by member SHA256 and CRC. The combined application archive is also saved and raw-verified: https://drive.google.com/file/d/1Lyls55Cfvv-3y4tByCVkz-fFVQPM7xme/view . It contains 161 members, 2,580,400 bytes, SHA256 94190b5be2c809625f88f8d5ad8333da0564422d8f90e8d07a6a924261e750a0.
+All four packet archives were actually downloaded and checked by member SHA256 and CRC. The combined application archive is also saved and raw-verified: [private Drive link removed] . It contains 161 members, 2,580,400 bytes, SHA256 94190b5be2c809625f88f8d5ad8333da0564422d8f90e8d07a6a924261e750a0.
 
 The application recorder closed at 02:33:17.099573 UTC. Seven computation/source events were appended, and the previous CHECK_EVENTS.tsv, OPEN_DECISIONS.md and FEEDBACK.md bytes remain exact prefixes. No manuscript reading change is asserted by these presentation repairs.
 
@@ -43,8 +43,8 @@ The historical 161-6 French-full nonzero article overflow remains in its unchang
 - REFRESH_VERIFICATION.json: SHA256 966a40cdde9363ae6b9e72611d438bad60c76d3a8aca8bab021d140096d13f07.
 - Independent 184-row VERIFIED.json: SHA256 f62bd3f499cbde5d8020730c447dcd4b1296e95712678a8eb0b8702176c0137c.
 - Current ledger: SHA256 b92fc4fe68fe966b2080d84bbf69f2ba7957479a081b0623826a9b21944afcb7.
-- Completed result ZIP: https://drive.google.com/file/d/11LfFD9lbvD3FMaIvIXO3q9TE1a1HwZdK/view ; 13,315,598 bytes, 347 members, SHA256 d7f1690d88e67ad8e461720b004f9766975f6bda2c2850105fb51a6eef017ffa.
-- Completed save postamble: https://drive.google.com/file/d/1SU2z0tqR8GjAguSaaD2OVFMEDisW-SJ2/view .
+- Completed result ZIP: [private Drive link removed] ; 13,315,598 bytes, 347 members, SHA256 d7f1690d88e67ad8e461720b004f9766975f6bda2c2850105fb51a6eef017ffa.
+- Completed save postamble: [private Drive link removed] .
 
 Both standard artifacts were downloaded back and checked. SAVE_CLOSURE.json has SHA256 763183fc49726900e8c1fb755b8f659a60b7ec619c5f3cc1ca44bb9349f45663.
 
@@ -54,9 +54,9 @@ The current French reading book contains 968 physical pages and all 1,818 source
 
 The accepted PDF has 6,692,787 bytes and SHA256 3536001f1a6296928c72af2f51f508d50153e46a12cb258e2a105c8c1ae4c5be. Its current acceptance receipt has SHA256 e96b3e1ac7931f3333e579b23758fb66d22f0cd19d87287f64a5d2e32ff647f1.
 
-- Complete accepted package: https://drive.google.com/file/d/1V45y94a4APtON1dWt_bDYz4hTcA6dunz/view ; 74,588,926 bytes, 753 members, SHA256 3764702141260f5fb713fc0e489932aae00993f9c386a05d8ff4f6a69a27943d.
-- Standalone accepted PDF: https://drive.google.com/file/d/1cm2K4xKQBs6SGLbYutdIa2TlFEay4yOa/view .
-- Save postamble: https://drive.google.com/file/d/1kDmhmEWL1DoReILH8IUp9Sut1oDllBHr/view .
+- Complete accepted package: [private Drive link removed] ; 74,588,926 bytes, 753 members, SHA256 3764702141260f5fb713fc0e489932aae00993f9c386a05d8ff4f6a69a27943d.
+- Standalone accepted PDF: [private Drive link removed] .
+- Save postamble: [private Drive link removed] .
 
 All three saves passed actual downloaded-byte verification. The final SAVE_CLOSURE.json, closed 02:50:25.514483 UTC, has SHA256 61d9815ae064790372f89e45fe0a0391cc01d6117f316f1e133ac76a0ba3e9de.
 

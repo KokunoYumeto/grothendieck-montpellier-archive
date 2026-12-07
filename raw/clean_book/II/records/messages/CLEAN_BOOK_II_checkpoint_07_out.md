@@ -2,7 +2,7 @@
 
 At the previous scheduled boundary we received no message after telegram 001. Work resumed at II-000098.
 
-Checkpoint 06, frozen at 15:34 UTC, has been durably saved as libfile_0b833e215fbc8191b56398432464daab. Recovery uses delivered checkpoint 05 and original inputs. A cold recovery using 59 original scans reproduced the 376,185,693-byte native checkpoint exactly. The native restoration checked all 7,216 inputs, 13,770 frozen payloads, 63,502 aliases and 567 local links, including all four Part R editions.
+Checkpoint 06, frozen at 15:34 UTC, has been durably saved as [private Library file id removed]. Recovery uses delivered checkpoint 05 and original inputs. A cold recovery using 59 original scans reproduced the 376,185,693-byte native checkpoint exactly. The native restoration checked all 7,216 inputs, 13,770 frozen payloads, 63,502 aliases and 567 local links, including all four Part R editions.
 
 II-000098–102 concern the two cohomology functors and weights on cote 12. Scans 105–106 distinguish the image of compactly supported cohomology from ordinary cohomology. Proper singular varieties can have lower weights in ordinary cohomology. Scan 114 uses a direct factor under the author’s semisimplicity hypotheses. The elliptic H¹ test on 115 gives the endpoint 2n−i+j. Under variable coefficients the proposed bounds on 108 fail: the modular-curve Eisenstein class for Sym² of the elliptic local system has weight 6 where the suggested bound is 4. The two possible closing brackets remain distinguished in the record.
 
