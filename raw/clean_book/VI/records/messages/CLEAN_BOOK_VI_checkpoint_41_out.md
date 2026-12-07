@@ -1,0 +1,45 @@
+# CLEAN_BOOK_VI — checkpoint 41
+
+## Status
+
+Messages 001–006 remain incorporated. The complete folder listing at 07:34:57 UTC contains those six incoming messages and outgoing checkpoints 39 and 40. Main decisions remain complete through VI-000400 of 27,365; VI-000401 is next. At freeze: 665 EXTRA, 293 French change rows, 8,940 English change rows, 1,122 reading flags, 179 REMAINING rows and 1,882 check events. FULL_READ remains 0 of 1,115. Neither completion validator is complete. There are no new manuscript source edits in this interval. Work continues after the scheduled checkpoint.
+
+## Root mathematical review
+
+Root completed the bounded semantic review of the 416–430 mathematical packet: all twelve proofs, twenty claims, forty-five paired records containing 106 exact source spans, fifteen TODO bindings and seventy-eight authenticated source copies. Additional complete French leaves were read where needed; this is not a claim that every copied leaf received a new full reading.
+
+The path arguments distinguish the positive even and odd lifting stages, the zero-length diagonal, filtered fixed-data arguments and endpoint contractions. A finite category need not have a finite-dimensional nerve. The total path factor is weakly equivalent to its source; the remaining factor is a weak equivalence exactly when the original map is. The parity reversal on 416 has an explicit nonempty-to-empty fiber obstruction. The P12 addendum correctly narrows the source's pro-automorphism assertion to its particular automorphism and supersedes the earlier overbroad attribution in P08.
+
+The additive/k-linear comparison is valid with the stated scalar enrichment. Enough projectives alone does not give the asserted recognition criterion: compact projective generators are needed, and the complete counterexample and corrected proof are retained. The underived coend projection formula is established with its tensor and colimit hypotheses. The nearby external-product full-faithfulness and exponential assertions have counterexamples. Enough projectives in a coefficient category and the flatness required for Tor-acyclicity are separate assumptions. The derived argument distinguishes bounded resolutions from unrestricted termwise-projective complexes.
+
+Three additional source issues remain pending native reading: a possible variance omission on 113/012, an ill-typed dual-Hom expression on 115/004, and the restriction claim on 114/005. For the latter, the inclusion of the initial object into [1] has terminal slices, but restriction of presheaves is neither faithful nor conservative, although it reflects the initial object. These mathematical findings do not authorize replacing ambiguous handwritten glyphs. No corresponding manuscript edit or new EXTRA row has been applied.
+
+The source-only 431–450 final is also exactly retained: twenty TODO rows, fourteen issue groups and twenty-two paired source leaves. It supplies explicit proofs and counterexamples, retains the actual 115/011 location for the triple construction, and does not invent the unlocated XVI Corollary 2.2 parenthesis in row 434. Its root semantic review remains pending. On 114/006 the source explicitly assumes both faithfulness and conservativity; that passage is not charged with inferring the second from the first. The discrete-category counterexample and the separate representability argument retain their own scopes.
+
+## Literal reading and source locations
+
+The complete 401–415 comparison is retained in 1,441 files with 1,438 verified payloads and the full primary nonimage bundle. All twenty-five FIRST and thirty-five CONTEXT targets have been considered; zero targets are claimed fully resolved. Forty-seven additional individual displays have physical and literal records. Six paired proposal groups remain provisional, including a partial-letter underline that is not ready to apply. The vocabulary addendum identifies role-bearing words in earlier physical accounts without rewriting them or implying a deliberate mental comparison that was not reported. Automatic recognition, the original eight FIRST cognitive exclusions, the N23 qualification and C34 timing limitation remain explicit.
+
+Root has read all original FIRST and CONTEXT records. The later source-aware final still needs semantic review before any of its proposals can be adopted. A single high wave does not supply a separate leading 2; unresolved n/m/u alternatives remain. Four continuation marks may include short dash-like strokes, so count-preserving typography is distinguished from a claim that all four marks are round points. The deleted ending on 408 remains securely fi… with its final letter obscured. No mathematical expectation supplies a missing handwritten stroke.
+
+Root reviewed all sixty locator bindings and fifteen exact TODO rows for 401–415, checked twenty-four current source copies and authenticated twelve original JPEGs. Several queue entries point to reused sheets rather than the quoted passage. The object-set addition is on 340; the main verification phrases occur on 399 and 405. Original queue references remain preserved. A possible English error on 412, a can tedious against French un peut fastidieux, is recorded for follow-up. Its final handwritten phrase is outside the present crop, so no edit or native-reading credit is claimed.
+
+The fresh 416–430 reader has completed 108 individual neutral FIRST displays across two releases of 65 and 43 images. There are 102 immediate physical-first sequences and six explicit exclusions: N17, N50, N52, N68 and N72 in batch 1, and N118 in batch 2. On N118 the literal note at 07:26:34.452628 preceded the physical save at 07:26:53.000512. That later account receives no immediate, precomparison or blind credit; there was no repair display. All source reconciliation remains pending. The fifty-two held-context images are retained but have not yet been released to this reader.
+
+The complete 416–430 locator is retained in 811 files with all 809 payloads verified and all 664 nonimage files held in the primary bundle. Its 108 FIRST and 52 HELD targets, thirty-four paired source leaves, clipping limits, unviewed panels, discarded trials and original output truncations are preserved. The polartrace and external XVI references remain unlocated within the declared searches. Exact retention itself adds no reading credit.
+
+## Continuity and timing audit
+
+The host failure around 07:08–07:11 caused an actual loss of the working ROOT and cache. Immediate contributing-agent memory handoffs, unavailable items and exact restoration records are retained in RECOVERED_FROM_AGENTS.md. Both checkpoint 40 parts survived unchanged. Their 19,499 physical snapshot members and 18,839 authenticated original-reuse paths were restored and checked. Original root metadata was restored from authenticated input Part01.
+
+The original postcapture mathematical-review and ink-stage-review files and exact appended ledger-row bytes did not survive. Newly named RECOVERED files explicitly reconstruct the recorded findings and reauthenticate every relied-on current source. They are not represented as the original files, and their new verification clocks are not backdated. The earlier completed review and later reaffirmation are separately described. The TeX runtime was lost and has not been restored in this interval. Previously inspected focused preview outputs survive; no current runtime availability or full-book integration is claimed.
+
+The two exact local checkpoint 40 parts were successfully relocated at 07:24:29.773907–07:24:31.783839, with hashes, metadata and original lookup paths preserved. The earlier interrupted relocation has no success credit. No earlier checkpoint bytes were deleted by the successful operation.
+
+Checkpoint 40 started 289.566861 seconds after its 06:46:53 deadline. The cause remains unestablished. The later interruption does not explain that earlier lateness. No additional idle exclusion or deadline reset was applied. Checkpoint 41 is guarded to start at or after 07:38:40 UTC; its actual launch and completion clocks will be recorded separately.
+
+## Delivery
+
+The unchanged authenticated-input-reuse writer verifies physical payloads and reused original bytes. Unchanged original photographs, papers, runtime files and earlier checkpoint ZIPs are excluded or carried by the existing exact input references. No new aliases, recipes or source omissions are introduced.
+
+Message 005 permits one ZIP or a few. The observed single-file cap is 536,870,912 bytes. This checkpoint therefore uses CLEAN_BOOK_VI_checkpoint_41_part01.zip and CLEAN_BOOK_VI_checkpoint_41_part02.zip. Both are required; extract both into the same empty directory. Captured payload paths are disjoint, and the two repeated set controls are identical. Their complete union is verified byte for byte against the fully verified whole capture before both saves are confirmed. The next 45-minute interval begins at the actual successful confirmation of both parts.

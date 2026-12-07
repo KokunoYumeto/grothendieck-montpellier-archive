@@ -578,3 +578,701 @@ The lower U in the one-sided formula carries a visibly raised upper/right group.
 The active-work deadline is 2026-12-06T15:33:22+00:00; closure begins at 2026-12-06T15:33:22.066610+00:00, after the deadline. The Telegram folder was checked at 2026-12-06T15:32:25+00:00;001 remains the latest consumed message. Saved25 remains the newest durable checkpoint until26 is actually saved. Neither delivered24 nor25 is overwritten, renamed, deleted or embedded.
 
 The new physical-payload layer is separately reviewed and its source/receipt hashes are pinned by the staged manifest. Exact aliases and declared one-level transformations preserve all member paths and bytes; the actual archive still requires full production verification. Original attachments remain external inputs, and full fetched papers, original scans and runtime caches remain excluded. The earlier discarded full24 validation materialization was a reproducible unpublished temporary oracle, with its exact disposal/equivalence receipt preserved; the delivered24 archive remains intact.
+
+## Second-loss verified replay265–272
+
+Cold26 restoration reproduces the same authenticated source baseline. Original265/266 staged records survive; later physical fields and actual display chronology are recovered explicitly. Native crops regenerated from manifest-verified originals match retained full hashes, with no claimed new visual/blind credit. Reapply C at122:28, G|C at the separate122:27, checked unranked possible-co cancellation at122:29, and Sigma at193:54, paired with English. The supplied generic Slips headings remain bounded work anchors; truncated267/272 entries receive no invented endings. The source-bound naturality proof retains194’s reservation. Four193/194 incidentals and273math events remain pending. The first role-rejection and subsequent correct attribution, first truncated271output, actual prior guide views, and the unused preliminary Sigma hash-placeholder correction are retained in the recovery documents.
+
+## First successful193/194 incidental registration
+
+After two failed pre-registration file-write attempts, the four closed original reader incidentals are now registered against authenticated source and retained actual-view identities: cancelled déjà medium remains déjà|déf.; ces medium retains existing text; raised possible et has checked unranked cancellation in both languages; sorital high is paired with English soritical. The author’s194 reservation remains. Original hypotheses, later candidate disclosures, original failed08_3 view and actual successful reopens are retained. No fresh blindness, whole-page reading or new05_6 display is claimed.
+
+
+## Actual second loss, full six-agent recovery and checked reliance
+
+At17:49:26UTC the own working tree and unpublished27 binaries were absent while all seven original inputs survived. Apply002 only to that actual loss: all six agents were queried immediately, and full notes plus root records are now consolidated under RECOVERED_FROM_AGENTS.md. Restore26 passed the unchanged complete identity contract. The first missing-stage-parent failure and prematurely installed original-part01 stage are preserved and resolved without overwriting existing output. Source and retained full crop identities were checked before the265–272 replay and four193/194 incidental commits. Earlier notes that call those incidentals pending are historical; they completed18:02:55UTC. Preserve the original122 neighbor-id loss, unavailable old record serializations and original wider-crop geometry, both lost27 captures, SIGKILL with unknown cause, failed displays and subsequent actual views. The consolidated cover explicitly enumerates recovered and unavailable items; new serialization is never called byte-exact. No new blind reading or FULL_READ credit is created.
+
+## Telegram003: obtain available originals from the archive
+
+All seven attached ZIPs were already fetched from the prompt-authorized PRO_SOURCES/ARCHIVE/37_CLEAN_BOOK_VI_CONTINUE_CP14 route after their initial attachment failures, and are still present with their original verified sizes and SHA-256 values. The previous acquisition records remain in the restored work. No new original-file fetch was needed in this second recovery. The supplied200MiB numbered parts are a download route for the connector256MiB per-file download limit. That figure is not an upload cap. Agent memory never replaces obtainable original files.
+
+## Telegram004: complete own-work checkpoint without unchanged inputs
+
+The options are another compact transformation pipeline or an ordinary cumulative ZIP with exact unchanged inputs omitted and directly authenticated original-member references. Choose the latter: it implements the stated purpose, avoids unnecessary encoding solely for a per-part size limit, and keeps every current logical deliverable reconstructible from this ZIP and the seven attached originals. Physically include changed pages, all cumulative own records/notes/logs/programs/closeups and four current book PDFs. Exclude scans, full fetched sources, supplied package files and earlier checkpoint binaries. A separate INPUT_REUSE index/restorer/verifier binds each omitted path to an original whole-archive identity, direct member, size and SHA; it must verify the complete logical inventory and7,130 page leaves. Do not alter final check_readers.py or check_clean_book.py. Inherited alias/missing-input controls must use honest logical availability. The concrete implementation requires independent review and full actual snapshot gates before use.
+
+Save the single whole candidate to Library or Space when capacity allows. Also use raw Drive parts of at most100,000,000bytes, one manifest of every part and whole size/SHA, and one outgoing message; verify ordered concatenation and remote identities, and never repost a checkpoint. Actual service failure is recorded rather than guessed. If both whole-file destinations cannot accept it, the prompt also authorizes storage wherever files survive execution loss; use the verified durable Drive parts, record that limitation, and continue without an unanswered approval. Checkpoint26 was saved whole before004 and is left unchanged. Both27 captures remained unpublished; the number is still27, due from16:25:11.002UTC. No new28 timer starts before an actual durable27 save.
+
+
+##273/275 scoped mathematical verification and our notation correction
+
+The current root proof review source-binds the two target assertions to n>=2,b_n and the explicit constant-F clause; the invariant-Hom identification and constant composite are correct. A universal-cover/sphere-evaluation construction verifies the contemplated nonconstant extension without an ordinary-H_n factor. The strict-b_n sign-monodromy example and RP2sign×2 calculation test the two tempting false generalizations. Root identified an invariant-domain overstatement in our separate proof note; the author corrected it in an addendum preserving the original seal. This is not a manuscript error. All qualifications, the cancelled unrestricted clause and the truncated275note remain. Eight check events record this work;273–275 native decisions are still pending. No new visual or whole-page reading credit follows.
+
+
+## Ordinary27 implementation closed and supplied inventory discrepancies
+
+At 2026-12-06T18:30:25.985856+00:00, root accepted the exact2945bfa3helper/442a151cwriter after the17authored and25independent checks and complete code/diff review. All32declared work files and their manifest are staged. Actual26controls, full recovery notes and current proof/reader stages remain included. The final validators and historical writer retain their original identities. Actual production readback, cold restoration and remote saving are still future operations at this administrative closure.
+
+Three originalCP14 compact_LARGE inventory declarations are stale: probe.fls27,539declared/27,546actual; probe.log44,526/44,518; proof.stdout14,722/14,714. Root rehashed the original whole archive and all three direct members. Exact declared/actual hashes are preserved in SUPPLIED_INVENTORY_DISCREPANCIES.json and three check events; no old expected bytes are claimed recovered. OriginalCP14/restored26dependency scans found no references to these paths. Actual authenticated member bytes determine input reuse, without weakening historical hash requirements.
+
+273–275 remain the next main decisions. The sealed candidate comparison now supports directe high and et sûrement medium; the related edit is not yet registered. The tiny C accent and selected context readings remain bounded outstanding questions. Record these stages as current work, without treating this checkpoint as a stopping point or a full-page reread.
+
+
+## Checkpoint27 delivery and four-row source-inventory correction
+
+Recorded 2026-12-06T18:50:04.194611+00:00. Whole27,364798618 bytes, SHAd9acc3bf3300821f4a3433bdbc153f5c4102c3ca8a1c5f4fb8e7cadd6eceaca6, passed the actual cold restore and independent current-work comparison before its whole save. That save succeeded at18:38:29UTC, so checkpoint28 is due19:23:29UTC. Subsequent Drive copy completion does not restart this interval. All four raw parts and the one outgoing message and manifest have remote size/SHA256/MD5 verification. The ZIP was linked once; no parts were posted in chat and no prior checkpoint was modified.
+
+The three pre-capture size discrepancies remain true. Post-capture verification also identified an equal-size hash discrepancy for compact_LARGE/probe.tex:8456 bytes, stale declared SHAebc3b03949ca9865ea5742568701c82d3b43c259d5228f6a6488e7cee68043a0, actual authenticated SHA7b7ea7ebde8d7be9f930f2542d766d6e653c50cb62eec8a4787841d451747fd9. The production INPUT_REUSE_FORMAT already recorded all four; the earlier narrative/outgoing description covered three size differences. Preserve the frozen verified archive and its outgoing message, document the complete four-row set in the single publication manifest and this live record, and carry the correction into the next outgoing message. This is a documentation correction, with no captured payload failure or recovered claim for stale expected bytes. Exact and case-distinct dependency checks found no references to these four paths in originalCP14/captured27 alias or recipe tables. The precise discovery instant was not independently timestamped: it occurred after18:31:07.054234 and before18:37:04.135279UTC.
+
+The post-save Telegram poll listed only001–004; no higher message was present. The old timing file is preserved beside the delivery receipts. All own current controls and verification programs are retained; temporary cold-restoration files can be removed only after their sealed comparisons and authenticated source remain preserved.
+
+
+## Ordered claims273–275 and bounded ink follow-up
+
+At 2026-12-06T18:56:01.599200+00:00,273 and275 were registered on the explicit sauf erreur at231:32, using the same actual independent physical session transparently. Their full mathematical claims are checked under n>=2,b_n and the explicit constant-coefficient clause; the separately recorded twisted extension uses universal-cover evaluation. The report describes reservations, not an established error.274 supplies only the generic Slips heading and is recorded at the222:5 NB work boundary with no invented claim. The275 note is kept truncated. The small C accent, neighboring A patch, directe correction and selected context fragments remain separate native incidental decisions, without postponing or falsifying the completed mathematical assessment. No full-page reading credit follows.
+
+
+##273 C/D/E native decisions and paired English
+
+The C accent review closed with an unranked category: the complete A is clear, but both its raised mark and the same-line comparator are two-limbed arches. Preserve À/Â in a checked marker after the actual5× target and6× comparator, without choosing from grammar. The English checked description states the source alternatives and intended preposition, retaining the verification reservation and line count. This is a final checked accent limitation, not a deferred unread word. D remains et sûrement at medium confidence. E is directe/direct at high confidence after the actual08_7 match and the baseline-connected t evidence; insertion and the stroke contact remain unchanged. The earlier d’une, dérivée, A/de/même-like and provisional Â stages remain preserved. The canonical-map proof supplies no glyph choice.
+
+
+##273 adjacent patch after the equivariant-Hom subscript
+
+The later complete4× A view establishes pi at high confidence, visibly separated from the dense patch by white space. The adjacent loops and obliques do not recover x or distinguish deletion from overwriting. Replace only the prior deleted-unsure-x apparatus with a checked descriptive marker in both languages; retain pi and all prior source/reader histories. The canonical equivariant-Hom proof cannot supply the lost letter or cancellation. The root source-aware physical account preceded its own current literal assessment, and the independent reader retained the original A session and all later exposure.
+
+
+##276–281 source-bound mathematical review
+
+At 2026-12-06T19:10:07.006165+00:00, root accepted the separately closed builder proof and later paired review after reading the complete arguments and both bounded certificates, and rechecking all35 bound source/TODO identities. Naturality and two-of-three prove preservation/reflection for the same map f; unrelated g is not licensed. The actual pointed-endofunctor model gives the reviewer-written six equations and uniqueness for fixed labelled insertion positions. Three explicit pointed maps refute unrestricted morphism uniqueness. With nonemptiness, the natural span proves contractibility of the geometric realization and hence the desired fundamental-groupoid conclusion. No existence of a factorization functor or earlier W(4b) theorem is supplied by these arguments.
+
+The root note remains sealed; two wording refinements are recorded here and in the paired append:278/281 alone are the truncated notes, and contractibility refers to geometric realization. The prime mismatch in stored247:12 requires a native check. The common-upper-object explanation of filteredness on251:6 does not alone give parallel-arrow coequalization. The power-functor counterexample proves that this abstract implication fails even with full composition closure and canonical natural spans; it does not prove that the manuscript’s actual W-fibrant replacement category is nonfiltered.247/251 will be native incidental loci after the current ordered244 work, with no symbol chosen by mathematics.276/278 and280/281 native qualifiers remain separate from this source-only proof.
+
+
+##273 bounded context confirmations
+
+Native context rechecks confirm Y1-connexe, the singular deuxième flèche and the chosen-base-points insertion at their recorded confidences. The early plural fragment is preserved as withdrawn; no new numeral or abbreviation punctuation is supplied. The separately crossed qui is now read at medium confidence, crossing high, after independent C2 and root2.1× detail; its English which receives the paired change. Exact tiny late insertion, compact iso-like group and crossed initial prefix remain the three separately prepared refinements. These are bounded observations, with no full-page reading credit.
+
+
+##276–278 exact-letter limit and work boundary
+
+The shared244 argument has been checked through the first physical/literal stage, seven contexts, six same-page control images and target reopen. Its exact letter remains unranked: the target has an open upper curve and closed lower loop, differing from both f controls and the prose g comparator. Replace the favored g|f with a checked descriptive marker in both languages;276 and278 point to the same remaining occurrence. The initial gamma/y-like form, later g comparison and final outside g/f disclosure remain in order. This is a completed indecipherable decision after actual checks. The matching-map theorem is proved separately, but cannot select the ink or establish an authorial slip.277 supplies only the generic Slips heading and is recorded at the bounded237:9 et ceci opening. Its clipped continuation and278’s truncated note are not invented.
+
+
+## Scheduled28 writer closure
+
+All agent OUT writers are quiescent: build locator247/251 closed before19:18; fresh-margin279–281 closed19:18:42; reader276–278 closed19:20:33. Root has completed278 and its linked remaining occurrence. The unchanged reviewed ordinary INPUT_REUSE writer/helper will capture the whole current logical work at the45-minute deadline, with full actual restore/current-completeness verification before saving. No new source or compilation pass is implied. The three old273 detail loci and held next packets remain explicitly pending, with actual root/locator exposures separated from independent-reader credit.
+
+
+## Checkpoint28 verified delivery and post-capture continuation
+
+Recorded 2026-12-06T19:43:27.993880+00:00. Whole28,376751758bytes SHA672f6bad4bbc442a4d92d8baea4cfe9197556482e51e0c0100c5ecda61ee823c, passed actual restoration and independent current-work comparison before its durable save at2026-12-06T19:39:41+00:00. Next29 is due2026-12-06T20:24:41+00:00; Drive-copy completion does not restart this interval. All four raw parts, the outgoing message and single manifest have remote size/SHA256/MD5 verification. No prior checkpoint was changed or nested. Four original CP14 inventory discrepancies are retained with actual direct-member identities; their stale expected bytes remain unclaimed. The1942unmaterialized/665unresolved inherited rows remain historical declarations.
+
+During the frozen-tree audit, explicitly post-capture proof and native-review work was kept only in the sibling ordinary28_work area. Its sealed units will be copied into post28_work before use and retained in29; no such later work is claimed captured in28. Root source-only reading of297–299 and315–324,326 identified the stored297:48adjunction directions as a pending native EXTRA: mathematical typing alone does not determine the written arrows. No source was changed for that issue. Pending247/251native loci likewise remain separate from proved mathematical conditions.
+
+
+##273 three detailed refinements after checkpoint28
+
+The tiny composition note and est iso are confirmed within the recorded high/medium limits. Their earlier after-isomorphism and n/relation/0 fragments remain as withdrawn stages. The distinct original C1 prefix is read Re at medium confidence, e/crossing high; its uncertainty macro is removed in both French and English while deletion remains. No longer cancelled word or unseen punctuation is added. Root actually reviewed05_struck_writing/05_7_cmp1 and reopened C1context/detail, retaining its transient B-like gross-silhouette consideration and why no separate original lower bowl was established. The guide supports the strike boundary; it is not an R comparator. All four reader refinements, staged physical accounts and prior candidate disclosure remain intact, with no full-page credit. This new work is after captured28.
+
+
+##282–287 source review and additional native checks
+
+At 2026-12-06T20:08:52.466206+00:00, the root accepted the separately closed source proofs and later paired review after checking all48 current bindings. The cube component types and product adjunction agree between the precomparisons. Localization preserves adjunction orientation; the Set test refutes the reversed general orientation. The ordinary cofiber pushout lemma is proved; its homotopy use retains the coherence, replacement and conservative premises. The endpoint countermodel with four singleton cofibers fails conservative pushouts and is not a counterexample to the full Cat/W(7bis) program. The finite computations are bounded supporting checks and were not rerun. Main285 is itself truncated; no missing report text is reconstructed.
+
+Nine source loci are now explicit pending flags:247:12,251:6,297:48,161:13,258:10,258:36,276:14,315:9 and299:33. Their exact current paired-source identities, positions and limits are in ROOT282_287_ACCEPTANCE.json. Native packets for all positions exist; no source is changed from mathematical expectation. The two target primes at276:14 and two localizers at258:10 remain distinct physical occurrences. The299 final codomain may be a forgetful composite and is not established erroneous. All source-only flags will receive actual native follow-through, with no present EXTRA completion or full-page credit.
+
+
+##279 generic work heading
+
+The independently observed unstruck252:8 phrase y a deux locates the work boundary for K157-3-17. The generic Slips heading supplies no individual mathematical error, so279 is recorded without inventing one. The crossed opening and clipped continuation are not recovered. Closed first/context/refinement stages for the later280–281 review have been copied with hashes into post28_work; those rows await their remaining native controls. The original source pages remain unchanged.
+
+
+##247 component prime completed
+
+The pending247:12 prime locus is completed as EXTRA-157-3-247-L12-COMPONENT-PRIME. Fresh isolated/context/disclosed-candidate stages and root source-aware target/control views agree: no separate prime follows the lowered C, unlike the nearby actual primed comparator. The transcription is retained. The source-only naturality proof requires C-prime(X) in this general component, so the omitted prime is attributed to the manuscript; no emendation is made. The independent reader did not separately settle x/X case. Its provisional middle letters in251 remain open work and are not registered by this247 decision. All earlier candidate and guide-coverage histories remain sealed.
+
+
+##29 audit-selection scope correction before capture
+
+Independent membership review identified55current writer-eligible paths excluded by the inherited audit active_partial filter. The unchanged writer retains stdout.log without a summary and does not apply the audit’s additional settled=false exclusion inside pass-records. Keep the original program and use audit_capture29_selected_corrected.py with only the exact writer rule substituted. An initial alias-path inference was withdrawn; none of those55paths is in the authorized eight-name current-PDF alias map. No alias resolver or optional graph test is added. This is a concrete coverage correction; earlier audit PASS statements retain their actual selected scope and are not expanded retrospectively. Actual29 capture/readback remain to be checked.
+
+
+##Message005 consumed after29 save
+
+005 withdraws earlier saving restrictions only and asks that packaging remain brief. No new mathematical item or separate reply is needed. The immutable29 ZIP/outgoing message correctly record001–004 as the messages available at capture. Whole29 is now the primary delivery; no raw parts or publication manifest will be created. Future checkpoints keep the unchanged writer’s actual payload verification, whole-file identity and durable-save confirmation; the previously repeated cold/independent audits are implementation checks, not prompt requirements, and will be repeated only to resolve a concrete new risk. This does not omit any requested deliverable, native check or final validator.
+
+
+##29 final delivery and bounded audit history
+
+Root accepted both completed actual gates at20:32:23.792443UTC and released the OUT freeze. A first corrected audit child receivedSIGKILL; no cause was established. After the cold gate had fully passed and its19small proof files and archive identity were verified, root removed only the reproducible temporary cold tree to lower the observed footprint. This preceded primary durable save, differing from the earlier preferred cleanup timing; originals, live work, all checkpoints and proof files stayed intact. The identical corrected audit then passed all22194eligible paths. Both attempts remain, and the failed one gets no final credit.005 subsequently withdrew part/manifest restrictions. Whole29 primary delivery succeeded; optional wholeDrive copy failed before invocation with the recorded tool limit, so no alternate multipart publication was pursued. The single outgoing Drive message remains identical to the captured pre005 text.
+
+
+##251 bounded word check after checkpoint29
+
+The complete stored word filtrante is compatible and moderately supported as a source proposal, but no complete literal is selected after the actual tight details, guide pictures and same-scan comparator. The first proposed t has no independently resolved crossing, and the narrow cup/hook do not resolve into r/a; the comparator itself does not resolve that division. No second complete lexical candidate is grounded well enough to fabricate a ranked unsure pair. The checked descriptive marker retains filtrante as possible rather than turning earlier M/u/A contour names into invented letters. The independent leading est has moderate-to-high support and the final single dash is high. This is the final bounded indecipherable decision for the word, not a pending reread request.
+
+POINT280 distinguishes common receiving objects from filteredness. The displayed product supplies a common receiving object for two pointed endofunctors, but filteredness additionally requires coequalizing parallel arrows. The previously checked full composition-closed category of diagonal-pointed power functors F_n on Set, n>=2, has these products yet id and swap of F_2 cannot be coequalized by any map into a nonempty finite power. That example refutes the stated inference from common targets alone; it is not a counterexample to filteredness of the actual W-fibrant category, whose further hypotheses were not discharged. While the literal word remains unresolved, this is a conditional assessment of the stored filtrante proposal, not a definite authorial-error attribution. Mathematics did not select the ink.
+
+The French and English contain matching checked descriptions, and line counts are unchanged. The source-aware same-scan comparator improves the dotted entry and l/t family but does not supply missing target crossings or medial joins. Its proposal was revealed only after its own control records were sealed. All prior physical impressions, withdrawals, guide coverage failures and disclosures remain. No full-page reading credit is claimed.
+
+
+##280–281 quotation checked and uncertainties separated
+
+Two detached components are secure, but an independent lower a body is not. Semicolon-like punctuation and a shortened dotted/j-prime-like construction remain unranked; j, dot and apostrophe are not three independently visible marks. The same-page là control and actual accent guide do not identify the target. No French syntax supplies à. This is a final descriptive indecipherable decision after actual details and controls.
+
+Écris is favored at medium confidence by the short downturned terminal and the actual final-s comparison. Écrit remains possible with a highly reduced t; écrire is weakly supported but not physically excluded. The proposed tout control is not independently secure enough to settle a final t. No crossing or separate re run is invented. English preserves these verbal-form alternatives without supplying an unseen subject or joining the unresolved predecessor into a completed sentence.
+
+Ça is favored at medium confidence in the later source-aware comparison: an open c with lower cedilla-like return and compact a are compatible with two actual same-hand controls. The target right mark is disconnected and dense, without diagnostic interior; an S-like form plus o/0/a-like mark remains possible. The three secondary forms are mutually unranked. Their superscript placement records relative height only and asserts no mathematical notation, object, operation or meaning. Neither grammar nor the uniqueness argument selects the glyph.
+
+POINT280 checks the six naturality/associativity equalities for pointed endofunctors and proves uniqueness for insertion maps with fixed labelled source positions and the stated coherent associativity data. It does not prove that every natural map from a partial product to a total product is unique. The pointed product functor F(X)=X×{0,1} admits different natural F-to-F-squared maps, including distinct pointed insertions and the diagonal. The broad unrestricted reading is therefore false, while the fixed-insertion reading holds under its explicit hypotheses. This proof neither chooses a handwriting candidate nor removes the author's reservation.
+
+The main rows retain only their bounded confirmed anchors, et à vérifier and J'ai bien, at medium confidence. Their flags expressly incorporate the three adjacent uncertainties. All three receive their own close-up and remaining row; the French changes are paired with English without changing line counts. The later word reviewer was source-aware, and the former reader's failed resumption does not count as a new independent review. The first failed C display is preserved with zero credit. The281 truncated ending is not reconstructed. No full-page reading credit follows.
+
+
+280 registration continuation: three EXTRAs committed before an unnecessary alternate-leaf bind for the already assigned positive252 was rejected. The original program, exact rejection, partial state and resume program are preserved in post29_work. Inspection found no280 observation or binding, so the unchanged ordinary-positive-leaf observe/compare API was used and only the two pending main rows were committed. No decision or EXTRA was replayed, no generic-boundary status was substituted, and no validator was changed.
+
+
+##282–284 and the two cube indices
+
+The315 mark has a leftward cap, dense nearly upright middle and upturned foot. Initial z-like appearance is preserved, but1/2/z remain unranked after its whole diagram, local controls09/10 and actual06_2/13_2 guide checks. Control09 has a foot merged with a heavy diagonal, while10 is only provisionally1-like; neither forms an identity key. A definite plain2 is unsupported. The descriptive checked marker is final for this bounded occurrence.
+
+The separate316 mark has a rounder upper shoulder and broad lower return. The original provisional2 impression remains historical, but the final control stage leaves1/2/z unranked. No independently diagnostic middle turn is recovered, and the comparison control does not supply one. This is a separate physical occurrence with its own image and remaining row, not a second view of315.
+
+CUBE283-INDEXED-TYPES checks the conventions f_i:X_i→Y_i. With the front vertical map f_1 and lower vertex Y_1, the corresponding upper vertex is X_1. Reading X_2 there is generally mistyped unless X_1 and X_2 happen to agree or an additional identification is supplied. This is a conditional type diagnosis: the original index itself remains unranked, and the315 neighboring f-index has its separate existing uncertainty. The proof does not select1 from the ink or establish a definite authorial slip.
+
+The two physical indices now have separate checked markers, JPEGs and remaining rows, paired in French and English. The supplied generic282/284 headings have only their actual297/326 boundary witnesses; no neighboring theorem is substituted.287 remains pending in file order after285–286. Root actually displayed relevant06/13 guide pictures and both target details; initial guide crops that missed the intended group are retained with zero intended-control credit and the complete top reopens are the credited comparisons. No full-page reading credit is claimed.
+
+
+##297 final arrows confirmed; written reversal preserved
+
+ADJ297-PRODUCT proves delta left adjoint to pi by the product Hom bijection and both triangle identities. Its unit has direction Id→pi delta and its counit delta pi→Id. ADJ297-OPPOSITE-DIRECTIONS refutes the reversed general pair: in Set with W the isomorphisms and terminal base S=1, the purported component (1,empty)→(1×empty,1×empty) requires a map1→empty, which does not exist. This is an ordinary relative-product countertest to the stated directions; the standard orientation also persists under the separately checked localization hypotheses. The clear reverse arrows remain in the transcription and the mathematical correction belongs to these flags.
+
+Both literal directions are high-confidence native readings and remain unchanged in both languages. Each final arrow has its own EXTRA, retained JPEG and mathematical flag. An earlier arrow in contextA1 has two pointed ends or superposed heads; this new incidental is recorded at line0 until its precise TeX occurrence is independently located. It is not silently conflated with the final pair, and writing order is not guessed. All11 reader views and root01 guide/target checks are preserved with no full-page credit.
+
+
+##318 quoted phrase: checked word divisions and lower ending
+
+The upper marked group can be qu-prime-like or qui-like; the middle diagonal meets the ascender and is not an independently detached i dot. The last low double hump permits me or an un-like grouping. The original qui et/est un and later source proposal qu'il me remain unranked, including their word division. No separate s is established. Actual guide19 does not turn gaps into proof of word count; the checked descriptive marker is the completed bounded decision.
+
+The tall-stroke profile accommodates the stored faudra at medium source-aware confidence, but its a/u and r/a low joins are not independently recovered after original context and the later disclosed comparison. Bien is securely supported and remains plain. No invented second lexical word is used to manufacture a ranked pair; the exact preceding word receives a checked marker retaining faudra as possible. This is a completed bounded indecipherable decision, not a pending reread request.
+
+The first marked open curve can be an accented e-like form or an i-like curve; the last arch accommodates compressed re and an un-like group. Neither accent/dot identity nor internal versus interword spacing is settled. Écrire and the earlier ici-un-like segmentation remain possible without a justified ranking. The exclamation mark is independently secure and remains outside the checked marker. Grammar and the mathematical desire for a projected theory do not select a word.
+
+The lower separate occurrence has a terminal s-like turn at medium confidence, but dense contact with its preceding short upright prevents distinguishing final s from an extended exit. Finis remains favored over fini. This is not the earlier upper fini-like guess later revised to théorie. The English adjective finite is identical for the French number variants, so its existing paired uncertainty remains unchanged rather than adding an English distinction absent from the language.
+
+Three uncertain groups are now paired in French and English; bien and the exclamation remain. The separate lower finis/fini uncertainty is checked and unchanged. Line counts are unchanged. These are completed bounded decisions after actual native refinements and source-aware comparison. The unfinished322 margin review and main285/286 are not certified by these entries, and no full-page reading credit is claimed.
+
+
+## Checkpoint30 preservation and scope
+
+2026-12-06T21:21:42.948471+00:00: all three reader directories are quiescent and preserved.322 closed21:16:04UTC;288–292 first stage closed21:15:31UTC;276 partial context closed21:15:59UTC.276A3 has metadata only and zero visual credit. Root has not registered these native results or the new288–292 source proofs; preservation is not semantic completion. The last math finite-program/JSON/exposure read returned output-truncation before root could inspect it; no review credit is claimed and a bounded reread follows the save. The scheduled checkpoint is late, with no idle exclusion.005 removes multipart/manifests; unchanged writer stream verification and actual durable confirmation are the applicable ordinary delivery checks. No extra cold restore or independent audit is scheduled without a concrete new risk.
+
+
+## Post30 semantic replay after2254
+All 18 completed native decisions and 21 mathematical events are reconstructed from authenticated checkpoint 30, retained conversation and prior actual staged accounts. Original root, native and source exposure, failed displays and uncertain letters remain explicit. Four paired source changes are checked against all eight retained final SHA-256 values. No new blind or FULL_READ credit is added. Recovery EXTRA and event names are explicitly new where original identifiers were lost; they are not represented as byte-identical old ledger rows.
+
+## Cumulative continuation after the 22:54 reset
+
+New serialization from retained actual records; original lost byte streams are not invented.
+
+- All 11 first/boundary cote 118 readings survive as complete reconstructed accounts with their actual reading clocks; no image was repeated.
+- The locator restored 78 derived PNG/receipt pairs, three exact QA objects and all 87 ordered paths. Eighty-four original QA event objects and fourteen earlier locator-only geometries remain unavailable.
+- The ink315/299 tree contains two exact historical Markdown files plus classified newly dated envelopes; missing fields remain absent. It does not claim all 108 historical file bytes recovered.
+- The original 288–292 later-context and source-comparison report serializations remain unavailable; first-stage records and locator views survive checkpoint 30, and the completed conclusions, exposure and display chronology are recorded from conversation.
+- Seven of twenty mathematical core files match their original byte identities; thirteen are full, explicitly named replacements. The general-W proof and both original point-target proof and certificate are exact recoveries.
+- Database observed_utc fields created by this replay are registration times. Retained original image-display clocks are in the staged accounts. No new blind, native or FULL_READ credit is awarded.
+
+The four interrupted checkpoint 31 captures have no completed archive and no upload. Their cause is unknown. The unchanged packager will be used for the next whole capture, with output on the current workspace volume. The authorized original input chunks were only a source-retrieval mechanism; delivery remains one whole ZIP. Earlier checkpoints are unchanged.
+
+The root proof review is ROOT_MATHEMATICAL_REVIEW.md in this continuation folder. Mathematical counterexamples do not certify the handwritten arrow direction or small labels. Main decisions 293–299 await the held-context stage. The first 11 views are sealed, and no FULL_READ credit is added.
+
+## Checkpoint 31 saved
+
+The whole cumulative archive was successfully saved and linked once. Its verified capture and durable-save receipts are under verification/continuation/post31_work/checkpoint31_delivery. No earlier checkpoint was overwritten, renamed or deleted. New held-context reading began only after the capture boundary and belongs to the continuation.
+
+## Pending315/299 incidentals closed after checkpoint31
+
+Two315:9 structural uncertainties now have checked markers in both languages. Original first4-like and later source-disclosed7 histories remain explicit; neither a deleted/retained label segmentation nor a bracket/numeral split is asserted. The word implique stays. The bottom299 target has no wave and stays unchanged; its comparison with the announced extended-diagram target is flagged with the forgetful-composite qualification. The four EXTRA rows have separate original-native closeups and receipts. Root corroboration is source-aware and the first root315A persistence-order limit remains explicit. No main TODO or full-page credit is added.
+
+## Pending native insertion on118/021
+
+The source-only distinction between point-equivalent fibers and a literal isomorphism to a reduced integral-span category is recorded. An eight-object finite case tests the latter phrase. A separate neutral first target is being located; no manuscript wording is inferred. This incidental is separate from302’s absent stabilizer programme.
+
+## Telegram006 policy clarification
+
+Consumed006 in full at 2026-12-06 23:46:56 UTC. It clarifies actual deleted-workspace handling: immediate complete notes from every contributing agent, RECOVERED_FROM_AGENTS.md, newest durable checkpoint, source checks before reliance and honest recovered/unavailable entries in OPEN_DECISIONS. Existing31 recovery records remain historical and are not rewritten as new work. No current loss or new recovery is asserted. No reply sent.
+
+## Source-only review300–306 closed
+
+The complete retained agent packet and root review establish the explicitly stated proofs and countertests while preserving unknown report definitions and endings. The endpoint counterexample does not refute an unseen E.8 theorem; the comma replacement has a valid constant-section specialization. The021 gluing theorem survives, while a literal isomorphism reduction needs stronger point-fiber hypotheses. Source036 uses W0 for usual weak equivalence, so the separate W_conn/C2 diagnostic is not a manuscript-W0 counterexample. Native main and incidental readings remain pending; no source or FULL_READ credit is added. Full root review: verification/continuation/post31_work/root300_306/ROOT_REVIEW.md.
+
+## Checkpoint32 preparation
+
+The complete cumulative capture includes every closed post31 agent packet and a consistent seven-view310context snapshot, explicitly incomplete. Root retained exact text/recipe bytes before releasing closed agents. The293–299 final comparison retains unresolved left indices,036A/C marks,022 tiny labels,002lowerheading and the inferred lower023 direction. Complete guide23 numeral coverage and targeted root details may resolve concrete remaining distinctions before registration. All main ledger work still stops at292; the next scheduled snapshot does not invent a decision.006is incorporated; no higher message was present in the00:06:16UTC listing. Capture continues to use the unchanged reviewed writer and its established inventory checks.
+
+## Checkpoint32 saved and continuation resumed
+
+Whole32was durably saved and linked once at00:09:23UTC. Its unchanged capture checks verified the complete current logical inventory; the exact delivery receipts and outgoing copy are retained under post32_work/checkpoint32_delivery. The7-view310contextsnapshot remains fixed, while the independent reader resumed08onward in its private tree after capturebegan. The complete300contextis sealed; candidate/guide comparison was separately released only after rootreadthecontextreport. No main decision was invented for the checkpoint. Next33is due00:54:23UTC.
+
+## Post32 native decisions through VI-000313 and source-only review
+
+The ordered main queue is complete through VI-000313, with no Part B or FULL_READ credit. The current counts are recorded in POST32_ROOT_REVIEW_ACCEPTANCE.json. The scan035 central separator is now a checked dash-or-compact-cross marker; the conditional product proof does not choose its ink. Scan036 has three distinct condition-label positions: the middle supports ii, the outer two retain different checked uncertainties. VI-000298 links to the same first occurrence as VI-000294 and adds no duplicate REMAINING entry.
+
+The upper main scan023 connector is favored as a rightward hook. The lower connector is explicitly inferred from its left return, blunt right thickening, and span context; it is not called a visibly read pointed head. Initial opposite/two-headed readings remain in the sealed histories. The two Y codomains on017 were checked separately, without inventing a unique antecedent of the reported historical correction. The actual scan022 upper word favors produits fibrés, preserving the earlier finis hypothesis as withdrawn.
+
+The closed ink300 comparison supports the local Hot segmentation through actual same-page components. It does not settle extra lower-index ink or the inner W/w/omega group. These have separate paired checked markers. It also narrows the source021 raised phrase to isom.- and cat-compatible components while retaining independent uncertainty in the middle mark and final punctuation/attachment. Neither mathematical expectations nor source agreement are counted as strokes. The existing inserted placement is retained historically, with its attachment explicitly qualified.
+
+The source-only 307–313 derivation and root preliminary proof agree on strict base change of a fixed covariant integral. The universal-W conclusion needs the separately proved opfibration and fiber hypotheses. Root read the new chain certificate and result, without rerunning it. A first combined tool output clipped part of the 308 text; only that section was reread completely before acceptance. The ordinary pushout comparison, integral comparison, categorical equivalence, isomorphism, and deformation retraction remain distinct. The cartésien reading was selected by local and same-hand strokes, with all earlier continu alternatives preserved. Its leader does not identify a unique diagram face.
+
+Pending incidental work is enumerated in PENDING_INCIDENTALS_AFTER_313.json and corresponding READING_FLAGS rows. Those entries have no completed EXTRA or full-page credit. They include the002 lower heading,022 tiny labels, the separate upper023 diagram and small bracket annotations,012 separate prose, and020 accent/ending/local-annotation issues. They remain part of the continuing task.
+
+Registration293 first stopped at the unchanged receipt guard after locator and binding only: the diagnostic PNG used a custom use label and NEAREST enlargement. The original failed script, receipts, and error account are preserved. Registration resumed from the actually viewed authenticated independent first crop; its tighter required JPEG came from the unchanged canonical crop tool. No guard was changed, no receipt was falsely relabelled, and no new observation was invented. The later native factor-one word PNG used a new compatible receipt only after exact pixel reproduction; its original richer receipt and view clocks remain unchanged.
+
+Locator314_320 is retained byte-for-byte. The locator's sealed field native_images_previously_viewed_in_this_task:false describes the pre-display intake state, not closure; its actual closure inventory records36 individual displays. This clarification preserves the sealed original bytes. Its fresh reader's five first views are retained; the held-context stage continues separately.
+
+## Post33 scan020 incidental closure
+
+The pending accent, compressed adverb and local annotation groups from PENDING_INCIDENTALS_AFTER_313.json now have four separate EXTRA decisions. The first e in vérifier is explicitly e/é; its English translation carries one uncertainty-marked check because both orthographies have the same meaning. The extant compressed directement ending is expressly inferred by SENSE, not described as fully visible ement strokes. The unprimed Y_y annotation and cofibré are locally supported. The broader diagram referent, neighboring parenthesized expression and old crossed-label alternatives remain qualified. No full-page or Part B credit is added.
+
+## Post33 source-only proof review and main decisions314–319
+
+Root read the full closed314–320 derivation, exact four-object certificate and result, and the separate source-delta reconciliation. Ten proof/scope events record the checked hypotheses. The original source-hash validation failure and original intake bytes remain intact. The proof never chooses a manuscript glyph, completes a truncated note, identifies an unseen XVI lemma, or proves an infinite-product margin. Main314–319 are bounded source-scope decisions. Their native witness marks remain subject to the separate staged guide comparison; no collateral tiny-mark certification follows from a not-on-the-page result. Main320 is pending its actual mark adjudication.
+
+The first314 registration attempt stopped before any locator or observation write because a raw Python literal accidentally retained a backslash before a prime apostrophe. The failed program and exact error are preserved. A separate corrected program used the exact intended source quote and completed314–319 with the unchanged guards.
+
+## Post33 opening heading adjudication
+
+The scan002 heading now reads Cohomology properties / of maps in Cat /1) Fibration-like / properties. The one change, Fibration-like, is explicitly inferred from the Fibr…like skeleton and following word; the faint medial letters and joining stroke are not claimed as individually read. Both files keep the same authorial English. Three separate EXTRA records preserve the earlier classical/closure, Fibre-by-fibre, fibration-like and projection-like alternatives and their source exposure. The existing top and bottom properties readings are locally supported at medium confidence. This closes P32-PENDING-002-HEADING without full-page or Part B credit.
+
+Two root heading physical notes were filed after preliminary candidate consideration. An append-only timing qualification explicitly corrects the A1 boolean, and the original sealed independent physical-first account remains the observation basis for those two sites. The later top-component and complete following-word descriptions preceded their new literal assessments. The clipped top and guide portions are retained with their actual limits, not presented as complete examples.
+
+## Post33 scan 012 left annotation
+
+EXTRA 118-012-L8-COFIBERED retains the authorial English word cofibered in both paired files. The actual complete 4x enlargement and preceding physical account resolve the earlier aspherical preference at medium confidence; source and candidate exposure are explicit. The discrete opfibration lifting proof and a separate empty-comma counterexample explain why asphericity is not automatic. P32-PENDING-012-LEFT-ANNOTATION is closed only for this word. Neighboring labels and indices remain outside this decision. No source change or FULL_READ credit is added.
+
+## Post33 main 320 and adjacent notation
+
+VI-000320 keeps the central scan 035 separator indecipherable and expands its paired checked alternatives to dash, weak arrow or compact cross. The authenticated overlapping native views link this update to the earlier VI-000293 occurrence; the old decision, source bytes and historical REMAINING row are retained for final consolidation. The additional weak-arrow candidate is not reported as a clearly observed head. Three EXTRA records retain inner X and Y by explicit SENSE inference and read the outer slash-alpha scope at medium confidence. The conditional product-comma proof remains valid independently of the separator. No extra physical view or full-page credit was added.
+
+## Post33 mathematical review for 321–327
+
+Root read the entire sealed derivation, the complete new interval program and result, the source reconciliation, operational limits, and the separate junction-morphism addendum. Ten CHECK_EVENTS preserve the conclusions and their hypotheses. The original source-only packet has forty complete intake leaves; root does not claim a new native reading from those source files. Since that packet closed, main 320 changed only the paired checked separator alternatives on 118/035:11, as recorded with exact before/after hashes. Its conditional product proof is unchanged.
+
+The later junction qualification is preserved as an addendum, not silently inserted into the sealed original proof. Two constant paths in C2 show why a plain product of full fixed-endpoint diagram categories does not automatically glue transformations. Endpoint-identity transformations, or explicit equality at the shared junction, restore the intended construction. The generic Slips reports and truncated endings remain uncompleted. Mathematical review adds no glyph decisions, source edits, native display credit, or FULL_READ rows.
+
+## Post33 remaining 314–319 target labels
+
+Seven EXTRA records adjudicate the actual left g direction on 021, the W convention on 023, the family j and W_A on 026, and the right localization decorations, arguments and W_A on 032. Six are expressly inferred from the present local notation or typed diagram. Only the raised inverse and target-visible A hat group is marked read, at medium confidence. All source text remains unchanged. The source-exposed N03 preference retains its delayed physical-note defect and the original fg/f_g alternatives. The separate left Hom target on 032 and separate upper diagram on 023 remain outside these decisions. No native display or FULL_READ credit is added.
+
+## Post33 scan 023 bracketed connectors
+
+Two EXTRA rows retain the middle and lowest bracketed arrows as hookleftarrow after the actual independent endpoint comparisons and root source binding view. The neighboring indices remain qualified. The existing middle main connector VI-000295 and lower main EXTRA are corroborated without duplicate decisions; the latter retains its weak right-head qualification. The separate upper diagram remains pending and is not settled by these lower connectors. The saved canonical JPEGs are tight 6x crops overlapping the actual observed C05 region; the reader NEAREST images and their original receipts remain unchanged.
+
+## Post33 main decisions 321–327
+
+The first scan036 condition label remains indecipherable, with new vi/ui/vii alternatives retained alongside ii/omega and the unidentified raised mark. The third occurrence is now read (ii) at medium confidence from two separately marked stems, using the new pre-source preference and actual later comparison; both updates have authenticated links to their earlier occurrences and paired English edits. The old decisions and historical REMAINING rows remain for final consolidation. The113/012 checking note is retained by explicit SENSE inference in both separately supplied records. Main325 is positively relocated to058, where est|sont remains open; the other cited sites are separate EXTRA work. The two generic Slips rows are bounded scope decisions, with mathematical diagnostics and the junction addendum retained separately.
+
+The ink321 reader first read general READING_KNOWLEDGE/INDEX in the third stage, after its first/context stages. This actual exposure order is preserved and is not retroactively described as compliance before the first image. New reader328 is instructed to read general guidance before its first native image while still withholding source candidates, specific guide comparisons and mathematics. No historical observation or credit is rewritten.
+
+## Post33 cited grammar and notation sites for 325–327
+
+All five actual leaves under325 now have their own decisions. Est|sont on058 and catégorie|catégories on062 remain open. The actual enlarged endings support déduit on064 and leur on066; those authorial forms are retained and their number-agreement slips flagged. The diagram Fibsc_W name is retained with explicit inference for W case, and the separate062 lower ring is retained as zero by the stated index convention. The crossed inline cluster receives a paired checked-illegible marker; no underlying letter or overlay chronology is invented. The003 path heading and017 composite indices are retained with their compact uncertain components expressly inferred. No full-page reading credit follows.
+
+## Pre-checkpoint 34 operational and reading limits
+
+The first328 reader disclosed candidate consideration before physical-note saving for N02–N06. Original rows and appended corrections remain retained; none of those five receives strict physical-first credit. A separate fresh reader completed exactly those targets, with its own closed sequence and exposure record; root review and context release follow the checkpoint. The original N01 is not redone. Locator341–355 is a paused partial snapshot, not a finished reader release.
+
+Three read-only root path mistakes are retained: OUT/TODO.tsv was absent (the actual file is ROOT/TODO.tsv); a guessed ink314 target_manifest.json was absent (actual inventory is PREPARED_VIEWS.json); the locator321 SOURCE_BINDINGS_AND_TODO.json was inside coordinator, not its root. They caused no source or ledger writes. Two aggregate root tool outputs clipped the ink321 P01–P04 comparison and a short English003 excerpt; both omitted portions were read separately before reliance. These are output/path failures, not host loss.
+
+## Checkpoint 34 source-photo exclusion and retry
+
+The first scheduled capture ran from 01:41:02.620995 to 01:41:31.572588 UTC and stopped with the existing complete-source-photograph exclusion. No checkpoint ZIP was produced or uploaded. It identified a newly copied original photograph inside the ink321 input snapshot. All nine such original-photo copies were checked byte for byte against their exact members in fully authenticated original parts02/03, then moved outside the checkpoint namespace. Their original sealed working packet remains untouched; the retained output represents those nine inputs by explicit archive/member/size/SHA references beside the unchanged reader seal. All derived views, observations, source-text intake, errors and decisions remain physically retained. The source-exclusion guard and packaging program were not changed. The full failed capture logs are preserved, and a separate retry destination avoids overwriting them.
+
+## Checkpoint 34 capture repair closed
+
+The first capture failed because nine complete original source photographs had been retained inside the ink321 comparison intake. The source-exclusion guard remained unchanged. Each was checked byte-for-byte against its authenticated attached archive member; its exact reference is retained in post33_work/checkpoint34_source_photo_references/INK321_SOURCE_PHOTO_INPUT_REFERENCES.json. The original sealed agent tree was left unchanged, while its checkpoint representation carries the references and all derived records. Retry 1 completed and the whole ZIP was saved at 2026-12-07T01:49:40+00:00. No failed capture was uploaded and no earlier checkpoint was overwritten. The failure and retry logs remain separate. This closes the packaging issue without changing any reading or mathematical decision.
+
+## Post34 mathematical review for 328–340
+
+Root read the entire sealed derivation in two bounded parts, its exposure and error statements, provenance validation, and the separate adjoint-direction correction. Ten CHECK_EVENTS retain the exact arguments and their hypotheses. The original source-only packet has 52 complete intake files covering 26 paired leaves. Current reconciliation finds only the later paired checked deletion marker on 157-2/062:10 changed; the index-0 and transport definitions are unchanged, so the mathematical premises stand. The correction to the adjoint direction is carried separately from the immutable original proof.
+
+The first oversized root metadata read was truncated, and one attempted receipt read used an incorrect root-level path; the actual receipt resides in coordinator/PACKET_RECEIPT.json and was subsequently read. No conclusion relies on unavailable text, no mathematical certificate was rerun, and no new native-image or whole-page credit is claimed. The exact generic reports and all six truncated endings remain uncompleted.
+
+## Post34 separate upper square on scan 023
+
+P32-PENDING-023-UPPER-ARROWS is closed by two distinct EXTRA decisions at line 8. Dedicated 5x endpoint views and a separate full-square context support rounded left hooks and weak right terminals. The current rightward orientation is retained by explicit SENSE inference at medium confidence; two clear head arms are not claimed. The earlier independent leftward readings remain in the history. Guide 01 example 6 was actually compared. The paired source files are unchanged. This closure does not resolve the different line-24 bracket indices or add whole-page credit.
+
+## Post34 left Hom target on scan 032
+
+The separate left-hand target is now Y with cancelled j, by SENSE inference at medium confidence. A complete 5x target shows crossed lower ink; a same-page right-hand comparator has the simpler lower stem. The product universal property selects the cancellation alternative, but no clean underlying letter or writing order is claimed. The earlier unstruck j and independent f/g possibilities remain in the retained reading history. The same one-macro edit was made in both languages with equal line counts. C10 did not show the hoped-for family index and supplied no index evidence. Guide 15 example 2 was actually compared. No whole-page credit is added.
+
+## Post34: two compressed words on 118/022
+
+P32-PENDING-022-TINY-LABELS is closed as two exact prose occurrences: aux before produits fibrés on French line 16, inferred at medium confidence, and sont before fibrantes on line 17, read at high confidence. Their earlier round and angular terminal accounts remain in the history. The 5x targets and actual guide 09 example 7 distinguish the lower word from an arrow; the earlier same-page aux supplies a shape comparison for the upper word. Both existing French words and their English counterparts remain unchanged. Two EXTRA rows retain the issue and the named JPEG evidence. No unbound mathematical label is inserted.
+
+The initial display returned “Output exceeded the available model context and was truncated” at 02:06:36 UTC and gave no root view credit. It was redisplayed individually. In the later preceding-line context, root considered aux and sont before saving the physical note; the false pre-comparison field is explicitly withdrawn in PRECEDING_SEQUENCE_CORRECTION.json. The original record remains unchanged. The dedicated target, guide and comparator views each have their own physical note saved before the new literal comparison. These are source-aware refinements, not fresh first-view claims. No whole-page credit is added. The first registration attempt failed on a descriptive PNG receipt use tag before any observation or semantic write. Derived schema-compatible receipts retain the exact already displayed pixels and original receipt identities; the unchanged source/pixel verifier was then used. The failed script and failure record remain.
+
+## Post34 mathematical review for 341–355
+
+Root read the entire 40,463-character sealed derivation in three bounded parts, its exposure and error statements, final provenance receipt and pre-seal roof-calculus refinement. Eighteen CHECK_EVENTS retain the exact arguments and hypotheses. The abstract F class, its actual lifting orientation, and the distinction between ordinary transport equivalences and W remain explicit. Both requested naturality checks are proved through inverse weak arrows; their completion is new work, not wording retroactively attributed to the source. Formal counterexamples concerning one-sided inverses and uniqueness do not refute the particular HOT functors without their further hypotheses.
+
+The full paired sources at32 leaves remain exact: all64 current hashes match the retained intake. Root directly compared the hypotheses and constructions on141,143,144,147,148,149,150,151 with the proof. A combined metadata read exceeded the output budget and truncated part of the exposure statement; the missing interval was then read from the exact retained tool result. The derivation itself was fully read in the three bounded parts. No mathematical program or earlier certificate was rerun, no source text was changed and no new manuscript or whole-page credit is added. Generic reports and all six truncated endings remain uncompleted. Native adjudication341–355 is still pending.
+
+## Post34 main decisions328–340
+
+All13 rows are recorded in TODO order. The inclusive-interval line retains pair/even in both places; the error is the parenthetical equivalence, since cardinality is s-r+1. The final phi(i) before le sont is retained from its raised mark; phi(p) is the intended second factor in the proof, while the first after puisque remains a separately qualified occurrence. The marginal Fib sc is retained even though the explicitly defined Psi construction is split cofibered, and a three-object-cospan counterexample rules out the unrestricted Cat-fibration claim. Seven generic or editorial-caution rows have bounded work-witness dispositions and no invented missing report. All truncated endings remain exact.
+
+The original N01 caption incorrectly directed its first reader to the lower condition-b parenthesis. It did not supply the first parity word. C01 lacked the right parenthesis and C02 showed the interval above; none alone covered the full claim. The immutable correction packet documents that concrete locator failure. New R01 explicitly covers the rising parity line; its physical account preceded candidates, and C01 supplies the prefix. R02 was unnecessary and was not displayed. The old N02–N06 reader candidate-before-physical defects remain in the earlier sealed packet; only the separate fresh sequence provides strict first-stage accounts here. Four context append failures were corrected before candidates and remain disclosed. The final comparison has17 actual displays with successful immediate physical notes, one incomplete guide crop retained, and two generated-unviewed guide crops. No failed history is rewritten and no full-page credit is added.
+
+The remaining incidental questions from these views are tracked separately:018 endpoint letter and upper assignment;022 interval bound;039 compressed labels and overlapping correction;041 product/first interior;070 letter-foot versus underline;074 overwritten and cancelled marks;077 lower index, short context pieces and forward transition. These local questions are not silently certified by generic main rows.
+
+## Post34 incidentals from the328–340 views
+
+Eleven exact incidental records now cover the first018 boundary symbol and upper endpoint,022 ambient bound,039 compressed Cat hot and C/H overlap,041 first interior,070 lower Phi stroke,074 predecessor and cancelled lower cluster,077 lowered index and forward transition. Six paired edits preserve newly explicit doubt or a checked unreadable cancellation. The first after puisque is open as i/u/v/a/nu, while the separate final i remains read. The070 and074 underline-versus-foot questions remain open. The074 cancelled lower letters become a checked illegible marker retaining sc; no clean letters are manufactured. The077 bullet/0/o doubt remains, and its actual forward slash-s/slash-t transport is now read. The other short contextual pieces on077 and opposed-glyph case on039 remain available for separate follow-up; they are not certified by these rows.
+
+A required receipt-binding check found six unrotated comparison PNGs exactly reproduce by the unchanged LANCZOS recipe. Two rotated PNGs differed because the reader rotated before resizing, while the unchanged observation tool resizes before rotating. The exact original pixels were reproduced with the former order and the actual recipe is retained in ROTATION_RECIPE_RECONCILIATION.json. No original packet or history was changed. The077 registrations use the already authenticated and actually viewed N06/C13 context images, together with the actual refinements and source-overlapping canonical JPEG crops. No new display credit is claimed and no verifier guard was changed.
+
+## Post35 source proof and retained ink review
+
+Root read all 31,313 characters of the sealed 356–370 derivation in two bounded parts, its exposure and error accounts, and the full French premises on 099, 178–180, 183–185, 188–191, 195, 203–205, 215–216, 225 and 227. The current paired 149 source remains identical to the already reviewed proof intake. All forty current paired source hashes still match this packet. Sixteen scoped proof events retain the complete type arguments, hypotheses and counterexamples. These are mathematical checks, with no source edit, native reading or FULL_READ credit. The four generic rows remain generic and every truncated report stays truncated.
+
+Root also read all twenty-one context semantic records for 341–355, including the complete original and corrected physical descriptions, all literal candidates and limitations. The first-stage semantic records had already been read. A combined raw-journal projection exceeded its output budget; no complete reading of that truncated projection is claimed. A separate bounded projection then exposed every unique chronology, error, correction and exposure event, plus all physical/candidate sequence numbers and clocks. Hash fields, repeated byte-copy metadata and already reviewed semantic payloads were omitted from that latter display. The exact attempted and successful tool outputs are retained in ROOT_REVIEW_INPUT.json. N09 first-stage punctuation shorthand and its later physical supplement remain qualified: the supplement was after candidate consideration and gains no pre-analysis credit. C05 and C09 context thirteen-word originals remain preserved with their pre-candidate shortened versions; the N11, N13 and C16 failed appends and successful pre-candidate retries are retained. The source-comparison stage is still separate and ongoing.
+
+The turn-start Telegram listing at 2026-12-07 02:41:56 UTC contains only messages 001–006, already consumed. The prior checkpoint35 delivery script completed successfully; its actual state was inspected before further work and it was not rerun or republished.
+
+## Post35 closure of retained328 context questions
+
+Six incidental rows now settle the opposed psi notation on039, the product interior on041, and the short conditional, object-class group, final base S and dans/ds extent on077. The first five are explicitly inferred, with the original alternatives retained; the word extent remains open and gains one paired French/English edit. Both French alternatives mean in, so English marks a singleton unsure{in} rather than inventing a second meaning. The distinct041 interior after puisque,077 lowered bullet/zero/o, and the previously recorded mathematical Fib/Cofib issue stay under their own existing dispositions. The rest of the context is not silently certified by these six rows.
+
+Root actually viewed C11 and N06 again, five individual native-derived refinements or guide views plus the final word refinement: eight actual displays in total (C11, SHORT_WORD, MEMBERSHIP, guide08/2, guide07/8, LOWER_GROUP, N06, DANS_WORD). All manuscript views were native or enlarged without reduction; the fivefold word/membership views and fourfold final-S view are individually bounded. Root incorrectly considered the membership literal segmentation before saving its physical note. MEMBERSHIP_SEQUENCE_CORRECTION.json immediately withdraws that file's pre-analysis claim and preserves the original. Its registration therefore uses the earlier sealed C11 pre-candidate physical account; the root enlargement is only later evidence. No fresh first-reader or whole-page credit is added.
+
+A broad read of the already reviewed LOCAL_COMPARISON was truncated by the combined output budget. The pending rows C04/C09/C11/C12/N06 and all their actual semantic records were then printed in a bounded targeted read; no invisible portion is claimed as newly read.
+
+## Post35: scan023 small diagram annotations
+
+Ten new incidental rows resolve the separately bound upper/middle/lower point indices, three immersion-word labels, the upper bracket hook and two alpha labels, and retain the middle parenthesis as checked open susp./surj. The upper and lower u-prime-zero indices are independently visible; the middle has two connected troughs and zero with no detached prime. Source and paired English remain byte-identical with 34 lines each. The conditional three-object cone test qualifies only a possible surjective-on-objects reading and does not choose the word.
+
+P32-PENDING-023-SMALL-ANNOTATIONS is closed for these identified connector labels and right-hand bracket indices. The old cancelled point symbol, unreviewed neighboring source doubts, and full-page reading are outside this closure. The separate upper square and the main lower-diagram arrows retain their already completed rows. Later inspection found that the middle and lowest bracket hooks already have EXTRA rows; their new enlarged views remain supplemental observations and create no duplicate decisions or fresh first-reader credit.
+
+Root's broad right-context suspicion of a rightward upper-bracket arrow is retained in PRELIMINARY_COMPARISON.json. Its fivefold refinement instead separates a weak left wedge from a smooth rounded right hook. The preliminary suspicion is explicitly superseded, with no silent revision of the earlier record. Earlier independent opposed-head and leftward descriptions remain in their sealed history. Fifteen actual displays are documented individually, including the small-mark guide example; all manuscript views are native or enlarged and individually bounded at 700 pixels. Every current physical account was saved before that view's new literal comparison; prior source and earlier-view exposure is disclosed. Two broad metadata reads were truncated, then only the exact target records and metadata were reread in bounded outputs; no invisible output is credited.
+
+## Scheduled checkpoint 36 scope and retained packets
+
+No new main decision is claimed in this interval. Sixteen pending context/diagram incidentals are now recorded, with one paired source edit. Root directly read the resulting 077 line in both languages and verified its unchanged 27-line pairing. All five newly closed agent packets listed in CHECKPOINT36_PREPARATION.json are retained byte for byte; the three ink packets also have complete primary nonimage retention. Their retention ACKs do not approve unread semantics. The 341 first/context records and 356 source proof have been reviewed, while the final 341 comparison, complete 356/371 first literal records, and 371 source proof still require the next root review. No held-context release has occurred for the two new first readers.
+
+The 371 limitations were read in full: N05 and N16 failed immediate saves and N22 omitted the save; all three recoveries precede deliberate later comparisons but gain no retrospective first credit. The 356 original failed candidate payload, overlength note failures and span-specific early recognition remain preserved for detailed review. Root observed a truncated filename-only search during preparation; it supplied no semantic or image credit and was not used to approve any reading. The prior broad current-text output that was truncated across compaction is likewise not credited as read. Original failures and all successful bounded reads remain identifiable.
+
+The actual Telegram listing clock was 2026-12-07 03:15:10 UTC, and only messages 001–006 were listed. Checkpoint 36 is due at 03:20:56 UTC. The unchanged ordinary writer will capture one whole ZIP after that deadline, retaining current deliverables and exact authenticated original-input reuse references while excluding source photographs, papers, runtime files and nested archives. No optional repeated cold restore is called for by a new concrete risk.
+
+## Checkpoint 36 capture retry after exhausted workspace storage
+
+The first scheduled attempt started at 03:20:56.479731 UTC and failed at 03:21:27.524250 with the exact exception OSError: [Errno 28] No space left on device. It produced no complete checkpoint and attempted no durable save. Its launch, process result and full logs are preserved under post35_work/checkpoint36_capture_failure. The workspace filesystem had only about 419 MiB free after the failed staging file was removed by the writer; the independent /tmp filesystem remained available. The retained transfer directory held twelve redundant chunks of input ZIPs 02–05. Every byte of each chunk was compared with the corresponding offset of its complete canonical input ZIP, and each combined SHA-256 matched the already authenticated original. Those twelve reproducible transfer chunks alone were removed at 03:22:47.676417 UTC, freeing 1,875,385,284 bytes; canonical input ZIPs and all earlier checkpoint ZIPs are unchanged. The split manifest, exact hashes, before/after space and verification receipt remain in the task records. Retry1 uses the same unchanged package writer and a new delivery directory. This is completion of the already-due save, not an additional checkpoint or a discretionary early save.
+
+## Post36 main decisions 341–355
+
+All fifteen main rows are recorded in TODO order, with no source edit. The compressed comprise is a declared contextual inference. The repeated category labels and word-agreement caution do not establish another mathematical slip; the third-name contraction and facons orthography remain separate. The temporal limitation, more-modest question and verification qualifications on094 are retained. The formal consequences of a one-sided inverse are proved with explicit limits; no counterexample to the particular HOT categories is asserted solely from a general categorical example. Both naturality requests on149 are present and discharged by the independently reviewed lifting/localization argument, without supplying that proof as author text. The144 final e is retained from actual terminal strokes despite masculine grammar. Four generic Slips headings receive bounded not-on-the-page dispositions with no invented missing report. All truncated endings remain exact.
+
+Root reviewed all39 final comparison records, all13 guide-example physical/candidate accounts, complete report/table/validation and source/guide chronology, and read all22 paired source leaves. A chronology projection exceeded its output budget; its omitted events25–43 were then displayed in a bounded recovery projection. The original and successful outputs are retained in ROOT_341_REVIEW_INPUT.json. The old script-template read was truncated and is not claimed as a complete new review. Earlier first/context chronology defects and every alternative stay immutable. The agent refinements reproduce under their actual NEAREST recipe; the unchanged observation tool requires LANCZOS, so original native first views and separately generated, actually displayed root LANCZOS views supply registrations. No resampling field was relabeled, guard changed or unseen image credited.
+
+Remaining local follow-up includes the separately verified lower identity label on131, the148 final e, the093 missing cedilla,094 accent/prime/crossed-glyph details, the149 initial accent, the151 left nib-versus-head question and131 duplicated English what. The source-level broad Hom-surjectivity phrase on094:8 needs its own further native binding before any additional literal verdict. The147 projection shorthand p2/pr2 is not assumed to be a new error without its own native check. These issues are not silently closed by the main decisions. FULL_READ remains zero.
+
+## Post36: five local corrections after main341–355
+
+Five individually observed incidental rows now remove the unsupported cedilla in093 facons, close the lower131 id/d as id, retain the extra e in148 l’une, and explicitly preserve the two unresolved accents in094 fidèle/fidele and149 Â/À. Each French edit has a paired English row; the two orthographic changes with unchanged English meaning explicitly retain their English wording, and the accent alternatives carry corresponding singleton English uncertainty markers. The upper131 delta/d,094 psi tick and crossed capital,148 abbreviated quasi-inverse wording,088 third category spelling, and151 left arrowhead remain separate questions. No general approval of those marks follows from these five decisions.
+
+The root observations are later source-aware LANCZOS refinements. Their physical notes were saved before each new literal comparison, but prior source, candidate and mathematical exposure is explicit. They add no independent first-reader or FULL_READ credit. The retained agent’s NEAREST images remain unchanged and were reproduced exactly from their original recipes before new LANCZOS views were made. The missing-accent and terminal-letter decisions retain the author’s orthographic features without grammatical normalization.
+
+A broad script-name search for English correction helpers was tool-truncated. It served only to locate record_translation_only.py, which was subsequently read in full; the missing search output is not credited as reviewed evidence. The English131 duplicated what remains pending its own native-span observation and translation-only transaction.
+
+## Post36 source proof 371–385 and paired correction review
+
+Root read all 41,526 characters of the sealed derivation in three bounded untruncated parts, its complete exposure/limits and reconciliation accounts, every exact report, and all twenty complete French source premises in three bounded groups. All forty current paired source files match the retained 83,387-byte intake. Eighteen scoped proof events record hypotheses, directions, actual examples and the source-only limits. No mathematical program or old certificate was rerun. These proof checks add no source edits, native display, first-reader or FULL_READ credit. The mathematical disagreement about 244 object direction and 254 delimiter count awaits the separate ink comparison.
+
+Root also directly checked the ten post-edit bilingual lines for the five local corrections and retained the exact writer result. The 356 source reader had already captured both 149 sources before the root accent edit; it was notified of the exact later difference and hashes and is retaining both stages separately. The initial mistaken wording other 21 files was immediately corrected to other 20 of 22. Neither received root status nor source-delta reconciliation supplies independent ink evidence.
+
+The turn-resume Telegram listing at 03:45:20 UTC contains only messages 001–006, already consumed. The 356 and 371 context packets and the 386 mathematical packet are retained exactly before further exposure. The 386 proof has not yet been semantically approved by root. A fresh ink-only reader now has only its neutral first inventory and listed 25 individual PNGs; source-bearing sidecars and held context remain unreleased.
+
+## Post36: psi modifiers and one English duplication
+
+Two separate incidental rows retain the existing prime on barred psi at 094 lines 18 and 23 as explicitly inferred, using the repeated defined functor. The short low uprights are physically present; small 1 remains their recorded graphic alternative. Root individually displayed the two enlarged loci and the actual guide 06/4 example, which demonstrates that a low upright can be an index. The guide therefore limits confidence instead of supplying a prime. No French or English source changes follow from these two modifier decisions.
+
+The English 131 line 34 duplicate is now corrected through the unchanged translation-only writer. Root located the lower paragraph with two individual native tiles and verified one live ce qui after the crossed cluster. The extra live English what was removed, preserving the cancelled uncertain what and every French byte. The complete guide 19 entry and actual 19/3 image were consulted before final commit. This adds one CHANGES_EN row and its exact translation receipt, with matching bilingual line counts. No whole-page or independent first-reader credit is claimed.
+
+## Post36 complete source proof 386–400 review
+
+Root completed the full sealed derivation, exact reports and all French premises. All39 intake files still match. The root review records23 scoped events, including source-only mathematical checks, pending native dependencies and complete first/context semantic review for356/371. The initially truncated last source output was not credited; its entire content was subsequently re-emitted in two bounded groups. No source edit, mathematical program, independent ink credit or FULL_READ credit is added. The source-only reader retained its failed JavaScript write, recovered document-output truncation and additive correction of the unrestricted minimal example. Root reuse of the earlier371 localizer proof is explicit.
+
+The extra267 strict lower index and273 unprimed codomain are later root source observations. They join the existing dependency vulnerabilities for future individual native views, not automatic corrections. Source284/285 marginal corrections and271 deleted claim are preserved as writing states. The three current ink readers remain isolated from mathematical preference:356/371 are in authorized source comparison and386 has only its neutral first-panel release.
+
+## Scheduled checkpoint37 scope
+
+The exact retained packets are enumerated in CHECKPOINT37_PREPARATION.json. Root has fully read the 356 partial status, but neither source comparison is claimed complete and their remaining journals await full semantic adjudication. The new386 first stage is retained before held context; root semantic review remains pending. Earlier seals and original failures are unchanged. The English131 duplication correction was directly reviewed in both languages and has its own unchanged-writer receipt. Telegram at 2026-12-07 04:08:51 UTC listed only 001–006. The deadline is 04:11:16 UTC; the unchanged whole-ZIP writer will capture after that time, with no optional cold rerun.
+
+## Checkpoint 37 original-photo reference correction
+
+First due-time capture 2026-12-07T04:11:20.023750+00:00 to 2026-12-07T04:11:50.326945+00:00 stopped at the unchanged complete-source-photograph exclusion. No whole ZIP was produced or uploaded. Six new ink356 intake-photo duplicates were byte-verified against exact members in fully authenticated original parts03/04 and moved outside the checkpoint namespace. Exact archive/member/size/SHA references retain their logical identity; all derived views, journals, sources and seals remain physically included. Agent sealed original tree unchanged. Same writer and guard, separate retry destination. The initial stderr display was truncated; the full raw stderr is retained and its actual terminal exception was visible.
+
+The earlier exact-retention ACK describes the complete copy at its recorded time. The logical sealed packet still has371 files; six original-photo inputs are now represented by the explicit references in checkpoint37_capture_failure/INK356_SOURCE_PHOTO_INPUT_REFERENCES.json. Its canonical output tree has365 physical files; the entire original sealed agent tree remains unchanged. This corrects packaging representation, not evidence or prior chronology.
+
+## Post37 retained first and partial semantic review
+
+Root fully read all 25 first physical and candidate records, complete limitations, exposure, failure summaries and README. N09/N10 retain their non-immediate recoveries. Later vocabulary limits are separately identified: N05 accented; N15 punctuation; N18/N19 parentheses and N19 comma; N21 factors/parentheses; N22 Parenthesized/exponents; N24 colon/indexed. N26 physical connect is qualified by its later precise account of arrowheads stopping above the lower row. Actual immediate tool timing is not equated with geometric-only wording, and no blanket compliant blind credit is claimed. Original records remain unchanged. Root read no new image for this semantic review.
+
+Root read the entire 17-record 356 source-comparison partial including its additive TeX-string correction, all 16 successful physical accounts and full limits/status; it also read all 14 records and full status of the 371 partial. Only closed target conclusions may support individual decisions; neither entire comparison is complete. Complete source FR/EN149,179,191 were read again with current versions. A byte-reproduction probe first converted the original grayscale to RGB and therefore matched neither encoding; repeating with the actual retained grayscale mode reproduced N03 by LANCZOS and N04 natively. No image, recipe or guard was changed. A concurrent rg included an absent guessed helper filename and returned exit2; it was metadata search only, with no image or semantic credit from the absent file. The earlier broad filename projection was truncated and is not credited beyond visible paths.
+
+The 386 first-stage timing facts remain intact while the later vocabulary limits are explicit. Its context stage is now authorized, but sources and mathematical conclusions remain unreleased to that ink reader. The 356 and 371 readers continue only in private directories; all earlier sealed trees remain unchanged. This review adds no FULL_READ credit.
+
+## Post37 main decisions 356–359
+
+Four main rows are complete with no source edit. The truncated P2 naturality note reuses the already adjudicated evidence and proof while preserving its exact unfinished ending. The two S1 records retain the literal (W_S,W_S): the nearby low flick is a separator, while postcomposition has its source over S prime and mathematically requires the first weak class over S prime. That authorial subscript slip is recorded separately from literal transcription. The generic Slips heading receives only a bounded work-boundary disposition. Its native rightward connector does not close the crossed lower annotations. All source hashes and paired line counts remain unchanged. VI-000360 is next.
+
+## Post37: ten small-mark follow-ups from the341–355 group
+
+Ten separately observed extras close the earlier bounded follow-up list. Three paired source edits record literal qu.inv. with its unchanged English expansion, replace the unrecoverable cancelled middle cluster by a checked illegible mark retaining Phi as candidate, and show the151 upper-terminal alternatives in the diagram. The headless shaft remains the base drawing; a phantom annotation places the uncertain vertical-shaft/upward-head glyph at its upper end. This is editorial uncertainty apparatus, not a second arrow or invented author annotation. The mathematics expects f:X to S but cannot create a downward head. This case is represented consistently by keeping the observed shaft and placing its graphic alternatives at the disputed terminal.
+
+The131 upper delta/d remains open. The088 third Fibsc and094 barred k are explicitly inferred from local notation with their compressed skeletons preserved. The094 lc/W levels,115 barred-m abbreviation and147 p2 shorthand are retained. The complete094 Hom-surjectivity wording is literally verified by three overlapping native views; the displayed quasi-section identity alone does not prove fullness on all domain objects. A discrete-two-object-to-terminal example tests and refutes that general implication, without claiming a counterexample to additional properties of the specific manuscript functor.
+
+All root views are later source-aware refinements with prior candidates and mathematics exposed. ABBR148_DETAIL had an unseen first output truncation and a separately timed visible retry. PROJ147 first failed to prepare because its original JPEG was absent, and the ensuing view also failed; the unchanged helper was retried only after the exact manifest member was extracted from the fully rehashed original part03 ZIP. A metadata read guessed an absent SOURCE_BINDINGS.json before the actual coordinator filename was located. A combined source/recipe text output was truncated; no omitted portion was credited, and required131 source text and115/147 recipes were subsequently emitted in bounded outputs. No source was changed by these failures.
+
+Two local notation-preview attempts failed before typesetting because the execution host could not locate lualatex.fmt, including the attempt using the existing edition environment helper. Their complete commands, stdout, stderr and real clocks remain retained. They do not establish a TeX syntax or layout result. The simple phantom-label notation uses the edition’s existing mechanism; its rendered check remains a concrete build obligation. No PDF rebuild or FULL_READ credit is claimed here.
+
+## Post37 final356 input-photo references
+
+Preserve the user-required exclusion of unchanged original source photographs before the due checkpoint capture. The actual original archives were fully rehashed and all ten members matched byte for byte. All derived views, raw records, source snapshots, controls and notes remain physically retained. The immutable agent source tree is unchanged. The620-file logical packet is now610 physical work files plus10 authenticated original-input references in retained_agents/INK356_FINAL_ORIGINAL_INPUT_REFERENCES.json. The original source-agent seal and tree remain unchanged. This is a later packaging representation change, not a revised observation or a claim that the earlier full-copy ACK had a different scope.
+
+## Post37 complete356 comparison and386 context review
+
+Root fully read all59 final comparison records, all50 actual physical accounts, complete final findings, exact optional proposals in the report, and complete final limitations. The first17 had already been read in the sealed partial; a combined redisplay was truncated across M184_03/G05_7, and those two records were then emitted separately and read completely. The additive left-hot/hol scope correction, exact TeX backslash/ampersand corrections, English commutative correction, failed duplicate225 anchor and packaging parse failure remain explicit. All22 current paired source hashes still match the final checks. Source-aware physical wording such as underline in M179_01/M179_02 and closing curves in M204_07 names a stroke role; no blanket geometric-only or fresh-blind claim is made. The50 successful immediate-save timing facts do not erase those vocabulary limits or prior-stage failures.
+
+Root fully read all27 context physical accounts and complete candidate readings, including all crop/exposure limits, plus the complete LIMITATIONS file. The C22 physical record retains its original request field, with actual first visible redelivery separately bounded by its later request and successful physical-save clocks. C09 has12 words within the maximum. All first-stage vocabulary and failed-save qualifications remain unchanged. The source-aware stage was released only after full byte-exact retention of this context. This semantic review adds no native display, new blind reading or FULL_READ credit.
+
+The complete371 comparison is retained exactly but its remaining root semantic review is still pending. Its already reviewed partial conclusions remain separately identified; complete retention is not blanket source acceptance.
+
+## Post37 main decisions360–362
+
+Three main claims are now closed without source changes. The two pullback hot target labels literally retain S although their explicitly defined products live over S-prime. The first Hom on204 literally retains its detached prime although both arguments lie in A-zero. Each authorial notation mismatch is recorded separately from literal ink. Neighbouring point, operator-ending, cancellation, Greek and case alternatives retain their own unresolved status; these decisions do not blanket-close them. All22 paired source hashes remain unchanged. VI-000363 is next.
+
+## Scheduled checkpoint 38 scope
+
+The full 371 source comparison awaits root semantic review beyond the earlier partial. The 386 comparison, 401–415 locator additions and independent mathematical review remain unfinished. Their immutable partials, exact payload verification and complete primary nonimage bundles are retained. The failed notation previews leave a concrete isolated-runtime and rendering obligation; no rendered pass is claimed. All later qualifications, failed attempts and original clocks remain. Telegram at 2026-12-07 04:55:10 UTC listed only messages 001–006. The scheduled deadline is 04:59:56 UTC; actual capture and save clocks will be recorded without backdating. The whole ZIP is staged outside the deliverable tree on the temporary filesystem with sufficient capacity; prior checkpoints remain unchanged.
+
+## Checkpoint 38 actual upload limit and delivery decision
+
+At 2026-12-07T05:12:36.428888+00:00, the direct save has explicitly rejected the563,463,257-byte snapshot at536,870,912 bytes. The first helper failure did not expose its underlying cause; workspace staging was therefore a correction to documented guidance, not a proved diagnosis. The next helper explicitly failed in prepare_uploads. Direct create then supplied the actual cap before transfer. No successful prior38 save is claimed. Exact message005 says one ZIP or a few; this specific source text corrects the overly narrow earlier one-ZIP working summary. The selected delivery uses two ordinary ZIPs, all current deliverables and records, and exact member verification against a full capture from the unchanged writer. No packing guard or source restriction is weakened. A speculative exact diagnostic-PDF comparison failed and was abandoned; later read-only comparison confirmed their bytes differ, so no false alias is made. The needed transfer verification checks the two-ZIP union only, not an optional cold rerun.
+
+## Checkpoint 38 verified delivery form
+
+The observed size limit is now resolved by the two-ZIP form explicitly allowed in message005. Both are saved; neither is optional. They preserve all original captured bytes and add only identical set controls. The original source-input-reuse and inherited historical limitations remain exactly as recorded; partition verification does not claim new manuscript coverage or restore missing historical proof bytes. No optional cold rerun was performed. The authenticated part02 and part03 input archives were moved to temporary cache without byte change and their original lookup paths remain symlinks; their complete hashes and relocation receipts are retained. Earlier checkpoint files remain unchanged.
+
+## Main decisions 363–370
+
+Eight main rows are closed without source changes. The paired204 arrows retain the observed category arrangement and its separately proved type mismatch. The duplicate Hom notes retain the visible prime. The two216 unit-direction labels retain beta, while the215 convention names the verified unit alpha. The conditional L6 proof and replacement hypotheses remain explicit; type alone is not used to identify an adjunction unit. Three generic Slips headings receive bounded dispositions because no specific error was supplied. They do not clear whole pages or settle neighboring open marks. The225 article,227 noun ending,215 looped functor stem and184 low point remain separate incidental obligations. All22 current paired source hashes still match. VI-000371 is next.
+
+The original356 N12 and N13 physical accounts contain underline, a recognized graphical role. Their actual original wording, clocks and separate automatic-recognition disclosures remain unchanged. The later qualification does not undo the immediate-save timing facts, but excludes a blanket geometric-only or fresh pre-recognition claim. Main369 and370 use bounded work-location dispositions and do not certify all heading letters or the preceding noun ending.
+
+## Complete371–385 literal-comparison review
+
+Root previously read the entire 27858-byte final candidate report in bounded parts, all46 complete comparison records, all32 continuation physical records, all18 source-read receipt assessments, and the complete final limitations. The current continuation reread all19 exact paired-span assessments, the first/context physical journals, and the complete nine paired current leaves. This is later source-aware adjudication, not new image exposure. All19 paired proposals match exact character and byte spans in18 unchanged current files. The source-only mathematical proof was reviewed separately before this literal adjudication.
+
+All original first/context/partial failed physical saves retain their actual clocks and exclusions; F_C12 first attempted13 words and recovered11, with no restored immediate-save credit.
+
+F_C06 and F_C25 name comma; F_C02 says Underlined; F_C03 uses underline and punctuation; F_C19 says prose. The first/context records also use recognized graphical vocabulary including underline, arrow and comma. Immediate-save timing is distinct from a geometric-only or pre-recognition claim. No blanket certification of the latter is made.
+
+N10 remains genuinely open among finis, finie, finies and fermées; fini- has positive isolated upright/overhead-mark evidence. Grammar or an open/closed theorem cannot settle it.
+
+The final source comparison favors unaccented retraction at C09. N24 two connected upper peaks remain double-prime versus n-like; N13 final e remains unproved. These are separate occurrences.
+
+Literal two final closing curves at254, repeated un un at245, and the absence of a separately demonstrated additional a at243 are not normalized. Masked deux, deleted Parf and other flattened letters retain their stated inference limits.
+
+At05:31 the combined current-leaf output was truncated by the wrapper; the omitted238EN,239,243,244 and245FR texts were then read fully in a bounded follow-up. At the next combined review output some previously read comparison records were truncated; N16,N24,N25,C09 were subsequently printed fully. Neither omitted output creates read credit.
+
+A newly noticed English237:24 phrase, we not assume only, mistranslates on ne suppose plus que. This is a separate English correction obligation; the French source and mathematical meaning require now assume only. No English edit is claimed by this review.
+
+## Main decisions371–385
+
+Fifteen ordered main decisions are complete. One paired source edit at243:20 records finis/finie/finies/fermées and English finite/closed, with the stroke-favored finite skeleton first. The revised231 count is explicitly inferred where struck letters remain masked; its present three entries do not prove an earlier counting error. The Section5 comparison discussion is kept distinct from the preceding stronger corollary and from raw-class equality. Both254 final closing marks,245 repeated un and243 missing independent a remain literal. The244 primed subject is read without reversing it to fit the defined construction; its neighboring ending and later compact upper decoration remain separate obligations. Generic cautions/Slips headings receive bounded dispositions only. All report truncations remain exact. The mathematical counterexamples and sufficient hypotheses come from the already separately reviewed source-only proof; no image observation is fabricated by registration. VI-000386 is next.
+
+Incidental follow-ups remain:244 retraction accent, N24 upper mark, N13 final e, C16 element accents and crossed preposition,237 raised f/t/h,254 inner opening and overwritten glyph, and other residuals enumerated in the full packet; prior356 low point, functor stem, article and noun ending remain open obligations. English237:24 now assume only is a separately noticed translation correction.
+
+## Ten356/371 incidental marks integrated
+
+Ten paired edits record the previously pending184 isolated point,215 looped functor stem,225 article,227 noun ending,244 initial retraction accent, final e, compact upper mark, element noun/accents and crossed preposition, and237 raised weak-class letter. The low point is checked indecipherable because neither its character nor its role is recoverable; it is not silently discarded or interpreted as multiplication. The retraction acute is removed where the tight view shows blank space. Eight other places keep explicit alternatives, including the absence of a possible final e. The element noun retains all four combinations of its two unresolved accent positions and weaker objet; English preserves the distinct lexical meanings. Every paired page retains equal line counts.
+
+All displayed PNG bytes are unchanged copies of retained agent views. A separate metadata adapter maps the authenticated receipt into the unchanged validator schema and retains its exact original receipt, physical account and clocks. Each adapter reproduced byte-for-byte from the authenticated native source using the same crop and enlargement. There is no new view or retrospective first credit. Original automatic recognition, guide use, earlier failed saves and role-word limits remain in their sealed packets.
+
+The first six items committed successfully. The seventh failed before preparation of a decision job because sur X-double-prime occurs twice on244:12. The failed payload, original script and full stdout/stderr remain unchanged. The additive correction identifies the retraction occurrence by its unique full clause and explicit zero-based column; only that occurrence is changed. The other three items then committed. Reverse application in memory of all ten exact edits reproduces the authenticated pre-batch source hashes for both languages.
+
+One broad follow-up metadata output was truncated; the required M215_01, M225_02 and M227_01 comparisons were subsequently read completely. No image output was involved. A read-only runtime probe found lualatex.ini and cmr10.tfm but no lualatex.fmt, luaotfload.sty or pdftex.map; its final read of edition/reports/TEX_DEPENDENCY_ARCHIVES.tsv failed because that file was absent. An rg lookup also named two absent helper filenames; the actual existing observation/writer implementations were then read directly. No source or gate changed through those probes. Typesetting verification of the new uncertainty notation remains for the restored runtime.
+
+## English237:24 hypothesis scope
+
+English we not assume only is corrected to we now assume only for unchanged French on ne suppose plus que. Three individual native overlaps locate the phrase: the first clipped its lower target row, the second clipped the left beginning, and the third supplies that left overlap. No omitted strokes are credited to the earlier views. All three11-word physical accounts were saved in the next tool action, but the root explicitly records early mental source comparison before each save and claims no strict precomparison, independent-first or full-page credit. The separate English transaction records the exact unchanged French anchor and preserves line counts.
+
+## Checkpoint 39 preparation
+
+Messages 001–006 remain incorporated. The actual complete folder listing at 05:58 UTC contained only those six messages. Work is complete through main decision VI-000385 of 27,365; VI-000386 is next. There are 657 EXTRA records, 284 French change rows, 8,931 English change rows, 1,099 reading flags, 172 REMAINING rows and 1,775 check events at freeze. FULL_READ remains 0 of 1,115. Neither completion validator is complete. Work continues after this scheduled save.
+
+Since checkpoint 38, 23 main decisions and 11 incidental records have been completed. Eleven French changes have explicit paired English records; one further English-only correction preserves the unchanged French. Affected source pairs retain equal line counts. Existing books remain included; the later changes await final integration.
+
+## Completed readings and mathematical distinctions
+
+The 371–385 decisions keep the literal manuscript and the mathematical assessment separately recorded. The deleted two and inserted three are a contextual inference with masked strokes retained. The weaker section 5 assumptions are distinguished from the preceding stronger corollary; simultaneous model presentations can imply equality of strong saturations, without identifying raw weak classes. The categorical gluing diagnostics and the two-sided sieve/cosieve sufficient conditions have been checked with their actual hypotheses. They do not force a reading of a compressed adjective.
+
+The 243 adjective now preserves finis, finie, finies and fermées as alternatives, paired with finite or closed in English. The 244 subject retains the clearly written double prime and the resulting mismatch with the defined restriction; the transcription is not corrected by the proof. The repeated un remains repeated in English. The double closing parenthesis remains visible, with its syntactic excess distinguished from uncertain attribution.
+
+Ten incidental follow-ups retain the isolated low point as checked unreadable, f or gamma for the looped functor stem, la or le, the uncertain plural ending, the unaccented retraction, the possible final e of déduit, double prime or n on the intended retraction target, element/object and accent alternatives, the crossed sur/ou, and f/t/h on the fine-class superscript. The source pair is updated for each. The 244 line contains two matching retraction-target substrings; the original sixth-success/next-failure batch and its failed payload are preserved, and a later explicit column selects only the intended occurrence.
+
+On 237 the English phrase now says “we now assume only,” matching the unchanged French on ne suppose plus que and the weaker remaining assumption. Three actual native views and immediate physical-save records are retained. Root had already considered words before saving those accounts; no strict precomparison or new independent credit is claimed.
+
+## Retained review state
+
+The 386 literal-comparison final is fully retained and its complete payload inventory and primary nonimage bundle are verified. Root has read the complete limitations, assembly erratum and targets 0–39 of the 52-target final register. The subsequent combined output for targets 40–51 was truncated and is explicitly unread. The 76 corrected guide references, full physical-account reconciliation and nine paired edit proposals still require root review. No proposed edit is approved merely by retaining it.
+
+The 401–415 mathematical final and ink context stage are fully retained. Their payload identities are verified; complete root semantic review remains pending. The mathematical reader corrected an earlier false attribution to a 382 margin: the explicit conservativity claim is on 054, while 413 concerns a particular reflection and 382 has finite-test bijections. The original mistaken proof bytes and additive correction remain.
+
+Three honest partials are newly retained. The source-aware 401 comparison has 579 files, all 24 paired source leaves read, 60 registered targets, two partially compared targets and zero fully reconciled targets. Its provisional proposal is not ready to apply. The 416–430 locator has 173 files, 11 first and 6 held-context release panels, 30 complete paired source leaves and explicit remaining coverage and binding work. The source-only 416–430 mathematical partial has 261 files, 54 complete paired source reads, six provisional proof records and all 15 provisional dispositions; several proofs remain unfinished. Its 05:58:06 seal was late against the 05:57 internal target and that fact is retained. Each complete tree was copied exactly; every payload inventory and primary nonimage bundle was retained before ACK. Agents continue privately.
+
+## Process and remaining work
+
+All original failures, framing limits, vocabulary limits and source exposures remain unchanged. The source-aware 386 final includes corrected guide-reference overextensions and withdrawn provisional readings. These are being reviewed individually. Storage verification confers no new manuscript coverage or mathematical approval.
+
+The isolated TeX runtime remains absent. Earlier notation previews failed because lualatex.fmt was missing. The dependency-ledger read also failed because the named file was absent; no successful syntax, rendering or layout pass is claimed. Runtime restoration, the actual notation preview, final book integration and both completion validators remain outstanding.
+
+## Checkpoint delivery
+
+This cumulative checkpoint uses the unchanged original-input-reuse writer and its actual payload readback, original-photo exclusion and authenticated-input verification. Unchanged original scans, papers, runtime files and earlier checkpoint ZIPs are excluded or carried by the existing exact input references. No new aliases, recipes or source omissions are introduced. Earlier checkpoints are unchanged.
+
+Message 005 permits one ZIP or a few. The observed single-file cap is 536,870,912 bytes, so this checkpoint will be saved as CLEAN_BOOK_VI_checkpoint_39_part01.zip and CLEAN_BOOK_VI_checkpoint_39_part02.zip. Both are required. Extract both into the same empty directory; the original captured paths are disjoint and the two identical set controls repeat. Their union will be verified byte for byte against the fully verified whole capture before both saves are confirmed.
+
+The temporary placement of unchanged input archives and the exact failed whole38 replica is documented by hash-checked relocation receipts; all original lookup paths remain available. No prior checkpoint was deleted or overwritten. Capture begins at or after the scheduled 06:00:17 UTC guard. The next 45-minute checkpoint interval starts at the actual successful confirmation of both saved parts.
+
+
+## Checkpoint 39 delivery and continuing review
+
+Both ordinary ZIPs are saved and required. The exact union preserves every captured byte, with only identical set controls repeated. The original source-input-reuse and inherited historical limitations retain their prior scope; storage verification gives no new manuscript credit. No optional cold rerun was performed. Root continued reading the previously truncated386 register after capture, and all52 target comparisons plus all76 guide-reference corrections are now fully read; their root adjudication and proposed edits remain a later action, not silently included in the frozen snapshot.
+
+## Complete root review of the 386 comparison
+
+All 52 target comparisons, 76 guide-reference corrections and 102 short physical accounts are now semantically reviewed, with every original limitation and failure retained. A dictionary-index error and broad text-output truncations gave no image credit; bounded follow-ups supplied the required missing text. Additional recognized role vocabulary is listed in ROOT_INK386_FINAL_REVIEW.json without altering the original accounts. The existing 243 finite/closed alternatives remain. The terminal 264 fragment is checked unreadable beyond the supported initial i; the other eight proposed small-mark replacements are queued as separate incidental records. They still require the actual notation preview. This review is distinct from the already completed source-only mathematical proof audit.
+
+## Main decisions 386–400 completed
+
+Fifteen ordered decisions are complete. The unfinished 264 terminal cluster now has a paired checked-illegible reading beyond the supported initial i; est and soit remain tested but unrecovered candidates. The backward composite keeps its written factor order while the source/target mismatch is explicitly proved. The 243 missing-a prose, tentative pushout discussion and identity-leg construction retain their separate scopes. The path-category identity, arbitrary free words and alternating run decomposition are distinguished, and the author’s endpoint-preserving correction to the realization claim remains explicit. Generic headings and confidence cautions are bounded dispositions, not approval of entire sheets. All report truncations and earlier process defects remain. Eight further small-mark proposals await separate incidental integration; the remaining native mathematical follow-ups are still explicit in the prior proof-review obligations. VI-000401 is next.
+
+The first batch stopped after two completed rows when its next reading string used normalized mathematical spacing absent from the source bytes. The exact failed payload and process are preserved. Resume reused the existing compared observation and corrected only the submitted literal formatting in a separately named payload; no validator was weakened. A draft use of punctured in the not-yet-committed 392 mathematical assessment was also corrected to full slice/coslice before commitment.
+
+## Eight remaining 386 small-mark decisions and actual notation previews
+
+The eight pending paired changes are integrated: four lower points and a checked unresolved upper arch; equals-like versus barred-m word sign; the two low transition-label attachments; greater-or-equal versus greater-than; two continuation marks; two extra points beneath the upper product question sign; and the low prime/one/comma alternatives in the live interval arrow. No semantic completion was used to decide these shapes. The 264 unfinished fragment was already integrated in VI-000392. The earlier est and rétrograde changes remain withdrawn.
+
+The final four-point notation groups all four lower point tokens under the checked upper description. The initial proposed layout separated the first point; the first placement refinement overhung the French left margin; both actual previews remain intact. The accepted version reserves normal width for the description and keeps the lower points together. The old 151 diagram and 094 overwritten mark also now have successful actual full/reading previews. These focused generated previews do not constitute full-book validation.
+
+Registration reuses the actual later source-aware broad PNG observations and their exact saved physical accounts. The retained tighter quality-95 JPEGs supply the detailed ink evidence, including extensions beyond the earlier broad box. New named quality-96 evidence JPEGs reproduce those exact native detail boxes through the unchanged crop tool and are explicitly not claimed as new displays. All older failures, automatic recognition, guide limits and the N09 later redisplay qualification remain in the sealed packet. No new blind or FULL_READ credit is awarded.
+
+## Root correction of the 382 margin attribution
+
+Full paired source reinspection confirms that scan 382 explicitly has a margin asserting conservativity. The retained agent source copies and current source files are byte-identical. The original mathematical proof attribution was therefore correct; the later agent correction denying the margin was itself mistaken. Its exact bytes and the original proof remain sealed and unchanged. ROOT_382_MARGIN_PROVENANCE_CORRECTION.json gives the actual paired margin lines and hashes. This is a source-attribution correction, with no new manuscript reading credit. The counterexample and the independent balanced-path proof are unaffected.
+
+The notation-preview review also records a pending pre-existing font/glyph issue: the mathbb-Delta token on 264 looks non-triangular in the focused preview. Its rendering still needs investigation before final book acceptance; it was not silently changed or certified by the focused small-mark preview.
+
+## Complete root mathematical review of 401–415
+
+The full balanced-path verification and both general counterexamples are reviewed, together with all 27 issue records, 76 exact paired source spans and 15 TODO dispositions. All 87 source snapshots were authenticated; five later source deltas were reproduced from their exact committed replacements. The explicit balanced construction satisfies the stated operational smooth/proper and HOT conditions. The unrestricted preliminary equivalence wish, arbitrary one-sided cofinal-system inference, unbased finite-test conservativity/faithfulness, and finite-category compactness do not hold in their stated generality. The exact proofs and qualifications are retained in ROOT_MATH401_415_REVIEW.json and the sealed packet. These conclusions do not choose manuscript glyphs or correct sources automatically.
+
+The 382 margin provenance correction remains separately explicit. One combined non-image read truncated part of M21 English at the output budget; a bounded complete reread closed that gap without unseen-content credit. The remaining native issues, including exponents, parity, codomains, junctions and residual marks, still require their separate ink adjudications. Generic headings remain bounded work locators.
+
+## Checkpoint 40 preparation
+
+Messages 001–006 remain incorporated. The complete folder listing at 06:40:26 UTC contained those six incoming messages and outgoing checkpoint 39. Main decisions are complete through VI-000400 of 27,365; VI-000401 is next. At freeze there are 665 EXTRA records, 293 French change rows, 8,940 English change rows, 1,122 reading flags, 179 REMAINING rows and 1,842 check events. FULL_READ remains 0 of 1,115. Neither completion validator is complete. Work continues after this scheduled save.
+
+Since checkpoint 39, fifteen main decisions and eight incidental records have been completed. Nine French changes have explicit paired English changes. Affected source pairs retain equal line counts. Existing books remain included; the later changes await final integration.
+
+## Applied readings
+
+The 386–400 decisions retain the literal wording and mathematical assessment separately. On 264, the ending after i no longer asserts est or soit: both languages record a checked diagonal stroke, separate point and upright. The ordinary slice condition and the punctured slice counterexample are distinguished. Retrograde composition order remains explicit. The positive three-step path into the two-simplex is assessed with its actual endpoint-preserving hypothesis; the unrestricted constant map has a smaller counterexample.
+
+Eight incidental paired edits preserve: four continuation points with an isolated raised arch; the two-bar or barred-m alternative for the abbreviation of même; separate uncertain low hooks below the plus and minus on Fl.tr.; the retraced greater-than-or-equal versus greater-than relation; two continuation marks between the s indices; the question mark with two points below it in the upper product; and the terminal lower stroke that permits prime, index one, or a following comma. None is promoted to a unique glyph by mathematical expectation. The deleted earlier occurrences and distinct lower formulas retain their own prior readings.
+
+The actual source changes are checked against exact prebatch hashes by reversing the intended replacements in memory. Tight quality-95 evidence JPEGs remain unchanged. Named quality-96 retained closeups use the unchanged cropper and the same authenticated native coordinates; no claim is made that newly encoded bytes were themselves displayed. Their observation records refer to actual retained broad displays and disclosed later physical accounts. The N09 wider redisplay and N10 original overlength failure remain explicit.
+
+## Mathematical review and attribution correction
+
+Root has completed the semantic review of the 401–415 mathematical packet, including its full path derivations and counterexamples, all 27 incidental records, all 76 exact paired source spans and all 15 TODO bindings. The balanced path construction supports the specified smooth, proper and Hot properties with explicit boundary lifts, filtered fixed-data arguments and endpoint contractions. Positive cofinal stages are distinguished from the zero-length diagonal. An arbitrary one-sided cofinal system need not satisfy the proposed lifting property. The total path factor is weakly equivalent to its source; the terminal map is a weak equivalence exactly when the original map is.
+
+Finite unpointed tests are neither faithful nor conservative, as shown by the finite-support permutation group and its non-surjective shift. Finite categories need not have finite-dimensional nerves or be compact in Hot; the finite one-object category with group C2 and the filtered finite models of real projective space give an explicit counterexample. These results do not decide uncertain handwritten index letters or exponents. The incidental source discrepancies remain pending native inspection.
+
+An attribution in checkpoint 39 is corrected here. Scan 382 line 19 explicitly contains the conservativity assertion in a margin, in both the current and retained French and English files. Their bytes match exactly. The original proof attribution to that margin was correct. The mathematical reader's later correction denying it, and the checkpoint 39 outgoing paragraph that repeated that denial, were incorrect on this point. ROOT_382_MARGIN_PROVENANCE_CORRECTION.json supersedes the false absence assertion. Every earlier sealed version and checkpoint remains unchanged. This source attribution check gives no new margin-image reading credit; the cause of the earlier error has not been established.
+
+## Rendering and review state
+
+The isolated TeX runtime is now present and its nine dependency archives match the retained ledger. The first focused preview failed because a named Lua configuration file was absent; the complete failure is retained. Using the exact existing configuration bytes under the required preview names, all four French/English full/reading documents compiled successfully. Sixteen pages were actually viewed. A subsequent four-page spacing trial was rejected after viewing because the French description overhung the left margin. The final grouped four-point arrangement compiled in four documents, and all four rendered pages were viewed and accepted for that local layout. These are focused notation previews, not full-book pagination approval. The existing mathbb Delta glyph renders incorrectly in this preview and remains an open font/projection issue; no source or style change is asserted for it.
+
+Root has fully reviewed the 386 literal-comparison final and applied its eight surviving small-mark proposals plus the 392 main edit. Its guide-reference corrections and withdrawn provisional readings remain preserved. Root has read all 25 original 401 FIRST physical and literal records and their additive cognitive-exposure correction, and context records C01–C10. Context C11–C35 and the later source-aware final still require root review. The eight original FIRST exclusions and the qualified N23 independence wording remain in force.
+
+The 416–430 mathematical final is exactly retained in 450 files with its complete inventory and primary nonimage bundle; root semantic review remains pending. The 65-view neutral first batch is exactly retained. A fresh reader has no source, mathematical packet or held-context exposure.
+
+Three honest checkpoint 40 partials are retained. The source-aware 401 comparison contains 1,037 files, 63 new individual displays and physical/literal records, and 50 examined targets out of 60. All original alternatives in those 50 have been addressed, but no target is claimed fully resolved; C26–C35 remain pending. Four proposal groups remain provisional, including uncertain punctuation, a partial-letter underline and the four continuation marks. The 416 locator contains 468 files and preserves all unviewed replacement/context panels and the truncated D27 display. The fresh 416 reader's 158-file partial contains 19 visible displays and literal records, with 18 immediate successful physical saves and the N17 failed-path attempt followed by a later save. The remaining 46 first-batch images are explicitly unviewed. Every partial's full payload inventory and complete primary nonimage bundle were verified before retention ACK. Agents continue only in new private directories.
+
+All original failed commands, crop limits, vocabulary defects, automatic-recognition exposure and late corrections remain visible. Exact retention confers no independent, native-reread or FULL_READ credit.
+
+## Checkpoint delivery
+
+This cumulative checkpoint uses the unchanged original-input-reuse writer and its actual payload readback, original-photo exclusion and authenticated-input verification. Unchanged original scans, papers, runtime files and earlier checkpoint ZIPs are excluded or carried by the existing exact input references. No new aliases, recipes or source omissions are introduced. Earlier checkpoints are unchanged.
+
+Message 005 permits one ZIP or a few. The observed single-file cap is 536,870,912 bytes, so this checkpoint will be saved as CLEAN_BOOK_VI_checkpoint_40_part01.zip and CLEAN_BOOK_VI_checkpoint_40_part02.zip. Both are required. Extract both into the same empty directory; original captured paths are disjoint and two identical set controls repeat. Their union will be verified byte for byte against the fully verified whole capture before both saves are confirmed.
+
+The exact checkpoint 39 whole capture and two saved local parts now have hash-checked cache locations; the original lookup paths, bytes, metadata and remote identities are preserved. No earlier checkpoint was deleted or overwritten. Capture begins at or after the scheduled 06:46:53 UTC guard. The next 45-minute checkpoint interval starts at the actual successful confirmation of both saved parts.
+
+
+## Checkpoint40 restoration and recovered postcapture review
+
+The full newest durable40snapshot and all authenticated original-reuse members are restored. RECOVERED_FROM_AGENTS.md retains complete agent handoffs and records what was recovered or remains unavailable. All78math416 source snapshots and12proof hashes match restored sources; all106paired source slices and15TODOrows verify. Root prior full review conclusions and the ink401 stage review are reconstructed explicitly in newly named recovery records, with lost original local record bytes declared unavailable. No source edit or new reading credit is inferred. All source-only incidental issues remain pending native checks. Both40parts remain saved;41 remains due07:38:40 UTC.
+
+## Locator401 binding review and additional English follow-up
+
+All60source/view associations and the15exact report bindings are reviewed, and all24paired source snapshots match the current leaves. Twelve authentic original JPEG cache entries have been restored without new image-observation credit. The separate source-aware final still needs target/proposal review. FR412: être facile (quoique un peut fastidieux). EN412: be easy (though a can tedious). The English can is a literal mistranslation candidate; native final phrase not yet inspected in the current target set. Record for paired translation/native follow-up; no edit or EXTRA adjudication now.
+
+## Checkpoint 41 preparation
+
+Messages 001–006 remain incorporated. The complete folder listing at 07:34:57 UTC contains those six incoming messages and outgoing checkpoints 39 and 40. Main decisions remain complete through VI-000400 of 27,365; VI-000401 is next. At freeze: 665 EXTRA, 293 French change rows, 8,940 English change rows, 1,122 reading flags, 179 REMAINING rows and 1,882 check events. FULL_READ remains 0 of 1,115. Neither completion validator is complete. There are no new manuscript source edits in this interval. Work continues after the scheduled checkpoint.
+
+## Root mathematical review
+
+Root completed the bounded semantic review of the 416–430 mathematical packet: all twelve proofs, twenty claims, forty-five paired records containing 106 exact source spans, fifteen TODO bindings and seventy-eight authenticated source copies. Additional complete French leaves were read where needed; this is not a claim that every copied leaf received a new full reading.
+
+The path arguments distinguish the positive even and odd lifting stages, the zero-length diagonal, filtered fixed-data arguments and endpoint contractions. A finite category need not have a finite-dimensional nerve. The total path factor is weakly equivalent to its source; the remaining factor is a weak equivalence exactly when the original map is. The parity reversal on 416 has an explicit nonempty-to-empty fiber obstruction. The P12 addendum correctly narrows the source's pro-automorphism assertion to its particular automorphism and supersedes the earlier overbroad attribution in P08.
+
+The additive/k-linear comparison is valid with the stated scalar enrichment. Enough projectives alone does not give the asserted recognition criterion: compact projective generators are needed, and the complete counterexample and corrected proof are retained. The underived coend projection formula is established with its tensor and colimit hypotheses. The nearby external-product full-faithfulness and exponential assertions have counterexamples. Enough projectives in a coefficient category and the flatness required for Tor-acyclicity are separate assumptions. The derived argument distinguishes bounded resolutions from unrestricted termwise-projective complexes.
+
+Three additional source issues remain pending native reading: a possible variance omission on 113/012, an ill-typed dual-Hom expression on 115/004, and the restriction claim on 114/005. For the latter, the inclusion of the initial object into [1] has terminal slices, but restriction of presheaves is neither faithful nor conservative, although it reflects the initial object. These mathematical findings do not authorize replacing ambiguous handwritten glyphs. No corresponding manuscript edit or new EXTRA row has been applied.
+
+The source-only 431–450 final is also exactly retained: twenty TODO rows, fourteen issue groups and twenty-two paired source leaves. It supplies explicit proofs and counterexamples, retains the actual 115/011 location for the triple construction, and does not invent the unlocated XVI Corollary 2.2 parenthesis in row 434. Its root semantic review remains pending. On 114/006 the source explicitly assumes both faithfulness and conservativity; that passage is not charged with inferring the second from the first. The discrete-category counterexample and the separate representability argument retain their own scopes.
+
+## Literal reading and source locations
+
+The complete 401–415 comparison is retained in 1,441 files with 1,438 verified payloads and the full primary nonimage bundle. All twenty-five FIRST and thirty-five CONTEXT targets have been considered; zero targets are claimed fully resolved. Forty-seven additional individual displays have physical and literal records. Six paired proposal groups remain provisional, including a partial-letter underline that is not ready to apply. The vocabulary addendum identifies role-bearing words in earlier physical accounts without rewriting them or implying a deliberate mental comparison that was not reported. Automatic recognition, the original eight FIRST cognitive exclusions, the N23 qualification and C34 timing limitation remain explicit.
+
+Root has read all original FIRST and CONTEXT records. The later source-aware final still needs semantic review before any of its proposals can be adopted. A single high wave does not supply a separate leading 2; unresolved n/m/u alternatives remain. Four continuation marks may include short dash-like strokes, so count-preserving typography is distinguished from a claim that all four marks are round points. The deleted ending on 408 remains securely fi… with its final letter obscured. No mathematical expectation supplies a missing handwritten stroke.
+
+Root reviewed all sixty locator bindings and fifteen exact TODO rows for 401–415, checked twenty-four current source copies and authenticated twelve original JPEGs. Several queue entries point to reused sheets rather than the quoted passage. The object-set addition is on 340; the main verification phrases occur on 399 and 405. Original queue references remain preserved. A possible English error on 412, a can tedious against French un peut fastidieux, is recorded for follow-up. Its final handwritten phrase is outside the present crop, so no edit or native-reading credit is claimed.
+
+The fresh 416–430 reader has completed 108 individual neutral FIRST displays across two releases of 65 and 43 images. There are 102 immediate physical-first sequences and six explicit exclusions: N17, N50, N52, N68 and N72 in batch 1, and N118 in batch 2. On N118 the literal note at 07:26:34.452628 preceded the physical save at 07:26:53.000512. That later account receives no immediate, precomparison or blind credit; there was no repair display. All source reconciliation remains pending. The fifty-two held-context images are retained but have not yet been released to this reader.
+
+The complete 416–430 locator is retained in 811 files with all 809 payloads verified and all 664 nonimage files held in the primary bundle. Its 108 FIRST and 52 HELD targets, thirty-four paired source leaves, clipping limits, unviewed panels, discarded trials and original output truncations are preserved. The polartrace and external XVI references remain unlocated within the declared searches. Exact retention itself adds no reading credit.
+
+## Continuity and timing audit
+
+The host failure around 07:08–07:11 caused an actual loss of the working ROOT and cache. Immediate contributing-agent memory handoffs, unavailable items and exact restoration records are retained in RECOVERED_FROM_AGENTS.md. Both checkpoint 40 parts survived unchanged. Their 19,499 physical snapshot members and 18,839 authenticated original-reuse paths were restored and checked. Original root metadata was restored from authenticated input Part01.
+
+The original postcapture mathematical-review and ink-stage-review files and exact appended ledger-row bytes did not survive. Newly named RECOVERED files explicitly reconstruct the recorded findings and reauthenticate every relied-on current source. They are not represented as the original files, and their new verification clocks are not backdated. The earlier completed review and later reaffirmation are separately described. The TeX runtime was lost and has not been restored in this interval. Previously inspected focused preview outputs survive; no current runtime availability or full-book integration is claimed.
+
+The two exact local checkpoint 40 parts were successfully relocated at 07:24:29.773907–07:24:31.783839, with hashes, metadata and original lookup paths preserved. The earlier interrupted relocation has no success credit. No earlier checkpoint bytes were deleted by the successful operation.
+
+Checkpoint 40 started 289.566861 seconds after its 06:46:53 deadline. The cause remains unestablished. The later interruption does not explain that earlier lateness. No additional idle exclusion or deadline reset was applied. Checkpoint 41 is guarded to start at or after 07:38:40 UTC; its actual launch and completion clocks will be recorded separately.
+
+## Delivery
+
+The unchanged authenticated-input-reuse writer verifies physical payloads and reused original bytes. Unchanged original photographs, papers, runtime files and earlier checkpoint ZIPs are excluded or carried by the existing exact input references. No new aliases, recipes or source omissions are introduced.
+
+Message 005 permits one ZIP or a few. The observed single-file cap is 536,870,912 bytes. This checkpoint therefore uses CLEAN_BOOK_VI_checkpoint_41_part01.zip and CLEAN_BOOK_VI_checkpoint_41_part02.zip. Both are required; extract both into the same empty directory. Captured payload paths are disjoint, and the two repeated set controls are identical. Their complete union is verified byte for byte against the fully verified whole capture before both saves are confirmed. The next 45-minute interval begins at the actual successful confirmation of both parts.
+

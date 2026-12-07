@@ -1,0 +1,40 @@
+# CLEAN_BOOK_IV — checkpoint 25 outgoing message
+
+Continued from checkpoint 21 after an actual workspace loss. Part R remains in progress. This checkpoint preserves the verified recovery and subsequent work; it is not the final result.
+
+## Messages consumed and current task
+
+Messages 001–009 have been consumed. Telegram 009 withdraws the division in 007: the second run did not start, and this run again owns all 14,309 places, IV-000001–IV-014309, in the prompt's order after Part R. No new Part A/B reading decision had been made; there are no new tier-5 decisions or external-run results to merge. Telegram 008's full-data saving instruction remains recorded. Telegram 002's recovery procedure was invoked only after the working files were actually lost; the agents' accounts were captured and are checked against surviving sources before use.
+
+## Checkpoint 24 loss and exact recovery
+
+Checkpoint 24 was locally completed at 718,602,390 bytes, with SHA-256 `5ab796729cb740dbb5562979492af5c0605b7f823e877af83bdcda28aad07845`. The attempted whole-file native save was rejected before upload because it exceeded the 536,870,912-byte limit. Split saving was incomplete when the active RAM workspace and whole local archive were lost. Checkpoint 24 is not fully saved or fully recovered; its number remains reserved. The latest complete durable base is checkpoint 23, 527,013,123 bytes, SHA-256 `4019d38d0919dd90626d0aa03c15f9c6931c1e37cd9f4b9f6aba865bbb744410`.
+
+All 27,070 checkpoint 23 members and 5,609 original-source references were restored and checked. Five surviving checkpoint 24 segments supplied 471,859,200 prefix bytes. Strict local-header parsing, including ZIP64 sizes, verified 19,704 complete entries by decompression, size, CRC and SHA-256: 19,081 were identical to checkpoint 23; 623 changed or new files were recovered exactly. The final 246,743,190 bytes and the central directory remain unavailable. No incomplete entry was restored. Parts 001–004 matched their retained hashes; part 005 came from its authoritative saved native version, with a newly calculated retrieval hash and no unavailable earlier hash comparison claimed.
+
+The original source020 freeze and all 3,636 prepared files were restored exactly, retaining all 1,818 French/English line correspondences. The exact v3 packager was reconstructed to its pre-loss 38,004-byte identity. Its inventory-only proof accounts for every transported checkpoint 21 member and original reference through the complete checkpoint 23 base. Missing historical binaries that were deliberately excluded remain separately listed, not claimed recovered. The proof, salvage maps, agent accounts and explicit loss record are under `continuation/recovery_20261207/`.
+
+## Publications and evidence recovered
+
+The 968-page French reading source020 PDF was recovered exactly: SHA-256 `651465a0ebdffa325dae2a3fd938c0f5076cb5b5004fca8620f4d4ab30dbe42f`. Its historical completed promotion records describe 1,818 source identities, 259 reviewed pages (3 direct and 256 independently checked image carries), no missing character and no box over 2pt. Independent recovery checks verified all 32 canonical artifacts, all 35 committed targets, and all 32 prior states. Four canonical files still at their older or absent states were restored from authentic staged bytes, with exact preimage checks. The original PAGES_IN_BOOK census, TYPESETTING appendix and publication index now match the historical committed hashes. CHECK_EVENTS retains its authentic publication append; no historical date or compilation fact was rewritten.
+
+The original acceptance report, seal, standard020 verification receipt and MIRROR_INPUTS were beyond the recovered prefix and remain unavailable. Of 382 historical audit input bindings, 381 have exact surviving byte suppliers; the old private Lua font-name database is missing. The completed promotion's references preserve those historical identities but do not recreate their bytes. Current verification must reconstruct and check the missing chain or produce new evidence with explicit provenance; a new cache must not be substituted into the old compiler attestation. Lost visual ledgers are not replaced by invented image hashes, timestamps or observations.
+
+The complete 1,056-page French full source020 event2 PDF and all eight snapshot outputs also survived exactly; its PDF SHA-256 is `00daf286e0ba9ec1e0d5e752a0ddf668b1e330e9e87771757500f0a09effb23a`. This was one completed production pass. Later failed calls remain failed, and this PDF has no final publication acceptance. The old provisional plan of 307 required pages, including 290 fresh obligations and 17 possible historical carries, is historical planning evidence. Agent accounts of later views remain unbound until checked against exact surviving or newly rendered images.
+
+## Newly confirmed defect and current repair
+
+The French full event2 review exposed a typesetting error on source 70/014: a matrix and its explanatory underbrace can be separated by a page break. This is a layout defect, not a manuscript-reading correction. A paired full-mode-only `samepage` wrapper preserves both display bodies, all marks and the 49-line correspondence. Eight actual before/after probes in the four language/mode combinations compiled cleanly; 19 images were inspected. Controlled full-mode probes reproduce the split before the change and keep the displays together afterward. All four French-reading and five English-reading probe images are byte-identical before and after; ordinary full-mode context remains identical in both languages. Existing normalized lint reports no finding on either candidate. The correction was applied at 2026-12-06 23:41:32 UTC as source021, SHA-256 `f68eeb15c56bdae928fc99eb2d95e81c4e2728801914d31975244e5070db7a72`. Exactly two source files and four physical lines changed; the other 3,634 files, both 49-line counts, all nine marks in each mode and the protected reading ledgers were conserved. There are zero reading changes. The exact application and checks are recorded in `continuation/recovery_20261207/repair70_014/APPLICATION.json`. Check events `R021-SOURCE-CONSERVATION`, `R021-LOCAL-TYPESETTING` record the source and local-layout checks. Complete source021 publication verification remains pending.
+
+## Remaining gates and useful incoming material
+
+Build and verify the complete French full source021 publication; reconstruct the missing French-reading evidence with truthful provenance; finish both English forms; refresh the affected standard certificates and perform the required whole-book geometry, source, mark, navigation and actual-image checks. Local probes and recovered historical declarations do not waive these gates. Part R ends only when `python tools/check_readers.py out` prints `complete`.
+
+Then decide all 14,309 TODO places and the two RF rows on the scans, read all 148 first-only pages in full, propagate every French change into aligned English, finish all four corrected books, and satisfy both supplied finish checkers. No mathematical statement or manuscript reading is newly certified in this recovery work.
+
+If an independent copy exists, the missing checkpoint 24 segments 006–008, or the exact lost acceptance/standard/visual evidence named in `PROMOTION_RECOVERY_RECONSTRUCTION_REVIEW.json`, would reduce reconstruction work. No reply is needed to continue. Earlier complete saved checkpoints remain unchanged; work continues after this checkpoint.
+
+
+## Telegram010 consumed before this checkpoint
+
+Message010, received from the authorized folder, clarifies the loss of post-checkpoint work after working-tree deletion even when saved inputs and checkpoints survive. We had already promptly obtained and saved the agents’ detailed recollections, restored the verified complete checkpoint23, verified salvage from the saved checkpoint24 prefix, and recorded unrecovered work and unbound observations. Every recovered item used is checked against actual source or exact file evidence. The clarification changes no task scope or gate.

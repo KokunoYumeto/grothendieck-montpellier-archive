@@ -1,5 +1,9 @@
 # Book VI of the Montpellier archive edition
 
+## Latest progress after checkpoint 32
+
+Main decisions remain complete through VI-000292 of27,365. Cumulative counts:552EXTRA,241French/8,886English change rows,893flags,132remaining,1,399check events; PartB0of1,115. Four315/299 incidentals are closed with two paired315 uncertainty markers. The complete293–299 first/context/source-guide stages,300–306 first and18-view context stages,source-only mathematical review,and307–313 locator with310–313 first/partial context are preserved. The partial310context has7fullysavedviews and resumes at08. Main293–313 decisions and the021/033 incidentals remain pending root adjudication. Source-only proofs do not choose ink. Whole32was saved and linked once at00:09:23UTC; next33is due00:54:23UTC. Messages001–006 are consumed. Four current PartR PDFs remain included; PartD and both final-completion gates remain unfinished.
+
 The four Part R forms passed the supplied reader check. The dated receipt is verification/part_R_complete.json. The complete bilingual source inventory is under verification/part_r/.
 
 | Edition | Current publication | Printed sheets | Source leaves | Required sheets visually reviewed |
@@ -9,13 +13,22 @@ The four Part R forms passed the supplied reader check. The dated receipt is ver
 | English reading | 07 | 1,815 | 3,565 | 332 |
 | English full | 07 | 1,943 | 3,565 | 342 |
 
+
+## Current continuation for checkpoint 31
+
+Prepared 2026-12-06T23:19:01.423579+00:00. Part A is complete through VI-000292 out of 27,365 TODO rows. EXTRA has 548 rows, CHANGES_FR 239, CHANGES_EN 8,884, READING_FLAGS 888, REMAINING 130, and CHECK_EVENTS 1373. Part B remains 0 of 1,115 complete first-only leaves. The four accepted Part R editions stand; Part D integration of manuscript corrections remains pending. These are progress counts, not a completion claim.
+
+The four paired source corrections after checkpoint 30 preserve the ranked u/alpha/n base on scan 329, the unranked circle-or-bar loop on scan 331, the unidentified overworked shoulder on scan 258, and the two opposed arrowheads on scan 297. Eight final French/English hashes match the previously completed source state. The independently staged 11 cote 118 first/boundary readings and the pending 315/299 contexts are preserved without duplicate reading credit.
+
+The new proofs establish both pushout implications for fixed-base presheaves under LA/LB/full relative LC, and give categorical counterexamples including the point-target S3 example with contractible X and Y. Full proofs, source scope, exact finite programs/results and all earlier uncertainty or failure history are under verification/continuation/recovery_after_2254/. Checkpoint 30 remains the latest durable archive until the scheduled checkpoint 31 is confirmed saved. Telegram 005 is the latest consumed message; one whole archive is the primary delivery.
+
 ## Transcription and scans
 
-The working edition contains 3,565 leaves in both French and English. The inherited English update list contains 1,637 leaves. The edition has 195 recorded manuscript decisions, 465 additional observations in EXTRA.tsv, and 0 completed first-only page readings out of 1,115.
+The working edition contains 3,565 leaves in both French and English. The inherited English update list contains 1,637 leaves. As of checkpoint 31 preparation, the edition has 292 recorded manuscript decisions, 548 additional observations in EXTRA.tsv, and 0 completed first-only page readings out of 1,115. Dated earlier summaries below retain their historical counts.
 
 The original PDFs for all 37 cotes are recorded with their Montpellier addresses, byte counts and SHA-256 digests in verification/source_inputs/official_pdf_downloads.tsv. The separate citation and native-image records identify which original page supplied a crop.
 
-The observation database records when each photograph was viewed, when the proposed reading was first opened and when the decision was committed. The page catalogues under verification/manuscript_observations/view_receipts/ preserve native coordinates, enlargement, rotation and image fingerprints for additional comparison views. Saved close-ups carry their own source receipts under verification/manuscript_crops/.
+The staged accounts record actual image-display and interpretation times. For replayed records, database registration times are explicitly distinguished from the earlier photograph views; no restoration or hash check adds visual reading credit. The page catalogues under verification/manuscript_observations/view_receipts/ preserve native coordinates, enlargement, rotation and image fingerprints for additional comparison views. Saved close-ups carry their own source receipts under verification/manuscript_crops/.
 
 Telegram 001 supplied the exact JPEG recipe. Every one of the 3,565 native-size grayscale scans was regenerated and matched its file size and SHA-256 in MANIFEST.tsv. Together with the members read from the attached first ZIP, all 12,949 original payload files are accounted for. The per-cote tables are in verification/source_inputs/manifest_reconstruction/.
 
@@ -165,3 +178,252 @@ The next timed26deadline is 2026-12-06T15:33:22+00:00; no milestone trigger or n
 At 2026-12-06T15:33:22.066610+00:00, the ordered record reaches VI-000264; current counts are {"CHANGES_EN": 8859, "CHANGES_FR": 214, "CHECK_EVENTS": 1196, "DECISIONS": 264, "EXTRA": 508, "FULL_READ": 0, "READING_FLAGS": 803, "REMAINING": 109}. The next main entry is VI-000265. The four accepted PartR books stand; ordered PartA, PartB and final corrected PartD integration continue. No final completion is asserted.
 
 All67 outer control/work members of saved24 and all48 of saved25 accompany the current tree, including their maps, complete proof records, programs and patch blobs. The26 packaging programs, measurements and closed independent review are staged with exact file identities. A physical-payload encoding layer preserves the inner logical restoration contract and keeps the current four PDFs ordinary. Its actual production output must undergo the full logical comparison against this immutable snapshot and complete final physical readback before saving.
+
+
+## Telegrams002–004 and current verified continuation
+
+At 2026-12-06T18:14:19.085981+00:00, all six complete second-loss agent notes are consolidated in RECOVERED_FROM_AGENTS.md with source-check and unrecoverable-item records. The current committed state reaches272 main decisions and515 EXTRAs;220 French/8,865 English change rows,818 flags,113 remaining,0 full-page rereads. The four193/194 incidental readings are now committed;273–275 and later work remain pending. Telegram003 is consumed and the seven authenticated original files remain available. Telegram004 changes checkpoint packaging to physically retain own work and reference unchanged original input members by authenticated identity, with complete logical restoration verification. Current four PartR PDFs remain unchanged; corrected PartD integration is still pending. Checkpoint26 remains the newest durable save;27 has not yet been saved.
+
+
+## Scheduled27 ordinary cumulative capture preparation
+
+Prepared at 2026-12-06T18:30:25.985856+00:00. The current record has272main decisions,515EXTRAs,220French/8,865English change rows,818flags,113remaining and0FULL_READ rows. Current273proof checks and sealed independent D/E/context work accompany the snapshot, but273–275decisions/edits remain pending. The newest durable checkpoint is still26 until27is actually saved. This new capture uses complete logical input-reuse accounting and physical current PDFs under Telegram004;32closed implementation/review files plus125actual26controls are staged. The final book-completion conditions are unchanged and are not yet met.
+
+
+## Checkpoint27 saved and verified
+
+Recorded 2026-12-06T18:50:04.194611+00:00. The ordinary cumulative checkpoint was saved whole once, with Library confirmation at18:38:29UTC. Its four raw Drive parts, outgoing message and single manifest have matching server sizes and checksums. The manifest contains the actual cold restore, independent completeness audit and post-capture four-row inventory correction. The complete small delivery records and ten actual outer controls are preserved under verification/continuation/post27_work/checkpoint27_delivery and checkpoint27_outer_supplement for the next cumulative checkpoint. No earlier ZIP or original input is copied there. The next scheduled checkpoint is28 at19:23:29UTC. The semantic record still has272 decisions,515 EXTRAs,220 French/8865 English changes,818 flags,113 remaining and0 FULL_READ rows; work continues with273–275.
+
+
+## Scheduled28 cumulative snapshot
+
+Prepared 2026-12-06T19:22:57.530705+00:00. Current counts:278 main decisions,523 EXTRAs,225 French/8870 English changes,832 flags,116 remaining,1264 events and0 FULL_READ rows.273–278 and the bounded231/232 incidentals are registered with paired English. The qualified276–281 proofs, all original/later reader histories and held next packets are included. Immediate continuation: four pending old273 detail views, then279–281 and247/251 incidentals.27 remains the last durable checkpoint until28 is actually saved.37 actual27 delivery records and ten actual27 outer controls are preserved, without any earlier ZIP or original input binary. The four PartR PDFs are unchanged; final task completion remains unmet.
+
+
+## Checkpoint28 saved and verified
+
+Recorded 2026-12-06T19:43:27.993880+00:00. The ordinary cumulative checkpoint was saved whole once, confirmed2026-12-06T19:39:41+00:00. The actual cold restore installed21521files including7130page leaves and the four ordinary current PDFs. Independent frozen-tree completeness passed; selected files and principal ledgers/database match the capture. Four raw Drive parts, outgoing message and the single manifest have matching server sizes and checksums. Small delivery records and ten actual outer controls are retained for the next cumulative checkpoint, without earlier ZIPs or original inputs. Next checkpoint29 is due2026-12-06T20:24:41+00:00. Semantic counts remain278decisions,523EXTRAs,225French/8870English changes,832flags,116remaining and0FULL_READ rows. Continue old273details,279–281,247/251incidentals and ordered282onward; the books will be rebuilt from corrected sources in PartD.
+
+
+### Post28 source checks recorded
+
+18 additional source-bound proof/check events and nine pending native flags are recorded. Counts at this registration:278main decisions,526EXTRA,226French changes,8871English changes,0full-page rereads,844reading flags,116remaining doubt rows,1288check events. These counts describe partial progress and do not claim completion. The native-stage queues and all source-only limitations are documented in post28_work/ROOT282_287_ACCEPTANCE.json.
+
+
+### Scheduled29 capture preparation
+
+Current recorded counts:279DECISIONS,527EXTRA,226CHANGES_FR,8871CHANGES_EN,0FULL_READ,846READING_FLAGS,116REMAINING and1290CHECK_EVENTS. Native247 omitted prime is complete with literal text retained.280/281,251 and subsequent native scopes remain unfinished. The88closed279–281 files,79fresh247/251 files, and cube/prose/boundary closure are preserved with their actual status. Four PartR PDFs remain unchanged; no corrected rebuild or new full-page credit. Scheduled29 is due20:24:41UTC from successful28durable save. Its actual restore and corrected exact-selection audit are future gates, not claimed passed.
+
+
+Consumed message005 at20:34:05UTC after immutable29 capture and primary save. It withdraws the earlier Drive-part and manifest restrictions. Whole29 is already saved as one ZIP; use one straightforward Drive copy and the original outgoing message, with no split parts or publication manifest. Subsequent checkpoint packaging uses the unchanged validated writer and its actual streamed integrity checks; repeat additional restore/audit work only for a concrete new risk or changed packaging. All original deliverable and final-validation requirements remain.
+
+
+###29 delivery complete
+
+Whole29 is saved as one404177906-byte ZIP, confirmed20:33:06UTC. Its actual restore and corrected current-completeness gates passed; all receipts and both audit-attempt histories are preserved under post29_work/checkpoint29_delivery, with the actual outer controls separately retained. Message005 is consumed. The optional whole Drive copy was rejected before invocation by the tool’s104857600-byte limit; no split files or publication manifest were made. The original captured outgoing message was uploaded once and verified. Next30 is due21:18:06UTC. Live counts remain279main decisions,527EXTRA,226French/8871English changes,846flags,116remaining,0full-page rereads, now1293check events. New post-capture reading work continues separately.
+
+
+## Scheduled30 cumulative continuation
+
+Prepared 2026-12-06T21:21:42.948471+00:00. Counts:284 main decisions,538 EXTRA,235 French/8880 English changes,863 flags,126 remaining,1309 events and0 full-page rereads. Newly registered280–284 and eleven EXTRAs retain all source-aware revisions and unresolved ink. Closed322,161/258 and288–292 first-stage evidence, plus explicitly partial276 context, are preserved pending root registration.005 governs the one-ZIP delivery; folder listing found no higher message. Due21:18:06UTC; preparation is late without an invented idle exclusion.29 remains the last durable checkpoint until30 is actually saved. Four PartR PDFs are unchanged; work and both final-completion gates remain unfinished.
+
+## Current continuation after checkpoint32
+
+Main decisions: 313 of 27,365; extra rows: 568; paired French changes: 251; English change rows: 8896. FULL_READ remains 0 of 1,115. The remaining main queue starts at VI-000314. The new native records, source-aware refinements, exact retained agent packets, registration programs, and source-only proofs are under verification/continuation/post32_work/. The four existing books remain retained; these latest source corrections await the final Part D integration and build. No new complete validator outcome is claimed.
+
+## Checkpoint 33 capture state
+
+The held-context reader for314–320 is now closed and retained, superseding only the earlier ongoing-stage status. The complete314–320 mathematical packet and321–327 locator are retained without decision credit. Current ledger313, EXTRA568, FR251, EN8896, FULL_READ0. Work continues after the scheduled whole cumulative checkpoint.
+
+## Checkpoint 33 saved
+
+The cumulative whole ZIP was saved at 2026-12-07T00:55:27+00:00. It is 466886869 bytes, SHA-256 4633caf712bba4c7a7894ea75fe4644d368007c52f4c79c97ec38103e86162d6. The unchanged writer verified all current source leaves and the four retained books. The next scheduled checkpoint is34 at 2026-12-07T01:40:27+00:00. Work continues from VI-000314. Delivery receipts are retained under verification/continuation/post33_work/checkpoint33_delivery/.
+
+## Current post33 work through VI-000319
+
+Main decisions319 of27,365; EXTRA572; French changes252; English changes8,897; FULL_READ0 of1,115. Four scan020 incidentals are complete, including the paired accent uncertainty. Ten additional mathematical review events are saved. The next main row is320. No later source correction has yet been integrated into the retained four PDFs, and no new final-completion result is claimed.
+
+## Checkpoint 34 continuation state
+
+Main decisions are complete through VI-000327 of 27,365; EXTRA 596; French change rows 257; English change rows 8,902; FULL_READ 0 of 1,115. Reading flags 980 and CHECK_EVENTS 1,516. The REMAINING register has 148 historical/current rows awaiting final consolidation. The next main is VI-000328. Six paired source changes have been recorded since checkpoint 33. The existing four PDFs remain retained and await later integration of these corrections. No new final-completion validation is claimed.
+
+All closed packets through the 328–340 source-only proof and its separate adjoint correction are retained. The complete 328 first reader and its disclosed chronology defects remain unchanged. The separate five-target first sequence is closed and retained, pending root review and context release. Locator preparation for 341–355 is retained at its explicit partial boundary, with unviewed images labeled as such.
+
+## Checkpoint 34 saved
+
+The cumulative whole ZIP was saved at 2026-12-07T01:49:40+00:00. It is 483337116 bytes, SHA-256 d3c3e92d58577a4ea0c3fc980846022c5ca16b814f72b8f0377b0564df935945. The unchanged writer verified all current source leaves and the four retained books. Current progress is 327 main decisions, 596 incidental decisions, 257 French change rows, 8,902 English change rows, and no Part B whole-page credit. The next scheduled checkpoint is 35 at 2026-12-07T02:34:40+00:00. Work continues from VI-000328. Delivery receipts are retained under verification/continuation/post34_work/checkpoint34_delivery/.
+
+## Checkpoint35 preparation
+
+At 2026-12-07T02:34:00.861889+00:00, the cumulative tree has340 main decisions,612 incidental records,264 French change rows,8,909 English change rows,1,009 reading flags and1,578 check events. Seven new paired change rows on five leaves have been reviewed in both languages with equal line counts. FULL_READ remains0; the155 REMAINING rows include history awaiting consolidation. Main341 is next. Complete retained preparation reaches locator385 and mathematics370, with honest386–400 intake and341 comparison-intake partials. The four current books remain included; final integration and both completion validators remain outstanding. This records preparation, not a claim that the scheduled35 upload has already succeeded.
+
+## Checkpoint35 saved
+
+The cumulative whole ZIP was saved at 2026-12-07T02:35:56+00:00. It is507,755,937 bytes, SHA-256 5f8968f1cfe2140840cc561c763c23cc0643d821bf719b8a372063939f0fa84d. Its capture includes340 main decisions,612 incidental records,264 French change rows,8,909 English change rows,1,009 reading flags and1,578 check events; these two delivery events are recorded afterward. No Part B whole-page credit is claimed. The next scheduled checkpoint is36 at 2026-12-07T03:20:56+00:00. Work continues from VI-000341 with the retained next-batch preparation. Delivery receipts are retained under verification/continuation/post35_work/checkpoint35_delivery/.
+
+## Checkpoint 36 preparation
+
+At 2026-12-07T03:18:32.065304+00:00, the cumulative work has 340 main decisions, 628 incidental records, 265 French change rows, 8,910 English change rows, 1,025 reading flags and 1,620 check events. FULL_READ remains 0; the 157 REMAINING rows include historical occurrences awaiting consolidation. The sole new paired source change since checkpoint 35 was directly reviewed in both languages with equal line counts. VI-000341 is next. The complete 341 comparison, the sealed 356 and 371 first stages, the 371–385 source-only proof and the 386–400 locator are retained. Pending root review and exposure boundaries are explicit. The four books remain included; final integration and both completion validators remain outstanding. This records scheduled preparation, not a successful save.
+
+Checkpoint 36 preparation now includes 1,621 check events. The first due-time capture failed because workspace storage was exhausted; the failed attempt and verified removal of redundant transfer chunks are recorded separately. Retry1 preserves the original writer and all previous checkpoints. No successful save is claimed until its actual delivery receipt.
+
+## Checkpoint 36 saved
+
+The cumulative whole ZIP was saved at 2026-12-07T03:26:16+00:00. It is 523,231,096 bytes, SHA-256 c1c665d9f14573ab99fb4148204ed2997cccde229c1ffaeb6b7f7151cee797e9. The capture has 340 main decisions, 628 incidental records, 265 French change rows, 8,910 English change rows, 1,025 reading flags and 1,621 check events; the two delivery events are recorded afterward. No Part B whole-page credit is claimed. The next scheduled checkpoint is 37 at 2026-12-07T04:11:16+00:00. Work continues from VI-000341. Delivery receipts are retained under verification/continuation/post36_work/checkpoint36_delivery/. The 356 and 371 held-context stages were released only after the successful capture, with their previous seals unchanged; a separate source-only reader is preparing 386–400.
+
+## Checkpoint37 preparation
+
+At 2026-12-07T04:09:31.968390+00:00, cumulative work reaches 355 main decisions and 636 incidental records, with 270 French and 8,916 English change rows, 1,048 reading flags and 1694 check events. FULL_READ remains 0 and 159 historical/open REMAINING rows persist. Fifteen main adjudications, eight incidentals, five paired source edits and one English-only edit have been completed since 36. Root proof reviews371–400 are complete within their stated limits. Both next comparison partials and the 25-view386 first stage are exactly retained. All current out writers are quiescent; agents may continue privately outside the capture tree. VI-000356 is next. This is scheduled preparation, not a save or final completion claim.
+
+Checkpoint 37 retry preparation records1,695 check events. The failed due-time capture and six exact original-photo input references are retained. The whole-ZIP writer and all exclusion guards remain unchanged.
+
+## Checkpoint 37 saved
+
+The cumulative whole ZIP was saved at 2026-12-07T04:14:56+00:00. It is 535,591,259 bytes, SHA-256 c1e5c44a05bd86245fe718c2d71ef0fc08a89d928d44a8136f63b73111c7f495. The capture has 355 main decisions, 636 incidental records, 270 French change rows, 8,916 English change rows, 1,048 reading flags and 1,695 check events; the two delivery events are recorded afterward. FULL_READ remains 0. Next checkpoint 38 is due at 2026-12-07T04:59:56+00:00. Work continues from VI-000356. Complete delivery receipts are retained under verification/continuation/post37_work/checkpoint37_delivery/. The 386 held-context stage was released only after the complete first-stage tree had been retained and acknowledged; its first-stage semantics were subsequently reviewed by root with new vocabulary limitations kept separate from timing facts.
+
+## Checkpoint 38 preparation
+
+At 2026-12-07T05:01:05.775678+00:00, cumulative work reaches 362 main decisions and 646 incidental records, with 273 French and 8,919 English change rows, 1,065 reading flags and 1728 check events. FULL_READ remains 0 and 162 historical/open REMAINING rows persist. Since checkpoint 37 there are seven main adjudications, ten incidental records and three paired source edits. The complete 356 and 371 comparisons, complete 386 context and three honest ongoing partials are retained with their stated review boundaries. VI-000363 is next. All out writers are quiescent; agents may continue only in private external trees. This is preparation, not a save or task-completion claim.
+
+## Checkpoint 38 delivery preparation after size rejection
+
+The new same-number capture will use two standard ZIPs under the actual upload limit, as message005 explicitly permits. The two archives form one cumulative checkpoint and must both be retained and extracted into the same directory. Current semantic counts are unchanged; check events total1,731. Original capture and all failure receipts remain under verification/continuation/post38_work/checkpoint38_size_failure. The final401–415 locator is also fully retained. This preparation is not a successful save.
+
+## Checkpoint 38 saved
+
+Both standard ZIPs were saved at 2026-12-07T05:15:17+00:00. They are286,990,968 and288,892,795 bytes, with hashes recorded in checkpoint38_delivery/CHECKPOINT38_SET_BUILD_RESULT.json and both exact saved identities in ACTIVE_TIME.json. Download both and extract them into the same empty directory; all13,575 original physical members match the verified574,480,271-byte whole capture. The single-file identity fields are null deliberately: neither part alone is the complete checkpoint. The capture has362 main decisions,646 incidentals,273 French and8,919 English change rows,1,065 reading flags and1,731 check events; two delivery events are recorded afterward. FULL_READ remains0. Next checkpoint39 is due at 2026-12-07T06:00:17+00:00. Work continues at VI-000363.
+
+## Checkpoint 39 preparation
+
+Messages 001–006 remain incorporated. The actual complete folder listing at 05:58 UTC contained only those six messages. Work is complete through main decision VI-000385 of 27,365; VI-000386 is next. There are 657 EXTRA records, 284 French change rows, 8,931 English change rows, 1,099 reading flags, 172 REMAINING rows and 1,775 check events at freeze. FULL_READ remains 0 of 1,115. Neither completion validator is complete. Work continues after this scheduled save.
+
+Since checkpoint 38, 23 main decisions and 11 incidental records have been completed. Eleven French changes have explicit paired English records; one further English-only correction preserves the unchanged French. Affected source pairs retain equal line counts. Existing books remain included; the later changes await final integration.
+
+## Completed readings and mathematical distinctions
+
+The 371–385 decisions keep the literal manuscript and the mathematical assessment separately recorded. The deleted two and inserted three are a contextual inference with masked strokes retained. The weaker section 5 assumptions are distinguished from the preceding stronger corollary; simultaneous model presentations can imply equality of strong saturations, without identifying raw weak classes. The categorical gluing diagnostics and the two-sided sieve/cosieve sufficient conditions have been checked with their actual hypotheses. They do not force a reading of a compressed adjective.
+
+The 243 adjective now preserves finis, finie, finies and fermées as alternatives, paired with finite or closed in English. The 244 subject retains the clearly written double prime and the resulting mismatch with the defined restriction; the transcription is not corrected by the proof. The repeated un remains repeated in English. The double closing parenthesis remains visible, with its syntactic excess distinguished from uncertain attribution.
+
+Ten incidental follow-ups retain the isolated low point as checked unreadable, f or gamma for the looped functor stem, la or le, the uncertain plural ending, the unaccented retraction, the possible final e of déduit, double prime or n on the intended retraction target, element/object and accent alternatives, the crossed sur/ou, and f/t/h on the fine-class superscript. The source pair is updated for each. The 244 line contains two matching retraction-target substrings; the original sixth-success/next-failure batch and its failed payload are preserved, and a later explicit column selects only the intended occurrence.
+
+On 237 the English phrase now says “we now assume only,” matching the unchanged French on ne suppose plus que and the weaker remaining assumption. Three actual native views and immediate physical-save records are retained. Root had already considered words before saving those accounts; no strict precomparison or new independent credit is claimed.
+
+## Retained review state
+
+The 386 literal-comparison final is fully retained and its complete payload inventory and primary nonimage bundle are verified. Root has read the complete limitations, assembly erratum and targets 0–39 of the 52-target final register. The subsequent combined output for targets 40–51 was truncated and is explicitly unread. The 76 corrected guide references, full physical-account reconciliation and nine paired edit proposals still require root review. No proposed edit is approved merely by retaining it.
+
+The 401–415 mathematical final and ink context stage are fully retained. Their payload identities are verified; complete root semantic review remains pending. The mathematical reader corrected an earlier false attribution to a 382 margin: the explicit conservativity claim is on 054, while 413 concerns a particular reflection and 382 has finite-test bijections. The original mistaken proof bytes and additive correction remain.
+
+Three honest partials are newly retained. The source-aware 401 comparison has 579 files, all 24 paired source leaves read, 60 registered targets, two partially compared targets and zero fully reconciled targets. Its provisional proposal is not ready to apply. The 416–430 locator has 173 files, 11 first and 6 held-context release panels, 30 complete paired source leaves and explicit remaining coverage and binding work. The source-only 416–430 mathematical partial has 261 files, 54 complete paired source reads, six provisional proof records and all 15 provisional dispositions; several proofs remain unfinished. Its 05:58:06 seal was late against the 05:57 internal target and that fact is retained. Each complete tree was copied exactly; every payload inventory and primary nonimage bundle was retained before ACK. Agents continue privately.
+
+## Process and remaining work
+
+All original failures, framing limits, vocabulary limits and source exposures remain unchanged. The source-aware 386 final includes corrected guide-reference overextensions and withdrawn provisional readings. These are being reviewed individually. Storage verification confers no new manuscript coverage or mathematical approval.
+
+The isolated TeX runtime remains absent. Earlier notation previews failed because lualatex.fmt was missing. The dependency-ledger read also failed because the named file was absent; no successful syntax, rendering or layout pass is claimed. Runtime restoration, the actual notation preview, final book integration and both completion validators remain outstanding.
+
+## Checkpoint delivery
+
+This cumulative checkpoint uses the unchanged original-input-reuse writer and its actual payload readback, original-photo exclusion and authenticated-input verification. Unchanged original scans, papers, runtime files and earlier checkpoint ZIPs are excluded or carried by the existing exact input references. No new aliases, recipes or source omissions are introduced. Earlier checkpoints are unchanged.
+
+Message 005 permits one ZIP or a few. The observed single-file cap is 536,870,912 bytes, so this checkpoint will be saved as CLEAN_BOOK_VI_checkpoint_39_part01.zip and CLEAN_BOOK_VI_checkpoint_39_part02.zip. Both are required. Extract both into the same empty directory; the original captured paths are disjoint and the two identical set controls repeat. Their union will be verified byte for byte against the fully verified whole capture before both saves are confirmed.
+
+The temporary placement of unchanged input archives and the exact failed whole38 replica is documented by hash-checked relocation receipts; all original lookup paths remain available. No prior checkpoint was deleted or overwritten. Capture begins at or after the scheduled 06:00:17 UTC guard. The next 45-minute checkpoint interval starts at the actual successful confirmation of both saved parts.
+
+
+## Checkpoint 39 saved
+
+Both standard ZIPs were saved at 2026-12-07T06:01:53+00:00. They are299,367,044 and302,600,632 bytes; both exact saved identities and hashes are in ACTIVE_TIME.json. Download both and extract into the same empty directory. All17,174 original physical members match the verified600,197,538-byte whole capture. Single-file identity fields are null deliberately: neither part alone is complete. Capture counts are385 main decisions,657 incidentals,284 French and8,931 English change rows,1,099 reading flags and1,775 check events; two delivery events are recorded afterward. FULL_READ remains0. Next checkpoint40 is due at 2026-12-07T06:46:53+00:00. Work continues at VI-000386.
+
+## Checkpoint 40 preparation
+
+Messages 001–006 remain incorporated. The complete folder listing at 06:40:26 UTC contained those six incoming messages and outgoing checkpoint 39. Main decisions are complete through VI-000400 of 27,365; VI-000401 is next. At freeze there are 665 EXTRA records, 293 French change rows, 8,940 English change rows, 1,122 reading flags, 179 REMAINING rows and 1,842 check events. FULL_READ remains 0 of 1,115. Neither completion validator is complete. Work continues after this scheduled save.
+
+Since checkpoint 39, fifteen main decisions and eight incidental records have been completed. Nine French changes have explicit paired English changes. Affected source pairs retain equal line counts. Existing books remain included; the later changes await final integration.
+
+## Applied readings
+
+The 386–400 decisions retain the literal wording and mathematical assessment separately. On 264, the ending after i no longer asserts est or soit: both languages record a checked diagonal stroke, separate point and upright. The ordinary slice condition and the punctured slice counterexample are distinguished. Retrograde composition order remains explicit. The positive three-step path into the two-simplex is assessed with its actual endpoint-preserving hypothesis; the unrestricted constant map has a smaller counterexample.
+
+Eight incidental paired edits preserve: four continuation points with an isolated raised arch; the two-bar or barred-m alternative for the abbreviation of même; separate uncertain low hooks below the plus and minus on Fl.tr.; the retraced greater-than-or-equal versus greater-than relation; two continuation marks between the s indices; the question mark with two points below it in the upper product; and the terminal lower stroke that permits prime, index one, or a following comma. None is promoted to a unique glyph by mathematical expectation. The deleted earlier occurrences and distinct lower formulas retain their own prior readings.
+
+The actual source changes are checked against exact prebatch hashes by reversing the intended replacements in memory. Tight quality-95 evidence JPEGs remain unchanged. Named quality-96 retained closeups use the unchanged cropper and the same authenticated native coordinates; no claim is made that newly encoded bytes were themselves displayed. Their observation records refer to actual retained broad displays and disclosed later physical accounts. The N09 wider redisplay and N10 original overlength failure remain explicit.
+
+## Mathematical review and attribution correction
+
+Root has completed the semantic review of the 401–415 mathematical packet, including its full path derivations and counterexamples, all 27 incidental records, all 76 exact paired source spans and all 15 TODO bindings. The balanced path construction supports the specified smooth, proper and Hot properties with explicit boundary lifts, filtered fixed-data arguments and endpoint contractions. Positive cofinal stages are distinguished from the zero-length diagonal. An arbitrary one-sided cofinal system need not satisfy the proposed lifting property. The total path factor is weakly equivalent to its source; the terminal map is a weak equivalence exactly when the original map is.
+
+Finite unpointed tests are neither faithful nor conservative, as shown by the finite-support permutation group and its non-surjective shift. Finite categories need not have finite-dimensional nerves or be compact in Hot; the finite one-object category with group C2 and the filtered finite models of real projective space give an explicit counterexample. These results do not decide uncertain handwritten index letters or exponents. The incidental source discrepancies remain pending native inspection.
+
+An attribution in checkpoint 39 is corrected here. Scan 382 line 19 explicitly contains the conservativity assertion in a margin, in both the current and retained French and English files. Their bytes match exactly. The original proof attribution to that margin was correct. The mathematical reader's later correction denying it, and the checkpoint 39 outgoing paragraph that repeated that denial, were incorrect on this point. ROOT_382_MARGIN_PROVENANCE_CORRECTION.json supersedes the false absence assertion. Every earlier sealed version and checkpoint remains unchanged. This source attribution check gives no new margin-image reading credit; the cause of the earlier error has not been established.
+
+## Rendering and review state
+
+The isolated TeX runtime is now present and its nine dependency archives match the retained ledger. The first focused preview failed because a named Lua configuration file was absent; the complete failure is retained. Using the exact existing configuration bytes under the required preview names, all four French/English full/reading documents compiled successfully. Sixteen pages were actually viewed. A subsequent four-page spacing trial was rejected after viewing because the French description overhung the left margin. The final grouped four-point arrangement compiled in four documents, and all four rendered pages were viewed and accepted for that local layout. These are focused notation previews, not full-book pagination approval. The existing mathbb Delta glyph renders incorrectly in this preview and remains an open font/projection issue; no source or style change is asserted for it.
+
+Root has fully reviewed the 386 literal-comparison final and applied its eight surviving small-mark proposals plus the 392 main edit. Its guide-reference corrections and withdrawn provisional readings remain preserved. Root has read all 25 original 401 FIRST physical and literal records and their additive cognitive-exposure correction, and context records C01–C10. Context C11–C35 and the later source-aware final still require root review. The eight original FIRST exclusions and the qualified N23 independence wording remain in force.
+
+The 416–430 mathematical final is exactly retained in 450 files with its complete inventory and primary nonimage bundle; root semantic review remains pending. The 65-view neutral first batch is exactly retained. A fresh reader has no source, mathematical packet or held-context exposure.
+
+Three honest checkpoint 40 partials are retained. The source-aware 401 comparison contains 1,037 files, 63 new individual displays and physical/literal records, and 50 examined targets out of 60. All original alternatives in those 50 have been addressed, but no target is claimed fully resolved; C26–C35 remain pending. Four proposal groups remain provisional, including uncertain punctuation, a partial-letter underline and the four continuation marks. The 416 locator contains 468 files and preserves all unviewed replacement/context panels and the truncated D27 display. The fresh 416 reader's 158-file partial contains 19 visible displays and literal records, with 18 immediate successful physical saves and the N17 failed-path attempt followed by a later save. The remaining 46 first-batch images are explicitly unviewed. Every partial's full payload inventory and complete primary nonimage bundle were verified before retention ACK. Agents continue only in new private directories.
+
+All original failed commands, crop limits, vocabulary defects, automatic-recognition exposure and late corrections remain visible. Exact retention confers no independent, native-reread or FULL_READ credit.
+
+## Checkpoint delivery
+
+This cumulative checkpoint uses the unchanged original-input-reuse writer and its actual payload readback, original-photo exclusion and authenticated-input verification. Unchanged original scans, papers, runtime files and earlier checkpoint ZIPs are excluded or carried by the existing exact input references. No new aliases, recipes or source omissions are introduced. Earlier checkpoints are unchanged.
+
+Message 005 permits one ZIP or a few. The observed single-file cap is 536,870,912 bytes, so this checkpoint will be saved as CLEAN_BOOK_VI_checkpoint_40_part01.zip and CLEAN_BOOK_VI_checkpoint_40_part02.zip. Both are required. Extract both into the same empty directory; original captured paths are disjoint and two identical set controls repeat. Their union will be verified byte for byte against the fully verified whole capture before both saves are confirmed.
+
+The exact checkpoint 39 whole capture and two saved local parts now have hash-checked cache locations; the original lookup paths, bytes, metadata and remote identities are preserved. No earlier checkpoint was deleted or overwritten. Capture begins at or after the scheduled 06:46:53 UTC guard. The next 45-minute checkpoint interval starts at the actual successful confirmation of both saved parts.
+
+
+## Checkpoint40 restoration and recovered postcapture review
+
+The full newest durable40snapshot and all authenticated original-reuse members are restored. RECOVERED_FROM_AGENTS.md retains complete agent handoffs and records what was recovered or remains unavailable. All78math416 source snapshots and12proof hashes match restored sources; all106paired source slices and15TODOrows verify. Root prior full review conclusions and the ink401 stage review are reconstructed explicitly in newly named recovery records, with lost original local record bytes declared unavailable. No source edit or new reading credit is inferred. All source-only incidental issues remain pending native checks. Both40parts remain saved;41 remains due07:38:40 UTC.
+
+## Checkpoint 41 preparation
+
+Messages 001–006 remain incorporated. The complete folder listing at 07:34:57 UTC contains those six incoming messages and outgoing checkpoints 39 and 40. Main decisions remain complete through VI-000400 of 27,365; VI-000401 is next. At freeze: 665 EXTRA, 293 French change rows, 8,940 English change rows, 1,122 reading flags, 179 REMAINING rows and 1,882 check events. FULL_READ remains 0 of 1,115. Neither completion validator is complete. There are no new manuscript source edits in this interval. Work continues after the scheduled checkpoint.
+
+## Root mathematical review
+
+Root completed the bounded semantic review of the 416–430 mathematical packet: all twelve proofs, twenty claims, forty-five paired records containing 106 exact source spans, fifteen TODO bindings and seventy-eight authenticated source copies. Additional complete French leaves were read where needed; this is not a claim that every copied leaf received a new full reading.
+
+The path arguments distinguish the positive even and odd lifting stages, the zero-length diagonal, filtered fixed-data arguments and endpoint contractions. A finite category need not have a finite-dimensional nerve. The total path factor is weakly equivalent to its source; the remaining factor is a weak equivalence exactly when the original map is. The parity reversal on 416 has an explicit nonempty-to-empty fiber obstruction. The P12 addendum correctly narrows the source's pro-automorphism assertion to its particular automorphism and supersedes the earlier overbroad attribution in P08.
+
+The additive/k-linear comparison is valid with the stated scalar enrichment. Enough projectives alone does not give the asserted recognition criterion: compact projective generators are needed, and the complete counterexample and corrected proof are retained. The underived coend projection formula is established with its tensor and colimit hypotheses. The nearby external-product full-faithfulness and exponential assertions have counterexamples. Enough projectives in a coefficient category and the flatness required for Tor-acyclicity are separate assumptions. The derived argument distinguishes bounded resolutions from unrestricted termwise-projective complexes.
+
+Three additional source issues remain pending native reading: a possible variance omission on 113/012, an ill-typed dual-Hom expression on 115/004, and the restriction claim on 114/005. For the latter, the inclusion of the initial object into [1] has terminal slices, but restriction of presheaves is neither faithful nor conservative, although it reflects the initial object. These mathematical findings do not authorize replacing ambiguous handwritten glyphs. No corresponding manuscript edit or new EXTRA row has been applied.
+
+The source-only 431–450 final is also exactly retained: twenty TODO rows, fourteen issue groups and twenty-two paired source leaves. It supplies explicit proofs and counterexamples, retains the actual 115/011 location for the triple construction, and does not invent the unlocated XVI Corollary 2.2 parenthesis in row 434. Its root semantic review remains pending. On 114/006 the source explicitly assumes both faithfulness and conservativity; that passage is not charged with inferring the second from the first. The discrete-category counterexample and the separate representability argument retain their own scopes.
+
+## Literal reading and source locations
+
+The complete 401–415 comparison is retained in 1,441 files with 1,438 verified payloads and the full primary nonimage bundle. All twenty-five FIRST and thirty-five CONTEXT targets have been considered; zero targets are claimed fully resolved. Forty-seven additional individual displays have physical and literal records. Six paired proposal groups remain provisional, including a partial-letter underline that is not ready to apply. The vocabulary addendum identifies role-bearing words in earlier physical accounts without rewriting them or implying a deliberate mental comparison that was not reported. Automatic recognition, the original eight FIRST cognitive exclusions, the N23 qualification and C34 timing limitation remain explicit.
+
+Root has read all original FIRST and CONTEXT records. The later source-aware final still needs semantic review before any of its proposals can be adopted. A single high wave does not supply a separate leading 2; unresolved n/m/u alternatives remain. Four continuation marks may include short dash-like strokes, so count-preserving typography is distinguished from a claim that all four marks are round points. The deleted ending on 408 remains securely fi… with its final letter obscured. No mathematical expectation supplies a missing handwritten stroke.
+
+Root reviewed all sixty locator bindings and fifteen exact TODO rows for 401–415, checked twenty-four current source copies and authenticated twelve original JPEGs. Several queue entries point to reused sheets rather than the quoted passage. The object-set addition is on 340; the main verification phrases occur on 399 and 405. Original queue references remain preserved. A possible English error on 412, a can tedious against French un peut fastidieux, is recorded for follow-up. Its final handwritten phrase is outside the present crop, so no edit or native-reading credit is claimed.
+
+The fresh 416–430 reader has completed 108 individual neutral FIRST displays across two releases of 65 and 43 images. There are 102 immediate physical-first sequences and six explicit exclusions: N17, N50, N52, N68 and N72 in batch 1, and N118 in batch 2. On N118 the literal note at 07:26:34.452628 preceded the physical save at 07:26:53.000512. That later account receives no immediate, precomparison or blind credit; there was no repair display. All source reconciliation remains pending. The fifty-two held-context images are retained but have not yet been released to this reader.
+
+The complete 416–430 locator is retained in 811 files with all 809 payloads verified and all 664 nonimage files held in the primary bundle. Its 108 FIRST and 52 HELD targets, thirty-four paired source leaves, clipping limits, unviewed panels, discarded trials and original output truncations are preserved. The polartrace and external XVI references remain unlocated within the declared searches. Exact retention itself adds no reading credit.
+
+## Continuity and timing audit
+
+The host failure around 07:08–07:11 caused an actual loss of the working ROOT and cache. Immediate contributing-agent memory handoffs, unavailable items and exact restoration records are retained in RECOVERED_FROM_AGENTS.md. Both checkpoint 40 parts survived unchanged. Their 19,499 physical snapshot members and 18,839 authenticated original-reuse paths were restored and checked. Original root metadata was restored from authenticated input Part01.
+
+The original postcapture mathematical-review and ink-stage-review files and exact appended ledger-row bytes did not survive. Newly named RECOVERED files explicitly reconstruct the recorded findings and reauthenticate every relied-on current source. They are not represented as the original files, and their new verification clocks are not backdated. The earlier completed review and later reaffirmation are separately described. The TeX runtime was lost and has not been restored in this interval. Previously inspected focused preview outputs survive; no current runtime availability or full-book integration is claimed.
+
+The two exact local checkpoint 40 parts were successfully relocated at 07:24:29.773907–07:24:31.783839, with hashes, metadata and original lookup paths preserved. The earlier interrupted relocation has no success credit. No earlier checkpoint bytes were deleted by the successful operation.
+
+Checkpoint 40 started 289.566861 seconds after its 06:46:53 deadline. The cause remains unestablished. The later interruption does not explain that earlier lateness. No additional idle exclusion or deadline reset was applied. Checkpoint 41 is guarded to start at or after 07:38:40 UTC; its actual launch and completion clocks will be recorded separately.
+
+## Delivery
+
+The unchanged authenticated-input-reuse writer verifies physical payloads and reused original bytes. Unchanged original photographs, papers, runtime files and earlier checkpoint ZIPs are excluded or carried by the existing exact input references. No new aliases, recipes or source omissions are introduced.
+
+Message 005 permits one ZIP or a few. The observed single-file cap is 536,870,912 bytes. This checkpoint therefore uses CLEAN_BOOK_VI_checkpoint_41_part01.zip and CLEAN_BOOK_VI_checkpoint_41_part02.zip. Both are required; extract both into the same empty directory. Captured payload paths are disjoint, and the two repeated set controls are identical. Their complete union is verified byte for byte against the fully verified whole capture before both saves are confirmed. The next 45-minute interval begins at the actual successful confirmation of both parts.
+

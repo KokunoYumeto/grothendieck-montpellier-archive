@@ -257,3 +257,104 @@ The four PDFs and new public and companion close-ups after II-007319 are ordinar
 ## Checkpoint 30 recovery
 
 Checkpoint 30 restores the authenticated checkpoint 25 base plus the recovery evidence present at 2026-12-06T16:15:01.760019+00:00. Its official ledger ends at II-007619. See CLEAN_BOOK_II_checkpoint_30_out.md and CHECKED_SINCE_25_AT_30.tsv under evidence/continuation_20261206.
+
+
+## Conditional recovery instruction from telegram 002
+
+Telegram 002, sent 6 December 2026 at 16:58 UTC and read at the 17:00 UTC checkpoint, adds an instruction conditional on the loss of the workspace. If the workspace has been deleted and its working files are gone, ask each active agent for a full account of its decisions, evidence, edits and work at interruption before it loses context. Save the accounts together as RECOVERED_FROM_AGENTS.md in the recovered workspace. Rebuild from the newest checkpoint and those accounts, check each recovered item against its scan or text, and identify the recovered and unrecoverable work in OPEN_DECISIONS.md. At intake the workspace exists. Its files continue to be the record.
+
+
+## Checkpoint 31
+
+The 17:00 UTC checkpoint has 8,119 numbered decisions and 18 new or revised flag rows. The per-decision and reading-flag annexes for checkpoint 31 accompany its outgoing telegram.
+
+
+## Checkpoint 32
+
+The 17:45 UTC checkpoint has 8,644 numbered decisions and 39 new or revised flag rows. The per-decision and reading-flag annexes for checkpoint 32 accompany its outgoing telegram.
+
+
+## Checkpoint 33
+
+The 18:30 UTC checkpoint has 9,219 numbered decisions and 9 new or revised flag rows. The per-decision and reading-flag annexes for checkpoint 33 accompany its outgoing telegram.
+
+
+## Checkpoint 34
+
+The 19:15 UTC checkpoint has 9,819 numbered decisions and 10 new or revised flag rows. The per-decision and reading-flag annexes for checkpoint 34 accompany its outgoing telegram.
+
+
+## Checkpoint 35
+
+The 20:00 UTC checkpoint has 10,069 numbered decisions and 6 new or revised flag rows. The per-decision and reading-flag annexes for checkpoint 35 accompany its outgoing telegram.
+
+
+## Checkpoint 36
+
+The 20:45 UTC checkpoint has 10,648 numbered decisions and 13 new or revised flag rows. The per-decision and reading-flag annexes for checkpoint 36 accompany its outgoing telegram.
+
+
+## Checkpoint 37
+
+The 21:30 UTC checkpoint has 11,114 numbered decisions and 6 new or revised flag rows. The per-decision and reading-flag annexes for checkpoint 37 accompany its outgoing telegram.
+
+
+## Checkpoint 38
+
+The 22:15 UTC checkpoint has 11,447 numbered decisions and 3 new or revised flag rows. The per-decision and reading-flag annexes for checkpoint 38 accompany its outgoing telegram.
+
+## Telegram 006 and continuity of the working edition
+
+Telegram 006 was read from the designated mailbox at the 23:45 UTC checkpoint on 6 December. It corrects the recovery procedure in earlier telegrams. If the working tree is deleted, obtain each reader’s recollection immediately, assemble RECOVERED_FROM_AGENTS.md in the new workspace, restore the latest saved checkpoint, and verify each reconstructed item against its scan or text. Record what was recovered and what could not be recovered in OPEN_DECISIONS.md. Inputs and saved archives are recovered from their original source. At intake the shell was unavailable and filesystem deletion was unconfirmed. All four readers were asked to preserve their accounts.
+
+The native workspace became readable again on 7 December with the canonical ledger still at II-011616, the same last committed entry witnessed before the interruption. The pages, reading transactions and private source evidence survived on the project volume. Temporary mounts were empty, including the physical CP38 ZIP. The frozen CP38 reconstruction records and stage files survived. No edition row has been created or changed on the strength of recollection. The four witness accounts are precautionary records under recovery/telegram-006-witnesses. The saved checkpoint 37 and older complete checkpoint 11 were individually located and their complete SHA-256 hashes verified as donors.
+
+
+## Checkpoint 44
+
+The mailbox was checked for the 2026-12-07T02:45:00+00:00 boundary. The native edition was pinned at 2026-12-07T02:45:00.030578+00:00, through II-013419. The outgoing report and annexes identify the new source readings and mathematical flags.
+
+
+## Checkpoint 46
+
+The UTC capture 2026-12-07T04:15:00.002478+00:00 contains 13,919 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 47
+
+The UTC capture 2026-12-07T05:00:00.003736+00:00 contains 14,644 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 48
+
+The UTC capture 2026-12-07T05:45:00.005939+00:00 contains 15,294 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 49
+
+The UTC capture 2026-12-07T06:30:00.056487+00:00 contains 15,790 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 50
+
+The UTC capture 2026-12-07T07:15:00.000436+00:00 contains 16,349 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 51
+
+The UTC capture 2026-12-07T08:00:00.000973+00:00 contains 16,969 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 52
+
+The UTC capture 2026-12-07T08:45:00.008872+00:00 contains 17,469 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 53
+
+The UTC capture 2026-12-07T09:30:00.000658+00:00 contains 17,994 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 54
+
+The UTC capture 2026-12-07T10:15:00.001661+00:00 contains 18,444 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.

@@ -1,3 +1,9 @@
+# Current continuation status: source020, Part R
+
+The current continuation starts from checkpoint21 and is documented in `continuation/resume22/README.md`. Source020 contains the paired geometry repairs for all 17 reported English018 publication defects and the subsequently observed75/031 spacing repair. The French reading edition is now accepted and promoted: 968 physical pages, all 1,818 source pages, 259 required reviewed pages (3 fresh observations and 256 independently verified identical-image carries), no missing characters and no box over2pt. The other three current forms remain pending. No new Part A/B manuscript reading decisions have been made. The older report below is preserved as historical text and does not override the newer freeze, application and review records. Current accepted forms are indexed by `records/PUBLICATION_ACCEPTANCES.json`.
+
+---
+
 # Current reconstruction status — 2026-12-05
 
 The execution workspace was lost. This working branch starts from the exactly recovered checkpoint05/sourcefreeze013, including its complete deliverables and original-input references. The user directed reconstruction of later unavailable work from the surviving agents and immediate saving of completed packages on Google Drive.
@@ -411,3 +417,13 @@ Last consumed incoming telegram number: 0 (zero means none). Actual folder listi
 ## Independently recovered scan inputs
 
 All 1,818 expected scan JPEGs are now present with matching MANIFEST byte lengths and SHA256 values. The 1,095 files unavailable at intake were recovered from official Montpellier PDF image streams through a transformation first reproduced byte-for-byte against four supplied calibration files. Each recovered target passed its own manifest gate before installation; no existing image was overwritten. Complete source URLs, hashes, transformation, per-target checks and the final independent inventory are in `continuation/input_recovery/RECOVERY_COMPLETE.md` and `FINAL_RECOVERY_VERIFICATION.json`. The recovery displayed no manuscript image and made no reading decision. Historical missing-input counts describe intake; the current inventory is complete.
+
+
+### Telegram010 — deletion recovery clarification (2026-12-06T23:47:39.060846+00:00)
+
+Clarified actual working-tree deletion recovery: agent recollections preserved promptly, exact checkpoints and saved fragments fetched, every recovered item source/hash checked before reliance, missing tail and unbound observations disclosed. No change of task scope or evidence standards. The RAM working tree and unsaved post-checkpoint files were actually lost; surviving input and checkpoint files do not negate that loss. This correction was checked against the already completed recovery record. No reply was requested.
+
+
+## Continuation after checkpoint25: source022 and completed full021 review
+
+The full021 French review is complete:307 required pages are covered by290 actual current whole-page views and17 strict original018 carries.306 are clear; physical612 has an arrow-label/tilde contact. Lost020 views receive no credit. The paired79/256 full-label repair passed eight actual local compiles, exact reading-raster identity and independent source/transaction/detail checks. Root applied source022 with exact freeze SHA2562babb2a37e0a4c825de413c2e6d4d0d5e6d0f26ed82321020280002b2efdce86. Only two source lines changed; no manuscript reading changed. The accepted968-page French reading021 publication remains preserved as historical; its complete independent promotion check is recorded. Fresh current022 full and reading publication gates remain pending. The exact histories, handoffs, current images, ledgers and proofs are under continuation/recovery_20261207. Work remains in Part R, with zero new Part A/B decisions.

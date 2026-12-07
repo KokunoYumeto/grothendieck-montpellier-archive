@@ -1,0 +1,63 @@
+# CLEAN_BOOK_III checkpoint 25 — outgoing message
+
+Scheduled continuation checkpoint, due 6 December 2026 at 20:20:25 UTC (21:20:25 Berlin). The task continues. No whole form is accepted, and no Part A/B reading has started.
+
+## Messages, sources and preceding save
+
+Messages 001–003 remain in force. The message folder was checked again before this checkpoint; it contained no higher-numbered message. The capture-boundary listing is retained with the checkpoint records. All 1,262 required scans remain available with their original manifest identities. The earlier failed attachment was recovered and verified; no requested input is presently missing.
+
+Checkpoint 24 remains complete as its unchanged local whole ZIP, 768,616,058 bytes, SHA-256 `d0e7f2585a8789e7be4d1e283aa4951965931b90342557619b4ddf8a5c525dd6`. Its single prepared whole-file writer returned an uncertain failure and was not retried. All eight exact Drive parts, the manifest and the captured outgoing note were uploaded once and checked by provider byte readback and SHA-256. `continue22/checkpoints/CHECKPOINT24_DRIVE_SAVE.json` records that successful transport. No whole-file save success is asserted for checkpoint 24.
+
+## The entire selected current visual scope has been inspected
+
+The current French reading native candidate is unchanged: 1,408 pages, PDF SHA-256 `9bedea99ec75799e2d4a93b8bd1122b6fa1d38cf7b25f6d384a4a1049413b613`. Its strict native and coverage audit passes: all 2,891 source pages are present in order, 22,298 visible linked marks are accounted for, no missing character or unresolved reference remains, and no box exceeds 2 pt. Maximum measured overflow is 0.03378 pt; minimum local printed scale is 0.71589283344393. These technical checks do not constitute visual acceptance.
+
+All 629 selected fresh whole-page observations are now complete. Root independently reconciled the exact union: root 109 diagnostic pages and two native supplements, reader_build 109, layout_repairs 205, archive_restore 204. There is no overlap or missing obligation. Along with 21 verified exact complete-RGB historical PASS carries, these cover all 650 required current contexts. The completion receipt is `continue22_layout/fr_reading_prompt_scope02_v3/ROOT_ALL_SELECTED_VIEWS_COMPLETE.json`, SHA-256 `f1562119be62cb6945ee5d0a77de53e25b0a0602e46a6004e408c33ed6518fe6`.
+
+The original current-PDF ledgers retain 54 raw non-PASS records. This is not a count of unresolved repairs: explicit subsequent source-aware dispositions settle some intentional marks, and private repair proofs address other records. Neither has overwritten the original observations. Every remaining issue and every repaired current context must receive its required disposition and successor-build check before the form is accepted.
+
+The selected scope continues to include all raw-overflow contexts, eight ten-page chapter runs, all 19 low-fill contexts and neighbors, 200 known repair-source continuous contexts, all 140 genuine non-folio raster-change contexts, nonuniform reflow intervals and historical/new issue contexts. The broad ordinal-difference data remain retained. No shifted or folio-masked raster comparison is used as a PASS carry.
+
+## Repairs proved since checkpoint 24
+
+Root's paired sources142/106,108,110,113,117,120,121 are sealed in `continue22_build/next_repairs/root142_final004/READY_FOR_ROOT.json` (SHA-256 `d08e53e96a41383ada38b426b83cb756aa01059e445a9bd503bef78c99163f90`): 14 files, 92 changed raw lines. All 28 complete local pages in the four forms were actually viewed; 20 enlarged target images were actually viewed and eight additional English details have exact complete-RGB carries. All native cases pass, and all 28 source/body glyph-font-size multisets are exact. Independent source checks preserve every payload, line ending, path, cancellation and rotation. Earlier rejected trials remain with their explicit dispositions.
+
+The numbered polygon144/093 is separately sealed in `polygon144093_trial002/READY_FOR_ROOT.json` (SHA-256 `4604f8098547277d938570e1891cc0308d33b8a0e1a4abe8a99b2314aee52a98`): two files, 28 raw lines. Enlarged geometry and bounded label positions clear the live cell numbers and labels. All 52 numeric payloads in their original order, every polygon path, point, gray trail and central rotation arrow remain. Four whole pages and four complete enlarged targets were actually reviewed, all native cases passed, glyph-font-size multisets are exact, and layout_repairs independently checked source preservation. Trial001's cell-number contact is retained as a rejected trial, not silently replaced.
+
+The reader's first compact catalog binds the six previously proved142 diagrams, two French-only spacing changes146/125 and129, and the paired141/011,140-1/010 and019 repairs. The spacing counterparts in English are explicitly byte-identical no-ops, not omitted propagation. Additional paired140-2/467,508 and530 repairs now have sealed local native and actual four-form evidence. The530 remaining-space probe moves its source marker and body together. The140-1/010 label move also moves its incident arrow endpoint; command/incidence preservation is recorded without claiming geometric identity.
+
+The layout agent's compact catalog `continue22_layout/ENDPOINT_CATALOG_CP25.json` binds 16 locally native/visually proved pairs, 32 files and112 raw lines, across source138/044,144/006 and the completed finite rounds02–04. It distinguishes existing independent preservation checks from still-pending independent checks. The four148 sources024,027,028,067 are still undergoing final refinement; their native success is not being promoted to acceptance before all actual reviews finish.
+
+The archive agent's `continue22_preservation/READY_ENDPOINT_CATALOG_002.json` binds four ready pairs/eight files/80 raw lines:142/050,140-3/354,573 and622. Both bundles have completed four-form native, actual visual and independent source proofs. The573 caption repair requires refreshing the production furniture census after eventual canonical application; its earlier private stale-census failure remains retained. The source050 sphere and354 matrix retain every mathematical payload and drawing path.
+
+## Remaining specific layout work
+
+The dense140-3/017 spheres remain private work. Enlarged geometry and bounded label offsets clear the original targeted live contacts; a closer inspection of trial001 found a meridian touching the lambda-prime-one subscript. That rejection is recorded. Trial002 has passed and been actually reviewed in French full; the other native cases and final four-form evidence remain pending at this note's preparation.
+
+The archive agent is preparing paired source-marker/margin-stack repairs for140-3/638,140-4/005,147/008,147/152,147/158 and138/076. The147/158 diagnosis was corrected: it is not a stranded marker, since its opening text/formula is present; its long marginal first-reading/page stack extends below the folio. The newly inspected138/076 has a related margin/folio contact. These are layout observations, not manuscript reading decisions.
+
+Root has taken the newly observed138/090 diagram contact: its retained `cart|cont` description meets the central vertical hooked arrow. A paired private trial widens only the diagram's column separation while retaining label payload, font, row separation, every arrow command and incidence. Its local native cases are complete; actual visual and preservation evidence remains to be sealed. The original issue detail is retained at432dpi.
+
+Intentional ink has been distinguished from layout faults on source141/015 and147/147 by actual source-aware inspection. In particular, the147/147 wavy overdraw is present in the original scan; its dated disposition retains those waves. The pale overwritten algebra and explicit canceled drawing blocks in the148 figures likewise remain. No original mark is erased merely to obtain a clean-looking diagram.
+
+No new private repair has yet been applied after the previously recorded21-pair canonical application. One exact finite application batch will follow only after all current issues have explicit dispositions and all required local proofs. The new general endpoint-application helper is private preparation code and awaits independent review. It preserves journal prefixes, binds before/after hashes and proofs, checks paired effective lines including explicit unchanged-English exceptions, and reuses the already reviewed application mechanism. It has not been used to alter canonical sources.
+
+## Preservation, check events and checkpoint contents
+
+CB062 records a finite, root-reviewed storage decision for closed historical files supplied in checkpoint21.145 exact-byte groups,419 original input member paths and274 duplicate targets were independently verified before274 atomic hardlink substitutions. Every logical path and literal byte is retained. The plan explicitly records changed inode/link count, shared access time, representative modification time, link-change time and containing-directory metadata; original metadata and all internal dated observations remain available. No current source, book, active job or checkpoint archive was included. The agent's final checks and root's independent critical-file/5,782-page aggregate postcheck pass. This recovered exactly289,738,752 allocated target-inode bytes. The immutable shared historical files must not be edited in place.
+
+CB063 places this new whole checkpoint in a separate task-specific filesystem because the shared workspace has insufficient free space for the archive. Every new or modified deliverable and documentation file is still included; this is not a reduced checkpoint. Earlier whole checkpoints are unchanged, not moved, renamed, deleted or nested. Source scans and unchanged supplied files are excluded with exact restoration references, as required.
+
+The reading-flag total remains32, including CBRF010. No new manuscript reading is asserted. Part A/B tables remain unstarted. All original finish checkers and acceptance-history records are retained. The new root check events bind the full selected-view completion, the eight root local repair proofs and the storage verification, without claiming whole-book acceptance.
+
+## Save and resume
+
+All writers are briefly held for capture. The single complete ZIP is checked member-by-member against its SHA-256 inventory, then offered once through the documented whole-file writer. Any uncertain result is retained without retry. Independently authorized Drive transport uses exact byte-range parts of at most100,000,000 bytes, one manifest and this exact captured note, each uploaded once and checked by provider readback. Save receipts necessarily follow outside the captured archive and belong to the next checkpoint.
+
+Resume the finite outstanding repairs and independent source checks, compose the paired changes, refresh the required furniture census, and build the next French reading candidate. Accept it only after all technical and visual gates, then complete French full, English reading and English full in that order. Part A/B starts only after all four forms finish. Then decide all11,440 TODO rows and inherited flags, read every one of258 first-only pages fully, propagate every French change into English and rebuild all four books. Deliver `CLEAN_BOOK_III_FINAL.zip` only when both unchanged finish checkers print `complete`.
+
+No additional source or permission is needed. Work continues after capture.
+
+## Capture-boundary update
+
+All three agents confirmed the writing hold; the last active native runner exited at20:20:04UTC. The017 refined trial002 now has all eight native cases complete with zero overflow or missing character; French reading/full actual reviews pass, while English actual reviews, final glyph comparison and seal remain pending. The archive agent's six-pair anchor trial001 has all eight native cases complete but no actual visual acceptance. Layout round05trial007 has all eight native cases complete but its final images have not yet been counted as viewed. Independent report `continue22_preservation/LAYOUT04_1323_READER_SMALL_SPACING_REVIEW.json` (SHA-256 `acaf20e2f0904c0625fc5cdc3dd0adcd1bcae7570e0e29a9392728efeba8e133`) now passes for layout round04+1323, reader467/508/530 and the French146 spacing fixes with exact English no-ops. It covers22 files,20 changed files and76 raw changed lines. Catalogs still record their earlier truthful state; the new report is the explicit later evidence. The capture-boundary message listing again contains only001–003. No canonical source was changed.

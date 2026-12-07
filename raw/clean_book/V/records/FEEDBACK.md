@@ -1698,3 +1698,708 @@ the decision-table amendment are in continuation_20261206/DECISION_CROP_ALIASES.
 ## Continuation20: V167/V168 source classification
 
 Both duplicate imports derive from an authenticated positive-comparison paragraph, not a false-theorem allegation at121/010. Literal f remains unchanged. Independent finite-component, Cantor, branch-compactness, graph, conditional Boolean and local-completion checks are recorded, while external literature and register results retain documentary attribution. See reviews/V167_V168_scope_and_checks.md.
+
+## Integrated reader feedback: agent121039047
+
+# Reading-method feedback
+
+The knowledge file was read once before the fresh page sequence. Relevant cheat entries were read and their pictures actually viewed. The examples provided comparisons, while the actual local strokes and same-page exemplars governed each decision.
+
+| Guide and actual image examples | Effect on this work |
+|---|---|
+|01 dash/arrow;01_3 and01_6|Supported explicit inference for the039 headless counit map. The043 endpoint examination kept visible arrow direction separate from type expectations. On047, including the whole shaft and head prevented mistaking a diagram stroke for an index descender.|
+|05 struck writing;05_7_cmp1|Kept cancellation status separate from letter identity. Recoverable old words and labels were retained; opaque overlapping clusters became individually checked illegibles rather than reconstructions from nearby live text.|
+|06 small marks;06_4|Prompted complete prime spaces and tight dot/circle/index comparisons. This mattered for041/042 infinity and circle signs,044's absent primes,045's detached i-dot and canceled primes, and047's correctly absent terminal circles.|
+|07 one letter or another;07_5_cmp1|Provided a case for checking allographs, but the example's provisional AI labels were not treated as ground truth. Actual same-page I/J, i/j,1/2,h/k,G andell comparators supplied the discriminants.|
+|08 a word and its letters;08_8 and08_9|Encouraged skeleton-based reading of the abbreviated groupoid words and canceled French fragments. Grammar was not allowed to recreate a missing sequence of bodies.|
+|15 letter overwritten;15_1|Helped retain both the old des-like body and current accented a-like body on044. The sequential deletion/live markup is an inferred representation of overlapping layers.|
+|18 endings;18_1|Required an actual terminal body for singular/plural decisions on043 instead of agreement-driven normalization.|
+
+The most useful safeguard was a complete yet still tiny target: adding the whole prime space, endpoint or lower stroke often changed the scope of what could be claimed. The047 example is decisive. An initial clipped crop looked like a dotted long descender; the complete8x crop exposed its arrowhead. The inferred i follows a conditional dimension proof, while the ink record remains honest about overlap.
+
+Same-page comparisons were more informative than increasing enlargement alone. Native gray sampling still limits very small handwriting; a larger resampling cannot recover a hidden or overwritten stroke. A high enlargement therefore did not automatically increase confidence. The remaining44 physical doubts have different, specific failures: merged layers, absent independent loops, missing article/word skeletons, covered subscript spaces, or uncertain live/canceled status.
+
+Combined multi-image outputs occasionally exceeded the available view budget. Those attempts were not credited as inspections; the relevant images were reopened individually or in pairs and the successful views recorded. More reliable image-output budgeting would reduce that overhead.
+
+For broad historical claims, authenticating the complete paragraph before treating its imported label as a mathematical verdict prevented two conflations: V169 is organizational proof-status prose rather than N69's editor-proposed comparison, and V170's physical index is identifiable even though its historical ledger filename is not. Earlier031–033 proof results were preserved with their own assumptions and actual dates, not recycled into new visual certificates.
+
+##119/145–146 continuation
+
+Actual07_7and15_1guide pictures helped separate rounded-letter comparison from unproved layer order. Adjacent-page R examples and rotated margins were useful. Rotation did not settle the lower146sentence; independent candidate-unexposed comparison confirmed that limit. Three clipped initial targets and one missed comparator were preserved and replaced by complete inspected frames, never credited as their replacements. Old unread-count markers now describe checked contours.
+
+## Integrated reader feedback: agent080_claims20
+
+# Cheat-sheet use
+
+READING_KNOWLEDGE section3 was applied to the new c80 pass. CS05 struck writing, picture05_7_cmp1, was actually displayed beside the fresh canceled crops; it helped distinguish the separate short upper arrow from the long lower cancellation on047. It did not supply the obliterated letters of the canceled symbol or word fragments. The latter remain open or explicitly checked illegible.
+
+CS06 small marks, picture06_1, was actually displayed. It reinforced the separation between a visible dot and its interpretation. The nu/v exponent remains physically open; the cyclic-order argument was not allowed to name its alphabet. The050 initial glyph has a separate dot-like mark and remains pending further same-page/notebook comparison. Prior06_4 and01_6 had already been actually viewed in this agent's preceding c121 work; their scope is stated as prior, not a new inspection.
+
+CS08 word skeleton, picture08_8, was actually displayed. It did not license completing the canceled for/une/involution fragments from familiar French. The final047 ending was compared with an actual same-page qui instead. Missing dot plus compressed terminal ink leave the question open under the stricter claim-critical rule.
+
+The most useful methodological correction was preserving failed first target boxes and showing corrected tiny crops. Native-page comparison locates writing; it does not substitute for the required small-mark evidence. A notebook80-specific nu/v and cursive-u/psi comparison would be more decisive than general examples. The lower052 marginal fragment also needs a more tightly localized comparison before a final lexical decision.
+
+## Final outcomes and audit corrections
+
+The050 dot is confirmed and the body remains dot-psi/dot-u, not the earlier dotted/undotted alternative. The052 short lower marginal cluster is now explicitly checked unreadable; a separate source h is retained against a preceding k and flagged as a local index-name slip. All eight assigned pages have current adjudications; the remaining uncertainties are physical doubts, not unprocessed work.
+
+CS04 picture04_6, actually displayed, supported the036 distinction between two bars beneath et and a canceled equals sign. CS07 actual07_3 and07_4_cmp1 reinforced comparing alphabet bodies separately from mathematical types. Same-page073 autom/endom comparators were more useful than general examples for the one resolved word, while the other overlapping word remains open.
+
+Eight original misboxed or clipped exact-ID files were preserved under audit filenames. Thirteen exact-byte aliases are verified in EVIDENCE_ALIASES, including five new aliases for documentary claim identities. Corrected copies do not count as a second visual inspection. Failed Pcompare and octaedral context crops remain nondeciding audit evidence.
+
+One disk-full attempt produced a zero-byte recording script and ran no recording actions. Root freed verified redundant recovery transports, and the intended script was then written and executed once. During the interruption,054/073 native observations were first recorded in session memory and persisted before reading current text/local candidate bodies. An initial054 case-number impression was explicitly qualified after tight comparison; no II/III edit was installed.
+
+The exact projective calculation rejected an initially chosen five-point example as relabeling-equivalent. The accepted counterexample uses[1:2:3] versus[1:2:5] and disjoint complete normalization orbits. This is a useful check against mistaking different coordinates for different unlabeled projective arrangements.
+
+
+## Continuation 21: root119/151–153
+
+Whole/native source views preceded local candidate bodies, followed by complete current French and English comparison. Actual07_4/07_4_cmp1 and same-page phi forms helped distinguish the literal p. Actual18_1/18_2 and the isolated final downturn supported plural isotopiques. Actual21_3/21_4 and full vertical context located the sole acute in literal réfletant. The struck-writing comparisons prevented live inserted strokes and opaque hatch marks from becoming invented cancelled readings. Four duplicated raised-V pointers remain one physical mark. Earlier clipped quantifier crops were replaced by complete source crops, which recover the missing bound variable. Exact claims were traced to148/149; the explicitly normalized IIc clause is not refuted by the raw reflection example. Six physical doubts remain, including four explicit checked indecipherable cancellations. No FULL_READ claimed for these places bases.
+
+
+## Integration: reader119/148–150
+
+The full source-first three-leaf review is preserved in shards/agent119148150, with its actual guide and source views. Root read the entire claim reconciliation, all decisions and flags; earlier root peer views cover the critical boundary conditions, vertex equation and separate I mark. Three complete cancelled-locus crops were freshly redisplayed during integration, confirming unrecoverability and supporting explicit checked markers. Numeric confidence and event/flag vocabularies were normalized with originals retained. Seen cells and contrasts were made explicit from the recorded observations; no new whole-page credit follows. The frozen10 text pairs plus3 required checked-marker pairs were independently replayed.
+
+## Integrated reader feedback: agent156_claims20
+
+# Reading feedback for the156 claim shard
+
+## Through005
+
+The source-wide cancellation geometry and native overlapping tiles were indispensable. The earlier axiom labels are reused, and a plausible clean axiom list would misrepresent the cancelled development. Entry05 helped preserve the independent broad and local cancellations. Entry22 led to actual rotated left-margin crops; it did not authorize normalizing the incomplete warning or supplying a missing tilde.
+
+Entry06_9 was actually displayed beside the existential I in the lower margin. It helped resolve the cap as part of plain I. The same distinction prevented adding a tilde to the last I in the left support-union warning. In the boundary-J target the separate wave is physically present, unlike a letter cap.
+
+Entry13_1 was displayed beside the clear Phi membership. The result is a literal reading plus a likely author-slip flag, not a normalization to subset. The first F1 relation required a different result: stronger enlargement and an independent root comparison showed that the putative middle arm was not independently separated. A preliminary definite-membership impression was withdrawn before any page installation. The page now favours subset while retaining membership as a bounded possibility.
+
+Entry12_2 was displayed beside the raised gluing residue. Its clear small sign does not resemble the target's two hatching-filled loops closely enough to name a star. The target receives a checked description at its actual raised position, inside the preserved local deletion.
+
+Entries08 and19 guided the actual same-page word comparisons. The lower fragment has filtrant with no independently written est. The earlier cf-plus-bas conjecture collapses an unresolved angular loop and a separate word that matches alors. The matched word is read; the loop receives an editorial checked description. The source remains a cancelled syntactic fragment. The actual comparisons are included among the focused crops, not invented from familiar French phrasing.
+
+Earlier003 work used actual05_1,05_11,19_2,12_2,06_4 displays and, in a later explicitly documented postcheck,02_7 and08_7_cmp1. POSTCHECK_003.md preserves the timing distinction rather than retroactively claiming a guide was displayed before the decision. The table CHEAT_VIEW_EVENTS.tsv records the newly displayed005 cards by hash; it is not a fabricated complete log of earlier historical views.
+
+A same-notebook atlas separating thick retraced inclusion signs from compressed membership signs would help most with the remaining F1 relation. A higher-resolution exposure of the lower-right margin might help the old braced singleton, equality and tiny containment formula; the provided verified scan already shows their underlying overlap, so a larger rendering alone cannot restore hidden strokes.
+
+## Completion through156-2/006
+
+The011–014 reconstruction required distinguishing actual segment supports
+from a tempting but false union-of-arms assumption. F4 gives a composite
+whose support contains the union, not equality. The added F3 condition
+was usable in its first form even though its rewritten index was literally
+y rather than the mathematically intended u. Entry13's ink-versus-sense
+rule and actual own-page y/u comparison prevented a silent repair. The
+same-page final endpoint on011 stayed x1/y1 because its retraced body and
+long descender could not be separated. Root independently inspected only
+the specified crops and separately reviewed the proof; these event types
+were not collapsed into a claim of a second full source-page reading.
+
+On019, the live relation has a third return across a white gap, favoring
+<=, but its termination merges with the cancellation. A separate-bar
+same-notebook comparator and root's actual peer views supported keeping
+<= first, with < still bounded. The proof refutes the non-strict branch
+conditionally instead of deciding the letter from consistency. Two old
+residues became checked contour annotations, while the first old <= kept
+its own independent lower bar and remained a different physical identity.
+Entry15_3 was actually viewed to distinguish overlapping layers from two
+sequential symbols. Entry05_6 helped keep unread old ink as unread.
+
+On156-2/003 and006, actual same-page comparisons made three apparent
+mathematical corrections visibly wrong as transcription repairs: V has
+one trough rather than W's two, A has an apex and crossbar rather than
+X's crossed diagonals, and c has an open bowl rather than a's closed loop.
+All three literal source letters remain, with exact mathematical tests
+and the intended interpretation recorded separately. Entry13_1 was
+actually displayed again. Entry09_4 was displayed for the same-sign on006;
+its straight upper stroke and wavy lower one confirm the inherited
+barred-m interpretation, so that already-correct source sign was not redone.
+
+The compact-base cone argument exposed two matters that an alphabet atlas
+cannot settle: whether boundary/interior at t=1 is designated cone data
+or the ambient topological boundary, and whether a separation convention
+is implicit in the locality assertion. Both are no-change mathematical
+EXTRA reviews with explicit counterexamples and sufficient positive
+hypotheses. The strongest useful additional source would be an explicit
+notebook-wide convention for spaces and quotients, not a clearer crop
+of the already legible labels. The unknown convention is recorded as a
+qualification rather than supplied without evidence.
+
+The disjoint/ss-jacent span remains bounded after complete wider crops
+and an actual independent peer view. Its d-like initial upright and oval
+favor disjoint, but the following flattened joins cross the compact line
+and tight page edge. Both languages reorder together. Better physical
+resolution might help that ending; semantic expectations about tame
+subspaces cannot recover it.
+
+
+## Continuation22:154/116
+
+Actual06_4/06_8 and detached same-page index crops distinguished the lowered1/2 from drawing shafts. One complete hooked2 excluded0; two overlapping side labels remained bounded candidates. Fifteen additional mark crops confirmed every other1/2 and signed unit weight, including a dark retraced epsilon1. The source-first description of crossed old groups was corrected after focused context: crossing geometric lines do not certify cancellation. First-only page completed; one exact French/English substitution.
+
+
+## Continuation22:154/117
+
+Complete source windows changed two initial impressions. A beta-like group becomes literal(3) after both parentheses are separated from the arrow; the restricted beta-versus-sigma peer assessment is preserved chronologically and superseded. Tight center-figure mu-like groups instead remain represented edge ticks after wider inspection. Different faint mu and mu-prime bodies beside the heavy square are genuine compact labels and restored, with one false arrow removed. Actual05_7_cmp1 and15_1 prevented dense crossings from being expanded into unread old letters; actual same-page mu/lambda/b forms supported seven recoverable old labels. Source-first and final99-line paired reads complete the first-only leaf; four bounded and four checked unread locations remain.
+
+## Integrated reader feedback: agent154095115
+
+# Reading feedback — cote154 scans095,096,098,102,115
+
+## What changed the readings
+
+Full native coverage before candidate exposure was useful even on diagram sheets. It prevented reused-paper print, show-through and long diagram lines from being absorbed into new labels. Scan096 required rotation for its first native coverage. Its apparent exclamation marks were tested against mirrored positions on the previous source rather than transcribed as independent foreground punctuation. The original source and comparisons are retained.
+
+Scan095's clearer tau bodies do not license a global replacement of retraced sigma/tau candidates. The author's same-page sigma bowl provides a local comparison, but the darker r/t bodies retain unresolved return strokes. A faint prefix before the margin t is not canceled merely because it is faint; an independent deletion stroke was not recovered. The word pondérée is supported by its initial descender, medial closed oval with ascender and detached acute, rather than a preferred mathematical interpretation.
+
+On098, the old one node was only an approximate source locator: one tight crop captured a spur on a thick curve and another captured a nearby separated blob. The wider crop contains both and is the decision alias. No blob was silently promoted to the exact intended label. A zero could be resolved independently.
+
+On102, several apparently readable abbreviations could not be decomposed into their individual letters. The checked descriptions on30/31 withdraw an expansion; they do not supply a new phrase. The31 relation has a long crossing stroke and pointed junction absent from a plain equals. Similarity with the nearby30 candidate cannot make the31 sign equal by analogy. Handwritten cancellations remain distinct from the long horizontal triangle line. The final directional word remains open despite a natural left/right interpretation.
+
+On115, each repeated small-digit/3 pair was inspected separately. Clear upper labels support raised-left placement, while the compressed lower labels retain local uncertainty. A dark t crossbar is separate from the thin continuing diagram line, and the bare1-minus/alpha2 comparisons rule out the old alternatives at those two places. The omitted curved stroke below-left of one3 is separated by a white gap. It is now represented as its own checked mark; no subscript, comma or numeral is imposed. The dense lower crossing does not yield a recoverable star merely because a star is plausible.
+
+## Mathematical limits
+
+The literal095 all-pairs commutation statement and the actually viewed073 cyclic-neighbor statement must remain distinct. The half-turn construction is conditional on ordinary closed maps with finite even cyclic links. It is our explicit construction, not a recovered definition of the author's auxiliary involutions. The square-face model refutes the unrestricted all-pairs reading under those ordinary flag-move conventions; it does not license silently inserting “consecutive” into the source. Weighted or singular conventions would require further recovered definitions.
+
+The other four sheets contain mostly diagrams and short labels, without sufficient definitions for a reconstructed general theorem. Their mathematical notes describe precisely what is and is not recoverable. Neither the bare115 count annotation nor the102 guessed formula establishes the missing meaning of its letters or operations. No untyped identity is declared false merely because its definitions are absent locally.
+
+## Process corrections and limitations
+
+An initial truncated095 display and a context-truncated102 whole display received no viewing credit. Required images were individually reopened in untruncated outputs. Creation-only plans remain separate from actual view events; decision aliases are byte-identical copies of viewed crops and do not count as additional inspections.
+
+The local mathematical-language validator originally used a one-character negative lookbehind for dollars. That incorrectly rejected an active dollar immediately after TeX's double-backslash line break and paired formulas across prose in102. The corrected scanner counts the entire preceding backslash run, with explicit checks for linebreak-dollar, escaped currency and bracket/parenthesis display delimiters. All five validations now pass. This parser fix changes validation logic, not page text or the standards for deciding ink.
+
+Every physical remainder has an individual decision and remaining-identity row. All checked unread spans contain literal checked annotations in both languages. Exact page replay, source/crop hashes and actual final paired rereads are recorded. Those checks do not prove palaeographic correctness; the final open and checked spans deliberately preserve the remaining limits.
+
+Parent peer views were bounded and their candidate-exposure sequence is explicit. They are never credited as whole-source page readings. Repeated CHECK_EVENTS rows for the same peer exposure are scoped to individual affected decisions and do not represent multiple independent image views.
+
+
+## Continuation24:154/119
+
+Source-first complete native coverage and61focused frames separate recoverable calligraphic X, g-subscript, alpha, small a and omega-D-prime from still-open family/prime details. Same-page printer O/zero comparison supports the literalMO6 atmedium confidence, without code semantics. A missed point prime is restored. The unmarked nu family is now explicitly uncertain after a real adjacent-page comparator, and full faces is narrowed to literal fcs. Four crossed groups become checked unread without losing deletion status. Guide05/15 images prevent reconstructed cancellation layers; actual06 images keep tiny marks independent of role. Complete followups replace clipped initial windows; final87-line FR/EN reread is documented.
+
+## Integrated reader feedback: agent150154_tier2
+
+# Reading method and actual cheat-sheet use
+
+Run: GPT-6 Astra Pro; effort not exposed; CLEAN_BOOK_V_CONTINUE_20261206.
+
+All seven assigned pages were read as whole sources and then in overlapping native windows before current candidate bodies were opened. The six first-only154 pages received complete new reviews;150/050 already had a second-pass base and receives no FULL_READ. Crops created but not actually shown were never counted as views. In particular, the first unrotated006 native plan was not viewed, initial007 displays were repeated after truncation, and the first036 contextual batch was repeated separately before it was used.
+
+## What the actual examples helped resolve
+
+CS01_3 and01_6 were actually viewed. They helped distinguish a real dark arrowhead from a head-poor shaft. On150/050 the two lower diagram directions are explicit mathematical inferences, not alleged visible heads; on154/009 the application/inverse-image syntax forces a mapping arrow while the actual endpoint remains a rounded lobe. The source-to-target type and the physical observation are separately recorded.
+
+CS02_3 and02_8 were actually viewed. The former illustrated delimiter bounds, without treating its printed font as a handwriting comparator. The latter helped separate insertion returns, long layout strokes and descenders from the line above. This was consequential for002 positions,012 formés/voit, and013's two parenthesized word layers. The upper (fermé) is live; the independent lower cancellation covers a different word that remains unread. A bounded blind peer confirmed the geometry before lexical interpretation.
+
+CS05_7_cmp1 and08_8 had been actually viewed in this agent's earlier scope; their use here is recorded as prior rather than a new inspection. They aided locating surviving ascenders/loops in canceled words, but did not license recovering letters beneath opaque strokes. The long source definition on012 remains canceled. Several former numeric/one-word placeholders now state exactly which low joins or bars were checked and unreadable.
+
+CS06_1,06_4 and06_6 were actually viewed;06_2 was viewed for numeral methodology rather than a typescript-font match. The clear three-arm star on150/050 and the detached prime on154/007 were read from actual small marks. The queried154/009 forked body lacks the continuous D bow of same-page comparators; neither a D nor a hat/tilde accent is supplied from its presumed covering role. On013 a true detached Sigma wave differs decisively from the same-page prime, while the later T has one separate head bar, not an extra overline.
+
+CS07_2 was actually viewed for the alpha/lambda distinction, and same-page alpha bodies on150/050 were compared directly. Earlier actual07_3 and07_4 comparisons remained method references only. The two012 orientation letters stay separately open between phi and xi: an expected orientation symbol is not enough to assign an alphabet.
+
+CS09_2,09_3 and09_4 were each actually viewed, including the negative example. Their chief benefit was preventing every pair of horizontal strokes from becoming a certain même abbreviation. Hooked lower strokes on007/009/012/013 are bounded as the barred-m family; their expansions stay marked. CS09_7, also actually viewed, was useful for short flat word-versus-sign distinctions, including009 tout and the repaired012 On voit clause.
+
+CS18_1,18_3 and18_4 were actually viewed. Final downturned strokes were not erased to repair grammatical agreement:002 un sommets remains literal,009 une/un stays open, and012 arc remains an alternative despite déterminée. The visible stops in009 pr. and012 con./d'autre p. remain abbreviation stops rather than occasions for invented French expansions.
+
+## Stronger local evidence and limits
+
+Same-page and same-hand comparisons were often more decisive than general examples. The012 Gen-to-Gn edit was rejected after actual013 Gen_0 comparators. A later actual034 rives comparator resolved012's former vis at medium confidence, following a first bounded comparison with090 rive. Every stage is retained in paired replay and explicit revision records; no previous evidence bytes were overwritten. The printed006 I/1,9/8 and3/8/9 judgments use its own typescript font. The date11-09-82 is literal; the interruption hour remains open.
+
+Exact aliases are copies of actually displayed source crops, not new inspections. The initial blank150/050 V211 exact-ID crop remains under its audit filename. Clipped exploratory crops remain non-deciding where a complete follow-up was required. Peer reports name candidate exposure and do not add whole-page credit. The root's peer-view minute estimates were corrected to measured time intervals; those corrections remain in the relevant notes.
+
+The mathematical checks also required a correction: a four-line model initially used a linear contact order and missed a clear projective route through infinity. It was explicitly retracted. The accepted five-line test checks the entire cyclic order and every possible apex, and still exhibits three valid full fans. It flags the arbitrary-face extension step under the stated definition; it does not claim that the three-move conclusion is false. Primary literature supplies the incident-face input only under its actual finite projective non-pencil hypotheses, with multiple intersections allowed.
+
+The remaining physical doubts are fully processed readings, not unreviewed TODOs. Better source contrast or a genuinely matching same-hand comparator could improve them; neither generic language completion nor mathematical expectation would replace missing ink.
+
+## Integrated reader feedback: agent154032042
+
+# Actual guide use
+
+For032, read entries05,06,07 and08 and actually viewed05_7_cmp1,06_2,07_3 and08_2. The cancellation comparison helped distinguish surviving letter parts from crossing strokes; it did not recover the obscured cancelled phrases. The footed1 example prevented treating every crossed lower index as a certain4, but the simpler same-page1 and the independent peer view prevented an automatic1. The letter-leg example supported counting both pi legs and both r groups. The reduced-t example supported the inserted word skeleton, while the actual target remained controlling. More same-notebook uncancelled1/4 forms would materially help the open numerals.
+
+##033
+
+Actual08_7_cmp1 reinforced comparing an identical same-page word: cancelled d'ordre now matches live d'ordre and excludes the old inertie/interieur suggestions. Entry21 and actual21_6 helped keep the detached tick in the new dont/où problem and retain uncertainty about the reduced a/à mark. The prime was controlled by position relative to the A/s baseline and the same-page prime comparator, with an independent bounded root view; the expected cardinality was deliberately not used to erase it. Several first crops clipped a target edge or descender and were preserved while correctly named replacements supplied complete coverage.
+
+## Integrated reader feedback: agent154140145_23
+
+Separate feedback supplement: /workspace/scratch/6519d8089ee1/clean_book_v/out/continuation20/FEEDBACK_154140145_24.md; SHA256 2c592da565bbcc4f963b9b3419d06736ef2d0b33228c093911ff47cd98664b65.
+
+# Supplemental reading feedback: c154/140,141,142,143,145
+
+This supplement supplies the feedback required by the merger without changing the frozen `agent154140145_23` shard or its manifest. Its scope is the actual reading already recorded there:68 original TODOs,3 EXTRAs,71 decisions,69 paired edits and five complete first-only page readings. It is not a new inspection or another round of page credit.
+
+## Actual guide exposure
+
+The six guide pictures below were actually displayed untruncated during the CP23 read-only hold after19:41:03 and before19:42:09UTC. The exposure was recorded after release in the frozen shard's `CHEAT_VIEW_EVENTS.tsv` at19:47:00.777697UTC. Relevant entry text was reread with them. No additional picture view is claimed by this supplement.
+
+|Entry and actual picture|How it affected the work|
+|---|---|
+|05, struck writing; `knowledge/CHEATSHEET/img/05_8.jpg`|Constrained cancellation scope. The strike had to be followed as a physical stroke, and surviving/canceled groups kept distinct. This mattered for140's old groups and141's canceled continuation. It did not turn an obscure canceled letter into a recovered one. Existing cancellation wrappers and the explicitly checked unread span were retained where the ink did not support a complete older reading.|
+|06, small marks; `knowledge/CHEATSHEET/img/06_2.jpg`|Constrained primes, dots, tiny numerals and their relation to adjacent strokes. On141 the omitted prime at the lower-left circled label was supported by its own detached stroke, whereas the separate right circled label had a joined rising arm and could not receive the same prime by symmetry. On140 and142, small numeral bodies were compared physically rather than completed from arithmetic.|
+|07, one letter or another; `knowledge/CHEATSHEET/img/07_9.jpg`|Required a complete relevant letter skeleton and a same-page comparator. It helped structure141's b/f comparison: a closed lower bowl and ascender supported b, whereas the clear f comparator had the different shaft/crossbar. It also constrained145's A/G/C groups: missing or overlapping strokes kept all four queried groups open. The guide example itself was not treated as an identical hand-form at every location.|
+|08, words and abbreviations; `knowledge/CHEATSHEET/img/08_4.jpg`|Directly constrained the lexical correction on142. The visible large initial bowl/upright and following tall stems supported the written abbreviation `dble`, including its hyphenated comparator, rather than completion to `stable`. The abbreviation was preserved. The same discipline prevented expanding the undefined `p.r.` in English merely because an expansion seemed natural. Other incomplete phrases remained open when the full skeleton was not recoverable.|
+|15, overwritten letters; `knowledge/CHEATSHEET/img/15_3.jpg`|Constrained140's old/overlapping groups and145's heavily retraced capital pairs. Where two layers could not be separated or their order established, the record preserved uncertainty instead of inventing a sequence of deletion and replacement. It did not justify choosing the desired permutation labels from the mathematical reconstruction.|
+|17, independent long lines; `knowledge/CHEATSHEET/img/17_1.jpg`|Required tracing long diagram/strike strokes beyond a local sign. This constrained numeral and prime readings where a curve, circled outline or long crossing ran next to the target, especially141's right circled group and the dense145 groups. An extended structural stroke was not automatically a letter arm, a prime or part of a relation.|
+
+## What helped
+
+The guide was most useful as a concrete check on the specific stroke that would distinguish two readings. The decisive positive evidence still came from the owned source: full native coverage before local candidates, then tightly bounded comparisons within the same page. This distinction mattered for the141 b/f and omitted-prime decisions and the142 `dble` abbreviation. In145, explicit conditional adjacent-swap paths showed that a plausible mathematical completion was not unique enough to settle the ink; the guide's overwritten-letter warning supported retaining that physical limit.
+
+The first-only full pass also exposed issues outside the inherited doubtful spans: a missing equality and prime on141, and an English expansion of `p.r.` on142 not warranted by the French literal abbreviation. Each received an actual EXTRA and paired replay. The full final pair was reread, so the143 fourth-row code correction was recorded as the actual final `\quad{R6.PR1}` fragment rather than leaving a joined control sequence. This was an editorial verification step, not a new glyph observation.
+
+## What remained missing
+
+The guide does not provide a complete alphabet for these exact c154 pages or a certified way to split heavily retraced layers. It therefore could not settle140's uncertain first digit,141's joined circled mark,142's small final factor, or145's overlapping capital pairs. Nor does it recover faded printer text or certify an orientation from isolated faint bars. On141 and143, the unsupported inherited segmentation was mapped explicitly to checked physical print spans; superseded identifiers indicate obsolete subdivisions, not recovered words.
+
+The mathematical notes likewise supply only their stated conditional results. The142 intersection count requires its generic-position and distinctness hypotheses, and145's shorter or longer swap paths do not decide a letter merely from reducedness. No guide picture supplies those missing hypotheses or promotes a diagram role to glyph evidence. These limits are retained in the frozen decisions, remainders and proof notes.
+
+## Frozen-artifact integrity
+
+The original frozen manifest remains `FINAL_SHARD_AUDIT.json`, SHA256 `4a1ea5ec338eb41ae220570fe802657cc92d67e2af716a57856266868669d92e`. This report is deliberately outside that shard. The parent may attach its separate hash to the integration receipt and use it as the merger's explicit feedback input.
+
+
+## Continuation24:154/121
+
+Guide06kept low/raised components independent;07required the complete bowl-and-shaft skeleton rather than a familiar symbol;15prevented invented layer order at the thick support. Actual07_4/07_9,06_4,15_3pictures were viewed in this pass. Source-first and peer contours distinguish upper varphi from lower q; two right groups remain open. The actual146numeral6 with its long upper arm limits a tempting sigma reading after St: its unmarked6 is now sigma|6, without invoking star semantics. Twenty rotated/folio/endpoint frames complete the initial eight focused views; the complete footer replaces a clipped first prefix. No original printer body was silently copied between occurrences. All84final paired lines were displayed and reread.
+
+## Integrated reader feedback: agent154165169_24
+
+# Reader feedback: 154/165,168,169
+
+READING_KNOWLEDGE.md and the cheat index were read before fresh work; relevant entry text06,07,13,15,17 was rechecked within this scope. Actual newly displayed guide pictures were06_8,07_8,15_3,17_1, recorded separately in CHEAT_VIEW_EVENTS.tsv. A failed initial display is not credited. Prior guide exposures in older frozen shards remain historical, not fresh inspections here.
+
+Entry06 and picture06_8 helped distinguish independent small marks from the letter's own stroke, especially165primes and169's omitted raised tick. It constrained the decision: seeing the mark did not determine whether it belongs semantically to the base label or its index. Entry07 and picture07_8 helped compare the complete letter skeleton rather than a desired diagram role;165's compound D-like body stayed open, and separate missing labels were recorded without completing their indices. The entry13 text reinforced the need to keep a long structural/cancellation stroke separate from a numeral or letter's own stroke; no new entry13picture is claimed.
+
+Entry15/picture15_3 helped direct comparisons to turns, counters and the foot of a numeral. That made168's left-returning3 versus right-footed2 contrast explicit without erasing its filled waist, and it helped169's2-like index comparison. Entry17/picture17_1 helped resist restoring a complete symbol from dense retracing or a partly covered trace; the blackened indices and covered printer cells remained checked or bounded. These were constraints on certainty, not lookup substitutions supplying a missing digit.
+
+The most useful evidence was still on the same sheet:165's D/prime shapes,168's independently clear1/2/3 and separate omitted upright, and169's exposed alpha2/4/6/7/0 plus the physically aligned printer rows. The guide did not supply an author-specific way to split compound strokes, a rule for diagram numbering, a definition of every label, or a method to decipher the faint or obscured machine background. Those gaps are retained explicitly. In particular,168's33unsupported printer subdivisions map to one still-unread field;169's stronger reversed print is checked cell by cell instead of inheriting that consolidation.
+
+All three pages were first-only and received actual whole/native coverage before local candidates, complete paired-line comparison, focused checks, and final paired reread/replay. No cheat entry or mathematical reconstruction is used as evidence that an unviewed crop was read. The separate independent013mathaudit and frozen checkpoint-saver review supplied no page or glyph credit to this shard.
+
+
+## Continuation25:154/122
+
+Actual guide07_4/07_4_cmp1 contrasted a rho lacking the top entry and with a left-returning tail against the local p stem/bowl;06_4 kept the lower index distinct from a raised prime.17_1 and01_1 prevented an automatic arrow interpretation at the small q body near crossed lines. The independent bounded peer confirmed the physical contrasts and limits, without inventing label order or whole-page credit. Two D indices remain open, and printer overlays require two checked-unread fields plus O/0. All26hold-time focused crops were exactly regenerated from the original scan and byte-compared before copying; the initial fully truncated whole-image call was never credited. Twenty native windows and all85initial/final paired lines were actually inspected. The local printer wrapper is paired solely so its uncertainty marks remain executable; PDF checks remain pending.
+
+
+## Continuation26:154/123
+
+Guide08_5 provides an actual joined on comparator but its closedoval does not establish a separately closedo in this target; the independent bounded peer likewise favors on without excludingm. The full underline is separately traceable, consistent with04_5. The open Non/N_m reading stays paired with EnglishNo/N_m. A complete new diagonal endpoint view establishes the omitted lower-left head; the four right fan arrows and three stacked vertical heads were already present. Twenty native windows and all33initial/final paired lines were actually inspected. Four native displays in a wholly truncated response were explicitly revoked and successfully redisplayed before candidate exposure; their later actual chronology is retained.
+
+
+## Continuation27:154/125
+
+The full source-first pass and all102 initial/final paired lines are complete. Three inherited numeral/equality readings now carry checked descriptions because their supposed letters or bars cannot be separated from pointed or curved diagram returns. The upper group retains its independently legible5, while its1=prefix is checked unread. The lower1=5 belongs to another occurrence and remains literal. The footless hooked body contrasts with this page's2, but the distinct low ink body does not securely establish punctuation, so the question-mark alternative stays open. Candidate-aware peers examined only bounded crops. All13 held focus crops and4 aliases were reproduced exactly from the original source before import. An earlier wholly truncated final reread received no credit; the later untruncated102-line output was actually read. Layout and PDF validation remain for PartD.
+
+## Integrated reader feedback: agent154146152_24
+
+# Reading feedback
+
+##146
+
+The actual overwrite and struck-writing examples helped separate glyph bodies from cancellation and avoid using the wiring calculation to recover a hidden index. The clear same-page3 and5 contrast settled an unmarked error that the current text had treated as certain. Two complete wiring windows showed a shared stage12, preventing a false endpoint mismatch. The same calculation also exposed the narrower conditional omission issue when a cancelled label is removed from an assumed complete word. Faint repeated printing required twelve separate physical windows: the visible repeated layout does not authorize copying obscured values between rows.
+
+
+##148
+
+Same-page4 and5 comparisons resolved an unmarked strip-label error while preserving an initially angular but valid3 elsewhere. Full connector context and separately enlarged ends showed two actual arrowheads, preventing a direction from being selected only by the7/8 labels. The actual punctuation comparator did not conclusively classify a thick short middle stroke:8,9 remains favored with819 explicitly retained as the alternate, without adding an unseen comma. The two-row number cluster was narrowed to clear prefixes and independently open units rather than being sorted semantically.
+
+
+##149
+
+The actual arrow examples and complete local shaft/return crops separated a leftward upper arrow from a distinct rightward middle arrow. A complete replacement crop showed that the inherited2 was two disconnected ink groups, so the page now uses a checked physical description. The guide's line/cancellation distinctions prevented four hatching strokes from being promoted into counted graph edges. Root's bounded middle-head peer confirmed only that local point and its short shaft.
+
+##150
+
+Actual printed G and6 controls were more relevant than handwriting examples, but the faded target still lacks either the G internal offset or a complete6 bowl. G|6 remains open. Complete table/header contexts corrected the locations of several initially insufficient tight frames; obscured numerical fields were not filled by accounting patterns. Two fields received explicit checked descriptions. The actual17_1 line example helped keep long drawing strokes separate from print. The final paired reread also caught a lost space after the TeX declaration when a wrapper was removed; its exact repair is recorded separately.
+
+##152
+
+Actual local3 and5 forms, plus separately displayed180-degree orientations, settled six unmarked numeral errors. The06_2 small-mark example prompted attention to a separate bar versus a two-lobed return, but the same-page comparators supplied the decisive shapes. Complete endpoint crops and the01_1/01_2 arrow examples supported both physical heads while leaving their semantic simultaneity and revision order open. A thin returning curve and spur were restored without inventing an arrowhead. The conditional disk face sum corroborates only the first independently read3 and is not a glyph-reading rule.
+
+Complete, consistently placed examples of this author's heavily retraced indices and faded print would help most. Crops that retain an entire descender or loop and a same-page clear comparator were more useful than isolated dark fragments; initial clipped frames are retained to make that limitation auditable.
+
+## Integrated reader feedback: agent_remaining_tier2_25
+
+# Reading-guide feedback: agent_remaining_tier2_25
+
+This report covers the five coherently installed pages as of the CP26 boundary preparation. Two assigned pages remain pending; this is not a frozen whole-scope claim. The complete knowledge guide and cheat index were read before the seven source-first whole/native passes. Every picture named below was actually displayed; exact hashes and exposure scopes are in CHEAT_VIEW_EVENTS.tsv.
+
+## What the entries changed or constrained
+
+- **07, pictures07_2 and07_1.** The crossing-versus-loop example07_2 prevented treating the first93/055 mark as a fork solely because it differed from the second. Its lower-right spur remains compatible with an asymmetric chi, so gamma|chi stays open; the second mark is a clear chi. Picture07_1 constrained I/J identification on156-1/027, alongside its own source forms. Neither picture supplies an exact gamma or interval-quote exemplar.
+- **06, pictures06_9 and06_8.** Picture06_9 separates a capital I's own top and bottom strokes from added marks. This helped keep interval labels distinct from the disputed quote/bar pairs on027. Picture06_8 requires an actual separate zero before adding one; on156-8/029 the small ring is visible between two tall bars and occurs only once, which helped identify the inherited duplicate representation. The target's own same-page comparator, not the guide, establishes its circle form.
+- **05, pictures05_7 and05_11.** Picture05_7 encouraged explicit separation of surviving thin under-ink from heavier cancellation on156-9/051 and156-7/055. It supported the recoverable old Y on051 while leaving old C, old folio and the heavily crossed055 groups unread with checked annotations. Picture05_11 was relevant to051's canceled de-like area: direct source inspection showed a dense left canceled cluster and a separate right d/e-shaped body. The latter was restored as its own EXTRA identity, with live/deleted uncertainty retained. Neither guide nor peer view settled writing chronology.
+- **08, pictures08_10 and08_5.** These flattened-word examples supported stroke-by-stroke analysis of the051 canceled est un(e), then same-page comparisons for alors. They also constrained the055 entre/est and Cela/Ceci readings and the029 canceled phrase: an expected word was not supplied where the strike concealed its skeleton. They are method comparisons, not identical words from the same line.
+- **16, pictures16_2 and16_2_cmp1.** Picture16_2 was first used for051's curled capital P, with the actual adjacent052 P as the decisive same-hand comparison; the guide has no identical P. On055, the exact script/plain M contrast became directly relevant: the target has a long separate low-left curl, unlike the guide's plain straight-foot M forms. This changed M|script M to script M. The accidentally named target crop clearM contains only order relations and was explicitly excluded from the comparison.
+- **19, picture19_3.** Its absent-word example reinforced counting actual physical groups before retaining a transcription. Source029 has one barred-circle relation where the inherited line had both a doubtful and a plain copy. The whole-line and tight context views, supported by this counting rule, produced one genuine paired replacement. It did not justify adding missing letters to the canceled phrase.
+
+## What helped and what was missing
+
+The guide's most useful distinction was between an actual surviving limb and a familiar completion. Source-specific comparisons were still necessary:003/007 for the compressed Mulomb word,052 for script P, and the same-page lower tuple for the barred circle. The guide contains no secure same-notebook gamma exemplar, no exact quote-versus-parallel-bars example for027, and no fully comparable055 overwritten relation. Those limits are kept in the final physical remainders.
+
+Actual peer observations were bounded and their candidate exposure disclosed. The root055 peer was candidate-aware because Mulomb had been named before the displays; its corrected measured interval is recorded in PEER_1567_055.md. The proof notes are independent mathematical checks, not handwriting evidence. No skipped, failed or truncated display is credited; explicit recovery and later successful reopens are retained in hold_records and observation notes.
+
+## Final009 feedback after CP27 release
+
+Entry01 (actual01_3 and01_6) and entry13 (actual13_1, already viewed in this shard) support distinguishing a compatible but badly made arrow from a claimed recovered head. This changed V-000497 to an explicitly inferred mapsto with its actually visible tail bar. Entry16 (actual16_2,16_4 and16_4_cmp1) supports the script-F/plain-P distinction and constrains the X case inference; it does not supply a Greek-Phi exemplar. The four Phi-like occurrences therefore remain case-open after individual views. Entry04 (actual04_7) prevented treating every connected lower foot as a certain added underline.
+
+Entry09 (actual09_3) cautions against naming any pair of strokes a familiar relation. The three009 targets instead have independently observed opposed angle runs; the TeX comparison image was used only to encode those runs as gtrless. Entry06 (actual06_1 and earlier06_9/06_8) and entry20 (actual20_4) require preserving the separate final-F dot and the main-line point while keeping their interpretation open. No example determines the dot's semantic role.
+
+Entries05 and08 (actual05_7,05_11,08_5,08_10, and the newly viewed08_2) supported word-layer and abbreviated-ending checks. The complete veut context withdrew the provisional cancellation hypothesis; the old polyhedral formula retains its own rounded arch rather than acquiring the live wedge. A distinct second main-line group remains checked because neither own view nor either bounded peer certifies its word or cancellation. The guide contains no same-hand exemplar for that retraced group.
+
+Entries18 and20 (actual18_4 and20_4) constrained the period and loc-with-raised-ending: no locale expansion is supplied. Entries08,19 and22 (actual08_5,19_3,22_2, with complete entry texts read) prompted actual rotated and overlapping margin comparisons. These yielded les suites, l'atelier universel, the present-tense identifie/désidentifie endings and the two-group du moins; the locator, short placement abbreviation and initial Dans-ce-qui-suit phrase remain bounded. Same-page form comparisons and independent contour reports helped; no guide picture was treated as a substitute for this hand's ink.
+
+The full source/current comparison also prevented a false EXTRA: donc already occurs on current line35 after the parenthetical text. A prospective TeX command concatenation was caught before installation, fixed in its exact paired replacement and checked by the edition linter. The mathematical audit uses the actual downset-difference compatibility definition; the separate offline conditional misstatement is explicitly retained and qualified, not silently rewritten as source history.
+
+## Integrated reader feedback: agent154171175_24
+
+# Active reading feedback
+
+Run: GPT-6 Astra Pro; effort not exposed; CLEAN_BOOK_V_CONTINUE_20261206.
+
+For 154/171, actual guide views and same-hand comparisons distinguish complete separated waves, detached dots and indices, surviving strokes beneath cancellation, capital crossbars, and gathering curves. The source-first raised-digit impression was revised from a native 2-like impression to a focused 1-like upright-and-foot skeleton before inherited candidates. Final decisions, their limits, and all 28 paired edits are installed and validated. Guide use does not certify unresolved ink by mathematical expectation.
+
+For 154/172, all 20 native windows and 43 focused crops were viewed before text or candidate exposure. Subsequent focused views and full native/current-code comparison distinguish numeral contours from gray branches, physical detached ticks from expected primes, and bracket terminals from neighboring digit centers. No expected permutation supplies missing strokes. The installed 41 decisions retain 17 open and 5 checked-unread physical marks. Two omitted rim forms have independently observed loop/lobe structure but no certified numeral identity, so they are added as checked unread. The full source log preserves misboxed/clipped frames and corrected complete contexts; truncated or failed displays are explicitly excluded.
+
+The final pass actually displayed 37 distinct changed line loci and revisited 18 deciding source crops. Complete final FR/EN byte equality covers all 388 lines; that comparison is distinct from a new full-file visual reread. The initial full current-text reading and later 20 native/source-code comparisons remain separately recorded. Endpoint coordinate inequalities justify the local drawing changes, while the unsuccessful optional render is an explicit PartD limitation.
+
+The bounded peer view of root-owned 154/123 is recorded separately, with candidate exposure disclosed and no page credit.
+
+The independent offline graph check for 81/017 is recorded separately as a mathematical argument supplied during the outage, with no source or page-reading credit. It separates connected components from the common refinement of binary partitions under explicit local hypotheses; its cycle and valence-three limitations prevent a broader manuscript refutation.
+
+
+## Final four-page handoff 2026-12-07T00:12:51.077011+00:00
+
+All assigned pages complete; see HANDOFF.md. VALIDATION_FINAL.json passes84 original-input paired replays,104 aliases and52 physical owners.174/175 final separate text/source reviews are certified; truncated attempts excluded. Shard frozen for root integration.
+
+## Integrated reader feedback: resume1565_002003
+
+# Feedback on the reading aids
+
+Actor: GPT-6 Astra Pro; effort not exposed; run CLEAN_BOOK_V_CONTINUE_CP28_20261207.
+
+READING_KNOWLEDGE.md and the cheat-sheet index were read before either page. The strongest useful instruction was to record the strokes before opening the current transcription. It exposed both a plausible over-reading (the long q-descender beside the star on002) and a genuinely independent prime on003. These superficially similar marks require opposite outcomes.
+
+Actual opened entry texts and viewed images:
+
+| Entry | Images actually displayed | Effect on these pages |
+|---|---|---|
+|01 arrows|01_3,01_6|The hooked double stroke in003's2-to3 heading can support an implication, but its context contributes; status is inferred.|
+|05 cancellations|05_5,05_11|Separated strikes from letter remnants; helped resolve canceled de on002 while keeping merged quantifier, capital and relation questions open.|
+|06 small marks|06_6|Required independent mark allocation; dot on002 read, star separated from que descender, detached003 mark left open.|
+|08 abbreviated words|08_9|Occupied final strokes supported de and prevented completing canceled Pour or Comme.|
+|12 star/tick|12_1,12_2|Compared compact crossing structures without imposing expected indices. The002 star remains despite an intended prime-family reference.|
+|13 anomalous signs|13_1|Reinforced preserving the real A′ tick on003 and recording mathematical implications separately.|
+|15 overwritten letters|15_3|An independently surviving old contour can be read; our heavily merged older union figure and canceled capitals do not establish chronological layers.|
+|16 script capitals|16_3|Did not uniquely settle the power-family P alphabet. The notebook-level possible L/Phi issue remains an unconfirmed identification, not a global replacement rule.|
+|18 word endings|18_4|Its clearly detached period contrasts with the empty gap after003's canceled abbreviation; only the period alternative was removed.|
+|22 slanted margins|22_2|Leveling the margin exposed separate p and g bodies before37 on002.|
+
+The first attempted large guide-image batch was truncated and is not counted. All images named above were subsequently displayed in smaller batches. No reading credit is based on creation of a crop alone.
+
+A clearer notebook156-5 alphabet key with externally identified L/Phi and powerset-P occurrences would help. An example in this notebook of a heavily canceled x versus alpha and an old B_x beneath a new family letter would help more than additional mathematical plausibility arguments. Existing guide images were used as shape comparisons, not as authorities that force a reading on differently formed source ink.
+
+All changed FR and EN lines were actually printed and reread after installation. The first002 reread caught an accidental TeX control-word joining issue, corrected before final validation. Exact replay from saved baselines, coverage and provenance verification are recorded separately and are not represented as a second visual full-page reading.
+
+## Integrated reader feedback: resume1565_008009
+
+# Actual reading-aid feedback — resumed156-5/008–009
+
+Actor: GPT-6 Astra Pro; effort not exposed; run CLEAN_BOOK_V_CONTINUE_CP28_20261207.
+
+## Scan008
+
+READING_KNOWLEDGE.md and the cheat-sheet index were read before exposure to either page’s candidate text. Actual guide pictures used on008:05_7,06_9,09_4,22_1,03_1,07_10,08_8,16_4,01_3 and18_4. One attempted multi-picture output was truncated and was excluded; the affected03_1,07_10,08_8,16_4 were successfully displayed again.
+
+05_struck_writing prevented invented reconstruction under the subset, restriction glyph, B/C and condition-label overwrites. Those four layers and the crossed de/dans word are checked unread.06_small_marks prompted separate glyph/bar and lower-index inspections; it supported retaining the unbarred Psi source and separating the second lower strokes in the cancelled indices.09_wavy_stroke_and_straight_stroke directly changed the unmarked equals sign to the barred-m word sign in line26.22_slanted_margin_note led to actual rotation and tight rotated word views, which recovered the omitted i.e. but did not settle the quoted abbreviated endings.07_one_letter_or_another encouraged same-page a/c and Phi/Psi comparisons; the same-page ink, rather than a different notebook's picture, controlled those choices.08_a_word_and_his_letters helped inspect the low initial and final s of sous.18_word_endings prevented completing conserv. and supported the separate e in toute, while saturé/saturée stayed open.01_dash_or_arrow prevented calling the malformed scholium sign a read arrow based only on sense.03_written_in_words and16_script_capitals supplied caution about sign/word and font labels; neither independently decided an unrelated glyph.
+
+Most useful were an actual rotated marginal crop and same-page capitals/letter comparisons. More clean examples of this notebook's Phi/Psi and the quoted abbreviated endings would help the remaining ambiguities. No guide was treated as a rule that normalizes every similar mark.
+
+## Scan009
+
+02_brackets_or_insertion_mark.md was opened and picture02_8 actually viewed. It helped distinguish the final long gathering connector from an extra pair of enclosing parentheses; it did not resolve the short curved Phi delimiters.15_letter_written_over_another.md and picture15_1 were opened and viewed: this constrained old/new layer claims under B, A and Psi and kept several old letters checked unread rather than invented.06_9 was actually redisplayed for the live existential diagonal, cancelled existence suffix and the relation curves. Previously viewed05_7,09_4,18_4,08_8 and07_10 were used on cancellation, same-sign, word-ending, word-skeleton and capital-shape problems.09_4 directly supports the three additional barred-m word-sign corrections.18_4 helped retain final-t itout and the abbreviated p instead of normalizing from standard spelling; it did not settle the conti- correction ending. The clean same-page cancelled existence glyph was more useful than a generic mathematical font for showing the extra diagonal in the live glyph, whose meaning remains open. The right-edge C/D cannot be recovered by further enlargement of missing source pixels. More adjacent clean instances of the author's exists/negated-exists and the conti- ending would be useful; those are not silently assumed here.
+
+## Integrated reader feedback: resume1565_005006
+
+# Reading feedback
+
+READING_KNOWLEDGE, CHEATSHEET/INDEX and COMMON_ERRORS_SHEET were read. Relevant entry texts01,05,06,07,08,09,16,22 and their listed source pictures were actually inspected.
+
+01 (01_6): the small point on the S-to-I arrow is comparable to the documented vestigial head and was decided as a real arrow; the diagonal within the later union has its own head.
+05 (05_7,05_8): useful for the old A beneath i and the rounded union beneath the square union. It also kept obscured word fragments and interleaved layers open.
+06 (06_6,06_9): distinguished capital-I serifs from separate closure bars; prevented inference of absent extra marks and focused the three-stroke congruence inspection.
+07 (07_1): prompted same-page comparison of the literal <= with the clear neighboring membership epsilon and the literal A with the looped family sign.
+08 (08_5): flattened words were not completed from expected syntax; several margin and struck words remain open.
+09 (09_1,09_4): counting a real faint middle bar settled congruence rather than simeq.
+16 (16_3): local triangular A shape was preserved even though the mathematics suggests the family symbol.
+22 (22_2): source margin cropped at native resolution, rotated45degrees clockwise and enlarged only; this exposed the formula and word order while retaining overlap uncertainty.
+
+An independently read full local alphabet and a color or sharper original for the heavily retraced margin could help several remaining places. No additional reader agreement was treated as ink evidence.
+
+## Page006 additions
+
+02 (02_4,02_8) and03 (03_8) separated the actual support bars and parentheses from insertion leaders, and kept the finite-family condition attached to the Boolean-algebra sentence.15 (15_3) required both visible overlaid glyph layers to be retained, and kept the temporal inference distinct from direct stroke reading. The boxy powerset glyph lacks an independently established font key, so its typographic alternatives remain open. The heavily hatched old word was not reconstructed as a plausible atom abbreviation from the mathematics.
+
+The clear shorter biun. ending and tall d in id. were read as written. Single versus doubled l in the final verb remains open; correct French spelling alone did not settle it. Local support-bar and parenthesis examples were more useful than global notation expectations.
+
+## Integrated reader feedback: root_resume1565_010012
+
+# Root156-5 scan010 reading feedback
+
+Actual guides:15_3 (superposed letters),05_7 (canceled strokes),06_8 (small marks),09_4 (two-line même),21_4 (absent expected accent),18_3 (word ending),18_4 (abbreviation stop). The accent guide supports the literal unaccented Definition; the lower hooked abbreviation supports the canceled barred-m EXTRA; the remaining guide comparisons chiefly constrain claims about overlap and absent marks. Actual source-only peer descriptions could not isolate older letters at two overlaps; these were marked checked unread, not resolved by expected mathematics.
+
+Source-first notes and later candidate-exposed views are separately recorded. One follow-up crop missed the requested word and was excluded from evidence, with a correctly positioned replacement actually viewed. Native windows are source context, not a substitute for the enlarged evidence crops. Every changed or open locus has an exact-ID byte alias to actually viewed evidence, and creation does not itself earn a view.
+
+Final paired reread caught English is not...only if for French restrictive n'est...que si. The corrected translation is is...only if; both affected chronological English journal rows were repaired and exact replay passed again. No full-read credit is given because this page already had base full.
+
+## Scan012
+
+Actual guides22_1 and16_4 were consulted, together with the previously viewed relevant images. Guide01 text and01_1/01_3 were actually viewed later than the first decision recording; GUIDE_012_LATE.json preserves that chronology. Truncated tool outputs were not credited. The arrow remains open because cancellation can mask a second shaft.
+
+The rounded inclusive containment, abbreviated multistr.ts, canceled A, and canceled accented ele ending are resolved from strokes. A previously definite old Psi under G is opened to Psi/Phi because neither root nor bounded source-only peer can isolate the full old outline. The visible X/Y index mismatch is retained and flagged. MATH_012.md proves only explicitly conditional subclaims and does not certify the full compatibility theorem.
+
+Final actual paired reread found subseteqX, an accidental TeX control-word concatenation. A separate chronological paired record repairs it to subseteq X. Both corrected line texts and the deciding source crops were actually displayed and checked.
+
+## Integrated reader feedback: agent081017028_26
+
+Separate feedback supplement: out/continuation_cp28/earlier81_recovery/FEEDBACK_017028.md; SHA256 7f31ce52a42bdcb648c2a77f065d5e5c86591a0ef54e405f53b3837002030cac.
+
+# Derived integration feedback for the frozen81/017–028 reader
+
+The original reader preserved its findings in HANDOFF.md, the per-page INK_FIRST/MATH/final-observation records, GUIDE_HOLD26_VIEWS.json and KNOWLEDGE_REFRESH26.json; it did not provide a separate FEEDBACK.md. This supplement supplies the integration file without modifying that frozen shard. It is an index and bounded summary of those existing records, not another reading or guide-image visit.
+
+The recorded comparisons distinguish a Sigma zigzag from an E upright, actual separate bars and polarity marks from expected notation, pointed inequalities from parallel equal strokes, literal abbreviations from their expansions, and an independently surviving older contour from an assumed writing layer. The full primary guide references remain in each DECISIONS.cheatsheet cell, with original actual-display chronology in the named records. Root has not credited any additional guide views from importing their files.
+
+The handoff identifies the most useful controls: complete replacements for clipped crops, same-page comparisons for small indices and word endings, source-only bounded peers, and checks of actual nearby definitions before constructing counterexamples. These controls changed or restricted readings without silently replacing visible ink by mathematically expected text. Barred-family conventions and absent earlier aliases still limit what can be asserted about apparent source slips. The reader retained those limits in its21 flags.
+
+The source-first, candidate-exposed, hold-time and final-reread records remain separate. Hash-equal recovery, evidence aliasing, exact replay and schema normalization add no actual-view or independent-proof credit. Original expanded flag classifications are preserved verbatim in the derived normalization receipt while the global table uses the required two-class schema and the original certainty.
+
+## Integrated reader feedback: resume1565_017020
+
+# Feedback:156-5 scans017 and020
+
+Actor: GPT-6 Astra Pro; effort not exposed; run CLEAN_BOOK_V_CONTINUE_CP28_20261207.
+
+# # What the actual comparisons changed
+
+- **CS02, brackets and insertion marks:** images02_4 and02_8 were actually viewed. They helped distinguish the continuous closure gloss over fU from a new operator on017. The source's mixed opening brace/closing round delimiter is retained rather than typographically repaired.
+- **CS04, underlining:** image04_8 was actually viewed. The separate underline under fermé(e)s on017 could be distinguished from the nearby descending stroke. This removed only the un-underlined alternative, leaving the vowel count open.
+- **CS05 andCS15, cancellations and overlaid letters:** images05_5,05_11 and15_3 were actually viewed in this run. They supported separating visible canceled material from live text without assigning correction chronology from a dark crossing. The017 canceled words retain their independent limitations. On020 a current plain secondF is read; the first older alphabet becomes checked-unread, while a distinct marginalA is resolved and the map-domainA/B stays open. The peer contributed only the first-capital crop limitation.
+- **CS06, small marks:** image06_6 was actually viewed. Separate upper and lower levels are retained in the017 corrections and020 X/G notation. A detached prime is present on020. The lower X index stays uncertain, and the final017 U accent is not erased to obtain an expected regular-open formula.
+- **CS07, individual letters:** the entry and image07_10 were actually read/viewed for020. The independent-second-bowl test was useful for explaining why the marginal oldA can be read but the different overwritten map-domainA/B cannot. The example is not an external alphabet key for the whole notebook.
+- **CS08 andCS18, compressed words and endings:** images08_9 and18_4 were actually viewed in this run. They supported countable endings rather than grammatical completion. The literal017 ouvert and020 croissant lack the extra ending required by normal agreement and remain literal. Several abbreviated or damaged nouns, adjective endings and canceled words remain open;017 retrouvant and the canceled à nouveau are explicitly inferred.
+- **CS13, a mathematically anomalous sign:** image13_1 was actually viewed in this run. It helped keep the visible017 accent and the newly uncertain second operator argument separate from the intended regular-open formulas. On020 the actual repeated familles words stay in place despite the reader's proposed correction.
+- **CS16, script capitals:** image16_3 was actually viewed. It reinforced the need for local distinguishing evidence. Repetition and mathematical role do not identify the P/F printing alphabets or settle the inherited looped-family Phi/L caution.
+- **CS19, actual word groups:** the entry and image19_3 were actually read/viewed for020. Both familles groups have their own long f-led skeletons and paired l strokes; the extra words are live source writing, not an imagined transcription layer.
+- **CS20, dots and abbreviation stops:** image20_4 was actually viewed. The detached stop after017 fam. supports the abbreviation. Each020 str.tes has its own internal point and crossed following stem. The thick punctuation after subdivision remains comma/semicolon uncertain because its upper swelling is not reliably separable from the descending curve.
+- **CS22, slanted margin notes:** image22_2 was actually viewed in this run; actual source crops were rotated without shrinking. This exposed017 ou/fam. and the distinct marginal oldA on020. Rotation did not settle the other overlaid capital by analogy.
+
+These guide images are comparisons, not substitutes for the exact manifest-verified sources. Earlier guide openings from the frozen002003 work are not counted as extra page readings here. No new entry03 image credit is claimed: existing insertion scope was carried from the baseline and checked against the visible curved source line; the020 adjective decision concerns its ending.
+
+# # What helped and what remains limited
+
+The source-only observations were persisted before the candidate text. That made it possible to distinguish physical presence from later semantic preference. Overlapping native windows supplied complete current-page coverage; tight enlarged views then supported individual decisions. Wider context was decisive in showing that the quantifier-like shape near020's closing bracket belongs to application-word descenders crossed by the bracket, so no additional symbol was inserted.
+
+The main limits are merged correction boundaries, compressed word endings, gray source defects on017, clipped source edges, and the lack of an externally identified alphabet key. A better source exposure or a genuinely identified same-notebook comparator could help some open loci; repetition of the same ambiguous glyph alone would not.
+
+The historical aggregate crop counts26 and21 have no surviving one-to-one location map. The present complete current-text reviews supply real coverage but do not manufacture those historical identities. Both PAGES bases are full, so there is no FULL_READ credit.
+
+# # Recovery chronology
+
+The020 source-only crop views were logged before current text/TODO exposure; later target views were logged before the outage. The initial commit command failed before starting. On restoration, all113 source/target crop hashes across017/020 matched their saved manifests, and020 still equaled its baseline. No recovery image views were claimed. After the checkpoint32 capture-release, the pending020 edit/table commit was performed, followed by an actual saved-text French/English reread and exact replay validation. The017 decisions and pages were not reread or redone; only the required flag classification enum was normalized while preserving its prior qualification in the reason.
+
+The bounded020 peer had been told the prior old-Phi label. No blind-reading claim is made; the peer supplied only a contour limitation and no alphabet identification.
+
+## Integrated reader feedback: resume1565_021023
+
+# Reading feedback —156-5/021 and 023
+
+Actor: GPT-6 Astra Pro; effort not exposed; run CLEAN_BOOK_V_CONTINUE_CP28_20261207.
+
+READING_KNOWLEDGE.md and the cheat-sheet index were read earlier in this same continuation before this shard's manuscript candidate exposure. Both pages were then approached from their manifest-verified sources, with native coverage and written physical observations before the current paired text/TODO lists. Manifest checks, crop creation and exact journal replay were never treated as image inspection.
+
+## Guide pictures actually used
+
+| Guide | Actual displayed pictures | Effect on these pages |
+|---|---|---|
+|01 Dash or arrow|01_3 redisplayed during 021|Examined the endpoint and tail separately. Read the tiny live heads on the support arrow and F-to-G map, but left the old mapsto tail unresolved where it merges with live writing. The guide's inferred example was not used to turn semantic necessity into a read glyph.|
+|05 Struck writing|05_7 redisplayed during 023; previously viewed in continuation|Separated ink densities and cancellation paths. Many023 old words and superscripts could not be separated, so checked-unread markup names the tested candidates and physical obstruction. The canceled old circle after the final B-prime was read only where a closed loop survived beneath a distinct canceling stroke.|
+|06 Small marks|06_6 newly displayed during 023;06_9 actually displayed earlier in continuation|Checked existence of raised marks before identifying them. Retained023's extra raised mark on the containment and unresolved021 suffix after the minimality B. A guide's clear star does not supply a star beneath an unrelated zigzag.|
+|15 Overwritten letters|15_1 redisplayed during 021|Retained visible old A/B/Phi letters under the live corrections while describing the same-position overlap. Where old letters could be only reinforced legs or cancellation gaps, no old glyph was manufactured. Deleted notation is the archive convention, not a claim that the old letter stands separately before the new one.|
+|18 Word endings|18_3 newly displayed during 021|Used the terminal turn, not agreement or expected mathematical vocabulary. Retained021 une and minimal; read023 minimal, singular raffinement, and the descending ending of telles. English uncertainty is updated with the corresponding source decision.|
+|22 Slanted marginal notes|22_1 redisplayed during 021|Rotated both 021 notes and the 023 margin, then made complete follow-ups where an initial frame cut the target. Rotation did not resolve the 023 word entangled with the main Definition heading; it remains open.|
+
+Relevant earlier actually displayed guide images08_8 and others remain cited only where their lettering observations were applied. No claim is made that every cited guide image was newly displayed for each reading ID.
+
+## Useful local distinctions
+
+- 021's literal A-intersection-F and D-prime cannot be repaired from the expected object types. Both are retained, with likely intended symbols confined to flags.
+- 021's dense lower comparison contains a descending stroke that could be old membership residue. The proposed strictness is left open, including in the newly marked union index. A mathematically necessary inclusive bound cannot erase ambiguous ink.
+- 023's conditional monotonicity reasoning suggests containment, while the final source has a short membership arm. The source stays in-B.
+- 023's no-proper-extension sentence describes maximality under the named subfigure order. Its tall-ending minimal word stays literal. The distinction between maximal and greatest is preserved in the mathematical audit.
+- The questioned023 phi-like sign was compared with the same page's map phi. Its slanted stem does not by itself establish a transcription error, so no empty-set-glyph normalization was made.
+
+## Recovery boundary
+
+The executor outage interrupted a display before margin_ssi was emitted. Six existing023 crops therefore had no view credit until they were actually displayed after recovery and checkpoint32 release. Read-only hash/replay checks proved file continuity only. VIEW_OBSERVATIONS.md distinguishes the 24 successful pre-outage targeted displays, the six interrupted/pending displays, and later complete follow-ups.
+
+## Integrated reader feedback: agent081043050_28
+
+Separate feedback supplement: out/continuation_cp28/earlier81_recovery/FEEDBACK_agent081043050_28.md; SHA256 5c192281f8c3973512e61bc27f36442f28869e07ecb148031de259d8a3731849.
+
+## Recovered completed subset agent081043050_28
+
+VALIDATION_81_043.json and VALIDATION_81_044.json verify 39 decisions (35 original and 4 EXTRA), 21 paired edits, 27 physical remainders and two PAGE_REVIEW records. The saved actual final paired reread is dated 01:46:55 UTC. Pages046/047/050 remain unfinished in this historical shard and are now assigned to resume81_046050. Their partial records grant no completion credit.
+
+Retain the explicit source-layer qualifications for petits and the single physical prime. The043 countermodel and maximal-run argument, and044 convex-realization, lexical and relative-separation tests remain bounded by their saved hypotheses. No arbitrary placement theorem, settled lexical choice or unconditional source error is added.
+
+The schema map preserves every original classification phrase in the normalized why field, together with the original certainty and qualifications. No new guide picture consultation is claimed. Original source and evidence identities were verified during recovery; reader records certify actual views.
+
+## Integrated reader feedback: root081029042_27
+
+Separate feedback supplement: out/continuation_cp28/earlier81_recovery/FEEDBACK_root081029042_27.md; SHA256 5db6a41135926dc09336836b93315eeb078decc83c01e6dad1696e7b092a13da.
+
+## Recovered completed subset root081029042_27
+
+APPLIED_029.json verifies 19 original decisions, 10 paired edits, 10 physical remainders and one PAGE_REVIEW. The full prospective paired reread is byte-bound to the installed final files by PROSPECTIVE_PAIRED_REVIEW_029.json and APPLIED_029.json; this handoff does not invent a post-installation reread. Pages033/035/040/042 remain unfinished in this historical shard and are now separately assigned.
+
+Retain the accent, set relation, plural cancellation and prime-count uncertainties. Mathematical intent remains separate from the literal ink. The saved five-piece certificate and argument are subject to their stated properness and distinctness gates; no new mathematical or image-view claim is introduced.
+
+The schema map preserves every original classification phrase in the normalized why field, together with the original certainty and qualifications. No new guide picture consultation is claimed. Original source and evidence identities were verified during recovery; reader records certify actual views.
+
+## Integrated reader feedback: resume1565_024025
+
+# Guide feedback
+
+Actual024 guide image views:02_4;05_7,05_8;08_5;17_1;18_1,18_3;22_2;06_6,06_9. Entry texts02,05,08,17,18,22 and06 were read or revisited; earlier run knowledge was retained without invented new guide views.
+
+22 made the diagonal notes readable enough to distinguish plus and the initial d-apostrophe.08/18 restrained completion of flattened marginal words and kept many alternatives open.05/17 helped separate long cancellation strokes, vertical margin marks and body text from the marginal formula; no extra operator or in- was inserted from those overlaps.02 confirmed nested braces in the point example.06 required leaving the H ticks and G roof unresolved instead of deciding them from mathematical expectation.
+
+A notebook-specific human-confirmed key for the corrected F/H forms and a higher-resolution image of the overlapping upper and lower margins would help most. The model-only looped-L/Phi warning is not an alphabet key and did not justify any substitution here.
+
+Scan025 additionally used01 arrows,07 map labels,02 hook forms and21 accents, with actual images01_6,02_8,07_1,21_4,21_6. The nearly flat p/q shafts were labelled sense inferences, not certain arrowhead readings.21 kept the written acute in raméne and prevented adding an accent to the flattened singulier-like ending.08/18 separated its clear g/l skeleton from the unresolved suffix. The independent blinded word crop review corroborated the stem but did not resolve the ending; a higher-resolution image of that short terminal run would help. The glossary search supplied no singular-map entry and no terminological definition was fabricated.
+
+## Integrated reader feedback: resume81_033035
+
+# Guide feedback:81/033 and035
+
+The guide index and relevant entry texts were read before decisions. Some entry texts had already been read during this actor's earlier156-5 work; they were not treated as new human confirmations. For this shard, all thirteen image files in GUIDES_VIEWED.json were actually displayed. Exact image hashes and chronology are preserved there.
+
+| Actual images | Application and effect |
+|---|---|
+|03_1,03_8|The clause above033's distinctness definition remains an insertion, and its leader is not mistaken for cancellation or a numerical index. The035 lower equation remains explicitly inserted under the corresponding member. These comparisons mainly confirmed existing placement.|
+|05_7_cmp1 and15_3|Crossing and underlying strokes must be distinguished. Older Sigma/index/relation layers that cannot be isolated remain checked-unread; readable current letters remain. The markup for an older layer is an apparatus representation of coincident writing, not proof that a separate word stood before it or that a precise stroke chronology is known.|
+|06_4|Detached dots, indices and epsilon feet were compared separately. On033, neither an attached foot nor a small nub proved an independently canceled index. On035, the active1 in the inserted equation was separable from its unread undertrace.|
+|06_6|The033 closure bars extend over the complete circle-epsilon groups. Existing full bar scope was confirmed, without extending bars by mathematical expectation.|
+|09_2|The relation after033omega has a connected spine, unlike a clean pair of disconnected equal strokes. The guide did not license calling it the barred-m word sign; the relation remains open.|
+|13_1|The bare negative superscripts on033 and the literal index3 on035 remain as written. Mathematical corrections are separate flags and proofs. This comparison directly prevented silent emendation.|
+|08_5|Flattened low letters can merge, but missing tall or descending strokes must not be supplied. The035 words donc and Soient are explicitly inferred where the reduced endings are not independently certain.|
+|12_1|A small raised mark need not be the mathematically expected symbol. The T-like positive sign is a declared inference from source-local repeated notation; the unrelated faint mark above the product remains checked-unread.|
+|16_4|A source-local plain/script comparison is needed before choosing a mathematical font. The035 codomain P is visibly script-like, but exact calligraphic font classification is declared inferred; no blanket font harmonization was performed.|
+|18_4|The final descending stroke supports plural fermés on035. It was not dropped merely because a shorter word would make sense.|
+|21_4|No grave accent appears in the035 hypothesis word. The literal hypothese replaces the doubtful accented spelling; usual French spelling is recorded in its reason, not supplied to the ink.|
+
+Most useful were the distinction between an overlapping body and an independent deleted sign, and the requirement to check each small attachment in its own local geometry. They reduced unsupported precision without erasing the source residue.
+
+The short-word and script-font cases still require declared inference: a guide from another notebook does not determine a particular letter of cote81. A future cote81 comparator set with independently confirmed pi case, numeral2/3 variants, and script P would improve those distinctions. No model-only hypothesis in this shard is promoted to human-confirmed handwriting knowledge.
+
+## Recovery and comparison limits
+
+The prior033 source-first record was read before new033 views, so this actor's033 reading is not fresh blind work. The old and current033 pairs match byte-exact. The later private B/C/D records include two failed tag5 locators; only the correct D crop was used for that mark. Likewise, two035 first foci clipped portions of their targets and were replaced by actually displayed corrected crops. Creation, copying, recovery and aliasing never count as viewing.
+
+The034 context check changed the mathematical assessment substantially: the opening035 complementarity is valid inside the preceding empty-equator contradiction argument. Without that context, a correct general warning about overlapping closed covers would have produced a false local diagnosis.
+
+## Integrated reader feedback: resume81_046050
+
+# Reading-guide feedback
+
+046: actually viewed17_1,22_2,16_4,06_7,05_7_cmp1,08_2,15_3.17 and05 prevented treating an enclosing boundary as an independently proved whole-block deletion;22 motivated repeated rotation until the margin was close to level and a tight literal Sigma check;16 supported distinguishing a plain angular P from assumed decoration;06 separated the low point from centered multiplication;08 prevented completion of flattened endings and supported qfd without an invented c;15 kept sigma overwrite chronology uncertain. A local81 comparison of the plain/decorated P and an independent physical interpretation of the large enclosure would improve the unresolved judgments.
+
+047: new actual guide displays09_4 and18_1, with earlier actual05/06/08/15/22 pictures retained as context.09 checks the short meme form without changing its existing transcription.18 did not settle heading/known endings because local non has a similar final hook; the page's own comparator prevented a false plural decision.05/15 protect overwritten old word layers.22 made faux directly readable. The independent index view helped separate observed geometry from mathematical sufficiency.
+
+050: actual new guide06_4 and read-only hold displays02_5/02_8 were added to earlier actual05/06/08/15/18/22 context.06 supports separate prime/index/dot accounting; the knowledge pi/Pi rule avoids spurious case certainty.02 separates the savoir parenthesis from its small initial and keeps the routing curve out of the family glyph.15 distinguishes overwritten names from adjacent names;05 prevents treating retracing as a certified extra deleted s.22 and bounded independent source-only views helped localize the faint note but did not make its word legible. The intensity-only helpers improved visibility without supplying missing letters; an original higher-quality/color capture of that same marginal graphite would be the most useful additional source.
+
+## Integrated reader feedback: root_resume81_040042
+
+# Root040/042 review feedback
+
+Both pages were already basefull; only PAGE_REVIEW is added. Every original TODO in scope is accounted for, with bounded physical observations before candidate exposure where the preserved chronology says so. Truncated, clipped and mislocalized attempts are not silently credited as complete deciding views.
+
+040 retains the clear source minus/order signs and the unusual On pas peut avoir. The final operand is a checked-unread lone oblique, not a mathematically supplied y. Actual039context supplies explicit comparability/reversal axioms; a six-element countermodel checks the principal-chain claim under those axioms. The order-reversal step itself is valid but yields no contradiction. Overlapping y/z and verb layers remain open. MATH_040.md and COUNTERMODEL_040.json give the scope.
+
+042 preserves the actual containing-segment insertion and proper-union condition, so neither qualified assertion receives a false error flag. Reversal, complements, endpoint distinctness and the parameterization are proved under an explicit cyclic-permutation interpretation. The lower prime is physically secure. Its induced-cycle counterexample is conditional on an unverified meaning of S-prime-segment; the intended ambient-segment proof is separate. The broad endpoint u/w and first s/E remain physically open. The correspondent1-1, faint distinctes, P-under-S chronology and proper-inclusion relation are explicitly inferred, not called clearly read.
+
+Actualguide01_5 showed why the three sequence lists need literal strokes instead of normalized ellipses; two tiny marks stay uncertain. Guide15_3 supplies the overlap convention,19_2 word grouping,18_3 ending caution,13_1 literal ink versus expectation,01_3 inference labeling, and22_1/22_2 rotated-note inspection. All actual guide and same-hand comparison views are named in the view receipts. The first isolatedS-bound observation was corrected when the complete Card-like prefix was inspected; no spurious S-versusN flag was issued. An early provisional ici was corrected to the unresolved two-letter i.e punctuation cluster.
+
+All22paired edits replay exactly forward and backward from raw baselines. The final46FR/46EN040and38FR/38EN042rereads actually occurred and are separately recorded. Root integration adds no extra source, proof or FULL_READ credit. Historical drafts and pending installation receipts remain as dated stages, superseded by the final handoff.
+
+## Integrated reader feedback: resume81_051054
+
+Separate feedback supplement: out/continuation_cp28/integrations/resume81_051054/FEEDBACK_WITH_GUIDE_CLARIFICATION.md; SHA256 0e9d0e67a2893360731347fbc8cd75cb176c1a704b6403d7736073668d2a6b81.
+
+# Guide feedback
+
+For resumed051, entry texts06,08,15,16 were read and their pictures06_9,08_8,15_3,16_3 actually displayed.06 separated intrinsic Sigma caps from imagined overbars and made the terminal indices explicit.15 prevented treating an earlier overwritten glyph as a separate freestanding token; the old glyph under retraced S2 remains checked illegible.16 helped compare the centered T stem with nearby capitals.08 supported the q-descender correction and limited completion of compressed adjective and abbreviation endings.
+
+Earlier source and peer observations were preserved as inherited observations, then checked on actual source frames. The original sixty crop files match their original saved hashes; that hash check adds no view credit. The new isolated delimiter crop showed a real gap missed by an uninstalled earlier removal proposal, corroborated by a blind bounded peer view. Its identity remains open despite the physical separation. Higher-resolution imagery of the overwritten lower S2 and compressed adjective endings would help.
+
+## Scan052
+Actual guides22_1 and02_8 helped rotate and separate the marginal note and continuous insertion leader.05_7 kept overprinted/canceled layers separate;21_4 prevented supplying the absent circumflex in extremes. Previously actually viewed06_9,15_3,16_3,08_8 remained relevant and were not recounted as new guide views. Tight native formula crops settled live cap and the distinction between plain and explicitly strict containment. Multiple margin tiles were required because main-line writing crosses the slanted note; the negation remains open. Initial blind hypotheses about two fluent words were discarded only after tighter source comparison, not silently installed.
+
+## Scan053
+The already inspected small-mark and word-skeleton guide images were reused as guidance, not new guide-view credit. Tightening the first low suffix and comparing the separately inspected final union index resolved max rather than ma. The short element-word remains open because one flattened stroke can encode several low letters. A direct two-point example qualifies the scope of the nonuniqueness sentence without editing its French; a three-point example confirms nonuniqueness in general under explicit assumptions.
+
+## Scan054
+
+Actually inspected diagram guides01_1 and12_1 separated outer boundaries, arrows and physically cropped geometry from an idealized reconstruction. Actual small-mark, word-skeleton and overwritten-layer guides from the earlier pages remained relevant without new view credit. Tight sign crops showed why a downward hook joining the next letter cannot alone certify a plus. Separate local word comparators supported live bifides and monorive while leaving the crossed layers open. A tall initial b eliminated the incompatible monorives candidate in the inserted adjective, but its interior remains compressed. The final source-specific drawing code was reviewed against observed arrow counts, retracing and the physical lower crop; no aesthetic redrawing was made.
+
+
+## Reader clarification received after freeze
+
+Guide01 is specifically dash/arrow evidence and guide12 is star/tick evidence. Their roles in054 were checking arrowheads and the raised star. The earlier broad phrase diagram guides does not mean they certified outer-boundary retracing or crop geometry; those findings came from direct source inspection. This clarification changes no decision, proof or viewing count. Frozen original feedback remains unchanged.
+
+## Integrated reader feedback: resume1565_026028
+
+# Reading feedback — active026028 shard
+
+Fresh actual026comparisons: CS22 image22_2 prompted overlapping rotated margin crops and prevented reading the small script relations from a tilted overview. CS16 image16_4 distinguished fancy capitals from plain/blackboard forms but did not justify identifying an exact manuscript font; R's mathcal spelling is inferred, P remains Fraktur/script open. CS08 image08_5 and CS18 image18_4 prevented expansion of a flattened abbreviation and kept ouvert/ouverte open. CS05 image05_7_cmp1 and CS15 image15_3 prevented deriving whole old letters from crossing strokes; four old layers remain checked-unread. CS06 image06_4 and CS02 image02_8 helped distinguish the attached p-loop from a nonexistent composition circle and preserved the uncertain terminal K-like mark. CS13 image13_1 enforced retention of the three source literals whose proposed mathematical repairs are conditional.
+
+The full note needed a corrected donc3locator after donc2cut its first part. The widened inverse2crop supplied the omitted ending of the first inverse focus. Exact source-only notes precede all current/TODOcandidate bodies. Root's independent026peer supported bounded uncertainty but supplied no new alphabet or whole-page credit.
+
+For028, the same source-first process has reached complete current exposure; final entry-specific decisions and feedback are pending. A source-local alphabet comparator would be more decisive than distant notebook examples for its overwritten S/T,A/B and boxed-index changes.
+
+## Completed028 decisions
+
+The actual source-local Considérons comparator helped isolate the canceled beginning without deciding its final s. Fresh guide01_3 supported keeping the ambiguous upper arrowhead open; no bijectivity was inferred. Guide07_10 reinforced accounting for all components rather than treating a composite outline as a single simple letter. Guide18_1, viewed read-only at05:09:12UTC during the checkpoint hold, supplied a clear final-s comparator;028induites remains inferred because its own terminal strokes merge with cancellation.
+
+The same actually viewed05/06/13/15/16images from this shard were used beside028crops. Root's independent source-only peer established that both S/T and A/B outlines are present but could not establish order. The final transcription therefore retains both directions. The individual A/B component rows certify alphabets within those alternatives, not chronology. The current RHS A is narrowed while its index and older rounded layer remain separate uncertainties.
+
+Most useful practices were overlapping native coverage before candidate exposure, a source-local comparator for the abbreviated word, and exact final paired reread. The rereads caught two introduced TeX token joins after removing uncertainty wrappers (varphip and midG); both were repaired within their existing source decisions, and the affected French/English pairs were actually redisplayed before exact replay verification. No extra manuscript reading credit was assigned to these markup repairs.
+
+A better independent alphabet key from this same notebook could help residual correction layers, but the absence of one does not suspend or invalidate their completed open/checked-unread decisions. The model-only looped-L/Phi warning remains a caution, not a blanket substitution rule.
+
+## Integrated reader feedback: resume1565_033034
+
+# Reading feedback
+
+## 033
+
+Actual guide pictures in this scope:05_7_cmp1,06_9,12_1,15_3,04_9,08_2,18_4. Their actual display times and source-file hashes are recorded separately.
+
+05 distinguishes a recoverable old letter from the crossing layer; it supports checked-indecipherable outcomes where the cluster cannot be separated.06 keeps prime, circle, letter serif and following decoration distinct, and prevents adding an invisible right-edge continuation.12 explicitly distinguishes a read star from an inferred label; here the newly assigned I-label does not justify choosing star over k.15 prevents the old body under A from being treated as an adjacent source capital and rejects a fictitious second deleted object nested inside each q/phi alternative.
+
+04 directs attention to the short lower stroke under bien: it is below the letter body, so the word is emphasized, with the typeset underline only an approximation of its central span.08 and18 prevent expanding the abbreviated str.t-ouvert to a fully written feminine phrase. The local On a comparator is more useful than cross-notebook guide forms for the two canceled On a starts.
+
+The independent margin check was valuable because my first shorthand was not established by every compressed letter. It supported retaining the current phrase without erasing the earlier divergent observation. A better original capture of the clipped upper-right edge would be useful; reprocessing cannot recover ink outside the source image.
+
+
+## 034 actual guide use and limits
+
+Actual guide pictures01_4,09_4,22_2 were displayed05:13:54UTC, and01_6,02_8,17_1 at05:14:04UTC.01_4 is typed and was used only to understand tail-bar structure, never as a handwriting comparator. The handwritten01_6 and actual same-page upper link helped classify the lower inclusion, but its direction remains explicitly inferred because the left head is fused.09_4 supported reading the margin's two-stroke sign as the writer's meme shorthand; it did not decide the later pas/pour.22_2 supported rotation and overlapping margin crops, while the independent short-word disagreement showed why clipping must be retained as a limitation.
+
+02_8 and17_1 were useful for distinguishing the continuous lemma insertion route from an independent deletion. That structural correction is firmer than the inserted wording; the bounded peer's qui demeure and my qu'on donnera remain alternatives. Previously actually viewed033 guide pictures05_7_cmp1,06_9,12_1,15_3 remained relevant for canceled text, tiny marks, fork labels and overwrites. Their reused credit is explicitly attributed to those earlier displays rather than claimed as new034 guide views.
+
+The most useful improvements were full-glyph followups for clipped p/article/support fragments and paired source/current rereading. A sharper original image could help the compressed margin connective, high target indices and old overwritten arguments. The mathematical complement and fiber-map expectations were deliberately separated from ink readings. Hash equality and alias validation supply provenance only, never visual credit.

@@ -1,6 +1,106 @@
-# Continuation at scheduled checkpoint20
+# CLEAN_BOOK_V — continued work at checkpoint35
 
-Current status is work in progress. See checkpoint_reports/progress_20.json, the actual supplied_checker_20.txt, CLEAN_BOOK_V_checkpoint_20_out.md, and checkpoint_reports/DELTA_FROM_19_FOR_20.json. Those current records supersede historical counts below. The four final editions and remaining TODO/full-read work are not complete. Source images restored: all1285 match the original manifest. Telegram002 is incorporated; see OD-015.
+Current session: CLEAN_BOOK_V_CONTINUE_CP28_20261207. This is unfinished work. Exact capture counts, original-TODO coverage, retained doubt statuses and the actual finish-checker failure are in checkpoint_reports/progress_35.json and supplied_checker_35.txt. The current-session delta is CURRENT_SESSION_DELTA_35.json; full outgoing findings are CLEAN_BOOK_V_checkpoint_35_out.md.
+
+Restore inputs using their original manifests, then restore this complete out/ tree without overwriting corrected pages. All1285 source scans were authenticated; sources themselves are excluded. continuation_cp28 documents attachment recovery, case-distinct-file repair, all50 omitted-artifact recoveries and verified canonical checkpoint29 adoption. The current lineage is verified29 plus this session's disjoint156-5 work and the source-verified later81work recovered from the surviving earlier branch. Its eight completed pages have been integrated; its partial later source stages were retained for the continuing readers. Source-specific actual view records remain distinct from recovery, replay and file-hash checks.
+
+The checkpoint carries every eligible current deliverable and work record, including incomplete reader stages. Frozen completed source shards and current global tables both remain; merged shards are indexed in MERGE_LOG. Per-reading events reference actual checks and grant no new view from indexing. First-only credit remains separate from reviews of already-full pages. Four final editions and substantial reading work remain outstanding. Continue on the45-minute cadence in continuation/run_state.json; do not treat this checkpoint as completion.
+
+Earlier README sections are retained chronologically.
+
+# CLEAN_BOOK_V — continued work at checkpoint34
+
+Current session: CLEAN_BOOK_V_CONTINUE_CP28_20261207. This is unfinished work. Exact capture counts, original-TODO coverage, retained doubt statuses and the actual finish-checker failure are in checkpoint_reports/progress_34.json and supplied_checker_34.txt. The current-session delta is CURRENT_SESSION_DELTA_34.json; full outgoing findings are CLEAN_BOOK_V_checkpoint_34_out.md.
+
+Restore inputs using their original manifests, then restore this complete out/ tree without overwriting corrected pages. All1285 source scans were authenticated; sources themselves are excluded. continuation_cp28 documents attachment recovery, case-distinct-file repair, all50 omitted-artifact recoveries and verified canonical checkpoint29 adoption. The current lineage is verified29 plus this session's disjoint156-5 work and the source-verified later81work recovered from the surviving earlier branch. Its eight completed pages have been integrated; its partial later source stages were retained for the continuing readers. Source-specific actual view records remain distinct from recovery, replay and file-hash checks.
+
+The checkpoint carries every eligible current deliverable and work record, including incomplete reader stages. Frozen completed source shards and current global tables both remain; merged shards are indexed in MERGE_LOG. Per-reading events reference actual checks and grant no new view from indexing. First-only credit remains separate from reviews of already-full pages. Four final editions and substantial reading work remain outstanding. Continue on the45-minute cadence in continuation/run_state.json; do not treat this checkpoint as completion.
+
+Earlier README sections are retained chronologically.
+
+# CLEAN_BOOK_V — continued work at checkpoint33
+
+Current session: CLEAN_BOOK_V_CONTINUE_CP28_20261207. This is unfinished work. Exact capture counts, original-TODO coverage, retained doubt statuses and the actual finish-checker failure are in checkpoint_reports/progress_33.json and supplied_checker_33.txt. The current-session delta is CURRENT_SESSION_DELTA_33.json; full outgoing findings are CLEAN_BOOK_V_checkpoint_33_out.md.
+
+Restore inputs using their original manifests, then restore this complete out/ tree without overwriting corrected pages. All1285 source scans were authenticated; sources themselves are excluded. continuation_cp28 documents attachment recovery, case-distinct-file repair, all50 omitted-artifact recoveries and verified canonical checkpoint29 adoption. The current lineage is verified29 plus this session's disjoint156-5 work and the source-verified later81work recovered from the surviving earlier branch. Its eight completed pages have been integrated; its partial later source stages were retained for the continuing readers. Source-specific actual view records remain distinct from recovery, replay and file-hash checks.
+
+The checkpoint carries every eligible current deliverable and work record, including incomplete reader stages. Frozen completed source shards and current global tables both remain; merged shards are indexed in MERGE_LOG. Per-reading events reference actual checks and grant no new view from indexing. First-only credit remains separate from reviews of already-full pages. Four final editions and substantial reading work remain outstanding. Continue on the45-minute cadence in continuation/run_state.json; do not treat this checkpoint as completion.
+
+Earlier README sections are retained chronologically.
+
+# CLEAN_BOOK_V — continued work at checkpoint32
+
+Current session: CLEAN_BOOK_V_CONTINUE_CP28_20261207. This is unfinished work. Exact capture counts, original-TODO coverage, retained doubt statuses and the actual finish-checker failure are in checkpoint_reports/progress_32.json and supplied_checker_32.txt. The current-session delta is CURRENT_SESSION_DELTA_32.json; full outgoing findings are CLEAN_BOOK_V_checkpoint_32_out.md.
+
+Restore inputs using their original manifests, then restore this complete out/ tree without overwriting corrected pages. All1285 source scans were authenticated; sources themselves are excluded. continuation_cp28 documents attachment recovery, case-distinct-file repair, all50 omitted-artifact recoveries and verified canonical checkpoint29 adoption. The current lineage is verified29 plus this session's disjoint156-5 work; another earlier concurrent branch's later81 work is not implied by the new checkpoint number. It must be reconciled before completion. Source-specific actual view records remain distinct from recovery, replay and file-hash checks.
+
+The checkpoint carries every eligible current deliverable and work record, including incomplete reader stages. Frozen completed source shards and current global tables both remain; merged shards are indexed in MERGE_LOG. Per-reading events reference actual checks and grant no new view from indexing. First-only credit remains separate from reviews of already-full pages. Four final editions and substantial reading work remain outstanding. Continue on the45-minute cadence in continuation/run_state.json; do not treat this checkpoint as completion.
+
+Earlier README sections are retained chronologically.
+
+# CLEAN_BOOK_V — continued work at checkpoint31
+
+Current session: CLEAN_BOOK_V_CONTINUE_CP28_20261207. This is unfinished work. Exact capture counts, original-TODO coverage, retained doubt statuses and the actual finish-checker failure are in checkpoint_reports/progress_31.json and supplied_checker_31.txt. The current-session delta is CURRENT_SESSION_DELTA_31.json; full outgoing findings are CLEAN_BOOK_V_checkpoint_31_out.md.
+
+Restore inputs using their original manifests, then restore this complete out/ tree without overwriting corrected pages. All1285 source scans were authenticated; sources themselves are excluded. continuation_cp28 documents attachment recovery, case-distinct-file repair, all50 omitted-artifact recoveries and verified canonical checkpoint29 adoption. The current lineage is verified29 plus this session's disjoint156-5 work; another earlier concurrent branch's later81 work is not implied by the new checkpoint number. It must be reconciled before completion. Source-specific actual view records remain distinct from recovery, replay and file-hash checks.
+
+The checkpoint carries every eligible current deliverable and work record, including incomplete reader stages. Frozen completed source shards and current global tables both remain; merged shards are indexed in MERGE_LOG. Per-reading events reference actual checks and grant no new view from indexing. First-only credit remains separate from reviews of already-full pages. Four final editions and substantial reading work remain outstanding. Continue on the45-minute cadence in continuation/run_state.json; do not treat this checkpoint as completion.
+
+Earlier README sections are retained chronologically.
+
+# CLEAN_BOOK_V — continuation checkpoint29
+
+Scheduled complete-work checkpoint, still in progress. Actual capture counts: checkpoint_reports/progress_29.json; exact delta and new row tables: checkpoint_reports/DELTA_FROM_28_FOR_29.json and NEW_*_29.tsv; actual checker: checkpoint_reports/supplied_checker_29.txt; detailed account: CLEAN_BOOK_V_checkpoint_29_out.md. Verified checkpoint28 records supply the exact historical baseline. Real production transfer receipts are recorded after capture. Four final editions remain outstanding.
+
+Earlier README sections are retained chronologically.
+
+# CLEAN_BOOK_V — continuation checkpoint28
+
+Scheduled complete-work checkpoint, still in progress. Actual capture counts: checkpoint_reports/progress_28.json; exact delta and new row tables: checkpoint_reports/DELTA_FROM_27_FOR_28.json and NEW_*_28.tsv; actual checker: checkpoint_reports/supplied_checker_28.txt; detailed account: CLEAN_BOOK_V_checkpoint_28_out.md. Verified checkpoint27 records supply the exact historical baseline. Real production transfer receipts are recorded after capture. Four final editions remain outstanding.
+
+Earlier README sections are retained chronologically.
+
+# CLEAN_BOOK_V — continuation checkpoint27
+
+Scheduled complete-work checkpoint, still in progress. Actual capture counts: checkpoint_reports/progress_27.json; exact delta and new row tables: checkpoint_reports/DELTA_FROM_26_FOR_27.json and NEW_*_27.tsv; actual checker: checkpoint_reports/supplied_checker_27.txt; detailed account: CLEAN_BOOK_V_checkpoint_27_out.md. Verified checkpoint26 records supply the exact historical baseline. Real production transfer receipts are recorded after capture. Four final editions remain outstanding.
+
+Earlier README sections are retained chronologically.
+
+# CLEAN_BOOK_V — continuation checkpoint26
+
+Scheduled complete-work checkpoint, still in progress. Actual capture counts: checkpoint_reports/progress_26.json; exact delta and new row tables: checkpoint_reports/DELTA_FROM_25_FOR_26.json and NEW_*_26.tsv; actual checker: checkpoint_reports/supplied_checker_26.txt; detailed account: CLEAN_BOOK_V_checkpoint_26_out.md. Verified checkpoint25 records supply the exact historical baseline. Real production transfer receipts are recorded after capture. Four final editions remain outstanding.
+
+Earlier README sections are retained chronologically.
+
+# CLEAN_BOOK_V — continuation checkpoint25
+
+Scheduled complete-work checkpoint, still in progress. Actual capture counts: checkpoint_reports/progress_25.json; exact delta and new row tables: checkpoint_reports/DELTA_FROM_24_FOR_25.json and NEW_*_25.tsv; actual checker: checkpoint_reports/supplied_checker_25.txt; detailed account: CLEAN_BOOK_V_checkpoint_25_out.md. All three previously frozen batches are now integrated. Reviewed bounded checkpoint streaming is distinct from actual durable verification, whose receipts are recorded after capture. Four final editions remain outstanding.
+
+Earlier README sections are retained chronologically.
+
+# CLEAN_BOOK_V — continuation checkpoint24
+
+Scheduled complete-work checkpoint, still in progress. Capture counts: checkpoint_reports/progress_24.json; exact delta: checkpoint_reports/DELTA_FROM_23_FOR_24.json; actual checker: checkpoint_reports/supplied_checker_24.txt; detailed account: CLEAN_BOOK_V_checkpoint_24_out.md. Frozen completed readers remain distinct from global integration. All source scans and earlier canonical checkpoint ZIPs are preserved. Four final editions remain outstanding.
+
+Earlier README sections are retained chronologically.
+
+# CLEAN_BOOK_V — continuation checkpoint23
+
+Scheduled complete-work checkpoint, still in progress. All210 Tier1 TODOs have decisions. New actual first-only reviews and exact paired corrections are documented in the outgoing account. Current capture counts: `checkpoint_reports/progress_23.json`; exact decision delta: `checkpoint_reports/DELTA_FROM_22_FOR_23.json`; actual supplied checker output: `checkpoint_reports/supplied_checker_23.txt`; detailed account: `CLEAN_BOOK_V_checkpoint_23_out.md`. Frozen completed reader shards are distinguished from globally integrated records. All1,285 exact-manifest source images and all earlier canonical checkpoint ZIPs remain available. The final four editions are outstanding.
+
+Earlier README sections below are preserved as chronological records.
+
+# CLEAN_BOOK_V — continuation checkpoint22
+
+Scheduled complete-work checkpoint, still in progress. All210 Tier1 TODOs have decisions. The integrated119/148–153 and nine-page156 source/proof reviews are preserved with exact paired English changes and explicit remaining doubts. Active Tier2 readers are also completing first-only pages. The four final editions remain outstanding.
+
+Current capture counts: `checkpoint_reports/progress_22.json`. Exact delta from21: `checkpoint_reports/DELTA_FROM_21_FOR_22.json`. Actual supplied checker output: `checkpoint_reports/supplied_checker_22.txt`. Outgoing account: `CLEAN_BOOK_V_checkpoint_22_out.md`. Explicit historical/current decision normalizations: `DECISION_SUPERSESSIONS.tsv` and OD016. The newest root proof qualification is `continuation20/ROOT_REVIEW_156_PROOFS21.md`.
+
+Earlier README sections below are preserved as chronological records.
+
+# Continuation at scheduled checkpoint21
+
+Current status is work in progress. See checkpoint_reports/progress_21.json, the actual supplied_checker_21.txt, CLEAN_BOOK_V_checkpoint_21_out.md, and checkpoint_reports/DELTA_FROM_20_FOR_21.json. Those current records supersede historical counts below. The four final editions and remaining TODO/full-read work are not complete. All1285 source images match the original manifest. Telegram002 is incorporated; no newer message was present at the checkpoint21 check. Read the119/149 IIc source-normalization reconciliation with the independent mathematics audit.
 
 # CLEAN_BOOK_V — work in progress
 

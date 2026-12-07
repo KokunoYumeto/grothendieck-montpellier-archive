@@ -1,0 +1,43 @@
+# CLEAN_BOOK_VI — checkpoint 40
+
+## Status
+
+Messages 001–006 remain incorporated. The complete folder listing at 06:40:26 UTC contained those six incoming messages and outgoing checkpoint 39. Main decisions are complete through VI-000400 of 27,365; VI-000401 is next. At freeze there are 665 EXTRA records, 293 French change rows, 8,940 English change rows, 1,122 reading flags, 179 REMAINING rows and 1,842 check events. FULL_READ remains 0 of 1,115. Neither completion validator is complete. Work continues after this scheduled save.
+
+Since checkpoint 39, fifteen main decisions and eight incidental records have been completed. Nine French changes have explicit paired English changes. Affected source pairs retain equal line counts. Existing books remain included; the later changes await final integration.
+
+## Applied readings
+
+The 386–400 decisions retain the literal wording and mathematical assessment separately. On 264, the ending after i no longer asserts est or soit: both languages record a checked diagonal stroke, separate point and upright. The ordinary slice condition and the punctured slice counterexample are distinguished. Retrograde composition order remains explicit. The positive three-step path into the two-simplex is assessed with its actual endpoint-preserving hypothesis; the unrestricted constant map has a smaller counterexample.
+
+Eight incidental paired edits preserve: four continuation points with an isolated raised arch; the two-bar or barred-m alternative for the abbreviation of même; separate uncertain low hooks below the plus and minus on Fl.tr.; the retraced greater-than-or-equal versus greater-than relation; two continuation marks between the s indices; the question mark with two points below it in the upper product; and the terminal lower stroke that permits prime, index one, or a following comma. None is promoted to a unique glyph by mathematical expectation. The deleted earlier occurrences and distinct lower formulas retain their own prior readings.
+
+The actual source changes are checked against exact prebatch hashes by reversing the intended replacements in memory. Tight quality-95 evidence JPEGs remain unchanged. Named quality-96 retained closeups use the unchanged cropper and the same authenticated native coordinates; no claim is made that newly encoded bytes were themselves displayed. Their observation records refer to actual retained broad displays and disclosed later physical accounts. The N09 wider redisplay and N10 original overlength failure remain explicit.
+
+## Mathematical review and attribution correction
+
+Root has completed the semantic review of the 401–415 mathematical packet, including its full path derivations and counterexamples, all 27 incidental records, all 76 exact paired source spans and all 15 TODO bindings. The balanced path construction supports the specified smooth, proper and Hot properties with explicit boundary lifts, filtered fixed-data arguments and endpoint contractions. Positive cofinal stages are distinguished from the zero-length diagonal. An arbitrary one-sided cofinal system need not satisfy the proposed lifting property. The total path factor is weakly equivalent to its source; the terminal map is a weak equivalence exactly when the original map is.
+
+Finite unpointed tests are neither faithful nor conservative, as shown by the finite-support permutation group and its non-surjective shift. Finite categories need not have finite-dimensional nerves or be compact in Hot; the finite one-object category with group C2 and the filtered finite models of real projective space give an explicit counterexample. These results do not decide uncertain handwritten index letters or exponents. The incidental source discrepancies remain pending native inspection.
+
+An attribution in checkpoint 39 is corrected here. Scan 382 line 19 explicitly contains the conservativity assertion in a margin, in both the current and retained French and English files. Their bytes match exactly. The original proof attribution to that margin was correct. The mathematical reader's later correction denying it, and the checkpoint 39 outgoing paragraph that repeated that denial, were incorrect on this point. ROOT_382_MARGIN_PROVENANCE_CORRECTION.json supersedes the false absence assertion. Every earlier sealed version and checkpoint remains unchanged. This source attribution check gives no new margin-image reading credit; the cause of the earlier error has not been established.
+
+## Rendering and review state
+
+The isolated TeX runtime is now present and its nine dependency archives match the retained ledger. The first focused preview failed because a named Lua configuration file was absent; the complete failure is retained. Using the exact existing configuration bytes under the required preview names, all four French/English full/reading documents compiled successfully. Sixteen pages were actually viewed. A subsequent four-page spacing trial was rejected after viewing because the French description overhung the left margin. The final grouped four-point arrangement compiled in four documents, and all four rendered pages were viewed and accepted for that local layout. These are focused notation previews, not full-book pagination approval. The existing mathbb Delta glyph renders incorrectly in this preview and remains an open font/projection issue; no source or style change is asserted for it.
+
+Root has fully reviewed the 386 literal-comparison final and applied its eight surviving small-mark proposals plus the 392 main edit. Its guide-reference corrections and withdrawn provisional readings remain preserved. Root has read all 25 original 401 FIRST physical and literal records and their additive cognitive-exposure correction, and context records C01–C10. Context C11–C35 and the later source-aware final still require root review. The eight original FIRST exclusions and the qualified N23 independence wording remain in force.
+
+The 416–430 mathematical final is exactly retained in 450 files with its complete inventory and primary nonimage bundle; root semantic review remains pending. The 65-view neutral first batch is exactly retained. A fresh reader has no source, mathematical packet or held-context exposure.
+
+Three honest checkpoint 40 partials are retained. The source-aware 401 comparison contains 1,037 files, 63 new individual displays and physical/literal records, and 50 examined targets out of 60. All original alternatives in those 50 have been addressed, but no target is claimed fully resolved; C26–C35 remain pending. Four proposal groups remain provisional, including uncertain punctuation, a partial-letter underline and the four continuation marks. The 416 locator contains 468 files and preserves all unviewed replacement/context panels and the truncated D27 display. The fresh 416 reader's 158-file partial contains 19 visible displays and literal records, with 18 immediate successful physical saves and the N17 failed-path attempt followed by a later save. The remaining 46 first-batch images are explicitly unviewed. Every partial's full payload inventory and complete primary nonimage bundle were verified before retention ACK. Agents continue only in new private directories.
+
+All original failed commands, crop limits, vocabulary defects, automatic-recognition exposure and late corrections remain visible. Exact retention confers no independent, native-reread or FULL_READ credit.
+
+## Checkpoint delivery
+
+This cumulative checkpoint uses the unchanged original-input-reuse writer and its actual payload readback, original-photo exclusion and authenticated-input verification. Unchanged original scans, papers, runtime files and earlier checkpoint ZIPs are excluded or carried by the existing exact input references. No new aliases, recipes or source omissions are introduced. Earlier checkpoints are unchanged.
+
+Message 005 permits one ZIP or a few. The observed single-file cap is 536,870,912 bytes, so this checkpoint will be saved as CLEAN_BOOK_VI_checkpoint_40_part01.zip and CLEAN_BOOK_VI_checkpoint_40_part02.zip. Both are required. Extract both into the same empty directory; original captured paths are disjoint and two identical set controls repeat. Their union will be verified byte for byte against the fully verified whole capture before both saves are confirmed.
+
+The exact checkpoint 39 whole capture and two saved local parts now have hash-checked cache locations; the original lookup paths, bytes, metadata and remote identities are preserved. No earlier checkpoint was deleted or overwritten. Capture begins at or after the scheduled 06:46:53 UTC guard. The next 45-minute checkpoint interval starts at the actual successful confirmation of both saved parts.

@@ -333,3 +333,30 @@ This form has not yet been built; the prescribed preceding-form review remains i
 The per-page fill and overflow TSVs, exact PDF/source/mark bindings and runtime scale events are in `quality/`. The preserved first builds are in `baseline/`. Individual PNGs, contact sheets, review plans and timestamped authored findings are in `review/`. Each original reviewer ledger is retained; the consolidated ledger does not invent a viewing from a render. Local layout probes and their exact repair journals are in `evidence/`, `FIXES.tsv` and `records/`.
 
 The source catalogue contains 1,818 Book IV pages, including 148 pages marked first reading. Typesetting does not upgrade that status. The two retained reading flags await a later scan/statement review; `CHECK_EVENTS.tsv` records none for mathematical checking.
+
+
+## Current accepted form: IV_FR_lecture
+
+Source freeze: SOURCE_FREEZE_020.json. The canonical book is byte-identical to the sealed, accepted review candidate. Earlier reports above remain historical.
+
+Current metrics: `{"pdf_sha256": "651465a0ebdffa325dae2a3fd938c0f5076cb5b5004fca8620f4d4ab30dbe42f", "pages": 968, "source_pages": 1818, "over_2pt": 0, "max_over_pt": 0.04054, "missing_characters": 0, "low_fill_pages": [3, 46, 88, 968], "low_fill_count": 4, "low_fill_share": 0.004132231404958678, "minimum_local_scale": 0.71527582413682, "expected_visible_marks": 6521, "linked_logical_marks": 6521}`.
+
+Required reviewed pages: 259; fresh direct observations: 3; independently verified exact-image carries: 256. The immutable review, standard certificates, before/after measurements and canonical-copy hashes are indexed by records/PUBLICATION_ACCEPTANCES.json. This accepts typesetting only; manuscript readings remain unchecked in this continuation.
+
+
+## Current accepted form: IV_FR_lecture
+
+Source freeze: SOURCE_FREEZE_021.json. The canonical book is byte-identical to the sealed, accepted review candidate. Earlier reports above remain historical.
+
+Current metrics: `{"pdf_sha256": "e771931c577a34714736fa730f9d4805e2bd2cfaa50abb9dcfc3e952b8fe04a1", "pages": 968, "source_pages": 1818, "over_2pt": 0, "max_over_pt": 0.04054, "missing_characters": 0, "low_fill_pages": [3, 46, 88, 968], "low_fill_count": 4, "low_fill_share": 0.004132231404958678, "minimum_local_scale": 0.71527582413682, "expected_visible_marks": 6521, "linked_logical_marks": 6521}`.
+
+Required reviewed pages: 259; fresh direct observations: 3; independently verified exact-image carries: 256. The immutable review, standard certificates, before/after measurements and canonical-copy hashes are indexed by records/PUBLICATION_ACCEPTANCES.json. This accepts typesetting only; manuscript readings remain unchecked in this continuation.
+
+
+## Current accepted form: IV_FR_complet
+
+Source freeze: SOURCE_FREEZE_023.json. The canonical book is byte-identical to the sealed, accepted review candidate. Earlier reports above remain historical.
+
+Current metrics: `{"pdf_sha256": "77636346f897b27beb4f1fa3bbac3ad4143fbe3e6d5976d8515bf95c5d68c102", "pages": 1056, "source_pages": 1818, "over_2pt": 0, "max_over_pt": 1.69324, "missing_characters": 0, "low_fill_pages": [3, 38, 45, 51, 97, 1056], "low_fill_count": 6, "low_fill_share": 0.005681818181818182, "minimum_local_scale": 0.70320954700367, "expected_visible_marks": 14276, "linked_logical_marks": 14276}`.
+
+Required reviewed pages: 307; fresh direct observations: 1; independently verified exact-image carries: 306. The immutable review, standard certificates, before/after measurements and canonical-copy hashes are indexed by records/PUBLICATION_ACCEPTANCES.json. This accepts typesetting only; manuscript readings remain unchecked in this continuation.

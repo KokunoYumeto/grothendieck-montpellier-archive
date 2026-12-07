@@ -1,3 +1,17 @@
+# Current continuation — 7 December 2026
+
+Part R remains active, with no currently accepted form and no Part A or B manuscript reading. The applied compact Japanese font on French67/014 preserves the proven text, glyph geometry and page appearance; all other source files remain exact. Current counts are5959 FIXES rows,966 English correspondence rows and32 flags. All11440 TODO decisions and258 first-only full readings remain pending.
+
+Checkpoint32 is complete: six ordinary ZIP volumes preserve45057 payload files, all5782 current source pages, exact historical references and the work captured at04:18:11UTC. The capture finished with observed exit0; all successful save receipts and the restore index were reconciled. The restore index is under continue28/packaging/checkpoint32_saved/. Closed post-capture records are retained under continue28/packaging/checkpoint32_postcapture_retained/. The surviving disk tree and its verified HOME alias remain in use.
+
+French reading native013 completed discovery but its first production pass ended-9 before settled references. A separate final recorder guard found the existing9-point-bold cache used only when the contents became populated. Process-specific OOM attribution remains unobserved. The explicit-runtime-input compiler passed independent static review and an actual authored native control pair: each case completed two settled production passes, with byte-identical PDFs; the original correctly failed its input-closure guard while the declared compiler passed. Three additive versioned compiler/entry/declaration files are now installed, with original tools unchanged. Fresh candidate_root08/native014 has been generated and independently reconciled: all5782 current/frozen sources,2891 French bindings,24 generation dependencies and the exact master/font closure pass; warmup ran0engine passes. Launch remains after checkpoint33 and a fresh resource review; no whole014 has run. The standalone-Lua compact-marker proposal saves9.36MiB of retained structures and remains uninstalled; no nativeRSS or renderer benefit is claimed. Current markup checks use scripts/patched/lint_standard_commands_v1.py, and both supplied finish checkers remain unchanged.
+
+The next checkpoint deadline is04:57:42.318413UTC (05:57:42 Berlin), preserving the45-minute work cadence after the previously recorded665-second outage. Incoming telegram005 remains the latest incorporated message; the post-checkpoint folder listing contained no newer message. Earlier dated sections below retain their original historical scope.
+
+# Continuation from supplied checkpoint 21 — 6 December 2026
+
+Active work resumed at17:20:25UTC. All supplied checkpoint deliverables were restored; Part R is still in progress. The four current forms are not yet accepted, and no Part A scan decision or Part B full-page reading has been claimed. The continuing run's state, input-recovery record and unchanged-checker results are in `continue22/`. Historical sections below retain their original dated scope.
+
 # Recovery status — current
 
 The execution tree was lost and has been restored from the byte-verified complete checkpoint12 plus all four original input archives. All9,835 original files and23,917 checkpoint payload files were verified. Post12 private work is being reconstructed from agent knowledge with new checks; the latest applied production state remains023–025, all forms are unaccepted, and PartsA/B remain unstarted. See OPEN_DECISIONS CB033 and clean_work/recovery_20261206T0310. Checkpoint13 was locally captured but lost before a durable save; checkpoint14 was delayed by the outage and must record its actual capture time.
@@ -161,3 +175,8 @@ Local paired026–029 revisions have current source/compile/visual checks, with 
 The first finite circle study covers57 compound/raised/word labels across44 source pages. Root completed15 targets (24 actual whole local pages and29 enlarged details), and English completed18 targets; remaining reviewer receipts and their exact counts are recorded as they finish. Because an adjacent single Roman I also contacts its outline, the remaining class has been enumerated:123 single labels, of which2 are already in the first study contexts and121 occupy72 other source pages. A second current-only local proof is preparing their finite individual assessment. No blanket replacement is authorized by the inventory.
 
 All these observations concern typeset PDFs. They make no manuscript-reading claim. The11,440 TODO decisions and258 first-only scan readings remain untouched until the genuine Part R completion gate. Incoming telegram001 remains the latest incorporated message.
+
+
+## Continuation checkpoint22
+
+The active continuation is recorded in continue22/RUN_STATE.json. Messages001–003 are integrated. Current work is PartR; zero forms are accepted. French reading has1406 physical pages and complete2891-source coverage, clean numerical logs, and a completed584-context visual scope with repairs pending. No new manuscript reading is claimed. See CLEAN_BOOK_III_checkpoint_22_out.md, continue22/restoration/, and continue22_preservation/fr_reading_scope/current_candidate/. Checkpoint transport references unchanged supplied inputs by exact size/SHA instead of recopying them; all new/modified work and full changed journal files are included.

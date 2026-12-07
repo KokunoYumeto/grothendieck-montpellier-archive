@@ -322,3 +322,42 @@ The serial register reaches II-007319 with 13 earlier reader flags. The team exa
 ## Checkpoint 25 of the December 6 continuation
 
 The serial register reaches II-007619 with 13 earlier reader flags. The team examined 300 numbered cases since checkpoint 24, made 217 French and 217 English changes, and recorded 12 reading flags, 11 incidental findings and 1078 check events. 145 new decisions retain alternative readings. II-007620 is next. 13,558 numbered places and 503 first-only leaves remain.
+
+
+## Telegram 002
+
+Telegram 002, sent 6 December 2026 at 16:58 UTC and read at the 17:00 UTC checkpoint, adds an instruction conditional on the loss of the workspace. If the workspace has been deleted and its working files are gone, ask each active agent for a full account of its decisions, evidence, edits and work at interruption before it loses context. Save the accounts together as RECOVERED_FROM_AGENTS.md in the recovered workspace. Rebuild from the newest checkpoint and those accounts, check each recovered item against its scan or text, and identify the recovered and unrecoverable work in OPEN_DECISIONS.md. At intake the workspace exists. Its files continue to be the record.
+
+## Telegram 003 and Telegram 004, 6 December 2026 at 17:45 UTC
+
+The deleted-workspace provision applies only after loss of this run’s own working tree. Agent recollections cannot supply missing inputs. For this verification we took CLEAN_BOOK_II_part01.zip and CLEAN_BOOK_II_part04.zip from the whole-file archive, and CLEAN_BOOK_II_part02.zip, CLEAN_BOOK_II_part03.zip and CLEAN_BOOK_II_CONTINUE_CP11_part01.zip from its split folder. All eight numbered pieces passed individual byte-count and SHA-256 checks. All five ZIPs passed their complete size, SHA-256 and member CRC checks. All 7,216 indexed inputs match the live working copies. The supplied checkpoint contains 24,117 original donor files unchanged, plus LEFT_OUT.tsv; all 1,517 omitted paths and lengths match that list exactly. Earlier source-based decisions stand on byte-identical scans. The complete member comparison yielded no corrected manuscript text or previously absent historical crop in the stripped intake. Sizes, SHA-256 values, Drive IDs and source addresses are in evidence/continuation_20261206/source-003-verification.json.
+
+Starting with checkpoint 32, save this run’s changed pages, decisions, close-ups, records, scripts and builds. Give unchanged attached inputs and byte-identical files from the inherited checkpoint explicit restoration references. Save one complete checkpoint ZIP once in durable storage at each 45-minute boundary. When Drive permits writing without review, use pieces of at most 100 MB, one manifest giving the size and SHA-256 of each piece and the whole ZIP, and one outgoing telegram. The connector requires review for Drive writes in this session, so the outgoing message stays inside the single whole ZIP. Earlier checkpoints are neither copied inside new ZIPs nor posted again.
+
+## Telegram 006 and continuity of the working edition
+
+Telegram 006 was read from the designated mailbox at the 23:45 UTC checkpoint on 6 December. It corrects the recovery procedure in earlier telegrams. If the working tree is deleted, obtain each reader’s recollection immediately, assemble RECOVERED_FROM_AGENTS.md in the new workspace, restore the latest saved checkpoint, and verify each reconstructed item against its scan or text. Record what was recovered and what could not be recovered in OPEN_DECISIONS.md. Inputs and saved archives are recovered from their original source. At intake the shell was unavailable and filesystem deletion was unconfirmed. All four readers were asked to preserve their accounts.
+
+The native workspace became readable again on 7 December with the canonical ledger still at II-011616, the same last committed entry witnessed before the interruption. The pages, reading transactions and private source evidence survived on the project volume. Temporary mounts were empty, including the physical CP38 ZIP. The frozen CP38 reconstruction records and stage files survived. No edition row has been created or changed on the strength of recollection. The four witness accounts are precautionary records under recovery/telegram-006-witnesses. The saved checkpoint 37 and older complete checkpoint 11 were individually located and their complete SHA-256 hashes verified as donors.
+
+
+## Loss of the 03:30 UTC checkpoint on 7 December
+
+At the 03:30 UTC boundary the old host froze checkpoint 45 with the accepted sequence through II-013919. The frozen change inventory contained 8,652 changes and 12,753 pinned records. The snapshot had SHA-256 7ce75f49fd77d0fb393340aa5b3b6c7da9512de6c01155342cf5d5f5194f050e. The workspace disappeared during publication. No corresponding downloadable checkpoint 45 was found. The frozen bytes, the post-44 transaction journals and the old private working trees could not be recovered verbatim. This record distinguishes what the readers had seen before the loss from the source checks made after restoration.
+
+The durable checkpoint 44, cut at 02:45 UTC, ends at II-013419. Both physical pieces, the joined archive (697,529,516 bytes, SHA-256 8d0d5bb638331f773f421876e89502c0ac3f39b8745394ef80b649f72c97afa7), the source donors and the cold restored tree were checked. The latter accounted for 260,304 logical files, 151,505 objects and 567 links. The earlier complete checkpoint 11 was located independently (504,738,866 bytes, SHA-256 dbc32737c6c046b5a7da23f97a2f76ff72cdfed83964edc87d47d3e0ed638874). The five signed Drive packages supplied 7,216 manifest inputs. All 2,193 sheet photographs were independently reproduced from the largest embedded objects in the 33 university PDFs and checked by length and SHA-256.
+
+On discovering the loss, all three contributing readers were asked for their accounts. Their accounts and the coordinating reader's account follow verbatim. A remembered judgment is an aid to finding the ink. Each missing item returns to the sequential register after its source photograph, bilingual location and evidence are checked. The reconstructed evidence bears its actual date. No one has inferred the lost checkpoint's original bytes from a later reconstruction.
+
+
+The contributing accounts are preserved in RECOVERED_FROM_AGENTS.md. The four hundred previously accepted rows from II-013520 onward and the first hundred after II-013419 are being restored in the order of TODO.tsv. See DECISIONS.tsv and the dated source evidence for the verified frontier. Draft work after II-013919 was never accepted on the lost volume.
+
+### Source reconciliation before 04:15 UTC
+
+By 04:14 UTC the entire contiguous register through II-013869 had been restored and accepted. All seven independent 12/80–82 findings and the four 12/114–116 findings have been checked and entered. The proper finite-field counterexample to H² vanishing on 12/82 uses Pic(P¹)/2 and the full rational 2-torsion of an explicit elliptic curve. The removed duplicate on 12/81 keeps the upper two-line note, its grouping brace and the distinct four-line lower annotation. The later II-018318 remains tied to the surviving upper verb. Each live checkpoint reports its actual subsequent cutoff.
+
+At 04:14:43 UTC on 7 December the full 500-item interval II-013420–II-013919 was again committed in order. The reconciliation verified the source scan, the close-up, its location, the ink observation and the authored evidence for each item across 152 distinct scans. The register of individually hashed checks has SHA-256 5a1b067d32cb2fc43941773ac6ee9e5d2200b4dffbe4d9b1d33b9518fde28add. The recovered work and its new evidence scripts carry the date of reconstruction. The CP46 timer locked at 04:15:00.002478 UTC with II-013919 as its last numbered item.
+
+### Checkpoint 50 native receipt reconciliation
+
+Two overlapping publication workers submitted the first transport piece of the same 07:15 UTC freeze. The service gave the second copy the suffix (1). The checkpoint consists of the three unsuffixed filenames in its transport manifest. Their individual receipts and authenticated byte checks identify them. The additional copy is retained as received. There was one timed snapshot and no second freeze. The duplicate publisher was stopped and later slots use a single publisher.

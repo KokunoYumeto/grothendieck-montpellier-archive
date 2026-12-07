@@ -302,3 +302,105 @@ Opened entry18 and actual image18_3. Its flat ending and downward turn initially
 ###118: relative position and one sign versus two
 
 Opened07 with actual07_2 and06 with actual06_4 after independent target/literal stages. They illustrate joined-sign segmentation and mark placement in other notebooks, not the identity here. Actual same-notebook controlB has a clear alpha; same-pageA remains an uncertain small diagram label. The target’s position is clear but its reinforced internal division is not. Preserve the final alpha/op checked mark and the earlier cr and alpha preferences. Whole-word context/detail also prevented expanding signifie to signifierait or asserting an unsupported final s in mixte.
+
+###193/194 comparison effects
+
+Actual05_2/05_5 distinguish ordinary or retraced strokes from independent cancellation without settling the raised et; definite deletion certainty is withdrawn. Same-note d provides a distinct oval/upright absent from ces.08_3 helps count a crossed t in sorital without supplying its lexical identity. Original staged/candidate exposure history is preserved.
+
+
+##273D/E actual guide comparisons before ordinary27 capture
+
+Root and independent reader actually displayed08_2(reduced final t),08_7(inserted directe) and21_6(accent/dot distinction); the independent reader also displayed08_7_cmp1 and treated its machine labels only as context. The unusual separated d/i/r and tall t/e pattern in08_7 changed the independent provisional d’une interpretation to directe high.08_2supported the reduced final t in et sûrement at medium confidence; the compressed middle remains.21_6prevented selecting a detached tick merely from position. Other-notebook limits and all provisional/candidate-disclosure histories remain explicit. These are closed comparison results awaiting joint semantic registration, not new full-page or blind credit.
+
+
+##273 accent comparison and direct(e) closure
+
+The same-line accent comparator prevented promoting the target arch to a certain circumflex: two limbs occur on the neighboring mark as well. This changed the provisional category to a checked unranked grave/circumflex decision. Actual08_7, with08_7_cmp1 used visually rather than by its machine labels, settled directe through the dotted flat opening, separate joins and final t peak. Actual08_2 supported the reduced final t in et sûrement at medium confidence. All guide exposure and earlier hypotheses are retained; no image-generation, locator-QA or full-page credit is substituted for actual reader views.
+
+
+### Post28 small-mark and word controls
+
+Root opened06_small_marks,08_a_word_and_his_letters and18_word_endings. Its actual06_8 picture view controls visible-versus-invented additions, not C or prime identity; the separate same-page prime comparator decided247. The fresh247/251 reader used the authorized08/18 labeled guide details after disclosure, retaining two incomplete exploratory crops with zero intended-control credit. The guide supports reduced est and a terminal crossed ascender but does not settle the middle of filtrante. Separate252/253/259 same-hand controls and all source-awareness limits are retained for the unfinished280/281 word checks.
+
+
+251: Actual08_2/08_10 guides supported the reduced leading est;18_3 supported only compatibility of the flattened ending. The same-scan comparator supplied better dot/ascender evidence but no independently resolved r/a division. No definite word was promoted from grammar or the desired filteredness claim.
+
+
+280–281: Same-hand final-s and double-curve controls narrowed plausible readings without resolving every join. Actual08/18/20/21 guide-picture comparison is recorded in GUIDE280_ROOT_ACCEPTANCE and its unchanged supplement. The uncertain tout control was not used as a certified final-t comparator; a possible accent did not supply an absent lower a-body. Guide labels never replaced actual target shapes.
+
+
+Cube283:06_2 shows that a labelled1 may have a dense foot, and13_2 illustrates retained real uncertainty. These examples do not identify a target digit across notebooks. The actual local controls09/10 did not provide a unique numeral key. Mathematics remains a conditional type test, never a choice of index.
+
+
+297:01_2 confirms that a small terminal tick can be an arrowhead. Actual targets are clearer: two left branches in the upper final row, compact right wedge in the lower. The guide supports an endpoint criterion, while the separate product-adjunction proof establishes the written reversal; it never chooses the arrow.
+
+
+318: Actual19_1 warns that multiple shallow humps may form a single word, but does not choose this target segmentation. The original source phrase remains physically compatible without independent recovery of every join. Secure bien and punctuation were retained; uncertain groups were not filled by grammar. The final-s check concerns a separate lower occurrence.
+
+## Post30 staged readings and proof separation
+
+Original guide entries 06 and 13 and their actual prior displays remain recorded. Root additionally read the guide texts and displayed 13_1 at 700 by 171 pixels at 22:47:52 UTC; this source-aware display is not a fresh blind comparison. The guide helped preserve an overworked mark and opposed arrowheads without assigning deletion chronology from mathematical expectation. No guide was displayed to the 118 first reader; its exact physical accounts precede all later context and candidate interpretation. Reconstructed records distinguish original exposure, later comparison and newly serialized registration.
+
+##315/299 guide use after checkpoint31
+
+Actual native15_3 lower-left target prevented presenting overlapping writing as a proved deleted label standing before a retained one. Actual02_5 lower-left target reinforced the need to identify an independent bracket before splitting the joined curve; it did not identify315 as7 or4. Native06_8 reinforced absence-before-identity at299, alongside the actual same-leaf upper wave and lower X2 label. Three other guide tiles added no relevant target and receive no evidential credit. Entry05 was read as text only. Complete guide/display logs and all earlier provisional readings are retained.
+
+## Post32 reading feedback
+
+Actual endpoint comparisons prevented an early two-headed/leftward classification from becoming a source reversal. Guide01 supports distinguishing a visible thickening from inferred direction; the ledger now uses inferred where appropriate. The separate full same-page Hot example clarified component segmentation without erasing extra lower ink. Guide06 and the enclosure examples helped separate raised marks from labels; the clipped independent guide23 tile was not treated as a complete numeral. Root later saw a complete barred XVII exemplar, but its delayed physical note is explicitly limited and is not a direct lowercase-ii template. The ink310 guide21 accent examples supported retaining uncertainty in vérifier rather than supplying a conventional acute. The corresponding independent guide scopes, exact clocks, and failed/truncated attempts remain in their sealed records.
+
+## Post33 local comparison outcome
+
+The ink310 guide21 accent comparison and actual tight refinement keep a connected letter tip separate from a free accent; no standard spelling is silently supplied. The direct adverb is retained with explicit SENSE provenance. The tiny initial strokes in cofibré and the lack of a separate index prime in Y_y survive independent staged reading and root source-aware reinspection. All four root physical accounts preceded their new literal adjudication.
+
+## Post33 guide08/19 heading comparison
+
+Guide08 supported checking descending and tall components before completing a familiar heading. Guide19, actually viewed at its complete marked target after two partial portions, shows that a detached-looking flat segment may belong to a word. Accordingly the Fibration-like middle and separator are inferred, not fully stroke-certified. The final like group weighs against the old Fibre-by-fibre candidate; identical FR/EN source text was never counted as independent ink evidence.
+
+## Post33 scan 012 word comparison
+
+The enlarged initial curl, small loop and long crossed stem outweighed the earlier familiar aspherical completion. Mathematical compatibility was checked separately: unique forward lifts establish discrete cofibering, while the two-object example refutes general asphericity. The theorem was not used as a substitute for the visible component sequence.
+
+## Post33 compact separator and inferred case
+
+The later complete guide comparison did not recover clean crossing diagonals or a distinct arrowhead. The transcription therefore preserves all three surviving operator alternatives. Letter case can be settled from the present presheaf context only with an inferred label; that reasoning is not converted into a claim of visibly uppercase strokes. The first-view physical account remains the observation basis, with its original failed-path retry and successful pre-literal save intact.
+
+### Post34: guide 01, example 6, upper scan-023 square
+
+The actual enlarged example shows that a small terminal thickening can serve as an arrowhead. It helped avoid treating the broad opposite hook as the direction by itself, while the target direction remains an explicit inference from the full local square. Both target endpoints were enlarged separately; no clean two-arm right head was claimed. Earlier contradictory contextual readings were retained rather than rewritten.
+
+### Post34: guide 15, example 2, crossed scan-032 lower mark
+
+The guide prevented treating all crossing ink as a visibly ordered overwrite. The present cancellation is explicitly inferred from the physical crossing and product context; no underlying/top replacement pair is asserted. The actual right-hand same-page lower stem was useful as a shape comparator. The unrelated C10 prose ending was not used as an index example.
+
+### Post34: guides 08 and 09 resolve apparent tiny labels
+
+Guide 08 example 2 shows the reduced terminal t; guide 09 example 7 supplies the complete descending-s, dot-o, flat-n and terminal-t pattern seen in the lower scan-022 word. The actual images changed the assessment from possible mathematical labels to prose. The upper word remains an explicit inference, supported by its same-page comparator and placement before produits fibrés. Wider line context was essential to bind both words.
+
+### Post34: full328 comparison applied
+
+The actual guide04 foot example kept two underline questions open. Guide06 helped identify the final i on041 while refusing to supply a dot to its first occurrence; guide07 left that first low shape unresolved. Guide15 supported recording overlapping C/H and Phi/Psi layers without an invented writing order. Guide05 separated visible cancellation from unreadable letters. Guide01 helped the weak077 arrowhead, and guide06 retained the real lowered index while leaving its identity open. No mathematical expectation was substituted for an added Co prefix, an absent p descender, or a clear zero loop.
+
+### Post35: retained328 short context
+
+The full entry08 and its actual reduced-t example discourage manufacturing a longer word from the short conditional, and leave the literal dans/ds extent open despite its fixed meaning. Entry07 and its actual flat-u example distinguish a low wave from a rounded oval but do not by themselves prove an Ob ligature. That choice, the psi notation, the product i and the base S are explicitly selected by the surrounding definitions and are recorded as inferred. The membership enlargement has a disclosed late physical-note defect; its earlier sealed observation remains primary.
+
+### Post35: scan023 indices and connector labels
+
+Guide06 and its actual example4 helped separate lowered indices from detached raised marks. The two primed-u labels and the unprimed middle w are kept distinct. The earlier actual guide01/6 comparison remained useful for a very small head opposite a conspicuous smooth hook. Same-page alpha and immersion-label comparisons narrowed the compressed forms. The parenthesis remains open because a mathematical objection to surjectivity cannot identify its p/j or s/r strokes.
+
+### Post35 paired-line and retention boundary
+
+The single English uncertainty marker on 077 preserves the French distinction between a full word and its abbreviation when both have the same meaning. The exact ink alternatives stay in French and in the paired change records. Newly retained guide comparisons in the 341 packet remain pending root semantic review; their closure does not by itself add a guide-based decision.
+
+### Post36: 341–355 source/ink comparison
+
+Actual guide18/3 and both reciprocal-word refinements keep an extra terminal component instead of imposing masculine agreement. Actual guide21/4 reinforces preserving an absent diacritic in the facons follow-up. Earlier actual guide06/4 helps separate the dotted i from d in the lower identity label. The initial third category contraction, compressed comprise and tiny prime-or-one shapes have their own distinct uncertainty/inference accounts; the guides never supply an invisible stroke. Root new views are later corroboration with prior source and candidate exposure disclosed.
+
+### Post36: accents and short terminal components
+
+The actual examples18/3 and21/4 help separate a low terminal component from a presumed grammatical ending and a visible accent from expected spelling. The149 detached mark is arched, while the094 short upright remains attached to the compressed word body; neither is silently normalized. The lower131 identity has a distinct dotted i, so its two-letter reading is stronger than the different upper delta/d question.
+
+### Post37: short marks and explicit inference
+
+Guide01/6 shows that a one-sided terminal thickening can be an arrowhead, but the151 upper thickening remains equally compatible with a pen start. Guide09/4 supports the115 barred-m sign through the lower shallow trough and upper straight bar. The tighter148 view distinguishes a low abbreviation point from the source’s expanded hyphenated wording. Same-page notation supports the compressed088 Fibsc and094 k only as disclosed inference. A cancelled symbol whose original outline remains unrecoverable is marked checked illegible with its Phi candidate retained.

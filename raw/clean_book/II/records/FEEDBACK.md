@@ -156,3 +156,93 @@ CHECKED_SINCE_24.tsv records every new accepted place and the evidence for each 
 ## Checkpoint 30 recovery
 
 The candidate-blind observations on cote 133/7 and 133/26 preserve the distinction between the first locator and the corrected source rectangle. Record an independent description, optical ambiguity and the time of each endorsement when reconstructing a lost receipt. A stored target digest is used to identify an exact recovery. A newly examined replacement has its own timestamp.
+
+
+## Checkpoint 31
+
+On cote 16/5 uppercase and lowercase treatments of the centre sign require comparison against the several live occurrences on 16/6. On 16/8, a new coordinate list records the limits of the missing historical collation separately from the individually photographed replacement locations.
+
+
+## Checkpoint 32
+
+On cote 93/80 an isolated horizontal on the continuation line precedes another minus inside the expanded difference. With m=n=1 and f=g=exp(t), counting both signs gives two in place of zero. The previously flagged coefficient variable coincides in this test.
+
+
+## Checkpoint 33
+
+The separately authenticated CP11 sources reproduce the unchanged reader builds and 91,921 historical logical files. The archived 826-row tier-three verification ledger can be regenerated from its 745-row preflight table and the 81 later traceable records. Its corrected reader is included alongside the independent checksum proof.
+
+
+## Checkpoint 34
+
+The separately authenticated CP11 sources reproduce the unchanged reader builds and 91,921 historical logical files. CP33 restored the 826-row tier-three receipt inventory as a directly verified authored object. The bilingual submissions continue from that recovered state.
+
+
+## Checkpoint 35
+
+The separately authenticated CP11 sources reproduce the unchanged reader builds and 91,921 historical logical files. CP33 restored the 826-row tier-three receipt inventory as a directly verified authored object. The bilingual submissions continue from that recovered state.
+
+
+## Checkpoint 36
+
+The separately authenticated CP11 sources reproduce the unchanged reader builds and 91,921 historical logical files. CP33 restored the 826-row tier-three receipt inventory as a directly verified authored object. The bilingual submissions continue from that recovered state.
+
+
+## Checkpoint 37
+
+The separately authenticated CP11 sources reproduce the unchanged reader builds and 91,921 historical logical files. CP33 restored the 826-row tier-three receipt inventory as a directly verified authored object. The bilingual submissions continue from that recovered state.
+
+
+## Checkpoint 38
+
+The separately authenticated CP11 sources reproduce the unchanged reader builds and 91,921 historical logical files. CP33 restored the 826-row tier-three receipt inventory as a directly verified authored object. The bilingual submissions continue from that recovered state.
+
+
+## Checkpoint 44
+
+The mailbox was checked for the 2026-12-07T02:45:00+00:00 boundary. The native edition was pinned at 2026-12-07T02:45:00.030578+00:00, through II-013419. The outgoing report and annexes identify the new source readings and mathematical flags.
+
+
+## Checkpoint 46
+
+The UTC capture 2026-12-07T04:15:00.002478+00:00 contains 13,919 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 47
+
+The UTC capture 2026-12-07T05:00:00.003736+00:00 contains 14,644 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 48
+
+The UTC capture 2026-12-07T05:45:00.005939+00:00 contains 15,294 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 49
+
+The UTC capture 2026-12-07T06:30:00.056487+00:00 contains 15,790 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 50
+
+The UTC capture 2026-12-07T07:15:00.000436+00:00 contains 16,349 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 51
+
+The UTC capture 2026-12-07T08:00:00.000973+00:00 contains 16,969 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 52
+
+The UTC capture 2026-12-07T08:45:00.008872+00:00 contains 17,469 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 53
+
+The UTC capture 2026-12-07T09:30:00.000658+00:00 contains 17,994 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 54
+
+The UTC capture 2026-12-07T10:15:00.001661+00:00 contains 18,444 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.

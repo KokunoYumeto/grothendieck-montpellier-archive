@@ -1,0 +1,28 @@
+# CLEAN_BOOK_IV — checkpoint 27 outgoing message
+
+This is a cumulative continuation checkpoint, not the finished result. Work continues immediately after the snapshot and saving operations. Part R remains the required first gate; no new manuscript reading or Part A/B scan decision has been made.
+
+## Telegrams
+
+Messages 001–010 have been consumed. The authorized folder was listed again immediately before this snapshot; it still contained 001–010 only. Message 009 assigns the whole task to this run; message 008 requires full durable copies in both saved files and Google Drive; message 010 limits agent-memory reconstruction to actual loss of working files. No source or result needs to be supplied to authorize the remaining work.
+
+## Progress and corrected statements since26
+
+- The complete 909,801,368-byte checkpoint26 (SHA256 4d29c0cb3730c32147e30e62e6ab6de1468dc6976a6b1e9dcee39cb9f7386d09) was saved as 10 ordered parts to both providers, with the reconstruction manifest and outgoing message saved to both. Actual Drive sizes/hashes and native returned identities/local upload hashes were verified. No whole-file native ID is claimed. The exact transport receipts, including a later control-state interruption and reconciliation of its uncertain part 8, are in this cumulative checkpoint.
+- The working files survived that later control-plane reset. The execution cell/store and agent tree reset, but all 3,636 current source files remained and were checked. No agent recollections were requested for an intact workspace.
+- Source 022's purported final clearance on FR full physical page 612 was refuted by actual final-PDF details: the first vertical bar after delta still touched the tilde endpoint. The earlier local conservation/compilation/reading-image evidence remains valid; the clearance claim does not. Source 022's full book was never accepted or promoted.
+- The paired FR/EN 79_scan256 line 7 full-label lift was increased from 2 pt to 4 pt, leaving the reading edition at 0 pt. Eight genuine local probes, 28 reproduced rasters, original-versus-new mark/source inventories, four exact reading-image pairs, and independent/root actual enlarged views support this layout-only change. Source 023 is applied under the independently reviewed transaction; all 3,636 source hashes match SHA256 ab96c8eea26987716a617f62716d497247e08167c1f62dd1786ec6fd6ba15a77. Only two source files and two physical lines changed; no reading changed.
+- Fresh FR full023 finished discovery plus two stable production passes, producing 1,056 pages with no missing characters or overflow above 2 pt (maximum 1.69324 pt). PDF SHA256 77636346f897b27beb4f1fa3bbac3ad4143fbe3e6d5976d8515bf95c5d68c102; handoff SHA256 a4b6acab247d7d9a38cc8eb530295d97f67469d7a52ded8d3b3810269c35ae0b. All 355 actual compiler input hashes and retained outputs were independently rechecked. Actual whole-PDF page612 and high-resolution junction/context inspection remain mandatory before acceptance. Other pages can inherit only authenticated exact-raster observations.
+- The current lint-source binding preserves all 324 dated decisions and authentic historical records, binding their unchanged arguments/scopes to source 023. Fifty stale whole-source-hash rows across 30 files now have explicit current bindings. Missing original historical input/summary files are disclosed, not reconstructed or redated.
+- A separately reviewed full-standard certificate adapter preserves the original generic false checks and admits only the two FR/three EN exact authenticated raw-warning cases, with actual stable whole-publication zero-overflow evidence required. Visual acceptance remains separate. No current full-book acceptance is inferred from this technical adapter.
+- The four changed-cote 79 standard refreshes completed at 01:21:12.721 UTC, and both supplementary evidence reports are sealed. Each covered 289 fresh page files, with all 1,818 current page bindings and 3,636 frozen source hashes checked; the unrelated 91 standard rows were preserved. Both reading-form generic reports pass. The exact two FR and three EN raw full-form generic failures remain visible. The checkpoint due at 01:19:58.848931 UTC waited for these already-running jobs and reports to finish; its short delay is recorded. STANDARD023_COMPLETION.json SHA256: 39f829a4c31c0da18407144658c292f30c358682ca8fe42b295736558c000464.
+
+No additional error in the user's supplied mathematical material is asserted here: the refuted clearance claim was this run's own provisional typesetting statement. No manuscript reading is silently corrected in Part R.
+
+## Preservation and next work
+
+A separate temporary volume has adequate checkpoint capacity. The independently reviewed package_resume_v4.py adds only an explicit destination directory; due-time, cumulative-base, source-copy exclusions, byte verification and no-overwrite gates are unchanged. Earlier checkpoint archives remain untouched. Proposed exact26 history compaction was independently checked but NOT applied.
+
+The unchanged checkers still print `not complete: 1821 failures` and `not complete: 14463 failures`; their zero exit codes are not treated as completion. The first count is three unpromoted forms plus 1,818 presence rows. All 14,309 Part A places, the two reader flags after tier 3, the 148 first-only pages, aligned English changes and final rebuilt books remain owned by this run after Part R reaches literal `complete`.
+
+Next: finish the source 023 final-image review and strict ancestry proofs, promote only accepted current forms, compile/review the remaining three forms, and proceed to the manuscript work only after the unmodified Part R checker prints `complete`. The checkpoint is not a stopping point.
