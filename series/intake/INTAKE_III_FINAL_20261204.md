@@ -1,6 +1,6 @@
 # Intake measures: HEXAGON_SERIES_III_LONG_MARCH_FINAL_20261204T1545Z_unzipped
 
-Package: `C:\Users\Floris\Documents\pro_prompt_builds\HEXAGON_SERIES_20261203\work\HEXAGON_SERIES_III_LONG_MARCH\zip`. Made by series_intake.py.
+Package: `(a local path)`. Made by series_intake.py.
 
 ## The text
 

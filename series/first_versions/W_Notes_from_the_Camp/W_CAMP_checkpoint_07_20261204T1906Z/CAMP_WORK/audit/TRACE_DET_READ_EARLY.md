@@ -4,7 +4,7 @@ Reader: GPT-6 Astra Pro, `/root/read_early`, inherited model reasoning setting. 
 
 ## Exact identification of the two supplied anchors
 
-The packaged `ours/` and `volumes/` contain no manuscript for these two anchors. The public repository has the old return at `raw/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/TRACE_DET.tex`. This is not a guessed correspondence: stripping the body of the fourth proposition and hashing it gives SHA-1 prefix **3ecc6280**, exactly the supplied identifier. The source calls the proposition **DET-05**; it is unnumbered in the source environment and occupies lines 164–176. The other result is explicitly headed **ARC-01**, lines 3885–3903. The two manuscript scans 111–112 are two locations for that one ARC-01 result, not two different theorems.
+The packaged `ours/` and `volumes/` contain no manuscript for these two anchors. The public repository has the old return at `raw/TRACE_DET_final_20261121T0218Z_unzipped/TRACE_DET.tex`. This is not a guessed correspondence: stripping the body of the fourth proposition and hashing it gives SHA-1 prefix **3ecc6280**, exactly the supplied identifier. The source calls the proposition **DET-05**; it is unnumbered in the source environment and occupies lines 164–176. The other result is explicitly headed **ARC-01**, lines 3885–3903. The two manuscript scans 111–112 are two locations for that one ARC-01 result, not two different theorems.
 
 ### DET-05: positivity and determinant limits
 

@@ -8,7 +8,7 @@ The two SA17 ring-class statements concern the ordinary crystalline Dieudonne fu
 
 ## 1. E:RESEARCH_SA15:thm:DE-inf
 
-Library identity: **229.115**. Exact original statement locator: `grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA15_checkpoint_37_20261120T0635Z_unzipped/sections/D.tex:781-789`.
+Library identity: **229.115**. Exact original statement locator: `RESEARCH_SA15_checkpoint_37_20261120T0635Z_unzipped/sections/D.tex:781-789`.
 
 The original archive locator is recorded in the index, but that native source file is absent from the supplied source tree. Its indexed statement and separately retained same-eid cleaned/integration witnesses remain available below; absence is not equated with an open mathematical claim.
 
@@ -18,7 +18,7 @@ The original archive locator is recorded in the index, but that native source fi
 \begin{theorem}\label{thm:DE-inf} \status{Proved under stated hypotheses} Let $X/k$ be smooth proper, with $k$ algebraically closed of characteristic $p$, and $W=W(k)$. On the infinitesimal site without divided powers, there is a natural integral isomorphism \[ H^i((X/W)_{\mathrm{inf}},\OO) \cong H^i_{\et}(X,\Zp)\otimes_{\Zp}W \] for every $i$. It includes $p$-power torsion. \end{theorem}
 ```
 
-Proof location only: `grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA15_checkpoint_37_20261120T0635Z_unzipped/sections/D.tex:790-816`. No proof text copied.
+Proof location only: `RESEARCH_SA15_checkpoint_37_20261120T0635Z_unzipped/sections/D.tex:790-816`. No proof text copied.
 
 Available structured witness: `/workspace/scratch/0e748bc84120/source/index/LIBRARY_UNITS.jsonl:1412`, fields `statement` and `proof` (3682 proof characters). Version: cleaned library unit. Whole-file SHA256 `2340ad012bf38c33b833faac625ab2dfdfa766faa7c50a75a19de101f55d506b`. The proof field is not reproduced.
 
@@ -63,9 +63,9 @@ Current status preserved: Current tome placement and re-derivation pending; sour
 
 ## 2. E:RESEARCH_SA17:B:largest-literature-class
 
-Library identity: **699.231**. Exact original statement locator: `grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA17_checkpoint_12_20261119T2037Z_unzipped/RESEARCH_SA17/sections/B.tex:886-910`.
+Library identity: **699.231**. Exact original statement locator: `RESEARCH_SA17_checkpoint_12_20261119T2037Z_unzipped/RESEARCH_SA17/sections/B.tex:886-910`.
 
-Available local source: `/workspace/scratch/0e748bc84120/source/runs/grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA17_checkpoint_12_20261119T2037Z_unzipped/RESEARCH_SA17/sections/B.tex`. Source SHA256: `bfadd42cd8cb252803afb127609bf14e737c2bd2635810ef8f657ab51bd2b400`.
+Available local source: `/workspace/scratch/0e748bc84120/source/runs/RESEARCH_SA17_checkpoint_12_20261119T2037Z_unzipped/RESEARCH_SA17/sections/B.tex`. Source SHA256: `bfadd42cd8cb252803afb127609bf14e737c2bd2635810ef8f657ab51bd2b400`.
 
 ### Native source statement
 
@@ -97,7 +97,7 @@ Their precise closure properties are:
 \end{corollary}
 ```
 
-Proof location only: `grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA17_checkpoint_12_20261119T2037Z_unzipped/RESEARCH_SA17/sections/B.tex:912-931`. No proof text copied.
+Proof location only: `RESEARCH_SA17_checkpoint_12_20261119T2037Z_unzipped/RESEARCH_SA17/sections/B.tex:912-931`. No proof text copied.
 
 Available structured witness: `/workspace/scratch/0e748bc84120/source/index/LIBRARY_UNITS.jsonl:2080`, fields `statement` and `proof` (959 proof characters). Version: cleaned library unit. Whole-file SHA256 `2340ad012bf38c33b833faac625ab2dfdfa766faa7c50a75a19de101f55d506b`. The proof field is not reproduced.
 
@@ -163,9 +163,9 @@ Current status preserved: Current tome placement and re-derivation pending; sour
 
 ## 3. E:RESEARCH_SA17:B:positive-closure
 
-Library identity: **699.228**. Exact original statement locator: `grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA17_checkpoint_12_20261119T2037Z_unzipped/RESEARCH_SA17/sections/B.tex:527-557`.
+Library identity: **699.228**. Exact original statement locator: `RESEARCH_SA17_checkpoint_12_20261119T2037Z_unzipped/RESEARCH_SA17/sections/B.tex:527-557`.
 
-Available local source: `/workspace/scratch/0e748bc84120/source/runs/grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA17_checkpoint_12_20261119T2037Z_unzipped/RESEARCH_SA17/sections/B.tex`. Source SHA256: `bfadd42cd8cb252803afb127609bf14e737c2bd2635810ef8f657ab51bd2b400`.
+Available local source: `/workspace/scratch/0e748bc84120/source/runs/RESEARCH_SA17_checkpoint_12_20261119T2037Z_unzipped/RESEARCH_SA17/sections/B.tex`. Source SHA256: `bfadd42cd8cb252803afb127609bf14e737c2bd2635810ef8f657ab51bd2b400`.
 
 ### Native source statement
 
@@ -203,7 +203,7 @@ $\mathbb F_p$.
 \end{proposition}
 ```
 
-Proof location only: `grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA17_checkpoint_12_20261119T2037Z_unzipped/RESEARCH_SA17/sections/B.tex:559-654`. No proof text copied.
+Proof location only: `RESEARCH_SA17_checkpoint_12_20261119T2037Z_unzipped/RESEARCH_SA17/sections/B.tex:559-654`. No proof text copied.
 
 Available structured witness: `/workspace/scratch/0e748bc84120/source/index/LIBRARY_UNITS.jsonl:2077`, fields `statement` and `proof` (4867 proof characters). Version: cleaned library unit. Whole-file SHA256 `2340ad012bf38c33b833faac625ab2dfdfa766faa7c50a75a19de101f55d506b`. The proof field is not reproduced.
 

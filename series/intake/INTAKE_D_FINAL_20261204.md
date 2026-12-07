@@ -1,6 +1,6 @@
 # Intake measures: HEXAGON_SERIES_D_GATE_FINAL_20261204T1605Z_unzipped
 
-Package: `C:\Users\Floris\Documents\pro_prompt_builds\HEXAGON_SERIES_20261203\work\HEXAGON_SERIES_D_GATE\zip`. Made by series_intake.py.
+Package: `(a local path)`. Made by series_intake.py.
 
 ## The text
 

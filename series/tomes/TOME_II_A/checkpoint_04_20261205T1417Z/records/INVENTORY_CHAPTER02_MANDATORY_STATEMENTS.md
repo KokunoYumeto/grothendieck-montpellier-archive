@@ -6,7 +6,7 @@ Exactly34 retained rows. This is a statement-only handoff, not a chapter draft a
 
 For smooth X over a perfect field k of characteristic p, a line bundle underlying a locally free crystal on X/W(k) has zero first crystalline Chern class.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_claims.json:23760-23852`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_claims.json:23760-23852`.
 
 Retained source status: claim or conjecture recorded by source. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -18,7 +18,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 The page proposes that vanishing of its displayed first Chern obstruction is also sufficient for an invertible module to arise from the indicated crystal/stratification topos.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_claims.json:23854-23946`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_claims.json:23854-23946`.
 
 Retained source status: claim or conjecture recorded by source. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -30,7 +30,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 Determine the points of the various topoi in the initial comparison diagram.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_claims.json:32967-33066`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_claims.json:32967-33066`.
 
 Retained source status: claim or conjecture recorded by source. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -42,7 +42,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 A bounded-below differential complex yields the formalization hypercohomology comparison and its spectral sequence when the pro-limit and flatness assumptions hold.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_claims.json:4518-4635`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_claims.json:4518-4635`.
 
 Retained source status: claim or conjecture recorded by source. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -54,7 +54,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 Flatness of X/S alone is proposed to ensure cohomology commutes with all diagonal neighbourhood pullbacks and induces a stratification.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_claims.json:4637-4751`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_claims.json:4637-4751`.
 
 Retained source status: claim or conjecture recorded by source. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -66,7 +66,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 For smooth X over a Q-scheme S, the linearized relative de Rham complex resolves the structure crystal, so infinitesimal cohomology agrees with de Rham hypercohomology.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_claims.json:4753-4852`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_claims.json:4753-4852`.
 
 Retained source status: claim or conjecture recorded by source. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -78,7 +78,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 The non-PD stratification/infinitesimal cohomology of an ordinary abelian scheme over the indicated Artin base vanishes in degrees above its dimension; thus it cannot be the desired Weil cohomology.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_claims.json:4854-4966`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_claims.json:4854-4966`.
 
 Retained source status: claim or conjecture recorded by source. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -90,7 +90,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 Determine points of the different connection, stratification, infinitesimal and PD topoi in the diagram. This is a question, not an asserted equivalence with Zariski points.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:9849-9886`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:9849-9886`.
 
 Retained source status: claim or conjecture recorded by source. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -102,7 +102,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 The page proposes necessity and sufficiency of vanishing of a displayed first Chern class for an invertible module to arise from the relevant crystalline topos. Its coefficient group and superscript are not secure.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:9953-9990`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:9953-9990`.
 
 Retained source status: claim or conjecture recorded by source. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -114,7 +114,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 For a bounded-below differential complex, formalize termwise and compare hypercohomology with the original complex; use spectral sequences of the resulting bicomplex. Commuting cohomology with inverse limits requires vanishing of the relevant R^1 lim (e.g. suitable Mittag–Leffler systems).
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1499-1548`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1499-1548`.
 
 Retained source status: claim or conjecture recorded by source. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -126,7 +126,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 Find hypotheses under which formal-diagonal pullback commutes with cohomology of the formalized complex, so its V^i are stratified modules; the page proposes flatness of X/S as a sufficient model.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1550-1594`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1550-1594`.
 
 Retained source status: claim or conjecture recorded by source. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -138,7 +138,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 Under the formalization and convergence hypotheses, a bounded-below differential complex gives the displayed spectral sequence from stratification cohomology of its formalized cohomology sheaves; concentration in one row gives the stated comparison.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1596-1640`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1596-1640`.
 
 Retained source status: claim or conjecture recorded by source. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -150,7 +150,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 The earlier run proposes auditing the bicomplex and R lim terms separately to identify exactly where Mittag–Leffler and boundedness enter.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1642-1687`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1642-1687`.
 
 Retained source status: documented proposal or partial source programme. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -162,7 +162,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 For a smooth morphism over a Q-scheme, formalization of the relative de Rham complex resolves the structure crystal; hence infinitesimal/stratification cohomology agrees with relative de Rham hypercohomology.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1689-1736`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1689-1736`.
 
 Retained source status: claim or conjecture recorded by source. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -174,7 +174,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 On A^1 over F_p, the usual differential complex has H^0=F_p[t^p] and H^1=F_p[t^p]t^(p−1)dt, diagnosing why the characteristic-zero Poincaré argument cannot be transported verbatim.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1738-1781`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1738-1781`.
 
 Retained source status: documented proposal or partial source programme. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -186,7 +186,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 The hope that non-PD infinitesimal cohomology over characteristic p or W(k) supplies the desired p-adic cohomology is explicitly retracted. The page cites ordinary abelian varieties with vanishing in degrees above their dimension and contrasts this with de Rham and the expected Betti numbers.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1783-1833`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1783-1833`.
 
 Retained source status: claim or conjecture recorded by source. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -198,7 +198,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 Compare the early failure of the non-PD p-adic site with the later explicit withdrawal of ordinary stratification for characteristic-p Gauss–Manin cohomology.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1835-1881`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:1835-1881`.
 
 Retained source status: documented proposal or partial source programme. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -210,7 +210,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 Make an internal comparison between the requested coefficient/Leray formalism and the formalization spectral sequences, and the later criticism of basic Monsky–Washnitzer complexes.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:2245-2297`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:2245-2297`.
 
 Retained source status: documented proposal or partial source programme. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -222,7 +222,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 The earlier run proposes separate audits of integral/torsion/rational invariants, base-change maps and the two proposed sites of liftings.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:2708-2761`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_items.json:2708-2761`.
 
 Retained source status: documentary record; no separate printed theorem. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -234,7 +234,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 Use the augmented principal-parts resolution, commute cohomology with the inverse system and identify flatness from exactness of the formalized de Rham complex.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_problems.json:590-664`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_problems.json:590-664`.
 
 Retained source status: documented proposal or partial source programme. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -246,7 +246,7 @@ Existing Chapter1 component labels (if any): prop:transport-contraction. Histori
 
 Hope the infinitesimal/stratification cohomology is the desired p-adic theory, even for smooth projective varieties; then record “C’est faux”.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_problems.json:666-731`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_problems.json:666-731`.
 
 Retained source status: native question assessed. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
@@ -258,7 +258,7 @@ Existing Chapter1 component labels (if any): none. Historical event IDs: none re
 
 Compute stratification cohomology from diagonal neighbourhoods; make formalization act on differential-operator complexes; construct the cover of the final topos object.
 
-Source: `grothendieck_archive_transcription_20261110/research_returns/DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_problems.json:1749-1807`.
+Source: `DOSSIER_CRISTAUX_DESCENTES_final_20261127T0005Z_unzipped/DOSSIER_CRISTAUX_DESCENTES_problems.json:1749-1807`.
 
 Retained source status: documented proposal or partial source programme. Current disposition: Current tome placement and re-derivation pending; source status preserved separately.
 
