@@ -29,5 +29,5 @@ Each tome's newest return; checkpoints are work in progress, a final is the fini
 
 - **TOME_II_A**: newest **the series run's checkpoint 07 (20261207T1647Z)** -> `tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_07_20261207T1647Z`
   PDFs: [TOME.pdf](tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_07_20261207T1647Z/TOME.pdf) (203 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_07_20261207T1647Z/TOME_WITH_HIS_TEXT.pdf) (216 pp)
-- **TOME_II_B**: newest **its own run's checkpoint 21 (20261206T0749Z)** -> `tomes/TOME_II_B/checkpoint_21_20261206T0749Z`
-  PDFs: [TOME.pdf](tomes/TOME_II_B/checkpoint_21_20261206T0749Z/TOME.pdf) (480 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_B/checkpoint_21_20261206T0749Z/TOME_WITH_HIS_TEXT.pdf) (485 pp)
+- **TOME_II_B**: newest **its own run's checkpoint 27 (20261207T0423Z)** -> `tomes/TOME_II_B/checkpoint_27_20261207T0423Z`
+  PDFs: [TOME.pdf](tomes/TOME_II_B/checkpoint_27_20261207T0423Z/TOME.pdf) (560 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_B/checkpoint_27_20261207T0423Z/TOME_WITH_HIS_TEXT.pdf) (565 pp)
