@@ -552,3 +552,103 @@ Scheduled cumulative checkpoint; work continues after saving. Incoming001–006 
 
 
 The full outgoing45 message and post45_work retention/audit records give the bounded native decision, paired edit, reader closures and explicit evidence gaps. Main433 is in progress. Capture and saving await their actual receipts.
+
+## Checkpoint45 saved and work continued
+
+All three ordinary ZIP parts were confirmed at15:29:25UTC, after the complete capture began at15:25:00.455394UTC. The exact34168 physical-member union and19942 authenticated original-input references were verified, with3565 logical pages in each language and the four current PDFs physically retained. The complete source-exclusion scan found no forbidden full source payload. Exact part identities, the initial failed transfer and its isolated successful retry, metadata confirmation, outgoing Drive copy and next due16:14:25UTC are in post45_work/checkpoint45_delivery/CONFIRMATION.json and its adjacent receipts. Earlier checkpoints remain unchanged. Global counts remain432 decisions,675 EXTRA,304 French changes,8951 English changes,1164 flags,186 remaining,1946 check events and0 FULL_READ. Main433 continues; this is not final delivery.
+
+## Scheduled checkpoint46 preparation
+
+The bounded main433 coend identity and three adjacent115/004 decisions are recorded, with paired line50 and54 edits, separate full-faithfulness counterexamples and preserved reader disagreement. Counts:433 main,678 EXTRA,306 FR changes,8953 EN changes,0 FULL_READ,1168 flags,187 remaining,1950 check events. The outgoing46 message and cumulative retention records give the native/context status, gaps and next work. Capture and saving await their actual receipts.
+
+## Checkpoint46 saved; continuation
+
+All three ordinary ZIP parts were durably confirmed2026-12-07T16:18:41+00:00. They contain the complete verified member union; all3,565 paired pages are represented and four current PDFs are ordinary members. Whole capture1,226,951,561bytes SHA2560088336e2c6834e64ec5e79eb66637594b3a9253f5fe6360eee1d1c2953229ba; saved parts total1,232,420,953bytes. The final confirmation, all actual failed/successful transfer results, capture/source-exclusion/partition readbacks and outgoing receipt are preserved under post46_work/checkpoint46_delivery. Only explicitly failed byte transfers were retried, never a successful or uncertain commit. Earlier completed checkpoints remain unchanged.
+
+Next47 is due17:03:41UTC. Continue the115/004 incidental Hom index and free L, then main434 and following rows. The471 reader resumes51 unviewed H tiles; the15 later431 gap/exclusion rechecks are separately released after root authentication. Neither these contexts nor this save adds FULL_READ credit or asserts final completion. Latest post-save telegram poll still found incoming001–006 only.
+
+## Checkpoint47: completed evidence and conditional mathematical refinements
+
+The main queue remains at VI-000434. Four independent mathematical checks are appended; counts are433 main decisions,678 EXTRA,306 FR changes,8953 EN changes,0 FULL_READ,1168 reading flags,187 remaining and1954 check events. No source line or manuscript decision is newly committed here. The complete outgoing47 message and retained own proof notes give the counterexamples, refinements and source metadata.
+
+The exact attached-text candidate for434 is157-4/279L8, manuscript9; the prior unlocated plan is superseded. Both FR and EN preserve the uncertain verb, and native4-versus4a remains pending. The edited Cor2.2 parenthesis fails the W=nonemptiness counterexample, but mathematics cannot choose a manuscript mark. On115/004, the ordinary-presheaf counterexample and the valid represented double-presheaf interpretation must both remain until xi and the ambient category are established. For435/436, the exact restriction criterion is retract coverage; initial-presheaf reflection requires only nonempty comma categories. No unseen marginal qualification is supplied.
+
+H is complete as159 accepted pairs out of162 original requests, with H018/H134/H144 excluded; D2 remains separate. All15 later rechecks and4 E4 comparisons authenticate. RootJ2,K7,L001 are completed source-aware observations; L002 has no saved physical or literal record and remains excluded. A new recheck must not backfill it. H capsule003's malformed62-character digest in the completion report failed strict comparison; its actual64-character digest matches both earlier authenticated HOLD anchors. The original report and correction remain distinct.
+
+The interval of unavailable execution delayed the17:03:41 scheduled checkpoint. The current OUT and all11 private roots are present;2,600 symlink checks found none broken. Full byte authentication is recorded separately. The /tmp root alias was absent and was recreated to the unchanged task tree. Five original archive symlinks had lost their /dev/shm targets; their exact original bytes are restored and verified before launch, without changing their links or source contents. This was not a wholesale workspace deletion and no absent physical account was reconstructed from memory. The failed probes, exact path findings, original-input receipts and source-authentication limits remain in the private evidence. No earlier completed checkpoint was overwritten, renamed or deleted.
+
+The new cumulative capture retains all current private files through frozen exact snapshots/reuse and the actual collector. Capture and durable saving are established only by their later actual receipts. Final book integration, all first-only readings and the two final complete validators remain outstanding; work continues after the checkpoint.
+
+## Checkpoint47 saved; continuation
+
+All three ordinary ZIP parts were durably confirmed at 2026-12-07T18:22:46+00:00. Their complete member union and byte readbacks passed. The whole capture is 1,268,107,909 bytes, SHA-256 5aef14eb27df6a47cabc6ed72b889ed3861cb86235fe061d93f961e9eefe7d18; the saved parts total 1,273,802,679 bytes. All 3,565 French pages and 3,565 English pages are represented logically, and the four current PDFs are ordinary members. The source-exclusion check read 38,479 physical members against 7,178 source hashes and found no complete forbidden payload. Actual receipts and the outgoing copy at the top level of My Drive are retained in post47_work/checkpoint47_delivery. This work did not overwrite, rename or delete an earlier completed checkpoint.
+
+Counts remain 433 decisions, 678 EXTRA, 306 French changes, 8,953 English changes, 0 FULL_READ, 1,168 flags, 187 remaining and 1,954 check events. The four new mathematical events do not close VI-000434 or settle the notation on115/004. Checkpoint48 is due at19:07:46 UTC. Continue with the native parenthesis on157-4/279, then pending115 incidental checks and rows435/436. The base of157-4/279 is “places”; this bounded review earns no first-only FULL_READ credit. The unavailable named volatile watch array is explicitly documented; no intermediate raw probe receipts were fabricated. The latest post-save telegram poll still contains001–006 only.
+
+## VI-000434: native parenthesis located and recorded
+
+The report pointer to chapter XVI, manuscript page 9, Corollary 2.2 is positively bound to 157-4/279, line 8. Its original 114/004 cue and truncated ending remain preserved. The French verb is now équivaut and the paired English says is equivalent. The manuscript reference remains Loc 4: the native closeup has no adjoining a. The preceding Loc 4a label has an additional low loop.
+
+The independent mathematical proof supplies a counterexample to the full-axiom equivalence, using all functors between nonempty categories together with the identity of the empty category. Finite forward coproduct closure and filtered-colimit stability imply arbitrary Loc 4a; the separate Loc 4b reflection condition is still needed for full Loc 4. No absent letter is inserted to repair the assertion.
+
+The separate ink47a reader independently saw a standalone numeral in A005 but did not settle the parenthesis verb; its suffix and looped-glyph alternatives remain unchanged. The verb decision uses the source-aware root comparison M007/M008, at medium confidence. All actual physical/literal clocks, failed captures, the A001 strict exclusion and its nonetheless valid physical-before-literal ordering remain recorded. This places-based page earns no FULL_READ credit. Rows 435/436 and the pending 115/004 incidental scope checks remain active work.
+
+## Checkpoint 48 held preparation
+
+VI-000434 is committed at 157-4/279, line 8: équivaut / is equivalent, with the manuscript Loc 4 retained and its mathematical overstatement flagged. The positive attachment binding preserves the original truncated report cue. Four individual JPEG closeups record the reference, verb, same-page comparator and preceding 4a label. Counts are 434 decisions, 678 EXTRA, 307 French changes, 8,954 English changes, 0 FULL_READ, 1,169 flags, 187 remaining and 1,955 check events.
+
+The independent ink47a packet is sealed with 23 physical-before-literal observations, its original A001 strict exclusion and all actual failures intact. Root source-aware observations are separate. The 114/005 margin has four complete root views but no new 435/436 decision yet; its lexical doubts and unnamed qualification remain. Pending 115/004 scope work remains explicit. Checkpoint 48 is due 19:07:46 UTC; actual capture and durable confirmation will be recorded separately. Latest incoming Telegram remains 006.
+
+## Checkpoint 48 saved; continuation
+
+All three ordinary ZIP parts were durably confirmed at 2026-12-07T19:11:47+00:00. Their exact member union and saved-byte readbacks passed. The whole capture is 1,290,768,916 bytes, SHA-256 e1b158ecceb5170cfe352e035884b634be438d415b0fa1a5081569d4760d2a46; the saved parts total 1,296,553,452 bytes. All 3,565 French pages and 3,565 English pages are represented logically, and the four current PDFs are ordinary members. The complete physical-source exclusion read 39,074 members against 7,178 source hashes and found no complete forbidden payload. Actual receipts and the hash-verified outgoing copy at the top level of My Drive are retained in post48_work/checkpoint48_delivery. Earlier completed checkpoints were not overwritten, renamed or deleted.
+
+Counts remain 434 decisions, 678 EXTRA, 307 French changes, 8,954 English changes, 0 FULL_READ, 1,169 flags, 187 remaining and 1,955 check events. VI-000434 is committed; the next main rows are 435/436. The four new margin observations are retained but are not yet decisions. The pending 115/004 formulas still require their precise notation and ambient categories to be distinguished. The latest post-save Telegram poll contains 001–006 only. Checkpoint 49 is due at 2026-12-07T19:56:47+00:00.
+
+## Rows435–436 and 115/004 native scope checks
+
+Rows435 and436 are decided open on the same petit.|petite margin occurrence at114/005 line44. The notes row is linked to435, so one physical uncertainty is retained. The qualification remains unnamed; no Loc4 label or mathematical repair is supplied. Separate ink114005_first49 retains all nine original readings, including uncertainty in the NB raised-f mark and overwritten arrows. Those body issues remain active native work.
+
+Five115/004 EXTRA records retain the written composite-Yoneda sentence, evaluation notation, internal-Hom factorization, underbrace argument order, and lower canonical map. The composite fails under the earlier ordinary definitions although N itself is fully faithful. Represented formulas in a larger presheaf category are valid counterparts, but their missing ambient/evaluation conventions are not invented. The native underbrace reverses the prime-bearing argument; the page keeps that order. Eleven separately reviewed mathematical check events preserve the proofs and finite counterexamples. French and English source bytes remain unchanged, with68 and79 paired lines respectively. No FULL_READ credit is claimed.
+
+The remaining115/004 line39 typing and line77 repetition, plus114/005 affirmative NB and relation-chain small marks, continue after this registration. Earlier failed L002 and unavailable G102 remain excluded; guide G101 retains its limited raw-response qualification.
+
+## 114/005: looped superscript in the NB
+
+The plain star beside f at line17 is replaced in both languages by an explicit alpha-or-a uncertainty, alpha first. Fourfold target B005 has a closed loop and diagonal leg; fourfold same-page B006 has a clear radiating star. The separate ink reader had already left the NB mark uncertain, with its own candidate order, which remains preserved. Entry12 example12_1 was examined in two bounded native panels; its inferred-star example does not authorize choosing this mark by expected mathematics.
+
+The functor meaning remains open. The terminal-comma counterexample applies if this notation denotes ordinary presheaf restriction, but an unconditional author-error attribution is withheld while that interpretation is unresolved. The separate later stars, the top question, and the unnamed margin are not conflated with this occurrence. Both source leaves retain68 aligned lines; no FULL_READ credit is claimed.
+
+## Checkpoint 49 capture scope
+
+The actual pre-capture poll still contains incoming telegrams 001–006 only. All private writers are held and the root has finished the preceding source and ledger work. Counts at this hold are 436 main decisions, 684 EXTRA records, 308 French changes, 8,955 English changes, 1,177 flags, 189 remaining occurrences, 1,974 check events and no FULL_READ credits.
+
+Rows 435–436 share the unresolved petit./petite margin occurrence. The NB raised-f mark is now explicitly alpha-or-a in both languages; its meaning remains open. Five 115/004 native scope/order checks and eleven mathematical events preserve the ordinary-versus-represented distinction and the composite-Yoneda counterexample. The original failed or unavailable observations remain excluded, and the new 114/006 ink packet discloses its failed A008 save and separately clocked recheck. Its bottom 562 pixels remain unviewed.
+
+The verified twelve redundant input chunks were removed without touching complete originals, evidence, or any checkpoint. The fixed capture floor is unchanged. This capture is cumulative over all seven selected work roots and twelve registered private roots. After delivery, continue native work on 437–440 and the remaining 114/005 and 115/004 issues; the checkpoint is not a stopping point.
+
+## Checkpoint 49 saved; continuation
+
+All three ordinary ZIP parts were durably confirmed at 2026-12-07T20:01:39+00:00. Exact member-union verification, complete physical-source exclusion and saved-byte readbacks passed. Whole capture: 1,311,420,637 bytes, SHA-256 33aebfa1d7fa1375f1151a246e2d8777d2bb5fcf1fad7e8705f331f96964de4a. Saved parts total 1,317,301,038 bytes. Actual receipts and the hash-verified outgoing copy at the top level of My Drive are documented in post49_work/checkpoint49_delivery. Earlier completed checkpoints were not overwritten, renamed or deleted.
+
+Counts: DECISIONS 436, EXTRA 684, CHANGES_FR 308, CHANGES_EN 8955, FULL_READ 0, READING_FLAGS 1177, REMAINING 189, CHECK_EVENTS 1974. Continue from VI-000437 without repeating committed435/436. Review the sealed114/006 native and mathematical packets, finish lower native context and preserve the excluded A008/fresh R_A008 distinction. Continue the unresolved114/005 chain/raised-f interpretation and115/004 lines39 and77. French and English stay paired; no FULL_READ or final-complete credit is inferred. The latest post-save Telegram poll was consumed through 6. Checkpoint 50 is due at 2026-12-07T20:46:39+00:00.
+
+##114/006 rows437–442 and five incidental native checks
+
+Six ordered main rows are registered. The opening now preserves ne|va and suppose|supposer, with the separate ink reader’s preference first and root’s different preference retained in the evidence. The English preserves the restrictive/future alternatives. The hypothesis states both faithfulness and conservativity; the general separating-family warning does not establish an author error, and balanced categories are an explicit qualification. The cancelled condition cue retains que|qui. Its duplicate440 points to438;439/442 preserve the short cue without inventing a theorem, and441 retains the explicit property pair. Eleven mathematical events remain conditional lemmas, not universal quantification read into the manuscript.
+
+Five incidental records distinguish the first double-headed lim from the later left-headed lim, change alors to the observed donc, preserve le|forall with the observed dans, keep à|colon, and retain veut-on|va-t-on. All seven changed French lines/events are carried into the English, with35lines in both leaves. The separate ink packet has20 acknowledged bounded observations; the earlier failed A008 remains excluded, and no earlier reading is backfilled. Base places gives no PartB FULL_READ credit.
+
+Pending native issues remain: crowded i* soit/cancellation, the lower question’s verb ending, and the final line29 category capital and descriptor. Its bottom panels were read, but no expected category name is supplied. These are active continuation work, not completed judgments.
+
+For checkpoint50 capacity, root executed only the independently reviewed five-file RAM-cache transition at20:27:18–20:27:30. All five aliases now resolve to their exact authenticated ext4 originals; only five redundant RAM copies were unlinked. All seven authoritative archives were reverified, and no earlier checkpoint was changed. Actual transition RESULT SHA c0d1a3fec45ff19164840494c136b71229b99c79dafe9d91e10d3698cf3e2065. Whole50tmpfs/parts50ext4 requires its separately reviewed live guards; this transition itself did not capture or save50.
+
+##Checkpoint50 preparation
+
+The completed437–442 registration and five114/006 incidentals give {"DECISIONS": 442, "EXTRA": 689, "CHANGES_FR": 315, "CHANGES_EN": 8962, "FULL_READ": 0, "READING_FLAGS": 1188, "REMAINING": 194, "CHECK_EVENTS": 1996}. The actual incoming poll still ends at006. All twenty separate-ink observations and22root target/guide observations retain their actual acknowledgments and limitations. The three requested mathematical packets, cache-transition review and actual action receipts, and independently accepted split-placement runtime are included in the held cumulative scope. The opening and cancelled-clause alternatives are kept without mathematical repair; the first lim double head is now read explicitly.
+
+Continue the remaining114/006 native issues (crowded i* soit cancellation, lower supposer ending and line29 category capital/descriptor), then ordered VI-000443–444 at positively bound115/011 and445–450 at113/012–013. The new mathematical packet covers441–450 but only441–442 have native decisions. Also continue114/005 raised-f interpretation/equivalence-chain marks and115/004 lines39 and77. Preserve all source-exposure/failure qualifications, pair French and English edits, and do not infer FULL_READ or final-complete credit.
+
+### Preserved attempt01 and attempt02 correction
+
+Attempt01 failed at locked_inventory on2026-12-07T20:43:51.657402+00:00 because the collector excludes the immutable one-byte refusal-test filename rollback.sqlite3-wal. No canonical post50_work, snapshot, capture, partition or remote save was created by that attempt. The original fixture and all failure records remain preserved. A separately reviewed attempt02 retains the exact fixture through a hash-bound eligible alias and explicit original-path restoration mapping, without changing collector/writer exclusions. All nine failed01 originals have exact readonly preservation copies and remain pinned. The original20:46:39UTC due floor remains unchanged; preparation and review have delayed checkpoint50, with no idle-time exclusion. Actual capture and saving remain to be performed.

@@ -426,3 +426,39 @@ Entries 04, 06 and 09 and images 04_5 (native left tile), 06_8 and 09_1 were ope
 ### Main432
 
 Entries08 and18 with native08_5 and18_1 pictures reinforce stroke counting and distinct final downturns. The same-cote113/012 comparison is more directly useful than cross-notebook letter generalization. The target side branch still admits a fused s, so both endings remain. A truncated guide-image emission and the P007 raw-save overlength failure remain in the evidence; no original account was rewritten.
+
+### Main433 and incidental115/004 checks
+
+Actually inspected entries01,06,09,21 and native reference images01_4,06_8,09_1,21_3. Entry01 example4 directly changes the barred maps-to to the bare arrow. Entry06 prevents supplying marks from mathematical convention; entry09 distinguishes upper/lower ordering but does not settle the vertical lower-arrow label. Entry21 supports attention to actual detached accents, without overriding fresh D002 uncertainty. The first four-guide emission was unavailable because truncated; each retained actual result was later emitted alone with its own first-available clock and its exact bytes checked. Guide01_4 and21_3 were bounded native left crops, with right-side clipping explicitly retained.
+
+### Post46 native comparisons and scope
+
+Entries07 and13 and their native reference images were actually inspected. The07 example was a bounded native crop with20pixels clipped at both sides; the13 example was shown at native700×171. Their letter structures inform comparison but do not establish a uniform hand across notebooks. RootJ001 provides same-page A/B comparators; J002 and the separate E004 later comparison favor a compressed B-like target while retaining the D/Delta-like silhouette alternative. No expected Hom type changes the ink. L001 separates a detached prime from a raised stacked-and-hooked mark; xi is only a provisional shape label, not a mathematical definition. L002's unacknowledged physical-save attempt has no resulting physical file and is excluded forward. Root's upper/lower context and the represented alternative prevent an unsupported author-error verdict on the lower exponential formulas.
+
+### VI-000434: small marks and word skeleton
+
+Entries 06 and 08 were opened with actual bounded native examples 06_8 and 08_6. Entry 06 reinforces distinguishing a present mark from a desired one; the target parenthetical numeral has no added loop. Entry 08 supports the descender comparison, but the deciding comparator is the clearer repeated word on the same target page. The independent reader’s unresolved alternatives are preserved and are not represented as unanimous confirmation.
+
+### Checkpoint 48 evidence preservation
+
+The twelve-word limit accepts the eleven-word physical accounts without exception. Delayed raw-file persistence in A001 is preserved separately from its valid physical-save-before-literal order. The independent reader’s unresolved alternatives are kept alongside the later source-aware root choice, not summarized as agreement. Rotated 114/005 views remain native or enlarged, below 700 pixels in both dimensions; the specific guide 22 picture check remains pending before final registration.
+
+### Margin and raised-mark checks after48
+
+Entry22 helped by turning the marginal word level and counting its terminal fleck; it did not settle abbreviation versus e. The source-aware root and separate ink reader agree only to preserve the ambiguity. On115/004, enlarged same-page views distinguish prime positions from stacked xi-like marks; proofs are kept conditional where the ambient convention is missing.
+
+Entry12 and same-page fourfold views distinguished a radiating star from a looped alpha/a candidate without resolving the latter by mathematical expectation. The separate reader’s contrary candidate ordering remains available.
+
+### Checkpoint 49: independent alternatives and scope
+
+Turning the margin level preserved its terminal abbreviation/e ambiguity. A distinct same-page star prevented a plain-star transcription from overruling the closed loop in the NB. Entry12’s inferred-star example was kept separate from a stroke-based decision. The mathematical reproof distinguishes the fully faithful Hom construction from its non-Yoneda composite and states exactly which larger represented setting makes the later formulas valid. Neither proof supplies a missing stroke or ambient convention.
+
+##114/006 guide feedback50
+
+Entries08/20 prevented grammatical completion of the low word endings and preserved a possibly obscured i. Entry05 retained cancellation without erasing readable text. Entry06 counted a distinct roof and lowered suffix; clipped G005 was not used, and fresh G006 is separately recorded. Entry01’s small right arrowhead comparison mattered: root I006 found the right head missed by the earlier wider independent view, so the first lim keeps its actual double head. The two lim occurrences are not normalized to one another. A same-notebook clearer ne/va and finite/infinitive ending comparator would help the remaining opening ambiguity.
+
+##Checkpoint50 method note
+
+The small right arrowhead was resolved only by a tight4x crop after the wider separate reading had missed it. Keep the two limit occurrences distinct. Word-ending disagreements remain explicit and candidate order is not presented as unanimous. No cropped guide or earlier failed observation is upgraded by a later successful display.
+
+The diagnostic fixture filename must remain reconstructible without silently omitting it or relaxing normal exclusions. The failed01 actual result and every original sealed packet remain unchanged. The independent reviewer's first readonly-copy timing assertion failure is also preserved separately from its successful later check.
