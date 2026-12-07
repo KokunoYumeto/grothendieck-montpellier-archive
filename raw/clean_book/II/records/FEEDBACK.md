@@ -246,3 +246,20 @@ The UTC capture 2026-12-07T09:30:00.000658+00:00 contains 17,994 admitted number
 ## Checkpoint 54
 
 The UTC capture 2026-12-07T10:15:00.001661+00:00 contains 18,444 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 55
+
+The UTC capture 2026-12-07T11:00:00.842429+00:00 contains 18,901 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 60
+
+The UTC capture 2026-12-07T14:45:00.927663+00:00 contains 19,946 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+Photo comparisons on 93/191–196. In sheet 05 example 7 the tall stems remain distinct above the diagonal hatching. At II-020324 the cancellation instead repeats waves continuously across the word: those waves supply no trustworthy letter count. In sheet 08 example 1 the small movements above the italic baseline survive a flat connector; at II-020340 they justify reading a possible conna- but do not settle the accented i or final t. At II-020341 a small point below the slashes cannot establish which abbreviation of généralement was written. Sheet 06 example 2 separates superscript from a nearby spur; here the locale of the point is clear but its attachment is not. At II-020344 rotating the left margin, as in sheet 22 example 1, places the two crossed strokes after sauf zéro; the cancellations of the main paragraph are elsewhere. Sheet 15 example 3 distinguishes the high added stroke from an earlier letter only where their trajectories separate. At II-020321 the crossed draft and later étale share part of an upright, so the upper stratum alone does not recover the deleted adjective.
+
+
+## Checkpoint 61
+
+The UTC capture 2026-12-07T15:30:00.001645+00:00 contains 20,619 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.

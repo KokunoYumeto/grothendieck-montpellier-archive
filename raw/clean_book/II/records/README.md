@@ -358,3 +358,22 @@ The UTC capture 2026-12-07T09:30:00.000658+00:00 contains 17,994 admitted number
 ## Checkpoint 54
 
 The UTC capture 2026-12-07T10:15:00.001661+00:00 contains 18,444 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 55
+
+The UTC capture 2026-12-07T11:00:00.842429+00:00 contains 18,901 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+## Telegrams 007 and 008
+
+Both numbered messages were read from the designated Google Drive folder on 7 December. Telegram 007 discontinued all individual-file deposits. Telegram 008 confirmed the 45-minute schedule. The team now retains working files locally and publishes only the whole scheduled checkpoint, in transport pieces where the provider requires them, with the outgoing telegram prescribed by the original prompt. OPEN_DECISIONS.md records the 11:44–14:11 UTC interruption, four unavailable complete cuts, and verification of the recovered archive and edition.
+
+
+## Checkpoint 60
+
+The UTC capture 2026-12-07T14:45:00.927663+00:00 contains 19,946 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 61
+
+The UTC capture 2026-12-07T15:30:00.001645+00:00 contains 20,619 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.

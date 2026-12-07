@@ -3508,3 +3508,8 @@ CP43: Long page verticals cannot decide local deletion. Repeated m.u. bodies agr
 
 
 Checkpoint44 retains whole43agent histories, complete actual43closure and docs failure/repair records, and current source-backed bilingual work. All2690physical pairs and63historical paths were checked again. Book policy remains historical/unchanged. The final external-history code retains every guard; production44preservation/package/save are separate actual actions. Continue only after actual save.
+
+
+## Continuation45 actual guide use
+
+For29/069,194,197, entries05,06 and08 were opened; actually displayed examples included05_7,05_5,06_4,08_4,08_5 and08_9. Separating cancellation strokes from original strokes helped retain the visible lowered mark after canceled f and avoid certifying obscured original letters. Example08_4 supported looking for a q descender in canonique, but did not license inventing its covered middle letters. Saved same-page/cote comparisons supported the1in canceled pi_1(U_1), the cap-shaped intersection on194 and the induit skeleton on194. The guide did not settle the blackened superscript or canceled varphi on197; those are checked-indecipherable. Agent packets retain their own actual guide images and whether each comparison changed a reading.

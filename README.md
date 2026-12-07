@@ -26,12 +26,12 @@ One run per book checks every listed doubtful place against the scan, reads agai
 | Book | State |
 |---|---|
 | The front door | **Finished.** Every listed doubtful place decided on the scan, every page read again beside its scan. |
-| Book I | In progress: 18,075 of 20,800 listed places decided on the scans (87%), 3,840 of them kept open, where the ink does not settle the reading. |
-| Book II | In progress: 18,457 of 21,177 listed places decided on the scans (87%), 7,990 of them kept open, where the ink does not settle the reading. |
+| Book I | In progress: 18,107 of 20,800 listed places decided on the scans (87%), 3,844 of them kept open, where the ink does not settle the reading. |
+| Book II | In progress: 20,632 of 21,177 listed places decided on the scans (97%), 9,651 of them kept open, where the ink does not settle the reading. |
 | Book III | Its run is finishing the four forms first; the decisions on the scans follow (11,440 places). |
 | Book IV | Its run is finishing the four forms first; the decisions on the scans follow (14,309 places). |
 | Book V | In progress: 4,574 of 14,451 listed places decided on the scans (32%), 1,955 of them kept open, where the ink does not settle the reading. |
-| Book VI | In progress: 400 of 27,365 listed places decided on the scans (1%), 12 of them kept open, where the ink does not settle the reading. |
+| Book VI | In progress: 432 of 27,365 listed places decided on the scans (2%), 15 of them kept open, where the ink does not settle the reading. |
 | The workshop | **Finished** (6 December). All 5,343 listed places decided on the scans, 2,340 of them kept open, visibly uncertain with the readings the ink allows; every page read only once was read again in full. |
 
 A snapshot of the whole project on 17 November 2026: [status/STATUS_2026-11-17.html](status/STATUS_2026-11-17.html) (download it and open it in a browser).

@@ -404,3 +404,25 @@ The actual examples18/3 and21/4 help separate a low terminal component from a pr
 ### Post37: short marks and explicit inference
 
 Guide01/6 shows that a one-sided terminal thickening can be an arrowhead, but the151 upper thickening remains equally compatible with a pen start. Guide09/4 supports the115 barred-m sign through the lower shallow trough and upper straight bar. The tighter148 view distinguishes a low abbreviation point from the source’s expanded hyphenated wording. Same-page notation supports the compressed088 Fibsc and094 k only as disclosed inference. A cancelled symbol whose original outline remains unrecoverable is marked checked illegible with its Phi candidate retained.
+
+## Checkpoint42 native and guide-use feedback
+
+Nineteen individual root verification views supported the retained local readings and five paired changes. No guide image was newly opened in this reapplication; the historical target-specific guide uses and their limitations remain linked in each approved record. A single raised wave does not supply a separate leading numeral, and a count of continuation marks does not make all of their shapes round. Immediate physical records and explicit source exposure were useful for keeping those distinctions. The existing guide examples did not uniquely settle n/m/u or the crossed final letter. No historical timing, cognitive or vocabulary defect was repaired retroactively.
+
+## Post42 guide comparisons and bounded context
+
+Guide 01 example 3 was actually displayed at its native 700 by 70 size after an earlier output-truncated attempt. The physical account was saved before intentional comparison. Its poorly formed internal arrow shows why an existing shaft with a weak terminal turn can receive an inferred SENSE interpretation in a forced map context. That changed the provisional open conclusion for the 405 endpoint functor and withdrew the proposed open-arrow edit for the 425 named lifted morphism. Neither decision claims a visible full arrowhead or supplies a separate absent shaft.
+
+The actual native middle/right panels of Guide 08 example 4 and lower panel of example 6 reinforce counting descenders and low stroke groups. They support Plus précisément against Plus généralement on scan 400 because the latter requires an internal tall l not present in the observed word skeleton. These other-notebook examples are not direct same-word comparators.
+
+Guide 07 example 8 was viewed as a bounded native panel. Its flattened u versus a distinction does not resolve u versus v in the three scan 425 arguments. Those alternatives remain explicit despite the mathematical preference for v. The separate operator mu is not confused with its inner argument.
+
+Guide 22's leveling instruction was applied to the bounded N128 marginal cluster. The new clockwise 45-degree view, enlarged from its original native rectangle without reduction, supports the Ch group and low n/comma/m-like forms in the 411 NB margin. It confirms an attachment, not a reading of the whole note. The wider N36 context places encore at scan 400 line 20; the narrower old left-margin interpretation remains in its historical provisional record. Every new root account retains prior source exposure.
+
+### Main 431
+
+Entries 04, 06 and 09 and images 04_5 (native left tile), 06_8 and 09_1 were opened. The underline example supports tracing its independent extent; the small-mark example prevents adding an absent index; the relation example distinguishes upper-wave/lower-bar from the reverse order. No source change follows, and ambiguous adjacent marks remain explicit.
+
+### Main432
+
+Entries08 and18 with native08_5 and18_1 pictures reinforce stroke counting and distinct final downturns. The same-cote113/012 comparison is more directly useful than cross-notebook letter generalization. The target side branch still admits a fused s, so both endings remain. A truncated guide-image emission and the P007 raw-save overlength failure remain in the evidence; no original account was rewritten.

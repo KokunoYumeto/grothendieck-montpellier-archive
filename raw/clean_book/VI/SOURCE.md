@@ -4,6 +4,7 @@ The cleanup run of this book is still in progress: this is its state at its newe
 
 - Pages (7130 files, French and English): the book's text as it stood here on 6 December, with the pages of the run's checkpoints 24, 25, 26, 28, 30, 31, 32, 33, 34, 35, 36, 37, 38, 40, 41 laid over it in that order, so that each page stands as the newest of them has it.
 - Checkpoints 20 to 23, 27, 29 and 39 are not here: a page that changed only in them stands as the next checkpoint here has it.
+- Newest here (7 December 2026): checkpoint 45; its 141 pages laid over the text above, and the records taken from it (432 of 27365 listed places decided, kept-open included; 26933 left).
 - Records: from checkpoint 41 (each record from the newest checkpoint here that has it).
 - Books (LaTeX masters, style files and build logs of the PDFs in the release edition-2): CLEAN_BOOK_VI checkpoint 06 (`CLEAN_BOOK_VI_checkpoint_06.zip`).
 

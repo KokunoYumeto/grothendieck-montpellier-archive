@@ -1,3 +1,13 @@
+# Current continuation — Book I
+
+Updated 2026-12-07T12:24:18.328360+00:00. Continued from checkpoint 44; this is unfinished work. Book I is the priority following the user’s steering. All current central edits are committed through the resume45_root integration scripts. This chat has added 32 main decision rows. Current totals: DECISIONS=18,107, EXTRA=907, CHANGES_FR=12,801, CHANGES_EN=15,314, FULL_READ=531, CHECK_EVENTS=23,372, READING_FLAGS=5,362, REMAINING=12,915.
+
+All 2,375 supplied remaining scans were fetched from the designated Drive archive and verified by size and SHA-256. All 2,690 French/English page pairs are restored. The inherited 506 full rereads and 440 historical English reconciliations are carried, not credited anew. The original validator after the first page integration reported only missing decisions and four absent PDFs; a fresh snapshot validator accompanies this checkpoint. The two conflicting supplied-image hashes and missing historical witnesses are documented under recovery45. More reviewed pages are staged under work/ and remain uncredited until integration in queue order.
+
+## Earlier continuation record (historical counts)
+
+<!-- PREVIOUS_CONTINUATION_RECORD -->
+
 # Book I working edition
 
 17,966 of 20,800 original places and 109 of 109 added priority claims have decision records. All 506 required first-only full readings and 440 historical English reconciliations are carried from checkpoint 07. Documentary-only dispositions are distinguished in CHECK_EVENTS.tsv from examinations of manuscript ink.
