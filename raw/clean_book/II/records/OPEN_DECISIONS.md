@@ -400,3 +400,11 @@ Several listed places occupy the same letters. Each decision keeps its original 
 Editorial interventions in the printed apparatus preserve the status and order of the manuscript readings. On 136/48 the struck exact sequence is arranged across three lines. On 136/145 the parenthesized explanation of the displayed sum continues across lines. On 12/111 both full editions widen the heavily struck marginal paragraph so the reconstructed pen path and its text fit together. On 8/70 the English full form places the handwritten proof comment, with its pilcrow, in a labeled note before the proof. These presentation records can be replayed against the unaltered diplomatic text.
 
 The four failed chat attachments and the two received files are identified in the intake entry above. The later comparison of all five original archive distributions in the entry for telegrams 003 and 004 resolved the outstanding source checks in the earlier entries.
+
+## Reading and restoring the final ZIP
+
+The four corrected books, their masters and logs, the editorial tables, all 4,386 page texts and all 39,495 public photographic details have ordinary ZIP paths. Older working revisions retain their filenames and SHA-256 values in the cumulative inventory. A reader can select an embedded historical file without the supplied originals. Full reconstruction of source-derived working material uses the originals named in the inventory.
+
+The archive has more than 65,535 entries and uses ZIP64. Python 3.13 launches its embedded reader directly. Python 3.11 and 3.12 users can use the portable command in `RESTORE.md`. The test in `evidence/part_d/verification/ZIP_READER_TEST.json` recovered the same three current and historical files through both routes, including the 134,224-byte contributor receipt.
+
+The publication procedure first offers the entire final ZIP to each service. If a service reports a per-file size limit, its downloaded parts reconstruct that same ZIP. The native part ZIPs carry the assembly program and expected digests. Drive files whose names end in .001, .002 and so on are consecutive raw byte ranges. Concatenate them in numerical order. The final archive has the same SHA-256 through either distribution.
