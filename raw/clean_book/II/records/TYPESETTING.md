@@ -1,13 +1,126 @@
-# Book II typesetting
+# Book II · Typesetting record
 
-The table gives the latest accepted Part R editions. The chronological record below includes earlier builds and the findings that led to their revision.
+Each corrected PDF contains all 2,193 source leaves. The figures below use PDF page numbers counted from the title page. The full editions retain the manuscript alternatives and the reconstructed additions and cancellations.
 
-| Edition | Source pages | PDF pages | Linked marks | Boxes over 2 pt | Largest overshoot (pt) | Missing glyphs | Pages ending above 60% | Pages visually reviewed |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| French reading | 2193 | 1107 | 13011 | 0 | 0.35095 | 0 | 12 (1.08%) | 290 |
-| French full | 2193 | 1209 | 21733 | 0 | 0.33832 | 0 | 12 (0.99%) | 262 |
-| English reading | 2193 | 1112 | 13007 | 0 | 1.52962 | 0 | 13 (1.17%) | 248 |
-| English full | 2193 | 1220 | 21733 | 0 | 1.52962 | 0 | 17 (1.39%) | 286 |
+## Corrected proofs and final output
+
+| Edition | PDF pages, first → final | Boxes over 2 pt, first → final | Largest box in pt, first → final | Missing glyphs, first → final | Off-sheet objects, first → final | Pages ending above 60%, first → final | Pages visually examined in the final layout |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| French reading | 1107 → 1107 | 0 → 0 | 0.35095 → 0.35095 | 0 → 0 | 0 → 0 | 13 (1.17%) → 13 (1.17%) | 181 |
+| English reading | 1112 → 1112 | 0 → 0 | 1.52962 → 1.52962 | 0 → 0 | 5 → 0 | 14 (1.26%) → 14 (1.26%) | 255 |
+| French full | 1226 → 1241 | 109 → 0 | 391.02107 → 1.91016 | 38 → 0 | 261 → 0 | 14 (1.14%) → 17 (1.37%) | 394 |
+| English full | 1237 → 1257 | 127 → 0 | 500.75209 → 1.49536 | 45 → 0 | 345 → 0 | 18 (1.46%) → 20 (1.59%) | 462 |
+
+The first measurements are from the first complete physical proofs of the corrected text for which an audit was retained. A box is counted above 2 pt in either direction. A separate check visits every painted object at the sheet edge. In the English reading edition this caught four landscape page-status labels and the tail of a manuscript arrow even though the compiler reported no box over 2 pt. Four local label shifts and a correction to the arrow’s attachment brought all five objects inside the sheet.
+
+## Source locations and links
+
+| Edition | Visible marked readings linked | Smallest measured local scale | Reviewed chapter openings (physical pages) |
+| --- | ---: | ---: | --- |
+| French reading | 7,098 / 7,098 | 0.74181 | 5–14, 151–160, 262–271, 350–359, 358–367, 471–480, 686–695, 746–755, 820–829 |
+| English reading | 6,629 / 6,629 | 0.74181 | 5–14, 152–161, 264–273, 353–362, 361–370, 474–483, 689–698, 749–758, 823–832 |
+| French full | 17,549 / 17,549 | 0.71472 | 5–14, 164–173, 285–294, 380–389, 389–398, 516–525, 760–769, 829–838, 911–920 |
+| English full | 17,056 / 17,056 | 0.70367 | 5–14, 167–176, 290–299, 387–396, 396–405, 525–534, 773–782, 842–851, 925–934 |
+
+The coverage check compares the SHA-256 of each corrected leaf, source order in the master, compiler trace, auxiliary label and named PDF destination. The link check matches marked readings with the appropriate cote and scan. The optical records name every examined physical page and bind the review to the exact PDF checksum. Where a rebuild changed only part of a book, identical rendered page pixels carry forward the earlier inspection.
+
+## Local corrections
+
+The long struck sequence on 136/48 wraps at its arrows. The parenthetical explanation on 136/145 continues below the equation. On 12/111 the full editions keep the manuscript zigzags around a widened block of canceled text. The English full edition places the comment ending in a pilcrow at 8/70 directly before its proof. Local changes to arrow placement, edge labels, nested math mode and multi-line apparatus preserve the text of each source leaf. The replayable changes and the before-and-after proofs are in `evidence/part_d/local-layout/`.
+
+## Pages ending above 60%
+
+Each entry below names the visible material or page transition that accounts for the remaining space. The denominator is every physical page in the PDF. Landscape tables and fixed-width source listings retain the sheet width they require, and each chapter begins on a fresh page.
+
+### French reading
+
+| Physical page | Reason |
+| ---: | --- |
+| 4 | End of contents before chapter I. |
+| 87 | Last portrait text before the landscape classification chart, 43/176. |
+| 150 | End of chapter I before the Barsotti–Tate chapter. |
+| 261 | The closing vertical diagram of chapter II ends above the new chapter. |
+| 339 | Last portrait segment before the wide spectral sequence at 93/215. |
+| 349 | End of chapter III before the Fourier-transform chapter. |
+| 470 | End of chapter V before the motivic Galois chapter. |
+| 568 | Last portrait segment before the full-width diagram at 15/14. |
+| 685 | End of chapter VI before the tensor-category chapter. |
+| 819 | The final boxed exact sequence closes chapter VIII. |
+| 1086 | Portrait manuscript text before the fixed-width landscape printout at 153/3. |
+| 1089 | Portrait manuscript equations immediately before the landscape listing at 153/5. |
+| 1090 | Short fixed-width source listing on its own landscape sheet. The next leaf resumes portrait mathematics. |
+
+### English reading
+
+| Physical page | Reason |
+| ---: | --- |
+| 4 | End of contents, followed by chapter II.1. |
+| 82 | Notes and brace precede the page-height manuscript rule leading into (8.5.1) on page 83. |
+| 86 | Leaf introducing two classifications before its full-width landscape table. |
+| 87 | Single landscape classification table. |
+| 88 | First portrait page between two separately rotated tables. |
+| 151 | Concluding group diagram before chapter II.2. |
+| 153 | Conclusion of a corollary and institutional imprint before tall original drawing. |
+| 263 | Vertical exact diagram at end of chapter II.2. |
+| 352 | Short derived-category conclusion before chapter II.4. |
+| 688 | Short final display before chapter II.7. |
+| 822 | Conclusion of the last class-fields proposition before chapter II.9. |
+| 1091 | Last few displayed Witt-vector formulas before landscape printout. |
+| 1094 | Remaining lemma and construction before rotated computer output. |
+| 1095 | Single landscape punched-card printout. |
+
+### French full
+
+| Physical page | Reason |
+| ---: | --- |
+| 4 | The contents ends with the index, credits, rights and absent-pages entries. Section II.1 starts on the next page. |
+| 94 | The marginal note and the small G_m, μ_p, Z/pZ comparison complete the portrait material on 43/174. The following full-width branching diagrams use a landscape page. |
+| 141 | The multiplication-by-a-unit discussion and its final displayed impossibility end above the folio labels. The following page holds the tall, annotated slope drawing and its second graph. |
+| 163 | The Verschiebung passage ends with its second comparison diagram and closing paragraph. The following page opens chapter II.2. |
+| 165 | The short corollary and University of Pisa letterhead complete this block. The tall, pale original illustration on the next page extends almost to its bottom caption. |
+| 284 | The paired vertical groups and the arrows on sections finish the Barsotti–Tate chapter. The Gauss–Manin chapter opens on the following page. |
+| 379 | The boxed derived-category maps and their final sentence finish the preceding chapter. Section II.4 starts on the following page. |
+| 388 | The last Fourier-duality calculation closes with the symmetry note. Chapter II.5 begins on the next page. |
+| 407 | The English passage in the source ends with Proposition 15 and its acyclicity statement. The landscape Hodge/Lefschetz formulas begin on the next page. |
+| 473 | The withdrawn diagram and first two numbered implications finish above the footer. The continuing block on the next page holds the tall brace and its vertically aligned arrows and cases. |
+| 590 | The circled marginal note and the definition of a special sheaf occupy the upper body. The following page starts with a large, inseparable multi-part marginal sketch above Lemma 2.2. |
+| 759 | The last displayed equivalences and the brace finish the chapter on motives, after the G₂ root diagram on the preceding page. Chapter II.7 follows. |
+| 828 | The tensor-module calculation and the notice about the private administrative verso end chapter II.7. Chapter II.8 begins on the next page. |
+| 1207 | The final small map to Z closes the portrait material. The landscape computer printout on the next page uses its width for its character drawing and file columns. |
+| 1210 | The series identities in P+Q, PQ and λT close this portrait leaf. The following landscape page preserves the full-width computer table. |
+| 1211 | The original scan contains just the wide DATASETS PICTURES table and its single data row. The next page returns to portrait mathematical prose. |
+| 1241 | The last three-column table ends above the section on absent or unreproduced pages. Its closing administrative-redaction note is the last text of the book. |
+
+### English full
+
+| Physical page | Reason |
+| ---: | --- |
+| 4 | The last contents entries and page references end here. Chapter II.1 opens on the next recto. |
+| 88 | Cote 4/7 introduces Theorem 8.5 and the first part of (8.5.1). Its extended vertical manuscript ruling and marginal continuation occupy the following page. |
+| 93 | The Cartier-duality classification introduces F and V and composition series. The following leaf turns landscape for the complete classification table. |
+| 94 | The single landscape F–V classification for 43/173 is broad and shallow. The next page resumes in portrait. |
+| 97 | A landscape continuation aligns six pairs of classification terms under one brace. The subsequent portrait resumes the nested list. |
+| 105 | The characterizing conditions and the beginning of the Cartier sentence precede a large vertically braced block continued on the next page. |
+| 166 | The paragraph on Frobenius and Verschiebung concludes II.1. The next page opens the Barsotti–Tate chapter. |
+| 168 | The infinitesimal-group corollary finishes above the original Pisa letterhead. The tall original drawing and pairing formula for 9/5 start on the following page. |
+| 289 | The last few displayed identities close the Barsotti–Tate chapter before the Gauss–Manin chapter opens. |
+| 376 | A single landscape spectral-sequence diagram spans the sheet width. The neighboring portrait preserves its own manuscript passages. |
+| 395 | The fourth and fifth numbered statements on duality and symmetry close II.4. The algebraic cycles chapter starts on the next page. |
+| 414 | Proposition 15 concludes the portrait passage. The following source on Hodge algebras and the operators L and Lambda requires landscape. |
+| 481 | Cote 14/126 starts with its first two numbered formulas. A tall common brace with the remaining aligned conditions follows on the next page. |
+| 524 | A diagram and its final explanation end the chapter on algebraic cycles. II.6 opens on the following page. |
+| 638 | The short marginal continuation on the invariants of the simple components precedes a large landscape diagram for 15/14. |
+| 772 | The last conjugacy displays and statement about M-equivalence close the motives chapter. The tensor-categories chapter follows. |
+| 903 | Three tall manuscript strokes and a short note close the paragraph. The next page has the full-height two-column comparison for the two cases of (n,p). |
+| 1226 | The closing identities for the analyzer precede a new source containing landscape line-printer output. |
+| 1227 | The original wide and shallow DATASETS/PICTURES printout is reproduced in landscape. Mathematical prose resumes in portrait on the next page. |
+| 1257 | The scan-index table ends after its last entries. The short list explaining the absent or unreproduced pages completes the book. |
+
+## Reproduction
+
+Use `evidence/part_d/BUILD.md` for the compilation and replay commands. The final compiler logs are beside the PDFs in `books/`. The corresponding machine audits are under `evidence/part_d/pdf/after/` and the inspections under `evidence/part_d/optical/`.
+
+## Earlier editions and dated working notes
 
 # READERS II — typesetting and visual record
 

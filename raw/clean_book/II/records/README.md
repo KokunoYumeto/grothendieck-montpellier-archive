@@ -20,7 +20,7 @@ The French and English editions cover 2,193 manuscript leaves in 33 archive cote
 
 `DECISIONS.tsv` contains all 21,177 numbered places and the 13 inherited reading flags. Across the 21,190 entries, 3,912 are read, 5,802 inferred, 9,967 open, 516 indecipherable, 645 already in the text, 110 absent from the cited leaf and 238 superseded. Each status refers to a listed decision. Several decisions can concern the same inscription.
 
-The final French text contains 14,344 unresolved occurrences. Of these, 13,826 retain competing readings and 518 are judged indecipherable. This count includes nested marks and occurrences uncovered during the whole-leaf comparison. Each line of `REMAINING.tsv` identifies its page, line and reason. A fresh count from all 2,193 French leaf files reproduced its totals.
+The final French text contains 14,344 unresolved occurrences. Of these, 13,826 remain open to another reading and 518 have been checked and judged indecipherable. This count includes nested marks and occurrences uncovered during the whole-leaf comparison. Each line of `REMAINING.tsv` identifies its page, line and reason. A fresh count from all 2,193 French leaf files reproduced its totals.
 
 All 503 leaves previously recorded as “first only” underwent a line-by-line comparison. The register contains 970 additional amendments. The 104 leaves whose English had used an earlier French text received a parallel-text check. The French journal contains 15,919 amendment occurrences. The English journal contains 16,311 from this continuation and preserves the 636 earlier rows at its beginning.
 
@@ -30,7 +30,7 @@ The five source archives were recovered from the supplied copies and the authori
 
 ## Corrected book production
 
-The public editions in this checkpoint remain the verified Part R set while the corrected full-edition proofs are undergoing layout checks. The corrected master for each form incorporates all 2,193 final leaf blocks. Final measurements and visual review will appear in `TYPESETTING.md`.
+All four books in `books/` are the corrected editions. The French and English reading editions have 1,107 and 1,112 physical pages respectively. The full editions have 1,241 and 1,257. The compiler logs, PDF boundary checks, source coverage and physical inspections are reported in `TYPESETTING.md`. Both supplied validators printed `complete` on these files. Their original outputs and the hashes of the four PDFs, masters and compiler logs are recorded in `evidence/part_d/FINAL_ACCEPTANCE.json`. Open `evidence/part_d/BUILD.md` to reproduce the four masters.
 
 # READERS II — working record
 
@@ -394,3 +394,8 @@ The UTC capture 2026-12-07T16:15:00.001999+00:00 contains 21,177 admitted number
 ## Checkpoint 63
 
 The UTC capture 2026-12-07T17:00:00.001002+00:00 contains 21,177 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 64
+
+The UTC capture 2026-12-07T17:45:00.007769+00:00 contains 21,177 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
