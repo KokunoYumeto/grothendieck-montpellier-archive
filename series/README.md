@@ -20,19 +20,19 @@ Grothendieck's: his ideas are stated in our own words and notation, and his manu
 archive (https://grothendieck.umontpellier.fr/archives-grothendieck/). The reader's edition, in this folder, adds his passages, in French
 and in English, each with our commentary.
 
-## What is here (5 December 2026)
+## What is here (7 December 2026)
 
-- **`tomes/`: the complete work, being written.** Each part is written as tomes, each a long run that states and proves every result of
-  ours on its subjects, checking every proof as it is written, with his ideas restated, the theory as it stands, its history and the
-  field up to the week of writing. The first two tomes, both of Book II, have been running since 5 December 2026:
-  - Tome A, de Rham cohomology, crystals, Barsotti-Tate groups, connections and the divided-power de Rham complex (`tomes/TOME_II_A/`);
-  - Tome B, algebraic cycles and the standard conjectures, motives and motivic Galois groups, tensor categories, Hodge theory and
-    L-functions (`tomes/TOME_II_B/`).
+- **`tomes/`: the complete work, being written; none of it is finished yet.** The series is written as twelve tomes, each a long
+  run that states and proves every result of ours on its subjects, checking every proof as it is written, with his ideas restated,
+  the theory as it stands, its history and the field up to the week of writing. The two tomes of Book II began on 5 December 2026 in
+  runs of their own (`tomes/TOME_II_A/`, `tomes/TOME_II_B/`); since 7 December one run writes every tome in turn, continuing those two
+  first, and its checkpoints go into each tome's folder as `SERIES_TOMES_REST_checkpoint_<NN>_<time>/`. `INDEX.md` names each tome's
+  newest version, and the front page of this repository lists them with their PDFs.
 
-  Each folder holds the newest checkpoint of its run: the CC0 edition `TOME.pdf`, the reader's edition `TOME_WITH_HIS_TEXT.pdf`, the TeX
-  and the short records (new findings, notation, referee's notes, report). These are working manuscripts: the chapters already printed
-  are written and checked, and each checkpoint adds chapters until the tome holds every result on its subjects. A tome takes about a week;
-  its full inventory and working records come with its final.
+  Each version holds the CC0 edition `TOME.pdf`, the reader's edition `TOME_WITH_HIS_TEXT.pdf`, the TeX and the short records (new
+  findings, notation, referee's notes, report). These are working drafts: the chapters already accepted are written and checked, and
+  each checkpoint adds to them until the tome holds every result on its subjects; its full inventory and working records come with
+  its final.
 - **`first_versions/`: the first versions of every part,** written on 3-4 December 2026, one survey of about 100 to 470 pages per part:
   every page of his manuscripts on the part read, the lines of thought recorded, our results stated and cited to our papers. They are the
   maps of the complete work. Book II's first version went on into drafted units with independent audits; the tomes of Book II start from it.
