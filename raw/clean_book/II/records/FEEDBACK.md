@@ -268,3 +268,19 @@ The UTC capture 2026-12-07T15:30:00.001645+00:00 contains 20,619 admitted number
 ## Checkpoint 62
 
 The UTC capture 2026-12-07T16:15:00.001999+00:00 contains 21,177 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Reading comparisons across the completed decision register
+
+Entry 08, examples 5 and 7, confirmed the existing reading at II-000001. The cropped forms of *on a* and the looped *di* match the dots and joins in *on a envie de dire*. Retaining that qualification matters because the manuscript proposes a fibration here.
+
+Entry 06 helped separate three signs at II-000015 on 15/56. A tail on the overwritten coefficient identifies the capital Q, a small raised 2 belongs to the following T, and the determinant below has a lowered index. Separate enlargements allowed a correction of the coefficient without moving the exponent or altering the index.
+
+At II-001501, entries 02 and 06 supplied comparisons for relative height and alignment. Entry 07 helped distinguish the two uprights under the roof of a product sign from older strokes crossing it. Entry 13 supplied a mathematical check for the final kernel. The register records the resulting product as inferred.
+
+At II-021176, entries 07 and 13 left two heavy horizontals, a lower hook and a thin projecting tip unresolved. Comparison examples help most when a writer repeats the same movement at the same height on the same leaf. Another clear occurrence of this particular canceled sign, with its immediate neighbours visible, would be more informative than a catalogue of possible symbols. The per-decision `cheatsheet` column records the entries and examples actually consulted.
+
+
+## Checkpoint 63
+
+The UTC capture 2026-12-07T17:00:00.001002+00:00 contains 21,177 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.

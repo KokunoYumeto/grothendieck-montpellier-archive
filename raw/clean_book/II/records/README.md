@@ -1,29 +1,36 @@
-# CLEAN BOOK II
+# Alexander Grothendieck · Book II
 
-All four Part R editions are typeset. Each contains 2,193 source pages. The supplied reader checker printed `complete` on 5 December 2026. The current manuscript work follows the supplied order of 21,177 TODO items, with 13 inherited reading flags after tier 3, followed by 503 first-only pages. The final corrected edition requires the separate CLEAN BOOK check.
+The French and English editions cover 2,193 manuscript leaves in 33 archive cotes. For each leaf, `pages/fr/` and `pages/en/` give the corrected texts. The two reading forms follow the preferred readings. The two full forms also print the alternatives, additions and cancellations. In each PDF, the scan reference in the margin identifies the manuscript leaf and a linked doubtful reading opens its scan.
 
-The supplied manifest authenticates 7,216 inputs. The two unavailable upload parts were reconstructed from the university PDFs. All reconstructed JPGs matched their expected SHA-256.
+## Where to begin
 
-The manuscript decision and amendment ledgers are cumulative. Part R is the printed baseline until the final corrected books are rebuilt. The latest counts in a named checkpoint are obtained from its own ledgers; each row of DECISIONS is one register entry, including separately attributed exact duplicates. The external source receipts for the six misplaced cote 147 claims contain citation, SHA-256, page locators, and targeted details.
-
-| What to open | Contents |
+| File under `out/` | What it contains |
 | --- | --- |
-| `books/II_FR_lecture.pdf` | French reading edition verified on 5 December 2026 |
-| `books/II_FR_complet.pdf` | French full edition with all alternatives, insertions and cancellations |
-| `books/II_EN_reading.pdf` | English reading edition with 13,007 working links on marked readings |
-| `books/II_EN_full.pdf` | English full edition with 21,733 links on visible source marks |
-| `DECISIONS.tsv`, `closeups/` | Individual decisions and their enlarged manuscript details as the review proceeds |
-| `CHANGES_FR.tsv`, `CHANGES_EN.tsv` | French amendments and their corresponding English amendments |
-| `EXTRA.tsv`, `FULL_READ.tsv` | Additional findings and completed line-by-line first readings |
-| `PAGES_IN_BOOK.tsv` | Verified source inclusion in the published forms |
-| `TYPESETTING.md` | Measurements and visual inspections by edition |
-| `pages/fr/`, `pages/en/` | All 2,193 bilingual page pairs |
-| `CHANGES_EN.tsv`, `FIXES.tsv`, `STANDARD_TESTS.tsv` | Translation, layout and whole-cote compilation records |
-| `CHECK_EVENTS.tsv`, `OPEN_DECISIONS.md`, `FEEDBACK.md` | Checks, editorial decisions and observations on the sources |
-| `RESTORE.md` | How to restore the working files |
-| `evidence/source_recovery/` | University PDF citations, scan numbers and SHA-256 checks |
+| `books/II_FR_lecture.pdf`, `books/II_EN_reading.pdf` | French and English reading editions |
+| `books/II_FR_complet.pdf`, `books/II_EN_full.pdf` | French and English full editions, including the apparatus |
+| `books/*.tex`, `books/*.log`, `TYPESETTING.md` | The masters, compiler records, measurements and visual checks |
+| `DECISIONS.tsv`, `closeups/` | Individual observations, competing readings and photographed details |
+| `REMAINING.tsv` | Every unresolved occurrence in the corrected French edition, listed by leaf and line |
+| `pages/fr/`, `pages/en/`, `CHANGES_FR.tsv`, `CHANGES_EN.tsv` | The parallel texts and their amendment history |
+| `FULL_READ.tsv`, `EXTRA.tsv`, `READING_FLAGS.tsv` | Whole-leaf second readings, additional corrections and passages flagged for their wording or mathematics |
+| `PAGES_IN_BOOK.tsv`, `FIXES.tsv`, `STANDARD_TESTS.tsv` | Source coverage and inherited typesetting checks |
+| `CHECK_EVENTS.tsv`, `OPEN_DECISIONS.md`, `FEEDBACK.md` | The evidence behind individual judgments, editorial choices and comparisons of handwriting |
 
-The historical READERS II report follows. Its Parts A, B and C refer to that earlier assignment. The section headed “CLEAN BOOK II continuation” records the subsequent work.
+## Editorial record
+
+`DECISIONS.tsv` contains all 21,177 numbered places and the 13 inherited reading flags. Across the 21,190 entries, 3,912 are read, 5,802 inferred, 9,967 open, 516 indecipherable, 645 already in the text, 110 absent from the cited leaf and 238 superseded. Each status refers to a listed decision. Several decisions can concern the same inscription.
+
+The final French text contains 14,344 unresolved occurrences. Of these, 13,826 retain competing readings and 518 are judged indecipherable. This count includes nested marks and occurrences uncovered during the whole-leaf comparison. Each line of `REMAINING.tsv` identifies its page, line and reason. A fresh count from all 2,193 French leaf files reproduced its totals.
+
+All 503 leaves previously recorded as “first only” underwent a line-by-line comparison. The register contains 970 additional amendments. The 104 leaves whose English had used an earlier French text received a parallel-text check. The French journal contains 15,919 amendment occurrences. The English journal contains 16,311 from this continuation and preserves the 636 earlier rows at its beginning.
+
+The immutable source and journal comparison is in `evidence/continuation_20261206/final-journal-projection/`. An independent replay matched every final text and linked 268 decisions to interacting amendments. A later reading of an overlapping passage can change which wording survives on the leaf. Both dated observations remain recoverable.
+
+The five source archives were recovered from the supplied copies and the authorized Drive folder. The intake manifest lists 7,216 files. The account of the four initial transfer failures, the archive sizes, the subsequent recoveries and their checksums is in `OPEN_DECISIONS.md`. References to earlier states below are dated working records.
+
+## Corrected book production
+
+The public editions in this checkpoint remain the verified Part R set while the corrected full-edition proofs are undergoing layout checks. The corrected master for each form incorporates all 2,193 final leaf blocks. Final measurements and visual review will appear in `TYPESETTING.md`.
 
 # READERS II — working record
 
@@ -382,3 +389,8 @@ The UTC capture 2026-12-07T15:30:00.001645+00:00 contains 20,619 admitted number
 ## Checkpoint 62
 
 The UTC capture 2026-12-07T16:15:00.001999+00:00 contains 21,177 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
+
+
+## Checkpoint 63
+
+The UTC capture 2026-12-07T17:00:00.001002+00:00 contains 21,177 admitted numbered decisions. The outgoing telegram and its two annexes report source rechecks, arguments, and restoration progress.
