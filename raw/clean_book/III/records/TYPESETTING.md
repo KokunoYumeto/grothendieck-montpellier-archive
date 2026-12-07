@@ -310,3 +310,67 @@ The current French reading native and strict checks pass, but its complete 291-p
 Batches 023 and 024 retain their completed local proofs. Geometry025 revision 002 now has a completed four-form local print seal: 16 bound native passes, including eight fresh after-passes and eight exact reused before-passes, with no overflow and no missing character. All 244 native input bindings revalidate. Each form has 15 current after-page assessments; each reading form has 24 visible target details, and each full form has 25. Every current local after-assessment passes. Exact whole-image or same-clip RGB carry is distinguished from a fresh actual view. Revision 001 remains unaccepted because its full-form h-prime-zero ellipse met the following deleted-label strike. The revision adds only the paired external 2 pt gap, retaining the deletion and all other source payloads.
 
 The current French reading whole book is still the earlier 1,406-page result with unresolved recorded contacts; local success does not replace its required fresh native and physical-page checks. The final local print seal is `clean_work/build/geometry025_002/FINAL_FREEZE.json`, SHA-256 `cec6cbcf6588b1b34bfa83c3d6f07c095c0f166e196758b03d57bb161f170dde`. Root source scope and final local observations are additionally bound by `FINAL_ROOT_BOUND_FREEZE.json`, SHA-256 `2dead6c283b746ce3a3f76c8fe40ef6a720b60b6ecc46dc05732344b2ee54156`. No manuscript scan or reading change is claimed.
+
+
+## Telegram007: current layout backlog deferred to the final rebuild
+
+The user instructed that the four forms be built once as they stand, accepted for the present workflow with every open layout point listed, and followed immediately by Part A. The prepared 45-source layout batch is therefore **not applied**. At this account's preparation, no form has been newly accepted under007; actual publication/build evidence must supply those later entries. This section records the backlog and does not turn an old ISSUE or PENDING observation into PASS.
+
+The physical page numbers below identify the actually reviewed current French reading PDF, native014/candidate08, SHA-256 `f479d3e7fe2f8a2a9f0726ed871786c52c631447be1e50d639e908d018c5e787`. Use the source identifiers to find the same points in another form or later pagination. Its 705 fresh whole-page observations comprise 671 PASS, 16 ISSUE and18 PENDING. The original34 nonPASS rows and their detail evidence remain intact.
+
+### Deferred typesetting repairs:22 cases covering26 current physical pages
+
+Every prepared repair below remains unapplied to the current book. Except for the generated opening-heading case1345, the corresponding selected source groups have successful four-form local native and actual-view proof in the final refined packet. That proof concerns proposed source bytes, not the current canonical PDF. Whole-book pagination and the listed heading/block boundaries remain to be checked at the final rebuild.
+
+| Current FR reading page(s) | Source identity | Concrete open point | Prepared repair to retain for the final rebuild |
+|---|---|---|---|
+|80|142/024|A gray diagonal contacts the upper left `a₀^ω` label.|Move the label horizontally; preserve the line and all source/uncertainty marks.|
+|84|142/028|Several labels in the central three-node groupoid graph contact solid or dashed edges, including the inner infinity label.|Apply the reviewed label-only translations, including the final inner-label refinement; all paths and label tokens remain unchanged.|
+|87|142/033|The subscript0 of the lower composite diagram's `a₀⁻` lies on the horizontal edge.|Raise that label without changing the edge or neighboring label.|
+|99|142/052|The lower sphere's outer contour crosses the left and right Q-label regions.|Use the final reviewed inward placements, including the full-form uncertain left-label clearance.|
+|105|142/061|The prose following the contour has an excessively stretched forced line ending in a split word.|Remove forced justification while preserving the letters, hyphen and encoded break.|
+|108|142/068|The small square's vertical arrow meets the initial letter of the bitorseur label.|Increase local horizontal separation without changing labels or arrows.|
+|123|142/106|A pale equatorial line contacts the lower-right serif of the digit1 in the bottom graph.|Raise that digit locally. The separate marker-context review of122–123 does not erase this ISSUE.|
+|193|141/016|The initial letter of the French “pass. au quot” label touches the preceding Isom closing parenthesis.|Move only the French label right. The English source was the unchanged correspondence control.|
+|207|140-1/027|Dashed diagonal guides intersect gerbe and2-gerbe labels.|Apply the final reviewed label shifts on the affected sides; retain guides, arrows, apostrophes, doubt/underline marks and intentional central strike-through.|
+|404–406|140-3/003,004,005|Contents references299,459,517 and628 wrap to the left of a following line instead of remaining in their reference column.|Retain the reviewed protected-fill/cluster solution. Its later local refinement also protects English reference534 and full-form reference/deletion clusters568/577; those were finite-probe findings, not new claims about an unseen current English whole book.|
+|417|140-3/033|The over-arrow label in diagram(28) overlaps the hatted left object and the right GP object.|Give the unchanged arrow label sufficient horizontal room.|
+|427|140-3/060|The first display(18) joins adjacent prose and math at both boundaries around “conjugué” and “de”.|Insert local text/math separation without changing tokens.|
+|431|140-3/068|“scindée” joins the underlined “non”.|Separate the existing word and inserted adverb.|
+|859|140-4/171|“ramification” joins “de” in the paragraph after sequence(368).|Keep the reviewed interword space before the existing correction cluster.|
+|909|147/034|“MD-graphe” joins the following G-prime symbol.|Separate the existing word and symbol.|
+|1147–1148 context|148/023|The Carré Orienté heading is detached from the following square diagrams.|Keep the heading with its figures. Retain the later two keep guards for the Hexagon/Orienté lead-in as well, so the initial finite-probe split is not reintroduced.|
+|1151–1152|148/028|The figure-count block splits after “4 sommets”, leaving “6 arêtes” and “2 hexagones” on the next page.|Keep the figure and count block together in the reviewed full-width minipage, with the explicit preceding paragraph that removed the finite2.43089pt overflow.|
+|1174 and continuation context|148/067|Live pale formulas and correction strokes overlap darker calculations. A separate full-form local review also found the live gray A-infinity uncertainty mark contacting a black digit.|Retain the reviewed translation of the five gray nodes and their stroke, plus the final gray A-infinity node placement. Preserve all live/deleted/uncertain distinctions and intentional c1/c2 loops. The new full-page height, triangle, neighboring material and NB context require final whole-book checks.|
+|1199–1200 context|64/039|The underlined Récapitulation partielle heading stands alone at the foot.|Keep that heading with its following content.|
+|1342–1343|138/119|The degree6 heading and first description are detached from their drawings.|Keep the heading/description with their own drawing.|
+|1345–1346 context|138/076; generated heading metadata|Groupes prolibres spéciaux and its metadata stand without opening body text.|The prepared317-byte `out/metadata/TEXT_LAYOUT.tsv` adds one FR-reading180pt opening-space guard. It is absent from the current tree and was not established by the source-only finite probes; verify this generated heading in the final whole-book context. Leave the generic edition table unchanged.|
+|1352–1353 context|138/090|The introductory “On a” is detached from its following expression/diagram.|Keep the introductory phrase with the following diagram.|
+
+### Six preserved source-reading flags: no layout substitution
+
+These concerns are visibly faithful to the encoded source according to the existing source-aware whole/detail reviews. The manuscript must settle them in Part A. No closing sign, argument, word segmentation or alternative is supplied as a typesetting repair. The original ISSUE/PENDING rows, including the separately retained1061 detail ISSUE, remain unchanged.
+
+| Original page/status | Flag | Source and line | Unresolved reading matter |
+|---|---|---|---|
+|147 PENDING|CBRF011|132/022, line2|Unclosed kernel-expression delimiter.|
+|295 PENDING|CBRF012|140-2/254, line7|Live isolated opening parenthesis outside the deleted factor.|
+|425 PENDING|CBRF013|140-3/055, line11|No encoded outer closing delimiter after the uncertain endpoint.|
+|1061 PENDING; separate detail ISSUE retained|CBRF014|144/013, line45|Unfinished Autext-loc argument/opening delimiter.|
+|1014 ISSUE|CBRF015|144/132, line10|Literal source word join in the conference notice.|
+|1018 ISSUE|CBRF016|144/135, line36|Literal word join in the first uncertainty alternative.|
+
+`READING_FLAGS.tsv` still has38 rows: the original32 plus these six additive flags. Their current complete file SHA-256 is `023582d02bdee685437621c8de53a650db910948aa9befcf41558d08b35fc3f1`. No flag was removed, resolved or reclassified here.
+
+### Two preserved marker-context PENDING observations
+
+Physical118 (142/094, context119/142/095) and122 (142/104, context123/142/105) record apparently detached manuscript-folio/stamp context. Existing actual source/marker-context follow-up supports the encoded placement without a proposed source edit. Their original PENDING events remain in history; this account does not execute the separate CB096 adjudicator or manufacture a general visual PASS. Page123's unrelated digit/line ISSUE remains in the repair table above.
+
+### Evidence and final-rebuild conditions
+
+The closed prospective packet is `postcapture_layout015_refinements_application_packet001/APPLICATION_MANIFEST.json`, SHA-256 `f9844b9c1ae2546302da85c23c2ce7aa96e4c63b9c6ff4833cb2c46a4b87c259`. All45 current source files still match that packet's **before** hashes, and its new metadata table is absent. The packet contains23 French and22 English changed endpoints plus the unchanged English141/016 control. Its final120 local page assessments have120 effective PASS, composed of32 fresh actual whole views and88 exact complete-RGB carries, with24 actual target details. They establish the prepared local repairs only.
+
+The final rebuild must still resolve whole-book boundaries for1147,1151–1152,1199,1342–1343,1345,1352 and the pagination affected by1174. Rebase each deferred layout delta against any Part A/B source changes before application; do not overwrite later manuscript readings with the old full-file payloads. The guarded original batch is preserved for that purpose and remains unapplied now.
+
+Record the four current builds and007 provisional workflow acceptance separately with their actual PDF/master/log/source hashes and real check outputs. `tools/check_readers.py` and `tools/check_clean_book.py` remain unchanged. An actual `complete` result from either checker must be reported only if it is produced by that checker. No strict current-reader PASS certificate or final Part R completion marker is implied by this deferred-layout account.
+

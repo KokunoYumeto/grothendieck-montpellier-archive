@@ -3,7 +3,7 @@
 The cleanup run of this book is still in progress: this is its state at its newest checkpoint here, not a finished edition.
 
 - Pages (2570 files, French and English): the book's text as it stood here on 6 December, with the pages of the run's checkpoint 35 laid over it in that order, so that each page stands as the newest of them has it.
-- Newest here (7 December 2026): checkpoint 35; its 2570 pages laid over the text above, and the records taken from it (4167 of 14451 listed places decided, kept-open included; 10284 left).
+- Newest here (7 December 2026): checkpoint 36; its 2570 pages laid over the text above, and the records taken from it (4167 of 14451 listed places decided, kept-open included; 10284 left).
 - Records: from checkpoint 35 (each record from the newest checkpoint here that has it).
 - Books (LaTeX masters, style files and build logs of the PDFs in the release edition-2): READERS_V final (`READERS_V_FINAL_20261204T2146Z_unzipped`).
 

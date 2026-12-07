@@ -1,12 +1,72 @@
+# Checkpoint41 complete — current007 builds next
+
+2026-12-07T13:43:24.051137+00:00
+
+Checkpoint41 is complete:20 ordinary Drive ZIPs saved once,57450payload files,3212406000raw bytes and1661159910compressed bytes. Full frozen-file/path/signature and provider-receipt reconciliation passed;172provenance files and the restore index are retained. The exact original-scan join found zero payload matches. Actual capture13:15:54.787714UTC is4542.180642seconds late against the preserved12:00:12.607072UTC deadline. CB103 prospectively schedules42at14:00:54.787714UTC (15:00:54Berlin),45minutes after that actual capture; the original nominal42deadline12:45:12.607072UTC remains in history. Messages001–007 remain incorporated. The complete34-page deferred-layout account is in TYPESETTING.md. Three current forms must now be built; the existing FR014 is reused with its open observations, and no new form or manuscript reading is yet accepted.
+
+Earlier status snapshots follow.
+
+# Current continuation: checkpoint41 and incoming007
+
+Recorded 2026-12-07T13:11:35.617004+00:00.
+
+Checkpoint40 is complete:19 once-saved ordinary ZIP volumes,5 Library and14 Drive, with actual whole-snapshot finalizer and provider aggregation PASS, root hold release,145 retained provenance files and the saved restore index. Its actual capture11:17:38.751454UTC remains146.144382seconds late against11:15:12.607072UTC. The environment returned at12:02:06UTC with all files and frozen guards surviving; only missing exact aliases were restored. The failed180042391B old006 transport buffer was released only after exact complete durable payload coverage and completed40retention; failure records and every persistent checkpoint remain.
+
+The refined four-form finite layout evidence is now closed:120 effective PASS pages (32 actual new whole views plus88 explicit exact-RGB carries),24 actual detail views, zero unresolved local layout issues. The45-source/317B metadata packet is reviewed and unapplied. Canonical counts remain5959FIXES,966English rows,38flags, zeroPartA decisions and zero first-only full reads; no manuscript reading has changed.
+
+Message006 is incorporated. Exact size/SHA joins found zero original scan identities in40payload/restore and supplied27/21 manifests;3400 current PNGs totaling676860168B are specifically bound to generated-book PDF producers. Other image provenance is not inferred from extension alone. Preserve generated-book evidence and closeups, exclude original scans, and recheck the actual41 frozen inventory. Message007 is incorporated: finish PartR using the current four forms, record every remaining layout point in TYPESETTING.md, accept those current forms under that explicit deferral, then begin PartA. The pending45-source packet and native015 layout successor are deferred to the final corrected rebuild. The existing actual FR014 PDF can be reused once its current source/build bindings are published; FRcomplet,ENreading,ENfull still require actual builds. No acceptance has yet been recorded.
+
+Checkpoint41 remains historically due12:00:12.607072UTC and is overdue; nominal42due12:45:12.607072UTC is also past. Preserve those missed times. Capture41 at the first consistent available freeze; after actual complete41retention, record the actual timestamp and prospectively set42due to actual41capture plus45minutes, as in CB094. No capture time or on-time claim is invented, and no catch-up burst is scheduled.
+
+Earlier entries below are historical snapshots of the work.
+
+# Checkpoint40 current continuation status
+
+Four refined finite native cases now pass actual discovery and two settled production passes, each30pages, zero over2pt boxes and zero missing characters. The120 current whole-page renders have32 changed pages actually opened; root6margin pages and4details pass, builder8heading pages pass, and audit8P207details pass. Scope18whole observations and the remaining detail/history closure are preserved separately. Exact45-source/317B metadata prospective packet has independent raw-chain/inventory/native review,69FIXES and22EN additions, and an actual read-only preflight; it remains unapplied. All5782 canonical sources and existing5959FIXES/966EN rows remain unchanged;38flags; zeroPartA/B decisions and zeroaccepted forms. Local storage reclaimed only the separately authorized verified CP30 re-download and9redundant metadata inodes; all persistent checkpoints, metadata paths and failed30partial preserved. Capture40 stays due11:15:12.607072UTC; no reanchoring.
+
+# Current continuation — 7 December 2026, checkpoint39 preparation
+
+Part R remains active: zero accepted forms,11,440 TODO decisions and258 first-only full readings pending. Canonical counts remain5,959 FIXES,966 English correspondence rows and38 flags. The proposed45-source/one-metadata application remains unapplied.
+
+Checkpoint38 is complete: eight once-saved ordinary volumes,55,632 payload files,2,621,203,051 uncompressed bytes,34,188 exact input references,48 symlinks and all2,891+2,891 current source pages. Actual terminal verification, independent partition/provider reconciliation and root hold release are retained. Checkpoint39 remains due10:30:12.607072UTC (11:30:12Berlin), without a clock reanchor.
+
+The four corrected local native cases passed numerical/input gates, and all120 complete pages have now actually been viewed. Concrete remaining reference, diagram and heading-boundary findings are preserved. The final close-ups establish clear1174 black/gray formula separation, but expose the live gray A_infinity question-mark collision with black c3 in both full forms. Thirteen refined endpoints are now composed within the original45 selection; the new finite plan is closed but has no native or actual after-view result. P084's model has slightly negative rectangle gaps and is explicitly unresolved until the fresh glyph images are inspected. No layout proposal is accepted from numerical success alone.
+
+Continue with independent/root review of the closed13-refinement finite plan, then four fresh AFTER cases and exact actual view/legitimate RGB-carry proof after checkpoint release. Apply only a fully verified new source packet. The whole015 constructor has root and independent static reviews but is not installed or invoked. Original source-reading flags and their separate PartA obligations remain unchanged.
+
+Earlier continuation notes follow unchanged.
+
+---
+
+# Current continuation — 7 December 2026, checkpoint38 preparation
+
+Part R remains active: zero accepted forms,11,440 TODO decisions and258 first-only full readings pending. Current canonical counts remain5,959 FIXES,966 English correspondence rows and38 flags. No proposed45-source/one-metadata batch has been applied.
+
+Checkpoint37 is complete: eight ordinary ZIP volumes saved once,54,443 payload files,2,398,796,877 uncompressed bytes,34,188 exact input references,48 symlinks and all2,891+2,891 current source pages. Full verification and independent reconciliation passed; root released the hold and retained the receipts. Its restore index was saved once. Checkpoint38 remains due09:45:12.607072UTC (10:45:12Berlin), without a clock reanchor.
+
+Four corrected source-isolated AFTER trials now pass genuine discovery/two settled production passes, stable captured inputs, zero overfull boxes and zero missing characters; each has30 pages. The narrow paragraph correction resolves the prior2.43089pt overflow, whose four failed trials remain preserved. All120 actual whole-page images are rendered; images are not by themselves actual-view evidence.
+
+Root actually reviewed32 complete pages and four432dpi details:28 PASS and4 ISSUE events. Reference534 is stranded at the left in both English forms of140-3/004; the deleted uncertain577 after live568 is stranded at the left in both full forms of140-3/005. Scope additionally confirmed persisting gerbe-label/dashed-guide collisions on the French reading140-1/027 localpage10. Remaining diagram and full-form reviews continue in separate immutable batches. These actual defects block source application; no numerical PASS is represented as visual or whole-book acceptance. Whole-context keeps and the1345opening policy still require native015 after corrected selection.
+
+The finite CB095/CB096 code proposals have separate root/independent static reviews. The first marker-context proposal had an omission edge case; its closed successor requires referenced ordinary nonPASS context to remain in the ordinary veto history. No code is installed or real reader accepted.914 exact closed-retention duplicates were replaced by verified shared storage with all paths/bytes and preserved metadata retained; actual observed free bytes rose473,698,304 to725,749,760. All originals, failure records, journals and checkpoint identities remain preserved.
+
+Incoming005 is still the latest incorporated message. Both supplied finish checkers are unchanged. The dated material below is retained history.
+
 # Current continuation — 7 December 2026
 
-Part R remains active, with no currently accepted form and no Part A or B manuscript reading. The applied compact Japanese font on French67/014 preserves the proven text, glyph geometry and page appearance; all other source files remain exact. Current counts are5959 FIXES rows,966 English correspondence rows and32 flags. All11440 TODO decisions and258 first-only full readings remain pending.
+Part R remains active, with zero accepted forms and no Part A or B manuscript reading. All 11,440 TODO decisions and 258 first-only full readings remain pending. Current records contain 5,959 FIXES rows, 966 English correspondence rows and 38 flags, including six new unresolved source-reading concerns recorded without changing a manuscript reading.
 
-Checkpoint32 is complete: six ordinary ZIP volumes preserve45057 payload files, all5782 current source pages, exact historical references and the work captured at04:18:11UTC. The capture finished with observed exit0; all successful save receipts and the restore index were reconciled. The restore index is under continue28/packaging/checkpoint32_saved/. Closed post-capture records are retained under continue28/packaging/checkpoint32_postcapture_retained/. The surviving disk tree and its verified HOME alias remain in use.
+Checkpoint 36 is complete: eight ordinary ZIP volumes saved exactly once, preserving 53,589 payload files, 2,219,577,929 uncompressed bytes and all 2,891 French plus 2,891 English current source pages. The genuine finalizer exited0 after complete frozen-tree verification at08:40:34.260398UTC; independent partition/provider/receipt reconciliation passed. Root released the hold08:43:33.638673UTC and retention exited0. Complete receipts and the once-saved restore index are in continue28/packaging/checkpoint36_saved/. The next checkpoint37 remains due09:00:12.607072UTC (10:00:12 Berlin); prior missed deadlines and the existing clock history are preserved without another reanchor.
 
-French reading native013 completed discovery but its first production pass ended-9 before settled references. A separate final recorder guard found the existing9-point-bold cache used only when the contents became populated. Process-specific OOM attribution remains unobserved. The explicit-runtime-input compiler passed independent static review and an actual authored native control pair: each case completed two settled production passes, with byte-identical PDFs; the original correctly failed its input-closure guard while the declared compiler passed. Three additive versioned compiler/entry/declaration files are now installed, with original tools unchanged. Fresh candidate_root08/native014 has been generated and independently reconciled: all5782 current/frozen sources,2891 French bindings,24 generation dependencies and the exact master/font closure pass; warmup ran0engine passes. Launch remains after checkpoint33 and a fresh resource review; no whole014 has run. The standalone-Lua compact-marker proposal saves9.36MiB of retained structures and remains uninstalled; no nativeRSS or renderer benefit is claimed. Current markup checks use scripts/patched/lint_standard_commands_v1.py, and both supplied finish checkers remain unchanged.
+French reading native014 has1,410 physical pages, stable captured inputs, no missing character and no overflow above2pt (maximum raw0.03378pt). Strict, scale and physical-coverage audits pass with all2,891 source identities and22,298 expected visible marks. All705 fresh whole-page views are closed:671PASS,16ISSUE,18PENDING. The31 exact prior complete-RGB carries are separate. Every original observation remains unchanged; observation coverage is not acceptance.
 
-The next checkpoint deadline is04:57:42.318413UTC (05:57:42 Berlin), preserving the45-minute work cadence after the previously recorded665-second outage. Incoming telegram005 remains the latest incorporated message; the post-checkpoint folder listing contained no newer message. Earlier dated sections below retain their original historical scope.
+The selected layout proposal covers45 changed source endpoints (23FR/22EN) and one new BookIII opening-layout metadata row. Exact source/inverse and independent reviews are complete. Four local AFTER-form native trials are authorized serially, followed by actual complete-page/detail review. They use full isolated source pages and do not settle whole-book pagination or the1345opening keep. No canonical proposal is applied and no whole native015 is started at this update. Literal sallede and d'unemodèle are preserved as source-reading questions. The live pale material at1174 requires a genuine legibility repair. Separate finite source-reading and marker-context policies preserve old events and require exact source, current actual views and independent/root evidence; neither grants automatic PASS or book acceptance.
+
+Incoming005 remains the latest incorporated telegram; the resumed listing showed no newer message. Both supplied finish checkers remain unchanged. Earlier dated sections below retain their historical scope.
+
+## Local trial update before checkpoint37
+
+All four selected AFTER-form native trials are now complete. Each produced30 physical pages using genuine discovery and two settled production passes, with stable captured inputs and no missing character. Each remains numerically blocked by the same2.43089pt overflow in the proposed148/028 figure-caption wrapper. No actual visual acceptance or whole-book repair follows. A leading horizontal-mode space before the full-linewidth minipage is the concrete diagnosed cause to test; the narrow paragraph-boundary successor is only being prepared. The three incomplete-condition warnings are also present in the exact native014 log and arise from unchanged projected PGF conditional source lines; they are retained, not silently attributed to the repair. Actual results, logs, page maps and failed trial files are preserved. Whole native015 is unstarted and canonical sources remain unchanged.
 
 # Continuation from supplied checkpoint 21 — 6 December 2026
 

@@ -1,3 +1,15 @@
+<!-- CP36-CONTINUATION-START -->
+# CLEAN_BOOK_V — continuation checkpoint36
+
+Documentation snapshot at **2026-12-07T12:27:43.113066+00:00**, phase **capture**. This is unfinished work. This program does not build or publish a ZIP. The coordinator controls the scheduled capture and the actual transfer receipts.
+
+Written original TODO decisions: **4,276/14,451**; **10,175** still have no written decision. FR/EN change records: **2,351/2,351**. EXTRA records: **461**; page-review records: **318**. First-only certifications: **62/84**. Book V final PDFs: **0/4**. Paired line-count mismatches: **0**.
+
+Exact current counts and the actual supplied checker output are in `checkpoint_reports/progress_36.json` and `supplied_checker_36.txt`; the complete outgoing account is `CLEAN_BOOK_V_checkpoint_36_out.md`. All 1,243 omitted evidence files and eight case-distinct repairs match the CP35 manifest. All 1,285 source scans are available by exact local reuse; source inputs are excluded from the checkpoint. Active scan032 and scan038 records are retained with their actual reading/review boundaries. Recovery grants no new reading credit. Four final editions remain outstanding.
+
+This header is current continuation documentation; earlier checkpoint sections are preserved below.
+<!-- CP36-CONTINUATION-END -->
+
 # CLEAN_BOOK_V — continued work at checkpoint35
 
 Current session: CLEAN_BOOK_V_CONTINUE_CP28_20261207. This is unfinished work. Exact capture counts, original-TODO coverage, retained doubt statuses and the actual finish-checker failure are in checkpoint_reports/progress_35.json and supplied_checker_35.txt. The current-session delta is CURRENT_SESSION_DELTA_35.json; full outgoing findings are CLEAN_BOOK_V_checkpoint_35_out.md.

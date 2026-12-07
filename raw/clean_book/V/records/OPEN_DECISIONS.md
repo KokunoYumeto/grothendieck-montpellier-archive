@@ -1,3 +1,13 @@
+<!-- CP36-CONTINUATION-START -->
+## OD-CP35-CONT-001 — exact restoration, evidence boundaries and cumulative capture
+
+The CP35 continuation wrapper omitted 1,243 historical artifacts and collapsed four pairs of differently capitalized evidence paths. All 1,243 plus eight exact case-distinct files are now restored and SHA-256 verified. Recovery does not reset historical view timestamps, complete unread crops, or certify manuscript readings. All 1,285 full source scans were reused by exact manifest identity. See `continuation_cp35/` for full source mappings and receipts.
+
+The scan032 printed prime remains an ink reading even though the independent finite-model check refutes the associated intermediate inclusion. The long inherited marginal completion is unsupported by the visible short tail; root-controlled decisions and paired edits must cite the actual observations and preserve unresolved residue. Scan038 remains a separate active reader shard until its real completion and integration gates pass. No new FULL_READ credit is inferred.
+
+Checkpoint36 is cumulative: inherited deliverables survive absence from the live extraction, exact-path live edits overlay them, and case-distinct names remain distinct. The coordinator must refresh documentation and payload manifests at quiescence. This preparation does not create an archive or establish publication. Telegrams001–003 are the latest known listing; the coordinator owns the next listing. Existing historical scope and evidence decisions below remain preserved.
+<!-- CP36-CONTINUATION-END -->
+
 # Decisions about scope and evidence
 
 ## OD-001 — unavailable part02
