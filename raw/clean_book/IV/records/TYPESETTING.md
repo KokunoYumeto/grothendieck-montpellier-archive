@@ -360,3 +360,47 @@ Source freeze: SOURCE_FREEZE_023.json. The canonical book is byte-identical to t
 Current metrics: `{"pdf_sha256": "77636346f897b27beb4f1fa3bbac3ad4143fbe3e6d5976d8515bf95c5d68c102", "pages": 1056, "source_pages": 1818, "over_2pt": 0, "max_over_pt": 1.69324, "missing_characters": 0, "low_fill_pages": [3, 38, 45, 51, 97, 1056], "low_fill_count": 6, "low_fill_share": 0.005681818181818182, "minimum_local_scale": 0.70320954700367, "expected_visible_marks": 14276, "linked_logical_marks": 14276}`.
 
 Required reviewed pages: 307; fresh direct observations: 1; independently verified exact-image carries: 306. The immutable review, standard certificates, before/after measurements and canonical-copy hashes are indexed by records/PUBLICATION_ACCEPTANCES.json. This accepts typesetting only; manuscript readings remain unchecked in this continuation.
+
+
+## Current continuation: Part R accepted for progression — 7 December 2026
+
+The current user prompt and incoming message 011 supersede the older ordering and acceptance prerequisites above. The English full form has now been built once, and all four forms are accepted **as they stand for progression to Part A**. This transition changes no manuscript reading and applies no pending layout repair. It is not final publication acceptance, does not claim either original finish checker prints `complete`, and does not recreate the three PDFs intentionally omitted from the continuation package. The original masters and retained reports of those forms stand until the final rebuild.
+
+### New English full build
+
+The unchanged 1,818 source-page sections from canonical freeze 023 produced a 1,067-page PDF. The supplied builder ran one input-discovery pass and two ordinary production passes, all with exit code 0; reference files settled. The PDF, master, build log, recorder, auxiliary outputs and reports were copied byte-for-byte to `books/IV_EN_full.*` and `books/reports/`. Exact hashes and command/runtime bindings remain in `part_r_resume/build_EN_full/`; the transition and copy manifest is `part_r_resume/PART_R_TRANSITION.json`.
+
+| Measure | Observed value |
+| --- | ---: |
+| Physical PDF pages | 1,067 |
+| Generated source-page sections | 1,818 |
+| Logged overfull boxes, all sizes | 57 |
+| Logged boxes above 2 pt | 2 |
+| Largest excess | 102.13858 pt |
+| Missing-character reports | 0 |
+| Pages ending above 60% of the physical page | 8 / 1,067 = 0.750% |
+
+The inherited body-content measurement includes drawings and excludes headers, folios and scan-margin metadata. The low-fill physical pages are **3, 38, 51, 279, 562, 744, 818 and 1067**. Their purpose and any necessary repair remain to be decided at the final rebuild; measuring them is not visual inspection. Per-page measurements and every overflow excerpt are retained in `part_r_resume/measurements/IV_EN_full_fill.tsv` and `IV_EN_full_overflows.tsv`.
+
+The builder's overall `ok` remains **false** because 20 newly generated Lua font-cache files were used after the input-discovery manifest was captured. `changed_inputs` is empty: no captured master, page, style, font or runtime input changed. These newly recorded cache inputs must be bound on the final rebuild. The actual failed gate and all three pass logs are retained unchanged; no success flag was substituted. This provenance issue is separate from the two measured layout defects and does not prevent carrying the built form forward under message 011.
+
+### Layout and publication work deferred to the final rebuild
+
+| Location / scope | Open point and required final action |
+| --- | --- |
+| French and English 75/027 | The inherited `scale=.34,transform shape` reduces picture text below the 70% requirement. The previously tested native-size candidate was not applied. The English arrow label also requires the tested 4 pt upward adjustment to keep “epimorphism” clear of the formula. Apply only as a layout repair and verify the resulting whole-book pages. |
+| French and English 83/012 | Two alpha-label nodes remain at 65% and 60%. The previously tested 75% label-scale candidate was not applied. Preserve glyphs, positions and drawing paths, then check the resulting forms. |
+| English full 76/036 | The new build reproduces **102.13858 pt** horizontal overflow (master lines 5091–5096; source markers on physical page 69). The prior paragraph-boundary candidate inside the deletion was not applied. Repair at final rebuild and inspect the actual resulting page. |
+| English full 83/142 | The new build reports **5.63493 pt** horizontal overflow at master lines 53196–53198. This source occupies physical pages 709–710. Locate the exact box in the final build and repair its local layout. |
+| English full low-fill pages | Assess physical pages 3, 38, 51, 279, 562, 744, 818 and 1067 against their chapter/front/back-matter purposes; fix accidental short pages. Pagination may change after the scan decisions. |
+| All four final forms | Rebuild from corrected paired pages, measure every overflow and missing character, refresh the fill measurements, inspect every overflow page and the required consecutive chapter-page runs, and satisfy the unchanged finish checkers. |
+| English reading final review | The current whole-book layout review remains unfinished. Retain the inherited located faults below as a final verification checklist; earlier repairs in freeze 020 may already have changed their sources, so these historical findings are not asserted to remain visibly present in current pagination. |
+| Compile provenance | Bind the warmed font-cache inputs on the final build. Preserve this build's genuine `ok=false` result as history. |
+
+The English reading verification checklist from the retained report comprises physical 13 (literal inequality label crossed), 92 / 69/007 (edge through `s`), 97 / 69/014 (alpha/beta/gamma label collisions), 131 / 69/082 (polygon labels crossed), 133 / 69/085 (fan annotations), 200 / 74/078 (covering-network labels), 208 / 74/090 (arrow through `u`), 209 / 74/091 (arrow through the central two-line label), 259 (five primed vertex labels crossed), 265 / 86/016 (sigma labels crossed), 678 / 83/201 (cube labels crossed), 696 / 73/019 (wireframe labels crossed), and 768 / 45/066 (curved arrow through “Module” and touching its pi label). The full historical descriptions above remain intact. Final review must use the corrected book's actual pagination rather than silently carrying these physical-page numbers as current.
+
+No layout finding is closed by this transition. No image was counted as viewed merely because the PDF was built or measured. Part A now proceeds in the prescribed order, with these presentation matters retained for Part D.
+
+## Part A source freshness for checkpoint 30
+
+After the accepted-as-stand Part R transition, IV-000007 removed only the final-2 doubt in the row-5 table on 69/062, in both languages with equal line counts. Current masters/PDFs are the pre-Part-A forms and require the prescribed final Part D regeneration. No additional Part R rebuild, layout repair or publication acceptance is claimed during reading.

@@ -3513,3 +3513,34 @@ Checkpoint44 retains whole43agent histories, complete actual43closure and docs f
 ## Continuation45 actual guide use
 
 For29/069,194,197, entries05,06 and08 were opened; actually displayed examples included05_7,05_5,06_4,08_4,08_5 and08_9. Separating cancellation strokes from original strokes helped retain the visible lowered mark after canceled f and avoid certifying obscured original letters. Example08_4 supported looking for a q descender in canonique, but did not license inventing its covered middle letters. Saved same-page/cote comparisons supported the1in canceled pi_1(U_1), the cap-shaped intersection on194 and the induit skeleton on194. The guide did not settle the blackened superscript or canceled varphi on197; those are checked-indecipherable. Agent packets retain their own actual guide images and whether each comparison changed a reading.
+
+
+## Continuation46: actual root guide use
+
+The root opened guide05 and its examples05_1,05_5 and05_7; guide06 and examples06_2 and06_4; guide01 with01_1; guide15 with15_1; guide07 with07_1 and07_2; and guide02 with02_1 and02_4. These examples were displayed separately from the native-derived target crops, never in a contact sheet. Guide05 helped distinguish strokes belonging to a canceled word from descenders of its replacement. This mattered for the canceled tel on52/005 and the overwritten object on29/203, where replacement strokes cannot certify old letters. Guide06 helped separate raised ticks and tiny subscripts without inventing closed rings under black knots. Guide07 reinforced explicit same-page letter comparisons for57/018: the disputed canceled coefficient matches the high stem and lower right bowl of b, rather than the low a nearby, even though +a is algebraically expected. The reading is therefore +b, with a separate flag about the canceled trial. Guide02 was opened while checking the ambiguous brackets after k on52/005; it did not settle their feet beneath the horizontal strike, and the alternatives remain open.
+
+The strongest evidence was a clear recurrence of the same hand on the same scan: phi(M) on29/203 and a/b on57/018. Neither contextual mathematics nor an adjacent replacement was treated as evidence for erased strokes. A full-resolution scan still cannot recover the truncated right-hand factor in the canceled exponent on57/018. The surviving boxed formula below is recorded as context, not silently copied into the cropped-away expression. The helper's packet records and README give its own actual guide use; the root does not claim to have performed the helper's visual checks.
+
+## Continuation46 additional comparisons
+
+Guide07 images07_4 and07_4_cmp1 were actually displayed for57/189; the overlap still prevented assigning its lower-right symbol. Guide12 images12_1 and12_2 were actually displayed for57/229; handwritten star/plus examples did not separate the overprinted typed superscript. Their contextual plausibility was not substituted for missing strokes. Those page packets are staged until integrated in queue order.
+
+## Continuation46 after checkpoint46: exact further comparisons
+
+On 58/023 the root reader opened the word-shape entry 08 and displayed 08_2, 08_9 and 08_11. The separate d-loop, e and final s made `des` certain while `cas` stayed open; the first two trial boxes were relocated before any decision. On 51/012, 15_1 was redisplayed beside the overwritten heading and the old N was read from its two stems and diagonal. These comparisons are documented in the corresponding packet work.
+
+The helper's 33/022 record distinguishes the barred m for `même` from a lone tilde, using the displayed 09_2 example. Its paired English uses `even`. The 33/047 targets come from an upside-down source; exact 180-degree crop rotation is documented, with both coordinate systems. On 33/076 same-page f/g and dot/exclamation comparisons resolved two targets. The later guide consultation for 33/054 is explicitly a follow-up, not falsely backdated before the original draft decision.
+
+On 97/008, two same-page serifed numeral forms supported reading 1; replacement ink was kept separate from the obscured earlier type. On 97/014, a wider typed-product context still did not expose the connecting bar, whereas the older rightward arrowhead beneath a new product was legible. The Galois-degree check used two separate native crops and an independent cubic calculation; the already recorded product/coproduct issue was carried, not entered again.
+
+On 46/061 the root reader opened entry 02 and displayed 02_4, 02_5 and 02_6. Following each mark to its ends favoured a bracket over xi in two canceled isolated marks, without making either certain. The same-page clear R0 helped recover the lower zero in the first canceled symbol. Split crops of the bottom line separated a clear structure-sheaf formula and `plat` from the still-covered short words. These 46-series packets remain uncredited until their integration receipts appear.
+
+The most useful new evidence was same-page comparison of clear and canceled forms, plus separate enlarged halves of long deleted clauses. An earlier uncanceled draft would be required to recover most completely blackened typed words. Further grammatical guessing would not add stroke evidence.
+
+## Continuation before checkpoint48 — actual further uses
+
+On46/081, entries06 and05 were revisited with images06_3.jpg and05_8.jpg displayed. Separate proof, definition and adjacent-gamma crops establish an omitted live upper mark; its bar/tilde form remains open. On46/092,07_5.jpg and its comparison were displayed; the short canceled letter remains k-or-b open. On34/014,22_2.jpg and08_4.jpg were displayed; rotating the marginal note12 degrees clockwise resolves the hatted tensor base, while a same-page native En comparison corrects the canceled word formerly read et. On34/016, entry13 and13_1.jpg were displayed; literal pi-prime over K is preserved despite the abandoned expression's mathematical oddity. Separate native writing-layer crops prevent additions from being mistaken for canceled originals.
+
+The46/085 finite-type scope note was narrowed after actual46/089 module-theoretic context crops and independent review: the counterexample applies to ordinary finite algebra generation, not to an asserted module-finite theorem. The160/022 exponent check independently confirms the straight terminal1, with two separate enlarged preceding-equation crops and a characteristic-two polynomial counterexample. The160/012 control-word spacing repair is formatting only and earns no scan credit.
+
+The root also independently viewed the seven59/010 scope and59/007 cohomological-context crops. That conditional Chow-versus-cohomology proposal remains unintegrated at this preparation stage and earns no extra decision credit.

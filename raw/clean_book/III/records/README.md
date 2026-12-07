@@ -1,8 +1,14 @@
-# Continuation44 — current manuscript work
+# Continuation from checkpoint43 — current manuscript work
 
-All four actual baseline forms are accepted under the current prompt order. The unchanged original check_readers.py printed `complete` on 7 December2026 at21:40UTC. This is baseline reader completion, not completion of the manuscript task: check_clean_book.py correctly remains incomplete. Latest native PDFs have1410,1509,1422 and1518physical pages respectively, all2891 source identities each, zero boxes above2pt and zero missing characters. English full retains a rerun warning for the final corrected rebuild.
+Updated 2026-12-07T23:14:19.621912+00:00. Incoming messages through007 are incorporated. The root manages the scheduled cumulative checkpoints and durable receipts.
 
-PartA now has 47 individual decisions, 3 first-only full reads and 29 paired French/English changes. Every decision is tied to actual scan inspection and its own evidence; uncertain ink stays marked. The baseline PDFs intentionally predate these new reading changes. See CONTINUATION44.md, resume44/, DECISIONS.tsv and CHECK_EVENTS.tsv for current work. Earlier snapshots below are retained as history and do not state current completion.
+All four actual baseline forms are accepted under the current prompt order. The unchanged original check_readers.py printed `complete`; this is baseline reader completion, not completion of the manuscript task. Latest PDFs have1,410,1,509,1,422 and1,518physical pages respectively, with all2,891source identities each, zero boxes above2pt and zero missing characters. English full retains a rerun warning for the final corrected rebuild. The baseline PDFs intentionally predate the following manuscript corrections.
+
+Current ledgers contain **301 individual decisions**, comprising **296 of11,440 original TODO places**, 4 newly encountered EXTRA rows and 1 supplementary flag decisions. There are **3 of258 first-only full reads**, **143 paired French/English source changes**, and 1109 cumulative English-maintenance rows. Original TODO places still without a decision: 11144. Status counts: {"already in the text": 15, "indecipherable": 22, "inferred": 7, "not on the page": 2, "open": 97, "read": 134, "superseded": 24}.
+
+Every committed reading rests on actual native scan inspection and its own evidence. Native crops are never represented as viewed merely because they were created. Open ink stays marked; checked-indecipherable places use explicit checked macros. Manuscript slips remain in the text, with the proposed mathematical repair kept separately in READING_FLAGS. See CONTINUATION44.md, DECISIONS.tsv, CHECK_EVENTS.tsv and resume44/observations for the current work.
+
+Earlier snapshots below are retained as history and do not state current completion.
 
 # Checkpoint41 complete — current007 builds next
 

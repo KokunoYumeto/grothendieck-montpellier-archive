@@ -61,3 +61,14 @@ All four completed repair archives and the rejected complete-book review archive
 The69 fresh required-page observations in the complete French full017 book exposed four label/path or cancellation contacts. Each affected French and English source pair has a closed local four-mode proof and actual review. The selected bytes were applied after the combined independent audit passed. Their current publication context is checked in the following complete-book builds.
 
 All four completed repair archives and the rejected full017 complete-book review archive were saved on Drive and actually downloaded back with all member SHA256/CRC checks. The85/062 packet retains the earlier ellipse-only closure, the later eight-spill correction, and its original EN-full storage stop plus unchanged-source retry. The85/065 packet retains its original missed-spill finding and correction. The83/209 rejected first trial and the69/087 full-only translation map remain explicit. Timed cumulative checkpoints preserve the continuing record.
+
+
+## CP29 continuation intake
+
+READING_KNOWLEDGE.md, the full COMMON_ERRORS_SHEET.md, and CHEATSHEET/INDEX.md were read before opening a new scan-reading place. No individual cheat-sheet entry or example has yet been used for a decision.
+
+###45/077, IV-000005–000006
+
+Opened entry06 and viewed its examples06_2 (digit1) and06_4 (lowered1) beside the enlarged cohomology formulas. The pictures reinforced separating a digit from neighboring pen strokes; no numerical reading was changed here. The decisive finding for these tier1entries was the explicit A-t-on question and the inherited note’s references to other sheets, not a symbol normalization. The separate lower quotient-index doubt remains in its scheduled TODO row.
+
+CP30 Part A, IV-000014: entry 06 and actual pictures 06_2/06_5 were consulted. Local baseline 27 versus raised exponent 3 resolves the apparent arithmetic mismatch as authorial ink, which is preserved. No new hand rule inferred from the mathematical expected factorization.

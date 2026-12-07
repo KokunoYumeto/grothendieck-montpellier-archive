@@ -1,3 +1,17 @@
+# Current continuation: checkpoint 30 preparation
+
+Part R is accepted as it stands for progression under the current prompt and message 011. The English full form was built once: 1,067 physical pages, 1,818 source sections, zero missing characters, two boxes over 2 pt (maximum 102.13858 pt). Outstanding layout and runtime-provenance checks are recorded in TYPESETTING.md and part_r_resume/PART_R_TRANSITION.json for the final rebuild. The other three deliberately omitted PDFs retain their inherited masters and records and are rebuilt in Part D. No final checker success is claimed.
+
+Part A has **23 of 14,309 TODO decisions committed**, IV-000001 through IV-000023, with **14,286 remaining**. There is one paired FR/EN text change: the last written 2 in the row-5 table on 69/062 is no longer marked doubtful. All numbers remain, including their conditional orbit-sum discrepancy. One additional newly noticed literal authorial slip is recorded in EXTRA.tsv without a text change. No first-only page has received full-reading credit; all 148 remain. Next is IV-000024, assigned 73/016. The current EN_full PDF is the pre-Part-A build; the final rebuild must incorporate all reading edits.
+
+The decisions distinguish actual ink, mathematical validity, stale quotations, duplicated notes and misassigned locations. Where explicit source pointers identify supplied pages, those pages were inspected and corrected locations retained in the batch records. A heading-only claim supplies no missing theorem; an unlocated source is not declared mathematically settled. Small marks were examined in bounded native crops and compared with actual cheat-sheet pictures; saved closeups, observations and computations are under closeups/ and records/reading_batches/ or records/reading_shards/.
+
+All 4,340 original source files and 1,794 remaining scans were verified. All 3,636 CP29 canonical page files matched freeze 023 before Part A; only the two language files for 69/062 now differ, as documented in records/CP30_READING_VALIDATION.json. The seven formerly stale English pages were checked line by line and their inherited synchronization retained. Incoming telegrams through 011 are consumed.
+
+The dated reports below preserve earlier work and do not override this continuation status.
+
+---
+
 # Current continuation status: source020, Part R
 
 The current continuation starts from checkpoint21 and is documented in `continuation/resume22/README.md`. Source020 contains the paired geometry repairs for all 17 reported English018 publication defects and the subsequently observed75/031 spacing repair. The French reading edition is now accepted and promoted: 968 physical pages, all 1,818 source pages, 259 required reviewed pages (3 fresh observations and 256 independently verified identical-image carries), no missing characters and no box over2pt. The other three current forms remain pending. No new Part A/B manuscript reading decisions have been made. The older report below is preserved as historical text and does not override the newer freeze, application and review records. Current accepted forms are indexed by `records/PUBLICATION_ACCEPTANCES.json`.

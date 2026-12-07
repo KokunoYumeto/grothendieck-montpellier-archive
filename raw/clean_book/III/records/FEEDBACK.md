@@ -35,3 +35,83 @@ The first two tier1 records are checking cues or explanatory remarks, not allega
 - 05_struck_writing.md: Actual picture compared; surviving under-layer was distinguished from cancellation. Several old coefficients remain open, while the separated 2Dtomega sequence is readable.
 - 06_small_marks.md: Actual picture compared; attention to separate raised/low marks supported retaining the prime and explicit live numeral rather than algebraic normalization.
 - 13_the_sign_makes_no_sense_at_its_place.md: Actual picture compared; preserves ink-confirmed conflicting signs and records authorial inconsistency, rather than repairing from sense.
+
+
+### Independent page review 159/22
+- 01_dash_or_arrow.md: Actual picture viewed; endpoint barbs were examined separately from shafts and insertion strokes. All three native page glyphs have the same opposed single-head structure.
+- 08_a_word_and_his_letters.md: Actual picture viewed; flat endings were not expanded in French. The abbreviation ser. keeps its dot; alg de keeps its abbreviated form.
+- 05_struck_writing.md: Actual picture previously viewed in this review block and applied to the three old entries: the E skeleton survives, while tensor and underline remain obscured.
+
+
+### Independent page review 159/33
+- 12_star_or_tick.md: Actual pictures viewed alongside 06_6; the symmetric-algebra superscript has branches rather than a round dot. The cotangent exponent remains explicitly inferred because its hook has no full digit foot.
+- 06_small_marks.md: Actual star picture viewed; retained the separation between a directly seen branched star and the different, prime-like cotangent exponent.
+- 13_the_sign_makes_no_sense_at_its_place.md: Previously viewed actual picture reapplied: the written symmetric-algebra linearity is retained despite a concrete Leibniz counterexample; the ambiguous P/S is not silently repaired.
+
+
+### Independent page review 148/20
+- 16_script_capitals.md: Actual comparison picture viewed. The four lower-diagram capitals have the central hanging stem of script T; the current text already contains them, so the duplicated historical proposal creates no replacement.
+- 09_wavy_stroke_and_straight_stroke.md: Actual comparison picture viewed. The upper-versus-lower order of wave and straight stroke resolves both simeq relations without naming the reversed meme sign.
+- 07_one_letter_or_another.md: Actual picture viewed; comparison of stem direction did not justify forcing the dark S/I capital or the faint margin group.
+
+
+### 148/058–059 and140-4/174: concrete guide effects
+- Entry18 and the actually viewed18_2 picture separated final descending s from flat word endings: Opérations, uniques, les and celles retain the written plural even when grammar elsewhere suggests another form.
+- Entry02 and actual02_6 picture prompted following the entire light stroke above par on148/059; its continuity proved that the apparent opening parenthesis was not a separate bracket.
+- Entry11 actual11_7 and11_10 pictures distinguished the plain script T and single-stem D in the cancelled group notation.
+- Entry21 actual21_3 picture supported the visible initial acute in réverser; inverser was rejected on its missing initial dotted-i skeleton.
+- Entry06 actual06_2 picture prompted a separate enlarged comparison of both new-reference last digits with the clear earlier371. The result remains explicitly inferred372, because the new numeral has an incomplete lower return.
+- Entry05 kept the cancelled où proposal on140-4/174 undeciphered: the initial loop and raised fleck survive, but the deletion hides the necessary word body.
+
+
+### Independent page review 148/33
+- 15_letter_written_over_another.md: Actual picture viewed. Heavy retracing in two product rows did not justify inventing complete older factors; both revision-layer alternatives remain open.
+- 03_written_in_words.md: Actual picture viewed. Raised orbites and the two 3*40 products were treated as insertions over separately cancelled material, preserving the existing layers.
+- 05_struck_writing.md: Picture previously viewed in this review block. The continuous connector in entre was distinguished from a separate strike; nested cancellation around the old ceux was retained.
+- 13_the_sign_makes_no_sense_at_its_place.md: Picture previously viewed in this review block. Clear 4, 220 and 3*120 were preserved despite numerical disagreement, with separate flags rather than expected-value substitutions.
+
+
+### Independent page review 142/47
+- 07_one_letter_or_another.md: Picture previously viewed in this review block. Same-text J and I specimens in actual scans44,46,47 separate a hooked right stem from the centered serif stem; the printed I is retained with a local notation flag.
+- 08_a_word_and_his_letters.md: Picture previously viewed. The circle word was resolved from its c-l skeleton; the diagonal category abbreviation was not expanded beyond the surviving letters.
+- 13_the_sign_makes_no_sense_at_its_place.md: Picture previously viewed. The written genus2 is kept because its own chi=1-g convention is consistent, and the dimension mismatch in the pointer-to-tangent-space annotation is recorded separately from the correct projective formula.
+
+
+### 142/010: finite axiom and overwritten letters
+- Entry15 and actual15_3 picture prevented treating a dark object-letter overlap as a clean Z or an automatically restored Y. The type check requires Y, but the ink remains explicitly open.
+- Entry01 and actual01_1 picture supported the tiny visible right head on the composition arrow; the arrow was read rather than inferred solely from typing.
+- Entries03/05 helped separate the inserted action formula from old words under its descenders. Several low endings stayed open, while the same-page clear continue resolved its cancelled repeat.
+- The bare closed-stabilizer continuity claim was tested by a complete three-object counterexample; the subsequent finite-index hypothesis was independently proved sufficient. This preserves the scope of the manuscript's own next-page repair.
+
+
+### Independent page review 142/29
+- 06_small_marks.md: Picture previously viewed. Same-page detached tilde comparison distinguishes both ordinary G3 labels from a true tilde-G; the downward cusp also identifies the long grouping mark as a brace.
+- 03_written_in_words.md: Picture previously viewed. Raised III identifier and uncrossed raised rho were retained as insertions, with the actual cancelled phrases preserved separately.
+- 08_a_word_and_his_letters.md: Picture previously viewed. J/p, o/p and e/t skeletons resolve short cancelled words, while fused word endings and the faint small arrow label remain open.
+- 13_the_sign_makes_no_sense_at_its_place.md: Picture previously viewed. The inverse formula is verified as a noncommutative norm-preserving reflection action; no correction is made merely because bare inversion alone would not be the relevant action.
+
+
+### 142/029 word-ending reassessment
+- Actual CHEATSHEET18 examples18_1 and18_3, followed by the helper's native re-view, invalidated the earlier final-r discriminator for III-005596. The central text again retains opérer|opère and act|acts. This confidence correction is explicitly audited; all other029 decisions stand.
+
+
+### 142/025: gamma arms and mathematical flags
+- Entry06 and actual06_5 guided separation of a mark from its neighboring letter. Native same-page gamma comparisons and an independent helper review overturned the historical negative-live-power claims; the canceled detached minus signs remain.
+- Entry13 and actual13_1 helped keep a definite target omega-prime and the awkward membership sign, with separate mathematical flags.
+- Entry15 kept the two small ticks above an overtraced phi head unresolved instead of moving them to an omega prime.
+- Native closeups remain primary for all slanted words; documented orientation aids were supplementary and did not justify resolving uncertain endings.
+- The beta-parameter counterexample and a separate finite S3 quotient expose precisely different issues. Neither mathematical finding was used to force the gamma reading.
+
+
+### Independent page review142/033
+- 06_small_marks.md: Previously viewed examples plus same-page prime and omega comparisons distinguish the unprimed R/c images, the written first d prime, third a prime and c generator omega. The stray long curve remains a punctuation-layer uncertainty.
+- 21_accents.md: Newly opened entry and actually viewed example preserve the visibly nonstandard first accent in reperes rather than normalizing French spelling.
+- 18_word_endings.md: Newly opened entry and actually viewed examples support cautious word skeleton comparisons; compressed sous/dans remains open. The guide also caused the separately documented page29 operer/opere reassessment.
+- 05_struck_writing.md: Previously viewed example supports separating raised replacement letters from erased words. Dense old-word and old-index patches receive checked-illegible labels; surviving ambiguous bases remain explicit alternatives.
+- 13_the_sign_makes_no_sense_at_its_place.md: Previously viewed example reinforces retaining clear but inconsistent tilde and target indices. Mathematical endpoint checks are recorded as flags without overwriting those strokes.
+
+
+### 142/102: explicit scope and compressed endings
+- Native nullement and the underlined recette locate the historical scope warning and prevent recasting necessary restrictions as a characterization theorem.
+- Entries05/06 kept the overwritten diagram suffix and canceled upper-right label uncertain.
+- Entry18 and the actual18_2 comparison supported a cautious endpoint reading: the same-page plural-context comparator has similarly compressed final joins, so it cannot by itself settle condition/conditions.

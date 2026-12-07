@@ -3237,3 +3237,28 @@ Targeted new readings are separate from inherited FULL_READ credit. Current tran
 The two identical old-eight markers on29/085 have no uniquely recoverable row-to-occurrence mapping. Both physical marks independently have the same checked-indecipherable result. Reporting IDs follow source order, explicitly a convention rather than recovered provenance; swapping IDs cannot change the final page.
 
 The user prioritized Book I after the earlier Book VI session revived. Book VI is paused with a separate handoff branch. All three reading agents now stage Book I pages; the root integrates them in the remaining TODO page order. Partial packets are preserved but earn no decisions until integration.
+
+
+## Continuation46: supplied state, exact restoration, and new work
+
+The continuation began from checkpoint45 on 2026-12-07. The supplied checkpoint contains 1,464 French and 1,627 English page files rather than a complete 2,690-pair output tree. All supplied checkpoint pages take precedence. Missing page files were filled from the attached base package, then exact accepted corrections were restored from the supplied CHANGES_FR_STEPS and CHANGES_EN_STEPS journals. The first restoration changed 1,136 page files. This is restoration of accepted text, not a fresh scan reading or a new decision. Every written file and unresolved anchor is recorded under work/resume46. Native scans are used only after their byte sizes and SHA-256 values match MANIFEST; all 6,669 present manifest entries passed the initial check.
+
+The prior closeups and history were intentionally omitted by the continuation prompt and are not recreated. The prior 17,998 main-TODO decisions, 109 added decisions, and 531 full-read records stand. The supplied state has no out/EXTRA.tsv although its historical records report 907 EXTRA entries. The prompt explicitly says not to recreate omitted historical evidence; this run therefore creates an EXTRA table for actual new EXTRA entries only, and carries the historical count as reported background. It does not synthesize 907 records or claim to have rechecked their ink. Accepted extra corrections that occur in the supplied change journals remain in those journals and are restored where uniquely supported.
+
+The current 23-entry, 136-example CHEATSHEET and the updated checker were fetched from the authorized CLEAN_BOOK_I telegram001 attachment folder. Their unmodified download hashes and provenance are recorded in the continuation work. The updated checker accepts the explicit indecipherable status required by later instructions. Its logic has not been weakened. Incoming messages through007 are carried and the current folder listing showed no newer message at turn start.
+
+New decisions are staged as bilingual page packets. Each packet records the actual crop, its native coordinates/enlargement/hash, an ink description of at most twelve words, the decision and the literal French/English edits. Integration verifies the current base hashes and exact edit anchors, writes both languages together, and records the actual reader in CHECK_EVENTS. No staged but unintegrated packet earns a decision. A packet rebased after accepted-text restoration preserves its original version and is accepted only when each target fragment still occurs uniquely.
+
+FORMAT-29-203-01 separates the accidentally concatenated TeX control sequence \\longrightarrowe_S into \\longrightarrow e_S in both languages. It is a tokenization repair with no new scan-reading credit. Saved observations, scripts and receipts distinguish this repair from the eleven targeted readings on that page.
+
+## Continuation46: additional flag checks without duplicate credit
+
+The literal omitted inverse on57/138 line18 was already in READING_FLAGS. Its native crop was rechecked and the P1/id/O(1) counterexample confirms the existing flag; the helper proposal stays as supporting work and is not appended as a new decision. The k/h index slip on58/023 line21 is also already flagged and is carried without duplicate credit.
+
+## New local check: EX-I46-97-014-GALOIS
+
+For C=P1 over Q(cuberoot(2)), viewed over Q, nu=3 but the smallest Galois field splitting its three geometric components is Q(cuberoot(2),zeta_3), of degree6. Eisenstein and discriminant -108 give S3; independent SymPy computation confirms order6. In general nu divides the Galois splitting degree, with equality only for a free transitive action. Literal manuscript retained. Full proof and exact scope: notes/EX_I46_97_014_GALOIS.md.
+
+## New local check: EX-I46-160-022-EXPONENT
+
+At p=2, alpha=1, beta=t over F_2(t), the preceding expression is t^2-t^4 but the literal factorization gives t^2-t^5. Their difference t^5-t^4 is nonzero. Factoring the preceding uncanceled terms requires p^2-p on both inner exponents. This tests only the local identity, without jointly imposing other exploratory equations. Literal retained. Full scope and evidence: notes/EX_I46_160_022_EXPONENT.md.

@@ -2403,3 +2403,29 @@ Actual guide pictures01_4,09_4,22_2 were displayed05:13:54UTC, and01_6,02_8,17_1
 02_8 and17_1 were useful for distinguishing the continuous lemma insertion route from an independent deletion. That structural correction is firmer than the inserted wording; the bounded peer's qui demeure and my qu'on donnera remain alternatives. Previously actually viewed033 guide pictures05_7_cmp1,06_9,12_1,15_3 remained relevant for canceled text, tiny marks, fork labels and overwrites. Their reused credit is explicitly attributed to those earlier displays rather than claimed as new034 guide views.
 
 The most useful improvements were full-glyph followups for clipped p/article/support fragments and paired source/current rereading. A sharper original image could help the compressed margin connective, high target indices and old overwritten arguments. The mathematical complement and fiber-map expectations were deliberately separated from ink readings. Hash equality and alias validation supply provenance only, never visual credit.
+
+## CP36 continuation final verification of156-5/032
+
+Entries06,22,05,08 were read and example pictures06_2,22_2,05_7,08_2 actually inspected. The digit example avoided a false concern about mspage31; rotating the margin established the physical limit of its short tail. No inherited decision changed. A complete current-source verification remains distinct from this bounded final-reread completion. New view records:continuation_cp36/reread032/.
+
+
+# Reading feedback for045–049
+
+Entry05 and actual05_11 helped separate original letters from the cancellation, particularly the lower les layer on046. It did not supply obscured words; eight046 ambiguities remain open. Entry08 and actual08_9 encouraged skeleton checks; same-page fer/donc/puisque comparisons were more informative than cross-notebook vocabulary. The rotated048 margin resolved mais through its actual dotted i and final s; entry22 and actual22_2 supplied the orientation method.
+
+Entry09 and actual09_2 encouraged distinguishing joined returns from separate horizontal strokes:046 containment has a connected left return and is preserved even though the relative-closure inference is invalid. Entry07 and actual07_10 helped use a surviving lower bowl to resolve canceled B on048; actual07_1 and direct049 I/J comparators resolved canceled I. Entry12 and actual12_2 did not resolve the densely canceled047 superscript: too few independent original strokes survive to count. Entry06 and actual06_8 reinforced avoiding an unseen index; the mark beside047 star remains open.
+
+The strongest reusable aids would be same-notebook examples of densely overwritten I/U and of tiny primes beside raised stars. No guide picture replaces the actual source crop.
+
+
+# Root page042 reading feedback
+
+Opened READING_KNOWLEDGE.md, COMMON_ERRORS_SHEET.md, the cheat-sheet index, and relevant sections05,06,08,09,18. Images actually viewed:05_11 (cancellation versus supplied word);06_4 (independent lowered stroke);08_6 (q descender in canonique);08_10 (short est);09_4 (même bar/hook);09_7 (compressed sont);18_3 (final-hook endings).
+
+The same-page q descender in que helped separate topologies from topologiques more than the generic example. The short est example and compressed sont example supported the longer body in sont. Cancellation examples prevented treating a crossing as an equality or recovering the struck vowel by grammar. The ending example supported leaving fine/fines open. The isolated ferm-é hook was read with medium confidence; agreement was not substituted for ink. Small-mark examples did not settle the overloaded arrow or margin curl, which are checked indecipherable.
+
+All23 local crops were actually inspected. The nine aggregate crops generated before context compaction were reopened after compaction before credit was written; generation alone received no inspection credit. Full-page FR/EN review addresses current text but cannot reconstruct24 anonymous historical places. No historic omitted close-ups were recreated.
+
+## Page043
+
+Used the same actually opened small-mark, cancellation, skeleton, function-word and ending examples05_11,06_4,08_6,08_10,09_4,09_7,18_3. Same-page Autant comparison helped resolve that phrase. The hooked arrow, compact a-reference and abbreviation stop were clearer than grammar. Struck properties was narrowed after7x examination. Ending examples supported keeping oublie(e), signifi(e/ant) and the crowded finale spelling open. Rotated source crops preserve or enlarge native pixels; transforms are documented. Four displayed navigation crops miss their intended target and are marked, with replacement evidence cited in decisions. No image was credited merely because generated.
