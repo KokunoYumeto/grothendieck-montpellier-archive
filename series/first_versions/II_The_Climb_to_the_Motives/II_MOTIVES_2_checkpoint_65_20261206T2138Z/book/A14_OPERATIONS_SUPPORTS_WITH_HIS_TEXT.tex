@@ -1,0 +1,2444 @@
+\PassOptionsToPackage{on}{hislayer}
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[no-math]{fontspec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs}
+\usepackage[a4paper,inner=28mm,outer=28mm,top=27mm,bottom=28mm,headheight=15pt]{geometry}
+\usepackage{microtype,booktabs,longtable,array,enumitem,xcolor,xurl,graphicx}
+\usepackage[natbibapa]{apacite}
+\usepackage[hidelinks,unicode,hypertexnames=false]{hyperref}
+\usepackage{hislayer}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.2pt}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\numberwithin{equation}{chapter}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Open question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\CC}{\mathbf C}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\GG}{\mathbf G}
+\newcommand{\PP}{\mathbf P}
+\renewcommand{\AA}{\mathbf A}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\et}{\mathrm{\acute et}}
+\newcommand{\cris}{\mathrm{cris}}
+\newcommand{\dR}{\mathrm{dR}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\op}{\mathrm{op}}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Spf}{Spf}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Ext}{Ext}
+\DeclareMathOperator{\Tor}{Tor}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\Lie}{Lie}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\Alb}{Alb}
+\DeclareMathOperator{\CH}{CH}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\coker}{coker}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\gr}{gr}
+\DeclareMathOperator{\Diff}{Diff}
+\DeclareMathOperator{\Tot}{Tot}
+\DeclareMathOperator*{\colim}{colim}
+\newcommand{\sourceplace}[2]{\par\smallskip\noindent\textit{Archive:} cote~#1, scans~#2. \href{https://github.com/KokunoYumeto/grothendieck-montpellier-archive}{Edition and transcriptions}.\par\smallskip}
+\newcommand{\resultstatus}[1]{\par\smallskip\noindent\textit{Status:} #1\par\smallskip}
+\newcommand{\proofidea}{\par\smallskip\noindent\textit{Why the argument works.}\enspace}
+\newcommand{\archiveurl}{\url{https://github.com/KokunoYumeto/grothendieck-montpellier-archive}}
+\hypersetup{pdftitle={The Climb to the Motives},pdfauthor={OpenAI GPT-6 Astra Pro},pdfsubject={Crystals, cycles, standard conjectures and motivic Galois groups}}
+\emergencystretch=2em
+\hfuzz=0pt
+\vfuzz=0pt
+\tracinglostchars=3
+\raggedbottom
+\allowdisplaybreaks[2]
+
+\pdfextension mapfile{+euler.map}
+\begin{document}
+\setcounter{chapter}{8}
+\chapter{Operations and their integral structures}
+% O14: source distinctions and exact theorem homes are recorded in unit_a14.
+\providecommand{\opshome}[2]{\ifcsname r@#1\endcsname\hyperref[#1]{#2}\else#2\fi}
+\hispassagesetup{supports-k-theory}{\tikzcdset{ampersand replacement=}}
+\section{Degeneration, projective bundles and localization}
+\label{sec:operations-supports}
+
+The constructions of operations repeatedly encounter a question about
+extension: which part of an object survives specialization, and which
+obstruction records what is lost?  For an abelian variety over a trait,
+the answer uses finite flat torsion, a toric lattice and a valuation
+pairing.  For a projective bundle on a complex curve, a topological lift
+and a holomorphic connection impose different conditions.  For a
+regular local ring, localization in algebraic $K$-theory produces a
+boundary whose behavior depends on the coefficients.  These are three
+separate constructions.  Their comparison is useful precisely because
+the relevant categories and hypotheses can be stated explicitly.
+
+The arithmetic account below follows the complete construction in
+SGA~7~I, Expos\'e~IX.  N\'eron-model existence, the Poincar\'e
+biextension, the indicated formal existence theorems and the
+Picard--Lefschetz input are classical foundations used where named.
+We explain how they enter the arguments; the reductions do not supply
+new proofs of those foundations.  The last part describes three
+supplied manuscripts on Gersten injectivity and projective modules,
+and a subsequent preprint on invertible finite coefficients.
+Their stated conclusions and their imported inputs are distinguished
+from the elementary calculations that illustrate them.
+
+\subsection{Finite and toric parts over a trait}
+\label{subsec-opsup-trait}
+
+Let $V$ be a henselian discrete valuation ring, $K$ its fraction field,
+$k$ its residue field and $S=\Spec V$.  Write $p$ for the
+characteristic of $k$, with the usual interpretation when it is zero.
+Let $A/K$ be an abelian variety of dimension $g$, let $A^\vee$ be
+its dual, and let $\mathcal A/S$ be its N\'eron model.  Thus
+$\mathcal A$ is smooth and separated, and a morphism from the generic
+fiber of a smooth $S$-scheme to $A$ extends uniquely over that scheme.
+Existence of this model is the N\'eron theorem imported in the source.
+It is a mapping property for smooth test schemes, not an assertion
+that every finite flat generic-fiber map extends
+\citep[Exp.~IX, \S\S1--2, pp.~319--338]{SupportSGA7}.
+
+Over an algebraic closure of $k$, write the identity component as an
+extension of an abelian variety of dimension $b$ by an affine group
+whose toric and unipotent dimensions are $t$ and $u$.  Then
+$g=b+t+u$.  The component group
+$\Phi=\mathcal A_{\bar k}/\mathcal A^0_{\bar k}$ is finite.
+The phrase \emph{semistable reduction} means that $u=0$; it allows a
+nonzero torus.
+
+\paragraph{Why a finite part is needed.}
+For $n$ prime to $p$, the scheme $\mathcal A[n]$ is separated,
+quasi-finite and flat, but need not be finite over $S$.  Over a
+henselian local base its finite part is the open and closed
+subscheme containing the special fiber and finite over $S$.  Taking
+these parts for $n=\ell^r$ and passing to the compatible torsion
+system defines the fixed part.  The torus in the special identity
+component defines a smaller toric part.  These are geometric
+constructions before they become sublattices.
+
+For $\ell\ne p$, put $U_\ell=T_\ell A$ and let $I$ be inertia.
+The fixed lattice $V_\ell$ satisfies
+\begin{equation}
+ V_\ell=U_\ell^I,
+ \qquad \rank_{\ZZ_\ell}V_\ell=2b+t.
+ \label{eq-opsup-fixed}
+\end{equation}
+Indeed, unramified torsion points extend by the N\'eron mapping
+property over the strict henselization.  A compatible sequence of
+their component classes vanishes: a finite $\ell$-primary group has
+zero inverse limit for multiplication by $\ell$.  What remains lies
+in the finite torsion of the neutral component.  Conversely every
+point of that finite part is unramified.  The abelian quotient
+contributes rank $2b$, the torus rank $t$, and the unipotent quotient
+contributes no prime-to-$p$ Tate rank.  This is the argument of
+Proposition~2.2.5; it also explains why an isolated divisible element
+of an arbitrary finite group is not the relevant object.
+
+The same rank formula gives the good-reduction criterion.
+If inertia is trivial, $2g=2b+t$, so $2u+t=0$ and both $u$ and
+$t$ vanish.  The special neutral fiber is therefore an abelian
+variety.  The source uses the properness theorem for a smooth
+group scheme with abelian fibers and the extension property of
+abelian schemes over a regular base to identify the N\'eron model
+with an abelian scheme.  Conversely, the prime-to-$p$ torsion
+of an abelian scheme is finite \'etale, so its Tate module is
+unramified.  These are the geometric inputs accompanying the
+rank calculation in Corollary~2.2.9
+\citep[Exp.~IX, pp.~335--336]{SupportSGA7}.
+
+\paragraph{Orthogonality.}
+The Weil pairing gives a perfect pairing
+$T_\ell A\times T_\ell A^\vee\to\ZZ_\ell(1)$.
+The toric part $W_\ell\subset V_\ell$ annihilates the fixed part
+of the dual.  More precisely, for $\ell\ne p$,
+\[
+ W_\ell=V_\ell\cap(V_\ell^\vee)^\perp,
+ \qquad V_\ell^\vee=(T_\ell A^\vee)^I.
+\]
+Over $\QQ_\ell$ this follows by descending the
+Poincar\'e biextension to the abelian quotients: its restriction to a
+torus against a fixed part is trivial, while its abelian quotient
+pairing is nondegenerate.  In the semistable case the integral
+orthogonality statement identifies the relevant saturated lattices.
+The biextension and descent assertions are the explicit Expos\'e~VIII
+inputs in IX~2.4, 5.2 and 7.4; they are stronger than a count of ranks.
+
+The rank calculation is nevertheless instructive.  The annihilator
+of the fixed part of the dual has rank
+$2g-(2b+t)=t+2u$, whereas the toric rank is $t$.  Equality therefore
+forces $u=0$.  Conversely, in semistable reduction the geometric
+orthogonality theorem gives equality.  This yields the Galois
+criterion and its characteristic behavior:
+\begin{equation}
+ A\text{ is semistable}\quad\Longleftrightarrow\quad
+ (\sigma-1)(\tau-1)U_\ell=0
+ \quad(\sigma,\tau\in I),\qquad \ell\ne p.
+ \label{eq-opsup-unipotence}
+\end{equation}
+The implication to the right says that inertia acts trivially both
+on the fixed part and on its quotient, with its nontrivial action
+landing in the toric part.  In the reverse direction the
+orthogonality criterion and the rank formula recover semistability.
+This is SGA~7~IX, Proposition~3.5; potential semistability uses the
+separate geometric-monodromy theorem invoked in \S3.6.  Isogeny
+invariance follows by using a quasi-inverse up to multiplication.
+Neither assertion identifies the complete component groups after a
+ramified extension: semistable base change preserves the neutral
+components, while components can grow
+\citep[Exp.~IX, \S\S3.1--3.8, pp.~345--355]{SupportSGA7}.
+
+\paragraph{The conductor.}
+Before semistability, a finite semistable extension gives essentially
+fixed and essentially toric pieces.  The finite descent group acts
+on their special abelian and toric quotients.  This separates the
+trace into an abelian term and two mutually dual toric terms.  The
+integral characteristic-polynomial input for abelian varieties and
+the integral character lattice of a torus give independence of
+$\ell$ for these traces.  In comparing Frobenius actions one must
+keep the arithmetic action on points and the inverse action on
+coefficients of the corresponding semilinear morphism distinct.
+
+The Swan term is obtained from the projective integral Swan module.
+Its projectivity makes $\Hom$ exact and permits reduction modulo
+$\ell$; its character pairing computes the required length.
+With that ramification-theoretic input, the conductor is
+\begin{equation}
+ f(A)=2u+t+\operatorname{Sw}(A).
+ \label{eq-opsup-conductor}
+\end{equation}
+The tame term is the codimension of the invariant Tate space, as
+\eqref{eq-opsup-fixed} shows.  Semistable reduction has zero Swan
+term, so its conductor is $t$.  The construction of the Swan module
+is imported from the ramification theory cited in IX~4.5--4.6; the
+exactness and trace calculation explain its use here
+\citep[Exp.~IX, \S4, pp.~356--368]{SupportSGA7}.
+
+\subsection{Finite torsion detects a finite semiabelian action}
+\label{subsec-opsup-rigidity}
+\sourceplace{136}{211,213}
+\hispassage{supports-rigidity}
+
+\begin{proposition}[Serre's finite-torsion rigidity]
+\label{prop-opsup-rigidity}
+Let $G$ be a semiabelian variety over a field, let $n\ge2$ be
+prime to its characteristic, and let $a$ be an automorphism of
+finite order.  If $a$ is the identity on the full group scheme
+$G[n]$, then $a=1$ for $n\ge3$, and $a^2=1$ for $n=2$.
+\end{proposition}
+
+The proof uses the integral endomorphism group, not only the
+divisibility of $G$.  Multiplication by $n$ is the fppf quotient by
+$G[n]$, so $1-a$ factors as $nv$ with $v\in\End(G)$.  For a
+semiabelian variety $\End(G)$ is a finite free abelian group: its
+action on the torus and abelian quotient is faithful, and their
+endomorphism groups have this finiteness property.  The
+abelian-variety finiteness theorem is the classical input explained
+in \citet[Theorem~12.5 and Lemma~12.6, pp.~20--22]{SupportMilneAV2022}.
+
+Here is the arithmetic step.  Replace $a$ by a power of prime-power
+order $q^r$.  If that order is nontrivial, a cyclotomic factor of
+its rational endomorphism algebra contains a primitive
+$q^r$-th root $\zeta$.  The image of $v=(1-a)/n$ is integral,
+because it acts on a finite integral lattice.  Thus $1-\zeta$ is
+divisible by $n$ in the ring of integers of
+$\QQ(\zeta)$.  Taking norms gives
+\[
+ n^{\varphi(q^r)}\mid
+ \left|N_{\QQ(\zeta)/\QQ}(1-\zeta)\right|=q.
+\]
+For $n\ge3$ this is impossible.  For $n=2$ it forces
+$q=2$ and $r=1$.  Applying this to each prime-power part of the
+order proves the proposition.  A finite group all of whose elements
+have square one is abelian, since $(ab)^{-1}=ab=b^{-1}a^{-1}=ba$;
+it is therefore an elementary abelian $2$-group.
+
+SGA~7 applies the proposition to the faithful finite action left
+after a semistable extension.  Consequently, unramified full
+$n$-torsion for $n\ge3$, with $n$ prime to the residue
+characteristic, forces semistable reduction over the original
+henselian trait.  At level two the residual finite action has the
+stated exponent-two bound.  This explains why the size and the
+coefficient of the torsion level enter the reduction criterion
+\citep[Exp.~IX, Proposition~4.7, pp.~366--368]{SupportSGA7}.
+
+\subsection{Formal groups, Raynaud extensions and period lattices}
+\label{subsec-opsup-raynaud}
+
+At $\ell=p$ one keeps a compatible system of finite flat group
+schemes, or its associated Barsotti--Tate object.  Replacing it by
+points over a separable closure discards connected infinitesimal
+information.  The finite-level Cartier dual and the
+connected--\'etale distinction are those of
+\opshome{sec:finite-dieudonne}{the finite Dieudonn\'e chapter};
+the degeneration below is an additional construction over a trait.
+
+Suppose first that $V$ is complete and $A$ is semistable.  The
+special torus lifts uniquely to a formal torus.  Its finite torsion
+algebraizes, and its inverse torsion system is the toric part.
+Quotienting the formal completion by this torus gives a formal
+abelian scheme.  A symmetric biextension supplies compatible ample
+line bundles after the indicated doubling; formal existence then
+algebraizes the abelian quotient.  Extensions of an abelian scheme
+by an isotrivial torus are encoded by a map from the character
+lattice to the dual abelian scheme.  This algebraizes the remaining
+extension and produces the neutral Raynaud group
+\begin{equation}
+ 0\longrightarrow\mathcal T\longrightarrow\mathcal G
+ \longrightarrow\mathcal B\longrightarrow0,
+ \qquad \widehat{\mathcal G}\simeq\widehat{\mathcal A^0}.
+ \label{eq-opsup-raynaud}
+\end{equation}
+The hats refer to completion along the special fiber.  The
+quasi-projectivity, biextension descent and formal-existence
+theorems are the named foundations of this construction, rather
+than consequences of formal completion alone
+\citep[Exp.~IX, \S\S5.1--5.5 and 7.1--7.5, pp.~369--380, 400--413]{SupportSGA7}.
+
+The dual Raynaud construction gives an abelian scheme
+$\mathcal B'$ and a map $\mathcal B\to(\mathcal B')^\vee$.
+Its finite flat kernel has constant rank.  The generically perfect
+pairings force that rank to be one, so the map is an isomorphism.
+This is the duality mechanism in IX~7.4.  It also gives the strong
+orthogonality used at $p$.  Outside the semistable setting the
+corresponding general assertion is an equality of pro-objects;
+one cannot replace it indiscriminately by a kernel equality at
+each finite torsion level.
+
+The toric part descends over a henselian trait.  Existence of a
+fixed $p$-divisible part in arbitrary bad reduction is a different
+question.  The factorization and extension arguments of IX~5.8--5.10
+invoke Tate full faithfulness when $\ell=p$ and
+$\operatorname{char}K=0$.  In particular, a converse formulated
+only from an arbitrary generic BT extension retains that
+characteristic-zero hypothesis.  These statements do not follow
+from the prime-to-$p$ inertia criterion by changing the symbol
+$\ell$ to $p$.
+
+\paragraph{Why the fixed part can fail.}
+\label{par-opsup-fixed-failure}
+Let $\overline{\mathcal A}_k$ be the largest $p$-divisible
+subgroup of $\mathcal A_k^0$, obtained as $p^N\mathcal A_k^0$
+for sufficiently large $N$.  Its $p$-power torsion is the
+special-fiber BT group whose extension is in question.
+When $V$ is complete, the Serre--Tate lifting theorem used in
+IX~6.2.1 turns such an extension into compatible infinitesimal
+lifts of $\overline{\mathcal A}_k$ inside $\mathcal A$.
+If the special torus is zero, the formal-existence step gives
+an abelian scheme $\overline{\mathcal A}/V$ and a homomorphism
+$\overline{\mathcal A}\to\mathcal A$ extending that inclusion.
+Thus a positive-dimensional proper abelian part in the special
+fiber would force a positive-dimensional good-reduction
+abelian subvariety of the generic fiber.
+
+Raynaud's example in IX~6.2.2 makes this impossible.
+Take a ramified quadratic extension $L/K$, an elliptic scheme
+$E/V_L$, and
+$\mathcal A=\operatorname{Res}_{V_L/V}E$.  The N\'eron mapping
+property for $E$ and the adjunction for restriction of scalars
+show that $\mathcal A$ is the N\'eron model of
+$A=\operatorname{Res}_{L/K}E_L$.  Its special fiber is an
+extension of an elliptic curve by a nonzero one-dimensional
+unipotent group, so it has toric rank zero and a
+positive-dimensional proper $p$-divisible abelian part.
+Choose $E_L$ not isogenous to an elliptic curve from $K$.
+Then $A$ is simple over $K$: a proper abelian subvariety would
+be elliptic, and adjunction would give a nonzero homomorphism,
+hence an isogeny, from its base change to $E_L$.
+
+For a concrete instance, put $V=\ZZ_5$,
+$L=\QQ_5(\sqrt5)$, and choose $a,c\in\ZZ_5$ algebraically
+independent over $\QQ$, with $a\equiv2\pmod5$.
+Set $j=a+c\sqrt5$.  The two conjugates $j$ and $j^\sigma$
+are algebraically independent, so the classical modular-polynomial
+criterion excludes an isogeny between the conjugate elliptic curves.
+The equation
+\[
+ y^2=x^3+\frac{3j}{1728-j}\,x+\frac{2j}{1728-j}
+\]
+has invariant $j$ and unit discriminant over $V_L$:
+both $j$ and $1728-j$ are units.  Moreover,
+$V_L/5V_L\simeq\mathbb F_5[\epsilon]/(\epsilon^2)$, so the
+kernel of reduction in the special restriction of scalars is
+$\Lie(E_k)\otimes(\epsilon)\simeq\mathbb G_a$.
+The hypothetical fixed BT lift would therefore produce an
+elliptic abelian subscheme mapping nontrivially to the simple
+abelian surface $A$, a contradiction.  The deformation theorem
+and the isogeny criterion are the named classical inputs to
+this worked instance of the source's example
+\citep[Exp.~IX, \S\S6.2.1--6.2.2, pp.~394--396]{SupportSGA7}.
+
+\paragraph{The essential filtration and its Dieudonn\'e trace.}
+\label{par-opsup-dieudonne-trace}
+A finite Galois extension $L/K$ giving semistable reduction
+has a fixed and a toric BT subgroup over $L$.  Both are stable
+under the descent group.  Descending these strict subgroups
+gives
+\[
+ T_p(A)\supset T_p(A)^{\mathrm{ef}}
+ \supset T_p(A)^{\mathrm{et}}\supset0.
+\]
+The superscripts denote the essentially fixed and essentially
+toric parts.  Independence of $L$ follows from invariance of
+the semistable neutral model under further base change.
+Duality descends with the filtration.  The intrinsic
+characterization by potential good reduction in IX~6.3 retains
+$\operatorname{char}K=0$ when it invokes Tate full faithfulness.
+
+Here is the bridge to the conductor, with its comparison
+hypothesis.  In mixed characteristic with perfect residue
+field, take one graded BT piece $Y$ that acquires good reduction
+over $V_L$.  The special-fiber Dieudonn\'e module $D(Y)$ is
+finite free over $W(k_L)$, with semilinear Galois action.
+The inertia subgroup fixes $k_L$, so it acts linearly on this
+module and has a trace in $W(k_L)$; IX~6.4 also records the
+descent of this trace function to $W(k)$.  When the action comes from
+a smooth $p$-divisible group $C'/V_L$ with
+$Y=T_p(C')$, the comparison theorem cited in IX~6.4
+as [25bis, Theorem~7, p.~737] identifies this trace with the
+prime-to-$p$ character of the corresponding geometric group.
+It is then integer-valued.  Summing over the graded pieces
+recovers the character entering the Artin/Swan scalar product
+in \eqref{eq-opsup-conductor}.  The finite-residue-field
+variant uses the Frobenius linearization of IX~4.3.2.
+This argument keeps the geometric comparison theorem as an
+input; it does not assign an integral character to every
+arbitrary semilinear $p$-adic representation
+\citep[Exp.~IX, \S\S6.3--6.4, pp.~396--399]{SupportSGA7}.
+
+\paragraph{The analytic period description.}
+For a smooth commutative analytic group $H$ over a complex analytic
+base, the relative exponential has an exact sequence
+\[
+ 0\longrightarrow R\longrightarrow E\longrightarrow H^0
+ \longrightarrow0,
+ \qquad E=\Lie(H).
+\]
+Here $R$ is an \'etale analytic subgroup of the vector bundle $E$.
+It need not be locally constant on the entire base.  Existence of
+the analytic exponential is the analytic foundation used in
+IX~13.1.  If $R$ is constant near a point $s$, $H=H^0$, and
+$R_s$ spans $E_s$ over $\CC$, then formal homomorphisms along the
+fiber at $s$ come from unique analytic homomorphism germs.
+
+To see the content of this last assertion, a formal homomorphism
+is a matrix over the completed analytic local ring.  Choose finitely
+many period sections whose values span $E_s$.  Nakayama's lemma
+makes them local generators of the Lie module.  Their images lie
+in the target period lattice, hence are analytic germs.  The matrix
+is therefore analytic.  Constancy of the source lattice makes its
+preservation valid after shrinking a neighborhood.  Injectivity
+into the completion proves uniqueness.  This proves the
+homomorphism comparison of Lemma~13.2.1, not an unrestricted
+algebraization theorem for formal analytic spaces.
+
+The constant lattice $R^f$ extending $R_s$ gives
+$H^\natural=E/R^f$ and an \'etale map $H^\natural\to H$ with
+kernel $R/R^f$.  A chosen special torus lifts formally; the
+homomorphism comparison makes it analytic.  Its Lie subbundle
+$E^t$ and lattice $R^t$ give the quotient
+\[
+ B=(E/E^t)/(R^f/R^t).
+\]
+When the special quotient is an abeloid, this quotient is an
+abeloid near $s$.  This is the analytic counterpart of
+\eqref{eq-opsup-raynaud}, with the exponential and torus-lifting
+inputs retained
+\citep[Exp.~IX, \S\S13.1--13.3, pp.~484--493]{SupportSGA7}.
+
+\paragraph{Hodge and weight filtrations.}
+Set $\mathcal H=R\otimes_{\ZZ}\OO$ and
+$F=\ker(\mathcal H\to E)$.  If the periods span $E$, this map
+is surjective.  If, in addition, $R$ is locally constant, it is a
+surjection of vector bundles, giving a locally split exact sequence
+\begin{equation}
+ 0\longrightarrow F\longrightarrow\mathcal H
+ \longrightarrow E\longrightarrow0.
+ \label{eq-opsup-hodge-sequence}
+\end{equation}
+It remains exact after any base change.  We use the decreasing
+homological Hodge convention
+\[
+ F^{-1}\mathcal H=\mathcal H,\qquad
+ F^0\mathcal H=F,\qquad F^1\mathcal H=0,
+\]
+and the increasing weights
+$W_{-2}\mathcal H=\mathcal H^t$,
+$W_{-1}\mathcal H=\mathcal H^f$,
+$W_0\mathcal H=\mathcal H$.
+The torus periods complexify isomorphically to its Lie algebra;
+the fixed periods already span $E$.  Consequently
+\begin{equation}
+ F\cap\mathcal H^t=0,
+ \qquad F+\mathcal H^f=\mathcal H.
+ \label{eq-opsup-two-filtrations}
+\end{equation}
+Thus the toric part has Hodge degree $-1$, and
+$\mathcal H/\mathcal H^f$ degree $0$.  The induced kernel in
+$\mathcal H^f/\mathcal H^t$ is exactly the Hodge kernel of the
+abeloid $B$.  This is the construction of IX~13.4.17.  Its
+mixed-Hodge interpretation is made on the open where the full
+period lattice is locally constant.  The two identities alone
+do not establish a monodromy theorem for every analytic family
+\citep[Exp.~IX, \S13.4, pp.~493--499]{SupportSGA7}.
+
+In the relatively algebraic setting, IX~13.5 compares these
+constructions with Raynaud's algebraization.  Its projectivity step
+uses the analytic space of polarizations: a compatible formal
+polarization is a formal section of a locally quasi-finite
+unramified space, and the cited analytic convergence result makes
+it a section near $s$.  Relative GAGA and representability of that
+polarization space are inputs.  Multiplication by $n$ on $E$ is
+invertible, so the exponential sequence directly yields
+$H[n]\simeq R/nR$.  Finite lattice quotients are algebraic here;
+that statement does not algebraize the whole infinite lattice.
+The fixed and toric parts agree under this finite-level comparison.
+For relatively algebraic dual families over a smooth complex curve,
+their perfect pairing makes $R/R^t$ dual to the fixed lattice of
+the dual family and gives two-step unipotence.  This conclusion
+uses that algebraic comparison, beyond
+\eqref{eq-opsup-two-filtrations}
+\citep[Exp.~IX, \S13.5, pp.~500--505]{SupportSGA7}.
+
+\subsection{Blended extensions and their valuation obstruction}
+\label{subsec-opsup-blended}
+
+The three-step filtration has an elementary description in an
+abelian category.  Fix two extensions
+\begin{equation}
+ 0\to P\to F\to R\to0,
+ \qquad 0\to R\to E\to Q\to0.
+ \label{eq-opsup-partial-extensions}
+\end{equation}
+A \emph{blended extension} is an object $X$ with filtration
+$0\subset P\subset F\subset X$ and specified identifications
+of $F$ with the first extension and $X/P$ with $E$.  The
+identifications are part of the data: morphisms must preserve
+them.  One seeks a compatible filling, not merely a pair of
+unrelated extension classes.
+
+\begin{proposition}[The extension groupoid]
+\label{prop-opsup-blended}
+The blended extensions of \eqref{eq-opsup-partial-extensions}
+exist if and only if their Yoneda splice vanishes in
+$\Ext^2(Q,P)$.  If one exists, their isomorphism classes form a
+torsor under $\Ext^1(Q,P)$, and the automorphism group of any
+one is canonically $\Hom(Q,P)$.
+\end{proposition}
+
+For existence, regard $X$ as an extension of $E$ by $P$.  Its
+restriction along $R\to E$ must be the given extension $F$.
+The exact sequence
+\[
+ \Ext^1(E,P)\longrightarrow\Ext^1(R,P)
+ \longrightarrow\Ext^2(Q,P)
+\]
+identifies its obstruction with the splice.  Twisting one filling
+by an extension of $Q$ by $P$ gives a second filling: pull back
+along $E\to Q$ and take the Baer sum.  Conversely the Baer
+difference of two fillings has a specified splitting over $R$;
+quotienting by that splitting descends it to an extension of $Q$
+by $P$.  Pullback and quotient are inverse, including their
+specified identifications.  This proves the torsor assertion.
+
+For the automorphisms, let $i:P\to X$ and $q:X\to Q$ be the
+structural maps.  An automorphism inducing the identity on both
+partial extensions has the unique form $1+ihq$ with
+$h\in\Hom(Q,P)$.  Because $qi=0$, the square of $ihq$ is zero,
+its inverse is $1-ihq$, and composition adds $h$.  These
+fiber-product and pushout constructions are the categorical
+mechanism of SGA~7~IX~9.3; they require no choice of a basis
+\citep[Exp.~IX, \S9.3, pp.~421--427]{SupportSGA7}.
+
+Now take the abelian category of sheaves of
+$\Lambda=\ZZ/n\ZZ$-modules on the \emph{fppf} site of the trait.
+Let $Q$ be finite locally free over $\Lambda$, and let $P$ be the
+Cartier dual of a finite \'etale $\Lambda$-module $Q^*$.  Over a
+strictly henselian trait we may write
+$Q=\Lambda^r$, $P=\mu_n^s$.  This category works also when
+$n$ is divisible by $p$; replacing it by the category of abstract
+geometric points would not.
+
+Local freeness of $Q$ reduces the relevant extension groups to
+cohomology of $\mu_n$.  The fppf Kummer sequence and
+$\Pic(V)=\Pic(K)=0$ give
+\[
+ H^1(S,\mu_n)=V^*/V^{*n},\qquad
+ H^1(K,\mu_n)=K^*/K^{*n}.
+\]
+The vanishing $H^2(S,P)=0$ used in IX~9.4 supplies a base
+filling.  Only this base vanishing is needed here.  The quotient
+of the two first-cohomology groups is computed by valuation:
+\begin{equation}
+ \frac{K^*/K^{*n}}{V^*/V^{*n}}\simeq\ZZ/n\ZZ.
+ \label{eq-opsup-kummer-valuation}
+\end{equation}
+Indeed, write $x=\pi^a u$ with $u$ a unit; changing $x$ by an
+$n$-th power changes $a$ by a multiple of $n$.  A uniformizer
+exhibits a splitting, but the quotient map $x\mapsto v(x)\bmod n$
+is canonical.
+
+Choose a base filling and compare a generic filling with it.
+Proposition~\ref{prop-opsup-blended} gives an extension class
+modulo classes extending over $V$.  Formula
+\eqref{eq-opsup-kummer-valuation} identifies this quotient with
+an $s$-by-$r$ matrix over $\ZZ/n\ZZ$, or invariantly with a
+pairing
+\begin{equation}
+ Q\otimes_\Lambda Q^*\longrightarrow\ZZ/n\ZZ.
+ \label{eq-opsup-finite-obstruction}
+\end{equation}
+Changing the base filling changes its class by an extending
+extension, so the pairing is independent of that choice.  Its
+vanishing is exactly the extension criterion.  Generic
+isomorphisms extend uniquely because the corresponding finite
+$\Hom$-scheme has its sections extended over a normal trait;
+the units-to-field map is injective.  \'Etale descent gives the
+same full-faithfulness and essential-image criterion on the
+regular connected noetherian curve of IX~9.4.7
+\citep[Exp.~IX, \S9.4, pp.~427--432]{SupportSGA7}.
+
+\begin{example}[A one-dimensional valuation obstruction]
+\label{ex-opsup-valuation}
+An extension represented by $q=\pi^d u\in K^*$ has obstruction
+$d\bmod n$.  It extends at that level if and only if $n$ divides
+$d$.  At levels $n=\ell^m$ the same integer is reduced modulo
+$\ell^m$; the inverse-limit obstruction is $d\in\ZZ_\ell$.
+A unit contributes zero.  This calculation is unchanged by a
+choice of uniformizer, since its change is a unit.
+\end{example}
+
+For the BT filtration of a semistable abelian variety, the
+finite-level pairings are compatible under these Kummer reduction
+maps.  They give a pairing of character lattices
+\begin{equation}
+ u_\ell:M\otimes M'\longrightarrow\ZZ_\ell,
+ \qquad M=X^*(\mathcal T_{A^\vee}),\quad
+ M'=X^*(\mathcal T_A).
+ \label{eq-opsup-monodromy}
+\end{equation}
+It measures extension of the specified filtration.  The stronger
+assertion that an arbitrary prolongation of the underlying generic
+BT group automatically supplies that filtration retains the
+Tate full-faithfulness input, and at $\ell=p$ the
+characteristic-zero fraction-field hypothesis of IX~9.5.6.
+
+For $\ell\ne p$ this obstruction is also the inertia
+transvection.  The Kummer class of a uniformizer gives the tame
+character $t_\ell:I\to\ZZ_\ell(1)$, while a unit has zero
+valuation and is unramified over the strict trait.  Thus
+$\sigma-1$ is $t_\ell(\sigma)$ times the map induced by
+$u_\ell$, from the quotient by the fixed part to the toric
+part.  Products of two such maps vanish.  This proves the
+compatibility of the valuation and inertia descriptions at the
+specified prime-to-$p$ scope
+\citep[Exp.~IX, \S\S9.5--9.6, pp.~432--438]{SupportSGA7}.
+
+\paragraph{Ramification changes the form by a scalar.}
+For a dominant morphism of traits $V\to V'$, use normalized
+valuations and set $e=v_{V'}(\pi_V)$.  Then
+\begin{equation}
+ u'_{\ell}=e\,u_\ell.
+ \label{eq-opsup-ramification}
+\end{equation}
+This follows directly from
+$v_{V'}(x)=e\,v_V(x)$ in
+\eqref{eq-opsup-kummer-valuation}; it is the ramification
+index, not the residue degree.  Dualizing transposes the form.
+A polarization turns it into a symmetric form, despite the
+alternating Weil pairing on the full Tate module.  These two
+different pairings should not be assigned the same symmetry
+convention.
+
+\subsection{Integral monodromy, components and graphs}
+\label{subsec-opsup-components}
+
+Theorem~10.4 of SGA~7~IX states that the pairings
+\eqref{eq-opsup-monodromy} come from a single integral pairing
+$u:M\otimes M'\to\ZZ$; after a polarization the associated
+rational form is positive definite.  The source's proof reduces,
+through isogenies and direct factors, to Jacobians.  Poincar\'e
+reducibility, the construction of an abelian variety as a quotient
+of a Jacobian, semistable reduction of curves, and Rosati positivity
+are the named classical inputs of that reduction.  Ramified descent
+first gives a rational form.  Compatibility at every prime then
+gives integrality, using
+\[
+ \QQ\cap\prod_{\ell}\ZZ_\ell=\ZZ.
+\]
+Thus a proof at a single prime supplies uniqueness, but not the
+integrality of an arbitrary rational form
+\citep[Exp.~IX, Theorem~10.4 and \S10.5, pp.~443--450]{SupportSGA7}.
+
+There is a more direct description of components which does not
+assume the deeper positivity theorem.  Interpret $u_\ell$ as the
+map
+\[
+ M\otimes\ZZ_\ell\longrightarrow
+ \Hom(M',\ZZ_\ell).
+\]
+For semistable reduction the finite-level construction in
+IX~11.5--11.6 yields
+\begin{equation}
+ \Phi(\ell)\simeq
+ \ker\bigl(u_\ell\otimes\QQ_\ell/\ZZ_\ell\bigr)
+ \simeq\coker(u_\ell).
+ \label{eq-opsup-components}
+\end{equation}
+Here $\Phi(\ell)$ is the geometric $\ell$-primary component group,
+and the assertion includes $\ell=p$.
+
+The reason is worth separating into its finite and infinite steps.
+At level $n=\ell^r$, divide the quasi-finite torsion scheme by the
+finite part of its neutral component.  The resulting \'etale
+quotient embeds in $M/nM$.  Its finite part is exactly the
+$n$-torsion in the component group.  A point in this finite part
+has zero valuation obstruction.  Conversely, a point with zero
+obstruction has an extending blended object by
+\eqref{eq-opsup-finite-obstruction}.  The N\'eron extension lemma
+with smooth \'etale quotient places that finite object in the
+finite part of the torsion scheme.  This gives the reverse
+inclusion.  Passing through the compatible finite levels gives
+the first isomorphism in \eqref{eq-opsup-components}.  Since
+$\Phi(\ell)$ is finite and the two lattices have the same rank,
+$u_\ell$ becomes invertible over $\QQ_\ell$.  Tensoring its lattice
+exact sequence with $\QQ_\ell/\ZZ_\ell$ then proves the second
+isomorphism.  No replacement of finite flat $p$-torsion by
+separable points occurs
+\citep[Exp.~IX, \S\S11.5--11.6, pp.~455--461]{SupportSGA7}.
+
+For $\ell\ne p$, the complementary inertia description identifies
+$\Phi(\ell)$ with the torsion in continuous $H^1(I,T_\ell A)$.
+It follows from the exact sequence
+$0\to U_\ell\to U_\ell\otimes\QQ_\ell
+ \to U_\ell\otimes\QQ_\ell/\ZZ_\ell\to0$
+and the invariant description of the fixed part.
+The finite inertia duality invoked in IX~11.3 is an additional
+input.  Its comparison, including sign, with the original
+biextension pairing of component groups is not established by
+that passage; the component-group calculation above does not
+require making that identification.
+
+\paragraph{The curve calculation.}
+Let $C/V$ be a proper flat semistable curve with connected
+geometric fibers and the degree-one condition used in IX~12.1.
+Assume first that its total space is regular.  Raynaud's
+Picard/N\'eron theorem identifies the neutral special fiber of
+the Jacobian's N\'eron model with the generalized Jacobian of
+$C_{\bar k}$.  This is the named Raynaud [22bis] input in
+IX~12.1.10--12.1.12; it is not proved by the graph calculation.
+
+Normalize the special fiber and glue its two branches at each
+node.  A line bundle trivial on each normalized component is
+specified by a nonzero gluing scalar at every edge, modulo
+rescaling on vertices.  The character lattice of the resulting
+torus is therefore
+\[
+ M=H_1(\Gamma,\ZZ)=
+ \ker\bigl(\ZZ^{\{\text{edges}\}}\to
+           \ZZ^{\{\text{vertices}\}}\bigr),
+\]
+where $\Gamma$ is the dual graph.  Fix edge orientations, and let
+$\varphi_e:M\to\ZZ$ be the edge coordinate.  Reversing an
+orientation changes $\varphi_e$ by a sign, leaving its tensor
+square unchanged.  The monodromy form is
+\begin{equation}
+ u(x,y)=\sum_e d_e\,\varphi_e(x)\varphi_e(y),
+ \qquad d_e=v(\text{the smoothing parameter at }e).
+ \label{eq-opsup-graph}
+\end{equation}
+For a regular total space every $d_e=1$.
+
+For $\ell\ne p$, the equality is the curve Picard--Lefschetz
+formula: each vanishing cycle contributes its rank-one tensor
+square.  The full cohomological Picard--Lefschetz theorem from
+Expos\'e~XV is a classical import.  The source's treatment at $p$
+uses a versal deformation over a Cohen ring, with one parameter
+for each node and a normal-crossings discriminant.  Relative
+Picard representability is an input.  The quotient of units on
+the smooth locus by units on the base is the free lattice of
+the discriminant divisors.  At the generic point of each such
+divisor the residue characteristic is zero and there is only
+one node, so the previously established formula determines that
+coordinate.  The source's localization compatibility and
+pullback along the original trait weight this coordinate by
+$d_e$.  This proves its stated reduction to
+\eqref{eq-opsup-graph}; it does not give a new proof of deformation
+existence or the imported Picard theorem
+\citep[Exp.~IX, \S\S12.3--12.10, pp.~470--484]{SupportSGA7}.
+
+\begin{example}[Cycles, trees and the theta graph]
+\label{ex-opsup-graphs}
+For a tree, $H_1(\Gamma,\ZZ)=0$ and there is no toric part.
+For a polygon of $m$ edges of thickness one, a generator of
+$H_1$ has every edge coordinate equal to one after choosing
+compatible orientations.  Its form is $[m]$, so its component
+group is $\ZZ/m\ZZ$.  For two vertices joined by three edges,
+orient every edge in the same direction and use the cycle basis
+$(1,-1,0)$, $(0,1,-1)$.  The Gram matrix is
+\[
+ \begin{pmatrix}
+ d_1+d_2&-d_2\\
+ -d_2&d_2+d_3
+ \end{pmatrix},
+ \qquad
+ \det=d_1d_2+d_1d_3+d_2d_3.
+\]
+When all three thicknesses are one, its Smith invariants are
+$1,3$, so the component group is $\ZZ/3\ZZ$.  These are
+calculations of the integral lattice, not just of its rank.
+\end{example}
+
+For any nonsingular integral symmetric matrix $U$, its
+discriminant group $\ZZ^r/U\ZZ^r$ has the elementary pairing
+\[
+ ([a],[b])\longmapsto a^{\mathsf T}U^{-1}b\pmod{\ZZ}.
+\]
+Replacing $a$ by $a+Uc$ changes the value by the integer
+$c^{\mathsf T}b$, and similarly for $b$; invertibility over
+$\QQ$ gives nondegeneracy.  This useful lattice calculation
+does not by itself compare the two geometrically constructed
+component pairings mentioned above.
+
+\paragraph{The open inductive model.}
+\label{par-opsup-open-model}
+Assume the trait is complete.  For each finite Galois
+semistable extension $L/K$, descend the full Raynaud group,
+including its components, to a smooth finite-type $K$-group
+$A^\natural_{K,L}$.  Its neutral component is the same
+semiabelian group $G_K$, independently of $L$.
+If $L\subset L'$, semistable base change gives a canonical
+open immersion
+$A^\natural_{K,L}\hookrightarrow A^\natural_{K,L'}$.
+Thus the construction is a directed union of open group
+schemes, not a completion of a single component.
+
+Gluing these open subschemes represents the fppf sheaf colimit:
+\begin{equation}
+ A_K^\flat=\varinjlim_L A^\natural_{K,L},
+ \qquad (A_K^\flat)^0=G_K,\qquad
+ A_K^\flat/G_K\simeq M_K\otimes_{\ZZ}\QQ/\ZZ .
+ \label{eq-opsup-open-limit}
+\end{equation}
+Here $M_K$ is the character lattice of the torus in the dual
+neutral Raynaud group, viewed as a twisted constant
+\'etale sheaf.  The limit is smooth and locally of finite type,
+but is generally not quasi-compact.
+
+The component calculation explains the last isomorphism.
+After one semistable extension, the finite component groups
+embed compatibly in $M\otimes\QQ/\ZZ$.  On their
+$\ell$-primary parts their images are the kernels in
+\eqref{eq-opsup-components}.  Further ramification of index
+$e$ multiplies $u_\ell$ by $e$.  Every torsion element lies
+in one of these kernels after a sufficiently divisible
+ramification index; totally ramified separable extensions of
+such indices exist, and one may then take a Galois closure.
+Consequently the union is all of $M\otimes\QQ/\ZZ$.
+This uses the finite-flat component calculation also at $p$.
+For a rank-one form $[m]$, the successive groups are
+$(em)^{-1}\ZZ/\ZZ$ and their union is $\QQ/\ZZ$.
+An infinite geometric set of open components rules out
+quasi-compactness.  This makes both the representability and
+the size of the limit visible
+\citep[Exp.~IX, \S\S8.1--8.3, pp.~414--417;
+Theorem~11.9 and Corollary~11.10, pp.~463--464]{SupportSGA7}.
+
+\paragraph{The rigid-analytic interpretation.}
+Over a complete trait, Raynaud uniformization supplies an exact
+sequence
+\begin{equation}
+ 0\longrightarrow M_K^{\mathrm{an}}
+ \xrightarrow{i}G_K^{\mathrm{an}}
+ \longrightarrow A_K^{\mathrm{an}}\longrightarrow0.
+ \label{eq-opsup-rigid}
+\end{equation}
+Existence of this sequence is the rigid-analytic input explicitly
+invoked in IX~14.1.  Its compatibility with the formal-completion
+square explains the fixed-part inclusion.  The separate
+identification of the quotient lattice with the algebraically
+constructed quotient is admitted in IX~14.2, p.~511.  We use
+the displayed interpretation with both inputs stated.
+
+The periods $i$ trivialize the pullback of the Poincar\'e
+biextension to $M\times M'$.  For $(m,m')$, choose an integral
+generator $e_0$ of its invertible module.  A generic
+trivialization is $\lambda e_0$ with $\lambda\in K^*$, and
+$v(\lambda)$ is independent of the integral generator.
+This is the pairing of IX~14.2.5.  Taking finite flat torsion in
+\eqref{eq-opsup-rigid} gives
+$0\to G_K[n]\to A_K[n]\to M_K/nM_K\to0$;
+the compatible systems recover the blended extensions.
+The construction therefore explains why the same valuation
+appears in the finite obstruction and the period pairing.
+
+The arithmetic uniqueness discussion in IX~14.3 makes another
+coefficient distinction.  All Kummer classes together determine
+a point of $G(K)$ modulo $\bigcap_{n\ge1}nG(K)$.
+For the residue fields finitely generated over a finite prime
+field and the semiabelian groups considered there, the cited
+Mordell--Weil input and the congruence filtration make this
+intersection zero.  A single prime-to-$p$ tower cannot replace
+all positive integers: over a henselian trait, the formal-group
+kernel of reduction is already infinitely $\ell$-divisible for
+$\ell\ne p$.  The wider adic-base construction in IX~14.4 is
+formulated as a conjecture in that historical source.  We use
+its precise programme as context, without assigning it a
+present-day unresolved status from that wording alone
+\citep[Exp.~IX, \S\S14.1--14.5, pp.~506--520]{SupportSGA7}.
+
+\subsection{A flat projective bundle and a split holomorphic bundle}
+\label{subsec-opsup-projective}
+\sourceplace{136}{326--328}
+\hispassage{supports-projective}
+
+Let $X$ be a compact connected complex curve of genus $g\ge2$,
+and write $K_X$ for its canonical line bundle.  Uniformization
+identifies $X$ with a quotient of the disk or upper half-plane
+by a Fuchsian group $\Gamma$.  Its projective action gives
+\[
+ P_\rho=(\widetilde X\times\PP^1_\CC)/\Gamma.
+\]
+The product horizontal distribution descends to a flat
+holomorphic projective connection.  The developing map gives
+a transverse section.  This is the marked quotient already
+constructed in
+\opshome{sec:projective-connections}{the projective-connection
+chapter}.  Its real-analytic tangent comparison is also
+explained there.  A real-analytic comparison does not identify
+the underlying holomorphic bundle with
+$\PP(K_X^{-1}\oplus K_X)$.
+
+There is an elementary obstruction for that particular split
+bundle.  It is an application of the previously proved
+line-bundle degree obstruction, rather than a classification
+of all projective bundles.  If the projective frame bundle of
+$E=K_X^{-1}\oplus K_X$ had a holomorphic connection, its adjoint
+bundle would inherit one.  In characteristic zero this adjoint
+bundle is
+\[
+ \End_0(E)\simeq
+ \OO_X\oplus K_X^{2}\oplus K_X^{-2}.
+\]
+A connection on a vector bundle induces a connection on any
+holomorphic direct summand by inclusion, application of the
+connection, and projection.  The Leibniz rule survives this
+operation; the summand need not be horizontal for the original
+connection.  We would therefore obtain a holomorphic connection
+on $K_X^2$.  But
+$\deg K_X^2=4g-4\ne0$, contradicting the line-degree lemma.
+Thus
+\begin{equation}
+ \PP(K_X^{-1}\oplus K_X)
+ \text{ has no holomorphic projective connection for }g\ge2.
+ \label{eq-opsup-split-obstruction}
+\end{equation}
+An algebraic connection would analytify to such a connection,
+so it is excluded as well.  On a complex curve holomorphic
+curvature has values in $\Omega_X^2=0$; asking additionally for
+integrability does not remove this obstruction.
+
+The uniformizing flat bundle and the displayed split bundle
+therefore have to be distinguished before questions about
+canonical choices are asked.  The separate family-level
+variation of Fuchsian uniformization and the unrestricted
+coherent-target problem retain their exact statuses in
+\opshome{sec:integral-schwarzian}{the integral Schwarzian
+chapter}; neither is settled by the calculation above.
+
+\paragraph{Euler classes and the double cover.}
+Fix the orientation convention in which the Euler number of the
+boundary-circle bundle of the uniformizing representation
+$\bar\rho:\pi_1(X)\to\operatorname{PSL}_2(\RR)$ is
+$\chi(X)=2-2g$.  Changing that orientation changes all the Euler
+numbers in this paragraph by the same sign.  The calculation has
+a geometric proof.  The developing map is an equivariant map
+$\widetilde X\to\mathbb H^2$, hence a section of the associated
+flat hyperbolic-plane bundle.  Its normal bundle is $TX$.
+The obstruction, or equivalently the self-intersection of that
+section, is therefore $\chi(X)$
+\citep[\S2.5, pp.~567--569, and Proposition~3.5, p.~571]
+{SupportGoldman1988}.
+
+For an oriented real plane bundle $V$, its circle of unoriented
+lines is $\PP(V)$, and
+\begin{equation}
+ e(\PP(V))=2e(V).
+ \label{eq-opsup-euler-double}
+\end{equation}
+Indeed, reduction to $\operatorname{SO}(2)$ reduces the assertion
+to its action on lines: a vector rotation through $\theta$
+rotates the line circle through $2\theta$.  The transition
+cocycles therefore multiply the first Chern class, or Euler
+class, by two.  This calculation concerns an oriented circle
+bundle; $\PP(V)$ here is not the complex projectivization
+of a complex vector bundle.
+
+The obstruction to lifting $\bar\rho$ through
+$\operatorname{SL}_2(\RR)\to\operatorname{PSL}_2(\RR)$ is
+$e(\bar\rho)\bmod2$.  One can see the obstruction without
+choosing local coordinates on $X$.  Choose lifts of the
+$2g$ generators of the surface group to the universal cover
+of $\operatorname{PSL}_2(\RR)$.  Their product of commutators
+is a central element $z^m$, where $m=e(\bar\rho)$.
+The quotient by $2\ZZ$ is $\operatorname{SL}_2(\RR)$;
+the relation holds there precisely when $m$ is even.
+Here $\chi(X)$ is even, so lifts exist.  Two lifts differ
+by a central character, and every such character gives
+another lift.  The set of lifts is consequently a torsor under
+\[
+ \Hom(\pi_1(X),\{\pm1\})\simeq(\ZZ/2)^{2g}.
+\]
+This describes the choices; it does not select a preferred lift.
+The flat oriented real plane bundle associated with any lift has
+\begin{equation}
+ e(V_\rho)=1-g.
+ \label{eq-opsup-euler-lift}
+\end{equation}
+The covering-group and lift-torsor constructions are those of
+\citet[\S\S1.2, 2.2 and 2.5, pp.~560--569]{SupportGoldman1988}.
+
+\paragraph{Why a flat real plane can have nonzero Euler class.}
+For a flat oriented real two-plane bundle on a closed surface
+of genus $g>0$, Milnor's theorem is
+\begin{equation}
+ |e(V)|<g.
+ \label{eq-opsup-milnor}
+\end{equation}
+Its coefficient and structure group matter:
+the holonomy lies in $\operatorname{GL}^{+}_2(\RR)$,
+and the conclusion is an integral inequality, not vanishing.
+
+Here is the angle estimate in the original proof.  The polar
+retraction from $\operatorname{GL}^{+}_2(\RR)$ to
+$\operatorname{SO}(2)$ lifts to a real-valued angle $\theta$
+on the universal covering group.  It satisfies
+\[
+ \theta(a^{-1})=-\theta(a),\qquad
+ |\theta(ab)-\theta(a)-\theta(b)|<\frac{\pi}{2}.
+\]
+For the second inequality, the positive-definite factors in
+polar decomposition have product with positive trace.
+The rotation in its polar decomposition therefore has cosine
+of positive sign.  Continuity, starting at the identity, places
+the lifted defect in $(-\pi/2,\pi/2)$.
+A product of the $g$ lifted commutators is the rotation
+$2\pi e(V)$.  The angles of the $4g$ individual factors cancel
+in inverse pairs.  Accumulating the $4g-1$ product defects gives
+\[
+ |2\pi e(V)|<(4g-1)\frac{\pi}{2}.
+\]
+Since $e(V)$ is integral, this implies
+$|e(V)|\le g-1$, which is \eqref{eq-opsup-milnor}.
+This is the content of the lifted obstruction and angle
+arguments in Milnor's Lemmas~2--3 and~5
+\citep[pp.~215--222]{SupportMilnor1958}.
+
+The bound is attained by \eqref{eq-opsup-euler-lift}.
+For completeness, every integer in the interval
+$[-(g-1),g-1]$ is obtained.  For a nonzero integer $d$ in that
+interval, take a uniformizing lift on a surface of genus
+$|d|+1$, reverse the orientation of its associated plane bundle if necessary,
+and pull it back by a degree-one map that pinches the
+remaining handles of the genus-$g$ surface.  Euler evaluation
+is preserved by that map.  The zero class is obtained by the
+trivial representation.  Oriented real plane bundles over a
+surface are classified by their Euler class, because
+$\operatorname{GL}^{+}_2(\RR)$ retracts to
+$\operatorname{SO}(2)$ and
+$B\operatorname{SO}(2)\simeq K(\ZZ,2)$.
+This also proves the existence assertion of Milnor's
+Theorem~2; his original proof gives an explicit matrix
+construction of the extremal holonomy.
+
+There is no conflict with the holomorphic line-degree
+obstruction.  A choice of metric makes $V_\rho$ into a
+topological complex line of degree $1-g$, but its real flat
+connection need not preserve that complex structure.
+The complexification $V_\rho\otimes_\RR\CC$ is instead a
+flat complex bundle of rank two with trivial determinant.
+The preceding topological discussion supplies no holomorphic
+splitting of it as a sum of line bundles.  In particular,
+neither its existence nor \eqref{eq-opsup-euler-double}
+removes the obstruction in
+\eqref{eq-opsup-split-obstruction}.
+
+\subsection{Stable groups, localization and residue maps}
+\label{subsec-opsup-k-localization}
+\sourceplace{136}{370}
+\hispassage{supports-k-theory}
+
+Let $R$ be a unital ring, and use stabilization
+$g\mapsto\operatorname{diag}(g,1)$ to form $\operatorname{GL}(R)$.
+Write $E(R)$ for the stable elementary subgroup.  The elementary
+commutator relation with three distinct indices,
+\[
+ [e_{ij}(a),e_{jk}(b)]=e_{ik}(ab),
+\]
+makes $E(R)$ perfect: take $b=1$ and choose the third index
+after stabilization.  The block elementary identities make
+$E(R)$ normal in $\operatorname{GL}(R)$ and permit a matrix
+to be moved to a disjoint block modulo $E(R)$.  Disjoint
+blocks commute, so the stable quotient is abelian.  Thus
+\[
+ E(R)=[\operatorname{GL}(R),\operatorname{GL}(R)],
+ \qquad K_1(R)=\operatorname{GL}(R)/E(R).
+\]
+For a commutative local ring, elementary row reduction
+reduces an invertible matrix to its determinant, giving
+$K_1(R)=R^*$.
+
+The stable Steinberg group is generated by $x_{ij}(a)$ with
+the additive and elementary commutator relations.  Its map
+onto $E(R)$ is the universal central extension, so that
+\begin{equation}
+ 1\longrightarrow K_2(R)\longrightarrow
+ \operatorname{St}(R)\longrightarrow E(R)\longrightarrow1,
+ \qquad K_2(R)\simeq H_2(E(R),\ZZ).
+ \label{eq-opsup-stable-k2}
+\end{equation}
+The centrality and universal-extension arguments use
+stabilization; an assertion at rank two would require separate
+hypotheses.  A plus construction killing $E(R)$ gives the
+compatible homotopy description
+\[
+ K_i(R)=\pi_i(B\operatorname{GL}(R)^+),\quad i\ge1,
+\]
+while $K_0(R)$ is the Grothendieck group of finitely generated
+projective modules.  The plus-construction comparison with
+the exact-category definition is a foundational theorem,
+not an identification obtained by changing a notation.
+The stable group and symbol constructions are explained
+with these hypotheses in
+\citet[Chapter~III, \S\S5--6, pp.~34--58]{SupportWeibelKbookIII}.
+
+For a field $F$, Matsumoto's theorem identifies $K_2(F)$
+with the group of symbols $\{a,b\}$, bilinear in
+$a,b\in F^*$, subject to $\{a,1-a\}=0$ for $a\ne1$.
+We use that classical presentation as an input.  Over a
+local ring the distinction between ordinary symbols,
+improved Milnor theory and Quillen theory has to be retained.
+The unit-symbol surjection to stable $K_2$ follows from
+the semilocal result of Stein--Dennis, including small
+residue fields; it is not a claim that all higher ordinary
+Milnor groups equal Quillen groups
+\citep[Theorem~2.7, pp.~292--293]{SupportSteinDennis1973}.
+
+\paragraph{Support is an exact-category construction.}
+For a noetherian scheme $X$, let $\mathcal M^a(X)$ be the
+abelian category of coherent sheaves with support of codimension
+at least $a$.  Write $G_i(X)$ for the $K$-groups of coherent
+sheaves; this notation distinguishes them from the groups of
+vector bundles before a resolution theorem is applied.
+For a closed subscheme $Z$ with complement $U$, localization
+and d\'evissage give
+\[
+ \cdots\longrightarrow G_n(Z)\longrightarrow G_n(X)
+ \longrightarrow G_n(U)\xrightarrow{\partial}G_{n-1}(Z)
+ \longrightarrow\cdots.
+\]
+D\'evissage applies because a coherent sheaf supported on $Z$
+has a finite filtration with factors killed by the ideal of
+$Z$.  The quotient category of coherent sheaves by those
+supported on $Z$ is the category of coherent sheaves on $U$.
+
+The localization theorem is itself stronger than exactness
+of a sequence of Grothendieck groups.  In Quillen's
+$Q$-construction the quotient functor has a homotopy fiber
+equivalent to the $Q$-construction of the Serre subcategory.
+The proof represents quotient morphisms by layers, uses the
+filtered posets of their lifts, and compares each lifted
+object with its kernel in the subcategory.  The categorical
+fiber theorem and additivity are the named foundations of
+this argument.  Taking homotopy groups produces the displayed
+long exact sequence
+\citep[\S5, Theorems~4--5, pp.~112--116; \S7, Proposition~3.2,
+pp.~127--128]{SupportQuillen1973}.
+
+Successive support quotients are sums of finite-length
+categories at codimension-$a$ points.  Their simple objects
+are the residue fields.  A second application of d\'evissage
+therefore identifies the successive terms with sums of
+$K_i(\kappa(x))$.  Localization for the inclusions
+$\mathcal M^{a+1}\subset\mathcal M^a$ forms an exact couple
+and gives
+\begin{equation}
+ E_1^{a,b}
+ =\bigoplus_{x\in X^{(a)}}K_{-a-b}(\kappa(x))
+ \quad\Longrightarrow\quad G_{-a-b}(X).
+ \label{eq-opsup-coniveau}
+\end{equation}
+Here $K_j$ of a field is zero for $j<0$, and convergence
+uses finite Krull dimension.  For regular quasi-projective
+schemes, finite locally free resolutions identify the
+abutment with $K_{-a-b}(X)$.  The support sequence exists
+before Gersten exactness is known; identifying its second
+page with cohomology of $K$-sheaves is a further step
+\citep[\S7, Theorem~5.4 and Propositions~5.6--5.8,
+pp.~131--132]{SupportQuillen1973}.
+
+\paragraph{The classical local exactness and its proof.}
+Let $A$ be a regular semilocal ring obtained by localizing a
+finite-type algebra over a field at finitely many primes.
+For each $n\ge0$, its augmented Gersten complex is exact:
+\begin{equation}
+ 0\longrightarrow K_n(A)\longrightarrow
+ \bigoplus_{x\in(\Spec A)^{(0)}}K_n(\kappa(x))
+ \longrightarrow
+ \bigoplus_{x\in(\Spec A)^{(1)}}K_{n-1}(\kappa(x))
+ \longrightarrow\cdots.
+ \label{eq-opsup-gersten-classical}
+\end{equation}
+This is the equicharacteristic theorem of
+\citet[\S7, Theorem~5.11 and Lemma~5.12,
+pp.~133--134]{SupportQuillen1973}.
+
+The important part of the proof is the disappearance of a
+supported class after it is included in the category with
+one fewer support condition.  Finite-data descent and
+continuity first reduce to a smooth algebra $R$ near the
+chosen finite set.  A positive-codimension support can be
+represented on $R/(t)$ for a non-zero-divisor $t$.
+The normalization lemma chooses a polynomial subalgebra
+$B=k[x_1,\ldots,x_{r-1}]$ such that $R/(t)$ is finite
+over $B$ and $R$ is a smooth relative curve over $B$
+near the chosen points.  To obtain both requirements,
+one first chooses high-degree homogeneous parameters of
+an associated graded ring, then changes their degree-one
+parts to prescribe independent differentials at the finite
+set.  The leading terms, and hence finiteness, are preserved.
+
+Put $B'=R/(t)$ and $R'=R\otimes_B B'$.  The section ideal
+$I=\ker(R'\to B')$ becomes free of rank one after shrinking
+near that finite set.  This uses the regular-immersion
+property of a section of a smooth relative curve.
+For a $B'$-module $M$, the resulting sequence is
+\[
+ 0\longrightarrow I_f\otimes_{B'}M
+ \longrightarrow R'_f\otimes_{B'}M
+ \longrightarrow M_f\longrightarrow0.
+\]
+It is an exact sequence of exact functors with the required
+support bounds.  The first two functors are isomorphic
+because $I_f\simeq R'_f$.  Additivity makes the third
+functor zero on $K$-groups.  The exact-couple criterion
+then gives \eqref{eq-opsup-gersten-classical}.
+The argument uses the cited regular-immersion and
+$K$-theory additivity foundations; it supplies no such
+normalization for an arbitrary ramified mixed-characteristic
+local ring.
+
+On a regular finite-type scheme over a field, these exact
+complexes are the stalks of a flasque resolution of the
+Zariski $K$-sheaf $\mathcal K_n$.  On the diagonal of
+\eqref{eq-opsup-coniveau}, the final nonzero term is
+$\bigoplus_{x\in X^{(a)}}K_0(\kappa(x))
+=\bigoplus_x\ZZ[x]$, and the preceding differential is the
+divisor map from codimension-$(a-1)$ function fields.
+Consequently
+\begin{equation}
+ H^a_{\mathrm{Zar}}(X,\mathcal K_a)\simeq\CH^a(X).
+ \label{eq-opsup-bloch}
+\end{equation}
+The divisor calculation reduces to a one-dimensional local
+domain, where the boundary of a nonunit $f$ is its order,
+computed by $\operatorname{length}(A/fA)$.
+The norm/intersection formula identifies its image with
+rational equivalence.  These are the precise additional
+ingredients in Quillen's Proposition~5.14, Lemma~5.16 and
+Theorem~5.19, pp.~135--137.  The formula is not obtained
+merely by labelling a diagonal of an unspecified spectral
+sequence.
+
+\paragraph{Two residue calculations.}
+Normalize the degree-one boundary of a discrete valuation
+ring by $\partial(\pi)=1$ for a uniformizer $\pi$.
+On $\PP^1_k$ this gives
+\[
+ \operatorname{div}(t)=[0]-[\infty].
+\]
+At infinity the local parameter is $s=t^{-1}$, so
+$v_\infty(t)=-1$.  Thus the degree-zero relation in
+$\CH^1(\PP^1)$ is already visible in the first
+localization differential.
+
+For a discrete valuation $v$ of a field $F$, write
+$f=\pi^a u$ and $g=\pi^b w$ with $u,w$ units.
+In the compatible symbol convention the degree-two
+boundary is
+\begin{equation}
+ \partial_v\{f,g\}
+ =(-1)^{ab}\frac{\bar u^{\,b}}{\bar w^{\,a}}
+ \in\kappa(v)^*.
+ \label{eq-opsup-tame}
+\end{equation}
+Bilinearity reduces this to unit pairs, the pairs
+$\{u,\pi\}$ and $\{\pi,w\}$, and
+$\{\pi,\pi\}=\{\pi,-1\}$.
+Their boundaries are respectively
+$1,\bar u,\bar w^{-1}$ and $-1$.
+This also checks the order of the two entries:
+$\partial\{u,\pi\}=\bar u$, whereas
+$\partial\{\pi,u\}=\bar u^{-1}$.
+For $c\in k^*$, the symbol $\{c,t\}$ on $k(t)$
+has residues $c$ at $0$, $c^{-1}$ at infinity,
+and $1$ elsewhere.  The product is $1$, consistently
+with the global reciprocity normalization
+\citep[Chapter~III, Lemma~6.3 and \S6.5, pp.~50--54]{SupportWeibelKbookIII}.
+
+\paragraph{Coefficients are a separate operation.}
+For a positive integer $m$, let $K(R;\ZZ/m)$ be the cofiber
+of multiplication by $m$ on the $K$-theory spectrum.
+Its long exact homotopy sequence gives
+\begin{equation}
+ 0\longrightarrow K_n(R)/m
+ \longrightarrow K_n(R;\ZZ/m)
+ \longrightarrow K_{n-1}(R)[m]
+ \longrightarrow0.
+ \label{eq-opsup-coefficients}
+\end{equation}
+The middle group can be replaced by the first only after
+the final torsion group is shown to vanish.
+Even when the replacement is valid, injectivity of an
+integral map $G\hookrightarrow H$ does not imply
+injectivity of $G/m\to H/m$: one must also have
+$G\cap mH=mG$.  This divisibility condition is the point
+at which the next example differs from an integral
+Gersten-kernel example.
+
+\subsection{A finite-coefficient class and the purity question}
+\label{subsec-opsup-purity}
+
+The coefficient issue has a concrete role in
+\citet{SupportFeldMod3_2026} and in the subsequent
+Morel-purity manuscript \citep{SupportFeldMorel2026}.
+The latter is the version labelled
+\texttt{hexagon:2611.00017v1}; this identifier belongs to
+Hexagon's namespace.  The following account retains the
+source's nonvanishing theorem and its named motivic
+comparison and algebraization inputs.
+
+\paragraph{The ramified surface and its divisor.}
+Let $V$ be a complete mixed-characteristic discrete valuation
+ring in which $3$ is a uniformizer, and set
+\begin{equation}
+ A=V[[x,y]]/(3+x^2-y^3),\qquad F=\operatorname{Frac}(A).
+ \label{eq-opsup-mod3-ring}
+\end{equation}
+The equation has nonzero linear term $3$ in the maximal
+ideal of the three-dimensional regular ring $V[[x,y]]$.
+Its quotient is therefore regular of dimension two, with
+maximal ideal $(x,y)$.  Choose a primitive cube root
+$\zeta$, put $O=V[\zeta]$, and let $\sigma(\zeta)=\zeta^{-1}$.
+The Eisenstein equation for $\zeta-1$ makes $O$ a DVR.
+Since
+\[
+ t=\zeta^2-\zeta,\qquad t^2=-3,
+\]
+the divisor $y=0$ has coordinate ring $O$, by sending
+$x$ to $t$.
+
+The coefficient sequence provides a class
+$\beta_0\in K_2(O;\ZZ/3)$ with Bockstein $\zeta$.
+Put $\beta=2(\beta_0-\sigma^*\beta_0)$.
+Then its Bockstein is still $\zeta$ and
+$\sigma^*\beta=-\beta$.  For the closed immersion
+$i:\Spec O\to\Spec A$, define
+\[
+ a=i_*\beta\in K_2(A;\ZZ/3).
+\]
+Here the pushforward is restriction of scalars in
+$G$-theory, followed by the regular resolution comparison.
+Localization immediately gives $a|_{A[1/y]}=0$.
+The substantial assertion is that $a\ne0$.
+
+\paragraph{How the source detects nonvanishing.}
+Adjoin $\zeta$ to $A$ and write $B=A\otimes_V O$.
+With $u=x-t$ and $v=x+t$, one has $uv=y^3$.
+These are elements of $B$; $u$ and $v$ are not independent
+coordinates over $O$.  The special fiber modulo $\zeta-1$
+is a cusp.  The hypersurface is Cohen--Macaulay, and the
+codimension-one calculation proves that $B$ is normal.
+The height-one primes
+\[
+ P=(u,y),\qquad Q=(v,y)
+\]
+satisfy
+\[
+ \operatorname{div}(u)=3P,\qquad
+ \operatorname{div}(y)=P+Q.
+\]
+
+The blowup of the closed point has two exceptional
+projective lines meeting transversely, with intersection
+matrix
+\begin{equation}
+ \begin{pmatrix}-2&1\\1&-2\end{pmatrix}.
+ \label{eq-opsup-a2-matrix}
+\end{equation}
+The chart calculations establish regularity of the blowup.
+Vanishing of the first cohomology of the positive
+exceptional twists, together with the zero second
+cohomology of the exceptional curve, controls successive
+infinitesimal Picard groups.  Formal existence algebraizes
+the resulting line bundles.  Thus the Picard group of
+the blowup is $\ZZ^2$, and removing its two exceptional
+divisors gives
+$\operatorname{Cl}(B)=\operatorname{coker}
+\left(\begin{smallmatrix}-2&1\\1&-2\end{smallmatrix}\right)
+\simeq\ZZ/3$.
+The class of $P$ is nonzero: its reduction at the cusp
+is not principal.  The prime over $3$ is principal and
+irreducible, so removing it leaves the same class group.
+Hence the regular Dedekind scheme
+$T=\Spec B[1/3]$ has
+\[
+ \Pic(T)\simeq\ZZ/3.
+\]
+Let $L$ be the invertible ideal of $P$ on $T$.
+The ideal of $Q$ represents $L^{-1}$.
+
+After this flat base change, the Gysin class $a$ becomes
+a nonzero-unit multiple modulo three of
+$\beta_T([L]-1)$.  This follows from the split supporting
+divisor, antisymmetry of $\beta$, and the projection
+formula.  With the invertible-ideal convention just
+chosen, the $K_0$ difference is
+$[L^{-1}]-[L]=-2([L]-1)$, and $-2=1$ modulo three.
+The equality uses the rank/Picard description of
+$K_0$ of a Dedekind scheme.
+
+The source's motivic filtration detects the product in
+weight two.  The weight-one edge of $[L]-1$ is $c_1(L)$,
+and the Bockstein of $\beta_T$ is $\zeta$.  The resulting
+class is
+\[
+ \zeta\smile c_1(L)\in
+ H^2_{\mathrm{\acute et}}(T,\mu_3^{\otimes2}).
+\]
+Kummer theory injects $\Pic(T)/3$ into
+$H^2_{\mathrm{\acute et}}(T,\mu_3)$; multiplication by
+the primitive $\zeta$ identifies the required twists.
+The degree-two motivic comparison detects this nonzero
+class, and the preceding weight-one ambiguity vanishes.
+This uses the stated filtered projective-bundle and
+Beilinson--Lichtenbaum comparisons at their indicated
+low degrees.  The filtered projective-bundle construction is
+explained in \citet[Remark~4.4, p.~24, and Theorem~4.7, pp.~25--30]
+{SupportBouisWeibel2025}; the regular equicharacteristic comparison
+is \citet[Theorem~6.1 and Lemmas~6.11--6.12, pp.~55--59]
+{SupportElmantoMorrow2026}.  The classical cycle and multiplicative
+comparison enters through the named foundations in
+\citet[Proposition~6.16 and Theorem~6.21, pp.~83--88;
+Theorem~9.1 and \S9.3, pp.~108--122]{SupportBEM2025}.
+It does not require an unproved
+separatedness assertion for an infinite filtration.
+The source thereby concludes
+\begin{equation}
+ 0\ne a\in
+ \ker\bigl(K_2(A;\ZZ/3)\longrightarrow K_2(F;\ZZ/3)\bigr)
+ \label{eq-opsup-mod3-kernel}
+\end{equation}
+\citep[Theorem~1.1, \S\S2--4, version~2]{SupportFeldMod3_2026}.
+
+In this example $F$ contains no primitive cube root of
+unity: adjoining one gives the quadratic domain
+extension just constructed.  The same is true of $A$.
+Thus their $K_1[3]$ groups vanish, and
+\eqref{eq-opsup-coefficients} identifies both coefficient
+groups in \eqref{eq-opsup-mod3-kernel} with $K_2/3$.
+The source separately imports integral degree-two
+injectivity for this regular local surface.  Its
+conclusion is therefore a failure of divisibility
+saturation: an integral class becomes divisible by
+three generically without being divisible by three
+over $A$.  It is not an integral generic-kernel class.
+
+\paragraph{The exact purity condition.}
+Over a separated regular noetherian base $S$ of finite
+dimension, call an $S^1$-motivic spectrum pure when it
+belongs to the localizing stable subcategory generated
+by suspension spectra of smooth projective $S$-schemes.
+A pure Nisnevich sheaf, in Morel's terminology, satisfies
+the Zariski/Nisnevich cohomology comparison and the
+following codimension condition: for
+$\operatorname{codim}(X\setminus U)\ge d$, restriction
+is an isomorphism in degrees at most $d-2$ and is
+injective in degree $d-1$.
+In particular, degree-zero sections inject under a
+dense open immersion.  Morel's conjecture asserts
+that the homotopy sheaves of pure spectra are pure
+\citep[Definition~6.4.9, Conjecture~6.4.12 and
+footnote~14, p.~59]{SupportMorel2005}.
+
+Feld's version proves a precise criterion for the
+dense-open clause.  For an ordinary spectrum of
+coefficients $M$, it is equivalent, for the sheaf
+associated with $X\mapsto K_n(X;M)$, to injectivity of
+\begin{equation}
+ K_n(\OO^h_{X,x};M)\longrightarrow
+ K_n(\operatorname{Frac}\OO^h_{X,x};M)
+ \quad\text{for every }X\in\operatorname{Sm}_S,\ x\in X.
+ \label{eq-opsup-purity-criterion}
+\end{equation}
+The coefficient spectrum here is an ordinary spectrum,
+not an arbitrary motivic object over $S$.
+
+To prove the criterion, connected affine Nisnevich
+neighborhoods over a normal base are integral and
+form a filtered system after reversing arrows.
+Their ring colimit is the henselization, and the
+colimit of their fraction fields is its fraction
+field.  Continuity identifies the two stalk
+colimits with the groups in
+\eqref{eq-opsup-purity-criterion}.
+A generically trivial pointed neighborhood becomes
+an isomorphism on dense opens; this gives the two
+directions of the sheafification comparison.
+On a henselian local scheme the relevant Nisnevich
+cover has a section at its closed point, so the
+presheaf value already equals its sheafified value.
+A nonzero generic-kernel class cannot disappear
+merely by sheafification.
+
+The other input is purity of $K_S\wedge M$.
+The version's proof starts with the Grassmannian
+model for connective regular $K$-theory, with the
+Morel--Voevodsky comparison and the specified
+Schlichting--Tripathi comparison as foundational
+imports.  Products of finite Grassmannians are
+smooth projective.  The \v Cech nerve of the
+basepoint of each connected delooping expresses
+that delooping by products of its loop space.
+Induction propagates generation by these projective
+objects.  Objectwise Freudenthal stabilization then
+recovers the connective spectrum from its
+deloopings.  Finally, closure under colimits and
+shifts gives ordinary spectrum coefficients.
+The connectivity used here is that of regular
+$K$-theory before motivic localization; the argument
+does not assume a general stable
+$\AA^1$-connectivity assertion over arbitrary bases.
+
+Applied to \eqref{eq-opsup-mod3-kernel}, the criterion
+gives the source's failure of the purity conjecture
+over $\Spec A$.  The finite-type consequence needs
+one more step.  Set
+\[
+ B_0=\ZZ[1/2][x,y]/(3+x^2-y^3),\qquad
+ R_0=(B_0)_{(3,x,y)}.
+\]
+The derivative test and the nonzero linear term at
+$(3,x,y)$ show that $B_0$ is regular.  The same
+Bockstein--Gysin construction is defined over $R_0$
+before completion.  Its completed image is the
+class $a$ for $V=\ZZ_3$, so it is nonzero.
+Since $R_0\to A$ factors through $R_0^h$, the
+henselian image is nonzero as well, and localization
+still kills it.  Thus the source obtains the stated
+purity failure over the regular finite-type base
+$\Spec B_0$.  A complete local example alone would
+not supply this henselization-survival argument
+\citep[\S\S3--6, version~1]{SupportFeldMorel2026}.
+
+The source's further rational examples are
+conditional on nonzero rational generic-kernel
+classes that survive henselization.  No such
+unread announced example is required for the
+finite-coefficient construction above.
+
+\subsection{The new invertible-coefficient first-map claim}
+\label{subsec-opsup-invertible}
+
+A preprint submitted on 26 November 2026 addresses the
+complementary coefficient range
+\citep[Theorem~1.1, p.~3; proof, pp.~78--79]
+{SupportFeldInvertible2026}.  Its assertion is that,
+for a regular noetherian local ring $R$, its fraction
+field $F$, and an integer $N\geq2$ that is a unit in $R$,
+\begin{equation}
+ K_n(R;\ZZ/N)\longrightarrow K_n(F;\ZZ/N)
+ \quad\hbox{is injective for every }n\in\ZZ .
+ \label{eq-opsup-invertible-first}
+\end{equation}
+We report this as the stated result of that new
+preprint.  The argument below describes its main proof
+with its external comparison, alteration and
+approximation inputs explicit.  The assertion concerns
+the first arrow; it does not assert exactness at the
+later terms of the Gersten complex.  In
+\eqref{eq-opsup-mod3-ring}, $3$ is not a unit, so that
+example lies outside these hypotheses.
+
+The coefficient sequence \eqref{eq-opsup-coefficients}
+shows a further precise consequence: the integral map
+$K_n(R)/N\to K_n(F)/N$ is injective.  If an integral
+class $x$ maps to zero generically, it therefore
+belongs to $N K_n(R)$.  The element whose multiple is
+$x$ need not itself be in the generic kernel.
+Consequently this conclusion is a divisibility
+statement in the ambient group, and does not prove
+integral injectivity.
+
+\paragraph{A comparison with a finite band.}
+Let $\mathcal K^{\mathrm{et}}_N$ be the hypercomplete
+\'etale sheafification of connective $K$-theory with
+cofiber coefficients.  For $N=\ell^\nu$ invertible
+on the base, rigidity identifies its homotopy
+sheaves as
+\[
+ \pi_{2j}\mathcal K^{\mathrm{et}}_N=\ZZ/N(j)
+ \quad(j\geq0),\qquad
+ \pi_{2j+1}\mathcal K^{\mathrm{et}}_N=0,
+\]
+and its negative homotopy sheaves vanish.
+The source proves that the canonical map, for every
+nonzero local ring $A$ with $N$ invertible, induces
+\begin{equation}
+ K_n^{\mathrm{cn}}(A;\ZZ/N)
+ \ \simeq\
+ \pi_n R\Gamma_{\mathrm{et}}
+       (A,\tau_{\leq 2n}\mathcal K^{\mathrm{et}}_N),
+ \qquad n\geq0 .
+ \label{eq-opsup-finite-band}
+\end{equation}
+Its Theorem~4.23, p.~34, uses the following finite
+filtration argument.  Start with the classical
+slice filtration on smooth algebras over a
+semilocal Dedekind subring of $\QQ$, and extend it
+to $A$ by a smooth left Kan extension.  The
+cofinal local-source construction and Geisser's
+vanishing for local cycle cohomology make its
+stage $j$ a $j$-connective spectrum.  The
+Beilinson--Lichtenbaum comparison, with the
+effective-cover and Tate-generator normalization
+checked in Lemmas~4.14--4.17, identifies the map
+on grade $j$ with
+\[
+ (\tau^{\leq j}R\Gamma_{\mathrm{et}}(A,\ZZ/N(j)))[2j]
+ \longrightarrow
+ R\Gamma_{\mathrm{et}}(A,\ZZ/N(j))[2j].
+\]
+The cofiber has zero homotopy in degrees at least
+$j$.  Quotient both filtrations by stage $n+1$.
+The source stage removed is $(n+1)$-connective,
+and the target band has no such stage.  Descending
+induction over the finitely many grades
+$j=n,\ldots,0$ proves the isomorphism on $\pi_n$.
+This also identifies the comparison with the
+canonical sheafification map; an abstract
+agreement of associated graded groups would not
+suffice.  The classical slice and motivic
+comparison results, Gabber rigidity and
+Geisser's vanishing are foundational inputs here
+\citep[\S4, pp.~19--34]{SupportFeldInvertible2026}.
+
+\paragraph{Returning a path from the generic point.}
+For a regular semilocal domain $R_0$ essentially of
+finite type over a field or over $\ZZ$, with at
+most one positive characteristic among its closed
+residue fields, consider a bounded \'etale
+spectral sheaf with finite locally constant
+$\ell$-primary homotopy sheaves.  The source
+represents two sections and a specified path
+between their generic restrictions by finite
+Galois data.  Unit-symbol generation and finite
+\'etale effacement, using Geisser, L\"uders,
+Kerz and the field norm-residue theorem,
+first descend the bounded spectral sheaf to
+the finite \'etale site.  A finite quotient
+then records the complete path data, including
+the identifications of its endpoints.
+
+For a surjection of finite groups $H\to G$ and
+a $G$-torsor $P$, the marked lifting space is
+\[
+ U=(P\times\mathrm{GL}(R_0[H]))/H.
+\]
+A trivialization of the vector space associated
+to any marked $H$-lift over a field gives a
+point of $U$ realizing that lift.  The two
+Sylow reductions make the relevant kernel an
+$\ell$-group and produce a generic point of
+degree prime to $\ell$.  Tame destackification
+and the projectivity of the coarse modifications
+place $U$ in a smooth projective scheme with
+dense geometric fibres.  These are the
+Bergh--Rydh and Edidin--Rydh inputs used in
+Proposition~6.12, p.~57; their role is to retain
+the free open while obtaining a projective
+ambient space.
+
+A general complete intersection need not have
+degree prime to $\ell$.  The source corrects
+the degree geometrically.  Gabber's alteration
+theorem supplies a regular projective source
+$C$ with generic degree prime to $\ell$.
+Embed it as a regular centre of codimension
+$c\geq1$ in a projective ambient scheme $P_1$,
+and write
+$\pi:W=\mathrm{Bl}_C(P_1)\to P_1$, with
+exceptional divisor $E$.  Choose $c$ sections
+of the very ample line bundle
+$\pi^*\mathcal A^{\otimes b}(-E)$, where
+$\ell\mid b$.  For their regular intersection
+$Y$, the generic zero-cycle calculation is
+\begin{equation}
+ \pi_*[Y_F]
+   =b^c c_1(\mathcal A_F)^c[P_{1,F}]-[C_F].
+ \label{eq-opsup-alteration-degree}
+\end{equation}
+Indeed, all intermediate powers of $E$ push
+forward to zero for dimensional reasons, while
+$\pi_*E^c=(-1)^{c-1}[C_F]$; the coefficient
+$(-1)^c$ contributes the final minus sign.
+Thus $\deg Y_F\equiv-\deg C_F\pmod\ell$.
+
+Ordered cotangent-independent sections ensure
+regularity of every prefix intersection.
+Finite residue fields are handled by a finite
+\'etale base extension of rank prime to $\ell$
+and simultaneous residue choices.  Iteration
+decreases both the maximal closed-fibre
+dimension and the dimension of the part over
+the boundary of $U$.  It ends with a regular
+scheme $T$ mapping into $U$, finite over the
+base.  The preserved local dimension equality
+and miracle flatness make it finite locally
+free.  The common nonzero generic-degree
+residue, including all components after the
+intermediate base extensions, makes its rank
+prime to $\ell$
+\citep[Proposition~7.11, pp.~65--66;
+Theorem~7.18 and Corollary~7.20, pp.~69--71]
+{SupportFeldInvertible2026}.
+The original generic path has therefore
+returned after this finite locally free
+extension.
+
+\paragraph{The whole-band trace and approximation.}
+Put
+\[
+ \Phi_n^{[a,b]}(A)=
+ \pi_n R\Gamma_{\mathrm{et}}
+       (A,\tau_{[a,b]}\mathcal K_N^{\mathrm{et}}).
+\]
+Restriction of scalars defines a trace before
+sheafification and truncation.  For a finite
+locally free algebra of rank $e$ over a
+semilocal ring, a basis of the underlying
+module identifies restriction after pullback
+with the direct sum of $e$ copies of the
+identity.  This homotopy survives passage to
+the finite band, so
+$\mathrm{tr}\circ\mathrm{res}=e$ on
+$\Phi_n^{[a,b]}$.
+The groups are annihilated by $N^2$: in a
+cofiber triangle $E\xrightarrow{N}E\to C$,
+multiplication by $N$ on $C$ factors through
+$\Sigma E$, and a second multiplication makes
+the composite zero.  If $\gcd(e,N)=1$, an
+element killed by restriction is therefore
+zero.  This proves injectivity for the entire
+band over $R_0$, retaining its extension data
+\citep[Lemma~8.5 and Proposition~8.7,
+pp.~74--76]{SupportFeldInvertible2026}.
+
+Finally the source uses Popescu approximation,
+including its stated mixed-characteristic
+regular-local form, to descend a class from
+an arbitrary regular noetherian local ring
+to a regular local ring essentially of finite
+type.  Its generic vanishing descends after
+inverting one nonzero element at a later
+stage.  A map between the fraction fields
+of all approximation stages is unnecessary
+and is not assumed.  Finite-band continuity
+then gives Theorem~9.5, and the natural
+comparison square
+\eqref{eq-opsup-finite-band} proves
+\eqref{eq-opsup-invertible-first}.
+The separate ordinary and continuous
+\'etale-cohomology results later in that
+preprint are not inputs to this argument.
+
+\subsection{Rational kernels and universal Witt test rings}
+\label{subsec-opsup-witt-test}
+
+The separate manuscript
+\texttt{hexagon:2610.00619v2} studies rational
+generic kernels of henselian mixed-characteristic
+DVRs \citep{SupportFeldUniversal2026}.
+Its comparison theorem and its vanishing criterion
+have different conclusions.  We give the exact
+comparison, followed by the reductions that enter
+its proof, retaining N\'eron--Popescu approximation,
+Cohen-ring structure and the indicated classical
+$K$-theory inputs as named foundations.
+
+For such a DVR $R$ with residue field $k$, set
+\[
+ \begin{aligned}
+ J_n(R)&=\ker\bigl(K_n(R)_\QQ\longrightarrow
+                  K_n(\operatorname{Frac}R)_\QQ\bigr),\\
+ B_n(R)&=\im\bigl(\partial_R:
+ K_{n+1}(\operatorname{Frac}R)_\QQ\longrightarrow K_n(k)_\QQ\bigr).
+ \end{aligned}
+\]
+Localization identifies $J_n(R)$ with
+$K_n(k)_\QQ/B_n(R)$ through the closed-point
+Gysin map $i_{R*}$.
+Write $k^{\mathrm{perf}}$ for the perfection and
+$W(k^{\mathrm{perf}})$ for its Witt ring.
+
+\paragraph{The source's comparison theorem.}
+Theorem~1.1 of that version asserts
+\begin{equation}
+ B_n(R)=
+ \operatorname{res}_{k^{\mathrm{perf}}/k}^{-1}
+       B_n\bigl(W(k^{\mathrm{perf}})\bigr).
+ \label{eq-opsup-boundary-image}
+\end{equation}
+It also asserts reflection of membership in this
+boundary image under every embedding of residue
+fields, even when no chosen map between the
+original ramified DVRs has been specified.
+Consequently there is a canonical isomorphism
+\begin{equation}
+ J_n(R)\xrightarrow{\sim}J_n\bigl(W(k^{\mathrm{perf}})\bigr),
+ \qquad
+ i_{R*}(a)\longmapsto
+ \frac{1}{v_R(p)}\,
+ i_{W*}\bigl(\operatorname{res}_{k^{\mathrm{perf}}/k}a\bigr).
+ \label{eq-opsup-witt-normalization}
+\end{equation}
+Here $v_R$ is normalized by $v_R(\pi_R)=1$.
+The canonical map is defined on the quotient of
+residue classes; the proof's intermediate Cohen
+embeddings are not declared canonical.
+
+The normalization can be checked directly.
+For a local map of DVRs $R\to R'$ with ramification
+index $e=v_{R'}(\pi_R)$, flat base change gives
+\begin{equation}
+ \operatorname{res}\,i_{R*}(a)
+   =e\,i_{R'*}(\operatorname{res}a).
+ \label{eq-opsup-k-gysin-e}
+\end{equation}
+Filter the closed-fiber module by the first $e$
+powers of $\pi_{R'}$; its successive quotients
+are the residue-field module.  Additivity gives
+exactly the factor $e$.
+Since $v_{R'}(p)=e\,v_R(p)$, this factor cancels
+in \eqref{eq-opsup-witt-normalization}.
+The factor is the ramification index and does
+not become the residue degree.
+
+\paragraph{The ordered reductions.}
+First, completion does not change $J_n(R)$.
+For a same-uniformizer map with separable
+residue-field extension, the ring map is regular.
+N\'eron--Popescu approximation writes it through
+smooth finitely presented algebras.
+A finite separable residue point and henselian
+lifting permit a finite free transfer; that
+transfer kills the possible comparison kernel
+by its degree.  When the residue embedding
+has the stated algebraic-purity property,
+a rational residue point instead gives a
+retraction.  Finite systems of equations in
+$K$-groups descend to a finite stage, so that
+retraction gives a pure monomorphism.
+For completion the residue field is unchanged.
+Localization and its identical residue term
+then identify the generic kernels.
+This does not identify all the $K$-groups of
+$R$ and its completion.
+
+Second, a Cohen subring $C$ of the completion
+has the same residue field and uniformizer $p$.
+The completion is finite free over $C$ of
+rank $v_R(p)$.  Restriction and transfer,
+together with the filtration calculation
+\eqref{eq-opsup-k-gysin-e}, identify the kernels
+rationally.  Integral consequences retain
+the indicated ramification-torsion qualification.
+
+Third, starting with this unramified henselian
+DVR, adjoin a missing residue $p$th root.
+The extension is finite free of rank $p$ and
+still has maximal ideal generated by $p$.
+At a limit stage take the directed union with
+that common uniformizer.  Every nonzero ideal
+has a least valuation, and an element with that
+valuation generates it; thus the union is again
+a DVR.  Henselianity is preserved under these
+local filtered unions.  A transfinite iteration
+perfects the residue field, and completion
+identifies the resulting strict $p$-ring with
+$W(k^{\mathrm{perf}})$.
+Transfers and continuity justify the comparisons;
+Witt vectors are not asserted to commute with
+the intermediate filtered unions.
+
+Finally, the same regular-approximation and
+transfer arguments for residue-field extensions
+give the reflection statement in
+\eqref{eq-opsup-boundary-image}.  Combining these
+steps proves the source's boundary-image and
+normalized-kernel comparison at its declared
+foundational scope.
+
+\paragraph{What a universal test means.}
+For a finite $d\ge0$, choose
+\[
+ \Omega_{p,d}=
+ \overline{\FF_p(t_1,\ldots,t_d)},
+\]
+and for $d=\infty$ use countably many independent
+variables before taking an algebraic closure.
+The source's universal-test corollary states
+the equivalence of the following assertions,
+for a fixed $n$:
+injectivity for $W(\Omega_{p,d})$; injectivity
+for every henselian mixed-characteristic DVR
+whose residue transcendence degree is at most
+$d$; and injectivity for every arithmetic trait
+of that residue transcendence degree.
+An arithmetic trait here has the form
+\[
+ U=(\widetilde A_{p\widetilde A})^h,
+\]
+where $\widetilde A$ is smooth and finitely
+presented over $\ZZ_{(p)}$ and its nonzero
+reduction modulo $p$ is integral.
+For $d=\infty$ the universal assertion has
+no residue-field cardinality restriction.
+
+The last quantifier follows by descent of a
+class, not by embedding every residue field in
+$\Omega_{p,\infty}$.
+A class of $J_n(R)$ is represented by a finite
+amount of data in $K_n(k)_\QQ$, hence by a class
+over a finitely generated subfield $k_0$ of $k$.
+If its transcendence degree is $s$, it embeds
+in $\Omega_{p,s}$.  Reflection of boundary
+membership transfers the nonzero obstruction.
+A separating transcendence basis and a lifted
+separable primitive-element polynomial realize
+$k_0$ as the residue field of an arithmetic
+trait.  This gives both implications and
+explains why the same finite $s$ suffices for
+the class under consideration.
+
+The equivalence supplies a family on which to
+test vanishing; it supplies no vanishing for
+that family.  The source's additional
+transcendence-degree-at-most-one conclusion
+uses Quillen's finite-field computation and
+Harder's rational function-field vanishing
+as separate classical imports.
+Its affine-line formula expresses a kernel
+by constant classes and Teichm\"uller-symbol
+products, without proving that the sum is
+direct.  Its later descent criterion also
+requires the stated cyclic boundary
+compatibility over finite intermediate bases.
+A transfer average is a projector onto
+invariants, and alone does not kill its
+complement.  None of these additional
+reductions is used here as an unconditional
+solution of rational Gersten injectivity.
+
+\subsection{A dimension-four projective-module claim}
+\label{subsec-opsup-dimension-four}
+
+The third assigned manuscript is Li's
+\texttt{hexagon:2610.00404v1}.  It states the following
+local Quillen theorem: if $(R,\mathfrak m)$ is a
+regular noetherian local ring of mixed characteristic,
+$\dim R=4$, and
+$r\in\mathfrak m\setminus\mathfrak m^2$, then every
+finite projective module over $A=R[1/r]$ is free.
+It also asserts that $\operatorname{Sp}_4(A)$ is
+transitive on unimodular columns of length four,
+and that a rank-two projective admits a basis
+with any prescribed determinant orientation
+\citep[Theorem on the four-dimensional local
+Quillen problem, version~1]{SupportLiQuillen2026}.
+We retain this as a source-reported theorem:
+the full supplied argument has been examined,
+but the supported Adams, hermitian surgery and
+local motivic comparisons remain the named
+foundational inputs specified below.
+
+\paragraph{The parameter open and its unstable problem.}
+The hypotheses on $r$ are exact: it is a regular
+parameter, not an arbitrary nonzero element.
+Every prime of $A$ comes from a prime of $R$
+different from $\mathfrak m$, so $\dim A\le3$.
+Its residue fields are all infinite.  Indeed,
+the residue field at such a prime is the fraction
+field of a positive-dimensional local domain
+$R/\mathfrak p$; a finite fraction field would
+force that domain to be a field.  No infinitude
+assumption on $R/\mathfrak m$ has been added.
+
+The relevant coefficient sheaf is associated
+with the naive unit-symbol Milnor--Witt
+presentation
+\[
+ [ab]=[a]+[b]+\eta[a][b],\quad
+ [a][1-a]=0,\quad
+ \eta[a]=[a]\eta,\quad
+ \eta(\eta[-1]+2)=0,
+\]
+where $[a]$ has degree one, $\eta$ degree $-1$,
+and the Steinberg relation requires both
+$a$ and $1-a$ to be units.
+Denote its degree-four Zariski sheaf by
+$\mathcal K^{\mathrm{MW}}_4$.
+The manuscript does not identify this naive
+sheaf with an unramified generic sheaf without
+checking its comparison errors.
+
+Its completion criterion has a useful separate
+scope.  Let $B$ be integral noetherian of
+dimension at most three, with characteristic-zero
+fraction field and infinite residue fields.
+Assuming
+\begin{equation}
+ H^3_{\mathrm{Zar}}
+   (\Spec B,\mathcal K^{\mathrm{MW}}_4)=0,
+ \label{eq-opsup-mw-vanishing}
+\end{equation}
+the criterion asserts symplectic completion of
+every unimodular column of length four.
+More generally it asserts freeness, with
+orientation, of an oriented rank-two projective
+$P$ equipped with a specified isometry
+\begin{equation}
+ P\perp H\simeq H^2.
+ \label{eq-opsup-fixed-stable-framing}
+\end{equation}
+Here $H$ is the hyperbolic alternating plane.
+The specified framing is part of the input.
+For a unimodular column $u$, choose $v$ with
+$\langle u,v\rangle=1$; the complementary
+alternating module is $u^\perp/Bu$, and it has
+the framing \eqref{eq-opsup-fixed-stable-framing}.
+A symplectic basis of that complement completes
+the column.
+
+\paragraph{Why generic comparison can control top cohomology.}
+A basic support lemma used in the criterion
+has no constructibility assumption.
+If $X$ is an integral noetherian scheme of
+dimension at most $d>0$ and an abelian sheaf
+$\mathcal E$ has zero generic stalk, then
+$H^d(X,\mathcal E)=0$.
+More generally, vanishing of stalks in
+codimension less than $c$ gives vanishing
+of $H^i$ for $i>d-c$.
+
+To see the first assertion, take a local
+section and its closed nonzero-germ locus in
+the open where it is defined.  Its closure
+is contained in the complement of a dense
+open on which the section vanishes.
+The image sheaf generated by that section
+is supported on a proper closed subset.
+Finite sums of such image sheaves are supported
+on finite unions of those subsets; they
+form a filtered union equal to $\mathcal E$.
+Closed pushforward preserves cohomology,
+the noetherian cohomological-dimension bound
+applies to each support, and cohomology
+commutes with this filtered union.
+For the codimension refinement, the generic
+points of each support have codimension
+at least $c$, so its dimension is at most
+$d-c$.  The same argument applies.
+There need not be one fixed closed subset
+supporting the entire sheaf.
+
+\paragraph{From relative homology to an actual bundle.}
+The source uses functorial plus constructions
+for the perfect polynomial-path subgroups.
+At local stalks with infinite residue field,
+symplectic elimination identifies the groups
+with their elementary subgroups and elementary
+commutators prove perfectness.
+The integral symplectic stability input is
+\[
+ H_i(\operatorname{Sp}_4(T),
+     \operatorname{Sp}_2(T);\ZZ)=0
+ \qquad(i<4).
+\]
+The first relative group in degree four
+maps onto $K_4^{\mathrm{MW}}(T)$; it is not
+asserted to be isomorphic to it
+\citep[Theorems~7.1--7.2, pp.~2751--2753]
+{SupportSchlichtingSp2025}.
+The degree-two comparison uses
+$\operatorname{Sp}_2=\operatorname{SL}_2$
+and the precise local Milnor--Witt homology
+calculations \citep[Theorem~5.27, pp.~40--41]{SupportSchlichtingEuler2017}
+and \citet[Theorems~9.1--9.2, held accepted manuscript, pp.~35--37]
+{SupportSarwarSchlichting2025}.
+
+The block cross product induces
+\[
+ \operatorname{Sym}^2_{\ZZ}\mathcal K_2^{\mathrm{MW}}
+ \twoheadrightarrow\mathcal K_4^{\mathrm{MW}}.
+\]
+Interchanging the two blocks is inner conjugacy,
+and the homological sign is $(-1)^{2\cdot2}=1$.
+Over the characteristic-zero fraction field,
+the singular symplectic fiber is the
+$\AA^4\setminus0$ fiber with first coefficient
+$K_4^{\mathrm{MW}}$.
+The source compares the top cell of
+$S^2\times S^2$ with its Whitehead attaching
+map, using the coefficient-one product
+normalization of
+\citet[Proposition~3.8]{SupportHutchinsonWendt2014}.
+That original comparison is over a
+characteristic-zero field; it is not a
+blanket equality between discrete and
+singular homology over every local ring.
+
+The obstruction's image is then compared
+with its Whitehead-generated image.
+The remaining kernel and quotient sheaves
+are generically zero, so the support lemma
+kills their third cohomology.
+Equation \eqref{eq-opsup-mw-vanishing} kills
+the image obstruction.  A three-stage
+Postnikov factorization, over the fixed
+lower stages and the fixed stable framing,
+makes its class trivial in the bundle
+classification target.
+The final detection of the underlying
+rank-two bundle uses the bijective
+composite
+\[
+ [X,B\operatorname{GL}_2]_{\mathrm{Zar}}
+ \longrightarrow[X,B\operatorname{GL}_2^+]_{\mathrm{Zar}}
+ \longrightarrow
+ [X,\operatorname{Sing}^{\AA^1}B\operatorname{GL}_2]_{\mathrm{Zar}}
+\]
+for affine noetherian $X$
+\citep[Corollary~6.16 and Appendix~A]
+{SupportSchlichtingEuler2017}.
+The source does not replace this statement
+by a claim that the middle mapping set
+alone classifies vector bundles.
+
+\paragraph{The arithmetic vanishing chain.}
+To establish \eqref{eq-opsup-mw-vanishing}
+for $A$, the source first studies the
+integral degree-two generic kernel and
+the cokernel of the unramified-image map.
+Supported Adams operations, field weights
+and finite coniveau filtrations give
+nonzero integral annihilators.
+For primes invertible in the local ring,
+norm-residue arguments and finite \'etale
+transfers give divisibility by that prime.
+Both assertions are needed: a finite
+annihilator by itself is not vanishing.
+The remaining problem is bounded
+residue-characteristic-primary torsion.
+
+The local weight-two argument uses the
+lisse-to-modern motivic comparison and
+finite-coefficient comparison on
+$p$-torsionfree $F$-smooth regular rings.
+The relevant comparison fiber has
+cohomology in degrees at least three,
+so it gives isomorphisms in degrees zero
+and one and an injection in degree two.
+These are the low-degree statements
+used in the Bockstein argument
+\citep[Corollary~5.12, version~3]
+{SupportBouisMotivic2026}.
+Regularity implies $F$-smoothness through
+the separate regular-ring theorem
+\citep[\S4, Theorem~4.15 in the held preprint]
+{SupportBhattMathew2023}.
+The argument here does not use the
+separate semistable-unit discussion.
+
+The source treats torsion, rational
+weights and finite constants separately.
+Levine's indecomposable-$K_3$ results
+control the weight-two field terms at
+their prime-invertible and finite-quotient
+scopes \citep[Corollary~4.6 and
+Theorem~4.13, pp.~331, 336--337]
+{SupportLevine1989}.
+Small residue fields require transfers
+from finite \'etale extensions of
+coprime degrees and the ordinary-to-improved
+Milnor comparison \citep[Chapter~4, Proposition~4.2.8
+and Theorem~4.3.2, pp.~47--50]{SupportKerz2008}; the semilocal
+unit-symbol theorem is the Stein--Dennis
+input already described.
+The odd-prime and dyadic eliminations
+are different.  The odd-prime argument
+uses eigenvalues $4$ and $8$ in a
+divided-Chern-class comparison and retains
+the Picard torsion of the root cover.
+The dyadic calculation instead uses
+the symbol associated with
+$a=-2/\pi$ and the identity
+$2a+a^2\pi=0$, together with the
+mod-two Brauer comparison.
+The source uses these steps to eliminate
+the two bounded primary groups.
+
+The hermitian part distinguishes genuine,
+symmetric and quadratic Poincar\'e
+structures.  Purity retains its
+determinant line and codimension shift;
+periodicity of one theory is not imposed
+on all three.  The supported surgery
+argument controls negative groups by
+grade estimates on the successive
+cohomology modules.  At characteristic-two
+points the genuine construction is used
+before comparison with classical
+Grothendieck--Witt theory.
+The source obtains both an alternating
+Witt-group vanishing over $A$ and the
+supported Witt-row vanishing needed
+over $R$.
+
+Finally, the comparison in weight four
+uses the very effective symplectic
+slice with its half-rank coefficient
+equal to one, at the characteristic-zero
+generic point
+\citep[Theorem~16 and its proof,
+held version~3, pp.~19--21]
+{SupportBachmann2017}.
+Rank-parity and discriminant corrections
+pass successively through the fundamental
+ideal and its square.  The relevant
+Milnor cohomology group becomes both
+two-divisible and two-torsion, and hence
+zero.  Matching the Milnor and Witt
+components fills the Milnor--Witt cocycle.
+The comparison with the naive unit-symbol
+sheaf is still a separate step: its
+generic and codimension support errors
+must have the required cohomological
+vanishing.  Neither a general equality
+of naive and unramified sheaves nor a
+general Zariski Gersten statement is
+assumed.  In particular, the comparison with Bloch cycle complexes
+for ind-smooth schemes over a Dedekind domain in
+\citet[Theorem~6.1, version~2, pp.~16--17]
+{SupportBouisKundu2026} retains its own base hypotheses;
+it is not a Zariski Gersten theorem for every regular
+mixed-characteristic ring.
+
+\paragraph{The final projective-module reduction.}
+Every finite projective $A$-module is
+stably free before the unstable argument:
+spread a finite presentation to $R$,
+take a finite free resolution over the
+regular local ring, and localize.
+The localized resolution of a projective
+splits successively and produces a
+stable free isomorphism.  Thus $K_0(A)=\ZZ$.
+Bass cancellation handles ranks larger
+than $\dim A$.
+
+The source's alternating Witt vanishing
+and symplectic stabilization reduce an
+oriented rank-two module to
+\eqref{eq-opsup-fixed-stable-framing};
+the completion criterion then gives a
+basis with the chosen orientation.
+The hyperbolic splitting of an alternating
+module with projective Lagrangian uses
+a triangular correction of a complement,
+so no division by two is hidden in this
+reduction.  Symplectic transitivity
+handles the remaining rank-three
+complement, and the determinant handles
+rank one.  These deductions explain
+how the two cohomological vanishing
+theorems enter the claimed freeness.
+
+The statement retains the supplied
+version's status and proof dependencies.
+In particular, the named supported
+integral Adams operations, the
+genuine/symmetric surgery comparison,
+and the full local motivic comparison
+chain are not certified solely by the
+titles of the cited papers.
+The account specifies their roles;
+it does not turn this recent manuscript
+into an unqualified classical theorem.
+
+\subsection{From local integration to a derived comparison}
+\label{subsec-opsup-sheaf-comparison}
+\sourceplace{136}{070--072}
+
+The local-to-global comparison on these leaves uses
+four kinds of data, each with a separate role.
+There is a simplex differential model with normalized
+integration and Stokes; a complex of sheaves
+$\Omega^\bullet$ resolving the constant sheaf $k_X$;
+a chosen semisimplicial family $S'(X)$ of singular
+simplices; and face-compatible pullbacks of germs
+of forms along those simplices.
+The selected simplices must give the stated integral
+homology comparison on a basis of open subsets,
+as well as on $X$.  A global homology comparison
+alone supplies no stalk comparison.
+
+For a $q$-simplex $\sigma$ and a local $q$-form,
+define
+\[
+ I(\omega)(\sigma)=\int_{\Delta^q}\sigma^*\omega.
+\]
+The germ formulation makes this compatible with
+restriction to open neighborhoods of the support.
+Face compatibility and Stokes give
+\[
+ I(d\omega)(\sigma)
+   =\sum_{j=0}^{q+1}(-1)^j I(\omega)(\partial_j\sigma),
+\]
+so $I$ is a cochain map.  The degree-zero normalization
+makes it compatible with the constant-sheaf
+augmentations.  The normalized integral
+construction and its orientation convention have
+their proof home in
+\opshome{subsec:pdforms-stokes}{the simplex integration
+section}; the polynomial-form comparison over a
+$\QQ$-algebra has its home in
+\opshome{subsec:pdforms-rational}{the rational simplex
+comparison}.
+
+Let $\mathcal C^\bullet$ and
+$\mathcal C'^\bullet$ denote the sheafified ordinary
+and selected singular-cochain complexes.
+Assume, as the comparison datum requires, that their
+constant-sheaf augmentations are resolutions.
+The local-basis homology condition identifies their
+local comparison: the chain complexes are free over
+$\ZZ$, and an acyclic cone of such complexes splits,
+so applying $\Hom_{\ZZ}(-,k)$ preserves the comparison.
+Sheafification and passage to stalks then preserve
+the resulting local quasi-isomorphisms.
+The augmentation-compatible map
+$\Omega^\bullet\to\mathcal C'^\bullet$ is an
+isomorphism in the derived category of sheaves,
+because both are resolutions of $k_X$.
+
+Applying derived global sections now gives
+\begin{equation}
+ R\Gamma(X,\Omega^\bullet)
+ \simeq R\Gamma(X,k_X)
+ \simeq R\Gamma(X,\mathcal C'^\bullet).
+ \label{eq-opsup-derived-comparison}
+\end{equation}
+To replace either derived term by an ordinary
+global-section complex requires its acyclicity
+comparison.  For a paracompact smooth manifold,
+the de Rham resolution is fine, and the
+singular-cochain comparison uses the classical
+homotopical-fineness and subdivision input named
+on the leaf.  In an abstract space or for a
+different differential sheaf, that input remains
+an additional hypothesis.
+The commutative global-section/derived-section
+cube then determines the last comparison from
+the other quasi-isomorphisms.  This is why the
+local resolutions and the global acyclicity
+premises must both be stated.
+
+\subsection{Where the neighboring constructions are used}
+\label{subsec-opsup-crosslinks}
+
+The operation equations adjacent to the rigidity
+leaves belong to
+\opshome{sec:operations-automorphisms}{the operation
+and automorphism classification}.
+Their coefficient-linear, semilinear, divided-power
+and continuous versions retain the hypotheses of
+that classification.  Recycled printed arithmetic
+pages between those equations do not change the
+category of an operation.
+
+The rational-homotopy leaves have their main
+exposition in
+\opshome{sec:operations-powers}{the powers and
+recognition chapter}.
+Minimal models are used there for nilpotent
+spaces of finite type, with the degree-one
+information interpreted by the Malcev Lie
+algebra.  Integral coherent cochains use a
+different recognition theorem and mapping
+category.  The Heisenberg iterated-period
+example in that chapter shows explicitly why
+a central nonabelian period is not reconstructed
+from a list of ordinary linear periods.
+Those theorem homes and their source-import
+qualifications are reused, rather than
+reproved here.
+
+For the arithmetic applications, the finite
+torsion system, its toric lattice and its
+monodromy pairing must be transported together.
+The finite Dieudonn\'e and Barsotti--Tate
+constructions supply the group-scheme language;
+they do not remove the fixed-part,
+Poincar\'e-biextension or integral-monodromy
+inputs of SGA~7 used above.
+The component correction has a different
+role from the complete local symbol in
+\opshome{sec:arithmetic-duality}{arithmetic duality}.
+That chapter also keeps the separated Picard
+quotient, base-point terms and reducible-fiber
+corrections in the height formula.
+These are precise crosslinks to their
+mathematical subjects, not a claim that the
+conductor, component pairing and global
+duality theorem are the same statement.
+
+\bibliographystyle{apacite}
+\bibliography{work/book/a14_operations_supports}
+\end{document}

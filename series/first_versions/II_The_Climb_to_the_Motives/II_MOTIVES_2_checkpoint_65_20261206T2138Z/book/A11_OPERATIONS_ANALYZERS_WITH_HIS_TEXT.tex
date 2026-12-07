@@ -1,0 +1,870 @@
+\PassOptionsToPackage{on}{hislayer}
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[no-math]{fontspec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs}
+\usepackage[a4paper,inner=28mm,outer=28mm,top=27mm,bottom=28mm,headheight=15pt]{geometry}
+\usepackage{microtype,booktabs,longtable,array,enumitem,xcolor,xurl,graphicx}
+\usepackage[natbibapa]{apacite}
+\usepackage[hidelinks,unicode,hypertexnames=false]{hyperref}
+\usepackage{hislayer}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.2pt}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\numberwithin{equation}{chapter}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Open question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\CC}{\mathbf C}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\GG}{\mathbf G}
+\newcommand{\PP}{\mathbf P}
+\renewcommand{\AA}{\mathbf A}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\et}{\mathrm{\acute et}}
+\newcommand{\cris}{\mathrm{cris}}
+\newcommand{\dR}{\mathrm{dR}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\op}{\mathrm{op}}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Spf}{Spf}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Ext}{Ext}
+\DeclareMathOperator{\Tor}{Tor}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\Lie}{Lie}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\Alb}{Alb}
+\DeclareMathOperator{\CH}{CH}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\coker}{coker}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\gr}{gr}
+\DeclareMathOperator{\Diff}{Diff}
+\DeclareMathOperator{\Tot}{Tot}
+\DeclareMathOperator*{\colim}{colim}
+\newcommand{\sourceplace}[2]{\par\smallskip\noindent\textit{Archive:} cote~#1, scans~#2. \href{https://github.com/KokunoYumeto/grothendieck-montpellier-archive}{Edition and transcriptions}.\par\smallskip}
+\newcommand{\resultstatus}[1]{\par\smallskip\noindent\textit{Status:} #1\par\smallskip}
+\newcommand{\proofidea}{\par\smallskip\noindent\textit{Why the argument works.}\enspace}
+\newcommand{\archiveurl}{\url{https://github.com/KokunoYumeto/grothendieck-montpellier-archive}}
+\hypersetup{pdftitle={The Climb to the Motives},pdfauthor={OpenAI GPT-6 Astra Pro},pdfsubject={Crystals, cycles, standard conjectures and motivic Galois groups}}
+\emergencystretch=2em
+\hfuzz=0pt
+\vfuzz=0pt
+\tracinglostchars=3
+\raggedbottom
+\allowdisplaybreaks[2]
+
+\pdfextension mapfile{+euler.map}
+\begin{document}
+\setcounter{chapter}{8}
+\chapter{Operations and their integral structures}
+\providecommand{\analyzerhome}[2]{%
+  \ifcsname r@#1\endcsname\hyperref[#1]{#2}\else#2\fi}
+\section{Analyzers: operations, constants and substitution}
+\label{sec:operations-analyzers}
+
+An algebra of operations has two different ways of combining its
+elements. One can add or multiply their values, or one can apply one
+operation to the result of another. The distinction already occurs for
+polynomials. If $F(T)=T^2$, then
+\[
+ (F+T)\circ G=F\circ G+G,
+ \qquad F\circ(G+H)=G^2+2GH+H^2.
+\]
+Substitution is additive in the outer polynomial. It is usually not
+additive in the inner polynomial. The difference $2GH$ is information
+about the operation $F$, not a defect to be removed by imposing
+linearity. At $G=H=T$ over $\ZZ$, the two candidates for inner
+additivity are $4T^2$ and $2T^2$.
+
+The manuscript's analyzers organize this elementary observation. They
+retain an algebra of unary operations, its substitution, and its
+constants. Further formulas describe the effect of an operation on a
+sum or a product. To obtain a plethory, these formulas must define
+compatible maps into tensor products. That requirement is stronger
+than the existence of a formula for each operation. We shall see both
+a setting in which the compatible maps are forced and a
+$64$-element example in which they cannot exist.
+\sourceplace{153}{002, 003, 006, 008, 010}
+
+\subsection{The pointwise ring and the substitution monoid}
+
+We use \emph{rng} for a ring that need not have a multiplicative
+identity. An analyzer is a commutative rng $P$, together with an
+associative operation $\circ$ with identity $T$, such that every map
+\[
+ R_G:P\longrightarrow P,\qquad F\longmapsto F\circ G
+\]
+is a homomorphism of rngs. Thus
+\begin{equation}\label{eq:analyzer-outer}
+ (F+F')\circ G=F\circ G+F'\circ G,
+ \qquad (FF')\circ G=(F\circ G)(F'\circ G).
+\end{equation}
+The element $T$ is the identity for substitution. When $P$ has a
+pointwise multiplicative identity $1$, these identities are generally
+different: in $\ZZ[T]$, the polynomial $T$ returns its input, whereas
+the polynomial $1$ returns the number one. A \emph{unital analyzer}
+requires in addition that $1\circ F=1$ for every $F$.
+
+The optional separated formulas on scan~006 say that, for each $F$,
+there are finite families of elements of $P$ such that, for all $G,H$,
+\begin{align}
+ F\circ(G+H)&=\sum_i(A_i\circ G)(B_i\circ H),
+       \label{eq:analyzer-separated-add}\\
+ F\circ(GH)&=\sum_j(C_j\circ G)(D_j\circ H).
+       \label{eq:analyzer-separated-mult}
+\end{align}
+Neither family is required to be unique. No map to a tensor product
+is part of these assertions. Their quantifiers matter: the families
+depend on $F$, but must work for every pair $G,H$.
+\hispassage{analyzers-separated}
+
+For $P=k[T]$, ordinary substitution gives the basic unital example.
+The binomial theorem gives the addition formula, and a monomial
+$T^n$ has the multiplication formula $G^nH^n$. For example,
+\[
+ T^2\circ(G+H)=G^2\cdot1+2G\cdot H+1\cdot H^2,
+ \qquad T^2\circ(GH)=G^2H^2.
+\]
+The two constant factors in the addition formula will become
+essential when we examine the nonunital divided-power example.
+
+\subsection{Constants and the augmentation}
+
+An element $c\in P$ is \emph{constant} when $c\circ F=c$ for every
+$F\in P$. Write $P_0$ for the constant subrng. Since $0\circ G=0$,
+associativity gives
+\[
+ (F\circ0)\circ G=F\circ(0\circ G)=F\circ0.
+\]
+Thus evaluation at zero,
+\[
+ \epsilon_0:P\longrightarrow P_0,\qquad F\longmapsto F\circ0,
+\]
+is defined without first realizing $P$ as functions on a set.
+Equation~\eqref{eq:analyzer-outer} makes it a rng homomorphism.
+Its restriction to $P_0$ is the identity. Its kernel
+\[
+ P^0=\{F:F\circ0=0\}
+\]
+is therefore an ideal, and
+\begin{equation}\label{eq:analyzer-additive-splitting}
+ P=P_0\oplus P^0\qquad\text{as abelian groups}.
+\end{equation}
+Explicitly, $F=(F\circ0)+(F-F\circ0)$; the intersection of the
+two summands is zero because a constant with value zero is zero.
+The ideal $P^0$ is also closed under substitution and contains $T$.
+\sourceplace{153}{006}
+
+The splitting is not a product decomposition of rings. In $k[T]$ it
+is $k\oplus Tk[T]$, and $1\cdot T=T$. In a product ring the two
+different summands would multiply to zero. In the displayed additive
+coordinates the actual multiplication is
+\begin{equation}\label{eq:analyzer-split-product}
+ (c,u)(d,v)=(cd,\;cv+du+uv).
+\end{equation}
+This formula explains precisely what the additive direct sum retains.
+When the analyzer is unital, $P_0$ is a unital subring with the same
+$1$ as $P$; $P^0$ generally has no pointwise identity.
+
+The constants carry a canonical action of the analyzer. If $c$ is
+constant, then
+\[
+ (F\circ c)\circ G=F\circ(c\circ G)=F\circ c,
+\]
+so $F\circ c$ is again constant. Evaluation defines
+\begin{equation}\label{eq:analyzer-evaluation}
+ \operatorname{ev}:P\longrightarrow\operatorname{Map}(P_0,P_0),
+ \qquad F\longmapsto(c\longmapsto F\circ c).
+\end{equation}
+It preserves the pointwise rng operations and substitution, and on
+constants it is the usual constant-function embedding. Its
+injectivity is an additional property: the constants must separate
+the operations.
+
+\subsection{Functions, natural operations and faithful evaluation}
+
+For a commutative rng $A$, all set maps $A\to A$ form an analyzer
+under pointwise operations and composition. Its constants are exactly
+the ordinary constant functions. In a topos, the analogous statement
+uses endomorphisms of the underlying sheaf of sets of a ring object
+$\mathcal A$. A constant endomorphism $f$ satisfies $f=f\circ0$,
+so it factors as
+\[
+ \mathcal A\longrightarrow 1\xrightarrow{a}\mathcal A.
+\]
+Conversely every global section $a:1\to\mathcal A$ gives such an
+endomorphism. Evaluation at the zero section identifies the constant
+ring with $\Gamma(\mathcal A)$. This argument does not assume that
+global sections detect arbitrary sheaf morphisms.
+\sourceplace{153}{008}
+
+The polynomial example belongs to a different category. The functor
+that assigns to a commutative $k$-algebra its underlying set is
+represented by $k[T]$. A natural endomorphism of this functor is
+therefore determined by a polynomial: evaluate the transformation on
+the universal element $T\in k[T]$, then specialize $T$ to an
+arbitrary element of an arbitrary $k$-algebra. All set maps $k\to k$
+need not be polynomials, and a polynomial need not be determined by
+its values in $k$. For $k=\FF_q$, the nonzero polynomial $T^q-T$
+vanishes at every element of $k$. After extension to $k[U]$, its value
+at $U$ is nonzero. Naturality on all test algebras retains information
+that evaluation on the base field loses.
+
+For an inclusion of commutative unital rings $R\subset S$, put
+\[
+ P(R,S)=\{F\in S[T]:F(R)\subseteq R\}.
+\]
+Addition, multiplication and substitution preserve this set, and its
+constant ring is $R$. We use here only this elementary closure
+statement; tensor descent for general coefficient extensions is a
+separate question. Faithfulness has an exact elementary criterion.
+
+\begin{proposition}[Evaluation on constants]
+\label{prop:analyzer-faithfulness}
+The action of $P(R,S)$ on $R$ is faithful if and only if, for every
+$d\geq0$,
+\begin{equation}\label{eq:analyzer-null-polynomials}
+ \bigcap_{r\in R}\ker\left(S^{d+1}\longrightarrow S,\quad
+ (a_0,\ldots,a_d)\longmapsto\sum_{i=0}^d a_ir^i\right)=0.
+\end{equation}
+If $S$ is a domain, this is equivalent to infinitude of $R$.
+For arbitrary $S$, it suffices that for every $d$ there exist
+$r_0,\ldots,r_d\in R$ for which
+$\prod_{i<j}(r_j-r_i)$ is a non-zero-divisor in $S$.
+\end{proposition}
+
+\proofidea The kernel consists exactly of null polynomials, namely
+polynomials vanishing on all of $R$. Every such polynomial belongs to
+$P(R,S)$, so collecting its coefficients gives
+\eqref{eq:analyzer-null-polynomials}. A nonzero polynomial over a
+domain has at most its degree many roots. Conversely, in this
+nonzero-domain case, if $R$ is finite, $\prod_{r\in R}(T-r)$ is a nonzero monic null
+polynomial. Finally, evaluation at $r_0,\ldots,r_d$ is a Vandermonde
+matrix. Multiplication by its adjugate kills a kernel vector by the
+displayed determinant; a non-zero-divisor determinant therefore
+forces that vector to be zero. These are the complete mechanisms of
+B.010 in \emph{Checks and proofs around the Esquisse dossiers}
+\citep[B.010, unpaginated Part B, lines~518--559]{SA20Analyzers}.
+\resultstatus{Proved under the displayed hypotheses; no assertion
+that every analyzer acts faithfully on its constants.}
+\hispassage{analyzers-faithful}
+
+There are also formal-series variants on scan~008. Composition is
+defined for $Tk[[T]]$: each coefficient receives finitely many
+contributions. More generally the series with nilpotent constant
+term are closed under composition. If $G(0)^N=0$, the coefficient of
+$T^j$ in $G(T)^n$ vanishes for $n\geq j+N$, because at least $n-j$
+factors must contribute their constant term. Thus $F(G(T))$ is
+coefficientwise finite. Its constant term is $F(G(0))$, a finite sum
+of nilpotent elements when $F(0)$ is nilpotent. Finite sums of
+nilpotents in a commutative ring are nilpotent. Associativity follows
+coefficient by coefficient from finite polynomial truncations. The constants of this
+analyzer form the nilradical; those of $Tk[[T]]$ are zero. These
+variants do not provide unrestricted substitution of arbitrary
+formal series with arbitrary constants.
+
+\subsection{Binomial coordinates and their structure constants}
+
+The integral example begins with the explicitly defined polynomials
+\[
+ b_0(T)=1,\qquad
+ b_n(T)=\binom Tn=\frac{T(T-1)\cdots(T-n+1)}{n!}\quad(n\geq1).
+\]
+The values are integral at every integer; for negative inputs,
+$b_n(-m)=(-1)^n\binom{m+n-1}{n}$ for $m\geq1$. Let
+\[
+ B=\operatorname{Int}(\ZZ)=\{f\in\QQ[T]:f(\ZZ)\subseteq\ZZ\}.
+\]
+The finite-difference basis already used in
+\analyzerhome{sec:operations-simplicial-models}{the simplicial rank
+calculation} gives
+\begin{equation}\label{eq:analyzer-newton}
+ f(T)=\sum_{n=0}^{\deg f}(\Delta^nf)(0)b_n(T),
+ \qquad \Delta f(T)=f(T+1)-f(T).
+\end{equation}
+Here $\Delta b_n=b_{n-1}$ for $n\geq1$, and $\Delta b_0=0$.
+Successive differences extract the coefficients; their integrality
+shows that $B=\bigoplus_{n\geq0}\ZZ b_n$. Conversely this span
+consists of integer-valued polynomials. The point of the present
+calculation is to determine the operations in these coordinates.
+\sourceplace{153}{003, 010}
+
+For multiplication one obtains
+\begin{equation}\label{eq:analyzer-binomial-product}
+ b_m b_n=\sum_{p=\max(m,n)}^{m+n}
+ \frac{p!}{(p-m)!(p-n)!(m+n-p)!}\,b_p.
+\end{equation}
+To understand the coefficient, choose an ordered pair of subsets of
+an $N$-element set, of sizes $m,n$. Group the pairs by their union,
+of size $p$. For a fixed union, the three disjoint pieces have sizes
+$p-n$, $p-m$ and $m+n-p$. Their multinomial count is the coefficient
+in \eqref{eq:analyzer-binomial-product}. The identity holds at every
+nonnegative integer $N$, hence as an identity of rational
+polynomials. In particular,
+\begin{equation}\label{eq:analyzer-b2-product}
+ b_2^2=b_2+6b_3+6b_4.
+\end{equation}
+The three terms count equal two-element subsets, subsets meeting in
+one element, and disjoint subsets, respectively. At $N=4$ the count
+is $6+6\cdot4+6=36$.
+
+These constants also give the presentation contemplated on scan~003.
+Take generators $z_n$ with $z_0=1$ and impose precisely the products
+\eqref{eq:analyzer-binomial-product}. Every monomial reduces to an
+integral linear combination of the $z_n$. The map $z_n\mapsto b_n$
+is onto $B$, and the linear independence of the $b_n$ makes a
+reduced linear relation zero only when every coefficient is zero.
+Thus no additional additive relations are needed.
+
+Substitution uses a different calculation. For $m,n\geq1$, the
+polynomial $b_m(b_n(T))$ is integer-valued, has degree $mn$, and has
+Newton coefficients
+\begin{equation}\label{eq:analyzer-binomial-composition}
+ b_m\circ b_n=\sum_{p=0}^{mn}d^p_{m,n}b_p,
+ \quad d^p_{m,n}=\sum_{j=0}^{p}(-1)^{p-j}\binom pj
+                         \binom{\binom jn}{m}\in\ZZ.
+\end{equation}
+This finite-difference expression computes the coefficients without
+dividing an element of an arbitrary ring. The cases $m=0$ or $n=0$
+are read directly from $b_0=1$: $b_0\circ b_n=1$ and
+$b_m\circ b_0=b_m(1)$.
+
+For $m=n=2$, choose two distinct two-element subsets. Their union
+has size three or four. A fixed three-element union supplies three
+choices of the pair; a fixed four-element union supplies its three
+partitions into two pairs. Consequently
+\begin{equation}\label{eq:analyzer-b2-composition}
+ b_2\circ b_2=3b_3+3b_4.
+\end{equation}
+At $T=4$ this gives $\binom62=3\cdot4+3=15$.
+Comparing \eqref{eq:analyzer-b2-product} and
+\eqref{eq:analyzer-b2-composition} makes the distinction between
+pointwise product and substitution numerical as well as formal.
+
+Addition has the familiar separated expression
+\begin{equation}\label{eq:analyzer-binomial-addition}
+ b_n(X+Y)=\sum_{i+j=n}b_i(X)b_j(Y).
+\end{equation}
+For multiplication, expand $b_n(XY)$ in the two-variable binomial
+basis. Its coefficients are
+\begin{equation}\label{eq:analyzer-binomial-multiplication}
+ a^n_{ij}=\sum_{a=0}^{i}\sum_{b=0}^{j}
+ (-1)^{i+j-a-b}\binom ia\binom jb\binom{ab}{n},
+ \qquad
+ b_n(XY)=\sum_{0\leq i,j\leq n}a^n_{ij}b_i(X)b_j(Y).
+\end{equation}
+The bounds follow from the degree in each variable. For $n>0$,
+$a^n_{ij}$ counts the $n$-element subsets of an $i$ by $j$ grid
+meeting every row and column. Inclusion--exclusion gives exactly
+the displayed alternating sum. The first useful case is
+\begin{equation}\label{eq:analyzer-b2-xy}
+ b_2(XY)=2b_2(X)b_2(Y)+b_2(X)Y+Xb_2(Y).
+\end{equation}
+For $X=2$, $Y=3$, the three terms are $6,3,6$, summing to $15$.
+These formulas answer the product and composition calculations of
+the manuscript with integral structure constants.
+
+The terminology also has an intrinsic meaning. A binomial ring is
+a torsion-free commutative unital ring closed, inside its rational
+extension, under all the $b_n$. There is an axiomatic description
+that does not assume torsion-freeness. Write $C_n(a)$ for unary
+operations on a commutative unital ring. Xantcha's five
+\emph{numerical-ring} axioms require the addition law
+\eqref{eq:analyzer-binomial-addition}, the pointwise product law
+\eqref{eq:analyzer-binomial-product}, the normalizations
+$C_n(1)=0$ for $n\geq2$ and $C_0(a)=1$, $C_1(a)=a$, and the
+product-input law
+\begin{equation}\label{eq:analyzer-numerical-product}
+ C_n(ab)=\sum_{m=0}^{n}C_m(a)
+   \sum_{\substack{q_1+\cdots+q_m=n\\q_i\geq1}}
+                    C_{q_1}(b)\cdots C_{q_m}(b).
+\end{equation}
+The empty inner product contributes only when $m=n=0$.
+These are the identities of Definition~2, p.~5; the pointwise
+product formula is written here in the equivalent union-count
+coordinates used above \citep{XantchaBinomial}.
+
+The addition and normalization laws first recover
+$C_n(z)=\binom zn$ on integers $z$, in particular $C_n(0)=0$
+for $n>0$. Here is why torsion-freeness follows. The pointwise product law
+with $C_1(r)=r$ gives
+\[
+ mC_m(r)=(r-m+1)C_{m-1}(r).
+\]
+If $pr=0$ for a prime $p$, induction gives $pmC_m(r)=0$ for
+every $m\geq1$. Apply \eqref{eq:analyzer-numerical-product} to
+$C_p(rp)=C_p(0)=0$. Its $m=1$ contribution is $r$.
+For $2\leq m<p$, group the ordered tuples $(q_1,\ldots,q_m)$ by
+the multiplicities of their entries. Their multinomial count is
+divisible by $m$: cyclic rotation acts freely, since a proper
+period would express the prime total $p$ as a nontrivial multiple
+with repetition number at most $m<p$. Every product
+$\prod_i\binom p{q_i}$ is divisible by $p$. As $m$ and $p$ are
+coprime, the grouped coefficient is divisible by $mp$. For $m=p$
+all $q_i=1$, giving $p^p$, divisible by $p^2$. Thus every term
+with $m\geq2$ vanishes, and $r=0$. Eliminating prime torsion
+eliminates all integer torsion.
+
+Iterating the recurrence gives
+$n!C_n(r)=r(r-1)\cdots(r-n+1)$. The injection into the rational
+extension now identifies $C_n$ with $b_n$. Conversely binomial
+rings satisfy these polynomial identities. Any identity between
+binomial expressions that holds on all integer tuples is a
+rational-polynomial identity, so it holds in every binomial ring.
+This is the torsion-free and transfer mechanism of
+\citet[Lemmas~1--4 and Theorems~1--5, pp.~6--10]{XantchaBinomial}.
+It gives the relevant universality of the integer calculations;
+it does not identify them with polynomial laws on all modules over
+all base algebras.
+
+\subsection{From separated formulas to a biring}
+
+Fix a commutative unital ring $k$. A $k$--$k$ biring is a
+commutative $k$-algebra $P$ whose represented set-valued functor
+\[
+ W_P(R)=\Hom_{k\text{-alg}}(P,R)
+\]
+is equipped naturally with the structure of a commutative
+$k$-algebra. The first $k$ in this description controls the
+coefficients of the representing algebra. The second controls the
+scalar structure on its values. Borger and Wieland keep these roles
+separate in the more general $k$--$k'$ definition
+\citep[Definition~1.1, author PDF pp.~4--5]{BorgerWielandAnalyzers}.
+
+The represented ring laws amount to maps
+\begin{align*}
+ \Delta^+,\Delta^\times &:P\longrightarrow P\otimes_k P,\\
+ \epsilon^+,\epsilon^\times &:P\longrightarrow k,
+ &\iota&:P\longrightarrow P,
+\end{align*}
+together with a scalar map
+\[
+ \beta:k\longrightarrow\Hom_{k\text{-alg}}(P,k).
+\]
+All five displayed co-operations are $k$-algebra maps; $\iota$
+represents additive inverse. Coaddition is coassociative and
+cocommutative with counit $\epsilon^+$ and antipode $\iota$.
+Comultiplication is coassociative and cocommutative with counit
+$\epsilon^\times$. The distributive identities and $\beta$ make
+$W_P(R)$ a $k$-algebra. These are equalities of actual tensor maps,
+not merely equalities after a possibly noninjective evaluation.
+
+For example, if $u,v:P\to R$ are $k$-algebra maps, their sum in
+$W_P(R)$ is
+\[
+ F\longmapsto m_R(u\otimes v)\Delta^+(F).
+\]
+The product uses $\Delta^\times$ instead. The zero and one use the
+two counits followed by $k\to R$, and the scalar $c$ uses $\beta(c)$.
+The required diagrams are exactly what makes these operations
+satisfy the ring axioms for every $R$.
+
+For $P=k[T]$, the structure is
+\begin{equation}\label{eq:analyzer-polynomial-biring}
+ \Delta^+T=T\otimes1+1\otimes T,
+ \quad\Delta^\times T=T\otimes T,
+ \quad\epsilon^+(T)=0,
+ \quad\epsilon^\times(T)=1,
+ \quad\iota(T)=-T,
+ \quad\beta(c)(T)=c.
+\end{equation}
+This represents the identity functor on $k$-algebras. The
+co-operation $\Delta^+$ is an algebra map even though the operation
+$T^2$ is not additive: it sends $T^2$ to
+$T^2\otimes1+2T\otimes T+1\otimes T^2$. The mixed term is recorded
+in the coproduct.
+
+The binomial algebra $B$ supplies an integral version. Its tensor
+power $B^{\otimes r}$ injects into $\QQ[T_1,\ldots,T_r]$, because
+the products $\prod_i b_{n_i}(T_i)$ are linearly independent.
+The formulas \eqref{eq:analyzer-binomial-addition} and
+\eqref{eq:analyzer-binomial-multiplication} therefore define unique
+coaddition and comultiplication tensors. Set
+\[
+ \epsilon^+(f)=f(0),\quad\epsilon^\times(f)=f(1),
+ \quad\iota(f)(T)=f(-T),\quad\beta(c)(f)=f(c)\quad(c\in\ZZ).
+\]
+All these expressions remain in their indicated integral targets.
+Their compatibilities can be tested in independent rational
+variables: addition and multiplication of variables satisfy the
+ring identities, and the tensor embeddings are injective. This is
+why the binomial formulas really are coherent co-operations. The
+same conclusion cannot be drawn from existential formulas without
+a tensor separation argument.
+
+\subsection{Composition product and plethystic action}
+
+The tensor product of algebras represents independent inputs. A
+different product represents successive application of operations.
+For a $k$--$k$ biring $P$ and a commutative $k$-algebra $R$, define
+$P\odot_k R$ as the $k$-algebra generated by symbols $F\odot r$.
+They are additive and multiplicative in $F$, with $c\odot r=c$,
+and satisfy
+\begin{align}
+ F\odot(r+s)&=\sum_i(A_i\odot r)(B_i\odot s)
+     &&\text{if }\Delta^+F=\sum_i A_i\otimes B_i,
+       \label{eq:analyzer-odot}\\
+ F\odot(rs)&=\sum_j(C_j\odot r)(D_j\odot s)
+     &&\text{if }\Delta^\times F=\sum_j C_j\otimes D_j,
+       \nonumber\\
+ F\odot c&=\beta(c)(F)&& (c\in k).\nonumber
+\end{align}
+These relations express what it means to substitute a sum, a
+product or a scalar into an operation.
+
+The defining adjunction is
+\begin{equation}\label{eq:analyzer-adjunction}
+ \Hom_{k\text{-alg}}(P\odot R,S)
+ \simeq\Hom_{k\text{-alg}}(R,W_P(S)).
+\end{equation}
+To see its content, send a map on the left to
+$r\mapsto(F\mapsto h(F\odot r))$. The outer relations make each
+$F$-map an algebra homomorphism; the inner relations make the
+$r$-map preserve precisely the represented addition,
+multiplication and scalars. Reversing this construction assigns the
+value of every generator $F\odot r$, proving that the two
+descriptions agree. This explains the mechanism behind
+\citet[Definition~1.3 and Proposition~1.4, pp.~5--6]{BorgerWielandAnalyzers}.
+
+If $R$ is itself a biring, $P\odot R$ represents composition of
+the associated functors and is again a biring. This product makes
+birings a monoidal category with unit $k[T]$; it is not in general
+symmetric. A \emph{plethory} is a monoid in this category: it has
+biring morphisms
+\begin{equation}\label{eq:analyzer-plethory}
+ P\odot P\longrightarrow P,
+ \qquad k[T]\longrightarrow P,
+\end{equation}
+satisfying associativity and the two unit identities. The image of
+$T$ is the substitution identity. A $P$-ring is a $k$-algebra $R$
+with an associative unital action $P\odot R\to R$. Equivalently it
+is an algebra over the associated monad, or a coalgebra over the
+right-adjoint comonad $W_P$
+\citep[Definitions~1.8--1.10, pp.~7--8]{BorgerWielandAnalyzers}.
+
+For a unital analyzer containing a specified constant subring $k$,
+the exact additional requirements are now visible. One must choose
+a biring structure whose tensors realize
+\eqref{eq:analyzer-separated-add}--\eqref{eq:analyzer-separated-mult},
+whose scalar map is $\beta(c)(F)=F\circ c$ with values in $k$,
+and for which substitution and its unit are the biring morphisms
+in \eqref{eq:analyzer-plethory}. The relations
+\eqref{eq:analyzer-odot} then make $F\odot G\mapsto F\circ G$
+well defined. Analyzer associativity supplies monoid
+associativity; the remaining requirement is compatibility with
+the biring maps. Conversely a plethory supplies these data. This
+is the precise comparison in B.007, rather than an identification
+of the two definitions
+\citep[B.007, lines~356--424]{SA20Analyzers}.
+
+For $B=\operatorname{Int}(\ZZ)$, polynomial substitution supplies
+this composition. Its compatibility with the co-operations follows
+from the same injective multivariable realization used above:
+both sides are the appropriate substitutions in rational
+polynomials. Thus the elementary binomial analyzer is a
+$\ZZ$-plethory; compare
+\citet[Section~2.14, p.~12]{BorgerWielandAnalyzers}. Its action
+records binomial operations, including their integral product and
+composition laws. It does not turn those operations into ordinary
+$\ZZ$-linear maps.
+
+\subsection{When faithful values force the missing structure}
+
+\begin{proposition}[The faithful field criterion]
+\label{prop:analyzer-faithful-field}
+Suppose a unital analyzer has constant ring a field $k$, acts
+faithfully on $k$, and satisfies both separated formulas
+\eqref{eq:analyzer-separated-add}--\eqref{eq:analyzer-separated-mult}.
+Then there is a unique compatible $k$-plethory structure.
+\end{proposition}
+
+The field and faithfulness assumptions enter at one specific point:
+for every finite $r$, the evaluation map
+\begin{equation}\label{eq:analyzer-tensor-separation}
+ P^{\otimes_k r}\longrightarrow\operatorname{Map}(k^r,k),
+ \quad F_1\otimes\cdots\otimes F_r\longmapsto
+       \bigl((x_1,\ldots,x_r)\mapsto\prod_iF_i(x_i)\bigr)
+\end{equation}
+is injective. For two factors, write a tensor with linearly
+independent first-factor functions $f_1,\ldots,f_s$. Evaluation at
+points of $k$ spans their full dual: otherwise a nonzero linear
+combination of the $f_i$ would vanish at every point. Suitable
+evaluations therefore recover each second-factor coefficient.
+Induction handles any number of factors. This argument uses linear
+algebra over a field; it is not a freeness argument over an
+arbitrary base ring.
+
+Each separated formula now defines a unique tensor. Evaluating
+the tensors on two variables proves they are algebra maps. Three
+variables test associativity, and four test distributivity. The
+counits are evaluation at $0$ and $1$; the antipode is
+$F\mapsto F\circ(-T)$; and $\beta(c)$ is evaluation at $c$.
+All ring identities hold on $k$, so injectivity of
+\eqref{eq:analyzer-tensor-separation} makes them identities of
+tensors. This supplies the biring structure without choices.
+
+The separated formulas hold on all elements of $P$, so
+substitution descends through the relations defining $P\odot P$.
+To check that the resulting map is a biring morphism, evaluate
+its coaddition compatibility on a generator $F\odot G$ at
+$x,y\in k$. Both expressions give $F(G(x+y))$. The analogous
+multiplication test gives $F(G(xy))$; the scalar and counit
+tests are evaluations at constants. Tensor separation and the
+analyzer unit now finish the comparison. They also prove uniqueness.
+This is the operative argument of
+\citet[B.007, lines~380--424]{SA20Analyzers}.
+\resultstatus{Proved with constant ring a field and faithful
+evaluation. Neither hypothesis has been suppressed.}
+
+\subsection{A finite analyzer without compatible coaddition}
+
+The existential separated formulas can hold even when no coherent
+choice of tensors exists. Consider
+\begin{equation}\label{eq:analyzer-sixtyfour}
+ P=\FF_2[T]/(q^3),\qquad q=T^2-T.
+\end{equation}
+Its basis is $1,T,\ldots,T^5$, so it has $2^6=64$ elements.
+Addition and multiplication are those of the quotient ring. We
+must first check that ordinary polynomial substitution descends.
+
+For every $G\in\FF_2[T]$, $G^2-G$ vanishes at $0,1$, hence is
+divisible by $q$. Consequently $q(G)^3$ is divisible by $q^3$:
+changing the outer representative does not change a composite in
+$P$. Changing the inner representative from $G$ to $G+q^3H$
+also has no effect, because $F(X)-F(Y)$ is divisible by $X-Y$.
+Substitution is therefore well defined, associative, has identity
+$T$, and is a ring homomorphism in the outer argument. Its
+pointwise unit is the constant $1$.
+
+Choose the degree-at-most-five representative of $F$. Expanding
+$F(X+Y)$ and $F(XY)$ gives finite sums of products of a polynomial
+in $X$ and a polynomial in $Y$. Substituting arbitrary $G,H\in P$
+gives both optional analyzer formulas. Existence does not ask that
+different representatives produce the same tensor.
+
+Suppose nevertheless that a compatible plethory existed. Its
+unit $\FF_2[T]\to P$ would be a biring morphism, forcing
+\[
+ \Delta^+T=T\otimes1+1\otimes T,
+ \qquad\Delta^+q=q\otimes1+1\otimes q.
+\]
+Since $\Delta^+$ must be an algebra map and $q^3=0$, we would have
+\begin{equation}\label{eq:analyzer-nonzero-tensor}
+ 0=\Delta^+(q^3)=q^2\otimes q+q\otimes q^2.
+\end{equation}
+But $q$ and $q^2$ are linearly independent in the six-dimensional
+$\FF_2$-space $P$. Their two displayed elementary tensors are
+independent, so the right side is nonzero. For example its
+$T^4\otimes T$ coefficient is one. This contradiction proves the
+claim of B.011
+\citep[B.011, lines~561--606]{SA20Analyzers}.
+\resultstatus{The assertion that the bare analyzer axioms with
+both existential separated formulas force a compatible plethory
+is refuted by \eqref{eq:analyzer-sixtyfour}.}
+
+There is no conflict with the separated identities. For every
+$G\in P$, $q(G)$ is a multiple of $q$. The nonzero tensor in
+\eqref{eq:analyzer-nonzero-tensor}, when evaluated on any pair
+$G,H$ by substitution and multiplication, is therefore zero:
+each term is a multiple of $q^3$. Tensor evaluation loses the very
+element that obstructs coaddition. Evaluation on the constant
+ring $P_0=\FF_2$ also loses $q$. Thus the faithful field criterion
+does not apply, even though the constant ring is a field.
+
+\subsection{Divided powers and the role of unitalization}
+
+The other integral example is
+\begin{equation}\label{eq:analyzer-positive-pd}
+ D=\bigoplus_{n\geq1}\ZZ\gamma_n\subset\QQ[T],
+ \qquad\gamma_n=T^n/n!.
+\end{equation}
+This is the positive ideal of the free divided-power algebra on one
+generator from \analyzerhome{subsec:free-pd-polynomial-laws}{the
+divided-power construction}. It has no pointwise unit and has
+constant ring zero. Its substitution identity is $T=\gamma_1$.
+The multiplication rule is
+\[
+ \gamma_m\gamma_n=\binom{m+n}{m}\gamma_{m+n}.
+\]
+Substitution is also integral. If $G=\sum_{i=1}^d a_i\gamma_i$,
+the coefficient of $\gamma_N$ in $\gamma_m\circ G$ is
+\begin{equation}\label{eq:analyzer-bell}
+ \sum_{\substack{r_1+\cdots+r_d=m\\\sum i r_i=N}}
+ \frac{N!}{\prod_i r_i!(i!)^{r_i}}\prod_i a_i^{r_i}.
+\end{equation}
+The factorial quotient counts partitions of an $N$-element labelled
+set into $r_i$ unordered blocks of size $i$. It is therefore an
+integer. Closure, associativity and the substitution unit follow
+inside $\QQ[T]$. For instance,
+\[
+ \gamma_2\circ\gamma_3=10\gamma_6,
+ \qquad\gamma_3\circ\gamma_2=15\gamma_6,
+\]
+and
+\[
+ \gamma_2\circ(\gamma_1+\gamma_2)
+     =\gamma_2+3\gamma_3+3\gamma_4.
+\]
+The latter coefficients come from two singleton blocks, one
+singleton and one pair, or two pairs.
+
+On a divided-power ideal $I$ in a ring $A$, the action is
+$\sum a_n\gamma_n\mapsto(x\mapsto\sum a_n\gamma_n^I(x))$.
+The PD addition, product and iteration identities give these same
+integral formulas, including when $A$ has torsion. No division by
+$n!$ is performed in $A$. For example in the free divided-power
+algebra over $\FF_2$, the input $x$ satisfies $x^2=0$ whereas
+$\gamma_2(x)$ is a nonzero basis element. The rational model
+\eqref{eq:analyzer-positive-pd} proves integral identities; it is
+not a prescription for dividing elements of this characteristic-two
+ring. This is the analyzer and action of B.006
+\citep[B.006, lines~298--354]{SA20Analyzers}, using the earlier
+free-PD universal property.
+
+The optional addition formula fails literally for every nonzero
+analyzer with zero constant ring. In
+\eqref{eq:analyzer-separated-add}, put $F=T$ and $H=0$. Each
+$B_i\circ0$ is a constant and hence zero, so the right side
+vanishes while the left side is $G$. In the PD example the valid
+formula instead reads
+\[
+ \gamma_n(x+y)=\gamma_n(x)+\gamma_n(y)
+       +\sum_{i=1}^{n-1}\gamma_i(x)\gamma_{n-i}(y).
+\]
+Let $D^+=\ZZ\oplus D=\Gamma_{\ZZ}(\ZZ)$ be the unitalization
+and put $\gamma_0=1$. Its tensor square has augmentation ideal
+\[
+ J=\ker(D^+\otimes D^+\longrightarrow\ZZ)
+   =D\otimes1\ \oplus\ 1\otimes D\ \oplus\ (D\otimes D)
+\]
+as an abelian group. The correct coaddition is
+\begin{equation}\label{eq:analyzer-pd-coaddition}
+ D\longrightarrow J,\qquad
+ \gamma_n\longmapsto\sum_{i+j=n}\gamma_i\otimes\gamma_j.
+\end{equation}
+It includes the two pure terms missing from $D\otimes D$.
+Comultiplication already lands in the smaller tensor square:
+\[
+ \gamma_n\longmapsto n!\gamma_n\otimes\gamma_n.
+\]
+These are operations on a specified PD ideal. Adding a formal
+pointwise unit to the target is not the same as extending all PD
+operations to every element of a unital ring. Indeed
+$\gamma_2\circ1=1/2$ in $\QQ[T]$, and this element is not in $D^+$.
+\hispassage{analyzers-examples}
+
+\subsection{Polynomial laws, binomial operations and lambda rings}
+
+The distinction is particularly sharp on $\ZZ$. A polynomial law
+between rank-one $\ZZ$-modules is determined by its value at the
+universal scalar in $\ZZ[U]$, and therefore by an ordinary
+polynomial with integer coefficients. This is the rank-one case
+of \analyzerhome{eq:roby-polynomial-laws}{Roby's polynomial-law
+description}, whose naturality ranges over every commutative base
+algebra \citep[Theorem~I.1, pp.~220--221]{RobyAnalyzers}.
+
+The operation $a\mapsto\binom a2$ does not have that naturality.
+Under $\ZZ\to\FF_2$, the elements $0$ and $2$ have the same
+image, but $\binom02=0$ and $\binom22=1$ have different images.
+Equivalently, its proposed universal value $(U^2-U)/2$ is not in
+$\ZZ[U]$. Nor can a PD ideal in $\ZZ$ contain $1$, since the
+degree-two identity would give $1=2\gamma_2(1)$. These are the two
+precise separations proved in A3.5 of \emph{Polynomial categories,
+integral cochains, and maps}
+\citep[A3.5, unpaginated Section A3, lines~358--373]{SA09Analyzers}.
+They do not conflict with the binomial plethory: its rings and
+morphisms form a different category from all $\ZZ$-modules and all
+base changes.
+
+The manuscript also names lambda rings as a unital example. The
+standard representing algebra is the ring of symmetric functions
+$\Lambda=\ZZ[e_1,e_2,\ldots]$. Its coaddition evaluates a symmetric
+function on the union of two alphabets, and its comultiplication
+evaluates it on the pairwise products of the alphabets. Plethysm
+substitutes one symmetric function into another. The substitution
+identity is $e_1$, while the pointwise multiplicative unit is $1$.
+Borger and Wieland describe these structures and their relation to
+special lambda rings in Sections~2.10--2.12, pp.~11--12, using the
+classical symmetric-function theorem
+\citep{BorgerWielandAnalyzers}.
+
+Here is the first nonadditive operation in these coordinates. If
+$x$ and $y$ denote the first elementary symmetric functions of the
+two alphabets, then
+\begin{align*}
+ \lambda^2(x+y)&=\lambda^2(x)+xy+\lambda^2(y),\\
+ \lambda^2(xy)&=x^2\lambda^2(y)+y^2\lambda^2(x)
+                      -2\lambda^2(x)\lambda^2(y).
+\end{align*}
+For the second formula, an unordered pair of grid entries either
+shares a row, shares a column, or shares neither. The three
+contributions are
+$(x^2-2\lambda^2(x))\lambda^2(y)$,
+$\lambda^2(x)(y^2-2\lambda^2(y))$ and
+$2\lambda^2(x)\lambda^2(y)$. Their sum gives the formula.
+Specializing the alphabets to $r$ and $s$ copies of $1$ gives
+$\lambda^2(r)=\binom r2$ and reproduces
+\eqref{eq:analyzer-b2-xy}. This specialization explains how the
+binomial example fits inside the symmetric-function picture.
+
+The representing functor $W_P=\Hom(P,-)$ is often called a
+$P$-Witt functor in plethystic algebra. Its identity, symmetric
+function and $p$-typical examples are different functors. This
+modern terminology does not determine the meaning of every $W$
+symbol in the preliminary manuscript. The comparison here uses
+the explicit operations, constants and test categories, rather
+than identifying that notation with classical Witt vectors.
+
+\subsection{What the comparison settles}
+
+The analyzer axioms successfully separate pointwise ring structure
+from substitution. Evaluation at zero explains the constants and
+the additive splitting. Integer-valued binomial polynomials supply
+integral product and composition formulas, and faithful tensor
+evaluation turns their formulas into coherent structure maps.
+The finite quotient shows why mere existence of separated formulas
+does not suffice. The PD example identifies the required target
+when the operation algebra has no pointwise unit.
+
+Two further problems have different hypotheses and will be treated
+separately. For integer-valued polynomials over a general inclusion
+$R\subset S$, one must determine when tensor realization is
+injective and when its image contains the desired multivariable
+operations. For numerical models of spaces, one must specify the
+derived or cosimplicial category and the coefficient-lifting data.
+Neither question is answered just by the unary analyzer axioms.
+The recognition results discussed in
+\analyzerhome{sec:operations-powers}{the preceding treatment of
+cochain operations} keep their own source and comparison
+hypotheses; the present elementary calculations do not supply a
+missing derived comparison.
+
+\bibliographystyle{apacite}
+\bibliography{work/book/a11_operations_analyzers}
+\end{document}

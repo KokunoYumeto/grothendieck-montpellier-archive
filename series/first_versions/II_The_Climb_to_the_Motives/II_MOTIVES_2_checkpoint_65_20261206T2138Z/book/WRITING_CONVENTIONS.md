@@ -1,0 +1,11 @@
+# Shared book source conventions
+
+Each section is written in full into its own authored TeX fragment under work/book/. The final assembly concatenates these fragments into POST.tex so every record label is present in that file. Do not write another mathematical section until root reports that the first-section independent audit passed. Primary editorial reading is logged separately from immutable Part-A rows.
+
+Preamble: work/book/PREAMBLE.tex. Standard theorem/proposition/lemma/corollary/definition/example/question/remark environments share a chapter counter. Available macros include ZZ,QQ,FF,CC,RR,OO,GG,PP,AA,HH,dd,et,cris,dR,id,op and the listed operator macros. Prefer ordinary LaTeX for any additional notation; tell root of genuinely necessary macros. Use author-year citations with natbib syntax (citet/citep), supplied by apacite with its natbibapa option, and unique bibliographic keys, and supply authored BibTeX entries in the writer's fragment bibliography. Exact theorem/page locators belong in citations.
+
+Every mathematical line gets one main home and cross-references elsewhere. State hypotheses and status, explain constructions and proof steps, work examples to their numerical/algebraic conclusion, and distinguish announced, proved, refuted and open assertions. No source prose or sentence-following paraphrase enters the Hexagon text. Use sourceplace{cote}{scans} for archive locations. His-passage markers use hispassage{id}; submit selected exact line ranges with English-version checks separately. The archive helper is generated independently of the book text.
+
+Each completed section carries proposed IDEAS/RESULTS/LITERATURE/FIELD rows and check events from its writer. An independent agent audits every row against the actual text and primary/source passages, then records fixes and rechecks. Metadata inventories and a successful structural checker never substitute for this audit.
+
+The bibliography uses the APA apacite style. resultstatus takes a complete punctuated sentence (the macro adds no final period). Use the et macro only in math; in prose write the TeX accent for étale. The sourceplace macro now includes a clickable pointer to the supplied edition repository.

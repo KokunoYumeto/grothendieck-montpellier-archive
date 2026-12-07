@@ -1,0 +1,1368 @@
+\PassOptionsToPackage{on}{hislayer}
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[no-math]{fontspec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs}
+\usepackage[a4paper,inner=28mm,outer=28mm,top=27mm,bottom=28mm,headheight=15pt]{geometry}
+\usepackage{microtype,booktabs,longtable,array,enumitem,xcolor,xurl,graphicx}
+\usepackage[natbibapa]{apacite}
+\usepackage[hidelinks,unicode,hypertexnames=false]{hyperref}
+\usepackage{hislayer}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.2pt}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\numberwithin{equation}{chapter}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Open question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\CC}{\mathbf C}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\GG}{\mathbf G}
+\newcommand{\PP}{\mathbf P}
+\renewcommand{\AA}{\mathbf A}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\et}{\mathrm{\acute et}}
+\newcommand{\cris}{\mathrm{cris}}
+\newcommand{\dR}{\mathrm{dR}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\op}{\mathrm{op}}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Spf}{Spf}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Ext}{Ext}
+\DeclareMathOperator{\Tor}{Tor}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\Lie}{Lie}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\Alb}{Alb}
+\DeclareMathOperator{\CH}{CH}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\coker}{coker}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\gr}{gr}
+\DeclareMathOperator{\Diff}{Diff}
+\DeclareMathOperator{\Tot}{Tot}
+\DeclareMathOperator*{\colim}{colim}
+\newcommand{\sourceplace}[2]{\par\smallskip\noindent\textit{Archive:} cote~#1, scans~#2. \href{https://github.com/KokunoYumeto/grothendieck-montpellier-archive}{Edition and transcriptions}.\par\smallskip}
+\newcommand{\resultstatus}[1]{\par\smallskip\noindent\textit{Status:} #1\par\smallskip}
+\newcommand{\proofidea}{\par\smallskip\noindent\textit{Why the argument works.}\enspace}
+\newcommand{\archiveurl}{\url{https://github.com/KokunoYumeto/grothendieck-montpellier-archive}}
+\hypersetup{pdftitle={The Climb to the Motives},pdfauthor={OpenAI GPT-6 Astra Pro},pdfsubject={Crystals, cycles, standard conjectures and motivic Galois groups}}
+\emergencystretch=2em
+\hfuzz=0pt
+\vfuzz=0pt
+\tracinglostchars=3
+\raggedbottom
+\allowdisplaybreaks[2]
+
+\pdfextension mapfile{+euler.map}
+\begin{document}
+\setcounter{chapter}{8}
+\chapter{Operations and their integral structures}
+\section{Finite-set powers, partition stabilizers and representation coefficients}
+\label{sec:operations-finite-sets}
+
+A power operation retains more information when it remembers how the
+symmetric group permutes its arguments. The pages following the quadratic
+discussion develop this idea in three settings: injections of finite sets,
+arbitrary maps of finite sets, and tensor powers of locally free modules.
+Their addition formulas have the same induction pattern. Their quotients,
+coefficient rings and effective realizations differ, and those differences
+explain several of the notebook's questions.
+
+We first construct the two finite-set operations. Kernel partitions then
+relate them, and finite supports organize the resulting functors. We next
+pass to tensor powers and determine when their symmetric-group coefficients
+are independent. Throughout, $G$ is a finite group and $[n]=\{1,\ldots,n\}$,
+with $[0]=\varnothing$. The manuscript's surviving scan~018 records the
+coefficient-group idea; the mathematical development resumes in scan~019.
+\sourceplace{133}{018--029}
+
+\subsection{What the second power remembers}
+
+Let $B(G)$ be the Burnside ring: the group completion of finite $G$-sets
+under disjoint union, with multiplication induced by Cartesian product.
+It is a free abelian group on the transitive sets $G/H$, one for each
+conjugacy class of subgroups. For a finite $G$-set $E$, write
+\[
+ b_n(E)=\{A\subset E:|A|=n\},\qquad
+ s_n(E)=\Sym^n(E).
+\]
+The second set consists of multisets, with repetition permitted. There are
+equivariant decompositions
+\begin{equation}
+ s_2(E)=b_2(E)\amalg E,\qquad
+ E^2=\operatorname{Inj}([2],E)\amalg E.
+ \label{eq:finite-second-decompositions}
+\end{equation}
+The two summands in each formula distinguish repeated entries from distinct
+entries. Passing from ordered distinct entries to a two-element subset
+forgets an ordering. That forgetful map is a double covering of sets; it
+need not be a disjoint union of two equivariant copies of its target.
+
+For example, let $G=C_2$ act regularly on its two-element set $E$, and put
+$x=[E]$. Then $x^2=2x$, whereas $[b_2(E)]=1$. The proposed equality
+\[
+ x^2=2[b_2(E)]+x
+\]
+would say $2x=2+x$. The homomorphism
+$m_G:B(G)\to\ZZ$, $[F]\mapsto|F^G|$, sends its two sides to $0$ and $2$.
+Thus the equality fails before any question of cancellation arises.
+Taking cardinalities loses this obstruction and gives the valid numerical
+identity $d^2=2\binom d2+d$.
+
+Linearization also distinguishes the two constructions. Over $\QQ$, the
+permutation representation of $E$ is $1\oplus\epsilon$, with $\epsilon$
+the sign character. Its exterior square is $\epsilon$, while the
+linearization of $b_2(E)$ is $1$. For a representation $V$, the correct
+degree-two formulas are
+\[
+ [V]^2=[\Sym^2V]+[\Lambda^2V],\qquad
+ \psi^2[V]=[V]^2-2[\Lambda^2V].
+\]
+The second term in the notebook's cardinality identity has become an Adams
+operation. This is the precise correction proved in G-01 of
+\citet{OpsBCueGct2026}; its current archive locator is scan~019, line~37.
+\hispassage{finite-set-second-identity}
+
+\subsection{The induction ring and complete total operations}
+
+For $n\geq0$, set
+\[
+ A_n(G)=B(G\times S_n),\qquad A(G)=\bigoplus_{n\geq0}A_n(G).
+\]
+If $U$ is a $(G\times S_i)$-set and $V$ is a
+$(G\times S_j)$-set, their product has the diagonal $G$-action and the
+$S_i\times S_j$-action. Define
+\begin{equation}
+ [U]*[V]=
+ \left[\operatorname{Ind}_{G\times S_i\times S_j}^{G\times S_{i+j}}
+ (U\times V)\right].
+ \label{eq:finite-induction-product}
+\end{equation}
+Transitivity of induction proves associativity. Interchanging the two
+blocks conjugates the relevant subgroup and proves commutativity. The
+one-point set in degree zero is the unit. This multiplication is different
+from the Cartesian product inside a single $B(G\times S_n)$.
+
+The degree completion is
+\[
+ \widehat A(G)=\prod_{n\geq0}A_n(G).
+\]
+Every element with degree-zero term $1$ is invertible: solve recursively
+for its inverse in degree $n$, using only degrees at most $n$. This is the
+completion required when a total operation is applied to a virtual set.
+
+Let $S_n$ act on maps by precomposition with inverse permutations. Define
+\[
+ I_n(E)=[\operatorname{Inj}([n],E)],\qquad
+ T_n(E)=[\operatorname{Map}([n],E)]
+\]
+in $A_n(G)$, and let $I(E)=\sum I_n(E)$ and $T(E)=\sum T_n(E)$.
+Both zero-th terms are $1$. Their first terms lie in degree one, even
+though $A_1(G)$ and $A_0(G)$ are each canonically isomorphic to $B(G)$.
+This grading resolves the degree label in scan~020.
+
+\begin{proposition}[Addition of the two total powers]
+For finite $G$-sets $E,F$,
+\[
+ I(E\amalg F)=I(E)*I(F),\qquad
+ T(E\amalg F)=T(E)*T(F).
+\]
+Consequently both total powers extend uniquely from finite sets to
+homomorphisms from the additive group $B(G)$ to the multiplicative group
+$1+\prod_{n>0}A_n(G)$.
+\end{proposition}
+
+\begin{proof}
+For an injection $u:[n]\to E\amalg F$, the subset $u^{-1}(E)$ determines
+which arguments belong to the first summand. On the stratum where this
+subset has size $i$, $S_n$ acts transitively on its possible positions,
+with stabilizer $S_i\times S_{n-i}$. Restriction to those two blocks gives
+\[
+ I_n(E\amalg F)=\sum_{i+j=n}I_i(E)*I_j(F).
+\]
+The same argument applies to arbitrary maps. The group-completion
+statement follows because the target total series are invertible. In
+particular $I(E-F)=I(E)*I(F)^{-1}$; no choice of a representative of the
+virtual difference remains.
+\end{proof}
+
+For $H\subset S_n$, passage to $H$-orbits gives an additive homomorphism
+$q_H:A_n(G)\to B(G)$. Thus $q_{S_n}I_n(E)=[b_n(E)]$ and
+$q_{S_n}T_n(E)=[s_n(E)]$. Additivity here refers to disjoint union; taking
+orbits is not asserted to preserve Cartesian products.
+
+These degree-$n$ operations are polynomial of finite-difference degree at
+most $n$. Indeed, expand a total power at
+$x+y_1+\cdots+y_r$ and take the alternating sum over all subsets of the
+$y_i$. A surviving term must involve every $y_i$ in positive degree, and
+therefore has degree at least $r$. For $r=n+1$ the degree-$n$ part vanishes.
+This is the sense in which polynomiality survives group completion.
+Scalar homogeneity would be a different assertion: already for $G=1$,
+$q_{S_2}I_2(d)=\binom d2$, which is not a homogeneous quadratic function
+of the integer $d$. The weighted homogeneity used below for symmetric
+polynomials has yet another, explicitly graded meaning.
+
+\subsection{Kernel partitions and the correct stabilizer}
+
+A function $f:[n]\to E$ factors uniquely as a quotient onto its set of
+fibres followed by an injection into $E$. Let
+$\alpha=(\alpha_1,\alpha_2,\ldots)$ record the numbers of fibres of each
+size, so that
+\[
+ \sum_{r\geq1}r\alpha_r=n,\qquad m=\sum_{r\geq1}\alpha_r.
+\]
+Choose a partition $\pi_\alpha$ of $[n]$ with this type. Its stabilizer is
+\[
+ W_\alpha=\prod_{r\geq1}(S_r\wr S_{\alpha_r}).
+\]
+Within each block, $S_r$ permutes elements without changing the block.
+The group $S_{\alpha_r}$ permutes blocks of the same size. Thus the action
+on the set of all $m$ blocks factors through
+\[
+ q_\alpha:W_\alpha\longrightarrow
+ L_\alpha:=\prod_rS_{\alpha_r}\ \subset S_m.
+\]
+For a $(G\times S_m)$-set $U$, define
+\[
+ \mathcal P_\alpha(U)=
+ \operatorname{Ind}_{G\times W_\alpha}^{G\times S_n}
+ q_\alpha^*\operatorname{Res}^{G\times S_m}_{G\times L_\alpha}U.
+\]
+The notation $q_\alpha^*$ means inflation, with the $G$-factor unchanged.
+Restriction is necessary because blocks of unequal sizes cannot be
+permuted by the stabilizer. The resulting formula is
+\begin{equation}
+ T_n(x)=\sum_{\sum r\alpha_r=n}\mathcal P_\alpha(I_m(x)).
+ \label{eq:finite-kernel-partition}
+\end{equation}
+
+For an effective set, an element on the right is a partition of the chosen
+type together with an injective labelling of its blocks by elements of
+$E$. This is exactly a function with that kernel partition, and the
+identification respects both group actions. It proves the formula without
+choosing an ordering of the fibres. For a virtual set, both sides are
+finite-difference polynomial functions in the multiplicities of its
+transitive orbits. Their equality on all nonnegative multiplicities
+extends to all integers by the binomial-polynomial expansion. This also
+handles $n=0$, with the empty partition and its one-point labelling.
+The reconstructed result is the partition-formula proposition of
+\citet[Part C, partition formula]{OpsBOperationsManuscript2026}.
+
+In degree two the formula reads
+\[
+ T_2(E)=I_2(E)+E_{\mathrm{triv}},
+\]
+where the second term has trivial $S_2$-action. In degree three it has
+three strata: $I_3(E)$, the type $(2,1)$ stratum induced from
+$S_2\times S_1$ with its two blocks injectively labelled, and the
+constant maps $E_{\mathrm{triv}}$. Forgetting group actions gives
+\[
+ d^2=d(d-1)+d,\qquad
+ d^3=d(d-1)(d-2)+3d(d-1)+d.
+\]
+In general, the orbit of $\pi_\alpha$ has cardinality
+\[
+ \frac{n!}{\prod_r\alpha_r!(r!)^{\alpha_r}},
+\]
+which explains the denominator in scan~023. The full formula retains the
+stabilizer and its block action; the numerical denominator alone cannot
+specify the equivariant operation.
+
+\subsection{Finite-support functors on injections}
+
+Write $\mathrm{FI}$ for the category of finite sets and injections.
+For a finite set $I$, put
+\[
+ h_I(E)=\operatorname{Inj}(I,E),\qquad H_I(E)=E^I.
+\]
+Yoneda identifies $\operatorname{Nat}(h_I,F)$ with $F(I)$ and embeds
+$\mathrm{FI}^{\op}$ fully faithfully in this functor category.
+Each $h_I$ is connected under coproduct decompositions: a natural map
+from $h_I$ into a coproduct chooses its summand at the identity of $I$,
+and that choice then holds at every injection $I\to E$.
+
+The kernel-partition decomposition has the functorial form
+\[
+ H_I\simeq\coprod_{\pi\text{ a partition of }I}h_{I/\pi}.
+\]
+Call a functor \emph{special} if it is a finite coproduct of the $h_I$.
+Such a functor is a coproduct summand of a finite coproduct of powers
+$H_I$: each $h_I$ is the injective component of $H_I$.
+One cannot in general replace that finite coproduct by a single power.
+For example $(h_{[1]}\amalg h_{[1]})([1])$ has two elements, whereas
+$H_I([1])$ has one for every $I$. This supplies the missing qualification
+to the single-power assertion of scan~025.
+
+Call a functor \emph{distinguished} if it is a finite coproduct of
+$h_{[n]}/H$ for subgroups $H\subset S_n$. Equivalently, choose finite
+$S_n$-sets $X_n$, only finitely many of which are nonempty, and set
+\begin{equation}
+ F_X(E)=\coprod_{n\geq0}
+ \operatorname{Inj}([n],E)\times_{S_n}X_n
+       =\coprod_{A\subset E}X[A].
+ \label{eq:finite-species-extension}
+\end{equation}
+Here $X[A]$ means the transported $X_{|A|}$ on the finite set $A$.
+The subset $A$ is the uniquely determined support of the corresponding
+element of $F_X(E)$. Its cardinality is bounded by the largest $n$ with
+$X_n\ne\varnothing$, which we call the degree of $F_X$.
+We assign degree zero to the empty functor.
+
+Finite support in $n$ is essential for this equivalence. Without it,
+the displayed expression remains finite for each fixed $E$, but describes
+a larger class. Taking every $X_n$ to be a one-point trivial $S_n$-set
+gives the all-subsets functor, of cardinality $2^{|E|}$. Every distinguished
+functor has polynomial cardinality in $|E|$, so this functor is not
+distinguished. The margin in scan~026 supplies the species expression;
+the converse classification requires this boundedness condition.
+
+\begin{proposition}[Closure by finite patterns]
+Special functors and distinguished functors are each closed under finite
+coproducts, finite products, finite limits and composition. They send
+injections of sets to injections of sets.
+\end{proposition}
+
+\begin{proof}
+For a product of two representables, classify pairs of injections by the
+equalities between their source positions. Positions within either
+source remain distinct. Each admissible equality pattern gives one
+representable on the union of the two images, and there are finitely many
+patterns. The terminal functor is $h_\varnothing$.
+
+For equalizers of maps from a representable into a special functor,
+Yoneda first fixes a target component. If two maps choose different
+components, their equalizer is empty. Within one component they are
+specified by two injections into the source. Composing with an injection
+into $E$ makes them equal precisely when those two injections were equal
+already. Thus an equalizer is a union of source components.
+
+For composition, an element of $h_I(F(E))$ is an $I$-indexed family of
+distinct elements of $F(E)$. When $F$ is special, specify their finitely
+many component choices and all equalities among their underlying source
+positions. The requirements that each source map be injective and that
+the selected elements be distinct remove some patterns; the remaining
+patterns again give representables. This includes empty sources and the
+empty functor.
+
+For distinguished functors the same finite patterns carry finite
+automorphism groups. Their orbits give quotients $h_J/K$. Equalizers
+can also be checked directly: every element of $h_I/H$ is the image of
+the identity coset at $I$, and the target functor preserves injections.
+Two natural maps therefore agree either on that entire component or
+nowhere on it. Products and equalizers give all finite limits.
+The injection-preserving assertion follows immediately from the
+support description in \eqref{eq:finite-species-extension}.
+\end{proof}
+
+The category in scan~027 further restricts morphisms to pointwise
+injective natural transformations. Its objects still admit coproduct,
+product and composition, but subtraction enters only after group
+completion. A natural transformation in the ambient functor category
+need not be pointwise injective; for example a projection can forget
+part of a support.
+
+\subsection{Support multiplication, composition and eventual equivalence}
+
+Let $D$ be the group completion of isomorphism classes of distinguished
+functors under coproduct. As an abelian group,
+\[
+ D\simeq\bigoplus_{n\geq0}B(S_n),
+\]
+because the full-support structures recover each $X_n$. The ring
+multiplication induced by pointwise products is described on finite
+sets $A$ by
+\begin{equation}
+ (X\star Y)[A]=
+ \coprod_{B\cup C=A}X[B]\times Y[C],
+ \qquad B,C\subset A.
+ \label{eq:finite-support-product}
+\end{equation}
+The supports may overlap. Consequently this ring is filtered by degree,
+and its multiplication is not the graded induction product of
+\eqref{eq:finite-induction-product}. For example
+\[
+ h_{[1]}^2=h_{[2]}+h_{[1]}
+\]
+in $D$, by separating distinct and repeated pairs.
+
+Composition has a similarly explicit support formula:
+\begin{equation}
+ (X\circ_{\mathrm{supp}}Y)[A]=
+ \coprod_{\substack{T\subset F_Y(A)\\
+             \bigcup_{y\in T}\operatorname{supp}(y)=A}}X[T].
+ \label{eq:finite-support-composition}
+\end{equation}
+An outer structure chooses a finite subset $T$ of inner structures; the
+union of their supports is the support of the composite. If the two
+degrees are $d,e$, this union has size at most $de$. Constant inner
+structures have empty support and are already included in the formula.
+
+Composition extends to virtual classes in $D$. It is additive in the
+outer variable. For an effective outer functor of degree $d$, it is a
+finite-difference polynomial of degree at most $d$ in the inner variable:
+an outer element uses at most $d$ elements of the inner set, so a
+$(d+1)$-fold cross-effect vanishes. On finitely many generators of the
+free commutative monoid of distinguished components, the ordinary
+multivariable Newton formula extends such a function uniquely from
+nonnegative to arbitrary integral multiplicities. The coefficients
+are its finite differences and the functions $\binom nj$ are integral
+for every integer $n$. This defines the required extension without
+division in $D$. Associativity follows from the effective functor identity
+by the same polynomial extension in its finitely many variables.
+The identity for composition is $h_{[1]}$; the unit for pointwise product
+is the constant one-point functor.
+
+A natural transformation is an \emph{eventual equivalence} if it is
+bijective on every sufficiently large finite set. Such maps satisfy
+two-out-of-three and are preserved by pullback, because both assertions
+hold pointwise after taking the maximum of finitely many thresholds.
+On arbitrary FI-functors this is weaker than being an isomorphism. The
+functor empty on $\varnothing$ and singleton elsewhere maps eventually
+bijectively to the constant singleton functor, but differs at
+$\varnothing$.
+
+\begin{proposition}[Distinguished functors are determined by their tails]
+An isomorphism between the restrictions of two distinguished functors to
+all sufficiently large finite sets extends uniquely to an isomorphism
+of their finite-support species. In particular eventual equivalence,
+including a finite zigzag of such equivalences, identifies no additional
+isomorphism classes of distinguished functors.
+\end{proposition}
+
+\begin{proof}
+Let the source and target degrees be bounded by $d$ and $e$. Place a
+source structure with support $A$ in an ambient set $E$ whose complement
+has more than $e$ elements. Every permutation fixing $A$ pointwise fixes
+that structure. Its image therefore has a support invariant under all
+permutations of $E\setminus A$. Such a support either contains that whole
+complement or misses it; the degree bound excludes the first possibility.
+Hence its support is contained in $A$.
+
+If it omitted a point of $A$, interchange that point with a fresh point
+outside $A$. The image would be fixed, while the source support would
+change, contradicting injectivity. Thus support is preserved exactly.
+Apply the same argument to the inverse map. The full-support structures
+on $A$ are consequently in bijection. Embedding two ambient choices in
+a common larger set and using naturality shows that this bijection is
+independent of the choice; it is equivariant under every permutation of
+$A$. It therefore gives the required species isomorphism, and also its
+uniqueness. A finite zigzag restricts to a genuine natural isomorphism
+on a common tail, so the same proof applies.
+\end{proof}
+
+The support ring, virtual composition and tail statement are the
+distinguished-functor theorem of
+\citet[Part C, distinguished functors]{OpsBOperationsManuscript2026}.
+They explain why eventual equivalence cannot repair a false identity
+among these particular polynomial functors.
+
+\subsection{Two pre-$\lambda$ structures and their failures}
+
+The subset series $a_t(E)=\sum[b_n(E)]t^n$ satisfies
+$a_t(E\amalg F)=a_t(E)a_t(F)$ and hence defines a pre-$\lambda$
+structure on $B(G)$. The multiset series
+$\sigma_t(E)=\sum[s_n(E)]t^n$ is also multiplicative under disjoint
+union. Its reciprocal defines another pre-$\lambda$ structure,
+\[
+ \ell_t(E)=\sigma_{-t}(E)^{-1}.
+\]
+These two structures already differ in degree two for the regular
+$C_2$-set: $a^2(x)=1$, while
+\[
+ \ell^2(x)=x^2-s_2(x)=2x-(1+x)=x-1.
+\]
+
+There is a useful integral formula for the second structure in every
+degree. For a partition $\mu=(\mu_1,\ldots,\mu_l)$ of $n$, let
+$P_\mu(E)$ be the set of ordered, pairwise disjoint nonempty subsets
+of sizes $\mu_1,\ldots,\mu_l$. If $\alpha_r$ is the number of parts
+equal to $r$, then
+\begin{equation}
+ \ell^n(E)=(-1)^n\sum_{\mu\vdash n}(-1)^l
+       \frac{l!}{\prod_r\alpha_r!}[P_\mu(E)].
+ \label{eq:finite-bouc-rokaeus}
+\end{equation}
+This is the main formula of \citet[Theorem 1.1]{OpsBBoucRokaeus2009}.
+Here is a proof that also explains its signs. For every subgroup $H$,
+an $H$-fixed multiset has constant multiplicity on each $H$-orbit $O$,
+so
+\[
+ m_H(\sigma_t(E))=\prod_{O\in H\backslash E}(1-t^{|O|})^{-1},
+ \qquad
+ m_H(\ell_t(E))=\prod_{O\in H\backslash E}(1-(-t)^{|O|}).
+\]
+An $H$-fixed ordered collection of disjoint subsets partitions a selected
+collection of $H$-orbits into nonempty ordered blocks. For $k$ selected
+orbits, the alternating number of such ordered partitions is
+\[
+ \sum_{l=0}^k(-1)^l l!\left\{\begin{matrix}k\\l\end{matrix}\right\}
+ =(-1)^k.
+\]
+This identity is the evaluation at $-1$ of the expansion of $z^k$ in
+falling factorials. Grouping block-size compositions by their partition
+$\mu$ gives the factor $l!/\prod\alpha_r!$ and proves equality of all
+marks in \eqref{eq:finite-bouc-rokaeus}. Marks detect Burnside classes:
+the matrix $m_H(G/K)$, ordered by subgroup size, is triangular up to
+conjugacy with nonzero diagonal entries $|N_G(H):H|$.
+In particular $\ell^n(E)=0$ for $n>|E|$.
+
+Neither pre-$\lambda$ structure is special in general. The universal
+degree-two product polynomial for a special structure is
+\begin{equation}
+ \lambda^2(uv)=u^2\lambda^2(v)+v^2\lambda^2(u)
+              -2\lambda^2(u)\lambda^2(v).
+ \label{eq:finite-special-degree-two}
+\end{equation}
+For the subset structure on the regular $C_2$-set, additivity gives
+$a^2(x^2)=a^2(2x)=2+2x$, whereas the right side is $4x-2$.
+Their whole-group marks are $2$ and $-2$.
+
+For the reciprocal-multiset structure, take $G=C_2\times C_2$ and let
+$X$ be the union of the three two-point transitive $G$-sets. There are
+no fixed points, and an invariant multiset of size two is precisely one
+whole two-point orbit. Thus
+\[
+ m_G(X)=0,\qquad m_G(\Sym^2X)=3,\qquad m_G(\ell^2X)=-3.
+\]
+The product $X^2$ has six two-point orbits and six regular four-point
+orbits: the same-orbit products give the former, and products of
+distinct two-point orbit types give the latter. Consequently
+$m_G(\ell^2(X^2))=-6$, while the mark of the right side of
+\eqref{eq:finite-special-degree-two} is $-18$. The defect is $12$.
+The three-orbit set $X$ is $b_2(E)$ for a regular four-point $G$-set $E$.
+Evaluation on this $E$ transports the example to the distinguished-functor
+ring. Tail equivalence leaves its defect intact. These are the two
+failures proved in the lambda-failure proposition of
+\citet[Part C]{OpsBOperationsManuscript2026}.
+
+\subsection{Tensor powers and universal symmetric coefficients}
+
+Let $X$ be a commutatively locally ringed topos, and let $K_0(X)$ denote
+the Grothendieck group of finite locally free modules, with relations
+from short exact sequences. For the general statement below, assume
+that the terminal object of $X$ is quasi-compact and that ranks are
+bounded. Write $K_n(X)$ for the corresponding exact Grothendieck group
+of locally free modules with an $S_n$-action. The ring structure on
+$\bigoplus_nK_n(X)$ uses tensor product followed by induction along
+$S_i\times S_j\subset S_{i+j}$. Put
+\[
+ \mathcal T_n(E)=[E^{\otimes n}],\qquad
+ \rho_n=[\OO_X\text{ with trivial }S_n\text{-action}].
+\]
+The symmetric group permutes tensor factors without signs, since the
+modules here are ungraded.
+
+For a short exact sequence $0\to E'\to E\to E''\to0$, filter
+$E^{\otimes n}$ by the number of factors drawn from $E'$. The associated
+graded object is
+\[
+ \bigoplus_{i+j=n}
+ \operatorname{Ind}_{S_i\times S_j}^{S_n}
+ ((E')^{\otimes i}\otimes(E'')^{\otimes j}).
+\]
+The filtration is locally a split filtration of free modules, so its
+successive quotients remain locally free. It proves the total addition
+formula and extends $\mathcal T$ to virtual classes by complete-series
+inversion, just as for injection powers.
+
+Suppose first that $E=L_1\oplus\cdots\oplus L_r$, and put $x_i=[L_i]$.
+A tensor word chooses a line in every position. Group these words by the
+multiplicities of their distinct line labels. For a partition
+$\lambda=(\lambda_1,\ldots,\lambda_m)$ of $n$, its stabilizer is the
+Young subgroup $S_{\lambda_1}\times\cdots\times S_{\lambda_m}$.
+It acts trivially on the corresponding line tensor product. Therefore
+\begin{equation}
+ \mathcal T_n(E)=
+ \sum_{\lambda\vdash n}m_\lambda(x_1,\ldots,x_r)
+                 \rho_{\lambda_1}*\cdots*\rho_{\lambda_m},
+ \label{eq:tensor-monomial-expansion}
+\end{equation}
+where $m_\lambda$ is the monomial symmetric function: each distinct
+assignment of the exponents $\lambda_i$ to different variables is
+counted once. This Young subgroup has no wreath-product factor.
+It fixes a specified tensor word, whereas the wreath product in
+\eqref{eq:finite-kernel-partition} fixes an unlabelled partition.
+
+Every integral symmetric polynomial is an integral polynomial in the
+elementary symmetric polynomials. Write
+\[
+ m_\lambda=M_\lambda(e_1,e_2,\ldots).
+\]
+Assigning weight $i$ to $e_i$ makes $M_\lambda$ homogeneous of weight
+$n$. The symmetric-polynomial algorithm successively subtracts the
+elementary monomial with the same leading exponent partition; its
+leading coefficient is one, so no denominator is introduced.
+
+\begin{proposition}[Tensor expansion with a specified splitting hypothesis]
+Under the quasi-compact locally ringed topos hypotheses above, every
+$\xi\in K_0(X)$ satisfies
+\begin{equation}
+ \mathcal T_n(\xi)=
+ \sum_{\lambda\vdash n}
+ M_\lambda(\lambda^1\xi,\lambda^2\xi,\ldots)
+ \rho_{\lambda_1}*\cdots*\rho_{\lambda_m}.
+ \label{eq:tensor-universal-expansion}
+\end{equation}
+In degree two the formula is valid without the quasi-compactness
+hypothesis and becomes
+\begin{equation}
+ \mathcal T_2(\xi)=\lambda^2(\xi)\rho_1^2+\psi^2(\xi)\rho_2,
+ \qquad \psi^2(\xi)=\xi^2-2\lambda^2(\xi).
+ \label{eq:tensor-degree-two}
+\end{equation}
+Products between a coefficient in $K_0(X)$ and $\rho_\lambda$ mean
+external tensor product; the square on $\rho_1$ is induction product.
+\end{proposition}
+
+\begin{proof}
+The projective-bundle theorem gives an injective pullback on the
+Grothendieck group of locally free modules, with free module basis
+$1,\xi,\ldots,\xi^r$ for a rank-$r+1$ bundle. Successive projective
+bundles give a full flag bundle. The theorem applies to a locally
+ringed topos with quasi-compact terminal object
+\citep[Expos\'e VI, Theorem 1.1, Remark 1.14 and Proposition 3.1]
+{OpsBSGA6}. Apply it also to the topos of $S_n$-objects over $X$.
+Its terminal object's subobjects are the same invariant subobjects of
+the terminal object of $X$, so it remains quasi-compact. The flag
+bundle of $E$, with trivial action on the base, is consequently an
+injective test for equality in $K_n(X)$.
+
+After this pullback, $E$ has a filtration with line quotients. The
+tensor filtration just constructed replaces it, in the exact
+Grothendieck group, by the sum of those lines. Exterior powers have
+the corresponding filtration and give $e_i=\lambda^i(E)$.
+Formula \eqref{eq:tensor-monomial-expansion} therefore proves
+\eqref{eq:tensor-universal-expansion} for effective classes. For a
+virtual difference, take flags for both bundles. The universal
+symmetric-function addition identities make the right-hand total
+series multiplicative under addition; its inverse is its value on
+the negative virtual alphabet. It therefore agrees with the unique
+group-completion extension of $\mathcal T$.
+
+For degree two there is a direct proof. Over every base ring the
+sequence
+\[
+ 0\longrightarrow\Lambda^2E\otimes\epsilon
+ \longrightarrow E\otimes E
+ \longrightarrow\Sym^2E\otimes1\longrightarrow0
+\]
+is exact and locally free. The first map sends $v\wedge w$ to
+$v\otimes w-w\otimes v$; $S_2$ acts on its image by the sign character
+$\epsilon$. The augmentation sequence of its regular representation
+gives $[\epsilon]=\rho_1^2-\rho_2$. Forgetting the $S_2$-action in the
+same tensor sequence gives
+$[\Sym^2E]=[E]^2-[\Lambda^2E]$. Substitution proves
+\eqref{eq:tensor-degree-two} integrally, and the total addition formula
+extends it to virtual classes.
+\end{proof}
+
+For example, the degree-three expansion is
+\[
+ \mathcal T_3(\xi)=
+ \lambda^3(\xi)\rho_1^3+
+ (\xi\lambda^2(\xi)-3\lambda^3(\xi))\rho_2\rho_1+
+ (\xi^3-3\xi\lambda^2(\xi)+3\lambda^3(\xi))\rho_3.
+\]
+The three coefficient polynomials are $m_{111}$, $m_{21}$ and $m_3$.
+In all degrees, the coefficient of $\rho_1^n$ in the universal formula
+is $\lambda^n(\xi)$, and that of $\rho_n$ is the power sum
+$p_n=\psi^n$. After specialization to a coefficient ring where the
+$\rho$-monomials satisfy relations, this is a universal presentation
+of the expression, not a claim that its coefficients can be recovered
+uniquely from its value.
+
+\subsection{Effective coefficients and the degree-two obstruction}
+
+Scan~028 asks whether the virtual expansion for an effective object can
+be realized by an actual direct-sum decomposition. The basis matters.
+Over a field of characteristic zero, the simple $S_n$-representations
+give the usual isotypic decomposition, with Schur multiplicity objects.
+The basis in \eqref{eq:tensor-universal-expansion} instead consists of
+Young permutation modules. Its coefficient polynomials need not be
+classes of effective objects.
+\hispassage{finite-set-effective-question}
+
+This already fails in degree two for natural algebraic constructions.
+Take the standard representation $V$ of $SL_2$ over $\QQ$.
+Its exterior square is $1$, so an effective realization with the two
+coefficients of \eqref{eq:tensor-degree-two} would require an algebraic
+representation $W$ with
+\[
+ [W]=\psi^2(V)=[V\otimes V]-2.
+\]
+On the diagonal torus, this class has character $z^2+z^{-2}$. Thus $W$
+would have only two one-dimensional weight spaces, of weights $2$ and
+$-2$. In the Lie algebra $\mathfrak{sl}_2$, the raising and lowering
+operators change weights by $2$. Both would be zero because the
+weight-zero space is absent. Their commutator would then vanish,
+contradicting $[e,f]=h$ and the nonzero action of $h$ on the two weight
+spaces. Such a $W$ does not exist.
+
+This proves failure of a universal effective decomposition in the
+specified Young-permutation coefficient basis. It leaves intact the
+Grothendieck-group identity, decompositions after extra choices, and
+the characteristic-zero isotypic decomposition in the simple-representation
+basis. Over $\ZZ$, even the familiar attempt to split a mixed tensor
+plane into its symmetric and antisymmetric lines has an additional
+integral obstruction: the vectors $u\otimes v+v\otimes u$ and
+$u\otimes v-v\otimes u$ span a sublattice of index two. This latter
+calculation obstructs that particular natural splitting; it does not
+classify every possible decomposition of the underlying lattice.
+
+\subsection{Which representation Grothendieck group?}
+
+Let $k$ now be a nonzero commutative ring. Define $R_k(S_n)$ using
+$k[S_n]$-modules that are finite projective as $k$-modules, with
+relations from every short exact sequence among such modules.
+The sequence splits as a sequence of $k$-modules, but it need not
+split $S_n$-equivariantly. Put
+\[
+ R_k(S_*)=\bigoplus_{n\geq0}R_k(S_n)
+\]
+with induction product. A split Green ring would impose only direct-sum
+relations and would generally give different answers in modular
+characteristic.
+
+Let
+\[
+ \Lambda=\ZZ[h_1,h_2,\ldots],\qquad \deg h_n=n,
+\]
+be the integral ring of symmetric functions, written in its complete
+symmetric-function generators. The coefficient question of scan~029
+is about the graded homomorphism
+\begin{equation}
+ \vartheta_k:\Lambda\longrightarrow R_k(S_*),\qquad h_n\longmapsto\rho_n.
+ \label{eq:representation-coefficient-map}
+\end{equation}
+In degree zero this is the unit map $\ZZ\to K_0(k)$. Hence the condition
+$K_0(k)=\ZZ$ is necessary for an isomorphism, with the unit as generator.
+It does not settle the higher degrees.
+\hispassage{finite-set-coefficient-question}
+
+The classical integral answer is
+\begin{equation}
+ R_{\ZZ}(S_*)\simeq\Lambda.
+ \label{eq:representation-integral-ring}
+\end{equation}
+It is the result used in the operations formalism of
+\citet[Proposition 1.1 and Theorem 1.2]{OpsBBurroughs1974}.
+We give the mechanism, since it is also needed to understand what
+changes over a general coefficient ring.
+
+For a partition $\lambda$ of $n$, the integral Specht module $S^\lambda$
+is finite free. The cellular basis of $\ZZ[S_n]$ organizes its
+multiplication by dominance of partitions. On a field, each cell
+module has a bilinear form; a nonzero form gives an absolutely simple
+head. The first cell ideal acting nontrivially on a simple module
+identifies that simple with such a head. The multiplication rule
+shows that the resulting decomposition matrix has a unitriangular
+submatrix. Thus Specht classes generate $G_0(F[S_n])$ over every
+field $F$, including modular fields. In characteristic zero all
+partitions give the complete set of simple modules.
+
+The Young permutation module
+\[
+ M^\lambda=
+ \operatorname{Ind}_{S_{\lambda_1}\times\cdots\times S_{\lambda_m}}^{S_n}1
+\]
+has an integral Specht filtration. The multiplicities count
+semistandard tableaux, vanish outside the dominance condition, and
+are one on the diagonal. Hence the transition between its classes
+and the Specht basis in characteristic zero is an integral
+unitriangular matrix. These are precisely the cellular and
+semistandard-filtration arguments in
+\citet[Theorems 2.13--2.14 and 3.18; Theorem 4.10 and Corollary 4.11]
+{OpsBMathasNotes}.
+
+To see why integral lattices introduce no additional classes, every
+finite $\ZZ[S_n]$-module has a finite free $\ZZ[S_n]$-module mapping
+onto it, with kernel free of finite rank as an abelian group.
+Resolution and the short exact sequence relations identify
+$R_{\ZZ}(S_n)$ with $G_0(\ZZ[S_n])$. Localization at $\QQ$ has kernel
+generated by classes supported at primes $p$. Their finite filtrations
+reduce to $G_0(\FF_p[S_n])$. Specht generation reduces these further
+to the reductions of integral Specht modules, whose classes are zero
+in $G_0(\ZZ[S_n])$ by
+\[
+ 0\longrightarrow S^\lambda_{\ZZ}
+ \xrightarrow{p}S^\lambda_{\ZZ}
+ \longrightarrow S^\lambda_{\FF_p}\longrightarrow0.
+\]
+Every rational representation has a stable integral lattice, so
+localization is also surjective. The Young classes form a basis, and
+they are exactly the monomials $\rho_{\lambda_1}\cdots\rho_{\lambda_m}$.
+This proves \eqref{eq:representation-integral-ring} with its induction
+product.
+
+The argument uses the special integral representation theory of the
+symmetric group. It does not assert that passage from a Dedekind
+domain to its fraction field preserves every representation
+Grothendieck group: for the trivial group, a domain with nontrivial
+Picard group already contradicts such a blanket statement. This
+qualification is necessary when using the broad Dedekind-domain
+sentence in the introductory proof of Burroughs's Proposition 1.1.
+
+\subsection{Rational coefficients and the tame range}
+
+\begin{theorem}[Rational and tame coefficient rings]
+If $k$ is a $\QQ$-algebra, then naturally as induction rings
+\begin{equation}
+ R_k(S_*)\simeq K_0(k)\otimes_{\ZZ}\Lambda.
+ \label{eq:representation-rational-ring}
+\end{equation}
+More generally, if $d!$ is invertible in $k$, the same identification
+holds through degree $d$, with every product whose total degree is
+at most $d$. In these ranges $\vartheta_k$ is an isomorphism exactly
+when the unit map $\ZZ\to K_0(k)$ is an isomorphism.
+\end{theorem}
+
+\begin{proof}
+Over $\QQ$, the Specht representations split the group algebra as
+\[
+ \QQ[S_n]\simeq\prod_{\lambda\vdash n}
+          \operatorname{End}_{\QQ}(S^\lambda_{\QQ}).
+\]
+After arbitrary base change to $k$, Morita equivalence identifies
+finite $k$-projective representations with families of finite
+projective $k$-modules indexed by partitions. This gives a copy of
+$K_0(k)$ for each partition. Induction is determined by the integral
+character-theoretic multiplicities, which gives the tensor product
+ring in \eqref{eq:representation-rational-ring}. No reducedness or
+noetherian hypothesis on $k$ enters.
+
+For the tame assertion put $A=\ZZ[1/d!]$. For $n\leq d$ the action
+map
+\[
+ A[S_n]\longrightarrow
+ \prod_{\lambda\vdash n}\operatorname{End}_A(S^\lambda_A)
+\]
+is a map between finite free modules of the same rank. Every residue
+field has characteristic zero or characteristic prime to $n!$.
+Maschke's theorem and the cellular simple-module argument make the
+map an isomorphism on each fibre; its kernel and cokernel therefore
+vanish. For induction between degrees of total at most $d$, the
+multiplicity modules are projective over $A$. Since $A$ is a
+localization of a principal ideal domain, they are free, with the
+ranks computed over $\QQ$. Base change gives exactly the claimed
+products over $k$.
+\end{proof}
+
+These are the rational-algebra and tame-degree theorems of
+\citet[Part C]{OpsBOperationsManuscript2026}. A local ring of residue
+characteristic $p$ consequently has the expected polynomial
+coefficient description in all degrees less than $p$, since its
+finite projective modules are free. The first modular degree is a
+real boundary, as the next calculation shows.
+
+\subsection{Characteristic detects independence}
+
+\begin{theorem}[The injectivity boundary]
+For a nonzero commutative ring $k$, the map $\vartheta_k$ is injective
+if and only if $k$ has characteristic zero.
+\end{theorem}
+
+\begin{proof}
+Suppose first that the characteristic is $N>0$. Let $V=k^N$ be the
+permutation representation of $S_N$ and let $W$ be the kernel of its
+augmentation $V\to k$. It is free with basis $e_i-e_N$, $i<N$.
+The invariant vector $w=e_1+\cdots+e_N$ belongs to $W$, because $N=0$
+in $k$. Its coordinates in that basis are all one, so $kw$ is a
+trivial rank-one submodule with free quotient. Hence the internal
+exterior series gives $\lambda_{-1}(W)=0$ in $R_k(S_N)$.
+
+Since $\lambda_t(V)=(1+t)\lambda_t(W)$, this equality becomes
+\[
+ \sum_{j=0}^{N-1}(-1)^j(N-j)[\Lambda^jV]=0.
+\]
+The module $\Lambda^jV$ is the signed subset representation,
+induced from the sign character of $S_j$ and the trivial character
+of $S_{N-j}$. In the integral symmetric-function notation this is
+$e_jh_{N-j}$. The usual relation
+$\sum e_j(-t)^j\sum h_it^i=1$ also follows from the augmented
+simplex complex, so it remains valid after every base change.
+Newton's identity now identifies the displayed relation as
+\begin{equation}
+ \vartheta_k(p_N)=0,\qquad
+ p_N=\sum_{j=0}^{N-1}(-1)^j(N-j)e_jh_{N-j}.
+ \label{eq:representation-positive-characteristic}
+\end{equation}
+The polynomial $p_N$ is nonzero over $\ZZ$, for its coefficient of
+the generator $h_N$ is $N$. This proof works for composite as well
+as prime characteristic.
+
+If $k$ has characteristic zero, $B=k\otimes_{\ZZ}\QQ$ is a nonzero
+ring. Choose a residue field $F$ of $B$. The composite
+\[
+ \Lambda\xrightarrow{\vartheta_k}R_k(S_*)
+ \longrightarrow R_F(S_*)\simeq\Lambda
+\]
+is the identity. Thus $\vartheta_k$ has a retraction and is injective.
+\end{proof}
+
+For $k=\FF_2$ the first relation is
+\[
+ \rho_1^2=2\rho_2.
+\]
+Indeed the regular two-dimensional $C_2$-module has a length-two
+filtration with trivial one-dimensional quotients. It is not a
+direct sum of two trivial modules; the equality uses the exact
+Grothendieck group specified above. The theorem is the
+positive-characteristic and all-rings-injectivity result of
+\citet[Part C]{OpsBOperationsManuscript2026}.
+
+\subsection{Local characteristic-zero rings need not give generation}
+
+Independence has now been completely determined, but generation has
+additional obstructions. The elementary example
+\[
+ k=\bigl(\ZZ_{(2)}[u]/(u^2-1)\bigr)
+\]
+is a local ring: it is finite integral over $\ZZ_{(2)}$ and its
+closed fibre is $\FF_2[u]/((u-1)^2)$, with one maximal ideal.
+It is free of rank two over $\ZZ_{(2)}$, hence torsion-free and of
+characteristic zero, and $K_0(k)=\ZZ$ because finite projective
+modules over a local ring are free.
+
+Let $L$ be the free rank-one module on which the generator of $C_2$
+acts as multiplication by $u$. In degree two the proposed polynomial
+generators give only the trivial module $\rho_2$ and the regular
+module $\rho_1^2$. The determinant of the involution is multiplicative
+in exact sequences, so it defines a homomorphism from the additive
+representation Grothendieck group to the group of involutive units.
+Its values on those two generators are $1$ and $-1$; its value on
+$L$ is $u$. Since $u\ne\pm1$ in the free rank-two algebra,
+$[L]$ is outside their span.
+
+This is the local characteristic-zero counterexample of
+\citet[Part C]{OpsBOperationsManuscript2026}. It answers the notebook's
+local-ring suggestion negatively even with no additive torsion in
+the coefficient ring. The following two examples explain two
+different reasons why generation can fail.
+
+\subsubsection*{A class invisible after rationalization}
+
+Fix a prime $p$ and put
+\[
+ k=\ZZ_{(p)}[\varepsilon]/(p\varepsilon,\varepsilon^p),
+ \qquad u=1+\varepsilon.
+\]
+The ring is local of characteristic zero, $K_0(k)=\ZZ$, and
+$k\otimes\QQ=\QQ$. The binomial theorem gives $u^p=1$.
+Let $C_p\subset S_p$ be generated by a $p$-cycle and define
+\[
+ M=\operatorname{Ind}_{C_p}^{S_p}k_u,\qquad
+ M_0=\operatorname{Ind}_{C_p}^{S_p}k_1.
+\]
+These modules are free over $k$. At that $p$-cycle the induced
+character is obtained from the $p-1$ automorphisms of its cyclic
+subgroup, so
+\begin{align*}
+ \Tr(g\mid M)
+ &=\sum_{a=1}^{p-1}(1+\varepsilon)^a\\
+ &=p-1+\sum_{j=1}^{p-1}\binom{p}{j+1}\varepsilon^j
+   =p-1+\varepsilon^{p-1}.
+\end{align*}
+All middle terms vanish because they are multiples of
+$p\varepsilon$. The final term is nonzero in the displayed quotient.
+The trace on $M_0$ is $p-1$. Trace is additive in the exact category,
+so $[M]-[M_0]\ne0$. It vanishes after tensoring with $\QQ$.
+
+Every Young permutation module has integral-valued trace. The
+nonintegral nilpotent term above therefore also shows that $[M]$
+is outside the image of $\vartheta_k$. Even inverting arbitrary
+nonzero integers does not expose a defect in the degree-zero group:
+each resulting ring is either $k$ or $\QQ$, and has $K_0=\ZZ$.
+The obstruction is an equivariant class killed by rationalization,
+as in the torsion-generic-kernel theorem of
+\citet[Part C]{OpsBOperationsManuscript2026}.
+
+\subsubsection*{A normal local domain with a nontrivial rational eigenline}
+
+Consider
+\begin{equation}
+ R=\left(\ZZ_{(2)}[a,b,c]/(bc-a(2-a))\right)_{(2,a,b,c)},
+ \quad B=R[1/2],\quad I=(a,b).
+ \label{eq:representation-normal-domain}
+\end{equation}
+The defining polynomial is primitive and irreducible as a linear
+polynomial in $c$ over $\ZZ_{(2)}[a,b]$, so $R$ is a domain.
+It is a local hypersurface of dimension three, hence satisfies
+Serre's condition $S_2$. On inverting $2$, the partial derivatives
+in $a,b,c$ can vanish simultaneously only at $a=1,b=c=0$, which
+does not satisfy the equation. Thus $B$ is a localization of a smooth
+$\QQ$-algebra and is regular.
+The ideal $(2)$ is prime, since the closed-fibre equation
+$bc+a^2$ is irreducible over $\FF_2$. It is the only height-one
+prime containing $2$, and its localization has maximal ideal
+generated by $2$, so is a discrete valuation ring. This proves
+$R_1$; Serre's criterion makes $R$ normal
+\citep[Tag 031S]{OpsBStacks}.
+
+The ideal $I$ is a height-one prime, since its quotient is the
+localization of $\ZZ_{(2)}[c]$. It is not principal: the images of
+$a,b$ are independent in $I/\mathfrak m I$, already independent
+in the cotangent space $\mathfrak m/\mathfrak m^2$, because the
+defining relation is quadratic. Nakayama's lemma forces two
+generators.
+
+Moreover $IB$ remains nonprincipal. If $IB=xB$, multiply $x$ by a
+power of $2$ so that its valuation at $(2)$ is zero. At that prime,
+$I_{(2)}=R_{(2)}$, since $a$ and $b$ are units. At every other
+height-one prime, $2$ is invertible and the equality $IB=xB$
+already gives $I_{\mathfrak q}=xR_{\mathfrak q}$. A height-one prime
+in a noetherian normal domain is the intersection of these
+localizations inside the fraction field. The same holds for a
+principal fractional ideal, by the normal-domain intersection
+criterion \citep[Tag 031T]{OpsBStacks}. Hence $I=xR$, contradicting
+its two-generator computation.
+
+Now the matrix
+\[
+ T=\begin{pmatrix}a-1&b\\c&1-a\end{pmatrix}
+\]
+satisfies $T^2=1$, because $bc=a(2-a)$. It defines a $C_2$-action
+on the free module $R^2$. Over $B$, the idempotent
+$e=(T+1)/2$ projects to its positive eigenline. Projection to the
+first coordinate maps $eB^2$ onto the ideal $(a/2,b/2)=IB$.
+It is injective: a positive eigenvector $(0,y)$ satisfies $by=0$,
+and $B$ is a domain. Thus $IB$ is an invertible, nontrivial
+$B$-module.
+
+Taking the positive eigensummand over $B$, then its determinant,
+defines an invariant of $R_R(S_2)$ with values in $\Pic(B)$.
+The trivial representation has positive summand $B$; the regular
+representation has positive summand generated by $(1,1)$, also
+$B$. Both polynomial generators have trivial determinant. The
+representation $T$ has determinant line $IB$ and therefore lies
+outside their span. Although $R$ is normal, local, and of
+characteristic zero with $K_0(R)=\ZZ$, $\vartheta_R$ is not
+surjective. This is the normal-domain counterexample of
+\citet[Part C]{OpsBOperationsManuscript2026}.
+
+\subsection{Regularity supplies the missing generation}
+
+The preceding counterexamples have singular coefficient rings at the
+relevant modular primes. A positive theorem only needs regularity where
+the group order ceases to be invertible. We first explain the integral
+generation argument that makes this localization possible.
+
+\begin{lemma}[Specht generation over a noetherian base]
+For a noetherian commutative ring $k$, the group $G_0(k[S_n])$ is
+generated by classes
+\[
+ [T\otimes_{\ZZ}S^\lambda_{\ZZ}],
+\]
+where $T$ ranges over finite $k$-modules and $\lambda$ over partitions
+of $n$. If a class is supported in a specified closed subset of
+$\Spec k$, the generating modules $T$ may also be taken with that
+support condition.
+\end{lemma}
+
+\begin{proof}
+Use noetherian induction on central support. A nonzero finite
+$k[S_n]$-module contains a nonzero element whose $k$-annihilator is
+a prime $\mathfrak p$. The submodule generated by its $S_n$-orbit
+is killed by the same prime. Repeating in the quotient terminates
+by the ascending chain condition on submodules. It is therefore
+enough to treat modules over the domain $D=k/\mathfrak p$.
+
+Over its fraction field, modular Specht generation expresses the
+class as an integral combination of Specht classes. Such an equality
+uses only finitely many finite-dimensional modules, maps and exact
+sequences. Choose finite $D$-lattices stable under the finite group
+and invert one nonzero element $f\in D$ so that all those relations
+are defined and exact over $D_f$. Localization for $G_0$ says that
+the remaining difference is represented by modules supported in
+$V(f)$. This is a proper closed subset of the current support, so
+the induction hypothesis applies. No support is enlarged in this
+procedure. It proves both assertions.
+\end{proof}
+
+\begin{theorem}[Regularity along the modular locus]
+Let $k$ be a noetherian ring of characteristic zero such that the unit
+map $\ZZ\to K_0(k)$ is an isomorphism. Fix $n$. If every localization
+$k_{\mathfrak p}$ with $n!\in\mathfrak p$ is regular, then
+\[
+ \vartheta_k:\Lambda_n\xrightarrow{\ \sim\ }R_k(S_n).
+\]
+In particular, for a regular noetherian characteristic-zero ring,
+$\vartheta_k:\Lambda\to R_k(S_*)$ is an isomorphism if and only if
+$K_0(k)=\ZZ$ with its unit generator.
+\end{theorem}
+
+\begin{proof}
+Put $t=n!$. A finite $k$-module that is projective after inverting
+$t$ has finite projective dimension over $k$. At a prime containing
+$t$ this follows from regularity; away from $t$ it follows from the
+projectivity assumption. To obtain a global bound, take successive
+syzygies in a resolution by finite free $k$-modules. Their locally
+free loci form an increasing open cover of $\Spec k$. Quasi-compactness
+gives one syzygy locally free everywhere. This proof requires no
+uniform bound on the Krull dimensions of all local rings.
+
+Choose a finite $k$-lattice for a finite projective $k_t$-module.
+Its finite resolution supplies an Euler class in $K_0(k)$ that
+restricts to the given projective class. Thus $K_0(k)\to K_0(k_t)$
+is surjective. A residue field of the nonzero ring $k_t$ gives a
+rank retraction, so this map is an isomorphism between groups with
+unit generator. In particular $K_0(k_t)=\ZZ$.
+
+The same lattice argument works equivariantly. Start with a finite
+$k_t[S_n]$-module projective over $k_t$, take a finite stable lattice,
+and resolve it by finite free $k[S_n]$-modules. After finitely many
+steps the underlying $k$-syzygy is projective, by the preceding
+argument. The alternating class of this resolution belongs to
+$R_k(S_n)$ and restricts to the original class. Therefore
+\[
+ R_k(S_n)\longrightarrow R_{k_t}(S_n)
+\]
+is surjective.
+
+Its kernel is generated by Euler classes of finite $k[S_n]$-modules
+supported in $V(t)$. To see the localization step at this level,
+an equality after localization is a finite sum of exact-sequence
+relations. Lift the finitely many modules and maps to stable
+lattices and clear their denominators. Their failures of exactness
+are finite modules supported in $V(t)$; all have finite projective
+dimension over $k$. Resolving these finite complexes expresses the
+original difference as their Euler classes. Different lattice
+choices have the same kind of supported kernel and cokernel, so
+give no additional generators.
+
+Apply the lemma with that support condition. A supported class is
+generated by $T\otimes S^\lambda_{\ZZ}$ with $T$ supported in
+$V(t)$. Its Euler class in $R_k(S_n)$ is the product of the Euler
+class $\chi(T)\in K_0(k)$ and the integral Specht class. But
+$\chi(T)$ vanishes in $K_0(k_t)$ and hence in $K_0(k)$, by the
+isomorphism just proved. The kernel is zero. Finally $t=n!$ is
+invertible in $k_t$, so the tame theorem identifies
+$R_{k_t}(S_n)$ with $\Lambda_n$. The resulting comparison fixes
+every Young permutation class and is the asserted map
+$\vartheta_k$. Its injectivity also follows from the preceding
+characteristic-zero theorem.
+
+For a regular noetherian $k$, the modular-locus hypothesis holds
+in every degree. Conversely an isomorphism of the graded rings
+forces the stated degree-zero condition.
+\end{proof}
+
+The Specht-generation lemma, the regular noetherian theorem and the
+sharper modular-locus theorem are the respective results of
+\citet[Part C]{OpsBOperationsManuscript2026}. For a regular local
+ring of characteristic zero, the degree-zero condition is automatic.
+This gives a positive class of local rings and identifies exactly
+which hypothesis the preceding singular examples fail.
+
+These conclusions also pass through filtered colimits. If
+$k=\colim_i k_i$, then for a finite group $G$,
+\begin{equation}
+ \colim_i R_{k_i}(G)\simeq R_k(G).
+ \label{eq:representation-filtered-colimits}
+\end{equation}
+A finite projective module is described by a finite idempotent
+matrix. A group action is described by finitely many matrices and
+finitely many relations. Each such datum descends to one stage of
+the filtered system. A short exact sequence in the category has a
+splitting as underlying modules, so its exactness can likewise be
+encoded by finitely many matrices and identities and descends after
+increasing that stage. This proves both surjectivity and injectivity
+in \eqref{eq:representation-filtered-colimits}. Induction uses only
+finite direct sums and tensor products, so it commutes with the
+same passage. The filtered-colimit theorem of
+\citet[Part C]{OpsBOperationsManuscript2026} therefore extends the
+positive coefficient results to any such colimit of rings for
+which they hold.
+
+\subsection{The remaining obstruction group}
+
+There is a useful exact separation of the two kinds of failure.
+Assume $k$ has characteristic zero, set $B=k\otimes\QQ$, and
+choose a residue field $F$ of $B$. Let
+\[
+ J=\ker(K_0(B)\longrightarrow K_0(F)=\ZZ),\qquad
+ \beta:R_k(S_*)\longrightarrow K_0(B)\otimes\Lambda
+\]
+be rationalization under \eqref{eq:representation-rational-ring}.
+Composition with the rank at $F$ gives the retraction
+$r:R_k(S_*)\to\Lambda$ used in the injectivity proof. Thus
+\[
+ R_k(S_*)=\vartheta_k(\Lambda)\oplus\mathcal I,
+ \qquad \mathcal I=\ker r
+\]
+as graded abelian groups; $\mathcal I$ is also a graded ideal.
+There is an exact sequence
+\begin{equation}
+ 0\longrightarrow\ker\beta\longrightarrow\mathcal I
+ \xrightarrow{\ \beta\ }
+ \operatorname{im}\beta\cap(J\otimes\Lambda)
+ \longrightarrow0.
+ \label{eq:representation-two-obstructions}
+\end{equation}
+Indeed an element of $\ker\beta$ has rank-zero image. Conversely
+if an element in the image of $\beta$ lies in $J\otimes\Lambda$,
+any preimage has $r=0$, so belongs to $\mathcal I$. The kernel
+of the restricted map is exactly $\ker\beta$.
+
+The nilpotent trace example gives a nonzero class on the left.
+The normal local example gives a nonzero class on the right, through
+its rational eigenline. Consequently ordinary projective-module
+information on $k$, and even on all its integer localizations, does
+not by itself eliminate the equivariant kernel. Conversely, if
+$\beta$ is injective and $K_0(B)=\ZZ$ with unit generator, both
+terms vanish and the coefficient map is an isomorphism.
+
+This is the all-rings obstruction theorem of
+\citet[Part C]{OpsBOperationsManuscript2026}. It is a structural
+criterion, together with substantial positive and negative families;
+it is not an intrinsic classification of every commutative coefficient
+ring. The notebook's general generation question remains a question
+outside the hypotheses proved above.
+
+\subsection{Recent work on the information lost by linearization}
+
+Young and wreath subgroups also meet in a recent calculation of
+Brauer relations \citep[Main Theorem 1.1 and Theorem 7.8]
+{OpsBWakatake2026}. The source is arXiv version~1, dated 27~July
+2026, and is a preprint. The direct integral theorem and signed
+reduction used here have been checked from the complete source by
+the writer and an independent reader. Here the coefficient field is $\QQ$, and the
+question concerns the kernel
+\[
+ \mathcal K_n=\ker\bigl(B(S_n)\xrightarrow{\ell}R_{\QQ}(S_n)\bigr).
+\]
+The Young coset classes span a subring $P_n\subset B(S_n)$:
+intersections of Young subgroups correspond to common refinements
+of their set partitions. Their representation classes form the
+integral basis established above, so $\ell:P_n\to R_{\QQ}(S_n)$
+has an inverse $s_n$. Consequently
+\[
+ \Theta_H=[S_n/H]-s_n\ell([S_n/H])
+\]
+is a basis of $\mathcal K_n$ as $H$ ranges over conjugacy classes
+of non-Young subgroups. This is simply projection away from the
+Young direct summand in the Burnside basis.
+
+Restrict this basis to subgroups whose natural action is intransitive
+or transitive with a nontrivial block system, and call its span $N_n$.
+Let $J_n$ be generated by Brauer relations induced from proper Young
+subgroups and from $S_a\wr S_b$ with $ab=n$, $a,b>1$. Every subgroup
+of one of these sources has one of the specified actions. Comparing
+its non-Young coordinates proves $J_n\subset N_n$.
+For composite $n\geq4$, Wakatake's result is
+\begin{equation}
+ N_n/J_n\simeq\ZZ,
+ \qquad x\longmapsto-\operatorname{coeff}_{[S_n/S_n]}(x),
+ \label{eq:finite-young-wreath-quotient}
+\end{equation}
+where the indicated coefficient is that of the one-point orbit in $x$.
+It vanishes on $J_n$, since an orbit induced from a proper subgroup
+cannot be a one-point orbit.
+
+The decisive coefficient has a geometric interpretation. An $n$-cycle
+has no fixed point on any proper Young coset space. Evaluating the
+Young character expansion at that cycle therefore gives
+$\omega(\Theta_H)=|(S_n/H)^{C_n}|$. For
+$W=S_a\wr S_b$, the regular cyclic group has exactly one invariant
+block system of the prescribed type: the cosets of its unique
+subgroup of order $a$. Hence $\omega(\Theta_W)=1$.
+
+For the kernel calculation, set $R=-\Theta_W=1+u$, where $u$ is a
+combination of coset spaces with the specified subgroup actions.
+If $x\in N_n$ has $\omega(x)=0$, it too is such a combination.
+The projection formula gives
+\[
+ [S_n/H]z=\operatorname{Ind}_H^{S_n}\operatorname{Res}_H^{S_n}z\in J_n
+ \quad(z\in\mathcal K_n)
+\]
+for every such $H$, by transitivity through a Young or wreath
+subgroup. Thus $xR,xu\in J_n$ and $x=xR-xu\in J_n$.
+This proves the kernel assertion; the value one proves surjectivity.
+
+For a concrete example, let $W=S_2\wr S_2\subset S_4$ stabilize an
+unordered partition into two pairs. Its three-point permutation
+character is the trivial character plus the character on two-subsets
+minus the character on four points. Check this on the five cycle types:
+\[
+ \begin{array}{c|rrrrr}
+ \text{cycle type}&1^4&2\,1^2&2^2&3\,1&4\\ \hline
+ \text{pair partitions}&3&1&3&0&1\\
+ 1+\text{two-subsets}-\text{points}&3&1&3&0&1
+ \end{array}
+\]
+Therefore
+\[
+ \Theta_W=[S_4/W]-1-[S_4/(S_2\times S_2)]+[S_4/S_3]
+\]
+is a nonzero Burnside class with zero rational linearization. Its
+one-point coefficient is $-1$, so it generates the quotient in
+\eqref{eq:finite-young-wreath-quotient} for $n=4$.
+
+The signed extension decorates a subgroup $H$ by a character
+$\chi:H\to\{\pm1\}$, whose linearization is
+$\operatorname{Ind}_H^{S_n}\QQ_\chi$. Take the free abelian group on
+conjugacy classes of these pairs. The ordinary Young classes, decorated
+by the trivial character, again give a section $s_n$ of linearization.
+Set $\Theta_{H,\chi}=[H,\chi]-s_n\ell([H,\chi])$; let $N_n^\pm$
+be their span for the same intransitive or imprimitive subgroup family,
+and let $J_n^\pm$ be generated by signed Brauer relations induced
+from the same proper Young and wreath subgroups. For nontrivial $\chi$, put
+$K=\ker\chi$. The additive reduction
+\[
+ [H,\chi]\longmapsto[S_n/K]-[S_n/H]
+\]
+has the same rational character, since
+$\operatorname{Ind}_K^H1=1+\chi$; trivial characters map to
+$[S_n/H]$. It commutes with induction. The difference between a
+decorated class and this replacement is induced from a relation
+inside $H$, so the signed and ordinary Young--wreath quotients
+are isomorphic. This is an additive comparison of the specified
+quotients; it does not assert multiplicativity of the reduction
+on the full monomial Burnside ring. The paper's separate comparison
+with the primitive quotient under all proper subquotients uses
+the Bartel--Dokchitser classification and is not needed here.
+
+The status of the other constructions can now be stated precisely.
+Kernel partitions give an integral equivariant identity for both
+effective and virtual sets. Finite support makes the FI calculus
+closed under the required operations, and eventual equivalence adds
+no identifications among its distinguished objects. Tensor powers
+give the weighted symmetric-function expansion under the stated
+splitting hypothesis, with a direct unrestricted degree-two proof.
+The arbitrary-topos version written in scan~028 would require a
+further universal equivariant descent argument beyond the
+quasi-compact projective-bundle proof used here. Finally, the
+effective Young-coefficient interpretation is refuted already by
+the standard $SL_2$ representation; the valid virtual identity
+continues to retain its full information.
+
+
+
+\bibliographystyle{apacite}
+\bibliography{work/book/a_02_operations_finite_sets}
+\end{document}

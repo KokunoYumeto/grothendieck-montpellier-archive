@@ -1,0 +1,1409 @@
+\PassOptionsToPackage{on}{hislayer}
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[no-math]{fontspec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs}
+\usepackage[a4paper,inner=28mm,outer=28mm,top=27mm,bottom=28mm,headheight=15pt]{geometry}
+\usepackage{microtype,booktabs,longtable,array,enumitem,xcolor,xurl,graphicx}
+\usepackage[natbibapa]{apacite}
+\usepackage[hidelinks,unicode,hypertexnames=false]{hyperref}
+\usepackage{hislayer}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.2pt}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\numberwithin{equation}{chapter}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Open question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\CC}{\mathbf C}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\GG}{\mathbf G}
+\newcommand{\PP}{\mathbf P}
+\renewcommand{\AA}{\mathbf A}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\et}{\mathrm{\acute et}}
+\newcommand{\cris}{\mathrm{cris}}
+\newcommand{\dR}{\mathrm{dR}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\op}{\mathrm{op}}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Spf}{Spf}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Ext}{Ext}
+\DeclareMathOperator{\Tor}{Tor}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\Lie}{Lie}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\Alb}{Alb}
+\DeclareMathOperator{\CH}{CH}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\coker}{coker}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\gr}{gr}
+\DeclareMathOperator{\Diff}{Diff}
+\DeclareMathOperator{\Tot}{Tot}
+\DeclareMathOperator*{\colim}{colim}
+\newcommand{\sourceplace}[2]{\par\smallskip\noindent\textit{Archive:} cote~#1, scans~#2. \href{https://github.com/KokunoYumeto/grothendieck-montpellier-archive}{Edition and transcriptions}.\par\smallskip}
+\newcommand{\resultstatus}[1]{\par\smallskip\noindent\textit{Status:} #1\par\smallskip}
+\newcommand{\proofidea}{\par\smallskip\noindent\textit{Why the argument works.}\enspace}
+\newcommand{\archiveurl}{\url{https://github.com/KokunoYumeto/grothendieck-montpellier-archive}}
+\hypersetup{pdftitle={The Climb to the Motives},pdfauthor={OpenAI GPT-6 Astra Pro},pdfsubject={Crystals, cycles, standard conjectures and motivic Galois groups}}
+\emergencystretch=2em
+\hfuzz=0pt
+\vfuzz=0pt
+\tracinglostchars=3
+\raggedbottom
+\allowdisplaybreaks[2]
+
+\pdfextension mapfile{+euler.map}
+\begin{document}
+\setcounter{chapter}{8}
+\chapter{Operations and their integral structures}
+\section{Coalgebras, coefficient functors and divided powers}
+\label{sec:operations-coalgebras}
+
+A cochain construction can carry more information than its value over
+one coefficient ring. The notebook asks for an integral object whose
+maps into every coefficient algebra recover the divided-power forms,
+their products and their operations. This changes the duality problem:
+one represents a functor of coefficients, instead of identifying an
+arbitrary module with its double dual. It also exposes two different
+questions about divided powers. A coalgebra can receive divided-power
+coefficients by convolution; alternatively, it can carry copowers that
+create divided powers even when the coefficient algebra has none.
+The hypotheses and answers to these questions are different.
+
+Throughout, $k$ is a commutative ring, coalgebras are counital, and a
+commutative coalgebra means a cocommutative one. We write
+$x^{[r]}$ for a divided power and
+$c_{m,n}=(mn)!/(m!(n!)^m)$. This integer counts partitions of $mn$
+labelled objects into $m$ unordered blocks of size $n$; its notation
+does not authorize division inside $k$.
+\sourceplace{136}{015--018, 123--147, 320--335}
+
+\subsection{Representing all coefficient values}
+
+For a $k$-module $M$, define
+\[
+ V(M)(R)=\Hom_k(M,R),\qquad R\in\operatorname{CAlg}_k.
+\]
+The symmetric algebra represents this functor:
+$V(M)(R)=\Hom_{k\text{-alg}}(\Sym_kM,R)$. There is no finiteness or
+projectivity assumption here. The universal element is the inclusion
+$M\to\Sym M$.
+
+\begin{proposition}\label{prop:coalg-coefficient-yoneda}
+Natural transformations $V(N)\to V(M)$ correspond bijectively to
+$k$-linear maps $M\to\Sym N$. A transformation homogeneous of degree
+$d$ under multiplication by every scalar in every coefficient algebra
+corresponds to a map $M\to\Sym^dN$. In particular, transformations
+that are linear over the variable coefficient algebra correspond to
+maps $M\to N$.
+\end{proposition}
+
+\begin{proof}
+Evaluate a transformation at the universal map $N\to\Sym N$. Its value
+is a linear map $u:M\to\Sym N$. If $x:N\to R$ is any other point,
+the algebra map $\widetilde x:\Sym N\to R$ extending $x$ forces the
+value at $x$ to be $\widetilde x\,u$. This proves both existence and
+uniqueness. Write $u(m)=\sum_i u_i(m)$ in symmetric degrees. Evaluation
+at $zx$ over $R[z]$ changes this to
+$\sum_i z^i\widetilde x(u_i(m))$. Taking the universal $x$ and comparing
+coefficients of the indeterminate $z$ proves the homogeneous assertion
+over an arbitrary base ring. For degree one the resulting expression
+is automatically additive and coefficient-linear.
+\end{proof}
+
+Testing only scalars already in $k$ would lose this argument. Over
+$\FF_p$, the map $a\mapsto a^p$ is additive, but on a variable
+$\FF_p$-algebra it is not linear over that algebra: $(za)^p=z^pa^p$.
+There need not be a uniform degree bound either. For
+$M=\bigoplus_{j\geq0}ke_j$ and $N=kx$, the assignment
+$e_j\mapsto x^j$ defines a transformation. Each value $u(e_j)$ is a
+polynomial, while their degrees are unbounded.
+\hispassage{coalgebras-homogeneity}
+
+For a finite family $N_1,\ldots,N_r$, the same argument applied to
+$\Sym(\bigoplus_iN_i)$ identifies multilinear transformations
+\[
+ \prod_{i=1}^rV(N_i)\longrightarrow V(M)
+ \quad\text{with}\quad
+ M\longrightarrow N_1\otimes\cdots\otimes N_r.
+\]
+The finiteness of this list matters. For infinitely many variables,
+every polynomial involves only finitely many of them. A polynomial
+homogeneous of degree one in every variable of an infinite family is
+therefore zero. The finite tensor formula does not define an infinite
+multilinear tensor construction.
+
+Apply the proposition to a bilinear multiplication on $V(M)$. It is
+specified by $\Delta:M\to M\otimes M$. Associativity becomes
+$(\Delta\otimes1)\Delta=(1\otimes\Delta)\Delta$, commutativity becomes
+invariance under interchange of the factors, and a coefficient-linear
+unit is specified by $\varepsilon:M\to k$ with the two counit
+identities. Thus the algebra structure on all coefficient values is
+exactly a coalgebra structure on $M$. An augmentation
+$V(M)(R)\to R$ is evaluation at an element $e\in M$ satisfying
+\[
+ \Delta(e)=e\otimes e,\qquad \varepsilon(e)=1.
+\]
+Both equations are needed: the first controls multiplication and the
+second controls the unit. We call such an element grouplike. This also
+fixes the notebook's occasional interchange of the words counit and
+coaugmentation.
+
+Coalgebra colimits are computed on underlying modules. Indeed the
+maps $M_i\to\colim M_i=M$ carry their coproducts to compatible maps
+$M_i\to M\otimes M$, and hence define a coproduct on $M$; all identities
+can be checked on the maps from $M_i$. Equivalently,
+$V(\colim M_i)=\lim V(M_i)$. This argument does not say that arbitrary
+coalgebra limits are the underlying module limits.
+
+For a graded coalgebra, one must still require
+\[
+ \Delta(M_n)\subseteq\bigoplus_{a+b=n}M_a\otimes M_b.
+\]
+A collection of component maps into an infinite product is insufficient.
+For example, a formal expression $\sum_{a+b=n}e_a\otimes e_b$ for a
+bi-infinite basis need not be a tensor at all. Its proposed dual
+multiplication would require an undefined infinite sum. In a
+nonnegative finite-weight model, the dual is naturally completed in
+weight; this bookkeeping convention pairs equal weights and is
+separate from reversing chain degree to cochain degree.
+
+Parity requires another explicit convention. Graded commutativity
+gives $2x^2=0$ for odd $x$; it does not give $x^2=0$ in characteristic
+two. We impose the latter when using an exterior algebra. Likewise,
+the supercommutator of two odd derivations is even. On
+$k[x]\otimes\Lambda(\theta)$, the odd derivations
+$D=\partial_\theta$ and $E=\theta\partial_x$ satisfy
+$DE+ED=\partial_x$. This corrects the parity of the operator considered
+on scan~152 without changing the useful graded coalgebra construction.
+\sourceplace{136}{144--152}
+
+\subsection{Which convolution algebras inherit divided powers?}
+
+Let $A$ be a cocommutative coalgebra and $(B,J,\gamma)$ a commutative
+algebra with a divided-power ideal. The convolution algebra
+\[
+ H_A(B)=\Hom_k(A,B),\qquad
+ (f*g)(a)=\mu_B(f\otimes g)\Delta(a),
+\]
+has unit $\eta_B\varepsilon$. The submodule $H_A(J)$ is an ideal.
+The question is whether it has divided powers natural in every PD
+algebra $(B,J)$. If $A$ is finite free, one recognizes
+$H_A(B)=A^*\otimes B$ and expects scalar extension to answer it.
+For a general coalgebra the answer requires more structure.
+\hispassage{coalgebras-convolution-question}
+
+The following classification and its three contrasting examples are
+proved in an examined, unposted proof collection
+\citep[coalgebra supplement, D007--D012]{OpsHShadow2026}. Its full
+bibliographic title is unavailable, so the bibliography gives a
+descriptive identification in brackets. We give the arguments,
+including their torsion conditions, rather than infer a general
+existence theorem from the finite free case.
+
+Define four canonical maps. The additive diagonal induces
+$\delta_{r,s}:\Gamma^{r+s}A\to\Gamma^rA\otimes\Gamma^sA$.
+Taking divided powers inside $\Gamma A$ gives
+$\rho_{m,n}:\Gamma^m(\Gamma^nA)\to\Gamma^{mn}A$.
+The universal divided power of
+$a\otimes b\mapsto a\otimes b^{[1]}$ gives
+\[
+ \chi_n:\Gamma^n(A\otimes A)
+       \longrightarrow\Sym^nA\otimes\Gamma^nA.
+\]
+Finally, $\pi_n:A^{\otimes n}\to\Sym^nA$ is the ordinary symmetric
+quotient. These maps are defined by the universal properties of the
+free PD algebra and homogeneous polynomial laws, already established
+in the earlier divided-power algebra and polynomial-law sections
+\citep[Theorem~6, pp.~110--111]{OpsHRoby1968}
+\citep[Theorems~III.3--III.4 and IV.1, pp.~261--267]{OpsHRoby1963}.
+
+\begin{theorem}\label{thm:coalg-natural-pd}
+Natural divided-power structures on $H_A(J)$ are classified by maps
+$u_n:A\to\Gamma^nA$ satisfying
+\begin{align}
+ u_0&=\varepsilon, &u_1&=\id,\label{eq:coalg-U}\\
+ \delta_{r,s}u_{r+s}&=(u_r\otimes u_s)\Delta,
+      &&r,s\geq0,\label{eq:coalg-A}\\
+ \chi_n\Gamma^n(\Delta)u_n
+   &=(\pi_n\otimes u_n)\Delta^{(n+1)},
+      &&n\geq1,\label{eq:coalg-S}\\
+ \rho_{m,n}\Gamma^m(u_n)u_m&=c_{m,n}u_{mn},
+      &&m,n\geq1.\label{eq:coalg-I}
+\end{align}
+The operation associated to this family is
+\[
+ \gamma_n^A(f)=\gamma_{J,n}\,\Gamma^n(f)\,u_n,
+ \qquad f:A\longrightarrow J,
+\]
+where $\gamma_{J,n}:\Gamma^nJ\to J$ represents the given divided
+power on $J$.
+\end{theorem}
+
+\begin{proof}
+The functor $(B,J)\mapsto\Hom_k(A,J)$ is represented, in PD algebras,
+by $(\Gamma A,\Gamma^+A)$. A natural operation is determined by its
+value on $A\to\Gamma^1A$. The scalar identity for $z\varepsilon$
+over $k[z]$ forces this universal value to lie in weight $n$, giving
+$u_n$. Evaluating the unique PD map $\Gamma A\to B$ associated to $f$
+then gives the displayed operation.
+
+The universal pair of inputs lies in $\Gamma(A\oplus A)$.
+Its component of bidegree $(r,s)$ gives
+\eqref{eq:coalg-A}, exactly the addition axiom. To test the full scalar
+axiom one needs an arbitrary element of $H_A(B)$, not just a scalar
+from $k$. Use the two universal maps into
+$\Sym A\otimes\Gamma A$, the first in its symmetric factor and the
+second in its PD ideal. The two sides of
+$\gamma_n^A(h*f)=h^{*n}*\gamma_n^A(f)$ become
+\eqref{eq:coalg-S}. This universal PD algebra over $\Sym A$ exists
+without a flatness assumption by the free-algebra base-change theorem.
+
+The multiplication identity follows already from addition, because
+\[
+ \mu\delta_{r,s}=\binom{r+s}{r}\id
+       \quad\hbox{on }\Gamma^{r+s}A.
+\]
+For a divided monomial, choosing its $r$ entries among $r+s$ entries
+proves this integer identity by Vandermonde's formula. Finally,
+evaluating an iterated divided power on the universal input gives
+\eqref{eq:coalg-I}. The indices zero and one give
+\eqref{eq:coalg-U}. Conversely these same universal tests prove every
+PD identity for the constructed operations, so there are no omitted
+torsion conditions.
+\end{proof}
+
+The addition equation is essential. Over $k=\FF_2$, take the rank-one
+coalgebra $A=k$ and set $v_0=1$, $v_1=\id$, $v_n=0$ for $n\geq2$.
+The binomial product equations hold: their only potentially nonzero
+positive case is $v_1*v_1=2\gamma_2(1)=0$. The stronger composition
+equations in the notebook hold too, since an index exceeding one
+makes the corresponding map zero. But the $(1,1)$ addition equation
+would identify $0$ with $1\otimes1$. Thus those two families of
+equations alone do not characterize a divided-power law.
+
+\begin{theorem}\label{thm:coalg-flat-pd}
+If $A$ is flat over $k$, there is exactly one natural convolution PD
+law. It is determined by
+\[
+ u_n=\theta_n^{-1}\Delta^{(n)},\qquad
+ \theta_n:\Gamma^nA\xrightarrow{\sim}
+                   (A^{\otimes n})^{\mathfrak S_n}.
+\]
+It also satisfies the stronger composition equation
+\[
+ \sigma_{m,n}u_{mn}=\Gamma^m(u_n)u_m,
+\]
+where $\sigma_{m,n}:\Gamma^{mn}A\to\Gamma^m(\Gamma^nA)$ represents
+the polynomial law $a\mapsto\gamma_m(\gamma_n(a))$.
+\end{theorem}
+
+\begin{proof}
+For a finite free module, $\theta_n$ sends the divided-monomial basis
+to the orbit-sum basis of invariant tensors. It is consequently an
+isomorphism over any coefficient ring. A flat module is a filtered
+colimit of finite free modules, by Lazard's theorem
+\citep[Theorem~10.81.4, Tag~058G]{OpsHStacks2026}. Divided powers and
+finite tensor powers commute with this colimit. Invariants under the
+finite group $\mathfrak S_n$ commute with it as well: they are a finite
+equalizer, and filtered colimits of modules are exact. This proves
+the comparison and also the flatness of $\Gamma^nA$. The precise
+classical comparison is recorded by
+\citet[Proposition~2.2, arXiv v2 p.~4]{OpsHLundkvist2008}; that
+proposition cites earlier proofs, and the argument just given supplies
+the form required here.
+
+Cocommutativity makes $\Delta^{(n)}$ invariant. After applying the
+injective tensor comparisons, addition groups its factors into two
+blocks, the scalar identity selects one factor from each pair, and
+strong composition groups $mn$ factors into $m$ blocks of size $n$.
+Coassociativity proves all three identities. The ordinary iteration
+equation follows because $\rho_{m,n}\sigma_{m,n}=c_{m,n}$.
+Conversely, repeatedly splitting the addition equation into singleton
+blocks forces $\theta_nu_n=\Delta^{(n)}$, proving uniqueness.
+\end{proof}
+
+For the rank-one grouplike coalgebra $A=k$, this returns the original
+law on $J$: $u_n(1)=1^{[n]}$ and evaluation at $f(1)$ gives
+$\gamma_n(f(1))$.
+
+This sufficient hypothesis cannot simply be omitted. Let $k=\ZZ/4$
+and take
+\[
+ A=k1\oplus(k/2)e,\qquad
+ \Delta(e)=e\otimes1+1\otimes e+e\otimes e,
+ \quad\varepsilon(e)=0.
+\]
+The element $1+e$ is grouplike, so the displayed coproduct is
+coassociative. Its coefficients respect $2e=0$. Define the
+32-element commutative ring
+\[
+ B=k\oplus(\ZZ/2)t\oplus(\ZZ/4)u,
+ \qquad t^2=2u,\quad tu=u^2=0,
+\]
+and let $J=(t,u)$. On this ideal set
+\[
+ \gamma_2(at+bu)=a^2u,\qquad \gamma_n=0\quad(n\geq3).
+\]
+Changing a lift of $a\in\ZZ/2$ changes $a^2$ by a multiple of four,
+so the definition is unambiguous. Its addition formula follows from
+$(a+c)^2-a^2-c^2=2ac$ and the relation $t^2=2u$.
+Multiplication by an arbitrary element of $B$ proves scalar
+compatibility; all products involving $u$ and $J$ vanish. Thus
+$x^2=2\gamma_2(x)$, all higher product identities and all nontrivial
+iteration identities hold.
+
+Now let $f:A\to J$ send $1$ to zero and $e$ to $t$. Its convolution
+square has value $2u\ne0$ at $e$. Every linear map $v:A\to J$ satisfies
+$2v(e)=v(2e)=0$. The equation $f*f=2\gamma_2^A(f)$ is therefore
+impossible. In this example the convolution ideal admits no PD law,
+even before one asks for a natural choice.
+
+\subsection{Existence without flatness and genuine nonuniqueness}
+
+There is a different answer for a primitive coalgebra
+$A=k\oplus M$, with
+$\Delta(m)=m\otimes1+1\otimes m$. Its convolution algebra is the
+square-zero extension
+\[
+ H_A(B)=B\ltimes\Hom_k(M,B),
+ \quad(b,x)(c,y)=(bc,by+cx).
+\]
+For every module $M$, the formula
+\begin{equation}
+ \gamma_n(b,x)=\bigl(\gamma_n(b),\gamma_{n-1}(b)x\bigr)
+ \label{eq:coalg-primitive-canonical}
+\end{equation}
+defines divided powers on
+$J\oplus\Hom_k(M,J)$. The larger ideal
+$J\oplus\Hom_k(M,B)$ has the same standard square-zero formula
+\citep[Lemma~60.3.1, Tag~07HH]{OpsHStacks2026}; the displayed smaller
+ideal is stable under it. Pascal's identity gives its addition and
+product laws, and the factorial block coefficient gives iteration.
+Thus flatness is not necessary for existence.
+
+For $M=k$, this is the dual-number calculation
+\[
+ \gamma_2(a+b\epsilon)=\gamma_2(a)+ab\epsilon,
+ \qquad
+ \gamma_3(a+b\epsilon)=\gamma_3(a)+\gamma_2(a)b\epsilon,
+ \quad\epsilon^2=0.
+\]
+Here $a,b\in J$ for the convolution ideal; the same formulas allow
+$b\in B$ in the larger square-zero PD ideal.
+
+It is not dispensable from the uniqueness theorem either. For
+$M=k/2$, identify $\Hom(M,B)$ with $B[2]$. Besides
+\eqref{eq:coalg-primitive-canonical}, there is a second natural law on
+$J\oplus J[2]$:
+\begin{equation}
+ \gamma'_n(b,x)=
+ \bigl(\gamma_n(b),\gamma_{n-1}(b)x+\gamma_{n-2}(b)x^2\bigr)
+ \quad(n\geq2),
+ \qquad\gamma'_1=\id.
+ \label{eq:coalg-primitive-second}
+\end{equation}
+Here $x^2$ is formed in $B$, although the second summand of the
+convolution algebra itself has square zero.
+
+We check the extra term rather than suppressing it as a formal
+variation. Since $2x=0$, the scalar PD identity gives
+$4\gamma_2(x)=\gamma_2(2x)=0$; hence
+$x^4=(2\gamma_2(x))^2=0$, and $2x^2=0$. The equality
+$(x+y)^2=x^2+y^2$ proves the extra part of the sum law. For scalar
+multiplication by $(a,h)\in B\ltimes B[2]$, the new second coordinate
+is $ax+bh$. Use
+\[
+ b\gamma_{n-1}(b)=n\gamma_n(b),\qquad
+ b^2\gamma_{n-2}(b)=n(n-1)\gamma_n(b).
+\]
+The mixed square term vanishes, and the coefficient $n(n-1)$ kills
+$h^2$. The result is
+\[
+ a^n\bigl(\gamma_{n-1}(b)x+\gamma_{n-2}(b)x^2\bigr)
+       +na^{n-1}\gamma_n(b)h,
+\]
+exactly the second coordinate of
+$(a,h)^n\gamma'_n(b,x)$. In the product identity, the discrepancy in
+the $x^2$ coefficient is $2\binom{m+n-2}{m-1}$, which annihilates
+$x^2$.
+
+For iteration with $m,n\geq2$, put
+$y=\gamma_{n-1}(b)x+\gamma_{n-2}(b)x^2$.
+The relations just proved imply $y^2=\gamma_{n-1}(b)^2x^2$.
+The coefficient of $\gamma_{mn-1}(b)x$ is $c_{m,n}$; the two
+contributions to $\gamma_{mn-2}(b)x^2$ are
+\begin{align*}
+ a_{m,n}&=\frac{(mn-2)!}{(m-1)!(n!)^{m-1}(n-2)!},\\
+ b_{m,n}&=\frac{(mn-2)!}{(m-2)!(n!)^{m-2}((n-1)!)^2}.
+\end{align*}
+They are integers and satisfy $a_{m,n}+b_{m,n}=c_{m,n}$: their
+ratios to $c_{m,n}$ are respectively $(n-1)/(mn-1)$ and
+$n(m-1)/(mn-1)$. These rational computations establish an identity
+of integers; they do not divide elements of $B$. Indices one are
+immediate. This proves every axiom of the second law.
+
+In the preceding ring $B$, the element $(0,t)$ distinguishes the two
+structures: its second divided power is $(0,0)$ for the first law
+and $(0,2u)$ for the second. The full convolution algebra has 256
+elements and its relevant ideal has 32. We have therefore obtained three
+different outcomes: a unique natural law under flatness, no law for
+the nonprimitive eight-element coalgebra, and at least two natural
+laws for the primitive one. The equations in
+Theorem~\ref{thm:coalg-natural-pd} describe all three without replacing
+torsion by rational coefficients.
+\sourceplace{136}{320--325, 329--335}
+
+\subsection{Copowers that create divided powers}
+
+Now let $B'\to B$ be a map of cocommutative coalgebras, put
+$C=\coker(B'\to B)$, and write $q:B\to C$. For an ordinary coefficient algebra $R$, with no
+chosen divided powers, the kernel
+\[
+ I_R=\ker\bigl(\Hom_k(B,R)\to\Hom_k(B',R)\bigr)
+     =\Hom_k(C,R)
+\]
+is an ideal of the convolution algebra. The equality is left
+exactness of Hom. It does not require the restriction map to be
+surjective.
+
+\begin{proposition}\label{prop:coalg-symmetric-copowers}
+PD laws on $I_R$, natural in every commutative $k$-algebra $R$, are
+equivalent to maps $d_n:C\to\Sym^nC$ with $d_1=\id$ satisfying the
+following sum, scalar and iteration equations. Set
+$\widetilde d_0=\varepsilon_B$ and
+$\widetilde d_n=d_nq$ for $n>0$. Then
+\begin{align*}
+ \delta_{r,s}\widetilde d_{r+s}
+     &=(\widetilde d_r\otimes\widetilde d_s)\Delta_B,\\
+ \chi_n\Sym^n(\ell)d_n
+     &=(\pi_n\otimes d_n)\ell_n,\\
+ \rho_{m,n}\Sym^m(d_n)d_m&=c_{m,n}d_{mn}.
+\end{align*}
+Here $\ell:C\to B\otimes C$ and
+$\ell_n:C\to B^{\otimes n}\otimes C$ are the quotient coactions;
+the maps $\delta,\chi,\rho$ now use ordinary symmetric powers.
+The resulting operation is
+\[
+ \gamma_n(f)=\mu_R^{(n)}\Sym^n(f)d_n.
+\]
+No flatness or finite-duality hypothesis is needed.
+\end{proposition}
+
+\begin{proof}
+The map $(1\otimes q)\Delta_B$ kills the image of $B'$, because that
+image is a subcoalgebra. It therefore descends to $\ell$, and the
+same argument gives its iterates. The representing algebra for
+$\Hom(C,R)$ is $\Sym C$. Evaluation on its universal element and
+scaling over $k[z]$ make an $n$th operation exactly a map into
+$\Sym^nC$. Two universal inputs test addition in $\Sym(C\oplus C)$;
+an arbitrary convolution scalar is tested in
+$\Sym B\otimes\Sym C$; iteration is tested in $\Sym C$ itself.
+These are precisely the three displayed identities. Multiplication
+again follows from $\mu\delta_{r,s}=\binom{r+s}{r}$. Each evaluation
+therefore gives the PD axioms, and universality proves that every
+natural law is obtained in this way.
+\end{proof}
+
+A concrete construction explains why symmetric powers occur. Take
+$B=\Sym M$ with its primitive coproduct and $B'=k$. For a linear map
+$f:B\to R$ with $f(1)=0$, define
+\begin{equation}
+ \gamma_n(f)(x_1\cdots x_r)=
+ \sum_{\substack{\mathcal P\text{ partition of }\{1,\ldots,r\}\\
+                         |\mathcal P|=n}}
+       \prod_{D\in\mathcal P}f\left(\prod_{j\in D}x_j\right),
+ \label{eq:coalg-set-partitions}
+\end{equation}
+where every block is nonempty. The expression is multilinear and
+symmetric in the $x_j$, so it descends to $\Sym^rM$, even when $M$
+has torsion. An $n$-fold convolution sums over ordered blocks; removing
+their order proves $f^{*n}=n!\gamma_n(f)$ without dividing by $n!$.
+Coloring each block proves addition. Choosing which $m$ of $m+n$
+blocks belong to the first factor gives the binomial product
+coefficient. Grouping $mn$ blocks into $m$ groups of $n$ gives
+$c_{m,n}$ for iteration. For the scalar law, distribute the factors
+not assigned to an $f$-block among its corresponding scalar blocks.
+Both sides enumerate exactly these choices.
+
+For one generator $x$, the calculation reaches
+\[
+ \gamma_2(f)(x^4)=4f(x)f(x^3)+3f(x^2)^2,
+ \qquad \gamma_4(f)(x^4)=f(x)^4.
+\]
+There are four partitions of type $(1,3)$ and three of type $(2,2)$.
+Applying $\gamma_2$ twice gives $3f(x)^4$, the coefficient
+$c_{2,2}=3$. Over $\FF_2$, one may have
+$\gamma_2(f)(x^2)=f(x)^2\ne0$ even though $f*f=0$. This is exactly
+the information erased by the rational prescription $f^{*n}/n!$.
+\sourceplace{136}{123, 324, 330--335}
+
+There are two useful safeguards when transporting this structure.
+First, compatibility with divided powers can be checked on PD
+generators. If an ideal is PD-generated by $x_i$, every element is a
+finite sum of terms $a\gamma_r(x_i)$. The scalar, sum and iteration
+formulas reduce preservation of every divided power to preservation
+of all $\gamma_n(x_i)$. In the iteration formula the denominator is
+$m!(n!)^m$ for $\gamma_m(\gamma_n(x))$; reversing those two indices
+changes it.
+
+Second, transport of identities does not preserve an ideal inclusion.
+In $\ZZ_{(2)}$, the ideal $J=2\ZZ_{(2)}$ has its usual rational
+divided powers: $v_2(2^n/n!)=s_2(n)\geq1$ for $n\geq1$ proves
+ideal membership, and rational identities descend to this torsionfree
+ring. Identify $J$ with $\ZZ_{(2)}$ by $a\mapsto2a$. After tensoring
+with $\FF_2$, its inclusion into the ring becomes the zero map
+$\FF_2\to\FF_2$ with nonzero source. Divided-power algebra formation
+still commutes with scalar extension. What fails is injectivity of
+the transported ideal map. The image ideal is zero, with its unique
+PD structure; the transported source is not an ideal subobject.
+
+\subsection{Comodules and continuous actions of the completed dual}
+
+Let $S$ be a coalgebra. A left coaction
+$\rho:C\to S\otimes C$ gives a right action of the convolution
+algebra $S^*=\Hom_k(S,k)$:
+\[
+ c\cdot f=(f\otimes1)\rho(c).
+\]
+The order is significant when $S$ is not cocommutative. Coassociativity
+gives $(c\cdot f)\cdot g=c\cdot(f*g)$ for this convention. A right
+coaction would instead produce the corresponding left action.
+
+Suppose now that $S$ is free with basis $(e_\alpha)_{\alpha\in I}$.
+Give $S^*=\prod_{\alpha\in I}k$ its product topology, with each copy
+of $k$ discrete, and give $C$ the discrete topology. Multiplication
+on $S^*$ is continuous: each $\Delta(e_\alpha)$ is a finite tensor
+sum, so every output coordinate involves finitely many input
+coordinates.
+
+\begin{proposition}\label{prop:coalg-continuous-dual}
+Left $S$-comodules are equivalent to right $S^*$-modules for which
+every orbit map $f\mapsto c\cdot f$ is continuous.
+\end{proposition}
+
+\begin{proof}
+If $\rho(c)=\sum_{\alpha\in F}e_\alpha\otimes c_\alpha$, then
+$c\cdot f=\sum_{\alpha\in F}f(e_\alpha)c_\alpha$, which depends on
+finitely many coordinates. Conversely, continuity of the linear
+orbit map means that its kernel contains all functionals vanishing
+on a finite set $F$. If $e_\alpha^*$ denotes the coordinate
+functional, put $c_\alpha=c\cdot e_\alpha^*$ and define
+\[
+ \rho(c)=\sum_{\alpha\in F}e_\alpha\otimes c_\alpha.
+\]
+This is independent of the finite set chosen. The unit action proves
+the counit equation. Testing the two proposed iterated coactions
+against every pair $e_\alpha^*,e_\beta^*$ proves coassociativity from
+associativity of the action. These tests detect equality because
+$S\otimes S\otimes C$ is a direct sum of copies of $C$. The same
+coefficient test identifies the morphisms in the two categories.
+\end{proof}
+
+For $S=k[u]$ with primitive $u$, the dual is the completed divided-power
+algebra on $t$. The functional $t^{[r]}$ extracting the coefficient
+of $u^r$ acts on the regular comodule by
+\[
+ u^m\cdot t^{[r]}=\binom mr u^{m-r}.
+\]
+These are Hasse derivatives. Every fixed polynomial is annihilated
+by all sufficiently high operators. In an infinite-rank graded
+coalgebra, however, a bound on weights alone need not give finite
+coordinate dependence. The rationality condition just proved is the
+one attached to this dual algebra; it must not be identified with
+either of the distinct negligible classes in the integral-shadow
+section.
+The Hasse operators compose without an inverse factorial:
+\[
+ \partial^{[i]}\partial^{[j]}(u^m)
+ =\binom mj\binom{m-j}{i}u^{m-i-j}
+ =\binom{i+j}{i}\partial^{[i+j]}(u^m).
+\]
+In characteristic $p$, the ordinary operator $\partial^p$ vanishes,
+whereas $\partial^{[p]}(u^p)=1$. Thus passing to ordinary derivatives
+would discard an actual integral operation.
+\sourceplace{136}{153--159}
+
+The freeness hypothesis also explains a limitation of an attempted
+flatness argument. Tensoring a product need not inject into the
+product of the tensors, even if the tensor factor is flat. Let
+\[
+ R=\prod_{i\geq1}\FF_2,\qquad
+ J=\bigoplus_{i\geq1}\FF_2,\qquad C=R/J.
+\]
+If $e_i$ is the $i$th coordinate idempotent, then $C$ is the filtered
+colimit of the projective modules $R/(e_1,\ldots,e_n)$, so it is
+flat. The vector $v=(e_i)_i\in R^{\mathbb N}$ has nonzero class in
+\[
+ C\otimes_R R^{\mathbb N}=R^{\mathbb N}/JR^{\mathbb N}.
+\]
+Every element of $JR^{\mathbb N}$ has all its coordinates supported
+in a single finite subset of the factors of $R$, whereas $v$ does
+not. But the image of $v$ in $C^{\mathbb N}$ is zero, since every
+$e_i$ belongs to $J$. This refutes the product-to-product injection
+used in the proposed proof on scan~155. It is not a counterexample
+to evaluation against every possible functional on an arbitrary
+module: additional functionals can contain information not present
+in these coordinate evaluations.
+
+\subsection{Cotensor products and the kernels they require}
+
+For a right $S$-comodule $C$ and a left $S$-comodule $D$, define the
+underlying cotensor module by the equalizer
+\[
+ C\mathbin{\square_S}D
+ =\ker\left(C\otimes D
+   \xrightarrow{\rho_C\otimes1-1\otimes\rho_D}
+                  C\otimes S\otimes D\right).
+\]
+There are separate questions here: the existence of this module,
+the existence of an additional coaction on it, and whether it
+represents a specified class of balanced pairings. An equalizer in
+modules answers only the first automatically.
+
+The cofree calculation itself needs no flatness:
+\begin{equation}
+ (M\otimes S)\mathbin{\square_S}D\simeq M\otimes D.
+ \label{eq:coalg-cofree-cotensor}
+\end{equation}
+The forward construction is $1_M\otimes\rho_D$, whose image is in
+the equalizer by coassociativity. Applying
+$1_M\otimes\varepsilon\otimes1_D$ gives its inverse there: apply
+this counit map to the equality defining the equalizer. Thus the
+negative margin beside the more ambitious construction on scan~281
+does not invalidate \eqref{eq:coalg-cofree-cotensor}.
+
+When $S$ is cocommutative and flat, the two coactions on $C\otimes D$
+restrict to the same coaction on its cotensor equalizer. The reason
+is precise: tensoring the kernel by $S$ preserves that kernel, and
+coassociativity shows that the proposed coaction takes values there.
+This produces the usual comodule structure and the appropriate
+universal property. Without kernel preservation, the displayed
+formula alone does not produce that structure.
+
+Flatness still does not make tensor product preserve an arbitrary
+intersection. Take the flat primitive coalgebra
+$S=\ZZ\oplus\QQ$ and the subgroups $P_i=2^i\ZZ\subseteq\ZZ$.
+Then
+\[
+ \bigcap_iP_i=0,
+ \qquad
+ \bigcap_i(P_i\otimes S)=0\oplus\QQ
+       \quad\hbox{inside }\ZZ\oplus\QQ.
+\]
+The proposed iterative-intersection inference on scan~283 therefore
+requires an extra argument. This example concerns that inference;
+it does not establish nonexistence of general comodule limits.
+Balanced pairings can instead be expressed by the all-coefficient
+Yoneda equations of the preceding subsections, keeping their
+representability question distinct from a naive equalizer formula.
+\sourceplace{136}{281, 283, 285}
+
+\subsection{A current integral purity obstruction}
+
+The difference between a free submodule and a pure one remains
+visible in current work. A submodule is pure if tensoring its
+inclusion with every module remains injective; over a principal
+ideal domain, a submodule of a flat module is pure precisely when
+the quotient is torsionfree. In the terminology of
+\citet[Definition~3.3, p.~6]{OpsHStelzer2026}, a flat coalgebra is
+pointed when each of its pure simple subcoalgebras is isomorphic to
+the base ring. The exact work considered here is the unrefereed
+arXiv v1 of 1 April 2026. Its complete 28-page text has been examined.
+
+The preprint asserts that grouplikes span a pure free subcoalgebra
+and that the sum of pure simple subcoalgebras splits naturally
+\citep[Lemma~4.5 and Theorem~4.6, p.~8; Theorem~6.4, p.~14]{OpsHStelzer2026}.
+The following finite free example contradicts these integral
+assertions, including their pointed hypothesis.
+
+\begin{example}\label{ex:coalg-nonpure-grouplikes}
+For a prime integer $p$, set
+\[
+ C=\ZZ g\oplus\ZZ e,
+ \quad\varepsilon(g)=1,\quad\varepsilon(e)=0,
+ \quad\Delta(g)=g\otimes g,
+ \quad\Delta(e)=e\otimes g+g\otimes e+p e\otimes e.
+\]
+This is the dual of $\ZZ[t]/(t^2-pt)$, so it is a finite free
+cocommutative counital coalgebra. A counit-one element is $g+ae$;
+comparison of its $e\otimes e$ coefficients gives $a^2=pa$.
+The complete set of grouplikes is consequently
+$\{g,h\}$, where $h=g+pe$. They are linearly independent, but
+\[
+ \ZZ g+\ZZ h=\ZZ g\oplus p\ZZ e,
+ \qquad C/(\ZZ g+\ZZ h)\simeq\ZZ/p.
+\]
+Their span is not pure, and the two distinct grouplikes become equal
+modulo $p$.
+
+To check the exact pointedness convention, a pure rank-two submodule
+of $C$ must be all of $C$. But $C$ is not pure simple, since
+$\ZZ g$ is a proper pure subcoalgebra. A rank-one subcoalgebra
+$\ZZ d$ has $\Delta(d)=a\,d\otimes d$ and $\varepsilon(d)=b$
+with $ab=1$. Thus $ad$ is a grouplike generator, and the only
+possibilities are $\ZZ g$ and $\ZZ h$. Both are pure because
+$(1,0)$ and $(1,p)$ are primitive vectors. Hence $C$ is pointed in
+the stated sense. These two lines are also its pure irreducible
+components, whose sum is still a proper submodule.
+
+There cannot even be a module retraction onto that sum. Such a
+retraction $r$ would satisfy $p r(e)=h-g$. In the basis $g,h$ of
+the sum, the right side has coordinates $(-1,1)$ and is not
+divisible by $p$.
+\end{example}
+
+The faulty specialization step is now explicit. Linear independence
+of distinct grouplikes over the residue field does not ensure that
+distinct integral grouplikes remain distinct after specialization.
+The same example works over a localization of $\ZZ$ in which $p$
+is not inverted. It does not contradict the usual field-valued
+pointed-coalgebra results.
+
+The preprint's final assertion is a fully faithful embedding of an
+$R$-local homotopy category into a homotopy category of simplicial
+pointed flat coalgebras. Its supplied proof invokes the failed
+splitting in Proposition~11.2 to make the free-coalgebra map on
+grouplikes a retract of a weak equivalence, and then uses that
+proposition for the derived unit
+\citep[Theorem~1.1, p.~1; Proposition~11.2 and its following proof,
+p.~25]{OpsHStelzer2026}. The example establishes the failure of the
+specified structural lemmas and this proof step. It does not
+construct a counterexample to the final homotopy embedding itself.
+That distinction is necessary when comparing this recent integral
+proposal with the separately established cochain-recognition theorem.
+\resultstatus{The purity and splitting assertions above are refuted
+under their printed hypotheses by the displayed pointed finite free
+example. The final homotopy assertion is not certified by the examined
+proof and is not itself refuted here.}
+
+\subsection{The coalgebra representing completed simplex forms}
+
+Return to the original construction with $S=k[u]$, primitive
+coproduct, and $\bar S=k$. Its dual coefficient algebra is the
+weight-completed divided-power algebra $\widehat\Gamma_R(T)$,
+where the functional $T$ takes value one at $u$ and zero on all
+other monomials. For the ordered $n$-simplex define
+\begin{equation}
+ \mathcal A_n(R)=
+ \frac{\widehat\Gamma_R(T,X_0,\ldots,X_n)
+       \otimes\Lambda_R(\dd X_0,\ldots,\dd X_n)}
+      {(\sum_iX_i-T,\ \sum_i\dd X_i)_{\mathrm{PD}}}.
+ \label{eq:coalg-simplex-forms}
+\end{equation}
+All displayed variables, including $\dd X_i$, have weight one;
+their exterior degrees are zero and one respectively. Completion is
+in weight. The differential is relative to $\widehat\Gamma_R(T)$,
+so $\dd T=0$. Eliminating $X_0$ and $\dd X_0$ identifies this with
+\[
+ \widehat\Gamma_R(T,X_1,\ldots,X_n)
+       \otimes\Lambda_R(\dd X_1,\ldots,\dd X_n).
+\]
+This is the same marked local model used earlier, now viewed as a
+functor of the ordinary coefficient algebra $R$.
+
+Positive weights justify the substitution: only finitely many
+monomials contribute in any specified weight. Substitution of an
+arbitrary ungraded constant into a completed formal series would
+require a separate convergence or nilpotence hypothesis. The notation
+with double braces in the notebook does not dispense with that
+condition.
+
+The graded PD convention is the one developed in the integral-repair
+section. Free even generators give $\Gamma(M_{\mathrm{even}})$ and
+odd generators give $\Lambda(M_{\mathrm{odd}})$. The relevant even
+PD ideal is the inverse image of the base PD ideal under augmentation,
+not merely the ordinary ideal generated by the even variables:
+$x^{[2]}\notin(x)$ in $\Gamma_{\ZZ}(x)$. If all odd products vanish,
+the restricted inhomogeneous formula is
+$\gamma_n(x+v)=\gamma_n(x)+\gamma_{n-1}(x)v$.
+That extra hypothesis on scan~217 is stronger than ordinary
+supercommutativity and does not remove the earlier integral
+odd-product obstruction.
+\sourceplace{136}{125--135, 215, 217}
+
+Every exterior component of \eqref{eq:coalg-simplex-forms} is a
+product of copies of $R$, naturally in $R$. Its representing module
+is therefore
+\[
+ K_{n,q}=k[U,Y_1,\ldots,Y_n]
+                      \otimes\Lambda^q(y_1,\ldots,y_n).
+\]
+The basis $U^bY_1^{a_1}\cdots Y_n^{a_n}y_I$ extracts the coefficient
+of $T^{[b]}X_1^{[a_1]}\cdots X_n^{[a_n]}\dd X_I$.
+Coefficient-natural multiplication gives the graded coalgebra
+structure, the differential gives a codifferential, and the specified
+even divided powers give their copower maps. These statements use
+the representing functor, not reflexivity of an infinite module.
+
+Simplex pullback makes $K_{n,*}$ cosimplicial. For a simplicial set
+$X$, form
+\begin{equation}
+ K_*(X)=\colim_{\sigma\in\Delta/X}K_{\dim\sigma,*}.
+ \label{eq:coalg-forms-colimit}
+\end{equation}
+Then compatible forms on $X$ are exactly
+\[
+ \mathcal A^*(X;R)=\Hom_k(K_*(X),R).
+\]
+The coalgebra and copower structures pass through this colimit.
+As a functor of $X$, it preserves arbitrary colimits. Its integral
+version also gives $K_*(X;k)=K_*(X;\ZZ)\otimes k$, because both the
+explicit local construction and colimits commute with scalar
+extension. The structural map $\bar S\to K_*(X)$ need not be
+injective: for $X=\varnothing$, the target is zero. The notebook
+already isolates this exception on scan~129.
+
+There is a useful coordinate-free check on the quotient in
+\eqref{eq:coalg-simplex-forms}. Before imposing its degree-zero
+relation, the dual polynomial variables are $U,Y_0,\ldots,Y_n$.
+The quotient dual is the subalgebra generated by
+\[
+ Z_i=U+Y_i\quad(0\leq i\leq n).
+\]
+It is the common kernel of all positive Hasse derivatives in the
+direction $\sum_i\partial_{Y_i}-\partial_U$. In coordinates
+$(U,Z_0,\ldots,Z_n)$, this is minus the $U$ direction. A polynomial
+in that common kernel is independent of $U$: take the highest
+$U$ exponent and apply the Hasse derivative of that order. Using
+only the first ordinary derivative would fail in characteristic
+$p$, since $U^p$ has zero ordinary derivative.
+
+For exterior degree, let
+\[
+ W=\ker\bigl(k^{n+1}\xrightarrow{\sum}k\bigr).
+\]
+The annihilator of the exterior relation $\sum\dd X_i=0$ is
+$\Lambda W$, equivalently the kernel of contraction by the sum
+functional. The module $W$ has rank $n$, and the ordered vertices
+give its top generator
+\[
+ b_n=(y_1-y_0)\wedge\cdots\wedge(y_n-y_0).
+\]
+It pairs to one with $\omega_n=\dd X_1\wedge\cdots\wedge\dd X_n$.
+Consequently $K_{n,n}=k[Z_0,\ldots,Z_n]b_n$. This supplies a typed
+orientation for the uncertain top-exterior indices on scan~139.
+
+\subsection{Integral Stokes maps and their dual polynomials}
+
+Use the standard boundary of the ordered simplex,
+$\partial=\sum_{i=0}^n(-1)^i\delta_i$, where $\delta_i$ omits
+vertex $i$. The orientation form is $\omega_n$ just defined.
+There is a coefficient-linear integration map characterized by
+\begin{equation}
+ \pi_n\left(X_0^{[a_0]}\cdots X_n^{[a_n]}\omega_n\right)
+       =T^{[n+\sum_i a_i]}.
+ \label{eq:coalg-pd-integration}
+\end{equation}
+In the eliminated coordinates its complete formula is
+\[
+ \pi_n\left(T^{[b]}X_1^{[a_1]}\cdots X_n^{[a_n]}\omega_n\right)
+ =\binom{b+n+\sum_i a_i}{b}
+          T^{[b+n+\sum_i a_i]}.
+\]
+This is a well-defined map on the free completed weight components.
+The formula with all $n+1$ barycentric coordinates agrees with it:
+expand $X_0^{[a_0]}=(T-\sum_{i>0}X_i)^{[a_0]}$ and use the divided
+binomial identities. Equivalently, the coefficient identity follows
+from the generating function for complete homogeneous polynomials
+computed below. Every coefficient is an integer.
+
+Over $\QQ$ this is ordinary integration on the affine simplex of
+size $T$. On the unit simplex, repeated one-variable integration gives the Dirichlet
+integral
+\[
+ \int_{\Delta^n}\prod_{i=0}^n x_i^{a_i}\,
+             \dd x_1\cdots\dd x_n
+ =\frac{\prod_i a_i!}{(n+\sum_i a_i)!}.
+\]
+Dividing the monomial by its individual factorials yields
+\eqref{eq:coalg-pd-integration}. Thus the integer called
+$\gamma_{a_0,\ldots,a_{n-1}}$ on scan~141 is one. With the
+source's alternative ordered volume form
+$\dd X_0\wedge\cdots\wedge\dd X_{n-1}$, the standard simplex
+orientation introduces $(-1)^n$. One must change the boundary
+convention with it rather than drop that sign.
+
+\begin{proposition}\label{prop:coalg-integral-stokes}
+For the conventions above and $n\geq1$,
+\[
+ \pi_n(\dd\eta)=
+     \sum_{i=0}^n(-1)^i\pi_{n-1}(\delta_i^*\eta).
+\]
+The identity holds integrally and in every coefficient ring.
+\end{proposition}
+
+\begin{proof}
+It is enough, up to permuting the vertices and the resulting exterior
+sign, to take
+$\eta=\prod_iX_i^{[a_i]}\dd X_2\wedge\cdots\wedge\dd X_n$.
+Since $X_0=T-\sum_{i>0}X_i$, differentiation in the missing $X_1$
+direction gives one term when $a_1>0$ and its negative when
+$a_0>0$. The left side is therefore
+\[
+ \bigl(\mathbf1_{a_1>0}-\mathbf1_{a_0>0}\bigr)
+                     T^{[n-1+\sum_i a_i]}.
+\]
+Every boundary face except $0$ and $1$ kills one of the exterior
+factors. The two remaining faces contribute
+\[
+ \bigl(\mathbf1_{a_0=0}-\mathbf1_{a_1=0}\bigr)
+                     T^{[n-1+\sum_i a_i]},
+\]
+which is the same expression. These monomial forms span after
+eliminating $X_0$, so linearity proves the identity. The weight
+completion is harmless because the argument is finite in every
+weight.
+\end{proof}
+
+Let $h_r(Z_0,\ldots,Z_n)=\sum_{a_0+\cdots+a_n=r}Z_0^{a_0}\cdots
+Z_n^{a_n}$ for $r\geq0$, and set $h_r=0$ for $r<0$. The dual Stokes
+map has the especially simple form
+\begin{equation}
+ \kappa_n:k[u]\longrightarrow K_{n,n},\qquad
+ \kappa_n(u^m)=h_{m-n}(Z_0,\ldots,Z_n)b_n.
+ \label{eq:coalg-dual-stokes}
+\end{equation}
+Indeed the pairing of $X_0^{[a_0]}\cdots X_n^{[a_n]}$ with
+$Z_0^{a_0}\cdots Z_n^{a_n}$ is one, so
+\eqref{eq:coalg-pd-integration} gives exactly these coefficients.
+For an explicit verification in the eliminated coordinates, use
+\[
+ \prod_{i=0}^n\frac1{1-(U+Y_i)z}
+ \quad\text{with }Y_0=0.
+\]
+Expanding each factor first in $Y_i$ makes the coefficient of
+$U^bY_1^{a_1}\cdots Y_n^{a_n}z^{b+\sum a_i}$ equal to
+$\binom{n+b+\sum a_i}{b}$, precisely the coefficient in the
+second integration formula.
+
+For example, $\kappa_1(u^2)=(Z_0+Z_1)b_1$ and
+$\kappa_2(u^2)=b_2$. The latter corresponds to
+$\pi_2(\dd X_1\wedge\dd X_2)=T^{[2]}$, whose rational value is
+$T^2/2$, not $T^2$. Also
+$\pi_2(T\dd X_1\wedge\dd X_2)=3T^{[3]}$.
+These small cases fix the factorial normalization.
+
+Dualizing Stokes gives
+$\dd^\vee\kappa_n=\sum_i(-1)^iK(\delta_i)\kappa_{n-1}$.
+Passing through \eqref{eq:coalg-forms-colimit} therefore gives a
+chain map from simplicial chains with coefficients $k[u]$ into
+$K_*(X)$. It factors through normalized chains: a degenerate
+$n$-simplex factors through a simplex of dimension below $n$, whose
+exterior degree $n$ vanishes. This is the integral chain-level map
+sought on scan~137. Its construction alone does not prove every
+proposed reconstruction or multiplicative recognition assertion;
+those require the separate comparison and derived arguments.
+\sourceplace{136}{137, 139, 141}
+
+\subsection{Exterior simplex complexes and what they represent}
+
+Write $\Phi_n=k^{n+1}$, with vertex basis $e_0,\ldots,e_n$,
+$T_n=\sum e_i$, and $\Psi_n=\Phi_n/kT_n$. An ordinal map acts on
+$\Phi$ by pullback of functions on the vertices. The exterior
+cochain complex of the simplex is
+\[
+ C^m(\Delta^n;k)=\Lambda^{m+1}\Phi_n,
+ \qquad \dd=T_n\wedge(-).
+\]
+For fixed $m$, regard this as a simplicial module in $n$. Its
+normalization uses
+$N_n=\bigcap_{i=1}^n\ker d_i$ and boundary $d_0$, as in the earlier
+normalization section.
+
+There is an explicit disk calculation. A basis wedge lies in
+$\ker d_i$ exactly when it contains $e_i$. To lie in every kernel
+for $i=1,\ldots,n$, it must contain all those $n$ vertices. Therefore
+\begin{equation}
+ N_n\bigl(\Lambda^{m+1}\Phi\bigr)=
+ \begin{cases}
+ k(e_0\wedge\cdots\wedge e_m),&n=m,\\
+ k(e_1\wedge\cdots\wedge e_{m+1}),&n=m+1,\\
+ 0,&\text{otherwise}.
+ \end{cases}
+ \label{eq:coalg-exterior-disk}
+\end{equation}
+The zeroth face carries the second displayed basis to the first.
+The remaining cochain differential carries the basis at $(n,m)=(m+1,m)$
+to $e_0\wedge\cdots\wedge e_{m+1}$ in bidegree $(m+1,m+1)$.
+Thus the normalized double array consists of two adjacent diagonals
+with these identity maps. This is the concrete calculation behind
+the diagrams on scans~338 and~341.
+
+It does not imply that every additive functor is determined by its
+values on these disks. The functor $H_0N$ and the zero functor both
+vanish on all the acyclic objects
+$\Lambda^{m+1}\Phi$, but they differ on the constant simplicial
+module $k$ when $k\ne0$. Additional exactness or representability
+hypotheses are essential to the broader statement proposed on
+scan~339.
+
+For representable functors there is a direct answer. If $X$ is a
+simplicial set, let
+\[
+ F_X(M)=\Hom_{s\operatorname{Mod}_k}(k[X],M).
+\]
+Evaluation $M\mapsto M_n$ is represented by $k[\Delta^n]$.
+The ordinary Yoneda lemma therefore gives
+\begin{equation}
+ \operatorname{Nat}_k(F_X,\operatorname{ev}_n)
+ \simeq\Hom_{s\operatorname{Mod}_k}(k[\Delta^n],k[X])
+ \simeq k[X_n].
+ \label{eq:coalg-simplex-yoneda}
+\end{equation}
+This holds for every $X$, including infinite simplicial sets.
+Evaluation on a single exterior cochain model can instead introduce
+a double-dual map; its invertibility needs the appropriate finite
+projectivity. The full-functor identity
+\eqref{eq:coalg-simplex-yoneda} avoids that unsupported replacement.
+
+For finite simplices, finite free chain/cochain duality and
+Dold--Puppe normalization give a useful special case:
+\begin{equation}
+ \Hom_{\operatorname{Ch}}\bigl(C^*(\Delta^m;k),C^*(\Delta^n;k)\bigr)
+       \simeq k[\Hom_\Delta([n],[m])].
+ \label{eq:coalg-simplex-chainmaps}
+\end{equation}
+Indeed duality turns the left side into maps of normalized chain
+complexes from $k[\Delta^n]$ to $k[\Delta^m]$; normalization is fully
+faithful; and the representable simplex evaluates the target in
+degree $n$
+\citep[Theorem~3.6 and Corollary~3.8, pp.~219--225]{OpsHDoldPuppe1961}.
+The reversal of $m,n$ is part of the cochain convention.
+
+An arbitrary map in \eqref{eq:coalg-simplex-chainmaps} is a linear
+combination of simplex maps, not necessarily the exterior extension
+of its degree-zero part. On a triangle choose
+$\Phi_2=kT\oplus L$, where $L$ is free of rank two. Set a cochain
+map to be the identity on $C^0$, the projection
+\[
+ C^1=(T\wedge L)\oplus\Lambda^2L\longrightarrow T\wedge L
+\]
+in degree one, and zero in degree two. It commutes with $T\wedge$
+in both degrees. Exterior extension of its degree-zero identity
+would instead be the identity in all degrees.
+
+There is also an exact coefficient condition for recovering an
+actual simplex from a multiplicative transformation. Write an
+element of $k[X_n]$ as $c=\sum_xa_xx$, with finite support.
+Testing multiplication on two independent universal families of
+variables gives
+\[
+ a_x^2=a_x,\qquad a_xa_y=0\ (x\ne y),
+ \qquad\sum_xa_x=1.
+\]
+These are exactly the equations saying that $c$ is grouplike in
+the diagonal coalgebra $k[X_n]$. If $k$ is nonzero and connected,
+one coefficient is one and all others are zero, so the
+transformation is evaluation at a unique simplex. For a
+disconnected ring it can choose different simplices on different
+idempotent components. For example, over $k=k_1\times k_2$,
+$(1,0)x+(0,1)y$ is grouplike even when $x\ne y$.
+The coefficient hypothesis cannot be omitted from the unqualified
+identification proposed on scan~343.
+\sourceplace{136}{337--343}
+
+The simplicial circle makes the limits involved visible. For
+$S^1=\Delta^1/\partial\Delta^1$,
+\[
+ F_{S^1}(M)=\ker(d_0-d_1:M_1\to M_0).
+\]
+For $M=\Phi$, this is $kT_1$. For $M=\Phi\otimes\Phi$, write the
+four degree-one coefficients as $a_{ij}$. The only condition is
+$a_{00}=a_{11}$, so the equalizer is free of rank three. Thus
+\[
+ F_{S^1}(\Phi)\otimes F_{S^1}(\Phi)
+       \longrightarrow F_{S^1}(\Phi\otimes\Phi)
+\]
+is not an isomorphism over a nonzero ring: its source has rank one
+and maps to the line generated by $T_1\otimes T_1$.
+
+The corresponding exterior cochain equalizer is $k$ in degrees zero
+and one with zero differential. A map from it to $C^*(\Delta^n;k)$
+sends its degree-zero generator to $\alpha T_n$ and its degree-one
+generator to $T_n\wedge\beta$, where
+$\alpha\in k$ and $\beta\in\Phi_n/kT_n$. These parameters compute
+the final circle diagram on scan~345. They describe linear cochain
+maps; additional multiplicative requirements are separate equations.
+
+\subsection{An affine parameter space and an integral disk decomposition}
+
+The marked linear maps from one simplex module to another form
+\[
+ P_n^m=\{u:\Phi_m\to\Phi_n\mid u(T_m)=T_n\}.
+\]
+Evaluation at $T_m$ is a split surjection
+$\Hom(\Phi_m,\Phi_n)\to\Phi_n$. Its kernel is canonically
+$\Hom(\Psi_m,\Phi_n)$. Hence $P_n^m$ is a torsor under this
+additive module, of rank $m(n+1)$. Choose arbitrary vectors
+$v_1,\ldots,v_m$ as the values of $e_1,\ldots,e_m$, and set
+$u(e_0)=T_n-\sum_{i>0}v_i$. This identifies the fiber, after a
+chosen origin, with $\AA_k^{m(n+1)}$ over every scalar extension.
+\hispassage{coalgebras-affine-fiber}
+
+For $m=n=1$ the matrix is
+\[
+ \begin{pmatrix}a&1-a\\c&1-c\end{pmatrix},\qquad a,c\in k.
+\]
+Its rows sum to one, exactly the marked-vector condition. To be a
+map of the finite function algebras $k^2$, each row must additionally
+consist of orthogonal idempotents. Over a nonzero connected ring, each row
+then chooses one vertex. Neither this condition nor preservation of
+all coalgebra or PD structure follows from the affine torsor
+calculation. Exterior extension does, however, give a cochain map,
+since $u(T_m)=T_n$ makes it commute with wedge by $T$.
+
+The rank of $\Psi_m$ is $m$, so the inserted identification using
+$m+1$ in the source cannot give the correct dimension. The question
+later on that page about commuting a Hom-object with a simplex
+colimit, up to isomorphism or homotopy equivalence, remains a
+different question; this affine calculation does not prove it.
+\sourceplace{136}{345}
+
+The earlier rank calculation can now be completed, with a precise
+distinction between existence of a splitting and a preferred
+formula. For $p,q,N\geq0$, divided and exterior monomial bases give
+\begin{align}
+ \rank\bigl(\Gamma^p\Phi_N\otimes\Lambda^q\Psi_N\bigr)
+   &=\binom{N+p}{p}\binom Nq\nonumber\\
+   &=\binom{p+q}{p}\binom{N+p}{p+q}.
+ \label{eq:coalg-rank-product}
+\end{align}
+When $N\geq q$, cancellation of the factorials proves the second
+line; when $N<q$, both sides are zero. This is a calculation of
+integer ranks, not division by factorials in $k$.
+
+Put $\varphi_r(N)=\binom Nr$, with $\varphi_r=0$ for $r<0$, and
+let $\tau P(N)=P(N+1)$. Pascal's identity says
+$\tau\varphi_r=\varphi_r+\varphi_{r-1}$. Thus
+\[
+ \tau^a\varphi_r=\sum_{i=0}^a\binom ai\varphi_{r-i}.
+\]
+The square and cube give the source's coefficients $1,2,1$ and
+$1,3,3,1$. For $p\geq1$, equation
+\eqref{eq:coalg-rank-product} becomes
+\begin{equation}
+ \binom{p+q}{p}\sum_{i=0}^{p-1}
+       \binom{p-1}{i}\binom{N+1}{p+q-i}.
+ \label{eq:coalg-rank-exterior}
+\end{equation}
+The terms are the ranks of exterior simplex disks. For $p=2,q=1$
+and $N=2$, this is $12=3(1+3)$: three copies each of
+$\Lambda^3(k^3)$ and $\Lambda^2(k^3)$.
+
+\begin{proposition}\label{prop:coalg-exterior-decomposition}
+For $p>0$ and $q\geq0$, there is a noncanonical isomorphism of
+simplicial $k$-modules
+\[
+ \Gamma^p\Phi\otimes\Lambda^q\Psi
+ \simeq
+ \bigoplus_{r=q+1}^{p+q}
+   (\Lambda^r\Phi)^{{\oplus}
+      \binom{p+q}{p}\binom{p-1}{p+q-r}}.
+\]
+It can be chosen over $\ZZ$ and then extended to every $k$.
+This is an isomorphism of the fixed simplicial modules; no
+compatibility with all marked-module maps, products or copowers is
+asserted.
+\end{proposition}
+
+\begin{proof}
+Work first over $\ZZ$. The explicit simplicial contraction of
+$\Phi$ is preserved by the reduced functor $\Gamma^p$, since $p>0$.
+A functor preserves a specified simplicial homotopy by applying it
+to all its component maps
+\citep[Theorem~1.15, p.~209]{OpsHDoldPuppe1961}. Tensoring that homotopy with the
+degeneracies of $\Lambda^q\Psi$ gives a contraction of
+$M=\Gamma^p\Phi\otimes\Lambda^q\Psi$.
+
+Each normalized term $N_jM$ is a direct summand of a finite free
+abelian group and hence is finite free. Normalization gives
+\[
+ \rank M_N=\sum_{j=0}^N\binom Nj\rank N_jM.
+\]
+The rank polynomial on the left has degree at most $p+q$. Uniqueness
+of the binomial expansion makes $\rank N_jM=0$ for $j>p+q$; thus
+$N(M)$ is bounded. Its contraction makes it acyclic. Its boundary
+groups are subgroups of finite free abelian groups, hence free, and
+the sequences
+\[
+ 0\longrightarrow B_j\longrightarrow N_jM
+       \longrightarrow B_{j-1}\longrightarrow0
+\]
+split. Choosing their splittings and bases decomposes $N(M)$ into
+identity disks. By \eqref{eq:coalg-exterior-disk}, those disks
+denormalize to the $\Lambda^r\Phi$. Their multiplicities are uniquely
+determined by the linearly independent polynomials
+$\binom{N+1}{r}$, and \eqref{eq:coalg-rank-exterior} gives exactly
+the displayed integers. All these chosen integral isomorphisms
+remain isomorphisms after base change, which commutes with the
+finite free divided and exterior constructions.
+\end{proof}
+
+This separate contractibility argument is what upgrades a rank
+pattern to a splitting. Ranks alone would not suffice: the two
+complexes $\ZZ\xrightarrow0\ZZ$ and
+$\ZZ\xrightarrow2\ZZ$ have the same ranks and different homology.
+The case $p=0$ is excluded from the contraction argument; it remains
+$\Lambda^q\Psi$ and is not covered by the displayed disk formula.
+\sourceplace{136}{337--341}
+
+\subsection{Operators, total weight and a section with a factor}
+
+On $\Gamma(\Phi)\otimes\Lambda(\Phi)$ write $X_i$ for the divided
+variables and $\dd X_i$ for the exterior variables. Define
+$\dd(X_i^{[r]})=X_i^{[r-1]}\dd X_i$; let $\delta$ be the odd
+contraction with $\delta(\dd X_i)=X_i$ and $\delta(X_i)=0$; put
+$T=\sum_iX_i$, let $\lambda$ be exterior multiplication by
+$\dd T$, and let $\mu_r$ be multiplication by $T^{[r]}$ for
+$r\geq0$, with $\mu_{-1}=0$.
+Finally $\Theta$ multiplies a monomial by its total divided plus
+exterior weight.
+
+The operator relations are
+\begin{align}
+ \dd^2=\delta^2=\lambda^2&=0,
+ &\dd\delta+\delta\dd&=\Theta,\nonumber\\
+ \dd\lambda+\lambda\dd&=0,
+ &\delta\lambda+\lambda\delta&=\mu_1,\nonumber\\
+ [\dd,\mu_r]&=\mu_{r-1}\lambda,
+ &[\delta,\mu_r]=[\lambda,\mu_r]&=0,\label{eq:coalg-operators}\\
+ [\Theta,\dd]=[\Theta,\delta]&=0,
+ &[\Theta,\lambda]&=\lambda,\nonumber\\
+ [\Theta,\mu_r]&=r\mu_r,
+ &\mu_r\mu_s&=\binom{r+s}{r}\mu_{r+s}.
+ \nonumber
+\end{align}
+The first row follows on generators and then by the graded Leibniz
+rule. For the Euler identity, in one variable
+\[
+ \delta\dd(X^{[a]})=aX^{[a]},\qquad
+ \dd\delta(X^{[a]}\dd X)=(a+1)X^{[a]}\dd X.
+\]
+Tensoring these calculations adds the weights. The second row is
+the differential or contraction applied to the factor $\dd T$.
+In particular $\delta(\dd T)=T$, not one. The remaining rows follow
+by differentiating $T^{[r]}$ or counting its weight. They fix the
+ambiguous signs and the marginal scalar in the notebook.
+
+For a finite divided-power polynomial $f(T)$, the same formulas read
+\[
+ [\dd,\mu_f]=\mu_{f'}\lambda,
+ \qquad [\Theta,\mu_f]=\mu_{\Theta f}.
+\]
+They reduce every word in these operators to a sum of terms
+\[
+ \mu_f\lambda^a\dd^b\delta^c\Theta^r,
+ \qquad a,b,c\in\{0,1\},\quad r\geq0.
+\]
+To see termination, move multiplication operators left and $\Theta$
+right, then order $\lambda,\dd,\delta$. Each exchange decreases the
+number of out-of-order pairs, while its correction has shorter
+length; adjacent multiplication operators combine, and squares of
+the three odd operators vanish. This proves a spanning statement.
+It does not prove linear independence. For example, in
+characteristic $p$, the actual weight operator satisfies
+$\Theta^p=\Theta$ on every monomial, already supplying a relation
+among these ordered expressions.
+
+The final proposed section involves the pointwise multiplication
+on $\Phi_n=k^{n+1}$. There is a natural degree-one section
+\[
+ s(\varphi\otimes\bar\psi)
+   =\varphi\otimes\psi-(\varphi\psi)\otimes T
+ \quad:\quad\Phi\otimes\Psi\longrightarrow\Phi\otimes\Phi.
+\]
+Replacing $\psi$ by $\psi+aT$ changes both terms by the same
+amount, so this is well defined. Projection of its second factor
+to $\Psi$ is the identity. Its polynomial extension in $\varphi$
+gives a map
+\[
+ L_p:\Gamma^p\Phi\otimes\Psi\longrightarrow\Gamma^p\Phi\otimes\Phi,
+ \qquad
+ L_p(\varphi^{[p]}\otimes\bar\psi)
+   =\varphi^{[p-1]}s(\varphi\otimes\bar\psi).
+\]
+For a divided monomial $\prod_i\varphi_i^{[q_i]}$ of total weight
+$p$, polarization gives the sum in which the $i$th term is
+$s(\varphi_i\otimes\bar\psi)$ multiplied by the monomial with
+that exponent lowered by one. After projection, that term is
+$q_i$ times the original monomial. Consequently
+\begin{equation}
+ (1\otimes q)L_p=p\,\id.
+ \label{eq:coalg-polarized-factor}
+\end{equation}
+This construction is a section after $p$ is inverted.
+
+There is no automatic integral division of its formula. For $p=2$
+and $\Phi_1=\ZZ e_0\oplus\ZZ e_1$, take
+$\bar\psi=\bar e_1$. Since $e_0e_1=0$ pointwise, polarization gives
+\[
+ L_2(e_0e_1\otimes\bar e_1)
+       =e_0e_1\otimes(e_1-e_0),
+\]
+whose coefficients are not divisible by two in the free target.
+On the other hand,
+$L_2(e_0^{[2]}\otimes\bar e_1)=2e_0^{[2]}\otimes e_1$,
+which vanishes modulo two although its input remains nonzero.
+These computations explain the coefficient problem in the proposed
+formula.
+
+They do not exclude a different integral section of the fixed
+simplicial sequence. In fact
+\[
+ 0\longrightarrow\Gamma^p\Phi
+   \xrightarrow{\,1\otimes T\,}\Gamma^p\Phi\otimes\Phi
+   \longrightarrow\Gamma^p\Phi\otimes\Psi\longrightarrow0
+\]
+does split as simplicial modules for $p>0$. Over $\ZZ$, its normalized
+quotient is a sum of free identity disks by
+Proposition~\ref{prop:coalg-exterior-decomposition}, hence is
+projective in the category of nonnegative complexes. Splitting
+there and denormalizing gives an integral section, and scalar
+extension gives one over every $k$. This is a noncanonical choice,
+not division of $L_p$, and it is not claimed compatible with every
+additional marked algebra structure. The original question about a
+preferred operation must retain that distinction.
+\sourceplace{136}{346}
+
+The construction has now separated several kinds of recovery:
+all-coefficient Yoneda gives exact algebraic representation;
+continuous dual actions recover free coalgebra comodules; Stokes
+gives an integral chain map; and normalized contractions give
+noncanonical linear splittings. The proposed reconstruction of all
+multiplicative information on scans~017--018 and~345 requires more
+than any one of these statements. The operation classifications
+beginning on scans~162,164,166 belong to the subsequent treatment of
+automorphisms, where their missing equations and integral coefficients
+can be tested directly.
+
+\bibliographystyle{apacite}
+\bibliography{work/book/a_08_operations_coalgebras}
+\end{document}

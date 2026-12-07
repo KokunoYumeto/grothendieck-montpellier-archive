@@ -1,0 +1,1229 @@
+% Complete mathematical unit O7: integral shadows and their derived recovery.
+\section{Integral cochains through their divided-power shadows}
+\label{sec:operations-shadows}
+
+The weight of a divided-power form records information that ordinary
+form degree cannot retain. Let \(k\) be a commutative ring and put
+\[
+ S=\Gamma_k(T)=\bigoplus_{n\ge0}k e_n,
+ \qquad e_n=T^{[n]},\qquad
+ e_a e_b=\binom{a+b}{a}e_{a+b}.
+\]
+For a simplicial set \(X\), the fixed-weight comparison established
+in the section on divided-power forms identifies the weight-\(w\)
+form complex with good truncation of ordinary cochains through
+degree \(w\) \citep[\S7, pp.~269--271]{OpsGCartan1976}.
+Consequently, in a fixed cohomological degree \(q\),
+the available coefficient copies start at weight \(q\):
+\begin{equation}
+ \label{eq:shadows-cohomology-tail}
+ H^q(C_{\mathrm{gr}}(X))
+ \simeq \bigoplus_{w\ge q}H^q(X;k)e_w,
+ \qquad
+ C_{\mathrm{gr}}(X)=\bigoplus_{w\ge0}A^{w,\bullet}(X).
+\end{equation}
+This is a graded direct sum. Its weight components may themselves
+involve products over infinitely many simplices. Replacing the sum
+over weights by a completed product changes the object.
+
+The expression on the right of
+\eqref{eq:shadows-cohomology-tail} is called a \emph{shadow} of
+\(H^q(X;k)\). Its transition maps involve binomial coefficients,
+many of which vanish in a field of positive characteristic. The
+first problem is therefore algebraic: can the coefficient module
+still be recovered from the entire tail? The answer is yes over
+every commutative ring. Recovering the cochain complex, its product
+and all its coherent operations requires further arguments. The
+notebook reaches that distinction explicitly when it retains a
+right adjoint that may fail to be exact.
+
+\subsection{The binomial arithmetic of a tail}
+\label{subsec:shadows-binomial}
+
+Write \(c_{a,b}=\binom{a+b}{a}\). If
+\(n=\sum_j n_jp^j\) is the base-\(p\) expansion, then
+\[
+ (1+z)^n\equiv\prod_j(1+z^{p^j})^{n_j}\pmod p.
+\]
+Taking the coefficient of \(z^m\) gives
+\(\binom nm\equiv\prod_j\binom{n_j}{m_j}\pmod p\).
+In particular \(c_{a,b}\) is prime to \(p\) precisely when adding
+\(a\) and \(b\) causes no base-\(p\) carry. Two consequences will
+be used repeatedly:
+\begin{equation}
+ \label{eq:shadows-endpoint}
+ \binom{p^r-1}{b}\equiv(-1)^b\pmod p
+ \quad(0\le b\le p^r-1),
+ \qquad
+ \gcd_{n\ge N}\binom ni=1
+ \quad(N,i\ge0).
+\end{equation}
+For the first, every digit of \(p^r-1\) is \(p-1\).
+For the second, any proposed prime divisor of the gcd is excluded
+by choosing a sufficiently large endpoint \(p^r-1\). Thus a finite
+integer linear combination of the displayed binomial coefficients
+equals one. No division in the coefficient group is involved.
+
+The finite argument in the manuscript is slightly more economical
+than requiring a whole compatible family. Fix \(N\ge0\), choose
+\(e\) with \(p^e\ge N+1\), and retain only the indices
+\[
+ I=\{N\}\cup\{N+p^\varepsilon:0\le\varepsilon\le e\}.
+\]
+Suppose \(E\) is a \(\ZZ_{(p)}\)-module and
+\(\binom ji(x_j-x_i)=0\) for \(i=N,N+1\) and \(j\in I\),
+\(j>i\). Then \(x_N=x_{N+1}\).
+Indeed, set \(s=v_p(N+1)\), so \(s\le e\). If \(s=0\),
+the equation with \(j=N+1\) suffices. If \(s>0\), the first
+\(s\) digits of \(N\) are \(p-1\), and its next digit is at
+most \(p-2\). Hence both
+\[
+ \binom{N+p^s}{N}=c_{N,p^s},
+ \qquad
+ \binom{N+p^s}{N+1}=c_{N+1,p^s-1}
+\]
+are units in \(\ZZ_{(p)}\). The two equations identify each of
+\(x_N,x_{N+1}\) with \(x_{N+p^s}\). Removing the initial digit
+\(p-1\) instead gives the manuscript's induction from \(N\) to
+\((N+1)/p-1\); the same two unit tests drive both proofs.
+
+The conclusion concerns adjacent values. It does not say that all
+values on the finite set \(I\) agree. Over \(\FF_2\), take
+\(N=2,e=2\). The allowed indices are \(2,3,4,6\). The coefficients
+\(\binom32\) and \(\binom62\) are odd, whereas
+\(\binom42,\binom43,\binom63\) are even. Thus
+\(x_2=x_3=x_6=0,x_4=1\) satisfies the hypotheses. The French
+margin records exactly this limitation.
+
+\begin{theorem}[Binomial rigidity]
+ \label{thm:shadows-binomial-rigidity}
+Let \(E\) be an abelian group and \(N\ge0\). If a family
+\((x_n)_{n\ge N}\) satisfies
+\[
+ \binom mn(x_m-x_n)=0\qquad(m>n\ge N),
+\]
+then it is constant.
+\end{theorem}
+
+\begin{proof}
+Localize the group at each prime \(p\). The finite argument proves
+\(x_N=x_{N+1}\), and applying it successively proves equality of
+every pair of adjacent values. A group element vanishing after
+localization at every prime is zero. More explicitly, if a nonzero
+element has finite order, a prime dividing that order detects it;
+an element of infinite order survives every such localization.
+\end{proof}
+
+\hispassage{shadows-binomial}
+\sourceplace{136}{020--025}
+
+A shifted version is needed to recover missing low degrees. Fix
+\(i\ge0\), and index a family by \(n\ge N\ge i\). Suppose
+\begin{equation}
+ \label{eq:shadows-shift-family}
+ c_{\ell,n}\xi_n=c_{\ell,n-i}\xi_{n+\ell}
+ \qquad(n\ge N,\ \ell\ge0).
+\end{equation}
+Then there is a unique \(\xi\in E\) with
+\begin{equation}
+ \label{eq:shadows-shift-solution}
+ \xi_n=\binom ni\xi.
+\end{equation}
+Here is a proof that also makes the reconstruction effective. The
+factorial identity
+\begin{equation}
+ \label{eq:shadows-factorial-identity}
+ \binom{n+\ell}{\ell}\binom ni
+ =\binom{n+\ell}{i}\binom{n+\ell-i}{\ell}
+\end{equation}
+first shows that the proposed solution satisfies the equations.
+For two indices \(n,n'\), localize at a prime \(p\) and choose
+\(K=p^r-1\) larger than both. The equations relating each index
+to \(K\) have left coefficients
+\(u=\binom Kn\), \(u'=\binom K{n'}\), both units. With
+\(a=\binom{K-i}{K-n}\) and
+\(a'=\binom{K-i}{K-n'}\), they read
+\(u\xi_n=a\xi_K\), \(u'\xi_{n'}=a'\xi_K\).
+Identity~\eqref{eq:shadows-factorial-identity} gives
+\[
+ uu'\left(\binom ni\xi_{n'}-\binom{n'}i\xi_n\right)=0.
+\]
+Since this works at every prime, the expression in parentheses is
+zero in \(E\). Choose finitely many integers \(b_j\) and indices
+\(n_j\ge N\) such that \(\sum_jb_j\binom{n_j}i=1\).
+Then \(\xi=\sum_jb_j\xi_{n_j}\) gives
+\eqref{eq:shadows-shift-solution}; the same identity proves uniqueness.
+The common endpoint replaces the cancelled carry-by-carry
+calculations while retaining their integral content.
+
+\resultstatus{The primary coefficient-recovery assertions are proved
+for arbitrary abelian groups. The shifted statement uses actual
+indices \(n\ge i\).}
+\sourceplace{136}{027--034}
+
+Hua's unrefereed preprint, version~3 of 24~November~2026, presents
+these arithmetic statements as Theorems~69.1--69.2 and
+Lemmas~69.3--69.6 \citep[pp.~351--352]{OpsGHua2026}.
+Its extension to \(N<i\), using truncated subtraction in
+\eqref{eq:shadows-shift-family}, needs a separate printed-proof
+argument. The replacement of \(c_{K-n,n-i}\) by
+\(\binom{K-i}{K-n}\) is invalid for \(n<i\).
+The extended conclusion remains true: the hypotheses then force
+the family to vanish. The allowed index \(n=i\) gives
+\(\xi_r=\binom ri\xi_i\) for \(r\ge i\), whereas the index
+\(N\) gives \(\binom rN\xi_N=\binom ri\xi_i\).
+Taking the \(i\)-th forward difference gives \(\xi_i=0\).
+For \(N\le n<i\), the \(n\)-th forward difference of
+\(\binom rn\xi_n=0\) gives \(\xi_n=0\).
+This checks the enlarged mathematical statement without claiming
+an execution or audit of its Lean code. In a graded free module,
+generators below its starting degree are simply absent.
+
+\subsection{Four adjoints, with their directions visible}
+\label{subsec:shadows-four-adjoints}
+
+For the moment let \(S\) be any nonnegatively graded ring.
+Write \(\mathcal M=\operatorname{Gr}_{\ZZ}(S)\), with degree-zero
+morphisms, and let \(\mathcal M_N\) be its full subcategory of
+objects supported in weights at least \(N\). A weight shift is
+\(P[a]_j=P_{j+a}\), so \(S[-j]\) has its free generator in
+weight \(j\). Weight shifts here are distinct from shifts of
+cochain complexes.
+
+The high-weight inclusion \(i_N:\mathcal M_N\to\mathcal M\)
+belongs to the adjoint chain
+\begin{equation}
+ \label{eq:shadows-four-adjoints}
+ q_N\dashv i_N\dashv\tau_N\dashv\varphi_N.
+\end{equation}
+The first and third functors are concrete:
+\[
+ q_NP=P\big/S\!\left(\bigoplus_{j<N}P_j\right),
+ \qquad
+ \tau_NP=\bigoplus_{j\ge N}P_j.
+\]
+A map from \(P\) into a high-support object kills all low
+components and everything they generate; this proves the first
+adjunction. A map from a high-support object into \(P\) lands in
+its high-support submodule; this proves the second.
+Thus \(q_N\) is generally only right exact, whereas \(\tau_N\)
+is exact. For \(S=k[t]\), the inclusion \((t)\hookrightarrow S\)
+becomes \((t)\to0\) under \(q_1\), because \(S_0\) generates
+all of \(S\). This explicitly separates quotienting by low
+generators from retaining high components.
+
+The fourth functor fills the low weights:
+\begin{equation}
+ \label{eq:shadows-section-formula}
+ (\varphi_NQ)_j
+ =\Hom_{\mathcal M}(\tau_NS[-j],i_NQ).
+\end{equation}
+For homogeneous \(s\in S_a\), multiplication by \(s\) maps
+\(S[-j-a]\) to \(S[-j]\); precomposition defines
+\(s:(\varphi_NQ)_j\to(\varphi_NQ)_{j+a}\).
+Associativity follows from composition of these multiplication
+maps. Given \(f:\tau_NP\to Q\), send \(x\in P_j\) to the map
+\(u\mapsto f(ux)\) on the indicated tail. Conversely, evaluate
+such a map on the free generator whenever \(j\ge N\).
+These constructions are inverse, proving the last adjunction.
+
+For \(j\ge N\), the tail of \(S[-j]\) is the whole free module;
+therefore
+\[
+ \tau_N\varphi_NQ\simeq Q,
+ \qquad
+ P\longrightarrow\varphi_N\tau_NP
+\]
+are the counit isomorphism and the unit. They do not supply an
+arrow in the reverse direction from a filled section to its
+high-support inclusion. For example, if \(S=k[t]\) and
+\(Q=(t)\), then
+\[
+ \varphi_1Q=k[t,t^{-1}].
+\]
+In the category restricted to weights at least zero, its section
+is instead \(k[t]\). An \(S\)-linear map from either section to
+\((t)\) that is the identity in positive weights would send
+\(1\) to zero and \(t\) to itself, which is impossible.
+The natural map goes from the included tail into its section.
+
+All limits and colimits of graded modules are computed degreewise.
+The functors \(i_N,\tau_N\) preserve both, \(q_N\) preserves
+colimits, and \(\varphi_N\) preserves limits. Restricting the
+ambient category to weights at least \(N_0\) replaces the section
+by \(\tau_{N_0}\varphi_N\). It does not alter the high-weight
+counit. Finally, \(P[1]\) moves its support down by one: translating
+\(\mathcal M_0\) gives \(\mathcal M_{-1}\supset\mathcal M_0\).
+The corresponding bounded-above category moves into a smaller
+one. This fixes the direction of the two translated inclusions.
+
+\resultstatus{The four adjunctions are proved directly. The reverse
+section arrow on scan~291 and the support inclusions on scan~287
+require the corrections displayed above.}
+\sourceplace{136}{026, 037, 244, 246, 248, 250, 287, 289, 291, 293}
+
+\subsection{Recovering coefficient maps and their degrees}
+\label{subsec:shadows-hom}
+
+Return to \(S=\Gamma_k(T)\), and set
+\[
+ F(M)=M\otimes_kS,\qquad
+ F_N(M)=\tau_NF(M),\qquad N\ge0.
+\]
+An \(S\)-linear degree-zero map \(F_N(M)\to F_N(M')\)
+is a family of \(k\)-linear maps \(u_n:M\to M'\) satisfying
+\(c_{a,n}(u_{n+a}-u_n)=0\). Apply
+Theorem~\ref{thm:shadows-binomial-rigidity} in the abelian group
+\(\Hom_k(M,M')\). The family is constant, giving
+\begin{equation}
+ \label{eq:shadows-full-faithfulness}
+ \Hom_k(M,M')\xrightarrow{\sim}
+ \Hom_{\mathcal M_N}(F_N(M),F_N(M')).
+\end{equation}
+Although \(e_1\) does not generate the divided-power tail, its
+entire system of multiplication maps determines the coefficient
+map uniquely.
+
+The right adjoint of \(F_N\) is
+\(\pi_N(Q)=(\varphi_NQ)_0\). Concretely it is the submodule of
+\(\prod_{n\ge N}Q_n\) consisting of families \((x_n)\) with
+\(e_a x_n=c_{a,n}x_{n+a}\). Its unit is the constant-coefficient
+family \(m\mapsto(me_n)_n\). This product describes compatible
+families; it does not replace \(F_N(M)\) by a product of weights.
+
+More generally, the shifted arithmetic proves saturation in every
+nonnegative degree:
+\begin{equation}
+ \label{eq:shadows-nonnegative-saturation}
+ F(M)\xrightarrow{\sim}\tau_0\varphi_N\tau_NF(M).
+\end{equation}
+In degree \(i<N\), a map from \(\tau_NS[-i]\) has coefficients
+\(\xi_n\) satisfying \eqref{eq:shadows-shift-family}; the
+solution \(\xi_n=\binom ni\xi\) is exactly multiplication by
+\(\xi e_i\). In degree \(i\ge N\), evaluation on the free
+generator already gives the same answer.
+
+For two cutoffs \(\alpha,\beta\ge0\) and a degree \(d\ge0\),
+every homogeneous map into the untruncated target has the form
+\begin{equation}
+ \label{eq:shadows-positive-degree}
+ m e_j\longmapsto\binom{j+d}{d}u(m)e_{j+d},
+ \qquad u\in\Hom_k(M,M').
+\end{equation}
+It lands in \(F_\beta(M')\) precisely when
+\[
+ \binom{j+d}{d}u=0
+ \qquad(\alpha\le j<\beta-d).
+\]
+When \(\alpha+d\ge\beta\), that interval is empty. Equality
+\(j+d=\beta\) is allowed, so the upper endpoint is strict.
+For example over \(\ZZ\), a degree-one map from \(F_0(\ZZ)\)
+to \(F_2(\ZZ)\) must satisfy \(u=0\), because its degree-zero
+input would map to weight one. From \(F_1(\ZZ)\) to the same
+target there is no such condition: the first coefficient is
+\(2u\), followed by \(3u,4u,\ldots\). Their joint data recover
+\(u\), even though the first coefficient alone does not.
+
+\sourceplace{136}{024--025, 027--034, 039, 041, 252, 299}
+
+\subsection{Negative degrees and genuine divisibility}
+\label{subsec:shadows-negative}
+
+Negative-degree maps are different. Fix \(d>0\) and
+\(\alpha\ge d\). Write a map of degree \(-d\) as
+\(u(me_n)=a_n(m)e_{n-d}\). Its full linearity condition is
+\begin{equation}
+ \label{eq:shadows-negative-relation}
+ \binom{n+\ell}{\ell}a_{n+\ell}(m)
+ =\binom{n-d+\ell}{\ell}a_n(m)
+ \qquad(n\ge\alpha,\ \ell\ge0).
+\end{equation}
+The target exponent increases to \(n+\ell-d\). It cannot decrease
+to \(n-\ell-d\).
+
+\begin{proposition}[Negative-degree factorization]
+ \label{prop:shadows-divisible-image}
+Let \(\operatorname{Div}(M')\) be the maximal divisible subgroup
+of the underlying abelian group of \(M'\). Every map of degree
+\(-d\) from \(F_\alpha(M)\) to \(F(M')\), with
+\(d>0\) and \(\alpha\ge d\), factors uniquely through
+\(F(\operatorname{Div}(M'))\).
+\end{proposition}
+
+\begin{proof}
+Let \(R_{d,\alpha}\) be the abelian group generated by
+\(z_n\), \(n\ge\alpha\), with all relations
+\[
+ \binom{n+\ell}{\ell}z_{n+\ell}
+ =\binom{n-d+\ell}{\ell}z_n.
+\]
+For each \(m\), equation~\eqref{eq:shadows-negative-relation}
+defines a homomorphism \(R_{d,\alpha}\to M'\).
+We show that \(R_{d,\alpha}\) is divisible. Fix \(p,n\), and
+let \(j\) be the highest digit at which \(n\) and \(n-d\)
+differ. Then \(n_j>(n-d)_j\). Put
+\(\ell=(p-n_j)p^j\). There is a carry in \(n+\ell\), and
+none in \(n-d+\ell\). Thus the first binomial coefficient is
+zero modulo \(p\), while the second is invertible modulo \(p\).
+The relation kills \(z_n\) in \(R_{d,\alpha}/pR_{d,\alpha}\).
+All generators vanish, so multiplication by \(p\) is surjective.
+This holds for every prime and hence for every positive integer.
+
+The image of a divisible group is divisible. Every \(a_n(m)\)
+therefore belongs to \(\operatorname{Div}(M')\). This subgroup
+is a \(k\)-submodule, since multiplication by a scalar preserves
+divisible subgroups. The divided-power basis makes
+\(F(\operatorname{Div}(M'))\hookrightarrow F(M')\) a degreewise
+inclusion, proving existence and uniqueness of the factorization.
+\end{proof}
+
+The Hom group is independent of increasing \(\alpha\) while
+\(\alpha\ge d\). To see this, regard the map as a degree-zero
+map from \(F_\alpha(M)[d]\), supported in weights at least zero.
+Apply the adjunction and
+\eqref{eq:shadows-nonnegative-saturation} with cutoff
+\(\beta-d\). Restriction to the \(\beta\)-tail then induces
+an isomorphism of Hom groups. This is an extension argument, in
+addition to the divisible-image statement.
+
+If a positive integer annihilates \(k\), every divisible subgroup
+of a \(k\)-module is zero. Thus negative-degree maps vanish in
+that case. Over a \(\QQ\)-algebra, multiplication by \(T^{-d}\)
+on a sufficiently high polynomial tail provides nonzero examples:
+\[
+ e_n\longmapsto\frac{(n-d)!}{n!}e_{n-d}.
+\]
+
+The notebook's prime-local calculation detects coherent roots.
+For \(x_r=e_{p^r}\), it uses
+\[
+ x_r^p=p\nu'_r x_{r+1},\qquad
+ \nu'_r=(p-1)!\frac{(p^{r+1})!}{(p^r!)^p p!}
+ \in\ZZ_{(p)}^\times.
+\]
+Legendre's formula gives valuation zero for the factorial ratio:
+\[
+ \frac{p^{r+1}-1}{p-1}
+ -p\frac{p^r-1}{p-1}-1=0.
+\]
+The resulting coefficient recurrence
+\(\xi_r=p\nu'_r\xi_{r+1}\) supplies compatible successive
+roots. A list of necessary power relations does not, however,
+present the entire tail module: mixed relations
+\(x_i t_j=x_j t_i\) between different generators are also
+required. Modulo \(p\), the module with only
+\(x_i^{p-1}t_i=0\) has these two terms in different nonzero
+free summands, so it does not impose their equality.
+
+Nor may coherent divisibility be replaced by the assertion that
+\(\bigcap_{m\ge1}mM'\) is always a divisible group. Fix a prime
+\(p\) and form
+\[
+ G=\langle x,y_1,y_2,\ldots\mid px=0,\ p^ny_n=x\rangle.
+\]
+The map to \(\QQ/\ZZ\) sending \(x\) to \(1/p\) and
+\(y_n\) to \(1/p^{n+1}\) proves \(x\ne0\).
+The quotient by \(\langle x\rangle\) is
+\(\bigoplus_{n\ge1}\ZZ/p^n\). Coordinate projections show
+that both an infinitely divisible element and a divisible subgroup
+of this quotient must vanish. Yet \(x\in p^rG\) for every
+\(r\), and divisibility by integers prime to \(p\) is automatic
+on a finite cyclic \(p\)-group. Hence
+\[
+ \bigcap_{m\ge1}mG=\langle x\rangle\simeq\ZZ/p,
+ \qquad \operatorname{Div}(G)=0.
+\]
+The intersection label fails; Proposition~\ref{prop:shadows-divisible-image}
+proves the intended factorization with the correct subgroup.
+
+\resultstatus{The negative-degree factorization and cutoff
+independence are proved above. The intersection label and the
+incomplete tail presentation are corrected without rejecting that
+factorization.}
+\sourceplace{136}{035, 041, 043, 045, 299}
+
+\subsection{An exact coefficient-extraction functor}
+\label{subsec:shadows-exact-extraction}
+
+Set \(\mathcal G=\operatorname{Gr}_{\ge0}(S)\).
+Besides the familiar adjunction \(F\dashv\kappa\), where
+\(\kappa(P)=P_0\), there is an exact left adjoint to \(F\):
+\begin{equation}
+ \label{eq:shadows-L-presentation}
+ L(P)=\left(\bigoplus_{n\ge0}P_n\right)
+ \Big/
+ \left\langle [e_ax]_{n+a}-\binom{n+a}{n}[x]_n\right\rangle.
+\end{equation}
+A map from this quotient to \(M\) is exactly a family
+\(P_n\to M\) compatible with the action on \(F(M)\).
+Thus
+\begin{equation}
+ \label{eq:shadows-coefficient-adjoints}
+ L\dashv F\dashv\kappa,
+ \qquad LF\simeq\id,\qquad\kappa F=\id.
+\end{equation}
+The relation arising from \(e_nm\) in weight zero proves
+\(LF(M)=M\) directly. The nontrivial assertion is exactness of
+\(L\).
+
+\begin{theorem}[Exact extraction]
+ \label{thm:shadows-exact-L}
+For every commutative ring \(k\), the functor \(L\) in
+\eqref{eq:shadows-L-presentation} is exact and kills every module
+supported in a bounded set of weights.
+\end{theorem}
+
+\begin{proof}
+Exactness can be checked after localization at every rational prime
+on the underlying abelian groups. Over \(k\otimes\ZZ_{(p)}\),
+put \(r_j=p^j-1\). Use the transition maps
+\[
+ P_{r_j}\longrightarrow P_{r_\ell},\qquad
+ x\longmapsto
+ \binom{r_\ell}{r_j}^{-1}e_{r_\ell-r_j}x
+ \quad(\ell\ge j).
+\]
+The denominators are units by \eqref{eq:shadows-endpoint}.
+The binomial multiplication identity makes their composites agree.
+For any \(n\le r_j\), send \(x\in P_n\) to the colimit class
+of \(\binom{r_j}n^{-1}e_{r_j-n}x\). The factorial identity
+shows that these maps are independent of enlarging \(r_j\) and
+respect every relation in \eqref{eq:shadows-L-presentation}.
+Conversely, the quotient classes of the \(P_{r_j}\) respect the
+transition maps. Their two composites are identities, giving
+\begin{equation}
+ \label{eq:shadows-L-colimit}
+ L(P)_{(p)}\simeq\colim_j(P_{r_j})_{(p)}.
+\end{equation}
+Taking one weight is exact, as are filtered colimits of modules.
+This proves exactness locally and hence globally. If \(P_n=0\)
+for large \(n\), the displayed colimit vanishes at every prime.
+\end{proof}
+
+This coefficient extractor is established in the supplied unposted
+proof collection on integral divided-power forms and shadows
+\citep[coefficient-extraction and tail results]{OpsGShadow2026}.
+That bracketed description is not a recovered bibliographic title.
+The exact construction and proof are given here because its left
+adjunction supplies a hypothesis missing from the notebook's
+general derived argument.
+
+For \(i\ge0\), the free generator identifies
+\(L(S[-i])\) with \(k\); explicitly
+\(e_{n-i}\mapsto\binom ni\). Since the quotient of \(S[-i]\)
+by its \(N\)-tail has bounded weight, exactness gives
+\(L(\tau_NS[-i])=k\) as well. Therefore
+\begin{equation}
+ \label{eq:shadows-tail-ext}
+ \Hom_{\mathcal G}(\tau_NS[-i],F(M))\simeq M,
+ \qquad
+ \Ext^q_{\mathcal G}(\tau_NS[-i],F(M))=0\quad(q>0).
+\end{equation}
+The Hom isomorphism sends \(m\) to multiplication by \(me_i\).
+For the Ext assertion, take an injective resolution
+\(M\to I^\bullet\). An exact left adjoint makes its right
+adjoint preserve injectives: extend a map after applying the left
+adjoint to a monomorphism, then transpose it back. Thus
+\(F(I^\bullet)\) is an injective resolution, and the Hom complex
+in question is \(I^\bullet\)
+\citep[Lemma~12.29.1, tag~015Z]{OpsGStacks2026}.
+These are graded Ext groups. A resolution by sums of \(S[-j]\),
+\(j\ge0\), also computes them in the whole integer-graded
+category. The assertion is neither ungraded Ext vanishing nor a
+statement for negative starting weights.
+
+\resultstatus{Exact extraction, the normalized tail Hom formula
+and its positive Ext vanishing are proved with the displayed
+nonnegative-weight hypotheses.}
+\sourceplace{136}{027, 252, 261--263, 275, 277}
+
+\subsection{Why an exact saturated embedding is not enough}
+\label{subsec:shadows-derived-gap}
+
+The adjunctions give a valid derived section formula. In the
+nonnegative graded category, for \(j\ge0\),
+\begin{equation}
+ \label{eq:shadows-derived-section}
+ \bigl(R^q\varphi_N(\tau_NP)\bigr)_j
+ \simeq\Ext^q_{\mathcal G}(\tau_NS[-j],P).
+\end{equation}
+Here \(\varphi_N\) means the section restricted to nonnegative
+weights. Indeed, \(\tau_N\) preserves injectives because its
+left adjoint \(i_N\) is exact. Truncate an injective resolution
+of \(P\), apply \(\varphi_N\), and evaluate its Hom formula
+in weight \(j\). This proves
+\eqref{eq:shadows-derived-section}; exactness of truncation alone
+would not justify the same interchange for an arbitrary functor.
+
+For the particular embedding \(F\),
+\eqref{eq:shadows-tail-ext} makes the higher groups vanish and
+the unit an isomorphism. Moreover \(F_N=\tau_NF\) preserves
+injectives, since both its factors do. Applying the underived
+identity \(\pi_NF_N=\id\) to an injective resolution gives
+\begin{equation}
+ \label{eq:shadows-fixed-derived}
+ K\xrightarrow{\sim}R\pi_N(F_NK),
+ \qquad
+ D^+(k)\longrightarrow D^+(\mathcal M_N)
+ \text{ fully faithful}.
+\end{equation}
+
+The corresponding claim for every exact functor with saturated
+image is false. Let \(k\) be a field, use the ordinary graded
+ring \(B=k[x,y]\), and set \(M=B(-2)\). Let
+\(\rho:\operatorname{Gr}_{\ge1}(B)\to
+\operatorname{Gr}_{\ge0}(B)\) be the right section of truncation.
+The exact functor \(V\mapsto V\otimes_kM\) has saturated image:
+above weight zero its unit is the identity, and its weight-zero
+section is
+\[
+ \Hom_{\operatorname{Gr}(B)}((x,y),V\otimes_kM)=0,
+\]
+because \((x,y)\) is generated in weight one and \(M_1=0\).
+Nevertheless the exact graded presentation
+\[
+ 0\longrightarrow B(-2)
+ \xrightarrow{\binom{-y}{x}}B(-1)^2
+ \xrightarrow{(x\ \ y)}(x,y)\longrightarrow0
+\]
+gives
+\[
+ \Ext^1_{\operatorname{Gr}(B)}((x,y),M)=k.
+\]
+The preceding Hom term is \(M_1^2=0\), and the last Hom term
+is \(M_2=k\). By \eqref{eq:shadows-derived-section},
+\((R^1\rho(\tau_1M))_0=k\). Thus the image is not
+section-acyclic.
+
+The unsupported step would identify the derived functor of a
+composite with a composite of derived functors merely because the
+inner functor is exact. One needs its images of injective
+resolutions to be acyclic for the outer functor, or another valid
+composition theorem. The exact left adjoint \(L\) supplies that
+condition for divided-power scalar extension. This proves the
+special result without retaining the false general inference.
+
+\resultstatus{The fixed-cutoff derived formula and the PD
+full-faithfulness statement are proved. The polynomial-ring
+example refutes only the stated general saturation-to-acyclicity
+inference.}
+\sourceplace{136}{261, 263, 265, 267, 269, 271, 273}
+
+\subsection{Three negligible classes and two different quotients}
+\label{subsec:shadows-negligible}
+
+For a fixed cutoff \(N\), let \(\mathcal B_N\) consist of
+modules \(P\) with \(P_n=0\) for \(n\ge N\). It is a Serre
+subcategory, closed under all degreewise limits and colimits.
+The exact truncation gives
+\[
+ \mathcal G/\mathcal B_N\simeq\mathcal M_N.
+\]
+Indeed, \(\tau_N\) has kernel \(\mathcal B_N\), and
+\(i_N\tau_NP\hookrightarrow P\) has bounded cokernel, while
+the section has the counit already proved above.
+
+Now let \(\mathcal B=\bigcup_N\mathcal B_N\). Its objects
+have a bound depending on the object. It is still Serre: a common
+maximum bound handles an extension. Its quotient has the concrete
+germ-of-tail formula
+\begin{equation}
+ \label{eq:shadows-bounded-germ}
+ \Hom_{\mathcal G/\mathcal B}(P,Q)
+ =\colim_N\Hom_{\mathcal G}(\tau_NP,Q).
+\end{equation}
+To prove this, use the Serre quotient description by maps from a
+subobject of \(P\) to a quotient of \(Q\), whose omitted objects
+belong to \(\mathcal B\). At a sufficiently high weight both
+omissions vanish. The map is then represented by
+\(\tau_NP\to\tau_NQ\subset Q\). Two representatives agree
+exactly after increasing the cutoff. This also explains the
+categorical limit of successive tail categories in the notebook
+\citep[Lemma~12.10.6, tag~02MN]{OpsGStacks2026}.
+
+The class \(\mathcal B\) is not closed under arbitrary sums.
+Over \(\FF_p\), put one copy of the trivial coefficient module
+in each weight \(n\). Every summand is bounded, but their sum is
+not. Hence the quotient map by \(\mathcal B\) does not preserve
+this coproduct: all summands become zero, whereas their direct sum
+does not. In particular that quotient map cannot have a right
+adjoint. A formula that treats it as a Grothendieck localization
+with a section functor has added an unproved premise.
+
+A third class, denoted here \(\mathcal E\), consists of modules
+such that each element is annihilated by all sufficiently high
+weights of \(S\). Equivalently, every finitely generated graded
+submodule is bounded, or the module is a filtered union of bounded
+submodules. Unlike the preceding classes, \(\mathcal E\) need
+not be Serre.
+
+For a complete counterexample, over \(\FF_p\) the digit basis
+gives
+\begin{equation}
+ \label{eq:shadows-digit-ring}
+ S\simeq\FF_p[x_0,x_1,\ldots]/(x_j^p:j\ge0),
+ \qquad |x_j|=p^j.
+\end{equation}
+Indeed, products with exponents less than \(p\) correspond to
+base-\(p\) digits and have unit coefficients relative to \(e_n\);
+the relations follow from the prime-local formula above. Let
+\(I=(x_0,x_1,\ldots)\). Both \(I/I^2\) and \(k=S/I\)
+belong to \(\mathcal E\), since every positive-weight element
+annihilates them. In the extension
+\begin{equation}
+ \label{eq:shadows-nonserre-extension}
+ 0\longrightarrow I/I^2\longrightarrow S/I^2
+ \longrightarrow k\longrightarrow0,
+\end{equation}
+the class of \(1\) is not annihilated by arbitrarily high weights:
+\(x_j\cdot1\ne0\) for every \(j\). Thus the middle object
+does not belong to \(\mathcal E\).
+
+This distinguishes two failures. The bounded class is Serre but
+not closed under sums. The elementwise class is closed under the
+indicated filtered unions but fails extension closure. The latter
+does not define the asserted Serre quotient at all. Cofinality of
+tails in a finitely generated module is valid: if its quotient is
+elementwise negligible, finitely many generators give one bound.
+That calculation cannot create a quotient by a non-Serre class.
+
+The repair is to define
+\begin{equation}
+ \label{eq:shadows-T}
+ \mathcal T=\text{the localizing Serre subcategory of \(\mathcal G\)
+ generated by \(\mathcal B\)},
+ \qquad \mathcal H=\mathcal G/\mathcal T.
+\end{equation}
+Here localizing means closed under arbitrary coproducts as well
+as subobjects, quotients and extensions. The ambient graded module
+category is Grothendieck. Gabriel's quotient theorem gives a
+Grothendieck category \(\mathcal H\), an exact quotient
+\(Q:\mathcal G\to\mathcal H\), and a fully faithful right
+section \(R\) with \(QR=\id\)
+\citep[Chapter~III, \S\S2--4, especially Propositions~8--9,
+pp.~370--379]{OpsGGabriel1962}.
+
+Since \(L\) is exact and preserves colimits, \(\ker L\) is
+localizing and contains \(\mathcal B\). Thus
+\(\mathcal T\subset\ker L\). Equality is not needed.
+The extension \eqref{eq:shadows-nonserre-extension} belongs to
+\(\mathcal T\), even though it is not elementwise negligible.
+The repaired class therefore retains a different meaning from the
+earlier definition.
+
+\resultstatus{The three classes, the finite-tail quotient and the
+two closure failures are proved explicitly. The repaired
+Grothendieck quotient uses the stated classical existence theorem.}
+\sourceplace{136}{026, 248, 254--257, 259, 293}
+
+\subsection{The quotient keeps the entire coefficient category}
+\label{subsec:shadows-quotient-coefficients}
+
+The exact functor \(L\) descends to an exact functor
+\(\overline L:\mathcal H\to k\text{-}\mathrm{Mod}\).
+Set
+\[
+ \sigma=QF,\qquad \psi=\kappa R.
+\]
+The key point is that \(F(M)\) is already a section object:
+\begin{equation}
+ \label{eq:shadows-section-F}
+ F(M)\xrightarrow{\sim}RQF(M).
+\end{equation}
+For \(V\in\mathcal T\), the exact adjunction and the injective
+resolution used above give, for every \(q\ge0\),
+\[
+ \Ext^q_{\mathcal G}(V,F(M))
+ =\Ext^q_k(LV,M)=0.
+\]
+The unit into a section has kernel and cokernel in \(\mathcal T\).
+Its kernel is zero by the Hom vanishing. Its resulting short
+exact sequence splits by the Ext-one vanishing. A section object
+has no nonzero \(\mathcal T\)-subobject, since
+\(\Hom(V,RH)=\Hom(QV,H)=0\). The split cokernel therefore
+vanishes too. This proves \eqref{eq:shadows-section-F}; it is also
+the closed-object criterion in Gabriel's construction
+\citep[Chapter~III, \S2, Lemma~1 and Proposition~3,
+pp.~370--371]{OpsGGabriel1962}.
+
+The three functors now satisfy
+\begin{equation}
+ \label{eq:shadows-quotient-adjoints}
+ \overline L\dashv\sigma\dashv\psi,
+ \qquad \overline L\sigma=\id,\qquad\psi\sigma=\id.
+\end{equation}
+For the left adjunction, represent \(H\) by its section and use
+\[
+ \Hom_{\mathcal H}(H,QF(M))
+ =\Hom_{\mathcal G}(RH,F(M))
+ =\Hom_k(LRH,M)=\Hom_k(\overline LH,M).
+\]
+The other adjunction follows from \(F\dashv\kappa\) and
+\(Q\dashv R\). Thus \(\sigma\) is exact and fully faithful,
+and its exact left adjoint makes it preserve injectives. The
+functor \(\psi\) need not be exact. Its right derived functor
+is the correct reconstruction functor.
+
+\hispassage{shadows-derived-warning}
+
+For a bounded-below complex \(K\), apply \(\sigma\) to an
+injective resolution of \(K\). Equation
+\eqref{eq:shadows-quotient-adjoints} then gives
+\begin{equation}
+ \label{eq:shadows-derived-unit}
+ K\xrightarrow{\sim}\mathbf R\psi(\sigma K).
+\end{equation}
+In particular \(D^+(k)\to D^+(\mathcal H)\) is fully faithful.
+An isomorphism \(\sigma K\simeq QL^\bullet\) reconstructs
+\(K\) as \(\mathbf R\psi(QL^\bullet)\). It does not identify
+that object with the termwise complex \(\psi(QL^\bullet)\)
+without a separate acyclicity proof. The cancelled comparison on
+scan~271 is precisely where this distinction matters.
+
+Over a \(\QQ\)-algebra the construction has a familiar model.
+Writing \(e_n=t^n/n!\), bounded-weight generation produces the
+usual elementwise \(t\)-torsion class. Graded localization at
+\(t\), followed by degree zero, gives the coefficient category:
+\[
+ \mathcal H\simeq k\text{-}\mathrm{Mod},\qquad
+ L(P)\simeq(P[t^{-1}])_0.
+\]
+In the latter isomorphism the class of \(x\in P_n\) maps to
+\(n!t^{-n}x\); this normalization makes the relation in
+\eqref{eq:shadows-L-presentation} hold. A module killed locally
+by powers of \(t\) is a filtered union of bounded cyclic
+submodules. Conversely localization kills each bounded object,
+which proves the assertion about the kernel. An invertible
+degree-one element identifies every graded component with degree
+zero, proving the category equivalence. Over a general ring the
+proved conclusion needed here is the fully faithful coefficient
+image in \(\mathcal H\).
+
+\resultstatus{The repaired quotient and its derived unit follow
+from exact extraction and section-object orthogonality. No exactness
+of the ordinary right adjoint is assumed.}
+\sourceplace{136}{259, 265, 267, 269, 271, 273}
+
+\subsection{Unbounded complexes and the tensor product}
+\label{subsec:shadows-unbounded}
+
+To retain all coherent products it is useful to work with the
+unbounded stable derived categories, with their mapping spaces.
+A \(K\)-injective complex \(J\) has acyclic mapping complex
+\(\Hom^\bullet(U,J)\) for every acyclic \(U\). Grothendieck
+abelian categories admit such resolutions without a boundedness
+hypothesis \citep[Theorem~19.12.6, tag~079I]{OpsGStacks2026}.
+The construction alternates killing maps from small acyclic
+complexes with termwise embeddings into injectives and takes a
+sufficiently long transfinite colimit. Exact filtered colimits and
+the cardinal bound make every required map null-homotopic. Those
+Grothendieck hypotheses are available for both \(\mathcal G\)
+and \(\mathcal H\).
+
+If \(J\) is \(K\)-injective in \(\mathcal H\), then \(RJ\)
+is \(K\)-injective in \(\mathcal G\), because
+\[
+ \Hom^\bullet(U,RJ)=\Hom^\bullet(QU,J)
+\]
+and \(Q\) is exact. The termwise identity \(QRJ=J\) proves
+that the derived counit is an isomorphism. Thus \(D(Q)\) is a
+localization, with kernel
+\[
+ D_{\mathcal T}(\mathcal G)
+ =\{K:H^q(K)\in\mathcal T\text{ for all }q\}.
+\]
+The same mapping-complex argument, using the exact left adjoint
+\(\overline L\), shows that \(\sigma\) preserves
+\(K\)-injectives. Consequently
+\eqref{eq:shadows-derived-unit} holds on all of \(D(k)\).
+This derives from actual adjunctions on complexes; an unbounded
+spectral sequence with unspecified convergence is unnecessary.
+
+There is also a tensor product on the quotient derived category.
+First observe that \(\mathcal T\) is stable under upward weight
+shifts. The inverse image of \(\mathcal T\) under such an exact,
+colimit-preserving shift is localizing and contains every bounded
+module, hence contains \(\mathcal T\). Therefore
+\(D_{\mathcal T}(\mathcal G)\) is stable under those shifts.
+For \(P\) in this kernel, consider the full subcategory of \(V\)
+such that \(P\otimes_S^{\mathbf L}V\) is again in the kernel.
+It is localizing, since derived tensor preserves colimits in each
+variable. It contains every \(S[-n]\), \(n\ge0\), because
+tensoring with that module shifts weight upward. These free
+modules, with their cohomological shifts, compactly generate
+\(D(\mathcal G)\): their derived Hom groups detect every
+weightwise cohomology group. The full subcategory is therefore all
+of \(D(\mathcal G)\).
+
+We have proved the tensor-ideal condition, rather than assuming
+that an arbitrary Serre quotient is monoidal. Symmetric monoidal
+localization now equips \(D(\mathcal H)\) with a tensor product
+and makes \(D(Q)\) strong symmetric monoidal
+\citep[Example~2.2.1.7 and Proposition~2.2.1.9,
+pp.~196--200]{OpsGLurie2017}.
+Since \(S\) is free over \(k\), scalar extension satisfies
+\[
+ (K\otimes_k S)\otimes_S^{\mathbf L}(K'\otimes_k S)
+ \simeq (K\otimes_k^{\mathbf L}K')\otimes_k S.
+\]
+Thus the fully faithful functor
+\begin{equation}
+ \label{eq:shadows-monoidal-embedding}
+ \sigma:D(k)\longrightarrow D(\mathcal H)
+\end{equation}
+is strong symmetric monoidal. Its unit is \(Q(S)\).
+
+A fully faithful strong symmetric monoidal functor is fully
+faithful on commutative algebra objects. All tensor powers of an
+object in its image remain in its image, and equivalences of
+mapping spaces lift the structure maps and every compatibility
+among them. This is the full monoidal subcategory construction
+\citep[Remark~2.2.1.5, p.~196]{OpsGLurie2017}.
+An algebra in the image therefore recovers its coefficient algebra
+with all higher coherence data, not only its multiplication in the
+homotopy category.
+
+\resultstatus{The unbounded full faithfulness and tensor-ideal
+arguments are proved above. The coherent localization and algebra
+limits use the stated classical infinity-categorical theorems and
+their foundational Kan-extension inputs.}
+
+\subsection{The ordinary-to-derived comparison as an algebra map}
+\label{subsec:shadows-einfinity}
+
+The remaining task is to construct a comparison before using
+cohomology to show that it becomes an equivalence. Let
+\(I_X=\Delta/X\) be the category of simplices of \(X\).
+The simplexwise divided-power algebras give a diagram
+\[
+ I_X^{\op}\longrightarrow\mathrm{CDGA}(\mathcal G),
+ \qquad (\Delta[n]\xrightarrow{x}X)\longmapsto A_n^\bullet.
+\]
+Its ordinary limit is \(C_{\mathrm{gr}}(X)\), because limits
+of graded modules are computed weightwise. Evaluation on each
+simplex is a strict algebra map and forms a compatible cone.
+Choose a cofibrant operad resolution \(E_\infty\to\mathrm{Com}\)
+and restrict the strict structures along it. Passing to derived
+algebras gives the canonical cone map
+\begin{equation}
+ \label{eq:shadows-cone-map}
+ C_{\mathrm{gr}}(X)\longrightarrow
+ \operatorname*{holim}_{I_X^{\op}}A_n^\bullet.
+\end{equation}
+This uses an \(E_\infty\) algebra model; it does not require a
+model structure on strict commutative differential graded algebras
+over a field of positive characteristic.
+
+The local divided-power Poincar\'e contraction proves that the
+natural unit \(S\to A_n^\bullet\) is a quasi-isomorphism for
+every \(n\). There are only \(n\) independent differential
+generators, so \(A_n^q=0\) for \(q>n\), and each term is a
+graded free \(S\)-module. Thus this particular simplexwise
+complex is \(K\)-flat. No general assertion that a bounded-below
+complex of flat modules is \(K\)-flat is needed. The contraction
+itself may use chosen simplex coordinates; the unit maps are
+natural, which is what identifies the diagram with the constant
+diagram \(S\) in the derived category.
+
+The nerve of \(I_X\) has the homotopy type of \(X\). One direct
+verification uses the simplicial replacement of the diagram
+\(\Delta[n]\to X\). Over a fixed \(m\)-simplex \(x\), the
+category of its factorizations through these simplices has the
+initial factorization \((\Delta[m],x,\id)\). Its nerve is
+contractible, so that replacement maps by a weak equivalence to
+\(X\). Replacing each contractible \(\Delta[n]\) by a point
+identifies the same homotopy colimit with the nerve of \(I_X\).
+It follows that the homotopy limit of the constant coefficient
+algebra over \(I_X^{\op}\) is the usual cochain algebra of \(X\).
+
+Scalar extension commutes with this homotopy limit for a reason
+stronger than flatness. The exact adjunction \(L\dashv F\)
+derives on unbounded complexes: if \(I\) is \(K\)-injective,
+then
+\(\Hom^\bullet(U,FI)=\Hom^\bullet(LU,I)\) is acyclic for
+acyclic \(U\). Therefore derived \(F\) is also a right adjoint
+and preserves homotopy limits. Limits of algebra objects are
+computed on their underlying objects
+\citep[Proposition~3.2.2.1 and Corollaries~3.2.2.4--5,
+pp.~356--364]{OpsGLurie2017}. We obtain
+\begin{equation}
+ \label{eq:shadows-holim-cochains}
+ \operatorname*{holim}_{I_X^{\op}}A_n^\bullet
+ \simeq\operatorname*{holim}_{I_X^{\op}}S
+ \simeq F C^*(X;k)
+\end{equation}
+as \(E_\infty\) algebras.
+
+To identify the underlying map, let
+\(\Gamma_X(V)=\Hom_{\mathrm{sSet}}(X,V)\), interpreted
+weightwise for a simplicial module. Its left adjoint is the exact
+functor \(P\mapsto S[X]\otimes_SP\). The map in
+\eqref{eq:shadows-cone-map} is the ordinary-to-derived sections
+comparison. The variance can be checked explicitly. The projection
+\(p:I_X\to\Delta\) is a discrete fibration, while the module
+diagrams are presheaves. Thus \(p^{\op}\) is a discrete
+opfibration, and left Kan extension of a module presheaf is the
+direct sum over the fiber \(X_n\). It is exact. Restriction
+therefore preserves injectives, and its derived limit computes
+\(\mathbf R\Gamma_X\).
+
+In weight \(w\), this is the resolution comparison used in the
+fixed-weight theorem. It is an isomorphism on cohomology through
+degree \(w\), and the form complex has no cohomology above
+\(w\). In particular the comparison
+\begin{equation}
+ \label{eq:shadows-comparison}
+ c_X:C_{\mathrm{gr}}(X)\longrightarrow F C^*(X;k)
+\end{equation}
+has
+\begin{equation}
+ \label{eq:shadows-cone-cohomology}
+ H^q(\operatorname{Cone}(c_X))
+ \simeq F(H^q(X;k))/\tau_qF(H^q(X;k)).
+\end{equation}
+For \(q\ge0\) this is supported in the finitely many weights
+\(0,\ldots,q-1\), and it is zero for \(q<0\).
+The bound depends on cohomological degree, which is sufficient:
+each cohomology object belongs to \(\mathcal T\).
+The argument applies to arbitrary infinite simplicial sets, since
+every comparison was made weightwise.
+
+\begin{theorem}[Recovery of the cochain algebra]
+ \label{thm:shadows-einfinity-recovery}
+For every commutative ring \(k\) and simplicial set \(X\),
+\eqref{eq:shadows-comparison} induces a natural equivalence
+\[
+ Q C_{\mathrm{gr}}(X)\simeq\sigma C^*(X;k)
+ \quad\text{in }\operatorname{CAlg}(D(\mathcal H)).
+\]
+The full \(E_\infty\) cochain algebra can be recovered from the
+strict weighted divided-power form algebra, up to equivalence
+with a contractible space of choices of inverse on the essential
+image.
+\end{theorem}
+
+\begin{proof}
+The comparison is an algebra map by its cone construction.
+Equation~\eqref{eq:shadows-cone-cohomology} puts its underlying
+cone in \(D_{\mathcal T}(\mathcal G)\), so the strong monoidal
+localization sends it to an equivalence. Full faithfulness of
+\(\sigma\) on commutative algebra objects proves the final
+recovery assertion.
+\end{proof}
+
+The ordinary product can also be checked directly. The diagonal
+\(S[X]\to S[X]\otimes_SS[X]\), \([x]\mapsto[x]\otimes[x]\),
+and the two evaluation maps define
+\[
+ \mathbf R\Gamma_X(U)\otimes_S^{\mathbf L}\mathbf R\Gamma_X(V)
+ \longrightarrow\mathbf R\Gamma_X(U\otimes_S^{\mathbf L}V).
+\]
+The two multiplicativity composites for the comparison have the
+same adjoint, namely this diagonal followed by evaluation.
+Coassociativity and the counit give associativity and the unit.
+The algebra-object argument retains the further coherence data
+as well. On the essential image, \(\mathbf R\psi\) recovers the
+product uniquely. Over \(\ZZ\), derived tensors of bounded-below
+complexes remain bounded below because the global dimension is one;
+the unbounded formulation does not require such a restriction on
+the coefficient ring.
+
+\hispassage{shadows-multiplication}
+\resultstatus{The supplied unposted shadow comparison is proved
+with the repaired localizing class, exact extractor and stated
+classical coherent-localization inputs. The primary conclusion
+was bounded below; the unbounded and \(E_\infty\) assertions use
+the additional argument above.}
+\sourceplace{136}{048, 267, 269, 271, 273}
+
+\subsection{A product that disappears at the first weight}
+\label{subsec:shadows-product-example}
+
+For the circle, the shadow of \(H^1(S^1;k)=k\) starts at
+weight one; the cone in \eqref{eq:shadows-cone-cohomology} has
+one copy of \(k\) in weight zero and cohomological degree one.
+For \(S^2\), the omitted part of \(H^2\) has weights zero and
+one. The quotient removes exactly these bounded-weight defects,
+not the ordinary cohomology groups they encode.
+
+A two-torus over \(\FF_2\) makes the product issue visible.
+Let \(a,b\in H^1(S^1\times S^1;\FF_2)\) be the two circle
+classes, and let \(v=a\smile b\ne0\) be the orientation class.
+In the shadows the product formula is
+\[
+ (ae_r)(be_s)=\binom{r+s}{r}v e_{r+s}.
+\]
+At the first possible weights it gives
+\(ae_1\cdot be_1=2ve_2=0\). Yet
+\[
+ ae_1\cdot be_2=3ve_3=ve_3\ne0.
+\]
+Thus the first visible weight alone would lose a nonzero cup
+product. The whole tail, with its binomial transition maps, retains
+it. Exact extraction and the monoidal quotient explain why these
+different appearances determine the same ordinary product.
+
+Strict commutativity of the input does not imply that arbitrary
+integral cochains can be represented by a strictly commutative
+algebra of ordinary \(k\)-modules through plain evaluation.
+The weighted algebra lives over \(S\), the quotient has unit
+\(Q(S)\), and the inverse is the derived functor
+\(\mathbf R\psi\). Changing the category and its tensor product
+is part of the construction. It is not discarded when recovering
+the coherent operations.
+
+Hua's version~3 separately marks the global arbitrary-\(X\)
+shadow assertion as unverified in Lean. Its local row contractions
+and positive divided-power-degree contractions have a narrower
+formalized scope \citep[pp.~373--375]{OpsGHua2026}.
+They do not replace the quotient and algebra-map proof above.
+
+\subsection{The homotopy type and the limits of recognition}
+\label{subsec:shadows-mandell}
+
+Over \(\ZZ\), the recovered algebra has a geometric consequence.
+Mandell's recognition theorem says that finite-type nilpotent
+spaces have the same weak homotopy type exactly when their
+integral \(E_\infty\) cochains are quasi-isomorphic
+\citep[main theorem and Theorem~0.1, pp.~213--214]{OpsGMandell2006}.
+For a connected space, nilpotence includes the nilpotence of its
+fundamental group and of its action on higher homotopy groups.
+Thus the weighted divided-power algebra determines the weak
+homotopy type in this range.
+
+Recognition of objects does not make the integral cochain functor
+full. Mandell's Theorem~0.2 identifies its derived realization with
+\[
+ \Lambda_fY=Y\mathbin{\times^{h}_{\widehat Y}}\Lambda\widehat Y,
+ \qquad \Lambda\widehat Y=\operatorname{Map}(S^1,\widehat Y),
+\]
+where \(\widehat Y\) is finite completion
+\citep[p.~215]{OpsGMandell2006}.
+For \(Y=S^3\), evaluation of free loops has the section of
+constant loops. The homotopy sequence of its pullback therefore
+gives
+\[
+ \pi_2(\Lambda_fS^3)=\pi_3(\widehat{S^3})=\widehat{\ZZ}.
+\]
+Since these spaces are simply connected,
+\[
+ [S^2,S^3]=\{0\},\qquad
+ [C^*(S^3;\ZZ),C^*(S^2;\ZZ)]_{E_\infty}
+ =\widehat{\ZZ}.
+\]
+The extra algebra maps are real, even though the cochain algebra
+recognizes the object.
+
+The proof of the cited recognition theorem combines the arithmetic
+square with rational and residue-field comparisons, then preserves
+their naturality through mapping-space resolutions and a
+Witt--Frobenius comparison. Its earlier \(p\)-adic classification
+and localization foundations are classical inputs. No claim of
+full faithfulness on spaces, or recognition for arbitrary
+nonnilpotent spaces, follows here.
+
+\resultstatus{The nilpotent finite-type consequence uses Mandell's
+published recognition theorem. The quotient reconstruction applies
+to every simplicial set, but this geometric recognition conclusion
+has the stated additional hypotheses.}
+
+\subsection{Other coefficient categories and the opposite grading}
+\label{subsec:shadows-other-categories}
+
+Several later pages ask for the construction inside a
+\(k\)-linear abelian category \(\mathcal C\). The elementary
+Hom theorem does extend: form a graded object with one copy of
+\(M\in\mathcal C\) in each weight at least \(N\), and let
+\(e_a\) act by the integer \(c_{a,n}\). A morphism between two
+such objects is a compatible family in the abelian group
+\(\Hom_{\mathcal C}(M,M')\). Binomial rigidity makes it
+constant. This requires no assumption that the objects have
+underlying sets of elements.
+
+Further adjoints require actual limits or colimits in
+\(\mathcal C\). If the required products exist, the compatible
+family object is the kernel of the two maps
+\[
+ \prod_{n\ge N}P_n
+ \rightrightarrows
+ \prod_{\substack{n\ge N\\a\ge0}}P_{n+a},
+\]
+one using the action of \(e_a\), the other the scalar
+\(c_{a,n}\). This constructs the right coefficient adjoint.
+If the required coproducts exist, the relation cokernel
+\eqref{eq:shadows-L-presentation} constructs the left one.
+More generally, for a \(k\)-module \(V\), a tensor
+\(V\otimes_kM\) can be constructed from a free presentation of
+\(V\) by coproducts and a cokernel. A cotensor
+\(\underline{\Hom}_k(V,M)\) uses products and a kernel. Their
+universal properties make the constructions independent of the
+chosen presentation. Tensoring is right exact in the variable
+presented this way; the contravariant Hom construction has the
+corresponding left-exact behavior. Abelianness alone does not
+supply arbitrary products or coproducts.
+
+Likewise the section formula can be constructed from a free
+presentation of \(\tau_NS[-j]\), replacing its free sums by
+products of the corresponding coefficient objects and taking a
+kernel. Its derived behavior requires the appropriate injectives
+and acyclicity hypotheses in \(\mathcal C\). The exactness
+proved in Theorem~\ref{thm:shadows-exact-L} is the module-category
+theorem. The general categorical scratch argument cannot infer
+exactness merely from a factorization through an image and a
+cokernel: preservation of the image's injection is the additional
+left-exactness step.
+
+Passing to \(\mathcal C^{\op}\) reverses weight as well as
+arrows. An action \(e_a:P_n\to P_{n+a}\) becomes an arrow
+\(P_{n+a}\to P_n\) in the opposite category. Setting
+\(Q_j=P_{-j}\) restores an action
+\(e_a:Q_j\to Q_{j+a}\). Without this reindexing the result is
+an action of negative degree, not another object of the same
+positively graded module category.
+
+A concrete dual model avoids any unproved infinite duality.
+Let
+\[
+ P(M)=\bigoplus_{n\ge0}M u_n,\qquad |u_n|=-n,
+ \qquad e_a u_n=\binom na u_{n-a}
+\]
+with zero when \(a>n\). It is the action obtained from the
+polynomial coalgebra \(k[U]\), whose coproduct is
+\(\Delta(U^n)=\sum_a\binom naU^a\otimes U^{n-a}\).
+Let \(\sigma_NP(M)\) be the quotient retaining \(u_n\) for
+\(n\ge N\). The omitted higher-weight part is an
+\(S\)-submodule, so this is a cotruncation. A degree-zero map
+between two such quotients has coefficient maps \(v_n\) with
+\[
+ \binom nm(v_n-v_m)=0\qquad(n>m\ge N).
+\]
+Binomial rigidity again makes the family constant. Hence
+\(M\mapsto\sigma_NP(M)\) is fully faithful. The operation is
+a quotient in this negative grading, rather than the high-weight
+submodule \(\tau_N\) used earlier.
+
+The coalgebra pages go on to propose balanced tensor products,
+equalizers of coactions and intersections of subobjects. Those
+constructions need a separate proof that the proposed kernel or
+intersection still carries its coaction and has the stated
+universal property. Their main exposition belongs to the
+coalgebra section. Similarly, the deleted attempts to put
+ordinary divided powers on arbitrary inhomogeneous even--odd sums
+do not remove the odd-product obstruction discussed in the
+integral-model section. Neither sketch supplies an extra premise
+for the shadow theorem.
+
+\resultstatus{The compatible-family constructions and the concrete
+negative-weight model are proved under their explicit existence
+hypotheses. No unrestricted duality or automatic derived theorem
+for every abelian coefficient category is asserted.}
+\sourceplace{136}{247, 249, 251, 253, 275, 277, 279, 281, 283, 285, 295, 297}
+
+The mathematical progression is now explicit. Binomial rigidity
+recovers coefficient maps; exact extraction gives Ext vanishing;
+the localizing Serre closure supplies a valid quotient; its tensor
+localization and the simplexwise algebra comparison recover
+ordinary cochains with their coherent operations. The interleaved
+semistable-reduction, monodromy and Picard leaves have a separate
+arithmetic home. Their presence in the same bundle does not fill
+any of these algebraic steps.

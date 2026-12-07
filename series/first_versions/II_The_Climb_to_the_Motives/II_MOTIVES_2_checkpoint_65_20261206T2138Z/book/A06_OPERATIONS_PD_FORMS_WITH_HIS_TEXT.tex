@@ -1,0 +1,1075 @@
+\PassOptionsToPackage{on}{hislayer}
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[no-math]{fontspec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs}
+\usepackage[a4paper,inner=28mm,outer=28mm,top=27mm,bottom=28mm,headheight=15pt]{geometry}
+\usepackage{microtype,booktabs,longtable,array,enumitem,xcolor,xurl,graphicx}
+\usepackage[natbibapa]{apacite}
+\usepackage[hidelinks,unicode,hypertexnames=false]{hyperref}
+\usepackage{hislayer}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.2pt}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\numberwithin{equation}{chapter}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Open question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\CC}{\mathbf C}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\GG}{\mathbf G}
+\newcommand{\PP}{\mathbf P}
+\renewcommand{\AA}{\mathbf A}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\et}{\mathrm{\acute et}}
+\newcommand{\cris}{\mathrm{cris}}
+\newcommand{\dR}{\mathrm{dR}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\op}{\mathrm{op}}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Spf}{Spf}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Ext}{Ext}
+\DeclareMathOperator{\Tor}{Tor}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\Lie}{Lie}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\Alb}{Alb}
+\DeclareMathOperator{\CH}{CH}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\coker}{coker}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\gr}{gr}
+\DeclareMathOperator{\Diff}{Diff}
+\DeclareMathOperator{\Tot}{Tot}
+\DeclareMathOperator*{\colim}{colim}
+\newcommand{\sourceplace}[2]{\par\smallskip\noindent\textit{Archive:} cote~#1, scans~#2. \href{https://github.com/KokunoYumeto/grothendieck-montpellier-archive}{Edition and transcriptions}.\par\smallskip}
+\newcommand{\resultstatus}[1]{\par\smallskip\noindent\textit{Status:} #1\par\smallskip}
+\newcommand{\proofidea}{\par\smallskip\noindent\textit{Why the argument works.}\enspace}
+\newcommand{\archiveurl}{\url{https://github.com/KokunoYumeto/grothendieck-montpellier-archive}}
+\hypersetup{pdftitle={The Climb to the Motives},pdfauthor={OpenAI GPT-6 Astra Pro},pdfsubject={Crystals, cycles, standard conjectures and motivic Galois groups}}
+\emergencystretch=2em
+\hfuzz=0pt
+\vfuzz=0pt
+\tracinglostchars=3
+\raggedbottom
+\allowdisplaybreaks[2]
+
+\pdfextension mapfile{+euler.map}
+\begin{document}
+\setcounter{chapter}{8}
+\chapter{Operations and their integral structures}
+\hispassagesetup{pdforms-strict-equalizer}{\tikzcdset{ampersand replacement=}}
+\section{Integral forms on simplices and their comparison with cochains}
+\label{sec:operations-pd-forms}
+
+Integrating a polynomial exposes a difficulty that is invisible in its
+differential. The form \(x^m\,dx\) has primitive \(x^{m+1}/(m+1)\),
+so an integral construction cannot use that primitive uniformly.
+Divided powers provide integral symbols for the required fractions.
+They also retain the denominators as structure: replacing \(x^m\) by
+\(m!x^{[m]}\) changes multiplication, and those changes survive in the
+comparison with the cup product.
+
+The manuscript approaches this problem through a second grading.
+One fixes total weight, constructs a finite resolution of a coefficient
+line, and only then takes compatible forms on a space. The last term
+of the resolution has different simplicial homotopy from all the
+preceding terms. That distinction explains both the successful
+comparison and the limitations of specialization, completion and
+changes of model.
+\sourceplace{136}{002--018, 049--121, 219--241}
+\sourceplace{137}{065--074}
+
+Throughout, \(k\) is a commutative ring with unit. Our simplicial objects
+have faces and degeneracies. Some of the manuscript's older
+\emph{semisimplicial} terminology includes both; discarding degeneracies
+would discard part of the proof. The comparison here concerns ordinary
+cohomology and its cup product. Rational homotopy reconstruction has
+additional hypotheses and belongs to the later homotopy discussion.
+
+\subsection{Four complexes and the integer that acts on them}
+\label{subsec:pdforms-four-complexes}
+
+Let \(M\) be a \(k\)-module. On
+\(\Sym_k(M)\otimes_k\Lambda_k(M)\) there are two odd operators.
+The de Rham operator \(d\) sends a polynomial generator \(x\) to its
+exterior copy \(dx\) and kills exterior generators. The Koszul operator
+\(\delta\) sends \(dx\) to \(x\) and kills polynomial generators.
+Both obey the signed Leibniz rule; \(d\) raises exterior degree and
+\(\delta\) lowers it. On \(\Gamma_k(M)\otimes_k\Lambda_k(M)\) the
+corresponding rules are
+\[
+ d(x^{[m]})=x^{[m-1]}dx,\qquad \delta(dx)=x.
+\]
+Divided powers are taken on the even part of the positive ideal, with
+the usual alternating convention for odd generators. No ordinary
+ungraded divided-power rule for arbitrary odd elements is asserted.
+
+Give each polynomial or divided-power generator and each exterior
+generator weight one. Their sum is \emph{total weight}. Both operators
+preserve it. Their anticommutator is an even derivation, equal to the
+identity on generators. In total weight \(w\) this gives
+\begin{equation}
+ \label{eq:pdforms-euler}
+ d\delta+\delta d=w\,\id .
+\end{equation}
+For divided powers the same verification reads
+\(\delta d(x^{[m]})=x^{[m-1]}x=m x^{[m]}\).
+The universal construction gives this identity for arbitrary \(M\).
+If \(w\) is invertible, division by \(w\) contracts the positive-weight
+complex. Thus over a \(\QQ\)-algebra all four complexes contract in
+positive weight, without flatness of \(M\). The scalar here is total
+weight, not the cohomological degree of a form.
+
+\begin{example}[Every rank-one differential]
+ \label{ex:pdforms-four-rank-one}
+Put \(M=kx\) and \(w>0\). The complete weight-\(w\) complexes are
+\[
+\begin{array}{c|c|c}
+ \text{complex}&\text{map}&\text{coefficient}\\ \hline
+ \text{ordinary de Rham}&kx^w\longrightarrow kx^{w-1}dx&w\\
+ \text{ordinary Koszul}&kx^{w-1}dx\longrightarrow kx^w&1\\
+ \text{divided-power de Rham}&kx^{[w]}\longrightarrow kx^{[w-1]}dx&1\\
+ \text{divided-power Koszul}&kx^{[w-1]}dx\longrightarrow kx^{[w]}&w .
+\end{array}
+\]
+The two unit maps are exact. Ordinary de Rham cohomology has
+\[
+ H^0_w=\operatorname{Ann}_k(w),\qquad H^1_w=k/wk,
+\]
+and divided-power Koszul homology has
+\[
+ H_{1,w}=\operatorname{Ann}_k(w),\qquad H_{0,w}=k/wk.
+\]
+Weight zero contributes \(k\) in degree zero in every case.
+For \(k=\ZZ\), weight four contributes \(\ZZ/4\) to ordinary
+\(H^1_{\dR}\) and divided-power \(H_0^{\mathrm{Kos}}\).
+For \(k=\FF_p\), the class \(x^{p-1}dx\) is nonzero in ordinary
+de Rham cohomology: a derivative can produce that monomial only with
+the coefficient \(p=0\). Its form degree is one, but its weight is \(p\).
+\end{example}
+
+For finite free \(M\), the many-variable complexes are tensor products
+of the displayed one-variable complexes. The unit-differential
+contractions show that ordinary Koszul and divided-power de Rham
+resolve \(k\). For flat \(M\), express it as a filtered colimit of
+finite free modules by Lazard's theorem
+\citep[Theorem~10.81.4, Tag~058G]{OpsFStacks2026}.
+Its finite-relation argument factors every map from a finitely
+presented module to \(M\) through a finite free module: flatness
+kills the finite relations after a further finite free factorization.
+Enlarging a presentation by the chosen new basis makes those free
+stages cofinal. Finite-degree symmetric, exterior and
+divided-power constructions commute with that colimit, and filtered
+colimits are exact. Flatness belongs to this integral argument;
+it is unnecessary in the rational Euler-homotopy argument.
+\sourceplace{136}{219--223}
+
+\subsection{What the rational simplex argument actually needs}
+\label{subsec:pdforms-rational}
+
+For a \(\QQ\)-algebra \(R\), polynomial forms on the affine \(n\)-simplex
+are
+\[
+ \Omega_{\mathrm{PL},n}(R)=
+ R[x_0,\ldots,x_n,dx_0,\ldots,dx_n]/
+       \left(\sum x_i-1,\sum dx_i\right),
+\]
+with polynomial variables in degree zero and exterior variables in
+degree one. A form on a simplicial set \(X\) is a compatible family
+on its simplices. Polynomial degree may grow from simplex to simplex;
+a global finite degree bound is not part of this definition.
+
+There are two local facts. Eliminating \(x_0\) gives the polynomial
+de Rham complex in \(n\) variables, whose positive weights contract
+by \eqref{eq:pdforms-euler}. This is the simplex Poincare lemma.
+Separately, a compatible boundary form extends to the simplex.
+For the latter, choose one face and project onto it from the opposite
+vertex. The pullback is rational, with powers of the affine coordinate
+vanishing at that vertex as its only denominators. Multiply by a
+sufficiently large power of that coordinate; on the chosen face it
+is one. Subtract this polynomial extension. Repeat on the other
+faces. Projection carries intersection with an earlier face into
+that earlier intersection, so its zero restriction stays zero.
+After finitely many faces the remaining extension problem is zero.
+
+These are the separate inputs in the cellular de Rham theorem
+\citep[Theorem~7.1 and polynomial example,
+pp.~296--298]{OpsFSullivan1977}. Filter \(X\) by skeleta. Extension
+gives short exact sequences for forms on a skeleton, its predecessor
+and their relative complex. The latter is a product over new
+simplices. Comparing the long exact sequences with ordinary cochains,
+the simplex calculation and induction give the result by the five
+lemma. Products of modules are exact, so arbitrary sets of cells are
+allowed. For infinitely many skeleta, restriction of forms is
+surjective in every degree, and cohomology in each fixed degree
+stabilizes after sufficiently many skeleta. The inverse-limit exact
+sequence therefore has no remaining \(\lim^1\) term. Cartan gives
+the axiomatic and multiplicative versions of this calculation
+\citep[Theorems~1--3, pp.~264--267]{OpsFCartan1976}.
+
+Normalization matters here. For standard oriented simplicial
+cochains, the Whitney form of a basic \(n\)-cochain is
+\[
+ n!\sum_{i=0}^n(-1)^i x_i\,
+ dx_0\wedge\cdots\wedge\widehat{dx_i}\wedge\cdots\wedge dx_n .
+\]
+The unnumbered display on \citet[p.~300]{OpsFSullivan1977} omits
+\(n!\). On a triangle its written alternating sum is
+\(dx_1\wedge dx_2\), with integral \(1/2\).
+Also \(d(x_1dx_2-x_2dx_1)=2dx_1\wedge dx_2\), whereas the unscaled
+degree-two image of that edge's coboundary is \(dx_1\wedge dx_2\).
+The factorial corrects both identities. This concerns the displayed
+inverse, not the cellular comparison theorem.
+
+Over \(\ZZ\), the first local fact already fails by
+Example~\ref{ex:pdforms-four-rank-one}. An integral construction
+therefore needs a change before it can repeat the global argument.
+\hispassage{pdforms-two-exactness-tests}
+
+\subsection{A marked divided-power parameter}
+\label{subsec:pdforms-simplex}
+
+Put
+\[
+ S=k\{T\}=\Gamma_k(kT),\qquad
+ T^{[a]}T^{[b]}=\binom{a+b}{a}T^{[a+b]}.
+\]
+The coefficient \(T\) has weight one and differential zero.
+Putting \(1\) into an integral divided-power ideal would force every
+factorial to be invertible, since \(n!\gamma_n(1)=1\).
+
+Let
+\[
+ \Phi_n=k^{n+1},\qquad T_n=(1,\ldots,1),\qquad \Psi_n=\Phi_n/kT_n.
+\]
+The simplicial maps on \(\Phi\) are pullback of functions on vertex
+sets. In coordinates a target basis vector maps to the sum of basis
+vectors over its inverse image. These maps preserve the all-ones
+vector, giving a degreewise split exact sequence of free modules
+\[
+ 0\longrightarrow kT\longrightarrow\Phi\longrightarrow\Psi
+ \longrightarrow0.
+\]
+Define
+\begin{equation}
+ \label{eq:pdforms-bigrading}
+ A^{w,q}_n=\Gamma_k^{w-q}(\Phi_n)\otimes_k\Lambda_k^q(\Psi_n),
+ \qquad 0\le q\le w,\qquad
+ d:A^{w,q}_n\longrightarrow A^{w,q+1}_n.
+\end{equation}
+The differential sends \(\Phi_n\) to its quotient \(\Psi_n\) and
+kills \(\Psi_n\). Its divided-power Leibniz rule determines it.
+The first index is total weight, the second is form degree;
+complementary degree \(w-q\) decreases under \(d\).
+
+In barycentric notation this is the algebra on \(x_0,\ldots,x_n\)
+and their exterior differentials, with divided-power relation
+\[
+ \sum x_i=T,\qquad \sum dx_i=0.
+\]
+Elimination of \(x_0=T-x_1-\cdots-x_n\) is legitimate inside the
+divided-power ideal, since every term on its right belongs to that
+ideal. It yields
+\begin{equation}
+ \label{eq:pdforms-elimination}
+ A_n^\bullet\simeq
+ S\{x_1,\ldots,x_n\}\otimes_k\Lambda_k(dx_1,\ldots,dx_n).
+\end{equation}
+Replacing the barycentric right side by \(1\) over \(\ZZ\) would
+not be the same construction.
+
+The one-variable contraction
+\[
+ x^{[m-1]}dx\longmapsto x^{[m]},\qquad m\ge1,
+\]
+contracts the positive divided-power de Rham complex. Tensoring these
+contractions gives a local resolution of \(S\). In weight \(w\) it is
+\begin{equation}
+ \label{eq:pdforms-local-resolution}
+ 0\longrightarrow kT^{[w]}\longrightarrow A_n^{w,0}
+ \longrightarrow A_n^{w,1}\longrightarrow\cdots
+ \longrightarrow A_n^{w,w}\longrightarrow0 .
+\end{equation}
+Terms above degree \(n\) are zero. All bases and contractions are
+integral and commute with scalar extension. This is the model of
+\citet[\S7, pp.~269--271]{OpsFCartan1976}.
+\sourceplace{136}{006--010, 080--081}
+
+This local resolution is not yet a statement about compatible forms
+on \(X\). Sections are left exact, and the next simplicial calculation
+will address their failure to be right exact.
+
+\subsection{Integral integration and its signs}
+\label{subsec:pdforms-stokes}
+
+Orient the \(n\)-simplex by \(dx_1\wedge\cdots\wedge dx_n\), with
+boundary \(\sum_i(-1)^i d_i\). There is an \(S\)-linear map \(A_n^n\to S\)
+characterized by
+\begin{equation}
+ \label{eq:pdforms-integral}
+ \int_{\Delta^n}x_0^{[a_0]}\cdots x_n^{[a_n]}
+ \,dx_1\wedge\cdots\wedge dx_n
+       =T^{[a_0+\cdots+a_n+n]} .
+\end{equation}
+First define it on the basis with \(a_0=0\) in
+\eqref{eq:pdforms-elimination}. To verify the general formula,
+embed the free integral coefficient ring in \(\QQ[T]\) by
+\(T^{[r]}\mapsto T^r/r!\). Repeated one-variable integration gives
+\[
+ \int_{\substack{x_i\ge0\\\sum_{i=1}^n x_i\le T}}
+ \frac{(T-\sum_{i=1}^n x_i)^{a_0}x_1^{a_1}\cdots x_n^{a_n}}
+      {a_0!\cdots a_n!}\,dx_1\cdots dx_n
+       =\frac{T^{a_0+\cdots+a_n+n}}{(a_0+\cdots+a_n+n)!}.
+\]
+Both sides already have integral divided-power coefficients.
+Injectivity proves their equality over \(\ZZ\), and scalar extension
+proves it over arbitrary \(k\).
+
+The same method gives integral Stokes:
+\begin{equation}
+ \label{eq:pdforms-stokes}
+ \int_{\Delta^n}d\eta
+       =\sum_{i=0}^n(-1)^i\int_{\Delta^{n-1}}d_i^*\eta .
+\end{equation}
+Over \(\QQ\) this is polynomial Stokes; the free integral bases
+descend the identity before scalar extension. Degenerate simplices
+contribute zero in the relevant top form degree, so integration
+defines normalized simplicial cochains.
+
+\begin{example}[An interval and a triangle]
+On an interval put \(x=x_1\), with ordered endpoints \(0,T\).
+For \(m>0\),
+\[
+ \int x^{[m-1]}dx=T^{[m]}
+       =x^{[m]}(T)-x^{[m]}(0).
+\]
+More generally
+\(\int x_0^{[a]}x_1^{[b]}dx_1=T^{[a+b+1]}\).
+On a triangle put \(\eta=x_1dx_2\).
+Its differential has integral \(T^{[2]}\).
+Only face zero contributes: there \(x_1=T-u,\ x_2=u\), with
+positive boundary sign. Thus
+\[
+ \int_{\partial\Delta^2}x_1dx_2
+   =\int_{\Delta^1}(T-u)\,du
+   =T^2-T^{[2]}=2T^{[2]}-T^{[2]}=T^{[2]}.
+\]
+The other two restrictions vanish. The computation checks both the
+orientation and the coefficient; \(T^2\) would be the wrong area.
+\end{example}
+
+Cartan's integration-uniqueness theorem assumes forms vanish above
+the dimension of a simplex
+\citep[Theorem~2, pp.~265--266]{OpsFCartan1976}.
+Our model satisfies this because \(\Psi_n\) has rank \(n\).
+It does not imply the same uniqueness in a generalized model with
+that dimension hypothesis removed.
+\sourceplace{136}{049--070}
+
+\subsection{The last term and good truncation}
+\label{subsec:pdforms-fixed-weight}
+
+Use homological normalization
+\[
+ N_n(B)=\bigcap_{i=1}^n\ker(d_i:B_n\to B_{n-1}),\qquad \partial=d_0.
+\]
+Vertex restriction gives
+\[
+ N(\Phi)=(k\xrightarrow{\id}k)\text{ in degrees }1,0,
+ \qquad N(\Psi)=k[1].
+\]
+Thus \(\Phi\) has an additive simplicial contraction.
+Any ordinary functor preserves the identities of a simplicial
+homotopy; a reduced functor preserves its zero endpoint.
+Consequently \(\Gamma^r\Phi,\Sym^r\Phi,\Lambda^r\Phi\) are contractible
+for \(r>0\). Tensoring this contraction with an identity homotopy
+gives the corresponding contraction of a simplicial tensor product.
+The normalization and homotopy principles used here are
+\citet[Theorems~1.15 and~3.6, pp.~209, 220--222]{OpsFDoldPuppe1961};
+the tensor comparison used below is their Eilenberg--Zilber theorem
+\citep[Theorems~2.9 and~2.15, pp.~213, 217]{OpsFDoldPuppe1961}.
+
+The degreewise split marked sequence gives, for \(q>0\),
+\[
+ 0\longrightarrow\Lambda^{q-1}\Psi
+ \xrightarrow{T\wedge-}\Lambda^q\Phi
+ \longrightarrow\Lambda^q\Psi\longrightarrow0.
+\]
+Its middle term is contractible, so the connecting map shifts homotopy
+by one. Starting with \(\Lambda^0\Psi=k\) gives
+\begin{equation}
+ \label{eq:pdforms-exterior-em}
+ \pi_j(\Lambda^q\Psi)=
+ \begin{cases}k&j=q,\\0&j\ne q.\end{cases}
+\end{equation}
+In fact its normalized complex is exactly \(k[q]\).
+In the basis \([e_1],\ldots,[e_n]\) of \(\Psi_n\), a normalized
+exterior monomial must contain every variable, because face \(i>0\)
+deletes that variable. A degree-\(q\) monomial with this property
+exists only at \(n=q\), where there is exactly one.
+
+Therefore \(A^{w,q}\) is contractible for \(q<w\), whereas the last
+term \(A^{w,w}=\Lambda^w\Psi\) has the homotopy in
+\eqref{eq:pdforms-exterior-em}. The last term is not another
+contractible term.
+
+Let \(A^{w,\bullet}(X)\) denote compatible weight-\(w\) forms and
+\(C^\bullet(X;k)\) normalized ordinary cochains.
+Integration followed by extraction of \(T^{[w]}\) gives
+\begin{equation}
+ \label{eq:pdforms-good-truncation}
+ I_w:A^{w,\bullet}(X)\longrightarrow\tau_{\le w}C^\bullet(X;k).
+\end{equation}
+Good truncation has \(Z^wC=\ker(d:C^w\to C^{w+1})\) in its last
+degree. Stokes puts the top component of \(I_w\) there, because a
+weight-\(w\), degree-\(w\) form has zero differential.
+Brutal truncation, retaining all of \(C^w\), would have different
+last cohomology.
+
+\begin{theorem}[Fixed-weight comparison]
+ \label{thm:pdforms-fixed-weight}
+For every commutative ring \(k\), every simplicial set \(X\), and every
+integer \(w\ge0\), the map \eqref{eq:pdforms-good-truncation}
+is a quasi-isomorphism. Consequently
+\[
+ H^q(A^{w,\bullet}(X))=
+ \begin{cases}H^q(X;k)&0\le q\le w,\\0&q>w.\end{cases}
+\]
+\end{theorem}
+
+\begin{proof}
+For \(w=0\), the form object is the constant simplicial module \(k\)
+in degree zero. Its sections are \(H^0(X;k)\), so the assertion
+is immediate. Suppose now \(w>0\).
+In the topos of simplicial sets over \(X\),
+\eqref{eq:pdforms-local-resolution} is exact before sections.
+Each term before the last is acyclic for sections on every slice:
+its additive contraction gives this by the slice-acyclicity
+criterion proved below. It is an acyclic partial resolution of the coefficient
+line through degree \(w\). The long exact sequences of successive
+kernels identify its section cohomology with ordinary cohomology
+through that degree. At the top the same dimension-shifting sequence
+gives
+\(\operatorname{coker}(\Gamma A^{w,w-1}\to\Gamma A^{w,w})=H^w(X;k)\).
+
+Integration agrees with the identity on the coefficient line.
+Comparison of partial resolutions identifies the isomorphism with
+\(I_w\). Its target is good truncation by Stokes, and both complexes
+vanish above \(w\). This is Cartan's fixed-weight calculation
+\citep[\S7, pp.~269--271]{OpsFCartan1976}, with its last term and
+coefficient normalization explicit.
+\end{proof}
+
+\resultstatus{Classical comparison, with the integral construction,
+normalization and partial-resolution argument supplied above.}
+\sourceplace{136}{227--233}
+
+The exterior operation cannot be replaced indiscriminately by
+symmetric or divided powers. For this simplicial \(\Psi\), the
+complete degree-two normalizations are
+\[
+\begin{array}{rcl}
+ N(\Sym^2\Psi)&=&(k\,x_1x_2\xrightarrow{-1}k\,u^2),\\
+ N(\Gamma^2\Psi)&=&(k\,x_1x_2\xrightarrow{-2}k\,u^{[2]}),
+\end{array}
+\]
+in degrees \(2,1\). Higher normalized terms vanish, since a quadratic
+monomial cannot contain more than two variables. Face \(d_0\) sends
+\(x_1\mapsto-u,\ x_2\mapsto u\), and \(u^2=2u^{[2]}\) in divided
+powers. Hence
+\[
+ \pi_1(\Gamma^2\Psi)=k/2k,\qquad
+ \pi_2(\Gamma^2\Psi)=\operatorname{Ann}_k(2),
+\]
+whereas \(\Sym^2\Psi\) is contractible and \(N(\Lambda^2\Psi)=k[2]\).
+This corrects the proposed simultaneous assertion on scan 229 under
+its preceding simplicial convention. Its uncertain upper-star
+notation does not authorize an unrecorded change of variance.
+
+\subsection{The whole circle calculation and the product coefficient}
+\label{subsec:pdforms-circle}
+
+For \(X=\Delta[1]/\partial\Delta[1]\), a weight-\(w\) zero-form,
+\(w\ge1\), is
+\[
+ f=\sum_{j=0}^w c_jT^{[w-j]}x^{[j]}.
+\]
+Its two endpoints must equal one vertex value.
+At zero that value is \(c_0T^{[w]}\); at \(T\) it is
+\(\sum_j\binom wj c_jT^{[w]}\). Thus the complete condition is
+\begin{equation}
+ \label{eq:pdforms-circle-zero}
+ \sum_{j=1}^w\binom wj c_j=0.
+\end{equation}
+A one-form is arbitrary:
+\[
+ g=\sum_{j=0}^{w-1}d_jT^{[w-1-j]}x^{[j]}dx.
+\]
+Differentiation sends \(c_{j+1}\) to \(d_j\). Its image is therefore
+the kernel of the surjective functional
+\begin{equation}
+ \label{eq:pdforms-circle-integral}
+ I_w(g)=\sum_{j=0}^{w-1}\binom w{j+1}d_j.
+\end{equation}
+The last coefficient is one. The derivative's kernel consists of
+\(c_0T^{[w]}\), so
+\[
+ H^0(A^w(X))=k,\qquad H^1(A^w(X))=k,
+\]
+with degree-one generator \(x^{[w-1]}dx\).
+At \(w=2\), \(2c_1+c_2=0\) and
+\(I_2(d_0Tdx+d_1x\,dx)=2d_0+d_1\).
+Thus \(Tdx\) represents twice the class of \(x\,dx\).
+Weight zero instead has only \(H^0=k\), as good truncation predicts.
+
+Multiplication by \(T\), from weight \(w\) to \(w+1\), induces
+multiplication by \(w+1\) on their common cohomology groups.
+This follows from \(S\)-linear integration and
+\(TT^{[w]}=(w+1)T^{[w+1]}\), or directly from the circle functional.
+
+For \(\alpha\in H^i(X;k)\) represented in weight \(r\ge i\) and
+\(\beta\in H^j(X;k)\) represented in weight \(s\ge j\), their
+product corresponds to
+\begin{equation}
+ \label{eq:pdforms-binomial-product}
+ \binom{r+s}{r}\,\alpha\smile\beta
+ \quad\text{in weight }r+s .
+\end{equation}
+Tensor the two flat local partial resolutions. Every term before
+degree \(r+s\) has at least one tensor-universally acyclic factor.
+Their multiplication into the weight-\(r+s\) resolution lifts
+\[
+ T^{[r]}\otimes T^{[s]}
+       \longmapsto\binom{r+s}{r}T^{[r+s]}.
+\]
+Comparison of resolutions therefore gives the ordinary cup product
+times that scalar. This is Cartan's multiplicative calculation
+\citep[Theorem~3 and \S7, pp.~267, 270--271]{OpsFCartan1976};
+integration is not asserted to identify products strictly on cochains.
+
+As \(r\ge i,s\ge j\) vary, these binomial coefficients generate the
+unit ideal in \(\ZZ\). For each prime \(\ell\), choose two distinct
+sufficiently large powers of \(\ell\) for \(r,s\). Their sum has no
+base-\(\ell\) carry, so the coefficient is not divisible by \(\ell\).
+No prime divides them all; a finite Bezout combination is one.
+The family of weighted products therefore recovers the integral
+cup pairing. It does not by itself reconstruct a differential algebra
+or all higher operations.
+
+\subsection{Acyclicity on slices, contractions and flat powers}
+\label{subsec:pdforms-flasque}
+
+The manuscript calls a module sheaf \emph{flasque} when its higher
+cohomology vanishes on every slice topos. We use that precise
+cohomological meaning here, distinguished from boundary extension
+in the rational argument. Tensor-universal flasqueness means that
+the condition survives tensoring with every coefficient module sheaf.
+For a simplicial module \(B\) there is an explicit test:
+\begin{equation}
+ \label{eq:pdforms-flasque-test}
+ B\text{ is flasque}\quad\Longleftrightarrow\quad
+ H_m(NB)=0\text{ for every }m\ge0.
+\end{equation}
+The inclusion of \(H_0\) matters.
+
+Let \(p_X:\widehat\Delta/X\to\widehat\Delta\) be the slice projection.
+Its left adjoint on modules is the pointwise direct sum over fibers,
+so is exact. Consequently \(p_X^*\) preserves injectives, and
+\[
+ H^q(\widehat\Delta/X,p_X^*B)
+ =\Ext^q_{s\operatorname{Mod}_k}(k[X],B)
+ =\Ext^q_{\operatorname{Ch}_{\ge0}(k)}(N(k[X]),NB).
+\]
+The last equality uses exact Dold--Kan. The complex \(P=N(k[X])\)
+is degreewise free on nondegenerate simplices. There is a projective
+epimorphism
+\[
+ D(P)=P_0[0]\oplus\bigoplus_{n\ge1}D^n(P_n)\longrightarrow P,
+\]
+where \(D^n\) is the identity disk in degrees \(n,n-1\).
+In degree \(n\), the map is
+\((a,b)\mapsto a+\partial_Pb\).
+Its kernel is \(P_{n+1}\) with differential \(-\partial_P\);
+iteration gives a projective resolution. Applying Hom computes its
+positive Ext groups by the positive internal-Hom cohomology.
+If \(NB\) is exact, a positive cocycle is a boundary: construct the
+homotopy recursively, lifting at each stage a map from the projective
+\(P_j\) onto cycles of \(NB\). The cocycle equation says precisely
+that the next right-hand side is a cycle. No finiteness of \(X\)
+is required.
+
+Conversely, for
+\(X=\Delta[m+1]/\partial\Delta[m+1]\) the normalized free complex
+is \(k[0]\oplus k[m+1]\). Its disk resolution gives
+\[
+ H^1(\widehat\Delta/X,p_X^*B)=H_m(NB).
+\]
+This proves \eqref{eq:pdforms-flasque-test}. The Hom calculation
+concerns positive Ext; ordinary Hom is not being identified with
+homotopy classes. If the normalized terms are projective, exactness
+also gives a contraction: split the surjection onto
+\(Z_0=(NB)_0\), then onto the resulting projective \(Z_1\), and
+continue.
+
+Projectivity cannot be replaced by flatness in this last assertion.
+The exact three-term complex
+\[
+ 0\longrightarrow\ZZ/2\xrightarrow{\,2\,}\ZZ/4
+       \longrightarrow\ZZ/2\longrightarrow0
+\]
+has no contraction, because reduction modulo two has no group section.
+There is a flat example as well. Let \(b_j=1\) if \(j\) is a square
+and \(b_j=0\) otherwise. Put
+\[
+ a_n=\sum_{j<n}b_j2^j,\qquad z=(1,0),\qquad
+ x_n=(a_n/2^n,1/2^n),
+\]
+and let \(E\subset\QQ^2\) be generated by \(z,x_0,x_1,\ldots\).
+Then \(2x_{n+1}=x_n+b_nz\), and second projection gives
+\begin{equation}
+ \label{eq:pdforms-flat-nonsplit}
+ 0\longrightarrow\ZZ z\longrightarrow E
+ \longrightarrow\ZZ[1/2]\longrightarrow0.
+\end{equation}
+The kernel is exactly \(\ZZ z\): a finite combination can be
+rewritten as \(az+bx_N\), and zero second coordinate forces \(b=0\).
+A section would choose \(x_n+c_nz\) compatibly, forcing one integer
+\(c_0\) to satisfy \(c_0\equiv a_n\pmod{2^n}\) for every \(n\).
+An ordinary integer has binary digits eventually all zero, or
+eventually all one if it is negative. The isolated square-position
+digits have neither property, so the sequence does not split.
+All its modules are torsion-free and flat, and the sequence stays
+exact after tensoring because its quotient is flat.
+Its denormalization is tensor-universally flasque but has no
+additive contraction.
+
+This distinction repairs the qualification written into scan 100.
+The exact test, counterexamples and positive flat-power result below
+are proved in the recovered 2026 manuscript
+\citep[C02--C05]{OpsFSA082026}. This unposted proof collection is
+cited under a descriptive bracketed title because its original
+bibliographic title has not been recovered. The proofs used here
+have been read and checked.
+
+The positive statement needed here survives: if \(B\) is degreewise
+flat and \(NB\) exact, then \(\Gamma^rB\) and \(\Lambda^rB\) are
+flat and tensor-universally flasque for \(r>0\).
+The cycles of \(NB\) are flat, inductively in
+\[
+ 0\longrightarrow Z_n\longrightarrow(NB)_n
+       \longrightarrow Z_{n-1}\longrightarrow0.
+\]
+Christensen--Holm express this pure acyclic complex as a filtered
+colimit of bounded contractible finite-free complexes
+\citep[Theorem~7.3, preprint v2, pp.~13--14]{OpsFChristensenHolm2015}.
+Their proof factors maps from bounded finitely presented complexes
+through a semi-free resolution, uses purity to lift the map, then
+uses finite support in a sum of identity disks. In that last
+finite-support lemma, the complementary module must be \(Q_v\)
+in \(P_v\oplus Q_v\); the repeated \(P_v\) in the display of
+Lemma~7.2 is a local letter error.
+
+Apply connective smart truncation to the contractible approximants:
+replace degree zero by its kernel into degree minus one, and remove
+negative degrees. On a split contractible complex this remains
+contractible, with finite projective terms. Truncation and Dold--Kan
+commute with the filtered colimit. Positive divided and exterior
+powers preserve filtered colimits and projective retracts, and they
+preserve actual simplicial contractions. Their values on the
+approximants are therefore contractible and flat. Exactness of the
+filtered colimit proves their acyclicity. Their cycles are flat by
+the same induction, so tensoring with any nonnegative complex is
+exact, using the first-quadrant filtration. Eilenberg--Zilber and
+\eqref{eq:pdforms-flasque-test} prove the tensor-universal assertion.
+The semi-free-resolution and filtered-factorization foundations
+remain classical inputs. This proof never asserts that an arbitrary
+flat acyclic complex is itself contractible.
+
+\subsection{Why no single coefficient object works in every topos}
+\label{subsec:pdforms-universal-obstruction}
+
+Scan 80 asks for a marked monomorphism \(k\to\Phi\) whose positive
+powers remain acyclic after tensoring with every module sheaf.
+There is an obstruction before one reaches higher powers.
+
+\begin{proposition}
+ \label{prop:pdforms-cosimplicial-obstruction}
+For \(k\ne0\), in the topos of cosimplicial sets there is no
+monomorphism \(k\to\Phi\) for which \(\Phi\otimes_kM\) has vanishing
+higher global cohomology for every cosimplicial \(k\)-module \(M\).
+\end{proposition}
+
+\begin{proof}
+Let \(M\) be the cosimplicial denormalization of the cochain complex
+\(k[1]\). Thus \(M^0=0,\ M^1=k\), and its generator \(v\) is a
+normalized one-cocycle. Write \(t_n\) for the image of \(1\) in
+\(\Phi^n\). All three cofaces take \(t_1\) to \(t_2\), so
+\[
+ d(t_1\otimes v)=t_2\otimes(d^0v-d^1v+d^2v)=0.
+\]
+This cocycle is nonzero, since
+\(\Phi^1\otimes_kM^1=\Phi^1\) and the marking is monic.
+There are no degree-zero cochains, so it is not a boundary.
+Normalized cosimplicial cohomology computes derived global sections:
+under dual Dold--Kan, global sections are the degree-zero kernel,
+and the disk resolution computes their right derived functors.
+Hence \(H^1(\Phi\otimes M)\ne0\).
+\end{proof}
+
+\resultstatus{Negative theorem over every nonzero ring. The proof
+needs neither flatness of the marked quotient nor higher-power
+conditions; it verifies C01 of the recovered unposted manuscript.}
+\citep[C01]{OpsFSA082026}
+\sourceplace{136}{080--091}
+
+This does not contradict the standard construction. The proposition
+uses the topos of \emph{cosimplicial} sets; the standard model and
+\eqref{eq:pdforms-flasque-test} use \emph{simplicial} sets.
+The variance changes normalization and global sections.
+
+Arbitrary marked divided-power coefficients also need care within
+the simplicial setting. Set \(t=0\) in the coefficient ring \(S=k\).
+Its weight-one zero-form object becomes \(\Psi\), whose normalized
+\(H_1\) is \(k\); by \eqref{eq:pdforms-flasque-test} it is not
+flasque. Boundary extension fails explicitly too: both endpoints
+of an interval send its divided-power coordinate to zero.
+Every polynomial has equal endpoint values, so \((0,1)\) cannot
+extend when \(k\ne0\). This defeats an unrestricted coefficient
+acyclicity claim without invoking the false formula
+\(\Gamma^r\Psi=K(k,r)\).
+
+\subsection{Special models have a contractible comparison category}
+\label{subsec:pdforms-models}
+
+A special model is a simplicial bigraded divided-power alternating
+algebra \(B^{w,q}\), supported in \(0\le q\le w\), with a marked
+closed element \(T\) of bidegree \((1,0)\), such that
+\[
+ k\{T\}\xrightarrow{\sim}H^0(B^{*,\bullet}),\qquad
+ H^q(B^{*,\bullet})=0\quad(q>0),
+\]
+and every term is flat over \(k\). In the category considered here,
+every term with \(q<w\) is tensor-universally flasque.
+Morphisms preserve all the algebraic structure and the marking.
+The standard model \(F=A\) belongs to this category.
+
+The weight-one part of \(B\) is a pure exact sequence
+\[
+ 0\longrightarrow kT\longrightarrow\Phi_B=B^{1,0}
+       \longrightarrow\Psi_B=B^{1,1}\longrightarrow0.
+\]
+Its elementary model
+\[
+ E(B)=\Gamma(\Phi_B)\otimes\Lambda(\Psi_B)
+\]
+maps naturally to \(B\), by the free divided-power and exterior
+universal properties. In each simplicial degree, express the flat
+quotient \(\Psi_B\) as a filtered colimit of finite free modules and
+pull back the marked extension. Each pullback splits. In a split presentation its
+complex is \(k\{T\}\) tensored with the one-variable divided-power
+Poincare complexes. Their contractions give exactness, and passage
+to the filtered colimit gives the general assertion. The flat-power
+result supplies tensor-universal acyclicity in positive complementary
+degree, so \(E(B)\) is again special.
+
+Let \(i_{0*}(M)_n=M^{n+1}\), the right adjoint of evaluation at
+vertices. Its adjunction unit evaluates each simplex of \(\Phi_B\)
+at its vertices. Define
+\[
+ Q(B)=\mathrm{DR}(i_{0*}((\Phi_B)_0),T).
+\]
+The coinduced module is simplicially contractible, and its marked
+quotient in degree \(n\) is
+\[
+ (\Phi_B)_0/kT\ \oplus\ ((\Phi_B)_0)^n,
+\]
+which is flat. Hence \(Q(B)\) is special, and there are natural maps
+\begin{equation}
+ \label{eq:pdforms-natural-zigzag}
+ B\longleftarrow E(B)\longrightarrow Q(B)\longleftarrow F.
+\end{equation}
+The last arrow uses the marked map \(k\to(\Phi_B)_0\).
+
+Natural transformations induce homotopies on nerves, so
+\eqref{eq:pdforms-natural-zigzag} contracts the nerve to \(F\).
+After inverting every arrow it gives a natural isomorphism
+\(\eta_B:F\to B\). Naturality forces every arrow \(f:B\to C\)
+to be \(\eta_C\eta_B^{-1}\); the same is true of its inverse.
+Thus localization has exactly one morphism between any two objects.
+
+An actual common source exists before localization as well.
+The normalized standard \(\Phi\) is \(D^1(k)\).
+Exactness of \(N(\Phi_B)\) lets one lift its marked degree-zero
+element through \(N_1(\Phi_B)\to(\Phi_B)_0\).
+The lift defines a marked simplicial map \(\Phi\to\Phi_B\), hence
+\[
+ F\longrightarrow E(B)\longrightarrow B.
+\]
+Make a choice for each of two objects to obtain their common source.
+The construction does not assert that the choices are canonical.
+
+\resultstatus{The special tensor-universally flasque category has
+contractible nerve, terminal localization and the standard model as
+an actual common source. This verifies C06 of the unposted
+collection under its stated flatness and acyclicity hypotheses.}
+\citep[C06]{OpsFSA082026}
+\sourceplace{136}{094--102}
+
+\subsection{Strict equalization still fails}
+\label{subsec:pdforms-strict-equalizer}
+
+Contracting a localization does not make every parallel pair strictly
+equal after a map from another admissible model. The stronger
+assertion on scan 121 has a counterexample over every nonzero \(k\).
+\hispassage{pdforms-strict-equalizer}
+
+For the standard marked \(\Phi\), put
+\[
+ W=\Phi\amalg_k\Phi,\qquad V=\Phi\otimes_kW,\qquad
+ B=\mathrm{DR}(V,T\otimes T).
+\]
+The map \(j:W\to V,\ w\mapsto T\otimes w\) splits in each
+simplicial degree by evaluation at a vertex in the first factor;
+its cokernel is free. The first factor \(\Phi\) has a simplicial
+contraction, so \(V\) is contractible. The marked vector \(T\otimes T\)
+is unimodular in every degree, with free quotient. The Poincare
+and flat-power arguments therefore make \(B\) special and
+tensor-universally flasque.
+
+The map \(j\) induces a monomorphism
+\[
+ F\otimes_SF=\mathrm{DR}(W,T)\longrightarrow B.
+\]
+Indeed split \(j\) degreewise and split off the common marked line.
+The direct-sum formulas for divided and exterior powers make the
+resulting inclusions injective over any \(k\). Let \(i_1,i_2:F\to B\)
+be the two arrows through the tensor product.
+
+In each simplicial degree \(F\) is free over \(S\) on divided-power
+and exterior monomials, including \(1\). Comparing its tensor basis,
+\[
+ a\otimes1=1\otimes a\quad\Longleftrightarrow\quad a\in S.
+\]
+The injection into \(B\) gives the exact equalizer
+\begin{equation}
+ \label{eq:pdforms-equalizer}
+ \operatorname{Eq}(i_1,i_2)=S,
+\end{equation}
+concentrated in form degree zero.
+
+If a map \(H\to F\) from a special admissible model equalized the
+pair, it would factor through \(S\). Its weight-one degree-one
+cohomology map on the circle would be zero. But the partial-resolution
+comparison for special models is natural in coefficient-preserving
+maps, so this map must be the identity on \(H^1(S^1;k)=k\).
+This is impossible for \(k\ne0\).
+
+The same contradiction applies in a larger category of
+comparison-admissible theories whenever morphisms preserve the
+ordinary-cohomology recovery required in its definition:
+factorization through \(S\) gives zero before any recovery functor,
+whereas admissibility requires an isomorphism. The manuscript
+expresses that larger definition through shadows, treated separately.
+No unproved strict calculus of fractions enters this proof.
+
+\resultstatus{Strict equalization is false, even for the special
+models with contractible nerve. The explicit equalizer and circle
+contradiction verify C07 of the unposted collection.}
+\citep[C07]{OpsFSA082026}
+\sourceplace{136}{111--121}
+
+\subsection{Specialization at one and an infinite-product obstruction}
+\label{subsec:pdforms-specialization}
+
+For an infinite \(X\) there are two section conventions.
+The globally graded algebra
+\[
+ C_{\mathrm{gr}}(X)=\bigoplus_{w\ge0}A^{w,\bullet}(X)
+\]
+requires a finite global weight bound for each element.
+The literal section algebra \(C_{\mathrm{lit}}(X)\) consists of
+compatible simplexwise elements of \(\bigoplus_wA^{w,\bullet}_n\).
+Their finite weight bounds may depend on the simplex. This is the
+section convention of the direct functor-of-points definition.
+
+Simplexwise quotient by \(T-1\) makes every \(n!\) invertible:
+\(n!T^{[n]}=T^n=1\). Divided powers become ordinary powers divided
+by factorials; the barycentric equations become
+\(\sum x_i=1,\ \sum dx_i=0\). Hence the quotient is
+\(\Omega_{\mathrm{PL},n}(k\otimes_\ZZ\QQ)\).
+Passing it through sections still needs proof.
+
+Fix form degree \(q\), and put \(A^q=\bigoplus_{w\ge q}A^{w,q}\).
+The map \(T-1\) is injective: the least nonzero weight of a finite
+sum survives with coefficient \(-1\). Only its weight-\(q\)
+summand \(\Lambda^q\Psi\) has simplicial homotopy.
+Multiplication by \(T\) sends that summand into a contractible term,
+so acts by zero on homotopy. The exact sequence
+\[
+ 0\longrightarrow A^q\xrightarrow{T-1}A^q
+ \longrightarrow\Omega_{\mathrm{PL}}^q(-;k\otimes\QQ)
+ \longrightarrow0
+\]
+therefore has \(-\id\) on its only homotopy group, making the last
+simplicial module weakly contractible.
+
+The surjection is a Kan fibration. Every map from \(X\) to that
+weakly contractible target is null-homotopic. Lift a null-homotopy
+starting from zero, using
+\(X\times\{0\}\subset X\times\Delta[1]\); its other endpoint is an
+actual section lift. A kernel section has a unique simplexwise
+preimage under \(T-1\), and uniqueness makes the preimages compatible.
+Products and differentials commute with the quotient. Thus
+\begin{equation}
+ \label{eq:pdforms-literal-specialization}
+ C_{\mathrm{lit}}(X)/(T-1)
+       \simeq\Omega_{\mathrm{PL}}(X;k\otimes_\ZZ\QQ)
+\end{equation}
+as differential algebras for every \(X\).
+This is the literal specialization proved in
+\citet[A025]{OpsFSA082026}.
+
+The unrestricted assertion for \(C_{\mathrm{gr}}\) is false.
+For \(k=\ZZ\) and the countably infinite discrete simplicial set,
+both complexes have only degree zero, and
+\[
+ C_{\mathrm{gr}}(X)/(T-1)
+       =\left(\prod_{n\ge0}\ZZ\right)\otimes_\ZZ\QQ,
+ \qquad
+ \Omega_{\mathrm{PL}}(X;\QQ)=\prod_{n\ge0}\QQ.
+\]
+The first has only sequences with a common denominator.
+The sequence \((1/n!)_{n\ge0}\) belongs to the second and not the
+first. The conventions cannot be exchanged even in degree zero.
+\sourceplace{136}{012, 015--018}
+
+\subsection{Completed coefficients and the exceptional prime two}
+\label{subsec:pdforms-completion}
+
+The later pages replace \(k\{T\}\) by a divided-power ring \(S\)
+with marked \(t\), and consider
+\[
+ F^iS=(t^{[j]}:j\ge i).
+\]
+Completeness alone does not reproduce the preceding proof.
+Its associated-graded identification must hold, and passing the
+weightwise comparison to an inverse limit must be justified.
+A surjection \(k\{T\}\to\gr_FS\) is not the needed isomorphism.
+
+Here is a precise sufficient filtered-comparison statement.
+Let \(K^\bullet\to L^\bullet\) preserve complete separated descending
+filtrations, and suppose
+\[
+ \gr_F^rK^\bullet\longrightarrow\gr_F^rL^\bullet
+ \quad\text{has cone cohomology zero in degrees }q\le r.
+\]
+Assume also that their quotient towers are degreewise surjective,
+so ordinary inverse limits compute their derived limits.
+Write \(C\) for the filtered cone. For fixed \(w\), every quotient
+\(F^wC/F^NC\), \(N>w\), has
+zero cohomology in degrees \(q\le w\), by its long exact sequences
+and the assumption for \(r\ge w\). The inverse-limit exact sequence,
+with the adjacent groups zero, gives the same vanishing for the
+limit \(F^wC\). The comparison is therefore an isomorphism on
+\(H^q(F^w-)\) for \(q\le w\).
+
+This provides a valid route from the free associated-graded
+calculation to a completed comparison. If compatible sections are
+taken first, the graded identification and surjectivity of quotient
+towers must be proved for those section complexes. They do not
+follow from completeness. In form degree \(q\), the coefficient
+filtration is shifted to \(F^{w-q}\), with \(F^r=S\) for \(r\le0\).
+Thus a filtered piece need not vanish when \(q>w\).
+It cannot simply be substituted for the finite fixed-weight complex.
+
+The arithmetic question on scans 239--241 has a direct answer.
+For \(S=\ZZ_p,t=p\), put
+\[
+ a_n=v_p\!\left(\frac{p^n}{n!}\right),\qquad
+ e_p(i)=\min_{n\ge i}a_n\quad(i\ge1).
+\]
+Every displayed divided power lies in \(p\ZZ_p\), and
+\begin{equation}
+ \label{eq:pdforms-padic-tail}
+ F^i\ZZ_p=p^{e_p(i)}\ZZ_p,\qquad
+ a_n=n-\sum_{r\ge1}\left\lfloor\frac n{p^r}\right\rfloor
+       =\frac{(p-2)n+s_p(n)}{p-1},
+\end{equation}
+where \(s_p(n)\) is the digit sum. The ideal valuation is the
+minimum because \(\ZZ_p\) is a discrete valuation ring.
+
+For \(p=2\), \(a_n=s_2(n)\ge1\), and arbitrarily large powers of two
+have digit sum one. Therefore
+\[
+ e_2(i)=1,\qquad F^i\ZZ_2=2\ZZ_2\quad(i\ge1).
+\]
+This filtration is not separated; its completion is \(\FF_2\),
+not \(\ZZ_2\). For \(p>2\),
+\[
+ a_n\ge\frac{(p-2)n+1}{p-1},
+\]
+so \(e_p(i)\to\infty\), and the tail filtration is cofinal with the
+\(p\)-adic one. To compute its exact minimum it suffices to search
+finitely: \(e_p(i)\le a_i\), and \(n>(p-1)a_i/(p-2)\) cannot
+improve that value.
+
+For \(p=3\) the first nine tail exponents are
+\[
+ e_3(1),\ldots,e_3(9)=1,2,2,3,4,4,5,5,5.
+\]
+At \(i=8\) the minimum comes from \(n=9\): \(a_8=6,\ a_9=5\).
+Even at this odd prime the associated graded is not the free
+divided-power algebra; \(F^2=F^3\), so its degree-two part is zero.
+Cofinality of topologies does not repair that missing graded piece.
+
+The exact adjacent difference is
+\begin{equation}
+ \label{eq:pdforms-adjacent-valuation}
+ a_{n+1}-a_n=1-v_p(n+1).
+\end{equation}
+Equality occurs when \(v_p(n+1)=1\).
+The manuscript's adjacent nondecrease criterion omits this case:
+\(p=3,n=2\) gives \(a_2=a_3=2\).
+Its later sufficient condition for equal tail minima survives:
+if \(p\mid n+1\), then \(a_{n+1}\le a_n\), so deleting \(a_n\)
+cannot change the tail minimum.
+\sourceplace{136}{233--241}
+
+The resulting integral comparison has a specified weight,
+normalization and product coefficient. Its universal extension to
+arbitrary topoi fails in the stated form. The special-model category
+has a contractible localization, but strict equalization,
+unqualified specialization and completion need the separate
+conditions just identified. The later shadow and finite-repair
+constructions address those remaining questions with these
+distinctions retained.
+
+\bibliographystyle{apacite}
+\bibliography{work/book/a_06_operations_pd_forms}
+\end{document}

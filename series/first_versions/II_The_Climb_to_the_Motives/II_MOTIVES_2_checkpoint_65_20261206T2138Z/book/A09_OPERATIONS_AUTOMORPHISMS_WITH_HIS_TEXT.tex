@@ -1,0 +1,1183 @@
+\PassOptionsToPackage{on}{hislayer}
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[no-math]{fontspec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs}
+\usepackage[a4paper,inner=28mm,outer=28mm,top=27mm,bottom=28mm,headheight=15pt]{geometry}
+\usepackage{microtype,booktabs,longtable,array,enumitem,xcolor,xurl,graphicx}
+\usepackage[natbibapa]{apacite}
+\usepackage[hidelinks,unicode,hypertexnames=false]{hyperref}
+\usepackage{hislayer}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.2pt}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\numberwithin{equation}{chapter}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Open question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\CC}{\mathbf C}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\GG}{\mathbf G}
+\newcommand{\PP}{\mathbf P}
+\renewcommand{\AA}{\mathbf A}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\et}{\mathrm{\acute et}}
+\newcommand{\cris}{\mathrm{cris}}
+\newcommand{\dR}{\mathrm{dR}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\op}{\mathrm{op}}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Spf}{Spf}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Ext}{Ext}
+\DeclareMathOperator{\Tor}{Tor}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\Lie}{Lie}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\Alb}{Alb}
+\DeclareMathOperator{\CH}{CH}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\coker}{coker}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\gr}{gr}
+\DeclareMathOperator{\Diff}{Diff}
+\DeclareMathOperator{\Tot}{Tot}
+\DeclareMathOperator*{\colim}{colim}
+\newcommand{\sourceplace}[2]{\par\smallskip\noindent\textit{Archive:} cote~#1, scans~#2. \href{https://github.com/KokunoYumeto/grothendieck-montpellier-archive}{Edition and transcriptions}.\par\smallskip}
+\newcommand{\resultstatus}[1]{\par\smallskip\noindent\textit{Status:} #1\par\smallskip}
+\newcommand{\proofidea}{\par\smallskip\noindent\textit{Why the argument works.}\enspace}
+\newcommand{\archiveurl}{\url{https://github.com/KokunoYumeto/grothendieck-montpellier-archive}}
+\hypersetup{pdftitle={The Climb to the Motives},pdfauthor={OpenAI GPT-6 Astra Pro},pdfsubject={Crystals, cycles, standard conjectures and motivic Galois groups}}
+\emergencystretch=2em
+\hfuzz=0pt
+\vfuzz=0pt
+\tracinglostchars=3
+\raggedbottom
+\allowdisplaybreaks[2]
+
+\pdfextension mapfile{+euler.map}
+\begin{document}
+\setcounter{chapter}{8}
+\chapter{Operations and their integral structures}
+\hispassagesetup{automorphisms-interval-equations}{%
+ \expandafter\let\expandafter\margin\csname ARCH@blocknote\endcsname}
+\section{Operations and automorphisms of divided-power forms}
+\label{sec:operations-automorphisms}
+
+An operation on a complex of forms can preserve multiplication and the
+differential while changing exterior degree. Over an integral coefficient
+ring, it can also preserve the ordinary algebra without preserving its
+divided powers. The notebook attempts a classification that allows both
+possibilities. Its interval calculation contains the essential equations,
+but its first parameter list drops a multiplicative relation. A later
+margin also retracts unrestricted extension from the interval to higher
+simplices. Restoring these two conditions gives a useful classification.
+Passing to infinite series then raises a third, genuinely separate,
+question: whether a map is continuous.
+
+We treat ordered simplices and all order-preserving maps, including
+surjections. Thus ``simplicial'' here includes the degeneracies, as does
+the cumulative-coordinate argument in the source. All rings are
+commutative with identity. Exterior generators anticommute and have
+square zero, including in characteristic two. An \emph{underlying
+differential-ring map} is a unital ring map commuting with $d$; it need
+not preserve exterior degree. Forgetting the grading does not remove the
+relations already imposed in the exterior algebra.
+\sourceplace{136}{162--172, 184--200, 210--212}
+
+\subsection{The marked simplex and its interval coordinates}
+
+Let $(S,J,\gamma,t)$ be a ring with a divided-power ideal and a chosen
+element $t\in J$. Write $x^{[i]}=\gamma_i(x)$.
+Let $Q_n=S^{n+1}/S(1,\ldots,1)$, and denote the images of its
+standard generators by $dX_r$. Set
+\[
+ A_n(S,t)=
+ \left(S\{X_0,\ldots,X_n\}/
+        (\textstyle\sum_{r=0}^n X_r-t)_{\rm PD}\right)
+       \otimes_S\Lambda_S(Q_n).
+\]
+The displayed relation includes its divided powers, and
+$d(X_i^{[r]})=X_i^{[r-1]}dX_i$ for $r\geq1$.
+The coefficient ring has zero differential. A monotone map
+$\theta:[m]\to[n]$ pulls $X_i$ back to
+$\sum_{\theta(j)=i}X_j$, and pulls differentials back accordingly.
+
+Put $U_r=X_0+\cdots+X_r$, $0\leq r<n$. The triangular change of variables
+$X_0=U_0$, $X_r=U_r-U_{r-1}$ and $X_n=t-U_{n-1}$ gives
+\begin{equation}\label{eq:opaut-cumulative}
+ A_n(S,t)=S\{U_0,\ldots,U_{n-1}\}
+                   \otimes\Lambda(dU_0,\ldots,dU_{n-1}).
+\end{equation}
+Each $U_r$ is the pullback of the interval coordinate along a monotone
+surjection $[n]\to[1]$. Under an arbitrary monotone map, a cumulative
+coordinate becomes another cumulative coordinate, $0$, or $t$.
+Consequently the interval and its two endpoints control naturality,
+provided the images of different coordinates satisfy all algebra
+relations.
+
+On the interval write $X=U_0$ and $\vartheta=dX$. Its two endpoints are
+$\alpha(X^{[i]})=0$ and $\beta(X^{[i]})=t^{[i]}$, for $i\geq1$,
+and both kill $\vartheta$. The underlying interval ring
+$S\{X\}\oplus S\{X\}\vartheta$ is commutative, with
+$\vartheta^2=0$. Higher simplex rings retain exterior signs.
+
+\subsection{The missing recurrence}
+
+First fix the coefficient ring. An augmented interval map has
+\[
+ \Phi(X^{[i]})=A_i+B_i\vartheta,\qquad A_i(0)=0,
+ \qquad\Phi(\vartheta)=A_1'\vartheta.
+\]
+The derivative is the divided-power derivative
+$(X^{[j]})'=X^{[j-1]}$. It has kernel $S$ and is a bijection
+from the augmentation ideal $S\{X\}^{+}$ to $S\{X\}$ as an
+$S$-module. No integer needs to be inverted to integrate it.
+
+Differential compatibility gives $A_i'=A_{i-1}A_1'$. The same
+identity holds for $\gamma_i(A_1)$, and both have zero constant
+term. Induction therefore proves $A_i=\gamma_i(A)$, where $A=A_1$.
+Multiplying two images of divided monomials gives the additional equation
+\begin{equation}\label{eq:opaut-recurrence}
+ \binom{i+j}{i}B_{i+j}
+     =\gamma_i(A)B_j+\gamma_j(A)B_i,
+ \qquad i,j\geq1,
+ \qquad B_0=0.
+\end{equation}
+The even part is the usual divided-power product identity; the odd
+part is precisely \eqref{eq:opaut-recurrence}. Conversely, these equations
+make the assignments multiplicative and differential, so they classify
+augmented interval maps.
+\hispassage{automorphisms-interval-equations}
+
+The assertion that the $B_i$ are unrestricted is already false over
+$\QQ$. Take $A=0$, $B_2=1$ and all other $B_i=0$. The proposed map
+sends $X$ to zero and $X^{[2]}$ to $dX$, contradicting
+$X^2=2X^{[2]}$. In characteristic two, the equation remains necessary:
+take $A=X$, $B_1=B_3=0$ and $B_2=1$. The pair $(i,j)=(1,2)$ would
+require $X=0$. Thus imposing two-torsion on the odd parameters does
+not repair the omitted recurrence.
+
+There is a useful derivation interpretation. Let
+$\overline\Phi:S\{X\}\to S\{X\}$ be the divided-power substitution
+$X\mapsto A$. Define $D(X^{[i]})=B_i$ and extend $S$-linearly.
+Equation~\eqref{eq:opaut-recurrence} says exactly that
+\[
+ D(fg)=\overline\Phi(f)D(g)+\overline\Phi(g)D(f).
+\]
+Thus the odd correction is a derivation relative to the even
+substitution. It is not an arbitrary sequence.
+
+\subsection{The complete polynomial classification}
+
+For a second marked PD ring $(S',J',\gamma',t')$, let
+$u:S\to S'$ be a ring homomorphism. It need not preserve all of $J$.
+Let $A\in S'\{X\}^{+}$ and $B_i\in S'\{X\}$, and let $L\subset S'$
+be the ideal generated by every divided-monomial coefficient of $A$
+and of every $B_i$.
+
+\begin{theorem}\label{thm:opaut-polynomial}
+Natural underlying differential-ring maps
+$A_*(S,t)\to A_*(S',t')$ are exactly the data $(u,A,(B_i))$ satisfying
+\begin{align}
+ A(t')&=u(t),&u(t^{[i]})&=\gamma_i'(u(t))\quad(i\geq1),
+                      \label{eq:opaut-endpoint}\\
+ 2B_iL&=0\quad(i\geq1),&&\label{eq:opaut-mixed}
+\end{align}
+together with \eqref{eq:opaut-recurrence}. Their values are
+\begin{align}\label{eq:opaut-map}
+ \Phi(U_r^{[i]})&=\gamma_i(A(U_r))+B_i(U_r)dU_r,\nonumber\\
+ \Phi(dU_r)&=A'(U_r)dU_r,\qquad \Phi|_S=u.
+\end{align}
+The divided powers of $u(t)$ are defined: the first endpoint equation
+places it in $J'$. No additional condition is required.
+\end{theorem}
+
+\begin{proof}
+Naturality in dimension zero determines $u$ and makes every coefficient
+map in higher dimension equal to it. On one interval the preceding
+derivative argument works verbatim with $u$-semilinear coefficients.
+The two endpoints give \eqref{eq:opaut-endpoint}.
+
+In dimension two use the independent coordinates $U,V$.
+The image of an even source generator in $U$ must commute with the
+image of $dV$. Comparing the coefficient of $dU\,dV$ gives
+$2B_i(U)A'(V)=0$. Since the coefficients of $A'$ are all the
+positive-index coefficients of $A$, coefficient comparison gives
+$2b_{ij}a_h=0$ for every index. Commutation of even generators from
+the two coordinates similarly gives $2B_i(U)B_j(V)=0$, hence
+$2b_{ir}b_{js}=0$. These are exactly \eqref{eq:opaut-mixed}.
+
+Conversely, the interval recurrence verifies all divided-monomial
+products in each coordinate. The mixed condition verifies commutation
+between even generators in distinct coordinates and between even and
+odd generators. The odd images have square zero and anticommute
+because they are even multiples of the corresponding differentials.
+These checks exhaust the presentation \eqref{eq:opaut-cumulative}.
+The derivative equation verifies compatibility with $d$ on every
+generator. On a product of generators the possible additional sign
+defect comes from an odd correction in the image of an even factor;
+it contains $2B_iA'(U_s)$ and is zero by the same mixed condition.
+Thus the monomial product rule proves compatibility everywhere.
+Finally a monotone map replaces each
+$U_r$ by $U_s$, $0$, or $t'$; the endpoint equations cover the last
+two cases. This proves existence and naturality. The interval
+pullbacks generate the algebra, so uniqueness follows as well.
+\end{proof}
+
+The corrected theorem is also stated in a recovered unposted treatment
+\citep[chapter~14, \texttt{thm-pd-triples}]{OpsIVolume2026}.
+Its extracted main proof is absent; the presentation argument above
+supplies the proof used here. The older research register's B-02
+diagnosis is independently verified by the two explicit counterexamples,
+without attributing a reading of its unavailable original proof.
+
+If $L$ contains a nonzerodivisor, \eqref{eq:opaut-mixed} is equivalent
+to $2B_i=0$ for all $i$. If $2$ is also invertible, all $B_i$ vanish.
+The regularity hypothesis cannot be discarded. For example, put
+$S'=\QQ[\epsilon]/(\epsilon^2)$, $t=t'=0$, $A=0$,
+$B_1=\epsilon$, and $B_i=0$ for $i>1$, with the evident coefficient
+map. The recurrence holds, $L=(\epsilon)$ annihilates $B_1$, and the
+resulting simplicial map has a nonzero odd correction despite
+$2\in S'^{\times}$.
+
+If instead the additive group of $S'$ is torsion-free, the recurrence
+with $(1,n-1)$ gives
+\[
+ nB_n=AB_{n-1}+\gamma_{n-1}(A)B_1
+      =n\gamma_{n-1}(A)B_1.
+\]
+Cancellation and induction prove $B_n=\gamma_{n-1}(A)B_1$.
+This uses additive torsion-freeness, not merely characteristic zero.
+If $J=(t)_{\rm PD}$, the endpoint identities also make $u$ a PD map
+on all of $J$: expand a finite sum $\sum s_it^{[i]}$ by the PD sum,
+scalar and iteration formulas, whose factorial quotients are integers.
+These are the precise qualifications in
+\citep[\texttt{prop-pd-triple-qualifications}]{OpsIVolume2026}.
+
+\subsection{Which additional structures are preserved?}
+
+The classification permits several useful subcategories, but their
+conditions must be added to the recurrence and mixed equations.
+Preserving exterior degree is equivalent to $B_i=0$ for every $i$.
+The decreasing exterior filtration is preserved by every map:
+the image of a differential still has exterior degree one, while
+images of functions have degrees zero and one.
+
+On the interval, the canonical square-zero extension of the relative
+PD ideal has
+\[
+ \gamma_i(A+B_1dX)
+       =\gamma_i(A)+\gamma_{i-1}(A)B_1dX.
+\]
+Thus preservation of the specified divided powers of the coordinate
+ideal is equivalent to
+\begin{equation}\label{eq:opaut-pd-subcategory}
+ B_i=\gamma_{i-1}(A)B_1\qquad(i\geq1).
+\end{equation}
+The binomial product identity verifies
+\eqref{eq:opaut-recurrence} for this family. Full preservation of a
+larger scalar PD ideal additionally requires that $u$ preserve that
+ideal and its divided powers. Exterior-degree-preserving maps
+automatically preserve the relative coordinate PD structure; this
+does not remove the scalar qualification.
+
+For the universal coefficient ring $S_k=k\{T\}$, give $T$, $X$ and
+$dX$ weight one. A coefficient-preserving $k$-operation has
+$u(T)=A(T,T)$, with PD substitution on all $T^{[i]}$.
+The following table specifies the filtration conditions. Coarse degree
+counts $X$ and $dX$ and treats $S_k$ as degree zero; total weight
+also counts $T$.
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.31\textwidth}>{\raggedright\arraybackslash}p{.63\textwidth}@{}}
+\toprule
+Structure retained & Additional parameter conditions\\
+\midrule
+Increasing coarse filtration
+ & $A=\lambda(T)X$ and $\deg_X B_i\leq i-1$.\\[3pt]
+Increasing total-weight filtration
+ & $A=\lambda X$, $\lambda\in k$, and every monomial of $B_i$
+   has total weight at most $i-1$.\\[3pt]
+Total-weight grading
+ & $A=\lambda X$, $\lambda\in k$, and $B_i$ is homogeneous
+   of weight $i-1$.\\[3pt]
+Decreasing total-weight filtration
+ & Every monomial of $B_i$ has weight at least $i-1$;
+   the even part already has positive weight.\\[3pt]
+Both exterior and total gradings
+ & $A=\lambda X$, $\lambda\in k$, and all $B_i=0$.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+These follow by applying the filtration to each $X^{[i]}$ and $dX$.
+For example, $\gamma_i(A)$ has degree at most $i$ for every $i$
+only if the image $A$ of $X$ has degree at most one; its zero
+augmentation removes a constant term. The odd term has the extra
+weight one contributed by $dX$. In the total-weight rows, preserving
+weight zero also forces a coefficient map $k\to k'$ to have values
+in the constants if one allows a change of base ring.
+
+Without that constant-coefficient condition, a map
+$v:k\to k'\{T\}$ has an expansion
+$v(a)=\sum_{r\geq0}\delta_r(a)T^{[r]}$ satisfying
+\begin{equation}\label{eq:opaut-coefficient-operators}
+ \delta_n(ab)=\sum_{r+s=n}\binom nr\delta_r(a)\delta_s(b),
+ \quad \delta_0(1)=1,\quad\delta_n(1)=0\ (n>0).
+\end{equation}
+All $\delta_r$ are additive. For a polynomial target only finitely
+many terms may be nonzero for each input $a$; a completed target
+allows the corresponding series. A prescribed semilinear map
+$\tau:k\to k'$ means exactly $\delta_0=\tau$ and
+$\delta_r=0$ for $r>0$. Formula~\eqref{eq:opaut-coefficient-operators}
+explains why arbitrary coefficient changes are more general than
+semilinearity with respect to a fixed map of ground rings.
+\sourceplace{136}{166--172, 210--212}
+
+\subsection{Fixed coefficients and both endpoints}
+
+Suppose $u=\id$ on $S_k$. The even parameter satisfies $A(0)=0$
+and $A(T)=T$. In the independent variables $X_0=X$ and $X_1=T-X$,
+these conditions are equivalent to
+\begin{equation}\label{eq:opaut-fixed-endpoints}
+ A(X)=X+f(X,T-X),\qquad
+ f(X_0,X_1)=\sum_{a,b\geq1}f_{ab}X_0^{[a]}X_1^{[b]}.
+\end{equation}
+Indeed the two evaluation kernels are the free spans of monomials
+with positive $X_0$ degree and positive $X_1$ degree, respectively;
+their intersection is their common positive-bidegree span. Polynomial
+maps use finite sums; the completed version uses convergent weight
+series. For a general coefficient map, the second endpoint is
+$A(T)=u(T)$, and the normalization \eqref{eq:opaut-fixed-endpoints}
+does not apply.
+
+Expanding $(T-X)^{[b]}$ by the PD sum identity and then multiplying
+divided monomials gives, if $A=\sum_{\nu\geq1}a_\nu(T)X^{[\nu]}$,
+\begin{equation}\label{eq:opaut-reindex}
+ a_\nu(T)=\delta_{\nu1}+
+ \sum_{q=0}^{\nu-1}\ 
+ \sum_{\substack{\delta\geq0\\q+\delta\geq1}}
+ (-1)^q\binom\nu q\,f_{\nu-q,q+\delta}T^{[\delta]}.
+\end{equation}
+The binomial factor records multiplication of $X^{[\nu-q]}$ by
+$X^{[q]}$; it cannot be omitted. In particular
+$a_1(T)=1+\sum_{\delta\geq1}f_{1\delta}T^{[\delta]}$.
+This is a nonzerodivisor in $k\{T\}$: a nonzero product with a
+nonzero polynomial has the same lowest nonzero homogeneous term as
+that polynomial. It is a unit after weight completion. In the
+polynomial ring it need not be a unit.
+
+Consequently the cross-coordinate condition for fixed coefficients
+is precisely $2B_i=0$. This is the valid content of the later
+retraction in the margin.
+\hispassage{automorphisms-extension-margin}
+
+The odd coefficient after exchanging the endpoints is also explicit.
+Writing the image of $X_1^{[i]}$ as its even part plus $C_i\,dX_1$,
+and using $dX_1=-dX$, one obtains
+\begin{equation}\label{eq:opaut-opposite-endpoint}
+ C_i=\sum_{j=0}^{i}(-1)^{j+1}T^{[i-j]}B_j.
+\end{equation}
+This follows by applying $\Phi$ to
+$(T-X)^{[i]}=\sum_j(-1)^jT^{[i-j]}X^{[j]}$.
+The odd part of the relation $T^{[i]}=\sum_{j+k=i}X_0^{[j]}X_1^{[k]}$
+then reads
+\[
+ \sum_{j+k=i}
+ \left[-\gamma_j(X_0+f)C_k+B_j\gamma_k(X_1-f)\right]=0.
+\]
+It is a consequence of multiplicativity and fixed coefficients, not
+an independent permission to choose the $B_i$ freely.
+\sourceplace{136}{188--202}
+
+\subsection{Completion and a finite-dependence condition}
+
+Complete the universal model in total weight:
+\[
+ \widehat S_k=\prod_{h\geq0}kT^{[h]},\qquad
+ R_k=k\langle\!\langle T,X\rangle\!\rangle_{\rm PD},\qquad
+ \widehat A_{k,n}=\prod_{w\geq0}(A_{k,n})_w.
+\]
+The notation denotes a product of finite free weight pieces, with
+the topology in which terms of weight at least $N$ tend to zero.
+It is not the $p$-adic topology of a coefficient ring. In particular,
+the usual extension theorem for a PD structure under $p$-adic
+completion does not assert continuity of every abstract homomorphism
+of these completed algebras
+\citep[Lemma~23.4.5, Tag~07KD]{OpsIStacks2026}.
+
+A formal even parameter is
+\begin{equation}\label{eq:opaut-even-series}
+ A(T,X)=\sum_{j\geq1,h\geq0}a_{jh}X^{[j]}T^{[h]},
+ \qquad\Delta=a_{10}.
+\end{equation}
+It determines $u(T)=A(T,T)$ and a continuous even substitution.
+Its divided powers have at least their original weight. The odd
+parameters behave differently: the sequence $X^{[i]}$ tends to
+zero, so continuity requires $B_i\to0$ in $R_k$.
+Equivalently, below every fixed output weight only finitely many
+input indices $i$ have a nonzero coefficient in $B_i$.
+We call this the finite-dependence condition. It prevents an output
+coefficient from being an undefined infinite sum.
+
+\begin{proposition}\label{prop:opaut-continuous-general}
+Continuous underlying differential $k$-algebra endomorphisms of
+$\widehat A_{k,*}$ are precisely the formal parameters
+\eqref{eq:opaut-even-series}, $u(T)=A(T,T)$ and $(B_i)$ satisfying
+the recurrence, the mixed condition over $\widehat S_k$, and
+$B_i\to0$. Such an endomorphism is an automorphism if and only if
+$\Delta\in k^{\times}$.
+\end{proposition}
+
+\begin{proof}
+Necessity follows by restriction to polynomials and continuity; the
+derivative on formal PD series still has constants as its kernel.
+Conversely the polynomial assignments have a unique continuous
+extension. To check this assertion explicitly, the even images of
+$T^{[h]}X^{[i]}$ have weight at least $h+i$. Its odd image is
+$u(T^{[h]})B_i\,dX$. For a fixed output bound, only bounded $h$
+can contribute, and among those only finitely many $i$ can contribute
+by $B_i\to0$. In several coordinates, the product expansion has
+only finitely many subsets of odd corrections. The same argument
+applies to each factor. Algebra, differential and simplicial
+identities hold on the dense polynomial subalgebra and then everywhere.
+
+The exterior-degree-zero quotient of a putative inverse is again a
+formal even substitution. Its weight-one map multiplies both $T$
+and each $U_r$ by its leading coefficient. Composition therefore
+forces $\Delta$ to be a unit. Conversely, when $\Delta$ is a unit,
+the even substitution has weight-$w$ associated-graded map
+$\Delta^w$ on every divided/exterior monomial. Solving successively
+in weight gives a continuous inverse: after the terms below weight
+$w$ have been corrected, the remaining weight-$w$ error is removed
+uniquely using multiplication by $\Delta^{-w}$. Completeness
+assembles these finite corrections. This works in every simplex
+and preserves all structures by uniqueness.
+
+Now compose the original map with that even inverse. The result is
+identity on the exterior associated graded. In simplex dimension
+$n$ its difference $N$ from identity increases exterior degree, so
+$N^{n+1}=0$. The finite sum $1-N+N^2-\cdots+(-N)^n$ is a continuous
+additive inverse. As an inverse to a bijective ring map it is itself
+a ring map, and its differential and naturality identities invert.
+This proves the assertion.
+\end{proof}
+
+This unit criterion is specific to completion. For example,
+$A=X+X^{[2]}$ over $\QQ$ has unit leading coefficient, but its
+polynomial scalar substitution $T\mapsto T+T^2/2$ is not a
+polynomial automorphism. The inverse exists as a formal series.
+\sourceplace{136}{174, 176, 178}
+
+\subsection{Binary parameters and the continuous automorphism group}
+
+For an automorphism, the coefficient $a_1(T)$ of $X$ in $A$ has
+unit constant term and is therefore a unit of $\widehat S_k$.
+The mixed condition reduces to $2B_i=0$. This makes the remaining
+recurrence particularly transparent. Put $c_m=B_{2^m}$, $m\geq0$.
+
+\begin{theorem}\label{thm:opaut-binary}
+Continuous automorphisms are uniquely specified by
+\eqref{eq:opaut-even-series} with $\Delta\in k^{\times}$ and by
+$c_m\in R_k$ satisfying $2c_m=0$ and $c_m\to0$.
+Their odd coefficients are
+\begin{equation}\label{eq:opaut-binary}
+ B_n=\sum_{\substack{m\geq0\\\text{bit }m\text{ of }n\text{ equals }1}}
+              \gamma_{n-2^m}(A)c_m.
+\end{equation}
+Let $P$ be the even subgroup ($B_i=0$), $E$ the subgroup with
+$A=X$, and $P_1$ the even subgroup with $A=X+$ terms of weight
+at least two. There are split decompositions
+\[
+ \operatorname{Aut}_{\rm cont}(\widehat A_{k,*})=E(k)\rtimes P(k),
+ \qquad P(k)=P_1(k)\rtimes k^{\times}.
+\]
+The group $E(k)$ is additive in the parameters $c_m$.
+\end{theorem}
+
+\begin{proof}
+Any module killed by two receives the action of the divided-power
+algebra through its reduction modulo two. That reduction has the
+presentation
+\[
+ (S/2S)\{X\}=(S/2S)[x_0,x_1,\ldots]/(x_m^2:m\geq0),
+ \qquad x_m=X^{[2^m]}.
+\]
+To verify it, compare coefficients in
+$(1+z)^n=\prod_{m\in\operatorname{bits}(n)}(1+z^{2^m})$
+over $\FF_2$. A binomial coefficient is odd exactly when the binary
+addition has no carry. Thus the squarefree products of the $x_m$
+are precisely the divided-monomial basis modulo two.
+
+A derivation relative to the substitution $X\mapsto A$, with values
+annihilated by two, may assign an arbitrary value $c_m$ to each
+$x_m$: differentiating $x_m^2=0$ gives $2\gamma_{2^m}(A)c_m=0$.
+The product rule on the squarefree basis gives
+\eqref{eq:opaut-binary}. This proves both the recurrence and its
+converse. Necessity of $c_m\to0$ is continuity on the sequence
+$X^{[2^m]}$. For sufficiency, fix a weight bound $N$. Terms with
+$n-2^m\geq N$ cannot contribute below $N$, since $A$ has positive
+weight. For the remaining terms with large $m$, $c_m$ already has
+weight at least $N$. Only finitely many $n$ remain. Hence $B_n\to0$.
+
+For $A=X$ the corresponding interval action is
+\[
+ e_D(f+g\,dX)=f+(D(f)+g)dX.
+\]
+It follows that $e_De_F=e_{D+F}$ on every one-coordinate generator:
+an odd correction to an odd correction contains $(dX)^2$ and
+vanishes. The equality extends to the polynomial algebra in every
+simplex, then to its completion by continuity. In particular the
+kernel is additive. Projection to the even substitution is a group
+homomorphism, with section the inclusion of $P$. Removing the even
+part of any automorphism places it in $E$, proving the first split
+decomposition. The leading coefficient is multiplicative, and
+$\lambda\mapsto(A=\lambda X)$ splits it, proving the second.
+\end{proof}
+
+For example, over $\FF_2$ choose $A=X$, $c_1=1$ and all other
+$c_m=0$. Then $B_1=0$, $B_2=1$, $B_3=X$, $B_4=0$ and
+$B_6=X^{[4]}$. This is a continuous automorphism fixing $X$ but
+sending $X^{[2]}$ to $X^{[2]}+dX$. It does not preserve the relative
+divided powers. In contrast $B_i=X^{[i-1]}$ gives the PD-compatible
+automorphism $X\mapsto X+dX$. These examples separate ordinary
+algebra maps, PD maps and exterior-degree-preserving maps.
+
+For precision about composition, write
+\[
+ \Phi(f+g\,dX)=\overline\Phi(f)+
+       \bigl(D_\Phi(f)+\overline\Phi(g)A'\bigr)dX.
+\]
+If $\Psi$ has even parameter $\widetilde A$, odd parameters
+$\widetilde B_i$ and scalar map $v$, then $\Phi\circ\Psi$ has
+\begin{align}\label{eq:opaut-composition}
+ u_{\Phi\Psi}&=u\circ v,& A_{\Phi\Psi}&=\overline\Phi(\widetilde A),
+ \nonumber\\
+ B_{\Phi\Psi,i}&=D_\Phi(\gamma_i(\widetilde A))
+                   +\overline\Phi(\widetilde B_i)A'.
+\end{align}
+In particular an even element $\alpha$ acts on $E$ by
+$D\mapsto A'\overline\alpha D\overline\alpha^{-1}$.
+For $A=\lambda X$, the coefficient of $X^{[j]}T^{[h]}$ in $c_m$
+is multiplied by $\lambda^{j+h+1-2^m}$. Negative exponents make
+sense because this is a group action and $\lambda$ is a unit.
+These formulas and their semilinear coefficient term agree with the
+complete recovered proof
+\citep[\texttt{prop-pd-composition}]{OpsIVolume2026}.
+
+If $P_1[d]$ consists of substitutions $A=X+$ terms of weight at
+least $d$, $d\geq2$, then
+\[
+ P_1[d]/P_1[d+1]\cong\GG_a^d.
+\]
+Indeed replacing a variable in a weight-$d$ term by a weight-$d$
+correction produces weight at least $2d-1\geq d+1$. Thus the
+weight-$d$ corrections add under composition. There are exactly
+$d$ monomials $X^{[j]}T^{[h]}$ with $j\geq1$ and $j+h=d$, and
+each is realized. This gives the precise additive filtration behind
+the source's unipotent description
+\citep[\texttt{prop-pd-even-filtration}]{OpsIVolume2026}.
+
+\subsection{Why the full continuous functor is not affine}
+
+The even functor $P$ is represented by the infinite-dimensional
+affine scheme
+\[
+ \Spec\ZZ[a_{10},a_{10}^{-1},a_{jh}\ (j\geq1,h\geq0,j+h\geq2)].
+\]
+For the odd functor, write
+$c_m=\sum_{j,h\geq0}c_{mjh}X^{[j]}T^{[h]}$.
+Continuity is equivalent to requiring, for each $(j,h)$, that only
+finitely many $m$ have $c_{mjh}\ne0$. Fix a family $\mathcal M$
+of finite sets $M_{jh}\subset\{0,1,\ldots\}$. The corresponding
+subfunctor is represented by
+\[
+ E_{\mathcal M}=\Spec
+ \bigl(\ZZ[z_{mjh}:m\in M_{jh}]/(2z_{mjh})\bigr),
+\]
+with every unlisted coefficient set to zero. Inclusion of the finite
+sets gives a closed inclusion of schemes. Coordinatewise union makes
+this a directed system, and every continuous odd operation occurs in
+one of its pieces. Hence $E$, and therefore $E\times P$, is a
+filtered union of affine subfunctors. The pieces are not asserted to
+be finite type or stable under every conjugation.
+
+\begin{proposition}\label{prop:opaut-nonaffine}
+On the category of all commutative rings, neither $E$ nor the full
+continuous automorphism functor is represented by an affine scheme.
+\end{proposition}
+
+\begin{proof}
+An affine functor $\Hom(B,-)$ preserves arbitrary products of rings.
+Take $k=\prod_{r\geq0}\FF_2$. In the $r$th factor choose the odd
+operation with $c_r=1$ and all other $c_m=0$. Each is continuous.
+A lift to $E(k)$ would have the constant coefficient of $c_m$
+equal to the nonzero idempotent supported in the $m$th factor, for
+every $m$. This violates finite dependence at the constant output
+coefficient. A lift to the full automorphism functor would have
+$A=X$, because all its even coefficients are fixed by projection
+to every factor, so it would give the same impossible lift in $E$.
+\end{proof}
+
+This is the complete product-ring obstruction from
+\citep[\texttt{prop-pd-affine-presentations}]{OpsIVolume2026}.
+Over rings without two-torsion, $E=0$ and the obstruction disappears.
+The source's unrestricted affine parameter scheme omits both the
+recurrence and finite dependence; moreover its even coefficients
+are not subject to a two-torsion equation.
+\sourceplace{136}{178--180}
+
+\subsection{An abstract map can miss every polynomial test}
+
+Continuity is not a formal consequence of multiplicativity and
+commutation with the differential. The following interval example
+proves this without making any assertion about its extension to all
+simplex dimensions.
+
+Over $\FF_2$ let
+$R=\prod_{n\geq0}\FF_2X^{[n]}$ and $x_m=X^{[2^m]}$.
+It is the weight completion of the squarefree algebra
+$\FF_2[x_0,x_1,\ldots]/(x_m^2)$, with $x_m$ of weight $2^m$.
+For each $m$, the formal derivative $\partial_m$ with respect to
+$x_m$ is a continuous derivation. Choose a nonprincipal ultrafilter
+$\mathcal U$ on the nonnegative integers, and define $D(f)$ by
+taking the $\mathcal U$-limit of each coefficient of $\partial_mf$.
+Such limits exist because the coefficient field is finite. Each
+coefficient of a product is a finite sum, so the coefficientwise
+limit of the Leibniz identities proves that $D$ is a derivation.
+
+Every polynomial is killed by $D$, since it involves only finitely
+many $x_m$. But the convergent series $q=\sum_{m\geq0}x_m$ satisfies
+$D(q)=1$. In the interval differential ring
+$R\oplus R\vartheta$, with $d(f)=\partial_Xf\,\vartheta$ and
+$d(\vartheta)=0$, define
+\begin{equation}\label{eq:opaut-discontinuous}
+ F(f+g\vartheta)=f+(g+D(f))\vartheta.
+\end{equation}
+The Leibniz identity and $\vartheta^2=0$ prove multiplicativity.
+Both $dF(f+g\vartheta)$ and $Fd(f+g\vartheta)$ equal
+$\partial_Xf\,\vartheta$. Also $F^2=\id$ in characteristic two.
+Thus $F$ is an abstract differential-algebra automorphism, fixes
+every polynomial form and preserves evaluation at $X=0$ after
+killing $\vartheta$. It is discontinuous: the polynomial partial
+sums of $q$ are fixed, whereas $F(q)=q+\vartheta$.
+
+The recovered source states a stronger theorem about abstract
+simplicial automorphisms, including an infinite-order example and
+automatic continuity for families natural in every coefficient
+algebra \citep[\texttt{thm-pd-abstract}]{OpsIVolume2026}.
+Its proof is not present in the recovered record. Those stronger
+assertions, and the older B-15 attribution, remain claims here.
+Equation~\eqref{eq:opaut-discontinuous} proves only the explicit
+one-variable warning that is needed to distinguish the categories.
+The completion discussion is on scans 174, 176 and 178; the broad
+historical B-15 locators 175 and 177 point to reused printed pages
+and do not contain that discussion.
+
+\subsection{Coefficient rescalings form a monoid}
+
+A map of marked triples can be given by a PD homomorphism
+$u:S\to S'$ and an element $\lambda\in S'$ with $u(t)=\lambda t'$.
+It defines $X_i\mapsto\lambda X_i$ and
+$dX_i\mapsto\lambda dX_i$. For a second such map $(u',\lambda')$,
+composition is
+\begin{equation}\label{eq:opaut-marked-composition}
+ (u',\lambda')\circ(u,\lambda)
+       =(u'u,u'(\lambda)\lambda').
+\end{equation}
+This is the source's unambiguous categorical formula. The scalar
+parameter must be transported by the outer coefficient map.
+
+For $S_k=k\{T\}$, let $g_\lambda$ be the operation
+\[
+ u_\lambda(T)=T\lambda(T),\qquad
+ g_\lambda(U_r)=\lambda(T)U_r,
+ \qquad g_\lambda(dU_r)=\lambda(T)dU_r.
+\]
+We define $\lambda\star\mu$ by
+$g_{\lambda\star\mu}=g_\lambda\circ g_\mu$. Then
+\begin{equation}\label{eq:opaut-scale-law}
+ (\lambda\star\mu)(T)
+       =\lambda(T)\mu\bigl(T\lambda(T)\bigr).
+\end{equation}
+Evaluation of $\mu$ means divided-power substitution. The identity
+is $1$. The map $\lambda\mapsto g_\lambda$ is injective, since the
+coefficient of $X$ in $g_\lambda(X)$ is $\lambda$. In contrast,
+$\lambda\mapsto u_\lambda$ need not be injective.
+For example over $\QQ$, with outer $\lambda=2$ and inner
+$\mu=1+T$, formula~\eqref{eq:opaut-scale-law} gives $2+4T$,
+whereas pointwise multiplication gives $2+2T$.
+\sourceplace{136}{204--208}
+
+\begin{proposition}\label{prop:opaut-scale-units}
+For polynomial parameters, the units of the scale monoid are exactly
+the ring units of $S_k$. They are also exactly the rescalings
+invertible in the full polynomial operation category. For completed
+parameters these equivalent conditions become $\lambda(0)\in k^{\times}$.
+\end{proposition}
+
+\begin{proof}
+A $\star$-inverse makes
+$1=\lambda\mu(T\lambda)$, so $\lambda$ must be a ring unit.
+Conversely, suppose a polynomial $\lambda$ is a ring unit. Its
+constant coefficient is a unit; remove that constant rescaling
+and write the remaining parameter as $1+z$, with $z$ a finite
+sum of positive homogeneous terms $z_i$.
+
+These $z_i$ generate a nilpotent ideal $I$ of $S_k$. To see this
+without a noetherian hypothesis, use the graded map
+$S_k\to S_k[s]$, $a_i\mapsto a_is^i$. It sends the unit $1+z$
+to a polynomial unit. Modulo any prime ideal a polynomial over a
+domain is invertible only if constant, so each $z_i$ lies in every
+prime ideal and is nilpotent. Finitely many nilpotent elements
+generate a nilpotent ideal: if $z_i^{N_i}=0$, every sufficiently
+long product contains one such power.
+
+On a monomial of total weight $w$, $g_{1+z}$ acts by multiplication
+by $(1+z)^w$. Hence $D=g_{1+z}-1$ carries $A_n$ into $IA_n$.
+It carries $I^rA_n$ into $I^{r+1}A_n$, because
+$g_{1+z}(z_i)-z_i=((1+z)^i-1)z_i\in I^2$ and the product
+expansion has the same property. Thus $D$ is nilpotent uniformly
+in simplex dimension, and its finite geometric series gives a
+polynomial inverse. Put
+$\mu=u_\lambda^{-1}(\lambda^{-1})$. It satisfies
+$\lambda\star\mu=1$, and the bijectivity just proved makes this
+a two-sided inverse in the scale monoid.
+
+If a rescaling is invertible among all polynomial operations, its
+even quotient and its first exterior piece are isomorphisms, since
+every operation and its inverse preserve the exterior filtration.
+On the latter piece the map is
+$f\,dX\mapsto\overline g_\lambda(f)\lambda\,dX$.
+Surjectivity makes $\lambda$ a unit of $S_k\{X\}$, and evaluation
+at $X=0$ makes it a unit of $S_k$.
+
+In the completion, a series is a ring unit exactly when its constant
+term is a unit, by the convergent geometric series. The formal
+automorphism criterion then applies to $A(T,X)=\lambda(T)X$,
+and the same formula for $\mu$ supplies the scale inverse.
+\end{proof}
+
+The complete nilpotence and inverse arguments occur in
+\citep[\texttt{lem-pd-graded-unit} and
+\texttt{prop-pd-rescaling-units}]{OpsIVolume2026}.
+Over $\QQ$ the parameter $1+T$ is a completed unit but not a
+polynomial unit. This is another concrete reason to specify the
+ambient category before using the word automorphism.
+
+\subsection{The scalar-fixing intersection and the integral obstruction}
+
+Let $H$ denote the monoid of operations fixing $S_k$.
+A rescaling belongs to $H$ if and only if $\lambda T=T$.
+Indeed its scalar map is PD, so fixing $T$ fixes every $T^{[i]}$;
+continuity fixes their limits in the completed version. Coefficient
+comparison gives
+\begin{equation}\label{eq:opaut-stabilizer}
+ \lambda_0=1,\qquad (i+1)\lambda_i=0\quad(i\geq1),
+ \qquad
+ G\cap H=1+\operatorname{Ann}_{S_k}(T).
+\end{equation}
+\hispassage{automorphisms-scalar-stabilizer}
+
+The annihilator has a particularly simple multiplication:
+\begin{equation}\label{eq:opaut-annihilator}
+ \operatorname{Ann}_{S_k}(T)
+      =\bigoplus_{i\geq1}{}_{i+1}k\,T^{[i]},
+ \qquad \operatorname{Ann}_{S_k}(T)^2=0,
+\end{equation}
+where ${}_nk=\{a\in k:na=0\}$. For the square-zero assertion take
+$(i+1)r=(j+1)s=0$ and put $d=\gcd(i+1,j+1)$. B\'ezout's identity
+gives $d\,rs=0$. Also
+\[
+ (i+1)\binom{i+j+1}{i+1}=(i+j+1)\binom{i+j}{i},
+\]
+and $d$ is coprime to $i+j+1$, since it divides $i+j+2$.
+Thus $d$ divides $\binom{i+j}{i}$, and
+$(rT^{[i]})(sT^{[j]})=0$. The same argument works in the
+completion: every output coefficient is a finite sum, and the
+direct sum in \eqref{eq:opaut-annihilator} becomes a product.
+On this subgroup the scalar substitution is identity, so
+$(1+z)\star(1+w)=1+z+w$. This is the exact additive subgroup
+proved in \citep[\texttt{prop-pd-annihilator}]{OpsIVolume2026}.
+
+It is trivial precisely when the additive group of $k$ is torsion-free.
+If $na=0$, $a\ne0$, $n\geq2$, then
+$1+aT^{[n-1]}$ is a nontrivial member. For instance over $\FF_2$,
+$\lambda=1+T$ fixes $T$ because $T^2=2T^{[2]}=0$, but
+$g_\lambda(X)=X+TX\ne X$. Polynomially this intersection is a
+torsion group. The completed product need not be torsion: for
+$k=\prod_{p\ {
+m prime}}\FF_p$, put at degree $p-1$ the
+idempotent supported in the $p$th factor. No single nonzero integer
+kills the resulting completed annihilator element.
+
+A different restriction concerns the image on coefficients. Writing
+$f(T)=\sum_{n\geq1}f_nT^{[n]}$, the equation $f(T)=T\lambda(T)$
+has a solution exactly when
+\begin{equation}\label{eq:opaut-scale-image}
+ f_n\in nk\qquad(n\geq1).
+\end{equation}
+For polynomial $f$ one may choose finitely many coefficients of
+$\lambda$; in the completed case one chooses them coefficientwise.
+The integral PD endomorphism
+\[
+ u:\ZZ\{T\}\to\ZZ\{T\},\qquad u(T)=T^{[2]},
+ \qquad u(T^{[r]})=\gamma_r(T^{[2]})
+\]
+therefore does not come from a rescaling. A putative coefficient
+of $T^{[1]}$ in $\lambda$ would satisfy $2\lambda_1=1$.
+Nevertheless $A(T,X)=X^{[2]}$, $B_i=0$ defines a genuine
+polynomial operation over this scalar map. This example measures
+the actual gap between arbitrary PD coefficient substitutions
+and coordinate rescalings.
+
+Over a $\QQ$-algebra every $n$ is invertible, so the scalar-parameter
+map is a bijection of endomorphism monoids. It is not a group
+identification, and characteristic zero alone is insufficient:
+$\ZZ$ has characteristic zero but fails the example above.
+Even over $\QQ$, the full operation monoid does not factor into
+the scale monoid and the coefficient-fixing monoid in either order.
+Consider
+\[
+ u(T)=T^2,\qquad A(T,X)=X^2,\qquad B_i=0.
+\]
+Its scalar map forces the scale parameter $\lambda=T$. If
+$\Phi=h\circ g_T$ with $h$ fixing coefficients, the even part of
+$\Phi(X)$ is divisible by $T$. If $\Phi=g_T\circ h$, write the
+even part of $h(X)$ as a polynomial divisible by $X$; substitution
+$T\mapsto T^2$, $X\mapsto TX$ again makes it divisible by $T$.
+But $X^2$ is not divisible by $T$ in $\QQ[T,X]$. Both
+factorizations fail. Odd terms cannot change this even-quotient
+contradiction.
+
+There is a correct group statement over every $k$. Restriction to
+the coefficient ring gives a split exact sequence
+\begin{equation}\label{eq:opaut-scalar-split}
+ 1\longrightarrow H^{\rm aut}\longrightarrow
+ \operatorname{Aut}(A_{k,*})\longrightarrow
+ \operatorname{Aut}_{k,\rm PD}(S_k)\longrightarrow1.
+\end{equation}
+The section of a scalar PD automorphism $f$ is
+$T\mapsto f(T)$, $U_r\mapsto f(U_r)$ and
+$dU_r\mapsto f'(U_r)dU_r$, with PD substitution on all powers.
+The polynomial classification proves this is an operation. Its
+inverse is the same construction from the scalar inverse, and
+substitution proves compatibility with composition. Restriction
+of any operation to $S_k$ is PD by the marked-power argument,
+so the kernel and image in \eqref{eq:opaut-scalar-split} are exactly
+as stated. The proof is identical for continuous completed
+automorphism groups. The section is coordinatewise substitution;
+it need not be a rescaling
+\citep[\texttt{thm-pd-rescalings}, complete split-sequence
+proof]{OpsIVolume2026}.
+
+\subsection{What the operations do to completed cohomology}
+
+The determinant does not by itself describe the action on the whole
+completed cohomology. One must retain the coefficient substitution.
+We give the comparison and its proof because a degree-scaling slogan
+would conceal both the weight dependence and the vanished off-diagonal
+operations.
+
+Let $(A_k^r)_w$ be exterior degree $r$ and total weight $w$, and
+write $A_w^r$ for this simplicial $k$-module. For a simplicial set $Y$
+put
+\[
+ C_w^r(Y;k)=\Hom_{\rm sSet}(Y,A_w^r),\qquad
+ \widehat C^r(Y;k)=\prod_{w\geq r}C_w^r(Y;k).
+\]
+These Hom sets are $k$-modules by pointwise addition. Let $Z_w^r$
+be the kernel of $d:A_w^r\to A_w^{r+1}$.
+
+\begin{lemma}\label{lem:opaut-cycle-comparison}
+For $0\leq i\leq w$, the simplicial module $Z_w^i$ is linearly
+homotopy equivalent to $K(k,i)$, and
+\begin{equation}\label{eq:opaut-weight-cohomology}
+ H^i(C_w(Y;k))=H^i(Y;k)T^{[w]}.
+\end{equation}
+For $i>w$ the left side is zero. The comparison is normalized so that
+a map of augmented weight resolutions acting by $c\in k$ on the
+scalar cycle acts by $c$ on cohomology. In particular
+\begin{equation}\label{eq:opaut-cohomology-module}
+ T^{[h]}[x]_w=\binom{w+h}{w}[x]_{w+h}.
+\end{equation}
+Also $\widehat Z^i=\prod_{w\geq i}Z_w^i$ is linearly homotopy
+equivalent to $K(\prod_{w\geq i}k,i)$.
+\end{lemma}
+
+\begin{proof}
+The one-coordinate operator
+$h(U^{[a]}dU)=U^{[a+1]}$, $h(U^{[a]})=0$ satisfies
+$dh+hd=1-\epsilon$, where $\epsilon$ evaluates $U=0$ and kills
+$dU$. Tensor these contractions in the independent cumulative
+coordinates, applying $\epsilon$ to preceding factors. The
+telescoping identity contracts each weight resolution
+\[
+ 0\to kT^{[w]}\to A_w^0\xrightarrow d A_w^1
+                 \xrightarrow d\cdots\xrightarrow d A_w^w\to0
+\]
+in each simplex dimension. In particular it is split exact there.
+Its cycle modules are direct summands of finite free modules.
+
+For $r<w$, $A_w^r$ is also contractible in the simplicial direction.
+Here is the needed contraction. Let $V_n$ have basis
+$X_0,\ldots,X_n$, and put $Q=V/kT$ as a simplicial module. Then
+$A_w^r=\Gamma^{w-r}(V)\otimes\Lambda^r(Q)$.
+For an interval simplex $\sigma:[n]\to[1]$, project $V_n$ by
+keeping $X_j$ when $\sigma(j)=0$ and killing it otherwise.
+These projections commute with all simplicial pullbacks and give
+a homotopy from identity to zero. Applying $\Gamma^{w-r}$ to
+each projection still gives such a homotopy because $w-r>0$.
+Tensor with identity on $\Lambda^r(Q)$. This contraction need
+not fix the scalar section $T$; it is used only on this simplicial
+module.
+
+Normalize the short exact sequences
+$0\to Z_w^r\to A_w^r\to Z_w^{r+1}\to0$ for $r<w$.
+Exactness of normalization and the preceding contraction show
+successively that $NZ_w^i$ has homology $k$ in degree $i$ and
+zero elsewhere. Its terms are projective: normalization is a
+direct summand, and the cycle modules were already projective
+in each simplex. A nonnegative complex of projectives with this
+projective homology splits into $k[i]$ and identity disks.
+Indeed start in degree zero, split each surjection onto the already
+constructed projective boundary, and in degree $i$ split the
+quotient onto $k$. Induction supplies all subsequent boundaries
+and disks. An identity disk in chain degrees $n,n-1$ is the
+normalization of $B\otimes_k(k[\Delta[n]]/k[\Lambda^0[n]])$.
+Contract the simplex to vertex zero by replacing an initial segment
+of its vertices by zero. The contraction preserves the zeroth horn:
+a simplex missing some vertex numbered at least one still misses
+it after this replacement. It therefore gives a simplicial linear
+contraction of the disk, including for $n=1$. The normalization
+equivalence and these disk contractions give the required
+simplicial linear homotopy equivalence with $K(k,i)$
+\citep[Theorem~3.6, Corollaries~3.7--3.8 and
+Theorem~3.22, pp.~218--224]{OpsIDoldPuppe1961}.
+
+It remains to identify actual forms boundaries, rather than only
+homotopy classes. Put $P=N(k[Y])$, a complex free on the
+nondegenerate simplices. An $i$-cocycle gives a chain map
+$P\to NZ_w^i$. For $i>0$, the complex $N A_w^{i-1}$ is
+contractible and surjects termwise onto $NZ_w^i$; hence any
+forms boundary is nullhomotopic. Conversely, lift a nullhomotopy
+termwise through this surjection using the freeness of $P$.
+If $\widetilde h$ is the lift, then
+$\partial\widetilde h+\widetilde h\partial$ is a chain map
+lifting the original cocycle. Under normalization it is an actual
+forms primitive. For $i=0$ the cycles are the constant module
+$kT^{[w]}$, so the statement is immediate. Thus cohomology is
+the group of chain-homotopy classes of maps $P\to k[i]$, namely
+$H^i(Y;k)$.
+
+The successive connecting maps from the exact sequences identify
+the homology coefficient with $kT^{[w]}$. Their naturality proves
+the assertion about a scalar coefficient $c$ and then
+\eqref{eq:opaut-cohomology-module}. Finally choose the cycle
+homotopy equivalences weight by weight and take their products.
+In every simplex dimension, $K(M,i)$ uses only finitely many
+copies of $M$, so it commutes with these products. This proves
+the last assertion without claiming that the product of copies
+of $k$ is projective. The same lifting of a nullhomotopy works
+for completed cycles, using the product of the preceding
+contractible resolutions.
+\end{proof}
+
+These are the complete arguments recorded in
+\citep[\texttt{lem-pd-weight-resolution} through
+\texttt{lem-pd-fixed-weight-comparison}]{OpsIVolume2026}.
+
+\begin{theorem}\label{thm:opaut-cohomology}
+For any commutative ring $k$ and simplicial set $Y$,
+\[
+ H^i(\widehat C(Y;k))
+       \cong\prod_{w\geq i}H^i(Y;k)T^{[w]}.
+\]
+Let a continuous automorphism have scalar substitution $u$ and write
+$u(T^{[w]})=\sum_{v\geq w}u_{vw}T^{[v]}$. Its action preserving
+cohomological degree is
+\begin{equation}\label{eq:opaut-cohomology-action}
+ (x_w)_{w\geq i}\longmapsto
+ \left(\sum_{i\leq w\leq v}u_{vw}x_w\right)_{v\geq i}.
+\end{equation}
+All components increasing cohomological degree are zero, and there
+are no degree-lowering components. The action is $u$-semilinear
+for \eqref{eq:opaut-cohomology-module}. On weight $w$ of the
+associated graded it is $\Delta^w$; on the lowest-weight quotient
+in cohomological degree $i$ it is $\Delta^i$.
+\end{theorem}
+
+\begin{proof}
+Products of modules are exact, and the cochain complex is the product
+of its weight complexes, so the lemma gives the displayed comparison.
+The exterior-degree-preserving component of the operation is its
+even substitution. Projecting its map from input weight $w$ to
+output weight $v$ gives a map of augmented resolutions with scalar
+coefficient $u_{vw}$. The lemma therefore gives
+\eqref{eq:opaut-cohomology-action}; each output sum is finite.
+The scalar product formula proves semilinearity.
+
+For an off-diagonal component $\Phi_{j,i}$, commutation with $d$
+gives $d\Phi_{j,i}=\Phi_{j+1,i+1}d$. It thus maps cycles to
+cycles and induces a simplicial linear map
+$\widehat Z^i\to\widehat Z^j$. If $i\ne j$, compose with the
+homotopy equivalences of the lemma. Its normalization is a chain
+map between modules concentrated in distinct degrees and is zero.
+Thus the cycle map is nullhomotopic. The completed boundary
+criterion in the lemma makes its value on every cocycle from $Y$
+an actual forms boundary. Every component strictly increasing
+degree therefore vanishes on cohomology. Preservation of the
+decreasing exterior filtration excludes degree-lowering components.
+Finally the leading term of $u(T)$ is $\Delta T$, so
+$u_{ww}=\Delta^w$, proving both associated-graded statements.
+\end{proof}
+
+The recovered source states a further version for abstract simplicial
+automorphisms, including discontinuous ones, and explicitly includes
+the abstract kernel $W(k)$
+\citep[\texttt{thm-pd-cohomology}, source line 281]{OpsIVolume2026}.
+We retain that broader statement as a claim: its recovered proof
+field is empty, and the abstract structure required by that
+extension has not been established here. The theorem just proved
+concerns continuous automorphisms and makes no assertion about
+$W(k)$.
+
+Every scalar-fixing continuous automorphism consequently acts as
+identity in each cohomological degree and has no off-diagonal
+cohomology action. On the other hand the even parameter
+$A=X+X^{[2]}$ over $\QQ$ has $\Delta=1$ but acts nontrivially
+on $H^0(\widehat C(\Delta[0];\QQ))=\widehat S_{\QQ}$ by
+$T\mapsto T+T^{[2]}$. Thus the determinant alone does not give
+the whole action asserted on scan 180. Even the lowest-weight
+actions $\Delta^i$ do not generally form a stable degree-zero
+cohomology operation: over $\FF_p$, $\Delta\ne1$ acts by $1$
+on $\widetilde H^0(S^0)$ and by $\Delta$ on its suspension in
+$\widetilde H^1(S^1)$.
+\sourceplace{136}{180--182}
+
+\subsection{Ordinary cohomology and the question of Steenrod operations}
+
+The ordinary-cohomology statement needs its own model. Over $\FF_2$
+put $N_\ell=2^\ell-1$ and define the reconstructed cochains
+\[
+ R^i(Y)=\colim_\ell
+ \left(C_{N_\ell}^i(Y;\FF_2)
+       \xrightarrow{\,T^{[2^\ell]}\,}
+       C_{N_{\ell+1}}^i(Y;\FF_2)\right).
+\]
+Once $N_\ell\geq i$, the cohomology comparison above identifies
+the transition with multiplication by
+$\binom{N_{\ell+1}}{N_\ell}=1$ in $\FF_2$. Filtered colimits
+are exact, so $H^i(R(Y))=H^i(Y;\FF_2)$ naturally, with the
+constant unit identified with $1$.
+
+\begin{proposition}\label{prop:opaut-ordinary-rigidity}
+Suppose $F_Y:\bigoplus_iR^i(Y)\to\bigoplus_iR^i(Y)$ is
+$\FF_2$-linear, natural in every simplicial set, commutes with $d$
+and satisfies $F_Y(1)=1$. Its diagonal component induces identity
+on ordinary cohomology; every off-diagonal component induces zero.
+Neither multiplicativity nor invertibility is required.
+\end{proposition}
+
+\begin{proof}
+The equation $dF=Fd$ makes each component send cycles to cycles
+and boundaries to boundaries, with a boundary sent to zero when
+the target degree is zero. We first make the finite-stage argument
+explicit. A natural linear
+transformation $\Hom_{\rm sSet}(-,V)\to R^j(-)$ is determined
+by its value on $\id_V$. That value is represented at some stage
+by a simplicial-set map $f:V\to A_{N_\ell}^j$. Test additivity
+on the two projections $V\times V\to V$. Equality of their
+images in the filtered colimit is witnessed at one later stage,
+where $f$ becomes an actual additive, hence $\FF_2$-linear, map
+simultaneously in all simplex dimensions. If the transformation
+is closed, evaluation of $df$ on $V$ makes it zero at a further
+stage. Finitely many differential identities can be imposed at
+one common stage by taking a common upper bound. No compactness
+of $V$ or injectivity of the transition maps is being assumed.
+
+Fix an input stage $w=N_\ell$ and degrees $i,j$. Apply this
+argument to the restriction of $F_{j,i}$ to weight-$w$ cycles.
+It is represented at a later stage by a simplicial linear map
+$Z_w^i\to Z_v^j$. For $i\ne j$ the cycle comparison makes
+this map nullhomotopic; its value on every cocycle is therefore
+a forms boundary. Every reconstructed cohomology class has a
+finite-stage representative, so all off-diagonal actions vanish.
+
+For the diagonal fix $i$ and represent the restrictions of
+$F_{r,r}$ for $0\leq r\leq i+1$ at one common target stage,
+with their differential identities imposed there. They form a
+map of augmented resolutions through degree $i$. Naturality
+of the connecting comparisons makes its coefficient on
+degree-$i$ cohomology equal to its coefficient on scalar cycles
+in degree zero. Evaluate on $Y=\Delta[0]$: every scalar
+$T^{[N_\ell]}$ represents the reconstructed unit, and $F(1)=1$.
+That coefficient is one. Hence the induced diagonal action is
+identity in every degree.
+\end{proof}
+
+This is the precise reconstructed statement proved by the recovered
+finite-stage Yoneda and reconstruction arguments
+\citep[\texttt{lem-pd-finite-stage-yoneda},
+\texttt{prop-pd-reconstructed-cohomology} and
+\texttt{thm-pd-reconstruction}]{OpsIVolume2026}.
+An arbitrary completed substitution is not thereby supplied with a
+descent to this reconstructed functor. Such descent is an additional
+condition, and the proposition describes the action when a natural
+linear map of this functor actually exists.
+
+The source's characteristic-two hope on scan 182 is therefore not a
+construction of Steenrod squares by the strict operations classified
+here. Its subsequent localization proposal is also explicitly rejected
+in the margin. Higher cochain operations and coherent algebra models
+require further structure, which is the next stage of the discussion.
+For comparison, Richter studies divided powers through a different
+symmetric monoidal structure on chain complexes
+\citep[abstract]{OpsIRichter2008}, and Richter and Sagave use
+commutative diagrams indexed by finite sets and injections
+\citep[abstract and introduction]{OpsIRichterSagave2020}.
+These are scope comparisons, not imported proofs of a classification
+of the present underlying maps. Skryabin's admissible automorphisms
+of completed divided-power algebras over positive-characteristic
+fields preserve divided powers and are continuous by definition;
+their Hamiltonian-form classification addresses another category
+\citep[introduction and \S1, pp.~121--123]{OpsISkryabin1991}.
+
+The older B-04, B-06 and B-13 source attributions
+\citep[indexed B-series, original proof files unavailable]{OpsISA082026}
+remain attached
+to their unrecovered original proofs. The continuous affine-functor
+statement, coefficient action and group correction used in this
+section have instead been proved above with their exact hypotheses
+and the explicitly recovered later arguments. No claim that the
+older files were read, or that the abstract B-15 theorem was proved,
+is needed for any conclusion in the section.
+
+\bibliographystyle{apacite}
+\bibliography{work/book/a_09_operations_automorphisms}
+\end{document}

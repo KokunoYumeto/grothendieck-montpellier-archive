@@ -1,0 +1,1576 @@
+\hispassagesetup{fd-two-scalar-actions}{%
+  \expandafter\let\expandafter\margin\csname ARCH@blocknote\endcsname}
+\providecommand{\fdhome}[2]{%
+  \ifcsname r@#1\endcsname\hyperref[#1]{#2}\else#2\fi}
+\section{Finite groups, Witt covectors and Dieudonn\'e modules}
+\label{sec:finite-dieudonne}
+
+A finite group scheme in characteristic $p$ can carry information that
+neither its geometric points nor its tangent space determines. The groups
+$\alpha_p$, $\mu_p$ and the constant group $\ZZ/p\ZZ$ all have rank $p$.
+The first two have only one geometric point, whereas the third is
+\'etale. The first two also have one-dimensional tangent spaces, but
+their restricted Lie operations differ. Dieudonn\'e theory keeps the
+additional information in two semilinear operators, $F$ and $V$, whose
+product is $p$. Their coefficient ring is the Witt ring, so that
+successive $p$-power extensions remain visible.
+
+This section constructs that coefficient ring and the covectors used
+to test a group scheme. It then explains the finite classification,
+its quasi-inverse and Cartier duality. The last part examines the
+passage to formal groups and ind/pro categories. There the topology
+and the direction of a Hom functor become part of the mathematical
+data. The finite classification does not by itself classify every
+ambient category suggested by the manuscript's diagrams.
+\sourceplace{129}{002--055, 080--082}
+\sourceplace{43}{171--193, 195--202}
+\sourceplace{9}{002--008}
+
+Except when a base scheme is explicitly specified, $k$ is a perfect
+field of characteristic $p>0$, $W=W(k)$, $K=W[1/p]$, and $\sigma$
+is the Witt lift of $a\mapsto a^p$ on $k$. We use zero-based Witt
+coordinates: $W_n$ has coordinates $x_0,\ldots,x_{n-1}$. The
+manuscript's first coordinate is $x_1$; thus its length $n$ still
+means our $W_n$, not $W_{n+1}$.
+
+\subsection{Integral coordinates before reduction modulo $p$}
+\label{subsec:fd-witt}
+
+For $j\geq0$ put
+\[
+ w_j(X_0,\ldots,X_j)=\sum_{i=0}^j p^iX_i^{p^{j-i}}.
+\]
+The Witt addition and multiplication are integral polynomial laws
+for which all $w_j$ are ring homomorphisms. One first constructs and
+checks the polynomials over a torsion-free universal ring, then
+specializes them to the coefficient algebra of interest. The ghost
+coordinates provide that universal verification; after specialization
+to characteristic $p$ they usually cease to be injective.
+\citep[Chapter~III, \S2, pp.~53--56]{Demazure1972Dieudonne}
+
+The integrality mechanism is the compatibility of successive
+ghost coordinates. On the universal integer polynomial ring,
+let $\Phi$ fix integers and send each variable to its $p$-th
+power. Then
+$w_{j+1}(X)\equiv\Phi(w_j(X))\pmod{p^{j+1}}$.
+Sums and products of ghost sequences preserve this
+congruence. In the triangular recursion for the next Witt
+coordinate, binomial divisibility therefore makes the
+numerator divisible by the required power of $p$.
+All division is in the universal integer polynomial ring;
+the resulting laws can subsequently be evaluated in any ring.
+
+For two coordinates the calculation is completely explicit. Writing
+$s=x+y$ and $z=xy$, the equations for $w_0$ give
+$s_0=x_0+y_0$ and $z_0=x_0y_0$. The equations for $w_1$ then give
+\begin{align}
+ s_1&=x_1+y_1-
+       \sum_{i=1}^{p-1}\frac1p\binom pi x_0^i y_0^{p-i},
+       \label{eq:fd-witt-carry}\\
+ z_1&=x_0^p y_1+y_0^p x_1+p x_1y_1.
+       \label{eq:fd-witt-product}
+\end{align}
+The coefficients $\binom pi/p$ are integers. For $p=2$, the additive
+carry is $-x_0y_0$; in $W_2(\FF_2)$ this gives
+$(1,0)+(1,0)=(0,1)$. Thus Witt addition is not coordinatewise
+addition even when its coordinates lie in a field.
+
+Truncation removes the final coordinate. The length-increasing
+Verschiebung is the additive map
+\[
+ T:W_n\longrightarrow W_{n+1},\qquad
+ (x_0,\ldots,x_{n-1})\longmapsto(0,x_0,\ldots,x_{n-1}).
+\]
+We temporarily call this map $T$, as the manuscript does, to
+distinguish it from the operator on a fixed length. Its ghost
+coordinates satisfy $w_0(Tx)=0$ and $w_j(Tx)=p w_{j-1}(x)$.
+After reduction to a $k$-algebra, coordinatewise $p$-th power gives
+the Witt Frobenius
+\[
+ F(x_0,\ldots,x_{n-1})=(x_0^p,\ldots,x_{n-1}^p).
+\]
+On $W_n$ let $V$ mean $T$ followed by truncation back to length $n$.
+Then
+\begin{equation}
+ FV=VF=[p].
+ \label{eq:fd-fv-witt}
+\end{equation}
+Over a general integral coefficient ring, coordinatewise $p$-th
+power is not the integral Witt Frobenius. The displayed coordinate
+formula is being used only after reduction to characteristic $p$.
+
+Here is the integral argument behind \eqref{eq:fd-fv-witt}. Let
+$h=[p]x-V(x_0^p,x_1^p,\ldots)$, with subtraction in the universal
+Witt ring. Its ghost coordinates satisfy
+$w_j(h)=p^{j+1}x_j$. In particular,
+\[
+ h_0=px_0,\qquad
+ h_1=px_1-p^{p-1}x_0^p.
+\]
+Suppose the preceding $h_i$ are divisible by $p$ as integral
+polynomials. In
+\[
+ p^jh_j=p^{j+1}x_j-
+             \sum_{i<j}p^i h_i^{p^{j-i}}
+\]
+each term of the sum is divisible by $p^{j+1}$, since
+$i+p^{j-i}\geq j+1$. Dividing in the universal torsion-free
+polynomial ring proves that $h_j$ is divisible by $p$. Induction
+therefore gives $h=0$ after specialization. The two coordinate
+operators commute, which gives both orders in
+\eqref{eq:fd-fv-witt}. The division takes place before reduction;
+it is not cancellation of $p$ in the characteristic-$p$ algebra.
+\sourceplace{129}{003--006, 017--020, 080--081}
+
+For a perfect field, $W$ is the complete unramified discrete
+valuation ring with uniformizer $p$ and residue field $k$, and
+$W_n(k)=W/p^nW$. Perfectness makes $\sigma$ invertible. The
+discrete-valuation assertion uses the field hypothesis; the Witt
+ring of an arbitrary perfect ring is a different generality.
+
+\subsection{Covectors and the scalar twist}
+\label{subsec:fd-covectors}
+
+Define the unipotent covector functor by
+\[
+ CW^{u}(R)=\colim_n\bigl(W_n(R),T\bigr)
+\]
+for a $k$-algebra $R$. A representative of length $n$ is placed in
+positions $1-n,\ldots,0$; adding a zero on the left does not change
+the covector. Addition is Witt addition in a common stage. In
+particular these are finite-support covectors, not a product with
+componentwise addition. The operators $F$ and the within-length
+$V$ pass to this colimit, and every individual covector is killed
+by a sufficiently high power of $V$.
+
+The $W$-module structure is more subtle than it first appears.
+At length $n$, a scalar $a\in W$ acts by Witt multiplication by
+\begin{equation}
+ \sigma^{1-n}(a).
+ \label{eq:fd-covector-scalar}
+\end{equation}
+The identity $bT(x)=T(F(b)x)$ gives
+\[
+ \sigma^{-n}(a)T(x)
+ =T\bigl(\sigma^{1-n}(a)x\bigr),
+\]
+so these actions are compatible with the transition maps. It
+also gives $F(am)=\sigma(a)F(m)$ and
+$V(am)=\sigma^{-1}(a)V(m)$. This is an action of the constant
+operator ring $W(k)$; it is not an unspecified action of the
+whole Witt ring scheme on the covector functor.
+\citep[Chapter~III, \S5, pp.~62--65]{Demazure1972Dieudonne}
+\citep[Chapter~II, \S\S1--2, pp.~71--85]{Fontaine1977Dieudonne}
+
+On $k$-points the isomorphism with $K/W$ is concrete:
+\begin{equation}
+ [x\in W_n(k)]\longmapsto
+       p^{-n}\sigma^{n-1}(\widetilde x)\pmod W,
+ \label{eq:fd-covectors-kw}
+\end{equation}
+where $\widetilde x\in W$ lifts $x$. Changing the lift changes
+the expression by an element of $W$. Moreover $T(x)=p\sigma^{-1}(x)$
+in $W_{n+1}(k)$, so the expression is unchanged on passing to the
+next stage. Formula~\eqref{eq:fd-covector-scalar} becomes ordinary
+multiplication by $a$ under \eqref{eq:fd-covectors-kw}. Here $F$
+acts as $\sigma$ and $V$ as $p\sigma^{-1}$.
+
+This calculation explains the inverse Frobenius powers in the
+manuscript. They account for the moving left endpoint of a Witt
+covector. They cannot be replaced by an untwisted scalar action
+without also changing the transition maps and the duality
+convention. The separate system whose transition is $TF$
+identifies with the usual system $W/p^n\xrightarrow{p}W/p^{n+1}$;
+over a perfect coefficient ring, the powers $F^{n-1}$ compare
+the two systems.
+\sourceplace{129}{007--011, 021--025}
+\sourceplace{43}{199--200}
+\hispassage{fd-covector-scalar}
+
+\subsection{Finite Hopf algebras and the three perfect-field factors}
+\label{subsec:fd-finite-hopf}
+
+We use the finite Cartier duality constructed in
+\fdhome{sec:frobenius-cartier}{the Frobenius--Cartier section}.
+For $G=\Spec_S A$, write $A^*$ for the finite locally free
+dual of its Hopf algebra, with multiplication and
+comultiplication transposed. This fixes the notation
+$G^D=\Spec_S A^*$ and its character interpretation for
+the comparison with modules below.
+\citep[Chapter~I, \S5, pp.~35--39]{Fontaine1977Dieudonne}
+
+The earlier character-group and factorial-basis calculations
+provide the pairs $(\ZZ/n\ZZ,\mu_n)$ and
+$(\alpha_p,\alpha_p)$. We will compute their Dieudonn\'e
+modules in that fixed convention. In particular, no
+identification of $\mu_n$ with a constant cyclic group,
+or choice of roots of unity, is implicit.
+
+The relative endpoints of $F_G:G\to G^{(p)}$ and
+$V_G:G^{(p)}\to G$, their two composite identities, and
+their exchange under duality are those established in
+\fdhome{sec:frobenius-cartier}{the Frobenius--Cartier section};
+in particular we reuse
+\fdhome{thm:height-one-correspondence}{the height-one theorem}
+with its finite-presentation and flatness hypotheses.
+\citep[Expos\'e VII\(_A\), \S\S4.2--4.3 and Theorem~7.4,
+pp.~469--473, 492--494]{Gabriel2024SGA3}
+
+An exact sequence of finite locally free groups means an exact
+sequence of fppf sheaves whose three terms have that property.
+Finite locally free quotients exist, and ranks multiply in such
+a sequence. Over a field the resulting category of finite
+commutative group schemes is abelian. The corresponding
+arbitrary-base statement requires the flatness conditions on
+the subobject and quotient; one must not infer them from a
+kernel in the category of all group schemes.
+\citep[Chapter~I, \S6, pp.~39--45]{Fontaine1977Dieudonne}
+
+The rank formula also has a geometric explanation.
+For a quotient $G\to Q=G/H$, this map is an $H$-torsor.
+After an fppf cover of $Q$ it becomes the projection
+$H\times Q\to Q$, so its rank is $\rank H$;
+composition of finite locally free maps multiplies ranks.
+For the prime decomposition, suppose $[N]G=0$ and write
+$N=\prod_\ell\ell^{a_\ell}$. Choose integers $c_\ell$
+congruent to $1$ modulo $\ell^{a_\ell}$ and to $0$
+modulo all the other prime powers. The endomorphisms
+$[c_\ell]$ are orthogonal idempotents whose sum is the
+identity, and their images are the kernels of
+$[\ell^{a_\ell}]$. Thus
+\[
+ G\simeq\prod_{\ell\mid N}G[\ell^{a_\ell}].
+\]
+An annihilating integer exists locally for a finite
+locally free commutative group; over a quasi-compact
+base finitely many such local bounds have a common
+multiple. This is the uniformity needed to write one
+global finite product. The Dieudonn\'e category considered
+below is its $p$-primary factor.
+\sourceplace{129}{034--037}
+
+For the three canonical factors constructed in
+\fdhome{subsec:frobenius-group-table}{the group-scheme operator table},
+use the notation
+\begin{equation}
+ G=G_{\et}\times G_{\mathrm{mult}}
+                 \times G_{\mathrm{bi}}.
+ \label{eq:fd-three-factors}
+\end{equation}
+The subscripts mean \'etale, multiplicative and
+bi-infinitesimal. The perfect-field hypothesis from that
+construction remains in force. We will identify their
+module-theoretic projectors by a finite-length Fitting
+argument.
+\citep[Chapter~I, \S7, pp.~45--52]{Fontaine1977Dieudonne}
+
+The nilpotence criteria can be read directly in the Hopf
+algebra. Let $I$ be its augmentation ideal and suppose it
+has $r<p^c$ generators. If $I_{[p^n]}$ is generated by the
+$p^n$-th powers of these generators, then
+\[
+ I^{p^{n+c}}\subset I_{[p^n]}\subset I^{p^n}.
+\]
+Indeed, in a monomial of total degree $p^{n+c}$, some exponent
+is at least $p^n$. Thus Frobenius-power ideals and ordinary
+powers define cofinal filtrations. This supplies an explicit
+bound in the earlier augmentation-ideal proof of the
+group-scheme nilpotence criteria.
+For a finite group these bounds are uniform; in an ind-object
+they may hold only element by element or at individual stages.
+\sourceplace{129}{030--041, 082}
+
+\subsection{The ring and the finite classification}
+\label{subsec:fd-classification}
+
+The Dieudonn\'e ring in our left-module convention is
+\begin{equation}
+ D=W\langle F,V\rangle/
+ (Fa-\sigma(a)F,\;aV-V\sigma(a),\;FV-p,\;VF-p).
+ \label{eq:fd-ring}
+\end{equation}
+Thus $F$ is $\sigma$-linear and $V$ is $\sigma^{-1}$-linear.
+If $M^{(\sigma)}=W\otimes_{\sigma,W}M$, the same data can
+be displayed by $W$-linear maps
+\[
+ F:M^{(\sigma)}\longrightarrow M,
+ \qquad V:M\longrightarrow M^{(\sigma)}.
+\]
+Their composites are $p\id_M$ and $p\id_{M^{(\sigma)}}$,
+respectively. Suppressing the twist hides which identity
+acts on which module.
+
+\begin{theorem}[Classical finite Dieudonn\'e classification]
+\label{thm:fd-finite-classification}
+Over a perfect field $k$ of characteristic $p$, finite
+commutative group schemes of $p$-power rank are
+contravariantly equivalent to left $D$-modules of finite
+$W$-length. The equivalence is exact, commutes with extension
+of the perfect ground field, and satisfies
+\[
+ \rank G=p^{\operatorname{length}_W M(G)}.
+\]
+Relative Frobenius and Verschiebung correspond to the
+operators with their displayed scalar twists. Cartier
+duality corresponds to the duality described below.
+\end{theorem}
+\resultstatus{Classical classification. The construction and reductions
+below explain its content; the connected lifting and descent inputs are
+the classical ones in Fontaine, Chapter~III, Theorem~1 and its proof.}
+\citep[Chapter~III, Theorem~1 and \S\S1--5,
+pp.~125--161]{Fontaine1977Dieudonne}
+\citep[Chapter~III, \S\S5--6, pp.~62--69]{Demazure1972Dieudonne}
+
+For a finite unipotent group the functor is especially direct:
+\begin{equation}
+ M(G)=\Hom_{k\text{-groups}}(G,CW^u).
+ \label{eq:fd-hom-covectors}
+\end{equation}
+Postcomposition supplies the $W,F,V$ actions. The equations
+already checked on covectors give \eqref{eq:fd-ring}. A group
+map $G\to H$ gives a map $M(H)\to M(G)$, so the variance is
+contravariant from the outset.
+
+On finite $W$-length modules the Fitting argument separates
+the multiplicative part. Because $\sigma$ is an automorphism,
+the kernels and images of powers of $V$ are $W$-submodules
+with the ordinary length formula. Choose $N$ after both
+chains stabilize. Then
+\begin{equation}
+ M=\ker V^N\oplus\im V^N.
+ \label{eq:fd-fitting}
+\end{equation}
+If $x=V^Ny$ lies also in $\ker V^N$, stabilization of the
+kernels gives $y\in\ker V^{2N}=\ker V^N$, hence $x=0$.
+Lengths now prove the sum is all of $M$. Both summands are
+stable under $F,V$ and $W$; on the first $V$ is nilpotent,
+and on the second it is invertible. Applying the same
+argument to $F$ inside the first summand gives the three
+factors corresponding to \eqref{eq:fd-three-factors}.
+
+The invertible-$V$ sector can be constructed from \'etale
+groups by Cartier duality and finite Pontryagin duality.
+One must include the latter duality to retain the
+contravariance of $G\mapsto M(G)$. It is not enough simply
+to replace $F$ by $V^{-1}$ in a covariant functor. In this
+sector the equation $FV=p$ then fixes $F$.
+\sourceplace{129}{042--050}
+
+The resulting dictionary is:
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Group condition & $F$ on $M(G)$ & $V$ on $M(G)$\\
+\midrule
+\'Etale & invertible & nilpotent\\
+Multiplicative & nilpotent & invertible\\
+Bi-infinitesimal & nilpotent & nilpotent\\
+Connected & nilpotent & unrestricted\\
+Unipotent & unrestricted & nilpotent\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here all modules have finite $W$-length. Since $p$ is
+nilpotent on such a module, invertibility of one operator
+forces nilpotence of the other. The manuscript's broader
+tables also contain $\GG_a$, $\GG_m$, formal groups and
+discrete infinite groups; those require different
+finiteness and topology conditions.
+
+\subsection{Why the classification has a quasi-inverse}
+\label{subsec:fd-reconstruction}
+
+Let $M$ have finite $W$-length and $V^{N+1}M=0$. Define
+\[
+ E(M)(R)=\Hom_D(M,CW^u(R)).
+\]
+Each such map takes values in $W_{N+1}(R)$, since the
+kernel of $V^{N+1}$ on finite-support covectors is that
+stage. If $T_x$ denotes the final coordinate of the image
+of $x\in M$, all its coordinates are forced:
+\begin{equation}
+ x\longmapsto (T_{V^Nx},T_{V^{N-1}x},\ldots,T_x).
+ \label{eq:fd-last-coordinate}
+\end{equation}
+The coordinate algebra is generated by the symbols $T_x$
+subject to the last-coordinate equations for addition,
+scalar multiplication and $F$:
+\[
+ T_{Fx}=T_x^p,
+\]
+together with the appropriate Witt addition and Witt
+multiplication polynomials in the tuples
+\eqref{eq:fd-last-coordinate}. The scalar in the latter
+polynomials is $\sigma^{-N}(a)$, because the length is
+$N+1$. Writing only $T_{x+y}=T_x+T_y$ would erase the
+carry terms and reconstruct the wrong group law.
+
+Choose a finite $W$-generating set of $M$ and include
+its first $N$ iterates under $V$. Their final-coordinate
+symbols generate the algebra, so $E(M)$ is affine of
+finite type. Evaluation realizes it as a closed subgroup
+of a finite product of truncated Witt groups. The ambient
+schemes are affine spaces, but their group laws remain
+Witt group laws. Finiteness can now be checked by induction
+on the $V$-nilpotence bound. For $V=0$ the monic
+presentation \eqref{eq:fd-additive-polynomial-model} below
+has a finite basis. In general, restriction gives
+$E(M)\to E(VM)$ with kernel $E(M/VM)$. The target is finite
+by induction, and the kernel is finite by the $V=0$ case.
+After an algebraic closure, every nonempty fibre is a
+translate of this kernel. The affine scheme $E(M)$ is
+therefore of finite type and dimension zero over a field,
+hence finite. This argument uses only the left exactness
+of Hom and the explicit presentations, before the full
+equivalence is available.
+
+The adjunction can be checked before invoking the
+classification theorem:
+\begin{equation}
+ \Hom(G,E(M))\simeq\Hom_D(M,M(G)).
+ \label{eq:fd-adjunction}
+\end{equation}
+A map $G\to E(M)$ gives, for each $x$, a covector-valued
+function on $G$. It is a group homomorphism exactly when
+these functions are primitive for the Witt addition law.
+The comultiplication of $T_x$ is the final Witt addition
+polynomial. Equality there, also applied to every $V^ix$,
+is equality in every coordinate. This proves the two
+directions of \eqref{eq:fd-adjunction} and their naturality.
+The assertion that its unit and counit are isomorphisms
+is the additional classification theorem; an adjunction
+alone would not prove it.
+\sourceplace{129}{050--055}
+\citep[Chapter~III, Proposition~1.2 and the adjunction,
+pp.~128--130]{Fontaine1977Dieudonne}
+
+One special presentation makes the construction tangible.
+Suppose $V=0$, so $pM=0$, and choose a $k$-basis
+$e_1,\ldots,e_d$ with
+$F(e_j)=\sum_i a_{ij}e_i$. Then
+\begin{equation}
+ \OO(E(M))=
+ k[X_1,\ldots,X_d]/
+       (X_j^p-\sum_i a_{ij}X_i)_{1\leq j\leq d},
+ \qquad \Delta X_i=X_i\otimes1+1\otimes X_i.
+ \label{eq:fd-additive-polynomial-model}
+\end{equation}
+The monomials with every exponent below $p$ form a
+basis, so the rank is $p^d$. Spanning follows by reducing
+the $p$-th powers. Independence follows, for example,
+from the monic leading terms $X_j^p$: they are pairwise
+coprime, and the overlap reductions commute. The
+relations are primitive because the characteristic is
+$p$. Thus this is a finite Hopf algebra, not just a
+finite algebra with the right dimension.
+\citep[Chapter~III, Proposition~3.3,
+pp.~140--141]{Fontaine1977Dieudonne}
+
+For $d=1$, $F=0$ yields $\alpha_p$, whereas $F(e)=e$
+yields $\Spec k[X]/(X^p-X)$, the constant group $\FF_p$.
+More generally, if $e_0,\ldots,e_{r-1}$ satisfy
+$Fe_i=e_{i+1}$, $Fe_{r-1}=0$ and $V=0$, successive
+relations eliminate $X_1,\ldots,X_{r-1}$ and give
+$k[X_0]/X_0^{p^r}$. This computes the module and the
+rank $p^r$ of $\alpha_{p^r}$.
+
+The general proof has two complementary reductions.
+For the \'etale part, finite Galois descent identifies
+the semilinear Witt data with finite discrete Galois
+modules. A lifted normal basis makes the descent
+matrix invertible; exactness is first proved at finite
+length and then passed through the specified limits.
+For the connected part, the essential input lifts a
+cotangent class to a primitive Witt covector. Starting
+with a representative in the augmentation ideal, one
+measures the failure of primitivity by its reduced
+coproduct. Successive corrections in the augmentation
+filtration remove that defect. The symmetric
+Hochschild calculation locates the possible defects
+in $p$-power degrees, and the Verschiebung comparison
+eliminates those coefficients. Completeness makes
+the successive corrections converge.
+
+This lifting argument gives
+\begin{equation}
+ M(G)/FM(G)\simeq\omega_G
+ \label{eq:fd-cotangent}
+\end{equation}
+in the connected formal convention used here.
+Testing the quasi-inverse on dual numbers gives the
+dual tangent calculation. The case $F=0$, induction
+on a finite nilpotence exponent, and the appropriate
+limits prove that the adjunction is an equivalence.
+The original symmetric cocycle theorem of Lazard is
+an explicit input to this proof, as it is in
+Fontaine's Chapter~I, \S10; it is not supplied by an
+operator identity such as $FV=p$.
+\citep[Chapter~I, \S\S9--10, pp.~57--70;
+Chapter~III, \S\S2--4, pp.~132--151]{Fontaine1977Dieudonne}
+
+Finally, exactness reduces the rank formula to simple
+geometric factors. Over an algebraic closure the
+simple finite commutative $p$-groups are
+$\alpha_p$, $\mu_p$ and $\ZZ/p\ZZ$, each of rank $p$
+and module length one. Rank is multiplicative and
+length additive in the corresponding exact
+sequences. Descent and perfect-field extension
+then give the stated formula over $k$.
+
+\subsection{Cartier duality as a twisted linear dual}
+\label{subsec:fd-duality}
+
+For a finite-length $W$-module set
+\[
+ M^\vee=\Hom_W(M,K/W).
+\]
+The target $K/W$ is injective as a $W$-module: over the
+discrete valuation ring, divisibility gives injectivity.
+Thus this duality is exact. On a cyclic summand $W/p^n$,
+the pairing $([a],[b])\mapsto ab/p^n\pmod W$ identifies
+the dual with another copy of $W/p^n$. Decomposing a
+finite-length module into cyclic summands proves the
+evaluation isomorphism $M\simeq M^{\vee\vee}$ and the
+equality of lengths.
+
+The $D$-action on the dual is
+\begin{equation}
+ (Ff)(x)=\sigma\bigl(f(Vx)\bigr),\qquad
+ (Vf)(x)=\sigma^{-1}\bigl(f(Fx)\bigr).
+ \label{eq:fd-dual-operators}
+\end{equation}
+For example,
+$\sigma(f(V(ax)))=\sigma(f(\sigma^{-1}(a)Vx))
+=a\sigma(f(Vx))$, so $Ff$ is $W$-linear in $x$.
+As an operator on $f$, however, $F$ is $\sigma$-linear.
+The other formula gives the inverse semilinearity.
+The composite is
+\[
+ (FVf)(x)=\sigma\bigl(\sigma^{-1}f(FVx)\bigr)=pf(x),
+\]
+and similarly $VF=p$. These checks determine the twists;
+simply transposing $F$ and $V$ as ordinary linear maps
+would have the wrong scalar behavior.
+
+\begin{proposition}[Finite duality]
+\label{prop:fd-cartier-duality}
+For the contravariant finite classification there is a
+natural isomorphism of $D$-modules
+\[
+ M(G^D)\simeq M(G)^\vee,
+\]
+where the right side has the operators
+\eqref{eq:fd-dual-operators}.
+\end{proposition}
+\resultstatus{Classical Cartier--Dieudonn\'e duality, at finite
+$W$-length.}
+\citep[Chapter~III, \S5, Proposition~5.3 and its corollaries,
+pp.~151--161]{Fontaine1977Dieudonne}
+\citep[Chapter~III, \S6, pp.~65--68]{Demazure1972Dieudonne}
+
+The comparison is more than a formal exchange of names.
+An integral Artin--Hasse series converts additive Witt
+data into multiplicative characters. With the positive
+exponential convention, put
+\[
+ E_p(t)=\exp\left(\sum_{r\geq0}\frac{t^{p^r}}{p^r}\right)
+       =\prod_{\substack{m\geq1\\p\nmid m}}
+                  (1-t^m)^{-\mu(m)/m}.
+\]
+The product lies in $\ZZ_{(p)}[[t]]$: its exponents have
+denominators prime to $p$, so the binomial coefficients
+are $p$-integral, and each coefficient involves only
+finitely many factors. The equality follows by taking
+formal logarithms; the divisor sum vanishes unless the
+degree is a power of $p$. Using its inverse corresponds
+to the negative exponential convention.
+
+The prime-to-$p$ projectors in the Cartier construction
+select the $p$-typical coefficient part. The Artin--Hasse
+map then identifies the covariant character construction
+with the covectors of the Cartier dual. In that
+identification, shifting coefficients and raising them
+to the $p$-th power give precisely the two formulas
+\eqref{eq:fd-dual-operators}. Fontaine's proof checks
+the scalar action and both operators before passing
+to the duality statement. Its earlier Cartier-algebra
+comparison is proved in Chapter~II, \S6; the finite
+statement uses those constructions, not an untyped
+identification of a Hopf algebra with its vector-space
+dual.
+\citep[Chapter~II, \S6, pp.~108--124;
+Chapter~III, \S5, pp.~151--161]{Fontaine1977Dieudonne}
+
+Here are the basic modules in the same convention:
+\begin{center}
+\begin{tabular}{llll}
+\toprule
+$G$ & underlying module & $F$ & $V$\\
+\midrule
+$\ZZ/p^n\ZZ$ & $W/p^n$ & $\sigma$ & $p\sigma^{-1}$\\
+$\mu_{p^n}$ & $W/p^n$ & $p\sigma$ & $\sigma^{-1}$\\
+$\alpha_p$ & $k$ & $0$ & $0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first two rows are exchanged by
+\eqref{eq:fd-dual-operators}; the last is self-dual.
+All have the predicted length and rank. In particular,
+$\alpha_p$ is killed by $p$, yet its two zero operators
+do not satisfy $\ker F=\im V$ on the nonzero module $k$.
+The kernel--image identities on the reduction of a
+$p$-divisible group belong to that more restrictive
+theory. They are not extra axioms for every finite
+Dieudonn\'e module.
+\sourceplace{9}{002--003}
+
+Perfect-field base change also respects the construction.
+If $k\subset k'$ is perfect and $W'=W(k')$, then
+\[
+ M(G_{k'})\simeq W'\otimes_W M(G),
+\]
+with the extended semilinear operators. In the
+$V=0$ presentation, this is simply scalar extension
+of the primitive-polynomial algebra. In general, the
+$V$-filtration and exactness reduce the assertion to
+that case and the multiplicative dual. In the Hom
+description, primitive covectors are the kernel of
+the coproduct minus the two pullbacks, and flat
+scalar extension commutes with this kernel. This
+explains the base-change assertion in the finite
+classification rather than treating it as a
+consequence of the rank formula alone.
+\sourceplace{129}{048--050}
+
+\subsection{A filtered group need not be self-dual}
+\label{subsec:fd-self-duality-example}
+
+The elementary duality table does not say that extensions of
+self-dual groups remain self-dual. A recent explicit example
+makes this distinction particularly sharp. A finite group
+over an algebraically closed field is called
+\emph{quasi-supersingular} here if it has a subgroup filtration
+whose factors are the $p$-torsion of supersingular elliptic
+curves. In a question motivated by ramification of torsion
+points, Takao asked whether a finite flat group over $W(k)$,
+killed by $p$ and with such a special fibre, must be
+self-dual in higher rank.
+\citep[Definition~1(3), p.~2477; question following
+Proposition~2, p.~2479]{Takao2023QSS}
+
+\begin{theorem}[Kriebel's explicit example]
+\label{thm:fd-kriebel}
+Let $p>3$, let $k=\overline{\mathbf F}_p$, and let $n\geq3$.
+There is a finite flat commutative group $G_n/W(k)$,
+killed by $p$ and of rank $p^{2n}$, whose special fibre
+$H_n$ is quasi-supersingular, while
+\[
+ H_n\not\simeq H_n^D,\qquad G_n\not\simeq G_n^D.
+\]
+\end{theorem}
+\resultstatus{Claim of an unrefereed preprint dated
+4 October 2026. The explicit argument below checks its
+linear algebra and the hypotheses of the classical
+finite Honda classification.}
+\citep[Theorem~1 and its construction, pp.~1--3]{Kriebel2026SelfDuality}
+
+Start with a six-dimensional $k$-space on $e_0,\ldots,e_5$.
+Give it the following operators, extended
+$\sigma$-semilinearly for $F$ and
+$\sigma^{-1}$-semilinearly for $V$:
+\[
+\begin{array}{c|rrrrrr}
+ &e_0&e_1&e_2&e_3&e_4&e_5\\ \hline
+ F&e_1&e_2&0&e_4&0&0\\
+ V&e_5&0&0&e_2&0&e_4
+\end{array}
+\]
+Every coefficient lies in $\mathbf F_p$. The table gives
+$FV=VF=0$, $F^3=V^3=0$, and
+\[
+ \im F=\ker V=\langle e_1,e_2,e_4\rangle,\qquad
+ \im V=\ker F=\langle e_2,e_4,e_5\rangle.
+\]
+Thus the finite classification gives a group $H/k$ of
+rank $p^6$. Both operators are nilpotent, so $H$ and its
+dual are connected.
+
+To see the filtration, put
+\[
+\begin{gathered}
+ u=e_1+e_3+e_5,\quad v=e_2+e_4,\quad
+ w=2e_1+e_3,\quad z=e_2,\quad a=e_0,\quad b=e_1.
+\end{gathered}
+\]
+These vectors form a basis: the inverse formulas are
+$e_0=a$, $e_1=b$, $e_2=z$, $e_3=w-2b$,
+$e_4=v-z$ and $e_5=u-w+b$.
+In this basis the nonzero images are
+\[
+\begin{aligned}
+ Fu&=v,& Fw&=v+z,& Fa&=b,& Fb&=z,\\
+ Vu&=v,& Vw&=z,& Va&=u-w+b.
+\end{aligned}
+\]
+Consequently
+\[
+ 0\subset\langle u,v\rangle
+ \subset\langle u,v,w,z\rangle\subset M
+\]
+is stable under both operators, and each successive
+quotient is the two-dimensional module $I$ with
+$Fx=Vx=y$ and $Fy=Vy=0$. Over algebraically closed
+$k$, this is the module of a supersingular elliptic
+curve's $p$-torsion. One way to obtain that familiar
+description is to use $\im F=\im V$ in dimension two;
+the semilinear normalization makes their nonzero
+images agree. This is the rank-two case of
+\citet[Lemma~4.9, p.~13 of the revised author
+manuscript]{Hoshi2021PseudoRigid}.
+Exact contravariance reverses the displayed module
+flag into a subgroup filtration of $H$, with those
+same three factors.
+
+For the obstruction to self-duality, define
+\[
+ \delta(T)=\dim_k(\im F_T^2\cap\im V_T^2).
+\]
+Perfectness makes these images $k$-subspaces, and
+an isomorphism commuting with $F,V$ preserves their
+intersection. On $M$ the two images are
+$ke_2$ and $ke_4$, so $\delta(M)=0$.
+The duality formulas already established give
+$F_{M^\vee}=V_M^t$ and $V_{M^\vee}=F_M^t$ on
+basis vectors, with their respective semilinearities.
+This simple transpose description is valid here
+because the matrices have prime-field coefficients.
+Their squares send $e_4^*$ and $e_2^*$, respectively,
+to $e_0^*$ and kill the other basis vectors. Hence
+\[
+ \im F_{M^\vee}^2=\im V_{M^\vee}^2=ke_0^*,
+ \qquad \delta(M^\vee)=1.
+\]
+Thus $M\not\simeq M^\vee$, and the duality theorem
+gives $H\not\simeq H^D$. This computes the obstruction;
+the list of composition factors alone could not detect it.
+
+The lift to $W(k)$ requires further structure.
+A \emph{finite Honda system} consists of a finite-length
+$D$-module $N$ and a $W$-submodule $L$ such that
+\[
+ L\cap FN=pL,\qquad L/pL\xrightarrow{\sim}N/FN,
+ \qquad V|_L\text{ is injective}.
+\]
+For $p\ne2$, the classical finite Honda theorem
+classifies finite flat commutative groups of $p$-power
+rank over $W$ by these systems, contravariantly.
+The special fibre has module $N$.
+\citep[\S\S9.4--9.6, p.~602]{FontaineLaffaille1982Honda}
+\citep[Remark~3.5.1, pp.~7--8; Proposition~3.11(2),(5),
+p.~9]{Hoshi2021PseudoRigid}
+
+The role of $L$ can be seen in the construction.
+For a $p$-adically complete $W$-algebra $S$, covectors
+on $S/pS$ have a logarithmic map
+\[
+ w_S:\mathrm{CW}(S/pS)\longrightarrow S[1/p]/S,\qquad
+ (x_{-j})_{j\geq0}\longmapsto
+ \sum_{j\geq0}p^{-j-1}\widetilde{x}_{-j}^{\,p^j}\pmod S.
+\]
+The nilpotent-tail condition makes this series converge;
+changing lifts changes its value by an element of $S$.
+The reconstructed group's $S$-points are the
+$D$-linear maps $N\to\mathrm{CW}(S/pS)$ carrying
+$L$ into $\ker w_S$. Thus $L$ records an integral
+lifting condition beyond the module of the special
+fibre. Representability and the anti-equivalence
+are the classical theorem being used here.
+\citep[\S\S9.3--9.6, pp.~601--602]{FontaineLaffaille1982Honda}
+
+For the displayed $M$, take
+$L=\langle e_0,e_3,e_5\rangle$. Since $pM=0$,
+the three Honda conditions reduce to a complement
+to $FM$ and injectivity of $V$ on that complement.
+The table shows
+$M=FM\oplus L$ and
+$V(e_0),V(e_3),V(e_5)=e_5,e_2,e_4$,
+which are independent. The associated finite flat
+group $G/W$ is killed by $p$, has special fibre $H$,
+and has rank $p^6$. An isomorphism $G\simeq G^D$
+would remain an isomorphism after reduction, which
+has just been ruled out.
+
+For arbitrary $n\geq3$, use
+$M_n=M\oplus I^{\oplus(n-3)}$ and
+$L_n=L\oplus(kx)^{\oplus(n-3)}$.
+Each added block satisfies the same Honda conditions.
+It contributes zero to both second-power images,
+so the two values of $\delta$ remain $0$ and $1$.
+This proves the stated assertion using the classical
+classification. The filtration is required on the
+special fibre; no lifting of its individual steps
+has been assumed. The example concerns finite groups
+in general and supplies no principally polarized
+Jacobian or conclusion about the Coleman conjecture.
+\citep[\S3, p.~3]{Kriebel2026SelfDuality}
+
+\subsection{The constant-coefficient pairing}
+\label{subsec:fd-bimodule}
+
+The calculations on cote~9 ask for a dualizing
+bimodule and keep track of its two scalar actions.
+The finite bi-infinitesimal sector admits a useful
+explicit model. Every element of $D$ has a unique
+normal form
+\begin{equation}
+ a_0+\sum_{i\geq1}a_iF^i+\sum_{j\geq1}b_jV^j,
+ \qquad a_i,b_j\in W,
+ \label{eq:fd-normal-form}
+\end{equation}
+with finite sums. Mixed products reduce using $FV=p$.
+For independence, embed in the skew Laurent algebra
+$K[F,F^{-1};\sigma]$ by $V=pF^{-1}$. Distinct powers
+of $F$ are independent there, and the coefficients
+in \eqref{eq:fd-normal-form} are recovered uniquely.
+
+Fix the indexing by setting
+\[
+ B_r=D/(F^r,V^r),\qquad W_r=W/p^rW,
+ \qquad r\geq1.
+\]
+Reducing the normal forms in this two-sided ideal
+gives the following left $W$-module decomposition:
+\begin{equation}
+ B_r=W_r\cdot1\ \oplus\ \bigoplus_{i=1}^{r-1}
+       \bigl(W_{r-i}\cdot F^i\oplus W_{r-i}\cdot V^i\bigr).
+ \label{eq:fd-truncated-normal-form}
+\end{equation}
+For instance $p^{r-i}F^i=F^rV^{r-i}=0$; multiplying
+the ideal generators in normal form gives exactly
+these coefficient orders, with no further relations.
+Its $W$-length is
+$r+2\sum_{i=1}^{r-1}(r-i)=r^2$.
+
+Let $\varphi_r:B_r\to W_r$ extract the constant
+coefficient. It is left and right $W$-linear, in
+the respective senses, and
+\begin{equation}
+ \varphi_r(Fz)=\sigma\bigl(\varphi_r(zF)\bigr),
+ \qquad
+ \varphi_r(zV)=\sigma\bigl(\varphi_r(Vz)\bigr).
+ \label{eq:fd-twisted-cyclic}
+\end{equation}
+Only the coefficient of $V$ contributes to the
+first identity and only the coefficient of $F$
+to the second. For example, if $z=bV$, the two
+sides of the first are $p\sigma(b)$ and
+$\sigma(pb)$. Mixed monomials cannot be discarded:
+$F^iV^i=p^i$ contributes to the constant term.
+
+The multiplication pairing
+\[
+ (x,y)\longmapsto\varphi_r(xy)
+\]
+identifies the right $W_r$-module $B_r$ with
+$\Hom_{W_r}(B_r,W_r)$, where the domain of Hom
+uses the left scalar structure. To verify this,
+write $y$ with coefficients on the right.
+The coefficient paired with $1$ is free in
+$W_r$. The coefficient of $V^i$ pairs with $F^i$
+as $p^i$, and the coefficient of $F^i$ pairs with
+$V^i$ as $p^i$. Each induces the isomorphism
+\[
+ W_{r-i}\xrightarrow{\ \cdot p^i\ }
+       p^iW_r=\Hom_{W_r}(W_{r-i},W_r).
+\]
+All other pairs of pure positive and negative
+degrees have zero constant coefficient. This
+proves perfectness in finite-length $W$-duality.
+It does not assert ordinary bilinearity after
+identifying the two scalar structures of $B_r$.
+
+At $r=2$ the module is
+\[
+ B_2=W_2\cdot1\oplus k\cdot F\oplus k\cdot V.
+\]
+With left coefficients for the first argument
+and right coefficients for the second, the
+pairing is represented by
+\begin{equation}
+ \begin{pmatrix}
+  1&0&0\\0&0&p\\0&p&0
+ \end{pmatrix}.
+ \label{eq:fd-length-two-pairing}
+\end{equation}
+The entries $p$ identify the duals of the two
+$k$-summands with $pW_2$. Reducing this matrix
+modulo $p$ loses those summands of the dual and
+therefore does not test its perfectness. Over
+$\FF_p$ there is no scalar twist to display;
+over a general perfect field the stated
+left/right convention retains it.
+\sourceplace{9}{005, 007--008}
+\hispassage{fd-two-scalar-actions}
+
+Multiplication by $p$ gives injections
+$B_r\to B_{r+1}$ compatible with both $D$-actions.
+Set
+\[
+ I_D=\colim_r(B_r,\ p),\qquad
+ \varphi:I_D\longrightarrow K/W,
+ \quad [z\in B_r]\longmapsto p^{-r}\varphi_r(z).
+\]
+The formula is independent of the chosen stage.
+For a finite bi-infinitesimal $D$-module $M$, a
+large enough $r$ kills $M$ by $F^r$ and $V^r$.
+Composition with $\varphi$ gives
+\begin{equation}
+ \Hom_D(M,I_D)\simeq\Hom_W(M,K/W).
+ \label{eq:fd-bimodule-dual}
+\end{equation}
+Here the left side first has a right $D$-action
+by multiplication in $I_D$. To see the inverse
+at a bounded stage, let $f:M\to W_r$ be
+$W$-linear. Perfectness determines $y_m\in B_r$
+by
+\[
+ \varphi_r(b y_m)=f(bm)\quad(b\in B_r).
+\]
+For $b'\in B_r$, evaluation against every $b$
+shows $y_{b'm}=b'y_m$. Thus $m\mapsto y_m$ is
+$D$-linear. The same calculation proves
+uniqueness, and the $p$-transition maps give
+\eqref{eq:fd-bimodule-dual}.
+
+The anti-involution of $D$ fixing $W$ and
+exchanging $F,V$ converts that right action
+to a left action. Under \eqref{eq:fd-bimodule-dual},
+right multiplication by $V$ becomes
+$f\mapsto[x\mapsto\sigma(f(Vx))]$ by
+\eqref{eq:fd-twisted-cyclic}; right multiplication
+by $F$ gives the other formula in
+\eqref{eq:fd-dual-operators}. This completes the
+side and scalar checks requested by the
+manuscript's pairing. The bounded model is
+being used in the bi-infinitesimal sector.
+The general finite duality is the $K/W$-duality
+already stated; its full coefficient bimodule
+is described in Fontaine's finite-duality proof.
+\citep[Chapter~III, \S5, pp.~155--160]{Fontaine1977Dieudonne}
+
+\subsection{Finite coalgebras and continuous duals}
+\label{subsec:fd-coalgebra-dual}
+
+The affine/formal diagrams of cote~43 begin with a
+different finiteness theorem. Over a field every
+element of a coalgebra belongs to a finite-dimensional
+subcoalgebra. Here is the mechanism. Write
+$\Delta(c)=\sum_i c_i\otimes d_i$ with the $d_i$
+independent. Coassociativity shows that the span of
+the $c_i$ is a finite-dimensional right coideal;
+the counit shows that it contains $c$. Choose a
+basis $v_1,\ldots,v_s$ of this coideal and write
+\[
+ \Delta(v_i)=\sum_j v_j\otimes a_{ji}.
+\]
+Comparing the two triple coproducts gives
+$\Delta(a_{ji})=\sum_\ell a_{j\ell}\otimes a_{\ell i}$.
+Thus the span of the $a_{ji}$ is a finite-dimensional
+subcoalgebra. Applying the counit to the first
+factor gives $v_i=\sum_j\epsilon(v_j)a_{ji}$, so it
+contains the original coideal. The use of
+independent coefficients, and of tensoring
+injections, is legitimate over the field.
+
+If $A$ is a commutative Hopf algebra, take a finite
+subcoalgebra containing a prescribed finite set
+and the unit. The algebra generated by it and
+its antipode image is a finitely generated Hopf
+subalgebra; the antipode squares to the identity
+in this commutative setting. It follows that
+\[
+ A=\colim_\lambda A_\lambda,\qquad
+ \Spec A=\varprojlim_\lambda\Spec A_\lambda,
+\]
+with the latter groups affine and of finite type.
+The field case therefore answers the approximation
+question raised on scan~185 and developed on
+scan~192. The same proof over an arbitrary base
+ring would require the finite-projective
+subcoalgebras and tensor-injectivity assumptions
+which the manuscript separately identifies.
+\sourceplace{43}{185--189, 191--192}
+
+Linear duality sends the coalgebra union to a
+complete topological algebra
+\[
+ A^*=\Hom_k(A,k)=\varprojlim_C C^*,
+\]
+where $C$ runs over the finite-dimensional
+subcoalgebras. Its open ideals are the
+annihilators of the $C$. The topology is part
+of the construction. Continuous linear maps
+out of $A^*$ recover the original discrete
+vector space, whereas its unrestricted
+algebraic dual is generally larger. For Hopf
+algebras, multiplication on one side is dual
+to comultiplication into the completed tensor
+product on the other. This is the finite and
+profinite linear algebra behind Cartier's
+affine/formal duality.
+\citep[Chapter~I, \S\S3--5,
+pp.~24--39]{Fontaine1977Dieudonne}
+
+Use the continuous dual of $k[t]$ already constructed in
+\fdhome{subsec:frobenius-group-table}{the group-scheme operator table},
+and write its divided-power basis as
+$e_n(t^m)=\delta_{nm}$. Its multiplication there allows
+a further explicit description of the coefficient algebra.
+In characteristic zero, $u=e_1$ satisfies
+$u^n=n!e_n$ and identifies this algebra with
+$k[[u]]$. In characteristic $p$, the
+elements $u_r=e_{p^r}$ instead satisfy
+$u_r^p=0$. For the base-$p$ expansion
+$n=\sum_r n_rp^r$, $0\leq n_r<p$,
+\[
+ \prod_r u_r^{n_r}=
+           \left(\prod_r n_r!\right)e_n.
+\]
+The coefficients are units in $k$. These
+relations describe the completion of the
+algebra on the $u_r$ with $u_r^p=0$, for
+the filtration by weights $p^r$.
+Thus the formal dual in characteristic
+$p$ has a divided-power coordinate
+structure with infinitely many such
+generators. The symbol paired with
+$\GG_a$ in the manuscript's diagrams
+must retain that structure; identifying
+it with an ordinary one-variable
+additive formal group would lose it.
+\sourceplace{43}{176--178, 187--189}
+
+The affine-unipotent classification has a correspondingly
+larger module category. Over perfect $k$,
+$G\mapsto\Hom(G,CW^u)$ gives an anti-equivalence from
+commutative affine unipotent groups to $D$-modules on
+which every element is killed by some power of $V$.
+Finite-type groups correspond to finitely generated
+$D$-modules; finite groups correspond to finite
+$W$-length. The Hom construction, the Witt presentations
+and their adjunction are the same ones used above.
+The classical proof additionally uses the description
+of unipotent groups by Witt-group subgroups and quotients;
+affine limits correspond to filtered unions of their
+modules. These are the broader reconstruction inputs,
+not consequences of $FV=p$ alone.
+\citep[Chapter~III, \S5, Theorem, p.~65;
+proof referred there to Demazure--Gabriel,
+Chapter~V, \S1, no.~4]{Demazure1972Dieudonne}
+
+For $\GG_a$, functoriality of Verschiebung forces a
+homomorphism into $CW^u$ to land in $\ker V=\GG_a$.
+Its primitive polynomials are exactly
+$\sum_i a_i t^{p^i}$: expanding $(t+s)^m$ shows that
+all the intermediate binomial coefficients vanish
+in characteristic $p$ precisely at the required
+$p$-power degrees. Consequently
+\[
+ M(\GG_a)=k[F;\sigma],\qquad V=0.
+\]
+It has one generator as a $D$-module and infinitely
+many independent elements over $k$. This computes
+both sides of the finite-type versus finite-rank
+distinction. Completing $D$ for the ideals $(V^r)$
+acts on all these discrete $V$-torsion modules.
+Completing for $(F,V)$ instead restricts to the
+bi-infinitesimal completion described below:
+no power of $F$ kills $1\in k[F;\sigma]$.
+\sourceplace{129}{043--045}
+\sourceplace{43}{181, 183--184}
+
+\subsection{A pro-object and its ordinary limit}
+\label{subsec:fd-pro-variance}
+
+For inverse systems $X=(X_i)$ and $Y=(Y_j)$ in a
+category $\mathcal C$, the definition is
+\begin{equation}
+ \Hom_{\operatorname{Pro}(\mathcal C)}(X,Y)
+       =\varprojlim_j\colim_i\Hom_{\mathcal C}(X_i,Y_j).
+ \label{eq:fd-pro-hom}
+\end{equation}
+Write $cA$ for the constant pro-object. Then
+\[
+ \Hom(cA,X)=\varprojlim_i\Hom(A,X_i),\qquad
+ \Hom(X,cA)=\colim_i\Hom(X_i,A).
+\]
+If the ordinary inverse limit $L$ exists in
+$\mathcal C$, the first expression is $\Hom(A,L)$.
+Thus maps \emph{into} the system from constant
+objects see its ordinary limit. Maps \emph{out}
+to constant targets retain its finite-stage data.
+The constant-object embedding is fully faithful
+and has the ordinary-limit functor as right
+adjoint when those limits exist. This adjunction
+does not make every pro-object constant.
+\sourceplace{43}{190--191}
+\hispassage{fd-pro-variance}
+
+For example, in abelian groups take the tower
+$X_n=\ZZ/p^n\ZZ$ with its quotient transitions.
+Its ordinary inverse limit is $\ZZ_p$. For
+every abelian group $A$,
+\[
+ \Hom(cA,X)=\Hom(A,\ZZ_p).
+\]
+Nevertheless
+\[
+ \Hom(X,c\ZZ_p)=0,
+ \qquad \Hom(c\ZZ_p,c\ZZ_p)\ne0.
+\]
+The first equality holds because every map
+from the torsion group $\ZZ/p^n\ZZ$ to the
+torsion-free group $\ZZ_p$ is zero; the second
+has the identity map. Hence the canonical map
+$c\ZZ_p\to X$ is not an isomorphism of
+pro-objects. The example computes the two
+variances separately, as the manuscript's
+Yoneda question requires.
+
+An affine finite-presentation theorem supplies
+a useful positive comparison. If
+$A=\colim_i A_i$ is a filtered colimit of
+$R$-algebras and $B$ is finitely presented
+over $R$, then
+\[
+ \colim_i\Hom_R(B,A_i)\simeq\Hom_R(B,A).
+\]
+Write $B=R[t_1,\ldots,t_m]/(f_1,\ldots,f_s)$.
+The finitely many images of the $t_i$ appear
+at one stage; the finitely many relations
+vanish at a later common stage. This proves
+surjectivity. Equality of two maps is also
+detected by the finitely many generators
+at a common later stage, proving injectivity.
+Passing to spectra gives factorization of
+maps from an affine inverse limit to a
+finitely presented affine target. This is
+the finiteness condition used in the
+comparison, with the target and direction
+of the morphism explicitly fixed.
+
+\subsection{Finite-length completion and the socle filtration}
+\label{subsec:fd-ind-length}
+
+Let $\mathcal A$ be an essentially small
+abelian category in which every object has
+finite length. Its ind-completion can be
+realized as
+\begin{equation}
+ \operatorname{Ind}(\mathcal A)
+       \simeq\operatorname{Lex}(\mathcal A^{\op},\mathbf{Ab}),
+ \label{eq:fd-ind-lex}
+\end{equation}
+the category of additive left-exact functors.
+It is a Grothendieck category generated by
+the finite-length representables. Every
+object is a filtered union of finite-length
+subobjects, and those finite-length objects
+recover $\mathcal A$.
+\citep[Chapter~II, \S\S2--4, Propositions~4--7
+and Theorem~1, pp.~348--358]{Gabriel1962Categories}
+
+The left-exactness condition matters in
+constructing the abelian category. Kernels
+are computed objectwise. An objectwise
+cokernel need not be left exact, so Gabriel
+applies the left-exact reflection. That
+reflection is built by taking filtered
+colimits of kernels along short exact
+extensions, then repeating the operation.
+The resulting cokernels and kernels make
+the representable embedding exact. In the
+opposite of a length category, ascending
+families of representable subobjects
+stabilize. Hence a subobject of a
+representable is representable, and the
+representables are precisely the
+noetherian objects of the completion.
+Taking their filtered unions gives
+\eqref{eq:fd-ind-lex}; the Hom/filtered-union
+calculation proves its full faithfulness.
+
+Define $\operatorname{soc}^0M=0$, and let
+$\operatorname{soc}^{n+1}M$ be the inverse
+image of the socle of
+$M/\operatorname{soc}^nM$. These subobjects
+are functorial. In the locally finite
+category just constructed,
+\[
+ M=\bigcup_{n\geq0}\operatorname{soc}^nM.
+\]
+Indeed, every finite-length subobject
+has a finite socle filtration, and its
+successive socles map into those of $M$.
+Since $M$ is their union, all of $M$ is
+exhausted. This conclusion uses the
+locally finite category hypothesis;
+the countable filtration is not being
+used as a replacement definition in
+an arbitrary abelian category.
+\sourceplace{43}{195--196, 202}
+
+The finite-socle argument on scan~202 has a useful
+conditional form. Suppose the injective envelopes
+of simple objects in this locally finite category
+are Artinian. If $\operatorname{soc}M$ has finite
+length, its injective envelope is a finite sum
+of these Artinian injectives. The socle is
+essential in $M$: every nonzero subobject
+contains a nonzero finite-length subobject,
+and hence contains a simple subobject.
+Injectivity extends the inclusion of the socle
+to a map from $M$ into that envelope; essentiality
+forces its kernel to be zero. Thus $M$ is
+Artinian. This explains the manuscript's
+parenthetical injective-envelope hypothesis.
+Neither finite tangent dimension nor a finite
+socle is used to assert that hypothesis for
+an unspecified ambient category.
+
+The manuscript then considers successive
+localizations and layers of a dimension
+filtration. Here the ambient category
+and the localizing Serre subcategory
+must be specified. The quotient and
+section-functor criteria are those of
+\fdhome{sec:operations-shadows}{the section on
+quotients and shadows}. They cannot be
+deduced solely from the notation for
+the socle or from an asserted category
+of unspecified reasonable objects.
+
+\subsection{Completion of the operator ring}
+\label{subsec:fd-completed-operators}
+
+The finite quotients above define
+\[
+ \widehat D=\varprojlim_r D/(F^r,V^r).
+\]
+This is also the completion for
+$J=(F,V)$, since
+\[
+ J^{2r-1}\subset(F^r,V^r)\subset J^r.
+\]
+To prove the first inclusion, move
+coefficients to the left in a word
+of length $2r-1$ in $F,V$. As the
+two operators commute with each
+other, at least $r$ of one kind
+give the required factor. The
+scalar twists do not change this
+count. The other inclusion is
+immediate on the two generators.
+
+An element of $\widehat D$ has
+a unique convergent normal form
+\[
+ z=a_0+\sum_{i\geq1}a_iF^i
+         +\sum_{j\geq1}b_jV^j,
+ \qquad a_i,b_j\in W.
+\]
+No decay in $i$ is required of
+these Witt coefficients: the
+increasing powers supply the
+$J$-adic convergence. In a product,
+the constant coefficients from
+opposite powers have factors
+$p^i$, so their infinite sum
+converges $p$-adically.
+The two left multiplications are
+\begin{align}
+ Fz={}&p\sigma(b_1)+\sigma(a_0)F
+       +\sum_{i\geq2}\sigma(a_{i-1})F^i
+       +\sum_{j\geq1}p\sigma(b_{j+1})V^j,
+       \label{eq:fd-completed-f}\\
+ Vz={}&p\sigma^{-1}(a_1)+\sigma^{-1}(a_0)V
+       +\sum_{i\geq1}p\sigma^{-1}(a_{i+1})F^i
+       +\sum_{j\geq2}\sigma^{-1}(b_{j-1})V^j.
+       \label{eq:fd-completed-v}
+\end{align}
+These formulas exhibit the coefficient
+which crosses into degree zero and
+the twist on every coefficient.
+They also distinguish an actual
+convergent completed expression
+from a formal Laurent expression
+in which $F$ has been inverted.
+\sourceplace{43}{197, 199--201}
+
+Inverting $F$ and inverting $p$ have different
+integral meanings. On the free rank-one module
+$W$, the pair $F=p\sigma$, $V=\sigma^{-1}$
+has nonbijective integral $F$, whereas
+$F=\sigma$, $V=p\sigma^{-1}$ has bijective
+integral $F$. Both become invertible-$F$
+modules after tensoring with $K$.
+Thus the inserted integral bijectivity
+condition on scan~201 selects a proper
+part of the integral theory. The rational
+classification and slopes have their own
+home in
+\fdhome{sec:f-isocrystals}{the isocrystal section};
+a localization symbol in the integral
+diagram does not supply that classification.
+
+The double system on scan~199 gives a concrete
+object on which this completion acts. Put
+\[
+ W_{n,m}=\ker(F^m:W_n\longrightarrow W_n),\qquad
+ U=\colim_n\bigcup_{m\geq1}W_{n,m},
+\]
+using the length-increasing shifts for the outer
+colimit. The coordinate algebra of $W_{n,m}$ is
+\[
+ k[x_0,\ldots,x_{n-1}]/(x_0^{p^m},\ldots,x_{n-1}^{p^m}),
+\]
+so its rank is $p^{mn}$. Its covectors are
+finite-support tuples with nilpotent coordinates.
+At this stage $F^m=0$ and $V^n=0$; hence every
+word of length $m+n-1$ in $F,V$ kills it.
+The scalar action remains $\sigma^{1-n}$
+at length $n$, exactly as in
+\eqref{eq:fd-covector-scalar}.
+This defines a continuous $\widehat D$-action
+on each element of $U$.
+For example $W_{2,2}$ has rank $p^4$ and
+module $B_2$, whose length was computed above.
+As $m$ and $n$ vary, the bounds are attached
+to stages, so they give local nilpotence
+on the colimit. This is the concrete
+meaning of the completed action in that diagram.
+\citep[Chapter~III, \S4, pp.~60--62, and
+\S6, pp.~65--67]{Demazure1972Dieudonne}
+\sourceplace{43}{199--200}
+
+A discrete continuous $\widehat D$-module
+means that each element is killed
+by an open ideal. Its cyclic
+submodule is therefore a quotient
+of some $B_r$, and has finite
+$W$-length with nilpotent $F,V$.
+Finite sums of these submodules
+have the same properties. Thus
+the category of such discrete
+modules is exactly the
+ind-completion of the finite
+bi-infinitesimal module category.
+Conversely, an element in a union
+of finite bi-infinitesimal modules
+has a uniform $F,V$ bound in one
+of those submodules, so the
+completed action is well defined
+and continuous at that element.
+
+The contravariance of finite
+Dieudonn\'e theory now determines
+the direction of completion:
+pro-objects in finite
+bi-infinitesimal groups correspond
+to ind-objects in their modules,
+and ind-objects in the groups
+correspond to pro-objects in
+the modules. Cartier duality
+exchanges these two directions.
+This is a precise statement
+about completions of the finite
+categories. Affine groups of
+finite type such as $\GG_a$
+require the broader unipotent
+construction, and general formal
+groups require their specified
+continuous module category.
+
+\subsection{Formal covectors and the boundary of the gluing proposal}
+\label{subsec:fd-formal-gluing}
+
+Finite-support covectors suffice
+for finite unipotent groups.
+The full formal theory uses
+covectors with a nilpotent
+negative tail. Concretely, the
+ideal generated by all
+sufficiently far-left
+coordinates must be nilpotent.
+The Witt polynomials stabilize
+in each fixed output coordinate
+under that condition. The
+resulting formal covector
+functor has its natural
+coefficient topology; it is
+not given the discrete topology
+without qualification.
+\citep[Chapter~II, \S\S1--4,
+pp.~71--95]{Fontaine1977Dieudonne}
+
+In Fontaine's convention a
+$p$-formal group is the union,
+as a functor on finite
+$k$-algebras, of its $p$-power
+kernels. A $W[F]$-profinite
+$D$-module is complete and
+separated, with continuous
+operators and a cofinal basis
+of open $F$-stable submodules
+whose underlying $W$-quotients
+have finite length. This is
+distinct from allowing merely
+Artinian quotients. The
+classification is
+\[
+ G\longmapsto
+    \Hom(G,\widehat{CW}),\qquad
+ M\longmapsto
+    \bigl[R\longmapsto
+      \Hom_D^{\mathrm{cont}}(M,\widehat{CW}(R))\bigr].
+\]
+These functors are mutually
+quasi-inverse, contravariantly,
+for the stated categories.
+The representability step uses
+the left-exact functor criterion
+for formal schemes. The
+connected proof then uses the
+cotangent lifting and completed
+primitive-covector argument
+described above; the \'etale
+proof uses finite Galois
+descent. The topology controls
+both the Hom functor and the
+passage through limits.
+\citep[Chapter~I, \S\S3--4,
+pp.~24--35; Chapter~III,
+Theorem~1 and proof,
+pp.~125--151]{Fontaine1977Dieudonne}
+
+For a connected formal group,
+the quotient $M/FM$ computes
+its cotangent space. It is
+annihilated by $p$ because
+$p=FV$, so finite length here
+is the same as finite
+$k$-dimension. Conditions
+such as that finiteness, $F$-injectivity or freeness
+over $W$ describe different
+geometric restrictions.
+The conditions for a
+$p$-divisible tower will be
+treated in
+\fdhome{sec:bt-towers}{the section on
+Barsotti--Tate towers}; they
+are not implicit in the
+definition of a general
+formal group.
+
+The historical gluing proposal
+on scans~181--184 tries to
+join two categories by
+identifying their finite
+torsion pieces through
+Cartier duality. Schematically,
+once those categories and
+pieces have been defined,
+an object has data
+$(X,Y,u)$ with
+\[
+ u:X_{\mathrm{tor}}
+       \xrightarrow{\sim}
+       (Y_{\mathrm{tor}})^\vee.
+\]
+A morphism has a map
+$f:X\to X'$ and a map
+$g:Y'\to Y$, with
+$u'f=g^\vee u$ on the
+torsion pieces. The opposite
+direction on $Y$ is forced
+by duality. Adding the
+multiplicative and discrete
+parts requires further
+coefficient and continuity
+data. For a module over the
+completed operator ring, the
+proposed torsion functor is
+\[
+ \Gamma_J(X)=\bigcup_{r\geq1}
+       \{x\in X:J^rx=0\},\qquad J=(F,V).
+\]
+If these pieces have finite
+length, their dual is the
+finite duality already constructed.
+With infinite pieces one must
+choose the appropriate continuous
+ind/pro dual instead.
+The proposed product coefficient
+ring $\ZZ\times\widehat D$
+adds ordinary integer torsion
+on its first factor. It records
+the pairing of multiplicative
+characters with discrete groups.
+The manuscript does
+not supply an exact
+realization functor, an
+abelian-category proof or
+a global equivalence for
+these triples. Its proposed
+ambient category therefore
+retains that status. The
+finite classification,
+affine/formal duality and
+the explicitly stated
+completion theorems explain
+the pieces that are
+established.
+\sourceplace{43}{181--184, 193, 197--202}
+\hispassage{fd-gluing-variance}
+
+One extension calculation explains why those
+pieces have to be glued. Work over a field
+with commutative fppf group sheaves, and let $n\geq1$. The
+Kummer sequence
+\[
+ 0\longrightarrow\mu_n\longrightarrow\GG_m
+   \xrightarrow{[n]}\GG_m\longrightarrow0
+\]
+is exact also when the characteristic divides
+$n$. We have $\Hom(\GG_m,\GG_m)=\ZZ$.
+An extension of $\GG_m$ by $\GG_m$ is a
+$\GG_m$-torsor over $\GG_m$ and is representable.
+Since $\operatorname{Pic}(k[t,t^{-1}])=0$,
+choose a section taking the identity to the
+identity. Its group law differs from the
+product law by a unit
+$c(s,t)\in k[s^{\pm1},t^{\pm1}]^\times$.
+Every such unit is a constant times a monomial;
+the two identity normalizations force both
+exponents to vanish and the constant to be $1$.
+Thus this extension splits and
+$\Ext^1(\GG_m,\GG_m)=0$.
+Applying $\Hom(\GG_m,-)$ to Kummer therefore gives
+\[
+ \Ext^1(\GG_m,\mu_n)\simeq\ZZ/n\ZZ.
+\]
+The class $d$ has the concrete representative
+\[
+ E_d=\{(t,u)\in\GG_m^2:u^n=t^d\}
+       \longrightarrow\GG_m,\qquad (t,u)\longmapsto t.
+\]
+Replacing $u$ by $ut^{-q}$ changes $d$ by
+$nq$, so the class depends on $d\bmod n$.
+For $d=0$ the extension splits; for $d=1$
+it is the Kummer extension itself.
+This computes the extension fragment on
+scan~184 in a specified category and shows
+why a list of the finite, multiplicative
+and discrete factors does not by itself
+describe their extensions.
+\sourceplace{43}{184}

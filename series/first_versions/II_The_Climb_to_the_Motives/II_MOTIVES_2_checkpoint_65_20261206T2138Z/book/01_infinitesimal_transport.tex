@@ -1,0 +1,710 @@
+\section{Infinitesimal transport and its cohomology}
+\label{sec:infinitesimal-transport}
+
+A vector bundle can be compared at two nearby points only after a rule for
+transport has been specified. In differential geometry the first term of that
+rule is a connection. Algebraic geometry can retain the entire rule: compare
+the two pullbacks of a module on every infinitesimal neighbourhood of the
+diagonal, and require the comparisons for three points to compose. This is a
+stratification. The distinction between the first term and the full rule is
+essential in this book. Over a scheme over $\QQ$, smoothness makes the higher
+terms recoverable from the connection. In characteristic $p$, information
+first appearing in degree $p$ has no first-order trace.
+
+The opening pages of cote~7 build a cohomology theory out of this transport.
+Their construction has three parts: principal parts represent differential
+operators; an extra, distinguished vertex turns principal parts into a
+resolution; and a formal Poincar\'e lemma compares this resolution with the
+de~Rham complex. We work these parts out before discussing the change of
+infinitesimal geometry needed in mixed characteristic. No divided powers
+are used in the present section.
+\sourceplace{7}{003--016 and 059}
+
+\subsection{Two scalar actions on one infinitesimal neighbourhood}
+
+Let $R\to A$ be a homomorphism of commutative rings. Write
+\[
+ I=\ker(A\otimes_R A\longrightarrow A),\qquad
+ P^n_{A/R}=(A\otimes_R A)/I^{n+1}.
+\]
+The superscript $n$ here denotes the order of the neighbourhood, not a
+cohomological degree. There are two maps $A\to P^n_{A/R}$,
+$a\mapsto a\otimes1$ and $a\mapsto1\otimes a$. We call their actions left
+and right. They agree after reduction modulo $I$, but generally disagree
+before it. For an $A$-module $M$, put
+\[
+ P^n_{A/R}(M)=P^n_{A/R}\otimes_{A,\mathrm{right}}M.
+\]
+It is the left action that makes this an $A$-module of principal parts.
+The map $j^n_M:M\to P^n_{A/R}(M)$, $m\mapsto1\otimes m$, is $R$-linear;
+usually it is not left $A$-linear.
+
+\begin{example}[The polynomial line]
+\label{ex:principal-parts-line}
+For $A=R[x]$, use $x$ for the left coordinate and $y$ for the right one.
+With $u=y-x$ we obtain
+\[
+ P^n_{A/R}=A[u]/(u^{n+1}),\qquad
+ a(x)\big|_{\mathrm{right}}=a(x+u).
+\]
+Consequently $j^n_A(x^r)=\sum_{m=0}^{\min(n,r)}\binom rm x^{r-m}u^m$.
+Extraction of the coefficient of $u^m$ gives the Hasse derivative
+\[
+ \partial^{[m]}(x^r)=\binom rm x^{r-m}.
+\]
+It is defined over every $R$. When $m!$ is invertible,
+$\partial^{[m]}=\partial^m/m!$. Over $\FF_p$, however,
+$\partial^{[p]}(x^p)=1$ while $\partial^p(x^p)=0$.
+The principal-parts algebra retains the operator lost by repeated ordinary
+differentiation.
+\end{example}
+
+For clarity, an $R$-linear map $D:M\to N$ has order at most zero if it is
+$A$-linear. Inductively it has order at most $n$ if every commutator
+\[
+ [D,a](m)=D(am)-aD(m)
+\]
+has order at most $n-1$. The zero map has order at most $-1$. The universal
+property of principal parts is
+\begin{equation}
+ \Hom_A(P^n_{A/R}(M),N)\simeq\Diff^n_{A/R}(M,N),
+ \qquad \phi\longmapsto\phi\circ j^n_M.
+ \label{eq:principal-parts-universal}
+\end{equation}
+This is the module version of the construction in
+\citet[IV$_4$, 16.7.2--16.7.5 and 16.8.1--16.8.4]{EGAIV4};
+the elementary affine formulation is also
+\citet[Section 10.133, Lemmas 10.133.3 and 10.133.9]{StacksPrincipalParts}.
+
+\proofidea
+Before taking a quotient, the only possible map is
+$a\otimes m\mapsto aD(m)$. Multiplication by
+$1\otimes b-b\otimes1$ changes its value to $a[D,b](m)$.
+A product of $n+1$ such differences therefore acts through an iterated
+commutator of length $n+1$. The order condition says exactly that this
+vanishes. Conversely, factorization through the quotient forces these
+commutators to vanish. This proves both existence and uniqueness and
+explains why the order is encoded by a power of the diagonal ideal.
+Composition adds orders: commuting a product of two operators with a
+scalar expands into the two commutators, and induction gives an order
+bound $r+s$ for a composite of orders $r$ and $s$.
+
+For a scheme $X\to S$, the same definition is made with the diagonal in
+$X\times_S X$ and sheafified. In degree $q$ of its infinitesimal nerve,
+one uses the formal neighbourhood of the small diagonal in
+$X^{q+1}_S$. There are $q+1$ scalar maps from $\OO_X$, one for each
+vertex. Forgetting these different maps would make the face maps seem
+linear over a common copy of $\OO_X$ when they are not. The nerve is
+cosimplicial as a relative algebraic construction; a chosen vertex does
+not make all its maps maps of $\OO_X$-algebras.
+\hispassage{transport-two-actions}
+
+\subsection{A stratification, a connection, and the missing higher terms}
+
+Suppose for this subsection that $X\to S$ is smooth. Let
+$\widehat P_{X/S}$ be the formal completion of $X\times_S X$ along the
+diagonal, with projections $p_1,p_2$. A stratification on a finite locally
+free module $E$ is a compatible family of isomorphisms on the finite
+neighbourhoods, collectively written
+\[
+ \epsilon:p_2^*E\xrightarrow{\sim}p_1^*E.
+\]
+Its restriction to the diagonal is the identity. On the completion of
+$X\times_S X\times_S X$ it satisfies
+\begin{equation}
+ \epsilon_{12}\epsilon_{23}=\epsilon_{13}.
+ \label{eq:stratification-cocycle}
+\end{equation}
+Thus a comparison through an intermediate infinitesimal point gives the
+same answer as direct comparison. The inverse follows by interchanging
+the vertices. This definition also makes sense for more general modules,
+with care about completed pullbacks; finite local freeness is a convenient
+setting in which to see the formulas without those extra issues.
+
+On an \'etale coordinate chart with coordinates $x_1,\ldots,x_d$, write
+$u_i=y_i-x_i$. Smoothness identifies the completed diagonal locally with
+$\OO_X[[u_1,\ldots,u_d]]$. Expand
+\[
+ \epsilon(1\otimes e)=\sum_{\alpha\in\mathbf N^d}u^\alpha D_\alpha(e).
+\]
+This is a formal expansion; on an order-$n$ neighbourhood only the terms
+with $|\alpha|\le n$ occur. Linearity with respect to the right scalar
+action and the cocycle condition respectively give
+\begin{align}
+ D_\alpha(ae)&=\sum_{\beta+\gamma=\alpha}
+                    \partial^{[\beta]}(a)D_\gamma(e),
+                    \label{eq:stratified-leibniz}\\
+ D_\alpha D_\beta&=\binom{\alpha+\beta}{\alpha}D_{\alpha+\beta},
+ \qquad D_0=\id. \label{eq:stratified-iterativity}
+\end{align}
+Here $\partial^{[\beta]}$ is the multivariable Hasse derivative, and the
+binomial coefficient is the product of its one-variable counterparts.
+These identities can be checked by comparing the coefficients in
+$a(x+u)$ and in transport along displacements $u$ and $v$, where the
+total displacement is $u+v$. They are the coordinate content of
+\citet[IV$_4$, 16.11.2--16.11.3]{EGAIV4}.
+
+The coefficient of degree one defines
+\[
+ \nabla:E\longrightarrow E\otimes_{\OO_X}\Omega^1_{X/S},\qquad
+ \nabla e=\sum_iD_{e_i}(e)\otimes\dd x_i.
+\]
+Equation~\eqref{eq:stratified-leibniz} becomes the connection rule
+$\nabla(ae)=a\nabla e+e\otimes\dd a$. Equation
+\eqref{eq:stratified-iterativity} in two distinct coordinate directions
+implies that the operators $D_{e_i}$ commute. Equivalently, the curvature
+$\nabla^2:E\to E\otimes\Omega^2_{X/S}$ is zero. Such a connection is
+called integrable.
+
+\begin{theorem}[Transport over a rational base]
+\label{thm:connection-stratification-Q}
+Let $S$ be a scheme over $\QQ$ and let $X\to S$ be smooth. On finite
+locally free $\OO_X$-modules, giving a stratification is equivalent to
+giving an integrable $S$-connection. On a coordinate chart the inverse
+construction is
+\[
+ D_\alpha=\frac{\nabla_1^{\alpha_1}\cdots\nabla_d^{\alpha_d}}
+                  {\alpha_1!\cdots\alpha_d!}.
+\]
+\end{theorem}
+\resultstatus{Classical theorem; see
+\citet[Appendix, p.~357]{GrothCrystals1968}. The factorial operator
+calculation is developed in \citet[IV$_4$, 16.11.2 and 16.12.2]{EGAIV4}.}
+
+\proofidea
+Integrability makes the coordinate covariant derivatives commute.
+Their iterated Leibniz rule, divided by the factorials, gives
+\eqref{eq:stratified-leibniz}; their commutation gives
+\eqref{eq:stratified-iterativity}. The resulting Taylor operators therefore
+define an isomorphism satisfying the cocycle condition at every order.
+Conversely, iterativity forces precisely these operators once the
+degree-one part is known. The uniqueness makes the construction invariant
+under changes of \'etale coordinates, so the local constructions glue.
+Smoothness supplies the local coordinate description of the diagonal;
+the $\QQ$-structure supplies all denominators. A ring of characteristic
+zero such as $\ZZ$ does not supply these denominators. In the cited
+passage EGA explicitly uses the term characteristic zero to mean a scheme over
+$\QQ$; that convention is part of the hypothesis, not a license to
+replace it by the weaker ring-theoretic condition.
+
+\begin{example}[Two transports with the same connection]
+\label{ex:zero-connection-higher-stratification}
+Let $A=\FF_p[x]$, $E=A^2$, and choose a nonzero constant matrix $N$ with
+$N^2=0$, for example $N(e_2)=e_1$ and $N(e_1)=0$. Besides the canonical
+transport on the chosen basis, define transport by
+\[
+ \epsilon(1\otimes e)= (1+u^pN)e
+\]
+for constant basis vectors, extending by the right scalar rule. It is
+invertible, with inverse $1-u^pN$. Moreover
+\[
+ (1+u^pN)(1+v^pN)=1+(u+v)^pN,
+\]
+because $N^2=0$ and the characteristic is $p$. Hence it is a
+stratification to every order. Its degree-one coefficient is zero on
+the basis, exactly as for canonical transport, while its degree-$p$
+coefficient is $N$. The identity of the underlying module is horizontal
+for the two connections and is not a map of the two stratified modules.
+The forgetful functor to connections therefore loses morphism data. The
+example does not assert that the two objects are nonisomorphic: a change
+of basis involving $x^pN$ trivializes the displayed transport.
+\end{example}
+
+\begin{example}[An integrable connection which does not extend]
+\label{ex:connection-not-stratified}
+On $E=\FF_p[x]e$, take $\nabla(fe)=(f'+f)e\otimes\dd x$.
+It is integrable since there are no relative two-forms. If it came from
+an ordinary stratification, iterativity would imply
+$D_1^p=p!D_p=0$. But $D_1=\partial+1$, so
+\[
+ D_1^p=\partial^p+1=1
+\]
+on $\FF_p[x]$: every coefficient in a $p$-fold derivative contains a
+multiple of $p$. This contradiction is the simplest manifestation of a
+nonzero $p$-curvature obstruction. It also shows why the failure in the
+preceding example cannot be fixed merely by imposing integrability.
+\end{example}
+
+\subsection{Prolonging an operator requires an order shift}
+
+There is a second use for the completed diagonal. It converts a
+differential operator into a map compatible with transport. This does
+not mean that an order-$r$ operator acts on each fixed order-$n$
+neighbourhood. On the polynomial line, differentiation in the right
+coordinate sends $u^{n+1}$ to $(n+1)u^n$, so it need not preserve the
+ideal $(u^{n+1})$.
+
+The correct assertion has an index shift. If $D:M\to N$ has order at
+most $r$, applying $D$ in the last factor gives maps
+\begin{equation}
+ P^{n+r}_{A/R}(M)\longrightarrow P^n_{A/R}(N).
+ \label{eq:prolonged-order-shift}
+\end{equation}
+The same statement holds on the completion of every higher diagonal.
+To see the bound, move $D$ past a product of diagonal differences.
+Each commutator removes at most one difference and lowers the order
+of the operator by one. A product of $n+r+1$ differences therefore
+has image in the $(n+1)$st power of the target diagonal ideal. This
+argument is also valid for modules: use the diagonal ideal acting on
+$A\otimes_R M$ before taking its quotient.
+
+Equation~\eqref{eq:prolonged-order-shift} is a morphism of inverse
+systems, although it is not generally a map with the same index on
+both sides. After passing to an appropriate completion it is
+continuous. It is linear over the scalar actions belonging to the
+unchanged factors; it remains a differential operator with respect
+to the final scalar action. Thus completion does not make an
+operator linear over every copy of $A$.
+
+\begin{example}[Differentiation on a formal diagonal]
+For $M=N=A=R[x]$ and $D=\partial_x$, the prolonged map is
+$\partial_y$ on $R[x,y]$, hence $\partial_u$ in the left coordinates
+$(x,u)$. It is left $A$-linear and sends
+$A[u]/(u^{n+2})$ to $A[u]/(u^{n+1})$. It is not linear for the right
+action, since
+\[
+ \partial_y(yf)-y\partial_yf=f.
+\]
+This calculation determines both the one-step change of index and
+the scalar action with which linearity survives. It is the local
+model for the bounded-order correction in scan~059 of cote~7.
+\end{example}
+
+\subsection{The extra vertex and the resolution it supplies}
+
+We now distinguish cosimplicial degree from order by writing
+\[
+ P^q_n=A^{\otimes_R(q+1)}/J_q^{n+1},\qquad
+ J_q=\ker(A^{\otimes_R(q+1)}\longrightarrow A).
+\]
+For $q\ge0$, add a final vertex which is held fixed and set
+\[
+ Q^q_n(M)=P^{q+1}_n\otimes_{A,\mathrm{last}}M.
+\]
+There are $q+2$ vertices, including the fixed one. Before completion,
+the corresponding expression is
+$A^{\otimes_R(q+1)}\otimes_R M$. Its coface maps insert a $1$ among
+the first $q+1$ factors, leaving the coefficient factor at the end.
+The alternating sum of cofaces defines a differential $d_Q$.
+The augmentation is $M\to Q^0(M)$, $m\mapsto1\otimes m$.
+Here $Q^q(M)$ can mean the inverse system in $n$; when a limit is
+taken below, we say so explicitly.
+
+The resolution comes from an extra degeneracy: multiply
+the last ordinary factor into the coefficient module. With the
+sign compatible with the alternating coface convention, it is
+\begin{equation}
+ h_q(a_0\otimes\cdots\otimes a_q\otimes m)
+ =(-1)^q a_0\otimes\cdots\otimes a_{q-1}\otimes a_qm,
+ \label{eq:last-vertex-contraction}
+\end{equation}
+where $h_0(a_0\otimes m)=a_0m$ lands in augmented degree $-1$.
+The identities of insertion and multiplication give
+$d_Qh+hd_Q=\id$. For example, in degree zero,
+\[
+ d_Q(a\otimes m)=1\otimes a\otimes m-a\otimes1\otimes m,
+\]
+and therefore
+\[
+ h_1d_Q(a\otimes m)=-1\otimes am+a\otimes m,
+ \qquad d_Qh_0(a\otimes m)=1\otimes am.
+\]
+Their sum is the original tensor. In general all the terms away
+from the last vertex cancel in pairs; the last term is the identity.
+The maps preserve the diagonal filtrations, so this homotopy
+survives the finite neighbourhoods and the completion.
+
+The augmentation and homotopy are compatible with the final scalar
+action. The whole augmented resolution is not being asserted to be
+a complex of modules for one common left scalar action. This
+qualification matters: using a homotopy in the wrong linear category
+would erase the very transport that the construction is meant to
+record. Also, the homotopy need not commute with a differential
+operator acting on $M$. Its purpose is to resolve each term of a
+differential complex as an additive sheaf.
+
+The stationary sections of $Q^0(M)$ are those whose two transports
+to $Q^1(M)$ agree. Exactness at augmented degree zero identifies
+them with $M$. In the affine line example a stationary element is
+an expression coming from the last coordinate, $m(y)$; rewriting
+it as a formal Taylor series in $u$ does not change that origin.
+This explains why the formalized object can remember the original
+module together with its differential operators. It also explains
+the extra factor in the notation: deleting the fixed vertex would
+destroy the splitting.
+
+The sheaf version is local on $X$ and uses the completed small
+diagonals in the powers $X^{q+2}_S$. This construction underlies the
+\v Cech--Alexander description in
+\citet[\S5.1, pp.~336--337, and \S6.2, pp.~345--348]{GrothCrystals1968}.
+There is no general claim here that an arbitrary inverse limit is
+exact. The augmented resolution has an explicit compatible
+homotopy. Other interchanges of completion and cohomology still
+need a separate argument, such as a Mittag--Leffler condition or
+the use of derived inverse limits.
+
+\subsection{What cohomology can inherit from transport}
+
+Let $M^\bullet$ be a bounded-below complex of modules on $X$, whose
+differentials are $S$-linear differential operators of finite order.
+The order-shift construction makes $Q^p(M^q)$ into a bicomplex of
+inverse systems. With the usual total sign, its two differentials
+anticommute. We work either in these inverse systems with their
+derived realization, or in a completed setting where the indicated
+limits and cohomology agree. For example, the Noetherian coherent
+formalism used in the cited \v Cech--Alexander calculation supplies
+the completion statements when its hypotheses are satisfied.
+They are not consequences of the words ``finite order'' alone.
+
+The augmented rows have just been contracted, so their total
+complex represents $M^\bullet$ as a complex of additive sheaves.
+One filtration therefore gives
+\begin{equation}
+ \HH^n(X,M^\bullet)\simeq
+ \HH^n(X,\Tot Q^\bullet(M^\bullet)).
+ \label{eq:formalization-total}
+\end{equation}
+The other filtration is useful only after checking how cohomology
+behaves under the cosimplicial base changes. Put
+\[
+ V^q=\mathcal H^q(\widehat Q^0(M^\bullet)),
+\]
+where the hat denotes the justified completed realization just
+specified. Assume that formation of these cohomology sheaves
+commutes with all the pullbacks to the higher completed diagonals
+used in the construction. More explicitly, require that the
+natural maps from the pullbacks of $V^q$ to
+$\mathcal H^q(\widehat Q^p(M^\bullet))$ are isomorphisms, with the
+completion in each pullback interpreted in the same formalism.
+These are cohomology-and-base-change hypotheses. They hold, for
+example, when the relevant pullbacks are exact and commute with
+the completed realization. In a particular application flatness
+is one means of proving this, not a substitute for identifying the
+pullbacks concerned.
+
+Under these hypotheses the face maps induce a stratification on
+$V^q$. Let $C^\bullet_{\mathrm{str}}(V^q)$ denote the associated
+cosimplicial cochain complex on the infinitesimal nerve: a section
+on one vertex is pulled to the other vertices and compared by its
+stratification. Its alternating differential includes that
+comparison. Define
+\[
+ H^p_{\mathrm{str}}(X/S,V)=
+ \HH^p(X,C^\bullet_{\mathrm{str}}(V)).
+\]
+The second filtration of \eqref{eq:formalization-total} then gives
+\begin{equation}
+ E_2^{p,q}=H^p_{\mathrm{str}}(X/S,V^q)
+ \ \Longrightarrow\ \HH^{p+q}(X,M^\bullet).
+ \label{eq:stratified-formalization-ss}
+\end{equation}
+This is the conditional spectral sequence developed in scans
+011--014. Boundedness below makes the totalization first-quadrant
+after shifting degrees, so that each fixed total degree involves
+only finitely many relevant bidegrees. The remaining substantive
+condition is the formation of the vertical cohomology after
+base change, not merely the existence of two filtrations.
+
+If the $V^q$ vanish except for one $q_0$, the spectral sequence has
+a single row and yields
+\begin{equation}
+ \HH^n(X,M^\bullet)\simeq
+ H^{n-q_0}_{\mathrm{str}}(X/S,V^{q_0}).
+ \label{eq:single-row-stratified}
+\end{equation}
+The shift $n-q_0$ is forced by total degree. This formula says
+precisely when a complex of differential operators can be replaced,
+for cohomological purposes, by one stratified coefficient object.
+It does not assert such a replacement for every differential
+complex. The de~Rham complex over a rational base provides the
+central example because its formalized cohomology is concentrated
+in degree zero.
+\subsection{The formal Poincar\'e calculation}
+
+Let $S$ be a locally Noetherian scheme over $\QQ$, let $X\to S$ be
+smooth, and let $E$ be a finite locally free stratified module. The
+connection associated with its first-order transport extends to the
+complex
+\[
+ E\xrightarrow{\nabla}E\otimes\Omega^1_{X/S}
+  \xrightarrow{\nabla}E\otimes\Omega^2_{X/S}\longrightarrow\cdots.
+\]
+The extension is characterized by the graded Leibniz rule; its square
+is zero because the connection is integrable. We denote its
+hypercohomology by $H^*_{\dR}(X/S,E)$.
+
+After formalization along the diagonal, use the stratification to
+identify the coefficient module at the varying point with the one
+at the fixed point. On a smooth coordinate chart the resulting
+complex is the continuous relative de~Rham complex
+\begin{equation}
+ E\otimes_A A[[u_1,\ldots,u_d]]
+ \longrightarrow
+ E\otimes_A\Omega^1_{A[[u]]/A,\mathrm{cont}}
+ \longrightarrow\cdots.
+ \label{eq:formal-power-series-de-rham}
+\end{equation}
+The differential differentiates only the $u$-variables. This is a
+complex of completed modules or inverse systems: differentiation
+changes the order filtration and should not be read as a
+differential on a fixed quotient with the same truncation in
+every degree.
+
+Here is the calculation that makes it a resolution. The Euler
+vector field $\mathcal E=\sum_i u_i\partial_{u_i}$ gives a
+contraction $\iota_{\mathcal E}$ on differential forms. A monomial
+\[
+ u^\alpha\,\dd u_{i_1}\wedge\cdots\wedge\dd u_{i_q}
+\]
+has total weight $w=|\alpha|+q$. Cartan's identity specializes to
+\[
+ \dd\iota_{\mathcal E}+\iota_{\mathcal E}\dd
+ = w\,\id
+\]
+on this weight component. For $w>0$ define
+$h=w^{-1}\iota_{\mathcal E}$. Every positive-weight piece is
+contracted, while weight zero consists exactly of the coefficient
+module $E$ in degree zero. The contraction is meaningful on
+formal series because it acts separately in each total weight
+and continuously for the formal topology. Thus the cohomology
+of \eqref{eq:formal-power-series-de-rham} is $E$ in degree zero
+and zero in every positive degree. The transport identifications
+respect this statement, so these local computations glue.
+
+This calculation proves the concentration needed in
+\eqref{eq:single-row-stratified}; it also identifies the surviving
+coefficient with its original stratification. The classical
+comparison, including the passage from the cosimplicial
+calculation to the site, is
+\citet[Theorem 4.1, p.~334, and \S\S6.2--6.5,
+pp.~345--351]{GrothCrystals1968}.
+
+\begin{example}[The denominator is the obstruction]
+\label{ex:formal-integration-denominators}
+In one variable over a $\QQ$-algebra $A$, a formal one-form
+$\omega=\sum_{n\ge0}a_nu^n\dd u$ has the primitive
+\[
+ h\omega=\sum_{n\ge0}\frac{a_n}{n+1}u^{n+1}.
+\]
+The constant term of a primitive can be chosen arbitrarily;
+choosing it to be zero gives the contraction above. Over
+$\FF_p$, the coefficient of $u^{p-1}\dd u$ in a derivative is
+always zero, so that form gives a nonzero class. Moreover
+$u^p$ has derivative zero. Both the positive-degree exactness
+and the description of degree-zero horizontal sections fail.
+Over $\ZZ$, the class of $u^{p-1}\dd u$ is still not exact,
+although $p u^{p-1}\dd u=\dd(u^p)$ is exact. Thus even a
+torsion-free base of characteristic zero exhibits the missing
+denominator. Later sections will distinguish divided powers,
+which change the infinitesimal algebra, from weak completion,
+which changes the permitted growth of coefficients.
+\end{example}
+
+There is a comparison map even before smoothness and the rational-base
+assumption make it an isomorphism. The first-order projection of the
+diagonal ideal to $I/I^2\simeq\Omega^1_{X/S}$, followed by alternating
+products, maps the infinitesimal cochain complex to the de~Rham complex.
+Affinely, first transport the coefficient to vertex zero by the
+stratification. With that convention, its degree-$q$
+formula is
+\[
+ (a_0\otimes\cdots\otimes a_q)\otimes e
+ \longmapsto a_0e\otimes
+       \dd a_1\wedge\cdots\wedge\dd a_q.
+\]
+The formula factors through a finite order of the diagonal, so also
+through its completed system. In the first coface the coefficient is
+moved by the stratification; its first-order term supplies $\nabla e$.
+The other terms containing an inserted unit have differential zero.
+This verifies compatibility with the differentials; in degree zero
+it is exactly the identity that takes the stratified boundary to
+$\nabla$. The construction uses universal differentials and therefore
+does not require smooth coordinates. Passing to hypercohomology gives
+the canonical map
+\begin{equation}
+ H^i_{\mathrm{str}}(X/S,E)\longrightarrow H^i_{\dR}(X/S,E).
+ \label{eq:general-stratified-de-rham-map}
+\end{equation}
+This is the comparison singled out in scan~015, equivalently obtained
+there by mapping $E$ into the formalization of its de~Rham complex.
+The formal Poincar\'e calculation proves that this map is an
+isomorphism under the hypotheses already stated. Its construction
+alone says nothing about injectivity or surjectivity in other cases.
+
+\subsection{From transport to the infinitesimal site}
+
+An object of the ordinary infinitesimal site of $X/S$ is a
+nilpotent closed immersion $U\hookrightarrow T$, where $U$ is
+open in $X$ and $T$ is an $S$-scheme. Coverings are induced by
+open coverings of $T$. A crystal in modules assigns a module
+$E_T$ to each such thickening, with pullback isomorphisms
+\[
+ f^*E_T\xrightarrow{\sim}E_{T'}
+\]
+for morphisms $f:T'\to T$ of thickenings, compatibly with
+composition. The word crystal refers to this rigidity under
+change of thickening. In particular it asks for more than a
+family of modules without comparison maps.
+
+Consider first thickenings equipped with a retraction map
+$T\to X$ extending $U\hookrightarrow X$. A stratification
+specifies how to compare pullback along two such maps: their
+product $T\to X\times_S X$ lands in some infinitesimal
+neighbourhood of the diagonal, because the maps coincide on
+$U$. Three choices give the cocycle condition. When $X/S$ is
+smooth, such maps exist locally on $T$ by the infinitesimal
+lifting property. Pull back $E$ by a local choice and glue by
+these comparisons. This constructs a crystal, independent of
+the choices. Conversely, evaluating a crystal on the
+diagonal neighbourhoods and using its two pullback
+isomorphisms recovers a stratification. The construction also
+identifies morphisms: compatibility with transport is exactly
+what permits a map to descend through the local choices.
+
+The cohomological assertion needs the resolution in addition
+to this description of coefficients. The infinitesimal nerve
+of a smooth ambient space provides the
+\v Cech--Alexander complex computing the crystal's
+cohomology. Its augmented splitting is the extra-vertex
+calculation above. For an embedding into a smooth space one
+uses the completion of that ambient space along $X$; changing
+the embedding is handled by the product of two embeddings
+and the corresponding comparison of nerves. The Noetherian
+coherent hypotheses control the formal completions in this
+calculation. This is the mechanism of
+\citet[\S\S4.1--4.3 and 5.1]{GrothCrystals1968};
+\citet[Theorems 4.5--4.6, pp.~312--314]{Ogus1975}
+gives the comparison with differential-module cohomology in
+a formal Noetherian setting.
+
+\begin{theorem}[The smooth rational comparison]
+\label{thm:infinitesimal-de-rham-Q}
+Let $S$ be a locally Noetherian scheme over $\QQ$, let
+$X\to S$ be a smooth separated morphism of finite type, and
+let $E$ be a finite locally free crystal on the ordinary
+infinitesimal site of $X/S$. Write $E_X$ for its value on
+$X$, with its induced stratification and connection. There
+are natural comparison isomorphisms
+\[
+ H^i((X/S)_{\mathrm{inf}},E)
+ \simeq H^i_{\mathrm{str}}(X/S,E_X)
+ \simeq H^i_{\dR}(X/S,E_X).
+\]
+\end{theorem}
+\resultstatus{Classical comparison, used here in the stated smooth,
+finite locally free, locally Noetherian form; see
+\citet[Theorem 4.1 and \S6.5]{GrothCrystals1968}.}
+
+\proofidea
+Smoothness first supplies the local liftings that turn
+transport into a crystal. The infinitesimal nerve then
+computes its cohomology. Formalizing the de~Rham complex
+gives \eqref{eq:formal-power-series-de-rham}, whose
+positive-weight contraction identifies its sole cohomology
+module with $E_X$. The comparison is now the single-row
+case of \eqref{eq:stratified-formalization-ss}. Smoothness
+enters again in the power-series coordinates on the
+diagonal; the rational base enters in division by every
+positive weight; the finiteness assumptions place the
+completion and descent in the coherent formalism. No
+properness is needed for this comparison itself.
+
+\subsection{An elliptic curve separates the two cohomologies}
+
+The last page of the opening calculation asks what happens
+in positive characteristic even for smooth projective
+varieties. The question has a concrete answer. Let $k$ be an
+algebraically closed field of characteristic $p$, and let
+$C/k$ be an elliptic curve. Take the structure crystal on
+the ordinary infinitesimal site, with no divided powers.
+The relevant theorem of \citet[Corollary 4.7, p.~314]{Ogus1975},
+at Witt length one, gives
+\begin{equation}
+ H^i((C/k)_{\mathrm{inf}},\OO)
+ \simeq H^i_{\et}(C,\FF_p)\otimes_{\FF_p}k.
+ \label{eq:ogus-elliptic-inf}
+\end{equation}
+The hypotheses are satisfied: $C$ is proper, and a
+projective embedding places it in a smooth $k$-scheme.
+The source treats proper schemes embeddable in a smooth
+$W_n(k)$-scheme; the choice $n=1$ is all that is used here.
+Its conclusions are not being transferred to arbitrary
+nonproper schemes.
+
+We can compute the right side. The Artin--Schreier
+sequence on the \'etale site is
+\[
+ 0\longrightarrow\FF_p\longrightarrow\OO_C
+ \xrightarrow{F-1}\OO_C\longrightarrow0.
+\]
+The map on $H^0(C,\OO_C)=k$ is surjective, since the
+polynomial $T^p-T-a$ has a root in $k$. The vector space
+$H^1(C,\OO_C)$ has dimension one. In a choice of basis its
+semilinear Frobenius has the form $z\mapsto az^p$.
+For an ordinary elliptic curve $a\ne0$; for a supersingular
+one $a=0$. In the first case $az^p-z$ is surjective and
+has $p$ roots; its kernel is a one-dimensional
+$\FF_p$-vector space. In the second case it is $-z$, with
+zero kernel. Since $H^i(C,\OO_C)=0$ for $i\ge2$, the
+long exact sequence gives
+\[
+ \dim_k H^i((C/k)_{\mathrm{inf}},\OO)=
+ \begin{cases}
+ 1,&i=0,\\
+ 1,&i=1\text{ and }C\text{ is ordinary},\\
+ 0,&i=1\text{ and }C\text{ is supersingular},\\
+ 0,&i\ge2.
+ \end{cases}
+\]
+
+In contrast, the de~Rham cohomology of either elliptic
+curve has dimensions $1,2,1$ in degrees $0,1,2$.
+Here the Hodge-to-de~Rham calculation for a smooth proper
+curve gives the short exact sequence
+\[
+ 0\longrightarrow H^0(C,\Omega^1_{C/k})
+ \longrightarrow H^1_{\dR}(C/k)
+ \longrightarrow H^1(C,\OO_C)\longrightarrow0.
+\]
+The outside terms are each one-dimensional, and
+$H^1(C,\Omega^1_{C/k})\simeq k$ supplies degree two.
+One way to see the vanishing of the relevant induced
+differential is to use the trace description of
+$H^1(\Omega^1)$: the residue of an exact differential is
+zero, in every characteristic. Thus the discrepancy
+already occurs in a proper smooth example with finite
+cohomology, rather than only in a pathological completion.
+
+Why does infinitesimal cohomology pick out these smaller
+spaces? The proof in \citet[\S2 and \S3, especially
+Theorem 2.4 and Theorem 3.8]{Ogus1975} resolves
+horizontal sections by finite-order differential
+operators and identifies their successive stages with
+Frobenius-twisted data. Passing to the limit separates
+the stable part of Frobenius from the part eventually
+killed by iteration. For a finite-dimensional vector
+space, the descending sequence of images stabilizes;
+the resulting inverse system is Mittag--Leffler, so its
+first derived inverse limit vanishes. Frobenius is
+bijective on the stable part and nilpotent on the
+complementary quotient. In the elliptic example the
+stable part of $H^1(\OO_C)$ is the whole one-dimensional
+space in the ordinary case and zero in the
+supersingular case. Ogus's comparison with the
+\v Cech--Alexander complex then gives
+\eqref{eq:ogus-elliptic-inf}. This explains the
+mechanism, rather than only the dimensions.
+\hispassage{transport-elliptic-question}
+
+The first infinitesimal construction has therefore
+delivered a precise comparison and a precise boundary.
+Over a smooth rational base it recovers de~Rham
+cohomology. In characteristic $p$ ordinary transport
+detects a Frobenius-stable theory whose behaviour can
+already be seen on an elliptic curve. The next step is
+to determine which coefficient objects can be
+reconstructed from infinitesimal tests, including the
+coherence and flatness conditions that the smooth
+example does not test. Divided-power neighbourhoods
+will subsequently change the local integration
+calculation itself.

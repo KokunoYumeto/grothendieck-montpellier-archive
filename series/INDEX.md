@@ -8,6 +8,7 @@ the line **newest** below names the one to read.
   PDFs: [POST.pdf](first_versions/D_The_View_from_the_Gate/D_GATE_FINAL_20261204T1605Z/POST.pdf) (167 pp); [POST_WITH_HIS_TEXT.pdf](first_versions/D_The_View_from_the_Gate/D_GATE_FINAL_20261204T1605Z/POST_WITH_HIS_TEXT.pdf) (177 pp)
 - **I, Through the Trenches of the Elements** (fourth form (3-4 Dec)): newest **final** -> `first_versions/I_Through_the_Trenches_of_the_Elements/I_ELEMENTS_FINAL_20261204T1658Z`
   PDFs: [POST.pdf](first_versions/I_Through_the_Trenches_of_the_Elements/I_ELEMENTS_FINAL_20261204T1658Z/POST.pdf) (372 pp); [POST_WITH_HIS_TEXT.pdf](first_versions/I_Through_the_Trenches_of_the_Elements/I_ELEMENTS_FINAL_20261204T1658Z/POST_WITH_HIS_TEXT.pdf) (394 pp)
+- **II, The Climb to the Motives**, second run: its drafted units at checkpoint 65 -> `first_versions/II_The_Climb_to_the_Motives/II_MOTIVES_2_checkpoint_65_20261206T2138Z/book` (list: `first_versions/II_The_Climb_to_the_Motives/II_MOTIVES_2_checkpoint_65_20261206T2138Z/book/README.md`)
 - **II, The Climb to the Motives** (fourth form (3-4 Dec); second run): newest **checkpoint 34** -> `first_versions/II_The_Climb_to_the_Motives/II_MOTIVES_2_checkpoint_34_20261205T1629Z`
 - **II, The Climb to the Motives** (the pilot (3 Dec; first form)): newest **final** -> `first_versions/II_The_Climb_to_the_Motives/II_MOTIVES_FINAL_20261203T1949Z`
   PDFs: [POST.pdf](first_versions/II_The_Climb_to_the_Motives/II_MOTIVES_FINAL_20261203T1949Z/POST.pdf) (96 pp)

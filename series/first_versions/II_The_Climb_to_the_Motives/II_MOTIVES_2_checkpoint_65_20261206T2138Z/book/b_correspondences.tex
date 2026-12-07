@@ -1,0 +1,917 @@
+\section{Correspondences, traces, and what a cycle class remembers}
+\label{sec:correspondences}
+
+A morphism acts on cohomology in two directions: classes pull back, while
+proper maps push them forward. A class on a product combines these two
+operations. It can therefore act as a morphism even when no map of
+varieties produces it. The decisive construction is to compose such
+classes by integrating over the common factor. Once that construction is
+understood, the diagonal supplies identity maps, traces recover adjoints,
+and products of a single variety become a system controlled by finite sets.
+Abelian varieties provide a particularly transparent test: their entire
+cohomology comes from degree one, so one can calculate exactly what a
+correspondence remembers and where integral information is lost.
+
+\sourceplace{11}{003--048}
+\sourceplace{14}{076--091}
+
+We begin over a field $k$, with smooth projective varieties of pure
+dimension. Chow groups have rational coefficients unless another
+coefficient ring is displayed. Cohomological formulas use a Weil
+cohomology with its products, cycle map, trace, K\"unneth isomorphism, and
+Poincar\'e duality. These are hypotheses on the realization. They are
+not assertions that the Chow groups themselves satisfy K\"unneth or
+perfect duality.
+
+\subsection{Composition by integrating the middle factor}
+
+For varieties $X$ and $Y$, of dimensions $d_X$ and $d_Y$, put
+\[
+ \operatorname{Corr}^{r}(X,Y)
+   =\CH^{d_X+r}(X\times Y)_{\QQ}.
+\]
+The integer $r$ records the change in cohomological degree. A class
+$u\in\operatorname{Corr}^{r}(X,Y)$ induces
+\begin{equation}\label{eq:b-cor-action}
+ T_u:H^i(X)(j)\longrightarrow H^{i+2r}(Y)(j+r),
+ \qquad
+ T_u(\alpha)=(p_Y)_*\bigl(\operatorname{cl}(u)\,p_X^*\alpha\bigr).
+\end{equation}
+The twist is part of the formula: a codimension-$c$ cycle has class in
+$H^{2c}(c)$, and integration over a $d_X$-dimensional factor removes
+degree $2d_X$ and twist $d_X$.
+
+For $u\in\operatorname{Corr}^{r}(X,Y)$ and
+$v\in\operatorname{Corr}^{s}(Y,Z)$, define
+\begin{equation}\label{eq:b-cor-compose}
+ v\circ u=(p_{XZ})_*
+    \bigl(p_{YZ}^*v\cdot p_{XY}^*u\bigr)
+       \in\operatorname{Corr}^{r+s}(X,Z).
+\end{equation}
+All projections in this expression are named by their coordinates.
+The product has codimension $d_X+r+d_Y+s$ on $X\times Y\times Z$;
+the pushforward lowers codimension by $d_Y$. Thus the answer has the
+announced degree. Smoothness makes the intersection product available,
+and projectivity makes the projection proper. The same construction
+works for homogeneous cohomology kernels of arbitrary parity, with the
+Koszul convention for products.
+
+\hispassagesetup{b-cor-composition}{\tikzcdset{ampersand replacement=}}
+\hispassage{b-cor-composition}
+
+\begin{proposition}[The correspondence category]
+\label{prop:b-cor-category}
+Composition \eqref{eq:b-cor-compose} is associative. The diagonal
+$[\Delta_X]\in\operatorname{Corr}^0(X,X)$ is an identity, and
+$T_{v\circ u}=T_vT_u$.
+\end{proposition}
+\resultstatus{Classical. The required product-projection base change and
+projection formulas give the construction and its proof; see
+\citet[Section 45.3, Lemmas 45.3.1--45.3.3]{BStacksCorr2026}.}
+
+\proofidea
+For three kernels $u$, $v$, and $w$, both parenthesizations become
+\[
+ (p_{XW})_*
+ \bigl(p_{ZW}^*w\cdot p_{YZ}^*v\cdot p_{XY}^*u\bigr)
+ \quad\text{on }X\times Y\times Z\times W.
+\]
+To obtain this expression, first move a pullback past the pushforward
+over the middle factor using the product square. Then move the
+remaining factor inside the pushforward using the projection formula.
+Functoriality combines the two integrations. This identifies the
+precise exchange identity that associativity needs.
+
+The unit is also an equality of kernels. In $X\times X\times Y$, the
+intersection with the pullback of $\Delta_X$ restricts the other kernel
+to the locus where the two $X$ coordinates agree. Projection from that
+locus to $X\times Y$ is an isomorphism. Its pushforward is therefore the
+original kernel. The other unit equation uses the same calculation at
+the $Y$ end. Applying the middle-factor calculation with one extra
+class $\alpha$ proves the assertion about actions. Proving only that
+$T_{\Delta_X}$ is the identity would not by itself prove a kernel
+identity in a theory whose realization is not faithful.
+
+\begin{example}[A graph and its transpose]
+\label{ex:b-cor-graphs}
+Let $f:X\to Y$. Its graph $\Gamma_f\subset X\times Y$ has codimension
+$d_Y$, so
+\[
+ [\Gamma_f]\in\operatorname{Corr}^{d_Y-d_X}(X,Y),
+ \qquad T_{[\Gamma_f]}=f_*.
+\]
+Indeed, for the graph embedding $i_f=(\id_X,f)$, the projection formula
+reduces the action to
+$(p_Y)_*(i_f)_*\alpha=f_*\alpha$.
+The transposed graph lies in $\operatorname{Corr}^0(Y,X)$ and acts by
+$f^*$. If $g:Y\to Z$, the two graph pullbacks on the triple product
+intersect on $(x,f(x),g(f(x)))$; projection to $X\times Z$ gives
+$[\Gamma_{gf}]$. Thus forward graphs compose covariantly in the graded
+category, while transposed graphs give the usual degree-zero
+contravariant convention.
+\end{example}
+
+The degree convention matters when dimensions differ. A graph does not
+become a degree-zero forward correspondence merely by being a graph.
+The contravariant graph convention used in
+\citet[Lemma 45.3.4]{BStacksCorr2026} is obtained here by transposition.
+
+For a homogeneous cohomology kernel $u$, let $\,{}^tu$ be pullback by the
+factor interchange. With the product order in
+\eqref{eq:b-cor-compose},
+\[
+ {}^t(v\circ u)=(-1)^{|u||v|}\,{}^tu\circ{}^tv.
+\]
+Write $\langle a,b\rangle_X=\int_X ab$. The compatible adjunction is
+\begin{equation}\label{eq:b-cor-transpose}
+ \langle\beta,T_u\alpha\rangle_Y
+   =(-1)^{|u||\beta|}
+     \langle T_{{}^tu}\beta,\alpha\rangle_X.
+\end{equation}
+Both sides are integrals on $X\times Y$; the sign occurs when $\beta$
+passes $u$. Algebraic cycle kernels have even degree, so their displayed
+signs are $+1$. Even degree for geometric pushforwards does not remove
+the signs of arbitrary odd cohomology kernels.
+
+\subsection{Pushforward as an adjoint of the trace}
+
+The preceding identities suggest an algebraic question. If pullback is
+known, how much of pushforward is already forced by the trace? Let $R$
+be a commutative ring and let $A$ be a finite projective graded
+commutative $R$-algebra. A trace
+$\kappa_A:A\to R$ of degree $-D_A$ is called perfect when
+\[
+ A\longrightarrow\Hom_R(A,R),\qquad
+ a\longmapsto\bigl(x\longmapsto\kappa_A(xa)\bigr)
+\]
+is an isomorphism with the appropriate grading shift. Cohomology of a
+smooth proper variety has $D_A=2d_X$. In the tensor constructions below
+these trace degrees are even, as they are in that geometric example.
+
+Suppose $f^*:B\to A$ is a unital graded algebra map. Perfectness gives
+a unique map $f_*:A\to B$ satisfying
+\begin{equation}\label{eq:b-cor-adjoint}
+ \kappa_B(bf_*a)=\kappa_A(f^*b\,a)
+ \qquad(a\in A,\ b\in B).
+\end{equation}
+Its degree is $D_B-D_A$. No condition that $f^*$ preserve the traces is
+imposed. The trace of a pulled-back class and the trace of the original
+class usually have different degrees.
+
+\hispassage{b-cor-trace}
+
+This definition explains three formulas at once. Applying
+\eqref{eq:b-cor-adjoint} twice proves functoriality of adjoints. Taking
+$b=1$ gives $\kappa_Bf_*=\kappa_A$. Testing against an arbitrary
+$c\in B$ gives the left projection formula
+\[
+ f_*(f^*b\,a)=b\,f_*a.
+\]
+If $\delta=D_B-D_A$ and homogeneous elements are written with the
+factor from $B$ on the right, the same statement becomes
+\[
+ f_*(a f^*b)=(-1)^{\delta|b|}(f_*a)b.
+\]
+There are two interchanges: $b$ passes $a$ before applying the left
+formula, and passes $f_*a$ afterwards. Their total sign is
+$(-1)^{|b|(|a|+|a|+\delta)}$. In the geometric situation $\delta$ is
+even. This is why the sign-free projection formula there is compatible
+with the failed odd-degree tensor calculation that the manuscript
+crosses out before restricting its setting.
+
+One can locate the tensor-product discrepancy just as explicitly.
+Temporarily allow arbitrary trace degrees, and let
+$f^*:B\to A$ and $g^*:D\to C$ have trace adjoints of degrees
+$\delta_f=D_B-D_A$ and $\delta_g=D_D-D_C$.
+Give the tensor-product algebras their graded multiplication, but use
+the ordinary product trace
+$\kappa_{A\otimes C}(a\otimes c)=\kappa_A(a)\kappa_C(c)$,
+and similarly for $B\otimes D$. Then
+\begin{equation}\label{eq:b-cor-tensor-push}
+ (f\times g)_*(a\otimes c)
+ =(-1)^{\delta_f(D_C-|c|)}\,f_*a\otimes g_*c.
+\end{equation}
+Indeed, test the adjunction against $b\otimes d$. The two graded
+multiplications contribute respectively
+$(-1)^{|d|(|a|+\delta_f)}$ and $(-1)^{|d||a|}$.
+Whenever the second trace is nonzero, $|d|+|c|=D_C$, which gives
+exactly the displayed correction. If one instead uses the graded
+tensor of the two pushforward maps, its value already includes
+$(-1)^{\delta_g|a|}$. Using graded tensors for the traces contributes
+the further constant signs $(-1)^{D_A D_C}$ and
+$(-1)^{D_B D_D}$ on their nonzero values. These choices explain why
+moving a sign from one tensor convention to another changes the
+intermediate formulas. Formula~\eqref{eq:b-cor-tensor-push} is the
+ordinary-trace convention of the final correction on scan~029.
+Its correction disappears when $\delta_f$ is even; all the trace
+degrees in the geometric tensor constructions of this section are even.
+
+Perfectness can be weakened, but it cannot simply be omitted. Let
+$\phi_A(a)(x)=\kappa_A(xa)$ and define $\phi_B$ similarly. An adjoint
+exists precisely when the functional
+\[
+ b\longmapsto\kappa_A(f^*b\,a)
+\]
+belongs to $\im(\phi_B)$ for every $a$. It is unique if $\phi_B$ is
+injective. Thus an injective pairing gives uniqueness, while
+surjectivity onto the necessary functionals supplies existence. This
+separates the nondegenerate and perfect hypotheses in the manuscript's
+more general category of algebras with integration.
+
+One can instead specify a morphism by a pair $(f^*,f_*)$ satisfying the
+projection formula and trace compatibility. This permits nonperfect
+pairings, but now the pushforward is extra data. In either description,
+an algebra isomorphism need not preserve its trace.
+If $f^*$ is an algebra isomorphism, the projection formula determines
+$f_*$ from $\sigma=f_*1$:
+$f_*a=(f^*)^{-1}(a)\sigma$. Thus the pair is an isomorphism precisely
+when $\sigma$ is a unit. The pairs with $\sigma=1$ are those for which
+the two maps are inverse. Keeping the broader bivariant category is
+useful because constructions with algebras need not preserve a perfect
+pairing.
+
+\begin{example}[Changing the trace changes the adjoint]
+\label{ex:b-cor-gauge}
+Take one finite projective $R$-algebra $A$ and an invertible central
+degree-zero element $\sigma$. Give a second copy $B$ the trace
+$\kappa_B(y)=\kappa_A(y\sigma^{-1})$. For the algebra map
+$f^*:B\to A$ that is the identity on elements, the adjoint is
+$f_*a=\sigma a$, because
+\[
+ \kappa_B(b\sigma a)=\kappa_A(ba).
+\]
+Thus $f_*1=\sigma$. The condition $f_*1=1$ picks out the
+trace-compatible isomorphisms; it is not automatic for isomorphisms of
+the underlying algebras.
+\end{example}
+
+There is a useful warning about exchange. Draw a commutative square of
+four objects $X',X,Y',Y$, with arrows
+$q:X'\to X$, $f':X'\to Y'$, $f:X\to Y$, and $p:Y'\to Y$.
+Give every object the algebra $\QQ$ in degree zero and every pullback
+the identity. Give $X'$ trace $2\,\id$ and the other three objects trace
+$\id$. Equation \eqref{eq:b-cor-adjoint} makes pushforward along an
+arrow the ratio of its source trace to its target trace. All arrows
+are isomorphisms in this trace-adjoint category, and the square is
+Cartesian. Nevertheless,
+\begin{equation}\label{eq:b-cor-exchange-counterexample}
+ p^*f_*=\id,\qquad f'_*q^*=2\,\id.
+\end{equation}
+Cartesianity of an abstract square does not force the geometric
+exchange axiom. The fourfold proof of
+Proposition~\ref{prop:b-cor-category} works because its particular
+product square has that axiom. The scalar example is an elementary
+test of the axioms: exchange must be supplied by the geometry or imposed
+as an additional compatibility.
+
+The use of addition can also be separated from these multiplicative
+identities. Scan~019 proposes retaining only graded sets $M^i$ with
+products $M^i\times M^j\to M^{i+j}$, a unit, and paired pullback and
+pushforward maps satisfying projection identities. To encode the
+parity corrections, it adds bijections
+$\sigma_i:M^i\to M^i$ with $\sigma_i^2=\id$ and
+$\sigma_i=\id$ for even $i$, together with an integration degree
+$D_M$ prescribing the degree difference of pushforward.
+For a graded algebra the intended example is
+$\sigma_i(x)=(-1)^i x$.
+This is a proposal for a multiplicative axiomatization: the page does
+not specify all compatibilities of the involutions with products and
+the paired maps, or prove a reconstruction theorem for such objects.
+The complete algebra formalism above therefore supplies the setting
+in which the signs have actually been justified, while preserving
+the more general question asked by the manuscript.
+
+\subsection{All powers of one variety and the finite-set structure}
+
+Fix $X$ and index its powers by finite sets. Put
+$A_I=H^*(X^I)$, including $A_{\varnothing}=R$. A function
+$f:I\to J$ defines
+\[
+ d_f:X^J\longrightarrow X^I,\qquad
+ (x_j)_{j\in J}\longmapsto(x_{f(i)})_{i\in I},
+\]
+and hence maps $d_f^*:A_I\to A_J$ and $(d_f)_*:A_J\to A_I$.
+All functions are involved, not just order-preserving maps in the
+simplicial category. Permutations act through the graded symmetry.
+The function from a two-element set to a singleton gives the diagonal
+of $X$, whose pullback is multiplication; the function from the empty
+set to a singleton gives $X\to\Spec k$, whose pullback is the unit and
+whose pushforward is the trace.
+
+The manuscript singles out the case in which external products give
+\begin{equation}\label{eq:b-cor-special}
+ A_{I\amalg J}\simeq A_I\otimes_R A_J,\qquad
+ A_{\varnothing}=R.
+\end{equation}
+With compatible product traces and perfect pairings, this system is
+reconstructed from $A=A_{\{1\}}$, its multiplication $\mu$, unit, and
+trace $\kappa$. Every pullback multiplies the tensor factors belonging
+to each fibre of $f$. Its adjoint applies the iterated comultiplication
+to each nonempty fibre and applies $\kappa$ at a coordinate of $J$
+having empty fibre. The comultiplication
+$\delta:A\to A\otimes_R A$ is the trace adjoint of $\mu$.
+
+The algebra behind this assertion is the Frobenius relation
+\[
+ \delta\mu=(\mu\otimes1)(1\otimes\delta)
+          =(1\otimes\mu)(\delta\otimes1),
+\]
+together with the counit equations. Associativity of $\mu$ and
+perfectness identify the two adjoints giving coassociativity of
+$\delta$. Conversely these identities express the compatibility
+needed to contract a connected string of multiplication and trace
+operations. The finite-set generator argument reduces a function to
+a permutation followed by multiplication within each fibre.
+\citet[Sections 2.4.1--2.4.12 and 3.3, especially Theorem 3.3.11]{BKockNotes}
+gives the algebraic and finite-set constructions. Here they are used
+to explain the manuscript's system of cohomology rings, rather than to
+assert a K\"unneth theorem for every cycle theory.
+
+\begin{example}[The complete two-dimensional calculation]
+\label{ex:b-cor-dual-numbers}
+Take $A=\QQ[t]/(t^2)$, with $|t|=2$, $\kappa(1)=0$, and
+$\kappa(t)=1$. The trace matrix in the basis $(1,t)$ is
+$\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$.
+The adjoint of multiplication is
+\[
+ \delta(1)=1\otimes t+t\otimes1,\qquad
+ \delta(t)=t\otimes t.
+\]
+For instance, pairing $\delta(1)$ against $1\otimes t$ gives $1$,
+the same answer as applying $\kappa$ to $1\cdot t$.
+The two counit equations can be checked on the basis:
+$(\kappa\otimes1)\delta(1)=1$ and
+$(\kappa\otimes1)\delta(t)=t$, with the same result at the other end.
+Coassociativity sends $1$ on either side to
+\[
+ 1\otimes t\otimes t+t\otimes1\otimes t+t\otimes t\otimes1
+\]
+and sends $t$ to $t\otimes t\otimes t$. The bimodule equation follows
+by multiplying $\delta(1)$ by $t$ in either factor.
+
+There is also a complete kernel calculation. For
+$u=a+bt_1+ct_2+dt_1t_2\in A\otimes A$, integration over the first
+factor gives
+\[
+ T_u(1)=b+dt,\qquad T_u(t)=a+ct,\qquad
+ [T_u]_{(1,t)}=
+ \begin{pmatrix}b&a\\d&c\end{pmatrix}.
+\]
+Thus every $2\times2$ matrix has a unique kernel. The diagonal kernel
+$t_1+t_2$ gives the identity, $t_1$ and $t_2$ project to $\QQ1$ and
+$\QQ t$, multiplication by $t$ has kernel $t_1t_2$, and the lowering
+map $t\mapsto1$, $1\mapsto0$ has kernel $1$. Kernel composition is
+ordinary matrix multiplication in these coordinates.
+\end{example}
+
+The word \emph{special} in \eqref{eq:b-cor-special} concerns K\"unneth and
+the empty-set value. It must not be confused with the different
+Frobenius-algebra normalization $\mu\delta=\id$. In the example,
+\[
+ \mu\delta(1)=2t,\qquad \mu\delta(t)=0.
+\]
+This is the Euler element of the trace algebra, not the identity.
+Geometric diagonal self-intersections likewise produce an Euler class.
+Consequently one must not impose exchange for every Cartesian
+finite-set diagram as though every corresponding geometric
+intersection were transverse.
+
+Nor does the value at a singleton determine an arbitrary system on
+finite sets. Let $\Pi(I)$ be the finite set of partitions of $I$, and
+put $B_I=\QQ^{\Pi(I)}$ with pointwise product and trace the sum of its
+values. A function $f:I\to J$ pulls a partition of $J$ back to a
+partition of $I$. Pullback of functions along this map defines
+$B_I\to B_J$; summing over its fibres is its trace adjoint. These maps
+are functorial and satisfy the projection formula. But
+$B_{\{1\}}=\QQ$, whereas $B_{\{1,2\}}=\QQ^2$, since a two-element
+set has two partitions. The external-product map
+$\QQ\otimes\QQ\to\QQ^2$ is the diagonal inclusion. It is not an
+isomorphism. This example pinpoints the hypothesis excluded by
+\eqref{eq:b-cor-special}; it does not contradict a reconstruction
+theorem that explicitly assumes that hypothesis.
+
+There is a useful finite criterion for a stable family on these powers.
+Let $A_n\subset H^*(X^n)$ be unital subalgebras, stable under coordinate
+permutations, with $A_0=R$. It suffices to require pullback and
+pushforward stability for coordinate projections
+$p:X^{n+1}\to X^n$ and pushforward stability for elementary
+repeated-coordinate embeddings $d:X^n\to X^{n+1}$.
+The missing pullback by $d$ follows from the same conditions:
+choose a coordinate projection with $pd=\id$, and compute
+\[
+ d^*\alpha=p_*\bigl(\alpha\cdot d_*1\bigr).
+\]
+Every map between finite sets factors into a permutation, elementary
+injections, and elementary surjections. Contravariantly, the induced
+map between powers therefore factors into coordinate projections and
+repeated-coordinate embeddings. All its pullbacks and pushforwards
+preserve the family. External products follow by pulling the factors
+to a common power and multiplying; conversely, multiplication is
+diagonal pullback of an external product.
+
+The same criterion can be expressed with kernels: require external
+products, the graphs of the elementary structural maps, and
+$T_u(A_n)\subset A_m$ for $u\in A_{n+m}$. The target here must be
+$A_m$; containment only in the ambient $H^*(X^m)$ would be vacuous.
+Graph actions recover the structural maps. Their graphs include
+the diagonal units, and the pull--multiply--push formula proves
+closure under composition. Thus the kernels form a tensor-stable
+correspondence subcategory containing all finite-set structural
+maps. This proves the equivalence contemplated on scan~040 without
+reducing the indexing category to order-preserving maps.
+
+\subsection{Stable classes, geometric generators, and multilinear operations}
+
+The kernel language also characterizes which classes form a theory
+closed under geometry. Suppose $B(X)\subset A(X)$ is a family of
+$R$-submodules containing the units. The conditions that it be closed
+under products, pullbacks, and proper pushforwards can be expressed
+using graphs, external products, and kernel actions:
+\[
+ [\Gamma_f]\in B(X\times Y),\qquad
+ B(X)\boxtimes B(Y)\subset B(X\times Y),\qquad
+ T_u(B(X))\subset B(Y)\quad(u\in B(X\times Y)).
+\]
+From the geometric conditions, graphs are pushforwards of $1$ and
+external products are products of pullbacks. Conversely, graph
+actions give pushforward, graphs of factor interchanges permit
+transposition, and transposed graph actions give pullback. Pulling an
+external product back by the diagonal gives multiplication. These
+are explicit implications, not a separate axiom for every imaginable
+operation.
+
+Intersections of such families again satisfy the conditions, so a
+smallest stable family exists. When every integral closed subvariety
+under consideration has a smooth projective resolution that is
+generically of degree one, the classes $f_*1$ span the algebraic
+classes additively. For a resolution
+$\widetilde Z\to Z\hookrightarrow X$, the pushforward of its
+fundamental class is $[Z]$. This identifies the smallest stable
+subtheory in a Weil realization with the image of the cycle map under
+that resolution hypothesis. It does not say that the literal set of
+individual $f_*1$ is a ring.
+
+Already on a point over an algebraically closed field, effective
+zero-dimensional smooth proper sources give nonnegative integer
+degrees. A subring containing $1$ also contains $-1$. Positive
+dimensional sources contribute zero to the degree-zero pushed unit.
+The required additive closure is therefore visible in the smallest
+example. With rational coefficients one takes the rational span.
+
+A kernel on $X_1\times\cdots\times X_n\times Y$ defines an $n$-linear
+operation
+\[
+ (\alpha_1,\ldots,\alpha_n)\longmapsto
+ (p_Y)_*\left(u\,\prod_{i=1}^n p_i^*\alpha_i\right).
+\]
+Integrating a shared intermediate factor composes such operations.
+The construction remains multilinear when the substituted operations
+use disjoint input variables. Repeating a variable changes the
+problem: the bilinear operation $(x,y)\mapsto xy$ becomes
+$x\mapsto x^2$ on the diagonal, and
+$(x+y)^2-x^2-y^2=2xy$ over $\QQ$. It is generally quadratic, not a
+linear operation closed under the same one-input composition law.
+
+This gives an explicit construction of the stable extension requested
+on scan~025. The parity scope of the formula needs to be specified.
+One may take an even stable subtheory $A'\subset A$ and arbitrary
+sets of seed classes $E_X\subset A(X)$, possibly empty. Alternatively,
+take a graded stable subtheory $A'$ and homogeneous seed classes;
+in this case take the generated family among graded submodules.
+For a kernel
+$u\in A'(X_1\times\cdots\times X_n\times Y)$, write
+$T_u(e_1,\ldots,e_n)$ for the operation just defined. Then the
+smallest stable $R$-submodule family containing $A'$ and every $E_X$
+is
+\begin{equation}\label{eq:b-cor-seed-extension}
+ B(Y)=A'(Y)+
+ \operatorname{span}_R
+ \left\{T_u(e_1,\ldots,e_n):
+ \begin{array}{l}
+ n\geq1,\quad e_i\in E_{X_i},\\
+ u\in A'(X_1\times\cdots\times X_n\times Y)
+ \end{array}\right\}.
+\end{equation}
+The diagonal kernel puts each seed in $B(X)$, and $A'$ supplies the
+units. Composing with graph kernels proves pullback and pushforward
+stability. To multiply two displayed generators, first use the
+external product of their kernels on two disjoint seed tuples, then
+pull their two output factors back along the diagonal of $Y$.
+The resulting kernel is still in $A'$ and represents their product.
+In the even-kernel case no interchange sign occurs. In the homogeneous
+case the Koszul signs are scalars absorbed by the span, and kernels
+may first be decomposed into their homogeneous pieces.
+This also permits the same seed class to be used in several slots;
+it does not assert linearity in that repeated class. Bilinearity
+extends the argument to the indicated spans. Finally any stable
+family containing $A'$ and the seeds contains every such external
+product, multiplication by its kernel, and pushforward, so it
+contains the right-hand side. This proves minimality as well as
+closure. The additive span is essential in the algebra setting,
+just as it was for the geometric generators $f_*1$.
+For arbitrary inhomogeneous seeds in a theory with odd kernels, this
+argument does not silently supply parity closure. If the desired
+extension is graded, apply the construction to the homogeneous
+components of those seeds. An ungraded extension with odd kernels
+requires its parity convention to be specified separately.
+
+The abstract formalism is useful even when its perfect special case
+fails. Chow groups carry their ordinary pullback, intersection, and
+proper pushforward, but their pairing can have a radical and their
+external products need not be isomorphisms. For $K_0$ of perfect
+complexes on a smooth proper variety, the Euler characteristic is a
+trace and the derived projection formula gives the corresponding
+adjunction identity; perfectness of that pairing is a separate
+question.
+
+The distinction between kernels and their actions is concrete. On an
+elliptic curve $E/\CC$, choose a nontorsion point $P$. The divisor
+$[P]-[0]$ is nonzero in
+$\CH^1(E)_{\QQ}=\Pic(E)\otimes\QQ$, because its degree-zero line bundle
+is nontorsion. Its cohomology class is zero: in $H^2(E,\QQ(1))$ a
+divisor class is determined by its degree. As a kernel from a point to
+$E$, this is a nonzero Chow correspondence with zero cohomological
+action. Thus an identity of all cohomological operators need not be
+an identity of Chow kernels. Relations among geometric diagonals must
+be tested at the cycle level; that is the next use of the finite-set
+formalism.
+
+\subsection{The cohomological comparison behind the exchange formalism}
+
+Seven interleaved leaves in the abelian-variety packet develop a
+different part of the foundations: how a chosen site's \v Cech
+complexes compute derived cohomology. Their mathematical point fits
+the warning \eqref{eq:b-cor-exchange-counterexample}. A comparison
+formula requires the correct acyclicity and compatibility hypotheses;
+it does not follow from the names of the functors.
+
+\sourceplace{14}{077, 079, 082, 084, 086, 088, 090}
+
+Let $\mathcal E$ be a topos, let $\mathcal A$ be a ring object, and let
+$M$ be an $\mathcal A$-module. For an object $U$ write $H^q(U,M)$ for
+the derived functors of sections over $U$. If
+$\mathcal U=(U_i\to U)$ is an epimorphic family, its \v Cech complex
+has degree-$p$ term
+\[
+ \prod_{i_0,\ldots,i_p}
+ M(U_{i_0}\times_U\cdots\times_U U_{i_p})
+\]
+and differential the alternating sum of the restriction maps.
+Resolving $M$ injectively and taking the resulting double complex
+gives the Cartan--Leray spectral sequence for this family.
+
+There are two different \v Cech groups to distinguish. For one cover,
+the spectral sequence involves the cohomology of its nerve. Passing
+to the filtered limit over covering sieves gives
+\begin{equation}\label{eq:b-cor-cech}
+ E_2^{p,q}=\check H^p(U,\mathcal H^q(M))
+       \Longrightarrow H^{p+q}(U,M),
+\end{equation}
+where $\mathcal H^q(M)$ is the presheaf
+$V\mapsto H^q(V,M)$ on the chosen site. The higher presheaves
+$\mathcal H^q(M)$ have zero associated sheaf. Thus
+$\check H^0(U,\mathcal H^q(M))=0$ for $q>0$.
+The edge maps from \v Cech to derived cohomology are isomorphisms in
+degrees $0$ and $1$, and injective in degree $2$. More generally, if
+the presheaves $\mathcal H^i(M)$ vanish for $0<i<n$, the maps are
+isomorphisms through degree $n$ and injective in degree $n+1$.
+These assertions concern the limit over covers, not every single
+cover separately. They are the published form of the draft
+calculation; see \citet[Expos\'e V, Corollaries 3.3--3.4]{BSGA4V}.
+
+Let $\mathcal S$ be a topologically generating family in $\mathcal E$.
+Call $M$ $\mathcal S$-acyclic if $H^q(U,M)=0$ for every
+$U\in\mathcal S$ and $q>0$. On a site this is equivalent to the
+vanishing of its positive \v Cech groups on every representable object.
+One implication follows by collapsing \eqref{eq:b-cor-cech}; the other
+uses the same spectral sequence inductively in the first possible
+nonzero degree. Taking $\mathcal S$ to consist of all topos objects
+gives the intrinsic property called \emph{flasque} in SGA~4. It is
+equivalent to vanishing of the positive \v Cech cohomology of every
+epimorphic family, not merely those displayed in a particular basis
+\citep[Expos\'e V, Propositions 4.3 and Corollary 4.5]{BSGA4V}.
+
+\begin{example}[A basis can hide higher cohomology]
+\label{ex:b-cor-site-acyclicity}
+Let $G=C_2$ and let $\mathcal E$ be the topos of $G$-sets. The free
+transitive $G$-set $G$ is a generator, and the slice topos
+$\mathcal E/G$ is equivalent to sets. Consequently every abelian
+$G$-module is acyclic over this one basis object: sections there
+forget the $G$-action, an exact functor. For the trivial module
+$M=\FF_2$, however,
+\[
+ H^1(\mathcal E,M)=H^1(C_2,\FF_2)=\FF_2.
+\]
+A normalized cocycle is determined by its value on the generator;
+the relation $g^2=1$ imposes $2a=0$, and all coboundaries vanish for
+the trivial action. Thus this basis-acyclic module is not flasque.
+The cover $G\to1$ and its nerve recover the group-cohomology
+calculation. The missing cohomology is a feature of the terminal
+object, which the chosen basis did not include.
+\end{example}
+
+There is a second distinction: flasque need not mean injective. In
+the topos of sets, sections over a set $U$ are a product of copies of
+the coefficient group, and this functor is exact. Every abelian
+group is therefore flasque in the topos sense. The group $\ZZ$ is
+not injective: the map $2\ZZ\to\ZZ$ sending $2$ to $1$ cannot extend
+to a homomorphism $\ZZ\to\ZZ$.
+
+The interleaved draft also compares module cohomology with cohomology
+of the underlying abelian sheaf. Their \v Cech complexes are
+identical. For an injective $\mathcal A$-module, the preceding
+comparison shows successively that the underlying abelian sheaf is
+acyclic for sections over every object. Applying an injective
+module resolution therefore computes both derived functors and gives
+\[
+ H^q(U,M)\simeq H^q(U,\underline M).
+\]
+The reason is acyclicity of the underlying objects, not a claim that
+forgetting the module structure always preserves injectivity
+\citep[Expos\'e V, Corollary 3.5]{BSGA4V}.
+
+Finally, for a morphism of topoi
+$u:\mathcal E\to\mathcal E'$, inverse image preserves the finite
+limits and epimorphic families in the nerve. Adjunction identifies
+the \v Cech complex of $u_*M$ with that of $M$ on the pulled-back
+family. Hence $u_*$ preserves flasque objects. If
+$u^*(\mathcal S')\subset\mathcal S$, it carries
+$\mathcal S$-acyclic objects to $\mathcal S'$-acyclic objects; the
+general proof uses the vanishing of $R^qu_*M$ and the Leray spectral
+sequence \citep[Expos\'e V, Proposition 4.9]{BSGA4V}.
+
+In the draft's site formulation, one needs the compatibility actually
+used by this nerve argument. A functor taking covering families to
+covering families suffices if every covering sieve has a refining
+family whose iterated fibre products are representable on both sites
+and whose canonical comparison maps are isomorphisms. The two
+\v Cech complexes then agree term by term, and acyclicity on the
+target implies acyclicity on the source. Preservation of all fibre
+products is a convenient sufficient case. Continuity by itself must
+not replace these intersection and covering conditions.
+
+\subsection{Abelian cohomology is exterior algebra}
+
+Return to algebraic geometry. Let $A$ be an abelian variety of
+dimension $g$ over an algebraically closed field, and let
+$\ell\ne\operatorname{char}k$. Its Tate module and rational Tate
+space are
+\[
+ T_\ell A=\varprojlim_n A[\ell^n](k),\qquad
+ V_A=T_\ell A\otimes_{\ZZ_\ell}\QQ_\ell.
+\]
+The first is free of rank $2g$. The fundamental cohomological
+calculation is
+\begin{equation}\label{eq:b-cor-abelian-exterior}
+ H^1_{\et}(A,\ZZ_\ell)=\Hom_{\ZZ_\ell}(T_\ell A,\ZZ_\ell),
+ \qquad
+ H^i_{\et}(A,\ZZ_\ell)=
+       \bigwedge\nolimits^i H^1_{\et}(A,\ZZ_\ell).
+\end{equation}
+These identifications are natural for homomorphisms and cup products.
+
+\resultstatus{Classical integral theorem for $\ell$ invertible in the
+ground field; see \citet[Theorem 12.1, pp.~55--56]{BMilne2008}.}
+
+The first identity is the relation between degree-one cohomology and
+the compatible finite \'etale $\ell$-power coverings of $A$.
+Addition makes cohomology a connected graded Hopf algebra.
+The Hopf-algebra degree bound says that $\dim H^1\leq2g$; equality
+forces all generators to have degree one and their squares to vanish,
+since a surviving square would produce a class above the top degree
+$2g$. The Tate-module injection saturates this bound over $\QQ_\ell$.
+Applying the same bound modulo $\ell$ and comparing the coefficient
+exact sequences rules out integral torsion and gives the integral
+exterior algebra. Thus passing to rational coefficients is not
+what creates the exterior-algebra description. The input is the
+structure of the abelian variety and its multiplication maps.
+
+The trace gives
+$\bigwedge^{2g}V_A\simeq\QQ_\ell(g)$. Contracting against this
+determinant line rewrites \eqref{eq:b-cor-abelian-exterior} as
+\begin{equation}\label{eq:b-cor-exterior-homology}
+ H^i_{\et}(A,\QQ_\ell)
+   \simeq\bigwedge\nolimits^{2g-i} V_A(-g).
+\end{equation}
+This uses the canonical trace of each abelian variety separately.
+Comparing the traces of $A$ and $A^\vee$ through the Poincar\'e
+pairing also involves an ordering sign. The manuscript explicitly
+leaves that comparison to be checked on scan~078. The ordered
+Poincar\'e-kernel calculation in the section on Fourier transformation
+in Chow groups will make the comparison; the diagram alone does
+not fix its sign.
+% Exact cross-reference home in the full assembly: sec:fourier-chow.
+
+For a homomorphism $f:A\to B$, with $\dim B=h$, pullback is the
+exterior algebra of the dual of $V_f:V_A\to V_B$. Its trace adjoint is
+\[
+ f_*:H^i(A)\longrightarrow H^{i+2(h-g)}(B)(h-g).
+\]
+Under \eqref{eq:b-cor-exterior-homology}, this is exactly
+\begin{equation}\label{eq:b-cor-abelian-push}
+ \bigwedge\nolimits^{2g-i}V_f\,(-g):
+ \bigwedge\nolimits^{2g-i}V_A(-g)
+ \longrightarrow
+ \bigwedge\nolimits^{2g-i}V_B(-g).
+\end{equation}
+The target twist is $-h+(h-g)=-g$. This calculation accounts for
+both the exterior exponent and the dimensional shift; replacing
+$2g-i$ by a fixed $2g-1$ would only describe the degree-one case.
+
+\begin{example}[Multiplication on an elliptic curve]
+\label{ex:b-cor-multiplication}
+For $[m]:A\to A$, the map on $V_A$ is multiplication by $m$. Thus
+$[m]^*$ acts on $H^i$ by $m^i$, while $[m]_*$ acts by $m^{2g-i}$.
+For an elliptic curve the three pushforward scalars, in degrees
+$0,1,2$, are $m^2,m,1$. For $m\ne0$, their products with the
+pullback scalars are all the degree $m^2$. The calculation remains
+valid for an inseparable multiplication map: degree and trace, not
+the number of geometric kernel points, enter proper pushforward.
+\end{example}
+
+\subsection{Fundamental classes, rational subspaces, and integral lattices}
+
+Let $C$ be the image abelian subvariety of $f:A\to B$. If
+$\dim C<g$, the cycle-theoretic pushforward of the fundamental cycle
+of $A$ is zero, because the image has smaller dimension. The
+exterior map in \eqref{eq:b-cor-abelian-push} gives the same answer:
+$\bigwedge^{2g}V_f=0$. If $\dim C=g$, the map $A\to C$ is an
+isogeny and
+\begin{equation}\label{eq:b-cor-pushed-unit}
+ f_*1=\deg(A\to C)\,[C].
+\end{equation}
+The degree includes the inseparable part.
+
+There is a precise recognition statement behind this formula. A
+nonzero decomposable element
+$w\in\bigwedge^r V$ determines the rational subspace
+\[
+ W=\{v\in V:v\wedge w=0\}.
+\]
+If $w=w_1\wedge\cdots\wedge w_r$, this is the span of the $w_i$:
+extend them to a basis and compare the independent exterior basis
+vectors. Via Poincar\'e duality, the class of an abelian subvariety
+$C\subset B$ gives precisely its determinant line
+$\bigwedge^{2\dim C}V_C$ inside $\bigwedge^{2\dim C}V_B$.
+Consequently a nonzero class \eqref{eq:b-cor-pushed-unit} determines
+the rational image of $V_f$.
+
+\hispassage{b-cor-lattice}
+
+It does not determine the integral image of $T_\ell f$.
+Take an elliptic curve $E$ and the isogenies of $E^2$
+\[
+ f=\operatorname{diag}(\ell,1),\qquad
+ g=\operatorname{diag}(1,\ell).
+\]
+Both have degree $\ell^2$, so both send $1$ to $\ell^2$ in
+$H^0(E^2,\QQ_\ell)$. But their images on
+$T_\ell(E^2)=T_\ell E\oplus T_\ell E$ are
+\[
+ \ell T_\ell E\oplus T_\ell E,\qquad
+ T_\ell E\oplus\ell T_\ell E,
+\]
+which are different sublattices. Both span the entire rational Tate
+space. Moreover, if $m$ is prime to $\ell$, $[m]$ is an automorphism
+of $T_\ell A$, of index one, while its degree is $m^{2g}$. A Tate
+lattice index measures the $\ell$-part of the degree; it cannot
+recover the other prime factors. The coefficient of the pushed
+fundamental class retains the full degree, but it still does not
+specify the sublattice.
+
+Graphs retain more information. The class of
+$\Gamma_f\subset A\times B$ determines the rational Tate subspace
+\[
+ V_{\Gamma_f}=\{(v,V_fv):v\in V_A\}.
+\]
+Projection to the first factor is an isomorphism, so this subspace
+recovers $V_f$ itself. The faithfulness theorem
+\[
+ \Hom(A,B)\otimes\ZZ_\ell
+      \hookrightarrow
+ \Hom_{\ZZ_\ell}(T_\ell A,T_\ell B)
+\]
+then recovers the actual homomorphism. Only injectivity is needed;
+this is not the much stronger assertion that every equivariant Tate
+module map is algebraic. The elementary factorization underlying
+faithfulness says that a homomorphism vanishing on $A[\ell^n]$
+factors through $[\ell^n]$; finite generation and separation of
+$\Hom(A,B)$ finish the argument
+\citep[Theorem 10.15 and Lemma 10.16, pp.~49--50]{BMilne2008}.
+
+The same reasoning recognizes abelian subvarieties themselves. If
+$C,D\subset B$ have the same rational Tate subspace, the composite
+$C\to B\to B/D$ has zero Tate map, hence is zero by faithfulness.
+Therefore $C\subset D$, and equality of dimensions gives $C=D$.
+This is a rational recognition statement about geometric subobjects,
+consistent with the failure to recognize the image of an isogeny as
+an integral sublattice.
+
+\subsection{Divisor correspondences and the two products on an abelian variety}
+
+For a line bundle $L$ on $A$, define
+\[
+ \phi_L:A\longrightarrow A^\vee,\qquad
+ a\longmapsto t_a^*L\otimes L^{-1}.
+\]
+The theorem of the square makes this a homomorphism. Its kernel as a
+construction on $\Pic(A)$ is $\Pic^0(A)$, so it embeds the
+N\'eron--Severi group into $\Hom(A,A^\vee)$
+\citep[Corollary 10.18]{BMilne2008}.
+Under biduality the homomorphism satisfies
+$\phi_L^\vee=\phi_L$. The alternating object associated with a
+divisor is instead its cohomological form
+\[
+ c_1(L)\in
+ \bigwedge\nolimits^2 H^1(A,\QQ_\ell)(1)
+   =\Hom\!\left(\bigwedge\nolimits^2 V_A,\QQ_\ell(1)\right).
+\]
+The Weil pairing identifies this form with the pairing induced by
+$\phi_L$, with the chosen pairing convention. Calling the
+homomorphism itself anti-self-dual would confuse the graded
+alternation of $H^1$ with duality of abelian varieties.
+The square law and Poincar\'e construction are developed in
+\citet[Section 8(i)--(vi) and Section 13]{BMumford1974};
+the Tate-pairing comparison is stated in
+\citet[Section 13, Proposition 13.2]{BMilne2008}.
+
+For two abelian varieties there is an especially useful mixed part:
+\begin{equation}\label{eq:b-cor-mixed-ns}
+ \frac{\operatorname{NS}(A\times B)}
+ {p_A^*\operatorname{NS}(A)+p_B^*\operatorname{NS}(B)}
+       \simeq\Hom(A,B^\vee).
+\end{equation}
+To see the construction, first divide a line bundle on $A\times B$
+by the pullbacks of its restrictions to the two coordinate axes.
+Its restrictions there become trivial. Each fibre over $A$ is then
+algebraically trivial on $B$, and the normalized family gives a map
+$A\to B^\vee$ sending $0$ to $0$. Rigidity makes it a homomorphism.
+Conversely, pull back the normalized Poincar\'e bundle along that
+homomorphism. These operations are inverse after quotienting by the
+two factor classes. The universal property includes families over
+nonreduced parameter schemes; it is not merely a bijection on
+closed points.
+This also realizes the manuscript's proposed characterization of the
+dual through mixed divisor classes: it is the abelian variety representing
+the normalized degree-zero line-bundle families. Duality preserves
+dimension, and dimensions add under products. On Tate modules its
+pairing is $V_{B^\vee}\simeq V_B^\vee(1)$, equivalently
+$H^1(B^\vee)\simeq H^1(B)^\vee(-1)$.
+
+K\"unneth places its cycle class in the mixed summand
+$H^1(A)\otimes H^1(B)(1)$ of $H^2(A\times B)(1)$.
+The perfect Weil pairing identifies this summand with
+$\Hom(V_A,V_{B^\vee})$. Thus the mixed divisor construction and the
+degree-one Tate operator are the same linear datum in two languages.
+The block homomorphism of an abelian variety and its dual is
+self-dual, while the corresponding degree-one exterior form has
+opposite off-diagonal blocks. The two conventions agree once the
+graded interchange is accounted for.
+In particular, a rational $\ell$-adic mixed class is algebraic exactly
+when its associated map belongs to the image of
+$\Hom(A,B^\vee)\otimes\QQ_\ell$. This describes the algebraic subspace;
+it does not assert that every linear map of Tate spaces comes from a
+homomorphism. The final question on this leaf asks for an algebraicity
+criterion but stops before giving a proposed condition. The
+identification above supplies its precise divisor-theoretic setting,
+without completing that unfinished question by an invented hypothesis.
+
+Finally, addition $m:A\times A\to A$ supplies the Pontryagin product
+\[
+ \alpha*\beta=m_*(\alpha\times\beta),\qquad
+ \CH^p(A)*\CH^q(A)\subset\CH^{p+q-g}(A).
+\]
+Its unit is the zero-point class $[0]$. Intersection instead has
+unit $[A]$ and adds codimensions. On points,
+$[a]*[b]=[a+b]$: the product cycle on $A\times A$ is one point and
+addition maps it with degree one to $a+b$. On cohomology the exterior
+algebra description makes these products explicit through pullback
+by addition and its trace adjoint.
+At the two ends of the ring of cycles modulo algebraic equivalence,
+$C^0(A)=\ZZ[A]$ and $C^g(A)\simeq\ZZ$ by degree. All points have the
+same algebraic-equivalence class because translation supplies a
+connected family joining their classes. The unit identifies the
+first group functorially for pullback; the top-degree identification
+interacts with a finite pullback by multiplication by its degree.
+It is therefore not a degree-preserving identification for arbitrary
+isogenies.
+
+The graph assignment nevertheless is not additive. For
+homomorphisms $f,g:A\to B$, pullback on $H^1$ satisfies
+$(f+g)^*=f^*+g^*$, because addition on degree one is primitive.
+On $H^0$, every pullback sends $1$ to $1$, whereas the sum of two
+pullbacks sends $1$ to $2$. Therefore the transposed graph of
+$f+g$ cannot equal the sum of the two transposed graphs. The linear
+information occurs in the degree-one component, and exterior powers
+reconstruct the remaining components nonlinearly.
+
+The cycle-equivalence chart that follows these calculations raises a
+different question: which relations among cycles preserve which of
+these constructions, and how large are the resulting groups?
+Rational, algebraic, homological, numerical, and Albanese equivalence
+must then be kept distinct. The chart's undefined intermediate
+symbol is not needed for any assertion above. What the present
+calculation establishes is the point from which that comparison
+starts: perfect cohomological realizations admit an exact kernel
+calculus, while integral cycle classes and Chow correspondences
+retain information that its operators may forget.
