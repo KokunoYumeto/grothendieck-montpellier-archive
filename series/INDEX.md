@@ -18,6 +18,7 @@ the line **newest** below names the one to read.
 - **IV, The Detour through Combinatorial Geometry** (second form (3 Dec)): newest **final** -> `first_versions/IV_The_Detour_through_Combinatorial_Geometry/IV_COMBINATORIAL_FINAL_20261203T2038Z`
   PDFs: [POST.pdf](first_versions/IV_The_Detour_through_Combinatorial_Geometry/IV_COMBINATORIAL_FINAL_20261203T2038Z/POST.pdf) (111 pp); [POST_WITH_HIS_TEXT.pdf](first_versions/IV_The_Detour_through_Combinatorial_Geometry/IV_COMBINATORIAL_FINAL_20261203T2038Z/POST_WITH_HIS_TEXT.pdf) (118 pp)
 - **V, The Crossing of Tame Country** (fourth form (3-4 Dec)): newest **checkpoint 08** -> `first_versions/V_The_Crossing_of_Tame_Country/V_TAME_checkpoint_08_20261204T1954Z`
+  PDFs: [POST.pdf](first_versions/V_The_Crossing_of_Tame_Country/V_TAME_checkpoint_08_20261204T1954Z/POST.pdf) (437 pp); [POST_WITH_HIS_TEXT.pdf](first_versions/V_The_Crossing_of_Tame_Country/V_TAME_checkpoint_08_20261204T1954Z/POST_WITH_HIS_TEXT.pdf) (467 pp)
 - **VI, The Pursuit of Stacks** (fourth form (3-4 Dec)): newest **final** -> `first_versions/VI_The_Pursuit_of_Stacks/VI_STACKS_FINAL_20261204T1615Z`
   PDFs: [POST.pdf](first_versions/VI_The_Pursuit_of_Stacks/VI_STACKS_FINAL_20261204T1615Z/POST.pdf) (314 pp); [POST_WITH_HIS_TEXT.pdf](first_versions/VI_The_Pursuit_of_Stacks/VI_STACKS_FINAL_20261204T1615Z/POST_WITH_HIS_TEXT.pdf) (326 pp)
 - **W, Notes from the Camp** (fourth form (3-4 Dec)): newest **checkpoint 10** -> `first_versions/W_Notes_from_the_Camp/W_CAMP_checkpoint_10_20261204T2122Z`
@@ -26,7 +27,7 @@ the line **newest** below names the one to read.
 
 Each tome's newest return; checkpoints are work in progress, a final is the finished tome. Since 7 December 2026 one run, `SERIES_TOMES_REST`, writes every tome in turn, continuing Tomes II.A and II.B from their own runs' checkpoints; where it holds a tome, its checkpoint is that tome's newest.
 
-- **TOME_II_A**: newest **the series run's checkpoint 05 (20261207T1544Z)** -> `tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_05_20261207T1544Z`
-  PDFs: [TOME.pdf](tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_05_20261207T1544Z/TOME.pdf) (203 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_05_20261207T1544Z/TOME_WITH_HIS_TEXT.pdf) (216 pp)
+- **TOME_II_A**: newest **the series run's checkpoint 06 (20261207T1608Z)** -> `tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_06_20261207T1608Z`
+  PDFs: [TOME.pdf](tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_06_20261207T1608Z/TOME.pdf) (203 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_06_20261207T1608Z/TOME_WITH_HIS_TEXT.pdf) (216 pp)
 - **TOME_II_B**: newest **its own run's checkpoint 21 (20261206T0749Z)** -> `tomes/TOME_II_B/checkpoint_21_20261206T0749Z`
   PDFs: [TOME.pdf](tomes/TOME_II_B/checkpoint_21_20261206T0749Z/TOME.pdf) (480 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_B/checkpoint_21_20261206T0749Z/TOME_WITH_HIS_TEXT.pdf) (485 pp)
