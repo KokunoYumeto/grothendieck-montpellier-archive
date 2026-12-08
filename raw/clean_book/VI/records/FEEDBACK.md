@@ -482,3 +482,15 @@ Independent reader actually viewed06_6,12_1/12_2 and01_6 for star height, prime 
 Root viewed guide04_2 and04_7 beside the117/004 Hom detail. They support following a distinct under-stroke and not manufacturing an overbar or extending an underline to the arguments. Guide09_4 was viewed for the separate unresolved two-stroke word-sign before un complexe; it has not yet been used to settle that occurrence.
 
 Root viewed08_2,20_1 and20_4 beside the113/013 contracted words, terminal t and mono endings. The crossed final t is visible in the adverb. The dot guide prevents treating every detached dark mark as punctuation: the first mono dot remains open between a stop and reduced final o. The same images do not certify a final s in either later mono occurrence. Same-page enlarged observations helped more than grammatical agreement.
+
+
+## Continuation57 source-comparison feedback
+
+Same-page controls changed the assessment where an isolated crop misled:135/008 first/last product arguments and135/017 Ext degree retain the existing readings after comparison. The second135/008 group letter lacks the hook visible in two actual G controls, so C|G remains qualified. Guide pictures were actually viewed by the native readers and are individually hash-bound in their reports; their illustrative forms did not override local ink. The19/065 provisional prose segmentation was withdrawn after wider word grouping. Truncated or misframed image outputs were kept out of target-reading credit. The135/048 raised-mark case requires explicit visible uncertainty rather than a flag that leaves an apparently certain plain label.
+
+
+## Continuation58 source-method feedback
+
+The triangle a required visible uncertainty in the source because two raised ink marks remain unexplained. In the158/016 B case, a closed loop with descending tail differs from a separate ordinary comma; cancellation must be assessed separately from letter identity. The old mere-comma observation was withdrawn, and the draft's hidden cancelled-g treatment remains uncommitted while a bounded visible alternative is evaluated. Whole native geometric coverage alone supplies no FULL_READ credit. Own-ID crops and source-only sealing remain distinct from later theory-aware comparison.
+
+The158 limit review confirms the importance of specifying the diagram shape and empty-case assumptions. Its second fibre lacks a terminal object, and the finite example is not a bifibration; neither missing condition is silently generalized away. For the powerset argument, admitting the empty subset is an explicit hypothesis, not an ink-based decision on the overwritten native mark.

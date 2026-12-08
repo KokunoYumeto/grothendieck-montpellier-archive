@@ -3562,3 +3562,22 @@ Before capture49, helper34/051 was also integrated (16 original IDs). Root34/063
 ## Continuation 46: review before checkpoint 50 and repair intake
 
 The native inserted-reference crop on 34/096, compared with clear references on 34/087 and 34/089, resolved the final digit as four; an independent image-only second reading agreed. The paired reference correction is separately journaled. The wider context on 34/101 showed that a long descending stroke belonged to the inserted upper French word rather than the canceled lower word. The latter remains uncertain. All eight root targets on 34/104 were individually displayed and neutrally described, but incoming 008/009 arrived before classification, so they remain undecided. The repair pass takes precedence over further reading, with its incomplete status recorded separately.
+
+## 2026-12-08 — 21/018 native rechecks and40/026 base arguments
+
+On21/018, guides05/08 kept cancellation fragments distinct from reconstructed words; guide06 plus actual same-page prime comparison changed the favored open alternative to dot first; guide13 kept its semantic role open. Guide15 helped avoid assigning frame or overwrite strokes to complete letters. Initial locator errors were corrected using the full native contexts before any final reading credit. On40/026, the new short-foot same-page X comparator prevented a definite-Y verdict; the two arguments remain open X|Y. The algebraic counterexample is conditional and does not resolve the ink.
+
+
+##43/149 targeted native rechecks
+
+On 2026-12-08T10:59:19.906234+00:00, entries05,08 and18 were consulted with images05_7,08_2,08_9 and18_2 actually displayed. Own same-page comparisons support only two initial d fragments; the word-end examples do not expose a separate e/s in either long tail. The letter-construction and struck-writing examples helped keep missing joins explicit. Three category-word comparators and mathematical G comparators did not certify the central detached return. No whole old phrase or independent slot boundary was reconstructed. Candidate exposure and the three-image peer are disclosed in the page observation records.
+
+
+## Root native reviews completed before checkpoint65
+
+On45/032,05/img05_7 prevents completing a cancelled letter,06/img06_8 requires retaining detached high marks without inventing their attachment, and15/img15_3 supports one-position notation without claiming stroke chronology. None supplies an unread literal. On35/004,15text andimg15_1were actually compared with the own final-digit detail and preceding6: the shared dark walls do not expose an earlier4,5or0. The same-position note preserves that limit and no external date is used. These entries document actual guide use, not extra reading credit.
+
+
+## Native comparisons before checkpoint66
+
+The026 private review actually displayed guides07_7,15_1,07_3,05_7,06_8,08_4,16_2 and19_2 after reading their relevant entries. These comparisons distinguish continuous and separately tailed letters, mixed positions, cancellation strokes, attached small marks, compressed word skeletons, script forms and separate word groups. They do not supply a hidden literal or settle026 before its packet is finalized. The029 root peer viewed only its two initial-target windows and the own-page comparator; the comparator filename was provisional and its displayed word was explicitly identified as idéaux.

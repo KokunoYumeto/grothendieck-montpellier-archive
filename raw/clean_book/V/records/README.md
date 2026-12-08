@@ -1,6 +1,6 @@
-# Current continuation status
+# Current checkpoint status
 
-See README_CP42.md and PROGRESS_CP42.json for the restored current state and message009: the formatting pass and repair hold have ended; Part A continues. Earlier checkpoint records remain historical.
+See README_CP47.md and PROGRESS_CP47.json. All81 lost post45 original decisions have been faithfully reconstructed and integrated;23 further originals are completed. Current canonical count is5,153, with9,298 remaining. Active058/060 evidence remains uncredited.
 
 ---
 

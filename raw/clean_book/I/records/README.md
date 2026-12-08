@@ -2,50 +2,48 @@
 
 ## Current instruction and progress
 
-Updated 2026-12-08T04:39:06.058257+00:00. Incoming messages001–013 have been taken in. Under013, Part A proceeds in the original TODO order, with page groups kept together and the755 explicitly named native rechecks included. Only page-local mathematical notation is repaired when the page is open. The separate formatting pass is stopped, and no outstanding repair blocks a new decision.
+Updated 2026-12-08T13:55:47.382518+00:00. Incoming001–013 have been taken in. The fresh listing in TELEGRAM_CHECK_67_65.json found no higher message. Part A continues in original TODO order with page groups together and the755 specified native rechecks merged into the queue. The separate formatting pass remains stopped. Page-local changes accompany their native reading.
 
-There are 18,936 decision rows: 18,813 of20,800 original TODO places,109 accepted supplemental rows and14 EXTRA rows. 1,987 original places remain. The continuation holds829 newly integrated original/EXTRA rows beyond checkpoint45; required existing-row rechecks do not increase that total. Both language trees hold all2,690 pages. The531 carried FULL_READ entries cover506 required first-only pages; no new full-page reading is claimed in this continuation.
+There are18,943 decision rows: 18,813 of20,800 original places,109 accepted supplemental rows and21 EXTRA rows. 1,987 originals remain. Required existing-row rechecks do not increase these totals. Both language trees retain2,690 pages. The531 carried FULL_READ rows cover506 required first-only pages; no new full-page credit is claimed.
 
-## Work since checkpoint54
+## Work since checkpoint66
 
-The explicit recheck list has 190 of755 completed, an increase of98. 565 remain. REPAIR.tsv holds29,516 events, an increase of441; these are edit/check records, not additional manuscript places.
+The explicit list has540 of755 completed, an increase of16;215 remain. REPAIR.tsv holds31,243 events, an increase of86. Current journals hold13,361 French and15,875 English rows. There are12,770 remaining marks and5,385 reading flags. Crop counts and repair events are not additional manuscript places.
 
-| Page | Existing records rechecked | Saved target/detail crops | REPAIR entries |
+| Page | Existing records rechecked | Saved crops | REPAIR entries |
 |---|---:|---:|---:|
-| 31/043 | 21 | 57 | 113 |
-| 63/078 | 2 | 8 | 14 |
-| 31/045 | 6 | 10 | 12 |
-| 63/084 | 3 | 9 | 10 |
-| 31/051 | 6 | 17 | 17 |
-| 63/099 | 3 | 6 | 6 |
-| 63/098 | 10 | 31 | 42 |
-| 126/002 | 3 | 9 | 6 |
-| 63/100 | 23 | 59 | 88 |
-| 126/004 | 3 | 7 | 6 |
-| 126/006 | 3 | 6 | 6 |
-| 126/007 | 4 | 9 | 8 |
-| 126/024 | 1 | 5 | 2 |
-| 126/032 | 10 | 25 | 42 |
+| 29/015 | 6 | 19 | 45 |
+| 29/042 | 1 | 4 | 2 |
+| 161-4/026 | 8 | 20 | 37 |
+| 29/046 | 1 | 5 | 2 |
 
-Every listed packet has an applied receipt with exact before-row, source and crop hash guards. Supporting layout views can also remain in the private work folders. Crop-file counts include repeated details of one place and are not independent reading counts. Source edits and current public journal values remain paired in French and English.
+Applied receipts establish completion. Every packet retains neutral observations, native-view scope, candidate exposure and exact source guards. The streaming integrator validates all current-row replacements before committing; historical REPAIR and journal prefixes remain unchanged. No original TODO, EXTRA or FULL_READ decision was added this interval.
 
-The31/043,31/045 and31/051 reviews preserve the unresolved cancellations and literal punctuation; a follow-on at31/043 repairs only the individual discriminators. The63/078 and63/084 reviews correct local layer/trace descriptions without filling missing letters. The63/098,099 and100 packets preserve separately visible partial letters, ordinary punctuation and the literal equality strokes while leaving obscured bodies unread. Their actual source changes and local mathematical delimiters remain paired in French and English. The126/002 and004 target reviews preserve their existing unresolved readings after new native detail and context views.
+On29/015 six records were rechecked using19 actual native images. A disclosed root peer viewed three of those candidate-exposed images. Only an internal suffix e in I-016007 is newly supported; the adjacent m and nt remain uncertain, and the complete word is not certified. Paired current journals and source lines preserve the partial form revête\unsure{m}e\unsure{nt}. One same-ID remaining component was added. All four final current-page proofs were actually displayed and passed, with no overfull boxes, missing characters, parser or normalization warnings.
 
-A separately recorded new EXTRA, EX-I46-126-002-LAYER, corrects the source's false serialization of a deleted T followed by a separate X. Native detail and an independent image-only review show one shared crossed position before underlined affine. Old T remains read; replacement X versus cancellation-only is open. Both languages now encode that uncertainty at the shared position. The associated old S only receives mathematical delimiters. Two small actual-style probes compiled without missing characters or overfull boxes; both final renderings were actually displayed. This adds one EXTRA and no original TODO, explicit755 or FULL_READ credit. See its exact application receipt and notes.
+On29/042 one beta mark remains open after four actual native views, including complete own-page comparators. On29/046 one R-style mark remains open after five actual native views; the letter body is clear but ordinary versus blackboard styling is unsettled. The first clipped comparator's limited scope is disclosed and a complete wider comparator was later displayed. Both paired source files are byte-identical to their before state on each page; the integrator's two source-file entries are exact guarded copies, not content changes. The042 initial private preparation normalized French line endings; its guard detected that and the final private source restored the exact original bytes. Neither page claims new proof or render credit.
 
-## Active work and retained drafts
+On161-4/026 eight records were rechecked with20 actual distinct native images and actual comparison-guide views. No new literal is certified. Six open readings and two indecipherable groups remain. The already retained Gamma is preserved; hidden X/argument guesses are replaced by descriptions of crossed shapes. Full-only notes describe the mixed E position and the cancelled group above an E exponent, without claiming a chronology or horizontal sequence. The existing prose-placement flag is qualified and its invalid low confidence value becomes the permitted possible value. No clear nearby E is silently attached to an unresolved phrase.
 
-Root continues68/036,043 and044. The helper continues68/046 using the verified recovered native image. The126/006,007,024 and032 reviews are integrated. The complete current merged queue is in `PART_A_MERGED_QUEUE_013.json`; the one supplemental required recheck is retained after the original file order. Exact packet receipts, rather than private preparation, determine the completed counts. Any packet integrated after this report is regenerated will be captured by the current ledgers and its receipt.
+The026 first local attempt compiled all four modes; only its full French and full English pages were actually viewed. Full English overflowed37.67673pt and both note markers were displaced. The guarded correction first stopped on a mistaken anchor before source edits. A second attempt failed both full modes because the new conditional was undefined; the successful reading outputs of that attempt were not viewed. The final source uses the existing ArchiveFullBlock macro. All four final modes compiled to one page each with zero overfull boxes, missing characters or parser errors, and every final image was individually displayed. The full notes are readable and their markers attached to the intended symbols. Both reading pages contain only the scan heading because the manuscript page is wholly cancelled. This is a local projection check, not final-book page-fill credit. Inherited N15 adds an empty group before two alignment tabs; it changes no literal. A finalizer initially checked remaining-mark membership against the previous scan filename; it stopped before writing the packet, and all eight actual scan026 memberships passed after correcting that pointer.
 
-The earlier29-file formatting draft remains unapplied. Its successful small probes do not constitute a Book I build and do not release any uninspected reading. Broader notation drafts and old source-held candidates are not a global gate under013. Applied earlier changes remain recorded in REPAIR and the prior checkpoint reports. The private34/073 packet and partial34/075 and34/104 evidence remain available when their original ordered positions are reached; they are not counted as completed merely because they are staged.
+## Private work at capture
 
-## Evidence limits and validation
+Root161-4/030 has a whole-native localization view and ten actual individually displayed context crops, with nine neutral observations recorded before classification. Current candidates were exposed before the target crops. No tighter detail has yet been viewed, no classification or source patch is final, and no recheck is counted. Existing mathematical flags on that page remain background without new proof credit.
 
-Candidate exposure is disclosed in every new packet. No retrospective blind-reading or full-page-reading certificate is claimed. Each new native target listed here was actually displayed separately; the historical structural check of the828 continuation crops establishes dimensions and observation length, not actual viewing by itself. The398-row helper provenance report retains its158 rows lacking a separate pre-candidate timestamp. Earlier omitted evidence, other than the755 explicitly specified rechecks, remains with the archive and is not recreated.
+The helper063 packet is private and staged, not READY:29 actual native views, six existing targets, seven current-journal replacements, six REMAINING updates and25 REPAIR proposals. Its only proposed newly recovered literal is the bounded initial d of I-016132, with four disclosed candidate-exposed root peer views and no second-letter or whole-phrase credit. Three open readings remain open and two crossed groups remain shape-only unread. Paired sources retain53/53 physical lines, with proposed changes on4/21/35 and a clean math parser. No TeX, PDF or actual rendered-page credit exists yet. Packet SHA-256 is3a6b8d4e3704d71d5709294ce2654576276a9cd6bbda7dfb3586ac663559d278. The helper froze at13:56:06UTC. Native064/067 have been recovered but not viewed. The verified source recovery records identify the university PDF and exact native hashes; the temporary fetched PDF was removed after the native images matched the manifest.
 
-The original source PDFs and full native scans are excluded from outgoing archives. Recovery receipts retain source URLs, hashes and page numbers. All current deliverables and documentation are included; previous checkpoint archives are never nested.
+## Checkpoint and runtime continuity
 
-The supplied checker is unchanged. Its current output follows. The four final Book I forms remain the final stage after the readings. This is a continuation snapshot and work continues after it is saved.
+The verified redundant Book I scan ZIP cache and two Book III input ZIP caches were removed only after exact original persistent identities, ZIP hashes and every extracted member were verified. Original saved inputs and extracted page files remain. The exact restored locators and verification receipts are retained. Earlier completed checkpoint archives were not deleted. The64 archive backing relocation preserves all former logical and physical paths as aliases to identical verified bytes, with xattrs retained; its receipt documents the change.
+
+Disk and memory pressure require a new assembly procedure beginning with I67/III65. Each new complete ZIP is assembled serially under deliverables/current_assembly, with its required checkpoint filename. Every CRC, payload-manifest hash, page count and source exclusion is verified before the persistent save. Successful save metadata, unchanged local hash/size and returned xattrs are verified, and a small hash-bound prior-checkpoint baseline is extracted from that same archive. Only then may that new temporary assembly buffer be released. The immutable saved checkpoint retains its required name and exact Library ID/version/restore link. All earlier completed checkpoint paths and objects remain untouched. The next capture can replay existing-flag changes from the verified baseline when its preceding temporary buffer is absent. This changes storage mechanics only; checkpoint contents and the45-minute schedule are unchanged. The shared support scripts are copied into the work records.
+
+No retrospective blind, independent or full-page credit is claimed. Earlier omitted evidence is not reconstructed outside the755 explicit rechecks. The historical provenance limitations and other private formatting drafts remain as previously disclosed. No Book I whole-book build has begun; that remains Part D after the reading queue. Original scans, fetched source PDFs, unchanged inputs and nested archives are excluded from returned ZIPs. No additional input is needed to continue.
+
+## Validation
+
+The supplied checker remains unchanged. Its current output follows. This is a continuation checkpoint; work continues after saving.
 
 ```text
 1987 x no decision row for <id>
@@ -59,6 +57,6 @@ The supplied checker is unchanged. Its current output follows. The four final Bo
     no decision row for I-012597
 1 x the four books are not all built in out/books (found # PDFs)
     the four books are not all built in out/books (found 0 PDFs)
-decisions by status: already in the text 387, indecipherable 6485, inferred 2836, not on the page 224, open 4235, read 4300, superseded 346
+decisions by status: already in the text 387, indecipherable 6488, inferred 2836, not on the page 224, open 4231, read 4300, superseded 347
 not complete: 1988 failures
 ```

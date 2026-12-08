@@ -1683,3 +1683,64 @@ Main decisions455–464 and15 incidental checks committed. The nine Telegram011 
 ## Checkpoint57 preparation and scope — 2026-12-08T04:01:18.898249+00:00
 
 The active row is471. Work resumes from the19/017 post-seal partial and the separate19/006472 boundary proposal; commit order must interleave472. Root still must inspect the4own17 images and472 image, review the new math019006 packet, and complete source-bound flags. The107/019L24 struckword remains pending. Both current19/006 languages are present and translated; no wholesale retranslation is justified by its inventory mistag. All3local preview harnesses use an empty context URL and therefore do not test active scan links. Broad-format proposals remain uncommitted under012, and earlier out-of-scope wrappers await bounded reconciliation without delaying main rows. The cumulative snapshot is due04:02:18.660882UTC; all child writers hold with exact handoffs.
+
+
+## Continuation57: ordered471–475 and positive19/017 relocation
+
+2026-12-08T04:12:41.634021+00:00 — Main471–475 committed in order. Original471/473 cue19/006 is preserved; exactS17/live(4) and actualnativeformula bind them positively to19/017L26. LiteralTS is retained atmediumconfidence; the expectedST belongs to the separate type argument and is not written into the manuscript. The oldY overmark is outside this new decision. The duplicated note/crops refer to one physical locus, not independent corroboration.472 remains a heading-only emptyreading with a disclosed006L29boundary.474/475 externalK70-08 remarks are absent from the inspected17adjunctionleaf; no other source or missingtruncatedending was authenticated. Both pairedsourcefilesremainunchanged. Nextmain476on19/019.
+
+
+## Checkpoint58 preparation — 2026-12-08T04:47:22.744130+00:00
+
+Main decisions are committed through481. Counts:481 DECISIONS,756 EXTRA,367 FR changes,9014 EN change/comparison rows,1317 flags,239 remaining,2178 events,849 repairs; FULL_READ0. Seven incidental checks include two paired changes: struck uncertain stable on107/019 and C|G on135/008. The source-only provisional word/digit/argument impressions are explicitly qualified by actual later controls. Three bounded19/019 proof checks are committed. Root removed an uncommitted editorial reading notice from480 before its main transaction.
+
+Next482/483 has sealed158/015–016 native observations and a separate fresh mathematical report; no native-bound refutation is yet committed. The135/048 triangle-label uncertainty needs its projected proof before commit. The detailed independent158 limit review and bounded135/017/116 questions remain pending. See the outgoing58 message and exact child handoffs. All writers are being held for the04:47:19UTC scheduled capture; no final or whole-book completion is claimed.
+
+The135/048 visible raised marks do not justify a precise prime role/count. An OPEN record should be visible in the source rather than leave plain a certified as complete. The proposed single-candidate uncertainty qualifies the entire local label while its flag records the two observed marks and unresolved role; root still must inspect and approve the rendered forms. The uncommitted no-change alternative is retained as history, not the chosen final action.
+
+
+## Checkpoint59 preparation — 2026-12-08T05:33:36.909808+00:00
+
+Main decisions are committed through483. Counts:483 DECISIONS,762 EXTRA,369 FR changes,9016 EN change/comparison rows,1325 flags,244 remaining,2193 check events,849 repairs; FULL_READ remains0. Six incidentals include two paired changes: qualified triangle a on135/048 and uncertain cancelled pi on158/015. Both have four actual local proof views and exact projected-source equality. The158 limit counterexample, sufficient preservation refinement and conditional full-powerset proof now have source-bound mathematical events and an independent semantic review. The example is for a nonempty binary-product shape, not an all-finite-limits hypothesis including the empty shape.
+
+Next484 awaits its own crop/proposal after the158/019 source-only seal.485 is prepared and root-viewed but remains uncommitted until484, with its draft word_only_ids correction required.158/051 and116/006–007 source-first work remains unsealed. The158/016 B-loop has no new proposal or change; the original six-place draft was not committed as a whole. The typed116 open-classifier proof is prepared but awaits native binding and independent review, with no proof event. See the outgoing59 message and exact handoffs. No FULL_READ or whole-book synchronization credit is added.
+
+All three readers explicitly confirmed write hold before this capture. Full-tree immutable staging, with every member byte compared to the live tree, permits writers to resume during subsequent compression. Standard ZIP LZMA for large text avoids omitting any cumulative deliverable while respecting the observed save-size limit. Checkpoint58's successfully saved lossless reencoding and immutable original are documented in continuation58. The scheduled59 boundary was05:32:34.014333UTC; staging occurs no earlier than it.
+
+
+### Checkpoint59 capture-method correction
+
+The planned complete /dev/shm staging process was killed with exit137 before its verification receipt was written. Its incomplete reproducible temporary stage was removed after its inventory size and exact stderr were recorded in continuation59/FAILED_STAGE_ATTEMPT.json. No accepted archive or live source was removed or changed by that attempt. The physical cause of the kill is not established. Direct full-tree ZIP capture replaces staging for59, with all writers held until every archived member and live input has been verified. Lossless archive reencoding, if needed to satisfy the observed save limit, will read only the verified archive after writer release.
+
+
+### Temporary input-cache relocation
+
+To preserve space for the continuing guarded source work, the unchanged local input archive CLEAN_BOOK_VI_SCANS_REMAINING_part04.zip was copied to /tmp/book_vi_source_archive_cache under the same filename, hash-checked against its original bytes, and removed only from its former upload-cache path after equality verification. SOURCE_ARCHIVE_CACHE_RELOCATION.json records both paths and hash. No accepted checkpoint, native scan, source text, or remote original was removed or changed. This reversible cache move does not change source provenance or checkpoint contents.
+
+
+## Continuation60 / checkpoint60 preparation — 2026-12-08T06:19:04.508405+00:00
+
+Main484–488 and the158016B-markV2 paired change are committed; all488 tier1 main rows are decided. Current counts: {"DECISIONS": 488, "EXTRA": 763, "CHANGES_FR": 370, "CHANGES_EN": 9017, "FULL_READ": 0, "READING_FLAGS": 1331, "REMAINING": 245, "CHECK_EVENTS": 2201, "REPAIR": 849}. Next main489. Main489492 has full root native/proof review but validator termination before commit; continuation60/VALIDATOR_INTERRUPTION.json records exact outcomes. No validator success is claimed. Detailed pending work, source/cache relocation and full cumulative checkpoint protocol are in continuation60/ROOT_HANDOFF.json and messages/CLEAN_BOOK_VI_checkpoint_60_out.md. All agents held; root will snapshot at or after06:20:13.419266UTC and freeze all initial existing paths through verified ZIP publication. No FULL_READ/global-book/final completion claim.
+
+
+## Capture interruption and verified return
+
+The workspace went offline during the due06:20:13.419266UTC checkpoint60 snapshot attempt. It returned at06:32:16UTC. All13587 pre-outage OUT files and3500 native images are present; canonical counts and nine latest journal after-hashes match the last accepted state. No manuscript or ledger reconstruction/replay was performed. The attempt left empty stdout/stderr and no stage, READY or snapshot manifest, so no successful60capture/save is claimed. Temporary/tmp and/dev/shm caches were cleared by the environment interruption, including the relocated inputarchive and local checkpoint representations; no agent deleted or overwrote accepted archives. Saved checkpoint59 remains durable. Precautionary agent-memory Pages were saved and read back, with local exports in verification/continuation60/recovery20261208_0620. The one-hour recheck was disabled after verified return. This is a retry of the overdue cumulative checkpoint, not an extra early checkpoint. All writers remain held for capture; the exact failure cause remains undetermined.
+
+
+## Continuation61: checkpoint60 saved and reviewed work integrated (2026-12-08T07:02:41.746266+00:00)
+
+Checkpoint60 was captured at06:34:49.812698UTC after the workspace returned intact, packed and fully member/hash checked at06:54:36.246475UTC, and saved with metadata/whole-file verification at06:58:43.271656UTC. It contains13,602members,521,307,786bytes; SHA2562e75aa23a04b4b1d98f7dd079ce89ec569a72134422cc2b5d96018f35cdc7956. Its Library id is  [private Library file id removed]. Full receipts are in verification/continuation61/checkpoint60_saved. The next45-minute capture must not begin before07:19:49.812698UTC. The post-save Telegram folder poll found no incoming number above012 and no next-page token.
+
+The original unchanged continue52 validator succeeded after restoration (489/490:0.72seconds, maximum child RSS120,072KiB). A preceding /usr/bin/time wrapper failed with127 because that executable is absent and did not invoke the validator. The earlier pre-outage SIGKILL cause remains unproved; no validator semantics were relaxed.
+
+Main489–492 are now committed in their required order. The resulting134-8/006 pair has45lines and SHA256125b55a4a3803cb5dc1e1ba64f4ddc87a91f61d7c6dda3fdb3886d03b7126e6f, exactly matching the actually reviewed four-form proof inputs. The open circle remains qualified; the comma is resolved; the two densely canceled fragments retain final indecipherable descriptions.
+
+Nine reviewed incidentals were committed:158/051 literalgauche unchanged with explicit withdrawal of the reader's earlierdroite;158/019 the visible dot and firsti/1index qualification;116/006–007 the six bounded source places with three paired edits. Every transaction's complete after-hash set was verified before the next commit. Changed pairs match the reviewed proof inputs. Fresh mathematical notes refute the adjoint-direction i.e. on116/007 under standard conventions and flag the preceding NB base as a likely source index slip; literaldroite andX_0 remain. The independently checked finite gluing example is scoped to its stated shape convention and explicitly fails universal base change. References carry retrieved source hashes and edition distinctions; raw papers stay outsideOUT.
+
+Current ledger counts: {"CHANGES_EN": 9025, "CHANGES_FR": 378, "CHECK_EVENTS": 2218, "DECISIONS": 492, "EXTRA": 772, "FULL_READ": 0, "READING_FLAGS": 1342, "REMAINING": 254}. Next main row493. FULL_READ remains0; native coverage is not full diplomatic rereading. The final PartD books have not yet incorporated these later source changes, and neither final completion gate is claimed. Source-only013 is sealed and root-authorized for exact497 comparison;493–495 and498 remain in reader work.
+
+
+## Checkpoint61 preparation — 2026-12-08T07:20:12.115025+00:00
+
+Main decisions now stand at497; next498. Counts: {"DECISIONS": 497, "EXTRA": 772, "CHANGES_FR": 382, "CHANGES_EN": 9029, "READING_FLAGS": 1344, "REMAINING": 256, "CHECK_EVENTS": 2223, "FULL_READ": 0, "REPAIR": 849}. Main493–497 passed the original validator and each full after-hash set was checked before the next commit. Root actually viewed all associated native targets and four-form local proofs. The unchanged494readingperiod has a recorded cue-visibility limitation pending diagnosis, with no global/book/link gate claimed. The detailed mathematical corrections, pending source work, source references, storage-preserving dedup and measured ZIP-size constraint are documented in messages/CLEAN_BOOK_VI_checkpoint_61_out.md. Capture/save have not yet been claimed by this note.

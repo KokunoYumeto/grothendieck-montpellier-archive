@@ -1251,3 +1251,14 @@ Only the immutable image input cache was moved to a task-specific temporary volu
 ## CB119 — The two149/037 translation assertions
 
 Eight further original decisions and3 paired changes bring the pre53 state to657 decisions and289 paired changes. The complete-curve fixed-point contradiction is valid with its written nonidentity qualification; the corresponding flag disposes of an inherited allegation and proposes no textual correction. The separate initial open-subset lemma has the precise once-punctured elliptic counterexample. Main independently retrieved the primary graph-diagonal theorem and reviewed four native claim details; helper supplies the complete native page/margin coverage. All actual proof scopes and limits are retained. Main now owns149015/56/65 and actual016 context for79; helper owns149011/57/63.
+
+
+### Continuation58: accurate future review labels
+The integration script now labels future records as scan/page reviews without automatically calling them independent. The private packet and proof notes specify whether a reviewer saw the candidate first, whether a second native view occurred, and whether a mathematical check was a targeted hypothesis review. Three exact script-line rewrites are logged in REPAIR.tsv; no historical reading or event was rewritten.
+
+
+## New current-checkpoint assembly after64
+
+The scheduled45-minute cadence and every earlier completed checkpoint remain unchanged. Starting with65, a new checkpoint is assembled alone in `deliverables/current_assembly/` as an explicitly temporary local buffer. Root verifies every payload hash, ZIP integrity and exclusions, then saves the snapshot under its required checkpoint name and verifies the returned persistent identity and exact bytes. Only after that successful save and explicit release authorization may the current temporary assembly buffer be released. No older completed ZIP, alias, path, or saved checkpoint is removed or altered by this workflow.
+
+Before any such release, `resume44/checkpoint_baseline.py` extracts a compact comparison baseline from the exact verified and saved archive. It retains decision identifiers, all required ledger counts and byte hashes, exact reading-flag rows with a canonical digest, capture metadata, applied integration-receipt names/hashes and the matching persistent file identity. Later custom audit and packaging use that hash-bound baseline instead of requiring another local copy of every new archive. The baseline does not replace the full saved checkpoint. A read-only test against64 produced its207429-byte baseline and left the archive unchanged. Supplied validators and manuscript content are unchanged for storage purposes. No release is automatic; new65 has not yet been captured or saved when this policy is recorded.

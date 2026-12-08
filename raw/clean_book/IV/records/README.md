@@ -1,12 +1,32 @@
 <!-- CURRENT_RESUMED_PART_A -->
 ## Current resumed Part A state
 
-Updated 2026-12-08T04:50:00.077827+00:00. There are 182 committed original decisions, 14,127 remaining TODO rows, 19 EXTRA rows, 13 paired reading changes, 11 open ink loci, 1 checked indecipherable loci, and 0 FULL_READ rows. Earliest remaining original item: IV-000183; next located item: IV-000183. Pending missing-claim content: none. All seven recovered early source/context references are disposed; their outside-corpus and proof-scope limitations remain explicit in their individual records.
+Updated 2026-12-08T07:26:26.654792+00:00. There are 308 committed original decisions, 14,001 remaining TODO rows, 25 EXTRA rows, 56 paired reading changes, 66 open ink loci, 17 checked indecipherable loci, and 0 FULL_READ rows. Earliest remaining original item: IV-000210; next located item: IV-000210. Pending missing-claim content: none. All seven recovered early source/context references are disposed; their outside-corpus and proof-scope limitations remain explicit in their individual records.
 
-Authenticated message016 ends the broad formatting pass and resumes ordered Part A. The restored1255 formatting records and3101 REPAIR rows remain current; lost later broad-format work has not been replayed or claimed restored. Actual manuscript source checks continue. Latest saved checkpoint:36; next scheduled capture:04:53:59UTC. No final book build or full-page reading credit is implied by these counts.
+Authenticated message016 ends the broad formatting pass and resumes ordered Part A. The restored1255 formatting records and3101 REPAIR rows remain current; lost later broad-format work has not been replayed or claimed restored. Actual manuscript source checks continue. Latest saved checkpoint:40; next scheduled capture:2026-12-08T07:34:09.280Z. Checkpoint39 was locally packaged but its upload failed and its bytes were lost; historical later work is credited only after actual-source reconstruction. No final book build or full-page reading credit is implied by these counts.
 
-Reading scope through original182 was the allocated tier1 claims and necessary source context/incidental checks. Later-tier places on those previously opened pages remain pending; their pages have no FULL_READ credit. From the next newly opened83/016 page, all remaining original TODOs for that page are grouped together, with tier1 and mathematics first. The dated continuation reports below are retained history and are superseded by this current block and incoming016.
+Reading scope through original182 was the allocated tier1 claims and necessary source context/incidental checks. Later-tier places on those previously opened pages remain pending; their pages have no FULL_READ credit. From83/016 onward, all remaining original TODOs for each newly opened assigned page are grouped together, with tier1 and mathematics first. Completed assigned-page groups: 83/016, 83/026, 83/022, 83/043, 83/044, 83/063, 83/109, 83/128, 83/134, 83/162. Their explicit corrected-source contexts remain bounded checks; completing listed places does not imply a line-by-line full rereading. The dated continuation reports below are retained history and are superseded by this current block and incoming016.
 <!-- END_CURRENT_RESUMED_PART_A -->
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
 
 ---
 

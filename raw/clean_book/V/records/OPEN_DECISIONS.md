@@ -266,3 +266,194 @@ Local review contains30 original TODO decisions and one explicitly enumerated ch
 020 nos/non remains open after independent review and its separate dash is retained. The old contradiction is conditional. The literal manuscript header17 is retained after the initial overview19 guess was corrected on an8x crop. On021, the actual subset sign and lower ell are independently confirmed; the membership transcription is corrected through EXTRA-1564-021-ROOT-01. Clear source type slips remain with flags, distinguishing the added correct double-powerset line and a possible concrete support interpretation. The lower canceled argument remains a draft, with narrowed but unresolved words.
 
 VALIDATION and FROZEN records provide final byte/crop status. The Book V lead owns global integration.
+
+
+#019 remaining uncertainty and scope
+
+The dense lower annotation intersects ordinary-text baselines. Several candidate words cannot be segmented independently; clear letters from the main text were not borrowed. The open alternatives stay explicit in both languages. The two mathematical objections concern a length convention and an abandoned typed expression; neither licenses a silent source correction. Actual final paired reread and guarded validation are complete in their separate receipts.
+
+
+# 156-4/024–025 scope and remaining doubts
+
+The26 carrier records include two historical crop-count aggregates superseded by messages007/008. Their heading excerpts were actually checked, but no49/47 new readings are credited. No FULL_READ or complete PAGE_REVIEW claim is added.
+
+The first024 proof index and its union index remain explicitly open: visible overwriting and a separate small mark are not resolved by the mathematically necessary variable. An overtyped representation is available in the edition, but a specific older Y_i is not asserted without identifiable strokes. The canceled proof phrase is checked-indecipherable after a complete recut; the scan also clips the lower proof baseline.
+
+On025 the clearly crossed relation is retained as inequality and its false X=Y specialization is flagged. The label c), abbreviation point in str.tes, final s of théories, and two canceled hatted expressions are documentary readings, not repairs of the intended proposition. Oblique words without a secure skeleton remain open; the informed second view is recorded in FEEDBACK.md.
+
+The isolated remaining ledger has12 physical open loci and1 checked-indecipherable locus. The shared first-index doubt has two TODO carriers but one physical remaining entry. See BATCH.json and the literal/crop provenance receipts. Source changes are paired, with original newline bytes preserved. Compilation status is recorded separately in SYNTAX_PROBE.json; no global source or table is changed by this shard.
+
+
+# Remaining uncertainty
+
+Thirteen current records remain open. The header numeral on026 does not securely distinguish25 from27; the later028 header is clear27 but sequence does not decide the earlier shape. The old capital under its replacement, the old ensemble/ferm/strate words, and the short canceled article retain specific stroke limitations.028 keeps the label abbreviation, crowded negative mark, old relation, first C/G capital and three canceled lower-line word groups open. The actual negation could be crossed equality or a canceled F; compatibility semantics does not settle the glyph. No mark is called absent merely because a navigation crop missed it. No new FULL_READ is claimed for these base-full pages.
+
+
+## Root continuation CP42:156-4/022–023
+
+All48 current listed places on these two pages have their own crop-based records. One noticed canceled mathematical scope issue is an additional unchanged-ink decision. No first-only page is credited. The earlier anonymous46/41 crop counts are treated under incoming007/008: the earlier crops are held by the archive, and those unidentified positions are not recreated or newly certified. Their carrier readings are literal current headings with authentic page-number crops.
+
+The indexed shadow labels and barred incidence on022 remain literal, with separate mathematical flags. On023 the visible conjunction stays, and its purported equivalence is refuted by the exact residual-set identity and finite witness. The two primed conclusion variables in the canceled fifth condition are retained with a qualified draft-scope flag. An obliterated sign and word sequence become checked illegibilities, and recoverable parts of two wider doubtful passages are narrowed. Same-position corrections use the existing overtyped macro; obscured old glyphs remain unsure. The sources and four modes still require the final whole-book rebuild later.
+
+
+# Scan029 remaining source doubts
+
+The open carrier rows and their exact marks are itemized in REMAINING.tsv. Dense overwritten U/V and Y/Z forms, the compact G/C family, and compressed margin words remain open. No mathematical expectation is substituted for obscured ink.
+
+The anonymous76-place historical crop count is superseded by V007/V008. Only the displayed opening excerpt is supported by its new crop; no76-place or FULL_READ credit is added.
+
+The source retains small x followed by capital X, and the final F union C. Their mathematical concerns are recorded separately. Scan031 has not been viewed or adjudicated.
+
+
+# Scan031 remaining doubts
+
+The open marks and individual reasons are in REMAINING.tsv. The overlapped membership/cancellation cluster remains open even though ambient typing favors membership. Other retained doubts include old E, singleton-brace under-writing, an incomplete canceled relation, and compressed margin words.
+
+The figure pair remains exactly as written, with its extra nesting flagged separately. The canceled opening-brace x fragment is read without inventing a closing brace.
+
+The37-place historical aggregate is superseded by V007/V008; its real heading crop supplies no37-place or FULL_READ credit. No canonical source/ledger was modified by this shard.
+
+
+# Remaining uncertainty on034
+
+Twenty-eight rows remain open. They include the script R/Q, smudged principal-ideal relation, opening accent/apostrophe, slanted-note starter and endings, faded on/définie/multiplicité/remplace, overlapping axiom numbers, old canceled capitals and articles, and the crossed bottom corollary. Each row cites its own actual bounded target or an explicitly shared neighboring crop. The canceled corollary has only a conditional proof if its first refinement variable is Y; that proof does not choose the glyph.
+
+The one44-place historical aggregate has no individual old locators. Its current full-page reading and review do not create44 new places, and the page is already in the base-full set. No new FULL_READ is claimed.
+
+
+# Remaining readings and scope of035–036
+
+Eighteen current rows remain open after actual crop inspection; one canceled article-like remnant is finally marked indecipherable because its internal letters are obliterated. All remain explicit in both the text and REMAINING.tsv. The thirteen plus five paired changes resolve only ink that survived the comparisons.
+
+On035 the first primed crossed character remains open in case, although the prime itself is clear. The neighboring primed forked character is resolved by its same-line capital comparator. The opening figure letter is G on its one-stroke hooked return, with three same-page repetitions and the CS07_7 example. Compressed abbreviations and obscured canceled word endings are not normalized by their expected sense.
+
+The source’s small x in the compatibility clause is retained. The older evidence wrongly called this an inequality; the new flag names the actual clause. The two d’é starts preceding canceled words also remain: their incomplete live grammar does not authorize extending the physical cancellation.
+
+On036 the displayed supremum has a prime in the bound index and none in its argument. Its constant value is a mathematical redundancy, not by itself a contradiction. Both historical reports are adjudicated on the same pair of source sites. The repeated country-axiom context is carried from the existing018 text, without claiming a fresh018 scan reading.
+
+No artifact in this batch claims to recover the earlier46 or30 anonymous crop positions, no first-only page is credited, and no whole-book typesetting acceptance is implied by the local probes.
+
+
+# Scan039 source limits
+
+The two prime-related claim IDs share one physical C/C-prime doubt. Both rightward proof arrows are preserved and their converse-role issue is flagged. The side-note compatibility qualification is present in the complete annotated passage; it is not synthetically inserted into the main ink.
+
+Three complete tight views support checked-indecipherable descriptions: the knot after the live et, the small crossed loop in the sufficiency warning, and the crossed continuation after the possible old X. Other compressed words and source layers remain explicit alternatives. The prefix of implique is not forced into a cancellation model merely because it is thick.
+
+The42-place historical crop aggregate is superseded by V007/V008. No42-place or FULL_READ credit is added. Every reading is an exact current source slice; the two-line margin/TikZ block is kept complete.
+
+
+# Remaining uncertainty on038
+
+Ten original rows remain open: the compatibility capital R/Q, same-sign versus joined plural shorthand, geometric and closed adjective endings, the final insertion, one canceled capital, capitalization of the old opening, two canceled short phrases and the old final wording. The next page is not used to invent the damaged final word. The proposition about dimensions is reported as source content; this page review does not claim an independent proof of every such invariant.
+
+The inherited38 anonymous places are unavailable and not recreated. The complete current page reading supersedes only their one aggregate record. This base-full page gets a current PAGE_REVIEW after actual final reread, not another FULL_READ.
+
+
+# Remaining uncertainty on043
+
+Six original rows remain open: the pale target prime, veux/vaux vowel, article/capital before relation, old overwritten capital, canceled raffinement and the short old des/x/X group. Their individual crops and comparison limits are explicit. The mathematical role of the map target does not supply a missing stroke. The source itself asks about existence and says that something seems missing; this review leaves that proof boundary intact.
+
+The inherited23 anonymous places have no current individual locators and are not recreated. Their one aggregate contains the full current French page. No new FULL_READ is claimed.
+
+
+# Root041 continuation scope
+
+V-000703 preserves the clear `de F dans G`, with a qualified flag that the live formula and G-subfigure-of-F setup suggest the opposite ambient order. The finite calculation tests that interpretation only. Two live formula letters are written over their older counterparts; the layout is corrected in both languages, but G/F underneath remain uncertain. The initial heading remains open after comparison with the same-page inserted induite: the latter's dotted i is clear while the former's initial group is compressed. The singular context is not used to invent a readable old ending in Soient/Soit, nor to certify its detailed stroke allocation. The M exponent, canceled word fragments, old article, marginal punctuation and final raffi/raffin remain explicitly uncertain.
+
+The original aggregate32-place row is superseded strictly as a provenance carrier under incoming007/008. All19 individually named current places are checked separately, with actual crops. No32 fresh observations, missing old crop set, or FULL_READ credit is invented.042 has no viewing or reading credit in this shard.
+
+
+# Scan 040 source limits
+
+Fifteen physical doubts remain: the first small index, two figure-letter styles, the footer decoration, Sous/dans, the inserted compound, a colon-like mark, the old figure pair and quantifier, and six canceled word forms. The clipped lower scan edge is preserved; no unseen continuation is supplied.
+
+The final C-prime is distinguished from the neighboring hooked G-prime by actual ink. Its local label inconsistency is flagged, not corrected. The marginal equivalence receives a conditional proof explaining the optional Cont 6 dependency.
+
+The 51-place historical crop aggregate is superseded by V007/V008. No 51-place or FULL_READ credit is added. Every reading is an exact current source slice with complete enclosing source markup.
+
+
+## CP45 review-locator correction
+
+Two PAGE_REVIEW scan fields copied034 were corrected to038 and043. Their immutable final-view receipts, source hashes and all decisions already identify those actual pages. Exact preimages, evidence hashes and applied rows are in run_support/page_review_locator_correction_cp45. Frozen shards and past checkpoints are unchanged. This corrects metadata only and gives no new viewing, decision or FULL_READ credit. The integrator now rejects a PAGE_REVIEW scan outside its frozen active-page set.
+
+
+# Scan 045 source limits
+
+The positive first existence statement and the later non-extension wording remain unchanged. The suggested missing first negation is a mathematical conjecture; no hidden negative stroke was recovered.
+
+Fourteen physical loci remain open. The isolated oblique stroke after the canceled Si is checked-indecipherable as a text token: its visible geometry does not establish whether it was a slash or part of the cancellation. The old F and the canceled la relation are readable through their surviving stems and arms.
+
+The 36-place historical aggregate is superseded by V007/V008, with no new anonymous-place credit. All reading fields are complete literal current source lines, including their deletion and insertion contexts.
+
+
+# Remaining uncertainty on044
+
+Twenty-one original rows remain open, with individual actual crop evidence: two strict/non-strict marks, cancellation status in tout/toute and donc, si/on, x/a, equality/implication, Soit/Sont, dans/de, Axiome/Notion, du/des, old capitals, old existential and subscript, and canceled phrases. Three of these receive overlay-layout changes without resolving their old glyphs. Rejected navigation trials are retained and explicitly labeled; each affected decision cites the complete replacement.
+
+The inherited31 anonymous places are one aggregate with complete current French source text and no invented individual locators. Ordinary whole-page review adds only PAGE_REVIEW after actual rereading, never new FULL_READ.
+
+
+# Scan 046 source limits
+
+Fourteen physical loci remain open. The small sign after F_X favors an inclusion-shaped body, but comma remains possible after same-page comparison and an informed second view. The clear unindexed F in the membership clause is preserved and interpreted through the generic-candidate/selected-name distinction, without inventing a subscript.
+
+The dense marginal connective words remain explicitly uncertain. The main-text l’appelle band crosses them, and neither an expected separation axiom nor the visible F_X-not-equal-F_Y formula is used to manufacture missing letters. The two resolved words are demander and the written abbreviation ds.
+
+The anonymous 32-place historical aggregate is superseded by V007/V008. No anonymous-place, FULL_READ or whole-page theorem credit is added. Every reading is a complete literal current source line.
+
+
+# Remaining uncertainty on047
+
+Nineteen original rows remain open: the quantified x/X, old/live identities in two overprinted axiom labels, sont and canceled soi, aussi/ainsi, ou/on, canceled Sigma, later canceled formula symbols and subscript, and five dense margin word groups plus signifie. Each has actual current bounded evidence, and navigation misses are explicitly excluded. Shared old/live numeral reports refer to one edit per physical label.
+
+The inherited32-place summary is one anonymous aggregate with the complete current French page. No32 locations are fabricated. The two mathematical reports share one physical family symbol. The new unsupported Si is an explicit changed EXTRA and is not counted as an original TODO identity.
+
+
+## 156-4/042: checked source uncertainties and limits
+
+All29 named original places on this page have been decided. Fourteen remain open because the actual ink does not distinguish the readings: membership versus a crossed sign; inclusion versus membership; whether a long crossbar also cancels tout; the abbreviation ending strictmt/strictt; revient/vient; Soient/Soit; the word cut at the physical right edge; a canceled old x-shaped fragment; the old letters beneath two clear live overlays; competing old words in the middle cancellation; du/dans; par; and the low bodies in the crossed compatible. The retained alternatives are literal in the final page. The old central tangle was checked in multiple crops and remains indecipherable, with a descriptive checked marker in both languages.
+
+The literal unprimed F in the two union occurrences is not replaced by F-prime. The visible vertical stroke negating refinement is not removed to repair the subsequent proof. The final strengthening really says disjoint de Y, with unadorned Y, and is retained. The reproducible model demonstrates the three local problems under the precise conditions listed in MATH_CHECKS_042.md and MATH_CHECK_RESULTS.json; it does not certify every country axiom or replace a manuscript proof. Untilded open notation is allowed as shorthand here; no extra type-error flag is claimed from that alone.
+
+Navigation limitations: old_Pas cuts the capital upright, cont7_tilde_overlay cuts the old left layer, cor_compatible cuts upper strokes, old_mid_complete cuts an upper old line, old_de_Fprime locates a later live layer, old_par_complete cuts its right end, and cont7_compatibility cuts the left X. Complete replacement/context crops were actually viewed. old_middle_context is a native-size orientation image. bottom_cor is an orientation crop and supplies no independent absence-of-tilde claim. Those inputs remain documented but are not the sole evidence of a decision.
+
+The earlier 041 work reused background current texts and previously consulted guide examples. The specific guide image20_3 was actually displayed after042 staging, at the final validation stage, and used only as confirmation of the two-dot reading i.e.; it is not retroactively called a source-first observation. No whole-page first-only or anonymous historical reading credit is added.
+
+
+##156-4/049 recovered integration and remaining doubts
+
+Fifteen decision rows remain open and the page preserves their uncertainties. The anonymous39-place carrier is superseded only by the actual current heading; it gives no historical39 or FULL_READ credit. The universal figure disjointness statement is valid under the explicit downward-closure/cross-compatibility assumptions. The old individual-pair objection has the wrong scope. The C4 proof is conditional, and finite checks do not certify every country axiom.
+
+Recovery reproduced all39 crop bytes and both historical final source hashes, rebuilt23 decision rows, and passed fresh full and reading probes. The first integration attempt applied those exact validated source/table/crop bytes but stopped before narrative notes and COMMITTED receipts because FEEDBACK.md was absent from the reconstructed shard. Every applied table append was reverified byte-for-byte against its automatic preimage and the shard; each decision occurs exactly once, and pages/crops/aliases match. This explicit completion adds only these notes and the receipt, without replaying any decision or source change. The generic integrator now rejects missing frozen narrative inputs before its first mutation. The frozen evidence shard is unchanged.
+
+
+# Open decisions052
+
+Eighteen original doubts remain open. Their exact glyph alternatives, canceled layers and compressed words are retained. The historical34-place aggregate is one superseded record with complete current French source, not34 invented observations. This recovery restores previously completed work without new original or FULL_READ credit.
+
+
+#051 unresolved places
+
+Twelve original doubts and one EXTRA old-layer doubt remain open. The35-place anonymous historical aggregate is one superseded full-current-page record, without fabricated individual locators. Four flags distinguish literal true tautologies from possible intended stronger formulations or shorthand. No FULL_READ or new blind-view claim is made.
+
+
+#048 open places
+
+Twenty-two original doubts remain open, including the inserted subset/member, correction decoration, marginal prose, covered mathematical predecessors and canceled word layers. The anonymous41-place aggregate has one complete current French reading and no manufactured loci. One notation flag preserves the clear orientation and permits a convention change; it does not allege that the opposite of an order ceases to be an order.
+
+
+# Open decisions for156-4/050
+
+The unfinished page was lost in the06:30 runtime reset before any decision or paired edit had been staged. Its earlier source-first native/math-crop intake and34 actual inputs survive only as explicit historical records. The present25 crops were regenerated and individually viewed after recovery; no byte identity to those lost JPEGs is asserted. Three new paired changes are staged: formée/formed, and two checked-unread descriptions in the corresponding French and English positions.
+
+Thirteen named readings remain open and two are checked indecipherable. The former anonymous36-place carrier is superseded by the actual current manuscript49 heading and number crop under incoming007/008; there is no anonymous or FULL_READ credit. The C5 semicolon-like mark was actually inspected and retained, without inventing an extra French preposition correction.
+
+V-000720 and V-000721 name the same physical second F in the corollary. The source retains it. The independent mathematical check distinguishes the literal local counterexample from the likely target-G emendation, and distinguishes corrected disjointness from the unproved general union-composition step. The preceding F-prime union G sentence is read in its disjointness context and is not separately flagged by dropping that context.
+
+Final validation must confirm all19 literal reading cells, all25 crop derivations, exact forward/reverse paired byte replay, final26+26 line review and both bounded syntax modes. Full-book final layout remains a separate gate.
+
+
+#053 open decisions
+
+Three original doubts remain open: U versus C-apostrophe in the opening, script C/E/e as tuple name, and comma versus incidental mark after axiomes. Their bounded crops, local comparisons and contextual limitations are retained. The historical17-place aggregate receives one full-current-page record, with no invented17 loci and no FULL_READ credit.

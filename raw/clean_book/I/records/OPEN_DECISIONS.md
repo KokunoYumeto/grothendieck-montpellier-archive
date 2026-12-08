@@ -3356,3 +3356,85 @@ Source: https://grothendieck.umontpellier.fr/126.pdf, scan2. Exact recovered nat
 ## Ordered native work through checkpoint55
 
 At2026-12-08T04:39:06.058257+00:00, 98 required existing rows have been rechecked since checkpoint54, with441 exact repair events. Counts and page receipts are in work/resume46/CHECKPOINT_55_REPAIR_COUNTS.json. These rechecks earn no new original-place or full-page credit. EX-I46-126-002-LAYER separately corrects a false sequential-glyph placement and preserves the open shared-position alternatives; its paired source, individual native crops, independent image-only review and two final actual-style rendered probes are recorded. The source S receives only local mathematical delimiters under013. No Book I whole-book build has begun.
+
+
+## Same-position unread apparatus: local render correction
+
+At 2026-12-08T05:11:04.136227+00:00, a small actual-style94/017 probe showed that placing a full unread-description macro in a zero-width box overprints the rest of the line even when TeX reports no overfull box. The same exact construction was found and actually rendered on63/084 line12 and63/085 line8; both failed visibly in full mode. The visible numeral or word now stays in its single inline position. A full-edition footnote carries the cancelled unread description and explicitly says that the traces occupy the original position. Both languages and current journal endpoints are synchronized. Reading-mode text is unchanged. Initial and final render evidence and exact source receipts are retained. This repairs three demonstrated local constructions, does not resume the withdrawn broad formatting pass, does not alter the ink readings or give new reading credit, and does not recreate omitted historical crops. No whole Book I build was made.
+
+
+## Ordered native work through checkpoint56
+
+At2026-12-08T05:24:38.871336+00:00, 51 required existing rows have been rechecked since checkpoint55, with179 exact repair events. Counts and page receipts are in work/resume46/CHECKPOINT_56_REPAIR_COUNTS.json. These rechecks earn no new original-place or full-page credit. The exact same-position unread annotation construction at94/017,63/084 and63/085 was locally repaired after an actual rendered view exposed overlap despite a clean TeX log. Full-only notes now identify each visible source position, while the manuscript readings remain unchanged. Initial and final small-probe renders and the paired source/journal repairs are retained. These layout repairs earn no new manuscript-place credit; no broad formatting pass was resumed. No Book I whole-book build has begun.
+
+
+## 39/012: reading projection for the prose word-sign
+
+Two own enlarged native crops and guide09 examples were actually displayed. The existing French barred-m representation is retained, and the existing English same already conveys the prose use. Part D must print même in the French reading form at source line24 while retaining the diplomatic sign in the full form. This is a pending projection check, not a new transcription decision or whole-book build. Evidence and the exact scope are in work/resume46/root_partA_013/39_012_WORDSIGN_PART_D_NOTE.json.
+
+
+## Ordered native work through checkpoint57
+
+At 2026-12-08T06:09:21.996012+00:00, 55 required existing rows have been rechecked since checkpoint56, with 200 exact repair events. Counts and applied page receipts are in work/resume46/CHECKPOINT_57_REPAIR_COUNTS.json. These rechecks earn no new original-place or full-page credit. New partial d, c, E_3 and t readings retain the surrounding unread spans and paired English. The 62/007 word boundary remains explicitly open. The 62/044 single-position dotted-symbol overprint is represented by one live i-minus-one plus a full-only note; both small archive-style modes were actually rendered and viewed without overlap. The new literal-kept EXTRA EX-I46-62-042-BASE scopes the author slip to degree3 over X: a closed immersion has fibre length0 or1. Its unramified property is valid. Both X glyphs stay in the source, with independent algebra review and primary references. The 39/012 short word-sign reading projection is a Part D item, not a new glyph decision. Previous small overlap probes remain carried evidence; no broad formatting pass or whole-book build has begun.
+
+
+## Ordered native work through checkpoint58
+
+At 2026-12-08T06:57:48.364603+00:00, 11 required existing rows have been rechecked since checkpoint57, with 24 exact repair events. Counts and applied page receipts are in work/resume46/CHECKPOINT_58_REPAIR_COUNTS.json. These rechecks earn no new original-place or full-page credit. New partial d, c, E_3 and t readings retain the surrounding unread spans and paired English. The 62/007 word boundary remains explicitly open. The 62/044 single-position dotted-symbol overprint is represented by one live i-minus-one plus a full-only note; both small archive-style modes were actually rendered and viewed without overlap. The new literal-kept EXTRA EX-I46-62-042-BASE scopes the author slip to degree3 over X: a closed immersion has fibre length0 or1. Its unramified property is valid. Both X glyphs stay in the source, with independent algebra review and primary references. The 39/012 short word-sign reading projection is a Part D item, not a new glyph decision. Previous small overlap probes remain carried evidence; no broad formatting pass or whole-book build has begun.
+
+The pre58 unchanged checker identified I-009770 method label ENDING outside its allowed vocabulary. The prefix alone was normalized to STROKE; the evidence, open reading and source remain unchanged. Exact before/after record: work/resume46/I_009770_METHOD_LABEL_REPAIR_58.json.
+
+
+## Ordered native work through checkpoint59
+
+At 2026-12-08T07:42:03.355112+00:00, 24 required existing rows have been rechecked since checkpoint58, with 90 exact repair events. Counts and applied page receipts are in work/resume46/CHECKPOINT_59_REPAIR_COUNTS.json. These rechecks earn no new original-place or full-page credit. The050 full-only positional note has six actually viewed final proofs;060 preserves the narrowed le and visible b partial. Three new mathematical EXTRA rows record the restored primitive minus, the literal-kept nonconstant pole-count qualification, and the convention-sensitive distinct-period hypothesis. Nearby value-count boundary reservations were checked and do not support another error claim. No broad formatting pass or whole-book build began. Root continues40/023; helper62/070 then40/026.
+
+## Native recovery for cote21, 2026-12-08T08:09:58.116654+00:00
+
+The21 scheduled page scans 4, 5, 6, 7, 8, 9, 11, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 27, 28, 29 were reproduced from https://grothendieck.umontpellier.fr/21.pdf (SHA-256 122aecc6d1bf65b7f468460d00983050755c3f13ad90489ec69e550d75da1928), using the specified largest embedded image, L conversion, autocontrast cutoff1 and JPEG85 recipe. Every resulting byte count and SHA-256 matches MANIFEST.tsv. Full per-page evidence is in work/resume46_helper/repair012/RECOVERED_NEXT_21.json. The downloaded PDF was removed after extraction; neither source PDF nor unchanged scans are deliverables. Recovery grants no reading credit.
+
+
+## Ordered native work through checkpoint60
+
+At 2026-12-08T08:30:20.103054+00:00, 28 existing rows were rechecked since checkpoint59, with 110 exact repair events. The008 typed l-apostrophe is newly literal,026 cancelled arrows are removed only in reading mode, and070 has one possible conditional parameter EXTRA. Native018 context resolves the023 p-basis concern. Root continues21/018; helper21/016 and separate026 notation. Pre-commit ENOSPC caused no central change; failed temporary staging was cleared, and byte-identical backing relocation ofIII53/54 preserved archive names, contents and logical paths. No broad formatting pass or whole-book build began.
+
+## 2026-12-08 08:55 UTC — 21/018 and40/026 bounded native results
+
+Eleven specified21/018 existing rechecks are integrated (receipt `work/resume46/EXISTING_REPAIR_21_018_APPLIED.json`). Dot-first alternatives follow an actual same-page prime comparison; literal initial t is preserved. Unsupported cancelled-word candidates are replaced by shape-only checked labels in both languages. Two initial lower locators and one clipped detail are explicitly excluded from final target evidence; complete replacements were actually viewed before decisions. No new original or FULL_READ credit.
+
+`EX-I46-40-026-BASE-NOTATION` adds two explicitly open X|Y arguments, X contextually favored. Its possible flag tests a genuine independent Y under the standard fppf/additive-coherent interpretation; it makes no definite author-error claim. The affine-Y split-thickening counterexample and its primary references are in `out/notes/EX_I46_40_026_BASE_NOTATION.md`. All table/source/evidence files were staged before replacement; old source spellings remain in journal history. Root peer, proof-render and rendered-source checksum records are in `work/resume46/root_partA_013/`; helper proposal and earlier probes are unchanged.
+
+
+## Ordered native work through checkpoint61
+
+At 2026-12-08T09:15:50.123036+00:00, 35 specified existing rows were rechecked since checkpoint60, with 174 exact repair events. The018 dot-first comparison stays open; literal t is retained. The026 base arguments now remain X|Y with a convention-qualified possible flag and affine-Y counterexample. The table above and applied receipts define completed page groups; draft probes and peer checks add no completion credit. Root continues21/027; helper21/024. No broad formatting pass or whole-book build began.
+
+
+## Ordered native work through checkpoint62
+
+At 2026-12-08T10:01:34.772922+00:00, 44 specified existing rows were rechecked since checkpoint61, with 211 exact repair events. Only comparison-supported d, l-apostrophe, a membership sign and H partials are recovered in the relevant applied packets; their unread continuations remain explicit. The table and applied receipts define completed page groups; draft probes and peer checks add no completion credit. Root continues90/002; helper128/029. No broad formatting pass or whole-book build began.
+
+
+## Ordered native work through checkpoint63
+
+At 2026-12-08T10:46:09.620442+00:00, 26 specified existing rows were rechecked since62, with166 repair events. One new EXTRA records the bounded90/002 saturation counterexample. Only supported partials are recovered; cancelled words and overwritten cells without distinct separating strokes remain explicit uncertainties. Applied receipts define completed groups; private probes and candidate-exposed peer checks add no unearned reading credit. Root continues43/149; helper43/208. No whole-book build began.
+
+
+## Ordered native work through checkpoint64
+
+At 2026-12-08T11:32:23.536213+00:00, 25 specified existing rows were rechecked since63, with115 repair events. This interval adds no original TODO, EXTRA or FULL_READ record. Two cancelled d fragments on43/149 are retained without whole-word completion;45/011 raised2 is now explicitly uncertain. Other unsupported cancelled candidates are replaced by stroke descriptions. The final local proofs for43/208 and45/027 were actually viewed. Root45/029 and helper45/030 remain private pending rendering and reconciliation; their draft records do not count. No whole-book build began.
+
+
+## Ordered native work through checkpoint65
+
+At 2026-12-08T12:18:32.855912+00:00,16specified existing rows were integrated since64, with167REPAIR events and no new original/EXTRA/FULL_READ credit. Applied pages:45/029,030,032,034,035and35/004. Full-only same-position notes preserve ambiguous overwritten signs and the final bibliography digit. Root161-4/023 and helper35/006 remain private pending layout repair and final actual proof views; neither is counted. The temporary storage failure and complete verification after recovery are documented in the1149reclamation receipt and current report. Only new65/63archives use the agreed/tmpbacking; older archives remain unchanged.
+
+
+## Ordered native work through checkpoint66
+
+At 2026-12-08T13:06:55.925868+00:00,19 specified existing rows were integrated since65, with205 REPAIR events and no new original/EXTRA/FULL_READ credit. Applied pages:161-4/023,35/006 and161-4/029. The verified streaming integration retains historical journal prefixes unchanged. Root026 and helper29/015 remain private. Completed cache reclamation and the verified redundant III input-cache eviction restored memory for four successful029 local modes. Checkpoint names, bytes and persistent identities were preserved; only the new archives receive new backing paths. The exact failures, recovery checks and actual-view limits remain in the current report and receipts.
+
+
+## Ordered native work and current assembly at checkpoint67
+
+At 2026-12-08T13:55:47.382518+00:00,16 specified existing rows and86 REPAIR events have been integrated since66 on29/015,29/042,29/046 and161-4/026. Only one bounded internal e is newly recovered. No original, EXTRA or FULL_READ credit was added. Root030 and helper063 remain private. Exact historical journal prefixes are preserved. Beginning with new67/65 only, serial temporary assembly, verified persistent saving and hash-bound portable baselines replace permanently retained new local assembly buffers; every earlier completed checkpoint path and object remains intact. Buffer release is permitted only after exact save identity, xattrs, ZIP and baseline checks succeed. Complete immutable checkpoints remain recoverable by their saved IDs and required filenames. This storage case and its guards preserve every deliverable while allowing the task to continue under observed disk and memory pressure.

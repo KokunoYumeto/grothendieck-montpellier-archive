@@ -280,3 +280,308 @@ The first two tier1 records are checking cues or explanatory remarks, not allega
 - 08_a_word_and_his_letters.md: The actual pictures support stroke-by-stroke reading of the canceled French word, while the compressed theorem abbreviation does not settle case.
 - 01_dash_or_arrow.md: The literal short dash is retained rather than expanded to a different sign based on mathematical meaning.
 - 22_slanted_margin_note.md: The complete slanted marginal sentence was reopened on its joined native crop and a separately recorded orientation aid; no content was supplied from its mathematical expectation.
+
+
+### Independent page review 149/15
+- 16_script_capitals.md, img/16_4.jpg: Curled versus straight stroke comparison reorders the three repeated centralizer glyphs without closing their font distinction.
+- 15_letter_written_over_another.md, img/15_3.jpg: The overwritten old article is retained at the live word position, with its obscured content checked unread.
+- 21_accents.md, img/21_3.jpg: An additional own eight-times crop resolves the literal grave accent despite the expected unaccented conjunction.
+- 06_small_marks.md, img/06_7.jpg: The guide aligned colon contrasts with the three unequal native ink clusters; the cancelled punctuation is checked indecipherable.
+
+
+### Independent page review 149/11
+- 09_wavy_stroke_and_straight_stroke.md: Actual upper/lower stroke order identifies the barred word-sign. The negative guide example and a correctly centered same-page equality were both checked; the first mislocated comparison crop was excluded. A local mode branch prints même as ordinary French in reading mode and the literal barred glyph in full mode; English remains even.
+- 05_struck_writing.md: The two exposed old pi legs are separated from their crossing cancellation. The much denser canceled subscript has no comparably recoverable numerator and stays checked unread.
+- 08_a_word_and_his_letters.md: The current point abbreviation has an actual descender that is not exposed in the older canceled cluster. The expected generic-point meaning is not used to invent its letters.
+- 01_dash_or_arrow.md: The tiny blunt endpoint is not promoted to a head by semantic expectation. Unlike a uniform exact sequence, the mixed scheme/field drawing does not force one shared connector direction. Both source languages now show the unresolved dash-versus-arrow alternatives at the connector itself.
+
+
+### Independent page review 149/65
+- 04_underline.md: Both suspected low underlines trace continuously into descending letters. The genuinely separate underline under section supplies a same-page contrast; no underline change is made.
+- 10_curved_capital_notebook_145.md: The guide warns that forms change between notebooks; the deciding comparison is the actual same-line two-lobed initial beside the joined-arm target, reinforced by the preceding native diagram.
+- 08_a_word_and_his_letters.md: Tall crossed stems, visible loops and descenders establish the regularity and postponed-check words; no missing letters are supplied by mathematical expectation.
+
+
+### Independent page review 149/8
+- 08_a_word_and_his_letters.md: The word candidates are evaluated by their visible tall, flat, crossed and dotted strokes, including an actual same-page comparison, without filling letters from the sentence. The actual reading-mode proof joined the doubtful auxiliary to the following word; an empty brace delimiter locally preserves that existing word boundary in both language sources without changing the candidates.
+- 15_letter_written_over_another.md: The overlapping strokes at the auxiliary do not identify two complete letters or their order; no invented overwritten-letter history is encoded.
+- 05_struck_writing.md: An overlap is not automatically a cancellation. No independent strike is certified at the small auxiliary.
+- 18_word_endings.md: The paper-edge ending is not completed solely because the sentence expects the word. Its genuine residual doubt is represented as checked unread.
+
+
+### Independent page review 149/68
+- 08_a_word_and_his_letters.md; img/08_2.jpg: The reduced crossed endings are visible, while compressed middles and the final article tail remain unresolved; no contextual completion is imposed.
+- 15_letter_written_over_another.md; img/15_3.jpg: The hidden older word is represented at the shared overprint position, separately from the legible live abbreviation.
+
+
+### Independent page review 149/14
+- 16_script_capitals.md: Seven individually viewed centralizer labels have curved hooks and lower returns, supporting script capitals. The adjacent ordinary capital distinguishes the subgroup glyph from plain lettering but does not distinguish the two curved candidates; those doubts remain. The definite separate prime and barred subscript are retained.
+- 18_word_endings.md: The additional descending final return is compared with two real same-page masculine endings before selecting the feminine form. The compressed internal spelling of the other word remains unresolved.
+- 08_a_word_and_his_letters.md: The shortened-versus-complete spelling is evaluated from the visible loop, accents, flat middle and ending, without supplying internal letters from the expected sentence. This guide and image were actually read/viewed during the immediately preceding008 review; no fresh view is invented.
+
+
+### Independent page review 149/45
+- 08_a_word_and_his_letters.md; img/08_4.jpg: Full target boundaries and concrete tall/dotted/descending strokes distinguish the resolved words; edge-compressed and crossed interiors remain uncertain.
+- 05_struck_writing.md; img/05_7_cmp1.jpg: Canceled and inserted writing are kept in their actual layers; blackening suggests a possible canceled raised mark but is not promoted to certainty.
+- 06_small_marks.md; img/06_3.jpg: The actual raised circle, separate prime and ambiguous dense upper mark are individually cropped and compared.
+
+
+### Independent page review 149/124
+- 06_small_marks.md: An upper bar is assessed from its own blank surrounding paper and an actual same-line barred comparison, not supplied by the expected normalization.
+- 13_the_sign_makes_no_sense_at_its_place.md: The definite plain field remains in the page although it does not match the mathematical construction. The expected bar is confined to the diagnostic explanation.
+- 03_written_in_words.md: The native inserted underlined finite and its marginal assumption are distinguished from the surrounding original statement, which prevents an inaccurate unqualified counterexample claim.
+- 15_letter_written_over_another.md: The shared-position word systems are recorded as superposed, not as a separate deletion followed by a word. Uncertain old letters and layer order remain explicit.
+- 05_struck_writing.md: The actual knot lacks an independent transverse cancellation; the inherited struck classification is not retained merely because strokes cross.
+
+
+### Independent page review 149/105
+- 06_small_marks.md; img/06_3.jpg: A curved letter arm and a long insertion leader are not promoted to detached tildes; real decorated forms on the same page are compared.
+- 07_one_letter_or_another.md; img/07_4.jpg: The head, middle reversals and tail of each geometric-point occurrence are inspected individually; two compressed forms remain open despite repeated-variable context.
+- 02_brackets_or_insertion_mark.md; img/02_8.jpg: The complete curve above the plain algebra letter is traced to the neighboring inserted equality before assigning its role.
+- 05_struck_writing.md; img/05_7_cmp1.jpg: The crossed prefix keeps uncertainty because the short accent region is inseparable from the long cancellation strokes.
+
+
+### Independent page review 149/133
+- 01_dash_or_arrow.md: The actual tail and head are treated separately; contacting marginal ink is not promoted to a certain hook, and injectivity is not used to settle the mark.
+- 06_small_marks.md: The final marginal capital is kept plain because the nearby upper bar belongs to a different line; recoverable waves in struck expressions are preserved.
+- 22_slanted_margin_note.md: Native whole-margin crops were rotated without downscaling to locate each line; two initially misplaced targets were corrected, with exact preimages preserved.
+- 21_accents.md: The actual word has no independent circumflex; no standard French accent is added.
+- 08_a_word_and_his_letters.md: A compact dot can be the vowel body. Literal unusual word spelling and every descender are checked before choosing a familiar alternative.
+- 05_struck_writing.md: Visible lower indices and upper waves under strikes are recovered individually; the obscured second word is not filled from its readable first occurrence.
+- 03_written_in_words.md: Raised replacements and their leaders are distinguished from the old crossed words and surrounding punctuation.
+
+
+### Independent page review 142/8
+- 01_dash_or_arrow.md; img/01_6.jpg: A literal headless shaft in explicit morphism syntax is classified SENSE/inferred under the guide; the earlier private literal-dash preference is preserved and superseded.
+- 08_a_word_and_his_letters.md; img/08_2.jpg; img/08_10.jpg: Point-like vowels, flat middle letters and V-shaped terminal strokes are compared to actual guide pictures; compressed words are not rejected merely for lacking separate full letter outlines.
+- 05_struck_writing.md; img/05_7_cmp1.jpg: Each cancellation is inspected individually. The later near-erased torsor phrase and short abbreviation remain open despite a clearer earlier occurrence.
+
+
+### Independent page review 142/12
+- 06_small_marks.md: A clear oval does not itself choose letter versus digit; the opposite-group identity is explicitly inferred.
+- 12_star_or_tick.md: The blackened knot is matched to the actual preceding condition and treated as an inferred star, not a fully resolved literal crossing.
+- 05_struck_writing.md: The own cancelled strokes are inspected separately; live mathematics does not fill the concealed old index or word.
+- 21_accents.md: No absent first accent is silently supplied to the current or cancelled French candidate.
+- 18_word_endings.md: Each terminal downstroke is assessed separately; plural candidates are favored but the short merged endings remain open.
+- 22_slanted_margin_note.md: Rotation-only aids level the native word lines without enhancing or resizing them; unresolved internal divisions remain unresolved.
+
+
+### Independent page review 142/11
+- 01_dash_or_arrow.md: The small thickened endpoint is compatible with the actual arrow habit. The explicit arrow syntax supplies the inference; literal shape and sense are distinguished, and the prior dash preference is retained as superseded history.
+
+
+### Independent page review 142/14
+- 01_dash_or_arrow.md; img/01_6.jpg: Three compact-head connectors are explicitly SENSE/inferred, without a claim that full arrowhead strokes became visible.
+- 21_accents.md; img/21_3.jpg: The distinct first acute in récette is retained despite the standard spelling; recipe is translated without silently changing French.
+- 22_slanted_margin_note.md; img/22_1.jpg: Two small category hats, the literal source X and reduced un were checked in both native orientation and levelled aids.
+- 05_struck_writing.md; img/05_7_cmp1.jpg: Readable old numeral, note marker and preposition are recovered individually; obscured neighboring letters remain open.
+
+
+### Independent page review 142/15
+
+
+### Independent page review 142/16
+- 01_dash_or_arrow.md: Two field connectors have individual own crops and are explicitly inferred from compact endpoints plus typed syntax.
+- 05_struck_writing.md: Surviving old-word skeletons are assessed separately; unresolved article and verbal endings remain open.
+- 18_word_endings.md: A definite final downward stroke resolves des, while merged endings and the final abbreviation remain bounded.
+- 21_accents.md: The native sur is retained without supplying a circumflex.
+- 22_slanted_margin_note.md: Rotation-only aids separate the live universal marker, struck old word and uncertain inserted polarity; syntax does not determine the blurred insertion.
+
+
+### Page review 149/22
+- 01_dash_or_arrow.md; img/01_1.jpg; img/01_6.jpg: Two same-notebook terminal heads are read; two incomplete structural heads are explicitly inferred.
+- 06_small_marks.md; img/06_3.jpg: The visible map prime and bare object are retained, with interpretation flagged separately.
+- 22_slanted_margin_note.md; img/22_1.jpg: Levelled aids distinguish complete word targets from clipped preparatory locators; the inserted short phrase is narrowed, not fully resolved.
+- 21_accents.md; img/21_4.jpg: No acute is supplied over the first vowel of egaux.
+- 05_struck_writing.md; img/05_7.jpg: Readable cancelled words remain cancelled, while the obscured verb and punctuation remain open.
+
+
+### Page review 142/18
+- 01_dash_or_arrow.md: Each of four compact or headless connectors has its own endpoint crop and an explicitly inferred direction.
+- 13_the_sign_makes_no_sense_at_its_place.md: Literal contrary capitals are retained; the false extra-capital suspicion is explicitly rejected by its own crop.
+- 15_letter_written_over_another.md: Overlapping letter traces remain at one position, and unknown writing chronology is not invented.
+- 05_struck_writing.md: Separate canceled words are decided individually; a readable repetition does not resolve a heavily crossed occurrence.
+- 18_word_endings.md: The actual plural comparator supports variables; unresolved compressed endings remain open.
+- 20_his_dots.md: Detached dots distinguish clearer word skeletons without manufacturing hidden letters in the uncertain words.
+
+
+### Page review 142/19
+- 01_dash_or_arrow.md: Each of four compact or headless connectors has its own endpoint crop and an explicitly inferred direction.
+- 13_the_sign_makes_no_sense_at_its_place.md: Literal contrary capitals are retained; the false extra-capital suspicion is explicitly rejected by its own crop.
+- 15_letter_written_over_another.md: Overlapping letter traces remain at one position, and unknown writing chronology is not invented.
+- 05_struck_writing.md: Separate canceled words are decided individually; a readable repetition does not resolve a heavily crossed occurrence.
+- 18_word_endings.md: The actual plural comparator supports variables; unresolved compressed endings remain open.
+- 20_his_dots.md: Detached dots distinguish clearer word skeletons without manufacturing hidden letters in the uncertain words.
+
+
+### Page review 149/121
+- 13_the_sign_makes_no_sense_at_its_place.md: Both native numerator-pair slips remain literal; the valid scheme qualification is separated from the false Noetherian exclusivity.
+- 02_brackets_or_insertion_mark.md: The inserted-pair gathering curve is not promoted to an independently read membership sign.
+- 05_struck_writing.md: Distinct old words are reviewed individually beneath newer writing; unresolved old letters remain open.
+- 18_word_endings.md: The actual terminal dot preserves schém. rather than expanding it.
+- 21_accents.md: An upper-line descender prevents both certifying an acute mark and certifying its absence; normal French spelling does not settle it.
+
+
+### Page review 149/122
+- 13_the_sign_makes_no_sense_at_its_place.md: Both native numerator-pair slips remain literal; the valid scheme qualification is separated from the false Noetherian exclusivity.
+- 02_brackets_or_insertion_mark.md: The inserted-pair gathering curve is not promoted to an independently read membership sign.
+- 05_struck_writing.md: Distinct old words are reviewed individually beneath newer writing; unresolved old letters remain open.
+- 18_word_endings.md: The actual terminal dot preserves schém. rather than expanding it.
+- 21_accents.md: An upper-line descender prevents both certifying an acute mark and certifying its absence; normal French spelling does not settle it.
+
+
+### Page review 149/19
+- 01_dash_or_arrow.md; img/01_1.jpg: Literal full heads and structurally inferred incomplete heads are distinguished per target.
+- 22_slanted_margin_note.md; img/22_1.jpg: Native crops and lossless-size rotated aids were both viewed; incomplete first locators are retained with their limits.
+- 02_brackets_or_insertion_mark.md; img/02_7.jpg: The tall closing curves remain literal despite unmatched local punctuation.
+- 21_accents.md; img/21_3.jpg: The complete blank accent space supports cloture; the joined raised turn in plutot remains unresolved.
+- 05_struck_writing.md; img/05_7.jpg: The recoverable old numeral remains cancelled; old merged articles and words remain open.
+
+
+### Page review 149/20
+- 01_dash_or_arrow.md; img/01_1.jpg: Literal full heads and structurally inferred incomplete heads are distinguished per target.
+- 22_slanted_margin_note.md; img/22_1.jpg: Native crops and lossless-size rotated aids were both viewed; incomplete first locators are retained with their limits.
+- 02_brackets_or_insertion_mark.md; img/02_7.jpg: The tall closing curves remain literal despite unmatched local punctuation.
+- 21_accents.md; img/21_3.jpg: The complete blank accent space supports cloture; the joined raised turn in plutot remains unresolved.
+- 05_struck_writing.md; img/05_7.jpg: The recoverable old numeral remains cancelled; old merged articles and words remain open.
+
+
+### Page review 149/25
+- 07_one_letter_or_another.md: The joining stroke from the capital prevents a definite distinction between the low arched letter and a connected numeral. Both indices stay open.
+- 01_dash_or_arrow.md: A thickened endpoint may be a badly written head. The wavy relation remains open because either syntactic form makes sense.
+- 09_wavy_stroke_and_straight_stroke.md: The target wave is on top; it is not promoted to the prose même sign.
+- 05_struck_writing.md: The crossed short words and ambiguous revision layer remain individually open after native inspection.
+- 13_the_sign_makes_no_sense_at_its_place.md: The mathematical counterexample is recorded without altering the native universal-property statement or silently repairing either subscript.
+
+
+### Page review 149/121
+- 09_wavy_stroke_and_straight_stroke.md: Both targets have a hooked lower stroke under a straighter upper one. Full mode preserves the barred glyph; reading mode expands même, and the already correct English wording is retained.
+
+
+### Page review 149/026
+- 01_dash_or_arrow.md: All six compact-headed map connectors have individual native crops. Their typed-map readings are explicitly SENSE/inferred; the visible full head on the neighboring inclusion is not transferred to them.
+- 15_letter_written_over_another.md: The two worked open-set capitals and overwritten diagram label retain alternatives; no layer order or separate cancellation was invented.
+- 05_struck_writing.md: The dark two-bar crossed equality is distinct from the long pale strike and is recovered as a nontriviality sign; old obscured words remain individually open.
+- 13_the_sign_makes_no_sense_at_its_place.md: Literal reversed composition and differing open-set names remain in the text with distinct sure/possible flags. The elementary-variety embedding is checked by an explicit scoped counterexample.
+
+
+### Page review 149/88
+- 01_dash_or_arrow.md: Own endpoint hooks are distinguished from blunt tips. The latter are marked SENSE/inferred from each explicit exact-sequence or map position.
+- 09_wavy_stroke_and_straight_stroke.md: Three prose signs have straight upper bars and hooked lower letters. Full mode keeps the barred glyph; reading mode expands même.
+- 15_letter_written_over_another.md: Same-position glyph systems are not rendered as sequential deletion/insertion. The old kernel subscript and the numeral layer order remain explicit uncertainties.
+- 21_accents.md: Complete native word envelopes support two unaccented literal forms. Conventional spelling is not silently substituted.
+- 07_one_letter_or_another.md: Actual same-page bowl comparators settle the underlined ring letter; no independent alphabet comparison settles the three loop-map names.
+- 05_struck_writing.md: The two canceled labels and canceled prose remain uncertain after actual separate native inspection.
+- 13_the_sign_makes_no_sense_at_its_place.md: Semantic inferences are labeled separately from literal reads, and valid first-tier mathematical claims receive explicit dispositions without invented author errors.
+
+
+### Page review 149/89
+- 01_dash_or_arrow.md: Own endpoint hooks are distinguished from blunt tips. The latter are marked SENSE/inferred from each explicit exact-sequence or map position.
+- 09_wavy_stroke_and_straight_stroke.md: Three prose signs have straight upper bars and hooked lower letters. Full mode keeps the barred glyph; reading mode expands même.
+- 15_letter_written_over_another.md: Same-position glyph systems are not rendered as sequential deletion/insertion. The old kernel subscript and the numeral layer order remain explicit uncertainties.
+- 21_accents.md: Complete native word envelopes support two unaccented literal forms. Conventional spelling is not silently substituted.
+- 07_one_letter_or_another.md: Actual same-page bowl comparators settle the underlined ring letter; no independent alphabet comparison settles the three loop-map names.
+- 05_struck_writing.md: The two canceled labels and canceled prose remain uncertain after actual separate native inspection.
+- 13_the_sign_makes_no_sense_at_its_place.md: Semantic inferences are labeled separately from literal reads, and valid first-tier mathematical claims receive explicit dispositions without invented author errors.
+
+
+### Page review 149/124
+- 07_one_letter_or_another.md: Fresh target and same-line comparison distinguish a real missing bar from an image crop boundary; the guide image was actually reopened during the immediately preceding088/089 block.
+- 13_the_sign_makes_no_sense_at_its_place.md: The mathematical mismatch is recorded while retaining the clearly written plain letter; no semantic correction is presented as native ink.
+
+
+### Page review 149/32
+- 08_a_word_and_his_letters.md: The same-page comparison supports the inserted-word candidate but does not resolve its internal strokes. Its uncertainty is restored in both source languages; canceled low words remain open.
+- 15_letter_written_over_another.md: The current crossed letter is retained, but no older letter or chronology is invented from the pale overtracing.
+- 07_one_letter_or_another.md: The own target and actual crossed comparator distinguish the final forked homology label; the mathematical expected variable is not substituted for its ink.
+- 13_the_sign_makes_no_sense_at_its_place.md: The false parenthetical example is separated from the theorem under an actual embedding and from the independent homology-label mismatch.
+
+
+### Page review 149/30
+- 01_dash_or_arrow.md: The weak single shaft is inferred as a map arrow, while the later clear double bar is retained and flagged.
+- 09_wavy_stroke_and_straight_stroke.md: The prose word sign becomes même in reading mode and retains its shorthand in full mode.
+- 18_word_endings.md: Same-page comparison resolves the article but prevents falsely resolving a different preposition merely from a downturned ending.
+- 05_struck_writing.md; 22_slanted_margin_note.md: The slanted margin was leveled without contrast alteration; unread old indices and word joins remain explicitly open.
+
+
+### Page review 149/34
+- 13_the_sign_makes_no_sense_at_its_place.md: The clearly written finite-generation assertion is retained and locally flagged; the true Kummer injectivity conclusion is separately proved.
+- 05_struck_writing.md: The canceled connective remains individually open because its low letters are covered.
+
+
+### Page review 149/31
+- 01_dash_or_arrow.md: The small downward terminal tick supports a native arrow, separately from the raised target-index error.
+- 07_one_letter_or_another.md: Two low indices are compared against an actual same-page straight numeral; their literal letter-shaped reading is preserved with medium confidence and a separate degree flag.
+- 09_wavy_stroke_and_straight_stroke.md: The unequal bars become the French word in reading mode, with the original word sign retained in full mode.
+- 05_struck_writing.md; 08_a_word_and_his_letters.md: The covered French words and the lower joined insertion remain individually open; a complete continuation crop does not manufacture a word boundary.
+
+
+### Page review 149/35
+
+
+### Page review 149/36
+
+
+### Page review 149/32
+
+
+### Page review 149/33
+- 01_dash_or_arrow.md: Four visible terminal ticks are read as arrows; the blunter canonical-homomorphism connector is explicitly inferred instead.
+- 07_one_letter_or_another.md: Two low letter-shaped indices are retained with a first-homology notation flag. The literal trivial-group endpoint and shortened coefficient are tested rather than automatically corrected.
+- 08_a_word_and_his_letters.md: Actual same-page article comparisons support La, while the following uncertain ending and crossed word remain separate.
+- 09_wavy_stroke_and_straight_stroke.md: The lower hook supports the word sign; reading mode expands it while full mode preserves the shorthand.
+
+
+### Page review 149/39
+- 07_one_letter_or_another.md: Raised versus lowered indices are compared on the same page. The prime is retained; the retraced first coefficient stays open. An expected inverse exponent is not added where the ink lacks it.
+- 05_struck_writing.md; 08_a_word_and_his_letters.md: The short canceled word pair is read from exposed loops, while overlapping bracket ownership and uncertain punctuation stay open.
+- 01_dash_or_arrow.md; 09_wavy_stroke_and_straight_stroke.md: The visible arrow tips and unequal barred-word sign are recorded at separate own targets.
+
+
+### Page review 149/37
+
+
+### Page review 149/38
+
+
+### Page review 149/40
+- 05_struck_writing.md; 08_a_word_and_his_letters.md: Canceled word groups retain their uncertainties where the strike or inserted layer masks internal joins.
+- 09_wavy_stroke_and_straight_stroke.md: Actual native lower curvature and the freshly displayed guide identify the same-word sign.
+
+
+### Page review 149/47
+
+
+### Page review 149/49
+- 22_slanted_margin_note.md: Native and level rotations distinguish singular endings and the explicit terminal upright; no grammatical reconstruction is needed.
+- 07_one_letter_or_another.md: A same-page return stroke and next-page simple two-legged comparator distinguish the initial capital, while the overwritten lower index remains open.
+
+
+### Page review 149/50
+- 22_slanted_margin_note.md: Native and level rotations distinguish singular endings and the explicit terminal upright; no grammatical reconstruction is needed.
+- 07_one_letter_or_another.md: A same-page return stroke and next-page simple two-legged comparator distinguish the initial capital, while the overwritten lower index remains open.
+
+
+### Page review 149/49
+
+
+### Page review 149/30
+- Actual030 arithmetic and geometric group levels: The inserted extension qualification retains the arithmetic base group while abelianizing the barred geometric kernels. The full conjugator and its geometric reduction are documented separately; the proof is explicitly reused, and the alternate manuscript reference is not newly inspected.
+
+
+### Page review 149/52
+
+
+### Page review 149/53
+- Actual target shapes and page context: Open endings and the overwritten capital remain open. The wrong ambient subscript stays literal. The new weak exact-sequence heads are explicitly inferred, and the same-word shorthand has distinct reading/full forms.
+
+
+### Page review 149/54
+
+
+### Page review 149/54
+- Repeated accusation112 at actual054 and its055 continuation: The exact first hypothesis permits the twice-punctured rational counterexample. Kernel-and-quotient control supplies the full local-group lifting bridge; filling to the affine line loses the claimed injectivity. Existing bounded flags are reused without duplicate source edits or a second independent-proof claim.
+
+
+### Page review 149/55
+- Actual native shape comparison: Only the shorthand and verb resolve. Faint endings, the small lower mark, and the canceled plural remain explicitly open; the inherited aggregate is not reconstructed.
