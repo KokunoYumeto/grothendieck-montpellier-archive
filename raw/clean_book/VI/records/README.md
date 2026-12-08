@@ -829,3 +829,44 @@ Current ledger counts: {"CHANGES_EN": 9025, "CHANGES_FR": 378, "CHECK_EVENTS": 2
 ## Checkpoint61 preparation — 2026-12-08T07:20:12.115025+00:00
 
 Main decisions now stand at497; next498. Counts: {"DECISIONS": 497, "EXTRA": 772, "CHANGES_FR": 382, "CHANGES_EN": 9029, "READING_FLAGS": 1344, "REMAINING": 256, "CHECK_EVENTS": 2223, "FULL_READ": 0, "REPAIR": 849}. Main493–497 passed the original validator and each full after-hash set was checked before the next commit. Root actually viewed all associated native targets and four-form local proofs. The unchanged494readingperiod has a recorded cue-visibility limitation pending diagnosis, with no global/book/link gate claimed. The detailed mathematical corrections, pending source work, source references, storage-preserving dedup and measured ZIP-size constraint are documented in messages/CLEAN_BOOK_VI_checkpoint_61_out.md. Capture/save have not yet been claimed by this note.
+
+
+## Continuation from checkpoint 61 on 8 December 2026
+
+Book VI received 013 on continuing through outages, then 014 on tier order. Message 015 addressed only the preceding session. Addition 016 was withdrawn by correction 017 and has no effect. [Incoming folder]([private Drive link removed]). The previous limit on math-mode repairs still holds. This continuation uses authenticated copies of 3,499 remaining scans. See OPEN_DECISIONS.md for intake and continuation62/ for verification. A successful file check does not count as a manuscript reading.
+
+# Book VI · checkpoint 62 · 8 December 2026
+
+Book VI took in 013 on outages and 014 on global tier order. The earlier-session instruction 015 does not apply. Correction 017 withdrew 016. No newer message appeared at the checkpoint check.
+
+The new checks cover VI-000498 through VI-000606 in file order. Of 109 decisions, 69 were read directly, 20 inferred, 19 remain open and one is indecipherable. There are 103 paired changes from these decisions. Eleven additional mathematical observations led to five further paired changes. The 108 new French and English spans have been checked at their recorded lines. The 46 provisional readings recorded in continuation62/PENDING_REVIEW.md have no decision credit. VI-000587 retains a previously recorded uncertainty at the same location and is counted once in REMAINING.tsv.
+
+Resume at VI-000607, cote 134-4, scan 014, line 11. There are 1,805 tier-2 places before either book advances to tier 3. Of 27,365 original places, 606 now have decisions and 26,759 remain. All 1,115 first-only pages still require full readings. The 32 logical RF records follow tier 3. The four historical masters and logs are carried forward. Their omitted PDFs have not been rebuilt. Neither checker is complete.
+
+The incoming out/ queue repeated 43 resolved IDs. The new queue is the exact ordered difference of TODO.tsv and DECISIONS.tsv with standard TSV quoting. RF17 spans two physical lines, which explains the earlier count of 33. The extra scan for RF1 and RF2 was recovered and verified. For the individual source corrections and evidence see CORRECTIONS_CP62.tsv and the additional flags below. A clearer copy of 134-4/007 at the two flecks before “comes” and 134-8/061 at the superscript above L would be useful. No answer is needed to continue.
+
+The user requested a compute-related save after roughly three more groups the size of the first 27 recorded decisions. The new checkpoint follows 82 further decisions in Book VI. This specific instruction supersedes the usual 45-minute schedule for this save. Earlier checkpoint numbers and progress notes are historical.
+
+## Resumption
+
+Use this checkpoint’s out/ tree as the working output alongside the authenticated base package, scan archives and edition tools. Do not copy the previous output over it. The root REMAINING_TODO.tsv uses the tab delimiter and standard CSV quoting. Its first ID is VI-000607. The supplied package supplies the source images, original TODO and MANIFEST. The inherited LEFT_OUT.tsv describes the earlier omissions. The previous checkpoint output ZIP and the full source scans are deliberately absent. See out/continuation62/BASELINE.md for the incoming audit, the JSON progress file for current counts and the checker transcripts for outstanding work. Archived intake scripts record the original scratch paths and are not resumption commands. The original observation and proposal files in continuation62 are retained alongside the editorial overrides, three main commits and ancillary commit. Refer to PENDING_REVIEW.md before advancing. The current environment lacks a configured LuaLaTeX format and luaotfload. The archived Lua-dependent edition needs a full LuaLaTeX environment for its later builds. The existing unresolved cue for VI-000494 remains to be tested.
+
+# Book VI · checkpoint 63 · 2026-12-08
+
+Book VI messages through 017 were checked. 013 concerns outages and 014 governs tier order. 015 applied to the previous session. 017 withdrew 016. The earlier directions on actual mathematical notation remain in force. No newer message was present.
+
+The new decisions run from VI-000607 through VI-000922 in file order. These 316 decisions include 7 indecipherable, 34 inferred, 4 not on the page, 32 open, 237 read, 2 superseded. The 22 further scan checks added 15 paired edits. All 322 new French results and their English counterparts were verified at the recorded lines. The previous checkpoint and the new receipts account for every page and ledger change.
+
+Book VI has 922 original decisions out of 27,365. The remaining 26,443 include 1,489 tier-2 places. Resume with VI-000923 at 134-3/003, original line 46. Both books stay in tier order. All 1,115 first-only pages remain to be read. The separate RF list follows tier 3 and contains 32 logical records including the multiline RF17. The four historical masters remain. The PDFs, typesetting checks and final clearance remain outstanding.
+
+The per-ID annex gives every changed reading and test, every retained reading and every new mathematical flag. For the dense trace at 161-2/040 (VI-000707) or the overwritten index at 134-7/079 (VI-000777), a higher-resolution original could clarify the hidden strokes. No reply is required.
+
+## Resumption
+
+Use this checkpoint’s out/ tree as the working output alongside the authenticated base package, scan archives and edition tools. The root REMAINING_TODO.tsv is the ordered difference of the original TODO list and the signed-off decisions, with standard tab-separated quoting. Start at VI-000923. Earlier progress files remain historical. LEFT_OUT.tsv lists previous omissions. The full scans, input packages and earlier ZIPs are excluded.
+
+The observation directory continuation62 continues across saves. Check continuation63/PENDING_REVIEW.md first. It separates 21 proposed readings, 16 sealed observations without proposals, and 7 unobserved crops. Never repeat an observation or treat a provisional item as a decision. Check the current line anchors and proposals against the paired pages. For tier 2 the command python out/continuation63/publish.py FIRST LAST validates without writing. Add --commit only for a reviewed consecutive group. The ancillary scripts are historical. The file names of the actual transactions and the event timestamps distinguish them from preliminary readings. The original source packages and the verified supplementary image for RF1 and RF2 are required to resume. Keep the four existing masters and the prior rendering notes for the later build.
+
+See PROGRESS_CP63.json and the current checker transcripts under out/continuation63. The historical checkpoint scripts document the save process. They are not commands to run against an already saved state.
+
+The user requested a complete save after about two to three times the previous work and authorized continuing with 23% of weekly compute left by their reading. This save follows 316 further ordered Book VI decisions after the previous group of 109. The interface provides no independent weekly meter here. Checkpointing does not end the task.

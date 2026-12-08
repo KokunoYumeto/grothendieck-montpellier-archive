@@ -1284,3 +1284,8 @@ Claims113/116 and117/118 are integrated as four tier1 decisions against unchange
 A compacted assignment incorrectly described120 as undecided. A fresh direct DECISIONS check showed its prior098 integration before any duplicate decision was created. Fresh helper views on120 are supplemental only and preserved separately. Root reserves126–141; main144, helper143 then145–146, and Ihelper119/121–125 follow the remaining tier1 queue. No second decision or extra proof count is claimed.
 
 The required current base, native, runtime and static-report bindings are restored with exact inventories. The root volatile-alias inventory records26 older local checkpoint aliases with absent backings; their persistent saved snapshots remain authoritative. No claim is made that all older local backing files were restored. Only new explicitly temporary assembly buffers may be released after root verifies durable save and a compact hash-bound baseline.
+
+
+## Message intake before checkpoint71
+
+At 2026-12-08T18:43:52.874072+00:00, main read I016/III014 and their explicit withdrawals I017/III015 in full. The research-paper gates were mistakenly sent and are disregarded; no new gate, repair pass or requirement is introduced. Direct BookIII013 and shared BookI014/I015 remain operative. Highest read identifiers are I017 and III015. Exact texts, provider receipts and hashes are in resume44/TELEGRAM_INTAKE_71.json.

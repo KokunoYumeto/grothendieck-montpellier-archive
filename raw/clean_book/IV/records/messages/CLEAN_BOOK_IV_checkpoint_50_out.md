@@ -1,0 +1,22 @@
+# CLEAN_BOOK_IV checkpoint 50
+
+Work continues after this scheduled checkpoint. Completion is not asserted. The fresh one-page telegram poll found 22 files and no message later than 022; 021 remains withdrawn and 019 remains inapplicable to this continuation.
+
+## State
+
+476 original decisions are recorded: 308 inherited and 168 added since checkpoint 41. There are 13,833 originals remaining. The next is IV-000378, tier 1, math=yes, at 119/157; 378 and 379 are the last two tier-1 carriers. There are 67 paired reading changes, 31 EXTRA rows, 88 uncertainty loci, no FULL_READ rows, and five pending incidental notices with their later-tier insertion points. All 148 first-only pages and the final four-book acceptance remain outstanding. This cumulative ZIP excludes native scans, unchanged supplied inputs, raw archives, runtime dependencies and earlier checkpoint ZIPs.
+
+## Work since checkpoint 49
+
+- 370, 371, 373 and 376: empty Slips headings identify no specific source error. Native pages and individual enlarged live locators were inspected; these bounded dispositions assert neither global absence nor a mathematical proof. The noticed operators on 87/003 already have later carriers 3015–3016, which remain untouched.
+- 372, 87/013b: the live interval has no bar beneath the first comparison. French and English now both read x<z≤y at that locus, with physical line counts preserved. The source reading remains medium confidence because a handwritten precedence sign is possible. The proof constructs a closed principal interval, but 87/004 uses precedence reflexively, including x=y; the semantic flag therefore stays possible, not an unconditional source-error declaration. The incomplete 014 claim tail was not reconstructed.
+- 374–375, 87/033: both live δ−1 exponents are clear and retained. Under an open rank-interval interpretation, the expected dimension is δ−2; an admissible tetrahedron example gives two points rather than a circle. The nearby closed interval notation makes this a qualified authorial issue, not a unique transcription correction. The first written question-mark interval, later closed interval and struck material remain distinct.
+- 377, 119/155: the Ens₅ to Biicos. relation is faithful to the source. A source-grounded proof and two reproducible finite certificates establish an equivalence for the groupoid of unordered six-vertex paired-triple incidence structures and structure-preserving bijections. The construction has twelve labelled designs, six complementary pairs and automorphism group S₅. Ens(1,5) refers here to the six-set of structures with one selected structure, not a fixed original vertex. Both certificate scripts were rerun separately and their outputs matched byte for byte. The flag records this bounded mathematical validation; no source edit was made. Orientation, extra geometric data, twelve-vertex interpretations and noninvertible morphisms are outside the proved statement. The bibliographic H reference remains unidentified.
+
+The separate bookkeeping audits for 368–369, 370–371, 372 and 373–375 have been read in full and pass. An independent code review for 377 reports no concrete bug and an exact correspondence between the two finite design families after relabelling; its files have been delivered but have not yet been fully read by the lead at this snapshot. The 376–377 bookkeeping audit was delivered complete just before packaging, with no issues reported; the lead has not yet read it, so it receives no lead-reviewed audit credit here. Root and collaborator exposures are separately recorded. No native or text reading is credited from a fully truncated display attempt for 378; it remains pending.
+
+## Continuing work and outstanding provenance
+
+Continue at 378–379, then the ordered tier-2 mathematical queue beginning at 380, 45/076. Metadata preparation for its first twenty carriers is complete, without ahead-of-order glyph adjudication. The exact K87-01 and K87-03 report bodies, the missing report tails, the full H reference and the original J156-7-10 attribution would resolve the documented provenance limits; none suspends the ordered work.
+
+Part R's inherited acceptance for progression stands. The final source/master refresh, four-form rebuild and publication checks remain due. The runtime smoke test is not a book build. The unmodified check_readers.py and check_clean_book.py must both report complete before final delivery.

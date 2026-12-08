@@ -2693,3 +2693,11 @@ A whole-strip crop plus focused subcrops helped distinguish the old text from it
 The U-shaped opening cannot be made C-est from grammar alone. The thin right rise may join the dark mark, so an independent apostrophe is not established. The tuple has an E/e-like upper loop and lower sweep; its role as a country name does not force script C. An informed independent view agreed that both alternatives should remain open.
 
 After axiomes a real tiny trace is present, but its teardrop shape differs from the nearby clear curved comma. Retain punctuation doubt rather than pretending no trace was found or turning every mark into punctuation. The mistaken unviewed downscaled generation was excluded and replaced by source-sized halves.
+
+## Checkpoint 48
+
+No manuscript readings were advanced. The journal replay did not use additional handwriting examples.
+
+## Checkpoint 49
+
+No new handwriting test in Book V. The scan comparison work remains in Book VI tier 2.

@@ -1,19 +1,19 @@
 <!-- CLEAN_BOOK_IV_FROM_CP41_CURRENT_BEGIN -->
 # Current continuation from checkpoint 41
 
-Updated 2026-12-08T17:20:57.915118Z.
+Updated 2026-12-08T22:37:46.490183Z.
 
-**375 original decisions are committed; 13,934 original TODO rows remain.** This continuation has added 67 original decisions, 1 EXTRA rows, 2 paired French–English reading changes, and 0 FULL_READ rows. The inherited baseline is 308 originals, 25 EXTRA rows, 56 paired reading changes and zero FULL_READ rows.
+**476 original decisions are committed; 13,833 original TODO rows remain.** This continuation has added 168 original decisions, 6 EXTRA rows, 11 paired French–English reading changes, and 0 FULL_READ rows. The inherited baseline is 308 originals, 25 EXTRA rows, 56 paired reading changes and zero FULL_READ rows.
 
-Current totals: 26 EXTRA rows; 58 paired reading changes; 0 FULL_READ rows. All 148 pending first-only pages still require their own full scan reading. Source files: 1818 French and 1818 English.
+Current totals: 31 EXTRA rows; 67 paired reading changes; 0 FULL_READ rows. All 148 pending first-only pages still require their own full scan reading. Source files: 1818 French and 1818 English.
 
-Next original: **IV-000277 (tier 1, math=yes, assigned 79/033)**. Work remains ordered by tier, mathematics first within the tier, then original file order. Other tiers on an opened page wait.
+Next original: **IV-000378 (tier 1, math=yes, assigned 119/157)**. Work remains ordered by tier, mathematics first within the tier, then original file order. Other tiers on an opened page wait.
 
-Additional incidental passages awaiting their own tier: 1. Their exact queue positions and evidence are in `PENDING_INCIDENTAL.tsv`; they carry no reading credit yet.
+Additional incidental passages awaiting their own tier: 5. Their exact queue positions and evidence are in `PENDING_INCIDENTAL.tsv`; they carry no reading credit yet.
 
 | Remaining tier | Mathematical | Other | Total |
 | --- | ---: | ---: | ---: |
-| 1 | 103 | 0 | 103 |
+| 1 | 2 | 0 | 2 |
 | 2 | 943 | 0 | 943 |
 | 3 | 1,729 | 435 | 2,164 |
 | 4 | 2,087 | 1,088 | 3,175 |
@@ -21,19 +21,19 @@ Additional incidental passages awaiting their own tier: 1. Their exact queue pos
 
 | Required scan group | Unique pages | Available | Manifest-size match |
 | --- | ---: | ---: | ---: |
-| Remaining originals, assigned canonical pages | 1755 | 1755 | 1755 |
+| Remaining originals, assigned canonical pages | 1751 | 1751 | 1751 |
 | Pending first-only pages | 148 | 148 | 148 |
-| Union | 1784 | 1784 | 1784 |
+| Union | 1782 | 1782 | 1782 |
 
-Scan coverage is a metadata inventory, not new digest verification or reading credit. 4 remaining rows have no canonical assigned page in the original TODO location; their individual attribution records control source location.
+Scan coverage is a metadata inventory, not new digest verification or reading credit. 0 remaining rows have no canonical assigned page in the original TODO location; their individual attribution records control source location.
 
-New journal rows: 2 French and 2 English; 2 reading-change pairs by page and decision. Unpaired new reading rows: 0 French, 0 English. This count does not replace translation review.
+New journal rows: 11 French and 11 English; 11 reading-change pairs by page and decision. Unpaired new reading rows: 0 French, 0 English. This count does not replace translation review.
 
-Incoming messages through 020 are consumed as recorded. Latest durably saved checkpoint: 42. Next checkpoint action: Next scheduled cumulative checkpoint (43, gate 2026-12-08T17:21:51Z).
+Incoming messages through 022 are consumed as recorded. Latest durably saved checkpoint: 49. Next checkpoint action: Next scheduled cumulative checkpoint (50, gate 2026-12-08T22:42:08Z).
 
 Part R remains accepted for progression under the inherited instruction. The final four-form rebuild, visual/layout checks and both final checker gates remain pending. This status refresh creates no PDF and claims no checker pass.
 
-Sixteen historical change-journal after fragments have been explained by later recorded substitutions into current pages (see the continuation intake audit). They have not been rewritten, fixed, or redecided. All historical README material below is preserved.
+Sixteen paired French–English historical journal contexts have been narrowed to their original local edits. The full original rows are preserved in `records/journal_context_normalization/MAPPING.json`; reverse mapping reconstructs the CP41 and CP45 record prefixes. The active normalized rows differ literally from those prefixes. This bookkeeping change adds no reading or translation change and claims no final checker pass. All historical README material below is preserved.
 
 Snapshot and exact ledger hashes: `records/continuation42/CURRENT_STATE.json`.
 <!-- CLEAN_BOOK_IV_FROM_CP41_CURRENT_END -->

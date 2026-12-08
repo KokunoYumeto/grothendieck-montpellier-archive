@@ -3479,3 +3479,18 @@ At 2026-12-08T16:16:01.775206+00:00, all seven central Book I ledgers matched th
 ## Checkpoint71: Book I unchanged while current-tier Book III work advances
 
 At 2026-12-08T17:03:51.826162+00:00, all seven Book I central ledgers matched the exact saved70 baseline. No new Book I reading, source change, flag, EXTRA, FULL_READ, REPAIR or specified recheck is claimed. All2,181 remaining Book I work items stay at tier5 under incoming015. Root completed Book III152–159 with46 distinct own native views and24 actual rendered proof views; its detailed evidence and integration belong to Book III. Counts and baseline binding are in CHECKPOINT_71_REPAIR_COUNTS.json. The scheduled checkpoint does not end the task.
+
+
+## Checkpoint 72: unchanged Book I state and continuing Book III work
+
+At 2026-12-08T17:53:46.658216+00:00, all seven Book I central ledgers matched the exact saved 71 baseline. No new Book I reading, source change, flag, EXTRA, FULL_READ, REPAIR or specified recheck is claimed. All 2,181 remaining Book I work items stay at tier 5 under incoming 015. Root completed Book III186–193 with 40 distinct native views and 42 actual rendered-page views; their evidence and integration belong to Book III. The reviewed new 72/70 physical assembly and bounded validation are recorded separately. Counts and baseline binding are in CHECKPOINT_72_REPAIR_COUNTS.json. This scheduled checkpoint does not end the task.
+
+
+## Checkpoint73: unchanged Book I and further Book III tier1 work
+
+At 2026-12-08T18:40:11.017760+00:00, all seven Book I central ledgers matched the exact saved72 baseline. No new Book I reading, source change, flag, EXTRA, FULL_READ, REPAIR or specified recheck is claimed. All2,181 remaining Book I items stay tier5 under015. Root completed Book III203–210 with48 native and54 complete final-page views; their8 decisions,9 flags and12 mathematical checks belong to Book III. Evidence, precise scope, exact native and proof bindings, and the reviewed73/71 assembly safeguards are recorded separately. This checkpoint does not end the task.
+
+
+## Incoming-message update before checkpoint73
+
+At 2026-12-08T18:42:20.330056+00:00, the complete presave listings contained18 Book I entries (through017, including the001attachmentfolder) and15 Book III entries (through015), with no continuation token. All four new messages were fetched and read. I016 andIII014 proposed research-paper gates; I017 andIII015 expressly withdrew them as mistakenly sent to these edition tasks. The withdrawal is accepted. No paper-gate requirements are introduced; the prompt, prior outage instructionI014 and tier orderingI015 stand. Exact texts, provider responses and hashes are retained. The highest messages taken in are now Book I017 andBook III015.

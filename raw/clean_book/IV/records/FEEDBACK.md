@@ -121,3 +121,107 @@ Entries07/13 with actual pictures07_10/13_1 were consulted. The decisive evidenc
 ### Continuation: 79/082 and79/031 verification notes
 
 Entries06/22 and actual pictures06_7/22_1 supported separating punctuation from letters and turning each margin note level. The expanded82 margin crop restored a clipped initial accented a; the expanded31 domain crop restored a clipped terminal prime. Each replacement was actually viewed before decision. The qualifiers remain unchanged, regardless of the different mathematical outcomes:82's general-ring claims fail, while31's integer/quotient-ring surjectivity holds. More generous native crop boundaries are useful for superscripts and oblique notes; they avoid inferring an absent mark from a clipped trial.
+
+## Continuation from CP41: IV-000285–288
+Entries04_underline and22_slanted_margin_note, with actual images04_4 and22_1, calibrated the bounded underline on99 and plain note on100. The current readings were confirmed, with no change. The two independent torsor proofs establish the mathematics under the inherited finite-ring assumptions; they were not used to resolve the queued first isomorphisme/bisomorphisme or Lambda/A handwriting alternatives. A tool call whose output was wholly truncated was not counted as a view; separate successful displays supplied the calibration.
+
+## Continuation from CP41: IV-000296–297
+Entries02,05,06,13 with actual02_8,05_6,06_2,13_1 supported distinguishing the live wrong numerals from nearby cancellations and the insertion leader. The two clear arithmetic errors were flagged without replacing legible ink. The separate literal-parenthesis question around the order12 insertion is INC-000002 at tier3 before002434; that question is not decided by the current tier1 check. Both arithmetic verifiers explicitly distinguish the local mod7 polygon operation from the unproved global question.
+
+## Continuation from CP41: IV-000300–301 and EXTRA27
+The level margin method of22_slanted_margin_note (actual22_1) and the cancellation boundaries of05_struck_writing (actual05_6) distinguish the added hypothesis and live verification request from nearby struck material. They confirm the source without resolving later-tier marginal or domain symbols. An expanded174 crop replaced an initially clipped final word. The noncommutative proof validates the local calculation; separate finite models expose only the abbreviated reconstruction's missing compatibility. Native166 explicitly leaves faithfulness unassumed. EXTRA27 is unchanged-source, not an invented FR/EN correction.
+
+## Continuation42, IV-000303–306
+
+Opened08_a_word_and_his_letters and23_roman_numeral and actually viewed08_6/23_1 beside the target crops. The deep q descender confirms question in178, already correct inFR/EN, rather than the older note’s condition. The numeral bars support the visible chapterX boundary on179. Neither comparison changes source text; neither disposes of later-tier crossings, primes or unrelated mathematical glyphs.
+
+## Continuation42, IV-000307
+
+Reused22_slanted_margin_note and viewed22_1 after leveling the native197margin. Opened06_small_marks and viewed06_9: the warning about a letter’s own topstroke proved decisive. The target’s supposedplus is the detachedtop of its loweredE, matching same-pageLambda_E and bareE; native194’s genuineplus is separately crossed. This changesD_E^+toD_E in bothlanguages. Mathematical expectation was checked afterward, not used to invent a sign.
+
+## Continuation42, IV-000308
+
+Opened18_word_endings and20_his_dots, with actual18_1/18_2and20_1 viewed. The detachedfinal-s example and local a)/b) comparison favor données (mediumconfidence), while the joineddownturn confirms symétriques. The roundedo supports bijections. These checks resolve two doubtwrappers in bothlanguages while preserving sourceagreement slips; they do not justify rewriting the nounapposition as an adjective.
+
+## Continuation42, IV-000312–314
+
+Entries08 and13, with actual08_10,08_6 and13_1, supported retaining the written s despite the quantified t and retaining the lower ascending word ending instead of normalizing it to the defined term jauge. Local226 comparisons were more decisive for the latter than generic handwriting examples. Root and an explicitly informed second assessor favor jauche with medium confidence; the compressed c/h segmentation limits certainty. The final variable is clear and its mathematical correction is separately proved.314’s truncated historical excerpt is used only for the received star-argument claim.
+
+## Continuation42, IV-000318
+
+Entry06 and actual06_3/06_4 support checking each tilde and the lowered kernel2 on individual crops. Seven crop bounds were expanded and re-viewed to avoid clipping upper waves, the mu descender or the half fraction. The source constants are faithful; no text change follows. The mathematical distinction between an integral operator and literal division by2 belongs in the flag, not in an invented source edit.
+
+## Continuation42, IV-000316
+
+Entry07 with actual07_2 and the previously viewed13_1 supported distinguishing the pole s from the quantified t in277. The tight final-variable crop favors the written s; the fixed-pole context on276 proves that this literal relation is not an equivalence on all vertices. The source stays unchanged, with the corrected fiber relation in the mathematical flag.
+
+## Continuation42, IV-000320–321
+
+Entries05 and06, with actual05_1 and06_2, helped separate the cancelled018 tail and017 opening from the live unfinished lead-in and distinguish58/59. The nine individual crops preserve cancellation boundaries and the closing substitution. No source change follows. The mathematical pairing proof is valid independently of restoring the abandoned wording, and does not settle later punctuation, variable or volume-symbol carriers.
+
+## Continuation42, IV-000324
+
+Entries03 and06, with actual03_8/06_2, separated the long insertion leader from the small numerals. Adjacent016 reference51/52 and017 inline52 crops were more decisive than expected formula order: the tiny target has the bowed stem and rightward foot of the local2. Root and an explicitly informed second visual assessor favor retaining52-to56; root records medium confidence because the miniature digit is rounded. The same source views confirm definition7 and the separate prime after alpha. No source or English change follows.
+
+## Continuation42, IV-000326
+
+Entry06 with actual06_3/06_4 distinguishes the separate upper waves from lowered indices in077. The tildedL andB labels are faithfully transcribed even though the matrix definitions require different group constructions. Two crops were expanded and re-viewed to retain the fullg descender and theV/underbrace label. The unit-locus and scalar-quotient errors are recorded as author mathematical slips; no silently corrected source label follows.
+
+## Continuation42, IV-000327
+
+Entry07 and actual07_7 prompted a stroke comparison, but the adjacent077 capitalG examples were more directly useful: they lack the deep left-curving descender of the078 target. All six final individual crops were actually viewed after an earlier fully truncated attempt received no credit. The current tildeg stays; the mathematical group-to-Lie-algebra type supports only a qualified wording flag, with shorthand still possible.
+
+## Continuation42, IV-000329
+
+Entry06 and actual06_2 support explicit checking of raised marks. The two middle factors are bare, while the subsequent inverse has its own minus-one exponent. TheO_S crop needed upward expansion and a second view. The current first powers remain: the mathematical report distinguishes a missing general tensor-rule exponent from a valid possible composite through the canonically trivial dual determinant line. No source correction follows.
+
+## Continuation42, IV-000333
+
+Entries06/08 with actual06_2/08_6 distinguish the raised2, exclusionstroke and two deepdescenders ofjauge. Two openingcrops were expanded/re-viewed forB andcas; two hypothesiscrops followed the lookup excluding an inheriteddecision. No sourcechange follows. The word is retained rather than expanded to the condition under which the algebra proof is made. The failed06_2attempt during reconnect receives no credit; a successfulretry is documented.
+
+## Continuation337: provisional polygon claim
+
+Read the complete06_small_marks entry and viewed actual06_5 beside the target crops. The separate minus before2 is present; no sense-driven sign repair follows. Eight final enlarged crops were individually viewed. The uniqueness crop was expanded upward and re-viewed to distinguish the insertion from a neighboring descender. The source phrases remain; elementary F2/F3 counterexamples belong in mathematical flags. No glyph decision was changed by the comparison picture.
+
+## Continuation346: tiny exponent uncertainty
+
+Root viewed actual06_2 and its complete guidance, five final individual native crops and the independent negative-one comparator. Same-page2 has a clear lower return absent from the two positive hooks; this favours1 without securely excluding a compressed2. Independent visual review, with its own nine actual crops and06_2/06_5/15_1, reached the same bounded result without current transcription or algebra. Two explicit1|2 doubts preserve that limit. The primed equals sign is clear; its mathematics is valid. No extra strokes were supplied from the expected value2.
+
+
+### IV-000347 — absent versus expected raised digit
+
+Entry06 and its actually viewed06_5 picture direct attention to whether a raised mark exists. Three own crops show bareu on both formula lines but explicitu² in the prose. The same-page contrast settles the source absence; composition settles the error separately. No expected2 is inserted into the edition.
+
+
+### IV-000355 — flatwordband and an unforcedi
+
+Entries08/20, actual08_4/20_2 and the same-notebook75sorte comparison helpedseparate a literalshape preference from the linguistically tempting sorite. Root andindependentreviewsfavoursorte, butthe compressedmiddleband cannot settle rversusri; an explicitdoubt keepssorte first. Twoowncontextcropsneeded furtherexpansion after theirfirstenlargements clipped descenders orwordends; allfinalcropswerereviewed andearlierbounds retained bydeepcopy.
+
+
+## IV-000356 — duplicate107–108 remark
+
+Seven primary crops and paired fragments freshly reviewed. Retain `sorte|sorite`, sorte first, using the existing355uncertainty row. No additional paired edit or mathematical proof. Native context, same-word comparator and independent355reviews reused explicitly; truncated note tail not completed. See records/continuation42/group355_356/REUSE356.json.
+
+
+## IV-000358 — five-entry compositions at86/032–033
+
+The actual source resolves the disputed received120/60locator. First two products agree with the explicit maps. The third written sigma0sigma1 does not give its displayed tuple under either convention; sigma0sigma2 andsigma2sigma0 both do. Source index1 is clear and retained in both languages. The calculation does not choose a unique intended repair. Thirteen final enlarged crops, exact compositions and bounded locator review are indexed in records/continuation42/group358_359. The truncated note is not completed; no further diagram or group classification is certified.
+
+
+## IV-EXTRA-000028–000031 — four outer incidence labels on86/012
+
+Two clear left labels remain2. Both rightlabels now carry explicit paired doubts: upper2|1(lowconfidence), lower2favored butuncertain(medium). The lower alternative is merely an unidentifiedwavyshape; no isomorphismmark or othermathematicalsymbol is invented. Dense upperink does not reveal layerorder, so no deletion/insertion sequence is supplied. Eight final owncrops, twofreshcheatpictures and a fully read informed independentvisualreport support these open decisions.
+
+The outer projections count vertexvalencies andfaceedges. A tetrahedron satisfies the reviewedconditions1/2butbothouterdegreesare3; the other two maps toAandthreeRep-to-flagmapsstillhavedegree2. A restricteddegree2case is possible, so authorialattribution isqualified; source uncertainty isseparate. FournewEXTRAplaces, twopairedlocaluncertaintyedits andtwoopenREMAININGloci are recorded. No originalTODOorFULL_READcredit is added. The earliercurrent-tierpendingnotice isresolvedbythese records; five laterincidentalnoticesremain unchanged. See records/continuation42/extra86_012_degrees/.
+
+### IV-000372
+
+Entries05/06/17 and actual17_1,05_1,06_9 reinforced separating the long crossing stroke from the comparison. Nearby source signs with distinct lower bars settled the bar question. An informed004prec comparison qualified typography and semantics without adding a stroke; initial independent evidence remains unchanged.
+
+### IV-000374–375
+
+Fresh15_1,06_2,05_7_cmp1 supported distinguishing the separate canceled cluster from the live sphere/exponent and recognizing separate lower relation bars. The source comparators and repeated prose dimension were decisive. No identity or chronology was supplied for the canceled cluster.
+
+### IV-000377
+
+Fresh05_7_cmp1 and06_9 withreusedcomplete05/06guidance reinforced distinguishing the lowered5 and live comparison from adjacentcancellation. The two-wave/bar relation is alreadyfaithfully encoded. The groupoidargument and exactfinitecertificates settle the count objection without changing sourceglyphs.

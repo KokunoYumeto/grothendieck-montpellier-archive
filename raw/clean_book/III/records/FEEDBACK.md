@@ -687,3 +687,48 @@ The first two tier1 records are checking cues or explanatory remarks, not allega
 ### Page review 149/130
 - 160 actual marginal correction: Retain the author's explicit negative blow-up diagnosis and the remaining general minimal-model question.
 - 161 finite-residue qualification: Separate the algebraicity-only failure from the valid arithmetic quotient reduction under the written finite assumption.
+
+
+### Page review 149/131
+- Separate allegation from actual clause: The narrower residue hypothesis, tentative local/global discussion and one-way normalization remain explicit; broader unproved claims are not certified.
+
+
+### Page review 149/132
+- Intrinsic local-image list: The global-image rank obstruction also tests the written field ambient through the commensurability-preserving natural quotient, with explicit standard-local-image compatibility; retain the distinct punctured-end scope.
+
+
+### Page review 149/135
+- Connected-stratum extension claim: Retain literal admission and diagram, flag the nonzero kernel in the standard etale-tube reading, preserve valid conditional and source ambiguity.
+
+
+### Page review 146/63
+
+
+### Page review 146/65
+
+
+### Page review 146/71
+
+
+### Page review 146/73
+
+
+### Page review 146/74
+
+
+### Page review 146/103
+
+
+### Page review 146/107
+
+
+### Page review 146/109
+
+
+### Page review 146/109
+
+
+### Page review 146/110
+
+
+### Page review 146/114

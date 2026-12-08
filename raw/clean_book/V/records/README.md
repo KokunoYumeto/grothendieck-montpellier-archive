@@ -161,3 +161,40 @@ Checkpoints continue at45-minute intervals under new immutable names. The final 
 ## Checkpoint08 continuation status
 
 {"global_decisions": 1604, "TODO_decisions": 1538, "EXTRA_decisions": 66, "FR_changes": 707, "EN_changes": 707, "first_only": 13, "PAGE_REVIEW_rows": 74}. These are integrated preparation counts; seecheckpoint_reports/progress_08.json for the scheduled snapshot including newly written shard records. Original historical claim sources have now been recovered and exact154anchors assigned. This remains work in progress, with13/84first-only reviews and0/4newbookPDFs.
+
+
+## Continuation from checkpoint 47 on 8 December 2026
+
+Book V received 011, withdrawing 010. Message 012 addressed only the preceding session. Addition 013 was withdrawn by correction 014 and has no effect. [Incoming folder]([private Drive link removed]). The previous limit on math-mode repairs still holds. This continuation uses authenticated copies of 872 remaining scans. See OPEN_DECISIONS.md for intake and continuation48/ for verification. A successful file check does not count as a manuscript reading.
+
+# Book V · checkpoint 48 · 8 December 2026
+
+Book V received 011 withdrawing 010. Message 012 concerned the previous session alone. Message 014 withdrew 013. No newer message appeared at the checkpoint check.
+
+All 872 missing continuation scans were recovered and authenticated. Book V already had no tier-2 places, so it remains at 5,153 decisions on 14,451 original places. The 436 separate EXTRA decisions are outside that count. No manuscript reading or source page has changed here. The next eligible place is V-000732 at 156-4/058, after Book VI clears tier 2. There are 9,298 original places and 22 full-page readings outstanding. Four new PDFs and their typesetting checks remain due. The clean checker is incomplete.
+
+Eleven pairs of result fields in the incoming journals were stale. The affected data rows are 2543–2548, 2642–2645 and 2744. The later edits were replayed forward and backward in each language, retaining both original inputs and current results in continuation48/JOURNAL_REPLAY.json. The ten complete-page records reproduce the current pages byte for byte. The remaining span matches exactly once on line 23 of 156-4/035. The checker no longer reports any stale result. No further source is needed for this correction.
+
+The user requested a compute-related save after roughly three more groups the size of the first 27 recorded decisions. The new checkpoint follows 82 further decisions in Book VI. This specific instruction supersedes the usual 45-minute schedule for this save. Earlier checkpoint numbers and progress notes are historical.
+
+## Resumption
+
+Use this checkpoint’s out/ tree as the working output alongside the authenticated base package, scan archives and edition tools. Do not copy the previous output over it. The root REMAINING_TODO.tsv uses the tab delimiter and standard CSV quoting. Its first ID is V-000732. The supplied package supplies the source images, original TODO and MANIFEST. The inherited LEFT_OUT.tsv describes the earlier omissions. The previous checkpoint output ZIP and the full source scans are deliberately absent. See out/continuation48/BASELINE.md for the incoming audit, the JSON progress file for current counts and the checker transcripts for outstanding work. Archived intake scripts record the original scratch paths and are not resumption commands.
+
+# Book V · checkpoint 49 · 2026-12-08
+
+Book V messages through 014 were checked. 011 withdrew 010. 012 concerned the prior session. 014 withdrew 013. No newer message was present.
+
+Book V has 5,153 decisions on 14,451 original places, with 436 additional decision records. Its 9,298 remaining original places start at tier 3. The next is V-000732 at 156-4/058. Book VI has reached VI-000922. The outstanding tier-2 mathematics there must be finished first. There are 22 full-page readings and the four edition builds still to complete.
+
+All 2,570 French and English source pages were compared with the last saved checkpoint. No manuscript reading changed in Book V. The checker reports exactly the outstanding decisions, full readings and missing set of PDFs. There are no new manuscript errors or proofs for this book and no requested source.
+
+## Resumption
+
+Use this checkpoint’s out/ tree as the working output alongside the authenticated base package, scan archives and edition tools. The root REMAINING_TODO.tsv is the ordered difference of the original TODO list and the signed-off decisions, with standard tab-separated quoting. Start at V-000732. Earlier progress files remain historical. LEFT_OUT.tsv lists previous omissions. The full scans, input packages and earlier ZIPs are excluded.
+
+Refer to continuation48/BASELINE.md and continuation48/JOURNAL_REPLAY.json for the source checks and the journal repairs. All earlier manuscript work stands. Continue in the common order, mathematical places first in each tier.
+
+See PROGRESS_CP49.json and the current checker transcripts under out/continuation49. The historical checkpoint scripts document the save process. They are not commands to run against an already saved state.
+
+The user requested a complete save after about two to three times the previous work and authorized continuing with 23% of weekly compute left by their reading. This save follows 316 further ordered Book VI decisions after the previous group of 109. The interface provides no independent weekly meter here. Checkpointing does not end the task.

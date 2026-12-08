@@ -494,3 +494,442 @@ Same-page controls changed the assessment where an isolated crop misled:135/008 
 The triangle a required visible uncertainty in the source because two raised ink marks remain unexplained. In the158/016 B case, a closed loop with descending tail differs from a separate ordinary comma; cancellation must be assessed separately from letter identity. The old mere-comma observation was withdrawn, and the draft's hidden cancelled-g treatment remains uncommitted while a bounded visible alternative is evaluated. Whole native geometric coverage alone supplies no FULL_READ credit. Own-ID crops and source-only sealing remain distinct from later theory-aware comparison.
 
 The158 limit review confirms the importance of specifying the diagram shape and empty-case assumptions. Its second fibre lacks a terminal object, and the finite example is not a bifibration; neither missing condition is silently generalized away. For the powerset argument, admitting the empty subset is an explicit hypothesis, not an ink-based decision on the overwritten native mark.
+
+## Checkpoint 62 · comparison notes
+
+The table records the comparison used for each new original ID. The notebooks supplied the most useful comparison when a similar shape could belong to two alphabets. In particular the repeated exponent on 134-8/075 and 077 distinguished an ampersand from a flat, and the natural sign on 086 separated the two opposing arms from a b-shaped loop. More examples of adjacent degree marks, dense manuscript overwriting and the plotter form would help. An example may direct a test without settling the result.
+
+| ID | Status | Comparison and effect |
+| --- | --- | --- |
+| VI-000498 | open | 15_2.jpg and 15_3.jpg confirmed separate layers. 07_10.jpg prompted a check for an independent bowl, hidden here. |
+| VI-000499 | read | 02_5.jpg and 02_4.jpg prompted tracing C and the two separate full-height arcs, confirming the extra parenthesis. |
+| VI-000500 | read | 02_4.jpg and 06_2.jpg confirmed that the right arc is distinct from the numeral. |
+| VI-000501 | read | 05_3.jpg, 05_5.jpg, 05_8.jpg and 06_1.jpg helped recover the raised dot through the typed crosses. 07_10.jpg prompted a separate check of the first capital. |
+| VI-000502 | read | 15_3.jpg separated the overlay from the stem. 06_2.jpg directed attention to the base of 1. |
+| VI-000503 | read | 15_3.jpg prompted preserving F under L. 07_10.jpg and 13_1.jpg confirmed the need to distinguish the two capitals despite the context. |
+| VI-000504 | read | 07_3.jpg clarified the extra cross-stroke. 12_1.jpg confirmed that the star is separate from the body of f. |
+| VI-000505 | read | 12_2.jpg made the count of crossing strokes decisive, ruling out a two-stroke cross. |
+| VI-000506 | open | 18_1.jpg and 05_3.jpg prompted separating the surviving s from the next, cancelled position. |
+| VI-000507 | open | 05_7_cmp1.jpg distinguished the crossing from its substrate. 13_2.jpg supported retaining uncertainty under the scratching. |
+| VI-000508 | open | 01_6.jpg prompted a search for a continuous shaft. 05_8.jpg revealed the importance of the surviving raised foot. |
+| VI-000509 | read | 07_2.jpg prompted tracing the continuous letter through the apparent split. 06_6.jpg confirmed the span of the wave. |
+| VI-000510 | read | 06_3.jpg confirmed one wave. 07_2.jpg prompted tracing the join at the baseline. |
+| VI-000511 | read | 06_6.jpg and 07_2.jpg helped separate the long wave from the top of the single h. |
+| VI-000512 | inferred | 20_1.jpg and 07_8.jpg cautioned that the oval alone cannot identify the letter. The repeated projection settled it. |
+| VI-000513 | read | 06_9.jpg kept the bars on I distinct from the wave over Wh. 07_2.jpg confirmed the path to the h shoulder. |
+| VI-000514 | inferred | 07_5.jpg prompted comparison of the stem and fork. 12_1.jpg prevented taking a dark junction alone for a star. |
+| VI-000515 | open | 12_2.jpg prompted counting the rays. 15_2.jpg prompted checking for a second letter, whose outline cannot be separated. |
+| VI-000516 | open | 06_2.jpg prompted checking for the bare stem of 1. Both counters remain. 15_3.jpg prompted checking for an overwritten digit, but no sequence is certain. |
+| VI-000517 | read | 15_2.jpg and 15_3.jpg changed the reading to retain the underlying X as an overcorrection. 07_7.jpg confirmed the open contour can be traced separately. |
+| VI-000518 | read | 06_4.jpg confirmed the offset of the index. 02_4.jpg and 05_7.jpg prompted separating the dark retraced right curve from the printed stem. |
+| VI-000519 | inferred | 12_1.jpg and 12_2.jpg changed the status to inferred because the high stroke lacks a clear third arm. 13_1.jpg supports retaining the problematic inner symbol. |
+| VI-000520 | inferred | 12_1.jpg and 06_6.jpg support inferring a compact star from the repeated argument without claiming three clear strokes. |
+| VI-000521 | inferred | 12_1.jpg and 13_2.jpg ruled out treating the hook as an unequivocally written star. The parallel pair supports inference. |
+| VI-000522 | open | 13_3.jpg prompted retaining the extra question mark. 09_1.jpg and 09_3.jpg prompted examining both strokes independently of the adjacent vertical arrow. |
+| VI-000523 | read | none |
+| VI-000524 | read | none |
+| VI-000525 | read | 06_2.jpg prompted checking the foot of the digit against the neighbouring 1. |
+| VI-000526 | open | 07_2.jpg supports tracing the alpha crossing. 13_1.jpg cautions against making indices agree by expectation. |
+| VI-000527 | read | 06_5.jpg distinguished the two levels. 13_1.jpg supported retaining the clear right-hand letter. |
+| VI-000528 | open | 07_8.jpg shows how flat a small index can be. 15_2.jpg prompted separation of the darker retracing. |
+| VI-000529 | inferred | 06_4.jpg helped locate the lowered groups and 06_2.jpg the foot of the last digit. 13_2.jpg prompted checking the compressed second sign. |
+| VI-000530 | inferred | 09_1.jpg prompted checking which stroke is wavy. 01_6.jpg separated the straight shaft from its label. |
+| VI-000531 | inferred | 09_1.jpg helped compare the wave with its straight neighbour. 06_2.jpg prompted comparison of its end with a numeral. |
+| VI-000532 | read | 07_2.jpg focused the comparison on self-crossing. The notebook example identifies the sign. |
+| VI-000533 | read | 06_5.jpg prompted isolating the raised mark from the bracket. 07_2.jpg confirmed the crossing matters. |
+| VI-000534 | inferred | 07_5.jpg prompted comparing the arm heights. 15_2.jpg drew attention to the retraced head without establishing a separate earlier letter. |
+| VI-000535 | read | 07_2.jpg made the crossing of the long downstroke decisive. 06_4.jpg kept the low dot distinct. |
+| VI-000536 | read | 05_7.jpg helped locate where the cancellation stops. 07_2.jpg supported tracing the live sign independently. |
+| VI-000537 | read | 06_4.jpg prompted separating the lower index from the outer superscript. 07_2.jpg confirmed the leftward return. |
+| VI-000538 | read | 06_5.jpg helped distinguish the two levels. 07_2.jpg directed attention to the crossed lower loop. |
+| VI-000539 | read | 07_2.jpg prompted following the stroke through the lower crossing. 06_5.jpg confirmed its height. |
+| VI-000540 | read | 06_5.jpg prompted isolating the exponent. 07_2.jpg confirmed the crossing is internal to the sign. |
+| VI-000541 | read | 12_2.jpg helped distinguish radial marks from crosses. The printer spacing determined the count. |
+| VI-000542 | inferred | 01_5.jpg and 12_2.jpg left the junction equivocal. 13_1.jpg prompted checking the explicit gloss against both signs. |
+| VI-000543 | read | 16_2.jpg and 16_3.jpg prompted comparing the curled foot and the position of the arch with the plain source letter. |
+| VI-000544 | open | 05_7.jpg and 06_5.jpg brought the oblique strokes over the offset into view. Neither settled the remaining hook. |
+| VI-000545 | read | 06_2.jpg confirmed the short foot. 05_5.jpg and 17_1.jpg separated the long crossing from it. 01_3.jpg prompted checking the adjacent arrow. |
+| VI-000546 | read | 02_4.jpg prompted counting the delimiters separately. 13_3.jpg confirmed retaining the incomplete sign. |
+| VI-000547 | inferred | 06_2.jpg prompted checking the short foot against the unambiguous 2 in the adjacent column. |
+| VI-000548 | inferred | 07_10.jpg prompted tracing the bowl down to its base. 13_1.jpg kept the residual foot separate from the inference about the terminal object. |
+| VI-000549 | read | 07_2.jpg prompted counting the two crossings. 06_4.jpg confirmed the raised position of the distinct sign. |
+| VI-000550 | read | 07_2.jpg made the crossing of the return distinct from the separate bowl of P. |
+| VI-000551 | open | 06_1.jpg and 12_2.jpg prompted separating the dot position from the countable rays above. 05_8.jpg left the lower shape unresolved. |
+| VI-000552 | read | 06_6.jpg prompted checking the full scope of the decoration. 07_2.jpg distinguished the two crossings from a single bowl. |
+| VI-000553 | read | 07_2.jpg directed the comparison with the adjacent h. 06_4.jpg kept the low degree dot separate. |
+| VI-000554 | read | 06_6.jpg prompted checking for two distinct parts of the exponent. 07_2.jpg confirmed the upper loop crossing the stem. |
+| VI-000555 | open | 17_1.jpg separated the arc from the superscript. 05_7_cmp1.jpg helped distinguish ink densities but did not recover the first letter. |
+| VI-000556 | read | 02_4.jpg prompted comparing both tips with the rounded pair about x. The squared corners confirmed the brackets. |
+| VI-000557 | inferred | 15_3.jpg changed the reading by preserving the lower layer of an overwritten letter. 07_2.jpg prompted following the descender below the cross. |
+| VI-000558 | read | 07_2.jpg prompted tracing the angular change of direction through the uninterrupted descender. |
+| VI-000559 | read | 02_4.jpg distinguished the enclosing curves. 07_2.jpg confirmed that the internal bend belongs to one letter. |
+| VI-000560 | read | 07_2.jpg prompted tracing the two crossings as a single character. 06_4.jpg kept the adjacent equality strokes separate. The notebook control changed the reading to an ampersand. |
+| VI-000561 | read | 07_2.jpg and 06_6.jpg prompted following the closed loop past the edge of the parenthesis. The parallel exponent identifies the ampersand. |
+| VI-000562 | open | 07_8.jpg prompted checking the oval. 18_1.jpg made the downturned final stroke significant and added a possible s. |
+| VI-000563 | inferred | 06_4.jpg confirmed the level of the small strokes. 13_2.jpg prevented treating the fused signs as a fully visible plus and numeral. |
+| VI-000564 | open | 01_6.jpg confirmed the independent left arrow. 09_1.jpg and 05_7.jpg prompted separating the wave from a possible crossing stroke. |
+| VI-000565 | read | 06_6.jpg confirmed the reach of the superscript beyond the parenthesis. 07_2.jpg helped distinguish the return stroke from a second letter. |
+| VI-000566 | read | 07_2.jpg prompted tracing the diagonal across both levels. 06_4.jpg confirmed a single raised sign clear of the incoming shaft. |
+| VI-000567 | read | 07_2.jpg prompted counting the crossing below the oval. 06_6.jpg kept the separate upper arrow label out of this exponent. |
+| VI-000568 | read | 07_2.jpg and 06_4.jpg prompted separating the raised double return from the bowl and stem of P. The control settles the shortened lower loop. |
+| VI-000569 | inferred | 12_1.jpg and 12_2.jpg changed the status to inferred because the local fork lacks the three distinct strokes visible on 063. |
+| VI-000570 | read | 07_2.jpg prompted following the bend as one letter. 06_4.jpg kept the adjacent comma separate. |
+| VI-000571 | read | 07_2.jpg focused the comparison on the join between symbols. |
+| VI-000572 | read | 07_2.jpg helped separate the single descending stroke from its neighbours. 06_4.jpg located the comma. |
+| VI-000573 | read | 21_3.jpg and 21_6.jpg prompted counting the two joined strokes of the circumflex before comparing the vowel. |
+| VI-000574 | read | 15_2.jpg showed how to preserve both layers. 06_9.jpg and 07_1.jpg identified the two serifs of I. |
+| VI-000575 | read | 07_1.jpg and 06_9.jpg prompted checking for the two missing bars of I. 13_1.jpg supported retaining the mismatch. |
+| VI-000576 | open | 05_7.jpg and 05_8.jpg prompted distinguishing the diagonal hatching from the loops and low index. |
+| VI-000577 | read | 07_2.jpg prompted tracing the self-intersection. 06_5.jpg confirmed the raised position. |
+| VI-000578 | open | 07_5.jpg prompted comparing the arms with both W indices and the k of k-plat. |
+| VI-000579 | open | 07_5.jpg prompted comparing the joined arm with the fork in the later W pair. |
+| VI-000580 | inferred | 15_2.jpg and 15_3.jpg changed the single-letter choice to an overwrite. 13_1.jpg prompted checking the two other occurrences. |
+| VI-000581 | read | 07_8.jpg made the eye significant. 13_1.jpg supported retaining the letter actually present. |
+| VI-000582 | inferred | 07_8.jpg prompted comparing the reduced bowl. 13_2.jpg prompted testing whether the adjacent formula settles it. |
+| VI-000583 | open | 06_1.jpg and 06_5.jpg prompted retaining ink at both heights. 13_1.jpg discouraged regularizing the left side to the right. |
+| VI-000584 | inferred | 15_3.jpg and 15_2.jpg prompted retaining the triangular letter under the two added curves. 13_1.jpg prompted checking the lower line. |
+| VI-000585 | read | 06_4.jpg resolved the height of the separated stroke and dot. 06_5.jpg supplied the raised comparison. |
+| VI-000586 | read | 06_4.jpg fixed the level of the hook. 12_1.jpg prompted checking for other strokes before reading it as a prime. |
+| VI-000587 | open | 06_8.jpg and 12_1.jpg kept the possibility of a joined index separate from the visible f stroke. 22_2.jpg prompted the level view. 13_1.jpg confirmed the need to preserve the uncertainty. |
+| VI-000588 | read | 07_5.jpg prompted the height comparison. 15_3.jpg showed what to look for under the retracing, which yields no distinct second letter. |
+| VI-000589 | read | No matching entry for counting clipped printer impressions. The adjacent type supplied the comparison. |
+| VI-000590 | read | 05_3.jpg and 05_7.jpg supported separating the thin printed strokes from the dark pen movement across them. |
+| VI-000591 | read | 05_3.jpg confirmed the distinction between handwriting and printer type at the start of the row. The terminal D was settled by its outline. |
+| VI-000592 | read | 05_7.jpg guided the separation of the two ink weights. 07_10.jpg prompted counting the upper bowls alone. |
+| VI-000593 | read | 07_10.jpg and 05_7.jpg confirmed that the final sweeping stroke cannot supply another P bowl. |
+| VI-000594 | read | No comparable printer-edge example in the index. The row spacing and both curved ends settle it. |
+| VI-000595 | read | No matching clipped-type example. The immediately preceding D supplies a complete model. |
+| VI-000596 | read | 06_5.jpg prompted isolating the raised strokes. 22_2.jpg helped separate them by turning the line level. The L comparison changed the reading to natural. |
+| VI-000597 | read | 06_5.jpg and 22_2.jpg guided isolation of the mark beside the bracket. The second same-notebook L comparison confirms the natural. |
+| VI-000598 | inferred | 05_3.jpg and 13_3.jpg prompted distinguishing the typed x and the added strokes above it. 12_2.jpg did not settle the handwritten layer. |
+| VI-000599 | read | 05_4.jpg helped distinguish the oblique pen stroke from the type. The known typed Fl on 011 settled the letter. |
+| VI-000600 | read | 19_4.jpg and 04_7.jpg led to checking whether the low line belonged to the letter. The repeated gap on 007 confirms the handwritten join. |
+| VI-000601 | read | 12_2.jpg prompted counting the crossing strokes. 13_3.jpg confirmed the need to check the typewriter layer separately. |
+| VI-000602 | read | 06_5.jpg and 22_2.jpg prompted checking the small sign beside the bracket. Its independent apex is visible in the repeated formula. |
+| VI-000603 | read | 04_7.jpg and 19_4.jpg helped distinguish an extended pen line joining letters from a hyphen or a piece of type. |
+| VI-000604 | indecipherable | 20_3.jpg and 20_4.jpg prompted checking both dots for neighbouring letter strokes. 19_4.jpg made the absence of a linking line apparent. |
+| VI-000605 | read | 15_3.jpg and 05_7.jpg helped separate the old lower curve from the superposed F. This changed the identification of the earlier letter. |
+| VI-000606 | inferred | 05_3.jpg and 13_3.jpg prompted checking the x type and residual letters. 12_1.jpg led to testing the star reading against the higher shared baseline, which favours cancellation. |
+
+## Checkpoint 63 · comparisons used
+
+Comparing the same notation on the same scan helped separate the author’s corrections from the original type. In particular the two triangles at 134-7/085 allowed the three changed letters to be tested at each vertex. A second example of a raised call obscured by x type and paired views of typed and handwritten cancellations would help. The individual records distinguish the examples that helped from those that left the reading unchanged.
+
+| ID | Result | Comparison and effect |
+| --- | --- | --- |
+| VI-000607 | read | 05 img/05_3.jpg prompted a check for selective deletion. Recurring slashed l on 024 and 026 rules it out. |
+| VI-000608 | read | 02 img/02_6.jpg confirmed the continuous bend as a corner. |
+| VI-000609 | read | 07 img/07_1.jpg confirmed the J profile. 15 img/15_3.jpg prompted separating the dark lower overlap from the raised cap. |
+| VI-000610 | read | 18 img/18_1.jpg confirmed the descending end. 03 img/03_2.jpg helped separate the added letters from the typed line. |
+| VI-000611 | read | 15 img/15_3.jpg prompted checking the underlying letter. Its level foot lacks the upturn of a typed lowercase t. |
+| VI-000612 | read | 05 img/05_4.jpg led to isolating the tops and feet beneath four separate cancellations. |
+| VI-000613 | inferred | 05 img/05_3.jpg helped distinguish the bare third x from the capital under the last one. |
+| VI-000614 | read | 02 img/02_6.jpg and 17 img/17_1.jpg led to tracking the two rules to their separate left ends, adding the second corner. |
+| VI-000615 | read | 15 img/15_3.jpg prompted preserving the earlier form under the g, changing the markup. |
+| VI-000616 | read | 06 img/06_1.jpg confirmed that a small isolated spot can be recorded separately from its neighbours. |
+| VI-000617 | read | 15 img/15_1.jpg and 13 img/13_3.jpg prompted separating the dark correction from the faint typed shoulder and lower bar. |
+| VI-000618 | inferred | 15 img/15_3.jpg helped isolate the open C from the residual foot, without settling the earlier character. |
+| VI-000619 | read | 07 img/07_1.jpg encouraged checking the two stem endings separately. The next unambiguous h confirms the case. |
+| VI-000620 | read | 05 img/05_4.jpg helped distinguish the small typed mark under the cancellation. |
+| VI-000621 | read | 15 img/15_3.jpg prompted following the two outlines separately and changed the earlier letter to O. |
+| VI-000622 | read | 04 img/04_1.jpg confirmed the short underline belongs to I alone. 05 img/05_4.jpg prompted counting the cancelled positions through the final bars. |
+| VI-000623 | read | 05 img/05_3.jpg and 06 img/06_1.jpg prompted separating the cancellation from the low mark. The parallel at 620 settles the choice. |
+| VI-000624 | read | 06_1.jpg prompted checking the interior of the mark. The uninked center decides it. |
+| VI-000625 | read | 03_8.jpg separated the insertion stroke from the text. 05_3.jpg prompted checking the actual limits of any cancellation. |
+| VI-000626 | open | 05_3.jpg prompted checking both ticks separately. The lower traces still cannot be allocated. |
+| VI-000627 | open | 15_3.jpg prompted assigning the right leg to the new G. 06_9.jpg suggested testing the two exposed bars as the ends of I. |
+| VI-000628 | open | 05_3.jpg supported recognizing cancellation. 06_4.jpg made the level of the damaged type distinct from the comma. |
+| VI-000629 | indecipherable | 12_2.jpg prompted counting the arms. 13_2.jpg discouraged inventing an additional diagram label. |
+| VI-000630 | read | 22_2.jpg prompted separating the turned note from the upright sign. 06_9.jpg identified the foot and 04_2.jpg confirmed the additional underline. |
+| VI-000631 | read | 06 img/06_5.jpg and img/06_8.jpg prompted separating the upper and lower signs. Type height distinguishes o from 0. |
+| VI-000632 | read | 15 img/15_3.jpg prompted preserving the two superposed letters. 05 img/05_3.jpg and 21 img/21_3.jpg helped separate a scratched ascender from an accent. |
+| VI-000633 | read | 15 img/15_3.jpg helped distinguish the lower hook of the new y from the old type. 13 img/13_1.jpg supported retaining the awkward wording. |
+| VI-000634 | read | 15 img/15_3.jpg directed attention to the lower letter extending beyond its replacement. |
+| VI-000635 | read | 15 img/15_3.jpg prompted checking the exposed right edge under the pen. 18 img/18_3.jpg prompted reading the actual ending. |
+| VI-000636 | open | 06 img/06_8.jpg prompted checking attachment to A. 13 img/13_1.jpg cautioned against assigning an index from the meaning. |
+| VI-000637 | read | 03 img/03_2.jpg helped separate the insertion above from the pen on the baseline. 15 img/15_3.jpg supported keeping both layers. |
+| VI-000638 | read | 05 img/05_3.jpg prompted testing for deletion. The recurring slash in this exact notation identifies the letter. |
+| VI-000639 | read | 04 img/04_8.jpg helped trace the nearby curve beyond the letter. 16 img/16_2.jpg prompted checking for any separate script stroke. |
+| VI-000640 | read | 02_4.jpg clarified the free ends of the parenthesis. 15_3.jpg located the older sign under the capital. |
+| VI-000641 | open | 02_5.jpg suggested checking the C separately. 15_2.jpg helped separate the lower arc from the dark A. |
+| VI-000642 | open | 05_3.jpg showed why to test for a cancelled type separately. 06_4.jpg established that the crossed sign stands low. |
+| VI-000643 | open | 05_7.jpg directed the eye to the paler type on either side of the ink. 15_2.jpg left a possible second impression. |
+| VI-000644 | read | 01_6.jpg separated the downward shaft from the short stem. 07_5.jpg helped identify the bowl. |
+| VI-000645 | read | 06_4.jpg located the lowered type. 13_1.jpg confirmed that the inconsistent subscript should stand. |
+| VI-000646 | inferred | 12_1.jpg prompted checking the upper tick in isolation. 02_4.jpg showed why the finer arc is a separate concern. |
+| VI-000647 | inferred | 05_4.jpg helped distinguish the surviving type from the extra diagonal. 13_2.jpg prompted checking the expansion in words. |
+| VI-000648 | read | 15_3.jpg exposed the p occupying the same position as m. 18_1.jpg and 19_1.jpg prompted checking the last letter against the beginning of for. |
+| VI-000649 | read | 02_4.jpg established the shape of the closing arc. 05_3.jpg separated the four struck letters. |
+| VI-000650 | read | 12_1.jpg helped distinguish the raised tick from the adjacent crossbar. |
+| VI-000651 | read | 12 img/12_2.jpg prompted counting the cross strokes. 20 img/20_2.jpg prompted checking the lower dot independently against the two examples of The. |
+| VI-000652 | read | 05 img/05_3.jpg confirmed the local cancellation of a single typed letter. |
+| VI-000653 | open | 05 img/05_3.jpg helped delimit the affected type cell. 12 img/12_2.jpg prompted checking for the distinct crossed stems of a typed x. |
+| VI-000654 | read | 15 img/15_3.jpg prompted distinguishing the newer continuous outline from the paler crossbar. |
+| VI-000655 | open | 15 img/15_3.jpg prompted separating the left shoulder from the overlying loop. 07 img/07_10.jpg prompted counting any surviving bowls. |
+| VI-000656 | read | 15 img/15_3.jpg helped isolate the pale return across the open interior of the c. |
+| VI-000657 | read | 05 img/05_3.jpg prompted checking for cancellation. The identical slashed form in the same expression on 073 confirms l. |
+| VI-000658 | read | 05 img/05_3.jpg helped distinguish the recurring slash on the type from a local striking in the definition of saturation. |
+| VI-000659 | read | 15 img/15_3.jpg guided tracing the hidden stem. 07 img/07_10.jpg prompted checking the lower return inside the two oblique legs. |
+| VI-000660 | read | 15 img/15_3.jpg prompted separating the pale low crossbar from the waist of the later capital. |
+| VI-000661 | read | 07 img/07_10.jpg prompted checking the second bowl next to the slash. 15 img/15_3.jpg supported keeping both capitals in a single position. |
+| VI-000662 | not on the page | 22 img/22_1.jpg and img/22_2.jpg prompted reading the adjacent note level, which removes the apparent wedge. |
+| VI-000663 | inferred | 22 img/22_2.jpg resolved both letters on rotation. 06 img/06_8.jpg prompted checking the raised ring separately from the exclamation mark. |
+| VI-000664 | inferred | 15 img/15_1.jpg showed why to distinguish superposition from its order. 05 img/05_3.jpg prompted checking for a separate cancellation. |
+| VI-000665 | inferred | 15 img/15_1.jpg prompted retaining both layers and inferring their order. 05 img/05_3.jpg ruled against treating the first layer as separately struck. |
+| VI-000666 | read | 15 img/15_3.jpg helped follow the superposed correction to its last letter. 05 img/05_3.jpg distinguished it from the x-struck n after C. |
+| VI-000667 | read | 09 img/09_2.jpg prompted checking whether the two arms are separate. A single curve joins them here. |
+| VI-000668 | read | 05 img/05_3.jpg prompted a check for cancellation. The same slash on 078 identifies the l. |
+| VI-000669 | read | 20 img/20_4.jpg focused attention on the terminal point. Its descending hook supports a comma here. |
+| VI-000670 | read | 05 img/05_3.jpg prompted checking for a cancelled character. The matching slash on both earlier scans supports retaining l. |
+| VI-000671 | read | 03 img/03_8.jpg separated the brace from the raised mark. 13 img/13_1.jpg supported retaining the divergent index. |
+| VI-000672 | read | 05 img/05_3.jpg showed how to isolate the cancelled type. 15 img/15_3.jpg prompted checking the lower layer separately. |
+| VI-000673 | read | 15 img/15_3.jpg supported keeping both original letters beneath the single replacement. |
+| VI-000674 | read | 22 img/22_2.jpg prompted levelling the note. 09 img/09_2.jpg showed to check both strokes for waviness. Both are straight here. |
+| VI-000675 | read | 15 img/15_1.jpg prompted separating the displaced and complete impressions. The surviving arch supports lowercase in both. |
+| VI-000676 | read | 22 img/22_2.jpg prompted rotation. 02 img/02_6.jpg identified the continuing corner, 04 img/04_2.jpg helped separate the two underlines and 01 img/01_4.jpg confirmed the rightward arrow. |
+| VI-000677 | inferred | 15 img/15_1.jpg prompted distinguishing overlay from order. 13 img/13_1.jpg prompted checking the displaced index against the next f. |
+| VI-000678 | inferred | 12 img/12_1.jpg prompted checking the hooks separately from the star. 03 img/03_8.jpg separated the insertion line from the subscripts. |
+| VI-000679 | read | 01 img/01_4.jpg focused attention on the plain tail and the right head, confirming the arrow. |
+| VI-000680 | read | 05 img/05_3.jpg prompted isolating the diagonal and comparing it with the intact abbreviation in the earlier formula. |
+| VI-000681 | inferred | 15 img/15_1.jpg prompted retaining the superposition. 07 img/07_7.jpg emphasized checking the G against its local plain form, and 06 img/06_8.jpg separated the raised prime. |
+| VI-000682 | inferred | 07_2.jpg made the crossing significant. The repeated parameter in the display settles the ambiguous head. |
+| VI-000683 | inferred | 15_2.jpg prompted checking for an earlier E. The lower thickening does not independently establish a second letter. |
+| VI-000684 | indecipherable | 05_7.jpg prompted separating cancellation ink. Here the overlapping strokes have the same weight. |
+| VI-000685 | superseded | 06_8.jpg helped rule out a further index beside the overwritten patch. |
+| VI-000686 | open | 22_1.jpg led to viewing the note level at a clockwise turn of 26 degrees. 01_6.jpg kept a faint arrowhead possible. |
+| VI-000687 | open | 06_2.jpg prompted tracing the bottom of the low digit. 05_7.jpg showed why the darker overlap must be tested separately. |
+| VI-000688 | open | 05_2.jpg and 05_7.jpg prompted checking if the apparent strike extends beyond the letter. Neither edge separates cleanly. |
+| VI-000689 | open | 06_4.jpg and 06_8.jpg prompted distinguishing the faint speck from an independent subscript stem. |
+| VI-000690 | open | 07_7.jpg prompted tracing the descending limb to see whether it is part of the one curve. |
+| VI-000691 | indecipherable | 15_3.jpg and 05_7.jpg prompted tracing both possible layers. They cannot be separated here. |
+| VI-000692 | superseded | 05_2.jpg prompted checking the gap between the knot and the arrow for a further mark. |
+| VI-000693 | read | 07 img/07_7.jpg and img/07_10.jpg distinguished the open G spur from the rounded lower lobe. 15 img/15_3.jpg prompted checking for an independent underlying letter. None is separable here. |
+| VI-000694 | read | 07 img/07_9.jpg prompted checking the lower loop against the s in the argument. The notebook δ provides the closer match. |
+| VI-000695 | read | 06 img/06_4.jpg and 17 img/17_1.jpg helped distinguish the low index from the long independent rule touching its foot. |
+| VI-000696 | inferred | 06 img/06_2.jpg prompted comparison of digit endings. 13 img/13_1.jpg cautioned against changing an unequivocal index. The abbreviated arc here allows 2. |
+| VI-000697 | inferred | 06 img/06_4.jpg and 13 img/13_1.jpg prompted checking for a single vertical 1. This mark bends right and ends before forming a full numeral. |
+| VI-000698 | read | 16 img/16_3.jpg located the stem under the cap. 15 img/15_3.jpg and 09 img/09_3.jpg supported keeping both horizontal strokes under the new argument. |
+| VI-000699 | inferred | 15 img/15_3.jpg and 09 img/09_3.jpg helped separate the oval from its bars. 06 img/06_2.jpg prompted comparing the raised angle with 1 in the 0 and 1 equalizer below. |
+| VI-000700 | read | 10 img/10_1.jpg established the two curved lobes of script E. 05 img/05_3.jpg helped locate the end of the adjacent cancellation. |
+| VI-000701 | read | 06 img/06_9.jpg confirmed that the two bars belong to I. The pair beside it encloses the same flattened n as in the exponent. |
+| VI-000702 | read | 01 img/01_1.jpg confirmed the rightward point. 05 img/05_5.jpg helped distinguish the lower sweep of X and the shaft from a separate strike. |
+| VI-000703 | read | 15 img/15_3.jpg prompted preserving the two letters in one position. 06 img/06_1.jpg located the surviving dot of the index. |
+| VI-000704 | read | 07 img/07_8.jpg prompted checking the short arch. 06 img/06_1.jpg helped distinguish this unpointed index from the dotted i. |
+| VI-000705 | open | 07 img/07_8.jpg helped identify the low n and 05 img/05_5.jpg prompted isolating the dark end. The alpha beside Y on 039 and red under A here both have a small loop. |
+| VI-000706 | read | 02 img/02_1.jpg prompted tracing the independent right bow. 05 img/05_5.jpg helped check for a crossing stroke distinct from the short retracings. |
+| VI-000707 | indecipherable | 05_7.jpg and 15_3.jpg prompted isolating the strokes from the preceding line. 07_5.jpg suggested comparing the height and arm endings. The F in 039 and f near the top of 040 both have outlines lost here. |
+| VI-000708 | inferred | 07 img/07_8.jpg prompted checking for a flat U. 13 img/13_1.jpg led to comparing the abbreviated bowl with the left argument before inferring O. |
+| VI-000709 | read | 05 img/05_5.jpg distinguished the t crossbar from a lower stroke across the abbreviation. |
+| VI-000710 | read | 07 img/07_9.jpg prompted comparison of the sigma head with 027. The short inward turn here and absence of an extra enclosing flourish favour O. |
+| VI-000711 | read | 03 img/03_2.jpg prompted checking the available type space. 15 img/15_3.jpg clarified the second h on the original shoulder. |
+| VI-000712 | read | 15 img/15_3.jpg helped trace the unshared diagonal through the new j. |
+| VI-000713 | read | 15 img/15_3.jpg exposed the importance of the surviving crossbar. 13 img/13_3.jpg supports preserving both visible layers despite the resulting repetition. |
+| VI-000714 | open | 06 img/06_4.jpg distinguishes the lowered dotted i. 15 img/15_3.jpg prompted preserving the loop underneath, whose tail is shared. |
+| VI-000715 | read | 15 img/15_3.jpg and 05 img/05_7_cmp1.jpg helped distinguish the pale bowl from the descending pen stroke. |
+| VI-000716 | read | 06 img/06_4.jpg prompted checking heights against the dropped k and both surrounding k″ groups. |
+| VI-000717 | inferred | 05 img/05_3.jpg and img/05_7_cmp1.jpg helped isolate the remnants at the edges of the typewriter x. |
+| VI-000718 | read | 05 img/05_3.jpg confirms checking each cell at the boundary, leaving m intact. |
+| VI-000719 | inferred | 22 img/22_2.jpg prompted rotating the note by 23 degrees. 07 img/07_5.jpg helped check the short arm but did not by itself settle k. |
+| VI-000720 | read | 21 img/21_3.jpg prompted checking for an accent. 15 img/15_3.jpg helped separate a full typed bowl from the vertical stroke. |
+| VI-000721 | read | 06 img/06_7.jpg confirmed that the two separate marks introduce a display. |
+| VI-000722 | not on the page | 06 img/06_8.jpg prompted checking whether a complete separate sign exists. The H and h remnants belong to the typing. |
+| VI-000723 | read | 22 img/22_2.jpg led to turning the note 46 degrees. 06 img/06_4.jpg helped distinguish the lower index from another baseline word. |
+| VI-000724 | read | 15 img/15_3.jpg prompted tracing the older a and n beneath the pen. 03 img/03_2.jpg helped separate the following insertion. |
+| VI-000725 | read | 02 img/02_6.jpg prompted checking for the corresponding opening mark and separating the two commas. |
+| VI-000726 | inferred | 12 img/12_2.jpg prompted counting the strokes. 05 img/05_3.jpg helped delimit the single canceled cell to the right of the leader. |
+| VI-000727 | read | 05 img/05_7_cmp1.jpg helped distinguish the surviving M from the typewriter crosses. 06 img/06_4.jpg prompted checking the height of the second stroke. |
+| VI-000728 | not on the page | 20 img/20_4.jpg prompted checking the distance to the preceding sign and the shape against nearby typed stops. |
+| VI-000729 | read | 15 img/15_3.jpg distinguished the two coincident uprights. 03 img/03_2.jpg prompted checking the cramped r in the space before get. |
+| VI-000730 | read | 02 img/02_6.jpg prompted tracing the long curve and 15 img/15_3.jpg helped separate it from the second typed stroke. |
+| VI-000731 | read | 05 img/05_3.jpg distinguished a single canceled sign from its neighbor. 06 img/06_4.jpg helped check the difference in height of the old star and the live dot. |
+| VI-000732 | read | 15 img/15_3.jpg separated the overwritten i from the adjacent cancellation. 05 img/05_3.jpg prompted checking where the pen scratches stop. |
+| VI-000733 | inferred | 06 img/06_8.jpg prompted checking for an actual low mark. The outer curve survives here. |
+| VI-000734 | read | 02 img/02_4.jpg confirmed the free round bracket. 15 img/15_3.jpg prompted preserving the crossing foot. |
+| VI-000735 | read | 01 img/01_4.jpg focused attention on each end. 05 img/05_3.jpg showed how only one part is cancelled. |
+| VI-000736 | read | 15 img/15_3.jpg helped separate the upright underneath. 13 img/13_3.jpg supports retaining the anomalous visible index. |
+| VI-000737 | inferred | 06 img/06_8.jpg checked the low oval against an absent zero. The same dark impression occurs at M on scan 020. |
+| VI-000738 | read | 08 img/08_6.jpg confirmed the long descender. 15 img/15_3.jpg helped distinguish the lower typed f from the corrected r. |
+| VI-000739 | read | 06 img/06_6.jpg prompted following the separate stroke, which stops before the zero. |
+| VI-000740 | read | 05 img/05_8.jpg prompted checking above the x row for a lost raised mark and below its last cell for punctuation. |
+| VI-000741 | read | 06 img/06_4.jpg separated dot and foot. 15 img/15_3.jpg prompted preserving the visible baseline type beneath the index. |
+| VI-000742 | read | 16 img/16_1.jpg led to checking the missing left curl. 13 img/13_1.jpg supported retaining the discrepant symbol. |
+| VI-000743 | open | 05 img/05_3.jpg directed attention to the uncancelled serif edges. 07 img/07_5.jpg prompted checking K arms against the typed K on the resolution line. |
+| VI-000744 | read | 06 img/06_4.jpg prompted separating the dot of the index from the bent right leg of pi. |
+| VI-000745 | read | 12 img/12_1.jpg prompted counting the star strokes in the marginal copy. 15 img/15_3.jpg helped separate the old low index from the later pen. |
+| VI-000746 | read | 15 img/15_3.jpg prompted retaining the typed curve beneath the upright. 08 img/08_6.jpg helped distinguish the handwritten ascender from the printed x-height. |
+| VI-000747 | indecipherable | 01 img/01_6.jpg prompted searching for a shaft. 20 img/20_4.jpg showed a discrete punctuation dot unlike this large wedge. |
+| VI-000748 | read | 06 img/06_2.jpg prompted tracing the lower end of the numeral. 15 img/15_3.jpg confirmed the superposition. |
+| VI-000749 | indecipherable | 05 img/05_3.jpg separated cancellation from the covered impression. 12 img/12_1.jpg led to checking for a separate third stroke, which is not resolved. |
+| VI-000750 | read | 02 img/02_4.jpg helped trace the first curve to its full depth. 15 img/15_3.jpg prompted preserving the covered bracket. |
+| VI-000751 | read | 06 img/06_4.jpg prompted separating the dot and foot of the index from the low stroke of the comparison. |
+| VI-000752 | read | 01 img/01_4.jpg supplied the short typewritten comparison. The longer variable-weight shaft here is drawn. |
+| VI-000753 | read | 06 img/06_6.jpg prompted checking the extent of the ink below the angle. Both arms are darker and wider than the adjacent type. |
+| VI-000754 | read | 02 img/02_4.jpg confirmed the independent rounded opening. 15 img/15_3.jpg prompted retaining the comma underneath. |
+| VI-000755 | read | 05 img/05_3.jpg prompted testing cancellation. The same slash on both l types is distinctive. |
+| VI-000756 | inferred | 15 img/15_2.jpg exposed the earlier Z beneath the arc. 04 img/04_1.jpg confirmed the single underline below both strikes. |
+| VI-000757 | read | 05 img/05_3.jpg prompted distinguishing the repeated slash from the cancellation after the parenthesis. |
+| VI-000758 | read | 05 img/05_3.jpg prompted checking for a deletion. The crossed form recurs in the group two lines below. |
+| VI-000759 | read | 05 img/05_3.jpg helped isolate the slash to one letter, retained by comparison with the upper display. |
+| VI-000760 | read | 15 img/15_2.jpg and 13 img/13_3.jpg prompted retaining the two impressions at a single position. |
+| VI-000761 | read | 03 img/03_2.jpg distinguished a squeezed addition from a repeated type. 15 img/15_2.jpg prompted retaining both impressions. |
+| VI-000762 | read | 12 img/12_1.jpg and 12_2.jpg prompted counting the crossing arms. 05 img/05_8.jpg helped distinguish the denser pen strike covering the raised type. |
+| VI-000763 | read | 15 img/15_2.jpg prompted tracing each oval through the overlap. 06 img/06_1.jpg prompted checking for any separate added sign. |
+| VI-000764 | read | 05 img/05_3.jpg prompted isolating the two kinds of strike. 06 img/06_2.jpg prompted following the numeral to its lower end. |
+| VI-000765 | read | 06 img/06_2.jpg and 13 img/13_3.jpg favoured the visible solitary digit over sequential numbering. 05 img/05_3.jpg helped delimit the scratched x types. |
+| VI-000766 | read | 06 img/06_1.jpg and 21 img/21_5.jpg prompted isolating the upper arc. Its position varies between impressions in this typescript. |
+| VI-000767 | read | 21 img/21_5.jpg prompted testing the crescent as an accent. 15 img/15_2.jpg helped separate the displaced lower impression. |
+| VI-000768 | read | 21 img/21_5.jpg prompted checking the upper mark independently. 15 img/15_2.jpg supported retaining the extra round impression in the same cell. |
+| VI-000769 | inferred | 15 img/15_2.jpg helped separate the underlying upright. 06 img/06_1.jpg prompted locating the detached dot over the final pen i. |
+| VI-000770 | read | 15 img/15_2.jpg prompted following the lower arch through the zero. 06 img/06_1.jpg helped distinguish the repeated dot from a new symbol. |
+| VI-000771 | read | 15 img/15_2.jpg helped isolate the shorter type. 13 img/13_3.jpg prompted preserving the visibly revised bound. |
+| VI-000772 | read | 15 img/15_2.jpg prompted checking the old type below the pen correction. 05 img/05_8.jpg helped separate the small lowered index from the blackened M. |
+| VI-000773 | read | 06 img/06_2.jpg prompted comparing the height against the adjacent digit. 13 img/13_3.jpg supported keeping the keyed form o. |
+| VI-000774 | read | 05 img/05_3.jpg helped delimit the local strike. 04 img/04_1.jpg confirmed the short underline and 18 img/18_1.jpg prompted checking the s. |
+| VI-000775 | open | 05 img/05_3.jpg prompted separating the horizontal strike and the x row. 08 img/08_7.jpg and 18 img/18_1.jpg prompted comparing the four types without completing the verb. |
+| VI-000776 | read | 04 img/04_1.jpg helped distinguish the underline from the foot. 15 img/15_3.jpg prompted following the pen loop through the old type. |
+| VI-000777 | open | 06 img/06_8.jpg prompted checking the lower position against the uncanceled sphere. 05 img/05_3.jpg helped delimit the struck cell. |
+| VI-000778 | read | 05 img/05_3.jpg helped isolate the canceled type before the space. 01 img/01_2.jpg prompted looking for a continuous horizontal, absent here. |
+| VI-000779 | open | 05 img/05_3.jpg showed how the pen hatches isolate a cancellation. 04 img/04_8.jpg prompted checking the supposed comma for a free tail. |
+| VI-000780 | read | 15 img/15_3.jpg prompted isolating both outlines. 06 img/06_8.jpg helped distinguish the displaced impression from the index after t. |
+| VI-000781 | read | 02 img/02_4.jpg focused attention on the separate arc before but. 05 img/05_3.jpg helped trace the small deletion after the bracket. |
+| VI-000782 | read | 15 img/15_3.jpg prompted following the newer stem through the old diagonal. 01 img/01_2.jpg helped separate the nearby arrowhead. |
+| VI-000783 | read | 04 img/04_8.jpg helped recognize the detached tail. 05 img/05_3.jpg prompted checking the extent of the strike to the right. |
+| VI-000784 | read | 07 img/07_5.jpg prompted comparison of the arms with lowercase k. 04 img/04_1.jpg and 15 img/15_3.jpg helped assign the bottom bar to the old capital. |
+| VI-000785 | read | 06 img/06_8.jpg helped verify that the ring and ab occupy separate positions. The named model on 086 identifies the ring. |
+| VI-000786 | open | 06 img/06_5.jpg prompted checking the place after the raised dash. 06 img/06_2.jpg helped identify the possible foot, and 05 img/05_3.jpg the canceled type. |
+| VI-000787 | read | 19 img/19_4.jpg prompted tracing the join within a single word. 20 img/20_2.jpg helped separate the i dot from the pen mark. |
+| VI-000788 | read | 15 img/15_3.jpg prompted following the low return separately from the stem of the f. |
+| VI-000789 | open | 15 img/15_3.jpg helped follow the old bowl through a correction. 07 img/07_10.jpg prompted checking for a surviving vertical beside that bowl. |
+| VI-000790 | read | 18 img/18_3.jpg prompted checking the final cell independently. 05 img/05_3.jpg helped delimit the strike to the s. |
+| VI-000791 | read | 03 img/03_2.jpg prompted counting the squeezed letters before a. 15 img/15_3.jpg helped trace the loop above the short type. |
+| VI-000792 | read | 03 img/03_2.jpg guided counting the strokes between two type cells. 15 img/15_3.jpg prompted comparison of the square and looped tops. |
+| VI-000793 | read | 07 img/07_8.jpg prompted distinguishing the open cup from the following a. 15 img/15_3.jpg helped separate the descending y and the pen strokes. |
+| VI-000794 | open | 15 img/15_3.jpg helped trace the loop over the first serif. 05 img/05_3.jpg and 18 img/18_3.jpg prompted checking each struck cell through the end. |
+| VI-000795 | read | 20 img/20_2.jpg prompted examining the marks off the line. 15 img/15_3.jpg helped check for traces belonging to a different character. |
+| VI-000796 | read | 15 img/15_3.jpg prompted checking the lower rim before naming the underletter. 06 img/06_8.jpg separated the true index after t. |
+| VI-000797 | read | 15 img/15_3.jpg helped follow the outer pen outline. 06 img/06_8.jpg prompted checking the index beyond ab independently. |
+| VI-000798 | read | 06 img/06_2.jpg prompted tracing the bottom of the old digit. 15 img/15_3.jpg helped separate the long new horizontal from the shorter head. |
+| VI-000799 | read | 06 img/06_8.jpg prompted distinguishing the index after t from the extra ring under o. 15 img/15_3.jpg helped compare the two outlines. |
+| VI-000800 | read | 06 img/06_2.jpg prompted tracing the inner foot. 15 img/15_3.jpg helped separate the original straight side from the enclosing pen loop. |
+| VI-000801 | open | 09 img/09_2.jpg prompted checking which stroke bends. Both bars run straight beyond the old impression. 15 img/15_3.jpg helped isolate its rim. |
+| VI-000802 | read | 16 img/16_1.jpg prompted checking the extra stroke. The parallel oval on 134-3/091 confirms that it belongs to the symbol. |
+| VI-000803 | read | 03 img/03_8.jpg prompted distinguishing added ink from a leader. 06 img/06_8.jpg prompted isolating the raised tick. |
+| VI-000804 | open | 05 img/05_3.jpg prompted isolating the crossing type. 12 img/12_2.jpg prompted counting points, but the centre hides the number of crossing strokes. |
+| VI-000805 | read | 18 img/18_1.jpg focused attention on the downturned final stroke. It is separate from the n. |
+| VI-000806 | read | 18 img/18_1.jpg prompted checking for the final downward return. 03 img/03_8.jpg helped distinguish the crowded ending from a leader. |
+| VI-000807 | read | 22 img/22_1.jpg prompted rotation, 01 img/01_4.jpg focused attention on the head and 04 img/04_2.jpg on the extent of the shaft. |
+| VI-000808 | read | 06 img/06_8.jpg prompted checking for a separate, hollow lowered mark. The two impressions in (16) identify it. |
+| VI-000809 | read | 06 img/06_8.jpg prompted comparison of the two lower marks, distinguishing ribbon density from a change of symbol. |
+| VI-000810 | read | 03 img/03_2.jpg confirmed the position of the inserted vowel and img/03_8.jpg kept the leader distinct from s. |
+| VI-000811 | read | 06 img/06_8.jpg directed attention to the adjacent dot, which is separate from the two legs of Pi. |
+| VI-000812 | inferred | 15 img/15_1.jpg prompted retaining the older letter and distinguishing stroke identification from correction order. |
+| VI-000813 | open | 05 img/05_3.jpg prompted isolating the x cancellation. 15 img/15_3.jpg focused attention on the superimposed horizontal stroke. |
+| VI-000814 | read | 06 img/06_8.jpg prompted isolating the two points. 13 img/13_1.jpg supported retaining the odd punctuation in the formula. |
+| VI-000815 | read | 06 img/06_8.jpg prompted checking the exact height of the low ring against the neighbouring type. |
+| VI-000816 | inferred | 06 img/06_8.jpg prompted measuring the low impression. 13 img/13_1.jpg prompted checking the actual dark mark before inferring the degree. |
+| VI-000817 | open | 12 img/12_1.jpg prompted checking the expected star against the local examples. 05 img/05_3.jpg prompted testing whether the raised type was cancelled. |
+| VI-000818 | read | 15 img/15_3.jpg prompted tracing the older serif feet below the pen letters. 06 img/06_8.jpg distinguished those feet from added subscripts. |
+| VI-000819 | read | 15 img/15_1.jpg helped distinguish the right foot of q from the superposed p stem. 06 img/06_8.jpg prompted checking both old bases. |
+| VI-000820 | read | 06 img/06_3.jpg supplied a true double tilde with two distinct continuous waves. The faint stroke here merges with the stronger one. |
+| VI-000821 | read | 17 img/17_1.jpg and 02 img/02_6.jpg prompted following the line through its turn, ruling out independent emphasis. |
+| VI-000822 | read | 15 img/15_2.jpg prompted retaining the older digit. 06 img/06_2.jpg directed the comparison to its crossbar and foot. |
+| VI-000823 | read | 03 img/03_6.jpg prompted following the cramped final strokes to the edge. 18 img/18_4.jpg helped separate terminal punctuation from letter strokes. |
+| VI-000824 | read | 06 img/06_9.jpg and 15 img/15_3.jpg prompted distinguishing displaced type from a diacritic. The lower arc and upper remnant occupy one type column. |
+| VI-000825 | read | 03 img/03_2.jpg and 15 img/15_3.jpg prompted testing whether the lower h had a distinct insertion point. It shares the typed column. |
+| VI-000826 | read | 05 img/05_5.jpg and 20 img/20_4.jpg helped separate the cancelled punctuation from the thicker adjoining dash. |
+| VI-000827 | read | 15 img/15_3.jpg and 05 img/05_5.jpg prompted keeping the comma beneath the new s. 03 img/03_7.jpg helped locate the additional strokes within the gap. |
+| VI-000828 | read | 03 img/03_8.jpg separated the start of the leader from punctuation. 20 img/20_4.jpg helped count a single comma on the type line. |
+| VI-000829 | read | 15 img/15_3.jpg distinguished replacement in place from a deletion followed by new type. 03 img/03_6.jpg helped separate And from the next stem. |
+| VI-000830 | read | 03 img/03_7.jpg and 15 img/15_2.jpg prompted measuring the available letter positions and retaining the displaced t beneath the correction. |
+| VI-000831 | read | 20 img/20_4.jpg helped isolate the baseline point. 06 img/06_4.jpg prompted checking the independent raised impression. |
+| VI-000832 | read | 05 img/05_3.jpg isolated the surviving lower punctuation under the cancelling type. 20 img/20_4.jpg helped identify its downward tail. |
+| VI-000833 | read | 06 img/06_4.jpg prompted checking both raised marks against their respective X. |
+| VI-000834 | read | 01 img/01_1.jpg directed attention to the tail and the two edges of the head. |
+| VI-000835 | read | 03 img/03_2.jpg helped align the body of the word. 15 img/15_3.jpg prompted preserving the partial second impression. |
+| VI-000836 | read | 15 img/15_3.jpg helped trace the lower letter independently. 05 img/05_5.jpg prompted matching each label to its side of the square. |
+| VI-000837 | not on the page | 19 img/19_3.jpg prompted counting the intervening groups on the page before retaining an apparent repetition. |
+| VI-000838 | read | 15 img/15_3.jpg prompted tracing the earlier horizontal independently of the visible arc. |
+| VI-000839 | read | 06 img/06_2.jpg prompted comparing the full digit contours and placement with numbered references. |
+| VI-000840 | read | 06 img/06_2.jpg helped distinguish the low bar from the diagonals. 15 img/15_3.jpg prompted separating cancelling ink from type. |
+| VI-000841 | open | 06 img/06_4.jpg prompted separating the dot from the higher and longer prime. 15 img/15_3.jpg helped isolate the arrow drawn across the x strikes. |
+| VI-000842 | read | 06 img/06_4.jpg focused attention on the offset from W and the intervening underline. |
+| VI-000843 | read | 06 img/06_2.jpg prompted comparing the complete numeral against a known numbered heading. |
+| VI-000844 | read | 06 img/06_2.jpg prompted matching the top and the shape of the open lower bowl in separate occurrences. |
+| VI-000845 | read | 15 img/15_3.jpg prompted following the old cross stroke through the re-inked loops. 06 img/06_4.jpg distinguished the raised o from the upper loop. |
+| VI-000846 | read | 06 img/06_4.jpg helped separate the dot over i from the raised circle, and 03 img/03_2.jpg prompted checking both insertions. |
+| VI-000847 | read | 15 img/15_3.jpg prompted preserving the loop under the corrected letter. 07 img/07_1.jpg directed attention to the lower end. |
+| VI-000848 | read | 05 img/05_7_cmp1.jpg helped distinguish the high type contours from the lower cancellation letters. |
+| VI-000849 | read | 06 img/06_7.jpg clarified the original two dots and 05 img/05_3.jpg helped delimit the cancellation to the upper one. |
+| VI-000850 | read | 05 img/05_3.jpg prompted preserving the untouched bottom dot. 06 img/06_7.jpg confirmed the original colon spacing. |
+| VI-000851 | read | 16 img/16_4_cmp1.jpg prompted comparing the extra stroke to the paired geometric signs in this line. |
+| VI-000852 | read | 09 img/09_2.jpg prompted inspecting both bars, and 05 img/05_7_cmp1.jpg helped follow the H through the x row. |
+| VI-000853 | read | 07 img/07_1.jpg prompted checking the descender. 15 img/15_3.jpg helped separate the typed foot and the loop below it. |
+| VI-000854 | read | 05 img/05_3.jpg prompted isolating both x positions and 06 img/06_4.jpg comparing the second mark’s height to the live hat. |
+| VI-000855 | read | 15 img/15_3.jpg prompted isolating the serifs left behind the pen diagonals. |
+| VI-000856 | inferred | 02 img/02_1.jpg resolved the apparent parentheses as an insertion. 15 img/15_3.jpg helped trace the two initials but clause position determines their order. |
+| VI-000857 | open | 05 img/05_3.jpg and 06 img/06_4.jpg helped distinguish the low cancellation from a high live sign. 12 img/12_2.jpg prompted counting the crossing strokes. |
+| VI-000858 | inferred | 15 img/15_1.jpg and img/15_3.jpg prompted following the correction through all three shared cells and separating letter identification from revision order. |
+| VI-000859 | read | 16 img/16_4_cmp1.jpg prompted tracing the outer and inner outlines separately against the other two geometric signs. |
+| VI-000860 | read | 06 img/06_4.jpg established the index level. 13 img/13_1.jpg prompted retaining a visible index despite the terminology used later. |
+| VI-000861 | read | 15 img/15_3.jpg separated type and pen. 06 img/06_4.jpg drew attention to the high dot over the first cell. |
+| VI-000862 | read | 20 img/20_4.jpg prompted checking the break and tail below the small punctuation mark against the round stops nearby. |
+| VI-000863 | open | 15 img/15_3.jpg prompted testing the remaining foot and ascender separately from the freehand loop. 20 img/20_4.jpg helped locate the abbreviation points. |
+| VI-000864 | read | 02 img/02_1.jpg established that the apparent opening parenthesis belongs to the insertion line. 15 img/15_3.jpg separated the initial forms. |
+| VI-000865 | inferred | 15 img/15_3.jpg helped follow the thin outer a and e across the two darker remnants. The earlier verb follows from the singular construction. |
+| VI-000866 | inferred | 12 img/12_2.jpg prompted counting the arms of the raised cross. 05 img/05_3.jpg guided separation of the extra vertical from the x. |
+| VI-000867 | read | 15 img/15_3.jpg directed attention to the superposed lower hook, and 12 img/12_2.jpg to the separate central bar of the star. |
+| VI-000868 | read | 05 img/05_3.jpg prompted following the type concealed in each canceled cell. 06 img/06_4.jpg kept the lowered A distinct from the cancellation. |
+| VI-000869 | open | 06 img/06_7.jpg prompted checking for two independent dots. 15 img/15_3.jpg helped distinguish the crossing stroke and the separate numeral. |
+| VI-000870 | read | 09 img/09_2.jpg prompted tracing the curvature and the separate straight stroke instead of combining them into two parallel bars. |
+| VI-000871 | read | 05 img/05_3.jpg helped count the canceled letter positions. 06 img/06_4.jpg located the original and new baselines. |
+| VI-000872 | read | 15 img/15_3.jpg prompted preserving the foot under the added loop. 06 img/06_4.jpg helped isolate the low index. |
+| VI-000873 | read | 06 img/06_4.jpg prompted checking below the heavy foot for a second sign. No extra digit or descender appears. |
+| VI-000874 | read | 01 img/01_6.jpg prompted checking both ends. 05 img/05_3.jpg helped distinguish the small crossing strokes from a head. |
+| VI-000875 | read | 05 img/05_3.jpg confirmed the short local strike. 02 img/02_4.jpg separated it from the next bracket. |
+| VI-000876 | indecipherable | 12 img/12_2.jpg prompted counting crossings. 06 img/06_4.jpg helped distinguish the raised type from adjoining ink. |
+| VI-000877 | read | 15 img/15_3.jpg prompted checking the lower letter at the left of the pen t. 08 img/08_6.jpg helped distinguish the tall pen stroke from the low type. |
+| VI-000878 | read | 05 img/05_8.jpg prompted recovering the original high mark under cancellation. 12 img/12_2.jpg checked the missing middle bar. |
+| VI-000879 | read | 05 img/05_8.jpg prompted checking above and below the cancellation. 06 img/06_6.jpg helped separate the small roof from the higher zigzag. |
+| VI-000880 | read | 06 img/06_6.jpg prompted checking the extent of the short bar. It meets the curve on the left only. |
+| VI-000881 | read | 15 img/15_3.jpg prompted looking one cell left of the t. 08 img/08_6.jpg separated the long cross-stroke from the typed e. |
+| VI-000882 | read | 20 img/20_4.jpg focused attention on the low stop. 15 img/15_3.jpg helped retain the high correction separately. |
+| VI-000883 | read | 06 img/06_2.jpg prompted comparing the foot of the digit. 05 img/05_3.jpg showed how to isolate the single cancelled cell. |
+| VI-000884 | read | 02 img/02_4.jpg separated the arcs. 20 img/20_4.jpg confirmed the short stop inside the final bracket. |
+| VI-000885 | read | 23 img/23_1.jpg confirmed that the short enclosing bars add no numeral strokes. |
+| VI-000886 | read | 20 img/20_4.jpg prompted isolating the low stop. 15 img/15_3.jpg helped distinguish the higher remnant in the same position. |
+| VI-000887 | inferred | 06 img/06_8.jpg prompted checking for the physical index. Its outline has the diameter of the open zero under pi above. |
+| VI-000888 | read | 05 img/05_3.jpg prompted isolating the old typed label. 02 img/02_4.jpg helped distinguish its surviving right delimiter from the brace. |
+| VI-000889 | read | 15 img/15_3.jpg prompted separating the original loop. 01 img/01_4.jpg helped identify the two arrowheads without adding a separate x row. |
+| VI-000890 | read | 04 img/04_2.jpg prompted comparing the straight and bent arrow labels. The lower stroke is separate from the shaft and does not reach the zero. |
+| VI-000891 | read | 15 img/15_3.jpg prompted tracking the diagonal pen tail past both surviving type feet. |
+| VI-000892 | read | 15 img/15_3.jpg helped separate the central stem from the two lower diagonals. |
+| VI-000893 | open | 15 img/15_2.jpg prompted preserving the loop and damaged tail separately from the later c. 05 img/05_8.jpg helped isolate the struck subscript. |
+| VI-000894 | inferred | 15 img/15_2.jpg prompted retaining the inner typed B. 07 img/07_1.jpg prompted checking the outer contour against the other membership clauses. |
+| VI-000895 | inferred | 15 img/15_2.jpg helped separate a typed spine and superposed arc in the arrow source. |
+| VI-000896 | read | 15 img/15_2.jpg confirmed that the two contours share a cell. The lighter upper terminal belongs to C. |
+| VI-000897 | read | 15 img/15_2.jpg helped identify the underlying C. 02 img/02_2.jpg separated the brace tip from the comma following B. |
+| VI-000898 | read | 03 img/03_2.jpg prompted locating the cramped letters. 15 img/15_2.jpg showed why the coincident a belongs in an overtype. |
+| VI-000899 | read | 15 img/15_2.jpg prompted following the old curved left edge separately from the pen stem. |
+| VI-000900 | read | 15 img/15_2.jpg prompted separating the printed loop and retracing. 06 img/06_1.jpg prompted checking that the rising stroke has no detached tip. |
+| VI-000901 | read | 05 img/05_3.jpg prompted retaining the pen strike on the typed x. 06 img/06_2.jpg helped separate the low curved type from the extra stroke. |
+| VI-000902 | read | 04 img/04_1.jpg confirmed the bar spans one type. 05 img/05_3.jpg helped separate the x arms. |
+| VI-000903 | inferred | 06 img/06_1.jpg prompted checking the raised cell separately. 05 img/05_8.jpg revealed an extra pen strike at the type cancellation. |
+| VI-000904 | read | 06 img/06_1.jpg helped distinguish the high dot from the lower point. 05 img/05_3.jpg prompted separating this token from the remaining x row. |
+| VI-000905 | read | 02 img/02_2.jpg helped separate the two typed arcs from the correction. 06 img/06_1.jpg prompted checking the raised roof independently. |
+| VI-000906 | read | 15 img/15_2.jpg prompted retaining the typed loop beneath the capital, and 07 img/07_1.jpg prompted looking at the lower end of the letter. |
+| VI-000907 | read | 05 img/05_3.jpg prompted separating the cancellation from the covered characters. 02 img/02_2.jpg prompted checking for the absent closing curve. |
+| VI-000908 | read | 04 img/04_1.jpg fixed the extent of the bar. 05 img/05_3.jpg prompted preserving the oblique pen stroke as well as the x types. |
+| VI-000909 | read | 06 img/06_1.jpg helped distinguish the detached high ring. 05 img/05_3.jpg prompted preserving the lower cancelled type. |
+| VI-000910 | read | 05 img/05_3.jpg prompted distinguishing x types over spaces from the surviving letters. 06 img/06_1.jpg confirmed the separate high stroke belongs to the last sign. |
+| VI-000911 | read | 05 img/05_3.jpg helped delimit the cancellation to the punctuation. 20 img/20_4.jpg prompted checking for the tail below the line. |
+| VI-000912 | read | 05 img/05_8.jpg helped separate the masking strokes from the small surviving hook. 02 img/02_2.jpg prompted tracing the opening arc independently. |
+| VI-000913 | read | 15 img/15_2.jpg prompted tracing the displaced foot. 06 img/06_1.jpg helped isolate the high dot from the pair at right. |
+| VI-000914 | read | 16 img/16_1.jpg prompted checking whether the inner stroke changes the symbol. The repeated geometric series fixes it as part of the circular sign. |
+| VI-000915 | inferred | 05 img/05_3.jpg and 15 img/15_2.jpg prompted separating the lower x cancellation from the legible upper replacement. |
+| VI-000916 | read | 05 img/05_3.jpg prompted checking the height of the crossing strokes. 20 img/20_4.jpg helped distinguish the low tail from a full stop. |
+| VI-000917 | read | 16 img/16_1.jpg prompted checking the extra upright. 05 img/05_3.jpg helped delimit the lower x type. |
+| VI-000918 | read | 09 img/09_1.jpg prompted checking which stroke waves. Its position above the bar identifies the relation here. |
+| VI-000919 | read | 16 img/16_1.jpg prompted checking the extra stroke. Comparison with line 21 shows a doubled rim belonging to the same glyph. |
+| VI-000920 | read | 16 img/16_1.jpg prompted testing whether the inner curve changes the sign. It parallels the left edge and stays within the contour. |
+| VI-000921 | read | 03 img/03_2.jpg prompted checking for an insertion. 15 img/15_2.jpg supported retaining the repeated impression in one cell. |
+| VI-000922 | read | 02 img/02_2.jpg prompted checking for a separate closing curve. 05 img/05_3.jpg helped distinguish the pen strike from the typewriter cancellation. |

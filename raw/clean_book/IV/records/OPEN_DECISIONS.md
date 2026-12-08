@@ -603,3 +603,160 @@ The endpoint convention is copied faithfully, even though its labels differ from
 ## New incidental struck passage and strict tier order
 
 During the tier1 inspection on72/094, a crossed tail after the live brace was noticed but is not encoded in the current text. Because it is struck material, the replacement tier rule takes precedence over immediate incidental integration. It is registered as INC-000001 in PENDING_INCIDENTAL.tsv, tier5/math=yes, positioned before the existing94/line44 carrier IV-009883. Its4.4x and2x source crops are retained, but no characters, final uncertainty status, EXTRA credit, or source change is assigned before that tier. The decision commit script prevents passing this queue position while it remains pending. The separate82 nonincidence question already belongs to tier3 IV-002265 and is likewise untouched.
+
+## Continuation from CP41: incidental live insertion punctuation on79/143
+While checking the current tier1 arithmetic carriers296–297, the source's order12-for15-or30 insertion showed a continuous lower leader, whereas the current FR/EN place literal parentheses inside the insertion. The leader does not cancel the arithmetic text. Its precise punctuation is a distinct live-transcription question, so the strict tier rule keeps it for tier3: INC-000002 is inserted beforeIV-002434, beside the existing whole-line arithmetic flags. The commit guard already enforces that position. No punctuation edit, open/indecipherable decision or EXTRA credit is taken now. Evidence and actual-view notes are in group296_297.
+
+## Continuation from CP41: bounded173 reconstruction finding
+While verifying current-tier300–301, the live173 sentence on recovering(26) from(50) required a distinct mathematical check. EXTRA27 records that the abbreviated standalone list needs the normality and action compatibility retained in(42). The explicitC2xS3 example loses normality; theD8 example (suggested byroot, independently verified) has centralepsilon and naturalU/quotient conditions yet failspsi-equivariance. Page166 explicitly declines faithful-action assumptions, so those do not dismiss the examples. The original complete42 setting and the valid174multiplicativity/descent proof are not refuted. Source and paired English are unchanged. Marginal prime/Theta, orbit-basepoint and domain issues retain their later-tier positions.
+
+## Checkpoint45 telegrams021–022
+
+Both newly listed messages were read from the authenticated folder.021 supplied research-paper gates, but022 expressly withdraws it as sent to this edition session by mistake.022 is applied:021 changes none of this work, and the original prompt and other consumed messages continue unchanged. Latest consumed message is022. The complete received texts and listing/read receipt are retained with this checkpoint.
+
+## Potential live-variable mismatch noticed during320 (2026-12-08T19:09:20.359112+00:00)
+
+INC-000003 records the current017 xi-prime/eta-prime mixture at physical25 for tier3, before IV-002716. The strict tier order controls: no glyph is settled now, and the formal320 proof uses one consistently named acting variable without certifying the mixed literal transcription. The existing incidental guard prevents this issue from being skipped. No original, EXTRA, source-change or proof-event credit attaches to the pending notice.
+
+## Historical journal context normalization applied (2026-12-08T19:16:57.867511+00:00)
+
+Sixteen paired inherited change-journal entries used whole-line/block contexts that later edits had changed at other positions. Keeping those contexts in the active after cells caused the literal final-page membership check to report sixteen false missing changes. The source pages already contain all sixteen original local edits. The options were to alter correct source pages, alter the supplied checker, discard historical rows, or narrow each journal event to its exact original local replacement while preserving the original row losslessly. The last option is adopted: no source page, translation, decision, metadata, ordering or reading count changes. The supplied checker is unchanged.
+
+The approved32-language-row/64-text-cell mapping was independently checked, then applied in a paused-writer window after root read the implementation and reviews. The complete original field values and exact TSV record bytes remain in records/journal_context_normalization/MAPPING.json. APPLY_RECEIPT.json records the completed transaction. Active journal cells now differ literally from CP41/CP45; the documented helper reconstructs both historical prefixes and bytes exactly. Future preservation audits must compare after reversal and must not claim literal equality. Historical audits remain unchanged as dated snapshots. The bounded sixteen-after-fragment check is now zero absent; no full checker gate has been run or claimed complete. Paired reading changes remain61.
+
+## Potential earlier inverse-image subscript on82/077 (2026-12-08T19:23:49.645148+00:00)
+
+INC-000004 queues the current repeatedL1 in the earlier inverse-image sentence, separately from current326’s later intersection and formula57. The source subscript is not adjudicated now. At tier3 it is due before IV-002741, and the existing incidental guard prevents it from being skipped. The related trace-form/Lie-bracket issue on071 already has IV-002737 and is not duplicated. Neither notice adds reading or EXTRA credit.
+
+## Continuation42:333 frozen hypothesis, conditional proof, and INC-000005
+
+The received333 note speaks of a doubtmarked anneaujauge, but supplied/CP41/current paired155 pages are byteidentical and alreadyplain; the metadata audit finds no inherited308 adjudication. Options were to invent a lost version/doubtmarker, silently replace the French term withDVR, or retain the observed word and state the proof hypothesis. The third preserves source and history: currentjauge/ENremain, the complete algebra proof is explicitly conditional onDVR, and the supplied note’s truncatedtail staysincomplete. No explicit termrule was found; this is not evidence that the existing translation is false. Exact lineage and scope are in run_support/continuation42_bookkeeping/METADATA_333_JAUGE_LINEAGE.md and records/continuation42/group333_334/.
+
+A possible extra initialSi/If atphysical8 has no existingdedicatedcarrier. It is INC-000005 at tier3/math before2745; current333 settles the explicit criterion and conditionalproof only, with no word-presence/error/correction credit. The four earlierpendingnotices retain their exactbyteprefix.
+
+## Exact recovery of native78/044 and the provisional polygon claim
+
+Native78/044 was absent locally and from the available remaining-scan archives. The authorized original36 source package supplied it: verified split parts002 and003 of CLEAN_BOOK_IV_part02.zip yielded the exact stored member, without assembling or claiming to verify the whole ZIP. The recovered377,198-byte JPEG matches MANIFEST SHA256 a54b11f87f04008b1f0205f45d160c6da99b7169f6d10ebdb5ce268e03f2dd43. Source addresses, part verification, ZIP metadata/CRC and reproducible extraction are in run_support/continuation42_source_recovery_78_044/. Root fully read REPORT.md and actually viewed the native after recovery; the failed and truncated prior displays are uncredited. The full native and downloaded split parts remain excluded from delivered ZIPs.
+
+For current337, the options were to treat provisional language as an error by itself, silently replace the manuscript's claim by a corrected theorem, or preserve the tentative words and test the proposed universal conclusions under their actual definitions. The last option is adopted. The F2 affine square has set stabilizer24 versus candidate8 and three different regular cyclic structures; root's separate F3 six-point construction has stabilizer36 versus candidate12 and two explicitly different structures. Both obey the regularity and unimodularity requirements. Thus the literal universal stabilizer and uniqueness proposals fail, while their qualifications stay in the transcription. No global exceptional-case classification or alpha/trace identification is asserted.
+
+## K78-05 confidence/table metadata at341
+
+The received sentence identifies an unspecified doubts table but states no precise error. A bounded lookup of supplied manifests, ZIP member names, named notes/knowledge and inherited evidence found no K78-05 table. The choice is to record the missing allegation, rather than invent table contents or promote nearby later-tier formula flags. LOOKUP_341.md states the exact negative-search limits; it does not say the table never existed. Existing later74 carriers keep their own positions and cannot be certified as rows of the unavailable table. Source and English are retained.
+
+## Current346: two tiny positive exponents and the primed relation
+
+The options were to keep plain1, substitute the mathematically necessary2, or retain an explicit1|2 doubt at each of the two source loci. Both root and independent visual review favour1 but leave a compressed2 possible after enlarged views and same-page comparisons. The third option records the remaining ink uncertainty honestly:1is first in each doubt, with two matching English formula changes. This is a completed open decision after inspection, not a deferral to move through the queue. The algebraic requirement2 is separate and does not settle author-versus-transcription attribution. The clear equals sign in(iii-prime) is retained because its equality is valid underbeta0; a parallelism would restore a presentation pattern but is not forced. The neighboring reworked(iii) sign is context, not a newly resolved later-tier mark. CP47 preceded this decision and retains its exact pending boundary.
+
+
+## IV-000347 — omitted square at78/086
+
+Both source left sides of(25) are bareu; three enlarged crops include the visibly raised2 in the immediate prose. The transcription and English remain faithful. Direct composition gives u²(x,y)=(x+1,y-1), so the second displayed u is an authorial omission, recorded as a sure flag. This decision certifies formula25 only, not the subsequent order/faithfulness programme. Coarse assigned88 is corrected to actual86. Full algebra report and receipt were read.
+
+
+## IV-000348 — repeated claim at the same two open loci
+
+Fresh083 native/crop inspection keeps the two positive exponents1|2 with1favoured; the primed relation remains a clear, mathematically valid equality. The notes entry repeats346 and adds no source or English edit. Its decision is open, so the existing uncertainty is not hidden under already-in-the-text. The same two REMAINING locus rows are reused exactly rather than duplicated. The committer now accepts only exact unique pre-existing rows with matching status, resolved location and unique current physical-line anchors for unchanged uncertain readings. Its small patch is recorded in run_support/continuation42_bookkeeping/REMAINING_REUSE348.patch. All prior decisions and locus rows remain intact.
+
+
+## IV-000350 — certain coefficient, conditional source attribution
+
+The isolated numerical fragment on78/093 plainly has3+3x−3y,1+2x−y; both language pages retain it. The preceding symbolic expression expands correctly and specializes atalpha2to3+3x−2y,1+2x−y. Their discrepancy is(−y,0), nonzero over every field. No parameter produces the numerical pair as a member of that family. Nevertheless the isolated line supplies no live parameter or equality connection, so the received low-confidence attribution remains a possible source slip. No missing punctuation/connection is invented; later nilpotent calculations are not certified. Four own crops and the complete bounded algebra report/receipt support this distinction.
+
+
+## IV-000353 — endpoint of a leading-term shorthand
+
+The source78/110writesSigma_i(U)=T^i+T^-i=U^i+ellipsisfori>=0. Definition givesSigma0=2, while a direct Laurent recurrence proves monicity of degreei forpositivei. Thus the usual strictly-lower-degree leading-term interpretation needsi>=1 and the endpoint separately. Unrestricted dots could add a constant1at0, so no unqualified false equality is asserted. The text staysunchanged in both languages and the flagstates this precisequalification. The neighboring ringnotation and Fncentralconstant already have tier3carriers2900/2901 and remainqueued; no duplicateincidentalnotice.
+
+
+## Exact context-scan recovery78/108 for current355
+
+Native78/108 was absent locally and the initial view failed with a missing-file error; it receives no image credit. The exact372100-byte image, SHA25605dd0616aa5dcb841e6beef0dfe56a8f85c0455a0c14d718888fa852027cbc83, was extracted from the cached original36splitparts002/003 after their hashes and memberCRC/header were checked. It matchesMANIFEST, with no recompression or newdownload. Sourceprovenance and method are in run_support/continuation42_source_recovery_78_108/REPORT.md. Root then successfully viewed108before its current pairedtext; its shortcontinuation is used only for355, withoutFULL_READcredit.
+
+
+## IV-000355 — compressednoun in an explicitexpositiongap
+
+The remark runs from107to108: Maisilmanque … nouspermettantdeparlerduquotient. Its source noun is nowexplicitly\unsure{sorte|sorite}, withsortefavoured; the English carriesthesameone-worddoubt. Root and aninitialindependentvisualreviewbothfavouredsorte. A same-notebook075comparison strengthened ther/eidentification, but aninformedfollowup stillcouldnot distinguish therexit/downwardnubfromcompressedri. No separatei-dot/stem is asserted as seen, and meaning is notusedtoinsertit. Afterallviews, this is a decidedopenlocus, not a postponedreading. The weakerinitialsort/soute possibilities are notretained: the75comparison supports the finaleandrpattern, whereas the r/ri allocation remains unresolved.
+
+The initialindependent4files remainunchanged after the informedfollowup; all6werefullyread beforecommit. Rootviewed8ownfinalcrops and actual08_4/20_2; the independentreviewerown7imagesare notrootviews. The remark identifiesmissingexposition, withouta specificfalsemathematicalassertion; surroundingtheorems remainunproved bythisitem.
+
+
+## IV-000356 — duplicate107–108 remark
+
+Seven primary crops and paired fragments freshly reviewed. Retain `sorte|sorite`, sorte first, using the existing355uncertainty row. No additional paired edit or mathematical proof. Native context, same-word comparator and independent355reviews reused explicitly; truncated note tail not completed. See records/continuation42/group355_356/REUSE356.json.
+
+
+## IV-000358 — five-entry compositions at86/032–033
+
+The actual source resolves the disputed received120/60locator. First two products agree with the explicit maps. The third written sigma0sigma1 does not give its displayed tuple under either convention; sigma0sigma2 andsigma2sigma0 both do. Source index1 is clear and retained in both languages. The calculation does not choose a unique intended repair. Thirteen final enlarged crops, exact compositions and bounded locator review are indexed in records/continuation42/group358_359. The truncated note is not completed; no further diagram or group classification is certified.
+
+
+## IV-000361 — relation versus full fiber product
+
+Source86/003physical14is faithful. The ordinary product retains an edge and has two-element fibers over its relation image undercondition2; the inline composition annotation and laterEon012qualify attribution as a notation issue. Both language pages remain unchanged. The unrelated brace waits at2985; outer012degree labels have no carrier and are separately pending current-tier review. See group361_362 receipts.
+
+
+## IV-EXTRA-000028–000031 — four outer incidence labels on86/012
+
+Two clear left labels remain2. Both rightlabels now carry explicit paired doubts: upper2|1(lowconfidence), lower2favored butuncertain(medium). The lower alternative is merely an unidentifiedwavyshape; no isomorphismmark or othermathematicalsymbol is invented. Dense upperink does not reveal layerorder, so no deletion/insertion sequence is supplied. Eight final owncrops, twofreshcheatpictures and a fully read informed independentvisualreport support these open decisions.
+
+The outer projections count vertexvalencies andfaceedges. A tetrahedron satisfies the reviewedconditions1/2butbothouterdegreesare3; the other two maps toAandthreeRep-to-flagmapsstillhavedegree2. A restricteddegree2case is possible, so authorialattribution isqualified; source uncertainty isseparate. FournewEXTRAplaces, twopairedlocaluncertaintyedits andtwoopenREMAININGloci are recorded. No originalTODOorFULL_READcredit is added. The earliercurrent-tierpendingnotice isresolvedbythese records; five laterincidentalnoticesremain unchanged. See records/continuation42/extra86_012_degrees/.
+
+## IV-000362 — 2026-12-08T21:42:29.592558+00:00
+
+The notes duplicate the main003relation/product formula. Three fresh crops confirm the faithful text. The previously fully reviewed361proof is reused with its nonempty and finite qualifications; ordinary product versus relational image remains a qualified notation flag. The truncated `forge` tail is preserved. No change or later-tier credit; separate degree-labelEXTRA28–31 already resolved the notice. `records/continuation42/group361_362/REUSE362.json`.
+
+## IV-000363–365 — 2026-12-08T21:43:49.828882+00:00
+
+Three documentary carriers at86/018 were considered separately in queue order, using the native title sheet and one shared enlarged Cours locator. The empty Slips heading and two generic packet descriptions specify no manuscript error. All are classified `not on the page` in that limited sense; no global absence of conjectures or course theorem has been verified. No source or translation changes. See `records/continuation42/group363_365/`.
+
+## IV-000366–367 — 2026-12-08T21:44:35.590154+00:00
+
+The two remarks about verification language and unspecified editorial question marks quote no particular manuscript error. A fresh native033 view and shared first-row crop locate the carrier. They are classified `not on the page` only in that documentary sense; the entire K86-02 packet has not been certified free of such phrases or marks. The previous358 algebraic findings remain intact. No edits or new mathematical proof. See `records/continuation42/group366_367/`.
+
+## Reason wording clarification for365/367 — 2026-12-08T21:48:19.609757+00:00
+
+After commit, the reasons for the notes carriers365 and367 were distinguished from364/366 to remove duplicated documentary wording. This is an editorial clarification, not a new source reading or changed disposition. All unchanged substantive fields and original event timestamps stand. Full before/after values and hashes are in `records/continuation42/reason_clarifications365_367/RECEIPT.json`.
+
+# Administrative locator exception:368–369
+
+Recorded 2026-12-08T21:54:45.758301+00:00. Prompt88 explicitly directs the run to decide an uncovered case by the edition's purpose, record the options and reason, and continue without asking. This case has no authenticated BookIV manuscript locus: received86/085 does not occur in the supplied BookIV page inventory or manifest. The received evidence is a generic absence remark, not an identified mathematical-error proposition. The exact originalJ156-7-10report was not recovered by the documented local/Drive lookups.
+
+The recovered BookVbase independently inventories156-7/081–085 inV.5. Its manifest-verified transcription082has the exact phrase“Tout marche !”atphysical9. This is positive transcription-only locator evidence; it does not prove the original report's identity or any manuscript glyph. Native manifest identities are expected values only, and no native was obtained or viewed.
+
+Options considered: invent a replacement scan/reading (rejected: unverified); mark open or indecipherable (rejected: these require actual ink/crop inspection and would misuse a reading status); stop the ordered queue indefinitely (rejected by the explicit continuation instruction); record a bounded administrative disposition with the conflict and missing source retained. The last option is chosen.
+
+Both original rows are `not on the page` solely as misassigned/non-locatable BookIV documentary carriers. Their `reading` cells stay empty, `seen` explicitly says no ink was viewed, and `closeup` is `none`. They receive no glyph, source-reading, mathematical-proof, global-absence or FULL_READ credit. No flags, page edits, EXTRA rows or language changes are added. No corrected_location is asserted. The notes tail is left incomplete. This exception applies consistently to both rows and to any later identical class of missing-locus documentary carrier.
+
+The exact originalJ156-7-10report, with its cote/scan references, would resolve the remaining provenance ambiguity; the outgoing checkpoint message requests it without suspending the work. A later genuine source correction must be handled in the prescribed tier/recheck order.
+
+
+## Native87/003 operator notice — 2026-12-08T22:04:44.745521+00:00
+
+The possible three-operator concern noticed while locating371 is already explicitly carried by IV-003015 and IV-003016 (tier3/mathyes, receivedline27). The two metadata files were fully reviewed. Those operators remain queued; no EXTRA, PENDING_INCIDENTAL, sourceglyph or mathematicalcredit is created. The initial pending notice remains historical; its resolution is separate at `records/continuation42/group371/NOTICE_RESOLUTION_003.json`.
+
+## IV-000372 — source relation and interval semantics (2026-12-08T22:15:26.843428+00:00)
+
+The source at87/013(b), physical10, has a compact less-than form with no separate lower bar. The long stroke below belongs to the crossing, while two nearby comparison signs have their own short bars. Read<and replace only the live lower comparison in both languages. The cancellation layer is unchanged. Confidence is high for absence of the bar and medium for choosing<against every possible handwritten prec variant; the004 comparator has a conspicuously longer left shank. This is a graphical reading, not an assertion of strict semantics.
+
+The local proof takes an upper principal interval inside Phi_{0,y} and yields[x,y], retainingx. A genuinely strict interpretation would fail the recorded least-element tests. But004physical33 explicitly uses prec reflexively withx=y; this source convention prevents promoting the original low-confidence error claim to a certain slip. Keep one possible flag explaining the distinction. No standalone strict-polyhedron definition or full cited duality theorem is certified.
+
+The received scan014tail lacks an assertion. Bounded metadata recovery did not supply it; native014 was viewed for context, but no invented second allegation or current014text reading is credited. Initial source observations and the independent report are preserved; the informed004supplement discloses parent preference exposure. Root reviewed the listed complete reports beforecommit. One paired change; no new remaining/EXTRA/FULL_READ or later-tier decision.
+
+## IV-000374–375 — interval dimension (2026-12-08T22:23:13.257825+00:00)
+
+Native87/033, currentphysical25–28, confirms the differing interval subscripts and both occurrences ofdelta−1. The live sphereletter/exponent stands separately from the canceled material. Keep the source text in bothlanguages. The canceled character, its layerorder and the earlier physical25 uncertainty receive no new decision.
+
+For ordinary graded order-complex realization, a rankgapd gives open dimensiond−2, one-endpoint dimensiond−1(cone), and closed dimensiond(contractible). The admissible tetrahedron vertex/face interval(i,j)=(0,2)has exactly two intermediate edges, so its open realization isS0, notS1. Thus the receiveddelta−2 suggestion is verified if the open interval defined immediately before is meant. It is not a unique repair for the differing inclusive subscript: a closedinterval is contractible and changing the exponent alone does not fix a sphere assertion. On033delta is a gap, while on039delta is an absolute rank; compare endpoint differences only.
+
+Both source-faithful dimensions are readhigh; each received carrier gets a qualified likely author notation/dimension flag. Five complete visual/mathematical artifacts were root-reviewed beforecommit. The12owncrops and associated source/guidance views are shared once across this same-page batch. No omitted noteending, canceledletter, general(R)sphere theorem, later039lemma, newsourceedit, EXTRA orFULL_READ is claimed.
+
+## IV-000377 — groupoid equivalence (2026-12-08T22:37:45.324985+00:00)
+
+The firstArow on119/155physical40 faithfully writes Ens5, the inserted Ens(1,5), and an equivalence sign beforeBiicos. It is retained in bothlanguages. The former five-versus-six cardinality objection is not a refutation of an equivalence of categories of structures.
+
+A precise bounded interpretation is now proved: objects are six-vertex gauche unordered complementary simple2-(6,3,2)incidence structures, with structure-preserving bijections. The manuscript's construction at86/027,029,030 uses the six compatible pentagons on a five-set, facesΩ∈P2(T), and anti-edgeincidence. It yields exactly the complementary triple model. An elementary five-cycle-link argument gives12single designs and6pairs; the naturalS5 action is exactly the120-element fullpair automorphismgroup. This gives fullfaithfulness and essentialsurjectivity. Equivalently, a chosenstructure singlesout oneelementof the dualsixsetBic(S), leavingfive; it does not mark a vertex ofthe originalS (whose stabilizer hasorder20).
+
+The independentconditionaldesign/pentad certificate and the separatelyimplemented source-model certificate were both fullycode-reviewed byroot and rerun to byte-identicaloutputs. Rootread8completeproof/code/receiptartifacts beforecommit; the largerconditionalJSON was parsed and bytecompared, not claimedfullymanuallyread. Four natives,15owncrops and2guidancepictures were actuallydisplayed. OneclippedOmega crop was refined, withthefailedscope retainedexplicitly.83terminology context was readastextonly; itsauthenticatednatives were notviewed.
+
+The outline doesnotdefineallmorphisms, so the result is explicitly for bijectiongroupoids. Oriented andtwelve-vertexdroit variants are notcertified. The bibliographicH,Le premierplan,p154 wasnotidentifiedandwasnotused; it isnotmappedto119/154or authenticatedfromthefolio154number. The originalcitation remains a documentaryrequest. One source-validationflag andone boundedcomputationevent accompanythedecision. No pageedit,newdoubt,EXTRA,FULL_READ orlateritemcredit.
