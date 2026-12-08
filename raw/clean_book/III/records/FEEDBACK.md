@@ -585,3 +585,105 @@ The first two tier1 records are checking cues or explanatory remarks, not allega
 
 ### Page review 149/55
 - Actual native shape comparison: Only the shorthand and verb resolve. Faint endings, the small lower mark, and the canceled plural remain explicitly open; the inherited aggregate is not reconstructed.
+
+
+### Page review 149/47
+- 114 at actual047: The geometric-homology determination statement is distinct from the full arithmetic étale-type claim. The prior dominant-open-immersion counterexample passes a targeted disclosed recheck; the literal capital/index uncertainties and existing bounded flag remain unchanged.
+
+
+### Page review 149/98
+- 098 own targets and relocated115: The triangular letter and three canceled short words resolve; all unresolved accents, layers, case and abbreviation remain explicit. The long canceled word and faint punctuation are checked unread. Claim115 passes only in its based good-reduction effective-action scope. Mislocated125 is excluded.
+- Relocated120 in same actual098 page group: Own ten native targets confirm the finite-extension predicate and residue-field warning. The elementary open-subgroup argument is distinct from115 and adds no duplicate flag or source edit.
+
+
+### Page review 149/62
+
+
+### Page review 149/63
+
+
+### Page review 149/34
+- 117 tier1 mathematical claim: Own native assertion and hypothesis crops confirm the current literal; the bounded proof separates the confirmed conclusion from already flagged proof/example/notation issues.
+
+
+### Page review 149/33
+- 118 tier1 mathematical claim: Own native assertion and hypothesis crops confirm the current literal; the bounded proof separates the confirmed conclusion from already flagged proof/example/notation issues.
+
+
+### Page review 149/65
+- 08 at actual149/065 forIII-000119: Deep loops in the question were checked in complete own-word details; field and relative existence statements were kept distinct. No source change or completion from expected mathematics.
+
+
+### Page review 149/78
+- 121 tier1 attribution and admitted collision calculation: Exact positive source location replaces a misleading negative-search allegation; the one-puncture case is checked nonabelianly while current glyph uncertainty and lower-tier places remain untouched.
+
+
+### Page review 149/91
+- 122 tier1 local splitting family: Genuine091 conclusion is compared with explicit095/082 subfamily wording; a conditional cocycle argument and a strict parameter-image example resolve the alleged identification without altering the manuscript.
+
+
+### Page review 149/86
+- 123 tier1 cross-reference to nontrivial collision inertia: Genuine086 reference is checked as an application of121, with the local-to-global and one-puncture dependencies explicit rather than recast as a new independent theorem.
+
+
+### Page review 149/94
+- 124 tier1 multiplicity coefficient: Cross-page target is located exactly, and effective-divisor multiplicity is distinguished from reduced support without changing the author text.
+
+
+### Page review 149/15
+- 125 second verification cue: Native boundary and continuous-cohomology proof validate the isolated torsion predicate while retaining the separate rank-one qualification.
+
+
+### Page review 149/100
+- Tier1 allegation scope and native location: Separated full-group, homological, residue-realization and external-node claims; no source change or lower-tier decision.
+
+
+### Page review 149/101
+- Tier1 allegation scope and native location: Separated full-group, homological, residue-realization and external-node claims; no source change or lower-tier decision.
+
+
+### Page review 149/102
+- Tier1 allegation scope and native location: Separated full-group, homological, residue-realization and external-node claims; no source change or lower-tier decision.
+
+
+### Page review 149/103
+- Tier1 allegation scope and native location: Separated full-group, homological, residue-realization and external-node claims; no source change or lower-tier decision.
+
+
+### Page review 149/45
+
+
+### Page review 149/119
+- 144 normalizer claim scope: Arithmetic DVR equality confirmed, geometric equality refuted; tentative text and current source uncertainties retained.
+
+
+### Page review 149/120
+- 145 normalizer claim scope: Arithmetic DVR equality confirmed, geometric equality refuted; tentative text and current source uncertainties retained.
+
+
+### Page review 149/120
+
+
+### Page review 149/123
+- 03 insertion;04 underline: Own views confirm the insertion boundary and separate negative underline; lower-tier uncertainties retained.
+
+
+### Page review 149/126
+- native scope and existing I/N uncertainty: No lower-tier alternatives resolved; questions and assertions receive different mathematical flags.
+
+
+### Page review 149/133
+- native scope and existing I/N uncertainty: No lower-tier alternatives resolved; questions and assertions receive different mathematical flags.
+
+
+### Page review 149/127
+- native scope and existing I/N uncertainty: No lower-tier alternatives resolved; questions and assertions receive different mathematical flags.
+
+
+### Page review 149/128
+- native scope and existing I/N uncertainty: No lower-tier alternatives resolved; questions and assertions receive different mathematical flags.
+
+
+### Page review 149/130
+- 160 actual marginal correction: Retain the author's explicit negative blow-up diagnosis and the remaining general minimal-model question.
+- 161 finite-residue qualification: Separate the algebraicity-only failure from the valid arithmetic quotient reduction under the written finite assumption.

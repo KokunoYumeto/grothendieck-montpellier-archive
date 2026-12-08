@@ -580,3 +580,26 @@ University70.pdf and77.pdf were fetched once and retained outside delivered tree
 ## Continuation after checkpoint36: IV-000162
 
 The source77/020 is authenticated and actually viewed; the missing dependency is the original ledger133 claim tail, truncated after v. Independent source checks are EXTRA16/17 and do not claim recovery. IV-000162 remains uncredited; continue the next located row163. Exact search/scope record: records/reading_shards/iv_parent_161_162/PENDING_162.md.
+
+
+## Continuation from checkpoint41 — 8 December 2026
+
+The active tree is restored from checkpoint_41/checkpoint_41 (the archive has two directory levels). The 308 earlier original decisions stand; this run starts at IV-000210 and obeys the replacement tier/math/file order. Previously pending lower-tier places on 83/178 are not taken with the tier-1 group. Earlier Part R acceptance for progression stands; final rebuilt PDFs and final acceptance remain due. No completed close-up omitted by LEFT_OUT.tsv is requested or recreated.
+
+CLEAN_BOOK_IV_SCANS_REMAINING_part01.zip did not arrive. The exact platform report and the available attachment sizes/SHA256 are in records/continuation42/RUN_START.json. The initial chat reported the missing attachment; the attached prompt subsequently supplied a Drive recovery route, now being used without waiting for a re-upload.
+
+Messages 017–020 were read in the authenticated Telegrams folder. 017 and 018 agree with prompt88; 019 is explicitly addressed to the previous run and does not apply; 020 corrects two passages about saving and environment-failure work. Its correction is accepted as clarification of the user instructions, without reducing deliverables or checks.
+
+Input recovery succeeded: the exact missing archive was joined from three Drive split parts, 471749733 bytes, SHA256 fbd93eab10314f146a9c123a5ffa3dd6efc8bfbaa40547922954a3dcaf3b0325. All 1093 extracted scans match MANIFEST.tsv. Stable source addresses and individual part hashes are in records/continuation42/INPUT_RECOVERY.md. No raw source archive or full scan is included in delivered checkpoints.
+
+Current-tier overlap policy: a tier1 source claim may require inspecting a passage also named by a later-tier carrier. Only the tier1 row receives a decision now; the later carrier remains in the queue, where the actual evidence may be reused. No broad same-page later-tier integration is allowed. IV-000210–218 are committed with no source edits; lower-tier185 and191 carriers remain pending. A Slips heading without a proposition is classified not on the page with explicit scope, never as proof that the entire source page is correct.
+
+## 72/080–081: missing note scope and independent checks
+
+Only truncated references to MPL_72_035-081 and IS01–IS12 are supplied in the TODO carriers. A bounded local and Drive lookup did not recover the full notes; the search and limits are recorded in records/continuation42/MPL_72_035_081_SOURCE_LOOKUP.md. The usable source assertions are nevertheless located on the actual native scans. We therefore decide those assertions using newly written independent proofs and an exact finite counterexample, without claiming to have recovered or verified the absent notes themselves. The named historical sweep is not credited as a current reading.
+
+The endpoint convention is copied faithfully, even though its labels differ from the displayed two flags. The live four-space criterion is distinguished from the later deleted d) paragraph. Its counterexample satisfies both alternatives of a pending tier-4 inequality mark, so that later mark remains untouched. A further unconditional vertical inclusion is recorded separately as an unchanged-source EXTRA finding; the supported horizontal flag chains are not conflated with that vertical claim.
+
+## New incidental struck passage and strict tier order
+
+During the tier1 inspection on72/094, a crossed tail after the live brace was noticed but is not encoded in the current text. Because it is struck material, the replacement tier rule takes precedence over immediate incidental integration. It is registered as INC-000001 in PENDING_INCIDENTAL.tsv, tier5/math=yes, positioned before the existing94/line44 carrier IV-009883. Its4.4x and2x source crops are retained, but no characters, final uncertainty status, EXTRA credit, or source change is assigned before that tier. The decision commit script prevents passing this queue position while it remains pending. The separate82 nonincidence question already belongs to tier3 IV-002265 and is likewise untouched.

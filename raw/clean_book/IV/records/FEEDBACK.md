@@ -83,3 +83,41 @@ CP31, IV-000055: entry15 and actual15_1/15_2 pictures were viewed beside the \(7
 ## CP36 local comparator lesson
 
 Actual06_2 and13_1 were reopened for the77/008/016 indices; same-page source comparators remain controlling. On016 a narrow crop cut off the rightmost lower bowl, so the first2 impression was withdrawn after an expanded crop showed3. Both actual returns and the reason the narrow trial is insufficient are documented. No source edit was made from the clipped trial. On70/118 the wider crop separated the opening parenthesis from an unread low index, preventing an invented Greek-letter alternative. These are source-evidence qualifications, not new full-page credit.
+
+
+## Continuation from CP41: tier1 IV-000210–218
+Entries04,06,12 and actual pictures04_5,06_6,12_2 were opened. They supported distinguishing the three-stroke star, raised square/primes and two complete heading underlines. No reading changed. The useful evidence was the actual full page plus bounded crops: the inherited clipped unit-question trial was excluded in favour of complete left/right phrase crops. Mathematical validation was kept separate from glyph decisions and from the full invariant-ring theorem. Later-tier191 corrections were located in IV-002217 and left pending.
+
+Tier1 IV-000219–228: tight181 crops show the raised1 and beta1 anchor; the183 first-line numeral is4 and matches the fourth exterior-power exponent. Entries06/13 and actual pictures06_6/13_1 supported keeping glyph evidence separate from expected rank. Entry07 and picture07_2 were opened for letter differentiation; decisive evidence for Psi/phi was local183/188 crops, not the unrelated calibration shape. The prior candidate2 in the supplied note is refuted; correct current FR/EN rank4 remains unchanged.
+
+### Continuation from CP41: 83/205 b/t
+
+Entries07 and13, actual pictures07_10 and13_1, were viewed beside the target. They reinforced counting the bowl/crossing and retaining the visible letter despite the contextual t expectation. Same-page b_s/t_a comparators were more decisive. No reading change resulted; the probable authorial slip is flagged separately.
+
+### Continuation: 72/023 ending and72/034 index
+
+Opened entry18 and viewed18_3 beside the word ending. The tight crop corrected an initial impression of an extra terminal loop; it supports the existing orthogonal, without treating gender as mathematics. Entry06 and same-page1/2 comparators resolved34 to2: its extended low foot differs from the short1 downstroke. This caused one paired French/English uncertainty removal. Mathematical expectation remains in the flag only.
+
+### Continuation: 72/050 cancellation limits
+
+Opened entry05 and actual picture05_3 beside the live and cancelled terms. The final B3B4 is not reached by the earlier scratching; this confirms its live status without deciding the struck B4 candidate, whose tier5 carrier remains pending. No new source change.
+
+### Continuation: 72/055 beta retained
+
+Actual07_10 and13_1 were viewed. The two bowls and descender distinguish beta from the same-line s forms. This changed the existing mathematically normalized s0 back to the source beta0 in FR/EN; the preceding54 formula supports intended s0 only in the flag.
+
+### Continuation: 72/080–081 chain labels and cancellation scope
+
+Entries05/06 and actual pictures05_3/06_6 helped keep raised prime marks distinct from cancellation strokes. The two endpoint names were retained as physically written, and the crossed beta text was kept distinct from live criterion(c). Same-page diagram and formula crops settled the source fidelity; the classification and counterexamples address mathematical truth. No reading change resulted. The missing historical IS notes were recorded as unavailable, not treated as examined evidence.
+
+### Continuation: 72/094 live brace and crossed tail
+
+Entries05/06 with actual pictures05_3/06_8 reinforced two limits: deletion reaches only crossed ink, and a mathematically needed leading1 must not be supplied to the live brace prefix. The adjacent omitted crossed tail was noticed and queued at its proper tier; its characters were not guessed. A wider boundary crop helped distinguish the live prefix from that later-tier work.
+
+### Continuation: 76/004 input index
+
+Entries07/13 with actual pictures07_10/13_1 were consulted. The decisive evidence was the target upright with broad foot versus the same-page looped alpha forms. The visible1 stays; rank typing alone would have suggested alpha and is recorded only as a likely authorial slip. No paired edit resulted.
+
+### Continuation: 79/082 and79/031 verification notes
+
+Entries06/22 and actual pictures06_7/22_1 supported separating punctuation from letters and turning each margin note level. The expanded82 margin crop restored a clipped initial accented a; the expanded31 domain crop restored a clipped terminal prime. Each replacement was actually viewed before decision. The qualifiers remain unchanged, regardless of the different mathematical outcomes:82's general-ring claims fail, while31's integer/quotient-ring surjectivity holds. More generous native crop boundaries are useful for superscripts and oblique notes; they avoid inferring an absent mark from a clipped trial.

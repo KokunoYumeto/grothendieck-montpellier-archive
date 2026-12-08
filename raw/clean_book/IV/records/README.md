@@ -1,3 +1,43 @@
+<!-- CLEAN_BOOK_IV_FROM_CP41_CURRENT_BEGIN -->
+# Current continuation from checkpoint 41
+
+Updated 2026-12-08T17:20:57.915118Z.
+
+**375 original decisions are committed; 13,934 original TODO rows remain.** This continuation has added 67 original decisions, 1 EXTRA rows, 2 paired French–English reading changes, and 0 FULL_READ rows. The inherited baseline is 308 originals, 25 EXTRA rows, 56 paired reading changes and zero FULL_READ rows.
+
+Current totals: 26 EXTRA rows; 58 paired reading changes; 0 FULL_READ rows. All 148 pending first-only pages still require their own full scan reading. Source files: 1818 French and 1818 English.
+
+Next original: **IV-000277 (tier 1, math=yes, assigned 79/033)**. Work remains ordered by tier, mathematics first within the tier, then original file order. Other tiers on an opened page wait.
+
+Additional incidental passages awaiting their own tier: 1. Their exact queue positions and evidence are in `PENDING_INCIDENTAL.tsv`; they carry no reading credit yet.
+
+| Remaining tier | Mathematical | Other | Total |
+| --- | ---: | ---: | ---: |
+| 1 | 103 | 0 | 103 |
+| 2 | 943 | 0 | 943 |
+| 3 | 1,729 | 435 | 2,164 |
+| 4 | 2,087 | 1,088 | 3,175 |
+| 5 | 4,529 | 3,020 | 7,549 |
+
+| Required scan group | Unique pages | Available | Manifest-size match |
+| --- | ---: | ---: | ---: |
+| Remaining originals, assigned canonical pages | 1755 | 1755 | 1755 |
+| Pending first-only pages | 148 | 148 | 148 |
+| Union | 1784 | 1784 | 1784 |
+
+Scan coverage is a metadata inventory, not new digest verification or reading credit. 4 remaining rows have no canonical assigned page in the original TODO location; their individual attribution records control source location.
+
+New journal rows: 2 French and 2 English; 2 reading-change pairs by page and decision. Unpaired new reading rows: 0 French, 0 English. This count does not replace translation review.
+
+Incoming messages through 020 are consumed as recorded. Latest durably saved checkpoint: 42. Next checkpoint action: Next scheduled cumulative checkpoint (43, gate 2026-12-08T17:21:51Z).
+
+Part R remains accepted for progression under the inherited instruction. The final four-form rebuild, visual/layout checks and both final checker gates remain pending. This status refresh creates no PDF and claims no checker pass.
+
+Sixteen historical change-journal after fragments have been explained by later recorded substitutions into current pages (see the continuation intake audit). They have not been rewritten, fixed, or redecided. All historical README material below is preserved.
+
+Snapshot and exact ledger hashes: `records/continuation42/CURRENT_STATE.json`.
+<!-- CLEAN_BOOK_IV_FROM_CP41_CURRENT_END -->
+
 <!-- CURRENT_RESUMED_PART_A -->
 ## Current resumed Part A state
 

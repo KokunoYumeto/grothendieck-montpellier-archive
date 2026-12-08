@@ -3438,3 +3438,44 @@ At 2026-12-08T13:06:55.925868+00:00,19 specified existing rows were integrated s
 ## Ordered native work and current assembly at checkpoint67
 
 At 2026-12-08T13:55:47.382518+00:00,16 specified existing rows and86 REPAIR events have been integrated since66 on29/015,29/042,29/046 and161-4/026. Only one bounded internal e is newly recovered. No original, EXTRA or FULL_READ credit was added. Root030 and helper063 remain private. Exact historical journal prefixes are preserved. Beginning with new67/65 only, serial temporary assembly, verified persistent saving and hash-bound portable baselines replace permanently retained new local assembly buffers; every earlier completed checkpoint path and object remains intact. Buffer release is permitted only after exact save identity, xattrs, ZIP and baseline checks succeed. Complete immutable checkpoints remain recoverable by their saved IDs and required filenames. This storage case and its guards preserve every deliverable while allowing the task to continue under observed disk and memory pressure.
+
+
+## Scoped reading-space macro correction at 2026-12-08T14:17:47.270865+00:00
+
+The current29/063 proof exposed two joined words despite ordinary source spaces. The isolated original/candidate experiment confirmed the cause in ARCH@readtext: its expandable conditional terminator let the zero-kern dimension scan consume the following space. The options were repeated page workarounds, leaving the concrete defect for later, or correcting that exact shared macro. The minimal shared correction was adopted now: two nonexpandable terminators, with no change to zero-kern boundaries, source wording or annotation payload. Eight recorder-bound tests preserved full-mode pixels and restored reading gaps in both languages. This addresses the defect encountered on the current page; the separate formatting pass remains stopped and no whole-book build or coverage credit is claimed. The modified operative style and exact test evidence are retained in work/resume46/shared_style_space_fix for checkpoint restoration. Earlier applied packet hashes and historical journals stay unchanged; a later receipt will close the063 reading-page confirmation.
+
+
+## Static generated-audit backing before checkpoint68
+
+Observed workspace free332140544bytes was below the projected nextIII66 ZIP plus verification headroom. This generated static initial audit is no longer being edited; a verified byte-identical alternate backing preserves its logical path and full inclusion in checkpoints. No deliverable is omitted or prior checkpoint moved/deleted. Exact path, size, SHA-256, attribute checks and memory headroom are in work/resume46/STATIC_AUDIT_BACKING_68.json. The scheduled serial ZIP/save/verify/release procedure is unchanged.
+
+
+## Ordered work at checkpoint68
+
+At 2026-12-08T14:43:13.053483+00:00,20 specified existing rows and122 REPAIR events have been integrated since67:29/063,161-4/030,29/064 and the demonstrated source-space macro repair. Only bounded d and q fragments are newly literal; surrounding uncertain letters remain marked. Root083 and helper067 stay private. All earlier historical journal bytes are retained. The report and hash-bound receipts distinguish native views, exposed peers, guide views, proofs, failed attempts and no-credit scopes. The verified67 portable baseline supplies exact preceding-state checks. Work continues after this scheduled checkpoint.
+
+
+## Instructions014–015 received before capture
+
+At 2026-12-08T14:46:00.671180+00:00, the fresh checkpoint folder listing exposed incoming014 and015, both explicitly applying to both books. Their exact text and provider identities are retained under work/resume46/telegrams, and the intake receipt records their immediate application. Message014 withdraws the outage timer: if the environment is unavailable, continue connector-accessible source and record work and retry the environment after each piece. Own enlarged native crops and all final checks remain required. No environment outage is occurring now.
+
+Message015 now controls all future ordering across both books: complete every remaining tier1 place in both before either begins tier2, then proceed by ascending tier; within a tier, mathematical places first and the other places next, in file/page order. Only current-tier places are decided when a page is opened. The755 rechecks are individually sorted by their own tier. No unresolved status is used to accelerate the queue.
+
+The live Book I queue contains one remaining tier1 recheck, I-ADD-0109. Its other pending work is all tier5:1,987 original places (738 mathematical,1,249 other) and194 existing rechecks (73 mathematical,121 other). All required tier4 rechecks are already complete. The root will take I-ADD-0109; available effort then assists Book III's284 remaining tier1 places before Book I tier5 resumes. The exact derived queue is PART_A_MERGED_QUEUE_015.json.
+
+The private067 and083 work described above was prepared before015 was received and now waits for tier5. Neither is integrated or counted as complete. The pre-intake helper snapshot's proposed next work is superseded by this instruction. All already integrated work remains intact; reordering adds no reading, proof, source change or completion credit. HANDOFF_CURRENT and the new queue point to the current priority.
+
+
+## Tier1 recheck and continuity at checkpoint69
+
+At 2026-12-08T15:32:48.773497+00:00, I-ADD-0109 was integrated with nine native crops, three documentary same-span alias updates and21 REPAIR events. The exact derivative subscript remains open and the factorial central blot unread. The mathematical objection is conditional; all four current flags now preserve that limit. Both languages keep30 lines; four complete local modes passed and were actually displayed. Original current/history counts and actual-view scopes are recorded in CHECKPOINT_69_REPAIR_COUNTS.json. Runtime recovery restored exact required inputs and retained current outputs.26 missing older local checkpoint backings remain honestly inventoried; their saved objects were not changed. Book I now has no pending tier1 work and assists Book III tier1 under015. Work continues after this snapshot.
+
+
+## Checkpoint 70: Book I unchanged while assisting Book III tier 1
+
+At 2026-12-08T16:16:01.775206+00:00, all seven central Book I ledgers matched the exact saved checkpoint-69 baseline. No new source change, decision, flag, EXTRA, FULL_READ, or specified recheck is claimed. The 2,181 remaining work items are all tier 5 and stay deferred under incoming 015. Root completed the separate private Book III 126–141 review, with 51 native views and 24 actually inspected proof pages; its evidence and integration receipts belong to Book III. The exact unchanged Book I counts and baseline binding are in CHECKPOINT_70_REPAIR_COUNTS.json. The scheduled checkpoint does not end the task.
+
+
+## Checkpoint71: Book I unchanged while current-tier Book III work advances
+
+At 2026-12-08T17:03:51.826162+00:00, all seven Book I central ledgers matched the exact saved70 baseline. No new Book I reading, source change, flag, EXTRA, FULL_READ, REPAIR or specified recheck is claimed. All2,181 remaining Book I work items stay at tier5 under incoming015. Root completed Book III152–159 with46 distinct own native views and24 actual rendered proof views; its detailed evidence and integration belong to Book III. Counts and baseline binding are in CHECKPOINT_71_REPAIR_COUNTS.json. The scheduled checkpoint does not end the task.
