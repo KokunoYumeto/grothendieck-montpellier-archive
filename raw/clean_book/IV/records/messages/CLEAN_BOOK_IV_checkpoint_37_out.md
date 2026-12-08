@@ -1,0 +1,39 @@
+# CLEAN_BOOK_IV checkpoint 37 — continued source adjudication
+
+Authenticated incoming 016 remains controlling at preparation: the broad formatting pass has ended, and Part A continues with mathematical places first and all remaining places of an opened page grouped together. The root will poll again before capture and retain any newer message separately. This is a continuation checkpoint, not a finished edition.
+
+## Current boundary and scope
+
+There are **182 committed original decisions**, covering original IDs 1–182, and **14,127 remaining TODO rows**. There are **19 EXTRA records**, **13 paired reading changes**, **11 open ink loci**, **one checked indecipherable locus**, and **zero FULL_READ rows**. The 148 first-only pages still require full reading. Since checkpoint 36, 28 original decisions and seven EXTRA records have been added. No French or English source page changed during this interval; all 3,636 page hashes and both change-journal byte hashes match checkpoint 36.
+
+The earlier reading allocation through original 182 covered tier-1 claims and their necessary source context, plus incidental findings. It did **not** finish the later-tier French, canceled, or doubt loci on those same pages. Those original TODO rows remain pending, and no whole-page reading credit was assigned. From the next newly opened page, 83/016, the work explicitly groups every remaining original TODO for that page: 22 rows across tiers 1, 3, 4 and 5, with mathematics first. The next disjoint full group, 83/022, has seven rows and is reserved for the second reader. Metadata-only inventories record both allocations.
+
+The retained formatting boundary is 1,255 source-formatting occurrences and 3,101 REPAIR rows. Lost later formatting work has not been replayed or claimed restored. The four book forms retain the Part R acceptance under 011; the available English-full PDF predates the final manuscript-reading work, and the other deliberately omitted PDFs retain their inherited masters and records. The final Part D rebuild and acceptance gates remain pending.
+
+## Principal reading and mathematical results
+
+On 77/008 and 016, the spectral and inverse-basis calculations expose genuine inconsistencies, but the written alternatives are preserved. The raised spectral digit remains an ink question separate from the weight calculation. On 016, the expanded middle-index crop confirms the written 3 and supersedes a clipped trial that had suggested 2. A different final index remains open. The source's clear incorrect signs, indices and final basis identification remain with mathematical flags. On 011, the sign comparison is qualified by the distinction between an ordinary matrix determinant and a possible signed discriminant convention.
+
+On 77/013, the displayed exact factorization differs by a fourth power of the unit parameter. That is an exact-equality discrepancy, while the surrounding divisibility/invertibility argument can remain valid up to a unit. The ordinary word-sign instance in “et = par” is recorded for the finite Part D même rendering; no global substitution was made.
+
+On 77/019–020, bounded coefficient, label and unit-condition checks distinguish clear source slips from one unresolved dense factor mark. The written value of the linear coefficient is inconsistent with direct evaluation at the displayed point; a later cancellation hypothesis has the wrong sign; an evaluation label names the wrong point; and the first tangent-plane coefficient has an extra factor. The clear equals sign in the unit-condition sentence is retained despite its contradiction. Across the entire checkpoint, all seven new EXTRA records retain their source bytes; mathematical repairs appear only in the flags and exact checks.
+
+The aggregate evidence for original 162 was truncated after a single coefficient letter. Its complete quoted clauses are located on 008, 011 and 016, and the visibly matching coefficient is on 019. After reopening the entire assigned 020 source, 162 is disposed **only for that supplied identifiable scope** as not on the assigned page. Any unquoted assertion in the lost tail remains unidentified and unverified. Independent 020 findings are not presented as recovery of that missing assertion. The exact boundary and bounded unsuccessful discovery attempts are retained in `FINAL_162_SCOPE_LIMIT.json` and the preceding historical pending note.
+
+On 77/074, the congruence condition must compare the square class with the discriminant modulo four. The written zero fails both necessity and sufficiency in explicit integer examples. On 111, the verification request is followed by the naturality argument using minus identity; its local conclusion is supported without claiming a proof of the whole preceding construction.
+
+On 77/137, the parenthetical double-orthogonal equality is clearly written. For the smooth quadratic form \(q=xy+z^2\) in characteristic two and the isotropic line spanned by the first basis vector, its double orthogonal is a plane. The pairing of that line with the quotient by its orthogonal remains perfect. EXTRA 18 therefore flags only the double-orthogonal conclusion; it does not refute the pairing or surjectivity argument. The manuscript's proof closure and separate connectedness request remain faithfully distinguished.
+
+On 77/155, the quotient rank is plainly one, the displayed ambient rank is \(2n\), and the word “impair” is also present. The rank equation is inconsistent by exactly one. Odd rank with quotient rank one suggests \(2n+1\); retaining \(2n\) instead requires quotient rank zero and a parity correction. No unique intended repair is imposed on the source.
+
+The complete original context for 83's two truncated “own idea” notes has now been recovered from the small named archive. These are proposals about a comparison with five-point moduli and coherence data, not named authorial errors. Actual anchors on 180, 190, 195 and 207 were inspected. A bounded characteristic-zero dimension check explains why additional comparison data are needed, without denying the existence of a morphism or proving an external tower claim. The notes' external registers and the entire invariant presentation are not certified. An incidental clear repeated determinant argument on 190 remains in the source with EXTRA 19: two nominal polynomial coordinates become the same function.
+
+On 83/031, the star in the scalar-product membership claim is visibly separate from the overwritten earlier expression. The identity matrix supplies a counterexample to its general unit assertion. The live star is retained, and the overwritten expression remains unresolved. Administrative headings and duplicate notes are disposed only to their actual scope, with genuine literal excerpt support.
+
+## Evidence and validation
+
+The original university 83.pdf was fetched once into excluded source storage. Only currently needed images were regenerated; every canonical image used matches MANIFEST.tsv in byte size and SHA-256. The named source-note archive passed CRC, and its hash, selected member and exact relevant sections are recorded. Full PDFs, source archives and full scan copies remain excluded from the checkpoint.
+
+All new changed/open target crops required by the committer exist within the bounded image limits. Seven unchanged EXTRA entries were checked against both current language preimages. Every claimed actual crop view has a source observation or receipt; clipped trials and one withdrawn mistaken orientation draft are explicitly marked and support no decision or credit. The current 1,818 French/English pairs remain aligned. No additional compiler run was necessary because source bytes did not change; this is not final build validation.
+
+Next original item: **IV-000183**, within the full 83/016 page group. Scheduled capture: **04:53:59 UTC**. Continue Part A after the brief capture freeze.

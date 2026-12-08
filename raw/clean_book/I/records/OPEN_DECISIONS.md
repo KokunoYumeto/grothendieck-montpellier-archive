@@ -3273,3 +3273,86 @@ For ordinary rational Chow groups graded by codimension, take an elliptic curve 
 The mandatory notation repair applies to the presented mathematical content. The exact original strings in the `before` fields of `REPAIR.tsv` are kept verbatim because incoming009 explicitly requires those before/after comparisons; they are documentary evidence of the defect, not assertions that the old formatting is acceptable. Current corrected cells are separately recorded as the `after` values.
 
 The prompt defines `DECISIONS.math` for a place in the mathematics. For an ID explicitly classified `math=no` in the supplied TODO, a repeated exemption such as “Not a mathematical choice” contains no mathematical check and is replaced by an empty optional field. This is applied only to generic exemption text; the actual reading, neutral observation and place-specific ink reason are retained, and substantive mathematical notes are not removed by this rule. The exact before/after change is recorded for each affected cell. This formatting repair gives no new reading credit and does not clear the missing-crop audit.
+
+
+## Incoming 012: unsupported inference wrapper and fused control words
+
+The supplied edition style defines `\unsure` but does not define the legacy
+`\inferred` wrapper present in 58 manuscript-source occurrences. Each was
+changed to the existing one-candidate uncertainty wrapper, retaining the exact
+argument and its live, inserted or cancelled surroundings. The corresponding
+decision status remains `inferred` where that was its recorded status: this is
+a rendering repair, not a stronger claim about the ink. The same canonical
+mapping is applied to reading cells; the active native-review pages are held
+until their guarded packets have been integrated.
+
+The other reviewed unknown control words had absorbed subsequent mathematical
+letters or prose. Splitting at their established command boundary retains all
+following characters, including the case in `\to Gl`. The source batch receipt
+is `work/resume46/CONTROL_WORDS_012_APPLICATION.json` and the complete reviewed
+mapping is `work/resume46/repair012_controls/CONTROL_WORD_MAPPING.json`.
+
+The 84 mapping entries were exercised in small probes using the actual edition
+style. Both four-page probes compiled with exit code zero and no missing
+characters. The final page of each was displayed: the full form retains
+candidate uncertainty, deletion and insertion marks; the reading form selects
+the first alternative and omits the cancelled candidate. These probes are
+markup validation only; they are not Book I builds or native manuscript checks.
+
+
+## Incoming 012: annotation mathematics and the 41/007 encoding error
+
+All 234 distinct unread-annotation arguments flagged by the explicit-control
+scope audit have been reviewed. The paired source batch places their formula
+candidates in math mode, retaining the descriptive prose, alternative order and
+cancelled/live state. Written-out `times` and `delta` remain words with their
+existing indices; their typography does not silently choose a glyph. The
+corresponding literal reading cells receive the identical changes.
+
+The 41/007 candidate for I-011540 contained two vertical-tab characters followed
+by `arphi` in each language. The original TODO mark is
+`\unsure{\varphi_i|\varphi}`, which establishes that these are damaged command
+escapes. Restoring `\varphi` retains both tentative candidates; it does not
+recover new ink or promote the indecipherable reading. Exact before/after fields
+are retained in REPAIR, and the historical raw replacement journals remain
+historical evidence.
+
+Four small actual-style probes cover every annotation in text and mathematical
+contexts, each in full and reading mode. All compile with zero missing glyphs.
+The full text-context probe's third page was actually displayed, including the
+repaired candidate. These are markup probes, not Book I builds. Source lines
+are counted by physical newline characters: Python `splitlines()` also treats
+a vertical tab as a line boundary and would falsely count this encoding repair
+as a line deletion. The application guard now explicitly counts physical
+newlines. Whole-text prose-variable and non-annotation checks remain pending.
+
+
+## Incoming 013: immediate return to ordered reading
+
+Updated 2026-12-08T03:07:01.175832+00:00. Incoming messages 001–013 have been taken in. Message 013 was fetched on 8 December at about 03:04 UTC. It ends the separate formatting pass, releases the repair gate and resumes Part A immediately in original TODO order, with tier-one and mathematical places first and each page's places together. Its 755 named rechecks join that queue. Only formulas or mathematical symbols outside math mode are repaired when their page is open for reading; ordinary numerals, words, labels and names do not need rewrapping. No new decision is held for an outstanding repair.
+
+The recorded inventory is 18,935 rows, covering 18,813 of 20,800 original TODO IDs; 1,987 original IDs remain. The run has 828 newly integrated rows beyond checkpoint 45 and the 109 accepted supplementary rows. Both language trees contain all 2,690 pages. The 531 carried FULL_READ records cover 506 required first-only pages; none is represented as a new full-page reread in this continuation.
+
+
+The 29-file draft remains unapplied. No broad formatting or global unwrapping pass is undertaken. Existing applied changes remain journaled; formula corrections are now made with the native reading of the page. I-004396 is a distinct live X/comma inside H*(X,G), not an alias of the cancelled following mark; the helper saved the exact-location audit, and no alias mutation was applied.
+
+
+## Ordered native work through checkpoint54
+
+At2026-12-08T03:53:26.685180+00:00, 53 required existing rows have been rechecked since checkpoint53, with265 exact repair events. The full counts and page receipts are in work/resume46/CHECKPOINT_54_REPAIR_COUNTS.json. These checks earn no new original-place or full-page credit. I-009562 now reads quotient from its own pencil strokes, with paired source journals and one uncertainty removed. At101/041 the first735 detail centered the adjacent indexed sign; the actual mark was relocalized and remains unread, with no new arrow asserted. The31/044 journal append path was added because a previously unchanged open word had no older change row to update; exact source and table-length guards prevent partial integration.
+
+
+## 126/002 shared-position EXTRA (2026-12-08T04:31:35.673089+00:00)
+
+The source had serialized a deleted T and a separate following X. Fresh native crops show one crossed position: a thin T-shaped top bar and shaft with heavier crossing diagonals. The following ink begins underlined affine. An independent reviewer saw only the context image and confirmed the absence of a separate intervening glyph.
+
+The old T remains read. The diagonal pair may be an X written over it, or may only cancel it. The paired French/English source now keeps these alternatives open, with inherited X first but at the same position. Full mode overlays old T on X in the first alternative, and gives cancelled T as the second; reading mode shows the first X with the existing uncertainty treatment. An explicit TeX control space preserves the following word space. The theorem's old S receives only local mathematical delimiters under telegram013.
+
+Both final small probes compiled cleanly and were actually rendered and displayed. No whole Book I was built. No original TODO, explicit755, or FULL_READ credit is added. The new EXTRA is EX-I46-126-002-LAYER. Prior R37 evidence remains archived; fresh evidence is saved under the new EXTRA id without reconstructing the historical files.
+
+Source: https://grothendieck.umontpellier.fr/126.pdf, scan2. Exact recovered native JPEG and source PDF SHA256 values, candidate-exposure disclosure and independent review are in work/resume46/root_partA_013/126_002_LAYER_PROPOSAL.json.
+
+
+## Ordered native work through checkpoint55
+
+At2026-12-08T04:39:06.058257+00:00, 98 required existing rows have been rechecked since checkpoint54, with441 exact repair events. Counts and page receipts are in work/resume46/CHECKPOINT_55_REPAIR_COUNTS.json. These rechecks earn no new original-place or full-page credit. EX-I46-126-002-LAYER separately corrects a false sequential-glyph placement and preserves the open shared-position alternatives; its paired source, individual native crops, independent image-only review and two final actual-style rendered probes are recorded. The source S receives only local mathematical delimiters under013. No Book I whole-book build has begun.

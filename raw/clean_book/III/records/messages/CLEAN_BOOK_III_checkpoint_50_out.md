@@ -1,0 +1,41 @@
+# CLEAN_BOOK_III checkpoint50 — outgoing message
+
+Captured 2026-12-08T02:25:38.252691+00:00. Incoming telegrams through012 were received and read before capture. Message010 limits LaTeX repair to the French/English text and literal reading cells; note and working-table notation demands are withdrawn. Message011 withdraws repeated-note repair and says deliberately omitted pre-run crops must not be recreated. Message012 adds garbled-encoding repair and a self-audit of actual ink views, unsupported guesses or check claims, and full-page reading coverage. Current-run own-crop and literal-reading repairs continue. New manuscript decisions remain stopped. The narrowed repair and evidence audit are incomplete; no global audit pass is claimed. Current scope, owners and findings by kind are in resume44/REPAIR_STATUS.json, ACTIVE_WORK.json and SELF_AUDIT_CHECKPOINT_50.json.
+
+## Work in this continuation
+
+The supplied checkpoint43 subset was restored without reconstructing deliberately omitted history. All1,259 attached scans matched their exact manifest sizes and hashes. Omitted supplementary and relocated-claim scans were recovered from university PDFs and also match the exact manifest; source URLs, PDF hashes, page numbers, extraction details and JPEG hashes are retained in resume44/RECOVERED*.json and EXTERNAL_SOURCE_RECEIPTS.json. The source PDFs and full scans are excluded from this archive.
+
+All four baseline forms were actually built and their2,891identities per form checked against native source traces and actual PDF destinations: French reading1,410physical pages; French full1,509; English reading1,422; English full1,517. All four first-pass logs have zero boxes above2pt and zero missing characters. User-authorized provisional baseline acceptance is in resume44/PART_R_BASELINE_ACCEPTED.json. Existing layout issues and the inherited Japanese-font warning remain for final review. Three inherited masters had stale page hashes; rebuilding through their own adapters restored current source contents without changing readings. All second passes also completed, with English full now1,518physical pages and a retained rerun warning. The unchanged original check_readers.py printed complete; its exact output and the still-incomplete clean-book checker report are retained.
+
+Mandatory repair008–012 is underway. These are inventory counts of previously committed rows, not counts of newly audit-compliant items. Current DECISIONS rows:507; status counts:{"already in the text": 18, "indecipherable": 28, "inferred": 7, "not on the page": 3, "open": 203, "read": 202, "superseded": 46}. FULL_READ rows:3; French-change rows:205; cumulative English-maintenance rows:1171. New observations, crops and individual reasons are in the ledgers and resume44/observations. The baseline books intentionally predate these manuscript corrections; final rebuilding remains due after the scan work.
+
+The first checked page159/006 resolves the repeated omega and denominator1-a as written, retaining two authorial slips and documenting why the displayed computation does not hold verbatim. Its Verifions…OK cue is a completed authorial self-check, not an unresolved request. Exact details and tests are in DECISIONS and READING_FLAGS. Malformed claim locators are being relocated from their quoted text before scan inspection; retrieval candidates are explicitly not reading evidence.
+
+Current per-page work, new findings, unresolved evidence and exact counts are summarized in CONTINUATION44.md. The accompanying ledgers distinguish original TODO decisions, newly encountered EXTRA changes and supplementary flags. The outstanding-work table includes the open and checked-indecipherable EXTRA places. The text and reading cells require the notation/encoding pass; current-run rows require actual native evidence and literal readings. Intentionally omitted pre-run crops are not reconstructed. The private142/115 packet is not integrated. After repair, remaining tier1 places resume strictly in REMAINING_TODO file order, grouped by page.
+
+## Continuation and limits
+
+This scheduled cumulative checkpoint is a continuation state, not the finished task. Every remaining TODO place and first-only page still requires its specified scan work, and the final books must incorporate all decisions and pass both unchanged original checkers. No requested source or answer is needed to continue. Earlier omitted evidence remains with the user's original checkpoints as instructed.
+
+Restore the original supplied input packages, then overlay checkpoint_50/out/ into book_III/out/. Runtime package provenance is included separately; generated TeX caches and downloaded packages are not deliverables. All current transcriptions, translations, masters, generated PDFs, ledgers, notes and this run's scripts are ordinary ZIP members; no original input ZIP, full scan, fetched source PDF or older checkpoint ZIP is nested.
+
+## Findings since the preceding checkpoint
+
+
+### New reading and mathematical flags
+
+
+No new source is required to continue. Higher-resolution color images at the individually named open close-up coordinates could distinguish some overwritten strokes, but pending work continues with the available verified scans.
+
+## Self-audit findings and repairs by kind
+
+- Outage and timing: the02:14:19UTC scheduled capture was unavailable while the workspace was offline. Access returned at02:22:13UTC with files intact. This is the delayed capture; no on-time checkpoint is claimed. The next interval resets from the delayed capture under the parent coordinator.
+- Encoding: the five previously located garbled accented characters remain repaired. The saved full inventory and repeat scan cover5,782 source pages and507 reading cells; broader audit is still open.
+- Text mathematics: the earlier fourteen annotation fixes and the142/075 control-word-boundary repair remain. The deleted old-letter alternatives on142/070 now also have explicit math mode in both languages. The scanner reports0 scope errors; its20 control candidates and13,581 plain-pattern candidates have individually recorded non-defect classifications. A separate655-entry single-letter macro inventory remains under semantic review, so this is not a global notation pass.
+- Literal readings: 321 distinct reading cells have logged repairs. Fifteen additional main-agent readings and the093/113/024 helper readings replace status/alias notes with actual transcriptions. The ready079/082 addendum is preserved but not merged: it contains five existing rows,11 cell repairs and four guarded source replacements. Its exact current-cell and source-context guards match on recovery.
+- Native evidence: all66 initially missing own-ID crops now exist, were cut from verified native pixels and actually viewed before their central merges. The main repair receipts name54 rereviewed existing places; the merged helper receipts name56. Creation alone was not credited as viewing. The wrongly located initialIII-003230 crop is preserved separately and its corrected canonical crop was freshly cut and viewed.
+- Diagram correction: fresh113 endpoint views established one omitted lowerQ1 arrowhead. It is restored identically in both languages under existingIII-003261, with paired journal entries. The upper junction remains explicitly uncertified. No new manuscript-place count is added.
+- Validation: the unchanged clean-book checker has no ledger, source-line, synchronization or required-PDF failures; it reports only10,941 undecided original places and255 first-only pages. This checker does not certify the012 repair gate. Latest source repairs still require their compilation/visual probe and the final books still predate manuscript corrections.
+- Check integrity: the complete400–507 range receipt audit and the independent review of the three existingFULL_READ claims are not finished. Earlier feature summaries do not by themselves establish line-by-line coverage. No zero count of unsupported or guessed checks is asserted.
+- Overall: 1238 exact rewrite records are retained. These count operations, not completed manuscript places. No new place has been decided since the repair suspension; the008–012 gate remains incomplete. Working-note typography and repeated-note demands remain withdrawn under010/011.

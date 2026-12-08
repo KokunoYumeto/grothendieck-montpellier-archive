@@ -754,3 +754,29 @@ Checkpoint54 is a complete cumulative capture of current deliverables and docume
 ### Scheduled capture storage recovery
 
 The first checkpoint54 ZIP attempt at the01:31 boundary failed with `OSError: [Errno 28] No space left on device`. The incomplete attempt is retained outside deliverables with size/SHA receipt. Duplicate downloaded CP14 source packages were relocated to the separate temporary filesystem with exact hash verification and original-path links; no accepted checkpoint, attachment, source scan or deliverable was deleted. This retry is the same scheduled checkpoint, not an additional early checkpoint.
+
+
+## 8 December 2026 — resumed execution and message 012
+
+Execution stopped answering at about 01:45:44 UTC and returned at 02:22:06 UTC. The workspace was not deleted. All 3,565 French and English leaves are present. The committed post-checkpoint54 transaction, cp54_paired_first1345_106_107_108, was verified against all 23 recorded after hashes, including REPAIR.tsv; its 324 repairs are intact, bringing REPAIR to 812. No canonical transaction was replayed. Checkpoint54 is unchanged at 371,554,594 bytes and SHA-256 0b141c5e92cfa09528024801fe735dd04149ce3378b2296a3cb78c75a7440802. The tool orchestration store was reset. The separate temporary filesystem was cleared: four duplicate source-archive links now have missing targets, while the extracted source files remain in the working tree. These missing duplicate packages will be fetched again only if needed, with manifest verification. No accepted checkpoint was changed. The one-hour retry timer was disabled after access returned.
+
+Message012, read from the designated Telegram folder, ends the formatting pass and directs immediate resumption of Part A. Its scope correction is applied: ordinary numerals, words, labels and names remain text; actual mathematical formulas or symbols outside math mode are corrected when their page is open. All pending broad formatting proposals are retained as uncommitted documentation. Previous out-of-scope wrapping, if any, will be reconciled without holding up new decisions. Next ordered decision is VI-000455 on 117/021. The nine source-evidence corrections requested in message011 remain explicit pending corrective work; they do not suspend the main sequence. No FULL_READ credit was added.
+
+The checkpoint55 boundary fell during the outage. Its cumulative capture is being saved after verification, with the next checkpoint due 45 minutes after that delayed capture. The four PDFs remain the accepted Part R builds, and are not represented as synchronized with later master edits. RESUMPTION_CHECK.json and TELEGRAM012_RECEIPT.json contain the dated checks.
+
+## Continuation through checkpoint56 preparation (2026-12-08T03:15:48.271079+00:00)
+- DECISIONS: 464
+- EXTRA: 723
+- CHANGES_FR: 342
+- CHANGES_EN: 8989
+- FULL_READ: 0
+- READING_FLAGS: 1267
+- REMAINING: 221
+- CHECK_EVENTS: 2124
+- REPAIR: 849
+Main decisions455–464 and15 incidental checks committed. The nine Telegram011 metadata/crop corrections are committed with protected readings unchanged;022 wrong-target crop corrected and prior bytes preserved. Next is465 on107/019; source-only package ready. Pending117004/117010 proposals are not canonical. Telegram012 scope remains in force. No new FULL_READ or global PDF synchronization claim. See messages/CLEAN_BOOK_VI_checkpoint_56_out.md and guarded transaction receipts for exact scope.
+
+
+## Checkpoint57 preparation — 2026-12-08T04:01:18.898249+00:00
+
+Main decisions are committed through470. Current counts:470DECISIONS,749EXTRA,365FR changes,9012EN change/comparison rows,1299flags,236remaining,2157events,849repairs; FULL_READ remains0. The117/004,117/010 and107/019 bounded corrections are committed with paired source/proof equality and actual four-form local reviews. The corrected-source telescope proof is separately reviewed. Next471–475 preparation retains a positive19/017 relocation, a separate472 work-boundary proposal, and exact agent handoffs. The outgoing checkpoint57 message gives qualifications and unresolved work. Capture/save have not yet occurred at this note; no final completion or updated whole-book integration is claimed.

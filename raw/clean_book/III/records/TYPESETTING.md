@@ -1,6 +1,10 @@
-# CLEAN_BOOK_III current typesetting account
+# CLEAN_BOOK_III typesetting history and current continuation
 
-**Part R: 0 of four current forms accepted.** No scan-reading decision is claimed by typesetting. Historical accounts below remain identified with their earlier versions.
+**Current continuation:** all four baseline forms were built and accepted for scan work under the explicit order override. The accepted evidence is in the continuation44 section below. They predate the new manuscript readings; the final corrected four-form rebuild and final layout acceptance remain pending. Later page-local probes are recorded at the end of this file.
+
+## Retained pre-continuation account
+
+**Historical Part R state before continuation44: 0 of four forms accepted.** No scan-reading decision is claimed by typesetting. Historical accounts below remain identified with their earlier versions.
 
 | Form | Current status | Physical pages | Source pages | Boxes >2 pt | Missing characters |
 |---|---|---:|---:|---:|---:|
@@ -398,3 +402,30 @@ Additional native font warning: both French forms report `charset data possibly 
 
 ## Continuation44 second-pass baseline audit
 All four native second passes completed and their actual PDF destinations were audited. Physical pages: FR reading1410; FR full1509; EN reading1422; EN full1518 (one more than its first pass1517). All forms have2891 source identities, zero boxes above2pt and zero missing characters. EN full still requests a further label pass; this is queued with the final corrected rebuild. The unchanged original reader checker printed complete. This checker result does not replace the deferred visual layout work or the outstanding manuscript task. Source-bound baseline captures predate active page changes. Full page-fill arrays are in resume44/*.baseline_audit.json.
+
+
+## Repair probe51: outstanding full-mode annotation widths
+
+The dated012 source-repair probe compiles all 111 affected complete language pages in both archive forms with zero missing glyphs. The reading probe has no box over 2 pt. The full probe still reports two overfull lines on 142/029, at the long retained checked-illegible annotation: 105.42181 pt in French and 75.45073 pt in English. These are probe findings to resolve in the final full-book layout pass; the baseline four books were not rebuilt by this probe. The new 159/006 diagram annotation was viewed in both rendered forms and fits without overlapping its neighboring node. See resume44/source_repair_probe_51/VALIDATION.json and the per-form logs.
+
+
+## Part A continuation after incoming013: current-page probes
+
+The current four-form baseline accepted for scan work is still the continuation44 set recorded below. It predates later literal readings and is not a final rebuilt edition. The required final rebuild and its complete layout checks remain pending.
+
+The 142/115–120 source proposals compiled in the actual archive reading and full modes with zero missing glyphs. The actual120 reading page has no source overfull. Its full-mode diagram has a98.386pt width overflow in each language and a central checked annotation overlaps contours. Those long full-apparatus labels need callouts or repositioning at the final layout pass. The separately appended claim-reading syntax sample contributes13.71709pt reading and47.25551pt full width warnings; it is not book source. Actual120 full and reading images were inspected by the helper. Evidence: resume44/helper_packets/part_a_115_120_probe/RESULT.json.
+
+The proposed143/015–016 pages, in both languages and both actual archive modes, compile with zero missing glyphs and no box over2pt. The French source pages were actually inspected in both rendered modes: checked subscript and cancelled-exponent notes remain visible in full mode and reduce appropriately in reading mode. These four-page standalone probes establish current-fragment rendering, not final pagination, source-margin geometry, or whole-book acceptance. Evidence: resume44/helper_packets/part_a_143_015_016_probe/RESULT.json.
+
+
+The143/033 proposed French and English pages and all nine new literal reading fields compiled in both actual archive modes with zero missing glyphs and no box over2pt. The independent helper actually inspected the first source page in each rendered mode, including the four changed loci. Byte-identical current sources are verified in SELF_AUDIT_CHECKPOINT_52.json. This is a page-local proof; the final corrected book build remains pending. Evidence: resume44/helper_packets/part_a_143_033_probe/RESULT.json.
+
+
+## Checkpoint53: native145 current-page probes
+
+The current145/003,035,004,025 French and English pages compile in both actual archive modes with zero missing glyphs and no box over2pt. Exact-source hashes and actual visual scopes are recorded in the four part_a_145_*_probe/RESULT.json files. Main actually viewed complete003 and025 language pages in both modes, the complete004 French full page and its critical native labels; the helper actually viewed the complete004/035 language pages in the reported modes. The corrected004 B-node index is attached above its under-annotation;025's superposed old integer trace remains attached to its one enclosure. These page-local checks do not rebuild the four baseline books.
+
+Existing narrow-probe margin furniture is clipped beyond the probe paper edge on some pages;035's inherited On/One uncertainty spacing and long marginal URL remain noted in its probe review. These are final master-layout tasks, not grounds to delay the ordered scan work. Earlier probe versions and their failures are preserved with timestamps; no failed version is described as accepted.
+
+
+The149/037 paired pages and their eight literal reading fields compile in both actual archive modes with zero missing glyphs and no box over2pt. The helper actually viewed both complete languages in both modes and the full-mode reading page; main also opened the complete FR full proof. The inherited tall marginal mark consumes vertical space, right-margin furniture/side-note text is clipped by this narrow probe geometry, and the old uncertainty macro joins the theorem abbreviation to its following number in reading mode. These existing layout observations are retained for the final master rebuild. Evidence: resume44/helper_packets/part_a_149_037_probe/RESULT.json.

@@ -1640,3 +1640,46 @@ This changes field placement, not the accepted source classification, confidence
 The user specifically identifies nine earlier IDs without any crop. Their absence was previously treated under the general omitted-history rule. That premise is now corrected for these nine alone: create fresh dated evidence and re-adjudicate them; retain all other completed source decisions. New observations must not be attributed to the earlier run. Six ID views (four physical places) are registered, with final reconciliation still pending. All source images needed are available and manifest-matched.
 
 The maths-format scanner is a diagnostic inventory, not proof of exhaustive semantic coverage. Explicitly retain the EGr/deletion false-negative, abbreviation exclusion flaws and edition-master mapping gap; fix the scanner and review omitted candidates. No candidate-only review is called a full-page source reading. The current PDFs precede the264 newest source/master formatting repairs; rebuild and check before accepting synchronization.
+
+
+## 8 December 2026 — resumed execution and message 012
+
+Execution stopped answering at about 01:45:44 UTC and returned at 02:22:06 UTC. The workspace was not deleted. All 3,565 French and English leaves are present. The committed post-checkpoint54 transaction, cp54_paired_first1345_106_107_108, was verified against all 23 recorded after hashes, including REPAIR.tsv; its 324 repairs are intact, bringing REPAIR to 812. No canonical transaction was replayed. Checkpoint54 is unchanged at 371,554,594 bytes and SHA-256 0b141c5e92cfa09528024801fe735dd04149ce3378b2296a3cb78c75a7440802. The tool orchestration store was reset. The separate temporary filesystem was cleared: four duplicate source-archive links now have missing targets, while the extracted source files remain in the working tree. These missing duplicate packages will be fetched again only if needed, with manifest verification. No accepted checkpoint was changed. The one-hour retry timer was disabled after access returned.
+
+Message012, read from the designated Telegram folder, ends the formatting pass and directs immediate resumption of Part A. Its scope correction is applied: ordinary numerals, words, labels and names remain text; actual mathematical formulas or symbols outside math mode are corrected when their page is open. All pending broad formatting proposals are retained as uncommitted documentation. Previous out-of-scope wrapping, if any, will be reconciled without holding up new decisions. Next ordered decision is VI-000455 on 117/021. The nine source-evidence corrections requested in message011 remain explicit pending corrective work; they do not suspend the main sequence. No FULL_READ credit was added.
+
+The checkpoint55 boundary fell during the outage. Its cumulative capture is being saved after verification, with the next checkpoint due 45 minutes after that delayed capture. The four PDFs remain the accepted Part R builds, and are not represented as synchronized with later master edits. RESUMPTION_CHECK.json and TELEGRAM012_RECEIPT.json contain the dated checks.
+
+
+# Correction of a crop-to-target association for VI-000022
+
+After checkpoint55, the source reader compared its previously sealed observations with the current source lines and found that the fresh crop named VI-000022.jpg depicts the top f-f chain of134-8/073 (typed line12), whereas the historical decision022 concerns the rotated-margin chain (typed line28). The recorded strokes and actual views are valid observations of the top occurrence, but do not certify the requested022 target. Thus checkpoint55's statement about nine crop views must not be interpreted as nine correctly located target checks:022 still required its actual target. This is our target-mapping error. No final re-adjudication or source change had been committed on its basis.
+
+The original crop and receipt are preserved. A newly named crop, VI-000022_T011_margin.jpg, has now been located and actually viewed by the source reader; root review and journaled own-ID replacement remain pending. The other eight ID-to-occurrence associations are being verified before the bounded historical corrective commit. No prior image-view credit is transferred between occurrences, and no new FULL_READ claim is made.
+
+## Continuation through checkpoint56 preparation (2026-12-08T03:15:48.271079+00:00)
+- DECISIONS: 464
+- EXTRA: 723
+- CHANGES_FR: 342
+- CHANGES_EN: 8989
+- FULL_READ: 0
+- READING_FLAGS: 1267
+- REMAINING: 221
+- CHECK_EVENTS: 2124
+- REPAIR: 849
+Main decisions455–464 and15 incidental checks committed. The nine Telegram011 metadata/crop corrections are committed with protected readings unchanged;022 wrong-target crop corrected and prior bytes preserved. Next is465 on107/019; source-only package ready. Pending117004/117010 proposals are not canonical. Telegram012 scope remains in force. No new FULL_READ or global PDF synchronization claim. See messages/CLEAN_BOOK_VI_checkpoint_56_out.md and guarded transaction receipts for exact scope.
+
+
+## Continuation56: corrected Riehl provenance and bounded107/019 proof
+
+2026-12-08T03:53:55.620880+00:00 — The first new107/019 mathematical report incorrectly associated the Context PDF hash with the separately read Categorical Homotopy Theory web source. Root detected this before proof credit. The original files and superseded report are retained; the correctly downloaded cathtpy PDF has size1485199 and SHA25633d20068c5294ce222d034701bf89399fe6bdf99e3d9bfe68ecbad9f6fc9abf2, title and printedp.117 checked locally. ROOT_MATH_SEMANTIC_REVIEW.md records the accepted one-direction(ii)notimplies(i) telescope proof and its foundations. This does not invalidate unrelated earlier work, authenticate omittedP07, allege an erroneous authorial assertion, or establish reverse nonimplication. The separate event MATH56-107019-II-NOT-I is now committed. The107/019 leftY uncertainty and unchanged dash/omega doubt are separately committed with paired source equality to all four inspected local proof forms. Active scan links and whole-book synchronization were not tested by those previews.
+
+
+## Continuation56: VI-000470 generic heading and conflicting locator
+
+2026-12-08T03:59:09.817414+00:00 — The supplied record quotes only Work K19-03: ## Slips, says no reading is quoted, and conflicts between cote19 and49/1. Scan0 is not a physical page. No quoted assertion can be located or tested. Applying the existing work-boundary convention, the separately inspected opening(2.8) marker on available19/006 supplies only a disclosed boundary witness; it neither locates the allegation nor proves absence on this or other leaves. The main row is not on the page with emptyreading and unchangedsource. Exact immutable TODO, chosen positive boundary and its hash-bound ownJPEG are retained in ROOT_WORK_BOUNDARY_BINDING_470.json. Missing allegation and correctlocator remain unresolved here; a quoted sentence/physicalreference would be needed to make a new mathematical allegation testable. No whole-cote search or clearance is claimed. Work continues in order at471.
+
+
+## Checkpoint57 preparation and scope — 2026-12-08T04:01:18.898249+00:00
+
+The active row is471. Work resumes from the19/017 post-seal partial and the separate19/006472 boundary proposal; commit order must interleave472. Root still must inspect the4own17 images and472 image, review the new math019006 packet, and complete source-bound flags. The107/019L24 struckword remains pending. Both current19/006 languages are present and translated; no wholesale retranslation is justified by its inventory mistag. All3local preview harnesses use an empty context URL and therefore do not test active scan links. Broad-format proposals remain uncommitted under012, and earlier out-of-scope wrappers await bounded reconciliation without delaying main rows. The cumulative snapshot is due04:02:18.660882UTC; all child writers hold with exact handoffs.

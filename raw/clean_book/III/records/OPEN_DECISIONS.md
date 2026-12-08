@@ -1237,3 +1237,17 @@ Reference scans142/024,027,037 were viewed for specified formulas used in the025
 
 ### CB117 — Live \(\gamma\), canceled \(-\), and residual convention conflict
 The three live142/025 exponents were incorrectly typed negative. Native same-page \(\gamma\) comparators and an independent helper review identify a continuous letter arm; separate detached negatives survive in canceled formulas. The live powers are corrected and the historical authorial-sign allegations superseded. The authorial target prime and claim that \(\beta\) determines \(p\) remain flagged. A new exact finite quotient test, EXTRA-III-000004, shows a residual incompatibility among the native \(\tau\), \(\rho\), \(\alpha\) and norm conventions; the flag does not choose a unique manuscript repair. Full derivations, native crops and the independent sign record accompany the decisions.
+
+
+## CB118 — Current145 evidence and checkpoint53 continuation
+
+Incoming013 remains authoritative. Seventy-four new decisions after52 cover145/003,035,004,025, with46 paired source changes and7 new flags. The exact scoped proofs, native observations, independently reviewed corrections and actual-mode probe results accompany those pages. The generation omission is not a proved counterexample under all peripheral hypotheses; the conjugator mismatch flag is conditional on the unresolved inverse-exponent layers. No new whole first-only read is claimed.
+
+The integrator now checks the complete raw-source or explicitly normalized-newline hash inside its own preflight, before validating every sequential literal anchor. A supplemental raw-hash assertion before035 had failed solely because the helper hashed universal-newline text; its surrounding shell did not halt. The later immutable52/source comparison proves the intended source identity and exact final proposal match. This incident and the representation distinction are preserved in helper_packets/145_035_NEWLINE_HASH_CHECK.json; the initial raw assertion is not represented as having passed.
+
+Only the immutable image input cache was moved to a task-specific temporary volume to preserve room for scheduled archives. All1265files were verified by size and SHA before and after, and the original images path remains a symlink. The detailed source/cache receipt is resume44/SOURCE_IMAGE_CACHE_RELOCATION_53.json. No deliverable, checkpoint, source transcription or native closeup was removed. Restore original supplied inputs before overlaying a checkpoint; the temporary backing path is not a deliverable dependency.
+
+
+## CB119 — The two149/037 translation assertions
+
+Eight further original decisions and3 paired changes bring the pre53 state to657 decisions and289 paired changes. The complete-curve fixed-point contradiction is valid with its written nonidentity qualification; the corresponding flag disposes of an inherited allegation and proposes no textual correction. The separate initial open-subset lemma has the precise once-punctured elliptic counterexample. Main independently retrieved the primary graph-diagonal theorem and reviewed four native claim details; helper supplies the complete native page/margin coverage. All actual proof scopes and limits are retained. Main now owns149015/56/65 and actual016 context for79; helper owns149011/57/63.

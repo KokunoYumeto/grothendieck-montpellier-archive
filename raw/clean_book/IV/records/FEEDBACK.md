@@ -78,3 +78,8 @@ CP31, IV-000036: entry05 and actual05_3/05_5 images helped keep cancellation loc
 CP31, IV-000038/039/041: entry 06 with actual 06_4/06_5 pictures supported distinguishing exclamation/primes from adjacent indices; all four marks on 84/136 and the exclamation on 84/176 were already retained. Entry 07 with actual 07_2/07_4 pictures supported a crossed-letter comparison on 84/100. The same-page \(\chi=2\) form, rather than a general mathematical expectation, settled the initial \(\chi\) and changed the paired tentative \(\gamma\) to \(\chi\).
 
 CP31, IV-000055: entry15 and actual15_1/15_2 pictures were viewed beside the \(7.8\times\) first boxed index. The overlapping strokes did not establish which \(1\) or \(2\) form stands last, so the existing uncertainty between \(1\) and \(2\) remains open. A separate exact test isolates the clear second-index error without forcing the first.
+
+
+## CP36 local comparator lesson
+
+Actual06_2 and13_1 were reopened for the77/008/016 indices; same-page source comparators remain controlling. On016 a narrow crop cut off the rightmost lower bowl, so the first2 impression was withdrawn after an expanded crop showed3. Both actual returns and the reason the narrow trial is insufficient are documented. No source edit was made from the clipped trial. On70/118 the wider crop separated the opening parenthesis from an unread low index, preventing an invented Greek-letter alternative. These are source-evidence qualifications, not new full-page credit.

@@ -218,3 +218,65 @@ The first two tier1 records are checking cues or explanatory remarks, not allega
 - Entries06/07 and an independent shape-only check support the angular4 in another tiny index; its retracing chronology is not invented. This separate mathematical mismatch is registered as EXTRA007.
 - Entry03 distinguishes the prose pq from the same-page dotted P_i; only that wrapper is resolved. Overtraced diagram accents and cancelled glyphs remain uncertain.
 - The native045 sum is contextual evidence only; no FULL_READ or closure of its unrelated TODOs is claimed.
+
+
+### Independent page review 142/115
+- 13_the_sign_makes_no_sense_at_its_place.md: Clear sigma and contradictory targets remain native. The edge-center tiny glyph is marked uncertain instead of converting a contextual expectation into a proved author error.
+- 22_slanted_margin_note.md: Declared level rotation identifies the cancelled demonstrative position but does not reconstruct its hidden letters.
+- 15_letter_written_over_another.md: The dense Eq9 source does not support a fabricated layer order. The endpoint comparison uses its clear target independently.
+
+
+### Independent page review 142/120
+- 06_small_marks.md: Actual separate crops distinguish absent versus present commas, application parentheses, and an old raised prime. Tiny retraced marks are not converted into expected labels.
+- 05_struck_writing.md: Independent surviving prime is retained within deletion; continuous cancellation strokes do not supply missing word letters or old arrows.
+- 13_the_sign_makes_no_sense_at_its_place.md: Clear membership and Q stay literal with separate diagnostic flags. The unclear diagram label is not changed to an expected type1 from geometry.
+
+
+### Independent page review 143/15
+- 10_curved_capital_notebook_145.md; img/10_1.jpg; img/10_4.jpg; actual143/013 and017 extension-capital comparisons: The curved-capital guide was checked against actually opened143 examples; the unread fourth015 form remains open rather than being selected by context.
+- 07_one_letter_or_another.md; img/07_1.jpg; 06_small_marks.md; img/06_9.jpg: Visible upper and lower bars distinguish the clear wrong index from the locally visible hooked object-set letter.
+
+
+### Independent page review 143/16
+- 10_curved_capital_notebook_145.md; img/10_1.jpg; img/10_4.jpg; actual143/013 and017 extension-capital comparisons: The curved-capital guide was checked against actually opened143 examples; the unread fourth015 form remains open rather than being selected by context.
+- 07_one_letter_or_another.md; img/07_1.jpg; 06_small_marks.md; img/06_9.jpg: Visible upper and lower bars distinguish the clear wrong index from the locally visible hooked object-set letter.
+- 01_dash_or_arrow.md; img/01_3.jpg; img/01_6.jpg: The compressed terminal downward tick is present in the actual arrow target and the opened guide image; the reading is not supplied solely by map semantics.
+
+
+### Independent page review 143/33
+- 01_dash_or_arrow.md: The definite left wedge is kept despite the expected exact-sequence orientation; the separate right bulb is selected only as an inferred map.
+- 07_one_letter_or_another.md: Same-page closed-loop and stacked-stroke comparisons do not resolve the small live subscripts; the distinct old lower loop rules against a plain unit index.
+- 05_struck_writing.md: Surviving old strokes are read separately from the live replacement. The old initial unit and crossed bottom capital remain uncertain.
+
+
+### Independent page review 145/3
+- 13_the_sign_makes_no_sense_at_its_place.md; img/13_1.jpg; 06_small_marks.md; img/06_9.jpg: A literal two-stroke equality in the product slot is retained and algebraically flagged. The expected marginal parameter equality does not settle the crossing ink.
+- 05_struck_writing.md; img/05_8.jpg; 15_letter_written_over_another.md; img/15_3.jpg: Overwritten old letters remain located as underlying layers, with checked annotations where their full skeletons cannot be isolated.
+- 06_small_marks.md; img/06_9.jpg: Actual same-page accented-preposition and colon comparisons distinguish the asymmetric two-part preposition from punctuation.
+
+
+### Independent page review 145/35
+- 08_a_word_and_his_letters.md: Actual pictures changed the initial visual arrow hypothesis to the reduced French predicate est. Its opening curl and detached final t match both examples. Dotted and short prefixes are retained literally, without expansion.
+- 12_star_or_tick.md: Two dense native starred occurrences were compared with a same-page plain plus. The star is not assigned a units-group meaning from its shape.
+- 16_script_capitals.md: The two ornamental permutation symbols clearly match one another, but the manuscript does not settle the inherited fraktur-versus-script naming; both stay open.
+- 05_struck_writing.md: The surviving old tau is read independently of its cancelling stroke, while the preceding branched trace is explicitly checked unread.
+
+
+### Independent page review 145/4
+- 06_small_marks.md: The actual small-mark examples directed counting both roofs and reopening the detached subscript dot. A tighter native detail overturned the initial undotted private proposal before integration: both remaining I-versus-pi candidates now explicitly retain the dot.
+- 10_curved_capital_notebook_145.md: The isolated and two large double-curved capitals are read as script E; the smaller incomplete final body remains open. The single-bowl G forms are distinguished on their actual inward return.
+- 15_letter_written_over_another.md: The heavily retraced B node does not expose a separate preceding D. Its unread superposed trace is annotated at that one node without inventing a strike or layer order.
+- 05_struck_writing.md: The page-wide cancellations are retained. Unread smaller canceled marks receive checked annotations, while exposed hats and script-capital curves are counted separately from long cancellation strokes.
+
+
+### Independent page review 145/25
+- 06_small_marks.md; img/06_9.jpg: Filled raised exponents remain open, with their old characters explicitly checked unread. A separate terminal and native same-page comparison support the plural word.
+- 02_brackets_or_insertion_mark.md; img/02_4.jpg: The definite squared right foot changes the enclosure candidates, while the obscured left side remains unresolved. A real missing parenthesis is retained and flagged.
+- 05_struck_writing.md; img/05_8.jpg; 15_letter_written_over_another.md; img/15_3.jpg: The unread old profinite-integer trace is placed at its overlapping position, not as an invented separate factor.
+- 13_the_sign_makes_no_sense_at_its_place.md; img/13_1.jpg: Generation omission and mixed conjugator conventions are tested independently; expected valid algebra does not decide crossed exponents.
+
+
+### Independent page review 149/37
+- 08_a_word_and_his_letters.md: The actual pictures support stroke-by-stroke reading of the canceled French word, while the compressed theorem abbreviation does not settle case.
+- 01_dash_or_arrow.md: The literal short dash is retained rather than expanded to a different sign based on mathematical meaning.
+- 22_slanted_margin_note.md: The complete slanted marginal sentence was reopened on its joined native crop and a separately recorded orientation aid; no content was supplied from its mathematical expectation.

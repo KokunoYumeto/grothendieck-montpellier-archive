@@ -1,6 +1,6 @@
 # Current continuation status
 
-See README_CP39.md and PROGRESS_CP39.json for current counts and continuation state. Earlier checkpoint READMEs and the original text below remain historical documentation.
+See README_CP42.md and PROGRESS_CP42.json for the restored current state and message009: the formatting pass and repair hold have ended; Part A continues. Earlier checkpoint records remain historical.
 
 ---
 
