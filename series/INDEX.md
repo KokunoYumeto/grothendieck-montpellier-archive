@@ -27,7 +27,7 @@ the line **newest** below names the one to read.
 
 Each tome's newest return; checkpoints are work in progress, a final is the finished tome. Since 7 December 2026 one run, `SERIES_TOMES_REST`, writes every tome in turn, continuing Tomes II.A and II.B from their own runs' checkpoints; where it holds a tome, its checkpoint is that tome's newest.
 
-- **TOME_II_A**: newest **the series run's checkpoint 14 (20261207T2314Z)** -> `tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_14_20261207T2314Z`
-  PDFs: [TOME.pdf](tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_14_20261207T2314Z/TOME.pdf) (413 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_14_20261207T2314Z/TOME_WITH_HIS_TEXT.pdf) (429 pp)
+- **TOME_II_A**: newest **the series run's checkpoint 16 (20261208T0122Z)** -> `tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_16_20261208T0122Z`
+  PDFs: [TOME.pdf](tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_16_20261208T0122Z/TOME.pdf) (413 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_16_20261208T0122Z/TOME_WITH_HIS_TEXT.pdf) (429 pp)
 - **TOME_II_B**: newest **its own run's checkpoint 27 (20261207T0423Z)** -> `tomes/TOME_II_B/checkpoint_27_20261207T0423Z`
   PDFs: [TOME.pdf](tomes/TOME_II_B/checkpoint_27_20261207T0423Z/TOME.pdf) (560 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_B/checkpoint_27_20261207T0423Z/TOME_WITH_HIS_TEXT.pdf) (565 pp)
