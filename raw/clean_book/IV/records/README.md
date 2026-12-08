@@ -1,3 +1,21 @@
+<!-- LIVE CONTINUATION BEGIN -->
+# Current continuation — checkpoint 34
+
+Updated 2026-12-08T02:06:30.648627+00:00. Messages 013–015 govern this run. The complete mathematical-text audit has **NOT PASSED**, so new source-reading credit remains paused. The required formatting scope is canonical French/English text and current reading cells. Notes and working tables receive no further math-format rewrites; inherited pre-run work is retained under message 014.
+
+The source-reading boundary remains 123 original decisions, 14,186 original rows remaining, 11 paired reading edits, nine EXTRA rows, eight open loci, zero FULL_READ rows and 148 first-only pages pending. All committed original decisions are tier one. The seven documented gaps are 040, 042, 043, 071, 072, 074 and 076; item 131 remains undecided.
+
+The correction ledger now has 3,101 itemized entries, including historical note/table work performed before message 013 withdrew that scope. Source formatting has repaired 1,255 occurrences at 628 aligned loci in 704 files: 98 annotations, 16 isolated letters, 1,087 mathematical values/modulo expressions and 54 relation signs. One French pairwise numeral has an unchanged English word translation. No source glyph, alternative or cancellation decision was selected by these formatting repairs. Fifty-nine composite or shortened reading cells were replaced by complete literal source blocks after checkpoint 33; eight further reading mirrors were synchronized to current source formatting. All 123 readings compile with zero missing characters.
+
+All 265 existing referenced crop files reproduce exactly from 71 manifest-verified scans and have actual-view receipts. Twenty-one administrative literal excerpts now have explicit bounded support in 43 newly accepted crop files; two clipped trials were rejected. The physical description of item 001 now says a rounded loop, preserving the unresolved 0|O reading. This adds no decision or full-page reading credit. All nine EXTRA entries and all eight open crops were included in the evidence audit.
+
+All 3,636 source files and 123 readings pass strict UTF-8 decoding and the recorded replacement/control/Latin-1/Windows-1252 damage screen, with zero candidates or encoding repairs. All 1,818 language pairs retain equal line counts; all 722 source-file deltas are accounted for. All current-run journal after fragments occur literally in current source. The 101 distinct formatting forms compile successfully; this is a bounded syntax check. Residual semantic classification of mathematical source text continues. Part R remains accepted as it stands under 011; its PDFs predate these changes and final Part D rebuilds remain required.
+
+Current details: records/CONTINUATION_CP34_STATE.json, records/CP34_REPAIR_VALIDATION.json, records/CORRECTION_004_REPAIR_GATE.json and records/repair015/. The seven source-discovery gaps have now been resolved by exact recovered context or authenticated scan locations; their adjudication remains pending. Resume with original row 040 after the repair gate passes. See records/RECOVERED_PENDING_CLAIMS_CP34.json. The dated material below is retained history and does not override this live status.
+<!-- LIVE CONTINUATION END -->
+
+---
+
 # Current continuation: checkpoint 30 preparation
 
 Part R is accepted as it stands for progression under the current prompt and message 011. The English full form was built once: 1,067 physical pages, 1,818 source sections, zero missing characters, two boxes over 2 pt (maximum 102.13858 pt). Outstanding layout and runtime-provenance checks are recorded in TYPESETTING.md and part_r_resume/PART_R_TRANSITION.json for the final rebuild. The other three deliberately omitted PDFs retain their inherited masters and records and are rebuilt in Part D. No final checker success is claimed.
@@ -441,3 +459,18 @@ Clarified actual working-tree deletion recovery: agent recollections preserved p
 ## Continuation after checkpoint25: source022 and completed full021 review
 
 The full021 French review is complete:307 required pages are covered by290 actual current whole-page views and17 strict original018 carries.306 are clear; physical612 has an arrow-label/tilde contact. Lost020 views receive no credit. The paired79/256 full-label repair passed eight actual local compiles, exact reading-raster identity and independent source/transaction/detail checks. Root applied source022 with exact freeze SHA2562babb2a37e0a4c825de413c2e6d4d0d5e6d0f26ed82321020280002b2efdce86. Only two source lines changed; no manuscript reading changed. The accepted968-page French reading021 publication remains preserved as historical; its complete independent promotion check is recorded. Fresh current022 full and reading publication gates remain pending. The exact histories, handoffs, current images, ledgers and proofs are under continuation/recovery_20261207. Work remains in Part R, with zero new Part A/B decisions.
+
+
+<!-- CP31 CURRENT BEGIN -->
+## Current continuation: checkpoint 31 preparation
+
+Updated 2026-12-07T23:53:06.602950+00:00. This section supersedes historical progress statements above. The CP29 inputs were restored and authenticated; incoming telegrams 001–011 were consumed. Telegram 011's revised Part R order was applied: EN_full was built once (1,067 pages / 1,818 source sections), and the four forms were accepted as they stand for progression. The current Part R report preserves two overflows above 2 pt, eight low-fill pages, and the 20 newly generated font-cache provenance inputs. The build's source-input hashes did not change. Final layout repair and the complete final build/checker gates remain in Part D.
+
+Part A now has 67 committed TODO decisions, 14242 remaining TODO rows, 7 paired French/English changes on 7 pages, 6 unchanged-ink EXTRA rows, and 2 open ink loci. There are zero FULL_READ rows; all 148 first-only pages remain to be certified. IV-000040, IV-000042 and IV-000043 remain undecided attribution blockers without invented seen fields. Detailed searches and required source information are in ATTRIBUTION_BLOCKERS_CP31.json and OPEN_DECISIONS.md.
+
+The next located item is IV-000071 at 84/144; actual worker reservations are maintained by the coordinator. Current paired text has 14 file hashes differing from the pre-reading freeze, exactly accounted for by the paired change records. All 1,818 French/English page pairs retain equal line counts. Inherited English change rows (99) remain intact. The Part R PDF predates these reading changes. See records/CP31_READING_VALIDATION.json and records/CONTINUATION_CP31_STATE.json for the authoritative counts and hash inventory.
+
+No final completion is claimed. Cumulative checkpoint 31 is due at 23:57:46 UTC on 7 December 2026; the parent coordinator owns its durable save and telegram poll.
+<!-- CP31 CURRENT END -->
+
+

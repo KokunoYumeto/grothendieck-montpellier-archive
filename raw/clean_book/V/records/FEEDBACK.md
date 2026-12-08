@@ -2429,3 +2429,79 @@ All23 local crops were actually inspected. The nine aggregate crops generated be
 ## Page043
 
 Used the same actually opened small-mark, cancellation, skeleton, function-word and ending examples05_11,06_4,08_6,08_10,09_4,09_7,18_3. Same-page Autant comparison helped resolve that phrase. The hooked arrow, compact a-reference and abbreviation stop were clearer than grammar. Struck properties was narrowed after7x examination. Ending examples supported keeping oublie(e), signifi(e/ant) and the crowded finale spelling open. Rotated source crops preserve or enlarge native pixels; transforms are documented. Four displayed navigation crops miss their intended target and are marked, with replacement evidence cited in decisions. No image was credited merely because generated.
+
+
+# Page044 feedback
+
+Used previously opened05_struck_writing,06_small_marks,08_a_word_and_his_letters,09_wavy_stroke_and_straight_stroke,18_word_endings and actually viewed images05_11,06_4,08_6,08_10,09_4,09_7,18_3. Re-read09 and READING_KNOWLEDGE section3 for flattened low words: on a is explicitly inferred from sense, not called a letter-by-letter read. Two i-dots and initial crossed descender helped select fini. No final s/t decision was made where cancellation supplies the crossing. The tenfold punctuation detail excludes a clean colon or semicolon but leaves an uninterpretable curl. The small-mark example helped separate actual written primes from requested mathematical corrections. An additional hypothesis-based counterexample strengthens the old page043 formulation flag without changing its source decision.
+
+All displayed crops were inspected before credit; incomplete membership locator crops are identified and replaced by a complete target crop. Full page review credits no anonymous historical identity and no first-only reread.
+
+
+# CP38 reading feedback:156-4/002 and004
+
+The entry02 example02_6 materially changed002: the doubtful opening parenthesis before Cas is the downturned corner of the continuous insertion leader below topologique. Both the tight corner and wider leader were inspected; the written closing parenthesis later in the line remains. Guide07_7 supplied the continuous-return G comparison, and the clear GF crop supports that reading. The rotated002 margin and same-page Figure heading resolved the capital F.
+
+Actual guide pictures opened in this batch were02_6,05_11,06_2,07_7,08_9,09_2. Entries02,05,06,07,08,09,22 were read either here or earlier in this same continuation. The already inspected22_2 example informed the rotation of the margins. Guide05's separation of deletion strokes from letter bodies helped keep unresolved old formulas and words explicit. Same-page intact modèle, modéré, Figure, propriété and Sigma-F were more directly useful than a generic letter exemplar for the corresponding local questions.
+
+The most useful operation was the transition from whole-page navigation to native individual details:004's top family-inclusion sign looked membership-like at page scale but its native crop showed the already-transcribed subset sign. No change was made from that initial impression. The002 navigation/context crops and partial004 crops were retained as documented context/misses, with decisions citing the actual replacement evidence.
+
+Where staining or source cropping removes an ending, grammar and mathematical expectations were kept separate from visible ink. In002's canceled union, the union cup and X-j are visible, but its crossed lower limit is clipped by the source edge. Only that limit is marked checked-illegible. Literal Ys and maximal/greatest language remain with mathematical flags.
+
+
+# Reading feedback, page007
+
+Consulted previously opened05,06,08,09,18 and the actually viewed examples recorded in DECISIONS. Newly read15_letter_written_over_another,21_accents,16_script_capitals; images15_1,15_3,21_4 were actually inspected. No16 example image is credited. The overwrite guidance supports preserving both visible letters and labeling chronology as inference where only context settles it. The accent example prevents inserting an acute required by ordinary spelling but absent from the source. The adjacent full strate word provides a same-page comparator, yet the differing height and collapsed a do not prove an abbreviation. The apparent descender inside the final dimension word belongs to the formula above, so it cannot support a chosen b or l.
+
+All crop rows were actually displayed and inspected, including four whose first attempted combined output was truncated and then successfully re-displayed. V-008478 is an incomplete initial locator; its whole-word and comparator replacements were inspected. No anonymous historical count is converted to individual decisions.
+
+# Page008 reading feedback
+
+The small-mark guidance and actual example06_4 helped distinguish separate primes, lower zeros, a membership middle bar and an arrow shaft. The tenfold arrow crop resolves a genuine shaft with a two-wing head; the single comma candidate is excluded. No period follows the abbreviated s, and the nearby distant dot was not borrowed into that reading. The long final t distinguishes tout from tous; the absence of an additional letter loop narrows toute. The right page border still prevents reading the final e of the compatible-pairs gloss. The one-candidate satisfaites word is explicitly inferred from its surviving skeleton and sentence, not presented as a complete letter-by-letter recovery. Canceled subscripts are not inferred from the live marginal gloss.
+
+Previously opened05,06,08,09,18 and the actually viewed examples recorded in DECISIONS were used. All new bounded crops were displayed and inspected; source-pixel aliases are identified as aliases.
+
+
+# Book V CP38:156-4/010
+
+Whole source preceded candidate exposure. Eighteen original targets are decided; six paired changes preserve the visible Phi replacement, the accented là and three irrecoverable canceled traces. Formée is explicitly a sense-based inference, not a claim that the vowel is distinct. Ten places remain open after native enlarged views. The anonymous aggregate31 is one superseded original, with no invented legacy locators. The family-membership type slip is retained literally and flagged; no mathematical repair is substituted into the transcription. This base-full page does not add a FULL_READ record.
+
+
+# Book V CP39:156-4/015
+
+Twenty-nine original places were inspected after whole-page source-first review. Thirteen paired edits resolve two live tte abbreviations, the raised-t formell abbreviation, Soit, three str.te abbreviations, the canceled subscripted prime, canceled Soit and peut; they also narrow two canceled words and replace one blacked-out index by a checked marker. Sixteen places remain open, one index indecipherable. An unchanged-ink EXTRA records the repeated opening comparison. The reversed comparison of refinement with inclusion is flagged using this page's explicit equality-of-open-strata definition; the separate004 raw-family defect is not concealed. The old aggregate36 receives one superseded decision, not36 new locators. No FULL_READ credit is added for this base-full page.
+
+
+# Page016 feedback
+
+Used the previously read05,06,08,09,18 and the actually viewed examples cited in DECISIONS. The same-page live existential comparator helped separate a canceled right-spined three-arm sign from F. The next canceled character instead retains a left spine and two right arms, separating F from the crossing X-shaped cancellation. The local shorter strike through figures F,F-prime was distinguished from the two long cancellation lines in wider native-scale crops. The overwritten numeral above live3 remains open2|8; numerical sequence is not allowed to erase a visible lower loop. The canceled old script/ordinary F remains open even with two adjacent/comparable live letter styles. The extra e before the final apostrophe is retained despite ordinary French spelling.
+
+Thirty original bounded crops were all actually viewed beforeCP38; two exact-pixel aliases document duplicate claims afterCP38. Their preserved pre-checkpoint provisional assessments and subsequent finalized decisions are separately identified.
+
+# Page 017 feedback
+
+The slanted margin required genuine source crops rotated clockwise 45 degrees after native-scale enlargement. The rotation angle and expanded output dimensions are explicit in CROP_PROVENANCE.tsv. No contact sheet, synthetic letter repair, or shrinking was used. The complete margin reveals the explicit F-double-prime definition that the earlier reader objection overlooked. Inspecting that context changes the scope of the flag.
+
+The same-page live alpha gave a decisive comparator for the lower fixed 2. The mathematical consequence was then checked separately using three complementary arcs of a circle. The m-like two-stroke abbreviation remains open between two styles: the small upper notches favor underlined m, while the lower hook resembles the documented barred-m convention. Both plain equals and a connected subset curve are excluded by the detailed stroke structure. The word sense does not decide the remaining graphic choice.
+
+The marginal comma and final dash are resolved by distinct marks. The negative word pas is explicitly inferred from the construction's goal, because overlapping marginal ink prevents a full letter-by-letter reading. The formel prefix, its canceled ending, the canceled im/in, old component index, letter beneath Frontiere, and singular/plural canceled cell word remain open with individual reasons. The overwritten closing punctuation was checked at two scales and recorded as indecipherable by shape rather than normalized by grammar.
+
+Read relevant previously opened 05, 06, 08 and 18 entries and actually viewed examples cited in DECISIONS; re-read all of 09 and viewed 09_4 again for the two-stroke abbreviation. Full current French and English final lines were actually reviewed. Anonymous historical 37 receives present-page review only, not a fictional per-place census.
+
+
+# Book V CP39:156-4/018
+
+Twenty-six original places reviewed; eight paired edits. The literal unaccented reflexive/symetrique, a narrowed engendre|englobe, dash, formées, Contr, canceled F and p are retained. The usual accents would be editorial normalization and are not supplied. Sixteen readings remain open, particularly the dense slanted note. Main-text figures lettering was explicitly excluded as evidence for a smaller marginal figure target. A second reader independently could not isolate même, chaque or contient. No fabricated word segmentation or missing anonymous40 locators is claimed. The literal inserted X,X-prime is flagged for a missing premise only under the intended antecedent; an alternative pronoun scope makes it tautological. No FULL_READ credit is added for this base-full page.
+
+
+# Page020 feedback
+
+The final-s guide supports a preference for nos, but a second independent reading confirms that the very flat terminal group cannot exclude non; context therefore qualifies a reader objection without deciding the ink. Re-read08 and18 before finalizing. The same-page live donc comparator is informative but cannot recover letters hidden by the strike. The canceled vides has separately visible v,i-dot,d-loop and ending; the other two canceled adjectives remain open. The canceled old F has a vertical spine unlike an A apex even beneath the replacement X. The Pt second stem is full height and ends in the same baseline band, so it is not set as a distinctly raised small t. The full source header was verified separately rather than corrected from page sequence. Relevant actually viewed guide examples are cited per decision.
+
+# Page 021 feedback
+
+The same-page comparison of a broad open C with actual inward-armed memberships gives a reliable distinction: correcting our misread subset avoids conflating it with the manuscript's real membership errors. The two independent readings agree on both the subset sign and the upright looped ell subscript. The small low dark point near the subset return is not a central arm.
+
+The top X powerset arguments are plain, yet their mathematical flag is qualified by the distinction between an abstract fixed locus set and an optional concrete support identification. The hatted-family line is already followed by a correctly typed added line, so the flags preserve the draft's progression. The alternate reader repairs are equivalent, not conflicting mathematical advice.
+
+The old lower argument needs separation of lines: its lower f is distinct from the upper P, while the upper q descender obscures the lower ending. This excludes soient but does not make the entire word readable. A final detached dot excludes on in the last canceled word. The old hats and small crossed symbol remain open. No predecessor is inferred simply from a readable later replacement. The top toute/tout tail stays open because the final curl also continues the cancellation stroke. Consulted relevant previously read05/06 and re-read08/18 with actually viewed examples cited in decisions.

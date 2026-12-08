@@ -115,3 +115,106 @@ The first two tier1 records are checking cues or explanatory remarks, not allega
 - Native nullement and the underlined recette locate the historical scope warning and prevent recasting necessary restrictions as a characterization theorem.
 - Entries05/06 kept the overwritten diagram suffix and canceled upper-right label uncertain.
 - Entry18 and the actual18_2 comparison supported a cautious endpoint reading: the same-page plural-context comparator has similarly compressed final joins, so it cannot by itself settle condition/conditions.
+
+
+### 142/117: side involutions, missing arguments, crossed diagrams
+- Entry07 and actual07_9, together with adjacent native tau letters and the sigma on115, separate the corrected tau from the former sigma transcription. Missing arguments and target components remain exactly as written, with typed repairs in flags.
+- Entries05/15 preserve uncertain graphic layers where small labels meet heavy arrows; a predictable endpoint is not substituted for the visible crossing.
+- Entry19 and actual19_3 support retaining the cancelled phrase when its word boundaries are not fully separable.
+- The reconstruction diagnostic is scoped to the actual already-geometric statement, with a two-flag example documenting the order-divides-two qualification.
+
+
+### Independent page review 142/101
+- 06_small_marks.md: Previously viewed examples reinforced line assignment. Wide native views expose K as a prior-line subscript and the alleged marginal plus as the neighboring body X-prime, preventing algebra-driven symbol substitution.
+- 09_wavy_stroke_and_straight_stroke.md: Entry rechecked; examples3,4,6 actually viewed in this review. The negative example prevents claiming that every hooked lower stroke is a barred m. The literal equals sign is retained, with meme/even expansion under the explicit task convention.
+- 18_word_endings.md: Previously viewed examples keep trivial(e) and cancelled phrase endings unresolved when compressed or cropped strokes do not distinguish them; grammatical agreement is not substituted for ink.
+- 05_struck_writing.md: Previously viewed example keeps the raised replacement renforcer distinct from the unreadable old verb. The existential sequence and triangular universal symbol survive their strikes; dense or fused words remain uncertain or checked illegible.
+- 13_the_sign_makes_no_sense_at_its_place.md: Previously viewed example supports retaining the actual pi actor, unprimed basepoints and bare source Pi. Their local notational problems are separately flagged with the limited logical consequences stated.
+
+
+### 142/070: layered letters and genuine punctuation
+- Entry15 prevented linearizing an overlaid f/g as a cancelled prefix followed by a new letter. The separate lower f-like mark was physically present and is restored with its editing state unresolved.
+- Entry20 preserved four actual dots beside the comma; it also kept the final French correspond. abbreviated where the ink has a stopping point.
+- Entries05/07 kept the crossed capital, compact barred suffix and word-ending alternatives explicit after actual same-page and native069 comparisons.
+- The complete Kummer claim was proved with normalized covers; the missing final words of the historical remark were not reconstructed.
+
+
+### 142/075: cancellation, word boundaries and overwrites
+- Entry05 kept both cancelled component assertions out of the live theorem. The actual076 margin supplies the condition under which the independently proved assertion holds.
+- Entry19 exposed a cancelled mathematical sign/equality where the inherited text proposed les groupes; its uncertain first-word ending and the separate live insertion remain marked.
+- Entry15 preserved alpha written over an older j at one position. The existing conditional/mathrlap projection was compiled and visually checked in both forms, without a new style dependency.
+- Entries06/07 separated certain membership, dotted i and arrow terminals from unresolved small indices and letter case; certain mathematical slips remain in the source with flags.
+
+
+### Independent page review 142/63
+- 15_letter_written_over_another.md: Entry and actual example re-opened during this page. The right epsilon over omega is a one-position overwrite, not a separately struck old letter. An explicit existing-mode conditional with mathrlap preserves both layers in full mode and the replacement in reading mode, with a source comment and no new macro dependency.
+- 06_small_marks.md: The entry was re-read; previously viewed examples reinforced keeping raised and lowered marks distinct from adjacent letter legs. First index/exponent and standard-region subscript retain explicit uncertainty.
+- 18_word_endings.md: Previously viewed counterexamples prevent grammatical completion. The widened native crop proves singular point by a visible final t followed by a blank interval; the raised d/t ending and donc/dans remain open.
+- 05_struck_writing.md: Previously viewed example supports reading recoverable celle de under its light strike, while keeping the heavily hatched region name and short old rig/reg wording uncertain.
+- 07_one_letter_or_another.md: Entry re-read. Direct native same-notebook Q-infinity comparisons on62 distinguish the partially open index on63 from its clearly open-cup omega superscript. The heavily retraced first exponent still remains uncertain.
+
+
+### Independent page review 142/61
+
+
+### 142/086: hats, actual Galois action and marginal prose
+- Entry06 separated a visible hat from a definitely absent one. The missing completion is mathematically consequential, as the explicit G_m/Q cyclotomic counterexample shows; the source is retained with a flag.
+- Entries08/18 kept compressed accents and word endings unresolved. Entry19 removed the unsupported longer decrit skeleton while leaving the following page-reference punctuation open.
+- Entry20 kept the short marginal resp without a conventional point because the enlarged following interval is actually blank.
+- The historical three-place aggregate receives a fresh current-page audit, not invented past positions.
+
+
+### Independent page review 142/79
+- 22_slanted_margin_note.md: Entry read and both actual examples viewed in this review. The note was turned level in declared secondary aids, preserving all unrotated native primary crops. This clarifies line assignment but does not make overlapped index/word readings certain.
+- 18_word_endings.md: The earlier actually viewed examples prevent using a final cancellation hook by itself to choose les over le.
+- 05_struck_writing.md: The abandoned Mordell-Weil paragraph is treated as unfinished history. In the small cancelled formula only the final inverse position is secure, narrowing the order without reconstructing the first covered exponent.
+- 13_the_sign_makes_no_sense_at_its_place.md: A clear target Y is preserved and flagged; the mathematically expected X is not inserted into the transcription.
+
+
+### 142/088: exact ambient labels and saturated objects
+- Entries06/07 preserve the definite U03 ambient labels and distinguish the later tilde from the earlier prime. The correctly typed groupoid-covering proof belongs in the flag, not as a silent source substitution.
+- Entry20 resolves the punctuation from two separate dots. Entries08/19 resolve the shorter inserted action from its visible t-i skeleton, while compressed accents and the heavily crossed old symbols remain doubtful.
+- The actual087 diagram is used only as context; its other TODOs and the unfinished final inference are not completed by this review.
+
+
+### Independent page review 142/80
+- 15_letter_written_over_another.md: Previously read and actually viewed example prevents assigning a false definite chronology to the overtraced index pair. Both orders remain open.
+- 22_slanted_margin_note.md: Both examples were actually viewed during the immediately preceding79 review. Native-scale level reading of80 confirms the inverse-path identities and their written tag34 without altering the primary native crop.
+- 13_the_sign_makes_no_sense_at_its_place.md: The target Y and live pour are retained despite their respective mathematical and grammatical problems; the intended X/joue are separately flagged.
+
+
+### Independent page review 142/81
+- 15_letter_written_over_another.md: Previously read and actually viewed example prevents certifying the darkly retraced superscript as et merely from its expected meaning.
+- 06_small_marks.md: Actual angular4 comparator in the preceding34 separates the paragraph marker from a pilcrow; cancellation fragments remain uncertain.
+
+
+###142/091: terminology, compatible lifting and native marks
+- Entry13 keeps a morphism meaning from manufacturing an arrowhead: the actual comparator has two arms, while the lemma connector has only one short terminal hook.
+- Entries05/02 leave the crossed fragment uncertain after its correct locus was enlarged; the rejected crop of les is identified explicitly.
+- Entry06 preserves the top raised accent as written and puts the likely grammatical de in a flag. The cancelled continuity word and subsequent lifting/quotient conditions are kept distinct.
+- No FULL_READ credit and no invented closure of malformed claim42; its quoted six-object presentation is inspected separately on024.
+
+
+### Independent page review 142/82
+- 22_slanted_margin_note.md: Actually viewed exemplars guide declared native-scale level rotation. This recovers local words/order without borrowing letters from the body or filling the remaining gaps.
+- 13_the_sign_makes_no_sense_at_its_place.md: Clear duplicate34 remains literal; contextual plausibility is not used to reconstruct a formal margin assertion.
+
+
+###142/093: covering objects, upper accents and erased words
+- Entry13 keeps the actual base C in the source while a finite normalized covering example proves why the selected lifts must be tested in the covering.
+- Entries06/07 distinguish a flat upper bar from the definite wave in46. An overwritten earlier accent remains uncertain; the clean single i-dot resolves the lower verb without orthographic normalization.
+- Entry22 and its two actually viewed exemplars prompted a declared level view and3x detail of the margin; the crossed abbreviation still does not separate into complete letters.
+- Entry05 distinguishes recoverable cancelled xprime-in-E0 symbols from two opaque old word bodies. Only the latter become checked-indecipherable. No FULL_READ credit or completion of092 context TODOs is claimed.
+
+
+### Independent page review 142/24
+- 13_the_sign_makes_no_sense_at_its_place.md: Visible noncomposable indices, stray prime and positive epsilon square are retained. Independent proofs go into flags, not replacement ink readings.
+- 08_a_word_and_his_letters.md: Actual same-page transitivement supplies the open-v comparison for transitive; expected grammar is secondary.
+- 06_small_marks.md: Native numeral comparisons do not separate the merged label foot, so2|1 remains open. A parenthesis beyond the captured edge is not invented.
+
+
+###142/113: definite false sign and separate fourth-power index
+- Entry13 prevents algebra from replacing a clearly detached minus by a missing root. Exact cyclic algebra and a12-case certificate establish the defect while the source stays literal.
+- Entries06/07 and an independent shape-only check support the angular4 in another tiny index; its retracing chronology is not invented. This separate mathematical mismatch is registered as EXTRA007.
+- Entry03 distinguishes the prose pq from the same-page dotted P_i; only that wrapper is resolved. Overtraced diagram accents and cancelled glyphs remain uncertain.
+- The native045 sum is contextual evidence only; no FULL_READ or closure of its unrelated TODOs is claimed.

@@ -234,3 +234,35 @@ Page156-5/042 has12 newly checked original rows, five paired FR/EN edits, four o
 Source-first notes were recorded before whole-page comparison; focused42 crops were located using the supplied TODO context. The process does not claim blinded comparison for those individual spots. Formula flags625–626 were checked as claims; unsupported suggested corrections were not silently installed. No claim is made that the mathematical exposition is fully proved by faithful transcription.
 
 Page043 adds25 actual original decisions and nine paired changes. Page044 remains an untouched baseline. Root total37 original decisions,14 paired changes; no FULL_READ credit.
+
+
+# Root044 continuation
+
+Thirteen original TODO rows actually checked on source156-5/044; six paired FR/EN changes. Four marks remain open, two are checked indecipherable, and on a is explicitly inferred. Two duplicate/anonymous coverage rows are superseded with exact limitations. Literal mathematical slips remain in text and have concrete tests in MATH_CHECKS.md; no normalization from meaning.
+
+Additional mathematical check of priorV-000627 uses the inherited checked041 premises and042 quotient definitions as background; no old source row or frozen shard is rewritten. Book V lead independently verified the proper-subset counterexample.
+
+
+# Root1564/007–008 continuation
+
+Completed37 original TODO rows:24 on007 and13 on008. Ten paired localized FR/EN changes. Both pages were base full; no FULL_READ credit. The anonymous historical aggregates30 and19 are replaced by actual current-page reviews without claiming to reconstruct either census. Literal extra primes and name shifts are retained. The overwrite order on007 and satisfaites on008 are explicitly inferred. Four source flags on008 include the conditional consequence of the already identified subfigure-definition defect and a possible, not proved, pair-display typing issue. Both additional mathematical places have unchanged-ink EXTRA rows and actual crops.
+
+The earlier estimate of23 rows on007 was corrected to24 before integration. Crops whose first attempted grouped display was truncated were actually re-displayed before credit. One incomplete007 word locator has complete replacement evidence.
+
+
+# Root016–017 local review complete
+
+Thirty original TODO decisions and eleven paired changes are recorded across016 and017. Fourteen readings remain open and one punctuation group is checked indecipherable. Thirty original016 crops, two exact-pixel duplicate-claim aliases, and38 original017 crops were inspected/recorded. Both current complete FR/EN page pairs were actually re-read after changes (28+28 lines and32+32 lines). No FULL_READ credit is claimed for these base-full pages. Anonymous historical30/37 counts are not reconstructed or certified individually.
+
+The literal circled1 on016 is retained and its prior objection narrowed to a possible cross-reference issue. The literal F-double-prime on017 is defined in the margin, so the prior global-undefinedness claim is rejected. Its transition from the canonical barred name is only a possible naming issue. The lower literal2 is retained and separately checked as a source index slip with a three-point-circle counterexample. One unchanged-ink EXTRA documents that mathematical check after the transcription is resolved.
+
+The checkpoint CP38 captured staged evidence before these local decisions. Current files await exact byte/crop validation and freezing; global integration remains the Book V lead's responsibility.
+
+
+# Root020–021
+
+Local review contains30 original TODO decisions and one explicitly enumerated changed EXTRA. Eleven paired edits,58 actually inspected bounded crops, and final paired rereads of23+23 lines on020 and32+32 on021 are documented. Sixteen readings remain open. No FULL_READ credit for the full-base pages; anonymous historical26/36 are not individually reconstructed.
+
+020 nos/non remains open after independent review and its separate dash is retained. The old contradiction is conditional. The literal manuscript header17 is retained after the initial overview19 guess was corrected on an8x crop. On021, the actual subset sign and lower ell are independently confirmed; the membership transcription is corrected through EXTRA-1564-021-ROOT-01. Clear source type slips remain with flags, distinguishing the added correct double-powerset line and a possible concrete support interpretation. The lower canceled argument remains a draft, with narrowed but unresolved words.
+
+VALIDATION and FROZEN records provide final byte/crop status. The Book V lead owns global integration.

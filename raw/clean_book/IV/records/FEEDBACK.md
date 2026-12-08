@@ -69,6 +69,12 @@ READING_KNOWLEDGE.md, the full COMMON_ERRORS_SHEET.md, and CHEATSHEET/INDEX.md w
 
 ###45/077, IV-000005–000006
 
-Opened entry06 and viewed its examples06_2 (digit1) and06_4 (lowered1) beside the enlarged cohomology formulas. The pictures reinforced separating a digit from neighboring pen strokes; no numerical reading was changed here. The decisive finding for these tier1entries was the explicit A-t-on question and the inherited note’s references to other sheets, not a symbol normalization. The separate lower quotient-index doubt remains in its scheduled TODO row.
+Opened entry06 and viewed its examples06_2 (digit \(1\)) and06_4 (lowered \(1\)) beside the enlarged cohomology formulas. The pictures reinforced separating a digit from neighboring pen strokes; no numerical reading was changed here. The decisive finding for these tier1entries was the explicit A-t-on question and the inherited note’s references to other sheets, not a symbol normalization. The separate lower quotient-index doubt remains in its scheduled TODO row.
 
-CP30 Part A, IV-000014: entry 06 and actual pictures 06_2/06_5 were consulted. Local baseline 27 versus raised exponent 3 resolves the apparent arithmetic mismatch as authorial ink, which is preserved. No new hand rule inferred from the mathematical expected factorization.
+CP30 Part A, IV-000014: entry 06 and actual pictures 06_2/06_5 were consulted. Local baseline \(27\) versus raised exponent \(3\) resolves the apparent arithmetic mismatch as authorial ink, which is preserved. No new hand rule inferred from the mathematical expected factorization.
+
+CP31, IV-000036: entry05 and actual05_3/05_5 images helped keep cancellation local to the label. The source norm conclusion remains live, as the current text already records. No extra erasure inferred from mathematical context.
+
+CP31, IV-000038/039/041: entry 06 with actual 06_4/06_5 pictures supported distinguishing exclamation/primes from adjacent indices; all four marks on 84/136 and the exclamation on 84/176 were already retained. Entry 07 with actual 07_2/07_4 pictures supported a crossed-letter comparison on 84/100. The same-page \(\chi=2\) form, rather than a general mathematical expectation, settled the initial \(\chi\) and changed the paired tentative \(\gamma\) to \(\chi\).
+
+CP31, IV-000055: entry15 and actual15_1/15_2 pictures were viewed beside the \(7.8\times\) first boxed index. The overlapping strokes did not establish which \(1\) or \(2\) form stands last, so the existing uncertainty between \(1\) and \(2\) remains open. A separate exact test isolates the clear second-index error without forcing the first.

@@ -470,3 +470,15 @@ The triangular outline alone does not establish Delta: a crossbar is also visibl
 ## Final checkpoint 51 — explicit user stop
 
 The latest user instruction requests a final checkpoint now and closure of this run, superseding continued work until completion. The manuscript remains incomplete: 26,923 main TODOs have no decision; 1,115 first-only FULL_READ records are missing; six 114/006 French change-history after-text checks fail. Pending443/444 native commits and seven incidentals remain unapplied, with four mathematical events already present. The resolver fix, 113/012 ink packet, incomplete113/013 root packet, and 445–460 proof preparations are retained without completion credit. Current validator results are preserved as actual outputs; no manuscript correction is made during closure. C001 of root113013 is excluded without backfilling. No new independent, FIRST, FULL_READ or complete-book credit is claimed.
+
+
+## CP52 —115/011 bounded details
+
+Independent reader actually viewed06_6,12_1/12_2 and01_6 for star height, prime separation and arrows;08_2,18_1,21_4 for the compressed introduction and accent;05_5 for cancellation scope. The small-mark and natural-sign comparisons supported existing labels. The word-ending and accent guides did not resolve the introduction, so the expanded physical alternatives remain open. The native7x tt and5x deduit details exposed an abbreviated word and a missing accent that normal French would conceal. Root comparisons were later source-aware displays and receive no blind-reader credit. The most useful distinction was observed stem topology versus grammatical expectation; an additional clear same-hand example of the exact introductory contraction could narrow its remaining word division.
+
+
+## Post-checkpoint52 actual comparisons (2026-12-08T00:21:11.624499+00:00)
+
+Root viewed guide04_2 and04_7 beside the117/004 Hom detail. They support following a distinct under-stroke and not manufacturing an overbar or extending an underline to the arguments. Guide09_4 was viewed for the separate unresolved two-stroke word-sign before un complexe; it has not yet been used to settle that occurrence.
+
+Root viewed08_2,20_1 and20_4 beside the113/013 contracted words, terminal t and mono endings. The crossed final t is visible in the adverb. The dot guide prevents treating every detached dark mark as punctuation: the first mono dot remains open between a stop and reduced final o. The same images do not certify a final s in either later mono occurrence. Same-page enlarged observations helped more than grammatical agreement.

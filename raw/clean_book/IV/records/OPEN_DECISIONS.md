@@ -507,4 +507,30 @@ The first inherited claim rows include source-run misassignments. Every assigned
 
 ## Scan decisions through IV-000023
 
-Explicit recovered sources: IV-000007 → 69/062; IV-000009/013 → 69/026; IV-000011/012 → 69/024; IV-000016/017 → 69/046; IV-000019 → 69/074. TODO inputs remain immutable. The only text edit so far resolves a visibly written 2 at 69/062; it does not repair the table sum. Other inspected authorial slips are retained in the manuscript and explained in READING_FLAGS.tsv: the arithmetic at 69/024; the unbound summand index at 69/046; the conflicting stabilizer indices at 69/072; the cardinality 3 before a (3,3) partition at 69/074; and the terminal-u uniqueness assertion at 69/003 (EXTRA). The old claim’s 5/6 description at 69/074 is superseded by the actual 3-shaped ink, matching the local d’ordre-3 comparator. None of these targeted inspections grants full-page reading credit.
+Explicit recovered sources: IV-000007 → 69/062; IV-000009/013 → 69/026; IV-000011/012 → 69/024; IV-000016/017 → 69/046; IV-000019 → 69/074. TODO inputs remain immutable. The only text edit so far resolves a visibly written \(2\) at 69/062; it does not repair the table sum. Other inspected authorial slips are retained in the manuscript and explained in READING_FLAGS.tsv: the arithmetic at 69/024; the unbound summand index at 69/046; the conflicting stabilizer indices at 69/072; the cardinality \(3\) before a \((3,3)\) partition at 69/074; and the terminal-\(u\) uniqueness assertion at 69/003 (EXTRA). The old claim’s alternatives \(5\) and \(6\) at 69/074 are superseded by the actual \(3\)-shaped ink, matching the local d’ordre-\(3\) comparator. None of these targeted inspections grants full-page reading credit.
+
+## Source-less philosophical claim rows (CP31)
+
+IV-000040, IV-000042 and IV-000043 have scan 0 and no authenticated Book IV source located. Their philosophical quotes concern childhood attitudes, approval and yin/yang. Bounded filename-only searches first covered all included cote84 text, then all1818 current French pages. The precise phrases have no match. Generic childhood/affirmation matches were actually checked against scans77/071 (printed charity sales notice) and77/120 (quadratic-module mathematics), with no corresponding passage. The yin substring is not a word match. Supplied metadata numbers169/163/193 do not identify included84 scans. The full attempts and exact truncated evidence are in records/ATTRIBUTION_BLOCKERS_CP31.json.
+
+These rows remain in TODO without DECISIONS or invented ink descriptions. This differs from an item whose assigned scan was actually inspected and found not to contain its claim. The available options were to invent a source, treat an absent exact-text match as an ink verdict, or retain an attribution blocker. The last is required by the task’s purpose of source fidelity. It is applied consistently to all three rows; no mathematical truth or falsehood is asserted. Work proceeds to the next located claims after the documented attempt. An exact cote/scan and full original claim would allow these three to resume.
+
+## Checkpoint 31 reading policy applications
+
+The working transcription preserves clear authorial errors. This includes restoring the two source \(1\)s on 84/004 that prior text had silently changed to mathematically correct \(2\)s, resolving the 84/079 inner index to the written \(1\), and resolving the 84/103 first-factor sign to the written plus. Mathematical alternatives and explicit counterexamples belong in READING_FLAGS.tsv; they do not justify substituting a nicer formula for legible ink.
+
+Two ink loci remain open: IV-000025 at 73/017 (connected minus/plus sign) and IV-000055 at 84/065 (overwritten first boxed coefficient subscript). Local enlarged comparisons and the relevant actual cheat-sheet pictures were consulted. Algebra establishes the expected formulas but does not choose between unresolved source strokes. The existing first-coefficient doubt is retained, and the unresolved sign is represented explicitly in both languages.
+
+IV-000050/051 is qualified because a heavy cancellation prevents a confident live-sign reading. IV-EXTRA-000005 is qualified because the trace-sign mismatch disappears when \(2b=0\). Both qualifications are carried into the outgoing message. Targeted proof checks and source comparisons do not certify uninspected parts of any page and add no FULL_READ rows.
+
+The source-less 040/042/043 rows remain pending as described above. Located source claims continue in the prescribed order, with disjoint same-tier worker reservations. Source-first chronology is preserved where performed; 065's heading-only evidence was accidentally exposed by a metadata query before its source was viewed, and its individual record states that limitation rather than claiming a blind reading.
+
+
+## CP32 missing original claim content
+
+IV-000071/072 and IV-000074/076 remain pending. Actual source pages were inspected, but the omitted old matrices/hypothesis and the external RESULTS_STATE criterion/restriction comparison were not recovered. Bounded local/Drive searches and exact dependencies are recorded in records/CLAIM_CONTENT_BLOCKERS_CP32.json. New independent mathematics is kept separate and cannot discharge the old fragments. No DECISIONS or fabricated seen fields were added for these four rows. Continue other located claims.
+
+
+## Correction004 formatting audit scope
+
+Formatting-only repairs restore mathematical mode around existing uncertainty candidates without choosing an alternative, reinterpreting an image, or claiming a reading. They are journaled under REPAIR004 identifiers in both standard change ledgers and in FORMATTING_CHANGES.tsv. Their exact source preimages are documentary evidence; current after fields remain literal current-source fragments. This retains the full original scan-reading and close-up requirements for every substantive changed or open reading. No new scan-reading credit follows from these repairs. Existing unchanged reading crops remain authenticated. The repair gate stays unpassed while source-wide candidate review continues.

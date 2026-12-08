@@ -1,3 +1,9 @@
+# Current continuation status
+
+See README_CP39.md and PROGRESS_CP39.json for current counts and continuation state. Earlier checkpoint READMEs and the original text below remain historical documentation.
+
+---
+
 <!-- CP36-CONTINUATION-START -->
 # CLEAN_BOOK_V — continuation checkpoint36
 

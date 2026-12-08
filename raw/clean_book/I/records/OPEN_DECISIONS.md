@@ -3262,3 +3262,14 @@ For C=P1 over Q(cuberoot(2)), viewed over Q, nu=3 but the smallest Galois field 
 ## New local check: EX-I46-160-022-EXPONENT
 
 At p=2, alpha=1, beta=t over F_2(t), the preceding expression is t^2-t^4 but the literal factorization gives t^2-t^5. Their difference t^5-t^4 is nonzero. Factoring the preceding uncanceled terms requires p^2-p on both inner exponents. This tests only the local identity, without jointly imposing other exploratory equations. Literal retained. Full scope and evidence: notes/EX_I46_160_022_EXPONENT.md.
+
+## Source convention check: EX-I46-59-010-CHOW
+
+For ordinary rational Chow groups graded by codimension, take an elliptic curve E, its dual B, normalized Poincare bundle L and non-torsion P. The transform of [P]-[0] in CH^1(E)_Q is c1(L_P), nonzero in CH^1(B)_Q, whereas n-i=0. This class vanishes in cohomology and modulo algebraic equivalence. Thus this refutes only the ordinary rational-Chow interpretation; the nearby source explicitly works in l-adic cohomology and its intended Chow convention remains unresolved. Exact source and proof: notes/EX_I46_59_010_CHOW.md.
+
+
+## Incoming 009: literal provenance and optional mathematical fields
+
+The mandatory notation repair applies to the presented mathematical content. The exact original strings in the `before` fields of `REPAIR.tsv` are kept verbatim because incoming009 explicitly requires those before/after comparisons; they are documentary evidence of the defect, not assertions that the old formatting is acceptable. Current corrected cells are separately recorded as the `after` values.
+
+The prompt defines `DECISIONS.math` for a place in the mathematics. For an ID explicitly classified `math=no` in the supplied TODO, a repeated exemption such as “Not a mathematical choice” contains no mathematical check and is replaced by an empty optional field. This is applied only to generic exemption text; the actual reading, neutral observation and place-specific ink reason are retained, and substantive mathematical notes are not removed by this rule. The exact before/after change is recorded for each affected cell. This formatting repair gives no new reading credit and does not clear the missing-crop audit.

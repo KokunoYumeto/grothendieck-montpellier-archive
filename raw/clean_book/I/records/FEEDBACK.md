@@ -3544,3 +3544,21 @@ On46/081, entries06 and05 were revisited with images06_3.jpg and05_8.jpg display
 The46/085 finite-type scope note was narrowed after actual46/089 module-theoretic context crops and independent review: the counterexample applies to ordinary finite algebra generation, not to an asserted module-finite theorem. The160/022 exponent check independently confirms the straight terminal1, with two separate enlarged preceding-equation crops and a characteristic-two polynomial counterexample. The160/012 control-word spacing repair is formatting only and earns no scan credit.
 
 The root also independently viewed the seven59/010 scope and59/007 cohomological-context crops. That conditional Chow-versus-cohomology proposal remains unintegrated at this preparation stage and earns no extra decision credit.
+
+
+## Continuation before checkpoint49 — integrated evidence and scope
+
+The previously staged59/010 Chow-scope check is now integrated. It distinguishes ordinary rational Chow groups from the nearby cohomological or algebraic-equivalence context; its elliptic-curve test is not asserted against the latter. The suspected59/014 scaling discrepancy was checked against the already annihilating2chi^(n-2) power and resolved without a new error flag.
+
+The initial34 group through038 is integrated. Individual crops map nested inherited placeholders to their actual shared physical span and record them as superseded when the outer span is replaced; no extra handwritten target is invented. On34/020 an omitted uncanceled inclusion was restored in both languages. All root34/055–062 assigned targets are integrated, as are helper040,043,044,046,049.
+
+On34/055, images05_8 and06_4 were actually displayed, along with independent native pi, xi and ell comparisons. A visible lowered one is retained, while a curled ambiguous subscript is explicitly checked unreadable. On34/056, split footnote crops establish actual1/2 notation; a same-page clear t distinguishes a canceled final s. The old dense theorem wording is not reconstructed from its live replacement. On34/057,21_4 and21_6 were displayed for the ambiguous accent; an independent native k comparison supports the canceled letter. A new live base-change formula is retained literally and tested by Spec F_p versus Spec bar F_p.
+
+On34/060, separate native4 and5 comparisons from055 and056 settle the canceled reference as1.4. Additional lower tensor ink remains explicitly uncertain. The full-versus-essential-abelian claim is tested by a geometrically S3 degree-three extension and a Weil restriction of a constant elliptic curve. The next native page061 explicitly returns to essential abelianness; this scope correction is recorded in the same note and in CHECK_EVENTS. The34/046 duality flag distinguishes fixed-degree unipotence from all-degree or quasi-unipotence claims; its counterexample and later-context qualification remain explicit. Both mathematical examples were independently checked. No original-TODO credit is assigned for contextual or formatting checks.
+
+Before capture49, helper34/051 was also integrated (16 original IDs). Root34/063 has12 actually displayed candidate crops and neutral observations, but no final decisions; its tiny-dot locator requires refinement. These pending observations receive no central decision credit.
+
+
+## Continuation 46: review before checkpoint 50 and repair intake
+
+The native inserted-reference crop on 34/096, compared with clear references on 34/087 and 34/089, resolved the final digit as four; an independent image-only second reading agreed. The paired reference correction is separately journaled. The wider context on 34/101 showed that a long descending stroke belonged to the inserted upper French word rather than the canceled lower word. The latter remains uncertain. All eight root targets on 34/104 were individually displayed and neutrally described, but incoming 008/009 arrived before classification, so they remain undecided. The repair pass takes precedence over further reading, with its incomplete status recorded separately.

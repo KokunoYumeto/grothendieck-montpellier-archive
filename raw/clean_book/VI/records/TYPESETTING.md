@@ -1,3 +1,23 @@
+# Part R restoration — continuation 52
+
+The following books were rebuilt from their exact accepted masters and style files. The original source groups, readings and typesetting controls were unchanged. Each current PDF has a real settled compilation, complete source trace and actual scan-link coverage. Every originally reviewed page has a byte-identical rendered PNG at its recorded DPI. This is a restoration identity check, not a new scan reading or a new visual inspection.
+
+| Form | Printed pages | Source leaves | Boxes >2 pt | Largest box (pt) | Missing glyphs | Pages below 60% fill | Matching prior reviewed rasters |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| FR_lecture | 1807 | 3565 | 0 | 1.44067 | 0 | 9 (0.498%) | 211/211 |
+| FR_complet | 1937 | 3565 | 0 | 1.44067 | 0 | 15 (0.774%) | 283/283 |
+| EN_reading | 1815 | 3565 | 0 | 1.44067 | 0 | 19 (1.047%) | 332/332 |
+| EN_full | 1943 | 3565 | 0 | 1.92929 | 0 | 16 (0.823%) | 342/342 |
+
+Restoration pending: none.
+
+The accepted scan-to-sheet maps and runtime scale ledgers are identical to the rebuilt outputs. The page-fill numerical values match exactly. The historical low-fill dispositions and all original typesetting observations are retained below. Each final auxiliary reference file matches the accepted final control byte for byte. Historical CP51 logs are preserved separately from new logs.
+
+Evidence: `verification/continuation52/restore_books/verification/<form>/`; per-pass logs and compilation receipts: `verification/continuation52/restore_books/build/<form>/`. The current books still contain the accepted Part R text. The later manuscript corrections in `pages/` require the specified Part D integration and new affected-page checks.
+
+---
+
+## Historical accepted typesetting report
 # Book VI typesetting
 
 The four Part R forms passed the supplied reader check. The dated receipt is verification/part_R_complete.json. The complete bilingual source inventory is under verification/part_r/.
