@@ -784,3 +784,1665 @@ Entry 06 (06_1) helped distinguish dotted i in the upper denominator from the un
 Entries 03 and 05 helped read the replacement weight formulas in 138/098 and the inserted orbit terminology on 67/033. Entry 06 example 5 prompted direct comparison of final subscript shapes within 138/106; the earlier four and the short two differ clearly in their terminal strokes. Entry 06 also helped keep the unmistakable 24 in his printed root while flagging the arithmetic. Entry 04 helped isolate the marginal “à vérifier” and the emphasis on the two copies used for gluing. The form of the central connective on 67/033 remained ambiguous after these comparisons.
 
 On 159/017–018, entry 01 example 3 provided a comparison for short directed strokes and entry 07 example 5 for symbols repeated at different sizes. The clearest structural sign is the target superscript on 018 in III-000495. It has two horizontal strokes with opposite slanting ends. The archive represents this tag by opposed harpoons on 022. This identifies a local typographic convention, without claiming the author named a standard symbol. Entry 04 example 5 helped with the many short underlines on 018. A line continuing across the paper outside both parentheses belongs to the printed music staff, while underbars on the clearer omegas are local pen strokes. The staff obscures the evidence at III-000506 and 508. Entry 02 example 8 supported reading the inserted words in III-000497. See also entry 06 example 5 for the two numeral sizes on 017.
+
+The opposed arms were distinguishable from Greek-letter loops using guides 01 and 07; 159/019 gives a same-hand comparison, and 159/022 already uses the paired-harpoon typesetting. Rotating the margin as in guide 22 exposed the word image, whose g had been split out as another glyph. The dots and open E are independent local readings.
+
+Entries 01, 06, 07, 08, 09, 13, 15 and 16 were compared with the individual cuts. The pointed shaft on 004 excludes an additional source letter. The straight lower stroke of the coordinate isomorphism on 010 distinguishes it from the barred m. Native comparisons on 005 and 009 decided the hatted letter and the relative subscript. A photograph with less aggressive blackening would help the two signs on 011.
+
+159/016, III-000457 and III-000459. The Lie coefficient has a folded left bowl and a taller right stem with a downturned left foot, unlike the genus index. The differential-structure sign has an up-left diagonal, two close horizontal strokes and a down-right diagonal; at small size it can resemble one continuous angular stroke. The separately named coefficient on 159/029 and independent differential sign on 159/015 are preserved as native comparisons.
+
+The long separator was traced through the raised index (entry 17); the clear check on the other reverse-labelled arc suggested dual before prime without settling the upper index. Entry 02 distinguished two bare underbraces from untranscribed captions. Entries 06 and 07 were used for the exponent, prime and small-letter tests.
+
+The repeated indices on 038 are distinguished by the long terminal y in both lower formulas, the reverse of the earlier lemma heading. On the rotated budget sheet the clipped left margin cuts into many headings. Separate the legible ending from any contextual restoration. Only the surviving upright and short bar remain for the final expense label; the totals cannot supply it.
+
+The marginal formula and the sideways table were turned so their characters lie level. Entries 05, 06, 08, 15, 18, 20 and 22 helped distinguish cancellation, a dot from a letter, and genuine compact notation. The separately written equipment figure and two independent balances confirm the worked figures, without supplying missing letters for the budget labels.
+
+146/044, III-000588. A large raised-looking V belongs to a vertical J̃⊂V annotation descending from the preceding formula. An independent V sits inside the parentheses of Ω on the lower line. Inspect across both baselines before assigning such ink to a superscript.
+
+The same-page small alpha and g were used beside related diagrams. Entries 04 and 08 distinguished the underlined prefix and the g descenders in the three names. Entry 15 helped separate the two capitals in the faces label. Entry 20 provided no decisive comparison for the isolated dab beneath the last ellipse.
+
+Guide 02 distinguished the end of the long transverse stroke from a pair of parentheses around the set complement. The same-page T supplied a secure major letter. The stacked raised signs, although visible, do not support the earlier tensor and partial-symbol identifications. Their unchecked mathematical expansions would make the fragment look more complete than the manuscript.
+
+The arrow on 075 has a distinct leftward wedge, unlike the mapsto immediately beside it. On the two triangles the clear labels of the first serve as positional witnesses for the overwrites on the second. Neither the detached speck below the first triangle nor the small dash above the later list is securely a mathematical label.
+
+Entries 02, 06, 07, 09, 15, 16 and 22 were applied to overwritten letters, the rotated marginal capital, and the accent on the middle group. The tilt of the marginal text obscured the continuity of the script C. The clear opening tilde differs slightly from the arch in the centrality note.
+
+146/100. In the oriented flag set the hatted A carries a second accent underneath the hat. Its right-hand arrowhead may be as short as a thickened dot. On 003 the change-of-group formula gives the two-accent source alongside the single-accent target. A distinct small s is present under the first wedge exponent on 100.
+
+Entries 06 and 15 distinguish the retained index from two blackened groups. The clearly drawn upper equality beside the short lower strokes and entry 09 support an additional equals sign in the caption. A higher-dynamic-range image would help distinguish the sequence of the overwriting in (7).
+
+The same-page and preceding-page native V and N examples were compared individually. Entries 06, 07 and 16 distinguish the accented normal-bundle name, hooked superscript r, and calligraphic V. Entry 09 distinguishes the three separate strokes on 180; entry 01 identifies the left mapping bar at 182.
+
+On 146/111 the successive diagrams correct a descending letter to a two-humped m. The prose below retains a plain mu. The extra dark mark after the G in the proposed section remains uncertain. The maximal-generization sign on 112 matches 103.
+
+The upper loop and folded inner bar of the two permutation-group capitals on 125 repeat 004, where the group acts by the signature. A complete occurrence of the epsilon subscript on 124 supports a second occurrence clipped at the right border. A mark at the rim of the sphere and an overwritten trace before mu remain doubtful.
+
+In (5) and (6) the arrow lies consistently above and to the right of nu, over the vertex index. The mark on the diagonal arrow of the genus-two graph table is heavily retraced; the unique joining-edge contraction identifies its value.
+
+The corrected C in the definition of the arc fibre on 146/129 has a visibly surviving underlying A. The later description leaves the hatted directed A untouched. The heavily corrected dimension symbol at (9) remains ambiguous against the two distinct forms on the next line.
+
+The distinction between the centrally suspended script T on 004/018 and the angular Galois Γ on 013 recovers the original notation. Entries 02, 05, 06, 07, 08 and 16 helped separate the analytic superscripts, the low canceled field name, and the single outer parenthesis on 005.
+
+The three orbit labels were checked separately. Entries 01, 03, 06, 07, 08, 13, 15 and 16 help distinguish the finite exponent from point subscripts, the crossed X from the forked Y, and the three-part handwritten signature. The latter still admits a literal dash at its first position.
+
+The angular stars on 062 form a pair. The 065 figure uses the manuscript’s vertical membership sign between tau and its group. On 063 the positive-arc parenthesis literally repeats gamma-plus.
+
+The broken curve at 067’s arrow is consistent with the fully faithful functor just described. An ambiguous diagram superscript and the typographic weight of sigma remain open. On 068 the hatched bar visibly spans both the positive-integer symbol and its star.
+
+The replacement label at 069 is partly obscured by its earlier numerical label. Its raised prose reference and the clearer third occurrence on 070 identify it. Each of the three supporting-point initials has a separate descending diagonal leg.
+
+Both group names at the foot of 072 repeat the manuscript’s curled permutation-group capital. The equals sign is a separate pair of strokes crossing the foot of the brace beside the lower presentation.
+
+Inspected the uncropped page edges of diagram (3), the overwritten diagram number, both images M′ and M, the bar above Pi, the canceled base field, and the final R of the torsor formula. Entries 03, 05, 07, 08, 13, 16 and 17 were used. Same-line controls for R and Q and the explicit contracted-product map settle the last instance.
+
+The cartographic G with subscript two in 073 differs from the repeated curly permutation-group S with subscript three. The double stroke recurs in the presentation explicitly cited on 052. The literal isomorphism here is preserved despite the earlier quotient by a further relation.
+
+The added flag label on 075 is the small r just to the right of a black crossed mark; its three adjoining images reuse it as argument. The permutation-group symbol remains consistent across the quotient and the principal covering.
+
+The group in the inserted quotient on 076 carries a separate raised plus. The two group names below are unmodified, first in the principal bundle and then as source of its sign character.
+
+Entries 01, 02, 03, 05, 07, 08, 16 and 21. The same two-horizontal abbreviation is interpreted as même on both 099 and 101, and the English follows its local sense. The distinct orders of reflection lifts test the claimed central extension without silently changing the letter.
+
+Entries 03, 05, 06, 07, 09, 13 and 21. Matrix entries were compared to their row partners, both diagrams were compared for the distinction between −3 and the barred j, and local winding was calculated in the affine coordinate u=z−½.
+
+Entries 03, 05, 06, 07, 08 and 13. The clean dotted ℓᵢ earlier on 136 and the definition abbreviation over an equals sign on 143 supply external stroke controls. The placement of the number on the dashed arc remains more crowded than its numeral.
+
+Ten independently cut positions on 154 distinguish the compact epsilon from xi, including the correction over infinity. The sign, subscripts and inverse were separately verified against each line. Entries 01, 07 and 13 were applied. The final positional arrow has one right-hand hook.
+
+The pencil lattice on 129 has level labels. The small closed sigma immediately right of the vertical and the long-stemmed rhos elsewhere differ. The overwritten first coordinate is inferred by comparing rho on the two generators on 131. The extra note after the inverse in line 61 stays open.
+
+The opener touches the generator in each of the two calculations on this reused sheet. The right tips of u and v differ; the isolated outputs and the defining images on 131 provide direct local comparisons.
+
+On 131 the conclusion beside the infinity-reflection brace visibly names r-one; the likely index is recorded without amending the text. Its right side is cut off after the primed loop with subscript zero. Inversion follows algebraically, but the paper does not show whether it was written. The raised, blackened strokes after v in the previous calculation remain indecipherable.
+
+Entries 03, 05, 06, 07, 09 and 13. Authentic same-line examples of both primes, the source j, the shape of t, and the Fraktur X of the formal-space diagram on 005 were compared. Composition of the two involutions independently verifies the factor i.
+
+On 087 both superscripts name the permutation group acting above. On 089 the capped T retains the foot of L in two revised occurrences; the untouched prose and Homext still use L while the comparison triple uses T.
+
+The triangular portion of r-four on 106 is joined to its arm, leaving no independent delta. The fifth dart’s final index four was already installed by III-000357; its new queue row was checked against its own crop and the upper table.
+
+On 108 the parentheses enclosing alpha-minus-c are written. The two darkly retraced signs are inferred from the unaltered paired coefficient and from the immediately preceding unfactored polynomial.
+
+The pencil X with wave on 109 is clear. The dark P beside the conditions is doubled or retraced; the surrounding calculation does not identify its alphabet. The lower numerator has a separate minus after the parenthesis.
+
+Both signs on 111 are overwritten. The quadratic reappears cleanly in the factorization directly below the first; the second is fixed by multiplying the factors against the preceding quadratic.
+
+Entries 01, 03, 05, 06, 07, 13 and 16. The overwritten Φ/I is backed by both native letter controls on 080. All five S occurrences on 081 were inspected separately. The ν=1 procyclic example tests the inner-action assertion on its stated range.
+
+The second numerator on 112 plainly reads 5, and the likely general multiplicity q-sub-j is flagged separately. The denominator’s hooked variable lacks the form of the z immediately to its left. The tiny raised mark before the subtraction is indecipherable.
+
+Entries 01, 05, 07, 13 and 16. Native comparators include the later ξ in the fiber-functor paragraph, the short x in prendre x, and the immediately adjacent clean field k₀. Complex conjugation at the third roots of unity tests the factorization.
+
+The FATAR line-printer banner on 67/096 uses a 68-cell grid. Each evidence image gives consecutive strips of cells 1–17, 18–34, 35–51, and 52–68, top to bottom. Each 338-pixel native strip was enlarged twofold. The first A begins at column 15 on the broad and leg rows, 16 on its inset cap. The T cap begins at 29 and the R at 57; the leg moves right one column per row. The language pair preserves identical fixed-width characters and blank cells.
+
+Entries 02, 03, 05, 06, 07, 08, 13 and 16. Corroborating calculation gives the reciprocal of the eigensublattice length ratio. The classical square-lattice test and functorial directions for u are recorded in the flags.
+
+For the earlier III-001039–1041, entry 16 and 16_4 explicitly identify the transverse middle bar as the distinguishing stroke of the Fraktur X, independently of the 144/005 native comparison already recorded. For the current pages, the angular superposition on L₂ was compared with both T₂ and L₁. The prior Cautèle proposal is contradicted by the one-ascender native skeleton and the supplied COMMON_ERRORS_SHEET’s exact description of canulé.
+
+Entries 03, 05, 07, 08, 13 and 19. Native ink distinguishes an actual empty-set correction from a bare uncorrected Σ, and distinguishes the terminal f in surjectif. Disk and cylinder examples test the edge conventions; the empty marked set tests the unrestricted torsor assertion.
+
+Entries 03, 06, 08, 13 and 19. Both primes in the component formula were checked, along with the missing pairing prime in the gluing condition and the clearly circled five. A pair of cut circles and two free holes provide independent tests of the identified mismatches.
+
+On 148/067 the pale fraction begins to the left of the dark replacement and has its own denominator and equals. Its right member remains obscured. The next pencil identity subtracts the underlined degree beta+gamma. The visible pi(j), parity-only note and minus-two bigon subtotal are preserved with their separate mathematical qualifications.
+
+The plus-minus variant on 148/071 has a definite unclosed S even though the earlier name for the decomposed groupoid was revised to D.
+
+The shared sign in 027 is visibly crossed. Its two independent source claims agree about the required equality. A neighboring 2 with curved base helps distinguish the last exponent, which has only a single upright. The two bare edge labels on 028 were checked separately.
+
+The path d and the three source/stabilizer zeros are literal on 142/059. The revised path table on 051 and the frame convention on 056 account for the mathematical flags. The series locator 1217 refers to the assertion now on page line 12, already covered by the first part of III-001305.
+
+On the sphere diagram a short returning stroke over the lower right a merges into a graph arc. Two upright xi subscripts and the two bare d stems on 031 are clear. Factoring u((d′)⁻¹d) on the right verifies the required order independently of the later norm relation.
+
+Convex opens in C* satisfy the written intersection axiom yet cannot connect positive and negative rational objects by rational subdivisions. On 083 both reviews see an overwritten X and a blunt connector. The next page after the repeated tag 45 already uses and cites 46, so a suffix is preferable if editorial disambiguation is wanted.
+
+On 142/094 the two prime discrepancies point in opposite directions; both autograph forms stand. On 098 the marginal être le =. completes the inserted degree statement whose body ends in doit; the next two marginal words form a separate phrase. The broken necessai- at the foot of 097 has no visible re on 098.
+
+Visible bars were compared with a tilde on the same equation and with a numeral on the same leaf. Repeated reports retain their own closeups and tests. On 033 the overwritten parenthetical reference has a long descending p. Composability of basepoint transport, a fixed-point calculation z↦1−z, and a finite S₃ quotient check separate mathematical slips.
+
+The lifted indices and argument-group mismatch recur on 103. On 104 the short word starts at q, and the printed 107 article has its acute accent.
+
+Only the overwritten first index on 111 remains doubtful. The extra zero on 114 is present and may anticipate the second rotation pair.
+
+In 147/011 the vertical equality underneath a tilded A is literal, although each node has two branches. Native source and target crops distinguish the inserted unprimed name on 147/043 from the high prime after the final G. The terminal hook at the right edge of 147/036 is less distinct. In 147/026 both active language files already separate the spacing control word and M.
+
+On 146/016 the long one-sided foot matches the J of the paired S_J, S_I labels. On 036 and 038 the full turn and the missing second coefficient are both literal.
+
+The two occurrences of D on 047 have different upper marks. On 049 the disputed sign remains in the adjacent expression, so the inverse-map normalization is conditional. The quotient on 052 explicitly has real scalars.
+
+The empty-word assertion, unmarked total-groupoid T and inserted bijective are all present on the three leaves. The displayed conjugation and kernel sequences determine their mathematical cautions.
+
+The full group on 141/004 is literally written with no tame qualifier; the possible caveat depends on the hypotheses. The missing duplicate in the Kummer row on 006 is visible in the next row.
+
+The numeral on 141/010 is seven in both queue references. The dense upper mark on 013 stays open. On 015 only the outer pair has clear primes; the source gamma of the second Hom lacks one.
+
+The exclamation in (183) has a separated dot. In (184) the dark upper mark has a surviving d-shaped bowl and does not show such a separation cleanly. The upper mark in (189) is plainly present and absent from the subsequent P in prose. Explicit finite-fiber checks distinguish the ordering torsor from the power set and both projections from the branch flag space.
+
+In (198) the left product mark is heavily overwritten. The separately legible base and torsor subscripts suffice to verify that the lower definitions in the two columns are interchanged. On 128 the capped I and triangular delta are visibly different. Degree zero provides an independent test of both simplex indexing claims.
+
+Both pairs of readers records point to the same respective strokes. The membership M and the adjective ending -que are retained, with the graph category and adverb supplied in the flags.
+
+The strict normalization arrow is reversed specifically relative to (132). In (145) the moduli factors lack Pi-one in three products. On 104 the vertex and half-edge subscripts are independent slips.
+
+112 gives the branch cover both in the contracted product and in the prose calling it principal. In 115 the thickened initial two gives the numbering slip directly; the neighboring labels are 170 and 172.
+
+In 147/164 (264), an open oval around the point P adjoins a curved pointer ending in blank space above the C-star line. The actual inclusion of P into the disk is separately inked in (265). In (270) both superscripts on the last line have d-shaped bowls.
+
+The retraced initial letter of (151) has the finished upright of d. The less-than sign and following c are explicit and conflict with the strictly decreasing condition on the next leaf. The two I letters in the singleton exception are both present.
+
+The duplicate claim anchored to 171 L62 also covers its second labelled node on L80, where the matching V is resolved independently. Direct crops of the two earlier identities (277) establish the exchanged labels. The series locator 1120 for 173 is anchored to the (282) filtration on canonical lines 11–17.
+
+In cote 132/004 an opening curly brace is distinct from the adjacent parenthesis, while only a parenthesis closes the compatibility condition. On 008 a free-group example separates single and double conjugation. On 011 the short c may reflect the clause number c-prime, but the assembled functor explicitly uses d.
+
+007 preserves an unfinished Euler line and the overwritten connector after N. The factor 2g-3 is readable, though its proposed mathematical correction remains tentative. On 028 the second named space is the orientation double.
+
+The quotient metric is labeled X with its orienting superscript twice. The marginal correction on 034 reverses the pole cases. The denominator of the fixed-point equation on 036 is a distinct z, compared with barred alpha above.
+
+The duplicated H/N⁰ diagram on 015 is literal. Only the images of N⁰ in H and H′ are trivial; the substantive quotient operations occur upstairs. In 021 the series calls the quotient Gamma; the live notation for the same curled symbol in (γ) and after pullback is fraktur G.
+
+On 037 the stated metric lacks the qualifier H-invariant; the subsequent classification writes it. On 045 the prime belongs to the excluded set. All three labels on the inverted part of 051 have (0,1); the current source lines are 714, 717 and 720.
+
+The struck hol. preceding the reflection summary is visible on 055. On 057 the inserted zero differs from the x of the next leaf. The rotated marginal theorem on 061 writes continue in both of its predicates.
+
+Placement b014 can no longer be tied to a specific string of four letters: the intervening looping strokes are preserved and the individual labels stay open. The isolated dot for s018 was mapped to native drawing coordinates independently of the legacy ellipse parameters.
+
+The apparent exclamation before the exponent on 027 belongs to punctuation after quelconque on the line above. The final inverse exponent has a single downstroke with no foot extending right.
+
+142/040. Earlier placement identifiers were localized against the current French and English lines. The old ellipse-based drawing is represented by a truncated block in the queue. Its replacement tracing and the distinguishable manuscript features are identified separately.
+
+The two oblique remarks on 028 interleave when projected onto horizontal scan lines. The definition of the psi symbols belongs to the starred note; the Roman numeral with upper and lower bars names the groupoid in the other remark. On the same leaf the shorter cancelled identique is physically above the longer cancelled baseline word.
+
+142/041. The two revisions of equation labels, the primed predecessor and the marginal correction to the starred condition were checked independently. Neighboring 65, 66 and 75 are included for the primed numeral.
+
+142/042. Each cross-reference has its own native enlargement. The loop of 6 and terminal hook of 5 were compared with 142/037 and 040, as well as with the two references on 041.
+
+On 030 compare the short open index under the P of the running sentence with the very clear closed infinity under P in the following arrow. For the marginal note below (37), rotate before interpreting dots; the raised dot above the last i is separate from the oblique body writing to its right.
+
+142/044. Rotated native closeups are included for the oblique Stokes and category notes. The source block for 3 bis is truncated in the old queue; the visible mathematical identities and the overlapping marginal ink were rechecked directly.
+
+On 031 two dots really separate u from tau(u) in the tilted NB. To read equation (41), include the whole f of satisfaisant above: its descender physically touches the disputed tilde. In (45) the high round dot beside sigma is distinct from the slanted prime on the preceding path endpoint.
+
+142/045. The cancelled words, marginal verb, missing index stem and position of the arrow were checked separately. The small point after R is carried over as written; the intended indexed vector is identified in the reading flag.
+
+On 051 the words si besoin est continue the diagonal marginal note on specifying an arc; they cross the upper display physically but do not qualify its isomorphism. The tiny final separator in the bracketed list is inked differently from the preceding three commas. In the lower paragraph the top of the first path letter meets a corner of the marginal frame.
+
+142/059. The left marginal note was rotated to inspect the upper source and the underlying domaine. The two point identifications were read on native enlargements. Standart and standard translate identically in the English witness.
+
+142/060. The spelling of the extra sign in the inner automorphism, the exponent on the composed action and the final connective were checked separately. Suspected intended expressions are only in the reading flags.
+
+On 052 the erased and surviving labels can be checked against two different drawings: the upper cut graph has a single lower junction, while the lower drawing has separate thick lateral seams. Rotating the left note separates three ellipsis points. The horizontal rule over the deleted Sigma is distinct from the manuscript’s wave elsewhere on this page.
+
+Rotate the NB on 053 to level the base lines before assigning a superscript to phi: the internal i of Q_i is another register below the neighboring epsilon. The two definite Pi_i groups at the foot are distinguishable through the cancellation because their verticals and low dotted i fall on either side of its densest part.
+
+The repeated French spelling on 054 has the same pointed final t in both occurrences. In the cancelled factorization the repeated S on the right half-path supplies a lighter comparison for the S on the left; the neighboring R has a more heavily retraced index and is less certain.
+
+142/061. The present scan-coordinate figure supersedes an earlier placement with a different scale. Both spellings of standard were checked as separate words, with single English doubt marks where the translation is identical.
+
+142/062. The copied contour and sphere were checked independently. The actual diagram starts Pi-02, while the preceding numbered definition supplies Pi-03. The inconsistency is flagged separately.
+
+Rotate 146/039 clockwise to distinguish damage to the copied header from original type. There is no initial star before Evaluation; in the next line only the final s of the determiner survives. The oblique marginal passages of 016 and 036 require smaller, different rotations.
+
+146/047–048. The isolated cancelled d and the abbreviated vect. were checked independently, preserving the French abbreviation and its English expansion.
+
+On 146/043 read the oblique marginal note across the dark body text. Its separated line ends are qui ne, pas, au contraire, and autour; the successive left halves supply manque d’ailleurs, d’intérêt, bien, then the article and the phrase ending d’un trou. This reverses the earlier sense: the author explicitly finds the degenerate case interesting.
+
+146/049. Side notes were rotated individually. The initial preposition before the abbreviation for produit cannot be recovered at the physical page edge.
+
+146/066 and 068. The polygon caption is cas d’incidence; the broad pen lift within incidence produced the erroneous cube/cercle segmentation. The signature is corroborated by the adjacent typescript.
+
+146/069. The letter and the diagonal inner seal have separate viewing rotations. The letterhead and printed signature were compared with the worn stamp and handwriting.
+
+Use the original unrotated 046 for complexifié, which reaches the physical margin, and rotate the long NB separately. The word previously transcribed stable in the NB has several distinct tall strokes and a visible g descender. The quote opens before the first p and closes before a distinct three-dot ellipsis.
+
+146/071. The faded text was vertically reflected and locally contrast-enhanced on native pixels. Independent enlarged crops from 146/073 identify the typescript by matching masthead, date, course, option, question, word positions and line breaks. The final short cluster has no counterpart at the corresponding location. No missing letters were painted or synthesized.
+
+146/073–074. The first trouve is complete; the second runs off the paper at the right edge and is corroborated by its immediate parallel.
+
+146/081. The three occurrences of définissantes were checked on distinct physical rows. The oblique annotations were rotated for separate inspection at the points where they meet the larger writing.
+
+146/083. The expressed verb introduisant belongs to the upper insertion. The distinct struck occurrence has its own later-tier item.
+
+Distinguish the two slopes of ink in 152, including the nearby diagram. The accent in the French cover title is nearly upright. Its English counterpart has an unambiguous spelling.
+
+At 157 the small rule under pas belongs to the marginal NB. In 159, fait is legible; its horizontal bar could cross out the word or belong to one of its two letters with crossbars.
+
+In 161 the tiny final marginal line divides after au and refers to a capital V; its adjective is still tentative. The raised redonne can be read independently of the heavily struck lower word.
+
+In 180 the quoted adjective after système ends in ductif, without the descending p of descriptif. In 181 the revised phrase after germe includes a separate hyphen and espace-like group. The raised first word is less clear.
+
+The 182 marginal clause can largely be read on its own slope. In 185 the raised base d’ouvert ends at the letter t; the diplomatic French keeps this number.
+
+In 189 compare the two adverbs in the final clause independently. Only the first clearly follows the writer’s usual d. In 190 the descender crossing the raised gloss belongs to pas above.
+
+144/075. The separate margin connects monogons with folded edges. Its closing condition reads et sans arêtes pliées. The connector after the dash and two overwritten words remain marked.
+
+144/076 and 093. A mathematical flag records the conventional reduction of structure group, while restrictions remains in the text. The explicit cross-reference on 094 resolves the retraced final digit in (101).
+
+144/094, 096 and 099. The abbreviation mb stays diplomatic. The adjective in quotation marks on 099 remains open after inspection of its retraced middle.
+
+144/100, 103–105. The page number 11 follows 10 and precedes 12 in the same notes. The three visible singular spellings in the student’s prose remain diplomatic, with the expected grammatical forms in flags.
+
+144/106,107,124. The control period after the typed initial C confirms that the specks between maîtrise and enseignement are too small to be typed punctuation.
+
+144/135. Examination of the typewriter cells distinguishes a correction from a missing letter. The visible d’unemodèle is retained. The overprinted third character of Pyrénées remains explicitly doubtful, with the place name given in the flag.
+
+Cote 67/046 was absent from the supplied scan subset. The original university PDF at https://grothendieck.umontpellier.fr/67.pdf, physical page 46, reproduced the MANIFEST JPEG exactly at 542706 bytes and SHA-256 ce893be82d4d4f54256a30674a57d12e5e0d556d2ae7aa829fd6c716aac9c514. Adjacent folio 045 reproduced identically as a control. Keep archival IDs fixed and collate the four editions in the sequence 027, 045, 028, 046, 029–044. The row represents source assembly, with no alteration to either translation or diplomatic page text. The end of 046 completes the clause with the first line of 029.
+
+Distinguish the p group of espace vectoriel complexe from the long f in the conformal elliptic curve on 094. The blocked wording above the cancellation on 093 remains explicitly open.
+
+144/136,137,139. The connector under the sloping diagram and the overtyped research duration remain marked. The physical line break between diffrac- and tion was checked on both sides.
+
+144/155. The outer ring has the surviving letters A…DÉMIE of ACADÉMIE, followed elsewhere on the ring by the ending of MONTPELLIER. The university letterhead supplies the poorly inked portions of the inner title.
+
+144/158,161,162. A single typed g is visible in négatif. The comparison with the diagram on 164 favors carré. The number of the handwritten 2-orientation remains open.
+
+144/164,165,167. The ambiguous French article and overtyped adjective each have a shared English translation, marked once. The possible extraneous apostrophe is much lighter than the same typewriter’s apostrophe lower on the page.
+
+In 097 the reflection is described by its axe orthogonal, and the comparison continues à celui de. Both occurrences of inhomogènes on 101 were examined independently; the authoritative text already contains them. Keep the small insertion before torseurs separate from the lemma.
+
+The brief 64/129 cover note gives 21 p. The 1 has the same angular head and foot visible on the foliation style.
+
+132/011,014. Rotating each marginal word separately distinguishes isotopique and orientés. The last letter at the edge of 014 cannot decide the written grammatical number.
+
+RF1–RF3 are printed notices within cote 141. All three disputed strings are clearly printed as the inherited text records them. Preserve the source spellings and distinguish the conventional forms in the apparatus.
+
+RF4 is settled by the notation defined on 64/047 itself. RF5, RF7 and RF8 are independently clear manuscript slips. In RF6 the absent right brace belongs to an unfinished cancelled expression. The uncertainty in its final listed member is retained.
+
+RF9–10. The original flags were retested on 64/055,060 and compared with 061. RF9 has one written closing mark for two openings. RF10 has the written icosaédrale, with the geometrically intended octaédrale separately identified.
+
+RF11–13. The 64/061 recovered native scan has the manifest digest b2c3fbd88c4ad7126aa804332200d92a75bda904f3962f63413ae66d12381a9c. The low circle in 64/074 was compared with native images of both preceding occurrences. The upper hook remains explicitly uncertain. The typed A-a-n of the thesis heading was checked against analyse in its own paragraph.
+
+RF14–15. The duplicated serialization on 64/088 is removed in both languages, retaining the corrected group symbol. The unmatched parentheses in the separate expression (44) were checked at both edges against the native scan; the missing right curve is not supplied in the page.
+
+The five questioned signs or names in cote 64 are visible as transcribed. Record the mathematical corrections separately in each flag. In particular the author actually stars the torsor group on 054 but omits both stars in the identification of the three-element J on 095.
+
+Independent review of the reported source flags. The diplomatic transcriptions already give the manuscript readings. Proposed mathematical or delimiter repairs are recorded in the reading flags.
+
+Independent review of the reported source flags. The diplomatic transcriptions already give the manuscript readings. Proposed mathematical or delimiter repairs are recorded in the reading flags.
+
+Independent review of the reported source flags. The diplomatic transcriptions already give the manuscript readings. Proposed mathematical or delimiter repairs are recorded in the reading flags.
+
+On 019 the mark after c was revisited during a change from a question about two connections to a question about one. Each opposed-hook marker on 021 is attested at its own position. The rank-one kernel is M in the exact sequence; the next line begins with an A-shaped letter.
+
+The end of the relation has a wide-footed one, just like the separate endpoint label. Two overlapping or abbreviated marginal and exponent readings remain open.
+
+The completed ideal is compared with its clean later occurrence on the same leaf. The argument of u was retraced, while the roof over its value is distinct. The extension displays a base-like S subscript despite its geometric context.
+
+The product has an isolated upright above it, despite the expected product over all nonnegative powers. The working below contains a cancelled inserted g and several retraced connection labels; the long diagonal divider cuts one label.
+
+The lower calculation separates the leading coefficient from the positive filtration terms.
+
+The two barred omega characters on lines 25 and 34 are both visible. The local calculation needs the unbarred coordinate in both positions. At the upper right the exponent is partially obscured by the edge of the leaf.
+
+Six uniquely localized transfers from the vertically reflected opposite face, 148/028, were compared against native front details and redrawn only along visible source strokes. The counts, crossed numeral, short dash and annotation in the margin were read separately.
+
+The right-hand Leibniz calculation reaches a paper punch. A separate right-side crop shows that the alleged tensor sign is indeed rounded; the surrounding sum would require a plus. The exponent on the collected differentiated term may preserve a lost factor.
+
+The rotated remark is truncated on the physical right edge. Its first object looks G-like although its assertion requires C0, the transversal. The lower quotient is supported by the orbit argument.
+
+The extension repeats the S-shaped subscript seen on 026; the completed geometric bundle in the connection diagram has a clear capital P. The degree after the bottom tensor mark is much fainter.
+
+Checked all current figure scopes and the prose count against the manuscript. The locator-less earlier aggregate is distinguished from the current numbered doubts.
+
+The top bar of the final subscript numeral matches the locally written five on the preceding leaf.
+
+The previous count of 50 is retained only as a page-level provenance note. The lower pyramid contains an open curved mark; the arithmetic confirms the final factor two while its possible underlying digit is uncertain.
+
+The current text already marks the cancelled exponent on the second mu. The opening phrase continues the sentence at the bottom of scan 038.
+
+The corrected ambient line L2 is required because the sum may vanish. The first operator of the discriminant is still visually wedge-like, despite the required sum.
+
+The omitted values are clearly printed by the pen as 0, ±2, infinity. The preceding distinct-root criterion alone does not remove 0; an additional stabilizer restriction would be needed for that deletion.
+
+The two components of the orbit-arrow annotation are entangled. Stability indexes the vertex by s. The extra plus after Somme has no independent pen stroke. All four right-hand category labels contain a crossed lowercase t.
+
+Comparison of the independently drawn four-node displays on 041 and 042 confirms a lowercase crossed t in each position. The double stroke is the outline of the upright.
+
+Whole-page check with individual evidence for 19 current doubts. The missing expected prime in the lower-right corrected label, the unmatched brace, the counts and the separate parameter legend have been recorded.
+
+The analytic cutting label may abbreviate C-an. rather than an infinity superscript. The letters are faint and the question mark is clear. Crossed beginnings and compressed words in the two algebraic rows remain distinguished.
+
+Compared the three sketches and the complete 32-line machine listing. The tiny label beside the far-right arc remains open.
+
+The marginal connectedness qualification matters to the signature functor. The page-level record refers to the current text and figure; the historical count 30 carries no location data.
+
+Three empty-set conditions are confirmed individually. The middle one is followed by a cancelled X. The separate earlier flag about the ambient set for the rigidification marks is still applicable.
+
+The index in the rotated margin is compressed but lies visibly within omega’s parentheses. The edge orbit diagram separately labels the two-to-one and one-to-one quotients.
+
+The inserted glyph above the cancellation in the graph tuple looks like sigma. The lower origin-map definition uses a distinct oval o.
+
+Whole-page orbit classification with individual native comparisons. The intersecting pole symbols and overwritten indices remain open where their sequence is unreadable.
+
+Whole-page order-two and real classifications. The final sigma-shaped character is recorded as uncertain, with the forced cardinality five in the flag.
+
+This is the title sheet, with a marginal page count.
+
+The two endpoint variables have different degrees of graphic certainty.
+
+The projection is represented by a blunt horizontal stroke. The proposition later has a raised composition sign.
+
+The coefficient ring identifies the intended level. The overwritten character remains doubtful.
+
+The finite-cover connector matches the treatment on scan 004.
+
+The visible sign is a minus; existing flags at line 3 already record the intended plus.
+
+Individually compared both ambient indices, the scale superscript and the struck or retraced plane symbol with their surrounding notation.
+
+The ordinal refers to the third formula of (3). The letter attached to the third vector remains uncertain.
+
+The g-shaped index is reproduced and flagged against the definition. The correction in riches preserves the overwritten descender.
+
+Compared the boundary symbol with its reprise on 142/051. The name of the disks and the crossing through et are legible; the treatment of the small g remains uncertain.
+
+Both punctuation marks at the end of the blowdown map have been checked on the native scan.
+
+The current ordered pair of composable Hom factors agrees with the dark final lettering; retraces survive underneath the middle endpoint letters.
+
+The horizontal cancellation extends across classes before orbites. The article remains less certain.
+
+The sentence beginning Pour le continues on scan 015 after the author returns to the geometric example.
+
+The final loop carries a dot absent from the preceding example of Q; the author’s punctuation remains ambiguous.
+
+Filling ν′ punctures leaves ν−ν′. The native field nevertheless shows a small left head on the connector.
+
+The paragraph closes the discussion begun on scan 020.
+
+The irrecoverably overlaid character precedes a distinct Π₁ in this title.
+
+Examined all seven distinct diagram labels plus the five equation and punctuation targets. Where a sign is filled solid the independent quadrant prediction is reported separately from the remaining ink doubt.
+
+The original version of (14) is heavily retouched. The separately written replacement constrains the readings. The low hook of the inserted index in π(Q_j) is distinct.
+
+Two earlier flags are graphically confirmed. The paired dark marks on ψ remain ambiguous.
+
+The final accent in (26) is visibly peaked, while the rebased variable is introduced with a tilde. Superscript marks on the graph remain distinguished from the mathematical orientation.
+
+The single physical overwritten equation number has been localized beside the four main arc families. The sloping frame correspondence ends at its own parenthesis. Remaining source directions, endpoints and margin corrections were compared separately.
+
+The pole index is explicit as infinity in the diagram introducing d, while the small indices in the prose and (34) are less distinct.
+
+The margin input is ξ and the transport in (43) uses σ∞. A double stroke precedes the number 41.
+
+The explicit arrow image confirms c in the second line; the generator list is overtraced. The parameter has an eta-like descender and a theta-like upper loop.
+
+Separately checked the three subscripts in (28), the left vertex index and the raised omega on the seam.
+
+Independently compared the two prose indices and both polar labels. The straight overbar in the closing text is retained and its apparent discrepancy is flagged.
+
+Checked each of the crowded margin marks at native resolution, the bilateral group-notation comparison, and the separate rho versus phi in the prose.
+
+The three instances of σ∞η) have closing parentheses only. The circle around the triple does not absorb the prime on ξ′.
+
+The upper exponent at rho is overdrawn; the unreversed rho is confirmed by the substitution beneath. The two small local equation references have single and double x forms.
+
+The left exponents on both derived substitutions are clear H. The crowded right-side negative exponents have the same intended value but weaker graphic evidence.
+
+The source and expected arguments of the second marginal conjugation are compared. Multiple parenthetic layers and genuinely crossed exponents remain explicitly qualified.
+
+VIII is clear in the marginal groupoid label but partly obscured inside the prose box. The upright pair identifies the two presentations.
+
+A dot is present between the numerical indices and before beta-prime. The latter has no left operand.
+
+The final primed d in the marginal restatement on 040 is graphically bare; its nearby first occurrence in the earlier text has a tilde.
+
+The arrow-like substitution mark retains a blunt end. The two final number changes and the subscript on beta-one were checked independently.
+
+Examined the count and each reference-frame delimiter separately. The curly closer and the following continuous insertion guide have been distinguished.
+
+Compared the corrected parity exponent and both sides of the stabilizer triangle; the isolated downward arrow and the final name of the canonical map are resolved.
+
+Checked each frame coordinate, pole and marginal puncture label against the upright or rotated original. The preposed tick before infinity is retained.
+
+The script object-set symbol has a long folded head and rounded foot, distinct from the upright group T. The reader of 019 independently confirmed that comparison in the triple (χ, object set, T, Φ). Compact examples retain the tau alternative individually.
+
+All four extension-group occurrences in the last paragraph were compared separately, including the two occurrences on the final line. The two abbreviated, unlooped object-set glyphs remain less certain.
+
+The explicit Φ connector is blunt. The apparent wave above the bottom Π touches the line of writing above it.
+
+The two à/colon candidates in the upper diagram are graphically different. The injected transporter is shown by a hooked line with a blunt right end.
+
+The small t-like underwritten annotation is retained as uncertain. The pseudo-partition and faithfully lifted arrows supply the action independently of this mark.
+
+The frame name and the genus in the second copy of U are resolved. Two pen histories in the first fundamental group remain open.
+
+Compared the two inner actions, the superscripts of the composite and the spelling in its geometric explanation.
+
+Verified the entire functor page and examined both instances of the object-set symbol and the overwritten acting-group name individually.
+
+Checked the extension of the action separately from the new moduli section; compared the number of sections against the dimension and the handwritten 2 elsewhere on the page.
+
+Compared the inserted moduli index to the punctuated one immediately below; the topological description and five ink spots were also checked.
+
+Compared the arithmetic, geometric and analytic formulas across the complete leaf. The genus is legible; the little mark intersecting the lowest brace is unresolved.
+
+The subgroup abbreviation has two dashes. The target deck-group membership mark is plus-like and remains graphically open. The fixed-degree claim is addressed separately.
+
+The subgroup and full symmetric group use the same distinctive looped capital. The marginal index 03 has no visible intervening comma.
+
+The fixed-point insertion clearly has a plus-minus and a bar over j. Its literal pair fails the quadratic for the three-cycle.
+
+Verified the full arithmetic/geometric comparison, the right page edge and both rotated marginal notes. Bracketing and the direction of the possible injection have separate decisions.
+
+Reviewed the full quotient sequence and four independent basepoint glyphs; the apparent words after its introductory sentence are three continuation marks.
+
+Rotated and enlarged each handwritten unit on the reverse of the numerical listing. Both final letters have small looped forms and agree in context.
+
+In the two S symbols of line 11 only the first has the separate recurved tongue seen on 031/033. The insertion identifies l₀.
+
+The literal baseline 2 remains after (*). The identity for replacement of g points to λ inside ρ, while the pen mark also admits l₀.
+
+The positive-group mark has a separate interior curl. The lower full-group S is smoother and the marginal abbreviated trivially is crossed by the line above.
+
+Two staggered points are present after the equality in the τ example. Their possible punctuation is preserved.
+
+The marginal symmetric-group letter has a very pronounced interior return. The defining superscript above the main equality reads dfn.
+
+The inserted square condition can be read at the bottom edge. A preceding sigma-like trace may be canceled; the later word order for ρ is already flagged.
+
+The disputed square subscript resembles a zero locally; the page necessarily requires infinity. The fixed-lift identity gives 2α−1=1 independently of the marginal trial numeral.
+
+The abbreviated plural continues onto the canceled opening paragraph of 015. Its small superscript remains uncertain.
+
+The tentative replacement of the canceled identity predicts subscript 1 in the first conjugator; the small numeral itself is overinked.
+
+Compared the five symmetric-group symbols individually with the separate 022 witness. One dense internal point leaves its letter style open.
+
+Compared the path symbol with the composition rule, the source fibre with its stated endpoint and the positive meridian product with the inverse relation.
+
+Compared both superscript conventions, both group-letter forms, a duplicated index and the two independent rotated marginal objections.
+
+Reviewed each overwritten index separately against its cyclic companions and the later explicit product. The final index of the third definition remains unresolved in the ink.
+
+The left-pointing insertion arrow is clear. The q-like sign immediately before un K is overdrawn and remains unresolved.
+
+The projection target is interpreted as E_K, though overwritten on this leaf. The complete curve X in X(K) is legible.
+
+The upper two phrases are struck through. The I in the boundary set bears both an upper and a lower horizontal. The intended genus condition uses addition.
+
+The extra de above X′ is both inserted and canceled. The possible abbreviation dot under a nearby deletion is retained.
+
+The stronger marginal conjecture uses the usual shorthand for même. The base letter before autom remains overwritten.
+
+Five examples show the same m-shaped lower return under an overbar. The bottom abbreviation has an uncertain overwritten Z; its final letters lie on the baseline.
+
+Compared the inserted list of distinct indices and inspected the entire group of rising strokes at the lower edge of formula (8), including each surviving row.
+
+Distinguished the cancellation above the permutation-group letter from the uncrossed neighboring tilde, and compared the presented group letter with its explicit definition.
+
+Checked both bars and the adjoining crossed group element at the bottom of the sheet against the full last equation.
+
+Deskewed the isolated marginal glyph relative to the adjacent writing and compared its upper loop and low stem against the rotation on 022.
+
+Compared the overwritten group index with the same finite quotient on 022, then checked the isolated connective and each of four revisions to the conjugator convention.
+
+The marginal shorthand for même recurs in the main assertion. The lower zero on Γ in the next formula confirms the previously flagged literal subscript.
+
+A genuine equals-like sign precedes the two curve names. The accent over the later script U contains a second stroke whose independence is unclear.
+
+The intended connective before the quotient is que, though the upright V-like stroke alone does not settle the reading.
+
+The later phrase diagramme 5 corroborates the pullback label. The numeral here remains very pale.
+
+The term admissibles modifies sections with the stated trivial centralizer. Reconstruction is posed as a question.
+
+The apparent left arrow on 067 has underlying loops unlike the clear standalone left arrow on 051.
+
+Checked both group decorations at native resolution, the detached family parameter, and the opening of the conjugacy argument; the two repeated group marks are equally overwritten.
+
+Checked both levels of the top underbrace, all four symmetric-group glyphs, two distinct aspects of the rejected rotation, and the complete six-element list.
+
+The full-sized K in the source of the surjection is locally comparable to its repetition. In the last U subscript the small eta has no separate lower arm.
+
+The final E in the purity identity is clear; the additional underlying vertical may be an abandoned F.
+
+The bottom inequality is the existing authorial slip. The preceding leaf supplies the codimension-at-least-two hypothesis required for the divisor argument.
+
+Compared all three fixed-point identifications with the three arcs, stabilizers and pairs of lifted involutions.
+
+Verified the unit-circle locus and the canceled presentation independently of the symmetric-group letter on the surviving line.
+
+Checked preliminary and lifted rotation notation, reordered commutations, the marginal conjugations, and the multiply canceled last question.
+
+The rotated note has a detached rule over the inertia I and under the local-ring sign. The latter’s O/U distinction remains uncertain.
+
+The crossed S/T capitals overlap too closely to establish their chronological order. The comma following the crossed clause is separate from its strike.
+
+The comparison between inertia and its Tate module has a clearly waved top stroke. The canceled inequality leaves its comma untouched; the base-letter overwrite remains open.
+
+The checked V has an independently doubled left limb, distinct from the ordinary V of the quotient on the same line.
+
+The two identical illegible macros appear twice in the one long right-margin line; both fields were checked individually and remain open. The final group subscript favors 3.
+
+The orientation comparison consists of one wavy stroke. The orientation index on the lower flag formula is recovered by comparison, but its own ink is a dark knot.
+
+Checked the section-collision argument and both sides of the small homology diagram, including the individually visible curved and squared closers.
+
+Compared numerator, pullback and both section ideals with their defining ring map and the overwritten Tate-module symbol with its more legible predecessor.
+
+Checked the intersection algebra and both occurrences of the local map against the adjacent definition, including exact TeX control-word boundaries.
+
+Compared the local diagram with its naming on 078 and checked the distinct geometric and homotopical arguments in the body and margin.
+
+Checked the three distinct abbreviated right arrowheads against their immediate sequence neighbors and the mathematical role of each map.
+
+Compared both displayed maps and the normal versus conormal qualification with the punctured formal-neighborhood argument at the foot.
+
+The caption visibly leaves no separate 2 after the short mark following 10. A triangle and each of its two orientations explain the printed total 20.
+
+The isolated stroke after qu’on a remains unclassified.
+
+The second primed corner is e. The pale d and c in the lower net remain distinct from darker neighboring annotations.
+
+The last narrow group of strokes after transformations homographiques remains unreadable.
+
+Compared the rewritten class with its named occurrence and the compressed right edge with the fully legible termination of the preceding sequence.
+
+Checked the final article against the separately written group name at the next line and the entire valuation-to-residue argument.
+
+Verified the separated dot under the field bar against the following Kummer identification and flagged its disagreement with the surrounding notation.
+
+Recorded the repeated equation number and distinguished an independently retraced exponent in the geometric torsor from the clean cap on the full torsor.
+
+Compared the short equality defining the open curve with the separate specialization equality and the full local-group argument.
+
+Deskewed the canceled marginal note to find the surviving last row and checked the overwritten henselian-ring decoration against the following definition.
+
+The repeated exponent is clear. A t-like stroke lies directly on the wavy edge and remains uncertain.
+
+Equation (1) visibly primes both endpoints. The two exactness conditions and the marginal definition give the local direction C → C′. Kept the written formula and flagged it.
+
+The two marginal subscripts are open c. The overwritten group name before un groupe remains marked.
+
+The free action on E requires μ. The author’s looped γ on line 21 is retained and flagged, with the adjoining clear μ in (13) as comparator.
+
+Separate source samples distinguish the two base indices and the heavily rewritten second group in the name of the fibration.
+
+The second object label is y-shaped in the written parenthesis. Its role agrees with the preceding ξ, but its letter remains marked.
+
+The marginal target π is clear. The tiny sign under Φ is compatible with s but remains visibly marked.
+
+Checked both occurrences of the peripheral homomorphism and the overwritten connective against the whole six-condition argument.
+
+Compared the low opening of réf and its descending f with the following example of the reference field.
+
+Compared the full fibrewise construction, including the rejected normalisateur and the revised quotient on the exact row.
+
+Checked the two-tilde human example against the field notation, the inserted target of inertia and the separate canceled and uncanceled connecting words.
+
+Distinguished the relative open model and its generic fibre using their own subscript strokes, then checked lowercase k against the local residue-field notation.
+
+Checked the dotted B, the abbreviated preposition, and the conormal superscript separately. The right delimiter is visible even though its revision is unresolved.
+
+Compared the tiny section index and canceled phrase, and localized each part of the inserted induced map from the rational point.
+
+Reviewed both families of group actions and their different base-field constructions, including the final dimension revision and the underlined interlinear addition.
+
+Field roles and characteristic regimes are distinguishable even where the written k/K has been retraced. The limit has the fuller abbreviation prem.
+
+141/003 is the printed notice numbered 5982, with REMPP P. first on the jury list.
+
+The residue-field quotient is identified by the vertical equality, but the letter in its parentheses is overwritten.
+
+The pale seal is present and only parts of the lettering are visible.
+
+The shortened target literally reads Pi(S); the vertical endomorphism is tensor power. The sign itself overlaps the tip of the arrow.
+
+The jury membership and spelling COMBE, distinct from candidate COMTE, are verified.
+
+The principal-covering adjective reaches the right border. The final small mark on the upper line remains uncertain.
+
+The separate margin group appears to repeat the lower-right diagram. Its canceled sign remains open. The last glyph of the homotopy sequence is V-shaped, although the fiber is X.
+
+The first generator in the presentation is visible after a brace. The pair on the lower Γ remains uncertain despite the parallel C quotient.
+
+Checked the surviving three contraction conditions, canceled fourth and the actual overhead mark of the first vertex set.
+
+Compared the comma-shaped mark with the genuine subgraph dot and checked both identifications at the foot.
+
+Checked both squares stroke by stroke, including the two close shafts below and the mixed prose-versus-diagram origin notation.
+
+Compared individual arc and set decorations within the same clause and checked both quotient notations above.
+
+The inscription across the radius and the correction under Déc remain too crowded to resolve.
+
+The direction is inserted with a written colon before droite. The category name is given more explicitly on 013 than in the shorthand of 012.
+
+The twist uses the inner action int(π). The printed item number is secure but its enclosure remains uncertain; the raised mark in the target of the equivalence is overwritten.
+
+Checked both quotient-map occurrences, the C/G distinction, the ruled genus label, the marking-set prime, and the final inline projection against their separate repetitions.
+
+Compared the two superimposed arc-set letters with the definition and the adjoining uncorrected B; retained the overlapping prose/membership glyph.
+
+Verified the two complete weight counts and their distinct braces, then compared the marked graph tuple in the proposition with the final directed map.
+
+Checked the quantified vertex against the exceptional written shape in 046. Flagged B versus the named contracted set C prime and verified the two genus maps independently.
+
+The final lower corner label is cut by the image boundary. The superscript chevron overlaps the subscript below it.
+
+Distinct native samples cover all nine disputed graph marks and the faint start of the unfinished conjugation equation.
+
+The qualifier visibly has three letters pet, while the following quotient abbreviation remains uncertain. The lower natural-transformation component is μ_E.
+
+The types of the two natural transformations agree with λ and μ; the overwritten left-hand label remains marked.
+
+The permutation group acts on I. The local subscript of u in the conjugation calculation cannot distinguish the already equal u₁ and u₂.
+
+The raised stroke after ℓ is literal. The right side explicitly evaluates the corresponding generator ℓᵢ.
+
+The Hom formula uses a literal equals sign. The preceding title has a tilde-like mark before the hyphen.
+
+The isolated dot is present in the prose and carries no multiplication semantics.
+
+Compared both written instances of the marking-set subscript and distinguished the canceling strokes below the inclusion from its formula.
+
+Compared the right edge of the inline map with its left origin and the underlines below the adjacent graph labels.
+
+Checked all three weighted trees against their separately drawn marked curves and the dimension labels.
+
+Compared the lower single rule with the two-stroke signs in the preceding rows. Retained the written rule and flagged the equality implied by the classification.
+
+The frame clips the final numeral of the first weight equation. The two overlapping readings of the following prose word remain marked.
+
+Verified the truncated alpha index against the independently written first alternative and the two fully indexed genera in the closing annotation.
+
+The local codimension abbreviation matches the edge-count s on scan 052.
+
+Checked the three group displays against the corresponding edge and loop automorphisms and compared both annotations of case counts.
+
+Compared the endpoint group of every action and the crossed indices, including the factor interchange in the eight-letter case.
+
+Verified both codimension columns, the multiplicity three, and the projective-line complement against the concluding formula.
+
+Two marginal actor labels were sampled independently. The lower extension group is E; the question mark after G in the crossed diagram is visible.
+
+The graph carries a quotient of its circuit set, and both of the characteristic group signs represent symmetric groups. The crowded last modifier remains marked.
+
+The canonical cokernel statement does not settle the shape of its upper bar.
+
+The extension labels have separate samples. Their primes can be distinguished, while their small internal eyes are filled.
+
+The small letter of the third datum remains marked although e-prime reappears in the list below.
+
+Both primes of the semidirect-product expression (10) are written independently.
+
+Both marginal mathematical expressions meet the black scan edge. Their completions fit the construction but remain visibly marked.
+
+The base letter is S-shaped, with the comma on a separate baseline; the exact form remains marked.
+
+The centralizer has a rounded script Z. The small subscript on G-prime is crossed and remains marked.
+
+The point-permutation group is S₃; the visually similar name under the larger semidirect product remains marked.
+
+The scan shows a minus before 4. At z=0 the two sides of that identity have opposite signs; the previous CBRF008 concerns separate omitted z terms.
+
+The dimension question literally writes 11+1. The list below uses n; no specialized n=11 has been supplied on this leaf.
+
+Both raised field and group primes are visible in these distinct occurrences. The preposition after descente is heavily retraced.
+
+Compared all three barred family signs with the earlier fibre notation, tracked the U/P overwrite, and distinguished the final two-digit denominator from the value of its stated sum.
+
+Kept the fused first index open and flagged the clear terminal 4 against the earlier punctured-line notation. Checked the rewritten class multiplier against the stabilizer weights.
+
+Compared the complement stroke and exceptional subscript with the two independent definitions at the foot of the same page.
+
+Checked the two exceptional coefficients term by term. Flagged the isolated intermediate minus while retaining it in the text.
+
+The final raised mark in the partition diagram remains open. Compared the second iff with the earlier abbreviation and a genuinely struck word.
+
+Compared the raised insertion curve at deux with the clear straight cancellation of the neighboring word and the separately written numeral 2.
+
+Checked the proposition, the full marginal qualification, the three incidences per rational component and the change of group in the final paragraph.
+
+The field is generated by nth roots, but its subscript has been heavily overwritten. The small stroke before the signed-fiber expression is not an unequivocal isomorphism sign.
+
+The map in the paired-fiber table is inversion. Its one-stroke introduction and the separate group index both remain marked.
+
+The first tensor subscript visibly wears a hat, while its lattice is written with ordinary integers. The following completed expression clarifies the intended identification.
+
+The equation number is overdrawn. The adjacent numbered displays place this formula at (9).
+
+The small sign after π∞ has a directional arrowhead.
+
+The definition names the coordinate by an overwritten lambda-like sign; the separate overbar later in the same equality is clearer.
+
+Both occurrences of the paired-fiber subscript have separate native samples and remain open.
+
+The cyclic distinctness test determines the intended exponent n; the preceding apparent cancellation remains open.
+
+Both labels under the conjugate pair and the lower star have been compared separately. The archival lower edge clips part of the last sign.
+
+The literal group beneath the contracted product appears to be Π∞. The neighboring specialized products explicitly carry T.
+
+A small crossed superscript follows the initial A at its definition.
+
+The starred upper label conflicts with the single residue class written immediately underneath.
+
+The margin shows two distinct digits below the group letter.
+
+The displayed number reads (56) between (49) and (51). The small subscript on the collective fiber is a star.
+
+The second exponential has positive argument. The small transverse stroke may encode an explicit plus.
+
+The group argument is I. A partially overwritten lower stroke remains in the first formula.
+
+Separated the unreadable raised blot from the two clear exclamations nearby, and checked the coordinate 1 against the numeral in the diagram.
+
+Distinguished the exclamation in the prose from the two display primes and narrowed the uncertain label beneath the quotient pair.
+
+Compared the shallow upper rule with the conspicuous wave on the following isomorphism sign.
+
+Read the two dimension formulas separately. Only the inserted upper version visibly lacks the opening parenthesis.
+
+The bottom of the marginal note contains a three-part trailing mark. The isolated sign after autodual remains uncertain.
+
+Two overlaid letters are visible in the name of the even-level family.
+
+The following derivative repeats the quadratic with leading coefficient a.
+
+The hat is distinct from the short scheme abbreviation below it.
+
+The upper right label after zero-prime is a double-primed infinity. All four dense connecting marks were checked separately.
+
+The diagram’s lower right vertex shows an overwritten letter before the subscript eight.
+
+The overwritten sign agrees with both the square expansion and the following imaginary-part identity.
+
+Compared the two counts along the chain at native size and flagged the literal minus in the second count.
+
+Retained the negative two in the diagram and flagged its effect on the order. Compared the sign in the final prose instruction separately with both expansions.
+
+Removed two diagram surrogates after inspecting the manuscript ink. The crossing residue and the words beneath the cancellation are recorded separately as checked unreadable; the visible replacement is translated.
+
+The scan’s cropped lower right corner preserves the product index and the beginning of its last target group.
+
+The action on the chosen arrow is mathematically f(uₓ). A dark subscript-like mark survives below f.
+
+The permutation-group sign contains the turned-back inner tongue and hooked crest found on the following folio.
+
+The target is the full symmetric group. The displayed surjectivity needs the lifting hypotheses of the preceding corollary or, in particular, connectedness.
+
+D or G designates the dihedral group. The overwritten initial and the treatment of the word involution remain distinct uncertainties.
+
+The word reads contient. The inference that all inertia indices exceed one requires I to consist precisely of branch points.
+
+The mark is positioned over 2. Equality is possible when exactly four branch points are considered.
+
+The interior and exterior indices were compared independently against the two collar labels in the drawing.
+
+The heading on commutativity carries an overdrawn numeral with an uncertain prime.
+
+The upside-down note has an unindexed sigma-shaped sign.
+
+The moduli comparison and the disk coefficient follow by subtracting the preceding formula for 3(g−1). The literal parenthesis appears to begin 2g.
+
+The group mark is π₁. The primitive class letter has been overtraced.
+
+The small circled index reads 1. The preceding letter under the real-flow quotient remains visibly overwritten.
+
+All three lattice signs were enlarged separately. The printed address partially obscures the modulus condition and the replacement verb.
+
+The small connecting sign has been examined in the upright orientation of the mathematical note.
+
+Compared the superscript against both the plain group later on this line and the exclamation signs of the next leaf.
+
+Checked both marginal superscripts against the definitions and replaced an unreadable overwritten word with a localized diplomatic entry.
+
+Preserved the contrasting arrow-shaped superscripts in (100) and flagged their relationship to the starred germs.
+
+Located the two diagram tags in sequence and compared the horizontal map with its definition on leaf 081.
+
+Compared the partly crossed first index with diagram (103) and delimited the actual rule under the definition.
+
+Compared the cramped label in (105) and the unpointed lower vertical in (107) independently.
+
+Checked the marginal sign, the dash beneath the equivariant map, and the winding of the local system.
+
+The typescript punctuation is overstruck and remains uncertain.
+
+The second entry is the nested unread alternative in the first entry. Both refer to the same ink, examined with separate fields.
+
+Both vector-space arguments are visible. The decoration over the lifted compact group is overwritten.
+
+The positive-definite cone has two consecutive plus signs.
+
+The abbreviation for même is legible; the possible underlying f remains uncertain.
+
+The variable in the tilted margin is heavily reinforced.
+
+The source fundamental group in the based comparison has a point marker.
+
+The once-marked torus group is identifiable independently of its doubly traced initial.
+
+Four added source lines shift these two historical locators to 714 and 723. The square label reads cart.
+
+Three marks in the margin are physically entangled with the line drawn across the page. The gauge-set equivalence and rotation labels remain unresolved.
+
+The boundary in the local reflection statement is ∂H. The cancellation in the lemma’s quantifier is less certain.
+
+Checked the diagram legend against the right marginal note and distinguished the fundamental group sign from the groupoid capitals.
+
+Compared the torsor tag with both adjacent tags and the inserted branch-map letter with its two earlier occurrences.
+
+Preserved the starred endpoint with a mathematical flag. The ink after the long parenthesis does not retain a recognizable letter.
+
+Read the prime touching a parenthesis. Three separate raised additions in (193) and (195) remain distinguishable but unresolved.
+
+Flagged the extra index and the written circled multiplication sign in the torsor pullback.
+
+Read the joined P and parenthesis in the last torsor. The replacement q prime is transcribed diplomatically and flagged.
+
+Checked both canceled definitions against the surviving statement about the induced divisor.
+
+Preserved and flagged the written d two in the opening inequality and checked the extra comma in the component description.
+
+The margin explicitly repeats the function f. The printed hypothesis repeats continuity off C, which cannot suffice for the stated holomorphic conclusion.
+
+The second subscript is a point mark; the preceding full occurrence names a.
+
+The stroke before X₀ may belong to a previous redaction.
+
+The disk sign is visibly reinforced several times.
+
+The raised sign on the interior disk remains open.
+
+Separate native cuts cover the two larger overwritten initials, eight small index initials, and the intervening wedge.
+
+The two references to the gluing morphism agree in function. Neither field resolves the crossed mark completely.
+
+The initial bipartition notation has an angular plain P. The repeated sign lower on the same page is heavily overtraced.
+
+The number of faces is legible. The dark trace through the middle leaves the cancellation uncertain.
+
+Both categorical connectors are arrows. The final nonzero-vector superscript has its own native field.
+
+The formula reads I with a ± subscript. The count of faces appears to have been written 2, inconsistent with the eight faces of the octahedron.
+
+Checked all four groupoid corners independently. Confirmed the previously integrated capital (III-001598); preserved the unstarred base and the literal D zero with flags.
+
+Separated the marginal homotopy groups from the groupoid capitals, compared the overwritten torus labels, and restored the written dash in the fiber description.
+
+Compared the two simplex labels and the consecutive tags of the groupoid definitions.
+
+All three near-horizontal morphism symbols have single terminal bends; their individual direction and position were checked in the margin and body.
+
+The two-bend free variable is ξ. Two reduced forms remain open despite the shared algebraic referent.
+
+All three small fiber-point signs are markedly more compressed than the first occurrence on the preceding leaf.
+
+The parenthesis reads M libre de rg 2. It reintroduces freeness just after the main clause corrected libre to projectif.
+
+Current paired source anchors are 16 and 78. Both signs are overinked; both intended antisymmetrizers use minus.
+
+The real form is in the primed family. The condition on the index does not fix the separately written mark on its subscript.
+
+The tiny isolated angle is in the left margin opposite the final component calculation.
+
+The basis computation gives u−v. The rewritten term and the exponent on the lattice identification have independent samples.
+
+The fixed real line and the unique nontrivial torsor follow from the preceding involution and cohomology calculations.
+
+Compared the two corrected target indices separately with the primed source and their unprimed repetition in the prose.
+
+Kept the unlabelled harpoon and positioned the underline under the succeeding inequality; the codimension letter remains uncertain.
+
+Distinguished the plus in the next-skeleton exponent from the ambiguous codimension letter; compared the cancellation and punctuation in the local isomorphism.
+
+Compared the prime and blot in the two different D expressions and located the compressed adverb in the interline.
+
+Distinguished the leading d one from the overwritten tail in the factorization.
+
+Checked the heavily retouched label against the three drawings of the immersion and its tubular neighborhood.
+
+The superscript has a discrete ink body. Its exact shape is less clear than the check above the delta.
+
+The isolated dot belongs to this part of the sheet. The boxed occurrences establish the value but not the graphic function of that spot.
+
+The projection in the body is antilinear; passage to the conjugate domain gives the linear map in the margin.
+
+The terminal insertion arrow and the altered second numeral of the display tag are independently recorded.
+
+The real subscript identifies the ambient real vector space containing the candidate real line.
+
+The stated real-part calculation determines the coordinate, while a heavier earlier trace obscures its exact letter.
+
+The revised Torelli-coordinate convention supplies the plain z in both places; two distinct accent-shaped remnants remain in the native equation.
+
+Both presentations of conjugation are overwritten. The amended (24) and the later geometric description reflect distinct conventions.
+
+The extra prefix on (1,1) is uncertain. The native adjacent rank is unmistakably 1, inconsistent with the group presentation and the SL₂ identification.
+
+Kept the visibly retraced matrix entry open and flagged the coefficient required for the transvection.
+
+Rotated the oblique marginal sentence and compared the circle with its distinct earlier star.
+
+Checked the right-hand termination of the extension map near the foot.
+
+Located the final displayed index in the chain of skeletons.
+
+The overwritten index under the topos symbol remains unreadable after comparison with the other indices on this leaf.
+
+Compared the small annotation below the tag with the partition and its brace.
+
+Read the doubled-back rank and compressed star against the explicit products; confirmed the separate earlier decision on the written d exponent.
+
+Compared the subscripts on the bottom row of (272), including the isolated lower point.
+
+Checked the two inclusion-like marks separately from the prime and the short curved annotation in the large square.
+
+Retained the exclamation in the product and flagged the indeterminate superscript attached to the full-disk model.
+
+Compared the clipped second star with its repeated untruncated product, and separated the accent from the oval below.
+
+Rechecked the two already integrated calligraphic V labels individually, and the short separate mark at the bottom.
+
+Compared the overwritten triangular index with the other neighborhood label on the same line.
+
+Compared the omitted star with the explicit first instance in the same sentence; the terminal equivalence is physically clipped.
+
+Checked the raised mark at the intermediate subscript in (288), distinct from its lower flag prime.
+
+Separated the possible question sign from the star in the flag index.
+
+Localized the canceled letter at the end of the article independently of the crossed noun.
+
+Confirmed the last marginal divisor and the subscript comma. The overwritten onset of quotient remains marked.
+
+The origin’s subscript E is clear. The small handwritten oval has no distinctive numeral stroke.
+
+Both occurrences share a three-armed left profile; the displayed quotient and fiber identify their referent unambiguously.
+
+The same barred capital introduces the lifted modular action, with no printed letter-style key.
+
+This sample supplies a genuine closed upper loop within the same family of letterforms.
+
+The text and diagram show a narrower and a broader version of the same open crossbarred capital.
+
+The added relative tangent scale changes the base; the same decorated family symbol continues.
+
+Five independent fields document changes in the hand across (20), the action, and the correction about its fixed points. The family is fixed as a mathematical object; the historical capital has no unambiguous typeset equivalent.
+
+Compared the sentence-ending point with the component index earlier in the paragraph.
+
+Checked the question punctuation in the braid-group formula and the handwritten cartesian-square label.
+
+Flagged the mismatch between the written nu after the independence statement and the indexing letter of the character.
+
+Checked the two independent right-edge losses, each index of the two fiber functors, the equivariance sign and the category comparison separately.
+
+Distinguished the serifed inertia I in the commuting triangle and retained the unclear lead-in to the crossed quotient.
+
+Checked the possible E in the phrase describing admissible finite sets.
+
+Located the corrected T in the main parenthesis and compared it with the surrounding relative-divisor labels.
+
+Both terminal indices are distinct: the subgroup is indexed by α₀ and the relative projective line by its base.
+
+The filled-in isomorphism has the same functor on both sides. Its inserted subscript is markedly compressed.
+
+Compared the new native reading with canonical III-002438/002439 and the associated closeups: their δ=2 and two simple poles describe the corrected loop. III-004974 belongs to the separate crossed-out diagram, and III-004975 to the overwritten group label further left than δ. The case label before the crossed example reads 1 double prime.
+
+The large spill covers two different entries of two adjacent triples. Their degree constraints are independent of the overwritten triangle-symmetry label.
+
+The new presheaf depends on the map C. The written argument includes a crossed stroke inside the C.
+
+The group initial and the domain of the power-set example show different corrections and have separate fields.
+
+The original capital is crossed through, and its replacement is written directly above.
+
+The real coefficients and determinant condition determine the expected affine subgroup. The following doubly marked case literally names C*, which conflicts with these coefficients.
+
+Fading affects the ramification hypothesis and the target set locally. The relative isotopy annotation at the foot is a separate small line.
+
+The title has a small detached circumflex-like arc above l in clos.
+
+The canceled feminine noun explains the uncertain article before morphisme. Both shortened adjectives retain their unambiguous English meaning.
+
+The examples are alternatives. A separate raised stroke leaves the accent on ou undecided.
+
+The stated implication is abbreviated without a before the superscript-ending group.
+
+The overwritten corollary label is distinct from the plainly abbreviated plural autom.
+
+Rotating the margin isolates the opening P and the ending of conserv-. The governing vowel is weak in each.
+
+The second equation reference remains uncertain in the ink. The margin gives the larger orbit as a finite union of the smaller open orbits.
+
+The inserted adjective ends in -iques. The compact parenthetic tjrs is legible independently of the preceding punctuation.
+
+Preserved the written demonstrative before induit and flagged the omitted noun.
+
+Compared que, si and ssi on the same line, the insertion above it, and the abbreviation qualifying the tensor factor.
+
+Checked the elevated cl., the article at the wrap, the verb of transport and the overwritten preposition.
+
+Checked the abbreviated adverb and feminine qualifier independently.
+
+Checked the lower-left diagram label against the upper label and its outgoing arrow.
+
+Distinguished the corrected last word on the line from sur and alpha on the following line.
+
+The marginal explanation distinguishes combinatorial topology of surfaces from methods of profinite group theory.
+
+The acts of filling holes and the phrase sens évidents are each legible at their own place.
+
+The source writes a single curved accent in Teichmüller and a single final accented e in the noun complété.
+
+The light pencil annotation at the upper left reads 40 pages.
+
+The 026 manuscript insertions and parenthesis confirm three current changes previously entered in both language files.
+
+The reference to (12) reads voir; the point following the separate abbreviated néc remains uncertain.
+
+The starred note securely has obtenir bien and une définition des. The later fragments converge with the existing main-body comparison remark and fade toward the corner; the fresh rotated samples do not verify a full continuation.
+
+Rotated the wrapped right-margin corollary and compared the two marginal initials with the overwritten quantified question.
+
+Kept the unresolved abbreviation endings in the regularity insertion and flagged the plainly repeated bijective.
+
+Checked the physical edge beyond the set brace against the opening insertion.
+
+Compared the bracketed past participle, overwritten determiner, explicit colon and the compressed description of splittings.
+
+Compared the low mark over the name with the adjoining ascending l.
+
+Checked the two retouched prefixes and the two independent punctuation marks before inspecting both words of the final observation.
+
+Compared the handwritten signature with the printed name below and the other signed notice.
+
+Located the single inserted subject and separated the writing question about the final e from grammatical agreement.
+
+Read this signature against the adjacent typescript and the independently imaged signature on scan 006.
+
+Distinguished the two spots after équivalente from the clear but incomplete phrase vectoriel euclidien.
+
+Distinguished overstruck type from the pen signature and compared it with its typed identification.
+
+Compared the isolated points, the initial c after the brace, the two internal word endings, and both first-vowel marks.
+
+Compared the short final de to the longer dans at the beginning of the same source line.
+
+Kept the short detached pen stroke before the signature.
+
+Checked the faint verb and unseparated accent against the clearer singular punctuation and terminal plural hook.
+
+Distinguished the single detached point from the first flourish of the signature.
+
+The sloping closing annotation of 030 confirms the singular condition.
+
+The closing phrase on 031 is le ss-groupoïde; the compressed marginal note has two unresolved word forms.
+
+The insertion specifies that the endomorphism fixes the vertices.
+
+The line break completes on a vu. The form auxquels is legible; the accent in donnée and the short pronoun after vais remain ambiguous.
+
+The parenthesis after the deletion is clear. The superscribed equation number, two abbreviated forms, and final punctuation are less secure.
+
+The author calls the formulas les plus sympathiques. The colon in the rotated margin consists of two separate points.
+
+The lower line reads en effet par (35).
+
+The current mathematical opening lambda equals one is directly legible where the earlier queue proposed tout.
+
+The ending of permett- remains unresolved where the manuscript has Cette relations.
+
+The full parenthetic remark and previous III-001884 fields admit two materially different readings, sans supposer vérifiée (*) and à supprimer ci-apres (*). The unresolved words remain paired in French and English.
+
+The category comparison has two detached punctuation marks after équiv.; the French now prints the colon.
+
+The axis label reads polair. The margin describes preservation of q.
+
+The last i is evident in the small adverb above the page foot, while its medial letters remain ambiguous.
+
+The handwritten line break separates ho from morphisme. The margin directly calls C a sphère à trous.
+
+The horizontal stroke through the end of partant/parties remains visible in both versions.
+
+Two endings under the drawing on 050 remain obscured by compression or overlapping pen strokes.
+
+The oblique definition of arcs names origin, endpoint and direction of traversal. The overlapping specification of the circle remains partly uncertain.
+
+The overwritten folio number remains unresolved. The singular noun complementaire is legible at the right.
+
+After il reste the writer has drawn two separate dots.
+
+Rechecked the sloping face-selection note, the tetrahedral and bipants labels, both guin-gois occurrences, and the headings beside the large drawing.
+
+Compared the overwritten subdivision prefix with the short adjectival insertion above carte.
+
+Separated the digit, the abbreviated laboratory name and the following two-point punctuation.
+
+Checked the two hourly units at their separate stains and compared the damaged manufacture heading with the repeated typescript above.
+
+Both abbreviations use isom. The marginal label reads isom dit.
+
+The number of choices is deux at this position. The sloping margin uses the future aura.
+
+The article at the head of diagram (37) remains ambiguous in the original.
+
+The margin has an abbreviation point after isom and identifies standard loops. The overwritten verb and the exact circle/turn wording remain uncertain.
+
+The opening adjective is directe. The lower line uses a colon after relatifs and ends with justement.
+
+The connective before les calculs is written without a grave accent.
+
+The author calls the reflected pieces frères. The interval around au sens évident remains too compressed for a firm reading.
+
+The mark over the article in the quoted description of the transition isomorphism remains uncertain.
+
+Compared the two finite-set descriptions, distinguished the figure curves from the words, and flagged the unusually explicit portes.
+
+Checked the faint middle of triangle and the detached single high mark in the table.
+
+Checked the orientation slash, the abbreviation at the figure edge, the noun and punctuation of the caption and the three small loops before pts.
+
+Rotated each of the three distinct marginal annotations and compared the colon in the automorphism condition with the actual page text.
+
+The upper pencil extent reads pags. The pale mark at the upper right is distinct from the clear lower archival 65.
+
+The source leaves the a of a coups de unaccented. The verb before des homéom universels remains overwritten.
+
+The folio leaves both an isolated sign following the colon and the bitorseur preposition paleographically open.
+
+The author writes autant que faire se peut.
+
+The opening is Il apparaît. Two independently enlarged two-point signs are colons.
+
+The disconnected letters before un sens do not settle the number of the verb.
+
+The inserted phrase is de plus. The overwritten common-group reference resolves to (14).
+
+The parenthetical has unaccented plutot followed by a colon. The sloping margin describes an exemple illuminant.
+
+Checked both isolated verb-position points and distinguished the opening C of the complex-field insertion from its separate closing parenthesis.
+
+Compared the anti-automorphism terminology with the corrected lower count of pointed polyhedra and kept the ambiguous table qualifier.
+
+Compared the two separately underlined groups at the line break.
+
+Compared the ambiguous two-point preposition with the compact abbreviation for an element in the final assertion.
+
+Compared the printed program letter and the independent handwriting around the condition, graph adjectives and circle-of-gluing note.
+
+Distinguished the preposition in the marking operation from the surface specks after the cutting operation.
+
+Checked capitalization and the retraced final s of Tours independently of the article and the short insertion at right.
+
+Checked the terminal punctuation against the angled marginal writing and verified the earlier Canulé reading in its own field.
+
+The two-stroke mark before que is included as a graphic alternative to ou.
+
+The accent in deuxiême has two sides. Sloping marginal writing crosses the principal text at several places.
+
+The counterpart phrase ends in a colon. The uncancelled reference is (8) and the cancelled one is (6).
+
+The overwritten medial letter belongs to considérant.
+
+The expansion of the adjective following esp. remains uncertain in the marginal definition.
+
+Both occurrences of connait have a single dot or tick over the i.
+
+The insertion via (39) ou (40) overlaps the end of déterminé(e).
+
+The main paragraph ends in a dash. In the lower marginal instruction familles and conditions survive the overlap.
+
+The end of the cover statement is clipped at the scan edge. The following abbreviation is overwritten inside parentheses.
+
+Compared the preposition accent in the text and both angled names or connectives in the two separate marginal fields.
+
+Compared the marginal article with the larger initial in the main text.
+
+Compared the terminal article stroke and the separately underlined noun on the next line.
+
+Compared the end of somme with the plurals in the opening sentence.
+
+Checked the set abbreviation, the permutation ending and the article in the separate component formula.
+
+Compared the two angular traces after correspondant with the surrounding letter strokes.
+
+Verified the two round points between foncteur and valeurs on the separate leaf.
+
+Deskewed the long marginal note, compared its abbreviations and crossing strokes with the main baseline, and preserved its uncertain linking clause.
+
+The right margin clips the end of défini; the superscript insertion endom near the foot is legible.
+
+The opening uses qui as relative subject. The last line reads Je pense que.
+
+The sloping annotations overlap the main writing. The two marks before via do not establish a full i.e.
+
+The adjective endings before relèvement are corrected or overtraced. The inserted modifier begins with a descending p.
+
+The explicitly underlined term is orientations; no descending p follows the initial o. The surrounding margin remains partly overlapped.
+
+The word after Pour in the first line is que.
+
+The exposed grey captions read 3 cas. The other count is crossed by cancellation lines. The caption spells troi flèches.
+
+The diagram label uses the finite verb opère.
+
+The number of minors is three, corresponding to the three column pairs of the displayed triple.
+
+The quotient operation is clear, but the exact French ending of its first label remains uncertain.
+
+The corrected noun before topologique reads surface.
+
+The caption reads redondances in the plural.
+
+The supralinear note certainly ends in infinity. The linked word preceding the sign remains compressed.
+
+Checked both prepositions and isolated the two cancellation tails from the punctuation of the subsequent inserted formula.
+
+Deskewed the marginal note to distinguish its short insertion, relative pronoun and compressed description of open intervals.
+
+Compared the hollow lower spot in the contraction with the two solid points in the extension.
+
+Deskewed both labels independently, compared the three operative headings and distinguished the small numeral from punctuation.
+
+Compared the opening theorem, the revised agreement and the redrafted fourth-operation note in its own deskewed field.
+
+Compared the opening accent, the elevated correction and the two compressed endings on separate baselines.
+
+Checked the unfinished insert above the covering construction and separated the sloping marginal note from overlapping main text.
+
+Compared the article before foulée and the two uprights in the model verb.
+
+Checked the inserted adjective above the cutting description at the top edge.
+
+Compared the participle with the independent phrase about respecting orientation above it.
+
+Checked the individual arches in the caption independently of the related pants terminology.
+
+The two table headings read MDT. The later entry retains the author’s mixed agreement des groupoïde fondamental.
+
+Both compounds and the simple noun use the shortened stem schém.s.
+
+The sign immediately inside the parenthesis is separated from the opening curve.
+
+The final word on the leaf is divided after the abbreviation comp.
+
+A short oblique punctuation mark separates the two underlined heading elements.
+
+The punctuation at the end of the superscript insertion is not separately legible.
+
+The overwritten word refers to the marked weights, as confirmed by their displayed sum.
+
+The stem isomorph- is clear; the terminal s is uncertain.
+
+The overwritten preposition before the relative base remains marked.
+
+The first word has the plural ending -ants. The article before groupoïde lower down is overwritten.
+
+The last article carries across the page break to fibre.
+
+The upper clipped marginal fragment has its own field. The lower, crossed fragment remains distinct.
+
+Checked the single residual horizontal stroke below the canceled generalization.
+
+Checked two corrected words on separate baselines and distinguished the initial p of the neighborhood construction.
+
+Checked the compressed preposition independently of the smaller marginal handwriting.
+
+Checked the inner letters of the composition-series abbreviation.
+
+Compared the abbreviation with the adjoining plural article and the quoted qualification.
+
+Compared the inserted preposition with the independently legible two preceding annotation lines.
+
+Checked the two abbreviated groups before the statement about the descended action.
+
+Compared the crossed d- and l-like strokes in the replacement construction.
+
+Compared the two word endings within the single interlinear parenthesis.
+
+Checked the abbreviated interrogative immediately before the equality sign used for même.
+
+Checked the terminal marginal insertion against its following par 2.
+
+Compared the small replacement connective with the crossed-out car beside it.
+
+Checked the final descender in the compressed term for the Čech compactifications.
+
+Compared the interlinear replacement with the canceled verb and the subsequent description of data.
+
+The closing parenthesis after donné is left as written.
+
+The predicate introducing a priori curieux reads paraît.
+
+The inserted generalized morphisms use plural and singular endings in their respective positions.
+
+The short word before à donner remains unresolved.
+
+The corrected qualifier of the graph category reads étendue.
+
+The second marginal abbreviation is éq.t. The preceding qualification is more compressed.
+
+The adverb immediately before une somme amalgamée is overwritten.
+
+The adverb qualifying contractent reads juste.
+
+The introductory line ends with a colon.
+
+The vowel of the article before maquette remains uncertain.
+
+The inserted phrase inclusion des remains qualified at its article.
+
+The colon before the diagram and singular sommet are visible. The point on the small isom insertion remains unresolved.
+
+Compared both facets terms in the margin, the inserted parenthesis and the short adverb on the bottom baseline.
+
+Separated the raised valeur from its crossed antecedent and checked the two nearly horizontal verbal groups.
+
+Compared the two words flanking the overwritten T and the separate preposition in the final characteristic bound.
+
+Compared the crossed t pair with the much more heavily revised lower parenthesis.
+
+Compared the operator abbreviation and its verbal continuation on separate baselines, and checked the two points after correspond.
+
+Compared the plural heading, the equivalence verb, and the compressed term preceding complex conjugation.
+
+Checked the right-edge spelling and the continuing cyclotomic qualification below it.
+
+Compared the partly formed case letter and the blotted count with the adjacent case labels and actual star.
+
+Checked the connective on its original baseline before the isomorphism.
+
+Compared the adjacent two-point prepositions, the quantifier and both abbreviated terms of the final condition.
+
+Compared the original paragraph and shortened qualifiers with the two separate groups around the inverse-image formula.
+
+Deskewed the marginal note and distinguished its final short verb from avoir on the following line.
+
+Compared the first right-edge qualification against the distinct abbreviation in the later isotopy condition.
+
+Checked the note at the actual overlap with the triangular drawing.
+
+Compared the dark abbreviation with the preceding sont and the plural subject.
+
+Checked the order of the low words in the isotopy clause, the revised verb and label, and the abbreviation introducing holomorphic automorphisms.
+
+The qualification on the nonzero summand reads exactement.
+
+The underlined graph qualifier is rationnels.
+
+The preposition before dessus remains uncertain.
+
+The two signs on line 17 differ. A colon follows égal, then à follows soit.
+
+The insertion introducing the products reads donc. The later verb is conditional.
+
+The marginal addition is participial. The adjective on the stratum remains uncertain at its ending.
+
+The replacement diagram is described as purement numérique.
+
+The marginal note omits the reflexive pronoun before dispenser.
+
+After courbe ell. bonne the source has avec un gr., without a second adjective.
+
+The literal Dans de has been retained. The later choice of orientation is participial.
+
+The margin was rotated independently. Its final deux faces is clear, the preceding article is obscured.
+
+The inserted split-curve adjective has the masculine form déployé. The closing delimiter is round.
+
+The separator beside the inserted point label is a colon.
+
+The canonical source lines are 14 and 18 after the earlier display edit.
+
+The term preceding the choice of the two genera reads notations.
+
+The finite verb for the two total orders has a plural ending.
+
+The object pronoun before remplacer is less distinct than the later action.
+
+The extension verb and the ending of quotient are both overwritten.
+
+The noun referring to the horizontal arrow remains overwritten. The rotated note ends et ce sera.
+
+The conjunction is repeated over the line boundary as in the original.
+
+The short rotated word after the reference to the fibration remains qualified.
+
+The plural ending of homs is not individually distinguishable.
+
+The final point falls on the dark edge.
+
+The phrase introducing the next factorization is à son tour.
+
+The rotated margin refers to drapeaux. The reference in the main paragraph is to diagram (105).
+
+The intended proper quotients are maximal under the stated order. The overwritten adjective remains marked.
+
+The spelling of the clipped abbreviated ending stays marked in French.
+
+The article before m graphe is feminine. Neither occurrence of m graphe carries a visible abbreviation point.
+
+Checked the crossed terminal in the rotated marginal alternative and the abbreviation above recoller.
+
+Compared the standard-spelling witness, the disc terminology, and the distinct abbreviation point for the metric.
+
+Checked the main conditional passage, both words of its small marginal note and the separate condition preceding the genus bound.
+
+Checked the inserted word directly under the crossed-out curve.
+
+Compared the abbreviation modulo translations and the three separate insertions concerning the Killing pair and inverse ambiguity.
+
+Compared the terminal tall l with the shortened internal vector-space letters.
+
+Compared the handwritten cross with the independent printed postal denomination.
+
+Compared the overtyped middle character with the full original English typewritten word.
+
+Compared the two endings in the list item and the space before the plus sign.
+
+The two occurrences of maquette on 147/093 match the plural on 095 and 100. Both retain their earlier decisions on the absence of any intervening point.
+
+The ending of constructions is partly compressed against the punctuation.
+
+The graph term is maquettes, independently supported by 093 and 100.
+
+The prose definition reaches the outer edge at généralise.
+
+The rotated marginal preposition reads dans.
+
+The normalization term is shortened in French as on 090.
+
+The morphism in (130) is between maquettes.
+
+The marginal note explicitly says confondre.
+
+The French adjective has a plural ending in the singular normalization phrase.
+
+The opening of the parenthesis overlaps the first letter of pas.
+
+The prefix of ponctuels is uni-. The faint archival number is 103.
+
+The exploratory phrase is pourrait voir. The participle agrees with germes.
+
+The insertion gives the codimension function the name d.
+
+The revised clause retains the masculine form formé.
+
+The diagram note reads les entiers sous les sommets indiquent leur codim. Its positions are independently visible in the figure.
+
+Inspected the letters between the two tall strokes in the compactness abbreviation.
+
+Checked the inserted article above the existing plural heading.
+
+Compared the elevated replacement with its canceled baseline and the second disjunct.
+
+Compared the marginal C-shaped sign against the adjacent article and traced the descending initial in the main parenthesis.
+
+Checked both halves of the line-broken noun phrase and each adjectival ending independently.
+
+Distinguished the cramped raised insertion from the later legible inversion on the baseline.
+
+Compared the extended possessive-shaped word with the immediately following grand cercle.
+
+Deskewed the marginal note and checked both the detached punctuation and its closing curve.
+
+Inspected the singular replacement between the crossed qui and following que.
+
+Checked the terminal run before the separate comma.
+
+Inspected the ending between the second crossed t and the comma.
+
+Compared the two ink strokes with the adjacent manuscript foliation.
+
+Checked the two different abbreviations against the hatch and the term in quotation marks at the foot.
+
+Compared the marginal expression for gauges with the shorter low word after the equivalence.
+
+Inspected the triangular numeral inside the section circle.
+
+Separated the uncanceled ouverts from the crossed word and checked the alternate formulation and raised article.
+
+Checked the marginal reference to part a and the corollary.
+
+Checked the shortened word between the holomorphicity condition and de.
+
+Checked the raised compactness abbreviation and deskewed the separate note about connected components.
+
+Checked the expanded word in the bracket before utiliser.
+
+Deskewed the last line of the marginal theorem and checked the bottom-line participial ending separately.
+
+Compared the revised initial with the toric boundary terminology on the adjoining leaves.
+
+Compared the two adjoining uprights at the start of the disk-torsor line.
+
+A pointed v survives in the abbreviation p.v. à J.
+
+Three compressed or revised groups remain open in the insertions.
+
+The reference and stem étend- are clear.
+
+The French ending is open. Source has the same attributive use in English.
+
+The two maps factor through the left and right arms of (166) on the preceding leaf.
+
+The small qualification follows conséquence de c) ci-dessous.
+
+The last line refers to a single morphism.
+
+Two points survive after correspond in the rotated marginal remark.
+
+The comparison with the local monomorphism uses a colon in the manuscript.
+
+The word follows the canceled first occurrence of the indexed x.
+
+The author introduces the variance in d.
+
+The mark follows the display at the outer right edge.
+
+The statement introduces the corresponding isomorphism with on sait que.
+
+The punctuation after appel is two separate marks.
+
+The abbreviated p me dispenser is an infinitive of purpose.
+
+The isolated mark before the display is a colon.
+
+The plural verb sont replaces the struck c’est. The adjective reaches the outer edge.
+
+Checked the uncanceled adjective in the rotated projective-plane note.
+
+Compared the full word between trous and canoniques.
+
+Checked the revised participle against the canceled line and its following complement.
+
+Compared the retouched disk adjective and the descending y in the conjecture.
+
+Checked the short determiner and individually examined the still unreadable word before relation.
+
+Inspected the compressed verb introducing the boundary-union convention.
+
+Distinguished the darkened homeomorphism abbreviation from the clear replacement of plaçant below.
+
+Compared the end after the t crossing with the preceding d and the following par.
+
+Checked the quoted qualifier in the singular-curve construction.
+
+Inspected the opening descender of the conditional verb.
+
+Deskewed the underlined marginal instruction and checked each of its two doubts separately.
+
+Compared the tiny inserted preposition with the two words of the rotated corollary.
+
+Inspected both sides of the compound before the separate orientations term.
+
+Checked the reconstruction verb, both added connectives, the rank abbreviation and the category noun against the original patterned sheet.
+
+Checked the end before the hyphen in the reflection heading.
+
+Checked the isolated preposition immediately before the crossed premier.
+
+Compared the proposed en fait with the uncanceled en supposant que in the upper correction.
+
+The literal fibres in the vertical direction is in tension with the predicate morphismes.
+
+The second occurrence of the literal abbreviation p.v. is clear.
+
+The projections are identified in the inclined note beside (216).
+
+The isolated loop preceding elle remains unidentified.
+
+The two abbreviated monotonicity conditions have different terminal strokes.
+
+The terminal accent of changé lies at the physical boundary.
+
+The reworked verb before cartésien is reste.
+
+The quoted epithet for the skeleton is privé.
+
+Checked the final ascenders and detached point of the paragraph opener.
+
+Checked the right edge of the automorphism abbreviation.
+
+Compared the initial loop with the ascenders of the adjoining homotopy argument.
+
+Checked the opening and middle of the inserted parenthesis over the canceled line.
+
+Separated the word abutting the crossed arrow from the longer participle involving the subgroup.
+
+Deskewed the marginal factorization, comparing the causal connective and the second verb against the cancellation.
+
+Compared the marginal opening against its abbreviation point, the repeated dimension marker, and the separate word below the diagram.
+
+Inspected the abbreviation in the inserted cohomological classification.
+
+Compared the contracted covering word and the isolated vertical stroke beside the fundamental-group formula.
+
+The article was reworked when principe de was inserted.
+
+The insertion explicitly refers to local pairs.
+
+The exact abbreviation before canonique remains open.
+
+The morphism is abbreviated hom. The inflection of its complement is less clear.
+
+The reduction distinguishes an immersion from a local immersion.
+
+The source refers to the notes Marathon.
+
+The residual article le’ preserves the correction from fibré to extension.
+
+The opening of the main-text sentence reads J’ai oublié.
+
+The determiner survives the cancellation in the description of the filtration.
+
+The consequence in the parenthesis begins c’est.
+
+The coordinate subspace in the rotated note is called typique.
+
+The note ends with soins supplémentaires.
+
+The page reference ends in ff and a closing parenthesis.
+
+The abbreviated tt before entier is distinct from the uncertain end of rel. in the body.
+
+Compared the compressed adverb with the separate word introducing the base.
+
+Checked the d before the descending f, the letters following opérat and the separate plural qualifier.
+
+Compared the doubled vowel dots, independent punctuation, crossed two-direction writing and four distinct details in the rotated marginal notes.

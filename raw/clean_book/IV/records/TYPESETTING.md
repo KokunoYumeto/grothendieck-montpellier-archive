@@ -1,3 +1,38 @@
+# Book IV working proofs, 9 December 2026
+
+The four PDFs in `out/books/` contain the 1,818 catalogue pages and the 1,421 original decisions recorded when IV-001336 completed tier 2. At the 9 December 2026 freeze, 577 scans had at least one checked passage, indicated by a tick in the margin. Full readings of the 148 first-only pages were still pending. The title pages carry the working-proof label and the original composition date of 4 December 2026. This report identifies the decision cutoff.
+
+| Form | Physical pages | Boxes over 2 pt before / after local repair | Greatest final excess | Missing characters | Low-fill pages (share) | Minimum local scale | Distinct visible marks linked to the correct scan |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| French reading | 968 | 0 / 0 | 0.04054 pt | 0 | 4 (0.413%) | 71.528% | 5,840 |
+| French full | 1,056 | 0 / 0 | 1.69324 pt | 0 | 9 (0.852%) | 70.321% | 13,537 |
+| English reading | 976 | 0 / 0 | 1.30255 pt | 0 | 2 (0.205%) | 71.527% | 5,840 |
+| English full | 1,066 | 0 / 0 | 1.30255 pt | 0 | 7 (0.657%) | 70.012% | 13,537 |
+
+All four builds settled references on two successful passes. Every one of the 38,754 expected scan labels, manuscript-page labels and uncertainty marks appeared with the correct catalogue URL in the PDF annotations. The counts measure distinct printed marks. A single mark may span several clickable runs. Low fill means that the last meaningful body text or drawing ends above 60% of the physical page height.
+
+The scale register caught a display at 78/110, line 46, in the new English full proof at 69.092%. Reducing the spacing between mathematical operators in this two-line expression raised the local scale to 71.980%. The expanded annotation, polynomial terms, equality and ditto sign remain present. The English reading version measures 98.873% for this display. The source change is recorded in `FIXES.tsv`. Both English books were then rebuilt from the corrected snapshot. The preceding IV-001106 build also had zero errors over 2 pt and zero missing characters in all four volumes.
+
+Rendered inspection covered the first three physical pages of every chapter, every low-fill page and the catalogue diagrams at 45/079, 69/085, 84/160 and 84/162 in each form. The 226 physical pages associated with any logged overflow were reviewed, including excesses below 2 pt. These comprise 38 pages in French reading, 69 in French full, 43 in English reading and 76 in English full. The tables, boxed formulas, figures, notes and strikeouts stay within the physical page. Additional checks followed the printed material for 70/037, 78/080, 78/083, 78/095, 78/110, 79/052, 79/105, 79/107, 79/111, 79/112, 82/012 and 83/142. The checked illegibility on 79/052 appears with its description in the full forms and its linked reading symbol in the shorter forms.
+
+Physical page 3 finishes the contents and the last page finishes the notices in each volume. Chapter endings account for French reading pp. 46 and 88, French full pp. 51, 97, 737 and 810, and English full pp. 51, 279 and 744. The annotations and diagram on 75/010 follow p. 38 in both full forms. French full p. 45 precedes a brace display, French full p. 129 precedes the classification table on 69/062 and English full p. 562 precedes formula (42). The following leaves accommodate these displays intact.
+
+The IV-000819 build separated the TeX command `\partial` from the following `f` in the French and English versions of IV-000677 and IV-000680 on 70/047. The existing readings supplied both symbols. A break at the equality keeps the checked final sigma formula on 70/037 in measure in each full form, clearing an earlier excess of 13.13280 pt. It remains on one row in the reading forms. English full p. 69 retains the multiline deletion on 76/036 within the measure. The line break on 83/142 keeps the long expression inside the margin on pp. 709–710. These removed excesses of 102.13858 and 5.63493 pt in the first working proof. The TeX arrow-label grouping on 45/079 protects the internal rotation option in both languages.
+
+## Rebuilding from the checkpoint
+
+Extract the original working package and overlay the checkpoint's `out/` directory in its root. Use Python 3, LuaLaTeX and the supplied `edition/` compositor. On this Debian TeX Live host the engine is LuaHBTeX 1.18.0. If the optional font and Lua packages or format are missing, run the following in the root. The first command checks the size and SHA-256 of every archive against `out/records/TEX_DEPENDENCIES.tsv` before unpacking it.
+
+```sh
+python out/scripts/install_runtime.py --restore-locked
+python out/scripts/bootstrap_runtime.py
+python out/scripts/rebuild_corrected_books.py ../book-iv-proof --working-proof
+```
+
+Choose a fresh build directory. The four masters, their PDF and log files are placed in its `books/` subdirectory. Its `BOOK_STATE.md` identifies the decision boundary. The build obtains source-location corrections from actual reading ledgers, supplemented by `out/records/SCAN_CHECK_LOCATIONS.tsv`. A full reading removes the first-reading label on that specific scan. At the end of the manuscript work rebuild the completed source, perform the remaining final image inspections including every logged overflow page, and run both supplied finish checkers. These working proofs preserve the Part R acceptance history below.
+
+---
+
 <!-- BEGIN CLEAN_BOOK_IV CONTINUATION STATUS -->
 # CLEAN_BOOK_IV — continuation status
 

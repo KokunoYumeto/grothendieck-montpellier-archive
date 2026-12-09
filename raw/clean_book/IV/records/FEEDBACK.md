@@ -225,3 +225,29 @@ Fresh15_1,06_2,05_7_cmp1 supported distinguishing the separate canceled cluster 
 ### IV-000377
 
 Fresh05_7_cmp1 and06_9 withreusedcomplete05/06guidance reinforced distinguishing the lowered5 and live comparison from adjacentcancellation. The two-wave/bar relation is alreadyfaithfully encoded. The groupoidargument and exactfinitecertificates settle the count objection without changing sourceglyphs.
+
+
+## Continuation from checkpoint 50
+
+IV-000378–379: entries 06 (example 7) and 20 (example 4) helped distinguish a terminal upright with detached dot from a colon or full stop. Both existing readings stand.
+
+Entry 09, example 2, helped distinguish the turned equivalence on 45/079 (IV-000393). One stroke waves and its neighbour is straight. In the marginal coefficient group on the same scan (IV-000394), entry 15, example 1, prompted comparison of the two superposed letters. The shapes of both survive, but the crossings do not settle which was written last.
+
+In 69/012, the word beside the diagram is *balise*. Its counterpart on 69/033 clarifies the pen stroke in the middle better than the general word examples in entry 08. In 69/027, following the grey music staff across the page, as in entry 17, kept the editor from treating two live repetitions as deleted. A picture of the same hand writing on a music staff would help at these places.
+
+For IV-000449, entry 15, example 3, and the previous line show P and Q occupying the same spot. At IV-000461 entry 22 led to a levelled view of the margin; the low branching stroke matches the labelled lambda on 69/029. At the diagram caption on 69/029 rotation separates a full stop from the lowered letter or figure, without settling whether it is g or 8.
+
+At IV-000476–477 on 69/085–088, the heads and descending strokes of the vertex labels matched other Greek letters in this notebook. Entry 07, example 3, helped isolate the return stroke. The ordinary Latin z on 69/069 provided a clearer contrast than the general examples. Comparison with actual ζ and ξ in the same hand still left both Greek readings possible.
+
+For the coordinate maps on 84/074, entry 13 helped distinguish two questions. The subscript on the second map reads 1, but the labels on the two arrows identify the intended map as the second one. The edition preserves the written subscript. On 70/030, tracing the individual strokes of both case labels showed two instances of 1 in the manuscript. Their different mathematical conditions explain why a reader would expect the second label to be 2.
+
+On 77/019 the parenthesised (2) numbers an equation on the main baseline. Turning the marginal note level shows that its last word and ellipsis stand apart from the formula number; there is no P at the end of the note. On 77/092 the two horizontal strokes at S[i] continue together beyond the closing bracket to form an equals sign. Entry 04 recommends following the complete pen stroke. A separate bar beneath i in the raised S[i] on this very leaf gives a local comparison. At 77/100 the two overlaid coefficients in the proof have cleaner counterparts in the added identity a+ib=1+iλ. Entry 15, example 3, informed how both superposed readings were recorded in the edition.
+
+On 83/041 the small i attached to G has a dot displaced far to the right. The other occurrence of Aut Ext(Gᵢ) on the same sheet settles it. In 83/046, entry 22 led to tracing the long diagonal beside « équivaut » back into the marginal note. The two tiny marks left on the principal line form the opening é of the word. The ρ expected after « la donnée de » has no separate ink there or at the end of the preceding line.
+
+On 83/098, turning the marginal line level showed the two obliques of the superscript on k. Entry 12 points to the third stroke of a manuscript star. This page supplies both a compact cross and a full star with a transverse ray. On 83/108, the previous page provides a clean vertical restriction bar between det and B. The vertical on the target page descends into a partly cancelled lower line. The comparison identifies the intended restricted form while leaving the placement of that bar open.
+
+On 79/016, two occurrences of the bound integer retain different portions of an earlier lambda beneath the n. Entry 15 and the complete orbit formula allow both revisions to be seen independently. On 79/021, the OPS in entry 07, together with the contraction on the following sheet, identifies the horizontal through the letters as part of the abbreviation. The two examples together settle an apparent deletion.
+
+
+On 79/082 the right-curling symbol used for a permutation group can resemble a circular arrow. In equations (26) on 79/109 and (136) on 79/054 the same outer curve and turned-in foot occur at an explicitly identified symmetric group. Compare those shapes before transcribing the free-standing mark as an arrow.

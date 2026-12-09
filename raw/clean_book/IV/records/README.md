@@ -1,3 +1,19 @@
+# Book IV · Continuation from checkpoint 50
+
+The decisions ledger covers 1,601 of 14,309 original places. 12,708 await review. The next place is IV-001517 on 84/042.
+
+| Remaining tier | 1 | 2 | 3 | 4 | 5 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Places | 0 | 0 | 1,984 | 3,175 | 7,549 |
+
+The French change ledger records 1539 manuscript corrections, including changes to uncertainty markup and EXTRA readings. 0 of 148 first-only pages have a full reading recorded. The dated reports below describe earlier states.
+
+All ten input archives were available. All 1,782 attached scans match the supplied sizes and SHA-256 digests. Incoming message 023 closed the preceding session. The present continuation began at IV-000378 under the attached prompt. The earlier close-ups and other material listed in checkpoint 50's LEFT_OUT.tsv remain with the owner. The prior Part R acceptance stands. Final publication requires a fresh build from the completed readings.
+
+<!-- END CP50 CONTINUATION SUMMARY -->
+
+Checkpoint 61 inbox check, 9 December 04:36 UTC. Incoming messages 001–023 were present. No higher number had arrived.
+
 <!-- CLEAN_BOOK_IV_FROM_CP41_CURRENT_BEGIN -->
 # Current continuation from checkpoint 41
 

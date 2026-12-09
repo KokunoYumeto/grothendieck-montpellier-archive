@@ -1,3 +1,36 @@
+# Book I, checkpoint 86
+
+Incoming telegrams through I018 have been incorporated. The interval contains 8 new decisions. tier 5, indecipherable 2, tier 5, open 5, tier 5, read 1. The original queue has 1979 remaining entries, including 730 mathematical places. French and English change records in this interval number 3 and 3. All 506 required first-only leaves have been read. FULL_READ.tsv includes 531 records in total. The four production proofs and final checks remain due.
+The 194 specified rechecks were recovered from the original I012 list of 755, after accounting for the 561 inherited rechecks. They occupy 51 additional scan leaves. The missing scans were restored from the original split archive and compared with MANIFEST.tsv. Two of the mathematical rechecks are on cote 34. Two isolated compilation passes for each of the four structural masters completed without missing glyphs. All 10,760 named scan and exclusion destinations resolve to physical PDF pages. The four working masters restore 123/019 and 123/028 and now contain 2,687 manuscript blocks and index all 2,690 source identities. The entry for 68/018 preserves the recto/verso note. The 123/019–020 join is der-/nier in French and lat-/ter in English. Full projection from the corrected language leaves and final proof checks are in progress.
+
+
+# Book I, checkpoint 85
+
+Incoming telegrams through I018 have been incorporated. No Book I reading fell due in this interval under the combined tier order. The original queue has 1,987 tier-5 readings and the 194 specified rechecks. 531 full-page readings are complete. The four production proofs and final checks remain due.
+
+All four inherited Book I masters compiled in two isolated LuaLaTeX passes. Final pass page counts were 1,212 and 1,328 in French, and 1,219 and 1,336 in English, with zero missing-character messages and no box wider than tolerance. These are baseline tests. The source audit identifies 2,687 intended manuscript blocks including 123/019 and 123/028, and the appendix lists the three specified exclusions. See out/proofs/continuation/BOOK_I_BUILD_TRIAL.md.
+
+
+# Book I, checkpoint 84
+
+Incoming telegrams through I018 have been incorporated. No Book I reading fell due in this interval under the combined tier order. The original queue has 1,987 tier-5 readings and the 194 specified rechecks; 506 first-only readings are complete. A local TeX environment is available for the later proof builds. No additional source is needed for this queue.
+
+
+# Book I, checkpoint 83
+
+Incoming telegrams through I018 have been incorporated. No Book I reading fell due in this interval under the combined tier order. The original queue has 1,987 tier-5 readings and the 194 specified rechecks; 506 first-only readings are complete. A local TeX environment is available for the later proof builds. No additional source is needed for this queue.
+
+
+# Book I, checkpoint 82
+
+Incoming telegrams through I018 have been incorporated. No Book I reading fell due in this interval under the combined tier order. The original queue has 1,987 tier-5 readings and the 194 specified rechecks; 506 first-only readings are complete. A local TeX environment is available for the later proof builds. No additional source is needed for this queue.
+
+
+# Book I, checkpoint 81
+
+Incoming telegrams through I018 have been incorporated. No Book I reading fell due in this interval under the combined tier order. The original queue has 1,987 tier-5 readings and the 194 specified rechecks; 506 first-only readings are complete. A local TeX environment is available for the later proof builds. No additional source is needed for this queue.
+
+
 # Book I, checkpoint 80
 
 Incoming messages through I018 have been taken in. I018 closed the predecessor session. All 430 supplied remaining scans matched the manifest. Book I has 1,987 regular tier-5 places and 194 specified tier-5 rechecks still due. All earlier tiers and the 506 required full-page readings were already decided or completed in the predecessor work. No new Book I manuscript claim, correction, or open decision arose in this interval. The four supplied starting masters have been restored to out/books/. The refreshed cheat sheet has 23 categories. Book I will resume at its tier-5 mathematical places when the preceding tiers across both books have finished. No further source is needed for the current Book I queue.

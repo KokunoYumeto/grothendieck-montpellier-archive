@@ -760,3 +760,24 @@ A precise bounded interpretation is now proved: objects are six-vertex gauche un
 The independentconditionaldesign/pentad certificate and the separatelyimplemented source-model certificate were both fullycode-reviewed byroot and rerun to byte-identicaloutputs. Rootread8completeproof/code/receiptartifacts beforecommit; the largerconditionalJSON was parsed and bytecompared, not claimedfullymanuallyread. Four natives,15owncrops and2guidancepictures were actuallydisplayed. OneclippedOmega crop was refined, withthefailedscope retainedexplicitly.83terminology context was readastextonly; itsauthenticatednatives were notviewed.
 
 The outline doesnotdefineallmorphisms, so the result is explicitly for bijectiongroupoids. Oriented andtwelve-vertexdroit variants are notcertified. The bibliographicH,Le premierplan,p154 wasnotidentifiedandwasnotused; it isnotmappedto119/154or authenticatedfromthefolio154number. The originalcitation remains a documentaryrequest. One source-validationflag andone boundedcomputationevent accompanythedecision. No pageedit,newdoubt,EXTRA,FULL_READ orlateritemcredit.
+
+
+## Continuation from checkpoint 50
+
+All ten ZIPs were present. The 1,782 supplied scan files match the byte lengths and SHA-256 digests in MANIFEST.tsv. The detached original queue at the root of the continuation archive supersedes the older queue inside its out directory. The incoming telegram folder contained messages through 023. Message 023 addresses the session handing over checkpoint 50. Its stop instruction was addressed to that session, and this continuation proceeds under the attached prompt.
+
+### Places to revisit during the scheduled full readings
+
+On 85/093, line 49, the six initials in the two conjugates presently printed h₀h₁h₀⁻¹ and h₀h₂h₀⁻¹ resemble the long-looped generators on 85/092 and 85/094. Recheck each when reading that sheet in full. IV-000590 covers the separate, initial letter. On 69/099 the other script S labels in the comparison should be tested against the form at IV-000480 and IV-000485 and against the definition on 69/098. Both sheets are in the first-only list. The neighbouring labels on 69/085 and 69/088 also have distinct entries in the incidental queue.
+
+On 77/010, line 18, the words before the signed zero need their own check. The initial stroke may be the compressed article in « la valeur constante », where the present text reads « 2 valeurs constantes ». The distinction matters because the form vanishes at all four vertices. INC-000012 enters with the live mathematical places, before IV-001857. IV-000700 concerns only the sign immediately before zero.
+
+On 77/015, line 4, both variables on the left of (7) have the additional curl found in the slope ξ at IV-000710. The two zetas on the right descend in one curve. The proposed left side is ξ²−αξ+1=0. INC-000013 records the three native comparisons and schedules the independent review before IV-001863.
+
+On 77/121, line 19, « forme de degré 2ν−1 » needs checking against the rank of the bundle V on line 17. The form q₀ is quadratic. INC-000014 schedules the independent review after IV-001951 and before IV-001952. IV-000863 concerns the preceding connective.
+
+On 83/049, line 27, the displayed map has x as its argument and R(a) as its reported value. IV-002032 is a tier-3 flag on that very display. When reaching it, verify both handwritten arguments beside the definition of R and its next occurrence R(x). On 83/054 the cardinality of the sets in the following face construction is already under IV-002041.
+
+The separate discrepancy in the expression for y′₂ on 83/126, line 17, belongs to IV-002114. Its native comparison arose while checking the unit sign on line 15 (IV-000992). The given product y₂y′₂=1−t provides the denominator test. The opposite signs for the divided discriminant on 83/119 and 83/121 already have IV-002111. At IV-000983–985 the individual pen strokes on 83/117 were checked separately against the determinant of the trace matrix, which expands to −2Q.
+
+The checkpoint 62 incoming-folder check at 05:21:04 UTC on 9 December found the same 23 telegrams (001–023), with no new attachment or message. The earlier-session handover remains recorded under 023.

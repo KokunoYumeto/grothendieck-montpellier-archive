@@ -3581,3 +3581,5 @@ On45/032,05/img05_7 prevents completing a cancelled letter,06/img06_8 requires r
 ## Native comparisons before checkpoint66
 
 The026 private review actually displayed guides07_7,15_1,07_3,05_7,06_8,08_4,16_2 and19_2 after reading their relevant entries. These comparisons distinguish continuous and separately tailed letters, mixed positions, cancellation strokes, attached small marks, compressed word skeletons, script forms and separate word groups. They do not supply a hidden literal or settle026 before its packet is finalized. The029 root peer viewed only its two initial-target windows and the own-page comparator; the comparator filename was provisional and its displayed word was explicitly identified as idéaux.
+
+The live support, trace target and quotient twist are covered by the existing 34/073 reading flags. The discarded symbol before the live Galois group reads k; two heavily overwritten underlayers remain explicitly unread.
