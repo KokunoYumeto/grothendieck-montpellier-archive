@@ -3016,3 +3016,770 @@ Two separate overwritten labels in the finite-level extension
 Cancelled curve name in the short note
 
 Cancelled letters in the root-field computation
+
+Four separate cancelled fields on the cocycle sheet.
+
+Each overwritten symbol is tied to its own native field.
+
+Two deleted entries in the involution diagram.
+
+The overwritten coefficient before the tensor expression remains uncertain.
+
+## EXTRA-III-000100 · 144/099
+
+The live quotient claim is retained verbatim and flagged. Its ordinary subgroup-quotient interpretation gives two copies of Z/m, as recorded in the explicit order calculation. A direct lifting argument proves the nonsplitting conclusion. The archival image matches MANIFEST.tsv. Distinct enlarged source fields establish the quotient word, live modulus, parameter and two displayed maps. This flag is separate from the previously recorded SL₂ pullback issue.
+
+Three separate abandoned symbols in the group definition.
+
+The cancelled algebraic-number prefix is legible across the deletion.
+
+The denominator and numerator bases resolve while the crowded exponent stays marked.
+
+Repeated arguments are documented individually; the crossed arithmetic order remains open.
+
+Two deleted ambient and fiber labels examined separately.
+
+The low marginal argument remains uncertain at the scan edge.
+
+The abandoned conjugate argument and group letter resolve from separate fields.
+
+The three abandoned symbols retain their local uncertainties.
+
+The deleted relation and roots-of-unity label are legible.
+
+Each repeated root label has a distinct native field.
+
+The long deleted formula has a whole-field crop and separate native enlargements.
+
+The former index is isolated from the adjacent live zero.
+
+The crossed group factor remains provisional.
+
+The deleted fiber label resolves; the longer arrow label stays marked.
+
+The cancelled auxiliary condition remains uncertain.
+
+The abandoned X subscript is legible.
+
+The two cancelled branch-coordinate fields were checked independently.
+
+The abandoned coefficient is readable.
+
+The isolated cancelled coordinate retains uncertainty.
+
+The two cancelled group formulas are recorded with separate component enlargements.
+
+The cancelled tuple remains provisional at its indices.
+
+The permutation-group sign and deleted centralizer label resolve independently.
+
+The two crossed structural labels remain locally uncertain.
+
+Two original indices remain indecipherable; the local fields and bilingual notices are distinct.
+
+The digit before car. is retained literally and its contextual slip recorded separately.
+
+The abandoned tuple remains uncertain in its middle component.
+
+The family and cancelled element expression occupy distinct native locations; the marginal Pi is separately cropped.
+
+The overwritten map label remains provisional while the surplus closer resolves.
+
+The original central edge label resolves as D zero-two.
+
+The cancelled exact-sequence prefix resolves.
+
+Three separate system and base-change cancellations are documented.
+
+The abandoned indexing endpoint is retained and its cardinality mismatch noted.
+
+The earlier cancelled order-two factor is readable.
+
+The crossed generator and roots-of-unity term resolve from their own fields.
+
+The two abandoned group names are compared with the live adjacent forms.
+
+Three crossed names in the presentation retain only their independently visible information.
+
+The crossed generator-map label remains provisional.
+
+Each crossed prefix and torsor mark has its own native field.
+
+The diagram target and quotient indices were checked as separate occurrences.
+
+All three obliterated equation arguments have independent native fields and notices.
+
+The abandoned letter preceding delta remains provisional.
+
+Repeated fiber qualifiers were read and cropped individually.
+
+The incomplete abandoned covering fragment remains explicitly uncertain.
+
+138/102 cancelled quantifiers and generator names checked separately.
+
+138/103 cancelled capital checked against the set and scheme sentence.
+
+138/104 six cancelled mathematical fields checked independently.
+
+138/105 cancelled group-name prefix read from native field.
+
+138/107 three cancelled algebra fields checked, with a product-rule slip recorded separately.
+
+138/108 cancelled algebra fields checked with a separate coefficient calculation.
+
+138/109 crossed quadratic prefix inspected.
+
+138/111 four fields checked, including removal of an unsupported exponent at a blank source position.
+
+138/112 two separate marks in the small partition sketches checked.
+
+138/114 two cancelled diagram labels examined independently.
+
+138/115 separate deleted digit and marginal partition examined.
+
+138/117 crossed passport fragments inspected at their separate positions.
+
+138/119 cancelled group labels checked beneath their own drawings.
+
+138/122 cancelled automorphism notation and functor phrase checked separately.
+
+138/123 cancelled indexed letter and raised automorphism mark checked.
+
+138/124 deleted capital inspected within the chosen-vertices sentence.
+
+138/127 ten distinct cancelled fields checked against their own ink and algebra.
+
+138/129 cancelled map symbol checked before the inverse-image condition.
+
+138/130 overwritten coefficient examined beside the retained c=0.
+
+138/132 final four mathematical fields checked, with separate native crops for the indexed phrase.
+
+159/002: two cancelled prose readings checked on their separate native enlargements; surrounding mathematical decisions retained.
+
+159/004: the readable beginning par l'anneau is recovered; three physically weaker fields are retained with narrowed or checked uncertainty.
+
+159/008: qui doit is distinguished from qui définit by the native second-word skeleton; the written abbreviation connex is preserved.
+
+159/009: three cancelled prose items checked separately from the printed ruling and the live insertions. The verb inside the long clause remains uncertain.
+
+159/011: the three prose fields surrounding the separately checked extension are read from their native strokes.
+
+159/012: two cancelled words/fragments read, one repeated donc retained as uncertain, and one densely cancelled word recorded as checked indecipherable.
+
+159/015: cancelled base checked against the separately inserted multiplicité.
+
+159/017: two struck prose loci checked. The short grid is recorded as an obliteration, and the spelling telles/tels remains genuinely unresolved.
+
+159/018: all ten prose loci checked in native fields separate from the staff ruling. Five phrases are read; surviving uncertainties are narrowed to their actual unresolved words.
+
+159/019: three cancelled prose loci read independently; the inherited la cannot be supported by the two-loop mark and is described as checked indecipherable.
+
+159/021: Revenant à la situation is read from its native strokes; the more heavily cancelled pas stays uncertain.
+
+159/025: all four cancelled hypothesis/condition phrases recovered from native strokes; live replacements remain distinct.
+
+159/026: four heavily cancelled prose places examined on native fields, including all the small marginal lines. No word is completed merely from the connection argument.
+
+159/027: et qui soit read from the native field as an unfinished cancelled clause.
+
+159/029: the cancelled word before G_0 remains checked indecipherable on its own native enlargement.
+
+159/032: WPS is distinguished from WTS by the native P bowl; Soit and sont les are read, while the short preceding nous stays uncertain.
+
+159/034: the long cancelled prose phrase is narrowed to uncertain utiliserons; rég. is read, and the short marginal obliteration remains checked indecipherable.
+
+148/002: two short cancelled prose fields read on separate native enlargements.
+
+148/004: les groupes is distinguished from de groupe by the first loop and the plural ending.
+
+148/005: axes and the written English loanword lattice recovered from their native letter skeletons.
+
+148/007: the short cancelled le is legible between the deletion strokes.
+
+148/009: On pourra is separated from the inserted On pose; lattice is read and centre remains uncertain where origine crosses it.
+
+148/011: two cancelled words/phrases read; row9245 independently checks the same residual remnant as III-002552 and leaves that existing source representation unchanged.
+
+148/015: pourtant is read; the earlier digit beneath the live 12 remains 8/6, without using the corrected count to invent its old shape.
+
+148/024: the cancelled F is legible on its own crop; quatre remains uncertain under the inserted trois.
+
+148/025: the crossed adjective orienté is readable; the ending of hexago remains uncertain on its own native field.
+
+148/026: variétés is retained literally within the cancellation.
+
+148/034: the first two crossed phrases are legible; the last line reads the literal abbreviation tot est rather than expanding it to total.
+
+148/035: crossed fragments are checked individually. The three inherited prose placements on line 14 cannot be established and are recorded as checked indecipherable with bilingual placement descriptions; no mathematical expression is reconstructed from them.
+
+148/036: the marginal word was compared after levelling, with its unmodified native field retained. Three longer crossed readings remain narrowed or open; two blotted marks are checked indecipherable.
+
+148/037: the cancelled Les is readable; the earlier small word is checked indecipherable.
+
+148/038: the short cancelled word remains uncertain after native inspection.
+
+148/039: the horizontal separator independently confirms III-002685; par is readable and the cancelled terminal r stays uncertain.
+
+148/041: repères, foncteur and est un are legible; the marked-graphs adjective retains uncertainty over the crossed ending.
+
+148/042: the compact mark is checked indecipherable; the longer cancelled draft is retained literally with its opening parenthesis.
+
+148/043: représentant is readable; the singular/plural draft noun is narrowed to a favoured plural reading.
+
+148/044: the slanted marginal cancellation reads tout after levelling; the separate crossed est remains uncertain.
+
+148/046: the legible cancelled phrases and abbreviations are retained; two compact erasures are checked indecipherable.
+
+148/047: repeated vertex and edge labels are mapped separately. The inherited extra arêtes libres has no independently established cancelled location; the marginal apparents and the full rigidification remain uncertain.
+
+148/048: the crossed closing parenthesis is legible; the old heading favours Le Prop. but remains uncertain.
+
+148/049: le genre is readable; Déterminé remains uncertain under the overlapping replacement.
+
+148/050: the two crossed replacement words are separated by vertical level. The cancelled triple and sur are legible; three damaged phrases remain narrowed or open. III-009330 directly confirms the existing bi. correction from III-007119.
+
+148/051: the underlying 6, crossed comme and dans un contour are individually readable.
+
+148/052: the crossed enrichi is readable beneath the replacement label.
+
+148/053: seven independent locations checked; live ou confirmed, two cancellations remain open and two places are explicitly indecipherable.
+
+148/054: cancelled verb and capital set label read separately.
+
+148/055: four cancellations checked; que remains locally uncertain.
+
+148/056: eight cancelled words checked; two isolated blots are explicitly indecipherable, two readings remain open.
+
+148/060: four separate cancellations examined; auto remains open rather than being inferred from the following compound.
+
+148/061: three prose cancellations checked separately from the operation formulae.
+
+148/062: the cancelled marginal abbreviation is checked indecipherable at its actual location.
+
+148/063: eight locations checked individually, including a separately located comma and unconfirmed parenthesis.
+
+148/064: four cancelled prose marks checked, including the bilingual alignment of une.
+
+148/067: seven prose locations checked independently of the diagrams; two crossed endings remain open.
+
+148/071: two crossed prose words checked; sauvage is readable, the earlier modifier is not.
+
+142/003: the cancelled interrupted phrase il exi is read literally.
+
+142/004: three separate cancellations checked; one interior letter is not isolable.
+
+142/005: the crossed n’est remains the supported leading reading with its uncertainty retained.
+
+142/006: the full cancelled condition is distinguished from the shorter abbreviation.
+
+142/007: three small blacked-out words are checked indecipherable; autom. remains the supported leading abbreviation.
+
+142/009: seven independent prose cancellations checked; two covered endings remain open.
+
+142/011: the unidentified short mark is explicitly checked; donc remains a supported but incomplete reading.
+
+142/013: four parts of the cancelled descriptive phrases checked separately.
+
+142/017: two cancelled words read from independent native fields.
+
+142/020: six cancelled fragments checked at their separate line positions.
+
+142/026: the already resolved cancelled suffix ment is independently confirmed.
+
+142/027: four inherited prose places checked, including the earlier relocated equation number (24).
+
+142/028: four cancelled terms checked; identique confirms the earlier correction and two covered forms remain open.
+
+142/030: the cancelled preposition sur is read independently.
+
+142/031: nine locations checked, with literal Chang. retained and three overlapping groups explicitly indecipherable.
+
+142/032: the two separated parts of transitivement are read at their own native locations.
+
+142/034: four cancelled prose locations checked; two remain uncertain or indecipherable.
+
+142/035: three fragments located in the cancelled prose around the calculation; grâce à is readable.
+
+142/036: four cancelled marks checked, including two equation references and the isolated letter t.
+
+142/037: two cancelled connectives checked at separate locations.
+
+142/038: cancelled count independently read.
+
+142/039: both cancelled fragments checked; neither is securely recoverable.
+
+142/041: separate cancelled adjective, pronoun, verb and trailing connective checked.
+
+142/042: unfinished cancelled parenthesis checked.
+
+142/044: cancelled prose checked at three distinct locations; two earlier readings confirmed.
+
+142/045: cancelled verb confirmed, de: read literally, and covered word recorded as indecipherable.
+
+142/048: existing deleted des independently confirmed.
+
+142/049: cancelled le retained as leading reading; incomplete cett read literally.
+
+142/050: nine cancelled prose places checked; éviter corrects the inherited alternatives.
+
+142/051: nine separate prose targets checked, including both l'ens occurrences.
+
+142/052: cancelled De read literally.
+
+142/054: cancelled abbreviation narrowed to readable s. and uncertain last letter.
+
+142/055: cancelled donc read.
+
+142/056: cancelled marginal correspondant remains the leading reading.
+
+142/057: cancelled abbreviation and separate initial g checked.
+
+142/058: cancelled dans la resolved; uncertainty narrowed to font in the marginal fragment.
+
+142/059: five cancelled prose sites independently checked, including the deleted domaine placement.
+
+142/060: cancelled donc remains the leading reading.
+
+142/061: three separate cancelled fragments checked around the drapeau insertion.
+
+142/062: current qu'on confirmed and ident. resolved.
+
+142/067: covered middle group independently checked.
+
+142/068: unfinished défi resolved; cancelled marginal des bitorseurs remains open.
+
+142/069: cancelled first Notation independently read.
+
+142/071: inserted blot recorded as indecipherable; cancelled de resolved.
+
+142/072: five cancelled or interlinear prose places checked individually.
+
+142/073: four cancelled words checked, including two confirmations of prior readings.
+
+142/074: covered verb recorded as indecipherable; au retained as leading reading.
+
+142/076: seven prose places checked, including the uncertain internal i/î and covered cancelled noun.
+
+142/077: three cancelled words or fragments independently checked.
+
+142/078: cancelled grâce à and et read.
+
+142/084: two cancelled prepositions or connectives remain open.
+
+142/087: cancelled de and trouve resolved.
+
+142/090: three cancelled prose phrases checked independently of the replacement lines.
+
+142/092: short soit remains open, long crossed fragment is checked indecipherable, final point resolved.
+
+142/094: ten cancelled marginal prose places checked. pts and Si read; remaining word groups or old counted placeholders are indecipherable, with placement limits stated in both languages.
+
+142/095: three cancelled prose fields checked; de read, il considère and il y a remain favored but uncertain.
+
+142/096: cancelled peut checked in its diagonal margin; uncertainty retained.
+
+142/097: En and isolated p read; revêtement remains favored but uncertain.
+
+142/098: five distinct cancelled prose locations checked. Four proposed readings remain favored and uncertain; the unsegmented group after Rien qu’en is explicitly indecipherable.
+
+142/099: comme remains the favored uncertain cancelled reading.
+
+142/100: paraît remains favored but uncertain under cancellation.
+
+142/103: le and de read; ils le soient remains uncertain; the intervening cancelled noun is checked indecipherable.
+
+142/104: both crossed prose groups remain favored but uncertain after native examination.
+
+142/106: former caption numeral checked beneath the overlaid 2; uncertainty retained.
+
+142/112: crossed wording below division checked indecipherable; placement stated in both languages.
+
+142/114: cancelled aux read and paired in English.
+
+142/118: cancelled inverse remains favored but uncertain.
+
+143/006: five marginal prose places checked in separate native fields and wider unmodified context. The long interpretive phrase is narrowed; two placement groups are indecipherable.
+
+143/009: former full-stop proposal checked; terminal punctuation cannot be isolated.
+
+143/011: relevant and après read; the final phrase is literally abbreviated conj. par.
+
+143/012: de théorie des and the abbreviation arithm. read in the cancelled programme title.
+
+143/013: two separate cancelled category abbreviations read.
+
+143/014: appl. and peut se remain favored but uncertain under cancellation.
+
+143/017: cancelled de read, preserving its difference from the live sur.
+
+143/018: five distinct prose/punctuation fields checked. opérant is read; article and closing punctuation remain indecipherable; other proposed words retain evidence-based uncertainty.
+
+143/019: du/de cannot be separated under overtrace; preposition explicitly indecipherable.
+
+143/020: 0-conn. read; est is favored over et after same-leaf comparison but remains uncertain.
+
+143/021: La composition read using separate article and ending fields.
+
+143/024: on read; connexe remains favored but uncertain under the thick strike.
+
+143/025: Dans read; the separate cancelled word before suppose is indecipherable.
+
+143/026: cancelled que read literally.
+
+143/027: par read; Étendue ending and Néanmoins remain uncertain after separate native checks.
+
+143/029: extér. read; the preceding cancelled article elsewhere on the leaf is indecipherable.
+
+143/030: a read; five boxed cancelled prose places checked separately. (cas, abélien and est remain favored but uncertain; two continuation counts cannot be verified.
+
+143/031: cancelled est read.
+
+145/002: distinguer, reference9 and des read; aux remains favored but uncertain.
+
+145/006: cancelled pourra remains favored but uncertain.
+
+145/007: un remains uncertain. The two inherited est/es rows concern one physical cancellation; a separate live est is supported, so the duplicate alternative segmentation is removed once.
+
+145/008: cancelled les read.
+
+145/010: choix de read; final ce is favored but remains uncertain against u.
+
+145/011: aux, deux, savoir and groupe read in their separate native locations.
+
+145/012: Appliquant and p.ex. read; the crossed connective favors puis but remains uncertain.
+
+145/013: donc, trouve and comme read in three independent cancelled fields.
+
+145/014: dans read; par and comme retain supported uncertainty.
+
+145/015: on a and utiliser read; stable remains favored with explicit upper-edge clipping.
+
+145/016: five cancelled words read; qui retains supported uncertainty. Multiple successive verb drafts remain separate.
+
+145/017: correspondant and Au read.
+
+## Checkpoint 91 transfer correction, 9 December 2026
+
+The immutable checkpoint archives were assembled on schedule. Their outgoing paths became symbolic links to an archive volume. The transfer wrapper measured the links themselves, so it submitted the 643443920-byte Book III ZIP without its required size split. The upload helper ended with “Library write did not complete successfully; do not retry”. An exact-name lookup and a complete listing of files created after08:30 UTC returned no new files. The transfer is continued with the existing archive bytes, a resolved Book I path and the same ordered384MiB transport parts used for earlier Book III checkpoints. The wrapper now follows the link for its size check. No checkpoint ZIP was rebuilt or changed.
+
+145/018: puisque and ou read; the short rel. form is favored but remains uncertain against relations.
+
+145/019: laisser read; il faut donc les is favored but still uncertain.
+
+145/020: four cancelled prose groups read, including a long sentence checked in four native segments. The old between-formulas placeholder is checked indecipherable with placement limits.
+
+145/023: existing literal relati confirmed natively; no duplicate source amendment.
+
+145/024: cancelled marginal NB read.
+
+The continued checkpoint91 transfer succeeded for Book I and both Book III parts, with persistent identifiers returned for each file.
+
+145/026: cancelled marginal and main-text groups checked independently; two remain illegible and two have supported but unresolved leading readings.
+
+145/027: five cancelled readings, including the two distinct plural endings, mapped separately in French and English.
+
+145/028: cancelled conj. read from the native field.
+
+145/030: both élts occurrences read independently; covered marginal and cancelled wording retained with explicit limits.
+
+145/031: the abandoned s is read.
+
+145/034: sauf is the supported leading reading, with the crossed middle unresolved.
+
+145/036: phrase, numeral, and hatched word examined at their separate positions.
+
+145/038: two cancelled drafting clauses narrowed from the native fields without reconstructing obscured strokes.
+
+149/004: cancelled clôture read literally.
+
+149/005: pour remains supported but unresolved.
+
+149/012: the adjective ending and small cancelled par checked separately.
+
+149/016: iso and the following old blank placeholder checked against the overwritten physical span; no additional word inferred.
+
+149/017: cancelled fragments recorded literally; compati is not silently completed.
+
+149/018: Ainsi remains the supported leading reading.
+
+149/021: three cancelled groups mapped separately; the abbreviated noy is not expanded in French.
+
+149/023: cancelled normaux read.
+
+149/024: three main-text articles and four separate marginal groups checked; native context preserves the diagonal placements.
+
+149/027: cancelled drafting paragraph checked in separate word fields, with literal affaibli preserved.
+
+149/028: all eleven nonmathematical places checked independently, including five diagonal boxed-margin targets with complete placement context. Literal dash and singular dominant preserved.
+
+149/029: twelve independent places in the cancelled paragraphs. Repeated fondamentaux occurrences and reversed English noun-adjective order mapped individually; covered interval and unresolvable suffix marked checked indecipherable.
+
+149/042: the overwritten short group does not support either inherited complete word.
+
+149/048: cancelled plural checked separately from its singular replacement; modèle remains open under the dense bar.
+
+149/051: bottom-edge cancelled word checked with a wider native ending field.
+
+149/056: source spelling definie and independently cancelled final e retained literally.
+
+149/057: original placement of inserted classes and cancelled par/des checked independently. The composite mark after the comma has no secure verbal or punctuation reading.
+
+149/058: two early cancelled groups are checked indecipherable with exact placement; de is readable and the abbreviated ns ending remains open.
+
+149/061: cancelled verb and two-letter abbreviation checked in separate native fields.
+
+149/064: both cancelled adjectives checked independently of their inserted replacements.
+
+149/066: cancelled preposition examined in its own layer below the inserted text.
+
+149/067: literal circumflex and ari fragment checked; the inner qu alternative remains checked indecipherable without revising the separate outer-mark ruling.
+
+149/070: short cancelled group checked with full placement after section.
+
+149/071: shortened nor- remains open; the following cancelled group is localized after pour-t. rather than conflated with its t and dot.
+
+149/072: cancelled article checked independently of the following abbreviation.
+
+149/073: a tight ending field establishes the cancelled adjective's final s.
+
+149/074: cancelled numeral, article and noun checked separately; the numeral remains indecipherable beneath hatching.
+
+149/075: enumerative label and two cancelled verbal groups checked. The est patch anchors the exact inherited est-or-brace occurrence, not the later live est.
+
+149/076: six separate cancellation fields, with overlapping text layers checked independently. The readable point is retained while its following overwritten word remains undeciphered.
+
+149/077: bracket, short connective and cancelled single letter checked in separate native fields.
+
+149/078: the two former one-word placeholders are mapped to separate source locations. Le independently confirms III-003941 without a duplicate delta; the overlap in fait and blackened upper marginal punctuation remain checked indecipherable.
+
+149/079: the vertical margin and separate main-line cancellation checked in native fields.
+
+149/080: two short cancelled groups checked independently, including the bottom-edge abbreviation.
+
+149/081: all six cancelled words checked separately, with repeated short-word placement preserved.
+
+149/083: two cancelled words checked with whole-phrase placement; native evidence favours et and leur, still open under the strike.
+
+149/085: small cancelled word-ending field checked without restoring a grammatical plural from context.
+
+149/086: cancelled abbreviated word checked with its detached terminal point.
+
+149/087: six separate fields, including diagonal marginal text. Two covered endings remain checked indecipherable rather than being completed from grammar.
+
+149/090: inserted and cancelled layers separated, with a shared native field for the adjacent désigne and aussi targets.
+
+149/091: cancelled leur read literally; letter f remains open and the heavily covered verb has no preferred complete alternative.
+
+149/092: two cancelled terms checked independently from their inserted replacements.
+
+149/093: six independent cancelled fields, with correct word boundaries for du corps de and separate higher/lower hatching targets.
+
+149/094: independent cancelled openings and the unresolved number ending, with paired placement notice.
+
+149/095: abbreviated parenthesis remains open; lower cancelled word checked without syntax-driven completion.
+
+149/097: cancelled finie recovered from the native field.
+
+149/099: four individual cancelled prose fields, preserving their distinct insertions and mathematical neighbours.
+
+149/104: native qui remains open and deux is read, with separate proof fields.
+
+149/106: literal cancelled une recovered from its own native field.
+
+149/107: prose target distinguished from the adjoining cancelled mathematical expression.
+
+149/111: two separate cancelled function words checked at their native positions.
+
+149/113: definition remains open, and the independently cancelled opening favours les.
+
+149/114: separate cancelled adverb fields, with native f opening distinguishing the second reading.
+
+149/115: literal tel and isolated p, without expansion of the cancelled fragment.
+
+149/116: five prose cancellations independently checked; hom remains an unexpanded source form.
+
+149/117: diagonal marginal cancellation checked with three separate native subfields and unrotated context.
+
+149/118: four cancelled prose fields, with independent treatment of the covered on a location.
+
+149/119: prose abbreviations and cancelled reference label checked independently without completing their endings.
+
+149/120: literal si and c’ recovered; the cancelled can remains open.
+
+149/123: independently placed se and corresponding cancelled words, without merging them with insertions.
+
+149/126: two small native fields, keeping unreadable punctuation separate from the open ce.
+
+Checkpoint92 transfer correction. The initial Book I upload returned transfer_failed from the deliverables symlink. The same immutable ZIP was saved successfully from its resolved physical path. The checkpoint timer now resolves paths before transfer. Both numbered Book III parts were saved successfully on the first attempt.
+
+149/127: diagonal cancelled prose abbreviation checked against unmodified native pixels.
+
+149/130: seven individually mapped revision layers; the inherited three-word count is replaced by a checked location notice.
+
+149/131: literal co fragment and independently checked cancelled adjective and verb.
+
+149/132: associés recovered and tout favoured through its paired uprights.
+
+149/134: final e of the cancelled article checked independently.
+
+149/135: three separately mapped cancelled groups surrounding the inserted word and mathematical expression.
+
+149/136: five independent fields, including the diagonal margin and the unreadable on a position inside a large cross.
+
+146/003: two separately inspected cancelled prose fields.
+
+146/004: three native fields, including the mathematical capital and two cancelled prose positions.
+
+146/005: three independently enlarged cancellations; two covered words receive paired placement notices.
+
+146/006: the proposed hom cannot be recovered from the covering band.
+
+146/007: cancelled wording beneath factorisant inspected at native scale.
+
+146/008: the cancelled preposition has its own native field.
+
+146/009: restore the uncancelled on a and flag its unfinished syntax; separately read the cancelled que under que dans.
+
+146/011: the cancelled capital beside MD inspected independently.
+
+146/012: cancelled opening retained as an ink-supported leading reading.
+
+146/014: two distinct cancellations, with the covered second word recorded by position.
+
+146/015: crossed margin words inspected separately from the adjacent notation.
+
+146/017: inserted de and the longer cancelled phrase each have a separate native field.
+
+146/027: five separately located cancellations, including the initial superscript and three target or margin positions. All old counts are replaced by checked location notices.
+
+146/029: diagonal margin que retained as a supported leading reading.
+
+146/031: all four old marginal placements checked separately against the crossed frame; no presumed word is retained without independent ink support. The lower la has its own field.
+
+146/033: cancelled connective inspected in its own native enlargement.
+
+146/036: ten separate revision fields; covered line endings and replacement overlaps are identified by position in both languages.
+
+146/038: repeated corollary start and the lower vector abbreviation have separate native fields.
+
+146/044: two adjacent cancelled fragments checked independently and preserved literally.
+
+146/045: six independently located cancellations, including four small marginal fields with a separate full placement context.
+
+146/047: the literal unfinished index and the clear cancelled définit are distinguished.
+
+146/049: the main-line commutant and diagonal marginal comme have distinct native proof fields.
+
+146/050: two covered cancellations are recorded by their actual positions rather than inherited presumed identities or counts.
+
+146/051: four independent cancellations, including the likely capital F restored as an explicitly delimited mathematical fragment.
+
+146/052: eight native checks, with two separate fields supporting the already recorded pair of covered marginal groups. The isolated marginal capital favours E rather than F.
+
+146/053: marginal cancellation and separate repeated order numeral inspected independently.
+
+146/054: two cancelled prose starts checked beside the formulas.
+
+146/058: three independent diagram-label corrections, with the unreadable lower mark located explicitly.
+
+Nine separate diagram and prose deletions on 146/060; stacked face/arête fields and repeated qui en groups mapped independently.
+
+Four independent native fields on 146/062, including two positional indecipherability notices.
+
+Independent checks of the two deleted groups on 146/063; the earlier first-group notice remains unchanged.
+
+Two distinct rotated diagram annotations on 146/064, retained as location-specific indecipherable deletions.
+
+Five independently located deletions on 146/065, with the existing covered-onset notice rechecked without duplicate edits.
+
+The isolated cancelled article on 146/068 was checked at native scale.
+
+The two separate cancelled prose labels on 146/071 retain qualified literal readings.
+
+One cancelled phrase on 146/081 checked independently of its insertion.
+
+Three fields on 146/082, including a live word and an unresolved overtraced mark.
+
+The cancelled layer on 146/083 remains indecipherable independently of the clear insertion.
+
+One separate cancelled phrase on 146/084 retains a qualified literal reading.
+
+Seven separate native fields on 146/085; two vertically adjacent groups after suite were distinguished.
+
+Six individually located deletions on 146/086; the repeated prose and inserted phrases retain distinct layers.
+
+Three individually mapped deletions on 146/089; the later live fibration does not determine the covered earlier word.
+
+Three separate fields on 146/090, preserving the incomplete équi form without expansion.
+
+The separate cancelled connective on 146/091 retains a qualified reading.
+
+Three independent small deletions on 146/092, including two on the same source line.
+
+Three prose fragments on 146/094 checked without expanding the unfinished caté.
+
+The cancelled phrase on 146/095 preserves the visible tt abbreviation.
+
+Four deletions on 146/096, including independently located words in the oblique margin.
+
+Five separately placed deletions on 146/097; literal fragments and the Ob prefix remain distinct.
+
+The cancelled hom fragment on 146/099 retains a qualified literal reading.
+
+Three locations on 146/100; the covered adjective remains undecided between the inherited alternatives.
+
+Three original draft readings on 146/103, including literal prennent instead of the grammatically smoother alternative.
+
+Two separately located places on 146/106; the C and the prose connective were checked independently.
+
+The cancelled noun on 146/107 was checked independently of the replacement above it.
+
+Three locations on 146/108; the two marginal sur occurrences were separated explicitly.
+
+Two independent deletions on 146/109; the longer phrase has two native proof fields.
+
+The literal cancelled fragment on 146/110 is preserved without expansion.
+
+The two cancelled bon occurrences on 146/111 were checked separately.
+
+Two adjacent fragments on 146/112 retain qualified literal readings.
+
+Six separately located places on 146/113, retaining the visible marq abbreviation and the independent covered group.
+
+Two literal cancelled draft readings on 146/115.
+
+Six separately located deletions on 146/116, including distinct layers in the right-hand definition.
+
+Five cancelled fragments on 146/117; two covered groups remain independent of their clear replacements.
+
+Three places on 146/118, with the two unresolved notational deletions individually located.
+
+Four separate deletions or cancelled insertions on 146/119; the two bottom layers were distinguished.
+
+Four independent fields on 146/120, preserving the literal marginal fbts abbreviation.
+
+Five separately mapped places on 146/122; corr. and can. retain their abbreviations and correct bilingual correspondence.
+
+Three independent cancelled places on 146/125; the first inherited alternatives remain unresolved.
+
+Four source fragments on 146/128, with the two cancelled edge names and the two marginal targets independently mapped.
+
+Five separately located fragments on 146/129; four cancelled marks receive checked placement notices and MD remains qualified.
+
+The cancelled preposition on 146/130 is independently located and remains qualified.
+
+Both cancelled textual fragments on 146/131 have separate native fields.
+
+Two cancelled draft fragments on 146/133, with the longer phrase covered by separate overlapping native fields.
+
+The overwritten prefix on 141/008 receives a bilingual checked placement notice.
+
+The heading and the covered word on 141/014 are separately checked.
+
+The cancelled abbreviation on 141/016 is narrowed to Cl is. on its dotted i.
+
+
+## Checkpoint93 packaging recovery
+
+The first packaging command ended after reporting the valid Book I archive. Its Book III output was incomplete and failed the ZIP directory check. That incomplete output was discarded and Book III was packaged again on its own. To release temporary capacity, local transport chunks for Book III checkpoints88–91 were removed after their successful durable save and byte-for-byte reconstruction checks against the complete checkpoint ZIPs. Every complete earlier checkpoint ZIP remains at its original path, and all saved transport parts retain their persistent file identities.

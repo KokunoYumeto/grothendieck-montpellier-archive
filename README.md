@@ -28,7 +28,7 @@ One run per book checks every listed doubtful place against the scan, reads agai
 | The front door | **Finished.** Every listed doubtful place decided on the scan, every page read again beside its scan. |
 | Book I | In progress: 20,744 of 20,800 listed places decided on the scans (99%), 5,362 of them kept open, where the ink does not settle the reading. |
 | Book II | **Finished** (7 December). All 21,177 listed places decided on the scans, 9,967 of them kept open, visibly uncertain with the readings the ink allows; every page read only once was read again in full. |
-| Book III | In progress: 8,807 of 11,440 listed places decided on the scans (76%), 2,884 of them kept open, where the ink does not settle the reading. |
+| Book III | In progress: 11,440 of 11,440 listed places decided on the scans (100%), 3,995 of them kept open, where the ink does not settle the reading. |
 | Book IV | In progress: 2,500 of 14,309 listed places decided on the scans (17%), 290 of them kept open, where the ink does not settle the reading. |
 | Book V | In progress: 5,153 of 14,451 listed places decided on the scans (35%), 2,411 of them kept open, where the ink does not settle the reading. |
 | Book VI | In progress: 922 of 27,365 listed places decided on the scans (3%), 76 of them kept open, where the ink does not settle the reading. |

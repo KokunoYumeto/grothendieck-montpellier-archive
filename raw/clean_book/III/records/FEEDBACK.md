@@ -2586,3 +2586,416 @@ The former object name N has all three defining strokes above the cancellation.
 64/023. The local P font remains ambiguous, and the deleted verbal prefix de is recovered beside the uncertain looped sign.
 
 64/024. The three local erased descriptions were each inspected with distinct native fields.
+
+The canceled lattice expression is readable. The separate quotient claim is staged under EXTRA-III-000100. The canceled group name remains open.
+
+Five separate canceled positions on 103 were examined against the determinant and nearby trial matrices.
+
+The operator between conjugate roots remains open because both proposed operations give one. The asterisk is transcribed literally in the canceled calculation.
+
+The superscript star was relocated to its own factor before review. The adjacent inverse belongs to the next factor and is outside this candidate.
+
+Both canceled operator components on 109 retain individually distinguishable contours.
+
+The canceled generator and abelianization subscript on 111 are read separately from the retained quotient presentation.
+
+## EXTRA-III-000100 · quotient check
+
+The small-mark comparison helped distinguish the live m-dot-Z from its crossed predecessor. The full sentence and separate enlarged formula fields confirm that the quotient problem belongs to the authorial statement. No letter or formula is emended.
+
+64/025. The final marginal2 is read. The canceled page-foot5 is inferred from its shape and the next numbered heading.
+
+64/026. Both erased expressions are localized independently within the torsor display.
+
+64/028. The lower0 of the erased opening is recovered. Four other canceled items retain separately recorded source uncertainties.
+
+64/030. The canceled character label is compared with chi_C in the same diagram.
+
+64/031. The canceled arrow label q is legible beside its heavier arrow.
+
+64/032. The canceled field’s lower2 is separated from its obscured capital.
+
+64/033. The lower mark and quotient fragment remain uncertain. The old face variable g is recovered beneath the inserted f.
+
+64/036. The old Or subscript Delta and final underlined omega are recovered. Three earlier cancellations retain their individually observed limits.
+
+64/037. The canceled contraction index is inferred from its surviving components and the immediately rewritten identical two-element group.
+
+Each component of the canceled residue table was checked modulo three. The final word is independently inclus; its English replacement is included.
+
+The canceled L on 118 is read on its own field, separately from the retained element u.
+
+The former abbreviation before classes is legible as gr and remains canceled.
+
+The group letter and order are resolved independently. The product bar and dense canceled upper decoration remain open.
+
+Three canceled labels in the path diagram were localized separately. Their endpoint tests distinguish the three placements, even where the old ink remains unresolved.
+
+The conjugation actions were recomputed from the three reflection actions. All earlier authorial sign flags remain applicable; the canceled exponent and overwritten long relations are individually distinguished.
+
+64/038. Both canceled group and field symbols are legible beneath their oblique cancellation.
+
+64/039. The annotation under the diagonal-order torsor remains open after a two-field native inspection.
+
+64/040. Seven canceled items inspected separately. The covering abbreviation, xi coordinate triple and former map index are recovered. Four crossed components retain localized uncertainties.
+
+The three abandoned labels in the extension and reflection formulas have separate native fields and type checks.
+
+The two black arrow marks are separately checked and described in both languages. The numeral before the live minus remains legible.
+
+The old normalizer name retains its literal question mark, established by its hooked head and separate point.
+
+The former S is legible and its deletion agrees with the reflection component of the dihedral group.
+
+The crossed D precedes the target circle, and its role is distinguished from the acting dihedral group.
+
+The unfinished arithmetic expansion is preserved literally. Its following discarded function initial remains open.
+
+The canceled exponent was checked against the lifted affine action, which explains its deletion without recovering the nu.
+
+The duplicate infinity and the second former G are readable. The first former group name and product sign retain distinct open fields.
+
+The old group name and marginal sign pair are separately unresolved, with their respective action and sign-decomposition checks.
+
+The old verb remains open even though its clean repetition immediately supplies the sentence function.
+
+64/042. The abbreviation after the endomorphism algebra remains open.
+
+64/045. The canceled second-divisor index2 is recovered independently of its capital.
+
+64/046. X is separated from the erased wording, and the discarded G is recovered against the same-line group symbol.
+
+64/047. The small crossed arrow before X points left.
+
+64/048. The canceled inline divisor symbol Delta is legible.
+
+64/049. The first of the two isomorphism signs can be read beneath its cancellation.
+
+64/050. The last canceled signed value remains open. Both older fraction forms are inferred from their exposed components and the displayed equations and simplifications.
+
+64/051. The extra canceled operator letters remain open.
+
+64/052. The old subgroup name G is legible before its replacement Gamma.
+
+64/053. The canceled degree4-cover name Delta is recovered. The sign-group capital and the projective-line field subscript remain separately uncertain.
+
+64/055. The old I is inferred from its serif skeleton and the adjacent naming correction. J is read from its exposed lower hook. Three crossed formula components remain open.
+
+64/056. Sigma is recovered, the extra u remains open, and the erased fragment before X is checked illegible.
+
+64/057. The contraction-group index and optional cover tilde remain distinct source uncertainties, with the rewritten formula viewed beside each.
+
+Prime counts are checked individually. The long canceled relation remains literal, with its failure distinguished from the retained involution relations.
+
+The lifted-generator formulas were checked using the braid identity. Two small internal signs retain their individual unresolved fields.
+
+The top trial names are narrowed to uncertainty in the middle index. Matrix actions and braid-word reductions were checked separately for the canceled algebra.
+
+The square-side and vertex descriptions were checked geometrically. The last discarded index reaches the original scan boundary and stays unresolved.
+
+The canceled cyclic-group notation remains open between the indexed and quotient forms.
+
+The two canceled vector starts were distinguished individually from the following shear formula. The isolated matrix-side mark is checked indecipherable.
+
+64/058. The abandoned opening symbol retains both supplied alternatives.
+
+64/060. The old membership opening remains open after native comparison with the nearby x.
+
+64/062. The canceled first letter of the simplified identification remains uncertain.
+
+64/063. The old curve name remains uncertain. The canceled conditional fixed-locus formula is recovered in two contiguous native fields.
+
+64/066. The crossed word in the local-system definition remains open.
+
+64/069. The deeply hatched capital remains unresolved.
+
+64/073. The two old tuple labels remain independently uncertain against the explicit letters elsewhere in that tuple.
+
+64/075. The old capital and geometric noun retain localized source uncertainty.
+
+64/076. The old7,t andO are recovered, and Q_0 is separated from the canceled operator name.
+
+64/077. The canceled tangent-line name T_0 is read against its same-leaf occurrence.
+
+The former map name is distinguished by its two loop levels. The blackened coordinate sign remains checked indecipherable.
+
+The two old punctuation marks and the two old path labels have separate enlarged fields. The path orientations check the retained multiplication convention.
+
+The manuscript writing is upside down on this archival scan. Both enlarged source fields are rotated 180 degrees for reading, with original source coordinates retained in the crop register. The adjacent clean zeta supplies the local comparison.
+
+The lift-independence and centralizer calculations were checked. The overwritten final commutator factor is beta beneath the authorial sigma replacement. The two old group-name details remain locally unresolved.
+
+The central-power exponent and final inverse-product rearrangement were checked explicitly. Three dense cancellations remain checked indecipherable, and the old abbreviation and raised tilde remain open.
+
+The two canceled integer-group symbols were checked separately against the displayed variable ranks. The sum comparison is read as less than or equal from its angular upper stroke, despite equality also holding arithmetically.
+
+64/078. The canceled Q_0 and basis relation are recovered. The former star and preliminary subscript retain localized uncertainty.
+
+64/079. The canceled field letter is read from its branches and the immediate parenthesized repeat.
+
+64/080. The tensor sign inside formula22 and equality in the final canceled line are read. Other covered operation, base and mu forms remain individually unresolved.
+
+64/082. Both canceled T letters are recovered independently. The old map label and curve index remain uncertain, and the covered superscript receives a checked-illegible description.
+
+64/084. The old id label is read against the following explicit identity reference.
+
+64/085. The covered arrow endpoint retains its existing localized uncertainty.
+
+64/086. The erased T is single-stemmed. The earlier O superscript retains its unresolved two-level sign.
+
+64/087. The J,t index is recovered, and the preceding kappa name supports the tensor-square label. The later canceled J, primitive-root factor and delimiter retain separate uncertainties.
+
+64/089. The canceled index retains a localized J hypothesis.
+
+64/090. The canceled isomorphism sign is recovered. The two proposed quotient spellings remain unresolved.
+
+64/092. Three superseded tangent-action expressions retain independent source uncertainty after inspection of their native details.
+
+64/093. The canceled subscript is read as8 and a separate reading flag records the likely contextual3.
+
+64/096. The ambient-space draft and isolated initial retain their separately localized uncertainties.
+
+64/097. The old opening parenthesis is distinguished from the superimposed square bracket. The later closer and t remain uncertain.
+
+64/098. The old indexed kappa is recovered with its final relation still uncertain. The isolated alpha remains covered.
+
+64/100. The initial Sigma in the F_t definition is recovered. The unfinished relation, erased vector factor and later provisional capital retain distinct source uncertainty.
+
+The Euler-characteristic equality was checked by normalization. The old genus symbol is read from its looped descender, while the crossed article remains unresolved.
+
+The node-versus-branch count, rational-component stability condition and sum of local dimensions were checked. The genus letter is resolved within one canceled indexed term, while its index remains marked. Comparison directions in the obsolete lower case remain open after inspecting the upper case separately.
+
+The dual-Hom identification checks the retained tensor type. The old accent remains unresolved in its separate native field.
+
+The inverse trial is kept uncertain. Equality of the spanning line alone does not determine the deleted scalar or its exponent.
+
+The first homogeneous-coordinate restart and later discarded vector label were inspected separately. The cyclic difference equations sum to zero as required.
+
+The deleted rank is read as n from its arch. The parity requirement for a complex structure is kept separate from the handwriting choice.
+
+The two kernel parametrizations and real-part projection were checked directly from u squared=-1. The crossed conjugate-line convention and incomplete group-name punctuation remain open in distinct fields.
+
+The corrected eigenspace domain was checked against the action equation. The former scalar-domain clause retains its localized uncertainty.
+
+The dimension and codimension statements agree with the two-dimensional complexification. The crossed abbreviation remains unresolved.
+
+The former line label is read R-z. The nonreal parameter condition checks the real-part projection independently of the discarded name.
+
+The projection formula and its invertibility were checked directly. The crossed initial factor remains unresolved.
+
+The two coordinate restatements and tangent-line notation were checked separately. The final canceled lambda is resolved, while obscured decorations remain open.
+
+The crossed equation-reference suffix remains open after comparison with the nearby numbering.
+
+The old mapping-class-group notation remains open only between its two subscript spellings. The retained quotient pair is checked independently.
+
+The canceled marginal bundle label is read from its two separate contours. Its principal-bundle role agrees with the punctured-plane fibre described in the text.
+
+The lattice symbols, repeated vector-space identification and section-name start were reviewed separately. The impossible old H-equals-one phrase remains explicitly deleted.
+
+The discarded t-prime phrase is synchronized in French and English. The translation law and exponential modulus were verified for the two old action and parameter names.
+
+The discarded partial group name retains its comma uncertainty. The determinant-one condition checks the retained oriented-lattice action.
+
+64/104. The canceled grouping delimiter remains uncertain after separate upper and lower native inspection.
+
+64/105. The discarded initial before n remains covered.
+
+64/106. The old basis description is narrowed to its supported direct-sum wording while retaining uncertainty over covered joins.
+
+64/107. The duplicated Weierstrass-function symbol is read in the cubic factorization.
+
+64/109. The old initial map letter is recovered. The separate target-side mark admits an alpha-shaped alternative and remains uncertain.
+
+64/111. The old wp subscript is read against the explicit same-line function.
+
+64/112. The canceled transition after the root inequalities retains localized uncertainty.
+
+64/113. The erased right-hand coordinate is recovered as x_0. The later discarded phrase remains partially covered.
+
+64/114. The positive-product draft is retained with its nested Greek-letter uncertainty. Its corrected negative sign is checked against the cubic coefficient identity.
+
+64/115. The old pair of factors, its two nested letters and the canceled denominator coefficient retain individual uncertainties after enlarged native comparison.
+
+64/116. The canceled radicand annotation remains localized and unresolved.
+
+The initial subscript remnant is checked indecipherable. The old integer symbol and transformation-call beginning are resolved, with the left-action fibre multiplier verified directly.
+
+The discarded period-name start remains open at its subscript after checking the positive-orientation condition.
+
+The two crossed family symbols are independently read as Fraktur X after comparison with the supplied script-capital examples. Their changes are sequential full-line replacements in both languages. The author’s deleted freeness assertion is checked against the two-torsion fixed points already noted in the margin.
+
+
+Root continuation90 compared CHEATSHEET05 example1,07 example1 and15 example1 with individual native crops on147/004–030. The two purported MD hyphens on017 merge with the cancellations. The D-only cancellation on026 is confirmed. Surviving b, t and descender strokes resolved the other abbreviated or canceled words as recorded in their rows. The diagrams in05 and15 helped separate the insertion paths and overwriting from letter bodies.
+
+Root continuation 91 examined III-010343–010378 on cote 147 scans 031–052. Cheat sheet 05 example 1 distinguished independent cancellation from surviving letters, and 15 example 1 guided the overwritten generisation labels and rigidity clause. The native marginal notes on scan 040 required corrected positions and a clockwise rotation of the diagonal pour chaque fragment. Distinct enlarged fields support each decision. The opaque short ce, the crossed qualifier after MD-graphe and the oval connector on scan 046 have explicit checked-illegible descriptions in both languages. The clearer skeletons resolve quelconques against ordinaires and satisfait against a priori.
+
+Root continuation 92 examined III-010379–010418 on cote 147 scans 052–074. Cheat sheet 05 example 1 guided canceled word boundaries and 15 example 1 the overwritten nouns. A direct comparison with the clear equation number lower on 058 resolved the earlier crossed 72. The two diagonal margin occurrences of deux on 067 have distinct rotated native fields. The visible canceled tot on 059 is kept as an abbreviation, with total in English. Dense independent remnants on 052, 057 and 060 have localized checked-illegible descriptions.
+
+Root continuation 93 examined III-010419–010458 on cote 147 scans 074–088. Cheat sheet 05 example 1 helped separate horizontal erasures from surviving word bodies, and 15 example 1 guided successive overwritten predicates and direction labels. Native rotated fields locate the marginal prenant les traces de and non seuls on 079 and topologiques ordinaires on 088. The quoted l âme on 079 has a clear circumflex. The old terminal noun on 088 is the visible abbreviation simp. Dense word remnants on 074, 075, 080 and 083 receive paired localized checked-illegible descriptions.
+
+Root continuation 94 examined III-010459–010498 on cote 147 scans 090–105. Cheat sheet 05 example 1 helped distinguish separate cancellation lines from dots and letter stems. Entry 15 example 1 guided overlapping revisions such as composantes connexes under m.graphes stables and the two isomorphismes labels under equivalences. The literal lin on 091 and Supp. on 100 are retained. The marginally cramped adjective on 092 stays open with quadratiques favored by its late dotted stem. Calculatoire on 105 is read from two native fields across the manuscript line break.
+
+Root continuation 95 examined III-010499–010538 on cote 147 scans 105–121. Cheat sheet 05 example 1 guided crossed word and abbreviation boundaries, 15 example 1 the superposed directional and predicate revisions, and 06 example 3 the old quotation pair. The marginal element on 109 has an individually rotated native field. The later tall loop in the canceled adverb on 109 favors d ailleurs. On 119 the first letter and two dots distinguish lissite from finite. The canceled equation label on 120 was compared with the clear 181 on the same leaf. III-010537 independently confirms the phrase already set by III-008226.
+
+# Native review of 147/122–144
+
+Every target received an individual native-resolution field, including rotated fields for the marginal continuation on 144. The cancellation example supported separating old letter skeletons from long crossing bars. The closing parenthesis, abbreviated hyp, and several low obliterated words retain explicit uncertainty. The already checked remnant on 123 was independently confirmed without another source change.
+
+Individually enlarged native fields cover 147/145–168. The cancelled plus replaces dont on146, exige replaces précise on153, and the marginal phrase on163 favours éviter un peu while keeping its low joins open. Literal tt and im. are retained. Superimposed remnants without a favoured candidate are described as checked indecipherable in both languages.
+
+The final tier-5 nonmathematical entries of cote147 were checked on their own enlarged native fields. The short fragments reg, homot and loc are retained literally. The upper-margin loc has no terminal point. On189 the separated d-apostrophe group favors celle d’une over une, with uncertainty retained. Dense crosshatching on183 and the overwritten word under structure on184 are recorded as checked indecipherable.
+
+Cote144/003–028 was checked with individual enlarged native fields and adjacent fields for long or superimposed cancellations. The letter signed Barry on010 has no deletion stroke, so the signature now stands in both forms. The handwritten word after True on011 is checked undecipherable. The trace above the N definition on013 has a sawtooth outline without a recoverable word. The secure On a des iso prefix on015 is retained, with uncertainty localized to extérieurs.
+
+Cote144/028–062 was read with separate enlarged native fields. Additional neighboring fields locate donc on028 and distinguish the ampersand on030 from both underlines. The rotated marginal fields on052 retain their native scale. The two occurrences of muni on054 have separate observations, and the uncertainty on057 is narrowed to pour. Opaque cancellations receive checked descriptions in both languages. Cheat-sheet05 example1 and15 example1 guided separation of underlying letter strokes from cancellation.
+
+Cote144/063–085 was checked in separate native fields. On063 the readable donc cette ending is kept outside the uncertainty. The crossed header on068 favors B64 for its first group, with B4 retained as an alternative, and the second B64 is read. The top-edge deletion on071 contains a numeral2 followed by unread writing. The margins on072 were rotated at native scale. The formula-adjacent losses on077 are distinguished from the live de X. Individual cancellation comparisons use cheat-sheet05 example1 and15 example1.
+
+64/003 examiné aux cinq suppressions actives. Les anciens mots sont distingués des insertions voisines. La comparaison avec 05_7 conduit à séparer les traits de reprise et les corps plus fins conservés dessous.
+
+64/004 examiné aux six positions actives. Le petit blanc de l’insertion est décrit par ses traverses noires. La fin st de la correction a est conservée comme fragment.
+
+64/006 examiné aux six suppressions actives. Le champ de la note marginale III-011225 est tourné de 34 degrés dans le sens horaire, après agrandissement direct, afin de lire sa ligne. Le six ajouté demeure distinct du chiffre huit ancien couvert.
+
+On144/085 the French source line spans two physical lines. The initial locator for III-010765 had selected the following-line leur. The corrected native field shows bon before d où and confirms the existing bon reading. III-010766 is now localized independently to leur. The decision, recipe and canonical closeups were corrected before the next checkpoint.
+
+64/007 examiné aux deux suppressions actives. Le petit mot marginal III-011227 est tourné de 31 degrés dans le sens horaire après son agrandissement direct. Les reprises demeurent trop serrées pour le confirmer.
+
+64/009 examiné aux six positions actives. Les trois blancs du début du paragraphe supprimé ont des champs individuels. Le segment avant deux est revu dans un second champ plus serré et reste ouvert.
+
+64/010 examiné aux deux segments supprimés de l’action du quotient. Le champ de de ce groupe contient sa dernière descente avant la formule suivante.
+
+64/011–013 examinés dans cet ordre aux sept suppressions actives. Les trois petits mots des notes du 012 ont chacun leur propre champ. La comparaison avec 05_7 sépare les traits de reprise des boucles plus basses.
+
+64/014–016 examinés dans cet ordre aux huit suppressions actives. La notation de distinguer est conservée sous sa forme abrégée. Le petit blanc avant groupe a été examiné directement et reçoit une description des traits.
+
+64/017 vérifié aux dix suppressions actives. Trois champs distincts couvrent la longue rédaction supprimée. Les deux champs marginaux ont été tournés de 44 degrés dans le sens horaire après agrandissement natif. Les terminaisons et les reprises voisines ont été comparées.
+
+64/018 vérifié aux trois suppressions actives. Les champs marginaux ont été tournés de 36 degrés dans le sens horaire après agrandissement natif. Les mots adjacents et les insertions ont été comparés à chaque champ.
+
+Cote144/085–144 was read in separate native fields. The 085 physical lines distinguish bon from the following leur. On092 and094 the uncertainty was narrowed around readable articles and qui. The abandoned phrase on093 was followed through both N occurrences, with an unresolved short group after the first N recorded as checked. On111 the signature was rotated at native size, and its point and diagonal hatching were inspected in a separate context field. The isolated ordre on114 has no independent cancelling stroke and was restored in both languages. The factorise comparison uses the repeated live word on096. Cancellation comparisons use cheat-sheet05 example1 and15 example1.
+
+64/021–022 vérifiés dans cet ordre aux cinq suppressions actives. Deux champs couvrent le complément repris à la ligne des trois sous-groupes cycliques. Le mot bien conserve sa position dans la rédaction supprimée.
+
+64/023–024 vérifiés dans cet ordre aux six suppressions actives. La suppression sommets a été contrôlée avec arêtes ajouté en dessous. La forme courte réfl est conservée sans développer la rédaction manuscrite.
+
+64/025 vérifié aux six suppressions actives. Deux champs couvrent le complément avant l’insertion correspondent. Le signe (= est conservé comme fragment. Le blanc suivant a été examiné et décrit après comparaison de la ligne voisine.
+
+64/026–030 vérifiés dans cet ordre aux six positions actives. Le complément Pour un est conservé littéralement dans la suppression. Deux champs séparés couvrent le blanc suivant avant la donnée d’un. Les lectures mathématiques déjà intégrées restent hors de ce paquet.
+
+64/032–038 vérifiés dans l’ordre des fichiers aux sept positions actives. Le chiffre supprimé du numéro de formule sur /036 a reçu son propre champ. Les lectures des annotations mathématiques voisines restent hors de ce paquet.
+
+64/042–046 vérifiés dans cet ordre aux cinq positions actives. La lettre résiduelle après un sur /045 a été contrôlée séparément de droite pro. Le blanc ajouté entre i.e. et la section sur /046 reçoit une description des traits.
+
+64/047–051 vérifiés dans cet ordre aux sept suppressions actives. Les champs de /051 ont été comparés avec les reprises de degré et régulière. La forme se donne une reste attachée au niveau supprimé sous la reprise note qu’une.
+
+64/052–053 vérifiés dans cet ordre aux neuf suppressions actives. Les reprises octaédrale et sur ont été distinguées des rédactions supprimées. Le fragment u choix de reste joint au à précédent dans le texte français. La courte finale on est conservée ouverte dans le mot réunion.
+
+64/055–057 vérifiés dans cet ordre aux six suppressions actives. Le blanc de la note marginale sur /055 a été agrandi puis tourné de 24 degrés dans le sens horaire. Les fragments def et f sont conservés sous leur forme manuscrite.
+
+64/059–060 vérifiés dans cet ordre aux six suppressions actives. Le renvoi numérique supprimé sur /059 conserve son incertitude après comparaison avec le numéro de formule en dessous. Les mots droites et action ont été contrôlés avec leurs traits voisins.
+
+The remaining cote144 nonmath entries were inspected individually. The two par les occurrences on148 have separate fields and separate reasons. The typed correction on161 was rotated 180 degrees at native size and reads le. The three nilpotents deletions on180 were each inspected and compared through their l-p-t sequence. The lower fini fragment on182 retains its own two dots. The preferred order of qui and pri on144 now follows the left-hand counter at the descending stem. Individual cancellation comparisons use cheat-sheet05 example1 and15 example1.
+
+64/065, 066 et 071 vérifiés dans cet ordre aux trois suppressions actives. Les débuts et fins des mots ont été comparés avec les insertions et les mots suivants. Les trois lectures conservent leur incertitude après ce contrôle.
+
+64/072–074 vérifiés dans cet ordre aux neuf suppressions actives. Les deux occurrences de rev. sur /074 ont reçu des champs indépendants. Le fragment (ce dernier est conservé avec sa parenthèse initiale et sans fermeture ajoutée.
+
+64/076–078 vérifiés dans cet ordre aux sept suppressions actives. Quatre champs chevauchants couvrent la longue phrase de /077 avec son début car. Le blanc de /076 a été décrit sous paire ajouté. Les deux courtes lectures est et par ont été contrôlées à leur emplacement propre.
+
+64/079–080 vérifiés dans cet ordre aux sept suppressions actives. Les trois mots supprimés sur la longue ligne d’épinglage de /079 ont reçu des champs distincts. Le fragment sur est conservé dans la rédaction abandonnée avant pour sur /080.
+
+64/083–085 vérifiés dans cet ordre aux sept suppressions actives. Deux champs couvrent le blanc de trois mots en bas de /084. Les traits au bord inférieur de la feuille ont été comparés au contexte de section du sous-schéma. Le fragment caté est conservé abrégé.
+
+64/086, 088 et 089 vérifiés dans cet ordre aux quatre suppressions actives. Les deux longues formes la situation et absolu ont été distinguées de leurs alternatives par les montantes et la longueur de la suite. La lettre isolée sur /089 conserve ses alternatives en mode mathématique complet.
+
+64/090–091 vérifiés dans cet ordre aux quatre suppressions actives. Chaque lecture a été contrôlée séparément dans la rédaction supprimée. Les reprises au-dessus de Voyons et entre Les et Le ont été distinguées du texte abandonné.
+
+Cote138/005–066 was read in individual native fields. The cropped relation on007 was checked with its preceding la. The unfinished se dé on008 was narrowed and retained as a literal fragment in the English. The rotated marginal group on030 preserves the abbreviated désig. On038 the written abbreviation is def. The upside-down signature on045 was checked beside the typed REGNIER and in a separate first-name field. The three old groups on047 were distinguished beneath the later ramification wording, with the readable p preserved in the unresolved third group. The nested deleted group on062 retains its outer alternative structure. Cancellation and overwriting comparisons use cheat-sheet05 example1 and15 example1.
+
+64/093 et 096 vérifiés dans cet ordre aux trois suppressions actives. Les deux occurrences de sur sur /093 disposent de champs individuels. Les trois lectures demeurent ouvertes après comparaison de leurs traits avec le contexte immédiat.
+
+64/098–099 vérifiés dans cet ordre aux cinq suppressions actives. Le mot élément a été comparé à deux éléments écrit ensuite. Deux champs de la marge sur /099 distinguent la position du pour supprimé sous sa. Les raccords inconnus de à deux élé sont conservés ouverts.
+
+64/100, 102 et 105 vérifiés dans cet ordre aux cinq suppressions actives. Deux champs couvrent le début repris sous Si on définit sur /100. La lettre initiale de les a été comparée à la forme c locale. Le fragment de sur /105 demeure dans la rédaction supprimée.
+
+64/106–109 vérifiés dans cet ordre aux huit suppressions actives. Deux champs couvrent la longue phrase de /106. Les formes l’élément et la section sur /109 ont été distinguées à partir de l’apostrophe et des corps internes, en conservant les reprises voisines.
+
+64/110–111 vérifiés dans cet ordre aux six suppressions actives. Les deux champs marginaux sur /110 ont été tournés de 34 degrés dans le sens horaire après agrandissement natif. Les mots supprimés sous l’ajout parenthétique de /111 ont été contrôlés au niveau d’écriture correspondant.
+
+64/115–116 vérifiés dans cet ordre aux quatre suppressions actives. Le champ supérieur de /116 a été tourné de 42 degrés dans le sens horaire. Les deux champs du complément inférieur ont été tournés de 38 degrés. Chaque rotation suit l’agrandissement natif et conserve les traits voisins.
+
+64/119, 121 et 131 vérifiés dans cet ordre aux quatre suppressions actives. Le fragment exp sur /121 est conservé sous sa forme courte. Les formes restantes ont été comparées à leurs remplacements immédiats et demeurent ouvertes.
+
+64/132 vérifié aux six suppressions actives. Le champ de Prenant alors montre la rédaction supprimée sous l’insertion de sorte que. Les deux verbes successivement abandonnés sont distingués par leurs capitales et leurs corps médians.
+
+64/133, 134 et 136 vérifiés dans cet ordre aux cinq suppressions actives. Les fragments abrégés esp., ne provi et En résu conservent leur longueur manuscrite. La lecture du début supprimé sur /136 s’appuie sur la boucle initiale fermée.
+
+64/137 vérifié aux deux suppressions actives. La lecture élément conserve la discordance locale avec la, présent avant la suppression et devant base ajouté.
+
+64/138 vérifié aux cinq suppressions actives. Les deux champs marginaux ont été tournés de 43 degrés dans le sens horaire après leur agrandissement natif. Chaque numéro possède son propre champ et sa propre décision.
+
+64/139 vérifié aux cinq suppressions actives. Le blanc initial a reçu une description des traits conservés. Les deux champs du mot marginal long et celui de can. ont été tournés de 42 degrés dans le sens horaire après agrandissement natif. Ils distinguent le mot supprimé de structure complexe ajouté et de l’orientation sur la ligne suivante.
+
+64/144 vérifié aux quatre suppressions actives. Le fragment satisfais conserve sa longueur manuscrite. Les trois autres formes ont été comparées aux insertions ou mots continus qui les avoisinent.
+
+64/145 puis /146 vérifiés aux trois lieux actifs. Le blanc III-011430 appartenait à l’alternative abandonnée lors de III-009162. Le champ actuel confirme t-prime est et sa suppression, sans changement supplémentaire du texte déjà synchronisé. Les deux autres formes restent ouvertes.
+
+64/149 puis /150 vérifiés aux cinq suppressions actives. Les deux descentes du mot épimorphique et les points de i.e. fondent les choix locaux. La phrase supprimée est conservée dans son état manuscrit.
+
+64/152 vérifié aux trois suppressions actives, avec champs distincts pour la négation marginale et les deux fragments de la phrase inférieure. La négation reste dans sa suppression manuscrite. Ces trois lieux terminent les 232 entrées régulières de la cote 64 attribuées à ce lecteur.
+
+67/069, 071 puis 072 vérifiés aux cinq suppressions actives. Le mot long sur /071 garde sa finale isme. Le court fragment sur /072 reçoit une transcription abrégée encore ouverte, conformément à sa longueur visible.
+
+67/073 puis 075 vérifiés aux quatre suppressions actives. Les mots supprimés ont été comparés aux mots continus et aux insertions voisines. La finale disques et l’attaque multi sont distinctes sur /075.
+
+Cote138/068–099 was checked in individual native fields. The dense revision on068 was split across its original and inserted baselines, including rotated margin fields. The marginal gpe was compared with the independently read abbreviation on060. The first crop of the closing parenthesis on098 was moved left to exclude the following d prime before decision. The covered two-word interval retains a checked description. On099 the canceled valeur is distinguished from its live replacement. Cheat-sheet05 example1 and15 example1 guide the independent strike and superposed-writing comparisons.
+
+67/076, 077 puis 078 vérifiés aux six suppressions actives. Les fragments pond et métriq gardent leur longueur manuscrite. Le u supprimé demeure présenté dans un champ mathématique autonome pour sa lecture.
+
+67/079, 080 puis 084 vérifiés aux sept suppressions actives. Deux champs suivent quatre groupes. Le champ de un est situé sous des dans la phrase qui précède le diagramme.
+
+67/085 puis 086 vérifiés aux cinq suppressions actives. La courte ligne ou de l’action appartient au corps du texte sous les trois correspondances. Le champ conserve ses mots et sa barre propre.
+
+67/087 vérifié aux cinq suppressions actives. Le que final appartient à la rédaction par la donnée de I, tandis que l’insert supérieur commence par Mais. Les champs maintiennent cette distinction locale.
+
+67/088 vérifié aux cinq suppressions actives. Les champs de gr., un tel et point ont été placés sur leurs mots dans les phrases supprimées. Les lettres des formules voisines restent dans leur contexte propre.
+
+67/089 vérifié aux trois suppressions actives. Les deux hautes lettres de Cette ou Celle et les hachures sur Si restent insuffisantes pour départager les lectures. Chaque lieu conserve un champ distinct.
+
+67/091 vérifié aux huit suppressions actives. Chaque ancien qualificatif de l’anneau possède son propre champ. Les espaces initiaux des qualificatifs sont conservés dans les deux langues. Le petit blanc avant k reçoit une description des traits sans restitution lexicale.
+
+67/092 puis 093 vérifiés aux treize suppressions actives. Sur /092, le mot de se trouve maintenant à la ligne 14 après la restauration du texte imprimé. Sur /093, les six mots de la phrase Montrer le sg fixe est le possèdent six champs individuels et des remplacements séquentiels synchronisés. Les deux occurrences de le sont traitées dans leur ordre.
+
+Cote138/099–125 was inspected in separate native fields. The margin of100 was rotated before enlargement and separated into its six written groups. Its abbreviated isom is preserved at the visible extent. The long central correction on100 was separated into older and raised baselines. The obstruction on107 was checked in a wider field that separates que from the following brace. The canceled numeric labels on114 and118 were treated in their mathematical setting despite inherited nonmath queue classifications. The Si/ Sinon alternatives on125 were ordered by the visible initial and dot. Comparisons used cheat-sheet05 example1,15 example1 and the already opened small-sign positioning example06.
+
+67/094 vérifié aux dix suppressions actives. La fin de ligne conserve les fragments séparés se trouve, par, g, 1 et 0. Chaque caractère de cette fin possède son propre champ. Les espaces précédant les fragments sont conservés dans les deux langues.
+
+67/095 vérifié aux neuf suppressions actives. Les deux mots sur elle sont localisés après structures réelles. Le mot un est situé sous isom. au ajouté. Les lectures conservent le contenu des rédactions supprimées et les espaces internes.
+
+67/097 vérifié aux huit suppressions actives. Trois champs contigus suivent la longue phrase du haut. La négation supprimée ne et le pas supprimé possèdent deux champs distincts. Les nouvelles lectures conservent le texte de ces suppressions.
+
+67/098, 099 puis 100 vérifiés aux douze suppressions actives. Deux champs suivent tous les à la jointure des lignes. Trois champs suivent la longue réserve sur la classification. Les deux blancs reçoivent des descriptions graphiques individualisées. Cette série termine les cent entrées attribuées dans la fin de la cote 67.
+
+132/002, 007 puis 009 vérifiés aux six suppressions actives. Les reprises et les barres conservent trop peu de contours distincts pour fermer ces six lectures. Chaque décision possède son champ propre et son contraste local.
+
+132/014 puis 015 vérifiés aux trois suppressions actives. Les deux montantes de calculer et la boucle d de des fondent les lectures retenues. Le groupe les reste ouvert sous sa surcharge.
+
+132/016 vérifié aux six suppressions actives. Le fragment rev conserve sa longueur. Au voisinage de G-prime, aucun trait distinct ne favorise l’ancien de indiqué dans la transcription. Ce fragment reçoit une description indéchiffrable des traits voisins, synchronisée dans les deux langues. La descente initiale du dernier groupe soutient prendre l’.
+
+132/017–018, trois suppressions actives examinées sur leurs champs natifs distincts. Le fragment trivial. conserve sa finale. Le champ marginal de 018 est tourné de 25 degrés dans le sens horaire après agrandissement. La forme agit conserve une faible préférence fondée sur sa boucle initiale, sans restitution des corps recouverts.
+
+132/019, six suppressions du diagramme examinées indépendamment. La boucle descendante g, le bref et de la branche droite et des devant ordinaires sont soutenus. Les trois groupes du cadre hachuré conservent des vestiges qui favorisent les propositions héritées, avec leurs lettres recouvertes toujours ouvertes. La reprise en termes des reste distincte du groupe supprimé sous-jacent.
+
+132/020–021, quatre groupes supprimés vérifiés séparément. Les deux champs de la mention marginale en termes de ont été tournés de 36 degrés dans le sens horaire après agrandissement. Sa montante médiane et son de final soutiennent la lecture. Les trois groupes courts gardent chacun leur difficulté locale décrite.
+
+132/023–024, trois suppressions vérifiées par leurs champs natifs propres. Le donc commence par une boucle d distincte. Les anciens labels de 024 sont séparés des labels insérés et des nouvelles données primées. Les hachures laissent les trois lectures ouvertes. Cette étape clôt les 131 entrées attribuées des cotes67 et132.
+
+Cote138/125–132 was inspected through separate native crops. Overlapping fields distinguish the inserted and canceled baselines on125 and126. The old fragments beneath face and un, and above de F, remain indecipherable independently of their clear replacements. The complete lower phrase les bords des was read across a widened native field. The old parenthesis after the multiplicative group was located separately from its surrounding formula. The current checked notice on127 was independently inspected and retained. Comparisons used already-opened cheat-sheet05 example1 and15 example1 for independent cancellation and replacement strokes.
+
+Cote67/003–035 was read through individually enlarged native fields. On003 the three stacked boundary adjectives were mapped from the bottom canceled droit through rectif. to the upper replacement droit, whose erroneous deletion wrapper was removed in both languages. On017 the clipped old article was distinguished from its clear next-line repetition, and the typed semi-g was compared with the clear semi-group on the same page. The canceled cas on031 was localized above premier, separately from the later live cas. The current checked closing-sign notice on027 was independently confirmed. Comparisons used already-opened cheat-sheet05 example1 and15 example1.
+
+Cote67/035–057 was checked in native enlarged fields. The margins on039,045 and053 were rotated before enlargement. The circled old group on039 and the compact opening before Le modèle on043 remain checked indecipherable. On048 the final descender selects abbreviated indép.; on053 the long canceled sentence was read in two adjoining native fields. On055 the earlier removal of the extra illegible marker between application and injective was independently confirmed. The two versions of ouverts were localized separately. Comparisons used already-opened cheat-sheet05 example1,15 example1 and06 example3 for the isolated closing parenthesis.
+
+The final25 cote67 places were examined in native enlarged fields. The margins on061 and065 were rotated before enlargement, and overlapping contexts preserve the long old phrases. On057 the abbreviation after deux was localized again and retains literal pl as the favored alternative. On064 the extended field shows the initial f before the erased body of the old word. All changed French wording has its paired English entry. Comparisons used the previously opened cheat-sheet05 example1 and15 example1, with06 example3 for the folio numerals.
