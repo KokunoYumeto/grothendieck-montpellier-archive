@@ -443,3 +443,7 @@ No layout finding is closed by this transition. No image was counted as viewed m
 ## Part A source freshness for checkpoint 30
 
 After the accepted-as-stand Part R transition, IV-000007 removed only the final-2 doubt in the row-5 table on 69/062, in both languages with equal line counts. Current masters/PDFs are the pre-Part-A forms and require the prescribed final Part D regeneration. No additional Part R rebuild, layout repair or publication acceptance is claimed during reading.
+
+## Local preflight after IV-001900
+
+On 2026-12-09 at 06:34 UTC, the restored generator on 77/050 was compiled in an isolated page trial for each of the four forms, using the accepted proof preambles and styles. All four logs reported zero overfull boxes and zero missing characters. The four rendered pages were inspected individually. Formula (93), its lower coefficient annotation and the checked unread sign all fit and render. Every printed mark had an exact archive-viewer annotation to cote77, scan50, with two distinct linked source marks in each reading form and eight in each full form. These local trials validate the new source display. The four published working proof PDFs retain the frozen through-IV-001686 state documented above.

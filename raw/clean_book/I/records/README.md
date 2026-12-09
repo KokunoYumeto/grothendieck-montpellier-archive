@@ -1,3 +1,28 @@
+# Book I, checkpoint 93
+
+Incoming telegrams through I018 have been incorporated. The interval contains 238 new decisions. tier 5, indecipherable 59, tier 5, inferred 24, tier 5, open 128, tier 5, read 27. The original queue has 56 remaining entries, including 0 mathematical places. French and English change records in this interval number 140 and 140. The separate list of 194 specified rechecks has 1 outstanding, including 0 mathematical entries. This interval contains 11 updates to existing decision rows. All 506 required first-only leaves have been read. FULL_READ.tsv includes 531 records in total. The four production proofs and final checks remain due.
+
+
+# Book I, checkpoint 92
+
+Incoming telegrams through I018 have been incorporated. The interval contains 210 new decisions. tier 5, indecipherable 21, tier 5, inferred 32, tier 5, open 139, tier 5, read 18. The original queue has 294 remaining entries, including 0 mathematical places. French and English change records in this interval number 122 and 122. The separate list of 194 specified rechecks has 12 outstanding, including 0 mathematical entries. This interval contains 4 updates to existing decision rows. All 506 required first-only leaves have been read. FULL_READ.tsv includes 531 records in total. The four production proofs and final checks remain due.
+
+
+# Book I, checkpoint 91
+
+Incoming telegrams through I018 have been incorporated. The interval contains 412 new decisions. tier 5, indecipherable 71, tier 5, inferred 100, tier 5, open 215, tier 5, read 26. The original queue has 504 remaining entries, including 0 mathematical places. French and English change records in this interval number 255 and 255. The separate list of 194 specified rechecks has 16 outstanding, including 0 mathematical entries. This interval contains 4 updates to existing decision rows. All 506 required first-only leaves have been read. FULL_READ.tsv includes 531 records in total. The four production proofs and final checks remain due.
+
+
+# Book I, checkpoint 90
+
+Incoming telegrams through I018 have been incorporated. The interval contains 330 new decisions. tier 5, indecipherable 20, tier 5, inferred 135, tier 5, open 131, tier 5, read 44. The original queue has 916 remaining entries, including 0 mathematical places. French and English change records in this interval number 214 and 214. The separate list of 194 specified rechecks has 20 outstanding, including 0 mathematical entries. This interval contains 92 updates to existing decision rows. All 506 required first-only leaves have been read. FULL_READ.tsv includes 531 records in total. The four production proofs and final checks remain due.
+
+
+# Book I, checkpoint 89
+
+Incoming telegrams through I018 have been incorporated. The interval contains 3 new decisions. tier 5, inferred 1, tier 5, open 2. The original queue has 1246 remaining entries, including 0 mathematical places. French and English change records in this interval number 1 and 1. The separate list of 194 specified rechecks has 112 outstanding, including 0 mathematical entries. This interval contains 9 updates to existing decision rows. All 506 required first-only leaves have been read. FULL_READ.tsv includes 531 records in total. The four production proofs and final checks remain due.
+
+
 # Book I, checkpoint 88
 
 Incoming telegrams through I018 have been incorporated. The interval contains 311 new decisions. tier 5, indecipherable 6, tier 5, inferred 30, tier 5, open 222, tier 5, read 53. The original queue has 1249 remaining entries, including 0 mathematical places. French and English change records in this interval number 135 and 135. The separate list of 194 specified rechecks has 121 outstanding, including 0 mathematical entries. This interval contains 8 updates to existing decision rows. All 506 required first-only leaves have been read. FULL_READ.tsv includes 531 records in total. The four production proofs and final checks remain due.

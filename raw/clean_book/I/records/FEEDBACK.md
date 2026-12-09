@@ -4143,3 +4143,849 @@ The rank series has a subscript naming A and x; the extra old capital before its
 90/019. The canceled transition map retains uncertain indexing after a rotated native inspection.
 
 90/025. The old typed map is checked illegible. Its replacement remains the explicit handwritten map above it.
+
+The two repeated local-freeness attempts have separate native fields. Only the first is resolved. The matching English occurrence is changed in the same full line.
+
+25/048. Two specified I012 rechecks have fresh full-row native coverage. Existing checked-illegible wording stands after the repeated type and separate lower baseline are inspected.
+
+43/072. The specified child suffix is rechecked on its own enlarged field after180-degree rotation. Its shared current uncertainty component is identified by the exact literal reading, with the accepted prefix retained.
+
+29/032. The specified nested canceled letter receives a new individual native examination and local g,p,s comparisons. Its existing checked-layer reading stands.
+
+29/067. The previously deferred nonmath margin word now has its ordered fresh I012 visit, with a dedicated enlarged target and two context fields. The checked description stands.
+
+29/083. Four specified nonmath rechecks are completed on new independent native fields. The retained l and p are distinguished from unread bodies, and the two overtyped word-opening cells retain their unordered alternatives.
+
+The repeated sequence word is resolved from its short skeleton and following comparison. The old hypothesis label is checked indecipherable.
+
+The article, proof-note heading and singular subgroup phrase are resolved individually. Two compressed endings and the inserted abbreviation retain their exact alternatives.
+
+The two repeated verb starts have distinct fields and sequential bilingual replacements. The old example abbreviation is compared with the clean inserted abbreviation above it.
+
+The rank and unipotent abbreviations are kept in their abbreviated form. The older parenthesized qualification and final clause restart are synchronized with the English.
+
+The canceled finiteness abbreviation is resolved and synchronized with the corresponding English phrase.
+
+The long revised paragraph is checked phrase by phrase in separate native fields, including paired fields for its longer clauses. The abbreviation Pb is compared with its clear form at the top of the leaf. All bilingual changes are sequential full-line replacements.
+
+29/087. Eight specified nonmath rechecks have individual native visits. The initial g is newly literal in the generalization abbreviation. The two m.u. occurrences receive distinct current evidence. Their prior REMAINING rows were identical, and are assigned once each in source occurrence order in PREVIOUS_REMAINING.
+
+91/025. The small deleted word between loc and algébrique was checked directly. The remaining wedge cannot support a lexical restoration.
+
+91/028. Each word in the two deleted insertions has its own native field. Only diff. is resolved. The tightly crossed lexical alternatives remain explicit. No new mathematical assertion is introduced.
+
+91/029. Both occurrences of plat have independent enlarged fields and sequential paired replacements. The cancelled étale remains open. The nested deletion and insertion structure is preserved.
+
+29/104. Three independent new native rechecks retain the checked-illegible readings. Each target and its separate local field were inspected at enlargement.
+
+29/105. Both specified nonmath rechecks have new native targets and independent neighboring lettering. The superseded phrases remain checked illegible.
+
+91/063. The deleted opening veut is inferred from its residual strokes and immediate syntax. The short deleted connector before the replacement sur un ouvert stays open.
+
+91/065. Native fields separately cover the cancelled faisc. and un. The abbreviation is inferred. The nearly black article remains uncertain.
+
+91/073. Ten cancelled words or phrases were checked in independent fields. The longer factorization phrase and inverse are retained as inferred readings where the stroke is partially lost. Considérons, se and et remain explicitly open. Paired full-line changes follow the original order of the words.
+
+91/114. The short deleted On a is inferred from its two separated word groups and surviving opening loop.
+
+91/115. Five separate native fields cover the deleted article, product phrase and final lexical revisions. Homéomorphismes is inferred from its tall initial h. The article number and surj abbreviation remain open.
+
+91/116. The cancelled full-page draft remains cancelled. Native fields settle tt and (Hyp), infer the deleted tt pt admet, and refine donnant to tombant from the medial b. The neighboring retrouvent les stays open because the opening joins remain unclear. The English reading is synchronized as falling.
+
+29/111. Two specified nonmath rechecks. The first noun is revised to uncertain exaltation because the newly separated ending shows a tion-shaped sequence, with the opening still intersected by the enclosure. The canceled component label remains checked illegible.
+
+29/119. Six specified rechecks with individual native views and actual typed comparisons. The visible tel is newly literal, with uncertainty retained on its article and synchronized in English. Remaining canceled or clipped distinctions stay explicit.
+
+32/024. The deleted page-reference prefix was checked at native scale. Its descending p is consistent with the following reference.
+
+32/042. Five nonmathematical cancellations were individually inspected. The old reference 11 and abbreviated de gr are resolved. The older first reference and heavily overwritten phrases remain open. Existing mathematical decisions stand.
+
+32/045. The lightly struck encore is inferred from its surviving letter chain. The cross-hatched Résultat retains its uncertainty.
+
+22/011. The printed deleted condition phrase is inferred as les conditions. The independent ending field reaches the page edge and places the closing quote directly after dénomb. French abbreviation and English translation are paired.
+
+22/012. The overtyped x and cancelled comma are legible individually. The earlier numbered-item marker stays uncertain because its numeral is blackened.
+
+22/014. The cancelled draft article retains its existing alternatives after direct inspection of the overtyped characters.
+
+161-4/008. Both small deleted words were checked separately at native enlargement. Their distinguishing internal strokes remain lost under the cancellation.
+
+29/133. Three new native rechecks. The initial capital R of the canceled heading is now literal, with the remaining word still checked illegible and the English source note synchronized.
+
+29/158. Six independent source visits, including separate full-length fields for the final canceled clause and local uncanceled Soit, de and Alors comparisons. Each earlier checked-illegible reading retains its precise scope.
+
+29/014. Three small typed cancellations were inspected individually. The deleted un is legible. Both proposed plural s forms remain open under overtyping.
+
+29/016. Five typed characters have separate native fields. Ses is inferred from the low initial character and generalm retains the literal cancelled m. The remaining overtyped letters keep their explicit alternatives.
+
+29/017. The two overtyped fragments remain open after separate native examination.
+
+29/019. Correspondante and the literal deleted f are resolved. The extra character after oubli remains open. Existing bilingual positions and cancellation wrappers are preserved.
+
+29/020. The target fields now include the end of conjugués and the final position of finis. The possible comma and deleted s remain open under their x-shaped cancellations.
+
+29/159. Five independent native rechecks preserve the previously literal i, p and po fragments. The uncertain suffixes and fully canceled groups retain their precise current scopes.
+
+29/166. Three new native rechecks, preserving the clear J and newly recovering initial l apostrophe in the canceled repeated l’on group. The corresponding English source note records that partial recovery.
+
+29/167. Eleven specified nonmath rechecks. The three marginal targets were independently cropped after full-native rotation. The long canceled statements have overlapping native fields, with separate small locators for est and the point-and-dash group after noeth.
+
+29/025. Independent native fields cover the punctuation, stri prefix and final x. Only the last character is fully legible. The corrected punctuation field is under the original de plus ending.
+
+29/029. The final r and extra q are inferred from their surviving typed outlines. The internal n or u remains open. Literal mistyped fragments are preserved in both editions.
+
+29/030. The cancelled norm fragment is legible and is synchronized with normal in the translation.
+
+29/031. The extra character before droite retains its three stated candidates after native examination.
+
+29/034. The literal deleted capital M before les is legible from its two outer stems.
+
+29/035. In this English original the u of But is resolved identically in both editions. The cancelled initial of we re remains open.
+
+29/043. The cancelled projective is inferred from its two descending anchors and local phrase. The short pro and dash or et remain separately uncertain after enlarged inspection. Entry 05 separates cancellation from underlying strokes.
+
+29/044. The literal brace and p. à p. par are resolved separately. The est and évid. remain uncertain on their individual native fields. The enlarged évid. field includes its complete left edge.
+
+29/058. Each cancelled phrase has an individual field. The longer admet un morphisme lisse surjectif is covered by four adjoining native fields. Additional D’une and manière fields preserve both word boundaries. The ant or er ending remains open.
+
+29/068. The parenthetical Alors normaux is inferred. The three separate cancelled places in the lower sentence remain open on native fields. A wider locator was used to distinguish the insertion crossing from the proposed le.
+
+29/072. The deleted Or is inferred from its oval and terminal r shoulder on the native crop.
+
+29/073. The literal li fragment is read from its tall and dotted strokes. The previously decided mathematical uncertainty on the line is untouched.
+
+29/076. The ind abbreviation is inferred from the exposed i and d. The distinct pour place remains uncertain beneath intersecting cancellation strokes.
+
+29/078. The cancelled faisc. ét... title fragment is inferred from both adjacent abbreviated words, with the overlying diagonal cancellation distinguished.
+
+29/082. The reference number is 18. Both loops of its second digit close on the native enlargement. The original English wording is retained identically in both page sources.
+
+29/169. Three new native rechecks. Separate fields cover the long opening clause, the already literal fi fragment and its crossed ending, and the low-loop abbreviation with unassigned high marks.
+
+29/179. Three new native rechecks of the canceled component phrase, its final abbreviation-like group and the introductory verb. Every target has its own enlarged evidence and a separate local field.
+
+29/182. Three independently enlarged rechecks. The old overwritten word is kept separate from the active insertion, and the two canceled prose proposals retain their unresolved letter and punctuation features.
+
+29/184. Five small prose labels independently enlarged. The unpunctuated abbreviation qu tot and the final que are resolved from their native strokes. The remaining abbreviated labels retain their specific open distinctions.
+
+29/116. Both small typed places remain open after independent enlargements. The first is ce or le, the second comma or s. Entry 06 and entry 07 comparisons do not remove the obscuring overtype.
+
+29/126. Certainement is inferred from the low opening and separated t stems. The distinct géométrique place remains uncertain beneath typed cancellation and the manuscript insertion.
+
+29/129. Aux po is favored over des po from the low first group. The literal fragments and clear typed words are synchronized in English. The underlying est remains uncertain beneath the handwritten soit.
+
+29/155. Three native fields preserve the whole cancelled puisque est connexe phrase, which stays open. The separate l’ens is inferred from its exposed opening and terminal stroke.
+
+29/168. Four separate native fields cover par propriétés de la descente finie. Its word skeletons and the separately cancelled insertion constant are inferred without restoring any absent wording.
+
+29/174. Two adjacent native fields show the cancelled underlined Th de comparaison. Its literal abbreviation is retained in French and its established translation in English.
+
+29/196. The final cancelled phrase reads tt obj, preserving the visible abbreviation. The separate opé and du or des remain uncertain. English carries the resolved every object phrase.
+
+29/199. The cancelled objet is inferred from its distinct tall b, deep j and terminal t. This finishes the allocated nonmath places of cote 29.
+
+29/187. Three new native rechecks finish the assigned nonmath recheck leaves in cote 29. The existing literal E is preserved and each remaining canceled phrase retains its specific unresolved features.
+
+127/005. Independent new native visit to the canceled word beneath the live insertion, with its full surrounding layers separately visible.
+
+127/006. Seven individual new native rechecks. Separate context and detail fields distinguish the trait insertion and older lines, the two overwritten formal-fiber adjectives, and the full hatched marginal patch.
+
+127/017. The ons ending and capital S are inferred on separate native fields. The final crossed word is checked indecipherable, with its visible form recorded in both languages.
+
+127/024. Each of the three cancelled places remains separately open. The Shimura or Schéma field preserves the distinct overwritten line below the Koizumi insertion.
+
+133/037. The aussi is on the main line. The separate marginal donc lies immediately left of the bottom diagram. Both have independently located native fields and remain open.
+
+131/015. The cancelled numbering reads 1,2,3,4°, with a single final degree mark. The already transcribed insertion above is distinct.
+
+41/002. The cancelled title fragment is Étud. Its final d is visible and followed directly by the strike endpoint. The English preserves the corresponding unfinished fragment.
+
+41/011. The cancelled équiv is inferred from its accented opening, q descender and dotted i. The existing translation is unwrapped in parallel.
+
+52/010. Général and une are inferred from separate word skeletons. Issu remains open beneath the dense overlapping strokes.
+
+52/013. The short cancelled Alors, ayant les and section sign are inferred independently. The longer alternative phrase stays open, with three native fields distinguishing its first group, qu’il and ending.
+
+127/009. Fresh native review retains the blackened main expression. The DECISIONS reading field is corrected from its inherited clipped wrapper to the complete current owned illegible marker. The separately assigned lowered mathematical component retains its existing source treatment.
+
+131/007. Three new native rechecks preserve the shared-source attributions. The marginal child remains tied to I-011434, and the lower pour locator remains shared with I-016695. Separate closeups cover the page-edge clipping and adjacent draft layers.
+
+57/062. Three individual native fields resolve il existe, the second tel que, and unique. The first tel que already in the source is preserved separately.
+
+57/100. Partant de and leurs are separately inferred from native fields. The leurs field is the struck group inside the bracket under en tous cas.
+
+57/114. The sur remains open under a thick deletion. The separate inserted-and-cancelled soit is inferred on its own native crop before the formula.
+
+57/121. Tel and the literal i fragment are resolved separately. Comme and pour remain open because their internal letter bodies are concealed. All four fields distinguish their neighboring live text.
+
+57/144. The cancelled Morphisme stays open after its individual native enlargement. The hatching is distinguished from the underlying letter stems.
+
+57/171. The cancelled il en fragment is inferred from its dotted opening and separate final humps. Its established English fragment is unwrapped in parallel.
+
+57/178. Proposition remains uncertain but its final 3 is resolved in both languages. The lower est un is inferred. The small last mark is checked indecipherable, preserving a description of its two exposed curves.
+
+57/181. The cancelled Donc is inferred on its focused native field, preserving the adjacent live Ceci.
+
+57/210. The short cancelled ou is legible from its distinct oval and bowl.
+
+57/212. De plus is inferred from its d and p anchors. The separate Prouvons que or Prenons que phrase remains open on the complete native field.
+
+101/020. Fresh independent native recheck of the shared canceled ending, with explicit continuing attribution to I-016796 and the existing single source marker.
+
+57/045. Fresh native recheck of the crossed prefix before schéma. The target continues to share the marker already assigned to I-011636.
+
+58/038. Two fresh native reviews of the shared marginal placeholders, using full-native rotation and separately enlarged line fields. The source does not establish either additional word count, and the links to I-018008 and I-018011 remain explicit.
+
+46/076. Fresh native recheck of the lower canceled prose phrase, separately located against the upper phrase and following formula.
+
+59/012. Fresh native recheck of the final hatched continuation, with its ellipsis separately exposed and an overlapping field showing the relation to the sentence opening.
+
+34/097. Four specified nonmath rechecks with independent native visits. The ne/en opening has a dedicated enlarged field. Both old draft rows are covered by adjacent fields, preserving the unresolved shared slot boundaries and counts.
+
+57/246. The source writing is upside down. Both native crops were rotated 180 degrees after enlargement. The literal simple is resolved from its single descender and tall l, and tore max is inferred separately.
+
+57/248. The unknown continuation after the literal p is checked indecipherable on its native field. The already legible p stays outside the descriptive macro in both languages.
+
+57/270. Régulier is inferred from the exposed opening and g descender, with its blackened ending recorded as the limiting evidence.
+
+57/314. The two marginal phrases were inspected separately, including a rotated viewing aid. Plt. suffit, alg and ouvert are inferred. En fait, encore and the single a remain open on their individual native fields. This finishes the allocated nonmath places of cote 57.
+
+100/042. The typed compor fragment is recovered by direct same-page type comparison. The initial se remains uncertain. English retains the uncertain fragment beha because the unresolved French pronominal opening has no separate English equivalent.
+
+100/044. Both targets are resolved through native type comparison. The canceled page number reads 202 and the extra character after ces reads t, with both language changes synchronized.
+
+33/046. The cancelled reference 18 remains uncertain because the first digit cannot be isolated from its crossing strokes.
+
+33/070. The cancelled article la is inferred on its native field, distinct from the neighboring formula.
+
+33/174. The cancelled ses retains its doubt after individual inspection of the short word body.
+
+58/044. Omise is inferred from its exposed rounded and dotted strokes. Puisse and premiers cas remain separately open. The whole cancelled line was checked to identify the insertion connector.
+
+50/010. N.B. on is distinguished from N.B. Cela by its two low final bodies. The other four cancelled words are independently inferred and synchronized with the English. Each native field includes its immediate word boundary.
+
+Native source review of 100/046. Overtyped spelling remains explicit wherever character order cannot be established. English uncertainty tracks the complete translated word when the French doubt is internal to that word.
+
+51/010. Eleven cancelled places were checked individually. The two un and two rédu occurrences are carried through the paired line changes in order. Toute is distinguished by its barred T, and the corollary number is 3. Pour or Prouvons and la remain open.
+
+51/011. Prouver remains uncertain on its individual field. The vertical marginal word is inferred as Conclusion. Its enlarged native crop was rotated 90 degrees clockwise for legible presentation.
+
+160/014. The cancelled La is inferred separately from its live repetition. Image, sur and en retain individual open decisions based on their obscured letter bodies.
+
+Deux champs natifs de 46/007 examinés individuellement. Les deux suppressions restent ouvertes, avec les traits de cancellation conservés.
+
+46/029 lu après rotation de 180 degrés. Chaque champ vient du scan original vérifié et garde son cadrage natif, avec rotation seule après agrandissement. Les grandes diagonales sont des suppressions, le cadre et X sont distincts.
+
+46/060 examiné par champs séparés. La locution longue a trois champs natifs successifs. L’ajout interlinéaire reste ouvert.
+
+46/064 examiné sur trois champs natifs. Les suppressions de dim. et fibrés gardent leur incertitude, la petite suppression met est restituée par son squelette.
+
+46/065 examiné par quatre champs natifs distincts. Le groupe illisible est décrit par ses traces visibles. La suppression on est rendue one dans la traduction.
+
+Native source visit to the canceled article on 42/004, with an enlarged earlier les as the local comparison.
+
+Three specified I012 rechecks on 42/005. Fresh native fields confirm the corrected locators recorded previously, and retain the checked readings where cancellation covers the bodies.
+
+Independent native source checks for the two canceled prose groups on 42/006.
+
+46/082 examiné sur le champ natif de la suppression. L’ajout et reste distinct.
+
+46/093 examiné champ par champ. Le blanc ancien reçoit une description contrôlée. Les deux occurrences de on a ont chacune leur champ et restent ouvertes.
+
+46/095 examiné par sept champs natifs. Les trois adjectifs anglais superposés sont distingués selon leur position, avec les deux couches barrées et l’ajout inférieur conservés. La même formulation anglaise est projetée dans les deux langues.
+
+59/015 examiné sur le champ de la suppression, séparée de triangulée interlinéaire.
+
+59/021 examiné par quatre champs natifs. Le fragment abrégé -teur est conservé littéralement. Les grandes diagonales et l’encadrement de la suppression finale restent distincts des lettres.
+
+Eleven individual nonmathematical source checks on 55/011. Each canceled group has its own newly enlarged field, with overlapping fields for long passages. Earlier mathematical checks are cited solely to identify adjacent boundaries.
+
+34/005 examiné par champs natifs. Le champ voisin dispose sert de comparaison explicite pour la première suppression, dont le choix reste ouvert.
+
+34/008 examiné sur les deux suppressions. Un second champ couvre la boucle finale de le, au bord du premier cadrage.
+
+34/011 examiné sur deux champs natifs. Les deux courtes suppressions restent ouvertes.
+
+34/012 examiné sur deux champs. Les reprises et la suppression sont conservées séparément de leur restitution.
+
+34/022 examiné en marge et dans le corps. L’ajout 5.3 est distinct du mot barré Dém.
+
+34/025 examiné par trois champs de la première locution et un champ de la seconde. Les textes insérés suscrits restent distincts des suppressions.
+
+34/026 examiné sur quatre champs natifs. La longue suppression initiale est couverte par deux champs successifs. Les grandes diagonales générales restent distinctes des lettres.
+
+34/067 examiné sur dix-sept champs natifs distincts. Les grandes suppressions générales sont séparées des lettres et des ajouts. Le dernier segment du premier paragraphe reçoit une description contrôlée, sans restitution lexicale.
+
+34/069 examiné dans les diverses couches du passage barré. Chaque mot a son champ propre, avec champs supplémentaires pour obj. et le début de on trouve. Les couches dont les lettres se confondent restent ouvertes.
+
+Four separate native checks on 55/012. The canceled Alors on retains its visible initial A and a checked continuation, with the source-letter preservation stated in English.
+
+Five distinct canceled-prose checks on 55/014. The source supports point and favors étalé in the later quotation, while the hidden intervals retain explicit uncertainty.
+
+Specified I012 recheck on 55/015, with four fresh overlapping native fields of the canceled first phrase.
+
+Three individual canceled-prose visits on 55/017. The common visible source prefix à fib is retained, and English records that source-letter evidence while preserving the unresolved number ending.
+
+Three independent canceled-word visits on 23/010, including the separately located marginal Donc.
+
+Two specified I012 rechecks on 23/011. Fresh native fields retain the established readable et and checked losses at their corrected locations.
+
+34/073 examiné sur le fragment final barré. Le fragment Il s’ est conservé sans compléter le verbe.
+
+34/075 examiné sur cinq suppressions distinctes. Les trois occurrences de de ont chacune un champ propre et restent ouvertes.
+
+34/076 examiné sur les deux groupes barrés. Chaque ancien blanc reçoit une description contrôlée de ses traces.
+
+34/078 examiné sur trois champs. Le candidat de reste ouvert avec une description du blanc. Le groupe suivant 3.2 conserve une description contrôlée de ses deux boucles.
+
+34/079 examiné sur trois segments successifs. Les deux premiers conservent leurs candidats et des blancs décrits. Le troisième est restitué sans modifier les autres suppressions.
+
+34/080 examiné sur quatre places. I-018956 correspond au blanc déjà absorbé par I-012614 dans les deux langues et reçoit une vérification native sans nouvel edit. Le dernier blanc contient le fragment mathématique barré pi zéro suivi d’une parenthèse ouverte, conservé littéralement.
+
+34/081 examiné sur cinq champs natifs. La longue formule descriptive barrée reste ouverte, avec une description contrôlée de l’ancien blanc et les deux formulations conservées.
+
+34/082 examiné sur quatre champs. Les candidats invariant et si restent ouverts, avec les blancs désormais décrits. La suite intermédiaire reçoit sa description propre.
+
+Independent native visit to the canceled ayant on 23/015.
+
+Two independent native checks of canceled openings on 23/020.
+
+Two native canceled-prose checks on 23/023, with the longer dotted and descending word skeleton favoring privilégiées.
+
+Independent enlarged native check of the sloping marginal heading on 23/026.
+
+Five individual prose visits within the canceled block on 23/031. Readable source initials l and f are retained without filling their masked continuations.
+
+Two independent native checks of canceled prose on 23/033, separating the overwritten word from its later insertion.
+
+Two independent canceled-word source checks on 23/035, preserving the proposed transcendans spelling and resolving voit.
+
+Native source check of the inserted preposition within the canceled phrase on 23/036, compared with uncanceled dans from the same leaf.
+
+34/084 examiné sur les trois suppressions. Le mot hensélien est restitué avec son soulignement conservé, le dernier blanc reste décrit et ouvert.
+
+34/085 examiné sur le champ natif de la suppression. Le fragment nominal est conservé sans le compléter.
+
+34/104 examiné sur six champs. Le Z isolé est identifié dans le champ barré, tandis que le début du paragraphe conserve ses couches distinctes.
+
+34/105 examiné sur quatre champs. La longue locution barrée garde les deux candidats, le bref dernier mot reçoit une description contrôlée.
+
+34/106 examiné sur deux champs natifs. Les deux candidats restent ouverts avec leurs blancs décrits.
+
+34/107 examiné sur cinq champs. Le petit signe après X reçoit une description contrôlée. Le premier départ Soit est conservé séparément du Soit suivant. Le bas du feuillet a été vérifié sans compléter le mot barré.
+
+Four distinct native checks of canceled prose on 23/040, with partial i and qu’ recovery and a same-line comparison supporting avec.
+
+Independent native source check of the canceled article on 23/047.
+
+Native check of the overwritten date digit on 23/052, with two independent same-page numeral comparisons.
+
+Five individually enlarged typewriter corrections on 23/054, with local clean-type comparisons for each ambiguous letter. Source spelling alternatives remain explicit where overtyping masks the distinction.
+
+34/109 examiné sur cinq champs. La petite inscription au raccord de l’assertion et des fibres reste ouverte. Les étoiles ne sont pas comptées à travers leur surcharge.
+
+34/110 examiné sur six champs, y compris la note marginale. Les grandes diagonales de suppression restent distinctes des lettres. Les deux petits mots on a restent ouverts.
+
+34/112 examiné sur deux champs. Le premier fragment est restitué que, la suppression sous un isom. reste ouverte.
+
+34/113 examiné sur cinq champs. Le premier blanc reçoit une description contrôlée. La lecture tous repose sur son attaque et son corps, les deux derniers fragments restent ouverts.
+
+34/114 examiné sur deux champs. Chaque blanc reçoit une description propre de ses vestiges.
+
+34/115 examiné sur la courte locution barrée, avec les deux groupes conservés.
+
+34/116 examiné sur cinq champs natifs. L’abréviation str. et son point sont lus directement, la petite suppression nous reste ouverte.
+
+34/117 examiné sur trois champs consécutifs de la locution précédant U(m). La descente de compte, tenu et que sont distingués du cadre de suppression.
+
+34/118 examiné sur quatre champs natifs. Le petit ancien blanc après 4.10 reçoit une description contrôlée de sa surcharge.
+
+Native reading of the canceled abbreviated phrase in the Deligne letter on 23/060. The visible abbreviation is preserved without adding a period.
+
+Four separate enlarged source checks on 23/068, resolving Élim and narrowing the unfinished prou while documenting the compact overwritten mark.
+
+Independent native check on 23/071. The canceled ou qu. is read with its visible abbreviated extent in both languages.
+
+Five separate native checks on 23/075. Visible pl and S are preserved before checked endings, while Voir is read from its complete skeleton.
+
+34/119 examiné sur les quatre positions actives. Deux champs du nom de groupe distinguent le préfixe et les descentes, les deux autres suppressions restent ouvertes.
+
+34/120 examiné sur la suppression située après la parenthèse du corollaire. La réécriture précédente sert uniquement de contexte.
+
+34/121 examiné sur le début abandonné de 4.14. Les deux mots sont conservés dans leur suppression.
+
+34/122 examiné sur huit champs natifs distincts. La suppression longue reçoit trois champs consécutifs. Les deux blancs identiques de la ligne 32 sont traités dans leur ordre de source, avec leurs traductions appariées.
+
+Six individual source checks of typed corrections on 23/079. The comma and initial l are recovered, and the masked former n and final s are recorded as checked losses.
+
+Three native checks on 23/081, rotated 180 degrees for reading. The overprinted former r proposal now favors q from its counter and below-baseline hook, and the final canceled Alors is partly recoverable.
+
+34/123 examiné sur les trois suppressions actives. Les emboîtements entre le texte abandonné et l’ajout restent conservés.
+
+34/125 examiné sur quatre champs natifs. L’abréviation finale ne reçoit aucun développement supplémentaire.
+
+34/126 examiné aux deux positions actives. L’ajout AR-adique voisin sert à distinguer les traits superposés.
+
+34/127 examiné aux cinq positions actives. Les deux marques anglaises in de la ligne 34 sont distinguées par leur ordre, la deuxième seule est résolue.
+
+34/128 examiné sur les sept entrées actives. La suppression longue du bas reçoit cinq champs consécutifs et la locution qui n’est pas trois champs de son emplacement précis. Les lignes voisines fournissent le contexte des suppressions.
+
+Eight individual source checks of the heading and upper canceled proof on 23/087. The raised d’ailleurs is recovered, and the numbered erased interval is localized and checked.
+
+34/130 examiné sur le titre supprimé et les deux états du début du premier paragraphe.
+
+34/131 examiné aux trois positions actives, dont la suppression numérotée précédant 1.1.
+
+34/132 examiné aux cinq positions, sur les deux feuilles photographiées ensemble. La marque I-019123 correspond exactement au blanc déjà traité par I-012802 et conserve sa description contrôlée. La note oblique a aussi été orientée pour la lecture contextuelle.
+
+34/133 examiné sur le titre abandonné et le petit mot supprimé en fin de paragraphe.
+
+Eight separate native checks of the crosshatched final paragraph on 23/087. The opaque sous and following numerical placeholder receive checked descriptions, with the remaining favored readings kept diplomatic.
+
+I012 required new visit of I-019654 on 23/088. Fresh native target and both adjacent word boundaries preserve the open fait decision with an updated source-specific reason.
+
+34/136 examiné aux trois positions actives. Les deux occurrences de est un reçoivent des décisions distinctes selon leurs vestiges.
+
+34/137 examiné sur les quatre suppressions actives. La locution en particulier est lue dans son cadre inférieur distinct.
+
+34/138 examiné aux quatre positions actives. La longue suppression autour de l’action du groupe d’inertie reçoit cinq champs sur deux lignes, avec maintien de sa proposition ouverte.
+
+34/139 examiné aux quatre positions actives. Le fragment bi est conservé littéralement dans les deux langues. Le petit un se trouve dans l’ajout de dimension, au-dessus de local.
+
+34/140 examiné aux six positions actives. Le titre, son e supprimé et la lettre isolée après Lefschetz reçoivent des champs distincts. La localisation de en est la suppression sous Soit, après Alors.
+
+34/141 examiné aux sept positions actives. L’ajout de bas de page reçoit trois champs, en conservant son articulation parenthétique à la régularité locale.
+
+34/142 examiné aux neuf positions actives. I-019164 est le reste après p déjà traité par I-012848, vérifié sur son champ natif actuel. Les autres décisions restent propres à chaque suppression.
+
+34/143 examiné aux quatre suppressions du paragraphe de réserves. Les signes ajoutés au-dessus des mots sont distingués de leurs vestiges.
+
+34/144 examiné aux quatre suppressions actives. Les états superposés après cinquième ont chacun un champ centré sur leur hauteur respective, introduire sur la ligne inférieure et le schéma sur la ligne supérieure.
+
+34/145 examiné aux cinq positions actives. La terminaison couverte après cohomolog reçoit son propre champ et une description contrôlée, distincte de la suppression cohomologie(s) suivante.
+
+34/146 examiné aux sept positions actives. Deux champs distinguent toute la structure des états voisins et trois autres suivent structures topologiques des derniers. Les locutions supprimées conservent leur portée de suppression.
+
+34/147 examiné à la suppression marginale et au mot isolé dans le corps. Le champ I-019193 est extrait des pixels natifs puis tourné de 90 degrés dans le sens horaire pour la lecture, sans réduction.
+
+34/148 examiné aux trois suppressions actives. L’esperluette reçoit une lecture littérale dans les deux langues.
+
+Six individual native source checks on 23/092, with separate targets for both repeated canceled intègre entries and local uncanceled comparisons. The opaque insertion ending and masked onc are explicitly checked.
+
+Independent native check of the crossed capital on 23/093, with the adjacent uncanceled Z enlarged separately.
+
+Two individual native checks on 23/097. The first t and capital D are recoverable, with doubt and checked loss localized to their respective remaining letters.
+
+Individual native check of the deleted d’une/d’un on 23/099, with the earlier d’un separately enlarged for local comparison.
+
+Two independent native checks on 49/005. The canceled Prouvons is recovered and the short terminal l proposal remains open.
+
+Six separate native checks of the overwritten theorem statement on 49/007. The l prefix is secure, pour que and une are favored from their visible shape, and the intervening short la/de group is explicitly checked as masked.
+
+Individual native check of the canceled étale on 31/003, compared with the uncanceled occurrence on the same source leaf.
+
+Individual native check of the blackened short deletion after Lemme 3 on 31/009. The earlier Si proposal is explicitly checked as unresolved.
+
+Individual native check of the canceled se on 31/013, with the following uncanceled se enlarged separately.
+
+Four independent native checks of typed cancellations on 31/014. Secure t/l, est/tel and conne fragments are recovered, with the remaining covered letters represented by local uncertainty.
+
+Three independent native checks on 31/016. The isomorphisme ending falls outside the right image boundary and receives an explicit checked source-edge note. The two canceled phrases are partially recovered.
+
+Two separate native checks of the canceled handwritten lines on 31/017. The endpoints et and injec are recovered from their surviving letter contours.
+
+Seven individual native checks of typed corrections on 31/018. Secure type fragments and the (ii) parenthetical structure are recovered. Both separately blackened reference punctuation cells receive checked descriptions.
+
+34/151 examiné sur les quatre suppressions, depuis la note du haut jusqu’au dernier départ de phrase.
+
+34/154 examiné au petit mot supprimé avant I, dans la phrase sur l’action d’inertie.
+
+34/155 examiné aux deux suppressions de la phrase suivant On sait, en conservant la syntaxe abandonnée.
+
+34/156 examiné aux quatre positions actives. I-019217 conserve le blanc contrôlé après corps déjà présent sous I-012888. Le f final du départ abandonné est conservé littéralement.
+
+34/157 examiné aux trois positions actives. La présence éventuelle de en reste ouverte après deux champs de la phrase. I-019221 renvoie au blanc déjà décrit par I-012893.
+
+34/158 examiné au mot supprimé après le nom du morphisme, en bas de page.
+
+34/159 examiné aux six positions actives. I-019225 conserve la description déjà établie par I-012900, avec deux nouveaux champs. Les deux locutions du dernier départ de phrase ont chacune un champ de terminaison.
+
+34/162 examiné sur la précision dimensionnelle et le dernier départ de phrase supprimé.
+
+34/164 examiné aux trois positions actives. Les deux blancs inclus dans les propositions associés et Résultats avaient été absorbés par I-012920 et I-012922, dont les descriptions sont confirmées sur les champs présents.
+
+34/165 examiné aux quatre positions actives. Le second le de la suppression est conservé, donnant le le dans l’état abandonné.
+
+34/166 examiné sur les deux mots supprimés avant pt géom., avec un champ englobant les deux groupes.
+
+34/167 examiné aux six positions actives. La note marginale est couverte par deux champs distinguant ses deux groupes. I-019241 conserve la description de I-012929. Dans le départ il existe un sous-groupe, seule l’attaque il reste sous marque d’incertitude, en français et en anglais.
+
+Five individual native checks on 31/025. Four surviving word outlines retain favored uncertain readings and the densely retraced tout is recorded as a checked loss.
+
+Two independent native checks on 31/029. The connector favors alors and the canceled tel que le is recovered apart from its crossed middle word.
+
+Three separate native checks on 31/030, rotated 180 degrees for reading. The initial capital distinguishes Démontrer, the O of On is recovered, and the crossed upper semicolon point remains uncertain.
+
+Four separate native checks of the handwritten deletions on 31/037. The initial a of aussi is recovered. The rewritten on a and uncanceled distingué supply local comparisons, while the dense points hatching is explicitly checked.
+
+Five independent native checks on 31/039. Both numerical loss placeholders receive checked source locations, and the initial t of tous is recovered with a local comparison.
+
+Three independent native checks on 31/047. The canceled label is checked as opaque, linéaire is favored using the same-leaf word comparison, and the isolated round character retains its two alternatives.
+
+Four individual native checks on 31/048. Each canceled word retains its favored reading from surviving strokes with the specific masked letters described.
+
+Individual native check of the deleted pair on 31/050, with the following impair enlarged independently for local comparison.
+
+I012 required new visit of I-019817 on 31/055. Fresh native target and separate live à locator confirm the preserved bracket/l and the two previously checked masked portions.
+
+34/170 examiné aux six suppressions actives. Les trois états du titre ont des champs centrés sur leurs lignes respectives. Les deux mots de la réserve provisoire reçoivent des champs séparés.
+
+34/171 examiné aux deux mots de la phrase supprimée au-dessus des diagrammes.
+
+34/172 examiné aux neuf positions actives. Les deux phrases longues reçoivent plusieurs champs, avec maintien de l’incertitude sur avec les homomorphismes.
+
+34/173 examiné au premier toute supprimé devant sa reprise conservée.
+
+34/174 examiné aux cinq suppressions actives. La qualification géométrique finale reste ouverte malgré la reprise ajoutée au-dessus.
+
+34/175 examiné aux six positions actives. Les deux suppressions de la note marginale sont conservées séparément de leurs remplacements ajoutés.
+
+34/176 examiné aux quinze positions actives. Les deux longs segments du premier projet supprimé reçoivent des champs distincts. Les blancs de cette rédaction sont désormais décrits par leurs traces visibles. Les mots qui restent couverts conservent leur incertitude.
+
+Six independent native checks on the canceled lower clauses of 31/058. The d and q prefixes and voir are recovered, with checked descriptions for the opaque qui ending and assez.
+
+Individual native check of the canceled al. on 31/059. The tall l and terminal point are recovered, while the initial a remains masked.
+
+Three independent native checks on 31/065. The on slot is distinguished from the superposed insertion and checked as opaque. The longer deleted word favors faisceau using a same-leaf comparator.
+
+Two individual native checks on 31/066. The long crossed word retains its two alternatives and the fragmentary lower idem receives a checked description.
+
+Two individual native checks on 31/068. The d of donc is recovered using the next-line occurrence. The remaining onc and separate on receive checked loss descriptions.
+
+Two independent native checks on 31/072, rotated 180 degrees. The typed et is recovered by same-line type comparison and the blackened citation punctuation is explicitly checked.
+
+Four individual native checks on 31/075. The et, seul and initial c are recovered. The short de is recorded as checked where its letters merge with doubled deletion rules.
+
+Individual native check of the erased continuation after Alors on 31/079, with the left word boundary separately enlarged.
+
+34/177 examiné aux cinq suppressions actives. Les champs sont centrés sur les anciens mots, distinctement des reprises conservées. Les corps recouverts restent ouverts.
+
+34/178 examiné aux sept suppressions actives. Le début de la rédaction supprimée et les vertus dites ont chacun plusieurs champs. Les petits mots couverts par des reprises restent ouverts.
+
+34/180 examiné aux six positions actives. Le blanc avant les points de non-lissité reçoit une description des traces. La reprise correspondant reste dans son état déjà revu.
+
+34/181 examiné aux quatre suppressions actives. L’article devant hom est vérifié séparément de la reprise un immédiatement précédente.
+
+34/183 examiné aux cinq anciens mots de l’appendice. Les qualifications pro-groupe, profini, analytiques et topologiques sont gardées dans leurs suppressions respectives.
+
+34/185 examiné aux deux positions actives. Le blanc de la rédaction initiale reçoit une description limitée aux traces conservées. Les autres incertitudes déjà revues restent hors de cette allocation.
+
+Individual native check of the canceled fragment on 31/083, retaining its unfinished form and terminal dotted i.
+
+Four independent upright native checks on the reversed typewritten leaf 31/084. Local type samples support t and g, while i and mo remain doubtful beneath overtyping.
+
+34/186 examiné aux deux suppressions textuelles actives. Le blanc avant a un foncteur évident reçoit une description des traces visibles.
+
+34/187 examiné aux deux suppressions actives. L’amorce à pri est conservée littéralement devant la reprise complète à priori.
+
+34/188 examiné aux quatre suppressions actives. La longue proposition reçoit trois champs consécutifs avant les mots leurs propres groupes dérivés.
+
+34/189 examiné aux six suppressions actives. Les phrases initiale et finale ont des champs consécutifs distincts. Les lectures retenues restent à l’intérieur des suppressions.
+
+34/190 examiné aux sept positions actives. La répétition de de groupes est conservée littéralement. Les réserves du bloc supprimé restent ouvertes après examen de leurs lignes et des boucles traversantes.
+
+34/192 examiné aux quatre anciens fragments de la phrase Attention. Les deux premières variantes sont départagées par la longueur et les descentes. Les deux dernières gardent leurs alternatives.
+
+34/194 examiné à l’ancien du avant la notation conservée. Les traits de reprise empêchent de confirmer ce mot court.
+
+34/195 examiné aux deux amorces supprimées du paragraphe 6.15. La lettre d finale de il y a d reste littérale.
+
+34/197 examiné aux trois suppressions textuelles actives. Le blanc de la seconde construction reçoit une description des traces. La variante on ou en reste ouverte.
+
+34/198 examiné aux quatre anciens fragments de la remarque 6.16. La conjonction et reste dans sa suppression distincte du remplacement ou.
+
+34/199 examiné aux deux dernières suppressions de l’allocation. Les champs distinguent les anciens fragments de leurs reprises conservées.
+
+Four separate native checks on 31/085. The bracket is recovered through direct comparison. The singular/plural phrase remains open, and the two heavily canceled insertions receive checked descriptions.
+
+Four individual upright native checks on reversed 31/086. The e-shaped typo remains accentually uncertain, the hyphen favors sous-anneau, et is recovered through local type comparison, and the canceled comma is exposed.
+
+Individual enlarged check of the dimension abbreviation on 31/087. The initial di is visible despite the canceled ending.
+
+Two native upright checks on reversed 31/088. The clipped word ending is kept doubtful at the physical edge, and the possible accent is compared with an independent typed acute.
+
+Individual native check of the canceled en on 31/091, recovering its opening loop.
+
+Two independent native checks on 31/101, using overlapping fields for the longer canceled phrase and a separate field for the final est.
+
+Individual native comparison of the overtyped publisher-name letter on 63/083, with separate o and e specimens from the same line.
+
+Specified I012 recheck of I-019952 on 63/085. Fresh source exposure confirms the unresolved older layer beneath the current heading numeral.
+
+Three individual native checks on 63/096, retaining the pronoun alternatives, narrowing the dotted two-word phrase, and describing the canceled conjunction beneath its hatching.
+
+Individual native comparison of the canceled on est on 126/003 with its later occurrence on the same leaf.
+
+Six individual native checks on 126/005. The unsupported dash count becomes a checked remnant, f and the relation t are recovered, and the overwritten layers remain distinguished from their clear replacements.
+
+Individual native check of posons or pour on 126/008, recovering the initial po while preserving the canceled ending alternatives.
+
+Four individual native checks in the first proposition on 126/010. Separate local witnesses locate the two stability clauses and support the shorter isomorphie ending.
+
+Five independent native checks in condition b and its surrounding revisions on 126/010. The repeated tt and later objets de are recovered through their separate stroke structures.
+
+Separate native checks of the canceled sentence ending and later article on 126/010, preserving each unresolved stroke group.
+
+Three individual native checks on 126/018, distinguishing the overlaid heading numeral and the two canceled words from their nearby revisions.
+
+Two individual native checks on 126/019. The margin abbreviation ds is preserved in its short source form, while the overwritten parenthetical word remains open.
+
+Three separate native checks on 126/030, including overlapping fields across the long canceled phrase and a local prouver comparison.
+
+Individual native check of the canceled preposition on 68/039.
+
+Two individual native checks on 68/040, retaining the compact canceled fragments apart from the current algebraic statements.
+
+Four independent native checks on 68/045. Marginal fields are rotated from the native source for reading. Induit is recovered, the second verb and parenthesized mark retain doubt, and the final count becomes a checked trace description.
+
+Individual native check of the canceled nul on 28/003, distinguishing it from the inserted trivial above.
+
+Individual native comparison of the canceled lisse or tore on 28/005 with the adjacent clear lisse.
+
+Two independent native comparisons on 94/003, using clear local repeats of noeth. and ssi without importing their letters into the obscured canceled forms.
+
+Individual native comparison of the canceled tout module on 94/004 against module earlier on the same leaf.
+
+Three specified I012 rechecks on 94/006. Each has a fresh separate native target. The module and exact contexts are enlarged independently, and the inherited checked readings remain supported by their unresolved cancellation geometry.
+
+Four separate native checks on 94/008. The initial s and final l are exposed independently, while de par is recovered through its surviving letter sequence.
+
+Three separate native checks on 94/009. The hatching receives a checked description, the lower parenthesized 2 is recovered, and the old word beneath aussi is narrowed from its opening e and undotted ending.
+
+Three individual native checks on 94/013, recovering the opening d, the separate qui and the paired tt while preserving the crossed internal letters.
+
+Three separate native checks on 94/016. The terminal citation numeral 6 is exposed apart from the replacement above, the canceled label becomes a checked loss, and the regularity adjective stays open.
+
+Three individual native checks on 94/020, including separate comparison of the overwritten lemma digits and adjoining fields across the long canceled wording.
+
+Individual native check of the canceled rend cette on 94/024, recovering the later demonstrative from its separated t stems and terminal return.
+
+Five individual native checks on typewritten 27/004. The canceled téhorie transposition is preserved, the two older initial i characters are exposed, and opaque marks receive checked descriptions.
+
+Four independent native checks in the upper paragraph of 27/005, preserving the overwritten type layers and the final dotted i of the canceled aussi.
+
+Four individual native checks in the conditions on 27/005, recovering the unfinished cond fragment while preserving the separately obscured formula continuation and label character.
+
+Individual review of the long canceled line on 27/006 through three overlapping native fields, keeping its lower typed layer distinct from the replacement sentence.
+
+Three individual native checks on 27/006, including a local typed-5 comparison and separate exposure of the old text beneath the ment correction.
+
+Three independent native checks in the proof on 27/007. The earlier et is recovered from its offset bowl and t stem beneath est, while the other retouched positions remain unresolved.
+
+Three separate native checks in the remark on 27/007. The canceled type fragment retains its gé order and final u/y layer uncertainty. The handwritten note exposes initial i while its continuation receives a checked description.
+
+Five separate native targets on 27/009, including the lower canceled and upper replacement connexe. Their separate layers remain explicit.
+
+Two native checks on 27/011. The deleted abbreviation is read literally as t. b., with the possible intended t. m. recorded separately.
+
+Three native checks in the canceled corollary on 27/012. The explicit p prefix is retained, and the inserted noun is narrowed to its independently readable di.
+
+Separate native checks of the canceled heading and fragment on 27/013. The heading ends visibly at local.
+
+Three individual native targets in the first proposition on 27/014. The old word beneath connexe receives a checked physical description.
+
+Three separate lower-page checks on 27/014. The initial A of the canceled Alors and the terminal abbreviation caract. are read directly.
+
+Two independent native checks on 27/016 preserve the canceled lexical uncertainty.
+
+Two native fields rotated upright on 27/019. The exposed first word avec is read while the canceled neighboring bodies remain doubtful.
+
+Two native targets on the reversed 27/023, separately rotated upright. The small medial letter sequence in the theorem reference remains open.
+
+Separate native fields for three old phrases on 27/024. The terminal type is read from its exposed letter skeleton.
+
+Three independently enlarged canceled places on 27/024. Exposed boundary words and the adverb opening are narrowed without supplying their obscured middle letters.
+
+Three native checks in the lower canceled argument on 27/024. The two donc occurrences on this page have independent locators and evidence.
+
+Three native checks on 27/025, including the word inside the upper insertion bubble. The two consequently phrases have separate targets.
+
+Separate native checks of the old article and oblique marginal word on 27/025. The margin is enlarged after source rotation.
+
+The two régulier occurrences on 27/027 are compared in separate native fields. The English doubt tracks the remaining source accent uncertainty.
+
+Three separately localized native targets on 27/032 preserve distinctions between canceled words and neighboring replacement layers.
+
+Three native checks on 27/033. The old clause begins on peut, and the following two-descender word supports prolonge or prolonger.
+
+Three individual native checks on 27/033 read premier by its local repeat, the literal abbreviation la car., and Comme.
+
+Three separate native targets complete 27/033. The later insertion is distinguished from the old connector and extension phrase, and the independent p descent is retained.
+
+Two separate native checks in the reduction paragraph on 27/036. The initial c of the canceled abbreviation is read directly.
+
+Two independently localized lower native checks finish cote 27. The g and p descenders identify groupe while its faint article remains open.
+
+The overwritten reference letter on 102/005 is compared with the local typed a. Its raised stroke remains layer-ambiguous.
+
+Three individual native targets on 102/007. The old character beneath the final r of dernier matches an opening parenthesis in direct comparison with both type alternatives.
+
+The canceled word at the right edge of 102/007 is checked against the complete replacement. Its physical clipping is preserved explicitly.
+
+The canceled adjective on 102/011 is reviewed in its own native field.
+
+The canceled qualification on 102/013 remains open after a separate native target and context comparison.
+
+Two individual native checks on 39/003 read the lower anneau and distinguish possible by its two late high stems.
+
+Separate native targets for the canceled condition label and lower-page phrase on 39/003. The old phrase is distinguished from the adjacent insertion and later text.
+
+Three independently localized native targets on 39/006 read vérifier, the canceled enumeration 1°), and donné by their surviving distinctive strokes.
+
+Fresh CP73+ visit for specified I012 recheck I-020306 on 39/007. The current checked reading and status are retained after full-span and overlapping native details.
+
+Two native checks at the top of 39/008. The operation term is narrowed to its common written stem, and the exposed Soit is read independently of its old label.
+
+Three native targets in the canceled lemma on 39/008. The insertion layers remain separate, with only directly exposed boundaries promoted.
+
+Two independent native lower targets complete 39/008, preserving the distinction between the old phrases and their later replacements.
+
+Three specified I012 rechecks on the crossed marginal grid of 39/011. Each receives a fresh independently enlarged band after native rotation. The legacy second and third segment boundaries remain unrecoverable within the ruled crossings.
+
+Two specified I012 rechecks on 39/011 have fresh separate native fields. The live continuation is enlarged independently from the canceled marginal modifier.
+
+Three separate native checks on 39/013. The marginal fields are rotated upright, and the differential label is compared with the explicit d) on 39/015.
+
+Three native checks on 39/014. The canceled submersivity gloss is read literally as grad. tang., while the parenthesis is kept separate from the uncertain Ce.
+
+Four native targets in the differential-operator paragraph on 39/015. The tall initial l excludes une, and the old count is replaced by a physical description.
+
+The final canceled preposition on 39/015 has its own native target.
+
+Two native canceled openings on 39/019. The longer On voit donc has independently exposed letter contours through its thinner cancellation.
+
+Three independent native checks in the lower argument on 39/019. The counted group retains the current checked same-line reading, and visible boundary words are narrowed separately.
+
+Three separately localized native targets finish the canceled reduction on 39/019. The SPS crop is fixed to the three capitals immediately before m=0.
+
+The final assigned cote39 noun on 39/020 has an independent native target. Only its clear looped l is promoted.
+
+90/004, deux suppressions vérifiées sur des champs distincts. La boucle et le retour de or sont soutenus. Le fragment ssi conserve sa difficulté dans la première paire de corps.
+
+90/006, cinq suppressions vérifiées individuellement. Les deux le sont distingués par leurs emplacements avant et après Alors, ainsi que par leurs degrés de couverture. Le premier le et et par suite sont soutenus. Les changements français et anglais suivent la même ligne en séquence.
+
+90/007, six champs de la page dactylographiée examinés après rotation de 180 degrés du repère de lecture. Le fichier source original reste vérifié contre le manifeste avant cette rotation. Les extrémités diagonales soutiennent X. Les cinq blocs entièrement noircis reçoivent des descriptions vérifiées distinctes, synchronisées dans les deux langues. Les deux blocs de la ligne16 sont remplacés successivement dans leur ordre.
+
+Three independent native fields on 62/004. The adjacent stems resolve ttes. The cohomological abbreviation and canceled article retain their source uncertainty.
+
+Separate native visits to the two canceled abbreviations on 62/006. The opening h of hom is legible, with the English uncertainty preserving the unresolved abbreviation.
+
+The two old phrases beneath the 62/006 structural rewrite have their own native fields. The framing insertions and nearby direct-sum notation are separated from the target strokes.
+
+Four separately localized native visits to the final canceled prose on 62/006. The old count is replaced with a source description and et is read. Each surrounding old phrase keeps its documented uncertainty.
+
+Independent native check of the sole assigned nonmathematical phrase on 62/008.
+
+Two individually enlarged portions of the old line qualification on 62/009. The insertion droite relative D is kept separate from both old source fields.
+
+Three separate native targets cover the parenthetical old word, its replacement and the final token. Each uncertainty is preserved after its own source comparison.
+
+The bottom marginal abbreviation on 62/009 has a separately enlarged native field. Its own descenders and terminal point resolve suppl.
+
+Two separate source enlargements on 62/013. The doubled high loops resolve elles. The representability prefix remains doubtful beneath heavy diagonal cancellation.
+
+Three I012 revisits on 62/032 use independently bounded native fields. The long first slot has two overlapping enlargements. Each canonical partial reading is supported again from the new source views.
+
+The two old phrases on 62/034 are reviewed independently. The first is narrowed to the unresolved article and noun. The following descente is legible through its thin cancellation.
+
+Three individual native checks in the first part of 62/036. The fully blackened old group receives a checked description. The delimiter remains open and the d inside endo is separated from the unresolved letters.
+
+Separate native fields cover the two remaining deleted prose groups on 62/036. The dense old band beneath the new equality is explicitly checked.
+
+90/008, quatre groupes supprimés examinés. Le premier groupe Soit et les deux locutions finales sont soutenus. Dans l’ancien blanc, le i pointé est visible. Les deux corps précédents sont rapprochés du tt de90/006, avec un champ comparatif distinct, et tt i reste préféré à et i. Les deux possibilités sont conservées dans les deux langues.
+
+90/009, huit groupes vérifiés individuellement dans le repère tourné de180 degrés. Six blocs entièrement hachurés reçoivent leurs descriptions vérifiées propres, y compris l’ancien partie dont aucune suite de lettres ne demeure distincte. que conserve son vestige descendant initial. Le/La reste ouvert devant corollaire, avec le retour inférieur e favorable à Le. Les remplacements répétés de blancs suivent la séquence des lignes6 et12 dans les deux langues.
+
+90/011, six suppressions vérifiées dans le repère tourné de180 degrés. La première assertion se distingue du groupe supérieur entièrement hachuré, documenté par trois champs. L’ancien8 a son propre champ au chiffre recouvert par9. Les trois blocs illisibles reçoivent des descriptions vérifiées distinctes. La finale du mot normal reste ouverte.
+
+Two I012 rechecks on 62/052 are supported by new individual native fields. The earlier partial and checked readings remain appropriate after the fresh visits.
+
+Three independent native checks on 62/054. The long adjective has two overlapping enlargements, the short group remains open, and the crossed old count is explicitly checked.
+
+Two further independent native fields on 62/054 retain the adjective uncertainty and resolve the canceled dans.
+
+90/015, trois suppressions examinées dans le repère tourné de180 degrés. La descente initiale laisse purement favorisé. Les deux autres groupes entièrement noircis reçoivent leurs descriptions vérifiées propres, sans restitution des lettres couvertes.
+
+90/017, cinq suppressions examinées dans le repère tourné de180 degrés. Les groupes d’abord, le renvoi ancien, sa ponctuation voisine et noethérien sont trop noircis pour conserver ces propositions comme lectures favorisées. Ils reçoivent des descriptions vérifiées distinctes. Le petit à conserve une trace supérieure oblique compatible avec son accent.
+
+90/019, six groupes supprimés examinés dans le repère tourné de180 degrés. Le bref et et la grande suppression de deux lignes reçoivent des descriptions vérifiées. Cette dernière est documentée par quatre champs contigus. Les autres candidats conservent les vestiges précis décrits dans leurs décisions, avec leur incertitude locale.
+
+90/025, dix suppressions examinées individuellement dans le repère tourné de180 degrés. Les couches de noir et les hachures empêchent d’individualiser les lettres des anciennes propositions. Chaque groupe reçoit sa propre description vérifiée, avec remplacement synchronisé en français et en anglais. Les55 entrées attribuées de la cote90 sont maintenant toutes documentées.
+
+The 62/077 label is compared with a native b from the same page. Four independently enlarged adjoining fields cover the long old introductory phrase.
+
+Two native target fields on 62/077 keep the quantifier doubtful and check the old unlocated count after the reference b.
+
+The two words of the separate canceled 62/077 line have distinct native fields. The first p is legible, with the remaining lexical readings left open.
+
+The marginal article on 62/077 is checked in a separately enlarged field from a native image rotated before cropping.
+
+Separate native fields distinguish the old words from the inserted que de and cover the final old phrase on 62/077.
+
+Three final individual source fields close the assigned 62/077 prose. The two dotted stems resolve ici, while the old band beneath the inserted a receives an explicit checked description.
+
+56/006, six suppressions examinées sur leurs champs individuels. II et et groupe de Weyl sont lus. La séquence entre eux est soutenue dans le premier blanc. Le petit groupe de l’ajout manuscrit final est décrit comme indéchiffrable. Les changements de la longue ligne5 sont synchronisés successivement dans les deux langues.
+
+56/008, six suppressions examinées. La comparaison directe du premier caractère barré avec le m de même et le n de n’en sur cette page favorise ne, sans fermeture du doute. pas et en question sont soutenus dans les lignes tapées. Les deux groupes entourant Exp XI dans l’ajout inférieur reçoivent des descriptions vérifiées distinctes. Le champ marginal Exp. est tourné de90 degrés dans le sens horaire après agrandissement.
+
+56/012, six suppressions vérifiées. facile est lu, du Exp N°5 et vraisemblablement sont soutenus. La grande verticale près de V couvre l’emplacement éventuel du I. La reprise voisine de pourraient masque sa terminaison, et tous conserve ses corps bas couverts. Les champs du renvoi du Exp N°5 comprennent son début et sa fin.
+
+Separate native fields check both canceled phrases on 62/078. The low bodies and single middle upright resolve Le nombre de pôles.
+
+Two independent native fields on 62/080 retain the canceled introductory words as uncertain after comparison with their surrounding insertion and equation.
+
+Separate native fields cover both canceled phrases in the alternative computation on 62/080. The low-contrast source leaves their complete wording open.
+
+The final two old groups on 62/080 have native fields, with two overlapping portions for the coefficient phrase. Its article le is legible.
+
+Two individual native checks on 62/081. The old number is explicitly checked. The old noun is compared with a clear native occurrence in the same sentence.
+
+The sole assigned 62/082 prose word has its own native enlargement, distinct from the adjacent replacement zéros.
+
+The small overwritten letter on 62/085 is independently enlarged, including its accent region.
+
+Two independent fields on 62/093 separate the old words from their replacements. The capital D is legible in the second group.
+
+Independent native check of the final old letter on 62/093, preserving the a/e distinction at its covered joining stroke.
+
+The final assigned cote62 prose target is checked in its own native field on 62/096.
+
+Two independent native fields cover the assigned old letter and abbreviation on 40/002. The lower field includes the original writing beneath the separate insertion.
+
+Three individual native fields on 40/003 cover the two overlapping old phrases and the later canceled demonstrative.
+
+56/018, treize suppressions examinées indépendamment. La dimension quelconque appartient à la ligne inférieure et la première substitution artinien à la ligne supérieure, avant la substitution finale à droite. Leurs champs sont alignés sur ces deux emplacements. Les six anciens numéros, recouverts chacun par un 1 manuscrit, reçoivent six descriptions vérifiées propres. L’ancien noethérien, et et les sont également décrits comme indéchiffrables. La pagination48/58 et le s final restent ouverts.
+
+56/023,029,033, six suppressions examinées. Les champs des pages023 et029 utilisent une rotation de180 degrés après vérification de la source. essentiellement, max et si sont soutenus. Le dernier s de033 est masqué contre le bord photographié et reçoit une description vérifiée. Les37 entrées attribuées de la cote56 sont maintenant toutes documentées.
+
+40/005–006, six suppressions examinées sur leurs champs natifs propres. en ce, homogène, voir et le fragment g sont soutenus. La petite locution entre parenthèses et unitaires, à l’extrémité de la première ligne, conservent leurs difficultés locales.
+
+40/008–010, cinq suppressions examinées. ni et Alors sont soutenus. Les trois champs du long groupe autour de fibrés principaux conservent la difficulté du mot médian sous l’insertion. Les deux points superposés de010 favorisent la ponctuation parmi les deux propositions héritées.
+
+40/012–013,017–018, cinq suppressions vérifiées séparément. Le label couvert de013 reçoit une description vérifiée. Les deux longs groupes de017 sont chacun documentés par deux champs. l’augmentation est lu et l’anneau des opérateurs est soutenu. La différence de hauteur des deux lettres finales de018 favorise et.
+
+Independent native review of the two-word cancellation on 128/002, resolving stable par.
+
+Independent native check of the short canceled group in the first line of 128/003.
+
+The old subpart label on 128/004 has its own native field, resolving the written b and point.
+
+The tightly written bottom note of 128/005 is checked from its own enlarged native field, separating the two adjoining text levels.
+
+Independent native field on 128/006 resolves the canceled noun complexe from its p descender and following l.
+
+The old 128/008 token is checked in an expanded native field with a separate neighboring letter-form comparison.
+
+Three independent native checks on 128/009 include adjoining fields for the old two-count continuation, now represented by a checked description.
+
+Two separately localized native fields on 128/010 check the old count and review the following canceled verb.

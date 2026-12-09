@@ -787,3 +787,75 @@ On 74/085 the earlier series identified an editorial percent sign hiding substan
 ## Checkpoint 63 incoming messages
 
 The designated incoming folder was listed at 06:06:04 UTC on 9 December 2026. Its 23 files remain messages 001–023. No higher-numbered message or closing package was announced. Message 023 addresses the earlier session, as the continuation prompt explains. Its prior disposition is retained and this continuation proceeds.
+
+### Right-edge subscript on 77/016, IV-000712 and IV-001863
+
+2026-12-09T06:13:17.269030+00:00. IV-001863 preserves the literal terminal subscript as \unsure{2|3} on 77/016 line 10. Its right outline meets the photographic edge. Substitution of e₁ in ζ⁻¹(f₁−e₁) puts the last coefficient on f₃ but cannot identify the lost outline. The original IV-000712 inference and its paired edit remain in the dated history. See closeups/IV-001863.jpg.
+
+### Further labels on 77/144
+
+INC-000021 is queued immediately before IV-001975, following the first label at IV-001974. Eight further underlined capitals on lines 7,13,17,29,31 are being inspected in distinct native windows, in the original order of the page. Their differences from the paired transcription will receive individual EXTRA entries.
+
+## Successor readings in the active change records
+
+The after fields of IV-001092 and IV-001308 now carry the checked inner annotations decided by IV-001093 and IV-001309. IV-000712 and IV-EXTRA-000011 had subsequently been reversed by IV-001863 and IV-001570. Their active after fields now name the surviving readings. The exact former French, English and EXTRA records are preserved in the corresponding check-event outcomes, alongside the reasons for each refinement or reversal. The page text and the decision count follow the already committed readings. The supplied finish checkers retain their original code.
+
+## Adjacent corrections in the INC021 records
+
+The source factors of IV-EXTRA-000079 and IV-EXTRA-000081 were correctly changed from G to Delta. Their saved arrow contexts also included the target factors, which the following individual entries then corrected. The two paired change records and EXTRA entries now use their exact own-factor replacements. Their complete original contextual records are preserved in the check events. The native readings, page text and decision totals follow the already applied individual corrections.
+
+## IV-002326 compound-line targeting
+
+The initial source-only crop of the compound line showed its existential assertion. The historical flag then identified the lower inserted operator as the actual concern. The new native target windows show its raised2 and lowered dotted lambda. This target-specific magnification followed exposure to the historical claim. The decision will state that limitation explicitly. The initial observation and the additional native evidence are retained in the staged source note.
+
+## Ordered decisions and parallel source preparation
+
+The coordinator applies each decision and its paired source changes in the prescribed tier, mathematical priority and file order. Native inspection and provisional recommendations for disjoint ranges of the current tier can be prepared concurrently. These prepared files enter the coordinator’s ordered queue, receive their final mathematical review at that point and acquire decision credit only when the exact remaining prefix is committed. This permits the source preparation already used in this continuation to progress across the available readers while retaining a single ordered authoritative ledger.
+
+## IV-002119 margin targeting
+
+The initial source-only window localized the adjacent main trace-product formula. The exact NB margin designated by the compound source context was individually inspected after the locator-only historical record and current transcription had been opened. The source-comparison note records that timing. The two u/U bodies have compatible shallow forms, and their physical case difference is unresolved. The mathematical identity uses the same variable in both positions. The detailed note is in records/reading_batches/IV-002109_002115_002126_SOURCE_COMPARISONS.md.
+
+
+## IV-002167 containment statement
+
+On 9 December 2026, the initial individual source-only inspection of 83/157 covered the quotient described as monogène, the tensor translation module and the inserted product of the t_i. Page navigation was also viewed. The historical report was then opened. The individual window on the exact verb contient was located and read during that later comparison. Blinding at that precise verb is therefore limited. The genuine original seen note is preserved as “Quotient is monogène; tensor Aᵢ⁰ and inserted t₁…tₙ appear above.”
+
+All rectangles below refer to the verified original 83/83_scan157.jpg and use x0,y0,x1,y1 at native scale. The displayed windows were enlarged by the recorded factors.
+
+| Observation timing | Saved window | Native rectangle | Display scale |
+| --- | --- | --- | --- |
+| Before historical report, quotient | records/reading_in_progress/IV-002167.jpg, also closeups/IV-002167_quotient.jpg | 934,1026,1536,1135 | 1.1595 |
+| Before historical report, tensor module | records/reading_in_progress/IV-002167-b.jpg, also closeups/IV-002167_b.jpg | 1050,894,1345,1019 | 2.3661 |
+| Before historical report, inserted t-product | records/reading_in_progress/IV-002167-c.jpg, also closeups/IV-002167_c.jpg | 1277,826,1612,927 | 2.0836 |
+| Before historical report, quotient tensor | records/reading_in_progress/IV-002167-d.jpg | 731,1036,1083,1137 | 1.9830 |
+| After historical report, contient | closeups/IV-002167.jpg | 708,913,1064,1026 | 1.9607 |
+
+The later crop clearly supports the literal containment verb. The characteristic-two counterexample tests that source assertion. It supplies mathematical evidence independently of the earlier image observation and cannot restore a blinded individual reading of the verb.
+
+The fourth pre-comparison window is also preserved permanently as closeups/IV-002167_original_quotient_tensor.jpg with the same rectangle and scale.
+
+## Native localization refinements at IV-002197, IV-002203 and IV-002206
+
+Recorded 9 December 2026 at 07:36 UTC. The original source-only observations are preserved. For IV-002197 the initial short observation transposed the words pushout and pullback. The native prose says image inverse with lambda id-F, followed by image directe with lambda id-E. The decision states that refinement explicitly.
+
+For IV-002203 the first source-only windows selected the adjacent flatness paragraph. The exact diagonal margin was first individually inspected after the historical claim and current transcription had been opened. Later native windows and a second ink-only reader establish the physical target. The written larger codomain tensor E is legitimate after composing the kernel maps with the inclusions. The likely mathematical flag identifies the kernel-component interpretation of the passage and its natural tensor E-zero codomain.
+
+For IV-002206 the initial source-only window isolated the later boxed coefficient. The exact first epsilon equation at source line18 was individually localized after the historical reader flag and current transcription had been opened. Both coefficient occurrences had also been compared in neighbouring source preparation. Their internal overdraw remains unresolved. The first occurrence is preserved by paired checked unreadable markers, with intended value1 confined to the mathematical flag. IV-002207 handles the separate boxed occurrence. The timing and evidence are retained in records/reading_batches/IV-002195_002197_002203_002206_SOURCE_COMPARISONS.md.
+
+## Exact-locus refinements during IV-002267–002286
+
+The original source-only observations are preserved. For2267 the first windows selected the neighbouring power formula, with the exact underbrace first captured after historical comparison began. For2271 the intersection was source-first, while the later codimension sentence was individually captured during comparison. For2275,2280 and2283 the exact inserted equivalence, functor evaluation and final relation were individually captured during comparison after the initial windows had shown adjacent material. The2267–2286 decisions and records/reading_batches/IV-002267_002286_SOURCE_COMPARISONS.md state these limits explicitly. The source-only observations were not rewritten to imply earlier inspection of those exact spans.
+
+Future neutral preparation uses the TODO mark and current transcription to locate the entire compound source span, including all formula rows and margins, before opening historical evidence and proposed readings. This coordinator-approved localization change is intended to keep each actual claim's physical locus within its individual source-first evidence.
+
+
+INC-000024 is queued before IV-002306, tier3math. Native79/013line11has equality in the special-face definition, independently recorded before the historical claim was opened. A separate exact sign window confirms two parallel bars joined on the left. The paired replacement and its source comparison are staged in extra_INC_000024_prepared.json. No original TODO credit is assigned to this additional locus.
+
+## IV-002484 opening direction in the initial observation
+
+The initial source-only note called the containment sign left-open. The native image has its rounded turn at left and opens at right, giving G_s contained in G_s₀. The provisional decision corrects that directional word and retains the original note. Its mathematical flag reverses the written inclusion, with the explicit homogeneous affine-group counterexample.
+
+## Existing uncertainty records aligned with their source markup
+
+IV-001172 retains the native bij opening and now describes its unread abbreviated ending with a checked annotation in both languages and indecipherable status. IV-001344 now quotes its actual uncertainty-wrapped drawing in the reading field, preserving the existing overlay question. IV-002207 now classifies its checked unreadable coefficient as indecipherable. The exact preceding records and reasons are preserved in their check events. The authoring commit tool now requires an actual unsure annotation for an open decision. The supplied finish checkers retain their original code.
