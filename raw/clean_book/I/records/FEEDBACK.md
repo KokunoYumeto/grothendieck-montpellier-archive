@@ -3583,3 +3583,563 @@ On45/032,05/img05_7 prevents completing a cancelled letter,06/img06_8 requires r
 The026 private review actually displayed guides07_7,15_1,07_3,05_7,06_8,08_4,16_2 and19_2 after reading their relevant entries. These comparisons distinguish continuous and separately tailed letters, mixed positions, cancellation strokes, attached small marks, compressed word skeletons, script forms and separate word groups. They do not supply a hidden literal or settle026 before its packet is finalized. The029 root peer viewed only its two initial-target windows and the own-page comparator; the comparator filename was provisional and its displayed word was explicitly identified as idéaux.
 
 The live support, trace target and quotient twist are covered by the existing 34/073 reading flags. The discarded symbol before the live Galois group reads k; two heavily overwritten underlayers remain explicitly unread.
+
+The canceled repetition of the ambient projective space is plausible. Both indices remain uncertain under the crossing.
+
+The name of the compositum reads capital L. The projected image of C is compatible with the canceled first line, whose connector is indistinct.
+
+A possible canceled de before the description of the pullback remains open.
+
+The quantified prime and a canceled pi can be restored. The canceled connective phrases, the middle stroke of the inclusion sign, and a possible initial H remain uncertain.
+
+29/067. The rising arm survives separately. Following the other stroke left into the cancellation leaves the putative X open. CS05 and CS07 kept the argument distinct from its overlay.
+
+29/083. The sheet places prose o, raised o, and lowered o close enough to compare the same typewriter at its native scale. CS06 helped distinguish the repeated typeface from a pen circle. The crossing underneath the new V remains hidden (CS15/16).
+
+29/084. The leg and horizontal bar were compared with the handwritten geometric point above. The overlaid lower strokes still prevent a diplomatic reading of the letter.
+
+29/087. The long vertical runs through both occurrences of si. Following the target independent of that crossing resolves its letters. Splitting the lower parenthesis into three native crops keeps the clear T prime while retaining both compressed groups.
+
+The canceled prime condition and the abandoned rank statement can now be read. The separate issue with the unspecialized procyclic target is already recorded.
+
+The surviving letters of the heading and three crossed discursive groups leave their existing alternatives open. Existing flags address the local cohomological degree and the target of the inertia-index statement.
+
+29/104. Prefix auto follows the letter bodies in heavier ink. A separate level strike on et provides a contrasting cancelled word. The tiny cap over Z and the abandoned group before the formula remain unresolved.
+
+29/105. Turning the lower diagram restores its written orientation. Pi has two separate legs; the scope of its dark fork remains open. The scratch strokes across the upper exponent resemble those used to cancel the E farther right, and still obscure the original body.
+
+The quotient hypothesis is U acting trivially on E/Eᴜ. The duplicated canceled E is plausible, with its nested illegible alternative identified separately at the same mark.
+
+The corrected geometric construction is consistent with the canceled starts. The small extension index under the overwriting remains undetermined.
+
+I012 rechecks of both canceled starts on 34/097. The formula lower on the same sheet supplies an independent native comparison for the prime; the letter below it remains unresolved. Both current French and English lines stand.
+
+The two canceled starts before the Kummer identification and the induction embedding remain open.
+
+29/111. The order of the descended g and ascended l discriminates régulier from intègre even with the low bodies crossed. A hook and descender recover the isolated f in the surface diagram. The following index and the lower diagram label remain unresolved.
+
+29/117. The two cancelled superscripts have differently shaped debris. Live typed prime witnesses do not recover an individual tick from either. The third cancelled layer overlaps typed crosses and an independently drawn curve.
+
+29/119. The typewriter places apostrophes above the x-height of cancelling crosses. Several signs of the discarded equivariance formula and the separate prime later on the leaf are recoverable. Two interior type cells still resist assignment.
+
+The minus preceding d in the restriction coefficient is directly visible. The two levels of parentheses in the neighboring crossed coefficients cannot be separated consistently. The existing degree-shift flag covers the live composite.
+
+The two proposed mu subscripts have different ink, both covered by the later lambda notation. The high loop in the abandoned connective does not independently establish les.
+
+The negative twist follows from the exterior-product calculation; the sign in the canceled marginal trial and the parentheses of its two neighboring versions remain uncertain.
+
+29/158. Native margin fields were turned clockwise so that the two successive corrections could be traced independently. Neither the earlier connectedness adjective nor the overwritten second object is fully recoverable.
+
+29/159. The full parenthesis distinguishes inserted pen strokes from the lower discarded formula. The longer cancellation farther down leaves the written object after the arrow unresolved.
+
+29/166. The same hooked right leg and space below the upper bar appear in the cancelled pi and the nearby live denominator. The second erased cluster shares too many joins with its cancellation to recover its original character.
+
+The summed map’s second-star label follows from successive internal references and the shape of the two strokes. The colon after the abandoned f is separately visible.
+
+29/133. Compared both abandoned expressions with the repeated functor notation. The short ending of the first and the middle shaft of the second coincide with the cancelling strokes.
+
+29/167. The middle margin line was located afresh on the whole note and turned into its reading orientation separately from the live comparison on the main page.
+
+29/169. Independent neighbouring lettering isolates the bounds of the cancellation. The old character itself still has shared interior strokes.
+
+29/171. The two annotations under the limit, the two different struck table cells, and the formula argument were localized individually. Raking hatches hide different features in each. The accent-like tip, visible endings and unstruck S were kept out of the uncertain portions.
+
+29/179. The older opening, raised component and trailing word have separate unresolved boundaries around the confirmed S.
+
+29/182. Overlapping fields follow the long struck sentence line by line. Its rounded G and concluding qualification remain separately readable after the heavily crossed initial wording.
+
+The sheet-wide diagonal is distinct from a possible local cancellation of Donc. The two tiny star-like marks were compared with both star/tick examples, preserving their separate alternatives.
+
+Book I 34/108, line 35. In the canceled Leray argument the author wrote a union although the open complement was defined on 34/107 as the complement of the union of the divisors. The full forms retain the draft and identify the discrepancy.
+
+29/184. Each of six small labels was enlarged independently, with nearby forms and arrows checked separately. The graph contains clear examples of A, E, F, b and t, but each targeted label also has a local feature absent from its closest comparator.
+
+29/186. The raised dot and following horizontal separate on the native enlargement. Only the index i could be recovered from this longer cancelled phrase.
+
+29/187. A detached acute, the low second letter, and the taller t of the neighboring et distinguish the abandoned sé. The independent overwritten glyph in the second condition stays unresolved.
+
+29/211. The terminal crossed group and the preceding live numeral were enlarged separately. Neither numeral order nor the suggested v supplied the missing vertex.
+
+29/214. The brace annotation, crossing relation and terminal subscript are separate local features. A comparison with the clearer digits elsewhere on the page did not recover the final index.
+
+The canceled Gysin formula was checked against the fresh statement on 34/111. A supported group in U itself would have empty support. The two different inverse twists in the last formula are distinguished and the older overwritten exponent remains open.
+
+The short abandoned opening on 34/111 was checked independently of the clearly recopied Gysin sequence above it.
+
+127/005. The raised notation of the neighbouring U was kept separate from the crowded cancelled qualification.
+
+127/015. The rightward exit is distinct, while the subscript’s central junction still cannot be allocated.
+
+127/018. The parenthesis in the inverse-limit formula is a distinct later stroke; the other cancelled argument occurs in a separate formula above the rule.
+
+33/020. The previously reported overlap with I-006068 is retained as locator information only. This fresh crop inspected the earlier crossed layer itself.
+
+In the canceled reminder the induction open is made from X before removing the last component.
+
+The root variable maps to b_i, and its m-th power is the base parameter a_i. The distinction survives in the rewritten construction.
+
+The added arrowhead cannot be separated from a local crossing. The already recorded degree-one discrepancy in the upper right term is independent.
+
+The subscripts distinguish each principal component from the product defining their union. An abandoned verb after the boxed equality is ambiguous.
+
+The canceled decomposition still ranges over all r components before the r-th coefficient is split off. The preceding Gysin class comes by restriction from D_r on X.
+
+127/006. Two separately dotted groups and two high terminals give a bounded reading for the scratched phrase after Y. The independent hat in the neighbouring cancellation is now explicit in both editions, apart from its proposed base and unreadable neighbours.
+
+The two overwritten cover decorations were read independently. The first has two lobes and the second is flatter.
+
+On 34/121 the clean second formulation gives n as the (nu+1)-st power of ell. The overwritten quotient preceding it is retained as a canceled draft. The inverse-limit product on the right supplies an independent index check.
+
+The restarted paragraph supplies a clear sense for the canceled introduction but leaves individual covered letters indistinct.
+
+The inner alternative and the separate trailing scrap after mu-m were located individually. The possible (X) is retained as an outer reading.
+
+100/044. The two native halves of the underlining were compared with both types in the same typescript.
+
+100/046. The mark following the second image operator is present but its rays are unresolved.
+
+42/006. The proposition’s canceled initial capital is distinguishable by its size and descenders.
+
+55/004. The canceled letter before the lower zero is legible as A.
+
+55/011. Distinguishable sorts in the first cancellation were matched to surviving text. The later heavy overtyping leaves three separate formulas unresolved.
+
+55/017. A long descender distinguishes the old terminal y from ux in the insertion above.
+
+49/005. All three discarded notations were compared with the retained direct-image and differential formulas.
+
+31/003. The local unambiguous implication notation supplies a same-page comparison.
+
+31/013. The legible power is outside the uncertainty wrapper; the canceled conjunction remains open.
+
+31/016. The typed x-filled cells and line-throughs were compared with the distinct revised signs.
+
+31/018. The canceled first line has a typed gap; a later implication on the same page is intact.
+
+31/025. The early expression for cohomology breaks off after the comma; the uncanceled next line supplies the full group.
+
+31/029. The positivity bound on p is legible; five separate older amendments retain unresolved strokes.
+
+The revised monodromy argument distinguishes trivial action on the associated graded from unipotent action on the filtered abutment.
+
+The overwritten adjective was compared with its AR-qualified replacement in the same theorem.
+
+The canceled upper sum is unfinished after its final opening parenthesis. The complete sum lower on the page has a separately flagged arithmetic slip under EX-I87-34-127-SUM.
+
+On 34/127 line 39 the canceled triangular-number computation starts at 1 and ends at q+1. The diplomatic equation remains on the page, with the actual sum identified in each full form.
+
+31/036. The loop and endpoint arguments were checked against the two distinct spaces and the classes of projected paths.
+
+31/037. The parentheses favor the path pair in the canceled opening.
+
+31/047. The old coefficient after gamma is blackened; the descender after Hⁱ(k,G) favors the discarded prose connective.
+
+31/048. The complete uncanceled H and barred k were compared to the canceled fragments.
+
+31/049. The isomorphism in the previous line supplies the local hand comparison.
+
+31/050. The braces in the trivial intersection can be separated from their overwritten contents.
+
+31/052. The crossed-over name of the base field is legible.
+
+31/055. New full-resolution recheck of the initial canceled notation; the previous checked uncertainty still matches the manuscript.
+
+31/058. The two phis and the prime after the second are clear at the end of the first canceled run. Their later repetitions have different surviving strokes.
+
+The dark seriffed I is part of the canceled draft. The actual comparison concerns the action of P on the nearby-cycle sheaf.
+
+The old heading under the first diagonal group cannot be reconstructed solely from the new title.
+
+The rewritten label (1.1.1) locates the canonical morphism, but the first numeral of its old reference remains covered.
+
+The two physical portions of scan 132 were read together. The old stalk parentheses are independently visible on each side of the sheaf; the damaged older equation tag is distinct from the clear labels below.
+
+Scan 133 distinguishes the inverse limit defining the strict local open from the second inverse limit after passage to the geometric generic fiber.
+
+31/059. The discarded index and the two live component numbers were separated on the native image.
+
+31/061. Two distinct remnants of the deleted field inclusion were compared with the boxed formula above.
+
+31/065. The full run i, lowered sign, left delimiter and G was compared with both neighboring direct images.
+
+31/068. The later p−q restatement was checked against the source; the existing I-001972 flag identifies the mathematical slip.
+
+31/079. A single low dot is distinct from the rule through the abandoned cohomology notation.
+
+31/083. The older upper bound is retained as uncertain after comparison with q=1+d above.
+
+31/084. The overtype was examined upright, with the uncanceled G(S) immediately above as comparison.
+
+31/085. The erased supremum and +1 are separable from the remaining uncertainty in its relation and second argument.
+
+31/086. Rotated native fields distinguish the newly penned i and E from typescript underneath.
+
+31/088. The erased second capital was compared to the live indexed H to its right.
+
+31/090. The H at the start of the canceled Gysin formula survives independently of its modified indices.
+
+The small annotation on the discarded square reads pas cart. The generic-point labels in the two layers have been checked independently.
+
+The first draft of the subject on scan 136 names S₁; the rewritten sentence distinguishes its generic fiber.
+
+A distinct short bar survives on the discarded sheaf Phi below the long canceling stroke. The two overwritten verbs have different amounts of surviving ink.
+
+The surviving Gysin degree and Tate twist agree for codimension d+1. The separate textual slip on line 21 is already documented in READING_FLAGS.
+
+63/012. The circled 4 and 5 on this leaf provide independent comparisons for the obliterated proof label.
+
+63/036. The change from plus to minus in β₈ is visible; six smaller coefficient and differential remnants were checked against the live formulas.
+
+63/037. The amended relation at C₁₇₂₈ is visually denser than adjacent equals signs.
+
+63/038. The canceled two-coefficient expression retains the paired sign, second index and closing parenthesis.
+
+63/069. The canceled denominator factor was checked by adding the two fractions; the bottom start has a separate doubtful relation.
+
+63/071. The second canceled parenthesis and the old omega are separable from the unresolved raised digits.
+
+63/073. The two obliterated operators in the expansion leave black rectangles. The next pairing and conjugation computation determine the likely signs, recorded in two notes.
+
+63/096. The quotient-group notation survives unevenly under the cancellation; the final abbreviation and the first denominator remain doubtful.
+
+The coefficient subscript agrees with ν in the adjoining expression. The two corrected nodes of the Gysin square retain different amounts of their old lettering.
+
+The canceled equation tag belongs beside specialization. The paragraph number supplies context without restoring its erased strokes.
+
+The first marginal threshold uses n. Its single shoulder can be compared with the second n on the same slanted line.
+
+Only the beginning of the canceled modifier after l’hyp. is recoverable.
+
+The marginal-height canceled phrase introduces the characteristic-zero case before its full reformulation.
+
+The first discarded Vη is distinguishable in the complement line; the prime on the second V and the two base-change letters remain uncertain.
+
+The two old special-fiber labels remain distinct doubts. Both the barred point above and the subscript at the start of the list were enlarged.
+
+The first description of derived sections with inertia leaves the earlier subscript uncertain.
+
+The marginal inequalities have been rotated into writing orientation. The numeric 4 and the abandoned inertia notation are visible in separate fields.
+
+The possible old arrow is canceled before the statement of the inclusion used in the following triangle.
+
+126/005. The two projection labels were compared at native scale.
+
+126/019. The projection index has the contour of a single dash. The verb in the already canceled lemma is itself legible.
+
+126/030. The raised insertion guide passes above the doubtful symbol without settling it.
+
+68/038. The crossed index of the double series includes a legible i+j. The initial portion remains marked.
+
+68/040. The dark terminal sort was checked beside the separate zero after the commutator.
+
+68/045. The marginal qualification has two plausible segmentations.
+
+28/004. The canceled parenthetical X is intact even though its qualification remains uncertain.
+
+28/007. The old subgroup name before Q is one looped character; its two-letter interpretation is excluded.
+
+The strict-depth inequalities in 5.3 distinguish the old terms in the two cases and the separate definition of m-prime.
+
+A slight prime is separately visible on the first overwritten X of 152, so its reading is stronger than that of the cohomology argument below.
+
+The canceled set of allowed primes can be compared with its explicit statement in the theorem on the following sheet.
+
+The old X and the beginning of V(h) are visibly separate at the left of the local cohomology equation.
+
+The sign of the acyclicity degree can be checked directly against the equivalent inequality on the same leaf. The short residue-field abbreviation remains doubtful.
+
+On 157 the two alternatives at the end of (6.1.1) share the same deleted ink; the tighter second crop records what remains unreadable.
+
+94/003. Both overwritten representing objects and the canceled subscript were inspected separately. A is legible at the end of condition (iv).
+
+94/006. New native rechecks traced the crossed phrase over three adjoining fields and the quotient immediately after the slash. Both previous checked readings stand.
+
+94/008. Four separate replacements in the local-family argument. The pale earlier A survives behind N in F(N).
+
+94/009. The superscript of Tor supplies a direct local control for the canceled ring in its first slot.
+
+94/013. The two canceled Hom arguments independently retain the tensor sign and terminal M. The additional parameter letter f is legible.
+
+94/015. The subscript U is independent of the overwritten ring letter.
+
+94/016. The proposed g was compared with the unaltered f repeated immediately afterward.
+
+The two separate attempted RΓs occur at a tensor-product vertex and at the underlying complex. The geometrical arrows were checked in the inset separately from that triangle.
+
+The old Vₛ is distinguishable in the crossed prose formula. The later triangle prints the ambient V clearly while its erased predecessor remains ambiguous.
+
+The first derived pushforward calculation was checked against its repeated version on the same sheet.
+
+The two paired Poincaré-duality statements have different dimension thresholds. Visible n≥2 at the end of the old upper condition is stronger evidence than the obliterated lower threshold.
+
+27/005. The overwritten point beneath e is fully blackened. The letters of the discarded morphism and membership relation remain uncertain.
+
+27/011. The superscript of the crossed Hochschild expression is a dotted i.
+
+27/012. The bar of the generic closure is separately inked. The earlier placement of réd remains uncertain.
+
+27/018. The canceled suffix of the boxed decomposition touches the frame.
+
+27/023. The original is upside down. Upright native comparisons isolate iii in the earlier numeral before (x).
+
+27/025. Parentheses around the scalar field are visible on the first line. F_p is legible at the start of the next crossed term.
+
+In the introductory canceled notation the p has no separate prime. The sign p-prime used in the definition below is clear.
+
+The isolated cancellation after the field name is consistent with K but too dark to identify its arms independently.
+
+The first rewrite copies the domain I of the split action. The third discarded mark is a distinct exponent on the outer automorphism term.
+
+The earlier base-point qualification and the separate canceled marginal line were checked at their individual positions.
+
+The two obliques of the canceled X are distinguishable from the shorter erasing stroke.
+
+Independent comparisons on 171 show matching U shapes and matching capital P shapes in separate nodes. The fiber-functor point is a-bar.
+
+The discarded point label near (K) is supported by the xi shapes in the base-point discussion.
+
+The crossed torsor qualification and proposed name of its structural group occupy two different lines. The separate issue in the Sylow argument is already flagged.
+
+27/029. Each of eight overwritten rank annotations was checked separately. Three have a distinct rho with a doubtful subscript. The full aff subscript can be compared on the same sheet.
+
+27/032. The superscript t of the abbreviation for localement is visible above the c.
+
+27/033. The canceled phrase before “de n” has a single looped ell with space on each side.
+
+27/036. The lower independent n-torsion expression supports the crossed designation without recovering the hidden letters.
+
+102/005. The overtyped second index retains the two baseline serifs of i.
+
+102/007. The printed x is legible. Its probable use as a deletion sort is recorded separately from its shape.
+
+102/013. The form before F in the abandoned heading was compared with the subsequent enumeration of both sheaves.
+
+The canceled reference to all of I is followed by the actual P-invariance used to descend the surjective presentation.
+
+The proposed section value precedes the rewritten existential quantifier in the account of normal crossings.
+
+The inverse-image list and the abandoned phrase on the flat families were checked at distinct positions.
+
+The small superscript is above the ambient X of the Bertini step; it is distinct from the retained (1) on the hyperplane section.
+
+The two canceled ell subscripts can be compared directly with the indexed factors in the tame product.
+
+The tame inertia map has coordinate functions nᵢλ. The first display describes a tuple; no sum was silently supplied.
+
+The two separately deleted analytic-envelope designations precede the clear π-an. The last one on the map is a third, independent occurrence.
+
+The two earlier Lie-algebra names and the completed g-alpha family are distinguishable in the long struck formula, with some indices still uncertain.
+
+The long reduction on the opening lines was inspected in two native fields, including its continuation.
+
+39/003. The beginning of the discarded algebra specification and the ending of the old ideal definition are legible.
+
+39/006. The subscript 0 and the group A-forme survive the separate cancellations.
+
+39/008. The projection is p. A canceled differential T(i) and the outer letters of T(X)_0 are visible, while the phrase below the product decomposition is effaced.
+
+39/011. Six old-ID rechecks from fresh, manifest-matched native fields, including two separate positions in the crossed marginal grid. The calligraphic A already retained there remains visible.
+
+The old superscripts after the first Lie argument and above the second G were checked in separate enlarged fields.
+
+The live projective limit is unambiguous, while the overwritten operator immediately before it retains two plausible readings.
+
+The first π of the attempted equality with G(Qℓ) can be recovered. The decoration of the later quotient symbol is less clear.
+
+The old capital at the right edge and the disputed words after the center of G-prime require independent readings.
+
+The parallel analytic and algebraic rows give different evidence for their overwritten Lie arguments. Their group symbols were not accepted together.
+
+The unidentified mark sits below the horizontal chain; the identities on the next line do not name its arrows.
+
+The index of the canceled finite-type phrase was checked against the indexed X on the previous line.
+
+The old standalone capital Π is relatively clear, while the case of the canceled Π₁ or π₁ before X remains uncertain.
+
+The two old integral coefficients on 197 have independent upper and lower shelves, and the crossed tensor product describes the rational Tate module.
+
+39/013. The exponent spells N+1. The differential operator has a p followed by a dotted i.
+
+39/014. The canceled group below on contains Y and a rightward arrow.
+
+39/015. The canceled opening names the sheaf O. Other retouched groups permit only partial readings.
+
+39/019. The coefficient and exponent corrections occur separately in the two displayed rows. The associated graded is written Gr-star of A to the natural-number power, with no subscript under Gr.
+
+39/020. The crossed group after F does not resolve into two separate equality bars.
+
+62/006. The exponent reads n. The underlined structure sheaf and its base S survive at the end of the insertion.
+
+62/008. The deleted tensor isomorphism remains traceable through the spaced diagonal strokes.
+
+62/009. The first affine term is ax squared.
+
+The determinant on the lower half of the page supplies a useful independent check on the surviving graded factors.
+
+The logarithm product-law slip already has a separate reading flag I-001938. The three here are crossed symbols at other locations.
+
+Each of the two former names for the group-like elements of U has a distinct field.
+
+The source and the target of restriction along T₀ distinguish the two discarded zero subscripts from the terminal punctuation.
+
+62/021. The inner square is legible. The coefficient in the box and the first heavily struck product remain open.
+
+62/023. The two canceled factors alongside 27 have distinct residual strokes.
+
+62/025. The index 3 survives in the abandoned cross-ratio calculation.
+
+62/036. The integer-ring symbol survives clearly in the base-ring draft.
+
+62/040. The outer group letter, delimiters and base S survive.
+
+62/057. The endpoints of the deleted relation survive around its heavy central cancellation.
+
+62/067. Two successive ones are distinguishable in the numerator; the first denominator digit remains open.
+
+62/068. Both denominators contain k. The superscript in the first remains uncertain.
+
+62/069. The upper canceled line at the poles of cn ends with omega_1+2omega_2.
+
+62/072. The terminal period in the first cancellation has subscript 3.
+
+62/077. The final a has no independently formed lower index.
+
+62/078. The lower index survives independently of the retouched polynomial letter.
+
+62/080. The deleted wp at the end of the first equation has a distinct descending loop. Its boxed counterpart is less clear.
+
+62/085. The beginning and final period of the old quasi-period exponent can be distinguished.
+
+62/086. The small sign below the factor 2 remains unresolved.
+
+62/087. Both the old lower bound and the deleted exponential suffix yield partial readings.
+
+62/089. The canceled summation signs overlap too closely to establish their order.
+
+62/095. The heading of the canceled fourth imaginary-period column retains its numeral.
+
+62/096. The old multiplicative factor in the cn formula remains uncertain.
+
+The first old X protrudes beyond the new delta. The small cross before the order n is less distinct.
+
+The old diagonal label can be distinguished from the live relative diagonal. The overwritten B at the endpoint is less certain.
+
+The canceled principal-parts and symmetric-algebra drafts share a page. The relation signs, module symbols and bracket have separate native samples.
+
+The two places of the morphism are typed by the following cartesian square. The source overtrace remains ambiguous.
+
+The discarded low a precedes the equation of the plane curve; the coefficient at the end of that equation provides a local comparison.
+
+The abandoned denominator is independent of the already flagged sign of the last generator at I-001941.
+
+The descent and jet-group formulas give independent tests of the base, the coefficient sheaf and the exponent. The last exponent remains visually unresolved.
+
+The upper term was checked against the role of derived tensoring in the handwritten spectral sequence.
+
+The prime and final exponent of the crossed cotangent quotient remain separated.
+
+The two formulations in terms of clopen sets and pullback of covers use the live hypothesis h-zero.
+
+A repeated existential sign can be compared directly across the uniqueness statement; arrow direction is less certain in the small scheme diagram.
+
+The group of marginal implication labels is distinct from the abraded conormal sequence near the top. The missing marginal word retains a bilingual description.
+
+The black spot preceding the maximal point is a typewriter correction; the next clean x is at the same baseline.
+
+The photographed typescript runs upside down relative to the handwritten notes. The comparison field for the typed superscript was rotated 180 degrees.
+
+The initial T of T(Y)=Y(1) has a clearer head and a freestanding bracket. The corresponding old symbol inside Hom is much more heavily overwritten.
+
+The barred connective, following noun and the recognizable M on the next line have separate samples. The abandoned regular-sequence expression crosses the large lattice cancellation.
+
+The old name of the closed irreducible set is supplied in the corresponding English deletion as well. The old depth hypotheses have been kept distinct from the new dimension inequalities.
+
+The equality of codimension at the closed point replaces a recoverable weak inequality. The number after n-prime is covered by heavier ink.
+
+The rank series has a subscript naming A and x; the extra old capital before its argument is a distinct cancellation.
+
+56/006. The reference sign in the author’s annotation remains uncertain.
+
+56/023. The typewriter correction on the center’s name retains two upright edges.
+
+40/002. Both endpoints of the canceled antipode assignment survive.
+
+40/003. The two antipode products are separately retouched.
+
+40/004. Four small tensor-diagram corrections have separate evidence. The B at the start of the abandoned dual map survives.
+
+40/005. The superseded u survives under the first coproduct component.
+
+40/006. The trailing C factors and the projection p_2 survive independently in the crossed intermediate diagram.
+
+40/010. The B under the corrected C has two pale bowls.
+
+40/012. Only the left contour of the earlier subscript is clear.
+
+40/013. Both lower C labels in the deleted composite can be followed through the zigzag.
+
+40/014. Both diagrams were read column by column. The first lower B-to-C correction retains two independent bowls; the second has only a doubled lower contour.
+
+40/015. The old superscript and the retained prime are distinct.
+
+40/018. The first deleted pair of characters reads Du.
+
+40/021. The small circle at D(C) is struck. A primed u survives in the preceding ruled clause.
+
+40/022. The two positions overwritten by U have distinct residual strokes.
+
+40/024. Hom_A is legible; the opening x and membership survive in the canceled p-basis description.
+
+40/025. The isolated struck letter is G.
+
+21/004. The typewritten predecessors m and E can be read underneath the handwriting.
+
+21/005. The canceled support expression has a serifed Y index. The later Hom correction retains a typed n.
+
+21/006. L and a repeated H survive as lighter typed characters.
+
+21/009. The heavily erased subscript remains unresolved.
+
+21/011. The first superscript retains its serifed one; the second is crossed more densely.
+
+21/014. The printed exponent under the handwritten n remains ambiguous.
+
+21/017. The canceled case label ends with a separate parenthesis.
+
+21/023. Three overwritten object labels have separate local evidence.
+
+21/025. The two specified old-ID rechecks have new native evidence and separate localization. The second target is the overwritten object after the inclusion in the closed-subset clause.
+
+21/029. The superseded sheaf letter retains only part of its outer loop.
+
+128/003. Both canceled descriptions have new native fields across their full extent.
+
+128/005. The full canceled marginal hypothesis was inspected in three native fields.
+
+128/006. The exact overwritten exponent has been compared with its preceding parenthesized n.
+
+128/009. The earlier object and lower map were read separately from the clear replacement above.
+
+128/010. The final literal U is legible in the abandoned sequence. The TeX arrow is explicitly delimited.
+
+128/012. The invariant-ring predecessor and final marginal symbol each retain their own unresolved strokes.
+
+128/018. The discarded diagonal symbol has a legible A-zero subscript.
+
+128/020. The lower coefficient subscript a is secure, while the overwritten capital and earlier possible prime remain open.
+
+128/023. Each of the six overwritten cochain names was viewed in its own native field. Three retain a distinct K skeleton; three remain uncertain. Both superscripts and the canceled base phrase were assessed separately.
+
+128/024. The canceled ideal name remains separate from the clear inserted n.
+
+128/030. The removed tensor-base subscript remains uncertain after direct native comparison.
+
+90/004. The canceled operator was inspected across its whole length.
+
+90/008. The canceled Delta is legible. The final discarded formula is narrowed to a clear unit-membership opening with the terminal term still uncertain.
+
+90/017. The first erased ring name is checked illegible. The separate final prime survives in the later canceled map. Source fields are rotated for reading.
+
+90/019. The canceled transition map retains uncertain indexing after a rotated native inspection.
+
+90/025. The old typed map is checked illegible. Its replacement remains the explicit handwritten map above it.

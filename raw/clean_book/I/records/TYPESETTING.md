@@ -17,3 +17,16 @@ These figures are for the four unedited edition-2 reference masters. The publica
 | I_FR_lecture | 12 / 1212 | 0.99% |
 
 The two English reference builds and FR complet produced local Lua font caches after input discovery. The two-pass logs and compile manifests record the warning. The French reading reference passed input capture. The fill census uses the supplied edition-2 physical page function, includes drawings, and excludes running furniture and the scan margin. A fresh build on the warm cache is required for publication.
+
+## Two-pass proofs of the corrected-source projection
+
+The four masters in this intermediate snapshot include the registered source leaves and the page corrections available at assembly. Manuscript review was continuing. Each form underwent two consecutive LuaLaTeX passes. Both passes produced the same page count, zero boxes over 2 pt, zero missing-glyph messages and zero unresolved references. The fill census covers the physical pages in each second-pass PDF.
+
+| Form | Pages | Largest overfull box (pt) | Pages ending above 60% of page height |
+|---|---:|---:|---:|
+| French reading | 1,219 | 1.74487 | 16 (1.31%) |
+| French complete | 1,397 | 1.88925 | 18 (1.29%) |
+| English reading | 1,222 | 1.74487 | 13 (1.06%) |
+| English full | 1,404 | 1.88925 | 17 (1.21%) |
+
+The per-form source registers, build measurements with master/PDF/log hashes and individual short-page locations are in `proofs/continuation/corrected_source_trial/`. Later source changes require a fresh assembly and proof.

@@ -1,0 +1,9 @@
+# Book III, checkpoint 88
+
+Incoming telegrams through III016 have been incorporated. The interval covers 745 new decisions, including III-007627–007638, III-007642–007675, III-007679–007681, III-007896–008469, III-008608–008618, III-008894–009004. Decisions by tier and status are tier 5, indecipherable 34, tier 5, inferred 101, tier 5, open 313, tier 5, read 297. French and English change records in this interval number 519 and 519. Remaining original items by tier are 1 (0), 2 (0), 3 (0), 4 (0), 5 (2,633). Tiers 1 and 2 are complete. All 1,153 original tier-3 items have been decided. The ledger includes 22 supplementary RF decisions and 16 CBRF decisions. Of 2,511 original tier-4 mathematics items, 2511 have been decided and 0 remain. The other tier-4 group contains 0 remaining entries. All original tier-4 entries are complete. In tier 5, 584 mathematical and 2049 other original entries remain. A further 255 first-only leaves still require full readings.
+
+The accompanying interval notes give the manuscript reading, corrected statement or mathematical test for each item, and all new reading flags. A differently exposed image of 146/114 could clarify the index at III-000198.
+
+The complete checkpoint ZIP exceeds the 512 MiB transfer limit. Its numbered .zip.001 and .zip.002 parts hold consecutive bytes of that single ZIP. Concatenate them in numeric order to recover the named ZIP. The included work/continuation/split_checkpoint.py verifies exact reconstruction. The complete ZIP has also been retained at its original local path.
+
+The mathematical readings in cotes 149 and 141 have been completed. At 149/090, the native field separates a wavy upper stroke from a straight lower one. At 141/014, the discarded short expression reads E followed by a left arrow and 1. Each reading and its mathematical context is entered separately in the bilingual change records.

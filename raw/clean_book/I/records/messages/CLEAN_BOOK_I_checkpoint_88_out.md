@@ -1,0 +1,5 @@
+# Book I, checkpoint 88
+
+Incoming telegrams through I018 have been incorporated. The interval contains 311 new decisions. tier 5, indecipherable 6, tier 5, inferred 30, tier 5, open 222, tier 5, read 53. The original queue has 1249 remaining entries, including 0 mathematical places. French and English change records in this interval number 135 and 135. The separate list of 194 specified rechecks has 121 outstanding, including 0 mathematical entries. This interval contains 8 updates to existing decision rows. All 506 required first-only leaves have been read. FULL_READ.tsv includes 531 records in total. The four production proofs and final checks remain due.
+
+All four corrected-source proofs completed their two compilation passes. They contain 1,219 pages in French reading, 1,397 in French full, 1,222 in English reading and 1,404 in English full. Each passed the missing-glyph, unresolved-reference and 2 pt overflow checks. The final books will be projected again after the remaining readings have been incorporated.

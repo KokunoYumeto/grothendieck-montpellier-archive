@@ -1,3 +1,16 @@
+# Book I, checkpoint 88
+
+Incoming telegrams through I018 have been incorporated. The interval contains 311 new decisions. tier 5, indecipherable 6, tier 5, inferred 30, tier 5, open 222, tier 5, read 53. The original queue has 1249 remaining entries, including 0 mathematical places. French and English change records in this interval number 135 and 135. The separate list of 194 specified rechecks has 121 outstanding, including 0 mathematical entries. This interval contains 8 updates to existing decision rows. All 506 required first-only leaves have been read. FULL_READ.tsv includes 531 records in total. The four production proofs and final checks remain due.
+
+All four corrected-source proofs completed their two compilation passes. They contain 1,219 pages in French reading, 1,397 in French full, 1,222 in English reading and 1,404 in English full. Each passed the missing-glyph, unresolved-reference and 2 pt overflow checks. The final books will be projected again after the remaining readings have been incorporated.
+
+
+# Book I, checkpoint 87
+
+Incoming telegrams through I018 have been incorporated. The interval contains 421 new decisions. tier 5, indecipherable 28, tier 5, inferred 49, tier 5, open 295, tier 5, read 47, tier extra, read 2. The original queue has 1560 remaining entries, including 311 mathematical places. French and English change records in this interval number 172 and 172. The separate list of 194 specified rechecks has 129 outstanding, including 8 mathematical entries. This interval contains 65 updates to existing decision rows. All 506 required first-only leaves have been read. FULL_READ.tsv includes 531 records in total. The four production proofs and final checks remain due.
+
+The four trial masters now project the corrected text for each of the 2,687 allocated manuscript leaves and index all 2,690 input entries with the three documented exclusions. First-pass corrected-source page counts were 1,219 in French reading, 1,398 in French full, 1,222 in English reading and 1,404 in English full. The canceled formula on 34/127 reads (0+1)+(1+1)+…+(q+1)=q(q+1)/2. Substitution of q=1 gives 3 on the left and 1 on the right; the corrected sum is (q+1)(q+2)/2. Both full forms retain the written equality and its apparatus note. The bound on 34/141 is n−d−1; this agrees with the adjoining specialization at d=0. The separate native fields for individual symbols and the paired changes are in the ledgers.
+
 # Book I, checkpoint 86
 
 Incoming telegrams through I018 have been incorporated. The interval contains 8 new decisions. tier 5, indecipherable 2, tier 5, open 5, tier 5, read 1. The original queue has 1979 remaining entries, including 730 mathematical places. French and English change records in this interval number 3 and 3. All 506 required first-only leaves have been read. FULL_READ.tsv includes 531 records in total. The four production proofs and final checks remain due.

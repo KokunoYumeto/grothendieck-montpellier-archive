@@ -2446,3 +2446,143 @@ Compared the compressed adverb with the separate word introducing the base.
 Checked the d before the descending f, the letters following opérat and the separate plural qualifier.
 
 Compared the doubled vowel dots, independent punctuation, crossed two-direction writing and four distinct details in the rotated marginal notes.
+
+The two small overwritten thresholds precede the clean numeral 5 and its question mark.
+
+The crossed inclusion diagram and the base-field letter are on distinct parts of the leaf.
+
+The parenthetical phrase sits before the surviving description of simply connected regular maps.
+
+Two adjacent enlarged fields cover the long canceled sequence labelled (6), separately from the earlier identifications.
+
+The inclusion into Aut and the heavily crossed symbol in the direct-product display have different degrees of legibility.
+
+The opening standalone Π and its expanded fundamental-group definition are distinct. Two samples cover the later longer comparison.
+
+The former subscript in (17) is densely overwritten. Its syntactic plausibility is separated from the visible strokes.
+
+The letter beneath P remains open. The later abandoned phi has a full isolated contour and no separate restriction argument.
+
+The point notation and the two former group names are independently legible. The horizontal relation and dense canceled subscript stay open.
+
+Each former Q has its own tail visible below the cancellation. Their proof checks use the two distinct torsor levels.
+
+The two former space names differ in legibility. The fundamental-group definition preserves both shoulders of its old M.
+
+The three former Π signs have separate leg evidence. The lower old M and the overwritten space name are evaluated independently.
+
+The deleted field qualification and the two smaller canceled K candidates have distinct closeups. None has enough independent branches for a certain reading.
+
+The two crossed connective fragments have different terminal strokes. The superscript beside the abelianization is recorded by its visible shape.
+
+The retained rho beneath omega is geometrically separate and its sign correction checks directly by matrix multiplication. The other four canceled marks remain unresolved.
+
+The old r-zero retains a detached index. The two adjacent canceled continuations are represented independently by checked descriptions.
+
+Both indices of the deleted braid-type relation are checked separately. The decorated rho and omega-zero have independent surviving components.
+
+The live central-shift calculation checks the context, while the two former decorated expressions remain only partly recoverable.
+
+The one, tau-infinity, tau-i and plus have independent defining strokes. The unresolved sign candidates retain their individual contrast and matrix checks.
+
+The epsilon former name is resolved by its stacked returns. The seven longer or more heavily overwritten braid-group fragments retain their individual limitations.
+
+The former rho-one has a narrow detached index and a complete descending body.
+
+Every old factor, exponent and relation label on 038 has a separate enlarged field. None is inferred solely from the group presentation.
+
+The isolated former rho has a recoverable contour. The wider draft contains several overlapping words that cannot be ordered with confidence.
+
+The older generator name at the head of the table remains partly obscured.
+
+The analytic abbreviation and isolated old g are resolved. Two fields retain the longer canceled period-domain phrase without expanding its unread ratio.
+
+The bottom-line former d value and b value are recovered from their separate numerical strokes.
+
+The old one and omega retain defining shapes. The preliminary matrix-label candidate remains open.
+
+The abbreviated isotopy-category name is legible, while the crossed separator in the group presentation has no recoverable letter structure.
+
+The old parenthesized seven is recovered from its angular top and diagonal body.
+
+The former infinity-indexed name and the small superscript are kept distinct from the live involution relation.
+
+The terminal sign in the equality and the prefix in the separate frame diagram have independent focused evidence.
+
+The superscript beside the free-product notation and the smaller margin group name remain separate questions.
+
+The former G-two is identifiable separately from its replacement by the reflection group.
+
+The former value-table start includes a small zero and comma before infinity, both distinct in the enlarged source.
+
+The old phi is resolved. The compact former path exponent remains open despite its clear compositional context.
+
+The crossed preliminary fixed-locus equation is compared with the distinct live equation underneath.
+
+The former Sigma is legible. The later real-locus equation retains uncertainty specifically in its initial decorated variable.
+
+The canceled thirty-one survives as an identifiable numbered label before the star.
+
+The old right curly brace has a continuous upper-to-lower contour.
+
+The former tau on the oriented-group symbol is independently legible and its deletion matches the classification.
+
+The former reflection name is unresolved specifically at its upper head and decoration.
+
+A separate native comparison field shows the clear repeated component inclusion below the canceled inline version.
+
+The old g and the connective both retain their characteristic lower curves.
+
+The first connective retains distinct high stems. The second is more compressed and stays open.
+
+Only the first pi subscript has two independent visible legs. The related lower decorations are evaluated separately.
+
+The old eighty-one is legible. The reference digit, product suffix and final decorated reflection remain individually uncertain.
+
+The old comparison sign, qualifying word and pole index are recorded independently with distinct native fields.
+
+The dark former label above g_n is retained by a checked shape description.
+
+64/003. Checked both overwritten terms. Entry05 and entry15 examples were compared with the cancellation and correction layers.
+
+64/005. The crossed relation or article and overwritten group letter retain separate local uncertainties.
+
+64/007. Both local diagram erasures were enlarged independently and entered as checked illegible.
+
+64/009. The erased lower argument was read across separate enlarged native fields. The group subscript Q and three local mathematical terms are recoverable. The rank phrase is narrowed.
+
+The old diagram label P is independently legible. Both canceled punctured-space expressions remain more heavily crossed.
+
+The prose map-name candidate, arrow label and old path target each have distinct evidence and checks.
+
+The two nested path-label candidates and the small map decoration remain unresolved at different components.
+
+Both former names on 091 retain complete letter contours and are read separately.
+
+The isolated lower letter and the upper canceled exponent are separately unresolved.
+
+The former object name N has all three defining strokes above the cancellation.
+
+64/010. The crossed field-product formula was checked in rotated native margin fields. Its missing quotient factors are recorded as a fault in the visibly abandoned draft.
+
+64/011. Four nested erased-superscript alternatives were inspected independently. Their outer star alternatives are preserved, with each inner unrecoverable mark recorded as checked illegible.
+
+64/012. The complement condition and marginal trivialization both retain smaller, precisely scoped uncertainties.
+
+64/013. The first canceled product sign is legible. The longer earlier equation remains uncertain under its horizontal strike.
+
+64/015. The old object beneath W remains only partly visible.
+
+64/016. The canceled group and operator name retain independently localized uncertainties. The operator fragment is recorded as its literal source fragment.
+
+64/018. The old field subscript is checked illegible and the later field name is separately legible.
+
+64/019. The canceled opening has a descending p. The later set name S can be separated from its uncertain wording.
+
+64/021. The canceled subgroup relation is a distinct open containment curve.
+
+64/022. The earlier lower index2 is secure beneath the overwritten capital.
+
+64/023. The local P font remains ambiguous, and the deleted verbal prefix de is recovered beside the uncertain looped sign.
+
+64/024. The three local erased descriptions were each inspected with distinct native fields.

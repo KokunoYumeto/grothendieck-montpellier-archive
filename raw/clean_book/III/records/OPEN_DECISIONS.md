@@ -2406,3 +2406,613 @@ A small nu remains at the right end of the deletion.
 The start crossed before Pi in the title remains unresolved.
 
 The discarded lower path and the three separate lines containing deleted exponent and index marks have been read independently.
+
+The open delimiter is preserved in the canceled draft of (24).
+
+Separate canceled sign, crossed parameter, and the object beneath its corrected group notation.
+
+Vertex ink and the superscript on the operand were compared separately.
+
+The first draft of xi-prime, the displaced (59) and the corrected primed formula have distinct cancellation strokes.
+
+The current canceled note already records its primed alpha.
+
+The canceled list member and the overwritten beta lie on different lines.
+
+The two aligned formula rows and the following list were examined separately.
+
+The two-sevens number has already been transferred beneath its proper deletion mark.
+
+The leftmost canceled group name precedes the visible product with the involution.
+
+Old subscript beneath the new index in (10).
+
+Tilde and sigma separately survive on the discarded domain label.
+
+The two marginal hemisphere indices are distinct occurrences. The short French preposition is translated within the matching canceled text.
+
+Equation number, abandoned target, and two consecutive marginal lines were read as separate entries.
+
+The two occurrences following supp in the discarded equality have separate crops.
+
+The central graph vertex and the two successive canceled formulas below the text were compared independently.
+
+Two distinct subscript occurrences are indexed on the first half-path; the cropped presentation at the lower edge preserves the visible signs.
+
+The two upper parameters and the single lower index on the left diagram arrow have distinct incidences.
+
+All four former omega or barred-omega indices were located independently across the leaf, including the running prose.
+
+The discarded letter before the product dot is separate from the crossed g later on the same line.
+
+The slanted marginal third loop and the three different canceled signs by the action table have separate native fields.
+
+The inherited trailing epsilon was part of the corrected Pi subscript, not a further factor.
+
+The deleted epsilon lies before sigma rather than in its underbrace.
+
+Each of the four canceled labels in the crowded graph has its own field.
+
+The overlaid object argument and the separate abandoned map symbol have independent crops.
+
+The closing parenthesis survives; the preceding separator remains uncertain.
+
+The two deleted object symbols occupy different manuscript lines.
+
+Equality and function share a line and have separate fields.
+
+The canceled display carries the number (17).
+
+The two groupoid names occupy successive canceled formulas.
+
+The space label and repeated numeral are independent cancellations.
+
+The two consecutive indices have individually matching lower nu forms.
+
+The former endpoint indices precede the new path index.
+
+Cocycle action and crossed prose qualifier are separately localized.
+
+The space name and old object-set argument occur at separate positions.
+
+The old U remains within the larger replacement C.
+
+The draft at the end of the prose line breaks off just after the opening parenthesis.
+
+The canceled side note was read in its written orientation. Its three successive theta forms have distinct native fields; the fiber and existence expression remain clearer lower on the note.
+
+The old groupoid symbol immediately precedes its completed replacement.
+
+The letter and accent survive more clearly than a possible subscript.
+
+The abandoned groupoid argument and transformed path are separate text locations, followed by two distinct action-sign corrections.
+
+Prime marks cannot be detached from the sloping deletion.
+
+The corresponding unstruck arc label on the same sheet is included as a comparison.
+
+The two small equatorial marks were read in the orientation of the reversed sphere diagram.
+
+The separate secondary Q and P indices, vertically stacked candidate section names, and both crossed root names are individually located.
+
+The original polygon-group label lacks the replacement factor two.
+
+The fourth, canceled factor repeats the rotation indexed by infinity.
+
+The canceled single-stroke graphic is preserved as drawn. Its relation to an opening brace remains uncertain.
+
+The canceled word-level symbol has a secure capital and an uncertain vertex index.
+
+Deleted superscript in the Hom target of (11).
+
+Rotated final line of the marginal remark.
+
+Discarded group name before the action on lifted points.
+
+Repeated name of the acting group.
+
+Exterior homomorphisms and the two distinct occurrences of the extension in (26).
+
+Deleted arguments of the two systems and the independent marginal conjugation annotation.
+
+Overwritten covering in the comparison with its conjugate.
+
+Set automorphisms in the bijection diagram.
+
+Final clause naming the groupoid of universal coverings.
+
+Four occurrences of the set of objects and its orbit set in the deleted argument.
+
+Two heavily canceled preliminary signs in the dimension inequality.
+
+Two manuscript changes of the notation for the modular topos.
+
+Old arrow label compared with the independent lower-row group in diagram (4).
+
+Canceled comparison in the covering diagram and the former index of H.
+
+Initial group name and overwritten conjugator.
+
+Canceled commutator expansion and a separate discarded power in the infinity-loop image.
+
+Original right side of the commutation relation (**).
+
+Deleted final member of the calculation of the image of the infinity loop.
+
+Deleted letter after inner conjugation and the group word in the later discarded condition.
+
+Struck introduction to the example and word before beta.
+
+Erased fundamental relation, the representative g, and the amended definition of epsilon.
+
+Early epsilon definition and three canceled parts of the loop calculation.
+
+Two distinct erased indices in the epsilon products.
+
+First loop in the discarded product and subscript in its inserted underbrace.
+
+Abandoned axis list and old labels of the group extension and punctured curve.
+
+Sign within the canceled description of a symmetry-stable semicircle.
+
+Separate crossed factors in the main product, marginal generators and conjugation list.
+
+Five independently inspected inverse superscripts and two canceled factors.
+
+Full rotated margin examined, with three native-pixel fields on the rejected bracketed identity and separate checks of the five body signs.
+
+Former name of the third point in the plane of reflection.
+
+Former factor in (10) and the superseded lifted cyclic permutation in the margin.
+
+Two separately retraced tau subscripts in the reflection products.
+
+Earlier group in the displayed intersection.
+
+Six independent deletions in the coordinate and conjugation formulas.
+
+Canceled symmetry before tau, its independent exponent, and the discarded representative choices.
+
+Two separate discarded labels on the cover and former sign at the point labels.
+
+Four separate marks in the alternative system of lifted generators.
+
+Symmetric group form and prematurely started marginal equality.
+
+Former zero beneath the first conjugator; separate last-factor corrections already recorded.
+
+Discarded operation before the first product coordinate.
+
+Old multiplier group overwritten by the two units.
+
+Canceled ending of the consequence of (17).
+
+Deleted lead-in and the initial description of the arrow set.
+
+Old relation immediately before the isomorphism in (12).
+
+Earlier integer-group name and two-index torsor symbol.
+
+Original crossed heading and successive attempts at the mixed composition law.
+
+Earlier name of the cokernel in the extension diagram.
+
+Overwritten name of the four-element vertex set.
+
+Separate struck labels in the margin, globe and punctured-sphere formula.
+
+Deleted kernel-vector terms, orientation superscript and tangent-line notation.
+
+Pullback section, old bundle symbol, and canceled argument of the orientation torsor.
+
+All three levels of the cylinder and the original left key inspected; individual discarded waist labels tracked independently.
+
+Former orientation superscript on the first right-side vector identity.
+
+The orientation marks in the arrow table and fibre identities were located individually, including the lower Q subscript and upper mu superscript in the same cell.
+
+Successive index signs in the canceled boxed transport product and three other deletions on the same leaf.
+
+Canceled hypothesis, double-prime fibre arrow and inner equality.
+
+Last index of the crossed B-product.
+
+Differing deleted symbols in the lemma statement and its commutative square.
+
+Opening homotopy and the point a in its intersection argument.
+
+Discarded first summand in the definition of h.
+
+Sign before the surviving antipodal map.
+
+Named involution in (7) and the two independent marginal notes.
+
+Cancelled title above (10).
+
+First group in (17).
+
+Raised deleted letter in (19).
+
+Three cancelled marks in fiber calculations.
+
+Seven distinct deletions in the passage between dualities.
+
+Rotated marginal bundle note and antipodal equation.
+
+Cancelled first factor of the symmetry group.
+
+Cancelled clause and factors in (33)–(35).
+
+Abandoned pole and product before (37).
+
+Label in the crossed sphere sketch.
+
+Deleted labels in the case enumerations.
+
+Mark just after the tally of twelve.
+
+Opening of the deleted completeness clause.
+
+Separate cancelled label and polygon edge.
+
+Draft words and rational-function denominators.
+
+Deleted entries of the classification table.
+
+Three labels in opposed writing directions.
+
+Deleted symbols in the universal-curve sketch.
+
+Isolated capital above the right column.
+
+Nine deleted signs in the tensor-power calculations.
+
+Deleted indices and annotations near the product.
+
+Four subscripts in two distinct lists.
+
+Two cancelled parts of the edges caption.
+
+Index range before the ordered pair.
+
+Draft groupoid presentation; signed indices, source/target type and the two word families in the rotated marginal note.
+
+First cancelled spelling of the groupoid morphism.
+
+Cancelled forms for lifted arrows and fiber generators.
+
+Endpoint inequality and three deleted labels of (11).
+
+Outer group name and inner unreadable subscript are recorded separately.
+
+Cancelled ordered pair above the groupoid map.
+
+Beginning of the exact sequence, rotated note and set map.
+
+Independent readings of both two-line compatibility captions.
+
+Functor, extra group symbol, and overwritten fiber index.
+
+Deleted subgroup symbol beneath script E.
+
+Two independently cancelled symbols in the conjugation identity.
+
+Mark beneath the definition of the object set.
+
+Repeated set and groupoid labels.
+
+Groupoid parameters and quotient notation.
+
+Initial term of the inserted extension formula.
+
+First rough diagram compared with the clear redrawing and lower groupoid diagram.
+
+Deleted regularity class and singular-locus qualifications.
+
+Deleted surface name and former product sign.
+
+Group and torsor subscripts in the surgery construction.
+
+Deleted curve and base labels and raised diagram mark.
+
+Deleted torsor notation before the isomorphism clause.
+
+Superseded marking-set letter.
+
+Deleted upper mark on the circle label.
+
+Overwritten equator label and sign torsor.
+
+Two intervening signs between the products of sign sets.
+
+Cancelled sign and discarded forms of the cocycle condition.
+
+Cancelled index letter before the edge condition.
+
+Ordinary edges, legs and loops.
+
+Correction in the description of the three partitions.
+
+Isolated round mark before the restarted ordre circulaire.
+
+Four isolated erased labels in different graph-table cells.
+
+Valences at vertices and the total edge count.
+
+Six deleted notations in the morphism and fiber conditions.
+
+Deleted alternate name for the arc complement.
+
+Short deleted valence before the two surviving symbols.
+
+Two independent cancelled decorations over the final map.
+
+Smooth-locus deletion
+
+Base field after a deleted preposition
+
+Unresolved connector
+
+Cancelled marked-set name
+
+Subscript deletion below the involution
+
+Cancelled Euler-characteristic expressions
+
+Graph Betti numbers
+
+Vanishing condition
+
+Cancelled continuation after the genus
+
+Underlying vertex-set symbol
+
+Component-index revisions
+
+Possible cancelled equality
+
+Prior formula number
+
+Deleted weight after marqué
+
+Cancelled roofs and repeated source location
+
+The genus label in deleted and live text
+
+Specialization data in the component graph
+
+Cancelled branch set
+
+Primes over the target graph
+
+Three target primes and one low comma
+
+Four target occurrences in the elementary-arrow description
+
+Individual target and subset corrections in (44)–(45)
+
+The target graphs and marking set in (46)–(47)
+
+Local genus and stability formula
+
+Rejected fourth condition
+
+Target graph and involution compatibility
+
+Previous discrete graph label
+
+Subscript beside the subgraph dot
+
+Former formula number
+
+Revised notation for the fibre graph and its markings
+
+Vertex stability and graph tuple
+
+Underlying edges and restriction
+
+Numeric type and the automorphism variable
+
+Zero-dimensional markings
+
+Cancelled modular-dimension draft
+
+The curve and marking pair
+
+Labels in the three specializations of (72)
+
+Dimension-two strata and the action on four markings
+
+The permutation action on one or two exceptional components
+
+Cancelled qualifications on the moduli symbol
+
+Weights in the quotient calculation and the five overwritten hats
+
+Two section classes and the abandoned point labels
+
+Cancelled coefficient signs
+
+Earlier projective-line descriptions
+
+Cancelled moduli symbol
+
+Divisor names and set notation
+
+Three cancelled actions on J prime
+
+Exceptional automorphisms and the product formula
+
+Two-vertex graph and its stability inequalities
+
+The shared specialization and the rational-end markings
+
+The two upper corners of (97)
+
+Crossed divisor germs and the groupoid diagram
+
+Six distinct occurrences of the acting subgroup
+
+Position of the punctured-germ star
+
+Twelve index occurrences in and around the two transitivity diagrams
+
+Connector and lower groupoid index
+
+Bottom diagram index and abandoned extension notation
+
+Brackets and group letters in the extension diagrams
+
+Numbers (119) and (120) and the bottom arrow
+
+Germ index and category name
+
+Functor and its restricted kernel
+
+Indices in the normalization passage
+
+Cancelled marked-set letter
+
+Terminal parenthesis in the marked-set construction
+
+Cancelled branch-set designation
+
+Map pair and cancelled graph arguments
+
+Partly recoverable crossed definition
+
+Separate crossed superscripts in the edge-cutting sentence
+
+Cancelled prime on the target graph
+
+Marginal notation and cancelled graph subscript
+
+Indeterminate superscript in the product formula
+
+Crossed indices in the normalization diagram
+
+Cancelled marginal moduli notation
+
+Cancelled subset clause
+
+Eight distinct overwritten indices and superscript
+
+Two separate removed roofs on the ordering torsor
+
+Ordering torsor roofs and two separately cancelled primes
+
+Least-element label and incidence formula
+
+Incidence diagram roof, number and abandoned singleton
+
+Abandoned fixed-source display
+
+Fixed-source weights and deleted notation
+
+Discarded composition and torsor constructions
+
+Stratum maps with separately examined endpoints
+
+Discarded stratum labels before X
+
+Broken-off divisor sentence
+
+Removed connective and codimension comparison
+
+Crossed lattice designation
+
+Cancelled torsor-groupoid expression
+
+Relative unfolding and cancelled functor notation
+
+Multi-indexed strata and the corrected flag description
+
+Crossed lattice and groupoid family notation
+
+Five distinct marginal object labels
+
+Contained index sequence and overwritten connector
+
+Removed open-locus star
+
+Skeleton letter and cancelled display details
+
+Two independently checked abandoned ambient-space indices
+
+Top-margin numeral in the abandoned notation
+
+Changed factorization target
+
+Cancelled tubular-neighborhood label
+
+Two abandoned labels above the punctured neighborhood diagram
+
+Two separate replaced ambient-space symbols
+
+Abandoned marks after the first tubular neighborhood
+
+Cancelled redundant high star on the torsor
+
+Ambient symbols in the topological reformulation
+
+Four cancelled symbols in the corollary draft
+
+Abandoned stratum label in the fourth corollary
+
+Cancelled number and critical-locus notation
+
+Replaced symbol for the admissible locus
+
+Repeated groupoid and divisor labels
+
+Separate abandoned conjunctions and inclusion prefixes
+
+Discarded specialization and repeated divisor symbol
+
+Rewritten replacement list
+
+Two distinct high marks in the neighborhood definition
+
+Subsequence draft and duplicate stratum label
+
+Elementary local model and marginal transition line
+
+Cancelled qualification of the coordinate divisor
+
+Abandoned coordinate-product prefix
+
+Crossed index of the tubular-neighborhood source
+
+Four separately located star-like marks in two drafts
+
+Cancelled complex-line factor
+
+Three fields in the abandoned product diagram
+
+Unresolved primes in the deleted tuple
+
+Endpoints of the cancelled conormal sequence
+
+Abandoned punctured-complement notation
+
+Replaced leaf symbol
+
+Cancelled coproduct index
+
+Final cancelled letter and incomplete word start in cote147
+
+Changed quotient-group symbol
+
+Cancelled field subscript on the acting group
+
+Discarded equality before the subgroup intersection
+
+Cancelled subfield inclusion
+
+Replaced quotient label in the power-map statement
+
+Two separate overwritten labels in the finite-level extension
+
+Cancelled curve name in the short note
+
+Cancelled letters in the root-field computation
