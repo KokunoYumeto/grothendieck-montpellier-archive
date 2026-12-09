@@ -19,7 +19,7 @@ Each book comes in French and English, as a **reading edition** (his insertions 
 
 Files from the second release, [edition-2](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-2) (5 December; Book W's PDFs replaced by its finished edition on 6 December, Book II's on 7 December). A grey button is the first release, [edition-1](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-1) (3 December), which holds only the manuscripts finished by 2 December; the full book follows when its run is done.
 
-## Where the checking stands (8 December 2026)
+## Where the checking stands (9 December 2026)
 
 One run per book checks every listed doubtful place against the scan, reads again every page that was read only once, and rebuilds the book; each book is released again when its run is done. The runs' text and records as they stand are in `raw/clean_book/<book>/`.
 
@@ -28,7 +28,7 @@ One run per book checks every listed doubtful place against the scan, reads agai
 | The front door | **Finished.** Every listed doubtful place decided on the scan, every page read again beside its scan. |
 | Book I | In progress: 18,813 of 20,800 listed places decided on the scans (90%), 4,232 of them kept open, where the ink does not settle the reading. |
 | Book II | **Finished** (7 December). All 21,177 listed places decided on the scans, 9,967 of them kept open, visibly uncertain with the readings the ink allows; every page read only once was read again in full. |
-| Book III | In progress: 1,263 of 11,440 listed places decided on the scans (11%), 483 of them kept open, where the ink does not settle the reading. |
+| Book III | In progress: 1,545 of 11,440 listed places decided on the scans (14%), 496 of them kept open, where the ink does not settle the reading. |
 | Book IV | In progress: 476 of 14,309 listed places decided on the scans (3%), 67 of them kept open, where the ink does not settle the reading. |
 | Book V | In progress: 5,153 of 14,451 listed places decided on the scans (36%), 2,411 of them kept open, where the ink does not settle the reading. |
 | Book VI | In progress: 922 of 27,365 listed places decided on the scans (3%), 76 of them kept open, where the ink does not settle the reading. |

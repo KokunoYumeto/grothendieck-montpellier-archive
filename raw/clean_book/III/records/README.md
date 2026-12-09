@@ -1,3 +1,26 @@
+# Book III, checkpoint 80
+
+Incoming messages through III016 have been taken in. III016 closed the predecessor session. All 1,172 supplied scans matched the manifest. The 226 outstanding tier-1 claims have been decided. Tier 2 is in progress. The original manuscript order and his literal mathematical slips remain discernible in the edition. French and English source changes are paired.
+
+| Tier | Decision | Number this interval |
+|---|---|---:|
+| 1 | inferred | 1 |
+| 1 | not on the page | 3 |
+| 1 | open | 2 |
+| 1 | read | 182 |
+| 1 | superseded | 38 |
+| 2 | inferred | 17 |
+| 2 | open | 11 |
+| 2 | read | 26 |
+| 2 | superseded | 2 |
+| extra | inferred | 2 |
+| extra | read | 1 |
+
+New or revised reading evidence covers III-000179–000404 and III-000486–000512, III-000521–000535, III-000591–000604. New mathematical findings outside the regular queue include EXTRA-III-000089, EXTRA-III-000090, EXTRA-III-000091.
+
+The interval adds 60 French change records, 60 English change records, 235 flags and 0 full-page records. Remaining original places by tier are 1 (0), 2 (685), 3 (1,153), 4 (3,945), 5 (4,112). The 22 previous reader flags remain scheduled after tier 3. There are 255 first-only pages still to read. A new submission of a higher-resolution or differently exposed original of 146/114 may distinguish the index at III-000198. Current evidence favors the written sigma, while the origin is required by the construction.
+
+
 # Continuation from checkpoint43 — current manuscript work
 
 Updated 2026-12-08T18:51:13.921501+00:00. Incoming direct BookIII messages through015 and shared BookI messages through017 are read. I016/III014's mistakenly sent research-paper gates were expressly withdrawn by I017/III015; no work requirement changes. Operational cross-bookI015 still requires tier1 of both books first, mathematical places before other places, original file/page order, and current-tier places only. Message013 ends the global formatting pass and resumes PartA immediately in remaining tier1 file order, grouping each page. Formula or mathematical-symbol defects are handled locally when that page is open; ordinary words, numerals, labels and names need no rewrapping. Message010 limits the LaTeX repair to French/English text and reading cells; working notes and other table cells need no further notation rewrite. Message011 preserves deliberately omitted pre-run evidence and withdraws the repeated-notes item. Message012 adds text-encoding repair and an evidence self-audit. The root manages the scheduled cumulative checkpoints and durable receipts.
@@ -252,3 +275,8 @@ All these observations concern typeset PDFs. They make no manuscript-reading cla
 ## Continuation checkpoint22
 
 The active continuation is recorded in continue22/RUN_STATE.json. Messages001–003 are integrated. Current work is PartR; zero forms are accepted. French reading has1406 physical pages and complete2891-source coverage, clean numerical logs, and a completed584-context visual scope with repairs pending. No new manuscript reading is claimed. See CLEAN_BOOK_III_checkpoint_22_out.md, continue22/restoration/, and continue22_preservation/fr_reading_scope/current_candidate/. Checkpoint transport references unchanged supplied inputs by exact size/SHA instead of recopying them; all new/modified work and full changed journal files are included.
+
+## Continuation from checkpoint 71, 8–9 December 2026
+The incoming telegram folder contained messages through III016. III016 addressed the previous session. The resumed work began with the 226 original tier-1 places still outstanding at III-000179 and has completed that tier through III-000404. Later tiers remain in REMAINING_TODO.tsv. Current French and English pages and their changes are under out/. An open reading is retained with the competing readings allowed by the scan. Duplicate claims refer to a specific earlier assessment and the actual leaf. For III-000330 the earlier uncertainty in the current digit was resolved by the comparative readings under III-000357. The history of its retracing remains unclear.
+  
+Readings III-000190 and III-000197 refer to separate passages from III-000198. Their source text still occurs on the corresponding leaves following the III-000198 correction. The four book masters and their predecessor build logs document the last build. Part D will use the revised pages and supply new logs and PDFs.

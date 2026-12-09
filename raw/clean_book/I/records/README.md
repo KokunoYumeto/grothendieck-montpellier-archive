@@ -1,3 +1,8 @@
+# Book I, checkpoint 80
+
+Incoming messages through I018 have been taken in. I018 closed the predecessor session. All 430 supplied remaining scans matched the manifest. Book I has 1,987 regular tier-5 places and 194 specified tier-5 rechecks still due. All earlier tiers and the 506 required full-page readings were already decided or completed in the predecessor work. No new Book I manuscript claim, correction, or open decision arose in this interval. The four supplied starting masters have been restored to out/books/. The refreshed cheat sheet has 23 categories. Book I will resume at its tier-5 mathematical places when the preceding tiers across both books have finished. No further source is needed for the current Book I queue.
+
+
 # Book I: current reading continuation
 
 ## Current instruction and progress
@@ -66,3 +71,9 @@ not complete: 1988 failures
 ## Incoming-message update before checkpoint73
 
 At 2026-12-08T18:42:20.330056+00:00, the complete presave listings contained18 Book I entries (through017, including the001attachmentfolder) and15 Book III entries (through015), with no continuation token. All four new messages were fetched and read. I016 andIII014 proposed research-paper gates; I017 andIII015 expressly withdrew them as mistakenly sent to these edition tasks. The withdrawal is accepted. No paper-gate requirements are introduced; the prompt, prior outage instructionI014 and tier orderingI015 stand. Exact texts, provider responses and hashes are retained. The highest messages taken in are now Book I017 andBook III015.
+
+## Continuation from checkpoint 73
+
+The incoming folder was checked on 9 December 2026. Message 018 addresses the session that produced checkpoint 73 and requests its closing package. The continuation brief assigns that message to the earlier session. Message 017 remains the last applicable instruction, and the folder contained no later message. The 23-entry updated archive handwriting guide supplied with Book III is also installed for Book I.
+
+The four masters under out/books/ are the source-package edition masters. The checkpoint-73 attachment supplied no files at that path. These masters are starting material for Part D. The 1,987 regular and 194 additional recheck places in this run are all tier 5 and await the higher tiers in Book III.
