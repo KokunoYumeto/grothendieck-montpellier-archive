@@ -25,9 +25,19 @@ the line **newest** below names the one to read.
 
 ## The tomes
 
-Each tome's newest return; checkpoints are work in progress, a final is the finished tome. Since 7 December 2026 one run, `SERIES_TOMES_REST`, writes every tome in turn, continuing Tomes II.A and II.B from their own runs' checkpoints; where it holds a tome, its checkpoint is that tome's newest.
+Each tome's newest return; checkpoints are work in progress, a final is the finished tome. From 7 December 2026 one run, `SERIES_TOMES_REST`, wrote every tome in turn, continuing Tomes II.A and II.B from their own runs' checkpoints. From 9 December each book has a run of its own (`SERIES_BOOK_I`; `SERIES_TOMES_ONLY` for Book II; `SERIES_BOOK_III`, `SERIES_BOOK_IV`, `SERIES_BOOK_V`, `SERIES_BOOK_VI`), and a continuation carries a run on under a key of its own (`_C2`, `_C3`). Each run's newest checkpoint is kept under the tome's folder; the line below names each tome's newest among them.
 
-- **TOME_II_A**: newest **the series run's checkpoint 31 (20261208T2036Z)** -> `tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_31_20261208T2036Z`
-  PDFs: [TOME.pdf](tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_31_20261208T2036Z/TOME.pdf) (413 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_A/SERIES_TOMES_REST_checkpoint_31_20261208T2036Z/TOME_WITH_HIS_TEXT.pdf) (429 pp)
-- **TOME_II_B**: newest **the series run's checkpoint 31 (20261208T2036Z)** -> `tomes/TOME_II_B/SERIES_TOMES_REST_checkpoint_31_20261208T2036Z`
-  PDFs: [TOME.pdf](tomes/TOME_II_B/SERIES_TOMES_REST_checkpoint_31_20261208T2036Z/TOME.pdf) (566 pp)
+- **TOME_III_B**: newest **the run `SERIES_BOOK_III_C3`'s checkpoint 02 (20261211T0000Z)** -> `tomes/TOME_III_B/SERIES_BOOK_III_C3_checkpoint_02_20261211T0000Z`
+  PDFs: [TOME.pdf](tomes/TOME_III_B/SERIES_BOOK_III_C3_checkpoint_02_20261211T0000Z/TOME.pdf) (1125 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_III_B/SERIES_BOOK_III_C3_checkpoint_02_20261211T0000Z/TOME_WITH_HIS_TEXT.pdf) (1124 pp)
+- **TOME_II_A**: newest **the run `SERIES_TOMES_ONLY_C2`'s checkpoint 11 (20261211T0040Z)** -> `tomes/TOME_II_A/SERIES_TOMES_ONLY_C2_checkpoint_11_20261211T0040Z`
+  PDFs: [TOME.pdf](tomes/TOME_II_A/SERIES_TOMES_ONLY_C2_checkpoint_11_20261211T0040Z/TOME.pdf) (413 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_A/SERIES_TOMES_ONLY_C2_checkpoint_11_20261211T0040Z/TOME_WITH_HIS_TEXT.pdf) (429 pp)
+- **TOME_II_B**: newest **the run `SERIES_TOMES_ONLY_C2`'s checkpoint 11 (20261211T0040Z)** -> `tomes/TOME_II_B/SERIES_TOMES_ONLY_C2_checkpoint_11_20261211T0040Z`
+  PDFs: [TOME.pdf](tomes/TOME_II_B/SERIES_TOMES_ONLY_C2_checkpoint_11_20261211T0040Z/TOME.pdf) (921 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_II_B/SERIES_TOMES_ONLY_C2_checkpoint_11_20261211T0040Z/TOME_WITH_HIS_TEXT.pdf) (927 pp)
+- **TOME_IV**: newest **the run `SERIES_BOOK_IV`'s checkpoint 03 (20261211T0054Z)** -> `tomes/TOME_IV/SERIES_BOOK_IV_checkpoint_03_20261211T0054Z`
+  PDFs: [TOME.pdf](tomes/TOME_IV/SERIES_BOOK_IV_checkpoint_03_20261211T0054Z/TOME.pdf) (117 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_IV/SERIES_BOOK_IV_checkpoint_03_20261211T0054Z/TOME_WITH_HIS_TEXT.pdf) (119 pp)
+- **TOME_V**: newest **the run `SERIES_BOOK_V_C3`'s checkpoint 02 (20261211T0053Z)** -> `tomes/TOME_V/SERIES_BOOK_V_C3_checkpoint_02_20261211T0053Z`
+  PDFs: [TOME.pdf](tomes/TOME_V/SERIES_BOOK_V_C3_checkpoint_02_20261211T0053Z/TOME.pdf) (321 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_V/SERIES_BOOK_V_C3_checkpoint_02_20261211T0053Z/TOME_WITH_HIS_TEXT.pdf) (323 pp)
+- **TOME_VI_B**: newest **the run `SERIES_BOOK_VI`'s checkpoint 30 (20261211T0053Z)** -> `tomes/TOME_VI_B/SERIES_BOOK_VI_checkpoint_30_20261211T0053Z`
+  PDFs: [TOME.pdf](tomes/TOME_VI_B/SERIES_BOOK_VI_checkpoint_30_20261211T0053Z/TOME.pdf) (918 pp); [TOME_WITH_HIS_TEXT.pdf](tomes/TOME_VI_B/SERIES_BOOK_VI_checkpoint_30_20261211T0053Z/TOME_WITH_HIS_TEXT.pdf) (933 pp)
+- **TOME_I_A**: begun, no chapter printed yet: **the run `SERIES_BOOK_I`'s checkpoint 31 (20261211T0039Z)** -> `tomes/TOME_I_A/SERIES_BOOK_I_checkpoint_31_20261211T0039Z`
+- **TOME_I_B**: begun, no chapter printed yet: **the run `SERIES_BOOK_I`'s checkpoint 31 (20261211T0039Z)** -> `tomes/TOME_I_B/SERIES_BOOK_I_checkpoint_31_20261211T0039Z`

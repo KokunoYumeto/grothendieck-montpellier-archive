@@ -1,0 +1,208 @@
+\chapter[Finite-order analytic consequences]{Finite-order analytic consequences of the arithmetic theorem base}
+\label{ch:analytic-base}
+
+\noindent\emph{Methods: abelian class field theory, Tate's global zeta
+integral, the regular representation and Euler-factor induction.}
+
+The distinction between finite-order and angular Hecke characters is needed
+both in effective prime selection and in the murmuration arguments below.
+The supplied extended Riemann hypothesis concerns Dedekind zeta functions.
+It implies the corresponding assertion for every finite-order Hecke
+character by classical abelian class field theory. It does not supply a
+Riemann hypothesis for an arbitrary Hecke character of nonzero infinity
+type. The following deductions were already outlined in the AI-produced
+\emph{Bridges sketch} supplied with the statements; no new priority is
+claimed for them. We give the full implications, with the poles accounted for.
+
+We use L.~Alp\"oge and an anonymous collaborator, 7 December 2026,
+statements at \url{https://alpo.ge/statements_only}, specifically
+\texttt{ExtendedRiemannHypothesis.lean} and, only in
+Proposition~\ref{prop:alp-artin-grh}, \texttt{ArtinHolomorphy.lean}
+\cite{Alpoge2026Statements}. The supplied files state the theorems with
+one \texttt{sorry} each. They are the prescribed theorem base here; this
+chapter does not claim a replay of their withheld formal proofs.
+
+\section{Finite-order Hecke characters}
+
+For a finite-order Hecke character $\chi$ of a number field $K$, write
+$L_K(s,\chi)$ for the finite part of the Euler product over the prime ideals, with the
+Euler factors at ramified primes understood in the primitive convention.
+Its completed function includes the usual real and complex gamma factors.
+We apply Tate's holomorphy theorem in Zheng's open account
+\cite[Theorem~2.3.8, Remark~2.3.10 and Corollary~2.3.13,
+pp.~45--47]{AnalyticZhengANT}. That account proves continuation by splitting
+the idelic integral at norm one and applying Poisson summation. The two
+possible polar terms occur only for norm characters. A nontrivial
+finite-order character is not a norm character, so its completed function
+is entire. Dividing by gamma factors, whose reciprocals are entire, gives
+the corresponding assertion for its finite $L$-function.
+
+\begin{proposition}[Finite-order Hecke Riemann hypothesis]
+\label{prop:alp-finite-hecke-grh}
+For every number field $K$ and every nontrivial finite-order Hecke character
+$\chi$, the function $L_K(s,\chi)$ is entire, is nonzero at $s=1$, and
+every zero with $\operatorname{Re}s>0$ has
+$\operatorname{Re}s=\tfrac12$.
+The same zero assertion holds for an imprimitive version obtained by
+omitting finitely many Euler factors. For the trivial character it holds
+for $(s-1)\zeta_K(s)$.
+\end{proposition}
+\begin{proof}\label{prop:alp-finite-hecke-grh:proof}
+Global reciprocity realizes $\chi$ as a character of a finite abelian
+Galois extension $L/K$. One may take the cyclic extension fixed by its
+kernel. The reciprocity and character correspondence are given in
+\cite[Chapter~I, Theorem~4.16; Chapter~V, Theorem~3.6;
+Chapter~VIII, \S10]{AnalyticMilneCFT2020}. Put $G=\operatorname{Gal}(L/K)$.
+The Euler factors give
+\[
+ \zeta_L(s)=\prod_{\psi\in\widehat G}L_K(s,\psi)
+ =\zeta_K(s)\prod_{\substack{\psi\in\widehat G\\\psi\ne1}}
+                    L_K(s,\psi),\qquad \operatorname{Re}s>1.
+\]
+This identity includes ramified primes: taking inertia invariants in the
+regular representation leaves the permutation representation on inertia
+cosets, and Frobenius cycles have the residue degree as their length.
+Thus its determinant is the local Dedekind factor. Meromorphic
+continuation extends the identity to the plane.
+
+Each nontrivial factor is entire by the preceding Tate argument.
+Both Dedekind zeta functions have a simple pole at one with nonzero
+residue, by \cite[Corollary~2.3.14, p.~47]{AnalyticZhengANT}. Consequently
+\[
+ \prod_{\psi\ne1}L_K(1,\psi)
+  =\frac{\operatorname{Res}_{s=1}\zeta_L(s)}
+         {\operatorname{Res}_{s=1}\zeta_K(s)}\ne0.
+\]
+In particular no factor vanishes at one. At any other point
+$s_0$ with positive real part, a zero of $L_K(s,\chi)$ would force a
+zero of $\zeta_L(s)$, since no factor on the right has a pole there.
+The supplied \texttt{ExtendedRiemannHypothesis.lean} puts that zero on
+the critical line. Its own assertion gives the trivial-character case.
+
+Removing an unramified Euler factor multiplies the function by
+$1-\alpha(\mathrm N\mathfrak p)^{-s}$, with $|\alpha|=1$.
+Any zero of this polynomial in $(\mathrm N\mathfrak p)^{-s}$ has
+$\operatorname{Re}s=0$. Finite omission therefore introduces no zero in
+the asserted half-plane.
+\end{proof}
+
+\section{Finite-image Artin representations}
+
+\begin{proposition}[Artin zero locations]
+\label{prop:alp-artin-grh}
+Let $\rho$ be a finite-dimensional complex representation of a finite
+Galois group $G=\operatorname{Gal}(L/K)$, and let
+$m=\dim\rho^G$. Then
+\[
+       (s-1)^mL_K(s,\rho)
+\]
+extends to an entire function, is nonzero at one, and has all its zeros
+with positive real part on $\operatorname{Re}s=\tfrac12$.
+Here the Euler factor at a prime $\mathfrak p$ is defined on the inertia
+invariants, as in the supplied \texttt{ArtinHolomorphy.lean}.
+\end{proposition}
+\begin{proof}\label{prop:alp-artin-grh:proof}
+Write the regular representation as
+$\bigoplus_{\pi\in\widehat G}\pi^{\oplus\dim\pi}$.
+The same inertia-coset calculation as above gives the Artin factorization
+\[
+ \zeta_L(s)=\zeta_K(s)
+       \prod_{\substack{\pi\in\widehat G\\\pi\ne1}}
+                      L_K(s,\pi)^{\dim\pi}.
+\]
+The character-theoretic construction and induction identity are explained
+in \cite[Chapter~VIII, \S10]{AnalyticMilneCFT2020}. The supplied
+\texttt{ArtinHolomorphy.lean} makes each nontrivial irreducible factor
+entire, in exactly this ramified Euler-factor convention. Comparing the
+nonzero residues at one shows that their product at one is nonzero,
+hence every such factor is nonzero there. Away from one, a zero of one
+of these factors in the positive half-plane forces a zero of $\zeta_L$.
+The supplied extended Riemann hypothesis puts it on the critical line.
+
+Maschke's theorem decomposes $\rho$ as a direct sum of irreducibles.
+Its trivial summand has multiplicity $m$, and its Artin function is the
+product of the corresponding factors. Multiplying its $m$ Dedekind
+poles by $(s-1)^m$ proves the entire continuation and the nonvanishing
+at one. The asserted zero locations follow factor by factor. No
+automorphy assertion for an infinite-image representation is used.
+\end{proof}
+
+\section{A Gaussian quadratic comparison}
+
+The preceding finite-order consequence removes the zero hypothesis in
+Gao--Zhao's Gaussian quadratic murmuration theorem. This is a comparison
+family for the later cubic and quartic rational twists. The averaging
+parameters in this result range over the two-dimensional Gaussian lattice.
+
+Let $K=\mathbb Q(i)$, $\mathcal O=\mathbb Z[i]$ and $\lambda=1+i$.
+Primary means congruent to $1$ modulo $\lambda^3$; $\mu_K$ denotes the
+Gaussian ideal M\"obius function, evaluated at a primary generator when
+one is specified. The quadratic residue symbol is extended by zero on
+nonunits. For a nonnegative $\Phi\in C_c^\infty((0,\infty))$, set
+\[
+ \widetilde\Phi(t)=\int_{\mathbb R^2}
+       \Phi(x^2+y^2)e^{-2\pi i ty}\,dx\,dy
+\]
+and, for $u>0$ and $3/4<\delta<1$, define
+\[
+ M_\Phi(u,X,\delta)=\frac{\log X}{X^{1+\delta}}
+ \sum_{\substack{\varpi\ {m primary\ prime}\\
+           uX\le\mathrm N\varpi\le uX+X^\delta}}
+ \sum_{\substack{c\in\mathcal O\\(c,\lambda)=1}}
+ \mu_K(c)^2\Phi\!\left(\frac{\mathrm Nc}{X}\right)
+       \left(\frac{i\lambda^5c}{\varpi}\right)_2
+       \sqrt{\mathrm N\varpi}.
+\]
+
+\begin{corollary}[Gao--Zhao in the prescribed theorem base]
+\label{cor:alp-gaussian-quadratic-murmuration}
+The limit of $M_\Phi(u,X,\delta)$ as $X\to\infty$ exists and is
+\[
+ M_\Phi(u)=\frac14
+  \sum_{l\ {m primary}}\frac{\mu_K(l)}{\mathrm N(l)^2}
+  \sum_{\substack{k\in\mathcal O\\k\ne0}}
+       (-1)^{\mathrm Nk}
+       \widetilde\Phi\!\left(
+          \frac{\mathrm Nk}{\sqrt{2u}\,\mathrm Nl}\right).
+\]
+The inner sum is taken first. Moreover,
+\[
+  \lim_{u\downarrow0}M_\Phi(u)=0,
+  \qquad
+  \lim_{u\to\infty}M_\Phi(u)
+       =-\frac{\widetilde\Phi(0)}{3\zeta_K(2)}.
+\]
+\end{corollary}
+\begin{proof}\label{cor:alp-gaussian-quadratic-murmuration:proof}
+These are the formulas of Gao--Zhao
+\cite[Theorem~1.1 and proof, \S\S2--3, pp.~1--9]{AnalyticGaoZhao2026}.
+We check the imported hypothesis, rather than changing their averaging
+measure. Their Section~2.1 identifies the quadratic symbols as Hecke
+characters of trivial infinity type. Every nonprincipal prime sum to
+which they apply GRH in (3.4)--(3.5) and in the nonsquare Poisson
+frequencies is therefore a finite-order Hecke character. Their principal
+prime-ideal estimate (3.11) uses $\zeta_K$. All these hypotheses follow
+from Proposition~\ref{prop:alp-finite-hecke-grh}.
+
+For the route through their proof, the squarefree sieve is split at
+$\mathrm Nl=X^{1/4}$. The GRH character bound makes the large-square
+tail and the nonsquare Poisson frequencies tend to zero when
+$\delta>3/4$. Quadratic Poisson summation on $\mathbb Z[i]$ leaves the
+square frequencies; the map $k\mapsto k^2$ has multiplicity two,
+giving the factor $1/4$ after the Poisson normalization. Their alternating
+theta estimate makes the resulting outer $l$-series uniformly
+convergent on compact $u$-intervals. The principal prime-ideal theorem
+then gives the displayed limit. The same alternating estimate gives the
+large-$u$ limit, using
+\[
+ \sum_{l\ {m primary}}\frac{\mu_K(l)}{\mathrm N(l)^2}
+       =\frac{4}{3\zeta_K(2)}.
+\]
+For small $u$, their Mellin transform has a pole at exponent two;
+its residue cancels the constant term and leaves $O(u^{1/8})$.
+The transform computation and this cancellation are in Section~3.4.
+Thus their proved conditional theorem becomes the asserted theorem
+in the prescribed base. No statement about a family with rational
+twisting parameters, or about angular Hecke characters, follows from
+this change of hypotheses.
+\end{proof}

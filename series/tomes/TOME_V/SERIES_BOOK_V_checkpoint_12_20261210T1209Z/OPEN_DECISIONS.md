@@ -1,0 +1,11 @@
+# Decisions and source discrepancies
+
+1. The attachment layer reported TOME_V.zip and CONNES_F1_CORPUS_TEXT.zip as unavailable. Both exact named files were found in the prompt's authorized Drive source folder, downloaded afresh and CRC-checked. Their byte counts and SHA-256 hashes are in the recovery record. No inaccessible attachment is claimed as read through that layer.
+2. The specific Book V final integration table contains 477 rows; the generic reference elsewhere to 942 rows is not substituted for this inspected count. The newer 477-row table is the starting source for reconciling its 94-row predecessor. Its inherited verdicts remain source metadata until checked here.
+3. The generic library-backlink key TOME_III_B conflicts with this session's explicit Book V scope. Current backlinks use TOME_V, retaining the original source identifiers.
+4. The posted tubes theorem already states the finite threshold and the hypercomplete conclusion correctly. The countable Hilbert-cube example answers the explicitly requested extension to ordinary unbounded sheaves. No refutation of the posted finite/hypercomplete theorem is claimed.
+5. In the description of the open-slice equivalence, the inverse is extension by the initial sheaf along the open immersion. The functor is written explicitly. This repairs the inherited wording that called this inverse pushforward without specifying the functor.
+6. Unassessed inventory and worklist rows retain an empty mathematical verdict with a separate assessment field. Placeholder mathematical conclusions would misreport the work; the original validator is allowed to expose unfinished coverage throughout the run.
+7. The earlier workspace capacity problem ended with a fresh executor. Work was recovered into the dedicated project directory; no unrelated project data was removed. Source archives and unchanged third-party texts remain excluded from output packages; all newly written deliverables, derivations, records and code are included.
+
+8. The unchanged original checker flags the required results-library hyperlinks through its account-name regex. Exact matched lines, the specific link requirement and the CC0 requirement are preserved in records/RESULT_LIBRARY_CHECKER_CONFLICT.json. No link is removed, no checker is edited or bypassed, and the actual failed completion result remains reported.

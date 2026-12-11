@@ -1,0 +1,415 @@
+\chapter{Finite flags and normalized cells}\label{ch:flags}
+\noindent\textit{Methods: colored chambers, finite-sheet extension, residue connectivity, Alexander's isotopy, and topological link recognition.}
+
+The finite flag set determines a normalized-ball filtration exactly when its proposed cell boundaries are spheres, its lower residue maps preserve each normalized cell, and its chamber space passes the topological manifold test. For maps, the decisive fact is that a sheet over an open cell extends uniquely to its normalized closed ball. The resulting correspondence is given by explicit coordinate maps, including the quotient on morphisms needed for faithfulness.
+
+Grothendieck states the cartographic correspondence in cote~76, scans~36--42, and asks for its essential image on scan~43. Voevodsky's orbit construction \citep[\S2.0]{Voevodsky1990} supplies the chamber model. Brisson's theorem treats embedded closed ball cells \citep[\S3, pp.~393--395; Theorem~2, p.~409]{Brisson1993}. Cardoze, Miller and Phillips retain incidence occurrences and formulate orthogonality \citep[Definition~3, author version p.~6; Theorem~3, p.~9]{Cardoze2006}. The maps below identify that axiom with the residue condition used here. The reconstruction combines these inputs with Edwards's link test; its statements for the present finite filtration category, and the later map results, originate in the AI-authored papers \citet{EarlierFlags2026,Cartographic2026}. We retain their attribution. Michel Hua's proof of Grothendieck's earlier partial-flag gluing lemma is \citet[\S57, Theorem~57.2, pp.~286--287]{Hua2026}; its map is the restriction from a union of types to a fiber product. The sphere and normalized-cell requirements of the present question enter in the constructions below.
+
+The proof has seven exact steps.
+\begin{enumerate}
+\item Coordinate-preserving chamber identifications give the finite cell space and its subdivision, by the face calculation in Lemma~\ref{lem:flags-chambers}.
+\item A finite sheet extends uniquely to its closed normalized ball because its connected boundary cluster set lies in one finite fiber; the same argument controls an interval parameter (Lemmas~\ref{lem:flags-sheet}--\ref{lem:flags-parameter}).
+\item Connected normal residues identify truncated flags with higher-generator orbits, and the normalized sheets identify their lower incidence maps (Proposition~\ref{prop:flags-cascade}).
+\item The sphere, residue and manifold conditions reconstruct the filtration by coning its normalized boundaries; the coordinate maps give both inverse identifications (Theorem~\ref{thm:flags-recognition}).
+\item Orbit bijections realize every admissible cascade map, and the unique flag-fixing factor is isotopic to the identity by Alexander's deformation (Theorem~\ref{thm:flags-cascades}).
+\item Preservation of the two local sides characterizes the restricted maps, yielding the stated full-flag equivalence and its quasi-inverse (Theorem~\ref{thm:flags-equivalence}).
+\item The suspension construction transports sphere recognition to the finite flag data, giving the exact algorithmic and undecidability statements (Theorem~\ref{thm:flags-algorithm}).
+\end{enumerate}
+
+\hispassage{flags-question}
+
+\section{The geometric and finite data}
+
+\Needspace{6\baselineskip}
+\begin{definition}[Normalized-ball filtration]\label{def:flags-filtration}
+An admissible finite filtration of length \(n\) is a compact Hausdorff space with closed subspaces
+\[
+ \varnothing=X_{-1}\subset X_0\subset\cdots\subset X_n=X
+\]
+and finitely many characteristic maps \(a_e:D^i_e\to X_i\) for each \(i\). Each \(D^i_e\) is a closed topological ball, each characteristic map has finite point fibers, its interior maps homeomorphically to an open component of \(X_i\setminus X_{i-1}\), and its boundary maps into \(X_{i-1}\). The topology on \(X_i\) is the attachment quotient topology. On the disjoint union of the normalized boundaries, the inverse images of the lower skeleta form an admissible filtration in dimension \(i-1\), recursively. The boundary map is a covering over every open lower cell; the empty covering is allowed. At dimension zero the data are a finite discrete space. A filtered \(n\)-manifold has, in addition, underlying space a compact topological \(n\)-manifold without boundary.
+\end{definition}
+
+We keep separate occurrences of an incidence: the two endpoints of a normalized interval may have the same image in \(X_0\). A flag ending at an \(i\)-cell is a flag of its normalized boundary followed by that cell. Write \(E_i(X)\) for this set, and \(E_0(X)=X_0\). Forgetting the last entry gives the transition \(E_i(X)\to E_{i-1}(X)\). The internal changes of a flag are involutions \(\sigma_0,\ldots,\sigma_{i-1}\); the construction below proves that they are defined and commute at distance at least two. In a manifold, a codimension-one flag has two top incidences, giving the additional involution \(\sigma_n\) on \(E_n(X)\).
+
+For \(n\geq1\) we use
+\[
+ G_n=\langle \sigma_0,\ldots,\sigma_n\mid
+ \sigma_i^2=1,\ [\sigma_i,\sigma_j]=1\ (|i-j|\geq2)\rangle.
+\]
+A finite cartographic set is a finite \(G_n\)-set on which every displayed generator is fixed-point-free. For a finite set \(Q\) with involutions \(r_0,\ldots,r_d\), set
+\begin{equation}\label{eq:flags-chamber}
+ K_d(Q)=(Q\times\Delta^d)/\sim,\qquad
+ (q,t)\sim(r_kq,t)\quad\text{when }t_k=0.
+\end{equation}
+The vertices of \(\Delta^d\) have colors \(0,\ldots,d\). Every identification in \eqref{eq:flags-chamber} preserves the whole coordinate vector \(t\).
+
+For a cartographic set \(F\), put
+\begin{equation}\label{eq:flags-quotients}
+ H_i=\langle\sigma_{i+1},\ldots,\sigma_n\rangle,
+ \qquad F_i=F/H_i,
+ \qquad L_i=\langle\sigma_0,\ldots,\sigma_{i-1}\rangle.
+\end{equation}
+Here \(F/H_i\) means the set of \(H_i\)-orbits. The group \(L_i\) acts on \(F_i\), since its generators commute with those of \(H_i\). For each \(L_i\)-orbit \(O\subset F_i\), define
+\begin{equation}\label{eq:flags-boundary}
+ B(i,O)=K_{i-1}(O),\qquad
+ q_{i,O,j}:O/\langle\sigma_{j+1},\ldots,\sigma_{i-1}\rangle\longrightarrow F_j
+ \quad(0\leq j<i).
+\end{equation}
+The map on the right is induced by the orbit projection from \(F\); the lower generators \(\sigma_0,\ldots,\sigma_{j-1}\) commute with it. These are all the operators needed on that quotient.
+
+\Needspace{6\baselineskip}
+\begin{lemma}[Chambers with face identities]\label{lem:flags-chambers}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-lem-flags-coordinate}{results library 741.6}; \href{https://kokunoyumeto.github.io/results-library/c/0772/index.html\#e-vol-iv-b-combinatorial-lem-flags-coordinate}{results library 772.3}}
+The space \(K_d(Q)\) is compact Hausdorff. Each closed chamber embeds, and its faces of nonempty color set \(I\) are indexed by
+\[
+ Q/\langle r_k:k\notin I\rangle.
+\]
+Its face-poset subdivision is an ordinary finite simplicial complex with the same realization. The subspace of \(K_n(F)\) on colors at most \(i\) is obtained from the preceding subspace by attaching \(CB(i,O)\), once for each \(L_i\)-orbit \(O\subset F_i\). The maps on their boundaries are the maps \(q_{i,O,j}\) with unchanged coordinates. Distinct interior points of a single cone have distinct images.
+\end{lemma}
+\sourcecredit{Vince constructs the colored-chamber quotient in \S2, pp.~3--4, and proves its residue correspondence for nondegenerate incidence structures in Theorems~3.1--3.3, pp.~7--8 \citep{Vince1983}. For his graph with neighbor operators \(r_i\), a path using colors outside \(I\) is a word in those operators; hence \([q,t]\mapsto[q,t]\) identifies his quotient with the one above. Voevodsky gives the orbit formulation \citep[\S2.0]{Voevodsky1990}. The subdivision convention is Hatcher's regular simplicial cell convention \citep[Appendix, p.~535]{Hatcher2002}.}
+\begin{proof}\label{lem:flags-chambers:proof}
+At a point whose positive coordinates have index set \(I\), precisely the generators indexed outside \(I\) may be used. Thus the equivalence class consists of one fixed coordinate vector and the indicated orbit of chamber labels. For each of the finitely many pairs of chamber labels, the allowed coordinate vectors form a finite union of closed faces. The equivalence relation is closed in a compact Hausdorff space, so its quotient is Hausdorff. Coordinates distinguish points of a single closed chamber; that chamber consequently embeds.
+
+Subdivide each embedded simplex by its chains of actual faces. Coordinate identifications carry each such subdivision to the corresponding subdivision on the attached face. Two chains meet along their common subchains. Their order complex is therefore an ordinary simplicial complex and its piecewise barycentric map is a homeomorphism onto the quotient.
+
+On colors at most \(i\), the higher coordinates vanish and first quotient the labels by \(H_i\). Where the coordinate of color \(i\) is positive, the remaining identifications use exactly \(L_i\). Writing \(\Delta^i\) as the cone from that vertex gives one cone on \(K_{i-1}(O)\) for each orbit \(O\). At its base the generator \(\sigma_i\) becomes available, and on a face of still smaller maximal color the further generators become available. These are exactly the indicated maps to \(F_j\). The coordinate description also proves the interior injectivity.
+\end{proof}
+
+\section{The extension method}
+
+\Needspace{6\baselineskip}
+\begin{lemma}[Finite-sheet extension]\label{lem:flags-sheet}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-lem-flags-sheet}{results library 741.7}; \href{https://kokunoyumeto.github.io/results-library/c/0772/index.html\#e-vol-iv-b-combinatorial-lem-flags-sheet}{results library 772.4}}
+Let \(S,T\) be closed topological \(j\)-balls, let \(Y\) be Hausdorff, and let \(u:S\to Y\), \(v:T\to Y\) be continuous maps with finite point fibers. Every homeomorphism \(h:\Int S\to\Int T\) satisfying \(vh=u\) extends uniquely to a homeomorphism \(\bar h:S\to T\) satisfying \(v\bar h=u\).
+\end{lemma}
+\sourcecredit{This is the normalized-sheet argument of \citet[Lemma~3.2]{EarlierFlags2026}, retained as AI-produced mathematics. Its topological ingredients are compactness, connectedness, and uniqueness of continuous extension to a Hausdorff space. The covering input used with it is Hatcher's Theorem~1.38, p.~67.}
+\begin{proof}\label{lem:flags-sheet:proof}
+The zero-dimensional case consists of a point. Choose ball coordinates in positive dimension. For \(x\in\partial S\), choose a nested basis \(U_m\) of relative half-ball neighborhoods with closures decreasing to \(\{x\}\). The sets
+\[
+ A_m=\overline{h(U_m\cap\Int S)}\subset T
+\]
+are nonempty, compact, connected and nested. Their intersection is nonempty and connected. Every point \(z\) of that intersection is a limit of values \(h(x_m)\) with \(x_m\to x\), by the metric compactness of the balls. Thus \(v(z)=u(x)\). The intersection lies in the finite set \(v^{-1}(u(x))\), and hence is a singleton. Every cluster value of \(h\) at \(x\) is that point.
+
+The closure of the graph of \(h\) in \(S\times T\) has one point above each \(x\in S\). Its projection to \(S\) is a continuous bijection from a compact space to a Hausdorff space and is a homeomorphism. The second projection gives the continuous extension. Applying the same argument to \(h^{-1}\), with the finite map \(u\), gives its inverse. The identities and the equality over \(Y\) extend from the dense interiors. Density also gives uniqueness.
+\end{proof}
+
+The lemma applies to the sheet of a boundary map over an open lower cell. A connected covering of an open ball is a homeomorphism, by the covering classification \citep[Theorem~1.38, p.~67]{Hatcher2002}. Compose its source characteristic map with the boundary map to obtain \(u\), and take the target characteristic map as \(v\). Both are finite. The extension respects every inverse-image stratum, since it is an equality over the target filtered space.
+
+\Needspace{6\baselineskip}
+\begin{lemma}[Interval parameter]\label{lem:flags-parameter}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-lem-flags-parameter}{results library 741.8}}
+Let \(S,T\) be closed topological \(j\)-balls and let \(Y\) be Hausdorff. Let \(I=[0,1]\), let \(v:T\to Y\) be continuous with finite point fibers, and let \(u:S\times I\to Y\) be continuous with finite slices \(u_t\). A continuous family of interior homeomorphisms \(h_t:\Int S\to\Int T\) satisfying \(vh_t=u_t\) extends to a parameter-preserving homeomorphism
+\[
+ S\times I\longrightarrow T\times I,
+ \qquad(x,t)\longmapsto(\bar h_t(x),t).
+\]
+\end{lemma}
+\begin{proof}\label{lem:flags-parameter:proof}
+At a boundary point of \(S\times I\) lying over \(\partial S\), use a nested basis of product half-balls. Their intersections with \(\Int S\times I\) are connected, including at the endpoints of \(I\). The closures of their images have connected nonempty intersection. Under \(v\times\id_I\) this intersection maps to the single point \((u(x,t),t)\), whose fiber is finite. Thus it is one point. The graph argument of Lemma~\ref{lem:flags-sheet} gives joint continuity. Each slice is the unique extension of that lemma and is a homeomorphism. The product map is consequently bijective, and compactness makes it a homeomorphism. This proof obtains continuity of the inverse on the compact products without presupposing it on the open cells.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\begin{lemma}[Compatible chamber coordinates]\label{lem:flags-coordinates}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-prop-flags-cascade}{results library 741.10}; \href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-lem-flags-general-coordinates}{results library 741.15}; \href{https://kokunoyumeto.github.io/results-library/c/0772/index.html\#e-vol-iv-b-combinatorial-prop-flags-cascade}{results library 772.6}}
+An admissible finite filtration has compatible colored chamber coordinates on every normalized ball and on the whole space. The chambers are indexed by incidence flags. Their identifications preserve coordinates. Over any fixed lower cell, every incident normalized sheet has the same boundary coordinates as that target cell, transported by the unique finite-sheet extension.
+\end{lemma}
+\begin{proof}\label{lem:flags-coordinates:proof}
+Proceed up the dimensions. A zero-cell supplies its own coordinate. Once coordinates have been chosen on the lower cells, each open sheet on a normalized boundary maps homeomorphically onto a lower open cell. Lemma~\ref{lem:flags-sheet} transports its closed-cell coordinates to that sheet. On a smaller incidence both resulting coordinate maps extend the same map on its open cell, and their equality follows from the uniqueness in that lemma. They therefore give compatible coordinates on the entire normalized boundary. Cone this boundary triangulation to an interior point of the normalized ball; a parametrization of the ball extending its prescribed boundary identifies that cone with the ball. Such a parametrization exists by radial extension of a boundary homeomorphism. The finite attachment quotient then gives compatible coordinates on the whole skeleton. Repetition proves the assertion. This also constructs a finite triangulation after the face-poset subdivision of Lemma~\ref{lem:flags-chambers}.
+\end{proof}
+
+\section{Residues and the recognition theorem}
+
+\Needspace{6\baselineskip}
+\begin{lemma}[Connected normal residues]\label{lem:flags-residues}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-lem-flags-residues}{results library 741.9}; \href{https://kokunoyumeto.github.io/results-library/c/0772/index.html\#e-vol-iv-b-combinatorial-lem-flags-residues}{results library 772.5}}
+In a triangulation of a connected closed topological manifold, full flags containing a fixed partial flag are connected by changes at its missing ranks. The same holds for a connected closed pure simplicial pseudomanifold whose positive-dimensional links are connected and have connected facet-adjacency graphs. In the manifold case the latter link property follows from local homology.
+\end{lemma}
+\begin{proof}\label{lem:flags-residues:proof}
+Local homology makes the triangulation pure and puts exactly two facets above a codimension-one face. A positive-dimensional simplex link has the integral homology of a sphere, so its top homology over \(\F_2\) has dimension one. In any finite closed pure pseudomanifold, a sum of facets is a cycle over \(\F_2\) exactly when its coefficients agree across every codimension-one face. Therefore the dimension of top homology is the number of components of the facet-adjacency graph. It follows that the adjacency graph of each positive-dimensional link is connected. For the whole connected closed manifold the same conclusion follows from its mod-two fundamental class \citep[Theorem~3.26, p.~236]{Hatcher2002}.
+
+For the pseudomanifold assertion, the facets containing a fixed vertex form a connected adjacency family: their adjacency is that of its link, which is connected by the stated link assumption. In dimension one the two edges through a vertex are directly adjacent. The connected one-skeleton joins any two vertices by an edge path. The endpoint vertex-star families for an edge share a facet containing that edge, since the complex is pure. Thus these families join to one global facet-adjacency component. The same argument applies in every positive-dimensional link under the assumptions of the statement.
+
+Now consider the intervals between successive faces of the fixed partial flag. An interval lying inside one simplex is Boolean; adjacent transpositions connect its maximal chains. The interval above its largest proper face is the face structure of that face's link. A path in the link's facet-adjacency graph connects its top simplices, and Boolean-interval moves connect the chains within each. A link of dimension zero has its two points joined by the change at the remaining rank. Combining these moves in the separate intervals gives the required path of full flags.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\begin{proposition}[Recovering the lower flags]\label{prop:flags-cascade}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-prop-flags-cascade}{results library 741.10}; \href{https://kokunoyumeto.github.io/results-library/c/0772/index.html\#e-vol-iv-b-combinatorial-prop-flags-cascade}{results library 772.6}}
+For a filtered \(n\)-manifold, \(F=E_n(X)\) is a cartographic set and the projection of a full flag to its truncation induces
+\[
+ E_i(X)\simeq F/\langle\sigma_{i+1},\ldots,\sigma_n\rangle.
+\]
+The \(L_i\)-orbits are the normalized \(i\)-cells. The map from each normalized lower boundary cell to its target cell induces a bijection of their incidence flags.
+\end{proposition}
+\begin{proof}\label{prop:flags-cascade:proof}
+Use the compatible triangulation of Lemma~\ref{lem:flags-coordinates}. A change of an intermediate entry chooses the other face in a two-step simplex interval; a change at the top uses the two local incidences at a codimension-one face. The involutions have no fixed point. Changes in disjoint two-step intervals commute, giving the stated relations.
+
+Higher changes preserve a truncated flag. Conversely, Lemma~\ref{lem:flags-residues} connects all its completions by higher changes, so the fibers of truncation are exactly the displayed orbits. Within one normalized cell, its boundary sphere has connected flags under the internal changes by the same lemma, including the two-point boundary of an interval. This identifies the internal orbits. Finally, the normalized-sheet homeomorphism of Lemma~\ref{lem:flags-sheet} respects the whole lower filtration and its incidence occurrences, giving the flag bijection.
+\end{proof}
+
+For a finite pure ordinary simplicial complex \(L\) of dimension \(d\), write \(\mathcal M_d(L)\) for the conditions
+\begin{equation}\label{eq:flags-links}
+ \widetilde H_*(\lk_L\tau;\Z)
+ \simeq\widetilde H_*(S^{d-\dim\tau-1};\Z)
+ \quad(\varnothing\ne\tau\in L),
+\end{equation}
+together with simple connectivity of every vertex link when \(d\geq3\). We use the empty \((-1)\)-sphere convention. In dimension zero \(\mathcal M_0\) means a finite discrete space.
+
+\Needspace{6\baselineskip}
+\begin{lemma}[Topological link recognition]\label{lem:flags-manifold}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-lem-flags-manifold}{results library 741.11}; \href{https://kokunoyumeto.github.io/results-library/c/0772/index.html\#e-vol-iv-b-combinatorial-lem-flags-manifold}{results library 772.7}}
+The realization of a finite pure \(d\)-complex is a topological manifold without boundary exactly when \(\mathcal M_d\) holds.
+\end{lemma}
+\sourcecredit{For \(d\ne4\), this is Edwards's polyhedral--topological characterization \citep[\S8, pp.~118--119]{Edwards1980}. The argument below supplies the dimension-four case from the surface theorem \citep[Theorem~5.1, pp.~15--16]{PutmanSurfaces} and Perelman's theorem, in the formulation of \citet[Corollary~0.2(a), p.~6; opening footnote, p.~5]{MorganTian2007}. We also retain the earlier proof's Freedman--Siebenmann route, with the exact proper-homotopy comparison below. These are classical inputs.}
+\begin{proof}\label{lem:flags-manifold:proof}
+Local homology proves \eqref{eq:flags-links} for a triangulated manifold. At a vertex in dimension at least three, sufficiently small punctured conical stars have fundamental group equal to that of the vertex link. Nest a punctured coordinate ball between two such stars. The inclusion between the stars induces an isomorphism on fundamental groups and factors through the simply connected punctured ball. The link's fundamental group is therefore trivial. This proves necessity in every dimension.
+
+Edwards's theorem gives sufficiency outside dimension four. In dimension four, the links of edges are two-dimensional homology manifolds: their vertex links are connected one-dimensional homology spheres, hence circles. They are closed surfaces with the homology of \(S^2\), hence are \(S^2\). Each vertex link of \(L\) is consequently a triangulated closed three-manifold. The required simple connectivity and Perelman's theorem identify it with \(S^3\). Every vertex star is then the cone on \(S^3\), a four-ball neighborhood. These neighborhoods establish the manifold assertion.
+
+There is a second proof of this local conclusion that preserves the Freedman--Siebenmann input of the earlier recognition proof. Let \(J\) be one of these simply connected homology three-sphere links. Collapse the complement of an embedded open ball to obtain a degree-one map \(J\to S^3\). It is a homology equivalence, hence a homotopy equivalence by the homology form of Whitehead's theorem \citep[Corollary~4.33, pp.~367--368]{Hatcher2002}. Taking its product, its homotopy inverse, and their homotopies with \(\id_{\R}\) gives a proper homotopy equivalence \(J\times\R\simeq S^3\times\R\): compactness of the link keeps each homotopy proper. Freedman's Corollary~\(1.3'\), attributed there to Siebenmann, gives a homeomorphism of these products \citep[pp.~367--368]{Freedman1982}. After interchanging the ends when necessary, it extends over one end to a homeomorphism from the open cone on \(J\) to \(\R^4\). Indeed, complements of compact intervals times the compact link form the end-neighborhood basis, which becomes the cone-vertex neighborhood basis after that end is added. This is the required four-dimensional local chart.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\begin{theorem}[Exact finite recognition]\label{thm:flags-recognition}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-thm-flags-recognition}{results library 741.1}; \href{https://kokunoyumeto.github.io/results-library/c/0772/index.html\#e-vol-iv-b-combinatorial-thm-flags-recognition}{results library 772.1}; \href{https://kokunoyumeto.github.io/results-library/c/0823/index.html\#e-research-sa04-a4-essential-image}{results library 823.47}}
+Let \(n\geq1\). A nonempty finite cartographic set \(F\) is the full flag set of an admissibly filtered \(n\)-manifold exactly when the following conditions hold:
+\begin{enumerate}[label=\textup{(\Alph*)}]
+\item[\textup{(S)}] Every \(B(i,O)\) in \eqref{eq:flags-boundary} is homeomorphic to \(S^{i-1}\).
+\item[\textup{(R)}] Each \(q_{i,O,j}\) restricts to a bijection on each \(L_j\)-orbit onto its image orbit.
+\item[\textup{(M)}] The ordinary face-poset subdivision of \(K_n(F)\) satisfies \(\mathcal M_n\).
+\end{enumerate}
+The realization is the successive attachment of \(CB(i,O)\) by unchanged coordinates. Its underlying space is \(K_n(F)\), and its lower flag sets are the \(F_i\). It is connected exactly when \(G_n\) acts transitively on \(F\).
+\end{theorem}
+\sourcecredit{Grothendieck's question is cote~76, scan~43. The recognition theorem is \citet[Theorem~A]{EarlierFlags2026}; the combinatorial and manifold inputs are credited above. Its content here is the exact identification of the quotient maps with normalized-cell incidences.}
+\begin{proof}\label{thm:flags-recognition:proof}
+For necessity, choose compatible coordinates on a realization. Proposition~\ref{prop:flags-cascade} identifies its lower flags with \(F_i\). A normalized \(i\)-ball then has boundary \(B(i,O)\), proving (S). The final assertion of that proposition proves (R). The coordinate quotient is \(K_n(F)\), so Lemma~\ref{lem:flags-manifold} proves (M).
+
+For sufficiency use induction on the positive ambient dimension, with finite discrete sets as the dimension-zero case. Within that induction start with \(X_0=F_0\), and attach the cones of Lemma~\ref{lem:flags-chambers} in increasing cell dimension. We verify the entire boundary filtration of the new cone, as follows.
+
+Fix \(Q=O\subset F_i\), and for \(0\leq j<i\) put
+\[
+ D_j=Q/\langle\sigma_{j+1},\ldots,\sigma_{i-1}\rangle,
+ \qquad \phi_j=q_{i,O,j}:D_j\longrightarrow F_j.
+\]
+For an internal orbit \(U\subset D_j\), write \(V=\phi_j(U)\). Condition (R) makes \(\phi_j|_U\) an equivariant bijection, so unchanged coordinates give
+\[
+ K_{j-1}(U)\xrightarrow{\ \simeq\ }B(j,V)\qquad(j\geq1).
+\]
+These are spheres by (S). To check the residue condition inside \(Q\), take \(j<\ell<i\) and an internal orbit \(U\subset D_\ell\). The bijection \(U\to V=\phi_\ell(U)\) induces a bijection after quotienting both sides by \(\sigma_{j+1},\ldots,\sigma_{\ell-1}\). Its composite with the residual map \(V/\langle\sigma_{j+1},\ldots,\sigma_{\ell-1}\rangle\to F_j\) is the map obtained by first taking the residual map to \(D_j\) and then applying \(\phi_j\). On each lower orbit the first residual map and \(\phi_j\) are bijective, by (R). This commuting square forces the residual map to \(D_j\) to be bijective too. Thus every lower instance of (R) is inherited, including the singleton case \(j=0\).
+
+The space \(K_{i-1}(Q)\) is a sphere by (S). For \(i\geq2\), each of its generators is fixed-point-free: a fixed chamber label for one generator would leave a facet interior with a single incident chamber, whose local homology is that of a boundary point, in contradiction with a sphere. Distant commutation is inherited. This sphere also satisfies its manifold link condition by Lemma~\ref{lem:flags-manifold}. The ambient-dimension induction therefore applies to \(Q\) in dimension \(i-1<n\), giving the required admissible filtration with lower flag sets \(D_j\). When \(i=1\), condition (S) says that \(Q\) has two points; since it is a \(\sigma_0\)-orbit, the operator interchanges them, giving the normalized endpoints of an interval.
+
+For each normalized boundary \(j\)-cell, \(\phi_j|_U\) identifies its complete colored boundary with that of its target. Coning gives a homeomorphism of its normalized ball onto the target normalized ball. Consequently the attaching map over an open lower cell is a disjoint union of homeomorphisms and is a covering. It preserves dimensions, so its inverse-image filtration is the admissible boundary filtration just constructed. Every fiber is finite because the attachment preserves coordinates on finitely many embedded simplices. Condition (S) makes the new cone a ball, and Lemma~\ref{lem:flags-chambers} gives its open-cell interior. This proves the skeleton induction and the ambient-dimension induction simultaneously. Its incidence flags are exactly the prescribed \(F_i\), and the pairing at the top is the original free generator \(\sigma_n\).
+
+The same coordinate calculation identifies the resulting whole space with \(K_n(F)\). Condition (M) and Lemma~\ref{lem:flags-manifold} make it a manifold. Its flags are its chamber labels, with the original adjacent changes, so it realizes \(F\).
+
+Finally, connected components of a finite chamber quotient are the components of its adjacency graph: adjacent chambers meet along a face, and each orbit is a finite closed union of chambers whose complement is also closed. The graph components are exactly the \(G_n\)-orbits. This proves the last assertion.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\begin{proposition}[Orthogonality and adjacent tests]\label{prop:flags-orthogonality}
+Condition \textup{(R)} is equivalent to
+\begin{equation}\label{eq:flags-orthogonality}
+ L_jf\cap H_jf=\{f\}\qquad(f\in F,\ 1\leq j<n).
+\end{equation}
+It is also equivalent to its adjacent instances \(q_{i,O,i-1}\).
+\end{proposition}
+\sourcecredit{Equation~\eqref{eq:flags-orthogonality} is precisely the orthogonality of \citet[Definition~3, author version p.~6]{Cardoze2006}. We prove the equivalence of the two presentations used here.}
+\begin{proof}\label{prop:flags-orthogonality:proof}
+Take two points of a lower orbit in the domain of \(q_{i,O,j}\). They have representatives \(f\) and \(bf\) with \(b\in L_j\). Equal images mean \(bf\in H_jf\). Equation~\eqref{eq:flags-orthogonality} gives \(bf=f\), proving injectivity. Equivariance supplies surjectivity onto the image orbit. The case \(j=0\) has singleton lower orbits.
+
+Conversely suppose only the adjacent instances. For \(b\in L_j\) with \(bf\in H_jf\), apply \(q_{j+1,O,j}\) to the classes of \(f,bf\) in the internal orbit containing them. Their images agree, so \(bf\in H_{j+1}f\). At the next level both points lie in a single \(L_{j+1}\)-orbit; the next adjacent test gives \(bf\in H_{j+2}f\). Continue to \(H_n=\{1\}\). Thus \(bf=f\), which proves the equivalence.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\begin{example}[The two-dart sphere]\label{ex:flags-two-darts}\label{ex:flags-two-darts:proof}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-prop-flags-two-darts}{results library 741.12}; \href{https://kokunoyumeto.github.io/results-library/c/0772/index.html\#e-vol-iv-b-combinatorial-prop-flags-two-darts}{results library 772.8}; \href{https://kokunoyumeto.github.io/results-library/c/0823/index.html\#e-research-sa04-a4-two-flags}{results library 823.41}}
+On \(F=\{a,b\}\), let all three generators interchange \(a,b\). The chamber space \(K_2(F)\) is the double of a triangle along its complete boundary and is \(S^2\). Every restriction to two generators gives two closed intervals glued at both pairs of corresponding endpoints, hence a circle. Nevertheless \(F_1\) is a singleton and its proposed interval boundary is one point, so (S) fails. Also \(L_1a\cap H_1a=\{a,b\}\), so (R) fails. This is the two-dart example of \citet[\S2.4, p.~9; Figure~14, p.~16]{Alayrangues2008}. Its explicit quotient exhibits exactly which normalized-cell data the chamber sphere alone does not determine.
+
+The same failure persists when every product of generators with pairwise
+nonadjacent indices is required to act freely. Let
+\[
+ D_8=\langle r,s\mid r^4=s^2=1,\ srs=r^{-1}\rangle
+\]
+act on itself by left multiplication, and take
+\[
+ (\sigma_0,\sigma_1,\sigma_2,\sigma_3)
+   =(r^2,r^2s,rs,s).
+\]
+These are nonidentity involutions, and the distant pairs commute.
+The only independent pairs are \(\{0,2\},\{0,3\},\{1,3\}\);
+their products are \(r^3s,r^2s,r^2\), respectively.
+They too are nonidentity, and there is no independent triple.
+Thus every nonempty independent product has no fixed point in the
+regular action. Nevertheless
+\(\langle\sigma_2,\sigma_3\rangle=\langle rs,s\rangle=D_8\),
+so \(F_1\) is a singleton and its descended \(\sigma_0\) fixes that point.
+Its normalized interval boundary is again a one-point space.
+Moreover \(H_1f=F\) and \(L_1f=\{f,r^2f\}\), so (R) fails explicitly.
+\end{example}
+
+\section{Admissible maps and their isotopies}
+
+An admissible map \(f:X\to Y\) is a continuous finite map with \(f^{-1}(Y_i)=X_i\) that is a covering on each open stratum; a component may have no sheets. It maps each connected open cell homeomorphically onto an open cell. An admissible isotopy is a jointly continuous family of admissible maps. A cascade map is a family \(\psi_i:E_i(X)\to E_i(Y)\) commuting with the transitions and the internal involutions.
+
+\Needspace{6\baselineskip}
+\begin{lemma}[Lifts of maps and flag-fixing isotopies]\label{lem:flags-isotopy}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-lem-flags-map-lifts}{results library 741.16}; \href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-lem-flags-flag-isotopy}{results library 741.17}}
+Every admissible map lifts uniquely on each normalized ball to a filtration-preserving homeomorphism onto the normalized target ball. The lifts agree on each lower incidence. A filtration-preserving self-homeomorphism that fixes every incidence flag is isotopic to the identity through homeomorphisms with that same property.
+\end{lemma}
+\sourcecredit{The lifts use Lemma~\ref{lem:flags-sheet}. The relative-ball deformation is Alexander's \citep[pp.~406--407]{Alexander1923}. Bonk and Meyer give the skeletal extension and isotopy for isomorphic cell decompositions of a two-sphere \citep[Lemma~5.11(ii)--(iii), pp.~142--144]{BonkMeyer2016}. Their closed cells are embedded balls: using each as its own normalization sends an ordinary incidence flag to its unique normalized incidence flag. Their cell isomorphism therefore induces the orbit bijections used here, and the construction below realizes that same cell isomorphism and its isotopy class. Finite-sheet extension permits the same induction over repeated normalized incidences in every dimension.}
+\begin{proof}\label{lem:flags-isotopy:proof}
+The open-cell homeomorphism is the unique inverse branch over its target cell. With the source characteristic map followed by \(f\) as \(u\), Lemma~\ref{lem:flags-sheet} gives the unique extension. On every smaller incidence it agrees with the lift obtained there, because both maps extend the same open sheet.
+
+For the second assertion proceed by skeleta. The map is the identity on the zero-cells. Suppose a flag-fixing isotopy has been prescribed on the lower skeleton. Its lifts give compatible boundary isotopies \(k_t\) on every next normalized ball; joint continuity follows from Lemma~\ref{lem:flags-parameter}. Fix cone coordinates and denote radial extension by \(C\). If the initial ball homeomorphism is \(a\), then
+\[
+ a_t=C(k_t)C(k_0)^{-1}a
+\]
+extends that boundary isotopy and starts at \(a\). Once the lower boundary has reached the identity, the remaining ball map fixes its boundary pointwise. Alexander's deformation contracts it to the identity relative to that boundary: on a unit ball and for \(0<t\leq1\), the map is \(x\mapsto t a(x/t)\) for \(\|x\|\leq t\), and \(x\mapsto x\) otherwise; at \(t=0\) it is the identity. Its displacement is at most \(2t\), which proves continuity at zero. Carry this isotopy to all higher balls by the same radial extension procedure. All maps glue along their normalized incidences. Finitely many dimensions and cells complete the construction.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\begin{theorem}[The complete cascade correspondence]\label{thm:flags-cascades}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-thm-flags-cascade-maps}{results library 741.5}; \href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-lem-flags-map-lifts}{results library 741.16}}
+For admissibly filtered finite spaces \(X,Y\), a cascade map \(\psi\) is induced by an admissible map exactly when it is bijective on every internal orbit onto its image orbit. It determines one isotopy class of admissible maps. More precisely, for two admissible maps \(f,g\) with the same cascade there is a unique flag-fixing filtration-preserving homeomorphism \(h:X\to X\) with
+\[
+ f=g\circ h.
+\]
+This homeomorphism is isotopic to the identity through flag-fixing filtration-preserving homeomorphisms.
+\end{theorem}
+\sourcecredit{This is the map statement of \citet[Theorem~E]{Cartographic2026}, with its finite-sheet and Alexander mechanisms made explicit above. The embedded-cell sphere case maps to Bonk and Meyer's realization theorem by the flag identification in Lemma~\ref{lem:flags-isotopy}. The theorem applies to all spaces in Definition~\ref{def:flags-filtration}.}
+\begin{proof}\label{thm:flags-cascades:proof}
+Necessity follows from Lemma~\ref{lem:flags-isotopy}: a normalized-ball homeomorphism induces a bijection on its whole incidence orbit.
+
+For sufficiency use compatible chamber coordinates on source and target. On a normalized \(i\)-boundary the given equivariant orbit bijection sends \([q,t]\) to \([\psi_i(q),t]\). Its inverse is defined by the inverse orbit bijection, so it is a homeomorphism of normalized boundaries. Cone it to the normalized balls. Commutation with the cascade transitions says exactly that these maps agree with those already defined on lower incidences. They descend to a continuous map of the finite attachment quotients. The map on each open cell is a homeomorphism, and each target point has finitely many preimages, one from each of finitely many source sheets. Thus the map is admissible.
+
+Given \(f,g\), their restrictions \(f_e,g_e\) to a source open cell have the same target cell. Define \(h_e=g_e^{-1}f_e\). The normalized lifts extend these to closed-ball homeomorphisms. Their restrictions on lower incidences agree, since the normalized lifts of \(f\) and \(g\) agree with their respective lower-cell lifts. They therefore descend to a homeomorphism \(h\) of \(X\), fixing every flag. It is forced on each open cell by the equality \(f=g h\); hence it is unique. Lemma~\ref{lem:flags-isotopy} gives its isotopy to the identity, and composition with \(g\) gives an admissible isotopy from \(f\) to \(g\).
+
+Finally an admissible isotopy cannot alter the cascade. A point in a fixed open cell moves continuously inside a stratum, so remains in one target component. Lemma~\ref{lem:flags-parameter} makes the normalized lifts jointly continuous, and induction gives a continuous family of maps on each finite incidence set. Such a family is constant. This proves the asserted bijection on isotopy classes.
+\end{proof}
+
+For filtered manifolds call an admissible map restricted when it is a local homeomorphism on \(X\setminus X_{n-2}\); at \(n=1\) this means everywhere. Restricted isotopies satisfy this condition at every time.
+
+\Needspace{6\baselineskip}
+\begin{lemma}[The two sides and lower orbit propagation]\label{lem:flags-sides}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-lem-flags-top-propagation}{results library 741.18}; \href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-lem-flags-two-sides}{results library 741.19}}
+An admissible manifold map commutes with the top flag involution exactly when it sends the two sides of each codimension-one incidence to the two distinct target sides; this is exactly the restricted condition. For cartographic sets satisfying \textup{(R)}, a \(G_n\)-equivariant map bijective on each \(L_n\)-orbit induces orbitwise bijective maps at every level \(F_i\).
+\end{lemma}
+\begin{proof}\label{lem:flags-sides:proof}
+Near an interior point of a codimension-one cell, the compatible coordinates describe two normalized half-balls attached along their common boundary disk. The map on each half-ball is a normalized homeomorphism. When they map to the two distinct target halves, their union is a homeomorphism on a neighborhood. When they map to one target half, the union omits the other open half and is not a local homeomorphism. Interchanging the two source halves is exactly \(\sigma_n\), proving the first equivalence. Open top cells already map homeomorphically.
+
+For the second assertion, fix a lower orbit and represent it inside a normalized top cell by a lower flag occurrence. The internal part of the top orbit maps bijectively to the corresponding part of the target top orbit: both the equivariant map and its inverse on that top orbit commute with each internal generator. Quotienting by the appropriate higher internal generators preserves that bijection. Condition (R) identifies the resulting lower orbit with the orbit in the global lower flag set, in both source and target. The induced map there is thus a bijection. Every lower orbit has a top-cell occurrence, so this covers all of them.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\begin{theorem}[The cartographic equivalence with specified morphisms]\label{thm:flags-equivalence}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-thm-flags-maps}{results library 741.3}}
+The flag functor is an equivalence from filtered \(n\)-manifolds with restricted admissible maps modulo restricted isotopy to finite cartographic sets satisfying \textup{(S)}, \textup{(R)}, \textup{(M)}, with equivariant maps that are bijective on each \(L_n\)-orbit onto its image. A quasi-inverse sends \(F\) to \(K_n(F)\) with its normalized cone filtration and sends a morphism to the unchanged-coordinate chamber map.
+\end{theorem}
+\sourcecredit{This is \citet[Theorem~C]{Cartographic2026}. The specified comparison maps are part of the assertion; its relationship with the older surface functor is examined in Proposition~\ref{prop:flags-darts}.}
+\begin{proof}\label{thm:flags-equivalence:proof}
+Theorem~\ref{thm:flags-recognition} gives the object correspondence. Lemma~\ref{lem:flags-sides} shows that every restricted admissible map gives an equivariant full-flag map with the required orbit bijections. In the other direction it propagates a full-flag map to a cascade satisfying Theorem~\ref{thm:flags-cascades}; that theorem realizes it by the coordinate maps. Its top equivariance and the first part of Lemma~\ref{lem:flags-sides} make the realization restricted.
+
+Two realizations with the same flag map differ by the flag-fixing homeomorphism in Theorem~\ref{thm:flags-cascades}. Composing its isotopy with one of the restricted maps remains restricted, because the isotopy consists of filtration-preserving homeomorphisms. Hence the correspondence is faithful as well as full on the specified morphisms. The coordinate map \([q,t]\mapsto[\phi(q),t]\) respects composition exactly. Compatible coordinates give an isomorphism from each original object to the reconstructed one, and the uniqueness just proved makes these identifications natural in the isotopy category. This proves the claimed equivalence and quasi-inverse.
+\end{proof}
+
+\hispassage{flags-morphisms}
+
+\section{Three explicit morphism calculations}
+
+\Needspace{6\baselineskip}
+\begin{proposition}[A circle fold]\label{prop:flags-fold}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-thm-flags-obstructions}{results library 741.4}; \href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-prop-flags-fold}{results library 741.20}}
+There is an admissible map from a circle with six edges to a circle with three edges which is two-sheeted over every open target stratum and does not commute with the top flag involution.
+\end{proposition}
+\begin{proof}\label{prop:flags-fold:proof}
+Label the target vertices cyclically by \(0,1,2\). Send successive source vertices to
+\[
+ 0,1,2,0,2,1,0
+\]
+and map each source edge homeomorphically to the target edge between its endpoints. This gives a continuous map of circles. Each open target edge has two source edges and each target vertex has two source vertices, so it is finite, stratum-preserving and a covering on each stratum. At each source vertex over \(0\), both incident edges map to the same target edge: at one source vertex to the edge \(01\), at the other to \(02\). The two flags exchanged by the top involution therefore have images on the same target side. Lemma~\ref{lem:flags-sides} proves the assertion. The oriented edge degrees are three positive and three negative, giving total degree zero.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\begin{proposition}[The polygon-boundary obstruction]\label{prop:flags-polygon}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-thm-flags-obstructions}{results library 741.4}; \href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-prop-flags-polygon-map}{results library 741.21}}
+For \(q\mid p\) with \(p>q\geq3\), the reduction of edge indices gives an equivariant map from the flags of the doubled \(p\)-gon to those of the doubled \(q\)-gon. No admissible map of these filtered spheres induces it.
+\end{proposition}
+\begin{proof}\label{prop:flags-polygon:proof}
+Write a flag as \((i,\epsilon,f)\), where \(i\in\Z/p\Z\) labels an edge, \(\epsilon\in\{0,1\}\) labels its initial or terminal vertex, and \(f\in\{0,1\}\) labels the face. The flag changes are
+\[
+\begin{aligned}
+ \sigma_0(i,\epsilon,f)&=(i,1-\epsilon,f),\\
+ \sigma_1(i,0,f)&=(i-1,1,f),&
+ \sigma_1(i,1,f)&=(i+1,0,f),\\
+ \sigma_2(i,\epsilon,f)&=(i,\epsilon,1-f).
+\end{aligned}
+\]
+Reducing \(i\) modulo \(q\) commutes with each formula. A top-cell orbit has \(2p\) flags and maps to an orbit of \(2q\) flags, so the orbit bijection in Theorem~\ref{thm:flags-cascades} fails. Explicitly, on its normalized boundary circle the induced map has degree \(p/q\). A homeomorphism of closed disks restricts to a boundary homeomorphism, whose degree is \(1\) or \(-1\). Lemma~\ref{lem:flags-sheet} would force precisely such a disk homeomorphism for an admissible map, yielding a contradiction.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\begin{proposition}[The continuous dart functor]\label{prop:flags-darts}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-thm-flags-obstructions}{results library 741.4}; \href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-prop-flags-js}{results library 741.22}}
+For the actual continuous morphisms of Jones and Singerman's category in \S2, the functor to dart permutations has a nontrivial kernel on automorphisms. Consequently that functor cannot be one of the equivalences asserted in their Proposition~5.5 without altering its morphisms. Their Corollary~3.2 describes the kernel used in this calculation.
+\end{proposition}
+\sourcecredit{Jones and Singerman define their morphisms on p.~279, describe the dart-fixing kernel in Corollary~3.2, pp.~282--283, and state Proposition~5.5 on p.~293 \citep{JonesSingerman1978}. We examine those literal maps. The finite normalized-cell equivalence proved above supplies a fully specified isotopy formulation.}
+\begin{proof}\label{prop:flags-darts:proof}
+Choose a closed disk inside one open face of a finite oriented topological map. In polar coordinates on this disk, the map
+\[
+ (r,\theta)\longmapsto(r,\theta+c(1-r)),\qquad 0\leq r\leq1,
+\]
+with \(0<c<1\), is a nonidentity orientation-preserving homeomorphism equal to the identity on its boundary. Extend it by the identity outside the disk. It preserves the embedded graph and all its darts, and is an unbranched covering of the surface, so it is a morphism under the definition in \S2. Its dart image is the identity, as is the dart image of the identity map. Thus the functor is not injective on this automorphism set and is not faithful. An equivalence is faithful, which proves the stated correction to the indicated functor. The same example lies exactly in the kernel described by Corollary~3.2; replacing \(c\) by \(tc\) gives its explicit flag-fixing isotopy to the identity.
+\end{proof}
+
+\section{Deciding the essential image}
+
+\Needspace{6\baselineskip}
+\begin{lemma}[Flags of an ordinary suspension]\label{lem:flags-suspension}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-lem-flags-suspension}{results library 741.14}; \href{https://kokunoyumeto.github.io/results-library/c/0772/index.html\#e-vol-iv-b-combinatorial-lem-flags-suspension}{results library 772.10}}
+Let \(P\) be a connected closed triangulated topological \(d\)-manifold, with \(d\geq2\), and let \(L=P*\{a_-,a_+\}\) be its ordinary simplicial suspension. Its full flags, with the ordinary rank-changing involutions, form a finite cartographic set \(F(L)\), and the barycentric coordinate maps induce homeomorphisms
+\[
+ K_{d+1}(F(L))\cong|\operatorname{sd}L|\cong|L|.
+\]
+For \(\pi_1(P)\ne1\), neither suspension apex has a topological manifold neighborhood.
+\end{lemma}
+\sourcecredit{The chamber map is Voevodsky's construction \citep[\S2.0]{Voevodsky1990}. The full suspension statement is retained from \citet[Lemma on flags of suspensions]{EarlierFlags2026}, including arbitrary triangulations of topological manifolds. The proof uses local homology and the mod-two fundamental class \citep[\S3.3 and Theorem~3.26, p.~236]{Hatcher2002}.}
+\begin{proof}\label{lem:flags-suspension:proof}
+Each codimension-one face of \(L\) belongs to exactly two facets. The inner rank changes use the two choices in a Boolean interval of a simplex, and the top rank change uses those two facets. They are free involutions. Changes at nonadjacent ranks alter independent members of a flag and commute.
+
+Send each chamber to its flag simplex in the barycentric subdivision. To show that the quotient gives exactly that subdivision, fix a partial flag. Its completions vary independently in the Boolean intervals between successive faces and above its largest face. The maximal chains in each Boolean interval are connected by adjacent swaps. The remaining choices are connected by top-rank changes whenever the dual facet graph of that face's link is connected. At a suspension apex this is the dual graph of \(P\). At a face containing an apex it is the dual graph of a simplex link in \(P\), and at a face of \(P\) it is that of the suspension of such a link.
+
+The dual graph of \(P\) is connected by its mod-two fundamental class. Every positive-dimensional simplex link in \(P\) has the homology of a sphere. Each component of its dual graph contributes a nonzero top cycle over \(\F_2\), because every ridge has exactly two incident facets. These cycles have disjoint facet supports and are independent. The top homology has dimension one, so there is one component. The zero-dimensional links have two points, whose suspension is a circle. Suspension joins the two copies of each facet, and therefore preserves dual connectivity in positive dimension. This checks every partial flag, including the empty one. Thus the chamber map is bijective. Compactness makes it a homeomorphism, and ordinary barycentric subdivision gives the second homeomorphism.
+
+A punctured cone neighborhood of an apex retracts to \(P\). The inclusion of a smaller such neighborhood into a larger one induces an isomorphism on their fundamental groups. A Euclidean chart at the apex would contain one smaller cone neighborhood and lie in a larger one. After puncturing, that inclusion would factor through a punctured \((d+1)\)-ball, which is simply connected for \(d\geq2\). Its induced isomorphism on \(\pi_1(P)\) would therefore be zero, contradicting \(\pi_1(P)\ne1\).
+\end{proof}
+
+\Needspace{6\baselineskip}
+\begin{theorem}[The effective dimensions]\label{thm:flags-algorithm}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-thm-flags-algorithms}{results library 741.2}; \href{https://kokunoyumeto.github.io/results-library/c/0741/index.html\#e-vol-iv-b-combinatorial-papers-prop-flags-lowtests}{results library 741.13}; \href{https://kokunoyumeto.github.io/results-library/c/0772/index.html\#e-vol-iv-b-combinatorial-thm-flags-algorithms}{results library 772.2}; \href{https://kokunoyumeto.github.io/results-library/c/0772/index.html\#e-vol-iv-b-combinatorial-prop-flags-lowtests}{results library 772.9}; \href{https://kokunoyumeto.github.io/results-library/c/0823/index.html\#e-research-sa04-a4-algorithms}{results library 823.54}}
+For each fixed \(1\leq n\leq4\), an algorithm decides the conditions of Theorem~\ref{thm:flags-recognition} on finite cartographic data. For each fixed \(n\geq6\), the same recognition problem is undecidable.
+\end{theorem}
+\sourcecredit{The positive input is Thompson's Theorem~1, p.~613 \citep{Thompson1994}, which proves a modification of Rubinstein's algorithm. The negative input is Novikov's effective family in \S10, pp.~169--171, Lemmas~1--2, of \citet{VolodinKuznetsovFomenko1974}. Their construction gives closed triangulated manifolds of dimension at least five that are either spheres or have nontrivial fundamental group, with no algorithm distinguishing the alternatives. The reduction to this flag problem is \citet[Theorem~B]{EarlierFlags2026}.}
+\begin{proof}\label{thm:flags-algorithm:proof}
+All orbit computations and the construction of the face-poset subdivision are finite. Condition (R) is decided by comparing its finite orbits, or by Proposition~\ref{prop:flags-orthogonality}. Integral homology of a finite simplicial complex is computable by integer boundary matrices and Smith normal form.
+
+To test a sphere of dimension at most three, first test its manifold condition in lower-dimensional links. In dimension zero count two points. In dimension one, a connected finite closed one-manifold is a circle. In dimension two, require all vertex links to be circles and use connectedness and integral homology to recognize the sphere among closed surfaces. In dimension three, first check that all vertex links are two-spheres, and only then apply Thompson's algorithm to the resulting closed three-manifold. Disconnected inputs are rejected by the sphere test. Thus all the spaces \(B(i,O)\) occurring for \(n\leq4\) have decidable sphere tests.
+
+For (M) in dimension at most four, test integral link homology. In dimensions one and two this suffices. In dimension three the vertex links become closed surfaces of spherical homology and hence are spheres. In dimension four the edge links become two-spheres by the same finite surface test, so every vertex link is a closed three-manifold. Its simple connectivity is equivalent, by Perelman's theorem, to being \(S^3\), which Thompson's algorithm decides. This proves the positive statement without calling a sphere algorithm on a space whose manifold promise has not first been verified.
+
+Fix \(n\geq6\) and put \(d=n-1\). Take a closed connected \(d\)-manifold \(P\) from Novikov's effective family, with the finite PL triangulation furnished by its smooth handle construction, and form its simplicial suspension \(\Sigma P\). Lemma~\ref{lem:flags-suspension} gives its finite cartographic set \(F(P)\) and identifies
+\[
+ K_n(F(P))\cong\Sigma P.
+\]
+When \(P\cong S^d\), its suspension is \(S^n\), and the simplicial-cell filtration is admissible; thus \(F(P)\) is recognized. When \(\pi_1(P)\ne1\), the same lemma proves that \(\Sigma P\) has no manifold neighborhood at an apex. Every realization of \(F(P)\) would be homeomorphic to \(K_n(F(P))\) by Theorem~\ref{thm:flags-recognition}, so none exists. A flag-recognition algorithm would distinguish Novikov's two alternatives, contradicting his theorem.
+\end{proof}
+
+\Needspace{10\baselineskip}
+\section{The remaining dimension}
+
+\Needspace{6\baselineskip}
+\begin{question}[Dimension five]\label{q:flags-five}
+Does an algorithm decide whether a finite cartographic \(G_5\)-set is the full flag set of an admissibly filtered topological five-manifold?
+\end{question}
+
+The exact criterion of Theorem~\ref{thm:flags-recognition} still holds. Its normalized-boundary tests now include four-dimensional spheres, and its ambient link test requires simple connectivity of four-dimensional vertex links after the local homology tests. The low-dimensional algorithm above stops at those concrete tests. The undecidability construction above begins with Novikov's closed manifolds in dimension five and produces dimension six. We make no algorithmic conclusion in the intervening dimension. The related four-sphere recognition problem is discussed in the human literature on sphere recognition \citep[Introduction]{JoswigLutzTsuruga2022}; the coordinate constructions above specify the tests that occur here, without asserting an unproved equivalence between the two recognition problems.

@@ -1,0 +1,404 @@
+\section{Witt covectors and scalar operators}
+\label{sec:ch04-witt-covectors}
+
+Witt covectors provide the coefficient object used in the Dieudonn\'e
+construction.  The essential feature is a Frobenius twist that varies with
+the length of a Witt vector.  This twist makes the scalar action compatible
+with the length-increasing shift.  We construct that action explicitly and
+distinguish its uniqueness under the prescribed finite-level formula from
+uniqueness inferred only from rational points.  The latter assertion fails
+over finite fields.  A second distinction concerns ghost coordinates:
+their universal integral construction does not make them faithful on
+arbitrary characteristic-$p$ schemes.
+
+\sourceplace{129}{003--011, 017--025; earlier draft 080--081}
+
+Fix a prime $p$.  We use the source's one-based coordinates and write
+\[
+ w_i(x)=\sum_{j=1}^{i}p^{j-1}x_j^{p^{i-j}}
+ \qquad(1\leq i\leq n).
+\]
+
+\subsection{The classical construction and the scope of ghost tests}
+
+\begin{theorem}[Integral Witt schemes]
+\label{thm:ch04-witt-schemes}
+There is a unique ring-scheme structure on
+$W_n=\Affine^n_{\ZZ}$ for which every
+$w_i:W_n\to\Affine^1_{\ZZ}$ is a ring
+homomorphism.  Its operations are integral polynomials.  Truncation
+$R_n:W_{n+1}\to W_n$ is a ring homomorphism, and
+$W=\varprojlim_n W_n$ is the corresponding ring scheme of infinite
+$p$-typical Witt vectors.
+\end{theorem}
+
+This is the classical Witt construction; see
+\citet[Lemma~1 and Proposition~2, pp.~1--3]{TomeACh04HesselholtWitt},
+specialized to the truncation set $\{1,p,\ldots,p^{n-1}\}$, and
+\citet[II\S6, Theorems~6--7, pp.~40--42]{TomeACh04SerreLocalFields}.
+The proof first constructs integral operation polynomials using Dwork's
+divisibility criterion, then tests the ring identities in a polynomial
+ring over $\ZZ$, where the ghosts are injective.  The resulting polynomial
+identities survive every base change.  The injectivity itself need not
+survive.
+
+\hispassage{ch04-witt-ghost-test}
+
+\begin{lemma}[A valid ghost-detection criterion]
+\label{lem:ch04-ghost-detection-flat}
+Let $Y$ be a $\ZZ$-scheme on which multiplication by $p$ is injective on
+$\OO_Y$.  Two morphisms $Y\to W_n$ with the same ghost components are
+equal.  Consequently, for a group or ring scheme $X$ flat over $\ZZ$, a
+scheme morphism $X\to W_n$ is a group or ring homomorphism if its ghost
+components are homomorphisms of the corresponding kind.
+\end{lemma}
+
+\begin{proof}
+The first ghost component is the first coordinate.  If the first $i-1$
+coordinates of two maps agree, equality of their $i$th ghosts gives
+$p^{i-1}(x_i-y_i)=0$.  Cancellation proves equality of the $i$th
+coordinates.  This argument applies on every open set of $Y$.
+
+For the second assertion, compare the two maps from $X\times_{\ZZ}X$
+that express preservation of addition, and, for rings, of multiplication.
+This product is flat over $\ZZ$, so the first assertion applies.  Identity
+and unit sections are compared over $\Spec\ZZ$.  These comparisons prove
+all the required homomorphism identities.
+\end{proof}
+
+\begin{counterexample}[Ghost tests on a characteristic-$p$ source]
+\label{cex:ch04-ghost-detection}
+For every prime $p$, the Teichm\"uller morphism
+\[
+ f:\Affine^1_{\FF_p}\longrightarrow (W_2)_{\FF_p},
+ \qquad t\longmapsto(t,0),
+\]
+has ring-homomorphism ghost components and is not additive.
+\end{counterexample}
+
+\begin{proof}
+The ghost components $t$ and $t^p$ are unital ring homomorphisms over
+$\FF_p$.  The second coordinate of
+$f(t)+f(s)$, however, is the reduction modulo $p$ of the integral
+polynomial
+\[
+ -\frac{(t+s)^p-t^p-s^p}{p}.
+\]
+Its coefficient of $t^{p-1}s$ is $-1$, whereas the second coordinate of
+$f(t+s)$ is zero.  The two scheme morphisms differ.  Appending zero
+coordinates gives the same obstruction for every $n\geq2$.
+\end{proof}
+
+The failure can also be realized by a ring scheme over $\ZZ$ itself.
+Let $X$ represent the square-zero extension
+\[
+ X(A)=W_2(A)\oplus A[p],\qquad
+ (a,t)(b,s)=(ab,w_1(a)s+w_1(b)t).
+\]
+Addition is the direct-sum addition and the unit is $(1,0)$.  This is
+represented by $\Spec\ZZ[a_1,a_2,t]/(pt)$.  Define
+\[
+ f(a,t)=a+(0,t^{p+1}).
+\]
+Its ghosts equal those of the ring projection $X\to W_2$, since
+$pt^{p+1}=0$.  Nevertheless, on the square-zero summand, its
+additivity defect has second coordinate
+\[
+ (t+s)^{p+1}-t^{p+1}-s^{p+1}
+       =t^ps+ts^p\ne0
+       \quad\text{in }\FF_p[t,s].
+\]
+Thus the unrestricted assertion also fails if interpreted solely in
+the category of ring schemes over $\ZZ$, before any change of base.
+
+Thus the unrestricted ghost criterion in both typescripts is false.
+Lemma~\ref{lem:ch04-ghost-detection-flat} supplies a sufficient hypothesis;
+it does not assert that this hypothesis is necessary.  Truncation in
+Theorem~\ref{thm:ch04-witt-schemes} remains valid because its defining
+identities are proved over the universal integral polynomial ring.
+
+\subsection{Shifts, Frobenius and an integral coordinate correction}
+\label{subsec:ch04-witt-operators}
+
+Keep the length-preserving and length-increasing shifts separate:
+\begin{align*}
+ V_n(x_1,\ldots,x_n)&=(0,x_1,\ldots,x_{n-1}),\\
+ T_n(x_1,\ldots,x_n)&=(0,x_1,\ldots,x_n).
+\end{align*}
+Both are additive, and
+$R_nT_n=V_n$, $T_nR_n=V_{n+1}$.
+Their ghost formulas are $w_1(T_nx)=0$ and
+$w_i(T_nx)=p\,w_{i-1}(x)$ for $i\geq2$.
+These are the usual Verschiebung formulas; see
+\citet[Lemma~3, p.~3]{TomeACh04HesselholtWitt} and
+\citet[II\S6, pp.~42--43]{TomeACh04SerreLocalFields}.
+
+In this section
+\[
+ F_n(x_1,\ldots,x_n)=(x_1^p,\ldots,x_n^p)
+\]
+denotes coordinate Frobenius.  It is a ring homomorphism in
+characteristic $p$ and commutes with $R$ and $T$; it is not the integral
+Witt Frobenius over $\ZZ$.  Already on $W_1$, its failure of additivity
+over $\ZZ$ is $(x+y)^p\ne x^p+y^p$.  The characteristic-$p$ operator
+identities are
+\begin{equation}
+\label{eq:ch04-witt-fv}
+ F_nV_n=V_nF_n=[p].
+\end{equation}
+See \citet[II\S6, pp.~43--44]{TomeACh04SerreLocalFields}; the agreement
+with coordinate Frobenius in this characteristic is also
+\citet[Lemma~8, p.~6]{TomeACh04HesselholtWitt}.
+
+The source proves \eqref{eq:ch04-witt-fv} by an integral calculation.  Its
+second coordinate contains an exponent omission repeated in scans 006
+and 020.  Here is the calculation with that exponent retained.
+
+\begin{computation}[The integral difference]
+\label{comp:ch04-witt-integral-coordinate}
+In the universal integral Witt ring put
+$h=[p]x-V_nF_n(x)$, using Witt subtraction.  Then
+\[
+ w_i(h)=p^i x_i,\qquad
+ h_1=px_1,\qquad
+ h_2=px_2-p^{p-1}x_1^p.
+\]
+Every coordinate $h_i$ is divisible by $p$ as an integral polynomial.
+\end{computation}
+
+\begin{proof}
+In $p\,w_i(x)-w_i(V_nF_n(x))$, all terms except $p^i x_i$
+cancel.  The first two ghost equations therefore give
+\[
+ h_1=px_1,\qquad h_1^p+ph_2=p^2x_2,
+\]
+which proves the displayed formula for $h_2$.  Suppose $p$ divides every
+$h_j$ with $j<i$.  The $i$th ghost equation reads
+\[
+ p^{i-1}h_i=p^i x_i-
+       \sum_{j<i}p^{j-1}h_j^{p^{i-j}}.
+\]
+Each term in the sum is divisible by $p^i$, because
+$j-1+p^{i-j}\geq i$.  Cancellation in the integral polynomial ring
+shows that $p$ divides $h_i$.  Reduction modulo $p$ recovers
+$[p]=VF$; the coordinate definitions give $FV=VF$.
+\end{proof}
+
+The corrected expression is
+$h_2=p(x_2-p^{p-2}x_1^p)$, not the source's
+$p(x_2-p^{p-2}x_1)$.  For $p=2$, $x_1=2$, $x_2=0$, the two expressions
+give $-8$ and $-4$, respectively.  A test performed only modulo $p$
+would conceal this integral error.
+
+\subsection{Two direct systems and their perfect values}
+
+Define the ind-group
+\[
+ C=\varinjlim_n(W_n,T_n)
+\]
+over $\ZZ$.  Reversing each finite coordinate list turns $T_n$ into the
+inclusion that appends a zero.  Thus the underlying ind-scheme is
+finite-support affine space.  This identifies underlying schemes, not
+their addition laws: in characteristic $p$, the point $(1,0)\in W_2$
+has $p(1,0)=(0,1)\ne0$.
+
+Over $\FF_p$ also put
+\[
+ C'=\varinjlim_n(W_n,T_nF_n).
+\]
+Here $C'$ denotes the filtered-colimit group functor, or equivalently
+the displayed object in the category of filtered diagrams.  The
+$TF$ presentation is not a presentation by closed immersions.
+
+\begin{proposition}[Comparison on perfect rings]
+\label{prop:ch04-covector-comparison}
+The maps $u_n=F_n^{n-1}$ define $u:C_{\FF_p}\to C'$.  For every perfect
+$\FF_p$-algebra $A$, the map $u(A)$ is an isomorphism.  This conclusion
+does not extend to arbitrary $\FF_p$-algebras.
+\end{proposition}
+
+\begin{proof}
+The required transition identity is
+\[
+ F_{n+1}^{n}T_n=(T_nF_n)F_n^{n-1},
+\]
+which follows from $FT=TF$.  On a perfect ring, every $F_n$ is
+bijective, and the compatible inverses of $u_n$ are $F_n^{1-n}$.
+
+For the failure on nonperfect rings, take $A=\FF_p[e]/(e^2)$.  The
+nonzero class of $e\in W_1(A)$ remains nonzero in $C(A)$, since all
+$T_n$ are injective.  Its image in $C'(A)$ is killed by the first
+$TF$ transition, because $e^p=0$.  Thus $u(A)$ is not injective.
+\end{proof}
+
+The length-changing map $T_nF_n$ should not be written as an
+endomorphism $[p]$ of $W_n$.  The precise identity is
+\[
+ T_nF_nR_n=[p]\quad\hbox{on }(W_{n+1})_{\FF_p}.
+\]
+Over $\ZZ$, $T_1F_1$ is not additive, because $T_1$ is injective and
+$F_1$ is not additive.  Consequently the displayed $TF$ system does
+not inherit its group structure from the integral Witt groups.  No
+assertion about every conceivable group law on its underlying functor
+is needed.
+
+\subsection{Perfect coefficients and the scalar action}
+
+\begin{theorem}[Strict Witt rings and the residue marking]
+\label{thm:ch04-strict-witt-ring}
+If $k$ is a perfect $\FF_p$-algebra, $W(k)$ is $p$-torsion-free and
+$p$-adically separated and complete, with
+$W(k)/p^nW(k)\simeq W_n(k)$.  It is the
+unique such strict $p$-ring with its specified residue identification
+$W(k)/pW(k)\simeq k$; isomorphisms are required to respect that
+identification.  If $k$ is a field, $W(k)$ is a complete discrete
+valuation ring, with uniformizer $p$ and fraction field $W(k)[1/p]$.
+\end{theorem}
+
+See \citet[II\S5, Theorem~3, p.~36, Proposition~10 and Theorem~5,
+pp.~38--39; II\S6, Theorem~8, p.~43]{TomeACh04SerreLocalFields}.
+A modern formulation for perfect rings is
+\citet[Lemmas~3.3.2 and 3.3.5, Proposition~3.3.6]{TomeACh02KedlayaWitt}.
+Serre explicitly includes the residue-identification diagram in the
+meaning of uniqueness.  The source's shorter uniqueness sentence is
+read in that sense.  Without the marking, Witt Frobenius on
+$W(\FF_{p^2})$ is a nonidentity automorphism.  The field hypothesis in
+the valuation assertion also matters: $W(\FF_p\times\FF_p)$ is
+$\ZZ_p\times\ZZ_p$, which is not a domain.
+
+Now suppose $k$ is a perfect field and write
+$\mathcal W=W(k)$, $K=\mathcal W[1/p]$, and $\sigma=F$ on
+$\mathcal W$.  There is a direct-limit identification
+\begin{equation}
+\label{eq:ch04-covector-denominators}
+ \varinjlim_n(\mathcal W/p^n\mathcal W,p)
+   \xrightarrow{\ \sim\ }K/\mathcal W,
+ \qquad a\bmod p^n\longmapsto a/p^n\bmod\mathcal W.
+\end{equation}
+The map at each stage is injective; its transition is compatible with
+the displayed fraction, and every element on the right has such a
+denominator.  Under $\mathcal W/p^n\mathcal W=W_n(k)$ the transition
+is $T_nF_n$.  Proposition~\ref{prop:ch04-covector-comparison} therefore
+identifies $C(k)$ with $K/\mathcal W$ by
+\begin{equation}
+\label{eq:ch04-covector-field-identification}
+ x\in W_n(k)\longmapsto
+ \frac{\sigma^{n-1}(\widetilde x)}{p^n}\pmod{\mathcal W},
+\end{equation}
+where $\widetilde x\in\mathcal W$ is any lift.
+
+\hispassage{ch04-witt-scalar-uniqueness}
+
+\begin{proposition}[The prescribed scalar action]
+\label{prop:ch04-covector-scalar-action}
+For a perfect $\FF_p$-algebra $k$, each $\lambda\in W(k)$ acts on
+$C_k$ by an additive ind-scheme endomorphism.  On the stage $W_n(A)$,
+for every $k$-algebra $A$, its action is
+\begin{equation}
+\label{eq:ch04-covector-twisted-scalar}
+ \rho_n(\lambda)x=\pi_n\bigl(\sigma^{1-n}(\lambda)\bigr)x,
+ \qquad \pi_n:W(k)\longrightarrow W_n(k).
+\end{equation}
+These maps form a unital $W(k)$-module action, functorial in perfect
+$k$.  They are uniquely determined by the stated formula at every
+finite stage.  When $k$ is a field, the action on $C(k)$ is ordinary
+scalar multiplication under
+\eqref{eq:ch04-covector-field-identification}.
+\end{proposition}
+
+\begin{proof}
+Every finite-level map in
+\eqref{eq:ch04-covector-twisted-scalar} is multiplication by a fixed
+Witt vector, hence is an additive morphism of $k$-schemes.  The
+Verschiebung projection formula is
+\[
+ a\,T_n(x)=T_n\bigl(F_nR_n(a)\,x\bigr),
+ \qquad a\in W_{n+1}(A),\quad x\in W_n(A).
+\]
+It is the $p$-typical characteristic-$p$ specialization of
+\citet[Lemma~5(iii), p.~4]{TomeACh04HesselholtWitt}.
+Take $a$ to be the truncation of $\sigma^{-n}(\lambda)$.
+Its image under $F_nR_n$ is the truncation of
+$\sigma^{1-n}(\lambda)$.  This proves
+\[
+ \rho_{n+1}(\lambda)T_n=T_n\rho_n(\lambda).
+\]
+Addition, multiplication and the unit in $W(k)$ satisfy the action
+axioms at every stage, so the maps descend to $C_k$.  A morphism with
+these restrictions is determined on the filtered union; this is the
+asserted uniqueness.  All formulas commute with maps of perfect base
+rings.  Finally, applying $\sigma^{n-1}$ to the scalar at level $n$
+turns it into $\lambda$, which proves the assertion about
+\eqref{eq:ch04-covector-field-identification}.
+\end{proof}
+
+This gives an action of the constant coefficient ring $W(k)$.  The
+formulas do not assert an action of the varying ring scheme $W_k$.
+For a perfect ring $A$, the same argument gives
+\[
+ C(A)\simeq W(A)[1/p]/W(A).
+\]
+This expression uses localization at $p$; it does not call
+$W(A)[1/p]$ a fraction field.
+
+\begin{counterexample}[Rational points do not determine the action]
+\label{cex:ch04-covector-point-uniqueness}
+For $k=\FF_{p^2}$ there are two different $W(k)$-module actions on
+$C_k$ by additive ind-scheme endomorphisms whose actions on $C(k)$
+are identical.
+\end{counterexample}
+
+\begin{proof}
+The operators $F$ and $V$ induce commuting additive endomorphisms of
+$C_k$.  On $W_n$, $V^n=0$.  Consequently
+\[
+ N=V(F^2-1),\qquad g=1+N
+\]
+defines an ind-group automorphism: on $W_n$ its inverse is
+$\sum_{j=0}^{n-1}(-N)^j$.  These inverses agree under every $T_n$,
+since the operators do.  On $C(k)$, $F^2=1$, so $g$ acts as the
+identity.  If $\rho$ is the action of
+Proposition~\ref{prop:ch04-covector-scalar-action}, then
+\[
+ \rho'(\lambda)=g\rho(\lambda)g^{-1}
+\]
+is another action with exactly the same effect on $C(k)$.
+
+To see that the actions differ, put $q=p^2$, choose
+$a\in k\setminus\FF_p$, and take the Teichm\"uller scalar
+$\lambda=[a]$.  On $W_2$, with coordinates $(x,y)$, one has
+\begin{align*}
+ g(x,y)&=(x,y+x^q-x),\\
+ \rho([a])(x,y)&=(a^{1/p}x,ay),\\
+ \rho'([a])(x,y)&=
+    \bigl(a^{1/p}x,\,ay+(a^{1/p}-a)(x^q-x)\bigr).
+\end{align*}
+For the first formula, $V(F^2-1)$ has first coordinate zero and second
+coordinate $x^q-x$; adding a vector with first coordinate zero creates
+no second-coordinate carry.  For the second, multiplication by
+$[b]$ on $W_2$ is $(x,y)\mapsto(bx,b^p y)$, with $b=a^{1/p}$.
+These two formulas give the third by conjugation.
+
+The coefficient $a^{1/p}-a$ is nonzero.  Thus the two scalar maps
+are different polynomial morphisms, although $x^q-x$ vanishes for
+every $x\in k$.  For a concrete nonreduced point, take
+$p=2$, $k=\FF_4$, $a^2+a+1=0$, and $A=k[e]/(e^2)$.
+At $(e,0)$ the two second coordinates are $0$ and $e$.
+The inclusion of $W_2$ in $C$ preserves this difference.
+\end{proof}
+
+The explicit formula in
+Proposition~\ref{prop:ch04-covector-scalar-action} therefore gives the
+valid uniqueness statement.  The stronger claim that the transported
+$k$-point action alone determines its ind-scheme extension is false
+when perfect finite fields are allowed.  Over an infinite field,
+equality on $k$-points does determine morphisms from each affine stage
+to a common finite target, by polynomial density; that observation
+does not justify the assertion for all perfect fields.
+
+The earlier handwritten draft, scans 080--081, separately replaces
+``perfect field'' by ``perfect ring'' for the comparison on points,
+then returns to a perfect field for the valuation-ring paragraph.
+These are the two scopes retained above.  Its uncertain transition
+label and incomplete final sentence do not supply a further
+uniqueness assertion or an additional continuation of the argument.

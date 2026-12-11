@@ -1,0 +1,403 @@
+% Chapter fragment. Requires amsmath, amssymb, amsthm, hyperref.
+% Environments used: theorem, proposition, corollary, lemma, proof, remark.
+\chapter[Effective points and sections]{Alp\"oge's height bounds and the remaining section problem}
+\label{ch:alpoge-effective-sections}
+
+\noindent\textit{Methods: Northcott's coefficient argument, exact polynomial
+arithmetic, closure of algebraic subgroups, and Tamagawa's neighbourhood
+criterion.}
+
+The explicit height inequalities of L.~Alp\"oge and an anonymous collaborator
+give a finite procedure for listing the rational points that can produce
+geometric sections. Combined with the neighbourhood criterion, they also give
+a procedure that detects a nongeometric section from a suitable effective
+presentation, whenever such a section is supplied. These deductions leave a
+precise mathematical issue: proving that a section with an empty rational-point
+neighbourhood cannot exist.
+
+We use the theorems of L.~Alp\"oge and a collaborator,
+7 December 2026, in their stated normalizations
+\cite{Alpoge2026Statements}. Each application below names the
+precise statement and proves the consequence.
+
+\section{From a height bound to an exact list}
+
+Let $K$ be a number field of degree $d$, and let $D_K$ be its discriminant.
+Write $h$ for the absolute logarithmic Weil height. In the supplied files it is
+\texttt{logHeight\textsubscript{1}/finrank}, with the field degree in the
+denominator. Mathlib's declarations
+\texttt{NumberField.logHeight\textsubscript{1}\_eq} and
+\texttt{NumberField.totalWeight\_eq\_finrank} identify the numerator as the
+relative logarithmic height \cite{MathlibHeights}. Thus, for the primitive
+minimal polynomial
+\[
+ f(T)=a_e\prod_{i=1}^{e}(T-\alpha_i)\in\mathbb Z[T],\qquad a_e>0,
+\]
+of an algebraic number $\alpha$, our convention is
+\[
+ e h(\alpha)=\log\!\left(a_e\prod_{i=1}^{e}\max\{1,|\alpha_i|\}\right).
+\]
+An open exposition of this convention and Northcott's finiteness theorem is
+Habegger's VaNTAGe lecture, slide~4 \cite{Habegger2024Heights}.
+
+\begin{lemma}[An explicit coefficient form of Northcott's argument]
+\label{lem:alp-height-box}
+Let $B\geq0$. If $\alpha\in K$ satisfies $h(\alpha)\leq B$, then its primitive
+minimal polynomial has degree at most $d$ and every coefficient has absolute
+value at most $2^d\exp(dB)$.
+
+Consequently, if $M$ is an integer at least $2^d\exp(dB)$, the set $E(K,d,M)$
+of roots in $K$ of all nonzero integer polynomials of degrees $1,\ldots,d$
+with coefficients in $[-M,M]$ contains every such $\alpha$. This is a finite
+set computable by exact factorisation over $K$, and
+\[
+ \#E(K,d,M)\leq d^2(2M+1)^{d+1}.
+\]
+\end{lemma}
+
+\begin{proof}
+Put $e=[\mathbb Q(\alpha):\mathbb Q]\leq d$. Each coefficient of $f/a_e$ is
+an elementary symmetric function of its $e$ roots. Each product occurring in
+such a function has absolute value at most
+$\prod_i\max\{1,|\alpha_i|\}$. A coefficient is therefore bounded by
+\[
+ \binom{e}{j}a_e\prod_i\max\{1,|\alpha_i|\}
+ \leq 2^e\exp(eh(\alpha))\leq 2^d\exp(dB).
+\]
+This includes $\alpha=0$, whose minimal polynomial is $T$.
+There are at most $\sum_{e=1}^d(2M+1)^{e+1}$ polynomials in the indicated
+boxes, each with at most $d$ roots in $K$. Their total number of distinct roots
+is at most $d^2(2M+1)^{d+1}$. Enumerate the boxes, discard the zero polynomial
+and polynomials whose leading coefficient is zero for the degree being
+considered, factor over $K$, and collect their linear factors. Duplicate roots
+are removed by exact equality in $K$. No comparison of a computed real height
+with $B$ is needed: the construction deliberately returns a finite superset of
+the height ball.
+\end{proof}
+
+The computational model in this lemma supplies a defining polynomial for $K$
+and exact arithmetic over it. Factorisation is a standard effective
+operation: Evertse--Gy\H{o}ry, Theorem~6.2.3, p.~138, states the general
+finitely generated field version and attributes its construction to
+Seidenberg \cite{EvertseGyory2021}. This is a mathematical
+termination statement. No claim is made that the enormous boxes below have
+been enumerated here.
+
+An integer coefficient-height bound is itself effective. If $f$ is the
+primitive minimal polynomial of a coefficient and $A\geq1$ bounds its
+integer coefficients, Cauchy's root estimate gives $|\alpha_i|\leq1+A$.
+Indeed, for $|z|>1+A/a_e$, the leading term strictly exceeds the sum of the
+absolute values of all lower terms. Thus
+$h(\alpha)\leq e^{-1}\log A+\log(1+A)\leq2A+1$.
+The maximum of these integer upper bounds over the finitely many
+coefficients supplies the integer $H$ used below.
+
+\begin{theorem}[Alp\"oge's plane bound gives an exact point list]
+\label{thm:alp-point-list}
+Let $G\in K[X,Y]$ be absolutely irreducible of total degree at most $\delta$,
+with smooth projective normalization of genus at least two. Let $H$ be a
+nonnegative integer at least the absolute logarithmic height of every
+coefficient of $G$. Set
+\begin{align*}
+ B_0={}&(15\delta d)^{2\cdot10^9d}(1+H+|D_K|)
+       +(15\delta d)^{4\cdot10^{16}d},\\
+ M={}&2^d3^{dB_0},\qquad E=E(K,d,M).
+\end{align*}
+Using the theorem in
+\texttt{EffectiveMordell.lean}, the exact affine solution set is
+\[
+ \{(x,y)\in K^2:G(x,y)=0\}
+   =\{(x,y)\in E^2:G(x,y)=0\}.
+\]
+In particular it can be listed by a terminating finite procedure.
+\end{theorem}
+
+\begin{proof}
+The declarations \nolinkurl{Arithmetic.CurveHeights.Plane} and
+\nolinkurl{Arithmetic.SmoothCurve.PlaneGenus} in
+\texttt{EffectiveMordell.lean}, lines 47--52 and 101--107, imply that every
+solution satisfies, for each coordinate $z$,
+\[
+ h(z)\leq(15\delta d)^{2\cdot10^9d}(1+H+\log|D_K|)
+          +(15\delta d)^{4\cdot10^{16}d}.
+\]
+The second conjunct identifies the function-field genus predicate used by the
+first with its smooth proper curve formulation. The field discriminant is a
+nonzero integer, so $\log|D_K|\leq|D_K|$ and hence $h(z)\leq B_0$.
+Since $\exp(1)<3$, we have
+$2^d\exp(dB_0)\leq2^d3^{dB_0}=M$. The coefficient lemma places both
+coordinates in $E$. This proves inclusion from left to right. Inclusion in the
+other direction follows from the exact test $G(x,y)=0$; no additional height
+test is required. The search and all tests are finite.
+\end{proof}
+
+The same coordinate inequality occurs in \texttt{MordellPlaneCurves.lean},
+lines 57--63. The all-degree conjunct of \texttt{EffectiveMordellSharp.lean},
+lines 103--105, supplies a second possible bound,
+\[
+ h(z)\leq\delta^{2^{420}}
+ \left(H+\frac{\log|D_K|}{d}+(1+\log d)^{2^{55}}\right).
+\]
+An integral upper bound for this expression gives the same finite-list
+construction. The proof uses the indicated curve-genus predicate in that
+statement, with the same projective normalization.
+
+\begin{corollary}[Projective curves with explicit birational data]
+\label{cor:alp-proper-list}
+Let $C/K$ be a smooth projective geometrically connected curve of genus at
+least two. Suppose the input gives a plane model as in
+Theorem~\ref{thm:alp-point-list}, open subsets $U\subset C$ and
+$V\subset\{G=0\}$ with an explicit isomorphism $U\simeq V$, and equations for
+the finite scheme $C\setminus U$. Then $C(K)$ is computable as a finite set.
+\end{corollary}
+
+\begin{proof}
+Compute the affine solution set, retain its points in $V$, and apply the
+explicit inverse map. This lists $U(K)$. Compute the rational points of the
+finite complementary scheme by its finite coordinate algebras and exact
+factorisation over $K$. Adjoin those points and remove duplicates. The two
+subsets cover $C$, so the result is complete. A singular point of the plane
+model is not silently treated as a point of its normalization: it is either
+excluded by $V$ or handled through the explicitly supplied exceptional scheme.
+\end{proof}
+
+This formulation makes the conversion from an equation to a projective curve
+part of the mathematical input. It prevents an affine enumeration from being
+misreported as an enumeration of all points of a projective normalization.
+
+\section{An independent bound for curves inside abelian varieties}
+
+The effective Faltings statement has an alternative involving infinite
+subgroups. That alternative must be excluded before a point-height conclusion
+is used on a hyperbolic curve.
+
+\begin{lemma}[A hyperbolic curve contains no infinite group coset]
+\label{lem:alp-no-cosets}
+Let $A$ be an abelian variety over an algebraically closed field $k$ of
+characteristic zero, and let $C\subset A$ be a smooth closed integral curve
+of genus at least two. There are no $P\in C$ and infinite abstract subgroup
+$H\subset A(k)$ for which $P+H\subset C$.
+\end{lemma}
+
+\begin{proof}
+The reduced Zariski closure $\overline H$ is an algebraic subgroup. For
+completeness, translation by an element of $H$ preserves its closure; taking
+closures once more shows that multiplication preserves $\overline H$.
+Inversion preserves it as well. This is the closure argument in Milne,
+Lemma~1.26 and Proposition~1.31, pp.~24--25 \cite{Milne2015Groups}.
+The closure has positive dimension because a zero-dimensional scheme of
+finite type has only finitely many geometric points. Its identity component
+$B$ is therefore a positive-dimensional abelian subvariety, and
+$P+B\subset C$. Dimension and irreducibility force $\dim B=1$ and $C=P+B$.
+A one-dimensional abelian variety has a nowhere-vanishing invariant
+differential. Its canonical divisor has degree zero, so its genus is one.
+Translation does not change the genus, contradicting $g(C)\geq2$.
+\end{proof}
+
+\begin{proposition}[Alp\"oge's off-coset inequality on an embedded curve]
+\label{prop:alp-faltings-curve}
+Let $C\subset A$ be a smooth projective geometrically integral curve of genus
+at least two in an abelian variety over $K$. Supply projective charts,
+homogeneous equations $\sigma_i$ for $C$, and a complete system of polynomial
+subtraction laws $L_{j\ell}$ satisfying the predicates in
+\texttt{EffectiveFaltings.lean}. Suppose the combined number of equations,
+laws and projective dimension, and each relevant degree, are at most $b$ as
+specified there. Write $h_K=d h$ for relative projective height and put
+\[
+ Q_K=\sum_i\sum_{\alpha\in\operatorname{supp}(\sigma_i)}
+       h_K((\sigma_i)_\alpha)
+   +\sum_{j,\ell}\sum_{\alpha\in\operatorname{supp}(L_{j\ell})}
+       h_K((L_{j\ell})_\alpha).
+\]
+Then every $P\in C(K)$, in those projective coordinates, satisfies
+\[
+ h_K(P)\leq
+ \operatorname{ack}(17,b+5)Q_K
+ +\operatorname{ack}(17,b+d+5)(1+\log|D_K|).
+\]
+Thus these data give a second finite enumeration of $C(K)$.
+\end{proposition}
+
+\begin{proof}
+The source's \texttt{OffCosetsWith} statement, lines 95--105, gives either the
+infinite-coset alternative or
+\[
+ h_K(P)\leq a(b)Q_K+a(b+d)(1+\log|D_K|).
+\]
+After base change to an algebraic closure, the previous lemma excludes the
+first alternative. The source's \texttt{StatementWith}, lines 116--120,
+provides $a(t)\leq\operatorname{ack}(17,t+5)$. All coefficient heights are
+nonnegative, as is $1+\log|D_K|$, so replacing both values of $a$ by these
+upper bounds preserves the inequality.
+
+Divide by $d$ to obtain an absolute projective-height bound. On a projective
+chart where coordinate $z_j\ne0$, each ratio $z_i/z_j$ has absolute height at
+most the projective height of $[z_0:\cdots:z_r]$: at each place the local
+maximum of the two relevant coordinates is bounded by the local maximum of
+all coordinates, and the product formula removes the scaling by $z_j$.
+Apply Lemma~\ref{lem:alp-height-box} to those ratios in each of the finitely
+many charts, and filter by the equations of $C$.
+\end{proof}
+
+The parameter $b$ is presentation complexity; it is not the genus. The source
+also asserts existence of complete subtraction laws. The proposition uses
+actual supplied laws, because an existence assertion is not a record that
+we constructed them. The direct plane-model route requires no initial
+rational point for an Abel--Jacobi embedding.
+
+\section{Point sections, finite tests and the remaining assertion}
+
+Let $X/K$ be a smooth projective geometrically connected curve of genus
+$g\geq2$. With a geometric base point fixed, write
+\[
+ 1\longrightarrow\Delta\longrightarrow\Pi
+   \longrightarrow G_K\longrightarrow1
+\]
+for its fundamental exact sequence, and let
+$\kappa_X:X(K)\to\operatorname{Sec}(\Pi/G_K)/\Delta$ be the point-section
+map. A section is called geometric when its class belongs to the image of
+$\kappa_X$.
+
+\begin{corollary}[Uniform count for geometric section classes]
+\label{cor:alp-geometric-count}
+Using the \texttt{Count} conjunct of
+\texttt{UniformMordellCountSharp.lean},
+\[
+ \#\operatorname{im}(\kappa_X)
+ \leq\#X(K)\leq\operatorname{ack}(11,g+d+5).
+\]
+\end{corollary}
+
+\begin{proof}
+The source's \texttt{UniformPoints}, lines 90--91, bounds the cardinality of
+the point set by the indicated function of $g+d$; its \texttt{Count},
+lines 107--108, chooses $t\mapsto\operatorname{ack}(11,t+5)$.
+The image of a map from a finite set has at most as many elements as its
+domain. Injectivity of $\kappa_X$ is not needed for this inequality.
+\end{proof}
+
+A finite \emph{section neighbourhood} is a connected finite \'etale cover
+$Y\to X$ corresponding to an open subgroup of $\Pi$ containing the image of
+a representative of the section. Such a cover is geometrically connected,
+because that subgroup maps onto $G_K$. Tamagawa's criterion, in the form
+explained by Stix, \S2.1.3 \cite{StixBirational2015}, says here that a section
+is geometric precisely when all its neighbourhoods have rational points.
+Theorem~\ref{thm:sec-finite-neighbourhood} proves the compactness argument
+underlying this criterion. The following computational consequence records every extra input
+it needs.
+
+\begin{theorem}[Detection of nongeometric effectively presented sections]
+\label{thm:alp-semidecision}
+Suppose a section $s$ is supplied with a computable sequence
+\[
+ Y_1\longrightarrow X,\quad Y_2\longrightarrow X,\quad\ldots
+\]
+of connected finite \'etale section neighbourhoods, cofinal among all such
+neighbourhoods. Suppose the sequence supplies the plane-model and birational
+data of Corollary~\ref{cor:alp-proper-list} for every $Y_i$. There is a
+procedure that halts if and only if $s$ is nongeometric: compute $Y_i(K)$ in
+order and halt at the first empty set.
+\end{theorem}
+
+\begin{proof}
+Each $Y_i$ is smooth, proper and geometrically connected. If its degree over
+$X$ is $n_i$, Riemann--Hurwitz gives
+$g(Y_i)=1+n_i(g(X)-1)\geq2$. The point-listing procedure therefore terminates
+for each $i$, and decides whether that particular neighbourhood has a
+rational point.
+
+If the procedure halts, one neighbourhood has no rational point; the
+neighbourhood criterion implies that $s$ is nongeometric. Conversely, if $s$
+is nongeometric, the criterion supplies an empty neighbourhood $Z\to X$.
+Cofinality gives an $i$ and a morphism $Y_i\to Z$ over $X$. A rational point
+of $Y_i$ would map to a rational point of $Z$, so $Y_i(K)=\varnothing$.
+The finitely many earlier computations terminate, and the procedure reaches
+that $i$ and halts.
+\end{proof}
+
+This theorem supplies a semidecision, not a decision procedure in the
+geometric case. An arbitrary abstract continuous section is not by itself a
+finite computational input. No bound for a detecting cover's degree or for
+its position in the sequence has been proved. None of these qualifications is
+an extra hypothesis on the section conjecture: they describe the exact input
+and output of the algorithmic consequence.
+
+\begin{proposition}[What a finite point list cannot establish on its own]
+\label{prop:alp-count-not-surjectivity}
+Finiteness, an explicit list, and a cardinality bound for a designated set of
+geometric sections do not, as abstract group-theoretic data, imply that every
+section is designated geometric.
+\end{proposition}
+
+\begin{proof}
+Consider the split exact sequence
+\[
+ 1\longrightarrow\mathbb Z/2\mathbb Z
+ \longrightarrow(\mathbb Z/2\mathbb Z)\times\widehat{\mathbb Z}
+ \longrightarrow\widehat{\mathbb Z}\longrightarrow1.
+\]
+For every continuous homomorphism
+$\chi:\widehat{\mathbb Z}\to\mathbb Z/2\mathbb Z$,
+$s_\chi(g)=(\chi(g),g)$ is a section. The zero homomorphism and reduction
+modulo two give distinct sections. The middle group is abelian, so conjugation
+does not identify them. Designate only $s_0$ as geometric. The designated set
+is explicitly known and has cardinality one, while another section exists.
+\end{proof}
+
+This example tests the proposed inference from counting data alone. It is not
+a curve fundamental group, and proves no independence statement about
+Grothendieck's section conjecture. For the arithmetic extension, the remaining
+assertion is exactly that every section neighbourhood has a rational point.
+The height theorems make emptiness checkable once a neighbourhood is
+given; they do not prove that emptiness cannot occur.
+
+\section{The tripod: an explicit geometric integral locus}
+
+Effective solution of two-variable $S$-unit equations predates the imported
+abc theorem. Evertse and Gy\H{o}ry's Corollary~2.2.2, p.~23, gives it even
+over effectively presented finitely generated domains
+\cite{EvertseGyory2021}. The following deduction records the particular
+radical bound supplied by Alp\"oge's statement; no novelty is claimed for the
+existence of an algorithm for the $S$-unit equation.
+
+\begin{proposition}[Alp\"oge's rational abc bound lists the $S$-unit locus]
+\label{prop:alp-sunit-list}
+Let $S$ be a finite set of rational primes, $R=\prod_{p\in S}p$, and
+$K_0=\operatorname{tower}(3,90)$, where
+$\operatorname{tower}(0,t)=t$ and
+$\operatorname{tower}(j+1,t)=2^{\operatorname{tower}(j,t)}$.
+Every solution
+\[
+ x+y=1,\qquad x,y\in\mathbb Z[S^{-1}]^\times
+\]
+has a primitive integral representation
+$x=a/c$, $y=b/c$, $c>0$, $a+b=c$, satisfying
+\[
+ \max\{|a|,|b|,c\}\leq K_0R^2.
+\]
+The complete set of these solutions is computable by the indicated finite
+integer search and exact tests of prime divisors.
+\end{proposition}
+
+\begin{proof}
+Choose $a/c$ in lowest terms with $c>0$, and put $b=c-a$. Then $a,b,c$ are
+nonzero and pairwise coprime. The $S$-unit conditions imply that every prime
+factor of $abc$ belongs to $S$, so $\operatorname{rad}(|abc|)\leq R$.
+If $a,b>0$, they already form a positive relation $a+b=c$. If $a<0$, use
+$(-a)+c=b$; if $b<0$, use $(-b)+c=a$. These are all possibilities because
+$c>0$. In each case the largest absolute value is the right side of a positive
+coprime relation, and the radical is unchanged. The $n=0$ instance of
+\texttt{AbcInequalityRationals.AbcStatement.AbcInequality}, lines 18--19,
+29--31 and 41, gives the bound $K_0R^2$.
+Enumerating the finitely many triples within that bound and checking the
+relation, coprimality and prime supports therefore gives exactly the desired
+solutions.
+\end{proof}
+
+These are the $S$-integral geometric points of
+$\mathbb P^1\setminus\{0,1,\infty\}$ in its usual model over
+$\mathbb Z[S^{-1}]$. To identify sections with those points one must still
+prove the relevant geometricity and ramification statements. Rational abc
+alone has supplied no such identification. The distinction is particularly
+necessary for finite-ramification questions about tripod sections: integral
+points and abstract sections are different inputs until that bridge is proved.

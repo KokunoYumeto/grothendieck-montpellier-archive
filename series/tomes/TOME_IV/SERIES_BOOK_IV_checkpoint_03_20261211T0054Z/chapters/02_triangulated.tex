@@ -1,0 +1,1424 @@
+\chapter{Simultaneous triangulations and modular kernels}\label{ch:triangulated}
+\noindent\textit{Methods: primitive columns, affine group extensions, cyclic links, flag propagation, and finite coset certificates.}
+
+The principal level-twelve map admits a family of covers carrying two disjoint triangulations on the same vertices. Their common centralizer changes one endpoint of every edge, and their displaced links are related by the fifth power of a twelve-cycle. The normal modular kernel is exactly the intersection of the principal level-twelve subgroup with a multiplication subgroup of the free commutator group. This intersection makes the congruence question and the complete covering towers explicit.
+
+Grothendieck's conditions are in cote~79, scans~130--144, with the subgroup-product question on scans~248--249. His distance calculation is on scans~184--189. The family and the marked genus-fourteen construction were obtained in the earlier AI-authored work \citet{Triangulated2026}; their authorship and earlier independent reviews are retained. The human arithmetic input is Wohlfahrt's level theorem as stated by \citet[Theorem~2.3, p.~1352]{Hsu1996}. The intrinsic multiplication subgroup is that of \citet[\S3.2.2]{BabeiFioriFranc2023}, and the principal base is the Farey map of \citet[Lemma~4 and Theorem~5, pp.~44--45]{SingermanStrudwick2020}. The exact maps connecting these constructions are given below. Michel Hua's modernized treatment of cote~79 is \citet[\S59]{Hua2026}; its AI drafting and checking provenance is recorded in that publication.
+
+The proof has seven exact steps.
+\begin{enumerate}
+\item Primitive sign columns identify the principal level-twelve quotient and its order by Chinese remaindering (Lemma~\ref{lem:tri-level12}).
+\item The integral affine representation identifies the commutator abelianization; its index-96 lattice gives the full reduced translation group and the exact intersection kernel (Lemma~\ref{lem:tri-affine}).
+\item The twelve explicit neighbors form one cyclic link, so the edge orbit gives a closed orientable surface with the stated counts (Lemma~\ref{lem:tri-star}).
+\item Flag propagation and the fixed-point calculation determine the full automorphism groups and centralizers; conjugation by the displayed permutation gives the second triangulation (Theorem~\ref{thm:tri-surfaces}).
+\item Coordinate reduction preserves the cyclic links and identifies the full deck groups, while Wohlfahrt's level theorem determines precisely which kernels are congruence (Theorems~\ref{thm:tri-arithmetic}--\ref{thm:tri-covers}).
+\item Euclidean descent and primitive lifting give inverse homomorphisms between the determinant-unit presentation and the additive module (Theorem~\ref{thm:tri-envelope}).
+\item The endpoint change converts a twisted edge to an ordinary edge at the displaced endpoint; the star calculation gives the exact displacement criterion, and explicit coset residues certify the genus-fourteen example (Theorem~\ref{thm:tri-displaced-star} and Proposition~\ref{prop:tri-genus14}).
+\end{enumerate}
+
+\hispassage{tri-homothety}
+
+\section{The coefficient data and the family}
+\label{sec:tri-main}
+
+\Needspace{6\baselineskip}
+\begin{definition}[The two edge relations]\label{def:tri-family}
+Fix \(m\geq1\) with \(\gcd(m,6)=1\), and set
+\[
+\begin{gathered}
+ R=\mathbb Z/12,\qquad V_m=(\mathbb Z/m)^2,\qquad S_m=V_m\times P,\\
+ P=\{(c,d)^t\in R^2:cR+dR=R\}/(v\sim-v).
+\end{gathered}
+\]
+The equivalence on columns is exactly simultaneous sign. Use
+\[
+\begin{gathered}
+ A=\begin{pmatrix}1&-1\\1&0\end{pmatrix},\qquad
+ B=\begin{pmatrix}1&-1\\0&-1\end{pmatrix},\qquad e_1=(1,0)^t,\\
+ X=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
+ U=\begin{pmatrix}1&1\\0&1\end{pmatrix},
+\end{gathered}
+\]
+and the following permutations, with rightmost operations applied first:
+\[
+\begin{aligned}
+ x(u,[v])&=(e_1-u,[Xv]),&r(u,[v])&=(A^5u,[Uv]),\\
+ \theta(u,[(c,d)^t])&=(Bu,[(c,-d)^t]),&
+ \lambda(u,[v])&=(u,[5v]),\\
+ f(u,[(c,d)^t])&=(Bu,[(5c,d)^t]).
+\end{aligned}
+\]
+Put \(s=(0,[e_1])\), \(H_m=\langle x,r\rangle\), and let
+\(E_0\) be the orbit of \(\{s,xs\}\). Define
+\(E_1(p,q)\Longleftrightarrow E_0(p,\lambda q)\), and let
+\(F_i\) consist of all graph triangles of \(E_i\). Write \(K_i(m)=(S_m,E_i,F_i)\).
+
+\end{definition}
+
+\Needspace{6\baselineskip}
+\begin{definition}[The modular and multiplication subgroups]\label{def:tri-modular}
+Use the modular presentation
+\[
+\begin{gathered}
+ \Gamma=\operatorname{PSL}_2(\mathbb Z)
+ =\langle X,U\mid X^2=(XU)^3=1\rangle,\\
+ \Gamma(n)=\ker\bigl(\Gamma\to
+ \operatorname{SL}_2(\mathbb Z/n)/\{I,-I\}\bigr).
+\end{gathered}
+\]
+A congruence subgroup contains some \(\Gamma(n)\). Its geometric
+level is the least common multiple of its cusp widths. Let \(\Gamma'\)
+and \(\Gamma''\) be the first and second commutator subgroups, and
+define
+\[
+ \Gamma'(m)=\{\gamma\in\Gamma':
+ \gamma\Gamma''\in m(\Gamma'/\Gamma'')\}.
+\]
+
+\end{definition}
+
+\Needspace{6\baselineskip}
+\begin{lemma}[Propagation from one flag]\label{lem:tri-flag-bound}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-lem-tri-family-flag-bound}{results library 760.8}}
+An automorphism of a connected closed simplicial surface that fixes one incidence flag is the identity. Its full simplicial automorphism group therefore acts freely on flags and has order at most six times the number of triangular faces.
+\end{lemma}
+\begin{proof}\label{lem:tri-flag-bound:proof}
+Fixing a flag fixes its triangular face vertexwise. Across each of its edges, the unique other incident face is fixed, as is its third vertex. The dual facet graph is connected by Lemma~\ref{lem:flags-residues}; propagation across its edges therefore fixes every vertex. There are exactly six flags on each triangular face, giving the group bound.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\begin{theorem}[The surfaces and their symmetries]\label{thm:tri-surfaces}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-thm-tri-pair}{results library 700.1}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-surface}{results library 700.5}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-full-automorphisms}{results library 700.6}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-second-surface}{results library 700.8}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-family-and-powers}{results library 700.9}; \href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-prop-tri-family-first-surface}{results library 760.2}; \href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-prop-tri-family-full-group}{results library 760.12}; \href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-prop-tri-family-exchange}{results library 760.18}; \href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-thm-tri-family-surfaces}{results library 760.19}; \href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-prop-tri-family-displaced-links}{results library 760.20}; \href{https://kokunoyumeto.github.io/results-library/c/0823/index.html\#e-research-sa04-a2-nontrivial}{results library 823.2}}
+For every permitted \(m\), the two complexes are connected orientable
+closed simplicial surfaces with twelve-cycle links and all graph triangles
+as faces. Their edge sets are disjoint, and so are their face sets. Each
+has
+\[
+ |S_m|=48m^2,\quad |E_i|=288m^2,\quad |F_i|=192m^2,
+ \quad g(K_i)=24m^2+1.
+\]
+The group \(H_m\) is faithful, has order \(576m^2\), is regular
+on directed edges, satisfies \(x^2=(xr)^3=1\), and has stabilizer
+\((H_m)_s=\langle r\rangle\) of order \(12\).
+The full graph and simplicial automorphism groups of both surfaces equal
+\[
+ G_0(m)=\langle H_m,\theta\rangle,\qquad |G_0(m)|=1152m^2.
+\]
+They are regular on flags, with common orientation subgroup \(H_m\).
+The permutation centralizer of either \(H_m\) or \(G_0(m)\)
+is \(\{1,\lambda\}\). The involution \(f\) exchanges the
+surfaces and normalizes both groups, with
+\[
+ fxf=\lambda x,\quad frf=r^5,\quad
+ f\theta=\theta f,\quad f\lambda=\lambda f.
+\]
+The full group preserving the unordered pair is
+\(\langle G_0(m),f\rangle\), of order \(2304m^2\) and center
+\(\{1,\lambda\}\). At every vertex \(p\), the common set
+\(N_0(p)=N_1(\lambda p)\) has an indexing by \(\mathbb Z/12\)
+with link steps \(\pm1\) and \(\pm5\), respectively. The
+assignment \(1\mapsto[1]\), \(\lambda\mapsto[5]\) is an
+isomorphism to \((\mathbb Z/12)^\times/\{\pm1\}\).
+\end{theorem}
+
+\Needspace{6\baselineskip}
+\begin{theorem}[The modular kernel and the pinned subgroups]\label{thm:tri-arithmetic}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-thm-tri-noncongruence}{results library 700.2}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-typing}{results library 700.10}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-level-obstruction}{results library 700.11}; \href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-prop-tri-family-congruence}{results library 760.3}; \href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-prop-tri-family-pinned}{results library 760.5}; \href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-thm-tri-family-arithmetic}{results library 760.21}}
+The map \(\rho_m:\Gamma\twoheadrightarrow H_m\), given by
+\(X\mapsto x\), \(U\mapsto r\), is surjective. Its normal
+kernel has geometric level \(12\) and is congruence exactly at
+\(m=1\), where it equals \(\Gamma(12)\). For
+\[
+ U_0=\langle r\rangle,\quad U_1=xU_0x^{-1},\quad
+ T=\langle\lambda\rangle,\quad N=\langle\lambda,x\rangle,
+ \quad B_0=TU_0,
+\]
+the orders are \(12,12,2,4,24\), respectively. The group \(T\)
+centralizes \(U_0\), intersects it trivially, and has index \(2\)
+in the Klein four-group \(N\). Both elements of \(N\setminus T\)
+are involutions. Moreover
+\[
+ U_0\cap U_1=1,\quad B_0\cap N=T,\quad B_0\cap U_1=1,
+\]
+and \(U_0\times T\times U_1\to H_m\), \((u,t,v)\mapsto utv\),
+is injective with image size \(288\).
+\end{theorem}
+
+\Needspace{6\baselineskip}
+\begin{theorem}[Both covering towers]\label{thm:tri-covers}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-prop-tri-family-covers}{results library 760.9}; \href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-thm-tri-family-covers}{results library 760.22}}
+For \(d\mid m\), reduction of the first coordinate gives connected
+regular unramified simplicial coverings
+\(K_i(m)\to K_i(d)\), for \(i=0,1\), of degree \((m/d)^2\).
+The full deck group is \((d\mathbb Z/m)^2\), acting by translations.
+The reduction maps commute with \(\theta,\lambda,f\).
+The first base surface \(K_0(1)\) is the principal level-twelve
+Farey triangulation.
+\end{theorem}
+
+\Needspace{6\baselineskip}
+\begin{theorem}[The exact subgroup intersection]\label{thm:tri-kernel}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-thm-tri-family-kernel}{results library 760.23}}
+One has
+\[
+ \ker\rho_m=\Gamma(12)\cap\Gamma'(m),\qquad
+ \Gamma'/\Gamma''\cong\mathbb Z^2.
+\]
+The integral affine representation constructed in the proof identifies
+\(\Gamma'(m)\) with the inverse image of \(m\mathbb Z^2\).
+This gives precisely the projective genus-one isogeny subgroup defined
+by Babei--Fiori--Franc, \S\(3.2.2\), by an explicit isomorphism of
+the underlying abelianization and its multiplication sublattice.
+\end{theorem}
+
+\section{Proof of the family theorems}
+\label{sec:tri-family-proof}
+\label{thm:tri-surfaces:proof}\label{thm:tri-arithmetic:proof}
+\label{thm:tri-covers:proof}\label{thm:tri-kernel:proof}
+
+\subsection{The finite modular group and its cyclic quotient}
+\label{sec:tri-finite-group}
+
+\Needspace{6\baselineskip}
+\begin{lemma}[The level-twelve quotient]\label{lem:tri-level12}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-lem-tri-character}{results library 700.3}; \href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-lem-tri-family-level12}{results library 760.1}}
+The group \(Q=\operatorname{SL}_2(\mathbb Z/12)/\{I,-I\}\) has order \(576\), is generated by the displayed \(X,U\), and acts faithfully and transitively on the \(48\) primitive sign classes. The stabilizer of \([e_1]\) is \(\langle U\rangle\), of order \(12\). There is a character \(\psi:Q\to\mathbb Z/6\) with \(\psi(X)=3\), \(\psi(U)=5\), and \(\psi(5I)=0\). Its composite with reduction from \(\Gamma\) is the abelianization, so \(\Gamma(12)\subset\Gamma'\) with index \(96\) inside \(\Gamma'\).
+\end{lemma}
+\begin{proof}\label{lem:tri-level12:proof}
+Put \(Q=\operatorname{SL}_2(R)/\{I,-I\}\). The Chinese remainder
+map gives
+\[
+ \operatorname{SL}_2(R)\cong
+ \operatorname{SL}_2(\mathbb Z/4)\times\operatorname{SL}_2(\mathbb F_3).
+\]
+Over \(\mathbb Z/p^a\), a primitive first column has
+\(p^{2a}-p^{2a-2}\) possibilities, and a determinant-one completion
+has \(p^a\) possibilities: the linear functional given by taking
+the determinant against that column is onto, with a kernel of size
+\(p^a\). Hence the two factors above have orders \(48\) and
+\(24\). The diagonal sign subgroup has order \(2\), giving
+\(|Q|=576\). There are \(96\) primitive columns over \(R\).
+None is fixed by negation: a column with \(2v=0\) reduces to zero
+modulo \(3\). Thus \(|P|=48\).
+
+Every primitive column can be completed to a determinant-one matrix,
+so \(Q\) is transitive on \(P\). If a matrix fixes every sign
+class, its first and second columns are respectively
+\(\epsilon e_1\) and \(\delta e_2\), with
+\(\epsilon,\delta\in\{1,-1\}\). Fixing the class of
+\(e_1+e_2\) forces \(\epsilon=\delta\). The matrix is
+\(I\) or \(-I\), proving that the action of \(Q\) is faithful.
+The stabilizer of \([e_1]\) is \(\langle U\rangle\), of order
+\(12\): choose the representative with first column \(e_1\);
+its second column is then \((b,1)^t\).
+
+The matrices \(X,U\) generate \(Q\). One direct justification
+uses elementary row operations over \(R\). Given a primitive
+column \((a,c)^t\), choose \(v\in R\) so that \(a+vc\) is a
+unit. Such a choice exists by the Chinese remainder theorem: at each
+prime divisor, either \(a\) is already a unit and \(c\) is zero,
+or one avoids the unique forbidden residue. The elementary operation
+adding \(v\) times the second row to the first therefore creates a
+unit pivot. Another elementary operation clears the lower entry;
+diagonal determinant-one matrices are products of upper and lower
+elementary matrices, as follows from
+\[
+ \begin{pmatrix}a&0\\0&a^{-1}\end{pmatrix}
+ =\left[
+ \begin{pmatrix}1&a\\0&1\end{pmatrix}
+ \begin{pmatrix}1&0\\-a^{-1}&1\end{pmatrix}
+ \begin{pmatrix}1&a\\0&1\end{pmatrix}
+ \right]
+ \begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+\]
+Upper elementary matrices are powers of \(U\), and lower ones
+are their conjugates by \(X\). All these operations lift over
+\(\mathbb Z\), proving the required surjectivity of reduction.
+
+There is a homomorphism \(\psi:Q\to\mathbb Z/6\) with
+\(\psi(X)=3\), \(\psi(U)=5\), and \(\psi(5I)=0\).
+Here is an explicit construction. Reduction modulo \(2\), followed
+by the permutation sign on the three nonzero columns, gives a map
+to \(\mathbb Z/2\) taking both \(X\) and \(U\) to \(1\).
+Reduction modulo \(3\) and the projective action on its four lines
+give \(\operatorname{PSL}_2(\mathbb F_3)\cong A_4\): \(X\)
+acts as a double transposition and \(U\) as a three-cycle. Compose
+with \(A_4\to A_4/V_4\cong\mathbb Z/3\), choosing the generator
+so that \(U\) maps to \(2\). The sign matrices act trivially in
+both quotients. The Chinese remainder identification of the targets
+gives \(\psi\). The scalar \(5I\) reduces to \(I\) modulo
+\(2\) and \(-I\) modulo \(3\), establishing its stated image.
+
+Let \(\Gamma=\operatorname{PSL}_2(\mathbb Z)\) with the given
+presentation. Its abelianization is cyclic of order \(6\), with
+\(X\mapsto3\), \(U\mapsto5\). Indeed, abelianizing imposes
+\(2X=0\) and \(3(X+U)=0\); this abelian group has order \(6\),
+as the determinant of these two relations is \(6\), and the
+displayed surjection realizes all six values. Therefore the
+composite \(\Gamma\to Q\to\mathbb Z/6\) has kernel
+\(\Gamma'\). In particular
+\[
+ \Gamma(12)\subset\Gamma',\qquad
+ [\Gamma':\Gamma(12)]=96.
+\]
+
+\end{proof}
+
+\subsection{The affine realization and the exact image}
+\label{sec:tri-affine}
+
+\Needspace{6\baselineskip}
+\begin{lemma}[The integral affine quotient]\label{lem:tri-affine}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-generated-group}{results library 700.4}; \href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-lem-tri-family-affine-kernel}{results library 760.10}; \href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-prop-tri-family-generated}{results library 760.16}}
+Let \(L=\mathbb Z^2\rtimes\mathbb Z/6\), with the cyclic generator acting by \(A\). The map
+\[
+ \alpha(X)=(e_1,3),\qquad \alpha(U)=(0,5)
+\]
+is surjective and has kernel \(\Gamma''\). The group \(\Gamma'\) is free of rank two, and \(\alpha\) induces an isomorphism \(\Gamma'/\Gamma''\cong\mathbb Z^2\). For the permitted \(m\), the family action has image \(V_m\rtimes_\psi Q\), with multiplication
+\[
+ (u,q)(v,h)=(u+A^{\psi(q)}v,qh).
+\]
+This image acts faithfully and transitively on \(S_m\), has stabilizer \(\langle r\rangle\) at \(s\), and has kernel \(\Gamma(12)\cap\Gamma'(m)\) as a quotient of \(\Gamma\).
+\end{lemma}
+\sourcecredit{The multiplication subgroup is \citet[\S3.2.2]{BabeiFioriFranc2023}. The map below identifies the commutator abelianization and its multiplication sublattice, hence the actual subgroup in their projective convention. The product representation also realizes the kernel-intersection construction in \citet[Definition~3.1 and following paragraph, p.~6]{Stanier2022}.}
+\begin{proof}\label{lem:tri-affine:proof}
+Write \(L=\mathbb Z^2\rtimes\mathbb Z/6\), where the cyclic
+generator acts by \(A\). The identities
+\(A^3=-I\) and \(I+A^2+A^4=0\) show that
+\[
+ \alpha(X)=(e_1,3),\qquad\alpha(U)=(0,5)
+\]
+respect the modular presentation. The image of \(U\) generates
+the rotation factor. Also \(\alpha(XU^3)=(e_1,0)\); conjugation
+by a rotation gives the translation \(Ae_1=(1,1)^t\). These two
+vectors form an integral basis, so \(\alpha\) is onto.
+
+The commutator subgroup \(\Gamma'\) is free of rank \(2\).
+For a direct topological verification from
+\(\Gamma=C_2*C_3\), use its free-product tree: vertices are the
+cosets of its two finite factors and edges are the group elements.
+The kernel of abelianization acts freely on this tree because it
+meets every conjugate of either finite factor trivially. The quotient
+graph has \(3\) vertices of the first type, \(2\) of the second,
+and \(6\) edges. Its fundamental group is consequently free of
+rank \(6-3-2+1=2\). Lifting paths in the tree identifies that
+fundamental group with \(\Gamma'\). Thus
+\(\Gamma'/\Gamma''\cong\mathbb Z^2\).
+
+The rotation component of \(\alpha\) is the preceding
+abelianization, so \(\alpha(\Gamma')=\mathbb Z^2\).
+Consequently \(\alpha\) induces a surjection from
+\(\Gamma'/\Gamma''\cong\mathbb Z^2\) onto \(\mathbb Z^2\).
+A surjective integral endomorphism of a free abelian group of rank
+\(2\) has determinant a unit, hence is injective. This proves
+\[
+ \ker\alpha=\Gamma'',\qquad
+ \Gamma'/\Gamma''\xrightarrow[\alpha]{\sim}\mathbb Z^2.
+\]
+It also gives the precise comparison with the projective isogeny
+subgroups in \citet[\S3.2.2]{BabeiFioriFranc2023}: their subgroup generated
+by the \(m\)-th powers of a free basis and by \(\Gamma''\) is
+intrinsically the inverse image of
+\(m(\Gamma'/\Gamma'')\). Under the displayed isomorphism it is
+the inverse image of \(m\mathbb Z^2\). A change of integral basis
+preserves this sublattice, so the two definitions yield the same
+subgroup of \(\Gamma\).
+
+Let \(\Lambda=\alpha(\Gamma(12))\subset\mathbb Z^2\).
+Because \(\Gamma(12)\) is normal in \(\Gamma'\) and has index
+\(96\), the quotient \(\mathbb Z^2/\Lambda\) is a quotient
+of a group of order \(96\). Hence \(96\mathbb Z^2\subset\Lambda\).
+Since \(\gcd(m,96)=1\), its reduction modulo \(m\) is all of
+\(V_m\). The image of \(\Gamma\) in the product of the affine
+quotient and \(Q\) is therefore
+\[
+ H_m\cong V_m\rtimes_\psi Q,
+ \qquad
+ (u,q)(v,h)=(u+A^{\psi(q)}v,qh).
+\]
+To see surjectivity explicitly, lift any \(q\in Q\) by a modular
+element and multiply that lift by an element of \(\Gamma(12)\)
+to adjust its translation to any prescribed vector modulo \(m\).
+The action is
+\[
+ (u,q)(v,[w])=(u+A^{\psi(q)}v,[qw]).
+\]
+Its action is faithful: triviality on the second coordinate gives
+\(q=1\) by faithfulness on \(P\), and evaluating the first
+coordinate at zero then gives \(u=0\). It follows that
+\(|H_m|=576m^2\), that the action on \(S_m\) is transitive,
+and that
+\[
+ (H_m)_s=\langle r\rangle,\qquad |(H_m)_s|=12.
+\]
+The element \(\lambda\) is precisely \((0,5I)\) in this
+semidirect product. Thus it belongs to \(H_m\) and is central
+there. The two reductions used in the product give, without any
+counting inference,
+\[
+ \ker\rho_m=\Gamma(12)\cap\Gamma'(m).
+\]
+
+\end{proof}
+
+\subsection{The first surface from its full local star}
+\label{sec:tri-first-surface}
+
+\Needspace{6\baselineskip}
+\begin{lemma}[The full local star]\label{lem:tri-star}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-surface}{results library 700.5}; \href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-prop-tri-family-first-surface}{results library 760.2}}
+Put \(a_k=A^{5k}e_1\), with subscripts modulo \(12\). The
+neighbors of \(s\) in \(E_0\) are exactly
+\[
+ n_k=r^kxs=(a_k,[(k,1)^t]),\qquad k\in\mathbb Z/12.
+\]
+\end{lemma}
+
+\begin{proof}\label{lem:tri-star:proof}
+They are distinct because equality of the sign classes with second
+coordinate \(1\) forces the positive sign and then equality of
+\(k\). The generator \(x\) reverses the base edge, since
+\(x^2=1\), so the orbit definition yields the indicated twelve
+neighbors and no others. The action of the stabilizer on them is
+regular. Consequently \(H_m\) acts regularly on directed edges.
+
+We compute all edges within this star. Applying \(r^{-i}\) and
+then \(x\) transforms the question whether \(n_i\) and
+\(n_j\) are adjacent into whether
+\[
+ x n_{j-i}=(e_1-a_{j-i},[(-1,j-i)^t])
+\]
+is one of the \(n_k\). Comparing second coordinates shows that
+this can happen only for \(j-i=1\) or \(-1\), with
+\(k=-1\) or \(1\), respectively. Both possibilities do occur,
+because
+\[
+ a_1=(0,-1)^t,\qquad a_{-1}=(1,1)^t,
+ \qquad e_1-a_1=a_{-1},\quad e_1-a_{-1}=a_1.
+\]
+Thus the link at \(s\) is exactly the cycle with steps \(\pm1\),
+and transitivity gives this description at every vertex. In
+particular every edge lies in two graph triangles. There are no
+four-cliques, because their intersection with a vertex link would
+contain a triangle in a cycle of length \(12\).
+
+The graph is connected. Its component containing \(s\) is
+preserved by \(r\), which fixes \(s\), and by \(x\), which
+maps \(s\) to its neighbor \(xs\). These are graph
+automorphisms and generate the transitive group \(H_m\), so the
+component contains every vertex. The clique triangles with the
+computed cyclic links therefore form a connected closed simplicial
+surface.
+
+To verify orientability, orient the base face as
+\((s,n_0,n_1)\) and transport this orientation by \(H_m\).
+The element \(rx\) cycles this face. No element of \(H_m\)
+fixing a vertex reverses an adjacent pair in its link: such an
+element is a power of its twelve-cycle rotation, and a rotation of
+that cycle cannot interchange adjacent vertices. Therefore the
+face stabilizer consists of its three cyclic rotations, and the
+transported face orientation is well defined. Across the base edge,
+the other face has orientation \((n_0,s,n_{-1})\), obtained by
+applying \(x\). Its edge direction is opposite to that in
+\((s,n_0,n_1)\). Transitivity on directed edges establishes this
+compatibility everywhere. The surface is orientable and every
+element of \(H_m\) preserves the chosen orientation.
+
+Counting incidences now gives
+\[
+ |S_m|=48m^2,\quad |E_0|=\frac{12|S_m|}{2}=288m^2,
+ \quad |F_0|=\frac{12|S_m|}{3}=192m^2.
+\]
+Its Euler characteristic is \(-48m^2\), hence its genus is
+\(24m^2+1\).
+
+\end{proof}
+
+\subsection{All automorphisms and the second surface}
+\label{sec:tri-automorphisms}
+
+Matrix multiplication gives
+\[
+ B^2=I,\quad BAB=A^{-1},\quad Be_1=e_1,
+ \qquad \theta x\theta=x,\quad\theta r\theta=r^{-1}.
+\]
+The permutation \(\theta\) fixes \(s\) and sends
+\(n_k\) to \(n_{-k}\). It is therefore a graph automorphism
+reversing the orientation. Thus
+\(G_0=\langle H_m,\theta\rangle\) has order \(1152m^2\).
+It acts regularly on flags: \(H_m\) is already regular on
+directed edges, and the stabilizer in \(G_0\) of the directed
+base edge contains the reflection \(\theta\), which exchanges
+its two incident faces.
+
+Lemma~\ref{lem:tri-flag-bound} bounds the full group by the flag count. Here that count is \(6|F_0|=1152m^2\). Equality has already been
+realized by \(G_0\). Graph automorphisms preserve the graph
+triangles, which are exactly the faces, so the full graph and
+simplicial groups both equal \(G_0\).
+
+The centralizer of \(G_0\) is determined by the image of \(s\),
+because \(G_0\) is transitive. That image must be fixed by its
+stabilizer \(\langle r,\theta\rangle\). A point \((u,[v])\)
+fixed by \(r\) has \((A^5-I)u=0\), and
+\(\det(A^5-I)=1\) gives \(u=0\). If \(Uv=-v\), reduction
+modulo \(3\) and invertibility of \(U+I\) imply that \(v\)
+reduces to zero, contradicting primitivity. Thus \(Uv=v\), so
+\(v=(c,0)^t\) with \(c\) a unit. Up to sign there are exactly
+two such classes, represented by \(1\) and \(5\), and both are
+fixed by \(\theta\). The only possible images are therefore
+\(s\) and \(\lambda s\). Both are realized, since
+\(\lambda\) commutes with \(H_m\) and \(\theta\). Hence
+\[
+ \operatorname{Cent}_{\operatorname{Sym}(S_m)}(G_0)
+ =\{1,\lambda\}.
+\]
+
+Direct multiplication in the two coordinates gives
+\[
+ f^2=1,\qquad fxf=\lambda x,\qquad frf=r^5,
+ \qquad f\theta=\theta f,\qquad f\lambda=\lambda f.
+\]
+Thus \(f\) normalizes \(H_m\) and \(G_0\). Notice the exact
+base-point behavior: \(f(s)=\lambda s\) and \(f(xs)=xs\).
+The image of the base edge is \(\{\lambda s,xs\}\), which
+is an \(E_1\)-edge. Since \(\lambda\) is central in
+\(H_m\), the definition of \(E_1\) is its orbit under
+\(H_m\). It follows that \(f(E_0)=E_1\). In particular the
+relation is symmetric and loop-free, and \(K_1=f(K_0)\) is a
+surface with the same counts, genus and full automorphism group.
+The conjugation preserves \(H_m\), so this is also the
+orientation-preserving subgroup for \(K_1\), using the transported
+orientation.
+
+At \(s\), the second neighbor set is
+\[
+ N_1(s)=\lambda N_0(s)
+ =\{(a_k,[(5k,5)^t]):k\in\mathbb Z/12\}.
+\]
+It is disjoint from \(N_0(s)\), because \(5\) is neither
+\(1\) nor \(-1\) in \(R\). Transitivity makes the edge sets
+disjoint everywhere, and consequently their face sets are disjoint.
+Every permutation preserving the unordered pair either preserves
+\(K_0\) or exchanges it with \(K_1\). In the second case,
+composition with \(f\) preserves \(K_0\). The full pair group
+is therefore \(\langle G_0,f\rangle\), with order
+\(2304m^2\). Its center is contained in the already computed
+centralizer of \(G_0\), and \(\lambda\) commutes with \(f\).
+Thus its center is exactly \(\{1,\lambda\}\).
+
+Finally, \(N_1(\lambda p)=N_0(p)\) follows directly from
+\(N_1(p)=\lambda N_0(p)\) and the fact that \(\lambda\)
+preserves \(E_0\). At \(s\), the map \(f\) sends
+\(n_k\) to \(n_{5k}\), since \(BA^{5k}e_1=A^ke_1\).
+It carries the first link, with steps \(\pm1\), to the link
+at \(\lambda s\) in the second surface, with steps \(\pm5\).
+The same holds at every vertex. The units of \(R\) are
+\(1,5,7,11\), and their quotient by sign has two elements,
+represented by \(1\) and \(5\). This proves the claimed
+isomorphism through the displayed map.
+
+\subsection{Pinned subgroups, covers and congruence}
+\label{sec:tri-pinned-covers}
+
+The subgroup \(U_0=\langle r\rangle\) stabilizes \(s\), and
+\(U_1=xU_0x^{-1}\) stabilizes \(xs\). Regularity on directed
+edges gives \(U_0\cap U_1=1\). The central involution
+\(\lambda\) fixes no vertex of the form \((u,[v])\): equality
+\([5v]=[v]\) would force either \(4v=0\) or \(6v=0\),
+contradicting primitivity modulo \(3\) or modulo \(2\),
+respectively. In particular it lies outside \(U_0\).
+Hence \(T=\langle\lambda\rangle\) has trivial intersection
+with \(U_0\), and \(B_0=TU_0\) has order \(24\).
+
+The commuting involutions \(x,\lambda\) are distinct, so
+\(N=\langle\lambda,x\rangle\) is a Klein four-group and
+\(T\) has index \(2\). An element of \(B_0\) maps \(s\)
+to \(s\) or \(\lambda s\), whereas \(x\) and
+\(\lambda x\) map it to neither. Thus \(B_0\cap N=T\).
+To calculate \(B_0\cap U_1\), write an element of \(B_0\)
+as \(\lambda^\epsilon r^k\). Its value on \(xs\) is
+\(n_k\) for \(\epsilon=0\), or \(\lambda n_k\) for
+\(\epsilon=1\). The former equals \(n_0\) only for
+\(k=0\); the latter never equals \(n_0\), by the second
+coordinate comparison \(5\ne\pm1\). Therefore
+\(B_0\cap U_1=1\).
+
+For two equal products \(utv=u't'v'\), with factors in
+\(U_0,T,U_1\), respectively, rearrangement gives
+\(u'^{-1}u\,tt'^{-1}=v'v^{-1}\in B_0\cap U_1\).
+Both sides are the identity. Then \(u'^{-1}u=t't^{-1}\)
+lies in \(U_0\cap T=1\). All three factors agree. This proves
+injectivity and the image cardinality \(12\cdot2\cdot12=288\).
+
+For \(d\mid m\), reduction \(V_m\to V_d\), together with
+the identity on \(P\), is compatible with every displayed
+permutation. The semidirect-product description proves surjectivity
+of the induced group map. The star formulas show that reduction
+maps each star and its link bijectively to the corresponding star
+and link: the twelve second-coordinate labels remain distinct.
+It is therefore an unramified simplicial covering, of degree
+\((m/d)^2\), for both surfaces. Translations by
+\((d\mathbb Z/m)^2\) act freely and transitively on its vertex
+fibers. A deck transformation of a connected covering is determined
+by the image of one vertex, by unique lifting of edge paths; these
+translations already realize every possible image in that fiber.
+They constitute its full deck group. At \(m=1\), the first
+graph has vertices the primitive sign columns modulo \(12\),
+edges given by determinant \(\pm1\), and triangle links as
+above. This is the principal level-\(12\) Farey triangulation
+in the manuscript and in the human Farey-map construction.
+
+The order of \(r\) is exactly \(12\): its second coordinate
+has that order, and its first has order dividing \(6\). For a
+normal modular kernel, the cusp widths are all the order of the
+image of \(U\), so the geometric level is \(12\).
+Wohlfahrt's level theorem, in \citet[Theorem~2.3, p.~1352]{Hsu1996}, states that a
+congruence subgroup of this geometric level contains
+\(\Gamma(12)\). Our kernel is contained in \(\Gamma(12)\),
+by its exact formula. Equality would force
+\(576m^2=[\Gamma:\Gamma(12)]=576\), hence \(m=1\).
+Conversely the exact kernel is \(\Gamma(12)\) for \(m=1\).
+This proves the claimed congruence characterization.
+
+\subsection{The distance-three assertion}
+\label{sec:tri-distance-three}
+
+\Needspace{6\baselineskip}
+\begin{corollary}[Displacement in the simultaneous family]\label{cor:tri-displacement}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-cor-tri-family-distance}{results library 760.13}}
+For every permitted \(m\) and every vertex \(p\), the graph distance from \(p\) to \(\lambda p\) is three in both \(K_0(m)\) and \(K_1(m)\).
+\end{corollary}
+\begin{proof}\label{cor:tri-displacement:proof}
+At \(s\), the vertex \(\lambda s\) is distinct, is not a
+neighbor, and has neighbor set \(\lambda N_0(s)\), disjoint
+from \(N_0(s)\). Thus its distance is at least \(3\).
+The word \(w=XU^5XU^5X\) has modular matrix
+\[
+ w=\begin{pmatrix}-5&1\\24&-5\end{pmatrix},
+\]
+so its first column gives the class \([5e_1]\) modulo \(12\).
+Its affine action sends zero successively, from the right, to
+\(e_1\), \(Ae_1\), \(e_1-Ae_1=A^5e_1\), \(e_1\),
+and zero. Hence its permutation image sends \(s\) to
+\(\lambda s\). The sequence
+\[
+ s,\quad xs,\quad xr^5xs,\quad xr^5xr^5xs=\lambda s
+\]
+is an edge path: each step is an image of an edge from the base
+star. Its length is \(3\), proving the exact distance. Vertex
+transitivity gives the result everywhere in \(K_0\), and the
+isomorphism \(f\), which commutes with \(\lambda\), gives
+the result in \(K_1\).
+
+
+\end{proof}
+
+\section{Homotheties and finite specializations}
+\label{sec:tri-source-clauses}
+
+\Needspace{6\baselineskip}
+\begin{corollary}[Both permutation centralizers]\label{cor:tri-centralizers}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-lem-tri-centralizer}{results library 700.7}; \href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-prop-tri-family-centralizer}{results library 760.14}}
+The centralizers of the two indicated groups are
+\[
+ \operatorname{Cent}_{\operatorname{Sym}(S_m)}(H_m)
+ =\operatorname{Cent}_{\operatorname{Sym}(S_m)}(G_0(m))
+ =\{1,\lambda\}.
+\]
+\end{corollary}
+\sourcecredit{For the principal base, the scalar centralizer is
+\citet[Theorem~59.1(2)--(4), p.~297]{Hua2026} at
+\(R=\mathbb Z/12\). The fixed-point calculation here extends that
+description to the displayed affine covers.}
+\begin{proof}\label{cor:tri-centralizers:proof}
+An equivariant permutation for the transitive group \(H_m\) is
+determined by the image of \(s\), and that image must be fixed by
+\((H_m)_s=\langle r\rangle\). The preceding fixed-point calculation
+already gave exactly \(s\) and \(\lambda s\). Both occur, because
+\(\lambda\) commutes with \(H_m\). This proves the stronger centralizer
+clause of Theorem~\ref{thm:tri-surfaces}.
+\end{proof}
+
+The assertion that \(\lambda\) has no fixed vertex can also
+be checked before any distance argument. A fixed primitive column class
+would satisfy \(5v=v\) or \(5v=-v\) over \(\mathbb Z/12\). The first
+identity gives \(4v=0\), so both coordinates are divisible by \(3\).
+The second gives \(6v=0\), so both coordinates are even. Each contradicts
+primitivity. The two old neighbor sets at \(s\) and \(\lambda s\) are
+disjoint by their second-coordinate representatives \((j,1)^t\) and
+\((5j,5)^t\). No vertex is adjacent to its image under \(\lambda\).
+
+\Needspace{6\baselineskip}
+\begin{proposition}[The two actions on the family]\label{prop:tri-actions}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-family-and-powers}{results library 700.9}; \href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-prop-tri-family-displaced-links}{results library 760.20}; \href{https://kokunoyumeto.github.io/results-library/c/0823/index.html\#e-research-sa04-a2-nontrivial}{results library 823.2}}
+Let \(T=\{1,\lambda\}\) and \(\Pi=\{K_0(m),K_1(m)\}\).
+Ordinary transport gives the trivial action of \(T\) on \(\Pi\), while endpoint twisting gives its regular two-element action. The square of the endpoint action equals ordinary transport. The family satisfies Grothendieck's conditions \(\mathrm{To}\,1\)--\(\mathrm{To}\,8\) in cote~79, scans~130--144, including the marginal nontriviality condition.
+\end{proposition}
+\sourcecredit{The polygon-power action and its vertex independence
+are \citet[Theorems~59.6--59.7, pp.~304--306]{Hua2026}.
+Here the displayed permutations construct both surfaces and verify
+the actual homomorphism \(1\mapsto[1]\), \(\lambda\mapsto[5]\).}
+\begin{proof}\label{prop:tri-actions:proof}
+Ordinary transport by \(\lambda\) fixes each member, since \(\lambda\)
+is an automorphism of both edge relations. The operation changing the
+second endpoint, \(E(p,q)\mapsto E(p,\lambda q)\), exchanges the two
+members; applying it twice is the identity because \(\lambda^2=1\).
+These are explicit homomorphisms from \(T\) to \(\operatorname{Sym}(\Pi)\):
+the first has image the identity and the second sends \(\lambda\) to the
+transposition. Ordinary transport agrees with the square of the second
+action. The permutation \(f\) is an isomorphism between the two structures
+and satisfies \(f\lambda=\lambda f\). This verifies the square-action and
+centralizing-isomorphism clauses recorded in Grothendieck's scans
+\(133\) and \(160\)--\(164\), for this explicit family.
+
+The comparison with the axioms in scans \(130\)--\(144\) is direct.
+The connected closed surface with cyclic links gives To\,1, and the
+clique calculation gives To\,2. The full strict homothety group is
+\(T\), because the full permutation centralizer is \(T\) and both its
+elements produce isomorphic endpoint twists; this gives To\,3. The
+center of the full family group is \(T\), giving To\,4. The common
+valence \(12\) gives To\,5. The displaced link steps \(1\) and \(5\)
+give To\,6, and the explicitly computed isomorphism
+\(T\to(\mathbb Z/12)^\times/\{\pm1\}\) gives To\,7. Flag regularity
+and orientability give To\,8. The nontriviality requirement in the
+margin of scan \(132\) holds because \(|T|=|\Pi|=2\).
+\end{proof}
+
+\Needspace{6\baselineskip}
+\begin{example}[The prime-field model and small parameters]\label{ex:tri-specializations}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-thm-tri-pair}{results library 700.1}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-thm-tri-noncongruence}{results library 700.2}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-lem-tri-character}{results library 700.3}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-generated-group}{results library 700.4}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-surface}{results library 700.5}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-full-automorphisms}{results library 700.6}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-lem-tri-centralizer}{results library 700.7}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-second-surface}{results library 700.8}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-family-and-powers}{results library 700.9}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-typing}{results library 700.10}; \href{https://kokunoyumeto.github.io/results-library/c/0700/index.html\#e-vol-iv-b-combinatorial-prop-tri-level-obstruction}{results library 700.11}; \href{https://kokunoyumeto.github.io/results-library/c/0823/index.html\#e-research-sa04-a2-nontrivial}{results library 823.2}}
+The canonical ring isomorphism
+\[
+ \iota:\mathbb Z/5\longrightarrow\mathbb F_5,
+ \qquad \overline a\longmapsto a\,1_{\mathbb F_5}
+\]
+induces the bijection
+\[
+ ((\overline a,\overline b),[v])\longmapsto
+ ((\iota(\overline a),\iota(\overline b)),[v]).
+\]
+Every displayed affine and matrix formula has integral coefficients, so
+this bijection commutes with \(x,r,\theta,\lambda,f\). It carries the
+edge orbit in the present construction to the earlier edge orbit.
+The older chosen face orbit is the set of all graph triangles by the
+star calculation, so the same bijection carries the face sets as well.
+This is the explicit isomorphism identifying every theorem in the earlier
+modulus-five paper with its specialization here.
+
+At \(m=1\), the numbers of vertices and the genus are \(48\) and
+\(25\). At \(m=5\), they are \(1200\) and \(601\), with
+\(7200\) edges, \(4800\) faces, orientation group order \(14400\),
+full surface group order \(28800\), and full family group order
+\(57600\). At \(m=7\), the vertex number is \(2352\) and the
+genus is \(1177\). The two link orders at the displaced centers are
+explicitly
+\[
+ 0,1,2,3,4,5,6,7,8,9,10,11,0
+\]
+and
+\[
+ 0,5,10,3,8,1,6,11,4,9,2,7,0.
+\]
+These cycles give the two link structures on the specified common neighbor set.
+\end{example}
+
+\Needspace{6\baselineskip}
+\begin{proposition}[The two middle-coset products]\label{prop:tri-products}
+Let \(U_0,T\) be subgroups of a group \(G\), of orders \(12\)
+and \(2\), respectively. Let \(x\in G\) satisfy \(x^2=1\),
+put \(U_1=xU_0x^{-1}\), and suppose that \(T\) centralizes both
+\(U_0\) and \(x\), with
+\[
+ U_0\cap T=1,\qquad U_0T\cap U_1=1.
+\]
+Then \(N=\langle T,x\rangle=T\sqcup Tx\) is a group of order
+\(4\). Multiplication is injective on \(U_0\times T\times U_1\),
+and the two middle-coset products have the exact cardinalities
+\[
+ \begin{gathered}
+ |U_0TU_1|=288,\\
+ U_0(N\setminus T)U_1=U_0Tx,
+ \qquad |U_0(N\setminus T)U_1|=24.
+ \end{gathered}
+\]
+The pinned subgroups of Theorem~\ref{thm:tri-arithmetic} satisfy
+these hypotheses for every permitted \(m\).
+\end{proposition}
+\begin{proof}\label{prop:tri-products:proof}
+The subgroup \(U_0T\) has order \(24\), and its multiplication
+coordinates in \(U_0\times T\) are unique. If
+\(utv=u't'v'\), then \((u't')^{-1}ut=v'v^{-1}\) belongs to
+\(U_0T\cap U_1\), so \(v=v'\), \(u=u'\), and \(t=t'\).
+This gives \(12\cdot2\cdot12=288\) distinct products. Also
+\(x\notin T\): otherwise \(x\) would centralize \(U_0\),
+giving \(U_1=U_0\) and contradicting \(U_0T\cap U_1=1\).
+Since \(x^2=1\) and \(x\) commutes with \(T\), the asserted
+description of \(N\) follows. Now use \(N\setminus T=Tx\), the commutation
+of \(T\) with \(x\) and \(U_0\), and
+\(xU_1=x(xU_0x^{-1})=U_0x\). Thus every product in the left-hand
+set reduces to an element of \(U_0Tx\), and every such element
+occurs by taking the last factor equal to the identity. Its cardinality
+is \(|U_0T|=|U_0||T|=24\), because \(U_0\cap T=1\).
+For the family, all these subgroup hypotheses are the pinned
+assertions already proved in Theorem~\ref{thm:tri-arithmetic}.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\begin{example}[The excluded moduli]\label{ex:tri-coprimality}
+The full-vertex-set proof uses \(\gcd(m,96)=1\) to make the image of
+\(\Gamma(12)\) fill the translation group. The statement restricts
+\(m\) accordingly. Direct exact checks at \(m=2\) and \(m=3\)
+find only \(48\) of \(192\), and \(144\) of \(432\), prescribed
+vertices in the edge orbit. These computations locate the failure of
+the unrestricted full-set assertion; the theorem remains proved by
+the integral lattice argument for all \(m\) coprime to \(6\).
+\end{example}
+
+\section{The pinned intersection and the finite congruence test}
+\label{sec:tri-tests}
+
+\Needspace{6\baselineskip}
+\begin{lemma}[The index-two intersection]\label{lem:tri-pinned-general}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-lem-tri-family-pinned-general}{results library 760.4}; \href{https://kokunoyumeto.github.io/results-library/c/0823/index.html\#e-research-sa04-a2-pinned}{results library 823.12}}
+Let \(T,U,N\leq H\), with \([N:T]=2\), with \(T\) normalizing
+\(U\), and with \(U\cap wUw^{-1}=1\) for an element
+\(w\in N\setminus T\). Then
+\[
+ TU\leq H,\qquad TU\cap N=T.
+\]
+\end{lemma}
+\sourcecredit{Grothendieck, cote~79, scan~270, equations~(163)--(165).}
+\begin{proof}\label{lem:tri-pinned-general:proof}
+The normalization gives \(TU=UT\), so it is a subgroup. If its
+intersection with \(N\) contained an element outside \(T\), that
+intersection would equal \(N\), since \(T\) has index two. In
+particular \(w\in TU\). Every element of \(TU\) normalizes
+\(U\), so \(wUw^{-1}=U\), forcing \(U=1\). Then \(TU=T\)
+contradicts \(w\notin T\). This proves the assertion. It is the
+argument in the cited manuscript page.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\begin{proposition}[A finite factorization test]\label{prop:tri-congruence-test}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-prop-tri-family-congruence-test}{results library 760.6}; \href{https://kokunoyumeto.github.io/results-library/c/0823/index.html\#e-research-sa04-a2-congruence-test}{results library 823.16}}
+Let \(\rho:\Gamma\twoheadrightarrow H\) be a finite quotient,
+and let \(n\) be the exact order of \(\rho(U)\). Write
+\(Q_n=\operatorname{SL}_2(\mathbb Z/n)/\{I,-I\}\). The kernel
+is congruence exactly when \(\rho\) factors through \(Q_n\).
+For each \(q\in Q_n\), choose a word \(w_q\) in
+\(X,U,X^{-1},U^{-1}\) reducing to \(q\), with \(w_1\) empty.
+Factorization is equivalent to the finite collection
+\[
+ \rho(w_qg w_{q\overline g}^{-1})=1
+ \quad(q\in Q_n,\ g\in\{X,U\}).
+\]
+\end{proposition}
+\begin{proof}\label{prop:tri-congruence-test:proof}
+Every cusp width of the normal kernel is \(n\). Hsu's
+Theorem~2.3, the cited form of Wohlfahrt's theorem \citep[p.~1352]{Hsu1996}, therefore
+identifies congruence with containment of \(\Gamma(n)\), which is
+the stated factorization. For the finite test, set
+\(\phi(q)=\rho(w_q)\). Its equalities say
+\(\phi(q\overline g)=\phi(q)\rho(g)\). Replacing \(q\) by
+\(q\overline g^{-1}\) proves the inverse-generator version. Induction
+on words then gives
+\(\phi(qh)=\phi(q)\phi(h)\), since \(\phi(1)=1\), and
+\(\rho=\phi\circ\operatorname{red}_n\). Conversely a factorization
+kills every displayed tested word by its reduction. This is the finite
+presentation argument used by Hsu's Theorem~2.4, with all Cayley edges explicitly included \citep[p.~1353]{Hsu1996}.
+\end{proof}
+
+\section{The valence-six torus and its boundary case}
+\label{sec:tri-torus}
+
+\Needspace{6\baselineskip}
+\begin{theorem}[The valence-six torus]\label{thm:tri-torus}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-prop-tri-family-torus}{results library 760.11}; \href{https://kokunoyumeto.github.io/results-library/c/0823/index.html\#e-research-sa04-a2-noncongruence}{results library 823.4}; \href{https://kokunoyumeto.github.io/results-library/c/0823/index.html\#e-research-sa04-a2-pinned}{results library 823.12}}
+For \(m\geq4\), put \(W=(\mathbb Z/m)^2\). Join \(a\) to
+\(a+d\) for
+\[
+ d\in\{\pm e_1,\pm e_2,\pm(e_1+e_2)\},
+\]
+and take the translated triangles
+\[
+ \{a,a+e_1,a+e_1+e_2\},\qquad
+ \{a,a+e_2,a+e_1+e_2\}.
+\]
+They form an orientable simplicial torus, with all graph triangles as
+faces, counts \((m^2,3m^2,2m^2)\), full automorphism group
+\(W\rtimes D_6\) of order \(12m^2\), and orientation group
+\(W\rtimes C_6\). The permutation centralizer of either group is
+trivial. The indicated orientation group is a modular quotient of
+geometric level \(6\), with noncongruence kernel.
+For \(x_0(v)=e_1-v\), the subgroups
+\(U_0=\langle A\rangle\), \(T_H=1\), and
+\(N_H=\langle x_0\rangle\) satisfy
+\[
+\begin{gathered}
+ U_0\cap x_0U_0x_0^{-1}=1,\qquad
+ T_H\trianglelefteq N_H,\qquad [N_H:T_H]=2,\\
+ T_HU_0\cap N_H=T_H.
+\end{gathered}
+\]
+The subgroup \(T_H\) normalizes \(U_0\) and meets it trivially,
+and the element of \(N_H\setminus T_H\) is an involution.
+Here \(A\) is the displayed integral matrix in
+Definition~\ref{def:tri-family}.
+\end{theorem}
+
+\sourcecredit{The flat equilateral construction is
+\citet[Lemma~3.3 and proof, pp.~5--6]{DattaGupta2017}.
+The linear map \((u,v)\mapsto(u-v/2,\sqrt3v/2)\) carries the six
+displayed directions to unit equilateral directions and carries
+\(m\mathbb Z^2\) to the period lattice. It therefore identifies
+this triangulation with that flat lattice quotient. The proof also
+determines its full group, centralizer and modular kernel.}
+\begin{proof}\label{thm:tri-torus:proof} The diagonal subdivision of each square
+in \(\mathbb R^2\) descends under \(m\mathbb Z^2\). For
+\(m\geq4\), its six edge directions and the six neighboring vertices
+remain distinct. Its link at zero is the six-cycle of these directions,
+and translation gives the same local description everywhere. The quotient
+of \(\mathbb R^2\) by the lattice is an oriented torus, so the asserted
+global surface and incidence counts follow.
+
+A graph triangle lifts to three of the six integral step vectors whose
+sum is divisible by \(m\) in each coordinate. Every coordinate of
+that sum lies between \(-3\) and \(3\). It is therefore zero
+integrally. Once the first step is chosen, there are exactly two
+choices of a second step whose sum is again a step; the third is then
+the negative of that sum. These give exactly the two displayed faces
+on the first edge, proving the graph-triangle assertion.
+
+The matrices
+\[
+ A=\begin{pmatrix}1&-1\\1&0\end{pmatrix},\qquad
+ J=\begin{pmatrix}0&1\\1&0\end{pmatrix}
+\]
+permute the six directions and obey \(A^6=J^2=1\) and
+\(JAJ=A^{-1}\). Their images have orders \(6\) and \(2\)
+over these rings, and \(J\notin\langle A\rangle\), since its
+determinant is \(-1\ne1\). Thus they give \(D_6\) of order
+\(12\). Rotations act regularly on the six neighbors of zero,
+and a reflection through an incident edge exchanges its two faces.
+Together with translations they act regularly on flags. The flag-fixing
+propagation argument already proved bounds the full group by the number
+of flags \(12m^2\), so this is the full group. Determinants show its
+orientation subgroup is \(W\rtimes\langle A\rangle\).
+
+An arbitrary permutation \(c\) commuting with all translations obeys
+\(c(v)=v+c(0)\). Commutation with \(A\) forces
+\((A-I)c(0)=0\). Since \(\det(A-I)=1\), it follows that
+\(c(0)=0\) and \(c=1\). This proves both centralizer assertions.
+
+For the modular action use \(x_0(v)=e_1-v\) and
+\(r_0(v)=A^5v\). The earlier affine identities prove
+\(x_0^2=(x_0r_0)^3=1\). The rotation \(A\) is a power of
+\(r_0\), and \(x_0A^3\) is translation by \(e_1\). Its
+rotation conjugates include translation by \(Ae_1=(1,1)^t\),
+so all translations occur. The image is the full group of order
+\(6m^2\), and \(r_0\) has order \(6\). Congruence would make
+it a quotient of \(Q_6\), whose order by the Chinese remainder
+calculation is \(6\cdot24/2=72\). This contradicts
+\(6m^2>72\). Finally
+\((\mathbb Z/6)^\times/\{\pm1\}=1\), agreeing with its one-member
+homothety family.
+
+For the earlier pinned torus statement, take
+\(U_0=\langle A\rangle\), \(T_H=1\), and
+\(N_H=\langle x_0\rangle\). The group \(U_0\) stabilizes
+zero, and \(x_0U_0x_0^{-1}\) stabilizes \(e_1\). Their
+intersection fixes the directed edge \((0,e_1)\), so it is
+trivial by regularity on directed edges. The group \(T_H\)
+normalizes \(U_0\) and meets it trivially; it has index \(2\)
+in \(N_H\), whose sole nonidentity element is an involution.
+Thus all four conditions \((163\mathrm a)\)--\((163\mathrm d)\)
+hold with exactly the subgroup data in the indicated torus action. The general intersection
+argument above then gives \(T_HU_0\cap N_H=T_H\).
+\end{proof}
+
+\Needspace{6\baselineskip}
+\begin{example}[The modulus-three face count]\label{ex:tri-torus-three}
+The endpoint \(m=3\) explains the range. On its nine vertices the same
+two face families give \(18\) faces and \(27\) edges, but the graph
+has \(27\) triangles. One extra triangle is
+\(\{0,e_1,2e_1\}\); its three lifted steps are \(e_1,e_1,e_1\),
+whose sum is \(3e_1\), not zero over the integers. Thus the original
+triangulation is still a torus, while filling every graph triangle
+changes its local face incidence. The exact enumeration in the fresh
+certificate checks all \(27\) graph triangles and the \(18\) displayed faces. The displayed nine-vertex model therefore records both exact face counts.
+It also has three distinct vertices with the same open star. Indeed,
+\(L=\{0,(1,2),(2,1)\}\) is a subgroup of \(W\), and the six
+step directions are exactly \(W\setminus L\). Consequently
+\(N(p)=W\setminus(p+L)\), so all three vertices of \(L\) share
+the same six neighbors. The chosen face structure has Euler
+characteristic \(9-27+18=0\).
+
+\end{example}
+
+\section{The additive group reconstructed from primitive vectors}
+\label{sec:tri-envelope}
+
+\Needspace{6\baselineskip}
+\begin{theorem}[The primitive-vector presentation]\label{thm:tri-envelope}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-thm-tri-family-envelope}{results library 760.17}; \href{https://kokunoyumeto.github.io/results-library/c/0823/index.html\#e-research-sa04-a2-envelope}{results library 823.18}}
+For \(R=\mathbb Z\) or \(R=\mathbb Z/n\), \(n\geq2\), let
+\(\mathcal U_R\) be the abelian group with generators \([v]\)
+for all unimodular columns \(v\in R^2\), and relations
+\[
+ [-v]=-[v],\qquad [v+w]=[v]+[w]
+ \quad\text{when }\det(v,w)\in R^\times.
+\]
+Then the map \([v]\mapsto v\) is an isomorphism
+\(\mathcal U_R\cong(R^2,+)\). This is the exact additive
+presentation asked for in Grothendieck, cote \(79\), scan \(83\),
+\((23)\)--\((24)\), at these coefficient rings.
+
+\end{theorem}
+
+\begin{proof}\label{thm:tri-envelope:proof}
+For the integral proof, induct on \(|a|+|b|\) to obtain
+\[
+ [(a,b)^t]=a[e_1]+b[e_2]
+ \quad\text{for every }\gcd(a,b)=1.
+\]
+A zero coordinate leaves a signed standard basis vector. For positive
+coordinates, the case \(a=1\) uses
+\((1,b)=(1,b-1)+(0,1)\). For \(a>1\), choose
+\(1\leq c<a\) with \(bc\equiv-1\pmod a\), and put
+\(d=(bc+1)/a\). The bounds \(1\leq d\leq b\) follow
+from \(b+1\leq bc+1\leq b(a-1)+1\leq ab\).
+Now
+\[
+ (a,b)=(c,d)+(a-c,b-d),\qquad
+ \det\bigl((c,d),(a-c,b-d)\bigr)=bc-ad=-1.
+\]
+Both summands are primitive, nonzero, and of smaller absolute-coordinate
+sum. The relation and induction prove the formula. When one or both
+original coordinates are negative, change the corresponding coordinate
+sign in both summands of the positive decomposition. The determinant
+remains a unit, the sums remain smaller, and the same induction applies.
+Thus \([e_1],[e_2]\) generate \(\mathcal U_{\mathbb Z}\).
+Their images are an integral basis, so they satisfy no nonzero relation.
+
+For \(R=\mathbb Z/n\), every unimodular column has a primitive
+integral lift. Choose representatives \(a,b\), with a nonzero
+integer \(B\equiv b\pmod n\). For each prime \(q\mid B\)
+with \(q\nmid n\), choose a residue \(t\pmod q\) avoiding
+the single solution of \(a+nt=0\pmod q\). The Chinese remainder
+theorem realizes all these choices at once. For a prime dividing both
+\(B\) and \(n\), unimodularity already gives \(q\nmid a\).
+Consequently \(A=a+nt\) is relatively prime to \(B\), and
+\((A,B)\) is a primitive lift.
+
+Reduction therefore induces a surjection
+\(\mathcal U_{\mathbb Z}\twoheadrightarrow\mathcal U_R\).
+Integral determinant-unit relations reduce to permitted relations.
+The pairs \((1,n)\), \((1,0)\) have the same reduction, and the
+integral formula makes \(n[e_2]=0\) in \(\mathcal U_R\).
+The pairs \((n,1)\), \((0,1)\) likewise give \(n[e_1]=0\).
+There is a surjection \((\mathbb Z/n)^2\to\mathcal U_R\) on
+the two standard symbols. Its composite with the canonical map to
+\(R^2\) is the identity, so it is injective as well and the two
+maps are inverse. This includes \(n=2\): the proof uses actual
+primitive vectors and the given sign relation, and does not require a
+free action of negation.
+\end{proof}
+
+\section{Displaced stars and graph distance}
+\label{sec:tri-distance}
+
+\Needspace{6\baselineskip}
+\begin{definition}[Compatible endpoint twists]\label{def:tri-twist}
+Let \(K=(S,E,F)\) be a connected closed simplicial surface of
+constant finite valence \(n\geq3\), with faces exactly all graph
+triangles. Let \(G\leq\operatorname{Aut}(K)\) be transitive on
+directed edges. A permutation \(\eta\) centralizing \(G\) is
+considered here with the explicit compatibility relation
+\[
+ E(p,q)\Longleftrightarrow E(\eta p,\eta^{-1}q).
+ \tag{H1}
+\]
+Its endpoint twist is
+\(E_\eta(p,q)\Longleftrightarrow E(p,\eta^{-1}q)\).
+It is a strict homothety when \((S,E_\eta)\) is isomorphic to
+\((S,E)\). The same formulas define compatible endpoint twists and
+strict homotheties for every graph \((S,E)\), a subgroup of its
+automorphism group transitive on directed edges, and a centralizing
+permutation satisfying H1. The surface assumptions above are the
+assumptions used in the theorem below.
+\end{definition}
+
+\Needspace{6\baselineskip}
+\begin{theorem}[The displaced-star criterion]\label{thm:tri-displaced-star}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-thm-tri-family-distance}{results library 760.7}; \href{https://kokunoyumeto.github.io/results-library/c/0823/index.html\#e-research-sa04-a2-distance-conditional}{results library 823.25}}
+For the data of Definition~\ref{def:tri-twist}, the twist is a simple undirected graph. The following three conditions
+are equivalent: every twisted edge lies in some old open neighbor set;
+the twisted graph has a triangle; and
+\(d_E(p,\eta^{-1}p)\leq3\) at one, hence every, vertex.
+The displacement is \(0\) exactly for the identity; its value
+\(2\) occurs exactly for octahedral antipodism; every other case
+satisfying the three conditions has displacement \(3\).
+In particular every strict homothety satisfies the three conditions.
+
+\end{theorem}
+
+\sourcecredit{The distance exclusions and the octahedral exception are
+Grothendieck's statements in cote~79, scans~187--188 and manuscript page~275
+(physical PDF page~276), proved in
+\citet[Theorems~59.2(1) and~59.3--59.5, pp.~301--304]{Hua2026}.
+The equivalence with triangle coverage is the manuscript's
+scans~187--189, equations~(26)--(32); the proof below gives all three
+conditions with the endpoint convention of Definition~\ref{def:tri-twist}.}
+\begin{proof}\label{thm:tri-displaced-star:proof}
+The coset convention in Hua's formulation has the following explicit
+identification. Choose a directed edge \((p_0,q_0)\), put
+\(U_0=G_{p_0}\), and choose \(\sigma\in G\) sending
+\((p_0,q_0)\) to \((q_0,p_0)\). Then \(\sigma^2\in U_0\), and
+\[
+ G/U_0\longrightarrow S,\qquad gU_0\longmapsto gp_0
+\]
+is a bijection taking every coset arc \((gU_0,g\sigma U_0)\)
+to \((gp_0,gq_0)\). Transitivity on directed edges makes these
+exactly the edges used here. On each open star the induced graph
+is the simplicial link, because all graph triangles are faces.
+These maps identify the graph and local-circle data used in the
+double-cone argument.
+
+Write \(A(p)=N_E(p)\)
+and \(B=E_\eta\). Applying H1 to \((\eta^{-1}p,q)\) gives
+\[
+\begin{gathered}
+ B(p,q)=E(\eta^{-1}p,q)=B(q,p),\\
+ N_B(p)=\eta A(p)=A(\eta^{-1}p),\qquad N_B(\eta p)=A(p).
+\end{gathered}
+\]
+The group \(G_p\) is transitive on the \(n\) neighbors of
+\(p\) and fixes \(\eta^{\pm1}p\). Hence neither
+\(\eta p\) nor \(\eta^{-1}p\) can be adjacent to \(p\),
+for then the full neighbor set would be a singleton. This proves
+the absence of loops in \(B\). The bijection
+\((p,q)\mapsto(p,\eta q)\) on directed edges commutes with
+\(G\), so \(G\) is also transitive on directed \(B\)-edges.
+
+A \(B\)-edge \(\{u,v\}\) in \(A(p)\) completes a
+\(B\)-triangle with \(\eta p\), by the last neighbor identity.
+Conversely the edge opposite a vertex \(w\) of a \(B\)-triangle
+lies in \(N_B(w)=A(\eta^{-1}w)\). Transitivity then gives the
+old-star containment for every \(B\)-edge. Such an edge in
+\(A(p)\) produces the old walk
+\(\eta^{-1}v,u,p,v\), of length \(3\).
+The displacement is constant because \(\eta\) commutes with
+the vertex-transitive group.
+
+Conversely, an old length-three walk
+\(p,q,t,\eta^{-1}p\) gives the \(B\)-edge \(\{p,t\}\)
+inside \(A(q)\). The endpoints are distinct: \(p=t\)
+would make \(p\) adjacent to \(\eta^{-1}p\), already excluded.
+A displacement-zero pair has a length-three closed walk along any
+incident face. A displacement-two path becomes a length-three walk
+by replacing either edge with the other two edges of an incident
+face. Thus every displacement at most \(3\) gives old-star
+containment and hence the two equivalent graph conditions.
+
+It remains to identify displacement \(2\). Let \(q\) be adjacent
+to both \(p\) and \(\eta p\). H1 gives
+\(\eta q\in A(p)\). Commutation with \(G_p\) and its
+transitivity on \(A(p)\) give \(\eta A(p)\subseteq A(p)\);
+finiteness makes this equality. Transport gives the equality at every
+vertex. Hence \(B=E\), and \(p\) and \(\eta p\) are
+distinct nonadjacent vertices with the same neighbor set.
+In the link of \(p\), let \(a,b\) be the two neighbors of a
+chosen vertex \(q\). The four graph triangles incident with
+\(q\), using one of \(p,\eta p\) and one of \(a,b\), are
+faces by assumption. Thus the link of \(q\) contains the cycle
+\[
+ p,a,\eta p,b,p.
+\]
+The four vertices are distinct, and a connected simplicial circle
+containing this cycle equals it: every vertex of the smaller cycle
+already has its two required incident edges. The valence is therefore
+\(4\). Constant valence gives \(n=4\), and the two poles and
+the four equatorial vertices form the entire connected surface,
+since their stars are saturated. This is the octahedron. Its sole
+distinct twin at each vertex is the antipode, forcing \(\eta\)
+to be its antipodal involution. Conversely that involution has
+displacement \(2\) and leaves the edge relation unchanged by
+endpoint twist. Displacement \(0\) forces \(\eta=1\) by
+centrality and transitivity. Displacement \(1\) was excluded.
+The remaining value at most \(3\) is therefore \(3\).
+Finally an isomorphism of the twisted graph with the old graph
+transports a triangular face to a triangle, proving the strict clause.
+\end{proof}
+
+Grothendieck gives the star relation, triangle condition, and the
+octahedral exception in cote \(79\), scans \(184\)--\(189\),
+especially \((17)\), \((25)\)--\((32)\). The proof above
+tracks exactly the face and link assumptions used there. The explicit
+family constructed earlier has displacement \(3\) by its displayed
+three-edge word in Corollary~\ref{cor:tri-displacement}.
+
+\section{A fully marked surface of genus fourteen}
+\label{sec:tri-genus14}
+
+\Needspace{6\baselineskip}
+\begin{proposition}[The marked genus-fourteen surface]\label{prop:tri-genus14}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0760/index.html\#e-vol-iv-b-combinatorial-papers-prop-tri-family-distance-counterexample}{results library 760.15}; \href{https://kokunoyumeto.github.io/results-library/c/0823/index.html\#e-research-sa04-a2-distance-counterexample}{results library 823.28}}
+All matrices in this section are over \(\mathbb F_{13}\), and
+projective equalities identify simultaneous signs. Set
+\[
+ x=\begin{pmatrix}0&1\\12&0\end{pmatrix},\quad
+ y=\begin{pmatrix}1&4\\9&11\end{pmatrix},\quad
+ z=\begin{pmatrix}4&11\\12&4\end{pmatrix},\quad
+ a=\begin{pmatrix}1&2\\12&12\end{pmatrix}.
+\]
+In \(G=\operatorname{PSL}_2(\mathbb F_{13})\), take
+\(C=\langle z\rangle\), the vertex set \(G/C\), edges
+\(\{gC,gxC\}\), faces \(\{gC,gyC,gy^2C\}\), and
+\(\eta(gC)=gaC\). These data give an orientable regular
+closed simplicial surface with counts
+\[
+ (|S|,|E|,|F|)=(156,546,364),\qquad g=14.
+\]
+Every link is a seven-cycle and every graph triangle is a face.
+The full group is \(G\times\langle\eta\rangle\); \(\eta\)
+commutes with it, satisfies H1, reverses orientation, and has
+displacement \(7\). Its twisted graph has no triangles.
+
+\end{proposition}
+
+\sourcecredit{The marked matrices and distance correction originate in \citet[Proposition~8.4]{Triangulated2026}. The complete arithmetic certificate and the proof are retained here with their exact marking.}
+\sourcecredit{The three genus-fourteen maps in
+\citet[Table~1 and \S\S5.15--5.19]{BokowskiKevin2025} have
+\(156\) vertices, \(546\) edges and \(364\) triangular faces.
+The construction here specifies its vertices as cosets and its
+adjacency by the displayed matrices; the distance certificate is
+proved for precisely that marking. Its earlier AI authorship is
+\citet{Triangulated2026}.}
+\begin{proof}\label{prop:tri-genus14:proof} Direct multiplication
+gives \(x^2=a^2=-I\), \(y^3=I\), and \(z=(xy)^{-1}\).
+The characteristic equation \(z^2-8z+I=0\) yields
+\(z^j=\alpha_jz+\beta_jI\), with coefficient pairs
+\[
+ (0,1),(1,0),(8,12),(11,5),(2,2),(5,11),(12,8),(0,1)
+ \quad(0\leq j\leq7).
+\]
+Thus \(z\) has exact order \(7\). To prove generation, put
+\[
+ c=xzx^{-1}z^{-1}=\begin{pmatrix}4&12\\12&7\end{pmatrix},\quad
+ u=-c,\quad M=\begin{pmatrix}1&7\\5&6\end{pmatrix}.
+\]
+Here \(\det M=10\ne0\), and multiplication gives
+\[
+ M^{-1}uM=\begin{pmatrix}1&10\\0&1\end{pmatrix},\qquad
+ M^{-1}zuz^{-1}M=\begin{pmatrix}1&0\\3&1\end{pmatrix}.
+\]
+Their powers supply every upper and lower elementary matrix because
+\(10\) and \(3\) are nonzero in the prime field. Row elimination
+then generates \(\operatorname{SL}_2(\mathbb F_{13})\). The
+matrix group generated by \(x,z\) contains \(-I=x^2\), hence
+contains \(u\) as well. This proves generation by \(x,z\),
+and thus by \(x,y\).
+
+The group order is \(13(13^2-1)/2=1092\). The intersection
+\(C\cap xCx^{-1}\) is trivial: otherwise the prime-order groups
+would coincide, \(x\) would normalize \(C\), and their generated
+group would have order at most \(14\), contradicting generation.
+Hence there are \(156\) vertices and \(546\) edges, and
+\(G\) acts regularly on directed edges. At the root the seven
+neighbors are \(z^jxC\). The seven-power list gives
+\[
+ xz^jx\in CxC\Longleftrightarrow j\in\{1,6\}.
+\]
+Thus the link is exactly the cycle of consecutive exponents.
+The relation \(y=xz^{-1}\), with \(y^3=1\), gives the
+root face \(\{C,xC,zxC\}\); its translates are exactly
+the triangles read from these links. Their orientations transported
+from \((C,yC,y^2C)\) agree across edges: \(x\) exchanges the
+endpoints of the root edge and its two incident faces, while the
+face stabilizer cycles its vertices. This proves an orientable
+closed simplicial surface, with \(1092/3=364\) faces and genus
+\(1-(156-546+364)/2=14\).
+
+The identities \(aza=z^{-1}\) and \(axa=z^5xz^2\) in
+\(G\) show that \(a\) normalizes \(C\) and preserves
+\(CxC\). Right multiplication by \(a\) is therefore a
+well-defined involutive graph automorphism commuting with left
+\(G\). It has no fixed coset, since such a coset would give
+\(a\in C\), impossible from their orders. It preserves graph
+triangles, so it is a surface automorphism. As an involutive graph
+automorphism it satisfies H1.
+
+The following certificate specifies every distance. Each row represents
+the orbit \(\{z^kg_iC:0\leq k<7\}\). The first and last
+orbits have size \(1\), and every other orbit has size \(7\).
+The last column is the sorted multiset of orbit indices of the seven
+neighbors \(g_i z^jxC\). All coset comparisons use exactly
+\[
+ gC=hC\Longleftrightarrow h^{-1}g=\pm z^k
+ \quad\text{for one }0\leq k<7.
+\]
+An exact enumeration generates the full
+determinant-one matrix set modulo sign, independently generates
+\(\langle x,z\rangle\), and checks their equality, every coset,
+every edge, every face, every link, and every entry of this table.
+Thus the table is a finite arithmetic certificate with a complete
+membership rule.
+
+\begin{center}\small
+\begin{tabular}{rcrl}
+\(i\)&\(g_i\) as \((b,c;d,e)\)&level&neighbor orbit indices\\
+\hline
+1&\((1,0;0,1)\)&0&\(2,2,2,2,2,2,2\)\\
+2&\((0,1;12,0)\)&1&\(1,2,2,3,3,4,5\)\\
+3&\((0,1;12,3)\)&2&\(2,2,4,5,6,8,10\)\\
+4&\((0,3;4,1)\)&2&\(2,3,5,9,10,11,12\)\\
+5&\((0,3;4,12)\)&2&\(2,3,4,6,7,11,12\)\\
+6&\((0,1;12,1)\)&3&\(3,5,7,8,14,16,18\)\\
+7&\((0,1;12,4)\)&3&\(5,6,8,9,11,14,18\)\\
+8&\((0,1;12,6)\)&3&\(3,6,7,9,10,13,14\)\\
+9&\((0,1;12,9)\)&3&\(4,7,8,10,11,13,17\)\\
+10&\((0,1;12,12)\)&3&\(3,4,8,9,13,16,17\)\\
+11&\((0,3;4,0)\)&3&\(4,5,7,9,12,12,19\)\\
+12&\((0,4;3,1)\)&3&\(4,5,11,11,15,19,19\)\\
+13&\((0,1;12,2)\)&4&\(8,9,10,16,17,20,22\)\\
+14&\((0,1;12,11)\)&4&\(6,7,8,16,18,21,22\)\\
+15&\((0,2;6,0)\)&4&\(12,17,18,19,19,20,21\)\\
+16&\((0,3;4,4)\)&4&\(6,10,13,14,17,18,22\)\\
+17&\((0,3;4,6)\)&4&\(9,10,13,15,16,18,20\)\\
+18&\((0,3;4,7)\)&4&\(6,7,14,15,16,17,21\)\\
+19&\((0,4;3,5)\)&4&\(11,12,12,15,15,20,21\)\\
+20&\((0,1;12,5)\)&5&\(13,15,17,19,21,22,23\)\\
+21&\((0,1;12,8)\)&5&\(14,15,18,19,20,22,23\)\\
+22&\((0,2;6,3)\)&5&\(13,14,16,20,21,23,23\)\\
+23&\((0,5;5,0)\)&6&\(20,21,22,22,23,23,24\)\\
+24&\((1,2;12,12)\)&7&\(23,23,23,23,23,23,23\)\\
+\end{tabular}\end{center}
+
+The orbits are pairwise disjoint and exhaust all vertices because
+\(1+22\cdot7+1=156\). Every neighbor changes the listed level
+by at most \(1\), and every positive-level row has a neighbor
+at the preceding level. Consequently every vertex can descend to
+the root in its listed number of steps, and no path reaches it in
+fewer steps. The sphere sizes are therefore
+\[
+ 1,7,21,49,49,21,7,1.
+\]
+The sole last vertex is \(aC=\eta(C)\). Commutation with the
+transitive left action gives displacement \(7\) at every vertex.
+Theorem~\ref{thm:tri-displaced-star} consequently gives no triangles in the endpoint twist; direct enumeration of the same cosets also gives triangle count zero.
+
+Finally \(G\) has trivial center. A lift of a projectively central
+element must commute with each elementary unipotent as a matrix:
+conjugation preserves trace \(2\), which cannot equal trace
+\(-2\) in characteristic \(13\). The common centralizer of
+the two elementary unipotent subgroups consists of scalar matrices;
+its determinant-one members are \(\pm I\). Since \(\eta\)
+centralizes left \(G\) and is nonidentity, it is outside left
+\(G\). Thus \(G\times\langle\eta\rangle\) has order
+\(2184=6|F|\). It is faithful because the left action has core
+contained in \(C\cap xCx^{-1}=1\), and the extra involution
+is outside it. The flag bound shows that this is the full group
+and that it is regular on flags. An orientation-preserving
+automorphism fixing a directed edge fixes its incident face on
+the left and is the identity by flag propagation. The orientation
+subgroup therefore has order at most \(2|E|=1092\), already
+attained by \(G\). Hence \(\eta\) reverses orientation and,
+being central in this direct product, commutes with the full group.
+\end{proof}
+
+\section{The exact conventions used in the arithmetic comparison}
+\label{sec:tri-conventions}
+
+\Needspace{6\baselineskip}
+\begin{remark}[The exact arithmetic conventions]\label{rem:tri-conventions}
+The modular group in this proof is the determinant-one quotient
+\(\operatorname{PSL}_2(\mathbb Z)\). Multiplication by a scalar
+sign leaves the determinant unchanged, so the determinant map on
+\(\{M\in\operatorname{GL}_2(\mathbb Z):\det M\in\{\pm1\}\}/\{\pm I\}\)
+has kernel precisely this modular group and image \(\{\pm1\}\).
+The matrix \(\operatorname{diag}(1,-1)\) realizes the other value.
+This exact sequence supplies the correction to the displayed
+determinant condition on p.~\(41\) of Singerman--Strudwick.
+
+Their subgroup \(\Gamma_1(n)\) fixes the primitive sign column
+\([e_1]\). For \(n>2\), it contains \(U\), but
+\[
+ XUX^{-1}=\begin{pmatrix}1&0\\-1&1\end{pmatrix}
+\]
+does not reduce to a signed upper unipotent matrix. Therefore
+\(X\Gamma_1(n)X^{-1}\ne\Gamma_1(n)\), proving the precise
+failure of the normality sentence on p.~\(43\). The principal
+subgroup \(\Gamma(n)\) remains the kernel of reduction used here.
+The same published paper, pp.~\(44\)--\(45\), Lemma \(4\)
+and Theorem \(5\), gives the primitive-column star calculation
+with the center included; removing that specified center gives
+the open neighbor set in the present proof.
+
+Babei--Fiori--Franc explicitly pass from the special linear to the
+projective modular group before defining their isogeny subgroup.
+In that convention the level-six principal index is
+\(6\cdot24/2=72\). Their subsequent printed value \(144\)
+is the index before quotienting by the global sign. The quotient
+map has kernel the two global signs, giving the exact factor of
+\(2\). The intrinsic inverse-image description of \(\Gamma'(m)\)
+used above is unchanged by that count. \end{remark}
+
+These corrections concern the exact displayed conventions in \citet[pp.~41, 43]{SingermanStrudwick2020} and \citet[\S3.2.2]{BabeiFioriFranc2023}.
+
+\Needspace{6\baselineskip}
+\begin{example}[The unit quotients and their threshold]\label{ex:tri-unit-quotients}
+For \(n>2\), the order of \((\mathbb Z/n)^\times/\{\pm1\}\)
+is \(\varphi(n)/2\). Its order is at least three exactly for
+\(n\in\{7,9,11\}\) and for all \(n\geq13\). The values appearing
+in cote~79, scans~142--143, are as follows; the quotient for \(n=2\)
+is also trivial.
+\begin{center}
+\begin{tabular}{cl}
+order&moduli\\\hline
+\(1\)&\(3,4,6\)\\
+\(2\)&\(5,8,10,12\)\\
+\(3\)&\(7,9,14,18\)\\
+\(4\)&\(15,16,20,30\)\\
+\(5\)&\(11,22\)\\
+\(6\)&\(13,26\)\\
+\(8\)&\(17,34\)\\
+\(9\)&\(19,38\)
+\end{tabular}
+\end{center}
+For \(n=9,18\) the quotient is cyclic of order three; for
+\(n=15,30\) it is cyclic of order four.
+\end{example}
+\begin{proof}\label{ex:tri-unit-quotients:proof}
+For \(n>2\), multiplication by \(-1\) acts freely on the units:
+an equality \(u=-u\) would give \(2=0\) after multiplication by
+\(u^{-1}\), hence \(n\mid2\). This proves the order formula.
+For a prime power \(p^a\), the units are exactly the residue classes
+not divisible by \(p\), so there are \(p^{a-1}(p-1)\) of them.
+The Chinese remainder isomorphism therefore gives
+\[
+ \varphi(n)=\prod_{p^a\parallel n}p^{a-1}(p-1).
+\]
+This product gives every displayed value. It also classifies all
+\(n\) with \(\varphi(n)\leq4\). Each prime divisor then belongs
+to \(\{2,3,5\}\). The exponent of \(5\) is at most one; its
+presence excludes \(3\) and allows at most one factor of \(2\),
+giving \(5,10\). With no \(5\), the exponent of \(3\) is at most
+one; its presence allows at most two factors of \(2\), giving
+\(3,6,12\). With neither \(3\) nor \(5\), the exponent of \(2\)
+is at most three, giving \(1,2,4,8\). Thus the complete list is
+\(1,2,3,4,5,6,8,10,12\), which proves the asserted threshold.
+
+Modulo nine the units \(1,2,4,5,7,8\) form three sign pairs;
+the class of two generates the quotient since \(2^3=-1\) and
+\(2\ne\pm1\). Modulo fifteen the successive powers are
+\([1],[2],[4],[8]=[7],[1]\), four distinct sign classes.
+Reduction from eighteen to nine, and from thirty to fifteen,
+is an isomorphism on unit groups by the Chinese remainder theorem
+with the factor \(\mathbb Z/2\), and carries global signs to global
+signs. These maps prove the cyclic assertions for the even moduli.
+They recheck the arithmetic corrections already recorded in the
+earlier AI reading of scans~142--143. The transcribed values four
+at nine and eighteen, and twelve at fifteen and thirty, disagree
+with the proved orders; this calculation makes no decision about
+the handwritten numerals.
+\end{proof}
