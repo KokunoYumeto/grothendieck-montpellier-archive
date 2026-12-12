@@ -1,8 +1,8 @@
 # The algebraic geometry of Alexander Grothendieck and its development
 
-This folder holds the series built on the archive: a reference work, in several parts, on algebraic geometry as Grothendieck's
-programme outlines it. What he worked out and sketched, what has been proved since by others and by us, and the history of the ideas,
-with every result of ours printed with its complete proof. The parts follow the books of his Montpellier manuscripts:
+[Read the nine current tomes](INDEX.md#the-tomes) · [First surveys](INDEX.md) · [Programme](PROGRAM.md)
+
+The series follows Grothendieck’s questions from the *Esquisse d’un programme* through the Montpellier manuscripts. The first surveys map the subjects. The longer tomes bring together definitions, historical sources, theorems, proofs, counterexamples and open questions. All nine available tomes are unfinished.
 
 | Part | Title | Subject |
 |---|---|---|
@@ -15,41 +15,11 @@ with every result of ours printed with its complete proof. The parts follow the 
 | VI | The Pursuit of Stacks | homotopy types, test categories and derivators |
 | W | Notes from the Camp | early work, documents and side roads |
 
-Each part is written in two editions from one source. The CC0 edition, for Hexagon (https://hexagonmath.org), contains no words of
-Grothendieck's: his ideas are stated in our own words and notation, and his manuscripts are cited by cote and page in the Montpellier
-archive (https://grothendieck.umontpellier.fr/archives-grothendieck/). The reader's edition, in this folder, adds his passages, in French
-and in English, each with our commentary.
-
-## What is here (7 December 2026)
-
-- **`tomes/`: the complete work, being written; none of it is finished yet.** The series is written as twelve tomes, each a long
-  run that states and proves every result of ours on its subjects, checking every proof as it is written, with his ideas restated,
-  the theory as it stands, its history and the field up to the week of writing. The two tomes of Book II began on 5 December 2026 in
-  runs of their own (`tomes/TOME_II_A/`, `tomes/TOME_II_B/`); since 7 December one run writes every tome in turn, continuing those two
-  first, and its checkpoints go into each tome's folder as `SERIES_TOMES_REST_checkpoint_<NN>_<time>/`. `INDEX.md` names each tome's
-  newest version, and the front page of this repository lists them with their PDFs.
-
-  Each version holds the CC0 edition `TOME.pdf`, the reader's edition `TOME_WITH_HIS_TEXT.pdf`, the TeX and the short records (new
-  findings, notation, referee's notes, report). These are working drafts: the chapters already accepted are written and checked, and
-  each checkpoint adds to them until the tome holds every result on its subjects; its full inventory and working records come with
-  its final.
-- **`first_versions/`: the first versions of every part,** written on 3-4 December 2026, one survey of about 100 to 470 pages per part:
-  every page of his manuscripts on the part read, the lines of thought recorded, our results stated and cited to our papers. They are the
-  maps of the complete work. Book II's first version went on into drafted units with independent audits; the tomes of Book II start from it.
-- **`INDEX.md`:** the newest version of every part and tome, with links to its PDFs and their page counts.
-- **`PROGRAM.md`:** the plan: the parts and their tomes, the material of each tome, the rounds and the order.
-- **`prompts/`:** the prompts that produced all this (`round1/` for the first versions; `tomes/` for the tomes and Book II's research run).
-- **`intake/`:** our reading of each return when it came back.
-
-**How the PDFs are checked.** Before a PDF goes up, its build log is read (no line may run out of the text block by more than 2pt) and
-its pages are rendered and looked at. Book V's checkpoint 08 does not pass that check yet, so its PDFs are held back until its run
-finishes; its TeX and records are here.
+For each current tome, `TOME.pdf` contains the exposition and `TOME_WITH_HIS_TEXT.pdf` is the reader’s edition. It includes selected passages in French and English from the [Montpellier archive](https://grothendieck.umontpellier.fr/archives-grothendieck/) where available. I.B and III.A have only an extra opening note. The dated folders include editable sources, a guide to compilation and, for the editions with excerpts, an index of manuscript pages and lines.
 
 ## Who made it
 
-The first versions and the tomes are written by GPT-6 Astra (OpenAI) in ChatGPT Pro mode, from prompts and material assembled by
-Claude Opus 5.5 (Anthropic) at effort max, which also reads every return. The results of ours that the texts report come from earlier
-research and write-up runs, named in the texts with their models and their checks. No human has checked the mathematics.
+GPT-6 Astra (OpenAI), in ChatGPT Pro mode, wrote the first surveys and the tomes using material assembled by Claude Opus 5.5 (Anthropic) at maximum effort. The texts identify the authors of earlier mathematical work and describe the scope of the AI checks. The typesetting and compilation of the 12 December drafts were produced by OpenAI Codex. No human has checked the AI-produced mathematics.
 
 ## Rights
 

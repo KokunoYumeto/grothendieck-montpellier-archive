@@ -1,0 +1,612 @@
+\chapter{Complete homomorphisms of lower-set lattices determine order maps}
+\label{chap:lower-set-maps}
+\begingroup
+\providecommand{\Down}{}\renewcommand{\Down}{\operatorname{Down}}
+\providecommand{\Mon}{}\renewcommand{\Mon}{\operatorname{Mon}}
+\providecommand{\Prin}{}\renewcommand{\Prin}{\operatorname{Prin}}
+\providecommand{\im}{}\renewcommand{\im}{\operatorname{im}}
+\providecommand{\scpt}{}\renewcommand{\scpt}{\operatorname{sc}}
+\providecommand{\Homc}{}\renewcommand{\Homc}{\mathcal H}
+\providecommand{\down}[1]{}\renewcommand{\down}[1]{\mathord\downarrow #1}
+\section*{Abstract}
+Every function between lower-set lattices that preserves arbitrary unions and arbitrary intersections, including both empty operations, is the inverse-image map of a unique monotone function in the opposite direction. This section proves the correspondence for arbitrary partially ordered sets, including all empty cases, and determines the exact image of an individual inverse-image map. Intersections of lower-set witnesses recover unique principal generators. Explicit comparison maps identify this construction with the adjoint formulation in Ern\'e's Corollary 5.9(1) and Ern\'e, Gehrke, and Pultr's Proposition 2.2, and with the principal-element representation in Raney's Theorem 2. The poset instance of Hua's Section 85 is related by the same typed maps. Further proofs establish composition, the necessity of the operation requirements, the relation between integer examples, and the precise passage to preorder quotients, including every possible lift. Both inverse identities are proved for each claimed correspondence.
+
+\section*{Introduction}
+
+Complete homomorphisms of lower-set lattices determine unique monotone order maps in the opposite direction. This correspondence is an established result. Its complete-homomorphism formulation is the lower-set instance of Ern\'e's Corollary 5.9(1), and it is stated directly in Proposition 2.2 of Ern\'e, Gehrke, and Pultr \cite[Corollary 5.9(1)]{C4LowerErne1991}\cite[Proposition 2.2]{C4LowerEGP2007}. Raney's Theorem 2 supplies the representation by completely join-prime elements \cite[Definition 5 and Theorem 2]{C4LowerRaney1952}. The adjoint and principal-element comparisons below give the explicit maps connecting these formulations and prove their inverse identities.
+
+Michel Hua is the sole author and contributor named in the publication record of the work cited here. Its Section 85 gives the lower-set witness proof corresponding to the main theorem \cite[Section 85]{IS_Hua}. The production declaration attributes the Lean 4 proofs to Claude Opus 5.5 under Hua's direction and attributes the written proofs derived from them to the same model; Hua states his editorial review and responsibility \cite[production declaration, printed page 430]{IS_Hua}. The comparison with that statement includes its preorder source and the precise set of lifts for a preorder target. This TOME V section is a self-contained reading copy of the established correspondence and its explicit comparisons.
+
+\paragraph{The proof in four steps.}
+\begin{enumerate}
+\item The empty-operation identities give \(u(J)=I\) and
+\(u(\varnothing)=\varnothing\). For each \(i\in I\), intersection
+preservation puts \(i\) in the image of the intersection \(S_i(u)\)
+of all its lower-set witnesses.
+\item Decomposing \(S_i(u)\) into principal lower sets and applying
+union preservation gives \(S_i(u)=\downarrow f_u(i)\).
+Antisymmetry makes this generator unique.
+\item Lowerness of every \(u(D)\) makes \(f_u\) monotone, and
+\(i\in u(D)\) holds precisely when \(f_u(i)\in D\).
+This proves the inverse-image identity and both inverse equations on
+the complete homomorphism sets; the empty cases are checked explicitly.
+\item The lower adjoint sends \(A\) to \(\downarrow f_u[A]\).
+Its restriction to principal lower sets recovers the same generators.
+This formula connects the cited adjoint constructions, while opposite
+orders and preorder quotients give the further comparison maps below.
+\end{enumerate}
+
+\section{Lower sets and principal generators}
+
+Throughout the main theorem, \(I\), \(J\), and \(K\) are arbitrary sets equipped with partial orders. The empty set is permitted. A lower subset of \(K\) is a set \(D\subseteq K\) such that
+\[
+ y\in D,\quad x\leq_K y\quad\Longrightarrow\quad x\in D.
+\]
+Write \(\Down(K)\) for the set of all lower subsets, ordered by inclusion. Every union and every intersection of lower subsets is lower. For a family \((D_t)_{t\in T}\) in \(\Down(K)\), the ambient set in the intersection is always \(K\):
+\[
+ \bigcup_{t\in\varnothing}D_t=\varnothing,
+ \qquad \bigcap_{t\in\varnothing}^{K}D_t=K.
+\]
+Thus \(\Down(K)\) is a complete lattice with these operations. The superscript on an intersection is suppressed when its ambient set is determined by its type.
+
+For \(k\in K\), put \(\down{k}=\{x\in K:x\leq_K k\}\). This is a lower set containing \(k\). Every lower set has the decomposition
+\begin{equation}\label{eq:principal-union}
+ D=\bigcup_{d\in D}\down{d}.
+\end{equation}
+Indeed, each set in the union is contained in \(D\), and each element \(d\in D\) belongs to its own principal lower set. The equality includes \(D=\varnothing\).
+
+Let \(\Prin(K)=\{\down{k}:k\in K\}\), ordered by inclusion. The maps
+\begin{equation}\label{eq:principal-maps}
+ p_K:K\longrightarrow\Prin(K),\quad k\longmapsto\down{k},
+ \qquad
+ q_K:\Prin(K)\longrightarrow K,\quad \down{k}\longmapsto k
+\end{equation}
+are well-defined order isomorphisms. To verify the inverse map, equality \(\down{k}=\down{l}\) gives \(k\leq_K l\) and \(l\leq_K k\), hence \(k=l\). Also
+\[
+ \down{k}\subseteq\down{l}\quad\Longleftrightarrow\quad k\leq_K l.
+\]
+Both images are their full codomains, and
+\[
+ q_Kp_K=\operatorname{id}_K,
+ \qquad p_Kq_K=\operatorname{id}_{\Prin(K)}.
+\]
+For \(K=\varnothing\), both domains in \eqref{eq:principal-maps} are empty and both identities are identities of empty functions.
+
+\section{Reconstruction and its complete proof}
+
+This is the lower-set morphism correspondence of Ern\'e's Corollary 5.9(1) and Proposition 2.2 of Ern\'e, Gehrke, and Pultr \cite{C4LowerErne1991,C4LowerEGP2007}. Its principal-generator interpretation agrees with Raney's representation method \cite[Theorem 2]{C4LowerRaney1952}. It is also the poset instance of Section 85 of the publication by sole author and contributor Michel Hua; the production declaration credits Claude Opus 5.5 with its formal proofs and the written proofs derived from them under Hua's direction \cite[Section 85 and production declaration, printed page 430]{IS_Hua}. The standing convention is that \(I\) and \(J\) are arbitrary partially ordered sets.
+
+\begin{theorem}[Recovering an order map from inverse image]
+\label{thm:forms-downset-maps}
+If $u:\operatorname{Down}(J)\to\operatorname{Down}(I)$ preserves arbitrary unions and arbitrary intersections, including the empty union and empty intersection, then $u=f^{-1}$ for a unique monotone $f:I\to J$.
+\end{theorem}
+
+\begin{proof}
+\label{proof:forms-downset-maps}
+Preservation of the empty operations gives
+\begin{equation}\label{eq:bounds}
+ u(\varnothing)=\varnothing,\qquad u(J)=I.
+\end{equation}
+The map \(u\) is increasing: for lower sets \(A\subseteq B\), the equality \(A\cup B=B\) gives \(u(A)\cup u(B)=u(B)\), hence \(u(A)\subseteq u(B)\).
+
+Fix \(i\in I\). Define the set of witnesses and its intersection by
+\begin{equation}\label{eq:witnesses}
+ \mathcal F_i(u)=\{D\in\Down(J):i\in u(D)\},
+ \qquad S_i(u)=\bigcap_{D\in\mathcal F_i(u)}^{J}D.
+\end{equation}
+The family contains \(J\) by \eqref{eq:bounds}. Preservation of its intersection yields
+\[
+ u(S_i(u))=\bigcap_{D\in\mathcal F_i(u)}^{I}u(D),
+ \qquad i\in u(S_i(u)).
+\]
+Consequently \(S_i(u)\ne\varnothing\), because \(u(\varnothing)=\varnothing\). Applying \eqref{eq:principal-union} and preservation of unions gives
+\[
+ u(S_i(u))=\bigcup_{j\in S_i(u)}u(\down{j}).
+\]
+There is therefore an element \(j\in S_i(u)\) with \(i\in u(\down{j})\). This says \(\down{j}\in\mathcal F_i(u)\), so \(S_i(u)\subseteq\down{j}\). The reverse inclusion follows from \(j\in S_i(u)\) and lowerness. Thus \(S_i(u)=\down{j}\). The uniqueness proved in \eqref{eq:principal-maps} gives a unique such generator. Define
+\begin{equation}\label{eq:reconstruct}
+ f_u:I\longrightarrow J,
+ \qquad f_u(i)=q_J(S_i(u)).
+\end{equation}
+The uniqueness of each value defines a function without any simultaneous choice of nonunique witnesses.
+
+For \(i\leq_I i'\), every lower set \(u(D)\) containing \(i'\) contains \(i\). Hence
+\[
+ \mathcal F_{i'}(u)\subseteq\mathcal F_i(u),
+ \qquad S_i(u)\subseteq S_{i'}(u).
+\]
+The order isomorphism \(q_J\) implies \(f_u(i)\leq_J f_u(i')\). Thus \(f_u\) is monotone.
+
+For \(D\in\Down(J)\), membership \(i\in u(D)\) gives \(S_i(u)\subseteq D\) by the definition of the intersection. Conversely, \(S_i(u)\subseteq D\), increasingness of \(u\), and \(i\in u(S_i(u))\) give \(i\in u(D)\). Since \(D\) is lower, these statements yield
+\begin{equation}\label{eq:membership}
+ i\in u(D)
+ \quad\Longleftrightarrow\quad S_i(u)\subseteq D
+ \quad\Longleftrightarrow\quad f_u(i)\in D.
+\end{equation}
+This proves \(u(D)=f_u^{-1}(D)\) for every lower set \(D\).
+
+For uniqueness, let \(g:I\to J\) be monotone with \(g^{-1}=u\). For each \(i\in I\), the family in \eqref{eq:witnesses} is then precisely the family of lower sets containing \(g(i)\). Its intersection equals \(\down{g(i)}\): every member contains that principal lower set, and the principal lower set is itself a member. Therefore \(\down{g(i)}=S_i(u)=\down{f_u(i)}\), and antisymmetry gives \(g(i)=f_u(i)\). Thus \(g=f_u\). All arguments involving an element of \(I\) are vacuous for \(I=\varnothing\); the exact empty cases are also checked below.
+\end{proof}
+
+\subsection{The two inverse functions and their full images}
+
+Define the sets
+\[
+ \Mon(I,J)=\{f:I\to J:f\text{ is monotone}\},
+\]
+and let \(\Homc(I,J)\) be the set of all functions \(u:\Down(J)\to\Down(I)\) such that, for every set \(T\) and every family \((D_t)_{t\in T}\in\Down(J)^T\),
+\[
+ u(\bigcup_{t\in T}D_t)=\bigcup_{t\in T}u(D_t),
+ \qquad
+ u(\bigcap_{t\in T}^{J}D_t)=\bigcap_{t\in T}^{I}u(D_t).
+\]
+The expression \(T=\varnothing\) is included in this definition. The comparison functions are
+\begin{equation}\label{eq:PhiPsi}
+ \Phi_{I,J}:\Mon(I,J)\longrightarrow\Homc(I,J),\quad f\longmapsto f^{-1},
+ \qquad
+ \Psi_{I,J}:\Homc(I,J)\longrightarrow\Mon(I,J),\quad u\longmapsto f_u.
+\end{equation}
+To check the first codomain, monotonicity of \(f\) makes \(f^{-1}(D)\) lower. For every \(i\in I\), membership in the inverse image of a union is the existence of an index with \(f(i)\in D_t\); membership in the inverse image of an intersection is the assertion that \(f(i)\in D_t\) for every index. These are exactly the corresponding union and intersection of inverse images. With no indices, the existential assertion is false and the universal assertion is true. This proves preservation of both empty operations as well.
+
+Equation \eqref{eq:membership} gives the first inverse identity. The intersection computation in the uniqueness proof, applied to any \(f\in\Mon(I,J)\), gives the second:
+\begin{equation}\label{eq:two-inverses}
+ \Phi_{I,J}\Psi_{I,J}=\operatorname{id}_{\Homc(I,J)},
+ \qquad
+ \Psi_{I,J}\Phi_{I,J}=\operatorname{id}_{\Mon(I,J)}.
+\end{equation}
+Thus both functions in \eqref{eq:PhiPsi} have their entire stated codomains as images.
+
+\subsection{Every empty case}
+
+For \(I=\varnothing\), there is exactly one function \(I\to J\); it is monotone. Also \(\Down(I)=\{\varnothing\}\), and the unique function from \(\Down(J)\) to this singleton preserves every union and every intersection, since both operations in the codomain have value \(\varnothing\). The two sets in \eqref{eq:PhiPsi} are singletons and both comparison functions are the unique inverse bijections.
+
+For \(I\ne\varnothing\) and \(J=\varnothing\), no function \(I\to J\) exists. A member of \(\Homc(I,J)\) would have to send the same lower set \(\varnothing=J\) both to \(\varnothing\), by empty-union preservation, and to \(I\), by empty-intersection preservation. Such a member cannot exist. Both sets in \eqref{eq:PhiPsi} are empty and both comparison functions are empty bijections.
+
+For \(I=J=\varnothing\), the first case applies: each set in \eqref{eq:PhiPsi} has one element. These cases exhaust all possible emptiness configurations, including the configuration where both sets are nonempty treated by the proof.
+
+\section{Adjoints and the exact image of an individual map}
+
+For \(u\in\Homc(I,J)\), define
+\begin{equation}\label{eq:left-adjoint}
+ L_u:\Down(I)\longrightarrow\Down(J),\qquad
+ L_u(A)=\bigcap\{D\in\Down(J):A\subseteq u(D)\}.
+\end{equation}
+The family contains \(J\). Preservation of intersections shows that \(A\subseteq u(L_u(A))\). Therefore, for every \(A\in\Down(I)\) and \(D\in\Down(J)\),
+\begin{equation}\label{eq:adjunction}
+ L_u(A)\subseteq D\quad\Longleftrightarrow\quad A\subseteq u(D).
+\end{equation}
+The forward direction uses increasingness of \(u\) and \(A\subseteq u(L_u(A))\); the reverse direction follows because \(D\) occurs in the intersection. This is the defining adjunction relation, so no adjoint-existence theorem is needed.
+
+Write \(f=\Psi_{I,J}(u)\), and for a subset \(B\subseteq J\) set
+\[
+ \down{B}=\{j\in J:\text{there is }b\in B\text{ with }j\leq_J b\}.
+\]
+For a lower set \(A\subseteq I\), the assertions \(A\subseteq f^{-1}(D)\), \(f[A]\subseteq D\), and \(\down{f[A]}\subseteq D\) are equivalent. Comparing with \eqref{eq:adjunction}, or taking the intersection of all such \(D\), proves
+\begin{equation}\label{eq:left-adjoint-formula}
+ L_u(A)=\down{f[A]}.
+\end{equation}
+In particular,
+\begin{equation}\label{eq:adjoint-point}
+ L_u(\down{i})=S_i(u)=\down{f(i)},
+ \qquad
+ f=q_J\circ\bigl(L_u|_{\Prin(I)}\bigr)\circ p_I,
+\end{equation}
+where the middle map has the exact type \(\Prin(I)\to\Prin(J)\) and image \(p_J[f[I]]\). For the first equality, \(\down{i}\subseteq u(D)\) is equivalent to \(i\in u(D)\), since \(u(D)\) is lower. For the other equality, monotonicity of \(f\) gives \(\down{f[\down{i}]}=\down{f(i)}\).
+
+Here is a full inverse correspondence for the adjoint formulation. Let
+\[
+ \mathcal A(I,J)=\left\{L:\Down(I)\to\Down(J):
+ \begin{array}{l}L\text{ preserves arbitrary unions},\\L[\Prin(I)]\subseteq\Prin(J)\end{array}\right\}.
+\]
+For \(L\in\mathcal A(I,J)\), put
+\begin{equation}\label{eq:right-adjoint}
+ R_L:\Down(J)\longrightarrow\Down(I),\qquad
+ R_L(D)=\bigcup\{A\in\Down(I):L(A)\subseteq D\}.
+\end{equation}
+Union preservation makes \(L\) increasing and gives \(L(R_L(D))\subseteq D\), including the case of an empty union. Consequently
+\begin{equation}\label{eq:adjoint-R}
+ A\subseteq R_L(D)\quad\Longleftrightarrow\quad L(A)\subseteq D.
+\end{equation}
+The reverse implication follows directly from the union defining \(R_L\); the forward implication uses increasingness and \(L(R_L(D))\subseteq D\).
+
+Equation \eqref{eq:adjoint-R} proves that \(R_L\) preserves all intersections: containment of any lower set \(A\) in either side is equivalent to \(L(A)\subseteq D_t\) for every \(t\). This includes an empty family. To prove preservation of unions, fix \(i\in I\), and write \(L(\down{i})=\down{j_i}\), which is possible by the definition of \(\mathcal A(I,J)\). Then
+\[
+ \begin{split}
+ i\in R_L(\bigcup_{t\in T}D_t)
+ &\Longleftrightarrow \down{j_i}\subseteq\bigcup_{t\in T}D_t\\
+ &\Longleftrightarrow j_i\in\bigcup_{t\in T}D_t\\
+ &\Longleftrightarrow (\exists t\in T)\,i\in R_L(D_t).
+ \end{split}
+\]
+For \(T=\varnothing\), the last assertion is false, as required. Thus \(R_L\in\Homc(I,J)\).
+
+Conversely, \eqref{eq:left-adjoint-formula} proves that \(L_u\) preserves arbitrary unions, including the empty union, and \eqref{eq:adjoint-point} proves that it sends principal lower sets to principal lower sets. The functions
+\[
+ \alpha:\Homc(I,J)\to\mathcal A(I,J),\quad u\mapsto L_u,
+ \qquad
+ \beta:\mathcal A(I,J)\to\Homc(I,J),\quad L\mapsto R_L
+\]
+have full images and satisfy both inverse identities. Indeed,
+\[
+ R_{L_u}(D)=\bigcup\{A:A\subseteq u(D)\}=u(D),
+\]
+and
+\[
+ L_{R_L}(A)=\bigcap\{D:L(A)\subseteq D\}=L(A).
+\]
+Each displayed family contains the set recovered on its right. These computations also include the one-element lower-set lattices arising from empty posets.
+
+For clarity about the image of a particular \(f^{-1}\), define
+\begin{equation}\label{eq:individual-image}
+ \mathcal L_f=\{A\subseteq I:\ \forall i,i'\in I,\ (i'\in A\text{ and }f(i)\leq_J f(i'))\Longrightarrow i\in A\},
+ \qquad
+ \mathcal D_f=\{\down{f[A]}:A\in\mathcal L_f\}.
+\end{equation}
+Every member of \(\mathcal L_f\) is lower, because \(i\leq_I i'\) implies \(f(i)\leq_J f(i')\). For a lower set \(D\subseteq J\), lowerness of \(D\) shows \(f^{-1}(D)\in\mathcal L_f\). Conversely, for \(A\in\mathcal L_f\),
+\begin{equation}\label{eq:image-section}
+ f^{-1}(\down{f[A]})=A.
+\end{equation}
+The inclusion from right to left follows by taking the same element of \(A\). For the other inclusion, membership on the left gives \(i'\in A\) with \(f(i)\leq_J f(i')\), and the definition of \(\mathcal L_f\) gives \(i\in A\). Thus
+\[
+ \im(f^{-1})=\mathcal L_f.
+\]
+The precise inverse functions on the relevant images are
+\[
+ \lambda_f:\mathcal L_f\to\mathcal D_f,\quad A\mapsto\down{f[A]},
+ \qquad
+ \rho_f:\mathcal D_f\to\mathcal L_f,\quad D\mapsto f^{-1}(D).
+\]
+Equation \eqref{eq:image-section} gives \(\rho_f\lambda_f=\operatorname{id}_{\mathcal L_f}\). Writing \(D=\down{f[A]}\) with \(A\in\mathcal L_f\) gives \(\lambda_f\rho_f(D)=D\), so the second inverse identity also holds. Both images are their full codomains.
+
+The image of \(L_{f^{-1}}\) on all of \(\Down(I)\) is also exactly \(\mathcal D_f\). For an arbitrary lower set \(A\subseteq I\), set \(B=f^{-1}(\down{f[A]})\). Then \(B\in\mathcal L_f\), \(A\subseteq B\), and \(f[B]\subseteq\down{f[A]}\). Taking lower closures proves \(\down{f[B]}=\down{f[A]}\). The reverse image containment follows from \(\mathcal L_f\subseteq\Down(I)\). For \(I=\varnothing\), the sets \(\mathcal L_f\) and \(\mathcal D_f\) are both \(\{\varnothing\}\), so the same formulas give their unique inverse bijections.
+
+\section{Composition and a finite example}
+
+For \(f\in\Mon(I,J)\) and \(g\in\Mon(J,K)\), membership of an element \(i\in I\) proves
+\begin{equation}\label{eq:composition}
+ \Phi_{I,K}(g\circ f)
+ =\Phi_{I,J}(f)\circ\Phi_{J,K}(g):\Down(K)\longrightarrow\Down(I).
+\end{equation}
+Both sides take \(D\in\Down(K)\) to \(\{i:g(f(i))\in D\}\). Inverse image by \(\operatorname{id}_I\) is \(\operatorname{id}_{\Down(I)}\). For \(u\in\Homc(I,J)\) and \(v\in\Homc(J,K)\), composition preserves all the required operations, and applying \eqref{eq:two-inverses} to \eqref{eq:composition} gives
+\[
+ \Psi_{I,K}(u\circ v)=\Psi_{J,K}(v)\circ\Psi_{I,J}(u),
+ \qquad
+ \Psi_{I,I}(\operatorname{id}_{\Down(I)})=\operatorname{id}_I.
+\]
+The equations are well-typed for every empty case for which the displayed maps exist.
+
+Take the chains \(I=\{r<s\}\) and \(J=\{a<b<c\}\), and let \(f(r)=a\), \(f(s)=c\). The complete inverse-image map is
+\[
+ \begin{array}{c|cccc}
+ D&\varnothing&\{a\}&\{a,b\}&\{a,b,c\}\\ \hline
+ f^{-1}(D)&\varnothing&\{r\}&\{r\}&\{r,s\}.
+ \end{array}
+\]
+For \(r\), the witness family consists of the three nonempty lower sets and its intersection is \(\{a\}=\down{a}\). For \(s\), the witness family consists only of \(J\), and its intersection is \(J=\down{c}\). Thus the reconstruction gives exactly the two specified values. The maximum-element description here applies to nonempty lower subsets of a finite chain: such a subset contains its greatest element and all its predecessors. The lower-subset qualification is needed for that description.
+
+\section{Exact witnesses for the operation requirements}
+
+Put \(\mathbf 1=\{*\}\), with its unique partial order, and \(\mathbb N=\{0,1,2,\ldots\}\), with its usual order. Define
+\[
+ U_{\mathbb N}:\Down(\mathbb N)\to\Down(\mathbf 1),\qquad
+ U_{\mathbb N}(D)=
+ \begin{cases}\mathbf 1,&D=\mathbb N,\\ \varnothing,&D\ne\mathbb N.\end{cases}
+\]
+An intersection of lower subsets of \(\mathbb N\) equals \(\mathbb N\) exactly when every member equals \(\mathbb N\); for an empty family, both conditions hold. Hence \(U_{\mathbb N}\) preserves arbitrary intersections. Every proper lower subset omits some \(n\in\mathbb N\) and is then contained in \(\{0,\ldots,n-1\}\), interpreted as empty for \(n=0\). A finite union of proper lower subsets is proper, and the empty union is proper. Therefore \(U_{\mathbb N}\) preserves all finite unions, including the empty union. But
+\[
+ \bigcup_{n\in\mathbb N}\down{n}=\mathbb N,
+ \qquad
+ U_{\mathbb N}(\down{n})=\varnothing\quad(n\in\mathbb N),
+\]
+so it does not preserve this union. It cannot be the inverse image of a function \(f:\mathbf 1\to\mathbb N\): for \(k=f(*)\), the lower set \(\down{k}\) has inverse image \(\mathbf 1\) but has value \(\varnothing\) under \(U_{\mathbb N}\).
+
+On the usual order of \(\mathbb Z\), define
+\[
+ U_+(D)=
+ \begin{cases}\mathbf 1,&D=\mathbb Z,\\ \varnothing,&D\ne\mathbb Z,\end{cases}
+ \qquad
+ U_-(D)=
+ \begin{cases}\mathbf 1,&D\ne\varnothing,\\ \varnothing,&D=\varnothing.\end{cases}
+ \qquad
+ (D\in\Down(\mathbb Z)).
+\]
+The proof that \(U_+\) preserves arbitrary intersections is the same universal-membership argument just given. Every proper lower subset of \(\mathbb Z\) is bounded above: an omitted integer \(n\) excludes all integers at least \(n\). A finite union of proper lower subsets is therefore proper, so \(U_+\) preserves finite unions, including the empty union. The family \((\down{n})_{n\in\mathbb N}\) has union \(\mathbb Z\), while every member has value \(\varnothing\). Thus arbitrary-union preservation fails. No function \(f:\mathbf 1\to\mathbb Z\) induces \(U_+\), because \(\down{f(*)}\) is a proper lower set containing \(f(*)\).
+
+A union is nonempty exactly when at least one member is nonempty, including the assertion that the empty union is empty. Thus \(U_-\) preserves arbitrary unions. Every finite family of nonempty lower subsets of \(\mathbb Z\) has nonempty intersection: for a nonempty finite family, choose an element of each member and take the minimum of these finitely many integers; that minimum belongs to every member. For the empty family, the intersection is \(\mathbb Z\). If any member is empty, the intersection is empty. This proves preservation of all finite intersections, including the empty intersection. However,
+\[
+ \bigcap_{n\in\mathbb N}\down{(-n)}=\varnothing,
+ \qquad
+ U_-(\down{(-n)})=\mathbf 1\quad(n\in\mathbb N).
+\]
+Indeed, for any integer \(k\), an integer \(n>\max(0,-k)\) satisfies \(-n<k\), excluding \(k\) from the intersection. Hence this infinite intersection is not preserved. For a proposed inducing function with value \(k\), the nonempty lower set \(\down{(k-1)}\) has value \(\mathbf 1\) under \(U_-\) and empty inverse image. This checks nonexistence of such a function directly.
+
+Finally, the constant function with value \(\varnothing\) on \(\Down(\mathbf 1)\) preserves all unions and all nonempty intersections, but fails to preserve the empty intersection. The constant function with value \(\mathbf 1\) preserves all intersections and all nonempty unions, but fails to preserve the empty union. The assertions follow by computing each constant family and its empty operation. These examples verify separately the roles of the two nullary requirements.
+
+\section{Reversible maps between the integer examples}
+
+Define monotone maps
+\[
+ e:\mathbb N\to\mathbb Z,\quad e(n)=n,
+ \qquad
+ r:\mathbb Z\to\mathbb N,\quad r(z)=\max(z,0),
+ \qquad c=e\circ r:\mathbb Z\to\mathbb Z.
+\]
+The image of \(e\) is \(\mathbb Z_{\geq0}\), and the image of \(r\) is \(\mathbb N\). Restricting the codomain of \(e\) to \(\mathbb Z_{\geq0}\) and the domain of \(r\) to that set gives inverse bijections: both composites fix every nonnegative integer. The equality \(r\circ e=\operatorname{id}_{\mathbb N}\) gives \(c\circ c=c\), with \(\im(c)=\mathbb Z_{\geq0}\). Their inverse-image maps are
+\[
+ T=e^{-1}:\Down(\mathbb Z)\to\Down(\mathbb N),\quad T(A)=A\cap\mathbb N,
+ \qquad
+ S=r^{-1}:\Down(\mathbb N)\to\Down(\mathbb Z).
+\]
+For a lower subset \(B\) of \(\mathbb N\),
+\begin{equation}\label{eq:S-explicit}
+ S(B)=
+ \begin{cases}
+ \varnothing,&B=\varnothing,\\
+ \mathbb Z_{<0}\cup B,&B\ne\varnothing.
+ \end{cases}
+\end{equation}
+Every nonempty lower subset of \(\mathbb N\) contains \(0\); this proves the formula on negative integers, while on nonnegative integers \(r\) is the identity. Composition of inverse images gives
+\[
+ T\circ S=\operatorname{id}_{\Down(\mathbb N)},
+ \qquad S\circ T=c^{-1}:\Down(\mathbb Z)\to\Down(\mathbb Z).
+\]
+In particular, \(\im(T)=\Down(\mathbb N)\), and
+\[
+ \im(S)=\{\varnothing\}\cup
+ \{\mathbb Z_{<0}\cup B:B\in\Down(\mathbb N),\ B\ne\varnothing\}.
+\]
+The maps \(S:\Down(\mathbb N)\to\im(S)\) and \(T|_{\im(S)}:\im(S)\to\Down(\mathbb N)\) have both inverse identities: the first follows from \(TS=\operatorname{id}\), and the second is \(ST(S(B))=S(B)\).
+
+A lower subset \(A\) of \(\mathbb Z\) satisfies \(A\cap\mathbb N=\mathbb N\) exactly when \(A=\mathbb Z\): containing every nonnegative integer and being lower also forces every negative integer to belong. Formula \eqref{eq:S-explicit} shows \(S(B)=\mathbb Z\) exactly when \(B=\mathbb N\). Therefore
+\begin{equation}\label{eq:N-Z-examples}
+ U_+=U_{\mathbb N}\circ T,
+ \qquad U_{\mathbb N}=U_+\circ S.
+\end{equation}
+These are identities of maps on the full displayed domains, including their empty lower sets.
+
+Define
+\[
+ \begin{aligned}
+ D&:\Down(\mathbb Z)\to\Down(\mathbb Z),&D(A)&=\{-z:z\notin A\},\\
+ C&:\Down(\mathbf 1)\to\Down(\mathbf 1),&C(E)&=\mathbf 1\setminus E.
+ \end{aligned}
+\]
+To check lowerness of \(D(A)\), let \(y\leq -z\) with \(z\notin A\). Then \(-y\geq z\). Membership \(-y\in A\) would imply \(z\in A\), so \(-y\notin A\), and \(y\in D(A)\). For every integer \(x\), membership gives \(x\in D(D(A))\) exactly when \(x\in A\). Thus \(D^2=\operatorname{id}\), and also \(C^2=\operatorname{id}\). Both maps have full images. Complementation and the bijection \(z\mapsto-z\) give
+\[
+ D(\bigcup_t A_t)=\bigcap_t D(A_t),
+ \qquad D(\bigcap_t A_t)=\bigcup_t D(A_t),
+\]
+and the analogous identities for \(C\). Empty families are included: \(D(\varnothing)=\mathbb Z\), \(D(\mathbb Z)=\varnothing\), and \(C\) exchanges its two arguments. Also
+\[
+ D(\down{n})=\down{(-n-1)}\quad(n\in\mathbb Z),
+\]
+because the integers outside \(\down{n}\) are precisely those at least \(n+1\).
+
+For the full set of functions \(\mathcal M=\{F:\Down(\mathbb Z)\to\Down(\mathbf 1)\}\), the comparison
+\[
+ \mathcal E:\mathcal M\to\mathcal M,\qquad \mathcal E(F)=C\circ F\circ D
+\]
+has full image and satisfies \(\mathcal E\circ\mathcal E=\operatorname{id}_{\mathcal M}\). Since \(D(A)=\mathbb Z\) exactly when \(A=\varnothing\), and \(D(A)=\varnothing\) exactly when \(A=\mathbb Z\), direct evaluation yields both transports
+\begin{equation}\label{eq:dual-examples}
+ U_-=C\circ U_+\circ D,
+ \qquad U_+=C\circ U_-\circ D.
+\end{equation}
+Thus the meet and join examples, and the examples on the two integer orders, are related by the explicitly verified maps above.
+
+\section{Principal elements and primary representation methods}
+
+For a complete lattice \(L\), call an element \(a\in L\) completely join-prime when, for every set \(T\) and every family \((b_t)_{t\in T}\in L^T\), the relation \(a\leq\bigvee_{t\in T}b_t\) implies \(a\leq b_t\) for some \(t\in T\). The empty family is included; in particular, the least element is not completely join-prime. Write \(\scpt(L)\) for the set of such elements. This is the condition called ``completely join-irreducible'' in Raney's Definition 5 and ``supercompact'' in the cited treatments of lower-set lattices \cite{C4LowerRaney1952,C4LowerErne1991,C4LowerEGP2007}.
+
+For every poset \(K\),
+\begin{equation}\label{eq:supercompact-principal}
+ \scpt(\Down(K))=\Prin(K).
+\end{equation}
+For a principal lower set \(\down{k}\subseteq\bigcup_t D_t\), the element \(k\) lies in one \(D_t\), and lowerness gives \(\down{k}\subseteq D_t\). Conversely, a completely join-prime lower set \(A\) is nonempty and has the union decomposition \eqref{eq:principal-union}. Its defining property gives \(a\in A\) with \(A\subseteq\down{a}\), hence equality. This proves \eqref{eq:supercompact-principal}, including the case of an empty poset, where both sides are empty.
+
+The exact specialization of the representation by prime elements is the pair
+\[
+ M_K:\Down(K)\to\Down(\Prin(K)),\qquad
+ M_K(A)=\{P\in\Prin(K):P\subseteq A\},
+\]
+\[
+ N_K:\Down(\Prin(K))\to\Down(K),\qquad
+ N_K(\mathcal B)=\bigcup_{P\in\mathcal B}P.
+\]
+The set \(M_K(A)\) is lower in the inclusion order on \(\Prin(K)\), and \(N_K(\mathcal B)\) is lower in \(K\). Equation \eqref{eq:principal-union} proves \(N_KM_K(A)=A\). For the other identity, membership \(\down{k}\in M_KN_K(\mathcal B)\) gives \(k\in P\) for some \(P\in\mathcal B\). Then \(\down{k}\subseteq P\); lowerness of \(\mathcal B\) gives \(\down{k}\in\mathcal B\). The reverse containment follows from the definition of a union. Therefore
+\[
+ M_KN_K=\operatorname{id}_{\Down(\Prin(K))},
+ \qquad N_KM_K=\operatorname{id}_{\Down(K)}.
+\]
+Both images are full. More explicitly, \(M_K(A)=p_K[A]\) and \(N_K(\mathcal B)=p_K^{-1}(\mathcal B)\). These identities follow from \(\down{k}\subseteq A\) exactly when \(k\in A\), and from lowerness of \(\mathcal B\). They identify the representation with the previously proved order isomorphism \(p_K\), including all empty cases.
+
+The correspondence with Raney's construction is recorded by the explicit map \(M_K\). Raney's Theorem 2 and its proof use the map sending a lattice element to the completely join-prime elements below it, with join as the inverse on the represented image \cite[Theorem 2 and its proof]{C4LowerRaney1952}. The maps \(M_K\) and \(N_K\) above give its exact specialization to \(\Down(K)\). Ern\'e's Theorem 2.1 identifies ordered sets with the corresponding separated Alexandrov spaces; his Theorem 5.7, Lemma 5.8, and Corollary 5.9(1) express the associated adjoint and complete-homomorphism duality \cite{C4LowerErne1991}. The direct lower-set formulation also appears as Proposition 2.2 of Ern\'e, Gehrke, and Pultr \cite{C4LowerEGP2007}. Its point map is obtained by restricting the lower adjoint to supercompact elements. Equations \eqref{eq:supercompact-principal} and \eqref{eq:adjoint-point} identify that restriction exactly with the reconstruction proved here. The full inverse correspondence \(\alpha,\beta\) above supplies the adjoint calculation explicitly.
+
+\paragraph{The upper-set formulation.}
+Bezhanishvili and Harding's Theorem~2.4 gives the same morphism
+correspondence on its poset restriction, using upper sets
+\cite[Definitions~2.1--2.3 and Theorem~2.4, p.~965]{LowerSetsBezhanishviliHarding2020}.
+Here is the exact passage between the two formulations. For a poset
+\(K\), let \(K^{\mathrm{op}}\) have the same elements and the order
+\(x\leq_{K^{\mathrm{op}}}y\) precisely when \(y\leq_K x\).
+A subset is lower in \(K\) precisely when it is upper in
+\(K^{\mathrm{op}}\). Consequently
+\[
+ \delta_K:\operatorname{Down}(K)\longrightarrow
+ \operatorname{Up}(K^{\mathrm{op}}),\quad D\longmapsto D,
+ \qquad
+ \epsilon_K:\operatorname{Up}(K^{\mathrm{op}})\longrightarrow
+ \operatorname{Down}(K),\quad D\longmapsto D
+\]
+are inverse complete-lattice isomorphisms: both operations are union and
+intersection of the identical subsets, including their empty values.
+The identical graph defines a bijection
+\(f\mapsto f^{\mathrm{op}}\) from
+\(\operatorname{Mon}(I,J)\) to
+\(\operatorname{Mon}(I^{\mathrm{op}},J^{\mathrm{op}})\).
+Indeed, reversing both inequalities in the monotonicity condition proves
+the condition in either direction, and reversing both orders twice
+recovers the original graph.
+
+For complete homomorphisms the corresponding bijection is
+\[
+ u\longmapsto\delta_I\circ u\circ\epsilon_J,
+ \qquad
+ v\longmapsto\epsilon_I\circ v\circ\delta_J.
+\]
+Its domains are, respectively, the complete homomorphisms
+\(\operatorname{Down}(J)\to\operatorname{Down}(I)\) and
+\(\operatorname{Up}(J^{\mathrm{op}})\to
+\operatorname{Up}(I^{\mathrm{op}})\).
+Cancellation of the adjacent inverse pairs proves both composite
+identities and hence their full images. For every lower subset \(D\) of
+\(J\), membership of an element \(i\) in either side proves
+\[
+ \delta_I\circ f^{-1}\circ\epsilon_J
+       =(f^{\mathrm{op}})^{-1}.
+\]
+Thus these bijections transport the complete morphism correspondence,
+including its inverse, exactly.
+
+The source's point reconstruction also agrees with the one above.
+Its poset \(X_L\) of completely join-prime elements carries the reverse
+of the lattice order. For \(L=\operatorname{Down}(K)\), its elements
+are exactly \(\downarrow_K k\), as proved in \eqref{eq:supercompact-principal}.
+The map
+\[
+ s_K:K^{\mathrm{op}}\longrightarrow X_{\operatorname{Down}(K)},
+ \quad k\longmapsto\downarrow_K k
+\]
+has inverse \(\downarrow_K k\mapsto k\), with full images and both
+identities by uniqueness of the principal generator. It is an order
+isomorphism because
+\(k\leq_{K^{\mathrm{op}}}l\) is equivalent to
+\(\downarrow_K l\subseteq\downarrow_K k\).
+The source's unit \(k\mapsto\uparrow_{K^{\mathrm{op}}}k\) is exactly
+\(s_K\), and its restriction of the left adjoint sends
+\(\downarrow_I i\) to \(\downarrow_J f(i)\) by the proved formula
+\(L_u(A)=\downarrow_J f[A]\). The principal-generator inverse
+therefore recovers the identical value \(f(i)\).
+
+\section{Lower-family notation and comparison maps}
+
+For the lower-family notation in Hua's formulation, let
+\[
+ \mathfrak P_{\mathrm f}(K)=\{A\subseteq K:\ \forall x,y\in K,\ (y\in A\text{ and }x\leq_K y)\Longrightarrow x\in A\}.
+\]
+The symbol is used here with exactly this displayed predicate. The comparison maps
+\[
+ j_K:\mathfrak P_{\mathrm f}(K)\to\Down(K),\quad A\mapsto A,
+ \qquad
+ k_K:\Down(K)\to\mathfrak P_{\mathrm f}(K),\quad D\mapsto D
+\]
+are well-defined because their membership predicates are identical. Each has full image, each preserves all unions and intersections, and
+\[
+ j_Kk_K=\operatorname{id}_{\Down(K)},
+ \qquad k_Kj_K=\operatorname{id}_{\mathfrak P_{\mathrm f}(K)}.
+\]
+Let \(\Homc_{\mathcal P}(I,J)\) consist of all functions \(g:\mathfrak P_{\mathrm f}(J)\to\mathfrak P_{\mathrm f}(I)\) preserving every union and intersection, including the empty operations. Define
+\[
+ \Theta:\Homc_{\mathcal P}(I,J)\to\Homc(I,J),\quad
+ \Theta(g)=j_I\circ g\circ k_J,
+\]
+\[
+ \Omega:\Homc(I,J)\to\Homc_{\mathcal P}(I,J),\quad
+ \Omega(u)=k_I\circ u\circ j_J.
+\]
+The composition formulas and the two identities for \(j_K,k_K\) prove
+\[
+ \Theta\Omega=\operatorname{id}_{\Homc(I,J)},
+ \qquad \Omega\Theta=\operatorname{id}_{\Homc_{\mathcal P}(I,J)}.
+\]
+Their images are therefore full. Under this transport, the source witness family at \(i\) and the reconstructed principal set obey
+\[
+ j_J[\{B\in\mathfrak P_{\mathrm f}(J):i\in g(B)\}]=\mathcal F_i(\Theta(g)),
+\]
+\[
+ j_J\!\left(\bigcap\{B\in\mathfrak P_{\mathrm f}(J):i\in g(B)\}\right)=S_i(\Theta(g)).
+\]
+These follow by substitution into the definitions, since \(j_I\) and \(k_J\) preserve the underlying subsets. Thus the intersections, their principal generators, and the recovered functions agree point by point. The source parameters are transported by \(I_{\rm source}=I\) and \(I'_{\rm source}=J\); no reversal of their underlying orders is involved in this notation map.
+
+The handwritten lemma appears on manuscript page 49 of the Montpellier item with shelfmark 156-6 \cite{C4LowerGrothendieck1566}. Hua's published Section 85 contains a typed statement and a complete written proof using the intersection of all lower-set witnesses and then their decomposition into principal lower sets \cite[Section 85]{IS_Hua}. The maps just proved identify its poset instance with the theorem here and identify its written construction with \eqref{eq:witnesses}--\eqref{eq:reconstruct}.
+
+\section{The exact relation with preorder formulations}
+
+A preorder is a reflexive and transitive relation. For a preordered set \(P\), the notation \(\Down(P)\) uses exactly the lower-subset predicate of the first section; closure under arbitrary unions and intersections follows from that predicate by the same membership argument. The notation \(\Mon(P,R)\) means all functions preserving the two given preorders. Write \(\Homc_{\mathrm{pre}}(P,R)\) for all functions \(\Down(R)\to\Down(P)\) preserving every union and intersection, including both empty operations. For posets the identity functions on the underlying maps give inverse bijections \(\Homc_{\mathrm{pre}}(P,R)\leftrightarrow\Homc(P,R)\), because the defining predicates coincide.
+
+For a preordered set \(P\), put \(x\sim y\) when both \(x\leq y\) and \(y\leq x\), and let \(Q(P)\) be the set of equivalence classes. Reflexivity, symmetry, and transitivity of \(\sim\) follow respectively from reflexivity, the symmetric definition, and transitivity of the preorder. The relation \([x]\leq[y]\) defined by \(x\leq y\) is well-defined: replacing either representative uses transitivity and both inequalities defining equivalence. It is reflexive and transitive, and inequalities in both directions give equality of classes. Thus \(Q(P)\) is a poset. Write \(\pi_P:P\to Q(P)\), \(\pi_P(x)=[x]\), for the quotient function.
+
+Every lower subset of \(P\) is a union of equivalence classes. Therefore the maps
+\[
+ \begin{aligned}
+ a_P&:\Down(Q(P))\to\Down(P),&E&\mapsto \pi_P^{-1}(E),\\
+ b_P&:\Down(P)\to\Down(Q(P)),&D&\mapsto \pi_P[D]
+ \end{aligned}
+\]
+are well-defined. Lowerness of \(\pi_P[D]\) follows by representing a smaller class and using the lowerness of \(D\). Surjectivity of \(\pi_P\) gives \(b_Pa_P(E)=E\); saturation of \(D\) gives \(a_Pb_P(D)=D\). Both maps have full images. The map \(a_P\) preserves all unions and intersections as an inverse image; its inverse \(b_P\) preserves them too, since applying the injective map \(a_P\) to either proposed preservation identity gives that identity. This includes both empty operations.
+
+For a preordered \(I\) and a partially ordered \(J\), a monotone function \(f:I\to J\) is constant on equivalence classes: equivalent arguments give inequalities in both directions between their values. Hence the functions
+\[
+ \Mon(I,J)\to\Mon(Q(I),J),\quad f\mapsto([i]\mapsto f(i)),
+\]
+\[
+ \Mon(Q(I),J)\to\Mon(I,J),\quad h\mapsto h\circ\pi_I
+\]
+are well-defined with full images and are inverse in both orders by evaluation. The complete-homomorphism transports have the exact types
+\[
+ \Homc_{\mathrm{pre}}(I,J)\longrightarrow\Homc(Q(I),J),\quad u\longmapsto b_I\circ u,
+\]
+\[
+ \Homc(Q(I),J)\longrightarrow\Homc_{\mathrm{pre}}(I,J),\quad v\longmapsto a_I\circ v.
+\]
+Their images are full and their two inverse identities follow from those of \(a_I,b_I\). For \(D\in\Down(J)\), the equality
+\[
+ f^{-1}(D)=a_I(h^{-1}(D))\qquad(f=h\circ\pi_I)
+\]
+shows that these transports commute with inverse image. This proves the source-preorder extension found in Hua's statement with an ordered target, and gives its exact relation to the original poset theorem.
+
+For two preorders, their lower sets still determine a unique map on the quotient posets. The maps
+\[
+ \Homc_{\mathrm{pre}}(I,J)\to\Homc(Q(I),Q(J)),\quad u\mapsto b_I\circ u\circ a_J,
+\]
+\[
+ \Homc(Q(I),Q(J))\to\Homc_{\mathrm{pre}}(I,J),\quad v\mapsto a_I\circ v\circ b_J
+\]
+have full images and both inverse identities, by canceling the adjacent inverse pairs \(a_I,b_I\) and \(a_J,b_J\). For \(u\in\Homc_{\mathrm{pre}}(I,J)\), define
+\[
+ \bar u=b_I\circ u\circ a_J:\Down(Q(J))\to\Down(Q(I)),
+ \qquad \bar f=\Psi_{Q(I),Q(J)}(\bar u).
+\]
+For any monotone \(f:I\to J\), the equality \(f^{-1}=u\) is equivalent to
+\begin{equation}\label{eq:lift-fibre}
+ \pi_J\circ f=\bar f\circ \pi_I.
+\end{equation}
+For the forward implication and every \(E\in\Down(Q(J))\), the equality \(f^{-1}=u\) gives
+\[
+ \begin{aligned}
+ (\pi_J\circ f)^{-1}(E)
+ &=u(a_J(E))=a_I\bigl(\bar u(E)\bigr)\\
+ &=a_I\bigl(\bar f^{-1}(E)\bigr)
+ =(\bar f\circ \pi_I)^{-1}(E).
+ \end{aligned}
+\]
+The source-preorder extension already proved, with target poset \(Q(J)\), gives \eqref{eq:lift-fibre}. Conversely, each \(D\in\Down(J)\) equals \(a_J(b_J(D))\); equation \eqref{eq:lift-fibre} gives
+\[
+ \begin{aligned}
+ f^{-1}(D)
+ &=(\pi_J\circ f)^{-1}(b_J(D))
+ =a_I\bigl(\bar f^{-1}(b_J(D))\bigr)\\
+ &=a_I\bigl(\bar u(b_J(D))\bigr)=u(D).
+ \end{aligned}
+\]
+
+Define the fibre and the set of tuples by
+\[
+ \mathcal F(u)=\{f\in\Mon(I,J):f^{-1}=u\},
+ \qquad
+ \mathcal T(u)=\prod_{i\in I}\pi_J^{-1}(\{\bar f(\pi_I(i))\}).
+\]
+The map \(X_u:\mathcal F(u)\to\mathcal T(u)\) sends \(f\) to \((f(i))_{i\in I}\); the map \(Y_u:\mathcal T(u)\to\mathcal F(u)\) sends \((y_i)_{i\in I}\) to \(i\mapsto y_i\). This function is monotone because \(i\leq i'\) gives \([y_i]\leq[y_{i'}]\), which is exactly \(y_i\leq_J y_{i'}\) by the definition of the quotient order. Both inverse identities are pointwise equalities, so both images are their full codomains. For \(I=\varnothing\), the product consists of the empty tuple and the fibre consists of the empty function. This describes the exact set of lifts without asserting a simultaneous choice of representatives.
+
+The uniqueness failure for a preorder target is witnessed by the two-element preorder \(P=\{p,q\}\) with every ordered pair related. Its only lower sets are \(\varnothing\) and \(P\). The identity function and the transposition of \(p,q\) are distinct monotone functions \(P\to P\), and both have the identity as their inverse-image map on \(\Down(P)\). Their quotient maps on the one-element poset \(Q(P)\) are equal, as the preceding fibre formula also verifies.
+
+\endgroup

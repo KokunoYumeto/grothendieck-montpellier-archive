@@ -1,0 +1,19 @@
+% Removable passage layer written for TOME_II_B, 5 December 2026.
+% Source excerpts are generated from the supplied edition by its fill_his.py.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{hislayer}[2026/12/05 TOME II B two-edition layer]
+\newif\ifhislayer
+\DeclareOption{on}{\hislayertrue}
+\ProcessOptions\relax
+\RequirePackage{environ}
+\ifhislayer
+  \RequirePackage[reading]{archive}
+\fi
+\NewEnviron{withouthis}{\ifhislayer\else\BODY\fi}
+\newcommand{\hispassage}[1]{\ifhislayer\IfFileExists{his/#1.tex}{\input{his/#1.tex}}{\PackageError{hislayer}{Missing passage #1}{Run the passage generator.}}\fi}
+\newcommand{\hisneedspace}{\par\begingroup\dimen@=\dimexpr\pagegoal-\pagetotal\relax\ifdim\dimen@<6\baselineskip\newpage\fi\endgroup}
+\newenvironment{hisblock}[1]{\hisneedspace\medskip\noindent\textit{#1}\par\nobreak\smallskip\begingroup\small\emergencystretch=3em\relax}{\par\endgroup\medskip}
+\newenvironment{hisfrench}{\par\noindent\ignorespaces}{\par}
+\newenvironment{hisenglish}{\par\smallskip\noindent\ignorespaces}{\par}
+\newenvironment{hiscommentary}{\par\smallskip\noindent\textit{Commentary.}\ }{\par\medskip}
+\endinput

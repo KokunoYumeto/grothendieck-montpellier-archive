@@ -1,0 +1,19 @@
+% Bind the page number to the first line of the text.
+% Proofs and unnumbered paragraphs also need their own destinations.
+\makeatletter
+\newcommand{\BindHeading}[1]{\expandafter\def\csname series@at@#1\endcsname{\leavevmode}}
+\newcommand{\BindParagraph}[1]{\expandafter\def\csname series@at@#1\endcsname{\leavevmode\phantomsection}}
+\protected\def\SeriesPageLabel#1{%
+  \ifcsname series@at@#1\endcsname
+    \csname series@at@#1\endcsname
+    \SeriesOriginalLabel{#1}\expandafter\ignorespaces
+  \else
+    \SeriesOriginalLabel{#1}%
+  \fi}
+\AddToHook{begindocument/end}{\let\SeriesOriginalLabel\label\let\label\SeriesPageLabel}
+\makeatother
+\BindParagraph{igusa:graph:proof}
+\BindParagraph{igusa:hulls:proof}
+\BindParagraph{igusa:infinitesimal-obstruction:proof}
+\BindParagraph{prop-der-dual-restricted:proof}
+\BindParagraph{prop-der-mixed-codimension:proof}

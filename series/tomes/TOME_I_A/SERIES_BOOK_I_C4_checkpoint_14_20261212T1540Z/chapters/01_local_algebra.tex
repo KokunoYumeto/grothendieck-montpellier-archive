@@ -1,0 +1,160 @@
+\providecommand{\Tor}{\operatorname{Tor}}
+\providecommand{\Ext}{\operatorname{Ext}}
+\providecommand{\Hom}{\operatorname{Hom}}
+\providecommand{\Exal}{\operatorname{Exal}}
+\providecommand{\Der}{\operatorname{Der}}
+\providecommand{\m}{\mathfrak m}
+\providecommand{\n}{\mathfrak n}
+\providecommand{\aI}{\mathfrak a}
+
+\chapter{Local algebra and complete presentations}
+\section{Completion and residue-field equations}
+\emph{Methods: Koszul complexes with their transition maps,
+fibrewise regular sequences, nilpotent filtrations and Bass modules.}
+
+Pierre Deligne's letter to Grothendieck of 17 October 1966,
+Montpellier cote~23, scans~060--065, asks for the local Tor comparison
+and states the Artinian lifting problem for algebraic residue fields
+\citep{letter}. The full nonlocal Tor comparison below retains the
+canonical quotient-induced map. The two classes of local bases in the
+second theorem distinguish universal flatness from universal freeness.
+The perfect-ring and sequence-module ingredients are due to Hyman Bass
+\citep[Theorem~P and \S\S1--2]{bass}; the source-aware reconstruction
+retains that credit. The two-filtration and nilpotent-base arguments in
+the antecedent CC0 work include the recorded contributions of Claude
+Opus~5.5 (Anthropic), effort max. Separate GPT-6 Astra (OpenAI), ChatGPT
+Pro-mode reconstructions and comparisons are preserved in the check records.
+
+A system $\{V_r\}$ is pro-zero if, for every $r$, some later
+transition $V_s\to V_r$ is zero. A levelwise map is a pro-isomorphism
+if its kernel and cokernel systems are pro-zero.
+
+\begin{theorem}[Deligne's completion comparison]\label{theorem-deligne-tor}
+Let $A\to B$ be any homomorphism of Noetherian rings, let $\aI\subset A$ be an ideal, $N$ a finite $A$-module and $M$ a finite $B$-module. For every $p\ge0$ the quotient maps of $N$ induce a pro-isomorphism of $B$-modules
+\[
+ \{\Tor^A_p(N,M)/\aI^r\Tor^A_p(N,M)\}_r
+ \longrightarrow \{\Tor^A_p(N/\aI^rN,M)\}_r .
+\]
+The inverse limit on the right is the $\aI$-adic completion of $\Tor^A_p(N,M)$.
+\end{theorem}
+% C2 LIBRARY START theorem-deligne-tor
+\noindent{\footnotesize Library 767.1.}\par
+% C2 LIBRARY END
+
+\subsection{The two Koszul filtrations}
+We prove the comparison at the level of its transition maps. For a finite sequence $x=(x_1,\ldots,x_d)$ in a ring $R$ set $I_r(x)=(x_1^r,\ldots,x_d^r)$, and write $K_r(H)$ for the homological Koszul complex on these powers with coefficients in $H$. From level $s$ to $r\le s$ the basis vector $e_i$ maps to $x_i^{s-r}e_i$ and the map in degree zero is the identity.
+
+\paragraph{The Koszul calculation.}
+If $R$ is Noetherian and $H$ finite over $R$, the systems $H_i(K_r(H))$ are pro-zero for $i>0$.
+
+\begin{proof}
+This is also the Koszul form of \cite[Tags 0911, 0921]{Stacks}. To specify the maps on coefficients, induct on $d$, starting with the empty sequence. Let $y=x_d$ and let $C_r$ use just the first $d-1$ generators. The cone of multiplication by $y^r$ gives
+\[
+0\to H_i(C_r)/y^r H_i(C_r)\to H_i(K_r(H))
+ \to H_{i-1}(C_r)[y^r]\to0 .
+\]
+For the right map from level $s$ to $r$, follow the coefficient transition by multiplication by $y^{s-r}$. Induction treats both ends for $i>1$ and the left end for $i=1$. In the remaining term put $Q_r=H_0(C_r)$. The ascending chain $\ker(y^n:Q_r\to Q_r)$ stabilizes, say at $c$. The image of an element of $Q_s[y^s]$ in $Q_r$ is $y$-power torsion. It is killed by $y^{s-r}$ once $s\ge r+c$. In a short exact sequence with pro-zero ends a composite of two suitably late transitions kills the middle, which proves the assertion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{theorem-deligne-tor}]
+The zero ideal is immediate; choose generators $x_1,\dots,x_d$ otherwise. Take a resolution $F_\bullet\to N$ by finite free $A$-modules, in nonnegative homological degrees, and put $L=F_\bullet\otimes_A M$. Its homology is finite over $B$. Filter the total complex $K_r(A)\otimes_A L$ by Koszul degree. Its second page has entries
+\[
+ E^2_{ij}=H_i(K_r(H_j(L)))\,,\qquad 0\le i\le d ,
+\]
+where the Koszul differential uses the images of $x$ in $B$. By the preceding Koszul calculation every column except the zeroth is pro-zero. Every subquotient of such a system is pro-zero. Each differential into column zero therefore has pro-zero image. The filtration of total homology has at most $d+1$ pieces, so its edge map
+\[
+ \{H_p(L)/I_r(x)H_p(L)\}\longrightarrow
+ \{H_p(K_r(A)\otimes_A L)\}
+\]
+has pro-zero kernel and cokernel. The map comes from the inclusion of the degree-zero Koszul component; the powers $x_i^r$ act null-homotopically in the Koszul complex.
+
+For the other filtration let $T_r=K_r(A)\otimes_A F_\bullet$ and choose a free resolution $P_\bullet\to M$ over $A$. The first-quadrant double complex $T_r\otimes_A P_\bullet$ has total homology $H_*(T_r\otimes_A M)$ by flatness of the terms of $T_r$. Filtering by the resolution degree gives
+\[
+ {}'E^2_{ij}=\Tor_i^A(H_j(T_r),M).
+\]
+Bounded freeness of $K_r(A)$ identifies $H_j(T_r)$ with $H_j(K_r(N))$. This is zero for $j>d$ and pro-zero for $j>0$ by the preceding Koszul calculation over $A$. Applying the functor $\Tor_i^A(-,M)$ preserves zero transitions. As above only finitely many filtration pieces or differentials affect a fixed total degree. The edge map induced by $T_r\to H_0(T_r)$ gives a pro-isomorphism
+\[
+  \{H_p(T_r\otimes_A M)\}
+  \longrightarrow \{\Tor_p^A(N/I_r(x)N,M)\}.
+\]
+All maps are natural in $M$, hence respect the $B$-action (lift its endomorphisms to $P_\bullet$ up to homotopy). The composite of the two edge maps is induced by $F_\bullet\to T_r\to N/I_r(x)N$, which resolves the given quotient map on $N$. Finally $\aI^{d(r-1)+1}\subset I_r(x)\subset\aI^r$ by counting exponents. These inclusions identify the two systems of quotients, and taking inverse limits of a pro-isomorphism gives the completion identity.
+\end{proof}
+
+\begin{corollary}[The direct positive-Tor reduction]\label{cor:deligne-direct-prozero}
+Let $A\to B$ be a homomorphism of Noetherian rings, let $\aI\subset A$
+be an ideal, and let $M$ be a finite $B$-module. For every $p>0$ and
+every $r\geq1$ there is $s\geq r$ such that the map
+\[
+ \Tor_p^A(A/\aI^s,M)\longrightarrow\Tor_p^A(A/\aI^r,M)
+\]
+induced by the quotient $A/\aI^s\to A/\aI^r$ is zero. In particular
+this holds for the local Noetherian setting and the reduction $M=B$
+in Deligne's letter.
+\end{corollary}
+\begin{proof}
+Set $N=A$ in Theorem~\ref{theorem-deligne-tor}. For $p>0$ the source
+pro-system is zero, since $A$ is free over itself. The target is
+therefore pro-zero, which means exactly the quantified vanishing
+of the stated quotient-induced transition maps. This also follows
+from the comparison of systems (1) and (4) in the Stacks Project,
+Remark~51.21.9, Tag~0GA5: use its $P\to A$ for the present $A\to B$
+and its finite coefficient module for $M$. Positive homology of
+system (1), concentrated in degree zero, vanishes. Neither argument
+asserts that the individual Tor groups vanish. The example below
+shows why the transition maps are indispensable.
+\end{proof}
+
+\paragraph{The transition maps matter.}
+For $A=B=k[t]$, $\aI=(t)$, $N=A$ and $M=k=A/(t)$, the individual groups $\Tor_1^A(A/(t^r),k)$ are all $k$. In the two-term resolution with differential $t^r$, a transition $s>r$ is multiplication by $t^{s-r}$ in degree one. After tensoring with $k$ it is zero. The canonical comparison in Theorem~\ref{theorem-deligne-tor} need not be an isomorphism at any common index. Finiteness on the coefficient side also matters: with $M=\bigoplus_{j\ge1}A/(t^j)$, the summand $j=s$ carries $1$ to $t^{s-r}\ne0$ for each $s\ge r$. Thus the higher Tor system in that case is not pro-zero.
+
+
+\subsection{Universal lifting of field equations}
+A \emph{triangular presentation} of a field $K/k$ here has a well-ordered family of generators $u_\alpha$, each algebraic over its predecessors. The relation $g_\alpha$ is its monic minimal polynomial over the field of the predecessors, with the coefficients represented by polynomials in them. A generator already in the preceding field is permitted. An ideal is \emph{nil} if every element is nilpotent, and \emph{T-nilpotent} if every sequence of its elements has a zero finite initial product.
+
+\begin{theorem}[Lifting residue-field equations]\label{theorem-deligne-fields}
+Every algebraic extension $K/k$ admits a triangular presentation. Fix any such presentation and a local ring $(A,\m)$ with a chosen isomorphism $A/\m\simeq k$. Choose an arbitrary lift $f_\alpha\in A[T_\beta\mid\beta<\lambda]$ of each equation, allowing variables of any index. For a fixed local ring $(A,\m,k)$, all such lifted algebras, for every triangular presentation of every algebraic extension of $k$, are flat over $A$ if and only if $A_{\mathfrak p}$ is a field for every prime $\mathfrak p\ne\m$. For necessity it suffices to test the presentation $k=k[X,Y]/(X,Y)$. If $\m$ is nil, the quotient by each finite set of lifted equations in the full polynomial ring is free over $A$, with the usual reduced monomials as basis.
+
+All the lifted algebras above are free over $A$ if and only if $\m$ is T-nilpotent. It is enough to test all lifts of the countable presentation of $k$ by the equations $T_i=0$ for $i\ge1$.
+\end{theorem}
+% C2 LIBRARY START theorem-deligne-fields
+\noindent{\footnotesize Library 767.2.}\par
+% C2 LIBRARY END
+
+\subsection{Proof of the field-equation criterion}
+Here we separate two issues which coincide over Artinian local rings: the flatness of a lifted algebra and the existence of a basis for its underlying module.
+
+\begin{proof}[Proof of Theorem~\ref{theorem-deligne-fields}]
+Well-order a set of field generators $(u_\alpha)_{\alpha<\lambda}$ of $K/k$. The algebra generated by any subset is a field: every element belongs to a finite-dimensional intermediate field generated by a finite subset. The monic minimal polynomial of $u_\alpha$ over $k[u_\beta:\beta<\alpha]$ therefore has coefficients represented by polynomials in earlier $T_\beta$. Call the resulting polynomial $g_\alpha$. Transfinite induction identifies the quotient at stage $\alpha$ with $k[u_\beta:\beta<\alpha]$. Successor stages use division by a monic polynomial; at limit stages every polynomial and every membership expression uses finitely many variables and relations. This gives the claimed presentation.
+
+Fix a finite set $S$ of indices. Include the indices in $S$ and all variables occurring in the chosen $g_\alpha,f_\alpha$ for $\alpha\in S$ in a finite set $W$. Put $P=A[T_\beta:\beta\in W]$, $Q=P/(f_\alpha:\alpha\in S)$. The quotient in the full polynomial ring is a polynomial algebra over $Q$. To show $Q$ flat, consider a prime $\mathfrak q$ of $P$ containing the chosen equations, over $\mathfrak p$ of $A$. When $\mathfrak p\ne\m$, $Q_{\mathfrak q}$ is a module over the field $A_{\mathfrak p}$ under our hypothesis. When $\mathfrak p=\m$, the local map $A\to P_{\mathfrak q}$ is flat and essentially of finite presentation. In the closed fibre, order the indices of $S$ increasingly and start with the variables in $W\setminus S$ as coefficient variables. The successive equations are monic in their own variables. They form a regular sequence in the polynomial ring over $k$, and also in its localization at $\mathfrak q/\m P$, since that prime contains all the equations. The fibrewise regular-sequence lemma~\cite[Tag 0470]{Stacks} gives flatness of $Q_{\mathfrak q}$ over $A$. Flatness can be checked at all source and target primes. This gives flatness of every finite quotient and hence of their filtered colimit.
+
+Conversely, test flatness for the presentation $k=k[X,Y]/(X,Y)$. For $a,b\in\m$ lift the equations to $X(1+aX)$ and $Y(1+aX)+bX$. The ideals generated by $X$ and $1+aX$ are comaximal. The Chinese remainder theorem identifies their lifted quotient algebra with
+\[
+ A\times \big(A[1/a]/bA[1/a]\big)[Y].
+\]
+Indeed on the first component $X=Y=0$; on the second $a$ is invertible and $X=-1/a$. If this algebra is flat, then its second component and its constant polynomials are flat, being module summands. Thus $A[1/a]/bA[1/a]$ is flat over $A[1/a]$ for all $a,b\in\m$. Fix a prime $\mathfrak p\ne\m$ and take $a\in\m\setminus\mathfrak p$. For $b\in\mathfrak p$, the quotient $A_{\mathfrak p}/bA_{\mathfrak p}$ is flat. Tensoring $bA_{\mathfrak p}\hookrightarrow A_{\mathfrak p}$ with that quotient gives $bA_{\mathfrak p}=b^2A_{\mathfrak p}$. As $b$ is in the maximal ideal, Nakayama gives $bA_{\mathfrak p}=0$. This holds for every $b\in\mathfrak p$, so $A_{\mathfrak p}$ is a field.
+
+We now prove the basis assertion, which contains more information than flatness of a finite quotient. Suppose $\m$ is nil. For each $\alpha\in S$ choose a monic triangular lift $h_\alpha$ of $g_\alpha$ to $A$. Let $D$ be generated by the coefficients of all the differences $f_\alpha-h_\alpha$ for $\alpha\in S$. There are finitely many coefficients. As each is nilpotent, $D^c=0$ for some $c$ (for generators with nilpotence exponents $c_j$, one can use $1+\sum_j(c_j-1)$). Work modulo $D$. Treat variables whose indices are outside $S$ as coefficient variables and adjoin the remaining variables in order. Division by each $h_\alpha$ shows that the quotient has a basis over $A/D$ consisting of the monomials with $T_\alpha$-degree less than $\deg_{T_\alpha}g_\alpha$ for $\alpha\in S$. Moreover the successive monic equations act injectively on polynomial modules with coefficients in \emph{any} $A/D$-module: their leading terms have coefficient one. At every step, division gives the same direct sum description with that coefficient module. The cone description of adjoining an element to a Koszul sequence now implies that $K(f_\alpha:\alpha\in S)\otimes_A V$ is exact in positive degrees for every $A/D$-module $V$.
+
+For arbitrary $A$-modules $V$, the filtration by the $D^iV$ has finitely many factors killed by $D$. Each term of the Koszul complex is free over $A$, so the long exact sequences in homology give the same vanishing for all $V$. With $V=A$ this complex is a free resolution of the quotient $Q_S$. With varying $V$ it follows that $Q_S$ is flat. Lift the reduced monomial basis itself to $Q_S$ to get a map $F\to Q_S$ from the free $A$-module on these monomials. Reduction modulo $D$ is an isomorphism. The cokernel equals $D$ times itself, hence is zero by nilpotence. Since $Q_S$ is flat, the kernel too reduces to zero and vanishes by the same argument. This proves the finite-subfamily claim. The quotient by all the equations is the filtered colimit of the $Q_S$, and is flat.
+
+Suppose next that $\m$ is T-nilpotent. In particular every element of $\m$ is nilpotent. Bass's Theorem~P~\cite{bass} says in this case that every flat $A$-module is projective. Projective modules over a local ring are free \cite[Tag 0593]{Stacks}, without a rank bound. This proves the universal freeness assertion under T-nilpotence.
+
+Conversely suppose there exists a sequence $a_1,a_2,\dots\in\m$ with all initial products nonzero. Take $K=k$, let $u_i=0$ and lift its countably many equations to $T_i-a_iT_{i+1}$. Write $S$ for the quotient. Eliminating the first $j-1$ variables gives
+\[
+ S=\varinjlim_j A[X_j],\qquad X_j\longmapsto a_jX_{j+1}.
+\]
+This algebra is flat over $A$. Its augmentation $S\to A$ has a nonzero kernel: the image of $X_1$ at stage $j+1$ is $(a_1\cdots a_j)X_{j+1}$, nonzero for every $j$. On the other hand $S/\m S=k$ with basis the class of $1$. If $S$ were $A$-free it would have rank one. Writing $1$ in any basis of that free module gives a coefficient outside $\m$, hence a unit. Thus $1$ generates $S$ over $A$ and the augmentation would have zero kernel. This contradiction proves necessity, using only the indicated countable presentation.
+\end{proof}
+
+\paragraph{A nil, non-T-nilpotent base.}
+For $A=k[a_1,a_2,\ldots]/(a_i^2:i\ge1)$ the maximal ideal is nil: each of its elements belongs to the nilpotent augmentation ideal of a finite-variable subalgebra. The squarefree monomials form a $k$-basis, so $a_1\cdots a_j$ is nonzero for every $j$. The last construction in Theorem~\ref{theorem-deligne-fields} therefore gives an explicit flat, nonfree lift over a ring with nil maximal ideal.
+
+
+\paragraph{A nonflat two-equation lift.}
+The nil hypothesis also has content for flatness. Put $A=k[s,t]_{(s,t)}$ and lift the two equations $X=Y=0$ for $k/k$ to
+\[
+ X(1+tX),\qquad Y(1+tX)+sX .
+\]
+The ideals $(X)$ and $(1+tX)$ are comaximal. In the first factor the second equation sets $Y=0$. In the second, $t$ is invertible and $X=-1/t$, so the resulting algebra is $A\times (A[1/t]/sA[1/t])[Y]$. Its second factor is nonzero and killed by the nonzero divisor $s$ of $A$. This lift is not $A$-flat. A local base without the nil hypothesis can thus fail even for two linear residual equations.
+

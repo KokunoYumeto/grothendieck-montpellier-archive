@@ -1,0 +1,591 @@
+% Additive continuation for TA-I01116 / D12-623.
+% Frozen derivations, source comparisons and exact controls are separate records.
+\section{Level-two groups over a general base}
+\label{sec:ch04-level-two-general-base}
+
+Fix a prime \(p\), and put \(\Lambda_2=\ZZ/p^2\ZZ\).
+All group schemes are commutative and all sheaves are on the
+fppf site. For a sheaf killed by \(p^2\), coefficient flatness
+over \(\Lambda_2\) means \(A[p]=pA\), the level-two case of
+Proposition~\ref{prop:ch04-tate-criterion}.
+Flatness over the base scheme is a separate condition.
+
+\sourceplace{129}{106--108}
+\resultstatus{Origin: refines the manuscript's level-two diagram
+and criterion using classical finite-flat quotient theory.
+Statement faithfulness: the two quotient maps are typed separately;
+rank and closure hypotheses are explicit. AI verification:
+two same-model statement-led derivations were frozen separately,
+with prior exposure to the DVR proof and manuscript diagrams
+disclosed; exact source comparison and finite-algebra controls
+followed. Formal verification: none. Human review: none recorded.}
+
+The finite-flat inputs used below are the Stacks Project,
+Proposition~39.23.9, Tag~03BM, and Lemma~37.16.4, Tag~039E
+\citep{TomeACh04Stacks03BM,TomeACh04Stacks039E}.
+The first represents the affine finite-flat equivalence relation;
+the second passes from fibrewise flatness to flatness when the
+source is flat and locally of finite presentation over the base.
+Neither statement requires a noetherian base.
+
+\subsection{The two defects as sheaves}
+
+\begin{proposition}[Two defect sequences]
+\label{prop:ch04-general-two-defects}
+Let \(G_2\) be an abelian sheaf killed by \(p^2\), with
+\[
+ G_1=G_2[p]=pG_2.
+\]
+Suppose that \(H_1\subseteq G_1\) and \(H_2\subseteq G_2\)
+satisfy \(pH_2\subseteq H_1\subseteq H_2\). Put
+\[
+ Q_i=G_i/H_i,\quad
+ j:Q_1\longrightarrow Q_2,\quad
+ \bar p:Q_2\twoheadrightarrow Q_1,\quad
+ f:H_2/H_1\longrightarrow H_1,
+\]
+where \(f\) and \(\bar p\) are induced by multiplication by
+\(p\). Define the sheaves
+\[
+ D=(H_2\cap G_1)/H_1=\ker f=\ker j,\qquad
+ E=H_1/pH_2=\operatorname{coker}f,\qquad
+ L=\ker\bar p.
+\]
+Then
+\begin{align}
+ 0&\longrightarrow D\longrightarrow Q_1
+   \longrightarrow L\longrightarrow E\longrightarrow0,
+ \label{eq:ch04-general-defect-L}\\
+ 0&\longrightarrow E\longrightarrow Q_2[p]/pQ_2
+   \longrightarrow D\longrightarrow0.
+ \label{eq:ch04-general-defect-tate}
+\end{align}
+There is a canonical isomorphism
+\begin{equation}
+ Q_2[p]/pQ_2 \xrightarrow{\ \sim\ } H_2[p]/pH_2.
+ \label{eq:ch04-general-connecting}
+\end{equation}
+In particular, \(H_2\) is coefficient-flat if and only if
+\(Q_2\) is coefficient-flat, and either assertion is
+equivalent to \(D=E=0\).
+\end{proposition}
+
+\begin{proof}
+The map \(\bar p\) is epic because \(p:G_2\to G_1\) is
+epic, and
+\[
+ j\bar p=p_{Q_2},\qquad \bar p j=0.
+\]
+The inverse image of zero under \(G_1\to G_2/H_2\) is
+\(G_1\cap H_2=H_2[p]\). This gives both formulas for
+\(D\); the formula for \(E\) follows directly from \(f\).
+
+For a section of \(L\), choose locally a lift \(g\in G_2\).
+Then \(pg\in H_1\), and its class modulo \(pH_2\) is
+independent of the lift. The resulting map \(L\to E\) is
+epic: every section of \(H_1\subseteq G_1=pG_2\) is locally
+of the form \(pg\). Its kernel consists of classes for which
+\(pg=ph\) with \(h\in H_2\). Then \(g-h\in G_1\), so
+this kernel is \(\im j\). This proves
+\eqref{eq:ch04-general-defect-L}.
+
+The restriction of \(\bar p\) maps \(Q_2[p]\) epimorphically
+onto \(D=\ker j\): a lift under \(\bar p\) of a section of
+\(D\) is killed by \(p=j\bar p\). Its kernel is \(L\).
+Since \(\im j=pQ_2\), division by this common subsheaf
+gives \eqref{eq:ch04-general-defect-tate}.
+
+For the connecting map, lift \(q\in Q_2[p]\) locally to
+\(g\in G_2\), and send its class to \(pg\bmod pH_2\).
+Here \(pg\in H_2[p]\). A different lift changes this by
+\(pH_2\), and adding a member of \(pQ_2\) to \(q\)
+does not change it, since \(p^2G_2=0\).
+Every \(h\in H_2[p]\subseteq G_1\) is locally \(pg\), so
+the map is onto. If \(pg=ph\) for \(h\in H_2\), then
+\(g-h\in G_1=pG_2\), and the class of \(q\) belongs to
+\(pQ_2\). This proves injectivity and
+\eqref{eq:ch04-general-connecting}.
+Finally, the filtration
+\(pH_2\subseteq H_1\subseteq H_2[p]\) has successive
+quotients \(E,D\). Its total quotient vanishes exactly
+when both do.
+\end{proof}
+
+No representability of \(D\) or \(E\) was used. In particular,
+the displayed defect is the kernel of \(j\), whereas
+\(L\) is the kernel of the different map \(\bar p\).
+The map \(Q_1\to L\) has kernel \(D\) and cokernel \(E\).
+The map \(Q_1\to Q_2[p]\) has kernel \(D\), and is epic
+exactly when \(D=E=0\).
+
+\subsection{Finite locally free flags}
+
+\begin{lemma}[Finite-flat preliminaries and equal ranks]
+\label{lem:ch04-general-finite-flat}
+Let \(S\) be any scheme.
+\begin{enumerate}
+\item If \(G_2/S\) is finite locally free and coefficient-flat
+over \(\Lambda_2\), then \(G_1=G_2[p]\) is finite locally
+free, and \(p:G_2\to G_1\) is finite locally free and
+surjective.
+\item The fppf quotient of a finite locally free group scheme
+by a finite locally free closed subgroup is represented by
+a finite locally free group scheme.
+\item A homomorphism between finite locally free group schemes
+of the same rank is monic if and only if it is epic as an
+fppf sheaf, and either condition makes it an isomorphism.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For the second assertion, work locally on an affine base.
+The subgroup action is a finite locally free equivalence
+relation, so Tag~03BM represents its quotient \(Q\), with
+the original group \(G\to Q\) finite locally free and
+surjective. Flatness and local finite presentation of \(Q\)
+over \(S\) descend along this cover. The quotient is affine,
+and its coordinate ring is a subring of the finite
+coordinate algebra of \(G\); it is therefore integral over
+the base. Being also of finite type, it is finite.
+Thus \(Q/S\) is finite locally free. The local quotients
+glue because they represent the same sheaf.
+
+For the first assertion, \(G_1\) is finite and finitely
+presented, and coefficient flatness makes \(p:G_2\to G_1\)
+an fppf epimorphism. On a geometric fibre, every finite
+group scheme and its kernel are flat over the field.
+The quotient assertion just proved therefore makes the
+fibre map faithfully flat. Tag~039E now applies: \(G_2\)
+is flat and locally of finite presentation over \(S\), and
+\(G_1\) is locally of finite type. Consequently \(p\) is
+flat, and its surjectivity makes \(G_1/S\) flat as well.
+The stated finite-presentation properties give finite local
+freeness.
+
+A monomorphism in the third assertion is a finite
+monomorphism, hence a closed immersion
+\citep[Tag~03BB, Lemma~29.45.15]{TomeACh04Stacks03BB}.
+Its coordinate map is a surjection between locally free
+modules of the same rank and is therefore invertible.
+For an fppf epimorphism, pass to any geometric fibre.
+The coordinate map there is injective: a function whose
+pullback vanishes vanishes after an fppf cover of the target
+on which the identity section lifts. Equal finite dimensions
+make this injection an isomorphism. The original map between
+locally free coordinate modules is consequently an isomorphism
+on every fibre, hence is an isomorphism. This argument makes
+no prior flatness assumption on its kernel over \(S\).
+\end{proof}
+
+\begin{theorem}[The balanced-rank criterion]
+\label{thm:ch04-level-two-balanced}
+Let \(S\) be any scheme, let \(G_2/S\) be finite locally
+free and coefficient-flat over \(\Lambda_2\), and put
+\(G_1=G_2[p]\).
+Let \(H_i\subseteq G_i\) be finite locally free closed
+subgroup schemes satisfying
+\[
+ pH_2\subseteq H_1\subseteq H_2,\qquad
+ \operatorname{rk}_S H_2=(\operatorname{rk}_S H_1)^2.
+ \tag{R}
+\]
+Use the maps and quotients of
+Proposition~\ref{prop:ch04-general-two-defects}.
+The following seven conditions are equivalent:
+\begin{enumerate}
+\item[\((a)\)] \(H_1=H_2\cap G_1\).
+\item[\((c)\)] \(H_2\) is coefficient-flat over \(\Lambda_2\).
+\item[\((d)\)] \(f:H_2/H_1\to H_1\) is monic.
+\item[\((e)\)] \(f:H_2/H_1\to H_1\) is epic.
+\item[\((f)\)] \(p:H_2\to H_1\) is epic.
+\item[\((f^*)\)] \(j:Q_1\to Q_2\) is monic.
+\item[\((c^*)\)] \(Q_2\) is coefficient-flat over \(\Lambda_2\).
+\end{enumerate}
+When they hold, \(j\) identifies
+\[
+ Q_1=Q_2[p]=pQ_2.
+\]
+Each of the natural maps
+\[
+ Q_1\longrightarrow\ker(\bar p:Q_2\to Q_1),\qquad
+ Q_1\longrightarrow Q_2[p]
+\]
+is monic, epic, or invertible exactly under these conditions.
+Here and below, epimorphisms are understood in the fppf
+category of sheaves.
+\end{theorem}
+
+\begin{proof}
+All the subgroup quotients are finite locally free by
+Lemma~\ref{lem:ch04-general-finite-flat}. Rank balance
+makes \(H_2/H_1\) and \(H_1\) have the same rank.
+For \(f\), monicity, epimorphy and invertibility are
+therefore equivalent. Its kernel is \(D\) and its cokernel
+is \(E\), so \(D=0\), \(E=0\), and \(D=E=0\) are now
+equivalent. The conditions \((a),(d),(f^*)\) say \(D=0\);
+\((e),(f)\) say \(E=0\); and the two coefficient-flatness
+conditions say \(D=E=0\).
+
+For the first additional map, monicity is \(D=0\) and
+epimorphy is \(E=0\), by
+\eqref{eq:ch04-general-defect-L}. For the second,
+monicity is again \(D=0\), and epimorphy says
+\(Q_2[p]=pQ_2\), since \(\im j=pQ_2\).
+These all give the same criterion. The identifications follow.
+\end{proof}
+
+\begin{theorem}[Including scheme flatness of the intersection]
+\label{thm:ch04-level-two-eight-general}
+In the preceding setting, rank balance may be replaced by
+the following hypothesis: there is a set of geometric points
+\(\bar s\to S\), meeting every nonempty open-and-closed
+subscheme of \(S\), such that \(H_{2,\bar s}\) is
+coefficient-flat over \(\Lambda_2\).
+Then the seven conditions in
+Theorem~\ref{thm:ch04-level-two-balanced} and the condition
+\[
+ (b)\qquad H_2\cap G_1\text{ is flat over }S
+\]
+are equivalent. A good geometric point on each connected
+component is a sufficient special case.
+\end{theorem}
+
+\begin{proof}
+At each good geometric point, the inclusions
+\[
+ pH_{2,\bar s}\subseteq H_{1,\bar s}
+ \subseteq H_{2,\bar s}[p]
+\]
+force equality. Thus rank balance holds at all these
+points. Its failure locus is open and closed, since ranks
+of finite locally free schemes are locally constant.
+The assumed set of points therefore forces rank balance
+everywhere.
+
+Let \(P=H_2\cap G_1\). This intersection is finite and
+finitely presented over \(S\). If it is flat, it is finite
+locally free. At every good geometric point its rank equals
+that of \(H_1\). The same open-and-closed argument makes
+their ranks equal on all of \(S\). The closed immersion
+\(H_1\to P\) is then an isomorphism by the coordinate-module
+argument of Lemma~\ref{lem:ch04-general-finite-flat}.
+Conversely, \(P=H_1\) makes \(P\) finite locally free.
+This proves \((a)\Longleftrightarrow(b)\).
+\end{proof}
+
+\begin{example}[The rank and good-fibre hypotheses]
+\label{ex:ch04-level-two-missing-hypotheses}
+All groups in these examples are constant group schemes over
+a field, so every stated subgroup and intersection is an
+actual finite locally free group scheme.
+If \(G_2=\ZZ/p^2\ZZ\) and \(H_2=H_1=G_1\), then
+\(f:0\to H_1\) is monic but not epic. Thus rank balance
+cannot simply be omitted. With \(H_2=G_1\) and \(H_1=0\)
+instead, \(f:H_2\to0\) is epic but not monic.
+
+For the eighth condition, take
+\[
+ G_2=(\ZZ/p^2\ZZ)^2,\qquad
+ H_2=G_1=(\ZZ/p\ZZ)^2,\qquad
+ H_1=(\ZZ/p\ZZ)\times0.
+\]
+Rank balance holds and \(H_2\cap G_1\) is flat. Nevertheless,
+\(H_1\ne H_2\cap G_1\), and all seven conditions fail.
+There is no good fibre. These examples test omitted
+hypotheses of the flag criterion; their \(H_2\) is not
+coefficient-flat at a generic point.
+\end{example}
+
+\subsection{What schematic closure requires}
+
+\begin{lemma}[Detecting subgroup laws by schematic dominance]
+\label{lem:ch04-general-schematic-detection}
+Let \(t:T\to S\) be schematically dominant, and let \(Y\)
+be a finite locally free \(S\)-scheme.
+A morphism from \(Y\) to an \(S\)-scheme factors through
+a given closed subscheme if its pullback to \(T\) does so.
+\end{lemma}
+
+\begin{proof}
+On an affine open \(U=\Spec R\subseteq S\), schematic
+dominance gives an injection
+\[
+ R\longrightarrow\Gamma(T_U,\OO_{T_U}).
+\]
+The coordinate module of \(Y_U\) is finite projective.
+As a direct summand of a finite free module, it remains
+injective after tensoring this map. Its tensor product
+with the ring on the right computes the sections of the
+finite algebra on \(T_U\).
+The image in \(\OO_Y\) of the pulled-back defining ideal
+of the closed target is a quasi-coherent ideal. On the
+affine scheme \(Y_U\), every section of this ideal maps
+to zero after pullback to \(T_U\), and hence is zero by
+the injection just proved. The ideal is therefore zero,
+which is exactly the required factorization.
+\end{proof}
+
+\begin{theorem}[A general-base closure criterion]
+\label{thm:ch04-level-two-schematic-dominance}
+Let \(G_2/S\) be finite locally free and coefficient-flat
+over \(\Lambda_2\), put \(G_1=G_2[p]\), and let
+\(t:T\to S\) be schematically dominant.
+Suppose finite locally free closed \emph{subschemes}
+\(H_2\subseteq G_2\) and \(H_1\subseteq G_1\) are given.
+Assume their pullbacks to \(T\) are subgroup schemes,
+\(H_{2,T}\) is coefficient-flat, and
+\[
+ H_{1,T}=pH_{2,T}.
+\]
+Then \(H_1,H_2\) are subgroup schemes over \(S\), they
+satisfy \(pH_2\subseteq H_1\subseteq H_2\), and all eight
+conditions of Theorem~\ref{thm:ch04-level-two-eight-general},
+together with its assertions about the two maps from
+\(Q_1\), are equivalent.
+\end{theorem}
+
+\begin{proof}
+The products \(H_i\times_S H_i\) are finite locally free.
+Apply Lemma~\ref{lem:ch04-general-schematic-detection} to
+the ambient multiplication maps restricted to these products.
+Since they factor through \(H_i\) after base change to \(T\),
+they do so over \(S\). The same argument applies to
+inversion on \(H_i\), and schematic dominance of \(T\to S\)
+applies to the identity sections. Thus both closed
+subschemes inherit the group laws. Apply the lemma to
+the source \(H_1\) for \(H_1\subseteq H_2\), and to the
+source \(H_2\) for \(pH_2\subseteq H_1\).
+
+The image of a schematically dominant morphism is dense:
+an open subset missed by it would have its structure sheaf
+inject into zero. Coefficient flatness on a geometric fibre
+descends along an extension of its residue field, since
+the kernel--image equality can be checked after a faithfully
+flat field extension. The geometric fibres reached from
+\(T\) are therefore good and meet every nonempty
+open-and-closed subscheme of \(S\).
+Theorem~\ref{thm:ch04-level-two-eight-general} applies.
+\end{proof}
+
+\begin{corollary}[Integral bases with finite locally free closures]
+\label{cor:ch04-level-two-integral-closures}
+Let \(S\) be integral, with generic point \(\eta\), and
+let \(G_2/S\) be as above.
+Let \(H_{2,\eta}\subseteq G_{2,\eta}\) be a finite subgroup
+which is coefficient-flat over \(\Lambda_2\).
+Form its schematic closure \(H_2\) in \(G_2\), and the
+closure \(H_1\) of \(pH_{2,\eta}\) in \(G_1\).
+If both closures are finite locally free over \(S\), they
+are subgroup schemes and satisfy the complete eight-condition
+criterion and the two additional map criteria.
+\end{corollary}
+
+\begin{proof}
+Apply Theorem~\ref{thm:ch04-level-two-schematic-dominance}
+to \(\eta\to S\). The subgroup laws are part of its
+conclusion, established using finite local freeness.
+\end{proof}
+
+The closures are finite because they are closed subschemes
+of finite schemes. Over a discrete valuation ring their
+finite coordinate modules are torsion-free, hence free.
+This recovers Proposition~\ref{prop:ch04-level-two-dvr}.
+Over a higher-dimensional base, finite local freeness of
+the closures is an actual additional hypothesis.
+
+\subsection{A finite closure whose group law fails}
+
+\resultstatus{Origin: explicit counterexample calculations in this
+continuation; the elementary line was supplied as a statement
+before the worker's independent calculation. The elliptic input
+is classical and is cited below. Statement faithfulness:
+the first example tests the closure step; the second has both
+a genuinely coefficient-flat ambient and a coefficient-flat
+generic subgroup. AI verification: separately frozen same-model
+derivations and exact saturation, fibre-rank and tensor controls.
+Formal verification: none. Human review: none recorded.}
+
+\begin{example}[The nonflat closure of an infinitesimal line]
+\label{ex:ch04-alpha-two-nonhopf-closure}
+Let \(k\) have characteristic two, \(R=k[s,t]\), and
+\(K=k(s,t)\). In
+\[
+ G=\alpha_{2,R}^2
+   =\Spec R[x,y]/(x^2,y^2),
+\]
+take the generic subgroup given by
+\(x=sz,\ y=tz\), with \(z^2=0\). Its schematic closure
+has coordinate algebra
+\begin{equation}
+ C=R+(s,t)z
+   =R[x,y]/(x^2,y^2,tx-sy,xy).
+ \label{eq:ch04-alpha-closure-algebra}
+\end{equation}
+It is finite and torsion-free over \(R\), but is nonflat
+and is not a subgroup scheme of \(G\).
+\end{example}
+
+\begin{proof}
+Every element of \(R[x,y]/(x^2,y^2)\) is uniquely
+\(a+bx+cy+dxy\). Its image is \(a+(bs+ct)z\).
+The syzygies of \((s,t)\) in \(k[s,t]\) are generated
+by \((t,-s)\), giving exactly
+\eqref{eq:ch04-alpha-closure-algebra}. This image in the
+generic coordinate algebra is the schematic closure algebra.
+At \(\mathfrak m=(s,t)\),
+\[
+ C/\mathfrak mC
+   =k\oplus(\mathfrak m/\mathfrak m^2)z
+\]
+has dimension three; the generic rank is two. Thus \(C\)
+is not flat.
+
+The ambient coordinates \(x,y\) are primitive. Although
+\(xy=0\) on the closure, its coproduct in \(C\otimes_R C\)
+would have to satisfy
+\[
+ 0=x\otimes y+y\otimes x.
+\]
+After reduction at \(\mathfrak m\), the classes of \(x,y\)
+are independent. The two displayed tensors are distinct
+basis vectors, so their sum is nonzero even in
+characteristic two. The closure ideal is not a Hopf ideal,
+and ambient multiplication does not restrict to the closure.
+\end{proof}
+
+The ambient group in this example is killed by two, so is
+not coefficient-flat over \(\ZZ/4\ZZ\). The following
+construction puts the same obstruction in the actual
+level-two setting.
+
+\begin{proposition}[A graph inside a coefficient-flat ambient]
+\label{prop:ch04-tate-graph-nonhopf-closure}
+Let \(k\) be a field of characteristic two. Suppose
+\(T/k\) is a finite group scheme coefficient-flat over
+\(\ZZ/4\ZZ\), put \(T_1=T[2]\), and suppose there are
+an fppf epimorphism \(\pi:T_1\to\alpha_2\) and a closed
+immersion \(i:\alpha_2\to T_1\).
+Over \(R=k[s,t]\), there is a coefficient-flat generic
+subgroup \(H_{2,K}\subseteq T_K^2\), where \(K=k(s,t)\),
+with the following properties:
+\begin{enumerate}
+\item \(H_{2,K}\simeq T_K\).
+\item The closure of \(2H_{2,K}\) is the finite locally
+free subgroup \(T_{1,R}\times0\).
+\item The closure \(H_2\) of \(H_{2,K}\) is finite and
+nonflat, and is not a subgroup scheme of \(T_R^2\).
+\end{enumerate}
+If \(\dim_k\OO(T)=2m\), this closure has generic rank
+\(2m\) and fibre dimension \(3m\) at \((s,t)\).
+\end{proposition}
+
+\begin{proof}
+Put \(q=\pi[2]:T\twoheadrightarrow\alpha_2\).
+It is an fppf epimorphism and vanishes on \(T_1\).
+Let \(u\in B=\OO(T)\) be the pullback of the coordinate
+of \(\alpha_2\). Thus \(u\) is primitive and \(u^2=0\).
+The finite-group quotient theorem over the field makes
+\(B\) a free module of rank \(m\) over \(k[u]/(u^2)\).
+It has a basis containing \(1\): modulo the maximal
+ideal \((u)\), the nonzero vector \(1\) extends to a
+basis, whose lifts are a basis over this local Artinian
+ring. Consequently
+\[
+ B=V\oplus uV,\qquad \dim_kV=m,\qquad 1\in V.
+\]
+
+With \(\lambda=t/s\in K\), let \(H_{2,K}\) be the graph
+of the homomorphism
+\[
+ i\circ[\lambda]\circ q:T_K\longrightarrow T_K.
+\]
+The graph is isomorphic to \(T_K\), so it and the
+ambient \(T_K^2\) are coefficient-flat.
+Since \(q\) vanishes on \(T_1\) and \(i\) takes values
+in \(T_1\),
+\[
+ 2H_{2,K}=T_{1,K}\times0.
+\]
+Its closure is \(T_{1,R}\times0\).
+
+The graph lies in the actual closed subgroup
+\(T_R\times\alpha_{2,R}\) of \(T_R^2\).
+Its closure algebra is the image of
+\(B_R[v]/(v^2)\) under \(v\mapsto\lambda u\), namely
+\begin{equation}
+ C=B_R+\lambda uB_R
+   =V_R\oplus(R+R\lambda)uV_R.
+ \label{eq:ch04-tate-graph-algebra}
+\end{equation}
+There are no higher terms because \(u^2=0\).
+Multiplication by \(s\) identifies \(R+R\lambda\) with
+the ideal \((s,t)\). Thus \(C\) is finite, has generic
+rank \(2m\), and has dimension \(m+2m=3m\) at the origin.
+It is nonflat.
+
+Both \(u\) and the extra coordinate \(v\) are primitive
+on \(T_R\times\alpha_{2,R}\), whereas \(uv=0\) in \(C\).
+Their classes at the origin are independent: they are
+the two generators in the \((s,t)/\mathfrak m(s,t)\)
+summand corresponding to the chosen basis vector \(1\in V\).
+Consequently
+\[
+ u\otimes v+v\otimes u\ne0
+ \quad\text{in }C\otimes_R C,
+\]
+as is seen already after reduction at the origin.
+The coproduct of the relation \(uv=0\) therefore fails
+to descend. This disproves the inherited subgroup law
+inside \(T_R\times\alpha_{2,R}\), and hence inside \(T_R^2\).
+\end{proof}
+
+For an actual elliptic realization, we use the classical
+input of Jordan, Keeton, Poonen, Rains, Shepherd-Barron
+and Tate: supersingular elliptic curves exist, and over
+an algebraic closure their \(p\)-torsion is an extension
+of \(\alpha_p\) by \(\alpha_p\).
+In the opened arXiv version~2, existence is Lemma~5.4,
+p.~12, and the extension is stated in the proof of
+Lemma~5.8, p.~13 \citep{TomeACh04JKPRST2018}.
+
+\begin{corollary}[An elliptic level-two counterexample]
+\label{cor:ch04-elliptic-nonhopf-closure}
+Over an algebraically closed field \(k\) of characteristic
+two, choose a supersingular elliptic curve \(E\) and set
+\(T=E[4]\). In the finite locally free coefficient-flat
+group \(G_2=E[4]^2\) over \(k[s,t]\), the generic graph
+of Proposition~\ref{prop:ch04-tate-graph-nonhopf-closure}
+is coefficient-flat of rank \(16\). Its schematic closure
+has fibre dimension \(24\) at the origin and is not a
+subgroup scheme. The first-level closure is
+\(E[2]\times0\), finite locally free of rank \(4\).
+\end{corollary}
+
+\begin{proof}
+The classical elliptic input gives
+\[
+ 0\longrightarrow\alpha_2\xrightarrow{i}E[2]
+   \xrightarrow{\pi}\alpha_2\longrightarrow0.
+\]
+The torsion system of an abelian scheme is a BT group of
+height twice its dimension; see Messing, Chapter~I,
+Example~3.4, p.~19 \citep{TomeACh04Messing1972}.
+Hence \(E[4]\) is coefficient-flat of rank \(16\), with
+\(T_1=E[2]\) of rank \(4\).
+Proposition~\ref{prop:ch04-tate-graph-nonhopf-closure}
+applies with \(m=8\).
+\end{proof}
+
+Thus the generic coefficient-flat hypotheses alone do not
+ensure that schematic closure supplies the finite locally
+free subgroup flag. Once that flag is available, the
+general-base criterion above applies.
+
+The source's unspecified functor \(\Phi\), and its separate
+sketch with objects \(C\) and \(u\), are not defined by
+these arguments. The neighbouring scan~110 gives further
+desiderata for \(\Phi\), without supplying its definition.
+The present counterexamples address the closure inference;
+they are not an identification of that unfinished
+Frobenius--Verschiebung sketch or a completion of the
+ellipsis clauses \(a^*,b^*\).

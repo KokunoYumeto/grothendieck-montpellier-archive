@@ -1,0 +1,153 @@
+% GPT-6 Astra (OpenAI), ChatGPT Pro mode.
+%
+% Prepared after the independently sealed FIRST.tex and the separate source comparison.
+% Insertion fragment for the end of Chapter 4; no core file is edited here.
+\label{sec:finite-computation-start}
+\subsection{Finite computations}
+\begin{proposition}[Finite computations and an undecidable question]
+\label{prop:fg-computation}
+Let $C$ be a category given by finite source, target, identity, and composition
+tables, with finitely many morphisms, identities included.  There is a uniform
+algorithm which, on input $(C,n)$ with $n\geq0$, computes $H_n(BC;\mathbb Z)$ as a finitely
+generated abelian group, and an algorithm which, for every chosen object $c$,
+produces a finite presentation of $\pi_1(BC,c)$.  There is nevertheless no
+algorithm deciding triviality of this fundamental group on all nonempty
+connected finite categories, even when restricted to connected finite posets.
+The empty category is allowed in the homology assertion and has zero homology
+in every degree.
+\end{proposition}
+
+%
+\begin{proof}
+For $q\geq1$, enumerate the finite set $S_q$ of composable strings
+$(f_1,\ldots,f_q)$ of nonidentity arrows, and put $S_0=\operatorname{Ob}C$.
+These are precisely the nondegenerate simplices of $NC$: a degeneracy inserts
+an identity, and a string containing an identity is degenerate.  The realization
+has one cell for each such simplex
+\cite[Proposition~A.19, pp.~537--538]{Hatcher2002}.  Its oriented cellular
+boundary is the alternating sum of the faces: the first and last faces delete
+the corresponding end arrow, and an internal face replaces $f_i,f_{i+1}$ by
+$f_{i+1}\circ f_i$.  A face containing an identity is zero.  In degree one the
+boundary is $[t(f)]-[s(f)]$, and the degree-zero boundary is zero.  Thus finite
+table lookups compute integer matrices
+\[
+ D_q:\mathbb Z[S_q]\longrightarrow\mathbb Z[S_{q-1}],
+ \qquad D_{q-1}D_q=0,
+\]
+which compute ordinary integral homology by cellular homology
+\cite[Theorem~2.35, pp.~139--140]{Hatcher2002}.
+
+Here is the integral kernel calculation required for an effective answer.
+Write $r_q=|S_q|$.  Using effective Smith normal form, retain unimodular
+matrices $U,V$ with
+\[
+ UD_nV=\operatorname{diag}(a_1,\ldots,a_t,0),\qquad a_i>0.
+\]
+The last $k=r_n-t$ columns of $V$ are a basis over $\mathbb Z$ of
+$\ker D_n$.  Since $D_nD_{n+1}=0$, the first $t$ rows of $V^{-1}D_{n+1}$
+vanish.  Delete these rows and take the Smith normal form of the remaining
+matrix.  If its nonzero diagonal entries are $b_1,\ldots,b_s>0$, then
+\[
+ H_n(BC;\mathbb Z)\cong
+ \mathbb Z^{k-s}\oplus\bigoplus_{j=1}^s\mathbb Z/b_j\mathbb Z.
+\]
+All operations are on finite integer matrices obtained by enumerating strings
+only through length $n+1$.  For $n=0$, take $D_0=0$ and $V=I$; for an empty
+category all the chain groups are zero.  The nerve need not have finite
+dimension, which does not affect this algorithm.
+
+For the fundamental group, take the component of $c$ in the finite graph with
+objects as vertices and nonidentity arrows as oriented edges, and choose a
+spanning tree $T$ in its underlying undirected graph.  Introduce $a_f$ for
+each nonidentity arrow in this component, and use $a_{1_x}=1$ as notation,
+without an extra generator.  A presentation is
+\[
+ \left\langle a_f\ \middle|\ 
+ a_e=1\ (e\in T),\quad
+ a_fa_g=a_{g\circ f}\ (f,g\text{ composable nonidentity arrows})
+ \right\rangle .
+\]
+Indeed, if $p_x$ is the tree path from $c$ to $x$, then $a_f$ represents
+$p_{s(f)}f p_{t(f)}^{-1}$, with paths concatenated from left to right.  The
+relations are exactly the attaching loops of the composition triangles; when
+$g\circ f$ is an identity the corresponding side is constant.  The graph
+presentation theorem and invariance of the fundamental group under attaching
+cells of dimension at least three prove the assertion
+\cite[Propositions~1A.2 and~1.26, pp.~84 and~50]{Hatcher2002}.
+
+For the negative assertion we give an effective finite simplicial model of
+an arbitrary presentation
+\[
+ Q=\langle x_1,\ldots,x_m\mid r_1,\ldots,r_h\rangle.
+\]
+Start with a graph $G$ consisting of triangular circles
+$o,a_i,b_i,o$, one for each generator, with all vertices other than $o$
+distinct and with none of the triangular faces filled.  If $m=0$, use the
+single vertex $o$.  Delete syntactically empty relators.  A remaining relator
+$r$ of length $\ell$ spells a closed edge path
+$v_0,v_1,\ldots,v_L=v_0=o$ in $G$, where $L=3\ell\geq3$, by traversing the
+appropriate circle forwards or backwards for each letter.  In particular,
+$v_j\ne v_{j+1}$, although other repetitions and backtracking are allowed.
+
+For this relator choose fresh vertices $u_0,\ldots,u_{L-1},z$, different also
+from those chosen for every other relator.  With indices interpreted modulo
+$L$, add the triangles
+\[
+ \{u_j,u_{j+1},v_{j+1}\},\qquad
+ \{u_j,v_j,v_{j+1}\},\qquad
+ \{z,u_j,u_{j+1}\},
+\]
+and all their faces.  The first two triangles divide the rectangular strip
+with top edge $u_ju_{j+1}$ and bottom edge $v_jv_{j+1}$ along the diagonal
+$u_jv_{j+1}$.  They triangulate the mapping cylinder of the polygon map
+$q_r:S_r\to G$, where $q_r(u_j)=v_j$.  This is an abstract simplicial
+triangulation even for a word that repeats or backtracks: a top vertex $u_j$
+is adjacent to precisely the two distinct base vertices $v_j,v_{j+1}$;
+its preceding strip uses only the vertical edge to $v_j$.  Thus no distinct
+non-base edges acquire the same endpoints.  Triangles with two top vertices
+are distinguished by their polygon edge, and those with one top vertex by
+that vertex; all other identifications are the prescribed base faces in $G$.
+Their intersections are consequently their listed common faces.  The third
+family of triangles is the cone disk on the polygon $S_r$.
+
+Let $K(Q)$ be the resulting finite complex.  Before the cone disks are added,
+the union of the mapping cylinders strongly deformation retracts onto $G$
+by contracting their interval coordinates.  Under this retraction each top
+polygon maps to the loop spelling its relator.  Attaching its cone therefore
+imposes that relator, by the disk-attachment assertion of
+\cite[Proposition~1.26(a), p.~50]{Hatcher2002}.  It follows that
+\[
+ \pi_1(|K(Q)|,o)\cong
+ F(x_1,\ldots,x_m)/\langle\!\langle r_1,\ldots,r_h\rangle\!\rangle.
+\]
+This also covers length-one, repeated, and backtracking relators, and an empty
+list of relators.  In all cases $K(Q)$ is nonempty and connected.
+
+Take the poset $P(Q)$ of nonempty simplices of $K(Q)$, ordered by inclusion.
+Its category tables are obtained by finite subset tests: there is one arrow
+$\sigma\to\tau$ exactly when $\sigma\subseteq\tau$, and composition is
+inclusion.  Strict chains of faces are exactly the nondegenerate simplices of
+$NP(Q)$, so $BP(Q)$ is the barycentric subdivision of $K(Q)$ and is
+homeomorphic to $|K(Q)|$.  Explicitly, the homeomorphism sends the vertex
+indexed by a face to its barycenter and is affine on every chain of faces.
+The poset is connected: an edge $\{v,w\}$ of $K(Q)$ connects the vertex faces
+by $\{v\}\subseteq\{v,w\}\supseteq\{w\}$, and every other face is
+comparable with one of its vertex faces.  The object $\{o\}$ supplies a
+basepoint.  Hence this construction is a terminating transformation from
+finite presentations to nonempty connected finite posets preserving the
+fundamental group.
+
+Adian's Theorem~1 states that recognition of any fixed finitely presented
+group from arbitrary finite presentations is undecidable.  Taking the fixed
+group to be trivial gives exactly the human undecidability input needed here;
+the paragraph immediately preceding the theorem on translation p.~73 also
+states that case explicitly
+\cite[Theorem~1, English translation pp.~13 and~73]{Adian1957Translated}.
+A triviality algorithm for connected finite posets, composed with the finite
+construction above, would contradict that theorem.  The same follows for
+connected finite categories, which include these posets.  The classical
+undecidability theorem is invoked here; the preceding construction proves the
+effective reduction to the present input class.
+\end{proof}
+\label{sec:finite-computation-end}
+%

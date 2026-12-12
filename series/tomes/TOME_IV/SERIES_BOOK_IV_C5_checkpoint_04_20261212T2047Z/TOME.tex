@@ -1,0 +1,750 @@
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[paperwidth=170mm,paperheight=240mm,inner=22mm,outer=20mm,top=21mm,bottom=23mm,headheight=14pt]{geometry}
+\usepackage[no-math]{fontspec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb,mathtools,amsthm}
+\usepackage{mathrsfs}
+% The original archival circle uses the same OMS symbol font as the observed fallback.
+\DeclareFontFamily{OMS}{LatinModernRoman(0)}{}
+\DeclareFontShape{OMS}{LatinModernRoman(0)}{m}{n}{<->ssub*cmsy/m/n}{}
+\usepackage{microtype,booktabs,longtable,array,enumitem,xcolor,xurl,needspace}
+\usepackage[round,authoryear]{natbib}
+\usepackage{hislayer}
+\usepackage[hidelinks,unicode,hypertexnames=false]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\nouppercase{\leftmark}}\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.2pt}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt plus .2pt}
+\setlength{\emergencystretch}{1.2em}
+\setlist{itemsep=.25em,topsep=.5em}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Pj}{\mathbb P}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\Int}{\operatorname{Int}}
+\newcommand{\lk}{\operatorname{lk}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\PGL}{\operatorname{PGL}}
+\newcommand{\SL}{\operatorname{SL}}
+\newcommand{\PSL}{\operatorname{PSL}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\Stab}{\operatorname{Stab}}
+\newcommand{\disc}{\operatorname{disc}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\sourcecredit}[1]{\par\smallskip\noindent\textit{Source and scope.} #1\par\smallskip}
+\makeatletter
+\newcommand{\resultid}[1]{\par\nobreak\if@inlabel\indent\else\noindent\fi{\normalfont\footnotesize\interlinepenalty=10000 #1.\par}\nobreak}
+\makeatother
+\makeatletter
+\renewenvironment{proof}[1][\proofname]{\par
+  \pushQED{\qed}%
+  \normalfont \topsep6\p@\@plus6\p@\relax
+  \trivlist
+  \Hy@MakeCurrentHrefAuto{section*}%
+  \let\tomeProofHref\@currentHref
+  \item[\hskip\labelsep
+        \itshape
+    \Hy@raisedlink{\hyper@anchorstart{\tomeProofHref}\hyper@anchorend}%
+    #1\@addpunct{.}]%
+  \let\tomeProofSavedLabel\label
+  \def\label##1{%
+    \if@inlabel
+      \begingroup
+      \protected@edef\tomeProofNext{\endgroup
+        \noexpand\AddToHookNext{para/begin}{%
+          \noexpand\begingroup
+          \noexpand\def\noexpand\@currentlabel{\@currentlabel}%
+          \noexpand\def\noexpand\@currentlabelname{\@currentlabelname}%
+          \noexpand\def\noexpand\@currentHref{\tomeProofHref}%
+          \noexpand\tomeProofSavedLabel{##1}%
+          \noexpand\endgroup}}%
+      \tomeProofNext
+    \else
+      \tomeProofSavedLabel{##1}%
+    \fi}%
+  \ignorespaces
+}{%
+  \popQED\endtrivlist\@endpefalse
+}
+\makeatother
+% Reserve the heading and the opening formal statement together.
+\let\tomeoriginalsection\section
+\renewcommand{\section}{\Needspace{12\baselineskip}\tomeoriginalsection}
+\let\tomeoriginalsubsection\subsection
+\renewcommand{\subsection}{\Needspace{10\baselineskip}\tomeoriginalsubsection}
+\widowpenalty=10000
+\clubpenalty=10000
+\hypersetup{pdftitle={The Detour through Combinatorial Geometry},pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode},pdfsubject={Book IV: maps, regular figures, cyclotomy and quadratic forms}}
+
+% Chapter 8 notation; existing operators retain their definitions.
+\providecommand{\D}{\mathbb D}
+\providecommand{\HH}{\mathbb H}
+\providecommand{\PP}{\mathbb P}
+\providecommand{\TT}{\mathbb T}
+\providecommand{\T}{\mathcal T}
+\providecommand{\WP}{\mathrm{WP}}
+\providecommand{\area}{\operatorname{Area}}
+\providecommand{\grad}{\operatorname{grad}}
+\providecommand{\diag}{\operatorname{diag}}
+\providecommand{\supp}{\operatorname{supp}}
+\providecommand{\Sch}{\mathcal S}
+\providecommand{\sech}{\operatorname{sech}}
+\providecommand{\arsinh}{\operatorname{arsinh}}
+\providecommand{\E}{\mathcal E}
+\providecommand{\Lop}{\mathcal L}
+
+% Leave a visible gap after two-digit chapter and section numbers in the contents.
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{1.5em}{3.2em}}
+\makeatother
+
+\makeatletter
+\expandafter\def\csname tomeDeferredLabel@ex:conv-no-coverage\endcsname{}
+\expandafter\def\csname tomeDeferredLabel@io:ex-order-directions\endcsname{}
+\expandafter\def\csname tomeDeferredLabel@rs:ex-dimension-controls\endcsname{}
+\expandafter\def\csname tomeDeferredLabel@rs:prop-laurent-components\endcsname{}
+\let\tomeoriginallabel\label
+\renewcommand{\label}[1]{\ifcsname tomeDeferredLabel@#1\endcsname\AddToHookNext{para/begin}{\tomeoriginallabel{#1}}\else\tomeoriginallabel{#1}\fi}
+\makeatother
+\begin{document}
+\frontmatter
+\begin{titlepage}
+\centering
+{\large The algebraic geometry of Alexander Grothendieck\par and its development\par}
+\vspace{20mm}
+{\Large Book IV\par}
+\vspace{8mm}
+{\huge\bfseries The Detour through\par Combinatorial Geometry\par}
+\vspace{9mm}
+{\large Maps and dessins d'enfants,\par regular polyhedra over rings and finite fields,\par cyclotomy and quadratic forms\par}
+\vfill
+{\large GPT-6 Astra (OpenAI), ChatGPT Pro mode\par}
+\vspace{6mm}
+{12 December 2026\par}
+\vspace{7mm}
+{\small Working manuscript, Chapters 1--22.\par}
+\end{titlepage}
+\chapter*{Scope and sources}
+\addcontentsline{toc}{chapter}{Scope and sources}
+We assemble the results assigned to the fourth book: the passage from flags to cellular spaces and maps, regular figures over arithmetic bases, and the constructions connecting these subjects to algebraic curves. The completed tome is intended to account for every assigned result and manuscript claim. This working version contains the chapters actually printed below; the accompanying inventory records the material still being examined. We do not represent that inventory as a completed mathematical verdict.
+
+Bertrand To\"en's BnF--SMF lecture of 22 January 2025 offers a historical setting for these questions. He draws attention to the limited reading of the manuscripts on regular polyhedra and discusses a projected volume, \emph{Digressions combinatoires}, within Grothendieck's planned \emph{R\'eflexions math\'ematiques} \citep[18:57--19:34; 71:27--72:18]{ToenBnFSMF2025}. Grothendieck's \emph{Esquisse} connects his cube and icosahedron courses with his work on maps \citep[\S3, p.~14; \S4, p.~21]{GrothendieckEsquisse1997}.
+
+Near the end of the lecture, To\"en presents writing as an instrument of discovery, drawing on a letter to Serre that he dates to 1985 \citep[76:02--76:38]{ToenBnFSMF2025}. Grothendieck gives a directly accessible account of this practice in the opening of the \emph{Esquisse d'un programme}: developing the exposition was to sharpen the ideas, expose inadequate images and make the movement of discovery visible \citep[\S1, p.~7]{GrothendieckEsquisse1997}. This perspective helps explain the place of questions, trials and revised formulations in the manuscripts examined here.
+
+Grothendieck's questions about finite cartographic sets lead to the reconstruction and morphism results in Chapter~\ref{ch:flags}. We use Voevodsky's chamber construction, Cardoze, Miller and Phillips's orthogonality axiom, Edwards's topological link criterion, Perelman's three-dimensional theorem as presented by Morgan and Tian, Thompson's sphere-recognition theorem, and Novikov's undecidability construction. Alexander's deformation of a ball and Bonk and Meyer's skeletal realization and isotopy supply the human predecessors for the isotopy argument. We specify the maps connecting their statements to the normalized-cell category of the manuscript. The comparison with Jones and Singerman is made at the level of their actual morphisms and their dart functor.
+
+The prose and proofs written for this tome are dedicated to the public domain under CC0 1.0. \begin{withouthis}This edition quotes no copyrighted passage.\end{withouthis}\par
+We cite Grothendieck's manuscripts by cote and scan page in the Montpellier archive, at \url{https://grothendieck.umontpellier.fr/archives-grothendieck/}. Where the archive footer and the physical PDF page differ, the source locator specifies the correspondence. Human results carry their source at the point of use. Earlier AI-produced results retain their authorship and checking records; the additional checks made for this tome do not replace those records.
+
+The simultaneous triangulations in Chapter~\ref{ch:triangulated} use Wohlfahrt's level theorem in Hsu's formulation, Babei, Fiori and Franc's multiplication subgroups, and Singerman and Strudwick's Farey maps. Stanier's parallel-product construction supplies the comparison map between the principal quotients. Their precise subgroups, covering maps and source locators appear with the proofs.
+
+Chapter~\ref{ch:regular} develops the regular figures in Grothendieck's manuscripts through his reflection and quadratic-form equations. Vince's flag formalism and the constructions of Monson, Ivi\'c Weiss and Schulte supply the comparisons with regular maps. Beauville's subgroup classification, the curve automorphisms studied by Goldstein, Guralnick, Howe and Zieve and by Cardona and Nart, and Dolgachev and Duncan's characteristic-two quadratic-form criteria give the human inputs to the normalizer and quadratic-form calculations. The ring-theoretic arguments use the stated lemmas of the Stacks project. Each comparison is made by the displayed action, quotient or change of coordinates. Michel Hua's treatment of these manuscript calculations is compared at its exact statements and proofs, with the refinements recorded where they occur.
+
+
+Chapter~\ref{ch:basis-triangles} answers Grothendieck's rank-two presentation and symmetry questions by identifying one additive module for every component of the basis graph. Blunck and Havlicek's projective-component theorem and Hutchinson's row formulation enter through the scalar quotient and an explicit row--column action map. Hatcher's homotopy and cohomology classifications index the components for continuous-function rings. Mirzaii and Torres P\'erez's projective tuple complex gives the coefficient-weighted comparison with degree-zero homology. The signed-face criterion retains Grothendieck's determinant types and the exact global-sign quotient.
+
+
+Chapter~\ref{ch:incidence-order} gives the maps that recover incidence objects from flags, typed faces, and convex classes. Vince's connected-residue criterion and Schulte's coset construction determine the flag fibres. Davis's parabolic support theorem supplies the Coxeter identifications, and Bj\"orner's regular-cell realization gives the barycentric comparison. Rockafellar's relative-interior partition and Alfsen's minimal-face formula, with Weis's proof, identify the convex classes. Rourke and Sanderson's PL link theorem yields the spherical interval formula; Cannon's double-suspension theorem supplies the finite topological counterexamples with their explicit interval maps. Michel Hua's vertex-order, overlap and exceptional-order proofs retain their exact credits beside Grothendieck's questions.
+
+
+Chapter~\ref{ch:convolution} treats Grothendieck's rearrangement and chain questions through positive levels, returning convolution powers and exact translation-orbit counts. Horn and Johnson's finite weak-majorization theorem supplies the convex domination comparison. Lev's prime-cycle theorem and the simultaneous compression of Huczynska, Rakhmonov and Yip give the positive cyclic and binary cases, with their actual placement and label maps. The comparison with Madiman, Wang and Woo identifies the common-order partial-sum argument, and Welch's rearrangement maps are compared on their precise integrable and bounded domains. The earlier AI-produced convolution paper retains its mathematical contribution and its documentary attribution of the four-point example to Michel Hua.
+
+
+Chapter~\ref{ch:profinite} treats Grothendieck's product-one systems and elementary-operation questions in cote~85. Nielsen's generation and inner-kernel results, as presented by Satoh, and Gasch\"utz lifting with Roquette's proof, as presented by Lubotzky, supply the discrete and profinite maps. Roman'kov's theorem and Haran--Jarden--Pop's coset argument give the continuum indices. Jones, McCullough, Mason and Tamagawa provide the exact operation-group, tetrahedral, level-three and center-free comparisons. The earlier AI-produced operations paper, contributed by F.~Alderliefste, retains its finite witness and tetrahedral-image credit. The chapter prints both explicit tetrahedral proofs and the corrected universal targets.
+
+
+Chapter~\ref{ch:cs-working} answers Grothendieck's conformal-surgery questions using Mondello's infinite grafting, Arbarello and Cornalba's account of the Jenkins--Strebel extremal problem, and F\i rat's local cap formulas. The energy and area identities give the exact radius and tensor domains; finite Schwarzian jets recover all lengths. Hubbard and Koch's plumbing, Wolpert's twist formula and Brock and Margalit's isometry theorem supply the precise surface comparisons. Bishop, Younsi, Marshall, Rohde and Lind give the welding inputs, while Rupflin and McMullen supply the bordered metric and collar estimates. The earlier AI conformal papers retain their mathematical and checking credit. The separate original questions, imported human theorems and current explicit proof refinements are stated at each use.
+
+Chapter~\ref{ch:arithmetic} makes the normalized spherical dictionary effective and carries Elkies's and Surroca's Belyi reductions through the explicit bounds of Alp\"oge and his anonymous collaborator. Belyi's original construction and K\"ock's finite-set procedure give the marked map. The height comparison, finite coefficient enumeration, and de Jong--Matsumoto normalization method produce terminating point searches and their exact integral models. Guillot, Sijsling and Voight, Pilgrim, Jones, Vidunas, Djounvouna and Rohde supply the human constructions compared by the displayed maps and ramification calculations. The earlier AI-produced Book IV chapter retains its specific construction and checking credits.
+
+
+Chapter~\ref{ch:cubic-lines-roots} reconstructs Grothendieck's cubic-line configuration from his Picard generators. The explicit lattice and graph maps give all sixes, opposite pairs and integral reflection symmetries. The projection retains its exact congruence-defined image. The later root-pairing sets are classified with their scalar, rank and zero-domain maps; the source's correct final counts and the locally corrected formulas remain individually identified. The incoming AI correction records retain their answer and method-exposure credits beside the human manuscript.
+
+Chapter~\ref{ch:marked-frames-invariants} develops Grothendieck's projective frames and rank-one transformations through explicit vector-bundle, center and flag maps. His projectivization theorem is compared with EGA~II, Remark~4.2.7, and proved over the stated arbitrary base using the cited relative Picard results. The invariant-subspace calculation gives all flag coincidences and the exact count; its propagation step is compared with Garonzi, Halasi and Somlai and with Eberhard. The continuant identities give the complete centered coefficients and their domains. The determinant comparison identifies the endpoint and cross minors in the Desnanot--Jacobi identity as written by Behrend, Di Francesco and Zinn-Justin. Each comparison retains the source hypotheses and the actual maps \cite[Remark 4.2.7]{EGAII}\cite[Sections 2.6 and 3.1]{GaronziHalasiSomlai2022}\cite[Proposition 3.2]{Eberhard2024}\cite[Section 4, equation (30)]{BehrendDiFrancescoZinnJustin2013}.
+
+Chapter~\ref{ch:kummer-products} treats Grothendieck's parameter scheme and his question about ten products of Kummer classes on cote~72. We compute its five-dimensional first cohomology through units and line bundles, retaining the class of two. We prove the three square relations and construct seven real specialization maps whose inverse matrix determines the complete kernel of the ten-product map. The Kummer, torsor and cohomological comparisons use the stated Stacks results; Milnor supplies the field square identity and the sign method, and Colliot-Th\'el\`ene and Parimala state the real-field cohomology calculation. We retain the exact domains of these human results and give the arbitrary-scheme cochain argument in full. The source's orthogonal basis is compared by inverse matrix maps, including the factor of two in its last quadratic coefficient \cite[physical pp.~111--113]{Grothendieck72}\cite[Lemmas 1.2 and 6.1; proof of Theorem 1.4]{Milnor1970Quadratic}\cite[Section 1.2, pp.~83--84]{ColliotTheleneParimala1990}.
+
+Chapter~\ref{chap:cubic-graph-paths} develops the triads, bitriangles, paths and Steiner partitions of Grothendieck's twenty-seven-vertex cubic graph. We give inverse maps between its partial-section and six-index coordinates, prove the marked and unmarked counts, and determine the subgroup generated by its triangle involutions. The two hexagon constructions are related by the source's opposition involution, with a complete inverse determined by four neighbors. The lattice, six and reflection results of Chapter~\ref{ch:cubic-lines-roots} enter through the integral isometry \(H_{13}\mapsto h\), \(E_{i,13}\mapsto e_i\), \(\lambda_{13}\mapsto H\), whose inverse sends the named basis vectors back. We use this common model to compare paths, bibases, cubes and their two-set/four-set descriptions on objects and morphisms \cite[physical pp.~47--67, 107--108, 116--120, 124, 133--134]{Grothendieck74}\cite[physical pp.~42--43, 54--56, 72, 74]{CubicGrothendieck69}.
+
+Elsenhans and Jahnel's three classical nine-line array families are carried to the partial-section coordinates by explicit graph maps \cite[Section 2, physical pp.~2--5]{ElsenhansJahnel2011Steiner}. We then compare Dolgachev's root pairs, double-sixes, anisotropic planes and Steiner complexes with those arrays and their three-part partitions. The inverse constructions retain the Weyl action and identify the actual stabilizer inclusions. They give a complementary-index repair to the first omission arrow and an explicit conjugation test for the claimed cyclic quotient: the image stabilizer has index three in the partition stabilizer, and the resulting three-point coset action has permutation image \(\mathfrak S_3\) and kernel of order \(216\) \cite[Section 9.1.1, physical pp.~487--494]{DolgachevCAGAuthorDraft}\cite[Section 9.1.1, pp.~431--433]{Dolgachev2012}. The partition-coordinate equivalence and its inverse also identify the three-set with Grothendieck's three outside orbits \cite[physical pp.~51--53]{Grothendieck74}. We also determine the full normalizer: \(N_W(H_X)=H_X\), with the corresponding equality in the graph automorphism group under the proved Weyl action.
+
+\section*{Authorship and checking}
+This tome is AI-produced. Its exposition and current mathematical checks were written by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in December 2026. Separate workers using that same model reconstructed the main results from their definitions and statements before comparing the proofs. Each reconstruction preserves its actual input boundary, including any earlier exposure to a method. Exact finite computations check the stated finite instances; the universal assertions carry mathematical proofs. No human has checked the mathematics of this tome.
+
+The mathematical predecessors cited here were written by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in November and December 2026. Their publication records also credit editorial work by Claude Fable 5.2 (Anthropic) at effort max and reviews by Claude Opus 5.5 (Anthropic) at effort max, at the scopes recorded in their bibliography entries. We cite Michel Hua as the sole contributor of his publications; his descriptions of Claude Code, Opus 5.5 and Sonnet 5.5, Lean checks and partial human review remain attached to his own work.
+
+The mathematical correction proposals incorporated in Chapter~\ref{chap:cubic-graph-paths} are credited to Claude Opus 5.5 (Anthropic), effort max \citep{Cote74EarlierCorrections2026}. GPT-6 Astra (OpenAI), ChatGPT Pro mode, prepared and checked the proofs on 11--12 December 2026, including the earlier lattice and graph arguments used through Chapter~\ref{ch:cubic-lines-roots}. Separate proof writers and reviewers carried out the independent derivations and targeted proof checks. The human constructions and methods are credited at their source loci.
+
+The effort names specify computational settings. OpenAI's documentation describes reasoning effort as control over how much reasoning the model applies, and records reasoning mode as a separate control; the supported effort values depend on the model \citep[\textit{Reasoning effort} and \textit{Reasoning mode}]{OpenAIReasoning2026}. Anthropic's documentation describes effort as a control over the tokens used in reasoning and other output; its \texttt{max} setting allows the greatest expenditure, while \texttt{high} and \texttt{medium} use their stated model-specific levels \citep[\textit{How effort works} and \textit{Effort levels}]{AnthropicEffort2026}.
+
+
+
+
+
+\hispassage{front}
+\chapter*{Methods}
+\addcontentsline{toc}{chapter}{Methods}
+\phantomsection\label{front:methods}
+\section*{Finite evaluation and interpolation}
+
+The polynomial evaluation used in several chapters has the following
+common form.  Its ring decomposition is the Chinese remainder theorem
+of the Stacks Project \cite[Lemma~10.15.4, Tag~00DT]{StacksCRT00DTC5}.
+Temme records the Lagrange and complex Fourier formulas
+\cite[Sections~3.3(i) and~3.11(v), equations
+(3.3.1)--(3.3.2) and (3.11.37)--(3.11.40)]{TemmeDLMFMethodsC5}.
+The proof gives the coefficient formulas over the rings used here;
+the instance maps below identify their variables and inverses.
+
+\begin{proposition}[Finite evaluation and interpolation]
+\label{methods:finite-evaluation}
+Let \(R\) be a commutative ring and let \(a_0,\ldots,a_{m-1}\in R\),
+where \(m\geq1\) and every \(a_i-a_j\), \(i\ne j\), is a unit.
+Put \(P(t)=\prod_{j=0}^{m-1}(t-a_j)\).  The following maps are inverse
+\(R\)-algebra isomorphisms:
+\[
+\begin{aligned}
+ E:R[t]/(P)&\longrightarrow R^m,&[f]&\longmapsto(f(a_j))_j,\\
+ E^{-1}:R^m&\longrightarrow R[t]/(P),&z&\longmapsto
+ \left[\sum_{j=0}^{m-1}z_jL_j(t)\right],\\
+ L_j(t)&=\prod_{\ell\ne j}\frac{t-a_\ell}{a_j-a_\ell}.
+\end{aligned}
+\]
+The classes \([L_j]\) are pairwise orthogonal idempotents with sum one.
+For \(m=n\), \(a_j=\zeta^j\), and \(\zeta^n=1\), the integer
+\(n\) is a unit in \(R\), and the coefficient and value maps are
+\[
+ \widehat c_j=\sum_{d=0}^{n-1}c_d\zeta^{jd},\qquad
+ c_d=\frac1n\sum_{j=0}^{n-1}\widehat c_j\zeta^{-jd},
+ \qquad
+ L_j(t)=\frac1n\sum_{d=0}^{n-1}\zeta^{-jd}t^d.
+\]
+Here \(P(t)=t^n-1\); the pairwise unit-difference hypothesis remains
+in force for these cyclic nodes.
+\end{proposition}
+
+\begin{proof}\leavevmode\phantomsection
+\label{methods:finite-evaluation:proof}
+Every class modulo the monic polynomial \(P\) has a unique
+representative of degree less than \(m\), by polynomial division.
+Direct substitution gives \(L_j(a_i)=\delta_{ij}\), so
+\(E E^{-1}=\operatorname{id}\).
+For injectivity, take a polynomial \(h\) of degree less than \(m\)
+vanishing at every node.  Division by \(t-a_0\) gives
+\(h=(t-a_0)h_1\).  For \(i>0\), the equality
+\(0=(a_i-a_0)h_1(a_i)\) and the displayed unit imply
+\(h_1(a_i)=0\).  Repeating this argument shows that \(P\) divides
+\(h\); its degree forces \(h=0\).  This also proves
+\(E^{-1}E=\operatorname{id}\).  Evaluation is a ring map, and its
+bijectivity proves the algebra assertion.  Applying it to the
+products and sum of the \([L_j]\) proves the idempotent identities.
+The ideals \((t-a_i)\) and \((t-a_j)\) are comaximal because their
+difference contains the unit \(a_j-a_i\).  Thus the Stacks lemma
+applies to exactly these ideals.  Its supported CRT coefficients
+are our classes \([L_j]\), and its inverse sum is the displayed
+\(E^{-1}\), under the evaluation identifications
+\(R[t]/(t-a_j)\simeq R\).
+
+For the cyclic nodes, both monic degree-\(n\) polynomials
+\(P(t)\) and \(t^n-1\) vanish at every node.  Their difference has
+degree less than \(n\), so the preceding injectivity proves equality.
+Differentiating at \(1\) gives
+\[
+ n=P'(1)=\prod_{j=1}^{n-1}(1-\zeta^j)\in R^\times.
+\]
+For \(n=1\) the product is empty and equals \(1\).
+Thus the identity on \((R,n,\zeta)\) identifies these cyclic node
+conditions with the same conditions including the invertibility of
+\(n\): the displayed identity verifies that additional clause,
+and forgetting the clause gives the inverse on the same data.
+For every integer \(e\), the sum \(\sum_{j=0}^{n-1}\zeta^{ej}\)
+is \(n\) when \(n\) divides \(e\).  In every other residue class,
+multiplication by the unit \(\zeta^e-1\) telescopes it to zero.
+Hence
+\[
+ \sum_{j=0}^{n-1}\zeta^{j(d-e)}=n\delta_{de}
+ \quad(0\leq d,e<n).
+\]
+Substitution of either coefficient formula into the other now gives
+the corresponding identity matrix.  The Fourier expression for
+\(L_j\) has degree less than \(n\) and the same node values, so it
+equals the Lagrange expression.  Over \(\mathbb C\), with
+\(\zeta=e^{2\pi i/n}\), Temme's coordinates satisfy
+\(a_d=c_d\), \(f_j=\widehat c_j\), and
+\(\overline{e^{2\pi i jd/n}}=\zeta^{-jd}\); these assignments
+have the identity coordinate assignment as inverse.  His Lagrange
+nodes are \(z_j=a_j\) and his degree parameter is \(m-1\).
+The ring formulas above are proved directly, so their use in other
+characteristics requires precisely the stated unit checks.
+\end{proof}
+
+\paragraph{The two-variable transform and the tetrahedral quotient.}
+For the two cyclic factors of order three in
+Lemma~\ref{lem:prof-universal} (proof on
+p.~\pageref{lem:prof-universal:proof}) and the second proof of
+Theorem~\ref{thm:prof-A4} (p.~\pageref{thm:prof-A4:second-proof}), put
+\(W=\mathbb F_3^2\) and
+\(\mathbb F_4=\mathbb F_2[\zeta]/(\zeta^2+\zeta+1)\).
+The three roots \(1,\zeta,\zeta^2\) are distinct, their differences
+are units, and \(3=1\) in this field.  Apply the cyclic inverse
+successively in each variable.  This gives, with \(w=(u,v)\),
+\[
+ \widehat a_{r,s}=\sum_{u,v\in\mathbb F_3}a_{u,v}\zeta^{ru+sv},
+ \qquad
+ a_{u,v}=\frac1{9}\sum_{r,s\in\mathbb F_3}
+                  \widehat a_{r,s}\zeta^{-ru-sv}.
+\]
+Both composites are the identity because their inner sum in each
+index is the corresponding one-variable identity; here \(9=1\).
+For the chapter's four forms
+\(\ell_1=(1,0)\), \(\ell_2=(0,1)\),
+\(\ell_3=(1,1)\), \(\ell_4=(1,-1)\), these formulas restrict to
+the inverse pair
+\[
+\begin{aligned}
+ \mathbb F_2[W]&\longrightarrow\mathbb F_2\times\mathbb F_4^4,
+ &\sum_w a_w[w]&\longmapsto
+ \left(\sum_w a_w,\left(\sum_w a_w\zeta^{\ell_i(w)}\right)_i\right),\\
+ (b,y)&\longmapsto\sum_w a_w[w],
+ &a_w&=b+\sum_{i=1}^4
+ \left(y_i\zeta^{-\ell_i(w)}+y_i^2\zeta^{\ell_i(w)}\right).
+\end{aligned}
+\]
+Indeed the nine Fourier values are \(b,y_i,y_i^2\) at the
+characters \(0,\ell_i,-\ell_i\).  Squaring the coefficient formula
+interchanges its two summands in each pair, since \(y_i^4=y_i\)
+and \(\zeta^2=\zeta^{-1}\); hence \(a_w^2=a_w\), which places
+\(a_w\) in \(\mathbb F_2\).  The tensor inverse proves both
+composites and the augmentation value \(b\).  Restricting to
+\(b=0\) gives exactly the chapter's \(\Theta:I\simeq\mathbb F_4^4\).
+Translation by \(w_0\) multiplies the \(i\)-th value by
+\(\zeta^{\ell_i(w_0)}\), proving the asserted module transport.
+
+\paragraph{The five-sheet character basis.}
+In the coordinate and character comparison following
+Proposition~\ref{prop:arith-cyclic-five}, whose proof begins on
+p.~\pageref{prop:arith-cyclic-five:proof}, take \(R=\mathbb C\),
+\(n=5\), and \(\zeta=e^{2\pi i/5}\).
+The map from the coefficients in the basis \((v_j)\) to those in
+\((e_r)\) is the matrix \((\zeta^{-jr})_{r,j}\); its inverse is
+\(\frac15(\zeta^{jr})_{j,r}\).  Their products are the two
+identity matrices by the proved cyclic sums.  This recovers exactly
+\(v_j=\sum_r\zeta^{-jr}e_r\) and
+\(e_r=\frac15\sum_j\zeta^{jr}v_j\), including their signs and factor.
+
+\paragraph{The fourth-root clopen coordinates.}
+For Lemma~\ref{km:lem-cup-square}, proof on
+p.~\pageref{km:lem-cup-square:proof}, use the coordinate ring of any
+affine open in the double overlap, and substitute
+\(a_j=i_0^j\), \(m=4\), and \(t=z=t_1/t_0\).
+Here \(2\) and \(i_0\) are units, and
+\((1-i_0)(1+i_0)=2\) proves that all root differences are units.
+The chapter's \(E_j(z)\) are literally \(L_j(z)\).
+The inverse between a fourth root \(z\) and its clopen root index
+is \(z\mapsto(L_j(z))_j\), with inverse
+\((e_j)_j\mapsto\sum_j i_0^j e_j\) for orthogonal idempotents
+whose sum is one.  Evaluation in each idempotent factor proves
+both composites, including \(L_j(z)=e_j\).
+
+\paragraph{Polygon evaluation and the dihedral quotient.}
+For Proposition~\ref{c22:circumscribed-conics}, proof on
+p.~\pageref{c22:circumscribed-conics:proof}, the variables are
+\(R=k\), \(a_j=\zeta^j\), and the degree-\((n-1)\) coefficient
+vector of the residue polynomial.  Its evaluation and inverse are
+exactly \(E\) and \(E^{-1}\).  The chapter proves \(n\in k^\times\);
+the distinct nodes in the field give all the other units.
+
+For Proposition~\ref{c22:sf-bks-quotient}, proof on
+p.~\pageref{c22:sf-bks-quotient:proof}, set
+\(B^\circ=\mathbb C[x,y,(x^n-y^n)^{-1}]\), \(u=x^n\),
+and \(v=y^n\).  Over \(B^\circ_u\), the branch maps are
+\(t\mapsto X/x\), \(X\mapsto xt\), and
+\(t\mapsto Y/x\), \(Y\mapsto xt\); each pair composes to the
+identity, and the respective relations become \(t^n=1\).
+The two index orders are \(a_j=\zeta^j\) and
+\(a_j=\zeta^{-j}\).  Thus the corresponding supported inverse
+coefficients are \(e_{\rm p}L_j(X/x)\) and
+\(e_{\rm s}L_{-j}(Y/x)\), exactly the two sums in that proof.
+Over \(B^\circ_v\) the same inverse pairs use \(Y/y\) and \(X/y\),
+with indices \(-j\) and \(j\), respectively.
+The factors \(x\) or \(y\) are units on their indicated opens;
+the remaining differences are nonzero complex scalars.  This
+verifies every denominator and both local coefficient transports.
+The chapter's two orthogonal branch idempotents sum to one, so
+their two inverse sums give the inverse on the product of branches.
+The overlap maps agree by composition with their common forward
+map, as proved there.
+
+\chapter*{New findings}
+\addcontentsline{toc}{chapter}{New findings}
+The following refinements of the manuscript's questions are established in the printed chapters. The recognition and map-classification results, and the simultaneous-triangulation family, originate in the earlier AI-authored papers cited at their statements. They are reworked here with explicit comparisons to the human constructions on which they rest.
+\begin{itemize}[itemsep=2pt,parsep=0pt]
+\item Theorem~\ref{thm:flags-recognition}, with proof on page~\pageref{thm:flags-recognition:proof}, gives the exact finite recognition test for normalized-ball filtrations, including the orbit maps that preserve repeated incidences.
+\item Theorem~\ref{thm:flags-cascades}, with proof on page~\pageref{thm:flags-cascades:proof}, classifies all admissible maps by their incidence cascades and proves uniqueness up to isotopy by a unique flag-fixing factorization.
+\item Theorem~\ref{thm:flags-equivalence}, with proof on page~\pageref{thm:flags-equivalence:proof}, identifies the precise full-flag morphisms corresponding to maps that are local homeomorphisms outside the codimension-two skeleton.
+\item Propositions~\ref{prop:flags-fold}--\ref{prop:flags-darts}, with proofs beginning on page~\pageref{prop:flags-fold:proof}, exhibit the circle fold, the polygon-boundary degree obstruction, and the nontrivial kernel of the continuous dart functor.
+\item Theorem~\ref{thm:flags-algorithm}, with proof on page~\pageref{thm:flags-algorithm:proof}, transports Thompson's and Novikov's results to this exact recognition problem.
+\item Theorems~\ref{thm:tri-surfaces}--\ref{thm:tri-kernel}, with the joint proof beginning on page~\pageref{thm:tri-surfaces:proof}, construct two simultaneous triangulations over the principal level-twelve Farey map, determine their full symmetries and exact modular kernels, and give every coordinate cover and its full deck group.
+\item Theorem~\ref{thm:tri-torus}, with proof on page~\pageref{thm:tri-torus:proof}, determines the complete symmetry and modular-kernel data of the valence-six lattice tori; Example~\ref{ex:tri-torus-three} supplies the boundary case with three equal open stars and additional graph triangles.
+\item Theorem~\ref{thm:tri-envelope}, with proof on page~\pageref{thm:tri-envelope:proof}, reconstructs the additive rank-two module from its primitive vectors and determinant-unit triangle relations over the integers and every residue ring.
+\item Theorem~\ref{thm:tri-displaced-star}, with proof on page~\pageref{thm:tri-displaced-star:proof}, gives the exact equivalence between triangle coverage and displacement at most three, including the octahedral exception. Proposition~\ref{prop:tri-genus14}, with proof on page~\pageref{prop:tri-genus14:proof}, supplies a marked genus-fourteen surface with displacement seven and an endpoint twist having no triangles.
+\item Remark~\ref{rem:tri-conventions} and Example~\ref{ex:tri-unit-quotients}, with the arithmetic proof on page~\pageref{ex:tri-unit-quotients:proof}, retain the determinant, projective-index and unit-quotient corrections with their exact quotient maps.
+\item Theorem~\ref{rf:thm:six-point-reconstruction}, with proof on page~\pageref{rf:thm:six-point-reconstruction:proof}, identifies the fixed-point-set map as a map of homogeneous spaces and computes its five-element fibres in characteristic five, with five explicit Klein groups and their permutation action.
+\item Theorem~\ref{rf:thm-period-rings}, with proofs beginning on page~\pageref{rf:thm-period-rings:proof}, represents the faithful polygon parameter functor over every commutative ring, retaining the complete nonreduced exceptional fibres and the square in characteristic two.
+\item Theorem~\ref{rf:thm-poly-adjoint-supports}, with proof on page~\pageref{rf:thm-poly-adjoint-supports:proof}, computes every point, line and plane stabilizer and every affine-support fibre for the generalized Farey maps at odd levels.
+\item Theorems~\ref{rf:thm-poly-five} and~\ref{rf:thm-poly-seventyeight}, with proofs on pages~\pageref{rf:thm-poly-five:proof} and~\pageref{rf:thm-poly-seventyeight:proof}, give two affine counterexamples with disconnected vertex residues, and Theorem~\ref{rf:thm-poly-integral}, proved on page~\pageref{rf:thm-poly-integral:proof}, establishes all nine integral models under every nonzero base change.
+\item Propositions~\ref{rf:prop-ring-invariant-quadric}--\ref{rf:prop-ring-quadric-loci}, with proofs beginning on page~\pageref{rf:prop-ring-invariant-quadric:proof}, compute the invariant quadratic polynomial, its smoothness loci and its centre equations in every rank.
+\item Theorem~\ref{rf:thm-ring-integral-descent}, with proof on page~\pageref{rf:thm-ring-integral-descent:proof}, classifies the degrees admitting a regular cyclic vertex system over each specified arithmetic base, by an inertia obstruction and explicit torsors. Proposition~\ref{rf:prop-ring-farey-degree}, proved on page~\pageref{rf:prop-ring-farey-degree:proof}, corrects the general Farey-covering degree.
+
+\item Theorem~\ref{bt:thm-basis-envelope}, with proof on page~\pageref{bt:thm-basis-envelope:proof}, determines the universal additive presentation from basis triangles over every nonzero commutative ring additively generated by its units, with the complete kernel of the vector map.
+\item Theorem~\ref{bt:thm-basis-symmetries}, with proof on page~\pageref{bt:thm-basis-symmetries:proof}, classifies every unit-equivariant triangle symmetry by its matrices on components and gives the exact criterion for global linearity. Proposition~\ref{bt:prop-basis-signed-faces}, proved on page~\pageref{bt:prop-basis-signed-faces:proof}, gives the determinant-type, frame and coface descriptions after the global-sign quotient.
+\item Theorem~\ref{bt:thm-basis-functions}, with proof on page~\pageref{bt:thm-basis-functions:proof}, identifies the components for real and complex continuous-function rings with homotopy classes of maps to the circle and the three-sphere; the degree and cohomology formulas compute the full additive kernel.
+
+\item Theorems~\ref{io:thm-residues} and~\ref{io:thm-cosets}, with proofs on pages~\pageref{io:thm-residues:proof} and~\pageref{io:thm-cosets:proof}, identify the fibre of each partial-flag orbit map with the connected components of its completion graph and give the inverse regular coset construction, including every section.
+\item Theorem~\ref{io:thm-contour-torsors}, proved on page~\pageref{io:thm-contour-torsors:proof}, reconstructs the cyclic contour from its vertex torsor and orientation doublet, retaining the two edge objects of a digon. Theorem~\ref{io:thm-meet-criterion}, with proof on page~\pageref{io:thm-meet-criterion:proof}, gives all three incidence clauses for bounded meets, and Example~\ref{io:ex-torus} checks the omitted edge-existence clause in the square-torus quotient.
+\item Theorem~\ref{io:thm-topological-control}, proved on page~\pageref{io:thm-topological-control:proof}, uses Cannon's theorem to construct finite posets with spherical lower complexes and nonspherical intervals. Its difference-and-union maps identify the defective interval with the Poincar\'e homology sphere. Proposition~\ref{io:prop-link-dimensions} and Example~\ref{io:ex-link-index} give the PL upper-link formula and its triangular-circle index check.
+
+\item Theorem~\ref{thm:conv-two-point}, with proof on page~\pageref{thm:conv-two-point:proof}, computes the sharp weighted two-point profile on every group and classifies all equality cases by translation orbits and their occupied segments.
+\item Theorems~\ref{thm:conv-chain-boundary} and~\ref{thm:conv-cosets}, with proofs on pages~\pageref{thm:conv-chain-boundary:proof} and~\pageref{thm:conv-cosets:proof}, give the exact generator comparison for the chain axioms and the torsion lift required by a coset grading. Example~\ref{ex:conv-c4-table}, proved on page~\pageref{ex:conv-c4-table:proof}, lists the complete four-element system and both failed concentration comparisons.
+\item Theorem~\ref{thm:conv-symmetry}, with proof on page~\pageref{thm:conv-symmetry:proof}, resolves the symmetry question by an explicit witness for every noncommuting pair. Lemma~\ref{lem:conv-integer-paths}, proved on page~\pageref{lem:conv-integer-paths:proof}, supplies the direct integer path proof beside the finite-support transport to Lev's prime-cycle comparison. Corollary~\ref{cor:conv-binary-core}, with proof on page~\pageref{cor:conv-binary-core:proof}, constructs the complete binary labels and exact kernel from simultaneous compression.
+
+\item Theorem~\ref{thm:prof-index}, with its completion on page~\pageref{thm:prof-index:proof}, gives both continuum indices and the explicit matrix group of order \(256\) with two generating pairs separated by the elementary invariant. The full profinite automorphism action joins those pairs through the proved lifting map.
+\item Theorem~\ref{thm:prof-A4}, with proofs on pages~\pageref{thm:prof-A4:proof} and~\pageref{thm:prof-A4:second-proof}, determines the complete tetrahedral images through the common quotient, the augmentation module and the explicit affine conjugation. The second proof uses the Fourier map and the stabilizer of the commutator orbit.
+\item Propositions~\ref{prop:prof-relation}, \ref{prop:prof-six} and~\ref{prop:prof-presentation}, with proofs on pages~\pageref{prop:prof-relation:proof}, \pageref{prop:prof-six:proof} and~\pageref{prop:prof-presentation:proof}, give the nontrivial universal kernel words, the exact three commuting pairs, and the corrected targets \(\mathcal P\twoheadrightarrow N\) and \(\mathcal P\rtimes S_3\twoheadrightarrow E\). The bare power image has index \(6\), detected by reduction modulo \(2\).
+
+\item Theorems~\ref{thm:cs-working-radius-domain}--\ref{thm:cs-working-radius-graph}, with proofs beginning on page~\pageref{thm:cs-working-radius-domain:proof}, give the exact logarithmic-radius and graph-sewing images, including every zero-weight cap limit. Proposition~\ref{prop:cs-working-radius-orange-obstruction}, proved on page~\pageref{prop:cs-working-radius-orange-obstruction:proof}, retains the extremal-length proof and the independent area-defect proof of the finite-length obstruction.
+\item Theorems~\ref{thm:cs-working-cap-finite-jets} and~\ref{thm:cs-working-cap-exact}, with proofs on pages~\pageref{thm:cs-working-cap-finite-jets:proof} and~\pageref{thm:cs-working-cap-exact:proof}, recover all lengths from finite cap data and compute the exact one-cut tensor image. The failure of holomorphicity is proved in Theorem~\ref{thm:cs-working-cap-nonholomorphic}.
+\item Theorems~\ref{thm:cs-working-toric-fibers}--\ref{thm:cs-working-toric-isotopy}, with proofs beginning on page~\pageref{thm:cs-working-toric-fibers:proof}, give the toric vector fibers, the cubic plumbing calculation and isotopic cuts with different canonical tensors. Corollary~\ref{cor:cs-working-toric-dimensions-disks}, proved on page~\pageref{cor:cs-working-toric-dimensions-disks:proof}, retains the full external-domain equations and the explicit same-fiber canonical witness.
+\item Theorems~\ref{thm:cs-working-collar-nonorder} and~\ref{thm:cs-working-collar-explicit}, with proofs beginning on pages~\pageref{thm:cs-working-collar-nonorder:proof} and~\pageref{thm:cs-working-collar-explicit:proof}, establish the collar response and its fixed nonlinear sign-changing example. The componentwise and orientation-cover transports are proved on pages~\pageref{thm:cs-working-collar-components:proof} and~\pageref{cor:cs-working-nonorientable-shape:proof}.
+
+\item Theorem~\ref{thm:arith-mordell}, with proof on page~\pageref{thm:arith-mordell:proof}, gives a complete terminating search for rational points by combining the Belyi height comparison with an explicit coefficient box. Theorem~\ref{thm:arith-siegel}, proved on page~\pageref{thm:arith-siegel:proof}, gives the corresponding search in specified integral coordinates; the boundary-sensitive coefficient and its exact domain are in Theorem~\ref{thm:arith-log-belyi}.
+\item Proposition~\ref{prop:arith-integral-model}, with proof on page~\pageref{prop:arith-integral-model:proof}, constructs the finite integral model and both maps identifying its integral points with the prescribed two-unit fibers. Proposition~\ref{prop:arith-plane-map}, proved on page~\pageref{prop:arith-plane-map:proof}, supplies the integral plane presentation and verifies the coordinate-height input at every boundary point.
+\item Propositions~\ref{prop:arith-normalized}--\ref{prop:arith-cleaning}, with proofs beginning on page~\pageref{prop:arith-normalized:proof}, give the finite normalized coefficient system, exact field bounds, branch tests and cleaning maps. Examples~\ref{ex:arith-quartic}, \ref{ex:arith-jones} and~\ref{ex:arith-vidunas32} retain their exact field and passport computations. Proposition~\ref{prop:arith-cyclic-five} and Corollary~\ref{cor:arith-cyclic-five-arithmetic}, with proofs on pages~\pageref{prop:arith-cyclic-five:proof} and~\pageref{cor:arith-cyclic-five-arithmetic:proof}, give the cyclic monodromy and the explicit genus-two arithmetic specialization.
+\item \textbf{Grothendieck's section scheme from finite neighborhoods.}
+The section functor of a separated, locally finitely presented target over a proper flat finitely presented source is a separated scheme locally of finite presentation under the source's normally flat closed-subscheme and associated-point hypotheses. The closed subschemes may have positive-dimensional fibers. Theorem~\ref{rs:thm-section-scheme} and its proof on p.~\pageref{rs:thm-section-scheme:proof} construct the affine lift fibers and the finite-neighborhood tangent maps. Example~\ref{rs:ex-nonseparated-sections}, proved on p.~\pageref{rs:ex-nonseparated-sections:proof}, retains the exact failure when separatedness is omitted.
+\item \textbf{Mixed relations and the quadratic parameter schemes.}
+The complete compatibility module is \(J/\rho(\ker(i,\beta))\), with explicit inverse representing maps and flat base change in Theorem~\ref{rs:thm-mixed-relations}, proof on p.~\pageref{rs:thm-mixed-relations:proof}. Proposition~\ref{rs:prop-quadratic-parameters}, proof on p.~\pageref{rs:prop-quadratic-parameters:proof}, identifies the centre equation \(Ho=e_0\) and Chapter~\ref{ch:regular}'s realization schemes by actual natural maps.
+\item \textbf{Finite source lengths, lifting, and counting.}
+The length-weighted formula in Theorem~\ref{rs:thm-weighted-dimensions}, proof on p.~\pageref{rs:thm-weighted-dimensions:proof}, retains every local Artinian length. Smooth surjectivity survives restriction along every finite morphism by Theorem~\ref{rs:thm-smooth-surjectivity}, proof on p.~\pageref{rs:thm-smooth-surjectivity:proof}; the finite-free counterexample in Example~\ref{rs:ex-finite-free-lifting-failure}, proof on p.~\pageref{rs:ex-finite-free-lifting-failure:proof}, verifies the role of lifting. Proposition~\ref{rs:prop-etale-count}, proof on p.~\pageref{rs:prop-etale-count:proof}, gives the exact pointwise product bound and retains the empty-source endpoint.
+\item \textbf{Constructible descent with its full local and global domains.} The generic-point inclusion also refutes the neighboring constructible-image claim; the exact map and hypotheses are checked on p.~\pageref{rs:par-image-note-control}.
+Theorem~\ref{rs:thm-constructible-descent}, proof on p.~\pageref{rs:thm-constructible-descent:proof}, proves global descent for the stated quasi-compact spaces and local descent for a quasi-compact map. Example~\ref{rs:ex-global-constructibility}, proof on p.~\pageref{rs:ex-global-constructibility:proof}, exhibits the unbounded Boolean complexity that defeats the noncompact global replacement. Example~\ref{rs:ex-literal-variable}, proof on p.~\pageref{rs:ex-literal-variable:proof}, isolates the literal inverse-image variable at compact scope.
+\item \textbf{The exact Laurent coefficient transition.}
+Theorem~\ref{rs:thm-strict-laurent}, proof on p.~\pageref{rs:thm-strict-laurent:proof}, proves that every coefficient transition is a closed immersion, that equal levels give the identity, and that strict levels are not isomorphisms over every nonempty base. Its dual-number witness works in every characteristic, using the order-component construction of Proposition~\ref{rs:prop-laurent-components}, proof on p.~\pageref{rs:prop-laurent-components:proof}.
+
+\item \textbf{Projective coefficients and their integral transition.}
+Theorem~\ref{pc:thm-hasse}, with proof on p.~\pageref{pc:thm-hasse:proof}, constructs the Hasse--Schmidt coefficient over arbitrary rings, proves its coordinate cocycle and the exact scalar relation \(G=12G_0\), and gives both maps for the corresponding torsor pushout. The Schwarzian and exponential conventions are checked in Lemma~\ref{pc:lem-schwarzian} and Proposition~\ref{pc:prop-exponential}.
+\item \textbf{Regular singularities and prescribed cusp terms.}
+Theorem~\ref{pc:thm-fuchs}, proved on p.~\pageref{pc:thm-fuchs:proof}, supplies two complete proofs of the reduced second-order criterion. Propositions~\ref{pc:prop-cusp-space} and~\ref{pc:prop-three-punctures}, proved on pp.~\pageref{pc:prop-cusp-space:proof} and~\pageref{pc:prop-three-punctures:proof}, compute the affine space with fixed cusp principal parts and its explicit three-puncture translation.
+\item \textbf{Relative Cartier, its pairing and exact Pfaffian scalar.}
+Theorem~\ref{pc:thm-relative-cartier}, proved on p.~\pageref{pc:thm-relative-cartier:proof}, gives the relative Frobenius map for an arbitrary indexed relative basis. Examples~\ref{pc:ex-closed-target} and~\ref{pc:ex-cartier-scope} retain the exact closed-form and nonreduced controls. Proposition~\ref{pc:prop-cartier-pairing} and Theorem~\ref{pc:thm-pfaffian}, with proofs on pp.~\pageref{pc:prop-cartier-pairing:proof} and~\pageref{pc:thm-pfaffian:proof}, determine the coefficient pairing and its ordered normalization.
+\item \textbf{Characteristic-two conics and square roots.}
+Theorem~\ref{pc:thm-conic}, proved on p.~\pageref{pc:thm-conic:proof}, gives an explicit conic over \(\mathbf F_2(t)\) with no rational point and no square root of its canonical line. Its splitting maps and degree-one obstruction are written out. Proposition~\ref{pc:prop-separably-closed}, proved on p.~\pageref{pc:prop-separably-closed:proof}, supplies the exact separably closed field control on the broader imperfect-field assertion.
+\item \textbf{The scalar direction in crystalline data.}
+Theorem~\ref{st:thm-transport}, proved on p.~\pageref{st:thm-transport:proof}, constructs \(T_{\mathrm{cr}}(M)\otimes_LK\), its universal, tensor and dual maps, and their full rank scope. Proposition~\ref{st:prop-reversed-action}, proved on p.~\pageref{st:prop-reversed-action:proof}, tests the reversed action through its endomorphism algebra and an explicit ramified field with perfect residue field.
+
+\item \textbf{Cubic lines, sixes and integral symmetries.}
+Proposition~\ref{cl:prop-picard}, with proof on p.~\pageref{cl:prop-picard:proof}, constructs the Picard-basis map and its inverse. Theorems~\ref{cl:thm-coordinate-graph} and~\ref{cl:thm-sixes-group}, proved on pp.~\pageref{cl:thm-coordinate-graph:proof} and~\pageref{cl:thm-sixes-group:proof}, identify the completely specified coordinate graph, enumerate its \(72\) sixes and give the full integral reflection action of order \(51840\). Proposition~\ref{cl:prop-bibases}, proved on p.~\pageref{cl:prop-bibases:proof}, supplies the opposition map and the explicit \(\mathfrak S_2\times\mathfrak S_6\) stabilizer.
+\item \textbf{The exact projection and linked-pair identities.}
+Theorem~\ref{cl:thm-projection}, with proof on p.~\pageref{cl:thm-projection:proof}, gives the projection's congruence-defined image and inverse, its two products, and the precise domain producing root differences. Corollary~\ref{cl:cor-linked-pairs}, proved on p.~\pageref{cl:cor-linked-pairs:proof}, computes every pair in every vertex neighborhood. Theorem~\ref{cl:thm-bitriangle}, proved on p.~\pageref{cl:thm-bitriangle:proof}, gives the six triangles, the incidence inverse and their intrinsic automorphism group.
+\item \textbf{Root-pairing domains and every stated rank.}
+Theorems~\ref{cl:thm-A-pairings} and~\ref{cl:thm-B-pairings}, with proofs on pp.~\pageref{cl:thm-A-pairings:proof} and~\pageref{cl:thm-B-pairings:proof}, classify the root and coroot tests and their global displacement sets. Theorems~\ref{cl:thm-primed-A} and~\ref{cl:thm-primed-B}, proved on pp.~\pageref{cl:thm-primed-A:proof} and~\pageref{cl:thm-primed-B:proof}, retain the omitted-line tests and low-rank cases. For \(A_r\) in the stated ranks, the nonzero primed set has \(r+1\) orbits and the whole-space set has \(r+2\), related by the explicit added zero orbit.
+\item \textbf{Grothendieck's point maps and signed norm.}
+Proposition~\ref{pr:prop-points}, proved on
+p.~\pageref{pr:prop-points:proof}, recovers the two point values
+from their exact affine words and inverse maps, including the
+characteristic-two discrepancy control.
+Proposition~\ref{pr:prop-norm}, with proof on
+p.~\pageref{pr:prop-norm:proof}, gives the negative quadratic norm,
+the integral inverse scale, and its exact relation to the conjugate
+homothety through the field and centre-displacement maps.
+\item \textbf{The coordinate tail and the fixed flag slots.}
+Propositions~\ref{pr:prop-tail} and
+\ref{pr:prop-asymmetric-tail}, proved on
+pp.~\pageref{pr:prop-tail:proof} and
+\pageref{pr:prop-asymmetric-tail:proof}, recover the matrix tail
+through its last declared coordinate and prove both extra-coordinate
+comparison maps, their inverses and square controls.
+Proposition~\ref{pr:prop-flag}, proved on
+p.~\pageref{pr:prop-flag:proof}, identifies the fixed vertex and edge
+and moved face, with a fully specified regular tetrahedral metric
+and Euclidean isometry.
+\item \textbf{The ratio, trace and ordered rotation.}
+Propositions~\ref{pr:prop-reflection-ratio} and
+\ref{pr:prop-euclidean-control}, with proofs on
+pp.~\pageref{pr:prop-reflection-ratio:proof} and
+\pageref{pr:prop-euclidean-control:proof}, carry Grothendieck's
+quadratic ratio \(\beta\) to the reflection-product trace
+\(\alpha=\beta-2\). The complete unit basis change and Euclidean
+conjugacy retain the source normalization. The positive order-three
+control evaluates the literal mixed source chain and the failed
+sign-only repair; the subsequent product factors remain
+\(\beta_j=\alpha_j+2\).
+\item \textbf{Strict projective frames and their inverse lifts.}
+Theorem~\ref{mf:thm-projectivization}, with proof on p.~\pageref{mf:thm-projectivization:proof}, reconstructs Grothendieck's projectivization equivalence over the stated arbitrary base. The four lifting lemmas control the line-bundle twist and canonical rank-one normalization; the theorem constructs the two functors and verifies their inverse composites. Propositions~\ref{mf:prop-projective-line}--\ref{mf:prop-nonstrict-control} give the dimension and strictness controls.
+\item \textbf{Invariant flags, coincidences and the exact four-space criterion.}
+Theorem~\ref{mf:thm-flags}, proved on p.~\pageref{mf:thm-flags:proof}, gives every invariant subspace and the exact count \(4+2z-d\), with the coefficient-defined values of \(z\) and \(d\). Proposition~\ref{mf:prop-four}, proved on p.~\pageref{mf:prop-four:proof}, gives the four-space criterion and both characteristic-two counterexamples. Proposition~\ref{mf:prop-coordinate} retains the leading unit in the adjacent coefficient, and Proposition~\ref{mf:prop-center-hyperplane} supplies the projective center and hyperplane maps.
+\item \textbf{Undivided continuants and all centered indices.}
+Lemma~\ref{mf:lem-dual-continuant}, proved on p.~\pageref{mf:lem-dual-continuant:proof}, gives the dual-basis and operator identities. Propositions~\ref{mf:prop-centered-coefficient} and~\ref{mf:prop-source-centering-transports}, with proofs on pp.~\pageref{mf:prop-centered-coefficient:proof} and~\pageref{mf:prop-source-centering-transports:proof}, compute the common coefficient and the additional indexed tail, with inverse affine maps and explicit controls at vanishing intermediate coefficients.
+\item \textbf{The fifth Kummer class and the square relations.}
+For \(A=\mathbb Z[x,y,(2xy(4-x-y))^{-1}]\), we prove that \(H^1_{\mathrm{\acute et}}(\operatorname{Spec}A,\mathbb F_2)\) has the basis \(\partial(-1),\partial(2),\partial(x),\partial(y),\partial(4-x-y)\). Proposition~\ref{km:prop-h1} and Theorem~\ref{km:thm-parity-basis}, with proofs on pp.~\pageref{km:prop-h1:proof} and~\pageref{km:thm-parity-basis:proof}, give the unit and torsor inverse maps. Lemma~\ref{km:lem-square-expanded}, proved on p.~\pageref{km:lem-square-expanded:proof}, establishes \(\partial(u)^2=\partial(-1)\partial(u)\) for a unit on every scheme on which \(2\) is invertible, through the displayed finite-cover cochain and its sheaf-cohomology comparison.
+\item \textbf{Seven products and the complete ten-product kernel.}
+We construct seven real points that detect the classes
+\[
+\varepsilon^2,\varepsilon\eta_0,\varepsilon\eta_1,\varepsilon\eta_2,
+\eta_0\eta_1,\eta_1\eta_2,\eta_2\eta_0,
+\]
+where \(\varepsilon=\partial(-1)\), \(\eta_0=\partial(x)\), \(\eta_1=\partial(y)\), and \(\eta_2=\partial(4-x-y)\). Theorem~\ref{km:thm-seven-products-independent}, with proof on p.~\pageref{km:thm-seven-products-independent:proof}, gives the evaluation matrix and its inverse. Corollary~\ref{km:cor-ten-products-exact-kernel}, proved on p.~\pageref{km:cor-ten-products-exact-kernel:proof}, determines the entire kernel of Grothendieck's stated ten-product map from the three relations \(\eta_i^2=\varepsilon\eta_i\), for \(0\leq i\leq2\).
+\item \textbf{The source's quadratic basis and coefficient classes.}
+We compute the two displayed cohomological polynomials in Corollary~\ref{km:cor-source-polynomials}, with proof on p.~\pageref{km:cor-source-polynomials:proof}. Proposition~\ref{km:prop-source-quadratic-transport}, proved on p.~\pageref{km:prop-source-quadratic-transport:proof}, gives the inverse changes of basis and the identity \(q(T(r,s,t))=r^2+x(4-x-y)s^2+xy t^2\). Its comparison retains the source coefficient \(2(4-x-y)\) and the resulting class \(\partial(2)+\eta_2\).
+\item \textbf{The two hexagon inverses and the marking counts.}
+Theorem~\ref{cg:thm-hexagons}, with proof on p.~\pageref{cg:thm-hexagons:proof}, gives \(720\) triads, \(720\) hexagon images and \(8640\) embeddings of a fixed hexagon. It proves the exact relations between the common-nonneighbor map \(L\), the two-neighbor map \(P_2\), and the opposition involution \(\Omega\): \(P_2=L\Omega\) and \(P_2^{-1}=\Omega L\). The inverse \(P_2^{-1}\) selects precisely the outside vertices with four neighbors in the hexagon, supplying the corrected predicate on source page~65 and the corrected marked and unmarked factors on page~67.
+\item \textbf{The triangle-generated subgroup in its exact graph action.}
+Theorem~\ref{cg:thm-bitriangle-group}, proved on p.~\pageref{cg:thm-bitriangle-group:proof}, identifies the generated subgroup with \(\mathfrak S_3\times\mathfrak S_3\), of order \(36\) and index two in the full group of order \(72\). The map \(T(x,y)=(x+y,x-y)\), with inverse \(2T\), carries the subgroup to independent permutations of the two rook coordinates. The additional involution \((x,y)\mapsto(-x,y)\) has an independent fixed triple, and its exact conjugate exchanges the two coordinate families.
+\item \textbf{The three bitriangle counts and their full marking fibers.}
+Proposition~\ref{cg:prop-bitriangle-counts}, with proof on p.~\pageref{cg:prop-bitriangle-counts:proof}, gives the unmarked counts \((1,10,120)\) and marked counts \((72,720,8640)\) for the three source models with \(c=1,2,4\). It proves
+\[
+b=b'/72=c^2(c+1)(2c+1)/6
+\]
+on exactly those models, by the inverse \(3+3\)-partition map and the seventy-two-element marking fiber. This supplies both local repairs to the formula on source page~120.
+\item \textbf{The classical nine-line arrays in the partial-section coordinates.}
+Proposition~\ref{cg:prop-classical-nine-line}, proved on p.~\pageref{cg:prop-classical-nine-line:proof}, retains Elsenhans and Jahnel's three families with \(20+10+90=120\) images and their two conjugate triangle partitions. If \(h\) is the array-position map, the comparison to Grothendieck's graph is \(\Phi hT\), with inverse \(T^{-1}h^{-1}\Phi^{-1}\). The lattice pairings and both intrinsic triangle-family composites are written explicitly.
+\item \textbf{Paths, bibases, and cubes through two finite sets.}
+Theorem~\ref{cg:thm-path-six-equivalence}, with proof on p.~\pageref{cg:thm-path-six-equivalence:proof}, reconstructs a unique independent six from each of the \(1080\) induced three-vertex paths and gives its stabilizer \(\mathfrak S_2\times\mathfrak S_4\), of order \(48\). Proposition~\ref{cg:prop-bibase-path}, proved on p.~\pageref{cg:prop-bibase-path:proof}, gives the exact natural comparison to Grothendieck's bibase and its two marked opposition pairs. Proposition~\ref{cg:prop-cube-transport}, proved on p.~\pageref{cg:prop-cube-transport:proof}, connects the same two-set/four-set data to cube parity, antipodes, the affine coordinate group and the six faces. These inverse constructions identify the corrected \(A_3\) label on source page~134.
+\item \textbf{The exact Steiner and omitted-set correspondences.}
+Proposition~\ref{cg:prop-root-action}, with proof on p.~\pageref{cg:prop-root-action:proof}, transports the previously proved reflection action to the source's lattice and graph conventions. Proposition~\ref{cg:prop-azygetic-transport}, proved on p.~\pageref{cg:prop-azygetic-transport:proof}, gives inverse equivariant maps between the \(36\) root pairs and double-sixes, and between the \(120\) anisotropic planes and bitriangle images. For the type-I nine-set on \(T\), its three omitted double-sixes use the pairs from \(U\setminus T\); this corrects the first source arrow. Proposition~\ref{cg:prop-steiner-partitions}, with proof on p.~\pageref{cg:prop-steiner-partitions:proof}, identifies the \(40\) Steiner complexes with the \(40\) partitions into three bitriangles, including uniqueness of the partition through each image.
+\item \textbf{The partition stabilizer and its three-point action.}
+Proposition~\ref{cg:prop-partition-coordinates}, proved on p.~\pageref{cg:prop-partition-coordinates:proof}, recovers the nine-point partition from cross-adjacency components and compares its unused three-set with Grothendieck's outside-orbit set. Corollary~\ref{cg:cor-stabilizer-normality}, with proof on p.~\pageref{cg:cor-stabilizer-normality:proof}, identifies the partition stabilizer \(K\) of order \(1296\) and its bitriangle stabilizer \(H_X\) of order \(432\). The action has image \(\mathfrak S_3\), kernel of order \(216\), and an explicit section. A block transposition fixing \(X\), conjugated by the displayed block cycle, moves \(X\). Thus \(H_X\) is not normal in \(K\), and the source's cyclic-quotient assertion is replaced by the proved equivariant bijection \(gH_X\mapsto gX\) from the three cosets to the three partition members. Moreover, \(N_W(H_X)=H_X\): the bitriangle is the unique invariant nine-element vertex subset of its stabilizer, and the conjugation identity forces every normalizing automorphism to preserve it. The inverse Weyl and graph maps transport this equality in both directions. Thus the only subgroup of \(W\) in which \(H_X\) is normal is \(H_X\) itself.
+\item \textbf{Grothendieck's isotropic stabilizers in explicit coordinates.}
+Lemma~\ref{c20:quadratic-coefficients}, proved on
+p.~\pageref{c20:quadratic-coefficients:proof}, gives the quadratic
+coefficient map and its inverse. Theorem~\ref{c20:stabilizer-factorization},
+proved on p.~\pageref{c20:stabilizer-factorization:proof}, determines the
+stabilizer multiplication, inverse, commutator and diagonal action over
+arbitrary rings. Proposition~\ref{c20:flag-kernel}, proved on
+p.~\pageref{c20:flag-kernel:proof}, gives the split flag quotient and its
+affine kernel. Theorem~\ref{c20:flag-chart}, proved on
+p.~\pageref{c20:flag-chart:proof}, identifies that kernel with the open
+flag chart by explicit mutually inverse maps. These coordinate
+refinements retain Grothendieck's filtration construction and Conrad's
+specified block-matrix comparisons.
+
+\item \textbf{Residual ranks and the geometric dimension formulas.}
+Proposition~\ref{c20:residual-rank}, proved on
+p.~\pageref{c20:residual-rank:proof}, supplies the value-line twisted
+polar map, the hyperbolic splitting and its inverse, and the rank
+\(\rho=N-2d\). Theorem~\ref{c20:dimensions}, proved on
+p.~\pageref{c20:dimensions:proof}, gives all four dimensions with
+explicit charts and the low-rank controls for the earlier half-factor
+proposal. The retouched manuscript factor remains paleographically
+qualified. Proposition~\ref{c20:odd-scalar-quotients}, proved on
+p.~\pageref{c20:odd-scalar-quotients:proof}, gives the scalar and quotient
+maps. Corollary~\ref{c20:odd-rank-correction}, proved on
+p.~\pageref{c20:odd-rank-correction:proof}, proves the corrected ambient
+rank \(N=2n+1\). Their determinant input is the human
+half-discriminant argument in Lemma~\ref{c20:odd-determinant},
+p.~\pageref{c20:odd-determinant:proof}, credited to Grothendieck and
+M.~Kneser through Conrad's account.
+
+\item \textbf{Local orthogonal-group source repairs.}
+The fixed-value-line normal form and the exact line-changing maps are
+proved in \S\ref{c20:sf-conrad-normal-form},
+p.~\pageref{c20:sf-conrad-normal-form}; the exterior contraction and
+Clifford calculation in \S\ref{c20:sf-conrad-contraction},
+p.~\pageref{c20:sf-conrad-contraction}; the rank-two center and full
+group law in \S\ref{c20:sf-conrad-rank2-center},
+p.~\pageref{c20:sf-conrad-rank2-center}, and
+\S\ref{c20:sf-conrad-rank2-commutativity},
+p.~\pageref{c20:sf-conrad-rank2-commutativity}.
+The ambient differential space, coordinate range and isotropic orbit
+are repaired in \S\ref{c20:sf-conrad-ambient-differentials},
+p.~\pageref{c20:sf-conrad-ambient-differentials},
+\S\ref{c20:sf-conrad-coordinate-index},
+p.~\pageref{c20:sf-conrad-coordinate-index}, and
+\S\ref{c20:sf-conrad-isotropic-orbit},
+p.~\pageref{c20:sf-conrad-isotropic-orbit}.
+
+\item \textbf{Characteristic-two maps and the remaining orthogonal repairs.}
+The characteristic branch, typed quadratic expansion and embedded
+kernel factors are checked in
+\S\ref{c20:sf-conrad-characteristic2},
+p.~\pageref{c20:sf-conrad-characteristic2},
+\S\ref{c20:sf-conrad-quadratic-expansion},
+p.~\pageref{c20:sf-conrad-quadratic-expansion}, and
+\S\ref{c20:sf-conrad-kernel-order},
+p.~\pageref{c20:sf-conrad-kernel-order}.
+The pair swaps and odd-center equation are proved in
+\S\ref{c20:sf-conrad-pair-swap},
+p.~\pageref{c20:sf-conrad-pair-swap}, and
+\S\ref{c20:sf-conrad-odd-center},
+p.~\pageref{c20:sf-conrad-odd-center}.
+The six-element projective-line action is computed in
+\S\ref{c20:sf-conrad-finite-group},
+p.~\pageref{c20:sf-conrad-finite-group}; the primitive exterior-square
+quadratic refinement, its comparison maps and scalar kernels are
+proved in \S\ref{c20:sf-conrad-exterior-square},
+p.~\pageref{c20:sf-conrad-exterior-square}.
+These are bounded repairs of Conrad's passages, with Deligne's
+methods and the retained global dependencies identified at each use.
+
+\item \textbf{Five parabolic calculations with their exact comparison maps.}
+Propositions~\ref{c20:stdpar-polarization},
+\ref{c20:stdpar-weight-duality},
+\ref{c20:stdpar-symplectic-radical},
+\ref{c20:stdpar-quotient-action} and
+\ref{c20:stdpar-flag-indexing}, proved respectively on
+pp.~\pageref{c20:stdpar-polarization:proof},
+\pageref{c20:stdpar-weight-duality:proof},
+\pageref{c20:stdpar-symplectic-radical:proof},
+\pageref{c20:stdpar-quotient-action:proof} and
+\pageref{c20:stdpar-flag-indexing:proof}, give the polarization kernel,
+opposite-weight duality, characteristic-dependent symplectic radical
+law, quotient action and flag-index transport. The earlier AI
+derivations keep their original credit beside Conrad's constructions.
+
+\item \textbf{Grothendieck's real regular polygons.}
+Theorem~\ref{c78:real-affine-classification}, stated on
+p.~\pageref{c78:real-affine-classification} and proved on
+p.~\pageref{c78:real-affine-classification:proof}, proves the source's
+classification by primitive roots of unity modulo inversion.
+The centroid, averaged positive definite form, and explicit affine
+map with its inverse recover the polygon from its rotation trace;
+the finite-group averaging method is credited to Milne.
+\item \textbf{The real affine rotation parameter.}
+Proposition~\ref{c78:real-period-coordinate}, stated on
+p.~\pageref{c78:real-period-coordinate} and proved on
+p.~\pageref{c78:real-period-coordinate:proof}, gives the inverse affine
+maps comparing Grothendieck's root model with
+\(u_\alpha(x,y)=(1-y+\alpha x,x)\).
+They transport the marked frame, rotation and reflection, and identify
+\(\alpha=\zeta+\zeta^{-1}\) with the earlier real period parameter.
+\item \textbf{Both excluded torsion classes.}
+Corollary~\ref{c78:real-order-two-correction}, stated on
+p.~\pageref{c78:real-order-two-correction} and proved on
+p.~\pageref{c78:real-order-two-correction:proof}, removes both
+\([0]\) and \([1/2+\mathbb Z]\) from
+\((\mathbb Q/\mathbb Z)/\{\pm1\}\) in the source's construction.
+The inverse exponential maps and the explicit order-two shear prove
+the corrected domain, retaining the earlier correction credit to
+Claude Opus 5.5 (Anthropic), at effort max.
+
+\item \textbf{Stellar powers, including infinite polygons.}
+Proposition~\ref{c22:stellar-powers}, stated on
+p.~\pageref{c22:stellar-powers} and proved on
+p.~\pageref{c22:stellar-powers:proof}, gives the exact admissible
+powers: \(\gcd(n,r)=1\) for finite order \(n\), and
+\(r=\pm1\) for an infinite polygon.
+Its inverse cyclic coordinates transport the full automorphism
+group and the unique affine-extension property, retaining the
+manuscript statements and the earlier correction credit.
+\item \textbf{Quadratic weights and the order-four lines.}
+Proposition~\ref{c22:quadratic-weights}, stated on
+p.~\pageref{c22:quadratic-weights} and proved on
+p.~\pageref{c22:quadratic-weights:proof}, gives every cyclic
+weight space in \(k[x,y]_{\leq2}\) and every full-dihedral stable
+line in the split model.
+It treats orders three and four explicitly and compares the
+order-four lines with Dunkl's complex coordinates by inverse
+polynomial-ring maps.
+\item \textbf{Complete quadratic evaluation kernels.}
+Proposition~\ref{c22:circumscribed-conics}, stated on
+p.~\pageref{c22:circumscribed-conics} and proved on
+p.~\pageref{c22:circumscribed-conics:proof}, gives the kernels
+of dimensions one, two and three for orders \(n\geq5\),
+\(n=4\) and \(n=3\), with explicit coefficient inverses.
+The Fourier and Lagrange inverses identify the vertex values
+and yield the complete invariant circumscribed-conic list;
+the classical interpolation methods receive their bounded
+human-source credit.
+
+\item \textbf{The corrected full dihedral quotient.}
+Proposition~\ref{c22:sf-bks-quotient}, stated on
+p.~\pageref{c22:sf-bks-quotient} and proved on
+p.~\pageref{c22:sf-bks-quotient:proof}, identifies the surface in
+Brion, Kraft and Schwarz's Example~2.22 with the rotation quotient.
+The map \(q(U,V,W)=(U+V,W)\) gives its full-dihedral quotient;
+explicit character-module and local interpolation inverses prove
+the corrected principal cover.  Grothendieck's invariant coordinates,
+Domokos's invariant-ring statement, Dunkl's even-order models and the
+classical interpolation methods retain their precise source scopes.
+\item \textbf{Reflection classes and the parity qualification.}
+Proposition~\ref{c22:sf-bks-reflections}, stated on
+p.~\pageref{c22:sf-bks-reflections} and proved on
+p.~\pageref{c22:sf-bks-reflections:proof}, transports Keith Conrad's
+conjugacy theorem to the same representation by inverse normal-form
+maps.  The one class at odd order becomes two classes at even order;
+the complete fixed-line list in the cited example is preserved.
+\item \textbf{A local exponent in the commutator proof.}
+The complete calculation on
+p.~\pageref{c22:sf-conrad-commutator-exponent} replaces the printed
+\(r^{i+1}\) in one intermediate line of Conrad's Theorem~A.1 by
+\(r^{i+j}\).  Direct multiplication gives
+\([r^i,r^js]=r^{2i}\), and the identity-rotation control detects the
+printed slip.  The commutator subgroup conclusion remains the
+credited human theorem.
+
+\end{itemize}
+{\setlength{\emergencystretch}{3em}
+Chapter~\ref{ch:isotropic-flags-stabilizers} gives explicit stabilizer,
+kernel, and flag-chart maps for Grothendieck's isotropic filtrations on
+cote~77. Deligne's hyperbolic splitting and Clifford calculations and
+Conrad's orthogonal and parabolic descriptions supply the human source
+comparisons. The arbitrary-ring coordinate formulas determine the
+geometric dimensions and the residual rank, with the original correction
+proposals credited at their precise scope. The chapter records the local
+source repairs with their complete calculations and comparison maps
+\cite[physical pp.~149--156]{Grothendieck77}
+\cite[Expos\'e XII, \S1]{Deligne1973Quadriques}
+\cite[Appendix C]{Conrad2014Reductive}.\par}
+
+\tableofcontents
+\mainmatter
+\input{chapters/01_flags}
+\input{chapters/02_triangulated}
+\input{chapters/03_regular}
+\input{chapters/04_basis_triangles}
+\input{chapters/05_incidence_order}
+\input{chapters/06_convolution}
+\input{chapters/07_profinite}
+\input{chapters/08_conformal}
+\input{chapters/09_arithmetic}
+\input{chapters/10_section_functors}
+\input{chapters/11_connections_cartier}
+\input{chapters/12_scalar_transport}
+\input{chapters/13_cubic_lines_roots}
+\input{chapters/14_polyhedral_reflections}
+\input{chapters/CHAPTER15_C3_READER_CANDIDATE_V4}
+\input{chapters/16_kummer_products_C3_CANDIDATE_V8}
+\input{chapters/17_cubic_graphs_C3_CANDIDATE_V9}
+\input{chapters/18_incidence_links_flags_C3_CANDIDATE_V5}
+\input{chapters/19_quadratic_identities_C4_CANDIDATE_V12}
+\input{chapters/20_isotropic_flags_stabilizers_C5}
+\input{chapters/21_real_regular_polygons_C5}
+\input{chapters/22_stellar_powers_quadratic_weights_C5}
+\backmatter
+\bibliographystyle{plainnat}
+\microtypesetup{protrusion=false}
+\bibliography{TOME_references}
+\end{document}

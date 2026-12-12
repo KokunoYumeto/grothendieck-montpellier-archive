@@ -1,0 +1,778 @@
+\chapter{Incidence, order, and reconstruction}\label{ch:incidence-order}
+\noindent\textit{Methods: completion graphs, parabolic cosets, categories of elements, barycentric coordinates, and quotient cones.}
+
+A full flag records one incident member of every rank. Forgetting some of its members leaves a precise question: do the remaining rank changes connect all its completions? The answer is measured by the fibre of an explicit orbit map. Theorem~\ref{io:thm-residues} identifies this fibre with the connected components of the completion graph. Theorem~\ref{io:thm-cosets} then gives the inverse construction from a group with the parabolic intersection property.
+
+The same attention to actual incidence governs the other constructions in this chapter. A Boolean lower ideal identifies the faces inside one simplex, while its vertex set can occur in several different simplices. The category-of-elements construction retains those actual simplices. For polygons, the orientation is a two-element set of flag orbits; the digon shows exactly how its image among vertex permutations can lose one of those choices. For convex polytopes, closure, polarity and the quotient-cone section supply the maps between open faces, closed faces and face intervals.
+
+The proofs establish seven steps.
+\begin{enumerate}
+\item Adjacent incidences recover their rank layers. Thinness gives unique changes of a flag, and paths of allowed changes identify every fibre of the partial-flag orbit map.
+\item In a regular flag action, those paths are right multiplications by a parabolic subgroup. The intersection identities give a common representative for every coset chain and reconstruct every section.
+\item A face is its actual presheaf element together with its type. Restriction gives its Boolean lower ideal; ordered vertex subsets give precisely the semisimplicial face maps.
+\item Barycenters identify the order complex with the glued realization. A separation of omitted generator indices constructs a common representative for every compatible ordered overlap.
+\item A connected contour is a regular dihedral flag set. Its two rotation orbits give the orientation doublet and the inverse cyclic-torsor construction, including the parallel edges of a digon.
+\item The three possible nontrivial types of pairwise lower bounds give the complete rank-three meet criterion. A square-torus example checks the clause missing from the shorter four-condition list.
+\item A simplex-link identification proves the PL interval theorem. The double-suspension construction gives explicit finite posets testing the stronger topological assertions, while the triangular circle checks their separate dimension shift.
+\end{enumerate}
+
+Grothendieck's graph and contour notes occur in cote~75, scans~004--009 and~023--024 \citep{Grothendieck75}. His incidence and type diagrams occur in cote~76, scans~003--005 and~016--030; the contour and cyclic-torsor descriptions occur in cote~78, scans~055--062. Cote~87, scans~028--041, develops convex faces, orientation doublets, bounded meets and joins, and the lower-sphere rank condition. Cote~88, scans~005--007, describes the chamber and wall-order data of a Coxeter flag \citep{Grothendieck76,Grothendieck78,Grothendieck87,Grothendieck88}.
+
+Vince's incidence reconstruction, Schulte's regular coset construction, Davis's parabolic support theorem, Bj\"orner's regular-cell posets, Rockafellar's convex-face partition, Weis's proof of Alfsen's minimal-face formula, and Cannon's double-suspension theorem are the human results used at the exact scopes stated below. The earlier AI-produced combinatorial treatment contains the square, dihedral and torus corrections and the expanded incidence comparisons \citep{EarlierIncidenceDraft2026}. Their prior contribution is retained. Hua's ordered-overlap, vertex-order and exceptional-order proofs are credited with its AI-production provenance beside Grothendieck's original argument; no claim of new priority is attached to these reconstructions.
+
+\section{Ranked incidences and their full flags}
+
+\begin{definition}[Ranked incidence posets]\label{io:def-ranked}
+A ranked incidence poset of rank \(r\geq1\) has proper ranks \(0,\ldots,r-1\), a least element of rank \(-1\), a greatest element of rank \(r\), and every maximal chain has one member of each rank. A full flag records its proper members. A partial flag is a subchain, possibly empty. The poset is \emph{thin} when every interval of rank difference two has exactly two interior elements. The completion graph of a partial flag joins two of its full-flag extensions when they differ at exactly one unprescribed rank. The poset is \emph{strongly flag-connected} when every completion graph is connected. The sets of faces and flags may be infinite.
+\end{definition}
+
+\begin{lemma}[Recovering adjacent ranks]\label{io:lem-adjacent-ranks}
+Let \(F_0,\ldots,F_n\) be disjoint sets, with relations \(I_i\subseteq F_i\times F_{i+1}\) surjective onto \(F_{i+1}\). Equality and paths in these relations define a partial order. Its successive minimal-element layers are exactly the \(F_i\), its covers raise the layer by one, and its adjacent comparisons recover the \(I_i\). Every chain has at most \(n+1\) members. These constructions are inverse to taking adjacent comparisons in a finite-height poset with those layers and with every cover raising the layer by one. A partial chain extends to any larger set of ranks with the same maximum; deleting entries along increasing injections satisfies the semisimplicial face identities.
+\end{lemma}
+\begin{proof}\label{io:lem-adjacent-ranks:proof}
+Every nonconstant relation path strictly increases the index, proving antisymmetry; concatenation proves transitivity. An element of positive rank has an incoming neighbor. Thus the minimal elements are \(F_0\); after removing them the same argument gives \(F_1\), and induction gives all layers. A path across more than one rank has an intermediate member, so cannot be a cover. A path across adjacent ranks is exactly an original incidence. Conversely, in finite height a comparison can be refined to a saturated chain, and the cover hypothesis makes its steps adjacent. This recovers the original order.
+
+To extend a partial chain, fill between each consecutive pair of its retained entries using a relation path between them. Below its lowest entry, repeatedly use an incoming incidence. Select the requested additional ranks from these paths. The maximum remains unchanged. Deleting entries twice is deletion along the composite increasing injection, proving the last assertion.
+\end{proof}
+
+\begin{example}[A cover which skips a height layer]\label{io:ex-rank-gap}
+The poset with covers \(b<c<d\) and \(a<d\) has successive minimal layers \(\{a,b\},\{c\},\{d\}\). Its adjacent-layer relations recover \(b<c<d\) and leave \(a\) incomparable with \(d\). Thus a bound on chain length alone does not recover the original order; the missing comparison is exactly the cover \(a<d\).
+\end{example}
+
+\begin{example}[Comparison directions forgotten by chains]\label{io:ex-order-directions}
+Let \(P\) be the disjoint union of two three-element posets, each with two minimal elements below one maximal element. Let \(Q\) reverse the second component only. The identity on their six vertices identifies the sets of chains and therefore their order complexes and their face posets. However \(P\) has four minimal and two maximal elements, \(P^{\mathrm{op}}\) has two minimal and four maximal elements, and \(Q\) has three of each. These counts rule out an order isomorphism from \(Q\) to either \(P\) or \(P^{\mathrm{op}}\).
+\end{example}
+
+\begin{theorem}[Changes of a thin flag]\label{io:thm-flips}
+In a thin ranked incidence poset there is a unique change \(s_i\) of a full flag at each rank \(i\). These changes are fixed-point-free involutions and satisfy
+\[
+ s_i s_j=s_j s_i\qquad(|i-j|\geq2).
+\]
+Every nonempty product at pairwise nonadjacent ranks has no fixed flag. Truncation at a retained rank commutes with changes below that rank and forgets changes strictly above it.
+\end{theorem}
+\begin{proof}\label{io:thm-flips:proof}
+Between the neighbors of the rank-\(i\) entry lie exactly two possible entries. Replace the current one by the other, using the formal endpoints at the two extreme ranks. Repeating the replacement returns the original entry, and the entry changes. If \(|i-j|\geq2\), neither of the two neighboring entries used at rank \(i\) is changed at rank \(j\), and conversely. The replacements therefore commute. In a product over nonadjacent ranks, each selected entry is changed exactly once and no other selected operation changes it back; a nonempty such product changes the tuple. Truncation has the stated behavior because it deletes exactly the higher entries.
+\end{proof}
+
+\begin{example}[The square and tetrahedron]\label{io:ex-elementary-flags}
+For a square with vertices \(v_i\) and edges \(e_i=v_iv_{i+1}\), indices modulo four, the eight flags are \((v_i,e_i)\) and \((v_{i+1},e_i)\). Changing rank zero exchanges the endpoints of an edge, while changing rank one exchanges the two edges at a vertex. Their respective orbit sets are the four edges and the four vertices.
+
+A tetrahedral flag is an ordering \((a,b,c,d)\) of its four vertices, representing \(a\subset ab\subset abc\). Its \(24\) flags have changes given by the adjacent swaps of the four positions. The changes at ranks zero and two commute because they exchange disjoint pairs of positions.
+\end{example}
+
+\begin{theorem}[The exact residue fibre]\label{io:thm-residues}
+\resultid{AI-integrated Stacks \path{run:HEXAGON_SERIES_IV_COMBINATORIAL_2:prop:flags-residue}}
+\resultid{\href{https://kokunoyumeto.github.io/results-library/c/0823/index.html\#e-research-sa04-a1-residues}{results library 823.42}}
+Let \(F\) be the full flag set of a thin ranked incidence poset. For a set \(T\) of retained ranks, deletion induces a surjection
+\[
+ F/\langle s_i:i\notin T\rangle\longrightarrow\mathcal F_T(P).
+\]
+Its fibre at a partial flag is exactly the set of connected components of its completion graph. Thus these maps are all bijections exactly when the poset is strongly flag-connected; their identifications then commute with further deletion of ranks.
+
+For any thin typed incidence structure with connected flag graph and with every partial flag extending, a type-preserving automorphism fixing one full flag is the identity. Consequently a subgroup regular on full flags is the entire type-preserving incidence automorphism group.
+
+More generally, let \(G\) act regularly on the full flags of a thin typed incidence structure whose partial flags all extend. Fix a full flag \(c\), let \(\rho_i c=s_i c\), and put
+\[
+ P_T=\langle\rho_i:i\notin T\rangle,
+ \qquad K_T=\operatorname{Stab}_G(c_T).
+\]
+Then \(P_T\subseteq K_T\), and the fibre of
+\[
+ G/P_T\longrightarrow G/K_T,\qquad gP_T\longmapsto gK_T
+\]
+at \(gc_T\) is canonically its completion-graph component set. These are left cosets; no normality assumption is needed. The coset assertion uses thinness and extension, without requiring the incidence structure to be a poset or its distant changes to commute.
+\end{theorem}
+\sourcecredit{Vince gives the incidence reconstruction and its connected-residue hypotheses in \S3, Theorems~3.1--3.3, pp.~5--8 \citep{Vince1983}. His Figure~2 exhibits the need for the residue condition. Grothendieck poses the singleton and general partial-flag recovery questions in cote~76, scans~004--005. The displayed component and coset maps specify the passage between these formulations. The three-rank instance is Proposition~\ref{rf:prop-poly-residue}. The general flag-fixing rigidity is also Lemma~\ref{rf:lem-poly-rigidity}; Grothendieck gives its rank-changing mechanism in cote~70, scan~118, conditions~(19)--(22) \citep{Grothendieck70}.}
+\begin{proof}\label{io:thm-residues:proof}
+A partial flag extends to a maximal chain, so deletion is surjective. An allowed change preserves every retained entry. A path in its completion graph is exactly a word in those changes; its components are therefore their orbits. This proves the first assertion, including the empty partial flag.
+
+An automorphism commutes with each unique rank change. Under the identification \(G\to F\), \(g\mapsto gc\), the rank-\(i\) change is consequently right multiplication by \(\rho_i\). Also \(\rho_i^2=1\). Each generator omitted from \(T\) fixes \(c_T\), proving \(P_T\subseteq K_T\). The full flags extending \(c_T\) are \(K_Tc\), and their allowed-change components are precisely \(kP_Tc\). Translation by \(g\) proves the claimed fibre identification and supplies its inverse.
+
+For the rigidity assertion, an automorphism fixing a full flag and commuting with each unique change fixes every flag reached from it. Connectivity makes this every full flag. Each object belongs to a full flag, so the automorphism fixes every object. If \(G\) is regular on flags and \(h\) is any type-preserving incidence automorphism, choose the unique \(g\in G\) with \(gc=hc\). Then \(g^{-1}h\) fixes \(c\), so it is the identity. This proves the whole-group assertion.
+\end{proof}
+
+\begin{example}[Identifying two octahedral vertices]\label{io:ex-octahedron}
+Take opposite apices \(u,d\), four equatorial vertices \(v_i\), the four equatorial edges, eight radial edges and eight triangular faces \(uv_iv_{i+1}\), \(dv_iv_{i+1}\). Identify \(u,d\) to a single vertex \(p\), retaining all edge and face objects and their incidences. The resulting poset is thin. The original flag map is a bijection on its \(48\) flags and commutes with every rank change, because no edge or face contains both apices. Its flag graph is connected. At \(p\), however, the completion graph has the two eight-cycles inherited from \(u\) and \(d\). The formal-to-actual vertex map therefore has six vertices in its source, five in its target, and a two-element fibre at \(p\).
+\end{example}
+
+\section{The regular coset construction and quotient residues}
+
+Let \(I=\{0,\ldots,r-1\}\), let \(G\) be generated by nonidentity involutions \(\rho_i\), and write \(G_J=\langle\rho_j:j\in J\rangle\), with \(G_\varnothing=\{1\}\). The \emph{string intersection conditions} are
+\[
+ \rho_i\rho_j=\rho_j\rho_i\quad(|i-j|\geq2),
+ \qquad G_J\cap G_L=G_{J\cap L}\quad(J,L\subseteq I).
+\]
+
+\begin{theorem}[Reconstruction from parabolic cosets]\label{io:thm-cosets}
+Under the string intersection conditions, take the left cosets \(gG_{I\setminus\{i\}}\) as the rank-\(i\) faces. Declare faces of different ranks incident when their cosets intersect, order by rank, and adjoin bottom and top. This gives a thin, strongly flag-connected ranked incidence poset. Its full flags are exactly
+\[
+ g\longmapsto\bigl(gG_{I\setminus\{0\}},\ldots,
+                     gG_{I\setminus\{r-1\}}\bigr),
+\]
+and its full rank-preserving automorphism group is the left action of \(G\).
+
+Conversely, a thin strongly flag-connected ranked incidence poset with a regular flag group \(G\) gives these conditions. Its inverse face identification is \(gG_{I\setminus\{i\}}\mapsto gc_i\). A section between two fixed faces is the same construction on the intervening interval of generators, with exterior entries fixed.
+\end{theorem}
+\sourcecredit{These are the regular incidence and string \(C\)-group constructions. Schulte gives the stabilizer identities and the reconstruction in \S\S3--4, especially Lemmas~3.1--3.6 and Theorem~4.1 \citep{Schulte2017}. The proof below gives the actual coset and section maps.}
+\noindent\textit{Proof mechanism.} The string condition factors the stabilizer of a middle rank into lower and upper groups. That factorization proves transitivity of incidence and produces a common representative for every chain. The intersection identities then determine the flags and every residue.
+\begin{proof}\label{io:thm-cosets:proof}
+Write \(G_i=G_{I\setminus\{i\}}\). At rank \(j\), the lower and upper generators commute, so
+\[
+ G_j=G_{\{0,\ldots,j-1\}}G_{\{j+1,\ldots,r-1\}}.
+\]
+For successive incidences of ranks \(i<j<k\), translate the middle face to \(G_j\). The outer faces have representatives \(a,b\in G_j\). Every element of \(G_j\) belongs to \(G_iG_k\): its upper factor belongs to \(G_i\), its lower factor to \(G_k\). Thus \(a^{-1}b\in G_iG_k\), which means \(aG_i\cap bG_k\ne\varnothing\). This proves transitivity of the proposed order. Antisymmetry follows from ranks and equality of intersecting same-rank cosets.
+
+Every chain has a common representative. Induct on its length, translate a common representative for all but its last face to \(1\), and let \(j\) be the last retained rank before the new rank \(k>j\). The new face is \(hG_k\) with \(h\in G_j\). Write \(h=h_+h_-\) with upper and lower factors. Since \(h_-\in G_k\), its coset is \(h_+G_k\). The element \(h_+\) belongs to every earlier \(G_i\), since their ranks are at most \(j\). It is the required common representative. This also extends every chain to a full flag.
+
+The intersection identities give \(\bigcap_{i\in T}G_i=G_{I\setminus T}\). For all ranks this is trivial, proving uniqueness of the representative of a full flag. Omitting only rank \(i\) leaves the two representatives in \(\langle\rho_i\rangle\); hence thinness. A partial flag has representatives \(gG_{I\setminus T}\), connected by words in the omitted generators. Thus every residue is connected, including the whole flag graph.
+
+Left multiplication is regular on full flags. An arbitrary rank-preserving automorphism commutes with each unique rank change. Compose it with a left translation to fix the base flag; it then fixes each neighboring flag and, along paths, every flag. Every face belongs to a flag, so the automorphism is the identity. This proves the full automorphism assertion.
+
+Conversely, automorphisms commute with changes and regularity transfers the involution and distant-commutation identities to the base-neighbor elements \(\rho_i\). Global connectivity gives generation. By Theorem~\ref{io:thm-residues}, strong flag connectivity identifies \(G_J\) with the stabilizer of the base partial flag of ranks \(I\setminus J\). Intersecting two such stabilizers gives the stabilizer of their union, proving the intersection identities. The face stabilizer is \(G_i\), so \(gG_i\mapsto gc_i\) is a bijection. Two faces occur in one flag exactly when their cosets have a common representative, proving preservation and reflection of order.
+
+For a section between ranks \(a<b\), retain the base entries outside \(a<i<b\). Its full flags differ exactly by the intervening subgroup. The preceding flag bijection identifies its faces with that subgroup's parabolic cosets. Forgetting the fixed exterior entries is the section map, and adjoining them is its inverse. No finiteness of the group was used.
+\end{proof}
+
+\begin{corollary}[The string Coxeter instance]\label{io:cor-coxeter-polytope}
+The standard parabolic-coset construction of a string Coxeter system gives the ranked incidence poset of Theorem~\ref{io:thm-cosets}. Its rank-two sections are the polygons of the specified adjacent orders, including digons for order two and the infinite polygon for infinite order. Every nonempty product of pairwise nonadjacent simple generators is nonidentity. A choice of one flag identifies a regular homogeneous flag set with the regular group torsor.
+\end{corollary}
+\begin{proof}\label{io:cor-coxeter-polytope:proof}
+For a Coxeter system, the set \(S(w)\) of letters in a reduced expression is well-defined, and
+\[
+ W_J=\{w:S(w)\subseteq J\}.
+\]
+These are Davis's Proposition~4.1.1 and Corollary~4.1.2, with Theorem~4.1.6 giving the parabolic Coxeter systems \citep[pp.~44--45]{Davis2008}. They imply \(W_J\cap W_L=W_{J\cap L}\). Theorem~\ref{io:thm-cosets} applies. For a pairwise nonadjacent set \(J\), its parabolic Coxeter presentation has only commuting involutions, hence is \((\mathbb Z/2)^J\); the product of all its indicated generators is nonidentity. The two-generator parabolic is dihedral of the specified order, so the section identification and Theorem~\ref{io:thm-contour-classification} give its polygon. Finally \(g\mapsto gc\) is the pointed regular-torsor identification.
+\end{proof}
+
+\begin{proposition}[The lower, upper and interval quotient maps]\label{io:prop-quotients}
+Let \(s_0,\ldots,s_n\) act on a set \(F\), with distant commutations. Put
+\[
+ H_i^- =\langle s_0,\ldots,s_{i-1}\rangle,
+ \qquad H_i^+=\langle s_{i+1},\ldots,s_n\rangle.
+\]
+The lower group acts on \(F/H_i^+\), and its orbits are the fibres of the quotient retaining rank \(i\). Further lower-type quotients are the formal partial flags retaining those types and \(i\). The upper statement is obtained by reversing ranks. For \(i<j\), quotient by the generators below \(i\) or above \(j\); the internal generators \(s_{i+1},\ldots,s_{j-1}\) act, and their orbits are the formal partial flags retaining \(i,j\). These identifications use the same representatives. For the regular action \(F=G\) satisfying the string intersection conditions of Theorem~\ref{io:thm-cosets}, these sections are its actual coset sections, and the intervening group acts faithfully on their full flags.
+\end{proposition}
+\begin{proof}\label{io:prop-quotients:proof}
+The lower and upper groups commute because their indices have a separating rank. Thus each acts on the other's orbit set. Taking both sets of orbits is quotienting by the subgroup they generate, which omits exactly rank \(i\). The same argument after retaining a prescribed set of lower generators gives its partial-flag map. For an interval, every internal index is at distance at least two from each exterior index, so the identical argument retains exactly the two endpoints. In the coset construction, the section's full flags identify with its intervening subgroup and that group acts regularly. This supplies both the actual section comparison and preservation of the order of each element on its full flags.
+\end{proof}
+
+\begin{example}[Freeness and orders on quotient residues]\label{io:ex-dihedral-quotients}
+In the regular left action of
+\[
+ D_8=\langle r,s:r^4=s^2=1,\ srs=r^{-1}\rangle,
+ \qquad(s_0,s_1,s_2,s_3)=(r^2,r^2s,rs,s),
+\]
+every nonempty independent product is nonidentity: the single generators are nonidentity and the only independent pairs have products \(r^3s,r^2s,r^2\). There is no independent triple. However \(H_1^+=\langle rs,s\rangle=D_8\), so \(F/H_1^+\) is one point and its descended \(s_0\) fixes that point. This is also the control in Example~\ref{ex:flags-two-darts}. Reversing the labels gives the upper failure.
+
+On \(F/\langle s_3\rangle=F/\langle s\rangle\), the lower generators \(s_0,s_1\) descend and their product is \(s\). That product has order two on \(F\) and order one on the quotient. For an internal-interval instance, use the regular action of \(D_8\times\langle t\rangle\times\langle u\rangle\), with independent central involutions \(t,u\), and the six generators
+\[
+ (t,r^2,r^2s,rs,s,u).
+\]
+An independent product involving \(t\) or \(u\) is nonidentity in that factor; all other tests are the four-generator tests above. For endpoints \(0,2\), the exterior generators at \(3,4,5\) generate \(D_8\times\langle u\rangle\). Their quotient has two elements and its only internal generator, \(r^2\), is the identity.
+
+There is also a rank-three example with both adjacent orders four: take \((t_0,t_1,t_2)=(s,rs,r^2s)\) on the regular \(D_8\)-set. Its independent product is \(t_0t_2=r^2\ne1\). Both end parabolics are \(D_8\), while \(\langle t_0,t_2\rangle\) has order four. Thus its formal vertex and face sets are singletons and its edge set has two elements. The map from its eight original flags to actual incidence chains has two target elements and fibres of size four. The universal Coxeter construction and this quotient are related by this explicit map, whose fibres record the failed recovery.
+
+The regular-action qualification in Proposition~\ref{io:prop-quotients} is also necessary even when the generator group satisfies the intersection property. Let \(S_4\) act naturally on \(\{1,2,3,4\}\), with \((s_0,s_1,s_2)=((12),(23),(34))\). The quotient by \(\langle s_2\rangle\) has the three orbits \(\{1\},\{2\},\{3,4\}\). Its descended \(s_0\) fixes \(\{3,4\}\), although \(s_0\) has order two. The equivariant map from the regular action is \(g\mapsto g(3)\); it sends the regular residue action to this fixed quotient section.
+\end{example}
+
+\section{Boolean lower ideals and typed presheaves}
+
+\begin{definition}[Boolean incidence data]\label{io:def-boolean}
+A Boolean incidence poset is a poset \(D\) for which each principal lower ideal is the nonempty subset poset of a finite set. The whole poset may be infinite. Write \(V\) for its minimal elements and \(V_d=\{v\in V:v\leq d\}\). For any set \(T\), a \(T\)-typing is a map \(\tau:D\to\mathcal P^*_{\mathrm{fin}}(T)\) inducing an order isomorphism on each principal lower ideal onto the nonempty subsets of \(\tau(d)\). Morphisms of typed posets preserve type and order.
+\end{definition}
+
+\begin{theorem}[The category of elements]\label{io:thm-presheaves}
+The \(T\)-typed Boolean incidence posets are equivalent to contravariant set-valued functors on \(\mathcal P^*_{\mathrm{fin}}(T)\). The two constructions are
+\[
+ D_X=\{(I,x):x\in X(I)\},\qquad
+ (J,y)\leq(I,x)\Longleftrightarrow J\subseteq I,
+ \ y=\operatorname{res}_{I,J}x,
+\]
+and \(X_D(I)=\{d:\tau(d)=I\}\), with the unique lower face as restriction. Their natural isomorphisms preserve the actual elements.
+
+For an untyped Boolean poset, \(d\mapsto V_d\) gives the typing over its actual vertex set, and each singleton fibre has one element. A coloring \(c:V\to T\), injective on each \(V_d\), gives the typed fibre
+\[
+ X(I)=\coprod_{\substack{J\subseteq V\text{ finite, nonempty}\\c|_J:J\xrightarrow{\sim}I}}
+                         \{d:V_d=J\}.
+\]
+Conversely the actual vertex set is \(\coprod_{t\in T}X(\{t\})\), with its indicated color map. No global injectivity of that color map is imposed.
+\end{theorem}
+\sourcecredit{Grothendieck gives the Boolean-ideal, actual-vertex and external-color constructions in cote~76, scans~016--020. The formulas specify the equivalence on arrows as well as objects.}
+\begin{proof}\label{io:thm-presheaves:proof}
+Restriction identities give reflexivity and transitivity of the displayed relation; comparisons in both directions have equal types and equal elements, proving antisymmetry. The ideal below \((I,x)\) consists exactly of its restrictions to nonempty subsets of \(I\). Conversely, the unique lower face of each smaller type composes to the unique face of the final type, so defines a functor. The maps \(d\mapsto(\tau(d),d)\) and \((I,x)\mapsto x\) give the two inverse identifications. Natural transformations act componentwise and preserve order. A type-preserving order map preserves the unique lower face of each type and therefore gives a natural transformation.
+
+A minimal element of a principal lower ideal is minimal in all of \(D\), because any smaller element would lie in the same ideal. Its atoms are therefore the actual vertices \(V_d\), proving the canonical typing. A color-injective face restricts to the actual vertex subset mapping to each smaller color set; this gives the displayed coproduct restriction. In reverse, the singleton-type objects are exactly the minimal elements of \(D_X\). These formulas recover both the objects and their restrictions.
+\end{proof}
+
+\begin{proposition}[The map to the vertex complex]\label{io:prop-vertex-complex}
+For a Boolean incidence poset, \(d\mapsto V_d\) maps onto a downward-closed family of nonempty finite vertex subsets and is an isomorphism on every principal lower ideal. It is globally injective exactly when every \(d\) is the least upper bound in \(D\) of its vertices. In that case it is an order isomorphism onto the nonempty face poset of that abstract simplicial complex.
+\end{proposition}
+\begin{proof}\label{io:prop-vertex-complex:proof}
+All nonempty subsets of \(V_d\) occur uniquely below \(d\). If the vertex map is injective and \(e\) is an upper bound of the vertices of \(d\), its Boolean ideal has a face with vertex set \(V_d\). Injectivity makes that face \(d\), proving \(d\leq e\). Conversely, two faces with the same vertex set are the same least upper bound. The same argument proves order reflection when the map is injective.
+\end{proof}
+
+\begin{example}[Joins alone do not make a Boolean ideal]\label{io:ex-nonboolean-join}
+Let \(a,b,c\) be three incomparable minimal elements below a greatest element \(u\), with no others. Every nonempty bounded finite subset has a join, and each element is the join of its minimal elements. The vertex-set map has image
+\[
+ \{\{a\},\{b\},\{c\},\{a,b,c\}\}\subset\mathcal P^*(\{a,b,c\}).
+\]
+It omits all three two-element subsets. In particular the ideal below \(u\) has four elements instead of seven, which proves the failure of Booleanity with the exact order map displayed.
+\end{example}
+
+\begin{example}[The empty type adds a lower object]\label{io:ex-empty-type}
+Extend the type category to include \(\varnothing\), and give both \(\varnothing\) and \(\{t\}\) a singleton fibre with the unique restriction. Its category of elements is a two-element chain. The empty-type element is minimal; the singleton-type element is not. Deleting the empty-type object recovers the one-vertex Boolean poset. This gives the explicit change caused by including empty types.
+\end{example}
+
+\section{Ordered simplices, realization and overlap}
+
+Give each face of a Boolean poset a linear order on its actual vertices, compatible with every lower face. A morphism of such data sends a face to one of the same dimension, carries its ordered vertices bijectively in order onto those of its image, and commutes with every lower-face restriction. Thus it induces an order isomorphism on each principal lower ideal; it need not be globally injective.
+
+\begin{theorem}[Locally ordered faces]\label{io:thm-ordered-simplices}
+Locally ordered Boolean incidence posets with these morphisms are equivalent to semisimplicial sets whose vertices within each simplex are distinct, with degree-preserving maps commuting with face maps. Here the indexing category consists of finite nonempty linearly ordered sets and increasing injections. A face with \(k+1\) vertices gives a \(k\)-simplex, and increasing injections select its ordered vertex subsets. Conversely the actual simplices form the Boolean face poset.
+\end{theorem}
+\begin{proof}\label{io:thm-ordered-simplices:proof}
+The unique face on an ordered subset defines each face map. Selecting two subsets successively equals selection along the composite injection, giving the semisimplicial identities. Conversely, in a simplex with distinct vertices, different subsets of positions give different face objects, because their vertex sets differ. The face relation is transitive, and equal dimension permits only the identity injection; it is therefore a partial order with the asserted Boolean ideals. The order of positions supplies the compatible vertex orders.
+
+A degree-preserving semisimplicial map takes the ordered vertices of a simplex to the ordered vertices of its image. Both lists have the same length and distinct members, so this is a bijection on that face. Conversely the specified local vertex bijections commute with every subset selection. These are the inverse constructions on arrows, and the object constructions return the same actual simplices and faces.
+\end{proof}
+
+\begin{proposition}[Global vertex orders]\label{io:prop-global-orders}
+For finite locally ordered Boolean data, a global total order inducing the local orders exists exactly when the directed actual-edge graph has no directed cycle. For arbitrary such data, a partial order inducing those orders and whose comparable distinct pairs are exactly actual edge endpoints exists exactly when the oriented-edge relation is irreflexive and transitive; it is then unique. When the canonical face-to-vertex-set map \(d\mapsto V_d\) is injective and a global order extends the local orders, that map gives a simplicial inclusion into the order complex. Its image consists precisely of the chains which occur as actual faces.
+\end{proposition}
+\sourcecredit{Grothendieck's vertex-order problem is in cote~76, scans~021--025. Hua's Theorem~57.5, p.~288 \citep{Hua2026}, proves the exact transitivity criterion and the triangle-boundary control. This AI-produced proof contribution is separate from Grothendieck's question; the additional total-order construction here is given explicitly.}
+\begin{proof}\label{io:prop-global-orders:proof}
+A total order cannot contain a directed cycle. Conversely a finite acyclic directed graph has a vertex with no incoming edge: otherwise repeatedly taking incoming edges eventually repeats a vertex. Remove such vertices successively. Their removal order puts every directed edge forwards, and every pair inside a face is an edge with its local orientation, so it induces every local order.
+
+The strict relation of a partial order with exactly the stated comparable pairs must be the oriented-edge relation itself. Irreflexivity and transitivity are precisely what make that relation a strict partial order. Adding equality gives the unique required order. Finally each actual face is an ordered chain, and injectivity on vertex sets gives the claimed inclusion; its image is exactly the chains represented by the original faces.
+\end{proof}
+
+\begin{example}[Three order controls]\label{io:ex-order-controls}
+Two distinct edges can share the same endpoints while each has a Boolean lower ideal. Give them opposite orders: their oriented-edge relation contains both directions and cannot extend to a total order. Three edges oriented cyclically give another directed-cycle obstruction. On the other hand, the boundary of a triangle with the order \(0<1<2\) has a transitive edge relation and a compatible global order, but its inclusion into the order complex omits the three-vertex simplex. In particular filling every composable edge pair by a triangle implies transitivity, but is unnecessary for it.
+\end{example}
+
+\begin{theorem}[The finite Boolean realization]\label{io:thm-realization}
+For finite Boolean \(D\), glue the closed simplices \(\Delta(V_d)\) along the unique actual lower faces. This gives a regular cell complex with simplex-shaped cells. The map
+\[
+ |\Delta(D)|\longrightarrow |D|,\qquad d\longmapsto b_d,
+\]
+sending each order-complex vertex to its cell barycenter and extending affinely on chains is a homeomorphism. It is compatible with every principal lower ideal. In particular finitely many nonempty finite type fibres give a finite triangulation of this realization.
+\end{theorem}
+\sourcecredit{The classical regular-cell realization of a Boolean poset and its order-complex subdivision are treated by Bj\"orner in \S2.3 and Proposition~3.1, with its proof on p.~11 \citep{Bjorner1984}. The coordinates below give an explicit inverse for the barycentric homeomorphism and keep the actual lower faces throughout.}
+\begin{proof}\label{io:thm-realization:proof}
+A point in a closed cell has a unique actual support face, determined by its positive coordinates. Two representatives agree in the gluing precisely when that support face and its coordinates agree. Between any two cells the equivalence relation is the finite union, over their common actual faces, of equality on that face with zero coordinates outside it. These are closed relations on compact simplices. The quotient is therefore compact Hausdorff. No two different points of one simplex are identified, so its characteristic map is an embedding and its boundary is its union of proper faces.
+
+The barycenter maps agree on common chain faces. For an explicit inverse in a cell, list its positive coordinates as \(t_{i_1}\geq\cdots\geq t_{i_m}>0\), put \(J_k=\{i_1,\ldots,i_k\}\) and \(t_{i_{m+1}}=0\). Then
+\[
+ t=\sum_{k=1}^m k(t_{i_k}-t_{i_{k+1}})\,b_{J_k}.
+\]
+The coefficients are nonnegative and sum to one. Tied coordinates give zero coefficients, so the chain after deleting zero terms is independent of the ordering inside each tie. It uses the unique actual faces below that cell and agrees on a common support face. This proves bijectivity. Compactness and the Hausdorff property make the continuous bijection a homeomorphism. Finite support of the type fibres means exactly that there are finitely many actual cells.
+\end{proof}
+
+\begin{proposition}[Reversal of simplex orders]\label{io:prop-order-reversal}
+For any semisimplicial set, reverse increasing injections by
+\[
+ \alpha:[p]\hookrightarrow[q]
+ \quad\longmapsto\quad
+ \operatorname{rev}(\alpha)(j)=q-\alpha(p-j).
+\]
+Reversing barycentric coordinates gives an involutive homeomorphism from its realization to the realization of the reversed semisimplicial set. When vertices within each simplex are distinct, the underlying Boolean incidence poset is unchanged.
+\end{proposition}
+\begin{proof}\label{io:prop-order-reversal:proof}
+The reversal respects composition and identity. If \(R_q\) reverses the coordinates of \(\Delta^q\), then \(R_q\alpha_*=(\operatorname{rev}\alpha)_*R_p\). Thus the simplexwise continuous maps respect every realization identification. They descend to continuous maps whose composites are the identity. All actual face objects remain the same.
+\end{proof}
+
+\begin{example}[The two-edge realization]\label{io:ex-two-edges}
+Two different edges with the same two vertices realize as two intervals with both corresponding endpoint pairs glued, hence as a circle. The canonical vertex-set map identifies those two edge objects. On realization it maps both intervals onto one interval. Its two open-edge preimages give the precise fibres lost by that map.
+\end{example}
+
+\begin{theorem}[Ordered overlap with the exact source hypothesis]\label{io:thm-overlap}
+Let \(s_0,\ldots,s_n\) generate a group acting on \(F\), with distant commutations; they need not be involutions. Write \(D_F(A)=F/\langle s_i:i\notin A\rangle\). Let \(A,B\) be nonempty rank sets such that \(\max A\in B\) and \(A\cap B\) is an initial segment of \(B\). Then the natural map
+\[
+ D_F(A\cup B)\longrightarrow
+ D_F(A)\mathbin{\times}_{D_F(A\cap B)}D_F(B)
+\]
+is surjective. There is no requirement that \(A\cap B\) be final in \(A\).
+\end{theorem}
+\sourcecredit{The weaker maximum and initial-segment hypotheses are the ones used in Grothendieck's margin and proof, cote~76, scan~029. Hua gives the ordered-overlap argument in Theorem~57.2, pp.~286--287 \citep{Hua2026}; its AI contribution and named contributor retain the provenance stated in the front source account.}
+\begin{proof}\label{io:thm-overlap:proof}
+Put \(i=\max A\), \(C=A\cap B\). Then \(i\in C\). Partition the omitted indices into \(L=\{j<i:j\notin C\}\) and \(R=\{j>i:j\notin C\}\). Every generator of \(L\) commutes with every generator of \(R\), since their indices are separated by \(i\). Therefore the subgroup omitting \(C\) is \(G_LG_R\). Initiality gives \(L\cap B=\varnothing\), and maximality gives \(R\cap A=\varnothing\).
+
+For compatible representatives \(x,y\), write \(y=g_Lg_Rx\), and take \(z=g_Rx\). Its \(A\)-orbit is that of \(x\), and its \(B\)-orbit is that of \(y\). Its \((A\cup B)\)-orbit is the required preimage. No step used involutivity.
+\end{proof}
+
+\begin{example}[The three-rank overlap]\label{io:ex-overlap}
+For \(A=\{0,1\}\), \(B=\{1,2\}\) and involutions, compatibility is \(y=s_0^\epsilon s_2^\delta x\); the shared representative is \(s_2^\delta x\). For a tetrahedron, the partial-flag counts at single ranks are \(4,6,4\), at each two-rank type they are \(12\), and at the full type they are \(24\). At the edge \(ab\), its two vertex choices and its two face choices give the four flags \((a,b,c,d),(a,b,d,c),(b,a,c,d),(b,a,d,c)\). Thus the overlap map is bijective there. On a two-element flag set with all three generators the same transposition, every target quotient is a singleton while the full-rank source has two elements. This gives a two-element fibre in the same displayed surjection.
+\end{example}
+
+\section{Contours, orientations, and cyclic torsors}
+
+A \emph{contour} consists of sets \(V,E,R\), an injection \(R\hookrightarrow V\times E\), and the two coordinate projections, each with two-element fibres. Its elements of \(R\) are incident vertex-edge pairs. A morphism consists of three commuting maps that are bijective on each of these fibres. A \emph{polygon} is a nonempty connected contour. The sets are allowed to be infinite. These definitions retain both edge objects of a digon.
+
+\begin{theorem}[The two-involution description]\label{io:thm-contour-involutions}
+Contours and their morphisms are equivalent to sets with two fixed-point-free involutions \(a,b\) satisfying \(ar\ne br\) for every \(r\), and equivariant maps. The vertex and edge sets are
+\[
+ V=R/\langle b\rangle,\qquad E=R/\langle a\rangle.
+\]
+Connected contours correspond to transitive sets for
+\(D_\infty=\langle a,b\mid a^2=b^2=1\rangle\).
+\end{theorem}
+\sourcecredit{Grothendieck's contour and polygon analysis appears in cote~78, scans~055--062 \citep{Grothendieck78}. The quotient maps in this proof also account for the local-bijection condition on morphisms.}
+\begin{proof}\label{io:thm-contour-involutions:proof}
+In a contour let \(a\) change the endpoint of an edge and let \(b\) change the edge at a vertex. They are fixed-point-free involutions. Equality \(ar=br\) would give two distinct incident pairs with both coordinates equal, contrary to the injection. Conversely send \(r\) to its two displayed orbits. Two different elements with both orbits equal would satisfy \(r'=ar=br\), so this map is injective. Its two fibres have size two and give a contour. The maps from the original vertex and edge objects to their corresponding fibres are the inverse identifications. An equivariant map takes each pair \(\{r,ar\}\) and \(\{r,br\}\) bijectively to the corresponding pair, because the target involutions have no fixed point. Conversely a local bijection commutes with changing the other member of either pair. A path in the incidence subdivision is a word in \(a,b\); this proves the connectivity assertion and the equivalence on morphisms.
+\end{proof}
+
+\begin{theorem}[Classification and flag evaluation]\label{io:thm-contour-classification}
+Every polygon is isomorphic to exactly one of the following models:
+\[
+ V=\{v_i:i\in C_n\},\quad E=\{e_i:i\in C_n\},\quad
+ \partial e_i=\{v_i,v_{i+1}\},
+\]
+where \(C_n=\Z/n\Z\), \(2\le n<\infty\), or \(C_\infty=\Z\). Its flag set is a regular set for the dihedral group \(D_n\), of order \(2n\) when finite. Between two polygons of the same size, the image of one chosen flag determines an isomorphism uniquely and can be prescribed arbitrarily. In particular its automorphism group is dihedral, including \(D_2\simeq C_2\times C_2\).
+\end{theorem}
+\begin{proof}\label{io:thm-contour-classification:proof}
+Put \(u=ba\). Reducing adjacent equal letters gives the normal forms \(u^k\) and \(u^k b\), \(k\in\Z\), in \(D_\infty\). They are distinct, as their actions by translations and reflections on \(\Z\) show. Every reflection is conjugate to \(a\) or \(b\). The stabilizer \(H\) of a point in a transitive contour action contains no reflection: a conjugate would fix another point under \(a\) or \(b\). Hence \(H\) is a subgroup of \(\langle u\rangle\simeq\Z\), and so is \(\langle u^n\rangle\) or the trivial subgroup. The case \(n=1\) would give \(ar=br\); thus \(n\ge2\), with the trivial subgroup denoted by \(n=\infty\). These subgroups are normal, so the flag action is the regular action of the quotient \(D_n\). Its vertex and edge orbits give the displayed model. Its cardinality, or its infinitude, fixes \(n\).
+
+An equivariant map between regular actions of the same group is uniquely determined by one image and is bijective. The centralizer of the left regular action consists of the right multiplications; explicitly \(h\mapsto(g\mapsto gh^{-1})\) is a group isomorphism onto that centralizer. Theorem~\ref{io:thm-contour-involutions} identifies it with the contour automorphism group. In the displayed coordinates its elements are the rotations \(v_i\mapsto v_{i+c},e_i\mapsto e_{i+c}\) and the reflections
+\[
+ v_i\mapsto v_{c-i},\qquad e_i\mapsto e_{c-i-1}.
+\]
+For \(n=2\), a reflection may fix both vertices and exchange the two edge objects; it is still a nonidentity contour automorphism.
+\end{proof}
+
+\begin{theorem}[Orientation doublets]\label{io:thm-contour-orientations}
+An orientation is a subset \(R^+\subseteq R\) exchanged with its complement by both \(a\) and \(b\). A polygon has exactly two orientations, the two \(\langle ba\rangle\)-orbits. Write \(O\) for their doublet. The maps
+\[
+ R\longrightarrow O\times V,\qquad R\longrightarrow O\times E
+\]
+are bijections. On an arbitrary contour the orientation set is the product of the orientation sets of its components, including the one-element product for the empty contour.
+
+Arbitrary oriented contours, with orientation-preserving contour morphisms, are equivalent to sets \(V\) with a fixed-point-free permutation \(f\), with maps \(\phi\) satisfying \(\phi f=f'\phi\). The inverse construction has one actual edge \(e_v\) for each \(v\in V\), with endpoints \(\{v,f(v)\}\) and origin \(v\). It retains two distinct edges on each two-cycle and includes all infinite orbits.
+
+For a polygon, the oriented successor permutations of the vertices are inverse. They are distinct for \(3\le n\le\infty\); on a digon both are the transposition. There is a split exact sequence
+\[
+ 1\longrightarrow\Aut^+(\Pi)\longrightarrow\Aut(\Pi)
+ \longrightarrow\{\pm1\}\longrightarrow1,
+\]
+whose kernel is cyclic and regular on both vertices and edges. Every element outside the kernel is an involution and acts on it by inversion.
+\end{theorem}
+\begin{proof}\label{io:thm-contour-orientations:proof}
+The alternating flag cycle, or alternating infinite line, has two parity classes. A subset exchanged by both involutions must contain exactly one of them, since its membership is forced along every path. Those are exactly the two rotation orbits. Above each vertex and each edge the two flags have opposite parity, proving both bijections. Choices on different components are independent.
+
+Given an orientation and a vertex, choose its unique flag in that orientation and cross its edge. In the model the two resulting maps are \(i\mapsto i+1\) and \(i\mapsto i-1\). They coincide precisely for \(n=2\). The automorphism formulas in Theorem~\ref{io:thm-contour-classification} show that rotations preserve both parity classes, that reflections exchange them and square to the identity, and that a reflection conjugates a rotation to its inverse. Choosing any reflection splits the sequence. The same formulas prove regularity on vertices and edges.
+
+For the arbitrary-contour equivalence, each orientation chooses exactly one outgoing and one incoming edge at every vertex. Crossing the outgoing edge defines \(f\); crossing the incoming edge backwards gives its inverse. The endpoints of an edge are distinct, so \(f\) has no fixed point. Conversely, from such an \(f\), use the edge objects \(e_v\) specified in the statement. The two edges at \(v\) are \(e_v\) and \(e_{f^{-1}(v)}\), and they are distinct because \(f^{-1}(v)\ne v\). Each edge has two distinct endpoints. The flags at the specified origins form an orientation, exchanged with its complement by both changes. The resulting successor is the original \(f\). In the other composite the edge map \(e_v\mapsto\text{the outgoing edge at }v\) and the identity on vertices give an incidence isomorphism preserving orientation.
+
+A map \(\phi\) commuting with successors sends \(e_v\) to \(e_{\phi(v)}\). At an edge its two endpoints have distinct images because \(f'\) has no fixed point; at a vertex its incoming and outgoing edge objects have distinct images for the same reason. Thus it is a contour morphism and preserves orientation. Conversely such a morphism carries the unique outgoing edge to the unique outgoing edge, so its vertex map commutes with successors. The displayed assignments are inverse on these morphisms as well as on objects.
+\end{proof}
+\sourcecredit{The permutation description and its fixed-point qualification are given in cote~75, scans~007--009 \citep{Grothendieck75}. The explicit edge objects above specify the two-cycle case and the functor on every morphism.}
+
+\begin{theorem}[Cyclic torsors with all edge objects retained]\label{io:thm-contour-torsors}
+For fixed \(3\le n\le\infty\), polygons are equivalent, on isomorphisms, to triples \((C,\{u,u^{-1}\},V)\), where \(C\) is cyclic of order \(n\), the displayed generators are distinct, and \(V\) is a \(C\)-torsor. The edges are \(\{v,uv\}\).
+
+For the full range \(2\le n\le\infty\), use instead a doublet \(\Omega\), a map \(i:\Omega\to C\) to generators with \(i(-\omega)=i(\omega)^{-1}\), and the torsor \(V\). Define
+\[
+ E=(V\times\Omega)/\bigl((v,\omega)\sim(i(\omega)v,-\omega)\bigr),
+ \qquad \partial[v,\omega]=\{v,i(\omega)v\}.
+\]
+This construction is inverse to taking \(C=\Aut^+(\Pi)\), the orientation doublet and its successor map, and the vertex torsor. Morphisms are a group isomorphism, a compatible doublet bijection and an equivariant vertex bijection. For fixed \(n\), the group \(C\) is the group associated to \(\Omega\) and the inversion action on \(\Z/n\Z\); use \(\Z\) for \(n=\infty\).
+\end{theorem}
+\begin{proof}\label{io:thm-contour-torsors:proof}
+For \(n\ge3\), each unordered pair \(\{v,uv\}\) has exactly its two displayed endpoints and determines one edge; the predecessor and successor edges at a vertex are distinct. Crossing their endpoints recovers the two successor maps and the original cyclic action. Thus \(C\to\Aut^+(\Pi)\), given by its action on vertices and edges, is an isomorphism, and the vertex torsor is unchanged. An isomorphism of polygons conjugates this cyclic group, carries the two successor maps to the two successor maps, and gives the required equivariant bijection. The reverse construction visibly preserves incidence. These are inverse functors.
+
+For the doublet construction the displayed relation is an involution without fixed points on \(V\times\Omega\). The edge classes through \(v\) have representatives \((v,\omega)\), one for each \(\omega\), and are distinct even when \(n=2\). Indeed equality of these two classes would require \(i(\omega)v=v\), impossible in a torsor for a nontrivial cyclic group. Each class has the two stated distinct endpoints. The rotation generator makes the resulting contour connected. To identify its inverse, send \([v,\omega]\) to the outgoing edge at \(v\) in orientation \(\omega\). The other representative describes the same edge with its reverse orientation. Every edge has exactly those two representatives, giving a bijection that respects endpoints. The same formula proves compatibility with all the stated isomorphisms.
+
+Explicitly the associated group is
+\[
+ C_\Omega=(\Omega\times C_n)/((\omega,k)\sim(-\omega,-k)),
+\]
+with addition performed after choosing the same first coordinate. The map \([\omega,k]\mapsto i(\omega)^k\) is well defined and is a group isomorphism to \(C\); replacing \(\omega\) by its opposite changes both signs. This proves the final identification without choosing an orientation globally.
+\end{proof}
+
+\begin{proposition}[The two adjacency tests]\label{io:prop-contour-adjacency}
+In a polygon with \(3\le n\le\infty\), the two successor automorphisms are precisely the automorphisms that send every vertex to a distinct adjacent vertex and every edge to a distinct edge meeting it. Either test by itself is insufficient.
+\end{proposition}
+\begin{proof}\label{io:prop-contour-adjacency:proof}
+A rotation by \(c\) passes either test precisely when \(c=1\) or \(c=-1\), by the model's endpoint and edge-intersection lists. A reflection has a fixed vertex or a fixed edge. For finite odd \(n\), both equations \(2i=c\) and \(2i=c-1\) have solutions modulo \(n\). For even \(n\), or for \(\Z\), at least one has a solution by parity. Thus no reflection passes the conjunction. On the square the reflection \(r_c(v_i)=v_{c-i}\), \(r_c(e_i)=e_{c-i-1}\) passes only the vertex test for \(c=1,3\), and only the edge test for \(c=0,2\). These four substitutions prove both failures of the individual tests.
+\end{proof}
+
+\begin{proposition}[Joins and vertex-edge duality]\label{io:prop-contour-joins}
+The vertex-edge poset of a contour has a join for every nonempty finite subset bounded above exactly when no component is a digon. Exchanging the vertex and edge sets defines a contour duality; on flags it exchanges \(a\) and \(b\). Every model polygon has an isomorphism to its dual, while a choice of such an isomorphism need not be part of its data.
+\end{proposition}
+\begin{proof}\label{io:prop-contour-joins:proof}
+A bounded set containing an edge has that edge as its greatest member. A bounded set of vertices has at most two members. Two distinct vertices have a join exactly when they lie on a unique edge. In a connected degree-two contour a repeated endpoint pair exhausts both valencies and forms a digon component; otherwise the edge is unique. This proves the criterion. In the dual contour take \(e_i\) as vertices and \(v_i\) as edges, with \(v_i\) joining \(e_{i-1},e_i\). The maps \(v_i\mapsto e_i\) and \(e_i\mapsto v_{i+1}\) identify the original model with this dual. All incidence pairs are preserved, and interchanging twice returns the original data.
+\end{proof}
+
+\begin{proposition}[Finite straight-edge realizations]\label{io:prop-graph-embedding}
+A finite loopless multigraph embeds in \(\R^3\) by a map affine and nonconstant on every closed edge exactly when it has no parallel edges. When the graph has no parallel edges, for any prescribed injective placement of its vertices in which every three distinct vertices and every four distinct vertices are affinely independent, the edgewise affine embedding is unique. Such placements exist for every finite vertex set, including sets with fewer than three members.
+\end{proposition}
+\begin{proof}\label{io:prop-graph-embedding:proof}
+Two parallel edges would both map onto the same closed segment, so an injective map cannot have them. Conversely place distinct vertices at distinct points \((t,t^2,t^3)\). The Vandermonde determinants give affine independence of every three and every four distinct points; the empty and one- or two-vertex cases are immediate. Two nonincident segments that meet would give an affine dependence among their four endpoints. Two incident segments meeting beyond their common endpoint would make their three endpoints collinear. An extra vertex on an edge would give the same three-point contradiction. Hence the uniquely determined affine map on each edge gives a continuous injective map of the finite graph realization. Compactness makes it an embedding. The same argument works for every prescribed placement in the statement. Uniqueness here follows from the values at the two endpoints of each affine map. An arbitrary parametrization, for example replacing an edge parameter \(t\) by \(t^2\), need not have that uniqueness.
+\end{proof}
+
+\section{Orientation fibres and bounded meets in rank three}
+
+For this section let \(P=V\sqcup E\sqcup F_2\) be the three proper ranks of a finite incidence poset. Each edge has two distinct endpoints and two distinct incident faces; each incident vertex-face pair has exactly two intervening edges. Every vertex residue and every face contour is a nonempty connected polygon. Distinct faces are allowed to have the same vertex set. Write \(\mathcal F\) for the full triples \((v,e,f)\),
+\[
+ A^-=\{(v,e):v<e\},\quad A^+=\{(e,f):e<f\},\quad
+ C=\{(v,f):v<f\}.
+\]
+Let \(O_V\to V\) and \(O_F\to F_2\) be the orientation doublets of the respective polygons. Let \(O_E=\mathcal F/\langle s_0s_2\rangle\to E\); its two elements over an edge are the parity classes in the square of its four flags.
+
+\begin{proposition}[Seven orientation-fibre identifications]\label{io:prop-orientation-fibres}
+Sending a flag to its indicated incidence data and orientation classes gives bijections
+\[
+\begin{aligned}
+ \mathcal F&\simeq O_V\times_V A^-
+ \simeq A^+\times_{F_2}O_F
+ \simeq A^-\times_E A^+,\\
+ \mathcal F&\simeq A^-\times_E O_E
+ \simeq O_E\times_E A^+
+ \simeq O_V\times_V C
+ \simeq C\times_{F_2}O_F .
+\end{aligned}
+\]
+These statements include digonal vertex or face residues.
+\end{proposition}
+\sourcecredit{Grothendieck writes these doublets and flag identifications in cote~87, scans~034--036 \citep{Grothendieck87}. Retaining a doublet, including when its two successor permutations agree, is necessary for their full scope.}
+\begin{proof}\label{io:prop-orientation-fibres:proof}
+In a polygon, an orientation and either a vertex or an edge determine its unique flag, by Theorem~\ref{io:thm-contour-orientations}. Apply this inverse inside the vertex residue for the first and sixth maps, and inside the face contour for the second and seventh. The third map sends \((v,e,f)\) to \(((v,e),(e,f))\); the converse simply concatenates the two pairs. At a fixed edge the two endpoint choices and the two face choices form a four-element square. A parity class and an endpoint, or a parity class and a face, select one corner uniquely. These are the inverses for the fourth and fifth maps. Each inverse uses actual edge objects and so also works for digons.
+\end{proof}
+
+\begin{lemma}[The upper-bound set formula]\label{io:lem-meet-join}
+In any poset, for a subset \(A\) and its set \(U(A)\) of upper bounds, \(\sup A\) exists exactly when \(\inf U(A)\) exists, and then they are equal. The empty-set cases use the usual greatest- and least-element conventions. Consequently existence of meets for all nonempty bounded-below subsets is equivalent to existence of joins for all nonempty bounded-above subsets. In a finite poset it is enough to check bounded pairs.
+\end{lemma}
+\begin{proof}\label{io:lem-meet-join:proof}
+If \(s=\sup A\), it is the least member of \(U(A)\), hence its infimum. Conversely every \(a\in A\) is a lower bound of \(U(A)\). If \(m=\inf U(A)\), then \(a\le m\) for every \(a\), so \(m\in U(A)\) and is its least member. The same reasoning remains valid when a set is empty. For the bounded assertion take nonempty \(A\) bounded above; then \(U(A)\) is nonempty and bounded below by any \(a\in A\), so its meet supplies the join. Reverse the order for the converse. In a finite bounded-below subset successive pairwise meets are always defined, because an original lower bound remains a lower bound at every step; induction proves the meet of the whole subset. The dual argument gives joins.
+\end{proof}
+
+\begin{theorem}[The complete rank-three meet criterion]\label{io:thm-meet-criterion}
+Under this section's rank-three hypotheses, every nonempty bounded-below subset has a meet exactly when the following three clauses hold:
+\begin{enumerate}
+\item Two distinct edges have at most one common endpoint.
+\item A face containing both endpoints of an edge contains that edge.
+\item Two distinct faces with at least two common vertices have exactly two common vertices, and an edge with those endpoints is incident to both faces.
+\end{enumerate}
+These clauses are also equivalent to existence of joins for all nonempty bounded-above subsets. They imply that an edge is the join of its endpoints and the meet of its two faces; a face is the join of its vertices and of its edges; a vertex is the meet of its incident edges and of its incident faces. Every vertex and face residue then has at least three edges.
+\end{theorem}
+\sourcecredit{The three incidence cases and their compression are in Grothendieck's cote~87, scans~036--037 \citep{Grothendieck87}. The third full case is retained here; Example~\ref{io:ex-torus} verifies why its shorter four-clause summary does not suffice.}
+\begin{proof}\label{io:thm-meet-criterion:proof}
+We check all pairs having a common lower bound. A pair containing a vertex has that vertex as its meet. The common lower bounds of two distinct edges are their common endpoints, so their meet exists precisely when there is at most one such endpoint. An edge and a face containing it have the edge as meet. For a nonincident edge-face pair, their lower bounds are the common vertices; the meet fails precisely when both endpoints of the edge lie in the face. These are the first two clauses.
+
+For two distinct faces the common lower bounds consist of their common vertices and their common edges. One common vertex gives that vertex as meet. With at least two common vertices, the only possible meet is an edge: its two endpoints must be all the common vertices, and the edge must belong to both faces. The first clause makes that edge unique. This is precisely the third clause. Lemma~\ref{io:lem-meet-join} now proves all the existence assertions and their converse.
+
+An edge is the least upper bound of its endpoints by the first two clauses, and the meet of its incident faces by the third. A digonal face would have two edges with the same endpoints. A digonal vertex residue would have two edges with the same two incident faces, contradicting their already proved meet description. Thus all these polygons have at least three edges. Distinct edges of a face have that face as their least upper bound when all edges of the face are considered: any smaller upper bound would itself be one edge and could not contain the others. Consequently the face is the join of its edges, and hence of their endpoints. Dually a vertex is the meet of its incident edges, since two of them have that vertex as their unique common endpoint. To check the last asserted meet explicitly, let \(m\) be the meet of all faces incident to a vertex \(v\); it exists because \(v\) is a common lower bound. For each edge through \(v\), its two faces occur in this family, so \(m\) is below their meet, which is that edge. Thus \(m\) is below the meet of all these edges, namely \(v\). The opposite inequality follows from the definition of \(m\), proving \(m=v\).
+\end{proof}
+
+\begin{corollary}[Vertex sets and face sets]\label{io:cor-vertex-embedding}
+Under the meet criterion, \(x\mapsto V(x)=\{v:v\le x\}\) is an injective order-preserving and order-reflecting map into subsets of \(V\). For a nonempty bounded-below family its meet corresponds to intersection of vertex sets. Dually \(x\mapsto\{f:x\le f\}\) is injective and reverses order, and joins correspond to intersections of those face sets.
+\end{corollary}
+\begin{proof}\label{io:cor-vertex-embedding:proof}
+Every \(x\) is the join of its vertices, including the one-element vertex case. Thus \(V(x)\subseteq V(y)\) implies \(x\le y\), and equality implies equality of elements. A vertex lies below a meet exactly when it lies below every member of the family, proving the intersection formula. Every element is also the meet of its incident faces, by the theorem and its edge and vertex clauses; the same argument with the order reversed proves the dual statements.
+\end{proof}
+
+\begin{example}[The four-clause torus control]\label{io:ex-torus}
+The square tiling modulo
+\[
+ \Lambda=\langle(4,0),(2,2)\rangle\subset\Z^2
+\]
+has eight vertices, sixteen edges, eight faces and sixty-four flags. An edge is determined by its endpoints and by its incident faces; a face containing both endpoints contains the edge; the two faces of an edge have no further common vertex. Nevertheless two faces have two opposite common corners and no common edge, so their meet does not exist.
+
+\emph{Verification.}\label{io:ex-torus:proof}
+The quotient of vertex positions is explicitly
+\[
+ (x,y)\longmapsto(x-y\bmod4,\ y\bmod2).
+\]
+It has eight elements and kernel \(\Lambda\). Horizontal and vertical edges give sixteen edge objects; unit squares give eight faces. Their vertex and face residues are four-cycles, so there are sixty-four full flags. The four neighbor differences have images \((1,0),(-1,0),(-1,1),(1,1)\), all distinct. This proves uniqueness of an edge from its endpoints; the same argument on the dual translated square grid proves uniqueness from its incident faces. Diagonal differences have images \((0,1)\) and \((2,1)\), outside that neighbor list, so any edge with both endpoints in a square is one of its four sides. The square at \((0,0)\) has vertex images
+\(\{(0,0),(1,0),(0,1),(3,1)\}\). Its positive horizontal neighbor intersects it in \(\{(1,0),(0,1)\}\), and its positive vertical neighbor intersects it in \(\{(3,1),(0,1)\}\); translation covers every edge and proves the fourth clause.
+
+The square at \((1,1)\) has images
+\(\{(0,1),(1,1),(0,0),(3,0)\}\). Its intersection with the first square is exactly \(\{(0,0),(0,1)\}\), representing \([(0,0)]=[(2,2)]\) and \([(1,1)]\). Their difference is diagonal and they have no connecting edge. They are two incomparable maximal lower bounds of the two faces.
+\end{example}
+\sourcecredit{The earlier incidence treatment already gives this quotient control \citep{EarlierIncidenceDraft2026}. The proof above gives its actual quotient map and all four checked clauses.}
+
+\begin{example}[Diamonds and a disconnected flag graph]\label{io:ex-two-triangles}
+Take two disjoint triangle boundary vertex-edge posets, with six vertices and six edges in total, and adjoin one common bottom of rank \(-1\) and one common top of rank \(2\). No filled triangle is added. This is a lattice, every rank-two interval has two interior elements, and the proper full-flag graph has two disjoint six-cycles.
+
+\emph{Verification.}\label{io:ex-two-triangles:proof}
+Distinct vertices in one triangle join to their connecting edge; vertices in different triangles join to the top. Distinct edges in one triangle meet in their common vertex; edges in different triangles meet in the bottom. A nonincident vertex-edge pair has meet the bottom and join the top. Together with comparable pairs these are all cases and give a lattice. Every edge has two endpoints, and every vertex has two incident edges, proving the diamond clauses at both possible rank-two intervals. Each triangle has six incident vertex-edge pairs, with its alternating flag cycle. Changes cannot move from one triangle to the other, giving exactly the two stated components.
+\end{example}
+
+\section{Convex classes, closed faces, and interval polytopes}
+
+The incidence arguments also apply to convex polytopes, but their face objects must be specified. We give the maps between the open convex classes and the closed faces, including both endpoints of the bounded face lattice. This establishes the rank and interval conventions directly.
+
+\begin{proposition}[The open-segment equivalence]\label{io:prop-convex-classes}
+For a nonempty convex subset \(C\) of a finite-dimensional real affine space, put \(x\sim y\) when \(x=y\), or when both points lie in one open line segment contained in \(C\). For \(x\in C\), put
+\[
+ F_x=\{y\in C:\text{there is }\varepsilon>0\text{ with }x+\varepsilon(x-y)\in C\}.
+\]
+A convex subset \(F\subseteq C\) is a face when an interior point of a segment in \(C\) belongs to \(F\) only if both endpoints belong to \(F\). Then \(F_x\) is the smallest face containing \(x\), and \(x\in\operatorname{relint}F_x\). The relation \(\sim\) is an equivalence relation with
+\[
+ [x]_{\sim}=\operatorname{relint}F_x.
+\]
+Thus every class is convex and open in its affine hull. The requirement that every open segment meeting a subset be contained in that subset does not by itself characterize one class.
+\end{proposition}
+\sourcecredit{Grothendieck uses open convex faces in cote~87, scans~028--030 \citep{Grothendieck87}. Rockafellar proves the relative-interior partition in Theorem~18.2 and states this exact segment-equivalence relation immediately after its proof, p.~164 \citep{Rockafellar1970}. The explicit minimal-face formula is Proposition~4.1, p.~905, of Weis, who attributes it to Alfsen; Theorem~4.5, p.~907, gives its relative algebraic interior, which agrees here with relative interior \citep{Weis2025}. The elementary interval control below tests the separate one-sided formulation.}
+\begin{proof}\label{io:prop-convex-classes:proof}
+Reflexivity and symmetry are immediate. Suppose \(x\sim y\) and \(y\sim z\), with the coincident cases removed. Choose \(\alpha,\beta>0\) such that
+\[
+ A=x+\alpha(x-y)\in C,\qquad B=y+\beta(y-z)\in C.
+\]
+The convex combination with weight \((1+\beta)/(1+\alpha+\beta)\) on \(A\) is
+\[
+ x+\frac{\alpha\beta}{1+\alpha+\beta}(x-z)\in C.
+\]
+Interchanging the roles in the two comparisons gives a point beyond \(z\) away from \(x\). The segment between these two points contains both \(x\) and \(z\) in its relative interior, proving transitivity. Every point between two equivalent points lies in the same extended open segment and so in their class, proving convexity.
+
+The defining condition for \(F_x\) is equivalent to \(x=ty+(1-t)z\) with \(z\in C\) and \(0<t<1\). For two such representations one can replace their coefficients by one common smaller positive \(t\): the new other endpoint is a convex combination of the old endpoint and \(y\). Taking convex combinations of the two resulting equations proves convexity of \(F_x\). If \(y\in F_x\) is an interior point of a segment from \(u\) to \(v\), substitute its positive convex combination of \(u,v\) into the equation for \(x\). The resulting coefficient of each of \(u,v\) lies strictly between zero and one; the remaining terms form a point of \(C\). Hence \(u,v\in F_x\), proving the face property. Every face containing \(x\) contains each \(y\in F_x\) by the defining segment. Thus \(F_x\) is the smallest such face.
+
+Choose \(y_1,\ldots,y_k\in F_x\) such that the vectors \(y_i-x\) form a basis of the direction space of \(\operatorname{aff}F_x\). The extensions \(z_i=x+\varepsilon_i(x-y_i)\in C\) also belong to \(F_x\): the point \(x\in F_x\) lies in the open segment from \(y_i\) to \(z_i\), and \(F_x\) is a face. The convex hull of these points on both rays of each basis direction contains a relative neighbourhood of \(x\). The zero-dimensional case is the singleton \(\{x\}\). Therefore \(x\in\operatorname{relint}F_x\).
+
+If \(y\in\operatorname{relint}F_x\), minimality gives \(F_y\subseteq F_x\). A short extension from \(y\) away from \(x\) remains in \(F_x\), so \(x\in F_y\), and minimality gives the reverse inclusion. Conversely, points in one open segment satisfy \(y\in F_x\) and \(x\in F_y\), hence \(F_x=F_y\). If these minimal faces agree, both points lie in their relative interior; extending their connecting segment slightly beyond each endpoint proves \(x\sim y\). These statements establish \([x]_{\sim}=\operatorname{relint}F_x\). Since that relative interior contains a neighbourhood of \(x\) in \(\operatorname{aff}F_x\), it has the same affine hull, proving the asserted relative openness.
+
+Finally \(C=[0,1]\), taken as its own subset, satisfies the stated one-sided requirement, but its classes are \(\{0\},(0,1),\{1\}\). The class map distinguishes them explicitly.
+\end{proof}
+
+For the rest of this section let \(P\) be a nonempty compact polyhedron, described by finitely many closed affine halfspaces in its affine hull. A \emph{nonempty closed face} is the maximum set of an affine functional, with the constant function allowed, so \(P\) is a face. Adjoin \(\varnothing\) with dimension \(-1\) to obtain the full bounded face lattice.
+
+\begin{theorem}[Open and closed face maps]\label{io:thm-convex-faces}
+The classes of Proposition~\ref{io:prop-convex-classes} in \(P\) are exactly the relative interiors of its nonempty closed faces. Closure and relative interior are inverse bijections. For a class \(O\),
+\[
+ \overline O=P\cap\operatorname{aff}(O),\qquad
+ O=\operatorname{relint}(\overline O).
+\]
+Give the classes the order of inclusion of closures; this identifies their poset with the poset of nonempty closed faces. Closed faces are exactly the nonempty closed convex subsets that are unions of classes. There are finitely many faces. Intersections are faces, with the empty face allowed, and the faces of a closed face are exactly the faces of \(P\) contained in it.
+\end{theorem}
+\begin{proof}\label{io:thm-convex-faces:proof}
+Work in \(\operatorname{aff}(P)=\R^d\), and write
+\[
+ P=\{x:a_j(x)\le b_j, 1\le j\le m\},\qquad
+ I(x)=\{j:a_j(x)=b_j\}.
+\]
+Here the \(a_j\) are linear. If an inequality is an equality at an interior point of a segment in \(P\), it is an equality along that entire segment. Hence equivalent points have equal active sets \(I(x)\). Conversely equal active sets allow short extensions of the line beyond both points: every inactive inequality stays strict for sufficiently short extensions, and there are only finitely many inequalities. Thus equality of active sets is exactly the equivalence relation.
+
+Put \(F_x=\{y\in P:a_j(y)=b_j\text{ for all }j\in I(x)\}\). All other inequalities are strict near \(x\) in the affine space cut out by these equations. That affine space is therefore \(\operatorname{aff}(F_x)\), and \(x\) lies in its relative interior. The points with active set \(I(x)\) are exactly \(\operatorname{relint}(F_x)\). For each \(y\in F_x\), the points \((1-t)x+ty\), \(0\le t<1\), keep all inactive inequalities strict and approach \(y\). This proves the closure formula and density.
+
+Adding the active functionals exposes \(F_x\), with the empty sum exposing \(P\). Conversely, let \(F\) maximize an affine functional and choose \(x\in\operatorname{relint}F\). Such a point exists: the barycenter of a simplex on an affine basis of points of any finite-dimensional convex set has a relative neighborhood in that set. For \(y\in F_x\), extend the segment from \(y\) through \(x\) inside \(F_x\). Maximality at \(x\) forces maximality at \(y\), so \(F_x\subseteq F\). For \(y\in F\), extend through \(x\) within \(F\); the active constraints at \(x\) force their equalities at \(y\), giving the reverse inclusion.
+
+There are at most \(2^m\) possible active-equation intersections. A nonempty intersection of exposed faces is exposed by adding their maximizing functionals, so every intersection belongs to the full bounded face lattice. In a fixed face, restrict the original inequalities to its affine hull. The same active-equation description shows that its faces are exactly the ambient faces contained in it.
+
+Finally let \(K\) be a nonempty closed convex union of classes and take \(x\in\operatorname{relint}K\). Saturation and closedness give \(F_x\subseteq K\). Extending from any \(y\in K\) through \(x\) inside \(K\) forces all constraints active at \(x\) to be equalities at \(y\), so \(K\subseteq F_x\). Thus \(K\) is a face. Faces plainly have the stated properties by their active constraints.
+\end{proof}
+
+\begin{proposition}[Vertices, facets, and the empty endpoint]\label{io:prop-convex-endpoints}
+Every positive-dimensional face has a face of codimension one. A vertex has no nonempty lower face, and has \(\varnothing\) immediately below it in the bounded convention. The polyhedron \(P\) is the convex hull of its finitely many vertices.
+\end{proposition}
+\begin{proof}\label{io:prop-convex-endpoints:proof}
+In the affine hull of a positive-dimensional face remove redundant inequalities from its description. Boundedness leaves an essential inequality. There is a point satisfying every other inequality but violating this one. Join it to an interior point of the face. At the first crossing of the essential supporting hyperplane, all other inequalities remain strict. The face there has dimension exactly one less. A point has no nonempty proper face, proving the zero-dimensional assertion.
+
+Every point lies in the relative interior of its smallest face by Theorem~\ref{io:thm-convex-faces}. In positive dimension choose a line through that point in the affine hull of the face. Its intersection with the compact face is a segment whose endpoints lie in proper faces: otherwise one could extend farther. Express the point as a convex combination of the endpoints and induct on face dimension. This terminates at vertices. There are only finitely many faces, so the resulting vertex set is finite and its convex hull is exactly \(P\).
+\end{proof}
+
+\begin{theorem}[Polar duality with endpoints]\label{io:thm-polar}
+Translate an interior point of \(P\) to the origin and identify its affine hull with \(\R^d\). The polar
+\[
+ P^\circ=\{y:\langle x,y\rangle\le1\text{ for all }x\in P\}
+\]
+is a compact full-dimensional polyhedron. For a nonempty proper face define
+\[
+ F^*=\{y\in P^\circ:\langle x,y\rangle=1\text{ for all }x\in F\}.
+\]
+Together with \(\varnothing^*=P^\circ\) and \(P^*=\varnothing\), this is an inclusion-reversing bijection of the full bounded face lattices. The same construction in \(P^\circ\) is its inverse, and
+\[
+ \dim F^*=d-1-\dim F
+\]
+holds also at the two endpoints.
+\end{theorem}
+\begin{proof}\label{io:thm-polar:proof}
+By Proposition~\ref{io:prop-convex-endpoints}, the polar is given by the finitely many inequalities corresponding to vertices of \(P\). A ball of radius \(\epsilon\) in \(P\) bounds \(P^\circ\) inside the ball of radius \(1/\epsilon\); a ball of radius \(M\) containing \(P\) puts the ball of radius \(1/M\) in \(P^\circ\). The zero-dimensional case is the one-point vector space, where both endpoint assertions follow directly.
+
+To prove \(P^{\circ\circ}=P\), take \(q\notin P\) and a nearest point \(z\in P\). Differentiating squared distance on segments from \(z\) to \(x\in P\) gives
+\[
+ \langle q-z,x\rangle\le\langle q-z,z\rangle.
+\]
+The right side is positive because \(0\) is interior and \(q-z\ne0\). Normalize this functional to have maximum one on \(P\). Its value on \(q\) is greater than one, so \(q\notin P^{\circ\circ}\). The reverse inclusion follows from the definition.
+
+For a nonempty proper face \(F\), an exposing functional has positive maximum; normalize it to one. It is a point of \(F^*\). The average \(x\) of all vertices of \(F\) has positive coefficients on each. Since all their values on \(P^\circ\) are at most one, equality \(\langle x,y\rangle=1\) is equivalent to equality on every vertex of \(F\). Thus \(F^*\) is an exposed face of \(P^\circ\). Every \(z\in P\setminus F\) has value strictly less than one on the chosen exposing functional, which belongs to \(F^*\), so \(z\notin F^{**}\). This proves \(F^{**}=F\), and hence the inverse and the inclusion reversal.
+
+If \(f=\dim F\), the affine span of \(F\) misses the origin, and its linear span has dimension \(f+1\). The equations defining \(F^*\) cut out an affine space of dimension \(d-f-1\). At the chosen exposing functional all inequalities at vertices outside \(F\) are strict. They remain strict in a relative neighborhood in that affine space, proving that \(F^*\) has exactly the asserted dimension. The endpoint dimensions give the same formula.
+\end{proof}
+
+\begin{theorem}[A face interval as a quotient-cone section]\label{io:thm-convex-interval}
+For faces \(F\subsetneq G\), the interval \([F,G]\) in the full bounded face lattice is isomorphic to the full bounded face lattice of a polytope of dimension \(\dim G-\dim F-1\). For nonempty \(F\), choose \(x\in\operatorname{relint}F\), let
+\[
+ L=\operatorname{lin}(F-x),\quad C=\R_{\ge0}(G-x),\quad
+ \pi:\operatorname{lin}(G-x)\longrightarrow\operatorname{lin}(G-x)/L.
+\]
+There is a linear functional \(\ell\) strictly positive on \(\pi(C)\setminus\{0\}\), and the required polytope is \(Q=\pi(C)\cap\{\ell=1\}\). Its exact interval map is
+\[
+ H\longmapsto\pi\bigl(\R_{\ge0}(H-x)\bigr)\cap\{\ell=1\}.
+\]
+It takes \(F\) to \(\varnothing\) and \(G\) to \(Q\). For \(F=\varnothing\), use \(Q=G\) and the identity face map. In particular every rank-difference-two interval has exactly two interior faces.
+\end{theorem}
+\begin{proof}\label{io:thm-convex-interval:proof}
+Write the inequalities of \(G\) in its own affine hull, and let \(I\) be those active at \(x\). After translating by \(x\),
+\[
+ C=\{v:a_i(v)\le0\text{ for }i\in I\}.
+\]
+One inclusion follows by scaling points of \(G-x\). Conversely for such a \(v\), a sufficiently small positive multiple satisfies all inactive inequalities too, so \(x+tv\in G\). The common kernel of the active functionals is \(L\), by the affine-hull computation in Theorem~\ref{io:thm-convex-faces}. Consequently \(C\cap(-C)=L\), and \(\pi(C)\) is the closed pointed cone given by the descended inequalities. Set \(\ell=-\sum_{i\in I}a_i\) on the quotient. It is nonnegative on the cone, and equality forces all active values to vanish, hence the quotient vector to be zero.
+
+The level-one section is bounded: otherwise normalize an unbounded sequence by its norm and take a unit limit in the closed cone; that limit would have \(\ell=0\), a contradiction. Thus it is a compact polyhedron. The cone spans the whole quotient and has interior there, so its section has dimension \(\dim G-\dim F-1\).
+
+An exposing functional for a face \(H\) between \(F\) and \(G\), after subtracting its value at \(x\), is nonpositive on \(C\), vanishes on \(L\), and has zero cone exactly \(\R_{\ge0}(H-x)\). This proves that the displayed map gives a face of \(Q\). Conversely let a nonempty face of \(Q\) maximize \(\psi\), with maximum \(m\). The homogeneous functional \(\psi-m\ell\) is nonpositive on \(\pi(C)\) and vanishes precisely on the cone over that face. Pull it back and take its zero set on \(G-x\); translating gives a face \(H\) of \(G\) containing \(F\). Its cone is exactly that zero cone, since \(t(y-x)\) lies in the zero set for \(t>0\) exactly when \(y\in H\). These constructions are inverse and preserve inclusion. The zero cone corresponds to \(F\) and the empty section; the whole cone corresponds to \(G\). The empty lower endpoint is the identity case stated in the theorem. A rank difference of two gives a one-dimensional section, a closed segment with two vertices, proving the last assertion.
+\end{proof}
+
+\section{Lower spheres, links, and the topological correction}
+
+Write \(\Delta(P)\) for the order complex of a finite poset: vertices are its elements and simplices are its nonempty chains. The empty complex has dimension \(-1\) and is denoted by \(S^{-1}\). A combinatorial manifold in this section has no boundary unless an interior face is explicitly specified.
+
+\begin{theorem}[Ranks and the PL interval conclusion]\label{io:thm-lower-spheres}
+Let \(P\) be finite and suppose every \(\Delta(P_{<y})\) is a PL sphere. Then
+\[
+ r(y)=1+\dim\Delta(P_{<y})
+\]
+is the intrinsic rank: every maximal chain ending at \(y\) has \(r(y)+1\) elements, and every cover raises the rank by one. For \(x<y\),
+\[
+ \Delta((x,y))\text{ is a PL sphere of dimension }r(y)-r(x)-2.
+\]
+The intrinsic-rank and cover assertions also hold when the lower complexes are finite triangulations of topological spheres.
+\end{theorem}
+\sourcecredit{Grothendieck's lower-sphere formulation and interval assertions are on cote~87, scans~038--039 \citep{Grothendieck87}. The PL link argument gives the stated interval theorem. Bj\"orner discusses the interval and regular-CW conditions with their precise hypotheses in \citep[\S2, Definition~2.1 and Proposition~2.6]{Bjorner1984}.}
+\begin{proof}\label{io:thm-lower-spheres:proof}
+A PL sphere is pure. A maximal chain ending at \(y\) is obtained by adjoining \(y\) to a maximal simplex of \(\Delta(P_{<y})\), so its cardinality is \(r(y)+1\). If \(x\lessdot y\), any maximal chain ending at \(x\), followed by \(y\), is maximal ending at \(y\); this proves the cover increment. For arbitrary \(x<y\), choose such a maximal chain ending at \(x\) and regard it as a simplex \(C\) in \(\Delta(P_{<y})\). Its dimension is \(r(x)\). Maximality leaves no vertex insertable below or between its entries. Vertices insertable after its last entry and before \(y\) are exactly \((x,y)\). The identity on those vertices therefore identifies
+\[
+ \operatorname{lk}_{\Delta(P_{<y})}(C)=\Delta((x,y)).
+\]
+The PL invariance of vertex links, followed inductively by \(\operatorname{lk}(a,\operatorname{lk}(B,K))=\operatorname{lk}(A,K)\) for \(A=B\cup\{a\}\), proves that a simplex link in a PL sphere is a PL sphere; see \citep[Lemma~2.19, p.~21, and Exercises~2.21(1), p.~22, and~2.24(4), p.~24]{RourkeSanderson1972}. Its dimension is \((r(y)-1)-r(x)-1\), proving the formula. A finite triangulation of a topological sphere is also pure: the relative interior of a maximal simplex is an open subset of the realization, so invariance of dimension forces its dimension to be the manifold dimension \citep[Theorem~2.26 and proof, p.~126]{Hatcher2002}. The rank and cover argument then applies unchanged. The interval conclusion in the theorem uses the displayed PL link fact.
+\end{proof}
+
+\begin{proposition}[The face-poset link dimensions]\label{io:prop-link-dimensions}
+Let \(K\) be a finite combinatorial \(d\)-manifold without boundary, and \(P\) its poset of nonempty faces. For a face \(\tau\) of dimension \(\delta\),
+\[
+ \Delta(P_{<\tau})\simeq_{\rm PL} S^{\delta-1},\qquad
+ \Delta(P_{>\tau})\simeq_{\rm PL} S^{d-\delta-1}.
+\]
+For \(\tau\subsetneq\sigma\), the open interval has order complex a PL sphere of dimension \(\dim\sigma-\dim\tau-2\). The upper-link formula also holds for an interior face of a combinatorial manifold with boundary.
+\end{proposition}
+\begin{proof}\label{io:prop-link-dimensions:proof}
+The lower poset is the nonempty proper face poset of the simplex \(\tau\), so its order complex is the barycentric subdivision of \(\partial\tau\). The explicit maps
+\[
+ P_{>\tau}\longrightarrow\mathcal F(\operatorname{lk}_K\tau),
+ \quad\sigma\longmapsto\sigma\setminus\tau,
+ \qquad \eta\longmapsto\eta\cup\tau
+\]
+are inverse order isomorphisms, where \(\mathcal F\) denotes nonempty faces. Their order-complex map, followed by the barycentric homeomorphism, identifies the upper complex with the link of \(\tau\). That link is a PL sphere of dimension \(d-\delta-1\) under the stated manifold hypotheses. In the interval \((\tau,\sigma)\), the same difference map gives the nonempty proper faces of the simplex on \(\sigma\setminus\tau\); its boundary dimension is \(\dim\sigma-\dim\tau-2\). Boundary faces in a manifold with boundary have ball links, which is why they are not included in the upper-sphere assertion.
+\end{proof}
+
+\subsection{A topological interval finding with explicit maps}
+
+The next construction tests the unrestricted topological interval assertion and the lower-interval conclusion separately. It also separates both from the literal index error in the upper-link formula. Its topological input is Cannon's double-suspension theorem \citep[Theorem~1.5, p.~833; \S7, pp.~844--847]{Cannon1978}. Let \(H\) be a finite triangulation of the Poincar\'e homology three-sphere. Its fundamental group is the binary icosahedral group of order \(120\), as recalled in \citep[Supplement~10, pp.~854--857]{Cannon1978}.
+
+\begin{theorem}[Topological lower spheres do not force spherical intervals]\label{io:thm-topological-control}
+Let \(C\) be the boundary of a triangle, on vertices disjoint from those of \(H\), and put \(K=H*C\). Let \(P\) consist of the nonempty faces of \(K\), ordered by inclusion, and one new greatest element \(t\). No empty-face least element is adjoined. Then every strict principal lower order complex of \(P\) is a topological sphere. For any edge \(e\) of \(C\), however,
+\[
+ |\Delta((e,t))|\cong |\Delta(\mathcal F(H))|\cong |H|,
+\]
+In particular this interval has fundamental group of order \(120\) and is not a sphere.
+
+Let \(Q\) instead adjoin two incomparable maxima \(t_+,t_-\) to \(\mathcal F(K)\). Then \(|\Delta(Q)|\cong S^6\), while both intervals \((e,t_\pm)\) have the same nonspherical order complex. Finally \(Z=\mathcal F(K)^{\rm op}\) has \(|\Delta(Z)|\cong S^5\), and its strict lower order complex at \(e\) is homeomorphic to \(H\).
+\end{theorem}
+\begin{proof}\label{io:thm-topological-control:proof}
+First identify the geometric realization of a simplicial join with the topological join. A point of \(|H*C|\) has barycentric coordinates \(a_v\) on vertices of \(H\) and \(b_w\) on vertices of \(C\), with their sums adding to one. Put \(s=\sum_w b_w\). For \(0<s<1\), send it to
+\[
+ \left[\sum_v\frac{a_v}{1-s}v,
+        \sum_w\frac{b_w}{s}w, s\right]\in |H|*|C|.
+\]
+At \(s=0\) or \(1\), the irrelevant coordinate is discarded by the join equivalence. The inverse multiplies the first barycentric coordinates by \(1-s\) and the second by \(s\). These continuous inverse maps identify \(|K|\) with \(|H|*S^1\), hence with the double suspension \(\Sigma^2|H|\). Cannon's theorem gives \(|K|\cong S^5\).
+
+For a genuine nonempty face \(\sigma\) of \(K\), the elements strictly below it are its nonempty proper faces. Their order complex is the barycentric subdivision of its boundary, a sphere of dimension \(\dim\sigma-1\). The elements below \(t\) form \(\mathcal F(K)\), whose order complex is the barycentric subdivision of \(K\), thus a topological \(S^5\). This proves every required principal lower assertion; in particular the intrinsic ranks are \(r(\sigma)=\dim\sigma\) and \(r(t)=6\).
+
+An edge \(e\) is a maximal face in \(C\). A face of \(K\) strictly containing \(e\) must therefore have the unique form \(A\cup e\) with \(A\) a nonempty face of \(H\). The maps
+\[
+ \Phi:(e,t)\longrightarrow\mathcal F(H),\quad
+ \Phi(\sigma)=\sigma\setminus e,
+ \qquad \Psi(A)=A\cup e
+\]
+are inverse order isomorphisms. Their order-complex maps, followed by the barycentric realization homeomorphism, give the asserted homeomorphism with \(|H|\). Its fundamental group has order \(120\). A three-sphere has trivial fundamental group, so this interval is not a sphere of its required dimension \(6-1-2=3\).
+
+A chain in \(Q\) contains at most one of its two maxima. Consequently
+\[
+ \Delta(Q)=\Delta(\mathcal F(K))*\{t_+,t_-\},
+\]
+with the second factor the zero-sphere. Its realization is \(\Sigma S^5\cong S^6\). Each interval \((e,t_\pm)\) has exactly the preceding maps \(\Phi,\Psi\). This verifies the interval defect even when the whole order complex is a topological sphere.
+
+Finally, we reverse each chain to obtain a simplicial isomorphism \(R_Z:\Delta(Z)\to\Delta(\mathcal F(K))\); its inverse reverses the chain again, and both geometric maps keep every vertex label and barycentric coefficient. Thus the ambient realization is \(S^5\). An element \(\sigma\) below \(e\) in \(Z\) is a face of \(K\) strictly containing \(e\). Since \(e\) is maximal in \(C\), we write it uniquely as \(\sigma=A\cup e\) with \(A\in\mathcal F(H)\). We obtain inverse order isomorphisms \(\Phi_Z:Z_{<e}\to\mathcal F(H)^{\mathrm{op}}\), \(\Phi_Z(\sigma)=\sigma\setminus e\), and \(\Psi_Z(A)=A\cup e\): indeed \(\sigma\leq_Z\tau\) is equivalent to \(\sigma\supseteq\tau\), hence to \(\sigma\setminus e\supseteq\tau\setminus e\), which is the order in \(\mathcal F(H)^{\mathrm{op}}\). We next reverse chains by \(R_H:\Delta(\mathcal F(H)^{\mathrm{op}})\to\Delta(\mathcal F(H))\), again with inverse given by reversing each chain. If \(B_H:|\Delta(\mathcal F(H))|\to|H|\) is the barycentric homeomorphism of Theorem~\ref{io:thm-realization}, then \(B_H\circ|R_H|\circ|\Delta\Phi_Z|\) identifies the strict lower realization with \(|H|\). Its inverse is \(|\Delta\Psi_Z|\circ|R_H|^{-1}\circ B_H^{-1}\), where \(B_H^{-1}\) is the sorted-coordinate inverse printed in that theorem. The difference and union maps cancel, chain reversal cancels itself, and the barycentric maps cancel, proving both inverse relations. No empty face has entered any of these posets; adjoining one would instead cone every lower complex containing it and would change the hypothesis being tested.
+\end{proof}
+
+\begin{example}[The triangular-circle index control]\label{io:ex-link-index}
+Let \(Y\) be the nonempty face poset of a triangle boundary. Then \(|\Delta(Y)|\cong S^1\). Above a vertex there are exactly its two incident edges, incomparable to each other, so the upper order complex is \(S^0\). With \(d=1\) and \(\delta=0\), the formula \(d-\delta-2\) gives \(-1\), while Proposition~\ref{io:prop-link-dimensions} gives the correct dimension \(d-\delta-1=0\). This directly verifies the index correction separately from the higher-dimensional topological interval controls.
+\end{example}
+
+\section{Coxeter chambers and their full incidence flags}
+
+Let \((W,S)\) be a Coxeter system with \(r=|S|<\infty\), \(r\ge1\), and \(W_T=\langle T\rangle\). A nonempty face of the Coxeter complex is a coset \(wW_T\), \(T\subsetneq S\), ordered by reverse inclusion and of dimension \(r-|T|-1\). The following source input fixes the precise parabolic maps: reduced-word support satisfies
+\[
+ W_T=\{w:S(w)\subseteq T\},\qquad W_T\cap W_U=W_{T\cap U}.
+\]
+Moreover \(wW_T\subseteq w'W_U\) exactly when \(w\in w'W_U\) and \(T\subseteq U\). These are Davis's Corollary~4.1.2 and Theorem~4.1.6, pp.~44--45 \citep{Davis2008}. Their support criterion also proves uniqueness of the type \(T\) of a face.
+
+\begin{theorem}[All full Coxeter flags]\label{io:thm-coxeter-flags}
+Full incidence flags are uniquely parametrized by
+\[
+ W\times\operatorname{Ord}(S),
+\]
+where \(\operatorname{Ord}(S)\) is the set of orderings \((s_1,\ldots,s_r)\). The rank-\(i\) face of the pair is
+\[
+ wW_{S\setminus\{s_1,\ldots,s_{i+1}\}}.
+\]
+For \(0\le i<r-1\), changing rank \(i\) exchanges \(s_{i+1}\) and \(s_{i+2}\). Changing rank \(r-1\) sends \(w\) to \(ws_r\), with the ordering fixed. Thus a finite \(W\) has \(|W|r!\) full incidence flags.
+\end{theorem}
+\sourcecredit{Grothendieck's construction with an ordering of the generating labels is in cote~88 \citep{Grothendieck88}. The explicit coset map explains how those full incidence flags relate to the individual Coxeter chambers.}
+\begin{proof}\label{io:thm-coxeter-flags:proof}
+The largest-dimensional face is the singleton coset \(wW_\varnothing=\{w\}\); it determines \(w\). Every other face in the flag contains \(w\), hence is uniquely \(wW_T\). The types form a maximal chain of proper subsets of \(S\), successively omitting one new label. This is exactly an ordering of \(S\), and gives the displayed mutually inverse parametrizations.
+
+For an internal rank, the two neighboring types differ by two labels. There are exactly two possible intervening types, obtained by choosing their order; this is the stated exchange of consecutive positions. At the last rank, the preceding face is \(wW_{\{s_r\}}=\{w,ws_r\}\). The two possible chambers are therefore \(w\) and \(ws_r\). Every earlier type still contains \(s_r\), so these earlier cosets are unchanged by the substitution. This proves the last change and the flag count, including the rank-one case.
+\end{proof}
+
+\begin{example}[Type \(A_2\)]\label{io:ex-coxeter-a2}
+Take \(W=S_3\), \(s=(12)\), \(t=(23)\). There are six chambers and twelve full incidence flags, the pairs \((w,(s,t))\) and \((w,(t,s))\). The first change exchanges the two orders; the second multiplies \(w\) on the right by the final displayed generator. Their product has order six: its square multiplies \(w\) by \(st\) or \(ts\), of order three, while each odd step exchanges the ordering. Its two orbits have six flags each, and either individual change interchanges them. Indeed the group generated by the changes has no fixed flag for a nonidentity element: an even word is a power of the product, and an odd-length word changes the parity \(\operatorname{sgn}(w)\epsilon\), where \(\epsilon=1\) for \((s,t)\) and \(\epsilon=-1\) for \((t,s)\). Thus the two-color flag graph is a twelve-cycle, and the six chamber objects each have their two full flags.
+\end{example}
+
+\begin{proposition}[A torsor and its labelled generating tuple]\label{io:prop-generating-torsor}
+Let \(R\) be a nonempty left \(W\)-torsor and \(\phi:R\times I\to W\) a conjugation-equivariant map whose labelled values generate \(W\). The fibres of
+\(r\mapsto(\phi(r,i))_{i\in I}\) are \(Z(W)\)-torsors. An automorphism of the datum fixing \(I\) is a pair \((A,h)\), where \(A\in\Aut(W)\), \(h\) is an \(A\)-equivariant torsor bijection, and \(\phi(h(r),i)=A(\phi(r,i))\). All such automorphisms are precisely
+\[
+ w\longmapsto(\operatorname{Ad}_w,\ r\mapsto wr),
+\]
+and this map is a group isomorphism from \(W\).
+\end{proposition}
+\begin{proof}\label{io:prop-generating-torsor:proof}
+For \(r'=wr\), equality of the labelled tuples means that \(w\) centralizes each labelled generator. It therefore means exactly \(w\in Z(W)\). The torsor action is free, proving the fibre assertion. Now choose \(r_0\) and write \(h(r_0)=wr_0\). Compatibility gives
+\[
+ A(\phi(r_0,i))=w\phi(r_0,i)w^{-1}
+\]
+for every \(i\). Generation implies \(A=\operatorname{Ad}_w\). Then \(h(gr_0)=wgr_0\), so \(h\) is left multiplication by \(w\). Conversely every displayed pair satisfies both identities, by conjugation equivariance. Composition matches multiplication in \(W\), and freeness on \(R\) makes the map injective even on central elements.
+\end{proof}
+
+\begin{proposition}[The exceptional adjacent order]\label{io:prop-exceptional-order}
+Retain a nonempty \(W\)-torsor \(R\) and conjugation-equivariant \(\phi\), and let \(I\) be finite of size \(\ell\ge2\). Suppose every \(\phi(r,i)\) is an involution. On \(R\times\operatorname{Ord}(I)\), let \(s_0,\ldots,s_{\ell-2}\) exchange consecutive positions, and let
+\[
+ s_{\ell-1}(r,(i_1,\ldots,i_\ell))
+   =(\phi(r,i_\ell)r,(i_1,\ldots,i_\ell)).
+\]
+These are involutions with distant commutations. Ordinary adjacent products \(s_is_{i+1}\), \(i\le\ell-3\), have order three, while
+\[
+ \operatorname{ord}(s_{\ell-2}s_{\ell-1})
+   =2\operatorname{lcm}_{i\ne j}
+          \operatorname{ord}(\phi(r,i)\phi(r,j)).
+\]
+The value is independent of \(r\), and infinite order is permitted. No Coxeter presentation is required for this calculation.
+\end{proposition}
+\sourcecredit{Grothendieck calculates this order in cote~88, scans~007--009. Hua gives the proposition and Lemmas~53.1--53.4 with proofs on pp.~266--267 \citep{Hua2026}. His convention assigns order zero to an infinite-order element; the bijection from his order values to ours sends zero to \(\infty\) and fixes the positive integers. It carries a least common multiple containing a zero term to the infinite value, so the two displayed order formulas agree.}
+\begin{proof}\label{io:prop-exceptional-order:proof}
+Fix \(r_0\), put \(a_i=\phi(r_0,i)\), and write \(r=gr_0\). Equivariance turns the last change into \(g\mapsto ga_{i_\ell}\). It squares to the identity. Distant ordinary changes affect disjoint positions, and any change at distance at least two from the last leaves its final label fixed. These facts prove the involutions and distant commutations. Two ordinary adjacent swaps have the usual three-cycle on three distinct positions, so their order is three.
+
+Put \(T=s_{\ell-2}s_{\ell-1}\), with the rightmost map applied first. On a tuple ending in \((i,j)\), its first application gives \((ga_j,\ldots,j,i)\), and its second gives \((ga_ja_i,\ldots,i,j)\). Hence \(T^{2k}\) fixes this point exactly when \((a_ja_i)^k=1\); an odd power cannot fix it because the last two distinct labels remain exchanged. The orbit length is therefore \(2\operatorname{ord}(a_ja_i)\). Every ordered pair of distinct labels occurs, and taking the least common multiple proves the formula. Replacing \(r_0\) conjugates every \(a_i\) simultaneously, so does not change these orders.
+\end{proof}
+
+The exact maps in this chapter recover the incidence objects, their flag residues and their face intervals at the stated hypotheses. The counterexamples identify the fibres or links at which the shorter assertions fail, while the reconstruction theorems retain the additional data needed for the inverse maps.

@@ -1,0 +1,903 @@
+%
+% GPT-6 Astra (OpenAI), ChatGPT Pro mode
+% Prepared after FIRST seal 2026-12-12 12:00:15 UTC. FIRST remains unchanged.
+\begingroup
+\providecommand{\op}{\mathrm{op}}
+\providecommand{\id}{\mathrm{id}}
+\providecommand{\El}{\operatorname{El}}
+\providecommand{\End}{\operatorname{End}}
+\providecommand{\Kar}{\operatorname{Kar}}
+\providecommand{\Cof}{\operatorname{Cof}}
+\providecommand{\hol}{\operatorname{hol}}
+\providecommand{\Hom}{\operatorname{Hom}}
+\providecommand{\Map}{\operatorname{Map}}
+\providecommand{\sk}{\operatorname{sk}}
+\providecommand{\DMC}{\operatorname{DMC}}
+\section{Cofibers, collages, and explicit finite monoids}\label{sec:finmon-categorical}
+
+The categorical statements and the explicit holonomy construction below use
+Ben-Bassat's supplied definitions and statements
+\cite[Lemmas~2.1--2.2, Definition~2.3, Lemmas~2.4--2.6;
+Section~3 and Theorem~A]{BenBassatFiniteModel}. We give complete proofs,
+keeping both collage endpoint maps and every prescribed attaching map.
+The finite framed extension is separately recorded in the AI-produced
+FINMON working manuscript \cite[Section~B]{FinArchiveTwenty}.
+That manuscript's AI authorship is provenance for its composite review
+statements and its framed extension, and is distinct from the credit to
+Ben-Bassat for the supplied human-authored theoretical source. The present
+proofs were derived from statements before source comparison and were
+subsequently checked against the supplied text; their drafting attribution
+is GPT-6 Astra (OpenAI), ChatGPT Pro mode.
+
+We use Quillen's Theorem~A in its comma-category form
+\cite[Theorem~A and proof, pp.~93--96]{Quillen1973}. For multisimplicial
+sets we use the degreewise-to-diagonal weak-equivalence criterion,
+iterated in each simplicial direction
+\cite[Proposition~IV.1.7, p.~199]{GoerssJardine22}, and the natural
+comparison of iterated and diagonal realization
+\cite[the bisimplicial realization lemma, pp.~94--95]{Quillen1973}.
+The CW and skeletal facts for realizations are
+\cite[Propositions~I.2.2--I.2.3, pp.~7--8]{GoerssJardine22}.
+All simplicial realizations use their usual compactly generated topology;
+the cylinder arguments below are given by continuous formulas and impose
+CW hypotheses only where explicitly stated.
+
+\subsection{Elementary cylinders and categories}
+
+\subsubsection{Cylinder invariance and the actual pushout}
+For a span \(X\xleftarrow{i}A\xrightarrow{g}B\), put
+\[
+ \DMC(i,g)=
+ \bigl(X\amalg(A\times[0,1])\amalg B\bigr)/
+ ((a,0)\sim i(a),\ (a,1)\sim g(a)).
+\]
+The two endpoints are always the displayed copies of \(X\) and \(B\).
+
+\begin{lemma}[Elementary cylinder principle]\label{lem:finmoncat-cylinder}
+A map of spans whose three object maps are homotopy equivalences, together
+with specified homotopies on its two squares, induces a homotopy equivalence
+of double mapping cylinders. On the endpoint spaces it restricts to the
+specified endpoint maps.
+\end{lemma}
+\begin{proof}
+The map is constructed by subdividing each cylinder into three successive
+pieces: the first square's homotopy, the cylinder on the middle-object map,
+and the reverse of the second square's homotopy. Constant pieces may be
+omitted. This construction is compatible with homotopies of all its data;
+composition amounts to concatenation, and changing the lengths of its
+pieces gives the required reparametrization homotopies.
+
+Here is also a verification that the resulting map is a homotopy equivalence,
+which does not assume that the spaces have CW type. Maps from a double
+mapping cylinder into a space \(T\) are exactly triples
+\[
+ (a:X\to T,\ b:B\to T,\ \lambda:A\times[0,1]\to T),
+ \qquad \lambda_0=ai,\quad\lambda_1=bg.
+\]
+Their homotopies are the same data with one further interval parameter.
+Thus this mapping object is the path-space model of the homotopy pullback
+of \(\Map(X,T)\to\Map(A,T)\leftarrow\Map(B,T)\).
+Precomposition with a homotopy equivalence is a homotopy equivalence on
+these mapping objects: a chosen inverse and the chosen inverse homotopies
+act by precomposition. The path-space homotopy pullback preserves such
+three equivalences. Explicitly, apply chosen inverse maps to its two
+endpoint coordinates and its path coordinate; insert at the two ends of
+the path the endpoint homotopies needed to join them. The inverse
+composites cancel each inserted path with its reverse, and the inverse
+homotopies on the coordinates give homotopies to the original triples.
+All operations are concatenation and interval reparametrization, so the
+construction works equally with continuous families of triples.
+Consequently precomposition with the induced cylinder map gives a
+bijection of homotopy classes into every \(T\). Taking \(T\) to be its
+source gives a left homotopy inverse; injectivity for \(T\) its target
+then gives the right inverse. The formula for the cylinder map already
+shows the assertion about endpoints.
+\end{proof}
+
+\begin{proposition}[Specified homotopy cofiber map]\label{prop:finmoncat-cofiber}
+For \(f:X\to Z\), \(f':X'\to Z'\), homotopy equivalences
+\(u:X\to X'\), \(v:Z\to Z'\), and a specified homotopy
+\(H:vf\simeq f'u\), the induced map
+\(\Cof(f)\to\Cof(f')\) is a homotopy equivalence and is compatible
+with the maps from \(Z\) and \(Z'\).
+\end{proposition}
+\begin{proof}
+Use \(\Cof(f)=\DMC(f,X\to *)\). On \(Z\), the induced map is
+\(v\), and on the cone coordinate it can be written
+\[
+ [x,t]\longmapsto
+ \begin{cases}
+ H(x,2t),&0\leq t\leq\frac12,\\
+ [u(x),2t-1],&\frac12\leq t\leq1.
+ \end{cases}
+\]
+The endpoint identifications make the formula continuous and well defined.
+Lemma~\ref{lem:finmoncat-cylinder}, with the third object map \(\id_*\), proves
+that it is a homotopy equivalence. Compatibility on \(Z\) is literal
+for this formula, and hence is also compatibility in the homotopy category.
+\end{proof}
+
+\begin{lemma}[Comparison with an ordinary pushout]\label{lem:finmoncat-collapse}
+If either map of a span is a cofibration, the canonical collapse
+\[
+ q:\DMC(i,g)\longrightarrow X\cup_A B
+\]
+is a homotopy equivalence. This statement concerns the displayed canonical
+map, not merely an abstract equivalence between the spaces.
+\end{lemma}
+\begin{proof}
+Suppose first that \(i\) is a cofibration. Write \(D=\DMC(i,g)\).
+The homotopy \((a,t)\) from \(j_Xi(a)\) to \(j_Bg(a)\) extends,
+by the homotopy extension property, to
+\(H:X\times[0,1]\to D\) with
+\(H_0=j_X\) and \(H_ti(a)=[a,t]\).
+Because \(H_1i=j_Bg\), the maps \(H_1\) and \(j_B\) give
+\(s:X\cup_A B\to D\).
+The homotopy \(qH_t\) on \(X\), together with the constant homotopy
+on \(B\), descends to a homotopy \(\id\simeq qs\), since
+\(qH_ti(a)\) is independent of \(t\).
+For the other composite use \(H_t\) on \(X\), keep \(B\) fixed,
+and use
+\[
+ [a,u]\longmapsto [a,t+(1-t)u]
+\]
+on the cylinder. At \(u=0\) this agrees with \(H_ti(a)\), and at
+\(u=1\) it agrees with the fixed endpoint in \(B\). It is therefore
+a well-defined homotopy \(\id_D\simeq sq\).
+If \(g\) is a cofibration, interchange the endpoints and replace the
+cylinder coordinate by \(1-u\); the same proof applies.
+\end{proof}
+
+\begin{proposition}[The canonical actual-pushout assertion]\label{prop:finmoncat-actual-pushout}
+Let \(i:A\to X\), \(g:A\to B\) be maps of CW complexes. If \(g\)
+is a homotopy equivalence and either \(i\) or \(g\) is a cofibration,
+then the actual canonical map \(X\to X\cup_A B\) is a homotopy
+equivalence.
+\end{proposition}
+\begin{proof}
+Compare \((X\xleftarrow{i}A\xrightarrow{\id}A)\) with
+\((X\xleftarrow{i}A\xrightarrow{g}B)\). The endpoint and middle
+maps \(\id_X,\id_A,g\) satisfy the squares strictly and are homotopy
+equivalences. The first double mapping cylinder deformation retracts onto
+its copy of \(X\), so Lemma~\ref{lem:finmoncat-cylinder} says that the canonical
+\(X\to\DMC(i,g)\) is a homotopy equivalence. Compose it with the
+canonical equivalence of Lemma~\ref{lem:finmoncat-collapse}. The composite is
+exactly the ordinary pushout map in the statement.
+\end{proof}
+
+\subsubsection{The collage and its element category}
+The following definitions and their variance are those of
+\cite[Definition~2.3]{BenBassatFiniteModel}.
+\begin{proposition}\label{prop:finmoncat-elements}
+Let \(A,B\) be small categories and
+\(\Pi:A^{\op}\times B\to\mathbf{Set}\). Define \(C(\Pi)\) with
+objects \(\operatorname{Ob}A\sqcup\operatorname{Ob}B\), old Hom sets
+those of \(A,B\), cross Hom sets \(C(\Pi)(a,b)=\Pi(a,b)\), and no
+arrows from \(B\) to \(A\). Compose using the two actions of \(\Pi\).
+Define \(\El(\Pi)\) to have objects \((a,x,b)\), \(x\in\Pi(a,b)\),
+and arrows \((\alpha:a\to a',\beta:b\to b')\) satisfying
+\(x'\alpha=\beta x\). These prescriptions define categories, and
+both coordinate projections \(s:\El(\Pi)\to A\),
+\(t:\El(\Pi)\to B\) are functors.
+\end{proposition}
+\begin{proof}
+Let \(\Pi:A^{\op}\times B\to\mathbf{Set}\). For
+\(x\in\Pi(a,b)\), write \(\beta x\alpha\) for its image under
+\(\alpha:a'\to a\) and \(\beta:b\to b'\). Functoriality gives
+\[
+ (\beta'\beta)x=\beta'(\beta x),\qquad
+ x(\alpha\alpha')=(x\alpha)\alpha',\qquad
+ (\beta x)\alpha=\beta(x\alpha),
+\]
+and the identity actions are identities. A composable sequence in the
+collage contains at most one cross arrow. Associativity with no cross arrow
+is that in \(A\) or \(B\); associativity with a cross arrow is exactly
+one of the three displayed identities. Old identities act as identities
+on cross arrows. The prescribed collage is therefore a category.
+
+For the proposed element category, suppose
+\(x'\alpha=\beta x\) and \(x''\alpha'=\beta'x'\). Then
+\[
+ x''(\alpha'\alpha)=\beta' x'\alpha=(\beta'\beta)x.
+\]
+Thus componentwise composition is defined. Its associativity and identities
+follow from those of \(A\) and \(B\); both coordinate projections
+\(s,t\) preserve them. This uses no cancellation or invertibility of any
+action.
+
+\end{proof}
+
+\subsection{Retracts, both collage endpoints, and truncation}
+
+\subsubsection{Retract generators and the Karoubi envelope}
+\begin{proposition}\label{prop:finmoncat-retract}
+If every object of a small category \(D\) is a retract of \(c_0\),
+the inclusion \(J:\End_D(c_0)\hookrightarrow D\) induces a homotopy
+equivalence of classifying spaces.
+\end{proposition}
+\begin{proof}
+For \(c\in D\), choose \(s_c:c\to c_0\), \(r_c:c_0\to c\)
+with \(r_cs_c=\id_c\). An object of \((J\downarrow c)\) is an
+arrow \(f:c_0\to c\). A morphism \(f\to f'\) is an endomorphism
+\(m\) of \(c_0\) with \(f'm=f\). The formula
+\[
+ \tau_f=s_cf:f\longrightarrow r_c
+\]
+defines a natural transformation from the identity functor to the constant
+functor at \(r_c\): it is an arrow because
+\(r_cs_cf=f\), and naturality is
+\((s_cf')m=s_cf\). Hence this comma category has contractible nerve.
+Quillen's Theorem~A \cite[Theorem~A, p.~93]{Quillen1973} and Whitehead's theorem give the assertion.
+\end{proof}
+
+\label{par:finmoncat-karoubi}
+For a monoid \(T\), the Karoubi category has identities \(\id_e=e\)
+and composition given by multiplication. The corner conditions
+\(a=e'ae\), \(b=e''be'\) imply \(ba=e''(ba)e\), so it is a
+category. Every idempotent object \(e\) is a retract of \(1\): use
+\(e:e\to1\) and \(e:1\to e\), whose composite on \(e\) is \(e\).
+Its full endomorphism monoid at \(1\) is exactly \(T\), with the same
+identity. Proposition~\ref{prop:finmoncat-retract} proves
+\[
+ BT\xrightarrow{\simeq}B\Kar(T).
+\]
+This is a genuine functor induced by a full subcategory inclusion. A set
+inclusion \(eTe\subset T\) generally sends the identity \(e\) to an
+element different from \(1\), and is then not a functor between their
+one-object categories. No such generally nonunital inclusion is being
+used in the comparison.
+
+\subsubsection{A two-ended proof for an arbitrary collage}
+\begin{theorem}[Both endpoint maps of a collage]\label{thm:finmoncat-collage}
+For the arbitrary small \(A,B,\Pi\) of
+Proposition~\ref{prop:finmoncat-elements}, there is an equivalence
+\[
+ B C(\Pi)\simeq
+ \operatorname*{hocolim}(BA\xleftarrow{Bs}B\El(\Pi)\xrightarrow{Bt}BB)
+\]
+compatible with both inclusions \(BA\to BC(\Pi)\) and
+\(BB\to BC(\Pi)\). No flatness, freeness, or invertibility condition
+on \(\Pi\) is needed.
+\end{theorem}
+This is the assertion of \cite[Lemma~2.5]{BenBassatFiniteModel}.
+We give a direct string-space proof.
+\begin{proof}
+Put \(E=\El(\Pi)\). Define a bisimplicial set
+\[
+ T_{p,q}=\coprod_{a_0\to\cdots\to a_p\ ;\ b_0\to\cdots\to b_q}
+                  \Pi(a_p,b_0).
+\]
+The last face in the \(A\) direction acts contravariantly on the displayed
+cross arrow, and the first face in the \(B\) direction acts covariantly;
+the other operators act on the strings. The commuting actions of \(\Pi\)
+make this bisimplicial. Its realization \(\lVert T\rVert\) has maps
+\(a:\lVert T\rVert\to BA\), \(b:\lVert T\rVert\to BB\) which
+forget the other string and the cross arrow.
+
+There is a natural homeomorphism
+\begin{equation}\label{eq:finmoncat-mixed}
+ \DMC(a,b)\ \cong\ B\mathcal C(\Pi).
+\end{equation}
+Indeed a mixed simplex of the collage has a unique form
+\[
+ a_0\to\cdots\to a_p\xrightarrow{x}b_0\to\cdots\to b_q.
+\]
+For barycentric coordinates \(u\in\Delta^p\), \(v\in\Delta^q\)
+and \(t\in[0,1]\), use coordinates
+\(((1-t)u,tv)\) on this mixed simplex. At \(t=0\) only the \(A\)
+string remains; at \(t=1\) only the \(B\) string remains. In the
+interior, the inverse recovers \(t\) as the total \(B\)-weight and
+normalizes the two sets of weights. The face and degeneracy identifications
+are precisely the two simplicial structures above. These cellwise inverse
+formulas respect the realization quotient topologies, proving
+\eqref{eq:finmoncat-mixed}, including its two endpoint maps.
+
+We next compare \(\lVert T\rVert\) with \(BE\), keeping track of
+both maps. Define a trisimplicial set \(W\) whose \((p,r,q)\)-simplices
+are strings
+\begin{equation}\label{eq:finmoncat-W}
+ a_0\to\cdots\to a_p\xrightarrow{u}s(e_0),\qquad
+ e_0\to\cdots\to e_r,\qquad
+ t(e_r)\xrightarrow{v}b_0\to\cdots\to b_q.
+\end{equation}
+Write \(e_i=(a_i',x_i,b_i')\). The first and last faces in the middle
+direction compose \(u\) or \(v\) with the appropriate projection of
+an element-category arrow. There are augmentations
+\[
+ \lVert W\rVert\xrightarrow{\epsilon_E}BE,
+ \qquad
+ \lVert W\rVert\xrightarrow{\epsilon_T}\lVert T\rVert.
+\]
+The first forgets the outside strings; the second composes the middle
+cross arrow with the displayed outside arrows. The relation defining
+\(E\) makes the latter independent of which \(e_i\) is used.
+
+For a fixed middle string, the outside bisimplicial fiber is
+\[
+ N(A/s(e_0))\times N(t(e_r)/B).
+\]
+The first category has a terminal object and the second an initial object.
+Thus it has contractible realization, and the realization lemma proves
+that \(\epsilon_E\) is a homotopy equivalence.
+
+For completeness, fix a simplex of \(T_{p,q}\), with cross arrow
+\(x:a_p\to b_0\). The fiber in the middle direction is the nerve of
+the following factorization category \(F_x\). An object is
+\[
+ (u:a_p\to a,\ z\in\Pi(a,b),\ v:b\to b_0),
+ \qquad vzu=x.
+\]
+An arrow to \((u',z',v')\) is \((\alpha:a\to a',\beta:b\to b')\)
+with
+\[
+ u'=\alpha u,\qquad v=v'\beta,\qquad z'\alpha=\beta z.
+\]
+Define
+\[
+ Q(u,z,v)=(u,vz,\id_{b_0}),
+ \qquad Q(\alpha,\beta)=(\alpha,\id_{b_0}).
+\]
+There are natural transformations
+\[
+ \id_{F_x}\longrightarrow Q\longleftarrow
+ \operatorname{const}_{(\id_{a_p},x,\id_{b_0})}
+\]
+whose components are respectively \((\id_a,v)\) and \((u,\id_{b_0})\).
+The displayed defining relations check both components and their
+naturality. Hence \(BF_x\) is contractible. The realization lemma proves
+that \(\epsilon_T\) is a homotopy equivalence too.
+
+Here are the endpoint homotopies, rather than merely an equivalence of
+unstructured middle spaces. In \eqref{eq:finmoncat-W}, concatenate the first string
+with the \(s\)-projection of the middle string. Interpolating barycentric
+weights between these two parts gives a homotopy
+\[
+ a\epsilon_T\simeq Bs\,\epsilon_E.
+\]
+Explicitly its weights on the concatenated chain are
+\(((1-\lambda)u_{\mathrm{bar}},\lambda w_{\mathrm{bar}})\), where
+\(u_{\mathrm{bar}}\in\Delta^p\) and
+\(w_{\mathrm{bar}}\in\Delta^r\) are the respective barycentric
+coordinates. Faces, including a face removing the bridging vertex, compose
+exactly the arrows in \eqref{eq:finmoncat-W}; hence the formula descends to realization.
+Concatenating the \(t\)-projection of the middle string with the last
+string similarly gives
+\[
+ Bt\,\epsilon_E\simeq b\epsilon_T.
+\]
+Lemma~\ref{lem:finmoncat-cylinder} therefore compares the two spans by homotopy
+equivalences which are the identity on \(BA\) and \(BB\). In combination
+with \eqref{eq:finmoncat-mixed}, this proves
+\[
+ B\mathcal C(\Pi)\simeq
+ \operatorname*{hocolim}(BA\xleftarrow{Bs}BE\xrightarrow{Bt}BB)
+\]
+with both endpoint structure maps preserved. The proof uses no flatness,
+freeness, cancellation, or invertibility assumption on \(\Pi\).
+
+\end{proof}
+
+\subsubsection{Truncation without finiteness or reducedness}
+\begin{theorem}[Truncated simplex categories]\label{thm:finmoncat-truncation}
+Let \(n\geq0\), and let \(Y\) be any simplicial set whose
+nondegenerate simplices have dimension at most \(n\). Then the full
+inclusion \(\Delta_{\leq n}/Y\hookrightarrow\Delta/Y\) induces a
+homotopy equivalence of classifying spaces. The restricted last-vertex map
+also gives \(B(\Delta_{\leq n}/Y)\simeq |Y|\). Here \(\Delta/Y\)
+has arrows \(\theta:([j],\theta^*y)\to([k],y)\), and the last-vertex
+map takes a nerve simplex to the simplex of \(Y\) selected by the images
+of the final vertices of its successive ordinals. No finiteness or
+reducedness assumption on \(Y\) is made.
+\end{theorem}
+The statement is \cite[Lemma~2.6]{BenBassatFiniteModel}; the following
+proof treats the restricted and full last-vertex maps together by skeletal
+attachment.
+\begin{proof}
+Let \(C_q(Y)=\Delta_{\leq q}/Y\), allowing \(q=\infty\). For each
+nerve degree \(r\) there is the explicit formula
+\begin{equation}\label{eq:finmoncat-nervecolim}
+ N_r C_q(Y)=
+ \coprod_{[k_0]\to\cdots\to[k_r]\,;\ k_i\leq q}Y_{k_r}.
+\end{equation}
+A chain is determined by its ordinal maps and its last simplex; all previous
+simplices are their pullbacks. Consequently \(Y\mapsto NC_q(Y)\)
+preserves colimits and monomorphisms, degree by degree. Realization therefore
+preserves the skeletal pushouts and their subcomplex inclusions.
+
+The prescribed last-vertex map is a simplicial map \(NC_q(Y)\to Y\):
+on a chain ending at \([k_r],y_r\), its vertices are the images in
+\([k_r]\) of the terminal vertices of \([k_i]\). These form a
+nondecreasing sequence. Removing a vertex composes the same ordinal maps;
+repeating a vertex inserts an identity. Thus the construction commutes
+with faces and degeneracies, and it is natural in \(Y\). Denote its
+realization by \(\ell_q\).
+
+If \(k\leq q\), the category \(C_q(\Delta[k])\) has the terminal
+object \(([k],\id_{[k]})\): every object is a monotone map
+\([j]\to[k]\), which is precisely its unique arrow to that object.
+Thus
+\[
+ \ell_q:B C_q(\Delta[k])\longrightarrow|\Delta[k]|
+\]
+is a homotopy equivalence for \(k\leq q\), since both spaces are
+nonempty and contractible.
+
+Fix \(n\), and take either \(q=n\) or \(q=\infty\). We prove that
+\(\ell_q\) is an equivalence for every \(Y\) of dimension at most
+\(n\), by induction on its dimension. In dimension zero, such a simplicial
+set is a coproduct of \(\Delta[0]\), and the assertion follows from
+\eqref{eq:finmoncat-nervecolim}. At the induction step the skeletal pushout is
+\[
+\begin{array}{ccc}
+ \displaystyle\coprod_{\sigma\in Y_k^{\mathrm{nd}}}\partial\Delta[k]
+ &\longrightarrow&Y^{(k-1)}\\
+ \big\downarrow&&\big\downarrow\\
+ \displaystyle\coprod_{\sigma\in Y_k^{\mathrm{nd}}}\Delta[k]
+ &\longrightarrow&Y^{(k)}.
+\end{array}
+\]
+Apply \(BC_q\) and realization of simplicial sets. Both are actual
+pushouts along CW subcomplex inclusions. The maps on the upper left and
+upper right are equivalences by induction; those on the lower left are
+equivalences by the terminal-object calculation. Lemmas
+\ref{lem:finmoncat-cylinder}--\ref{lem:finmoncat-collapse} now give the equivalence on the
+lower right. Arbitrarily many nondegenerate simplices cause no change:
+the displayed coproducts may have any set cardinality, and the same CW
+pushout argument applies. There are only the finite number \(n+1\) of
+dimension stages.
+
+The last-vertex maps for \(q=n\) and \(q=\infty\) commute literally
+with the inclusion \(C_n(Y)\hookrightarrow C_\infty(Y)\). Since both
+are homotopy equivalences, that inclusion is a homotopy equivalence on
+classifying spaces as well. This proves exactly the arbitrary bounded-
+dimensional statement, without imposing finiteness or reducedness.
+
+\end{proof}
+
+\subsection{A framed replacement by a finite monoid}
+\begin{theorem}[Framed finite-monoid replacement]\label{thm:finmoncat-framed}
+Let \(K\) be a finite category and \(P:K\to\mathbf{Set}\) a finite-valued
+covariant functor. Suppose \(P(d_0)\) is a singleton and every object
+of \(K\) is a retract of \(c_0\). On the tagged disjoint union
+\[
+ N=\End_K(c_0)\sqcup\bigl(P(c_0)\times K(c_0,d_0)\bigr)
+\]
+retain the old multiplication and prescribe
+\[
+ (p,\alpha)(p',\alpha')=(p,\alpha'),\qquad
+ m(p,\alpha)=(P(m)p,\alpha),\qquad
+ (p,\alpha)m=(p,\alpha m).
+\]
+This is a finite monoid with identity \(\id_{c_0}\) in the old summand,
+and
+\[
+ BN\simeq\Cof\bigl(B\El_K(P)\longrightarrow BK\bigr),
+\]
+where the map is the forgetful functor. The equivalence preserves the
+\(BK\) structure map through the categorical comparisons constructed
+below.
+\end{theorem}
+This finite framed extension is the assertion recorded in the AI-produced
+FINMON manuscript \cite[Section~B, lemma \texttt{lem:B-framed-collage}]{FinArchiveTwenty}.
+Its inputs from the human source are the collage comparison and the
+retraction construction in \cite[Lemma~2.5; Definition~3.1 and Lemma~3.2]{BenBassatFiniteModel}.
+
+\begin{proof}
+\leavevmode\par
+\subsubsection{A concrete category adjoining the framed retraction}
+Form the collage \(C\) with objects \(\{*\}\amalg\operatorname{Ob}K\),
+old categories the terminal category \(\{*\}\) and \(K\), and
+\(C(*,d)=P(d)\). Let \(p_0\) be the unique element of \(P(d_0)\).
+Adjoin \(\rho:d_0\to*\) with the relation
+\(\rho p_0=\id_*\), obtaining \(R\).
+
+We record the exact normal forms, not only a presentation:
+\begin{align*}
+ R(*,*)&=\{\id_*\},&R(*,e)&=P(e),\\
+ R(d,*)&=K(d,d_0),&
+ R(d,e)&=K(d,e)\ \sqcup\ \bigl(P(e)\times K(d,d_0)\bigr).
+\end{align*}
+Here \(\alpha\in R(d,*)\) represents \(\rho\alpha\), and
+\((p,\alpha)\) represents \(p\rho\alpha\).
+To see these normal forms, first compose adjacent old arrows. Between two
+successive occurrences of \(\rho\), the old path runs from \(*\) to
+\(d_0\), hence is \(p_0\); it cancels by \(\rho p_0=\id_*\).
+If a path starts at \(*\), its first occurrence of \(\rho\) cancels
+for the same reason. Thus at most one occurrence remains, in exactly the
+forms displayed.
+
+These forms are unique. More explicitly, reduction of a path with one or
+more \(\rho\)'s retains its first old segment ending at \(d_0\) and
+its last old segment beginning at \(*\), deleting every intervening
+\(p_0\)-segment. Old composition does not change these segments or
+their prescribed \(P\)-actions. Reductions at two different intervening
+segments commute; an overlap is just deletion of consecutive identity
+segments. Hence all reductions give the same displayed element. An old
+path from \(K\) to \(K\) has no \(\rho\), and none of these rules
+identifies it with a surviving one-\(\rho\) form. This verifies both
+the disjoint union and the asserted free presentation. Composition is
+concatenation followed by this unique reduction, so it is associative.
+
+In particular, at \(c_0\) the endomorphism monoid is the stated set
+\[
+ N=\End_K(c_0)\sqcup(P(c_0)\times K(c_0,d_0)).
+\]
+For \(\alpha:c_0\to d_0\) and \(p'\in P(c_0)\), one has
+\(\alpha p'=p_0\). It follows that
+\[
+ (p\rho\alpha)(p'\rho\alpha')=p\rho\alpha',
+ \quad m(p\rho\alpha)=(P(m)p)\rho\alpha,
+ \quad (p\rho\alpha)m=p\rho(\alpha m).
+\]
+These are exactly all the stated multiplication laws. The identity is
+\(\id_{c_0}\) from the old summand. Finiteness of \(K\) and of the
+values of \(P\) gives finiteness of \(N\).
+
+\subsubsection{Why adjoining the retraction preserves this classifying space}
+Let \(J:C\to R\) be the canonical inclusion. We prove that \(BJ\)
+is a homotopy equivalence by examining its comma categories.
+
+For target \(*\), the category \((J\downarrow*)\) has the object
+\((*,\id_*)\) and the objects \((d,\alpha:d\to d_0)\). Among the
+latter, a morphism to \((d',\alpha')\) is \(h:d\to d'\) with
+\(\alpha'h=\alpha\); arrows from \((*,\id_*)\) are elements of
+\(P(d)\). Its terminal object is \((d_0,\id_{d_0})\), representing
+\(\rho\). The arrow to it from \((*,\id_*)\) is unique because
+\(P(d_0)=\{p_0\}\).
+
+For target \(c\in K\), the old arrows form the usual comma category
+\((C\downarrow c)\), which has terminal object \((c,\id_c)\).
+For each \(p\in P(c)\), the new arrows with that first coordinate,
+together with the old object \((*,p)\), form a full subcategory \(D_p\)
+with objects
+\[
+ (*,p),\qquad (d,p,\alpha:d\to d_0).
+\]
+Its morphisms between the second kind are the slice morphisms over
+\(d_0\), and its arrows from \((*,p)\) to \((d,p,\alpha)\) are
+\(P(d)\). Thus \(D_p\) has terminal object \((d_0,p,\id_{d_0})\),
+again because \(P(d_0)\) is a singleton. There are no arrows between
+an old object with domain in \(K\) and a new object with domain in \(K\)
+in either direction: precomposition by an old \(K\)-arrow preserves
+whether its normal form is old or new. Distinct \(D_p\)'s are disjoint,
+and \(D_p\cap(C\downarrow c)\) is exactly the vertex \((*,p)\).
+Consequently the nerve, and then its realization, is the actual union
+\[
+ B(J\downarrow c)=B(C\downarrow c)
+       \cup_{\coprod_{p\in P(c)}\{(*,p)\}}
+                       \coprod_{p\in P(c)}BD_p.
+\]
+Every attached \(BD_p\) is contractible, the attaching vertex is a CW
+subcomplex, and the canonical actual-pushout assertion proved above shows
+that this union is homotopy equivalent to the contractible
+\(B(C\downarrow c)\). Thus all the comma categories are contractible.
+Theorem A proves \(BC\xrightarrow{\simeq}BR\).
+
+Every old object remains a retract of \(c_0\). The new object \(*\)
+is a retract of \(d_0\), by \(p_0\) and \(\rho\), and hence is a
+retract of \(c_0\) too. Proposition~\ref{prop:finmoncat-retract} gives
+\(BN\xrightarrow{\simeq}BR\).
+
+Finally the element category of the collage \(\{*\}\to K\) is
+exactly \(\El_K(P)\): its arrows are \(h:d\to d'\) with
+\(P(h)p=p'\). The two-ended collage theorem therefore identifies
+\[
+ BC\simeq\DMC\bigl(B\El_K(P)\to *,\ B\El_K(P)\to BK\bigr)
+       =\Cof\bigl(B\El_K(P)\to BK\bigr).
+\]
+The map to \(BK\) is the stated forgetful functor, not a replacement
+chosen after forgetting its framing. Moreover the maps
+\(BK\to BC\to BR\) are the actual inclusions. Combining this
+endpoint-preserving equivalence with
+\(BN\xrightarrow{\simeq}BR\xleftarrow{\simeq}BC\) proves the
+claimed cofiber identification, including its compatibility, up to the
+specified homotopies, with the original \(BK\) structure map.
+
+\end{proof}
+
+\subsection{The explicit monoid and its retraction category}
+Let \(L\) be a finite monoid, let \(Y\) be a finite reduced simplicial
+set, let \(n=\dim Y\), and let \(f:Y\to N(L)\) be simplicial.
+Finite means finitely many nondegenerate simplices, and reduced means
+exactly one vertex. Composition in \(\mathbf L\) is
+\(l\circ l'=ll'\); the ordered bar convention is
+\(N(L)=N(\mathbf L^{\op})\), with consecutive labels multiplied
+in their written order. Write \(f(y)=(f_1(y),\ldots,f_k(y))\) and
+\[
+ \hol_i(y)=f_{i+1}(y)\cdots f_k(y),\qquad 0\leq i\leq k.
+\]
+Empty products are \(1\). These are the conventions of
+\cite[Theorem~A; Section~2, conventions; Section~3]{BenBassatFiniteModel}.
+
+\begin{theorem}[Explicit multiplication and all corners]\label{thm:finmoncat-monoid}
+Let \(O_{n+1}\) be the monoid of monotone self-maps of \([n]\).
+The tagged disjoint union
+\[
+ M(Y,f)=O_{n+1}^{\op}\sqcup\bigl(Y_n\times L\times\{0,\ldots,n\}\bigr)
+\]
+is an associative unital finite monoid under
+\[
+ \begin{aligned}
+ \theta^{\op}\phi^{\op}&=(\phi\theta)^{\op},\\
+ (y,l,i)(z,m,j)&=(y,l\hol_i(z)m,j),\\
+ \theta^{\op}(y,l,i)&=(\theta^*y,\hol_{\theta(n)}(y)l,i),\\
+ (y,l,i)\theta^{\op}&=(y,l,\theta(i)).
+ \end{aligned}
+\]
+Its identity is \(\id_{[n]}^{\op}\), and its order is
+\(\binom{2n+1}{n}+(n+1)|L||Y_n|\). For every \(i\in[n]\),
+\(e_i=(*_n,1,i)\) is idempotent and
+\[
+ \lambda_i:L\xrightarrow{\cong}e_iM(Y,f)e_i,
+ \qquad l\longmapsto(*_n,l,i)
+\]
+is an isomorphism of unital monoids.
+
+Let \(E_k=Y_k\times L\), with right multiplication by \(L\) and
+\(\theta^*(y,l)=(\theta^*y,\hol_{\theta(j)}(y)l)\) for
+\(\theta:[j]\to[k]\). Form the collage of
+\(E:\mathbf L^{\op}\times\Delta_{\leq n}^{\op}\to\mathbf{Set}\),
+and adjoin \(\rho:[0]\to\bullet_L\) with the sole relation
+\(\rho(*,1)=\id_{\bullet_L}\), obtaining \(\mathcal R(Y,f)\).
+Then
+\[
+ M(Y,f)\cong\End_{\mathcal R(Y,f)}([n]),\qquad
+ BM(Y,f)\xrightarrow{\simeq}B\mathcal R(Y,f),
+\]
+and every object of \(\mathcal R(Y,f)\) is a retract of \([n]\).
+No aperiodicity of \(L\) is assumed.
+\end{theorem}
+The construction and the retract assertion are
+\cite[Definition~3.1, Lemma~3.2, Definition~3.3, Lemma~3.6]{BenBassatFiniteModel};
+the every-vertex corner assertion is part of its Theorem~A.
+
+\begin{proof}
+\leavevmode\par
+\subsubsection{The holonomy identity and the twisted functor}
+Use the bar convention just stated. If
+\(\theta:[j]\to[k]\), simplicial naturality of \(f\) says that the
+\(a\)-th label of \(f(\theta^*y)\), for \(1\leq a\leq j\), is
+\[
+ f_{\theta(a-1)+1}(y)\cdots f_{\theta(a)}(y),
+\]
+with an empty block equal to \(1\). This follows first for faces and
+degeneracies from the specified bar convention, and then for every
+monotone map by its face--degeneracy factorization. Hence
+\begin{equation}\label{eq:finmoncat-hol}
+ \hol_i(\theta^*y)\,\hol_{\theta(j)}(y)
+     =\hol_{\theta(i)}(y),\qquad 0\leq i\leq j.
+\end{equation}
+No factor is cancelled in this formula; it is an equality of adjacent
+products in an arbitrary monoid.
+
+For \(E_k=Y_k\times L\), put
+\[
+ \theta^*(y,l)=(\theta^*y,\hol_{\theta(j)}(y)l),
+ \qquad (y,l)m=(y,lm).
+\]
+These operations commute. For \(\eta:[h]\to[j]\), equation
+\eqref{eq:finmoncat-hol} gives
+\[
+ \eta^*\theta^*(y,l)=
+ ((\theta\eta)^*y,
+   \hol_{\eta(h)}(\theta^*y)\hol_{\theta(j)}(y)l)
+ =(\theta\eta)^*(y,l).
+\]
+The identity map acts identically since \(\hol_k(y)=1\).
+Thus this is precisely the functor
+\(\mathbf L^{\op}\times\Delta_{\leq n}^{\op}\to\mathbf{Set}\),
+and its collage is well defined by the previous categorical check.
+
+\subsubsection{Every associativity pattern of the monoid}
+Write a new element as \(t=(y,l,i)\), and set \(h_i(y)=\hol_i(y)\)
+for this calculation. Ordinary monotone-map multiplication is composition,
+so
+\[
+ \theta^{\op}\phi^{\op}=(\phi\theta)^{\op}.
+\]
+Keep that product and the three displayed mixed multiplication formulas.
+Here is a complete check of the eight old/new associativity patterns.
+Let \(t=(y,l,i)\), \(u=(z,m,j)\), \(v=(w,a,k)\).
+\begin{enumerate}
+\item Three old elements associate because they form an opposite monoid.
+\item For two old elements followed by a new one,
+\begin{align*}
+ (\theta^{\op}\phi^{\op})t
+   &=((\phi\theta)^*y,h_{\phi\theta(n)}(y)l,i),\\
+ \theta^{\op}(\phi^{\op}t)
+   &=((\phi\theta)^*y,
+        h_{\theta(n)}(\phi^*y)h_{\phi(n)}(y)l,i).
+\end{align*}
+They agree by \eqref{eq:finmoncat-hol}, with \(\phi\) as the pullback map.
+\item For old, new, old, both bracketings give
+\[
+ (\theta^*y,h_{\theta(n)}(y)l,\phi(i)).
+\]
+\item For new, old, old, both give
+\((y,l,\phi\theta(i))\).
+\item For old, new, new, both give
+\[
+ (\theta^*y,h_{\theta(n)}(y)l h_i(z)m,j).
+\]
+\item For new, new, old, both give
+\((y,l h_i(z)m,\theta(j))\).
+\item For new, old, new, the two middle coefficients are respectively
+\[
+ l h_{\theta(i)}(z)m,
+ \qquad l h_i(\theta^*z)h_{\theta(n)}(z)m.
+\]
+They agree by \eqref{eq:finmoncat-hol}.
+\item For three new elements, both bracketings are
+\[
+ (y,l h_i(z)m h_j(w)a,k).
+\]
+\end{enumerate}
+This proves associativity without a group or cancellation assumption on
+\(L\). The old element \(\id_{[n]}^{\op}\) acts identically on the
+left because \(\id^*y=y\) and \(h_n(y)=1\), and on the right because
+it fixes \(i\). It is therefore the identity of the entire monoid.
+
+There are \(\binom{2n+1}{n}\) nondecreasing sequences of length \(n+1\)
+with entries in \(\{0,\ldots,n\}\), by the usual count of multisets
+of that length from \(n+1\) values. These sequences are exactly the
+monotone self-maps. The new summand has \((n+1)|Y_n||L|\) elements.
+Every \(Y_n\) is finite because there are finitely many nondegenerate
+simplices and finitely many surjections between any two fixed finite
+ordinals. The disjoint union therefore has the stated finite order
+\[
+ |M(Y,f)|=\binom{2n+1}{n}+(n+1)|L||Y_n|.
+\]
+
+\subsubsection{All corners, with their own identities}
+Because \(Y\) is reduced, the totally degenerate simplex \(*_n\) is
+unambiguously defined. Its image under \(f\) has every label \(1\),
+so \(h_i(*_n)=1\) for every \(i\). Hence
+\(e_i=(*_n,1,i)\) is idempotent. For an old element and a new element,
+respectively, the formulas give
+\[
+ e_i\theta^{\op}e_i=e_i,
+ \qquad
+ e_i(y,l,j)e_i=(*_n,h_i(y)l,i).
+\]
+Thus every element of the corner is of the form \((*_n,l,i)\).
+Conversely each such element is fixed by multiplication by \(e_i\)
+on either side. Its multiplication is
+\[
+ (*_n,l,i)(*_n,m,i)=(*_n,lm,i).
+\]
+The map \(l\mapsto(*_n,l,i)\) is therefore bijective and multiplicative,
+and sends \(1_L\) to the corner identity \(e_i\). It is an isomorphism
+of unital monoids for every \(i\), including all cases when distinct
+\(e_i\)'s occur. This does not assert that the corner inclusion into
+\(M(Y,f)\) is unital.
+
+\subsubsection{The exact retraction presentation and its endomorphisms}
+Let \(C_E\) be the stated collage, let \(u=(*,1):\bullet_L\to[0]\),
+and adjoin \(\rho:[0]\to\bullet_L\) with the sole additional relation
+\(\rho u=\id_{\bullet_L}\). Since \(Y_0=\{*\}\), every old cross
+arrow into \([0]\) is uniquely \(u l=(*,l)\). Consequently the relation
+also gives
+\begin{equation}\label{eq:finmoncat-reduction}
+ \rho(*,l)=l\qquad(l\in L).
+\end{equation}
+There are the following exact normal forms in the resulting category
+\(\mathcal R(Y,f)\):
+\begin{align*}
+ \mathcal R(\bullet_L,\bullet_L)&=L,\\
+ \mathcal R(\bullet_L,[j])&=Y_j\times L,\\
+ \mathcal R([k],\bullet_L)&=L\times\{0,\ldots,k\},\\
+ \mathcal R([k],[j])&=
+ \Delta([j],[k])\ \sqcup\
+       (Y_j\times L\times\{0,\ldots,k\}).
+\end{align*}
+The third normal form \((l,i)\) represents \(l\rho i^{\op}\), where
+\(i:[0]\to[k]\) selects the vertex \(i\). The new fourth normal form
+\((y,l,i)\) represents \((y,l)\rho i^{\op}\).
+
+Here is the verification that no extra relations have silently been imposed.
+Compose all consecutive old arrows, using the collage actions already
+proved functorial. An old path between two occurrences of \(\rho\)
+runs from \(\bullet_L\) to \([0]\), hence is uniquely \((*,l)\),
+and \eqref{eq:finmoncat-reduction} removes one occurrence. A path beginning at
+\(\bullet_L\) loses its first occurrence in the same way. Thus a path
+ending with no occurrence gives an old arrow, while a path retaining one
+has exactly one of the displayed forms. The only possible ambiguities
+are old associativity, two such deletions, or moving an old \(L\)-factor
+into the cross arrow before deleting. Old associativity was already
+checked; disjoint deletions commute; and the last ambiguity is resolved by
+\[
+ \rho\bigl((*,l)m\bigr)=lm=(\rho(*,l))m.
+\]
+For adjacent deletions the same identity and associativity in \(L\)
+give the identical product of their labels. Old ordinal compositions
+preserve their cross-arrow labels by \eqref{eq:finmoncat-hol}. Therefore reduction
+is independent of the order of reductions. Conversely insertion of the
+sole relation \(\rho u=1\) does not change the reduced form. The normal
+forms are consequently distinct in the presented category, and every
+composition is concatenation followed by this reduction.
+
+At \([n]\) the old endomorphisms are \(O_{n+1}^{\op}\), and the
+new ones are exactly \(Y_n\times L\times\{0,\ldots,n\}\). The
+normal-form identification produces the claimed multiplication, as can
+also be checked directly. For the product of two new forms,
+\[
+ i^{\op}(z,m)=(*,h_i(z)m)=u\,h_i(z)m,
+\]
+so
+\begin{align*}
+ ((y,l)\rho i^{\op})((z,m)\rho j^{\op})
+  &=(y,l)\rho u\,h_i(z)m\rho j^{\op}\\
+  &=(y,l h_i(z)m)\rho j^{\op}.
+\end{align*}
+Left composition by \(\theta^{\op}\) uses the already computed
+\(\theta^*(y,l)\); right composition uses
+\(i^{\op}\theta^{\op}=(\theta i)^{\op}\). Thus the isomorphism
+\[
+ M(Y,f)\ \cong\ \End_{\mathcal R(Y,f)}([n])
+\]
+preserves all old, mixed, and new multiplication laws and the identity.
+
+Finally each \([k]\), \(k\leq n\), is a retract of \([n]\) in the
+old ordinal category. For example take an order embedding
+\(a:[k]\to[n]\) and an order-preserving retraction
+\(b:[n]\to[k]\) with \(ba=\id_{[k]}\); in the opposite category,
+\(b^{\op}:[k]\to[n]\), \(a^{\op}:[n]\to[k]\) exhibit the retract.
+Such a pair exists, for instance \(a(r)=r\) and \(b(s)=\min(s,k)\).
+The object \(\bullet_L\) is a retract of \([0]\) by \(u\) and
+\(\rho\), and hence a retract of \([n]\). Proposition
+\ref{prop:finmoncat-retract} now gives
+\[
+ BM(Y,f)\xrightarrow{\simeq}B\mathcal R(Y,f).
+\]
+This completes the assertions about the retraction category.
+\end{proof}
+
+
+\subsubsection{The zero-dimensional case and simultaneous corner maps}
+\label{par:finmoncat-zero-dimensional}
+When \(n=0\), reducedness forces \(Y=\Delta[0]\), and the formulas
+remain literal:
+\[
+ M(Y,f)=\{\id_{[0]}^{\op}\}\sqcup\{(*,l,0):l\in L\},
+ \qquad |M(Y,f)|=1+|L|.
+\]
+The second summand is a copy of \(L\) with its own identity
+\(e_0=(*,1,0)\), distinct from the newly adjoined global identity.
+The sole corner is all of that copy. Thus neither the order count nor the
+corner assertion suppresses the case \(n=0\). For the separate
+truncation theorem with \(n=0\), \(Y\) may have any number of vertices;
+\(\Delta_{\leq0}/Y\) is their discrete category. The empty simplicial
+set is covered by the empty coproduct in the skeletal argument.
+
+\label{par:finmoncat-corner-maps}
+There is also a simultaneous categorical interpretation of the corner maps,
+without invoking the full mapping-cone theorem for \(M(Y,f)\). Put
+\[
+ s_n=(*_n,1):\bullet_L\to[n],\qquad
+ r_i=\rho i^{\op}:[n]\to\bullet_L.
+\]
+Then \(r_is_n=\id_{\bullet_L}\), \(s_nr_i=e_i\), and
+\(\lambda_i(l)=s_nlr_i\). In the Karoubi envelope of
+\(\mathcal R(Y,f)\), these arrows give an isomorphism
+\((\bullet_L,1)\cong([n],e_i)\) for every \(i\).
+Let \(j_{e_i}:B(e_iMe_i)\to BM\) be the canonical morphism through
+\(B\Kar(M)\), and let \(\iota_n:\mathbf M\to\mathcal R(Y,f)\),
+\(\iota_L:\mathbf L\to\mathcal R(Y,f)\) be the full object inclusions.
+The indicated isomorphism of Karoubi objects gives
+\[
+ B\iota_n\circ j_{e_i}\circ B\lambda_i\simeq B\iota_L
+ \qquad\text{for every }i\in[n].
+\]
+Indeed conjugation by \(s_n,r_i\) is \(\lambda_i\), and the two
+object inclusions become naturally isomorphic after that conjugation.
+Both the retraction category and its Karoubi envelope have \([n]\) as
+a retract generator: an idempotent object is a retract of its underlying
+object. Their inclusion therefore induces an equivalence by the
+retract-generator argument and two-out-of-three.
+All these comparisons use the same \(B\iota_n\), independently of \(i\).
+This categorical interpretation agrees with
+\cite[proof of Theorem~A, the corner comparison]{BenBassatFiniteModel};
+it treats the corner map through a category, without calling the generally
+nonunital corner inclusion a unital monoid homomorphism.
+
+\endgroup
