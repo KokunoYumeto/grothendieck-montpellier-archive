@@ -1,0 +1,931 @@
+\providecommand{\Tor}{\operatorname{Tor}}
+\providecommand{\Ext}{\operatorname{Ext}}
+\providecommand{\Hom}{\operatorname{Hom}}
+\providecommand{\Exal}{\operatorname{Exal}}
+\providecommand{\Der}{\operatorname{Der}}
+\providecommand{\m}{\mathfrak m}
+\providecommand{\n}{\mathfrak n}
+\providecommand{\aI}{\mathfrak a}
+
+\chapter{Local algebra and complete presentations}
+\section{Completion and residue-field equations}
+\emph{Methods: Koszul complexes with their transition maps,
+fibrewise regular sequences, nilpotent filtrations and Bass modules.}
+
+Pierre Deligne's letter to Grothendieck of 17 October 1966,
+Montpellier cote~23, scans~060--065, asks for the local Tor comparison
+and states the Artinian lifting problem for algebraic residue fields
+\citep{letter}. The full nonlocal Tor comparison below retains the
+canonical quotient-induced map. The two classes of local bases in the
+second theorem distinguish universal flatness from universal freeness.
+The perfect-ring and sequence-module ingredients are due to Hyman Bass
+\citep[Theorem~P and \S\S1--2]{bass}; the source-aware reconstruction
+retains that credit. The two-filtration and nilpotent-base arguments in
+the antecedent CC0 work include the recorded contributions of Claude
+Opus~5.5 (Anthropic), effort max. Separate GPT-6 Astra (OpenAI), ChatGPT
+Pro-mode reconstructions and comparisons are preserved in the check records.
+
+A system $\{V_r\}$ is pro-zero if, for every $r$, some later
+transition $V_s\to V_r$ is zero. A levelwise map is a pro-isomorphism
+if its kernel and cokernel systems are pro-zero.
+
+\begin{theorem}[Deligne's completion comparison]\label{theorem-deligne-tor}
+Let $A\to B$ be any homomorphism of Noetherian rings, let $\aI\subset A$ be an ideal, $N$ a finite $A$-module and $M$ a finite $B$-module. For every $p\ge0$ the quotient maps of $N$ induce a pro-isomorphism of $B$-modules
+\[
+ \{\Tor^A_p(N,M)/\aI^r\Tor^A_p(N,M)\}_r
+ \longrightarrow \{\Tor^A_p(N/\aI^rN,M)\}_r .
+\]
+The inverse limit on the right is the $\aI$-adic completion of $\Tor^A_p(N,M)$.
+\end{theorem}
+% C2 LIBRARY START theorem-deligne-tor
+\noindent{\footnotesize Library 767.1.}\par
+% C2 LIBRARY END
+
+\subsection{The two Koszul filtrations}
+We prove the comparison at the level of its transition maps. For a finite sequence $x=(x_1,\ldots,x_d)$ in a ring $R$ set $I_r(x)=(x_1^r,\ldots,x_d^r)$, and write $K_r(H)$ for the homological Koszul complex on these powers with coefficients in $H$. From level $s$ to $r\le s$ the basis vector $e_i$ maps to $x_i^{s-r}e_i$ and the map in degree zero is the identity.
+
+\paragraph{The Koszul calculation.}
+If $R$ is Noetherian and $H$ finite over $R$, the systems $H_i(K_r(H))$ are pro-zero for $i>0$.
+
+\begin{proof}
+This is also the Koszul form of \cite[Tags 0911, 0921]{Stacks}. To specify the maps on coefficients, induct on $d$, starting with the empty sequence. Let $y=x_d$ and let $C_r$ use just the first $d-1$ generators. The cone of multiplication by $y^r$ gives
+\[
+0\to H_i(C_r)/y^r H_i(C_r)\to H_i(K_r(H))
+ \to H_{i-1}(C_r)[y^r]\to0 .
+\]
+For the right map from level $s$ to $r$, follow the coefficient transition by multiplication by $y^{s-r}$. Induction treats both ends for $i>1$ and the left end for $i=1$. In the remaining term put $Q_r=H_0(C_r)$. The ascending chain $\ker(y^n:Q_r\to Q_r)$ stabilizes, say at $c$. The image of an element of $Q_s[y^s]$ in $Q_r$ is $y$-power torsion. It is killed by $y^{s-r}$ once $s\ge r+c$. In a short exact sequence with pro-zero ends a composite of two suitably late transitions kills the middle, which proves the assertion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{theorem-deligne-tor}]
+The zero ideal is immediate; choose generators $x_1,\dots,x_d$ otherwise. Take a resolution $F_\bullet\to N$ by finite free $A$-modules, in nonnegative homological degrees, and put $L=F_\bullet\otimes_A M$. Its homology is finite over $B$. Filter the total complex $K_r(A)\otimes_A L$ by Koszul degree. Its second page has entries
+\[
+ E^2_{ij}=H_i(K_r(H_j(L)))\,,\qquad 0\le i\le d ,
+\]
+where the Koszul differential uses the images of $x$ in $B$. By the preceding Koszul calculation every column except the zeroth is pro-zero. Every subquotient of such a system is pro-zero. Each differential into column zero therefore has pro-zero image. The filtration of total homology has at most $d+1$ pieces, so its edge map
+\[
+ \{H_p(L)/I_r(x)H_p(L)\}\longrightarrow
+ \{H_p(K_r(A)\otimes_A L)\}
+\]
+has pro-zero kernel and cokernel. The map comes from the inclusion of the degree-zero Koszul component; the powers $x_i^r$ act null-homotopically in the Koszul complex.
+
+For the other filtration let $T_r=K_r(A)\otimes_A F_\bullet$ and choose a free resolution $P_\bullet\to M$ over $A$. The first-quadrant double complex $T_r\otimes_A P_\bullet$ has total homology $H_*(T_r\otimes_A M)$ by flatness of the terms of $T_r$. Filtering by the resolution degree gives
+\[
+ {}'E^2_{ij}=\Tor_i^A(H_j(T_r),M).
+\]
+Bounded freeness of $K_r(A)$ identifies $H_j(T_r)$ with $H_j(K_r(N))$. This is zero for $j>d$ and pro-zero for $j>0$ by the preceding Koszul calculation over $A$. Applying the functor $\Tor_i^A(-,M)$ preserves zero transitions. As above only finitely many filtration pieces or differentials affect a fixed total degree. The edge map induced by $T_r\to H_0(T_r)$ gives a pro-isomorphism
+\[
+  \{H_p(T_r\otimes_A M)\}
+  \longrightarrow \{\Tor_p^A(N/I_r(x)N,M)\}.
+\]
+All maps are natural in $M$, hence respect the $B$-action (lift its endomorphisms to $P_\bullet$ up to homotopy). The composite of the two edge maps is induced by $F_\bullet\to T_r\to N/I_r(x)N$, which resolves the given quotient map on $N$. Finally $\aI^{d(r-1)+1}\subset I_r(x)\subset\aI^r$ by counting exponents. These inclusions identify the two systems of quotients, and taking inverse limits of a pro-isomorphism gives the completion identity.
+\end{proof}
+
+\begin{corollary}[The direct positive-Tor reduction]\label{cor:deligne-direct-prozero}
+Let $A\to B$ be a homomorphism of Noetherian rings, let $\aI\subset A$
+be an ideal, and let $M$ be a finite $B$-module. For every $p>0$ and
+every $r\geq1$ there is $s\geq r$ such that the map
+\[
+ \Tor_p^A(A/\aI^s,M)\longrightarrow\Tor_p^A(A/\aI^r,M)
+\]
+induced by the quotient $A/\aI^s\to A/\aI^r$ is zero. In particular
+this holds for the local Noetherian setting and the reduction $M=B$
+in Deligne's letter.
+\end{corollary}
+\begin{proof}
+Set $N=A$ in Theorem~\ref{theorem-deligne-tor}. For $p>0$ the source
+pro-system is zero, since $A$ is free over itself. The target is
+therefore pro-zero, which means exactly the quantified vanishing
+of the stated quotient-induced transition maps. This also follows
+from the comparison of systems (1) and (4) in the Stacks Project,
+Remark~51.21.9, Tag~0GA5: use its $P\to A$ for the present $A\to B$
+and its finite coefficient module for $M$. Positive homology of
+system (1), concentrated in degree zero, vanishes. Neither argument
+asserts that the individual Tor groups vanish. The example below
+shows why the transition maps are indispensable.
+\end{proof}
+
+\paragraph{The transition maps matter.}
+For $A=B=k[t]$, $\aI=(t)$, $N=A$ and $M=k=A/(t)$, the individual groups $\Tor_1^A(A/(t^r),k)$ are all $k$. In the two-term resolution with differential $t^r$, a transition $s>r$ is multiplication by $t^{s-r}$ in degree one. After tensoring with $k$ it is zero. The canonical comparison in Theorem~\ref{theorem-deligne-tor} need not be an isomorphism at any common index. Finiteness on the coefficient side also matters: with $M=\bigoplus_{j\ge1}A/(t^j)$, the summand $j=s$ carries $1$ to $t^{s-r}\ne0$ for each $s\ge r$. Thus the higher Tor system in that case is not pro-zero.
+
+
+\subsection{Universal lifting of field equations}
+A \emph{triangular presentation} of a field $K/k$ here has a well-ordered family of generators $u_\alpha$, each algebraic over its predecessors. The relation $g_\alpha$ is its monic minimal polynomial over the field of the predecessors, with the coefficients represented by polynomials in them. A generator already in the preceding field is permitted. An ideal is \emph{nil} if every element is nilpotent, and \emph{T-nilpotent} if every sequence of its elements has a zero finite initial product.
+
+\begin{theorem}[Lifting residue-field equations]\label{theorem-deligne-fields}
+Every algebraic extension $K/k$ admits a triangular presentation. Fix any such presentation and a local ring $(A,\m)$ with a chosen isomorphism $A/\m\simeq k$. Choose an arbitrary lift $f_\alpha\in A[T_\beta\mid\beta<\lambda]$ of each equation, allowing variables of any index. For a fixed local ring $(A,\m,k)$, all such lifted algebras, for every triangular presentation of every algebraic extension of $k$, are flat over $A$ if and only if $A_{\mathfrak p}$ is a field for every prime $\mathfrak p\ne\m$. For necessity it suffices to test the presentation $k=k[X,Y]/(X,Y)$. If $\m$ is nil, the quotient by each finite set of lifted equations in the full polynomial ring is free over $A$, with the usual reduced monomials as basis.
+
+All the lifted algebras above are free over $A$ if and only if $\m$ is T-nilpotent. It is enough to test all lifts of the countable presentation of $k$ by the equations $T_i=0$ for $i\ge1$.
+\end{theorem}
+% C2 LIBRARY START theorem-deligne-fields
+\noindent{\footnotesize Library 767.2.}\par
+% C2 LIBRARY END
+
+\subsection{Proof of the field-equation criterion}
+Here we separate two issues which coincide over Artinian local rings: the flatness of a lifted algebra and the existence of a basis for its underlying module.
+
+\begin{proof}[Proof of Theorem~\ref{theorem-deligne-fields}]
+Well-order a set of field generators $(u_\alpha)_{\alpha<\lambda}$ of $K/k$. The algebra generated by any subset is a field: every element belongs to a finite-dimensional intermediate field generated by a finite subset. The monic minimal polynomial of $u_\alpha$ over $k[u_\beta:\beta<\alpha]$ therefore has coefficients represented by polynomials in earlier $T_\beta$. Call the resulting polynomial $g_\alpha$. Transfinite induction identifies the quotient at stage $\alpha$ with $k[u_\beta:\beta<\alpha]$. Successor stages use division by a monic polynomial; at limit stages every polynomial and every membership expression uses finitely many variables and relations. This gives the claimed presentation.
+
+Fix a finite set $S$ of indices. Include the indices in $S$ and all variables occurring in the chosen $g_\alpha,f_\alpha$ for $\alpha\in S$ in a finite set $W$. Put $P=A[T_\beta:\beta\in W]$, $Q=P/(f_\alpha:\alpha\in S)$. The quotient in the full polynomial ring is a polynomial algebra over $Q$. To show $Q$ flat, consider a prime $\mathfrak q$ of $P$ containing the chosen equations, over $\mathfrak p$ of $A$. When $\mathfrak p\ne\m$, $Q_{\mathfrak q}$ is a module over the field $A_{\mathfrak p}$ under our hypothesis. When $\mathfrak p=\m$, the local map $A\to P_{\mathfrak q}$ is flat and essentially of finite presentation. In the closed fibre, order the indices of $S$ increasingly and start with the variables in $W\setminus S$ as coefficient variables. The successive equations are monic in their own variables. They form a regular sequence in the polynomial ring over $k$, and also in its localization at $\mathfrak q/\m P$, since that prime contains all the equations. The fibrewise regular-sequence lemma~\cite[Tag 0470]{Stacks} gives flatness of $Q_{\mathfrak q}$ over $A$. Flatness can be checked at all source and target primes. This gives flatness of every finite quotient and hence of their filtered colimit.
+
+Conversely, test flatness for the presentation $k=k[X,Y]/(X,Y)$. For $a,b\in\m$ lift the equations to $X(1+aX)$ and $Y(1+aX)+bX$. The ideals generated by $X$ and $1+aX$ are comaximal. The Chinese remainder theorem identifies their lifted quotient algebra with
+\[
+ A\times \big(A[1/a]/bA[1/a]\big)[Y].
+\]
+Indeed on the first component $X=Y=0$; on the second $a$ is invertible and $X=-1/a$. If this algebra is flat, then its second component and its constant polynomials are flat, being module summands. Thus $A[1/a]/bA[1/a]$ is flat over $A[1/a]$ for all $a,b\in\m$. Fix a prime $\mathfrak p\ne\m$ and take $a\in\m\setminus\mathfrak p$. For $b\in\mathfrak p$, the quotient $A_{\mathfrak p}/bA_{\mathfrak p}$ is flat. Tensoring $bA_{\mathfrak p}\hookrightarrow A_{\mathfrak p}$ with that quotient gives $bA_{\mathfrak p}=b^2A_{\mathfrak p}$. As $b$ is in the maximal ideal, Nakayama gives $bA_{\mathfrak p}=0$. This holds for every $b\in\mathfrak p$, so $A_{\mathfrak p}$ is a field.
+
+We now prove the basis assertion, which contains more information than flatness of a finite quotient. Suppose $\m$ is nil. For each $\alpha\in S$ choose a monic triangular lift $h_\alpha$ of $g_\alpha$ to $A$. Let $D$ be generated by the coefficients of all the differences $f_\alpha-h_\alpha$ for $\alpha\in S$. There are finitely many coefficients. As each is nilpotent, $D^c=0$ for some $c$ (for generators with nilpotence exponents $c_j$, one can use $1+\sum_j(c_j-1)$). Work modulo $D$. Treat variables whose indices are outside $S$ as coefficient variables and adjoin the remaining variables in order. Division by each $h_\alpha$ shows that the quotient has a basis over $A/D$ consisting of the monomials with $T_\alpha$-degree less than $\deg_{T_\alpha}g_\alpha$ for $\alpha\in S$. Moreover the successive monic equations act injectively on polynomial modules with coefficients in \emph{any} $A/D$-module: their leading terms have coefficient one. At every step, division gives the same direct sum description with that coefficient module. The cone description of adjoining an element to a Koszul sequence now implies that $K(f_\alpha:\alpha\in S)\otimes_A V$ is exact in positive degrees for every $A/D$-module $V$.
+
+For arbitrary $A$-modules $V$, the filtration by the $D^iV$ has finitely many factors killed by $D$. Each term of the Koszul complex is free over $A$, so the long exact sequences in homology give the same vanishing for all $V$. With $V=A$ this complex is a free resolution of the quotient $Q_S$. With varying $V$ it follows that $Q_S$ is flat. Lift the reduced monomial basis itself to $Q_S$ to get a map $F\to Q_S$ from the free $A$-module on these monomials. Reduction modulo $D$ is an isomorphism. The cokernel equals $D$ times itself, hence is zero by nilpotence. Since $Q_S$ is flat, the kernel too reduces to zero and vanishes by the same argument. This proves the finite-subfamily claim. The quotient by all the equations is the filtered colimit of the $Q_S$, and is flat.
+
+Suppose next that $\m$ is T-nilpotent. In particular every element of $\m$ is nilpotent. Bass's Theorem~P~\cite{bass} says in this case that every flat $A$-module is projective. Projective modules over a local ring are free \cite[Tag 0593]{Stacks}, without a rank bound. This proves the universal freeness assertion under T-nilpotence.
+
+Conversely suppose there exists a sequence $a_1,a_2,\dots\in\m$ with all initial products nonzero. Take $K=k$, let $u_i=0$ and lift its countably many equations to $T_i-a_iT_{i+1}$. Write $S$ for the quotient. Eliminating the first $j-1$ variables gives
+\[
+ S=\varinjlim_j A[X_j],\qquad X_j\longmapsto a_jX_{j+1}.
+\]
+This algebra is flat over $A$. Its augmentation $S\to A$ has a nonzero kernel: the image of $X_1$ at stage $j+1$ is $(a_1\cdots a_j)X_{j+1}$, nonzero for every $j$. On the other hand $S/\m S=k$ with basis the class of $1$. If $S$ were $A$-free it would have rank one. Writing $1$ in any basis of that free module gives a coefficient outside $\m$, hence a unit. Thus $1$ generates $S$ over $A$ and the augmentation would have zero kernel. This contradiction proves necessity, using only the indicated countable presentation.
+\end{proof}
+
+\paragraph{A nil, non-T-nilpotent base.}
+For $A=k[a_1,a_2,\ldots]/(a_i^2:i\ge1)$ the maximal ideal is nil: each of its elements belongs to the nilpotent augmentation ideal of a finite-variable subalgebra. The squarefree monomials form a $k$-basis, so $a_1\cdots a_j$ is nonzero for every $j$. The last construction in Theorem~\ref{theorem-deligne-fields} therefore gives an explicit flat, nonfree lift over a ring with nil maximal ideal.
+
+
+\paragraph{A nonflat two-equation lift.}
+The nil hypothesis also has content for flatness. Put $A=k[s,t]_{(s,t)}$ and lift the two equations $X=Y=0$ for $k/k$ to
+\[
+ X(1+tX),\qquad Y(1+tX)+sX .
+\]
+The ideals $(X)$ and $(1+tX)$ are comaximal. In the first factor the second equation sets $Y=0$. In the second, $t$ is invertible and $X=-1/t$, so the resulting algebra is $A\times (A[1/t]/sA[1/t])[Y]$. Its second factor is nonzero and killed by the nonzero divisor $s$ of $A$. This lift is not $A$-flat. A local base without the nil hypothesis can thus fail even for two linear residual equations.
+
+\begin{theorem}[Arbitrary lifts of a transfinite triangular field presentation]\label{c5agbasic28:590}
+For every algebraic extension \(K/k\) of fields, there is an ordinal \(\lambda\) and a presentation
+\[
+K\cong k[T_\alpha\mid\alpha<\lambda]/(P_\alpha\mid\alpha<\lambda)
+\]
+such that \(P_\alpha\) is monic in \(T_\alpha\) and uses only variables with index at most \(\alpha\). Let \((A,\mathfrak m)\) be any commutative Artinian local ring equipped with an identification \(A/\mathfrak m\cong k\). For every family of polynomials
+\[
+\widetilde P_\alpha\in A[T_\beta\mid\beta<\lambda]
+\]
+whose reductions modulo \(\mathfrak m\) are the respective \(P_\alpha\) in \(k[T_\beta\mid\beta<\lambda]\), the algebra
+\[
+A[T_\beta\mid\beta<\lambda]/(\widetilde P_\alpha\mid\alpha<\lambda)
+\]
+is a free \(A\)-module. The lifted equations may involve variables of later index and need not remain triangular.
+\end{theorem}
+\begin{proof}
+Well-order a set of generators of \(K/k\), and let
+\(x_\alpha\) be the resulting generators. Put
+\(K_\alpha=k(x_\beta\mid\beta<\alpha)\). Because the extension is
+algebraic, the subalgebra generated by any finite subset is a field:
+the inverse of a nonzero algebraic element is a polynomial in that
+element, by its nonzero constant term in a minimal polynomial.
+Thus \(K_\alpha=k[x_\beta\mid\beta<\alpha]\).
+Lift the coefficients of the monic minimal polynomial of
+\(x_\alpha\) over \(K_\alpha\) to polynomials in the earlier
+variables. This gives \(P_\alpha\). Transfinite induction proves
+the asserted presentation: the successor quotient is the indicated
+simple field extension, and a limit quotient is the union of its
+preceding quotients. This also covers a redundant generator, whose
+minimal polynomial can have degree one.
+
+Consider any finite set of lifted relations, indexed in increasing
+order as \(\alpha_1<\cdots<\alpha_c\). Choose a finite set of
+variables containing every variable in these lifted polynomials,
+in their reductions, and the leading variables
+\(T_{\alpha_i}\). In the polynomial ring over \(k\) on this finite
+set, \(P_{\alpha_1},\ldots,P_{\alpha_c}\) is a regular sequence.
+At each step the earlier equations use only earlier variables,
+and the next equation is monic in a variable that does not occur
+in any earlier equation. Multiplication by a monic polynomial
+is injective over any coefficient ring, by comparison of the
+highest coefficient; the quotient is nonzero and free over the
+ring in the other variables. This proves the regular-sequence
+claim even if intervening earlier equations were omitted.
+
+Let \(S\) be the polynomial ring on the chosen finite set over
+\(A\). For a prime of \(S\) containing the lifted relations,
+its contraction to \(A\) is \(\mathfrak m\), since that ideal is
+nilpotent. The localized map from \(A\) is flat and local, and
+the displayed sequence remains regular in its closed fibre.
+The fibrewise regular-sequence flatness criterion
+\cite[Tag 00MG, Lemma 10.99.3; its preceding Lemmas 10.99.1--2]
+{Stacks} makes the quotient by the lifted equations flat over
+\(A\) at every such prime. Hence the finite-variable quotient
+is flat over \(A\). Adding the unused polynomial variables
+preserves flatness. This argument places no restriction on the
+variables occurring in a lifted equation beyond its prescribed
+reduction.
+
+The quotient by all lifted relations is the filtered colimit of
+the quotients by finite subsets of relations, so it is flat over
+\(A\). For completeness, flatness commutes with this colimit
+because tensor products commute with colimits and a filtered
+colimit preserves injective maps of modules. A flat module over
+a local ring with nilpotent maximal ideal is free
+\cite[Tags 051F--051G, Lemmas 10.101.1--2]{Stacks}.
+Indeed, choose lifts of a residue-field basis. They generate by
+iteration of the equality \(M=F+\mathfrak mM\), since a power
+of \(\mathfrak m\) is zero. In the resulting exact sequence
+\(0\to L\to F\to M\to0\), flatness makes the reduction of
+\(L\) zero, and \(L=\mathfrak mL\) then forces \(L=0\).
+This proves freeness without a finite-generation assumption on
+the module or the ordinal.
+\end{proof}
+
+\begin{lemma}[Effective Frobenius roots in finite function-field towers]\label{c5agbasic28:594}
+Fix a prime \(p\), let \(C=\overline{\mathbb F}_p\) with effective finite-subfield arithmetic, and put \(k=C(t)\) for a transcendental element \(t\). Finite extensions are supplied by explicit field towers and bases. Write \(K^p=\{z^p:z\in K\}\).
+
+For every explicitly presented finite extension \(K/k\), membership
+in \(K^p\) is decidable, and the unique \(p\)-th root of an element
+of \(K^p\) is computable. The same holds for iterated \(p\)-th roots.
+\end{lemma}
+\begin{proof}
+All computations below take place in explicitly
+given field bases. The perfect field \(C\) has computable inverse
+Frobenius: a coefficient lies in a supplied finite subfield, where
+Frobenius is a computable permutation. Thus
+\(k^p=C(t^p)\), with basis \(1,t,\ldots,t^{p-1}\) for \(k/k^p\).
+The definition and differential criterion for such bases are
+\cite[Tags 07P1--07P2, Definition 15.47.1 and Lemma 15.47.2]{Stacks}.
+Here the basis and its coordinate operations are elementary:
+write \(f(t)/g(t)=f(t)g(t)^{p-1}/g(t)^p\), then group the numerator
+monomials by their exponents modulo \(p\).
+
+Let \(e_1,\ldots,e_d\) be the supplied \(k\)-basis of \(K\).
+The \(pd\) elements \(t^ae_i\), with \(0\leq a<p\), form a
+\(k^p\)-basis of \(K\). The elements \(e_i^p\) form a
+\(k^p\)-basis of \(K^p\). They span because
+\((\sum b_ie_i)^p=\sum b_i^pe_i^p\); if
+\(\sum c_ie_i^p=0\) with \(c_i\in k^p\), take the unique roots
+\(b_i\in k\) and use injectivity of Frobenius to obtain
+\(\sum b_ie_i=0\), hence every \(c_i=0\).
+
+Compute the coordinates of the \(e_i^p\) and of an input \(x\)
+in the \(pd\)-element basis. Gaussian elimination over the
+effective field \(C(t^p)\) decides and, when possible, solves
+\[
+                 x=\sum_{i=1}^d c_i e_i^p,
+                 \qquad c_i\in C(t^p).
+\]
+The corresponding root is
+\(\sum_i c_i^{1/p}e_i\). The roots of rational-function
+coefficients are computed by dividing the exponents and applying
+inverse Frobenius to their finite-field coefficients. This gives
+an exact finite name. In a field Frobenius is injective, so this
+root is unique. Iteration decides and computes any prescribed
+finite number of Frobenius roots, stopping with a negative answer
+at the first failed membership test. No separability assumption
+on the finite tower entered the argument.
+\end{proof}
+
+\begin{lemma}[Singular derived matrices and square-coordinate graph points]\label{c5agbasic28:595}
+Let \(k\) be perfect of characteristic two, let \(K/k\) be a field extension, and put \(K_0=\{u^2:u\in K\}\). Write \(d:K\to\Omega_{K/k}\) for the universal \(k\)-derivation, applied entrywise to matrices. For a trace-zero matrix
+\(\mathsf T\in M_2(K)\), define
+\[
+ Z_{\mathsf T}=\{x\in K_0^2:\mathsf T x\in K_0^2\},\qquad
+ \Gamma_{\mathsf T}=\{(x,\mathsf T x):x\in K^{\oplus2}\}.
+\]
+The following are equivalent: every \(k\)-derivation \(\delta:K\to K\)
+has \(\det(\delta\mathsf T)=0\); \(Z_{\mathsf T}\ne0\); and
+\(\Gamma_{\mathsf T}\cap K_0^4\ne0\).
+If \(d\mathsf T=0\), then \(\dim_{K_0}Z_{\mathsf T}=2\).
+If \(d\mathsf T\ne0\) and these conditions hold, then
+\(\dim_{K_0}Z_{\mathsf T}=1\) and
+\[
+ \mathsf T=\mathsf T_0+zN,
+ \quad \mathsf T_0,N\in M_2(K_0),\quad z\in K\setminus K_0,
+ \quad N\ne0,\quad N^2=0,
+ \qquad Z_{\mathsf T}=\ker_{K_0}N.
+\]
+Both constant matrices in this expression have trace zero.
+\end{lemma}
+\begin{proof}
+Since \(k\) is perfect, the common constants of
+all \(k\)-derivations of \(K\) are \(K_0=K^2\)
+\cite[Tag 031W, Lemma 10.158.2]{Stacks}. We will also use the
+existence and differential characterization of a possibly infinite
+\(2\)-basis, \cite[Tag 07P2, Lemma 15.47.2]{Stacks}.
+Every element uses finitely many basis monomials, so no finite
+transcendence-degree assumption is needed.
+
+We first record a consequence that keeps track of the coefficient
+field. If \(db\ne0\) and \(da=u\,db\), extend \(b\) to a
+\(2\)-basis and expand \(a\) in its square-free monomials over
+\(K_0\). Vanishing of each partial derivative except the
+\(b\)-derivative removes all monomials involving another basis
+element. Thus \(a=A+Bb\), with \(A,B\in K_0\), and \(u=B\).
+Equivalently, if every derivation annihilating \(b\) also
+annihilates \(a\), then this conclusion holds; linear functionals
+on the differential vector space show that \(da\) lies in
+\(K\,db\).
+
+Write \(\mathsf T=\begin{pmatrix}a&b\\c&a\end{pmatrix}\).
+Assume all its derived matrices are singular. If \(db=dc=0\),
+then \(\det(\delta\mathsf T)=(\delta a)^2\) forces \(da=0\).
+If \(d\mathsf T\ne0\), one may therefore interchange the two
+coordinates so that \(db\ne0\). Every derivation with
+\(\delta b=0\) then has \(\delta a=0\). The preceding
+observation gives \(a=A+Bb\) for \(A,B\in K_0\).
+Choose a derivation \(\delta_0\) with \(\delta_0b=1\), using
+the same \(2\)-basis. Singularity for \(\delta_0\) yields
+\(\delta_0c=B^2\). Apply singularity also to
+\(\delta_0+\delta\), where \(\delta b=0\); subtraction gives
+\(\delta c=0\). Therefore \(c=C+Db\), with \(C,D\in K_0\),
+and application of \(\delta_0\) shows \(D=B^2\). We obtain
+\[
+ \mathsf T=
+ \underbrace{\begin{pmatrix}A&0\\C&A\end{pmatrix}}_{\mathsf T_0}
+ +b\underbrace{\begin{pmatrix}B&1\\B^2&B\end{pmatrix}}_N.
+\]
+The nonzero matrix \(N\) has \(N^2=0\), trace zero, rank one,
+and kernel \(K_0(1,B)\). As \(b\notin K_0\), a vector
+\(x\in K_0^2\) has \(\mathsf T x\in K_0^2\) exactly when
+\(Nx=0\): a nonzero coordinate of \(Nx\) would otherwise
+express \(b\) as a quotient of two elements of \(K_0\).
+This proves the normal form and the asserted one-dimensional
+space. If a coordinate interchange was used, conjugating the
+two constant matrices back preserves all of these properties.
+If \(d\mathsf T=0\), all entries lie in \(K_0\) and the
+space instead has dimension two.
+
+Conversely, if a nonzero \(x\in Z_{\mathsf T}\) is given, then
+\(\delta x=0\) and \(\delta(\mathsf T x)=0\), so
+\((\delta\mathsf T)x=0\) for every derivation. Thus each
+derived matrix is singular. Finally, projection on the first two
+coordinates identifies
+\(\Gamma_{\mathsf T}\cap K_0^4\) with \(Z_{\mathsf T}\).
+This proves all equivalences and both dimension assertions.
+\end{proof}
+
+\begin{lemma}[A normalized symmetric tensor detects nonconstant derivatives]\label{c5agbasic28:596}
+Let \(k\) be a field of characteristic two, \(W\) a \(b\)-dimensional \(k\)-space, and \(\beta:W\otimes W\to W^{(2)}\) symmetric and bilinear, normalized by \(\beta(x,x)=x^{[2]}\) in compatible bases (coordinatewise squaring). For a field extension \(K/k\), let \(\delta\) be a \(k\)-derivation of \(K\), applied entrywise. If \(s\in W_K\) satisfies \(\beta(s,\delta s)=0\), then \(\delta s=0\).
+\end{lemma}
+\begin{proof}
+The restricted-power operation on derivations is
+the classical operation in Jacobson's derivation algebra
+\cite[Section I.1, equations (7)--(8) and Theorem 1,
+pp. 206--207]{C5B28Jacobson}. In the present characteristic its
+needed instance is immediate from the product rule:
+\(\delta^2(ab)=\delta^2(a)b+a\delta^2(b)\), because the two
+cross terms cancel. Inductively every
+\(D_i=\delta^{2^i}\) is a \(k\)-derivation.
+
+Fix compatible bases and put \(v_i=D_i(s)\). Let
+\(M:W_K\to W_K^{(2)}\) be \(v\mapsto\beta(s,v)\), viewed as
+a matrix over \(K\). By hypothesis \(Mv_0=0\). Differentiate
+this equality by \(D_0\). Since the coefficients of \(\beta\)
+belong to \(k\), and since \(\beta(v_0,v_0)=v_0^{[2]}\), the
+result is \(Mv_1=v_0^{[2]}\). If
+\(Mv_i=v_{i-1}^{[2]}\), apply \(D_i\). Every derivation
+annihilates coordinatewise squares, so the same product rule
+gives
+\[
+                  Mv_{i+1}=v_i^{[2]}\qquad(i\geq0).
+\]
+
+If vectors \(u_1,\ldots,u_c\) over a field are linearly
+independent, their coordinatewise squares are linearly
+independent as well: a nonzero maximal minor is changed to its
+nonzero square. This uses injectivity of Frobenius, not its
+surjectivity. Suppose now \(v_0\ne0\). Inductively, if
+\(v_0,\ldots,v_i\) are independent and
+\(\sum_{j=0}^{i+1}a_jv_j=0\), application of \(M\) gives
+\(\sum_{j=1}^{i+1}a_jv_{j-1}^{[2]}=0\). All coefficients
+\(a_1,\ldots,a_{i+1}\) vanish by the minor argument, and then
+\(a_0=0\). Thus arbitrarily many independent vectors would lie
+in the \(b\)-dimensional space \(W_K\), a contradiction.
+Therefore \(v_0=\delta s=0\). The proof applies when \(k\) or
+\(K\) is imperfect; for \(b=0\) the conclusion is immediate.
+\end{proof}
+
+\begin{theorem}[Sign-fixed schemes and the two zeros]\label{c5agbasic29:601}
+For a nonzero unital commutative ring \(R\), the semiring \(G(R)\) adjoins an external zero \(\tau\) to the supported copy of \(R\): \(\tau\) is neutral for addition and absorbing for multiplication. Its supported zero is \(e=0_R\). The fixed-point scheme of sign on \(\mathbb A^d_{\mathbb Z}\) is
+\[
+ F_d=\operatorname{Spec}\mathbb Z[x_1,\ldots,x_d]/(2x_1,\ldots,2x_d).
+\]
+For \(d>0\) it is not flat over \(\mathbb Z\). Its characteristic-zero
+fibre is the origin, whereas its characteristic-two fibre is the
+whole affine space. Consequently the reduction of
+\(\operatorname{Fix}_{G(\mathbb Z)}(-1)=\{\tau,e\}\) is a proper subset
+of \(\operatorname{Fix}_{G(\mathbb F_2)}(-1)=G(\mathbb F_2)\). For a commutative ring \(A\) and \(d>0\), its base change to \(A\) is flat over \(A\) precisely when the ideal \(2A\) is generated by an idempotent.
+\end{theorem}
+\begin{proof}
+For a ring \(A\), an \(A\)-point fixed by sign is a tuple
+\((a_1,\ldots,a_d)\) with \(a_i=-a_i\), equivalently
+\(2a_i=0\) for every \(i\). These equations are functorial and
+give the displayed representing scheme. Over a field in which
+\(2\) is invertible the quotient ring is the field itself; over
+a field of characteristic two every equation vanishes.
+
+As an \(A\)-module the coordinate ring of its base change has
+the following explicit decomposition, indexed by monomials:
+\[
+ A[x_1,\ldots,x_d]/(2x_1,\ldots,2x_d)
+ \simeq A\oplus\bigoplus_{\substack{\nu\in\mathbb N^d\\|\nu|>0}}
+                  (A/2A)x^\nu.
+\]
+Indeed, the defining ideal consists exactly of polynomials whose
+constant coefficient is zero and whose other coefficients belong
+to \(2A\). For \(A=\mathbb Z\) and \(d>0\), the nonzero class
+of \(x_1\) is killed by \(2\); a flat module over a domain is
+torsion free, since tensoring the injection given by a nonzero
+scalar preserves injectivity
+\cite[Tag 0538, Lemma 15.22.9 and proof]{Stacks}. Thus the scheme
+is not flat over \(\mathbb Z\).
+
+For general \(A\) and \(d>0\), the decomposition shows that
+flatness is equivalent to flatness of \(A/2A\): a direct summand
+of a flat module is flat, and a direct sum of flat modules is flat.
+The quotient \(A/2A\) is finitely presented. A finitely presented
+flat module is projective
+\cite[Tag 00NX, Lemma 10.78.2, equivalences (1)--(3) and proof]
+{Stacks}. Therefore, if it is flat, the quotient sequence splits
+and \(2A\) is a direct summand of the \(A\)-module \(A\).
+Let \(p:A\to2A\) be the corresponding projection and put
+\(e'=p(1)\). Then \(p(a)=ae'\) and \(p^2=p\) imply
+\((e')^2=e'\), while \(2A=Ae'\). Conversely, such an idempotent
+decomposes \(A=Ae'\oplus A(1-e')\); hence
+\(A/2A\simeq A(1-e')\) is projective and flat. This argument
+also covers the zero base ring.
+
+Finally, the action of sign fixes the external zero \(\tau\)
+in every \(G(R)\). A supported element is fixed exactly when its
+amplitude \(a\in R\) satisfies \(2a=0\). In \(\mathbb Z\)
+this gives just the supported zero \(e\), whereas in
+\(\mathbb F_2\) every supported amplitude is fixed. Reduction
+sends \(\tau\) to \(\tau\) and \(e\) to \(e\), and misses
+the supported element of amplitude \(1\). The asserted inclusion
+is therefore strict; the two different zeros have not been
+identified.
+\end{proof}
+
+\begin{theorem}[Flatness in a split graded tensor decomposition]\label{c5agbasic29:602}
+Let \(K\) be a commutative ring and let \(A,B,C\) be nonnegatively graded commutative \(K\)-algebras with \(A_0=B_0=C_0=K\). Let \(\psi:A\to B\) and \(\varphi:B\to C\) be graded \(K\)-algebra maps, with \(\varphi\) surjective, and let \(u:C\to B\) be a graded \(K\)-linear section of \(\varphi\). Put \(A_+=\bigoplus_{n>0}A_n\) and define the graded \(A\)-linear map \(v:A\otimes_K C\to B\) by \(v(a\otimes c)=\psi(a)u(c)\).
+
+Assume that \(v\) is an isomorphism. Then:
+\begin{align*}
+ B\text{ is flat over }A
+ &\quad\Longleftrightarrow\quad C\text{ is flat over }K,\\
+ B\text{ is flat over }K
+ &\quad\Longleftrightarrow\quad
+ A\text{ and }C\text{ are flat over }K,\\
+ C\text{ is flat over }B
+ &\quad\Longleftrightarrow\quad A=K.
+\end{align*}
+Moreover, all homogeneous components of \(B\) are projective over \(K\)
+if and only if all homogeneous components of both \(A\) and \(C\) are
+projective over \(K\).
+\end{theorem}
+\begin{proof}
+The assumption identifies \(B\), as an
+\(A\)-module, with \(A\otimes_K C\). If \(C\) is flat over
+\(K\), then for every \(A\)-module \(N\) the identity
+\[
+ N\otimes_A(A\otimes_K C)\simeq N\otimes_K C
+\]
+proves that \(B\) is flat over \(A\). Conversely, base change
+along the degree-zero augmentation \(A\to K\) sends this module
+to \(C\), so flatness of \(B\) over \(A\) implies flatness of
+\(C\) over \(K\). This is the base-change argument of
+\cite[Tag 00HI, Lemma 10.39.7 and proof]{Stacks}.
+
+The decompositions \(A=K\oplus A_+\) and
+\(C=K\oplus C_+\) show that both \(A\) and \(C\) occur as
+\(K\)-module direct summands of \(A\otimes_K C\). Thus
+\(K\)-flatness of \(B\) forces both to be flat. The converse
+follows because a tensor product of flat modules is flat: its
+tensor functor is the composite of the two exact tensor functors.
+
+For the third equivalence put \(I=\ker(\varphi)\). It is
+homogeneous and \(I_0=0\). Applying \(-\otimes_B B/I\) to
+\(0\to I\to B\to B/I\to0\) gives
+\[
+ \operatorname{Tor}_1^B(B/I,B/I)\simeq I/I^2.
+\]
+If \(C=B/I\) is flat over \(B\), then \(I=I^2\).
+Induction on positive degree proves \(I=0\): after all degrees
+less than \(n\) vanish, the degree-\(n\) component of \(I^2\)
+vanishes because both factors in each homogeneous product have
+strictly positive degree. Hence \(\varphi\) is an isomorphism
+and \(u=\varphi^{-1}\).
+
+For \(a\in A_n\) with \(n>0\), let
+\(c=\varphi(\psi(a))\in C_n\). Since \(u(1)=1\),
+\[
+ v(a\otimes1)=\psi(a)=v(1\otimes c).
+\]
+Injectivity of \(v\) yields \(a\otimes1=1\otimes c\).
+In the direct sum
+\(A\otimes_K C=\bigoplus_{i,j\geq0}A_i\otimes_K C_j\)
+these terms lie in the different summands \((n,0)\) and
+\((0,n)\), respectively. Thus \(a=0\), under the canonical
+identification \(A_n\otimes_K K=A_n\). Consequently \(A=K\).
+Conversely, if \(A=K\), then \(v=u\) is an isomorphism of
+\(K\)-modules; its left inverse \(\varphi\) is its inverse,
+so \(C\simeq B\) as \(B\)-modules and is flat.
+
+Finally, in every degree there is a finite direct sum
+\[
+ B_n\simeq\bigoplus_{i+j=n}A_i\otimes_K C_j.
+\]
+The tensor product of two projective modules is projective:
+express each as a direct summand of a free module, and tensor
+the two split decompositions. This gives one implication. For
+the other, \(A_n=A_n\otimes_K C_0\) and
+\(C_n=A_0\otimes_K C_n\) are summands of \(B_n\).
+
+The source comparison is with the graded splitting setup and
+flatness questions on cote 23, PDF images 96--98, footer pages
+95--97 \cite{ArchiveNaturalBundles}. The proof above uses the asserted
+isomorphism \(v\) itself, with no finite-generation or
+finite-rank assumption on the homogeneous pieces. In particular,
+flatness of \(A\) over \(K\) alone does not force the quotient
+\(C\) to be \(B\)-flat; the exact condition under these
+hypotheses is \(A=K\), as proved above.
+\end{proof}
+
+\begin{theorem}[Absolute Frobenius flat only at the generic point]\label{c5agbasic29:603}
+Let \(p\) be a prime, let \(z_1,z_2,\ldots\) be algebraically independent over \(\mathbf F_p\), and put
+\[
+D=\mathbf F_p[z_i^2,z_i^3\mid i\geq1],\qquad
+P_i=(z_i^2,z_i^3)D,\qquad
+S=D\setminus\bigcup_{i\geq1}P_i,\qquad R=S^{-1}D.
+\]
+This is a one-dimensional noetherian domain whose maximal ideals are \(S^{-1}P_i\) and whose local rings there are
+\(L_i[z_i^2,z_i^3]_{(z_i^2,z_i^3)}\), where
+\(L_i=\operatorname{Frac}(\mathbf F_p[z_j^2,z_j^3\mid j\ne i])\).
+
+For the absolute
+Frobenius homomorphism
+\(F_R:R\to R\), \(a\mapsto a^p\), the flat locus in the target
+spectrum is exactly \(\{(0)\}\).  It is not open and contains no
+nonempty open subset.
+\end{theorem}
+\begin{proof}
+We first give the full ring-construction proof, over
+an arbitrary coefficient field \(k\), with the same definitions
+of \(D,P_i,S,R\). This expands the original later-AI
+dependency rather than treating it as a literature source.
+
+All rings embed in a polynomial ring, so \(D\) and \(R\) are domains.
+The homomorphism setting \(z_i=0\) has kernel \(P_i\) and has a domain
+as target, so \(P_i\) is prime and \(S\) is multiplicatively closed.
+A nonzero polynomial in \(D\) uses only finitely many variables; for
+every other index it does not belong to \(P_i\).  Thus a nonzero
+element belongs to only finitely many of the \(P_i\).
+
+We need a prime-avoidance argument for this infinite family.
+For a nonzero \(f\in D\) put \(B(f)=\{i:f\in P_i\}\), a finite set.
+If \(f,g\in D\) and \(j\) occurs in neither polynomial, then
+\[
+ B(f+z_j^2g)=B(f)\cap B(g).
+\]
+For \(i\ne j\) this follows by taking coefficients of the independent
+variable \(z_j\) after setting \(z_i=0\).  For \(i=j\) the image is the
+nonzero polynomial \(f\), so neither side contains \(j\).
+Suppose an ideal \(I\subset D\) is not contained in any \(P_i\) and
+contains a nonzero \(f\).  For each \(i\in B(f)\) choose \(g_i\in I\)
+outside \(P_i\).  Applying the identity successively with unused
+indices produces an element of \(I\) outside every \(P_i\).
+It lies in \(I\cap S\).  Hence every ideal disjoint from \(S\) is
+contained in some \(P_i\).
+
+Each \(S^{-1}P_i\) is maximal.  Indeed, every nonzero class modulo
+\(P_i\) is represented by a nonzero \(h\) using only variables other
+than \(z_i\).  The element \(h+z_i^2\) belongs to \(S\): modulo \(P_i\)
+it is \(h\), and modulo any other \(P_j\) it is a polynomial in \(z_i\)
+whose coefficient of \(z_i^2\) is \(1\).  Its image modulo \(P_i\) is
+\(h\), so \(h\) becomes invertible in \(R/S^{-1}P_i\).
+The prime-avoidance argument now shows that these are all the
+maximal ideals.  They are distinct, since \(z_i^2\in P_i\) but
+\(z_i^2\notin P_j\) for \(j\ne i\).
+
+Localizing \(D\) at \(P_i\) inverts all nonzero elements in the
+other-variable subring.  It gives exactly the displayed local
+cusp ring over \(L_i\), which is noetherian and one-dimensional.
+To prove that \(R\) itself is noetherian, let \(I\subset R\) be a
+nonzero ideal and choose \(0\ne f\in I\).  Only finitely many maximal
+ideals contain \(f\).  At each such maximal ideal choose finitely
+many elements of \(I\) that generate its localization.  Let \(J\) be
+the ideal generated by these elements and \(f\).  Then \(I_{\mathfrak m}
+=J_{\mathfrak m}\) for every maximal ideal \(\mathfrak m\), including
+those not containing \(f\), where both are the unit ideal.
+An \(R\)-module that is zero at every maximal ideal is zero: a
+nonzero element would have a proper annihilator contained in a
+maximal ideal and would remain nonzero there.  Apply this to
+\(I/J\).  Thus \(I=J\) is finitely generated.
+
+The local cusp ring has maximal ideal generated minimally by
+\(z_i^2,z_i^3\): their classes are linearly independent modulo its
+square, because no monomial of degree \(2\) or \(3\) occurs in that
+square.  Its embedding dimension is \(2\) and its dimension is \(1\),
+so it is not regular, in every characteristic.  The remaining
+local ring is the fraction field, which is regular.  Finally a
+nonempty principal open \(D_R(f)\) with \(f\ne0\) contains all but
+finitely many maximal ideals, so \(\{(0)\}\) cannot be open.
+
+Now specialize to \(k=\mathbb F_p\) and prove the exact
+Frobenius-flatness claim directly.
+
+Frobenius has inverse image \(\mathfrak q\) on every prime
+\(\mathfrak q\), because \(a^p\in\mathfrak q\) if and only if
+\(a\in\mathfrak q\).  At the generic point its source and target
+are fields, so its target is a vector space and therefore a flat
+module over the source.
+
+At \(\mathfrak m_i\) put
+\(T=L_i[z^2,z^3]_{(z^2,z^3)}\), \(x=z^2\), \(y=z^3\), and
+\(\mathfrak n=(x,y)\).  Let
+\(N=\ker(T^2\to T)\) for the \(T\)-linear map \((a,b)\mapsto ax+by\).
+Because \(x,y\) form a basis of \(\mathfrak n/\mathfrak n^2\) over
+\(L_i\), every element of \(N\) has both entries in \(\mathfrak n\).
+If the \(T\)-module \(T\) defined by restriction along Frobenius were
+flat, tensoring this sequence would say that every relation
+between \(x^p,y^p\) comes from \(N\otimes_{T,F_T}T\).
+The image of this module in \(T^2\) has both coordinates in
+\(F_T(\mathfrak n)T\subset\mathfrak n\).
+But \(z^p\in T\) for every prime \(p\geq2\), because every integer
+at least \(2\) belongs to the semigroup generated by \(2,3\).
+The vector \((z^p,-1)\) is a relation:
+\[
+ z^p x^p-y^p=z^{3p}-z^{3p}=0.
+\]
+Its second coordinate is a unit.  It cannot belong to that image,
+which contradicts flatness.  Hence Frobenius is nonflat at every
+maximal ideal, completing the exact determination of the locus. Each nonzero element involves finitely many numerator variables. Its principal open therefore contains all but finitely many cusp points, so the generic singleton contains no nonempty open.
+
+The historical comparison is Hochster's infinite-tensor
+cusp construction \cite[Proposition 1 and Example 1]
+{C5B29Hochster1973}. The original bibliography records
+transcriptions rather than a reading of the printed
+paper. The present complete elementary construction
+requires no inference from that unread printed proof.
+The explicit relation also avoids importing Kunz's
+criterion as an unproved substitute for the local
+Frobenius calculation.
+\end{proof}
+
+\begin{lemma}[Computing a flat localization and annihilating the torsion ideal]\label{c5agbasic29:605}
+Let \(L\) be a number field, let \(\mathcal O_L\) be its ring of integers and choose \(0\ne b\in\mathcal O_L\).
+
+Let \(B=R[z_1,\ldots,z_m]/I\) be an explicitly presented algebra
+of finite type over \(R=\mathcal O_L[1/b]\). Its torsion ideal
+\(T=\ker(B\to B\otimes_RL)\) is killed by a nonzero element
+of \(\mathcal O_L\). A flat localization can be obtained by clearing denominators
+in a monic Gr\"obner basis over \(L\), together with certificates
+that this basis generates the original ideal and that all its
+\(S\)-polynomials reduce to zero. A power of that denominator
+annihilates \(T\). For a finitely presented algebra over any Noetherian integral domain, a nonzero denominator admits a free standard-monomial basis after localization and a power of it annihilates the original torsion ideal.
+\end{lemma}
+\begin{proof}
+First let \(R=\mathcal O_L[1/b]\).
+The algebra \(B\) is Noetherian, so the kernel
+\(T\) is a finitely generated ideal of \(B\).
+For a generator \(t\in T\), the localization
+criterion for \(B\to B\otimes_R L\) gives a
+nonzero \(c_t\in R\) with \(c_t t=0\).
+The product of these finitely many elements
+kills \(T\). Multiplying by a sufficiently
+large power of \(b\) clears its denominator
+and gives a nonzero annihilator in
+\(\mathcal O_L\). After inverting this
+annihilator, the algebra is torsion-free
+over a Dedekind domain and hence is flat
+\cite[Tag 0AUW, Lemma 15.22.11 and complete proof]{Stacks}.
+
+We now give the effective certificate and,
+at the same time, prove the asserted generalization.
+Let \(A\) be a Noetherian integral domain with
+fraction field \(K\), and let
+\[
+             B=A[z_1,\ldots,z_m]/(f_1,\ldots,f_s).
+\]
+Choose an ordinary global monomial order.
+Over \(K\), take a finite monic Gr\"obner
+basis \(G=(g_1,\ldots,g_r)\) of the extended
+ideal. Retain the polynomial identities
+\[
+ g_i=\sum_j u_{ij}f_j,\qquad
+ f_j=\sum_i v_{ji}g_i,                              \tag{1}
+\]
+and, for every pair of members of \(G\),
+the complete zero-remainder reduction of
+its \(S\)-polynomial by \(G\). A field
+Gr\"obner-basis algorithm can track the
+first identities, and division gives the
+second and the reduction certificates.
+All lists and all coefficient sets are finite.
+
+Choose \(0\ne d\in A\) whose inversion makes
+the coefficients of \(G\), (1), and the
+reduction certificates belong to \(A[1/d]\).
+Then (1) proves equality of the original
+extended ideal and the ideal generated by
+\(G\) over \(A[1/d]\). Its leading coefficients
+are still one. Let \(\mathcal S\) be the
+monomials not divisible by any leading
+monomial of \(G\). Division by a monic
+polynomial is valid over this coefficient
+ring, and terminates because the monomial
+order is a well-order compatible with
+multiplication. It expresses every class
+as a finite \(A[1/d]\)-linear combination
+of \(\mathcal S\). If such a combination
+represents zero, its image over \(K\)
+is a relation among the field standard
+monomials. Their independence makes
+every coefficient zero in \(K\), and
+therefore in \(A[1/d]\), since the latter
+injects into \(K\). Thus
+\[
+ B[1/d]\ \cong\ \bigoplus_{\mu\in\mathcal S}A[1/d]\mu
+                                                              \tag{2}
+\]
+as modules. This is a free module, possibly
+of infinite rank, so it is flat and torsion-free.
+
+For the original torsion ideal
+\(T=\ker(B\to B\otimes_A K)\), (2) implies
+\(T[1/d]=0\). Since \(T\) is a finitely
+generated \(B\)-ideal, each generator is
+killed by some power of \(d\), and the
+maximum of the finitely many exponents
+kills them all. Thus \(d^N T=0\) for
+some \(N\geq0\). There is no assertion
+that \(d\) itself annihilates \(T\).
+In the arithmetic case, every coefficient
+in the finite certificates is an algebraic
+number, so exact number-field arithmetic
+and an integral basis compute a common
+nonzero algebraic-integer denominator.
+Saturation or ideal-contraction computations
+compute generators of \(T\), if an explicit
+annihilating exponent is required; alternatively,
+one can test successive powers against those
+generators once they have been computed.
+For a completely arbitrary Noetherian domain,
+(1)--(2) assert existence and a finite
+certificate, not an algorithm for unspecified
+or noncomputable coefficient operations.
+
+The generic-freeness comparison is
+\cite[Tag 051R, Lemma 10.118.1 and complete proof]{Stacks}.
+The historical monic-basis reference
+\cite[Section 3, Definitions 3.8--3.10,
+Propositions 3.11 and 3.13, and Remark 3.12,
+pp. 744--747]{C5B29HaimanSturmfels2004}
+works there with a separated local coefficient
+ring and an adic order. It is not being
+silently invoked as a global-order theorem
+over an arbitrary ring. The ordinary
+division and independence argument needed
+for the present statement has been given
+in (1)--(2).
+\end{proof}
+
+
+\begin{proposition}[The exact domain of the universal incidence factorization]\label{c5agbasic31:639}
+Let \(T\) be finite, let \(\mathcal F\) be a nonempty finite family of
+subsets of \(T\), and let \(k\) be a field. Index the rows and columns
+of \(E\) by \(\mathcal F\), and put
+\[
+ E_{A,C}=\mathbf1_{\{A\subseteq C\}}.
+\]
+For every function \(f:2^T\to k\), let \(g:\mathcal F\to k\) be its
+upper incidence inverse, characterized by
+\[
+ f(A)=\sum_{\substack{C\in\mathcal F\\A\subseteq C}}g(C)
+ \qquad(A\in\mathcal F).
+\]
+Then the identity
+\[
+ \bigl(f(A\cup B)\bigr)_{A,B\in\mathcal F}
+   =E\operatorname{diag}(g)E^{\mathsf T}
+\]
+holds for every \(f\) if and only if \(\mathcal F\) is closed under
+unions.
+\end{proposition}
+\begin{proof}
+Order \(\mathcal F\) by a linear extension of inclusion. Then \(E\)
+is upper triangular with every diagonal entry equal to one, so the
+displayed equations determine \(g\) uniquely over every field.
+The \((A,B)\)-entry of the matrix on the right is
+\[
+ \sum_{\substack{C\in\mathcal F\\A\subseteq C,\ B\subseteq C}}g(C)
+ =\sum_{\substack{C\in\mathcal F\\A\cup B\subseteq C}}g(C).
+\]
+If \(\mathcal F\) is union-closed, its inversion equation at
+\(A\cup B\) identifies this sum with \(f(A\cup B)\).
+
+Conversely, suppose \(A,B\in\mathcal F\) but
+\(U=A\cup B\notin\mathcal F\). Define \(f(U)=1\) and \(f(V)=0\)
+for every other subset \(V\) of \(T\). Its restriction to
+\(\mathcal F\) is zero, so its unique incidence inverse is zero.
+The proposed right-hand matrix is therefore zero, whereas its
+left-hand \((A,B)\)-entry is \(1\ne0\). This contradicts the
+universal identity and proves the converse.
+\end{proof}
+\paragraph{Source comparison.}
+The original indexed argument identifies Lindstr\"om's semilattice
+determinant identity as the historical comparison
+\cite{C5B31Lindstrom1969}. The cited 1969 passage was not obtained
+in the present source inspection and is not an inspected proof
+input. The complete finite incidence calculation above proves the
+asserted universal domain criterion directly. It does not assert
+a priority conclusion about the converse, or substitute this
+universal criterion for any separate single-parameter criterion.
+
+
+\begin{proposition}[An interlacing indicator determinant]\label{c5agbasic31:641}
+Let \(n\ge k\ge0\), and let
+\(u_0>\cdots>u_{k-1}\) and
+\(\lambda_0>\cdots>\lambda_{n-1}\) be real numbers. Assume
+\(u_i\ne\lambda_j\) whenever \(0\le i,j<k\), and set
+\[
+ C_{ij}=\mathbf1_{\{u_i>\lambda_j\}},\qquad 0\le i,j<k.
+\]
+Then \(\det C\in\{0,1\}\), and \(\det C=1\) precisely when
+\[
+ \lambda_i<u_i\quad(0\le i<k),\qquad
+ u_{i+1}<\lambda_i\quad(0\le i<k-1).
+\]
+For \(k=0\), the determinant is the empty determinant, equal to one,
+and the inequalities are vacuous.
+\end{proposition}
+\begin{proof}
+The empty case has the asserted value. For \(k>0\), the decreasing
+order of the \(\lambda_j\) makes each row a string of initial zeros
+followed by ones. Let \(\tau_i\in\{0,\ldots,k\}\) be the number
+of initial zeros in row \(i\). Since the \(u_i\) decrease,
+\[
+ 0\le\tau_0\le\tau_1\le\cdots\le\tau_{k-1}\le k.
+\]
+A value \(\tau_i=k\) gives a zero row, and repeated thresholds give
+identical rows. In either case the determinant vanishes. Otherwise
+there are \(k\) distinct thresholds in \(\{0,\ldots,k-1\}\), in
+increasing order, so \(\tau_i=i\) for every \(i\). In that case
+\(C\) is upper triangular with diagonal entries one and determinant
+one. Finally \(\tau_i=i\) says \(u_i>\lambda_i\) and, when
+\(i>0\), \(u_i<\lambda_{i-1}\); the strict second inequality uses
+the excluded equalities. These are exactly the stated inequalities.
+The unused \(\lambda_j\) with \(j\ge k\) impose no additional
+condition on this \(k\)-by-\(k\) matrix.
+\end{proof}
+\paragraph{Source comparison.}
+This is the complete elementary argument for the indexed
+later-manuscript statement. Its historical source and proof are
+preserved separately. No external determinant theorem, Lie-theoretic
+interpretation, or independent human-review claim is needed here.
+
+
+\begin{proposition}[The ordered highest-weight determinant]\label{c5agbasic31:642}
+Let \(A\) be a nonzero unital complex algebra, let \(n\ge0\), and
+let \(u\) be a central polynomial variable. Given \(E_{ij}\in A\),
+define
+\[
+ \operatorname{qdet}_E(u)=
+ \sum_{\sigma\in S_n}\operatorname{sgn}(\sigma)
+ \prod_{j=0}^{n-1}
+ \bigl((u-j)\delta_{\sigma(j),j}+E_{\sigma(j),j}\bigr),
+\]
+with the product ordered in increasing \(j\). This polynomial is
+monic of degree \(n\), with value one when \(n=0\).
+Let \(M\) be a left \(A\)-module, let \(v\in M\), and suppose
+\[
+ E_{aa}v=\nu_av\quad(\nu_a\in\mathbb C),\qquad
+ E_{ab}v=0\quad(a<b).
+\]
+Then in \(M[Y]\),
+\[
+ \operatorname{qdet}_E\!\left(Y+\frac{n-1}{2}\right)v
+ =\prod_{j=0}^{n-1}
+   \left(Y+\nu_j+\frac{n-1}{2}-j\right)v.
+\]
+No commutator relations among the \(E_{ij}\) are assumed, and no
+centrality assertion about \(\operatorname{qdet}_E(u)\) is made.
+\end{proposition}
+\begin{proof}
+Every term has degree at most \(n\). A term can contribute to degree
+\(n\) only by selecting \(u\) from all \(n\) factors, which requires
+\(\sigma(j)=j\) for every \(j\). Thus the leading coefficient is
+\(1_A\ne0\). This also covers \(n=0\) by the empty-product convention.
+
+For a nonidentity permutation, let \(j\) be its largest moved index.
+Every index greater than \(j\) is fixed. Bijectivity then forces
+\(\sigma(j)<j\): no larger value is available, and \(j\) itself is
+not its image. In a left-module action the factors to the right of
+the \(j\)-th factor act first. They are diagonal factors, so their
+product sends \(v\) to a scalar polynomial times \(v\). The next
+factor is \(E_{\sigma(j),j}\), which annihilates that vector by the
+hypothesis \(\sigma(j)<j\). Every nonidentity summand therefore
+acts as zero on \(v\). The identity summand acts by
+\(\prod_{j=0}^{n-1}(u-j+\nu_j)\). Substituting
+\(u=Y+(n-1)/2\) proves the formula. The same reasoning includes
+\(v=0\), without any nonvanishing assumption on the vector.
+\end{proof}
+\paragraph{Source comparison.}
+The complete argument uses only the specified product order and the
+triangular annihilation conditions. The indexed later-manuscript
+history is retained; no enveloping-algebra or quantum-determinant
+centrality theorem is imported.

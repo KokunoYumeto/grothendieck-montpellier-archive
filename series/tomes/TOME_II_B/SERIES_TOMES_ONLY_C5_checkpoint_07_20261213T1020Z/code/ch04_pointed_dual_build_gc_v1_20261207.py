@@ -1,0 +1,135 @@
+"""Sequential pointed-edition build with explicit Lua garbage-collection settings.
+
+We retain all preceding outputs and all actual attempt results.  A killed
+LuaLaTeX process does not establish a cause or a successful publication gate.
+Only Lua's collection frequency is adjusted; no mathematical source is changed.
+"""
+from pathlib import Path
+from datetime import datetime, timezone
+import hashlib, json, os, re, shutil, subprocess, sys
+from local_tex import tex_environment
+
+R = Path(__file__).resolve().parents[1]
+D = R / 'records/CH04_POINTED_FIBRATION_DUAL_BUILD_FOURTH_GC_20261207'
+S = (R.parent / 'source').resolve()
+
+def now():
+    return datetime.now(timezone.utc).isoformat()
+
+def identity(p):
+    h = hashlib.sha256()
+    with p.open('rb') as f:
+        for b in iter(lambda: f.read(1048576), b''):
+            h.update(b)
+    return {'bytes': p.stat().st_size, 'sha256': h.hexdigest()}
+
+def save_json(p, x):
+    p.write_text(json.dumps(x, indent=2) + '\n')
+
+assert not D.exists()
+assert Path('/usr/bin/time').is_file()
+installed_path = R / 'records/CH04_POINTED_FIBRATION_PUBLIC_INSTALL_V1_20261207/INSTALLATION_RECEIPT.json'
+installed = json.loads(installed_path.read_bytes())
+for row in installed['all_final_source_guards']:
+    assert identity(R / row['path']) == {k: row[k] for k in ('bytes', 'sha256')}
+D.mkdir()
+saved = []
+for stem in ('TOME', 'TOME_WITH_HIS_TEXT'):
+    for ext in ('pdf', 'aux', 'log', 'bbl', 'blg', 'toc', 'out'):
+        p = R / (stem + '.' + ext)
+        if p.is_file():
+            q = D / 'before' / p.name
+            q.parent.mkdir(exist_ok=True)
+            shutil.copy2(p, q)
+            assert identity(p) == identity(q)
+            saved.append({'path': p.name, **identity(p), 'retained': str(q.relative_to(R))})
+for p in sorted((R / 'logs').glob('*')):
+    if p.is_file() and ('full_parallel' in p.name or p.name.startswith('bibtex_') or p.name in ('fill_his.txt', 'passage_headers.txt')):
+        q = D / 'before_logs' / p.name
+        q.parent.mkdir(exist_ok=True)
+        shutil.copy2(p, q)
+report_path = R / 'records/BUILD_REPORT.json'
+if report_path.is_file():
+    shutil.copy2(report_path, D / 'BEFORE_BUILD_REPORT.json')
+
+# The preceding main-edition process was interrupted while writing its aux.
+# Its complete previous surface aux/toc/out remain in the first attempt.
+restored = []
+for ext in ('aux', 'toc', 'out'):
+    src = R / 'records/CH04_POINTED_FIBRATION_DUAL_BUILD_FIRST_20261207/before' / ('TOME.' + ext)
+    dst = R / ('TOME.' + ext)
+    before = identity(dst)
+    shutil.copy2(src, dst)
+    assert identity(src) == identity(dst)
+    restored.append({'path': dst.name, 'interrupted_before': before, 'restored_from': str(src.relative_to(R)), **identity(dst)})
+
+sources = sorted((R / 'chapters').glob('*.tex')) + [R / 'TOME.tex', R / 'TOME_WITH_HIS_TEXT.tex', R / 'TOME_references.bib', R / 'tools/resultslinks.sty']
+source_guards = [{'path': str(p.relative_to(R)), **identity(p)} for p in sources]
+receipt = {'actual_started_utc': now(), 'status': 'RUNNING',
+    'purpose': 'Complete both installed pointed editions with stable references; source text unchanged.',
+    'preceding_attempt_cause': 'The third attempt returned LuaLaTeX exit -9; its cause has not been established.',
+    'lua_gc': {'setpause': 80, 'setstepmul': 300},
+    'installation_receipt': identity(installed_path),
+    'preserved_before': saved, 'restored_main_auxiliaries': restored,
+    'source_guards': source_guards, 'commands': [], 'editions': {}}
+save_json(D / 'ACTUAL_RUNTIME_RECEIPT.json', receipt)
+env = tex_environment()
+env['TEXINPUTS'] = str(R / 'tools') + os.pathsep + str(S / 'tools') + os.pathsep + env.get('TEXINPUTS', '')
+
+def run(command, stem):
+    stdout = D / (stem + '.stdout.txt')
+    stats = D / (stem + '.time.txt')
+    row = {'actual_started_utc': now(), 'command': command, 'stdout': str(stdout.relative_to(R)), 'resource_report': str(stats.relative_to(R))}
+    with stdout.open('x') as out:
+        result = subprocess.run(['/usr/bin/time', '-v', '-o', str(stats), *command], cwd=R, env=env, stdout=out, stderr=subprocess.STDOUT)
+    row.update(actual_completed_utc=now(), exit_code=result.returncode, stdout_identity=identity(stdout), resource_identity=identity(stats))
+    receipt['commands'].append(row)
+    save_json(D / 'ACTUAL_RUNTIME_RECEIPT.json', receipt)
+    print(json.dumps({'step': stem, **row}), flush=True)
+    if result.returncode:
+        raise RuntimeError(f'{stem}: exit {result.returncode}')
+
+try:
+    run([sys.executable, str(S / 'tools/fill_his.py'), 'HIS_PASSAGES.tsv', str(S)], 'fill_his')
+    run([sys.executable, str(R / 'code/passage_headers.py')], 'passage_headers')
+    for name in ('TOME', 'TOME_WITH_HIS_TEXT'):
+        tex_input = r'\directlua{collectgarbage("setpause",80);collectgarbage("setstepmul",300)}\input{' + name + '.tex}'
+        command = ['lualatex', '-interaction=nonstopmode', '-halt-on-error', '-jobname=' + name, tex_input]
+        run(command, name + '_pass_1')
+        if '\\bibdata' in (R / (name + '.aux')).read_text(errors='replace'):
+            run(['bibtex', name], name + '_bibtex')
+        stable = False
+        for number in range(2, 6):
+            before = (R / (name + '.aux')).read_bytes()
+            (D / (name + f'_before_pass_{number}.aux')).write_bytes(before)
+            run(command, name + f'_pass_{number}')
+            if before == (R / (name + '.aux')).read_bytes():
+                stable = True
+                break
+        if not stable:
+            raise RuntimeError(name + ': auxiliary references did not settle')
+        log = (R / (name + '.log')).read_text(errors='replace')
+        widths = [float(x) for x in re.findall(r'Overfull \\hbox \(([\d.]+)pt too wide\)', log)]
+        heights = [float(x) for x in re.findall(r'Overfull \\vbox \(([\d.]+)pt too high\)', log)]
+        result = {'horizontal_overflows': widths, 'horizontal_overflows_above_2pt': [x for x in widths if x > 2],
+            'vertical_overflows': heights, 'missing_characters': [s for s in log.splitlines() if 'Missing character:' in s],
+            'unresolved_references': [s for s in log.splitlines() if 'undefined' in s.lower() and ('Reference' in s or 'Citation' in s)],
+            'full_build_passes': number, 'auxiliary_bytes_stable': True,
+            'visual_review': 'pending separate rendered-page inspection',
+            'final_files': {ext: identity(R / (name + '.' + ext)) for ext in ('pdf', 'aux', 'log', 'toc', 'out', 'bbl')}}
+        receipt['editions'][name] = result
+        save_json(D / 'ACTUAL_RUNTIME_RECEIPT.json', receipt)
+    for row in source_guards:
+        assert identity(R / row['path']) == {k: row[k] for k in ('bytes', 'sha256')}
+    receipt['status'] = 'BUILD_COMPLETED_VISUAL_REVIEW_PENDING'
+    save_json(report_path, receipt['editions'])
+    shutil.copy2(report_path, D / 'AFTER_BUILD_REPORT.json')
+except BaseException as exc:
+    receipt['status'] = 'FAILED_NO_PUBLICATION_ACCEPTANCE'
+    receipt['error'] = repr(exc)
+    raise
+finally:
+    receipt['actual_completed_utc'] = now()
+    receipt['current_outputs'] = [dict(path=p.name, **identity(p)) for p in [R / (n + '.' + e) for n in ('TOME', 'TOME_WITH_HIS_TEXT') for e in ('pdf', 'aux', 'log', 'toc', 'out')] if p.is_file()]
+    save_json(D / 'ACTUAL_RUNTIME_RECEIPT.json', receipt)
+    print(json.dumps({'status': receipt['status'], 'completed': receipt['actual_completed_utc']}), flush=True)

@@ -1,0 +1,1426 @@
+\begingroup
+\def\A{\mathcal A}\def\B{\mathcal B}\def\C{\mathcal C}\def\T{\mathcal T}
+\def\Z{\mathbf Z}\def\Ab{\mathrm{Ab}}\def\Mod{\operatorname{Mod}}
+\def\Hom{\operatorname{Hom}}\def\Ext{\operatorname{Ext}}\def\RHom{\operatorname{RHom}}
+\def\Rlim{\operatorname{Rlim}}\def\Cone{\operatorname{Cone}}\def\Tot{\operatorname{Tot}}\def\id{\mathrm{id}}
+
+% Complete English book derivative of the exact current A/B/D statements.
+% Independent INITIAL and FINAL are immutable and separately sealed.
+% The target was first read only after FINAL, on 2026-12-11.
+% All cross-reference labels are prefixed by fresh-abd- at generation time.
+\section{Equivariant modules and the two ordinary diagram comparisons}
+\emph{Methods: canonical adjunction mates, simplicial resolutions, split towers of product totals, relative injective cogeneration and presentable derived categories.}
+
+We prove coinduction, both ordinary derived Hom comparisons, and both
+cohomological essential-image criteria for arbitrary unbounded complexes.
+The actions need not be invertible. The only pseudo-category axiom used
+is the specified one-sided base-change isomorphism.
+The mixed comparison used below is the separately established theorem
+stated in Section~\ref{fresh-abd-sec-mixed-dependency}.
+All topoi are Grothendieck topoi in a fixed universe. Rings are unital
+and may be noncommutative; modules are left modules. Let $\Delta$ have
+objects $[n]=\{0,\ldots,n\}$, $n\geq0$, and weakly increasing maps.
+A simplicial topos $X$ has geometric morphisms
+$X(\alpha):X_n\to X_m$ for $\alpha:[m]\to[n]$.
+Write $v_i:[0]\to[n]$ for vertex $i$, $e_{ij}:[1]\to[n]$ for the
+edge $(i,j)$, and $d_i=X(\delta^i):X_n\to X_{n-1}$ for omission of
+vertex $i$. Edges with $i=j$ are allowed. Put
+$s=X(v_0):X_1\to X_0$ and $t=X(v_1):X_1\to X_0$; the identity
+degeneracy is $\sigma:X_0\to X_1$.
+
+Fix a ring $\mathcal O_0$ on $X_0$ with an invertible equivariant ring
+structure $s^*\mathcal O_0\simeq t^*\mathcal O_0$. Its unit and cocycle
+identities identify the vertex pullbacks on $X_n$ with a cartesian
+ring $\mathcal O_n$. Set $\A_n=\Mod(\mathcal O_n)$. Thus every
+$X(\alpha)^*:\A_m\to\A_n$ is exact inverse image with these ring
+identifications. There is no separate, potentially nonflat change of
+scalars in this notation. Coherent inverse-image isomorphisms are understood.
+
+The \emph{one-sided pseudo-category axiom} is that, for $n\geq1$, the
+canonical base-change transformation
+\begin{equation}\label{fresh-abd-eq-one-sided}
+ v_n^*s_*\longrightarrow d_{n+1*}e_{n,n+1}^*
+ \qquad(\A_1\longrightarrow\A_n)
+\end{equation}
+is invertible, as is its counterpart on sheaves of sets. Here and below
+$v_i^*$ abbreviates $X(v_i)^*$. The adjoint of this transformation is
+the pulled-back counit of $s^*\dashv s_*$. Specifying the canonical
+transformation is essential: an unrelated isomorphism of functors is
+not this axiom. The additional, \emph{two-sided} axiom would require
+\begin{equation}\label{fresh-abd-eq-two-sided}
+ t^*v_{0*}\longrightarrow e_{01*}d_0^*
+ \qquad(\A_n\longrightarrow\A_1)
+\end{equation}
+to be invertible for all $n\geq1$, and likewise on sets; the maps on
+the right come from $X_{n+1}$. It is not a hypothesis of Theorems~A--D.
+
+An equivariant module $M$ is a module $UM\in\A_0$ with an action
+$a^M:s^*UM\to t^*UM$ satisfying the unit and cocycle identities.
+The action need not be invertible. Denote its category by $\A$.
+For $0\leq i\leq j\leq n$ put
+\[
+ M_i^{(n)}=v_i^*UM,\qquad a^M_{ij}=e_{ij}^*a^M.
+\]
+Repeated vertices are included in the identities
+\begin{equation}\label{fresh-abd-eq-equivariant-action}
+ a^M_{ii}=1,\qquad a^M_{jk}a^M_{ij}=a^M_{ik},\qquad
+ X(\alpha)^*a^M_{ij}=a^M_{\alpha(i),\alpha(j)}.
+\end{equation}
+
+The topos $X$ is \emph{good} if every transition inverse image on sets
+has a left adjoint. The corresponding module inverse images then have
+left adjoints as well. For good $X$, let $\B$ and $\B^{\mathrm o}$ be
+the module categories of the first and second total topoi. An object
+of $\B$ has levels $B_n\in\A_n$ and maps
+$X(\alpha)^*B_m\to B_n$; an object of $\B^{\mathrm o}$ has maps
+$B_n\to X(\alpha)^*B_m$. In both cases the composition identities
+are imposed, exactness is levelwise, and there are enough injectives.
+The two nerve functors are
+\begin{align}
+ (NM)_n&=M_n^{(n)}, & (NM)_\alpha&=a^M_{\alpha(m),n},\label{fresh-abd-eq-nerves}\\
+ (N^{\mathrm o}M)_n&=M_0^{(n)}, &
+ (N^{\mathrm o}M)_\alpha&=a^M_{0,\alpha(0)}.\notag
+\end{align}
+The maps have the required directions after the cartesian ring
+identifications. Our additional hypothesis is
+\[
+ v_n^*:\A_0\longrightarrow\A_n\text{ preserves injectives for }n\geq1.
+ \qquad\textnormal{(I)}
+\]
+
+\subsection{The three assertions}
+
+For $M,F\in\A$, define a cosimplicial abelian group by
+\begin{align}
+ C^n(M,F)&=\Hom_{\A_n}(M_0^{(n)},F_n^{(n)}),\label{fresh-abd-eq-C}\\
+ C(\alpha)(\varphi)&=
+ a^F_{\alpha(m),n}X(\alpha)^*\varphi\,a^M_{0,\alpha(0)}.
+ \label{fresh-abd-eq-C-action}
+\end{align}
+Its differential is the alternating sum of cofaces. The augmentation
+from $\Hom_{\A}(M,F)$ forgets the action.
+Complexes are cohomological. We write
+\begin{align}
+ \Hom^r(E,F)&=\prod_p\Hom(E^p,F^{p+r}),&
+ (d\varphi)^p&=d_F\varphi^p-(-1)^r\varphi^{p+1}d_E,\label{fresh-abd-eq-Hom-sign}\\
+ E[1]^r&=E^{r+1},&d_{E[1]}&=-d_E.\notag
+\end{align}
+For $f:E\to F$ our cone is
+\begin{equation}\label{fresh-abd-eq-equivariant-cone}
+ \Cone(f)^r=F^r\oplus E^{r+1},\qquad
+ d(y,x)=(d_Fy+f x,-d_Ex).
+\end{equation}
+The symbols $D$, $D^+$, $D^-$ and $D^b$ denote the derived category
+and its subcategories with, respectively, bounded-below, bounded-above
+and bounded cohomology. Derived Hom is an object of $D(\Ab)$.
+
+\begin{theorem}[Coinduction and equivariant acyclicity]
+\label{fresh-abd-theorem-coinduction}
+Let $X$ be a one-sided pseudo-category with the cartesian ring just
+specified. Goodness and \textup{(I)} are not required for the assertions
+before the paragraph beginning ``Under \textup{(I)}.''
+The forgetful functor $U:\A\to\A_0$ has
+a right adjoint $Q$ with $UQJ=s_*t^*J$. If
+$\epsilon:s^*UQJ\to t^*J$ is the counit and $c$ is the action on
+$QJ$, then its pullbacks satisfy
+\begin{equation}\label{fresh-abd-eq-epsilon-action}
+ \epsilon_{jk}c_{ij}=\epsilon_{ik}\qquad(0\leq i\leq j\leq k).
+\end{equation}
+The adjunction sends $u:UM\to J$ to the map whose $s$-adjoint is
+$t^*u\,a^M$. Its inverse composes with
+$\rho=\sigma^*\epsilon:UQJ\to J$.
+
+For every $M$ and $J$, the augmented complex
+\[
+ \Hom_{\A}(M,QJ)\longrightarrow C^0(M,QJ)
+ \longrightarrow C^1(M,QJ)\longrightarrow\cdots
+\]
+is contractible, with the augmentation term in degree $-1$.
+The category $\A$ has enough injectives; every injective $I$ is a
+summand of $QJ$ for an injective $J\in\A_0$. Consequently
+$\Hom_{\A}(M,I)[0]\to C^\bullet(M,I)$ is a quasi-isomorphism.
+
+Under \textup{(I)}, $UI$ and every $v_n^*UI$, including $n=0$,
+are injective. If $X$ is good, \textup{(I)} is equivalent to
+exactness of all module left adjoints $v_{n!}$, $n\geq1$.
+\end{theorem}
+
+\begin{theorem}[Both ordinary derived Hom comparisons]
+\label{fresh-abd-theorem-ordinary}
+Assume $X$ is a good one-sided pseudo-category and satisfies
+\textup{(I)}. For $E,F\in D(\A)$ the canonical
+maps induced by the exact nerves are isomorphisms:
+\begin{align}
+ \RHom_{\A}(E,F)&\xrightarrow{\sim}\RHom_{\B}(NE,NF),\label{fresh-abd-eq-chi-first}\\
+ \RHom_{\A}(E,F)&\xrightarrow{\sim}
+ \RHom_{\B^{\mathrm o}}(N^{\mathrm o}E,N^{\mathrm o}F).
+ \label{fresh-abd-eq-chi-second}
+\end{align}
+For every module $M$, injective $I\in\A$ and $k>0$, in particular,
+\[
+ \Ext^k_{\B}(NM,NI)=0,\qquad
+ \Ext^k_{\B^{\mathrm o}}(N^{\mathrm o}M,N^{\mathrm o}I)=0;
+\]
+the degree-zero groups are $\Hom_{\A}(M,I)$. Both nerves induce
+fully faithful functors on $D(\A)$, and hence on its boundedness subcategories.
+\end{theorem}
+
+\begin{theorem}[Cohomological descriptions of the essential images]
+\label{fresh-abd-theorem-images}
+Under the hypotheses of Theorem~\ref{fresh-abd-theorem-ordinary}, an object $K\in D(\B)$ belongs to the essential image of $N:D(\A)\to D(\B)$ if and only if every $H^r(K)$ is isomorphic to $NM_r$ for an equivariant module $M_r$. Equivalently, the last-vertex maps $v_n^*K_0\to K_n$ must be quasi-isomorphisms. For $N^{\mathrm o}$ the analogous assertions hold in $D(\B^{\mathrm o})$, using the first-vertex maps $K_n\to v_0^*K_0$. Both descriptions restrict to $D^+$ and $D^b$.
+\end{theorem}
+
+
+\subsection{The separately established mixed comparison}
+\label{fresh-abd-sec-mixed-dependency}
+The following theorem supplies the mixed comparison used in the unbounded
+ordinary comparisons.
+For a complex $A'$ in $\B^{\mathrm o}$ and a complex $B'$ in $\B$,
+mixed Hom has level $\Hom^\bullet_{\A_n}(A'_n,B'_n)$ and transition
+\[
+ \varphi\longmapsto B'_\alpha X(\alpha)^*\varphi A'_\alpha.
+\]
+A K-injective representative in the second slot defines the mixed derived Hom in D(Fun(Delta,Ab)).
+\begin{theorem}[Mixed derived Hom]
+\label{fresh-abd-theorem-mixed}
+Under the hypotheses of Theorem~\ref{fresh-abd-theorem-ordinary}, the canonical
+augmentation is an isomorphism for $E,F\in D(\A)$:
+\begin{equation}\label{fresh-abd-eq-kappa}
+ \kappa:\RHom_{\A}(E,F)\xrightarrow{\sim}
+ \Rlim_{\Delta}\RHom^!(N^{\mathrm o}E,NF).
+\end{equation}
+Here $\Rlim$ is the unbounded derived limit of cosimplicial abelian
+groups. For a representative $E$ and a K-injective
+representative $I$ of $F$, put
+\begin{equation}\label{fresh-abd-eq-G}
+ G^{a,n}=\prod_p\Hom_{\A_n}
+       (v_0^*UE^p,v_n^*UI^{p+a}).
+\end{equation}
+The right side of \eqref{fresh-abd-eq-kappa} is computed by
+\begin{equation}\label{fresh-abd-eq-product-total}
+ (\Tot_{\Pi}G)^r=\prod_{n\geq0}G^{r-n,n},\qquad
+ d_{\Tot}=d_{\rm int}+(-1)^a\delta\quad\text{on }G^{a,n}.
+\end{equation}
+The map $\kappa$ places an equivariant Hom family in degree $n=0$
+and has zero higher cosimplicial components.
+
+For modules $M,F\in\A$ there is a natural convergent first-quadrant
+spectral sequence
+\begin{equation}\label{fresh-abd-eq-spectral}
+ E_1^{n,q}=\Ext^q_{\A_n}(v_0^*UM,v_n^*UF)
+ \quad\Longrightarrow\quad\Ext^{n+q}_{\A}(M,F).
+\end{equation}
+Its first differential is
+$(-1)^q\sum_{i=0}^{n+1}(-1)^i(d^i)_*$, with cofaces induced by
+\eqref{fresh-abd-eq-C-action} and the stated endpoint actions.
+\end{theorem}
+
+\section{Coinduction and equivariant acyclicity}
+\begin{lemma}[Exactness and the abelian nerves]\label{fresh-abd-lemma-exact-nerves}
+The category $\A$ is abelian, and $U$ is exact and conservative.
+It creates coproducts and filtered colimits, which are exact.
+When the total categories are defined as above, $N$ and $N^{\mathrm o}$
+are exact, fully faithful and preserve coproducts.
+\end{lemma}
+\begin{proof}
+An equivariant morphism is a map $f:UM\to UF$ commuting with the
+actions. Exactness of $s^*$ and $t^*$ gives induced actions on
+$\ker f$ and $\operatorname{coker} f$. Their unit and cocycle
+identities follow from those on $M$ and $F$, by the kernel and
+cokernel universal properties. Images and coimages therefore agree
+as in $\A_0$, proving that $\A$ is abelian and $U$ is exact.
+If an underlying morphism is an isomorphism, its inverse commutes
+with the actions, so $U$ is conservative. Inverse images commute
+with coproducts and filtered colimits. Forming these colimits in
+$\A_0$ therefore gives their equivariant actions and their
+universal properties in $\A$. Exactness follows from exactness of
+coproducts and filtered colimits in the Grothendieck category $\A_0$.
+
+The nerve levels are exact pullbacks, so the nerves are exact.
+Compatibility of a morphism $NM\to NF$ with the last-vertex map
+$[0]\to[n]$ forces its $n$th component to equal $v_n^*f_0$:
+the nerve transition for that vertex is the identity. Its
+compatibility with the other vertex of $[1]$ is exactly
+$t^*f_0\,a^M=a^F s^*f_0$. Conversely this equation and
+\eqref{fresh-abd-eq-equivariant-action} give every required compatibility. For
+$N^{\mathrm o}$, use the first vertex to force the components
+to equal $v_0^*f_0$ and then the last vertex of $[1]$ to recover
+the same equivariance equation. This proves both full-faithfulness
+assertions. Coproducts are levelwise in the two total categories:
+inverse images commute with them and the transition maps have
+the prescribed universal property. Formula~\eqref{fresh-abd-eq-nerves}
+now proves that both nerves preserve coproducts.
+\end{proof}
+
+\begin{lemma}[The last-edge evaluation bijection]\label{fresh-abd-lemma-coinduction}
+For $J\in\A_0$, the module $V=s_*t^*J$ has a unique action
+specified by \eqref{fresh-abd-eq-epsilon-action}. It defines $QJ\in\A$,
+functorially in $J$, and $Q$ is right adjoint to $U$. For
+$P\in\A_n$ there is a natural bijection
+\begin{equation}\label{fresh-abd-eq-evaluation}
+ \Hom_{\A_n}(P,v_n^*V)
+ \xrightarrow{\sim}
+ \Hom_{\A_{n+1}}(d_{n+1}^*P,v_{n+1}^*J),\qquad
+ \varphi\longmapsto\epsilon_{n,n+1}d_{n+1}^*\varphi.
+\end{equation}
+For $n=0$ the same formula means $s^*\dashv s_*$.
+\end{lemma}
+\begin{proof}
+For $n\geq1$, apply \eqref{fresh-abd-eq-one-sided} to $t^*J$ and use
+$d_{n+1}^*\dashv d_{n+1*}$. The last-edge identity
+$e_{n,n+1}^*t^*J=v_{n+1}^*J$ gives the bijection.
+Its formula is exactly the defining counit mate, which proves
+\eqref{fresh-abd-eq-evaluation} with its specified map.
+
+Take $n=1$ and $P=s^*V$. The bijection uniquely defines
+$c:s^*V\to t^*V$ by
+\[
+ \epsilon_{12}e_{01}^*c=\epsilon_{02}\quad\text{on }X_2.
+\]
+Pulling this identity along every weakly increasing
+$[2]\to[r]$ gives \eqref{fresh-abd-eq-epsilon-action}, including repeated
+indices. Pullback along the map with values $(0,0,1)$ gives
+$\epsilon\,s^*(\sigma^*c)=\epsilon$. Injectivity of the
+$n=0$ adjunction bijection says $\sigma^*c=\id_V$.
+On $X_3$, evaluation gives
+\[
+ \epsilon_{23}c_{12}c_{01}
+ =\epsilon_{13}c_{01}=\epsilon_{03}
+ =\epsilon_{23}c_{02}.
+\]
+The two maps being evaluated are pullbacks from $X_2$; injectivity
+of \eqref{fresh-abd-eq-evaluation} for $n=2$ gives
+$c_{12}c_{01}=c_{02}$ on $X_2$. Thus $c$ is an equivariant action.
+The same uniqueness shows functoriality in $J$.
+
+For $u:UM\to J$, define $g:UM\to V$ by the $s$-adjoint
+$t^*u\,a^M$. The two candidates
+$c\,s^*g$ and $t^*g\,a^M$ become, under
+\eqref{fresh-abd-eq-evaluation} for $n=1$,
+\[
+ v_2^*u\,a^M_{02}\quad\text{and}\quad
+ v_2^*u\,a^M_{12}a^M_{01}.
+\]
+They agree, so $g$ is equivariant. Conversely let $g$ be
+equivariant and put $u=\rho g$, where $\rho=\sigma^*\epsilon$.
+The repeated-endpoint instance $(0,1,1)$ of
+\eqref{fresh-abd-eq-epsilon-action} says
+$t^*\rho\,c=\epsilon$. Therefore
+\[
+ t^*u\,a^M=t^*\rho\,t^*g\,a^M
+ =t^*\rho\,c\,s^*g=\epsilon s^*g,
+\]
+which is the $s$-adjoint of $g$. Pulling the adjoint formula for
+a given $u$ along $\sigma$ returns $u$, by the unit identity
+for $M$. The constructions are inverse and natural, giving
+\begin{equation}\label{fresh-abd-eq-coind-adjunction}
+ \Hom_{\A}(M,QJ)=\Hom_{\A_0}(UM,J).
+\end{equation}
+\end{proof}
+
+\begin{lemma}[Enough injectives and their underlying modules]
+\label{fresh-abd-lemma-injectives}
+Every $M\in\A$ embeds in $QJ$ for an injective $J\in\A_0$;
+$QJ$ is injective. Every injective $I\in\A$ is a summand of
+such a $QJ$. Under \textup{(I)}, $UI$ and all $v_n^*UI$ are
+injective. For good $X$, \textup{(I)} is equivalent to exactness
+of $v_{n!}$ for each $n\geq1$.
+\end{lemma}
+\begin{proof}
+Choose a monomorphism $j:UM\hookrightarrow J$ with $J$
+injective; the module category $\A_0$ has enough injectives.
+Let $\widetilde j:M\to QJ$ correspond to $j$ under
+\eqref{fresh-abd-eq-coind-adjunction}. Its underlying composite with
+$\rho$ is $j$, so it is monic. Since $U$ is exact, its right
+adjoint $Q$ preserves injectives: extend a map into $QJ$
+across a monomorphism by adjunction and the injectivity of $J$.
+This proves enough injectives in $\A$. If $M=I$ is injective,
+the monomorphism splits, proving the summand assertion.
+
+Now assume \textup{(I)}. It makes $t^*J$ injective, and $s_*t^*J$
+is injective since $s^*$ is exact. Thus the summand $UI$ is
+injective. Apply \textup{(I)} again for the other last vertices.
+
+For good $X$, the module adjunction $v_{n!}\dashv v_n^*$ exists.
+The adjunction gives a direct injective test.
+More explicitly, if $v_n^*$ preserves injectives, every
+monomorphism $L\hookrightarrow P$ in $\A_n$ induces a
+surjection
+\[
+ \Hom_{\A_0}(v_{n!}P,J)\longrightarrow
+ \Hom_{\A_0}(v_{n!}L,J)
+\]
+for each injective $J$. Embed $v_{n!}L$ in such a $J$;
+the extension forces $v_{n!}L\to v_{n!}P$ to be monic.
+The left adjoint is already right exact, hence exact.
+Conversely, exactness of $v_{n!}$ gives the injective
+extension property for $v_n^*J$ by adjunction. This is the
+claimed equivalence, with enough injectives used in the
+target category of $v_{n!}$.
+\end{proof}
+
+\begin{lemma}[The signed augmented contraction]\label{fresh-abd-lemma-contraction}
+The formulas \eqref{fresh-abd-eq-C}--\eqref{fresh-abd-eq-C-action} define a
+cosimplicial abelian group. Its augmented complex with second
+argument $QJ$ is contractible. For injective $I\in\A$,
+the augmentation $\Hom_{\A}(M,I)[0]\to C^\bullet(M,I)$ is
+a quasi-isomorphism. These statements require no goodness
+or injective-preservation hypothesis.
+\end{lemma}
+\begin{proof}
+For composable order maps $\alpha,\beta$, the first and last
+actions in $C(\beta)C(\alpha)$ combine by
+\eqref{fresh-abd-eq-equivariant-action} into those of $C(\beta\alpha)$; the
+middle pullbacks compose coherently. This proves the
+cosimplicial identities. In degree zero,
+\begin{equation}\label{fresh-abd-eq-equalizer}
+ \delta^0u=t^*u\,a^M-a^F s^*u.
+\end{equation}
+Thus its kernel is exactly the equivariant Hom group.
+
+Let $\Delta_{\rm last}$ have the same objects as $\Delta$
+and only maps preserving the last vertex. Define
+\[
+ \Psi[r]=\Hom_{\A_r}(v_0^*UM,v_r^*J),\qquad
+ \Psi(\beta)f=X(\beta)^*f\,a^M_{0,\beta(0)}.
+\]
+The last-vertex condition gives the stated target, and
+\eqref{fresh-abd-eq-equivariant-action} proves that $\Psi$ is a functor.
+Evaluation \eqref{fresh-abd-eq-evaluation} gives isomorphisms
+\begin{equation}\label{fresh-abd-eq-decalage}
+ b_n:C^n(M,QJ)\xrightarrow{\sim}\Psi[n+1],\qquad
+ b_n(\varphi)=\epsilon_{n,n+1}d_{n+1}^*\varphi.
+\end{equation}
+If $\alpha:[m]\to[n]$, extend it to
+$\alpha^+:[m+1]\to[n+1]$ by sending $m+1$ to $n+1$.
+Then
+\begin{equation}\label{fresh-abd-eq-decalage-naturality}
+ b_n C(\alpha)=\Psi(\alpha^+)b_m.
+\end{equation}
+Indeed the evaluated last-endpoint factors on the left are
+\[
+ \epsilon_{n,n+1}c_{\alpha(m),n}
+ =\epsilon_{\alpha(m),n+1}
+ =X(\alpha^+)^*\epsilon_{m,m+1}.
+\]
+The remaining factors are
+the pulled-back $\varphi$ and $a^M_{0,\alpha(0)}$ on both
+sides. Under \eqref{fresh-abd-eq-coind-adjunction}, the augmentation
+is $\Psi(\delta^0):\Psi[0]\to\Psi[1]$, since its formula
+is $t^*u\,a^M$.
+
+Consequently the augmented complex is identified with
+$B^{-1}=\Psi[0]$, $B^n=\Psi[n+1]$ for $n\geq0$, with
+\[
+ D_{-1}=\Psi(\delta^0),\qquad
+ D_n=\sum_{i=0}^{n+1}(-1)^i\Psi(\delta^i).
+\]
+All the displayed cofaces preserve the last vertex.
+Let $\sigma^n:[n+1]\to[n]$ identify the final two vertices,
+and set $h^n=(-1)^n\Psi(\sigma^n)$ for $n\geq0$.
+The ordinal identities
+\[
+ \sigma^{n+1}\delta^{n+1}=\id,\qquad
+ \sigma^{n+1}\delta^i=\delta^i\sigma^n\quad(0\leq i\leq n)
+\]
+give
+\begin{align*}
+ h^{n+1}D_n&=\id+
+       \sum_{i=0}^{n}(-1)^{n+1+i}\Psi(\delta^i)\Psi(\sigma^n),\\
+ D_{n-1}h^n&=\sum_{i=0}^{n}(-1)^{n+i}\Psi(\delta^i)\Psi(\sigma^n).
+\end{align*}
+Their sum is the identity. At the augmented end,
+$h^0D_{-1}=\Psi(\sigma^0\delta^0)=\id$. Transporting $h$
+through \eqref{fresh-abd-eq-decalage} proves the asserted contraction.
+By Lemma~\ref{fresh-abd-lemma-injectives}, an injective $I$ is a
+summand of $QJ$. The corresponding augmented complex is a
+summand of this contractible complex, so it is exact; its
+degree-zero cohomology is identified by \eqref{fresh-abd-eq-equalizer}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{fresh-abd-theorem-coinduction}]
+Lemma~\ref{fresh-abd-lemma-coinduction} proves the adjunction and the
+evaluation identities, Lemma~\ref{fresh-abd-lemma-injectives} proves
+all injective and adjoint assertions, and
+Lemma~\ref{fresh-abd-lemma-contraction} proves the signed contraction
+and its injective-coefficient consequence. The hypotheses
+used at each step are exactly those stated in the theorem.
+\end{proof}
+
+\begin{example}[Two elementary contraction calculations]\label{fresh-abd-example-point}
+Let every $X_n$ be the topos of sets, every transition the
+identity and every ring a fixed ring $R$. Then an equivariant
+module is an $R$-module: the unit identity forces its action
+to be the identity. Both $U$ and $Q$ are the identity.
+For $H=\Hom_R(M,J)$ the augmented mixed complex is
+\[
+ H\xrightarrow{1}H\xrightarrow{0}H\xrightarrow{1}H
+ \xrightarrow{0}H\xrightarrow{1}\cdots.
+\]
+In degree $n\geq0$ its contraction is multiplication by
+$(-1)^n$. For even $n$, the previous differential is $1$
+and the next differential is $0$; for odd $n$ these roles
+are reversed. Hence $h^{n+1}D_n+D_{n-1}h^n=1$, and
+$h^0D_{-1}=1$. This case checks the augmentation and the
+alternating differentials. It does not detect the odd homotopy
+signs, since those components multiply zero differentials.
+
+For an example that does detect the sign, take the category
+$0\to1$ in sets and let $X_n$ be the slice topos over its nerve,
+with constant ring $\Z$. Equivariant modules are diagrams of
+abelian groups. Choose $M=(\Z\xrightarrow{1}\Z)$ and the
+underlying family $J=(0,\Z)$. A coinduced coefficient at an
+object is the product over its outgoing arrows, so
+$QJ=(\Z\xrightarrow{1}\Z)$. Order the objects as $(0,1)$
+and the arrows as $(\id_0,0\to1,\id_1)$. Then
+\[
+ C^0=\Z^2,\qquad C^1=\Z^3,\qquad
+ \delta^0(x,y)=(0,y-x,0),
+\]
+and the augmentation is $\eta(z)=(z,z)$. Transporting the
+last-vertex repetition evaluates a degree-one cochain at
+$0\to1$ and $\id_1$. Hence the signed maps are
+\[
+ h^0(x,y)=y,\qquad h^1(a,b,c)=(-b,-c).
+\]
+They satisfy
+\[
+ h^1\delta^0(x,y)+\eta h^0(x,y)
+ =(x-y,0)+(y,y)=(x,y).
+\]
+Removing the minus sign gives $(2y-x,y)$, which sends
+$(1,0)$ to $(-1,0)$. In the ordered degree-two coordinates
+$(000,001,011,111)$, one also has
+$\delta^1(a,b,c)=(a,a,c,c)$ and
+$h^2(z_{000},z_{001},z_{011},z_{111})=(z_{001},z_{011},z_{111})$.
+Thus $h^2\delta^1(a,b,c)=(a,c,c)$ and
+$\delta^0h^1(a,b,c)=(0,b-c,0)$, whose sum is $(a,b,c)$.
+\end{example}
+\section{The two nerve resolutions}
+
+This section proves the module Ext vanishings by resolutions
+which respect the two different directions of total-category
+transition maps. Assume henceforth that $X$ is good.
+
+\begin{lemma}[Evaluation adjoints]\label{fresh-abd-lemma-evaluation-adjoints}
+Evaluation $r_n:\B\to\A_n$ has an exact left adjoint and
+therefore preserves injectives. Evaluation
+$r_n^{\mathrm o}:\B^{\mathrm o}\to\A_n$ has the right
+adjoint
+\begin{align}
+ (r_{n!}L)_m&=\bigoplus_{\alpha:[n]\to[m]}X(\alpha)^*L,
+ \label{fresh-abd-eq-eval-left}\\
+ (r_{n*}^{\mathrm o}L)_m&=
+ \prod_{\alpha:[n]\to[m]}X(\alpha)^*L.
+ \label{fresh-abd-eq-eval-right}
+\end{align}
+The latter sends injectives to injectives.
+\end{lemma}
+\begin{proof}
+The transition of \eqref{fresh-abd-eq-eval-left} for
+$\gamma:[m]\to[l]$ sends the summand $\alpha$ to the
+summand $\gamma\alpha$, using the coherent inverse-image
+identity. A map out of this object is uniquely determined
+by its component at $\id_{[n]}$, and that component may
+be any map $L\to B_n$. This gives the first adjunction.
+Every summand functor is exact and coproducts of modules
+are exact, so $r_{n!}$ is exact. Its right adjoint $r_n$
+therefore preserves injectives.
+
+For \eqref{fresh-abd-eq-eval-right}, the transition associated to
+$\gamma:[l]\to[m]$ has at the component
+$\alpha:[n]\to[l]$ the old component $\gamma\alpha$.
+There are finitely many maps between two fixed finite
+ordinals. Thus inverse image commutes with these products,
+and the construction has the required transitions. For
+$A\in\B^{\mathrm o}$, the adjoint of $f:A_n\to L$ has component
+\begin{equation}\label{fresh-abd-eq-eval-right-adjunction}
+ A_m\xrightarrow{A_\alpha}X(\alpha)^*A_n
+ \xrightarrow{X(\alpha)^*f}X(\alpha)^*L
+ \quad(\alpha:[n]\to[m]).
+\end{equation}
+Taking the component at the identity gives its inverse;
+the transition identities prove the two composites are
+identities. Since evaluation $r_n^{\mathrm o}$ is exact,
+its right adjoint preserves injectives.
+\end{proof}
+
+\begin{proposition}[The first-nerve resolution]\label{fresh-abd-proposition-first-resolution}
+For $M\in\A$, the objects $P_n(M)=r_{n!}(v_0^*UM)$ form
+an augmented simplicial resolution of $NM$. Under
+\textup{(I)}, for an injective $I\in\A$ its terms satisfy
+\[
+ \Ext^k_{\B}(P_n(M),NI)=0\qquad(k>0).
+\]
+There is a natural identification
+\begin{equation}\label{fresh-abd-eq-first-C}
+ \RHom_{\B}(NM,NI)\simeq C^\bullet(M,I)
+\end{equation}
+which identifies the nerve-induced map from
+$\Hom_{\A}(M,I)$ with the augmentation.
+\end{proposition}
+\begin{proof}
+At level $m$, write
+\begin{equation}\label{fresh-abd-eq-P-strings}
+ P_n(M)_m=
+ \bigoplus_{0\leq j_0\leq\cdots\leq j_n\leq m}M_{j_0}^{(m)}.
+\end{equation}
+The face $d_i$ deletes vertex $j_i$. When $i=0$, it uses
+$a^M_{j_0j_1}$ on the coefficient; the other faces use
+the identity. Degeneracies repeat the selected vertex
+and keep the coefficient. At $n=0$ the augmentation
+on summand $j$ is $a^M_{jm}:M_j^{(m)}\to M_m^{(m)}$.
+For a transition $\gamma:[m]\to[l]$, each string goes
+to $(\gamma(j_0),\ldots,\gamma(j_n))$. Consequently all
+face and degeneracy compatibilities, including those
+with transitions and with repeated vertices, are
+\eqref{fresh-abd-eq-equivariant-action} or the identity.
+
+Fix $m$. Define $s_n$ by appending $m$ to the string
+without changing its coefficient, and let $s_{-1}$
+include $M_m^{(m)}$ in the summand $(m)$. With
+$\partial_n=\sum_{i=0}^n(-1)^id_i$ for $n\geq1$
+and $\partial_0$ the augmentation, set
+$h_n=(-1)^{n+1}s_n$ for $n\geq-1$. The identity
+$d_{n+1}s_n=1$ gives the surviving term of
+$\partial_{n+1}h_n$; each of the other terms cancels
+the term $h_{n-1}\partial_n$ with the same deleted
+vertex. Explicitly, $d_is_n=s_{n-1}d_i$ for $i\leq n$,
+so
+\begin{equation}\label{fresh-abd-eq-P-contraction}
+ \partial_{n+1}h_n+h_{n-1}\partial_n=1,\qquad
+ \partial_0h_{-1}=1.
+\end{equation}
+For $n=0$, the face deleting the first vertex uses
+$a^M_{jm}$ and gives precisely the augmentation term
+in this identity. Thus the augmented sequence is
+exact at each level and hence in $\B$. A contraction
+compatible with all transitions is not needed.
+
+Apply $r_n$ to an injective resolution of $NI$.
+It remains an injective resolution by
+Lemma~\ref{fresh-abd-lemma-evaluation-adjoints}; adjunction gives
+\[
+ \Ext^k_{\B}(P_n(M),NI)
+ =\Ext^k_{\A_n}(v_0^*UM,v_n^*UI).
+\]
+The right side vanishes for $k>0$ by
+Lemma~\ref{fresh-abd-lemma-injectives} and \textup{(I)}.
+
+To fix the cochain signs, place
+\begin{equation}\label{fresh-abd-eq-P-sign}
+ \widetilde P^{-n}=P_n(M),\qquad
+ d_{\widetilde P}^{-n}=(-1)^n\partial_n\quad(n\geq1).
+\end{equation}
+These invertible scalar changes preserve exactness and
+the augmentation. In Hom degree $n$, formula
+\eqref{fresh-abd-eq-Hom-sign} gives
+$-(-1)^n f d_{\widetilde P}^{-(n+1)}=f\partial_{n+1}$.
+Adjunction identifies this degree with
+$\Hom_{\A_n}(v_0^*UM,v_n^*UI)=C^n(M,I)$.
+The first face supplies $a^M_{01}$, the last face
+supplies the last-endpoint action of $I$, and all
+interior faces are pullbacks. This is exactly
+\eqref{fresh-abd-eq-C-action} with its alternating signs.
+
+Choose an injective resolution $NI\to J^\bullet$ in
+$\B$, starting in degree zero. The maps
+\[
+ \Hom(\widetilde P,NI)\longrightarrow
+ \Hom(\widetilde P,J^\bullet)
+ \longleftarrow\Hom(NM,J^\bullet)
+\]
+are quasi-isomorphisms. For the first, the column
+cohomology is the just computed Ext of each $P_n$;
+for the second, each injective $J^q$ turns the
+resolution $\widetilde P\to NM$ into an exact
+augmented Hom sequence. Both double complexes have
+finite diagonals, since $n,q\geq0$. Their finite
+filtrations therefore justify both comparisons.
+The component in degree zero of a nerve morphism
+is its underlying map, so the induced map in
+\eqref{fresh-abd-eq-first-C} is the stated augmentation.
+\end{proof}
+
+\begin{proposition}[The second-nerve injective resolution]
+\label{fresh-abd-proposition-second-resolution}
+Under \textup{(I)}, an injective $I\in\A$ has an
+injective resolution
+\[
+ N^{\mathrm o}I\longrightarrow R^\bullet(I),\qquad
+ R^n(I)=r_{n*}^{\mathrm o}(v_n^*UI).
+\]
+For every $M\in\A$, its Hom complex is
+$C^\bullet(M,I)$, including the augmentation from
+$\Hom_{\A}(M,I)$.
+\end{proposition}
+\begin{proof}
+The terms are injective by Lemmas~\ref{fresh-abd-lemma-injectives}
+and~\ref{fresh-abd-lemma-evaluation-adjoints}. At level $m$ they are
+\begin{equation}\label{fresh-abd-eq-R-strings}
+ R^n(I)_m=
+ \prod_{0\leq j_0\leq\cdots\leq j_n\leq m}I_{j_n}^{(m)}.
+\end{equation}
+At the component $(j_0,\ldots,j_{n+1})$, the coface
+$d^i$ for $i\leq n$ selects the component obtained
+by deleting $j_i$. The last coface selects
+$(j_0,\ldots,j_n)$ and applies $a^I_{j_nj_{n+1}}$.
+Codegeneracies select a component with a repeated
+vertex. The augmentation has components
+$a^I_{0j}:I_0^{(m)}\to I_j^{(m)}$.
+Equation~\eqref{fresh-abd-eq-equivariant-action} verifies both the
+cosimplicial identities and their compatibility
+with the second-total transitions.
+
+For fixed $m$, let $h^0$ project to the component
+$j=0$. For $n\geq1$, the component of $h^n$ at
+$(j_0,\ldots,j_{n-1})$ is the old component at
+$(0,j_0,\ldots,j_{n-1})$. There is no sign in this
+definition. In $h^{n+1}d^n$, deleting the initial
+zero contributes the identity; all other deletions
+cancel those of $d^{n-1}h^n$, where
+$d^n=\sum_i(-1)^id^i$. This also includes the last
+coface action, since both cancelling terms apply
+the same $a^I_{j_{n-1}j_n}$. Hence
+\[
+ h^{n+1}d^n+d^{n-1}h^n=1,\qquad h^0d^{-1}=1.
+\]
+At $n=0$, these two summands at component $j$ are
+$c_j-a^I_{0j}c_0$ and $a^I_{0j}c_0$.
+This proves the augmented exactness at every level,
+so $R^\bullet(I)$ is an injective resolution.
+
+By \eqref{fresh-abd-eq-eval-right-adjunction}, an element
+$\varphi\in C^n(M,I)$ corresponds to the family
+whose $\alpha:[n]\to[m]$ component is
+\[
+ M_0^{(m)}\xrightarrow{a^M_{0,\alpha(0)}}M_{\alpha(0)}^{(m)}
+ \xrightarrow{X(\alpha)^*\varphi}I_{\alpha(n)}^{(m)}.
+\]
+Evaluate a coface of this family at the identity
+simplex in degree $n+1$. The result is
+\[
+ (NI)_{\delta^i}X(\delta^i)^*\varphi
+ (N^{\mathrm o}M)_{\delta^i},
+\]
+which is \eqref{fresh-abd-eq-C-action}. The alternating signs are
+those of $d^n$. The augmentation gives the
+underlying map at level zero, as required.
+\end{proof}
+
+\begin{corollary}[Relative Ext acyclicity]\label{fresh-abd-corollary-Ext}
+Under goodness, the one-sided axiom and \textup{(I)},
+for every $M\in\A$, every injective $I\in\A$ and $k>0$,
+\[
+ \Ext^k_{\B}(NM,NI)=
+ \Ext^k_{\B^{\mathrm o}}(N^{\mathrm o}M,N^{\mathrm o}I)=0.
+\]
+For either nerve the degree-zero comparison is the
+fully faithful identification with $\Hom_{\A}(M,I)$.
+\end{corollary}
+\begin{proof}
+The two propositions identify the two derived Hom
+complexes with $C^\bullet(M,I)$ and their comparison
+maps with its augmentation. Lemma~\ref{fresh-abd-lemma-contraction}
+computes the cohomology of that augmented complex.
+\end{proof}
+
+\section{Comparison of bounded Hom complexes}
+
+This section converts the relative module Ext vanishings into the
+ordinary comparisons when the first argument is bounded above.
+
+\begin{lemma}[The relative-acyclic comparison criterion]
+\label{fresh-abd-lemma-relative-comparison}
+Let $\Phi:\A\to\mathcal D$ be exact and fully faithful between
+abelian categories with enough injectives. Suppose
+\[
+ \Ext^k_{\mathcal D}(\Phi M,\Phi I)=0
+ \quad(M\in\A,\ I\text{ injective},\ k>0).
+\]
+Then the canonical map
+$\RHom_{\A}(E,F)\to\RHom_{\mathcal D}(\Phi E,\Phi F)$ is
+an isomorphism for $E\in D^-(\A)$ and $F\in D^+(\A)$.
+\end{lemma}
+\begin{proof}
+Take a bounded-above representative $E$ and a bounded-below
+injective representative $I$ of $F$. Choose a quasi-isomorphism
+$\Phi I\to J$ to a bounded-below injective complex in
+$\mathcal D$. The comparison is represented by
+\begin{equation}\label{fresh-abd-eq-canonical-ordinary}
+ \Hom_{\A}^\bullet(E,I)\longrightarrow
+ \Hom_{\mathcal D}^\bullet(\Phi E,\Phi I)
+ \longrightarrow\Hom_{\mathcal D}^\bullet(\Phi E,J).
+\end{equation}
+The first arrow is an isomorphism by full faithfulness.
+Set $C=\Cone(\Phi I\to J)$. This is bounded below and
+exact, and $C^q=J^q\oplus\Phi I^{q+1}$ has zero positive
+Ext from every $\Phi M$. For $Z^q=\ker d_C^q$, the sequences
+\[
+ 0\longrightarrow Z^q\longrightarrow C^q
+ \longrightarrow Z^{q+1}\longrightarrow0
+\]
+are exact. Start below the bound, where the cycles are zero.
+The long exact Ext sequence gives inductively
+$\Ext^k(\Phi M,Z^q)=0$ for all $q$ and $k>0$.
+The same sequence then shows that Hom from $\Phi M$
+preserves each displayed short exact sequence. Thus
+$\Hom(\Phi M,C^\bullet)$ is exact.
+
+Apply this to $M=E^p$ for every $p$. If $E^p=0$ for
+$p>p_0$ and $C^q=0$ for $q<q_0$, then in total degree
+$r=q-p$ the index $p$ lies between $q_0-r$ and $p_0$.
+There are only finitely many such indices. The bounded
+filtration of this double complex, after shifting its
+two lower bounds, therefore proves
+$\Hom^\bullet(\Phi E,C)$ exact. With the cone convention
+\eqref{fresh-abd-eq-equivariant-cone}, this is the cone of the second arrow
+in \eqref{fresh-abd-eq-canonical-ordinary}. That arrow is a
+quasi-isomorphism, as required.
+
+Bounded-below complexes of injectives are K-injective
+(Stacks Tag~070J): Hom into them sends any acyclic
+complex to an acyclic complex. Hence these Hom models
+compute derived Hom. The usual comparison maps between
+injective representatives are unique up to homotopy
+after passing to their common derived object. The
+construction \eqref{fresh-abd-eq-canonical-ordinary} consequently
+represents the nerve-induced map independently of the
+representatives, rather than merely an abstract
+isomorphism between its source and target.
+\end{proof}
+
+By Corollary~\ref{fresh-abd-corollary-Ext} and Lemma~\ref{fresh-abd-lemma-exact-nerves},
+the preceding criterion applies to each of the two nerves.
+It records a separate proof of the bounded comparison that does not
+use the unbounded mixed theorem.
+\section{The mixed comparison and the derived limit}
+
+This section defines the derived-limit model on unbounded
+cosimplicial complexes and proves the mixed comparison first
+under bounded-above input.
+
+\begin{lemma}[A product model for the derived limit]
+\label{fresh-abd-lemma-derived-limit}
+Let $\C=\operatorname{Fun}(\Delta,\Ab)$ and
+$T_n([m])=\Z[\Delta([n],[m])]$, with postcomposition
+as its cosimplicial structure. Let $\underline\Z$ be the
+constant functor on $\Delta$ with value $\Z$ and identity maps.
+For $\alpha:[n]\to[m]$, put
+$\partial_i[\alpha]=[\alpha\circ\delta^i]$, where
+$\delta^i:[n-1]\to[n]$ omits $i$; the augmentation sends
+every basis element of $T_0([m])$ to $1$.
+Give this augmented simplicial resolution the cochain form
+\begin{equation}\label{fresh-abd-eq-T-sign}
+ T^{-n}=T_n,\qquad
+ d_T^{-n}=(-1)^n\sum_{i=0}^n(-1)^i\partial_i
+ \quad(n\geq1).
+\end{equation}
+For every, possibly unbounded, complex $G$ in $\C$,
+\begin{equation}\label{fresh-abd-eq-Rlim-model}
+ \Rlim_\Delta G\simeq\Hom^\bullet_{\C}(T,G).
+\end{equation}
+Under Yoneda this is \eqref{fresh-abd-eq-product-total} with
+$G^{a,n}=G^a([n])$. The model commutes with products
+and with cone triangles.
+\end{lemma}
+\begin{proof}
+Yoneda gives $\Hom_{\C}(T_n,G)=G([n])$; evaluation
+is exact, so $T_n$ is projective. At $[m]$, the
+augmentation $T_\bullet\to\underline\Z$ is the
+augmented chain complex on all nondecreasing strings
+in $[m]$. Appending $m$, with the sign in
+\eqref{fresh-abd-eq-P-contraction} and coefficient $\Z$,
+contracts it. Exactness is pointwise in $\C$.
+The scalar signs in \eqref{fresh-abd-eq-T-sign} preserve
+that exactness and its augmentation. Thus $T$
+is a bounded-above projective resolution of
+$\underline\Z$. It is K-projective by Stacks
+Tag~064B, so Hom from $T$ preserves quasi-isomorphisms
+of arbitrary complexes. Since
+$\varprojlim G=\Hom_{\C}(\underline\Z,G)$, this
+proves \eqref{fresh-abd-eq-Rlim-model} for the unbounded
+derived functor.
+
+In total degree $r$, the degree $-n$ source term
+contributes $\Hom(T_n,G^{r-n})=G^{r-n,n}$.
+Hom therefore gives the product over all $n\geq0$.
+For an element of bidegree $(a,n)$, $r=a+n$;
+the source-differential contribution has coefficient
+$-(-1)^{a+n}(-1)^{n+1}=(-1)^a$.
+This gives $d_{\rm int}+(-1)^a\delta$ exactly.
+The internal differential and $\delta$ commute,
+so the total differential squares to zero.
+
+Hom commutes with products in its second argument,
+and its two product indices can be interchanged.
+Products are exact in $\Ab$ and, pointwise, in
+$\C$, so these are also the derived products.
+Hom from a fixed complex commutes with the finite
+direct sums and differentials defining cones.
+The assertion about products and cone triangles
+follows, with the usual shift identification
+arising from \eqref{fresh-abd-eq-Hom-sign}.
+\end{proof}
+
+\begin{lemma}[The levelwise injective model]\label{fresh-abd-lemma-mixed-model}
+For $A'\in D(\B^{\mathrm o})$ and $B'\in D^+(\B)$,
+mixed Hom computed with a bounded-below injective representative
+of $B'$ defines an object of $D(\C)$, independent of that choice
+and invariant under quasi-isomorphisms in $A'$. Under
+\textup{(I)}, if $I$ is a bounded-below injective complex in
+$\A$, the mixed Hom from $N^{\mathrm o}E$ to $NI$ is
+a model for $\RHom^!(N^{\mathrm o}E,NF)$ for any $E$ and
+$F\simeq I$. Its terms are \eqref{fresh-abd-eq-G}.
+\end{lemma}
+\begin{proof}
+The internal Hom differential commutes with the mixed
+cosimplicial transition, because all action and transition
+maps are cochain maps. Thus mixed Hom is a complex in
+$\C$. If $J$ is bounded below and termwise injective in
+$\B$, each $J_n$ has the same properties in $\A_n$ by
+Lemma~\ref{fresh-abd-lemma-evaluation-adjoints}. Consequently $J_n$
+is K-injective. An acyclic first argument remains acyclic
+at each level, and Hom from it to $J_n$ is acyclic.
+A quasi-isomorphism in the first argument therefore
+induces a quasi-isomorphism of mixed complexes at every
+level, and hence in $\C$.
+
+Two bounded-below injective representatives of $B'$
+are homotopy equivalent over their common derived
+object. Their homotopies are morphisms of total
+objects and induce homotopies of mixed Hom.
+This proves independence and functoriality in the
+second argument.
+
+Under \textup{(I)}, Lemma~\ref{fresh-abd-lemma-injectives}
+makes each $(NI)_n=v_n^*UI$ a bounded-below complex
+of injectives. Choose $NI\to J$ a bounded-below
+injective replacement in $\B$. At each level it
+is a quasi-isomorphism between K-injective complexes,
+so it is a homotopy equivalence there. For any
+$A'_n$, applying $\Hom^\bullet(A'_n,-)$ gives a
+quasi-isomorphism. The resulting mixed-complex
+morphism is therefore a quasi-isomorphism in
+$\C$. The levelwise homotopies need not be
+compatible with the cosimplicial transitions:
+only their consequence, a levelwise quasi-isomorphism
+of the already defined mixed morphism, is used.
+Taking $A'=N^{\mathrm o}E$ gives \eqref{fresh-abd-eq-G},
+even when $E$ is unbounded.
+\end{proof}
+
+\begin{proposition}[The bounded-above mixed comparison]
+\label{fresh-abd-proposition-mixed-bounded}
+Under the hypotheses of Theorem~\ref{fresh-abd-theorem-ordinary},
+the map $\kappa$ in \eqref{fresh-abd-eq-kappa} is an isomorphism
+for $E\in D^-(\A)$ and $F\in D^+(\A)$.
+\end{proposition}
+\begin{proof}
+Use a bounded-above representative $E$ and a
+bounded-below injective representative $I$ of $F$.
+Let $K=\Hom_{\A}^\bullet(E,I)$ and let $G$ be
+\eqref{fresh-abd-eq-G}. Degree by degree,
+\eqref{fresh-abd-eq-equalizer} identifies $K$ with the
+ordinary limit of $G$. Indeed a compatible
+cosimplicial family is determined by its
+degree-zero component. Equalizing its two
+cofaces is precisely equivariance; the higher
+components of an equivariant map are forced
+by any vertex map and agree by
+\eqref{fresh-abd-eq-equivariant-action}.
+
+The augmentation $T\to\underline\Z$ induces
+\begin{equation}\label{fresh-abd-eq-kappa-model}
+ K=\Hom_{\C}(\underline\Z,G)
+ \longrightarrow\Hom_{\C}^\bullet(T,G).
+\end{equation}
+It places the underlying Hom family in
+$G^{a,0}$ and zero in higher cosimplicial
+degrees. Formula~\eqref{fresh-abd-eq-equalizer} says its
+cosimplicial differential vanishes; its internal
+differential is that of $K$. Hence this is the
+specified cochain map. Lemmas~\ref{fresh-abd-lemma-derived-limit}
+and~\ref{fresh-abd-lemma-mixed-model} identify it with
+the canonical derived comparison $\kappa$.
+
+Suppose $E^p=0$ for $p>p_0$ and $I^q=0$ for
+$q<q_0$. A nonzero factor in $G^{a,n}$ has
+$q=p+a$, so $q_0-a\leq p\leq p_0$.
+There are finitely many factors, and
+$G^{a,n}=0$ if $a<q_0-p_0$. For each fixed
+$a$, Lemma~\ref{fresh-abd-lemma-contraction} makes
+\[
+ K^a\longrightarrow G^{a,0}\longrightarrow
+ G^{a,1}\longrightarrow\cdots
+\]
+exact: it is a finite product of the augmented
+mixed rows for $(E^p,I^{p+a})$. The double
+complex, with internal index shifted by
+$q_0-p_0$, is in the first quadrant. Its
+total diagonals are finite. Computing the
+cosimplicial cohomology first therefore
+leaves just $K$ with its internal differential.
+Equivalently the cone of \eqref{fresh-abd-eq-kappa-model}
+has zero total cohomology by this bounded
+filtration. Thus the specified augmentation
+is a quasi-isomorphism.
+\end{proof}
+
+
+\section{Exact adjoints for unbounded complexes}\label{fresh-abd-sec-unbounded-both}
+\begin{lemma}\label{fresh-abd-lemma-unbounded-adjoints}
+Under goodness and \textup{(I)}, the category $\A$ is Grothendieck,
+$U$ has an exact left adjoint $P$, and every $v_n^*U$ has the exact
+left adjoint $Pv_{n!}$. Consequently $v_n^*U$ preserves
+K-injective complexes. Evaluation $r_n:\B\to\A_n$ preserves
+K-injectives, and $r_{n*}^{\mathrm o}$ takes K-injectives to K-injectives.
+\end{lemma}
+\begin{proof}
+Goodness makes every transition inverse image a right adjoint as well
+as a left adjoint. Thus these functors preserve all small limits, and
+$U$ creates all small limits. It also creates colimits. The category
+$\A$ is locally small and well-powered: an equivariant subobject is
+determined by its underlying subobject. Choose an injective cogenerator
+$J_0$ of $\A_0$; then $C=QJ_0$ is a cogenerator of $\A$.
+
+We give the solution-set argument for the left adjoint, so no formula
+for induction is needed. Given $V\in\A_0$ and $f:V\to UM$, intersect
+the subobjects of $M$ through which $f$ factors, and call the result
+$M'$. The limit preservation of $U$ makes this the smallest such
+subobject. The function
+\[
+ \Hom_\A(M',C)\longrightarrow\Hom_{\A_0}(V,UC),\qquad
+ g\longmapsto Ug\,f
+\]
+is injective: the equalizer of two maps agreeing on $f$ must be
+all of $M'$. Since $C$ cogenerates, $M'$ embeds in a product of
+copies of $C$ indexed by a subset of the fixed set
+$\Hom_{\A_0}(V,UC)$. Fill the unused coordinates by zero to embed
+$M'$ in the product indexed by the entire set. Well-poweredness and
+local smallness give a small weakly initial set in $(V\downarrow U)$.
+
+For completeness, in any complete locally small category with a small
+weakly initial set, take its product $W$ and equalize all endomorphisms
+of $W$ against the identity, obtaining $i:W_0\to W$. Weak initiality
+gives $u:W\to W_0$; the equalizer identity for $iu$ gives $ui=1$.
+For two maps from $W_0$, let $e:E\to W_0$ be their equalizer and choose
+$v:W\to E$. The equalizer identity for $iev$ gives $evi=1$, so $e$
+is an isomorphism. Thus $W_0$ is initial. Applying this argument in
+$(V\downarrow U)$ constructs $PV$.
+
+Lemma~\ref{fresh-abd-lemma-injectives} says that $U$ preserves injectives.
+Since $\A$ has enough injectives, the adjoint injective test proves
+that $P$ is exact. If $G$ generates $\A_0$, the adjunction and
+faithfulness of $U$ show that $PG$ generates $\A$. Filtered colimits
+are exact by Lemma~\ref{fresh-abd-lemma-exact-nerves}; hence $\A$ is Grothendieck.
+The total categories are Grothendieck module categories. They admit
+unbounded K-injective resolutions \citep[Tag 079P]{Stacks}.
+
+For any additive adjunction $L\dashv R$ with $L$ exact,
+\[
+ \Hom^\bullet(Z,RI)=\Hom^\bullet(LZ,I)
+\]
+is acyclic if $Z$ is acyclic and $I$ is K-injective. Apply this to
+$Pv_{n!}\dashv v_n^*U$, to $r_{n!}\dashv r_n$, and to
+$r_n^{\mathrm o}\dashv r_{n*}^{\mathrm o}$. At level zero,
+$v_{0!}$ means the identity. This also verifies directly the
+criterion of Stacks, Tag 08BJ.
+\end{proof}
+\begin{lemma}\label{fresh-abd-lemma-unbounded-product}
+A morphism of double complexes of abelian groups with horizontal cochain degree $n\geq0$ which is a quasi-isomorphism on every fixed-$n$ internal complex induces a quasi-isomorphism on product total complexes. Here the internal degree may range through all integers.
+\end{lemma}
+\begin{proof}
+Quotient by the subcomplex of horizontal degrees $>b$. A finite filtration shows that the resulting finite-column total map is a quasi-isomorphism. As $b$ increases the transition projections are surjective in every total degree and their inverse limit is the product total. For such a tower $(V_b)$ the map $1-S$ on $\prod_b V_b$ is degreewise surjective: choose a first coordinate and successively lift along the surjections to solve $(1-S)x=y$. Its kernel is the inverse limit. Hence that limit represents $\Cone(1-S)[-1]$. Products of abelian groups are exact; applying the cone description to the maps of finite-column totals proves the claim. This argument concerns the products of abelian groups after applying Hom.
+\end{proof}
+
+The proof of Lemma~\ref{fresh-abd-lemma-mixed-model} also works for arbitrary
+K-injective second representatives: evaluation preserves K-injectives
+by Lemma~\ref{fresh-abd-lemma-unbounded-adjoints}, and so does $v_n^*U$.
+The levelwise quasi-isomorphisms between the resulting K-injectives
+are homotopy equivalences. Thus the same mixed model computes the
+unbounded derived functor.
+\begin{proof}[Unbounded mixed comparison]
+For a module $M$ set $D_{-1}(M)=M$ and
+\[
+ D_n(M)=Pv_{n!}v_0^*UM \qquad(n\geq0),
+\]
+where the two vertices on the right are vertices of $[n]$. For every coefficient $F$, adjunction identifies $\Hom_\A(D_n(M),F)$ with $C^n(M,F)$. The cofaces, degeneracies and augmentation of $C^\bullet$ therefore define an augmented simplicial object $D_\bullet(M)$ by Yoneda. Its construction is functorial in $M$.
+
+For any $J\in\A_0$ the complex $\Hom_{\A_0}(UD_\bullet(M),J)$ is exactly the augmented cochain complex $C^\bullet(M,QJ)$, including degree $-1$. The homotopy in Lemma~\ref{fresh-abd-lemma-contraction} uses only evaluation, ordinal degeneracy and a scalar sign. Its formula is natural both in $M$ and in $J$. By Yoneda in $J$ it gives a contraction of the augmented chains $UD_\bullet(M)$ that is natural in $M$. This last naturality lets us apply it to every term of an arbitrary complex $E$ without making separate choices of splittings.
+
+Form the direct-sum total $D(E)$ from $D_n(E^p)$ in degree $p-n$. On that summand use the differential $(-1)^n(d_E+\partial_n)$, with $\partial_n$ the horizontal alternating boundary for $n\geq1$ and zero at $n=0$. There is an augmentation $D(E)\to E$. After applying $U$ its augmented total is contractible. Indeed, on horizontal degree $n$ multiply the horizontal homotopy for the ordinary boundary by $(-1)^{n+1}$. Its horizontal anticommutator with the signed boundary is the identity, and its vertical anticommutator vanishes since the unsigned homotopy commutes with $d_E$ and raises $n$ by one. The same formulas hold at the augmented term. The homotopy takes each direct summand to a single summand and so is defined in every total degree. Exact conservativity of $U$ proves that $D(E)\to E$ is a quasi-isomorphism.
+
+Choose any K-injective resolution $F\to I$ in $\A$. The adjunctions and the signs defining $D(E)$ give
+\[
+ \Hom^\bullet_\A(D(E),I)
+ =\Tot_\Pi\bigl(\Hom^\bullet_{\A_n}(v_0^*UE,v_n^*UI)\bigr)_{n\ge0}.
+\]
+Indeed Hom exchanges the direct sum with the product, the internal sign in Hom degree $r$ is $-(-1)^{r+n}=-(-1)^{r-n}$, and passing from column $n$ to $n+1$ has coefficient $-(-1)^r(-1)^{n+1}=(-1)^{r-n}$. These give exactly \eqref{fresh-abd-eq-product-total}. The derived-limit lemma and Lemma~\ref{fresh-abd-lemma-unbounded-adjoints} identify this complex with the mixed right side of \eqref{fresh-abd-eq-kappa}. Precomposition by $D(E)\to E$ is precisely \eqref{fresh-abd-eq-kappa-model}, with only its zeroth component nonzero. It is a quasi-isomorphism by K-injectivity of $I$. This proves the mixed assertion for arbitrary $E,F$.
+\end{proof}
+
+\subsection{The two unbounded ordinary comparisons}
+For a complex $E$, form $P(E)$ from the simplicial resolution of
+Proposition~\ref{fresh-abd-proposition-first-resolution}, placing
+$P_n(E^p)$ in degree $p-n$. Its internal and horizontal differentials
+on column $n$ are
+\[
+ (-1)^n d_E,\qquad (-1)^n\partial_n.
+\]
+The augmentation $P(E)\to NE$ is a quasi-isomorphism. Indeed, at a
+fixed level the operation appending the last vertex, without an
+additional sign in this total convention, satisfies
+$dH+Hd=1-j\epsilon$. This follows from
+$\partial s=s\partial+(-1)^{n+1}$ and the naturality of $s$ in $E$.
+Each direct summand goes to one summand; the homotopy is therefore
+defined for all unbounded complexes.
+
+Choose a K-injective representative $I$ of $F$ and a K-injective
+replacement $NI\to J$ in $\B$. Lemma~\ref{fresh-abd-lemma-unbounded-adjoints}
+makes both sides of
+\[
+ v_n^*UI\longrightarrow r_nJ
+\]
+K-injective. This quasi-isomorphism is therefore a homotopy equivalence.
+Adjunction identifies the $n$th column of
+$\Hom^\bullet_\B(P(E),NI)$ with
+$\Hom^\bullet_{\A_n}(v_0^*UE,v_n^*UI)$.
+The corresponding column with $J$ in the target is
+$\Hom^\bullet_{\A_n}(v_0^*UE,r_nJ)$; the map between them is a
+quasi-isomorphism. Lemma~\ref{fresh-abd-lemma-unbounded-product} compares their
+product totals. The total with $J$ computes
+$\RHom_\B(NE,NF)$.
+
+The internal Hom sign is
+$-(-1)^{r+n}=-(-1)^{r-n}$, and passage to the next cosimplicial
+column has coefficient $-(-1)^r(-1)^{n+1}=(-1)^{r-n}$.
+Thus the source total is precisely \eqref{fresh-abd-eq-product-total}.
+Precomposition with $P(E)\to NE$ puts an equivariant Hom family in
+column zero and has zero higher components. The mixed
+Theorem~\ref{fresh-abd-theorem-mixed} therefore identifies the resulting map
+with the canonical first comparison \eqref{fresh-abd-eq-chi-first}.
+
+For the second nerve, apply
+Proposition~\ref{fresh-abd-proposition-second-resolution} to the complex $I$,
+and form
+\[
+ V(I)^r=\prod_{n\geq0}R^n(I)^{r-n},\qquad
+ d=d_I+(-1)^q\delta
+ \quad\text{on bidegree }(q,n).
+\]
+Products in $\B^{\mathrm o}$ are levelwise because of goodness.
+The prepend-zero contraction commutes with $d_I$; multiplying it by
+$(-1)^q$ gives a contraction of the augmented total at every level.
+Each output uses one input coordinate, so the homotopy is defined on
+the full product. Hence $N^{\mathrm o}I\to V(I)$ is a quasi-isomorphism.
+
+Every column $r_{n*}^{\mathrm o}(v_n^*UI)$ is K-injective.
+There are two useful ways to verify that $V(I)$ is K-injective.
+First, for an acyclic $Z$, its Hom complex into $V(I)$ is the product
+total of the acyclic Hom complexes into these columns, and
+Lemma~\ref{fresh-abd-lemma-unbounded-product} applies. Second, truncate at
+cosimplicial degree $b$. The finite total is K-injective by cones;
+the projections form a degreewise split-surjective tower.
+Its limit is K-injective by Stacks, Lemma 13.31.8, Tag 070G.
+Neither argument assumes exact products of arbitrary sheaves.
+
+To verify the Hom signs, the component of a map from $Z^p$ to
+bidegree $(q,n)$ is multiplied by $(-1)^{np}$ in its identification
+with the Hom double complex. The internal differential then has
+the prescribed Hom sign, and the horizontal sign is $(-1)^{q-p}$.
+For $Z=N^{\mathrm o}E$, evaluation adjunction identifies this complex
+with \eqref{fresh-abd-eq-product-total}. The factor is $1$ in column zero.
+Thus the canonical augmentation is again the one in
+Theorem~\ref{fresh-abd-theorem-mixed}, proving \eqref{fresh-abd-eq-chi-second}.
+
+\begin{proof}[Conclusion of Theorem~\ref{fresh-abd-theorem-ordinary}]
+The preceding arguments prove both comparisons for arbitrary
+unbounded $E,F$. Taking degree-zero cohomology and using shifts gives
+full faithfulness. The module Ext assertions follow separately from
+Corollary~\ref{fresh-abd-corollary-Ext}; exactness gives all boundedness restrictions.
+\end{proof}
+\begin{proof}[Proof of Theorems~\ref{fresh-abd-theorem-ordinary} and~\ref{fresh-abd-theorem-mixed}]
+Section~\ref{fresh-abd-sec-unbounded-both} proves both ordinary comparisons and full faithfulness. For modules and injective second coefficients, Corollary~\ref{fresh-abd-corollary-Ext} gives the stated Ext computation.
+
+The same section proves the mixed isomorphism, with the product model \eqref{fresh-abd-eq-product-total} and the specified augmentation. It remains to prove the spectral sequence. Take a module
+$M$ in degree zero and an injective
+resolution $F\to I^\bullet$ starting in
+degree zero. The double complex is now
+\[
+ G^{q,n}=\Hom_{\A_n}(v_0^*UM,v_n^*UI^q),
+ \qquad q,n\geq0.
+\]
+Exactness of $v_n^*U$ and
+Lemma~\ref{fresh-abd-lemma-injectives} make
+$v_n^*UF\to v_n^*UI^\bullet$ an injective
+resolution. Internal cohomology in degree
+$q$ is therefore exactly the Ext group
+in \eqref{fresh-abd-eq-spectral}. The first-quadrant
+filtration has finitely many terms in
+each total degree, hence converges to
+the cohomology of its total complex.
+The mixed comparison identifies this
+cohomology with $\Ext^{n+q}_{\A}(M,F)$.
+The horizontal differential on the
+internal degree-$q$ cohomology is
+$(-1)^q\delta$, by
+\eqref{fresh-abd-eq-product-total}. Its cofaces
+are induced by \eqref{fresh-abd-eq-C-action},
+giving exactly the stated $d_1$.
+\end{proof}
+\section{The essential images in the unbounded categories}
+
+We first lift bounded-below objects using their truncations. Free extension and induction then give left adjoints to both unbounded nerves. An upper cohomological bound on their composites with the nerves identifies the units one degree at a time.
+
+\begin{lemma}[Lifting a finite cohomology extension]
+\label{fresh-abd-lemma-essential-image}
+Let $\Phi:\A\to\mathcal D$ be exact and suppose its
+functor $D^b(\A)\to D^b(\mathcal D)$ is fully faithful.
+Then its essential image consists exactly of the
+bounded complexes whose cohomology objects belong
+to the abelian essential image of $\Phi$.
+\end{lemma}
+\begin{proof}
+Exactness gives $H^r(\Phi E)=\Phi H^r(E)$,
+which proves necessity. For sufficiency,
+induct on the finite number of nonzero
+cohomology objects of $K$. If this number
+is zero, $K=0$ in the derived category.
+If it is one, smart truncations identify
+$K$ with its sole cohomology object in
+the appropriate shift, which is in the
+image. For the induction step, let $b$
+be the largest nonzero cohomological
+degree. The truncation triangle is
+\[
+ L=\tau_{\leq b-1}K\longrightarrow K
+ \longrightarrow H^b(K)[-b]\xrightarrow{\delta}L[1].
+\]
+By induction choose $A\in D^b(\A)$
+with $\Phi A\simeq L$, and write
+$H^b(K)[-b]\simeq\Phi C$ with
+$C=M[-b]$. Full faithfulness lifts
+the connecting morphism to
+$\widetilde\delta:C\to A[1]$.
+Set $E=\Cone(\widetilde\delta)[-1]$.
+It has bounded cohomology by its
+triangle, so $E\in D^b(\A)$.
+
+For precision about the connecting
+sign, represent $\widetilde\delta$
+by a bounded roof
+$C\xleftarrow{\sim}C'\longrightarrow A[1]$.
+Replace $C$ by $C'$ and use the same
+letter for the new representative.
+Then
+\[
+ E^r=A^r\oplus C^r,\qquad
+ d_E(a,c)=(d_Aa-\widetilde\delta c,d_Cc).
+\]
+Let $i:A\to E$ be inclusion. Projection
+$\Cone(i)\to C$ is a quasi-isomorphism:
+its kernel is the cone of $\id_A$,
+which is contractible. It has the
+cochain section
+\[
+ c\longmapsto((0,c),\widetilde\delta c).
+\]
+The cochain identity follows from
+$d_A\widetilde\delta+
+\widetilde\delta d_C=0$.
+The final projection
+$\Cone(i)\to A[1]$ composed with
+this section is $\widetilde\delta$.
+Thus the distinguished triangle is
+$A\to E\to C\xrightarrow{\widetilde\delta}A[1]$
+with the specified positive connecting
+map. Applying $\Phi$ identifies this
+triangle with the truncation triangle
+of $K$, giving $\Phi E\simeq K$.
+This completes the finite induction.
+\end{proof}
+
+\begin{proof}[The bounded-below case of Theorem~\ref{fresh-abd-theorem-images}]
+For either exact nerve $N'$, Lemma~\ref{fresh-abd-lemma-essential-image} applies on bounded complexes by Theorem~\ref{fresh-abd-theorem-ordinary}. Now let $K$ be bounded below by $l$ and suppose all its cohomology objects are in the abelian image. For each $n\ge l$ the bounded assertion lifts $\tau_{\le n}K$ to $E_n$ in $D^b(\A)$. These lifts have cohomology in $[l,n]$, since the exact nerve reflects zero objects by evaluation at level zero. Full faithfulness lifts the transition maps uniquely. Take their mapping telescope, the cone of identity minus the shift on $\bigoplus_n E_n$. Coproducts are exact here, and the identity minus shift on a countable direct sum is injective in each cohomological degree. Thus the cohomology of the telescope is the direct limit of the cohomologies and vanishes below $l$. The nerve preserves coproducts and triangles, so it carries this telescope to that of $\tau_{\le n}K$, canonically isomorphic to $K$ by the same argument on cohomology. Necessity follows from exactness.
+\end{proof}
+
+\begin{proposition}[Left adjoints to both unbounded nerves]\label{fresh-abd-proposition-diagram-unbounded-images}
+Both nerves have left adjoints on the unbounded derived categories.
+\end{proposition}
+\begin{proof}
+Write $P$ for induction as in Lemma~\ref{fresh-abd-lemma-unbounded-adjoints}.
+For a second-total complex $Z$, put $L_nZ=Pv_{n!}Z_n$. Its defining adjunction gives
+\[
+ \Hom_\A(L_nZ,F)=\Hom_{\A_n}(Z_n,v_n^*UF)
+\]
+for modules. The cosimplicial operations on the right supply simplicial maps on the left by Yoneda. Use the signed direct-sum total of Section~\ref{fresh-abd-sec-unbounded-both} to define $LZ$. Each column is exact as a functor of $Z$. The subcomplex with horizontal indices at most $b$ has a finite filtration by shifted columns, and the total is the exact filtered union of these subcomplexes. Thus $L$ preserves quasi-isomorphisms. For a K-injective $I$ in $\A$, the evaluation adjunction for $V(I)$ from the second ordinary comparison gives
+\[
+ \Hom^\bullet_\A(LZ,I)=\Hom^\bullet_{\B^{\mathrm o}}(Z,V(I))
+\]
+with the sign $(-1)^{np}$ of that comparison. This gives the left adjoint to $N^{\mathrm o}$.
+
+For a first-total complex $K$, let $r_{i!}$ be free extension from level $i$ as in Lemma~\ref{fresh-abd-lemma-evaluation-adjoints}. Form its augmented bar resolution. In horizontal degree $n$ the summands of the resolution are
+\[
+ r_{i_n!}\,X(\gamma)^*K_{i_0},\qquad
+ [i_0]\longrightarrow\cdots\longrightarrow[i_n],\quad
+ \gamma:[i_0]\longrightarrow[i_n].
+\]
+The first face uses the transition of $K$, the internal faces compose two arrows, and the last uses free extension along the last arrow. Identities give the degeneracies. At level $j$ a summand carries an additional arrow $[i_n]\to[j]$. Appending this arrow to the string and placing $\id_{[j]}$ in the final position gives a contracting extra degeneracy. It also gives the section in augmented degree $-1$. As in Proposition~\ref{fresh-abd-proposition-first-resolution}, the signed contraction commutes with the internal differential before the total signs are inserted. The signed direct-sum total therefore resolves $K$.
+
+Replace $r_{i_n!}W$ in this formula by $Pv_{i_n!}W$, where $W=X(\gamma)^*K_{i_0}$. The faces and degeneracies transpose uniquely using
+\[
+ \Hom_{\B}(r_{i!}W,NF)=\Hom_{\A_i}(W,v_i^*UF)
+   =\Hom_\A(Pv_{i!}W,F).
+\]
+Call the signed direct-sum total $L'K$. Its columns preserve quasi-isomorphisms by exactness of pullback, $P$, the final-vertex left adjoints, and coproducts. The finite-column filtration again shows that $L'$ descends to derived categories. To check derived adjunction take a K-injective $I$ in $\A$ and a K-injective replacement $NI\to J$ in $\B$. Every map $v_i^*UI\to r_iJ$ is a homotopy equivalence of K-injectives. In the Hom out of a bar column the resulting comparison is a product of homotopy equivalences of complexes of abelian groups, one per string. Lemma~\ref{fresh-abd-lemma-unbounded-product} compares their product totals. The total for $NI$ is $\Hom^\bullet_\A(L'K,I)$ by the displayed identity, while the total for $J$ is Hom from the bar resolution of $K$ into $J$. The latter computes $\RHom_\B(K,NI)$. This natural comparison gives the left adjoint to $N$.
+\end{proof}
+
+\begin{proof}[The unbounded case of Theorem~\ref{fresh-abd-theorem-images}]
+Let $\Phi$ be either nerve and $L$ its derived left adjoint. Since $\Phi$ is $t$-exact, $L$ carries $D^{\le a}$ into $D^{\le a}$: test against all objects in $D^{\ge a+1}$ by adjunction. The same upper bound therefore holds for $\Phi L$. Full faithfulness identifies the essential image with the objects on which the unit $K\to\Phi LK$ is an isomorphism.
+
+Suppose the cohomology modules of $K$ are in the abelian image. Each $\tau_{\ge a}K$ has this property and belongs to the established bounded-below image. In the natural square comparing the units of $K$ and $\tau_{\ge a}K$, the fibres of the vertical arrows are $\tau_{<a}K$ and $\Phi L\tau_{<a}K$. Both have cohomology only in degrees $\le a-1$. For each fixed $r$ choose $a<r$. Both vertical arrows then induce isomorphisms on $H^r$, and the unit of the truncation is already an isomorphism. This proves the assertion in all degrees. The converse follows from exactness.
+
+For the vertex formulation one can check directly on modules. In the first total category write $\lambda_n:v_n^*M_0\to M_n$ for the last transition. If these are invertible, transport the first transition $s^*M_0\to M_1$ by $\lambda_1^{-1}$ to obtain an action on $M_0$. Pulling to $X_2$ shows its composite on edges $(0,1),(1,2)$ equals the action on $(0,2)$ by the transition composition rule. The repeated vertex gives the unit. More generally for any $\alpha:[m]\to[n]$ transport its transition by $\lambda_m,\lambda_n$. The resulting map is the action along $(\alpha(m),n)$, since the composite from the final vertex of $[m]$ selects vertex $\alpha(m)$. Thus the $\lambda_n$ give an isomorphism $NM_0\simeq M$. In the second total category transport $M_1\to t^*M_0$ by the inverse of $M_1\to s^*M_0$. The same composition on $X_2$ gives its cocycle, and every transported transition is the action on $(0,\alpha(0))$. This gives $M\simeq N^{\mathrm o}M_0$. The required vertex maps are identities on actual nerves. Applying this argument to cohomology proves both vertex tests, since all transition pullbacks are exact. Evaluation at zero reflects all cohomological bounds.
+\end{proof}
+\section{Canonical base change on final-vertex coefficients}
+\begin{lemma}[Base change on final-vertex coefficients]\label{fresh-abd-lemma-diagram-restricted-mate}
+Let $p_{a,r}:X_{a+r}\to X_a$ retain the initial $a+1$ vertices, and let $\alpha:[a]\to[b]$ preserve the last vertex. Extend it by $r$ new final vertices to $\alpha^{+r}:[a+r]\to[b+r]$. The canonical base-change map in the prefix square is an isomorphism on every coefficient $v_{a+r}^*J$ pulled back from the final vertex. In particular the map in \eqref{fresh-abd-eq-two-sided} is an isomorphism on $v_n^*J$ for every module $J$ on $X_0$, even under the one-sided hypothesis alone.
+\end{lemma}
+\begin{proof}
+Write $T=UQ=s_*t^*$. We show that the canonical map
+\[
+ X(\alpha)^*p_{a,r*}v_{a+r}^*J \longrightarrow
+   p_{b,r*}X(\alpha^{+r})^*v_{a+r}^*J
+\]
+identifies both sides with $v_b^*T^rJ$. For $r=1$, the isomorphism $v_a^*TJ\to p_{a,1*}v_{a+1}^*J$ is \eqref{fresh-abd-eq-one-sided} on $t^*J$, and is the defining equality for $a=0$. Its adjoint is the last-edge evaluation $\epsilon_{a,a+1}$. Pull it back along $\alpha^+$: last-vertex preservation makes that pullback $\epsilon_{b,b+1}$. Thus the square between the two evaluations and the canonical base-change arrow commutes by adjunction. Both evaluations are isomorphisms before taking adjoints, so this proves the assertion for one added vertex. For $r>1$ factor each prefix projection into its last deletion followed by the shorter prefix. Base-change mates for a composite of squares are the composites of the mates, by the two successive adjunctions. The one-step assertion for $\alpha^{+(r-1)}$ replaces the last pushforward on each side by the preceding final-vertex pullback of $TJ$. Apply the induction hypothesis to that coefficient and $r-1$. For the final assertion take $a=0$, $b=1$, with $\alpha$ selecting vertex $1$, and $r=n$. The extended map omits vertex zero, giving exactly \eqref{fresh-abd-eq-two-sided}. The constructions apply degree by degree to any complex.
+\end{proof}
+
+The lemma also gives a levelwise consequence for any K-injective first-total representative $J$ of an object in the image of $N$. The maps $v_n^*J_0\to J_n$ are quasi-isomorphisms between K-injectives by Lemma~\ref{fresh-abd-lemma-unbounded-adjoints}. They are homotopy equivalences. Naturality of the mate thus implies that \eqref{fresh-abd-eq-two-sided} on $J_n$ is a homotopy equivalence, since additive functors preserve chain homotopies. This is one way to compare the right adjoint of $N$ with a split endpoint resolution. This coefficient restriction does not assert the unrestricted two-sided axiom.
+
+\section{A second proof of the unbounded essential images}
+This argument is independent of the explicit bar constructions of the
+derived left adjoints. It is useful when a product-preserving enhanced
+embedding is available.
+
+\begin{lemma}[Derived products]\label{fresh-abd-lemma-derived-products}
+Both derived nerves preserve arbitrary products and coproducts.
+\end{lemma}
+\begin{proof}
+Coproducts are degreewise in Grothendieck derived categories
+\citep[Tag 07D9]{Stacks}, so the assertion follows from exactness
+and ordinary coproduct preservation. For $N$, evaluation on $\B$
+is right adjoint to the exact $r_{n!}$, and $v_n^*U$ is right
+adjoint to the exact $Pv_{n!}$. Their derived functors preserve products.
+Since $r_nN=v_n^*U$ and evaluations detect quasi-isomorphisms,
+the map
+\[
+ N\Bigl(\prod_\lambda E_\lambda\Bigr)\longrightarrow
+ \prod_\lambda NE_\lambda
+\]
+is an isomorphism.
+
+For $N^{\mathrm o}$, choose K-injective representatives $I_\lambda$.
+Their degreewise product $I$ is K-injective and computes the derived
+product \citep[Lemma 13.31.5, Tag 070G]{Stacks}. Every constituent
+functor of $V$ preserves products: $U$ and $v_n^*$ do so by goodness,
+$r_{n*}^{\mathrm o}$ is a right adjoint, and products can be rearranged.
+Consequently
+\[
+ V\Bigl(\prod_\lambda I_\lambda\Bigr)
+ \simeq\prod_\lambda V(I_\lambda).
+\]
+The left side resolves $N^{\mathrm o}I$, while the right side is
+K-injective and computes the derived product of the second nerves.
+This proves the claim without assuming that second-total evaluation
+preserves K-injectives.
+\end{proof}
+
+\begin{lemma}[Cohomological image from a left adjoint]
+\label{fresh-abd-lemma-relative-cogenerator}
+Let $j:\mathcal C\to\mathcal E$ be an exact fully faithful functor
+between Grothendieck abelian categories. Suppose its canonical enhanced
+derived functor is fully faithful and preserves products and coproducts;
+suppose
+\[
+ \Ext_{\mathcal E}^q(jM,jI)=0
+ \quad(q>0,\ M\in\mathcal C,\ I\text{ injective in }\mathcal C);
+\]
+and suppose the class $\mathcal T$ of complexes with cohomology in
+$j\mathcal C$ is closed under cones. Then $\mathcal T$ is exactly
+the derived essential image.
+\end{lemma}
+\begin{proof}
+The stable derived enhancements are presentable
+\citep[Proposition 1.3.5.21]{LurieHA}. An exact functor preserves
+all colimits if it preserves coproducts, and dually all limits if
+it preserves products \citep[Proposition 1.4.4.1(2)]{LurieHA}.
+The enhanced $j$ is therefore accessible and limit-preserving.
+The adjoint functor theorem supplies a left adjoint $L$
+\citep[Corollary 5.5.2.9(2)]{LurieHTT}. It is exact because left
+adjoints between stable categories preserve finite colimits.
+
+For $K\in\mathcal T$ and injective $I$, we claim
+\begin{equation}\label{fresh-abd-eq-relative-cogenerator}
+ \Hom_{D(\mathcal E)}(K,jI[-r])
+ \simeq\Hom_{\mathcal E}(H^rK,jI).
+\end{equation}
+T-structure orthogonality removes $\tau_{\le r-1}K$ and its shift
+from the source. Write $K_m=\tau_{\le m}\tau_{\ge r}K$.
+Finite Postnikov induction and the Ext vanishing give
+\[
+ \Hom(K_m,jI[-r])=\Hom(H^rK,jI),
+\]
+and for $m\ge r+1$,
+\[
+ \Hom(K_m[1],jI[-r])=\Hom(H^{r+1}K,jI).
+\]
+Both inverse systems are eventually constant. Exact filtered colimits
+give $\tau_{\ge r}K=\operatorname{hocolim}_mK_m$.
+The Hom exact sequence for a sequential homotopy colimit has zero
+$\lim^1$ term here; this proves \eqref{fresh-abd-eq-relative-cogenerator}
+\citep[Section 13.33, especially Tag 0949]{Stacks}.
+
+For $K\in\mathcal T$ take the unit triangle
+\[
+ K\longrightarrow jLK\longrightarrow Z\longrightarrow K[1].
+\]
+Full faithfulness gives $Lj\simeq1$, hence $LZ=0$.
+Closure under cones gives $Z\in\mathcal T$. By adjunction and
+\eqref{fresh-abd-eq-relative-cogenerator},
+\[
+ 0=\Hom(Z,jI[-r])=\Hom_{\mathcal E}(H^rZ,jI).
+\]
+Write $H^rZ=jM_r$. Full faithfulness gives
+$\Hom_{\mathcal C}(M_r,I)=0$ for every injective $I$.
+Enough injectives imply $M_r=0$, so $Z=0$. This proves sufficiency;
+necessity follows from exactness.
+\end{proof}
+
+Apply the lemma to the two nerves. Theorem~\ref{fresh-abd-theorem-ordinary}
+gives full faithfulness and relative Ext vanishing;
+Lemma~\ref{fresh-abd-lemma-derived-products} gives the product conditions.
+The vertex descriptions make the cohomological classes closed under
+cones, because the vertex inverse images are exact.
+This proves Theorem~\ref{fresh-abd-theorem-images} again.
+The only truncation limit used is a homotopy colimit of bounded
+upper truncations of a bounded-below object. No left-completeness
+assumption occurs; indeed a Grothendieck derived category need not
+be left complete \citep[Warning 1.3.5.22]{LurieHA}.
+
+
+\endgroup
+
+
+\paragraph{Additional bounded human-source comparison.}
+The corresponding classical constructions are due to Luc Illusie,
+\emph{Complexe cotangent et d\'eformations II}, VI 8.1--8.4
+\citep{C5B33IllusieII1972}. The actual supplied-edition reading covers
+VI 8.1.1--8.4.4 and 8.4.6--8.4.8.2, with every displayed proof in those
+ranges. Proposition 8.1.6 leaves its proof to the reader, and the proof
+of 8.3.3 is described as analogous to 8.3.2. Theorems 8.4.2 and 8.4.8
+are stated for \(E\in D^-\), \(F\in D^+\), and Corollary 8.4.2.1
+gives the essential-image criterion on \(D^b\). The complete explicit
+proofs above supply the unbounded assertions. The supplied corrected
+French transcript is an AI-produced edition whose README marks Volume
+II as not yet checked; it is distinguished from the subscription
+original and is not represented as an inspected original scan.

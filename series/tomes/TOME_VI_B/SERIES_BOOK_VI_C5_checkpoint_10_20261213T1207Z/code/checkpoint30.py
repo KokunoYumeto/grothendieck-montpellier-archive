@@ -1,0 +1,106 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import csv,json,hashlib,shutil,zipfile,re
+import fitz
+H=Path('/tmp/SERIES_BOOK_VI');ROOT=H/'deliverables/SERIES_BOOK_VI';B=ROOT/'TOME_VI_B'
+NOW=datetime.now(timezone.utc);STAMP=NOW.isoformat()
+assert NOW>=datetime.fromisoformat('2026-12-11T00:25:34.810542+00:00'),'Regular checkpoint time has not arrived'
+ZIP=H/'SERIES_BOOK_VI_checkpoint_30.zip';assert not ZIP.exists(),'Immutable checkpoint already exists'
+R=B/'records/checkpoint30';R.mkdir(parents=True,exist_ok=True)
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def js(p,x):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
+def rows(n):
+ with (B/n).open() as f:return list(csv.DictReader(f,delimiter='\t'))
+
+ARR=B/'records'
+hist=ROOT/'records/checkpoint_outgoing';hist.mkdir(parents=True,exist_ok=True)
+old=ROOT/'SERIES_BOOK_VI_checkpoint_29_out.md'
+if old.exists():shutil.move(old,hist/old.name)
+inv=rows('INVENTORY.tsv');original=[r for r in inv if r['source']=='index'];registry=rows('RESULTS_REGISTRY.tsv');tiers=rows('SOURCE_TIERS.tsv')
+dec=[r for r in original if r['status'] and not r['status'].startswith('open')];op=[r for r in original if r['status'].startswith('open')]
+
+ideas=[x for x in inv if x['source']=='idea']
+idone=sum(bool(x['status']) for x in ideas)
+left=sum(not x['status'] for x in original)
+assert len(ideas)==106 and len(original)==4623 and len(op)==4 and len(registry)==17
+assert len(inv)==4729+len(tiers)
+snap={x['row_id']:x for x in rows('records/PROGRESS_REVIEW_21_ROW_STATES.tsv')}
+review=json.loads((ARR/'PROGRESS_REVIEW_21.json').read_text())
+assert sha(ARR/'PROGRESS_REVIEW_21_ROW_STATES.tsv')==review['snapshot_sha256']
+pdfs={}
+for name in ['TOME.pdf','TOME_WITH_HIS_TEXT.pdf']:
+ p=B/name
+ with fitz.open(p) as doc:pdfs[name]=dict(pages=len(doc),sha256=sha(p),size=p.stat().st_size)
+parts=['galois29/GALOIS','stable30/STABLE','fibrations30/FIBRATIONS','spectral30/SPECTRAL']
+for f in ['hot30/HOT']:
+ if (ARR/(f+'_RECEIPT.json')).exists():parts.append(f)
+new={k:v for f in parts for k,v in json.loads((ARR/(f+'_RECEIPT.json')).read_text())['original_changes'].items()}
+visual=json.loads((ARR/parts[-1].split('/')[0]/'PRODUCTION.json').read_text())
+assert len(new)==len(dec)+idone+len(op)-3-1229
+assert all(any(x['row_id']==z['row'] and x['status']==z['status'] and x['source_id']==k and x['printed_label']==z['label'] for x in inv) for k,z in new.items())
+delta={x['source_id'] for x in original+ideas if x['status']!=snap[x['row_id']]['status']}
+assert delta=={k for f in parts if f not in review['receipts'] for k in json.loads((ARR/(f+'_RECEIPT.json')).read_text())['original_changes']}
+ids='\n'.join('- '+k+' — '+u['status']+' ('+u['label']+').' for k,u in new.items())
+audit=json.loads((B/'build/BUILD_AUDIT.json').read_text())
+assert audit['typesetting_log_gate'] and all(pdfs[k+'.pdf']['sha256']==v['pdf_sha256'] for k,v in audit['final'].items())
+check=(B/'build/tome_done_checkpoint30.txt').read_text()
+nrefs=len(rows('LITERATURE.tsv'));nlib=len(rows('LIBRARY_LINKS.tsv'));nsi=len(rows('INTEGRATION_LINKS.tsv'))
+assert all(visual['after'][k]['pdf_sha256']==pdfs[k+'.pdf']['sha256'] for k in audit['final'])
+assert all(visual['reviewed'][k]['length']==pdfs[k+'.pdf']['pages'] for k in audit['final'])
+st=f"{len(dec)} décisions sur 4 623 entrées, quatre questions explicitement ouvertes et {left} entrées à examiner. {idone} idées placées sur les 106 du périmètre corrigé. {len(tiers)} énoncés numérotés et {nrefs} références. Les deux éditions ont "+' et '.join(str(x['pages']) for x in pdfs.values())+' pages.'
+
+out=f"""# SERIES_BOOK_VI — point 30
+
+{STAMP}. **Tome B incomplet. La rédaction se poursuit.** {(R/'telegram_summary.txt').read_text().strip()}
+
+## Décisions depuis le point 29
+
+{len(new)} entrées ont changé de statut, dont {len(new)-1} décisions et une question résolue en partie. Les trois questions déjà ouvertes restent inscrites. Depuis la revue 21, {len(delta)} lignes ont changé de statut. Les variantes de preuves et améliorations sans nouvelle attribution ne comptent pas dans le total.
+
+{ids}
+
+## Résultats et contrôles
+
+{(R/'supplement.txt').read_text().strip() if (R/'supplement.txt').exists() else ''}
+
+## Questions encore utiles
+
+Le télégramme 005 corrige les demandes antérieures. Le numéro 27 est retenu pour FINMON et la section 22 est identifiée par l’ordre des sources. Nous retirons la demande portant sur le titre attribué à Isbell en 1974. Pour McDuff, l’article de Topology 18 (1979) reste à confronter directement. Pour B-00208, un critère intrinsèque de réalisation par une catégorie finie ou par un monoïde fini serait utile. Pour B-00452, il manque un argument pour TC ⊆ C ∩ W sous les cinq hypothèses lorsque les intervalles forment une classe propre. Pour B-01735, une autre démonstration de XVI 3.6 utilisant seulement la factorisation intrinsèque ferait avancer la question. Pour E:GALOIS:B.14, une preuve de non-annulation dans l’une des deux lignes du théorème 8.57 pour tout spectre à transition finie, ou un exemple propre de ce type, déciderait la question restante.
+
+## État
+
+{st} La revue suivante est prévue vers 0 h 46 UTC. Le tome A reste fermé.
+"""
+name='SERIES_BOOK_VI_checkpoint_30_out.md'
+(ROOT/name).write_text(out);(H/name).write_text(out)
+prior=(B/'REPORT.md').read_text()
+(B/'REPORT.md').write_text('INCOMPLETE\n\n'+out+f"""
+
+## Technical record
+
+The newly numbered statements and their exact dependencies are in the individual receipts and comparison records. The comparisons with previous statements and the original checks are in {', '.join('records/'+f.split('/')[0] for f in parts)} and the associated independent proof directories. All typographical and annotation checks concern the actual editions. The two editions have {nsi} integration marks each and {nlib} source links in the register. The inventory remains incomplete.
+
+"""+check+'\n\n'+json.dumps(audit['before_final_passes'],indent=2)+'\n'+json.dumps(audit['final'],indent=2)+'\n\n'+prior.removeprefix('INCOMPLETE').strip()+'\n')
+for p in [ROOT/'PROGRESS_LEDGER.md',B/'PROGRESS_LEDGER.md']:
+ with p.open('a') as f:f.write('\n## Scheduled checkpoint 30 — '+STAMP+'\n\n'+(R/'telegram_summary.txt').read_text()+'\n'+st+' Continue B. Next review about 00:46 UTC.\n')
+receipt={'prepared_at':STAMP,'pdfs':pdfs,'original_decisions':len(dec),'original_open':len(op),'original_pending':left,'ideas_pending':106-idone,'inventory_rows':len(inv),'numbered':len(tiers),'registry':17,'bibliography':len(rows('LITERATURE.tsv')),'visual_review':visual,'completion_check':check,'new_original_ids':list(new),'whole_tome_complete':False,'independent_check_events_and_other_events':len(rows('CHECK_EVENTS.tsv'))}
+js(R/'VALIDATION.json',receipt)
+q=ROOT/'CHECKPOINT_MANIFEST.json'
+if q.exists():shutil.copy2(q,ROOT/'records'/'CHECKPOINT_MANIFEST_29_historical.json')
+js(q,dict(checkpoint=30,created_at_utc=STAMP,status='INCOMPLETE; continuing B',previous_save_receipt='CHECKPOINT_29_SAVE_RECEIPTS.json',validation='TOME_VI_B/records/checkpoint30/VALIDATION.json',outgoing=name,sha256s=pdfs))
+members=[]
+with zipfile.ZipFile(ZIP,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+ for p in sorted(ROOT.rglob('*')):
+  if 'luatex-cache' in p.parts:continue
+  if not p.is_file() or p.is_symlink() or p.suffix in {'.zip','.pyc'} or '__pycache__' in p.parts:continue
+  rel=p.relative_to(ROOT)
+  if len(rel.parts)==1 and re.fullmatch(r'SERIES_BOOK_VI_checkpoint_\d+_out\.md',p.name) and p.name!=name:continue
+  assert 'TOME_VI_A' not in rel.parts
+  assert p.name not in {'Der-ChII-234.pdf','Wu1995_JamesHopf_v1.pdf','ChenWu2013_LoopDecomposition.pdf'}
+  z.write(p,str(Path('SERIES_BOOK_VI')/rel));members.append(str(rel))
+with zipfile.ZipFile(ZIP) as z:
+ assert z.testzip() is None
+ for n,v in pdfs.items():assert hashlib.sha256(z.read('SERIES_BOOK_VI/TOME_VI_B/'+n)).hexdigest()==v['sha256']
+ assert z.read('SERIES_BOOK_VI/'+name)==(H/name).read_bytes()
+result={'zip':str(ZIP),'bytes':ZIP.stat().st_size,'sha256':sha(ZIP),'files':len(members),'out':str(H/name),'out_bytes':(H/name).stat().st_size,'out_sha256':sha(H/name),'pdfs':pdfs,'prepared_at':STAMP}
+js(H/'CHECKPOINT_30_LOCAL_BUILD_RECEIPT.json',result);print(json.dumps(result,indent=2))

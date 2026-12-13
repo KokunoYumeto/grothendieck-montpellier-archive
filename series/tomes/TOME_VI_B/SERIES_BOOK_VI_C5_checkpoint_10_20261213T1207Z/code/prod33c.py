@@ -1,0 +1,52 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import csv,json,re,shutil,hashlib
+B=Path(__file__).resolve().parents[1];H=Path('/tmp/SERIES_BOOK_VI');R=B/'records/diagrams'
+NOW=datetime.now(timezone.utc).isoformat()
+BASE='GPT-6 Astra (OpenAI), ChatGPT Pro mode; SERIES_BOOK_VI; TOME_VI_B; ';WHO=BASE+'root'
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def rows(p):
+ with p.open(newline='') as f:return list(csv.DictReader(f,delimiter='\t'))
+def save(p,a):
+ with p.open('w',newline='') as h:
+  w=csv.DictWriter(h,fieldnames=list(a[0]),delimiter='\t',lineterminator='\n');w.writeheader();w.writerows(a)
+def js(p,v):p.write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
+A=B/'records/height';I=H/'source_b/index'
+
+
+
+
+
+
+
+
+
+
+
+def add(n,h,t):
+ p=B/(n+'.md')
+ marker='## '+h+'\n'
+ if marker in p.read_text():return
+ with p.open('a') as g:g.write('\n\n'+marker+'\n'+t.strip()+'\n')
+
+
+records=['linear33/LINEAR']
+rec=dict(labels={})
+for no,k in enumerate(records,11):
+ for a,b in json.loads((B/('records/'+k+'_RECEIPT.json')).read_text())['labels'].items():
+  rec['labels'][str(no)+'.'+a]=b
+assert len(rec['labels'])==14
+v=json.loads((H/'root_production_review/v33c/sheet_index.json').read_text())
+for stem in ['TOME','TOME_WITH_HIS_TEXT']:
+ a=(B/(stem+'.aux')).read_text()
+ for n,l in rec['labels'].items():assert r'\newlabel{'+l+'}{{'+n+'}' in a,l
+
+ assert sha(B/(stem+'.pdf'))==v['after'][stem]['pdf_sha256']
+ assert v['reviewed'][stem]['count']>=30
+v.update(at_check=datetime.now(timezone.utc).isoformat(),who=WHO,review='Examined the contact sheets of both editions including the inserted sections, end of the chapter, front matter and a distributed sample. Fourteen labels, annotation and target sets checked.',final_source_sha256={k:sha(B/k) for k in ['chapters/linear.tex','chapters/strata_f.tex','chapters/dimension.tex','chapters/strata.tex','chapters/link.tex','chapters/strata_G.tex','chapters/strata_basechange.tex','chapters/space_recovery.tex','chapters/rigid_cogroup.tex','chapters/F_ORDINARY.tex','chapters/reconstruction.tex','chapters/constant_recovery.tex','chapters/tower.tex','chapters/hot_fibrations.tex','chapters/stable_coefficients.tex','chapters/fibration_comparisons.tex','chapters/spectral_tests.tex','chapters/coefficient_tests.tex','HIS_PASSAGES.tsv','READING_FLAGS.tsv','TOME.tex','TOME_references.bib']})
+for k in records:js(B/('records/'+k.split('/')[0]+'/PRODUCTION.json'),v)
+print({k:[r['length'],r['count']] for k,r in v['reviewed'].items()})
+
+
+
+
