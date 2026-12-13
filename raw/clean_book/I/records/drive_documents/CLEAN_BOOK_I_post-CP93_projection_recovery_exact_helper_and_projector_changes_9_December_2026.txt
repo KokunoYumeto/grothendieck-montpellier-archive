@@ -1,0 +1,253 @@
+Book I post-checkpoint projection recovery
+Worker /root/bookiii · 9 December 2026
+Scope: exact post-CP93 changes to two Book I projection scripts. Parent confirmed CP93III safely contains all final Part A work; no Part A reconstruction is required. This document records code that existed in the interrupted workspace and distinguishes completed verification from checks whose output was never collected.
+
+Restoration scope and status
+Create book_I/out/scripts/scan_review_status.py from the complete source below. Reapply the seven small changes to book_I/out/scripts/project_corrected_sources.py. No canonical French or English page file and no inherited style was changed. The existing corrected-source and inherited-fit machinery remains in place; these additions only project recorded reading states, their visible legend, and one exact lexical word-sign expansion in the French reading form.
+
+Root explicitly requested that stale inherited state 1 be cleared to state 0 when PAGES.base is places or full and neither a located decision nor a full-reading record supplies an override. This is metadata reconciliation. Only located DECISIONS can establish state 3, and only affirmative FULL_READ records establish state 2. Full reading takes precedence.
+
+1. Complete new scan_review_status.py
+"""Current recorded full and targeted manuscript checks for Book I.
+
+The output is publication metadata, not a new proof or scan-reading claim.
+Unlocated decisions never invent page locations. Full readings take precedence.
+"""
+import csv
+import fcntl
+import os
+from pathlib import Path
+import re
+
+
+def rows(path):
+    if not path.exists():
+        return []
+    with path.open(encoding='utf-8-sig', newline='') as stream:
+        return list(csv.DictReader(stream, delimiter='\t'))
+
+
+def location(row):
+    cote = row.get('cote', '')
+    scan = row.get('scan', '')
+    if not scan and row.get('page'):
+        match = re.fullmatch(re.escape(cote) + r'_scan(\d+)(?:\.tex)?', row['page'])
+        scan = match[1] if match else ''
+    if not str(scan).isdigit() or int(scan) < 1:
+        return None
+    return f'{cote}_scan{int(scan):03}'
+
+
+def reading_status(book):
+    book = Path(book)
+    out = book / 'out'
+    descriptor = os.open(out, os.O_RDONLY)
+    try:
+        fcntl.flock(descriptor, fcntl.LOCK_SH)
+        locations = {}
+        for name in ('TODO.tsv', 'TODO_ADDED.tsv', 'added/TODO_ADDED.tsv',
+                     'out/TODO_ADDED.tsv', 'out/ADD_LOCATIONS.tsv', 'out/EXTRA.tsv'):
+            for row in rows(book / name):
+                page = location(row)
+                if page and row.get('id'):
+                    locations[row['id']] = page
+        # The compact CP73 inputs omit the earlier added-location tables.
+        # Their decision-linked flag rows retain explicit physical locators;
+        # a flag alone never establishes that a check has happened.
+        fallback = {}
+        for row in rows(out / 'READING_FLAGS.tsv'):
+            page = location(row)
+            if page:
+                for ident in re.findall(r'\bI-ADD-\d{4}\b', row.get('why', '')):
+                    fallback.setdefault(ident, set()).add(page)
+        for ident, pages in fallback.items():
+            if ident not in locations and len(pages) == 1:
+                locations[ident] = next(iter(pages))
+        # Current catalog classes supersede a stale inherited first-only label.
+        # These metadata classes alone do not assert a new full/targeted check.
+        status = {page: '0' for row in rows(book / 'records/PAGES.tsv')
+                  if row.get('base') in {'places', 'full'} and (page := location(row))}
+        for decision in rows(out / 'DECISIONS.tsv'):
+            page = locations.get(decision['id'])
+            if page and decision['status'] != 'not on the page':
+                status[page] = '3'
+        for row in rows(out / 'FULL_READ.tsv'):
+            page = location(row)
+            if page and row['read'].strip().lower() in {'yes', 'true', '1'}:
+                status[page] = '2'
+        return status
+    finally:
+        os.close(descriptor)
+
+
+CONTEXT = re.compile(r'(\\ArchiveContext\{([^{}]+)\}\{(\d+)\}\{[^{}\n]*\})\{([0-3])\}')
+SCANPAGE = r'\protected\def\scanpage#1{\par\noindent\ArchiveScanAnchor{#1}\marginpar{{\footnotesize\raggedright\ArchiveMark{scan}\textsf{scan \ArchiveScanLabel{#1}}\ifcase\ArchiveFirst\relax\or\par\emph{\ifArchiveFrench première lecture\else first reading\fi}\or\par\emph{\ifArchiveFrench relu sur scan\else read in full\fi}\or\par\emph{\ifArchiveFrench passages vérifiés\else passages checked\fi}\fi}}}'
+LEGENDS = {
+    'fr': ('La mention première lecture, à côté du numéro de scan, signifie que cette page n’a pas encore été relue une seconde fois contre son scan.',
+           ' La mention « relu sur scan » indique une relecture de toute la feuille contre son scan ; « passages vérifiés » indique le contrôle de passages précis. Ces indications correspondent aux contrôles consignés dans les registres de cette édition.'),
+    'en': ('The label first reading beside a scan number means that the page has not yet been read a second time against its scan.',
+           ' The label “read in full” identifies a rereading of the entire leaf against its scan; “passages checked” identifies a comparison of particular passages. These labels correspond to the checks recorded in this edition’s ledgers.')
+}
+
+
+def project_context(block, key, status):
+    matches = list(CONTEXT.finditer(block))
+    if len(matches) != 1:
+        raise ValueError(f'{key}: expected one explicit ArchiveContext')
+    match = matches[0]
+    if f'{match[2]}_scan{int(match[3]):03}' != key:
+        raise ValueError(f'{key}: source context identifies another scan')
+    # Only current ledgers may establish full or targeted review.
+    inherited = '1' if match[4] == '1' else '0'
+    value = status.get(key, inherited)
+    return block[:match.start()] + match[1] + '{' + value + '}' + block[match.end():]
+
+
+def publication_labels(master, language):
+    """Embed support after the inherited style has loaded; preserve its fit."""
+    marker = '% Current recorded manuscript review states\n'
+    if marker not in master:
+        if master.count(r'\begin{document}') != 1:
+            raise ValueError('Expected one document start for review label definitions')
+        master = master.replace(r'\begin{document}', marker + SCANPAGE + '\n' + r'\begin{document}', 1)
+    before, addition = LEGENDS[language]
+    if before + addition not in master:
+        if master.count(before) != 1:
+            raise ValueError('Expected the inherited first-reading legend exactly once')
+        master = master.replace(before, before + addition, 1)
+    return master
+
+2. Exact modifications to project_corrected_sources.py
+2.1 Add this import after the existing reading_layout import:
+
+from scan_review_status import reading_status, project_context, publication_labels
+
+2.2 Add this function before main:
+
+def reading_word_sign(key, text, language, form):
+    # Exact prose incidence only: the diplomatic page and full form retain m-bar.
+    if key == '39_scan012' and language == 'fr' and form == 'reading':
+        before = r'il en est de $\overline{\mathrm m}$ de'
+        after = 'il en est de même de'
+        if before in text:
+            if text.count(before) != 1:
+                raise ValueError('39/012: ambiguous lexical word-sign incidence')
+            text = text.replace(before, after, 1)
+        elif after not in text:
+            raise ValueError('39/012: expected the recorded lexical word sign')
+    return text
+
+2.3 Immediately after catalog, ordered = register() in main, add:
+
+review_status = reading_status(BOOK)
+
+2.4 Immediately before constructing the successful result f-string containing % BEGIN_SOURCE and {before}{rendered}{after}, add the following. Keep it outside the branch that only handles original != current, so the lexical expansion also applies when the source itself is unchanged:
+
+rendered = reading_word_sign(key, rendered, lang, form)
+
+2.5 After the try/except Conflict block and before output.append(result), add:
+
+result = project_context(result, key, review_status)
+
+The existing report digest must therefore bind the result with its updated fourth ArchiveContext argument.
+
+2.6 Immediately after master = "".join(output), and before the existing full-form ArchiveCheckedPointer preamble insertion, add:
+
+master = publication_labels(master, lang)
+
+2.7 After the existing print of the form name and status Counter, add:
+
+print('Recorded scan review states:', Counter(review_status.get(r[0], 'unchanged') for r in report), flush=True)
+
+3. Exact French 39/012 word sign
+The previously inspected restore_source_register.py line 112 handles 123_scan019, specifically the phrase ou ce qui revient au followed by barred m. It does not handle this separate 39/012 occurrence. The canonical French line 24 on 39/012 was:
+
+donc comme \deleted{il est} \inserted{$u$} est un $A$-morphisme, par d) il en est de $\overline{\mathrm m}$ de $u^{-1}$, donc
+
+The exact projection substitution is:
+
+il en est de $\overline{\mathrm m}$ de
+→
+il en est de même de
+
+Apply only to key 39_scan012, language fr, form reading. French full form and the canonical diplomatic page retain the barred-m sign. Current English already says that the same holds for u inverse. This is a lexical prose sign, with a context-specific occurrence guard; it is not a global mathematical replacement.
+
+4. Evidence mapping and expected status totals
+No TODO_ADDED.tsv was present in the compact Book I restoration or the attached archive member lists. ADD_LOCATIONS.tsv supplied 25 resolved added locations. All 109 I-ADD decisions had explicit physical locations recoverable from their decision-linked READING_FLAGS why fields. The helper accepts such a fallback only when it is unique, then still requires the actual decision before state 3 can be assigned. A flag by itself does not assert a check.
+
+At inspection: main TODO had 20,800 rows; DECISIONS had 20,932; FULL_READ had 531 unique keys; EXTRA had 23 rows, all linked to decisions. PAGES base counts were places 1,775; first only 506; full 368; draft-led 41.
+
+Before the final metadata-zero adjustment, the explicit located status map had 2,096 targeted and 531 full keys. The 2,687 included body blocks had 2,081 state 3; 529 state 2; 51 state 0; and 26 stale inherited state 1. The final PAGES fallback is expected to produce 2,081 state 3; 529 state 2; 77 state 0; and zero state 1. This final total is an expected consequence, not a completed post-adjustment test result.
+
+FULL_READ contained 531 unique keys, while the included body had 529 state-2 blocks. The diagnostic intended to identify unmatched keys was interrupted before its output was collected. This retained count difference does not identify the leaves or establish an authorized omission; the exact set comparison must be recovered.
+
+5. Verification actually completed
+The four registered masters each contained 2,687 ArchiveContext blocks. Every block identity was checked. The initial metadata projection altered only the fourth argument. publication_labels was checked for idempotence on all four.
+
+python book_I/out/scripts/project_corrected_sources.py \
+  --registered tmp/book_I_build_trials/registered \
+  --output tmp/book_I_review_status_probe \
+  --form I_FR_lecture
+
+That actual current-source French reading projection completed all 2,687 blocks: 2,357 updated-source blocks with inherited fit; 309 with no source edit; 18 corrected spans already fitted; and 3 restorations bound to corrected source. It included the initial review-state helper, visible scan labels, and bilingual legend. It preceded the final metadata-zero fallback and the small exact 39/012 word-sign addition.
+
+A synthetic two-page French/English label diagnostic compiled at tmp/book_I_review_status_labels/master.pdf with no overfull or missing-glyph errors. Both rendered PNG pages were personally inspected. States 1, 2, and 3 appeared legibly in the margins in both languages. This was a typesetting diagnostic, not a manuscript-reading record.
+
+The last diagnostic session, 15371, was interrupted before its output could be collected. It included the final metadata-zero and 39/012 additions and an inefficient repeated block lookup. Do not record that diagnostic as passed. Re-run focused checks after restoration.
+
+6. Reproducible assembly commands
+python book_I/out/scripts/restore_source_register.py --output-dir tmp/I_final_registered
+for form in I_FR_lecture I_FR_complet I_EN_reading I_EN_full; do
+  python book_I/out/scripts/project_corrected_sources.py \
+    --registered tmp/I_final_registered \
+    --output tmp/I_final_current \
+    --form "$form"
+done
+
+Use isolated build directories, explicit ./master.tex, local copies of styles, TEXINPUTS=.:<absolute edition> without a recursive stale tree, TEXMFCACHE=., a copied tmp/texproof/luatex-cache, and the established tmp/tex-env.sh. Inspect .fls input paths. The source assembly commands above do not by themselves establish a final production proof.
+
+7. Part B continuity
+Global Part A is closed. The worker's next allocation is 67 first-only Book III pages in cote 146 from book_III/work/continuation/partb_bookiii.tsv. Packet prefix is agentb_full001+, with new IDs EXTRA-III-200001+. Root performs canonical integration.
+
+Before the host disconnected, only the overview of 146/002 and its four current French/English lines had been examined. The native crop call failed. No full-reading decision or FULL_READ packet was created. Resume with native checks of the title and pencilled note on that leaf; do not mark it read based on this recovery note.
+
+8. Focused code review after the host interruption
+
+Authoritative correction: the complete helper in section 1 now includes the following change to project_context. When the current status map has no entry, an inherited first-reading label may remain 1; all other inherited values fall back to 0. Inherited 2 or 3 may no longer establish a full or targeted check by themselves. Explicit current ledger states still take precedence.
+
+    # Only current ledgers may establish full or targeted review.
+    inherited = '1' if match[4] == '1' else '0'
+    value = status.get(key, inherited)
+
+Reason: the earlier status.get(key, match[4]) could preserve an unsupported inherited 2 or 3 for a page absent from the current status map, including a first-only page. That violates the requirement that only explicit current records establish states 2 and 3. The PAGES places/full fallback itself is sound and has not changed: it only sets 0.
+
+An equivalent pure-JavaScript data model exercised 14 cases, including PAGES/FULL_READ overlap, full catalog without an affirmative full-reading record, targeted plus full records, a flag with no decision, unique and ambiguous I-ADD flag locations, unlocated decisions, “not on the page,” and inherited 2/3 without current support. The revised fallback gives the required result in all 14 cases. These were synthetic code-review cases, not execution of Python against the recovered ledgers.
+
+39/012 lexical review: the exact substitution does not modify a genuine literal “même.” Equivalent string cases confirmed that an existing literal phrase remains byte-for-byte unchanged even when a single barred-m target occurs elsewhere on the same page. French full form, English, and other page keys remain unchanged; duplicate barred-m targets and a missing target with no expanded phrase fail. A second pass over the expanded target is idempotent.
+
+One validation limitation remains in the original word-sign function: the broad already-expanded check accepts any “il en est de même de” on 39/012. If the intended barred-m target disappeared but an unrelated genuine instance remained, the function would accept the page without proving the intended target was expanded. This does not alter the genuine instance. Narrowing the already-expanded guard to the recorded incidence adjoining u inverse would remove that ambiguity, but the unavailable fitted caller must first be checked for spacing/wrapper changes. No unverified caller-specific word-sign amendment has been applied in this document.
+
+Caller review boundary: the saved hook for project_context is after the existing try/except Conflict block. If that handler retains a stale fallback block and still permits publication, applying current ledger labels could incorrectly describe that fallback text as checked. The full pre-existing caller and its final conflict gate are not available in this recovery document, so this is a conditional finding, not a claim that a bad build was produced. The earlier completed 2,687-block projection reported no conflict category. On restoration, inspect that handler and require any source conflict to block production publication; do not silently label retained fallback text from current ledgers.
+
+The decision loop also relies on the canonical DECISIONS status vocabulary: it excludes “not on the page” and treats the remaining recorded statuses as completed checks. Do not feed unvalidated placeholder or unknown-status rows to it. The current allowed-status set must come from the restored checker; it has not been guessed here.
+
+The on-disk helper still needs this one documented fallback correction after host recovery. No routine test artifact was created.
+
+9. Coverage clarification: 2,690 catalog pages versus 2,687 trial blocks
+
+The authoritative continuation prompt identifies 2,690 Book I pages. The retained PAGES category totals independently sum to that number: 1,775 places + 506 first only + 368 full + 41 draft-led = 2,690.
+
+The actual validation retained from this worker concerns 2,687 ArchiveContext blocks in each of four registered trial masters. Each observed context was checked against its own source-block identity, and the label projection changed only the fourth context argument. The completed current-source projector execution was the French reading form, processing those 2,687 blocks with the status counts recorded above. This is not proof that all 2,690 catalog pages occur, that the catalog-to-body key sets are equal, or that every current-source form completed its production build.
+
+For four forms, 2,687 blocks each would account for 10,748 blocks, whereas 2,690 destinations each would account for 10,760. The 12-block numerical difference must not be treated as a justified exclusion without exact identities and dispositions.
+
+No exact IDs or reasons for the three catalog/body shortfall cases are retained in this worker's source observations or recovery document. No accepted record authorizing their omission is retained here. An earlier message from booki said it was fixing 123/019 and 123/028 and “all 3 retained sheet exclusions,” but supplied neither the three exclusion identities nor their justification. That message is not a completed coverage certificate.
+
+The successful projection's “3 restorations bound to corrected source” is a separate implementation count. It must not be equated with the three absent catalog/body cases. Root's restoration references to 123/019, 123/028, and 68/018 do not identify the omission cases.
+
+Likewise, 531 unique FULL_READ keys versus 529 state-2 body blocks is a retained numerical difference, not a retained exact list of two missing leaves. The diagnostic intended to print the unmatched keys never returned its output. The full set comparison, including uniqueness and each unmatched key's source disposition, remains necessary.
+
+Therefore complete Book I source coverage remains an open final-verification requirement. Do not describe these cases as permitted exclusions, and do not infer their IDs from the counts.
+
+End of recovery record.
+

@@ -1,0 +1,628 @@
+Book III offline grayscale image helper
+This working helper was written during the execution-host outage on 9 December 2026. It runs in the functions V8 runtime using Uint8Array and ordinary JavaScript.
+
+Status
+The original baseline grayscale JPEG fixtures and the PNG output both rendered successfully. The test covers signed coefficients, nonuniform quantization, Huffman codes, zero runs, seven stuffed FF00 bytes, 54 restart markers, partial edge blocks and a four-block PNG DEFLATE stream. Known constant pixels and analytic cosine rows matched. Matching every pixel to an independent libjpeg implementation remains unverified.
+
+Inputs
+The decoder accepts one 8-bit grayscale component, baseline sequential coding and 1×1 sampling. It checks SOI, DQT, DHT, SOF0, DRI, SOS, entropy stuffing, restart numbering and EOI. Other frame formats produce an explicit error. It uses a floating-point separable inverse DCT. The PNG encoder uses grayscale pixels, filter type 0 and uncompressed zlib blocks with CRC32 and Adler32. Crop enlargement copies source pixels by nearest neighbour and enforces an output maximum of 700 pixels. Bounds are whole original pixels and enlargement must exceed 1.
+
+The small original 444,214-byte scan ZIP succeeded later in this outage, and its single grayscale JPEG was extracted and decoded. See the actual-source validation below. MANIFEST checksum comparison is still required before manuscript use. Larger scan ZIP downloads continue to fail.
+
+Use
+Read the document text and extract the text between BEGIN_RUNTIME and END_RUNTIME. Evaluate that source with Function(source + "; return NativeGray;")(). The object exposes fromBase64, toBase64, decodeJpeg, crop, encodePng, crc32 and concatenate. An image can be emitted with image("data:image/png;base64," + codec.toBase64(codec.encodePng(crop))). The code and fixture are retained in agent-local functions stores native_gray_runtime and native_gray_fixture_source.
+
+Runtime source
+BEGIN_RUNTIME
+
+const NativeGray = (() => {
+  const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+  const zigzag = [
+    0,1,8,16,9,2,3,10,17,24,32,25,18,11,4,5,
+    12,19,26,33,40,48,41,34,27,20,13,6,7,14,21,28,
+    35,42,49,56,57,50,43,36,29,22,15,23,30,37,44,51,
+    58,59,52,45,38,31,39,46,53,60,61,54,47,55,62,63
+  ];
+  const basis = Array.from({length:8}, (_,position) =>
+    Array.from({length:8}, (_,frequency) =>
+      (frequency === 0 ? Math.SQRT1_2 : 1) *
+      Math.cos((2 * position + 1) * frequency * Math.PI / 16) / 2));
+  const crcTable = new Uint32Array(256);
+  for (let value = 0; value < 256; value++) {
+    let remainder = value;
+    for (let bit = 0; bit < 8; bit++) {
+      remainder = (remainder & 1) ? (remainder >>> 1) ^ 0xedb88320 : remainder >>> 1;
+    }
+    crcTable[value] = remainder >>> 0;
+  }
+
+  function fromBase64(text) {
+    const clean = text.replace(/\s/g, "");
+    if (clean.length % 4 !== 0) throw new Error("Invalid base64 length");
+    const padding = clean.endsWith("==") ? 2 : clean.endsWith("=") ? 1 : 0;
+    const result = new Uint8Array(clean.length / 4 * 3 - padding);
+    let position = 0;
+    for (let index = 0; index < clean.length; index += 4) {
+      let value = 0;
+      for (let offset = 0; offset < 4; offset++) {
+        const character = clean[index + offset];
+        const digit = character === "=" ? 0 : alphabet.indexOf(character);
+        if (digit < 0) throw new Error("Invalid base64 character");
+        value = (value << 6) | digit;
+      }
+      if (position < result.length) result[position++] = value >>> 16;
+      if (position < result.length) result[position++] = value >>> 8;
+      if (position < result.length) result[position++] = value;
+    }
+    return result;
+  }
+
+  function toBase64(bytes) {
+    const pieces = [];
+    for (let index = 0; index < bytes.length; index += 3) {
+      const remaining = bytes.length - index;
+      const value = (bytes[index] << 16) |
+        ((remaining > 1 ? bytes[index + 1] : 0) << 8) |
+        (remaining > 2 ? bytes[index + 2] : 0);
+      pieces.push(alphabet[value >>> 18] + alphabet[(value >>> 12) & 63] +
+        (remaining > 1 ? alphabet[(value >>> 6) & 63] : "=") +
+        (remaining > 2 ? alphabet[value & 63] : "="));
+    }
+    return pieces.join("");
+  }
+
+  function crc32(bytes) {
+    let crc = 0xffffffff;
+    for (const value of bytes) crc = crcTable[(crc ^ value) & 255] ^ (crc >>> 8);
+    return (crc ^ 0xffffffff) >>> 0;
+  }
+
+  function concatenate(parts) {
+    const result = new Uint8Array(parts.reduce((sum, part) => sum + part.length, 0));
+    let offset = 0;
+    for (const part of parts) {
+      result.set(part, offset);
+      offset += part.length;
+    }
+    return result;
+  }
+
+  function put32(bytes, offset, value) {
+    bytes[offset] = value >>> 24;
+    bytes[offset + 1] = value >>> 16;
+    bytes[offset + 2] = value >>> 8;
+    bytes[offset + 3] = value;
+  }
+
+  function pngChunk(type, data) {
+    const result = new Uint8Array(data.length + 12);
+    put32(result, 0, data.length);
+    for (let index = 0; index < 4; index++) result[4 + index] = type.charCodeAt(index);
+    result.set(data, 8);
+    put32(result, result.length - 4, crc32(result.subarray(4, result.length - 4)));
+    return result;
+  }
+
+  function encodePng(gray) {
+    const {width, height, pixels} = gray;
+    if (pixels.length !== width * height || width < 1 || height < 1) {
+      throw new Error("Invalid grayscale image");
+    }
+    const header = new Uint8Array(13);
+    put32(header, 0, width);
+    put32(header, 4, height);
+    header[8] = 8;
+    const raw = new Uint8Array((width + 1) * height);
+    for (let y = 0; y < height; y++) {
+      raw.set(pixels.subarray(y * width, (y + 1) * width), y * (width + 1) + 1);
+    }
+    let adlerA = 1, adlerB = 0;
+    for (const value of raw) {
+      adlerA = (adlerA + value) % 65521;
+      adlerB = (adlerB + adlerA) % 65521;
+    }
+    const blocks = [new Uint8Array([0x78, 0x01])];
+    for (let offset = 0; offset < raw.length; offset += 65535) {
+      const length = Math.min(65535, raw.length - offset);
+      const block = new Uint8Array(length + 5);
+      block[0] = offset + length === raw.length ? 1 : 0;
+      block[1] = length & 255;
+      block[2] = length >>> 8;
+      block[3] = (~length) & 255;
+      block[4] = ((~length) >>> 8) & 255;
+      block.set(raw.subarray(offset, offset + length), 5);
+      blocks.push(block);
+    }
+    const checksum = new Uint8Array(4);
+    put32(checksum, 0, ((adlerB << 16) | adlerA) >>> 0);
+    blocks.push(checksum);
+    return concatenate([
+      new Uint8Array([137,80,78,71,13,10,26,10]),
+      pngChunk("IHDR", header),
+      pngChunk("IDAT", concatenate(blocks)),
+      pngChunk("IEND", new Uint8Array(0))
+    ]);
+  }
+
+  function makeHuffman(counts, symbols) {
+    const firstCode = new Uint32Array(17);
+    const firstSymbol = new Uint32Array(17);
+    let code = 0, cursor = 0;
+    for (let length = 1; length <= 16; length++) {
+      firstCode[length] = code;
+      firstSymbol[length] = cursor;
+      const count = counts[length - 1];
+      if (code + count > 2 ** length) throw new Error("Oversubscribed Huffman table");
+      code = (code + count) * 2;
+      cursor += count;
+    }
+    if (cursor !== symbols.length) throw new Error("Invalid Huffman symbol count");
+    return {counts, symbols, firstCode, firstSymbol};
+  }
+
+  function decodeJpeg(bytes) {
+    let position = 0;
+    const word = () => {
+      if (position + 2 > bytes.length) throw new Error("Truncated JPEG word");
+      return (bytes[position++] << 8) | bytes[position++];
+    };
+    if (word() !== 0xffd8) throw new Error("JPEG SOI is missing");
+    const quantization = new Map(), dcTables = new Map(), acTables = new Map();
+    let frame, restartInterval = 0, scan;
+    while (position < bytes.length && !scan) {
+      if (bytes[position++] !== 0xff) throw new Error("JPEG marker prefix is missing");
+      while (bytes[position] === 0xff) position++;
+      const marker = bytes[position++];
+      if (marker === 0xd9) throw new Error("JPEG ended before a scan");
+      const length = word();
+      const end = position + length - 2;
+      if (length < 2 || end > bytes.length) throw new Error("Truncated JPEG segment");
+      if (marker === 0xdb) {
+        while (position < end) {
+          const info = bytes[position++], precision = info >>> 4, id = info & 15;
+          if (precision > 1) throw new Error("Unsupported quantization precision");
+          const table = new Float64Array(64);
+          for (let index = 0; index < 64; index++) {
+            table[zigzag[index]] = precision ? word() : bytes[position++];
+          }
+          quantization.set(id, table);
+        }
+      } else if (marker === 0xc4) {
+        while (position < end) {
+          const info = bytes[position++];
+          const counts = bytes.slice(position, position + 16);
+          position += 16;
+          const count = counts.reduce((sum, value) => sum + value, 0);
+          const symbols = bytes.slice(position, position + count);
+          position += count;
+          const table = makeHuffman(counts, symbols);
+          if ((info >>> 4) === 0) dcTables.set(info & 15, table);
+          else if ((info >>> 4) === 1) acTables.set(info & 15, table);
+          else throw new Error("Unsupported Huffman class");
+        }
+      } else if (marker === 0xc0) {
+        const precision = bytes[position++], height = word(), width = word();
+        const components = bytes[position++], componentId = bytes[position++];
+        const sampling = bytes[position++], tableId = bytes[position++];
+        if (precision !== 8 || components !== 1 || sampling !== 0x11) {
+          throw new Error("Decoder supports baseline 8-bit grayscale with 1x1 sampling");
+        }
+        if (!width || !height || width * height > 100000000) throw new Error("Invalid JPEG size");
+        frame = {width, height, componentId, tableId};
+      } else if (marker === 0xdd) {
+        restartInterval = word();
+      } else if (marker === 0xda) {
+        const components = bytes[position++], componentId = bytes[position++];
+        const selectors = bytes[position++];
+        const start = bytes[position++], finish = bytes[position++], approximation = bytes[position++];
+        if (!frame || components !== 1 || componentId !== frame.componentId ||
+            start !== 0 || finish !== 63 || approximation !== 0) {
+          throw new Error("Unsupported JPEG scan");
+        }
+        scan = {dcId: selectors >>> 4, acId: selectors & 15};
+      } else if (marker >= 0xc1 && marker <= 0xcf && ![0xc4,0xc8,0xcc].includes(marker)) {
+        throw new Error("Unsupported JPEG frame marker " + marker.toString(16));
+      }
+      if (position > end) throw new Error("JPEG segment overrun");
+      position = end;
+    }
+    if (!scan) throw new Error("JPEG scan is missing");
+    const quant = quantization.get(frame.tableId);
+    const dcTable = dcTables.get(scan.dcId), acTable = acTables.get(scan.acId);
+    if (!quant || !dcTable || !acTable) throw new Error("Required JPEG table is missing");
+    let bitByte = 0, bitsLeft = 0;
+    function readBit() {
+      if (bitsLeft === 0) {
+        if (position >= bytes.length) throw new Error("Truncated JPEG entropy data");
+        bitByte = bytes[position++];
+        if (bitByte === 0xff) {
+          if (bytes[position++] !== 0) throw new Error("Unexpected marker in JPEG entropy data");
+        }
+        bitsLeft = 8;
+      }
+      return (bitByte >>> --bitsLeft) & 1;
+    }
+    function receive(length) {
+      let value = 0;
+      for (let bit = 0; bit < length; bit++) value = (value << 1) | readBit();
+      return value;
+    }
+    function signed(length) {
+      if (!length) return 0;
+      const value = receive(length);
+      return value < 2 ** (length - 1) ? value - (2 ** length - 1) : value;
+    }
+    function symbol(table) {
+      let code = 0;
+      for (let length = 1; length <= 16; length++) {
+        code = (code << 1) | readBit();
+        const index = code - table.firstCode[length];
+        if (index >= 0 && index < table.counts[length - 1]) {
+          return table.symbols[table.firstSymbol[length] + index];
+        }
+      }
+      throw new Error("Invalid JPEG Huffman code");
+    }
+    const pixels = new Uint8Array(frame.width * frame.height);
+    const columns = Math.ceil(frame.width / 8), rows = Math.ceil(frame.height / 8);
+    const coefficients = new Float64Array(64), intermediate = new Float64Array(64);
+    let predictor = 0, restartNumber = 0;
+    for (let block = 0; block < columns * rows; block++) {
+      if (restartInterval && block && block % restartInterval === 0) {
+        bitsLeft = 0;
+        if (bytes[position++] !== 0xff) throw new Error("JPEG restart prefix is missing");
+        while (bytes[position] === 0xff) position++;
+        if (bytes[position++] !== 0xd0 + restartNumber) throw new Error("Unexpected JPEG restart number");
+        restartNumber = (restartNumber + 1) & 7;
+        predictor = 0;
+      }
+      coefficients.fill(0);
+      const category = symbol(dcTable);
+      if (category > 11) throw new Error("Invalid baseline DC category");
+      predictor += signed(category);
+      coefficients[0] = predictor * quant[0];
+      let index = 1;
+      while (index < 64) {
+        const code = symbol(acTable), run = code >>> 4, size = code & 15;
+        if (!size) {
+          if (run === 0) break;
+          if (run !== 15) throw new Error("Invalid JPEG zero-run code");
+          index += 16;
+          if (index > 64) throw new Error("JPEG zero run exceeds block");
+          continue;
+        }
+        if (size > 10) throw new Error("Invalid baseline AC category");
+        index += run;
+        if (index >= 64) throw new Error("JPEG AC run exceeds block");
+        const natural = zigzag[index++];
+        coefficients[natural] = signed(size) * quant[natural];
+      }
+      for (let frequencyY = 0; frequencyY < 8; frequencyY++) {
+        for (let x = 0; x < 8; x++) {
+          let value = 0;
+          for (let frequencyX = 0; frequencyX < 8; frequencyX++) {
+            value += coefficients[frequencyY * 8 + frequencyX] * basis[x][frequencyX];
+          }
+          intermediate[frequencyY * 8 + x] = value;
+        }
+      }
+      const startX = (block % columns) * 8, startY = Math.floor(block / columns) * 8;
+      for (let y = 0; y < 8 && startY + y < frame.height; y++) {
+        for (let x = 0; x < 8 && startX + x < frame.width; x++) {
+          let value = 128;
+          for (let frequency = 0; frequency < 8; frequency++) {
+            value += intermediate[frequency * 8 + x] * basis[y][frequency];
+          }
+          pixels[(startY + y) * frame.width + startX + x] = Math.max(0, Math.min(255, Math.round(value)));
+        }
+      }
+    }
+    if (bytes[position] !== 0xff || bytes[position + 1] !== 0xd9) {
+      throw new Error("Expected EOI after the single baseline grayscale scan");
+    }
+    return {width: frame.width, height: frame.height, pixels};
+  }
+
+  function crop(gray, left, top, right, bottom, enlargement = 2) {
+    if (left < 0 || top < 0 || right > gray.width || bottom > gray.height ||
+        right <= left || bottom <= top || enlargement <= 1) {
+      throw new Error("Invalid native crop or enlargement");
+    }
+    for (const value of [left,top,right,bottom]) {
+      if (!Number.isInteger(value)) throw new Error("Crop bounds must be whole native pixels");
+    }
+    const sourceWidth = right - left, sourceHeight = bottom - top;
+    const width = Math.round(sourceWidth * enlargement), height = Math.round(sourceHeight * enlargement);
+    if (Math.max(width,height) > 700) throw new Error("Enlarged crop exceeds 700 pixels");
+    if (width === sourceWidth && height === sourceHeight) {
+      throw new Error("Rounded output dimensions do not enlarge the native field");
+    }
+    const pixels = new Uint8Array(width * height);
+    for (let y = 0; y < height; y++) {
+      const sourceY = top + Math.floor(y * sourceHeight / height);
+      for (let x = 0; x < width; x++) {
+        const sourceX = left + Math.floor(x * sourceWidth / width);
+        pixels[y * width + x] = gray.pixels[sourceY * gray.width + sourceX];
+      }
+    }
+    return {width, height, pixels};
+  }
+
+  return {fromBase64, toBase64, crc32, concatenate, encodePng, decodeJpeg, crop, zigzag};
+})();
+
+END_RUNTIME
+
+Fixture source
+BEGIN_FIXTURE
+
+function makeGrayFixture(NativeGray, nonuniform = false) {
+  function segment(marker, data) {
+    const size = data.length + 2;
+    return new Uint8Array([255,marker,size >>> 8,size & 255,...data]);
+  }
+  const dcCounts = new Uint8Array(16);
+  dcCounts[3] = 12;
+  const dcSymbols = Array.from({length:12},(_,i)=>i);
+  const acSymbols = [0,240];
+  for (let run = 0; run < 16; run++) {
+    for (let size = 1; size <= 10; size++) acSymbols.push((run << 4) | size);
+  }
+  const acCodes = new Map(acSymbols.map((value,index)=>[value,index]));
+  const acCounts = new Uint8Array(16);
+  acCounts[7] = acSymbols.length;
+  const quantization = new Uint8Array(64).fill(1);
+  if (nonuniform) {
+    quantization[1] = 3;
+    quantization[8] = 5;
+    quantization[9] = 7;
+    quantization[NativeGray.zigzag[20]] = 2;
+    quantization[63] = 4;
+  }
+  const width = 192, height = 128, interval = 7;
+  const entropy = [];
+  let buffer = 0, buffered = 0, predictor = 0, restart = 0;
+  function byte(value) {
+    entropy.push(value);
+    if (value === 255) entropy.push(0);
+  }
+  function bits(value, length) {
+    for (let bit = length - 1; bit >= 0; bit--) {
+      buffer = (buffer << 1) | ((value >>> bit) & 1);
+      if (++buffered === 8) {
+        byte(buffer);
+        buffer = 0;
+        buffered = 0;
+      }
+    }
+  }
+  function align() {
+    if (buffered) bits((1 << (8-buffered))-1, 8-buffered);
+  }
+  function category(value) {
+    return value === 0 ? 0 : Math.floor(Math.log2(Math.abs(value)))+1;
+  }
+  function signed(value, size) {
+    bits(value < 0 ? value + (1 << size) - 1 : value, size);
+  }
+  const columns = width / 8, rows = height / 8;
+  for (let block = 0; block < columns * rows; block++) {
+    if (block && block % interval === 0) {
+      align();
+      entropy.push(255,208+restart);
+      restart = (restart+1)&7;
+      predictor = 0;
+    }
+    const x = (block % columns)*8, y = Math.floor(block/columns)*8;
+    const kind = (y < 64 ? 0 : 3) + Math.floor(x/64);
+    const coefficients = new Int16Array(64);
+    if (kind === 0) coefficients[0] = -1024;
+    if (kind === 1) coefficients[0] = 1016;
+    if (kind === 2) coefficients[1] = 80;
+    if (kind === 3) coefficients[8] = 80;
+    if (kind === 4) coefficients[9] = 80;
+    if (kind === 5) {
+      coefficients[NativeGray.zigzag[20]] = 64;
+      coefficients[NativeGray.zigzag[63]] = -16;
+    }
+    const difference = coefficients[0]-predictor;
+    predictor = coefficients[0];
+    const size = category(difference);
+    bits(size,4);
+    signed(difference,size);
+    let zeros = 0;
+    for (let index = 1; index < 64; index++) {
+      const value = coefficients[NativeGray.zigzag[index]];
+      if (!value) {
+        zeros++;
+        continue;
+      }
+      while (zeros >= 16) {
+        bits(acCodes.get(240),8);
+        zeros-=16;
+      }
+      const size = category(value);
+      bits(acCodes.get((zeros<<4)|size),8);
+      signed(value,size);
+      zeros = 0;
+    }
+    if (zeros) bits(acCodes.get(0),8);
+  }
+  align();
+  return NativeGray.concatenate([
+    new Uint8Array([255,216]),
+    segment(219,[0,...NativeGray.zigzag.map(index => quantization[index])]),
+    segment(192,[8,height>>>8,height&255,width>>>8,width&255,1,1,17,0]),
+    segment(196,[0,...dcCounts,...dcSymbols,16,...acCounts,...acSymbols]),
+    segment(221,[interval>>>8,interval&255]),
+    segment(218,[1,1,0,0,63,0]),
+    new Uint8Array(entropy),
+    new Uint8Array([255,217])
+  ]);
+}
+
+END_FIXTURE
+
+Verification
+BEGIN_VERIFICATION
+const codec = Function(runtimeSource + "; return NativeGray;")();
+const makeFixture = Function(fixtureSource + "; return makeGrayFixture;")();
+const jpeg = makeFixture(codec, true);
+const gray = codec.decodeJpeg(jpeg);
+const horizontal = Array.from(gray.pixels.slice(128,136));
+const vertical = Array.from({length:8}, (_,y) => gray.pixels[(64+y)*192]);
+if (horizontal.join() !== "170,163,152,136,120,104,93,86") {
+  throw new Error("Horizontal cosine reference differs");
+}
+if (vertical.join() !== "197,187,167,142,114,89,69,59") {
+  throw new Error("Vertical cosine reference differs");
+}
+for (let y = 0; y < 64; y++) {
+  for (let x = 0; x < 128; x++) {
+    if (gray.pixels[y*192+x] !== (x < 64 ? 0 : 255)) {
+      throw new Error("Constant reference differs");
+    }
+  }
+}
+const png = codec.encodePng(gray);
+image("data:image/jpeg;base64," + codec.toBase64(jpeg));
+image("data:image/png;base64," + codec.toBase64(png));
+const field = codec.crop(gray, 0, 0, 160, 100, 4);
+image("data:image/png;base64," + codec.toBase64(codec.encodePng(field)));
+END_VERIFICATION
+
+Actual source validation — 9 December 2026
+The small original archive CLEAN_BOOK_I_SCANS_REMAINING_part03.zip downloaded as raw base64 through the Drive connector. Original Drive file: [private Drive link removed] . Archive size: 444,214 bytes.
+Its central directory contains exactly one entry, images/94/94_scan024.jpg. Compression method 0 (stored), flags 0, local offset 0, compressed and uncompressed size 444,068 bytes, CRC32 3d1236a8. Central directory offset 444122, size 70. Extraction verified the local and central headers, length and CRC32. A single altered payload byte was rejected by the CRC check. No ZIP inflater was required.
+The V8 decoder produced 1676×2146 grayscale pixels in about six seconds. The exact original JPEG displayed successfully, and three separately displayed decoded PNG fields agreed visually in strokes and position with the original: top formula at native bounds [480,145,1040,245], enlargement 1.2, output 672×120; lower heading at [260,1515,580,1610], enlargement 2, output 640×190; lower folio at [15,2035,135,2130], enlargement 2, output 240×190. Coordinates use a left/top inclusive, right/bottom exclusive rectangle. The literal writing was used only to compare image output; no reading decision, FULL_READ row or other editorial status was created.
+This proves one actual source-byte route and actual-source decoding for this baseline grayscale JPEG. It does not prove every decoded pixel identical to libjpeg. The MANIFEST SHA-256 value has not yet been retrieved for comparison, so the test does not independently establish editorial source authentication. Larger ZIP transfers remain blocked.
+
+Stored ZIP source
+BEGIN_STORED_ZIP
+const StoredZip = (() => {
+  function check(bytes, offset, length) {
+    if (!(bytes instanceof Uint8Array) || !Number.isInteger(offset) ||
+        !Number.isInteger(length) || offset < 0 || length < 0 ||
+        offset > bytes.length - length) throw new Error("ZIP bounds");
+  }
+  function u16(bytes, offset) {
+    check(bytes, offset, 2);
+    return bytes[offset] | (bytes[offset + 1] << 8);
+  }
+  function u32(bytes, offset) {
+    check(bytes, offset, 4);
+    return (bytes[offset] | (bytes[offset + 1] << 8) |
+      (bytes[offset + 2] << 16) | (bytes[offset + 3] << 24)) >>> 0;
+  }
+  function ascii(bytes, offset, length) {
+    check(bytes, offset, length);
+    let text = "";
+    for (let i = 0; i < length; i++) {
+      const value = bytes[offset + i];
+      if (value === 0 || value > 127) throw new Error("ZIP name is not supported ASCII");
+      text += String.fromCharCode(value);
+    }
+    return text;
+  }
+  function inspect(bytes) {
+    check(bytes, 0, 22);
+    let eocd = -1;
+    for (let p = bytes.length - 22; p >= Math.max(0, bytes.length - 65557); p--) {
+      if (u32(bytes, p) === 0x06054b50 &&
+          p + 22 + u16(bytes, p + 20) === bytes.length) { eocd = p; break; }
+    }
+    if (eocd < 0) throw new Error("ZIP end record absent");
+    const count = u16(bytes, eocd + 10);
+    const centralSize = u32(bytes, eocd + 12);
+    const centralOffset = u32(bytes, eocd + 16);
+    if (u16(bytes, eocd + 4) !== 0 || u16(bytes, eocd + 6) !== 0 ||
+        u16(bytes, eocd + 8) !== count)
+      throw new Error("Multipart ZIP is unsupported");
+    if (count === 65535 || centralSize === 0xffffffff || centralOffset === 0xffffffff)
+      throw new Error("ZIP64 is unsupported");
+    check(bytes, centralOffset, centralSize);
+    if (centralOffset + centralSize !== eocd)
+      throw new Error("Unexpected ZIP central-directory boundary");
+    const entries = [];
+    let p = centralOffset;
+    for (let n = 0; n < count; n++) {
+      check(bytes, p, 46);
+      if (u32(bytes, p) !== 0x02014b50) throw new Error("Invalid ZIP central header");
+      const nameLength = u16(bytes, p + 28);
+      const extraLength = u16(bytes, p + 30);
+      const commentLength = u16(bytes, p + 32);
+      const entry = {
+        name: ascii(bytes, p + 46, nameLength),
+        flags: u16(bytes, p + 8),
+        method: u16(bytes, p + 10),
+        crc32: u32(bytes, p + 16),
+        compressedSize: u32(bytes, p + 20),
+        uncompressedSize: u32(bytes, p + 24),
+        localOffset: u32(bytes, p + 42)
+      };
+      if (u16(bytes, p + 34) !== 0 || entry.compressedSize === 0xffffffff ||
+          entry.uncompressedSize === 0xffffffff || entry.localOffset === 0xffffffff)
+        throw new Error("Multipart or ZIP64 entry is unsupported");
+      check(bytes, p, 46 + nameLength + extraLength + commentLength);
+      if (p + 46 + nameLength + extraLength + commentLength > eocd)
+        throw new Error("ZIP central entry exceeds directory");
+      entries.push(entry);
+      p += 46 + nameLength + extraLength + commentLength;
+    }
+    if (p !== eocd) throw new Error("ZIP central-directory count/size mismatch");
+    return {size: bytes.length, centralOffset, centralSize, entries};
+  }
+  function extractStored(bytes, name, crc32) {
+    if (typeof crc32 !== "function") throw new Error("Supply a CRC32 function");
+    const archive = inspect(bytes);
+    const matches = archive.entries.filter(entry => entry.name === name);
+    if (matches.length !== 1) throw new Error("ZIP entry name absent or duplicated");
+    const entry = matches[0], p = entry.localOffset;
+    check(bytes, p, 30);
+    if (u32(bytes, p) !== 0x04034b50) throw new Error("Invalid ZIP local header");
+    if (entry.flags & (1 | 64)) throw new Error("Encrypted ZIP is unsupported");
+    if (entry.method !== 0 || u16(bytes, p + 8) !== 0)
+      throw new Error("Only method-0 stored entries are supported");
+    if (u16(bytes, p + 6) !== entry.flags)
+      throw new Error("ZIP central/local flag mismatch");
+    const nameLength = u16(bytes, p + 26);
+    const extraLength = u16(bytes, p + 28);
+    if (ascii(bytes, p + 30, nameLength) !== name)
+      throw new Error("ZIP central/local name mismatch");
+    if (entry.compressedSize !== entry.uncompressedSize)
+      throw new Error("Stored ZIP entry has unequal sizes");
+    if (!(entry.flags & 8) &&
+        (u32(bytes, p + 14) !== entry.crc32 ||
+         u32(bytes, p + 18) !== entry.compressedSize ||
+         u32(bytes, p + 22) !== entry.uncompressedSize))
+      throw new Error("ZIP central/local size or CRC mismatch");
+    const start = p + 30 + nameLength + extraLength;
+    check(bytes, start, entry.compressedSize);
+    if (start + entry.compressedSize > archive.centralOffset)
+      throw new Error("ZIP payload overlaps directory");
+    const output = bytes.slice(start, start + entry.compressedSize);
+    if ((crc32(output) >>> 0) !== entry.crc32) throw new Error("ZIP entry CRC mismatch");
+    return output;
+  }
+  return {inspect, extractStored};
+})();
+END_STORED_ZIP
+
+Actual-source reproduction
+Read runtimeSource between BEGIN_RUNTIME and END_RUNTIME, and storedZipSource between BEGIN_STORED_ZIP and END_STORED_ZIP. In the functions runtime, execute the following. Emit one image per call when inspecting several fields, so output truncation cannot hide a comparison.
+BEGIN_ACTUAL_SOURCE_TEST
+const codec = Function(runtimeSource + "; return NativeGray;")();
+const zip = Function(storedZipSource + "; return StoredZip;")();
+const fetched = await tools.mcp__codex_apps__google_drive_fetch({
+  url: "[private Drive link removed]",
+  download_raw_file: true,
+  include_base64: true
+});
+const archive = codec.fromBase64(fetched.structuredContent.b64_string);
+const jpeg = zip.extractStored(archive, "images/94/94_scan024.jpg", codec.crc32);
+const gray = codec.decodeJpeg(jpeg);
+text({archiveBytes: archive.length, jpegBytes: jpeg.length,
+  crc32: codec.crc32(jpeg).toString(16), width: gray.width, height: gray.height});
+const crop = codec.crop(gray, 480, 145, 1040, 245, 1.2);
+image("data:image/png;base64," + codec.toBase64(codec.encodePng(crop)));
+END_ACTUAL_SOURCE_TEST

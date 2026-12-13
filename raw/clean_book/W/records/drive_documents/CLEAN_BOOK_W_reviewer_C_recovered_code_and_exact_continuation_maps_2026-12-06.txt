@@ -1,0 +1,314 @@
+CLEAN_BOOK_W reviewer C — recovered code and exact continuation maps
+Reconstructed on 2026-12-06 while the execution environment is offline. This document distinguishes a byte-exact recovered code file from new reconstruction prototypes. No code below has been installed or executed against the offline workspace.
+Companion verified boundary dossier: [private Drive link removed]
+Its duplicate: [private Drive link removed]
+
+1. Byte-exact recovered staged layout module
+The following complete text was reconstructed from the actual pre-outage sed output. UTF-8 SHA-256 was computed directly in the cloud tool runtime and exactly equals the recorded original file hash:
+9fe36f392ad31fe9b758913ff11357f8d1be3e04e4652c174892ee799c7a050c.
+The recovered text is 3,949 UTF-16 units and ends with one newline. It belongs at H/candidate03_geometry_stage/layout_repairs.py, where H is out/work/reviewer_c/master_integration.
+This exact text may be restored only after checking the existing file or a fresh destination. Do not overwrite a differing surviving file. Its associated full176-record plan is not recovered byte-for-byte here.
+BEGIN EXACT RECOVERED layout_repairs.py
+"""Exact generated-body layout wrappers; diplomatic source bytes stay intact."""
+import json
+from pathlib import Path
+HERE=Path(__file__).resolve().parent
+STYLE=r'''
+% These wrappers are used only at individually hash-bound full-form sites.
+% Their argument is the original source-mark command, evaluated once.
+\newcommand\ArchiveBreakIllegible[1]{{\let\nobreakspace\space#1}}
+\newcommand\ArchiveWrappedIllegible[2]{%
+  \ifmmode
+    \text{\parbox[c]{#1}{\raggedright\let\nobreakspace\space\strut#2\strut}}%
+  \else
+    \hspace{0pt}\parbox[c]{#1}{\raggedright\let\nobreakspace\space\strut#2\strut}\hspace{0pt}%
+  \fi}
+% Only enumerated numeric textcircled sites use this geometry wrapper.
+% The node measures exactly the unchanged argument and encloses its text box.
+\newcommand\ArchiveNumberCircle[1]{\ifmmode\else\leavevmode\fi\hbox{\tikz[baseline=(archiveNumber.base)]{%
+  \node[draw,circle,inner sep=.8pt,outer sep=0pt,line width=.35pt]
+    (archiveNumber) {\normalfont#1};}}}
+
+% Enumerated long-label enclosures retain their complete argument once.
+\newcommand\ArchiveLabelOval[1]{\ifmmode\else\leavevmode\fi\hbox{%
+  \tikz[baseline=(archiveLabel.base)]{%
+    \node[draw,ellipse,inner xsep=.8pt,inner ysep=1.1pt,outer sep=0pt,line width=.35pt]
+      (archiveLabel) {\normalfont#1};}}}
+% The live year and its three-sided frame share one baseline-aligned node.
+\newcommand\ArchiveYearFrame[1]{\ifmmode\else\leavevmode\fi\hbox{%
+  \tikz[baseline=(archiveYear.base)]{%
+    \node[inner sep=0pt,outer sep=0pt,minimum width=1.2cm,minimum height=.42cm]
+      (archiveYear) {#1};
+    \draw (archiveYear.north west)--(archiveYear.south west)--
+      (archiveYear.south east)--(archiveYear.north east);}}}
+% Preserve an overlay's exact path and content origins, and reserve their union.
+% Picture is evaluated before content because it measures the existing box0.
+\newcommand\ArchiveReserveOverlay[2]{\begingroup
+  \setbox2=\hbox{#1}%
+  \setbox4=\hbox{#2}%
+  \dimen0=\wd2\ifdim\wd4>\dimen0\dimen0=\wd4\fi
+  \dimen2=\ht2\ifdim\ht4>\dimen2\dimen2=\ht4\fi
+  \dimen4=\dp2\ifdim\dp4>\dimen4\dimen4=\dp4\fi
+  \advance\dimen2 by .6pt\advance\dimen4 by .6pt
+  \hbox{\kern.6pt\vrule width0pt height\dimen2 depth\dimen4
+    \hbox to\dimen0{\rlap{\copy2}\copy4\hss}\kern.6pt}%
+  \endgroup}
+
+'''
+def apply(body,pid,lang,form,source_sha,inventory):
+    plan=json.loads((HERE/'LAYOUT_REPAIR_PLAN.json').read_text())
+    selected=[r for r in plan['repairs'] if (r['page'],r['language'])==(pid,lang) and r['form'] in {form,'both'}]
+    if not selected:return body,[]
+    marks={r['id']:r for r in inventory};events=[]
+    for row in selected:
+        assert source_sha==row['source_sha256'],(pid,lang,'layout plan source hash changed')
+        if row['kind']=='exact_snippet':
+            count=body.count(row['before'])
+            expected=row.get('expected_occurrences',1)
+            assert count==expected,(pid,lang,'exact snippet occurrence count differs',count,expected)
+            assert row['after'] not in body
+            body=body.replace(row['before'],row['after'],expected)
+            events.append({**row,'projected_occurrences':expected})
+            continue
+        mark=marks[row['mark_id']]
+        assert mark['source_argument']==row['source_argument'],(pid,lang,row['mark_id'],'argument changed')
+        assert mark['mode']==row['source_mode']
+        original=r'\ArchiveSourceMark{'+row['mark_id']+r'}{\illegible{'+row['source_argument']+'}}'
+        count=body.count(original)
+        assert 1<=count<=2,(pid,lang,row['mark_id'],'unexpected projected occurrence count',count)
+        wrapped=(r'\ArchiveBreakIllegible{'+original+'}' if row['kind']=='break_spaces'
+                 else r'\ArchiveWrappedIllegible{'+row['width']+'}{'+original+'}')
+        assert wrapped not in body
+        body=body.replace(original,wrapped)
+        events.append({**row,'before':original,'after':wrapped,'projected_occurrences':count})
+    return body,events
+END EXACT RECOVERED layout_repairs.py
+
+2. Exact prior read-only replay result
+The following replay logic was actually run read-only during the CP19 hold. It checked every before/after group SHA in B's four-form proposal and printed four true/true results. No master, source or proposal file was written. The code is preserved as the actual algorithm; its original ad-hoc command was not a separate source file.
+BEGIN PRIOR READ-ONLY GROUP REPLAY
+# Read-only B group replay that actually passed before the outage.
+# Run with python -B after exact candidate02 and B proposal restoration.
+from pathlib import Path
+import json, hashlib
+b=Path('CLEAN_BOOK_W/out')
+x=json.loads((b/'work/reviewer_b/printout105_fill/GROUP_EXACT_MASTER_MAPS.json').read_text())
+sha=lambda s:hashlib.sha256(s.encode()).hexdigest()
+for f in x['forms']:
+    s=(b/f['master']).read_text()
+    first=s.index('% BEGIN_SOURCE 105_scan021 ')
+    last=s.index('% END_SOURCE 105_scan033\n')+len('% END_SOURCE 105_scan033\n')
+    old=s[first:last]
+    q=old
+    for e in f['wrapper_events']:
+        a=q.index('% BEGIN_SOURCE '+e['page']+' ')
+        z=q.index('% END_SOURCE '+e['page']+'\n',a)
+        part=q[a:z]
+        assert part.count(e['before_prefix'])==1
+        assert part.count(e['before_suffix'])==1
+        part=part.replace(e['before_prefix'],e['after_prefix'],1)
+        part=part.replace(e['before_suffix'],e['after_suffix'],1)
+        q=q[:a]+part+q[z:]
+    m=f['array26']
+    assert q.count(m['before'])==1
+    q=q.replace(m['before'],m['after'],1)
+    new=f['outer_begin']+q+f['outer_end']
+    print(f['language'],f['form'],
+          'before_bound',sha(old)==f['before_group_sha256'],
+          'after_bound',sha(new)==f['after_group_sha256'])
+# Actual result before outage:
+# fr reading before_bound True after_bound True
+# fr full before_bound True after_bound True
+# en reading before_bound True after_bound True
+# en full before_bound True after_bound True
+END PRIOR READ-ONLY GROUP REPLAY
+
+3. Proposed wrapper integration prototype
+The next block is NEW reconstruction code, written for the recovery dossier. It has not been syntax-tested, executed, accepted, or installed. It implements the already discussed exact group-span approach and must be checked against restored B proposal bytes before use.
+In particular, split_body follows the current integration boundary contract; prefix/suffix equality, source hashes and full before/after group hashes remain required. The unchanged existing source-body and non-source audits run after inverse_exact_groups. A source order or hash mismatch must stop integration.
+BEGIN NEW UNEXECUTED GROUP PROTOTYPE
+"""NEW reconstruction prototype, not a recovered pre-outage implementation.
+Apply the separately verified B group proposal after ordinary source integration.
+No frozen source file is written by this module.
+"""
+from pathlib import Path
+import hashlib, json, re
+
+BLOCK = re.compile(
+    r'^% BEGIN_SOURCE (\S+) (\S+) ([a-f0-9]{64})\n'
+    r'(.*?)^% END_SOURCE \1\n', re.M | re.S)
+
+def sha(text):
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+def split_body(block):
+    a = block.index(r'\renewcommand\ArchiveScanAnchor')
+    a = block.index('\n', a) + 1
+    if block[a:].startswith(r'\EditionPageHeading{'):
+        a = block.index('\n', a) + 1
+    b = block.rindex('\n\\ArchiveEndScan\n')
+    return block[:a], block[a:b], block[b:]
+
+def apply_exact_group(text, language, form, proposal, proposal_sha256):
+    """proposal is one verified GROUP_EXACT_MASTER_MAPS.json forms row."""
+    assert proposal["language"] == language
+    assert proposal["form"] == form
+    ids = proposal["source_order"]
+    assert ids == [
+        "105_scan021", "105_scan023", "105_scan026",
+        "105_scan031", "105_scan033"]
+    found = list(BLOCK.finditer(text))
+    matches = {m[1]: m for m in found}
+    indexes = [i for i,m in enumerate(found) if m[1] in ids]
+    assert indexes == list(range(indexes[0], indexes[0]+len(ids)))
+    assert [found[i][1] for i in indexes] == ids
+    first, last = matches[ids[0]], matches[ids[-1]]
+    before = text[first.start():last.end()]
+    assert sha(before) == proposal["before_group_sha256"]
+    events = {e["page"]:e for e in proposal["wrapper_events"]}
+    array_map = proposal["array26"]
+    changes = []
+
+    def replace(m):
+        pid, lang, source_sha, block = m.groups()
+        assert lang == language
+        prefix, body, suffix = split_body(block)
+        if pid in events:
+            e = events[pid]
+            assert source_sha == e["source_sha256"]
+            assert prefix == e["before_prefix"]
+            assert suffix == e["before_suffix"]
+            assert sha(body) == e["body_sha256_unchanged"]
+            prefix, suffix = e["after_prefix"], e["after_suffix"]
+            changes.append({"page":pid, "kind":"exterior orientation pair",
+                            "before_prefix":e["before_prefix"],
+                            "after_prefix":prefix,
+                            "before_suffix":e["before_suffix"],
+                            "after_suffix":suffix})
+        if pid == "105_scan026":
+            assert body.count(array_map["before"]) == 1
+            assert array_map["after"] not in body
+            body = body.replace(array_map["before"],array_map["after"],1)
+            changes.append({"page":pid,"kind":"60-row body flow",
+                            "before":array_map["before"],
+                            "after":array_map["after"],
+                            "payload_sha256":array_map["payload_sha256"],
+                            "rows":array_map["rows"]})
+        return (f"% BEGIN_SOURCE {pid} {lang} {source_sha}\n"
+                +prefix+body+suffix+f"% END_SOURCE {pid}\n")
+
+    core = BLOCK.sub(replace, before)
+    after = proposal["outer_begin"] + core + proposal["outer_end"]
+    assert sha(after) == proposal["after_group_sha256"]
+    assert [m[1] for m in BLOCK.finditer(after)] == ids
+    event = {
+        "kind":"exact grouped-landscape source-span projection",
+        "language":language,"form":form,"source_order":ids,
+        "proposal_sha256":proposal_sha256,
+        "before_sha256":sha(before),"after_sha256":sha(after),
+        "before":before,"after":after,
+        "component_changes":changes,
+        "raw_source_mutations":[],
+        "inverse":"Replace exact after span with exact before span, "
+                  "then run every pre-existing structural assertion."
+    }
+    return text[:first.start()]+after+text[last.end():], event
+
+def inverse_exact_groups(text, events):
+    for e in reversed(events):
+        assert sha(e["before"]) == e["before_sha256"]
+        assert sha(e["after"]) == e["after_sha256"]
+        assert text.count(e["after"]) == 1
+        text = text.replace(e["after"],e["before"],1)
+    return text
+END NEW UNEXECUTED GROUP PROTOTYPE
+
+4. Existing strict compile helper text
+The following helper was actually read before the outage. It is expected to already exist in CP18; preserve that copy and compare bytes before any restoration. Its text is recovered here, but no previously recorded original SHA was available for an independent exact-byte comparison in this recovery turn.
+It delegates to the supplied strict compile recorder and refuses to overwrite an existing compile manifest. It does not lower discovery, stable-input, reference-settlement or pass gates.
+BEGIN RECOVERED compile_generation.py TEXT
+#!/usr/bin/env python3
+"""Run the supplied strict compile recorder on one integrated diagnostic master."""
+from pathlib import Path
+import argparse,json,sys
+HERE=Path(__file__).resolve().parent
+PKG=HERE.parents[3]
+sys.path.insert(0,str(PKG/'edition'))
+from build_edition import compile_tex
+ap=argparse.ArgumentParser();ap.add_argument('generation');ap.add_argument('stem');args=ap.parse_args()
+path=HERE/args.generation/(args.stem+'.tex')
+assert path.is_file() and (path.parent/'GENERATION.json').is_file()
+assert not (path.parent/'reports'/(args.stem+'_compile.json')).exists(),'Preserve earlier compile record; use a fresh generation for another attempt'
+result=compile_tex(path)
+print(json.dumps(result,ensure_ascii=False,indent=2),flush=True)
+raise SystemExit(0 if result['ok'] else 1)
+END RECOVERED compile_generation.py TEXT
+
+5. Receipt reconstruction procedure
+The following new procedure verifies surviving/regenerated binaries against their original render receipt. It does not recreate the original JSON serialization or claim new viewing. The original eight actual display observations and their PNG/PDF hashes are preserved in the companion dossier.
+BEGIN NEW RECEIPT RECONSTRUCTION PROCEDURE
+# New receipt reconstruction procedure; do not overwrite an original receipt.
+# Preserve the eight original actual observations in the recovery dossier.
+# Verify original binaries when available; do not mark regenerated bytes original.
+from pathlib import Path
+import hashlib, json
+from datetime import datetime, timezone
+p=Path('/workspace/scratch/7b633c901510/CLEAN_BOOK_W/out/work/reviewer_c/master_integration/candidate03_geometry_specimens')
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+r=json.loads((p/'RENDER_RECEIPT.json').read_text())
+expected_plan='7521ba8df4e99ce35a0a4d6100b130da2f7c425ef4361e941a13f7c047270a55'
+assert r['pending_plan_sha256']==expected_plan
+for f in r['forms']:
+    assert sha(p/f['pdf'])==f['pdf_sha256']
+    for im in f['images']:
+        assert sha(p/im['image'])==im['sha256']
+# At this point use the original VIEW_RECEIPT if its bytes survive and hash equals:
+# b78ef06b62f47ca5788c28d48c0f2ca206a033281da3f97bef600d9a3c3e1119
+# Otherwise create a NEW reconstructed-history receipt referencing the Drive
+# dossier and original hash, with reconstruction time and original display time
+# separated. Never assign the original SHA to newly serialized JSON.
+# No fresh actual-display claim follows from this verification loop.
+END NEW RECEIPT RECONSTRUCTION PROCEDURE
+
+6. Plan reconstruction boundaries and exact map contracts
+The original staged176-record plan SHA was7521ba8df4e99ce35a0a4d6100b130da2f7c425ef4361e941a13f7c047270a55. The plan file's complete bytes, stage_candidate03_geometry.py, render_candidate03_geometry_specimens.py, the original VIEW_RECEIPT JSON timestamp/serialization, and CP19_C_STAGED_BOUNDARY JSON bytes are unavailable from retained text alone. Their original hashes and paths are preserved in the companion dossier. Recover them from surviving storage first.
+Candidate02's live revision5 plan had128 records, SHA7613338f289497b76219ed8a00974b24fa99d75a5709f08209acb02e65aa5a36. The retained context does not contain all128 exact records. Compare CP18 contents and any surviving candidate02 preparation files before reconstructing missing records.
+The48 candidate03 additions comprise40 language-specific enclosure maps, four1/92 inline-frame maps, two66/2 live-year-frame maps, and two1/104 reading-only empty-box maps. A/B geometry dossiers and the frozen annotated source bodies supply the exact strings. Do not invent spacing, mark IDs, alternative spellings or drawing paths.
+For each enclosure mapping, replace only the exact textcircled command name with ArchiveNumberCircle or ArchiveLabelOval and keep the complete annotated argument byte-identical. Bind the raw-source SHA and exact occurrence count. Merge reading/full records only when the projected before/after bytes actually match.
+For1/92, identify only the first two x=wd0 measured drawing overlays corresponding to formula32 and33. Preserve the complete original drawing argument and box0 content; reserve their union with the recovered macro. The unrelated x=1em heading mark and remaining lower overlays stay unchanged.
+For66/2line12 the old exact source form is:
+\rlap{\tikz[baseline=-.5ex]{\draw (0,.42)--(0,0)--(1.2,0)--(1.2,.42);}}\makebox[1.2cm]{1964}
+The generated replacement is ArchiveYearFrame with the literal1964 argument. Native evidence binds this alignment correction; neither year nor frame width changes.
+For1/104 the recovered exact EN reading map was:
+before: \boxed{\deleted{\ArchiveSourceMark{1_scan104-unsure0003}{\ArchiveDoubt{N(u)}{N(u)}}}}
+after: \ArchiveFullBlock{\boxed{\deleted{\ArchiveSourceMark{1_scan104-unsure0003}{\ArchiveDoubt{N(u)}{N(u)}}}}}
+Raw EN source SHA d7c6473ecaefecc8c9939be6e52003d43f453a44b386409235cd1ac06eb1ba51; physical line23. The French map must be read from the exact annotated French source rather than inferred from this EN string.
+
+7. Low-fill integration requirements
+105/17 has four exact ordinary snippet maps, two per language, with31/22-row payload hashes in B's FLOW_RENDER_RECEIPT.json and actual bounded views in FLOW_VIEW_RECEIPT.json. They were verified before the outage but not applied by C. Keep every row, font and column template, and bind both receipts.
+105/21–33 uses the complete group prototype above only after B's original GROUP_EXACT_MASTER_MAPS.json, GROUP_VIEW_RECEIPT.json and GROUP_RENDER_RECEIPT.json are restored/verified. Do not add the26 body map twice, once in the ordinary plan and once in the group projection.
+113/9 and57/36 require A's effective PDF character/font/point-size proof and actual page-flow views before integration. The9.5/11.4 declaration at113/9 alone does not prove unchanged effective size.
+FR83/77's21 entirely deleted-line external break removals are reading-only. EN is identity because ArchiveFullBlock already removes its corresponding unit. Add a final newline to each before/after selector as appropriate so the after-string is not merely a substring of the before-string; select from the annotated generated body and preserve its mark IDs. Confirm unique inverses per line.
+
+8. Continuation commands and gates
+After storage recovery and explicit parent release, use a fresh generation directory:
+python H/integrate_masters.py --generation ABSOLUTE_FRESH_DIRECTORY --central-records-only
+Run the independent structural audit with group inverses applied before its existing assertions:
+python H/audit_integrated_structure.py ABSOLUTE_FRESH_DIRECTORY
+Compile one form at a time and retain peak-resource evidence:
+ /usr/bin/time -v python H/compile_generation.py ABSOLUTE_FRESH_DIRECTORY STEM
+Capture stdout/stderr in new immutable report files. Preserve every failed attempt. Do not audit an incomplete PDF.
+After a successful strict compile:
+python H/audit_integrated_pdf.py ABSOLUTE_FRESH_DIRECTORY STEM --phase final_candidate03_after_source_freeze
+python H/check_text_page_bounds.py --output NEW_HASH_BOUND_JSON PDF
+Prepare each stable form's assignment in a new direct-child directory:
+python H/prepare_final_visual_plan.py --generation ABSOLUTE_FRESH_DIRECTORY --output out/work/final_visual_review/STEM_candidate03 --stem STEM
+Add all five grouped105source blocks to the visual plan and preserve all prior enclosure/figure/reading-expansion targets.
+The release helper needs a new candidate03 version or parameterization, preserving the candidate02 source and receipts. It must reject any compile/audit/link/bounds failure.
+Actual reviewer allocation remains rootFRreading, AENreading, BENfull, CFRfull. Use root's exact-PNG carry-forward helper only with unchanged bytes/dimensions/DPI, a genuine prior pass and preserved old PDF hash. Issue pages never transfer. All changed/new required pages need actual displays.
+No final book, checker, source or PDF acceptance is supplied by this recovery document.
+
+9. Recovery-text verification
+The exact recovered layout module SHA equals its original SHA as stated above. The other code blocks are labelled according to their evidence status.
+Boundary dossier normalized-content SHA-256, excluding Google's extra terminal newline: d3bff6559c22e0f191b46a6fe9855c5df9e59b0230178c3d5296ef46f255e2fb.
+This document will be read back character-for-character, copied through Drive copy_file, and the duplicate read back before reporting completion.

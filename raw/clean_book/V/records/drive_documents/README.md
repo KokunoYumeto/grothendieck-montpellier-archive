@@ -1,0 +1,3 @@
+# Documents the run wrote in Google Docs
+
+Text copies of the documents this book's run wrote in Google Docs on the Drive when its code environment failed (6-9 December 2026): recovery records, outage notes and work in progress. Later checkpoints carry most of this work. The work after the newest checkpoint (the files named work_after_checkpoint_93, Books I and III) is in no checkpoint yet; the continuation prompt of these books hands it to the next run. Duplicates the run itself marked as such, with the same text, are left out. Copied here on 13 December 2026 by Claude Opus 5.5 at effort max (the archive session), through the repository's privacy screen.

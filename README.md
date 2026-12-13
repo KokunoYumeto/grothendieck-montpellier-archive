@@ -19,7 +19,7 @@ Each book comes in French and English, as a **reading edition** (his insertions 
 
 Files from the second release, [edition-2](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-2) (5 December; Book W's PDFs replaced by its finished edition on 6 December, Book II's on 7 December). A grey button is the first release, [edition-1](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-1) (3 December), which holds only the manuscripts finished by 2 December; the full book follows when its run is done.
 
-## Where the checking stands (9 December 2026)
+## Where the checking stands (13 December 2026)
 
 One run per book checks every listed doubtful place against the scan, reads again every page that was read only once, and rebuilds the book; each book is released again when its run is done. The runs' text and records as they stand are in `raw/clean_book/<book>/`.
 
@@ -31,7 +31,7 @@ One run per book checks every listed doubtful place against the scan, reads agai
 | Book III | In progress: 11,440 of 11,440 listed places decided on the scans (100%), 3,995 of them kept open, where the ink does not settle the reading. |
 | Book IV | In progress: 2,500 of 14,309 listed places decided on the scans (17%), 290 of them kept open, where the ink does not settle the reading. |
 | Book V | In progress: 5,153 of 14,451 listed places decided on the scans (35%), 2,411 of them kept open, where the ink does not settle the reading. |
-| Book VI | In progress: 922 of 27,365 listed places decided on the scans (3%), 76 of them kept open, where the ink does not settle the reading. |
+| Book VI | In progress: 1,000 of 27,365 listed places decided on the scans (3%), 91 of them kept open, where the ink does not settle the reading. |
 | The workshop | **Finished** (6 December). All 5,343 listed places decided on the scans, 2,340 of them kept open, visibly uncertain with the readings the ink allows; every page read only once was read again in full. |
 
 A snapshot of the whole project on 17 November 2026: [status/STATUS_2026-11-17.html](status/STATUS_2026-11-17.html) (download it and open it in a browser).

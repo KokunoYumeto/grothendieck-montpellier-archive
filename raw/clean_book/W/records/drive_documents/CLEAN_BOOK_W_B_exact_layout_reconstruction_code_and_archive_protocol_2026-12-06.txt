@@ -1,0 +1,574 @@
+CLEAN_BOOK_W — B recoverable code and archive protocol
+Reconstructed directly in Google Drive during the 2026-12-06 workspace outage. This document preserves exact working transformation strings and code visible in retained conversation, plus the accepted archive specification. It is new reconstruction prose. Historical hashes identify original files, not this Google Doc. Source and build work remain held. The evidence companion is [private Drive link removed] .
+The two105scripts below are transcribed from their actual applied source payloads; their original script hashes were stored in now-unavailable receipt JSON but were not printed in retained context. Restore as new reconstruction events, compare surviving originals before any overwrite, and preserve separate timestamps. Their wrappers, payload capture, row counts, data order and successful observed results are documented in the evidence companion.
+
+1. prepare_printout105_flow.py
+"""Bounded book-style printout specimens; frozen source and masters stay intact."""
+from pathlib import Path
+from datetime import datetime, timezone
+import hashlib, json, os, re, shutil, subprocess
+import fitz
+
+B = Path(__file__).resolve().parent
+OUT = B.parents[1]
+S = B / 'printout105_fill'
+
+def sha(p):
+    h = hashlib.sha256()
+    with p.open('rb') as f:
+        for chunk in iter(lambda: f.read(1024 * 1024), b''):
+            h.update(chunk)
+    return h.hexdigest()
+
+def digest(s):
+    return hashlib.sha256(s.encode()).hexdigest()
+
+def source_block(master, pid):
+    m = re.search(r'^% BEGIN_SOURCE ' + re.escape(pid) + r' .*?\n(.*?)^% END_SOURCE ' + re.escape(pid) + r'\n', master, re.M | re.S)
+    assert m, pid
+    return m.group(1)
+
+def project_17(body):
+    pattern = re.compile(r'\\diagram\{\\begin\{array\}\{c@\{\\quad\}l@\{\\quad\}c\}(.*?)\\end\{array\}\}', re.S)
+    matches = list(pattern.finditer(body))
+    assert len(matches) == 2
+    rows = []
+    def replace(m):
+        payload = m.group(1)
+        row_values = payload.strip().split('\\\\')
+        assert not row_values[-1].strip()
+        row_values = row_values[:-1]
+        assert len(row_values) == [31, 22][len(rows)]
+        # All original row tokens, separators, spaces and fonts survive literally.
+        before = m.group(0)
+        after = (r'\begingroup\setlength{\tabcolsep}{\arraycolsep}'
+                 r'\setlength{\LTpre}{\smallskipamount}\setlength{\LTpost}{\smallskipamount}'
+                 r'\begin{longtable}{c@{\quad}l@{\quad}c}' + payload +
+                 r'\end{longtable}\endgroup\ArchiveFlushNotes')
+        assert after.count(payload) == 1
+        rows.append(dict(before=before, after=after, rows=len(row_values),
+                         payload_sha256=digest(payload), row_sha256=[digest(x) for x in row_values],
+                         inverse='Replace this exact longtable wrapper by its recorded diagram/array wrapper; the payload is byte-identical.'))
+        return after
+    new = pattern.sub(replace, body)
+    return new, rows
+
+def main():
+    S.mkdir(exist_ok=True)
+    assert not (S / 'FLOW_RENDER_RECEIPT.json').exists()
+    env = os.environ.copy()
+    env.update(json.loads((OUT / 'work/build_preflight/tex_environment.json').read_text()))
+    receipt = dict(created_utc=datetime.now(timezone.utc).isoformat(),
+                   status='Prepared and rendered; actual views pending.',
+                   script_sha256=sha(Path(__file__)), source_mutations=[], current_book_mutations=[],
+                   inputs=[], projections=[], specimens=[])
+    for lang, stem in [('fr', 'W_FR_lecture'), ('en', 'W_EN_full')]:
+        master_path = OUT / 'books' / (stem + '.tex')
+        master = master_path.read_text()
+        preamble = re.sub(r'\\graphicspath\{.*?\}\n', '', master.split(r'\begin{document}', 1)[0])
+        blocks = [source_block(master, f'105_scan{n:03d}') for n in [13, 15, 17, 19]]
+        projected, maps = project_17(blocks[2])
+        src = OUT / 'pages' / lang / '105/105_scan017.tex'
+        raw_projected, raw_maps = project_17(src.read_text())
+        assert [x['payload_sha256'] for x in maps] == [x['payload_sha256'] for x in raw_maps]
+        receipt['inputs'].append(dict(language=lang, source=str(src.relative_to(OUT)), source_sha256=sha(src),
+                                      master=str(master_path.relative_to(OUT)), master_sha256=sha(master_path)))
+        receipt['projections'].append(dict(page='105_scan017', language=lang, form='both', source_sha256=sha(src),
+                                           exact_maps=maps, wrapper_changes_outside_source_body=[],
+                                           font_map='All existing fontsize/selectfont commands, every texttt call, and the exact column template survive; tabcolsep is set equal to the previous arraycolsep.'))
+        for variant in ['before', 'flow']:
+            d = S / f'figure105_{variant}_book_geometry'
+            d.mkdir(exist_ok=True)
+            for name in ['archive.sty', 'edition-book.sty', 'clean-book-run.sty']:
+                shutil.copyfile(OUT / 'books' / name, d / name)
+            body_blocks = list(blocks)
+            if variant == 'flow':
+                body_blocks[2] = projected
+            tex = d / f'updated_{lang}.tex'
+            tex.write_text(preamble + '\n' + r'\begin{document}' + '\n' + ''.join(body_blocks) + '\n' + r'\end{document}' + '\n')
+            runenv = env.copy()
+            runenv['TEXINPUTS'] = str(d) + os.pathsep + str(OUT / 'books') + os.pathsep + env.get('TEXINPUTS', '')
+            for passno in [1, 2]:
+                r = subprocess.run(['lualatex', '-interaction=nonstopmode', '-halt-on-error', tex.name], cwd=d, env=runenv,
+                                   stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+                (d / f'{lang}_pass{passno}.stdout').write_text(r.stdout)
+                assert r.returncode == 0, r.stdout[-4000:]
+            pdf = tex.with_suffix('.pdf')
+            doc = fitz.open(pdf)
+            images = []
+            for i, page in enumerate(doc):
+                png = d / f'{lang}_page_{i+1:02d}.png'
+                page.get_pixmap(matrix=fitz.Matrix(120/72, 120/72)).save(png)
+                images.append(dict(page=i+1, path=str(png.relative_to(S)), sha256=sha(png), status='rendered, not yet viewed'))
+            log = tex.with_suffix('.log').read_text(errors='replace')
+            over = [float(x) for x in re.findall(r'Overfull \\[hv]box \(([0-9.]+)pt too (?:wide|high)\)', log)]
+            receipt['specimens'].append(dict(language=lang, variant=variant, tex=str(tex.relative_to(S)), tex_sha256=sha(tex),
+                                             pdf=str(pdf.relative_to(S)), pdf_sha256=sha(pdf), pages=len(doc),
+                                             over_2pt=sum(x > 2 for x in over), maximum_overflow=max(over, default=0), images=images))
+            print(lang, variant, 'pages', len(doc), 'over2', sum(x > 2 for x in over), flush=True)
+    (S / 'FLOW_RENDER_RECEIPT.json').write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + '\n')
+    print(S / 'FLOW_RENDER_RECEIPT.json')
+
+if __name__ == '__main__':
+    main()
+
+
+2. prepare_printout105_group.py
+"""Bounded reversible shared-landscape experiment for the five 105 printouts."""
+from pathlib import Path
+from datetime import datetime, timezone
+import json, os, re, shutil, subprocess
+import fitz
+from prepare_printout105_flow import B, OUT, S, sha, digest, source_block
+
+def project_26(body):
+    pattern = re.compile(r'\\diagram\{\\begin\{array\}\{llll\}(.*?)\\end\{array\}\}', re.S)
+    matches = list(pattern.finditer(body))
+    assert len(matches) == 1
+    m = matches[0]
+    payload = m.group(1)
+    row_values = payload.strip().split('\\\\')
+    assert not row_values[-1].strip()
+    row_values = row_values[:-1]
+    before = m.group(0)
+    after = (r'\begingroup\setlength{\tabcolsep}{\arraycolsep}'
+             r'\setlength{\LTpre}{\smallskipamount}\setlength{\LTpost}{\smallskipamount}'
+             r'\begin{longtable}{llll}' + payload + r'\end{longtable}\endgroup\ArchiveFlushNotes')
+    new = body[:m.start()] + after + body[m.end():]
+    assert new.count(payload) == 1
+    return new, dict(before=before, after=after, rows=len(row_values), payload_sha256=digest(payload),
+                     row_sha256=[digest(x) for x in row_values],
+                     inverse='Replace this exact longtable wrapper with the recorded diagram/array wrapper; preserve all enclosed bytes.')
+
+def main():
+    assert not (S / 'GROUP_RENDER_RECEIPT.json').exists()
+    env = os.environ.copy()
+    env.update(json.loads((OUT / 'work/build_preflight/tex_environment.json').read_text()))
+    receipt = dict(created_utc=datetime.now(timezone.utc).isoformat(),
+                   status='Bounded grouping experiment rendered; actual views pending.',
+                   script_sha256=sha(Path(__file__)), source_mutations=[], current_book_mutations=[],
+                   inputs=[], projections=[], specimens=[])
+    for lang, stem in [('fr','W_FR_lecture'), ('en','W_EN_full')]:
+        master_path = OUT / 'books' / (stem + '.tex')
+        master = master_path.read_text()
+        preamble = re.sub(r'\\graphicspath\{.*?\}\n', '', master.split(r'\begin{document}', 1)[0])
+        ids = [f'105_scan{x:03d}' for x in [21,23,26,31,33]]
+        blocks = [source_block(master, pid) for pid in ids]
+        projected = list(blocks)
+        projected[2], table_map = project_26(projected[2])
+        raw = (OUT / 'pages' / lang / '105/105_scan026.tex').read_text()
+        _, raw_map = project_26(raw)
+        assert raw_map['payload_sha256'] == table_map['payload_sha256']
+        boundaries = []
+        for i in [0,1,4]:
+            before = projected[i]
+            assert before.count('\\begin{landscape}\n') == 1
+            assert before.count('\\end{landscape}\n') == 1
+            projected[i] = before.replace('\\begin{landscape}\n', '', 1).replace('\\end{landscape}\n', '', 1)
+            boundaries.append(dict(page=ids[i], before_sha256=digest(before), after_sha256=digest(projected[i]),
+                                   begin_before='\\begingroup\n\\begin{landscape}\n', begin_after='\\begingroup\n',
+                                   end_before='\\ArchiveEndScan\n\\end{landscape}\n\\endgroup\n', end_after='\\ArchiveEndScan\n\\endgroup\n'))
+        sources = []
+        for pid in ids:
+            p = OUT / 'pages' / lang / '105' / (pid + '.tex')
+            sources.append(dict(page=pid, path=str(p.relative_to(OUT)), sha256=sha(p)))
+        receipt['inputs'].append(dict(language=lang, master=str(master_path.relative_to(OUT)), master_sha256=sha(master_path), sources=sources))
+        receipt['projections'].append(dict(language=lang, page_order=ids, array26=table_map,
+                                           body_wrapper_map=boundaries,
+                                           outer_begin='\\begin{landscape}\n', outer_end='\\end{landscape}\n',
+                                           orientation_map='21,23,33 retain landscape; 26,31 enter the same landscape run. No other scan moves or changes orientation.',
+                                           invariant='Remove the single outer landscape pair, restore the three recorded per-source pairs, reverse array26 map, and recover every original block byte-for-byte in the same order.'))
+        for variant in ['separate', 'grouped']:
+            d = S / f'figure105_{variant}_book_geometry'
+            d.mkdir(exist_ok=True)
+            for name in ['archive.sty','edition-book.sty','clean-book-run.sty']:
+                shutil.copyfile(OUT / 'books' / name, d / name)
+            content = ''.join(blocks) if variant == 'separate' else '\\begin{landscape}\n' + ''.join(projected) + '\\end{landscape}\n'
+            tex = d / f'updated_{lang}.tex'
+            tex.write_text(preamble + '\n\\begin{document}\n' + content + '\n\\end{document}\n')
+            runenv = env.copy()
+            runenv['TEXINPUTS'] = str(d) + os.pathsep + str(OUT / 'books') + os.pathsep + env.get('TEXINPUTS','')
+            for passno in [1,2]:
+                r = subprocess.run(['lualatex','-interaction=nonstopmode','-halt-on-error',tex.name], cwd=d, env=runenv,
+                                   stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+                (d / f'{lang}_pass{passno}.stdout').write_text(r.stdout)
+                assert r.returncode == 0, r.stdout[-5000:]
+            pdf = tex.with_suffix('.pdf')
+            doc = fitz.open(pdf)
+            images = []
+            for i, page in enumerate(doc):
+                png = d / f'{lang}_page_{i+1:02d}.png'
+                page.get_pixmap(matrix=fitz.Matrix(120/72,120/72)).save(png)
+                images.append(dict(page=i+1,path=str(png.relative_to(S)),sha256=sha(png),status='rendered, not yet viewed'))
+            log = tex.with_suffix('.log').read_text(errors='replace')
+            over = [float(x) for x in re.findall(r'Overfull \\[hv]box \(([0-9.]+)pt too (?:wide|high)\)',log)]
+            receipt['specimens'].append(dict(language=lang,variant=variant,tex=str(tex.relative_to(S)),tex_sha256=sha(tex),
+                                             pdf=str(pdf.relative_to(S)),pdf_sha256=sha(pdf),pages=len(doc),
+                                             over_2pt=sum(x>2 for x in over),maximum_overflow=max(over,default=0),images=images))
+            print(lang, variant, 'pages',len(doc),'over2',sum(x>2 for x in over),flush=True)
+    (S/'GROUP_RENDER_RECEIPT.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
+    print(S/'GROUP_RENDER_RECEIPT.json')
+
+if __name__ == '__main__':
+    main()
+
+
+3. Exact wrapper map and identity of payloads
+105/17, two occurrences per language, column template exactly:
+c@{\quad}l@{\quad}c
+
+Before:
+\diagram{\begin{array}{c@{\quad}l@{\quad}c}
+[EXACT EXISTING PAYLOAD, including its original leading/trailing newlines and row terminators]
+\end{array}}
+
+After:
+\begingroup\setlength{\tabcolsep}{\arraycolsep}\setlength{\LTpre}{\smallskipamount}\setlength{\LTpost}{\smallskipamount}\begin{longtable}{c@{\quad}l@{\quad}c}
+[THE SAME PAYLOAD BYTES]
+\end{longtable}\endgroup\ArchiveFlushNotes
+
+105/26, one occurrence per language:
+Before:
+\diagram{\begin{array}{llll}
+[EXACT EXISTING 60-ROW PAYLOAD]
+\end{array}}
+
+After:
+\begingroup\setlength{\tabcolsep}{\arraycolsep}\setlength{\LTpre}{\smallskipamount}\setlength{\LTpost}{\smallskipamount}\begin{longtable}{llll}
+[THE SAME PAYLOAD BYTES]
+\end{longtable}\endgroup\ArchiveFlushNotes
+
+The bracketed explanatory placeholders above are NOT literal TeX and must never be
+inserted into the edition. The actual code captures payload as regex group1 and
+concatenates that exact byte string once. This preserves FR and EN differences
+without inventing or retranscribing any rows.
+
+Exterior BEGIN_SOURCE prefix at each of105/21,23,33:
+Before: \begingroup\n\begin{landscape}\n[unchanged context prefix]
+After:  \begingroup\n[unchanged context prefix]
+
+Exterior suffix at each:
+Before: \n\ArchiveEndScan\n\end{landscape}\n\endgroup\n
+After:  \n\ArchiveEndScan\n\endgroup\n
+
+Insert one \begin{landscape}\n BEFORE the whole BEGIN_SOURCE105_scan021 marker.
+Insert one \end{landscape}\n AFTER the whole END_SOURCE105_scan033 marker.
+No BEGIN_SOURCE identities, source hashes, context URLs, source bodies, margins
+inside those bodies, source mark IDs, or source order are changed by this wrapper map.
+
+
+4. Four-form exterior-wrapper inverse calculation
+# Reconstructed from the actual pre-outage four-form calculation.
+# Run only against the restored, hash-verified candidate02 master set.
+# Store this as a NEW reconstruction event, keeping the historical view record separate.
+from pathlib import Path
+import re, hashlib, json
+from prepare_printout105_flow import source_block, digest
+from prepare_printout105_group import project_26
+
+def split_body(block):
+    a = block.index('\\renewcommand\\ArchiveScanAnchor')
+    a = block.index('\n', a) + 1
+    if block[a:].startswith('\\EditionPageHeading{'):
+        a = block.index('\n', a) + 1
+    b = block.rindex('\n\\ArchiveEndScan\n')
+    return block[:a], block[a:b], block[b:]
+
+forms = [('fr','reading','W_FR_lecture'),('fr','full','W_FR_complet'),
+         ('en','reading','W_EN_reading'),('en','full','W_EN_full')]
+ids = [f'105_scan{x:03d}' for x in [21,23,26,31,33]]
+plans = []
+for lang, form, stem in forms:
+    master = (OUT/'books'/f'{stem}.tex').read_text()
+    start = master.index('% BEGIN_SOURCE 105_scan021 ')
+    end = master.index('% END_SOURCE 105_scan033\n', start) + len('% END_SOURCE 105_scan033\n')
+    old = master[start:end]
+    assert re.findall(r'^% BEGIN_SOURCE (\S+)', old, re.M) == ids
+    new = old
+    events = []
+    for pid in ['105_scan021','105_scan023','105_scan033']:
+        block = source_block(master, pid)
+        prefix, payload, suffix = split_body(block)
+        assert prefix.count('\\begin{landscape}\n') == 1
+        assert suffix.count('\\end{landscape}\n') == 1
+        np = prefix.replace('\\begin{landscape}\n', '', 1)
+        ns = suffix.replace('\\end{landscape}\n', '', 1)
+        assert new.count(block) == 1
+        new = new.replace(block, np + payload + ns, 1)
+        events.append(dict(page=pid, before_prefix=prefix, after_prefix=np,
+                           before_suffix=suffix, after_suffix=ns,
+                           body_sha256_unchanged=digest(payload)))
+    body26 = source_block(master, '105_scan026')
+    projected26, table_map = project_26(body26)
+    assert table_map['rows'] == 60 and new.count(body26) == 1
+    new = new.replace(body26, projected26, 1)
+    new = '\\begin{landscape}\n' + new + '\\end{landscape}\n'
+    inverse = new[len('\\begin{landscape}\n'):-len('\\end{landscape}\n')]
+    assert inverse.count(projected26) == 1
+    inverse = inverse.replace(projected26, body26, 1)
+    for event in events:
+        block = source_block(master, event['page'])
+        prefix, payload, suffix = split_body(block)
+        forward = event['after_prefix'] + payload + event['after_suffix']
+        assert inverse.count(forward) == 1
+        inverse = inverse.replace(forward, block, 1)
+    assert inverse == old
+    plans.append(dict(language=lang, form=form, source_order=ids,
+                      before_group_sha256=digest(old), after_group_sha256=digest(new),
+                      exact_inverse_recovers_original_span=True,
+                      wrapper_events=events, array26=table_map))
+# Every before/after prefix and suffix must be retained in the new receipt.
+# No source-body content is to be labelled as an exterior-wrapper edit or vice versa.
+
+
+5. Ordered glyph and font comparison
+# The actual ordered font/glyph comparison used this extraction.
+import fitz, json, hashlib
+
+def ordered_monospaced(pdf, exclude_layout_whitespace=False):
+    result = []
+    for page in fitz.open(pdf):
+        for block in page.get_text('dict')['blocks']:
+            for line in block.get('lines', []):
+                for span in line['spans']:
+                    if span['font'].startswith('LMMono'):
+                        result.extend((span['font'], round(span['size'], 4), c)
+                                      for c in span['text']
+                                      if not exclude_layout_whitespace or not c.isspace())
+    return result
+
+# 105/13,15,17,19: exclude_layout_whitespace=False.
+# before == flow exactly; FR count2765 and EN count2689.
+# SHA is sha256(json.dumps(sequence).encode()).hexdigest().
+# FR 8e7dec4962395a3badedf08debaf556ec5d3701f35b1370d54724bbd47fcad9b
+# EN 7500a544e5d177ddfa817107f1008deaeceaddabe1efecbbf6574342c8845920
+#
+# 105/21,23,26,31,33: exclude_layout_whitespace=True.
+# separate == grouped exactly; FR count6372 and EN count6322.
+# FR f3a5747c84d2f0ba9afb3df8956d23304a15d64a1df0e9b908e87914d857b2bf
+# EN 5e6d2d28a7b5a4b2775ec0323f22a6c77e86127b8579af01f8d82a54139a53ed
+#
+# The separate exact TeX-payload equality preserves all source spaces and row bytes.
+# PDF whitespace exclusion in the second check accounts only for wider-line wrapping.
+
+
+6. Guarded checkpoint.py reconstruction delta
+# Exact retained checkpoint.py mutation, expressed as a guarded recovery patch.
+# This is NEW reconstruction code; the before/after strings and hashes are historical.
+from pathlib import Path
+import hashlib, shutil, ast
+
+cp = Path('/workspace/scratch/7b633c901510/CLEAN_BOOK_W/out/scripts/checkpoint.py')
+old = cp.read_text()
+assert hashlib.sha256(old.encode()).hexdigest() == '6dd77d1d96d4fd28d19036ba8bb11d52ce9a494f01fc2b5a50e5dc183f21cd0c'
+oldpara = next(x for x in old.splitlines() if x.startswith('The source corpus is frozen after all checklist decisions'))
+newpara = "The source corpus is frozen after all checklist decisions and all required first-only rereads. Integration of the four book masters is under work/reviewer_c/master_integration. Each candidate manifest binds its reviewed-page snapshot, source blocks, status markers and referenced assets. Real strict compilation receipts record each current outcome, including halted attempts. The final layout and image-inspection gates remain active. work/final_visual_review distinguishes rendered pages from actually viewed pages and retains superseded candidates, open findings and their bounded repair evidence. Continue the assigned visual reviews and exact master-only corrections, then complete the rendering, overflow, glyph, fill, link and image-inspection gates. Run the unchanged supplied checker during substantive final verification. See work/CP{n:02}_CONTINUATION.md for this checkpoint's exact boundary and TYPESETTING.md for the recorded build state."
+assert old.count(oldpara) == 1
+new = old.replace(oldpara, newpara)
+needle = "   if max(im.size)>700 and not authored_render:reason='whole-page source image; provenance retained'\n"
+insert = """   authored_render=authored_render or (p.suffix.lower()=='.png'
+    and p.parent.name=='candidate03_geometry_specimens'
+    and p.name in {f'updated_{language}_{form}_page_{page}.png' for language in ['fr','en'] for form in ['reading','full'] for page in [1,2]}
+    and (p.parent/(p.stem.rsplit('_page_',1)[0]+'.pdf')).is_file()
+    and (p.parent/'RENDER_RECEIPT.json').is_file()
+    and (p.parent/'VIEW_RECEIPT.json').is_file())
+"""
+assert new.count(needle) == 1
+new = new.replace(needle, insert + needle)
+assert hashlib.sha256(new.encode()).hexdigest() == 'd08dda5bd87db001dc69717ec616a597d90c82c648e84d6c51865a148d5726aa'
+start = 'included=[];excluded=[]\n'
+end = "audit={'prepared_utc':now.isoformat()"
+body = new[new.index(start):new.index(end)]
+assert hashlib.sha256(body.encode()).hexdigest() == '5abd9aafc24a54724ce9d33e2bf7eb44eb1b71d076ec2be74c56b4130d38debc'
+ast.parse(new, filename='checkpoint.py')
+# Preserve the original bytes in a newly named recovery-history directory before writing.
+# Do not run checkpoint.py as part of this patch; it merges ledgers and creates an archive.
+# cp.write_text(new) is a separately recorded reconstruction mutation after the backup.
+
+
+7. Static payload helper and equivalence contract
+# Exact contract of the static reusable helper.
+# The function's selection body is the CURRENT checkpoint block copied verbatim,
+# with only four leading spaces added to each line for function indentation.
+SELECTION_BODY_SHA256 = '5abd9aafc24a54724ce9d33e2bf7eb44eb1b71d076ec2be74c56b4130d38debc'
+OLD_SELECTION_BODY_SHA256 = '0643ac48363c207eb4c0ac6e29391e18daaf5eba29cc1d588f98cb0eb5a08afc'
+
+def checkpoint_selection_body(path=CHECKPOINT):
+    source = Path(path).read_text()
+    start = 'included=[];excluded=[]\n'
+    end = "audit={'prepared_utc':now.isoformat()"
+    if source.count(start) != 1 or source.count(end) != 1:
+        raise RuntimeError('Checkpoint payload block cannot be located uniquely')
+    return source[source.index(start):source.index(end)]
+
+def assert_current_filter():
+    body = checkpoint_selection_body()
+    digest = hashlib.sha256(body.encode()).hexdigest()
+    if digest != SELECTION_BODY_SHA256:
+        raise RuntimeError('Current checkpoint filter changed; audit the helper before sealing')
+    return body
+
+def sha256_file(path):
+    digest = hashlib.sha256()
+    with Path(path).open('rb') as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b''):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+# select_payload is STATIC, containing the independently copied checkpoint block:
+#
+# def select_payload(out=OUT):
+#     OUT = Path(out).resolve()
+#     <the complete verbatim block, indented four spaces>
+#     return included, excluded
+#
+# The guard does not substitute dynamic execution for that static helper.
+# The independent comparison runs the checkpoint block in isolation:
+#
+# isolated = {'OUT': out, 'Image': Image}
+# exec(compile(body, str(CHECKPOINT)+':isolated-payload-filter','exec'), isolated)
+# original_included = [str(p.relative_to(out)) for p in isolated['included']]
+# original_excluded = isolated['excluded']
+# included, excluded = select_payload(out)
+# helper_included = [str(p.relative_to(out)) for p in included]
+# assert original_included == helper_included
+# assert original_excluded == excluded
+#
+# The comparison additionally checks checkpoint SHA before/after, refuses to
+# overwrite an earlier receipt, and records full ordered paths/reasons,
+# included counts/bytes/top-level/suffix counts, and exclusions by reason.
+#
+# New candidate03 authored-render category:
+# 'candidate03_geometry_specimens': [
+#   s for s in helper_included
+#   if '/candidate03_geometry_specimens/' in s and s.endswith('.png')
+# ]
+#
+# Exact original helper CLI:
+# python out/scripts/payload_selection.py --verify-against-checkpoint \
+#   --receipt out/work/reviewer_b/FINAL_PAYLOAD_SELECTION_EQUIVALENCE.json
+#
+# Original helper SHA before candidate03:
+# 3f59fec3d4d59192c6c6716f03d4d668871538121d9cff86bf0a4fd794e9d194
+# Historical candidate03 helper SHA:
+# 902d4f6b722aa184b641c927d0e46d9c64177f96081af11193162d155927f6bc
+# Restoring only this core does not establish that full-file SHA; preserve
+# the reconstructed helper's own new hash unless the whole old file matches.
+
+
+8. Accepted final archive protocol
+FINAL ARCHIVE PROTOCOL — accepted by root, no final run performed
+
+Proposed path:
+out/scripts/final_archive.py
+Historical current SHA-256:
+c8a61d5bdaadbdfe53988ed1a408dfe6cd07d2219c26bb5dc0e9a0f5fe445661
+Historical earlier SHA:
+b9834ae0695d6b8e8b7d149cb1051b8abc319c6ecf6ae5a379e89f60c9f3256c
+The amendment corrected post-inventory ordering to Path.parts, matching sorted(Path)
+even for a directory and a dotted sibling sharing a prefix.
+
+Command accepted:
+python out/scripts/final_archive.py --destination /absolute/outside_out/CLEAN_BOOK_W_FINAL.zip
+
+Root alone authors out/work/FINAL_ACCEPTANCE.json:
+{
+  "schema_version": 1,
+  "status": "complete",
+  "accepted_by": "/root",
+  "accepted_utc": "ISO timestamp with timezone",
+  "checker_stdout": "relative/to/out/log.txt",
+  "bound_files": [
+    {"path": "relative/to/out/file", "sha256": "64 lowercase hexadecimal digits"}
+  ]
+}
+
+Mandatory files in bound_files:
+books/W_FR_lecture.pdf
+books/W_FR_lecture.tex
+books/W_FR_lecture.log
+books/W_FR_complet.pdf
+books/W_FR_complet.tex
+books/W_FR_complet.log
+books/W_EN_reading.pdf
+books/W_EN_reading.tex
+books/W_EN_reading.log
+books/W_EN_full.pdf
+books/W_EN_full.tex
+books/W_EN_full.log
+the exact checker_stdout path
+
+Root also planned to bind the final audit/assignment/view receipts, source-freeze
+guards, final documentation and PDF-publication receipts. No pending result is
+to be promoted into that acceptance merely to run the packager.
+
+Acceptance and path gates:
+1. Require status exactly complete, schema1, accepted_by /root, timestamp with timezone.
+2. Validate every bound_files entry as exactly path and sha256.
+3. Paths must be nonempty relative POSIX paths inside out, with no traversal,
+   symlink, alias duplication or absolute path; each resolves to a regular file.
+4. Stream SHA-256 for EVERY bound file and require equality with the accepted digest.
+5. Require all12 named PDF/TEX/LOG paths and checker_stdout among the bound files.
+6. Require the checker stdout's last line to be exactly complete.
+7. Bind the original supplied tools/check_clean_book.py against MANIFEST.tsv:
+   6,369bytes, SHA171cb40d5217cbe518e9fc02ae06b94c24422b79ff961bc42397ed0633ef6ea6.
+   Do not replace or weaken the supplied checker.
+8. Load work/reviewer_b/FINAL_PAYLOAD_SELECTION_EQUIVALENCE.json. Require its status
+   to be the exact-match status, its selection_body_sha256 to match the current
+   helper constant, and its helper_sha256 to match the current helper file.
+9. assert_current_filter must bind the helper to the current checkpoint predicate.
+10. Archive destination and its external .receipt.json must be outside out.
+    Reject existing destination/receipt. Use exclusive creation, never overwrite.
+
+Payload selection:
+Use the static helper's exact current checkpoint predicate, including all authored
+render gates. Reject symlink/non-regular selected files. No nested ZIPs, caches,
+provided source scans or external original papers belong in the payload.
+Supplied/recovered native images and public source PDFs are outside out; unqualified
+whole-source image derivatives inside out are excluded by the copied image predicate.
+Keep the complete requested reviewed FR/EN source pages, authored figures, ledgers,
+history, scripts, books, genuine logs/audits and hash-bound authored diagnostics.
+Do not replace this with a new handpicked archive list.
+Document included counts/bytes and every excluded path/reason.
+
+Inventory and sealing:
+A. Refuse a pre-existing out/FINAL_PAYLOAD_INVENTORY.json rather than overwriting it.
+B. For every selected file, stream hash and byte count. Verify stat stability
+   around reading; recheck acceptance hash after inventory preparation.
+C. Write FINAL_PAYLOAD_INVENTORY.json BEFORE sealing. It records selected files'
+   paths, bytes, hashes, exclusions, acceptance, original checker identity,
+   predicate/helper/equivalence identities, counts and scope.
+D. The inventory excludes its own recursive hash/size from its files list.
+   The external seal receipt binds its actual hash.
+E. Re-select after inventory creation; compare ordered paths using Path.parts.
+   The only new selected payload is the just-created inventory. Exclusions stay
+   consistent. No hidden late file is silently packed.
+F. Open ZIP with exclusive create. Members use the out/ prefix.
+G. Stream each selected file through the ZIP writer while computing hash/byte count;
+   compare against its inventory entry. Do not call read_bytes on whole archive
+   or large payload files.
+H. Run complete ZIP CRC verification (testzip) and reject any failed member.
+I. Stream the whole ZIP SHA-256 in chunks.
+J. Write the external exclusive .receipt.json AFTER seal; it binds archive path,
+   bytes, SHA, CRC success, inventory hash, acceptance hash, predicate/helper/
+   packager hashes and verification time. Keeping this receipt outside the
+   archive avoids a self-referential archive hash cycle.
+K. Preserve a failed archive/receipt attempt with explicit failure status; never
+   label it complete or overwrite it silently.
+L. No upload or publication success is inferred from local archive creation.
+
+At the last historical boundary:
+- Syntax parsed for helper and packager.
+- final_archive.py --help loaded successfully.
+- Exact actual-tree helper/checkpoint comparison passed.
+- No artificial tests, final acceptance, final inventory or final ZIP run by B.
+- Root's final book/visual/checker gates remained pending.
+- The complete original final_archive.py source bytes are NOT recoverable from
+  the retained context available to B here; this is its detailed accepted
+  specification, not a false reproduction of that file hash.
+
+
+9. Remaining final review and recovery limitations
+Do not reuse a superseded final-page assignment. C must finish explicit integration, strict compilation, source/mark/asset manifest checks, overflow/glyph/link checks, source-to-physical mapping and fresh stable audit before releasing the English full assignment. B must use out/scripts/render_final_review_pages.py and record_final_review_views.py with that exact assignment, actually display every assigned image, and record all required low-fill dispositions. Rendering is not viewing.
+The original B code and JSON path inventory included FINAL_README_PROPOSED.md/EVIDENCE.json; FINAL_ARCHIVE_PROTOCOL.md; FINAL_ARCHIVE_PREPARATION.json; FINAL_PAYLOAD_SELECTION_EQUIVALENCE.json; PAYLOAD_SELECTION_CANDIDATE03_AMENDMENT.json; payload_selection_history_before_candidate03; enclosure66_census; printout105_fill; diagram68_final_comparison. Complete binary bytes, unprinted original hashes/coordinates and the full final_archive.py source are not present in this recovery document. Use surviving matching files or recovered checkpoint bytes first. New render/receipt creation must use reconstruction timestamps and cannot manufacture old actual-view events. The evidence companion preserves the historically completed observations and their honest time bounds.
+

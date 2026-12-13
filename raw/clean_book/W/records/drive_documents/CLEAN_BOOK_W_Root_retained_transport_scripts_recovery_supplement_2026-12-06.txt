@@ -1,0 +1,175 @@
+CLEAN_BOOK_W — Retained transport scripts
+Recovery supplement written directly to Drive while the execution workspace is offline.
+
+Evidence and use
+The four source texts below were copied from complete tool readbacks immediately before the outage. The index script's newly computed SHA-256 exactly matches the independently retained pre-outage SHA-2564b37ffd46c841908d8ddaeb5b7829a000eae04681be1a26d7356ac3594c588f8. Its byte identity is therefore bound to that earlier record. For the other three scripts, the listed hashes bind this recovered transcript; an independent earlier script hash was not available in root's retained record. No script was executed during this cloud-only recovery. The SHA-256 implementation used for this comparison returned the standard empty-string and abc digests before the comparison.
+To reconstruct a file, take only the text between its BEGIN and END markers, including its final newline, and preserve UTF-8, indentation and literal backslashes. Compare the resulting hash with the listed value. Restore paths relative to CLEAN_BOOK_W as shown. These are existing checkpoint helpers; they do not make the interrupted checkpoint19 complete. The final book acceptance gates remain active.
+Root recovery context: [private Drive link removed]
+Verified checkpoint18 index: [private Drive link removed]
+
+out/scripts/checkpoint_integrity.py
+SHA-256: 820a7dc4db9aae5e5a4e916b4085a7e0e0655160987b91202463f384092254f1
+BEGIN FILE out/scripts/checkpoint_integrity.py
+"""Mechanical preservation gate; no image-view or mathematical-check claims."""
+import csv,json,re,sys
+from collections import Counter
+from datetime import datetime,timezone
+from pathlib import Path
+from PIL import Image
+OUT=Path(__file__).resolve().parents[1];PKG=OUT.parent
+number=int(sys.argv[1])
+def rows(name):
+ with (OUT/name).open(newline='') as f:return list(csv.DictReader(f,delimiter='\t'))
+todo={r['id']:r for r in csv.DictReader((PKG/'TODO.tsv').open(),delimiter='\t')}
+dec=rows('DECISIONS.tsv');fr=rows('CHANGES_FR.tsv');en=rows('CHANGES_EN.tsv');full=rows('FULL_READ.tsv')
+errors=[];count=Counter(r['id'] for r in dec)
+for i,n in count.items():
+ if n!=1:errors.append(f'duplicate decision {i}: {n}')
+ if i not in todo:errors.append(f'unknown decision {i}')
+checked=0
+for r in dec:
+ if len(r['seen'].split())>12:errors.append(f'seen too long {r["id"]}')
+ if r['id'] in todo and todo[r['id']]['math']=='yes' and not r['math'].strip():errors.append(f'missing mathematical check {r["id"]}')
+ paths=re.findall(r'closeups/[A-Za-z0-9._/-]+\.(?:jpg|jpeg|png)',r['closeup'])
+ if r['closeup']!='none' and not paths:errors.append(f'unparsed closeup {r["id"]}: {r["closeup"]}')
+ for name in paths:
+  p=OUT/name
+  if not p.is_file():errors.append(f'missing crop {r["id"]}: {name}');continue
+  with Image.open(p) as im:
+   if max(im.size)>700:errors.append(f'oversize crop {r["id"]}: {name} {im.size}')
+  checked+=1
+fk=Counter((r['cote'],r['page'],r['decision'],r['line']) for r in fr);ek=Counter()
+for r in en:
+ m=re.fullmatch(r'(.+): line (\d+)',r['french_change'])
+ if not m:errors.append(f'unparsed EN key: {r["french_change"]}');continue
+ ek[(r['cote'],r['page'],m.group(1),m.group(2))]+=1
+if fk!=ek:errors.append({'paired_change_key_difference':{'FR_only':list((fk-ek).items()),'EN_only':list((ek-fk).items())}})
+pages=0
+for p in (OUT/'pages/fr').rglob('*.tex'):
+ q=OUT/'pages/en'/p.relative_to(OUT/'pages/fr')
+ if not q.is_file():errors.append(f'missing EN page {p}');continue
+ if len(p.read_text().splitlines())!=len(q.read_text().splitlines()):errors.append(f'physical line mismatch {p}')
+ pages+=1
+first={(r['cote'],r['scan']) for r in csv.DictReader((PKG/'records/PAGES.tsv').open(),delimiter='\t') if r.get('base')=='first only'}
+done=first&{(r['cote'],r['scan']) for r in full}
+report=dict(date=datetime.now(timezone.utc).isoformat(),decisions=len(dec),todo_total=len(todo),paired_changes=len(fr),paired_pages_checked=pages,full_events=len(full),required_first_only_done=len(done),required_first_only_total=len(first),referenced_crop_dimensions_checked=checked,errors=errors,checks='Unique known decision IDs; seen <=12 words; nonblank checks for all math=yes; existing named decision crops with longest side <=700; matching FR/EN change keys and multiplicities; all paired physical line counts. This mechanical audit claims no new image view or mathematical proof.')
+p=OUT/'work'/f'CLEAN_BOOK_W_checkpoint_{number:02}_integrity.json';p.write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2))
+if errors:raise SystemExit(1)
+END FILE out/scripts/checkpoint_integrity.py
+
+out/scripts/split_checkpoint_for_drive.py
+SHA-256: 15d1236f15e17141db6ca48b255f2cfb3eea0c08bb3de11e38d84e7ffc5f431f
+BEGIN FILE out/scripts/split_checkpoint_for_drive.py
+"""Prepare exact-byte Drive transport pieces for an already sealed checkpoint."""
+import argparse,hashlib,json
+from datetime import datetime,timezone
+from pathlib import Path
+p=argparse.ArgumentParser(description=__doc__);p.add_argument('number',type=int);p.add_argument('--manifest-only',action='store_true',help='Compute exact part hashes and companions without writing all part copies; materialize and upload individual parts sequentially to bound temporary space.');p.add_argument('--part-mib',type=int,default=80);a=p.parse_args();assert 1<=a.part_mib<=80
+root=Path(__file__).resolve().parents[3];name=f'CLEAN_BOOK_W_checkpoint_{a.number:02}'
+source=root/'deliverables'/f'{name}.zip';target=root/'recovery/deliverables'/f'checkpoint_{a.number:02}_drive';target.mkdir(parents=True,exist_ok=True)
+parts=[];whole=hashlib.sha256();size=0
+with source.open('rb') as f:
+ for i in range(1,1000):
+  b=f.read(a.part_mib*1024*1024)
+  if not b:break
+  q=target/f'{source.name}.part{i:03}'
+  if not a.manifest_only:
+   with q.open('xb') as g:g.write(b)
+  whole.update(b);size+=len(b)
+  parts.append(dict(file=q.name,bytes=len(b),sha256=hashlib.sha256(b).hexdigest(),md5=hashlib.md5(b).hexdigest()))
+m=dict(filename=source.name,bytes=size,sha256=whole.hexdigest(),purpose='Exact-byte transport below the observed104857600-byte per-file Drive upload limit. Reassemble with the accompanying script.',created_utc=datetime.now(timezone.utc).isoformat(),parts=parts)
+manifest=target/f'{name}_Drive_manifest.json';manifest.write_text(json.dumps(m,indent=2)+'\n')
+prior=root/'CLEAN_BOOK_W/out/work/recovery_20261205/reassemble_checkpoint_12.py';s=prior.read_text().replace('its three Drive transport parts','its Drive transport parts').replace('CLEAN_BOOK_W_checkpoint_12_Drive_manifest.json',manifest.name)
+(target/f'reassemble_checkpoint_{a.number:02}.py').write_text(s)
+print(json.dumps(dict(directory=str(target),manifest=str(manifest),data=m),indent=2))
+END FILE out/scripts/split_checkpoint_for_drive.py
+
+out/scripts/verify_remove_checkpoint_part.py
+SHA-256: 77b2ec3c68cf5f400380667979457eef89f631ab3383416aa4d1d68853107199
+BEGIN FILE out/scripts/verify_remove_checkpoint_part.py
+"""Remove a temporary part only after exact Drive readback and saved-file success."""
+import argparse,hashlib,json,os
+from datetime import datetime,timezone
+from pathlib import Path
+p=argparse.ArgumentParser(description=__doc__);p.add_argument('number',type=int);p.add_argument('part',type=int);a=p.parse_args()
+root=Path(__file__).resolve().parents[3];name=f'CLEAN_BOOK_W_checkpoint_{a.number:02}'
+directory=root/'recovery/deliverables'/f'checkpoint_{a.number:02}_drive';rec=root/'CLEAN_BOOK_W/out/work/recovery_20261205'
+manifest=json.loads((directory/f'{name}_Drive_manifest.json').read_text());piece=manifest['parts'][a.part-1]
+prefix=f'CP{a.number:02}_part{a.part:03}'
+u=json.loads((rec/f'{prefix}_upload.json').read_text())['structuredContent']
+m=json.loads((rec/f'{prefix}_metadata.json').read_text())['structuredContent']
+l=json.loads((rec/f'{prefix}_library.json').read_text())['structuredContent']
+target=directory/piece['file'];data=target.read_bytes()
+assert len(data)==piece['bytes'] and hashlib.sha256(data).hexdigest()==piece['sha256'] and hashlib.md5(data).hexdigest()==piece['md5']
+assert u['success'] and u['id']==m['id'] and int(m['size'])==piece['bytes'] and m['md5_checksum']==piece['md5']
+assert l['status']=='succeeded' and l['file_size_bytes']==piece['bytes'] and l['file_name']==piece['file'] and l['library_file_id']
+for x in l.get('xattrs',[]):os.setxattr(target,x['name'],x['value'].encode())
+report=dict(verified_utc=datetime.now(timezone.utc).isoformat(),part=a.part,total_parts=len(manifest['parts']),**piece,drive_id=m['id'],library_file_id=l['library_file_id'],xattrs_applied=l.get('xattrs',[]),local_transport_removed_after_verification=True,whole_zip_preserved=str(root/'deliverables'/manifest['filename']))
+with (rec/f'{prefix}_verified.json').open('x') as f:f.write(json.dumps(report,indent=2)+'\n')
+target.unlink()
+print(json.dumps(report,indent=2))
+END FILE out/scripts/verify_remove_checkpoint_part.py
+
+out/scripts/checkpoint_drive_index.py
+SHA-256: 4b37ffd46c841908d8ddaeb5b7829a000eae04681be1a26d7356ac3594c588f8
+BEGIN FILE out/scripts/checkpoint_drive_index.py
+"""Write a linked Drive index only from verified upload receipts."""
+import argparse,hashlib,json
+from pathlib import Path
+p=argparse.ArgumentParser();p.add_argument('number',type=int);a=p.parse_args()
+root=Path(__file__).resolve().parents[3];out=root/'CLEAN_BOOK_W/out';rec=out/'work/recovery_20261205';name=f'CLEAN_BOOK_W_checkpoint_{a.number:02}';d=root/'recovery/deliverables'/f'checkpoint_{a.number:02}_drive'
+manifest=json.loads((d/f'{name}_Drive_manifest.json').read_text());lib=json.loads((rec/f'CP{a.number:02}_library_receipt.json').read_text()).get('structuredContent',{});integrity=json.loads((out/'work'/f'{name}_integrity.json').read_text());inventory=json.loads((out/'work'/f'{name}_inventory.json').read_text());counts=inventory['counts'];assert not integrity['errors']
+whole_saved=lib.get('status')=='succeeded'
+parts=[]
+for i,r in enumerate(manifest['parts'],1):
+ u=json.loads((rec/f'CP{a.number:02}_part{i:03}_upload.json').read_text())['structuredContent'];m=json.loads((rec/f'CP{a.number:02}_part{i:03}_metadata.json').read_text())['structuredContent'];assert u['success'] and m['id']==u['id'] and int(m['size'])==r['bytes'] and m['md5_checksum']==r['md5'];part=r|dict(drive_id=u['id'],drive_url=f"[private Drive link removed]'id']}/view")
+ if not whole_saved:
+  lp=json.loads((rec/f'CP{a.number:02}_part{i:03}_library.json').read_text())['structuredContent'];assert lp['status']=='succeeded' and lp['file_size_bytes']==r['bytes'] and lp['file_name']==r['file'];part['library_file_id']=lp['library_file_id']
+ parts.append(part)
+companions=[]
+for f,label in [(f'{name}_Drive_manifest.json','Manifest and part checksums'),(f'reassemble_checkpoint_{a.number:02}.py','Reassembly and verification script'),(f'{name}_out.md','Detailed outgoing findings and tests')]:
+ q=d/f;u=json.loads((rec/f'CP{a.number:02}_{f}_receipt.json').read_text())['structuredContent'];m=json.loads((rec/f'CP{a.number:02}_{f}_metadata.json').read_text())['structuredContent'];assert u['success'] and m['id']==u['id'] and int(m['size'])==q.stat().st_size and m['md5_checksum']==hashlib.md5(q.read_bytes()).hexdigest();companions.append((label,f"[private Drive link removed]'id']}/view"))
+library_block=(f"[Download the complete saved ZIP]([private ChatGPT Library link removed]'library_file_id']}&account_id=personal)" if whole_saved else 'The identical archive is also preserved as saved transport parts:\n\n'+'\n'.join(f"- [Saved part {i} of {len(parts)}]([private ChatGPT Library link removed]'library_file_id']}&account_id=personal)" for i,r in enumerate(parts,1)))
+text=f'''# CLEAN_BOOK_W — Checkpoint {a.number:02}
+
+Prepared {inventory['prepared_utc']}. All source-review decisions and required full rereads are recorded. The archive preserves successful candidates, failed build attempts, actual page inspections and the bounded repair evidence. See the checkpoint continuation record for the exact active build state. Final layout and acceptance gates remain in progress.
+
+## Recorded review
+
+- {counts['DECISIONS']:,} of 5,343 checklist decisions.
+- {counts['CHANGES_FR']:,} aligned French–English endpoint pairs, with all2,639 chronological paired transitions and exact replay mappings preserved.
+- {counts['FULL_READ']:,} full-page reading events, covering {integrity['required_first_only_done']} of 628 required first-only pages.
+- {counts['EXTRA']:,} additional findings and {counts['READING_FLAGS']:,} reading flags.
+- {counts['REMAINING']:,} current uncertainty rows; historical versions and their exact mappings remain included.
+- The mechanical integrity gate passed across all 1,039 paired pages and {integrity['referenced_crop_dimensions_checked']:,} named crop references. Image views and mathematical checks are separately documented in the actual review records.
+
+## Exact archive
+
+The complete ZIP is **{manifest['bytes']:,} bytes**. SHA-256:
+
+`{manifest['sha256']}`
+
+{library_block}
+
+Google Drive holds the identical bytes in {len(parts)} transport pieces. Each piece's remote size and MD5 checksum were read back and matched to its local bytes.
+
+'''
+for i,r in enumerate(parts,1):text+=f"- [Part {i} of {len(parts)} — {r['file']}]({r['drive_url']}) — {r['bytes']:,} bytes.\n"
+text+=f'''\nDownload every part, the manifest and the script into one folder, then run `python3 reassemble_checkpoint_{a.number:02}.py`. The script verifies each part's SHA-256 and the assembled ZIP's SHA-256, and preserves any existing file with different bytes. The ZIP contains the current out/ tree of deliverables, records and continuation documentation.
+
+Actual authored diagnostic renders, native figure assets, mathematical notes and the final-book render dependency list are included. Whole supplied scans, downloaded source PDFs, caches and earlier ZIPs are excluded. The outgoing message contains the per-item findings and checks. Uncommitted observations are explicitly labeled; they contribute no completed decision or full-reread count.
+
+## Companion files
+
+'''
+for label,url in companions:text+=f'- [{label}]({url})\n'
+supplement_record=rec/f'CP{a.number:02}_render_supplement_verified.json'
+supplement=None
+if supplement_record.is_file():
+ supplement=json.loads(supplement_record.read_text());assert supplement['verified']
+ text+=f"\n## Authored render supplement\n\nFour actual rendered images were omitted by the checkpoint's original filename filter. This supplement preserves them with their exact PDFs, render/view receipts and the corrected transport/filter scripts. The main archive remains unchanged. Extract both archives into the same directory.\n\n- [Render supplement on Drive]([private Drive link removed]'drive_id']}/view)\n- [Saved render supplement]([private ChatGPT Library link removed]'library_file_id']}&account_id=personal)\n- Supplement SHA-256: `{supplement['sha256']}`; {supplement['bytes']:,} bytes.\n"
+text+='\n## Earlier checkpoint\n\n- [Checkpoint 18 index]([private Drive link removed])\n'
+q=d/f'{name}_Drive_README.md';q.write_text(text)
+receipt=dict(checkpoint=manifest|dict(parts=parts,library_file_id=lib.get('library_file_id'),saved_mode='whole_zip' if whole_saved else 'transport_parts'),index_local=str(q),companions=companions,supplement=supplement,verified=True)
+(rec/f'drive_checkpoint_{a.number:02}_receipt.json').write_text(json.dumps(receipt,indent=2)+'\n');print(json.dumps(dict(index=str(q),bytes=q.stat().st_size,md5=hashlib.md5(q.read_bytes()).hexdigest()),indent=2))
+END FILE out/scripts/checkpoint_drive_index.py
