@@ -1,3 +1,53 @@
+# Book V · Checkpoint 103 · 13 December 2026
+
+Of 14,451 original places, 5,153 have decisions and 9,298 await decisions in tier 3 (816), tier 4 (4,257), tier 5 (4,225). Of 84 pages listed as first only, 84 have full readings and 0 remain.
+
+Since checkpoint 102 there have been no new decisions at any tier or status. The second pass has covered all first-only pages. The deferred queue starts at V-000732 on 156-4/058.
+
+The user revised the stopping point on 13 December. Complete the remaining tier 2 mathematics in Book VI, then the outstanding full second readings in both books, carrying the changes into English. Package each book separately and pause there. Leave the general queues for tiers 3–5, the later flags and the final edition builds for a future continuation. A full reading is a line-by-line comparison of the entire leaf with the scan. A targeted crop alone does not count.
+
+The 1,285 French and English page pairs and the 436 supplemental decisions are retained. The four masters for the later build are in the base edition package. The last incoming message is 014.
+
+| Register | Rows |
+|---|---:|
+| DECISIONS | 5,589 |
+| EXTRA | 490 |
+| CHANGES_FR | 2,848 |
+| CHANGES_EN | 2,848 |
+| READING_FLAGS | 1,151 |
+| REMAINING | 2,943 |
+| CHECK_EVENTS | 6,126 |
+| FULL_READ | 84 |
+
+Restore the base package and unpack this checkpoint at the book root. For split volumes join them in numeric order before opening with 7-Zip or Python zipfile. The current text is in out/pages. Use REMAINING_TODO.tsv for the original queue and FULL_READ.tsv with records/PAGES.tsv for the page queue. The observations in work beyond the registered IDs are provisional. The earlier notes below describe their own checkpoint dates and queues. The stopping instruction above takes priority over their proposed next steps.
+
+<!-- checkpoint-history -->
+
+# Book V · Checkpoint 102 · 13 December 2026
+
+Of 14,451 original places, 5,153 have decisions and 9,298 await decisions in tier 3 (816), tier 4 (4,257), tier 5 (4,225). Of 84 pages listed as first only, 84 have full readings and 0 remain.
+
+Since checkpoint 101 there have been no new decisions at any tier or status. Added 22 full readings. New FULL_READ entries follow document order. CHECK_EVENTS follows the order of registration. The second pass has covered all first-only pages. The deferred queue starts at V-000732 on 156-4/058.
+
+The user revised the stopping point on 13 December. Complete the remaining tier 2 mathematics in Book VI, then the outstanding full second readings in both books, carrying the changes into English. Package each book separately and pause there. Leave the general queues for tiers 3–5, the later flags and the final edition builds for a future continuation. A full reading is a line-by-line comparison of the entire leaf with the scan. A targeted crop alone does not count.
+
+The 1,285 French and English page pairs and the 436 supplemental decisions are retained. The four masters for the later build are in the base edition package. The last incoming message is 014.
+
+| Register | Rows |
+|---|---:|
+| DECISIONS | 5,589 |
+| EXTRA | 490 |
+| CHANGES_FR | 2,848 |
+| CHANGES_EN | 2,848 |
+| READING_FLAGS | 1,151 |
+| REMAINING | 2,943 |
+| CHECK_EVENTS | 6,126 |
+| FULL_READ | 84 |
+
+Restore the base package and unpack this checkpoint at the book root. For split volumes join them in numeric order before opening with 7-Zip or Python zipfile. The current text is in out/pages. Use REMAINING_TODO.tsv for the original queue and FULL_READ.tsv with records/PAGES.tsv for the page queue. The observations in work beyond the registered IDs are provisional. The earlier notes below describe their own checkpoint dates and queues. The stopping instruction above takes priority over their proposed next steps.
+
+<!-- checkpoint-history -->
+
 # Book V · Checkpoint 101 · 13 December 2026
 
 Of 14,451 original places, 5,153 have decisions and 9,298 await decisions in tier 3 (816), tier 4 (4,257), tier 5 (4,225). Of 84 pages listed as first only, 62 have full readings and 22 remain.

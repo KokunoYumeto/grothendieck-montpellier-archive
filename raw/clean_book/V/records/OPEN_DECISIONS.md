@@ -502,3 +502,10 @@ The root `REMAINING_TODO.tsv` gives the exact pending IDs and order. Use `TODO.t
 No newer telegram appeared after 014. Keep all checkpoint 49 decisions, including the open ones. Book V has no tier 1 or tier 2 places left, so its next reading waits for Book VI to finish tier 2.
 
 At checkpoint 100 the root queue was re-exported from the original rows by ID with standard TSV quoting. It now preserves the literal context at V-008784. The ID set and order did not change.
+
+## Second readings · scan sources · parts 1, 2
+
+Université de Montpellier, Fonds Alexander Grothendieck. Continuation packages retrieved from PRO_SOURCES/ARCHIVE/101_CLEAN_BOOK_V_CONTINUE_CP49. The lengths and SHA-256 values were checked against SCANS_PARTS.tsv. Each extracted image was matched against MANIFEST.tsv before use. The following index gives the selected leaves. FULL_READ records the leaves compared in full at this checkpoint. Targeted readings are recorded in DECISIONS and EXTRA. 
+
+- [CLEAN_BOOK_V_SCANS_REMAINING_part01.zip]([private Drive link removed]) · 104272245 bytes · SHA-256 59374ae8c6976e8c9814a3bafda36041ae17a479f8229aaf649ed32549855cac · 119 (144) / 121 (048) / 154 (004–005, 008, 010)
+- [CLEAN_BOOK_V_SCANS_REMAINING_part02.zip]([private Drive link removed]) · 104709639 bytes · SHA-256 e5fbd1b55782cc41eac450879928af6a81819d6ba141f97bbf6d831f25404e7c · 154 (036–038, 040, 091, 100–101, 118, 124, 126, 144, 147, 166–167, 170, 173)
