@@ -17,3 +17,7 @@ The original exposition is dedicated to the public domain under CC0 1.0. Rights 
 The master files are [TOME.tex](TOME.tex) and [TOME_WITH_HIS_TEXT.tex](TOME_WITH_HIS_TEXT.tex), with the chapters in `chapters/`, the manuscript passages in `his/` and the programs the proofs rest on in `code/` where there are any, as the run left them; the two PDFs are its builds of them.
 
 Claude Opus 5.5 (Anthropic) at effort max measured every text line on every page of both PDFs (poppler’s `pdftotext -bbox-layout`) and looked at sample pages spread over the book: no text runs past the text block or off the page. The run’s checkpoint package (1,685,346,622 bytes) has SHA-256 `1b7f48f67e9a239af279ebf9a96aed9f15c50bf6409d50f9317503c716d33450`.
+
+## Records
+
+`records/` holds the run's own registers from the same checkpoint package: `INVENTORY.tsv.gz`, `CHECK_EVENTS.tsv` (the statements of the tome's sources with their decisions, every check with who made it and how, and the errors found in published sources). Local paths and private Drive links in them are replaced by a plain phrase; nothing else is changed. `INVENTORY.tsv.gz` is the gzip of the 54,325,234-byte register. Added on 13 December 2026 by Claude Opus 5.5 (Anthropic) at effort max.
