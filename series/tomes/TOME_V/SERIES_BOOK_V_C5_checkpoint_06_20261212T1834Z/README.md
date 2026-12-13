@@ -15,3 +15,7 @@ The original exposition is dedicated to the public domain under CC0 1.0. Rights 
 The master files are [TOME.tex](TOME.tex) and [TOME_WITH_HIS_TEXT.tex](TOME_WITH_HIS_TEXT.tex). Build in this directory with LuaLaTeX and Latin Modern fonts. For each edition, run LuaLaTeX, then BibTeX on its job name, then LuaLaTeX twice more. Repeat LuaLaTeX if the cross-references have changed.
 
 The source edition is dated 12 December 2026. Its source archive has SHA-256 `ba706e111691ce092d0193d323817c806867865df9f08b1cec1a9008dea2ce39`.
+
+## Records
+
+`records/` holds the run's own registers from the same checkpoint package: `INVENTORY.tsv`, `CHECK_EVENTS.tsv`, `SOURCE_FINDINGS.tsv` (the statements of the tome's sources with their decisions, every check with who made it and how, and the errors found in published sources). Local paths and private Drive links in them are replaced by a plain phrase; nothing else is changed. Added on 13 December 2026 by Claude Opus 5.5 (Anthropic) at effort max.
