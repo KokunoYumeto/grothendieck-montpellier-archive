@@ -1,3 +1,52 @@
+# Book VI · Checkpoint 101 · 13 December 2026
+
+Of 27,365 original places, 1,975 have decisions and 25,390 await decisions in tier 2 (436), tier 3 (7,469), tier 4 (6,090), tier 5 (11,395). Of 1,115 pages listed as first only, 0 have full readings and 1,115 remain.
+
+Since checkpoint 100, 580 tier 2 mathematical places have been decided, VI-001396 through VI-001975 (394 read, 119 inferred, 17 already in the text, 41 open, 7 indecipherable, 2 not on the page). Resume at VI-001976 on 157-3/167, original line 19. The next full reading in page order is 105/004.
+
+The user revised the stopping point on 13 December. Complete the remaining tier 2 mathematics in Book VI, then the outstanding full second readings in both books, carrying the changes into English. Package each book separately and pause there. Leave the general queues for tiers 3–5, the later flags and the final edition builds for a future continuation. A full reading is a line-by-line comparison of the entire leaf with the scan. A targeted crop alone does not count.
+
+The 3,565 bilingual page pairs include the local overlay. Its 78 decisions and original attribution are already entered. Do not reapply it. The four Part R PDFs pass the reader checker. They precede the page corrections, which await a later Part D build. For the separate RF list after tier 3, see the earlier note on the wrapped record. The last incoming message is 017.
+
+| Register | Rows |
+|---|---:|
+| DECISIONS | 1,975 |
+| EXTRA | 957 |
+| CHANGES_FR | 1,671 |
+| CHANGES_EN | 10,318 |
+| READING_FLAGS | 1,710 |
+| REMAINING | 422 |
+| CHECK_EVENTS | 3,916 |
+| FULL_READ | 0 |
+
+Restore the base package and unpack this checkpoint at the book root. For split volumes join them in numeric order before opening with 7-Zip or Python zipfile. The current text is in out/pages. Use REMAINING_TODO.tsv for the original queue and FULL_READ.tsv with records/PAGES.tsv for the page queue. The observations in work beyond the registered IDs are provisional. The earlier notes below describe their own checkpoint dates and queues. The stopping instruction above takes priority over their proposed next steps.
+
+<!-- checkpoint-history -->
+
+# Book VI · Checkpoint 100 · 13 December 2026
+
+Of 27,365 places, 1,395 are decided and 25,970 await decisions. Resume at VI-001396 on 157-4/380, original line 6. Pending by tier — 2 (1,016), 3 (7,469), 4 (6,090), 5 (11,395). All 1,115 first-only readings remain. Apply the separate RF list after tier 3 as directed.
+
+Since checkpoint 63, all additions to the main register are mathematical places in tier 2. The two local tasks supplied VI-000923–VI-001000 (44 read, 18 inferred, 9 open, 6 indecipherable, 1 not on the page). The new scan readings cover VI-001001–VI-001395 (52 open, 243 read, 71 inferred, 6 indecipherable, 3 not on the page, 20 already in the text). All earlier decisions stand. The local overlay replaced 70 page files on 35 leaves, with 67 changed lines in each language. See continuation100/LOCAL_ATTRIBUTION.tsv for the two task IDs, models and effort levels. Their check events are retained verbatim.
+
+The two trees in pages contain 3,565 pairs. DECISIONS and EXTRA give readings and separate checks. Their enlarged details are in closeups. CHANGES_FR and CHANGES_EN record bilingual line changes. READING_FLAGS distinguishes a possible slip from an editorial error. REMAINING lists unresolved marks already examined. The queue of unexamined places is REMAINING_TODO.tsv. CHECK_EVENTS gives the attribution of tests. FEEDBACK and OPEN_DECISIONS record the comparisons and editorial choices. FULL_READ covers only complete readings. Current record counts follow.
+
+| Register | Rows |
+|---|---:|
+| EXTRA | 837 |
+| CHANGES_FR | 1,182 |
+| CHANGES_EN | 9,829 |
+| READING_FLAGS | 1,502 |
+| REMAINING | 377 |
+| CHECK_EVENTS | 3,203 |
+| FULL_READ | 0 |
+
+The books directory contains the four rebuilt Part R masters, logs and PDFs. The reader checker passed. See TYPESETTING.md and continuation100/review/REPORT.md for the measurements and rendered samples. Incorporation of the corrected page trees and the full chapter review belong to Part D. Historical notes below refer to earlier builds and queues. The last incoming message is 017.
+
+To resume, use the base package and unpack this checkpoint at the book root with Python zipfile or 7-Zip, which support ZIP LZMA. Do not reapply the local overlay. The continuation100 scripts work from the book root. Use the two matching scan tables to verify the necessary image parts and leaves. Work groups beyond the last decision describe provisional observations. They must be finished and integrated in queue order before they count. The top-level support scripts operate from the parent of book_VI. The earlier continuation's excluded files remain in their original checkpoints.
+
+<!-- earlier-continuation -->
+
 # Current continuation — checkpoint53 preparation,8December2026
 
 The main ledger contains **454 registered rows through VI-000454**, with **26,911** main TODO rows still unregistered. These counts do not assert that the newly requested compliance audit has passed. EXTRA:708; CHANGES_FR:329; CHANGES_EN:8976; READING_FLAGS:1242; REMAINING:207; CHECK_EVENTS:2077. FULL_READ remains **0 of1,115**. All3,565 paired French/English leaves are included.

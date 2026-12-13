@@ -1,3 +1,46 @@
+# Book V · Checkpoint 101 · 13 December 2026
+
+Of 14,451 original places, 5,153 have decisions and 9,298 await decisions in tier 3 (816), tier 4 (4,257), tier 5 (4,225). Of 84 pages listed as first only, 62 have full readings and 22 remain.
+
+Since checkpoint 100 there have been no new decisions at any tier or status. Book V has cleared tiers 1 and 2. The deferred lower-tier queue begins with V-000732 at 156-4/058. The next full reading in page order is 119/144.
+
+The user revised the stopping point on 13 December. Complete the remaining tier 2 mathematics in Book VI, then the outstanding full second readings in both books, carrying the changes into English. Package each book separately and pause there. Leave the general queues for tiers 3–5, the later flags and the final edition builds for a future continuation. A full reading is a line-by-line comparison of the entire leaf with the scan. A targeted crop alone does not count.
+
+The 1,285 French and English page pairs and the 436 supplemental decisions are retained. The four masters for the later build are in the base edition package. The last incoming message is 014.
+
+| Register | Rows |
+|---|---:|
+| DECISIONS | 5,589 |
+| EXTRA | 488 |
+| CHANGES_FR | 2,846 |
+| CHANGES_EN | 2,846 |
+| READING_FLAGS | 1,144 |
+| REMAINING | 2,943 |
+| CHECK_EVENTS | 6,102 |
+| FULL_READ | 62 |
+
+Restore the base package and unpack this checkpoint at the book root. For split volumes join them in numeric order before opening with 7-Zip or Python zipfile. The current text is in out/pages. Use REMAINING_TODO.tsv for the original queue and FULL_READ.tsv with records/PAGES.tsv for the page queue. The observations in work beyond the registered IDs are provisional. The earlier notes below describe their own checkpoint dates and queues. The stopping instruction above takes priority over their proposed next steps.
+
+<!-- checkpoint-history -->
+
+# Book V · Continuation from checkpoint 49 · 13 December 2026
+
+The working copy contains all 1,285 French and English page pairs. Each pair has the same line count. Both change journals retain 2,846 entries, and every nonempty current result occurs on its recorded page. The latest incoming message remains 014. The previous run had already applied it.
+
+Of 14,451 original places, 5,153 have decisions, including 2,411 left open on the evidence. The other 436 decision records concern additional places. The root `REMAINING_TODO.tsv` has 9,298 pending IDs in the original order.
+
+| Tier | Mathematics | Other | Total |
+| --- | ---: | ---: | ---: |
+| 3 | 677 | 139 | 816 |
+| 4 | 2,268 | 1,989 | 4,257 |
+| 5 | 1,830 | 2,395 | 4,225 |
+
+After Book VI clears tier 2, resume at **V-000732**, cote 156-4, scan 058, original line 11. Of 84 first-only pages, 62 have a full reading and 22 remain. Together the pending places and full readings cover 872 scans. The supplied checker reports these two outstanding groups and the four missing PDFs. Part D starts from the four masters in `edition/books/`.
+
+The notes below describe earlier runs. References to omitted images and work folders refer to the older checkpoints.
+
+---
+
 # Current checkpoint status
 
 See README_CP47.md and PROGRESS_CP47.json. All81 lost post45 original decisions have been faithfully reconstructed and integrated;23 further originals are completed. Current canonical count is5,153, with9,298 remaining. Active058/060 evidence remains uncredited.

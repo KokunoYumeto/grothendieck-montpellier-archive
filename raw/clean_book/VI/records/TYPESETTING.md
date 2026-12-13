@@ -1,3 +1,29 @@
+# Book VI · Restored Part R masters · 13 December 2026
+
+These builds use the four masters retained at checkpoint 63. Later readings are in the page trees and await Part D. The source traces were checked in master order. Linked leaves and marker destinations below come from the PDF annotations. The fill measurement uses the last body mark as a fraction of physical sheet height, excluding folios and scan metadata, as in the supplied edition scripts.
+
+| Form | Sheets | Linked leaves | Linked marks | Wrong targets | Boxes over 2 pt | Maximum (pt) | Missing glyphs | Below 60% |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| VI_EN_full | 1943 | 3565 | 29667 | 0 | 0 | 1.92929 | 0 | 16 (0.823%) |
+| VI_EN_reading | 1815 | 3565 | 16731 | 0 | 0 | 1.44067 | 0 | 19 (1.047%) |
+| VI_FR_complet | 1937 | 3565 | 29667 | 0 | 0 | 1.44067 | 0 | 15 (0.774%) |
+| VI_FR_lecture | 1807 | 3565 | 16730 | 0 | 0 | 1.44067 | 0 | 9 (0.498%) |
+
+## Short sheets
+
+**VI_EN_full**  34 (56.8%), 192 (50.8%), 227 (59.1%), 230 (35.7%), 695 (38.0%), 713 (38.7%), 748 (13.0%), 839 (46.2%), 862 (51.1%), 889 (46.9%), 891 (34.7%), 915 (18.7%), 1035 (34.4%), 1038 (31.5%), 1054 (21.3%), 1603 (40.1%).
+
+**VI_EN_reading**  138 (33.3%), 194 (56.1%), 210 (52.4%), 652 (48.3%), 663 (27.6%), 678 (57.0%), 681 (38.6%), 690 (45.1%), 715 (35.5%), 780 (55.5%), 799 (39.8%), 845 (46.9%), 847 (34.6%), 869 (33.9%), 981 (54.1%), 998 (18.8%), 1395 (46.4%), 1515 (34.7%), 1815 (57.4%).
+
+**VI_FR_complet**  69 (47.7%), 152 (43.2%), 230 (52.4%), 695 (41.0%), 713 (38.7%), 818 (55.7%), 836 (34.7%), 839 (46.2%), 849 (57.9%), 888 (58.5%), 890 (34.7%), 913 (53.5%), 1049 (45.7%), 1597 (59.1%), 1854 (32.7%).
+
+**VI_FR_lecture**  138 (19.1%), 680 (56.2%), 686 (45.1%), 711 (35.5%), 795 (39.8%), 841 (46.9%), 843 (34.6%), 865 (33.9%), 1509 (34.7%).
+
+These are measurements of the restored build. Historical image comparisons and dispositions below belong to the earlier runs. The chapter review and any layout repairs after editorial integration remain part of the final build.
+
+---
+
+<!-- earlier typesetting -->
 # Part R restoration — continuation 52
 
 The following books were rebuilt from their exact accepted masters and style files. The original source groups, readings and typesetting controls were unchanged. Each current PDF has a real settled compilation, complete source trace and actual scan-link coverage. Every originally reviewed page has a byte-identical rendered PNG at its recorded DPI. This is a restoration identity check, not a new scan reading or a new visual inspection.

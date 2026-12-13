@@ -933,3 +933,365 @@ Comparing the same notation on the same scan helped separate the author’s corr
 | VI-000920 | read | 16 img/16_1.jpg prompted testing whether the inner curve changes the sign. It parallels the left edge and stays within the contour. |
 | VI-000921 | read | 03 img/03_2.jpg prompted checking for an insertion. 15 img/15_2.jpg supported retaining the repeated impression in one cell. |
 | VI-000922 | read | 02 img/02_2.jpg prompted checking for a separate closing curve. 05 img/05_3.jpg helped distinguish the pen strike from the typewriter cancellation. |
+
+
+## Local return 001_VI_P · 11 December 2026
+
+# Feedback on the illustrated reading guide
+
+| Entry | Effect on this packet |
+| --- | --- |
+| 01, dash or arrow | Counting heads and following the shafts distinguished the two separate margin arrows on scan 067. The parallel shafts in the identity-functor sign on scan 021 are both visible. |
+| 02, brackets or insertion mark | Following each curve to its end helped identify the paragraph sign on scan 003 and the single closing parenthesis after 40 on scan 063. |
+| 03, written-in words | The example of a pen letter squeezed into type helped identify the endings on scans 026 and 043. In the label on scan 018 the inserted-looking vowel has the printed form. |
+| 05, struck writing | Comparing the extent of the strike helped separate a cancelled cell on scan 033 from the individually barred asterisks on scan 062. |
+| 06, small marks | Checking the full span of each accent established both hats on scan 019. The digit examples directed attention to the old serifs inside the revised endpoints on scan 061. |
+| 07, one letter or another | The examples indicate which parts of a letter to compare. For the buried type on scan 061, the typewriter's own repeated capitals and vowels gave the closer comparison. |
+| 08, a word and its letters | Counting the ascenders in the slanted note on scan 055 supports “sentences”. The compressed middle letters still call for an inference. |
+| 12, star or tick | Looking for independent crossing strokes helped distinguish the right-edge punctuation on scan 028 and the ordinary typed stars on scan 062. |
+| 13, a sign at odds with its context | This preserved the drawn triangle on scan 033. The explicit distinction between simplicial and cubical directions belongs in the separate flag. |
+| 15, one sign written over another | This affected the reading of the typed q and handwritten “eq” on scan 009, the 8 beneath 21 on scan 016, and the original digits on scan 061. |
+| 17, a line continuing past a sign | Following both long rules identified the stepped mark on scan 003. The bar under the relation on scan 019 is short and belongs to the relation. |
+| 18, word endings | The terminal strokes supported the manuscript completions on scans 026 and 043 and the ending of the rotated note on scan 055. |
+| 20, dots | Ink weight and baseline distinguished the pen stop outside the reference on scan 048. The same-sheet typewritten commas were important on scan 006. |
+| 22, slanting marginal notes | Turning the note on scan 055 through 31 degrees clockwise separated its last two lines and made the abbreviation point visible. |
+| 23, barred Roman numerals | Against the numeral example, the staggered rules and repeated inline sign on scan 003 established its function as a paragraph mark. |
+
+Pairs of clear and overwritten typewriter impressions from this typescript would extend the guide, especially for the shared digit-one and lowercase-l form, displaced type, and the way the typewriter makes an asterisk. In this packet the clearest comparisons often came from another word or formula on the same scan.
+
+
+## Local return 003_VI_P · 11 December 2026
+
+# Feedback on the reading aids
+
+Entry 06, especially the double tilde in example 3, helped distinguish the two waves on 134-3 scan 76. The footnote calls on scans 72 and 73 provided a closer model for the first digit of the call on scan 69. Entries 03 and 22 helped separate the raised “not” from canceled ink on the rotated note on scan 82. The barred numeral in entry 23 and the star in entry 12 supported the chapter reference on scan 73.
+
+Entry 15 helped identify two letters in one cell on scans 72, 73, 85 and 88. Entry 05 helped restrict a cancellation to the covered punctuation on scan 83 and the brackets on 106 scan 4. Entry 02 supplied a comparator for the brackets. Entry 13 supported keeping both visible waves on scan 76 and recording the mathematical difficulty separately.
+
+On 106 scan 3, entries 01 and 07 helped distinguish the arrow shafts from the labels. Entry 08 supported reading the complete annotation under the pointer. The equality column on that same sheet was the strongest evidence for the looped \(x\). Entry 19 helped place the beginning of “discrete” on scan 77 in its actual cell. The examples in entries 09, 16, 18 and 20 supplied no further change to a reading.
+
+Examples showing misregistered type and partly obscured typewriter cells from this typescript would help distinguish a second impression from stray ink, especially on scans 69 and 72.
+
+
+## VI-001001 – VI-001008
+
+On 161-1/017, entry 15 changed the field from an either-or choice to an overwritten K with L standing. Entry 07 helped separate the branch of k from a plain V. The same-page cocharacter was a better control for j. Entry 01 supported the comparison of shafts but could not settle their count by itself. Entries 05 and 06 distinguished strokes of the cancelled label from the exponent beneath the brace and discouraged adding a second horizontal to T. Entry 12 did not resolve the raised cross. A dated pair of examples of both star and times in this notebook would help.
+
+
+## VI-001009 – VI-001022
+
+### Cote 134-6, scans 002–033, VI-001009 through VI-001022
+
+Entry 02, especially its eighth example, changed the reading on scan 025. The line continues from the left curl below all four words and rises at the far right, leaving only the already typed closing parenthesis. Entry 03 helped place the insertion and distinguish the two vertically separated letters at the head of diagram (19). Entry 05 helped identify the cancelled star after the j on 006 and the crossed prefix of (ii) on 033. The cancellation before (12) on 015 remains opaque.
+
+Entry 06 helped separate the raised circle from the comma on 011 and trace the extra digit in (17). Entry 07 kept the overwritten a on 017 in play alongside alpha. Entries 09 and 13 prompted comparison of the relation on 033 with its two neighbors and the earlier definition. Entry 12 supplied the three-stroke test for a pen star, supplemented by the typewriter star on 007. Entry 15 changed the readings of the displaced o on 005 and the two corrected cells in “simplices” on 011. Entry 20 helped distinguish a low fleck from the main stop on 015, but its connection remains uncertain. A pictured series of typewriter stars, repeated impressions and pen cancellations from Pursuing Stacks would help distinguish the two layers more quickly.
+
+
+## VI-001023 – VI-001038
+
+### Cote 134-6, scans 034–048 · VI-001023 to VI-001038
+
+Entries 03 and 15 made a practical difference. In 048 the second f occupies a space after a complete typed f. In 043 the first Y of the product on the same page supplies the fork and central foot visible under the two handwritten stems of H. Entries 05 and 06 helped keep the raised type in 037 distinct from the cancellation and separate the dot of the inserted i from the chain-complex notation in 044. Entries 01, 07, 12, 13 and 20 served as comparisons and did not decide a reading independently. Clear typed characters in the same line provided the best tests. A plate comparing typewriter corrections of punctuation, lower-case l, the digit 1 and capital I on this machine would help.
+
+
+## VI-001039 – VI-001056
+
+### VI-001039–VI-001056, 134-6
+
+Entries 01 and 02 helped separate the two marginal arrows at VI-001049 and identify the cancelled opening curve at VI-001046. Entry 05 changed how much of the abandoned formula was recovered at VI-001051. Entry 06 confirmed the raised tick of (12′) and the two marks on the circled b. Entry 07 confirmed the capital I. Entry 15 distinguished a superposed v and b from a sequence and helped recover f below p. Entries 12 and 13 prompted a comparison of the apparent stars at VI-001055 and VI-001056 with the typewriter x plus horizontal stroke on the direct image functor. Neither doubtful cross has that middle bar. Entry 20 supported the separate stop at VI-001048. Examples of his typewriter punctuation before and after cancellation, including the low x, would make these comparisons easier.
+
+
+## VI-001057 – VI-001066
+
+The paired waves in 06, example 3, helped identify the top of (4′) and both relations in (**). Entry 09 prompted a separate count of the straight lines in (30). Entry 16 suggested copying out script capitals from adjacent lines, which showed why N belongs in the text of scan 073 despite the mathematical objection. The cancellations in 15 help separate crossing strokes from letter strokes, but a set of typewritten overstrikes with matching intact letters would help more for scan 079. The closed loop in (39′) and the punctuation in (40) were clear on the enlargements alone.
+
+
+## VI-001067 – VI-001082
+
+### Cote 134-6, scans 081–092, VI-001067 through VI-001082
+
+Entry 22 made the slant on 081 readable, especially the gap between the two lobes of the 8 and the following bracket. Entries 06 and 20 helped separate the pen circle over P on 086 from the typed comma. Entry 12 prompted checking the strokes of the star, though the same typescript gave the strongest examples. Entry 05 helped separate the strikes above B on 090 and below the product on 092. Entry 15 changed the readings of the first arguments in (66) by drawing attention to the small upturned lower serifs below both handwritten L strokes. Entry 01, example 4, confirmed three plain arrows on 092. The left bar in (65) gives a clear contrast on the same sheet. Examples of typewriter errors shifted by a half-line, with both old and replacement characters, would be especially helpful.
+
+
+## VI-001083 – VI-001100
+
+### Cote 134-6, scans 093–103 · VI-001083 to VI-001100
+
+Entry 04 changed the marginal Z in (72). Following its diagonal to the end accounts for one of the two horizontal strokes at the foot. Entry 05 changed the duplicated name of the functor on 097. A lighter zigzag passes through the stem and tilde of the first copy. Entry 06 helped distinguish (82) from the preceding handwritten number. Entry 22 made the two lines of the pencil note readable after a 29-degree clockwise turn. Entry 15 prompted separate checks of the raised ink above the o of (94) and the typed letters below it. Entries 01, 07, 12, 13, 16 and 20 supplied comparisons without independently changing a decision. For the star signs in (84), the most useful comparison was between the actual two lines of b) and b′). A sample of his handwritten circles over type, including partial and faint circles, would help.
+
+
+## VI-001101 – VI-001125
+
+### VI-001101–VI-001125, 134-6
+
+Entries 01 and 02 changed the readings of the capped lines in the margins of pages 437 and 438. Entry 03 identified the stroke below however as the connector of the insertion at VI-001116. Entry 04 supplied the test for the underline below Z. Entries 05, 06 and 15 separated the former last digit in (122) from the new ending in (121′), and the two signs inside the cancelled start of (131). Entry 07 helped identify the B visible under script N. Entry 09 confirmed the order of the waves and bar. Entry 12 confirmed both star references on page 441. Entry 13 supports retaining the reversed letters in (112). Entry 18 confirmed which part of objects is cancelled. Entry 20 prompted a search for a filled o in a word, found in tensor on page 437. A set of typewriter examples showing clogged counters and off-register letters would be useful.
+
+
+## VI-001126 – VI-001139
+
+Entry 01, example 3, changed the treatment of the short head after X on 007. Its completion is inferred, as in 13. The full arrowheads elsewhere on 011 were the best control for the short upturn there. For 022 the position of the insertion (03) and the run of the cancellation (05) determined what belongs in the full form. Example 5 of 09 supported reading the pair of strokes as “même” in prose. Entries 06, 07, 08, 12 and 15 guided comparison of dots, stars, small letters and overstrikes. A pair of dated before-and-after overwrites in this notebook could help determine which ink layer is later.
+
+
+## VI-001140 – VI-001157
+
+### Cote 157-4, scans 072–079, VI-001140 through VI-001157
+
+Entry 01 changed the first reading on 077 and 078. Its examples of a one-sided tip or a thickened end also confirmed both arrows already set on 079. Entries 06 and 20 helped distinguish a dot from a prime and led to the additional correction of the formula for mu on 078. Entries 07 and 16 prompted comparing the retraced I with the ordinary capitals in the slice argument and checking the terminal stroke of G on each leaf. Entry 13 provided a check on the types of the two arguments. Entries 12 and 15 helped separate the rays of the stars from retracing in the two functor labels.
+
+Entries 02, 03 and 04 turned attention to the long curve beneath the end of the marginal phrase on 078. Its return before the primed object may place an insertion. Entries 08 and 19 helped identify the descender, two high loops and word break. A second example of a phrase carried across a line at the margin of this notebook could help place it with more confidence.
+
+
+## VI-001158 – VI-001176
+
+### Cote 157-4, scans 080–084 · VI-001158 to VI-001176
+
+Entry 01.6 identified the downturned nib on the first of the three arrows. The last arrow on 080 confirms the other two right ends. Entry 07.4 helped with the tall stem of p, and 07.7 prompted a second look at the turn of G. Entries 08 and 19 made the boundaries of the words after « changer » doubtful. Entry 12 prompted comparison with the actual pair of stars in Definition 1, scan 011, the strongest evidence for both lifting operations on 082. Entries 03, 05 and 15 showed how to check the local retracing of « est » against the insertion stroke on 083. Entries 06, 13, 16 and 20 provided useful comparisons without independently changing a decision. A specimen of a crossed false start after a capitalized name would help at « Cat » on 082.
+
+
+## VI-001177 – VI-001189
+
+### VI-001177–VI-001189, 157-4
+
+Entries 05 and 08 kept both les and Dans in live text. Entries 06 and 13 helped distinguish a raised 2 with a short foot from punctuation. Entries 07 and 15 identified the former I behind J, and entry 16 helped distinguish the script P by its hooks. Entry 12 reinforced the earlier rejection of a star above I. Entries 01, 04 and 09 confirmed the wave on the comparison and the bare lim in the last formula of scan 091. Examples of arrows and underlines with downturned ends on the same sheet would help distinguish the short bar in the intervening remark.
+
+
+## VI-001190 – VI-001198
+
+For 1190, 1193 and 1195 the small heads in 01 and the endpoints in 04 made me separate a downward turn from a rounded stop. Entry 07, example 1, directed comparison of the foot of I with J. In this notebook even a serifed I can close a triangle. Entries 06 and 13 reinforced the need to account for a wave and a letter at different heights. Entry 08 did not resolve the contractions on 104. A local example of “pris” would help.
+
+
+## VI-001199 – VI-001218
+
+### Cote 157-4, scan 108, VI-001199 through VI-001218
+
+Entries 01 and 17 changed the reading of the compact vertical mark and ruled out a cancellation of Y where a diagonal continues across the grid. Entry 05 confirmed the correction over the lower left corner of the large array. Entries 06 and 15 helped distinguish the extended stem in the Z column on line 20 from the open zero immediately below it. Entry 07 suggested comparing the angular B with its occurrence in the bottom row of the last table and the tail of e with that of rho. Entry 02 clarified the closing bracket at the cut edge. Entry 09 confirmed the single wave in the top sequence. Entries 13 and 16 supported keeping the two index doubts and the lettering doubt in the degree formula. Examples of this notebook’s overwritten negative indices would make good additions.
+
+
+## VI-001219 – VI-001238
+
+### Cote 157-4, scans 110 and 112 · VI-001219 to VI-001238
+
+Entry 01 settled the small right end before T and helped distinguish a left-hand spur from a second head in the square on 110. Entry 02 made the unfinished parenthesis in the small upper-right sketch visible. Entry 06 helped separate the dot above X from the end of the downward arrow and distinguish the two levels of dots by the right edge of the grid. Entry 15 changed the reading of the hourglass shape at the bottom right of the fibre diagram to X written over Z. Entries 07, 13 and 20 supplied checks without changing a reading independently. The best digit comparisons were the final isomorphisms and the small diagram of the two alpha maps. More examples of numerical indices written over closed loops would help.
+
+
+## VI-001239 – VI-001259
+
+### VI-001239–VI-001259, 157-4
+
+Entries 01, 06 and 20 prompted comparison with other endpoints of the sketches on scan 114. The narrow white gaps recur inside filled vertices. Entry 02 helped separate the left parenthesis from a doubled slope on scan 117. Entry 16 confirmed the folded left stroke of the category name, with a second loop that varies in size. Entry 07 helped distinguish the staff of Phi from the tail of a Q. Entry 13 prompted the check against the heading Cart(5), while entry 15 brought out the changes of X to Y and 6 to 5. Entries 05 and 17 changed how I traced the cancellation under the two bottom vertices on scan 122. A comparison sheet of script C and E and of small versus full O after H would be useful in this notebook.
+
+
+## VI-001260 – VI-001275
+
+At 157-4/123 entries 08 and 18 made the separate final e decisive. Entry 15 led to tracing the short v over the old f, as well as the replacement letters on scans 127 and 128. Entry 16 helped distinguish the two H forms and the inserted universe symbol. Entry 07 favoured the short w and the sigma without a descender. Entry 06 was useful for separating digits from overwritten strokes. Entry 12 confirmed the already transcribed star. The distinction in entry 01 moved the upper arrow in (1.10) to inferred because of the left spur. Entry 13 prompted a comparison with the actual heading on 260. A paired example of an index entry and a later heading would help here.
+
+
+## VI-001276 – VI-001294
+
+### VI-001276–VI-001294, 157-4
+
+Entry 01 resolved the short ends of the two labelled arrows in (4.6) and in the margin, and the lower edge of (4.1.1) by the lifting identities. It leaves the right end of the first M1 symbol open. Entries 02, 03 and 17 separated the line of the insertion above the repeated label on scan 156. Entries 06 and 12 support a raised star by i. Entries 07 and 13 changed the reading of the apparent triangle to j by the open left corner and the hooked foot in the nearby equations. Entries 08 and 18 prompted comparison of dans and des on the same sheet. Entry 14 helped set the short slash at the level of the small A and entry 15 distinguished a retraced u. Entry 22 made it possible to compare the two marginal conditions with the main list. Entry 09 prompted checking the joins of both bars before TF′. Add a comparison of the compressed forms of j in (4.2.1.) and the factorization at the foot of scan 156 beside the j in qj on scan 155.
+
+
+## VI-001295 – VI-001313
+
+### Cote 157-4, scans 183–226, VI-001295 through VI-001313
+
+Entry 01 changed all three arrows in the amalgamated sum condition on 203. Entry 22 prompted turning the note on 183, and 05 separated the cancellation from the isolated mark beyond it. Entry 03 clarified the replacement before the cardinal condition. Entries 06, 07 and 12 prompted comparisons of pi, the lifting star, Ss and F in the same notebook. Entry 20 highlighted the position of the faint stroke over W and the lack of the usual dots in the alternatives to ou on 225. Entry 15 helped separate a live W from the cancelled writing at the lower edge of that page.
+
+Entries 08 and 19 supported reading type injectif as two words and checking the phrase on 225. Entries 13 and 18 changed the upper label of condition 3 to objet, with no final stop. The strongest comparisons were the identical sequence of descender, small hump and final upright in objet on 203 and the explicit label of the axiom in 157-2. Another example of the fourth joined stroke in the abbreviation of cocartésien would help clarify his shortening practice.
+
+
+## VI-001314 – VI-001335
+
+### Cote 157-4, scans 227–231 · VI-001314 to VI-001335
+
+The pictures in entry 16 settled the distinction between the curled M of the category and the plain M of a subset. Entry 15 helped recover C beneath the plain M on scan 229. Entries 02, 04 and 22 helped disentangle two writing directions on 231. The apparent extra label in the note belongs to the horizontal line below the circled first part. Entry 07.9 established the resemblance to sigma on 228, while the list and marginal W(6) on 226 supplied the better comparison. Entry 06 helped distinguish a real prime in the preceding list from the rising end of e on repetition. Entry 18 made comparison with the singular stable in the next paragraph especially useful. Entries 01, 05, 08, 13, 20 and 23 provided checks without independently changing a reading. A pair of numeral labels from this notebook with a short upright 2 and a comparable b would help.
+
+
+## VI-001336 – VI-001354
+
+### VI-001336–VI-001354, 157-4
+
+Entry 01 example 6 settled the abbreviated arrowhead on scan 238 and helped compare the other short arrows. Entries 02, 05 and 15 helped identify a likely cancelled parenthesis on scan 341. Entries 06, 07, 16 and 22 led to direct comparisons of I, the two script category letters and the doubled W. Entry 13 kept the T in TC and D in Doc visible despite their context. Entries 08, 18 and 20 confirmed the point before the raised t in the cobase abbreviation. Entry 09 confirmed both short forms of même. Entry 12 helped distinguish the cluster following Loc(6a) from the separate dot beneath the question mark on the same sheet. Examples of stops after mathematical symbols would help in distinguishing a heavy stop from a small index on scan 236.
+
+
+## VI-001355 – VI-001375
+
+### Cote 157-4, scans 343–366, VI-001355 through VI-001375
+
+Entry 01 drew attention to the small spurs on the two X to Y shafts, both inferred from the factorization. At the foot of 366 the change of base has a reinforced head and a shaft which narrows to one line in the middle. Entries 06 and 07 prompted comparing the bottom indices in the forks and diamond on 343, the letter after D on 359–366 and the raised u after W on 360, 361 and 363. Entry 12 helped isolate the tall loop of the f in Parf. Entry 09, especially examples 4 and 5, clarified the lower hook in the diagonal note on 364 when turned upright.
+
+Entry 13 prompted two separate tests. On 363 the dot is separated from the exponent by a space and has no corresponding i stroke. On 362 the two exceptions in a) name different things in the ink. The later insertion names a condition where the earlier sentence requires a localizer. A paired example showing that D next to the double-stemmed W of the first exception would help future readers distinguish his slip from an error in transcription.
+
+
+## VI-001376 – VI-001395
+
+### Cote 157-4, scans 367–379 · VI-001376 to VI-001395
+
+Entry 01 helped recover the short tip of the arrow in the ordered-set map. Entry 06 drew attention to the lowered point before Cat and the different open and closed curves after W. Entry 12 made it worth checking the little fork against all three forms of the same star in the summary on scan 384. Seeing that comparison changed the reading of the third sign on scan 377 as well. Entry 21.1 helped exclude the supposed accent on Der. Entries 02 and 22 helped delimit the marginal parenthesis. Entries 04, 07, 08, 13, 15, 16, 18, 20 and 23 supplied checks without changing a decision by themselves. More examples of terminal g written with a very short return and of the abbreviation Dia beside Diag would help.
+
+
+## VI-001396 – VI-001419
+
+### VI-001396–VI-001419, 157-4
+
+Entry 01 confirmed the directional shafts and revealed three more terminal arrows transcribed as bars on 388 and 389. Entry 06 together with 07 turned the comparison on 363 into a useful test for the two low loops of omega. It changed the existing infinity subscripts on 341 and 342. Entry 22 made the second comparison legible in the tilted note. Entries 05 and 15 helped separate the crossed material following the O in the localization. Entries 08 and 18 settled the baseline ending on 388. Entries 12 and 13 supported the previously inferred stars on 387 and 390. Entry 16 confirmed the visibly doubled S despite the simpler letter later. Entry 20 helped distinguish the lowered oval and the stop on 381 and entry 17 helped place the same index above an underline on 384. A pair of samples from 363 would illustrate the difference between omega under W and infinity under a doubled W.
+
+
+## VI-001420 – VI-001436
+
+Entry 02 made me follow the diagonal on 391 to the cut edge. The edge leaves the closing bracket doubtful. Entry 01 settled the marks after S and M(S) by the short terminal projections. Entry 06 prompted comparison of the quantity after 7 with both the earlier and the later occurrence. Entries 07 and 12 made the repeat above 4, 5, 6 more informative than the shape of any single superscript. The last two stars in the table on 395 can individually look like alpha. The best check is Proposition 7.7.1 on 393 and the table on 384. Entries 08 and 18 help distinguish the plural at the foot of 395. A few more examples of a single variable in a hurried argument and the same one in a full display would be useful.
+
+
+## VI-001437 – VI-001466
+
+### Cotes 157-4 and 157-1, VI-001437 through VI-001466
+
+Entry 01 helped identify the small terminal spurs in the argument about the empty category and on the direct image squares. Entry 13 prompted the independent test of the direction of the map, and separate flags for the J and the index next to G. Entries 02 and 05 helped separate the closing bow from the cancellation on 022. The bow is still doubtful. Entry 03 placed the restriction under 4a, and 08 and 20 helped read the dot between the two humps as part of non.
+
+Entries 06 and 07 were most useful for the loop of gamma and the hooked foot of f. The page with three superposed product formulas shows both round and squared tops above that foot. Entry 09 resolved three occurrences of même. The downward curve at the start of the lower bar on 024 is especially clear. Entries 12 and 15 left the overwritten exponent of 6 uncertain. Entry 21 prompted keeping the unaccented spelling in the question on 402. Entry 22 exposed the relationship of the transfer mark to the displaced 7. Entry 23 encouraged counting the uprights of the paragraph number independently of the top and bottom bars. A comparison with another chapter number corrected in the same hand would help.
+
+
+## VI-001467 – VI-001489
+
+### Cote 157-1, scans 036 and 067–071 · VI-001467 to VI-001489
+
+Entry 09, particularly 09.5, changed the supposed relation on 067 to the abbreviation for *mêmes*. Its two strokes also match the abbreviation at the foot of 066 and the plural in 157-2, scan 068, line 13. Entry 01 helped distinguish a tiny arrowhead under a wave on 070. Entry 06 confirmed the relative heights of small circles and indices. Entry 22 prompted the rotation of the note on 070 and made its detached prime legible. Entries 02, 07, 08 and 15 helped check boundaries, letter shapes and retracing without independently changing a choice. The most useful comparison was the full definition on 157-1, scan 066, lines 22–27. It gives both the strongly tilted and the upright forms of the same phi. A pair of those forms would make a useful addition to the pictures. The terminal g on 036 also supplies a control for 157-4 scan 374.
+
+
+## VI-001490 – VI-001515
+
+### VI-001490–VI-001515, 157-1
+
+Entry 01 changed the apparent dashes on 241 to arrows. Entry 19 helped exclude a second word before the slice on 242. Entries 04, 06 and 12 distinguished the prime touching a rule from the raised star before the digit. Entries 05, 07 and 15 helped isolate the head and unbarred foot of F. Entry 10 led to the clearer local epsilon on 243. Entries 08 and 20 supported the abbreviated predicates. Entry 02 helped trace the arc after the parallel arrows. A verified example of the doubled loop on the two arrows of 242 would help identify that sign.
+
+
+## VI-001516 – VI-001544
+
+Entries 08 and 18 helped distinguish the compact ps prefix, the possible co written into the loops and the full ending te on 243 and 245. The clearest control was the same property fully written at the right of the latter diagram. Entry 21, example 4, kept the absent grave accent out of the example under the coproduct. Entry 06 helped separate a second 1 from the double shaft at the top of 245. Entry 01 on its own could not settle the shaft on 271. The ensuing inverse image fixes the direction. Entries 02 and 13 kept the missing close at the cut edge on 256 tentative. Entries 07, 15 and 16 drew attention to the overlapping initials, especially in the name of the external Hom on 257. A run of his abbreviated names for this operation, with explicit examples of the two Greek variables written side by side, would help.
+
+
+## VI-001545 – VI-001570
+
+### Cote 157-5, VI-001545 through VI-001570
+
+Entry 01 helped isolate the tiny barbs on the restriction maps of 005 and the terminal hook on the assignment to X on 028. Entry 13 helped test those arrows and identify the wrong index in the union on 024. Entry 05 helped distinguish the two superposed pairs on 011. Entry 15 showed how to follow the original pointed S under the new X on 005.
+
+Entries 06 and 07 helped especially with the different heights of h and H on 009. The little star of a lifting class was clearest by comparison with both forms in 157-4 scan 224. Another example of this notation would help when the tooth is very short. Entry 09 settled the barred m of lui-même and the adverb before a membership sign on 024.
+
+
+## VI-001571 – VI-001594
+
+### Cote 157-5, scans 071, 090–094 and 125–129 · VI-001571 to VI-001594
+
+Entry 01 changed the treatment of the small end ticks in Remark 3.6 and Proposition 4.8. Picture 01.6 shows the minimal barb. Picture 01.3 gives a reason to infer the direction for two unbarbed shafts, one on the right of (6.3.6) and the other after the introduction of the map on the pushout. Entries 05 and 12 helped separate a retraced star from a cancellation in Lemma 4.5.3. Entries 02, 06, 08, 15, 16 and 18 guided comparisons of the bracket, primes, abbreviation, overwriting and script H. The local controls settled these where possible. Entries 07 and 13 prompted a fresh comparison of the small lobes of p and beta on 124 and 127–128. That comparison changed the ranking at VI-001591. A paired example of the wide-loop versions of these two letters in this notebook would help most.
+
+The additional image controls were 157-5 scans 122 and 124, for the ordered family of partial lifts and the two diagrams before (6.3.6). The text of 070 gives the preceding adjunction. The references on 094 were followed to 097 line 24 and 104 lines 5–38. Proposition 5.1 gives the inclusion under closure. Proposition 5.8 takes up the equality under stronger hypotheses and names (4.7.4) explicitly.
+
+
+## VI-001595 – VI-001622
+
+### VI-001595–VI-001622, 157-5
+
+Entry 16, example 4, gave a diagnostic central bar for Fraktur X. The returning feet on the associated Y and the two lobes of Z vary within the same display, so a labelled alphabet from these pages would help. Entry 01 distinguished short right hooks from dashes in (4.1.10). Entries 02, 05 and 07 helped separate a letter from an adjoining parenthesis or stroke. Entries 06 and 13 helped with raised circles and reference figures, especially the table's 168, confirmed by the start of the corollary on scan 252. Entry 12 supported the star near “espace”. Entries 08 and 20 suggested the abbreviated connective in the two names for sheaves on 142, settled by comparison with 141.
+
+
+## VI-001623 – VI-001639
+
+Entry 16 supplied the third reading in both occurrences marked X on 143–144 and in the unmarked repetition below. Entry 15 helped isolate the surviving strokes of epsilon on 171 and the cap of pi on 173. Entries 06 and 07 supported retaining the different letters on 172 and 184 even where the formula suggests a correction. Entry 13 prompted the check against (4.4.6.3) and the triangle on 184. Entry 08 gave no doubled letter at the universal sign. Entries 01 and 04 helped separate a hooked limit arrow from an underline, leaving only the initial return on 176 unresolved. Entry 09 confirmed the expansion on 181 and the separation of the waves from the arrow on 180. It supplied no linguistic reason for expanding the isolated marginal pair on 184. A comparison of small i attached to the stroke of g in this notebook would be useful.
+
+
+## VI-001640 – VI-001662
+
+### Cote 157-5, VI-001640 through VI-001662
+
+Entry 01 helped identify the tip in the inserted functor and the composite into z. Entry 02 settled the central spur of the brace after Phi and helped divide the two adjacent cups after g on 323. Entry 06 suggested comparing the width of the primes on 303. Entry 07 made the return of j in the sign labels clearer. Neither entry 07 nor entry 12 separated the short second stroke of the label above the projection on 321 from the first loop.
+
+Entry 13 made the order of composition a useful test in both the sign category and the equalization proof. Entry 15 helped with the overwritten pi but left the first tag after 4.9.2 uncertain. Entry 21 supported preserving the unaccented def. Entry 22 prompted turning the sloping cardinal bound level. Entry 23 left the altered numeral open. More examples of his detached corner signs and labels with letters added to the numbering would help.
+
+
+## VI-001663 – VI-001687
+
+### Cote 157-5, scans 324, 349, 375–379, 390–391 · VI-001663 to VI-001687
+
+Entry 01, especially pictures 01.3 and 01.6, restored the directed edges in the diagram on 324. Some end with just a blob, but the sources and targets are specified immediately below. Entries 05, 06, 12 and 13 together changed the reading of the crowded mark over PF1. On 378 the low loop after the star has the exit of alpha. Entries 19 and 22 used together removed a whole spurious word on 379. Reading the turned note alone leaves the impression of a q or g on that line. Turning back assigns all the letters in question to the horizontal text. Entries 02–04, 07, 08, 15, 18 and 21 helped check brackets, added letters, an underline, abbreviated endings and small overlapping strokes. A worked comparison of a long-tailed j with an h added in the same place would be particularly useful here.
+
+Controls include the conditions on 309, the two forms of PF1 on 321–322, the continuation of the proof on 325, the distinct propositions on 205 and 291, the two comparisons on 377, the remarks on 382 and 386–387 and conditions c and d on 389. Additional image controls from this local part were 382, 386 and 387, including the actual phrase at the start of 387. The cursive r and the p of pour on 387 confirm the wording on 379.
+
+
+## VI-001688 – VI-001711
+
+### VI-001688–VI-001711, 157-5
+
+The decisive comparison for the three labels above equality was entry 21. The separate tick near the first belongs to the line above, and all three read def. Entry 01 helped recover the short transitions on 399. Entries 02, 03 and 07 separated the squeezed forms of J, L and the curled phi. Entries 06, 12 and 15 led to the distinction between the dark exponent stroke and the star at the end of the same equation, supported by 4.13.16. Entries 08, 18 and 20 favoured contracted endings. Entries 05, 09 and 13 prevented treating the mark before the slash on 394 or the two joined strokes on 399 as complete relations. Examples of false starts repeated beside a slash would help.
+
+
+## VI-001712 – VI-001739
+
+Entry 01, especially example 6, recovered the small head on 417 and the top edge on 404. The blunt stroke on 402 still needed an inference. Entry 02 helped distinguish the low comma on 419 from a second parenthesis. Entry 06 separated the prime on beta from the dot of i. Entry 07 supported rho and the doubled J by comparison with the notebook. Entry 12 suggested checking the star against the original label. Entry 13 helped preserve the i endpoints of the primed transition despite the wrong type. Entry 15 led to comparisons between the overwritten letters on 396 and 419. Two such diagrams with a reliable reading of both layers would be especially useful here.
+
+
+## VI-001740 – VI-001767
+
+### Cote 157-5, VI-001740 through VI-001767
+
+Entry 01 helped resolve the small end strokes in both inserted and continuous text, including the arrow under lim. Entry 05 drew attention to the zigzag after the index on 441. Entry 06 made the low circle on the displayed product a useful test for the two bare projection sources on 485. Entry 07 helped identify the G before both hyphens and the unaccented red in two bounds. Entry 13 tested the domain of the class in the proof on 441 and the number of factors composed on 485. Entry 22 prompted rotating the later marginal note, but at this size the two signs introducing definitions still resemble colons. Examples of compressed equal signs in marginal definitions would help.
+
+
+## VI-001768 – VI-001795
+
+### Cote 157-5, scans 486–488 and 490–492 · VI-001768 to VI-001795
+
+Entries 06, 07, 13 and 15 worked together in the cospan on 486. The thin dark one still crosses the low zero in the argument of the functor, while the functor index has to be recovered in a smear. Picture 01.6 supported the small heads on 488 and 492. Entries 02 and 06 changed the punctuation after the list on 488. The two stray marks trace the inner edge of a redrawn parenthesis. Entry 22 made the identity in the margin of 490 readable. The comparisons in entries 04, 05, 08, 12, 18, 20 and 21 helped identify the underlined letter, the diagram label and short words. A pair illustrating the very short raised return that accompanies a single prime would help with signs like the one above M on 492.
+
+The additional image comparisons were 482 and 489 from part 16. The opposing signs for direct and inverse change of base at the top and bottom of 482 settle the raised flat on 490. The inserted arrow at the foot of 489 accounts for the switch of target names. The statements on 479 and 481, the fibre product and the triples on 485, and the two equality tests on 493 were also consulted in the French text.
+
+
+## VI-001796 – VI-001825
+
+### VI-001796–VI-001825, 157-5
+
+Entry 01 distinguished several weak heads and exposed three additional dashes in functor types on 498 and 502. Entries 06, 07, 12 and 13 helped separate the raised loop in 493 from a star and keep the written argument of F in 494 despite the construction on 495. Entries 05, 15 and 16 clarified the replacement F and the bar over M. Entries 02 and 03 resolved the curved marks beside insertions, and 08, 18 and 20 supported both unpointed abbreviations for resp. Entry 09 identified the abbreviation for même. More comparisons of flat superscripts with raised letters from the same period would help.
+
+
+## VI-001826 – VI-001850
+
+Entries 01 and 02 distinguish the left hook on 508 from the assignment bar and isolate the bracket of the reference mark on 506. Entry 05 kept dans on 506 active but did not settle the zero below. Entry 06 separated a silent subscript from a comma in the last formula. Entries 07, 08 and 18 aided the comparisons of xi and the final d of red. Entry 09 guided the reading of the plural shorthand on 506. Entry 12 helped identify the star there. Entry 13 led to a check of the free j on 505. Entries 15 and 16 drew attention to the straight outline over a rounded E on 506. More examples of the shorthand for two sides of an equality would help with VI-001836.
+
+
+## VI-001851 – VI-001875
+
+### Cote 157-5, VI-001851 through VI-001875
+
+Entry 01 helped distinguish the bare tails of both assignments on 509 from the barred tail on 510. It also supported looking for the smallest terminal tick in the typing of the functor. Entry 06 gave the useful test of a distinct mark below x in the Hom expression. Entry 07 helped identify the lower-case inclusions from the components of F and G. Entry 13 helped identify the evaluation on 510 and the source and target on 511. Entry 15 showed what to check in the retracing of the first capital on 509, without settling its form. Entry 16 supported script M through the shape of the initial curved stroke. Entry 21 kept the abbreviations red on 509 and def on 512 unaccented. A picture showing two versions of his script and plain E together in a display would be helpful.
+
+
+## VI-001876 – VI-001900
+
+### Cote 157-5, scans 575–614 · VI-001876 to VI-001900
+
+The self-crossing loop of 07.2 decided the abbreviation for algebras. The turned margin on 579 (entry 22) has a second N stroke and two matching script U forms (06 and 16). Examples 01.6 and 05.6 helped separate an arrow tip from a pen stop on 580–581 and the edge of a cancellation from the closing parenthesis on 613. Entries 04 and 15 helped associate the underline on 610 with the displaced S. Entries 02, 03, 08, 09, 12, 13, 18, 19 and 20 supplied comparisons for insertion, abbreviation, reference digits and punctuation. A picture showing the author's complete set of lifting signs would help decide how often he accidentally draws a second barb.
+
+Comparison leaves from part 16 were 601, 605, 607 and 609 for the example and 637, 640 and 645 for the table on 612. The example in the margin on 579 uses the least universe of 601. Products with projections give a diagram in the open class on 607. A sufficiently complete filter of co-small sets makes the index large relative to the chosen infinite cardinal. The reduced product has no point by the exclusion of nonprincipal complete ultrafilters. This proves the failure of accessibility of the open class. Proposition 4 b) bears a question in the margin on 605 and the argument on 609–610 leaves the closed case unresolved there. The equivalence in 4.16.7.8–10 supplies that implication. The labels of the table agree with the theorem headings on pages 25 and 28 and the section heading on page 33.
+
+
+## VI-001901 – VI-001928
+
+### VI-001901–VI-001928, 157-5
+
+Entry 01 settled the small terminal heads on functor types, including the additional localization arrow on 658. Entries 02, 03, 06 and 20 helped separate the annotation, numerals and formula labels from the edge of the sheet. Entry 09 supported the two bars after F(I). Entries 07 and 13 prompted comparisons with the signs before one on 655 and 657 and the natural signs on 646. The comparisons ruled out both proposed readings at three places. Entries 05 and 15 left the retracing after D unresolved. Entries 08, 18 and 19 led to the comparison with 644 that identified the shared t-bar in a single live word. Entry 16 supported the looped capitals. More examples of truncated subscripts would help.
+
+
+## VI-001929 – VI-001949
+
+Entries 01 and 13 separated the headless map from the one-tick arrow on 027 and 031 and kept a type error visible on 041. Entry 09 changed 105/043 to his prose sign for même. The bend under the cap is small but distinct. Entries 05, 06 and 15 helped identify the struck prime on the same leaf. Entries 07 and 16 helped compare the repeated capital Pi and doubled triangles. Entry 12 changed the apparent wedge in the cohomology coefficients to an inferred star. Entry 22 was decisive for the two different subscripts in the sloping note. Entries 08 and 18 supported the short proof ending. A pair of examples showing a superscript i next to an equally small 1 in a margin would help.
+
+
+## VI-001950 – VI-001975
+
+### Cote 157-3, VI-001950 through VI-001975
+
+Entry 01 separated the small tooth on the fiber inclusion on 153 from the nearly square end after V on 150, where the direction came from the functor. Entry 04 helped distinguish the lower rule in the relative components on 156 from the free tail on 153. Entries 06 and 07 helped with the raised numeral over the triangle, the two applications of the exclamation sign and the narrow primed letter in the square. Entry 13 settled the base of the relative construction on 152. Entry 16 gave a useful check on the forms of W. Turning the marginal notes as in entry 22 separated Phi from Psi and supplied a comparison for the numeral over the triangle.
+
+Entries 05, 12 and 15 helped narrow the raised sign on U on 156. Its low crossbar and descending leg look like 4. A crossed prime remains possible. Examples of the same prime cancelled repeatedly over several lines would help, as would a set of his consecutive parenthesized labels in this notebook.

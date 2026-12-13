@@ -1788,3 +1788,523 @@ At VI-000630 the upright detail replaced a wider, sideways locator. At VI-000707
 In 134-7/043 the degree range includes zero, although the text counts i factors. At 134-7/060 a final t lacks the expected square. At 134-5/036 the external product fails the full faithfulness claim on sets. Preserve the words and formulas at such places and give the tests in READING_FLAGS.tsv. Dark canceled accents without visible underlying strokes are described in the records and have not been silently restored. The notes about the dimension-two exception on 134-7/076 belong to VI-002736. This and other later-tier items remain in their assigned places. Reader notes in incidentals*.json are evidence, and only the signed-off tables count as decisions.
 
 Book VI messages through 017 were checked. 013 concerns outages and 014 governs tier order. 015 applied to the previous session. 017 withdrew 016. The earlier directions on actual mathematical notation remain in force. No newer message was present.
+
+
+## Local return 001_VI_P · 11 December 2026
+
+# Editorial decisions
+
+The queue had 169 packets and no populated return. This return takes the first numbered packet, 001_VI_P, and covers VI-000923 through VI-000962.
+
+## Seven places with surviving uncertainty
+
+| Decision | Scan and French line | Retained reading and grounds |
+| --- | --- | --- |
+| VI-000936 | 032, line 10 | The baseline typewritten letter in “Mod” is a clear lowercase o. Only the bottom cup of the earlier impression survives. A displaced lowercase o is favoured, with capital O also possible. |
+| VI-000938 | 033, line 45 | The presheaf hat is clear beside \(T\). Farther right, a typed cancellation covers another mark. An earlier hat is possible, but its two arms cannot be traced. The covered mark is recorded as indecipherable. |
+| VI-000941 | 043, line 37 | The original type has the same head and foot in the numeral \(1\) and in the lowercase l of “lot”. The earlier definition of \(\mathrm{Fl}(M)\) favours the letter. Both readings remain under the pen correction. |
+| VI-000943 | 048, line 33 | The separate hat above \(A\) and the typed cancelling cross are legible. The dark centre gives no distinct outline to the cancelled character, which could itself be another cross. |
+| VI-000952 | 061, line 30 | The final capital \(I\) is clear. Two pale uprights remain under it. A displaced impression of \(I\) and a letter such as \(U\) fit what is exposed. The top and base needed to distinguish them are covered. |
+| VI-000955 | 061, line 31 | The final argument is \(u\). A rising middle stroke favours an older \(a\) over \(e\), but the upper bowl is covered. The later evaluation settles the argument used in the proof. |
+| VI-000958 | 063, line 20 | The reference ends “Section … 40)”. The loop before 40 resembles the section sign at the right edge of the preceding line. Its heavy oblique stroke may be retracing or cancellation. The return favours the visible section sign and retains both states. The one closing parenthesis completes “lemma (cf. below …”. |
+
+Each of these decisions has its own JPEG and a description of the distinguishing strokes in `DECISIONS.tsv`. The second crop for VI-000958 shows the other end of the line.
+
+## Diplomatic conventions used here
+
+- The item list uses the older macro names `\hand` and `\over`. The page files use `\handwritten` and `\overtyped`. Each edit starts from its own language's source line. On a line with several items, each change row starts from the result of the preceding row. The French and English ledgers use the same decision ID.
+- On scan 003 the two uprights connect rules projecting in opposite directions. The same stepped sign occurs between the full stop and “There”. An editable LaTeX picture preserves the marginal mark. The nearby Roman-numeral and capital-pi interpretations do not account for the two displaced rules.
+- On scan 009 the handwritten “eq” occupies one typed cell. The bowl and descender below it belong to a single q. On scan 016 both digits of the handwritten 21 belong to the replacement of the earlier 8. The two-layer transcription groups the letters or digits belonging to each correction.
+- On scan 018 the two labels were retyped in their new order, leaving overlapping parentheses and round letters. The common endings stay in place. On scan 063 the earlier “a)” occupies the same two cells as the start of “the”. The change ledger records a superposition at those cells.
+- On scan 028 the low curling tail follows the closing quotation marks at the scan edge. The punctuation is attached to the quote. The stars used elsewhere on the sheet have crossing strokes that can be traced separately.
+- On scan 055 the last two lines of the slanting marginal note were read after rotation. The reduced word between “same” and “sentences” retains its abbreviation point.
+- On scan 061 the foot projecting from each loop under \(c\) and \(\delta^L\) belongs to an earlier typed \(1\). The later pen loop supplies \(0\) at both places. The endpoint identities, their evaluation below and the preceding enumeration are compared separately in `READING_FLAGS.tsv`.
+- On scan 062 the internal bars of the two typed asterisks agree with the label of the transformation higher on the sheet. The interlinear composite and the reference in parentheses are both represented.
+- The possible preorder notation on scan 019, the second factor on scan 033 and the reversal of endpoint roles on scan 061 are recorded in `READING_FLAGS.tsv`. Its proposed mathematical readings are kept separate from the author's visible text.
+
+## Verification record
+
+Replaying the 40 entries in each change ledger against its original language files reproduces all 42 delivered page files byte for byte. The edits affect 33 manuscript lines. Reconstructing the 41 JPEGs from the scan coordinates and enlargements in `DECISIONS.tsv` reproduces every crop. `CHECK_EVENTS.tsv` identifies the scan and line for each of the 40 checks.
+
+The following SHA-256 values bind the readings to their inputs and outputs. A set digest hashes UTF-8 records sorted by relative path, each containing the forward-slash path, one tab, the lowercase file SHA-256 and one line feed.
+
+| Scope | SHA-256 |
+| --- | --- |
+| Assigned rows, `ITEMS.tsv` | `6e6084d74a6dd7cf158a76acb8fd9fa970f78a4fe22b1a06784d4ecc2992969a` |
+| 65 inputs, relative to the collection root (prompt, items, 21 scans, 42 source pages) | `481312c7c7b1f0a6c46b65ed9c3449dbecc3f3d923c9be014bc9b59618f7578f` |
+| 90 return files, relative to `out/`, excluding this verification record’s file | `05e2bf2a9445dbfd796818cc78ce099c67dac1011c3410048717c2a877ff5443` |
+
+The local session record identifies `gpt-6.2-astra`, reasoning effort `max`, at `2026-12-11T00:35:07.483Z`.
+
+
+## Local return 003_VI_P · 11 December 2026
+
+# Editorial decisions and restart record
+
+## Places still marked in the transcription
+
+| Decision | Reading retained and reason |
+|---|---|
+| VI-000963 | The final f is legible. The exposed left side of the older impression favors an o, although an opening parenthesis could disappear under the same crossbar and foot. |
+| VI-000974 | The fleck before “made” is real. Its silhouette does not distinguish a comma from stray ink. The checked illegibility marks that fleck. |
+| VI-000981 | The pen h in “Then” is clear. A short serif appears to come from an earlier typed h, but too little survives to distinguish it securely from the pen crossing itself. |
+| VI-000982 | The comma below the diagram is clear. The earlier canceled sign above it might also have been a comma, but the scratches conceal its outline. |
+| VI-000989 | Two ticks stand beside \(y\). A horizontal segment above the letter runs into the opposing arrowheads. Both \(\bar y''\) and \(y''\) fit, with the barred form favored by the other rows. |
+| VI-000992 | The top label has a legible \(1\). Its upright and rightward stroke admit \(i_1\) and \(f_1\). The retracing obscures the distinguishing dot or crossbar. |
+| VI-000993 | The lower label has a definite high tick and subscript \(2\). The descending letter resembles the \(g\) in \(f\vee g\) to its left. The tick may instead dot a \(j\), or prime an undotted \(j\). |
+| VI-000995 | The compact, ink-filled mark to the right of the vertical shaft could be \(w\) or another \(\sim\). The independent wave to the left of the shaft is clear. |
+
+Each decision has an individual JPEG in `closeups/`, named with its full decision ID. Its row in `DECISIONS.tsv` gives the original scan coordinates (left, top, right, bottom), the enlargement after cropping and any rotation. A negative angle is clockwise.
+
+## Matters of transcription
+
+- On the English typescripts, both language files carry the manuscript wording. Change records give the complete line before and after each individual edit. On a line with two assigned places, the second record starts from the result of the first.
+- The item list uses earlier macro spellings. The edits start from the identified line in the text of record and preserve its existing macros outside the reading. Standalone mathematical readings in the decision register have math delimiters even when the edited token inherits its math mode from a display or diagram.
+- In VI-000967 the two detached arcs register with the typed o in “More”. They supply no separate handwritten check. Other complete overlaid type impressions retain their two layers.
+- In VI-000986 the word \(\mathrm{cof}\) is at the foot of a pointer to \(y\). Its final loop also accounts for the apparent extra \(y\) at the bottom of the former diagram. The return positions the word below the pointer. In VI-000978 the first cell of “discrete” holds the superposition, so that recording it replaces the separate article and the first letter together.
+- On 134-3 scan 76 both the centered wave and the lateral wave remain visible. `READING_FLAGS.tsv` records the resulting discrepancy with the defined source of \(\widetilde i\). The manuscript's two strokes are retained.
+- For the disputed note number on scan 69, compare the first digit in the crops at scan 72, box (955,193,1036,280), and scan 73, box (866,56,936,145). For the two brackets in VI-000999, the clean class notation on the same line is at 106 scan 4, box (2046,2078,2204,2167). The earlier “donc” on that sheet at (890,916,997,985) is the comparator for VI-001000.
+
+## Input digests for a later check
+
+SHA-256 of `ITEMS.tsv` is `2c1b4c70fa73e469056e51c4b0bf7baa798f00b20b4ee5ae7d6eb5e2378899d3`. The common scan root is `books/VI/scans/`, and the text roots are `books/VI/pages/fr/` and `books/VI/pages/en/`. Each file is under its cote.
+
+| Page stem | Scan JPEG | French source | English source |
+|---|---|---|---|
+| 134-3_scan068 | `c2f9cec7776d43edf0b5513f4005f5eb5db0cb894183a14dc7b2482c0273f4a1` | `43c0ef8fca430a87f7b1b0e8b54a6fe0429850c5d5f48076ef41ba6b4c0f0fc9` | `43c0ef8fca430a87f7b1b0e8b54a6fe0429850c5d5f48076ef41ba6b4c0f0fc9` |
+| 134-3_scan069 | `c9e7843f22de742620c1a83a98208688a0181e94288434f18961dfb47a04f626` | `247dee1a0189a77eeada9c5e5d36daedabec3c474cb4c668aae5eb347652e292` | `247dee1a0189a77eeada9c5e5d36daedabec3c474cb4c668aae5eb347652e292` |
+| 134-3_scan072 | `f48266d5b68958c9c0bbd38af9f0c6184cc12394f97328d83e9e1b92308c795e` | `9b2e74a4499beea2f353fa1ca430472cf237a666e6dac70fbd377b5d2d8e2492` | `9b2e74a4499beea2f353fa1ca430472cf237a666e6dac70fbd377b5d2d8e2492` |
+| 134-3_scan073 | `ba1c274c68a712513898c4dee13bd5402b2304d9ab193dc36b317e61ff79c9fb` | `4a4bdc9eb7a60eb9150eb69619580741a8c2e32b6ad6a240aa84663d850148b0` | `4a4bdc9eb7a60eb9150eb69619580741a8c2e32b6ad6a240aa84663d850148b0` |
+| 134-3_scan076 | `9a7043e5bfeda802d49ce65acc02dae105ee7809636c81c51dc18ac62131021f` | `569cc9b27a2afca0c19ef244ca71ec0f7682577de4380af8735951aef7dbcc74` | `569cc9b27a2afca0c19ef244ca71ec0f7682577de4380af8735951aef7dbcc74` |
+| 134-3_scan077 | `6df490e4da06d538f42784b3477d5d40f172408b96563f569ba3e1c8a5da65c8` | `8ca91661c6c854f55d4e68ca6c0bd70373c916735474c7191f737396bf2f6c86` | `8ca91661c6c854f55d4e68ca6c0bd70373c916735474c7191f737396bf2f6c86` |
+| 134-3_scan078 | `688bfaeefb4ab64c127ae0a68f709f732b75f27c36df17be31a4aa3be9242232` | `92912cb354d1684a0129cac7e59bba9970031efa85b8e380d75aeacd5fb848b7` | `92912cb354d1684a0129cac7e59bba9970031efa85b8e380d75aeacd5fb848b7` |
+| 134-3_scan082 | `05f1182f16f736eb2a729d90892d5121f2d221925e4d8650fb66e4a37226137e` | `212d05debc58f8e60e5b74af0e4c2c62f00641a994bb1633720bd499a3c80b8b` | `212d05debc58f8e60e5b74af0e4c2c62f00641a994bb1633720bd499a3c80b8b` |
+| 134-3_scan083 | `14155fc14d7c544c9923ebd0e9efb26d3f59d86886538b8bc4cb4f5ecc2dc27a` | `befc8f69ae19822927c54a2c8012914058de6a689daa1600eb79700d31eb854f` | `befc8f69ae19822927c54a2c8012914058de6a689daa1600eb79700d31eb854f` |
+| 134-3_scan085 | `94fc4c66052167578c26ef07cb55c2bc3f00adfdc39ff814ecd1d45884ec081e` | `d9965a3f047b1d4f0ec534c256e5b372b0b2e71a7315390d8ce9b0c888fe18cf` | `d9965a3f047b1d4f0ec534c256e5b372b0b2e71a7315390d8ce9b0c888fe18cf` |
+| 134-3_scan088 | `57ba49f2c2dc910c60e84819536e2c6a53a1009ea4c1da78c5afa7dbe251d3b2` | `f7d256aaca3052363d478cb9008c5ad512afd8bfdd59cbc1b3254cb0aabd5465` | `f7d256aaca3052363d478cb9008c5ad512afd8bfdd59cbc1b3254cb0aabd5465` |
+| 134-3_scan090 | `d9cbe6c25003af43a838ab5259e1c9076aca2b9ac3ba21c355d80fa5c8e8cf86` | `72fe3821ed6c3a88ff9a97038a485104a3ca2ce863092f76f96e6a975c3f1b28` | `72fe3821ed6c3a88ff9a97038a485104a3ca2ce863092f76f96e6a975c3f1b28` |
+| 106_scan003 | `a4549382fbb6abc9c5f5c9e209849e0356f68038e52294710275f8a444a47941` | `45701821be43cd50b506d7f81f3b65cf9a927a3da33fbd15f775229a39a6ea37` | `45701821be43cd50b506d7f81f3b65cf9a927a3da33fbd15f775229a39a6ea37` |
+| 106_scan004 | `3bea43892cceb80ff8e9af09ce662972e61f1c70fbb393dd86cac6efd1611913` | `e16edd12a47b20a14599e5875f2b2eb034b6c9137bd3c40ab2b9ce163c4f45ba` | `8a2dc95c8a246c6bf13e585863e6592fb7b48c71fac7a9d38565c6c40bfeaaf0` |
+
+
+## VI-001001 – VI-001008
+
+On 161-1/017 all coordinates are after a 180° rotation. Some initial targets appeared in the queue preview. A second reader recorded the eight observations on the scan alone before consulting comparators. The central reading used separate enlarged crops. The heavy L occupies the K's position on line 44. The manuscript convention of entry 15 gives \(\deleted{K}L\). There is no separate word before the L. At line 46, the underbraced factor lacks an independent bar over T. Preserve it as written. The open exponent on the second T is favoured as a prime by the two lower definitions, while a separate mark on the label under the brace supports the degree \(i\).
+
+
+## VI-001009 – VI-001022
+
+### Cote 134-6, scans 002–033, VI-001009 through VI-001022
+
+These leaves of *Pursuing Stacks* are in English. Both page trees keep the same edits. The two additional corrections share the lines of VI-001013 and VI-001020. The closing s of “simplices” covers a typed d. The pen line around “stable under finite products” is an insertion brace. It points to the place between M and the typescript's closing parenthesis. Counting the left curl as punctuation would leave an unmatched opening parenthesis.
+
+On 006 the apparent superscript after j is crossed over by pen. The interpretation of what was cancelled uses the typed star in (11) on 134-6/007. On 033 the first three cells retain a small raised crossbar and the bottom curve of a parenthesis, just as in the preceding direct-image formula. The closing parenthesis under the new relation is inferred from that pair. The current relation has two disconnected left ends. The definition on 134-5/050, proposition 4(i), pairs the preimage with equality. Its separate preservation condition (i′) uses inclusion. Both comparator scans came from Book VI remaining scan part 05 and matched MANIFEST.tsv. Neither comparator generated a new decision.
+
+For a further look, the punctuation after A on 015 needs the faint connection to the lower fleck. On 017 the earlier type obscures the internal crossing in the object name, and the dark center under c conceals a possible crossbar. The three x impressions before (12) on 015 leave no separable sequence of characters. Its checked description records the candidate suggested by the abandoned dimension formula.
+
+
+## VI-001023 – VI-001038
+
+### Cote 134-6, scans 034–048 · VI-001023 to VI-001038
+
+The source is in English. The two page trees receive the same fifteen line changes. On 038 two decisions share line 46. On 047 the ink strengthens the typed capital H of the second Hom in (8). It is printed once with the handwriting mark. The uncertain former types under the limit in (7) are separate from the clear final index, repeated in the margin. The shape at the left has a thin central downstroke, the one at the right has a low loop with a foot. The circled replacement gives no help with the original keys. See the individual entries in REMAINING.tsv for the unresolved readings.
+
+**EXTRA-VI-001038-35.** On typescript page 365 the marginal X stands to the left of “I doubt”, with no leader, erasure or explanation on that line. The statement of doubt stays. The necessity it suggests fails. Take the infinite cyclic group and write its integral group ring as \(R=\mathbb Z[t,t^{-1}]\). Then
+\[
+0\longrightarrow R\xrightarrow{\ t-1\ } R\xrightarrow{\ t\mapsto 1\ }\mathbb Z\longrightarrow 0
+\]
+is exact. Multiplication is injective because the Laurent polynomial ring is a domain. Evaluation is onto by constants. If a Laurent polynomial vanishes at 1, clearing negative powers gives a polynomial divisible by \(t-1\), and the power of \(t\) used is a unit of \(R\). This identifies the kernel. The two terms are free of rank one. The discussion on 049–050 passes to quasi-special integrators. A text search of the rest of 134-6 and of 134-7 and 134-8 found no express resolution of this particular doubt. This is a limited search, with no inference about the author’s later position.
+
+
+## VI-001039 – VI-001056
+
+### VI-001039–VI-001056
+
+VI-001053 remains open on 134-6 scan 064, line 18 (typescript page 381). Through the zigzag after Addinf(B), a short vertical and low point remain. A sharper photograph of the original between the two closing curves could distinguish a cancelled exclamation from one written over again. Neither reading adds an operator to Addinf(B).
+
+
+## VI-001057 – VI-001066
+
+For VI-001057 the displayed alternatives both miss one of the waves. The three tiers of ink give \approxeq. On 075 we retain the cancellation and infer its obscured letters from the repeated typed Hom. On 079 the two impressions in “this” settle the letters, whereas their sequence comes from the sentence. In “equivalence” the distance from q to i leaves room for a single type cell. The spare upright may belong to a faint m under u. Both readings preserve the same visible word.
+
+
+## VI-001067 – VI-001082
+
+### Cote 134-6, scans 081–092, VI-001067 through VI-001082
+
+Both trees retain the English typescript. The star of (47) recurs with a Z index in (63), made by striking across the middle of a typewriter x. On 081 the slanted pencil note was read after turning it 40 degrees clockwise. The cross at its end resembles the lower call mark. The separate doubt immediately following it belongs to tier 3.
+
+The pair and its image in (65) both show the typewriter F under a pen L. In (66) the corresponding two old capitals have a distinct lower right upturn, giving E. The letters under the two heavy M strokes are inferred as L from the inner stem, continuous foot, the typed L in (67) and the earlier notation of (26). The prime in the second argument of the pair runs into its closing bracket. That on the right of the product occupies its own typewriter cell. In (67) the cancelled product lies a half-line below its replacement. The cap under the smaller patch is inferred from that vertical displacement and the repeated domain.
+
+Two additional checks left the visible wording intact. The bottom left of (62) has Addin where the preceding discussion writes Addinf. The target in (67) lacks the script M written with its first factor. Each has an unchanged EXTRA row and a reading flag. The doubled ticks struck through at the end of the cancellation on 092, line 10, are flagged as incidental punctuation outside the formula.
+
+
+## VI-001083 – VI-001100
+
+### Cote 134-6, scans 093–103 · VI-001083 to VI-001100
+
+Four choices remain open. The cancelled first attempt at Hom on 093 and the subscript after Hom on 095 are obscured by the cancellation itself. The low stroke after “clear” on 094 may be punctuation, and the old type under the e of (84 e′) retains only part of a loop. The lost initial in (72), the low strike in the heading of section 107 and the small knot above the o of (94) are recorded as checked and indecipherable. The final Z, k and o are clear.
+
+The marginal note at (87) reads “extension to Kar Add…” with the abbreviation inferred from a forked K, low vowel and upstroke before Add. Punctuation and spelling are retained at the places flagged for mathematical review. In particular the faint arc over the second star of (84 b′) is insufficient to establish a complete circle. The visible capital A in both occurrences of F(A) at the end of 101 has been retained. The apparatus records the earlier type under the lowercase a on 099 and the separate single rule under the marginal Z on 095.
+
+
+## VI-001101 – VI-001125
+
+### VI-001101–VI-001125
+
+Four readings remain open. For VI-001101 and VI-001103 a sharp, uncropped photograph of typescript page 422 could show the raised strokes after the first k and the damaged right edge after (75 a′)). At VI-001105 on page 424 only different ribbon impressions could establish whether T or t came last. For VI-001107 on page 428 the typed letter immediately before Hom in (109) is covered by the pen arrow and cancellation. An earlier carbon copy would help. In (112) the reversed handwritten arguments stay in place and the flag records their expected order.
+
+
+## VI-001126 – VI-001139
+
+The hooked y at the right end of the line on 161-3/004 favours the same case at the quantifier. Both outlines remain possible at the overwritten site. The Hom order has a separate tier-3 entry, VI-002837. On 157-4/017 the diagram labels the first arrow TC while the prose uses the weaker membership in W. Preserve the two states from the earlier check. On 022 the marginal reference is less legible than the later a prime. The zigzag through the first inserted formula starts at the abbreviation. Carry the cancellation across it, leaving the internal TF reading for VI-016937. On 025 preserve the isolated lower crescent in place under the cancelled expression. The words in 026 end with a label. No completion has been supplied.
+
+
+## VI-001140 – VI-001157
+
+### Cote 157-4, scans 072–079, VI-001140 through VI-001157
+
+Six assigned marks had already entered the text through earlier EXTRA checks. The current readings on 075 line 12, 077 line 24 and 079 lines 4, 6 and 8 agree with the newly viewed crops. The C in the final premise on 079 is retained alongside the G in the following display, as the existing flag explains.
+
+One additional correction accompanies VI-001152. The right vertical arrow of the square on 077 acts by precomposition with the unprimed adjoint i. On 078 the corresponding formula has only a short dot above the bent i. The separate tall tick on the left of the square is absent.
+
+VI-001153 spans opposite sides of the sheet. The first crop shows the continuation, the additional crop the start on the previous line. “quand l'argument” fits the condition that follows if the curve carries the continuation into the parenthesis. The two tall loops could also be the consecutive l strokes of the older marginal reading. I retained the marginal placement and both readings in both languages. A comparison with his “l'argument” written at full length on a neighboring leaf would help. The separate flag for line 18 awaits its own tier.
+
+
+## VI-001158 – VI-001176
+
+### Cote 157-4, scans 081–082
+
+- VI-001164. The crossed and dotted end after « changer » favours « des notations ». The isolated first crossing still resembles a plus. A separate minus is hard to locate.
+- VI-001166. The double loop after Cat reaches full height. It may be a cancelled initial e before « tout entier ». The universe sign on 084 has an open bowl.
+- VI-001171. The lowered star agrees with scan 011. A detached loop to the right may be a section mark or a further symbol. Only the star is needed for the right lifting class.
+
+On 082 both instances of f naming the right factor were retained. The proposed p belongs to the flags. On 084 the written n was also retained. The GCH remark fails at singular cardinals of small cofinality. The diagonal check and the restricted statement are in the check events for EXTRA-VI-001176-26.
+
+
+## VI-001177 – VI-001189
+
+### VI-001177–VI-001189
+
+The earlier EXTRA readings on scans 087 and 091 survive the comparison. At VI-001179 the question is whether the upper strokes cross out the raised xi. At VI-001188 only one barb of a possible arrow is clear. A photograph with better separation of the ink strokes at the upper right of I on scan 087, and a sharper detail of the end of the bar under lim on scan 091, could settle these marks. At VI-001184 the family retains its external index only. Its members have the explicit subscript in the union below.
+
+
+## VI-001190 – VI-001198
+
+The 102 and 105 underlines and the right hook on 104 are distinguished as drawn. In all three places the prose calls for a colimit. Between π and “dans” on 104 the participle is the better syntactic fit. The upper loop and low angular return cannot be identified letter by letter. On 105 the map label has two components, a lambda over a tilde. The next label is a separate mu.
+
+## Current and historical readings on 157-4/084
+
+VI-001175 resolves the comparison on line 26. The earlier EXTRA-157-4-084-L26-COMPARISON narrowed it to \(\pi'\unsure{>|\geq}\pi\). Its original evidence remains in EXTRA and CHECK_EVENTS and the same span is the input to VI-001175 in both line journals. The two live result fields for the earlier change now point to \(\pi'>\pi\), and the old doubt has left REMAINING. The nearby exponent is independent of this change. On 074 line 4 the letter I after a membership sign requires a TeX delimiter. Both pages and journals now read \(s\in I\).
+
+## Restoration and scope · 13 December 2026
+
+The base archive arrived locally with the suffix (3). Its part 01 members match the sizes and SHA-256 fields in the supplied manifest. The compressed continuation keeps the checkpoint 63 tree under two directories of that name. We restored the inner tree at book level. Earlier photographs and working history explicitly omitted by the compilers stay in their original checkpoints.
+
+The two local returns supply 78 decisions on 35 leaves. Each intermediate before/after change was applied in order for comparison, on both languages, and the resulting lines matched the 70 returned files. The returned pages then replaced those in out/pages. The main journals group edits to the same line into its first and last states, identifying all contributing IDs. Individual events retain the task's original who values. The requested model and effort for each ID are in continuation100/LOCAL_ATTRIBUTION.tsv because the decision table has no who field and the event rows are to stand as supplied. The 78 returned rows name crops, but the local package contains the pages and records only. These decisions are settled and their older crops have not been reconstructed.
+
+The two queues are now written from TODO.tsv by undecided ID, in file order. The restored queue parser had dropped quotation marks in the contexts of VI-003962, VI-004694, VI-014783 and VI-016616. Restoring the literal source of each context changes no decision or page. For an uncertainty already reported by an earlier incidental reading, one REMAINING row holds both sets of grounds when the mark, status and location are identical. Individual decisions and their events remain separate.
+
+All new scan readings use the university images in the specified Drive series PRO_SOURCES/ARCHIVE/101_CLEAN_BOOK_VI_CONTINUE_CP63. We checked size and SHA-256 for the ZIPs against SCANS_PARTS.tsv and for each extracted JPEG against MANIFEST.tsv. The decision IDs locate individual leaves in TODO.tsv. Incidental and comparison leaves are identified in EXTRA and the notes above. The source list below gives the precise archives and checksums, with image hashes indexed by the supplied manifest's images/{cote}/{cote}_scanNNN.jpg path. Page maps were only for locating the marks. The saved JPEGs are separate enlargements made directly from the verified images.
+
+| Scan part | Bytes | SHA-256 |
+|---|---:|---|
+| [CLEAN_BOOK_VI_SCANS_REMAINING_part05.zip]([private Drive link removed]) | 104704100 | eb8da3c16a3bce40ae3508205f6ddd71c4bebd4ea235b34283a8ec1e390e09ac |
+| [CLEAN_BOOK_VI_SCANS_REMAINING_part06.zip]([private Drive link removed]) | 104671975 | 171c0ec01a01669da8ff0f666c8041297eb940e64576317423f753760605c2c5 |
+| [CLEAN_BOOK_VI_SCANS_REMAINING_part12.zip]([private Drive link removed]) | 104828357 | da2b4478f4bdad8bc8f4e1dcc936229d9765c6733e07ec40a15df54272957695 |
+| [CLEAN_BOOK_VI_SCANS_REMAINING_part13.zip]([private Drive link removed]) | 104512075 | 6d31e38f3dfb7569c6b8dd437ec007ecd4a40ae1deaf75fcdf3abeccec7f5dbb |
+| [CLEAN_BOOK_VI_SCANS_REMAINING_part17.zip]([private Drive link removed]) | 104480858 | 630d9979bb32eb13821be8f80e15644412ca8eb03ea6fe3f23c5899a39f0104d |
+
+
+## VI-001199 – VI-001218
+
+### Cote 157-4, scan 108, VI-001199 through VI-001218
+
+The first-only page has one further correction at line 20 in the Z column. The dark terminal stem and the contrast with the open rings below favour degree one, as in the X and Y columns. VI-001207 retains a real crossing in the middle column as X first. An overrun of a Y arm remains possible. Line 18 has a doubled curl against the vertical shaft, and the first subscript beneath the replacement on line 21 remains uncertain. A clearer exposure of the original leaf at the fold and at the left margin would help with these three marks.
+
+On line 35 the five marks had also been examined during tier 1. The new crops confirm the installed loop exponent and closing parenthesis and leave three existing doubts in place. A second occurrence of the degree formula in this notebook could help separate an embellished S from retracing and identify the intended final summand. On line 57 the compressed mark is best set as an actual downward arrow between the two cells, in line with the rest of this small grid. The grid is drawn in the reverse vertical order from the maps of the large sequence. Its local orientation has been preserved.
+
+
+## VI-001219 – VI-001238
+
+### Cote 157-4, scans 110 and 112
+
+- VI-001226, VI-001227 and VI-001229. Reinspection confirms the three earlier open indices on 110. The maps and their domains predict \(X_{10}\), \(q_1\) and \(r_0\), respectively. They cannot show which stroke was written last.
+- VI-001238. A lower curve meeting the left arrowhead on 112 could be an epsilon or a second attempt at the head.
+
+For VI-001220 the first locating crop caught the wrong sketch on 110. The saved close-up covers the upper-right sketch, located after the candidate mark had been seen. The initial argument ends after an opening parenthesis.
+
+
+## VI-001239 – VI-001259
+
+### VI-001239–VI-001259
+
+At VI-001241 a small angular character and a separate point intervene before the equality on scan 117. The two turns favour E, although a retraced C is possible. Another occurrence of this particular abbreviation for the localization in the same hand would help. On scan 121 the looped letters in Corollary 1 stand as written even though the insertion names the two completions X and X′. On scan 122 the first reference appears to show 5 written over 6. The final reference still has a clear 6, while the axiom actually invoked is Cart(5) on scan 120. The unchanged X inside Hom on scan 122 and this last 6 were checked separately and flagged.
+
+## Tools for rebuilding the Part R masters
+
+The retained sources were checked against the earlier build after reversing the logged master repairs in memory. The actual build used the repaired versions. The LuaTeX support files came from [Debian texlive-luatex 2024.20250309-1](https://deb.debian.org/debian/pool/main/t/texlive-base/texlive-luatex_2024.20250309-1_all.deb), SHA-256 c6601d6856af0b9cd25c64fcdab4a219a6ce7fd7a37724f532305add28fc72ff. The package was unpacked with `dpkg-deb -x tex_runtime/archives/luatex.deb tex_runtime/debian` and linked with `ln -s debian/usr/share/texlive tex_runtime/texmf`. Use the supplied bootstrap and install_tex_runtime.py for ulem, libertinus and libertinus-fonts. See continuation100/TEX_DEPENDENCY_ARCHIVES.tsv and restore_readers.py. These are software dependencies. No paper or scan came from the software distribution.
+
+At 157-4/102, line 18, the English of the restored reader suggested an unlikely size hypothesis. Inspection of both the whole expression and its last symbol supports I as written. The likely intended π is recorded in READING_FLAGS only.
+
+
+## VI-001260 – VI-001275
+
+The locator showed readings for VI-001261 and VI-001269. A separate reader described those two cropped signs before seeing the readings. The observations were used for the two seen fields. For 1261 the feminine ending is written over the earlier masculine one. The English keeps the cancelled f and supplies the linking words in the insertion.
+
+In the index on 157-4/126 the range begins at 116, where scan 242 starts the list. The overwritten endpoint may be 133, the last numbered page before the application at 134. A clearer source for this overwritten line would help. The last letter in the name of that application has a rightward foot. A second verified scan, 157-4/260 from part 13, provides two examples of the T in HOT on the heading and the line defining the derivator. Both have distinct caps, so the index keeps the doubt. The hand varies the height of w. Its function in the pair with Cat is clear.
+
+
+## VI-001276 – VI-001294
+
+### VI-001276–VI-001294
+
+The labels on scan 156 at VI-001282 and VI-001283 favour a, with alpha still possible. A clearer copy of the diagram at the left margin or of the reference below the insertion traits pleins would help. VI-001290 remains open because only an upturn is visible at the right of the first lifting symbol, as in the earlier check. On scans 155 and 156 the open corner and returning foot of j in qj settle both top edge labels, superseding the triangle reading of EXTRA-157-4-156-L34-TRIANGLE. The first lifting square on scan 154 now has a single downward edge for i and a rightward edge for v, inferred from the equations.
+
+For VI-001293 and VI-001294 the locator displayed the neighbouring alternatives together. A second reader supplied independent ink descriptions from the levelled details before seeing either line of text. Those descriptions are the recorded observations. The repeated unprimed a) is retained and flagged. The last condition has an inclusion with the join on the left.
+
+The earlier EXTRA-157-4-156-L34-TRIANGLE event remains in EXTRA. Its result is preserved in the input line at VI-001284. Both live change journals now point to j on line 33. The stem and the hook in the nearby composite qj identify the sign.
+
+
+## VI-001295 – VI-001313
+
+### Cote 157-4, scans 183–226, VI-001295 through VI-001313
+
+The isolated mark after the cancelled margin on 183 was examined in the original orientation and turned with the writing. A loop and hooked parallel lines remain separate from the short stroke. The single suggested arrow cannot be established. The checked description records the competing possibility of a flourish. A matching marginal sign elsewhere in the notebook would help identify its function.
+
+The second exponent in the sentence on 203 has a P outline and two small feet at the bottom of what looks like one stem. The neighbouring raised pi above M provides a parallel with converging legs. The pi in the preceding theorem and in the proof on 204 supports the first alternative. On 220 the fleck over the centre of W is farther left than expected for a prime. I retained both readings with unprimed W first. A finer scan of the raised strokes would help at both places.
+
+The second arrow out of A in 203 b' has a distinct tip like the first. The induced map in the conclusion has a smaller thickened end. Both corrections have their own crops. On 226 line 18, object plus final uses the earlier axiom numbering, as on 157-2 scan 225. The revision on 157-4 scan 242 changes the order. The W(6) in the margin already agrees with the scan.
+
+
+## VI-001314 – VI-001335
+
+### Cote 157-4, scans 227–231
+
+- VI-001326. The middle digit looks like 1. The foot of the final sign favours 2, with b less likely. The neighbouring labels call for (8.2.2). The flag distinguishes that expected number from the written one.
+- VI-001330. The isolated sign after « Posons » has a curved middle like his section sign and a second short stroke below. The next display supplies neither a section reference nor a use of xi.
+
+## Further verified scan archives for tier 2
+
+The same extraction and SHA-256 checks described above apply to these parts. Part 14 provides 157-4 from scan 380 onwards, including scan 384 as a control. Parts 07 and 08 supply 157-1, beginning with scan 022 for this tier. Each place is identified by its TODO entry and source scan.
+
+| Scan part | Bytes | SHA-256 |
+|---|---:|---|
+| [CLEAN_BOOK_VI_SCANS_REMAINING_part14.zip]([private Drive link removed]) | 104526073 | 6f35c26f7546c3df530c5ba2819a66ad1adf5d5fde6b5aac3fff386a165fd0a0 |
+| [CLEAN_BOOK_VI_SCANS_REMAINING_part07.zip]([private Drive link removed]) | 104810637 | cf5abc64a18a57172682cd89f91cb1d0b4ac70bb898dc0e5c1d18ec7375a8f9d |
+| [CLEAN_BOOK_VI_SCANS_REMAINING_part08.zip]([private Drive link removed]) | 104640852 | e807aeda35b3e41b878479536388e4435f786b754921ce7b9aa076b1a34d1e9b |
+
+
+## VI-001336 – VI-001354
+
+### VI-001336–VI-001354, 157-4
+
+Retain the likely author slips in 8.6 and in the diagonal note on scan 342 with flags. While comparing the two occurrences of C in 8.6, the conclusion on scan 236 line 21 raised a related issue. Its small letter in the retract argument has its own tier 3 place VI-002921. Leave that text unchanged for the ordered check there.
+
+
+## VI-001355 – VI-001375
+
+### Cote 157-4, scans 343–366, VI-001355 through VI-001375
+
+The crossbar and hooked descender joined to the bracket in the old axiom number on 343 allow a 7. Scan 297 explicitly equates that old number with the current Loc(6). Lemma 6.2 on 359 ends with a short raised tick and a faint trail at the edge. The proof of the lemma immediately repeats the assumption with W prime. Both readings are inferences.
+
+On 362 the small index above the natural numbers has a closed left loop and a very compressed crossing. The exception in the same list includes infinity. A parallel instance of his notation for adjoining infinity to the finite indices would provide an independent test. In the second exception of a) I retained the D with two indices as written. The discrepancy with the earlier exception is recorded in the flags with its own close-up.
+
+
+## VI-001376 – VI-001395
+
+### Cote 157-4, scans 367–379 · VI-001376 to VI-001395
+
+- On 374, line 3, the short oval could end Dia or include a contracted final g. The explicit term in the summary on 384 favors Diag. Its long descending stroke is absent on 374, so VI-001382 stays open.
+- On 377, line 3, a raised loop with two right arms also occurs over the 6. The list and the table on 384 show that the writer uses this form of the star for the dual axioms. All three signs now agree in both languages.
+- On 367 and 378 the conclusions attributed to Theorem 6.1 differ by a subscript. Both are kept as written. The first appears to presuppose the non-total case. The second is automatic for the least localizer, so the reason for calling the conclusion restrictive most likely concerns W itself. The flags record the distinction.
+
+
+## VI-001396 – VI-001419
+
+### VI-001396–VI-001419, 157-4
+
+Five readings have earlier EXTRA entries on 387 and 390. Their individual enlargements support the integrated readings, including two stars established in context. Preserve the distinct doubled S at the introduction of the arrow on 387. The later occurrences have a single S. The comparison of open and crossed indices on 363 distinguishes two previously unmarked omega subscripts on 341 and 342. Keep the spelling Doc in the slanted note on 342 as before.
+
+The lines originally changed at VI-001351 and VI-001352 include the indices newly examined as EXTRA-157-4-341-L19-LEAST and EXTRA-157-4-342-L11-INDEX. The earlier results in the two journals and the Doc/Loc flag are synchronized to the new omega. The new EXTRA changes preserve the previous wording on input. The original decisions concern the deletion and the main letter respectively and still stand.
+
+
+## VI-001420 – VI-001436
+
+On 157-4/391 the trace after the second bis runs out at the black border. A wider image retaining the right margin could settle the closing sign. The previous extensions on scans 391 and 394 already account for several of the marks in the current list. Their present readings were checked against the ink. On scan 393 from verified part 14 the second half of Proposition 7.7.1 gives a clear comparison for the raised signs at the end of Corollary 7.7.3 and in the summary on 395.
+
+
+## VI-001437 – VI-001466
+
+### Cotes 157-4 and 157-1, VI-001437 through VI-001466
+
+On 402 the cancellation enters the paragraph number, making the third possible upright hard to separate from a curved border. A second list with these same numbered consequences of the axioms would settle its position.
+
+On 404 the small subscript below W has two bends. The empty set signs in the proof have a single long slant through a round loop. I kept a possible xi and a question mark. The mark above 6 has both an oblique top and a low cross. Another occurrence of the axioms of this particular localizer would help with both. The slanted margin shows a separate down arrow and a curved connector from the cancellation to the 7 in the lower list. Its fork can also be read as Y.
+
+On 022 a detached bow after the deleted target may be a closing parenthesis or the end of the horizontal arrow. The small detached arc on 026 has no second bend and could be an abandoned stroke. Both the source and the isomorphism sign on the change of base arrow are present independently of that arc.
+
+The J before the star on 024 and the low vertical stroke next to G on 026 are kept with flags. The expected functor and the unit written below the triangle respectively supply the mathematical tests.
+
+
+## VI-001467 – VI-001489
+
+### Cote 157-1, scans 036 and 067–071 · VI-001467 to VI-001489
+
+The symbol in the definition of the twisted arrow category on 066 recurs throughout 067–069. Each occurrence assigned to these rows and each adjacent occurrence formerly given as script D was checked at an enlargement. Supplementary crops with suffix b cover a second part of a line or a closer detail. The letter is distinct from the doubled D of the derivator on 068. The dash in the diagram on 067 remains as a raised stroke of uncertain function. The two circles in the ensuing equality and the x after the direct image on 070 remain as written. See the flags for the intended formulas, the source index on 068 and the blackened left end of the horizontal arrow on 069. In the sloping note of 070 the primed axiom corresponds to 157-1 scan 091, manuscript page 97. The separate page-number doubt lies outside this group.
+
+
+## VI-001490 – VI-001515
+
+On 157-1 scan 107 the fresh crop supports retaining both digits at VI-001492. The level in the repeated argument is 2. This continues the existing open item on line 28. Scan 109 lines 7 and 18 confirm the integrated readings. The tests in scan 111 and the capital S on scan 241 retain apparent authorial slips.
+
+On scan 242, VI-001509 and VI-001515, the same upright with two linked turns stands next to each strictness example. A second look by another reader also found linked loops. The slices and disjoint unions proposed earlier conflict with the stroke shapes and the examples on 242–243. Both signs are recorded as checked double loops. The closing arc and low comma remain at the left example.
+
+
+## VI-001516 – VI-001544
+
+On 243 the first locator for VI-001519 found the clear Cs beside the double arrow lower down. The interlinear C is higher and smaller. A second reader described that detail independently before comparison. The original crop was replaced with the correct one. At VI-001518 the French preserves ou without a visible grave accent. The English takes the clause in its contextual sense of a restriction on G. At VI-001521 the role of the label in the lower diagram favours the dual prefix, but neither the overwritten loops nor the example settles the prefix. A clearer exposure of the intersection would help. On 245 the first numeral of PS*1 coincides with the left shaft, followed by a further 1. Both are left in the text. The repeated number is flagged.
+
+On 256 the first detail missed the extreme right end of the penultimate formula. The replacement was examined before comparison. The missing portion of the right margin would be needed to check the target and delimiter there. The pair of test variables changes spelling between the sheets. The assignment on 256 and the two products on 257 are the evidence for their local forms. The 0 in the truncation belongs to the included degrees as on 259. At 271 the index below the triangle has a small internal join. The following formula writes the target with a clear 1.
+
+### Scans de la cote 157-5, suite de la collation
+
+Les vues 003 à 184 utilisées ici proviennent de la partie 14 déjà citée. Pour les vues à partir de 300 jusqu’à 438, extraction sélective de [CLEAN_BOOK_VI_SCANS_REMAINING_part15.zip]([private Drive link removed]) depuis le même dossier de continuation. La taille de 104397214 octets et le SHA-256 6b1bed0f0a200213899264c2bba908d79d43a0d24e24a16618167944e93366d2 concordent avec SCANS_PARTS.tsv. Chaque image ouverte a été contrôlée séparément selon MANIFEST.tsv.
+
+
+## VI-001545 – VI-001570
+
+### Cote 157-5, VI-001545 through VI-001570
+
+The oblique margin sign on 003 has a crossing consistent with f. Its lower return is tangled with another line. On 026 the first leg of the factorization has a short bowl like v but the marked u in the next diagram also curls inward. The single arch beneath the former name of the pushout on 027 favors n while K is the index used for the new name. A second drawing with the old name at this position would help.
+
+The final subscript under the union on 024 is written alpha. The construction needs the preceding stages indexed by beta. I retained his alpha in both texts with a flag. The right lifting notation of the inserted condition on 009 agrees with the parallel result on 157-4 scan 224.
+
+
+## VI-001571 – VI-001594
+
+### Cote 157-5 · VI-001573, VI-001591 and VI-001593
+
+On 071 line 34 the trace after *can* is short and slanted. It may be an abbreviation tick or a raised l. Both give *canonical* in the English. A better impression of the final stroke could show a loop.
+
+At 127 line 6, the earlier EXTRA-157-5-127-L6-COMPOSITE and its flag record the first reassessment, which gave priority to beta on account of the broad left loop. VI-001591 keeps that history and reverses only the ranking in the current texts. The same composite on 128 has a p with a broad loop on the left and a single bowl on the right. The clear beta immediately before r on 127 and the beta labels on 124 and 128 each show a further right lobe. The small upper fleck on 127 may still be a vestige of this lobe. A clearer copy of that spot would distinguish it from a stray dot. The domain check throughout requires \(p_0\alpha_0\).
+
+At 128 line 47, the annotation below the bracket has one angled bowl and favours p in both texts. A clearer stroke at the very top might reveal the missing turn of beta. In this case the given triangle requires \(\beta_{I'}\), since the composite starts at the B colimit. The unlike requirements on 127 and 128 are a reason to check the shapes separately.
+
+The two journals give the current reading in their result columns for EXTRA-157-5-127-L6-COMPOSITE. Its original ranking remains in EXTRA and at the input of VI-001591. REMAINING combines both observations at one location.
+
+
+## VI-001595 – VI-001622
+
+In 157-5 the Q in the second factor of (4.1.8) and the bare Hom at the right of (4.1.16) remain as written. READING_FLAGS records the probable common target P and the limit-preservation superscript respectively. The adjacent question of the side of the adjoint on 136 belongs to VI-002980. The new Fraktur readings concern individually checked letters on 135–142 and do not revise earlier decisions on other scans.
+
+
+## VI-001623 – VI-001639
+
+The first dark letter of F in (4.2.5) on 143 is closely retraced. The separate occurrence in (4.2.6) is recorded as EXTRA-157-5-143-L43-X. The close-up at VI-001623 is the one by (4.2.5). The side note of 182 is read after a clockwise turn of 60 degrees. The two bars at 184 right are independent of the abbreviation OPS further up on the left. Fresh observations at the corrected locations for VI-001623, VI-001636 and VI-001638 were provided by the other readers before they saw the proposed readings there.
+
+For comparison I used 167–170 of part 14, checked individually against the manifest. The significant control on 168 is the label over the arrow in (4.4.6.3). On 172 and 178 the bound letter and the source inside Hom respectively disagree with that construction. The flags distinguish the autograph and its likely sense. On 176 the left return on the shaft is still fine enough to admit both readings. The preferred projection from EXTRA-157-5-176-L16-PROJECTION stands. A clearer image of the beginning of that horizontal would test whether it has a second barb.
+
+The next block in 157-5, starting with scan 440, comes from [CLEAN_BOOK_VI_SCANS_REMAINING_part16.zip]([private Drive link removed]) in the same continuation folder. Its 104525669 bytes and SHA-256 d8a7bd7cd008704fc534ae4bdd8389453a966ce000337cd350a7e146e18d1710 match SCANS_PARTS.tsv. Each selected image passed its own MANIFEST.tsv size and digest comparison.
+
+
+## VI-001640 – VI-001662
+
+### Cote 157-5, VI-001640 through VI-001662
+
+On 300 the end of M runs into the subscript. Its rightmost tick might be a prime. The isolated zigzag at the foot of the same page has a well-defined dot but no associated formula. The tag of the size bound on 301 appears to have a vertical added to the 3, while the embedding below is itself explicitly numbered 4.9.3. A reference directly to the bound would help distinguish the two labels.
+
+The marginal cardinal on 303 ends in a heavy foot. It may have an attached zero. The separate insertion below NB has one raised stroke. I retained this even though the successor remark suggests a stronger bound. The signs on 320 preserve the index order before the composition formula switches it. On 321 the short stroke to the right of the projection label could be part of a second loop. The proof gives the projection no other name.
+
+### Retour aux petites cotes et à 157-3
+
+Les vues de 105 proviennent de [CLEAN_BOOK_VI_SCANS_REMAINING_part01.zip]([private Drive link removed]), de 104291058 octets, SHA-256 779218dcf96c06b3ac67f43190db4f945bc3fb06fe73afc90775c6c616939900. Les vues de 157-3 entre 027 et 254 proviennent de [CLEAN_BOOK_VI_SCANS_REMAINING_part11.zip]([private Drive link removed]), de 104724451 octets, SHA-256 c13bd1be720c96ba87e584c7989b4399460a564d830df7c37b594529fdc394f0. Les deux parties du dossier de continuation concordent avec SCANS_PARTS.tsv. Les tailles et empreintes des images ont été vérifiées séparément dans MANIFEST.tsv.
+
+
+## VI-001663 – VI-001687
+
+### Cote 157-5 · end of the lift diagram and marginal warnings
+
+- On 324, VI-001665, VI-001666 and VI-001670 describe the common target, its image and its occurrence in the declaration of the lambdas. The shoulder recalls the h of the existence clause. The descender has the return of j in the conclusion, particularly in VI-001670. The diagram also allows a g. The proof fixes the object up to its role but does not order the ink layers. The cancellation of the additional column is a separate matter. The continuous zigzag reaches below the lower bracket. In the reading edition check where the connectors to the cancelled column stop.
+- On 349, VI-001673 favours o on the ink and a in the argument. Compare the a in the parallel implication immediately before this one and the two alternatives of 4.8.9 on 291.
+- On 375, VI-001675 has the curl and angle of et or possibly a compressed aleph. On 379 he repeats the caution without an extra word. The proof uses closure under chains of the indicated ordinal type. At a singular limit cardinal the cofinality can fall below the required bound. The later reformulation on 386–387 allows a suitable auxiliary cardinal c. The margin gives a sufficient way to secure the cofinality in the initial argument.
+
+
+## VI-001688 – VI-001711
+
+On 157-5 scans 399–400 the two contracted indices VI-001701 and VI-001705 include the lower pi in the same reading, as in the full ordinal interval at the start of the construction. The extra loop before the slash on 394 and the terminal double stroke on 399 were checked and remain indecipherable. The base zero and accessibility label on 396, the index of the first colimit on 400, the missing primes in the colimit argument through 401 and the repeated order of composition on 401 stand as written. READING_FLAGS records the likely intentions.
+
+
+## VI-001712 – VI-001739
+
+Scans 396 and 399 supply controls for the implication diagram and the ordinal in this group. Additional comparison leaves from part 15 are 397, 408, 420 and 421, each verified separately. In the last square the older label d survives in the opening sentence on 419. The earlier diagram and the proof on 397 give c as the revised name. The reading retains the d and flags its use. Only the active text on 419 is adjusted. The underlying cancelled node labels remain assigned to VI-018458 and VI-018459.
+
+On 403 the two i endpoints in clause 2 are clear in the close-up of the arrow. They reproduce clause 1, even though the family now runs through J prime. On 415 the doubled upright beside dans occurs again in the same position on 408. Keep the doubled letter without adding a separate category or supposing an otherwise unmarked deletion. VI-011686 on 408 remains assigned to its own tier.
+
+
+## VI-001740 – VI-001767
+
+### Cote 157-5, VI-001740 through VI-001767
+
+The prime after the lower i in the limit on 441 appears cancelled as on the following line. Both underlined S forms are kept in the application to N, although the argument calls for T. The isolated pinpoint before On on 444 has no neighboring marks to establish that it is writing. It is recorded as checked.
+
+On 485 the bare M of both projections could anticipate the category of triples in b). I kept both with flags because a) labels its product with a zero. The separators after F and G on the sloping note look more like colons when turned. The alternative of contracted equal signs stays open. The two functors at the end require one composition sign. The small circle after the knot appears to be the working sign.
+
+
+## VI-001768 – VI-001795
+
+### Cote 157-5 · the subcategory on 486 and the definition on 491
+
+- VI-001774 has a sharply closed counter below Gamma. The oblique top and the dark stem may represent an attempt to substitute one. All three occurrences in the equivalence and its verification use one, which is the intended index throughout.
+- VI-001788 runs along the baseline after the pair. Avec introduces the two data on the following lines. The dot above the second stroke could support ainsi, though that would leave the construction awkward. There is no confidently separate cancelling line.
+
+
+## VI-001796 – VI-001825
+
+On 157-5 scans 493–502, the superscript alpha, argument a, changes in the designation of the category of pairs, repeated one at the end of the second composite, isolated x before a display and old reference 4.14.23.3 stand as written, with their likely explanations in READING_FLAGS. The zero in braces is taken as active. The separate wording of the adjunction on 499 belongs to VI-002995.
+
+
+## VI-001826 – VI-001850
+
+The 503 margin was turned clockwise by 39 degrees. Its final x is unindexed. In the formula at the foot of 506, a surviving oval and a heavy stroke still allow both the active and the cancelled zero. A clearer reproduction of the two layers of ink at 506 would help. The category in the second case on 506 and the hypotheses of the corollary on 508 are separately listed in the later queue as VI-002996 and VI-002997. Their current text is preserved. On 507 the target of the functor in the first variable lacks the raised circle present on 505. The apparent omission stays visible and is flagged.
+
+
+## VI-001851 – VI-001875
+
+### Cote 157-5, VI-001851 through VI-001875
+
+On 509 the overwritten capital has three heavy horizontal arms. The recurring symbol in the equality below suggests script E, but the thickness hides its joins. The top edge cuts through the last letter of the defining abbreviation and leaves little space for an accent above the middle letter. The full version on 512 favors def. The assignment to H on 509 has no bar on its left end in either variable.
+
+On 510 the first input of Hom ends in a tail, unlike the separate zero in b). I retained x and flagged it. The isolated sign following catégories on 511 looks like a 6 with a second loop at its head. Neither the adjacent b nor the letter used for the fibers has this exact form. The prime after the first product label on 511 remains as written. I also retained the different projection targets on 565 and 566 and flagged the change because the second statement refers back to the first.
+
+
+## VI-001876 – VI-001900
+
+### Cote 157-5 · the first row of (1.3) on 613
+
+- VI-001898 retains a closing parenthesis first. The intact opening parenthesis and the next two rows favour it, though the hatching over the discarded letter obscures the upper part of the curve. The equality itself recurs at the start of the third row.
+- Two tiny dots after the first relation of (1.1) are mentioned in the flags. There is no clear opening pair there. The more regular double stroke above the repeated formula in (1.2) was retained as his opening quotation.
+- The additional comparison of the equality on 605, line 11, leaves VI-003000 for its own tier. The empty-set test is visibly repeated for both complementary classes.
+
+
+## VI-001901 – VI-001928
+
+On 157-5 scan 651 the photograph ends within the first index, before a closing parenthesis could be seen. VI-001906 records a cropped area rather than an unrecognized surviving stroke. On 656 the distinction between a cancellation and a retracing in Der remains open. On 660 VI-001927 takes the opening crossed letters to be live, as shown by 644, so the separate deleted token listed as VI-024937 is absorbed in this reading. No tier 5 decision is issued here. The earlier readings of W(J) on 653 and (3.17.2) on 658 stand.
+
+
+## VI-001929 – VI-001949
+
+The two titles on 157-3/029 and 031 both have a doubled left side and a raised wedge. Compare the interval on 039. On 040 the marginal direct image really has a star where the subsequent abelian version has a shriek. Keep both. The homological terminology may be provisional. On 041 the long loop of f survives the mathematical objection. For the functor to the torsors on X prime, the square and coefficients call for q. On 073 the expansion of the slice reaches the photographic edge. The relation is inferred from the expansion, not a claim that the edge is intact.
+
+
+## VI-001950 – VI-001975
+
+### Cote 157-3, VI-001950 through VI-001975
+
+The lower left vertex on 150 ends in a single v. Its neighbors require w. The small sign after fidèle on 152 sits low and has an eye like the mark after the slice formula on 153. Its right side is too thick to separate alpha from a retraced x. On 153 the variable introduced for the functor is g but the extension appears to use f. The letter over the chain projection remains between f and t.
+
+The prose label at the top of 155 has a single crossing. The diagram recalled from manuscript page 87 is transcribed there with alpha, while the consecutive labels on 155 favor x. Two small marks high after the repeated double label remain visible. Their relation to the label is uncertain.
+
+On 156 I compared the source of p with four more occurrences in the two hypotheses and the last display. The clearest one has the oblique, crossbar and descending leg of 4. The source is plain U in the earlier statement on the same page and in the construction on 158. I kept 4 first with a possible cancelled prime in the doubtful reading, preserved the four existing 4s and flagged the discrepancy at each occurrence.
+
+The part 12 source cited above was fetched again for 157-3/277–355. The archive and every extracted target were checked against SCANS_PARTS and MANIFEST. Comparison pages 157-5/644 and 646 came from the already cited part 16.

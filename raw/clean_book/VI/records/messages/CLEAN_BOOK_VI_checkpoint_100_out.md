@@ -1,0 +1,9 @@
+# Book VI · Checkpoint 100 · 13 December 2026
+
+No incoming message above 017. Since checkpoint 63, all additions to the main register are mathematical places in tier 2. The two local tasks supplied VI-000923–VI-001000 (44 read, 18 inferred, 9 open, 6 indecipherable, 1 not on the page). The new scan readings cover VI-001001–VI-001395 (52 open, 243 read, 71 inferred, 6 indecipherable, 3 not on the page, 20 already in the text). All earlier decisions stand. The local overlay replaced 70 page files on 35 leaves, with 67 changed lines in each language. See continuation100/LOCAL_ATTRIBUTION.tsv for the two task IDs, models and effort levels. Their check events are retained verbatim.
+
+For every ID in those ranges the corresponding DECISIONS row gives the reading and its test. The exhaustive line corrections are CHANGES_FR records 813–1182 and CHANGES_EN records 9460–9829. See EXTRA records 806–837 by ID for incidentals and READING_FLAGS records 1404–1502 for each suspect statement, proposed correction and test. These are one-based data records, omitting the header. CHECK_EVENTS keys the tests by statement. For instance VI-001175 resolves the sign on 157-4/084 as greater than, with no second bar. EXTRA-157-4-102-L18-SIZE keeps the final I on the scan and flags the expected cardinal π by the adjacent size hypothesis.
+
+The restored Part R books pass check_readers.py. The page changes await Part D. Of 27,365 places, 1,395 are decided and 25,970 await decisions. Resume at VI-001396 on 157-4/380, original line 6. Pending by tier — 2 (1,016), 3 (7,469), 4 (6,090), 5 (11,395). All 1,115 first-only readings remain. Apply the separate RF list after tier 3 as directed.
+
+Sharper images of 134-6_scan015.jpg, 134-6_scan017.jpg and the overwriting on 157-4_scan017.jpg and 157-4_scan104.jpg could help distinguish the remaining strokes.

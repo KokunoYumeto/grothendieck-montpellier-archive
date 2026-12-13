@@ -492,3 +492,13 @@ The user requested a complete save after about two to three times the previous w
 The status of the 11 journal synchronizations in checkpoint 48 is unchanged. The earlier decision rows and both journals were compared with the saved versions. The next manuscript decision waits for the common tier boundary.
 
 Book V messages through 014 were checked. 011 withdrew 010. 012 concerned the prior session. 014 withdrew 013. No newer message was present.
+
+## Continuation from checkpoint 49 · 13 December 2026
+
+Both Book V attachments arrived. The base package bears the local suffix `(2)`. Its contents match the part 01 entries in `MANIFEST.tsv`. The continuation nests its working tree under two `checkpoint_49/` directories. We restored that tree at the book root alongside the base materials. The four original masters are in `edition/books/`. The continuation contains no `out/books/` directory. Use the original masters for Part D after completing the readings.
+
+The root `REMAINING_TODO.tsv` gives the exact pending IDs and order. Use `TODO.tsv` by ID for the literal context. At V-008784 the root queue loses two quotation marks when parsed with standard TSV quoting. The original table and `out/REMAINING_TODO_CURRENT.tsv` retain both. This is a difference in how the queue stores text. The manuscript reading stays pending until tier 5.
+
+No newer telegram appeared after 014. Keep all checkpoint 49 decisions, including the open ones. Book V has no tier 1 or tier 2 places left, so its next reading waits for Book VI to finish tier 2.
+
+At checkpoint 100 the root queue was re-exported from the original rows by ID with standard TSV quoting. It now preserves the literal context at V-008784. The ID set and order did not change.
