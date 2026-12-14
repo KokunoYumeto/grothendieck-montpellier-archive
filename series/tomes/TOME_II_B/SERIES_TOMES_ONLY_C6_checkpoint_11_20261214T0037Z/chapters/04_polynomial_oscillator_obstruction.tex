@@ -1,0 +1,170 @@
+% Documentary restoration of the complete accepted IF-06 argument.
+% Original proof and three native full-proof-check rows are preserved in
+% work/ch04_operator_occurrence_reconciliation/next_operator_batch/
+% idx_06434_polynomial_oscillator/. No new proof audit or build.
+\subsection{The full polynomial oscillator and finite Lefschetz modules}
+\label{sec:ch04-polynomial-oscillator-obstruction}
+
+The exterior realization of a finite root string does not identify
+the whole polynomial oscillator with a finite exterior module. A
+noncompact raising root acts by multiplication by a nonzero quadratic
+polynomial, which is injective rather than nilpotent. In the reverse
+direction one must also retain the opposite root and its commutator.
+Their weights then give a second obstruction.
+
+Let \(K\) be a characteristic-zero field and let \(R\geq1\).
+On
+\[
+ P=K[x_1,\ldots,x_R,y_1,\ldots,y_R]
+\]
+write \(Q\) both for \(\sum_{c=1}^R x_cy_c\) and for multiplication
+by that polynomial. Set
+\[
+ C=\sum_{c=1}^R\partial_{x_c}\partial_{y_c},
+ \qquad
+ \mathcal E=\sum_{c=1}^R
+       (x_c\partial_{x_c}+y_c\partial_{y_c}),
+ \qquad H_{\mathrm{osc}}=R+\mathcal E.
+\]
+Additional polynomial variables may be adjoined as spectators, on
+which these operators act trivially. Degrees below refer to the active
+\(x_c,y_c\) variables.
+
+At a signature \((p,q)\) with \(p,q>0\), and with a positive
+definite partner of rank \(R\), the choice of one positive and one
+negative row gives precisely the noncompact root operators
+\(Q\) and \(-C\). These are the multiplication and differentiation
+operators in the polynomial Fock action
+\citep[\texttt{DataTheta.lean}, definitions \texttt{linePos},
+\texttt{lowB}, \texttt{raiB}, \texttt{omE}, and \texttt{fockAct1},
+lines~189--210; formula \texttt{fockAct1\_Eab}, lines~235--240]
+{CH04AlpogePolynomialFockSource2026}.
+For a positive partner coordinate, \texttt{linePos} agrees with the
+sign of its row. The positive-to-negative matrix unit therefore
+gives multiplication by \(x_cy_c\), while its opposite gives
+\(-\partial_{x_c}\partial_{y_c}\); summing over the partner
+coordinates gives the two displayed operators. In particular the
+auxiliary signature \((8,1)\) meets the required sign hypothesis.
+
+For the finite comparison use the classical weighted Lefschetz
+operators \((L,D,H_{\mathrm{Lef}})\), with
+\begin{equation}
+ [D,L]=H_{\mathrm{Lef}},\qquad
+ [H_{\mathrm{Lef}},L]=-2L,\qquad
+ [H_{\mathrm{Lef}},D]=2D.
+ \label{eq:ch04-oscillator-finite-sign-convention}
+\end{equation}
+The module is finite-dimensional, its grading is bounded, and \(L\)
+raises degree by two, hence is nilpotent. Here \(D\) is the
+weighted lowering of
+\eqref{eq:ch04-hyperplane-weighted-lowering}, not the coefficient-one
+lowering \(\Lambda\).
+
+\begin{proposition}[No full oscillator intertwiner with a finite Lefschetz module]
+\label{prop:ch04-polynomial-oscillator-obstruction}
+Let \(V\) be a finite-dimensional Lefschetz module over \(K\)
+with the preceding classical operators.
+Every linear map \(T:V\to P\) satisfying \(TL=QT\) is zero.
+Conversely, every linear map \(T:P\to V\) satisfying
+\[
+ TQ=LT,\qquad T(-C)=DT
+\]
+is zero. These two equalities also intertwine the corresponding
+commutators. The second assertion therefore retains both root
+operators, with the negative sign needed for the convention
+\eqref{eq:ch04-oscillator-finite-sign-convention}.
+\end{proposition}
+
+\proofidea{Injectivity of every power of \(Q\) gives the first
+direction. For the reverse direction, harmonic polynomials generate
+the polynomial space under \(Q\). Their required finite-module
+images would be bottom vectors of negative classical weight,
+whereas a terminal-translate calculation forces every nonzero
+finite bottom vector to have nonnegative weight.}
+
+\begin{proof}
+\emph{The commutators and the forward direction.}
+In one active pair,
+\[
+ [\partial_x\partial_y,xy]
+       =1+x\partial_x+y\partial_y.
+\]
+Operators in distinct pairs commute, so
+\begin{equation}
+ [C,Q]=H_{\mathrm{osc}},\qquad
+ [H_{\mathrm{osc}},Q]=2Q,\qquad
+ [H_{\mathrm{osc}},C]=-2C.
+ \label{eq:ch04-polynomial-oscillator-commutators}
+\end{equation}
+Thus \((Q,-C,-H_{\mathrm{osc}})\) has the sign convention
+\eqref{eq:ch04-oscillator-finite-sign-convention}.
+Multiplication by the nonzero polynomial \(Q\) is injective,
+as is multiplication by every power of \(Q\). Choose \(N\)
+with \(L^N=0\). If \(TL=QT\), then
+\[
+ Q^NT=TL^N=0,
+\]
+and injectivity gives \(T=0\).
+
+\emph{Harmonic strings span.}
+If \(h\) is homogeneous of active degree \(d\) and \(Ch=0\),
+induction from \eqref{eq:ch04-polynomial-oscillator-commutators}
+gives
+\begin{equation}
+ CQ^ah=a(R+d+a-1)Q^{a-1}h.
+ \label{eq:ch04-polynomial-harmonic-string}
+\end{equation}
+Every polynomial is a sum of vectors \(Q^ah\) of this form.
+To prove the assertion, induct on its active homogeneous degree
+\(j\). Degrees zero and one are harmonic. In higher degree,
+apply the induction hypothesis to \(Cf\), whose degree is
+\(j-2\). A string term \(Q^ah\) in that expression has the
+preimage
+\[
+ \frac{Q^{a+1}h}{(a+1)(R+\deg h+a)}
+\]
+under \(C\), by \eqref{eq:ch04-polynomial-harmonic-string}.
+The denominator is a positive integer and is invertible in
+\(K\). Subtracting these preimages from \(f\) leaves a harmonic
+polynomial. This proves spanning. Spectator polynomials can be
+kept as coefficients throughout the same induction. No assertion
+of an integral harmonic decomposition is used.
+
+\emph{The reverse direction.}
+Suppose \(TQ=LT\) and \(T(-C)=DT\). Then
+\[
+ H_{\mathrm{Lef}}T=T[-C,Q]=-TH_{\mathrm{osc}}.
+\]
+For a harmonic homogeneous \(h\) of degree \(d\), the vector
+\(w=Th\) satisfies
+\[
+ Dw=0,\qquad H_{\mathrm{Lef}}w=-(R+d)w.
+\]
+Assume \(w\ne0\), and choose its last nonzero translate
+\(L^aw\). Write \(H_{\mathrm{Lef}}w=\delta w\).
+The finite commutator relations and \(Dw=0\) give
+\[
+ DL^bw=b(\delta-b+1)L^{b-1}w.
+\]
+At \(b=a+1\), the left side vanishes, and hence
+\[
+ 0=(a+1)(\delta-a)L^aw.
+\]
+Characteristic zero and \(L^aw\ne0\) force \(\delta=a\geq0\).
+But here \(\delta=-(R+d)<0\), a contradiction. Thus \(Th=0\)
+for every harmonic homogeneous \(h\). Spanning and
+\(TQ^ah=L^aTh\) now give \(T=0\) on all of \(P\).
+\end{proof}
+
+\begin{remark}[The precise scope of the obstruction]
+\label{rem:ch04-polynomial-oscillator-scope}
+The reverse-direction statement requires both roots; it does not
+follow from intertwining the raising operators alone. The field
+has characteristic zero and \(R>0\) throughout. The result
+concerns the full noncompact polynomial action. It does not
+exclude finite compact pieces, the integral root realization of
+Theorem~\ref{thm:ch04-weyl-fock-exterior-lattice}, or finite
+coefficient truncations that do not retain this full root action.
+In particular, it is not a nonexistence theorem for every geometric
+realization of a definite rank sequence such as \(8\to24\to40\).
+\end{remark}

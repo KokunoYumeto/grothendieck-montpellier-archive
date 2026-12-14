@@ -1,0 +1,163 @@
+\subsection{The exterior order indices through rank four}
+\label{sec:ch04-exterior-order-small-indices}
+
+The preceding all-rank formula specializes to exact integral
+indices on the actual exterior lattice. The following tables
+retain the original finite integer computation, its complete
+lattice certificates and the independent controls. All algebras
+use the notation of
+Theorem~\ref{thm:ch04-exterior-order-index-matrices}, and
+\(\mathcal B_n=A_n\) is the divided-power order of
+Theorem~\ref{thm:ch04-exterior-divided-power-saturation}.
+
+\begin{proposition}[Exact exterior-order indices and Smith factors for ranks one through four]
+\label{prop:ch04-exterior-order-small-indices}
+The additive indices are
+\begin{equation}
+ \begin{array}{c|r|c|c|c}
+ n&\operatorname{rank}A_n&[A_n:O_n]&[A_n:O_n^\pi]&[A_n:\mathcal B_n]\\\hline
+ 1&5&1&1&1\\
+ 2&14&2^7&2^2&1\\
+ 3&30&2^{27}3^4&2^{10}3^2&1\\
+ 4&55&2^{81}3^{33}&2^{32}3^{10}&1.
+ \end{array}
+ \label{eq:ch04-exterior-small-index-table}
+\end{equation}
+The nonzero embedded Smith factors, including units, are
+\begin{equation}
+ \begin{array}{c|l}
+ n&O_n\\\hline
+ 1&1^5\\
+ 2&1^8,2^5,4\\
+ 3&1^8,2^{17},4,12^4\\
+ 4&1^8,2^{19},6^5,12^{14},24^4,72^4,288
+ \end{array}
+ \label{eq:ch04-exterior-small-ordinary-smith}
+\end{equation}
+and
+\begin{equation}
+ \begin{array}{c|l}
+ n&O_n^\pi\\\hline
+ 1&1^5\\
+ 2&1^{12},2^2\\
+ 3&1^{20},2^8,6^2\\
+ 4&1^{28},2^{17},6^7,12,24^2.
+ \end{array}
+ \label{eq:ch04-exterior-small-projector-smith}
+\end{equation}
+Exponents in the Smith-factor tables denote multiplicities.
+These are the orders on the actual exterior lattice; the
+ordinary-power string order of
+Theorem~\ref{ch04-classical-order-indices} uses a different lattice.
+\end{proposition}
+
+\proofidea{Generate the integer word lattice on one copy of each Boolean
+block, stopping only when its Hermite normal form is unchanged.
+This gives the whole generated order, whose embedded Smith factors
+measure its quotient inside the saturation. The retained finite
+certificates include checks from signed exterior generators,
+local determinantal valuations and left-word closure. A direct
+rank-two calculation separately exhibits the sensitive integral
+lattice and the two additional endpoint divisibilities.}
+
+\begin{proof}[Exact finite computation and the rank-two lattice calculation]
+Retain one copy of each Boolean module on subsets of
+\(\{1,\ldots,v\}\), \(0\le v\le n\), as in
+Lemma~\ref{lem:ch04-integral-fock-intertwiner}. There are
+\(\sum_{v=0}^n4^v\) matrix coordinates. On the \(v\)-th block,
+\[
+ L_{T,S}=\begin{cases}
+          1,&S\subset T,\quad |T\setminus S|=1,\\
+          0,&\text{otherwise},
+         \end{cases}
+ \qquad D=L^{\mathsf t},
+ \qquad (\pi_j)_{S,S}=\mathbf1_{n-v+2|S|=j}.
+\]
+Repeated singleton blocks have identical integer matrices, so
+their removal does not change integral saturation.
+
+Starting from the column vector of the identity, repeatedly take
+the column Hermite normal form of
+\[
+ [B,R_LB,R_DB]
+ \quad\text{or}\quad
+ [B,R_LB,R_DB,R_{\pi_0}B,\ldots,R_{\pi_{2n}}B],
+\]
+where \(R_g\) denotes right multiplication by the specified
+matrix. The divided-power variants use the divided generators
+in the same construction. By induction this is exactly the
+lattice spanned by generator words of bounded length. When two
+successive Hermite bases are equal as integer matrices, the
+lattice contains the identity and is closed under every generator;
+it is therefore exactly the generated order. Equality of ranks
+alone is not the stopping condition.
+
+The complete retained bases and stabilization histories are the
+sixteen files \path{order_basis_nN_KIND.json}, produced by
+\path{exterior_order_indices.py} for \(n=1,2,3,4\) and the
+ordinary or divided orders, with or without degree projectors.
+Each recorded order is checked for closure under every generator.
+Smith reduction of the embedded lattice gives precisely the
+factors in \eqref{eq:ch04-exterior-small-ordinary-smith} and
+\eqref{eq:ch04-exterior-small-projector-smith}; their product
+gives \eqref{eq:ch04-exterior-small-index-table}.
+The saturation is independently identified by
+Theorem~\ref{thm:ch04-exterior-divided-power-saturation}.
+
+The historical independent programme
+\path{verify_exterior_orders.py} constructs the signed full
+exterior matrices, checks the generator normalization, and checks
+the nontrivial local determinantal valuations at \(2,3,5\),
+without using the Smith routine. Its retained output is
+\path{independent_exterior_verification.json}.
+The separate \path{verify_left_closure.py} starts with independently
+constructed signed full exterior matrices, generates left words,
+and compares all sixteen complete Hermite lattices with the
+right-word certificates. Its retained output is
+\path{left_closure_verification.json}; every comparison agrees.
+The left- and right-closure computations share SymPy's Hermite
+normal-form infrastructure. These are exact integer computation
+records, not formal-assistant kernel certificates.
+
+For the direct check at \(n=2\), use the rational three-dimensional
+string with basis
+\[
+ v_0=1,\qquad v_1=p_1+p_2,\qquad v_2=p_1p_2,
+\]
+and the trivial vector \(a=p_1-p_2\). The operators satisfy
+\[
+ Lv_0=v_1,\qquad Lv_1=2v_2,\qquad
+ Dv_1=2v_0,\qquad Dv_2=v_1.
+\]
+Write \(A=(a_{rs})_{0\le r,s\le2}\) for the rational operator
+on this string and \(z\) for its action on \(a\). The independent
+trivial singleton block forces \(z\in\mathbb Z\). Since
+\[
+ p_1=\frac{v_1+a}{2},\qquad p_2=\frac{v_1-a}{2},
+\]
+preservation of the actual exterior lattice is exactly
+\[
+ a_{01},a_{21}\in2\mathbb Z,
+ \qquad a_{11}\equiv z\pmod2,
+\]
+with every other entry integral. This is the even part of
+\(A_2\); its odd part is the full two-by-two matrix ring.
+
+The degree projectors and \(L,D\) generate the even order with
+the two additional conditions
+\(a_{02},a_{20}\in2\mathbb Z\). Indeed, the endpoint
+projectors, together with the two operators, give
+\[
+ E_{10},\ 2E_{21},\ E_{12},\ 2E_{01},\ 2E_{20},\ 2E_{02}.
+\]
+Their products give \(2E_{11}\), and the middle degree projector
+gives \((E_{11},1)\). Together with the endpoint diagonal
+projectors these form a basis with precisely the stated
+conditions. Hence
+\[
+ [A_2:O_2^\pi]=2^2,
+\]
+as in the retained certificate. This calculation also specifies
+why the index \(2^5\) for the different ordinary-power string
+lattice does not apply here.
+\end{proof}

@@ -1,0 +1,748 @@
+\chapter{Homotopy Kan extensions and exact squares}
+\label{sec:adjunctions-exact-squares}
+
+This chapter uses units and counits, the calculus of mates and pasting,
+comma categories, and pointwise homotopy Kan formulas; the recurring
+methods and their human sources are collected in \emph{Methods},
+page~\pageref{chap:methods}.
+
+Homotopy Kan extensions along a fully faithful functor are fully faithful,
+and right adjoints preserve homotopy colimits under restriction. These two
+facts reduce many calculations to comma categories. Groth's propositions
+give a precise form of this method: the pointwise Kan formulas, exactness
+of comma squares, and the appropriately oriented base-change formulas for
+Grothendieck fibrations and opfibrations are equivalent
+\cite[Propositions~1.18, 1.20, 1.24, and 1.26,
+pp.~329--335]{Groth2013}. We prove these statements from the axioms, including
+the orientations of their comparison maps. Strongness, pointedness, and
+stability are not assumed.
+
+A distinction is necessary for ordinary coefficients. A pair of
+adjoints on each side of a square need not compute either
+base change, even for coverings. The failure has three steps.
+First, evaluation on a connected groupoid replaces a finite-set
+diagram by the action of a stabilizer. Second, passage to the
+finite actions of these stabilizers turns two restrictions into
+equivalences but a third into a forgetful functor. Third, the
+free and cofree actions have different sizes from the trivial
+action. The comparisons therefore fail. Under the pointwise
+hypothesis, connectedness of the factorization categories
+suffices instead.
+
+\section{Conventions and the comparison maps}
+
+Fix a universe of small categories, write \(e\) for the terminal category,
+and let \(\pi_A:A\longrightarrow e\) be the terminal functor. In this
+section the modern convention is used: a prederivator is a strict
+\(2\)-functor
+\[
+ \mathbb D:\mathbf{Cat}^{\mathrm{op}}\longrightarrow\mathbf{CAT}.
+\]
+The opposite here reverses functors and preserves the direction of natural
+transformations. Thus \(u:A\longrightarrow B\) induces
+\(u^*:\mathbb D(B)\longrightarrow\mathbb D(A)\), and
+\(\alpha:u\Rightarrow v\) induces \(\alpha^*:u^*\Rightarrow v^*\).
+An object \(a\in A\) is also regarded as a functor \(e\longrightarrow A\);
+we write \(X_a=a^*X\).
+
+The axioms used below are the following form of Groth's Definition~1.5
+\cite[p.~322]{Groth2013}.
+
+\begin{description}
+\item[\(\mathrm{Der1}\).]
+Restriction identifies the value on every small disjoint union with the
+product of the values, and \(\mathbb D(\varnothing)\simeq e\).
+A convention requiring only finite disjoint unions is also used; none of
+the proofs below uses the difference, or uses \(\mathrm{Der1}\) itself.
+\item[\(\mathrm{Der2}\).]
+The evaluations \(a^*\), for \(a\in A\), jointly detect isomorphisms.
+\item[\(\mathrm{Der3}\).]
+Every restriction has adjoints
+\[
+ u_!\dashv u^*\dashv u_*.
+\]
+We put \(\operatorname*{hocolim}_A=(\pi_A)_!\) and
+\(\operatorname*{holim}_A=(\pi_A)_*\).
+\item[\(\mathrm{Der4}\).]
+For \(u:A\longrightarrow B\) and \(b\in B\), the canonical maps
+\begin{equation}
+ \operatorname*{hocolim}_{u/b}q^*X\longrightarrow (u_!X)_b,
+ \qquad
+ (u_*X)_b\longrightarrow\operatorname*{holim}_{b/u}q^*X
+ \label{eq:derivator-pointwise-kan}
+\end{equation}
+are isomorphisms. Here \(u/b\) has objects
+\((a,\theta:u(a)\longrightarrow b)\), \(b/u\) has objects
+\((a,\theta:b\longrightarrow u(a))\), and \(q\) is the
+corresponding projection to \(A\).
+\end{description}
+
+The arrows in \eqref{eq:derivator-pointwise-kan} are specified by adjunction;
+the axiom concerns these arrows, not the existence of an unspecified
+isomorphism between their endpoints. We make the convention precise for
+a general square
+\begin{equation}
+ \begin{tikzcd}
+ A\arrow[r,"p"]\arrow[d,"u"']\&B\arrow[d,"v"]\\
+ C\arrow[r,"q"']\&D
+ \end{tikzcd}
+ \qquad \alpha:vp\Rightarrow qu.
+ \label{eq:oriented-kan-square}
+\end{equation}
+Applying \(\mathbb D\) gives
+\(\alpha^*:p^*v^*\Rightarrow u^*q^*\). Its left mate is
+\begin{equation}
+ \begin{split}
+ \alpha_!:u_!p^*
+ &\xrightarrow{\ u_!p^*\eta_v\ }
+ u_!p^*v^*v_!
+ \xrightarrow{\ u_!\alpha^*v_!\ }
+ u_!u^*q^*v_!
+ \xrightarrow{\ \epsilon_u q^*v_!\ }q^*v_!.
+ \end{split}
+ \label{eq:explicit-left-mate}
+\end{equation}
+In this formula \(\eta_v\) is the unit of \(v_!\dashv v^*\),
+and \(\epsilon_u\) is the counit of \(u_!\dashv u^*\).
+We call the oriented square \(\mathbb D\)-exact when
+\(\alpha_!\) is invertible. It is homotopy exact when this holds for
+every derivator. These definitions agree with Groth's Definition~1.15
+\cite[p.~328]{Groth2013}.
+
+\begin{lemma}[Conjugate comparisons and pasting]
+\label{lem:derivator-mates-pasting}
+Assume the adjoints in \(\mathrm{Der3}\) exist. The mate
+\(\alpha_!\) in \eqref{eq:explicit-left-mate} is invertible if and
+only if its conjugate
+\[
+ \alpha_*:v^*q_*\longrightarrow p_*u^*
+\]
+is invertible. Horizontally or vertically pasting two exact oriented
+squares gives an exact oriented square.
+\end{lemma}
+
+\begin{proof}
+The two functors in \eqref{eq:explicit-left-mate} are left adjoints:
+\[
+ u_!p^*\dashv p_*u^*,\qquad q^*v_!\dashv v^*q_*.
+\]
+The adjunction bijections on morphism sets identify transformations between
+the displayed left adjoints with transformations, in the reverse direction,
+between their right adjoints. This correspondence takes identities to
+identities and reverses composition. It therefore takes an invertible
+transformation to an invertible transformation, and conversely. Applying
+the bijections to \eqref{eq:explicit-left-mate} gives \(\alpha_*\).
+
+For horizontal pasting, write the top row as
+\(A\xrightarrow{p}B\xrightarrow{r}E\), the bottom row as
+\(C\xrightarrow{q}D\xrightarrow{s}F\), and the vertical functors
+as \(u,v,w\). Let
+\(\alpha:vp\Rightarrow qu\) and
+\(\beta:wr\Rightarrow sv\). The mate of the outer cell is
+\[
+ u_!p^*r^*
+ \xrightarrow{\alpha_!r^*}q^*v_!r^*
+ \xrightarrow{q^*\beta_!}q^*s^*w_!.
+\]
+To check the equality with the mate of
+\((s\alpha)\circ(\beta p)\), substitute
+\eqref{eq:explicit-left-mate} for the two arrows. Naturality moves the
+unit and counit for the middle adjunction next to one another; the
+identity
+\(\epsilon_v v_!\circ v_!\eta_v=1_{v_!}\) cancels them.
+The remaining unit, cell, and counit are exactly those for the outer square.
+
+For vertical pasting, write the further vertical functors as
+\(u':C\longrightarrow E\), \(v':D\longrightarrow F\), and the
+bottom horizontal functor as \(s:E\longrightarrow F\), with
+\(\beta:v'q\Rightarrow su'\). Under the canonical identification
+\((u'u)_!\cong u'_!u_!\), the outer mate is
+\[
+ u'_!u_!p^*
+ \xrightarrow{u'_!\alpha_!}u'_!q^*v_!
+ \xrightarrow{\beta_!v_!}s^*v'_!v_!
+ \cong s^*(v'v)_!.
+\]
+Here direct substitution uses the composite-adjunction unit
+\(u^*\eta_{u'}u_!\circ\eta_u\) and counit
+\(\epsilon_{u'}\circ u'_!\epsilon_u u'^*\).
+Thus the two displayed arrows compose to the mate of
+\((\beta u)\circ(v'\alpha)\). In either pasting, invertibility of
+the two component mates implies invertibility of their composite.
+This is the calculation of Groth's Lemma~1.14
+\cite[p.~327]{Groth2013}.
+\end{proof}
+
+If the cell in \eqref{eq:oriented-kan-square} instead has direction
+\(\beta:qu\Rightarrow vp\), the relevant right comparison is
+\begin{equation}
+ \beta_*:q^*v_*\longrightarrow u_*p^*.
+ \label{eq:right-base-change}
+\end{equation}
+It is obtained by the unit of \(u^*\dashv u_*\), then
+\(\beta^*:u^*q^*\Rightarrow p^*v^*\), then the counit of
+\(v^*\dashv v_*\). Its conjugate is
+\(p_!u^*\longrightarrow v^*q_!\). The two choices of cell direction
+will remain explicit even when the underlying square commutes strictly.
+
+\section{Adjunctions and fully faithful functors}
+
+\begin{proposition}[Cofinality of adjoints]
+\label{prop:derivator-adjoint-cofinality}
+Let \(L:K\rightleftarrows J:R\) be an adjunction and let
+\(\mathbb D\) be a prederivator admitting the indicated homotopy
+colimits and limits. Restriction gives \(R^*\dashv L^*\), and the
+canonical comparisons
+\[
+ \operatorname*{hocolim}_{J}R^*X
+   \longrightarrow\operatorname*{hocolim}_{K}X,
+ \qquad
+ \operatorname*{holim}_{J}Y
+   \longrightarrow\operatorname*{holim}_{K}L^*Y
+\]
+are isomorphisms for \(X\in\mathbb D(K)\) and
+\(Y\in\mathbb D(J)\). In particular right adjoints are homotopy final and
+left adjoints are homotopy initial for every derivator.
+\end{proposition}
+
+\begin{proof}
+Applying the \(2\)-functor to the unit and counit of
+\(L\dashv R\) preserves their triangle identities and gives the unit
+and counit of \(R^*\dashv L^*\). This proves the first assertion
+\cite[Lemma~1.17, p.~328]{Groth2013}.
+
+For \(X\in\mathbb D(K)\) and \(M\in\mathbb D(e)\), adjunction
+gives natural bijections
+\[
+ \begin{aligned}
+ \operatorname{Hom}(\operatorname*{hocolim}_{J}R^*X,M)
+ &\cong\operatorname{Hom}(R^*X,\pi_J^*M)\\
+ &\cong\operatorname{Hom}(X,L^*\pi_J^*M)\\
+ &=\operatorname{Hom}(X,\pi_K^*M)\\
+ &\cong\operatorname{Hom}(\operatorname*{hocolim}_{K}X,M).
+ \end{aligned}
+\]
+The middle equality uses \(\pi_JL=\pi_K\). The resulting isomorphism
+is the canonical colimit comparison: its conjugate is the identity of
+\(\pi_K^*=L^*\pi_J^*\). Equivalently, the unit of \(L\dashv R\)
+becomes the identity after composition with the terminal functor, so the
+displayed adjunction bijections carry the canonical cocone to the canonical
+cocone. This is Groth's Proposition~1.18
+\cite[p.~329]{Groth2013}.
+
+For limits, the same adjunction gives
+\[
+ \begin{aligned}
+ \operatorname{Hom}(M,\operatorname*{holim}_{K}L^*Y)
+ &\cong\operatorname{Hom}(\pi_K^*M,L^*Y)\\
+ &\cong\operatorname{Hom}(R^*\pi_K^*M,Y)\\
+ &=\operatorname{Hom}(\pi_J^*M,Y)\\
+ &\cong\operatorname{Hom}(M,\operatorname*{holim}_{J}Y).
+ \end{aligned}
+\]
+Since \(\pi_KR=\pi_J\), this identifies the canonical limit comparison
+with an isomorphism, as required.
+\end{proof}
+
+\paragraph{Relative comparisons and adjunctions.}\label{par:m19-relative}
+A natural transformation between relative functors descends to the
+ordinary localizations. Naturality for an inverse follows by
+multiplying the naturality identity on the two sides by the inverted
+arrows, and then one composes along words. Componentwise weak
+comparisons descend to isomorphisms. Thus relative functors
+\(F:C\to D\), \(G:D\to C\) with such comparisons of \(GF,FG\)
+with the respective identities induce inverse equivalences.
+For a full subcategory \(D_0\subseteq D\) containing the image of
+\(F\), give it the induced weak class. Restrict \(G\) to \(D_0\).
+Both endpoints of the comparison for \(FG\) are in \(D_0\), so
+fullness restricts the comparison too. This proves the same conclusion
+for \(C\to D_0\) and hence for \(D_0\to D\). For functorial fibrant
+replacement, naturality of its weak unit and two out of three imply
+that replacement is relative. The unit restricts to the full
+subcategory of fibrant objects and every intermediate full
+subcategory. This proves the functorial case of Montpellier 157-2,
+scans 67--69 and 140--144.
+
+The same descent applies to the unit and counit of any adjunction
+whose two functors are relative. Both triangles remain identities,
+as at Montpellier 157-4, scan~281. 
+\hispassage{xii-limit-side}
+In the presheaf convention,
+evaluation at a terminal object \(t\) of \(I\) is the limit over
+\(I^{\mathrm{op}}\), so it is the \emph{right} adjoint to constants.
+The universal cone uses \(t\to i\) in \(I^{\mathrm{op}}\).
+The side of the adjunction in the lemma on manuscript
+p.~257, Montpellier 157-3, must therefore be reversed
+\cite[ms.~257]{GrothendieckDerivateursXII}.
+To see the difference take \(I=(0\to1)\) and use sets with
+isomorphisms as weak equivalences. For the presheaf
+\(F(1)=\varnothing\to F(0)=*\) there is no map
+\(F\to\operatorname{const}(\varnothing)\), although there is
+a map \(F(1)\to\varnothing\). Evaluation at \(1\) cannot be
+left adjoint. For covariant diagrams evaluation there is left
+adjoint instead.
+Both functors preserve objectwise weak equivalences in either
+convention. For the square with its initial corner removed in the
+actual arrow diagram, insert the initial object of the coefficient
+category at that corner. Every transformation out of the extension
+is uniquely determined on the remaining three corners. This gives
+the left adjoint to restriction. The added comparison is an identity,
+so the adjunction descends for objectwise weak classes containing
+identities. These orientations distinguish the two assertions at
+Montpellier 157-3, scans 304--305 and 307.
+
+
+\paragraph{The finite product argument.}\label{par:m19-products}
+For relative categories \((C,W)\), \((D,V)\) with identities weak,
+localization of \(C\times D\) at \(W\times V\) is the product of
+the two localizations. Each generating pair factors into one arrow
+of each coordinate. The two kinds of generator commute in their
+rectangles, and the same relations for inverses follow by multiplication.
+An inverse to the comparison sends a pair of words to the first
+word at the initial second coordinate followed by the second word
+at the final first coordinate. Coordinate relations ensure independence
+of representatives and commutation gives functoriality. For a finite
+product category with product-stable weak class, apply this to the
+diagonal left adjoint to binary product. Both are relative, so their
+adjunction gives the categorical product after localization. The
+unique functor to the point and its right adjoint selecting the
+terminal object give the nullary case. This proves the finite
+assertion of Montpellier 157-1, scans 250 and 252, and 157-4,
+scans 280--281. It uses no exchange of localization with infinite
+products.
+
+
+\begin{corollary}[Endpoint formulas and the presheaf convention]
+\label{cor:derivator-endpoint-variance}
+For a derivator in the modern convention, a terminal object \(t\) of
+\(A\) and an initial object \(s\) give canonical isomorphisms
+\[
+ X_t\xrightarrow{\sim}\operatorname*{hocolim}_A X,
+ \qquad
+ \operatorname*{holim}_A X\xrightarrow{\sim}X_s.
+\]
+An inclusion \(t:e\longrightarrow A\) is homotopy final for every
+derivator if and only if \(t\) is terminal. Dually, it is homotopy
+initial for every derivator if and only if it is initial.
+
+In the presheaf convention
+\(\mathbb E(A)=\mathbb D(A^{\mathrm{op}})\), homotopy cohomology is
+computed at a terminal index object and homotopy homology at an initial
+index object. The pointwise formulas in that convention are
+\begin{equation}
+ (f_!^{\mathbb E}X)_b\cong
+   \operatorname*{hocolim}_{(b/f)^{\mathrm{op}}}(q^{\mathrm{op}})^*X,
+ \qquad
+ (f_*^{\mathbb E}X)_b\cong
+   \operatorname*{holim}_{(f/b)^{\mathrm{op}}}(q^{\mathrm{op}})^*X.
+ \label{eq:presheaf-kan-variance}
+\end{equation}
+The colimit and limit on the right are taken in \(\mathbb D\), and
+each \(q\) is the appropriate comma projection to the source of \(f\).
+\end{corollary}
+
+\begin{proof}
+A terminal object gives \(\pi_A\dashv t\), and an initial object
+gives \(s\dashv\pi_A\). Apply
+Proposition~\ref{prop:derivator-adjoint-cofinality}; the first formula is
+Groth's Lemma~1.19(1) \cite[p.~329]{Groth2013}.
+
+For the necessity assertion, use the represented derivator
+\(\mathbb D(B)=\operatorname{Set}^{B}\) and the covariant
+representable \(A(a,-)\), for each \(a\in A\). Its colimit is a
+singleton: every arrow \(a\longrightarrow x\) is the image of
+\(1_a\) in the colimit relation. Universal finality therefore makes
+\(A(a,t)\longrightarrow\{*\}\) bijective. This holds for every
+\(a\), so \(t\) is terminal. For the initial case use the derivator
+represented by \(\operatorname{Set}^{\mathrm{op}}\) and the functor
+\(A\longrightarrow\operatorname{Set}^{\mathrm{op}}\) corresponding
+to \(A(-,a)\). Its limit is the singleton, viewed in the opposite
+category, and invertibility of its evaluation comparison forces
+\(A(s,a)\) to be a singleton for every \(a\).
+The represented examples are derivators by the ordinary pointwise Kan
+formulas \cite[Example~1.6, p.~322]{Groth2013}.
+
+Finally restriction in \(\mathbb E\) is restriction along
+\(f^{\mathrm{op}}\) in \(\mathbb D\), and its adjoints are the
+corresponding adjoints along \(f^{\mathrm{op}}\). There are canonical
+identifications
+\[
+ f^{\mathrm{op}}/b\cong(b/f)^{\mathrm{op}},
+ \qquad b/f^{\mathrm{op}}\cong(f/b)^{\mathrm{op}}.
+\]
+Thus \eqref{eq:presheaf-kan-variance} is precisely
+\eqref{eq:derivator-pointwise-kan} applied to \(f^{\mathrm{op}}\).
+Initial and terminal objects are interchanged by opposition, proving the
+stated cohomological and homological orientations. In the comma formulation,
+the relevant categories for a point inclusion are the discrete hom sets
+\(A(a,t)\) and \(A(s,a)\); their nerves are contractible exactly when
+those sets are singletons.
+\end{proof}
+
+\begin{proposition}[Fully faithful homotopy Kan extensions]
+\label{prop:derivator-fully-faithful-kan}
+Let \(\mathbb D\) satisfy \(\mathrm{Der2}\)--\(\mathrm{Der4}\)
+and let \(u:A\longrightarrow B\) be fully faithful. The unit and
+counit
+\[
+ 1\longrightarrow u^*u_!,\qquad u^*u_*\longrightarrow1
+\]
+are isomorphisms. Hence both \(u_!\) and \(u_*\) are fully faithful.
+\end{proposition}
+
+\begin{proof}
+Fix \(a\in A\). In \(u/u(a)\), the object \((a,1_{u(a)})\)
+is terminal: full faithfulness uniquely writes every
+\(u(x)\longrightarrow u(a)\) as \(u(h)\), with
+\(h:x\longrightarrow a\). Similarly \((a,1_{u(a)})\) is initial
+in \(u(a)/u\).
+
+By \(\mathrm{Der4}\) and
+Corollary~\ref{cor:derivator-endpoint-variance}, the component at \(a\)
+of the first adjunction map is the composite of the isomorphisms
+\[
+ X_a\longrightarrow
+ \operatorname*{hocolim}_{u/u(a)}q^*X
+ \longrightarrow (u_!X)_{u(a)}.
+\]
+Its identity with the unit component follows by the construction of the
+pointwise comparison at the object \((a,1_{u(a)})\).
+The dual calculation identifies the counit component with
+\[
+ (u_*X)_{u(a)}\longrightarrow
+ \operatorname*{holim}_{u(a)/u}q^*X\longrightarrow X_a,
+\]
+again a composite of isomorphisms. Axiom \(\mathrm{Der2}\) makes the
+unit and counit themselves invertible. Finally the adjunction bijections
+\[
+ \operatorname{Hom}(u_!X,u_!Y)
+ \cong\operatorname{Hom}(X,u^*u_!Y)
+ \cong\operatorname{Hom}(X,Y)
+\]
+prove full faithfulness of \(u_!\); the counit proves the assertion
+for \(u_*\) in the same way. This is Groth's Proposition~1.20
+\cite[pp.~329--330]{Groth2013}. No assertion of full faithfulness of the
+restriction \(u^*\) is part of this statement.
+\end{proof}
+
+\section{Comma squares and fibrations}
+
+\begin{proposition}[Exactness of comma squares]
+\label{prop:derivator-comma-exactness}
+Let \(\mathbb D\) satisfy \(\mathrm{Der2}\)--\(\mathrm{Der4}\),
+and let \(a:A\longrightarrow K\), \(b:B\longrightarrow K\).
+Write \(P=(a/b)\), with projections \(p:P\longrightarrow A\),
+\(q:P\longrightarrow B\). Its objects are triples
+\((x,y,\theta:a(x)\longrightarrow b(y))\), and its canonical cell
+is
+\[
+ \alpha:ap\Rightarrow bq,
+ \qquad \alpha_{(x,y,\theta)}=\theta.
+\]
+The canonical mates
+\[
+ q_!p^*\longrightarrow b^*a_!,
+ \qquad a^*b_*\longrightarrow p_*q^*
+\]
+are isomorphisms.
+\end{proposition}
+
+\begin{proof}
+It suffices to prove the first assertion, by
+Lemma~\ref{lem:derivator-mates-pasting}. Fix \(y\in B\).
+An object of \(q/y\) is
+\((x,y',\theta:a(x)\longrightarrow b(y'),\delta:y'\longrightarrow y)\).
+Define
+\[
+ \begin{aligned}
+ T:q/y&\longrightarrow a/b(y),
+ &(x,y',\theta,\delta)&\longmapsto(x,b(\delta)\theta),\\
+ R:a/b(y)&\longrightarrow q/y,
+ &(x,\gamma)&\longmapsto(x,y,\gamma,1_y).
+ \end{aligned}
+\]
+There is an adjunction \(T\dashv R\). Indeed, a morphism from
+\((x,y',\theta,\delta)\) to \(R(x_0,\gamma_0)\) has second
+component forced to be \(\delta\), and its first component
+\(h:x\longrightarrow x_0\) satisfies
+\(\gamma_0a(h)=b(\delta)\theta\). These are exactly the morphisms
+from \(T(x,y',\theta,\delta)\) to \((x_0,\gamma_0)\).
+
+The right adjoint \(R\) is homotopy final by
+Proposition~\ref{prop:derivator-adjoint-cofinality}. For
+\(X\in\mathbb D(A)\), precomposing the pointwise mate at \(y\)
+with its cofinality comparison therefore gives the composite
+\[
+ \begin{split}
+ \operatorname*{hocolim}_{a/b(y)}\operatorname{pr}^*X
+ &\xrightarrow{\sim}
+ \operatorname*{hocolim}_{q/y}\operatorname{pr}^*p^*X\\
+ &\xrightarrow{\sim}(q_!p^*X)_y
+ \longrightarrow(a_!X)_{b(y)}.
+ \end{split}
+\]
+This composite is the \(\mathrm{Der4}\) comparison for \(a\) at
+\(b(y)\): on the image of \(R\), the second component is \(1_y\)
+and the cell is \(\gamma\). Equivalently, the unit of \(T\dashv R\)
+has first component \(1_x\), so restricting \(X\) along it contributes
+an identity. The equality of the composites also follows directly from
+the pasting calculation in Lemma~\ref{lem:derivator-mates-pasting}.
+The composite and its first two arrows are isomorphisms. Thus the last
+arrow is an isomorphism. Axiom \(\mathrm{Der2}\) proves the claim.
+This expands the comma-square argument in Groth's Proposition~1.26
+\cite[pp.~334--335]{Groth2013}.
+\end{proof}
+
+Recall that a functor \(r:E\longrightarrow B\) is a Grothendieck
+fibration if every arrow \(\gamma:b\longrightarrow r(e)\) has a
+cartesian lift ending at \(e\). Such a lift represents, among arrows
+ending at \(e\), the factorization problem with prescribed base arrow
+\(\gamma\). An opfibration has the dual lifting property for arrows
+starting at \(r(e)\). The strict fibre \(E_b\) has the objects over
+\(b\) and the morphisms over \(1_b\).
+
+\begin{proposition}[Base change for fibrations and opfibrations]
+\label{prop:derivator-fibration-base-change}
+Let \(\mathbb D\) satisfy \(\mathrm{Der2}\)--\(\mathrm{Der4}\).
+For a strict pullback square as in \eqref{eq:oriented-kan-square}, the
+right comparison
+\[
+ q^*v_*\longrightarrow u_*p^*
+\]
+is an isomorphism if \(v\) is a Grothendieck fibration or if \(q\)
+is a Grothendieck opfibration. Its conjugate
+\(p_!u^*\longrightarrow v^*q_!\) is then also an isomorphism.
+
+For a Grothendieck fibration \(r:E\longrightarrow B\), and dually
+for an opfibration, the canonical strict-fibre formulas are
+\[
+ (r_*X)_b\xrightarrow{\sim}
+       \operatorname*{holim}_{E_b}X|_{E_b},
+ \qquad
+ \operatorname*{hocolim}_{E_b}X|_{E_b}
+       \xrightarrow{\sim}(r_!X)_b,
+\]
+respectively.
+\end{proposition}
+
+\begin{proof}
+For a fibration, the inclusion
+\(j:E_b\longrightarrow b/r\) is a left adjoint. A cartesian lift
+\(\bar\gamma:e'\longrightarrow e\) of
+\(\gamma:b\longrightarrow r(e)\) gives its right adjoint on objects
+by \((e,\gamma)\mapsto e'\). Its defining property gives the natural
+bijection
+\[
+ \operatorname{Hom}_{b/r}(j(z),(e,\gamma))
+ \cong\operatorname{Hom}_{E_b}(z,e').
+\]
+Choosing lifts supplies the right adjoint; its adjunction determines the
+result up to canonical isomorphism. Since a left adjoint is homotopy initial,
+\(\mathrm{Der4}\) gives the asserted right strict-fibre formula.
+The dual argument uses cocartesian lifts to show that
+\(E_b\longrightarrow r/b\) is a right adjoint for an opfibration,
+and gives the left strict-fibre formula.
+
+Now suppose \(v\) is a fibration. Its pullback \(u\) is a fibration:
+the cartesian lifts are pulled back with their prescribed base arrows.
+For \(c\in C\), the pullback identifies \(A_c\) with
+\(B_{q(c)}\), and their inclusions and coefficient restrictions agree.
+The two right strict-fibre formulas identify the component of
+\(q^*v_*X\longrightarrow u_*p^*X\) with the identity comparison of
+limits over that common fibre. This identification concerns the canonical
+map because both fibre comparisons are restrictions of the same identity
+cell \(qu=vp\). It follows either by substituting the unit and counit
+in \eqref{eq:right-base-change} or by
+Lemma~\ref{lem:derivator-mates-pasting}. Axiom \(\mathrm{Der2}\)
+finishes this case.
+
+If \(q\) is an opfibration, its pullback \(p\) is an opfibration.
+At \(z\in B\), the two left strict-fibre formulas identify the
+component of
+\(p_!u^*Y\longrightarrow v^*q_!Y\) with the comparison over
+\(A_z\cong C_{v(z)}\). It is invertible. By
+\(\mathrm{Der2}\) and conjugacy, the required right comparison is
+also invertible. This proves both cases of Groth's Proposition~1.24
+\cite[pp.~332--333]{Groth2013}.
+\end{proof}
+
+\paragraph{Arrow categories and the two comma replacements.}\label{par:m19-arrow}
+For \(a:x\to y\) let \(\sigma(a)=x\), \(\beta(a)=y\), and let \(i\)
+be the identity-arrow section. A square \(a\to1_z\) is determined by
+\(y\to z\), and a square \(1_z\to a\) by \(z\to x\). Hence
+\(\beta\dashv i\dashv\sigma\). Precomposition gives cartesian lifts
+for \(\sigma\), and postcomposition cocartesian lifts for \(\beta\).
+Their respective fibres at \(x,y\) are \(x\downarrow X\) and \(X/y\).
+
+For \(f:X'\to X\), the category of \((x',fx'\to y)\) projects to
+\(y\) as a split opfibration with fibre \(f/y\). Postcomposition
+gives the splitting. The section on identity arrows from \(X'\)
+is left adjoint to forgetting the arrow and \(y\) on total categories.
+Indeed a map from the section at \(z'\) is determined by \(z'\to x'\).
+Dually for \(p:E\to S\), the replacement \(\Phi E\) consists of
+\((s,e,s\to pe)\). Forgetting \(s\) and the arrow is left adjoint
+to the identity-arrow inclusion of \(E\), by the same square
+calculation. Each inclusion is a categorical homotopy equivalence,
+natural for functors over the base. The forgetful functors need
+not be over that base. For a fibration \(p\), on the single fibre
+over \(s\) we have instead \(E_s\to(s\downarrow p)\), with right
+adjoint the chosen cartesian pullback, as in
+Proposition~\ref{prop:derivator-fibration-base-change}. Choose
+identity lifts of identities to obtain a strict retraction. These
+distinctions apply at Montpellier 157-2, scans 72--77, 108--109
+and 435.
+
+
+\begin{theorem}[Three forms of the pointwise Kan axiom]
+\label{thm:derivator-three-base-change-forms}
+Let \(\mathbb D\) be a prederivator satisfying
+\(\mathrm{Der2}\) and \(\mathrm{Der3}\). The following conditions
+are equivalent.
+\begin{enumerate}
+\item Both pointwise formulas \(\mathrm{Der4}\) hold.
+\item Every comma square with its canonical cell is
+\(\mathbb D\)-exact.
+\item For every strict pullback square
+\eqref{eq:oriented-kan-square}, the canonical comparison
+\(q^*v_*\longrightarrow u_*p^*\) is invertible whenever \(v\)
+is a Grothendieck fibration or \(q\) is a Grothendieck opfibration.
+\end{enumerate}
+In particular this gives the equivalence in Groth's Proposition~1.26 for
+prederivators satisfying \(\mathrm{Der1}\)--\(\mathrm{Der3}\).
+The argument itself does not use \(\mathrm{Der1}\).
+\end{theorem}
+
+\begin{proof}
+The implication from the first condition to the other two is
+Propositions~\ref{prop:derivator-comma-exactness}
+and~\ref{prop:derivator-fibration-base-change}. Conversely, specializing
+one input of a comma square to \(b:e\longrightarrow B\) gives the
+left pointwise formula. Specializing the other input gives its conjugate,
+the right pointwise formula. Thus the second condition implies the first.
+
+It remains to recover \(\mathrm{Der4}\) from the third condition
+without using a pointwise formula in the argument. Let
+\(u:A\longrightarrow B\). Form
+\(E=(1_B/u)\), with objects
+\((b,a,\theta:b\longrightarrow u(a))\), and projections
+\[
+ p:E\longrightarrow B,\qquad q:E\longrightarrow A.
+\]
+The functor \(p\) is a Grothendieck fibration: precomposition of
+\(\theta\) gives its cartesian lifts. Define
+\(i:A\longrightarrow E\) by
+\(i(a)=(u(a),a,1_{u(a)})\). Then \(q\dashv i\), because a
+morphism from \((b,a,\theta)\) to \(i(a')\) is uniquely specified
+by its component \(a\longrightarrow a'\). Also \(pi=u\).
+Restriction therefore gives \(i^*\dashv q^*\), so uniqueness of
+right adjoints identifies
+\[
+ i_*\cong q^*,\qquad u_*\cong p_*q^*.
+\]
+Apply the third condition to the fibre square of \(p\) over
+\(b\). Since \(E_b=b/u\), it gives
+\[
+ (u_*X)_b\cong(p_*q^*X)_b
+ \longrightarrow\operatorname*{holim}_{b/u}\operatorname{pr}^*X
+\]
+as an isomorphism. This is the canonical pointwise map. Indeed, the unit
+\(1_E\Rightarrow iq\) of \(q\dashv i\), evaluated at
+\((b,a,\theta)\), has image \(\theta\) under \(p\).
+Consequently its restriction to \(E_b\) is exactly the canonical
+comma cell, and the mate-pasting formula identifies the displayed map
+with \eqref{eq:derivator-pointwise-kan}.
+
+For the left formula, form \(E'=(u/1_B)\), with objects
+\((a,b,\theta:u(a)\longrightarrow b)\). Its projection
+\(p':E'\longrightarrow B\) is an opfibration by postcomposition,
+and \(i':A\longrightarrow E'\), given by identity arrows, is left
+adjoint to the projection \(q':E'\longrightarrow A\). Hence
+\[
+ i'_!\cong q'^*,\qquad u_!\cong p'_!q'^*.
+\]
+Transpose the strict fibre square of \(p'\). Its bottom horizontal
+functor is the opfibration \(p'\), so the third condition and conjugacy
+give the invertible comparison
+\[
+ \operatorname*{hocolim}_{u/b}\operatorname{pr}^*X
+ \longrightarrow(p'_!q'^*X)_b\cong(u_!X)_b.
+\]
+The counit \(i'q'\Rightarrow1_{E'}\) has image \(\theta\)
+under \(p'\), so the same mate calculation identifies this map with
+the canonical left pointwise comparison. Thus both halves of
+\(\mathrm{Der4}\) hold. This supplies the explicit factorization
+argument for the converse in Groth's Proposition~1.26
+\cite[pp.~334--335]{Groth2013}.
+\end{proof}
+
+\section{A check on the direction}
+
+The direction cannot be omitted from
+Proposition~\ref{prop:derivator-fibration-base-change}. This is the issue
+identified by Groth's Warning~1.16 \cite[p.~328]{Groth2013}.
+
+\begin{proposition}[The two orientations need not agree]
+\label{prop:derivator-mate-orientation-control}
+There is a strict pullback square whose right vertical functor is a
+Grothendieck fibration and whose bottom horizontal functor is a
+Grothendieck opfibration, but whose left comparison
+\(u_!p^*\longrightarrow q^*v_!\) need not be invertible.
+For the opposite square the right comparison
+\(q^*v_*\longrightarrow u_*p^*\) need not be invertible.
+Both failures occur for finite endpoint inclusions and finite set
+coefficients. They also occur in the stable derivator of complexes
+over every nonzero ring. Thus neither Kan comparison is valid for
+all strict pullback squares, in either indexing convention.
+\end{proposition}
+
+\begin{proof}
+Consider the strict pullback, in the modern convention of this chapter,
+\[
+ \begin{tikzcd}
+ \varnothing\arrow[r,"p"]\arrow[d,"u"']\&\{0\}\arrow[d,"v"]\\
+ \{1\}\arrow[r,"q"']\&[1].
+ \end{tikzcd}
+\]
+Here \([1]\) is \(0\longrightarrow1\). The functor \(v\) is a
+fibration and \(q\) is an opfibration: the incoming arrows to
+\(0\) and outgoing arrows from \(1\) are only identities.
+For \(M\in\mathbb D(e)\), the pointwise left Kan formula gives
+\[
+ u_!p^*M=\varnothing_{\mathbb D(e)},\qquad q^*v_!M=M.
+\]
+Indeed the first colimit has empty indexing category, while the comma
+category \(v/1\) has its single object \(0\to1\). The comparison
+is therefore the unique map from the initial object to \(M\), and
+fails when \(M\) is not initial. For set coefficients take a
+singleton. In the same square the right comparison is the isomorphism
+between terminal objects, so this also distinguishes the two orientations.
+
+For the right-hand failure, use the strict pullback with top-right
+\(\{1\}\), bottom-left \(\{0\}\), and bottom-right \([1]\).
+Now \(0/v\) has its single arrow \(0\to1\). The pointwise
+right Kan formula identifies its comparison with
+\[
+ M\longrightarrow *_{\mathbb D(e)}.
+\]
+It fails when \(M\) is not terminal; a two-element set suffices.
+This is the opposite of the first indexing square, after renaming
+its two vertices.
+
+For complexes over a nonzero ring \(k\), choose \(M=k[0]\).
+The derived-diagram examples are described by Groth,
+Example~1.2(2), p.~319, and Example~4.2(1), p.~355,
+\cite{Groth2013}.
+The initial and terminal objects are both zero, and the two
+comparisons are \(0\to k[0]\) and \(k[0]\to0\).
+Neither is an isomorphism in the derived category, since its
+degree-zero cohomology is not an isomorphism. The empty and singleton
+pointwise calculations are unchanged for derived Kan extensions.
+Finally, the presheaf convention replaces every indexing category
+by its opposite, interchanging the two choices of endpoints. Both
+failures therefore remain valid in that convention.
+\end{proof}
+
+All the arguments in this section apply to coherent objects already present
+in the values of the prederivator. They require no lifting of arbitrary
+arrows or squares from an underlying diagram category, and therefore no
+strongness axiom.

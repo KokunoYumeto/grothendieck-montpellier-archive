@@ -1,0 +1,283 @@
+\chapter{Posets, flags and connected boundaries}
+\label{chap:poset-boundaries}
+
+\noindent\textit{GPT-6 Astra (OpenAI), ChatGPT Pro mode; 13 December 2026.}
+AI-produced mathematical exposition.
+
+\begingroup
+\section*{Abstract}
+For an arbitrary poset, finite comparability paths determine the connected
+components of both Alexandrov topologies and of the weak realization of
+its order complex. We give the complete proof without a finiteness
+assumption and show precisely when cover relations may replace
+comparability. An empty proper-face interval distinguishes two readings
+of the supplied predecessor's three-clause formulation: its graph clause
+does not state the nonemptiness required by the other two clauses, while
+its companion program requires it. The explicit
+criterion gives the exact incidence condition for nonempty connected
+boundary models. We distinguish that condition from the spherical
+boundaries of actual regular cells. The final sections distinguish two
+flag constructions and the hypotheses needed to recover incidence data.
+
+\noindent\textit{Methods: clopen components, finite paths, weak simplicial
+topology and explicit incidence comparisons.}
+
+The AI-produced predecessor's assertion \textup{SA21-C03}, original unit
+\texttt{E:RESEARCH\_SA21:SA21-C03}, is library number 570.5
+\cite[Part~C, \textup{SA21-C03}, statement and proof]{C6RefSA21Original}.
+We retain its source identity and prove an explicit statement with the
+empty case explicit. The graph convention is the universal path condition
+in Serre's Definition~3, which does not impose nonemptiness
+\cite[Chapter~I, \S2.1, Definitions~1--3, pp.~22,24--25]{C6LowSerre1977}.
+
+\section{Conventions and the empty proper-face interval}
+\label{poset-boundary:conventions}
+
+Let \(Q\) be a poset. Its lower Alexandrov topology consists of all lower
+sets, and its upper Alexandrov topology consists of all upper sets.
+Write \(G(Q)\) for its undirected comparability graph: the vertices are
+those of \(Q\), and two distinct vertices are adjacent exactly when they
+are comparable. A path is finite, and a path of length zero is allowed.
+We call a graph connected when every two of its vertices are joined by
+such a path. Thus the empty graph is connected in this convention.
+Whenever nonemptiness is required, it will be stated separately.
+Topological connectedness likewise means the absence of a separation
+into two nonempty open sets; it does not itself require a point.
+
+The order complex \(\Delta(Q)\) has as its simplices the finite nonempty
+chains of \(Q\). Its points have finite barycentric support, and its
+realization has the weak topology: a subset is closed if and only if its
+intersection with every finite closed simplex is closed. In particular,
+\[
+ |\Delta(Q)|\ne\varnothing\quad\Longleftrightarrow\quad
+ Q\ne\varnothing.
+\]
+An optional abstract empty face contributes no point to the realization.
+For \(x\in P\), write \(B_x=P_{<x}\) for the proper-face \emph{poset};
+its simplicial boundary model is \(\Delta(B_x)\).
+
+\begin{counterexample}[The omitted nonemptiness in the literal assertion]
+\label{poset-boundary:empty}
+With the graph convention just stated, the three-way equivalence in
+\textup{SA21-C03} is false, even for a poset with finite principal ideals.
+\end{counterexample}
+\begin{proof}\label{proof:poset-boundary:empty}
+Take \(P=\{x\}\). Then \(B_x=\varnothing\). The assertion that every two
+vertices of \(G(B_x)\) can be joined by a path is vacuously true, so the
+source's second clause holds. Its first clause requires the empty
+Alexandrov space to be nonempty and is false. Its third clause requires
+\(|\Delta(\varnothing)|=\varnothing\) to be nonempty and is also false.
+The sole principal ideal is \(P_{\le x}=\{x\}\), so the finiteness
+hypothesis does not remove this example. Every minimal element gives the
+same obstruction.
+\end{proof}
+
+A convention that defines a connected graph to be nonempty makes the
+source's intended equivalence true. In fact, its companion program
+\texttt{check\_maquettes.py}, function \texttt{connected}, lines19--29,
+explicitly returns false on an empty vertex set. This is positive source
+evidence for the nonempty convention. The printed theorem does not
+explicitly import that helper as its definition, and Serre's universal
+wording differs. We therefore do not turn the conditional counterexample
+into an unconditional verdict that the original theorem is false.
+The original inventory entry retains this convention boundary; the
+statement below makes nonemptiness explicit and is valid under either
+terminology. We inspected the helper's text, without claiming a new
+execution of the source's full program.
+
+\section{Connectivity in arbitrary posets}
+
+\begin{theorem}[Connected proper-face intervals]
+\label{poset-boundary:connectivity}
+Let \(P\) be any poset, let \(x\in P\), and put \(B_x=P_{<x}\).
+The following conditions are equivalent:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item \(B_x\) is nonempty and connected in the lower Alexandrov topology;
+\item \(B_x\) is nonempty and connected in the upper Alexandrov topology;
+\item \(G(B_x)\) has at least one vertex and every two vertices are
+  joined by a finite path;
+\item \(|\Delta(B_x)|\) is nonempty and connected;
+\item \(|\Delta(B_x)|\) is nonempty and path connected.
+\end{enumerate}
+More precisely, the finite-path classes of vertices of \(G(B_x)\) are
+the connected components for either Alexandrov topology; their realized
+order complexes are exactly the connected and path components of
+\(|\Delta(B_x)|\).
+
+If \(P_{\le x}\) is finite, the comparability graph in \textup{(iii)} may
+be replaced by the undirected Hasse graph on \(B_x\). In particular this
+replacement is valid for every \(x\) when every principal ideal of \(P\)
+is finite, even if \(P\) itself is infinite.
+\end{theorem}
+\begin{proof}\label{proof:poset-boundary:connectivity}
+The component argument applies to every poset \(Q\); we then take
+\(Q=B_x\).
+
+First consider the lower Alexandrov topology. A subset \(A\subseteq Q\)
+is clopen exactly when \(A\) and \(Q\setminus A\) are both lower sets.
+This is equivalent to \(A\) being both lower and upper. Indeed, if
+\(a\in A\) and \(a\le b\), then \(b\notin A\) would imply
+\(a\notin A\) by lower closure of the complement. Conversely, if
+\(A\) is upper, its complement is lower. The same characterization is
+obtained by reversing the order for the upper Alexandrov topology.
+
+A set is both lower and upper precisely when membership is constant on
+comparable pairs, hence on every finite comparability path. It follows
+that the clopen sets for either topology are exactly the unions of the
+finite-path classes of \(G(Q)\). Two or more classes therefore give a
+nontrivial clopen separation. If there is a single class, every clopen
+set containing a vertex contains all vertices, so there is no such
+separation. The restriction to each class has the same lower or upper
+Alexandrov topology as its induced poset. Each class is therefore
+connected, and the graph classes are exactly the connected components.
+Together with the explicit nonemptiness clause, this proves the
+equivalence of \textup{(i)}, \textup{(ii)} and \textup{(iii)}.
+
+Every simplex of \(\Delta(Q)\) has all its vertices in a single graph
+class, because its vertices form a chain. For any collection of graph
+classes, let \(Y\) be the union of their realized subcomplexes.
+For each finite closed simplex \(\sigma\), both \(Y\cap|\sigma|\)
+and \((|\Delta(Q)|\setminus Y)\cap|\sigma|\) are either the whole
+simplex or the empty set. Both intersections are closed. The weak
+topology consequently makes \(Y\) and its complement closed, so \(Y\)
+is clopen. In particular, different graph classes cannot be joined
+inside one connected component of the realization. This proof works for
+arbitrarily many simplices; no local finiteness has been assumed.
+
+Conversely, fix a graph class \(C\). Each point of \(|\Delta(C)|\)
+lies in a finite simplex and is joined by a straight segment in that
+simplex to one of its vertices. Consecutive vertices of a comparability
+path span an edge of the order complex. Its realized segment joins
+those vertices. A finite concatenation of these paths therefore joins
+any two points of \(|\Delta(C)|\). The simplex inclusions are
+continuous by the definition of the weak realization, and finite
+concatenation preserves continuity. Thus \(|\Delta(C)|\) is path
+connected. The spaces \(|\Delta(C)|\) are exactly the connected and
+path components of \(|\Delta(Q)|\). This proves \textup{(iii)} through
+\textup{(v)}, including their nonemptiness requirements.
+
+Finally suppose \(P_{\le x}\) is finite. A cover in \(B_x\) is the
+same as a cover in \(P\) between its elements: if
+\(u<w<v<x\), then \(w\) also lies in \(B_x\). Every Hasse edge is a
+comparability edge. For the reverse comparison, take \(u<v\) in
+\(B_x\). The interval \([u,v]\) is finite. Choose a chain from \(u\)
+to \(v\) with the largest possible number of elements. Each consecutive
+pair is a cover, since an intermediate element would extend the chain.
+Thus every comparability edge can be replaced by a finite Hasse path.
+Replacing the finitely many edges of any comparability path gives a
+finite Hasse path. The two graphs have the same vertex-path classes,
+which proves the final assertion.
+\end{proof}
+
+The proof also gives an equivalent formulation that permits the empty
+case throughout: ordinary connectedness of either Alexandrov topology,
+the universal graph-path condition, and ordinary connectedness of the
+order-complex realization are equivalent. All three are true when
+\(Q=\varnothing\). It is mixing that convention with explicit
+nonemptiness in only two clauses that causes
+Counterexample~\ref{poset-boundary:empty}.
+
+\paragraph{The exact role of cover relations.}
+The proof needs only that each comparable pair admit a finite saturated
+chain between its endpoints. Finiteness of each closed interval is a
+sufficient condition; finiteness of the relevant principal ideal is the
+stronger hypothesis used in the source. Without a condition of this
+kind, Hasse and comparability paths need not agree.
+
+For a complete infinite example, take \(P=\mathbb Q\) with its usual
+order and \(x=0\). The set \(B_x=\mathbb Q_{<0}\) is nonempty and its
+comparability graph is complete. Its two Alexandrov topologies and its
+weak order-complex realization are connected by the theorem. However,
+there is no cover relation: between \(u<v<0\) lies
+\((u+v)/2\), still in \(B_x\). The Hasse graph consequently has no
+edges, and its distinct vertices \(-2\) and \(-1\) cannot be joined.
+This disproves Hasse replacement without the extra interval hypothesis;
+it does not affect the arbitrary-poset comparability theorem.
+
+\paragraph{Positive and disconnected checks.}
+For \(P=\{a<x\}\), the proper-face poset has one vertex. Both
+Alexandrov spaces and its order realization are one point, and the
+length-zero path supplies the graph condition. If instead \(a,b<x\)
+and \(a,b\) are incomparable, then the proper-face poset and its
+realization are two discrete points; both graphs have two components.
+These are the smallest nonempty positive and negative cases.
+
+The infinite poset \(\mathbb N\) has finite principal ideals. For
+\(x=n\ge1\), its proper-face interval is the finite chain
+\(\{0,\ldots,n-1\}\), whose Hasse graph is a path, so every assertion
+of the theorem holds. Its minimal element \(0\) still has the empty
+proper-face interval. For an infinite disconnected boundary model, take
+two disjoint copies of \(\mathbb Q\) and adjoin a greatest element
+\(x\). Its proper-face poset has exactly two comparability components.
+Their realized subcomplexes are nonempty and clopen by the proof above.
+Thus infinitely many simplices do not create a connection between the
+two components in the weak topology.
+
+\section{The incidence axiom and geometric cell boundaries}
+\label{poset-boundary:geometric-scope}
+
+For an abstract incidence poset, the exact condition for a cell's
+proper-face model to be nonempty and connected is
+\begin{equation}
+\begin{gathered}
+ P_{<x}\ne\varnothing,\\
+ \text{for all }a,b\in P_{<x}\text{ there are }n\ge0
+ \text{ and }a=a_0,a_1,\ldots,a_n=b\text{ in }P_{<x},\\
+ \text{with each }a_i,a_{i+1}\text{ comparable.}
+\end{gathered}
+\label{poset-boundary:zigzag}
+\end{equation}
+The paths in \eqref{poset-boundary:zigzag} are finite incidence zigzags
+when incidence means the face-order relation. Repetitions may be deleted,
+and a path of length zero handles equal endpoints. If incidence means
+immediate incidence, the Hasse-graph qualification in
+Theorem~\ref{poset-boundary:connectivity} applies.
+
+The first line cannot be discarded merely because the remaining
+assertion quantifies over every pair of faces: that assertion is true
+on an empty set. It can be omitted when a separate structural convention
+already guarantees a proper face. For example, with dimension defined
+as the supremum of lengths of finite strict chains ending at \(x\),
+a dimension of at least two guarantees such a chain and hence a proper
+face. In that dimension convention, requiring the zigzag assertion for
+every cell of dimension at least two is exactly the connected-boundary
+condition. An arbitrary assignment of dimension labels does not itself
+guarantee nonemptiness. The poset theorem is valid in every dimension;
+the restriction to dimensions at least two comes from the geometric
+application.
+
+For that application, let \(K\) be a Hausdorff regular CW complex and
+let \(P\) be its poset of nonempty open cells, with
+\(e\le f\) when \(e\subseteq\overline f\), as in
+Section~\ref{q14cells:sec:recognition-conventions}. If \(x\) is a
+\(d\)-cell, its regular characteristic map restricts to a homeomorphism
+\[
+ S^{d-1}\ \longrightarrow\ \partial\overline e_x.
+\]
+Here \(\partial\overline e_x=\overline e_x\setminus e_x\) is the cell
+boundary, not the ambient frontier in an arbitrary surrounding space.
+The finite-subcomplex and cell-preserving realization argument in
+Proposition~\ref{q14cells:prop:signed-recognition} gives the additional
+homeomorphism
+\[
+ |\Delta(P_{<x})|\ \cong\ \partial\overline e_x.
+\]
+This identification is what permits an incidence statement to be read as
+a statement about the actual geometric boundary. It is not supplied by
+an arbitrary poset with dimension labels.
+
+For \(d\ge2\), the sphere \(S^{d-1}\) is nonempty and path connected.
+Indeed, two non-antipodal unit vectors are joined by the normalized
+straight segment between them; antipodal vectors can first be joined to
+a unit vector outside their line and then to each other. Such a vector
+exists when the ambient vector space has dimension at least two. Thus
+actual regular cells of dimension at least two satisfy
+\eqref{poset-boundary:zigzag} automatically. For \(d=1\), the cell
+boundary is \(S^0\), two disconnected points. For \(d=0\), it is empty.
+These are the reasons for the dimension-zero and dimension-one exceptions.
+The connectivity condition is an additional restriction on general
+incidence systems; for actual regular cells, regularity already gives
+the stronger sphere condition.
+
+\input{chapters/05o_flags.tex}
+\endgroup

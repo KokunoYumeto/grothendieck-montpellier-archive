@@ -1,0 +1,466 @@
+% C2 editorial derivative, written only after INTEGER_RELATIVE_FIELD_FINAL_v2.
+% Immutable FINAL seal: 2026-12-11T05:31:32.099357+00:00.
+% First target exposure: 2026-12-11T05:31:59.213601+00:00.
+% Preserves independent and source-aware methods; no whole-proof count is
+% inferred from the number of obstruction lemmas printed below.
+\chapter{Relative integer-valued polynomials over a field}
+\label{c2intfield:chapter}
+
+\paragraph{Methods.}
+Vandermonde interpolation, the Hopf counit identities, translation of
+group schemes, and the cotangent and normality criteria organize the
+proofs below; see \cite[Tags~022R, 047J, 00TQ and 0567]{Stacks}.
+
+Let \(k\) be a field and let \(C\ne0\) be a commutative unital
+\(k\)-algebra.  We identify \(k\) with its image in \(C\), and put
+\[
+ A=\{f\in C[X]: f(a)\in k\text{ for every }a\in k\}.
+\]
+A \(k\)-\(k\)-biring structure on \(A\) means a lift of the functor
+\(D\mapsto\operatorname{Hom}_{k\text{-alg}}(A,D)\) from sets to
+commutative unital \(k\)-algebras.  Compatibility with
+\(k[X]\hookrightarrow A\) means that restriction of a represented
+point to \(k[X]\), or its coordinate in \(D\), is a homomorphism of
+\(k\)-algebras.  This definition distinguishes operations represented
+in \(A\otimes_k A\) from their images in \(C[X_1,X_2]\).
+
+\begin{theorem}[Classification over a field; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0174/index.html\#e-vol-iii-d-schemes-papers-theorem-int-relative-field}{results library~174.6}}]
+\label{c2intfield:classification}
+Let \(k\) be a field, let \(C\ne0\) be a commutative unital
+\(k\)-algebra, and put
+\(A=\{f\in C[X]:f(k)\subseteq k\}\).
+The inclusion \(k[X]\hookrightarrow A\) is compatible with a
+\(k\)-\(k\)-biring structure precisely in the following cases:
+\begin{enumerate}
+ \item \(k\) is infinite;
+ \item \(C=k\);
+ \item \(k\) is finite of characteristic two and
+       \(C\simeq k[\epsilon]/(\epsilon^2)\).
+\end{enumerate}
+In the first two cases \(A=k[X]\).  In the third case there is a
+compatible structure whose value at a \(k\)-algebra \(D\) is the
+trivial square-zero extension of \(D\) by the \(D\)-module
+\(S(D)=\{e\in D:e^2=0\}\).
+
+A compatible biring whose multiplicative coproduct has image
+\(f(X_1X_2)\) in \(C[X_1,X_2]\) exists exactly in the first two
+cases.  In every case excluded by the three-part classification,
+there is not even a group law on \(\operatorname{Spec}A\) for which
+the coordinate morphism to \(\mathbf G_{a,k}\) is a group
+homomorphism.  Finally, if \(k\) is finite and \(C/k\) is a nontrivial
+finite field extension, the underlying affine scheme has no group
+scheme structure, with or without compatibility with the coordinate.
+\end{theorem}
+
+The square-zero statement in the theorem describes an explicitly
+constructed structure.  It does not assert uniqueness of compatible
+multiplications.  We give other compatible structures in
+Remark~\ref{c2intfield:lambda}; some have a coordinate kernel that is
+not square-zero.
+
+\section{Interpolation and the special fibres}
+
+\begin{lemma}
+\label{c2intfield:decomposition}
+If \(k\) is infinite, then \(A=k[X]\).  If \(k=\mathbf F_q\), set
+\(h=X^q-X\) and choose a vector-space complement \(C=k\oplus V\).
+Then
+\begin{equation}
+ A=k[X]+hC[X]=k[X]\oplus hV[X],\qquad
+ A[1/h]=C[X,1/h].
+ \label{c2intfield:decomp-eq}
+\end{equation}
+For each \(a\in k\), the fibre algebra is
+\begin{equation}
+ A/(X-a)A\simeq k\oplus V,\qquad V^2=0.
+ \label{c2intfield:fibre}
+\end{equation}
+There is no finite-dimensionality hypothesis on \(C\) in these
+formulas.
+\end{lemma}
+
+\begin{proof}
+For a polynomial of degree at most \(d\) over an infinite field,
+evaluation at \(d+1\) distinct elements of \(k\) is an invertible
+Vandermonde system over \(k\).  If its values lie in \(k\), its
+coefficients do also.
+
+For finite \(k\), divide a polynomial by the monic polynomial \(h\).
+The remainder has degree less than \(q\).  Its values at the \(q\)
+elements of \(k\) lie in \(k\) if and only if its coefficients lie
+in \(k\), by the same Vandermonde argument.  This proves the first
+equality.  Decomposing coefficients by \(C=k\oplus V\) proves the
+direct sum.  Inverting \(h\) gives the second equality.
+
+Put \(t=X-a\).  Since \(h=t h_a\), where \(h_a(a)=-1\), quotienting
+the direct sum by its multiple by \(t\) gives the vector space
+\(k\oplus V\).  The product of classes represented by \(hv\) and
+\(hw\) is zero: after decomposing \(vw\) into its scalar and
+\(V\)-components, \(h^2vw\) lies in
+\(t k[X]\oplus thV[X]=tA\).  This proves the algebra assertion.
+\end{proof}
+
+\begin{lemma}[The square-zero Hopf obstruction]
+\label{c2intfield:hopf}
+Let \(V\) be a vector space over a field \(k\).  If \(k\oplus V\),
+with \(V^2=0\), is a Hopf algebra with augmentation to \(k\), then
+\(\dim_kV\leq1\).  If \(V\ne0\), the characteristic is two.
+Consequently, for finite \(k\), a group law on
+\(\operatorname{Spec}A\) compatible with its coordinate forces
+either \(C=k\), or \(\dim_kC=2\) and \(\operatorname{char}k=2\).
+\end{lemma}
+
+\begin{proof}
+Every map from \(k\oplus V\) to the field \(k\) kills \(V\).
+The two counit identities therefore force
+\[
+ \Delta(v)=v\otimes1+1\otimes v+\delta(v),\qquad
+ \delta(v)\in V\otimes_kV.
+\]
+For \(u,v\in V\), multiplicativity of \(\Delta\) and \(uv=0\) give
+\begin{equation}
+ u\otimes v+v\otimes u=0.
+ \label{c2intfield:hopf-identity}
+\end{equation}
+All remaining terms vanish because one tensor factor contains a
+product of two elements of \(V\).  If \(u,v\) are linearly independent,
+choose linear forms \(\ell,m\) with
+\(\ell(u)=m(v)=1\) and \(\ell(v)=m(u)=0\).  Applying
+\(\ell\otimes m\) to \eqref{c2intfield:hopf-identity} gives \(1=0\).
+If \(u=v\ne0\), that identity gives \(2u\otimes u=0\), hence
+characteristic two.
+
+The kernel of a group-scheme homomorphism to the additive line is
+its fibre over zero.  By \eqref{c2intfield:fibre}, its coordinate
+algebra is exactly the Hopf algebra just considered.  This kernel
+construction uses the usual group-scheme and base-change identities
+\cite[Section~39.4, Tag~022R]{Stacks}.
+\end{proof}
+
+\section{Two geometric obstructions}
+
+\begin{lemma}[Reduced and nonreduced fibres]
+\label{c2intfield:reduced-fibres}
+Suppose that \(k\) is finite, \(C\) is reduced, and \(C\ne k\).
+Then no group law on \(\operatorname{Spec}A\) makes its coordinate
+map to \(\mathbf G_{a,k}\) a homomorphism.  The algebra \(C\) may
+have infinite dimension over \(k\).
+\end{lemma}
+
+\begin{proof}
+Choose a prime ideal of \(C\), pass to the fraction field of its
+quotient, adjoin an element \(\theta\) transcendental over that
+field, and then take an algebraic closure \(K\).  This gives a
+\(k\)-algebra map \(C\to K\) and an element \(\theta\in K\) with
+\(h(\theta)\ne0\).  By \eqref{c2intfield:decomp-eq}, the fibre of
+the coordinate map over \(\theta\) has algebra \(C\otimes_kK\).
+It is reduced: a reduced algebra over a perfect field is
+geometrically reduced \cite[Lemma~10.45.6, Tag~00I4]{Stacks}.
+It has a \(K\)-point from the chosen map \(C\to K\).
+
+The fibre over zero has algebra \(K\oplus(V\otimes_kK)\) with
+square-zero second summand.  It is nonreduced because \(V\ne0\)
+and field extension is faithfully flat.  If the coordinate were a
+group homomorphism, translation by the chosen point above
+\(\theta\) would identify the fibre over zero with the fibre over
+\(\theta\).  Its inverse is translation by the inverse point.
+A reduced affine scheme cannot be isomorphic to a nonreduced one.
+\end{proof}
+
+The preceding argument applies to arbitrary reduced coefficient
+algebras.  The next obstruction requires finite \(C\), but excludes
+arbitrary group laws and records the singularity explicitly.
+
+\begin{lemma}[Cotangent dimension and translation]
+\label{c2intfield:tangent}
+Suppose that \(k\) is finite and that \(C\) is a finite etale
+\(k\)-algebra of dimension \(n>1\).  Then
+\(\operatorname{Spec}A\) has no group-scheme structure.
+\end{lemma}
+
+\begin{proof}
+The direct sum in \eqref{c2intfield:decomp-eq} makes \(A\) finite
+over \(k[X]\), of rank \(n\).  At the canonical point above
+\(a\in k\), put \(t=X-a\).  Its maximal ideal and its square are
+\[
+ \mathfrak m=tk[X]\oplus hV[X],\qquad
+ \mathfrak m^2=t^2k[X]\oplus thV[X].
+\]
+For the equality of squares, the products involving \(t\) give the
+displayed right side.  The remaining products \(h^2vw\) lie there
+because \(t\) divides \(h\).  It follows that
+\begin{equation}
+ \dim_k(\mathfrak m/\mathfrak m^2)=1+\dim_kV=n.
+ \label{c2intfield:cotangent}
+\end{equation}
+
+After extending to an algebraic closure \(K\), one has
+\(C\otimes_kK\simeq K^n\).  The same direct sum and maximal-ideal
+calculation hold over \(K\).  The local dimension at this point
+is one.  Indeed, the finite integral extension of \(K[X]\) bounds
+the dimension by one.  Projection of \(A\otimes_kK\subset K[X]^n\)
+to any factor is onto, because it contains the diagonal copy of
+\(K[X]\).  The inverse images of \((0)\subset(X-a)\) give a strict
+chain of primes ending at the point under consideration.  This
+gives the reverse dimension inequality.  The dimension facts for
+finite integral extensions are the lying-over, going-up and
+incomparability results of \cite[Section~10.36, Tag~00GH]{Stacks}.
+
+Thus \eqref{c2intfield:cotangent} makes this point singular.
+The smoothness criterion over an algebraically closed field is
+\cite[Lemmas~10.140.1--10.140.2, Tag~00TQ]{Stacks}.
+On the other hand, the nonempty open set \(h\ne0\) is a disjoint
+union of \(n\) open affine lines over \(K\), so it has a smooth
+\(K\)-point.  In any group scheme over \(K\), translation carries
+any \(K\)-point to any other, and is a scheme isomorphism.  It
+would carry this smooth point to the singular point, which is
+impossible.  The translation mechanism is also explicit in
+\cite[proof of Lemma~39.7.4, Tag~047J]{Stacks}.
+\end{proof}
+
+\begin{proof}[A second proof using smoothness of reduced groups]
+In the situation of Lemma~\ref{c2intfield:tangent}, the ring
+\(A\subset C[X]\) is reduced and is of finite type over the
+perfect field \(k\).  A reduced group scheme of finite type over
+that field is smooth \cite[Lemma~39.8.4, Tag~047P]{Stacks}.
+The two inputs to that result are the freeness of invariant
+differentials and the smoothness criterion for a reduced algebra
+over a perfect field with locally free differentials
+\cite[Lemma~39.6.3, Tag~047I; Lemma~33.25.2, Tag~04QP]{Stacks}.
+The singular point computed in \eqref{c2intfield:cotangent}
+contradicts smoothness.
+\end{proof}
+
+\begin{lemma}[The normality obstruction for a field extension]
+\label{c2intfield:normality}
+If \(k\) is finite and \(L/k\) is a nontrivial finite field
+extension, then the algebra
+\(A=\{f\in L[X]:f(k)\subset k\}\) is not normal.  Its spectrum
+has no group-scheme structure.
+\end{lemma}
+
+\begin{proof}
+Here \(A\) is a domain, finite over \(k[X]\).  Choose
+\(c\in L\setminus k\).  Both \(h\) and \(hc\) belong to \(A\),
+so \(c=(hc)/h\) lies in \(\operatorname{Frac}(A)\).  It is integral
+over \(k\), hence over \(A\), but it is not in \(A\): a constant
+polynomial in \(A\) has its value in \(k\).  Thus \(A\) is not
+integrally closed.
+
+If its spectrum were a group scheme, it would be a reduced group
+scheme of finite type over the perfect field \(k\).  Tag~047P
+would make it smooth.  Its local rings would be regular, hence
+normal by \cite[Lemma~10.157.5, Tag~0567]{Stacks}.  This would make
+the domain \(A\) integrally closed, contrary to the explicit
+element \(c\).
+\end{proof}
+
+\section{Construction in characteristic two}
+
+\begin{proposition}
+\label{c2intfield:exceptional}
+If \(k=\mathbf F_q\) has characteristic two and
+\(C=k[\epsilon]/(\epsilon^2)\), then
+\begin{equation}
+ A\simeq k[X,Z]/(Z^2),\qquad Z\longmapsto\epsilon h(X).
+ \label{c2intfield:presentation}
+\end{equation}
+This algebra has a compatible biring structure representing the
+trivial square-zero extension of a test algebra \(D\) by \(S(D)\).
+\end{proposition}
+
+\begin{proof}
+The decomposition of Lemma~\ref{c2intfield:decomposition} gives
+\(A=k[X]\oplus\epsilon h k[X]\).  This proves surjectivity of
+\eqref{c2intfield:presentation}.  If
+\(f(X)+Zg(X)\) maps to zero, then \(f=0\) and \(hg=0\) in
+\(k[X]\), so \(g=0\).  Hence it is an isomorphism.
+
+For a commutative \(k\)-algebra \(D\), the set
+\(S(D)=\{e:e^2=0\}\) is a \(D\)-submodule: in characteristic
+two, \((e+e')^2=e^2+(e')^2\) and \((de)^2=d^2e^2\).
+The functor represented by \(A\) is \(D\times S(D)\).  Give it
+componentwise addition and product
+\begin{equation}
+ (d,e)(d',e')=(dd',de'+d'e),
+ \label{c2intfield:squarezero-product}
+\end{equation}
+with unit \((1,0)\) and scalar \(a\mapsto(a,0)\).  These are the
+trivial square-zero extension operations.  The formulas show
+directly that they are natural in \(D\), and that coordinate
+projection is a \(k\)-algebra homomorphism.  Their representing
+coproducts are
+\[
+ \begin{aligned}
+ \Delta_+(X)&=X\otimes1+1\otimes X,&
+ \Delta_+(Z)&=Z\otimes1+1\otimes Z,\\
+ \Delta_\times(X)&=X\otimes X,&
+ \Delta_\times(Z)&=X\otimes Z+Z\otimes X.
+ \end{aligned}
+\]
+Both images of \(Z\) have square zero.  Associativity,
+distributivity, commutativity and the unit identities follow
+from \eqref{c2intfield:squarezero-product}, or by applying Yoneda
+to these natural operations.  The coordinate kernel is square-zero.
+\end{proof}
+
+\begin{proof}[Necessity and sufficiency in the classification]
+If \(k\) is infinite or \(C=k\), the algebra is \(k[X]\) and its
+standard biring supplies the required structure.  Suppose instead
+that \(k\) is finite and \(C\ne k\).  A compatible biring supplies
+an additive group and the coordinate homomorphism.  By
+Lemma~\ref{c2intfield:hopf}, the characteristic is two and
+\(\dim_kC=2\).  If \(C\) is reduced,
+Lemma~\ref{c2intfield:reduced-fibres} excludes it.  If it is
+nonreduced, take the last nonzero power of a nonzero nilpotent
+element.  It gives \(\epsilon\ne0\) with \(\epsilon^2=0\).
+The elements \(1,\epsilon\) form a basis, proving
+\(C\simeq k[\epsilon]/(\epsilon^2)\).  Proposition
+\ref{c2intfield:exceptional} proves sufficiency.
+
+The reduced two-dimensional case can also be excluded by a
+different route.  Any
+two-dimensional algebra in characteristic two is
+\(k[T]/(T^2-bT-a)\).  If \(b\ne0\), it is finite etale,
+and Lemma~\ref{c2intfield:tangent} applies.  If \(b=0\), finite
+field perfection gives \(a=c^2\); replacing \(T\) by \(T-c\)
+gives the dual numbers.  This proves the same necessity without
+the geometric-reducedness argument for arbitrary \(C\).
+
+The Hopf and geometric arguments rule out the compatible group
+law itself in every excluded case, as claimed.  For a nontrivial
+finite field extension the stronger assertion about every group
+law follows either from Lemma~\ref{c2intfield:tangent} or from
+Lemma~\ref{c2intfield:normality}.
+\end{proof}
+
+\section{Why polynomial substitution cannot lift}
+
+\begin{proposition}
+\label{c2intfield:no-substitution}
+In the exceptional case of Proposition~\ref{c2intfield:exceptional},
+no compatible biring has multiplicative coproduct with image
+\(f(X_1X_2)\) in \(C[X_1,X_2]\).  In particular, it cannot be
+equipped with a compatible plethory structure whose substitution
+is ordinary polynomial composition in \(C[X]\).
+\end{proposition}
+
+\begin{proof}[The diagonal calculation in coordinates]
+Use
+\[
+ A\otimes_kA=k[X_1,X_2,Z_1,Z_2]/(Z_1^2,Z_2^2).
+\]
+The image of \(Z\) under any multiplicative coproduct has zero
+component in the reduced quotient \(k[X_1,X_2]\), since its square
+is zero.  Write it uniquely as
+\[
+ a(X_1,X_2)Z_1+b(X_1,X_2)Z_2+c(X_1,X_2)Z_1Z_2.
+\]
+The represented multiplication is commutative, so its coproduct
+is invariant under interchanging the two factors.  Hence
+\(b(X_1,X_2)=a(X_2,X_1)\).  Map to \(C[X_1,X_2]\) using
+\(Z_i\mapsto\epsilon h(X_i)\), and then put \(X_1=X_2=X\).
+The result is zero: the two linear terms cancel in characteristic
+two and the product term has factor \(\epsilon^2\).
+Literal substitution would instead give
+\[
+ \epsilon h(X^2)=\epsilon h(X)^2\ne0.
+\]
+The last inequality follows because \(h(X)^2\) is a nonzero
+polynomial over \(k\).  This contradiction applies to any
+compatible biring, without assuming its additive law is the
+one constructed above.
+\end{proof}
+
+\begin{proof}[The invariant-tensor form of the same obstruction]
+Fix a \(k\)-basis \((e_i)\) of \(A\).  In characteristic two, an
+invariant tensor is a finite sum of diagonal terms
+\(a_i e_i\otimes e_i\) and paired terms
+\(b_{ij}(e_i\otimes e_j+e_j\otimes e_i)\).  Under the multiplication
+map \(A\otimes_kA\to A\), the paired terms vanish and the
+diagonal terms give \(\sum_i a_i e_i^2\).  Every square in
+\(A=k[X]\oplus\epsilon h k[X]\) lies in \(k[X]\).  Thus the
+diagonal of a cocommutative coproduct always lies in \(k[X]\).
+For the proposed literal coproduct on \(Z\), that diagonal is
+\(\epsilon h(X^2)\), which is nonzero and outside \(k[X]\).
+
+In a plethory with the stipulated ordinary composition, composing
+an operation with \(X^2\) is evaluation of that operation on the
+square of the universal input.  It is therefore the diagonal of
+its multiplicative coproduct.  The same calculation excludes
+this ordinary-composition plethory.
+\end{proof}
+
+Together with the standard substitution coproduct on \(k[X]\),
+this proves the remaining assertion of Theorem
+\ref{c2intfield:classification}.
+
+\section{A qualification and a small example}
+
+\begin{remark}[Compatible multiplications need not have square-zero kernel]
+\label{c2intfield:lambda}
+For \(\lambda\in k\), put on \(D\times S(D)\) componentwise
+addition and the natural multiplication
+\begin{equation}
+ (d,e)*_\lambda(d',e')
+   =(dd',de'+d'e+\lambda ee').
+ \label{c2intfield:lambda-product}
+\end{equation}
+The second component remains in \(S(D)\).  The product is
+commutative and distributive, has unit \((1,0)\), and respects
+the scalar map and coordinate projection.  Both bracketings of
+three factors \((a,e),(b,f),(c,g)\) have second component
+\[
+ abg+acf+bce+\lambda(cef+afg+beg)+\lambda^2efg.
+\]
+This proves associativity over every test algebra, and therefore
+defines another compatible biring.  Its multiplicative
+coproduct is \(Z\mapsto X_1Z_2+X_2Z_1+\lambda Z_1Z_2\).
+
+For \(\lambda\ne0\), take \(D=k[e,f]/(e^2,f^2)\).  In the
+coordinate kernel the product of \((0,e)\) and \((0,f)\) is
+\((0,\lambda ef)\ne0\).  Thus the existential square-zero
+construction in the theorem must not be read as a uniqueness
+or universal-kernel assertion.  The ordinary square-zero
+extension law is the case \(\lambda=0\).
+\end{remark}
+
+\begin{example}
+\label{c2intfield:f4}
+Let \(k=\mathbf F_2\), \(L=\mathbf F_4=k[w]\), where
+\(w^2+w+1=0\), and put \(h=X^2-X\), \(z=hw\).  Then
+\[
+ A\simeq k[X,z]/(z^2+hz+h^2).
+\]
+The relation follows by multiplying the equation of \(w\) by
+\(h^2\).  Division by the monic quadratic in \(z\) leaves a
+remainder \(u(X)+v(X)z\).  Its image is zero only if
+\(u=0\) and \(hv=0\), because \(1,w\) are independent over
+\(k[X]\).  This proves the presentation without an additional
+relation.  Over \(X=0\), the fibre is the dual numbers.  Over a
+geometric point with \(h\ne0\), it consists of two reduced
+points.  This is a concrete instance of the fibre obstruction.
+
+More explicitly, evaluation at the two elements of \(k\) gives
+the pullback description
+\[
+ A=L[X]\mathbin{\times}_{L^2} k^2.
+\]
+Indeed, belonging to that fibre product says precisely that both
+values of a polynomial in \(L[X]\) belong to \(k\).  This
+algebraic description is proved here directly; no theorem about
+the geometry of pinching is needed for the obstruction.
+\end{example}
+
+\paragraph{A finite check of the formulas.}
+An executed finite control used
+\(D=\mathbf F_2[e,f]/(e^2,f^2)\), with \(16\) elements and
+\(\lvert S(D)\rvert=8\).  For each of \(\lambda=0,1\), it checked
+all \(2{,}097{,}152\) associativity triples and all
+\(2{,}097{,}152\) distributivity triples, the \(16{,}384\)
+commutativity pairs, units and coordinate identities, without a
+failure.  The kernel product in Remark~\ref{c2intfield:lambda}
+was zero for \(\lambda=0\) and nonzero for \(\lambda=1\).
+These computations check one finite test algebra.  The universal
+formulas above provide the proofs for arbitrary \(D\); the
+finite computations are not formal proof certificates.
