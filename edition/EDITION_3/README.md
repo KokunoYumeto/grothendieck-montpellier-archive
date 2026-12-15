@@ -22,7 +22,7 @@ The release [edition-3](https://github.com/KokunoYumeto/grothendieck-montpellier
 
 ## What these books do not hold yet
 
-- Book III: the run's work after its checkpoint 93, recorded on 9 December 2026: 14 pages read again in full, two changes on page 144/003 and a doubtful word found on 132/011 (see `raw/clean_book/III/SOURCE.md`).
+- Book III: the doubtful word the run found on page 132/011 after its checkpoint 93 (recorded on 9 December 2026). Its two changes on page 144/003 were set in on 15 December and the four books compiled again with them (see `raw/clean_book/III/SOURCE.md`).
 - Book V: the decisions of its run's checkpoints after 4 December (above).
 - Book VI: 134 lines decided by two local Codex tasks (GPT-6.2 Astra at reasoning effort max, and at reasoning effort extra high) on 11 December 2026, which are in `raw/clean_book/VI/pages/`.
 - Every book whose run stopped on 15 December (I, III, IV, V, VI): the listed places it had not decided keep their earlier reading with its doubt marks, and the pages it had not read again stay as first read. The README's table "Where the checking stands" gives the counts.
