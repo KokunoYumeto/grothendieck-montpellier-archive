@@ -151,3 +151,27 @@ function F.summary()
  for _,r in ipairs(F.scales) do g:write(table.concat(r,'\t'),'\n') end;g:close()
  texio.write_nl('term and log',string.format('ARCHIVE-AUDIT markers=%d links=%d unlinked=%d pages=%d',#F.markers,F.links,missing,F.pages))
 end
+
+-- RESOURCE CONTROL CB-GC-001: collection timing only; no node or payload edits.
+-- Lua 5.3 incremental collector. Keep ordinary automatic GC enabled.
+do
+ local previous_pause=collectgarbage('setpause',100)
+ local previous_stepmul=collectgarbage('setstepmul',400)
+ local completed_filters=0
+ texio.write_nl('log',string.format(
+  'ARCHIVE-RESOURCE-GC policy=CB-GC-001 lua=%s pause=100 stepmul=400 old_pause=%d old_stepmul=%d',
+  _VERSION,previous_pause,previous_stepmul))
+ luatexbase.add_to_callback('pre_shipout_filter',function(head)
+  local before=collectgarbage('count')
+  collectgarbage('collect')
+  completed_filters=completed_filters+1
+  if completed_filters % 64 == 0 then
+   texio.write_nl('log',string.format(
+    'ARCHIVE-RESOURCE-GC completed_filters=%d lua_kb_before=%.3f lua_kb_after=%.3f',
+    completed_filters,before,collectgarbage('count')))
+  end
+  return true
+ end,'archive.resource_gc.cb_gc_001')
+ luatexbase.declare_callback_rule('pre_shipout_filter',
+  'archive.resource_gc.cb_gc_001','after','archive.scanlinks')
+end
