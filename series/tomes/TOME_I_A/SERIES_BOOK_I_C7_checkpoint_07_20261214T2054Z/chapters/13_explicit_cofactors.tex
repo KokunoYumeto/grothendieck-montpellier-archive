@@ -1,0 +1,1360 @@
+% Complete printing treatment of physical originals 931, 933, 935--940,
+% 943 and 945; integrated after root rederivation and native comparison.
+% This preparation is source-aware.  The preparer has read the existing
+% chapter proofs during the common-style pass and does not claim a new
+% blind reproof.  Independent initial derivations retained in this tree:
+% C6_clean_bounded_cofactors_931.md (2026-12-14 00:12:10 UTC),
+% C6_clean_cofactor_oracles_933_943.md (00:13:51 UTC),
+% C6_clean_sparse_interpolation_936.md (00:15:36 UTC),
+% C6_clean_sparse_cofactor_extensions_938_939_940_945.md (00:18:59 UTC),
+% C6_clean_prefix_consequences_935_937.md (00:21:54 UTC).
+% The last initial explicitly treats 935 as a source-aware consequence
+% of the already prepared 908; it does not supply a fresh blind proof.
+% Native statements and complete proofs compared from the recovered
+% TOME_I_A.zip: presentations.tex 576--654, 673--733, 832--1031,
+% 1087--1122, 1142--1248; saturation_ci.tex 747--850, 854--1020.
+% All line numbers refer to the archived counting checkpoint 12.
+% Fresh primary scope: Katz 1972, printed pp. 35--36, visually read
+% from the author's PDF; Raz--Shpilka author PDF, Section 2.2, Claim 3
+% and Theorem 4 with their proofs (retrieval also exposed later pages).
+% No new primary audit of the SSS or BKRS algorithms is asserted:
+% neither external algorithm is a dependency of the proofs printed here.
+% Existing determinant/Cartier and finite-fibre lemmas are cited by their
+% already printed theorem labels, not replaced by records-only proofs.
+% The grouped postprocessing-output finding distinguishes the valid
+% unprocessed theorems from the literal false original-output extensions.
+% Its fixed-dimensional family is in the retained 931 initial. The
+% varying-dimensional 938 family is a new source-aware construction,
+% separately rederived by the coordinator before this expanded proof
+% was handed over; no new blind reproof of the source theorem is claimed.
+
+\section{Explicit cofactors and linear prefixes}
+\label{sec:explicit-cofactors-linear-prefixes}
+
+The principal saturation problem admits several different kinds of
+recovery. A bound on every total cofactor degree gives a linear system
+whose entire solution space is one line. A bound on one selected
+cofactor gives an exact polynomial evaluation algorithm. A support
+bound then makes that cofactor explicitly recoverable. Smoothness also
+provides a rational evaluation algorithm without numerical degree
+bounds. These distinctions matter when the displayed exponents are
+written in binary.
+
+Throughout the principal part of this section, put
+\[
+ S=\mathbb F_p[x_0,\ldots,x_N],\qquad
+ \mathfrak m=(x_0,\ldots,x_N),\qquad \delta=N+1,
+ \qquad K=(f_1,\ldots,f_s).
+\]
+The prime \(p\) is fixed. The nonzero homogeneous polynomial \(g\)
+has degree \(\delta\), and its projective hypersurface is smooth,
+geometrically integral and of positive dimension; thus \(N\geq2\).
+The input is a sparse homogeneous list satisfying
+\(K:\mathfrak m^\infty=(g)\). Zero rows can be removed and their
+zero cofactors restored at the end. Write
+\[
+ f_i=gh_i,\qquad b_i=\deg f_i-\delta,
+ \qquad t_i=\#\operatorname{supp}(f_i).
+\]
+The polynomial \(g\) and the cofactors \(h_i\) are unknown.
+The quantity \(L\) denotes the complete sparse bit length, including
+coefficients, variable indices and binary exponents. A polynomial bound
+in a degree parameter means dependence on its numerical value.
+
+The scalar to be recovered is the action of absolute Frobenius on the
+one-dimensional space
+\(H^{N-1}(V(g),\mathcal O_{V(g)})\) over \(\mathbb F_p\).
+Katz's coefficient formula identifies it as
+\begin{equation}
+ \alpha=[(x_0\cdots x_N)^{p-1}]g^{p-1}.
+ \label{eq:cofactor-frobenius-coefficient}
+\end{equation}
+This scalar is unchanged when \(g\) is multiplied by an element of
+\(\mathbb F_p^*\).
+\sourcecredit{The recovery statements are from
+\cite[results-library 513.82, 513.84, 513.87--513.91, 513.95 and
+513.97]{C6CountingVarieties2026}. The cohomological identification in
+\eqref{eq:cofactor-frobenius-coefficient} is Katz's Algorithm
+(2.3.7.14) and Special Case (2.3.7.17), printed
+pp.~35--36 of \cite{C6Katz1972}. The support estimate below also gives
+a polynomial refinement of the archived individual-degree bound.}
+
+\subsection{The common cofactor line and the Cartier coefficient}
+
+\begin{lemma}[Consequences of principal saturation]
+\label{lem:principal-cofactor-unit-ideal}
+The ideal \((h_1,\ldots,h_s)\) contains a power of
+\(\mathfrak m\). In particular its homogeneous generators have
+greatest common divisor one. After dehomogenization at \(x_0=1\),
+the polynomials
+\[
+ F_i(z)=f_i(1,z),\qquad G(z)=g(1,z),\qquad H_i(z)=h_i(1,z)
+\]
+satisfy \(F_i=GH_i\) and \((H_1,\ldots,H_s)=(1)\).
+Moreover
+\begin{equation}
+ \deg_{x_j}g\geq N\quad(0\leq j\leq N),
+ \qquad N+1\leq L.
+ \label{eq:cofactor-coordinate-degree}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Because \(g\in K:\mathfrak m^\infty\), some \(a\geq0\)
+satisfies \(\mathfrak m^a g\subseteq K=g(h_1,\ldots,h_s)\).
+Cancellation in the polynomial domain gives
+\(\mathfrak m^a\subseteq(h_1,\ldots,h_s)\). A common divisor
+of all the \(h_i\) divides both \(x_0^a\) and \(x_1^a\),
+and is a unit. Dehomogenizing the membership of \(x_0^a\) gives
+the asserted unit-ideal identity.
+
+Let \(e_j\) be the \(j\)-th coordinate point. If
+\(g(e_j)\ne0\), the monomial \(x_j^{N+1}\) occurs in \(g\).
+If \(g(e_j)=0\), smoothness gives a nonzero partial derivative
+at \(e_j\). The derivative with respect to \(x_j\) vanishes
+there, since the coefficient of \(x_j^{N+1}\) is zero.
+Consequently \(x_j^N x_k\) occurs for some \(k\ne j\).
+This argument works in every characteristic. In either case
+\(\deg_{x_j}g\geq N\). Degrees in one variable add in products
+over a domain, so every nonzero \(f_i=gh_i\) involves every
+coordinate. All \(N+1\) variable indices must therefore occur
+in the sparse input, proving the last bound.
+\end{proof}
+
+\begin{lemma}[Coefficient extraction from one explicit cofactor]
+\label{lem:cofactor-cartier-extraction}
+Define the \(\mathbb F_p\)-linear operator on monomials by
+\[
+ \mathcal T(x^\nu)=
+ \begin{cases}
+ x^{(\nu-(p-1)\mathbf1)/p},&
+       \nu_j\equiv p-1\pmod p\text{ for every }j,\\
+ 0,&\text{otherwise},
+ \end{cases}
+ \qquad \mathbf1=(1,\ldots,1).
+\]
+If \(v=\lambda h_j\) with \(\lambda\in\mathbb F_p^*\),
+then
+\begin{equation}
+ \mathcal T(vf_j^{p-1})=\alpha v.
+ \label{eq:cofactor-cartier-eigenvector}
+\end{equation}
+For any nonzero coefficient \(c=[x^\beta]v\), it follows that
+\begin{equation}
+ \alpha=
+ \frac{[x^{p\beta+(p-1)\mathbf1}]\,v f_j^{p-1}}{c}.
+ \label{eq:cofactor-sparse-scalar}
+\end{equation}
+If \(v\) is given as an explicit sparse list, the numerator uses
+at most \(t_j^{p-1}\#\operatorname{supp}(v)\) ordered term choices.
+\end{lemma}
+
+\begin{proof}
+The definition on monomials and the identity \(a^p=a\) in
+\(\mathbb F_p\) give
+\(\mathcal T(AB^p)=B\mathcal T(A)\). A monomial of
+\(g^{p-1}\) which survives \(\mathcal T\) has each exponent
+at least \(p-1\), while its total degree is
+\((N+1)(p-1)\). Every exponent must therefore equal
+\(p-1\), and \(\mathcal T(g^{p-1})=\alpha\).
+Since \(vf_j^{p-1}=g^{p-1}v^p\), the operator identity proves
+\eqref{eq:cofactor-cartier-eigenvector}. Reading the coefficient
+at \(x^\beta\) gives \eqref{eq:cofactor-sparse-scalar}.
+To evaluate its numerator, choose one term of \(v\) and an
+ordered \((p-1)\)-tuple of terms of \(f_j\); retain precisely
+the choices with the prescribed exponent sum. Exponent comparison
+and addition use their binary representations.
+\end{proof}
+
+\begin{theorem}[All cofactors of bounded total degree; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0513/2/index.html\#e-counting-varieties-cv-sp-thm-bounded-cofactors}{results library~513.82}}]
+\label{thm:bounded-total-cofactor-recovery}
+Fix \(p\) and \(B\geq0\). If every nonzero input row satisfies
+\(\delta\leq\deg f_i\leq\delta+B\), the entire cofactor tuple
+\((h_i)\), up to a common nonzero \(\mathbb F_p\)-scalar, and
+the coherent Frobenius scalar are computable in deterministic
+polynomial bit time. More generally, tuple recovery has cost polynomial
+in \(L\) and
+\[
+ U=\sum_{i=1}^s\binom{N+b_i}{b_i}.
+\]
+One component then computes the scalar by at most
+\(t_j^{p-1}\binom{N+b_j}{b_j}\) term choices. The algorithm
+does not expand \(g\).
+\end{theorem}
+\sourcecredit{\cite[results-library 513.82; \path{presentations.tex},
+Theorem \path{sp:thm:bounded-cofactors}]{C6CountingVarieties2026}.
+Here the degree bounds concern the displayed input rows. The source's
+additional postprocessing clause is false if its named output remains
+the original tuple; Counterexample~\ref{ce:postprocessed-original-cofactor-output}
+separates that clause from this valid unprocessed theorem.
+Corollary~\ref{cor:residual-cofactor-recovery} gives the corrected
+residual-output formulation.}
+
+\begin{proof}
+For each \(i\), introduce the coefficients of an unknown homogeneous
+form \(v_i\) of degree \(b_i\). Impose the polynomial identities
+\[
+ f_1v_i-f_iv_1=0\qquad(2\leq i\leq s).
+\]
+Their coefficients form a homogeneous linear system over
+\(\mathbb F_p\) with \(U\) columns. Each product is obtained
+by multiplying the known sparse list by the complete degree-\(b_i\)
+monomial list and collecting equal binary exponent vectors. The total
+number of contributions is at most
+\[
+ \sum_{i=2}^s
+ \left(t_1\binom{N+b_i}{b_i}
+       +t_i\binom{N+b_1}{b_1}\right).
+\]
+It is polynomial in \(L,U\), as are the bit lengths and Gaussian
+elimination.
+
+The true tuple is a nonzero solution. Every solution satisfies
+\(v_i=q h_i\) in the fraction field, with \(q=v_1/h_1\).
+Write \(q=a/b\) in lowest terms. Since every \(v_i\) is a
+polynomial, \(b\) divides each \(h_i\). The preceding lemma
+makes \(b\) a unit. Thus \(q\) is a polynomial; the prescribed
+homogeneous degrees force it to be a scalar. This also covers a
+zero solution, for which the scalar is zero. The kernel is exactly
+one line. When \(s=1\), the unit-ideal conclusion already forces
+\(h_1\) to be a nonzero constant, so the unconstrained coefficient
+space in that case is likewise one-dimensional.
+
+Select a nonzero kernel vector over \(\mathbb F_p\), for example
+by normalizing its first nonzero coefficient to one. Its components
+have one common scalar factor. Lemma~\ref{lem:cofactor-cartier-extraction}
+then gives the scalar and its term bound. For fixed \(B\),
+\(U\leq s\binom{N+B}{B}\) is polynomial in \(L\), by
+\eqref{eq:cofactor-coordinate-degree}.
+\end{proof}
+
+\subsection{Polynomial and rational cofactor evaluation}
+
+\begin{lemma}[An exact polynomial oracle from a selected low-degree row; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0513/2/index.html\#e-counting-varieties-cv-sp-lem-line-gcd}{results library~513.84}}]
+\label{lem:cofactor-line-gcd-oracle}
+Suppose \(F_i=GH_i\in\mathbb F_p[z_1,\ldots,z_n]\), with
+\((H_1,\ldots,H_s)=(1)\), and a selected nonzero sparse input
+\(F_j\) has total degree at most \(D\). Over an explicitly
+represented finite extension \(k/\mathbb F_p\) with \(|k|>D\),
+one can find \(a\in k^n\) with \(F_j(a)\ne0\) and evaluate
+exactly
+\[
+ P_j(z)=H_j(z)/H_j(a).
+\]
+The construction and each query have bit cost polynomial in \(D\),
+the complete sparse input and query lengths, and the field
+representation. There is no numerical degree bound on the other
+inputs.
+\end{lemma}
+\sourcecredit{\cite[results-library 513.84; \path{presentations.tex},
+Lemma \path{sp:lem:line-gcd}]{C6CountingVarieties2026}.}
+
+\begin{proof}
+Specialize the variables of the known sparse polynomial \(F_j\)
+one at a time. At each stage the current polynomial is nonzero and
+has degree at most \(D\). View it as a polynomial in the remaining
+variables whose coefficients are polynomials in the next variable.
+One coefficient is a nonzero univariate polynomial of degree at most
+\(D\), so at most \(D\) substitutions can make the whole current
+polynomial zero. Testing any \(D+1\) distinct field elements and
+collecting the specialized sparse list finds a successful value.
+Specialization never increases support. Variables absent from \(F_j\)
+can be assigned zero without a search. Thus this step produces the
+required anchor \(a\) with the asserted cost, also when variable
+indices are sparsely encoded.
+
+For a query \(z\), use the affine line
+\(\ell(t)=a+t(z-a)\) and put
+\[
+ M(t)=F_j(\ell(t)),\qquad
+ G_\ell(t)=G(\ell(t)),\qquad H_{i,\ell}(t)=H_i(\ell(t)).
+\]
+The polynomial \(M\) is nonzero, has degree at most \(D\),
+and satisfies \(M(0)\ne0\). It can be expanded as a univariate
+polynomial of numerical degree at most \(D\). For each remaining
+row compute only
+\[
+ R_i(t)=F_i(\ell(t))\bmod M(t).
+\]
+A sparse monomial contributes a product of binary powers of the
+linear polynomials \(a_\nu+t(z_\nu-a_\nu)\) in the ring
+\(k[t]/(M)\). All intermediate remainders have degree below
+\(D\). In particular a very large input exponent is never expanded
+as a univariate degree.
+
+The unit-ideal relation for the \(H_i\) remains a unit-ideal
+relation on this line. Hence
+\[
+ \gcd_i F_i(\ell(t))\sim G_\ell(t),
+\]
+where \(\sim\) means equality up to a nonzero constant. The
+polynomial \(G_\ell\) is nonzero because \(M(0)\ne0\).
+Compute the monic gcd
+\(d=\gcd(M,R_1,\ldots,R_s)\) and put \(Q=M/d\).
+Then \(Q\) is a nonzero constant multiple of \(H_{j,\ell}\),
+and
+\[
+ Q(0)\ne0,\qquad \frac{Q(1)}{Q(0)}=\frac{H_j(z)}{H_j(a)}.
+\]
+This works when the query equals the anchor, when some restrictions
+vanish, and when degrees drop. If \(M\) is constant, the monic
+gcd is one and the same formula applies. Dense univariate arithmetic
+of degree at most \(D\), Euclidean gcds and modular binary powers
+all have the stated cost.
+\end{proof}
+
+\begin{lemma}[A rational cofactor oracle without degree bounds; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0513/2/index.html\#e-counting-varieties-cv-sp-lem-cofactor-oracle}{results library~513.95}}]
+\label{lem:rational-cofactor-oracle}
+Under the principal geometric hypotheses, one can evaluate
+simultaneously
+\(H_1/H_j,\ldots,H_s/H_j\) over any explicit finite extension,
+with a pole symbol exactly at points where \(H_j=0\). Each query
+has bit cost polynomial in \(L\) and the explicit field
+representation. One can choose an index \(j\) for which
+\(H_j(0)\ne0\). No cofactor degree or support bound is required.
+\end{lemma}
+\sourcecredit{\cite[results-library 513.95; \path{presentations.tex},
+Lemma \path{sp:lem:cofactor-oracle}]{C6CountingVarieties2026}.}
+
+\begin{proof}
+At a query \(z\), first evaluate the vector \((F_i(z))_i\).
+If it is nonzero, then \(G(z)\ne0\), and this vector is the
+nonzero common scalar \(G(z)\) times \((H_i(z))_i\).
+If it is zero, the unit-ideal identity for \((H_i)\) forces
+\(G(z)=0\). The affine hypersurface \(G=0\) is smooth, so
+some \(\partial_\nu G(z)\) is nonzero. Differentiating gives
+\[
+ \partial_\nu F_i(z)=H_i(z)\partial_\nu G(z)
+ \quad\text{when }G(z)=0.
+\]
+At least one derivative column
+\((\partial_\nu F_i(z))_i\) is therefore nonzero. Find such
+a column by testing them. In either case one has an explicitly
+computed nonzero vector \(A\) which is a common nonzero scalar
+multiple of \((H_i(z))_i\). Return a pole precisely when
+\(A_j=0\), and otherwise return all ratios \(A_i/A_j\).
+Applying the same procedure at zero and choosing a nonzero component
+selects the claimed index.
+
+For completeness, affine smoothness here has no restriction
+\(p\nmid\deg g\). If \(G(z)=0\) and its affine partials
+all vanish, the homogeneous Euler identity at \((1,z)\) forces
+the remaining partial \(\partial_0g(1,z)\) to vanish too,
+contradicting projective smoothness. Evaluating a sparse first
+derivative requires only reduction of its binary exponent modulo
+\(p\), one exponent subtraction, and binary powering. Its support
+does not increase. The number of derivative columns is bounded by
+\(N\leq L\), proving the cost statement.
+\end{proof}
+
+\subsection{A finite sparse interpolation procedure}
+
+\begin{lemma}[Sparse interpolation in every characteristic; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0513/2/index.html\#e-counting-varieties-cv-sp-lem-sparse-interpolation}{results library~513.87}}]
+\label{lem:finite-sparse-interpolation}
+Let \(P\in k[z_1,\ldots,z_n]\) have total degree at most \(b\)
+and at most \(R\) nonzero terms. Given exact evaluations over a
+sufficiently large explicit extension of \(k\), one can recover
+the sparse list of \(P\) deterministically with
+\(\operatorname{poly}(n,b,R)\) field operations and evaluations.
+The required field cardinality is polynomial in these numerical
+parameters. The assertion holds in every characteristic.
+
+The procedure can be given fixed polynomial loop bounds even without
+the support promise: it then returns either a polynomial of degree at
+most \(b\) with at most \(R\) terms, or a failure symbol.
+Correctness of that returned polynomial is asserted only under the
+support promise.
+\end{lemma}
+\sourcecredit{\cite[results-library 513.87; \path{presentations.tex},
+Lemma \path{sp:lem:sparse-interpolation}]{C6CountingVarieties2026}.
+Klivans and Spielman's sparse substitution method is the human
+antecedent, \cite[Sections~3 and~6, especially~6.3]{C7KlivansSpielman2001}.
+The fixed multiplier used in that source's exponent recovery does not
+work over all finite fields; Remark~\ref{sf:fixed-multiplier-exponents}
+records the exact version, counterexamples and repair. Here a separate
+variable records each exponent, and the proof works in every
+characteristic. The following finite family also supplies an explicit
+verification set for differences with at most \(2R\) terms.}
+
+\begin{proof}
+The cases \(n=0\) or \(b=0\) require one constant evaluation;
+when \(R=0\), return zero under the zero-support promise.
+Assume \(n,b,R\geq1\). Put
+\[
+ B=b+1,\qquad \ell_0=\lceil\log_2(b+1)\rceil,\qquad
+ M=\binom{2R}{2}n\ell_0,\qquad Q=16(M+1)^2.
+\]
+There are at least \(M+1\) ordinary integer primes at most \(Q\).
+Here is an elementary bound sufficient for this assertion. Writing
+\(Q=2m\), the central binomial coefficient satisfies
+\[
+ \binom{2m}{m}\geq\frac{2^Q}{Q+1}.
+\]
+For each prime \(\ell\leq Q\), its valuation in this binomial
+coefficient is at most the number of powers \(\ell^a\leq Q\):
+each summand
+\(\lfloor2m/\ell^a\rfloor-2\lfloor m/\ell^a\rfloor\)
+is zero or one. Thus its entire prime-power contribution is at most
+\(Q\), and
+\[
+ \frac{2^Q}{Q+1}\leq Q^{\pi(Q)},\qquad
+ \pi(Q)\geq\frac{Q-\log_2(Q+1)}{\log_2 Q}.
+\]
+With \(u=M+1\geq1\), the inequalities
+\(\log_2u\leq u-1\) and
+\(\log_2(16u^2+1)\leq5+2\log_2u\) show that the last
+quantity is at least \(u\). One may therefore enumerate integers
+up to \(Q\), test their divisors, and retain \(M+1\) primes.
+This requires polynomial work in \(M\).
+
+For an exponent vector \(\alpha\) with \(|\alpha|\leq b\),
+define its integer encoding
+\[
+ E(\alpha)=\sum_{i=1}^n\alpha_iB^{i-1},\qquad
+ 0\leq E(\alpha)<B^n.
+\]
+This map is injective. For any collection of at most \(2R\)
+distinct such vectors, the product of its nonzero pairwise encoding
+differences has absolute value less than
+\(2^{\binom{2R}{2}n\ell_0}=2^M\).
+It has fewer than \(M\) distinct prime divisors. Consequently
+one of the selected primes \(\ell\) divides no such difference.
+For that prime put
+\[
+ w_i(\ell)=B^{i-1}\bmod\ell\in\{0,\ldots,\ell-1\}.
+\]
+The integer labels \(\sum_i\alpha_iw_i(\ell)\) are pairwise
+distinct on the collection, because their residues modulo \(\ell\)
+are distinct. These auxiliary primes have no relation to the
+characteristic of \(k\).
+
+For every selected prime let
+\(d_\ell=b(\ell-1)\), and set \(d_*=b(Q-1)\).
+Work over a field with more than \(d_*\) elements. The univariate
+image
+\[
+ A_\ell(t)=P(t^{w_1(\ell)},\ldots,t^{w_n(\ell)})
+\]
+has degree at most \(d_\ell\) and is recovered by ordinary
+interpolation at \(d_\ell+1\) distinct values. The union of these
+evaluation sets is a hitting set for all nonzero polynomials of total
+degree at most \(b\) with at most \(2R\) terms. Indeed, one of
+the primes separates that polynomial's support, producing a nonzero
+univariate image, which cannot vanish at all its interpolation nodes.
+
+For each prime and each \(i\), interpolate also
+\[
+ B_{\ell,i}(t,s)=
+ P(t^{w_1},\ldots,t^{w_{i-1}},s t^{w_i},
+                         t^{w_{i+1}},\ldots,t^{w_n}).
+\]
+Its separate degrees are at most \(d_\ell\) and \(b\),
+so a rectangular interpolation grid has polynomial size. Attempt
+to form a candidate as follows. Require \(A_\ell\) to have at
+most \(R\) nonzero coefficients. For every label \(e\) in its
+support, with coefficient \(c_e\), require the coefficient of
+\(t^e\) in every \(B_{\ell,i}\) to be a single monomial
+\(c_e s^{a_{e,i}}\). Require no additional \(t\)-labels in
+these bivariate polynomials. Check that the vectors
+\((a_{e,1},\ldots,a_{e,n})\) are distinct, nonnegative, have
+total degree at most \(b\), and have integer weighted label
+\(e\). If these conditions hold, form the corresponding sparse
+candidate with coefficients \(c_e\); otherwise try the next prime.
+
+For a prime separating the true support, all these tests succeed and
+the candidate is exactly \(P\). Verify any candidate against the
+oracle on the entire hitting set just constructed. Under the support
+promise its difference from \(P\) has at most \(2R\) terms,
+so passing this test proves equality. A correct candidate is obtained
+for at least one prime, including the zero candidate when \(P=0\).
+The number of primes, their sizes, all interpolation degrees, and the
+numbers of evaluations are polynomial in \(n,b,R\). The same
+finite loops and rejection tests have that bound without the support
+promise, and every candidate returned still has the stated degree
+and support bounds. The hitting set alone is not claimed to certify
+such an off-promise candidate.
+
+In the applications with fixed \(p\), choose the least \(h\)
+such that \(p^h\) exceeds all required numerical bounds. Then
+\(p^h\) itself is polynomially bounded. Enumerate monic
+degree-\(h\) polynomials over \(\mathbb F_p\). Such a
+polynomial is irreducible precisely when
+\[
+ \gcd(f,T^{p^a}-T)=1
+ \quad\text{for all }1\leq a\leq\lfloor h/2\rfloor.
+\]
+Every reducible polynomial has an irreducible factor of degree at
+most \(h/2\), which proves the criterion, including repeated
+factors. The powers are computed modulo \(f\) by repeated
+Frobenius powers. The degree-one case requires no tests. Existence
+of finite fields ensures that the enumeration succeeds. Its
+\(p^h\) candidates and all arithmetic have polynomial bit cost.
+For an existing field \(k\), the interpolation assertion is a
+field-operation statement over the specified explicit extension.
+\end{proof}
+
+\subsection{Sparse recovery from one or several rows}
+
+\begin{theorem}[A designated sparse cofactor; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0513/2/index.html\#e-counting-varieties-cv-sp-thm-sparse-cofactor}{results library~513.89}}]
+\label{thm:designated-sparse-cofactor}
+Under the principal geometric hypotheses, designate a nonzero row
+\(f_j\) and supply a valid bound \(R\) on the support of
+\(h_j=f_j/g\). Put \(b=\deg f_j-(N+1)\).
+The cofactor \(h_j\), up to a nonzero \(\mathbb F_p\)-scalar,
+and the coherent Frobenius scalar are computable deterministically
+in \(\operatorname{poly}_p(L,N+b,R)\) bit operations. The other
+degrees can be arbitrary binary integers. The selected degree and
+support promise refer to this same row. The dependence is on
+\(b,R\), not their logarithms.
+\end{theorem}
+\sourcecredit{\cite[results-library 513.89; \path{presentations.tex},
+Theorem \path{sp:thm:sparse-cofactor}]{C6CountingVarieties2026}.
+The statement above uses the original selected degree \(b\) and a
+support bound for that same original cofactor. If only a processed
+cofactor satisfies the support promise, the corrected output is the
+processed cofactor, as in Corollary~\ref{cor:residual-cofactor-recovery}.
+Counterexample~\ref{ce:postprocessed-original-cofactor-output} proves
+that retaining the original degree parameter alone does not justify
+an original-output extension.}
+
+\begin{proof}
+Dehomogenization of a homogeneous polynomial of fixed degree \(b\)
+is injective on its monomials: the missing exponent is
+\(b-\sum_{i=1}^N\alpha_i\). Hence \(H_j=h_j(1,z)\)
+has total degree at most \(b\) and support at most \(R\).
+Choose one explicit field large enough for both
+Lemma~\ref{lem:finite-sparse-interpolation} and the degree
+\(D=N+1+b\). Lemma~\ref{lem:cofactor-line-gcd-oracle}
+constructs the exact oracle for \(P=H_j/H_j(a)\); the interpolation
+lemma recovers its sparse list in the claimed time. This also handles
+\(b=0\) by a constant evaluation.
+
+Choose a nonzero coefficient \(\gamma\) of \(P\). If the
+corresponding coefficient of \(H_j\) is \(c\), then
+\(c\in\mathbb F_p^*\), \(\gamma=c/H_j(a)\), and
+\(P/\gamma=H_j/c\) has all its coefficients in the prime field.
+Homogenizing to degree \(b\) gives \(v=h_j/c\) explicitly.
+Lemma~\ref{lem:cofactor-cartier-extraction} computes \(\alpha\)
+from at most \(R t_j^{p-1}\) term choices. The field size,
+all interpolation and oracle costs, and the final binary exponent
+operations are polynomial in \(L,N+b,R\) for fixed \(p\).
+\end{proof}
+
+\begin{corollary}[One common normalization for a sparse tuple; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0513/2/index.html\#e-counting-varieties-cv-sp-cor-sparse-tuple}{results library~513.91}}]
+\label{cor:sparse-cofactor-tuple}
+If valid total degree and support bounds \(b,R\) apply to every
+cofactor, the full tuple is recoverable, up to a common nonzero
+\(\mathbb F_p\)-scalar, in
+\(\operatorname{poly}_p(L,N+b,R)\) bit time.
+\end{corollary}
+\sourcecredit{\cite[results-library 513.91; \path{presentations.tex},
+Corollary \path{sp:cor:sparse-tuple}]{C6CountingVarieties2026}.}
+
+\begin{proof}
+Apply Theorem~\ref{thm:designated-sparse-cofactor} separately to
+every nonzero row, obtaining \(v_i=\lambda_i h_i\), with
+\(\lambda_i\in\mathbb F_p^*\). Fix one row \(j\).
+The sparse products \(f_jv_i\) and \(f_iv_j\) are nonzero
+and proportional. Read their proportionality constant from any
+nonzero coefficient and verify it on their collected sparse lists.
+Rescale \(v_i\) so that \(f_jv_i=f_iv_j\). The rescaled
+tuple then equals \((\lambda_jh_i)_i\). Each product has at
+most \(t_jR\) or \(t_iR\) term contributions, so all
+comparisons have polynomial cost. Restore zero rows as zero.
+\end{proof}
+
+\begin{theorem}[An unspecified sparse cofactor; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0513/2/index.html\#e-counting-varieties-cv-sp-cor-unspecified-cofactor}{results library~513.90}}]
+\label{thm:unspecified-sparse-cofactor}
+Suppose that some nonzero cofactor, whose index is not supplied,
+has total degree at most \(b\) and support at most \(R\).
+Given these valid bounds and \(0<\varepsilon<1\), a Monte Carlo
+algorithm returns the coherent scalar correctly with probability
+at least \(1-\varepsilon\). Every run, including an unsuccessful
+one, has bit cost
+\[
+ \operatorname{poly}_p(L,N+b,R,\log(1/\varepsilon)).
+\]
+All other cofactor degrees may be arbitrary binary integers.
+\end{theorem}
+\sourcecredit{\cite[results-library 513.90; \path{presentations.tex},
+Corollary \path{sp:cor:unspecified-cofactor}]{C6CountingVarieties2026}.
+The probability estimate below includes the finite random-bit
+implementation.}
+
+\begin{proof}
+Discard zero rows. The eligible rows are those with
+\(0\leq b_i=\deg f_i-(N+1)\leq b\); at least one is a
+promised row. If \(b=0\), every eligible cofactor is constant
+and Theorem~\ref{thm:designated-sparse-cofactor} is deterministic.
+Otherwise choose a common explicit field of size \(q\), large
+enough for the interpolation and line-gcd procedures, and also with
+\(q>4b\). Its size remains polynomial in the displayed parameters.
+For every eligible row, construct the exact oracle
+\[
+ P_i(z)=H_i(z)/H_i(a_i),\qquad F_i(a_i)\ne0.
+\]
+This polynomial has total degree at most \(b_i\) whether or not
+it satisfies the support promise.
+
+Run the bounded interpolation procedure with parameters \(b_i,R\).
+Reject failure, the zero candidate, or any candidate \(C_i\) not
+satisfying \(C_i(a_i)=1\). The procedure already bounds its
+degree and support. Normalize a nonzero coefficient, and require
+every resulting coefficient to lie in \(\mathbb F_p\).
+These are deterministic tests; every promised row passes them and
+returns its exact polynomial. Construct all the surviving candidates
+before drawing random points.
+
+Let \(s\) be the number of nonzero input rows and put
+\[
+ k=\left\lceil\log_2(s/\varepsilon)\right\rceil.
+\]
+For each candidate compare \(C_i\) with its exact oracle at
+\(k\) fresh independent points. To choose one coordinate, take
+\(\lceil\log_2 q\rceil\) random bits, reduce the resulting
+integer modulo \(q\), and use a fixed bijection from
+\(\{0,\ldots,q-1\}\) to the represented field. Every field
+element then has probability at most \(2/q\). All coordinates
+and all tests use independent bits.
+
+A nonzero polynomial of total degree at most \(b\), evaluated
+with independent coordinates whose maximum point probability is
+\(\mu\), vanishes with probability at most \(b\mu\).
+To prove this, write it as a polynomial of degree \(d\) in the
+last variable. The leading coefficient is a nonzero polynomial
+of total degree at most \(b-d\). By induction, its vanishing
+has probability at most \((b-d)\mu\); outside that event,
+there are at most \(d\) roots in the last variable, with total
+probability at most \(d\mu\). The one-variable case is the
+ordinary root bound. Apply this to \(C_i-P_i\). An incorrect
+candidate passes one test with probability at most
+\(2b/q<1/2\), hence all tests with probability at most
+\(2^{-k}\). A union bound over the at most \(s\) candidates
+bounds any false acceptance by \(\varepsilon\).
+
+Return the scalar from the first accepted candidate, after
+homogenizing its prime-field normalization to degree \(b_i\)
+and applying Lemma~\ref{lem:cofactor-cartier-extraction}.
+A promised candidate is exact and always passes, so an accepted
+candidate exists. Outside the false-acceptance event it is a true
+normalized cofactor, and the scalar is correct. The finite loops,
+oracle queries and random-bit count satisfy the asserted bound
+on every run; no rejection sampling is used.
+\end{proof}
+
+\subsection{Individual degrees force polynomial support}
+
+\begin{lemma}[Sparse division by a linear polynomial]
+\label{lem:linear-division-support-bound}
+Let \(v=\ell u\) in a polynomial ring in \(N\geq1\)
+variables over a field, where \(\ell\ne0\) has degree at
+most one. Suppose every individual degree of \(u\) is at
+most \(b\). Then
+\[
+ \#\operatorname{supp}(u)
+ \leq (b+1)(N+1)^b\#\operatorname{supp}(v).
+\]
+\end{lemma}
+
+\begin{proof}
+If \(\ell\) is constant, division does not change support.
+Otherwise choose a variable \(y\) with nonzero coefficient and
+write \(\ell=a y+\ell_0\), with \(a\ne0\) and
+\(\ell_0\) independent of \(y\). Put
+\(u=\sum_{j=0}^m u_jy^j\), where \(m\leq b\).
+Descending coefficient comparison gives
+\[
+ u_j=a^{-1}v_{j+1}-a^{-1}\ell_0u_{j+1}
+ \quad(0\leq j\leq m),\qquad u_{m+1}=0,
+\]
+where \(v_j\) denotes the coefficient of \(y^j\) in
+\(v\). Thus each monomial of a coefficient \(v_{j+1}\)
+can contribute only through multiplication by powers
+\(\ell_0^r\), \(0\leq r\leq b\), to at most
+\(b+1\) of the output coefficients. The affine linear
+polynomial \(\ell_0\) has at most \(N\) terms, so
+\(\ell_0^r\) has at most \((N+1)^b\) terms for these
+values of \(r\), including \(r=0\). Counting contributions
+before any cancellation proves the bound.
+\end{proof}
+
+\begin{proposition}[A support bound for every bounded-individual-degree cofactor]
+\label{prop:individual-cofactor-support-bound}
+Under the principal geometric hypotheses, suppose
+\(\deg_{x_j}h_i\leq b\) for all \(i,j\). Define
+\[
+ A=(b+1)(N+1)^b,\qquad
+ C=\binom{N+b+1}{b+1}.
+\]
+For every nonzero input row,
+\begin{equation}
+ \#\operatorname{supp}(h_i)
+ \leq t_i(1+AC)^{b+1}.
+ \label{eq:individual-cofactor-support-bound}
+\end{equation}
+For fixed \(b\), this is polynomial in \(N,t_i\).
+\end{proposition}
+
+\begin{proof}
+Fix a row and write it as \(f=gh\). Regard these as polynomials
+in \(x_0\) over \(k[x_1,\ldots,x_N]\), and put
+\[
+ d=\deg_{x_0}g\in\{N,N+1\},\qquad
+ m=\deg_{x_0}h\leq b,
+\]
+using \eqref{eq:cofactor-coordinate-degree}. Write
+\(g=\sum g_\nu x_0^\nu\),
+\(h=\sum u_\nu x_0^\nu\) and
+\(f=\sum v_\nu x_0^\nu\). The leading coefficient
+\(g_d\) is a nonzero constant or a homogeneous linear
+polynomial: its degree in the remaining variables is
+\(N+1-d\in\{0,1\}\). This is the special geometric
+feature needed for the estimate.
+
+For \(0\leq a\leq m\), coefficient comparison at
+\(x_0^{d+m-a}\) gives
+\begin{equation}
+ g_d u_{m-a}
+ =v_{d+m-a}-\sum_{\nu=1}^a g_{d-\nu}u_{m-a+\nu},
+ \label{eq:individual-cofactor-recursion}
+\end{equation}
+with missing coefficients interpreted as zero. Each
+\(g_{d-\nu}\) appearing here has total degree
+\(N+1-d+\nu\leq b+1\) in \(N\) variables, so its support
+has size at most \(C\). Each \(u_j\) has every individual
+degree at most \(b\). Put
+\[
+ s_a=\#\operatorname{supp}(u_{m-a}),\qquad
+ S_a=\sum_{j=0}^a s_j,\qquad S_{-1}=0,
+ \qquad t=\#\operatorname{supp}(f).
+\]
+The right side of \eqref{eq:individual-cofactor-recursion}
+has support at most \(t+C S_{a-1}\). Applying
+Lemma~\ref{lem:linear-division-support-bound} to division by
+\(g_d\) yields
+\[
+ s_a\leq A(t+C S_{a-1}),\qquad
+ S_a\leq At+(1+AC)S_{a-1}.
+\]
+Iteration gives
+\[
+ S_m\leq\frac{t}{C}\bigl((1+AC)^{m+1}-1\bigr)
+ \leq t(1+AC)^{b+1}.
+\]
+The distinct powers of \(x_0\) have disjoint support, so
+\(S_m=\#\operatorname{supp}(h)\). This proves the estimate.
+The coefficients of \(g\) in this proof are used only to
+establish a bound; the recovery algorithm need not compute them.
+\end{proof}
+
+\begin{theorem}[Recovery with bounded individual cofactor degrees; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0513/2/index.html\#e-counting-varieties-cv-sp-thm-individual-cofactors}{results library~513.97}}]
+\label{thm:individual-degree-cofactor-recovery}
+Fix \(p\) and \(b\geq0\). Under the principal geometric
+hypotheses, assume \(\deg_{x_j}h_i\leq b\) for all \(i,j\).
+The full cofactor tuple, up to one common nonzero
+\(\mathbb F_p\)-scalar, and the coherent scalar are computable
+deterministically in polynomial sparse-bit time. In particular
+the weaker bound
+\[
+ \exp\bigl(O_{p,b}((\log(L+2))^2)\bigr)
+\]
+holds. No support bound on the unknown cofactors is supplied,
+and \(g\) is not expanded. The hypotheses hold in particular
+if the displayed rows satisfy
+\(\deg_{x_j}f_i\leq N+b\) for every \(i,j\).
+\end{theorem}
+\sourcecredit{The archived quasipolynomial statement is
+\cite[results-library 513.97; \path{presentations.tex},
+Theorem \path{sp:thm:individual-cofactors}]{C6CountingVarieties2026}.
+The polynomial bound here follows from the preceding leading-coefficient
+support estimate and does not require the factor-list algorithm
+invoked in the archived proof. The individual-degree bounds in this
+theorem concern the original cofactors. The source's additional
+extension allowing these bounds only after preprocessing cannot retain
+the original tuple as explicit output; see
+Counterexample~\ref{ce:postprocessed-original-cofactor-output} and the
+correct residual refinement in
+Corollary~\ref{cor:residual-cofactor-recovery}.}
+
+\begin{proof}
+Every cofactor has total degree at most \(b(N+1)\). By
+Proposition~\ref{prop:individual-cofactor-support-bound}, a valid
+common support bound is
+\[
+ R=\max_i t_i(1+AC)^{b+1}.
+\]
+For fixed \(b\), both this bound and \(b(N+1)\) are
+polynomial in \(L\), since \(N+1\leq L\).
+Apply Corollary~\ref{cor:sparse-cofactor-tuple} with these
+numerical bounds and then
+Lemma~\ref{lem:cofactor-cartier-extraction}. All field sizes,
+interpolation loops and explicit outputs have polynomial size.
+Finally, degrees in \(x_j\) add in the product \(gh_i\),
+and \(\deg_{x_j}g\geq N\); hence the displayed input
+condition implies \(\deg_{x_j}h_i\leq b\).
+\end{proof}
+
+\begin{remark}[The original and processed cofactor lists]
+\label{rem:residual-cofactor-output}
+Keep \(f_i\) for the original input rows. Write \(\widetilde f_i\)
+for the rows obtained by the allowed monomial-content, whole-power
+and rank-one digit operations, and put
+\[
+ \widetilde h_i=\widetilde f_i/g,\qquad
+ \widetilde b_i=\deg\widetilde f_i-(N+1).
+\]
+The two named cofactor lists need not have comparable explicit
+support sizes. The operations preserve the saturated hypersurface,
+so both lists have the same coherent scalar. The following
+corollary specifies the valid recovery guarantees with separate
+symbols for the two outputs.
+
+For a coordinate-content division alone, the original cofactors
+can also be restored without increasing support. Indeed no
+coordinate divides the geometrically integral polynomial \(g\)
+of degree greater than one. If \(f_i=m_i f'_i\) with
+\(m_i\) a monomial, then \(f'_i=g h'_i\) and
+\(h_i=m_i h'_i\). Multiplication by \(m_i\) is a translation
+of exponent vectors. Moreover the new row ideal contains the
+old one and remains contained in \((g)\); its saturation is
+therefore still \((g)\).
+
+For a whole-power operation \(f_i=a_i^{p^r}\), the primeness
+of \((g)\) implies \(a_i\in(g)\). Replacing the row by
+\(a_i\) again enlarges the row ideal inside \((g)\), so
+preserves its saturation. Sparse Frobenius roots over
+\(\mathbb F_p\) divide every exponent by \(p^r\) and do
+not increase support. More generally, the rank-one digit operation
+of Lemma~\ref{c6sparse:constants-digits} replaces a row
+\(UV^{p^r}\) by \(UV\). It preserves the same saturation:
+\((UV)^{p^r}=U^{p^r-1}(UV^{p^r})\in(g)\) and
+radicality give \(UV\in(g)\), while the old row is a multiple
+of the new one. That lemma proves homogeneity, nonincrease of
+support and polynomial sparse-bit iteration for the full operation.
+Thus all the preprocessing operations in the archived statements
+are included, and the processed list has length polynomial in the
+original sparse input length \(L\).
+\end{remark}
+
+\begin{corollary}[Correct recovery guarantees after preprocessing]
+\label{cor:residual-cofactor-recovery}
+Use the notation of Remark~\ref{rem:residual-cofactor-output}.
+The following deterministic statements hold.
+\begin{enumerate}[label=(\roman*)]
+\item For fixed \(p,B\), if every \(\widetilde b_i\leq B\),
+the processed cofactor tuple \((\widetilde h_i)\), up to a common
+nonzero prime-field scalar, and the coherent scalar are computable
+in polynomial bit time in \(L\).
+\item For fixed \(p\), designate a nonzero processed row
+\(\widetilde f_j\), and supply a valid support bound \(R\)
+for \(\widetilde h_j\). The processed cofactor
+\(\widetilde h_j\), up to a nonzero prime-field scalar, and
+the coherent scalar are computable in
+\(\operatorname{poly}_p(L,N+\widetilde b_j,R)\) bit operations.
+The selected row, its degree and the support promise refer to
+this same processed cofactor.
+\item For fixed \(p,b\), if every individual degree of every
+\(\widetilde h_i\) is at most \(b\), the processed tuple,
+up to one common nonzero prime-field scalar, and the coherent
+scalar are computable in polynomial bit time in \(L\).
+\end{enumerate}
+If the preprocessing used only monomial-content division, the
+corresponding original cofactors can also be restored with the
+same bounds. For unrestricted whole-power preprocessing, no
+original-output guarantee is asserted by these residual promises.
+\end{corollary}
+\sourcecredit{These are the precise residual refinements of the
+postprocessing extensions in
+\cite[results-library 513.82, 513.89 and 513.97]{C6CountingVarieties2026}.
+The original unprocessed statements remain
+Theorems~\ref{thm:bounded-total-cofactor-recovery},
+\ref{thm:designated-sparse-cofactor} and
+\ref{thm:individual-degree-cofactor-recovery}.}
+
+\begin{proof}
+The preceding remark proves that the processed list satisfies
+the same geometric principal-saturation promise and is obtained
+in polynomial sparse-bit time. Apply the respective unprocessed
+theorem to that list, using its own degree and support parameters.
+The list length is polynomial in \(L\), so all displayed bounds
+follow. The scalar is unchanged because \(g\) is unchanged.
+Under monomial-content division alone, the retained identity
+\(h_i=m_i\widetilde h_i\) restores original outputs by a
+translation of binary exponent vectors, with no increase of
+support. If \(R\) instead bounds an original selected cofactor
+and \(b=\deg f_j-(N+1)\) is its original degree, one can
+apply Theorem~\ref{thm:designated-sparse-cofactor} directly to
+the original list; that separate original-output statement also
+remains valid.
+\end{proof}
+
+\begin{counterexample}[Residual bounds do not control original cofactor output]
+\label{ce:postprocessed-original-cofactor-output}
+\label{cx:whole-power-original-cofactor-size}
+The following explicit-original-output extensions are false.
+\begin{enumerate}[label=(\roman*)]
+\item A fixed total-degree bound on every processed cofactor
+does not give polynomial-time explicit recovery of the original
+tuple. A fixed individual-degree bound on every processed
+cofactor does not give
+\(\exp(O((\log(L+2))^2))\)-time explicit recovery of that tuple.
+Both failures occur with fixed \(p=2,N=2\) and constant
+processed cofactors.
+\item A support bound \(R\) on a designated processed
+cofactor does not give
+\(\operatorname{poly}_p(L,N+b,R)\)-time explicit recovery
+of its named original cofactor, even when
+\(b=\deg f_j-(N+1)\) is retained as the original numerical
+degree excess. This failure occurs with \(p=2\), \(R=1\),
+and original \(b\) polynomially bounded in \(L\).
+\end{enumerate}
+\end{counterexample}
+\sourcecredit{The first assertion corrects the literal original-tuple
+postprocessing clauses of
+\cite[results-library 513.82 and 513.97; \path{presentations.tex},
+Theorems \path{sp:thm:bounded-cofactors} and
+\path{sp:thm:individual-cofactors}]{C6CountingVarieties2026}.
+The second corrects the corresponding original-selected-output
+reading of results-library 513.89, Theorem
+\path{sp:thm:sparse-cofactor}, in the same source.
+The referenced preprocessing lemma allows whole Frobenius roots;
+its preceding recovery paragraph moves the hypotheses after
+preprocessing without explicitly renaming the output rows.
+The valid unprocessed statements are preserved above, and
+Corollary~\ref{cor:residual-cofactor-recovery} gives the correct
+processed outputs. The scalar conclusions are unaffected.}
+
+\begin{proof}
+\par\medskip\noindent\textbf{Fixed dimension: the two tuple-output clauses.}
+Over \(\mathbb F_2\), let
+\[
+ g=x_0^3+x_1^3+x_2^3,
+ \qquad
+ (f_1,f_2,f_3,f_4)=
+ (g^{2^r},x_0g,x_1g,x_2g),\qquad r\geq1.
+\]
+The three partial derivatives of \(g\) are
+\(x_0^2,x_1^2,x_2^2\), so its projective plane cubic is
+geometrically smooth. A reducible plane cubic over an algebraically
+closed field has intersecting positive-degree components and is
+singular at an intersection; hence this cubic is geometrically
+integral. Since \(g^{2^r-1}\in\mathfrak m\), the row ideal
+is \(g\mathfrak m\), whose saturation is \((g)\).
+
+The first input has only three monomials, and its binary exponents
+have length \(O(r)\); the remaining rows have fixed size.
+Coordinate division sends the last three rows to \(g\), and
+whole-power division sends the first row to \(g\). All residual
+cofactors are constants. The original first cofactor is nevertheless
+\[
+ g^{2^r-1}=
+ \prod_{\ell=0}^{r-1}
+ \bigl(x_0^{3\cdot2^\ell}+x_1^{3\cdot2^\ell}
+                         +x_2^{3\cdot2^\ell}\bigr).
+\]
+Each of the \(r\) factors offers three choices. The resulting
+exponent triples are distinct: after dividing each exponent by
+three, their binary digits record which coordinate received each
+index \(\ell\). Thus the support has exactly \(3^r\)
+monomials. Here \(L=O(r)\), while every processed cofactor
+has total degree and individual degrees zero. Explicitly
+printing even the first original cofactor takes at least
+\(3^r\) output symbols. This exceeds every polynomial in
+\(L\) and every bound
+\(\exp(O((\log(L+2))^2))\). A nonzero scalar normalization
+does not change support. This proves both failures in (i),
+already at the residual bounds \(B=b=0\).
+
+\par\medskip\noindent\textbf{Varying dimension: retaining the original degree does not suffice.}
+The preceding fixed-dimensional family is not by itself a
+contradiction to a bound polynomial in the original numerical
+degree: its first original excess is exponential in \(r\).
+For (ii), instead put
+\[
+ Q=2^r,\qquad N=Q,\qquad n=Q+1,\qquad
+ g=\sum_{j=0}^{Q}x_j^{Q+1},\qquad r\geq1,
+\]
+and supply the two original rows
+\[
+ f_1=g^Q,\qquad f_2=g,
+\]
+with selected index \(j=1\). Their ideal is already \((g)\).
+The homogeneous degree of \(g\) is \(Q+1=N+1\), and in
+characteristic two its partial derivatives are \(x_j^Q\).
+They have no common projective zero, proving geometric smoothness.
+Because \(N\geq2\), any factorization into positive-degree
+homogeneous factors would give intersecting projective components
+and hence a singular point. Thus the hypersurface is geometrically
+integral and has positive dimension.
+
+The Frobenius identity gives
+\[
+ f_1=\sum_{j=0}^{Q}x_j^{(Q+1)Q}.
+\]
+Each of the two supplied rows has \(Q+1\) terms. The variable
+indices and nonzero exponents have \(O(r)\) bits. Even if
+one writes a complete exponent vector for every term, the
+total input length is \(L=O(rQ^2)\); with sparse coordinate
+indices it is smaller. Conversely, the input contains
+\(Q+1\) distinct terms, so \(L\geq Q+1\). The original
+degree parameter is
+\[
+ b=\deg f_1-(N+1)=(Q+1)(Q-1)=Q^2-1,
+ \qquad N+b=Q^2+Q-1.
+\]
+In particular \(b\leq L^2\).
+
+Whole-power preprocessing replaces \(f_1\) by \(g\)
+and leaves the second row \(g\). The processed selected
+cofactor is one, with support bound \(R=1\) and degree
+excess \(\widetilde b_1=0\). The named original selected
+cofactor is
+\[
+ h_1=g^{Q-1}
+ =\prod_{\ell=0}^{r-1}
+   \left(\sum_{j=0}^{Q}x_j^{(Q+1)2^\ell}\right).
+\]
+There are \((Q+1)^r\) term selections in this product,
+and they give distinct exponent vectors. To see this, divide
+every resulting exponent by \(Q+1\). Its binary digits
+specify exactly which indices \(\ell\) were assigned to
+that variable. These digit sets are disjoint and partition
+\(\{0,\ldots,r-1\}\), so the exponent vector recovers
+the term selection uniquely. Every coefficient is therefore
+one, with no cancellation, and
+\[
+ \#\operatorname{supp}(h_1)=(Q+1)^r\geq2^{r^2}.
+\]
+For any fixed polynomial bound in \(L,N+b,R\), the
+preceding parameter estimates give a bound of the form
+\(r^{O(1)}2^{O(r)}\), since \(R=1\). It is eventually
+smaller than \(2^{r^2}\). Such a running-time bound cannot
+even write the required sparse list. This refutes the
+original-output extension while retaining the original
+numerical \(b\). It also refutes that extension if one
+rebinds \(b\) to the still smaller processed degree.
+
+Both examples concern explicit sparse-list output. They do
+not assert that a short factored expression for an original
+cofactor is impossible. They also leave intact the original
+support-promised theorem, whose \(R\) must bound the
+original cofactor itself, and the scalar-only conclusion:
+the saturated equation remains \(g\) throughout.
+\end{proof}
+
+\subsection{Actual and supplied linear prefixes}
+
+The supplied formulations also credit the earlier methods of Saha,
+Saptharishi and Saxena
+\citep[Theorem~6.3, p.~23; Theorem~6.5, p.~26, author version]{C7SahaSaptharishiSaxena2013};
+the present proofs use the already proved Raz--Shpilka restriction
+construction in Lemma~\ref{c6sat:linear-restriction}
+\citep[\S2.2, Claim~3 and Theorem~4]{C6RazShpilka2005}, while the
+additional inspection of Saha, Saptharishi and Saxena is confined to
+those two statements, without a new audit of their proofs or algorithms.
+
+For the remaining statements, let
+\(S=\mathbb F_p[x_0,\ldots,x_N]\), and let
+\(K=(u_1,\ldots,u_m)\) be a sparse homogeneous ideal with
+\(K:\mathfrak m^\infty=I_X\). The scheme
+\(X\subset\mathbb P^N_{\mathbb F_p}\) is smooth,
+geometrically integral, and a global complete intersection of
+codimension \(c\), with positive minimal defining degrees
+summing to \(N+1\). Its dimension \(n=N-c\) is positive.
+These are the geometric saturation hypotheses of
+Theorem~\ref{c6sat:bounded-gap}. The parameters \(p,c,E\)
+are fixed, with \(c\geq2\), \(E\geq0\).
+
+\begin{corollary}[A linear prefix in the actual ideal; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0513/2/index.html\#e-counting-varieties-cv-sci-thm-linear-prefix}{results library~513.86}}]
+\label{cor:actual-ideal-linear-prefix}
+Suppose
+\[
+ \dim_{\mathbb F_p}K_1=c-1,
+\]
+and, after some finite scalar extension, the actual ideal \(K\)
+contains a homogeneous regular sequence of length \(c\) and
+degree sum at most \(N+1+E\). Then the coherent Frobenius
+scalar is computable in deterministic polynomial sparse-bit time.
+No regular tuple, projection centre or protected coordinate set
+is supplied. The linear forms may involve every coordinate,
+and the other input degrees may be arbitrary binary integers.
+\end{corollary}
+\sourcecredit{\cite[results-library 513.86; \path{saturation\_ci.tex},
+Theorem \path{sci:thm:linear-prefix}]{C6CountingVarieties2026}.
+This is the actual-ideal consequence of
+Corollary~\ref{c6sat:certified-linear}. Its hypotheses concern \(K\)
+itself, whereas that corollary permits the corresponding processed
+ideal. The deterministic restriction method used in the corollary
+has the row-space construction of
+\cite[Section~2.2, Claim~3 and Theorem~4]{C6RazShpilka2005}
+as its human method source.}
+
+\begin{proof}
+The degree-one part of \(I_X\) has dimension at most \(c-1\).
+Indeed a minimal homogeneous complete-intersection generating
+sequence has length \(c\). If all its members had degree one,
+their degree sum would be \(c\), contrary to
+\(N+1>c\). Its degree-one generators span \((I_X)_1\).
+Since \(K_1\subseteq(I_X)_1\) already has dimension \(c-1\),
+it follows that
+\[
+ K_1=(I_X)_1.
+\]
+Let \(K^\circ\) be the correctly protected processed ideal in
+Corollary~\ref{c6sat:certified-linear}. The safety assertion for
+the true protected set gives
+\[
+ K\subseteq K^\circ\subseteq I_X,
+ \qquad (K^\circ:\mathfrak m^\infty)=I_X.
+\]
+Consequently \((K^\circ)_1=K_1=(I_X)_1\), of dimension
+\(c-1\). The promised regular sequence in \(K\) remains
+in \(K^\circ\) after the same scalar extension, and keeps
+its degree sum. Every hypothesis of
+Corollary~\ref{c6sat:certified-linear} therefore holds for the
+true protected set. That corollary constructs and certifies the
+necessary data without a supplied protected set, and returns
+the original prime-field scalar with the stated bit bound.
+The implication uses inclusion of the actual ideal into the
+processed ideal; it does not identify their regular-sequence
+promises in the reverse direction.
+\end{proof}
+
+\begin{theorem}[A supplied factored linear prefix; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0513/2/index.html\#e-counting-varieties-cv-sci-thm-factored-prefix}{results library~513.88}}]
+\label{thm:supplied-factored-linear-prefix}
+Suppose distinct supplied indices designate original input rows
+\(f_1,\ldots,f_c\) forming a homogeneous regular sequence with
+\[
+ \sum_{i=1}^c d_i=N+1+e,\qquad d_i=\deg f_i,
+ \qquad 0\leq e\leq E.
+\]
+For every \(i<c\), also supply a promised exact factorization
+\[
+ f_i=a_i\prod_{t=1}^{s_i}L_{it}^{m_{it}},
+ \qquad a_i\in\mathbb F_p^*,\qquad m_{it}\geq1,
+\]
+where each nonzero homogeneous linear form is given by its
+coefficient vector over \(\mathbb F_p\), and multiplicities
+are given in binary. Repeated factors are allowed. Then the
+coherent Frobenius scalar is computable in deterministic
+polynomial sparse-bit time, including the supplied data in the
+input length. No centre, colon generator, or linear form
+belonging to \(K\) is supplied. No factorization algorithm or
+verification of the promised factorization identities is required.
+All other input degrees may be arbitrary binary integers.
+\end{theorem}
+\sourcecredit{\cite[results-library 513.88; \path{saturation\_ci.tex},
+Theorem \path{sci:thm:factored-prefix}]{C6CountingVarieties2026}.
+The proof uses the already established ordered row-space restriction
+test, Lemma~\ref{c6sat:linear-restriction}, whose method credit
+is \cite[Section~2.2, Claim~3 and Theorem~4]{C6RazShpilka2005}.
+The determinant line and its Cartier action are
+Lemma~\ref{c6sat:annihilator-trace}; its human inputs are the
+regular-sequence determinant theorem
+\cite[Theorem~11 and Corollary~12]{C6CoquandTete2018}
+and Katz's coefficient calculation
+\cite[pp.~35--36]{C6Katz1972}.}
+
+\begin{proof}
+Put \(r=c-1\) and \(\delta=d_c\). Choose one listed
+linear factor from each of the first \(r\) rows. Let
+\(\eta\) run through these choices, retaining duplicates,
+and denote the corresponding forms by
+\(L_{\eta,1},\ldots,L_{\eta,r}\). The number of choices is
+\[
+ M=\prod_{i=1}^r s_i
+ \leq\prod_{i=1}^r d_i\leq(N+1+E)^r.
+\]
+For every \(\eta\), the selected forms are independent.
+Their ideal contains the regular prefix
+\((f_1,\ldots,f_r)\), of height \(r\), and itself has
+height at most \(r\). Its height and linear rank are therefore
+exactly \(r\). Moreover \(f_c\) is not in this linear ideal:
+otherwise the full regular tuple would lie in an ideal of
+height \(r<c\). Thus
+\[
+ W_\eta=\bigcap_{i=1}^r\ker L_{\eta,i},\qquad
+ f_c|_{W_\eta}\ne0.
+\]
+None of the individual factors is asserted to belong to \(K\).
+
+Choose an explicit field \(k/\mathbb F_p\) with
+\begin{equation}
+ q=|k|>\max\{Mc\delta,E\}.
+ \label{eq:factored-prefix-common-field}
+\end{equation}
+The least suitable power of \(p\) is polynomial in the input
+length at fixed \(p,c,E\), and can be constructed by the
+irreducible-polynomial search described in
+Lemma~\ref{lem:finite-sparse-interpolation}. This field has
+enough elements for both the centre searches and the final
+\((e+1)\)-node residual interpolation grid. No congruence
+condition on \([k:\mathbb F_p]\) will be needed.
+
+\par\medskip\noindent\textbf{A separate good centre for each component.}
+Lemma~\ref{c6sat:linear-restriction}, applied to the fixed
+\(r\) independent linear forms and the explicit sparse
+polynomial \(f_c\) of degree \(\delta\), finds
+\(w_\eta\in W_\eta(k)\) with \(f_c(w_\eta)\ne0\).
+Its constructive assertion applies because \(q>\delta\).
+To recall why its cost is numerical only in \(\delta\),
+row reduction expresses \(r\) pivot coordinates as linear
+forms in free coordinates. Each restricted input term becomes
+a coordinate monomial times at most \(r\) linear powers.
+The ordered coefficient-matrix representation has width at most
+\(t_c(\delta+1)^r\); coefficient-row spaces determine
+nonzeroness by Gaussian elimination. Successive specialization
+among \(\delta+1\) values preserves a nonzero restriction.
+This is the complete characteristic-independent procedure proved
+in that lemma, and no unrestricted-degree row enters it.
+
+Choose vectors \(v_{\eta,1},\ldots,v_{\eta,r}\) such that
+\(L_{\eta,i}(v_{\eta,j})=\delta_{ij}\), and put
+\[
+ U_\eta=[v_{\eta,1}\ \cdots\ v_{\eta,r}\ w_\eta].
+\]
+These columns are independent. In the corresponding \(c\)
+variables the selected linear forms become the first \(r\)
+coordinate functions, and the final polynomial restricts on
+their common zero to a nonzero multiple of the last coordinate
+to power \(\delta\).
+
+\par\medskip\noindent\textbf{Homogeneous certificates and a common centre.}
+For a variable \((N+1)\times c\) matrix \(U\), let
+\(A_\eta(U)\) be the \(r\times c\) matrix obtained by
+applying the selected linear forms to its columns. Let
+\(\kappa_\eta(U)\) be its alternating maximal-minor vector.
+Laplace expansion gives
+\(A_\eta(U)\kappa_\eta(U)=0\). Define
+\[
+ B_\eta(U)=f_c\bigl(U\kappa_\eta(U)\bigr).
+\]
+Every entry of \(\kappa_\eta\) is homogeneous of degree
+\(r\) in the entries of \(U\), so \(B_\eta\) is
+homogeneous of degree \(c\delta\). At \(U_\eta\),
+the matrix \(A_\eta\) is \([I_r\ 0]\); consequently
+\(B_\eta(U_\eta)\) is a nonzero scalar multiple of
+\(f_c(w_\eta)\). The certificate is a nonzero polynomial.
+It is evaluated by small determinants and the original sparse
+\(f_c\); its dense expansion is never formed.
+
+Order the choices as \(1,\ldots,M\). Start with \(U=U_1\).
+Suppose \(B_i(U)\ne0\) for \(i<j\), and consider
+\(U(t)=U+tU_j\). For every \(i<j\), the polynomial
+\(B_i(U(t))\) has a nonzero constant term. The new
+polynomial \(B_j(U(t))\) has nonzero leading coefficient
+\(B_j(U_j)\), by homogeneity. Their product is therefore
+a nonzero univariate polynomial of degree at most
+\(jc\delta\). Testing \(jc\delta+1\) distinct field
+elements finds a value for which all \(j\) certificates
+are nonzero. This is possible by
+\eqref{eq:factored-prefix-common-field}. Induction constructs
+one matrix \(U\) with every \(B_\eta(U)\ne0\), in a
+polynomial number of evaluations and field operations.
+
+For each \(\eta\), nonvanishing implies
+\(\kappa_\eta(U)\ne0\), hence
+\(\operatorname{rank}A_\eta(U)=r\). It also implies
+\(\operatorname{rank}U=c\). Indeed, if the latter rank
+were \(r\), its kernel and that of \(A_\eta(U)\) would
+both be the same one-dimensional subspace; then
+\(U\kappa_\eta(U)=0\), a contradiction. Rank below
+\(r\) is already excluded. Thus the restrictions of
+\(L_{\eta,1},\ldots,L_{\eta,r},f_c\) to the column
+space of \(U\) have no nonzero common zero even over the
+algebraic closure: a vector killed by the first \(r\)
+forms is a scalar multiple of \(\kappa_\eta(U)\),
+on which the last form is nonzero unless that scalar is zero.
+
+At a common geometric zero of the original first \(r\)
+restricted equations, one listed factor from each product
+vanishes. It gives one of these choices \(\eta\).
+The last paragraph therefore shows that
+\(f_1(Uz),\ldots,f_c(Uz)\) have no nonzero common zero.
+This is a good centre for the original tuple. Repeated factors
+and their multiplicities have been ignored only in this
+set-theoretic centre argument; all subsequent algebras use the
+original equations and multiplicities.
+
+\par\medskip\noindent\textbf{The residual line and the prime-field scalar.}
+Put \(J=(f_1,\ldots,f_c)\). Complete \(U\) to an
+invertible coordinate matrix \([U\ V]\), with
+\(x=Uz+Vt\), where \(t\) has \(n+1\) coordinates.
+Lemma~\ref{c6sat:fibres} makes \(S_k/J\) a graded free
+\(k[t]\)-module of rank
+\[
+ \Delta=\prod_{i=1}^c d_i\leq(N+1+E)^c,
+\]
+with a computable basis and multiplication matrices. The same
+statement holds on each affine fibre, including nonreduced
+fibres. Choose \(e+1\) distinct field elements
+\(\theta_0,\ldots,\theta_e\), and use the points
+\[
+ t=(1,\theta_{\nu_1},\ldots,\theta_{\nu_n}),
+ \qquad \nu_i\geq0,\quad \sum_i\nu_i\leq e.
+\]
+There are \(\binom{n+e}{e}\) such points. The numerical
+bound in \eqref{eq:factored-prefix-common-field} guarantees
+that the nodes exist.
+
+Lemma~\ref{c6sat:residual-grid} says that the intersection
+of the linear kernels expressing annihilation of all the
+original rows in these finite fibre algebras is exactly
+\[
+ (J:K)_e\subseteq S_e.
+\]
+Its proof uses the degree-\(e\) Newton interpolation grid
+in the free residual module; it is valid with nilpotents in
+the fibres. There are \(\binom{N+e}{e}\) coefficient
+unknowns. Every other original row acts in a fibre only by
+binary powers of its coordinate multiplication matrices, so
+its possibly enormous numerical degree is not used as a
+dimension bound. The determinant-colon identity gives
+\[
+ J:K=J:I_X,\qquad ((J:K)/J)_e\text{ is a line}.
+\]
+
+All of \(J,K\) are defined over \(\mathbb F_p\).
+Choose over \(\mathbb F_p\) a linear complement of
+\(J_e\) in \(S_e\). Project a nonzero recovered class
+to that complement and normalize one nonzero coordinate
+to one. The line is defined over the prime field, so its
+Frobenius transform is the same line. Uniqueness of this
+normalization forces every coordinate of the representative
+\(q_0\) to be fixed by Frobenius and thus to belong to
+\(\mathbb F_p\). In equivalent computational terms,
+one may expand the extension-field kernel equations in a
+prime-field basis, solve with unknown coefficients in
+\(\mathbb F_p\), and select a vector outside \(J_e\).
+
+Finally the Cartier formula of
+Lemma~\ref{c6sat:annihilator-trace} gives
+\[
+ \mathcal T\left(q_0\prod_{i=1}^c f_i^{p-1}\right)
+ \equiv\alpha q_0\pmod{J_e}.
+\]
+The operator is the prime-field Cartier operator, and
+\(q_0\) represents the canonical determinant line;
+therefore \(\alpha\) is the original coherent
+Frobenius scalar. No norm or extension-degree ambiguity
+remains. Compute the displayed operator by enumerating
+terms of the degree-\(e\) representative and fixed
+\((p-1)\)-tuples from the \(c\) supplied sparse rows,
+then reducing modulo \(J_e\) by linear algebra.
+
+All steps have polynomial sparse-bit cost. The number
+\(M\) of components, the numerical degrees
+\(\delta\leq N-c+2+E\), the certificate search,
+the field size, the fibre dimensions, the grid and the
+degree-\(e\) coefficient space are polynomial for fixed
+\(p,c,E\). Every coordinate occurs in the original sparse
+list: if one were absent, its coordinate vertex would belong
+to \(X\), and only the degree-one rows could have nonzero
+linear parts there. Their rank is at most \(c-1\), because
+the minimal complete-intersection degrees sum to \(N+1>c\).
+The tangent dimension would then be at least \(N-c+1\),
+contradicting smoothness. Thus \(N+1\) is bounded by the
+total input length even with sparse coordinate indexing. Unrestricted
+binary degrees enter only through modular powering in
+the finite algebras. This proves the assertion.
+\end{proof}

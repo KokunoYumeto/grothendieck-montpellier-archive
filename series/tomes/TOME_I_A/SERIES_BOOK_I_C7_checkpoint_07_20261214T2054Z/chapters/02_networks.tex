@@ -1,0 +1,838 @@
+\chapter{Schemes and their local-ring networks}
+\label{ch:local-ring-networks}
+\label{chap:networks}
+\noindent\textit{Methods: detection by finitely many localizations, Noetherian topology, and gluing from stalks.}
+
+\section{Reconstructing a morphism}
+
+Grothendieck's \emph{R\'eseaux d'anneaux locaux}, Montpellier cote~42,
+folios~1--6 (scans~2--7), asks which scheme data survive when the
+open sets are omitted. The finite-affine-cover condition below recovers
+continuity as well as the map of structure sheaves. The algebraic
+reconstruction of sections is Ferrand's Proposition~3 in
+\emph{On the inverse limit of localizations} (February 2004), p.~3;
+its Noetherian finite-module case is also Held, \emph{An alternative
+model for coherent sheaves over Noetherian schemes} (2025), Lemma~4.1.
+The statements below assemble that human localization method with the
+topological argument; they do not impose separation on the target.
+
+\hispassage{A42_NETWORK_GERMS}
+
+Write \(x\rightsquigarrow z\) if \(z\) is a specialization of \(x\).
+A local-ring network over \(S\) from \(X\) to \(Y\) is a point map
+\(\phi:|X|\to|Y|\) over \(|S|\), preserving specialization, together
+with local homomorphisms
+\[
+ \alpha_x:\mathcal O_{Y,\phi(x)}\longrightarrow\mathcal O_{X,x}
+\]
+commuting with the maps from the base and with all generization maps.
+Continuity is not part of this definition. Set
+\[
+ R(U)=\varprojlim_{u\in U}\mathcal O_{U,u},
+\]
+where the limit means compatible families for the generization maps.
+
+\begin{lemma}[Automatic continuity; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-lemma-network-automatic-continuity}{results library~182.7}}]
+\label{lem:network-continuity}
+Suppose that \(|X|\) is locally Noetherian. If a local-ring network
+\(\phi:X\to Y\) has the property that every point of \(X\) has an
+open neighborhood whose image lies in finitely many affine opens of
+\(Y\), then its point map is continuous.
+\end{lemma}
+\paragraph{Proof idea.}
+A nonzero rational function on a reduced irreducible closed subset
+cannot vanish on a dense set. Finitely many target charts let this
+observation detect the closure of the inverse image of a closed set.
+\begin{proof}
+Fix \(x\) and an open \(W\subset Y\) containing \(\phi(x)\).
+Choose a Noetherian open neighborhood \(U\) whose image lies in
+\(V_1\cup\cdots\cup V_r\), with \(V_i=\operatorname{Spec}B_i\).
+Put \(E=U\setminus\phi^{-1}(W)\) and
+\(E_i=E\cap\phi^{-1}(V_i)\). If \(x\in\overline E\), finiteness
+gives an \(i\) with \(x\in\overline{E_i}\). Take an irreducible
+component \(T\) of \(\overline{E_i}\) containing \(x\), with its
+reduced structure and generic point \(\eta\). The set
+\(E_i\cap T\) is dense in \(T\): remove the other finitely many
+components of \(\overline{E_i}\), and use density on the remaining
+nonempty open part of \(T\).
+
+Specialization compatibility gives \(\phi(\eta)\in W\cap V_i\).
+Choose \(b\in B_i\) vanishing on \(V_i\setminus W\) and not at
+\(\phi(\eta)\). Its image under the local map at \(\eta\) is a
+unit and determines a nonzero \(q\in\kappa(\eta)=K(T)\).
+For every \(z\in E_i\cap T\), locality sends \(b\) into the
+maximal ideal of \(\mathcal O_{T,z}\), and generization
+compatibility identifies its rational germ with \(q\). Thus \(q\)
+is regular with zero residue at every point of a dense subset of
+\(T\). On a nonempty affine open, write \(q=a/c\) with
+\(a,c\ne0\). It is invertible on the nonempty open \(D(ac)\),
+contradicting density. Therefore \(x\notin\overline E\), which
+provides a neighborhood of \(x\) contained in \(\phi^{-1}(W)\).
+\end{proof}
+
+\begin{lemma}[Networks with affine target; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-lemma-network-affine-target}{results library~182.8}}]
+\label{lem:network-affine}
+For every scheme \(U\) and every ring \(B\), there is a natural
+bijection
+\[
+ \operatorname{Net}_{\mathbf Z}(U,\operatorname{Spec}B)
+   \simeq\operatorname{Hom}_{\mathrm{rings}}(B,R(U)).
+\]
+Ordinary morphisms correspond to composition with
+\(\Gamma(U,\mathcal O_U)\to R(U)\).
+\end{lemma}
+\begin{proof}
+A network supplies compatible maps \(B\to\mathcal O_{U,u}\).
+Conversely, from such a family \((\beta_u)\), define the image of
+\(u\) by the prime
+\(\beta_u^{-1}(\mathfrak m_u)\). The map \(\beta_u\) localizes
+uniquely to the corresponding local-ring map. If \(u\) generalizes
+\(v\), the map \(\mathcal O_{U,v}\to\mathcal O_{U,u}\) is a
+localization; the inverse-image primes are therefore ordered in the
+required direction. The constructions are inverse. The final assertion
+is the usual affine-target adjunction, also found in Grothendieck's
+Montpellier cote~161-4, scan~15.
+\end{proof}
+
+\begin{proposition}[Faithfulness; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-proposition-network-faithfulness}{results library~182.12}}]
+\label{prop:network-faithfulness}
+Two scheme morphisms with the same point map and the same homomorphisms
+on every local ring are equal.
+\end{proposition}
+\begin{proof}
+Their continuous maps are equal. On an open target, the two pullbacks
+of a section have equal germs at every source point, hence are equal
+by the sheaf axiom. Thus the maps of structure sheaves agree.
+This is the standard stalk criterion for equality of sheaf morphisms
+(Stacks Project, \href{https://stacks.math.columbia.edu/tag/0079}{Tag 0079}).
+\end{proof}
+
+\begin{theorem}[Reconstruction from a local-ring network; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-theorem-network-reconstruction}{results library~182.1}}]
+\label{thm:network-reconstruction}
+Let \(S\) be a scheme, and suppose that the \(S\)-scheme \(X\)
+is locally Noetherian, or that \(X\) is reduced with locally
+Noetherian underlying space. For any \(S\)-scheme \(Y\), a
+local-ring network \(X\to Y\) is induced by a unique \(S\)-morphism
+if and only if its point map locally has image in a finite union of
+affine target opens. The condition holds for every network if each
+point closure in \(Y\) is quasi-compact, in particular if \(Y\)
+is quasi-compact.
+\end{theorem}
+
+
+\paragraph{Proof idea.}
+Automatic continuity supplies the open inverse images. On a
+Noetherian affine source, finitely many associated primes detect
+local sections; on a reduced source with Noetherian topology,
+finitely many generic points do so. The prescribed stalk images
+then glue into the required map of sheaves.
+
+\begin{proof}
+We first show that
+\(\Gamma(U,\mathcal O_U)\to R(U)\) is an isomorphism for every
+open \(U\subset X\). Injectivity always follows from the sheaf
+axiom. Work first on a Noetherian affine open \(U=\operatorname{Spec}A\).
+Its finite set \(P=\operatorname{Ass}(A)\) has the following
+detection property for every prime \(\mathfrak q\):
+\[
+ A_{\mathfrak q}\longrightarrow
+ \prod_{\substack{\mathfrak p\in P\\\mathfrak p\subseteq\mathfrak q}}
+ A_{\mathfrak p}\quad\text{is injective}.
+\]
+Indeed, a nonzero cyclic submodule of \(A_{\mathfrak q}\) has an
+associated prime; it is an associated prime of the ambient module,
+and the element remains nonzero there. This is the finite
+associated-prime form of Ferrand's localization method.
+
+Given a compatible family \((a_z)\), represent \(a_x\) by a section
+\(s\) on a neighborhood of \(x\). For each \(p\in P\) generalizing
+\(x\), compatibility gives \(s_p=a_p\). Remove the closures of the
+finitely many points of \(P\) that do not generalize \(x\). The
+remaining neighborhood still contains \(x\). At every point \(z\)
+in it, all associated points generalizing \(z\) also generalize
+\(x\). The displayed injection gives \(s_z=a_z\). The family is
+therefore locally a section, and these local sections glue uniquely.
+
+For a reduced affine source with Noetherian topology, use instead
+the finitely many generic points of its irreducible components.
+Each local ring injects into the product of the fraction fields
+of its minimal-prime quotients: the intersection of its minimal
+primes is zero. The same neighborhood argument proves the
+assertion. Both cases glue over arbitrary open subsets of \(X\).
+
+By Lemma~\ref{lem:network-continuity}, the point map \(\phi\) is
+continuous. For \(V\subset Y\) open and \(b\in\Gamma(V,\mathcal O_Y)\),
+the elements \(\alpha_x(b_{\phi(x)})\) for \(x\in\phi^{-1}(V)\)
+form a compatible family. They give a unique section of
+\(\mathcal O_X\) on \(\phi^{-1}(V)\). Addition, multiplication,
+restriction and units are respected because this can be tested on
+germs. These maps define a morphism of sheaves with the given local
+stalk maps, hence a scheme morphism. Base compatibility and
+uniqueness follow from Proposition~\ref{prop:network-faithfulness}.
+Necessity follows by taking the inverse image of one affine
+neighborhood of the image of a point.
+
+Finally, a Noetherian neighborhood in \(X\) has finitely many
+generic points \(\eta_j\). Its image lies in
+\(\bigcup_j\overline{\{\phi(\eta_j)\}}\). If these closures are
+quasi-compact, finitely many affine target opens cover this union,
+which proves the stated sufficient condition.
+\end{proof}
+
+\begin{theorem}[The affine-line test for a source; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-theorem-network-source}{results library~182.2}}]
+\label{thm:network-source}
+Let \(|X|\) be locally Noetherian. The following conditions are
+equivalent:
+\begin{enumerate}
+\item every network \(U\to\mathbf A^1_{\mathbf Z}\), for every open
+\(U\subset X\), is induced by a morphism;
+\item \(\Gamma(U,\mathcal O_U)\to R(U)\) is bijective for every such \(U\);
+\item on every such \(U\), networks to arbitrary scheme targets are
+induced uniquely by morphisms exactly when they satisfy the local
+finite-affine-cover condition.
+\end{enumerate}
+It suffices that \(X\) have an affine open basis on which every
+coordinate ring injects into a product of finitely many of its
+prime localizations.
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:network-affine}, a compatible family of local
+elements is precisely a network to the affine line, using its
+coordinate as the chosen element. This proves the equivalence of
+the first two conditions. The second, together with automatic
+continuity, permits the structure-sheaf gluing just used in the
+proof of Theorem~\ref{thm:network-reconstruction}, and hence implies
+the third. The third implies the first because the affine line is
+one affine target. For the sufficient condition, Ferrand's
+Proposition~3 identifies each ring in the stated basis with the
+inverse limit of its prime localizations. A compatible family is
+therefore a section on each basis member; agreement of germs makes
+these sections agree and glue. No finite generation of the target
+ring is used.
+\end{proof}
+
+\section{The limits of specialization data}
+
+The following elementary constructions retain their full point maps.
+They distinguish an existence failure from agreement only on a
+generic point. The doubled-origin scheme is classical (Stacks
+Project, \href{https://stacks.math.columbia.edu/tag/01JD}{Tag 01JD}).
+
+\begin{theorem}[A network with noncontinuous point map; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-theorem-network-failure}{results library~182.5}}]
+\label{thm:network-failure}
+Let \(k\) be infinite and algebraically closed and put
+\(X=\operatorname{Spec}k[t]\). Glue a chart \(U_*=\operatorname{Spec}k[t]\)
+and a chart \(U_a=\operatorname{Spec}k[t]\) for every \(a\in k\),
+using the identity on \(D(t-a)\) between \(U_*\) and \(U_a\), and
+on \(D((t-a)(t-b))\) between distinct \(U_a,U_b\).
+Let \(Y\) be the resulting scheme and \(a_a\) its origin \(t=a\)
+in \(U_a\). The assignments
+\(\phi(\eta)=\eta_Y\), \(\phi(a)=a_a\), with the identity maps on
+\(k(t)\) and \(k[t]_{(t-a)}\), give a network \(X\to Y\) that is
+not a morphism. The same charts give a compatible family of germs
+of morphisms with no global representative. The target is locally
+Noetherian and locally of finite type, but is nonseparated and not
+quasi-compact.
+\end{theorem}
+\begin{proof}
+The displayed overlaps satisfy the gluing cocycle, so define a scheme.
+The only strict specializations in \(X\) go from \(\eta\) to a
+closed point; the corresponding local-ring maps are the ordinary
+localizations and commute. Thus the data give a network. But
+\(\phi^{-1}(U_a)=\{\eta,a\}\), which is not open in the affine
+line over an infinite algebraically closed field. The germ at \(a\)
+of the chart inclusion \(X\to U_a\to Y\) agrees at \(\eta\) with
+the germ of \(U_*\); these germs are compatible, and a global
+representative would induce the noncontinuous point map.
+Local Noetherianity and local finite type follow from the charts.
+The infinitely many private points \(a_a\) prevent a finite
+subcover by the charts. For any fixed \(a\), the two chart maps
+choosing its two origins agree on \(D(t-a)\) but not at \(a\),
+so separatedness fails.
+\end{proof}
+
+\begin{theorem}[Generic agreement does not imply equality; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-theorem-network-uniqueness-failure}{results library~182.6}}]
+\label{thm:network-uniqueness-failure}
+Let \(Z\) be the affine line with doubled origin over a field \(k\).
+The two chart maps \(i_+,i_-:\operatorname{Spec}k[t]\to Z\)
+agree on \(\operatorname{Spec}k(t)\) but differ at the origin,
+although \(k[t]\to k(t)\) is injective. If \(k\) is infinite and
+algebraically closed, for this fixed target the map from the germ
+of \(U\mapsto\operatorname{Hom}(U,Z)\) at every closed point to
+its generic stalk is noninjective. There is no neighborhood of
+the generic point on which all these generization maps are injective.
+\end{theorem}
+\begin{proof}
+Both maps use \(u\mapsto t\) in the two origin charts. They agree
+where \(t\) is invertible and have different values at \((t)\).
+Replacing \(t\) by \(t-a\) gives two distinct germs at every
+closed point \((t-a)\), with the same generic germ. Every nonempty
+open in the affine line contains a closed point, which proves the
+last assertion. This does not contradict faithfulness, which
+requires equality at every point and on every stalk.
+\end{proof}
+
+\begin{example}[A direct sum whose compatible germs form a product]
+\label{ex:network-skyscrapers}
+For an infinite algebraically closed field \(k\), let
+\(A=k[t]\), \(M=\bigoplus_{a\in k}A/(t-a)\), and
+\(\mathcal G=\widetilde M\) on \(X=\operatorname{Spec}A\). Then
+\[
+ \Gamma(X,\mathcal G)=\bigoplus_{a\in k}k,
+ \qquad \varprojlim_{x\in X}\mathcal G_x=\prod_{a\in k}k,
+\]
+and the canonical map is the inclusion. In particular the family
+equal to \(1\) at every closed point and \(0\) at the generic point
+is compatible but is not a section; \(\mathcal G\) is not coherent.
+\end{example}
+\begin{proof}
+Localization commutes with direct sums. At the generic point every
+summand vanishes; at \((t-b)\), only the summand indexed by \(b\)
+survives and gives \(k\). The maps from closed stalks to the zero
+generic stalk impose no relation between distinct coordinates, so
+the compatible-family module is the product. Affine global sections
+are \(M\), and their germ map is the stated inclusion. Every finite
+list of elements of \(M\) has support in a fixed finite set of
+indices, so cannot generate \(M\). Since \(A\) is Noetherian,
+\(\widetilde M\) is therefore not coherent. The affine-module
+and localization facts are those of the Stacks Project, Tags
+\href{https://stacks.math.columbia.edu/tag/01HV}{01HV} and
+\href{https://stacks.math.columbia.edu/tag/01IB}{01IB}.
+\end{proof}
+
+
+\section{Morphisms, discrete valuations, and perfect targets}
+
+% GPT-6 Astra (OpenAI), ChatGPT Pro mode.
+% New survivors for originals 815,816,821--823.
+% Exact aliases 813,814,817--820,824 remain in chapters/02_networks.tex.
+
+\begin{corollary}[Compatible germs of morphisms; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-corollary-network-germ-image}{results library~182.3}}]
+\label{c6net:germ-image}
+Let \(X\) be locally Noetherian, or reduced with locally Noetherian
+underlying space, and let \(X,Y\) be schemes over \(S\).
+Let \(\mathcal F_Y\) be the sheaf on \(X\) given by
+\(U\mapsto\operatorname{Hom}_S(U,Y)\).
+A compatible family in \(\varprojlim_x(\mathcal F_Y)_x\), indexed
+by all points and generization maps from special to general points,
+comes from a unique \(S\)-morphism if and only if its point images
+locally lie in finitely many affine target opens.
+In particular every such family comes from a unique morphism if
+the closure of each point of \(Y\) is quasi-compact.
+\end{corollary}
+\begin{proof}
+The values and local-ring maps of the germs give a network.
+Theorem~\ref{thm:network-reconstruction} supplies the unique
+morphism under the displayed condition. It remains to show that
+its germs are the prescribed germs, even for an affine target
+whose ring has infinitely many generators.
+
+Fix \(x\), and choose a representative \(g\) of its prescribed
+germ. Shrink around \(x\) so that both \(g\) and the reconstructed
+map \(f\) take values in one affine neighborhood of their common
+image. Choose an affine source neighborhood \(\operatorname{Spec}A\),
+with \(x\) corresponding to \(\mathfrak p\). There is a single
+\(s\notin\mathfrak p\) such that
+\[
+                         A_s\longrightarrow A_{\mathfrak p}
+                         \quad\hbox{is injective}.
+\]
+For Noetherian \(A\), choose \(s\) in every associated prime
+not contained in \(\mathfrak p\), and outside \(\mathfrak p\).
+This is possible by taking a product of one element from each
+of those finitely many primes. All associated primes surviving
+in \(A_s\) are contained in \(\mathfrak p\), so every element
+outside \(\mathfrak p\) is a nonzerodivisor on \(A_s\).
+This proves the injection. In the reduced case, use the finitely
+many minimal primes instead. The surviving minimal primes are
+contained in \(\mathfrak p\), and their intersection in \(A_s\)
+is zero, giving the same injection.
+
+Every target-ring element has equal images in \(A_{\mathfrak p}\),
+because the two local-ring maps at \(x\) agree. The single
+injection makes their images equal already in \(A_s\),
+simultaneously for all target-ring elements. Thus \(f\) and
+\(g\) agree on this neighborhood. This verifies the actual germ
+family. Necessity and the final assertion now follow from the
+same reconstruction theorem.
+\end{proof}
+
+\begin{proposition}[Two boundaries for local-ring reconstruction; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-theorem-network-boundaries}{results library~182.4}}]
+\label{c6net:boundaries}
+There are integral separated locally Noetherian schemes with
+isomorphic networks for which one direction of the network
+isomorphism is not induced by a scheme morphism. The other
+direction can be a bijective flat monomorphism.
+There is also an affine scheme with Noetherian underlying space
+and a continuous network to \(\mathbb A^1\) not induced by a
+morphism.
+\end{proposition}
+\begin{proof}
+The first construction is the curve-localization example of
+Temkin and Tyomkin, \S3.3.1 of \cite{C6TemkinTyomkin2017}.
+Let \(k\) be infinite and algebraically closed, put
+\(D=k[t]\) and \(K=k(t)\), and glue
+\[
+ U_a=\operatorname{Spec}D_{(t-a)},\qquad a\in k,
+\]
+along their common open generic point \(\operatorname{Spec}K\).
+The resulting scheme \(Y\) is integral and locally Noetherian.
+The localization maps define
+\(g:Y\to\operatorname{Spec}D=\mathbb A_k^1\).
+It is bijective, and is flat on each chart.
+For \(a\ne b\) one has
+\[
+ D_{(t-a)}\otimes_DD_{(t-b)}=K,
+\]
+because every nonzero polynomial factors into linear factors,
+and each such factor is invertible in at least one of the two
+localizations. For equal indices the tensor product is
+\(D_{(t-a)}\). These computations identify the diagonal of
+\(g\) with an isomorphism on a covering of its target.
+Thus \(g\) is a monomorphism, and in particular separated.
+As \(\mathbb A_k^1\) is separated over \(k\), so is \(Y\).
+
+The morphism \(g\) identifies all points, local rings and
+generization maps, hence induces a network isomorphism. Its
+inverse network is not continuous: the inverse image of the
+open chart \(U_a\) would be \(\{\eta,a\}\), which is not
+open in \(\mathbb A_k^1\). This proves the first assertion,
+including the stated separation and flatness properties.
+
+For the second construction set
+\[
+ N=\bigoplus_{a\in k}D/(t-a),\qquad B=D\oplus N,
+ \qquad N^2=0,
+\]
+and take \(X=\operatorname{Spec}B\). Its underlying space is
+that of \(\operatorname{Spec}D\), and is Noetherian. The
+skyscraper calculation of Example~\ref{ex:network-skyscrapers}
+gives \(N_{(t-a)}=k\) and \(N_{(0)}=0\).
+Send every point of \(X\) to the origin of \(\mathbb A_k^1\).
+At the closed point indexed by \(a\), send the target coordinate
+to the element \(1\) in the nilpotent summand \(k\);
+at the generic point send it to zero. A polynomial with nonzero
+constant term maps to a unit, so these are local maps from the
+local ring of the origin. They commute with generization,
+because the nilpotent summand vanishes at the generic point.
+The constant point map is continuous.
+
+An inducing morphism would send the target coordinate to one
+element \(b\in B\). Its generic image being zero forces its
+\(D\)-component to be zero. Its \(N\)-component would then
+have to have value one in every summand. This is impossible in
+a direct sum, where each element has finite support. Thus this
+continuous network has no inducing morphism.
+\end{proof}
+
+\begin{proposition}[Discrete valuation detection of a specialization; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-proposition-network-specializations}{results library~182.9}}]
+\label{c6net:discrete-centres}
+For a point \(\eta\) of an arbitrary scheme \(Y\), put
+\(Z_\eta=\overline{\{\eta\}}_{\mathrm{red}}\).
+Let \(D_Y(\eta)\) consist of \(\eta\) and those strict
+specializations \(y\) for which a discrete valuation ring of
+\(\kappa(\eta)\) dominates \(\mathcal O_{Z_\eta,y}\).
+A strict specialization \(\eta\rightsquigarrow y\) occurs as
+the image of comparable points under a network from a locally
+Noetherian scheme if and only if \(y\in D_Y(\eta)\).
+If every \(D_Y(\eta)\) is contained in finitely many affine
+opens of \(Y\), every network to \(Y\) from a locally
+Noetherian scheme is induced by a unique morphism.
+\end{proposition}
+\begin{proof}
+Suppose \(x_0\rightsquigarrow x_1\) maps to
+\(\eta\rightsquigarrow y\). Let
+\(T=\overline{\{x_0\}}_{\mathrm{red}}\), and put
+\[
+ A=\mathcal O_{Z_\eta,y},\qquad B=\mathcal O_{T,x_1}.
+\]
+The ring \(B\) is a Noetherian local domain, not a field.
+The local network maps induce a local injection \(A\hookrightarrow B\).
+Indeed, composing the map at \(x_1\) with \(B\hookrightarrow
+\kappa(x_0)\) agrees, by generization compatibility, with the
+map through the residue field \(\kappa(\eta)\hookrightarrow
+\kappa(x_0)\). Its kernel on \(\mathcal O_{Y,y}\) is exactly
+the prime defining \(Z_\eta\), which proves the assertion.
+The induced inclusion of fraction fields is
+\(\kappa(\eta)\hookrightarrow\operatorname{Frac}B\).
+
+There is a DVR \(V\) of \(\operatorname{Frac}B\) dominating
+\(B\), by Stacks, Tag~00PH, Lemma~10.119.13 \cite{Stacks}.
+Restrict its discrete valuation to \(\kappa(\eta)\).
+This restriction is nontrivial: a nonzero element of
+\(\mathfrak m_A\) has nonzero image in \(\mathfrak m_B\)
+and consequently has positive value in \(V\).
+Its value group is a nonzero subgroup of \(\mathbb Z\), so
+its valuation ring is a DVR of \(\kappa(\eta)\).
+It dominates \(A\), as the inclusion \(A\subseteq B\subseteq V\)
+is local. This proves necessity.
+
+Conversely, a DVR of \(\kappa(\eta)\) dominating \(A\)
+gives the morphism
+\[
+ \operatorname{Spec}V\longrightarrow\operatorname{Spec}A
+ \longrightarrow Z_\eta\longrightarrow Y
+\]
+whose generic and closed points map to \(\eta\) and \(y\).
+Its source is Noetherian, so it realizes the required pair.
+
+Finally choose a Noetherian open neighborhood in the source.
+It has finitely many irreducible generic points \(x_j\), and
+every point specializes from one of them. The necessity just
+proved shows that its image lies in
+\(\bigcup_jD_Y(\phi(x_j))\). The assumed finite affine
+coverings give the local finite-affine-cover condition of
+Theorem~\ref{thm:network-reconstruction}, which proves the last
+assertion.
+\end{proof}
+
+\begin{corollary}[Networks with perfect target; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-corollary-network-perfect-target}{results library~182.10}}]
+\label{c6net:perfect-targets}
+Let \(Y\) be a perfect scheme of characteristic \(p>0\), and
+let \(X\) be locally Noetherian. Every network \(X\to Y\)
+comes from a unique morphism. On every nonempty connected
+component \(C\) of \(X\), it has the form
+\[
+ C\longrightarrow\operatorname{Spec}\kappa(y)\longrightarrow Y
+\]
+for a unique point \(y\) and a unique ring homomorphism
+\(\kappa(y)\to\Gamma(C,\mathcal O_C)\).
+\end{corollary}
+\begin{proof}
+Every residue field of a perfect scheme is perfect. A perfect
+field of characteristic \(p\) has no nontrivial discrete
+valuation: the value of every nonzero element is divisible by
+\(p^n\) for every \(n\), and thus must be zero.
+Hence \(D_Y(\eta)=\{\eta\}\) for all \(\eta\), and
+Proposition~\ref{c6net:discrete-centres} gives both reconstruction
+and equality of image points on comparable source points.
+
+On a Noetherian open in \(X\), each irreducible component
+therefore has one image point. Intersecting components have
+the same image. There are finitely many components, so the
+point map is locally constant. A locally Noetherian space is
+locally connected, and its connected components are open.
+The image point is consequently constant on each \(C\).
+
+Let that point be \(y\). Every element \(a\in\mathfrak m_y\)
+has a \(p^n\)-th root still in \(\mathfrak m_y\), since the
+local ring of a perfect scheme is perfect. Its image in a
+source stalk \(\mathcal O_{X,x}\) belongs to
+\(\mathfrak m_x^{p^n}\) for every \(n\), and is zero by
+Krull intersection (Stacks, Tag~00IP, \cite{Stacks}). On an affine neighborhood of \(y\),
+the pullbacks of all functions outside the prime of \(y\)
+are units in every source stalk, hence globally on \(C\).
+The resulting map from \(\mathcal O_{Y,y}\) to global
+sections kills \(\mathfrak m_y\), giving the asserted
+factorization. Its point and field homomorphism are unique.
+\end{proof}
+
+\begin{theorem}[The outgoing perfect scheme; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-corollary-network-coperfection}{results library~182.11}}]
+\label{c6net:outgoing-perfect}
+Let \(X\) be locally Noetherian of characteristic \(p>0\).
+For every nonempty connected component \(C\), set
+\[
+ R_C=\Gamma(C,\mathcal O_C),\qquad
+ F_C=\varprojlim_{u\mapsto u^p}R_C.
+\]
+Projection to the first coordinate identifies \(F_C\) with
+the perfect field \(\bigcap_{n\geq0}R_C^{p^n}\).
+The universal morphism from \(X\) to a perfect scheme has target
+\[
+                     X_{\mathrm{per}}
+          =\coprod_{C\in\pi_0(X)}\operatorname{Spec}F_C.
+\]
+In particular this receiving perfect scheme is locally Noetherian.
+No quasi-compactness assumption on \(C\) or \(X\) is needed.
+\end{theorem}
+\begin{proof}
+The Noetherian-ring perfect-core argument is due to Fontaine
+and Jannsen, Lemma~6.0.1 of \cite{C6FontaineJannsen2021};
+their following paragraph gives the outgoing universal perfect
+scheme. The field criterion also follows from Tonini and
+Zhang, Proposition~5.7 and the first assertion of
+Theorem~6.23(2), over \(\mathbb F_p\)
+\cite{C6ToniniZhang2019}. We give the combined local argument
+explicitly, in particular to account for a component whose
+global section ring need not be Noetherian.
+
+Fix \(C\), write \(R=R_C\), and let
+\(K=\bigcap_{n\geq0}R^{p^n}\).
+Projection \(F_C\to R\) is injective. For a compatible
+sequence \((a_j)\) with \(a_0=0\), fix a point \(x\).
+All germs \(a_j\) are nilpotent in the Noetherian local ring
+\(\mathcal O_{C,x}\). Its nilradical has a bounded
+nilpotence exponent. As each fixed \(a_j\) is an arbitrarily
+high Frobenius power of another such nilpotent germ, it is
+zero. This holds at every point, hence every \(a_j\) is zero.
+The image is visibly contained in \(K\).
+
+To prove surjectivity onto \(K\), let \(a\in K\), and
+choose global sections \(b_n\) with \(b_n^{p^n}=a\).
+On a Noetherian affine open \(U\subset C\), choose \(N\)
+such that the \(p^N\)-th power of its nilradical is zero.
+For fixed \(j\) and \(n,m\geq j+N\), put
+\[
+ e=b_n^{p^{n-j-N}}-b_m^{p^{m-j-N}}\quad\hbox{on }U.
+\]
+Then \(e^{p^{j+N}}=a-a=0\), so \(e\) is nilpotent, and
+\[
+ b_n^{p^{n-j}}-b_m^{p^{m-j}}=e^{p^N}=0\quad\hbox{on }U.
+\]
+Thus the sections \(b_n^{p^{n-j}}\) eventually stabilize on
+each Noetherian affine open. Their eventual values agree on
+overlaps, by checking on Noetherian affine subopens of the
+overlap and taking an index beyond both local bounds.
+They therefore glue to a section \(a_j\) on all of \(C\),
+with \(a_0=a\) and \(a_{j+1}^p=a_j\).
+This gives the required compatible sequence without a global
+nilpotence bound or a global stabilization index.
+
+For \(a\in K\), any nonunit germ \(a_x\) has arbitrarily
+deep Frobenius roots in \(\mathfrak m_x\). Hence
+\(a_x\in\bigcap_n\mathfrak m_x^{p^n}=0\) by Krull
+intersection. The zero-germ locus and the unit locus are
+open and form a disjoint partition of \(C\). Connectedness
+implies that \(a=0\), or that \(a\) is a global unit.
+In the latter case each chosen root is a unit, so
+\(a^{-1}\in K\). Thus \(K\) is a field. Frobenius on the
+inverse limit is an isomorphism, with inverse the shift
+\((a_0,a_1,\ldots)\mapsto(a_1,a_2,\ldots)\).
+Consequently \(K\), identified with \(F_C\), is perfect.
+
+The open connected components and the inclusions
+\(F_C\hookrightarrow R_C\) define
+\(q:X\to\coprod_C\operatorname{Spec}F_C\).
+For any morphism \(f:X\to Y\) with perfect target,
+Corollary~\ref{c6net:perfect-targets} gives on \(C\) a
+unique point \(y\) and a field map
+\(\kappa(y)\to R_C\). Since \(\kappa(y)\) is perfect,
+this map has the unique compatible-root lift
+\[
+ \kappa(y)\longrightarrow F_C,\qquad
+ a\longmapsto\bigl(f^\sharp(a),f^\sharp(a^{1/p}),
+                       f^\sharp(a^{1/p^2}),\ldots\bigr).
+\]
+It defines a factorization through \(\operatorname{Spec}F_C\).
+Any factorization has the same point \(y\), because \(C\)
+is nonempty; injectivity \(F_C\hookrightarrow R_C\)
+then gives uniqueness of its field map. Gluing over the open
+components proves universality. Each component of the target
+is the spectrum of a field, so the target is locally Noetherian.
+\end{proof}
+
+
+\section{Compatible germs of general sheaves and coherent modules}
+
+\begin{theorem}[A local criterion for reconstructing a sheaf section; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-corollary-network-sheaf-reconstruction}{results library~182.13}}]
+\label{c6net:sheaf-reconstruction}
+Let \(X\) be a locally Noetherian sober topological space, and let
+\(\mathcal F\) be a sheaf of sets on \(X\).  Suppose that, for every
+\(x\in X\), there is an open neighborhood \(W_x\) such that
+\[
+ \mathcal F_z\longrightarrow\mathcal F_x
+ \quad\text{is injective whenever }
+ z\in W_x\cap\overline{\{x\}}.
+ \tag{H}\label{c6net:local-stalk-injectivity}
+\]
+The arrows here are the canonical maps from a special point to a
+generization.  Then
+\[
+ \Gamma(X,\mathcal F)\longrightarrow
+ \varprojlim_{\substack{x\in X\\\text{generizations}}}\mathcal F_x
+\]
+is bijective.  More precisely, for a compatible family
+\((a_x)\) and a section \(s\in\mathcal F(U)\), the agreement locus
+\[
+             \{x\in U:s_x=a_x\}
+\]
+is open in \(U\).
+\end{theorem}
+\begin{proof}
+We first work on a Noetherian open subspace.  We use the following
+elementary openness criterion: a subset \(E\) of a Noetherian space
+is open if its intersection with every irreducible closed subset
+is either empty or contains a nonempty relatively open subset.
+Indeed, let \(Z=\overline{X\setminus E}\), and write \(Z\) as a finite
+union of its irreducible components.  The set \(X\setminus E\) is
+dense in each component: remove the other components, and use
+density in \(Z\).  If \(E\) met one component, the assumed criterion
+would put a nonempty relatively open subset of that component in
+\(E\), contrary to this density.  Thus \(E\cap Z=\varnothing\),
+and \(E=X\setminus Z\) is open.  This is also the criterion of
+the Stacks Project, Tag~0541.
+
+Let \(E=\{x\in U:s_x=a_x\}\), where we may take \(U\) Noetherian.
+An irreducible closed subset \(Y\subseteq U\) has a generic point
+\(\eta\), by sobriety.  If \(\eta\notin E\), then \(E\cap Y\) is
+empty: equality at a point of \(Y\) would give equality at its
+generization \(\eta\).  If \(\eta\in E\), intersect \(Y\) with the
+neighborhood in \eqref{c6net:local-stalk-injectivity} for \(\eta\).
+For every point \(z\) in this intersection, \(s_z\) and \(a_z\)
+have the same image in \(\mathcal F_\eta\), so injectivity gives
+\(s_z=a_z\).  Thus \(E\cap Y\) contains a nonempty open subset of
+\(Y\).  The criterion proves that \(E\) is open.
+
+Each germ \(a_x\) has a local representative \(s\).  Its agreement
+locus is an open neighborhood of \(x\), on which that representative
+has all the prescribed germs.  These representatives agree on
+overlaps, because sections of a sheaf are determined by their
+germs, and therefore glue uniquely.  Finally cover a locally
+Noetherian \(X\) by Noetherian opens.  The hypothesis and sobriety
+restrict to those opens, and both the sections and the agreement
+loci glue as just proved.
+\end{proof}
+
+The general sheaf proposition and its agreement-locus lemma occur
+in Grothendieck's manuscript on networks of local rings; the
+argument above includes the local-to-global passage and the
+openness step explicitly.\footnote{A.~Grothendieck,
+\emph{Réseaux d'anneaux locaux}, Montpellier cote~42, folio~3,
+Proposition and Lemma~1; original manuscript image,
+\url{https://grothendieck.umontpellier.fr/42.pdf}, scan~4.
+For the topological criterion see the Stacks Project,
+Lemma~5.16.5, Tag~0541,
+\url{https://stacks.math.columbia.edu/tag/0541}.}
+
+\begin{lemma}[A single denominator for a finite localization kernel; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-lemma-network-denominator}{results library~182.14}}]
+\label{c6net:finite-kernel}
+Let \(A\) be a ring, let \(M\) be an \(A\)-module, and let
+\(\mathfrak p\in\operatorname{Spec}A\).  If
+\[
+                  K=\ker(M\longrightarrow M_{\mathfrak p})
+\]
+is finitely generated, there is \(f\notin\mathfrak p\) with
+\(fK=0\) such that \(M_f\to M_{\mathfrak p}\) is injective.
+For every \(\mathfrak q\supseteq\mathfrak p\) with
+\(f\notin\mathfrak q\), the map
+\(M_{\mathfrak q}\to M_{\mathfrak p}\) is injective as well.
+In particular, these conclusions hold for finite modules over
+Noetherian rings.
+\end{lemma}
+\begin{proof}
+Choose generators \(m_1,\ldots,m_r\) of \(K\).  For each \(i\),
+the equality \(m_i/1=0\) in \(M_{\mathfrak p}\) gives
+\(s_i\notin\mathfrak p\) with \(s_im_i=0\).  Put
+\(f=\prod_i s_i\), taking \(f=1\) if \(K=0\).
+Then \(f\notin\mathfrak p\) and \(fK=0\).  If \(m/f^n\) maps to
+zero in \(M_{\mathfrak p}\), its numerator belongs to \(K\);
+hence it is already zero in \(M_f\).  Likewise, if
+\(m/s\in M_{\mathfrak q}\) maps to zero, then
+\(s\notin\mathfrak q\) implies \(s\notin\mathfrak p\), so
+\(m\in K\).  Since \(f\) is a unit at \(\mathfrak q\), \(m/s=0\).
+A submodule of a finite module over a Noetherian ring is finite,
+which proves the last assertion.
+\end{proof}
+
+Grothendieck proves the ring case in Lemma~2 on folios~4--5 of
+cote~42; the two module annotations on folio~4 indicate the module
+extension.  The hypothesis in Lemma~\ref{c6net:finite-kernel}
+isolates the finiteness actually used.  The Noetherian ring case
+is also the Stacks Project, Tag~0BX1(2).\footnote{Montpellier
+cote~42, scans~5--6,
+\url{https://grothendieck.umontpellier.fr/42.pdf};
+Stacks Project, Lemma~10.31.9(2),
+\url{https://stacks.math.columbia.edu/tag/0BX1}.}
+
+\begin{corollary}[Coherent sections from all stalks; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-corollary-network-coherent}{results library~182.15}}]
+\label{c6net:coherent-sections}
+Let \(X\) be a locally Noetherian scheme and let \(\mathcal G\)
+be a coherent \(\mathcal O_X\)-module.  There is a canonical
+isomorphism
+\[
+ \Gamma(X,\mathcal G)\xrightarrow{\ \sim\ }
+ \varprojlim_{\substack{x\in X\\\text{generizations}}}\mathcal G_x.
+\]
+The same conclusion holds on every open subscheme of \(X\).
+\end{corollary}
+\begin{proof}
+On a Noetherian affine neighborhood \(\operatorname{Spec}A\),
+write \(\mathcal G=\widetilde M\) with \(M\) finite.
+At \(\mathfrak p\), Lemma~\ref{c6net:finite-kernel} supplies
+a distinguished open \(D(f)\) on which every specialization
+\(\mathfrak q\supseteq\mathfrak p\) has an injective map
+\(M_{\mathfrak q}\to M_{\mathfrak p}\).
+Thus the underlying sheaf satisfies
+\eqref{c6net:local-stalk-injectivity}, and
+Theorem~\ref{c6net:sheaf-reconstruction} gives the required
+bijection.  The canonical map is linear, so it is an isomorphism
+of modules.  Every open subscheme remains locally Noetherian,
+and the restricted module remains coherent.
+\end{proof}
+
+The affine assertion is a special case of Ferrand's stronger
+result: an arbitrary module over an arbitrary ring is recovered
+from all its prime localizations whenever finitely many of them
+detect its elements.  For a finite module over a Noetherian ring,
+its finitely many associated primes provide that detection.
+The local-to-global coherent statement also appears in Held's
+work.\footnote{D.~Ferrand, \emph{On the inverse limit of
+localizations}, February~2004, Proposition~3, p.~3, and the final
+paragraph of the introduction, p.~1,
+\url{https://perso.imj-prg.fr/daniel-ferrand/wp-content/uploads/ferrand-pub/inv.lim.6.pdf}.
+Ferrand identifies the original announcement as \emph{Sur les
+modules qui sont limite projective de leurs localisés},
+C.~R.~Acad.~Sci.~Paris, Sér.~A~262 (14 March 1966), 609--611.
+R.~Held, \emph{An alternative model for coherent sheaves over
+Noetherian schemes}, arXiv:2507.03139, Claim~3.1 and Lemma~4.1,
+pp.~7--8, \url{https://arxiv.org/abs/2507.03139}.}
+
+\begin{corollary}[Compatible sections of a separated scheme; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-corollary-network-sections}{results library~182.16}}]
+\label{c6net:separated-sections}
+Let \(X\) be a locally Noetherian scheme, and let \(p:H\to X\)
+be separated and locally of finite type.  Suppose that for each
+\(x\in X\) a section
+\[
+                 s_x:\operatorname{Spec}\mathcal O_{X,x}\to H
+\]
+over \(X\) is given, compatibly with every generization.
+There is a unique section \(s:X\to H\) inducing all the \(s_x\).
+\end{corollary}
+\begin{proof}
+Let \(\mathcal F(U)=\operatorname{Hom}_X(U,H)\).
+A morphism from a local spectrum to \(H\) extends to an open
+neighborhood of its closed point, and two such extensions have
+the same germ if their local-spectrum maps agree.  These are
+precisely the existence and uniqueness assertions in
+Stacks Tag~0BX6(2)(c) and (1)(c).
+They apply because the source is locally Noetherian and the
+target is locally of finite type over the arbitrary base \(X\).
+Consequently
+\[
+ \mathcal F_x \xrightarrow{\ \sim\ }
+ \operatorname{Hom}_X(\operatorname{Spec}\mathcal O_{X,x},H).
+\]
+
+We verify the injectivity hypothesis of
+Theorem~\ref{c6net:sheaf-reconstruction}.
+Choose an affine neighborhood \(\operatorname{Spec}A\) of \(x\),
+with corresponding prime \(\mathfrak p\), and choose \(f\) by
+Lemma~\ref{c6net:finite-kernel} for \(M=A\).
+If \(z\in D(f)\cap\overline{\{x\}}\), then
+\(\mathcal O_{X,z}\to\mathcal O_{X,x}\) is injective.
+Suppose two germs in \(\mathcal F_z\) have the same image in
+\(\mathcal F_x\).  Their maps on
+\(\operatorname{Spec}\mathcal O_{X,z}\) have a closed equalizer,
+since \(H\to X\) is separated.  Its defining ideal becomes zero
+in \(\mathcal O_{X,x}\), so it is zero already.  The maps on the
+local spectrum at \(z\) therefore agree, and the displayed
+bijection makes the original germs equal.
+Thus \(\mathcal F\) satisfies
+\eqref{c6net:local-stalk-injectivity}.
+
+The given local sections determine compatible germs in
+\(\mathcal F\).  Theorem~\ref{c6net:sheaf-reconstruction} gives
+a unique global \(X\)-morphism \(s:X\to H\); being an \(X\)-morphism
+is exactly the section condition.
+\end{proof}
+
+The local-spectrum extension used here has no Noetherian
+hypothesis on the base of the target morphism.\footnote{Stacks
+Project, Lemma~29.43.4, Tag~0BX6, clauses (1)(c) and (2)(c),
+including their proofs:
+\url{https://stacks.math.columbia.edu/tag/0BX6}.
+For the closed equalizer see the diagonal criterion for a separated
+morphism, Tag~01KM,
+\url{https://stacks.math.columbia.edu/tag/01KM}.}
+

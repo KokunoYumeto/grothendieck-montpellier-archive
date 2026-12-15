@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Print the complete B839/B965 proofs and the two proved auxiliaries."""
+import hashlib
+import json
+from datetime import datetime, timezone
+from c7_record_result import B, record_result, record_auxiliary
+
+def sha(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+def main():
+    work = B / 'work_notes'
+    draft = work / 'c7_b965_b839_combined_printable_draft.tex'
+    assert sha(draft) == '9333a7654fe40d9c5ffd542ae1d461b7d9d012605514578ed694931c8cbdbc03'
+    fixed = (work / 'c7_b839_fixed_entrance_collapse_draft.tex').read_text()
+    old = (work / 'c7_b965_strong_pair_excess_eight_draft.tex').read_text().splitlines(keepends=True)
+    assert draft.read_text() == fixed + '\n\n' + ''.join(old[:379] + old[409:410] + old[502:])
+    manifest = json.loads((work / 'c7_b965_b839_complete_manifest.json').read_text())
+    for artifact in manifest['artifacts']:
+        assert sha(B / artifact['path']) == artifact['sha256'], artifact['path']
+    chapter = 'chapters/finmon_fixed_entrance_and_pair_excess_eight.tex'
+    assert not (B / chapter).exists()
+    assert r'\tag{' not in draft.read_text()
+    (B / chapter).write_bytes(draft.read_bytes())
+    originals = {x['id']: x for x in map(json.loads, (B.parents[1] / 'inputs/TOME_VI_B/index/LIBRARY_UNITS.jsonl').read_text().splitlines())}
+    base = dict(chapter=chapter, after='chapters/finmon_all_acyclic_twenty_one',
+        human_names='Daniel Quillen; Allen Hatcher; Saunders Mac Lane',
+        human_sources='Quillen1973; Hatcher2002; MacLaneAct27',
+        human_loci='Quillen Higher algebraic K-theory I, section 1 Proposition 2 and Theorem A; Hatcher Kunneth Theorem 3B.6 and relative cup products; the printed categorical Rees, arbitrary object partition, source-block collapse, one-sided deletion, lower-sixteen and all-acyclic-twenty-one results.',
+        human_reading='Previously recorded primary-page reading scopes apply. This integration claims no additional primary-page reading. The actual component realization map, finite filtration, group-cover contraction, orbit maps, quotient and natural transformation are printed in full.',
+        literature_keys=['FinArchiveTwenty','Quillen1973','Hatcher2002','MacLaneAct27'])
+    credit = ('Original exact statements and original methods: credited AI FINMON archive. Complete pre-original B965 derivation and fresh controls: GPT-6 Astra Pro (OpenAI), /root/minimum25_reproof. B839 core construction was developed while completing the B965 source method; its exact arbitrary-v_i assembly and fresh controls preceded the B839 original proof. Complete original comparisons and printable assembly: same worker. Full proof/code/report/comparison and composed-draft reading: root. The B965 control also received full independent code/report review by /root/brief_review. Model effort is not exposed; no human expert review or human novelty claim.')
+    check965 = ('Root read the entire 214-line statement-first proof, the 374-line fresh control program and all report values, the full original statement/proof/metadata, all 200 lines of the comparison, and all 778 lines of the repaired first printable draft. Root then read the exact x_a=e and cover-basepoint completion and eight proof-heading layout edits. The combined draft was checked byte-for-byte to prepend the fully read B839 section and remove only the old anonymous fixed-entrance lemma. Both complete B965 methods, all actual maps and every residual budget case are retained. The control was not rerun by root and the literal data file was not read byte-for-byte.')
+    check839 = ('Root read the complete 118-line exact pre-original assembly, all 328 lines of the newly written control, all 337 report lines and values, the complete original record including metadata, all 134 comparison lines, and all 293 lines of the canonical printable section. The arbitrary-v_a calculations, all typed compositions, QJ, the natural transformation, actual orbit representatives and stalk surjections were checked. The strict isomorphism H between the fresh-object and retained-object categories identifies both source presentations. Root did not replay the control or read all literal-data bytes.')
+    exposure965 = ('Worker B965 first proof sealed 2026-12-14T11:36:36.706681Z, with target original and B966 proofs closed. Fresh controls ran 11:39:31.495077Z. Full original first read 11:40:06.565784Z. A mislabeled prerequisite in the unchanged first note is corrected in the comparison: the earlier chapter was B689, while B840 was read only after the proof seal. The original source route was then fully completed and retained. The x_a=e completion and layout-only changes are separately preserved.')
+    exposure839 = ('B965 source exposed the fixed-entrance assertion after the first B965 proof. Core fixed-entrance maps saved 11:47:25.957702Z before exact B839 statement exposure 11:48:14.197556Z. Exact arbitrary-v_i assembly sealed 11:57:52.142158Z; fresh controls ran 12:03:10.489428Z; full B839 original first read 12:04:04.189711Z. Original producer stayed closed. This is one complete pre-original exact assembly, not two independent B839 proofs. The earlier special-choice construction and all later versions remain preserved.')
+    records965 = '; '.join('work_notes/' + n for n in ['c7_b965_strong_pair_statement_first.md','c7_b965_control/verify.py','c7_b965_control/report.json','c7_b965_control/literal_data.json','c7_b965_control_independent_review_brief.md','c7_b965_full_original_comparison.md','c7_b965_layout_map_completion_receipt.json','c7_b965_b839_combined_printable_draft.tex','c7_b965_b839_complete_manifest.json'])
+    records839 = '; '.join('work_notes/' + n for n in ['c7_b839_fixed_entrance_complete_preoriginal.md','c7_b839_statement_first_proof_exposure_receipt.json','c7_b839_control/verify.py','c7_b839_control/report.json','c7_b839_control/literal_data.json','c7_b839_control_scope.json','c7_b839_original_record_after_complete_proof.json','c7_b839_full_original_comparison.md','c7_b839_fixed_entrance_collapse_draft.tex','c7_b839_b965_combined_printable_scope.json','c7_b965_b839_complete_manifest.json'])
+    comp965 = ('Five literal models give 678 associativity equations and 1716 normalized d-squared checks; the additional triangle quotient gives 33 and 4. The 17-arrow triangle has H1=H2=Q and an actual fold to a nine-arrow three-object category, with all functor and naturality equations checked. The known terminal models have zero computed positive homology. All 126 nonnegative residual budget tuples were checked. Omitting the pair-pair incidence term miscounts the explicit comparable-pair model by one; replacing the unique exits by double exits yields H1=Q at the source and H1=0 after the proposed quotient, and each proposed natural transformation fails. No universal census or all-degree computation is claimed.')
+    comp839 = ('Three nonextreme models use an eight-arrow one-row block with column counts (2,1) and v_a different from e. The fixed-entrance examples have actual quotients 16 to 6 and 19 to 8, with known initial-object and circle realizations. All 974 source and 66 target associativity equations, 551 source and 5 target d-squared checks, every quotient and naturality equation and exact rational H1,H2 calculation were made afresh. Removing entrance fixation gives explicit functor and naturality residuals and source H1=0 versus candidate H1=Q^2. The finite controls check these specified constructions, with no census or all-degree computational claim.')
+    stamps = {}
+    eid839='E:FINMON:C:one-row-fixed-entrance-collapse'
+    stamps['B-00839'] = record_result(**base,row_id='B-00839',label='lem:finmon-one-row-fixed-entrance-collapse',title='A one-row component with fixed external entrances',environment='lemma',checks=check839,credit=credit,
+        reason='The exact Rees representatives define a retained-arrow category, a unital quotient Q, an actual section J and the natural transformation JQ to the identity. Fixed entrances supply every mixed composition equation. Explicit orbit maps and stalk surjections prove strict object and arrow decreases. The dual follows by the nerve-reversal homeomorphism.',
+        faithfulness='All original hypotheses, every original choice v_i, the nonextreme case, both strict decreases, the singleton sufficient condition and the dual conclusion are proved. No extra v_a=e assumption is imposed. The strict isomorphism H gives Q=H Q_original and J_original=JH.',
+        records=records839,source_exposure=exposure839,scope=originals[eid839]['statement'],original_statement=originals[eid839]['statement'],
+        source_tier_basis='Complete exact pre-original derivation, new definition controls and full root statement/proof/metadata/code/report/comparison/printable reading.',
+        events=[('/root/minimum25_reproof','independent re-proof','Complete exact assembly saved before the B839 original proof, with disclosed earlier B965 invocation and printed source-block prerequisite.'),('root','targeted proof check',check839),('/root/minimum25_reproof','computation or formal certificate',comp839)])
+    eid965='E:FINMON:C:strong-pair-excess-eight-through21'
+    stamps['B-00965'] = record_result(**base,row_id='B-00965',label='prop:finmon-strong-pair-excess-eight-through21',title='A proper strong pair with eight arrow excesses',environment='proposition',checks=check965,credit=credit,
+        reason='The exact weighted component budget leaves at most two strong pairs. Explicit component comparisons, group-cover contractions, marked-edge bipartitions and the unique nonbipartite triangle fold exhaust all budgets. The complete original extreme/nonextreme route is retained separately, using actual source and fixed-entrance collapses or comma-category deletions and the proved lower-sixteen theorem.',
+        faithfulness='The full original connected no-retract strong-pair statement with n<=min(21,2k+7) is proved. A separately printed proposition records the fully proved wider n<=2k+7 scope. The original capped method remains complete and printed.',
+        records=records965,source_exposure=exposure965,scope=originals[eid965]['statement'],original_statement=originals[eid965]['statement'],
+        source_tier_basis='Complete pre-original proof and controls, full original comparison, all root reading scopes, separate full worker control review, and two complete printed methods.',
+        events=[('/root/minimum25_reproof','independent re-proof','Complete 214-line exact proof sealed before the target original and the B966 proof.'),('root','targeted proof check',check965),('/root/brief_review','targeted proof check','Read all 374 control-code lines and the complete 476-line report, with no fault found; did not rerun.'),('/root/minimum25_reproof','computation or formal certificate',comp965)])
+    auxbase={k:v for k,v in base.items() if k!='literature_keys'}
+    for label,title,scope in [
+        ('lem:finmon-singleton-component-comparison','Singleton crossings between acyclic components','For rationally acyclic strong-component classifying spaces and singleton individual intercomponent hom-sets, the actual functor to the component poset induces an all-degree rational homology isomorphism. The product-block realization map and finite filtration are given explicitly.'),
+        ('prop:finmon-proper-strong-pair-excess-eight','A proper strong pair at every object count','Every connected finite category with k objects, n<=2k+7 arrows, no retract between distinct objects and a proper two-object strong component has classifying space not homotopy equivalent to CP2. There is no 21-arrow cap.')]:
+        stamps[label]=record_auxiliary(**auxbase,label=label,title=title,parent_eid=eid965,credit=credit,checks=check965,records=records965,scope=scope,exposure=exposure965)
+    receipt=dict(completed_at_utc=datetime.now(timezone.utc).isoformat(),printed_at_utc=stamps,chapter=chapter,chapter_sha256=sha(B/chapter),root_reading_B839=check839,root_reading_B965=check965,composition_check='Exact B839 prefix plus preserved B965 with only the former anonymous lemma removed; full mathematical text covered by the stated readings.',originals='Both complete original records and all proof clauses compared; no mathematical defect found.',root_control_replay=False)
+    (B/'records/c7_fixed_entrance_and_pair_eight_integration.json').write_text(json.dumps(receipt,indent=2)+'\n')
+    with (B/'DECISIVE_STEPS.md').open('a') as f:
+        f.write('\n## C7 B839: fixed external entrances\n\nThe decisive equation is x=u_i v_i x; it makes Q(yx)=Q(y)Q(x) through the strong block and supplies naturality at every entrance. The section calculation uses v_a e=e for the original arbitrary v_a. '+comp839+'\n\n## C7 B965 and the uncapped proper-pair result\n\nThe decisive residual is delta+D+R+(d-1)+P<=4. A nonbipartite marked graph forces exactly the triangle residual (0,0,1,0,3), where the pair is a leaf with a singleton neighboring stalk and an actual natural fold. '+comp965+'\n')
+    with (B/'HOW_THE_RUN_WORKED.md').open('a') as f:
+        f.write('\n## C7 B965 and B839: preserving both complete proof routes\n\nThe new B965 graph proof was sealed before its original source. Completing that source method exposed a fixed-entrance prerequisite; the worker constructed its actual maps, then read the exact B839 statement and checked every original v_i before opening its proof. The nonextreme controls intentionally use v_a different from e. Root checked the complete proofs and finite code/report scopes, identified the missing explicit cover basepoint, and retained that post-save completion with all earlier versions. Both complete B965 methods are printed. The two B839 presentations are related by a strict isomorphism, so their common quotient proof is printed once. Printing followed the completed reading directly.\n')
+
+if __name__=='__main__':
+    main()

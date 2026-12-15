@@ -1,0 +1,412 @@
+% SERIES_BOOK_I_C7 / TOME_I_A: physical original 914.
+% E:COUNTING_VARIETIES:CV-ST-TRACE-CAP.
+% Prepared by /root/split_zero_independent, GPT-6 Astra (OpenAI),
+% ChatGPT Pro mode, following a frozen statement-only derivation.
+% The separate worker is not external, human, or formal verification.
+% Native comparison and preparation: 2026-12-14 UTC.
+% Initial derivation SHA-256:
+% 9f8a774967a87a16327c6ace9ba9ada6eec4a32285d8afb3a40bdfcc3b580641.
+
+\section{Recognizing trace detection and bounded fibre populations}
+\label{sec:trace-cap-recognition}
+
+Let \(G_d=\mathbb F_2^d\), with \(G_0\) the singleton consisting
+of the empty word.  For \(a,w\in G_d\), set
+\[
+ \chi_a(w)=(-1)^{a\cdot w}\in\mathbb F_3.
+\]
+The scalar product in the exponent is computed in \(\mathbb F_2\).
+The input is a collected sparse Walsh polynomial
+\begin{equation}
+ F(x,z)=\sum_{(\alpha,\beta)\in S}
+ c_{\alpha,\beta}\chi_\alpha(x)\chi_\beta(z),
+ \qquad (x,z)\in G_n\times G_t,
+ \qquad c_{\alpha,\beta}\in\mathbb F_3^\times,
+ \label{eq:trace-cap-input}
+\end{equation}
+where \(n,t\ge0\), the joint masks are distinct, and \(s=|S|\).
+The empty list represents the zero function.  Write
+\[
+ m=n+t,\qquad
+ F(x,z)=\sum_\beta Q_\beta(x)\chi_\beta(z),\qquad
+ b=\#\{\beta:Q_\beta\ne0\}.
+\]
+Here \(b\le s\), and \(b=0\) precisely when \(F=0\).
+For each primary word \(x\), define
+\[
+ Y_x=\{z\in G_t:F(x,z)\ne0\},\qquad H(x)=|Y_x|.
+\]
+As a split finite scheme over \(\mathbb F_3\), this fibre is a
+disjoint union of \(H(x)\) rational points.  Its coherent
+\(H^0\) is \(\mathbb F_3^{H(x)}\), and every positive
+Frobenius iterate is the identity.  Its trace is therefore
+\(H(x)\bmod3\), including trace zero for an empty fibre.
+
+Masks are written as words of length \(m\), and witnesses are
+returned as ordinary binary words.  Let \(L\) be the complete input
+bit length, including an explicit declaration of the \(m\) ambient
+coordinates even when \(s=0\).  Thus \(m\le L\).  If dimensions
+are instead given only in binary, the bounds below remain valid with
+\(L+m\) in place of \(L\); the output issue for that convention
+is discussed at the end.  A fibre is returned by its base word and
+the restricted sparse polynomial \(F(x,\mathord\cdot)\).
+
+\begin{proposition}[Recognizing when a trace or a rank bound suffices; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0513/index.html\#e-counting-varieties-cv-st-trace-cap}{results library~513.51}}]
+\label{prop:trace-cap-recognition}
+For the input \eqref{eq:trace-cap-input}, the following algorithms
+are deterministic.
+\begin{enumerate}
+\item One can test whether
+\[
+ H(x)\equiv0\pmod3\quad\Longleftrightarrow\quad H(x)=0
+ \qquad\text{for every }x\in G_n.
+\]
+On failure the algorithm returns a base word \(x\), a sparse
+description of its nonempty fibre, and \(z\in Y_x\), with
+\(H(x)\equiv0\pmod3\).  On success it returns an explicit
+empty-fibre indicator, decides whether any fibre is empty, and
+returns an empty-fibre base word whenever one exists.  Its bit cost is
+\begin{equation}
+ \widetilde O\bigl(L^2+(m+1)^2(s+1)^5\bigr).
+ \label{eq:trace-cap-trace-cost}
+\end{equation}
+\item For every fixed integer \(C\ge0\), one can test whether
+\(H(x)\le C\) for all \(x\in G_n\).  On failure the algorithm
+returns one base word and \(C+1\) distinct members of its fibre.
+On success it returns an explicit sparse Walsh polynomial equal to
+\(1\) on the empty fibres and \(0\) on all other fibres.  It can
+also decide empty-fibre existence and return a base word with empty
+fibre.  Its bit cost is
+\begin{equation}
+ \widetilde O_C\bigl(L^2+(m+1)^2(s+1)^{a_C}\bigr),
+ \qquad a_C=\max\{3C,2C+2,1\}.
+ \label{eq:trace-cap-cap-cost}
+\end{equation}
+\end{enumerate}
+All intermediate dictionaries and outputs have polynomial bit size
+for fixed \(C\).  Under the stated input convention the two bounds
+are, respectively, \(\widetilde O((L+1)^7)\) and
+\(\widetilde O_C((L+1)^{a_C+2})\).
+\end{proposition}
+
+\sourcecredit{The full recognition proposition is from the AI-authored
+\emph{Counting satisfying assignments on smooth projective varieties,
+after Katz}, public checkpoint~12
+\cite[\path{sections/structured.tex}, Proposition
+\path{st:trace-cap}, lines~159--177]{C6CountingVarieties2026}.
+Its governing split-fibre definitions are in the same file,
+lines~123--136, and its finite-field uncertainty discussion is at
+line~118.  The human uncertainty theorem is Kahn and Meshulam
+\cite[Theorem~2, Section~3, pp.~19--20]{C7KahnMeshulam1991} (1991), \emph{On mod \(p\) transversals}, \emph{Combinatorica},
+\textbf{11}(1), 17--22, Theorem~2, \S3, pp.~19--20;
+\href{https://meshulam.net.technion.ac.il/files/2021/05/modp1.pdf}{author-hosted paper}.
+The proof below establishes the required uncertainty inequality,
+witness procedures, and explicit complexity bounds.  The input
+convention also accounts for writing witnesses when the sparse list
+is empty.}
+
+\begin{proof}
+We first establish the finite-function and witness operations that
+will be used in both algorithms.
+
+\par\medskip\noindent\textbf{Faithful sparse arithmetic.}
+For \(a,b\in G_d\), multiplication and orthogonality give
+\begin{equation}
+ \chi_a\chi_b=\chi_{a+b},\qquad
+ \sum_{w\in G_d}\chi_a(w)\chi_b(w)
+ =\prod_{i=1}^d\bigl(1+(-1)^{a_i+b_i}\bigr)
+ =2^d\mathbf1_{a=b}.
+ \label{eq:trace-cap-orthogonality}
+\end{equation}
+Since \(2^d\ne0\) in \(\mathbb F_3\), the characters are
+linearly independent.  Consequently a collected dictionary is empty
+if and only if its polynomial is the zero function.  All additions
+and multiplications can be performed by adding coefficients modulo
+three and taking bitwise exclusive-or of masks; terms with equal
+masks are collected after every operation.  An \(A\)-term
+polynomial times a \(B\)-term polynomial produces at most \(AB\)
+terms before collection.  Sorting and collecting these masks on
+\(d\) bits uses
+\[
+ O\bigl(AB(d+1)\log(2AB)\bigr)
+\]
+bit operations when \(A,B\ge1\).  A zero factor is handled
+directly.  Coefficient operations take bounded bit cost because the
+field is fixed.
+
+\par\medskip\noindent\textbf{Constructing one or several witnesses.}
+Suppose that a collected Walsh polynomial \(P\) on \(G_d\) is
+nonzero and has at most \(K\) terms.  Restricting one bit to zero
+or one multiplies some coefficients by \(-1\), deletes that
+coordinate from the masks, and collects equal remaining masks.
+It never increases the support size.  At least one of the two
+restrictions is nonzero, since their domains partition \(G_d\).
+Retain a nonzero restriction at each of the \(d\) steps.  The
+resulting word \(w\) satisfies \(P(w)\ne0\).  The total bit cost
+is \(\widetilde O((d+1)^2K)\).
+
+More generally, perform a depth-first traversal of the binary prefix
+tree, discarding a prefix as soon as its restricted dictionary is
+empty.  If \(P\) has at least \(k\) support points, stop after
+returning \(k\) leaves.  Every visited nonzero prefix is an ancestor
+of one of those leaves.  There are at most \(1+kd\) such prefixes,
+and at most two child tests per visited nonzero internal prefix.
+The words are distinct because they are distinct leaves.  This
+constructs the first \(k\) support points in
+\begin{equation}
+ \widetilde O\bigl(k(d+1)^2K\bigr)
+ \label{eq:trace-cap-witness-cost}
+\end{equation}
+bit operations, without traversing empty subtrees.  The same
+procedure detects exhaustion if fewer than \(k\) points exist.
+For \(d=0\) it tests the single constant value and returns the
+empty word when that value is nonzero.
+
+\par\medskip\noindent\textbf{The trace polynomial and its obstruction.}
+The pointwise square \(D=F^2\) is the support indicator of \(F\),
+because \(v^2\) is \(0\) or \(1\) according as
+\(v\in\mathbb F_3\) is zero or nonzero.  If
+\(D=\sum_{\gamma,\eta}d_{\gamma,\eta}
+\chi_\gamma(x)\chi_\eta(z)\), private orthogonality yields
+\begin{equation}
+ T(x):=\sum_{z\in G_t}D(x,z)
+ =2^t\sum_\gamma d_{\gamma,0}\chi_\gamma(x)
+ =2^t\sum_\beta Q_\beta(x)^2
+ =H(x)\bmod3.
+ \label{eq:trace-cap-trace-polynomial}
+\end{equation}
+Thus \(T\) can be constructed by expanding \(F^2\), retaining
+the terms whose private mask is zero, and multiplying their
+coefficients by \(2^t\in\mathbb F_3\).  This scalar is
+\((-1)^t\); no enumeration of \(G_t\) is involved.  The
+support of \(T\) has at most \(s^2\) terms.
+
+Define the primary polynomial and the joint obstruction
+\begin{equation}
+ E_{\mathrm{tr}}=1-T^2,\qquad
+ B_{\mathrm{tr}}=F(1-T^2).
+ \label{eq:trace-cap-trace-obstruction}
+\end{equation}
+For any base word, \(E_{\mathrm{tr}}(x)=1\) exactly when
+\(T(x)=0\).  Hence
+\[
+ B_{\mathrm{tr}}(x,z)\ne0
+ \quad\Longleftrightarrow\quad
+ F(x,z)\ne0\ \text{ and }\ T(x)=0.
+\]
+The collected dictionary of \(B_{\mathrm{tr}}\) is nonempty
+precisely when trace detection fails.  The witness procedure on this
+joint polynomial returns \((x,z)\); the restricted dictionary
+\(F(x,\mathord\cdot)\) supplies the fibre description.  Its
+population is positive and divisible by three, as required.
+
+If the obstruction dictionary is empty, then \(T(x)=0\) implies
+\(F(x,z)=0\) for every \(z\).  The converse follows directly
+from \eqref{eq:trace-cap-trace-polynomial}.  Therefore
+\(E_{\mathrm{tr}}\) is exactly the empty-fibre indicator.
+It is the zero function if and only if no empty fibre exists;
+otherwise the primary witness procedure returns a word where its
+value is one.  The construction uses at most \(1+s^4\) terms for
+\(E_{\mathrm{tr}}\) and at most \(s+s^5\) terms for
+\(B_{\mathrm{tr}}\), before collection.  Sparse arithmetic and
+the witness bound give \eqref{eq:trace-cap-trace-cost}.
+
+\par\medskip\noindent\textbf{The support inequality.}
+For use in the cap test, let \(f:G_t\to\mathbb F_3\) be nonzero,
+with \(k\) nonzero Walsh coefficients and \(h\) nonzero values.
+Consider, only for this proof, the matrix whose column indexed by
+\(a\in G_t\) is the translate \(z\mapsto f(z+a)\).  Each
+column has exactly \(h\) nonzero entries.  Every row has some
+nonzero entry: fix a support point of \(f\) and translate it to
+the row in question.  Moreover, every column lies in the span of
+the \(k\) character columns appearing in \(f\), because
+\(\chi_\beta(z+a)=\chi_\beta(a)\chi_\beta(z)\).
+Its column rank \(r\) is at most \(k\).  Choose \(r\) actual
+columns forming a basis.  Their supports cover every row; a row
+vanishing on all basis columns would vanish on every column.  It
+follows that
+\begin{equation}
+ 2^t\le rh\le kh.
+ \label{eq:trace-cap-uncertainty}
+\end{equation}
+The algorithm does not construct this matrix.  In each nonempty
+private fibre the surviving private spectrum has at most \(b\)
+frequencies, so the inequality gives
+\begin{equation}
+ H(x)\ge\left\lceil\frac{2^t}{b}\right\rceil
+ \qquad\text{whenever }H(x)>0.
+ \label{eq:trace-cap-private-lower-bound}
+\end{equation}
+
+\par\medskip\noindent\textbf{The cap test when the private cube is large.}
+If \(F=0\), all fibres are empty, and the algorithm returns the
+constant indicator \(1\).  Assume henceforth that \(F\ne0\)
+and hence \(b\ge1\), and put \(M=2^t\).
+If \(M>Cb\), find any joint nonzero point by the witness
+procedure.  Over its base word, \eqref{eq:trace-cap-private-lower-bound}
+implies \(H(x)>C\).  Applying the prefix-tree procedure to
+\(F(x,\mathord\cdot)\) returns \(C+1\) distinct completions
+over this one base word.  This proves failure of the cap and gives
+the stipulated output.
+
+The comparison \(2^t>Cb\) requires no list of private words.
+If \(Cb=0\), it always holds.  Otherwise it is equivalent to
+\(t>\lfloor\log_2(Cb)\rfloor\), which is a binary-integer
+comparison.  In particular the nonzero case with \(C=0\) is
+handled in this branch.
+
+\par\medskip\noindent\textbf{The cap test when the private cube is small.}
+If \(M\le Cb\le Cs\), enumerate the \(M\) private words and
+construct
+\[
+ P_z(x)=F(x,z)\qquad(z\in G_t).
+\]
+Each \(P_z\) has at most \(s\) terms.  For every subset
+\(A\subseteq G_t\) of size \(C+1\), expand and collect
+\begin{equation}
+ A_A(x)=\prod_{z\in A}P_z(x).
+ \label{eq:trace-cap-subset-obstruction}
+\end{equation}
+The product has at most \(s^{C+1}\) terms before collection.
+It is nonzero at \(x\) exactly when all the distinct words in
+\(A\) lie in \(Y_x\).  A nonzero dictionary therefore gives,
+by restriction, the required primary word and its \(C+1\)
+completions.  Conversely, any fibre of population at least \(C+1\)
+contains such a subset, whose product is a nonzero function.
+Consequently all these dictionaries vanish if and only if the cap
+holds.  When \(M<C+1\), there are no subsets to test, and the
+cap holds because every fibre is contained in \(G_t\).
+
+\par\medskip\noindent\textbf{The indicator on cap success.}
+Suppose all subset tests vanish.  Define the collected Walsh
+polynomial
+\begin{equation}
+ E_C(x)=\sum_{j=0}^{\min(C,M)}(-1)^j
+   \sum_{\substack{A\subseteq G_t\\|A|=j}}
+   \left(\prod_{z\in A}P_z(x)\right)^2.
+ \label{eq:trace-cap-empty-indicator}
+\end{equation}
+The empty product is one.  At a base word with population \(h\le C\),
+the inner sum equals \(\binom hj\) in \(\mathbb F_3\), since
+the squared product is the indicator that every word of \(A\)
+is a completion.  Since also \(h\le M\), the entire expression
+is
+\[
+ \sum_{j=0}^h(-1)^j\binom hj
+ =\begin{cases}1,&h=0,\\0,&h>0.\end{cases}
+\]
+This calculation is the integer binomial identity followed by
+reduction modulo three.  No factorial is divided by in
+\(\mathbb F_3\), so it applies without a restriction such as
+\(C<3\).  It proves the required indicator property.  The same
+dictionary test and restriction procedure decide whether this
+indicator is nonzero and construct an empty-fibre base word when
+it is.
+
+For \(F\ne0\), cap success can only occur in the small-cube
+branch.  Its indicator uses at most
+\begin{equation}
+ R_C=\sum_{j=0}^{\min(C,M)}\binom Mj s^{2j}
+ \le (C+1)C^C s^{3C}\qquad(C\ge1)
+ \label{eq:trace-cap-indicator-support}
+\end{equation}
+terms before collection.  Indeed \(M\le Cs\),
+\(\binom Mj\le M^j\), and each of the at most \(C+1\)
+summands is at most \(C^Cs^{3C}\).  When \(C=0\), success
+means \(F=0\) and the indicator has one term.
+
+\par\medskip\noindent\textbf{Bit bounds and memory.}
+Input validation and collection fit within
+\(\widetilde O(L^2)\); for an already collected list they require
+less.  All dictionary arithmetic uses fixed-size coefficients and
+masks of length at most \(m\).  In the small-cube cap branch,
+constructing the \(P_z\) costs
+\(\widetilde O(Ms(m+1))\).  For fixed \(C\), there are at most
+\(M^{C+1}\) witness products, and their successive expansions
+cost at most
+\[
+ \widetilde O_C\bigl((m+1)M^{C+1}(s+1)^{C+1}\bigr)
+ \subseteq
+ \widetilde O_C\bigl((m+1)(s+1)^{2C+2}\bigr).
+\]
+A witness is extracted only from a nonzero product; the cost of
+that extraction is
+\(\widetilde O((n+1)^2(s+1)^{C+1})\).
+The indicator can be expanded subset by subset, with total cost
+\(\widetilde O_C((m+1)(s+1)^{3C})\).  Optional witness
+extraction from it costs
+\(\widetilde O((n+1)^2(R_C+1))\).  The large-cube branch uses
+one joint witness and at most \(C+1\) private witnesses, so it
+costs \(\widetilde O_C((m+1)^2(s+1))\).
+These estimates establish \eqref{eq:trace-cap-cap-cost}.
+Here \(\widetilde O\) suppresses logarithmic factors in
+\(L+m+s+2\), and the subscript \(C\) permits constants
+depending on the fixed cap.  Products may be processed one at a
+time, and each working dictionary has one of the polynomial support
+bounds just proved; working memory is therefore polynomial as well.
+
+An explicit cap-failure output uses \(n+(C+1)t\) bits for its
+words.  A trace-failure fibre description has at most \(s\)
+private masks, in addition to its base word and support point.
+An indicator with at most \(R\) terms uses
+\(O((n+1)R)\) bits.  These costs are included in the displayed
+estimates.  All arguments permit \(n=0\) and \(t=0\): the
+corresponding cube is a singleton, with the empty word as its only
+possible witness.  For \(F=0\), both algorithms return indicator
+one and the all-zero primary word when a word is requested.
+\end{proof}
+
+\begin{remark}[Degree bounds]
+\label{rem:trace-cap-degrees}
+The sparse estimates also control the degrees of every polynomial
+constructed above.  A character is a squarefree monomial in the
+sign coordinates, with the relations \(X_i^2=Z_j^2=1\).
+Define its Walsh degree to be the Hamming weight of its mask, and
+the degree of a nonzero dictionary to be the largest such weight.
+Set
+\[
+ \delta_x=\max_{(\alpha,\beta)\in S}|\alpha|,
+ \qquad \delta=\max_{(\alpha,\beta)\in S}
+                 (|\alpha|+|\beta|),
+\]
+with both maxima taken as zero if \(S\) is empty.  Exclusive-or
+can only decrease weight relative to the sum of the weights.
+Restrictions do not increase weight.  Thus the support and degree
+bounds are as follows; a zero dictionary automatically satisfies
+each upper bound.
+\[
+\begin{array}{c|c|c}
+ \text{polynomial}&\text{number of terms at most}&
+                    \text{Walsh degree at most}\\ \hline
+ D=F^2&s^2&\min(m,2\delta)\\
+ T&s^2&\min(n,2\delta_x)\\
+ E_{\mathrm{tr}}&1+s^4&\min(n,4\delta_x)\\
+ B_{\mathrm{tr}}&s+s^5&\min(m,\delta+4\delta_x)\\
+ A_A\ (|A|=C+1)&s^{C+1}&\min(n,(C+1)\delta_x)\\
+ E_C\ \text{on cap success}&R_C&\min(n,2C\delta_x)
+\end{array}
+\]
+For \(F=0\), the cap indicator is instead the one-term constant
+\(1\).  The respective degrees in the input coefficients are
+bounded by \(2,2,4,5,C+1,2C\).  These are bounds before any
+coefficient cancellations and do not rely on treating \(C\) as
+smaller than the characteristic.
+\end{remark}
+
+\begin{remark}[Explicit words and compressed dimensions]
+\label{rem:trace-cap-output-dimensions}
+If an empty sparse list and its dimensions are encoded only by
+binary integers, the ambient dimensions need not be bounded by that
+encoding length.  For example, take \(F=0\), \(t=0\), and
+\(n=2^r\).  Such a compressed input has length \(O(r)\), but
+writing the base word requested on trace success takes at least
+\(2^r\) output steps.  Thus an explicit-word running time must
+count the ambient lengths, or allow compressed witness output.
+The proof gives polynomial time in \(L+n+t\) without any
+convention about compressed dimension headers, and polynomial time
+in \(L\) under the explicit-coordinate convention used in the
+proposition.  For a nonempty sparse list with full joint masks,
+\(n+t\le L\) already follows from the first mask.  The native
+sparse-mask algorithm is preserved by making the zero-list case
+equally explicit.
+\end{remark}
