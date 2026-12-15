@@ -1,0 +1,83 @@
+\section{Boundary points in a point-in-polygon classifier}
+\label{sf:erickson-boundary-classifier}
+
+\sourcefindingfield{Source and version}{Jeff Erickson,
+\emph{Simple Polygons}, Spring 2023 course notes, live author-hosted
+HTML read on 15 December 2026; the displayed program in
+Section \emph{Point-in-Polygon Test}
+\cite[Point-in-Polygon Test]{Erickson2023SimplePolygons}.}
+
+\sourcefindingfield{What the source states}{The displayed classifier
+returns zero on the polygonal boundary. Its determinant-zero branch is
+executed only when the query abscissa lies in one of the edge's half-open
+abscissa intervals.}
+
+\sourcefindingfield{Counterexample}{Take the triangle with cyclic vertices
+$(0,0),(2,1),(1,3)$ and query its vertex $(2,1)$. The query has the unique
+largest abscissa. Neither incident edge passes its strict upper-bound
+test, and the third edge also fails its interval test. No branch changes
+the initial value, so the output is $-1$, although the query is on the
+boundary. Distinct vertex abscissae do not prevent this example.
+For the unit square, the two queries $(0,\tfrac12)$ and
+$(1,\tfrac12)$ return $+1$ and $-1$, respectively, instead of zero.}
+
+\sourcefindingfield{Repair}{Before applying the half-open crossing test
+to an edge $[r,s]$, return zero exactly when
+\[
+ \det(r-q,s-q)=0,\qquad
+ \min(r_x,s_x)\le q_x\le\max(r_x,s_x),\qquad
+ \min(r_y,s_y)\le q_y\le\max(r_y,s_y).
+\]
+These inclusive inequalities and collinearity are exactly membership in
+the closed segment. The additional test detects every boundary point and
+changes no branch on a point outside the boundary. It preserves the
+linear number of edge tests.}
+
+\sourcefindingfield{Surviving result and scope}{This is a boundary-case
+defect in the displayed classifier. It does not refute the Jordan
+polygon theorem, the parity argument away from the boundary, or the
+diagonal and triangulation statements. No review of all the notes is
+claimed.}
+
+\sourcefindingfield{Check}{The root worker evaluated every branch of the
+three explicit boundary examples. A separately written rational-arithmetic
+program reproduces those outputs and the corrected zeros; two interior
+and exterior controls are unchanged. The program and output are
+\path{code/c8_erickson_boundary_check.py} and \path{code/c8_erickson_boundary_check.json}.
+A separate checker read the live author HTML and verified every branch
+of these three examples and the inclusive segment repair. This is a
+targeted source check after the candidate findings were exposed, not a
+second independent discovery.}
+
+\section{A component-count cross-reference}
+\label{sf:erickson-component-cross-reference}
+
+\sourcefindingfield{Source and version}{The same live version of
+Erickson's notes, the paragraph immediately after the proof of
+Lemma $\ge 2$ and before the deduction of the Jordan polygon theorem
+\cite[Proof of the Jordan Polygon Theorem]{Erickson2023SimplePolygons}.}
+
+\sourcefindingfield{What the source states}{The paragraph refers to
+Lemma $\le 2$ when describing extension to polygons with holes.}
+
+\sourcefindingfield{Countercheck and repair}{The upper bound does not
+hold in that scope. Let
+\[
+ Q=[-3,3]^2,\quad
+ H_- =(-2,-1)\times(-\tfrac12,\tfrac12),\quad
+ H_+ =(1,2)\times(-\tfrac12,\tfrac12),
+\]
+and take the closed polygonal region $Q\setminus(H_-\cup H_+)$.
+Its complement is the disjoint union of the two open rectangles and
+$\mathbb R^2\setminus Q$. Each is nonempty and connected, and each is
+open and closed relative to that complement; hence there are exactly
+three components. For the union of the three boundary polygons there
+are four components, so using the boundary interpretation does not
+restore the upper bound. The immediately preceding argument is the
+lower-bound parity argument, and its local reference should be to
+Lemma $\ge 2$.}
+
+\sourcefindingfield{Surviving result and scope}{Only this local lemma
+reference is corrected. Neither the proof for one simple polygon nor
+any general claim about arbitrary surfaces is certified or refuted
+by this countercheck.}

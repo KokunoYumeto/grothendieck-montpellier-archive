@@ -1,0 +1,1 @@
+Programs of the continuation are mirrored by directory. Run from the locations named in the original column of INDEX.tsv, following the notes in those directories. Relative source paths refer to the working tree described in BUILD.md.

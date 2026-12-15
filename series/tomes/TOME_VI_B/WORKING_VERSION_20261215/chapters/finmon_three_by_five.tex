@@ -1,0 +1,414 @@
+% Attribution: GPT-6 Astra (OpenAI), ChatGPT Pro mode.
+% TOME_VI_B; 13 December 2026.
+\section{Three-by-five minimal ideals}
+\label{sec:finmon-three-by-five}
+
+The theorem originates in the AI-produced finite-monoid work
+\cite[\texttt{B:three-by-five-targets}]{FinArchiveTwenty}.
+The finite calculation below uses exact rational relation spaces and
+the normalized bar construction
+\cite[X, Section~2, Theorem~2.1, pp.~281--282]{MacLaneAct27}.
+The human topological input is Miller's theorem
+\cite[Theorem~A, p.~39]{SullivanMiller1984}, with its correction
+\cite[pp.~605--609]{SullivanMiller1985Correction}.
+The ordered cochain product is the usual simplicial cup product
+\cite[Section~3.2, pp.~206--207]{Hatcher2002}.
+
+\begin{theorem}[The three-by-five target obstruction]
+\label{thm:finmon-three-by-five-targets}
+No finite monoid whose classifying space is homotopy equivalent to
+\(S^2\times S^2\) has a minimal ideal with three minimal right ideals
+and five minimal left ideals, or with the two numbers interchanged.
+This holds for every finite maximal group in the minimal ideal.
+
+Among finite monoids whose classifying spaces are homotopy equivalent
+to \(\mathbb{CP}^{2}\) and whose minimal ideals have one of these two
+shapes, the minimum order is \(23\).
+\end{theorem}
+\sourcecredit{\citet[IV, Section~7, Theorem~7.1, pp.~121--122]{MacLaneAct27}.}
+
+\resultslibrary{592.36}{c/0592/index.html\#e-finmon-b-three-by-five-targets}
+
+\begin{proof}
+We first classify the possible balanced-form spaces, because every
+degree-two class factors through the corresponding action hull.
+Repeated column values reduce many cases to the preceding relative
+three-by-four obstruction. For the other hulls, cyclic restrictions,
+bar homology and explicit cup primitives eliminate every product
+case and all but one projective-plane case. The last case requires a
+bounded enumeration of the actual action images through order twenty-two;
+the already constructed order-twenty-three model then gives equality.
+
+We use the convention that a rectangular band has multiplication
+\((i,j)(i',j')=(i,j')\). The row set is \(I=\{0,1,2\}\), the
+column set is \(J=\{0,1,2,3,4\}\), and
+\[
+ V=\ker(\mathbb QI\longrightarrow\mathbb Q),\qquad
+ W=\ker(\mathbb QJ\longrightarrow\mathbb Q).
+\]
+Their dimensions are two and four. An actor is a pair
+\(h=(\sigma,\tau)\in I^I\times J^J\), with multiplication
+\[
+ (\sigma,\tau)(\alpha,\beta)
+       =(\sigma\alpha,\beta\tau).
+\]
+For a transformation \(f\) of a based finite set, put
+\[
+ (A_f)_{ij}=\mathbf1_{f(j)=i}-\mathbf1_{f(0)=i}
+ \qquad(i,j\ne0).
+\]
+A balanced form is a \(4\)-by-\(2\) matrix satisfying
+\begin{equation}
+ A_\tau^tL=LA_\sigma.
+ \label{eq:finmon-3x5-balance}
+\end{equation}
+The natural balanced presentation of Lemma~\ref{lem:band31-tor}
+identifies these forms with \(H^2\) of a monoid with the given
+minimal band. Extend the matrix by a zero row and column at the
+basepoints. The corresponding integral or rational cocycle is
+\begin{equation}
+ u_L(m,n)=L_{\tau_m(0),\sigma_n(0)}.
+ \label{eq:finmon-3x5-cocycle}
+\end{equation}
+In particular, this description gives all degree-two classes.
+
+\emph{The complete relation-space classification.}
+Order the eight matrix entries row by row. For an actor \(h\),
+let \(R(h)\subset\mathbb Q^8\) be the row space of its balancing
+equations. Given a sum \(R\) of actor relation spaces, put
+\[
+ H(R)=\{h:R(h)\subseteq R\}.
+\]
+Balancing is preserved by products. Thus \(H(R)\) is a monoid
+containing the identity and the fifteen constant pairs. Its aggregate
+relation space is exactly \(R\): every actor in the hull has its
+relations in \(R\), and the actors generating \(R\) belong to it.
+If \(R\) is the relation space of a source monoid, the action map to
+\(H(R)\) consequently induces an isomorphism on rational \(H_2\).
+Every degree-two rational class of the source is pulled back from
+this hull.
+
+There are \(3^3 5^5=84375\) actor pairs. Their distinct proper
+individual relation spaces have the following ranks:
+\[
+\begin{array}{c|rrrrrr}
+ \text{rank}&0&2&4&5&6&7\\\hline
+ \text{number of spaces}&1&10&1813&3900&1870&165.
+\end{array}
+\]
+Closure under sums gives \(68719\) proper spaces, in \(214\)
+orbits under \(S_3\times S_5\). Here is a precise finite procedure
+for this calculation and its numbering. Represent a rational row
+space by its reduced row-echelon basis, clearing denominators and
+dividing each row by the gcd of its entries, with first nonzero entry
+positive. Sort the individual spaces first by rank and then
+lexicographically. Begin a queue with the zero space. For each queued
+representative, add each sorted individual space. Discard a full-rank
+sum or a sum already in a recorded orbit; otherwise append the sum
+and record all its \(720\) relabelings. Number newly appended
+representatives starting at zero.
+
+This procedure terminates with the counts just given. It considers
+all \(214\cdot7759=1660426\) representative joins, including the
+zero summand. To prove completeness, conjugate any sum by a
+relabeling that puts its first summand in a queued orbit. Individual
+actor spaces are invariant as a collection under relabeling, so adding
+all individual spaces to representatives also covers additions to
+every member of every orbit. Induction on the number of summands
+then covers every possible source relation space. Conversely, every
+space in the queue is generated by actual actor relations. All ranks,
+joins, orbit comparisons, and hull equalities in this procedure are
+over \(\mathbb Q\). An implementation is
+\path{code/c6_three_by_five/classify.py}; the literal representative
+spaces and transformation hulls are in
+\path{code/c6_three_by_five/classification.json}.
+
+Only \(164\) orbits have degree-two dimension one or two. Their
+complete division is
+\[
+\begin{array}{c|rrr}
+ \dim H^2&\text{all forms of rank at most one}
+   &\text{common repeated columns}&\text{new hulls}\\\hline
+ 1&8&37&26\\
+ 2&6&47&40.
+\end{array}
+\]
+The first category has every square zero by
+Lemma~\ref{lem:finmon-rank-one-square}; polarization over
+\(\mathbb Q\) makes every mixed product zero as well.
+
+For the second category, regard a form as a function on \(J\times I\)
+with zero basepoint row and column. Declare \(j\sim k\) when
+\(L(j,i)=L(k,i)\) for every balanced form and every \(i\in I\).
+Equation~\eqref{eq:finmon-3x5-balance} makes this an invariant
+equivalence relation for every column actor. The quotient has at most
+four columns. Its augmentation map \(W\twoheadrightarrow W'\)
+is surjective, and every balanced form descends. Pullback and descent
+are inverse on the balanced spaces, so the resulting action quotient
+induces an isomorphism on rational \(H_2\).
+
+These are relative reductions. The zero-product arguments in the proof
+of Theorem~\ref{thm:finmon-three-by-three-cups} and
+Corollary~\ref{cor:finmon-three-by-four-relative}
+apply to maps from the original finite-CW source, without assuming
+finite CW type for the intermediate action monoid. With one or two
+columns the matrix rank-one argument suffices. For the even-square
+three-by-four possibility, the integral balanced tensor presentation
+also gives a surjection on \(H_2\): it is the quotient induced by
+the surjection \(W\to W'\) and the additional actor relations.
+When the source has \(H_2=\mathbb Z\), a primitive class on the
+cyclic target therefore pulls back primitively. Its even square
+cannot be the square of a generator of \(H^2(\mathbb{CP}^2;\mathbb Z)\).
+
+\emph{Fourth-homology calculations for the new hulls.}
+For any of the remaining \(66\) hulls, let \(q=|H|-16\).
+The normalized two-sided bar for the contracted band algebra has
+degree \(d\) term of rank \(8q^d\). With nonidentity outside
+actors as letters, its differential is
+\begin{align*}
+ d(w[m_1|\cdots|m_d]v)
+ ={}&(wm_1)[m_2|\cdots|m_d]v\\
+ &+\sum_{a=1}^{d-1}(-1)^a
+ w[m_1|\cdots|m_am_{a+1}|\cdots|m_d]v\\
+ &+(-1)^d w[m_1|\cdots|m_{d-1}](m_dv).
+\end{align*}
+A band product is zero in the contracted algebra and an internal
+identity gives a degenerate term. The row and column matrices above
+give the two end actions. Literal transformation composition proves
+the module identities and hence \(d^2=0\) over the integers.
+
+The following table lists all \(58\) hulls with zero fourth
+homology over \(\mathbb F_5\). The last two columns are the ranks
+of \(d_2\) and \(d_3\) over that field.
+\begin{center}
+\small
+\begin{tabular}{p{.49\linewidth}rrrr}
+ \text{hull numbers}&\(\dim H^2\)&\(q\)&\(r_2\)&\(r_3\)\\\hline
+ 108, 109, 111, 114, 119, 121, 122, 171&1&4&25&103\\
+ 172&1&5&33&167\\
+ 118&1&7&48&344\\
+ 99, 178, 211, 212, 213&1&8&57&455\\
+ 104&1&9&65&583\\
+ 163, 199&1&10&73&727\\
+ 105, 160, 165&1&12&89&1063\\
+ 97&1&13&97&1255\\
+ 159&1&14&105&1463\\
+ 81, 83, 87, 92, 94, 98, 107, 169&2&2&10&22\\
+ 106, 170&2&3&18&54\\
+ 91, 103, 185, 186, 187&2&4&26&102\\
+ 96&2&5&34&166\\
+ 90, 136, 137, 157, 158, 202, 203, 204, 205, 206, 208&2&6&42&246\\
+ 168, 195, 196&2&7&50&342\\
+ 201, 207&2&8&57&455\\
+ 138&2&8&58&454\\
+ 153&2&9&66&582\\
+ 151&2&11&82&886.
+\end{tabular}
+\end{center}
+Every row satisfies \(r_2+r_3=8q^2\). Since rational matrix ranks
+are at least ranks modulo five, and \(d_2d_3=0\) bounds their sum
+by \(8q^2\), the rational middle homology is zero too.
+Lemma~\ref{lem:band31-tor} identifies this middle homology with
+\(H_4(BH;\mathbb Q)\). All degree-two products on these hulls,
+and hence on their source monoids, vanish.
+The finite rank computations construct the displayed integer
+differentials, retaining explicit independent column sets modulo five;
+they are given in \path{code/c6_three_by_five/bar_tools.py} and
+\path{code/c6_three_by_five/hull_checks.json}.
+
+\emph{The eight remaining literal hulls.}
+For completeness, they can be defined without their orbit numbers.
+The following tuples are the entries of their balanced matrices;
+the parameters range independently over \(\mathbb Q\). The hull
+consists of all transformation pairs satisfying
+\eqref{eq:finmon-3x5-balance} for every displayed matrix.
+\begin{equation}
+\begin{array}{c|l|r}
+ &\text{balanced matrix entries}&|H|\\\hline
+ 139&(y,y-x,y-x,0,x,0,y,0)&28\\
+ 142&(x+y,x+y,x+y,0,x,0,y,0)&26\\
+ 164&t(1,1,0,1,-1,0,1,0)&34\\
+ 194&(x,-y,-y,0,y,0,2y,0)&22\\
+ 197&(0,-y,-y,0,x,0,y,0)&26\\
+ 198&t(-2,-1,-1,0,-2,0,1,0)&30\\
+ 200&t(0,-1,-1,0,2,0,1,0)&30\\
+ 210&(x-y,-y,x,-y,-y,0,y,0)&22.
+\end{array}
+\label{eq:finmon-3x5-eight-hulls}
+\end{equation}
+These coefficient vectors are saturated integral bases of their
+balanced spaces.
+
+Some actors are forbidden on a finite-CW source. For an actor \(a\),
+let \(G_a\) be the eventual cyclic group in its positive powers,
+let \(e\) be its identity, and let \(g=ea\) generate this group.
+The restriction of an integral cocycle \(u\) has residue
+\begin{equation}
+ c_a(u)=\sum_{h\in G_a}u(h,g)\pmod{|G_a|}.
+ \label{eq:finmon-3x5-character}
+\end{equation}
+Normalizing at the local identity subtracts \(u(e,e)\) from each
+term and leaves this residue unchanged. This is the usual cyclic
+cohomology calculation
+\cite[IV, Section~7, Theorem~7.1, pp.~121--122]{MacLaneAct27}.
+
+If this residue is nonzero for a hull cocycle, a preimage of \(a\)
+in the original finite monoid has an eventual cyclic group mapping
+onto \(G_a\). Pullback on \(H^2(-;\mathbb Z)\) along a surjection
+of finite groups is injective: the natural identification with
+\(\operatorname{Hom}(-,\mathbb Q/\mathbb Z)\) makes this
+precomposition of characters. The local group has an actual map
+from its classifying space into \(BM\), by regarding its identity
+as an object of \(\operatorname{Kar}(M)\) and using
+Proposition~\ref{prop:finmoncat-retract}. Miller's theorem makes that
+map null-homotopic when \(BM\) has finite CW type. Its pullback
+of every positive-degree integral class must therefore be zero,
+which excludes the actor.
+
+Number the actors of each hull with the fifteen row-major constant
+pairs first, followed by the remaining pairs in lexicographic order.
+Formula~\eqref{eq:finmon-3x5-character} gives the following exclusions.
+Each displayed actor has eventual group of order two and a nonzero
+residue for at least one of the integral basis forms. All subsets of
+the remaining nonidentity outside actors are tested for closure.
+The table gives the number of subsets tested, the number closed, and
+the unique maximal allowed hull \(H'\).
+\begin{center}
+\small
+\begin{tabular}{c|lrrrrr}
+ \(H\)&forbidden actors&tested&closed&\(\lvert H'\rvert\)&\(r_2\)&\(r_3\)\\\hline
+ 139&21, 22, 23, 27&256&196&24&57&455\\
+ 142&20, 21, 22, 25&64&49&22&43&245\\
+ 164&26, 27, 32, 33&16384&2186&30&105&1460\\
+ 197&21, 25&256&196&24&57&455\\
+ 198&22, 23, 24, 29&1024&784&26&71&729\\
+ 200&22, 23, 24, 29&1024&784&26&71&729.
+\end{tabular}
+\end{center}
+Except for \(164\), the last two columns sum to
+\(8(|H'|-16)^2\). Thus these five allowed hulls have zero fourth
+rational homology. The original source action factors through the
+appropriate \(H'\), and its degree-two classes are restrictions
+of the classes of \(H\), so all their products again vanish.
+It is not necessary that \(H'\) have the same second Betti number
+as \(H\).
+
+\emph{A short primitive in hulls \(194\) and \(210\).}
+Besides the band and identity, these hulls have respectively the
+following six actors. A string records successive values of a map.
+\[
+\begin{array}{c|lll}
+194&(020,02000)&(020,30333)&(020,43444)
+   \\ &(202,03000)&(202,20222)&(202,34333)\\
+210&(020,03300)&(020,21122)&(020,40044)
+   \\ &(202,04400)&(202,12211)&(202,30033).
+\end{array}
+\]
+For arbitrary balanced forms \(L,K\), define
+\begin{equation}
+ P_{L,K}(m,n,p)=u_L(m,n)u_K(n,p).
+ \label{eq:finmon-3x5-short-primitive}
+\end{equation}
+We show that \(\delta P_{L,K}=u_L\smile u_K\), over the integers
+when the forms are integral. Write
+\[
+ \alpha_m=[\sigma_m(0)]-[0]\in V,\qquad
+ \beta_m=[\tau_m(0)]-[0]\in W.
+\]
+The displacement identities are
+\(\alpha_{mn}=\alpha_m+m\alpha_n\) and
+\(\beta_{mn}=\beta_n+\beta_m n\). Expanding the five terms of
+the coboundary, or using the two cocycle identities, gives
+\begin{align*}
+ (\delta P_{L,K})(m,n,p,q)
+  ={}&u_L(m,n)u_K(p,q)\\
+    &+L(\beta_m n,\alpha_p)K(\beta_n p,\alpha_q).
+\end{align*}
+If \(n\) is in the band, its augmentation action is zero, so the
+first factor in the second line vanishes. If \(p\) is in the
+band, the second factor vanishes. Otherwise, on a normalized
+four-simplex, \(n,p\) are both nonidentity outside actors. Their
+row maps are \(020\) or \(202\), and hence
+\[
+ A_{\sigma_n}=\pm\begin{pmatrix}0&0\\1&0\end{pmatrix},
+ \qquad \alpha_p\in\{0,(0,1)^t\}.
+\]
+Consequently \(A_{\sigma_n}\alpha_p=0\), and balancing gives
+\(L(\beta_m n,\alpha_p)=L(\beta_m,n\alpha_p)=0\).
+Normalization handles simplices containing an identity. This proves
+the claimed primitive and all degree-two products vanish in both
+hulls.
+
+Every two-dimensional balanced space has now been covered. In each
+case all degree-two products pull back to zero on a finite-CW source.
+The nonzero mixed product in \(H^*(S^2\times S^2;\mathbb Q)\)
+therefore excludes that target for a rectangular minimal band.
+For an arbitrary finite minimal maximal group, apply
+Lemma~\ref{lem:finmon-rat-collapse}. It gives a quotient with the
+same row and column sets and an isomorphism of rational cohomology
+rings. All uses of Miller's theorem above are made on the original
+monoid, after pulling the integral hull cocycle back along the
+composite action map. No finite CW property of the group-collapse
+quotient is needed. This proves the unbounded product obstruction.
+
+\emph{The projective-plane bound.}
+Suppose now that \(|M|\le22\) and \(BM\simeq\mathbb{CP}^{2}\).
+Its minimal maximal group is trivial: a three-by-five Rees ideal with
+group \(G\) has \(15|G|\) elements, already at least \(30\) if
+\(G\ne1\). Its balanced space is one-dimensional. All cases
+except hull \(164\) have already been excluded by a zero square
+or the relative even-square obstruction.
+
+For hull \(164\), let \(N\) be the actual faithful action image
+of \(M\). This quotient fixes the minimal band. Thus
+Lemma~\ref{lem:finmon-band-quotient-h3} gives
+\(H_2(BN;\mathbb Z)=\mathbb Z\), and \(|N|\le22\).
+There are \(2186\) closed allowed submonoids containing the whole
+band and identity. Exactly \(1385\) have order at most \(22\).
+Their integral second homology groups are all free, with the
+following distribution:
+\[
+\begin{array}{c|rrrrr}
+ \operatorname{rank}H_2&1&2&3&4&8\\\hline
+ \text{number}&846&437&86&15&1.
+\end{array}
+\]
+These groups are computed by the Smith form of the integral
+degree-one balanced bar differential. All \(846\) cases with
+\(H_2=\mathbb Z\) are retained; no third-homology condition is
+used to select the action images.
+
+For \(842\) of them, the ranks of \(d_2,d_3\) modulo five sum
+to the full middle dimension, so \(H_4(BN;\mathbb Q)=0\).
+The degree-two generator of the source is pulled back from the
+image, and its square is therefore zero. The remaining four all
+have order \(22\). In the band-first actor numbering of hull
+\(164\), their outside-band sets are
+\[
+\begin{gathered}
+ \{17,18,19,20,21,29,30\},\qquad
+ \{17,18,19,20,28,29,30\},\\
+ \{18,19,20,21,28,29,31\},\qquad
+ \{18,20,21,28,29,30,31\}.
+\end{gathered}
+\]
+The bar ranks \((r_1,r_2,r_3)=(7,40,246)\) give
+\[
+ (\dim H_2,\dim H_3,\dim H_4)(BN;\mathbb F_5)=(1,1,2)
+\]
+in each case. An onto map from a source of at most \(22\) elements
+to any of these images is bijective, hence an isomorphism. Its
+nonzero third homology over \(\mathbb F_5\) excludes
+\(\mathbb{CP}^{2}\). This deals with nonfaithful sources as well
+as faithful ones. The full subset list, integral Smith forms, and
+selected bar columns are specified by
+\path{code/c6_three_by_five/check_small_images.py} and
+\path{code/c6_three_by_five/small_image_checks.json}.
+
+The explicit monoid of Theorem~\ref{thm:finmon-cp23} has order
+\(23\), this minimal-ideal shape, and classifying space
+\(\mathbb{CP}^{2}\), proving attainability. Passing to the
+opposite monoid interchanges the row and column sets and reverses
+the nerve simplices, so the same conclusions hold for shape
+five-by-three.
+\end{proof}

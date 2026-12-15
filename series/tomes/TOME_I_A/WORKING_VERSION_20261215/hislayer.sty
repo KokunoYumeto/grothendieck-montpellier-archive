@@ -1,0 +1,34 @@
+% Narrow removable layer for the three exactly bound C2 passages.
+% This rendering adapter supports uline, deleted, inserted, unsure and illegible.
+% All source alternatives remain visible. It is not the entire archive package.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{hislayer}[2026/12/11 selected mathematical passages]
+\newif\ifhislayer
+\hislayerfalse
+\DeclareOption{on}{\hislayertrue}
+\ProcessOptions\relax
+\ifhislayer
+ \RequirePackage{luacolor}
+ \RequirePackage{lua-ul}
+ \newcount\CtwoDeletionDepth
+ \newunderlinetype\CtwoStrike[\number\CtwoDeletionDepth @\number\dimexpr1ex\relax]{\leaders\vrule height .55ex depth -.45ex}
+ \newunderlinetype\CtwoUnderline{\leaders\vrule height -.65ex depth .75ex}
+ \protected\long\def\deleted#1{{\advance\CtwoDeletionDepth by1\relax\CtwoStrike#1}}
+ \protected\long\def\uline#1{{\CtwoUnderline#1}}
+ \protected\long\def\inserted#1{\ifmmode\langle#1\rangle\else\ensuremath{\langle}#1\ensuremath{\rangle}\fi}
+ \protected\long\def\unsure#1{\ifmmode{#1}^{\scriptscriptstyle ?}\else{#1}\textsuperscript{?}\fi}
+ \protected\long\def\illegible#1{\ifmmode\text{[illeg.~#1]}\else[illeg.~#1]\fi}
+\fi
+\newcommand{\hispassage}[1]{%
+ \ifhislayer
+  \IfFileExists{his/#1.tex}{\input{his/#1.tex}}{\PackageError{hislayer}{Missing selected passage #1}{The selected source must be materialized before compiling.}}%
+ \fi}
+\RequirePackage{environ}
+\NewEnviron{withouthis}{\ifhislayer\else\BODY\fi}
+\newenvironment{hiscommentary}{\par\smallskip\noindent\textbf{Commentary. }\ignorespaces}{\par}
+\newenvironment{hisblock}[1]
+ {\par\medskip\noindent{\small\itshape #1}\par\nopagebreak\begin{quote}\small}
+ {\end{quote}\medskip}
+\newenvironment{hisfrench}{\par\noindent\textbf{French text. }\ignorespaces}{\par}
+\newenvironment{hisenglish}{\par\smallskip\noindent\textbf{Aligned English. }\ignorespaces}{\par}
+\endinput

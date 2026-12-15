@@ -1,0 +1,11 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{hislayer}[2026/12/11 Own front-only layer for current admitted sections]
+\newif\ifshowhis
+\ifdefined\IncludeHisText\showhistrue\else\showhisfalse\fi
+\newcommand{\hispassage}[1]{%
+ \ifshowhis
+  \def\hisfront{front}\def\hisrequested{#1}%
+  \ifx\hisfront\hisrequested\input{HIS_FRONT.tex}%
+  \else\PackageError{hislayer}{Unfilled manuscript passage #1}{Fill and validate the requested passage before building.}\fi
+ \fi}
+\newenvironment{withouthis}{\ifshowhis\setbox0=\vbox\bgroup\fi}{\ifshowhis\egroup\fi}

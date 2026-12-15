@@ -1,0 +1,2290 @@
+\section{Induced nerves, coefficient tests, and localization}
+\label{c2oldnerve-section}
+
+The two total categories attached to a simplicial diagram retain
+different information.  We construct induction under the first
+base-change condition, identify the comparisons with its two nerves,
+and calculate their failures with integral coefficients.
+The examples separate constant vertex coefficients from arbitrary
+coefficients on the arrow topos.  A final calculation identifies
+the different obstruction caused by nonflat scalar extension.
+
+\paragraph{Methods.}
+The proofs use adjunction bars, Kan extensions, finite face posets,
+coefficient diagrams, and point-free Yoneda tests in slice topoi.
+The adjunction identities and standard split bars follow the conventions
+of the Stacks Project, Sections~4.24 and~14.34
+\cite[Tags 0036 and 08N8]{Stacks}.  The particular action, comparison
+and colimit calculations below are proved explicitly.
+
+All categories are small in a fixed universe and all topoi are
+Grothendieck topoi.  A geometric morphism is called \emph{essential}
+if its inverse image on sets has a left adjoint; a fibered topos is
+\emph{good} when all its transitions are essential.
+For cartesian coefficient rings, module inverse images are ordinary
+sheaf inverse images, hence exact and flat-preserving.
+A first-total module has transition maps \(g^*E_{i'}\to E_i\)
+for \(g:i\to i'\); a second-total module has maps
+\(E_i\to g^*E_{i'}\).  Exactness is tested at every level.
+
+\begin{lemma}[Module adjoints and flat free modules]
+\label{c2oldnerve-free-modules}
+Let \(a:Z\to W\) be essential, and let \(A\to a^{-1}B\) be a
+map of rings.  The scalar-restriction inverse image on modules has
+a left adjoint.  For an object \(S\) of \(Z\),
+\[
+ a_!(A[S])\cong B[a_!^{\rm set}S].
+\]
+The module \(A[S]\) is flat, and every module is a quotient of one
+of this form.
+\end{lemma}
+\begin{proof}
+For a \(B\)-module \(N\), free-module and set adjunctions give
+\[
+ \operatorname{Hom}_A(A[S],a^*N)
+ \cong\operatorname{Hom}_Z(S,a^{-1}\operatorname{Forget}N)
+ \cong\operatorname{Hom}_B(B[a_!^{\rm set}S],N).
+\]
+Present any \(A\)-module by two free modules on topos objects:
+use the free module on its underlying object and then the free
+module on the kernel.  Taking the cokernel of the corresponding
+representing objects constructs \(a_!\).  Yoneda proves
+independence of the presentation, functoriality, and the adjunction.
+
+On a site, \(A[S]\) is the sheafification of
+\(U\mapsto A(U)[S(U)]\).
+For a right \(A\)-module \(N\), its tensor with \(A[S]\) is the
+sheafification of \(U\mapsto N(U)^{(S(U))}\).
+Monomorphisms remain injective in this formula, and sheafification
+is exact.  Tensor product is already right exact, so \(A[S]\) is
+flat.  This argument also treats arbitrary sums of such modules.
+The free module on the underlying object maps epimorphically to
+the original module.
+\end{proof}
+
+Let \(R\) denote evaluation on levels of a first-total category,
+and \(E_!\) its left adjoint.  It is given by
+\begin{equation}
+ (E_!P)_j=\bigoplus_{g:j\to i}g^*P_i .
+ \label{c2oldnerve-eq-first-induction}
+\end{equation}
+The identity-arrow summands give the unit of this adjunction.
+For cartesian rings this functor is exact and preserves levelwise
+flatness.  Free flat modules at the levels and its counit therefore
+give epimorphisms from induced flat objects onto every first-total
+module.  Left adjoints on all levels also construct the relevant
+ordinary total left adjoint: apply them to a presentation by
+induced objects and take its cokernel; the same Hom adjunctions
+prove that the construction is independent of presentation.
+
+Put \(T=E_!R\).  The standard adjunction bar of \(H\) has term
+\(T^{r+1}H\) in chain degree \(r\), with faces
+\(T^a\varepsilon T^{r-a}\) and alternating differential.
+Chain degree \(r\) is cohomological degree \(-r\).
+For a double complex with internal cochain degree \(m\), total
+degree is \(m-r\) and its differential is
+\(\partial+(-1)^r d_{\rm internal}\).
+Thus \(V[r]\) denotes a module placed in degree \(-r\).
+
+We will use the elementary resolving-class criterion: if an
+additive class containing zero is closed under sums, surjects
+onto every object, and an additive right exact functor takes
+acyclic bounded-above complexes from that class to acyclic
+complexes, it computes the bounded-above left derived functor.
+The construction and criterion are given in the Stacks Project,
+Tags 05T7 and 06XN.  The acyclicity checks needed here are supplied
+below, including for arbitrary complex differentials.
+
+\subsection{One-sided pseudo-categories and their nerves}
+
+Let $\Delta$ be the category of nonempty finite ordered sets.
+A simplicial topos has geometric morphisms
+$X(\alpha):X_n\to X_m$ for $\alpha:[m]\to[n]$.
+Write $v_i$ for a vertex, $e_{ij}$ for an edge, $d_i$ for a face,
+and $s=X(v_0),t=X(v_1):X_1\to X_0$.
+A \emph{one-sided pseudo-category} satisfies the base-change
+isomorphism
+\begin{equation}\label{c2oldnerve-eq-first-BC}
+ v_n^*s_*\xrightarrow\sim d_{n+1*}e_{n,n+1}^*
+ \qquad(n\geq1)
+\end{equation}
+on sheaves of sets. It is \emph{two-sided} if also
+\begin{equation}\label{c2oldnerve-eq-second-BC}
+ t^*v_{0*}\xrightarrow\sim e_{01*}d_0^*
+ \qquad(n\geq1).
+\end{equation}
+We assume goodness when left adjoints are used. A coefficient ring
+on $X_0$ with invertible equivariance identifies all its vertex
+pullbacks, giving cartesian rings $\mathcal O_n$. All module inverse
+images in this simplicial setting are ordinary sheaf inverse images,
+so they are exact and preserve flat modules.
+
+An equivariant module $(M,b)$ has
+$b:s^*M\to t^*M$, identity on the degeneracy
+$\sigma:X_0\to X_1$, and
+\begin{equation}\label{c2oldnerve-eq-action}
+ e_{12}^*b\,e_{01}^*b=e_{02}^*b.
+\end{equation}
+Its first nerve has levels $v_n^*M$ and transition
+$e_{\alpha(m),n}^*b$ for $\alpha:[m]\to[n]$.
+Its second nerve has levels $v_0^*M$ and transition
+$e_{0,\alpha(0)}^*b$. We denote them $\operatorname{ner} M$ and $\operatorname{ner}^oM$.
+
+The initial d\'ecalage $Y=\operatorname{Dec}_1X$ has
+$Y_n=X_{n+1}$ and $Y(\beta)=X(\widehat\beta)$, where
+\[
+ \widehat\beta(0)=0,\qquad
+ \widehat\beta(k+1)=\beta(k)+1.
+\]
+Its maps $q':Y\to X$ are $d_0$ at each level, and its map
+$\pi:Y\to X_0$ uses the first vertices. A superscript $o$ denotes
+the induced maps of second total topoi.
+For $L\in\operatorname{Mod}(\mathcal O_0)$ put
+\begin{equation}\label{c2oldnerve-eq-induced-data}
+ M=t_!s^*L,\qquad
+ \eta:s^*L\longrightarrow t^*M,\qquad
+ A_n=d_{0,n!}r_{n+1}^*L,\quad r_n=v_0:X_n\to X_0.
+\end{equation}
+Let $\psi_n:A_n\to r_n^*M$ be adjoint to $e_{01}^*\eta$.
+Let $b'_\beta:A_i\to X(\beta)^*A_m$ be the left mate of the
+commuting d\'ecalage square for $\beta:[m]\to[i]$.
+
+For fixed $n$ set $J_n=(\Delta/[n])^{\rm op}$.
+The coefficient diagram
+\begin{equation}\label{c2oldnerve-eq-G-diagram}
+ G_{n,L}(\alpha:[i]\to[n])=X(\alpha)^*A_i
+\end{equation}
+uses the maps $X(\alpha)^*b'_\gamma$ on
+$\alpha\to\alpha\gamma$.
+Once $M$ has its induced action, define
+$F_{n,L}:[n]\to\operatorname{Mod}(\mathcal O_n)$ by
+$F_{n,L}(j)=v_j^*M$ and $F_{n,L}(j\leq k)=e_{jk}^*b$.
+The functor $\inf:J_n\to[n]$ takes $\alpha$ to $\alpha(0)$.
+For a covariant diagram $G$ on a category $J$, our category bar is
+\begin{equation}\label{c2oldnerve-eq-category-bar}
+ C_r(J,G)=\bigoplus_{x_0\to\cdots\to x_r}G(x_0).
+\end{equation}
+The zeroth face applies the coefficient map and deletes $x_0$;
+the other faces delete the indicated object, composing adjacent
+arrows where necessary. The boundary is their alternating sum.
+
+\begin{theorem}[Induction and the precise nerve tests; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0713/index.html\#e-vol-iii-d-schemes-theorem-nerve}{results library~713.5}}]
+\label{c2oldnerve-theorem-nerve}
+For a good one-sided pseudo-category with the cartesian coefficient
+ring just specified, $M$ in \eqref{c2oldnerve-eq-induced-data} has the unique
+induced equivariant action characterized by
+\begin{equation}\label{c2oldnerve-eq-induced-action}
+ e_{12}^*b\,e_{01}^*\eta=e_{02}^*\eta.
+\end{equation}
+It is left adjoint induction from modules on $X_0$.
+For every $\beta:[m]\to[i]$,
+\begin{equation}\label{c2oldnerve-eq-psi-compatibility}
+ X(\beta)^*\psi_m\,b'_\beta
+ =e_{0,\beta(0)}^*b\,\psi_i.
+\end{equation}
+Consequently these maps give a natural morphism
+\begin{equation}\label{c2oldnerve-eq-second-nerve-map}
+ \Psi_L:q'^{o}_!\pi^{o*}L\longrightarrow\operatorname{ner}^o(M).
+\end{equation}
+The first-total underived comparison is always an isomorphism:
+\begin{equation}\label{c2oldnerve-eq-underived-nerve}
+ q'_!\pi^*L\simeq\operatorname{ner}(M),\qquad
+ \operatorname*{colim}_{J_n}G_{n,L}=F_{n,L}(n).
+\end{equation}
+
+If every $d_{0,i!}$ preserves flat short exact sequences, then
+$Lq'_!$ exists on bounded-above complexes. For flat $L$ its
+comparison to \eqref{c2oldnerve-eq-underived-nerve}, at level $n$, is
+\begin{equation}\label{c2oldnerve-eq-first-derived-nerve}
+ (Lq'_!\pi^*L)_n\simeq C_\bullet(J_n,G_{n,L})
+ \longrightarrow F_{n,L}(n).
+\end{equation}
+
+For specified $L$, the morphism \eqref{c2oldnerve-eq-second-nerve-map} is
+invertible exactly under the coefficient condition $\mathrm{BC}_L$
+\begin{equation}\label{c2oldnerve-eq-restricted-BC}
+ \psi_n:d_{0,n!}r_{n+1}^*L\xrightarrow\sim r_n^*t_!s^*L
+ \quad\text{for every }n\geq0.
+\end{equation}
+This condition also makes the augmented first-total bar
+contractible at each level. Under the hypotheses of
+\eqref{c2oldnerve-eq-first-derived-nerve}, it makes the derived comparison
+an isomorphism. Two-sidedness implies \eqref{c2oldnerve-eq-restricted-BC}.
+
+More generally let $\theta:G_{n,L}\to F_{n,L}\inf$ have
+$\theta_\alpha=X(\alpha)^*\psi_i$, and form the homological cone
+\begin{align}
+ T_{n,L,r}&=C_r(J_n,F_{n,L}\inf)\oplus C_{r-1}(J_n,G_{n,L}),
+ \label{c2oldnerve-eq-obstruction-cone}\\
+ \partial(y,x)&=(\partial y+C(\theta)x,-\partial x).\notag
+\end{align}
+The first-total augmentation is a levelwise chain homotopy
+equivalence exactly when every $T_{n,L}$ is contractible.
+Under the hypotheses of \eqref{c2oldnerve-eq-first-derived-nerve}, the
+derived comparison is an isomorphism exactly when every
+$T_{n,L}$ is acyclic.
+\end{theorem}
+
+The last criterion concerns homotopies at each level. It does not
+claim that a choice of these homotopies is compatible with the
+transitions of the total topos. Nor does equality of the two
+colimits identify $G_{n,L}$ with $F_{n,L}\inf$.
+
+
+\subsection{Induction and the comparison criteria}
+
+We prove that induction and its comparison maps require only
+the first base-change axiom, taking particular care over the
+associativity of the induced action.
+
+\begin{lemma}[The induced action; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0713/index.html\#e-vol-iii-d-schemes-lemma-derived-induced-action}{results library~713.21}}]
+\label{c2oldnerve-lemma-derived-induced-action}
+For the good one-sided pseudo-category fixed above, $M=t_!s^*L$ has the
+action \eqref{c2oldnerve-eq-induced-action} and is left adjoint induction.
+\end{lemma}
+
+\begin{proof}
+The first base-change isomorphism in dimension one and its
+conjugate adjunction give, for modules $P,Q$ on $X_1$,
+\begin{equation}\label{c2oldnerve-eq-induced-bijection}
+ \operatorname{Hom}_{X_1}(s^*t_!P,Q)
+ \simeq\operatorname{Hom}_{X_2}(e_{01}^*P,e_{12}^*Q),
+ \quad h\longmapsto e_{12}^*h\,e_{01}^*\eta_P.
+\end{equation}
+Indeed its intermediate left base-change isomorphism is
+$e_{12!}e_{01}^*P\simeq s^*t_!P$.
+Taking $P=s^*L$, $Q=t^*M$ and the map $e_{02}^*\eta$
+constructs a unique $b$ satisfying \eqref{c2oldnerve-eq-induced-action}.
+Pull that equation back along the map with vertices $(0,1,1)$.
+Its equality $t^*(\sigma^*b)\eta=\eta$, followed by the
+adjunction $t_!\dashv t^*$, proves $\sigma^*b=1_M$.
+
+To prove associativity without a second-square assumption,
+we first construct a comparison object. For any module $N$
+on $X_0$, set $C(N)=s_*t^*N$, with counit
+$\varepsilon:s^*C(N)\to t^*N$. The first axiom gives
+\begin{equation}\label{c2oldnerve-eq-coind-evaluation}
+ \operatorname{Hom}_{X_n}(P,v_n^*C(N))
+ \simeq\operatorname{Hom}_{X_{n+1}}(d_{n+1}^*P,v_{n+1}^*N),
+\end{equation}
+by pulling back the counit and composing with it.
+For $n=0$ this is the ordinary $s^*\dashv s_*$ adjunction.
+At $n=1$ it constructs a unique
+$c:s^*C(N)\to t^*C(N)$ satisfying
+\begin{equation}\label{c2oldnerve-eq-coind-action}
+ \varepsilon_{12}c_{01}=\varepsilon_{02}.
+\end{equation}
+Subscripts denote pullback to the indicated edge. The unit
+law follows by pullback along $(0,0,1)$ and the degree-zero
+bijection. On $X_3$,
+\[
+ \varepsilon_{23}c_{12}c_{01}
+ =\varepsilon_{13}c_{01}
+ =\varepsilon_{03}
+ =\varepsilon_{23}c_{02}.
+\]
+The degree-two bijection \eqref{c2oldnerve-eq-coind-evaluation} is
+injective, so $c_{12}c_{01}=c_{02}$ on $X_2$.
+Thus $C(N)$ is equivariant, using only the first axiom.
+Let $r:C(N)\to N$ be the degeneracy pullback of $\varepsilon$.
+
+If $(N,m)$ is already equivariant and $u:L\to N$, let
+$\widetilde u:M\to N$ be adjoint to $m\,s^*u$.
+Under \eqref{c2oldnerve-eq-induced-bijection}, the two sides of
+\begin{equation}\label{c2oldnerve-eq-intertwiner-before-associativity}
+ t^*\widetilde u\,b=m\,s^*\widetilde u
+\end{equation}
+become $e_{02}^*(m\,s^*u)$ and
+$e_{12}^*m\,e_{01}^*m\,v_0^*u$, respectively.
+They agree by the action law for $m$.
+
+Apply this with the equivariant object $C(M)$ and the map
+$u:L\to C(M)$ adjoint to $\eta$ under $s^*\dashv s_*$.
+It gives $j:M\to C(M)$ satisfying $t^*j\,b=c\,s^*j$.
+Pulling \eqref{c2oldnerve-eq-coind-action} back along $(0,1,1)$ gives
+$t^*r\,c=\varepsilon$. Hence
+\[
+ t^*(rj)\eta=t^*r\,c\,s^*u
+ =\varepsilon s^*u=\eta.
+\]
+Adjunction gives $rj=1_M$. Pull the intertwining equation
+for $j$ to the three edges of $X_2$. The action law for $c$
+then gives
+$v_2^*j\,e_{12}^*b\,e_{01}^*b=v_2^*j\,e_{02}^*b$.
+Cancel the split monomorphism $v_2^*j$. This proves the
+action law for $b$.
+
+The induction unit is $\iota=\sigma^*\eta:L\to M$.
+For equivariant $(N,m)$, the maps
+$u\mapsto\widetilde u$ and $w\mapsto w\iota$ are inverse.
+One composite is the identity by the unit law for $m$.
+For the other, pull \eqref{c2oldnerve-eq-induced-action} along
+$(0,0,1)$ to obtain $b\,s^*\iota=\eta$ and use
+$t_!\dashv t^*$ with the equivariance of $w$.
+This proves the induction adjunction and naturality.
+\end{proof}
+
+\begin{proposition}[The comparison respects every simplicial operator; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0713/index.html\#e-vol-iii-d-schemes-proposition-derived-psi}{results library~713.22}}]
+\label{c2oldnerve-proposition-derived-psi}
+The maps $\psi_n$ satisfy \eqref{c2oldnerve-eq-psi-compatibility}.
+They therefore define \eqref{c2oldnerve-eq-second-nerve-map}.
+\end{proposition}
+
+\begin{proof}
+For $P=r_{m+1}^*L$, the mate $b'_\beta$ is the composite
+\begin{align*}
+ d_{0,i!}X(\widehat\beta)^*P
+ &\longrightarrow
+ d_{0,i!}X(\widehat\beta)^*d_{0,m}^*d_{0,m!}P\\
+ &\simeq d_{0,i!}d_{0,i}^*X(\beta)^*d_{0,m!}P
+ \longrightarrow X(\beta)^*d_{0,m!}P.
+\end{align*}
+The first and last maps are unit and counit. Their triangle
+identities give compatibility with composition of the
+$\beta$'s, so these maps give the second-total structure on
+the levelwise adjoint $A_n=(q'^{o}_!\pi^{o*}L)_n$.
+
+Apply the adjunction bijection
+\[
+ \operatorname{Hom}_{X_i}(d_{0,i!}r_{i+1}^*L,v_{\beta(0)}^*M)
+ \simeq
+ \operatorname{Hom}_{X_{i+1}}(r_{i+1}^*L,v_{\beta(0)+1}^*M).
+\]
+The left side of \eqref{c2oldnerve-eq-psi-compatibility} has adjunct
+$e_{0,\beta(0)+1}^*\eta$, by the mate definition and the
+triangle identity. The right side has adjunct
+$e_{1,\beta(0)+1}^*b\,e_{01}^*\eta$.
+They agree by pulling \eqref{c2oldnerve-eq-induced-action} along
+the map with vertices $(0,1,\beta(0)+1)$.
+Repeated vertices are allowed, so this also covers
+$\beta(0)=0$. No $\psi_n$ has been inverted in this proof.
+\end{proof}
+
+\begin{proposition}[The underived first-total identity; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0713/index.html\#e-vol-iii-d-schemes-proposition-derived-underived}{results library~713.23}}]
+\label{c2oldnerve-proposition-derived-underived}
+The comparison \eqref{c2oldnerve-eq-underived-nerve} is an isomorphism
+of first-total modules for every coefficient $L$.
+\end{proposition}
+
+\begin{proof}
+Write $H=\pi^*L$. Induction from levels on $Y$ and $X$
+satisfies, by adjunction,
+\begin{equation}\label{c2oldnerve-eq-first-decalage-induction}
+ q'_!E_{Y!}P\simeq E_{X!}(d_{0,i!}P_i)_i,
+\end{equation}
+because maps from either side to $B$ identify with
+$\prod_i\operatorname{Hom}_{X_{i+1}}(P_i,d_{0,i}^*B_i)$.
+Expand the standard bar of the cartesian module $H$ using
+\eqref{c2oldnerve-eq-first-decalage-induction}. At level $n$ it is
+exactly $C_\bullet(J_n,G_{n,L})$.
+Indeed the outer indexing map is $\alpha_0:[i_0]\to[n]$,
+and further maps give a string
+$\alpha_0\to\cdots\to\alpha_r$ in $J_n$.
+Cartesianity identifies the coefficient with $G(\alpha_0)$.
+The outer counit applies $b'_\gamma$ and deletes the first
+object, and the remaining counits delete objects or compose
+arrows. These are precisely the faces in
+\eqref{c2oldnerve-eq-category-bar}, without a face-order reversal.
+
+The ordinary coequalizer of the first two bar terms presents
+$H$. Since $q'_!$ is right exact, it follows that
+$(q'_!H)_n=\operatorname*{colim}_{J_n}G_{n,L}$.
+Proposition~\ref{c2oldnerve-proposition-derived-psi} gives the natural
+transformation $\theta:G\to F\inf$.
+The maps
+\[
+ \lambda_\alpha=F(\alpha(0)\leq n)\theta_\alpha:G(\alpha)\to F(n)
+\]
+form a cocone. Conversely, a cocone $h_\alpha:G(\alpha)\to W$
+satisfies $h_\alpha=h_{v_{\alpha(0)}}\theta_\alpha$,
+because the arrow from $\alpha$ to its first vertex has
+map $\theta_\alpha$; this is
+\eqref{c2oldnerve-eq-psi-compatibility} with $\beta=v_0$ and $\psi_0=1$.
+
+For an edge $e_{jk}$, its comparison $\theta_{e_{jk}}$
+is invertible. The two base-change squares in dimension one
+are the same square, so the first axiom gives $\psi_1$.
+The two arrows from that edge to its vertices consequently
+imply $h_{v_j}=h_{v_k}F(j\leq k)$.
+Taking $k=n$ proves $h_\alpha=h_{v_n}\lambda_\alpha$,
+uniquely. This establishes the asserted colimit.
+
+For $\beta:[m]\to[n]$, the first-total transport sends the
+summand indexed by $\alpha$ to that indexed by $\beta\alpha$.
+The cocone just described identifies the resulting transport
+with $e_{\beta(m),n}^*b$. Hence the level isomorphisms give
+the first nerve, including all its structure maps.
+\end{proof}
+
+
+\begin{lemma}[A signed split adjunction bar]
+\label{c2oldnerve-split-bar}
+Let \(E_!\dashv R\) be an additive adjunction, with \(T=E_!R\).
+For every induced object \(E_!W\), the augmented bar
+\(T^{\bullet+1}E_!W\to E_!W\) is contractible.
+If \(K\) is a bounded-above complex whose terms are induced
+objects, then for any additive functor \(u_!\) the map
+\[
+ \operatorname{Tot}\bigl(u_!T^{\bullet+1}K\bigr)\longrightarrow u_!K
+\]
+is a quasi-isomorphism.  The differentials of \(K\) need not
+come from maps between the chosen level families.
+\end{lemma}
+\begin{proof}
+Let \(\eta:\operatorname{id}\to RE_!\) be the unit.
+In augmented degree \(r\geq-1\), put
+\[
+ h_r=T^{r+1}E_!\eta_W,\qquad k_r=(-1)^{r+1}h_r.
+\]
+At \(r=-1\), this means \(h_{-1}=E_!\eta_W\).
+The adjunction triangles give
+\(d_{r+1}h_r=1\) and
+\(d_a h_r=h_{r-1}d_a\) for \(0\leq a\leq r\).
+Taking the alternating sum proves
+\(\partial k+k\partial=1\), including the augmentation.
+An additive functor preserves this identity.
+
+Apply that contraction separately in each internal degree
+of \(K\).  If \(K^m=0\) for \(m>N\), then in total degree
+\(n=m-r\) only \(0\leq r\leq N-n\) occurs.
+After replacing \(m\) by \(N-m\), the double complex has
+first-quadrant indexing and finite diagonal sums. The resulting finite-filtration convergence
+is the Stacks Project, Lemma~12.25.3, Tag~0132.
+Its horizontal homology therefore computes the asserted
+quasi-isomorphism.  This argument does not assume that the
+separate contractions commute with the vertical differentials.
+\end{proof}
+
+\begin{proposition}[The derived d\'ecalage bar; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0713/index.html\#e-vol-iii-d-schemes-proposition-derived-decalage}{results library~713.24}}]
+\label{c2oldnerve-proposition-derived-decalage}
+If each $d_{0,i!}$ preserves short exact sequences of flat modules,
+then $Lq'_!$ exists on $D^-$, and
+\eqref{c2oldnerve-eq-first-derived-nerve} holds for flat $L$.
+\end{proposition}
+
+\begin{proof}
+Let $R_Y$ be evaluation and put $T_Y=E_{Y!}R_Y$.
+Cartesianity of the rings makes every transition inverse image
+exact and flat-preserving. Formula \eqref{c2oldnerve-eq-first-induction}
+therefore shows that $E_{Y!}$ and $T_Y$ are exact and preserve
+levelwise flatness. Let $\mathcal P$ be the class of modules
+$E_{Y!}P$ with each $P_i$ flat. Free modules on sheaf objects
+provide epimorphisms from this class onto every total module. The sectionwise free-module and
+sheafification argument is the flat-generator construction in the
+Stacks Project, Lemmas~18.28.7--8, Tags~03EV and~03EW. For left modules
+over a noncommutative ring, tensor with right modules in that order.
+
+Consider an acyclic bounded-above complex $K$ with terms in
+$\mathcal P$ and arbitrary differentials. Its levelwise cycles
+are flat, by descending induction on the degree using the
+flat-kernel criterion.  Explicitly, in an exact sequence
+$0\to Z^m\to K^m\to Z^{m+1}\to0$ with the latter two
+modules flat, tensoring with a right module stays exact;
+the kernel criterion then makes $Z^m$ flat.  Starting above
+the highest nonzero degree proves this for every cycle. Every $T_Y^rK$ is likewise acyclic with
+flat terms and flat cycles. Formula
+\eqref{c2oldnerve-eq-first-decalage-induction} gives
+\[
+ (q'_!E_{Y!}P)_n
+   =\bigoplus_{\alpha:[i]\to[n]}X(\alpha)^*d_{0,i!}P_i.
+\]
+The assumed flat exactness and exactness of $X(\alpha)^*$
+therefore make each column
+$q'_!T_Y^{r+1}K$ acyclic. The augmented bar of each induced
+term of $K$ is split by the unit of $E_{Y!}\dashv R_Y$.
+Its image under $q'_!$ is consequently contractible by
+Lemma~\ref{c2oldnerve-split-bar}, with the displayed signs.
+The two filtrations of this bounded-above double complex
+have finite diagonals. One identifies its total with
+$q'_!K$; the other proves that total acyclic.
+Thus $\mathcal P$ is adapted, including for arbitrary
+differentials. Tags~05T7 and~06XN give the asserted derived
+functor.
+
+For $H=\pi^*L$, all levels are flat when $L$ is flat.
+Every term $T_Y^{r+1}H$ belongs to $\mathcal P$, and the
+augmented standard bar is exact because its evaluation
+is split by the unit. It is an adapted resolution of $H$.
+Its image was identified, with its faces and signs, in
+Proposition~\ref{c2oldnerve-proposition-derived-underived}.
+This proves the formula and identifies its augmentation
+with the derived-to-underived comparison.
+\end{proof}
+
+\begin{proposition}[Signed contraction and comparison cones; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0713/index.html\#e-vol-iii-d-schemes-proposition-derived-contraction}{results library~713.25}}]
+\label{c2oldnerve-proposition-derived-contraction}
+The remaining assertions of Theorem~\ref{c2oldnerve-theorem-nerve}
+hold with the cone convention \eqref{c2oldnerve-eq-obstruction-cone}.
+\end{proposition}
+
+\begin{proof}
+Evaluation on the second total category is exact and
+conservative. The components of $\Psi_L$ are precisely
+$\psi_n$, so its invertibility is equivalent to
+\eqref{c2oldnerve-eq-restricted-BC}.
+The full adjunction conjugate of the second base-change
+map \eqref{c2oldnerve-eq-second-BC} is
+$d_{0,n!}r_{n+1}^*\to r_n^*t_!s^*$ after applying the
+coefficient inverse image. On cartesian rings the
+set adjunctions induce the module adjunctions, and the
+same units and counits give $\psi_n$. Two-sidedness
+therefore implies \eqref{c2oldnerve-eq-restricted-BC}.
+
+Here is an explicit contraction of the target bar, valid
+for every covariant $F:[n]\to\operatorname{Mod}(\mathcal O_n)$.
+Write $p=\inf:J_n\to[n]$, and let
+$j:[n]\to J_n$ take $k$ to the suffix inclusion
+$[n-k]\hookrightarrow[n]$ with image $\{k,\ldots,n\}$.
+Then $pj=\operatorname{id}$. The factorization of every
+$\alpha:[i]\to[n]$ through that suffix gives a natural
+transformation $\tau:jp\to\operatorname{id}_{J_n}$ with $p\tau=\operatorname{id}$.
+Let
+\[
+ P:C_\bullet(J_n,Fp)\longrightarrow C_\bullet([n],F),
+ \qquad
+ J:C_\bullet([n],F)\longrightarrow C_\bullet(J_n,Fp)
+\]
+be the maps induced by $p,j$; thus $PJ=\operatorname{id}$.
+For a generator $(z;\alpha_0\to\cdots\to\alpha_r)$ set
+\begin{align*}
+ H_r(z;\alpha_0\to\cdots\to\alpha_r)
+   =\sum_{k=0}^r(-1)^k
+   (z;jp\alpha_0\to\cdots\to jp\alpha_k
+          \xrightarrow{\tau_{\alpha_k}}\alpha_k
+          \to\cdots\to\alpha_r).
+\end{align*}
+The coefficient remains $z$, since $p\tau=\operatorname{id}$.
+The internal terms cancel in pairs in the alternating
+boundary, and the two end terms give
+\[
+ \partial H+H\partial=\operatorname{id}-JP.
+\]
+This identity also holds in degree zero, where the
+boundary of $(z;jp\alpha\to\alpha)$ is the desired
+difference.
+
+The terminal object $n$ gives an augmentation
+$\epsilon:C_\bullet([n],F)\to F(n)$ and a section $s$
+supported at $n$. For $r\geq0$ put
+\[
+ k_r(z;i_0\to\cdots\to i_r)
+   =(-1)^{r+1}(z;i_0\to\cdots\to i_r\to n).
+\]
+Direct cancellation gives
+$\partial k+k\partial=\operatorname{id}-s\epsilon$.
+Consequently the augmented target bar has contraction
+\begin{equation}\label{c2oldnerve-eq-signed-contraction}
+ K_r=H_r+Jk_rP\quad(r\geq0),\qquad K_{-1}=Js.
+\end{equation}
+In degree zero, $\partial K_0+K_{-1}\epsilon=\operatorname{id}$;
+in augmented degree $-1$, $\epsilon K_{-1}=\operatorname{id}$.
+These formulas establish all signs without passing to
+normalized chains.
+
+Under $\mathrm{BC}_L$, the map $\theta:G\to Fp$ is
+an objectwise isomorphism. Transporting
+\eqref{c2oldnerve-eq-signed-contraction} through its bar isomorphism
+contracts the source augmentation. This proves both
+the homotopy assertion and, using
+Proposition~\ref{c2oldnerve-proposition-derived-decalage}, the
+derived assertion.
+
+Without $\mathrm{BC}_L$, write $f=C(\theta)$. The source
+augmentation is $\epsilon f$, and the preceding
+contraction makes $\epsilon$ a chain homotopy
+equivalence. Therefore $\epsilon f$ is a chain homotopy
+equivalence exactly when $f$ is one. In the homotopy
+category of complexes, the mapping-cone triangle of
+$f$ shows that this is equivalent to its cone being
+contractible. This elementary cone test does not require
+projective terms: a contraction of
+$\partial(y,x)=(\partial y+fx,-\partial x)$ has a lower
+left component which is a chain map inverse to $f$
+up to the two diagonal homotopies. Conversely, an
+inverse to $f$ in the homotopy category makes that
+triangle's third object zero, which means precisely
+that its identity is null-homotopic.
+For the general homotopy-category and cone criteria, see
+\cite[Proposition 13.10.3, Tag 014S; Lemma 13.4.9, Tag 05QR]{Stacks}.
+
+Similarly, the long exact homology sequence of the
+cone shows that $\epsilon f$ is a quasi-isomorphism
+exactly when the cone is acyclic. Exact conservative
+evaluation detects the cohomology sheaves of a total
+complex. This proves the final derived criterion.
+All contractions here are asserted at a fixed level;
+no compatible global choice is used.
+\end{proof}
+
+
+\subsection{A second contraction by adjoining the last vertex}
+
+\begin{proposition}[The append-vertex contraction]
+\label{c2oldnerve-append-contraction}
+Let \(F:[n]\to\mathcal A\) be a covariant diagram in an additive
+category admitting the coproducts in the category bar.  Put
+\(J=(\Delta/[n])^{\mathrm{op}}\) and
+\(p(\alpha)=\alpha(0)\).  The augmentation
+\[
+ C_\bullet(J,Fp)\longrightarrow F(n)
+\]
+has the following contraction on the unnormalized bar: the difference
+of the two prisms obtained by adjoining the last vertex, followed by
+the correction through the full constant-category bar described below.
+All constructions are at the fixed level \(n\).
+\end{proposition}
+
+\begin{proof}
+For \(\alpha:[i]\to[n]\), define \(E\alpha:[i+1]\to[n]\) by
+\((E\alpha)(a)=\alpha(a)\) for \(a\leq i\) and
+\((E\alpha)(i+1)=n\).  An arrow \(\alpha\to\beta\) of \(J\)
+is represented by \(\gamma:[j]\to[i]\) with
+\(\beta=\alpha\gamma\).  Extend it by
+\(\widehat\gamma(a)=\gamma(a)\) for \(a\leq j\) and
+\(\widehat\gamma(j+1)=i+1\).  These formulas respect identities and
+composition, so they define an endofunctor \(E\) of \(J\).
+Let \(v\) be the vertex selecting \(n\), and let \(c\) be the
+constant functor at \(v\).  The inclusion of the original vertices
+and the selection of the appended vertex give natural transformations
+\[
+ \eta:E\longrightarrow\operatorname{id}_J,
+ \qquad \rho:E\longrightarrow c.
+\]
+The directions follow from the opposite in the definition of \(J\).
+We have \(pE=p\); the coefficient map along \(\eta\) is the
+identity, while that along \(\rho\) is
+\(F(\alpha(0)\leq n)\).
+
+Write \(B=C_\bullet(J,Fp)\).  A natural transformation
+\(a\to b\), with these coefficient maps, gives the prism which
+inserts its arrow in position \(k\) with sign \((-1)^k\).
+Thus, on a string \(z;\alpha_0\to\cdots\to\alpha_r\), put
+\begin{align*}
+ U_r&=\sum_{k=0}^r(-1)^k
+ (z;E\alpha_0\to\cdots\to E\alpha_k
+       \xrightarrow{\eta_{\alpha_k}}\alpha_k
+       \to\cdots\to\alpha_r),\\
+ V_r&=\sum_{k=0}^r(-1)^k
+ (z;E\alpha_0\to\cdots\to E\alpha_k
+       \xrightarrow{\rho_{\alpha_k}}v
+       \xrightarrow{1}\cdots\xrightarrow{1}v).
+\end{align*}
+In the second formula there are \(r-k\) identity arrows after
+\(\rho_{\alpha_k}\).  The coefficient \(z\) starts in
+\(F(\alpha_0(0))\) in both formulas.  Taking the alternating
+boundary, the interior deletion terms cancel against those for the
+adjacent insertion.  Naturality pairs the terms which cross the
+inserted arrow, including the zeroth face with its coefficient map.
+Only the two endpoint terms remain.  Consequently
+\[
+ \partial U+U\partial=1-E_*,\qquad
+ \partial V+V\partial=c_*-E_*.
+\]
+
+It is necessary to retain the positive-degree identity strings in
+\(c_*\).  Let \(D=C_\bullet(*,F(n))\) be the full unnormalized
+bar of the category with one object and only its identity.
+There are chain maps
+\[
+ q:B\longrightarrow D,\qquad i:D\longrightarrow B.
+\]
+In degree \(r\), \(q\) sends a string with coefficient \(z\)
+to the unique length-\(r\) identity string with coefficient
+\(F(\alpha_0(0)\leq n)z\); \(i\) includes that string at \(v\).
+Coefficient functoriality verifies the zeroth face, and all other
+faces commute immediately.  Hence \(c_*=iq\), and
+\[
+ \partial(U-V)+(U-V)\partial=1-iq.
+\]
+
+Every \(D_r\) is \(F(n)\).  Its differential for \(r>0\) is
+\(\sum_{a=0}^r(-1)^a\) times the identity.  Let
+\(\epsilon_D:D\to F(n)\) be the degree-zero augmentation and
+\(s_D:F(n)\to D\) its degree-zero section.  For \(r\geq0\), set
+\[
+ k_r=(-1)^{r+1}\operatorname{id}:D_r\longrightarrow D_{r+1}.
+\]
+The alternating sums give
+\(\partial k+k\partial=1-s_D\epsilon_D\): in degree zero both
+sides vanish, and in each positive degree exactly one of the two
+successive alternating sums is one, with the displayed sign.
+In augmented degree \(-1\), set \(k_{-1}=s_D\).
+
+Now define
+\[
+ h_r=U_r-V_r+i k_rq\quad(r\geq0),\qquad
+ h_{-1}=s=i s_D.
+\]
+With \(\epsilon=\epsilon_Dq\), the chain-map properties of \(i,q\)
+give
+\begin{align*}
+ \partial h+h\partial
+ &=1-iq+i(1-s_D\epsilon_D)q\\
+ &=1-s\epsilon.
+\end{align*}
+This displayed identity uses the nonaugmented differential:
+in degree zero it says
+\(\partial h_0=1-s\epsilon\), and in every positive degree it
+says \(\partial h+h\partial=1\).
+With the augmented differential \(\partial_0=\epsilon\) and
+\(h_{-1}=s\), the remaining identities are explicitly
+\[
+ \partial h_0+h_{-1}\epsilon=1,
+ \qquad \epsilon h_{-1}=1.
+\]
+Thus \(\partial h+h\partial=1\) in every augmented degree,
+including degrees zero and minus one.  The formula works without
+normalizing the bar.  It is distinct from the suffix-section
+contraction and needs no flatness or exactness hypothesis.
+When the coefficient transformation \(\theta:G\to Fp\) is an
+objectwise isomorphism, its induced bar isomorphism transports this
+contraction to the augmented \(G\)-bar.  No choice compatible across
+different levels is asserted.
+\end{proof}
+
+\subsection{Universal generators and induction}
+\label{c2aggregate:monadic-induction}
+
+Let \(X\) be a good simplicial topos, with
+\(X(\alpha):X_n\to X_m\) for \(\alpha:[m]\to[n]\).
+Write \(r_n=v_0\), \(w_n=v_n\), and
+\(s=v_0,t=v_1:X_1\to X_0\). We assume the canonical
+base-change isomorphisms
+\begin{equation}
+ w_n^*s_*\xrightarrow{\sim}d_{n+1*}e_{n,n+1}^*
+ \qquad(n\geq1).
+ \label{c2aggregate:first-base-change}
+\end{equation}
+The coefficient rings are cartesian and come from a ring on
+\(X_0\) with invertible equivariance. Rings may be noncommutative;
+modules are left modules, and flatness is tested against right modules.
+All inverse images below are ordinary sheaf inverse images and are
+exact and flat-preserving.
+
+Essentialness supplies module left adjoints. Indeed, if \(f\) is an
+essential transition and \(S\) is a sheaf of sets on its source, then
+the free-module and set adjunctions give
+\[
+ \operatorname{Hom}\bigl(\mathcal O_{\mathrm{src}}[S],f^*N\bigr)
+ \simeq
+ \operatorname{Hom}\bigl(\mathcal O_{\mathrm{tgt}}
+       [f_!^{\mathrm{sets}}S],N\bigr).
+\]
+A free presentation of a source module and the corresponding
+coequalizer construct \(f_!\) on all modules. The underlying set
+functor of module direct image is set direct image. Thus the
+base-change comparisons in \eqref{c2aggregate:first-base-change}
+are linear and remain isomorphisms on modules. Taking their left
+adjoint mates gives
+\begin{equation}
+ \chi_n:e_{n,n+1!}d_{n+1}^*
+       \xrightarrow{\sim}s^*w_{n!}.
+ \label{c2aggregate:left-mate}
+\end{equation}
+For a module \(R\) on \(X_n\), the adjoint of \(\chi_n(R)\) is
+\begin{equation}
+ d_{n+1}^*R
+ \xrightarrow{d_{n+1}^*\eta^{w_n}_R}
+ d_{n+1}^*w_n^*w_{n!}R
+ =e_{n,n+1}^*s^*w_{n!}R.
+ \label{c2aggregate:mate-unit-formula}
+\end{equation}
+This formula follows directly from the unit and counit defining the
+canonical right base-change map.
+
+Put \(T=t_!s^*\) and \(W_n=w_{n!}r_n^*\). For a module \(P\)
+on \(X_0\), let
+\[
+ \eta_P:s^*P\longrightarrow t^*TP
+\]
+be the unit of \(t_!\dashv t^*\) at \(s^*P\).
+
+\begin{lemma}[Universal generators on a string of edges]
+\label{c2aggregate:universal-generators}
+For \(n\geq1\), set
+\begin{equation}
+ g_n(P)=e_{n-1,n}^*\eta_{T^{n-1}P}\cdots
+        e_{12}^*\eta_{TP}\,e_{01}^*\eta_P:
+ r_n^*P\longrightarrow w_n^*T^nP.
+ \label{c2aggregate:generator-formula}
+\end{equation}
+The adjoint \(\lambda_n(P):W_nP\to T^nP\) is an isomorphism.
+Consequently, for every \(Q\), the map
+\begin{equation}
+ \begin{aligned}
+ \operatorname{Hom}_{X_0}(T^nP,Q)
+ &\xrightarrow{\sim}
+ \operatorname{Hom}_{X_n}(r_n^*P,w_n^*Q),\\
+ h&\longmapsto w_n^*h\,g_n(P)
+ \end{aligned}
+ \label{c2aggregate:universal-bijection}
+\end{equation}
+is bijective.
+\end{lemma}
+
+\begin{proof}
+For \(n=1\), this is the adjunction \(t_!\dashv t^*\).
+Suppose the assertion holds in degree \(n\). The left mate gives
+\[
+ \begin{aligned}
+ W_{n+1}P
+ &=t_!e_{n,n+1!}d_{n+1}^*r_n^*P\\
+ &\xrightarrow{t_!\chi_n}
+   t_!s^*w_{n!}r_n^*P
+   =TW_nP
+   \xrightarrow{T\lambda_n}T^{n+1}P.
+ \end{aligned}
+\]
+All displayed arrows are isomorphisms. Substitute
+\eqref{c2aggregate:mate-unit-formula} and use naturality of the
+unit of \(t_!\dashv t^*\). The adjoint of this composite is
+\[
+ e_{n,n+1}^*\eta_{T^nP}\,d_{n+1}^*g_n(P),
+\]
+which is \(g_{n+1}(P)\). This proves the induction. The final
+bijection is the adjunction for \(w_{n!}\), composed with
+\(\lambda_n\).
+\end{proof}
+
+\begin{proposition}[The induction monad]
+\label{c2aggregate:induction-monad}
+There is a monad structure \((T,u,\mu)\) with
+\(u_P=\sigma^*\eta_P\), where \(\sigma:X_0\to X_1\) is the
+degeneracy, and with multiplication characterized by
+\begin{equation}
+ w_2^*\mu_P\,g_2(P)=e_{02}^*\eta_P.
+ \label{c2aggregate:multiplication-characterization}
+\end{equation}
+Its algebras are exactly the equivariant modules on \(X\).
+The free algebra on \(L\) has underlying module \(M=TL\), and
+its action \(b:s^*M\to t^*M\) is the unique map satisfying
+\begin{equation}
+ e_{12}^*b\,e_{01}^*\eta_L=e_{02}^*\eta_L.
+ \label{c2aggregate:free-action-characterization}
+\end{equation}
+Thus \(L\mapsto(TL,b)\) is left adjoint to forgetting
+equivariance.
+\end{proposition}
+
+\begin{proof}
+The universal bijection in degree two defines \(\mu_P\).
+Equivalently, it is the map
+\[
+ T^2P\simeq w_{2!}r_2^*P
+ =t_!d_{1!}d_1^*s^*P
+ \xrightarrow{t_!\epsilon_{d_1}}t_!s^*P.
+\]
+The unit \(u_P\) is also the map induced by the counit of
+\(\sigma_!\dashv\sigma^*\):
+\[
+ P=t_!\sigma_!\sigma^*s^*P\longrightarrow t_!s^*P.
+\]
+
+To verify associativity, use
+\eqref{c2aggregate:universal-bijection} in degree three. Apply
+\eqref{c2aggregate:multiplication-characterization} on the
+triangles with vertices \((1,2,3)\) and \((0,1,3)\). This gives
+\[
+ \begin{aligned}
+ w_3^*(\mu_P\mu_{TP})g_3(P)
+ &=w_3^*\mu_P\,e_{13}^*\eta_{TP}\,e_{01}^*\eta_P\\
+ &=e_{03}^*\eta_P.
+ \end{aligned}
+\]
+For the other composite, naturality of \(\eta\) gives
+\[
+ w_3^*T\mu_P\,e_{23}^*\eta_{T^2P}
+ =e_{23}^*\eta_{TP}\,v_2^*\mu_P.
+\]
+Using the multiplication characterization on the triangles
+\((0,1,2)\) and \((0,2,3)\), we obtain
+\[
+ \begin{aligned}
+ w_3^*(\mu_PT\mu_P)g_3(P)
+ &=w_3^*\mu_P\,e_{23}^*\eta_{TP}\,e_{02}^*\eta_P\\
+ &=e_{03}^*\eta_P.
+ \end{aligned}
+\]
+The degree-three bijection proves
+\(\mu_P\mu_{TP}=\mu_PT\mu_P\).
+
+Pulling the multiplication characterization back along the
+degeneracy with vertices \((0,1,1)\) yields
+\[
+ t^*\mu_P\,t^*u_{TP}\,\eta_P=\eta_P.
+\]
+Adjunction gives \(\mu_Pu_{TP}=\operatorname{id}_{TP}\).
+Pullback along \((0,0,1)\) yields
+\[
+ t^*\mu_P\,\eta_{TP}\,s^*u_P=\eta_P.
+\]
+Since \(\eta_{TP}s^*u_P=t^*Tu_P\,\eta_P\), adjunction gives
+\(\mu_PTu_P=\operatorname{id}_{TP}\). These are the two unit
+identities.
+
+A map \(a:TN\to N\) is adjoint to
+\(c=t^*a\,\eta_N:s^*N\to t^*N\). Its unit identity is
+\(\sigma^*c=\operatorname{id}_N\). Under the universal
+bijection in degree two, the maps \(aTa\) and \(a\mu_N\)
+correspond to
+\[
+ e_{12}^*c\,e_{01}^*c
+ \quad\text{and}\quad e_{02}^*c,
+\]
+respectively. Hence the algebra associativity condition is exactly
+the equivariant action condition.
+
+The free algebra has map \(\mu_L:T(TL)\to TL\), so its action is
+\(b=t^*\mu_L\,\eta_{TL}\). Its defining equation is
+\eqref{c2aggregate:free-action-characterization}. To prove
+uniqueness, the degree-one left mate gives, for every module \(Q\)
+on \(X_1\), the bijection
+\begin{equation}
+ \begin{aligned}
+ \operatorname{Hom}_{X_1}(s^*TL,Q)
+ &\xrightarrow{\sim}
+ \operatorname{Hom}_{X_2}(r_2^*L,e_{12}^*Q),\\
+ h&\longmapsto e_{12}^*h\,e_{01}^*\eta_L.
+ \end{aligned}
+ \label{c2aggregate:one-edge-bijection}
+\end{equation}
+Take \(Q=t^*TL\).
+
+Finally, for an algebra \((N,a_N)\), the induction adjunction is
+given by
+\[
+ \operatorname{Hom}_{\mathrm{eq}}(TL,N)
+ \longleftrightarrow\operatorname{Hom}(L,N),
+ \qquad
+ h\longmapsto hu_L,\quad f\longmapsto a_NTf.
+\]
+The monad identities show that \(a_NTf\) is an algebra morphism.
+The two composites are the identity: one uses
+\(a_Nu_N=\operatorname{id}_N\), and the other uses the algebra
+morphism equation for \(h\) together with
+\(\mu_LTu_L=\operatorname{id}_{TL}\).
+\end{proof}
+
+\subsection{The underived nerve comparison by adjunction}
+\label{c2aggregate:underived-by-adjunction}
+
+Let \(Y=\operatorname{Dec}_1X\), with \(Y_i=X_{i+1}\), and let
+\(q':Y\to X\) have components \(q_i=d_{0,i}\). Let
+\(\pi:Y\to X_0\) be the first-vertex map. A first-total module
+\(N\) has structure maps
+\[
+ u_\alpha:X(\alpha)^*N_m\longrightarrow N_n
+ \qquad(\alpha:[m]\to[n]).
+\]
+For the induced equivariant module \(M=TL\), its first nerve has
+levels \(v_n^*M\) and transition maps
+\(e_{\alpha(m),n}^*b\).
+
+\begin{proposition}[A direct adjunction for the first nerve]
+\label{c2aggregate:first-nerve-adjunction}
+For every coefficient module \(L\), there is a natural isomorphism
+\[
+ q'_!\pi^*L\xrightarrow{\sim}\operatorname{ner}(TL).
+\]
+No restricted second base-change condition on \(L\) is required.
+\end{proposition}
+
+\begin{proof}
+Fix a first-total module \(N\). A morphism
+\(\operatorname{ner}(M)\to N\) is determined by its component
+\(h:M\to N_0\). Its component at level \(n\) must be
+\[
+ h_n=u_{v_n}\,v_n^*h,
+\]
+because the last-vertex transition of the first nerve is the
+identity. The compatibility conditions for this family are
+equivalent to the single edge equation
+\begin{equation}
+ u_{v_0}s^*h=u_{v_1}t^*h\,b
+ \qquad\text{on }X_1.
+ \label{c2aggregate:edge-naturality}
+\end{equation}
+Necessity follows from the two vertex operators in degree one.
+For sufficiency, let \(\alpha:[m]\to[n]\). Pull
+\eqref{c2aggregate:edge-naturality} back along the edge
+\(e_{\alpha(m),n}:X_n\to X_1\) and compose with the corresponding
+structure map into \(N_n\). The two sides become
+\[
+ u_{v_{\alpha(m)}}v_{\alpha(m)}^*h
+ \quad\text{and}\quad
+ u_{v_n}v_n^*h\,e_{\alpha(m),n}^*b.
+\]
+The first side is \(u_\alpha X(\alpha)^*h_m\), by composition
+of the structure maps. This is the required compatibility.
+Repeated endpoints use the unit law for \(b\).
+
+A morphism \(\pi^*L\to q'^*N\) is similarly determined by
+\[
+ f_0:s^*L\longrightarrow t^*N_0.
+\]
+Indeed, the last-vertex operator in the d\'ecalage forces
+\begin{equation}
+ f_i=q_i^*u_{v_i}\,e_{0,i+1}^*f_0.
+ \label{c2aggregate:decalage-components}
+\end{equation}
+The two vertices at d\'ecalage level one impose the equation
+\begin{equation}
+ e_{12}^*u_{v_0}\,e_{01}^*f_0
+ =e_{12}^*u_{v_1}\,e_{02}^*f_0.
+ \label{c2aggregate:decalage-edge-equation}
+\end{equation}
+This equation is sufficient. For \(\beta:[m]\to[i]\), the two
+components to compare reduce, using
+\eqref{c2aggregate:decalage-components}, to those associated with
+the edges \((0,\beta(m)+1)\) and \((0,i+1)\). Pull
+\eqref{c2aggregate:decalage-edge-equation} back along the triangle
+\((0,\beta(m)+1,i+1)\), and then apply the structure map of
+\(N\) for the edge \((\beta(m),i)\). This is exactly the required
+compatibility. Thus every operator, including a degeneracy, is
+accounted for.
+
+Adjunction identifies \(f_0\) with \(h:TL\to N_0\) by
+\(f_0=t^*h\,\eta_L\). Under the bijection
+\eqref{c2aggregate:one-edge-bijection}, with \(Q=N_1\), the
+left side of \eqref{c2aggregate:edge-naturality} goes to the left
+side of \eqref{c2aggregate:decalage-edge-equation}. The right side
+goes to
+\[
+ e_{12}^*(u_{v_1}t^*h\,b)\,e_{01}^*\eta_L
+ =e_{12}^*u_{v_1}\,e_{02}^*(t^*h\,\eta_L),
+\]
+by \eqref{c2aggregate:free-action-characterization}. This is the
+right side of \eqref{c2aggregate:decalage-edge-equation}.
+The bijection makes the two conditions equivalent. We have proved,
+naturally in \(N\),
+\[
+ \operatorname{Hom}(\operatorname{ner}(TL),N)
+ \simeq\operatorname{Hom}(\pi^*L,q'^*N).
+\]
+Yoneda proves the assertion.
+
+The identity of \(M\) corresponds to the family
+\(e_{0,i+1}^*\eta_L\). Thus the isomorphism is the canonical
+long-edge comparison, including its first-total structure maps.
+\end{proof}
+
+For the coefficient description, put
+\[
+ A_i=q_{i!}r_{i+1}^*L,
+ \qquad
+ \psi_i:A_i\longrightarrow r_i^*M,
+\]
+where \(\psi_i\) is adjoint to \(e_{01}^*\eta_L\). Let
+\(b'_\beta:A_i\to X(\beta)^*A_m\) be the left mate for the
+d\'ecalage square. Adjointing along \(q_{i!}\dashv q_i^*\), the
+two maps in the identity
+\begin{equation}
+ X(\beta)^*\psi_m\,b'_\beta
+ =e_{0,\beta(0)}^*b\,\psi_i
+ \label{c2aggregate:psi-naturality}
+\end{equation}
+become
+\[
+ e_{0,\beta(0)+1}^*\eta_L
+ \quad\text{and}\quad
+ e_{1,\beta(0)+1}^*b\,e_{01}^*\eta_L.
+\]
+They agree by the free-action equation on the triangle
+\((0,1,\beta(0)+1)\). This argument includes repeated vertices.
+
+Let \(J_n=(\Delta/[n])^{\mathrm{op}}\), and set
+\[
+ G(\alpha:[i]\to[n])=X(\alpha)^*A_i,
+ \qquad
+ F(j)=v_j^*M,\quad F(j\leq k)=e_{jk}^*b.
+\]
+The coefficient maps on \(G\) are the pullbacks of the mates
+\(b'_\beta\). Equation \eqref{c2aggregate:psi-naturality} makes
+\(\theta_\alpha=X(\alpha)^*\psi_i\) a natural transformation
+\(G\to F\inf\). The free first-total module generated by \(P\)
+at level \(i\) has level \(n\)
+\[
+ E_i(P)_n=\bigoplus_{\alpha:[i]\to[n]}X(\alpha)^*P,
+\]
+and adjunction gives
+\(q'_!E_i^Y(P)=E_i^X(q_{i!}P)\). Applying this identity to the
+ordinary two-term free presentation of \(\pi^*L\) yields
+\begin{equation}
+ (q'_!\pi^*L)_n=\operatorname*{colim}_{J_n}G
+ \xrightarrow{\sim}F(n).
+ \label{c2aggregate:colimit-identification}
+\end{equation}
+On the summand at \(\alpha\), the comparison is
+\(F(\alpha(0)\leq n)\theta_\alpha\): at level \(i\), its
+adjoint is the long-edge unit, by
+\eqref{c2aggregate:free-action-characterization}. This also
+identifies the comparison after arbitrary first-total transport.
+
+\paragraph{A choice of homotopy on the constant bar.}
+\label{c2aggregate:constant-bar-choice}
+Let \(V\) be a module and let
+\(D_\bullet=C_\bullet(\{*\},V)\) be the unnormalized constant
+bar. Thus \(D_r=V\) for \(r\geq0\), while in positive degrees
+\(\partial_r=\operatorname{id}_V\) for even \(r\) and
+\(\partial_r=0\) for odd \(r\). Regard it first as
+nonaugmented, with \(\partial_0=0\). Let
+\(\epsilon_D:D_\bullet\to V[0]\) and
+\(i:V[0]\to D_\bullet\) be the degree-zero identity maps.
+Then a degree-one homotopy \(k\) satisfies
+\begin{equation}
+ \partial k+k\partial=\operatorname{id}-i\epsilon_D
+ \label{c2aggregate:constant-bar-choice-identity}
+\end{equation}
+if and only if \(k_{2j+1}=\operatorname{id}_V\) for every
+\(j\geq0\); the maps \(k_{2j}:V\to V\) are unrestricted.
+Indeed, in each positive degree the left side is the adjacent
+odd-indexed component of \(k\), and in degree zero both sides
+vanish. In particular, both
+\[
+ k_r=(-1)^{r+1}\operatorname{id}_V
+ \qquad\text{and}\qquad
+ k_r=\operatorname{id}_V
+ \quad(r\geq0)
+\]
+give valid homotopies. In the augmented convention, set
+\(D_{-1}=V\), \(\partial_0=\operatorname{id}_V\), and
+\(k_{-1}=\operatorname{id}_V\). Either choice then gives
+\(\partial k+k\partial=\operatorname{id}\) in every degree,
+including degrees zero and \(-1\).
+
+This freedom passes to the append-vertex contraction. More
+generally, suppose \(a:B_\bullet\to D_\bullet\) and
+\(c:D_\bullet\to B_\bullet\) are chain maps, and a prism
+homotopy \(P\) satisfies
+\(\partial P+P\partial=\operatorname{id}_{B}-ca\).
+For any choice satisfying
+\eqref{c2aggregate:constant-bar-choice-identity}, put
+\(K=P+cka\), \(j=ci\), and
+\(\epsilon=\epsilon_Da\). Then
+\[
+ \partial K+K\partial
+ =\operatorname{id}_{B}-ca
+   +c(\operatorname{id}_{D}-i\epsilon_D)a
+ =\operatorname{id}_{B}-j\epsilon.
+\]
+If \(\epsilon j=\operatorname{id}_V\), taking \(K_{-1}=j\)
+gives the full augmented contraction. Thus the constant choice
+\(k_r=\operatorname{id}_V\) can be used in the append-vertex
+construction with all bottom-degree identities explicit.
+
+\subsection{The bar at a point with arbitrary coefficients}
+\label{c2oldnerve-point-bar-section}
+
+Let \(C:\Delta^{\rm op}\to\operatorname{Cat}\) be any simplicial
+category, and put \(X_i=\operatorname{Set}^{C_i}\).
+The first total category \(D(C)\) has objects \((i,a)\) and arrows
+\[
+ (i,a)\longrightarrow(j,b)
+ \quad\text{given by}\quad
+ \beta:[i]\to[j],\qquad a\to C(\beta)b .
+\]
+First-total abelian modules are exactly covariant abelian diagrams
+on \(D(C)\).  Initial decalage has levels \(C_{i+1}\), with
+operators \(\widehat\beta(0)=0\) and
+\(\widehat\beta(r+1)=\beta(r)+1\).
+Its total functor \(q'\) sends \((i,u)\) to \((i,d_0u)\).
+For \(M\in D(\operatorname{Ab})\), write \(\underline M\) for the
+constant total diagram.  It is the pullback of the constant
+coefficient complex on \(X_0\).
+
+\begin{lemma}[The complete coefficient bar]
+\label{c2oldnerve-lem-bar}
+Suppose every
+\(d_{0!}:\operatorname{Ab}^{C_{i+1}}\to\operatorname{Ab}^{C_i}\)
+is exact.  For every \(M\in D(\operatorname{Ab})\), including
+unbounded complexes, evaluation of \(Lq'_!\underline M\) at
+\((n,x)\) is naturally isomorphic to
+\[
+ C_\bullet(J_n,G_{n,x})\otimes_{\mathbb Z}^{\mathbf L}M,
+ \qquad J_n=(\Delta/[n])^{\rm op},
+\]
+where the integral coefficient is
+\begin{equation}
+ G_{n,x}(\alpha:[i]\to[n])
+   =(d_{0!}\underline{\mathbb Z})(C(\alpha)x).
+ \label{c2oldnerve-point-bar-G}
+\end{equation}
+The coefficients transport by the left Kan mates of the
+commuting decalage squares.  The augmentation to the constant
+total diagram is the termwise augmentation of these groups.
+When \(C_0=C_1=\{*\}\), this is the comparison to the induced
+constant nerve.  No flatness condition is imposed on \(M\).
+\end{lemma}
+\begin{proof}
+Let \(E_Y,E_X\) be induction from levels on the source and target
+first-total categories.  Their formulas are
+\[
+ (E_XP)_n=\bigoplus_{\alpha:[i]\to[n]}C(\alpha)^*P_i,
+ \qquad
+ q'_!E_YP=E_X(d_{0!}P_i)_i .
+\]
+The first equality makes \(E_X,E_Y\) exact.  The second follows
+by adjunction: maps from either side to \(B\) are precisely the
+families \(P_i\to d_0^*B_i\).
+Since evaluation is exact, these induction functors preserve
+projectives.  Resolve a level family \(P\) by levelwise projectives
+and apply \(E_Y\).  The result is a projective resolution of
+\(E_YP\); after \(q'_!\), it is exact in positive resolution
+degrees by exactness of \(d_{0!}\) and \(E_X\).
+Consequently every \(E_YP\) is \(q'_!\)-acyclic.
+
+The augmented adjunction bar of \(\underline{\mathbb Z}\)
+is exact, since evaluation has the unit as an extra degeneracy
+and detects exactness.  Its terms are induced objects, hence
+are \(q'_!\)-acyclic.  Its image computes the derived image of
+the constant integral diagram.
+Expanding the successive inductions at \((n,x)\) gives a chain
+\(\alpha_0\to\cdots\to\alpha_r\) in \(J_n\), with coefficient
+\(G_{n,x}(\alpha_0)\).
+The outer counit restricts a lift and applies its Kan mate;
+this is the zeroth face, which transports the coefficient.
+The remaining counits delete objects or compose arrows.
+Thus the entire differential, and not only its homology, is the
+category-bar differential in the statement.
+The augmentation is induced by the constant cocone.
+
+Here are the details for an unbounded coefficient complex.
+For a small category \(\mathcal A\), the diagrams
+\(\mathbb Z[\operatorname{Hom}_{\mathcal A}(a,-)]\) are
+projective generators.  Choose a bounded-above projective
+resolution \(P\) of its constant \(\mathbb Z\) diagram.
+It is K-projective: for an acyclic diagram complex \(V\),
+the Hom complex \(\operatorname{Hom}^\bullet(P,V)\) is acyclic,
+by the usual downward induction using projectivity of each
+term.  Choose a K-projective and K-flat free complex
+\(U\to M\) over \(\mathbb Z\); a semifree resolution supplies
+both properties.
+The direct-sum total complex \(P\otimes U\) is K-projective,
+because
+\[
+ \operatorname{Hom}^\bullet(P\otimes U,V)
+ \cong
+ \operatorname{Hom}^\bullet
+ \bigl(U,\operatorname{Hom}^\bullet(P,V)\bigr)
+\]
+is acyclic whenever \(V\) is acyclic.
+Pointwise K-flatness of \(U\) makes
+\(P\otimes U\to\underline U\to\underline M\)
+a quasi-isomorphism.
+Thus it is a valid unbounded replacement for this derived image.
+
+Ordinary left Kan extension commutes with direct sums and tensor
+products over \(\mathbb Z\), since both are formed from sums and
+cokernels.  Its image of this replacement therefore gives the
+integral derived image tensored with \(U\).
+The integral bar above is a bounded-above complex of free
+abelian groups after evaluation: the colimit of a constant
+\(\mathbb Z\) diagram on a comma category is free on its
+connected components.  It is therefore K-flat as well.
+This proves the asserted derived tensor formula for every \(M\),
+with no boundedness or flatness assumption on \(M\) itself.
+Every map used commutes with the constant cocone, so the
+augmentation is preserved.
+\end{proof}
+
+\begin{lemma}[A comma calculation]
+\label{c2oldnerve-comma-chains}
+For a functor \(q:\mathcal A\to\mathcal B\), a commutative ring
+\(R\), and a constant \(R\)-module diagram, the derived value
+at \(b\) is computed by
+\[
+ (Lq_!\underline R)(b)
+   = C_\bullet(N(q\downarrow b);R).
+\]
+In particular the augmentation is the ordinary map of nerve
+chains to \(R\).  Over \(\mathbb Z\) and for any
+\(M\in D(\operatorname{Ab})\), the analogous formula is
+\(C_\bullet(N(q\downarrow b);\mathbb Z)\otimes^{\mathbf L}M\).
+\end{lemma}
+\begin{proof}
+Use the projectives
+\(P_a=R[\operatorname{Hom}_{\mathcal A}(a,-)]\).
+In degree \(r\) the usual bar resolution of the constant
+diagram is the sum of \(P_{a_r}\) over strings
+\(a_0\to\cdots\to a_r\).
+At an object \(a\), its generators append an arrow \(a_r\to a\);
+they are the nerve of \(\mathcal A/a\).
+The terminal object \(\operatorname{id}_a\) contracts the
+augmentation, proving that this is a resolution.
+After \(q_!\), evaluation at \(b\) appends instead an arrow
+\(q(a_r)\to b\).  Those data are precisely a string in
+\(q\downarrow b\), with the same faces and augmentation.
+This proves the integral or \(R\)-linear formula.
+The unbounded tensor assertion follows from the
+K-projective replacement and tensor argument in the preceding
+proof, applied to this projective bar.
+\end{proof}
+
+The projective category bar is the covariant version of the
+Stacks Project, Tag 08PG; semifree replacements are constructed
+in Tag 09KP.  The proof above fixes the variance and augmentation
+needed in these comparisons.
+
+
+\subsection{Pointed stars and integral defects}
+\label{c2oldnerve-stars-section}
+
+For \(d\geq2\), put
+\begin{equation}
+ K=\Delta[d+1]/\operatorname{sk}_{d-1}\Delta[d+1].
+ \label{c2oldnerve-eq-star-simplex}
+\end{equation}
+Its nonbasepoint \(n\)-simplices are the nondecreasing maps
+\([n]\to[d+1]\) with at least \(d+1\) distinct values.
+Restriction collapses a word with at most \(d\) distinct
+vertices to the basepoint \(*\).
+Let \(C_n\) have these objects and, apart from identities,
+one arrow \(a\to *\) for each \(a\ne *\).
+Put \(X_n=\operatorname{Set}^{C_n}\), with inverse images
+given by precomposition and constant coefficient ring
+\(\mathbb Z\).
+
+\begin{theorem}[Induced-nerve defects in every degree; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0713/index.html\#e-vol-iii-d-schemes-theorem-star}{results library~713.6}}]
+\label{c2oldnerve-theorem-star}
+The simplicial topoi \eqref{c2oldnerve-eq-star-simplex} are good one-sided
+pseudo-categories. Every transition module left adjoint is exact
+and preserves flat modules. Every vertex inverse image preserves
+injectives. For $L=\mathbb Z$, at level $d$ and
+$x=(1,2,\ldots,d+1)$, the second-total comparison is
+\[
+ \psi_d(x):\mathbb Z^2\longrightarrow\mathbb Z,\qquad (a,b)\longmapsto a+b.
+\]
+The first-total derived image has
+\begin{equation}\label{c2oldnerve-eq-star-cohomology}
+ \mathcal H^0((Lq'_!\pi^*\mathbb Z)_d)=\underline{\mathbb Z}_{C_d},\qquad
+ \mathcal H^{-d}((Lq'_!\pi^*\mathbb Z)_d)=\mathbb Z_x,
+\end{equation}
+and no other cohomology. Here $\mathbb Z_x$ is supported only at $x$,
+with zero map on $x\to *$. The same assertions hold over every
+field $k$ with $\mathbb Z$ replaced by $k$. The augmented first-total
+bar is not acyclic. These topoi are not two-sided, and their
+transitions are not all localization morphisms.
+\end{theorem}
+
+\begin{lemma}[Kan extensions between pointed stars; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0713/index.html\#e-vol-iii-d-schemes-lemma-derived-stars-vol-iii-d-schemes-18-derived-adjoints}{results library~713.2}, \href{https://kokunoyumeto.github.io/results-library/c/0713/index.html\#e-vol-iii-d-schemes-lemma-derived-stars}{results library~713.26}}]
+\label{c2oldnerve-lemma-derived-stars}
+Let $C,D$ be categories with a terminal object $*$ and only
+the nonidentity arrows $a\to *$. For a functor $f:C\to D$
+preserving $*$ and a covariant module diagram $V$,
+\[
+ (\operatorname{Lan}_fV)(*)=V(*),\qquad
+ (\operatorname{Lan}_fV)(a)=\bigoplus_{x:\,f(x)=a}V(x)\quad(a\ne *).
+\]
+Over a constant ring this left adjoint is exact and preserves
+flat objects.
+\end{lemma}
+\begin{proof}
+The comma category $(f\downarrow *)$ has terminal object
+$(*,\operatorname{id})$, so its colimit is $V(*)$. For $a\ne *$,
+the comma category $(f\downarrow a)$ is the discrete set
+of objects with image $a$. These are the two displayed
+formulas. The structure map to $V(*)$ is the sum of the
+maps $V(x)\to V(*)$.
+Tensor products and exactness in these diagram categories
+are evaluated at objects. A flat diagram therefore has
+flat values: necessity follows by testing against constant
+diagrams of right modules, and sufficiency follows
+pointwise. Exactness of sums and preservation of flatness
+under sums prove the last assertion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{c2oldnerve-theorem-star}]
+\smallskip\noindent\emph{Goodness and the base-change comparisons.}
+
+Every restriction of the pointed simplicial set
+\eqref{c2oldnerve-eq-star-simplex} gives a pointed star functor.
+Precomposition on functor topoi has both Kan adjoints,
+is left exact, and preserves all colimits. It is consequently
+a geometric inverse image and is essential. The lemma
+proves the asserted exactness and preservation of flats
+for every transition module left adjoint.
+
+Since $d\geq2$, $C_0=C_1=\{*\}$ and $X_0=X_1=\operatorname{Set}$.
+For the first base-change square, the right side of
+\eqref{c2oldnerve-eq-first-BC}, evaluated at $c\in C_n$, is the
+limit of the constant diagram with value $Q$ on
+$(c\downarrow d_{n+1})$. This category has terminal
+object $(*,c\to *)$. It is nonempty and connected, so
+that limit is $Q$, and the canonical comparison is
+the identity on $Q$. This proves the one-sided axiom
+on every set sheaf and in every degree.
+
+Every vertex inverse image is the constant-diagram
+functor. Its left adjoint is
+$\operatorname*{colim}_{C_n}=\operatorname{ev}_*$, which is exact.
+The elementary injective-adjoint criterion therefore
+makes every vertex inverse image preserve injectives.
+Thus the usual condition that vertex inverse images
+preserve injectives holds in these examples.
+
+Induction from $X_0$ is the identity, so $M=L$ with
+identity action and both nerves are constant diagrams.
+For a nonbasepoint word $\varphi$ at level $n$, the
+objects over $\varphi$ under $d_0$ are exactly
+\[
+ (a,\varphi_0,\ldots,\varphi_n),\qquad
+ 0\leq a\leq\varphi_0.
+\]
+The Kan formula gives
+\begin{equation}\label{c2oldnerve-eq-star-coefficients}
+ A_n(*)=L,\qquad
+ A_n(\varphi)=\bigoplus_{a=0}^{\varphi_0}L.
+\end{equation}
+The comparison $\psi_n$ is the sum map. Its transport
+keeps the label $a$ while the restricted word remains
+nonbasepoint and sums the labels when it collapses.
+At level $d$ the nonbasepoint words are the $d+2$
+faces of $\Delta[d+1]$. Only
+$x=(1,\ldots,d+1)$ has first entry $1$; all others
+start with $0$. Formula \eqref{c2oldnerve-eq-star-coefficients}
+proves the asserted map $\mathbb Z^2\to\mathbb Z$ at $x$.
+The second-total source and target are not even abstractly
+isomorphic: evaluation at $x$ would identify a free module
+of rank two with one of rank one. The same distinction is
+given by dimensions over every field $k$.
+
+This failure is also a failure of the set base-change
+axiom itself. In the second square, evaluate a set
+diagram $Q$ on $C_d$ at the unique object of $C_1$.
+The left member is $\lim_{C_d}Q$, while the right
+member is $\lim_{C_{d+1}}(Qd_0)$. Take $Q(x)$ to be
+a two-element set and all other values to be singletons.
+The first limit is $Q(x)$. The two distinct lifts of
+$x$ give the second limit $Q(x)^2$, and the comparison
+is the diagonal. It is not bijective. Thus the
+one-sided axiom does not imply two-sidedness.
+
+The level map $X_d\to\operatorname{Set}$ is not a localization.
+Its set left adjoint sends the terminal object to a
+singleton. If it were equivalent over $\operatorname{Set}$ to
+$\operatorname{Set}/U\to\operatorname{Set}$, this would force $U$ to be a
+singleton and hence $X_d\simeq\operatorname{Set}$.
+But the pointed star with $m=d+2$ atoms has
+$1+2^m$ subterminal objects: one with zero value at
+$*$, and $2^m$ with singleton value there and arbitrary
+subsets of the atoms. This exceeds the two
+subterminal objects of $\operatorname{Set}$.
+
+There is also an essential-image obstruction after the same
+reduction to \(U=1\).  The covariant diagram empty at every
+leaf and singleton at \(*\) is not constant.
+The inverse image of \(X_d\to\operatorname{Set}\) consists
+of constant diagrams, so it cannot be an equivalence.
+This proves nonlocalization without counting subterminal
+objects.
+
+
+\smallskip\noindent\emph{The entire derived complex through a finite face poset.}
+
+The functors $d_{0,i!}$ are exact, so
+Proposition~\ref{c2oldnerve-proposition-derived-decalage} applies.
+Evaluate its bar at the distinguished $x$ at level $d$.
+For $\alpha:[i]\to[d]$,
+\begin{equation}\label{c2oldnerve-eq-star-bar-values}
+ G(\alpha)(x)=
+ \begin{cases}
+ \mathbb Z^2,&\alpha\text{ is surjective},\\
+ \mathbb Z,&\alpha\text{ is not surjective}.
+ \end{cases}
+\end{equation}
+The maps preserve the two labels when both words are
+surjective and fold them when the target word is not.
+Let
+\[
+ S=\Delta[d]\amalg_{\partial\Delta[d]}\Delta[d]
+\]
+be two simplices with their boundaries identified.
+Its simplices over $\alpha$ are exactly the bases
+in \eqref{c2oldnerve-eq-star-bar-values}. Passing to the category
+of elements therefore identifies the whole bar with
+the integral nerve chains of $(\Delta/S)^{\rm op}$.
+This identifies all degrees and all differentials,
+not merely the first few homology groups.
+
+Let $P$ be the finite face poset of $S$: all nonempty
+proper faces of a $d$-simplex are shared, and there
+are two maximal faces $T_0,T_1$. Each simplex of $S$
+has a unique nondegenerate carrier. The carrier
+functor $p:\Delta/S\to P$ has a section $j$ given
+by the ordered nondegenerate faces, with $pj=\operatorname{id}$.
+The unique degeneracy to the carrier gives
+$\operatorname{id}_{\Delta/S}\to jp$. After taking opposites,
+the prism formula used in
+Proposition~\ref{c2oldnerve-proposition-derived-contraction}
+gives a chain homotopy equivalence of the nerve
+chains with those of $P^{\rm op}$.
+Normalizing a simplicial abelian group removes its
+split degenerate subcomplex, so we may use strict
+chains in this finite poset.
+
+Write $P=P_0\cup P_1$, where $P_i$ contains the
+nonempty faces of $T_i$. Their intersection is the
+poset $B_d$ of nonempty proper faces of a $d$-simplex.
+Every chain belongs to one $P_i$. There is therefore
+a short exact sequence of chain complexes
+\begin{equation}\label{c2oldnerve-eq-face-union}
+ 0\longrightarrow C_\bullet(B_d^{\rm op})
+ \xrightarrow{(1,-1)}
+ C_\bullet(P_0^{\rm op})\oplus C_\bullet(P_1^{\rm op})
+ \xrightarrow{+}C_\bullet(P^{\rm op})
+ \longrightarrow0.
+\end{equation}
+Each $P_i^{\rm op}$ has initial object $T_i$;
+prepending it contracts its augmented chains.
+
+For completeness, the homology of $B_d$ follows
+without a topological realization argument.
+On the vertex set $\{0,\ldots,d\}$, put
+$A=\{1,\ldots,d\}$. The subposet $U$ of nonempty
+subsets of $A$ is contractible, with terminal
+object $A$. The subposet $W=B_d\setminus\{A\}$
+is contractible because the order maps
+\[
+ S\longmapsto S,\qquad S\longmapsto S\cup\{0\},
+ \qquad S\longmapsto\{0\}
+\]
+have natural comparisons
+$S\subseteq S\cup\{0\}\supseteq\{0\}$.
+The union is well-defined in $W$: the only subset
+whose union with $\{0\}$ would be the whole vertex
+set was the excluded $A$.
+Every chain of $B_d$ lies in $U$ or $W$, and
+$U\cap W=B_{d-1}$. The exact sequence of reduced
+chains for this union gives
+\[
+ \widetilde H_r(B_d;\mathbb Z)
+   \simeq\widetilde H_{r-1}(B_{d-1};\mathbb Z).
+\]
+For $d=1$, $B_1$ is two points, with reduced
+homology $\mathbb Z$ in degree zero only. Induction proves
+that $B_d$ has reduced homology $\mathbb Z$ in degree
+$d-1$ only. Taking opposites reverses chains
+and changes orientations by a degreewise sign,
+so it does not change these groups.
+Sequence \eqref{c2oldnerve-eq-face-union} now gives
+\[
+ H_0(P^{\rm op};\mathbb Z)=\mathbb Z,\qquad
+ H_d(P^{\rm op};\mathbb Z)=\mathbb Z,
+ \qquad H_r(P^{\rm op};\mathbb Z)=0\quad(r\ne0,d).
+\]
+
+At any other object of $C_d$, including $*$,
+the coefficient diagram is constant $\mathbb Z$.
+The category $J_d$ has initial object
+$\operatorname{id}_{[d]}$, so its augmented constant chains
+contract by prepending that object.
+Consequently higher homology is supported only
+at $x$, and the degree-zero augmentation is the
+constant diagram. The homological degree $d$
+becomes cohomological degree $-d$. This proves
+\eqref{c2oldnerve-eq-star-cohomology} and identifies the
+derived comparison in every degree.
+The same argument with coefficients in any field
+proves the asserted field variants; no inference
+from rational ranks is involved.
+
+\end{proof}
+
+\begin{proof}[A second calculation through the total comma category]
+The preceding finite-face calculation can also be obtained directly
+from the total category, without first replacing the coefficient
+bar by a finite face poset.  We give the full reduction.
+
+Fix \(b\in C_d\).  An object of
+\(q'\downarrow(d,b)\) consists of
+\(\alpha:[n]\to[d]\), an object \(u\in C_{n+1}\), and an arrow
+\[
+ d_0u\longrightarrow C(\alpha)b .
+\]
+Let \(W(b)_n\) be the disjoint union, over such \(\alpha\), of
+these fiber categories.  Restriction by
+\(\beta:[m]\to[n]\) sends \((\alpha,u)\) to
+\((\alpha\beta,C(\widehat\beta)u)\), and the face identity
+\(d_0C(\widehat\beta)=C(\beta)d_0\) verifies the arrow condition.
+The definition of the first total category now identifies
+\[
+ q'\downarrow(d,b)=D(W(b)).
+\]
+
+If \(b=*\), every component indexed by \(\alpha\) is a full
+star category, with terminal object \(*\).
+If \(b=(b_0<\cdots<b_d)\) is a nonbasepoint and \(\alpha\) is
+not surjective, \(C(\alpha)b=*\), so the same description holds.
+If \(\alpha\) is surjective, its tail is noncollapsed; a lift is
+exactly a prefix \(0\leq j\leq b_0\), and the fiber is discrete.
+Thus every connected component of every \(W(b)_n\) is
+contractible.  Its simplicial set of components is
+\[
+ S(b)=
+ \begin{cases}
+ \Delta[d]\amalg_{\partial\Delta[d]}\Delta[d],&b=x,\\
+ \Delta[d],&b\ne x .
+ \end{cases}
+\]
+Indeed, a proper face has a single label, while a surjective
+simplex has one label if \(b_0=0\), and the two labels \(0,1\)
+if \(b=x\).  Restrictions preserve a prefix until the tail
+collapses; after that both labels lie in the same star component.
+This verifies the entire simplicial structure of \(S(b)\).
+
+Here is a projective-resolution proof that these component
+simplices calculate the homology of the total comma category.
+Put \(I=\Delta^{\rm op}\), \(F(n)=W(b)_n^{\rm op}\), and
+\(G=\int_I F=D(W(b))^{\rm op}\), using the covariant
+Grothendieck construction.  Let \(p:G\to I\) be its projection.
+For an object \(i\in I\), the category \((p\downarrow i)\)
+has objects \((j,z,\gamma:j\to i)\).
+The functor
+\[
+ r:(p\downarrow i)\longrightarrow F(i),\qquad
+ (j,z,\gamma)\longmapsto F(\gamma)z
+\]
+is left adjoint to the inclusion
+\(y\mapsto(i,y,\operatorname{id}_i)\).
+Its composite with that inclusion is the identity, and its
+adjunction unit gives the natural comparison with the other
+composite.  The nerve prism associated with this natural
+transformation gives mutually inverse chain homotopy
+equivalences with constant coefficients.
+Every component of \(F(i)\) has an initial object, so the
+comma category has homology only in degree zero, freely
+generated by \(\pi_0F(i)\).
+
+Take a projective resolution \(P_\bullet\to\underline R\) on
+\(G\), where \(R=\mathbb Z\) or any of the stated coefficient
+fields.  Left Kan extension \(p_!\) preserves projectives
+because its right adjoint \(p^*\) is exact.
+Lemma~\ref{c2oldnerve-comma-chains} therefore shows that
+\(p_!P_\bullet\) is a projective resolution of
+\(R[\pi_0F]\) on \(I\).  In particular,
+\[
+ \operatorname{colim}_G P_\bullet
+ =\operatorname{colim}_I p_!P_\bullet
+\]
+calculates the derived colimit of that component diagram.
+For a simplicial \(R\)-module, its normalized chain complex
+computes its derived colimit on \(\Delta^{\rm op}\).
+One can verify this directly: normalization is exact by the
+split degeneracy decomposition, its zeroth homology is the
+ordinary colimit, and on the projective generators
+\(R[\Delta[m]]\) all higher homology vanishes because the
+augmented simplex chains contract.  Resolving by these
+generators proves the assertion.
+Consequently
+\[
+ H_*(G;R)=H_*(S(b);R).
+\]
+Reversing an \(r\)-chain and multiplying by
+\((-1)^{r(r+1)/2}\) gives the usual chain isomorphism for
+constant coefficients between a category and its opposite,
+so the same groups calculate \(D(W(b))\).
+
+If \(b\ne x\), the simplex contracts.  If \(b=x\), collapse
+the first simplex in the chain calculation: the quotient
+complex is the relative chain complex
+\(C_\bullet(\Delta[d],\partial\Delta[d];R)=R[d]\).
+The short exact sequence
+\[
+ 0\longrightarrow C_\bullet(\Delta[d];R)
+ \longrightarrow C_\bullet(S(x);R)
+ \longrightarrow R[d]\longrightarrow0
+\]
+therefore gives \(H_0=R\), \(H_d=R\), and zero in every other
+degree.  The top generator is the difference of the two
+oriented top simplices.  The map induced by \(x\to *\) identifies
+the two labeled sheets and kills this difference, while it
+acts identically on \(H_0\).
+
+The comma formula identifies these groups with
+\(Lq'_!\underline R\), with the ordinary augmentation.
+The exactness of all \(d_{0!}\) identifies the same complex
+with the specified level-induction bar by
+Lemma~\ref{c2oldnerve-lem-bar}.
+This proves the full derived comparison, its support diagram,
+and its nonacyclicity in every stated degree and characteristic.
+\end{proof}
+\begin{example}[An integral degree-two certificate; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0713/index.html\#e-vol-iii-d-schemes-example-derived-integral-sphere}{results library~713.27}}]
+\label{c2oldnerve-example-derived-integral-sphere}
+For $d=2$, the strict chains of $P^{\rm op}$ have
+ranks $8,18,12$ in degrees $0,1,2$:
+there are eight faces, eighteen strict comparable pairs, and
+twelve flags of the form top face--edge--vertex. The boundary
+cycle of their common triangle is
+\begin{align*}
+ c={}&[e_{01},v_1]-[e_{01},v_0]
+       +[e_{12},v_2]-[e_{12},v_1]\\
+    &-[e_{02},v_2]+[e_{02},v_0].
+\end{align*}
+For $i=0,1$, put
+\[
+ U_i=\sum_{\rho\in\mathfrak S_3}\operatorname{sgn}(\rho)
+       [T_i,e_{\rho(0)\rho(1)},v_{\rho(0)}],
+ \qquad z=U_0-U_1,
+\]
+where an edge is indexed by its unordered pair.
+The triangle-face cancellations give
+$\partial U_i=-c$, and hence $\partial z=0$.
+In the connecting map from
+\eqref{c2oldnerve-eq-face-union}, $z$ maps to $-c$.
+Since $c$ generates the integral homology of the
+six-cycle $B_2^{\rm op}$, $z$ is a primitive
+generator of $H_2(P^{\rm op};\mathbb Z)$.
+
+With edges ordered $01,02,12$ and the two oriented
+triangles ordered $T_0,T_1$, the smaller cellular
+boundary matrices are
+\[
+ \partial_1=
+ \begin{pmatrix}-1&-1&0\\1&0&-1\\0&1&1\end{pmatrix},
+ \qquad
+ \partial_2=
+ \begin{pmatrix}1&1\\-1&-1\\1&1\end{pmatrix}.
+\]
+The subdivision sends $v_i$ to $[v_i]$, the edge
+$ij$ to $[e_{ij},v_j]-[e_{ij},v_i]$, and $T_i$
+to $-U_i$. These formulas commute with the displayed
+boundaries. In particular, it sends the top cycle
+$T_0-T_1$ to $-z$. The full nerve matrices have ranks
+$7$ and $11$, and all nonzero Smith diagonal
+entries are $1$.  This also follows integrally from the
+homology calculation: connectedness gives rank $7$ for the first
+boundary, vanishing $H_1$ gives rank $18-7=11$ for the second,
+and the two cokernels are torsion-free.  Thus the calculation records
+integral saturation as well as ranks, agreeing
+with the preceding exact-sequence proof.
+\end{example}
+
+
+\begin{example}[Sphere specialization and the primitive top class]
+\label{c2oldnerve-ex-sphere}
+Let \(d\geq2\) and \(K=\Delta[d+1]/\operatorname{sk}_{d-1}\Delta[d+1]\).
+At \(x=(1,\ldots,d+1)\), the second comparison is the fold and
+the first has integral homology \(\mathbb Z\) in precisely
+degrees \(0,d\).  At every other object in level \(d\), only
+degree-zero homology remains.  For \(d=2\), the integral top
+class is primitive.
+\end{example}
+\begin{proof}
+Theorem~\ref{c2oldnerve-theorem-star} identifies the full coefficient
+complex at \(x\) with two simplices sharing their boundary and
+identifies the complex at every other object with a simplex.
+This proves the homology statements and the two-label fold.
+In degree two, the difference of the two oriented top triangles
+is a top cycle, with coefficient \(1\) on either triangle.
+Example~\ref{c2oldnerve-example-derived-integral-sphere} identifies
+its subdivision with \(-z\), and sends \(z\) to the generator
+\(-c\) of the boundary circle under the integral connecting map.
+Hence this top class is primitive.
+\end{proof}
+
+
+\subsection{Constant coefficients and a nonconstant test}
+\label{c2oldnerve-subsection-restricted}
+
+Let \(B=N(\{1,a\})\), where \(a^2=a\) and \(a<1\).
+Thus \(B_n=\{1,a\}^n\), ordered coordinatewise; the basepoint is
+the word consisting entirely of \(1\)'s.  The outer faces delete
+the first or last letter, inner faces multiply adjacent letters,
+and degeneracies insert \(1\).  Attach a nondegenerate \(2\)-simplex
+\(x\) with all faces the basepoint, and nondegenerate \(3\)-simplices
+\(y,z\) with
+\begin{equation}
+ (d_0y,d_1y,d_2y,d_3y)=(x,x,*,*),\qquad
+ (d_0z,d_1z,d_2z,d_3z)=(x,s_1a,s_1a,s_1a).
+ \label{c2oldnerve-extra-cells}
+\end{equation}
+In particular \(d_1y=x\).
+The indicated boundaries satisfy the simplicial face identities:
+for \(y\) every iterated face is a basepoint, and for \(z\) they
+are the corresponding faces of the word \(a11\).
+They therefore define a simplicial set \(K\) by adjoining these
+simplices along their boundaries.  There is a simplicial retraction
+\[
+ \ell:K\longrightarrow B,\qquad
+ \ell(x)=11,\quad \ell(y)=111,\quad \ell(z)=a11 .
+\]
+Indeed, the faces of these three words are exactly the images under
+\(\ell\) of the displayed boundaries.
+
+Let \(C_n\) be the preorder on \(K_n\) generated by the coordinate
+order on \(B_n\), by \(k\leq\ell(k)\), and by
+\begin{equation}
+ z\alpha\leq(s_0x)\alpha,\qquad z\alpha\leq y\alpha
+ \quad(\alpha:[n]\longrightarrow[3]).
+ \label{c2oldnerve-extra-orders}
+\end{equation}
+All simplicial operators preserve these relations.  On the base,
+this follows because multiplication and insertion of \(1\) are
+monotone; the other two kinds of relation are preserved by their
+definition and by simpliciality of \(\ell\).
+The map \(\ell\) is monotone: the two additional generators map
+to restrictions of \(a11\leq111\).
+Thus the construction gives a simplicial category, with a natural
+transformation \(k\to\ell(k)\).  Every \(C_n\) has terminal object
+\(1^n\), since
+\[
+ k\leq\ell(k)\leq1^n.
+\]
+Furthermore \(C_0=\{*\}\) and \(C_1=[a\to1]\).
+Put \(X_n=\operatorname{Set}^{C_n}\), with the constant coefficient
+ring \(\mathbb Z\).
+
+\begin{theorem}[Uniform coefficient tests do not imply two-sidedness; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0186/index.html\#e-vol-iii-d-schemes-papers-prop-const}{results library~186.8}, \href{https://kokunoyumeto.github.io/results-library/c/0713/index.html\#e-vol-iii-d-schemes-theorem-restricted}{results library~713.7}}]
+\label{c2oldnerve-theorem-restricted}
+These topoi form a good one-sided pseudo-category in every degree.
+They satisfy \(\mathrm{BC}_L\) for every abelian group \(L\).
+Nevertheless they are not two-sided.  The flat coefficient diagram
+\(Q(a)=0,\ Q(1)=\mathbb Z\) on \(C_1\) has second-square left
+base-change map
+\begin{equation}
+ d_{0!}e_{01}^*Q\longrightarrow v_0^*t_!Q
+ \label{c2oldnerve-Q-map}
+\end{equation}
+equal to the fold \(\mathbb Z^2\to\mathbb Z\) at \(x\in C_2\).
+\end{theorem}
+
+\begin{proof}
+Every precomposition functor between these presheaf topoi has both
+Kan extensions, so all transitions are essential.
+
+\smallskip\noindent
+\emph{One-sidedness by the full left mate.}
+The left adjoint mate of the first base-change map is
+\[
+ e_{n,n+1!}d_{n+1}^*\longrightarrow s^*v_{n!}.
+\]
+For a covariant diagram \(F\) on \(C_n\), the right hand side is
+constant with value \(F(1^n)\).
+At the object \(1\in C_1\), the comma category for the left side
+has terminal object \(1^{n+1}\), and gives that same value.
+At \(a\), its objects are exactly those \(u\in C_{n+1}\) whose
+last edge is \(a\).  They have terminal object \((1^n,a)\):
+\[
+ u\leq\ell(u)\leq(1^n,a).
+\]
+The first inequality is a generator; the second is the base
+coordinate order and uses that the last edge remains \(a\).
+Deleting the last vertex of this terminal object gives \(1^n\).
+The mate is therefore the identity on \(F(1^n)\) at both objects
+of \(C_1\), compatibly with \(a\to1\).
+The correspondence between natural transformations of these
+complete adjoint functors preserves invertibility, proving the
+first base-change axiom.
+
+\smallskip\noindent
+\emph{A direct right-Kan proof of the same axiom.}
+Fix \(b\in C_n\), and let
+\[
+ D=(b\downarrow d_{n+1}).
+\]
+For a diagram \(F\) on \(C_1\), the relevant value is
+\(\lim_D F(e_{n,n+1}u)\).
+The base word \(q=(\ell(b),a)\) is an object of \(D\).
+For any \(u\in D\), there are arrows in \(D\)
+\[
+ u\longrightarrow\ell(u)\longleftarrow q.
+\]
+The first preserves the last edge; the second induces the unique
+arrow \(a\to e_{n,n+1}u\) in \(C_1\).
+Consequently every cone is uniquely specified by its component
+in \(F(a)\): its component at \(u\) must be the image of that
+component under \(F(a\to e_{n,n+1}u)\).
+These prescriptions satisfy every cone relation because there is
+only one arrow with given endpoints in \(C_1\).
+They are inverse to evaluation at \(q\).  Hence the limit is
+\(F(a)\), naturally in \(F\) and \(b\).  Since \(s_*F=F(a)\), the
+original first base-change map is the same isomorphism.
+
+\smallskip\noindent
+\emph{All constant coefficients in all degrees.}
+For \(b\in C_n\), put \(D_b=(d_0\downarrow b)\).
+This category contains \(s_0b\).
+We show that each object \(u\) of \(D_b\) is connected, over the
+identity of \(d_0u\), to \(s_0d_0u\).
+For a base word this is the arrow replacing its first letter by
+\(1\).  For the three nondegenerate added cells, the required
+zigzags are
+\[
+ x\longrightarrow\ell(x)=s_0d_0x,\qquad
+ z\longrightarrow s_0x=s_0d_0z,\qquad
+ y\longleftarrow z\longrightarrow s_0x=s_0d_0y.
+\]
+Their first faces are identities.
+
+Here is the propagation through all degeneracies.
+If a zigzag for \(u\) has the stated property, applying \(s_i\)
+for \(i>0\) gives one from \(s_iu\) to \(s_0d_0s_iu\), since
+\[
+ d_0s_i=s_{i-1}d_0,\qquad
+ s_is_0=s_0s_{i-1}.
+\]
+Applying \(s_0\) needs no zigzag, because \(s_0u=s_0d_0s_0u\).
+Every added simplex is a degeneracy of one of the three cells,
+so this proves the assertion in every degree.
+The arrow \(d_0u\to b\) then gives
+\(s_0d_0u\to s_0b\).
+Thus \(D_b\) is nonempty and connected.
+
+There is a second explicit way to see that no degeneracies are
+missed.  Write an added simplex as \(u=w\beta\), with \(w\) one
+of \(x,y,z\) and \(\beta\) surjective.  If \(\beta(0)=\beta(1)\),
+then \(u=s_0d_0u\).  Otherwise \(\beta(0)=0,\beta(1)=1\).
+For \(w=x\) the retraction to its all-unit base word gives the
+zigzag.  For \(w=z\), the generating relation gives
+\[
+ z\beta\longrightarrow(s_0x)\beta=s_0d_0(z\beta);
+\]
+for \(w=y\), use
+\[
+ y\beta\longleftarrow z\beta\longrightarrow(s_0x)\beta
+       =s_0d_0(y\beta).
+\]
+The displayed equalities follow by factoring the restriction after
+deleting its unique first vertex.  All these arrows are over the
+identity of \(d_0u\).
+
+For a constant coefficient group \(L\), a colimit over any
+nonempty connected category is \(L\), with its canonical
+augmentation.  Hence
+\[
+ (d_{0!}\underline L)(b)=L
+\]
+in every degree, naturally in \(b\) and \(L\).
+Here \(t_!s^*L=L\), because colimit over \(C_1\) is evaluation at
+\(1\), and the unit on the constant diagram is the identity.
+It follows that these canonical identifications are precisely
+the maps \(\psi_n\).  This proves \(\mathrm{BC}_L\) for every \(L\).
+
+\smallskip\noindent
+\emph{The nonconstant coefficient.}
+In \(C_2\) the objects below \(x\) are exactly \(aa,a1,x\).
+The relation \(a1\leq x\) is the first interior face of
+\(z\leq s_0x\); the remaining defining relations give no other
+objects below \(x\).
+It follows directly from the faces of the added cells that
+\[
+ D_x=\{aaa,aa1,1aa,1a1,s_0x,y,z\}.
+\]
+The four base words form their coordinate square, with terminal
+object \(1a1\).  Beyond its arrows, the nonidentity generating
+arrows relevant to the colimit are
+\[
+ 1a1\longrightarrow s_0x,\qquad
+ z\longrightarrow s_0x,\qquad z\longrightarrow y.
+\]
+Any further arrow here is a composite of these.
+The first-edge coefficient \(e_{01}^*Q\) is zero on
+\(aaa,aa1,z\), and is \(\mathbb Z\) on \(1aa,1a1,s_0x,y\).
+The three objects \(1aa,1a1,s_0x\) identify their copies of
+\(\mathbb Z\); the copy at \(y\) is independent because the
+connecting source \(z\) has zero coefficient.
+Therefore the colimit is freely \(\mathbb Z^2\).
+Both summands map identically to
+\((v_0^*t_!Q)(x)=Q(1)=\mathbb Z\), proving the fold formula.
+Flatness of \(Q\) is pointwise flatness, since tensor products and
+exactness in this diagram category are evaluated objectwise.
+
+For a direct set-theoretic failure, use instead the diagram
+\(a\mapsto\varnothing,\ 1\mapsto\{*\}\).
+The identical comma calculation gives a two-element colimit
+mapping to a singleton.  This is the full left adjoint mate
+of the second base-change map, so that map cannot be invertible.
+This last argument concerns the complete adjoint functors; no
+claim about invertibility of arbitrary partially formed mates is
+needed.
+\end{proof}
+
+\begin{proposition}[The derived nonconstant test]
+\label{c2oldnerve-proposition-derived-nonconstant}
+The failure in \eqref{c2oldnerve-Q-map} persists for the derived
+second-square comparison: its degree-zero map at \(x\) is the fold.
+In particular constant vertex coefficients, even all of them, do
+not test base change for all flat coefficients on \(X_1\).
+\end{proposition}
+\begin{proof}
+The zeroth left derived functor of a right exact left adjoint is
+that left adjoint.  The source of the derived comparison therefore
+has degree-zero value \(d_{0!}e_{01}^*Q\), and its degree-zero
+comparison is \eqref{c2oldnerve-Q-map}.  The preceding calculation
+shows that this map is not an isomorphism.
+\end{proof}
+
+\subsection{Localizations and the Segal condition}
+\label{c2oldnerve-subsection-localization}
+
+For an object \(A\) of a topos \(\mathcal T\), write
+\(\mathcal T/A\) for its slice.  A morphism \(f:A\to B\) induces
+the pullback functor \(f^*:\mathcal T/B\to\mathcal T/A\).
+It has the left adjoint \(f_!\) given by postcomposition and the
+right adjoint \(f_*\) given by dependent product.  In particular
+all these geometric morphisms are essential.
+
+\begin{lemma}[The exact slice-square test]
+\label{c2oldnerve-lemma-derived-slices}
+For a commutative square in \(\mathcal T\),
+\[
+ \begin{array}{ccc}
+ A&\xrightarrow{p}&B\\
+ {\scriptstyle q}\downarrow&&\downarrow{\scriptstyle r}\\
+ C&\xrightarrow{s}&D ,
+ \end{array}
+\]
+the base-change map
+\[
+ s^*r_*\longrightarrow q_*p^*
+\]
+on objects of \(\mathcal T/B\) is invertible if and only if the
+canonical map \(c:A\to B\times_D C\) is an isomorphism.
+\end{lemma}
+\begin{proof}
+The full left mate is
+\[
+ p_!q^*\longrightarrow r^*s_!:
+       \mathcal T/C\longrightarrow\mathcal T/B.
+\]
+On \(E\to C\), it is the morphism over \(B\)
+\[
+ A\times_C E\longrightarrow B\times_D E
+\]
+induced by \(c\).  If \(c\) is invertible, this mate is invertible
+for every \(E\), hence so is its right adjoint mate.
+Conversely, invertibility of the base-change map implies
+invertibility of the full left mate.  Evaluation at the terminal
+object \(1_C=(C\to C)\) recovers \(c\) itself.
+
+For completeness, the converse also has a direct proof using
+Yoneda and requiring no point of the topos.
+For \(F\to B\), applying
+\(\operatorname{Hom}_{\mathcal T/C}(1_C,-)\) to the base-change
+map gives
+\[
+ \operatorname{Hom}_{\mathcal T/B}(B\times_D C,F)
+ \longrightarrow
+ \operatorname{Hom}_{\mathcal T/B}(A,F).
+\]
+Under the slice adjunctions this is precomposition by \(c\).
+If it is bijective for all \(F\), Yoneda implies that \(c\) is an
+isomorphism in \(\mathcal T/B\), hence in \(\mathcal T\).
+For the forward implication, one can similarly test against an
+arbitrary \(E\to C\): the same adjunctions identify the two Hom
+sets with maps to \(F\) from \(B\times_D E\) and \(A\times_C E\).
+These objects coincide when \(c\) is invertible, proving the full
+base-change assertion directly.
+\end{proof}
+
+\begin{theorem}[Localization and the Segal condition; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0186/index.html\#e-vol-iii-d-schemes-papers-prop-slice}{results library~186.9}, \href{https://kokunoyumeto.github.io/results-library/c/0713/index.html\#e-vol-iii-d-schemes-theorem-localization-vol-iii-d-schemes-18-derived-adjoints}{results library~713.1}, \href{https://kokunoyumeto.github.io/results-library/c/0713/index.html\#e-vol-iii-d-schemes-theorem-localization}{results library~713.8}}]
+\label{c2oldnerve-theorem-localization}
+Let \(N:\Delta^{\mathrm{op}}\to\mathcal T\) be a simplicial object
+and put \(X_n=\mathcal T/N_n\), with its localization transitions.
+These topoi are good.  The following conditions are equivalent:
+\begin{enumerate}
+\item the one-sided pseudo-category axiom holds;
+\item for every \(n\geq1\), the map
+\[
+ (d_{n+1},e_{n,n+1}):
+ N_{n+1}\longrightarrow N_n\times_{N_0}N_1
+\]
+is an isomorphism, where the fiber product uses the last vertex
+of \(N_n\) and the source of \(N_1\);
+\item for every \(n\geq1\), the adjacent-edge Segal map
+\[
+ N_n\longrightarrow
+ \underbrace{N_1\times_{N_0}\cdots\times_{N_0}N_1}_{n\text{ factors}}
+\]
+is an isomorphism.
+\end{enumerate}
+Under these conditions \(X\) is two-sided.
+No enough-points hypothesis is required.
+\end{theorem}
+\begin{proof}
+Goodness was established by the slice adjunctions above.
+Apply Lemma~\ref{c2oldnerve-lemma-derived-slices} to the square formed by
+\(d_{n+1}\), the last edge, the last vertex of \(N_n\), and the
+source map of \(N_1\).  The simplicial identities make the square
+commute.  Its base-change map is exactly the first
+pseudo-category axiom.  This proves equivalence of (1) and (2).
+
+The Segal map in degree \(1\) is the identity.  If (2) holds,
+successively peeling off the last edge gives
+\[
+ N_{n+1}\cong N_n\times_{N_0}N_1
+ \cong N_1\times_{N_0}\cdots\times_{N_0}N_1.
+\]
+The maps in these identifications are the adjacent-edge maps,
+because restriction to each edge commutes with the indicated
+face maps.  This proves (3).
+Conversely, under the two consecutive Segal identifications,
+the map in (2) becomes the evident reassociation of the same
+iterated fiber product, so it is invertible.
+
+Finally the Segal identifications also split off the first edge:
+\[
+ (e_{01},d_0):
+ N_{n+1}\xrightarrow{\sim}N_1\times_{N_0}N_n .
+\]
+The square now uses the target of \(N_1\) and the first vertex
+of \(N_n\).  A second application of the slice-square lemma gives
+the second base-change axiom.  Every step used adjunctions,
+fiber products, and Yoneda in the original topos, so no appeal
+to a family of points occurs.
+\end{proof}
+
+
+\subsection{The scalar extension in a fork}
+\label{c2oldnerve-fork-section}
+
+This example has noncartesian rings and separates scalar extension
+from the preceding simplicial obstruction.
+Let \(k\) be a field, \(A=k[t]\), and \(q:A\to k\) the map \(t\mapsto0\).
+The index category is the arrow \(a\to b\).
+At \(a\) take the punctual topos with ring \(k\);
+at \(b\) take \(\operatorname{Set}^{c\to d}\) with ring
+\((A\xrightarrow q k)\).
+The transition inverse image on sets is evaluation at \(c\);
+on modules it is \(k\otimes_A V\).
+The target is the punctual topos with ring \(k\).
+The inverse images to its two source levels are the identity
+and the constant diagram functor, with scalar restriction
+along \(q\) at the source of the arrow.
+First-total modules are consequently the tuples
+\begin{equation}
+ (V,W,Z;\alpha:k\otimes_A V\to W,\ \beta:k\otimes_A V\to Z),
+ \label{c2oldnerve-eq-fork}
+\end{equation}
+with \(V\) an \(A\)-module and \(W,Z\) \(k\)-vector spaces.
+
+\begin{proposition}[The polynomial fork and its comparison; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0713/index.html\#e-vol-iii-d-schemes-proposition-derived-fork}{results library~713.19}}]
+\label{c2oldnerve-proposition-derived-fork}
+The inverse image \(u^*N=(N,N,N;1,1)\) is exact, and both level
+left adjoints are exact.  Its total left adjoint is
+\[
+ u_!(V,W,Z;\alpha,\beta)
+ =\operatorname{coker}\bigl((\alpha,-\beta):
+                  k\otimes_A V\longrightarrow W\oplus Z\bigr).
+\]
+For \(M=(k,0,0;0,0)\), there are identifications
+\[
+ Lu_!M\simeq k[2]\oplus k[1],\qquad
+ u_!\bigl(B_{\rm norm}M\bigr)\simeq k[1],
+\]
+where \(B_{\rm norm}\) is the normalized first-total
+induction bar.  With the orientations in the proof, their
+comparison is the projection to \(k[1]\) with coefficient \(+1\).
+The first-total transition mate already fails before deriving.
+\end{proposition}
+
+\begin{proof}
+Evaluation at $c$ has the right adjoint $S\mapsto(S\to1)$
+on sets, so it is a geometric inverse image. Its set left
+adjoint is $S\mapsto(S\xrightarrow1 S)$. The constant
+diagram inverse image has set left adjoint evaluation at $d$.
+Thus the topoi and their left adjoints in the construction
+are genuine. At the module level $u_{b!}$ sends
+$(V,W,\alpha)$ to $W$, while $u_{a!}$ is the identity;
+both are exact. The source transition is
+$g^*(V,W,\alpha)=k\otimes_A V$.
+
+A morphism from \eqref{c2oldnerve-eq-fork} to $u^*N$ consists of maps
+$W\to N$, $Z\to N$, and $V\to N$ whose induced maps from
+$k\otimes_A V$ agree through $\alpha$ and $\beta$.
+This is exactly a map from the displayed cokernel to $N$. It proves the displayed formula for $u_!$ and its
+adjunction.
+
+Define the three projective objects
+\[
+ P=(A,k,k;1,1),\qquad Q=(0,k,0),\qquad R=(0,0,k).
+\]
+Their Hom functors are the exact evaluation functors at
+$V,W,Z$, respectively, so they are projective and their
+sums generate the category. Let $j_Q:Q\to P$ and
+$j_R:R\to P$ be the leaf inclusions, and let $\tau:P\to P$
+be multiplication by $t$ at $V$ and zero at the leaves.
+The following is a projective resolution of $M$:
+\begin{equation}\label{c2oldnerve-eq-fork-resolution}
+ 0\longrightarrow Q\oplus R\xrightarrow{d^{-2}}
+ P\oplus Q\oplus R\xrightarrow{d^{-1}}P
+ \longrightarrow M\longrightarrow0,
+\end{equation}
+where
+\[
+ d^{-2}(q,r)=(j_Qq+j_Rr,0,0),\qquad
+ d^{-1}(p,q,r)=\tau p+j_Qq+j_Rr.
+\]
+At the $V$ level, exactness is $0\to A\xrightarrow t A\to k\to0$.
+At each leaf it is the exact complex
+$0\to k\xrightarrow{(1,0)}k^2\xrightarrow{(0,1)}k\to0$.
+This proves exactness of \eqref{c2oldnerve-eq-fork-resolution}.
+
+Identify $u_!P=k$ by sending the leaf class $[(w,z)]$ to
+$w+z$, and identify $u_!Q=u_!R=k$ by their leaf values.
+The transformed resolution is
+\begin{equation}\label{c2oldnerve-eq-fork-matrices}
+ D^{-2}=k^2\xrightarrow{(r,s)\mapsto(r+s,0,0)}
+ D^{-1}=k^3\xrightarrow{(x,y,z)\mapsto y+z}D^0=k.
+\end{equation}
+Its cohomology is $k$ in degrees $-2,-1$ and zero in degree
+zero. The map $\sigma:k[2]\oplus k[1]\to D$ given by
+\begin{equation}\label{c2oldnerve-eq-fork-sigma}
+ \sigma^{-2}(c)=(c,-c),\qquad
+ \sigma^{-1}(d)=(0,-d,d)
+\end{equation}
+is a quasi-isomorphism, in every characteristic.
+
+There is only one nonidentity arrow in $I$. Normalization of
+the first-total standard bar therefore leaves two terms.
+For the present $M$ they are
+\[
+ B^{-1}=(0,0,k),\qquad B^0=(k,0,k;0,1),
+\]
+with differential the identity at $Z$. The augmentation
+$B^0\to M$ is the identity at $V$ and zero at $Z$.
+This follows also directly from
+$E_{a!}g^*M_b\to E_{a!}M_a\oplus E_{b!}M_b$,
+with differential $(-E_{a!}M_g,\kappa)$.
+The normalized/degenerate splitting is Stacks Tags~019A
+and~019C; here the displayed two-term complex gives the
+entire normalized part.
+
+The cokernel formula gives $u_!B^0=0$ and $u_!B^{-1}=k$.
+To identify the comparison, lift the augmentation of
+\eqref{c2oldnerve-eq-fork-resolution} to $B$ as follows. In degree zero
+use $(q,0,1):P\to B^0$. In degree $-1$ project
+$P\oplus Q\oplus R$ onto its $R$ coordinate and identify
+that coordinate with $B^{-1}$. In degree $-2$ use zero.
+At $V$ the chain equation is $qt=0$; at $Z$ it is the
+identity on the $R$ coordinate; at $W$ it is zero. Thus
+this is a chain map commuting with augmentations.
+After $u_!$ it is
+\[
+ c:D\longrightarrow k[1],\qquad c^{-1}(x,y,z)=z.
+\]
+Equations \eqref{c2oldnerve-eq-fork-sigma} show that $c\sigma$ is the
+projection with coefficient $+1$, as claimed.
+
+The failed first-total mate is already visible before
+deriving: for $(V,W,\alpha)$ it is
+$u_{a!}g^*(V,W,\alpha)=k\otimes_A V\xrightarrow\alpha W=u_{b!}(V,W,\alpha)$.
+Taking $(A,0,0)$ makes it noninvertible. The outer exact
+adjoints have not removed the tensor defect in the source
+transition.
+\end{proof}
+
+\begin{proposition}[The scalar extension in the fork; {\normalfont\small \href{https://kokunoyumeto.github.io/results-library/c/0186/index.html\#e-vol-iii-d-schemes-papers-prop-fork}{results library~186.10}}]\label{c2oldnerve-prop-fork}Let $A\twoheadrightarrow k$ be an augmented algebra over a field $k$. Consider modules $(V,W,Z;\alpha,\beta)$ with $V$ an $A$-module, $W,Z$ vector spaces, and maps $k\otimes_A V\to W,Z$. The constant functor to this fork is $u^*N=(N,N,N;1,1)$. For $E(V)=(V,0,0)$ there are natural identifications
+\[
+ Lu_!E(V)\simeq(k\otimes_A^{\mathbf L}V)[1],\qquad u_!B_{\rm norm}E(V)\simeq(k\otimes_A V)[1].
+\]
+Here $B_{\rm norm}$ denotes the normalized first-total induction bar on the two levels described below. The comparison is the canonical augmentation shifted by one, with the sign determined by the orientation of the second leaf. In particular for $A=k[\epsilon]/(\epsilon^2)$ and $V=k$, the genuine derived image has a copy of $k$ in every degree $-1,-2,\ldots$, whereas the compared bar has only its degree $-1$ term. Both level adjoints are exact.
+\end{proposition}
+\begin{proof}One level is the punctual topos with ring $k$ and the other is the arrow topos with ring $(A\to k)$. The transition inverse image is evaluation at the source of that arrow followed by tensoring with $k$. The two maps to the punctual target have exact module left adjoints, the identity on the first level and evaluation at the target on the arrow level. The resulting first total modules are the indicated forks. Adjunction gives
+\[
+ u_!(V,W,Z)=\operatorname{coker}\big((\alpha,-\beta):k\otimes_A V\longrightarrow W\oplus Z\big).
+\]
+Indeed a map out of this cokernel is precisely a pair of compatible maps from the leaves. These are exactly the two levels used in the preceding proposition.
+
+Choose a free resolution $P_\bullet\to V$. For a free $P$ put $B(P)=(P,k\otimes_A P,k\otimes_A P;1,1)$ and let $D(P)=(0,k\otimes_A P,k\otimes_A P)$. Both are projective: maps from the first are represented by maps out of $P$ at the central vertex; for the second they are maps out of vector spaces at the leaves. The objectwise short exact sequence $0\to D(P)\to B(P)\to E(P)\to0$ gives a double complex whose total resolves $E(V)$ (use exactness of $E$ and the two-row filtration). After $u_!$ its vertical map is the fold $(k\otimes_A P)^2\to k\otimes_A P$. Its kernel identifies with $k\otimes_A P$ by $z\mapsto(-z,z)$, compatibly with every horizontal differential. Splitting the fold naturally gives the first formula. The normalized induction bar has only one nonidentity index arrow. In its augmented sequence the degree-one term has just the second leaf $k\otimes_A V$; the degree-zero term is $(V,0,k\otimes_A V;0,1)$; their differential is the identity on the second leaf. Applying $u_!$ gives a single copy of $k\otimes_A V$ in degree one. Applying this construction first to $P_\bullet$ and then to $V$ shows compatibility with the canonical augmentation: projection to the second leaf carries $(-z,z)$ to $z$. For $A=k[\epsilon]/(\epsilon^2)$ the free resolution with each differential multiplication by $\epsilon$ becomes a complex with zero differentials after tensoring with $k$. For $A=k[t]\to k$ the two-term resolution recovers $k[2]\oplus k[1]\to k[1]$ with coefficient $+1$.\end{proof}
+

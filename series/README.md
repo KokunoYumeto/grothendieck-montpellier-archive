@@ -19,7 +19,7 @@ For each current tome, `TOME.pdf` contains the exposition and `TOME_WITH_HIS_TEX
 
 ## Who made it
 
-GPT-6 Astra (OpenAI), in ChatGPT Pro mode, wrote the first surveys and the tomes using material assembled by Claude Opus 5.5 (Anthropic) at maximum effort. The texts identify the authors of earlier mathematical work and describe the scope of the AI checks. The typesetting and compilation of the 12 December drafts were produced by OpenAI Codex. No human has checked the AI-produced mathematics.
+GPT-6 Astra (OpenAI), in ChatGPT Pro mode, wrote the first surveys and the tomes using material assembled by Claude Opus 5.5 (Anthropic) at maximum effort. The texts identify the authors of earlier mathematical work and describe the scope of the AI checks. The typesetting and compilation of the 12 December drafts were produced by OpenAI Codex. Claude Opus 5.5 (Anthropic) at effort max made the working versions of 15 December from the runs’ newest builds: the bibliographies cleaned of the runs’ checking notes, the series’ title page, the builds and their checks. No human has checked the AI-produced mathematics.
 
 ## Rights
 

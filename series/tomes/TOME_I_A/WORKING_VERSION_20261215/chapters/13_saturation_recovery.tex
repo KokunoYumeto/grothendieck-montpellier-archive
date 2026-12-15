@@ -1,0 +1,477 @@
+% SERIES_BOOK_I_C7 / TOME_I_A, physical original 952.
+% E:CLOSING_UP_PVSNP:main-saturation-recovery; results library 654.6.
+% GPT-6 Astra (OpenAI), ChatGPT Pro mode, /root/split_zero_independent.
+% Same-model helper: /root/split_zero_independent/saturation_max_degree_audit.
+% Neither worker is external, human, or formal verification.
+% Frozen initial: 2026-12-14 16:44:00 UTC, SHA-256
+% 87e162d393282479e5e9b47606c642f442043e5fe11e7709d599c40a4ce0a51c.
+% This fragment was prepared after the authorized source comparison.
+% Existing cofactor and prefix theorem labels refer to the full companion
+% treatment supplied for integration; no central file is modified here.
+
+\section{Recovery from a bounded cofactor or complete-intersection excess}
+\label{sec:bounded-excess-saturation-recovery}
+
+We retain the sparse input convention used for saturation recovery:
+coefficients, occurring coordinate labels, and exponent vectors are
+explicit, with binary exponents.  The prime is fixed.  The integer
+\(L\) denotes the complete written input length, including any
+supplied sparse tuple and factorization data.  Write
+\[
+ D=N+1,\qquad S=\mathbb F_p[x_0,\ldots,x_N],\qquad
+ \mathfrak m=(x_0,\ldots,x_N),\qquad
+ K^{\mathrm{sat}}=K:\mathfrak m^\infty.
+\]
+The space \(K_1\) is the degree-one component of the actual input
+ideal.  For homogeneous input it is the span of the displayed
+degree-one rows.  Zero rows may be discarded.
+
+The following construction will give the maximum-degree case without
+a search for a projection center.  Its finite field is represented by
+a tower of explicit degree-\(p\) equations.  Arithmetic costs depend
+on the degree of that representation, not on the number of field
+elements.
+
+\begin{lemma}[An explicit regular tuple of equal degree]
+\label{lem:equal-degree-regular-tuple}
+Fix a prime \(p\) and an integer \(c\ge1\).  Let
+\(K=(u_1,\ldots,u_m)\subset\mathbb F_p[x_0,\ldots,x_{D-1}]\)
+be a proper homogeneous ideal of height \(c<D\), with all listed
+rows nonzero and of positive degree.  Put
+\[
+ \delta=\max_j\deg u_j,\qquad
+ T=\sum_j\#\operatorname{supp}(u_j),\qquad M=Dm.
+\]
+There is a deterministic algorithm, polynomial in the sparse input
+length and the numerical parameters \(D,\delta\), that constructs
+an explicit finite field \(k/\mathbb F_p\) and a regular sequence
+\(f_1,\ldots,f_c\in Kk[x]\), all of degree \(\delta\).
+The field degree \(a=[k:\mathbb F_p]\) is a power of \(p\), and
+\begin{equation}
+ a\le p^c(M-1)^c\delta^{c(c-1)/2},\qquad
+ \#\operatorname{supp}(f_i)\le DT.
+ \label{eq:equal-degree-extension-bound}
+\end{equation}
+Polynomial-size expressions of the \(f_i\) in the original rows
+are also produced.  Regularity is guaranteed by the construction.
+\end{lemma}
+
+\sourcecredit{The complete-intersection facts used in the proof are
+the Cohen--Macaulay property and the absence of embedded associated
+primes; see the Stacks Project, Tags~00SB and~0BUS
+\cite{Stacks}.  The finite-field equations are the classical
+Artin--Schreier equations, recorded in Tag~09I7.  The proof below
+includes the required trace criterion, the full relative-degree
+argument, and all size estimates. The explicit construction and proof here are by GPT-6 Astra (OpenAI), ChatGPT Pro mode.}
+
+\begin{proof}
+Form the degree-\(\delta\) list
+\begin{equation}
+ B_{j,\ell}=x_\ell^{\delta-\deg u_j}u_j,
+ \qquad 1\le j\le m,\quad 0\le\ell<D,
+ \label{eq:equal-degree-saturation-list}
+\end{equation}
+and enumerate it as \(B_0,\ldots,B_{M-1}\), retaining duplicates
+if desired.  Its total support is at most \(DT\).  Put
+\(\mathfrak B=(B_h)\).  If \(d=\delta-\deg u_j>0\), every
+monomial of degree \(D(d-1)+1\) is divisible by some
+\(x_\ell^d\).  Hence
+\[
+ \mathfrak m^{D(d-1)+1}u_j\subseteq\mathfrak B.
+\]
+If \(d=0\), the row \(u_j\) itself occurs.  It follows that
+\(\mathfrak B^{\mathrm{sat}}=K^{\mathrm{sat}}\), and
+\(\operatorname{ht}\mathfrak B=c\): saturation can affect only
+support at \(\mathfrak m\), whose height \(D\) is larger than
+\(c\).
+
+Suppose that a current explicit finite field \(F\) and a regular
+prefix \(f_1,\ldots,f_{r-1}\) of degree \(\delta\) have been
+constructed, where \(1\le r\le c\).  Over an algebraic closure
+of \(F\), the quotient by the prefix is a homogeneous complete
+intersection.  It is Cohen--Macaulay and has no embedded associated
+primes.  Its Hilbert series is
+\[
+ \frac{(1-z^\delta)^{r-1}}{(1-z)^D},
+\]
+so its degree is \(\delta^{r-1}\).  A prime filtration, or
+equivalently the usual decomposition of the leading Hilbert
+coefficient, expresses this degree as a sum of positive
+multiplicities times the degrees of its geometric components.
+Thus it has at most \(\delta^{r-1}\) geometric associated primes,
+each of height \(r-1\).  For \(r=1\), the empty prefix gives
+the zero ideal, with one component and degree one.
+
+Consider
+\[
+ G(Z)=\sum_{h=0}^{M-1}Z^hB_h.
+\]
+Modulo any one of these associated primes, \(G(Z)\) is a nonzero
+polynomial of degree at most \(M-1\).  Otherwise that prime would
+contain every \(B_h\), contradicting
+\(\operatorname{ht}\mathfrak B=c>r-1\).  Passing to its
+fraction field shows that at most \(M-1\) constants can make this
+polynomial zero.  Since zero divisors are the union of associated
+primes, the exceptional set
+\[
+ \mathcal E_r={t:\ G(t)\text{ is a zero divisor modulo the prefix}}
+\]
+has size at most
+\begin{equation}
+ |\mathcal E_r|\le (M-1)\delta^{r-1}=:A_r.
+ \label{eq:equal-degree-bad-parameters}
+\end{equation}
+All constants here belong to the algebraic closure of \(F\).
+
+The prefix ideal is defined over \(F\), and every \(B_h\) is
+defined over \(\mathbb F_p\).  Therefore \(\mathcal E_r\) is
+stable under Frobenius over \(F\).  A constant of degree \(b\)
+over \(F\) has an orbit of exactly \(b\) elements.  Consequently
+every constant of degree greater than \(A_r\) avoids
+\(\mathcal E_r\).  This criterion uses the degree of the selected
+element itself; choosing an arbitrary element of a large field
+would not suffice.
+
+Here is an explicit construction of the required element.  In a
+finite field \(F'\) of absolute degree \(b\), the map
+\[
+ \operatorname{Tr}_{F'/\mathbb F_p}(x)
+ =x+x^p+\cdots+x^{p^{b-1}}
+\]
+is a nonzero \(\mathbb F_p\)-linear map.  Its defining
+polynomial is nonzero and has degree smaller than \(|F'|\).
+Evaluate the trace on an explicit prime-field basis.  A basis
+element of nonzero trace exists; rescaling it gives an
+\(\alpha\) of trace one.  The equation
+\[
+ Z^p-Z=\alpha
+\]
+defines an extension of degree exactly \(p\).  Indeed, if \(z\)
+is a root, iteration gives \(z^{|F'|}=z+1\).  Its orbit under
+Frobenius over \(F'\) has exactly \(p\) elements, proving
+irreducibility of the displayed polynomial.
+
+Choose the least power \(p^{h_r}>A_r\), and apply this construction
+\(h_r\) times starting from \(F\).  Let \(t_r\) be the
+generator of the last extension.  Its degree over the starting
+field is exactly \(p^{h_r}\).  To see the full-degree assertion,
+the total extension is a finite-field extension of degree
+\(p^{h_r}\), and every proper intermediate field lies in its
+unique subfield of degree \(p^{h_r-1}\).  That subfield is the
+field before the last step.  Since \(t_r\) does not belong to it,
+\(t_r\) generates the entire extension over \(F\).
+Set \(f_r=G(t_r)\).  By \eqref{eq:equal-degree-bad-parameters},
+this is a nonzerodivisor modulo the prefix.  Its positive degree
+keeps the extended ideal proper.  Later field extensions preserve
+regularity by faithful flatness.
+
+The list has \(M\ge2\), and \(A_r\ge1\).  Minimality of
+\(h_r\) gives \(p^{h_r}\le pA_r\).  Hence the final absolute
+field degree satisfies
+\[
+ a=\prod_{r=1}^c p^{h_r}
+ \le p^c(M-1)^c\delta^{c(c-1)/2}.
+\]
+It is a power of \(p\).  Every \(f_r\) is a linear combination
+of the same list, so its support is at most \(DT\).  The explicit
+expression
+\[
+ f_r=\sum_{j=1}^m
+       \left(\sum_{\ell=0}^{D-1}
+        t_r^{h(j,\ell)}x_\ell^{\delta-\deg u_j}\right)u_j
+\]
+uses at most \(D\) multiplier terms for each original row,
+where \(h(j,\ell)\) is the enumeration index of
+\(B_{j,\ell}\).
+
+The tower has an explicit prime-field basis of size \(a\).
+Multiplication by repeated reduction through its degree-\(p\)
+equations, inversion by linear algebra for multiplication by a
+nonzero element, and trace evaluation on the basis all have
+polynomial bit cost in \(a\).  There are \(\log_p a\) tower
+steps.  The powers \(1,t_r,\ldots,t_r^{M-1}\) are accumulated
+successively.  For fixed \(p,c\), the bound on \(a\), the term
+counts, and every exponent bit length are polynomial in the
+parameters asserted in the lemma.  No associated-prime calculation,
+field-element enumeration, or regularity recognition is performed.
+\end{proof}
+
+\begin{theorem}[Recovery with a bounded cofactor or bounded excess;
+ {\normalfont\small results library~\href{https://kokunoyumeto.github.io/results-library/c/0654/index.html\#e-closing-up-pvsnp-main-saturation-recovery}{654.6}}]
+\label{thm:bounded-excess-saturation-recovery}
+Fix a prime \(p\) and nonnegative integers \(B,E\).  Let
+\(K\subset S\) be given by a homogeneous sparse list.
+\begin{enumerate}
+\item Suppose that \(K^{\mathrm{sat}}=(g)\), where \(g\)
+defines a smooth geometrically integral hypersurface of degree
+\(D=N+1\) and positive dimension.  If some nonzero input row has
+degree at most \(D+B\), its cofactor by \(g\), up to a nonzero
+prime-field unit, and the coherent Frobenius scalar are computable
+deterministically in polynomial sparse-bit time.  Other row degrees
+may be arbitrary binary integers.
+
+More generally, designate a nonzero row \(f_j\), put
+\(b=\deg f_j-D\), and supply a valid support bound \(R\) for
+the cofactor of that same row.  The cofactor and the scalar are
+computable in \(\operatorname{poly}_p(L,N+b,R)\) bit operations.
+In particular this is polynomial sparse-bit time when the
+numerical parameters \(b,R\) are polynomially bounded in \(L\).
+\item Fix \(c\ge2\).  Suppose that
+\(K^{\mathrm{sat}}=I_X\), where
+\(X\subset\mathbb P^N_{\mathbb F_p}\) is a smooth geometrically
+integral anticanonical global complete intersection of codimension
+\(c\), with \(N-c\ge1\).  If the actual ideal \(K\), after a
+finite scalar extension, contains a homogeneous regular sequence
+of length \(c\) and degree sum at most \(D+E\), then its coherent
+Frobenius scalar has a Las Vegas algorithm of expected polynomial
+sparse-bit cost.  The tuple, its degree profile, and its extension
+field need not be supplied.  Other input degrees are unrestricted.
+\item In the second setting the algorithm is deterministic if
+\(\dim_{\mathbb F_p}K_1=c-1\), or if the maximum degree
+\(\delta\) of a nonzero input row satisfies
+\[
+ 0\le c\delta-D\le E.
+\]
+It is also deterministic for a designated explicitly sparse
+regular tuple of degree sum at most \(D+E\), with supplied exact
+factorizations of its first \(c-1\) forms as products of nonzero
+prime-field linear forms.  The factorization coefficients and
+binary multiplicities form part of the input.  Repeated factors
+are permitted, and the factorization identities are promises.
+\end{enumerate}
+The bounded-excess promise in the second assertion may instead
+hold for the prescribed certified processed ideal
+\(K^\circ=\mathcal P_{H_X}(K)\), with
+\(H_X=\{j:x_j\in I_X\}\), as in
+Theorem~\ref{c6sat:certified-preprocessing}.  The protected set is
+not supplied.  The certified reductions preserve saturation and
+have polynomial sparse-bit cost.  When
+\(\dim(K^\circ)_1=c-1\), the corresponding processed guarantee
+is deterministic by Corollary~\ref{c6sat:certified-linear}.
+\end{theorem}
+
+\sourcecredit{The indexed statement is
+\cite[\path{main.tex}, lines~120--128; results library~654.6]{C6ClosingUpHeightRecovery2026}.
+Its constituent algorithms are the earlier counting results
+\cite[\path{introduction.tex}, lines~42--52 and~76ff.;
+\path{presentations.tex}, \S\emph{Recovery from one multiple of
+small degree excess}; \path{saturation_ci.tex}, Theorems
+\path{sci:thm:balanced} and \path{sci:thm:random-excess}]{C6CountingVarieties2026}.
+The full cofactor, general projection, and prefix algorithms are
+used through the theorem references below.  The determinant
+annihilator identity is Wiebe's theorem in the form proved by
+Coquand and T\^ete \cite[Theorem~11]{C6CoquandTete2018}; its
+graded Cartier formulation is Lemma~\ref{c6sat:annihilator-trace}.
+The protected-coordinate and final-certificate conditions in the
+printed preprocessing results give the precise meaning of the
+catalog statement's preprocessing clause.}
+
+\begin{proof}
+Under either geometric promise, \(D\) is bounded by the complete
+sparse input length even if coordinate labels are binary.  If a
+coordinate were absent from all rows, multiplication by that
+coordinate would be injective modulo \(K\), so \(K\) would
+already be saturated.  The corresponding coordinate point would
+belong to \(X\).  At that point all nonlinear equations have
+zero differential, so smoothness would require \(c\) independent
+linear equations.  A codimension-\(c\) complete-intersection
+ideal with that many independent linear forms is a linear-space
+ideal.  Its generator degrees sum to \(c\), contradicting the
+anticanonical sum \(D\) and \(D-1-c\ge1\).  The hypersurface
+case is the same cone argument with \(c=1\).  Thus every ambient
+coordinate occurs in the input.
+
+\par\medskip\noindent\textbf{The principal case.}
+Theorem~\ref{c6sat:small-cofactor} applies to any nonzero input
+row of degree at most \(D+B\).  Such a row is found by reading
+the sparse degrees; the hypothesis need not supply its index.
+For the designated sparse cofactor, apply
+Theorem~\ref{thm:designated-sparse-cofactor}, with the selected
+degree and support bound referring to that same row.  The oracle
+in Lemma~\ref{lem:cofactor-line-gcd-oracle} evaluates the other
+rows by binary powering modulo a small univariate polynomial;
+their numerical degrees therefore remain unrestricted.  The
+recovered cofactor is normalized over \(\mathbb F_p\), and its
+unit ambiguity disappears in the \((p-1)\)-st-power coefficient
+formula for the coherent scalar.  These results prove every
+assertion in the first part, with the displayed numerical-parameter
+dependence.
+
+\par\medskip\noindent\textbf{Unknown bounded-excess tuples.}
+Theorem~\ref{c6sat:bounded-excess} has exactly the actual-ideal
+promise in the second assertion.  For each \(a\ge1\), it returns
+the correct scalar or a failure symbol in polynomial bit time in
+\(L,a\), and the failure probability is at most \(2^{-a}\).
+No returned scalar is incorrect on the promise.  Run it with
+\(a=1\), using fresh randomness after each failure.  The
+probability of needing more than \(r\) runs is at most
+\(2^{-r}\), so the expected number of runs is at most two.
+This gives the Las Vegas algorithm.  The theorem's profile and
+finite-algebra construction already account for the absent tuple,
+degree profile and extension field.
+
+\par\medskip\noindent\textbf{A maximum input degree.}
+Assume \(e=c\delta-D\in[0,E]\).  The saturation promise gives
+\(\operatorname{ht}K=c\).  Apply
+Lemma~\ref{lem:equal-degree-regular-tuple} to construct a regular
+degree-\(\delta\) tuple over \(k=\mathbb F_{p^a}\), with
+\(a\) a power of \(p\).  Since
+\(\delta\le(D+E)/c\), the lemma has polynomial bit cost in
+\(L\).  Let \(S_k=k[x_0,\ldots,x_N]\), \(K_k=KS_k\),
+and \(J=(f_1,\ldots,f_c)\subset K_k\).
+
+Compute the degree-\(e\) colon space directly.  For an unknown
+\(q\in(S_k)_e\), the condition \(q u_j\in J\) is equivalent
+to the existence of homogeneous multipliers satisfying
+\begin{equation}
+ q u_j=\sum_{i=1}^c b_{ij}f_i,
+ \qquad
+ b_{ij}\in(S_k)_{e+\deg u_j-\delta}.
+ \label{eq:maximum-degree-colon-system}
+\end{equation}
+We set a negative-degree coefficient space equal to zero.  Every
+multiplier degree is at most \(e\le E\).  Taking all monomials
+of these degrees as coefficient unknowns gives at most
+\[
+ (1+cm)\binom{D+E}{E}
+\]
+unknowns, where \(m\) is the number of original nonzero rows.
+Construct the equations only from monomials occurring in these
+bounded-degree monomials times the explicitly sparse rows and
+tuple forms.  The coefficient matrix therefore has polynomial
+size, without a dense expansion in degree \(\delta+e\).
+Its solution space projected to the \(q\)-coordinates is exactly
+\((J:K_k)_e\).
+
+Compute \(J_e\) in the same way, using multipliers of degree
+\(e-\delta\), or use zero if that degree is negative.
+Lemma~\ref{c6sat:annihilator-trace} gives
+\[
+ \dim_k\bigl((J:K_k)_e/J_e\bigr)=1.
+\]
+Choose \(q\in(J:K_k)_e\setminus J_e\).  In particular,
+\(J:q=I_{X_k}\); neither the minimal generators of \(I_X\)
+nor a coefficient matrix expressing the tuple in those generators
+has been computed.
+
+For a monomial over the perfect field \(k\), define
+\[
+ \mathcal T(vx^\nu)=
+ \begin{cases}
+ v^{1/p}x^{(\nu-(p-1)\mathbf1)/p},
+     &\nu_i\equiv p-1\pmod p\text{ for every }i,\\
+ 0,&\text{otherwise}.
+ \end{cases}
+\]
+The cited lemma identifies the Cartier operator on the dual top
+coherent cohomology of \(Y=\operatorname{Proj}(S_k/J)\) with
+\begin{equation}
+ \mathcal C_Y(q)=
+ \mathcal T\left(q\prod_{i=1}^c f_i^{p-1}\right)
+ \pmod {J_e}.
+ \label{eq:maximum-degree-cartier-line}
+\end{equation}
+This has at most
+\[
+ \binom{D+e-1}{e}(DT)^{c(p-1)}
+\]
+ordered term choices, using the lemma's support bound.  The number
+of factors \(c(p-1)\) is fixed.  Before \(\mathcal T\) the
+total degree is \(D(p-1)+pe\), so every surviving monomial has
+degree \(e\).  Coefficient inverse Frobenius is computable as
+\(v^{1/p}=v^{p^{a-1}}\).  All these operations have polynomial
+bit cost in \(L\) and the polynomial field degree \(a\).
+
+The determinant line is invariant.  Solve by linear algebra for
+the unique \(\kappa\in k\) such that
+\(\mathcal C_Y(q)=\kappa q\pmod {J_e}\).  The line is the
+image of
+\[
+ H^{N-c}(X_k,\mathcal O_{X_k})^\vee
+ \longrightarrow H^{N-c}(Y,\mathcal O_Y)^\vee,
+\]
+the dual of restriction.  Its identification with the determinant
+line is the top exterior part of the Koszul comparison in
+Lemma~\ref{c6sat:annihilator-trace}.  Naturality of Frobenius
+therefore compares this semilinear eigenvalue with the scalar
+\(\lambda\in\mathbb F_p\) of \(X\).  Iterating the
+\(p^{-1}\)-linear map \(a\) times gives
+\begin{equation}
+ \operatorname{Norm}_{k/\mathbb F_p}(\kappa)
+ =\kappa\kappa^{1/p}\cdots\kappa^{1/p^{a-1}}
+ =\lambda^a.
+ \label{eq:maximum-degree-norm-descent}
+\end{equation}
+Our field degree \(a\) is a power of \(p\), so
+\(\lambda^a=\lambda\).  Compute the norm to obtain the desired
+prime-field scalar, including zero and characteristic two.
+This proves the maximum-degree alternative completely.
+
+\par\medskip\noindent\textbf{The linear-prefix alternatives.}
+Gaussian elimination on the degree-one input rows computes
+\(K_1\).  If its dimension is \(c-1\), apply
+Corollary~\ref{cor:actual-ideal-linear-prefix}.  Its hypotheses
+use the actual ideal and retain unrestricted other-row degrees.
+For the supplied factored tuple, apply
+Theorem~\ref{thm:supplied-factored-linear-prefix}.  If an explicitly
+sparse tuple is supplied separately and is promised to lie in
+\(K\), append its rows; this leaves \(K\) unchanged and charges
+their written sizes to \(L\).  The supplied exact factorizations
+then meet that theorem's input convention.  No expansion from an
+unstated factor-only encoding is used.
+
+\par\medskip\noindent\textbf{Certified preprocessing.}
+Use the prescribed operator and certificates of
+Theorem~\ref{c6sat:certified-preprocessing}.  On the correct
+protected-coordinate branch they give
+\[
+ K\subseteq K^\circ\subseteq I_X,
+ \qquad (K^\circ)^{\mathrm{sat}}=I_X.
+\]
+The degree, support and bit bounds of that theorem permit recovery
+from the bounded-excess promise on \(K^\circ\).  Its output is
+again correct or failure, so repetition gives the expected
+polynomial bound already proved.  Corollary~\ref{c6sat:certified-linear}
+supplies the stated deterministic processed-linear case.
+Equality of saturation preserves the projective scheme and hence
+its coherent scalar.  This proves the final assertion with its
+full certification conditions.
+\end{proof}
+
+\begin{remark}[The input and preprocessing scopes]
+\label{rem:bounded-excess-preprocessing-scope}
+The linear-space hypothesis concerns \(K_1\), not
+\((K^{\mathrm{sat}})_1\).  The designated tuple is explicitly
+sparse and its supplied factorizations are part of the promised
+input.  The processed theorem uses \(\mathcal P_{H_X}\), its
+rejection rules, and its final certificates from the original
+equations.  For a row \(f=mh\), division by a coordinate
+monomial \(m\) is valid when \(m\notin I_X\): primality then
+gives \(h\in I_X\), and the old row remains a multiple of the
+new one.  This is the reason for protecting coordinates belonging
+to \(I_X\).  For a digit step \(UV^P\mapsto UV\), radicality
+gives \((UV)^P=U^{P-1}(UV^P)\in I_X\), hence \(UV\in I_X\).
+The recognized prime-field relation steps have their own stated
+conditions.  These are the concrete saturation-preserving
+operations invoked by the theorem.  Its postprocessing assertion
+concerns the scalar and the bounded-excess promise; cofactor output
+promises refer to the same original or processed row to which the
+degree and support bounds are attached.
+\end{remark}
+
+\begin{remark}[Reconstruction and comparison scope]
+\label{rem:bounded-excess-reconstruction-scope}
+The reconstruction was frozen on 14 December 2026 at 16:44 UTC
+before access to the target proof.  The worker had earlier read
+introductory descriptions of related saturation methods, and used
+an explicitly supplied packet of established theorem statements.
+The general projection and two prefix algorithms are dependencies
+as identified above.  The equal-degree construction and its
+semilinear descent were developed and checked by separate workers
+of GPT-6 Astra (OpenAI), ChatGPT Pro mode; the Artin--Schreier tower
+argument includes the helper's contribution.  The subsequent
+comparison used the full indexed proof, the public statement, and
+the available companion native proofs.  This is model-produced
+mathematical work, with the stated exposure boundary; it is not
+external, human, or formal verification.
+\end{remark}
