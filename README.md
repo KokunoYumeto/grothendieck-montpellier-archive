@@ -197,12 +197,13 @@ The notes of each release open with the same list for its own books.
   masters, the build tools); `EDITION_2` and `EDITION_3` describe the second and the third. The PDFs are in the releases [edition-3](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-3) (the newest, 15 December 2026), [edition-2](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-2) and [edition-1](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-1).
 - `readers/`: `BY_BOOK.md` places every text in the edition's map and links its books; `ARCHIVE_READERS_2` to `_6` are the readers
   made cote by cote on 2-3 December 2026.
-- `raw/text_of_record/`: the text of record of 5 December 2026, our best reading then of every page outside *La Longue Marche* (14,047 pages, the
-  Dérivateurs manuscript included), one file per scan, with the reading each page comes from (`MANIFEST.tsv`). The books' checking runs
-  started from it; the newest text of each book's pages is in `raw/clean_book/<book>/pages/`. *La Longue Marche* (1,583 pages) has its own
-  edition.
-- `raw/english_layer/`: the English of the text of record, one English line for each French line (11,254 pages), with its status
-  table; the newest English of each book's pages is in `raw/clean_book/<book>/pages/en/`.
+- `raw/text_of_record/`: our best reading of every page outside *La Longue Marche* (14,047 pages, the Dérivateurs manuscript included),
+  one file per scan, with the reading each page comes from (`MANIFEST.tsv`). Since 15 December 2026 the pages of the books are the
+  newest text of each book's checking run, the same as `raw/clean_book/<book>/pages/fr/`. *La Longue Marche* (1,583 pages) has its
+  own edition.
+- `raw/english_layer/`: the English, one English line for each French line (13,957 pages), with its status table. Since
+  15 December 2026 the pages of the books carry the English of their checking runs; 1,723 pages (1,623 of them in Book VI) have
+  English made from an older French, which `STATUS.tsv` lists.
 - `raw/clean_book/<book>/`: the newest text of each book, page by page in French (`pages/fr/`) and English (`pages/en/`), as its
   checking run left it, with the run's decisions on the scans, its changes, the places still in doubt, and the LaTeX of the books
   in the release edition-3.

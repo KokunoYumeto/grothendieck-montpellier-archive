@@ -97,6 +97,32 @@ for d in sorted((T / "readers_returns").glob("READERS_*_FINAL_*_unzipped")) if (
         english[key] = (d.name.split("_FINAL_")[0], f, sha(now.read_bytes()) if now.is_file() else "")
         checked[key] = "readers run"
 
+# 15 Dec 2026 (archive session 6a4242f2, Claude Opus 5.5 at effort max): OpenAI cut off the Pro accounts, so the clean-book runs will not
+# continue. Their newest English, frozen with their French by pro_prompt_builds/CLEAN_BOOK_20261204/snapshot_newest_clean_book_20261215.py
+# in Documents_bulk/clean_book_newest_20261215/<book>/en/ (D, II and W their finals; I and III checkpoint 93, IV 66, V 103, VI 101), is the
+# newest English of every page of the books; the text of record has taken their French (rank -2 of STATE/build_text_of_record.py). Its
+# EN_STATE.tsv says per page whether the English is that of the run's French (en_verdict) and, where not, the hash of the French it was
+# made from (french_for_en). A page he wrote in English is in it as the run set it, as the readers' runs had it; a held page is never copied.
+# Backup: build_english_layer_before_newest_clean_book_20261215.py
+NEWEST = D.parent / "Documents_bulk/clean_book_newest_20261215"
+if (NEWEST / "EN_STATE.tsv").is_file():
+    _src = {r["book"]: r["source"] for r in rows(NEWEST / "SOURCE.tsv")}
+    _tor_base = {(r["cote"], int(r["scan"])): r["base"] for r in rows(T / "text_of_record/MANIFEST.tsv")}
+    for r in rows(NEWEST / "EN_STATE.tsv"):
+        key = (r["cote"], int(r["scan"]))
+        f = NEWEST / r["book"] / "en" / r["cote"] / ("%s_scan%03d.tex" % key)
+        if r["cote"].startswith("140-") or not f.is_file():
+            continue
+        now = T / "text_of_record/pages" / r["cote"] / f.name
+        if not r["en_verdict"].startswith("current"):
+            french = r["french_for_en"]
+        elif now.is_file() and _tor_base.get(key, "").startswith("clean-book run, Book %s," % r["book"]):
+            french = sha(now.read_bytes())  # the text of record is the run's French (a watermark taken out at most)
+        else:
+            french = sha((NEWEST / r["book"] / "fr" / r["cote"] / f.name).read_bytes())
+        english[key] = ("CLEAN_BOOK_%s %s" % (r["book"], _src[r["book"]]), f, french)
+        checked[key] = "clean-book run"
+
 table, count, wanted = [], collections.defaultdict(collections.Counter), set()
 for key in sorted(state, key=lambda k: (int(info[k[0]]["order"]), k[1])):
     c, n = key
@@ -144,6 +170,11 @@ out = ["# The English layer of the Montpellier archive", "",
        "AI-translated by GPT-6.1 Sol at reasoning effort max (OpenAI Responses API, Flex), from our AI transcription, with",
        "every doubt mark and alternative reading kept. The form of each page is checked by script; a sample was read",
        "against the French by Claude Opus 5.5 at effort max. No human has checked it against the manuscripts.", "",
+       "Since 15 December 2026 every page of the edition's books carries the English of its book's checking run (GPT-6 Astra,",
+       "ChatGPT Pro mode): the run carried each change it made to the French into the English, one English line for each French",
+       "line, and brought up to date the pages whose English had been made from an older French. The finished runs (Books D, II",
+       "and W) did this for every page. The runs of Books I, III, IV, V and VI were stopped on 15 December 2026, before the end:",
+       "where such a run had not yet carried a page, `STATUS.tsv` says that its English is from an older French.", "",
        "The rights in the original work belong to its author or the author's representatives or heirs. Our transcription,",
        "translation, corrections and typesetting were produced by AI. They have no human author and, in our understanding,",
        "are not protected by copyright; where any right of ours exists nonetheless, it is dedicated to the public domain",
