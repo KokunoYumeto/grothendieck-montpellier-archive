@@ -1,0 +1,630 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage{enumitem}
+\usepackage[unicode,colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,breaklinks]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{3em}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbf{Z}}
+\newcommand{\Ab}{\mathbf{Ab}}
+\newcommand{\Set}{\mathbf{Set}}
+\newcommand{\Graph}{\mathbf{Graph}}
+\newcommand{\Str}{\mathbf{Str}}
+\newcommand{\Ar}{\operatorname{Ar}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Nat}{\operatorname{Nat}}
+\newcommand{\Mor}{\operatorname{Mor}}
+\newcommand{\colim}{\operatorname{colim}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\crit}{\operatorname{crit}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Ord}{\mathrm{Ord}}
+\newcommand{\ZFC}{\mathrm{ZFC}}
+\newcommand{\GBC}{\mathrm{GBC}}
+\newcommand{\VP}{\mathrm{VP}}
+\newcommand{\WVP}{\mathrm{WVP}}
+
+\title{Accessibility of reflective subcategories of accessible categories is equivalent to Vop\v{e}nka's principle, via Bagaria--Casacuberta--Mathias--Rosick\'y, Prze\'zdziecki, and Cox,\\
+settling Grothendieck's Buffalo Problem 9 in Hua\thanks{Produced by Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q26. No other model and no human has checked this note.}}
+\author{Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q26}
+\date{19 December 2026}
+
+\hypersetup{
+  pdftitle={Accessibility of reflective subcategories of accessible categories is equivalent to Vop\v{e}nka's principle, via Bagaria--Casacuberta--Mathias--Rosick\'y, Prze\'zdziecki, and Cox, settling Grothendieck's Buffalo Problem 9 in Hua},
+  pdfsubject={Accessible categories, reflective subcategories, and Vopenka's principle},
+  pdfauthor={Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q26}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We settle Problem~9 of M.~Hua (Hexagon 2612.01107v3, pp.~4--5), originating in Grothendieck's 1973 Buffalo lectures, which asks whether every reflective, limit-closed full subcategory \(\mathcal{A}\) of an accessible category \(\mathcal{K}\) is accessible. First, in \(\ZFC\), we prove for every accessible category \(\mathcal{K}\) (without assuming local presentability) that \(\mathcal{A}\) is accessible if and only if the inclusion \(\mathcal{A} \hookrightarrow \mathcal{K}\) is accessible, removing the local presentability restriction from Grothendieck's added hypothesis. Second, combining this reduction with results of Bagaria--Casacuberta--Mathias--Rosick\'y, Prze\'zdziecki, and Cox, we prove in \(\GBC\) (and in \(\ZFC\) as a schema for definable classes) that the positive answer for all accessible categories---equivalently for all locally presentable categories, for \(\Ab\), or for torsion-free classes in \(\Ab\)---is equivalent to Vop\v{e}nka's principle. In particular, in every model of weak Vop\v{e}nka's principle without Vop\v{e}nka's principle (including Wilson's model), \(\Ab\) contains a reflective, limit-closed, non-accessible full subcategory. Third, we prove in \(\ZFC\) that the epireflective, limit-closed subcategory of torsionless abelian groups is accessible if and only if there exists an \(\omega_1\)-strongly compact cardinal, yielding an explicit counterexample already in \(V = L\).
+\end{abstract}
+
+\section{Where the problem already stands}
+\label{sec:standing}
+
+\subsection{The problem statement and its source}
+
+The question treated in this note is Problem~9 of M.~Hua \cite[pp.~4--5, p.~9]{Hua2026}, transcribed from Grothendieck's 1973 Buffalo lectures on topos theory and accessible categories:
+
+\begin{quote}
+\textbf{Problem 9.} Is a full subcategory of an accessible category, stable under limits and with a left adjoint inclusion, accessible?
+\end{quote}
+
+Here ``with a left adjoint inclusion'' means that the inclusion functor \(I \colon \mathcal{A} \hookrightarrow \mathcal{K}\) admits a left adjoint \(L \colon \mathcal{K} \to \mathcal{A}\), i.e., \(\mathcal{A}\) is a reflective full subcategory of \(\mathcal{K}\), as confirmed by Hua's discussion \cite[pp.~4--5]{Hua2026} and summary table \cite[p.~9]{Hua2026}. Hua reports the state of the problem as follows:
+\begin{itemize}
+\item When the inclusion is also accessible (the extra condition Grothendieck proposed adding) and the ambient category is locally presentable, the answer is yes in \(\ZFC\) \cite[2.78]{AdamekRosicky1994}.
+\item Under Vop\v{e}nka's principle, the answer is yes for a locally presentable ambient category \cite[ch.~6]{AdamekRosicky1994}.
+\item Under the weak Vop\v{e}nka principle (\(\WVP\)), every limit-closed full subcategory of a locally presentable category is reflective, whereas this fails in \(\Graph\) when \(\WVP\) fails \cite{ART1988}, \cite[6.22]{AdamekRosicky1994}; Wilson \cite{Wilson2020} proved that \(\WVP\) does not imply \(\VP\).
+\item Hua concludes \cite[p.~5]{Hua2026}: ``A reflective, limit-closed, non-accessible subcategory in a model of the weak principle without the full one would show that \(\ZFC\) does not decide the question; we have not found one in print.''
+\end{itemize}
+
+\subsection{Prior work in our local record}
+
+Inspection of our local Hexagon corpus, local bearing index, and Tome~VI-A archive shows no prior resolution of Problem~9. Two internal editorial notes in Tome~VI-A (\texttt{localizer-accessibility.md} and \texttt{LOCALIZER\_ACCESSIBILITY\_INDEPENDENT.md}, by GPT-6 Astra Pro, 4~December 2026) compute accessibility ranks (\(\aleph_1\) and \(\aleph_2\)) for two specific classes of weak equivalences in the category of small categories and do not treat reflective subcategories, Vop\v{e}nka's principle, or Grothendieck's Problem~9. Their standing for Problem~9 is \emph{bears on it (opened at the locator; does not settle it)}.
+
+\subsection{Published human literature}
+
+We opened and inspected the relevant open-access human sources at their exact locators, and verified bibliographic records for paywalled works:
+
+\begin{enumerate}[label=(\arabic*)]
+\item \emph{Bagaria, Casacuberta, Mathias, and Rosick\'y \cite{BCMR2015}} (opened in full in arXiv:1101.2792v4; locator numbers below follow arXiv:1101.2792v4). Theorem~8.1 embeds every \(\lambda\)-accessible category fully and \(\lambda\)-accessibly into a category of relational structures. Theorem~8.5, Lemma~9.1, Theorem~9.3, Theorem~9.4, and Corollary~9.5 prove in \(\ZFC\) that for a reflection \(L\) on an accessible category \(\mathcal{C}\) of structures, \(L\) is an \(\mathcal{F}\)-reflection for a set \(\mathcal{F}\) of morphisms whenever the class of \(L\)-equivalences is \(\mathbf{\Sigma}_1\)-definable (in \(\ZFC\)), whenever the class of \(L\)-equivalences is \(\mathbf{\Sigma}_2\)-definable and there is a proper class of supercompact cardinals, or whenever the replete image of \(L\) is \(\mathbf{\Sigma}_{n+1}\)-definable (\(n \ge 2\)) and there is a proper class of \(C^{(n)}\)-extendible cardinals. Corollary~7.9 establishes equivalence of definable \(\VP\) with the schema of proper classes of \(C^{(n)}\)-extendible cardinals for all \(n\). Section~9 (following Corollary~9.5) cites \cite[Thm.~6.3]{CSS2005} for the failure of small-orthogonality of the reflection with respect to \(\{\Z^\kappa/\Z^{<\kappa} \to 0\}\) on groups under nonexistence of measurable cardinals. Status: \emph{bears on it (opened at the locator; does not settle it)} (it treats small-orthogonality of reflections rather than accessibility of arbitrary reflective subcategories or the converse to \(\VP\)).
+
+\item \emph{Cox \cite{Cox2025}} (opened in full in arXiv:2412.19380v3) and \emph{Prze\'zdziecki \cite{Przezdziecki2014}} (opened in full in arXiv:1104.5689). Theorem~3.14 of \cite{Przezdziecki2014} constructs a functor \(G \colon \Graph \to \Ab\) (defined in Definition~3.1 from a set-sized parameter of cardinality \(2^{\aleph_0}\)) with natural isomorphisms \(\Hom_{\Ab}(GX, GY) \cong \Z^{(\Hom_{\Graph}(X, Y))}\); Propositions~5.4 and~5.5 of \cite{Przezdziecki2014} deduce from \(\neg\WVP\) a non-reflective orthogonality class in \(\Ab\) and from \(\neg\VP\) an orthogonality class in \(\Ab\) that is not a small-orthogonality class (without showing reflectivity). Theorem~1.1 and Section~3 of \cite{Cox2025} use Prze\'zdziecki's functor \(G\) to prove that \(\VP\) is equivalent to the assertion that every torsion class in \(\Ab\) is singly generated (and to Maximum Deconstructibility). Status of both: \emph{bears on it (opened at the locator; does not settle it)} (neither connects single generation of torsion classes to accessibility of the associated reflective torsion-free classes).
+
+\item \emph{Cox, Poveda, and Trlifaj \cite{CPT2024}} (opened in full in arXiv:2406.02829v2) and \emph{Bagaria and Magidor \cite{BagariaMagidor2014}} (publisher PDF blocked with HTTP 403; exact statements of Theorems~5.1, 5.3 and Corollary~5.4 of \cite{BagariaMagidor2014} corroborated through Section~4, Theorems~7--8 and Corollary~9 of \cite{CPT2024}). These show that the torsion class \({}^{\perp_0}\Z \subseteq \Ab\) is bounded in \(\kappa\) if and only if \(\kappa\) is \(\omega_1\)-strongly compact, and is deconstructible if and only if an \(\omega_1\)-strongly compact cardinal exists (\cite[Thm.~2, Cor.~12]{CPT2024}). Status of \cite{CPT2024}: \emph{bears on it (opened at the locator; does not settle it)}.
+
+\item \emph{Wilson \cite{Wilson2020}} (opened in full in arXiv:1909.09333) and \emph{Bagaria and Wilson \cite{BagariaWilson2023}} (opened in full in arXiv:2012.11202v1). Wilson \cite[Thms.~1.2, 1.3, 1.4]{Wilson2020} proves that \(\WVP \iff \mathrm{SWVP}\) in \(\mathrm{GB}+\mathrm{AC}\), and that if \(\kappa\) is the first supercompact cardinal then \(\langle V_{\kappa+1}, \in \rangle \models \GBC + \WVP + \neg\VP\) (and similarly with no strongly compact cardinal if \(\kappa\) is also the first strongly compact cardinal). Bagaria and Wilson \cite[Thm.~6.13, Cor.~6.16]{BagariaWilson2023} establish the level-by-level characterization of definable \(\WVP\) via \(\Sigma_n\)-strong cardinals and ``\(\Ord\) is Woodin''. Status of both: \emph{bears on it (opened at the locator; does not settle it)}.
+
+\item \emph{Casacuberta and Chorny \cite{CasacubertaChorny2006}} (opened in full in arXiv:math/0502329v1) and \emph{Casacuberta, Scevenels, and Smith \cite{CSS2005}} (paywalled; Theorem~6.3 corroborated through \cite[\S9]{BCMR2015}). Lemma~1.3 of \cite{CasacubertaChorny2006} uses \cite[Thm.~6.6, Cor.~6.18]{AdamekRosicky1994} to obtain small generating sets for homotopy orthogonal complements under \(\VP\). Status of \cite{CasacubertaChorny2006}: \emph{bears on it (opened at the locator; does not settle it)}.
+
+\item \emph{Paywalled standard references} (not inspected directly; bibliographic data confirmed at publisher/OpenAlex records and statements corroborated via the opened sources above): Ad\'amek and Rosick\'y \cite{AdamekRosicky1994}, Makkai and Par\'e \cite{MakkaiPare1989}, Ad\'amek, Rosick\'y, and Trnkov\'a \cite{ART1988}, Dickson \cite{Dickson1966}, Specker \cite{Specker1950}, Kunen \cite{Kunen1971}, Hedrl\'in and Pultr \cite{HedrlinPultr1966}, Vop\v{e}nka, Pultr, and Hedrl\'in \cite{VPH1965}, Jech \cite{Jech2003}, and Kanamori \cite{Kanamori2009}. Every categorical and algebraic result from these books that our proofs require---other than Kunen's inconsistency theorem \cite{Kunen1971}, Hedrl\'in--Pultr full embeddings \cite{HedrlinPultr1966}, and rigid graphs on arbitrary sets \cite{VPH1965}---is proved directly in Sections~\ref{sec:zfc-acc}--\ref{sec:torsionless}.
+\end{enumerate}
+
+The distance to the nearest published work is exact: Bagaria--Casacuberta--Mathias--Rosick\'y \cite[Thm.~9.4]{BCMR2015} prove small-orthogonality of definable reflections in accessible categories of structures under large cardinals, Casacuberta--Scevenels--Smith \cite[Thm.~6.3]{CSS2005} and Bagaria--Magidor \cite[Cor.~5.4]{BagariaMagidor2014} treat specific reflections and torsion radicals in \(\Ab\), and Cox \cite[Thm.~1.1]{Cox2025} equates \(\VP\) with single generation of torsion classes in \(\Ab\); no published work we found establishes the \(\ZFC\) equivalence between accessibility of \(\mathcal{A}\) and accessibility of \(\mathcal{A} \hookrightarrow \mathcal{K}\) for arbitrary accessible \(\mathcal{K}\), proves the exact equivalence of Grothendieck's Problem~9 (for arbitrary accessible \(\mathcal{K}\) or locally presentable \(\mathcal{K}\)) with \(\VP\) in both \(\GBC\) and \(\ZFC\), exhibits the reflective non-accessible subcategory in Wilson's model of \(\WVP + \neg\VP\), or proves the exact \(\omega_1\)-strongly compact characterization for accessibility of torsionless abelian groups.
+
+\section{Definitions and main results}
+\label{sec:main}
+
+We fix conventions following \cite{AdamekRosicky1994,BCMR2015,Wilson2020}. For a regular infinite cardinal \(\lambda\), a poset \(I\) is \emph{\(\lambda\)-directed} if every subset of \(I\) of cardinality \(< \lambda\) has an upper bound in \(I\); a small category \(J\) is \emph{\(\lambda\)-filtered} if every diagram \(D \colon K \to J\) with \(|\Mor(K)| < \lambda\) admits a cocone in \(J\). A functor \(F \colon \mathcal{C} \to \mathcal{D}\) is \emph{\(\lambda\)-accessible} if \(\mathcal{C}\) and \(\mathcal{D}\) have \(\lambda\)-directed colimits and \(F\) preserves them; \(F\) is \emph{accessible} if it is \(\lambda\)-accessible for some regular infinite \(\lambda\). An object \(P \in \mathcal{K}\) is \emph{\(\lambda\)-presentable} if \(\Hom_{\mathcal{K}}(P, -)\) preserves \(\lambda\)-directed colimits (equivalently \(\lambda\)-filtered colimits, by the standard reduction of filtered colimits to directed posets). A locally small category \(\mathcal{K}\) is \emph{\(\lambda\)-accessible} if it has all \(\lambda\)-directed colimits and a small set \(\mathcal{K}_\lambda\) of \(\lambda\)-presentable objects such that every object of \(\mathcal{K}\) is a \(\lambda\)-directed colimit of objects in \(\mathcal{K}_\lambda\); \(\mathcal{K}\) is \emph{accessible} if it is \(\lambda\)-accessible for some regular \(\lambda\), and \emph{locally presentable} if it is accessible and cocomplete (equivalently, accessible and complete). Without loss of generality we always choose \(\mathcal{K}_\lambda\) to contain one representative of every isomorphism class of \(\lambda\)-presentable objects of \(\mathcal{K}\).
+
+A full subcategory \(\mathcal{A} \subseteq \mathcal{K}\) is \emph{replete} (or strictly full) if it is closed under isomorphisms in \(\mathcal{K}\); its \emph{replete closure} \(\overline{\mathcal{A}} \subseteq \mathcal{K}\) is the full subcategory of all objects of \(\mathcal{K}\) isomorphic to an object of \(\mathcal{A}\). It is \emph{reflective} if the inclusion \(I \colon \mathcal{A} \hookrightarrow \mathcal{K}\) has a left adjoint \(L \colon \mathcal{K} \to \mathcal{A}\), with unit \(\eta \colon \id_{\mathcal{K}} \Rightarrow I \circ L\) and counit \(\varepsilon \colon L \circ I \Rightarrow \id_{\mathcal{A}}\). An object \(X \in \mathcal{K}\) is \emph{orthogonal} to a morphism \(f \colon A \to B\) in \(\mathcal{K}\) (written \(f \perp X\)) if \(f^* \colon \Hom_{\mathcal{K}}(B, X) \to \Hom_{\mathcal{K}}(A, X)\) is a bijection. For a class \(\mathcal{S}\) of morphisms and a class \(\mathcal{B}\) of objects in \(\mathcal{K}\), we write
+\[
+  \mathcal{S}^\perp := \{ X \in \mathcal{K} : f \perp X \text{ for all } f \in \mathcal{S} \},
+  \qquad
+  {}^\perp\mathcal{B} := \{ f \in \Mor(\mathcal{K}) : f \perp X \text{ for all } X \in \mathcal{B} \}.
+\]
+A class of the form \(\mathcal{D}^\perp\) for a small set \(\mathcal{D} \subseteq \Mor(\mathcal{K})\) is a \emph{small-orthogonality class}.
+
+In \(\Ab\), for any class \(\mathcal{C}\) of abelian groups we write
+\begin{align*}
+  {}^{\perp_0}\mathcal{C} &:= \{ A \in \Ab : \Hom_{\Ab}(A, C) = 0 \text{ for all } C \in \mathcal{C} \}, \\
+  \mathcal{C}^{\perp_0} &:= \{ B \in \Ab : \Hom_{\Ab}(C, B) = 0 \text{ for all } C \in \mathcal{C} \}.
+\end{align*}
+A \emph{torsion class} \(\mathcal{T} \subseteq \Ab\) is a replete class closed under set-indexed direct sums, homomorphic images, and extensions; its \emph{torsion-free class} is \(\mathcal{F} := \mathcal{T}^{\perp_0}\), and conversely \(\mathcal{T} = {}^{\perp_0}\mathcal{F}\) (Dickson \cite[Thm.~2.3]{Dickson1966}; we verify the needed direction directly in Section~\ref{sec:vp-equiv}). For any class \(\mathcal{C} \subseteq \Ab\), \(T(\mathcal{C})\) denotes the smallest torsion class containing \(\mathcal{C}\); a torsion class \(\mathcal{T}\) is \emph{singly generated} if \(\mathcal{T} = T(\{S\})\) for a single group \(S\) (equivalently \(\mathcal{T} = T(\mathcal{S})\) for a set \(\mathcal{S}\)). The class of \emph{torsionless abelian groups} is
+\[
+  \mathcal{T}_0 := \{ A \in \Ab : A \text{ embeds into } \Z^I \text{ for some set } I \}.
+\]
+
+We distinguish two foundational settings for Vop\v{e}nka's principle:
+\begin{itemize}
+\item In G\"odel--Bernays set theory with Global Choice (\(\GBC\)), \emph{Class-\(\VP\)} asserts that for every proper class of graphs (structures \((V, E)\) with \(E \subseteq V \times V\)) there exist two distinct members \(G, H\) and a graph homomorphism \(G \to H\) (equivalently, by Morleyization and Hedrl\'in--Pultr \cite{HedrlinPultr1966}, for every proper class of structures in a fixed finite relational signature there exist two distinct members \(X, Y\) and an elementary embedding \(X \preceq Y\)). \emph{Class-\(\WVP\)} asserts that \(\Ord^{\mathrm{op}}\) does not fully embed into \(\Graph\).
+\item In first-order \(\ZFC\), \emph{definable \(\VP\)} (\(\VP_{\mathrm{def}}\)) is the axiom schema asserting the same property for every proper class of graphs (equivalently, structures in a fixed finite signature) definable by a first-order formula with set parameters. By \cite[Cor.~7.9]{BCMR2015}, \(\VP_{\mathrm{def}}\) is equivalent to the schema asserting that for every \(n < \omega\) there is a proper class of \(C^{(n)}\)-extendible cardinals.
+\end{itemize}
+Finally, an uncountable cardinal \(\kappa\) is \emph{\(\omega_1\)-strongly compact} \cite{BagariaMagidor2014}, \cite[Def.~3]{CPT2024} if every \(\kappa\)-complete filter on any set extends to an \(\omega_1\)-complete ultrafilter.
+
+\begin{theorem}[Accessible inclusion criterion in \(\ZFC\)]
+\label{thm:zfc-equiv}
+Work in \(\ZFC\). Let \(\mathcal{K}\) be any accessible category and let \(\mathcal{A} \subseteq \mathcal{K}\) be a reflective full subcategory with inclusion \(I \colon \mathcal{A} \hookrightarrow \mathcal{K}\). Then:
+\begin{enumerate}[label=(\arabic*)]
+\item The replete closure \(\overline{\mathcal{A}}\) is equivalent to \(\mathcal{A}\), reflective in \(\mathcal{K}\), and closed under all limits that exist in \(\mathcal{K}\).
+\item \(\mathcal{A}\) is an accessible category if and only if the inclusion functor \(I \colon \mathcal{A} \hookrightarrow \mathcal{K}\) is accessible (equivalently, \(\overline{\mathcal{A}}\) is closed under \(\lambda\)-directed colimits in \(\mathcal{K}\) for some regular cardinal \(\lambda\)).
+\end{enumerate}
+\end{theorem}
+
+Theorem~\ref{thm:zfc-equiv}(2) removes the local presentability assumption from the \(\ZFC\) positive answer under Grothendieck's added condition in \cite[p.~4]{Hua2026} and shows that Grothendieck's added condition is in fact necessary as well as sufficient.
+
+\begin{theorem}[Equivalence of Grothendieck's Problem 9 with Vop\v{e}nka's principle]
+\label{thm:vp-equiv}
+\begin{enumerate}[label=(\alph*)]
+\item In \(\GBC\), the following six statements are equivalent:
+\begin{enumerate}[label=(\roman*)]
+\item Class-\(\VP\) holds.
+\item For every accessible category \(\mathcal{K}\), every reflective full subcategory \(\mathcal{A} \subseteq \mathcal{K}\) is accessible (and its inclusion is accessible).
+\item For every locally presentable category \(\mathcal{K}\), every reflective full subcategory \(\mathcal{A} \subseteq \mathcal{K}\) is accessible.
+\item Every reflective full subcategory \(\mathcal{A} \subseteq \Ab\) is accessible.
+\item Every torsion-free class \(\mathcal{F} \subseteq \Ab\) is accessible.
+\item Every torsion class \(\mathcal{T} \subseteq \Ab\) is singly generated.
+\end{enumerate}
+\item In \(\ZFC\) (without Global Choice), the corresponding six first-order definable schemas are equivalent: \(\VP_{\mathrm{def}}\) holds if and only if for every definable accessible category \(\mathcal{K}\), every definable reflective full subcategory \(\mathcal{A} \subseteq \mathcal{K}\) is accessible, if and only if every definable reflective full subcategory of \(\Ab\) is accessible, if and only if every definable torsion-free class in \(\Ab\) is accessible, if and only if every definable torsion class in \(\Ab\) is singly generated.
+
+Moreover, for an accessible category \(\mathcal{K}\) of structures and a definable reflective full subcategory \(\mathcal{A} \subseteq \mathcal{K}\) with reflector \(L\), \(\mathcal{A}\) is accessible (and accessibly embedded) already in \(\ZFC\) if the class of \(L\)-equivalences is \(\mathbf{\Sigma}_1\)-definable; under a proper class of supercompact cardinals if the class of \(L\)-equivalences is \(\mathbf{\Sigma}_2\)-definable; and under a proper class of \(C^{(n)}\)-extendible cardinals (\(n \ge 2\)) if \(\overline{\mathcal{A}}\) is \(\mathbf{\Sigma}_{n+1}\)-definable.
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}[Independence from \(\ZFC\) and counterexample under \(\WVP + \neg\VP\)]
+\label{cor:indep}
+\begin{enumerate}[label=(\arabic*)]
+\item Assuming \(\mathrm{Con}(\ZFC)\) alone, \(\ZFC\) does not prove a positive answer to Grothendieck's Problem~9, even for \(\mathcal{K} = \Ab\) (see Theorem~\ref{thm:torsionless}).
+\item Assuming \(\mathrm{Con}(\GBC + \VP)\) (respectively \(\mathrm{Con}(\ZFC + \VP_{\mathrm{def}})\)), \(\ZFC\) does not refute Grothendieck's Problem~9: a positive answer holds consistently for all (respectively all definable) accessible ambient categories \(\mathcal{K}\).
+\item In every model of \(\GBC + \WVP + \neg\VP\)---in particular, assuming the consistency of a supercompact cardinal, in Wilson's model \(\langle V_{\kappa+1}, \in \rangle\) where \(\kappa\) is the least supercompact cardinal \cite[Thm.~1.2]{Wilson2020}---there exists a reflective, limit-closed, non-accessible full subcategory of \(\Ab\) (explicitly \(\mathcal{G}^{\perp_0}\), where \(\mathcal{G}\) is the image under Prze\'zdziecki's functor of a discrete proper class of graphs). The same holds in \(\langle V_\kappa, \in \rangle \models \ZFC + \WVP_{\mathrm{def}} + \neg\VP_{\mathrm{def}}\) for definable classes.
+\end{enumerate}
+\end{corollary}
+
+Corollary~\ref{cor:indep}(3) supplies the explicit object in a model of \(\WVP + \neg\VP\) requested by Hua \cite[p.~5]{Hua2026}. Finally, for a single concrete reflective subcategory of \(\Ab\), the exact large-cardinal threshold is far lower than \(\VP\) and yields an elementary counterexample already in \(V = L\):
+
+\begin{theorem}[Torsionless abelian groups and \(\omega_1\)-strongly compact cardinals]
+\label{thm:torsionless}
+Work in \(\ZFC\). Let \(\mathcal{T}_0 \subseteq \Ab\) be the full subcategory of torsionless abelian groups and let \(\mathcal{F}_{\Z} := ({}^{\perp_0}\Z)^{\perp_0} \subseteq \Ab\).
+\begin{enumerate}[label=(\arabic*)]
+\item Both \(\mathcal{T}_0\) and \(\mathcal{F}_{\Z}\) are epireflective, limit-closed full subcategories of \(\Ab\).
+\item For every regular uncountable cardinal \(\lambda\), \(\mathcal{T}_0\) is closed under \(\lambda\)-directed colimits in \(\Ab\) if and only if \(\lambda\) is \(\omega_1\)-strongly compact.
+\item The following are equivalent:
+\begin{enumerate}[label=(\roman*)]
+\item \(\mathcal{T}_0\) is accessible;
+\item \(\mathcal{F}_{\Z}\) is accessible;
+\item there exists an \(\omega_1\)-strongly compact cardinal.
+\end{enumerate}
+When (iii) holds, \(\mathcal{T}_0\) is \(\lambda\)-locally presentable for every regular \(\omega_1\)-strongly compact cardinal \(\lambda\).
+\item In particular, if there is no measurable cardinal (for instance in G\"odel's constructible universe \(V = L\)), neither \(\mathcal{T}_0\) nor \(\mathcal{F}_{\Z}\) is accessible: for every regular uncountable \(\lambda\), the \(\lambda\)-directed colimit \(Q_\lambda := \Z^\lambda / \Z^{<\lambda} = \colim_{S \in [\lambda]^{<\lambda}} \Z^{\lambda \setminus S}\) of objects in \(\mathcal{T}_0 \subseteq \mathcal{F}_{\Z}\) satisfies \(Q_\lambda \neq 0\) and \(\Hom_{\Ab}(Q_\lambda, \Z) = 0\), hence \(Q_\lambda \notin \mathcal{F}_{\Z} \supseteq \mathcal{T}_0\).
+\end{enumerate}
+\end{theorem}
+
+\section{Repleteness, orthogonality, and accessibility in ZFC}
+\label{sec:zfc-acc}
+
+We outline the method of this section. Given a reflective full subcategory \(\mathcal{A} \subseteq \mathcal{K}\) of an accessible category \(\mathcal{K}\), passing to its replete closure \(\overline{\mathcal{A}}\) identifies \(\overline{\mathcal{A}}\) with the orthogonality class \(\Sigma^\perp\) of \(L\)-equivalences (Lemma~\ref{lem:replete-orthog}). The equivalence between accessibility of \(\mathcal{A}\) and accessibility of the inclusion \(I \colon \mathcal{A} \hookrightarrow \mathcal{K}\) (Theorem~\ref{thm:zfc-equiv}) follows in one direction from testing against the dense small set \(\mathcal{K}_\mu\) of \(\mu\)-presentable objects, and in the converse direction from lifting the idempotent accessible monad \(T = I \circ L\) to a cardinal \(\kappa \triangleright \mu_1\) where \(T\) preserves \(\kappa\)-presentable objects (Lemma~\ref{lem:sharply-larger}). The same sharply-larger-cardinal machinery yields a self-contained \(\mu_1\)-chain L\"owenheim--Skolem proof that every small-orthogonality class \(\mathcal{D}^\perp\) in an arbitrary accessible category \(\mathcal{K}\) is accessible and accessibly embedded (Proposition~\ref{prop:small-orthog-acc}).
+
+\begin{lemma}
+\label{lem:replete-orthog}
+Work in \(\ZFC\). Let \(\mathcal{K}\) be any category and let \(\mathcal{A} \subseteq \mathcal{K}\) be a reflective full subcategory with inclusion \(I \colon \mathcal{A} \hookrightarrow \mathcal{K}\), reflector \(L \colon \mathcal{K} \to \mathcal{A}\), unit \(\eta \colon \id_{\mathcal{K}} \Rightarrow I \circ L\), and counit \(\varepsilon \colon L \circ I \Rightarrow \id_{\mathcal{A}}\). Let \(\overline{\mathcal{A}} \subseteq \mathcal{K}\) be the replete closure of \(\mathcal{A}\) and let \(\Sigma := \{ f \in \Mor(\mathcal{K}) : L(f) \text{ is an isomorphism in } \mathcal{A} \}\). Then:
+\begin{enumerate}[label=(\arabic*)]
+\item \(\mathcal{A} \hookrightarrow \overline{\mathcal{A}}\) is an equivalence of categories, and \(\overline{\mathcal{A}}\) is reflective in \(\mathcal{K}\).
+\item \(\overline{\mathcal{A}}\) is closed under all limits that exist in \(\mathcal{K}\).
+\item \(\overline{\mathcal{A}} = \Sigma^\perp\) and \(\Sigma = {}^\perp(\overline{\mathcal{A}})\).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) The inclusion \(\mathcal{A} \hookrightarrow \overline{\mathcal{A}}\) is fully faithful and essentially surjective, hence an equivalence. Choosing a quasi-inverse (or composing \(L\) with \(\mathcal{A} \hookrightarrow \overline{\mathcal{A}}\)) gives a left adjoint to \(\overline{\mathcal{A}} \hookrightarrow \mathcal{K}\) with the same unit \(\eta\).
+
+(2) Let \(D \colon J \to \overline{\mathcal{A}}\) be a diagram whose limit \(K = \lim^{\mathcal{K}}_j D_j\) with projections \(\pi_j \colon K \to D_j\) exists in \(\mathcal{K}\). Since each \(D_j \in \overline{\mathcal{A}}\), the universal property of \(\eta_K \colon K \to I(L(K))\) produces unique morphisms \(\tilde{\pi}_j \colon I(L(K)) \to D_j\) with \(\tilde{\pi}_j \circ \eta_K = \pi_j\), which form a cone over \(D\) by uniqueness of factorizations through \(\eta_K\). Hence there is a unique morphism \(r \colon I(L(K)) \to K\) with \(\pi_j \circ r = \tilde{\pi}_j\) for all \(j\). Then \(\pi_j \circ (r \circ \eta_K) = \tilde{\pi}_j \circ \eta_K = \pi_j\) for all \(j\), so \(r \circ \eta_K = \id_K\) by the limit property. Also \((\eta_K \circ r) \circ \eta_K = \eta_K = \id_{I(L(K))} \circ \eta_K\), and since \(I(L(K)) \in \overline{\mathcal{A}}\), uniqueness of factorization through \(\eta_K\) yields \(\eta_K \circ r = \id_{I(L(K))}\). Thus \(\eta_K \colon K \xrightarrow{\sim} I(L(K))\) is an isomorphism, so \(K \in \overline{\mathcal{A}}\).
+
+(3) If \(A \in \overline{\mathcal{A}}\), choose \(A' \in \mathcal{A}\) with \(I(A') \cong A\). For every \(f \in \Sigma\), \(L(f)\) is an isomorphism, so \(\Hom_{\mathcal{K}}(f, I(A')) \cong \Hom_{\mathcal{A}}(L(f), A')\) is a bijection; hence \(A \in \Sigma^\perp\). Conversely, let \(X \in \Sigma^\perp\). Since \(I\) is fully faithful, the counit \(\varepsilon \colon L \circ I \Rightarrow \id_{\mathcal{A}}\) is a natural isomorphism. By the triangle identity \(\varepsilon_{L(X)} \circ L(\eta_X) = \id_{L(X)}\), \(L(\eta_X)\) is an isomorphism, so \(\eta_X \in \Sigma\). Since \(X \in \Sigma^\perp\), \(\id_X \colon X \to X\) extends uniquely to \(r \colon I(L(X)) \to X\) with \(r \circ \eta_X = \id_X\). Then \((\eta_X \circ r) \circ \eta_X = \eta_X = \id_{I(L(X))} \circ \eta_X\), and because \(I(L(X)) \in \overline{\mathcal{A}} \subseteq \Sigma^\perp\), uniqueness yields \(\eta_X \circ r = \id_{I(L(X))}\). Hence \(\eta_X\) is an isomorphism and \(X \in \overline{\mathcal{A}}\). Finally, \(\Sigma \subseteq {}^\perp(\overline{\mathcal{A}})\) holds since \(\overline{\mathcal{A}} = \Sigma^\perp\); conversely, if \(f \in {}^\perp(\overline{\mathcal{A}})\), then for every \(A \in \mathcal{A}\) the map \(\Hom_{\mathcal{A}}(L(f), A) \cong \Hom_{\mathcal{K}}(f, I(A))\) is a bijection, so \(L(f)\) is an isomorphism by the Yoneda lemma in \(\mathcal{A}\), giving \(f \in \Sigma\).
+\end{proof}
+
+\begin{lemma}
+\label{lem:sharply-larger}
+Work in \(\ZFC\). Let \(\mu\) be a regular infinite cardinal, let \(\mathcal{K}\) be a \(\mu\)-accessible category with set \(\mathcal{K}_\mu\) of representatives of \(\mu\)-presentable objects, and let \(\kappa > \mu\) be a regular cardinal satisfying \(\theta^{<\mu} < \kappa\) for every cardinal \(\theta < \kappa\) (for instance \(\kappa = (2^\nu)^+\) for any \(\nu \ge \mu\), or any strongly inaccessible cardinal \(\kappa > \mu\)). Then:
+\begin{enumerate}[label=(\arabic*)]
+\item For every \(\mu\)-directed poset \(J\), every subset \(S \subseteq J\) of cardinality \(< \kappa\) is contained in a \(\mu\)-directed subposet \(I \subseteq J\) of cardinality \(< \kappa\) (in the notation of \cite{AdamekRosicky1994}, \(\kappa \triangleright \mu\)).
+\item \(\mathcal{K}\) is \(\kappa\)-accessible, and every object \(Q \in \mathcal{K}_\kappa\) is a retract of a \(\mu\)-directed colimit \(\colim_{i \in I} P_i\) with \(P_i \in \mathcal{K}_\mu\) and \(|I| < \kappa\).
+\item If in addition \(|\Mor(\mathcal{K}_\mu)| < \kappa\), then \(|\Hom_{\mathcal{K}}(C, Q)| < \kappa\) for every \(C \in \mathcal{K}_\mu\) and every \(Q \in \mathcal{K}_\kappa\).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) Given \(S \subseteq J\) with \(|S| < \kappa\), construct an increasing chain \((S_\alpha)_{\alpha < \mu}\) of subsets of \(J\) of cardinality \(< \kappa\) by setting \(S_0 := S\), letting \(S_{\alpha+1}\) be obtained from \(S_\alpha\) by adjoining one upper bound in \(J\) for each subset of \(S_\alpha\) of cardinality \(< \mu\) (if \(|S_\alpha| < \kappa\), then \(|S_\alpha|^{<\mu} < \kappa\), so \(|S_{\alpha+1}| < \kappa\)), and setting \(S_\gamma := \bigcup_{\alpha < \gamma} S_\alpha\) at limit ordinals \(\gamma < \mu\) (which has cardinality \(< \kappa\) since \(\gamma < \mu < \kappa\) and \(\kappa\) is regular). Because \(\mu < \kappa\) and both \(\mu\) and \(\kappa\) are regular, \(I := \bigcup_{\alpha < \mu} S_\alpha\) is a \(\mu\)-directed subposet of \(J\) containing \(S\) with \(|I| < \kappa\).
+
+(2) Since \(\kappa > \mu\), \(\mathcal{K}\) has \(\kappa\)-directed colimits. For any \(X \in \mathcal{K}\), write \(X = \colim_{j \in J} P_j\) for a \(\mu\)-directed poset \(J\) and \(P_j \in \mathcal{K}_\mu\). Let \(\mathcal{I}\) be the poset (under inclusion) of all \(\mu\)-directed subposets \(I \subseteq J\) of cardinality \(< \kappa\). By (1) and regularity of \(\kappa\), \(\mathcal{I}\) is \(\kappa\)-directed and \(J = \bigcup_{I \in \mathcal{I}} I\). For each \(I \in \mathcal{I}\), the colimit \(\tilde{P}_I := \colim_{i \in I} P_i\) exists in \(\mathcal{K}\) and is \(\kappa\)-presentable: for any \(\kappa\)-directed diagram \((Y_t)\) in \(\mathcal{K}\),
+\begin{align*}
+  \Hom_{\mathcal{K}}(\tilde{P}_I, \colim_t Y_t)
+  &\cong \lim_{i \in I} \Hom_{\mathcal{K}}(P_i, \colim_t Y_t)
+  \cong \lim_{i \in I} \colim_t \Hom_{\mathcal{K}}(P_i, Y_t) \\
+  &\cong \colim_t \lim_{i \in I} \Hom_{\mathcal{K}}(P_i, Y_t)
+  \cong \colim_t \Hom_{\mathcal{K}}(\tilde{P}_I, Y_t),
+\end{align*}
+using that each \(P_i\) is \(\mu\)-presentable (hence \(\kappa\)-presentable) and that \(\kappa\)-directed colimits in \(\Set\) commute with limits of size \(< \kappa\) (since \(|\Mor(I)| \le |I|^2 < \kappa\)). Since \(X \cong \colim_{I \in \mathcal{I}} \tilde{P}_I\), every object of \(\mathcal{K}\) is a \(\kappa\)-directed colimit of \(\kappa\)-presentable objects. If \(X = Q\) is \(\kappa\)-presentable, then \(\id_Q \colon Q \to \colim_{I \in \mathcal{I}} \tilde{P}_I\) factors through some \(\tilde{P}_I\) with \(I \in \mathcal{I}\), so \(Q\) is a retract of \(\tilde{P}_I\). In particular, up to isomorphism there are at most a set of \(\kappa\)-presentable objects in \(\mathcal{K}\) (retracts of \((<\kappa)\)-indexed colimits of objects in \(\mathcal{K}_\mu\)), so \(\mathcal{K}\) is \(\kappa\)-accessible.
+
+(3) Write \(Q\) as a retract of \(\tilde{P}_I = \colim_{i \in I} P_i\) as in (2), with \(|I| < \kappa\) and \(P_i \in \mathcal{K}_\mu\). Since \(C \in \mathcal{K}_\mu\) is \(\mu\)-presentable and \(I\) is \(\mu\)-directed,
+\[
+  |\Hom_{\mathcal{K}}(C, Q)|
+  \le |\Hom_{\mathcal{K}}(C, \tilde{P}_I)|
+  = \Bigl|\colim_{i \in I} \Hom_{\mathcal{K}}(C, P_i)\Bigr|
+  \le |I| \cdot |\Mor(\mathcal{K}_\mu)| < \kappa. \qedhere
+\]
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:zfc-equiv}]
+Part~(1) is Lemma~\ref{lem:replete-orthog}(1)--(2). Since \(\mathcal{A} \hookrightarrow \overline{\mathcal{A}}\) is an equivalence, we may replace \(\mathcal{A}\) by \(\overline{\mathcal{A}}\) for part~(2); we write \(I \colon \overline{\mathcal{A}} \hookrightarrow \mathcal{K}\) and \(L \colon \mathcal{K} \to \overline{\mathcal{A}}\).
+
+(\(\Rightarrow\)) Assume \(\mathcal{K}\) is \(\mu\)-accessible and \(\overline{\mathcal{A}}\) is \(\nu\)-accessible. For every \(A \in \overline{\mathcal{A}}\), write \(A = \colim_{j \in J_A} R_j\) for a small \(\nu\)-directed poset \(J_A\) and \(\nu\)-presentable objects \(R_j \in \overline{\mathcal{A}}_\nu\); the same limit-colimit interchange as in Lemma~\ref{lem:sharply-larger}(2) shows that \(A\) is \(\lambda\)-presentable in \(\overline{\mathcal{A}}\) for every regular cardinal \(\lambda > \max(\nu, |\Mor(J_A)|)\). Since \(\mathcal{K}_\mu\) is a set, we may choose a regular cardinal
+\[
+  \lambda > \max\Bigl(\mu, \nu, \sup_{P \in \mathcal{K}_\mu} |\Mor(J_{L(P)})|\Bigr),
+\]
+so that \(L(P)\) is \(\lambda\)-presentable in \(\overline{\mathcal{A}}\) for every \(P \in \mathcal{K}_\mu\).
+
+Let \((A_i)_{i \in D}\) be any \(\lambda\)-directed diagram in \(\overline{\mathcal{A}}\). Since \(\lambda \ge \max(\mu, \nu)\), both \(A := \colim^{\overline{\mathcal{A}}}_{i \in D} A_i\) and \(K := \colim^{\mathcal{K}}_{i \in D} I(A_i)\) exist, and the cocone \((I(\iota_i^{\overline{\mathcal{A}}}) \colon I(A_i) \to I(A))_{i \in D}\) induces a canonical comparison morphism \(\phi \colon K \to I(A)\) in \(\mathcal{K}\). For every \(P \in \mathcal{K}_\mu\), consider the chain of bijections
+\begin{align*}
+  \Hom_{\mathcal{K}}(P, K)
+  &\xleftarrow{\;\sim\;} \colim_{i \in D} \Hom_{\mathcal{K}}(P, I(A_i))
+  \xrightarrow{\;\sim\;} \colim_{i \in D} \Hom_{\overline{\mathcal{A}}}(L(P), A_i) \\
+  &\xrightarrow{\;\sim\;} \Hom_{\overline{\mathcal{A}}}(L(P), A)
+  \xrightarrow{\;\sim\;} \Hom_{\mathcal{K}}(P, I(A)),
+\end{align*}
+where the first isomorphism holds because \(P\) is \(\mu\)-presentable (hence \(\lambda\)-presentable) in \(\mathcal{K}\), the second and fourth are the adjunction \(L \dashv I\), and the third holds because \(L(P)\) is \(\lambda\)-presentable in \(\overline{\mathcal{A}}\). Tracing a morphism \(g \colon P \to I(A_i)\) through the chain sends \(\iota_i^{\mathcal{K}} \circ g\) to \(I(\iota_i^{\overline{\mathcal{A}}}) \circ g = \phi \circ \iota_i^{\mathcal{K}} \circ g\), so this composite bijection is precisely \(\phi_* = \Hom_{\mathcal{K}}(P, \phi)\).
+
+Now consider the restricted Yoneda functor \(Y_\mu \colon \mathcal{K} \to \Set^{\mathcal{K}_\mu^{\mathrm{op}}}\), \(Y_\mu(X) := \Hom_{\mathcal{K}}(-, X)|_{\mathcal{K}_\mu^{\mathrm{op}}}\). It preserves \(\mu\)-directed colimits, and for every \(X = \colim_{r \in R} P_r\) (\(R\) \(\mu\)-directed, \(P_r \in \mathcal{K}_\mu\)) and \(Y \in \mathcal{K}\),
+\begin{align*}
+  \Hom_{\mathcal{K}}(X, Y)
+  &\cong \lim_{r \in R} \Hom_{\mathcal{K}}(P_r, Y)
+  \cong \lim_{r \in R} \Nat(Y_\mu(P_r), Y_\mu(Y)) \\
+  &\cong \Nat\bigl(\colim_{r \in R} Y_\mu(P_r), Y_\mu(Y)\bigr)
+  \cong \Nat(Y_\mu(X), Y_\mu(Y)),
+\end{align*}
+so \(Y_\mu\) is full and faithful and therefore reflects isomorphisms. Since \(Y_\mu(\phi)\) is a natural isomorphism, \(\phi \colon K \to I(A)\) is an isomorphism in \(\mathcal{K}\). Thus \(I\) preserves all \(\lambda\)-directed colimits.
+
+(\(\Leftarrow\)) Conversely, suppose \(\mathcal{K}\) is \(\mu\)-accessible and \(I \colon \overline{\mathcal{A}} \hookrightarrow \mathcal{K}\) preserves \(\lambda\)-directed colimits for some regular \(\lambda\) (note first that \(\overline{\mathcal{A}}\) automatically has all \(\mu'\)-directed colimits for any \(\mu' \ge \mu\): for a \(\mu'\)-directed diagram \((A_i)\) in \(\overline{\mathcal{A}}\), \(K := \colim^{\mathcal{K}}_i I(A_i)\) exists in \(\mathcal{K}\) and \(L(K)\) is the colimit of \((A_i)\) in \(\overline{\mathcal{A}}\) because \(L\) is a left adjoint and \(L \circ I \cong \id_{\overline{\mathcal{A}}}\); thus \(I\) preserves \(\lambda\)-directed colimits if and only if \(\overline{\mathcal{A}}\) is closed under \(\lambda\)-directed colimits in \(\mathcal{K}\)).
+
+Choose \(\mu_1 := (2^{\max(\mu, \lambda)})^+\). By Lemma~\ref{lem:sharply-larger}(2), \(\mathcal{K}\) is \(\mu_1\)-accessible, and since \(\mu_1 \ge \lambda\), \(I\) preserves \(\mu_1\)-directed colimits. Because \(L\) is a left adjoint, \(L\) preserves all colimits that exist in \(\mathcal{K}\), so the endofunctor \(T := I \circ L \colon \mathcal{K} \to \mathcal{K}\) preserves \(\mu_1\)-directed colimits. Since \(\mathcal{K}_{\mu_1}\) is a set and every object of \(\mathcal{K}\) is \(\nu\)-presentable for some regular \(\nu\) (by the same small-colimit bound as above), we may pick a cardinal \(\nu_0 \ge \mu_1\) such that \(T(P)\) is \(\nu_0\)-presentable in \(\mathcal{K}\) for every \(P \in \mathcal{K}_{\mu_1}\). Set \(\theta := 2^{\nu_0}\) and \(\kappa := \theta^+\). Then \(\theta^{<\mu_1} = \theta\), so \(\mathcal{K}\) is \(\kappa\)-accessible by Lemma~\ref{lem:sharply-larger}(2), and every \(T(P)\) (\(P \in \mathcal{K}_{\mu_1}\)) is \(\kappa\)-presentable in \(\mathcal{K}\) (as \(\kappa > \nu_0\)).
+
+We claim that \(T(Q)\) is \(\kappa\)-presentable in \(\mathcal{K}\) for every \(Q \in \mathcal{K}_\kappa\). By Lemma~\ref{lem:sharply-larger}(2), \(Q\) is a retract of a \(\mu_1\)-directed colimit \(\tilde{Q} = \colim_{i \in J} P_i\) with \(P_i \in \mathcal{K}_{\mu_1}\) and \(|J| < \kappa\). Since \(T\) preserves \(\mu_1\)-directed colimits, \(T(\tilde{Q}) \cong \colim_{i \in J} T(P_i)\) is a colimit of \(< \kappa\) objects that are \(\kappa\)-presentable in \(\mathcal{K}\), hence is \(\kappa\)-presentable in \(\mathcal{K}\); being a retract of \(T(\tilde{Q})\), \(T(Q)\) is \(\kappa\)-presentable in \(\mathcal{K}\).
+
+Now let \(\mathcal{B} := \overline{\mathcal{A}} \cap \mathcal{K}_\kappa\) (a small set of objects in \(\overline{\mathcal{A}}\)). Since \(\overline{\mathcal{A}}\) is closed under \(\kappa\)-directed colimits in \(\mathcal{K}\) (as \(\kappa > \mu_1\)), every object of \(\mathcal{B}\) is \(\kappa\)-presentable in \(\overline{\mathcal{A}}\). Fix any \(X \in \overline{\mathcal{A}}\). Since \(\mathcal{K}\) is \(\kappa\)-accessible, the canonical comma category \((\mathcal{K}_\kappa \downarrow X)\) is \(\kappa\)-filtered and \(X = \colim_{(Q, u) \in (\mathcal{K}_\kappa \downarrow X)} Q\) in \(\mathcal{K}\) (cf.\ \cite[\S8]{BCMR2015}). Because \(X \in \overline{\mathcal{A}}\), the unit \(\eta_X \colon X \to T(X)\) is an isomorphism. For every object \((Q, u \colon Q \to X)\) in \((\mathcal{K}_\kappa \downarrow X)\), pick \(Q' \in \mathcal{B}\) with an isomorphism \(\tau \colon T(Q) \xrightarrow{\sim} Q'\) (possible because \(T(Q) \in \overline{\mathcal{A}}\) and \(T(Q)\) is \(\kappa\)-presentable in \(\mathcal{K}\)). Setting \(u' := \eta_X^{-1} \circ T(u) \circ \tau^{-1} \colon Q' \to X\), naturality of \(\eta\) gives
+\[
+  u' \circ (\tau \circ \eta_Q) = \eta_X^{-1} \circ T(u) \circ \eta_Q = \eta_X^{-1} \circ \eta_X \circ u = u,
+\]
+so \(\tau \circ \eta_Q\) is a morphism \((Q, u) \to (Q', u')\) in \((\mathcal{K}_\kappa \downarrow X)\) with \((Q', u') \in (\mathcal{B} \downarrow X)\).
+
+For any full subcategory \(\mathcal{J}_0 \subseteq \mathcal{J}\) of a \(\kappa\)-filtered category \(\mathcal{J}\) such that every \(j \in \mathcal{J}\) admits an arrow \(j \to j_0\) into \(\mathcal{J}_0\), \(\mathcal{J}_0\) is automatically \(\kappa\)-filtered and cofinal in \(\mathcal{J}\): any \((<\kappa)\)-diagram in \(\mathcal{J}_0\) has a cocone \(k \in \mathcal{J}\) which composes with \(k \to j_0\) to a cocone in \(\mathcal{J}_0\); and for any \(j \in \mathcal{J}\), the comma category \((j \downarrow \mathcal{J}_0)\) is nonempty and connected (given \(j \to j_1\) and \(j \to j_2\) in \(\mathcal{J}_0\), pick \(k \in \mathcal{J}\) with \(j_1 \to k\) and \(j_2 \to k\) commuting with \(j\), then map \(k \to j_3 \in \mathcal{J}_0\)). Applying this to \(\mathcal{J}_0 = (\mathcal{B} \downarrow X) \subseteq (\mathcal{K}_\kappa \downarrow X)\), we conclude that \((\mathcal{B} \downarrow X)\) is \(\kappa\)-filtered and \(X = \colim_{(Q', u') \in (\mathcal{B} \downarrow X)} Q'\) in \(\mathcal{K}\), hence also in \(\overline{\mathcal{A}}\). Thus \(\overline{\mathcal{A}}\) is \(\kappa\)-accessible.
+\end{proof}
+
+\begin{proposition}[Small-orthogonality classes in arbitrary accessible categories]
+\label{prop:small-orthog-acc}
+Work in \(\ZFC\). Let \(\mathcal{K}\) be an accessible category and let \(\mathcal{D}\) be a small set of morphisms in \(\mathcal{K}\). Then the small-orthogonality class \(\mathcal{D}^\perp \subseteq \mathcal{K}\) is an accessible category and the inclusion \(\mathcal{D}^\perp \hookrightarrow \mathcal{K}\) is accessible.
+\end{proposition}
+
+\begin{remark}
+This result follows conceptually from the pseudo-pullback theorem in the 2-category of accessible categories (Makkai--Par\'e \cite[Thm.~5.1.6]{MakkaiPare1989}) applied to \(\mathcal{K} \to (\Set^{\mathbf{2}})^{\mathcal{D}} \hookleftarrow \mathbf{Iso}(\Set)^{\mathcal{D}}\). Because \cite{MakkaiPare1989} is paywalled, we give a self-contained \(\ZFC\) proof by a \(\mu_1\)-chain L\"owenheim--Skolem closure argument.
+\end{remark}
+
+\begin{proof}[Proof of Proposition~\ref{prop:small-orthog-acc}]
+Suppose \(\mathcal{K}\) is \(\mu\)-accessible. Every object of \(\mathcal{K}\) is \(\nu\)-presentable for some regular \(\nu \ge \mu\). Since \(\mathcal{D}\) is a small set, choose a cardinal \(\nu_0 \ge \mu\) such that for every morphism \(d \colon A_d \to B_d\) in \(\mathcal{D}\), both \(A_d\) and \(B_d\) are \(\nu_0\)-presentable in \(\mathcal{K}\). Set \(\mu_1 := (2^{\nu_0})^+\). By Lemma~\ref{lem:sharply-larger}(2), \(\mathcal{K}\) is \(\mu_1\)-accessible, and every \(A_d, B_d\) (\(d \in \mathcal{D}\)) is \(\mu_1\)-presentable in \(\mathcal{K}\).
+
+Now set \(\theta_2 := 2^{\max(\mu_1, |\mathcal{D}|, |\Mor(\mathcal{K}_{\mu_1})|)}\) and \(\kappa := \theta_2^+\). Then \(\theta_2^{<\mu_1} = \theta_2\), so by Lemma~\ref{lem:sharply-larger}(2)--(3), \(\mathcal{K}\) is \(\kappa\)-accessible and \(|\Hom_{\mathcal{K}}(C, Q)| < \kappa\) for every \(C \in \mathcal{K}_{\mu_1}\) (in particular for \(C = A_d, B_d\) for all \(d \in \mathcal{D}\)) and every \(Q \in \mathcal{K}_\kappa\).
+
+First, \(\mathcal{D}^\perp\) is closed under \(\kappa\)-directed colimits in \(\mathcal{K}\): for any \(\kappa\)-directed diagram \((Y_i)\) in \(\mathcal{D}^\perp\) and any \(d \colon A_d \to B_d\) in \(\mathcal{D}\), both \(A_d\) and \(B_d\) are \(\mu_1\)-presentable (hence \(\kappa\)-presentable), so
+\begin{align*}
+  \Hom_{\mathcal{K}}(B_d, \colim_i Y_i)
+  &\cong \colim_i \Hom_{\mathcal{K}}(B_d, Y_i) \\
+  &\xrightarrow{\;\sim\;} \colim_i \Hom_{\mathcal{K}}(A_d, Y_i)
+  \cong \Hom_{\mathcal{K}}(A_d, \colim_i Y_i).
+\end{align*}
+Consequently every object of the small set \(\mathcal{B} := \mathcal{D}^\perp \cap \mathcal{K}_\kappa\) is \(\kappa\)-presentable in \(\mathcal{D}^\perp\).
+
+Fix any \(X \in \mathcal{D}^\perp\). By the cofinality criterion established at the end of the proof of Theorem~\ref{thm:zfc-equiv}, it suffices to show that every object \((P_0, u_0 \colon P_0 \to X)\) in the \(\kappa\)-filtered category \((\mathcal{K}_\kappa \downarrow X)\) admits a morphism to some object in \((\mathcal{B} \downarrow X)\). We construct a functor \(P \colon \mu_1 \to (\mathcal{K}_\kappa \downarrow X)\), writing \(P(\alpha) = (P_\alpha, u_\alpha)\) and transition maps \(\phi_{\alpha,\beta} \colon (P_\alpha, u_\alpha) \to (P_\beta, u_\beta)\) for \(\alpha \le \beta < \mu_1\), by transfinite recursion:
+\begin{itemize}
+\item At \(\alpha = 0\), set \((P_0, u_0)\) to be the given object.
+\item At a successor step \(\alpha + 1 < \mu_1\), consider:
+  \begin{enumerate}[label=(\alph*)]
+  \item Every pair \((d, g)\) with \(d \colon A_d \to B_d\) in \(\mathcal{D}\) and \(g \colon A_d \to P_\alpha\). Since \(X \in \mathcal{D}^\perp\), there is a unique \(h \colon B_d \to X\) with \(h \circ d = u_\alpha \circ g\). Since \(X = \colim_{(Q,v) \in (\mathcal{K}_\kappa \downarrow X)} Q\) is a \(\kappa\)-filtered colimit and \(B_d\) is \(\kappa\)-presentable, \(h\) factors as \(v \circ \tilde{h}\) for some \((Q, v) \in (\mathcal{K}_\kappa \downarrow X)\) and \(\tilde{h} \colon B_d \to Q\). By \(\kappa\)-filteredness, pick \((Q', v')\) with morphisms \(s \colon (P_\alpha, u_\alpha) \to (Q', v')\) and \(t \colon (Q, v) \to (Q', v')\). Then \(v' \circ (s \circ g) = u_\alpha \circ g = h \circ d = v' \circ (t \circ \tilde{h} \circ d)\). Since \(A_d\) is \(\kappa\)-presentable, the filtered colimit identity \(\Hom_{\mathcal{K}}(A_d, X) \cong \colim_{(Q,v)} \Hom_{\mathcal{K}}(A_d, Q)\) yields a morphism \(w \colon (Q', v') \to (R_{d,g}, v_{d,g})\) in \((\mathcal{K}_\kappa \downarrow X)\) such that \(w \circ s \circ g = w \circ t \circ \tilde{h} \circ d\). Set \(\sigma_{d,g} := w \circ s \colon (P_\alpha, u_\alpha) \to (R_{d,g}, v_{d,g})\) and \(\hat{h}_{d,g} := w \circ t \circ \tilde{h} \colon B_d \to R_{d,g}\), so \(\hat{h}_{d,g} \circ d = \sigma_{d,g} \circ g\).
+  \item Every triple \((d, h_1, h_2)\) with \(d \colon A_d \to B_d\) in \(\mathcal{D}\) and \(h_1, h_2 \colon B_d \to P_\alpha\) satisfying \(h_1 \circ d = h_2 \circ d\). Then \((u_\alpha \circ h_1) \circ d = (u_\alpha \circ h_2) \circ d\), so \(u_\alpha \circ h_1 = u_\alpha \circ h_2\) because \(X \in \mathcal{D}^\perp\). Since \(B_d\) is \(\kappa\)-presentable, there exists a morphism \(\tau_{d, h_1, h_2} \colon (P_\alpha, u_\alpha) \to (R_{d, h_1, h_2}, v_{d, h_1, h_2})\) in \((\mathcal{K}_\kappa \downarrow X)\) such that \(\tau_{d, h_1, h_2} \circ h_1 = \tau_{d, h_1, h_2} \circ h_2\).
+  \end{enumerate}
+  Since \(|\mathcal{D}| < \kappa\), \(|\Hom_{\mathcal{K}}(A_d, P_\alpha)| < \kappa\), \(|\Hom_{\mathcal{K}}(B_d, P_\alpha)| < \kappa\), and \(\kappa\) is regular, the diagram in \((\mathcal{K}_\kappa \downarrow X)\) formed by \((P_\alpha, u_\alpha)\) and all arrows \(\sigma_{d,g}\) and \(\tau_{d, h_1, h_2}\) has fewer than \(\kappa\) morphisms. Because \((\mathcal{K}_\kappa \downarrow X)\) is \(\kappa\)-filtered, this diagram has a cocone \((P_{\alpha+1}, u_{\alpha+1})\) in \((\mathcal{K}_\kappa \downarrow X)\); its leg \(\phi_{\alpha, \alpha+1} \colon (P_\alpha, u_\alpha) \to (P_{\alpha+1}, u_{\alpha+1})\) factors through every \(\sigma_{d,g}\) and every \(\tau_{d, h_1, h_2}\).
+\item At a limit ordinal \(\gamma < \mu_1\), the already-constructed functor \(P|_{\gamma} \colon \gamma \to (\mathcal{K}_\kappa \downarrow X)\) has \(|\Mor(\gamma)| = |\gamma| < \mu_1 < \kappa\), so by \(\kappa\)-filteredness it has a cocone \((P_\gamma, u_\gamma)\) in \((\mathcal{K}_\kappa \downarrow X)\), extending \(P\) to \(\gamma + 1\).
+\end{itemize}
+
+Since \(\mu_1\) is a regular cardinal, the well-ordered poset \(\mu_1\) is \(\mu_1\)-directed, so the colimit \(P_{\mu_1} := \colim^{\mathcal{K}}_{\alpha < \mu_1} P_\alpha\) exists in \(\mathcal{K}\) with cocone legs \(\iota_\alpha \colon P_\alpha \to P_{\mu_1}\) and induced morphism \(u_{\mu_1} \colon P_{\mu_1} \to X\). Because \(\mu_1 < \kappa\) and \(\kappa\) is regular, \(P_{\mu_1}\) is a \((<\kappa)\)-sized colimit of \(\kappa\)-presentable objects in \(\mathcal{K}\), hence is \(\kappa\)-presentable in \(\mathcal{K}\).
+
+We check that \(P_{\mu_1} \in \mathcal{D}^\perp\). Fix \(d \colon A_d \to B_d\) in \(\mathcal{D}\). For existence, let \(g \colon A_d \to P_{\mu_1}\). Since \(A_d\) is \(\mu_1\)-presentable and \(\mu_1\) is \(\mu_1\)-directed, \(g = \iota_\alpha \circ g'\) for some \(\alpha < \mu_1\) and \(g' \colon A_d \to P_\alpha\). By construction of \(P_{\alpha+1}\), there is \(h' \colon B_d \to P_{\alpha+1}\) with \(h' \circ d = \phi_{\alpha, \alpha+1} \circ g'\), so \(h := \iota_{\alpha+1} \circ h'\) satisfies \(h \circ d = \iota_\alpha \circ g' = g\). For uniqueness, let \(h_1, h_2 \colon B_d \to P_{\mu_1}\) satisfy \(h_1 \circ d = h_2 \circ d\). Since \(B_d\) is \(\mu_1\)-presentable, both factor through a common stage \(\alpha < \mu_1\): \(h_1 = \iota_\alpha \circ h'_1\) and \(h_2 = \iota_\alpha \circ h'_2\). Since \(\iota_\alpha \circ (h'_1 \circ d) = \iota_\alpha \circ (h'_2 \circ d)\) and \(A_d\) is \(\mu_1\)-presentable, there exists \(\beta \in [\alpha, \mu_1)\) such that \((\phi_{\alpha,\beta} \circ h'_1) \circ d = (\phi_{\alpha,\beta} \circ h'_2) \circ d\) in \(P_\beta\). By construction of \(P_{\beta+1}\), \(\phi_{\beta, \beta+1}\) equalizes \(\phi_{\alpha,\beta} \circ h'_1\) and \(\phi_{\alpha,\beta} \circ h'_2\), whence \(h_1 = \iota_{\beta+1} \circ \phi_{\alpha, \beta+1} \circ h'_1 = \iota_{\beta+1} \circ \phi_{\alpha, \beta+1} \circ h'_2 = h_2\).
+
+Replacing \(P_{\mu_1}\) by its isomorphic representative in \(\mathcal{B} = \mathcal{D}^\perp \cap \mathcal{K}_\kappa\), the map \(\iota_0\) gives a morphism from \((P_0, u_0)\) to an object of \((\mathcal{B} \downarrow X)\). Hence \((\mathcal{B} \downarrow X)\) is \(\kappa\)-filtered and cofinal in \((\mathcal{K}_\kappa \downarrow X)\), so \(X = \colim_{(\mathcal{B} \downarrow X)} Q\) in \(\mathcal{K}\) and in \(\mathcal{D}^\perp\). Therefore \(\mathcal{D}^\perp\) is \(\kappa\)-accessible and \(\mathcal{D}^\perp \hookrightarrow \mathcal{K}\) is \(\kappa\)-accessible.
+\end{proof}
+
+\section{Equivalence with Vop\v{e}nka's principle}
+\label{sec:vp-equiv}
+
+We now prove Theorem~\ref{thm:vp-equiv} and Corollary~\ref{cor:indep}. For the positive direction in \(\GBC\), we first derive class-\(S\)-extendibility directly from Class-\(\VP\) by adapting the extendibility argument of Bagaria--Casacuberta--Mathias--Rosick\'y \cite[Thm.~7.7]{BCMR2015} to an arbitrary class predicate \(S\).
+
+\begin{lemma}[Class-\(S\)-extendibility from Class-\(\VP\)]
+\label{lem:class-S-ext}
+Work in \(\GBC + \text{Class-}\VP\). Let \(S\) be any class and let \(\xi\) be any ordinal. Then there exists a cardinal \(\kappa > \xi\) that is \(S\)-extendible: for every ordinal \(\lambda > \kappa\), there exist an ordinal \(\mu > \lambda\) and an elementary embedding
+\[
+  j \colon \langle V_\lambda, \in, S \cap V_\lambda \rangle \preceq \langle V_\mu, \in, S \cap V_\mu \rangle
+\]
+with \(\crit(j) = \kappa\) and \(j(\kappa) > \lambda\). In particular, \(\kappa\) is measurable (hence strongly inaccessible, so \(V_\kappa = H(\kappa)\)).
+\end{lemma}
+
+\begin{proof}
+Suppose toward a contradiction that no ordinal \(\kappa > \xi\) is \(S\)-extendible. Then for every ordinal \(\zeta > \xi\), let \(F(\zeta)\) be the least ordinal \(\lambda > \zeta\) such that \(\zeta\) is not \(\lambda\)-\(S\)-extendible (i.e., there is no \(\mu > \lambda\) and elementary \(j \colon \langle V_\lambda, \in, S \cap V_\lambda \rangle \preceq \langle V_\mu, \in, S \cap V_\mu \rangle\) with \(\crit(j) = \zeta\) and \(j(\zeta) > \lambda\)). Let
+\[
+  C := \{ \alpha > \xi : \alpha \text{ is a limit ordinal and } \forall \zeta \in (\xi, \alpha),\, F(\zeta) < \alpha \}.
+\]
+Then \(C\) is a closed unbounded proper class of ordinals. For each \(\alpha \in C\), let \(\lambda_\alpha\) be the least limit point of \(C\) strictly greater than \(\alpha\); then \(\alpha + 2 < \lambda_\alpha\), \(\lambda_\alpha \in C\), and \(F(\alpha) < \lambda_\alpha\).
+
+Fix a rigid binary relation \(R\) on \(\xi + 1\) (which exists by Vop\v{e}nka--Pultr--Hedrl\'in \cite{VPH1965}). For each \(\alpha \in C\), consider the structure
+\[
+  \mathcal{M}_\alpha := \langle V_{\lambda_\alpha}, \in, S \cap V_{\lambda_\alpha}, C \cap (\alpha + 1), \langle \alpha, R \rangle \rangle
+\]
+in the finite signature with binary relation \(\in\), two unary predicates, and one constant symbol. By Class-\(\VP\) (in its elementary-embedding formulation, equivalent to the graph formulation via Morleyization and Hedrl\'in--Pultr \cite{HedrlinPultr1966}), there exist distinct \(\alpha, \beta \in C\) and an elementary embedding \(j \colon \mathcal{M}_\alpha \preceq \mathcal{M}_\beta\). Since \(j(\langle \alpha, R \rangle) = \langle \beta, R \rangle\), we have \(j(\alpha) = \beta \neq \alpha\) and \(j(R) = R\). Because every elementary embedding between transitive sets satisfies \(j(\eta) \ge \eta\) for all ordinals \(\eta\) (otherwise the least \(\eta\) with \(j(\eta) < \eta\) satisfies \(j(j(\eta)) < j(\eta)\)), it follows that \(\alpha < \beta\). Furthermore, \(j|_{(\xi+1)}\) is an endomorphism of the rigid graph \((\xi + 1, R)\), so \(j|_{(\xi+1)} = \id_{\xi+1}\). Hence \(\kappa := \crit(j)\) satisfies \(\xi < \kappa \le \alpha\).
+
+We claim that \(\kappa \in C\). Suppose not. If \(C \cap \kappa = \emptyset\), let \(\delta := \min(C \cap (\alpha + 1))\); if \(C \cap \kappa \neq \emptyset\), let \(\gamma := \sup(C \cap \kappa) < \kappa\) (as \(C\) is closed and \(\kappa \notin C\)) and let \(\delta := \min((C \cap (\alpha + 1)) \setminus (\gamma + 1))\). In either case \(\kappa < \delta \le \alpha\) (as \(\alpha \in C\) and \(\kappa \notin C\)), and \(\delta\) is definable in \(\mathcal{M}_\alpha\) from the predicate \(C \cap (\alpha + 1)\) and (in the second case) the parameter \(\gamma < \kappa\) fixed by \(j\). By elementarity of \(j\), \(j(\delta) = \delta\). Since \(\delta + 2 \le \alpha + 2 < \lambda_\alpha\), the restriction \(j|_{V_{\delta+2}} \colon V_{\delta+2} \preceq V_{\delta+2}\) is a nontrivial elementary self-embedding with critical point \(\kappa < \delta\). Setting \(\theta := \sup_{n < \omega} j^n(\kappa) \le \delta\), we have \(j(\theta) = \theta\) and \(j|_{V_{\theta+2}} \colon V_{\theta+2} \preceq V_{\theta+2}\), contradicting Kunen's inconsistency theorem \cite{Kunen1971} (cf.\ \cite[Thm.~17.7]{Jech2003}).
+
+Thus \(\kappa \in C \cap (\alpha + 1)\). By elementarity of \(j\), \(j(\kappa) \in C \cap (\beta + 1) \subseteq C\). Since \(\xi < \kappa < j(\kappa) \in C\), the definition of \(C\) gives \(F(\kappa) < j(\kappa)\). Also \(\kappa \le \alpha < \lambda_\alpha \in C\), so \(F(\kappa) < \lambda_\alpha\). Because \(F(\kappa) < \lambda_\alpha\) and \(\lambda_\alpha\) is a limit ordinal, \(V_{F(\kappa)} \in V_{\lambda_\alpha}\) and \(S \cap V_{F(\kappa)}\) is definable in \(\mathcal{M}_\alpha\) from \(F(\kappa)\) and the predicate \(S \cap V_{\lambda_\alpha}\). Restricting \(j\) therefore yields an elementary embedding
+\[
+  j|_{V_{F(\kappa)}} \colon \langle V_{F(\kappa)}, \in, S \cap V_{F(\kappa)} \rangle \preceq \langle V_{j(F(\kappa))}, \in, S \cap V_{j(F(\kappa))} \rangle
+\]
+with \(\crit(j|_{V_{F(\kappa)}}) = \kappa\) and \(j(\kappa) > F(\kappa)\), contradicting the definition of \(F(\kappa)\).
+
+Finally, applying \(S\)-extendibility of \(\kappa\) at \(\lambda = \kappa + 2\) yields \(j \colon V_{\kappa+2} \preceq V_\mu\) with \(\crit(j) = \kappa\), so \(U := \{ Z \subseteq \kappa : \kappa \in j(Z) \}\) is a nonprincipal \(\kappa\)-complete ultrafilter on \(\kappa\); hence \(\kappa\) is measurable and therefore strongly inaccessible.
+\end{proof}
+
+\begin{proposition}[Positive direction for arbitrary accessible ambient categories]
+\label{prop:pos-acc}
+\begin{enumerate}[label=(\arabic*)]
+\item In \(\GBC + \text{Class-}\VP\), for every accessible category \(\mathcal{K}\) and every reflective full subcategory \(\mathcal{A} \subseteq \mathcal{K}\), \(\overline{\mathcal{A}}\) is a small-orthogonality class in \(\mathcal{K}\); hence \(\mathcal{A}\) is accessible and the inclusion \(\mathcal{A} \hookrightarrow \mathcal{K}\) is accessible.
+\item In \(\ZFC + \VP_{\mathrm{def}}\), the same conclusion holds for every definable accessible category \(\mathcal{K}\) and every definable reflective full subcategory \(\mathcal{A} \subseteq \mathcal{K}\). Moreover, if \(\mathcal{K}\) is an accessible category of structures, then \(\mathcal{A}\) is accessible and accessibly embedded already in \(\ZFC\) when the class of \(L\)-equivalences is \(\mathbf{\Sigma}_1\)-definable, under a proper class of supercompact cardinals when the class of \(L\)-equivalences is \(\mathbf{\Sigma}_2\)-definable, and under a proper class of \(C^{(n)}\)-extendible cardinals (\(n \ge 2\)) when \(\overline{\mathcal{A}}\) is \(\mathbf{\Sigma}_{n+1}\)-definable.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) Let \(\mathcal{K}\) be \(\lambda\)-accessible and let \(\mathcal{A} \subseteq \mathcal{K}\) be reflective with replete closure \(\overline{\mathcal{A}}\) and \(L\)-equivalences \(\Sigma = {}^\perp(\overline{\mathcal{A}}) \subseteq \Ar(\mathcal{K})\) (Lemma~\ref{lem:replete-orthog}(3)). By the restricted Yoneda embedding into \(\Set^{\mathcal{K}_\lambda^{\mathrm{op}}}\) followed by the relational coding of presheaves \cite[Thm.~8.1]{BCMR2015}, \(\mathcal{K}\) admits a full embedding into a category \(\Str(\Sigma_0)\) of many-sorted relational structures (for a small finitary signature \(\Sigma_0\)) preserving \(\lambda\)-filtered colimits. Applying \cite[Lem.~4.2]{BCMR2015} to \(\Ar(\Str(\Sigma_0))\), the arrow category \(\mathcal{E} := \Ar(\mathcal{K})\) admits a full embedding into \(\Str(\Sigma_1)\) (for a small finitary signature \(\Sigma_1\)) preserving \(\lambda\)-filtered colimits; moreover \(\mathcal{E}\) is \(\lambda\)-accessible (since \(\lambda\)-filtered colimits in \(\Ar(\mathcal{K})\) are computed pointwise and every arrow in \(\mathcal{K}\) is a \(\lambda\)-filtered colimit of arrows between \(\lambda\)-presentable objects, cf.\ \cite[Thm.~8.1, Lem.~4.2]{BCMR2015}). Identify \(\mathcal{E}\) with its replete image in \(\Str(\Sigma_1)\) and let \(S \subseteq \mathcal{E}\) be the replete image of \(\Sigma\).
+
+Choose an ordinal \(\xi\) such that \(\lambda, \Sigma_1, \mathcal{E}_\lambda \in V_\xi\). By Lemma~\ref{lem:class-S-ext}, there exists an \(S\)-extendible (hence strongly inaccessible) cardinal \(\kappa > \xi\). Since \(\kappa\) is strongly inaccessible and \(\kappa > \lambda\), we have \(\theta^{<\lambda} < \kappa\) for every cardinal \(\theta < \kappa\), so Lemma~\ref{lem:sharply-larger}(1)--(2) applies directly to \(\kappa\) and shows that \(\kappa \triangleright \lambda\) and \(\mathcal{E}\) is \(\kappa\)-accessible.
+
+We verify two standard facts (cf.\ \cite[Lem.~8.4]{BCMR2015}):
+\begin{itemize}
+\item Every \(P \in \mathcal{E}_\kappa\) has underlying cardinality \(< \kappa\) (hence is isomorphic to a structure in \(V_\kappa = H(\kappa)\)): by Lemma~\ref{lem:sharply-larger}(2), \(P\) is a retract of a \(\lambda\)-directed colimit of \(< \kappa\) objects of \(\mathcal{E}_\lambda \subseteq V_\kappa\), and since \(\mathcal{E} \hookrightarrow \Str(\Sigma_1)\) preserves \(\lambda\)-filtered colimits and \(\kappa\) is regular, the underlying set of \(P\) has size \(< \kappa\).
+\item Conversely, every \(X \in \mathcal{E} \cap V_\kappa\) is \(\kappa\)-presentable in \(\mathcal{E}\): write \(X = \colim_{i \in I} P_i\) as a \(\kappa\)-directed colimit in \(\mathcal{E}\) (hence also in \(\Str(\Sigma_1)\)) with \(P_i \in \mathcal{E}_\kappa\). Since \(X \in V_\kappa\) and \(\kappa\) is strongly inaccessible, \(|X| < \kappa\) and \(|\Sigma_1| \cdot |X|^{<\omega} < \kappa\). Lifting all \(< \kappa\) elements of \(X\) to a single stage \(i_0 \in I\) defines a sorted function \(s_0 \colon X \to P_{i_0}\) splitting \(\iota_{i_0} \colon P_{i_0} \to X\); then for each of the \(< \kappa\) relation/operation instances on \(X\), advancing to a single upper bound \(j \ge i_0\) in the \(\kappa\)-directed poset \(I\) yields a \(\Sigma_1\)-homomorphism \(s \colon X \to P_j\) with \(\iota_j \circ s = \id_X\). Thus \(X\) is a retract of \(P_j \in \mathcal{E}_\kappa\), so \(X\) is \(\kappa\)-presentable in \(\mathcal{E}\).
+\end{itemize}
+Choose \(\mathcal{E}_\kappa \subseteq V_\kappa\) and let \(\mathcal{D} := S \cap \mathcal{E}_\kappa \subseteq \mathcal{E}_\kappa\) (a small set).
+
+Fix any \(Y \in S\) and any morphism \(g \colon A \to Y\) with \(A \in \mathcal{E}_\kappa \subseteq V_\kappa\). Pick a limit ordinal \(\eta > \max(\kappa, \rank(Y) + 2)\). By \(S\)-extendibility of \(\kappa\), there exist a limit ordinal \(\mu > \eta\) and an elementary embedding \(j \colon \langle V_\eta, \in, S \cap V_\eta \rangle \preceq \langle V_\mu, \in, S \cap V_\mu \rangle\) with \(\crit(j) = \kappa\) and \(j(\kappa) > \eta\). Since \(A, \Sigma_1 \in V_\kappa\), we have \(j(A) = A\), \(j|_A = \id_A\), and \(j(\Sigma_1) = \Sigma_1\). Also \(Y \in S \cap V_\eta \subseteq S \cap V_{j(\kappa)}\), and \(e := j|_Y \colon Y \to j(Y)\) is a \(\Sigma_1\)-homomorphism in \(V_\mu\) satisfying \(e \circ g = j(g)\). Thus \(\langle V_\mu, \in, S \cap V_\mu \rangle\) satisfies
+\[
+  \exists X \in S \cap V_{j(\kappa)}\,\exists f \colon j(A) \to X\,\exists e \colon X \to j(Y)\,(f, e \text{ are }\Sigma_1\text{-homomorphisms and } e \circ f = j(g)).
+\]
+By elementarity of \(j\), \(\langle V_\eta, \in, S \cap V_\eta \rangle\) satisfies the corresponding statement at \(\kappa\): there exist \(X \in S \cap V_\kappa\) and \(\Sigma_1\)-homomorphisms \(f \colon A \to X\) and \(e \colon X \to Y\) with \(e \circ f = g\). Since \(\mathcal{E} \subseteq \Str(\Sigma_1)\) is full and \(S \cap V_\kappa\) consists of \(\kappa\)-presentable objects of \(\mathcal{E}\), replacing \(X\) by its isomorphic copy in \(\mathcal{D} = S \cap \mathcal{E}_\kappa\) shows that \((A, g)\) admits a morphism into \((\mathcal{D} \downarrow Y)\) inside \((\mathcal{E}_\kappa \downarrow Y)\).
+
+By the cofinality criterion used in Theorem~\ref{thm:zfc-equiv}, \((\mathcal{D} \downarrow Y)\) is \(\kappa\)-filtered and cofinal in \((\mathcal{E}_\kappa \downarrow Y)\), so \(Y = \colim_{(X, e) \in (\mathcal{D} \downarrow Y)} X\) in \(\mathcal{E} = \Ar(\mathcal{K})\). Now let \(Z \in \mathcal{D}^\perp\) and let \(Y = (u \colon U \to W)\) be any arrow in \(\Sigma\). Writing \(u = \colim_{k \in (\mathcal{D} \downarrow Y)} (d_k \colon U_k \to W_k)\) as a \(\kappa\)-filtered colimit in \(\Ar(\mathcal{K})\) (computed pointwise in \(\mathcal{K}\), since \(\mathcal{K}\) has \(\kappa\)-filtered colimits), we obtain \cite[Lem.~9.1]{BCMR2015}:
+\[
+  \Hom_{\mathcal{K}}(W, Z)
+  \cong \lim_k \Hom_{\mathcal{K}}(W_k, Z)
+  \xrightarrow{\;\sim\;} \lim_k \Hom_{\mathcal{K}}(U_k, Z)
+  \cong \Hom_{\mathcal{K}}(U, Z),
+\]
+so \(Z \in \Sigma^\perp = \overline{\mathcal{A}}\). Hence \(\overline{\mathcal{A}} = \mathcal{D}^\perp\) is a small-orthogonality class in \(\mathcal{K}\). By Proposition~\ref{prop:small-orthog-acc}, \(\overline{\mathcal{A}}\) (and hence \(\mathcal{A}\)) is accessible and accessibly embedded in \(\mathcal{K}\).
+
+(2) In \(\ZFC\), let \(\mathcal{K}\) be a definable \(\lambda\)-accessible category and \(\mathcal{A} \subseteq \mathcal{K}\) a definable reflective full subcategory. The full \(\lambda\)-accessible embedding \(E \colon \mathcal{K} \hookrightarrow \Str(\Sigma_0)\) of \cite[Thm.~8.1]{BCMR2015} is first-order definable from the set parameter \(\mathcal{K}_\lambda\), so the replete image \(E(\overline{\mathcal{A}})\) is a first-order definable reflective full subcategory of the accessible category of structures \(E(\mathcal{K})\). Under \(\VP_{\mathrm{def}}\), there is a proper class of \(C^{(n)}\)-extendible cardinals for every \(n < \omega\) by \cite[Cor.~7.9]{BCMR2015}, so \cite[Thm.~9.4(2)]{BCMR2015} produces a small set \(\mathcal{D} \subseteq \Mor(\mathcal{K})\) with \(\overline{\mathcal{A}} = \mathcal{D}^\perp\). Under the sharper complexity assumptions when \(\mathcal{K}\) is already an accessible category of structures, \cite[Thm.~9.4 and Cor.~9.5]{BCMR2015} directly give \(\overline{\mathcal{A}} = \mathcal{D}^\perp\) for a small set \(\mathcal{D}\). In every case, Proposition~\ref{prop:small-orthog-acc} concludes that \(\mathcal{A}\) is accessible and accessibly embedded in \(\mathcal{K}\).
+\end{proof}
+
+Next we establish the exact bridge between accessibility of torsion-free classes and single generation of torsion classes in \(\Ab\).
+
+\begin{proposition}[Torsion-free accessibility equals single generation]
+\label{prop:tf-sg}
+Work in \(\ZFC\). Let \(\mathcal{T} \subseteq \Ab\) be a torsion class and let \(\mathcal{F} := \mathcal{T}^{\perp_0}\) be the associated torsion-free class.
+\begin{enumerate}[label=(\arabic*)]
+\item \(\mathcal{F}\) is an epireflective, limit-closed full subcategory of \(\Ab\), with reflector \(L(A) = A / t(A)\), where \(t(A) := \sum \{ B \le A : B \in \mathcal{T} \} \in \mathcal{T}\). Moreover, \(\mathcal{T} = {}^{\perp_0}\mathcal{F}\).
+\item For any class \(\mathcal{G} \subseteq \Ab\), \(\mathcal{G}^{\perp_0}\) is the torsion-free class associated with the torsion class \(\mathcal{T} = T(\mathcal{G}) = {}^{\perp_0}(\mathcal{G}^{\perp_0})\).
+\item \(\mathcal{F}\) is accessible if and only if \(\mathcal{T}\) is singly generated (equivalently, there exists a regular uncountable cardinal \(\lambda\) such that every \(T \in \mathcal{T}\) is the union of its subgroups in \(\mathcal{T}\) of cardinality \(< \lambda\)).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) For any \(A \in \Ab\), \(\{B \le A : B \in \mathcal{T}\}\) is a set, so \(t(A)\) is a homomorphic image of \(\bigoplus_{B \le A,\, B \in \mathcal{T}} B\), hence \(t(A) \in \mathcal{T}\). To see \(A / t(A) \in \mathcal{F}\), let \(f \colon T \to A / t(A)\) with \(T \in \mathcal{T}\) and let \(H \le A\) be the preimage of \(\operatorname{im}(f)\) under the quotient \(\eta_A \colon A \twoheadrightarrow A / t(A)\). Then \(0 \to t(A) \to H \to \operatorname{im}(f) \to 0\) is exact with \(t(A) \in \mathcal{T}\) and \(\operatorname{im}(f) \in \mathcal{T}\) (as a homomorphic image of \(T\)), so \(H \in \mathcal{T}\) by extension closure; hence \(H \le t(A)\) and \(f = 0\). For any \(F \in \mathcal{F}\), every homomorphism \(g \colon A \to F\) kills \(t(A) \in \mathcal{T}\), hence factors uniquely through the surjection \(\eta_A \colon A \twoheadrightarrow A / t(A)\). Thus \(\mathcal{F}\) is epireflective (and limit-closed by Lemma~\ref{lem:replete-orthog}(2)). Clearly \(\mathcal{T} \subseteq {}^{\perp_0}\mathcal{F}\); conversely, if \(A \in {}^{\perp_0}\mathcal{F}\), then \(\eta_A \colon A \to A/t(A) \in \mathcal{F}\) must be zero, so \(A = t(A) \in \mathcal{T}\).
+
+(2) Clearly \(T(\mathcal{G}) \subseteq {}^{\perp_0}(\mathcal{G}^{\perp_0})\), since \({}^{\perp_0}(\mathcal{G}^{\perp_0})\) is a torsion class containing \(\mathcal{G}\). Applying (1) to the torsion class \(T(\mathcal{G})\) gives for every \(A \in {}^{\perp_0}(\mathcal{G}^{\perp_0})\) a surjection \(A \twoheadrightarrow A / t_{T(\mathcal{G})}(A) \in T(\mathcal{G})^{\perp_0} \subseteq \mathcal{G}^{\perp_0}\), which must be zero; hence \(A = t_{T(\mathcal{G})}(A) \in T(\mathcal{G})\). Thus \(T(\mathcal{G}) = {}^{\perp_0}(\mathcal{G}^{\perp_0})\), and \(\mathcal{G}^{\perp_0} = T(\mathcal{G})^{\perp_0}\).
+
+(3) Suppose first that \(\mathcal{F}\) is accessible. By Theorem~\ref{thm:zfc-equiv}(2), the inclusion \(I \colon \mathcal{F} \hookrightarrow \Ab\) preserves \(\lambda\)-directed colimits for some regular cardinal \(\lambda\); increasing \(\lambda\) if necessary, assume \(\lambda \ge \aleph_1\). Since \(L \colon \Ab \to \mathcal{F}\) is a left adjoint, \(L\) preserves all colimits, so \(I \circ L \colon \Ab \to \Ab\) preserves \(\lambda\)-directed colimits. For any \(\lambda\)-directed diagram \((A_i)_{i \in D}\) in \(\Ab\) with colimit \(A = \colim_i A_i\), applying \(\colim_i\) to the natural short exact sequences \(0 \to t(A_i) \to A_i \xrightarrow{\eta_{A_i}} I(L(A_i)) \to 0\) (using exactness of directed colimits in \(\Ab\)) gives an exact sequence
+\[
+  0 \to \colim_i t(A_i) \to A \xrightarrow{\colim_i \eta_{A_i}} \colim_i I(L(A_i)) \to 0.
+\]
+By naturality of \(\eta\), \(\eta_A = \psi \circ (\colim_i \eta_{A_i})\) where \(\psi \colon \colim_i I(L(A_i)) \xrightarrow{\sim} I(L(A))\) is the canonical isomorphism. Hence \(t(A) = \ker(\eta_A) = \ker(\colim_i \eta_{A_i}) = \colim_i t(A_i)\).
+
+Now let \(T \in \mathcal{T}\). Because \(\lambda \ge \aleph_1\) is regular, the poset \(\mathcal{P}_{<\lambda}(T)\) of all subgroups \(B \le T\) of cardinality \(< \lambda\) is \(\lambda\)-directed (the subgroup generated by fewer than \(\lambda\) subgroups of size \(< \lambda\) has size \(< \lambda\)) and \(T = \colim_{B \in \mathcal{P}_{<\lambda}(T)} B\). Since \(T \in \mathcal{T}\), we have \(t(T) = T\), so
+\[
+  T = t(T) = \colim_{B \in \mathcal{P}_{<\lambda}(T)} t(B) = \bigcup_{B \in \mathcal{P}_{<\lambda}(T)} t(B),
+\]
+where each \(t(B) \le B\) lies in \(\mathcal{T}\) and satisfies \(|t(B)| \le |B| < \lambda\). Letting \(\mathcal{S}\) be a set of representatives of the isomorphism classes of groups in \(\mathcal{T}\) of cardinality \(< \lambda\) and setting \(S := \bigoplus_{C \in \mathcal{S}} C \in \mathcal{T}\), every \(T \in \mathcal{T}\) is a homomorphic image of a direct sum of copies of \(S\), so \(\mathcal{T} = T(\{S\})\) is singly generated.
+
+Conversely, suppose \(\mathcal{T} = T(\{S\})\) for a single group \(S \in \mathcal{T}\). By (2) applied to \(\mathcal{G} = \{S\}\), \(\mathcal{F} = T(\{S\})^{\perp_0} = \{S\}^{\perp_0}\). An abelian group \(F\) satisfies \(\Hom_{\Ab}(S, F) = 0\) if and only if the zero morphism \(S \to 0\) induces a bijection \(\Hom_{\Ab}(0, F) \to \Hom_{\Ab}(S, F)\), i.e., \(\mathcal{F} = \{S \to 0\}^\perp\). Thus \(\mathcal{F}\) is a small-orthogonality class in \(\Ab\), hence accessible by Proposition~\ref{prop:small-orthog-acc}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:vp-equiv}]
+We prove both parts (a) and (b) simultaneously, tracking definability and avoiding Global Choice in part~(b).
+
+(i) \(\Rightarrow\) (ii): Proved in Proposition~\ref{prop:pos-acc}(1) for \(\GBC\) and Proposition~\ref{prop:pos-acc}(2) for \(\ZFC\).
+
+(ii) \(\Rightarrow\) (iii) \(\Rightarrow\) (iv): Immediate, since every locally presentable category is accessible and \(\Ab\) is locally finitely presentable (and definable in \(\ZFC\)).
+
+(iv) \(\Rightarrow\) (v): Immediate from Proposition~\ref{prop:tf-sg}(1) (if \(\mathcal{T}\) is definable with parameter \(p\), then \(\mathcal{F} = \mathcal{T}^{\perp_0}\) is definable with parameter \(p\)).
+
+(v) \(\Rightarrow\) (vi): Proved in Proposition~\ref{prop:tf-sg}(3).
+
+(vi) \(\Rightarrow\) (i): We follow Cox \cite[\S3]{Cox2025} using Prze\'zdziecki's functor \cite[Thm.~3.14]{Przezdziecki2014}, formulating the transfinite torsion hierarchy canonically via bounded-cardinality sets so that no Global Choice is needed. Suppose \(\VP\) fails (in \(\GBC\), or \(\VP_{\mathrm{def}}\) fails in \(\ZFC\)): there is a proper class (respectively, first-order definable proper class with parameter \(p\)) \(\mathcal{X}\) of graphs such that \(\Hom_{\Graph}(X, Y) = \emptyset\) for all distinct \(X, Y \in \mathcal{X}\). Let \(G \colon \Graph \to \Ab\) be Prze\'zdziecki's functor \cite[Def.~3.1, Thm.~3.14]{Przezdziecki2014}, which is defined in \(\ZFC\) from a single set parameter \((\Gamma, \mathbb{A})\) of cardinality \(2^{\aleph_0}\) and satisfies
+\[
+  \Hom_{\Ab}(GX, GY) \cong \Z^{(\Hom_{\Graph}(X, Y))}
+\]
+for all graphs \(X, Y\). Set \(\mathcal{G} := \{ GX : X \in \mathcal{X} \}\). Then \(\mathcal{G}\) is definable from \((p, \Gamma, \mathbb{A})\) in the \(\ZFC\) case; for every \(X \in \mathcal{X}\), \(\id_X \in \Hom_{\Graph}(X, X)\) implies \(\Hom_{\Ab}(GX, GX) \neq 0\) and hence \(GX \neq 0\); and for distinct \(X, Y \in \mathcal{X}\), \(\Hom_{\Ab}(GX, GY) = 0\) (in particular \(GX \not\cong GY\), so \(\mathcal{G}\) is a proper class of pairwise non-isomorphic nonzero abelian groups).
+
+Let \(\mathcal{T} := T(\mathcal{G}) = {}^{\perp_0}(\mathcal{G}^{\perp_0})\) (by Proposition~\ref{prop:tf-sg}(2), \(\mathcal{G}^{\perp_0}\) and \(\mathcal{T}\) are definable from \((p, \Gamma, \mathbb{A})\) in \(\ZFC\)). We prove that \(\mathcal{T}\) is not singly generated. For any set \(\mathcal{C}\) of abelian groups and any ordinal \(\alpha\), let \(D_{\le \alpha}(\mathcal{C})\) denote the class of direct sums of families from \(\mathcal{C}\) indexed by subsets of \(\alpha\), let \(E(-)\) denote closure under finite iterated extensions, and let \(I(-)\) denote closure under homomorphic images. Define a sequence of sets \((T^{\mathcal{G}}_\alpha)_{\alpha \in \Ord}\) canonically by transfinite recursion (without class choice):
+\begin{itemize}
+\item \(T^{\mathcal{G}}_0 := \emptyset\);
+\item given \(T^{\mathcal{G}}_\alpha\), set \(U_\alpha := T^{\mathcal{G}}_\alpha \cup (V_{\alpha+1} \cap \mathcal{G})\) and \(\kappa_\alpha := \max\bigl(\aleph_0, |\alpha|, \sup_{C \in U_\alpha} |C|\bigr)\), and let \(T^{\mathcal{G}}_{\alpha+1}\) be the union of \(U_\alpha\) with the set of all abelian groups whose underlying set is a cardinal \(\le \kappa_\alpha\) and which belong to \(I(E(D_{\le \alpha}(U_\alpha)))\);
+\item at limit ordinals \(\gamma\), set \(T^{\mathcal{G}}_\gamma := \bigcup_{\alpha < \gamma} T^{\mathcal{G}}_\alpha\).
+\end{itemize}
+Every member of \(I(E(D_{\le \alpha}(U_\alpha)))\) has cardinality \(\le \kappa_\alpha\), hence is isomorphic to a member of \(T^{\mathcal{G}}_{\alpha+1}\). By transfinite induction, \(T^{\mathcal{G}}_\alpha \subseteq \mathcal{T}\) for every \(\alpha\), and \(V_\alpha \cap \mathcal{G} \subseteq T^{\mathcal{G}}_\alpha\) for every \(\alpha\). Let \(\widetilde{T}^{\mathcal{G}}_\infty\) be the isomorphism closure of \(\bigcup_{\alpha \in \Ord} T^{\mathcal{G}}_\alpha\). By Replacement, any set-sized family in \(\widetilde{T}^{\mathcal{G}}_\infty\) has isomorphic copies inside \(T^{\mathcal{G}}_\alpha\) for a single ordinal \(\alpha\) at least as large as the index set, so \(\widetilde{T}^{\mathcal{G}}_\infty\) is closed under set-indexed direct sums, extensions, and homomorphic images, and contains \(\mathcal{G}\). Therefore \(\widetilde{T}^{\mathcal{G}}_\infty = T(\mathcal{G}) = \mathcal{T}\).
+
+Suppose toward a contradiction that \(\mathcal{T} = T(\{S\})\) for a single group \(S \in \mathcal{T}\). Choose \(\gamma^* \in \Ord\) such that \(S\) is isomorphic to a group in \(T^{\mathcal{G}}_{\gamma^*}\). Then \(T(T^{\mathcal{G}}_{\gamma^*}) = T(\mathcal{G})\). Since \(\mathcal{G}\) is a proper class of pairwise non-isomorphic groups and \(T^{\mathcal{G}}_{\gamma^*}\) is a set, fix \(H \in \mathcal{G}\) not isomorphic to any member of \(T^{\mathcal{G}}_{\gamma^*}\). For every \(\alpha\) with \(\alpha + 1 \le \gamma^*\), we have \(V_{\alpha+1} \cap \mathcal{G} \subseteq V_{\gamma^*} \cap \mathcal{G} \subseteq T^{\mathcal{G}}_{\gamma^*}\), so \(H \notin V_{\alpha+1} \cap \mathcal{G}\); by rigidity of \(\mathcal{G}\), every \(K \in V_{\alpha+1} \cap \mathcal{G}\) satisfies \(\Hom_{\Ab}(K, H) = 0\), i.e., \(V_{\alpha+1} \cap \mathcal{G} \subseteq {}^{\perp_0}H\). Since \({}^{\perp_0}H\) is a torsion class (hence closed under isomorphism, direct sums, extensions, and homomorphic images), induction on \(\alpha \le \gamma^*\) yields \(T^{\mathcal{G}}_\alpha \subseteq {}^{\perp_0}H\) for all \(\alpha \le \gamma^*\). In particular \(T^{\mathcal{G}}_{\gamma^*} \subseteq {}^{\perp_0}H\), whence by minimality of torsion closure
+\[
+  0 \neq H \in \mathcal{G} \subseteq T(\mathcal{G}) = T(T^{\mathcal{G}}_{\gamma^*}) \subseteq {}^{\perp_0}H,
+\]
+contradicting \(\id_H \in \Hom_{\Ab}(H, H) \setminus \{0\}\). Thus \(\mathcal{T}\) is not singly generated, contradicting (vi).
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:indep}]
+Parts~(1) and~(2) follow immediately from Theorem~\ref{thm:torsionless}(4) and Theorem~\ref{thm:vp-equiv}. For part~(3), in any model of \(\GBC + \WVP + \neg\VP\) (such as \(\langle V_{\kappa+1}, \in \rangle\) for the least supercompact cardinal \(\kappa\) by Wilson \cite[Thm.~1.2]{Wilson2020}, where \(\WVP\) holds and there is no supercompact cardinal, whereas \(\VP\) implies the existence of a supercompact cardinal by \cite[Thm.~6.9]{SolReiKan1978} or \cite[Cor.~6.4]{BCMR2015}), the failure of \(\VP\) supplies via the proof of Theorem~\ref{thm:vp-equiv} a discrete proper class \(\mathcal{X}\) of graphs and its image \(\mathcal{G} = \{ GX : X \in \mathcal{X} \}\) in \(\Ab\) for which \(\mathcal{G}^{\perp_0}\) is a reflective, limit-closed, non-accessible full subcategory of \(\Ab\). In the first-order part \(\langle V_\kappa, \in \rangle\), definable \(\WVP\) holds (every definable class in \(V_\kappa\) lies in \(V_{\kappa+1}\)) while \(\VP_{\mathrm{def}}\) fails because \(V_\kappa\) has no supercompact cardinal \cite[Cor.~6.4]{BCMR2015}, so Theorem~\ref{thm:vp-equiv}(b) yields a definable reflective, limit-closed, non-accessible full subcategory \(\mathcal{G}^{\perp_0} \subseteq \Ab\) in \(V_\kappa\).
+\end{proof}
+
+\section{Torsionless abelian groups and the \texorpdfstring{\(\omega_1\)}{omega1}-strongly compact threshold}
+\label{sec:torsionless}
+
+To make the proof of Theorem~\ref{thm:torsionless} self-contained in \(\ZFC\) without relying on paywalled references for Specker's theorem \cite{Specker1950} or \L o\'s's theorem, we begin with an elementary proof of the slenderness of \(\Z\).
+
+\begin{lemma}[Slenderness of \(\Z\)]
+\label{lem:specker}
+Work in \(\ZFC\). Let \(e_n \in \Z^\omega\) denote the \(n\)-th standard basis vector. For every group homomorphism \(\psi \colon \Z^\omega \to \Z\):
+\begin{enumerate}[label=(\arabic*)]
+\item If \(\psi(e_n) = 0\) for all \(n < \omega\), then \(\psi = 0\).
+\item \(\psi(e_n) = 0\) for all but finitely many \(n < \omega\).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) Let \(a = (a_0, a_1, \dots) \in \Z^\omega\). For each \(n < \omega\), since \(\gcd(2^n, 3^n) = 1\), choose integers \(u_n, v_n \in \Z\) with \(a_n = 2^n u_n + 3^n v_n\), and set \(u := (2^n u_n)_{n < \omega}\) and \(v := (3^n v_n)_{n < \omega}\), so \(a = u + v\). For every \(k \ge 1\), write \(u = u_{<k} + 2^k w^{(k)}\) where \(u_{<k} \in \Z^{(\omega)} = \bigoplus_{n < \omega} \Z e_n\) and \(w^{(k)} = (0, \dots, 0, u_k, 2u_{k+1}, 2^2 u_{k+2}, \dots) \in \Z^\omega\). Because \(\psi\) vanishes on \(\Z^{(\omega)}\), we obtain \(\psi(u) = 2^k \psi(w^{(k)}) \in 2^k \Z\) for all \(k \ge 1\), whence \(\psi(u) = 0\). By the same argument with \(3^k\), \(\psi(v) \in \bigcap_{k \ge 1} 3^k \Z = \{0\}\), so \(\psi(a) = \psi(u) + \psi(v) = 0\).
+
+(2) Suppose toward a contradiction that \(\psi(e_n) \neq 0\) for infinitely many \(n\); restricting to a subsequence \(\Z^\omega \hookrightarrow \Z^\omega\), we may assume \(a_n := \psi(e_n) \neq 0\) for every \(n < \omega\). Enumerate \(\Z = \{z_0, z_1, z_2, \dots\}\). Inductively choose positive integers \(1 = q_0 \mid q_1 \mid q_2 \mid \dots\) and \(\epsilon_n \in \{0, 1\}\) as follows: set \(s_0 := 0\) and \(q_0 := 1\). Given \(s_n = \sum_{k=0}^{n-1} \epsilon_k q_k a_k\) and \(q_n > 0\), since \(q_n a_n \neq 0\) the integers \(s_n\) and \(s_n + q_n a_n\) are distinct, so choose \(\epsilon_n \in \{0, 1\}\) with \(s_{n+1} := s_n + \epsilon_n q_n a_n \neq z_n\); then choose a positive multiple \(q_{n+1}\) of \(q_n\) strictly greater than \(|s_{n+1} - z_n|\), so that \(s_{n+1} \not\equiv z_n \pmod{q_{n+1}}\). Define \(c := (\epsilon_0 q_0, \epsilon_1 q_1, \dots) \in \Z^\omega\). For every \(n < \omega\), since \(q_{n+1} \mid q_m\) for all \(m \ge n + 1\), we have \(c = \sum_{k=0}^n \epsilon_k q_k e_k + q_{n+1} w^{(n+1)}\) for some \(w^{(n+1)} \in \Z^\omega\), whence
+\[
+  \psi(c) = s_{n+1} + q_{n+1} \psi(w^{(n+1)}) \equiv s_{n+1} \not\equiv z_n \pmod{q_{n+1}}.
+\]
+Hence \(\psi(c) \neq z_n\) for every \(n < \omega\), contradicting \(\psi(c) \in \Z\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:torsionless}]
+(1) For \(\mathcal{F}_{\Z} = ({}^{\perp_0}\Z)^{\perp_0}\), epireflectivity and limit-closure follow from Proposition~\ref{prop:tf-sg}(1) since \({}^{\perp_0}\Z\) is a torsion class. For \(\mathcal{T}_0\), set \(K(A) := \bigcap_{f \in \Hom_{\Ab}(A, \Z)} \ker(f)\) and \(L_0(A) := A / K(A)\) for every \(A \in \Ab\). The canonical evaluation map \(A / K(A) \to \Z^{\Hom_{\Ab}(A, \Z)}\) is injective, so \(L_0(A) \in \mathcal{T}_0\). For any \(B \in \mathcal{T}_0\) (choose an embedding \(B \hookrightarrow \Z^I\)) and any homomorphism \(g \colon A \to B\), each coordinate projection \(\pi_i \circ g \colon A \to \Z\) vanishes on \(K(A)\), so \(g(K(A)) = 0\) and \(g\) factors uniquely through the surjection \(A \twoheadrightarrow L_0(A)\). Thus \(\mathcal{T}_0\) is epireflective, hence limit-closed by Lemma~\ref{lem:replete-orthog}(2).
+
+(2) Let \(\lambda\) be a regular uncountable cardinal.
+
+(\(\Leftarrow\)) Assume \(\lambda\) is \(\omega_1\)-strongly compact, and let \((A_i)_{i \in D}\) be a \(\lambda\)-directed diagram in \(\mathcal{T}_0\) with colimit \(A = \colim^{\Ab}_{i \in D} A_i\) and cocone maps \(\iota_i \colon A_i \to A\). Let \(x \in A \setminus \{0\}\), and choose \(i_0 \in D\) and \(x_{i_0} \in A_{i_0}\) with \(\iota_{i_0}(x_{i_0}) = x\). For every \(i \ge i_0\) in \(D\), write \(x_i := \phi_{i_0, i}(x_{i_0}) \in A_i\); then \(x_i \neq 0\) (since \(\iota_i(x_i) = x \neq 0\)), and because \(A_i \in \mathcal{T}_0\) we may choose a homomorphism \(f_i \colon A_i \to \Z\) with \(f_i(x_i) \neq 0\). The family \(\{ \{j \in D : j \ge i\} : i \in D \}\) generates a \(\lambda\)-complete filter on \(D\) (because \(D\) is \(\lambda\)-directed), which by \(\omega_1\)-strong compactness of \(\lambda\) extends to an \(\omega_1\)-complete ultrafilter \(U\) on \(D\). Notice that \(\{j \in D : j \ge i_0\} \in U\). For any \(y \in A\), pick \(i_1 \ge i_0\) and \(y_{i_1} \in A_{i_1}\) with \(\iota_{i_1}(y_{i_1}) = y\). On the set \(E_y := \{j \in D : j \ge i_1\} \in U\), the function \(j \mapsto f_j(\phi_{i_1, j}(y_{i_1})) \in \Z\) takes values in the countable set \(\Z\); because \(U\) is \(\omega_1\)-complete, there is a unique integer \(f(y) \in \Z\) such that \(\{j \in E_y : f_j(\phi_{i_1, j}(y_{i_1})) = f(y)\} \in U\). Any two lifts of \(y\) agree above some \(i_2 \ge i_1\), so \(f(y)\) is independent of choices; finite intersection in \(U\) shows \(f \colon A \to \Z\) is a group homomorphism, and \(f(x) \neq 0\) because \(f_j(x_j) \neq 0\) for all \(j \ge i_0\). Since \(x \in A \setminus \{0\}\) was arbitrary, \(A \in \mathcal{T}_0\).
+
+(\(\Rightarrow\)) Conversely, assume \(\mathcal{T}_0\) is closed under \(\lambda\)-directed colimits in \(\Ab\). Let \(\mathcal{U}\) be any \(\lambda\)-complete filter on a set \(X\). Because \(\mathcal{U}\) is closed under intersections of \(< \lambda\) sets, the poset \((\mathcal{U}, \supseteq)\) is \(\lambda\)-directed. For each \(F \in \mathcal{U}\), \(\Z^F \in \mathcal{T}_0\), and for \(F' \subseteq F\) in \(\mathcal{U}\) we have the restriction surjection \(\Z^F \twoheadrightarrow \Z^{F'}\). The colimit in \(\Ab\) of this \(\lambda\)-directed system is the reduced power \(\Z^X / \mathcal{U} = \Z^X / \{ y \in \Z^X : \{ \alpha \in X : y_\alpha = 0 \} \in \mathcal{U} \}\). Since \(\emptyset \notin \mathcal{U}\), the class \([\mathbf{1}]\) of the constant-\(1\) function \(\mathbf{1} \in \Z^X\) is nonzero in \(\Z^X / \mathcal{U}\). By hypothesis \(\Z^X / \mathcal{U} \in \mathcal{T}_0\), so there exists a homomorphism \(\phi \colon \Z^X / \mathcal{U} \to \Z\) with \(\phi([\mathbf{1}]) \neq 0\). Let \(\tilde{\phi} \colon \Z^X \to \Z\) be its composition with \(\Z^X \twoheadrightarrow \Z^X / \mathcal{U}\); then \(\tilde{\phi}(\mathbf{1}) \neq 0\), and \(\tilde{\phi}(y) = 0\) whenever \(\supp(y) \subseteq X \setminus F\) for some \(F \in \mathcal{U}\).
+
+For \(B \subseteq X\), write \(\mathbf{1}_B \in \Z^X\) for the indicator function of \(B\), and define
+\[
+  \mathcal{I} := \{ A \subseteq X : \forall B \subseteq A,\; \tilde{\phi}(\mathbf{1}_B) = 0 \}.
+\]
+Then:
+\begin{enumerate}[label=(\alph*)]
+\item For every \(F \in \mathcal{U}\), \(X \setminus F \in \mathcal{I}\) (every \(B \subseteq X \setminus F\) has \(\supp(\mathbf{1}_B) \subseteq X \setminus F\), so \(\tilde{\phi}(\mathbf{1}_B) = 0\)).
+\item \(X \notin \mathcal{I}\) (since \(\tilde{\phi}(\mathbf{1}_X) = \tilde{\phi}(\mathbf{1}) \neq 0\)), and \(\mathcal{I}\) is downward closed and closed under finite unions.
+\item \(\mathcal{I}\) is closed under countable unions (\(\sigma\)-ideal): let \((A_n)_{n < \omega}\) lie in \(\mathcal{I}\) and \(B \subseteq \bigcup_{n < \omega} A_n\). Setting \(B_n := B \cap (A_n \setminus \bigcup_{m < n} A_m) \subseteq A_n\) yields pairwise disjoint sets with \(B = \bigsqcup_{n < \omega} B_n\). The homomorphism \(\psi \colon \Z^\omega \to \Z\) given by \(\psi(c_0, c_1, \dots) := \tilde{\phi}(\sum_{n < \omega} c_n \mathbf{1}_{B_n})\) satisfies \(\psi(e_n) = \tilde{\phi}(\mathbf{1}_{B_n}) = 0\) for all \(n < \omega\), so \(\psi = 0\) by Lemma~\ref{lem:specker}(1); hence \(\tilde{\phi}(\mathbf{1}_B) = \psi(1, 1, \dots) = 0\).
+\item The Boolean algebra \(\mathcal{P}(X) / \mathcal{I}\) is finite: otherwise, recursively splitting a class with infinitely many classes below it produces pairwise disjoint sets \(D_0, D_1, \dots \subseteq X\) outside \(\mathcal{I}\). Picking \(B_n \subseteq D_n\) with \(\tilde{\phi}(\mathbf{1}_{B_n}) \neq 0\), the homomorphism \(\psi \colon \Z^\omega \to \Z\) given by \(\psi(c) := \tilde{\phi}(\sum_{n < \omega} c_n \mathbf{1}_{B_n})\) satisfies \(\psi(e_n) = \tilde{\phi}(\mathbf{1}_{B_n}) \neq 0\) for every \(n < \omega\), contradicting Lemma~\ref{lem:specker}(2).
+\end{enumerate}
+Since \(\mathcal{P}(X) / \mathcal{I}\) is a finite nonzero Boolean algebra, it has an atom \([A]\) with \(A \subseteq X\) and \(A \notin \mathcal{I}\). Set \(W := \{ Z \subseteq X : A \setminus Z \in \mathcal{I} \}\). Because \(\mathcal{I}\) is a \(\sigma\)-ideal and \([A]\) is an atom of \(\mathcal{P}(X) / \mathcal{I}\), \(W\) is an \(\omega_1\)-complete ultrafilter on \(X\); and for every \(F \in \mathcal{U}\), \(A \setminus F \subseteq X \setminus F \in \mathcal{I}\) by (a), so \(F \in W\). Thus \(\mathcal{U} \subseteq W\), proving that \(\lambda\) is \(\omega_1\)-strongly compact.
+
+(3) We verify (i) \(\Leftrightarrow\) (iii) and (ii) \(\Leftrightarrow\) (iii).
+\begin{itemize}
+\item (i) \(\Rightarrow\) (iii): If \(\mathcal{T}_0\) is accessible, then by Theorem~\ref{thm:zfc-equiv}(2) \(\mathcal{T}_0\) is closed under \(\lambda\)-directed colimits in \(\Ab\) for some regular uncountable cardinal \(\lambda\), so \(\lambda\) is \(\omega_1\)-strongly compact by (2).
+\item (iii) \(\Rightarrow\) (i) (and local presentability of \(\mathcal{T}_0\)): If an \(\omega_1\)-strongly compact cardinal \(\kappa_0\) exists, then every cardinal \(\lambda \ge \kappa_0\) is also \(\omega_1\)-strongly compact (every \(\lambda\)-complete filter is \(\kappa_0\)-complete); in particular \(\lambda := \kappa_0^+\) is a regular \(\omega_1\)-strongly compact cardinal. For any regular \(\omega_1\)-strongly compact cardinal \(\lambda\), \(\mathcal{T}_0\) is closed under \(\lambda\)-directed colimits in \(\Ab\) by (2), and every \(A \in \mathcal{T}_0\) is the \(\lambda\)-directed union of all its subgroups \(B \le A\) of cardinality \(< \lambda\), each of which belongs to \(\mathcal{T}_0\) (since subgroups of torsionless groups are torsionless) and is \(\lambda\)-presentable in \(\Ab\) (hence in \(\mathcal{T}_0\)). Being cocomplete (as a reflective subcategory of \(\Ab\)), \(\mathcal{T}_0\) is \(\lambda\)-locally presentable, hence accessible.
+\item (ii) \(\Leftrightarrow\) (iii): By Proposition~\ref{prop:tf-sg}(3), \(\mathcal{F}_{\Z} = ({}^{\perp_0}\Z)^{\perp_0}\) is accessible if and only if there exists a regular uncountable cardinal \(\lambda\) such that every \(T \in {}^{\perp_0}\Z\) is the union of its subgroups in \({}^{\perp_0}\Z\) of cardinality \(< \lambda\). Because \({}^{\perp_0}\Z\) is closed under finite direct sums and homomorphic images, a finite sum of subgroups in \({}^{\perp_0}\Z\) of cardinality \(< \lambda\) again lies in \({}^{\perp_0}\Z\) and has cardinality \(< \lambda\); hence every \(T \in {}^{\perp_0}\Z\) is the union of such subgroups if and only if \(T = \sum ({}^{\perp_0}\Z \cap [T]^{<\lambda})\), which is precisely the condition that \({}^{\perp_0}\Z\) is bounded in \(\lambda\) \cite[Def.~4]{CPT2024}. By Bagaria--Magidor \cite[Thms.~5.1, 5.3, Cor.~5.4]{BagariaMagidor2014} (corroborated via Cox--Poveda--Trlifaj \cite[Thms.~7--8, Cor.~9, Cor.~12]{CPT2024}), \({}^{\perp_0}\Z\) is bounded in a cardinal \(\kappa\) if and only if \(\kappa\) is \(\omega_1\)-strongly compact; passing to a regular successor cardinal when needed yields (ii) \(\Leftrightarrow\) (iii).
+\end{itemize}
+
+(4) Suppose there is no measurable cardinal (as in \(V = L\)). If \(\lambda\) is any regular uncountable cardinal, then no nonprincipal \(\omega_1\)-complete ultrafilter exists on \(\lambda\) (since the least cardinal carrying a nonprincipal \(\omega_1\)-complete ultrafilter is measurable by Ulam's standard reduction). Apply the \(\sigma\)-ideal argument of (2)(\(\Rightarrow\)) to the co-\((<\lambda)\) filter \(\mathcal{U} := \{ \lambda \setminus S : S \in [\lambda]^{<\lambda} \}\) on \(X = \lambda\), whose reduced power is precisely \(Q_\lambda = \Z^\lambda / \Z^{<\lambda} = \colim_{S \in [\lambda]^{<\lambda}} \Z^{\lambda \setminus S}\). If there existed a nonzero homomorphism \(\phi \colon Q_\lambda \to \Z\), say \(\phi([x]) \neq 0\) for \(x \in \Z^\lambda\), replacing \(\mathbf{1}_B\) by \(x|_B\) in the definition of \(\mathcal{I}\) yields a \(\sigma\)-ideal containing all singletons (hence every atom of \(\mathcal{P}(\lambda)/\mathcal{I}\) yields a nonprincipal \(\omega_1\)-complete ultrafilter on \(\lambda\), impossible). Thus \(\Hom_{\Ab}(Q_\lambda, \Z) = 0\), i.e., \(Q_\lambda \in {}^{\perp_0}\Z\), while \(Q_\lambda \neq 0\) (as \([\mathbf{1}] \neq 0\)), so \(\id_{Q_\lambda} \neq 0\) witnesses \(Q_\lambda \notin ({}^{\perp_0}\Z)^{\perp_0} = \mathcal{F}_{\Z} \supseteq \mathcal{T}_0\). Since each \(\Z^{\lambda \setminus S}\) lies in \(\mathcal{T}_0 \subseteq \mathcal{F}_{\Z}\), neither \(\mathcal{T}_0\) nor \(\mathcal{F}_{\Z}\) is closed under \(\lambda\)-directed colimits for any regular uncountable \(\lambda\), so by Theorem~\ref{thm:zfc-equiv}(2) neither is accessible.
+\end{proof}
+
+\begin{remark}[Controls and boundary cases]
+\label{rem:controls}
+Three controls confirm the exactness of the hypotheses in Theorems~\ref{thm:zfc-equiv}--\ref{thm:torsionless}:
+\begin{enumerate}[label=(\arabic*)]
+\item \emph{Dropping reflectivity.} If reflectivity is dropped and only limit-closure is kept, then even in \(\Ab\) a limit-closed full subcategory need not be reflective when \(\WVP\) fails \cite[Prop.~5.4]{Przezdziecki2014}, \cite{ART1988}. Under \(\WVP + \neg\VP\) (e.g.\ Wilson's model \cite[Thm.~1.2]{Wilson2020}), every limit-closed full subcategory of \(\Ab\) is reflective, yet accessibility still fails by Corollary~\ref{cor:indep}(3).
+\item \emph{Single reflective subcategory vs.\ universal statement.} Suppose \(\kappa_0 < \kappa_1\) where \(\kappa_0\) is strongly compact and \(\kappa_1\) is the least supercompact cardinal above \(\kappa_0\). In \(V_{\kappa_1}\), \(\kappa_0\) remains strongly compact (hence \(\omega_1\)-strongly compact, because for every \(X \in V_{\kappa_1}\) every ultrafilter on \(\mathcal{P}_{\kappa_0}(X)\) lies in \(V_{\kappa_1}\)), whereas no cardinal above \(\kappa_0\) is supercompact in \(V_{\kappa_1}\) (by the same reflection argument as in Wilson \cite[Thm.~1.2]{Wilson2020}), so \(\VP_{\mathrm{def}}\) fails in \(V_{\kappa_1}\) by \cite[Cor.~6.4]{BCMR2015}. In such a model, \(\mathcal{T}_0\) and \(\mathcal{F}_{\Z}\) are accessible by Theorem~\ref{thm:torsionless}(3), whereas Theorem~\ref{thm:vp-equiv}(b) still supplies a definable non-accessible reflective subcategory \(\mathcal{G}^{\perp_0} \subseteq \Ab\).
+\item \emph{Low-complexity \(\ZFC\) boundary.} For \(\mathcal{F} = \{S \to 0\}^\perp\) (a single morphism, hence a \(\mathbf{\Sigma}_1\)-definable class of \(L\)-equivalences once \(S\) is a set parameter), accessibility holds in \(\ZFC\) without any large cardinal hypothesis by Proposition~\ref{prop:small-orthog-acc} and \cite[Thm.~9.4(1)]{BCMR2015}.
+\end{enumerate}
+\end{remark}
+
+\section{Summary of check levels}
+\label{sec:summary}
+
+Table~\ref{tab:status} records the exact standing of every claim in this note using the closed six-value check-level scale.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{p{5.8cm}p{8.5cm}}
+\hline
+\textbf{Statement} & \textbf{Check level} \\
+\hline
+Theorem~\ref{thm:zfc-equiv} (\(\ZFC\) accessible inclusion equivalence for arbitrary accessible \(\mathcal{K}\)) & proved here (complete proof in this note) \\
+Proposition~\ref{prop:small-orthog-acc} (small-orthogonality classes in accessible \(\mathcal{K}\) are accessible) & proved here (complete proof in this note) \\
+Lemma~\ref{lem:class-S-ext} \& Proposition~\ref{prop:pos-acc} (positive answer for all accessible \(\mathcal{K}\) under \(\VP\)) & proved here (complete proof in this note) \\
+Proposition~\ref{prop:tf-sg} \& Theorem~\ref{thm:vp-equiv} (equivalence of Problem~9 with \(\VP\) in \(\GBC\) and \(\ZFC\)) & proved here (complete proof in this note) \\
+Corollary~\ref{cor:indep} (independence from \(\ZFC\) and counterexample under \(\WVP + \neg\VP\)) & proved here (complete proof in this note) \\
+Lemma~\ref{lem:specker} \& Theorem~\ref{thm:torsionless} (\(\mathcal{T}_0\), \(\mathcal{F}_{\Z}\), \(\omega_1\)-strongly compact threshold, \(V = L\) counterexample) & proved here (complete proof in this note) \\
+Opened literature \cite{BCMR2015,BagariaWilson2023,CasacubertaChorny2006,Cox2025,CPT2024,Przezdziecki2014,Wilson2020} and Hua \cite{Hua2026} & bears on it (opened at the locator; does not settle it) \\
+\hline
+\end{tabular}
+\caption{Check levels of all results in this note.}
+\label{tab:status}
+\end{table}
+
+\begin{thebibliography}{99}
+
+\bibitem{AdamekRosicky1994}
+J.~Ad\'amek and J.~Rosick\'y, \emph{Locally Presentable and Accessible Categories}, London Math.\ Soc.\ Lecture Note Ser.\ 189, Cambridge University Press, Cambridge, 1994, doi:10.1017/CBO9780511600579.
+
+\bibitem{ART1988}
+J.~Ad\'amek, J.~Rosick\'y, and V.~Trnkov\'a, Are all limit-closed subcategories of locally presentable categories reflective?, in \emph{Categorical Algebra and its Applications} (Louvain-la-Neuve, 1987), Lecture Notes in Math.\ 1348, Springer, Berlin, 1988, 1--18, doi:10.1007/BFb0081345.
+
+\bibitem{BCMR2015}
+J.~Bagaria, C.~Casacuberta, A.~R.~D.~Mathias, and J.~Rosick\'y, Definable orthogonality classes in accessible categories are small, \emph{J.\ Eur.\ Math.\ Soc.\ (JEMS)} 17 (2015), no.~3, 549--589, doi:10.4171/JEMS/511, arXiv:1101.2792.
+
+\bibitem{BagariaMagidor2014}
+J.~Bagaria and M.~Magidor, Group radicals and strongly compact cardinals, \emph{Trans.\ Amer.\ Math.\ Soc.} 366 (2014), no.~4, 1857--1877, doi:10.1090/S0002-9947-2013-05871-0.
+
+\bibitem{BagariaWilson2023}
+J.~Bagaria and T.~M.~Wilson, The Weak Vop\v{e}nka Principle for definable classes of structures, \emph{J.\ Symbolic Logic} 88 (2023), no.~1, 145--168, doi:10.1017/jsl.2022.42, arXiv:2012.11202.
+
+\bibitem{CasacubertaChorny2006}
+C.~Casacuberta and B.~Chorny, The orthogonal subcategory problem in homotopy theory, in \emph{Algebraic Topology: Recent Developments}, Contemp.\ Math.\ 399, Amer.\ Math.\ Soc., Providence, RI, 2006, 41--53, doi:10.1090/conm/399/07511, arXiv:math/0502329.
+
+\bibitem{CSS2005}
+C.~Casacuberta, D.~Scevenels, and J.~H.~Smith, Implications of large-cardinal principles in homotopical localization, \emph{Adv.\ Math.} 197 (2005), no.~1, 120--139, doi:10.1016/j.aim.2004.10.001.
+
+\bibitem{Cox2025}
+S.~Cox, Vop\v{e}nka's Principle, Maximum Deconstructibility, and singly-generated torsion classes, \emph{Appl.\ Categ.\ Structures} 33 (2025), no.~3, Paper No.~19, doi:10.1007/s10485-025-09814-2, arXiv:2412.19380.
+
+\bibitem{CPT2024}
+S.~Cox, A.~Poveda, and J.~Trlifaj, Approximation properties of torsion classes, \emph{Bull.\ Lond.\ Math.\ Soc.} 56 (2024), no.~12, 3819--3828, doi:10.1112/blms.13169, arXiv:2406.02829.
+
+\bibitem{Dickson1966}
+S.~E.~Dickson, A torsion theory for Abelian categories, \emph{Trans.\ Amer.\ Math.\ Soc.} 121 (1966), 223--235.
+
+\bibitem{HedrlinPultr1966}
+Z.~Hedrl\'in and A.~Pultr, On full embeddings of categories of algebras, \emph{Illinois J.\ Math.} 10 (1966), no.~3, 392--406, doi:10.1215/ijm/1256054991.
+
+\bibitem{Hua2026}
+M.~Hua, \emph{The open problems of Grothendieck's 1973 Buffalo lectures, and what became of them}, Hexagon 2612.01107v3 (2026).
+
+\bibitem{Jech2003}
+T.~Jech, \emph{Set Theory}, third millennium edition, Springer Monographs in Mathematics, Springer-Verlag, Berlin, 2003.
+
+\bibitem{Kanamori2009}
+A.~Kanamori, \emph{The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings}, second edition, Springer Monographs in Mathematics, Springer-Verlag, Berlin, 2009.
+
+\bibitem{Kunen1971}
+K.~Kunen, Elementary embeddings and infinitary combinatorics, \emph{J.\ Symbolic Logic} 36 (1971), no.~3, 407--413.
+
+\bibitem{MakkaiPare1989}
+M.~Makkai and R.~Par\'e, \emph{Accessible Categories: The Foundations of Categorical Model Theory}, Contemp.\ Math.\ 104, Amer.\ Math.\ Soc., Providence, RI, 1989, doi:10.1090/conm/104.
+
+\bibitem{Przezdziecki2014}
+A.~J.~Prze\'zdziecki, An almost full embedding of the category of graphs into the category of abelian groups, \emph{Adv.\ Math.} 257 (2014), 527--545, doi:10.1016/j.aim.2014.02.027, arXiv:1104.5689.
+
+\bibitem{SolReiKan1978}
+R.~M.~Solovay, W.~N.~Reinhardt, and A.~Kanamori, Strong axioms of infinity and elementary embeddings, \emph{Ann.\ Math.\ Logic} 13 (1978), no.~1, 73--116.
+
+\bibitem{Specker1950}
+E.~Specker, Additive Gruppen von Folgen ganzer Zahlen, \emph{Portugal.\ Math.} 9 (1950), 131--140.
+
+\bibitem{VPH1965}
+P.~Vop\v{e}nka, A.~Pultr, and Z.~Hedrl\'in, A rigid relation exists on any set, \emph{Comment.\ Math.\ Univ.\ Carolinae} 6 (1965), 149--155.
+
+\bibitem{Wilson2020}
+T.~M.~Wilson, Weak Vop\v{e}nka's principle does not imply Vop\v{e}nka's principle, \emph{Adv.\ Math.} 363 (2020), 106986, doi:10.1016/j.aim.2020.106986, arXiv:1909.09333.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,611 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue,
+  pdftitle={Counterexamples and the Exact Monodromy Equivalence for Grothendieck--Verdier Local Equivalence Relations and Topological Etendues (Hua Problem 9)},
+  pdfauthor={Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q09}
+}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Top}{\operatorname{Top}}
+\newcommand{\Set}{\mathbf{Set}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Sub}{\operatorname{Sub}}
+\newcommand{\Quot}{\operatorname{Quot}}
+\newcommand{\Equiv}{\operatorname{Equiv}}
+\newcommand{\LocConst}{\operatorname{LocConst}}
+\newcommand{\EssIm}{\operatorname{EssIm}}
+\newcommand{\Hol}{\operatorname{Hol}}
+\newcommand{\Lker}{\operatorname{Lker}}
+\newcommand{\loc}{\operatorname{loc}}
+\newcommand{\glob}{\operatorname{glob}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\pr}{\operatorname{pr}}
+\newcommand{\sh}{\operatorname{sh}}
+\newcommand{\calC}{\mathcal{C}}
+\newcommand{\calB}{\mathcal{B}}
+\newcommand{\calG}{\mathcal{G}}
+\newcommand{\calP}{\mathcal{P}}
+\newcommand{\calF}{\mathcal{F}}
+\newcommand{\calO}{\mathcal{O}}
+\newcommand{\calT}{\mathcal{T}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\T}{\mathbb{T}}
+
+\title{Counterexamples and the Exact Monodromy Equivalence for\\
+Grothendieck--Verdier Local Equivalence Relations and\\
+Topological \'Etendues (Hua Problem~9)\thanks{Produced by Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q09. No other model and no human has checked this note.}}
+
+\author{Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q09}
+\date{December 19, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We settle Problem~9 of M.~Hua (Hexagon 2611.00125v3, p.~449), which originates in March 1986 notes of A.~Grothendieck (Fonds Grothendieck, Montpellier, cote~119, archive pp.~144--145) and in SGA~4, Expos\'e~IV, Exercises~9.8.2--9.8.3 of Grothendieck and Verdier.
+First, the archive text reads ``\`a fibres loc.\ connexes \underline{et} connexes'' rather than ``simplement connexes''.
+Second, both Hua's bare statement and Grothendieck's literal manuscript statement fail: explicit counterexamples prove non-discreteness of Hom-categories without surjectivity, non-uniqueness of the target \'etendue on \(S^1\) even for open connected locally connected geometric morphisms, failure of \(\Top(X/r)\) to admit countable coproducts on \(\T^\omega\) and the Hawaiian earring (refuting SGA~4~IV Ex.~9.8.3~i), j), l) and Rosenthal~1984 Thms.~3.8, 3.9, and~4.14), failure of recovery of \(r\) without locally \(T_0\) quotients, failure of local connectedness under pointwise fibre hypotheses (refuting Rosenthal~1984 Prop.~1.8 and Cor.~1.9), and non-functoriality of the holonomy quotient on the open M\"obius band.
+Third, we prove that surjectivity yields essential discreteness of Hom-categories and establish self-contained monodromy equivalences \(\calC_{\mathrm{univ}} \simeq \calC'_{\mathrm{sc}}\) and \(\calC_{\mathrm{lsc}} \simeq \calC'_{\mathrm{lsc}}\) via an explicit \'etale groupoid.
+\end{abstract}
+
+\section{Where the problem already stands}
+
+\subsection{Hua's published statement and Grothendieck's March 1986 manuscript}
+
+In \cite[Part~II, Problem~9, p.~449]{Hua2026}, M.~Hua states the following problem:
+\begin{quote}
+\emph{Problem~9 (Foliations and their quotient topoi).} Is there an equivalence between the category of pairs \((X, R)\), with \(X\) a topological space and \(R\) a local equivalence relation on \(X\), locally open with locally connected fibres, and the category of triples \((X, Y, f)\), with \(f \colon \Top(X) \to Y\) a locally open geometric morphism with locally connected fibres to a ``multiplicit\'e topologique'', a \(2\)-category whose Hom-categories are discrete?
+\end{quote}
+Hua identifies the source as Fonds Grothendieck, Montpellier, folder~119, pp.~144--145, dated ``Mars 1986'' on p.~144, notes that a third condition on \(f\) was partly illegible with a tentative reading suggesting simple connectedness of the fibres, and remarks that a correct statement with proof (or Moerdijk's Zaragoza lectures~\cite{Moerdijk1993}, which he had not read) would settle the problem.
+
+Reading the French transcription of Fonds Grothendieck at the Universit\'e de Montpellier (cote~119, archive pp.~144--145, scan pp.~145--146)~\cite{Grothendieck1986} shows two textual facts:
+\begin{enumerate}[label=(\alph*)]
+\item On archive p.~144 (dated ``Mars 1986'', headed ``Feuilletages''), Grothendieck writes on the quotient topos of a space by a local equivalence relation \(R\): ``On trouve comme quotients les espaces de la forme \((X, G)\), \(X\) espace, \(G\) gr.\ discret op\'erant sur \(X\) (\dots \(G\) est le groupe fondamental d'une `feuille'\dots)'', with a marginal note mentioning holonomy. Thus Grothendieck recognized in~1986 that the quotient topos of a local equivalence relation is in general a non-rigid \'etendue whose stabilizer groups reflect leaf fundamental groups (monodromy), departing from the rigidity assertion in SGA~4~IV, Exercise~9.8.3~l).
+\item On archive p.~145, under ``\underline{Th}'', Grothendieck writes:
+\begin{quote}
+Soit \(C\) la cat\'egorie des \((X, R)\), \(X\) esp.\ top.\ et \(R\) rel.\ d'\'equivce locale sur \(X\) [localement] ouverte \`a fibres loc.\ connexes (fl\`eches : appl.\ continues comp.\ avec rel.\ d'\'equiv.\ locales\dots), et \(C'\) la cat\'egorie des syst\`emes \((X, Y, f)\), o\`u \(X\) espace top., \(Y\) mult.\ top., \(f \colon \Top(X) \to Y\) morphisme qui est (loc\(^t\)) ouvert, \`a fibres loc.\ connexes \underline{et} connexes (fl\`eches de \(C'\) : \dots c'est une \(2\)-cat.\ o\`u les \underline{\(\Hom\)}(\(\xi, \eta\)) sont des cat.\ \underline{discr\`etes}). On a \(C \rightleftarrows C'\) [both arrows marked \(\approx\)].
+\end{quote}
+\end{enumerate}
+Thus the third condition on \(f\) in Grothendieck's manuscript is ``\`a fibres loc.\ connexes \underline{et} connexes'' (locally connected \emph{and} connected fibres), not ``simplement connexes''. In Grothendieck's 1980s French terminology, ``multiplicit\'e topologique'' is a topological \'etendue in the sense of SGA~4~IV, Exercise~9.8.2~e). On archive p.~145 Grothendieck also adds a variant for \(C^n\)-foliated manifolds and closes with the question ``Quels quotients obtient-on avec des feuilletages???''.
+
+\subsection{Existing local results of ours}
+
+A search of our local indices returned a single manuscript whose title mentions foliations, concerning birational reduction of singularities of rational algebraic foliations in characteristic zero. Inspection of its opening pages shows that it does not treat topological local equivalence relations, quotient topoi, or \'etendues. No prior work of ours settles or bears on Problem~9.
+
+\subsection{Published human literature}
+
+We record the standing of the published human sources using the closed six-value check-level list:
+\begin{itemize}
+\item \textbf{Grothendieck--Verdier, SGA~4, Expos\'e~IV, Exercises~9.8.1--9.8.3 \cite{SGA4}:} opened at Exercises~9.8.1--9.8.3; check level: \emph{bears on it (opened at the locator; does not settle it)}. Exercise~9.8.2 defines topological \'etendues (part~e)), shows that every topological \'etendue is equivalent to \(\Top(T/\calG)\) for an \'etale topological groupoid \(\calG\), proves that topological \'etendues have enough points (part~f)), and defines punctual rigidity (part~h)). Exercise~9.8.3 introduces the sheaf \(Q_X\) of local equivalence relations (with the refinement order opposite to graph inclusion), \(\loc\) and \(\glob\), coherence, openness, strict openness, and the category \(\Top(X/r)\) of \(r\)-sheaves (part~h)). Grothendieck prefixes Exercise~9.8.3 with a warning footnote that it was drafted hastily (``insuffisamment v\'erifi\'e'') beyond parts~a)--e); parts~i), j), and~l) are refuted in Theorem~\ref{thm:refutations} below.
+\item \textbf{K.~I.~Rosenthal (1984) \cite{Rosenthal1984} and (1982) \cite{Rosenthal1982b}:} opened in full via Numdam; check level: \emph{bears on it (opened at the locator; does not settle it)}. In \cite{Rosenthal1984}, \S1 adopts the graph-inclusion order on \(Q_X\) and studies \(\loc\), \(\glob\), coherence, total coherence, and strict openness; \S2 reviews \'etendues and \'etale groupoids; \S3 studies \(\sh(X; r) = \Top(X/r)\); and \S4 constructs a Pradines holonomy groupoid \(\Gamma_r\) for strictly regular \(r\). Reading \cite{Rosenthal1984} line by line exposes gaps in Proposition~1.8 and Corollary~1.9 (pp.~183--184), Lemma~3.6, Corollary~3.7, and Theorem~3.8 (pp.~193--195, where parallel transport along a chain is treated as independent of the chain), Theorem~3.9 (p.~195, quoted without proof from \cite{Rosenthal1979}), and Proposition~4.13 and Theorem~4.14 (pp.~204--205, deduced from Theorem~3.8); all of these are refuted by explicit counterexamples in Theorem~\ref{thm:refutations}.
+\item \textbf{A.~Kock and I.~Moerdijk (1991) \cite{KockMoerdijk1991}, I.~Moerdijk (1990, 1991) \cite{Moerdijk1990,Moerdijk1991}, and D.~A.~Pronk (1996) \cite{Pronk1996}:} opened in full via Numdam; check level: \emph{bears on it (opened at the locator; does not settle it)}. Kock and Moerdijk \cite{KockMoerdijk1991} characterize \'etendues via sites with monic maps and \'etale-complete localic groupoids (Proposition~3.1, Theorem~3.6). Moerdijk \cite{Moerdijk1991} proves that the classifying topos \(B\calG\) of an \'etale topological groupoid classifies principal \(\calG\)-bundles (Corollary~2.4, pp.~195--196) and computes its fundamental group (\S4). Pronk \cite{Pronk1996} realizes the \(2\)-category of \'etendues as a bicategory of fractions of \'etale groupoids.
+\item \textbf{A.~Kock and I.~Moerdijk (1992, 1996) \cite{KockMoerdijk1992,KockMoerdijk1996}, I.~Moerdijk (1988, 1993) \cite{Moerdijk1988,Moerdijk1993}, K.~I.~Rosenthal (1981, 1982) \cite{Rosenthal1981,Rosenthal1982a}, A.~Joyal and M.~Tierney (1984) \cite{JoyalTierney1984}, and P.~T.~Johnstone (2002) \cite{Johnstone2002}:} not opened in full text (paywalled or repository access returned HTTP~403); bibliographic metadata and reviews were inspected via zbMATH and CrossRef; check level: \emph{read for statements and citations, steps not checked}. According to zbMATH~0779.18005, Kock and Moerdijk \cite{KockMoerdijk1992} show that \(\sh(L, r)\) is an \'etendue for a locally simply connected local equivalence relation \(r\) on a locale \(L\) and that every \'etendue arises in this way (and \cite[p.~449]{Hua2026} notes their inverse \(a \mapsto \Lker(a)\) and round-trip conditions, without an equivalence of categories). According to zbMATH~0973.54012, Kock and Moerdijk \cite{KockMoerdijk1996} compare \(r\)-invariant sheaves (monodromy groupoids) with holonomy groupoids and realize every \'etale topological groupoid as a monodromy groupoid. According to zbMATH~0804.57014, Moerdijk's Zaragoza lectures \cite{Moerdijk1993} survey the holonomy topos \(M/\calF\) of a foliation and its morphisms via \cite{Moerdijk1988}.
+\end{itemize}
+
+\noindent\textbf{Distance to the nearest known work.}
+Kock and Moerdijk~\cite{KockMoerdijk1992,KockMoerdijk1996} (known to us through zbMATH~0779.18005 and~0973.54012 and the summary in~\cite[p.~449]{Hua2026}) study the object-level constructions \(\sh(L, r)\) and \(\Lker(a)\) and distinguish monodromy from holonomy without formulating or proving an equivalence of categories between spaces with local equivalence relations and triples \((X, Y, f)\) into topological \'etendues with discrete Hom-categories; the present note refutes both the bare and manuscript statements (as well as SGA~4~IV Ex.~9.8.3~i), j), l) and Rosenthal~1984 Prop.~1.8 and Thms.~3.8, 3.9, 4.14) and gives self-contained proofs of the \(2\)-categorical Hom-discreteness criterion and the categorical equivalences \(\calC_{\mathrm{univ}} \simeq \calC'_{\mathrm{sc}}\) and \(\calC_{\mathrm{lsc}} \simeq \calC'_{\mathrm{lsc}}\).
+
+\section{Definitions, conventions, and main results}
+
+Throughout this note, a topological space \(X\) is not assumed sober or Hausdorff unless stated explicitly, and every connected topological space is \emph{non-empty}. For a topological space \(X\), we write \(\Top(X)\) for the Grothendieck topos of sheaves of sets on \(X\), identified with the category of \'etale spaces (local homeomorphisms) \(p \colon E \to X\). A topological space \(Z\) is called \emph{topos-simply-connected} if it is connected and every locally constant sheaf on \(Z\) is isomorphic to a constant sheaf \(\Delta_Z(D) = Z \times D\) for a discrete set \(D\) (every path-connected, locally path-connected, simply connected space, and every contractible space, is topos-simply-connected).
+
+\subsection{Local equivalence relations and \(r\)-sheaves}
+
+Let \(X\) be a topological space. For each open \(U \subseteq X\), let \(\Equiv(U)\) denote the poset of equivalence relations on \(U\) ordered by \emph{inclusion of graphs} \(\subseteq\). Restriction \(R \mapsto R|_V = R \cap (V \times V)\) for \(V \subseteq U\) defines a presheaf \(\Equiv_X\) of posets on \(X\); let \(Q_X\) be its associated sheaf of posets.
+
+\begin{definition}[Local equivalence relations, morphisms, and \(r\)-sheaves]\label{def:ler}
+\leavevmode
+\begin{enumerate}[label=(\arabic*)]
+\item A \emph{local equivalence relation} on \(X\) is a global section \(r \in Q_X(X)\). Concretely, \(r\) is represented by an open cover \((U_i)_{i \in I}\) of \(X\) and equivalence relations \(R_i \in \Equiv(U_i)\) such that every \(z \in U_i \cap U_j\) has an open neighborhood \(W \subseteq U_i \cap U_j\) with \(R_i|_W = R_j|_W\). The poset structure on \(Q_X(X)\) is defined stalkwise: \(r \subseteq s\) iff for every \(x \in X\) there is an open neighborhood \(W\) of \(x\) on which representatives satisfy \(R_W \subseteq S_W\).
+\item For a continuous map \(u \colon X_1 \to X_2\), pullback of equivalence relations \((u|_W)^{-1}(R_2) = \{(x, x') \in W \times W : (u(x), u(x')) \in R_2\}\) defines a sheaf morphism \(u^* \colon Q_{X_2} \to u_* Q_{X_1}\), hence an order-preserving pullback \(u^* \colon Q_{X_2}(X_2) \to Q_{X_1}(X_1)\). A \emph{morphism of pairs} \(u \colon (X_1, r_1) \to (X_2, r_2)\) is a continuous map \(u \colon X_1 \to X_2\) such that \(r_1 \subseteq u^*(r_2)\) in \(Q_{X_1}(X_1)\).
+\item Given \(R \in \Equiv(X)\), we write \(\loc(R) \in Q_X(X)\) for the induced local equivalence relation. Given \(r \in Q_X(X)\), we define \(\glob(r) := \bigcap \{R \in \Equiv(X) : r \subseteq \loc(R)\}\). Following \cite[Def.~1.4, Def.~1.10]{Rosenthal1984}, \(r\) is \emph{coherent} if \(r \subseteq \loc(\glob(r))\), \emph{totally coherent} if \(r|_U\) is coherent for every open \(U \subseteq X\), \emph{globally coherent} if \(r = \loc(\glob(r))\), \emph{open} if locally represented by open equivalence relations (meaning the quotient map \(U \to U/R_U\) is open), and \emph{strictly open} if it is totally coherent and open.
+\item Following \cite[Exp.~IV, Ex.~9.8.3~h)]{SGA4} and \cite[\S3]{Rosenthal1984}, for a sheaf \(p \colon F \to X\) and an open \(U \subseteq X\), let \(\Quot(U, F)\) be the set of pairs \((R_U, S_U)\) with \(R_U \in \Equiv(U)\) and \(S_U \in \Equiv(F|_U)\) such that \(p|_{F|_U}\) is compatible with \((S_U, R_U)\) and the square
+\[
+\begin{array}{ccc}
+F|_U & \longrightarrow & (F|_U)/S_U \\
+\downarrow\scriptstyle{p} & & \downarrow\scriptstyle{q} \\
+U & \longrightarrow & U/R_U
+\end{array}
+\]
+is a pullback of topological spaces with \(q\) a local homeomorphism. By \cite[Lem.~3.2]{Rosenthal1984}, \(U \mapsto \Quot(U, F)\) is a presheaf on \(X\); let \(Q(F/X)\) be its associated sheaf, equipped with the projection \(Q(F/X) \to Q_X\). An \emph{\(r\)-structure} on \(F\) is a global section of \(Q(F/X)\) lifting \(r\). An \emph{\(r\)-sheaf} is a pair \((F, s)\) where \(s\) is an \(r\)-structure on \(F\); morphisms are sheaf maps over \(X\) locally compatible with the \(r\)-structures. We denote this category by \(\Top(X/r)\), with its faithful forgetful functor \(p_r^* \colon \Top(X/r) \to \Top(X)\).
+\end{enumerate}
+\end{definition}
+
+\begin{remark}[Ordering convention]\label{rem:order}
+SGA~4~IV, Exercise~9.8.3~a)--b) \cite{SGA4} orders \(\Quot(U)\) by refinement (reverse inclusion of graphs: \(R_1 \ge R_2\) iff \(R_1 \subseteq R_2\)), so \(\glob(\loc(R)) \ge R\) there corresponds to \(\glob(\loc(R)) \subseteq R\) here. We use the graph-inclusion order \(\subseteq\) of \cite[\S1]{Rosenthal1984} throughout.
+\end{remark}
+
+\subsection{Topological \'etendues, the \(2\)-category of triples, and the local kernel}
+
+Recall from \cite[Exp.~IV, Ex.~9.8.2~e)]{SGA4} that a Grothendieck topos \(Y\) is a \emph{topological \'etendue} (Grothendieck's ``multiplicit\'e topologique'') if there exists an object \(S \in Y\) covering the terminal object \(1_Y\) (i.e., \(S \twoheadrightarrow 1_Y\) is an epimorphism) such that the slice topos \(Y_{/S}\) is equivalent to \(\Top(T)\) for a topological space \(T\). Since \(\Top(T) \simeq \Top(T_{\mathrm{sob}})\), we may always assume \(T\) is \emph{sober} (in particular \(T_0\)); we call such a pair \((S, T)\) together with an equivalence \(\pi_S \colon \Top(T) \simeq Y_{/S} \to Y\) a \emph{sober \'etale atlas} of \(Y\).
+
+\begin{definition}[The \(2\)-category \(\calC'_{\mathrm{all}}\) of triples \((X, Y, f)\)]\label{def:Cprime}
+Let \(\calC'_{\mathrm{all}}\) be the \(2\)-category defined as follows:
+\begin{itemize}
+\item \emph{Objects:} triples \(\xi = (X, Y, f)\) where \(X\) is a topological space, \(Y\) is a topological \'etendue, and \(f = (f^* \dashv f_*) \colon \Top(X) \to Y\) is a geometric morphism.
+\item \emph{\(1\)-morphisms:} a \(1\)-morphism \(\xi_1 = (X_1, Y_1, f_1) \to \xi_2 = (X_2, Y_2, f_2)\) is a triple \((u, v, \alpha)\) where \(u \colon X_1 \to X_2\) is a continuous map, \(v \colon Y_1 \to Y_2\) is a geometric morphism, and \(\alpha \colon f_1^* v^* \xrightarrow{\sim} u^* f_2^*\) is a natural isomorphism of functors \(Y_2 \to \Top(X_1)\) (equivalently, an invertible \(2\)-cell \(v \circ f_1 \xrightarrow{\sim} f_2 \circ u\)).
+\item \emph{\(2\)-morphisms:} between two parallel \(1\)-morphisms \((u_1, v_1, \alpha_1)\) and \((u_2, v_2, \alpha_2)\) from \(\xi_1\) to \(\xi_2\), there are no \(2\)-morphisms unless \(u_1 = u_2\); when \(u_1 = u_2 = u\), a \(2\)-morphism \(\beta \colon (u, v_1, \alpha_1) \Rightarrow (u, v_2, \alpha_2)\) is a natural transformation \(\beta \colon v_1^* \Rightarrow v_2^*\) satisfying \(\alpha_2 \circ f_1^*(\beta) = \alpha_1\) (where \(f_1^*(\beta)_A = f_1^*(\beta_A)\)).
+\end{itemize}
+\end{definition}
+
+Note that in any \(2\)-category whose \(1\)-morphisms include a geometric morphism \(v\) between topoi, \(\Hom(\xi_1, \xi_2)\) is never strictly discrete (replacing \(v^*\) by an isomorphic functor produces a distinct \(1\)-morphism with a non-identity \(2\)-isomorphism). As is standard in \(2\)-category theory, we say that \(\Hom(\xi_1, \xi_2)\) is \emph{equivalent to a discrete category} (a setoid) if every \(2\)-morphism is invertible and between any two parallel \(1\)-morphisms there is at most one \(2\)-morphism.
+
+Given \(\xi = (X, Y, f) \in \calC'_{\mathrm{all}}\) and a sober \'etale atlas \(\pi_S \colon \Top(T) \simeq Y_{/S} \to Y\), let \(p \colon E \to X\) be the surjective local homeomorphism corresponding to the sheaf \(f^*(S) \in \Top(X)\). Since \(T\) is sober, the slice geometric morphism
+\[
+f_{/S} \colon \Top(E) \simeq \Top(X)_{/f^*(S)} \longrightarrow Y_{/S} \simeq \Top(T)
+\]
+is induced by a unique continuous map \(\varphi \colon E \to T\). Choosing an open cover \((U_i)_{i \in I}\) of \(X\) with continuous sections \(\sigma_i \colon U_i \to E\) of \(p\), we set \(\varphi_i := \varphi \circ \sigma_i \colon U_i \to T\) and \(R_i := \ker(\varphi_i) \in \Equiv(U_i)\). By Lemma~\ref{lem:atlas-inv} below, the local data \((U_i, R_i)\) glue to a well-defined local equivalence relation \(\Lker(f) \in Q_X(X)\), independent of all choices.
+
+\subsection{Exact classes of local equivalence relations and triples}
+
+\begin{definition}[Conditions on \((X, r)\) and \((X, Y, f)\)]\label{def:conditions}
+\leavevmode
+\begin{enumerate}[label=(\arabic*)]
+\item Let \(X\) be a topological space and \(r \in Q_X(X)\).
+\begin{itemize}
+\item[\textbf{(R1)}] \emph{Locally open, fibrewise locally connected, locally sober quotients:} \(X\) admits a basis \(\calB\) of open subsets such that for each \(U \in \calB\), \(r|_U = \loc(R_U)\) for an open equivalence relation \(R_U \in \Equiv(U)\) whose equivalence classes are connected and whose quotient space \(U/R_U\) is sober.
+\item[\textbf{(R2)}] \emph{Local simple connectedness:} \(X\) admits an open cover \((U_\alpha)_{\alpha \in A}\) with \(U_\alpha \in \calB\) such that every equivalence class of \(R_{U_\alpha}\) is topos-simply-connected.
+\item[\textbf{(R2\(_\mathrm{univ}\))}] \emph{Existence of a simply connected \'etale cover:} there exist a surjective local homeomorphism \(p \colon E \to X\), a sober space \(T\), and an open continuous surjection \(\varphi \colon E \to T\) with connected, topos-simply-connected fibres such that \(p^*(r) = \loc(\ker \varphi)\).
+\end{itemize}
+Let \(\calC_{\mathrm{univ}}\) be the category of pairs \((X, r)\) satisfying \textup{\textbf{(R1)}} and \textup{\textbf{(R2\(_\mathrm{univ}\))}}, and let \(\calC_{\mathrm{lsc}}\) be the category of pairs \((X, r)\) satisfying \textup{\textbf{(R1)}} and \textup{\textbf{(R2)}}, with morphisms as in Definition~\ref{def:ler}\textup{(2)}.
+\item Let \((X, Y, f) \in \calC'_{\mathrm{all}}\), and let \(p \colon E \to X\) and \(\varphi \colon E \to T\) be obtained from a sober \'etale atlas \((S, T)\) of \(Y\).
+\begin{itemize}
+\item[\textbf{(F1)}] \emph{Locally open surjection:} \(\varphi \colon E \to T\) is an open continuous surjection.
+\item[\textbf{(F2)}] \emph{Fibrewise locally connected basis:} \(E\) admits a basis of open subsets \(V\) whose non-empty \(\varphi\)-fibres \(V \cap \varphi^{-1}(t)\) are connected.
+\item[\textbf{(F3)}] \emph{Connected and topos-simply-connected fibres:} for every \(t \in T\), the fibre \(\varphi^{-1}(t)\) is connected and topos-simply-connected.
+\item[\textbf{(F4)}] \emph{Local simple sections:} \(X\) admits an open cover \((U_\alpha)_{\alpha \in A}\) together with continuous sections \(\sigma_\alpha \colon U_\alpha \to E\) such that every non-empty fibre of \(\varphi \circ \sigma_\alpha\) is connected and topos-simply-connected.
+\end{itemize}
+By Lemma~\ref{lem:atlas-inv}, \textup{\textbf{(F1)}}--\textup{\textbf{(F4)}} do not depend on the choice of sober \'etale atlas \((S, T)\). Let \(\calC'_{\mathrm{sc}}\) be the full sub-\(2\)-category of \(\calC'_{\mathrm{all}}\) on objects satisfying \textup{\textbf{(F1)}}--\textup{\textbf{(F3)}}, and let \(\calC'_{\mathrm{lsc}}\) be the full sub-\(2\)-category on objects satisfying \textup{\textbf{(F1)}}--\textup{\textbf{(F4)}}.
+\end{enumerate}
+\end{definition}
+
+\subsection{Main results}
+
+\begin{theorem}[Refutation of the bare, manuscript, and related statements]\label{thm:refutations}
+\emph{Check level: refuted here (counterexample with its proof in this note).}
+\begin{enumerate}[label=(\arabic*)]
+\item \emph{Failure of Hom-discreteness and uniqueness without surjectivity (Hua's bare statement \cite[p.~449]{Hua2026}):} For \(X = \{*\}\) and \(Y = \Top(\{*\}) \sqcup B(\Z/2\Z)\) with the open immersion \(f \colon \Top(X) \hookrightarrow Y\), the geometric morphism \(f\) is open (even \'etale) and locally connected, yet for \(\xi = (X, Y, f)\) we have
+\[
+\Aut_{\Hom(\xi, \xi)}(\id_X, \id_Y, \id_f) \cong \Z/2\Z \neq 1,
+\]
+and \(\xi\) induces the same local equivalence relation \(\Delta_{\{*\}}\) on \(X\) as \((X, \Top(\{*\}), \id)\). Replacing \(B(\Z/2\Z)\) by the Sierpi\'nski space topos produces non-invertible \(2\)-morphisms in \(\Hom(\xi, \xi)\).
+\item \emph{Failure of Grothendieck's literal March~1986 statement (``\`a fibres loc.\ connexes \underline{et} connexes'' \cite[p.~145]{Grothendieck1986}), SGA~4~IV Ex.~9.8.3~i), l), and Rosenthal \cite[Thms.~3.8, 4.14]{Rosenthal1984}:} On \(X = S^1\) with \(r = \loc(S^1 \times S^1)\), the three triples \((S^1, \Set, \gamma_{S^1})\), \((S^1, B(\Z/2\Z), f_{P_2})\) (from the connected double cover \(P_2 \to S^1\)), and \((S^1, B\Z, f_{\R})\) (from the universal cover \(\R \to S^1\)) all have open, locally connected, connected geometric morphisms into pairwise non-equivalent topological \'etendues, and all satisfy \(\Lker(f) = r\). Moreover, \(r\) is globally coherent, strictly open, and strictly regular, yet \(\Top(S^1/r) \simeq B\Z\) is neither rigid nor equivalent to \(\Top(S^1/(S^1 \times S^1)) = \Set \simeq \sh(S^1; \Gamma_r)\).
+\item \emph{Failure of \(\Top(X/r)\) to be a topos or an \'etendue without local simple connectedness (refuting SGA~4~IV Ex.~9.8.3~j) and Rosenthal \cite[Thm.~3.9]{Rosenthal1984}):} On \(X = \T^\omega = \prod_{n=1}^\infty S^1\) (and also on the Hawaiian earring \(H\)) with \(r = \loc(X \times X)\), the local equivalence relation \(r\) satisfies \textup{\textbf{(R1)}} and is globally coherent, strictly open, and (for \(\T^\omega\)) strictly regular, yet \(\Top(X/r) = \LocConst(X)\) does not admit countable coproducts and hence is not a topos. Passing to the Grothendieck topos of arbitrary coproducts of locally constant sheaves yields \(B(\varprojlim_N \Z^N)\), which is not an \'etendue.
+\item \emph{Failure of \(r = \Lker(p_r)\) without locally \(T_0\) quotients:} On the two-point indiscrete space \(X = \{a, b\}\), the two distinct globally coherent, strictly open, strictly regular local equivalence relations \(r_1 = \loc(\Delta_X)\) and \(r_2 = \loc(X \times X)\) both have connected, topos-simply-connected fibres and induce the same geometric morphism \(\Top(X) \xrightarrow{\sim} \Set\), with \(\Lker(p_{r_1}) = r_2 \neq r_1\).
+\item \emph{Failure of local connectedness under pointwise fibre hypotheses, and refutation of Rosenthal \cite[Prop.~1.8, Cor.~1.9]{Rosenthal1984}:}
+\begin{itemize}
+\item[(a)] For \(Y = \{0\} \cup \{1/n : n \ge 1\} \subset \R\) and \(X = (S^1 \times Y) \setminus \{(1, 1/n) : n \ge 1\}\), the projection \(f \colon X \to Y\) is an open continuous surjection onto a compact Hausdorff space whose fibres are all connected and locally connected, yet \(f^* \colon \Top(Y) \to \Top(X)\) does not preserve countable products, so \(f\) is not locally connected.
+\item[(b)] On the three-point sober space \(V = \{0, 1, 2\}\) with open sets \(\emptyset, \{1\}, \{2\}, \{1, 2\}, V\) and \(R = \{\{1, 2\}, \{0\}\}\), the local equivalence relation \(r = \loc(R)\) is globally coherent, totally coherent, and strictly open, yet \(\glob(r) = R\) has the disconnected equivalence class \(\{1, 2\}\), and \(V \to V/R\) is not locally connected.
+\end{itemize}
+\item \emph{Non-functoriality of the holonomy quotient:} On the open M\"obius band \(X_2 = (\R \times \R)/\langle (s, t) \mapsto (s+1, -t) \rangle\) foliated by horizontal circles, the inclusion \(u \colon S^1 \hookrightarrow X_2\) of the central leaf \(t = 0\) is a morphism \((S^1, r_1) \to (X_2, r_2)\) in \(\calC_{\mathrm{lsc}}\), yet no geometric morphism \(B\Hol(S^1, r_1) = \Set \to B\Hol(X_2, r_2) \simeq \Top(\R, \Z/2\Z)\) commutes up to \(2\)-isomorphism with \(u\).
+\end{enumerate}
+\end{theorem}
+
+\begin{proposition}[Discreteness of Hom-categories and uniqueness of lifts]\label{prop:discrete}
+\emph{Check level: proved here (complete proof in this note).}
+Let \(\xi_1 = (X_1, Y_1, f_1)\) and \(\xi_2 = (X_2, Y_2, f_2)\) be objects of \(\calC'_{\mathrm{all}}\).
+\begin{enumerate}[label=(\arabic*)]
+\item If \(f_1 \colon \Top(X_1) \to Y_1\) is a surjection of topoi (equivalently, \(f_1^*\) is faithful, equivalently conservative), then the Hom-category \(\Hom_{\calC'_{\mathrm{all}}}(\xi_1, \xi_2)\) is equivalent to a discrete category: every \(2\)-morphism is invertible and between any two parallel \(1\)-morphisms there is at most one \(2\)-morphism.
+\item If \(f_1\) is connected (i.e., \(f_1^*\) is fully faithful), then for any continuous map \(u \colon X_1 \to X_2\) and any two \(1\)-morphisms \((u, v_1, \alpha_1)\) and \((u, v_2, \alpha_2)\) from \(\xi_1\) to \(\xi_2\) with the same underlying map \(u\), there exists a unique \(2\)-isomorphism \((u, v_1, \alpha_1) \Rightarrow (u, v_2, \alpha_2)\).
+\item Connectedness cannot be weakened to surjectivity in~\textup{(2)}: for discrete \(X_1 = \{0, 1\}\) with \(f_1 \colon \Top(X_1) \to \Set\), \(X_2 = S^1\) with \(f_2 \colon \Top(S^1) \to B(\Z/2\Z)\) from the connected double cover, and constant \(u \colon X_1 \to S^1\), there exist two non-isomorphic \(1\)-morphisms over \(u\).
+\end{enumerate}
+\end{proposition}
+
+\begin{theorem}[Exact monodromy equivalence]\label{thm:main}
+\emph{Check level: proved here (complete proof in this note).}
+The \(2\)-category \(\calC'_{\mathrm{sc}}\) has Hom-categories equivalent to discrete categories. Moreover:
+\begin{enumerate}[label=(\arabic*)]
+\item For every \((X, r) \in \calC_{\mathrm{univ}}\), Grothendieck's category \(\Top(X/r)\) is a topological \'etendue (presented by an explicit \'etale topological monodromy groupoid \(\calG_E = (\calG_1 \rightrightarrows T)\)), and the canonical geometric morphism \(p_r \colon \Top(X) \to \Top(X/r)\) is open, locally connected, and connected, with \((X, \Top(X/r), p_r) \in \calC'_{\mathrm{sc}}\).
+\item The assignments
+\[
+F \colon (X, r) \longmapsto (X, \Top(X/r), p_r), \qquad G \colon (X, Y, f) \longmapsto (X, \Lker(f))
+\]
+extend to mutually inverse equivalences between the \(1\)-category \(\calC_{\mathrm{univ}}\) and the \(2\)-category \(\calC'_{\mathrm{sc}}\) (equivalently, its \(1\)-category of \(2\)-isomorphism classes of \(1\)-morphisms), satisfying \(G \circ F = \id_{\calC_{\mathrm{univ}}}\) strictly and \(F \circ G \simeq \id_{\calC'_{\mathrm{sc}}}\) canonically.
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}[Purely local equivalence and foliated manifolds]\label{cor:local}
+\emph{Check level: proved here (complete proof in this note).}
+Every pair \((X, r) \in \calC_{\mathrm{lsc}}\) belongs to \(\calC_{\mathrm{univ}}\): for any open cover \((U_\alpha)_{\alpha \in A}\) witnessing \textup{\textbf{(R2)}} with quotients \(T_\alpha = U_\alpha / R_{U_\alpha}\), taking \(E = \bigsqcup_\alpha U_\alpha \to X\) and \(T = \bigsqcup_\alpha T_\alpha\) yields an explicit \'etale topological monodromy groupoid \(\calG = (\calG_1 \rightrightarrows \bigsqcup_\alpha T_\alpha)\) such that \(\Top(X/r) \simeq B\calG\). The functors \(F\) and \(G\) restrict to an equivalence \(\calC_{\mathrm{lsc}} \simeq \calC'_{\mathrm{lsc}}\). In particular, every topological or smooth foliation \((M, \calF)\) on a manifold lies in \(\calC_{\mathrm{lsc}}\), and its monodromy quotient topos \(\Top(M/r_{\calF})\) is characterized up to equivalence by \textup{\textbf{(F1)}}--\textup{\textbf{(F3)}}.
+\end{corollary}
+
+\begin{remark}[Scope of \textbf{(R2)} versus local bases of simply connected opens]\label{rem:cone}
+Condition \textup{\textbf{(R2)}} asks only for an open \emph{cover} of \(X\) by charts with topos-simply-connected fibres, not a \emph{basis}. For example, the cone \(CH\) over the Hawaiian earring with \(r = \loc(CH \times CH)\) is not locally simply connected at the origin of \(H \subset CH\), yet the single-set cover \(\{CH\}\) witnesses \textup{\textbf{(R2)}} because \(CH\) is contractible, so \((CH, r) \in \calC_{\mathrm{lsc}}\) with \(\Top(CH/r) \simeq \Set\).
+\end{remark}
+
+\section{Proofs of Theorem~\ref{thm:refutations} and Proposition~\ref{prop:discrete}}
+
+\begin{proof}[Proof of Proposition~\ref{prop:discrete}]
+We first recall why faithfulness and conservativity coincide for the inverse image functor \(f_1^* \colon Y_1 \to \Top(X_1)\) of a geometric morphism. Suppose \(f_1^*\) is faithful, and let \(m \colon A \to B\) be a morphism in \(Y_1\) such that \(f_1^*(m)\) is an isomorphism. For the kernel pair \(k_1, k_2 \colon A \times_B A \rightrightarrows A\), left exactness of \(f_1^*\) gives \(f_1^*(k_1) = f_1^*(k_2)\) since \(f_1^*(m)\) is monic; faithfulness yields \(k_1 = k_2\), so \(m\) is monic. Similarly, if \(g_1 m = g_2 m\) in \(Y_1\), then \(f_1^*(g_1) f_1^*(m) = f_1^*(g_2) f_1^*(m)\) implies \(f_1^*(g_1) = f_1^*(g_2)\) since \(f_1^*(m)\) is epic, so \(g_1 = g_2\); hence \(m\) is epic. Since \(Y_1\) is a topos, every monic and epic morphism is an isomorphism. Thus \(f_1^*\) is conservative.
+
+For~(1), let \(\beta \colon (u, v_1, \alpha_1) \Rightarrow (u, v_2, \alpha_2)\) be a \(2\)-morphism in \(\calC'_{\mathrm{all}}\). By Definition~\ref{def:Cprime}, \(\alpha_2 \circ f_1^*(\beta) = \alpha_1\), so for every object \(A \in Y_2\),
+\[
+f_1^*(\beta_A) = (\alpha_2)_A^{-1} \circ (\alpha_1)_A.
+\]
+Since the right-hand side is an isomorphism and \(f_1^*\) is conservative, \(\beta_A\) is an isomorphism for every \(A \in Y_2\); hence \(\beta\) is invertible. If \(\beta'\) is another \(2\)-morphism between the same \(1\)-morphisms, then \(f_1^*(\beta_A) = (\alpha_2)_A^{-1} \circ (\alpha_1)_A = f_1^*(\beta'_A)\), and faithfulness of \(f_1^*\) gives \(\beta_A = \beta'_A\), so \(\beta = \beta'\). Thus \(\Hom_{\calC'_{\mathrm{all}}}(\xi_1, \xi_2)\) is equivalent to a discrete category.
+
+For~(2), suppose \(f_1^*\) is fully faithful. Given \((u, v_1, \alpha_1)\) and \((u, v_2, \alpha_2)\) over the same \(u \colon X_1 \to X_2\), for each \(A \in Y_2\) the isomorphism \((\alpha_2)_A^{-1} \circ (\alpha_1)_A \colon f_1^*(v_1^*(A)) \xrightarrow{\sim} f_1^*(v_2^*(A))\) lifts via full faithfulness of \(f_1^*\) to a unique isomorphism \(\beta_A \colon v_1^*(A) \xrightarrow{\sim} v_2^*(A)\) with \(f_1^*(\beta_A) = (\alpha_2)_A^{-1} \circ (\alpha_1)_A\). Naturality of \(\beta\) in \(A\) follows from naturality of \(\alpha_1, \alpha_2\) and faithfulness of \(f_1^*\).
+
+For~(3), take \(X_1 = \{0, 1\}\) discrete, \(Y_1 = \Set\), \(f_1 \colon \Top(X_1) \to \Set\) the terminal geometric morphism, \(X_2 = S^1\), \(Y_2 = B(\Z/2\Z)\) (the topos of \(\Z/2\Z\)-sets), \(f_2 \colon \Top(S^1) \to B(\Z/2\Z)\) the geometric morphism classifying the connected double cover \(P_2 = S^1 \xrightarrow{z \mapsto z^2} S^1\) (so \(f_2^*(A) = P_2 \times_{\Z/2\Z} A\)), and \(u \colon X_1 \to S^1\) constant at \(1 \in S^1\). Let \(v \colon \Set \to B(\Z/2\Z)\) be the unique point (whose inverse image \(v^*\) forgets the \(\Z/2\Z\)-action). For \(A \in B(\Z/2\Z)\), \(f_1^*(v^*(A))\) is the sheaf on \(\{0, 1\}\) with stalk \(A\) at both \(0\) and \(1\), while \(u^*(f_2^*(A))\) has stalk \((P_2)_1 \times_{\Z/2\Z} A \cong A\) (fixing a base point \(p_0 \in (P_2)_1\)) at both \(0\) and \(1\). Let \(\tau \in \Z/2\Z\) be the non-identity element. Define \(\alpha_1, \alpha_2 \colon f_1^* v^* \xrightarrow{\sim} u^* f_2^*\) by setting \((\alpha_1)_A = (\id_A, \id_A)\) at \((0, 1)\) and \((\alpha_2)_A = (\id_A, \tau \cdot (-))\) at \((0, 1)\); both are natural isomorphisms in \(A \in B(\Z/2\Z)\). Every natural transformation \(\beta \colon v^* \Rightarrow v^*\) is given by the action of a single element \(g \in \Z/2\Z\) (determined by \(\beta_{\Z/2\Z}(1)\)), so \(f_1^*(\beta)_A = (g \cdot (-), g \cdot (-))\) acts identically on stalks \(0\) and \(1\). Hence \(\alpha_2 \circ f_1^*(\beta) = (g \cdot (-), \tau g \cdot (-)) \neq (\id, \id) = \alpha_1\) for both \(g \in \Z/2\Z\). Therefore \((u, v, \alpha_1)\) and \((u, v, \alpha_2)\) are not \(2\)-isomorphic.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:refutations}]
+We prove parts~(1)--(6) in order.
+
+\smallskip\noindent\textbf{Part~(1).}
+Take \(X = \{*\}\) and \(Y = \Top(\{*\}) \sqcup B(\Z/2\Z)\), which is a topological \'etendue with sober \'etale atlas \(S = 1_{\Top(\{*\})} \sqcup (\Z/2\Z) \twoheadrightarrow 1_Y\), \(Y_{/S} \simeq \Top(\{*\} \sqcup \{*\})\). The open immersion \(f \colon \Top(X) \hookrightarrow Y\) is \'etale (slice over the open subobject \(1_{\Top(\{*\})} \hookrightarrow 1_Y\)), hence open and locally connected. Its inverse image \(f^* \colon Y \to \Top(X) \simeq \Set\) projects onto the first summand. For \(\xi = (X, Y, f)\), any \(2\)-automorphism \(\beta\) of \((\id_X, \id_Y, \id_f)\) consists of natural automorphisms \(\beta_{\mathrm{pt}} \colon \id_{\Top(\{*\})} \Rightarrow \id_{\Top(\{*\})}\) and \(\beta_G \colon \id_{B(\Z/2\Z)} \Rightarrow \id_{B(\Z/2\Z)}\) such that \(f^*(\beta) = \beta_{\mathrm{pt}} = \id\). Since \(\Z/2\Z\) is abelian, natural automorphisms of \(\id_{B(\Z/2\Z)}\) correspond bijectively to elements of the center \(Z(\Z/2\Z) = \Z/2\Z\). Thus \(\Aut_{\Hom(\xi, \xi)}(\id_X, \id_Y, \id_f) \cong \Z/2\Z\). Moreover, \(f^*(S) = 1_{\Top(X)}\), so \(\Lker(f) = \Delta_{\{*\}} = \Lker(\id_{\Top(X)})\), even though \(Y \not\simeq \Top(\{*\})\).
+
+If instead we take \(Y' = \Top(\{*\}) \sqcup \Top(\Sigma)\), where \(\Sigma = \{0, 1\}\) is the Sierpi\'nski space (\(\{1\}\) open, \(\{0\}\) closed), and \(f' \colon \Top(\{*\}) \hookrightarrow Y'\), let \(v_0, v_1 \colon Y' \to Y'\) be the geometric morphisms fixing the first summand and sending \(\Sigma\) constantly to \(0\) and \(1\), respectively. Since \(0 \in \overline{\{1\}}\), the specialization \(1 \leadsto 0\) induces a non-invertible natural transformation \(v_0^* \Rightarrow v_1^*\) that is the identity on the first summand, giving a non-invertible \(2\)-morphism \((\id_X, v_0, \id) \Rightarrow (\id_X, v_1, \id)\) in \(\Hom(\xi', \xi')\).
+
+\smallskip\noindent\textbf{Part~(2).}
+Let \(X = S^1\) and \(r = \loc(S^1 \times S^1)\). Since \(S^1\) is connected, every open cover \(\mathcal{V}\) of \(S^1\) generates \(S^1 \times S^1\), so \(\glob(r) = S^1 \times S^1\) and \(r = \loc(\glob(r))\) is globally coherent. For every open \(U \subseteq S^1\), the equivalence relation \(R_U\) whose classes are the connected components of \(U\) is open (since \(S^1\) is locally connected) and has connected classes, hence \(\glob(r|_U) = R_U\) and \(\loc(R_U) = r|_U\); thus \(r\) is totally coherent and strictly open. Because \(S^1\) is a topological group, left translations provide global invertible sections of \(\pr_1 \colon S^1 \times S^1 \to S^1\) through every pair \((x, y) \in S^1 \times S^1\), so \(r\) is strictly regular in the sense of \cite[Def.~4.6]{Rosenthal1984}.
+
+Now consider the three triples
+\[
+\xi_1 = (S^1, \Set, \gamma_{S^1}), \qquad
+\xi_2 = (S^1, B(\Z/2\Z), f_{P_2}), \qquad
+\xi_\infty = (S^1, B\Z, f_{\R}).
+\]
+They correspond respectively to the connected regular covering spaces \(P_1 = S^1\) (\(G_1 = \{1\}\)), \(P_2 = S^1 \xrightarrow{z^2} S^1\) (\(G_2 = \Z/2\Z\)), and \(P_\infty = \R \xrightarrow{e^{2\pi i t}} S^1\) (\(G_\infty = \Z\)) via \cite[Cor.~2.4]{Moerdijk1991}. For any discrete group \(G\) and connected principal \(G\)-bundle \(p \colon P \to S^1\), the canonical sober \'etale atlas \(S = G \twoheadrightarrow 1_{BG}\) satisfies \((BG)_{/G} \simeq \Set = \Top(\{*\})\), \(f_P^*(G) = P\), and \(\varphi \colon P \to \{*\}\) is the terminal map. Hence:
+\begin{itemize}
+\item \(\varphi \colon P \to \{*\}\) is open and surjective, with connected, locally connected fibre \(P\), so \(f_P\) is open, locally connected (with \((f_P)_!(F) = \pi_0(F \times_{S^1} P)\) as a \(G\)-set), and connected (\((f_P)_!(1) = \pi_0(P) = 1_{BG}\));
+\item locally on open arcs \(U_i \subset S^1\) trivializing \(P\), \(\varphi \circ \sigma_i \colon U_i \to \{*\}\) is constant, so \(\Lker(f_P) = \loc(S^1 \times S^1) = r\).
+\end{itemize}
+Yet the three target topological \'etendues \(\Set\), \(B(\Z/2\Z)\), and \(B\Z\) are pairwise non-equivalent (the automorphism groups of their unique points up to isomorphism are \(\{1\}\), \(\Z/2\Z\), and \(\Z\)).
+
+Finally, compute \(\Top(S^1/r)\) directly from Definition~\ref{def:ler}(4). A sheaf \(F \to S^1\) has an \(r\)-structure iff every \(x \in S^1\) has an open arc neighborhood \(U\) on which \(F|_U\) is pulled back from a sheaf on \(U/(U \times U) = \{*\}\), i.e., \(F|_U\) is constant; because each arc \(U\) is connected, the \(r\)-structure on a locally constant sheaf is unique (identifying points in the same constant slice over \(U\)) and every sheaf morphism preserves it. Hence \(\Top(S^1/r) = \LocConst(S^1) \simeq B(\pi_1(S^1)) = B\Z\). In particular, \(\Top(S^1/r) \simeq B\Z\) is not rigid (its point has automorphism group \(\Z\), refuting \cite[Exp.~IV, Ex.~9.8.3~l)]{SGA4}) and is not equivalent to \(\Top(S^1/(S^1 \times S^1)) = \Set\) (refuting \cite[Exp.~IV, Ex.~9.8.3~i)]{SGA4} and \cite[Thm.~3.8]{Rosenthal1984}). Moreover, in \cite[\S4]{Rosenthal1984}, the Pradines holonomy groupoid \(\Gamma_r\) is the quotient of germs of local homeomorphisms of \(S^1\) modulo those locally taking values in \(W = S^1 \times S^1\), which identifies all germs with the same source and target; hence \(\Gamma_r = S^1 \times S^1\) and \(\sh(S^1; \Gamma_r) \simeq \Set \not\simeq B\Z \simeq \Top(S^1/r)\), refuting \cite[Prop.~4.13, Thm.~4.14]{Rosenthal1984}.
+
+\smallskip\noindent\textbf{Part~(3).}
+Let \(X = \T^\omega = \prod_{n=1}^\infty S^1\) with the product topology and \(r = \loc(X \times X)\). Then \(X\) is a compact Hausdorff, connected, locally path-connected topological group. Every open box \(U = \prod_{n=1}^N I_n \times \prod_{n > N} S^1\) (with \(I_n \subseteq S^1\) open arcs) is connected and has \(r|_U = \loc(U \times U)\) with quotient \(\{*\}\) (sober), so \(r\) satisfies \textup{\textbf{(R1)}} and is globally coherent and strictly open; since \(X\) is a topological group, translations give global invertible sections of \(\pr_1 \colon X \times X \to X\), so \(r\) is strictly regular. By the same argument as in Part~(2), an object of \(\Top(X/r)\) is precisely a locally constant sheaf on \(X\) (every \(x \in X\) has an open neighborhood \(W\) on which \(F|_W\) is constant), with unique \(r\)-structure, so \(\Top(X/r) = \LocConst(X)\).
+
+For each \(n \ge 1\), let \(F_n \to X\) be the connected \(2\)-sheeted covering space pulled back from the double cover \(S^1 \xrightarrow{z^2} S^1\) along the \(n\)-th projection \(\pr_n \colon X \to S^1\); each \(F_n\) belongs to \(\LocConst(X)\). Suppose for contradiction that the family \(\{F_n\}_{n \ge 1}\) has a coproduct \(C \in \LocConst(X)\) with structure morphisms \(\iota_n \colon F_n \to C\). Since \(C\) is locally constant at the identity \(e = (1, 1, \dots) \in X\), there exist \(N \ge 1\) and open arcs \(I_1, \dots, I_N \ni 1\) such that \(C\) is constant on \(W = I_1 \times \dots \times I_N \times \prod_{n > N} S^1\). In particular, \(C\) is constant on the circle \(L_{N+1} = \{1\}^N \times S^1 \times \{1\}^\infty \subset W\). Because \(F_{N+1}|_{L_{N+1}}\) is the connected double cover of \(L_{N+1}\) and \(C|_{L_{N+1}} \cong L_{N+1} \times D\) is constant with \(D\) discrete, \(\iota_{N+1}|_{L_{N+1}}\) must map \(F_{N+1}|_{L_{N+1}}\) into a single slice \(L_{N+1} \times \{d\}\), so \(\iota_{N+1}\) identifies the two distinct points of the stalk \((F_{N+1})_e\). On the other hand, let \(E := F_{N+1} \sqcup 1_X \in \LocConst(X)\), with maps \(g_{N+1} \colon F_{N+1} \hookrightarrow E\) (first summand) and \(g_m \colon F_m \to 1_X \hookrightarrow E\) (second summand) for \(m \neq N+1\). The coproduct property yields \(h \colon C \to E\) with \(h \circ \iota_{N+1} = g_{N+1}\), which is injective on \((F_{N+1})_e\), a contradiction. Thus \(\Top(\T^\omega/r)\) lacks countable coproducts and is not a topos, refuting \cite[Exp.~IV, Ex.~9.8.3~j)]{SGA4} and \cite[Thm.~3.9]{Rosenthal1984}.
+
+The identical argument applies to the Hawaiian earring \(H = \bigcup_{n=1}^\infty C_n \subset \R^2\) (where \(C_n\) is the circle of radius \(1/n\) centered at \((1/n, 0)\)) with \(r = \loc(H \times H)\), taking \(F_n\) to be the \(2\)-sheeted cover nontrivial only on \(C_n\) and choosing \(N\) so that \(C_{N+1} \subset W\) for a trivializing neighborhood \(W\) of \(0 \in H\).
+
+Finally, consider the Grothendieck topos \(\mathcal{E}\) of arbitrary coproducts of objects of \(\LocConst(\T^\omega)\), which is equivalent to the classifying topos \(B(\varprojlim_N \Z^N)\) of continuous discrete actions of the prodiscrete group \(\varprojlim_N \Z^N\). Suppose \(\mathcal{E}\) were an \'etendue, and let \(S \twoheadrightarrow 1_{\mathcal{E}}\) have localic slice \(\mathcal{E}_{/S}\). Write \(S\) as a coproduct of connected locally constant sheaves on \(\T^\omega\), and choose one non-empty connected summand \(S_0 \hookrightarrow S\). Then \(\mathcal{E}_{/S_0}\) is also localic, and because \(S_0\) is connected, its only subobjects in \(\mathcal{E}\) are \(\emptyset\) and \(S_0\) (a monomorphism of locally constant sheaves over a connected space has locally constant fibre inclusion, hence clopen image). Hence \(\Sub_{\mathcal{E}_{/S_0}}(1) = \{\emptyset, 1\}\), forcing \(\mathcal{E}_{/S_0} \simeq \Set\), so every object \(A \to S_0\) in \(\mathcal{E}_{/S_0}\) would be a coproduct of copies of \(S_0\) and in particular would split if non-empty. Choose \(N\) so that \(S_0\) is trivial on \(L_{N+1}\); then \(L_{N+1}\) lifts to a closed loop \(\tilde{L}_{N+1} \subset S_0\), over which \(S_0 \times F_{N+1} \to S_0\) is a nontrivial \(2\)-sheeted covering space and therefore admits no section, a contradiction. Thus \(\mathcal{E}\) is not an \'etendue.
+
+\smallskip\noindent\textbf{Part~(4).}
+Let \(X = \{a, b\}\) with the indiscrete topology \(\calO(X) = \{\emptyset, X\}\). Every presheaf \(P\) on \(X\) with \(P(\emptyset) = \{*\}\) is a sheaf, so \(Q_X(X) = \Equiv(X) = \{\Delta_X, X \times X\}\). Put \(r_1 = \loc(\Delta_X)\) and \(r_2 = \loc(X \times X)\). Both are globally coherent, strictly open, and strictly regular (with connected, contractible fibres), and \(r_1 \neq r_2\). A sheaf \(F\) on \(X\) is a constant \'etale space \(S \times X \to X\) with \(S\) discrete. For \(r_1 = \Delta_X\), there is a unique \(r_1\)-structure \(\Delta_{S \times X}\). For \(r_2 = X \times X\), an equivalence relation \(S_X\) on \(S \times X\) makes \((S \times X)/S_X \to \{*\}\) a discrete space iff every \(S_X\)-equivalence class is open in \(S \times X\); since the open sets of \(S \times X\) are unions of \(\{s\} \times X\) and each class meets \(S \times \{a\}\) in one point, the unique valid \(S_X\) identifies \((s, a) \sim (s, b)\). Hence \(\Top(X/r_1) \simeq \Set \simeq \Top(X/r_2)\) with the same forgetful equivalence \(\Top(X) \simeq \Set\). The sober space of \(\Set\) is \(\{*\}\), so \(\Lker(\Top(X) \xrightarrow{\sim} \Set) = \ker(X \to \{*\}) = X \times X = r_2 \neq r_1\).
+
+\smallskip\noindent\textbf{Part~(5).}
+For~(a), let \(Y = \{0\} \cup \{1/n : n \ge 1\} \subset \R\), \(X = (S^1 \times Y) \setminus \{(1, 1/n) : n \ge 1\}\), and \(f = \pr_2 \colon X \to Y\). Every basic open set \((I \times W) \cap X\) (with \(I \subseteq S^1\) non-empty open and \(W \subseteq Y\) open) projects onto \(W\) because \(I \setminus \{1\} \neq \emptyset\), so \(f\) is an open continuous surjection. Its fibres are \(f^{-1}(0) = S^1\) and \(f^{-1}(1/n) = S^1 \setminus \{1\} \cong (0, 1)\), all connected and locally connected. Let \(F_k = \Delta_Y(\{0, 1\}) \in \Top(Y)\) for \(k \ge 1\), and consider the canonical comparison morphism \(\gamma \colon f^*(\prod_{k=1}^\infty F_k) \to \prod_{k=1}^\infty f^*(F_k)\) in \(\Top(X)\). On the open set \(U = (\{e^{i\theta} : -\pi/2 < \theta < \pi/2\} \times Y) \cap X\), each subset \(U_k^+ = \{(e^{i\theta}, 1/k) : 0 < \theta < \pi/2\}\) is both open and closed in \(U\) (since \(\{1/k\}\) is clopen in \(Y\) and \((1, 1/k) \notin X\)), so its characteristic function \(g_k = \mathbf{1}_{U_k^+} \colon U \to \{0, 1\}\) is continuous. Thus \(g = (g_k)_{k \ge 1}\) is a section of \(\prod_{k=1}^\infty f^*(F_k)\) over \(U\). If the germ of \(g\) at \(x_0 = (1, 0) \in U\) lay in the image of \(\gamma_{x_0}\), there would exist an open neighborhood \(V \subseteq U\) of \(x_0\), an open neighborhood \(W \subseteq Y\) of \(0\) with \(f(V) \subseteq W\), and a section \(h = (h_k)_{k \ge 1} \in \prod_{k=1}^\infty C(W, \{0, 1\})\) such that \(g_k(x) = h_k(f(x))\) for all \(k \ge 1\) and all \(x \in V\). Choosing \(\varepsilon \in (0, \pi/2)\) and \(N \ge 1\) so that \((\{e^{i\theta} : -\varepsilon < \theta < \varepsilon\} \times \{0, 1/N, 1/(N+1), \dots\}) \cap X \subseteq V\), both \(x^- = (e^{-i\varepsilon/2}, 1/N)\) and \(x^+ = (e^{+i\varepsilon/2}, 1/N)\) lie in \(V\) with \(f(x^-) = 1/N = f(x^+)\), yet \(g_N(x^-) = 0 \neq 1 = g_N(x^+)\), a contradiction. Hence \(f^*\) does not preserve countable products and therefore has no left adjoint \(f_!\); thus \(f\) is not locally connected.
+
+For~(b), let \(V = \{0, 1, 2\}\) with opens \(\emptyset, \{1\}, \{2\}, \{1, 2\}, V\). Every irreducible closed subset of \(V\) (\(\{0\} = \overline{\{0\}}\), \(\{0, 1\} = \overline{\{1\}}\), \(\{0, 2\} = \overline{\{2\}}\)) has a unique generic point, so \(V\) is sober. Let \(R \in \Equiv(V)\) have equivalence classes \(\{1, 2\}\) and \(\{0\}\). The saturations of the opens \(\{1\}\), \(\{2\}\), \(\{1, 2\}\), \(V\) are \(\{1, 2\}\), \(\{1, 2\}\), \(\{1, 2\}\), \(V\), all open, so \(R\) is open; the quotient \(W = V/R = \{[0], [1]\}\) is the Sierpi\'nski space with \(\{[1]\}\) open. Put \(r = \loc(R)\). Every open cover of \(V\) contains \(V\) itself (the sole open neighborhood of \(0\)), so \(\glob(r) = R\) and \(\loc(\glob(r)) = r\). On the open subset \(\{1, 2\}\) (discrete), \(r|_{\{1, 2\}} = \loc(\Delta_{\{1, 2\}})\), so \(\glob(r|_{\{1, 2\}}) = \Delta_{\{1, 2\}}\) and \(\loc(\glob(r|_{\{1, 2\}})) = r|_{\{1, 2\}}\); the remaining opens have cardinality \(\le 1\). Thus \(r\) is globally coherent, totally coherent, and strictly open, yet \(\glob(r) = R\) has the disconnected class \(\{1, 2\}\), refuting \cite[Prop.~1.8, Cor.~1.9]{Rosenthal1984}. Moreover, for \(q \colon V \to W\), a sheaf on \(W\) is a map \(F_0 \to F_1\) and a sheaf on \(V\) is a pair of maps \(G_0 \to G_1\), \(G_0 \to G_2\); thus \(q_!(V) = W\) (since \(\Gamma(V, q^*F) = F_0\)), whereas \(q_!(\{1, 2\}) = q_!(\{1\}) \sqcup q_!(\{2\}) = \{[1]\} \sqcup \{[1]\} \not\cong \{[1]\} = q_!(V) \times_W \{[1]\}\). Hence Beck--Chevalley fails along \(\{[1]\} \hookrightarrow W\) and \(q \colon \Top(V) \to \Top(W)\) is not locally connected.
+
+\smallskip\noindent\textbf{Part~(6).}
+Let \(X_2 = (\R \times \R)/\Z\), where \(n \in \Z\) acts by \((s, t) \mapsto (s + n, (-1)^n t)\), equipped with the foliation \(\calF_2\) by horizontal lines \(t = \text{const}\) (local equivalence relation \(r_2\)). Every leaf is homeomorphic to \(S^1\); the transversal \(T = \{0\} \times \R \cong \R\) meets every leaf, with holonomy generated by the involution \(t \mapsto -t\) on \(\R\). Since the germ of \(t \mapsto -t\) at \(0\) is nontrivial of order~\(2\) while the action is free on \(\R \setminus \{0\}\), the holonomy topos is \(B\Hol(X_2, r_2) \simeq \Top(\R, \Z/2\Z)\) (sheaves on \(\R\) with a \(\Z/2\Z\)-action covering \(t \mapsto -t\)), and the canonical morphism \(h_2 \colon \Top(X_2) \to \Top(\R, \Z/2\Z)\) pulls back the \(\Z/2\Z\)-sheaf \(E_0 = \R \times (\Z/2\Z)\) (where \(\Z/2\Z\) acts diagonally by \((t, g) \mapsto (-t, -g)\)) to the \(2\)-sheeted cover \((\R \times \R)/(2\Z) \to X_2\). Let \(X_1 = S^1\) with \(r_1 = \loc(S^1 \times S^1)\) and let \(u \colon S^1 \hookrightarrow X_2\) be the inclusion of the central leaf \(t = 0\). Then \(r_1 = u^*(r_2)\), so \(u\) is a morphism in \(\calC_{\mathrm{lsc}}\). Its holonomy topos is \(B\Hol(S^1, r_1) = \Set\) with \(h_1 = \gamma_{S^1} \colon \Top(S^1) \to \Set\). For any geometric morphism \(v \colon \Set \to \Top(\R, \Z/2\Z)\), the sheaf \(h_1^*(v^*(E_0))\) is a constant sheaf on \(S^1\). However, \(u^*(h_2^*(E_0))\) is the connected \(2\)-sheeted covering space \(S^1 \xrightarrow{z^2} S^1\), which is not constant. Hence \(v \circ h_1 \not\simeq h_2 \circ u\) for every \(v\).
+\end{proof}
+
+\section{Auxiliary lemmas for the equivalence}
+
+The proofs of Theorem~\ref{thm:main} and Corollary~\ref{cor:local} rest on three self-contained lemmas: atlas invariance of \(\Lker(f)\) and \textup{\textbf{(F1)}}--\textup{\textbf{(F4)}}, local connectedness from a connected-fibre open basis, and descent of \(\loc(\ker \varphi)\)-sheaves along topos-simply-connected fibres.
+
+\begin{lemma}[Sober \'etale spaces and atlas invariance]\label{lem:atlas-inv}
+\emph{Check level: proved here (complete proof in this note).}
+\begin{enumerate}[label=(\arabic*)]
+\item If \(q \colon T_1 \to T\) is a local homeomorphism and \(T\) is sober, then \(T_1\) is sober.
+\item Let \(\xi = (X, Y, f) \in \calC'_{\mathrm{all}}\). For any two sober \'etale atlases \((S, T)\) and \((S', T')\) of \(Y\), with induced maps \(p \colon E \to X\), \(\varphi \colon E \to T\) and \(p' \colon E' \to X\), \(\varphi' \colon E' \to T'\), let \((S'', T'')\) be the product atlas \(S'' = S \times S' \twoheadrightarrow 1_Y\) with local homeomorphisms \(d_0 \colon T'' \to T\) and \(d_1 \colon T'' \to T'\). Then \(E'' = E \times_X E'\) satisfies
+\[
+E'' \cong E \times_T T'' \quad \text{and} \quad E'' \cong E' \times_{T'} T''
+\]
+as topological spaces over \(T''\).
+\item Consequently, the local equivalence relation \(\Lker(f) \in Q_X(X)\) is well-defined and independent of the choice of sober \'etale atlas, open cover, and local sections, and each of the conditions \textup{\textbf{(F1)}}--\textup{\textbf{(F4)}} in Definition~\ref{def:conditions}\textup{(2)} is independent of the choice of sober \'etale atlas.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For~(1), let \(Z \subseteq T_1\) be a non-empty irreducible closed subset. Choose an open subset \(W \subseteq T_1\) meeting \(Z\) on which \(q|_W \colon W \xrightarrow{\sim} q(W) \subseteq T\) is a homeomorphism onto an open subset of \(T\). Then \(Z \cap W\) is non-empty, dense in \(Z\), and irreducible in \(W\). Hence \(q(Z \cap W)\) is irreducible in the open subspace \(q(W)\) of the sober space \(T\). Since every open subspace of a sober space is sober, the closure of \(q(Z \cap W)\) in \(q(W)\) has a unique generic point \(t \in q(W)\). Its preimage \(z = (q|_W)^{-1}(t) \in W\) lies in \(Z \cap W\) (as \(Z \cap W\) is closed in \(W\)) and satisfies \(\overline{\{z\}} \cap W = Z \cap W\), hence \(\overline{\{z\}} = \overline{Z \cap W} = Z\). Uniqueness of \(z\) follows because \(T_1\) is \(T_0\): distinct points in the same fibre of \(q\) have disjoint homeomorphic open neighborhoods, and points in different fibres are separated by preimages of opens in \(T\).
+
+For~(2), in \(Y_{/S} \simeq \Top(T)\) the object \(\pr_1^*(S') = (S \times S' \to S)\) corresponds to an \'etale space \(d_0 \colon T'' \to T\), which is surjective because \(S' \twoheadrightarrow 1_Y\) is epic and sober by~(1); moreover \(Y_{/S''} \simeq (Y_{/S})_{/\pr_1^*(S')} \simeq \Top(T'')\). Applying the inverse image functor \((f_{/S})^* = \varphi^* \colon \Top(T) \to \Top(E)\) to \(d_0 \colon T'' \to T\) produces the topological fibre product \(E \times_T T'' \to E\). On the other hand, \(f^*(S \times S') = f^*(S) \times f^*(S')\) in \(\Top(X)\) corresponds to \(E \times_X E' \to E\). Hence \(E'' = E \times_X E' \cong E \times_T T''\) over \(T''\), and symmetrically \(E'' \cong E' \times_{T'} T''\).
+
+For~(3), take first a single sober \'etale atlas \((S, T)\) and apply~(2) with \(S' = S\), obtaining the \'etale topological groupoid \(d_0, d_1 \colon T_1 \rightrightarrows T\) with \(Y_{/S \times S} \simeq \Top(T_1)\) and \(T_1\) sober. Given two local sections \(\sigma_i \colon U_i \to E\) and \(\sigma_j \colon U_j \to E\) of \(p \colon E \to X\), the pair \((\sigma_i, \sigma_j) \colon U_i \cap U_j \to E \times_X E\) composes with \(\varphi_1 \colon E \times_X E \to T_1\) to a continuous map \(\psi_{ij} \colon U_i \cap U_j \to T_1\) with \(d_0 \circ \psi_{ij} = \varphi_i|_{U_i \cap U_j}\) and \(d_1 \circ \psi_{ij} = \varphi_j|_{U_i \cap U_j}\). For any \(z \in U_i \cap U_j\), since \(d_0\) and \(d_1\) are local homeomorphisms, there is an open neighborhood \(O \subseteq T_1\) of \(\psi_{ij}(z)\) such that \(d_0|_O \colon O \xrightarrow{\sim} V_0\) and \(d_1|_O \colon O \xrightarrow{\sim} V_1\) are homeomorphisms onto open subsets of \(T\). Setting \(\tau = (d_1|_O) \circ (d_0|_O)^{-1} \colon V_0 \xrightarrow{\sim} V_1\) and \(W = \psi_{ij}^{-1}(O)\), we have \(\varphi_j|_W = \tau \circ \varphi_i|_W\), so \(\ker(\varphi_i)|_W = \ker(\varphi_j)|_W\). Thus the local relations \(\ker(\varphi_i)\) glue to \(\Lker(f) \in Q_X(X)\). The identical argument using \(S \times S'\) shows that \((S, T)\) and \((S', T')\) define the same section \(\Lker(f)\).
+
+For atlas invariance of \textup{\textbf{(F1)}}--\textup{\textbf{(F4)}}, note that in~(2) both \(d_0 \colon T'' \to T\) and \(d_1 \colon T'' \to T'\) are surjective local homeomorphisms, so it suffices to compare \(\varphi \colon E \to T\) with \(\varphi'' \colon E'' = E \times_T T'' \to T''\):
+\begin{itemize}
+\item \textup{\textbf{(F1)}}: if \(\varphi\) is an open surjection, its pullback \(\varphi''\) along \(d_0\) is an open surjection; conversely, if \(\varphi''\) is an open surjection, then \(\varphi(U) = d_0(\varphi''(\pr_1^{-1}(U)))\) is open for every open \(U \subseteq E\) and \(\varphi(E) = d_0(T'') = T\).
+\item \textup{\textbf{(F2)}}: if \(\calB_E\) is a basis of \(E\) with connected non-empty \(\varphi\)-fibres, then sets \(V \times_T O\) (with \(V \in \calB_E\) and \(O \subseteq T''\) open mapped homeomorphically onto an open subset of \(T\) by \(d_0\)) form a basis of \(E''\) with connected non-empty \(\varphi''\)-fibres. Conversely, given a basis \(\calB_{E''}\) of \(E''\) with connected non-empty \(\varphi''\)-fibres, for any \(e \in U \subseteq E\) open choose \(e'' \in E''\) with \(\pr_1(e'') = e\) and an open \(O \subseteq T''\) around \(\varphi''(e'')\) mapped homeomorphically onto \(W \subseteq T\) by \(d_0\); then \(\pr_1\) maps \(\pr_1^{-1}(U) \cap (\varphi'')^{-1}(O)\) homeomorphically onto \(U \cap \varphi^{-1}(W)\), so choosing \(V'' \in \calB_{E''}\) inside it around \(e''\) gives \(V = \pr_1(V'') \subseteq U\) with connected non-empty \(\varphi\)-fibres.
+\item \textup{\textbf{(F3)}}: for every \(t'' \in T''\) with \(t = d_0(t'')\), \((\varphi'')^{-1}(t'') \cong \varphi^{-1}(t)\) as topological spaces, and \(d_0\) is surjective.
+\item \textup{\textbf{(F4)}}: given an open \(U_\alpha \subseteq X\) and a section \(\sigma_\alpha \colon U_\alpha \to E\) whose non-empty \((\varphi \circ \sigma_\alpha)\)-fibres are connected and topos-simply-connected, for each \(x \in U_\alpha\) choose an open neighborhood \(W_x \subseteq T\) of \(\varphi(\sigma_\alpha(x))\) admitting a continuous section \(s_x \colon W_x \to T''\) of \(d_0\), and set \(U_{\alpha, x} := (\varphi \circ \sigma_\alpha)^{-1}(W_x) \subseteq U_\alpha\). Because \(U_{\alpha, x}\) is \((\varphi \circ \sigma_\alpha)\)-saturated, its non-empty fibres over \(W_x\) are identical to those of \(U_\alpha\), and \((\sigma_\alpha, s_x \circ \varphi \circ \sigma_\alpha) \colon U_{\alpha, x} \to E \times_T T'' = E''\) is a continuous section whose non-empty fibres over \(s_x(W_x) \subseteq T''\) are unchanged. Conversely, given \(\sigma''_\alpha \colon U_\alpha \to E''\), for each \(x \in U_\alpha\) pick an open neighborhood \(O_x \subseteq T''\) of \(\varphi''(\sigma''_\alpha(x))\) mapped homeomorphically onto an open subset of \(T\) by \(d_0\); then \(\pr_1 \circ \sigma''_\alpha\) restricted to the saturated open subset \((\varphi'' \circ \sigma''_\alpha)^{-1}(O_x) \subseteq U_\alpha\) has the same non-empty fibres over \(d_0(O_x) \subseteq T\).
+\end{itemize}
+This completes the proof.
+\end{proof}
+
+\begin{lemma}[Connected-fibre basis, local connectedness, and full faithfulness]\label{lem:lc-ff}
+\emph{Check level: proved here (complete proof in this note).}
+\begin{enumerate}[label=(\arabic*)]
+\item Let \(\varphi \colon E \to T\) be an open continuous map such that \(E\) has a basis \(\calB_E\) of open sets whose non-empty \(\varphi\)-fibres \(V \cap \varphi^{-1}(t)\) are connected. Then \(\varphi \colon \Top(E) \to \Top(T)\) is an open, locally connected geometric morphism whose \(\Top(T)\)-indexed left adjoint \(\varphi_! \colon \Top(E) \to \Top(T)\) sends each \(V \in \calB_E\) to the open subobject \(\varphi(V) \hookrightarrow 1_{\Top(T)}\).
+\item If in addition \(\varphi\) is surjective and every fibre \(\varphi^{-1}(t)\) is connected, then \(\varphi_!(1_{\Top(E)}) \cong 1_{\Top(T)}\) and \(\varphi^* \colon \Top(T) \to \Top(E)\) is fully faithful.
+\item If \((X, Y, f) \in \calC'_{\mathrm{all}}\) satisfies \textup{\textbf{(F1)}} and \textup{\textbf{(F2)}} (respectively \textup{\textbf{(F1)}}, \textup{\textbf{(F2)}}, and connected fibres), then \(f \colon \Top(X) \to Y\) is open and locally connected (respectively open, locally connected, and connected).
+\item If \((X, r)\) satisfies \textup{\textbf{(R1)}}, then every basic open \(U \in \calB\) has a basis of open subsets \(V_1 \subseteq U\) whose non-empty \(q_U\)-fibres are connected (where \(q_U \colon U \to U/R_U\)). Consequently, \(q_U \colon \Top(U) \to \Top(U/R_U)\) is open, locally connected, and connected; an \(r\)-structure on any sheaf \(F \in \Top(X)\) is unique if it exists; and \(p_r^* \colon \Top(X/r) \to \Top(X)\) is fully faithful.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For~(1), openness of \(\varphi \colon \Top(E) \to \Top(T)\) is immediate because \(U \mapsto \varphi(U)\) is left adjoint to \(\varphi^{-1} \colon \calO(T) \to \calO(E)\) and satisfies Frobenius reciprocity \(\varphi(U \cap \varphi^{-1}(W)) = \varphi(U) \cap W\). For any \(V \in \calB_E\) and any sheaf \(H \in \Top(T)\) (viewed as an \'etale space \(E_H \to T\)), a morphism \(s \colon V \to \varphi^*(H)\) is a continuous map \(s \colon V \to E_H\) over \(T\). For every \(t \in \varphi(V)\), \(V \cap \varphi^{-1}(t)\) is connected and \((E_H)_t\) is discrete, so \(s\) takes a single value \(\bar{s}(t) \in (E_H)_t\) on \(V \cap \varphi^{-1}(t)\). Since \(\varphi|_V \colon V \to \varphi(V)\) is an open continuous surjection (hence a quotient map), \(\bar{s} \colon \varphi(V) \to E_H\) is continuous. This gives a natural bijection
+\[
+\Hom_{\Top(E)}(V, \varphi^*(H)) \;\cong\; \Hom_{\Top(T)}(\varphi(V), H)
+\]
+for every \(V \in \calB_E\). Since every sheaf \(A \in \Top(E)\) is a canonical colimit \(A \cong \varinjlim_\lambda V_\lambda\) of representables \(V_\lambda \in \calB_E\), setting \(\varphi_!(A) := \varinjlim_\lambda \varphi(V_\lambda) \in \Top(T)\) defines a left adjoint \(\varphi_! \dashv \varphi^*\) with \(\varphi_!(V) = \varphi(V)\) for \(V \in \calB_E\).
+
+To establish Beck--Chevalley \(\varphi_!(A \times_{\varphi^*(B)} \varphi^*(B')) \xrightarrow{\sim} \varphi_!(A) \times_B B'\) for any \(g \colon B' \to B\) in \(\Top(T)\) and \(h \colon A \to \varphi^*(B)\) in \(\Top(E)\), both sides preserve colimits in \(A \in \Top(E)_{/\varphi^*(B)}\), so we may assume \(A = V \in \calB_E\). The map \(h \colon V \to \varphi^*(B)\) corresponds under \(\varphi_! \dashv \varphi^*\) to \(\bar{h} \colon \varphi(V) \to B\). Putting \(C := \varphi(V) \times_B B' \in \Top(T)_{/\varphi(V)} \simeq \Top(\varphi(V))\) and writing \(C = \varinjlim_\mu W_\mu\) as a colimit of open subsets \(W_\mu \subseteq \varphi(V)\), we have \(V \times_{\varphi^*(B)} \varphi^*(B') \cong \varinjlim_\mu (V \cap \varphi^{-1}(W_\mu))\). For each \(W_\mu \subseteq \varphi(V)\), the non-empty \(\varphi\)-fibres of \(V \cap \varphi^{-1}(W_\mu)\) coincide with those of \(V\) over \(W_\mu\) and are therefore connected, while \(\varphi(V \cap \varphi^{-1}(W_\mu)) = W_\mu\); hence the same quotient-map argument gives \(\varphi_!(V \cap \varphi^{-1}(W_\mu)) = W_\mu\). Taking the colimit over \(\mu\) yields \(\varphi_!(V \times_{\varphi^*(B)} \varphi^*(B')) \cong \varinjlim_\mu W_\mu = C = \varphi_!(V) \times_B B'\). Thus \(\varphi_!\) is \(\Top(T)\)-indexed and \(\varphi\) is locally connected.
+
+For~(2), if every \(\varphi^{-1}(t)\) is non-empty and connected, the same quotient-map argument applied to \(E\) itself gives \(\Hom_{\Top(E)}(1_{\Top(E)}, \varphi^*(H)) \cong \Hom_{\Top(T)}(1_{\Top(T)}, H)\), so \(\varphi_!(1_{\Top(E)}) \cong 1_{\Top(T)}\). By Beck--Chevalley, for any \(H \in \Top(T)\) the counit \(\varphi_!(\varphi^*(H)) \cong \varphi_!(1_{\Top(E)} \times \varphi^*(H)) \cong \varphi_!(1_{\Top(E)}) \times H \cong H\) is an isomorphism, which is equivalent to full faithfulness of \(\varphi^*\).
+
+For~(3), choose a sober \'etale atlas \((S, T)\) of \(Y\), with \'etale groupoid \(d_0, d_1 \colon T_1 \rightrightarrows T\) (\(Y_{/S \times S} \simeq \Top(T_1)\)) so that \(Y \simeq B(T_1 \rightrightarrows T)\). By~(1) and Lemma~\ref{lem:atlas-inv}(2), \(\varphi \colon \Top(E) \to \Top(T)\) and \(\varphi_1 \colon \Top(E \times_X E) \to \Top(T_1)\) are open and locally connected, with Beck--Chevalley compatibility along \(d_0, d_1\). Hence for every \(F \in \Top(X)\), the sheaf \(\varphi_!(p^*(F)) \in \Top(T)\) inherits a canonical \((T_1 \rightrightarrows T)\)-action (from \(d_0^* \varphi_!(p^*F) \cong (\varphi_1)_!(\pr_1^* p^* F) \cong (\varphi_1)_!(\pr_2^* p^* F) \cong d_1^* \varphi_!(p^*F)\)) defining \(f_!(F) \in Y\) left adjoint to \(f^*\), and Beck--Chevalley for \(f_!\) follows by descent from \(\varphi_!\). Likewise, openness of \(f\) and full faithfulness of \(f^*\) (when fibres of \(\varphi\) are connected) follow from those of \(\varphi\) by \'etale descent along \(\pi_S\).
+
+For~(4), let \((X, r)\) satisfy \textup{\textbf{(R1)}} with basis \(\calB\), and let \(V \subseteq U\) be in \(\calB\). We first show \(R_V \subseteq R_U|_V\). Fix an \(R_V\)-class \(C \subseteq V\) and a point \(x \in C\), and set \(K := C \cap [x]_{R_U}\). For each \(y \in C\), there is an open neighborhood \(W_y \subseteq V\) of \(y\) on which \(R_V|_{W_y} = R_U|_{W_y}\); hence \(C \cap W_y \subseteq K\) if \(y \in K\) and \(C \cap W_y \subseteq C \setminus K\) if \(y \in C \setminus K\). Thus \(K\) is clopen and non-empty in the connected space \(C\), so \(K = C\), proving \(R_V \subseteq R_U|_V\). The induced map \(j_{V, U} \colon V/R_V \to U/R_U\) is a local homeomorphism: around any \([x]_{R_V}\) choose \(W \subseteq V\) open around \(x\) with \(R_V|_W = R_U|_W\); then \(q_V(W)\) is open in \(V/R_V\) and \(j_{V, U}|_{q_V(W)} \colon q_V(W) \to q_U(W)\) is a continuous open bijection, hence a homeomorphism onto an open subset of \(U/R_U\). Now, given \(x \in W_0 \subseteq U\) open, pick \(V \in \calB\) with \(x \in V \subseteq W_0\) and an open neighborhood \(O \subseteq V/R_V\) of \(q_V(x)\) mapped homeomorphically onto an open subset of \(U/R_U\) by \(j_{V, U}\), and set \(V_1 := q_V^{-1}(O) \subseteq V \subseteq W_0\). Since \(j_{V, U}|_O\) is injective and \(V_1\) is \(R_V\)-saturated, each non-empty \(q_U\)-fibre \(V_1 \cap q_U^{-1}(t)\) is a single \(R_V\)-class and is therefore connected. By~(1) and~(2), \(q_U \colon \Top(U) \to \Top(U/R_U)\) is open, locally connected, and connected.
+
+Finally, let \((F, s_1)\) and \((G, s_2)\) be \(r\)-sheaves on \(X\) and let \(\psi \colon F \to G\) be any morphism in \(\Top(X)\). For every \(x \in X\) there exist open neighborhoods \(W_1, W_2\) of \(x\) on which \(s_1, s_2\) are represented by \((R_{W_1}, S_{W_1}) \in \Quot(W_1, F)\) and \((R_{W_2}, S_{W_2}) \in \Quot(W_2, G)\) with \(R_{W_1}, R_{W_2}\) representing \(r\). Choose \(V \in \calB\) with \(x \in V \subseteq W_1 \cap W_2\) on which \(R_V \subseteq R_{W_i}|_V\) (as above). Then \(F|_V\) and \(G|_V\) are pulled back from sheaves on \(V/R_V\), so over each connected \(R_V\)-class \(C \subseteq V\), \(F|_C \cong C \times F_x\) and \(G|_C \cong C \times G_x\) are constant sheaves whose \(S_{W_i}\)-classes are the constant slices. Since \(C\) is connected and \(G_x\) is discrete, \(\psi|_C\) maps each constant slice into a constant slice, hence preserves the \(r\)-structures locally at \(x\). Thus \(p_r^*\) is full (as well as faithful). Applying this to \(\id_F \colon (F, s_1) \to (F, s_2)\) shows \(s_1 = s_2\), so an \(r\)-structure on \(F\) is unique if it exists.
+\end{proof}
+
+\begin{lemma}[Descent of \(\loc(\ker \varphi)\)-sheaves along simply connected fibres]\label{lem:descent}
+\emph{Check level: proved here (complete proof in this note).}
+Let \(\varphi \colon E \to T\) be an open continuous surjection such that \(E\) has a basis \(\calB_E\) of open sets whose non-empty \(\varphi\)-fibres are connected and every fibre \(E_t = \varphi^{-1}(t)\) (\(t \in T\)) is connected and topos-simply-connected. Then a sheaf \(G \in \Top(E)\) belongs to \(\Top(E/\loc(\ker \varphi))\) if and only if \(G\) lies in the essential image of \(\varphi^* \colon \Top(T) \to \Top(E)\); equivalently, the counit \(\varepsilon_G \colon \varphi^*(\varphi_*(G)) \to G\) is an isomorphism.
+\end{lemma}
+
+\begin{proof}
+If \(G \cong \varphi^*(H)\) for \(H \in \Top(T)\), then on every \(V \in \calB_E\), \(\varphi(V) \subseteq T\) is open and \(V/\ker(\varphi|_V) \cong \varphi(V)\), so \(G|_V \cong (\varphi|_V)^*(H|_{\varphi(V)})\) defines a \(\loc(\ker \varphi)\)-structure on \(G\).
+
+Conversely, let \(G \in \Top(E/\loc(\ker \varphi))\). By Lemma~\ref{lem:lc-ff}(2), \(\varphi^*\) is fully faithful, so \(G \in \EssIm(\varphi^*)\) iff \(\varepsilon_G \colon \varphi^*(\varphi_*(G)) \to G\) is an isomorphism, iff for every \(e_0 \in E\) (with \(t_0 = \varphi(e_0)\)) the stalk map
+\[
+(\varepsilon_G)_{e_0} \colon (\varphi_* G)_{t_0} = \varinjlim_{W \ni t_0} G(\varphi^{-1}(W)) \longrightarrow G_{e_0}
+\]
+is bijective. Note that for every \(t \in T\), \(G|_{E_t}\) is a locally constant sheaf on \(E_t\): every \(x \in E_t\) has a basic open neighborhood \(V \in \calB_E\) on which \(G|_V \cong (\varphi|_V)^*(H_V)\) for a sheaf \(H_V\) on \(\varphi(V)\), so \(G|_{V \cap E_t} \cong (V \cap E_t) \times (H_V)_t\) is constant.
+
+\emph{Injectivity.} Suppose \(s_1, s_2 \in G(\varphi^{-1}(W))\) (for an open neighborhood \(W \subseteq T\) of \(t_0\)) have \((s_1)_{e_0} = (s_2)_{e_0}\). The equalizer locus \(A := \{x \in \varphi^{-1}(W) : (s_1)_x = (s_2)_x\}\) is open in \(\varphi^{-1}(W)\) and contains \(e_0\). Since \(\varphi\) is open, \(W' := \varphi(A) \subseteq W\) is an open neighborhood of \(t_0\) in \(T\). For every \(t \in W'\), \(A \cap E_t\) is non-empty, open in \(E_t\), and also closed in \(E_t\) because \(G|_{E_t}\) is locally constant; since \(E_t\) is connected, \(E_t \subseteq A\). Thus \(\varphi^{-1}(W') \subseteq A\), so \(s_1\) and \(s_2\) define the same germ in \((\varphi_* G)_{t_0}\).
+
+\emph{Surjectivity.} Let \(g_0 \in G_{e_0}\). Choose a basic open neighborhood \(V_0 \in \calB_E\) of \(e_0\) on which \(G|_{V_0} \cong (\varphi|_{V_0})^*(H_0)\) for a sheaf \(H_0\) on \(W_0 = \varphi(V_0)\). Shrinking \(W_0\) (and replacing \(V_0\) by \(V_0 \cap \varphi^{-1}(W_0)\), which keeps all non-empty \(\varphi\)-fibres connected), we may assume \(g_0\) is the germ of \(s_0 = (\varphi|_{V_0})^*(\sigma_0) \in G(V_0)\) for a section \(\sigma_0 \in H_0(W_0)\).
+
+For each \(t \in W_0\), \(G|_{E_t}\) is locally constant on the topos-simply-connected space \(E_t\), so \(G|_{E_t}\) is a constant sheaf. Choose any \(x \in V_0 \cap E_t\); there is a unique global section \(\tilde{s}_t \in \Gamma(E_t, G|_{E_t})\) with \(\tilde{s}_t(x) = s_0(x)\). Because \(V_0 \cap E_t\) is connected and \(s_0|_{V_0 \cap E_t}\) is a section of the constant sheaf \(G|_{E_t}\) on \(V_0 \cap E_t\), \(\tilde{s}_t\) agrees with \(s_0\) on all of \(V_0 \cap E_t\) and is therefore independent of the choice of \(x \in V_0 \cap E_t\). This defines a set-theoretic section \(\tilde{s} \colon \varphi^{-1}(W_0) \to G\) (into the \'etale space of \(G\)) satisfying \(\tilde{s}|_{V_0} = s_0\), hence \(\tilde{s}(e_0) = g_0\).
+
+We prove that \(\tilde{s}\) is continuous on \(\varphi^{-1}(W_0)\). Fix \(t_1 \in W_0\) and let \(C \subseteq E_{t_1}\) be the set of points \(x \in E_{t_1}\) such that \(\tilde{s}\) agrees with a continuous section of \(G\) on some open neighborhood of \(x\) in \(\varphi^{-1}(W_0)\).
+Then \(C\) is open in \(E_{t_1}\) by definition, and non-empty since \(\emptyset \neq V_0 \cap E_{t_1} \subseteq C\). We claim \(C\) is closed in \(E_{t_1}\). Let \(x \in \overline{C} \subseteq E_{t_1}\). Choose \(V \in \calB_E\) with \(x \in V \subseteq \varphi^{-1}(W_0)\) such that \(G|_V \cong (\varphi|_V)^*(H_V)\) for a sheaf \(H_V\) on \(W_V = \varphi(V) \subseteq W_0\). Shrinking \(W_V\) to an open neighborhood of \(t_1\) (and replacing \(V\) by \(V \cap \varphi^{-1}(W_V)\), which preserves connectedness of all non-empty \(\varphi\)-fibres), there is a section \(\sigma \in H_V(W_V)\) whose pullback \(s_V = (\varphi|_V)^*(\sigma) \in G(V)\) satisfies \(s_V(x) = \tilde{s}(x)\). On the connected set \(V \cap E_{t_1}\), both \(s_V|_{V \cap E_{t_1}}\) and \(\tilde{s}_{t_1}|_{V \cap E_{t_1}}\) are sections of the constant sheaf \(G|_{E_{t_1}}\) agreeing at \(x\), so they agree on all of \(V \cap E_{t_1}\). Since \(x \in \overline{C}\) and \(V \cap E_{t_1}\) is open in \(E_{t_1}\), there exists \(c \in C \cap (V \cap E_{t_1})\). Because \(c \in C\) and \(s_V(c) = \tilde{s}(c)\), the continuous sections \(s_V\) and \(\tilde{s}\) agree on some open neighborhood \(O' \subseteq V\) of \(c\) in \(\varphi^{-1}(W_0)\). Since \(\varphi\) is open, \(W' := \varphi(O') \subseteq W_V\) is an open neighborhood of \(t_1\) in \(T\). Set \(V' := V \cap \varphi^{-1}(W')\), an open neighborhood of \(x\) in \(\varphi^{-1}(W_0)\). For every \(t \in W'\), the fibre \(V' \cap E_t = V \cap E_t\) is connected and meets \(O' \cap E_t\), where \(s_V\) and \(\tilde{s}_t\) agree; because \(G|_{E_t}\) is constant, \(s_V|_{V' \cap E_t} = \tilde{s}_t|_{V' \cap E_t}\) for every \(t \in W'\). Hence \(\tilde{s}|_{V'} = s_V|_{V'}\) is continuous on \(V'\), so \(x \in C\).
+
+Since \(C\) is non-empty, open, and closed in the connected space \(E_{t_1}\), we have \(C = E_{t_1}\). As \(t_1 \in W_0\) was arbitrary, \(\tilde{s} \in G(\varphi^{-1}(W_0))\) is a continuous section with \(\tilde{s}_{e_0} = g_0\).
+\end{proof}
+
+\section{Proofs of Theorem~\ref{thm:main} and Corollary~\ref{cor:local}}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+By Lemma~\ref{lem:lc-ff}(3), every object \((X, Y, f) \in \calC'_{\mathrm{sc}}\) has \(f\) open, locally connected, and connected (in particular surjective). Hence by Proposition~\ref{prop:discrete}(1), every Hom-category of \(\calC'_{\mathrm{sc}}\) is equivalent to a discrete category.
+
+\smallskip\noindent\textbf{Step 1: From \(\calC'_{\mathrm{sc}}\) to \(\calC_{\mathrm{univ}}\) and the canonical equivalence \(\Phi^* \colon Y \xrightarrow{\sim} \Top(X/\Lker(f))\).}
+Let \(\xi = (X, Y, f) \in \calC'_{\mathrm{sc}}\), with sober \'etale atlas \((S, T)\), \'etale groupoid \(d_0, d_1 \colon T_1 \rightrightarrows T\) (\(Y \simeq B(T_1 \rightrightarrows T)\)), surjective local homeomorphism \(p \colon E \to X\), and \(\varphi \colon E \to T\) satisfying \textup{\textbf{(F1)}}--\textup{\textbf{(F3)}}. Put \(r := \Lker(f)\).
+
+To establish \textup{\textbf{(R1)}}, let \(x \in X\) and let \(U_0\) be an open neighborhood of \(x\). Choose \(e \in E\) with \(p(e) = x\) and an open neighborhood \(W_0 \subseteq E\) of \(e\) mapped homeomorphically onto an open subset of \(U_0\) by \(p\). By \textup{\textbf{(F2)}}, choose a basic open \(V \subseteq W_0\) around \(e\) whose non-empty \(\varphi\)-fibres are connected, and set \(U := p(V) \subseteq U_0\). Then \(\varphi_U := \varphi \circ (p|_V)^{-1} \colon U \to T\) is open by \textup{\textbf{(F1)}} with connected non-empty fibres, so \(R_U := \ker(\varphi_U)\) is an open equivalence relation on \(U\) with connected fibres, \(r|_U = \loc(R_U)\), and \(U/R_U \cong \varphi_U(U)\) is open in the sober space \(T\), hence sober. Moreover \(p^*(r) = \loc(\ker \varphi)\) by construction of \(\Lker(f)\), so \((p, T, \varphi)\) witnesses \textup{\textbf{(R2\(_\mathrm{univ}\))}}. Thus \(G(\xi) = (X, r) \in \calC_{\mathrm{univ}}\).
+
+For any \(A \in Y\) (corresponding to a \((T_1 \rightrightarrows T)\)-sheaf \(A_T\) on \(T\)), on each open \(U_i \subseteq X\) admitting a section \(\sigma_i \colon U_i \to E\) we have \(f^*(A)|_{U_i} \cong (\varphi \circ \sigma_i)^*(A_T)\), where \(\varphi \circ \sigma_i\) is open and \(U_i / \ker(\varphi \circ \sigma_i) \cong (\varphi \circ \sigma_i)(U_i) \subseteq T\) is open. Hence \(f^*(A)\) admits a local \(r\)-structure; by Lemma~\ref{lem:lc-ff}(4) (uniqueness of \(r\)-structures and full faithfulness of \(p_r^*\)), \(f^*\) factors through a functor \(\Phi^* \colon Y \to \Top(X/r)\) with \(p_r^* \circ \Phi^* = f^*\). Since \(f^*\) is fully faithful (Lemma~\ref{lem:lc-ff}(3)) and \(p_r^*\) is faithful, \(\Phi^*\) is fully faithful.
+
+To show \(\Phi^*\) is essentially surjective, let \(F \in \Top(X/r)\). Then \(p^*(F)\) is a \(\loc(\ker \varphi)\)-sheaf on \(E\), so by Lemma~\ref{lem:descent}, \(p^*(F) \cong \varphi^*(B)\) for some \(B \in \Top(T)\). Pulling back along \(d_0, d_1 \colon T_1 \rightrightarrows T\) gives \(\varphi_1^*(d_0^*(B)) \cong \pr_1^*(p^*(F)) \cong \pr_2^*(p^*(F)) \cong \varphi_1^*(d_1^*(B))\) on \(E \times_X E \cong E \times_T T_1\). Since \(\varphi_1 \colon E \times_X E \to T_1\) is a pullback of \(\varphi\) along the local homeomorphism \(d_0\), \(\varphi_1^*\) is fully faithful (Lemma~\ref{lem:lc-ff}(2)), and likewise on \(E \times_X E \times_X E \to T_1 \times_T T_1\). Hence the descent isomorphism descends uniquely to a \((T_1 \rightrightarrows T)\)-action \(d_0^*(B) \xrightarrow{\sim} d_1^*(B)\) satisfying the cocycle condition, yielding \(A \in Y\) with \(p^*(f^*(A)) \cong p^*(F)\) compatibly with the descent data along the \'etale surjection \(p \colon E \to X\). By \'etale descent in \(\Top(X)\), \(f^*(A) \cong F\), so \(\Phi^*(A) \cong F\). Therefore \(\Phi^* \colon Y \xrightarrow{\sim} \Top(X/r)\) is an equivalence of topoi.
+
+\smallskip\noindent\textbf{Step 2: Explicit \'etale monodromy groupoid for \((X, r) \in \calC_{\mathrm{univ}}\), proving~(1).}
+Let \((X, r) \in \calC_{\mathrm{univ}}\), with basis \(\calB\) from \textup{\textbf{(R1)}} and witness \(p \colon E \to X\), \(T\) sober, \(\varphi \colon E \to T\) from \textup{\textbf{(R2\(_\mathrm{univ}\))}}. We first show that \(\varphi \colon E \to T\) satisfies \textup{\textbf{(F2)}}. Given \(e \in E\) and an open neighborhood \(W_0 \subseteq E\) of \(e\), shrink \(W_0\) so that \(p|_{W_0} \colon W_0 \xrightarrow{\sim} U_0 \subseteq X\) is a homeomorphism. Since \(p^*(r) = \loc(\ker \varphi)\), we have \(r|_{U_0} = \loc(\ker(\varphi \circ (p|_{W_0})^{-1}))\). Choose \(U \in \calB\) with \(p(e) \in U \subseteq U_0\). As in the proof of Lemma~\ref{lem:lc-ff}(4), the connectedness of \(R_U\)-classes forces \(R_U \subseteq \ker(\varphi \circ (p|_{W_0})^{-1})|_U\), and the induced map \(U/R_U \to T\) is a local homeomorphism. Picking an open neighborhood \(O \subseteq U/R_U\) of \(q_U(p(e))\) mapped homeomorphically onto an open subset of \(T\) and setting \(V := (p|_{W_0})^{-1}(q_U^{-1}(O)) \subseteq W_0\), every non-empty \(\varphi\)-fibre of \(V\) is homeomorphic to a single \(R_U\)-class and is hence connected. Thus \((p, T, \varphi)\) satisfies \textup{\textbf{(F1)}}--\textup{\textbf{(F3)}}.
+
+By Lemma~\ref{lem:descent} and \'etale descent along \(p \colon E \to X\), a sheaf \(F \in \Top(X)\) lies in \(\Top(X/r)\) iff \(p^*(F) \in \EssIm(\varphi^* \colon \Top(T) \to \Top(E))\). Hence \(\Top(X/r)\) is equivalent to the category of pairs \((B, \theta)\) where \(B \in \Top(T)\) and \(\theta \colon \pr_1^*(\varphi^*(B)) \xrightarrow{\sim} \pr_2^*(\varphi^*(B))\) is a descent isomorphism on \(E \times_X E\) satisfying the cocycle condition on \(E \times_X E \times_X E\) and \(\Delta^*(\theta) = \id\) on \(E\).
+
+We now encode these descent data as an \'etale topological groupoid \(\calG_E = (\calG_1 \rightrightarrows T)\). Let \(\calB_1\) be the collection of open subsets \(V \subseteq E \times_X E\) such that \(\pr_1|_V\) and \(\pr_2|_V\) are open embeddings into \(E\), \(p(\pr_1(V)) = p(\pr_2(V)) \in \calB\), and \(V\) carries the pulled-back open connected-fibre equivalence relation \(R_V\) from \(p(\pr_1(V)) \in \calB\). Then \(\calB_1\) is a basis of \(E \times_X E\): given \((e_1, e_2) \in O \subseteq E \times_X E\) open with \(p(e_1) = p(e_2) = x\), choose open neighborhoods \(W_1 \ni e_1\) and \(W_2 \ni e_2\) in \(E\) mapped homeomorphically by \(p\) onto a common open \(U_0 \ni x\) with \(W_1 \times_X W_2 \subseteq O\), and pick \(U \in \calB\) with \(x \in U \subseteq U_0\) to obtain \(V = (p|_{W_1})^{-1}(U) \times_X (p|_{W_2})^{-1}(U) \in \calB_1\). For every \(V \subseteq V'\) in \(\calB_1\), \(R_V \subseteq R_{V'}|_V\) and the map \(j_{V, V'} \colon V/R_V \to V'/R_{V'}\) is a local homeomorphism commuting with the two local homeomorphisms \(V/R_V \rightrightarrows T\) induced by \(\varphi \circ \pr_1\) and \(\varphi \circ \pr_2\).
+
+Form the quotient space
+\[
+M := \Bigl(\bigsqcup_{V \in \calB_1} (V/R_V)\Bigr) \Big/ {\approx},
+\]
+where \(\approx\) is the equivalence relation generated by \((V, [z]_{R_V}) \approx (V', [z]_{R_{V'}})\) for \(z \in V \subseteq V'\) in \(\calB_1\). Every generating identification extends via the local homeomorphism \(j_{V, V'}\) to a homeomorphism between open neighborhoods commuting with both projections to \(T\). Consequently, the quotient map \(\bigsqcup_{V \in \calB_1} (V/R_V) \to M\) is an open local homeomorphism, the induced maps \(s, t \colon M \rightrightarrows T\) are local homeomorphisms, and the canonical surjection \(\pi_1 \colon E \times_X E \to M\) sending \(z \in V\) to the class of \((V, [z]_{R_V})\) satisfies \(s \circ \pi_1 = \varphi \circ \pr_1\) and \(t \circ \pi_1 = \varphi \circ \pr_2\). Moreover:
+\begin{itemize}
+\item \emph{Connected fibres of \(\pi_1\):} Two points \(z, z' \in E \times_X E\) satisfy \(\pi_1(z) = \pi_1(z')\) iff they are joined by a finite chain \(z = z_0, z_1, \dots, z_m = z'\) with \((z_{j-1}, z_j) \in R_{W_j}\) for \(W_j \in \calB_1\); since every \(R_{W_j}\)-class is connected, each fibre \(\pi_1^{-1}(m)\) is connected.
+\item \emph{Full faithfulness of \(\pi_1^*\):} For any \(H_1, H_2 \in \Top(M)\), any sheaf morphism \(\psi \colon \pi_1^*(H_1) \to \pi_1^*(H_2)\) restricts on each \(V \in \calB_1\) via full faithfulness of \(q_V^*\) (Lemma~\ref{lem:lc-ff}(4)) to a unique morphism \(H_1|_{V/R_V} \to H_2|_{V/R_V}\); these agree on inclusions \(V \subseteq V'\) and descend uniquely along the \'etale cover \(\bigsqcup_{V \in \calB_1} (V/R_V) \twoheadrightarrow M\) to a unique morphism \(H_1 \to H_2\).
+\item \emph{Unit section \(u \colon T \to M\):} For each \(t \in T\), the continuous map \(\pi_1 \circ \Delta|_{E_t} \colon E_t \to s^{-1}(t)\) maps the connected fibre \(E_t\) into the discrete fibre \(s^{-1}(t)\) and is therefore constant. Since \(\varphi \colon E \to T\) is an open surjection (hence a quotient map), \(\pi_1 \circ \Delta\) factors through a continuous section \(u \colon T \to M\) of both \(s\) and \(t\) (an open embedding since \(s\) is a local homeomorphism).
+\end{itemize}
+Repeating the same construction on \(E \times_X E \times_X E\) with its basis \(\calB_2\) yields an \'etale space \(M_2\) over \(T\) equipped with local homeomorphisms \(p_{12}, p_{23}, p_{13} \colon M_2 \to M\) (satisfying \(t \circ p_{12} = s \circ p_{23}\), \(s \circ p_{13} = s \circ p_{12}\), \(t \circ p_{13} = t \circ p_{23}\)) and a canonical surjection \(\pi_2 \colon E \times_X E \times_X E \to M_2\) with \(\pi_2^* \colon \Top(M_2) \to \Top(E \times_X E \times_X E)\) fully faithful.
+
+Now form the free \'etale path category
+\[
+\calP_1 := \bigsqcup_{n \ge 0} \underbrace{M \times_{t, T, s} \dots \times_{t, T, s} M}_{n \text{ factors}}
+\]
+(where the \(n = 0\) summand is \(T\) with \(d_0 = d_1 = \id_T\), and an \(n\)-tuple \((m_n, \dots, m_1)\) has source \(d_0 = s(m_1)\) and target \(d_1 = t(m_n)\); both \(d_0, d_1 \colon \calP_1 \rightrightarrows T\) are local homeomorphisms). Let \(\equiv\) be the equivalence relation on \(\calP_1\) generated by the elementary moves:
+\begin{enumerate}[label=(\roman*)]
+\item inserting or deleting \(u(a)\) anywhere in a composable chain (for \(a \in T\));
+\item replacing an adjacent pair \((m_2, m_1)\) in a chain by \(m_3\) (and vice versa) whenever there exists \(w \in M_2\) with \(p_{12}(w) = m_1\), \(p_{23}(w) = m_2\), and \(p_{13}(w) = m_3\).
+\end{enumerate}
+Because \(u \colon T \to M\) and \((p_{23}, p_{12}) \colon M_2 \to M \times_T M\) and \(p_{13} \colon M_2 \to M\) are maps between \'etale spaces over \(T\) (hence local homeomorphisms), every elementary move extends to a homeomorphism between open neighborhoods in \(\calP_1\) commuting with both \(d_0\) and \(d_1\). Composing finitely many such homeomorphisms shows that whenever \(c \equiv c'\) in \(\calP_1\), there exist open neighborhoods \(O_c \ni c\) and \(O_{c'} \ni c'\) and a homeomorphism \(\tau \colon O_c \xrightarrow{\sim} O_{c'}\) commuting with \(d_0\) and \(d_1\) such that \(z \equiv \tau(z)\) for all \(z \in O_c\). Consequently:
+\begin{itemize}
+\item the quotient map \(\calP_1 \to \calG_1 := \calP_1/{\equiv}\) is open;
+\item restricting to an open neighborhood \(O_c\) of \(c\) on which \(d_0|_{O_c} \colon O_c \xrightarrow{\sim} W \subseteq T\) is a homeomorphism shows that \(\calP_1 \to \calG_1\) is injective on \(O_c\), hence a homeomorphism onto an open neighborhood of \([c]\) in \(\calG_1\), so \(d_0, d_1 \colon \calG_1 \rightrightarrows T\) are local homeomorphisms;
+\item concatenation in \(\calP_1\) descends to continuous associative composition \(\calG_1 \times_T \calG_1 \to \calG_1\) (since \(\calP_1 \times_T \calP_1 \to \calG_1 \times_T \calG_1\) is an open surjection, hence a quotient map) with unit section \(T \to \calG_1\).
+\item \emph{Inverses:} Since \(\pi_1 \colon E \times_X E \to M\) restricts on every \(V \in \calB_1\) to the composite of the open quotient \(V \to V/R_V\) and the local homeomorphism \(V/R_V \to M\), \(\pi_1\) is an open surjection. Letting \(\iota(e_1, e_2) = (e_2, e_1)\), the map \(\pi_1 \circ \iota\) sends each connected fibre \(\pi_1^{-1}(m)\) continuously into the discrete fibre \(s^{-1}(t(m))\) and is therefore constant, inducing a continuous involution \(m \mapsto \bar{m}\) on \(M\) with \(\bar{m} = \pi_1(e_2, e_1)\) for \((e_1, e_2) \in \pi_1^{-1}(m)\). The triple \((e_1, e_2, e_1) \in E \times_X E \times_X E\) yields \(w = \pi_2(e_1, e_2, e_1) \in M_2\) with \(p_{12}(w) = m\), \(p_{23}(w) = \bar{m}\), and \(p_{13}(w) = \pi_1(e_1, e_1) = u(s(m))\), so \((\bar{m}, m) \equiv \id_{s(m)}\) and symmetrically \((m, \bar{m}) \equiv \id_{t(m)}\). Thus \([m_k, \dots, m_1]^{-1} = [\bar{m}_1, \dots, \bar{m}_k]\) is a continuous inverse on \(\calG_1\).
+\end{itemize}
+Therefore \(\calG_E = (\calG_1 \rightrightarrows T)\) is an \'etale topological groupoid.
+
+By full faithfulness of \(\pi_1^*\) and \(\pi_2^*\), giving a descent datum \((B, \theta)\) on \(E\) is equivalent to giving \(B \in \Top(T)\) and an isomorphism \(\bar{\theta} \colon s^*(B) \xrightarrow{\sim} t^*(B)\) in \(\Top(M)\) with \(u^*(\bar{\theta}) = \id_B\) and \(p_{23}^*(\bar{\theta}) \circ p_{12}^*(\bar{\theta}) = p_{13}^*(\bar{\theta})\) in \(\Top(M_2)\), which by the universal property of the open quotient \(\calP_1 \twoheadrightarrow \calG_1\) is equivalent to giving a continuous left action of \(\calG_E\) on \(B\). Hence \(\Top(X/r) \simeq B\calG_E\) is a topological \'etendue.
+
+It remains to show that \((X, B\calG_E, p_r)\) lies in \(\calC'_{\mathrm{sc}}\) and satisfies \(\Lker(p_r) = r\). Let \(S_{\calG} \in B\calG_E\) be the canonical covering object \(d_0 \colon \calG_1 \to T\) with left \(\calG_E\)-action \(m \cdot \gamma := \gamma \circ m^{-1}\) (for \(m \colon a \to b\) and \(\gamma \colon a \to t_0\)) and invariant projection \(d_1 \colon \calG_1 \to T\); then \((B\calG_E)_{/S_{\calG}} \simeq \Top(T)\) (pulling back along the unit section \(T \to \calG_1\), with inverse \(H \mapsto H \times_{T, d_1} \calG_1\)). Under \(\Top(X/r) \simeq B\calG_E\), the sheaf \(E_{\calG} := p_r^*(S_{\calG}) \to X\) has pullback \(p^*(E_{\calG}) = E \times_{T, d_0} \calG_1\) with descent identification \((e_1, \gamma' \circ \pi_1(e_1, e_2)) \sim (e_2, \gamma')\) for \((e_1, e_2) \in E \times_X E\). Thus \(E_{\calG} = (E \times_{T, d_0} \calG_1)/{\sim}\) with a surjective local homeomorphism \(q_E \colon E \times_{T, d_0} \calG_1 \twoheadrightarrow E_{\calG}\) over \(X\) and induced map \(\varphi_{\calG} \colon E_{\calG} \to T\) given by \(\varphi_{\calG}(q_E(e, \gamma)) = d_1(\gamma)\).
+\begin{itemize}
+\item \textup{\textbf{(F1)}} and \textup{\textbf{(F2)}}: Since \(d_1 \circ \pr_2 \colon E \times_{T, d_0} \calG_1 \to T\) is an open surjection and \(q_E\) is a surjective local homeomorphism, \(\varphi_{\calG}\) is an open surjection. Given \(q_E(e, \gamma) \in O \subseteq E_{\calG}\) open, choose an open neighborhood \(V \times_{T, d_0} O_{\calG} \subseteq q_E^{-1}(O)\) of \((e, \gamma)\) on which \(q_E\) is an open embedding, \(d_0|_{O_{\calG}}\) and \(d_1|_{O_{\calG}}\) are homeomorphisms onto opens of \(T\), and \(V \subseteq E\) has connected non-empty \(\varphi\)-fibres; then \(q_E(V \times_{T, d_0} O_{\calG}) \subseteq O\) has connected non-empty \(\varphi_{\calG}\)-fibres.
+\item \textup{\textbf{(F3)}} (connectedness of fibres): Fix \(t_0 \in T\) and let \(q_\gamma \colon E_{d_0(\gamma)} \to (E_{\calG})_{t_0}\) denote \(e \mapsto q_E(e, \gamma)\) for each \(\gamma \in d_1^{-1}(t_0)\). The image \(q_{\id_{t_0}}(E_{t_0})\) is non-empty and connected. For any \(\gamma = [m_n, \dots, m_1] \in d_1^{-1}(t_0)\) we induct on \(n\): writing \(m_1 = \pi_1(e_1, e_2)\) with \(\varphi(e_1) = d_0(\gamma)\) and \(\gamma' = [m_n, \dots, m_2]\) (length \(n - 1\)), the connected subset \(q_\gamma(E_{d_0(\gamma)}) \subseteq (E_{\calG})_{t_0}\) meets \(q_{\gamma'}(E_{d_0(\gamma')})\) at \(q_E(e_1, \gamma) = q_E(e_2, \gamma')\). By induction every \(q_\gamma(E_{d_0(\gamma)})\) lies in the connected component of \(q_{\id_{t_0}}(E_{t_0})\), so \((E_{\calG})_{t_0}\) is connected.
+\item \textup{\textbf{(F3)}} (topos-simple-connectedness of fibres): Let \(L \in \Top((E_{\calG})_{t_0})\) be a locally constant sheaf. For each \(\gamma \in d_1^{-1}(t_0)\), \(q_\gamma^*(L)\) is locally constant on the topos-simply-connected fibre \(E_{d_0(\gamma)}\) and is therefore constant; let \(D_\gamma := \Gamma(E_{d_0(\gamma)}, q_\gamma^*(L))\). For every \((e_1, e_2) \in E \times_X E\) with \(m = \pi_1(e_1, e_2) \colon a \to b\) and every \(\gamma' \in d_1^{-1}(t_0)\) with \(d_0(\gamma') = b\), the equality \(q_E(e_1, \gamma' \circ m) = q_E(e_2, \gamma')\) induces a bijection \(\rho(e_1, e_2; \gamma') \colon D_{\gamma'} \xrightarrow{\sim} L_{q_E(e_2, \gamma')} = L_{q_E(e_1, \gamma' \circ m)} \xleftarrow{\sim} D_{\gamma' \circ m}\). Since \(\rho(-; \gamma')\) is locally constant on \(E \times_X E\) and \(\pi_1^{-1}(m)\) is connected, \(\rho(e_1, e_2; \gamma')\) depends only on \(m\), yielding \(\rho_{m, \gamma'} \colon D_{\gamma'} \xrightarrow{\sim} D_{\gamma' \circ m}\). Evaluating at diagonal points \((e, e)\) gives \(\rho_{u(a), \gamma'} = \id_{D_{\gamma'}}\), and evaluating at triples \((e_1, e_2, e_3) \in E \times_X E \times_X E\) witnessing \(w \in M_2\) gives \(\rho_{p_{12}(w), \gamma'' \circ p_{23}(w)} \circ \rho_{p_{23}(w), \gamma''} = \rho_{p_{13}(w), \gamma''}\). Setting \(D_0 := D_{\id_{t_0}}\), for any chain \(c = (m_n, \dots, m_1)\) representing \(\gamma \in d_1^{-1}(t_0)\) let \(\gamma_k := [m_n, \dots, m_{k+1}]\) (with \(\gamma_n = \id_{t_0}\) and \(\gamma_0 = \gamma\)); the composite \(\Psi_\gamma := \rho_{m_1, \gamma_1} \circ \dots \circ \rho_{m_n, \gamma_n} \colon D_0 \xrightarrow{\sim} D_\gamma\) is invariant under all elementary moves and hence depends only on \(\gamma\), satisfying \(\rho_{m, \gamma'} \circ \Psi_{\gamma'} = \Psi_{\gamma' \circ m}\). Therefore the trivializations \(\Psi_\gamma \colon \Delta_{E_{d_0(\gamma)}}(D_0) \xrightarrow{\sim} q_\gamma^*(L)\) are compatible with \(\sim\) and descend along the surjective local homeomorphism \(\bigsqcup_{\gamma \in d_1^{-1}(t_0)} q_\gamma \colon \bigsqcup_\gamma E_{d_0(\gamma)} \twoheadrightarrow (E_{\calG})_{t_0}\) to an isomorphism \(\Delta_{(E_{\calG})_{t_0}}(D_0) \xrightarrow{\sim} L\). Hence \((E_{\calG})_{t_0}\) is topos-simply-connected.
+\item \emph{Round trip \(\Lker(p_r) = r\):} For any local section \(\sigma \colon U \to E\) of \(p \colon E \to X\), defining
+\[
+\tilde{\sigma}(x) := q_E\bigl(\sigma(x), \id_{\varphi(\sigma(x))}\bigr)
+\]
+gives a local section \(\tilde{\sigma} \colon U \to E_{\calG}\) satisfying \(\varphi_{\calG} \circ \tilde{\sigma} = \varphi \circ \sigma\). Hence \(\Lker(p_r)|_U = \loc(\ker(\varphi \circ \sigma)) = \sigma^*(\loc(\ker \varphi)) = \sigma^*(p^*(r)) = r|_U\), so \(\Lker(p_r) = r\) strictly.
+\end{itemize}
+This proves~(1) and \(G \circ F = \id\) on objects.
+
+\smallskip\noindent\textbf{Step 3: Functoriality of \(F\) and \(G\), and proof of~(2).}
+First establish functoriality of \(G \colon \calC'_{\mathrm{sc}} \to \calC_{\mathrm{univ}}\). Let \((u, v, \alpha) \colon (X_1, Y_1, f_1) \to (X_2, Y_2, f_2)\) be a \(1\)-morphism in \(\calC'_{\mathrm{sc}}\). Pick sober \'etale atlases \((S_2, T_2)\) of \(Y_2\) and \((S_1, T_1)\) of \(Y_1\). Replacing \(S_1\) by \(S_1 \times v^*(S_2)\) (which still covers \(1_{Y_1}\) and has sober \'etale slice by Lemma~\ref{lem:atlas-inv}(1)), the projection \(S_1 \to v^*(S_2)\) induces a geometric morphism \(\Top(T_1) \simeq (Y_1)_{/S_1} \to (Y_2)_{/S_2} \simeq \Top(T_2)\), hence a continuous map \(w \colon T_1 \to T_2\). For any \(x \in X_1\), choose an open neighborhood \(U_2 \ni u(x)\) with a section \(\tau \colon U_2 \to E_2 = f_2^*(S_2)\) (giving \(\psi = \varphi_2 \circ \tau \colon U_2 \to T_2\)) and an open neighborhood \(U_1 \subseteq u^{-1}(U_2)\) of \(x\) with a section \(\sigma \colon U_1 \to E_1 = f_1^*(S_1)\) (giving \(\varphi_1 \circ \sigma \colon U_1 \to T_1\)). Composing \(\sigma\) with \(f_1^*(S_1) \to f_1^*(v^*(S_2)) \xrightarrow{\alpha} u^*(f_2^*(S_2))\) gives a second section of \(u^*(E_2)\) over \(U_1\) inducing \(w \circ \varphi_1 \circ \sigma \colon U_1 \to T_2\). Comparing these two sections via the \'etale groupoid \(S_2 \times S_2 \rightrightarrows S_2\) (as in Lemma~\ref{lem:atlas-inv}(3)) yields an open neighborhood \(W \subseteq U_1\) of \(x\) and a local homeomorphism \(\rho\) of \(T_2\) such that \(\psi \circ u|_W = \rho \circ w \circ \varphi_1 \circ \sigma|_W\). Thus \(\ker(\varphi_1 \circ \sigma)|_W \subseteq (u|_W)^{-1}(\ker(\psi))\), i.e., \(\Lker(f_1) \subseteq u^*(\Lker(f_2))\). Hence \(G(u, v, \alpha) := u\) is a morphism in \(\calC_{\mathrm{univ}}\). By Definition~\ref{def:Cprime}, \(2\)-isomorphic \(1\)-morphisms share the same map \(u\), so \(G\) is a functor on \(\pi_0(\calC'_{\mathrm{sc}})\).
+
+Next establish functoriality of \(F \colon \calC_{\mathrm{univ}} \to \calC'_{\mathrm{sc}}\). Let \(u \colon (X_1, r_1) \to (X_2, r_2)\) be a morphism in \(\calC_{\mathrm{univ}}\), so \(r_1 \subseteq u^*(r_2)\). We claim that for every \(F_2 \in \Top(X_2/r_2) \subseteq \Top(X_2)\), the pullback \(u^*(F_2)\) lies in \(\Top(X_1/r_1) \subseteq \Top(X_1)\). Indeed, for any \(x \in X_1\), choose a basic open neighborhood \(U_2 \in \calB_2\) of \(u(x)\) on which \(F_2|_{U_2} \cong q_{U_2}^*(H_2)\) for a sheaf \(H_2 \in \Top(U_2/R_{U_2})\). Since \(r_1 \subseteq u^*(r_2)\), there is a basic open neighborhood \(U_1 \in \calB_1\) of \(x\) with \(U_1 \subseteq u^{-1}(U_2)\) and \(R_{U_1} \subseteq (u|_{U_1})^{-1}(R_{U_2})\). Hence \(q_{U_2} \circ u|_{U_1}\) factors through \(q_{U_1} \colon U_1 \to U_1/R_{U_1}\) via a continuous map \(\bar{u} \colon U_1/R_{U_1} \to U_2/R_{U_2}\), so \(u^*(F_2)|_{U_1} \cong q_{U_1}^*(\bar{u}^*(H_2))\). Thus \(u^*(F_2)\) carries a local \(r_1\)-structure at every \(x \in X_1\), so \(u^*(F_2) \in \Top(X_1/r_1)\).
+
+Let \(v^* \colon \Top(X_2/r_2) \to \Top(X_1/r_1)\) be the restriction of \(u^*\), so \(p_{r_1}^* \circ v^* = u^* \circ p_{r_2}^*\) strictly. Since \(p_{r_1}^*\) is fully faithful and preserves all finite limits and all small colimits (having both right adjoint \((p_{r_1})_*\) and left adjoint \((p_{r_1})_!\) by~(1) and Lemma~\ref{lem:lc-ff}(3)), \(p_{r_1}^*\) reflects finite limits, so \(v^*\) is left exact. Moreover \(v_* := (p_{r_2})_* \circ u_* \circ p_{r_1}^*\) is explicitly right adjoint to \(v^*\): for all \(A \in \Top(X_2/r_2)\) and \(B \in \Top(X_1/r_1)\),
+\begin{align*}
+\Hom_{\Top(X_1/r_1)}(v^*(A), B)
+&\cong \Hom_{\Top(X_1)}(p_{r_1}^* v^*(A), p_{r_1}^*(B))
+= \Hom_{\Top(X_1)}(u^* p_{r_2}^*(A), p_{r_1}^*(B)) \\
+&\cong \Hom_{\Top(X_2)}(p_{r_2}^*(A), u_* p_{r_1}^*(B))
+\cong \Hom_{\Top(X_2/r_2)}(A, (p_{r_2})_* u_* p_{r_1}^*(B)).
+\end{align*}
+Thus \(F(u) := (u, v, \id)\) is a \(1\)-morphism in \(\calC'_{\mathrm{sc}}\), strictly preserving identities and compositions, with \(G(F(u)) = u\).
+
+Finally, by Step~1, for every \(\xi = (X, Y, f) \in \calC'_{\mathrm{sc}}\) the equivalence \(\Phi_\xi^* \colon Y \xrightarrow{\sim} \Top(X/\Lker(f))\) induces an equivalence \((\id_X, \Phi_\xi, \id) \colon F(G(\xi)) \xrightarrow{\sim} \xi\) in \(\calC'_{\mathrm{sc}}\). Naturality of this equivalence in \(\xi \in \calC'_{\mathrm{sc}}\) (up to unique \(2\)-isomorphism) holds automatically by Proposition~\ref{prop:discrete}(2): for any \(1\)-morphism \((u, v, \alpha) \colon \xi_1 \to \xi_2\), both composites \(F(G(\xi_1)) \to \xi_2\) have the same underlying continuous map \(u \colon X_1 \to X_2\) and connected domain morphism \(p_{r_1}\), so there is a unique \(2\)-isomorphism between them. Hence \(F\) and \(G\) are mutually inverse equivalences.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:local}]
+Let \((X, r) \in \calC_{\mathrm{lsc}}\), and let \((U_\alpha)_{\alpha \in A}\) be an open cover witnessing \textup{\textbf{(R2)}} with quotients \(q_\alpha \colon U_\alpha \to T_\alpha = U_\alpha/R_{U_\alpha}\). Put \(E := \bigsqcup_{\alpha \in A} U_\alpha\) with the canonical surjective local homeomorphism \(p \colon E \to X\), \(T := \bigsqcup_{\alpha \in A} T_\alpha\) (a disjoint union of sober spaces, hence sober), and \(\varphi := \bigsqcup_{\alpha \in A} q_\alpha \colon E \to T\). Then \(\varphi\) is an open continuous surjection whose fibres are the equivalence classes of \(R_{U_\alpha}\), which are connected and topos-simply-connected by \textup{\textbf{(R1)}} and \textup{\textbf{(R2)}}, and \(p^*(r) = \loc(\ker \varphi)\). Thus \((p, T, \varphi)\) witnesses \textup{\textbf{(R2\(_\mathrm{univ}\))}}, so \(\calC_{\mathrm{lsc}} \subseteq \calC_{\mathrm{univ}}\). Applying Step~2 of the proof of Theorem~\ref{thm:main} to \((p, T, \varphi)\) produces the \'etale topological monodromy groupoid \(\calG = (\calG_1 \rightrightarrows \bigsqcup_\alpha T_\alpha)\) (with \(M = \bigsqcup_{\alpha, \beta} (q_\alpha)_!(U_\alpha \cap U_\beta)\) and \(M_2 = \bigsqcup_{\alpha, \beta, \gamma} (q_\alpha)_!(U_\alpha \cap U_\beta \cap U_\gamma)\)) presenting \(\Top(X/r) \simeq B\calG\).
+
+Under the equivalence \(F \colon \calC_{\mathrm{univ}} \xrightarrow{\sim} \calC'_{\mathrm{sc}}\) of Theorem~\ref{thm:main}, an object \((X, r) \in \calC_{\mathrm{univ}}\) satisfies \textup{\textbf{(R2)}} iff \(F(X, r)\) satisfies \textup{\textbf{(F4)}}: if \((U_\alpha)\) witnesses \textup{\textbf{(R2)}}, the canonical sections \(U_\alpha \hookrightarrow E \to E_{\calG}\) witness \textup{\textbf{(F4)}}; conversely, if \((U_\alpha, \sigma_\alpha)\) witnesses \textup{\textbf{(F4)}} for \(\xi = (X, Y, f) \in \calC'_{\mathrm{sc}}\), then each \(\varphi \circ \sigma_\alpha \colon U_\alpha \to T\) is open with connected, topos-simply-connected non-empty fibres and sober image \((\varphi \circ \sigma_\alpha)(U_\alpha) \subseteq T\), so adjoining the \(U_\alpha\) to \(\calB\) shows that \((X, \Lker(f)) \in \calC_{\mathrm{lsc}}\). Hence \(F\) and \(G\) restrict to an equivalence \(\calC_{\mathrm{lsc}} \simeq \calC'_{\mathrm{lsc}}\).
+
+For any topological or smooth foliation \((M, \calF)\) of codimension~\(q\) on an \(n\)-manifold \(M\), foliated chart domains \(U \cong D^{n-q} \times D^q\) (products of open Euclidean balls) form a basis \(\calB\) of \(M\) on which \(r_{\calF}|_U = \loc(\ker(\pr_2))\) is open, with contractible (hence connected and topos-simply-connected) fibres \(D^{n-q}\) and Hausdorff (hence sober) quotients \(D^q\). Thus \((M, r_{\calF}) \in \calC_{\mathrm{lsc}}\), and Theorem~\ref{thm:main} characterizes \(\Top(M/r_{\calF})\) up to equivalence by \textup{\textbf{(F1)}}--\textup{\textbf{(F3)}}.
+\end{proof}
+
+\section{Summary of check levels and open questions}
+
+Table~\ref{tab:status} records the exact check level of every statement proved or refuted in this note and every source consulted. Grothendieck's closing question on archive p.~145 (``Quels quotients obtient-on avec des feuilletages???'') is a separate realization problem; according to zbMATH~0779.18005 and~0973.54012, Kock and Moerdijk \cite{KockMoerdijk1992,KockMoerdijk1996} show that every \'etendue arises from a local equivalence relation on a locale and every \'etale topological groupoid arises as the monodromy groupoid of a local equivalence relation on a space, though we have not opened \cite{KockMoerdijk1992,KockMoerdijk1996} in full text and do not treat the smooth-manifold realization question here.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}p{0.42\textwidth}p{0.52\textwidth}@{}}
+\toprule
+\textbf{Statement or source} & \textbf{Check level (closed six-value list)} \\
+\midrule
+Theorem~\ref{thm:refutations}(1)--(6) (refutations of bare Hua statement, March~1986 literal statement, SGA~4~IV Ex.~9.8.3~i), j), l), Rosenthal~1984 Prop.~1.8, Cor.~1.9, Thms.~3.8, 3.9, 4.14, and holonomy functoriality) & refuted here (counterexample with its proof in this note) \\
+Proposition~\ref{prop:discrete}(1)--(3) (Hom-discreteness and lift uniqueness) & proved here (complete proof in this note) \\
+Lemmas~\ref{lem:atlas-inv}, \ref{lem:lc-ff}, \ref{lem:descent} & proved here (complete proof in this note) \\
+Theorem~\ref{thm:main} (\(\calC_{\mathrm{univ}} \simeq \calC'_{\mathrm{sc}}\)) and Corollary~\ref{cor:local} (\(\calC_{\mathrm{lsc}} \simeq \calC'_{\mathrm{lsc}}\)) & proved here (complete proof in this note) \\
+Grothendieck cote~119 pp.~144--145~\cite{Grothendieck1986}; Hua~\cite[p.~449]{Hua2026}; SGA~4~IV Ex.~9.8.1--9.8.3~\cite{SGA4}; Rosenthal~\cite{Rosenthal1982b,Rosenthal1984}; Kock--Moerdijk~\cite{KockMoerdijk1991}; Moerdijk~\cite{Moerdijk1990,Moerdijk1991}; Pronk~\cite{Pronk1996} & bears on it (opened at the locator; does not settle it) \\
+Kock--Moerdijk~\cite{KockMoerdijk1992,KockMoerdijk1996}; Moerdijk~\cite{Moerdijk1988,Moerdijk1993}; Rosenthal~\cite{Rosenthal1981,Rosenthal1982a}; Joyal--Tierney~\cite{JoyalTierney1984}; Johnstone~\cite{Johnstone2002} & read for statements and citations, steps not checked \\
+\bottomrule
+\end{tabular}
+\caption{Check levels of statements and sources in this note.}\label{tab:status}
+\end{table}
+
+\begin{thebibliography}{99}
+
+\bibitem{SGA4}
+M.~Artin, A.~Grothendieck, and J.-L.~Verdier (eds.),
+\emph{Th\'eorie des topos et cohomologie \'etale des sch\'emas (SGA~4)}, Tome~1,
+Lecture Notes in Mathematics 269, Springer-Verlag, Berlin, 1972;
+DOI: \href{https://doi.org/10.1007/BFb0081551}{10.1007/BFb0081551}, Zbl~0234.00007.
+
+\bibitem{Grothendieck1986}
+A.~Grothendieck,
+\emph{Notes de math\'ematiques (``Feuilletages'')},
+Fonds Grothendieck, Universit\'e de Montpellier, cote~119, archive pp.~144--145 (scan pp.~145--146), March 1986.
+
+\bibitem{Hua2026}
+M.~Hua,
+\emph{\'Enonc\'es des notes de travail de Grothendieck d\'emontr\'es en Lean~4, et questions ouvertes},
+Hexagon 2611.00125v3 (2026).
+
+\bibitem{Johnstone2002}
+P.~T.~Johnstone,
+\emph{Sketches of an Elephant: A Topos Theory Compendium}, Vols.~1--2,
+Oxford Logic Guides 43--44, Oxford University Press, Oxford, 2002;
+Zbl~1071.18001, Zbl~1071.18002.
+
+\bibitem{JoyalTierney1984}
+A.~Joyal and M.~Tierney,
+\emph{An extension of the Galois theory of Grothendieck},
+Mem.\ Amer.\ Math.\ Soc.\ 51 (1984), no.~309, vii+71~pp.;
+DOI: \href{https://doi.org/10.1090/memo/0309}{10.1090/memo/0309}, Zbl~0541.18002.
+
+\bibitem{KockMoerdijk1991}
+A.~Kock and I.~Moerdijk,
+\emph{Presentations of \'etendues},
+Cahiers Topologie G\'eom.\ Diff\'erentielle Cat\'eg.\ 32 (1991), no.~2, 145--164;
+\url{https://www.numdam.org/item/CTGDC_1991__32_2_145_0/}, Zbl~0745.18001.
+
+\bibitem{KockMoerdijk1992}
+A.~Kock and I.~Moerdijk,
+\emph{Every \'etendue comes from a local equivalence relation},
+J.\ Pure Appl.\ Algebra 82 (1992), no.~2, 155--174;
+DOI: \href{https://doi.org/10.1016/0022-4049(92)90118-Y}{10.1016/0022-4049(92)90118-Y}, Zbl~0779.18005.
+
+\bibitem{KockMoerdijk1996}
+A.~Kock and I.~Moerdijk,
+\emph{Spaces with local equivalence relations, and their monodromy},
+Topology Appl.\ 72 (1996), no.~1, 47--78;
+DOI: \href{https://doi.org/10.1016/0166-8641(95)00101-8}{10.1016/0166-8641(95)00101-8}, Zbl~0973.54012.
+
+\bibitem{Moerdijk1988}
+I.~Moerdijk,
+\emph{The classifying topos of a continuous groupoid. I},
+Trans.\ Amer.\ Math.\ Soc.\ 310 (1988), no.~2, 629--668;
+DOI: \href{https://doi.org/10.1090/S0002-9947-1988-0973173-9}{10.1090/S0002-9947-1988-0973173-9}, Zbl~0706.18007.
+
+\bibitem{Moerdijk1990}
+I.~Moerdijk,
+\emph{The classifying topos of a continuous groupoid. II},
+Cahiers Topologie G\'eom.\ Diff\'erentielle Cat\'eg.\ 31 (1990), no.~2, 137--168;
+\url{https://www.numdam.org/item/CTGDC_1990__31_2_137_0/}.
+
+\bibitem{Moerdijk1991}
+I.~Moerdijk,
+\emph{Classifying toposes and foliations},
+Ann.\ Inst.\ Fourier (Grenoble) 41 (1991), no.~1, 189--209;
+DOI: \href{https://doi.org/10.5802/aif.1254}{10.5802/aif.1254}, \url{https://www.numdam.org/item/AIF_1991__41_1_189_0/}, Zbl~0727.57029.
+
+\bibitem{Moerdijk1993}
+I.~Moerdijk,
+\emph{Foliations, groupoids and Grothendieck \'etendues},
+Rev.\ Acad.\ Cienc.\ Exact.\ F\'is.\ Qu\'im.\ Nat.\ Zaragoza (2) 48 (1993), 5--33;
+Zbl~0804.57014.
+
+\bibitem{Pronk1996}
+D.~A.~Pronk,
+\emph{\'Etendues and stacks as bicategories of fractions},
+Compositio Math.\ 102 (1996), no.~3, 243--303;
+\url{https://www.numdam.org/item/CM_1996__102_3_243_0/}, Zbl~0871.18003.
+
+\bibitem{Rosenthal1979}
+K.~I.~Rosenthal,
+\emph{Aspects of \'Etendues},
+Ph.D.\ thesis, State University of New York at Buffalo, 1979.
+
+\bibitem{Rosenthal1981}
+K.~I.~Rosenthal,
+\emph{\'Etendues and categories with monic maps},
+J.\ Pure Appl.\ Algebra 22 (1981), no.~2, 193--212;
+DOI: \href{https://doi.org/10.1016/0022-4049(81)90059-1}{10.1016/0022-4049(81)90059-1}, Zbl~0473.18004.
+
+\bibitem{Rosenthal1982a}
+K.~I.~Rosenthal,
+\emph{Local equivalence relations},
+Topology Appl.\ 13 (1982), no.~2, 167--176.
+
+\bibitem{Rosenthal1982b}
+K.~I.~Rosenthal,
+\emph{Quotient systems in Grothendieck topoi},
+Cahiers Topologie G\'eom.\ Diff\'erentielle 23 (1982), no.~4, 425--438;
+\url{https://www.numdam.org/item/CTGDC_1982__23_4_425_0/}, Zbl~0521.18005.
+
+\bibitem{Rosenthal1984}
+K.~I.~Rosenthal,
+\emph{Sheaves and local equivalence relations},
+Cahiers Topologie G\'eom.\ Diff\'erentielle Cat\'eg.\ 25 (1984), no.~2, 179--206;
+\url{https://www.numdam.org/item/CTGDC_1984__25_2_179_0/}, Zbl~0559.18006.
+
+\end{thebibliography}
+
+\end{document}
