@@ -1,0 +1,1599 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,microtype}
+\usepackage{xurl,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+
+\hypersetup{
+  pdftitle={Morphisms of Grothendieck's ramification domains are fully faithful, and the Hom-category equivalence holds under quasi-compactness or clopen descent},
+  pdfauthor={Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q11}
+}
+
+\setlength{\emergencystretch}{3em}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Et}{\mathrm{Et}}
+\newcommand{\Fl}{\mathrm{Fl}}
+\newcommand{\Sch}{\mathrm{Sch}}
+\newcommand{\FinSet}{\mathrm{FinSet}}
+\newcommand{\FinEt}{\mathrm{FinEt}}
+\newcommand{\Sub}{\mathrm{Sub}}
+\newcommand{\Clopen}{\mathrm{Clopen}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\uHom}{\underline{\mathrm{Hom}}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Isom}{\operatorname{Isom}}
+\newcommand{\uIsom}{\underline{\mathrm{Isom}}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Sh}{\mathrm{Sh}}
+\newcommand{\Ob}{\operatorname{Ob}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\pr}{\mathrm{pr}}
+\newcommand{\pc}{\mathrm{pc}}
+\newcommand{\fb}{\mathrm{fb}}
+\newcommand{\revf}{\mathrm{revf}}
+\newcommand{\scrR}{\mathscr{R}}
+\newcommand{\scrT}{\mathscr{T}}
+\newcommand{\scrC}{\mathscr{C}}
+\newcommand{\calG}{\mathcal{G}}
+\newcommand{\calJ}{\mathcal{J}}
+\newcommand{\NN}{\mathbb{N}}
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\ZZ}{\mathbb{Z}}
+
+\usepackage{mathrsfs}
+
+\title{Morphisms of Grothendieck's ramification domains are fully faithful,\\
+and the Hom-category equivalence holds under\\
+quasi-compactness or clopen descent}
+\author{Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q11}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We settle Grothendieck's Proposition~6 on morphisms of ramification domains
+and its corollary on full faithfulness (Montpellier archive, folder~29,
+pp.~190--197), formulated as Problem~11 by M.~Hua (2026). First, every
+homomorphism \((\varphi,\lambda)\colon (\scrR,r)\to(\scrR',r')\) of
+ramification domains is fully faithful unconditionally, using only axiom~R2
+and left exactness of~\(\varphi\) on fibers; an explicit example shows that
+fullness fails under R1, R3, and R4 without~R2. Second, for a scheme \(Z\)
+over~\(S\) with an admissible action of a finite group~\(G\), Grothendieck's
+construction \((\scrR^{(Z,G)},r)\) yields a ramification domain satisfying
+R1--R4 whenever \(Z\to S\) is quasi-compact, and for any target
+\((\scrR',r')\) satisfying R1 and R2 alone, evaluation at the canonical
+\(G\)-torsor gives an equivalence
+\(\uHom((\scrR^{(Z,G)},r),(\scrR',r'))\simeq\calG_G(\scrR',r';Z)\). When
+\(Z\to S\) is not quasi-compact, Proposition~4 and the locally subordinate
+substack construction fail over \(S=\Spec\QQ\) (both axiom~R3 and the
+multigaloisian property fail), and the Hom-category equivalence fails under
+R1, R2, and R4 alone over \(S=\Spec\CC\); however, the equivalence holds for
+arbitrary admissible \((Z,G)\) once \((\scrR',r')\) satisfies all four
+axioms R1--R4. Finally, we refute both implications of Grothendieck's
+crossed-out equivalence between~R2 and faithfulness of~\(r\) (folder~29,
+p.~193) and establish the independence of~R4 from R1--R3.
+\end{abstract}
+
+\noindent
+\emph{Provenance notice.} Produced by Gemini 4 Neon (Google) at extra high
+effort, Antigravity, worker q11. No other model and no human has checked it.
+
+%======================================================================
+\section{Statement of the problem and where it already stands}
+\label{sec:standing}
+%======================================================================
+
+\subsection{The problem in Hua's catalogue and Grothendieck's folder~29}
+
+In Part~II, Problem~11 of~\cite[pp.~450--451]{Hua2026} (see also Section~64,
+p.~330 of the same work), M.~Hua poses the following question from
+A.~Grothendieck's unpublished notes in the Montpellier archive, folder~29
+(\emph{Groupe fondamental [autour de SGA~4 et SGA~7]}, inventory dating
+1959--1969)~\cite{GrothCote29}, archive pages~190--197 (scans~191--198):
+
+\begin{quote}
+Over a scheme \(S\), a \emph{domaine de ramification} is a stack of
+multigaloisian categories over the \'etale site of~\(S\) with a continuous
+geometric realisation into relative schemes, subject to axioms R1 and R2
+(pp.~190--193). For a domain \((R,r)\) defined by a scheme \(Z\) with a
+finite group \(G\) of operators, is \(\Hom((R,r),(R',r'))\) equivalent to the
+category of pairs \((P',\alpha)\), \(P'\) a galoisian object of \(R'_S\) of
+group \(G\) and \(\alpha\) a \(G\)-isomorphism \(r'(P')\simeq Z\), so that
+every homomorphism of domains is fully faithful?
+\end{quote}
+
+Direct inspection of Grothendieck's manuscript in folder~29 (archive
+pp.~190--206 and~208--216, corresponding to archive scans~191--207
+and~209--217) recovers the complete axiomatic setup, which includes four
+realization axioms R1--R4 on archive p.~190 (scan~191) and two notions of
+multigaloisian category on archive pp.~208--209 (scans~209--210):
+
+\begin{itemize}
+\item \textbf{Multigaloisian categories} (folder~29, pp.~208--209,
+  scans~209--210). Fix a universe~\(\mathcal{U}\). Under Grothendieck's
+  characterization~(A), a \(\mathcal{U}\)-category~\(C\) is multigaloisian if
+  \(C\simeq\scrT_{\revf}\), the full subcategory of locally constant finite
+  objects of a \(\mathcal{U}\)-topos~\(\scrT\) (equivalently, \(C\) is
+  essentially \(\mathcal{U}\)-small and for every \(X\in\Ob(C)\), the family
+  of morphisms \(T\to e\) in~\(C\) over which \(X\times T\to T\) is constant
+  finite is a universal effective descent family). Under his stronger
+  characterization~(B), one additionally requires the terminal object~\(e\) to
+  be a universal effective coproduct of connected objects, equivalently
+  \(C\simeq\prod_{i\in I}C_i\) with each \(C_i\) a Galois category in the
+  sense of~\cite[Expos\'e~V, Definition~5.1]{SGA1}. We call these
+  \emph{Class~A} and \emph{Class~B} multigaloisian categories respectively.
+  Every Class~B category (in particular every finite product of Galois
+  categories) is Class~A.
+
+\item \textbf{Ramification domains (\emph{donn\'ees de ramification})}
+  (folder~29, p.~190, scan~191). Over a scheme~\(S\) with \'etale site
+  \(\Et(S)\), a ramification domain is a pair \((\scrR,r)\) consisting of a
+  stack \(\scrR\) in Class~A multigaloisian categories over \(\Et(S)\) whose
+  base-change functors are exact, together with a cartesian functor
+  \(r\colon\scrR\to\Fl_S\), where \(\Fl_S\) is the fibered category over
+  \(\Et(S)\) with fiber \((\Sch)_{/S'}\) over \(S'\in\Ob\Et(S)\). The axioms
+  on~\(r\) are:
+  \begin{enumerate}
+  \item[\textbf{R1.}] For each \(S'\in\Ob\Et(S)\), \(r\colon\scrR_{S'}\to
+    (\Sch)_{/S'}\) commutes with finite sums and with passage to the quotient
+    by an equivalence relation (margin note: admissible quotient in
+    \(\Fl_S\); interlinear note: it suffices to commute with finite-group
+    quotients, and even only in the free galoisian case).
+  \item[\textbf{R2.}] For each \(S'\in\Ob\Et(S)\) and \(X\in\Ob\scrR_{S'}\),
+    the assignment \(X'\mapsto r(X')\) is a bijection from the set of direct
+    summands (equivalently, subobjects) of~\(X\) to the set of open-and-closed
+    subschemes of~\(r(X)\).
+  \item[\textbf{R3.}] For each \(S'\in\Ob\Et(S)\), \(X\in\Ob\scrR_{S'}\), and
+    every (not necessarily finite) family \((X_i)\) of subobjects of~\(X\)
+    such that the family \((r(X_i))\) covers \(r(X)\), the family
+    \((X_i\to X)\) is an effective descent family in \(\scrR_{S'}\).
+  \item[\textbf{R4.}] For every morphism \(X\to Y\) in \(\scrR_{S'}\), letting
+    \(Y_n\subset Y\) (\(n\in\NN\)) be the direct summand over which
+    \(X\times_Y Y_n\to Y_n\) has constant rank~\(n\), the open-and-closed
+    subschemes \(r(Y_n)\) cover \(r(Y)\).
+  \end{enumerate}
+
+\item \textbf{Homomorphisms, Proposition~6, and its corollaries} (folder~29,
+  pp.~194--197, scans~195--198). A homomorphism \((\varphi,\lambda)\colon
+  (\scrR,r)\to(\scrR',r')\) consists of a cartesian functor
+  \(\varphi\colon\scrR\to\scrR'\), exact on fibers, together with an
+  isomorphism of cartesian functors \(\lambda\colon r'\circ\varphi\xrightarrow{\sim}r\);
+  2-morphisms are cartesian natural transformations \(\eta\colon\varphi_1\Rightarrow\varphi_2\)
+  satisfying \(\lambda_2\circ r'(\eta)=\lambda_1\). Given a scheme \(Z\) over
+  \(S\) with an admissible action of a finite group~\(G\), Proposition~4
+  (p.~195, scan~196) states that the stack \((\scrR^{(Z,G)},r)\) of
+  \(G\)-equivariant finite \'etale covers of \(Z_{S'}\) that are
+  \'etale-locally on~\(S'\) piecewise constant, realized by \(Z'\mapsto Z'/G\),
+  is a ramification domain. Proposition~6 (p.~197, scan~198) states that
+  evaluation at the canonical \(G\)-galoisian object~\(P\) gives an
+  equivalence \(\uHom((\scrR^{(Z,G)},r),(\scrR',r'))\simeq\calG_G(\scrR',r';Z)\),
+  with a bracketed hint pointing to an equivalence
+  \(\scrR^{(Z,G)}\simeq(\scrR')^{P'}\), followed by two corollaries:
+  (1)~every homomorphism \((\varphi,\lambda)\) of ramification domains has
+  \(\varphi\) fully faithful, and (2)~when \((\scrR',r')\) is defined by
+  \((Z',G')\), \(\uHom((\scrR,r),(\scrR',r'))\) is equivalent to the category
+  of \(G'\)-equivariant principal \(G\)-bundles \(P'\to Z'\) satisfying local
+  piecewise constancy, equipped with a \(G\)-isomorphism \(P'/G'\simeq Z\).
+
+\item \textbf{The crossed-out p.~193 proposition} (folder~29, p.~193,
+  scan~194; noted as unverified in~\cite[p.~330 and p.~450]{Hua2026}). A
+  cancelled sheet states that under R1, R3, and R4, axiom~R2 is equivalent to
+  faithfulness of~\(r\), sketching only injectivity on subobjects from
+  faithfulness.
+\end{itemize}
+
+\subsection{Status in our existing work and in the published literature}
+
+We checked all related local manuscripts and published works before carrying
+out the proofs below.
+
+\paragraph{Existing work of ours.}
+Prior local notes on folder~29 (consolidated in our companion algebraic
+geometry volume) treat neighboring questions from the same pages of
+folder~29: counterexamples to strict-sieve and non-cofiltered reconstruction
+from a generating fibered category (archive pp.~202--203), a counterexample
+to infinite-level descent for Grothendieck's unfinished Proposition~5 when the
+common quotient is not quasi-compact (archive p.~196), and counterexamples
+showing that axiom~G5 on archive pp.~209--211 is not redundant. Those records
+explicitly note that neither Proposition~6 (p.~197), nor its full-faithfulness
+corollary, nor the p.~193 equivalence between~R2 and faithfulness was proved
+or refuted there. Our paper on tame mixed-topos comparison for curves with
+missing points~\cite{HexagonTameComparison} concerns Artin--Schreier defect
+classes and does not bear on ramification domains.
+
+\paragraph{Published human literature.}
+Every relevant human source was opened at its exact locator:
+\begin{itemize}
+\item \textbf{Grothendieck, SGA~1~\cite{SGA1}} (\emph{bears on it (opened at
+  the locator; does not settle it)}): Expos\'e~V, \S1 (Definition~1.7,
+  Propositions~1.1, 1.3, 1.8, 1.9) establishes admissible quotients by finite
+  groups and their stability under flat base change; Expos\'e~V, \S2
+  (Proposition~2.6, Definition~2.8) defines principal \(G\)-coverings;
+  Expos\'e~V, \S\S4--6 (Theorem~4.1, Definition~5.1, Propositions~6.1, 6.9,
+  Corollaries~6.2--6.3) establishes Galois categories, exact functors, and the
+  equivalence between full faithfulness and preservation of connected objects;
+  Expos\'e~V, \S9 introduces \emph{multi-Galois categories} as products of
+  Galois categories (leaving details to the reader); Expos\'e~VIII,
+  Theorems~2.1 and~5.2 and Corollaries~5.3--5.4 provide fpqc descent for
+  affine morphisms and morphisms of schemes. SGA~1 does not introduce
+  ramification domains or Proposition~6.
+\item \textbf{Tonini~\cite{Tonini2013,Tonini2017}} (\emph{bears on it (opened
+  at the locator; does not settle it)}): Hua~\cite[p.~450, p.~466]{Hua2026}
+  flagged Tonini's thesis~\cite{Tonini2013} and paper~\cite{Tonini2017} as
+  uninspected places where an equivalent statement might sit. Inspection of
+  the full LaTeX sources of both works shows that Tonini studies the algebraic
+  moduli stack \(\mathcal{G}\text{-}\mathbf{Cov}\) of ramified \(G\)-covers
+  of a base scheme \(T\) (finite flat \(G\)-equivariant morphisms \(f\colon
+  X\to T\) such that \(f_*\mathcal{O}_X\) is fppf-locally isomorphic to the
+  regular comodule \(\mathcal{O}_T[G]\); see~\cite[Chapter~1, \S1, definition
+  of \(G\)-cover]{Tonini2013} and~\cite[\S1, Definition~1.2]{Tonini2017}) via lax
+  monoidal functors on \(\mathrm{Rep}(G)\). Neither work treats Grothendieck's
+  stacks of multigaloisian categories, axioms R1--R4, or Proposition~6.
+\item \textbf{Other related literature} (\emph{bears on it (opened at the
+  locator; does not settle it)}): Grothendieck and
+  Murre~\cite{GrothendieckMurre1971} treat tame coverings of formal
+  neighborhoods without the axiomatic ramification-domain stack formalism;
+  Cadman~\cite[Definitions~2.1, 2.3, 3.5]{Cadman2007} formalizes root stacks
+  corresponding to Grothendieck's Kummer examples on folder~29, pp.~199--200;
+  Mochizuki~\cite{Mochizuki2004} develops unpointed Galois and multi-Galois
+  categories (anabelioids) without geometric realizations~\(r\); the Stacks
+  Project~\cite[Tags~01WG, 02LA, 02VN, 0BMY, 0BND]{StacksProject} supplies
+  fpqc descent of finite and \'etale morphisms and Galois categories.
+\end{itemize}
+
+\subsection{Summary of results proved and refuted here}
+
+The main results proved and refuted in this note settle Problem~11
+and the accompanying folder~29 statements with exact hypotheses:
+\begin{enumerate}
+\item \textbf{Theorem~\ref{thm:fully-faithful}} (\emph{proved here (complete
+  proof in this note)}): Every homomorphism \((\varphi,\lambda)\) of
+  ramification domains is fully faithful unconditionally, using only axiom~R2
+  and left exactness of~\(\varphi\) on fibers (without R1, R3, R4, or
+  reduction to a single \((Z,G)\)). By Example~\ref{ex:r2-sharp} (\emph{refuted
+  here (counterexample with its proof in this note)}), fullness fails under
+  R1, R3, and R4 if R2 is omitted.
+\item \textbf{Theorem~\ref{thm:prop4-qc}} (\emph{proved here (complete proof
+  in this note)}) and \textbf{Proposition~\ref{prop:prop4-counterexample}}
+  (\emph{refuted here (counterexample with its proof in this note)}):
+  Grothendieck's Proposition~4 holds whenever \(Z\to S\) is quasi-compact and
+  the \(G\)-action is admissible, producing a stack of Class~A multigaloisian
+  categories satisfying R1--R4. Without quasi-compactness of \(Z\to S\), both
+  Proposition~4 and the locally subordinate substack claim of archive p.~192
+  fail over \(S=\Spec\QQ\): both axiom~R3 and the multigaloisian property
+  fail.
+\item \textbf{Theorem~\ref{thm:prop6}} (\emph{proved here (complete proof in
+  this note)}) and \textbf{Proposition~\ref{prop:prop6-no-r3}} (\emph{refuted
+  here (counterexample with its proof in this note)}): Grothendieck's
+  Proposition~6 and its second corollary hold in two sharp regimes: (a)~for
+  every quasi-compact admissible \((Z,G)\) and every target \((\scrR',r')\)
+  satisfying R1 and R2 alone (matching Hua's R1--R2 formulation), and (b)~for
+  arbitrary admissible \((Z,G)\) whenever \((\scrR',r')\) satisfies all four
+  axioms R1--R4. Conversely, under R1, R2, and R4 alone (without~R3),
+  Proposition~6 fails when \(Z\to S\) is not quasi-compact, even when
+  \((\scrR^{(Z,G)},r)\) is a genuine Class~B ramification domain satisfying
+  R1--R4 over \(S=\Spec\CC\).
+\item \textbf{Propositions~\ref{prop:p193-refuted} and~\ref{prop:r4-indep}}
+  (\emph{refuted here (counterexample with its proof in this note)}): Both
+  implications of the crossed-out p.~193 equivalence between~R2 and
+  faithfulness of~\(r\) fail under R1, R3, and R4, and R4 is independent of
+  Class~B plus R1--R3.
+\end{enumerate}
+
+%======================================================================
+\section{Multigaloisian categories and the full-faithfulness theorem}
+\label{sec:fully-faithful}
+%======================================================================
+
+\subsection{Basic properties of Class~A multigaloisian categories}
+
+Let \(C\) be a Class~A multigaloisian category, so \(C\simeq\scrT_{\revf}\)
+for a \(\mathcal{U}\)-topos~\(\scrT\) (folder~29, p.~208, scan~209). We recall
+the elementary exactness properties that \(C\) inherits from~\(\scrT\):
+\begin{itemize}
+\item \(C\) has all finite limits and all finite colimits, computed in~\(\scrT\);
+  finite sums are disjoint and universal, and every equivalence relation in
+  \(C\) is effective and universal.
+\item Every monomorphism \(m\colon Y\hookrightarrow X\) in~\(C\) is an
+  isomorphism onto a direct summand \(X\simeq Y\amalg Y^c\). Indeed, locally
+  in~\(\scrT\) over a covering of the terminal object~\(e\) trivializing both
+  \(X\) and~\(Y\), \(m\) is an injection of finite constant sheaves, so its
+  complement in~\(\scrT\) is locally constant finite, hence belongs to
+  \(\scrT_{\revf}=C\). Thus the poset \(\Sub_C(X)\) of subobjects of~\(X\)
+  coincides with the set of direct summands of~\(X\), and \(\Omega=e\amalg e\)
+  classifies subobjects via characteristic morphisms \(\chi_Y\colon X\to
+  e\amalg e\).
+\item For every morphism \(f\colon X\to Y\) in~\(C\) and every \(n\in\NN\),
+  the locus \(Y_n\subset Y\) in~\(\scrT\) where \(f\) has locally constant
+  fiber cardinality~\(n\) is complemented (its complement is
+  \(\coprod_{m\neq n}Y_m\)), hence \(Y_n\in\Sub_C(Y)\) is a direct summand of
+  \(Y\), and \(Y=\coprod_{n\in\NN}Y_n\) in~\(\scrT\). Over \(Y_n\), the
+  frame bundle \(T_n=\uIsom_{Y_n}([1,n]_{Y_n},X\times_Y Y_n)\) is a finite
+  locally constant \(\mathfrak{S}_n\)-torsor in~\(C_{/Y_n}\) (constructed as
+  the complement of all pairwise diagonals in the \(n\)-fold fiber power of
+  \(X\times_Y Y_n\) over~\(Y_n\), with \(T_0=Y_0\)), so \(T_n\to Y_n\) is an
+  epimorphism in~\(C\) trivializing \(X\times_Y Y_n\).
+\end{itemize}
+
+\begin{definition}
+\label{def:galois-object}
+Let \(C\) be a Class~A multigaloisian category with terminal object~\(e\), and
+let \(G\) be a finite group. A \emph{right \(G\)-torsor} (or \emph{galoisian
+object of group~\(G\)}) in~\(C\) is an object \(P\in\Ob(C)\) equipped with a
+right action of~\(G\) (a group homomorphism \(G^{\mathrm{op}}\to\Aut_C(P)\))
+such that \(P\to e\) is an epimorphism and the shear morphism
+\[
+  P\times G = \coprod_{g\in G} P \longrightarrow P\times P,
+  \qquad (p,g)\longmapsto (p,\,p\star g),
+\]
+is an isomorphism in~\(C\).
+\end{definition}
+
+Note that a \(G\)-torsor in~\(C\) need not be connected (for example,
+\(P=G\times e\) is a \(G\)-torsor in \(\FinSet\)). This matches
+\cite[Expos\'e~V, Definition~2.8]{SGA1} and Grothendieck's second corollary on
+archive p.~197 (scan~198), where \(G\)-galoisian objects in \(\scrR'\)
+attached to \((Z',G')\) are explicitly described as \(G'\)-equivariant
+principal \(G\)-bundles over~\(Z'\).
+
+\begin{lemma}[Automatic invertibility of 2-morphisms]
+\label{lem:auto-iso}
+Let \(u_1,u_2\colon C\to C'\) be exact functors between Class~A multigaloisian
+categories, and let \(\eta\colon u_1\Rightarrow u_2\) be a natural
+transformation. Then \(\eta\) is a natural isomorphism.
+\end{lemma}
+
+\begin{proof}
+Fix \(X\in\Ob(C)\). The diagonal \(\Delta_X\colon X\hookrightarrow X\times X\)
+is a direct summand, say \(X\times X=\Delta_X\amalg W\). Naturality of
+\(\eta\) gives a commutative square from \(u_1(\Delta_X)\amalg u_1(W)\) to
+\(u_2(\Delta_X)\amalg u_2(W)\) whose map is \(\eta_X\times\eta_X\) and carries
+\(u_1(\Delta_X)\) into \(u_2(\Delta_X)\) and \(u_1(W)\) into \(u_2(W)\).
+Because finite sums in~\(C'\) are disjoint and universal, the pullback of
+\(u_2(\Delta_X)\) along \(\eta_X\times\eta_X\)---which is the kernel pair
+\(u_1(X)\times_{u_2(X)}u_1(X)\) of \(\eta_X\)---equals \(u_1(\Delta_X)\). Hence
+\(\eta_X\) is a monomorphism, and therefore a direct summand inclusion
+\(u_2(X)=u_1(X)\amalg K\).
+
+To see that \(K=\emptyset\), let \(e_n\subset e\) be the rank-\(n\) direct
+summand of \(X\to e\) in~\(C\), and let \(T_n\twoheadrightarrow e_n\) be its
+\(\mathfrak{S}_n\)-torsor frame bundle in~\(C\), so
+\(X_n\times_{e_n}T_n\simeq[1,n]_{T_n}\). Because \(u_1,u_2\) are exact,
+\(\eta_e\colon u_1(e)\to u_2(e)\) is an isomorphism between terminal objects,
+hence restricts to an isomorphism \(\eta_{e_n}\colon u_1(e_n)\xrightarrow{\sim}
+u_2(e_n)\) on each direct summand \(e_n\subset e\). Pulling back the
+decomposition \(u_2(X_n)=u_1(X_n)\amalg K_n\) along the epimorphism
+\(V=u_1(T_n)\times_{u_2(e_n)}u_2(T_n)\twoheadrightarrow u_2(e_n)\) yields an
+isomorphism \([1,n]_V\simeq[1,n]_V\amalg(K_n\times_{u_2(e_n)}V)\) over~\(V\).
+In the ambient topos~\(\scrT'\) of~\(C'\), finite-rank additivity forces
+\(K_n\times_{u_2(e_n)}V=\emptyset\), whence \(K_n=\emptyset\).
+
+We claim that for every \(m\in\NN\), the rank-\(m\) locus \(e'_m\subset u_2(e)\)
+of \(u_2(X)\to u_2(e)\) in~\(\scrT'\) equals \(u_2(e_m)\). Indeed, in~\(C\) we
+have the finite direct-sum decomposition
+\[
+  e = \Bigl(\coprod_{n=0}^m e_n\Bigr)\amalg e_{>m},
+\]
+where \(e_{>m}\) is the complement of the finite sum \(\coprod_{n=0}^m e_n\).
+Over \(e_{>m}\), every fiber of \(X_{>m}=X\times_e e_{>m}\to e_{>m}\) in the
+ambient topos of~\(C\) has cardinality at least \(m+1\). Hence the direct
+summand \(U_{m+1}\subset X_{>m}\times_{e_{>m}}\cdots\times_{e_{>m}}X_{>m}\)
+(\(m+1\) factors) obtained by deleting all \(\binom{m+1}{2}\) pairwise
+diagonals projects epimorphically onto \(e_{>m}\) in~\(C\). Because \(u_2\)
+is exact, it preserves finite limits, direct-summand complements, and
+epimorphisms, so \(u_2(U_{m+1})\twoheadrightarrow u_2(e_{>m})\) is an
+epimorphism in~\(C'\). Thus every fiber of \(u_2(X)\to u_2(e)\) over
+\(u_2(e_{>m})\) has cardinality at least \(m+1\), while over \(u_2(e_n)\)
+(\(0\le n\le m\)) the rank is constant and equal to~\(n\). From the finite
+sum \(u_2(e)=(\coprod_{n=0}^m u_2(e_n))\amalg u_2(e_{>m})\), it follows that
+\(e'_m=u_2(e_m)\) for every \(m\in\NN\). Since \(u_2(X)\in C'=\scrT'_{\revf}\),
+we have \(u_2(e)=\coprod_{m\in\NN}e'_m=\coprod_{m\in\NN}u_2(e_m)\) in
+\(\scrT'\). Because \(K\times_{u_2(e)}u_2(e_m)=K_m=\emptyset\) for all
+\(m\in\NN\), we conclude that \(K=\emptyset\), so \(\eta_X\) is an
+isomorphism.
+\end{proof}
+
+\begin{remark}
+By Lemma~\ref{lem:auto-iso}, every 2-morphism
+\(\eta\colon(\varphi_1,\lambda_1)\Rightarrow(\varphi_2,\lambda_2)\) in
+\(\uHom((\scrR,r),(\scrR',r'))\) is automatically an isomorphism; hence
+\(\uHom((\scrR,r),(\scrR',r'))\) is a groupoid whether or not invertibility
+of 2-morphisms is assumed in advance.
+\end{remark}
+
+\subsection{The subobject criterion and unconditional full faithfulness}
+
+The key categorical mechanism behind Grothendieck's full-faithfulness
+corollary is his criterion for full faithfulness of exact functors between
+multigaloisian categories on archive p.~216 (scan~217), which generalizes
+\cite[Expos\'e~V, Proposition~6.9]{SGA1}. We prove it in its sharpest left-exact
+form using equalizers, kernel-pair diagonals, and graphs.
+
+\begin{lemma}[Subobject criterion for full faithfulness]
+\label{lem:subobject-ff}
+Let \(u\colon C\to C'\) be a functor between categories with finite limits
+that preserves finite limits. If for every \(Z\in\Ob(C)\) the induced map
+\(u_*\colon\Sub_C(Z)\to\Sub_{C'}(u(Z))\) is a bijection, then \(u\) is
+conservative and fully faithful. Conversely, if \(C,C'\) are Class~A
+multigaloisian categories and \(u\colon C\to C'\) is exact and fully faithful,
+then \(u_*\colon\Sub_C(Z)\to\Sub_{C'}(u(Z))\) is a bijection for every
+\(Z\in\Ob(C)\).
+\end{lemma}
+
+\begin{proof}
+Since \(u\) preserves pullbacks, it preserves monomorphisms, so \(u_*\) is
+well defined. Assume \(u_*\) is bijective for every \(Z\in\Ob(C)\).
+
+\emph{Faithfulness.} Let \(f,g\colon X\to Y\) satisfy \(u(f)=u(g)\), and let
+\(e\colon E\hookrightarrow X\) be the equalizer of \((f,g)\). Since \(u\)
+preserves equalizers, \(u(e)\) is the equalizer of \((u(f),u(f))\), hence an
+isomorphism. Thus \(u_*([e])=[\id_{u(X)}]\) in \(\Sub_{C'}(u(X))\). By
+injectivity of~\(u_*\), \([e]=[\id_X]\) in \(\Sub_C(X)\), so \(e\) is an
+isomorphism and \(f=g\).
+
+\emph{Conservativity.} Let \(p\colon \Gamma\to X\) in~\(C\) be a morphism such
+that \(u(p)\) is an isomorphism. The diagonal
+\(\Delta_\Gamma\colon\Gamma\hookrightarrow\Gamma\times_X\Gamma\) is a
+monomorphism (split by \(\pr_1\)). Since \(u\) preserves pullbacks,
+\(u(\Delta_\Gamma)\) identifies with the diagonal of \(u(p)\), which is an
+isomorphism because \(u(p)\) is a monomorphism. Hence
+\(u_*([\Delta_\Gamma])=[\id_{u(\Gamma\times_X\Gamma)}]\), and injectivity of
+\(u_*\) implies that \(\Delta_\Gamma\) is an isomorphism, so \(p\) is a
+monomorphism. Then \(u_*([p])=[\id_{u(X)}]\), so injectivity of~\(u_*\) on
+\(\Sub_C(X)\) forces \([p]=[\id_X]\), meaning \(p\) is an isomorphism.
+
+\emph{Fullness.} Let \(h\colon u(X)\to u(Y)\) be a morphism in~\(C'\), and let
+\(\pi\colon u(X\times Y)\xrightarrow{\sim}u(X)\times u(Y)\) be the canonical
+product isomorphism. The graph \(\gamma_h=\pi^{-1}\circ(\id_{u(X)},h)\colon
+u(X)\to u(X\times Y)\) satisfies \(u(\pr_1)\circ\gamma_h=\id_{u(X)}\), hence
+is a monomorphism. By surjectivity of \(u_*\) on \(\Sub_C(X\times Y)\), there
+exists a monomorphism \(i=(i_1,i_2)\colon\Gamma\hookrightarrow X\times Y\)
+in~\(C\) and an isomorphism \(\theta\colon u(\Gamma)\xrightarrow{\sim}u(X)\)
+such that \(u(i)=\gamma_h\circ\theta\). Composing with \(u(\pr_1)\) yields
+\(u(i_1)=u(\pr_1)\circ\gamma_h\circ\theta=\theta\), so \(u(i_1)\) is an
+isomorphism. By conservativity, \(i_1\colon\Gamma\to X\) is an isomorphism in
+\(C\). Setting \(f=i_2\circ i_1^{-1}\colon X\to Y\), we obtain
+\[
+  u(f)=u(i_2)\circ u(i_1)^{-1}
+  =(u(\pr_2)\circ\gamma_h\circ\theta)\circ\theta^{-1}
+  =\pr_2\circ\pi\circ\gamma_h=h.
+\]
+
+\emph{Converse.} Assume \(C,C'\) are Class~A multigaloisian and \(u\) is exact
+and fully faithful. For any \(Z\in\Ob(C)\), a subobject \(Y\subset Z\) is a
+direct summand and corresponds bijectively to its characteristic morphism
+\(\chi_Y\colon Z\to e_C\amalg e_C\). Since \(u\) is exact,
+\(u(e_C\amalg e_C)\simeq e_{C'}\amalg e_{C'}\) classifies subobjects in
+\(C'\), and full faithfulness of~\(u\) gives a bijection
+\[
+  \Sub_C(Z)\simeq\Hom_C(Z,e_C\amalg e_C)
+  \xrightarrow{\ \sim\ }
+  \Hom_{C'}(u(Z),e_{C'}\amalg e_{C'})
+  \simeq\Sub_{C'}(u(Z)),
+\]
+which coincides with~\(u_*\) because \(u\) preserves pullbacks.
+\end{proof}
+
+\begin{theorem}[Unconditional full faithfulness of morphisms of ramification
+domains]
+\label{thm:fully-faithful}
+Let \((\scrR,r)\) and \((\scrR',r')\) be fibered categories (in particular,
+stacks) in Class~A multigaloisian categories over \(\Et(S)\) equipped with
+cartesian realization functors \(r\colon\scrR\to\Fl_S\) and
+\(r'\colon\scrR'\to\Fl_S\) satisfying axiom~R2. Let \((\varphi,\lambda)\colon
+(\scrR,r)\to(\scrR',r')\) consist of a cartesian functor
+\(\varphi\colon\scrR\to\scrR'\) whose fiber functors \(\varphi_{S'}\) preserve
+finite limits (in particular, are exact), together with an isomorphism of
+cartesian functors \(\lambda\colon r'\circ\varphi\xrightarrow{\sim}r\). Then
+\(\varphi\colon\scrR\to\scrR'\) is fully faithful, both on every fiber
+\(\scrR_{S'}\) and as a functor of fibered categories over \(\Et(S)\).
+\end{theorem}
+
+\begin{proof}
+Fix \(S'\in\Ob\Et(S)\) and put \(u=\varphi_{S'}\colon\scrR_{S'}\to\scrR'_{S'}\).
+For any \(X\in\Ob\scrR_{S'}\) and any monomorphism \(m\colon Y\hookrightarrow X\)
+in \(\scrR_{S'}\), \(Y\) is a direct summand of~\(X\) and \(u(Y)\) is a
+direct summand of~\(u(X)\). By R2 for \((\scrR,r)\) and \((\scrR',r')\),
+\(r(m)\colon r(Y)\to r(X)\) and \(r'(u(m))\colon r'(u(Y))\to r'(u(X))\) are
+open-and-closed immersions defining bijections
+\(r_*\colon\Sub_{\scrR_{S'}}(X)\xrightarrow{\sim}\Clopen(r(X))\) and
+\(r'_*\colon\Sub_{\scrR'_{S'}}(u(X))\xrightarrow{\sim}\Clopen(r'(u(X)))\).
+Naturality of~\(\lambda\) applied to~\(m\) gives the commutative square
+\[
+  \begin{array}{ccc}
+    r'(u(Y)) & \xrightarrow[\ \sim\ ]{\ \lambda_Y\ } & r(Y) \\
+    \downarrow\scriptstyle r'(u(m)) & & \downarrow\scriptstyle r(m) \\
+    r'(u(X)) & \xrightarrow[\ \sim\ ]{\ \lambda_X\ } & r(X)
+  \end{array}
+\]
+Since \(\lambda_Y\) and \(\lambda_X\) are isomorphisms of \(S'\)-schemes,
+pushforward along \(\lambda_X\) satisfies
+\((\lambda_X)_*\circ r'_*\circ u_*=r_*\) as maps
+\(\Sub_{\scrR_{S'}}(X)\to\Clopen(r(X))\). As \(r_*\), \(r'_*\), and
+\((\lambda_X)_*\) are bijections, \(u_*\) is a bijection for every
+\(X\in\Ob\scrR_{S'}\). Lemma~\ref{lem:subobject-ff} therefore implies that
+\(\varphi_{S'}\) is fully faithful.
+
+Finally, because \(\varphi\) is a cartesian functor of fibered categories over
+\(\Et(S)\), for any morphism \(v\colon S''\to S'\) in \(\Et(S)\),
+\(X\in\Ob\scrR_{S''}\), and \(Y\in\Ob\scrR_{S'}\), choosing a cartesian
+arrow \(v^*Y\to Y\) over~\(v\) yields a commutative square
+\[
+  \begin{array}{ccc}
+    \Hom_{\scrR_{S''}}(X,v^*Y) & \xrightarrow{\ \sim\ } & \Hom_{\scrR}^v(X,Y) \\
+    \downarrow\scriptstyle \varphi_{S''} & & \downarrow\scriptstyle \varphi \\
+    \Hom_{\scrR'_{S''}}(\varphi(X),\varphi(v^*Y)) & \xrightarrow{\ \sim\ } &
+    \Hom_{\scrR'}^v(\varphi(X),\varphi(Y))
+  \end{array}
+\]
+whose horizontal arrows are bijections because \(\varphi(v^*Y)\to\varphi(Y)\)
+is cartesian over~\(v\). Since \(\varphi_{S''}\) is bijective, \(\varphi\) is
+fully faithful on the total categories as well.
+\end{proof}
+
+\begin{example}[Sharpness of axiom~R2: fullness fails under R1, R3, R4
+without~R2]
+\label{ex:r2-sharp}
+Let \(S=\Spec\CC\). Since every \'etale \(S\)-scheme is a disjoint union of
+copies of~\(S\), a stack of multigaloisian categories over \(\Et(S)\) is
+determined componentwise by its fiber over~\(S\). Take
+\(\scrR_S=\mathrm{Fin}(C_2\text{-sets})\), \(\scrR'_S=\FinSet\), let
+\(\varphi_S\colon\scrR_S\to\scrR'_S\) be the forgetful functor to underlying
+finite sets, let \(r'_S(Y)=Y\times\Spec\CC\), and set
+\(r_S=r'_S\circ\varphi_S\) with \(\lambda=\id\).
+
+Both \(\scrR\) and \(\scrR'\) are stacks of Class~B multigaloisian
+categories (single Galois categories over~\(S\)), \(\varphi\) is cartesian and
+exact, and \((\scrR',r')\) satisfies R1--R4. For \((\scrR,r)\), colimits in
+\(\mathrm{Fin}(C_2\text{-sets})\) are computed on underlying sets, so R1
+holds; any family of \(C_2\)-invariant subsets of~\(X\) covering the
+underlying set of~\(X\) is an effective descent family, so R3 holds; and for
+any \(C_2\)-map \(X\to Y\) the fiber-rank decomposition of~\(Y\) is a finite
+disjoint union of \(C_2\)-invariant subsets covering~\(Y\), so R4 holds.
+However, R2 fails for \((\scrR,r)\) on the regular \(C_2\)-set \(P=C_2\),
+which has \(2\) subobjects (\(\emptyset\) and~\(P\)) while \(r(P)\) has
+\(4\) clopen subsets. Here \(\varphi\) is faithful (indeed R1 and R3 imply
+\(r(X)=\emptyset\implies X=\emptyset\), hence faithfulness of~\(\varphi\))
+but not full: \(|\Hom_{\scrR_S}(P,P)|=2<4=|\Hom_{\scrR'_S}(\varphi(P),\varphi(P))|\).
+\end{example}
+
+%======================================================================
+\section{The domain attached to \((Z,G)\) and the scope of Proposition~4}
+\label{sec:prop4}
+%======================================================================
+
+Let \(S\) be a scheme, let \(Z\to S\) be a morphism of schemes, and let \(G\)
+be a finite group acting on~\(Z\) on the right by \(S\)-automorphisms. Recall
+from~\cite[Expos\'e~V, Definition~1.7 and Proposition~1.8]{SGA1} that the
+action of~\(G\) on~\(Z\) is \emph{admissible} if \(Z\) is covered by
+\(G\)-invariant affine open subschemes (equivalently, every \(G\)-orbit in
+\(Z\) is contained in an affine open subscheme), in which case the quotient
+scheme \(Z/G\) exists over~\(S\) and satisfies
+\(\mathcal{O}_{Z/G}\xrightarrow{\sim}p_*(\mathcal{O}_Z)^G\), with \(p\colon
+Z\to Z/G\) integral, affine, surjective, and inducing the quotient topology
+on \(|Z|/G\). By~\cite[Expos\'e~V, Proposition~1.9]{SGA1}, admissibility and
+formation of the quotient commute with every flat (in particular \'etale)
+base change \(S'\to S\): \((Z/G)\times_S S'\xrightarrow{\sim}(Z\times_S S')/G\).
+
+\begin{definition}[Grothendieck's fibered category \((\scrR^{(Z,G)},r)\)]
+\label{def:rzg}
+Let \(Z\to S\) be a scheme with an admissible right action of a finite group
+\(G\). Following folder~29, archive pp.~194--195 (scans~195--196):
+\begin{enumerate}
+\item A morphism of schemes \(W\to U\) is \emph{piecewise constant finite}
+  (written \(W\in\Sch^{\pc}(U)\)) if there is a decomposition
+  \(U=\coprod_{n\in\NN}U_n\) into pairwise disjoint open-and-closed
+  subschemes such that \(W\times_U U_n\simeq[1,n]\times U_n\) over~\(U_n\) for
+  each \(n\in\NN\). We write \(\Sch^{\pc,\mathrm{fin}}(U)\subset\Sch^{\pc}(U)\)
+  for the full subcategory where only finitely many \(U_n\) are nonempty.
+  Because being finite is Zariski-local on the target~\cite[Tag~01WG]{StacksProject},
+  every \(W\in\Sch^{\pc}(U)\) is a finite \'etale cover of~\(U\).
+\item For \(S'\in\Ob\Et(S)\), let \(\scrR^{(Z,G)}_{S'}\) be the category of
+  \(G\)-equivariant finite \'etale covers \(\pi\colon Z'\to Z_{S'}\)
+  (\(Z_{S'}=Z\times_S S'\)) satisfying the \emph{local piecewise-constancy
+  condition}~\textup{(PC)}: there exists an \'etale covering
+  \((S''_i\to S')_{i\in I}\) such that \(Z'\times_{S'}S''_i\in\Sch^{\pc}(Z_{S''_i})\)
+  for every~\(i\). Morphisms are \(G\)-equivariant \(Z_{S'}\)-morphisms.
+\item For each \(Z'\in\Ob\scrR^{(Z,G)}_{S'}\), the morphism \(Z'\to Z_{S'}\)
+  is finite (hence affine), so the preimage of a \(G\)-invariant affine open
+  of~\(Z_{S'}\) is a \(G\)-invariant affine open of~\(Z'\). Thus the \(G\)-action
+  on~\(Z'\) is admissible, and we define the realization functor
+  \[
+    r\colon \scrR^{(Z,G)}_{S'}\longrightarrow (\Sch)_{/S'},
+    \qquad r(Z')=Z'/G.
+  \]
+\item The \emph{canonical right \(G\)-torsor} \(P\in\Ob\scrR^{(Z,G)}_S\) is
+  the trivial cover \(P=Z\times G\xrightarrow{\pr_1}Z\), endowed with the
+  structural right \(G\)-action
+  \[
+    (z,h)\cdot_{\mathrm{str}} g = (z\cdot g,\, g^{-1}h) \qquad (g,h\in G)
+  \]
+  and the commuting Galois right \(G\)-action
+  \[
+    (z,h)\star\gamma = (z,\, h\gamma) \qquad (\gamma\in G).
+  \]
+\end{enumerate}
+\end{definition}
+
+Let us verify the canonical identification \(\overline{\beta}_0\colon
+r(P)\xrightarrow{\sim}Z\). The morphism \(\beta_0\colon Z\times G\to Z\),
+\((z,h)\mapsto z\cdot h\), is \(G_{\mathrm{str}}\)-invariant because
+\((z\cdot g)\cdot(g^{-1}h)=z\cdot h\), and the section \(z\mapsto(z,1)\)
+identifies \(P/G_{\mathrm{str}}\) with~\(Z\) via an \(S\)-scheme isomorphism
+\(\overline{\beta}_0\colon r(P)\xrightarrow{\sim}Z\). Moreover,
+\(\beta_0((z,h)\star\gamma)=z\cdot(h\gamma)=\beta_0(z,h)\cdot\gamma\), so
+\(\overline{\beta}_0\) is \(G\)-equivariant for the Galois right \(G\)-action
+on \(r(P)\) and the given right \(G\)-action on~\(Z\).
+
+\begin{theorem}[Proposition~4 under quasi-compactness]
+\label{thm:prop4-qc}
+Let \(Z\to S\) be a quasi-compact morphism of schemes with an admissible right
+action of a finite group~\(G\). Then \((\scrR^{(Z,G)},r)\) is a ramification
+domain over~\(S\): it is a stack of Class~A multigaloisian categories over
+\(\Et(S)\) with exact base-change functors, and \(r\) is cartesian and
+satisfies all four axioms R1, R2, R3, and R4.
+\end{theorem}
+
+\emph{Outline of the proof.}
+We first verify the stack property and the realization axioms R1--R4. The
+crucial step for~R3 is that over any affine open \(U\subset S'\),
+quasi-compactness of \(Z\to S\) makes \(Z'_U\) quasi-compact, so an infinite
+clopen covering of \(Z'_U\) reduces to a finite subcover, allowing a finite
+fiber product of \'etale trivializing neighborhoods on~\(U\) to establish~(PC)
+for the glued cover. To prove that each fiber \(C=\scrR^{(Z,G)}_{S'}\) is a
+Class~A multigaloisian category, we endow~\(C\) with the realization topology
+\(\calJ_r\) of archive p.~190 (scan~191), show that every \(\calJ_r\)-covering
+is an effective descent family in~\(C\) by combining finite \'etale descent
+with~R3, and use the \(\mathfrak{S}_n\)-torsor frame bundles \(T_n\) to show
+that the Yoneda embedding yields an equivalence
+\(C\xrightarrow{\sim}\Sh(C,\calJ_r)_{\revf}\).
+
+\begin{proof}
+Write \(\scrR=\scrR^{(Z,G)}\).
+
+\emph{Step 1: Stack property and cartesianness of~\(r\).}
+Any \'etale covering \((u_i\colon S''_i\to S')\) can be refined over each
+affine open of~\(S'\) by a finite jointly surjective family of affine \'etale
+morphisms, hence induces an fpqc covering \((Z_{S''_i}\to Z_{S'})\) locally
+over affine opens of~\(S'\). Since finite \'etale covers are affine morphisms
+and both finiteness and \'etaleness are fpqc-local on the base
+(\cite[Expos\'e~VIII, Theorems~2.1 and~5.2]{SGA1};
+\cite[Tags~02LA and~02VN]{StacksProject}), \(G\)-equivariant finite \'etale
+covers of \(Z_{S'}\) form a stack over \(\Et(S)\). Condition~(PC) is
+\'etale-local on~\(S'\) by definition, so \(\scrR\) is a stack over
+\(\Et(S)\). Base-change functors along \(S''\to S'\) preserve finite limits
+and finite colimits of finite \'etale covers. By~\cite[Expos\'e~V,
+Proposition~1.9]{SGA1}, \(r(Z')=Z'/G\) commutes with flat (in particular
+\'etale) base change, so \(r\) is cartesian.
+
+\emph{Step 2: Axioms R1, R2, and R4.}
+For R1, finite sums commute with quotients by~\(G\):
+\((Z'_1\amalg Z'_2)/G\simeq(Z'_1/G)\amalg(Z'_2/G)\). Let
+\(E\hookrightarrow Z'\times_{Z_{S'}}Z'\) be an equivalence relation in
+\(\scrR_{S'}\), with quotient \(q\colon Z'\twoheadrightarrow Q'=Z'/E\) in
+\(\scrR_{S'}\) (a finite \'etale surjection, hence an effective epimorphism in
+\((\Sch)_{/S'}\) by~\cite[Expos\'e~VIII, Corollary~5.3]{SGA1}). To see that
+\(r(Q')=Q'/G\) is the coequalizer of \(r(E)=E/G\rightrightarrows Z'/G\) in
+\((\Sch)_{/S'}\), let \(f\colon Z'/G\to T\) be any \(S'\)-morphism
+coequalizing \(E/G\rightrightarrows Z'/G\). Then the composite
+\(\tilde{f}\colon Z'\to Z'/G\to T\) coequalizes \(E\rightrightarrows Z'\), so
+it factors uniquely through a morphism \(\bar{f}\colon Q'\to T\). Since
+\(\tilde{f}\) is \(G\)-invariant and \(q\) is an epimorphism, \(\bar{f}\) is
+\(G\)-invariant, hence factors uniquely through \(Q'/G\to T\) by the
+universal property of the categorical quotient~\(Q'/G\)
+(\cite[Expos\'e~V, Proposition~1.3]{SGA1}). Uniqueness of the factorization
+from \(Z'/G\to Q'/G\) follows because \(Z'\to Z'/G\), \(q\), and \(Q'\to Q'/G\)
+are epimorphisms. Thus R1 holds unconditionally.
+
+For R2, a direct summand of \(Z'\in\scrR_{S'}\) is a \(G\)-invariant
+open-and-closed subscheme \(W'\subset Z'\). Since \(Z'\to Z'/G\) is surjective
+and gives \(|Z'/G|\) the quotient topology \(|Z'|/G\) with closed fibers
+(\cite[Expos\'e~V, Proposition~1.1(ii) and Proposition~1.3]{SGA1}), a subset
+of \(|Z'/G|\) is open and closed if and only if its preimage in \(|Z'|\) is
+\(G\)-invariant, open, and closed. Because an open-and-closed subscheme is
+determined uniquely by its underlying clopen subset, \(W'\mapsto W'/G\) is a
+bijection \(\Sub_{\scrR_{S'}}(Z')\xrightarrow{\sim}\Clopen(r(Z'))\).
+
+For R4, any morphism \(X\to Y\) in \(\scrR_{S'}\) is a \(G\)-equivariant
+finite \'etale morphism of schemes. Its fiber rank is locally constant and
+\(G\)-invariant on \(Y\), so \(Y=\coprod_{n\in\NN}Y_n\) is a Zariski covering
+by \(G\)-invariant open-and-closed subschemes; hence the \(r(Y_n)=Y_n/G\)
+cover \(r(Y)=Y/G\).
+
+\emph{Step 3: Axiom R3 (using quasi-compactness of \(Z\to S\)).}
+Let \((W'_j)_{j\in J}\) be a family of \(G\)-invariant open-and-closed
+subschemes of \(Z'\in\scrR_{S'}\) whose quotients \(W'_j/G\) cover \(Z'/G\).
+Then \((W'_j)_{j\in J}\) is a Zariski open covering of~\(Z'\). Any descent
+datum \((Y_j,\phi_{jk})\) of objects \(Y_j\in(\scrR_{S'})_{/W'_j}\) glues
+uniquely in \((\Sch)_{/Z'}\) to a \(G\)-equivariant finite \'etale cover
+\(Y\to Z'\) (hence \(Y\to Z_{S'}\)). It remains to verify condition~(PC) for
+\(Y\to Z_{S'}\). Fix a point \(x\in S'\) and an affine open neighborhood
+\(U\subset S'\) of~\(x\). Because \(Z\to S\) is quasi-compact and
+\(Z'\to Z_{S'}\) is finite, \(Z'_U=Z'\times_{S'}U\) is quasi-compact. Hence
+finitely many opens \(W'_{j_1,U},\dots,W'_{j_m,U}\) cover \(Z'_U\). Choose an
+\'etale neighborhood \(V_0\to U\) of~\(x\) over which \(Z'\) is piecewise
+constant over \(Z_{V_0}\), and for each \(1\le k\le m\) choose an \'etale
+neighborhood \(V_k\to U\) of~\(x\) over which \(Y_{j_k}\) is piecewise
+constant over \(W'_{j_k,V_k}\). The finite fiber product
+\(V=V_0\times_U V_1\times_U\cdots\times_U V_m\to U\) is an \'etale
+neighborhood of~\(x\) over which \(Z'_V=\bigcup_{k=1}^m W'_{j_k,V}\) is
+covered by finitely many clopens on which \(Y_V\to Z'_V\) is piecewise
+constant, while \(Z'_V\to Z_V\) is piecewise constant. Hence \(Y_V\to Z_V\)
+is piecewise constant. As \(x\in S'\) was arbitrary, \(Y\) satisfies~(PC),
+proving~R3.
+
+\emph{Step 4: Each fiber \(C=\scrR_{S'}\) is Class~A multigaloisian.}
+The category \(C\) is essentially \(\mathcal{U}\)-small (its objects are
+finite \'etale covers of the \(\mathcal{U}\)-scheme \(Z_{S'}\)), has finite
+limits and finite colimits (computed in \(G\)-equivariant finite \'etale
+covers of \(Z_{S'}\); condition~(PC) is preserved under finite limits and
+finite colimits by passing to a finite fiber product of trivializing \'etale
+neighborhoods over each point of~\(S'\)), and has universal disjoint finite
+sums and effective equivalence relations.
+
+Define a Grothendieck topology \(\calJ_r\) on~\(C\) by declaring a family
+\((X_i\to X)_{i\in I}\) to be covering if \((r(X_i)\to r(X))_{i\in I}\) is
+jointly surjective on points. Because every morphism \(X_i\to X\) in~\(C\)
+factors as a finite \'etale surjection \(X_i\twoheadrightarrow Y_i\) onto a
+direct summand \(Y_i\subset X\), and \(X_i/G\to Y_i/G\) is surjective,
+\((X_i\to X)\) is \(\calJ_r\)-covering if and only if \((r(Y_i))\) covers
+\(r(X)\); since \(r\) preserves pullbacks along direct summands (by R1 and
+universality of finite sums), \(\calJ_r\) is indeed a Grothendieck topology.
+
+We verify that every \(\calJ_r\)-covering \((U_i\to X)_{i\in I}\) is an
+effective descent family in~\(C\). Factor each \(U_i\to X\) as a finite
+\'etale surjection \(U_i\twoheadrightarrow V_i\) followed by a direct summand
+inclusion \(V_i\hookrightarrow X\). For any descent datum along
+\(U_i\twoheadrightarrow V_i\) in~\(C\), fpqc descent
+(\cite[Expos\'e~VIII, Theorem~2.1]{SGA1}; \cite[Tags~02LA, 02VN]{StacksProject})
+descends it uniquely to a \(G\)-equivariant finite \'etale cover \(W'_i\to V_i\).
+To verify~(PC) for \(W'_i\), fix \(x\in S'\), take an affine open \(U\subset S'\)
+containing~\(x\), and choose an affine \'etale neighborhood \(V\to U\) of~\(x\) over
+which both \(U_i\) and the upstairs cover \(W_i\to U_i\) are piecewise
+constant. Because \(V\) is affine, \(Z\to S\) is quasi-compact, and
+\(V_i\to Z_{S'}\) is finite, \(V_{i,V}\) is quasi-compact; hence it is a
+finite disjoint union
+of clopens \(A\) on which \(U_{i,V}|_A\simeq[1,d]_A\) with \(d\ge 1\); pulling
+back \(W_{i,V}\to U_{i,V}|_A\) along any section \(A\to[1,d]_A\) shows that
+\(W'_{i,V}|_A\) is piecewise constant, so \(W'_i\in C_{/V_i}\). By Step~3
+(axiom~R3), the descended family \((W'_i)\) over the subobject covering
+\((V_i\hookrightarrow X)\) glues uniquely to an object \(W\in C_{/X}\).
+
+In particular, \(\calJ_r\) is subcanonical, so the Yoneda embedding
+\(y\colon C\hookrightarrow\scrT=\Sh(C,\calJ_r)\) is fully faithful and
+preserves finite limits and finite sums. For every \(X\in\Ob(C)\), let
+\(Z_{S'}=\coprod_{n\in\NN}Z_n\) be the rank decomposition of \(X\to e_{S'}\)
+and let \(T_n=\uIsom_{Z_n}([1,n]_{Z_n},X\times_{Z_{S'}}Z_n)\to Z_n\) be the
+frame bundle (with \(T_0=Z_0\)). On any \'etale \(S''\to S'\) where
+\(X\times_{S'}S''\) is piecewise constant, \(T_n\times_{S'}S''\simeq
+(\mathfrak{S}_n)_{Z_{n,S''}}\) is constant of rank~\(n!\), so \(T_n\in\Ob(C)\).
+By R4, \((T_n\to e_{S'})_{n\in\NN}\) is a \(\calJ_r\)-covering trivializing
+\(X\), whence \(y(X)\in\scrT_{\revf}\). Conversely, refining a trivializing covering in~\(\scrT\) by representables,
+every \(F\in\scrT_{\revf}\) is trivialized on a \(\calJ_r\)-covering
+\((U_i\to e_{S'})\) in~\(C\), giving
+a descent datum of constant finite objects \([1,n_i]_{U_i}\in C_{/U_i}\); by
+effective descent for \(\calJ_r\)-coverings proved above, this descent datum
+is effective in~\(C\), so \(F\) lies in the essential image of~\(y\). Thus
+\(y\colon C\xrightarrow{\sim}\scrT_{\revf}\) is an equivalence, and \(C\) is
+Class~A multigaloisian.
+\end{proof}
+
+\begin{proposition}[Failure of Proposition~4 and archive p.~192 without
+quasi-compactness]
+\label{prop:prop4-counterexample}
+Let \(S=\Spec\QQ\), let \(Z=\coprod_{n\ge 1}\Spec\QQ\) (an \'etale,
+separated, non-quasi-compact \(S\)-scheme), and let \(G=\{1\}\).
+\begin{enumerate}
+\item The stack \((\scrR^{(Z,\{1\})},r)\) of Definition~\ref{def:rzg}
+  satisfies R1, R2, and R4, but fails axiom~R3, and its fiber
+  \(\scrR^{(Z,\{1\})}_S\) is not a multigaloisian category (in either Class~A
+  or Class~B).
+\item Let \(\scrR'_{S'}=\FinEt(Z_{S'})\) with the identity realization
+  \(r'(Y)=Y\). Then \((\scrR',r')\) is a ramification domain over~\(S\) whose
+  fibers are Class~B multigaloisian categories and which satisfies R1--R4.
+  Nevertheless, for the \(\{1\}\)-galoisian object \(P'=e'_S=Z\in\scrR'_S\),
+  the full substack \((\scrR')^{P'}\) of objects locally subordinate to~\(P'\)
+  equals \(\scrR^{(Z,\{1\})}\), hence fails~R3 and is not a stack of
+  multigaloisian categories.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Write \(W_n\simeq\Spec\QQ\) for the \(n\)-th summand of \(Z=\coprod_{n\ge 1}W_n\).
+An \'etale covering of \(S=\Spec\QQ\) contains a nonempty connected component
+\(\Spec K\) with \(K/\QQ\) a finite separable field extension. Hence a finite
+\'etale cover \(Y=\coprod_{n\ge 1}Y_n\to Z\) (where \(Y_n\in\FinEt(\Spec\QQ)\))
+belongs to \(C=\scrR^{(Z,\{1\})}_S\) if and only if there exists a single
+finite field extension \(K/\QQ\) splitting \(Y_n\) for every \(n\ge 1\).
+
+Let \(p_n\) be the \(n\)-th prime number, and set
+\(Y_n=\Spec\QQ(\sqrt{p_n})\to W_n\). Each \(W_n\) is a subobject of
+\(e_S=Z\) in~\(C\), and \(\bigcup_{n\ge 1}r(W_n)=\bigcup_{n\ge 1}W_n=Z=r(e_S)\).
+Moreover, \(Y_n\in C_{/W_n}\) because extending \(Y_n\) by \(\emptyset\) on
+\(Z\setminus W_n\) is split by the single finite extension
+\(\QQ(\sqrt{p_n})/\QQ\). Since the \(W_n\) are pairwise disjoint,
+\((Y_n)_{n\ge 1}\) forms a descent datum relative to \((W_n\to e_S)_{n\ge 1}\).
+Any glueing in~\(C\) would have underlying scheme
+\(Y=\coprod_{n\ge 1}\Spec\QQ(\sqrt{p_n})\to Z\). If \(Y\) belonged to~\(C\),
+some finite extension \(K/\QQ\) would contain \(\sqrt{p_n}\) for all
+\(n\ge 1\), which is impossible because the quadratic fields
+\(\QQ(\sqrt{p_n})\) are linearly disjoint over~\(\QQ\). Therefore
+\((W_n\to e_S)_{n\ge 1}\) is not an effective descent family in~\(C\), and
+axiom~R3 fails (while R1, R2, and R4 hold as in Step~2 of
+Theorem~\ref{thm:prop4-qc}).
+
+To see that \(C\) is not even a Class~A multigaloisian category, suppose for
+contradiction that \(C\simeq\scrT_{\revf}\) for a topos~\(\scrT\). Consider
+the constant-on-each-summand object \(X=\coprod_{n\ge 1}[1,n]_{W_n}\in C\)
+(which satisfies~(PC) already over \(K=\QQ\)). In~\(\scrT\), the terminal
+object~\(e\) decomposes as the coproduct \(e=\coprod_{n\in\NN}e_n\), where
+\(e_n\in\Sub_{\scrT}(e)\) is the rank-\(n\) locus of \(X\to e\). Each \(e_n\)
+is complemented in~\(e\), hence belongs to \(\scrT_{\revf}=C\), and the
+maximal subobject of~\(e\) in~\(C\) on which \(X\) has constant rank~\(n\) is
+\(W_n\) (with \(e_0=\emptyset\)). Thus \(e=\coprod_{n\ge 1}W_n\) in~\(\scrT\).
+Because \(\scrT\) is a topos, the coproduct \(Y=\coprod_{n\ge 1}Y_n\) exists
+in~\(\scrT\) with structural map \(Y\to\coprod_{n\ge 1}W_n=e\). On each
+summand \(W_n\), \(Y\times_e W_n\simeq Y_n\) is locally constant of rank~\(2\)
+(trivialized by \(Y_n\to W_n\)), so \(Y\) is locally constant finite
+in~\(\scrT\), i.e., \(Y\in\scrT_{\revf}=C\). This contradicts the preceding
+paragraph.
+
+For~(2), every \(S'\in\Ob\Et(\Spec\QQ)\) is a disjoint union
+\(\coprod_\alpha\Spec K_\alpha\) of finite separable extensions of~\(\QQ\), so
+\(\scrR'_{S'}=\FinEt(Z_{S'})\simeq\prod_{n\ge 1,\alpha}\FinEt(\Spec K_\alpha)\)
+is a product of Galois categories (Class~B). \'Etale descent for finite
+\'etale covers makes \(\scrR'\) a stack, and \(r'=\id\) manifestly satisfies
+R1--R4. An object \(Y\in\scrR'_{S'}\) is locally subordinate to
+\(P'_{S'}=Z_{S'}\) if and only if \(Y\to Z_{S'}\) becomes piecewise constant
+after an \'etale covering of~\(S'\), which is literally condition~(PC). Hence
+\((\scrR')^{P'}=\scrR^{(Z,\{1\})}\), and~(1) applies.
+\end{proof}
+
+%======================================================================
+\section{The Hom-category equivalence (Proposition~6)}
+\label{sec:prop6}
+%======================================================================
+
+Let \(Z\to S\) be a scheme with an admissible right action of a finite group
+\(G\), and let \((\scrR,r)=(\scrR^{(Z,G)},r)\) be the fibered category of
+Definition~\ref{def:rzg}, with canonical right \(G\)-torsor \(P=Z\times G\)
+and canonical \(G\)-isomorphism \(\overline{\beta}_0\colon
+r(P)\xrightarrow{\sim}Z\). Let \((\scrR',r')\) be a stack of Class~A
+multigaloisian categories over \(\Et(S)\) with exact base-change functors and
+cartesian realization \(r'\colon\scrR'\to\Fl_S\).
+
+Denote by \(\uHom((\scrR,r),(\scrR',r'))\) the category of homomorphisms
+\((\varphi,\lambda)\colon(\scrR,r)\to(\scrR',r')\) (cartesian functors
+\(\varphi\colon\scrR\to\scrR'\), exact on fibers, with cartesian natural
+isomorphism \(\lambda\colon r'\circ\varphi\xrightarrow{\sim}r\)) and
+2-morphisms \(\eta\colon(\varphi_1,\lambda_1)\Rightarrow(\varphi_2,\lambda_2)\)
+satisfying \(\lambda_2\circ r'(\eta)=\lambda_1\). Denote by
+\(\calG_G(\scrR',r';Z)\) the category of pairs \((P',\alpha)\), where \(P'\)
+is a right \(G\)-torsor in \(\scrR'_S\) and \(\alpha\colon
+r'(P')\xrightarrow{\sim}Z\) is a \(G\)-equivariant \(S\)-scheme isomorphism;
+morphisms \((P'_1,\alpha_1)\to(P'_2,\alpha_2)\) are \(G\)-equivariant
+morphisms \(f\colon P'_1\to P'_2\) in \(\scrR'_S\) (automatically isomorphisms
+since \(P'_1,P'_2\) are \(G\)-torsors) satisfying \(\alpha_2\circ r'(f)=\alpha_1\).
+
+The \emph{evaluation functor}
+\[
+  \mathrm{Ev}\colon \uHom((\scrR,r),(\scrR',r'))
+  \longrightarrow \calG_G(\scrR',r';Z)
+\]
+sends \((\varphi,\lambda)\) to \((\varphi_S(P),\,\overline{\beta}_0\circ\lambda_P)\)
+and sends \(\eta\colon(\varphi_1,\lambda_1)\Rightarrow(\varphi_2,\lambda_2)\)
+to \(\eta_P\colon\varphi_{1,S}(P)\to\varphi_{2,S}(P)\). Because \(\varphi_S\)
+is exact, \(\varphi_S(P)\) is a right \(G\)-torsor in \(\scrR'_S\), and
+naturality of \(\lambda\) and \(\eta\) on the Galois automorphisms
+\(\star\gamma\colon P\to P\) ensures \(G\)-equivariance of
+\(\overline{\beta}_0\circ\lambda_P\) and \(\eta_P\).
+
+\subsection{The piecewise-constant realization equivalence}
+
+Given an object \(Q\in\Ob\scrR'_{S'}\), let \(\scrC^{\pc}(Q)\) be the full
+subcategory of \((\scrR'_{S'})_{/Q}\) consisting of \emph{piecewise constant}
+objects \(Y\to Q\) (meaning \(Y\times_Q Q_n\simeq[1,n]_{Q_n}\) over each
+rank-\(n\) direct summand \(Q_n\subset Q\)), and let
+\(\scrC^{\pc,\mathrm{fin}}(Q)\subset\scrC^{\pc}(Q)\) be the full subcategory
+of \emph{finitely piecewise constant} objects (meaning \(Q=\coprod_{n=0}^N Q_n\)
+is a finite sum of direct summands with \(Y\times_Q Q_n\simeq[1,n]_{Q_n}\)).
+Grothendieck's key lemma on archive p.~194 (scan~195) takes the following
+two sharp forms.
+
+\begin{lemma}[Piecewise-constant realization equivalence]
+\label{lem:pc-equiv}
+Let \(S'\in\Ob\Et(S)\) and \(Q\in\Ob\scrR'_{S'}\).
+\begin{enumerate}
+\item[\textup{(a)}] If \((\scrR',r')\) satisfies R1 (for finite sums) and R2,
+  then \(Y\mapsto r'(Y)\) induces an equivalence of categories
+  \[
+    r'_Q\colon \scrC^{\pc,\mathrm{fin}}(Q)
+    \xrightarrow{\ \sim\ } \Sch^{\pc,\mathrm{fin}}(r'(Q)).
+  \]
+  If \(r'(Q)\) is quasi-compact, then
+  \(\Sch^{\pc,\mathrm{fin}}(r'(Q))=\Sch^{\pc}(r'(Q))\).
+\item[\textup{(b)}] If \((\scrR',r')\) satisfies R1 (for finite sums), R2,
+  R3, and R4, then \(Y\mapsto r'(Y)\) induces an equivalence of categories
+  \[
+    r'_Q\colon \scrC^{\pc}(Q) \xrightarrow{\ \sim\ } \Sch^{\pc}(r'(Q)).
+  \]
+\end{enumerate}
+In both cases, if a finite group~\(G\) acts on~\(Q\) in \(\scrR'_{S'}\),
+then \(r'_Q\) induces an equivalence between the corresponding categories of
+\(G\)-equivariant objects.
+\end{lemma}
+
+\begin{proof}
+First note a consequence of R1 (finite sums): for any direct summand
+\(Q'\subset Q\) (with complement \(Q''\), so \(Q=Q'\amalg Q''\)) and any
+\(Y\to Q\) in \(\scrR'_{S'}\), universality of finite sums gives
+\(Y=(Y\times_Q Q')\amalg(Y\times_Q Q'')\), and R1 gives
+\(r'(Y)=r'(Y\times_Q Q')\amalg r'(Y\times_Q Q'')\) over
+\(r'(Q)=r'(Q')\amalg r'(Q'')\). Hence \(r'\) commutes with pullback along
+every direct summand inclusion \(Q'\hookrightarrow Q\).
+
+\emph{Well-definedness.} In case~(a), if \(Q=\coprod_{n=0}^N Q_n\) with
+\(Y_n=Y\times_Q Q_n\simeq[1,n]_{Q_n}\), then R1 yields
+\(r'(Q)=\coprod_{n=0}^N r'(Q_n)\) and
+\(r'(Y)\times_{r'(Q)}r'(Q_n)\simeq r'(Y_n)\simeq[1,n]_{r'(Q_n)}\), so
+\(r'(Y)\in\Sch^{\pc,\mathrm{fin}}(r'(Q))\). When \(r'(Q)\) is
+quasi-compact, every clopen partition \(r'(Q)=\coprod_{n\in\NN}U_n\) has
+only finitely many nonempty terms, so
+\(\Sch^{\pc,\mathrm{fin}}(r'(Q))=\Sch^{\pc}(r'(Q))\). In case~(b), for
+\(Y\in\scrC^{\pc}(Q)\), R4 implies that the pairwise disjoint clopens
+\(U_n=r'(Q_n)\) cover \(r'(Q)\), and the pullback remark above gives
+\(r'(Y)\times_{r'(Q)}U_n\simeq r'(Y_n)\simeq[1,n]_{U_n}\), so
+\(r'(Y)\in\Sch^{\pc}(r'(Q))\).
+
+\emph{Full faithfulness.} Let \(Y,Y'\) lie in \(\scrC^{\pc,\mathrm{fin}}(Q)\)
+(in case~(a)) or \(\scrC^{\pc}(Q)\) (in case~(b)), with rank summands
+\(Q_n\) and \(Q'_m\), and put \(Q_{n,m}=Q_n\cap Q'_m\). In case~(a) there are
+finitely many nonempty \(Q_{n,m}\) whose finite sum is~\(Q\); in case~(b),
+the clopens \(r'(Q_{n,m})=r'(Q_n)\cap r'(Q'_m)\) cover \(r'(Q)\) by~R4, so
+\((Q_{n,m}\to Q)\) is an effective descent family by~R3 with empty overlaps.
+In both cases,
+\[
+  \Hom_Q(Y,Y')\simeq\prod_{n,m}\Hom_{Q_{n,m}}(Y_{n,m},Y'_{n,m})
+\]
+and similarly on \(r'(Q)=\coprod_{n,m}r'(Q_{n,m})\). We therefore reduce to
+constant objects \(Y=[1,n]_A\) and \(Y'=[1,m]_A\) over a direct summand
+\(A=Q_{n,m}\). By the universal property of finite sums,
+\(\Hom_A([1,n]_A,[1,m]_A)\simeq\Hom_A(A,[1,m]_A)^n\), and a morphism
+\(A\to\coprod_{j=1}^m A\) over~\(A\) corresponds bijectively to a partition
+\(A=\coprod_{j=1}^m A_j\) into \(m\) pairwise disjoint direct summands.
+Likewise \(\Hom_{r'(A)}(r'(A),\coprod_{j=1}^m r'(A))\) corresponds to
+partitions \(r'(A)=\coprod_{j=1}^m V_j\) into \(m\) pairwise disjoint
+clopens. By R1 (finite sums) and~R2, \(A'\mapsto r'(A')\) gives a bijection
+between such partitions of~\(A\) and of \(r'(A)\), proving full faithfulness.
+
+\emph{Essential surjectivity.} Given \(W\to r'(Q)\) with clopen partition
+\(r'(Q)=\coprod_n U_n\) and \(W|_{U_n}\simeq[1,n]_{U_n}\), axiom~R2 lifts
+each \(U_n\) to a unique direct summand \(Q_n\subset Q\), and
+\(r'(Q_n\cap Q_m)=U_n\cap U_m=\emptyset\) forces \(Q_n\cap Q_m=\emptyset\)
+for \(n\neq m\) by R1 and~R2. In case~(a), the partition is finite, so
+\(r'(\coprod_{n=0}^N Q_n)=\coprod_{n=0}^N U_n=r'(Q)\) implies
+\(Q=\coprod_{n=0}^N Q_n\) by injectivity in~R2; then
+\(Y=\coprod_{n=0}^N[1,n]_{Q_n}\in\scrC^{\pc,\mathrm{fin}}(Q)\) satisfies
+\(r'(Y)\simeq W\) by~R1. In case~(b), since \((r'(Q_n))\) covers \(r'(Q)\),
+axiom~R3 implies that \((Q_n\to Q)_{n\in\NN}\) is an effective descent family;
+gluing the constant objects \(Y_n=[1,n]_{Q_n}\) (with empty overlaps for
+\(n\neq m\)) produces \(Y\in\scrC^{\pc}(Q)\) whose realization satisfies
+\(r'(Y)\times_{r'(Q)}U_n\simeq r'(Y_n)\simeq[1,n]_{U_n}\simeq W|_{U_n}\) on
+each open summand \(U_n\), so these isomorphisms glue to \(r'(Y)\simeq W\)
+over \(r'(Q)\).
+
+\emph{Equivariance.} Each \(g\in G\) acts as an automorphism \(\sigma_g\) of
+\(Q\), so pullback along \(\sigma_g\) is post-composition of the structural
+map with \(\sigma_g^{-1}\) and commutes strictly with~\(r'\). A compatible
+right \(G\)-action on \(Y\to Q\) is a family of \(Q\)-isomorphisms
+\(\tau_g\colon Y\xrightarrow{\sim}\sigma_g^*Y\) satisfying \(\tau_1=\id\)
+and \(\tau_{gh}=\sigma_g^*(\tau_h)\circ\tau_g\). Because \(r'_Q\) is an
+equivalence commuting with \(\sigma_g^*\), it induces an equivalence on
+\(G\)-equivariant objects.
+\end{proof}
+
+\subsection{Proof of Proposition~6 and its second corollary}
+
+\begin{theorem}[Proposition~6 and its second corollary]
+\label{thm:prop6}
+Let \(Z\to S\) be a scheme with an admissible right action of a finite group
+\(G\), let \((\scrR,r)=(\scrR^{(Z,G)},r)\), and let \((\scrR',r')\) be a
+stack of Class~A multigaloisian categories over \(\Et(S)\) with exact
+base-change functors and cartesian realization \(r'\colon\scrR'\to\Fl_S\).
+Assume that either:
+\begin{enumerate}
+\item[\textup{(a)}] \(Z\to S\) is quasi-compact and \((\scrR',r')\) satisfies
+  axioms R1 and R2; or
+\item[\textup{(b)}] \(Z\to S\) is arbitrary and \((\scrR',r')\) satisfies all
+  four axioms R1, R2, R3, and R4.
+\end{enumerate}
+Then the evaluation functor
+\[
+  \mathrm{Ev}\colon \uHom((\scrR,r),(\scrR',r'))
+  \longrightarrow \calG_G(\scrR',r';Z),
+  \qquad (\varphi,\lambda)\longmapsto (\varphi_S(P),\,\overline{\beta}_0\circ\lambda_P),
+\]
+is an equivalence of categories.
+
+In particular, if \((\scrR',r')=(\scrR^{(Z',G')},r')\) for a quasi-compact
+admissible \((Z',G')\) over~\(S\) (or an arbitrary admissible \((Z',G')\)
+satisfying R1--R4), then \(\uHom((\scrR,r),(\scrR',r'))\) is equivalent to
+the category of \(G'\)-equivariant right \(G\)-torsors \(P'\to Z'\)
+satisfying~\textup{(PC)}, equipped with a \(G\)-equivariant \(S\)-isomorphism
+\(P'/G'\xrightarrow{\sim}Z\).
+\end{theorem}
+
+\emph{Outline of the proof.}
+We prove faithfulness, fullness, and essential surjectivity of \(\mathrm{Ev}\)
+in turn, tracking how quasi-compactness in~(a) replaces infinite clopen
+coverings by finite sums over affine \'etale neighborhoods, while R3 and R4
+handle arbitrary clopen coverings in~(b). Faithfulness reduces any 2-morphism
+\(\eta\) to \(\eta_P\) by \'etale descent, rank decomposition over
+\(P_{S'}\), and exactness. Fullness lifts a morphism
+\(f\colon\varphi_{1,S}(P)\to\varphi_{2,S}(P)\) first to direct summands
+\(Q\subset P_{S'}\) via axiom~R2 and the compatibility
+\(\lambda_{2,P}\circ r'(f)=\lambda_{1,P}\), then to piecewise-constant
+objects \(X\times P_{S'}\) over \(P_{S'}\), then descends to~\(X\) via the
+\(G\)-quotient (using~R1 to check \(\lambda\)-compatibility), and finally
+glues over \(\Et(S)\). For essential surjectivity, rather than patching
+non-canonical choices, we follow Grothendieck's bracketed remark on archive
+p.~197 (scan~198): given \((P',\alpha)\), we construct the canonical
+cartesian functor \(\Psi(X')=r'(X'\times P'_{S'})\) in the reverse direction
+from the appropriate locally subordinate substack of \(\scrR'\) to~\(\scrR\),
+show by Lemma~\ref{lem:pc-equiv} and stack descent that \(\Psi\) is an
+equivalence of stacks intertwined with \(r'\) and \(r\) via~R1, and compose a
+quasi-inverse of~\(\Psi\) with the exact full inclusion into~\(\scrR'\).
+
+\begin{proof}
+We treat hypotheses~(a) and~(b) in parallel. Under~(a), whenever we localize
+on an \'etale \(S'\to S\), we refine the \'etale covering so that every
+covering object \(S''_i\to S'\) is affine; then \(Z_{S''_i}\) is
+quasi-compact, so every piecewise-constant cover of \(Z_{S''_i}\) has only
+finitely many nonempty rank strata. Under~(b), arbitrary clopen coverings of
+\(Z_{S''_i}\) are handled by R3 and R4 for \((\scrR',r')\).
+
+\emph{Step 1: Faithfulness of \(\mathrm{Ev}\).}
+Let \(\eta,\eta'\colon(\varphi_1,\lambda_1)\Rightarrow(\varphi_2,\lambda_2)\)
+be 2-morphisms with \(\eta_P=\eta'_P\). Fix \(S'\in\Ob\Et(S)\) and
+\(X\in\Ob\scrR_{S'}\). Since \(\scrR'\) is a stack over \(\Et(S)\) and
+\(\eta,\eta'\) are cartesian, equality \(\eta_X=\eta'_X\) is \'etale-local on
+\(S'\). By~(PC), passing to an \'etale covering of~\(S'\) (by affine schemes
+in case~(a)), we may assume \(X\in\scrR_{S'}^{\pc}\), i.e., \(X\) is
+subordinate to \(P_{S'}\) (and finitely subordinate in case~(a)).
+
+Because \(P_{S'}\to e_{S'}\) is an epimorphism in \(\scrR_{S'}\) and
+\(\varphi_{1,S'}\) is exact, \(\varphi_{1,S'}(\pr_1)\colon
+\varphi_{1,S'}(X\times P_{S'})\to\varphi_{1,S'}(X)\) is an epimorphism in
+\(\scrR'_{S'}\). By naturality on \(\pr_1\), it suffices to prove
+\(\eta_{X\times P_{S'}}=\eta'_{X\times P_{S'}}\). Let \(P_{S',n}\subset
+P_{S'}\) be the rank-\(n\) direct summands of \(X\times P_{S'}\to P_{S'}\),
+and set \(X_n=(X\times P_{S'})\times_{P_{S'}}P_{S',n}\simeq[1,n]_{P_{S',n}}\).
+In case~(a), \(P_{S'}=\coprod_{n=0}^N P_{S',n}\) is a finite sum, so exactness
+of \(\varphi_{1,S'}\) makes \((\varphi_{1,S'}(X_n)\to\varphi_{1,S'}(X\times
+P_{S'}))_{n\le N}\) jointly epimorphic. In case~(b), the clopens
+\(r(P_{S',n})\) cover \(r(P_{S'})\) by R4 for~\(\scrR\), hence via
+\(\lambda_1\) the clopens \(r'(\varphi_{1,S'}(P_{S',n}))\) cover
+\(r'(\varphi_{1,S'}(P_{S'}))\), so by R3 for~\(\scrR'\) the family
+\((\varphi_{1,S'}(P_{S',n})\to\varphi_{1,S'}(P_{S'}))_{n\in\NN}\) and its
+pullback \((\varphi_{1,S'}(X_n)\to\varphi_{1,S'}(X\times P_{S'}))_{n\in\NN}\)
+are jointly epimorphic. Thus it suffices to show \(\eta_{X_n}=\eta'_{X_n}\)
+for each~\(n\). Since \(X_n\simeq\coprod_{k=1}^n P_{S',n}\) and
+\(\varphi_{1,S'}\) preserves finite sums, this reduces to
+\(\eta_{P_{S',n}}=\eta'_{P_{S',n}}\). Finally, \(P_{S',n}\hookrightarrow
+P_{S'}\) is a monomorphism, so \(\varphi_{2,S'}(P_{S',n})\hookrightarrow
+\varphi_{2,S'}(P_{S'})\) is a monomorphism; since \(\eta\) and \(\eta'\) are
+cartesian and agree on~\(P\), they agree on \(P_{S'}\), hence on \(P_{S',n}\).
+Thus \(\eta=\eta'\).
+
+\emph{Step 2: Fullness of \(\mathrm{Ev}\).}
+Let \((\varphi_1,\lambda_1),(\varphi_2,\lambda_2)\in\uHom((\scrR,r),(\scrR',r'))\),
+and let \(f\colon\varphi_{1,S}(P)\xrightarrow{\sim}\varphi_{2,S}(P)\) be a
+\(G\)-equivariant isomorphism in \(\scrR'_S\) with
+\(\overline{\beta}_0\circ\lambda_{2,P}\circ r'(f)=\overline{\beta}_0\circ\lambda_{1,P}\),
+i.e., \(\lambda_{2,P}\circ r'(f)=\lambda_{1,P}\).
+
+For any \(u\colon S'\to S\) in \(\Et(S)\), set \(\eta_{P_{S'}}=u^*(f)\colon
+\varphi_{1,S'}(P_{S'})\xrightarrow{\sim}\varphi_{2,S'}(P_{S'})\); because
+\(\lambda_1,\lambda_2\) and \(r'\) are cartesian, \(\eta_{P_{S'}}\) is
+\(G\)-equivariant and satisfies \(\lambda_{2,P_{S'}}\circ r'(\eta_{P_{S'}})=\lambda_{1,P_{S'}}\).
+Next, for any direct summand \(i\colon Q\hookrightarrow P_{S'}\) in
+\(\scrR_{S'}\), consider the two subobjects
+\(A=\eta_{P_{S'}}(\varphi_{1,S'}(Q))\) and \(B=\varphi_{2,S'}(Q)\) of
+\(\varphi_{2,S'}(P_{S'})\). Applying \(r'\) and pushing forward by
+\(\lambda_{2,P_{S'}}\) gives
+\[
+  \lambda_{2,P_{S'}}(r'(A))
+  =(\lambda_{2,P_{S'}}\circ r'(\eta_{P_{S'}}))(r'(\varphi_{1,S'}(Q)))
+  =\lambda_{1,P_{S'}}(r'(\varphi_{1,S'}(Q)))
+  =r(Q)
+  =\lambda_{2,P_{S'}}(r'(B)).
+\]
+Hence \(r'(A)=r'(B)\) as clopen subschemes of \(r'(\varphi_{2,S'}(P_{S'}))\),
+and axiom~R2 for \((\scrR',r')\) forces \(A=B\). Therefore \(\eta_{P_{S'}}\)
+restricts to a unique isomorphism \(\eta_Q\colon\varphi_{1,S'}(Q)
+\xrightarrow{\sim}\varphi_{2,S'}(Q)\) commuting with~\(i\), and since \(r(i)\)
+is a monomorphism we also have \(\lambda_{2,Q}\circ r'(\eta_Q)=\lambda_{1,Q}\).
+Moreover, for any \(g\in G\) with Galois automorphism \(\sigma_g\colon
+P_{S'}\xrightarrow{\sim}P_{S'}\), post-composing with
+\(\varphi_{2,S'}(\sigma_g(Q))\hookrightarrow\varphi_{2,S'}(P_{S'})\) shows
+that \(\eta_{\sigma_g(Q)}\circ\varphi_{1,S'}(\sigma_g|_Q)=
+\varphi_{2,S'}(\sigma_g|_Q)\circ\eta_Q\).
+
+Now let \(X\in\scrR_{S'}^{\pc}\) (with \(S'\) affine in case~(a)), with rank
+strata \(P_{S',n}\subset P_{S'}\) and chosen trivializations
+\(t_n\colon X_n\xrightarrow{\sim}\coprod_{k=1}^n P_{S',n}\) over \(P_{S',n}\).
+Define
+\[
+  \eta_{X_n}=\varphi_{2,S'}(t_n)^{-1}\circ
+  \Bigl(\coprod_{k=1}^n\eta_{P_{S',n}}\Bigr)\circ\varphi_{1,S'}(t_n)
+  \colon \varphi_{1,S'}(X_n)\xrightarrow{\ \sim\ }\varphi_{2,S'}(X_n).
+\]
+For any direct summand \(Q\subset P_{S'}\) and any \(Q\)-morphism
+\(h\colon\coprod_{k=1}^n Q\to\coprod_{\ell=1}^m Q\) in \(\scrR_{S'}\),
+\(h\) is given on the \(k\)-th summand by a partition
+\(Q=\coprod_{\ell=1}^m Q_{k,\ell}\) into direct summands of~\(Q\) (hence of
+\(P_{S'}\)) mapping \(Q_{k,\ell}\) into the \(\ell\)-th summand. Because
+\(\eta_Q\) restricts to \(\eta_{Q_{k,\ell}}\) on every direct summand
+\(Q_{k,\ell}\subset Q\), we have
+\((\coprod\eta_Q)\circ\varphi_{1,S'}(h)=\varphi_{2,S'}(h)\circ(\coprod\eta_Q)\).
+Consequently, \(\eta_{X_n}\) is independent of the choice of~\(t_n\), is
+natural in all morphisms in \(\scrC^{\pc}(P_{S'})\), and satisfies
+\(\lambda_{2,X_n}\circ r'(\eta_{X_n})=\lambda_{1,X_n}\) by~R1 (finite sums).
+Furthermore, for each \(g\in G\), \(\sigma_g\) preserves rank strata
+\(P_{S',n}\) and \(t_n\circ(\id_{X_n}\times\sigma_g|_{P_{S',n}})\circ t_n^{-1}\)
+factors as a \(P_{S',n}\)-automorphism \(h\) of \([1,n]_{P_{S',n}}\) followed
+by \(\id_{[1,n]}\times\sigma_g|_{P_{S',n}}\); since \(\coprod\eta_{P_{S',n}}\)
+commutes with both, \(\eta_{X_n}\) commutes with \(\id_{X_n}\times\sigma_g\).
+
+Gluing the \(\eta_{X_n}\) over the finite sum \(P_{S'}=\coprod_{n=0}^N P_{S',n}\)
+(in case~(a)) or the R3-effective descent covering \((P_{S',n}\to P_{S'})_{n\in\NN}\)
+(in case~(b)) gives a canonical \(G\)-equivariant isomorphism
+\(\eta_{X\times P_{S'}}\colon\varphi_{1,S'}(X\times P_{S'})\xrightarrow{\sim}
+\varphi_{2,S'}(X\times P_{S'})\) satisfying
+\(\lambda_{2,X\times P_{S'}}\circ r'(\eta_{X\times P_{S'}})=\lambda_{1,X\times P_{S'}}\).
+Because \(\varphi_{1,S'},\varphi_{2,S'}\) are exact and \(X\simeq(X\times P_{S'})/G\)
+in \(\scrR_{S'}\), passing to the \(G\)-quotient in \(\scrR'_{S'}\) yields a
+unique isomorphism \(\eta_X\colon\varphi_{1,S'}(X)\xrightarrow{\sim}
+\varphi_{2,S'}(X)\) commuting with \(\pr_1\colon X\times P_{S'}\to X\).
+By axiom~R1 for \((\scrR',r')\), the quotient map
+\(r'(\varphi_{1,S'}(X\times P_{S'}))\to r'(\varphi_{1,S'}(X))\) is a
+categorical quotient (hence an epimorphism) in \((\Sch)_{/S'}\), so
+\(\lambda_{2,X\times P_{S'}}\circ r'(\eta_{X\times P_{S'}})=\lambda_{1,X\times P_{S'}}\)
+forces \(\lambda_{2,X}\circ r'(\eta_X)=\lambda_{1,X}\).
+
+Finally, every step above is canonical and commutes with exact cartesian base
+change along morphisms in \(\Et(S)\). For an arbitrary \(X\in\Ob\scrR_{S'}\),
+choose an \'etale covering \((u_i\colon S''_i\to S')\) (with \(S''_i\) affine
+in case~(a)) such that \(u_i^*X\in\scrR_{S''_i}^{\pc}\). The resulting
+isomorphisms \(\eta_{u_i^*X}\) agree on overlaps \(S''_i\times_{S'}S''_j\)
+by naturality and uniqueness, hence glue in the stack \(\scrR'\) to a unique
+isomorphism \(\eta_X\colon\varphi_{1,S'}(X)\xrightarrow{\sim}\varphi_{2,S'}(X)\),
+and \(\lambda_{2,X}\circ r'(\eta_X)=\lambda_{1,X}\) holds by \'etale descent
+for morphisms of schemes (\cite[Expos\'e~VIII, Theorem~5.2]{SGA1}). For
+\(X=P\), the trivialization \(P\times P\xrightarrow{\sim}\coprod_{g\in G}P\),
+\((p\star g,p)\mapsto(p,g)\), yields \(\eta_{P\times P}=f\times f\) by
+\(G\)-equivariance of~\(f\), whose \(G\)-quotient is \(\eta_P=f\). Thus
+\(\mathrm{Ev}\) is full.
+
+\emph{Step 3: Essential surjectivity of \(\mathrm{Ev}\).}
+Let \((P',\alpha)\in\Ob\calG_G(\scrR',r';Z)\). For \(S'\in\Ob\Et(S)\), write
+\(P'_{S'}\) for the pullback of~\(P'\) to~\(S'\) and
+\(\alpha_{S'}\colon r'(P'_{S'})\xrightarrow{\sim}Z_{S'}\) for the induced
+\(G\)-isomorphism. Define a full fibered subcategory \(\scrR'_0\subset\scrR'\)
+over \(\Et(S)\) as follows:
+\begin{itemize}
+\item In case~(a), let \(\scrR'_0=(\scrR')^{P',\fb}\) be the full substack
+  whose fiber over~\(S'\) consists of objects \(X'\in\Ob\scrR'_{S'}\) that are
+  \'etale-locally \emph{finitely subordinate} to~\(P'_{S'}\), meaning there is
+  an \'etale covering \((u_i\colon S''_i\to S')\) such that
+  \((u_i^*X')\times P'_{S''_i}\in\scrC^{\pc,\mathrm{fin}}(P'_{S''_i})\) for
+  all~\(i\).
+\item In case~(b), let \(\scrR'_0=(\scrR')^{P'}\) be the full substack whose
+  fiber over~\(S'\) consists of objects \(X'\in\Ob\scrR'_{S'}\) that are
+  \'etale-locally subordinate to~\(P'_{S'}\), meaning there is an \'etale
+  covering \((u_i\colon S''_i\to S')\) such that
+  \((u_i^*X')\times P'_{S''_i}\in\scrC^{\pc}(P'_{S''_i})\) for all~\(i\).
+\end{itemize}
+In both cases, \(\scrR'_0\) is a full substack of \(\scrR'\) because the
+defining condition is \'etale-local on~\(S'\). Moreover, each fiber
+\(\scrR'_{0,S'}\) is closed under finite limits and finite colimits inside
+\(\scrR'_{S'}\): given a finite diagram~\(D\) in \(\scrR'_{0,S'}\), pass to a
+common \'etale covering \((S''_i\to S')\) over which every object of~\(D\) is
+(finitely, in case~(a)) subordinate to \(P'_{S''_i}\); under the equivalence
+\(\scrR'_{S''_i}\simeq G\text{-}(\scrR'_{S''_i})_{/P'_{S''_i}}\) of descent
+along the \(G\)-torsor \(P'_{S''_i}\to e'_{S''_i}\), finite limits and
+colimits of (finitely) piecewise-constant objects over \(P'_{S''_i}\) remain
+(finitely) piecewise constant (because on each piece of the common refinement
+of the finitely many rank partitions, all objects in~\(D\) are constant, and
+finite limits/colimits of constant objects are constant on a further finite
+clopen partition, glued by finite sums in case~(a) or by~R3 in case~(b)).
+
+Now define a cartesian functor \(\Psi\colon\scrR'_0\to\scrR\) by
+\[
+  \Psi_{S'}(X') = \bigl(r'(X'\times P'_{S'})
+  \xrightarrow{\ r'(\pr_2)\ } r'(P'_{S'})
+  \xrightarrow[\ \sim\ ]{\ \alpha_{S'}\ } Z_{S'}\bigr),
+\]
+equipped with the right \(G\)-action induced by \(\id_{X'}\times(\star g)\)
+on \(X'\times P'_{S'}\). Let us verify that \(\Psi_{S'}(X')\in\Ob\scrR_{S'}\):
+over an \'etale covering \((u_i\colon S''_i\to S')\) witnessing
+\(X'\in\scrR'_{0,S'}\), Lemma~\ref{lem:pc-equiv} shows that
+\(\Psi_{S'}(X')\times_{S'}S''_i\simeq r'((u_i^*X')\times P'_{S''_i})\to Z_{S''_i}\)
+is piecewise constant finite, hence finite \'etale. Since finiteness and
+\'etaleness are fpqc-local on the base (\cite[Tags~02LA, 02VN]{StacksProject}),
+\(\Psi_{S'}(X')\to Z_{S'}\) is a \(G\)-equivariant finite \'etale cover
+satisfying~(PC).
+
+We show that \(\Psi\colon\scrR'_0\to\scrR\) is an equivalence of stacks over
+\(\Et(S)\). Because both \(\scrR'_0\) and \(\scrR\) are stacks over \(\Et(S)\)
+and \(\Psi\) is cartesian, full faithfulness of \(\Psi\) may be checked
+\'etale-locally on~\(S'\): for \(X'_1,X'_2\in\Ob\scrR'_{0,S'}\), pass to an
+\'etale covering \((S''_i\to S')\) where both are (finitely, in case~(a))
+subordinate to \(P'_{S''_i}\). There \(\Psi_{S''_i}\) is the composite
+\[
+  (\scrR'_{S''_i})^{(P'_{S''_i}),*}
+  \xrightarrow[\ \sim\ ]{\ -\times P'_{S''_i}\ }
+  G\text{-}\scrC^{\pc,*}(P'_{S''_i})
+  \xrightarrow[\ \sim\ ]{\ r'_{P'_{S''_i}}\ }
+  G\text{-}\Sch^{\pc,*}(r'(P'_{S''_i}))
+  \xrightarrow[\ \sim\ ]{\ (\alpha_{S''_i})_*\ }
+  \scrR_{S''_i}^{\pc,*},
+\]
+where \(*=\mathrm{fin}\) in case~(a) and \(*\) is omitted in case~(b). The
+first arrow is an equivalence by effective descent along the \(G\)-torsor
+\(P'_{S''_i}\to e'_{S''_i}\) in the Class~A multigaloisian category
+\(\scrR'_{S''_i}\) (with quasi-inverse \(Y\mapsto Y/G\)), the second is an
+equivalence by Lemma~\ref{lem:pc-equiv}, and the third is an equivalence
+because \(\alpha_{S''_i}\) is a \(G\)-isomorphism. Thus \(\Psi\) is fully
+faithful.
+
+Next we check that \(\Psi\) is locally essentially surjective. Given
+\(Z'\in\Ob\scrR_{S'}\), choose an \'etale covering \((u_i\colon S''_i\to S')\)
+such that \(u_i^*Z'\in\Sch^{\pc}(Z_{S''_i})\); in case~(a), refine so that
+each \(S''_i\) is affine, whence \(Z_{S''_i}\) is quasi-compact and
+\(u_i^*Z'\in\Sch^{\pc,\mathrm{fin}}(Z_{S''_i})\). By the composite
+equivalence displayed above, each \(u_i^*Z'\) lies in the essential image of
+\(\Psi_{S''_i}\). Since \(\Psi\colon\scrR'_0\to\scrR\) is a fully faithful,
+locally essentially surjective cartesian functor between stacks over
+\(\Et(S)\), it is an equivalence of stacks: local lifts \(X'_i\in\scrR'_{0,S''_i}\)
+with \(\theta_i\colon\Psi(X'_i)\xrightarrow{\sim}u_i^*Z'\) inherit a unique
+descent datum \(\phi_{ij}=\Psi^{-1}(\theta_j^{-1}\theta_i)\) on overlaps,
+whose cocycle identity follows from faithfulness of~\(\Psi\), and glue in
+\(\scrR'_0\) to an object \(X'\) with \(\Psi(X')\simeq Z'\).
+
+Moreover, for every \(X'\in\Ob\scrR'_{0,S'}\), the projection
+\(\pr_1\colon X'\times P'_{S'}\to X'\) identifies \(X'\) with the quotient
+\((X'\times P'_{S'})/G\) in \(\scrR'_{S'}\). By axiom~R1 for \((\scrR',r')\)
+(for the free \(G\)-action on \(X'\times P'_{S'}\)), there is a canonical
+cartesian natural isomorphism
+\[
+  \mu_{X'}\colon r(\Psi_{S'}(X')) = r'(X'\times P'_{S'})/G
+  \xrightarrow{\ \sim\ } r'\bigl((X'\times P'_{S'})/G\bigr) = r'(X').
+\]
+Choose a cartesian quasi-inverse \(\varphi_0\colon\scrR\xrightarrow{\sim}\scrR'_0\)
+to~\(\Psi\), together with a cartesian natural isomorphism
+\(\varepsilon\colon\Psi\circ\varphi_0\xrightarrow{\sim}\id_{\scrR}\). Set
+\(\varphi=\iota\circ\varphi_0\colon\scrR\to\scrR'\), where
+\(\iota\colon\scrR'_0\hookrightarrow\scrR'\) is the full inclusion, and define
+\(\lambda\colon r'\circ\varphi\xrightarrow{\sim}r\) by
+\(\lambda_X=r(\varepsilon_X)\circ\mu_{\varphi_0(X)}^{-1}\). Because
+\(\varphi_0\) is an equivalence and \(\iota\) preserves finite limits and
+finite colimits on fibers, \(\varphi\) is cartesian and exact on fibers, so
+\((\varphi,\lambda)\in\uHom((\scrR,r),(\scrR',r'))\).
+
+Finally, \(P'\in\Ob\scrR'_{0,S}\) because the shear isomorphism
+\(P'\times P'\simeq P'\times G=\coprod_{g\in G}P'\) is constant of rank
+\(|G|\) over \(P'\). Under \(\Psi_S\), this shear isomorphism yields a
+\(G\)-equivariant isomorphism \(\Psi_S(P')\xrightarrow{\sim}P=Z\times G\)
+identifying the quotient isomorphism \(\mu_{P'}\colon r(\Psi_S(P'))\to r'(P')\)
+with \(\alpha^{-1}\circ\overline{\beta}_0\colon r(P)\xrightarrow{\sim}Z
+\xrightarrow{\sim}r'(P')\). Applying \(\varphi_0\) therefore gives a
+\(G\)-isomorphism \(\varphi_S(P)\xrightarrow{\sim}P'\) intertwining
+\(\overline{\beta}_0\circ\lambda_P\) with \(\alpha\), so
+\(\mathrm{Ev}(\varphi,\lambda)\simeq(P',\alpha)\).
+
+\emph{Second corollary.} If \((\scrR',r')=(\scrR^{(Z',G')},r')\) satisfies
+the hypotheses of Theorem~\ref{thm:prop4-qc} (or more generally R1--R4), then
+an object \(P'\in\Ob\scrR'_S\) is a right \(G\)-torsor in \(\scrR'_S\) if and
+only if \(P'\to Z'\) is a \(G'\)-equivariant finite \'etale cover
+satisfying~(PC), equipped with a commuting right \(G\)-action making
+\(P'\to Z'\) a principal \(G\)-bundle over~\(Z'\). Its realization is
+\(r'(P')=P'/G'\) with the induced right \(G\)-action, so
+\(\calG_G(\scrR',r';Z)\) is the stated category.
+\end{proof}
+
+\begin{proposition}[Failure of Proposition~6 under R1, R2, R4 without~R3 for
+non-quasi-compact \(Z\to S\)]
+\label{prop:prop6-no-r3}
+Let \(S=\Spec\CC\), let \(Z=\coprod_{k\ge 1}\Spec\CC\), and let \(G=\{1\}\).
+\begin{enumerate}
+\item Because \(S=\Spec\CC\) is strictly local, \((\scrR,r)=(\scrR^{(Z,\{1\})},r)\)
+  has fiber \(\scrR_S=\prod_{k\ge 1}\FinSet\) with
+  \(r((E_k)_{k\ge 1})=\coprod_{k\ge 1}E_k\times\Spec\CC\), and is a genuine
+  Class~B ramification domain satisfying all four axioms R1, R2, R3, and R4.
+\item Let \(\scrR'_S\subset\prod_{k\ge 1}\FinSet\) be the full subcategory of
+  bounded-cardinality sequences \((E_k)_{k\ge 1}\) (meaning
+  \(\sup_{k\ge 1}|E_k|<\infty\)), extended componentwise to a stack \(\scrR'\)
+  over \(\Et(\Spec\CC)\), with \(r'((E_k)_{k\ge 1})=\coprod_{k\ge 1}
+  E_k\times\Spec\CC\). Then \(\scrR'_S\simeq\Sh(\beta\NN)_{\revf}\) is a
+  Class~A multigaloisian category (where \(\beta\NN\) is the Stone--\v{C}ech
+  compactification of~\(\NN\)), and \((\scrR',r')\) satisfies R1, R2, and R4
+  (failing only~R3).
+\item The category \(\calG_{\{1\}}(\scrR',r';Z)\) is nonempty (it contains
+  \((e'_S,\id_Z)\)), whereas
+  \[
+    \uHom((\scrR,r),(\scrR',r'))=\emptyset.
+  \]
+  Hence Proposition~6 fails under R1 and R2 (even with R4) when \(Z\to S\) is
+  not quasi-compact and R3 is omitted.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For~(1), every \'etale \(\CC\)-scheme is a disjoint union of copies of
+\(\Spec\CC\), so condition~(PC) is vacuous over~\(S\): every finite \'etale
+cover of \(Z=\coprod_{k\ge 1}\Spec\CC\) is already piecewise constant over
+\(\CC\). Thus \(\scrR_S\simeq\prod_{k\ge 1}\FinSet\) is a product of Galois
+categories (Class~B), and \(r((E_k))=\coprod_{k\ge 1}E_k\times\Spec\CC\)
+clearly satisfies R1--R4.
+
+For~(2), a locally constant finite sheaf on the compact Hausdorff totally
+disconnected space \(\beta\NN\) is a continuous map from \(\beta\NN\) to the
+discrete set of finite sets, which by compactness has finite image; conversely
+any bounded-cardinality sequence \((E_k)_{k\ge 1}\) extends continuously to
+\(\beta\NN\) because its fibers partition \(\NN\) into finitely many clopen
+subsets. Hence \(\scrR'_S\simeq\Sh(\beta\NN)_{\revf}\) is a Class~A
+multigaloisian category. Finite sums and equivalence-relation quotients are
+computed coordinatewise and preserve boundedness, giving~R1. Subobjects of
+\((E_k)\) in \(\scrR'_S\) are arbitrary tuples of subsets \((F_k\subseteq E_k)\)
+(since \(|F_k|\le|E_k|\) stays bounded), which are in bijection with all
+clopen subsets of \(r'((E_k))=\coprod_{k\ge 1}E_k\times\Spec\CC\), giving~R2.
+For any morphism \((E_k)\to(F_k)\) in \(\scrR'_S\), only finitely many fiber
+cardinalities occur, so the rank strata cover \(r'((F_k))\), giving~R4.
+(Axiom~R3 fails on the singletons \(W_k\subset e'_S\) with the descent datum
+\([1,k]\) on \(W_k\).)
+
+For~(3), \(P'=e'_S=(\{*\})_{k\ge 1}\in\scrR'_S\) is a \(\{1\}\)-torsor with
+\(r'(P')=Z\), so \((e'_S,\id_Z)\in\calG_{\{1\}}(\scrR',r';Z)\). Suppose for
+contradiction that there exists \((\varphi,\lambda)\in
+\uHom((\scrR,r),(\scrR',r'))\). Take the unbounded-rank object
+\(X=([1,k])_{k\ge 1}\in\scrR_S\). Then \(\varphi_S(X)\in\scrR'_S\) has
+uniformly bounded fiber cardinality over \(e'_S=\varphi_S(e_S)\), say at most
+\(M\). Consequently every fiber of
+\(r'(\varphi_S(X))\to r'(\varphi_S(e_S))\) has cardinality at most~\(M\). By
+naturality of~\(\lambda\) on \(X\to e_S\), the morphism
+\(r'(\varphi_S(X))\to r'(\varphi_S(e_S))\) is isomorphic to
+\(r(X)\to r(e_S)=Z\), whose fiber over the \(k\)-th point of~\(Z\) has
+cardinality~\(k\). Taking \(k=M+1\) yields a contradiction.
+\end{proof}
+
+%======================================================================
+\section{Refutation of the p.~193 R2--faithfulness equivalence and independence
+of R4}
+\label{sec:p193}
+%======================================================================
+
+On the crossed-out archive p.~193 (scan~194) of folder~29, cited as unverified
+in~\cite[p.~330 and p.~450]{Hua2026}, Grothendieck wrote that under R1, R3,
+and R4, axiom~R2 is equivalent to faithfulness of~\(r\). We show that both
+implications fail even for Class~B single Galois categories over
+\(S=\Spec\CC\), and explain precisely what faithfulness of~\(r\) does imply.
+
+\begin{proposition}[Both directions of archive p.~193 fail]
+\label{prop:p193-refuted}
+Work over \(S=\Spec\CC\) (extending each fiber componentwise over
+\(\Et(\Spec\CC)\)).
+\begin{enumerate}
+\item[\textup{(i)}] \emph{(\(r\) faithful \(\not\Rightarrow\) R2 under R1, R3,
+  R4.)} Take \(\scrR_S=\FinSet\) and \(r(X)=X\times(\Spec\CC\amalg\Spec\CC)
+  =X\amalg X\). Then \((\scrR,r)\) satisfies R1, R3, and R4, and \(r\) is
+  faithful, yet R2 fails on \(X=e_S\): \(|\Sub_{\scrR_S}(e_S)|=2<4=
+  |\Clopen(r(e_S))|\).
+\item[\textup{(ii)}] \emph{(R2 \(\not\Rightarrow\) \(r\) faithful under R1,
+  R3, R4.)} Take \(\scrR_S=\mathrm{Fin}(C_2\text{-sets})\) and
+  \(r(X)=(X/C_2)\times\Spec\CC\) (the ramification domain of
+  Theorem~\ref{thm:prop4-qc} attached to \(Z=\Spec\CC\) with trivial
+  \(C_2\)-action). Then \((\scrR,r)\) satisfies R1, R2, R3, and R4, yet \(r\)
+  is not faithful.
+\item[\textup{(iii)}] \emph{(What faithfulness of~\(r\) does imply.)} Under
+  R1 (for finite sums), if \(r\) is faithful then \(X'\mapsto r(X')\) is
+  \emph{injective} on \(\Sub_{\scrR_{S'}}(X)\) for every \(X\in\Ob\scrR_{S'}\);
+  it is surjectivity onto \(\Clopen(r(X))\) that fails in~\textup{(i)}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For~(i), multiplying by the two-point discrete scheme \(\{1,2\}\) commutes
+with all colimits (giving~R1), preserves coverings by subsets (giving~R3 and
+R4), and is faithful on maps of finite sets; yet \(e_S=\{*\}\) has \(2\)
+subobjects while \(r(e_S)=\{1,2\}\) has \(4\) clopen subsets.
+
+For~(ii), \(Z=\Spec\CC\) is finite (hence quasi-compact) over \(S=\Spec\CC\)
+with admissible trivial \(C_2\)-action, so Theorem~\ref{thm:prop4-qc} shows
+that \((\scrR,r)\) satisfies R1--R4. On the regular \(C_2\)-set
+\(P=C_2=\{1,\sigma\}\), the two distinct \(C_2\)-equivariant automorphisms
+\(\id_P\) and right translation \(h\mapsto h\sigma\) both induce the identity
+on the singleton \(r(P)=P/C_2=\Spec\CC\), so \(r\) is not faithful.
+
+For~(iii), suppose \(r\) is faithful and satisfies R1 for finite sums. If
+\(X_1\in\Ob\scrR_{S'}\) satisfies \(r(X_1)=\emptyset\), then the identity and
+swap automorphisms of \(X_1\amalg X_1\) have equal images under~\(r\) (both
+on \(\emptyset\amalg\emptyset=\emptyset\)), hence coincide in \(\scrR_{S'}\);
+since sums are disjoint, \(X_1=\emptyset\). Now if \(X',X''\in\Sub(X)\)
+satisfy \(r(X')=r(X'')\) in \(\Clopen(r(X))\), decompose
+\(X=(X'\cap X'')\amalg A\amalg B\amalg C\) with \(X'=(X'\cap X'')\amalg A\)
+and \(X''=(X'\cap X'')\amalg B\). By~R1, \(r(X')=r(X'\cap X'')\amalg r(A)\)
+and \(r(X'')=r(X'\cap X'')\amalg r(B)\) inside the disjoint union \(r(X)\),
+forcing \(r(A)=r(B)=\emptyset\), hence \(A=B=\emptyset\) and \(X'=X''\).
+\end{proof}
+
+\begin{proposition}[Independence of R4 from Class~B and R1--R3]
+\label{prop:r4-indep}
+Over \(S=\Spec\CC\), take the Class~B multigaloisian category
+\(\scrR_S=\prod_{k\ge 1}\FinSet\) (extended componentwise over
+\(\Et(\Spec\CC)\)) and define
+\[
+  r\bigl((E_k)_{k\ge 1}\bigr)
+  = \Spec\Bigl(\prod_{k\ge 1}\CC^{E_k}\Bigr).
+\]
+Then \((\scrR,r)\) satisfies R1, R2, and R3, but fails~R4 (and the
+unrestricted realization functor of Lemma~\ref{lem:pc-equiv}\textup{(b)} does
+not land in finite \'etale covers of \(r(e_S)\)).
+\end{proposition}
+
+\begin{proof}
+Finite sums of \((E_k)\) correspond to finite products of rings
+\(\prod_k\CC^{E_k}\), hence disjoint unions of spectra. For an equivalence
+relation \(R=(R_k)\subset E\times E\), the ring
+\(\prod_k\CC^{E_k/R_k}\) is the equalizer of \(\prod_k\CC^{E_k}\rightrightarrows
+\prod_k\CC^{R_k}\), and for a finite group \(G\) acting on \((E_k)\),
+\((\prod_k\CC^{E_k})^G=\prod_k\CC^{E_k/G}\) is the admissible quotient ring;
+hence~R1 holds. Idempotents of \(\prod_{k\ge 1}\CC^{E_k}\) correspond
+bijectively to arbitrary tuples of subsets \((F_k\subseteq E_k)_{k\ge 1}\),
+so clopen subschemes of \(r((E_k))\) correspond bijectively to subobjects of
+\((E_k)\), giving~R2. Because \(r((E_k))\) is affine, hence quasi-compact,
+any family of clopen subschemes \((r(X_i))\) covering \(r(X)\) admits a
+finite subcover; the corresponding finite union of subobjects equals~\(X\)
+by~R2 and is therefore an effective descent family, proving~R3.
+
+Finally, take \(X=([1,k])_{k\ge 1}\to e_S=(\{*\})_{k\ge 1}\). For each
+\(n\ge 1\), the rank-\(n\) direct summand \(e_n\subset e_S\) is supported
+only at \(k=n\), so \(r(e_n)\) is the isolated point~\(n\) in
+\(|r(e_S)|=\beta\NN\). Thus \(\bigcup_{n\ge 1}r(e_n)=\NN\subsetneq\beta\NN
+=|r(e_S)|\), so R4 fails. Moreover, at any non-principal ultrafilter point
+\(\mathcal{U}\in\beta\NN\setminus\NN\), the fiber of
+\(r(X)=\Spec(\prod_k\CC^k)\to\Spec(\prod_k\CC)\) has infinite ring dimension
+over the residue field \(\CC\), so \(r(X)\to r(e_S)\) is not finite \'etale.
+\end{proof}
+
+%======================================================================
+\section{Finite-model computational checks}
+\label{sec:computational}
+%======================================================================
+
+As an independent consistency check of Theorem~\ref{thm:prop6} and its second
+corollary (as well as Example~\ref{ex:r2-sharp} and
+Proposition~\ref{prop:p193-refuted}), we wrote an accompanying Python
+verification script (\texttt{verify\_finite\_models.py}) testing twelve pairs
+\(((Z,G),(Z',G'))\) of finite right-action sets over \(S=\Spec\CC\) with
+\(G,G'\in\{C_1,C_2,C_3,S_3\}\), covering trivial, free, mixed-stabilizer,
+non-abelian, and disconnected actions.
+
+For each test pair, the script computes the isomorphism classes and
+automorphism-group orders of the Hom-category by two independent routes:
+\begin{enumerate}
+\item \emph{Direct functor category via fundamental groupoids:} using
+  \cite[Expos\'e~V, Corollary~6.3 and \S9]{SGA1}, exact functors
+  \(\scrR_S=\mathrm{Fun}([Z/G],\FinSet)\to\mathrm{Fun}([Z'/G'],\FinSet)=\scrR'_S\)
+  correspond to functors of action groupoids \(F\colon[Z'/G']\to[Z/G]\), and
+  compatibility \(r'\circ F^*\simeq r\) selects those \(F\) inducing a
+  bijection on \(\pi_0\) and surjections on vertex stabilizers (consistent
+  with Theorem~\ref{thm:fully-faithful}).
+\item \emph{Proposition~6 / Corollary~2 category:} direct enumeration of
+  \(1\)-cocycles \(c\colon Z'\times G'\to G\) defining \(G'\)-equivariant
+  right \(G\)-torsors \(P'=Z'\times G\to Z'\), paired with \(G\)-equivariant
+  bijections \(\alpha\colon P'/G'\xrightarrow{\sim}Z\), modulo
+  \(G'\)-equivariant gauge isomorphisms \(u\colon Z'\to G\) preserving
+  \(\alpha\).
+\end{enumerate}
+In all twelve test cases, both routes return identical multisets of
+automorphism-group orders across isomorphism classes (for instance:
+\([2]\) for trivial \(C_2\to C_2\) and trivial \(C_2\to S_3\);
+\([1]\) for trivial \(S_3\to S_3\) and free \(C_2\to\) trivial \(C_2\);
+\(\emptyset\) for trivial \(C_2\to\) free \(C_2\) and trivial \(C_3\to\)
+trivial \(S_3\); \([2]\) for the natural \(3\)-point \(S_3\)-action mapping
+to itself or to trivial \(S_3\); \([4,4]\) for disconnected \(2\)-point
+trivial \(C_2\to C_2\); \([2,2]\) for mixed \(3\)-point \(C_2\) mapping to
+\(2\)-point trivial \(C_2\); and \([3,3]\) for trivial \(C_3\to C_3\)).
+
+%======================================================================
+\begin{thebibliography}{10}
+
+\bibitem{Cadman2007}
+C.~Cadman,
+\emph{Using stacks to impose tangency conditions on curves},
+Amer. J. Math. \textbf{129} (2007), no.~2, 405--427.
+DOI: \url{https://doi.org/10.1353/ajm.2007.0007},
+arXiv:\url{https://arxiv.org/abs/math/0312349}.
+
+\bibitem{GrothCote29}
+A.~Grothendieck,
+\emph{Groupe fondamental [autour de SGA~4 et SGA~7]},
+Fonds Grothendieck, Universit\'e de Montpellier, cote~29 (inventory dating
+1959--1969), archive pp.~12--24, 190--206, 208--216 (scans~13--25, 191--207,
+209--217).
+
+\bibitem{SGA1}
+A.~Grothendieck,
+\emph{Rev\^etements \'etales et groupe fondamental (SGA~1)},
+Lecture Notes in Mathematics \textbf{224}, Springer-Verlag, Berlin--New York,
+1971; revised edition, Documents Math\'ematiques \textbf{3}, Soci\'et\'e
+Math\'ematique de France, Paris, 2003,
+arXiv:\url{https://arxiv.org/abs/math/0206203}.
+
+\bibitem{GrothendieckMurre1971}
+A.~Grothendieck and J.~P.~Murre,
+\emph{The Tame Fundamental Group of a Formal Neighbourhood of a Divisor with
+Normal Crossings on a Scheme},
+Lecture Notes in Mathematics \textbf{208}, Springer-Verlag, Berlin--New York,
+1971.
+DOI: \url{https://doi.org/10.1007/BFb0069608}.
+
+\bibitem{Hua2026}
+M.~Hua,
+\emph{\'Enonc\'es des notes de travail de Grothendieck d\'emontr\'es en
+Lean~4, et questions ouvertes},
+Hexagon 2611.00125v3 (2026),
+\url{https://hexagonmath.org/2611.00125v3}.
+
+\bibitem{Mochizuki2004}
+S.~Mochizuki,
+\emph{The geometry of anabelioids},
+Publ. Res. Inst. Math. Sci. \textbf{40} (2004), no.~3, 819--881.
+DOI: \url{https://doi.org/10.2977/prims/1145475494}.
+
+\bibitem{StacksProject}
+The Stacks Project Authors,
+\emph{The Stacks Project},
+\url{https://stacks.math.columbia.edu}.
+
+\bibitem{Tonini2013}
+F.~Tonini,
+\emph{Stacks of ramified Galois covers},
+Ph.D. thesis, Scuola Normale Superiore, Pisa, 2013,
+arXiv:\url{https://arxiv.org/abs/1307.1116}.
+
+\bibitem{Tonini2017}
+F.~Tonini,
+\emph{Ramified Galois covers via monoidal functors},
+Transform. Groups \textbf{22} (2017), no.~3, 845--868.
+DOI: \url{https://doi.org/10.1007/s00031-016-9395-4},
+arXiv:\url{https://arxiv.org/abs/1507.05309}.
+
+\bibitem{HexagonTameComparison}
+GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort ultra;
+GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort max;
+GPT-6 Astra (OpenAI), ChatGPT Pro mode,
+\emph{Every missing point of a curve obstructs Grothendieck's tame comparison
+in degree one, by Artin--Schreier theory and the compactification method of
+Esnault, Shusterman and Srinivas},
+Hexagon 2612.01323v1 (2026),
+\url{https://hexagonmath.org/2612.01323v1}.
+
+\end{thebibliography}
+
+\end{document}

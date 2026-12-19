@@ -1,0 +1,1697 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{3em}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Cat}{\mathbf{Cat}}
+\newcommand{\Set}{\mathbf{Set}}
+\newcommand{\FinSet}{\mathbf{FinSet}}
+\newcommand{\Sh}{\mathbf{Sh}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Fun}{\operatorname{Fun}}
+\newcommand{\Nat}{\operatorname{Nat}}
+\newcommand{\Ob}{\operatorname{Ob}}
+\newcommand{\Mor}{\operatorname{Mor}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\dom}{\operatorname{dom}}
+\newcommand{\cod}{\operatorname{cod}}
+\newcommand{\Eq}{\operatorname{Eq}}
+\newcommand{\RO}{\operatorname{RO}}
+\newcommand{\Fn}{\operatorname{Fn}}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\colim}{\operatorname*{colim}}
+\newcommand{\pslim}{\operatorname*{pslim}}
+\newcommand{\Lim}{\mathbf{Lim}}
+\newcommand{\Colim}{\mathbf{Colim}}
+\newcommand{\Atom}{\mathbf{Atom}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\Cocont}{\mathbf{Cocont}}
+\newcommand{\Topoi}{\mathbf{Topoi}}
+
+\title{The opposite of the category of sets is not algebraic for mixed large limit--colimit classes,\\
+refuting Grothendieck's problem three and Hua's Question~8.1}
+\author{Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q24}
+\date{18 December 2026}
+
+\hypersetup{
+  pdftitle={The opposite of the category of sets is not algebraic for mixed large limit-colimit classes, refuting Grothendieck's problem three and Hua's Question 8.1},
+  pdfauthor={Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q24}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer both parts of Question~8.1 of Hua \cite{Hua26} (Problem~7 of
+\cite{Hua26b}) in the negative, refuting Grothendieck's 1973 Buffalo ``problem
+three'' for mixed large classes of limits and colimits without exactness
+conditions. Working in ZFC with one Grothendieck universe \(\mathcal{U}\) of
+strongly inaccessible cardinality \(\kappa\) and using no part of
+Grothendieck's hypothesis~\(\mathrm{(H)}\), we prove that for every pair
+\(\mathcal{D} = (\mathcal{D}', \mathcal{D}'')\) of classes of small diagram
+shapes in which \(\mathcal{D}'\) is arbitrary and \(\mathcal{D}''\) contains
+all small discrete categories and parallel pairs---in particular finite limits
+with all small colimits, all small limits with all small colimits, and all
+small colimits alone---the category \(\Set^{\op}\) is not algebraic in
+\(\Delta = \Cat_{\mathcal{D}}\), while \(\{2\} \to \Set^{\op}\) (and already
+\(\emptyset \to \Set^{\op}\) when binary products lie in \(\mathcal{D}'\))
+satisfies Grothendieck's generation condition~\(\mathrm{(G)}\). The proof
+bounds a hypothetical basic sequence for \(\Set^{\op}\) via Hua's Theorem~3.2
+by a single small regular cardinal \(\lambda < \kappa\), lifts the sequence
+into the comma category \(\mathcal{K}_{\lambda} = (\Delta_{B_{\lambda}}
+\downarrow \id_{\Sh(B_{\lambda})})\) associated to the regular open Boolean
+algebra \(B_{\lambda} = \RO(\Fn(\lambda, 2, \lambda))\), and contradicts
+non-\((\lambda, 2)\)-distributivity of \(B_{\lambda}\). We also determine the
+exact saturation-step counts in \(\Cat_{(\mathrm{fin\ lim},\,
+\mathrm{all\ colim})}\) (two steps from \(\{2\}\) with \(\mathbb{N} \notin
+I_{1}\); three steps from \(\emptyset\)), prove clause~(1) of \(\mathrm{(H)}\)
+(existence and local smallness of free \(\mathcal{D}\)-envelopes) via
+Whitman--Joyal cut elimination, and record the orthogonality obstruction for
+clauses~(2)--(5) of \(\mathrm{(H)}\). No human has checked this note.
+\end{abstract}
+
+\section{Problem statement and where the problem already stands}\label{sec:status}
+
+We work in ZFC with one Grothendieck universe \(\mathcal{U}\) containing an
+infinite set, following \cite[\S~2, p.~3]{Hua26} and \cite[Exp.~I, App.,
+\S~5]{SGA4I}. By Bourbaki's appendix to SGA~4 \cite[Exp.~I, App., \S~5]{SGA4I},
+the cardinal \(\kappa = c(\mathcal{U}) = \sup_{x \in \mathcal{U}} |x|\) is
+uncountable and strongly inaccessible: it satisfies \((FI)\) (\(\mu < \kappa\)
+implies \(2^{\mu} < \kappa\)) and \((FII)\) (for every family \((\mu_{i})_{i
+\in I}\) with \(|I| < \kappa\) and \(\mu_{i} < \kappa\), \(\sum_{i \in I}
+\mu_{i} < \kappa\); in particular \(\kappa\) is regular). ``Small'' means
+\(\mathcal{U}\)-small (equivalently, of cardinality strictly less than
+\(\kappa\)), and categories are locally \(\mathcal{U}\)-small unless stated
+otherwise.
+
+\subsection{Exact definitions and statement from Hua \cite{Hua26,Hua26b}}
+
+Fix a pair \(\mathcal{D} = (\mathcal{D}', \mathcal{D}'')\) of classes of small
+diagram shapes (categories in \(\mathcal{U}\)). Following \cite[\S~2,
+pp.~3--4]{Hua26}, let \(\Delta = \Cat_{\mathcal{D}}\) be the \(2\)-category of
+locally small categories having all \(\mathcal{D}'\)-limits and all
+\(\mathcal{D}''\)-colimits, with \(\mathcal{D}\)-functors (functors preserving
+\(\mathcal{D}'\)-limits and \(\mathcal{D}''\)-colimits) as \(1\)-cells and all
+natural transformations as \(2\)-cells; write \(\Hom_{\mathcal{D}}(R,
+\mathcal{C})\) for the hom-category.
+
+\begin{definition}[{\cite[Def.~2.1, p.~3]{Hua26}}]\label{def:H}
+Hypothesis~\(\mathrm{(H)}\) for \(\Delta = \Cat_{\mathcal{D}}\) asserts that
+the following constructions exist in \(\Delta\), each characterised by its
+\(2\)-universal property against every \(\mathcal{C} \in \Delta\):
+\begin{enumerate}[label=(\arabic*)]
+  \item the \emph{envelope} \(j : I \to \widetilde{I}\) of a small category
+  \(I\): restriction along \(j\) is an equivalence
+  \(\Hom_{\mathcal{D}}(\widetilde{I}, \mathcal{C}) \xrightarrow{\sim}
+  \Fun(I, \mathcal{C})\);
+  \item the \emph{localisation} \(R \to R[\Sigma^{-1}]\) at a small set
+  \(\Sigma\) of arrows of \(R\): restriction
+  \(\Hom_{\mathcal{D}}(R[\Sigma^{-1}], \mathcal{C}) \to
+  \Hom_{\mathcal{D}}(R, \mathcal{C})\) is fully faithful, with essential image
+  the \(\mathcal{D}\)-functors inverting \(\Sigma\);
+  \item the \emph{equalisation} of a small set of parallel pairs of arrows of
+  \(R\), defined in the same way;
+  \item the \emph{adjunction of arrows} \(R \to R\langle H \rangle\) for a
+  small set \(H\) of pairs \((a_{h}, b_{h})\) of objects of \(R\):
+  \[
+    \Hom_{\mathcal{D}}(R\langle H \rangle, \mathcal{C}) \simeq
+    \{(\psi, \beta) : \psi \in \Hom_{\mathcal{D}}(R, \mathcal{C}),\
+      \beta_{h} : \psi(a_{h}) \to \psi(b_{h}) \text{ for } h \in H\},
+  \]
+  with morphisms natural transformations \(\psi \to \psi'\) compatible with the
+  \(\beta_{h}\);
+  \item \(2\)-colimits of small chains and \(2\)-pushouts.
+\end{enumerate}
+\end{definition}
+
+\begin{definition}[{\cite[Def.~2.3 and Def.~2.4, p.~4]{Hua26}}]\label{def:basic-G}
+Let \(I\) be a small discrete category, \(R \in \Delta\), and \(i : I \to R\) a
+functor.
+\begin{enumerate}[label=(\alph*)]
+  \item The functor \(i\) is \emph{basic} if there is a sequence
+  \((R_{\alpha})_{\alpha \le \gamma}\) in \(\Delta\) indexed by a small ordinal
+  \(\gamma < \kappa\), with transition \(\mathcal{D}\)-functors
+  \(F_{\alpha,\alpha'} : R_{\alpha} \to R_{\alpha'}\) for \(\alpha \le
+  \alpha' \le \gamma\) (forming a strict or pseudo-functor from the ordinal
+  poset \(\gamma + 1\) into \(\Delta\)), such that:
+  \begin{itemize}
+    \item \(R_{0} = \widetilde{I}\) (with its universal functor \(j : I \to
+    R_{0}\));
+    \item each successor step \(F_{\alpha,\alpha+1} : R_{\alpha} \to
+    R_{\alpha+1}\) is a localisation, an equalisation, or an adjunction of
+    arrows, with small data;
+    \item for every limit ordinal \(\mu \le \gamma\), \(R_{\mu}\) is the
+    \(2\)-colimit in \(\Delta\) of \((R_{\beta})_{\beta < \mu}\) (i.e.,
+    restriction gives an equivalence \(\Hom_{\mathcal{D}}(R_{\mu}, \mathcal{C})
+    \xrightarrow{\sim} \pslim_{\beta < \mu} \Hom_{\mathcal{D}}(R_{\beta},
+    \mathcal{C})\) for every \(\mathcal{C} \in \Delta\));
+    \item there is an equivalence \(\Phi : R_{\gamma} \xrightarrow{\sim} R\) in
+    \(\Delta\) with \(\Phi \circ F_{0,\gamma} \circ j \cong i\).
+  \end{itemize}
+  The category \(R\) is \emph{algebraic} if some functor \(I' \to R\) from a
+  small discrete category \(I'\) is basic. As noted in \cite[p.~11]{Hua26},
+  this definition does not assume hypothesis~\(\mathrm{(H)}\) globally; it asks
+  only that the particular steps appearing in the sequence exist in \(\Delta\).
+  \item The functor \(i : I \to R\) satisfies \emph{condition~\(\mathrm{(G)}\)}
+  if every replete full subcategory \(R' \subseteq R\) containing \(i(I)\) and
+  closed in \(R\) under \(\mathcal{D}'\)-limits and \(\mathcal{D}''\)-colimits
+  is all of \(R\). The \emph{saturation} \((I_{\alpha})\) of \(i\) is the
+  transfinite chain of replete full subcategories of \(R\) with \(I_{0}\) the
+  repletion of \(i(I)\), \(I_{\alpha+1}\) consisting of \(I_{\alpha}\) together
+  with all objects isomorphic to a \(\mathcal{D}'\)-limit or
+  \(\mathcal{D}''\)-colimit of a diagram in \(I_{\alpha}\), and
+  \(I_{\mu} = \bigcup_{\beta < \mu} I_{\beta}\) at limit ordinals \(\mu\).
+\end{enumerate}
+\end{definition}
+
+In \cite[\S~8, p.~12]{Hua26} (recalled in \cite[Problem~7, pp.~4, 7]{Hua26b}),
+Hua states the following open question:
+\begin{quote}
+\emph{Question~8.1 \cite[p.~12]{Hua26}.} Let \(\Delta\) be the \(2\)-category
+of categories with finite limits and all small colimits, with the functors
+preserving them, and no exactness condition. Does \(\mathrm{(G)}\) for some
+small \(I\) imply that \(R\) is algebraic? In particular, \(\{2\} \to
+\Set^{\op}\) satisfies \(\mathrm{(G)}\) in this \(\Delta\), since it does under
+colimits alone: is \(\Set^{\op}\) algebraic in it?
+\end{quote}
+Directly below Question~8.1, Hua notes that for mixed large classes such as
+this one it is not known whether hypothesis~\(\mathrm{(H)}\) holds, since the
+localisations and \(2\)-colimits of chains may fail to be locally small, and
+that the sketch-theoretic proof of \cite[Prop.~7.4, p.~10]{Hua26} does not
+apply because it uses sketches for colimits only.
+
+\subsection{Existing results of ours and opened published literature}
+
+\paragraph{Our existing work.}
+A sweep of our local repositories and prior Hexagon articles found no prior
+result of ours settling or bearing on Question~8.1. The candidate local folders
+flagged by keyword search---our note on strict colimits and truncated spaces
+(\texttt{hexagon:2612.01499v1}), our note on weak and fundamental localizers
+(\texttt{hexagon:2611.01424v2}), and Book~VI, Tome~B on derivators---concern
+homotopy colimits and localizers of small categories, not Grothendieck's
+problem three for mixed large limit--colimit classes.
+
+\paragraph{Published human literature.}
+We record the human sources bearing on Question~8.1 and hypothesis~\(\mathrm{(H)}\),
+using only the closed check-level vocabulary:
+\begin{itemize}
+  \item \emph{Grothendieck's problem three and Hua's results.} Hua
+  \cite{Hua26} (and the survey \cite[Problem~7, pp.~4, 7]{Hua26b}) reconstructs
+  Grothendieck's 1973 Buffalo lectures and proves: basic implies
+  \(\mathrm{(G)}\) for every class \(\mathcal{D}\) without \(\mathrm{(H)}\)
+  (\cite[Thm.~3.2, p.~5]{Hua26}); under \(\mathrm{(H)}\), \(i : I \to R\) is
+  basic iff \(\mathrm{(G)}\) holds and \(R\) is algebraic (\cite[Thm.~4.2,
+  Cor.~4.3, pp.~6--7]{Hua26}); the equivalence holds for every small class
+  \(\mathcal{D}\) (\cite[Thm.~5.1, p.~7]{Hua26}) and for Grothendieck topoi
+  (\cite[Thm.~6.3, p.~9]{Hua26}); and for \(\mathcal{D}\) all small limits (or
+  dually all small colimits), \(\{2\} \to \Set\) satisfies \(\mathrm{(G)}\) in
+  two steps (\cite[Prop.~7.1, Cor.~7.2, pp.~9--10]{Hua26}) while \(\Set^{\op}\)
+  is not algebraic (\cite[Prop.~7.4, Thm.~7.5, pp.~10--11]{Hua26}), with a
+  second counterexample from Ad\'amek--Rosick\'y \cite[Example~6.38]{AR94}
+  (\cite[Cor.~7.8, p.~12]{Hua26}).
+  Check level: \texttt{bears on it (opened at the locator; does not settle it)}.
+
+  \item \emph{Enriched closure, free cocompletions, and limit sketches.} Kelly
+  \cite{Kel82} (opened in the TAC Reprint~10 edition: \S~3.5, pp.~44--46;
+  Thm.~5.35, p.~99; Thm.~5.56, p.~108; Thm.~6.5, p.~117; Thm.~6.11, p.~119;
+  Prop.~6.21, p.~122; Cor.~6.22 and Thm.~6.23, p.~123) establishes transfinite
+  closure bounds, free \(\mathcal{F}\)-cocompletions, and reflectivity of
+  categories of algebras for small sketches in presheaf categories. Hua uses
+  these results in \cite[Prop.~7.4, p.~10]{Hua26} for purely cocomplete
+  categories; we use Thms.~6.5 and~6.11 in ambient ZFC only in
+  Theorem~\ref{thm:envelope} below.
+  Check level: \texttt{bears on it (opened at the locator; does not settle it)}.
+
+  \item \emph{Grothendieck universes and topoi.} SGA~4 \cite{SGA4I} (opened in
+  the French LaTeX source at Exp.~I, App., \S~5) characterizes
+  \(\kappa(\mathcal{U}) = c(\mathcal{U})\) as a strongly inaccessible cardinal;
+  SGA~4 \cite{SGA4IV} (opened at Exp.~IV, \S~1.1.2 and Thm.~1.2) states Giraud's
+  exactness characterization of Grothendieck topoi, explaining why our
+  counterexample leaves Theorem~6.3 of \cite{Hua26} untouched.
+  Check level: \texttt{bears on it (opened at the locator; does not settle it)}.
+
+  \item \emph{Locally presentable categories, \(2\)-monad theory, Boolean
+  algebras, and free bicomplete categories.} Gabriel and Ulmer \cite{GU71} and
+  Ad\'amek and Rosick\'y \cite{AR94} establish Gabriel--Ulmer duality and
+  orthogonality theory for locally presentable categories; Blackwell, Kelly,
+  and Power \cite{BKP89}, Kelly and Lack \cite{KL97,KL00}, and Lack
+  \cite{Lac10} establish \(2\)-monadicity and bicolimits for small classes of
+  limits and colimits; Par\'e \cite{Par74} proves monadicity of the
+  contravariant power-object functor of a topos; Freyd and Kelly \cite{FK72}
+  formulate the orthogonal subcategory problem; Mac~Lane \cite{Mac98} states
+  Freyd's special adjoint functor theorem; Jech \cite{Jec03} develops
+  \(\lambda\)-closed forcing posets, regular open Boolean algebras, and
+  distributivity; Gaifman \cite{Gai64} and Hales \cite{Hal64} prove the
+  non-existence of free complete Boolean algebras; Whitman \cite{Whi41}
+  introduces condition~\(\mathrm{(W)}\) for free lattices and Joyal
+  \cite{Joy95} outlines free bicomplete categories via a categorical analogue
+  of Whitman's condition. None of these sources was opened verbatim at proof
+  steps in this run, and none settles Question~8.1; all proofs in Sections~2--4
+  below are self-contained except for the opened locators in \cite{Hua26},
+  \cite{Kel82}, and \cite{SGA4I}.
+  Check level: \texttt{read for statements and citations, steps not checked}.
+\end{itemize}
+
+\subsection{Summary of results in this note}
+
+\begin{enumerate}[label=(\roman*)]
+  \item \textbf{Question~8.1 refuted in full generality}
+  (Theorem~\ref{thm:main}, Corollary~\ref{cor:q81}): for every pair
+  \(\mathcal{D} = (\mathcal{D}', \mathcal{D}'')\) of classes of small shapes
+  with \(\mathcal{D}'\) arbitrary and \(\mathcal{D}''\) containing all small
+  discrete categories and parallel pairs, \(\Set^{\op}\) is not algebraic in
+  \(\Delta = \Cat_{\mathcal{D}}\) (with no assumption of \(\mathrm{(H)}\)),
+  while \(\{2\} \to \Set^{\op}\) (and \(\emptyset \to \Set^{\op}\) when
+  \(\{0, 1\} \in \mathcal{D}'\)) satisfies \(\mathrm{(G)}\). In particular,
+  both questions in \cite[Question~8.1, p.~12]{Hua26} have answer \emph{no};
+  for bicomplete categories neither \(\Set\) nor \(\Set^{\op}\) is algebraic;
+  and for \(\mathcal{D}' = \emptyset\) this gives a sketch-free re-proof of
+  \cite[Thm.~7.5, p.~10]{Hua26}.
+  Check level: \texttt{refuted here (counterexample with its proof in this note)}.
+
+  \item \textbf{Exact saturation step counts in \(\Cat_{(\mathrm{fin\ lim},\,
+  \mathrm{all\ colim})}\)} (Proposition~\ref{prop:sat-counts}): \(\{2\} \to
+  \Set^{\op}\) saturates in two steps (\(I_{1} \subsetneq I_{2} = \Set^{\op}\),
+  with every finite set in \(I_{1}\) and \(\mathbb{N} \notin I_{1}\)), while
+  \(\emptyset \to \Set^{\op}\) saturates in three steps (\(I_{2} =
+  \FinSet^{\op} \subsetneq I_{3} = \Set^{\op}\)).
+  Check level: \texttt{proved here (complete proof in this note)}.
+
+  \item \textbf{Partial status of hypothesis~\(\mathrm{(H)}\)}
+  (Theorem~\ref{thm:envelope}, Proposition~\ref{prop:loc-refl},
+  Remark~\ref{rem:H-open}): clause~(1) of \(\mathrm{(H)}\) (existence and local
+  smallness of free \(\mathcal{D}\)-envelopes \(\widetilde{I}\)) holds
+  unconditionally for every class \(\mathcal{D}\) and every small category
+  \(I\); in \(\Delta_{\mathrm{coc}} = \Cat_{(\emptyset, \mathrm{all\ colim})}\),
+  existence of a localisation \(R[\sigma^{-1}]\) for a co-well-powered
+  small-generated \(R\) implies reflectivity of \(\sigma^{\perp} \subseteq R\);
+  clauses~(2)--(5) of \(\mathrm{(H)}\) in \(\Cat_{(\mathrm{fin\ lim},\,
+  \mathrm{all\ colim})}\) remain open with the exact cut-elimination
+  obstruction stated.
+  Check levels: Theorem~\ref{thm:envelope} and Proposition~\ref{prop:loc-refl},
+  \texttt{proved here (complete proof in this note)}; clauses~(2)--(5) of
+  \(\mathrm{(H)}\), \texttt{open (the obstruction stated exactly)}.
+\end{enumerate}
+
+\section{Boolean-algebra sheaves and the comma category \texorpdfstring{\(\mathcal{K}_{\lambda}\)}{K\_lambda}}\label{sec:boolean}
+
+We assemble four self-contained ingredients for any small infinite regular
+cardinal \(\lambda < \kappa\): a \((<\lambda, \infty)\)-distributive,
+non-\((\lambda, 2)\)-distributive complete Boolean algebra \(B_{\lambda}\);
+the limit and colimit preservation properties of the constant sheaf functor
+\(\Delta_{B_{\lambda}} : \Set \to \Sh(B_{\lambda})\); a non-existence theorem
+for continuous functors \(\Set \to \Sh(B_{\lambda})\) matching
+\(\Delta_{B_{\lambda}}\) on \(\{\emptyset, 1, 2\}\); and the comma category
+\(\mathcal{K}_{\lambda} = (\Delta_{B_{\lambda}} \downarrow
+\id_{\Sh(B_{\lambda})})\). The Boolean algebra construction uses standard
+methods of Cohen forcing and regular open completions \cite{Jec03}, written out
+in full so that no external theorem on forcing is invoked.
+
+\subsection{The complete Boolean algebra \texorpdfstring{\(B_{\lambda}\)}{B\_lambda}}
+
+Let \(\lambda\) be an infinite regular cardinal with \(\lambda < \kappa\).
+Define the poset \(P_{\lambda} = \Fn(\lambda, 2, \lambda)\) to consist of all
+partial functions \(p : \dom(p) \to \{0, 1\}\) with \(\dom(p) \subseteq
+\lambda\) and \(|\dom(p)| < \lambda\), ordered by reverse inclusion:
+\(q \le p\) iff \(p \subseteq q\) (i.e., \(\dom(p) \subseteq \dom(q)\) and
+\(q|_{\dom(p)} = p\)). Notice that \(\emptyset \in P_{\lambda}\) is the
+greatest element. For any subset \(S \subseteq P_{\lambda}\), set
+\[
+  S^{\perp} := \{p \in P_{\lambda} : \forall q \le p,\ q \notin S\}.
+\]
+A subset \(U \subseteq P_{\lambda}\) is \emph{downward-closed} if \(p \in U\)
+and \(q \le p\) imply \(q \in U\), and \emph{regular open} if it is
+downward-closed and \(U^{\perp\perp} = U\). Write \(B_{\lambda} =
+\RO(P_{\lambda})\) for the set of regular open subsets of \(P_{\lambda}\),
+ordered by inclusion.
+
+\begin{lemma}\label{lem:B-lambda}
+Let \(\lambda < \kappa\) be an infinite regular cardinal.
+\begin{enumerate}[label=(\alph*)]
+  \item \(B_{\lambda}\) is a non-trivial \(\mathcal{U}\)-small complete Boolean
+  algebra with \(0 = \emptyset\), \(1 = P_{\lambda}\), \(\neg U = U^{\perp}\),
+  \(\bigwedge_{i \in J} U_{i} = \bigcap_{i \in J} U_{i}\), and
+  \(\bigvee_{i \in J} U_{i} = (\bigcup_{i \in J} U_{i})^{\perp\perp}\).
+  \item \(B_{\lambda}\) is \((<\lambda, \infty)\)-distributive: for every
+  nonempty set \(J\) with \(|J| < \lambda\), every family of sets
+  \((X_{j})_{j \in J}\), every \(c \in B_{\lambda}\), and every collection
+  \((a_{j,x})_{j \in J,\, x \in X_{j}}\) in \(B_{\lambda}\) satisfying
+  \(\bigvee_{x \in X_{j}} a_{j,x} = c\) for all \(j \in J\),
+  \[
+    c = \bigvee_{f \in \prod_{j \in J} X_{j}} \bigwedge_{j \in J} a_{j, f(j)}.
+  \]
+  \item \(B_{\lambda}\) is not \((\lambda, 2)\)-distributive: for each
+  \(\alpha < \lambda\) and \(\varepsilon \in \{0, 1\}\), the set
+  \(b_{\alpha,\varepsilon} := \{p \in P_{\lambda} : \alpha \in \dom(p)
+  \text{ and } p(\alpha) = \varepsilon\}\) lies in \(B_{\lambda}\) and
+  satisfies \(b_{\alpha, 0} \wedge b_{\alpha, 1} = 0\), \(b_{\alpha, 0} \vee
+  b_{\alpha, 1} = 1\), and
+  \[
+    \bigwedge_{\alpha < \lambda} b_{\alpha, f(\alpha)} = 0
+    \qquad \text{for every } f : \lambda \to \{0, 1\}.
+  \]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) Each \(p \in P_{\lambda}\) is a subset of \(\lambda \times \{0, 1\}\), so
+\(|P_{\lambda}| \le 2^{\lambda} < \kappa\) and \(|B_{\lambda}| \le
+2^{|P_{\lambda}|} \le 2^{2^{\lambda}} < \kappa\) by property~\((FI)\) of the
+strongly inaccessible cardinal \(\kappa\) \cite[Exp.~I, App., \S~5]{SGA4I}. Since
+\(\emptyset \in P_{\lambda}\), we have \(0 = \emptyset \ne P_{\lambda} = 1\).
+
+For any \(S \subseteq P_{\lambda}\), \(S^{\perp}\) is downward-closed, \(S
+\subseteq S^{\perp\perp}\), \(S_{1} \subseteq S_{2}\) implies \(S_{2}^{\perp}
+\subseteq S_{1}^{\perp}\), and hence \(S^{\perp\perp\perp} = S^{\perp}\).
+Notice that for downward-closed \(S\), \(p \in S^{\perp\perp}\) holds iff
+for every \(r \le p\) there exists \(q \le r\) in \(S\). If \(U_{i} \in
+B_{\lambda}\) (\(i \in J\)) and \(U = \bigcap_{i \in J} U_{i}\), then \(U\) is
+downward-closed and \(U \subseteq U^{\perp\perp} \subseteq U_{i}^{\perp\perp}
+= U_{i}\) for all \(i\), so \(U = U^{\perp\perp} \in B_{\lambda}\); thus
+\(\bigcap_{i \in J} U_{i}\) is the infimum in \(B_{\lambda}\). For joins, if
+\(V \in B_{\lambda}\) contains \(\bigcup_{i \in J} U_{i}\), then
+\((\bigcup_{i \in J} U_{i})^{\perp\perp} \subseteq V^{\perp\perp} = V\), so
+\((\bigcup_{i \in J} U_{i})^{\perp\perp}\) is the supremum in \(B_{\lambda}\).
+For complements, \(U \cap U^{\perp} = \emptyset\) immediately, while for any
+\(p \in P_{\lambda}\), either \(p \in U^{\perp}\) or there exists \(q \le p\)
+in \(U\), so \((U \cup U^{\perp})^{\perp\perp} = P_{\lambda}\). Finally, for
+any \(U \in B_{\lambda}\) and any family \((V_{i})_{i \in J}\) in
+\(B_{\lambda}\), we verify infinite distributivity
+\(U \cap (\bigcup_{i} V_{i})^{\perp\perp} = (\bigcup_{i} (U \cap
+V_{i}))^{\perp\perp}\): the inclusion \(\supseteq\) is immediate; conversely,
+if \(p \in U \cap (\bigcup_{i} V_{i})^{\perp\perp}\) and \(r \le p\), then
+\(r \in U\) (as \(U\) is downward-closed) and there exists \(q \le r\) in
+\(\bigcup_{i} V_{i}\), whence \(q \in \bigcup_{i} (U \cap V_{i})\). Thus
+\(B_{\lambda}\) is a complete Boolean algebra.
+
+(b) We may index \(J\) as a nonzero ordinal \(\mu < \lambda\). Clearly the
+right-hand side is contained in \(c\). For the reverse inclusion, let \(p \in
+c\). For each \(\xi < \mu\), set \(D_{\xi} := \bigcup_{x \in X_{\xi}}
+a_{\xi, x}\); since \(D_{\xi}\) is downward-closed and
+\(D_{\xi}^{\perp\perp} = \bigvee_{x \in X_{\xi}} a_{\xi, x} = c\), every
+element of \(c\) has an extension in \(D_{\xi}\). Construct by transfinite
+recursion a descending sequence \((p_{\xi})_{\xi \le \mu}\) in \(c\) and a
+function \(f \in \prod_{\xi < \mu} X_{\xi}\) as follows: set \(p_{0} = p\);
+given \(p_{\xi} \in c\), choose \(p_{\xi+1} \le p_{\xi}\) with \(p_{\xi+1}
+\in D_{\xi}\) and pick \(f(\xi) \in X_{\xi}\) such that \(p_{\xi+1} \in
+a_{\xi, f(\xi)}\); at a limit ordinal \(\delta \le \mu\), set \(p_{\delta} :=
+\bigcup_{\xi < \delta} p_{\xi}\). Since \((p_{\xi})_{\xi < \delta}\) is an
+increasing chain of partial functions of length \(\delta \le \mu < \lambda\),
+\(p_{\delta}\) is a partial function with \(|\dom(p_{\delta})| =
+|\bigcup_{\xi < \delta} \dom(p_{\xi})| < \lambda\) by regularity of
+\(\lambda\), so \(p_{\delta} \in P_{\lambda}\), \(p_{\delta} \le p_{\xi}\)
+for all \(\xi < \delta\), and \(p_{\delta} \in c\) since \(c\) is
+downward-closed. At \(\xi = \mu\), the condition \(q := p_{\mu} \le p\)
+satisfies \(q \le p_{\xi+1} \in a_{\xi, f(\xi)}\) for every \(\xi < \mu\), so
+\(q \in \bigcap_{\xi < \mu} a_{\xi, f(\xi)}\). Since every \(p \in c\) has an
+extension in \(\bigcup_{f} \bigcap_{\xi < \mu} a_{\xi, f(\xi)}\), we obtain
+\(c \subseteq (\bigcup_{f} \bigwedge_{\xi < \mu} a_{\xi, f(\xi)})^{\perp\perp}
+= \bigvee_{f} \bigwedge_{\xi < \mu} a_{\xi, f(\xi)}\).
+
+(c) Fix \(\alpha < \lambda\) and \(\varepsilon \in \{0, 1\}\). The set
+\(b_{\alpha,\varepsilon}\) is downward-closed. If \(p \notin
+b_{\alpha,\varepsilon}\), then either \(\alpha \in \dom(p)\) with \(p(\alpha)
+= 1 - \varepsilon\) (so \(p \in b_{\alpha,\varepsilon}^{\perp}\)), or
+\(\alpha \notin \dom(p)\), in which case \(r := p \cup \{(\alpha,
+1 - \varepsilon)\} \in P_{\lambda}\) (as \(|\dom(r)| = |\dom(p)| + 1 <
+\lambda\) because \(\lambda \ge \aleph_{0}\)) satisfies \(r \le p\) and
+\(r \in b_{\alpha,\varepsilon}^{\perp}\); in either case \(p \notin
+b_{\alpha,\varepsilon}^{\perp\perp}\). Hence \(b_{\alpha,\varepsilon} \in
+B_{\lambda}\). Clearly \(b_{\alpha, 0} \cap b_{\alpha, 1} = \emptyset\).
+Given any \(p \in P_{\lambda}\), either \(\alpha \in \dom(p)\) (so \(p \in
+b_{\alpha, 0} \cup b_{\alpha, 1}\)) or \(p \cup \{(\alpha, 0)\} \le p\) lies
+in \(b_{\alpha, 0}\), whence \(b_{\alpha, 0} \vee b_{\alpha, 1} =
+(b_{\alpha, 0} \cup b_{\alpha, 1})^{\perp\perp} = P_{\lambda} = 1\).
+Finally, for any \(f : \lambda \to \{0, 1\}\), an element \(p \in
+\bigcap_{\alpha < \lambda} b_{\alpha, f(\alpha)}\) would have \(\dom(p) =
+\lambda\), impossible since \(|\dom(p)| < \lambda\); thus
+\(\bigwedge_{\alpha < \lambda} b_{\alpha, f(\alpha)} = \emptyset = 0\).
+\end{proof}
+
+\subsection{Sheaves on a complete Boolean algebra and \texorpdfstring{\(\Delta_{B}\)}{Delta\_B}}
+
+Let \(B\) be any \(\mathcal{U}\)-small complete Boolean algebra, viewed as a
+poset category. A \emph{sheaf on \(B\)} is a functor \(F : B^{\op} \to \Set\)
+such that whenever \(b = \bigvee_{i \in I} b_{i}\) in \(B\) and
+\((s_{i} \in F(b_{i}))_{i \in I}\) is a compatible family (meaning
+\(s_{i}|_{b_{i} \wedge b_{j}} = s_{j}|_{b_{i} \wedge b_{j}}\) for all \(i, j
+\in I\)), there exists a unique \(s \in F(b)\) with \(s|_{b_{i}} = s_{i}\) for
+all \(i \in I\). (Taking \(I = \emptyset\) gives \(F(0) \cong \{*\}\).) Let
+\(\Sh(B)\) denote the full subcategory of \([B^{\op}, \Set]\) on sheaves on
+\(B\). Since \(B\) is \(\mathcal{U}\)-small, \(\Sh(B)\) is locally
+\(\mathcal{U}\)-small, complete, and cocomplete (a Grothendieck topos
+\cite[Exp.~IV, Thm.~1.2]{SGA4IV}); all small limits in \(\Sh(B)\) are computed
+pointwise in \(\Set\).
+
+For any set \(X \in \Set\), define \(\Delta_{B}(X) : B^{\op} \to \Set\) by
+\[
+  \Delta_{B}(X)(b) :=
+  \Bigl\{(a_{x})_{x \in X} \in B^{X} :
+    \bigvee_{x \in X} a_{x} = b,\ \text{and }
+    a_{x} \wedge a_{y} = 0 \text{ for all } x \ne y \text{ in } X\Bigr\},
+\]
+with restriction along \(b' \le b\) sending \((a_{x})_{x \in X}\) to
+\((a_{x} \wedge b')_{x \in X}\). For a map \(f : X \to Y\) in \(\Set\), define
+\(\Delta_{B}(f)_{b} : \Delta_{B}(X)(b) \to \Delta_{B}(Y)(b)\) by
+\[
+  \Delta_{B}(f)_{b}((a_{x})_{x \in X}) :=
+  \Bigl(\bigvee_{x \in f^{-1}(y)} a_{x}\Bigr)_{y \in Y}.
+\]
+
+\begin{lemma}\label{lem:Delta-B}
+Let \(B\) be a \(\mathcal{U}\)-small complete Boolean algebra.
+\begin{enumerate}[label=(\alph*)]
+  \item For every \(X \in \Set\), \(\Delta_{B}(X)\) is a sheaf on \(B\), and
+  \(\Delta_{B} : \Set \to \Sh(B)\) is left adjoint to the global-sections
+  functor \(\Gamma : \Sh(B) \to \Set\), \(\Gamma(F) = F(1)\). In particular,
+  \(\Delta_{B}\) preserves all small colimits.
+  \item \(\Delta_{B}\) preserves all equalizers and the terminal object.
+  \item If \(B\) is \((<\lambda, \infty)\)-distributive for an infinite
+  regular cardinal \(\lambda < \kappa\), then \(\Delta_{B}\) preserves all
+  \(\lambda\)-small products and therefore all \(\lambda\)-small limits.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) Infinite distributivity \(c \wedge \bigvee_{i} d_{i} = \bigvee_{i} (c
+\wedge d_{i})\) holds in every complete Boolean algebra (since \(c \wedge -\)
+has right adjoint \((\neg c) \vee -\)). From this, restriction maps
+\(\Delta_{B}(X)(b)\) into \(\Delta_{B}(X)(b')\), and \(\Delta_{B}(f)\) is a
+well-defined natural transformation making \(\Delta_{B}\) a functor. To check
+the sheaf axiom, let \(b = \bigvee_{i \in I} b_{i}\) and let
+\((a^{(i)}_{x})_{x \in X} \in \Delta_{B}(X)(b_{i})\) be compatible, so
+\(a^{(i)}_{x} \wedge b_{j} = a^{(i)}_{x} \wedge b_{i} \wedge b_{j} =
+a^{(j)}_{x} \wedge b_{i}\) for all \(i, j, x\). Setting \(a_{x} := \bigvee_{i
+\in I} a^{(i)}_{x}\) gives \(a_{x} \wedge b_{j} = \bigvee_{i} (a^{(i)}_{x}
+\wedge b_{j}) = \bigvee_{i} (a^{(j)}_{x} \wedge b_{i}) = a^{(j)}_{x} \wedge b =
+a^{(j)}_{x}\). For \(x \ne y\), \(a^{(i)}_{x} \wedge a^{(j)}_{y} = (a^{(i)}_{x}
+\wedge b_{j}) \wedge (a^{(j)}_{y} \wedge b_{i}) = a^{(j)}_{x} \wedge
+a^{(j)}_{y} \wedge b_{i} = 0\), so \(a_{x} \wedge a_{y} = 0\), and
+\(\bigvee_{x} a_{x} = \bigvee_{i} \bigvee_{x} a^{(i)}_{x} = \bigvee_{i} b_{i} =
+b\). Any other amalgamation \((a'_{x})\) satisfies \(a'_{x} = a'_{x} \wedge b =
+\bigvee_{i} (a'_{x} \wedge b_{i}) = \bigvee_{i} a^{(i)}_{x} = a_{x}\).
+
+For the adjunction \(\Delta_{B} \dashv \Gamma\), given \(\varphi : X \to
+F(1)\), define \(\widetilde{\varphi}_{b} : \Delta_{B}(X)(b) \to F(b)\) by
+sending \((a_{x})_{x \in X}\) to the unique amalgamation in \(F(b)\) of the
+sections \(\varphi(x)|_{a_{x}} \in F(a_{x})\) over the cover \(b = \bigvee_{x
+\in X} a_{x}\) (compatible because \(a_{x} \wedge a_{y} = 0\) for \(x \ne y\)
+and \(F(0) = \{*\}\)). Conversely, given \(\psi : \Delta_{B}(X) \to F\), define
+\(\varphi(x) := \psi_{1}(e_{x}) \in F(1)\), where \(e_{x} \in
+\Delta_{B}(X)(1)\) has \((e_{x})_{x} = 1\) and \((e_{x})_{y} = 0\) for \(y \ne
+x\). Clearly \(\widetilde{\varphi}_{1}(e_{x}) = \varphi(x)\). Conversely, for
+any \((a_{x}) \in \Delta_{B}(X)(b)\) and any \(y \in X\), we have
+\((a_{x})|_{a_{y}} = e_{y}|_{a_{y}}\), so \(\psi_{b}((a_{x}))|_{a_{y}} =
+\psi_{a_{y}}(e_{y}|_{a_{y}}) = \varphi(y)|_{a_{y}}\); by uniqueness of
+amalgamation, \(\psi_{b}((a_{x})) = \widetilde{\varphi}_{b}((a_{x}))\). Naturality
+in \(X\) and \(F\) is immediate. Hence \(\Delta_{B} \dashv \Gamma\), so
+\(\Delta_{B}\) preserves all small colimits.
+
+(b) For the terminal set \(1 = \{*\}\), \(\Delta_{B}(1)(b) = \{b\}\) is a
+singleton for every \(b \in B\), so \(\Delta_{B}(1)\) is terminal in
+\(\Sh(B)\). Let \(f, g : X \rightrightarrows Y\) in \(\Set\) with equalizer
+\(E = \{x \in X : f(x) = g(x)\} \hookrightarrow X\). A partition
+\((a_{x})_{x \in X} \in \Delta_{B}(X)(b)\) satisfies
+\(\Delta_{B}(f)_{b}((a_{x})) = \Delta_{B}(g)_{b}((a_{x}))\) iff
+\(\bigvee_{f(x) = y} a_{x} = \bigvee_{g(x) = y} a_{x}\) for every \(y \in Y\).
+If this holds and \(x_{0} \in X \setminus E\), set \(y = f(x_{0}) \ne
+g(x_{0})\); meeting both sides with \(a_{x_{0}}\) gives
+\(a_{x_{0}} = \bigvee_{g(x) = y} (a_{x} \wedge a_{x_{0}}) = 0\), because
+\(g(x) = y\) implies \(x \ne x_{0}\). Conversely, if \(a_{x} = 0\) for all
+\(x \notin E\), then \(\Delta_{B}(f)_{b}((a_{x})) = \Delta_{B}(g)_{b}((a_{x}))\).
+Thus \(\Delta_{B}(E)(b)\) maps bijectively onto the equalizer of
+\(\Delta_{B}(f)_{b}\) and \(\Delta_{B}(g)_{b}\) for every \(b \in B\).
+
+(c) Let \(J\) be a set with \(|J| < \lambda\) and \((X_{j})_{j \in J}\) a
+family of sets. If \(J = \emptyset\), the product is \(1\), already covered
+by~(b). Suppose \(J \ne \emptyset\). If \(b = 0\), both sides below are
+singletons; if \(b > 0\) and some \(X_{j_{0}} = \emptyset\), both sides are
+empty. Otherwise, for each \(b \in B\), the canonical map
+\[
+  \theta_{b} : \Delta_{B}\Bigl(\prod_{j \in J} X_{j}\Bigr)(b)
+  \longrightarrow \prod_{j \in J} \Delta_{B}(X_{j})(b),
+  \qquad
+  (c_{f})_{f \in \prod_{j} X_{j}} \longmapsto
+  \Bigl(\Bigl(\bigvee_{f(j) = x} c_{f}\Bigr)_{x \in X_{j}}\Bigr)_{j \in J}
+\]
+is injective: if \(\theta_{b}((c_{f})) = ((a_{j,x})_{x \in X_{j}})_{j \in J}\),
+then for every \(f \in \prod_{j} X_{j}\) we have \(c_{f} \le \bigwedge_{j \in J}
+a_{j, f(j)}\), while for every \(g \ne f\) there is \(j \in J\) with \(g(j) \ne
+f(j)\), whence \(c_{g} \wedge a_{j, f(j)} = \bigvee_{h(j) = f(j)} (c_{g} \wedge
+c_{h}) = 0\) and thus \(c_{g} \wedge \bigwedge_{j} a_{j, f(j)} = 0\). Taking
+the join over all \(g\) yields \(\bigwedge_{j} a_{j, f(j)} = (\bigvee_{g}
+c_{g}) \wedge \bigwedge_{j} a_{j, f(j)} = c_{f}\). For surjectivity, given
+\(((a_{j,x})_{x \in X_{j}})_{j \in J} \in \prod_{j} \Delta_{B}(X_{j})(b)\),
+set \(c_{f} := \bigwedge_{j \in J} a_{j, f(j)}\). For \(f \ne g\), picking \(j\)
+with \(f(j) \ne g(j)\) gives \(c_{f} \wedge c_{g} \le a_{j, f(j)} \wedge
+a_{j, g(j)} = 0\). By \((<\lambda, \infty)\)-distributivity of \(B\),
+\(\bigvee_{f} c_{f} = b\), so \((c_{f}) \in \Delta_{B}(\prod_{j} X_{j})(b)\).
+For any \(j \in J\) and \(y \in X_{j}\), write \(d_{y} := \bigvee_{f(j) = y}
+c_{f} \le a_{j, y}\); then \(\bigvee_{y' \in X_{j}} d_{y'} = \bigvee_{f} c_{f}
+= b = \bigvee_{y' \in X_{j}} a_{j, y'}\), and for \(y' \ne y\) we have
+\(d_{y'} \wedge a_{j, y} \le a_{j, y'} \wedge a_{j, y} = 0\), so meeting with
+\(a_{j, y}\) gives \(a_{j, y} = d_{y}\). Hence \(\theta_{b}((c_{f})) =
+((a_{j,x}))\), proving that \(\theta\) is an isomorphism. Every
+\(\lambda\)-small limit (over a category \(K\) with \(|\Ob(K)| + |\Mor(K)| <
+\lambda\)) is canonically an equalizer of two maps between \(\lambda\)-small
+products, so \(\Delta_{B}\) preserves all \(\lambda\)-small limits.
+\end{proof}
+
+\subsection{Non-existence of continuous functors matching \texorpdfstring{\(\Delta_{B}\)}{Delta\_B} on \texorpdfstring{\(\{\emptyset, 1, 2\}\)}{\{empty, 1, 2\}}}
+
+Let \(2 = \{0, 1\}\) with point maps \(i_{0}, i_{1} : 1 \rightrightarrows 2\)
+picking \(0\) and \(1\), and swap \(\tau : 2 \to 2\) exchanging \(0\) and \(1\).
+Note that in \(\Sh(B)\), \(\Delta_{B}(\emptyset)(b) = \emptyset\) for \(b > 0\)
+and \(\{*\}\) for \(b = 0\), while \(\Delta_{B}(2)(b) = \{(a_{0}, a_{1}) \in
+B^{2} : a_{0} \wedge a_{1} = 0,\, a_{0} \vee a_{1} = b\}\), with
+\(\Delta_{B}(i_{0})_{b}(*) = (b, 0)\), \(\Delta_{B}(i_{1})_{b}(*) = (0, b)\),
+and \(\Delta_{B}(\tau)_{b}(a_{0}, a_{1}) = (a_{1}, a_{0})\).
+
+\begin{proposition}\label{prop:no-go}
+Let \(\lambda < \kappa\) be an infinite cardinal, and let \(B\) be a
+\(\mathcal{U}\)-small complete Boolean algebra that is not
+\((\lambda, 2)\)-distributive: there exist elements
+\((b_{\alpha, 0}, b_{\alpha, 1})_{\alpha < \lambda}\) in \(B\) with
+\(b_{\alpha, 0} \wedge b_{\alpha, 1} = 0\) and \(b_{\alpha, 0} \vee
+b_{\alpha, 1} = 1\) for all \(\alpha < \lambda\), such that
+\(\bigvee_{f \in 2^{\lambda}} \bigwedge_{\alpha < \lambda}
+b_{\alpha, f(\alpha)} < 1\). Then there is no functor
+\(G : \Set \to \Sh(B)\) that preserves all small products and equalizers and
+admits isomorphisms \(\beta_{X} : \Delta_{B}(X) \xrightarrow{\sim} G(X)\) for
+\(X \in \{\emptyset, 1, 2\}\) natural in all maps among \(\emptyset, 1, 2\).
+\end{proposition}
+
+\begin{proof}
+Suppose for contradiction that such a functor \(G\) and natural isomorphisms
+\(\beta_{\emptyset}, \beta_{1}, \beta_{2}\) exist. Identify \(G(\emptyset)\),
+\(G(1)\), and \(G(2)\) with \(\Delta_{B}(\emptyset)\), \(\Delta_{B}(1)\), and
+\(\Delta_{B}(2)\) along \(\beta_{\emptyset}, \beta_{1}, \beta_{2}\); by
+naturality, \(G(i_{0}) = \Delta_{B}(i_{0})\), \(G(i_{1}) = \Delta_{B}(i_{1})\),
+and \(G(\tau) = \Delta_{B}(\tau)\).
+
+Let \(X = 2^{\lambda} = \prod_{\alpha < \lambda} 2\) with projections
+\(\pi_{\alpha} : X \to 2\). Since \(G\) preserves \(\lambda\)-fold products and
+products in \(\Sh(B)\) are computed pointwise, we may identify \(G(X)\) with
+\(\prod_{\alpha < \lambda} \Delta_{B}(2)\) so that \(G(\pi_{\alpha})\) is the
+\(\alpha\)-th projection. Consider the global section
+\[
+  s := \bigl((b_{\alpha, 0}, b_{\alpha, 1})\bigr)_{\alpha < \lambda}
+  \in \prod_{\alpha < \lambda} \Delta_{B}(2)(1) = G(X)(1).
+\]
+For every subset \(A \subseteq X\), let \(\iota_{A} : A \hookrightarrow X\) be
+the inclusion and \(\chi_{A} : X \to 2\) its characteristic function
+(\(\chi_{A}(x) = 1\) iff \(x \in A\)). Evaluating \(G(\chi_{A})_{1}\) on \(s\)
+yields a pair \(G(\chi_{A})_{1}(s) = (u_{0}(A), u_{1}(A)) \in \Delta_{B}(2)(1)\),
+so \(u_{0}(A) = \neg u_{1}(A)\). Define \(u(A) := u_{1}(A) \in B\).
+
+We verify four properties of \(u : \mathcal{P}(X) \to B\):
+\begin{enumerate}[label=(\arabic*)]
+  \item \emph{Lifting criterion.} For any \(A \subseteq X\), writing
+  \(!_{X} : X \to 1\) for the unique map, the diagram
+  \(A \xrightarrow{\iota_{A}} X \rightrightarrows 2\) with parallel arrows
+  \(\chi_{A}\) and \(i_{1} \circ !_{X}\) is an equalizer in \(\Set\). Since
+  \(G\) preserves equalizers and equalizers in \(\Sh(B)\) are computed
+  pointwise, \(G(\iota_{A})_{b} : G(A)(b) \to G(X)(b)\) identifies \(G(A)(b)\)
+  with \(\{t \in G(X)(b) : G(\chi_{A})_{b}(t) = (0, b)\}\) for every \(b \in
+  B\). For \(t = s|_{b}\), we have
+  \(G(\chi_{A})_{b}(s|_{b}) = (u_{0}(A) \wedge b,\, u_{1}(A) \wedge b)\), which
+  equals \((0, b)\) iff \(b \le u_{1}(A) = u(A)\). Thus \(s|_{b}\) lies in the
+  image of \(G(\iota_{A})_{b}\) iff \(b \le u(A)\).
+  \item \emph{Empty set and complements.} For \(A = \emptyset\),
+  \(G(\emptyset)(b) = \Delta_{B}(\emptyset)(b)\) is nonempty iff \(b = 0\); by
+  (1), \(b \le u(\emptyset)\) iff \(b = 0\), so \(u(\emptyset) = 0\). For any
+  \(A \subseteq X\), \(\chi_{X \setminus A} = \tau \circ \chi_{A}\), so
+  \(G(\chi_{X \setminus A})_{1}(s) = \Delta_{B}(\tau)_{1}(u_{0}(A),
+  u_{1}(A)) = (u_{1}(A), u_{0}(A))\), giving \(u(X \setminus A) = u_{0}(A) =
+  \neg u(A)\).
+  \item \emph{Small intersections.} Let \((A_{j})_{j \in J}\) be any small
+  family of subsets of \(X\) and \(A = \bigcap_{j \in J} A_{j}\). Define
+  \(h_{1}, h_{2} : X \rightrightarrows 2^{J}\) by \(\pi_{j} \circ h_{1} =
+  \chi_{A_{j}}\) and \(\pi_{j} \circ h_{2} = i_{1} \circ !_{X}\) for all \(j
+  \in J\). Then \(A \xrightarrow{\iota_{A}} X \rightrightarrows 2^{J}\) is an
+  equalizer in \(\Set\). Since \(G\) preserves \(J\)-fold products and
+  equalizers, for every \(b \in B\) the section \(s|_{b}\) lies in the image of
+  \(G(\iota_{A})_{b}\) iff \(G(h_{1})_{b}(s|_{b}) = G(h_{2})_{b}(s|_{b})\), iff
+  \(G(\chi_{A_{j}})_{b}(s|_{b}) = (0, b)\) for every \(j \in J\), iff \(b \le
+  u(A_{j})\) for every \(j \in J\), iff \(b \le \bigwedge_{j \in J} u(A_{j})\).
+  Combining this with~(1) shows \(b \le u(A) \iff b \le \bigwedge_{j \in J}
+  u(A_{j})\) for all \(b \in B\), hence \(u(\bigcap_{j \in J} A_{j}) =
+  \bigwedge_{j \in J} u(A_{j})\).
+  \item \emph{Cylinders and singletons.} For each \(\alpha < \lambda\), let
+  \(C_{\alpha, 1} = \{x \in X : x(\alpha) = 1\}\) and \(C_{\alpha, 0} = X
+  \setminus C_{\alpha, 1}\). Since \(\chi_{C_{\alpha, 1}} = \pi_{\alpha}\),
+  we have \(G(\chi_{C_{\alpha, 1}})_{1}(s) = G(\pi_{\alpha})_{1}(s) =
+  (b_{\alpha, 0}, b_{\alpha, 1})\), so \(u(C_{\alpha, 1}) = b_{\alpha, 1}\)
+  and \(u(C_{\alpha, 0}) = \neg b_{\alpha, 1} = b_{\alpha, 0}\). For every
+  \(f \in 2^{\lambda}\), \(\{f\} = \bigcap_{\alpha < \lambda}
+  C_{\alpha, f(\alpha)}\), so (3) gives
+  \(u(\{f\}) = \bigwedge_{\alpha < \lambda} b_{\alpha, f(\alpha)}\).
+\end{enumerate}
+Finally, \(\emptyset = \bigcap_{f \in 2^{\lambda}} (X \setminus \{f\})\) is a
+small intersection (as \(|2^{\lambda}| = 2^{\lambda} < \kappa\)), so (2), (3),
+and (4) yield
+\[
+  0 = u(\emptyset) = \bigwedge_{f \in 2^{\lambda}} u(X \setminus \{f\})
+    = \bigwedge_{f \in 2^{\lambda}} \neg u(\{f\})
+    = \neg \Bigl(\bigvee_{f \in 2^{\lambda}} \bigwedge_{\alpha < \lambda}
+      b_{\alpha, f(\alpha)}\Bigr).
+\]
+Taking complements gives \(\bigvee_{f \in 2^{\lambda}}
+\bigwedge_{\alpha < \lambda} b_{\alpha, f(\alpha)} = 1\), contradicting the
+hypothesis on \(B\).
+\end{proof}
+
+\subsection{The comma category \texorpdfstring{\(\mathcal{K}_{\lambda}\)}{K\_lambda}}
+
+For an infinite regular cardinal \(\lambda < \kappa\), let \(B_{\lambda} =
+\RO(\Fn(\lambda, 2, \lambda))\) be the complete Boolean algebra of
+Lemma~\ref{lem:B-lambda} and define the comma category
+\[
+  \mathcal{K}_{\lambda} := (\Delta_{B_{\lambda}} \downarrow
+  \id_{\Sh(B_{\lambda})}).
+\]
+Explicitly, an object of \(\mathcal{K}_{\lambda}\) is a triple \((X, E,
+\alpha)\) with \(X \in \Set\), \(E \in \Sh(B_{\lambda})\), and \(\alpha :
+\Delta_{B_{\lambda}}(X) \to E\) a morphism in \(\Sh(B_{\lambda})\); a morphism
+\((f, g) : (X, E, \alpha) \to (X', E', \alpha')\) consists of \(f : X \to X'\)
+in \(\Set\) and \(g : E \to E'\) in \(\Sh(B_{\lambda})\) satisfying
+\(g \circ \alpha = \alpha' \circ \Delta_{B_{\lambda}}(f)\). Write
+\(p_{1} : \mathcal{K}_{\lambda} \to \Set\) and
+\(p_{2} : \mathcal{K}_{\lambda} \to \Sh(B_{\lambda})\) for the two projection
+functors, and let \(\mathcal{K}_{\lambda}^{\mathrm{iso}} \subseteq
+\mathcal{K}_{\lambda}\) be the full subcategory of triples \((X, E, \alpha)\)
+for which \(\alpha\) is an isomorphism in \(\Sh(B_{\lambda})\).
+
+\begin{lemma}\label{lem:comma}
+Let \(\lambda < \kappa\) be an infinite regular cardinal.
+\begin{enumerate}[label=(\alph*)]
+  \item \(\mathcal{K}_{\lambda}\) is locally \(\mathcal{U}\)-small, complete,
+  and cocomplete; all small limits and all small colimits in
+  \(\mathcal{K}_{\lambda}\) are computed componentwise in \(\Set\) and
+  \(\Sh(B_{\lambda})\), and both \(p_{1}\) and \(p_{2}\) preserve all small
+  limits and all small colimits.
+  \item The full subcategory \(\mathcal{K}_{\lambda}^{\mathrm{iso}} \subseteq
+  \mathcal{K}_{\lambda}\) is replete and closed in \(\mathcal{K}_{\lambda}\)
+  under all small colimits and all \(\lambda\)-small limits.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) Local \(\mathcal{U}\)-smallness is immediate because
+\(\Hom_{\mathcal{K}_{\lambda}}((X, E, \alpha), (X', E', \alpha')) \subseteq
+\Hom_{\Set}(X, X') \times \Hom_{\Sh(B_{\lambda})}(E, E')\), and both \(\Set\)
+and \(\Sh(B_{\lambda})\) are locally \(\mathcal{U}\)-small.
+
+Let \(D : J \to \mathcal{K}_{\lambda}\), \(j \mapsto (X_{j}, E_{j},
+\alpha_{j})\), be a diagram indexed by a small category \(J\). Let
+\((X, (\pi^{X}_{j})_{j \in \Ob(J)})\) be a limit cone of \(p_{1} \circ D\) in
+\(\Set\), and \((E, (\pi^{E}_{j})_{j \in \Ob(J)})\) a limit cone of
+\(p_{2} \circ D\) in \(\Sh(B_{\lambda})\). For every arrow \(m : j \to j'\) in
+\(J\) with \(D(m) = (f_{m}, g_{m})\), we have
+\(g_{m} \circ \alpha_{j} \circ \Delta_{B_{\lambda}}(\pi^{X}_{j}) = \alpha_{j'}
+\circ \Delta_{B_{\lambda}}(f_{m} \circ \pi^{X}_{j}) = \alpha_{j'} \circ
+\Delta_{B_{\lambda}}(\pi^{X}_{j'})\), so the maps
+\(\alpha_{j} \circ \Delta_{B_{\lambda}}(\pi^{X}_{j}) : \Delta_{B_{\lambda}}(X)
+\to E_{j}\) form a cone over \(p_{2} \circ D\) and induce a unique morphism
+\(\alpha : \Delta_{B_{\lambda}}(X) \to E\) with
+\(\pi^{E}_{j} \circ \alpha = \alpha_{j} \circ \Delta_{B_{\lambda}}(\pi^{X}_{j})\)
+for all \(j\). Thus \((\pi^{X}_{j}, \pi^{E}_{j}) : (X, E, \alpha) \to
+(X_{j}, E_{j}, \alpha_{j})\) is a cone in \(\mathcal{K}_{\lambda}\). Given any
+cone \((u_{j}, v_{j}) : (Y, F, \beta) \to (X_{j}, E_{j}, \alpha_{j})\), the
+unique mediating arrows \(u : Y \to X\) and \(v : F \to E\) satisfy
+\(\pi^{E}_{j} \circ v \circ \beta = v_{j} \circ \beta = \alpha_{j} \circ
+\Delta_{B_{\lambda}}(u_{j}) = \pi^{E}_{j} \circ \alpha \circ
+\Delta_{B_{\lambda}}(u)\) for all \(j\), hence \(v \circ \beta = \alpha \circ
+\Delta_{B_{\lambda}}(u)\). So \((X, E, \alpha)\) is the limit of \(D\) in
+\(\mathcal{K}_{\lambda}\).
+
+Dually, for small colimits, let \((X, (\iota^{X}_{j}))\) be a colimit cocone
+of \(p_{1} \circ D\) in \(\Set\) and \((E, (\iota^{E}_{j}))\) a colimit cocone
+of \(p_{2} \circ D\) in \(\Sh(B_{\lambda})\). By Lemma~\ref{lem:Delta-B}(a),
+\(\Delta_{B_{\lambda}}\) preserves all small colimits, so
+\((\Delta_{B_{\lambda}}(X), (\Delta_{B_{\lambda}}(\iota^{X}_{j})))\) is a
+colimit cocone in \(\Sh(B_{\lambda})\). The cocone
+\(\iota^{E}_{j} \circ \alpha_{j} : \Delta_{B_{\lambda}}(X_{j}) \to E\)
+therefore induces a unique \(\alpha : \Delta_{B_{\lambda}}(X) \to E\) with
+\(\alpha \circ \Delta_{B_{\lambda}}(\iota^{X}_{j}) = \iota^{E}_{j} \circ
+\alpha_{j}\) for all \(j\), and the same mediating check shows that
+\((X, E, \alpha)\) is the colimit of \(D\) in \(\mathcal{K}_{\lambda}\). Since
+limits and colimits are computed componentwise, \(p_{1}\) and \(p_{2}\)
+preserve all small limits and all small colimits.
+
+(b) Repleteness is immediate: if \((f, g) : (X, E, \alpha) \xrightarrow{\sim}
+(X', E', \alpha')\) is an isomorphism in \(\mathcal{K}_{\lambda}\) and
+\(\alpha'\) is an isomorphism, then \(\alpha = g^{-1} \circ \alpha' \circ
+\Delta_{B_{\lambda}}(f)\) is an isomorphism. For a small diagram \(D : J \to
+\mathcal{K}_{\lambda}^{\mathrm{iso}}\), the induced map \(\alpha\) on the
+colimit \((X, E, \alpha)\) is the colimit of the isomorphisms \(\alpha_{j}\)
+under the identification \(\Delta_{B_{\lambda}}(\colim X_{j}) \cong \colim
+\Delta_{B_{\lambda}}(X_{j})\), hence an isomorphism. If \(J\) is
+\(\lambda\)-small, then by Lemma~\ref{lem:B-lambda}(b) and
+Lemma~\ref{lem:Delta-B}(c) the comparison map
+\(\Delta_{B_{\lambda}}(\lim X_{j}) \to \lim \Delta_{B_{\lambda}}(X_{j})\) is an
+isomorphism; the structure map \(\alpha\) on the limit \((X, E, \alpha)\) is
+its composite with \(\lim \alpha_{j}\), hence an isomorphism.
+\end{proof}
+
+\section{Refutation of Question~8.1 and Grothendieck's problem three}\label{sec:refutation}
+
+It is convenient to pass to opposite categories. Given any pair
+\(\mathcal{D} = (\mathcal{D}', \mathcal{D}'')\) of classes of small shapes, set
+\(\mathcal{D}^{\op} := (\mathcal{D}'', \mathcal{D}')\) and
+\(\Delta^{\perp} := \Cat_{\mathcal{D}^{\op}}\), the \(2\)-category of locally
+small categories with \(\mathcal{D}''\)-limits and \(\mathcal{D}'\)-colimits
+and functors preserving them. Passing to opposite categories \(\mathcal{C}
+\mapsto \mathcal{C}^{\op}\) is a \(2\)-equivalence \(\Delta \simeq^{\mathrm{co}}
+\Delta^{\perp}\) (reversing \(2\)-cells), under which \(\Set^{\op} \in
+\Delta\) corresponds to \(\Set \in \Delta^{\perp}\), and a functor
+\(i : I \to R\) from a small discrete category \(I\) is basic (respectively
+satisfies \(\mathrm{(G)}\)) in \(\Delta\) if and only if
+\(i^{\op} : I \to R^{\op}\) is basic (respectively satisfies \(\mathrm{(G)}\))
+in \(\Delta^{\perp}\).
+
+\begin{lemma}\label{lem:small-closure}
+Let \(\mathcal{D} = (\mathcal{D}', \mathcal{D}'')\) be any pair of classes of
+\(\mathcal{U}\)-small categories, let \(Q \in \Delta^{\perp} =
+\Cat_{(\mathcal{D}'', \mathcal{D}')}\), and let \(i : I \to Q\) satisfy
+condition~\(\mathrm{(G)}\) in \(\Delta^{\perp}\) for a small category \(I\).
+For each infinite regular cardinal \(\mu < \kappa\), let \(\cl_{\mu}(i)
+\subseteq Q\) be the smallest replete full subcategory of \(Q\) containing
+\(i(I)\) and closed in \(Q\) under all \(\mathcal{D}'\)-colimits and all
+\(\mu\)-small \(\mathcal{D}''\)-limits. Then
+\[
+  Q = \bigcup_{\substack{\mu < \kappa \\ \mu \text{ regular}}} \cl_{\mu}(i).
+\]
+\end{lemma}
+
+\begin{proof}
+Let \(\mathcal{B} \subseteq Q\) be the union on the right-hand side. Note that
+\(\cl_{\mu_{1}}(i) \subseteq \cl_{\mu_{2}}(i)\) whenever \(\mu_{1} \le
+\mu_{2}\). Clearly \(\mathcal{B}\) is replete and contains \(i(I) \subseteq
+\cl_{\aleph_{0}}(i)\).
+
+To show \(\mathcal{B}\) is closed under \(\mathcal{D}'\)-colimits, let
+\(D : K \to \mathcal{B}\) with \(K \in \mathcal{D}'\). For each \(k \in
+\Ob(K)\), pick an infinite regular cardinal \(\mu_{k} < \kappa\) with
+\(D(k) \in \cl_{\mu_{k}}(i)\). Since \(K\) is \(\mathcal{U}\)-small,
+\(|\Ob(K)| < \kappa\), so by regularity of \(\kappa\) \cite[Exp.~I, App.,
+\S~5]{SGA4I} the cardinal \(\nu := \max(\aleph_{0}, \sup_{k \in \Ob(K)} \mu_{k})\)
+satisfies \(\nu < \kappa\), and \(\mu := \nu^{+} < \kappa\) is a small infinite
+regular cardinal. Then \(D\) lands in \(\cl_{\mu}(i)\), which is closed under
+all \(\mathcal{D}'\)-colimits, so \(\colim D \in \cl_{\mu}(i) \subseteq
+\mathcal{B}\).
+
+To show \(\mathcal{B}\) is closed under \(\mathcal{D}''\)-limits, let
+\(D : J \to \mathcal{B}\) with \(J \in \mathcal{D}''\). Pick an infinite
+regular \(\mu_{j} < \kappa\) with \(D(j) \in \cl_{\mu_{j}}(i)\) for each
+\(j \in \Ob(J)\). Since \(|\Ob(J)| + |\Mor(J)| < \kappa\), regularity of
+\(\kappa\) yields \(\nu := \max(\aleph_{0}, |\Ob(J)| + |\Mor(J)|,
+\sup_{j \in \Ob(J)} \mu_{j}) < \kappa\), so \(\mu := \nu^{+} < \kappa\) is a
+small infinite regular cardinal such that \(J\) is \(\mu\)-small and \(D\)
+lands in \(\cl_{\mu}(i)\). Hence \(\lim D \in \cl_{\mu}(i) \subseteq
+\mathcal{B}\). By condition~\(\mathrm{(G)}\) for \(i\), \(\mathcal{B} = Q\).
+\end{proof}
+
+\begin{theorem}\label{thm:main}
+Let \(\mathcal{D} = (\mathcal{D}', \mathcal{D}'')\) be any pair of classes of
+\(\mathcal{U}\)-small categories such that \(\mathcal{D}'\) is arbitrary and
+\(\mathcal{D}''\) contains all \(\mathcal{U}\)-small discrete categories and
+the parallel pair \(\bullet \rightrightarrows \bullet\). Then in
+\(\Delta = \Cat_{\mathcal{D}}\), unconditionally (without assuming
+hypothesis~\(\mathrm{(H)}\)):
+\begin{enumerate}[label=(\alph*)]
+  \item \(\Set^{\op}\) is not algebraic in \(\Delta\).
+  \item The functor \(\{2\} \to \Set^{\op}\) satisfies \(\mathrm{(G)}\) in
+  \(\Delta\) and is not basic. If moreover \(\mathcal{D}'\) contains the
+  discrete two-object category \(\{0, 1\}\), then the empty functor
+  \(\emptyset \to \Set^{\op}\) already satisfies \(\mathrm{(G)}\) in \(\Delta\)
+  and is not basic.
+  \item Dually, if \(\mathcal{D}'\) contains all \(\mathcal{U}\)-small discrete
+  categories and \(\bullet \rightrightarrows \bullet\) and \(\mathcal{D}''\) is
+  arbitrary, then \(\Set\) is not algebraic in \(\Delta\), while \(\{2\} \to
+  \Set\) (and \(\emptyset \to \Set\) when \(\{0, 1\} \in \mathcal{D}''\))
+  satisfies \(\mathrm{(G)}\) and is not basic.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) Working in the dual \(2\)-category \(\Delta^{\perp} =
+\Cat_{(\mathcal{D}'', \mathcal{D}')}\), we must show that \(\Set\) is not
+algebraic in \(\Delta^{\perp}\). Suppose for contradiction that there exist a
+small discrete category \(I\), a small ordinal \(\gamma < \kappa\), and a basic
+sequence \((Q_{\alpha})_{\alpha \le \gamma}\) in \(\Delta^{\perp}\) starting at
+\(Q_{0} = \widetilde{I}\) (with universal \(j : I \to Q_{0}\)), transition
+\(\mathcal{D}^{\op}\)-functors \(F_{\alpha, \beta} : Q_{\alpha} \to
+Q_{\beta}\) (\(\alpha \le \beta \le \gamma\)) equipped with coherent
+isomorphisms \(\iota_{\alpha} : \id_{Q_{\alpha}} \xrightarrow{\sim}
+F_{\alpha, \alpha}\) and \(c_{\alpha, \beta, \delta} : F_{\beta, \delta} \circ
+F_{\alpha, \beta} \xrightarrow{\sim} F_{\alpha, \delta}\), and an equivalence
+\(\Phi : Q_{\gamma} \xrightarrow{\sim} \Set\) in \(\Delta^{\perp}\). Let
+\(\Phi^{-1} : \Set \xrightarrow{\sim} Q_{\gamma}\) be a quasi-inverse with
+\(\varepsilon : \Phi \circ \Phi^{-1} \xrightarrow{\sim} \id_{\Set}\). For each
+\(\alpha \le \gamma\), put \(T_{\alpha} := \Phi \circ F_{\alpha, \gamma} :
+Q_{\alpha} \to \Set\), with transition isomorphisms \(\theta_{\alpha, \beta}
+:= \Phi * c_{\alpha, \beta, \gamma} : T_{\beta} \circ F_{\alpha, \beta}
+\xrightarrow{\sim} T_{\alpha}\), and set \(i_{\alpha} := F_{0, \alpha} \circ
+j : I \to Q_{\alpha}\).
+
+\medskip
+\noindent\emph{Step 1: Bounding the basic sequence by a single small regular
+cardinal \(\lambda < \kappa\).}
+For each \(\alpha < \gamma\), let \(O_{\alpha} \subseteq \Ob(Q_{\alpha})\) be
+the small set of objects occurring as domain or codomain of any arrow in the
+small data \(\Sigma_{\alpha}\) (localisation), \(E_{\alpha}\) (equalisation),
+or pair in \(H_{\alpha}\) (adjunction of arrows) defining the step
+\(F_{\alpha, \alpha+1} : Q_{\alpha} \to Q_{\alpha+1}\). At \(\alpha =
+\gamma\), set \(O_{\gamma} := \{\Phi^{-1}(\emptyset), \Phi^{-1}(1),
+\Phi^{-1}(2)\} \subseteq \Ob(Q_{\gamma})\).
+
+For every \(\alpha \le \gamma\), the prefix \((Q_{\beta})_{\beta \le \alpha}\)
+exhibits \(i_{\alpha} : I \to Q_{\alpha}\) as basic in \(\Delta^{\perp}\), so
+by Hua's Theorem~3.2 \cite[p.~5]{Hua26} (which uses no part of
+\(\mathrm{(H)}\)), \(i_{\alpha}\) satisfies \(\mathrm{(G)}\) in
+\(\Delta^{\perp}\). By Lemma~\ref{lem:small-closure}, for each \(\alpha \le
+\gamma\) and each \(X \in O_{\alpha}\) there exists an infinite regular
+cardinal \(\mu_{\alpha, X} < \kappa\) such that \(X \in
+\cl_{\mu_{\alpha, X}}(i_{\alpha})\) in \(Q_{\alpha}\). Since \(\gamma <
+\kappa\) and \(|O_{\alpha}| < \kappa\) for all \(\alpha \le \gamma\),
+property~\((FII)\) of \(\kappa\) \cite[Exp.~I, App., \S~5]{SGA4I} gives
+\(|\coprod_{\alpha \le \gamma} O_{\alpha}| < \kappa\) and hence
+\[
+  \lambda := \Bigl(\max\Bigl(\aleph_{0},\,
+    \sup_{\alpha \le \gamma,\, X \in O_{\alpha}} \mu_{\alpha, X}\Bigr)\Bigr)^{+}
+  < \kappa.
+\]
+Then \(\lambda\) is a small infinite regular cardinal such that
+\(O_{\alpha} \subseteq \cl_{\lambda}(i_{\alpha})\) in \(Q_{\alpha}\) for every
+\(\alpha \le \gamma\).
+
+\medskip
+\noindent\emph{Step 2: Transfinite lifting into \(\mathcal{K}_{\lambda}\).}
+Form \(B_{\lambda} = \RO(\Fn(\lambda, 2, \lambda))\) and the comma category
+\(\mathcal{K}_{\lambda} = (\Delta_{B_{\lambda}} \downarrow
+\id_{\Sh(B_{\lambda})})\). By Lemma~\ref{lem:comma}(a), \(\mathcal{K}_{\lambda}\)
+is locally \(\mathcal{U}\)-small, complete, and cocomplete, so
+\(\mathcal{K}_{\lambda} \in \Delta^{\perp}\), and the projections \(p_{1} :
+\mathcal{K}_{\lambda} \to \Set\) and \(p_{2} : \mathcal{K}_{\lambda} \to
+\Sh(B_{\lambda})\) are \(\mathcal{D}^{\op}\)-functors.
+
+We construct by transfinite recursion on \(\alpha \le \gamma\):
+\begin{enumerate}[label=(\roman*)]
+  \item a \(\mathcal{D}^{\op}\)-functor \(\widehat{T}_{\alpha} : Q_{\alpha} \to
+  \mathcal{K}_{\lambda}\);
+  \item for all \(\beta \le \alpha\), an invertible natural transformation
+  \(\phi_{\beta, \alpha} : \widehat{T}_{\alpha} \circ F_{\beta, \alpha}
+  \xrightarrow{\sim} \widehat{T}_{\beta}\), with \(\phi_{\alpha, \alpha} =
+  \widehat{T}_{\alpha} * \iota_{\alpha}^{-1}\);
+  \item an invertible natural transformation \(\tau_{\alpha} : p_{1} \circ
+  \widehat{T}_{\alpha} \xrightarrow{\sim} T_{\alpha}\);
+\end{enumerate}
+satisfying the cocycle condition \(\phi_{\delta, \beta} \circ
+(\phi_{\beta, \alpha} * F_{\delta, \beta}) = \phi_{\delta, \alpha} \circ
+(\widehat{T}_{\alpha} * c_{\delta, \beta, \alpha})\) for all \(\delta \le \beta
+\le \alpha\), the compatibility \(\tau_{\beta} \circ (p_{1} *
+\phi_{\beta, \alpha}) = \theta_{\beta, \alpha} \circ (\tau_{\alpha} *
+F_{\beta, \alpha})\) for all \(\beta \le \alpha\), and
+\(\widehat{T}_{0}(j(x)) \in \mathcal{K}_{\lambda}^{\mathrm{iso}}\) for all
+\(x \in I\).
+
+Observe first that for any stage \(\alpha \le \gamma\) at which (i)--(iii) have
+been constructed, the full subcategory \(\mathcal{A}_{\alpha} :=
+\widehat{T}_{\alpha}^{-1}(\mathcal{K}_{\lambda}^{\mathrm{iso}}) \subseteq
+Q_{\alpha}\) automatically contains \(O_{\alpha}\). Indeed,
+\(\phi_{0, \alpha} : \widehat{T}_{\alpha} \circ F_{0, \alpha} \xrightarrow{\sim}
+\widehat{T}_{0}\) and repleteness of \(\mathcal{K}_{\lambda}^{\mathrm{iso}}\)
+give \(i_{\alpha}(I) \subseteq \mathcal{A}_{\alpha}\); since
+\(\widehat{T}_{\alpha}\) is a \(\mathcal{D}^{\op}\)-functor and
+\(\mathcal{K}_{\lambda}^{\mathrm{iso}}\) is replete and closed under all small
+colimits and all \(\lambda\)-small limits by Lemma~\ref{lem:comma}(b),
+\(\mathcal{A}_{\alpha}\) is replete and closed in \(Q_{\alpha}\) under all
+\(\mathcal{D}'\)-colimits and all \(\lambda\)-small \(\mathcal{D}''\)-limits;
+hence \(O_{\alpha} \subseteq \cl_{\lambda}(i_{\alpha}) \subseteq
+\mathcal{A}_{\alpha}\).
+
+\emph{Base \(\alpha = 0\).} Define \(g_{0} : I \to \mathcal{K}_{\lambda}\) on
+the discrete category \(I\) by \(g_{0}(x) := (T_{0}(j(x)),\,
+\Delta_{B_{\lambda}}(T_{0}(j(x))),\, \id)\). By the \(2\)-universal property of
+the envelope \(j : I \to Q_{0}\) in \(\Delta^{\perp}\), there exist a
+\(\mathcal{D}^{\op}\)-functor \(\widehat{T}_{0} : Q_{0} \to
+\mathcal{K}_{\lambda}\) and an isomorphism \(\widehat{T}_{0} \circ j \cong
+g_{0}\); by repleteness of \(\mathcal{K}_{\lambda}^{\mathrm{iso}}\),
+\(\widehat{T}_{0}(j(x)) \in \mathcal{K}_{\lambda}^{\mathrm{iso}}\) for every
+\(x \in I\). Applying \(p_{1}\) yields \(p_{1} \circ \widehat{T}_{0} \circ j
+\cong p_{1} \circ g_{0} = T_{0} \circ j\), which by full faithfulness of
+restriction along \(j\) lifts to a unique isomorphism \(\tau_{0} : p_{1} \circ
+\widehat{T}_{0} \xrightarrow{\sim} T_{0}\). Setting \(\phi_{0, 0} :=
+\widehat{T}_{0} * \iota_{0}^{-1}\) satisfies unit coherence.
+
+\emph{Successor \(\alpha \to \alpha+1\).} We have \(O_{\alpha} \subseteq
+\mathcal{A}_{\alpha}\). Write \(\widehat{T}_{\alpha}(X) = (p_{1}\widehat{T}_{\alpha}(X),
+p_{2}\widehat{T}_{\alpha}(X), \alpha_{X})\), so \(\alpha_{X}\) is an
+isomorphism in \(\Sh(B_{\lambda})\) for every \(X \in O_{\alpha}\). Consider
+the three possible step types for \(F_{\alpha, \alpha+1} : Q_{\alpha} \to
+Q_{\alpha+1}\):
+\begin{itemize}
+  \item \emph{Localisation at \(\Sigma_{\alpha}\).} Let \(\sigma : X \to Y\) in
+  \(\Sigma_{\alpha}\), and write \(\widehat{T}_{\alpha}(\sigma) = (f, g)\).
+  Since \(T_{\alpha} \cong T_{\alpha+1} \circ F_{\alpha, \alpha+1}\) inverts
+  \(\sigma\) and \(\tau_{\alpha} : p_{1} \circ \widehat{T}_{\alpha}
+  \xrightarrow{\sim} T_{\alpha}\), \(f = p_{1}(\widehat{T}_{\alpha}(\sigma))\)
+  is a bijection in \(\Set\). Since \(X, Y \in O_{\alpha} \subseteq
+  \mathcal{A}_{\alpha}\), both \(\alpha_{X}\) and \(\alpha_{Y}\) are
+  isomorphisms in \(\Sh(B_{\lambda})\). From the comma relation
+  \(g \circ \alpha_{X} = \alpha_{Y} \circ \Delta_{B_{\lambda}}(f)\) it follows
+  that \(g = \alpha_{Y} \circ \Delta_{B_{\lambda}}(f) \circ \alpha_{X}^{-1}\)
+  is an isomorphism in \(\Sh(B_{\lambda})\). Hence
+  \(\widehat{T}_{\alpha}(\sigma) = (f, g)\) is an isomorphism in
+  \(\mathcal{K}_{\lambda}\). By the universal property of localisation in
+  \(\Delta^{\perp}\), there exist \(\widehat{T}_{\alpha+1} : Q_{\alpha+1} \to
+  \mathcal{K}_{\lambda}\) and an isomorphism \(\psi_{\alpha} :
+  \widehat{T}_{\alpha+1} \circ F_{\alpha, \alpha+1} \xrightarrow{\sim}
+  \widehat{T}_{\alpha}\). By full faithfulness of restriction along
+  \(F_{\alpha, \alpha+1}\), the isomorphism
+  \(\theta_{\alpha, \alpha+1}^{-1} \circ \tau_{\alpha} \circ (p_{1} *
+  \psi_{\alpha}) : (p_{1} \circ \widehat{T}_{\alpha+1}) \circ
+  F_{\alpha, \alpha+1} \xrightarrow{\sim} T_{\alpha+1} \circ
+  F_{\alpha, \alpha+1}\) lifts uniquely to \(\tau_{\alpha+1} : p_{1} \circ
+  \widehat{T}_{\alpha+1} \xrightarrow{\sim} T_{\alpha+1}\).
+  \item \emph{Equalisation of \(E_{\alpha}\).} Let \((u, v : X \rightrightarrows
+  Y) \in E_{\alpha}\), and write \(\widehat{T}_{\alpha}(u) = (f_{1}, g_{1})\),
+  \(\widehat{T}_{\alpha}(v) = (f_{2}, g_{2})\). Because \(T_{\alpha}\)
+  equalises \((u, v)\) and \(\tau_{\alpha} : p_{1} \circ \widehat{T}_{\alpha}
+  \xrightarrow{\sim} T_{\alpha}\), we have \(f_{1} = f_{2}\). Since \(X \in
+  O_{\alpha} \subseteq \mathcal{A}_{\alpha}\), \(\alpha_{X}\) is an
+  isomorphism, so \(g_{1} \circ \alpha_{X} = \alpha_{Y} \circ
+  \Delta_{B_{\lambda}}(f_{1}) = \alpha_{Y} \circ \Delta_{B_{\lambda}}(f_{2}) =
+  g_{2} \circ \alpha_{X}\) forces \(g_{1} = g_{2}\). Hence
+  \(\widehat{T}_{\alpha}(u) = \widehat{T}_{\alpha}(v)\), and the universal
+  property of equalisation produces \(\widehat{T}_{\alpha+1}\),
+  \(\psi_{\alpha}\), and \(\tau_{\alpha+1}\) exactly as above.
+  \item \emph{Adjunction of arrows \(H_{\alpha} = \{(a_{h}, b_{h})\}\).} Let
+  \(\gamma_{h} : F_{\alpha, \alpha+1}(a_{h}) \to F_{\alpha, \alpha+1}(b_{h})\)
+  be the universal arrows in \(Q_{\alpha+1}\). For each \(h \in H_{\alpha}\),
+  transport \(T_{\alpha+1}(\gamma_{h})\) along \(\theta_{\alpha, \alpha+1}\)
+  and \(\tau_{\alpha}\) to define
+  \[
+    f_{h} := \tau_{\alpha, b_{h}}^{-1} \circ (\theta_{\alpha, \alpha+1})_{b_{h}}
+    \circ T_{\alpha+1}(\gamma_{h}) \circ (\theta_{\alpha, \alpha+1})_{a_{h}}^{-1}
+    \circ \tau_{\alpha, a_{h}} : p_{1}\widehat{T}_{\alpha}(a_{h})
+    \longrightarrow p_{1}\widehat{T}_{\alpha}(b_{h}).
+  \]
+  Since \(a_{h} \in O_{\alpha} \subseteq \mathcal{A}_{\alpha}\),
+  \(\alpha_{a_{h}}\) is invertible in \(\Sh(B_{\lambda})\); set
+  \(g_{h} := \alpha_{b_{h}} \circ \Delta_{B_{\lambda}}(f_{h}) \circ
+  \alpha_{a_{h}}^{-1}\). Then \(\widehat{\beta}_{h} := (f_{h}, g_{h}) :
+  \widehat{T}_{\alpha}(a_{h}) \to \widehat{T}_{\alpha}(b_{h})\) is a morphism
+  in \(\mathcal{K}_{\lambda}\). By Definition~\ref{def:H}(4), there exist
+  \(\widehat{T}_{\alpha+1} : Q_{\alpha+1} \to \mathcal{K}_{\lambda}\) and an
+  isomorphism \(\psi_{\alpha} : \widehat{T}_{\alpha+1} \circ
+  F_{\alpha, \alpha+1} \xrightarrow{\sim} \widehat{T}_{\alpha}\) satisfying
+  \(\psi_{\alpha, b_{h}} \circ \widehat{T}_{\alpha+1}(\gamma_{h}) =
+  \widehat{\beta}_{h} \circ \psi_{\alpha, a_{h}}\) for all \(h \in H_{\alpha}\).
+  Applying \(p_{1}\) and composing on the left with
+  \((\theta_{\alpha, \alpha+1})_{b_{h}}^{-1} \circ \tau_{\alpha, b_{h}}\)
+  shows that \(\theta_{\alpha, \alpha+1}^{-1} \circ \tau_{\alpha} \circ
+  (p_{1} * \psi_{\alpha})\) is compatible with the arrows
+  \((p_{1}\widehat{T}_{\alpha+1})(\gamma_{h})\) and \(T_{\alpha+1}(\gamma_{h})\);
+  by full faithfulness of the equivalence in Definition~\ref{def:H}(4) for
+  \(\mathcal{C} = \Set\), it lifts uniquely to \(\tau_{\alpha+1} : p_{1} \circ
+  \widehat{T}_{\alpha+1} \xrightarrow{\sim} T_{\alpha+1}\) with
+  \(\tau_{\alpha} \circ (p_{1} * \psi_{\alpha}) = \theta_{\alpha, \alpha+1}
+  \circ (\tau_{\alpha+1} * F_{\alpha, \alpha+1})\).
+\end{itemize}
+In all three cases, set \(\phi_{\alpha+1, \alpha+1} := \widehat{T}_{\alpha+1} *
+\iota_{\alpha+1}^{-1}\), \(\phi_{\alpha, \alpha+1} := \psi_{\alpha}\), and
+for \(\beta < \alpha\),
+\[
+  \phi_{\beta, \alpha+1} := \phi_{\beta, \alpha} \circ (\psi_{\alpha} *
+  F_{\beta, \alpha}) \circ (\widehat{T}_{\alpha+1} *
+  c_{\beta, \alpha, \alpha+1}^{-1}).
+\]
+The cocycle condition for \(\delta \le \beta \le \alpha+1\) follows from the
+induction hypothesis for \(\delta \le \beta \le \alpha\), the interchange law
+for \(\psi_{\alpha}\) and \(c_{\delta, \beta, \alpha}\), and the associativity
+and unit coherences of the pseudofunctor \(F\); compatibility of
+\(\tau_{\alpha+1}\) with \(\phi_{\beta, \alpha+1}\) follows directly from the
+induction compatibility for \(\beta \le \alpha\) and the defining identity for
+\(\tau_{\alpha+1}\).
+
+\emph{Limit ordinal \(\mu \le \gamma\).} By the induction hypothesis,
+\((\widehat{T}_{\beta}, \phi_{\delta, \beta})_{\delta \le \beta < \mu}\) is an
+object of \(\pslim_{\beta < \mu} \Hom_{\mathcal{D}^{\op}}(Q_{\beta},
+\mathcal{K}_{\lambda})\). Since \(Q_{\mu}\) is the \(2\)-colimit of
+\((Q_{\beta})_{\beta < \mu}\) in \(\Delta^{\perp}\), there exist
+\(\widehat{T}_{\mu} : Q_{\mu} \to \mathcal{K}_{\lambda}\) and coherent
+isomorphisms \(\phi_{\beta, \mu} : \widehat{T}_{\mu} \circ F_{\beta, \mu}
+\xrightarrow{\sim} \widehat{T}_{\beta}\) (\(\beta < \mu\)), which together
+with \(\phi_{\mu, \mu} := \widehat{T}_{\mu} * \iota_{\mu}^{-1}\) satisfy the
+cocycle condition for all \(\delta \le \beta \le \mu\). The compatible family
+of isomorphisms \((\theta_{\beta, \mu}^{-1} \circ \tau_{\beta} \circ
+(p_{1} * \phi_{\beta, \mu}))_{\beta < \mu}\) is an isomorphism between the
+images of \(p_{1} \circ \widehat{T}_{\mu}\) and \(T_{\mu}\) in
+\(\pslim_{\beta < \mu} \Hom_{\mathcal{D}^{\op}}(Q_{\beta}, \Set)\), so by full
+faithfulness of restriction it lifts uniquely to \(\tau_{\mu} : p_{1} \circ
+\widehat{T}_{\mu} \xrightarrow{\sim} T_{\mu}\) compatible with every
+\(\phi_{\beta, \mu}\).
+
+\medskip
+\noindent\emph{Step 3: Contradiction via Proposition~\ref{prop:no-go}.}
+At \(\alpha = \gamma\), define \(\widehat{G} := \widehat{T}_{\gamma} \circ
+\Phi^{-1} : \Set \to \mathcal{K}_{\lambda}\) and \(G := p_{2} \circ \widehat{G}
+: \Set \to \Sh(B_{\lambda})\). Because \(\widehat{T}_{\gamma}\), \(\Phi^{-1}\),
+and \(p_{2}\) are \(\mathcal{D}^{\op}\)-functors and \(\mathcal{D}''\) contains
+all small discrete categories and \(\bullet \rightrightarrows \bullet\), \(G\)
+preserves all small products and all equalizers. We have the natural
+isomorphism \(\sigma := \varepsilon \circ (((\Phi * \iota_{\gamma}^{-1}) \circ
+\tau_{\gamma}) * \Phi^{-1}) : p_{1} \circ \widehat{G} \xrightarrow{\sim}
+\id_{\Set}\). For each \(X \in
+\{\emptyset, 1, 2\}\), we have \(\Phi^{-1}(X) \in O_{\gamma} \subseteq
+\mathcal{A}_{\gamma}\), so the structure map \(\alpha_{\Phi^{-1}(X)} :
+\Delta_{B_{\lambda}}(p_{1}\widehat{G}(X)) \to G(X)\) is an isomorphism in
+\(\Sh(B_{\lambda})\). Set
+\[
+  \beta_{X} := \alpha_{\Phi^{-1}(X)} \circ \Delta_{B_{\lambda}}(\sigma_{X}^{-1})
+  : \Delta_{B_{\lambda}}(X) \xrightarrow{\ \sim\ } G(X)
+  \qquad (X \in \{\emptyset, 1, 2\}).
+\]
+For any map \(f : X \to Y\) with \(X, Y \in \{\emptyset, 1, 2\}\), writing
+\(\widehat{G}(f) = (p_{1}\widehat{G}(f), G(f))\), naturality of \(\sigma\)
+gives \(\sigma_{Y}^{-1} \circ f = p_{1}\widehat{G}(f) \circ \sigma_{X}^{-1}\),
+and the comma relation for \(\widehat{G}(f)\) gives \(G(f) \circ
+\alpha_{\Phi^{-1}(X)} = \alpha_{\Phi^{-1}(Y)} \circ
+\Delta_{B_{\lambda}}(p_{1}\widehat{G}(f))\), whence \(G(f) \circ \beta_{X} =
+\beta_{Y} \circ \Delta_{B_{\lambda}}(f)\). By Lemma~\ref{lem:B-lambda}(c),
+\(B_{\lambda}\) is not \((\lambda, 2)\)-distributive, so
+Proposition~\ref{prop:no-go} yields a contradiction. Thus \(\Set^{\op}\) is not
+algebraic in \(\Delta\).
+
+\medskip
+(b) By Hua's Proposition~7.1 \cite[p.~9]{Hua26}, every set \(X\) is the
+equalizer in \(\Set\) of two maps between small powers of \(2\), namely
+\(2^{\mathcal{P}(X)} \rightrightarrows 2^{\mathcal{P}(\mathcal{P}(X)) \sqcup
+\mathcal{P}(X)}\). Dually, in \(\Set^{\op}\), every object is a coequalizer of
+two arrows between small coproducts of \(2\). Since \(\mathcal{D}''\) contains
+all small discrete categories and \(\bullet \rightrightarrows \bullet\), every
+replete full subcategory of \(\Set^{\op}\) containing \(2\) and closed under
+\(\mathcal{D}''\)-colimits is all of \(\Set^{\op}\); hence \(\{2\} \to
+\Set^{\op}\) satisfies \(\mathrm{(G)}\) in \(\Delta\), and by~(a) it is not
+basic. If moreover \(\{0, 1\} \in \mathcal{D}'\), let \(R' \subseteq \Set^{\op}\)
+be any replete full subcategory closed under \(\mathcal{D}'\)-limits and
+\(\mathcal{D}''\)-colimits. Since \(\emptyset \in \mathcal{D}''\) (the empty
+discrete category), \(R'\) contains the initial object of \(\Set^{\op}\), which
+is \(1 \in \Set\); since \(\{0, 1\} \in \mathcal{D}'\), \(R'\) contains the
+binary product \(1 \times_{\Set^{\op}} 1 = 1 \sqcup 1 = 2\); hence
+\(R' = \Set^{\op}\) as before, so \(\emptyset \to \Set^{\op}\) already satisfies
+\(\mathrm{(G)}\) in \(\Delta\).
+
+(c) Apply~(a) and~(b) to the dual class \(\mathcal{D}^{\op} = (\mathcal{D}'',
+\mathcal{D}')\) and pass to opposite categories.
+\end{proof}
+
+\begin{corollary}\label{cor:q81}
+\begin{enumerate}[label=(\alph*)]
+  \item \emph{(Answer to \cite[Question~8.1, p.~12]{Hua26}.)} Let \(\Delta\) be
+  the \(2\)-category of locally small categories with finite limits and all
+  small colimits, with functors preserving them and no exactness condition.
+  Then \(\Set^{\op}\) is not algebraic in \(\Delta\), while both
+  \(\emptyset \to \Set^{\op}\) and \(\{2\} \to \Set^{\op}\) satisfy
+  \(\mathrm{(G)}\) in \(\Delta\). Thus both questions in Question~8.1 have a
+  negative answer.
+  \item \emph{(Bicomplete categories.)} In the \(2\)-category
+  \(\Cat_{(\mathrm{all\ lim},\, \mathrm{all\ colim})}\) of locally small
+  complete and cocomplete categories with continuous cocontinuous functors,
+  neither \(\Set\) nor \(\Set^{\op}\) is algebraic, while both satisfy
+  \(\mathrm{(G)}\) over \(\emptyset\) and over \(\{2\}\).
+  \item \emph{(Sketch-free re-proof of \cite[Thm.~7.5, p.~10]{Hua26}.)} Taking
+  \(\mathcal{D}' = \emptyset\) and \(\mathcal{D}''\) all small categories
+  recovers the non-algebraicity of \(\Set^{\op}\) in cocomplete categories
+  (and dually of \(\Set\) in complete categories) without Kelly's sketch theory
+  or Gabriel--Ulmer duality.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Immediate from Theorem~\ref{thm:main}, since the class of all small categories
+contains all small discrete categories and \(\bullet \rightrightarrows \bullet\),
+and the class of finite categories contains \(\{0, 1\}\).
+\end{proof}
+
+We also record the exact saturation-step counts in \(\Delta =
+\Cat_{(\mathrm{fin\ lim},\, \mathrm{all\ colim})}\), contrasting with Hua's
+Corollary~7.2 \cite[p.~10]{Hua26} for limits alone (where \(3 \notin I_{1}\)).
+
+\begin{proposition}\label{prop:sat-counts}
+In \(\Delta = \Cat_{(\mathrm{fin\ lim},\, \mathrm{all\ colim})}\):
+\begin{enumerate}[label=(\alph*)]
+  \item The saturation \((I_{\alpha})\) of \(\{2\} \to \Set^{\op}\) reaches
+  \(\Set^{\op}\) in exactly two steps: \(I_{1} \subsetneq I_{2} = \Set^{\op}\).
+  Unlike the purely cocomplete case, every finite set belongs to \(I_{1}\),
+  while \(\mathbb{N} \notin I_{1}\).
+  \item The saturation \((J_{\alpha})\) of \(\emptyset \to \Set^{\op}\) reaches
+  \(\Set^{\op}\) in exactly three steps: \(J_{0} = \emptyset\), \(J_{1}\)
+  consists of sets of cardinality \(\le 1\), \(J_{2} = \FinSet^{\op}\), and
+  \(J_{3} = \Set^{\op}\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+We compute in the opposite category \(\Set\), where \(\mathcal{D}'\)-limits
+become finite colimits and \(\mathcal{D}''\)-colimits become small limits.
+
+(a) Clearly \(I_{0}\) is the class of \(2\)-element sets. Every finite set lies
+in \(I_{1}\): \(\emptyset\) is the empty colimit; \(1\) is the coequalizer of
+\(\id_{2}, \tau : 2 \rightrightarrows 2\); and for \(n \ge 2\), writing \(c_{0}
+: 2 \to 2\) for the constant map with value \(0\), the finite wide pushout of
+\(n - 1\) copies of \(c_{0} : 2 \to 2\) identifies all \(0\)-elements while
+leaving \(n - 1\) distinct \(1\)-elements, giving an \(n\)-element set. Since
+\(I_{1}\) also contains every power \(2^{S}\) (as a small product of copies of
+\(2\)), Hua's Proposition~7.1 \cite[p.~9]{Hua26} places every set in \(I_{2}\),
+so \(I_{2} = \Set\).
+
+To see \(\mathbb{N} \notin I_{1}\), note first that any finite colimit of
+\(2\)-element sets is finite. Next, let \(D : K \to \Set\) be any small
+diagram with every \(D(k)\) of cardinality \(2\); replacing \(D\) by an
+isomorphic diagram, we may assume \(D(k) = \{0, 1\}\) for all \(k \in \Ob(K)\).
+Then each \(D(m)\) (\(m : k \to k'\) in \(K\)) is one of the four maps
+\(\id_{2}\), \(\tau\), \(c_{0}\), or \(c_{1}\). Form the undirected graph
+\(G\) on vertex set \(\Ob(K)\) whose edges are the arrows \(m : k \to k'\) of
+\(K\) with \(D(m) \in \{\id_{2}, \tau\}\), and let \((C_{t})_{t \in T}\) be
+the connected components of \(G\). Each constant arrow \(D(m) = c_{\varepsilon}
+: D(k) \to D(k')\) constrains only the single coordinate \(x_{k'} = \varepsilon\)
+and imposes no condition on \(x_{k}\). On each component \(C_{t}\), once a
+base vertex \(v_{t} \in C_{t}\) is chosen, any compatible family
+\(x = (x_{k}) \in L := \lim D\) has \(x_{w}\) uniquely determined by \(x_{v_{t}}\)
+for every \(w \in C_{t}\) via the parity of \(\tau\)-edges along a path in
+\(C_{t}\). Suppose \(L \ne \emptyset\) and fix \(x^{(0)} \in L\). If a
+component \(C_{t}\) contains a vertex \(w\) receiving a constant arrow \(c_{0}\)
+or \(c_{1}\), then \(x_{w}\) (and hence \(x|_{C_{t}}\)) is fixed to
+\(x^{(0)}|_{C_{t}}\) for every \(x \in L\). If \(C_{t}\) contains no such
+vertex, then simultaneously replacing \(x_{u}\) by \(1 - x_{u}\) for all \(u \in
+C_{t}\) preserves all \(\id_{2}\)- and \(\tau\)-constraints and violates no
+constant constraint, so \(x_{v_{t}} \in \{0, 1\}\) may be chosen freely and
+independently of all other components. Letting \(T_{\mathrm{free}} \subseteq T\)
+be the set of components with no incoming constant arrow, the map
+\(x \mapsto (x_{v_{t}})_{t \in T_{\mathrm{free}}}\) is a bijection
+\(L \xrightarrow{\sim} 2^{T_{\mathrm{free}}}\). Thus every small limit of
+copies of \(2\) is either empty or of cardinality \(2^{\mu}\) for some cardinal
+\(\mu\). By Cantor's theorem, \(\aleph_{0}\) is neither finite nor of the form
+\(2^{\mu}\), so \(\mathbb{N} \notin I_{1}\).
+
+(b) The only diagram in \(J_{0} = \emptyset\) is the empty diagram, whose
+colimit is \(\emptyset\) and whose limit is \(1\), so \(J_{1}\) consists of all
+sets of cardinality \(\le 1\). Every finite set is a finite coproduct of copies
+of \(1\), hence lies in \(J_{2}\); conversely, every finite colimit of sets of
+cardinality \(\le 1\) is finite, and every small limit of sets of cardinality
+\(\le 1\) has cardinality \(\le 1\), so \(J_{2} = \FinSet\). In particular
+\(\mathbb{N} \notin J_{2}\). For \(J_{3}\), every nonempty set \(X\) (choose
+a basepoint \(\infty \in X\)) is a small limit of finite sets: let
+\(\mathcal{F}\) be the small poset of finite subsets of \(X \setminus \{\infty\}\)
+ordered by inclusion, and define \(D : \mathcal{F}^{\op} \to \FinSet\) by
+\(D(F) = F \cup \{\infty\}\) with transition map \(p_{F', F} : F' \cup \{\infty\}
+\to F \cup \{\infty\}\) (\(F \subseteq F'\)) fixing \(F\) and sending
+\(F' \setminus F\) to \(\infty\). The cone \(q : X \to \lim D\),
+\(q(x)_{F} = x\) for \(x \in F\) and \(q(x)_{F} = \infty\) for \(x \notin F\),
+is injective (if \(x \ne y\) and \(x \ne \infty\), evaluate at \(F = \{x\}\))
+and surjective: given \((z_{F}) \in \lim D\), if \(z_{F} = \infty\) for all
+\(F\) then \((z_{F}) = q(\infty)\), while if \(z_{F_{0}} = a \in F_{0}\) then
+for every \(F \in \mathcal{F}\), setting \(F' = F \cup F_{0}\) gives
+\(p_{F', F_{0}}(z_{F'}) = a \in F_{0}\), forcing \(z_{F'} = a\) and hence
+\(z_{F} = p_{F', F}(a) = q(a)_{F}\). Thus \(J_{3} = \Set\).
+\end{proof}
+
+\begin{remark}[Boundary controls]\label{rem:controls}
+Two known positive cases of Grothendieck's problem three confirm the exact
+boundaries of Theorem~\ref{thm:main}:
+\begin{enumerate}[label=(\arabic*)]
+  \item \emph{Small classes \(\mathcal{D}\) \cite[Thm.~5.1, p.~7]{Hua26}.} If
+  every shape in \(\mathcal{D}''\) has fewer than \(\rho\) objects and arrows
+  for a fixed small regular cardinal \(\rho < \kappa\), then choosing
+  \(\lambda \ge \rho\) makes \(\Delta_{B_{\lambda}}\) preserve all
+  \(\mathcal{D}''\)-limits, and Proposition~\ref{prop:no-go} does not apply
+  because \(\lambda\)-fold products do not lie in \(\mathcal{D}''\).
+  \item \emph{Grothendieck topoi \cite[Thm.~6.3, p.~9]{Hua26}.} Neither
+  \(\Set^{\op}\) nor \(\mathcal{K}_{\lambda}^{\op}\) is a Grothendieck topos:
+  in \(\Set^{\op}\) the initial object \(1_{\Set}\) is not strict initial
+  (\(1_{\Set} \times_{\Set^{\op}} 1_{\Set} = 2_{\Set} \not\cong 1_{\Set}\)),
+  and in \(\mathcal{K}_{\lambda}^{\op}\) the initial object
+  \((1, \Delta_{B_{\lambda}}(1), \id)\) similarly fails strictness, violating
+  Giraud's axioms \cite[Exp.~IV, Thm.~1.2]{SGA4IV}.
+\end{enumerate}
+\end{remark}
+
+\section{Status of Grothendieck's hypothesis \texorpdfstring{\(\mathrm{(H)}\)}{(H)} for \texorpdfstring{\(\Delta\)}{Delta}}\label{sec:hypH}
+
+Although Theorem~\ref{thm:main} settles Question~8.1 without using
+hypothesis~\(\mathrm{(H)}\), Hua explicitly highlights after Question~8.1
+\cite[p.~12]{Hua26} that \(\mathrm{(H)}\) itself is unknown for mixed large
+classes such as \(\Delta = \Cat_{(\mathrm{fin\ lim},\, \mathrm{all\ colim})}\).
+We prove clause~(1) of \(\mathrm{(H)}\) unconditionally for every class
+\(\mathcal{D}\), record an orthogonality constraint on clause~(2) in the purely
+cocomplete setting, and state the exact obstruction remaining for
+clauses~(2)--(5).
+
+\subsection{Clause~(1) of \texorpdfstring{\(\mathrm{(H)}\)}{(H)}: unconditional existence of free \texorpdfstring{\(\mathcal{D}\)}{D}-envelopes}
+
+Following the strategy of Whitman's condition~\(\mathrm{(W)}\) \cite{Whi41} and
+Joyal's free bicomplete categories \cite{Joy95}, we prove that free
+\(\mathcal{D}\)-envelopes exist and are locally \(\mathcal{U}\)-small for every
+class \(\mathcal{D}\) of small shapes.
+
+\begin{theorem}\label{thm:envelope}
+Let \(\mathcal{D} = (\mathcal{D}', \mathcal{D}'')\) be any pair of classes of
+\(\mathcal{U}\)-small categories, and let \(I\) be any \(\mathcal{U}\)-small
+category. Then the free \(\mathcal{D}\)-envelope \(j : I \to \widetilde{I}\)
+exists in \(\Delta = \Cat_{\mathcal{D}}\): \(\widetilde{I}\) is locally
+\(\mathcal{U}\)-small, has all \(\mathcal{D}'\)-limits and
+\(\mathcal{D}''\)-colimits, and restriction along \(j\) is an equivalence
+\(j^{*} : \Hom_{\mathcal{D}}(\widetilde{I}, \mathcal{C}) \xrightarrow{\sim}
+\Fun(I, \mathcal{C})\) for every \(\mathcal{C} \in \Delta\).
+\end{theorem}
+
+\begin{proof}
+Work in ambient ZFC, where \(\mathcal{U}\) is a set of strongly inaccessible
+cardinality \(\kappa\) \cite[Exp.~I, App., \S~5]{SGA4I}. Since every \(J \in
+\mathcal{D}' \cup \mathcal{D}''\) belongs to \(\mathcal{U}\), both
+\(\mathcal{D}'\) and \(\mathcal{D}''\) are sets in ambient ZFC, and every
+\(J \in \mathcal{D}' \cup \mathcal{D}''\) has \(|\Ob(J)| + |\Mor(J)| < \kappa\).
+
+\medskip
+\noindent\emph{Step 1: Initial strict model \(\mathcal{F}\).}
+Let \(\mathbf{Strict}_{\mathcal{D}}(I)\) be the category of ambient-ZFC (not
+necessarily locally \(\mathcal{U}\)-small) categories \(\mathcal{C}\) equipped
+with a functor \(I \to \mathcal{C}\), chosen limit cones
+\((\Lim_{J}(D), (\pi^{D}_{k})_{k \in \Ob(J)})\) and mediating operations for
+every \(J \in \mathcal{D}'\) and \(D : J \to \mathcal{C}\), and chosen colimit
+cocones \((\Colim_{J}(D), (\iota^{D}_{k})_{k \in \Ob(J)})\) and mediating
+operations for every \(J \in \mathcal{D}''\) and \(D : J \to \mathcal{C}\),
+with morphisms strictly preserving all chosen structure. This category is the
+category \(\Phi\text{-}\mathrm{Alg}\) of models in ambient \(\Set\) of a
+set-sized limit sketch \((A^{\op}, \Phi)\) having sorts \(O, M\), constants for
+\(I\), pullback sort \(M \times_{O} M\), and diagram/cone/cocone limit sorts
+for each \(J \in \mathcal{D}' \cup \mathcal{D}''\). By Kelly \cite[Thm.~6.5,
+p.~117; Thm.~6.11, p.~119]{Kel82} applied in ambient \(\Set\),
+\(\Phi\text{-}\mathrm{Alg}\) is reflective in \([A^{\op},
+\Set_{\mathrm{ambient}}]\); the reflection of the initial presheaf is an
+initial object \(\mathcal{F} \in \mathbf{Strict}_{\mathcal{D}}(I)\), with
+canonical functor \(j : I \to \mathcal{F}\).
+
+\medskip
+\noindent\emph{Step 2: Tagged-tree model and well-founded rank.}
+Define by transfinite recursion on \(\alpha \le \kappa\) sets \(T_{\alpha}\)
+and maps \(\mathrm{val} : T_{\alpha} \to \Ob(\mathcal{F})\): set
+\(T_{0} = \{(\Atom, x) : x \in \Ob(I)\}\) with \(\mathrm{val}(\Atom, x) =
+j(x)\); given \((T_{\alpha}, \mathrm{val})\), let \(\mathcal{F}^{*}_{\alpha}\)
+have object set \(T_{\alpha}\) and \(\Hom_{\mathcal{F}^{*}_{\alpha}}(t_{1},
+t_{2}) := \Hom_{\mathcal{F}}(\mathrm{val}(t_{1}), \mathrm{val}(t_{2}))\), and
+put
+\[
+  T_{\alpha+1} := T_{\alpha}
+  \cup \{(\Lim, J, \widetilde{D}) : J \in \mathcal{D}',\,
+         \widetilde{D} : J \to \mathcal{F}^{*}_{\alpha}\}
+  \cup \{(\Colim, J, \widetilde{D}) : J \in \mathcal{D}'',\,
+         \widetilde{D} : J \to \mathcal{F}^{*}_{\alpha}\},
+\]
+with \(\mathrm{val}(\Lim, J, \widetilde{D}) = \Lim_{J}(\mathrm{val} \circ
+\widetilde{D})\) and \(\mathrm{val}(\Colim, J, \widetilde{D}) =
+\Colim_{J}(\mathrm{val} \circ \widetilde{D})\); at limit ordinals \(\mu \le
+\kappa\), put \(T_{\mu} := \bigcup_{\alpha < \mu} T_{\alpha}\).
+
+By regularity of \(\kappa\) and \(|\Ob(J)| < \kappa\), every diagram
+\(\widetilde{D} : J \to \mathcal{F}^{*}_{\kappa}\) lands in some
+\(\mathcal{F}^{*}_{\alpha}\) (\(\alpha < \kappa\)), so \((\Lim, J,
+\widetilde{D})\) and \((\Colim, J, \widetilde{D})\) already belong to
+\(T_{\kappa}\). Because \(\mathrm{val} : \mathcal{F}^{*}_{\kappa} \to
+\mathcal{F}\) is fully faithful by construction, the chosen limit cones and
+colimit cocones in \(\mathcal{F}\) lift uniquely to \(\mathcal{F}^{*} :=
+\mathcal{F}^{*}_{\kappa}\), making \(\mathrm{val} : \mathcal{F}^{*} \to
+\mathcal{F}\) a morphism in \(\mathbf{Strict}_{\mathcal{D}}(I)\). By initiality
+of \(\mathcal{F}\), there is a unique morphism \(S : \mathcal{F} \to
+\mathcal{F}^{*}\) in \(\mathbf{Strict}_{\mathcal{D}}(I)\), and
+\(\mathrm{val} \circ S = \id_{\mathcal{F}}\). Let \(\mathcal{W} \subseteq
+\mathcal{F}^{*}\) be the full subcategory on \(\{t \in T_{\kappa} :
+S(\mathrm{val}(t)) = t\}\). Every \((\Atom, x)\) lies in \(\mathcal{W}\). If
+\(\widetilde{D} : J \to \mathcal{W}\), faithfulness of \(\mathrm{val}\) forces
+\(S \circ \mathrm{val} \circ \widetilde{D} = \widetilde{D}\), so strict
+preservation by \(S\) places \((\Lim, J, \widetilde{D})\) and \((\Colim, J,
+\widetilde{D})\) in \(\mathcal{W}\). Thus \(\mathcal{W} \in
+\mathbf{Strict}_{\mathcal{D}}(I)\), so initiality of \(\mathcal{F}\) forces
+\(S : \mathcal{F} \to \mathcal{W}\) and \(\mathrm{val}|_{\mathcal{W}} :
+\mathcal{W} \to \mathcal{F}\) to be mutual strict inverses.
+
+Identifying \(\mathcal{F}\) with \(\mathcal{W}\), every object \(A \in
+\Ob(\mathcal{F})\) is uniquely either an atom \(j(x)\) (\(x \in \Ob(I)\)), a
+formal limit \(\Lim_{J}(D)\) (\(J \in \mathcal{D}'\)), or a formal colimit
+\(\Colim_{J}(D)\) (\(J \in \mathcal{D}''\)), with \((J, D)\) unique. The rank
+\(\rk : \Ob(\mathcal{F}) \to \kappa\) given by \(\rk(j(x)) = 0\),
+\(\rk(\Lim_{J}(D)) = \sup_{k \in \Ob(J)} (\rk(D(k)) + 1)\), and
+\(\rk(\Colim_{J}(D)) = \sup_{k \in \Ob(J)} (\rk(D(k)) + 1)\) (with
+\(\sup \emptyset = 0\)) is well defined by regularity of \(\kappa\) and
+strictly decreases on every diagram vertex \(D(k)\).
+
+\medskip
+\noindent\emph{Step 3: Cut-free hom-sets and local \(\mathcal{U}\)-smallness.}
+Let \(\oplus\) denote the Hessenberg natural sum of ordinals (strictly
+increasing in both arguments). By transfinite recursion on
+\(\rk(A) \oplus \rk(B)\), define \(N(A, B) \subseteq \Hom_{\mathcal{F}}(A, B)\)
+by:
+\begin{enumerate}[label=(N\arabic*)]
+  \item If \(A = \Colim_{J}(A_{\bullet})\):
+  \(N(A, B) = \{f \in \Hom_{\mathcal{F}}(A, B) : \forall k \in \Ob(J),\
+    f \circ \iota_{k} \in N(A_{k}, B)\}\).
+  \item If \(A\) is not a formal colimit and \(B = \Lim_{K}(B_{\bullet})\):
+  \(N(A, B) = \{f \in \Hom_{\mathcal{F}}(A, B) : \forall k \in \Ob(K),\
+    \pi_{k} \circ f \in N(A, B_{k})\}\).
+  \item If \(A = j(x)\) and \(B = j(y)\):
+  \(N(j(x), j(y)) = \{j(u) : u \in \Hom_{I}(x, y)\}\).
+  \item If \(A = j(x)\) and \(B = \Colim_{K}(B_{\bullet})\):
+  \(N(j(x), B) = \{\iota_{k} \circ w : k \in \Ob(K),\ w \in N(j(x), B_{k})\}\).
+  \item If \(A = \Lim_{L}(A_{\bullet})\) and \(B = j(y)\):
+  \(N(A, j(y)) = \{u \circ \pi_{l} : l \in \Ob(L),\ u \in N(A_{l}, j(y))\}\).
+  \item If \(A = \Lim_{L}(A_{\bullet})\) and \(B = \Colim_{K}(B_{\bullet})\):
+  \(N(A, B) = \{u \circ \pi_{l} : l \in \Ob(L),\ u \in N(A_{l}, B)\}
+    \cup \{\iota_{k} \circ w : k \in \Ob(K),\ w \in N(A, B_{k})\}\).
+\end{enumerate}
+(Note that when \(J = \emptyset\) in~(N1) or \(K = \emptyset\) in~(N2), the
+universal quantifier is vacuous and \(N(A, B) = \Hom_{\mathcal{F}}(A, B)\) is a
+singleton; when \(K = \emptyset\) in~(N4) or \(L = \emptyset\) in~(N5), the
+union is empty.) By induction on \(\rk(A) \oplus \rk(B)\), every \(N(A, B)\) is
+\(\mathcal{U}\)-small: in (N1)--(N2) it embeds in a \(\mathcal{U}\)-small
+product of \(\mathcal{U}\)-small sets (closed under \((FI)\) and \((FII)\)); in
+(N3) \(I\) is small; in (N4)--(N6) it is a quotient of a \(\mathcal{U}\)-small
+disjoint union of \(\mathcal{U}\)-small sets.
+
+Four closure properties hold for \(N\):
+\begin{itemize}
+  \item \emph{Limit compatibility:} for any \(A\) and \(B = \Lim_{K}(B_{\bullet})\),
+  \(f \in N(A, B)\) iff \(\pi_{k} \circ f \in N(A, B_{k})\) for all \(k \in
+  \Ob(K)\). This is~(N2) if \(A\) is not a colimit, and follows by induction on
+  \(\rk(A)\) and swapping quantifiers in~(N1) when \(A = \Colim_{J}(A_{\bullet})\).
+  \item \emph{Projections and injections:} if \(A = \Lim_{L}(A_{\bullet})\) and
+  \(u \in N(A_{l}, B)\), then \(u \circ \pi_{l} \in N(A, B)\) (by induction on
+  \(\rk(B)\) using~(N2), (N5), (N6)); dually, if \(B = \Colim_{K}(B_{\bullet})\)
+  and \(w \in N(A, B_{k})\), then \(\iota_{k} \circ w \in N(A, B)\).
+  \item \emph{Identities:} \(\id_{A} \in N(A, A)\) by induction on \(\rk(A)\)
+  using~(N1)--(N3) and the previous bullet; hence all \(\pi_{l}\) and
+  \(\iota_{k}\) lie in \(N\).
+  \item \emph{Cut elimination:} if \(f \in N(A, M)\) and \(g \in N(M, B)\), then
+  \(g \circ f \in N(A, B)\). We induct lexicographically on
+  \((\rk(M),\, \rk(A) \oplus \rk(B))\). If \(A = \Colim_{J}(A_{\bullet})\), then
+  \((g \circ f) \circ \iota_{l} = g \circ (f \circ \iota_{l}) \in N(A_{l}, B)\)
+  by inner induction, so \(g \circ f \in N(A, B)\) by~(N1). If \(A\) is not a
+  colimit and \(B = \Lim_{K}(B_{\bullet})\), then \(\pi_{k} \circ (g \circ f) =
+  (\pi_{k} \circ g) \circ f \in N(A, B_{k})\) by inner induction, so \(g \circ f
+  \in N(A, B)\) by~(N2). In the remaining cases (\(A\) not a colimit, \(B\) not
+  a limit): if \(M = j(z)\), then either \(A = j(x)\) and \(B = j(y)\) (direct
+  by~(N3)), or \(B = \Colim_{K}(B_{\bullet})\) with \(g = \iota_{k} \circ w\)
+  (apply inner induction to \(w \circ f\)), or \(A = \Lim_{L}(A_{\bullet})\)
+  with \(f = u \circ \pi_{l}\) (apply inner induction to \(g \circ u\)); if
+  \(M = \Lim_{R}(M_{\bullet})\), then \(\pi_{r} \circ f \in N(A, M_{r})\) by
+  limit compatibility, while \(g\) is either \(u \circ \pi_{r_{0}}\) (giving
+  \(u \circ (\pi_{r_{0}} \circ f) \in N(A, B)\) by outer induction since
+  \(\rk(M_{r_{0}}) < \rk(M)\)) or \(\iota_{k} \circ w\) (inner induction on
+  \(w \circ f\)); if \(M = \Colim_{R}(M_{\bullet})\), the dual split applies to
+  \(f\).
+\end{itemize}
+Therefore the sets \(N(A, B)\) form a wide subcategory \(\mathcal{N} \subseteq
+\mathcal{F}\) containing \(j(I)\) and closed under all chosen
+\(\mathcal{D}'\)-limits and \(\mathcal{D}''\)-colimits (by limit compatibility
+and~(N1)). By initiality of \(\mathcal{F}\), the inclusion \(\mathcal{N}
+\hookrightarrow \mathcal{F}\) has a retraction in
+\(\mathbf{Strict}_{\mathcal{D}}(I)\), forcing \(\mathcal{N} = \mathcal{F}\).
+Hence \(\Hom_{\mathcal{F}}(A, B) = N(A, B)\) is \(\mathcal{U}\)-small for all
+\(A, B\), so \(\mathcal{F} \in \Delta\).
+
+\medskip
+\noindent\emph{Step 4: The \(2\)-universal property.}
+Let \(\mathcal{C} \in \Delta\). For essential surjectivity of \(j^{*}\), given
+\(G : I \to \mathcal{C}\), build by transfinite recursion on \(\beta \le
+\kappa\) a set \(S_{\beta} \subseteq \Ob(\mathcal{C})\) in ambient ZFC:
+\(S_{0} = G(\Ob(I))\); given \(S_{\beta}\), the full subcategory
+\(\mathcal{C}_{\beta} \subseteq \mathcal{C}\) on \(S_{\beta}\) is a set in
+ambient ZFC (as \(\mathcal{C}\) is locally small), so using the axiom of choice
+we select one limit cone in \(\mathcal{C}\) for every \(\mathcal{D}'\)-diagram
+in \(\mathcal{C}_{\beta}\) and one colimit cocone for every
+\(\mathcal{D}''\)-diagram in \(\mathcal{C}_{\beta}\), adjoining their vertices
+to form \(S_{\beta+1}\); take unions at limit ordinals \(\mu \le \kappa\). By
+regularity of \(\kappa\), the full subcategory \(\mathcal{C}_{\kappa}\) on
+\(S_{\kappa}\) is closed in \(\mathcal{C}\) under \(\mathcal{D}'\)-limits and
+\(\mathcal{D}''\)-colimits and carries a chosen strict structure in
+\(\mathbf{Strict}_{\mathcal{D}}(I)\). Initiality of \(\mathcal{F}\) yields a
+\(\mathcal{D}\)-functor \(\mathcal{F} \to \mathcal{C}_{\kappa} \hookrightarrow
+\mathcal{C}\) extending \(G\).
+
+For full faithfulness of \(j^{*}\), let \(\Phi, \Psi : \mathcal{F} \to
+\mathcal{C}\) be arbitrary (non-strict) \(\mathcal{D}\)-functors and
+\(\eta_{0} : \Phi \circ j \Rightarrow \Psi \circ j\) a natural transformation.
+We show by transfinite induction on \(\beta < \kappa\) both:
+\begin{itemize}
+  \item[\((\mathrm{O}_{\beta})\)] there is a unique family
+  \((\eta_{A} : \Phi(A) \to \Psi(A))_{\rk(A) \le \beta}\) extending
+  \(\eta_{0}\) on \(j(I)\) such that \(\Psi(\pi_{k}) \circ \eta_{A} =
+  \eta_{A_{k}} \circ \Phi(\pi_{k})\) for every \(A = \Lim_{K}(A_{\bullet})\)
+  of rank \(\le \beta\) and \(\eta_{A} \circ \Phi(\iota_{k}) =
+  \Psi(\iota_{k}) \circ \eta_{A_{k}}\) for every
+  \(A = \Colim_{K}(A_{\bullet})\) of rank \(\le \beta\);
+  \item[\((\mathrm{M}_{\beta})\)] for all \(X, Y \in \Ob(\mathcal{F})\) with
+  \(\rk(X), \rk(Y) \le \beta\) and every \(f \in \Hom_{\mathcal{F}}(X, Y) =
+  N(X, Y)\), \(\Psi(f) \circ \eta_{X} = \eta_{Y} \circ \Phi(f)\).
+\end{itemize}
+Assume \((\mathrm{O}_{\beta'})\) and \((\mathrm{M}_{\beta'})\) for all
+\(\beta' < \beta\). For any \(A\) of rank \(\beta\): if \(A = j(x)\), then
+\(\eta_{A} = (\eta_{0})_{x}\) is forced; if \(A = \Lim_{K}(A_{\bullet})\), then
+all vertices \(A_{k}\) have rank \(< \beta\), so \((\mathrm{M}_{\beta'})\)
+ensures \((\eta_{A_{k}} \circ \Phi(\pi_{k}))_{k \in \Ob(K)}\) is a cone over
+\(\Psi \circ A_{\bullet}\), inducing a unique \(\eta_{A}\) because \(\Psi\)
+preserves \(\mathcal{D}'\)-limits (including \(K = \emptyset\), where
+\(\Psi(A)\) is terminal); the colimit case is dual. This proves
+\((\mathrm{O}_{\beta})\). With \(\eta\) defined up to rank \(\beta\),
+\((\mathrm{M}_{\beta})\) follows by inner induction on \(\rk(X) \oplus \rk(Y)\)
+using (N1)--(N6): for~(N1), precompose with \(\Phi(\iota_{l})\) and use that
+\(\Phi\) preserves \(\mathcal{D}''\)-colimits; for~(N2), postcompose with
+\(\Psi(\pi_{k})\) and use that \(\Psi\) preserves \(\mathcal{D}'\)-limits;
+for~(N3), use naturality of \(\eta_{0}\); for~(N4)--(N6), apply inner induction
+and \((\mathrm{O}_{\beta})\) to \(u \circ \pi_{l}\) or \(\iota_{k} \circ w\).
+Taking the union over all \(\beta < \kappa\) yields the unique natural
+transformation \(\eta : \Phi \Rightarrow \Psi\) extending \(\eta_{0}\). Setting
+\(\widetilde{I} := \mathcal{F}\) completes the proof.
+\end{proof}
+
+\subsection{Orthogonality obstruction for localisations and remaining clauses of \texorpdfstring{\(\mathrm{(H)}\)}{(H)}}
+
+For an arrow \(\sigma : X \to Y\) in a category \(R\), write \(\sigma^{\perp}\)
+for the full subcategory of objects \(W \in R\) orthogonal to \(\sigma\) (i.e.,
+\(\Hom_{R}(\sigma, W) : \Hom_{R}(Y, W) \to \Hom_{R}(X, W)\) is bijective).
+
+\begin{proposition}\label{prop:loc-refl}
+Let \(\Delta_{\mathrm{coc}} = \Cat_{(\emptyset, \mathrm{all\ colim})}\) be
+the \(2\)-category of locally small cocomplete categories and cocontinuous
+functors. Let \(R \in \Delta_{\mathrm{coc}}\) be co-well-powered with a small
+generating set, and let \(\sigma : X \to Y\) be a morphism in \(R\). If the
+localisation \(L : R \to R[\sigma^{-1}]\) exists in \(\Delta_{\mathrm{coc}}\),
+then the orthogonality class \(\sigma^{\perp} \subseteq R\) is reflective in
+\(R\) and equivalent to \(R[\sigma^{-1}]\).
+\end{proposition}
+
+\begin{proof}
+Since \(R\) is locally small, cocomplete, co-well-powered, and has a small
+generating set, Freyd's special adjoint functor theorem (applied to \(R^{\op}\)
+\cite[Ch.~V, \S~8, Thm.~2]{Mac98}) supplies a right adjoint \(U : R[\sigma^{-1}]
+\to R\) to the cocontinuous functor \(L\). For every \(Z \in R[\sigma^{-1}]\),
+\(\Hom_{R}(\sigma, U(Z)) \cong \Hom_{R[\sigma^{-1}]}(L(\sigma), Z)\) is
+bijective because \(L(\sigma)\) is an isomorphism, so \(U(Z) \in
+\sigma^{\perp}\).
+
+For every \(W \in \sigma^{\perp}\), the representable functor
+\(\Hom_{R}(-, W) : R \to \Set^{\op}\) preserves all small colimits and inverts
+\(\sigma\); by the \(2\)-universal property of \(L\) against
+\(\Set^{\op} \in \Delta_{\mathrm{coc}}\), there exists a cocontinuous functor
+\(H_{W} : R[\sigma^{-1}] \to \Set^{\op}\) with \(H_{W} \circ L \cong
+\Hom_{R}(-, W)\). For any \(Z_{1}, Z_{2} \in R[\sigma^{-1}]\), writing \(\Nat\) for natural
+transformations of presheaves (equivalently, opposite \(2\)-cells into
+\(\Set^{\op}\)), the Yoneda lemma, full faithfulness of restriction along \(L\)
+on \(\Hom_{\Delta_{\mathrm{coc}}}(R[\sigma^{-1}], \Set^{\op})\), and the
+adjunction \(L \dashv U\) give bijections
+\begin{align*}
+  \Hom_{R[\sigma^{-1}]}(Z_{1}, Z_{2})
+  &\cong \Nat\bigl(\Hom_{R[\sigma^{-1}]}(-, Z_{1}),\,
+    \Hom_{R[\sigma^{-1}]}(-, Z_{2})\bigr) \\
+  &\cong \Nat\bigl(\Hom_{R[\sigma^{-1}]}(L(-), Z_{1}),\,
+    \Hom_{R[\sigma^{-1}]}(L(-), Z_{2})\bigr) \\
+  &\cong \Nat\bigl(\Hom_{R}(-, U(Z_{1})),\, \Hom_{R}(-, U(Z_{2}))\bigr)
+  \cong \Hom_{R}(U(Z_{1}), U(Z_{2})),
+\end{align*}
+showing that \(U\) is fully faithful. Hence the counit \(\varepsilon : L U
+\xrightarrow{\sim} \id\) is an isomorphism, and the unit \(\eta : \id_{R}
+\Rightarrow U L\) exhibits the essential image \(\mathcal{E}\) of \(U\) as a
+reflective subcategory of \(R\) contained in \(\sigma^{\perp}\). Finally, for
+any \(W \in \sigma^{\perp}\), the triangle identity shows that \(L(\eta_{W})\)
+is an isomorphism with inverse \(\varepsilon_{L(W)}\). Applying \(H_{W}\) and
+using \(H_{W} \circ L \cong \Hom_{R}(-, W)\) shows that
+\(\Hom_{R}(\eta_{W}, W) : \Hom_{R}(U L(W), W) \to \Hom_{R}(W, W)\) is
+bijective. Pick \(r : U L(W) \to W\) with \(r \circ \eta_{W} = \id_{W}\). Then
+\((\eta_{W} \circ r) \circ \eta_{W} = \eta_{W} = \id_{U L(W)} \circ
+\eta_{W}\). Because \(L(\eta_{W})\) is an isomorphism,
+\(\Hom_{R}(\eta_{W}, U L(W)) \cong \Hom_{R[\sigma^{-1}]}(L(\eta_{W}), L(W))\)
+is bijective, forcing \(\eta_{W} \circ r = \id_{U L(W)}\). Thus \(\eta_{W}\) is
+an isomorphism, so \(\sigma^{\perp} = \mathcal{E} \simeq R[\sigma^{-1}]\).
+\end{proof}
+
+\begin{remark}[Open status of clauses~(2)--(5) of \(\mathrm{(H)}\)]\label{rem:H-open}
+In \(\Delta = \Cat_{(\mathrm{fin\ lim},\, \mathrm{all\ colim})}\), clause~(1)
+of hypothesis~\(\mathrm{(H)}\) holds unconditionally by
+Theorem~\ref{thm:envelope}. Clauses~(2)--(5) (localisations \(R[\Sigma^{-1}]\),
+equalisations, adjunctions of arrows \(R\langle H \rangle\), \(2\)-colimits of
+small chains, and \(2\)-pushouts in \(\Delta\)) remain
+\texttt{open (the obstruction stated exactly)}. The obstruction is twofold:
+(i)~even for \(R = \widetilde{I}\), inverting an arrow, equalising a parallel
+pair, or adjoining an arrow between compound objects destroys the subformula
+property~\(\mathrm{(N6)}\) of Theorem~\ref{thm:envelope}, because composites
+through intermediate objects of unbounded ordinal rank \(< \kappa\) can no
+longer be eliminated, leaving local \(\mathcal{U}\)-smallness of the ambient
+universal construction unestablished; and (ii)~for general non-locally-presentable
+\(R \in \Delta\), Proposition~\ref{prop:loc-refl} shows that already in
+\(\Delta_{\mathrm{coc}}\) localisations tie directly to the Freyd--Kelly
+orthogonal subcategory problem \cite{FK72}, while in \(\Delta\) representables
+\(\Hom_{R}(-, W) : R \to \Set^{\op}\) need not preserve finite limits, so
+adjoint-functor tests against \(\Set^{\op}\) do not directly transfer.
+\end{remark}
+
+\section*{Attribution}
+This note was produced by Gemini 4 Neon (Google) at extra high effort,
+Antigravity, worker q24. No human has checked this note.
+
+\begin{thebibliography}{99}
+
+\bibitem{AR94}
+J. Ad\'amek and J. Rosick\'y,
+\emph{Locally Presentable and Accessible Categories},
+London Math. Soc. Lecture Note Ser.~189, Cambridge Univ. Press, Cambridge, 1994,
+\url{https://doi.org/10.1017/CBO9780511600579}.
+
+\bibitem{SGA4I}
+M. Artin, A. Grothendieck, and J.-L. Verdier (eds.),
+\emph{Th\'eorie des topos et cohomologie \'etale des sch\'emas (SGA~4), tome~1},
+Lecture Notes in Math.~269, Springer, Berlin, 1972,
+\url{https://doi.org/10.1007/BFb0081551}.
+
+\bibitem{SGA4IV}
+M. Artin, A. Grothendieck, and J.-L. Verdier (eds.),
+\emph{Th\'eorie des topos et cohomologie \'etale des sch\'emas (SGA~4), tome~1, Expos\'e~IV},
+Lecture Notes in Math.~269, Springer, Berlin, 1972, pp.~299--525,
+\url{https://doi.org/10.1007/BFb0081551}.
+
+\bibitem{BKP89}
+R. Blackwell, G. M. Kelly, and A. J. Power,
+\emph{Two-dimensional monad theory},
+J. Pure Appl. Algebra 59 (1989), 1--41,
+\url{https://doi.org/10.1016/0022-4049(89)90160-6}.
+
+\bibitem{FK72}
+P. J. Freyd and G. M. Kelly,
+\emph{Categories of continuous functors, I},
+J. Pure Appl. Algebra 2 (1972), 169--191,
+\url{https://doi.org/10.1016/0022-4049(72)90001-1}.
+
+\bibitem{GU71}
+P. Gabriel and F. Ulmer,
+\emph{Lokal pr\"asentierbare Kategorien},
+Lecture Notes in Math.~221, Springer, Berlin, 1971,
+\url{https://doi.org/10.1007/BFb0059396}.
+
+\bibitem{Gai64}
+H. Gaifman,
+\emph{Infinite Boolean polynomials I},
+Fund. Math. 54 (1964), 229--250,
+\url{https://doi.org/10.4064/fm-54-3-229-250}.
+
+\bibitem{Hal64}
+A. W. Hales,
+\emph{On the non-existence of free complete Boolean algebras},
+Fund. Math. 54 (1964), 45--66,
+\url{https://doi.org/10.4064/fm-54-1-45-66}.
+
+\bibitem{Hua26}
+M. Hua,
+\emph{Grothendieck's \guillemotleft problem three\guillemotright: generation under limits and algebraic theories relative to a class of limits},
+Hexagon 2612.00855v3 (2026),
+\url{https://hexagonmath.org/2612.00855v3}.
+
+\bibitem{Hua26b}
+M. Hua,
+\emph{The open problems of Grothendieck's 1973 Buffalo lectures, and what became of them},
+Hexagon 2612.01107v3 (2026),
+\url{https://hexagonmath.org/2612.01107v3}.
+
+\bibitem{Jec03}
+T. Jech,
+\emph{Set Theory},
+3rd Millennium ed., Springer Monogr. Math., Springer, Berlin, 2003,
+\url{https://doi.org/10.1007/3-540-44761-X}.
+
+\bibitem{Joy95}
+A. Joyal,
+\emph{Free bicomplete categories},
+C. R. Math. Rep. Acad. Sci. Canada 17 (1995), no.~5, 219--224.
+
+\bibitem{Kel82}
+G. M. Kelly,
+\emph{Basic Concepts of Enriched Category Theory},
+London Math. Soc. Lecture Note Ser.~64, Cambridge Univ. Press, Cambridge, 1982;
+reprinted in Repr. Theory Appl. Categ. 10 (2005), 1--136,
+\url{http://www.tac.mta.ca/tac/reprints/articles/10/tr10abs.html}.
+
+\bibitem{KL97}
+G. M. Kelly and S. Lack,
+\emph{On property-like structures},
+Theory Appl. Categ. 3 (1997), no.~9, 213--250.
+
+\bibitem{KL00}
+G. M. Kelly and S. Lack,
+\emph{On the monadicity of categories with chosen colimits},
+Theory Appl. Categ. 7 (2000), no.~7, 148--170.
+
+\bibitem{Lac10}
+S. Lack,
+\emph{A 2-categories companion},
+in \emph{Towards Higher Categories}, IMA Vol. Math. Appl.~152, Springer, New York, 2010, pp.~105--191,
+\url{https://doi.org/10.1007/978-1-4419-1524-5_4}.
+
+\bibitem{Mac98}
+S. Mac~Lane,
+\emph{Categories for the Working Mathematician},
+2nd ed., Grad. Texts in Math.~5, Springer, New York, 1998,
+\url{https://doi.org/10.1007/978-1-4757-4721-8}.
+
+\bibitem{Par74}
+R. Par\'e,
+\emph{Colimits in topoi},
+Bull. Amer. Math. Soc. 80 (1974), 556--561,
+\url{https://doi.org/10.1090/S0002-9904-1974-13497-X}.
+
+\bibitem{Whi41}
+P. M. Whitman,
+\emph{Free lattices},
+Ann. of Math. (2) 42 (1941), 325--330,
+\url{https://doi.org/10.2307/1969001}.
+
+\end{thebibliography}
+
+\end{document}

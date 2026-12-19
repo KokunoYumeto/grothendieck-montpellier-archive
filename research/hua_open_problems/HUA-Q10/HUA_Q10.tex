@@ -1,0 +1,622 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.7cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\hypersetup{
+  pdftitle={Not every homomorphism to two-torsion is the symmetry invariant of a Picard stack: a negative answer to a question of Grothendieck},
+  pdfauthor={Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q10}
+}
+
+\setlength{\emergencystretch}{3em}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Ab}{\mathbf{Ab}}
+\newcommand{\Set}{\mathbf{Set}}
+\newcommand{\Vect}{\mathbf{Vect}}
+\newcommand{\Mod}{\mathbf{Mod}}
+\newcommand{\PicGrp}{\mathbf{PicGrp}}
+\newcommand{\Ho}{\mathrm{Ho}}
+\newcommand{\Fun}{\mathrm{Fun}}
+\newcommand{\PSh}{\mathrm{PSh}}
+\newcommand{\Sh}{\mathrm{Sh}}
+\newcommand{\Hom}{\mathrm{Hom}}
+\newcommand{\End}{\mathrm{End}}
+\newcommand{\Aut}{\mathrm{Aut}}
+\newcommand{\Ext}{\mathrm{Ext}}
+\newcommand{\Tor}{\mathrm{Tor}}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\Spec}{\mathrm{Spec}}
+\newcommand{\Aff}{\mathrm{Aff}}
+\newcommand{\Perf}{\mathrm{Perf}}
+\newcommand{\im}{\mathrm{im}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\coker}{\mathrm{coker}}
+\newcommand{\Ga}{\mathbb{G}_{a}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\RP}{\mathbb{R}\mathrm{P}}
+\newcommand{\calA}{\mathcal{A}}
+\newcommand{\calB}{\mathcal{B}}
+\newcommand{\calC}{\mathcal{C}}
+\newcommand{\calE}{\mathcal{E}}
+\newcommand{\calM}{\mathcal{M}}
+\newcommand{\calN}{\mathcal{N}}
+\newcommand{\calP}{\mathcal{P}}
+\newcommand{\calS}{\mathcal{S}}
+\newcommand{\calT}{\mathcal{T}}
+\newcommand{\calV}{\mathcal{V}}
+
+\title{Not every homomorphism to two-torsion is the symmetry\\
+invariant of a Picard stack: a negative answer to a\\
+question of Grothendieck}
+\author{Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q10}
+\date{18 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer in the negative a question of Grothendieck concerning the symmetry invariant of Picard stacks, catalogued as Problem~10 in M.~Hua, \emph{\'Enonc\'es des notes de travail de Grothendieck d\'emontr\'es en Lean~4, et questions ouvertes}, Hexagon~2611.00125v3 (2026), pp.~449--450. For any Grothendieck topos \(\calT\), any abelian sheaves \(M, N \in \Ab(\calT)\), and any homomorphism \(\sigma \colon M \to {}_2 N\), we prove that if \(\sigma\) is the symmetry invariant of a Picard stack pinned by \(M\) and \(N\), then there exists an extension of abelian sheaves \(0 \to N/2N \xrightarrow{\iota} E \xrightarrow{\pi} {}_2 M \to 0\) in \(\Ab(\calT)\) whose multiplication-by-\(2\) endomorphism equals \(\iota \circ \bar{\sigma} \circ \pi\) (Theorem~\ref{thm:main-obstruction}). In particular, when \(M = N\) is an \(\F_2\)-vector space sheaf and \(\sigma = \id_M\), the sheaf \(M\) must admit a \(\Z/4\)-flat lift in \(\Ab(\calT)\). Using this criterion, we exhibit four counterexamples: the finite three-object presheaf topos \(\Fun(\{0, \F_2, \F_2^2\}, \Set)\) (and hence Grothendieck's classifying topos of \(\F_2\)-vector spaces and the classifying topos of abelian groups), the additive group \(\Ga\) on the big Zariski, \'etale, or fppf site of any non-empty affine \(\F_2\)-scheme, the topos \(BG\) of \(G\)-sets for \(G = (\Z/2)^3\) acting on \(\F_2^4\), and the spatial topos \(\Sh((\RP^2)^3)\) with a locally constant sheaf of rank \(4\) over \(\F_2\). An independent computation using Mac~Lane's cubical complex directly confirms that Breen's obstruction class \(k_I \in \Ext^3(I, I)\) is nonzero on \(\{0, \F_2, \F_2^2\}\).
+
+\medskip
+\noindent\emph{Status:} Refuted here (counterexample with its proof in this note). Produced by Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q10. No human has checked this note.
+\end{abstract}
+
+\section*{Problem statement}
+
+We reproduce the problem in the notation of M.~Hua \cite[Part~II, Problem~10, pp.~449--450]{Hua2026}:
+
+\begin{quote}
+\textbf{Problem 10 (Realising the symmetry invariant of a Picard stack).}
+Let \(M, N\) be abelian sheaves on a topos, and \({}_2 N\) the \(2\)-torsion of \(N\). Is every homomorphism \(M \to {}_2 N\) the symmetry invariant of a Picard stack pinned by \(M\) and \(N\)?
+\end{quote}
+
+Here a \emph{Picard stack} on a topos \(\calT\) means a stack in groupoids \(\calP\) equipped with a group-like symmetric monoidal structure, not assumed strictly commutative (in the terminology of Deligne \cite[Expos\'e~XVIII, \S1.4]{DeligneSGA4} and Breen \cite[\S1.8, pp.~26--27]{Breen1994}); \emph{pinned by \(M\) and \(N\)} means equipped with isomorphisms \(\underline{\pi}_0(\calP) \cong M\) and \(\underline{\pi}_1(\calP) \cong N\) of abelian sheaves, and the \emph{symmetry invariant} \(\sigma_{\calP} \colon M \to {}_2 N\) assigns to a local section \(X\) of \(\calP\) the self-symmetry \(\tau_{X,X} \in \Aut(X + X) \cong N\).
+
+\medskip
+\noindent\textbf{Outcome:} \texttt{refuted here (counterexample with its proof in this note)}.
+
+\section{Where the problem already stands}
+\label{sec:background}
+
+\subsection{Archival origin and published human literature}
+
+\paragraph{Grothendieck's letters of 1974 and 1975.}
+The question originates in Grothendieck's letter to Deligne dated 27~August 1974 (Montpellier archive, folder~134-1, scans~4--7; forwarded by Deligne to Breen). Writing \(E(M, N) = \tau_{\le 2} \mathbf{R}\underline{\Hom}(M, N)\), Grothendieck proposes a distinguished triangle
+\[
+  E(M, N) \longrightarrow E'(M, N) \longrightarrow \underline{\Hom}(M, {}_2 N)[-2] \longrightarrow E(M, N)[1],
+\]
+inducing in degree~\(2\) an exact sequence of sheaves
+\[
+  0 \longrightarrow \underline{\Ext}^2(M, N) \longrightarrow P(M, N) \xrightarrow{\;\sigma\;} \underline{\Hom}(M, {}_2 N) \longrightarrow 0,
+\]
+where \(P(M, N)\) classifies Picard stacks pinned by \(M\) and \(N\) up to equivalence, \(\underline{\Ext}^2(M, N)\) corresponds to strictly commutative Picard stacks, and \(\sigma\) sends a local object \(L\) to the self-symmetry of \(L \otimes L\) in \({}_2 N\). On scan~6 (p.~5 of the letter), Grothendieck states without proof that every homomorphism \(M \to {}_2 N\) comes from a Picard stack pinned by \(M, N\), noting that \emph{a priori} the obstruction lies in \(\Ext^3(\calT; M, N)\) and claiming that a ``universal'' argument proves it vanishes.
+
+As reported by Hua \cite[pp.~449--450]{Hua2026}, Grothendieck withdrew that vanishing claim in a letter to Breen dated 5~February 1975 (IH\'ES, fonds Grothendieck--Illusie, 1ILL21, p.~1; the text reproduced in the appendix to \emph{Pursuing Stacks}, Montpellier folder~134-2, scans~38--39, omits this opening and was inspected directly, whereas 1ILL21~p.~1 was not inspected directly). In the 1975 letter he retains the obstruction homomorphism \(\Hom(M, {}_2 N) \to \Ext^3(M, N)\) and the reduction to the universal case in which \(M = N\) is the universal sheaf of \(\F_2\)-vector spaces, while acknowledging that his earlier vanishing of \(\Ext^i(M, N)\) for \(i \ge 1\) rested on a miscalculation (\emph{calcul compl\`etement canul\'e}). He did not determine whether the obstruction is nonzero.
+
+\paragraph{Strict and general Picard stacks: Deligne, Ho\`ang Xu\^an S\'inh, Breen, and Johnson--Osorno.}
+Deligne \cite[Expos\'e~XVIII, Definition~1.4.2, Proposition~1.4.15, Corollary~1.4.17]{DeligneSGA4} establishes an equivalence between the homotopy category of strictly commutative Picard stacks on a site \(\calS\) and \(D^{[-1,0]}(\Ab(\calT))\). In particular, equivalence classes of strictly commutative Picard stacks pinned by \(M\) and \(N\) are classified by \(\Ext^2_{\Ab(\calT)}(M, N)\). This result bears on the problem (opened at the locator; does not settle it).
+
+Over the punctual topos \(\Set\), the classification of categorical groups and symmetric categorical groups is due to Ho\`ang Xu\^an S\'inh \cite{Sinh1975} (not inspected directly; cited via Breen \cite[pp.~14, 129]{Breen1994}) and Joyal--Street \cite{JoyalStreet1993}; Johnson--Osorno \cite[Sections~1 and~5]{JohnsonOsorno2012} (opened) formalize the equivalence between Picard groupoids and connective \(1\)-truncated spectra (stable \(1\)-types) and their Postnikov invariants. Over \(\Set\), every homomorphism \(\sigma \colon M \to {}_2 N\) is realized by a Picard groupoid pinned by \(M\) and \(N\) (see Section~\ref{sec:controls} below).
+
+For a general Grothendieck topos \(\calT\), Breen \cite[\S1.8, pp.~26--27; \S7.9, eq.~(7.9.2), pp.~135--137]{Breen1994} (opened) interprets equivalence classes of Picard stacks pinned by \(M\) and \(N\) via the stable Eilenberg--Mac~Lane cohomology group \(H^5(K(M, 3), N)\) and exhibits the exact sequence coming from the universal coefficient spectral sequence for \(K(M, 3)\) (using the low-degree stable homology \(H_3(K(M,3);\Z) = M\), \(H_4(K(M,3);\Z) = 0\), \(H_5(K(M,3);\Z) = M/2M\) of Eilenberg--Mac~Lane \cite[Theorem~21.1]{EilenbergMacLane1954}):
+\begin{equation}
+\label{eq:breen-uct}
+  0 \to \Ext^2_{\Ab(\calT)}(M, N)
+    \to H^5(K(M, 3), N)
+    \xrightarrow{\sigma} \Hom_{\Ab(\calT)}(M/2M, N)
+    \xrightarrow{d_3} \Ext^3_{\Ab(\calT)}(M, N).
+\end{equation}
+Since \(\Hom_{\Ab(\calT)}(M/2M, N) \cong \Hom_{\Ab(\calT)}(M, {}_2 N)\), a homomorphism \(\sigma \colon M \to {}_2 N\) is realized by a Picard stack pinned by \(M\) and \(N\) precisely when \(d_3(\sigma) = 0\) in \(\Ext^3_{\Ab(\calT)}(M, N)\). Breen \cite[\S2 and \S6--\S7]{Breen1999} (opened via \texttt{arXiv:math/9809104}) also develops the universal coefficient spectral sequence \(E_2^{p,q} = \Ext^p(H_q(B), A) \Rightarrow H^{p+q}(B, A)\) for monoidal stacks and multiextensions. Neither \cite{Breen1994} nor \cite{Breen1999} evaluates whether the differential \(d_3\) in \eqref{eq:breen-uct} can be nonzero; both bear on the problem (opened at the locators; do not settle it).
+
+\paragraph{Higher \(\Ext\) of \(\Ga\), Mac~Lane cohomology, and Moore spaces.}
+Breen \cite{Breen1975} (opened) proves vanishing of \'etale-sheafified \(\mathcal{E}\mathrm{xt}^i(G, H)\) for \(1 < i < 2p-2\) for finite flat \(G\) and smooth quasi-projective \(H\). In \cite[Theorem~1.3, p.~47; Corollary, p.~41; Examples~1.4--1.6, pp.~47--48]{Breen1978} (opened), Breen computes \(\Ext^*_{\Mod_{\F_p}}(\Ga, \Ga)\) on the big Zariski, \'etale, fppf, or presheaf site of an affine \(\F_p\)-scheme using canonical Eilenberg--Mac~Lane resolutions: \(\Ext^{2j+1}_{\Mod_{\F_p}}(\Ga, \Ga) = 0\) and \(\Ext^{2j}_{\Mod_{\F_p}}(\Ga, \Ga) \cong H / I_j\) for \(j > 0\), where \(H = \End_{\F_p}(\Ga) = \F_p[F]\) (over \(\F_p\)) and \(I_j = (F^{v_p(j!)+1})\) (in particular, for \(p=2\) and \(j=1\), \(\Ext^2_{\Mod_{\F_2}}(\Ga, \Ga) \cong \F_2[F]/(F) \cong \F_2\)); on the perfect site, Breen deduces \(\Ext^n_{\Ab}(\Ga^{\mathrm{perf}}, \Ga^{\mathrm{perf}}) = 0\) for \(n > 1\). Mac~Lane's cubical complex \(Q_*\) \cite{MacLane1957} computes the same stable homology in functor categories; see Jibladze--Pirashvili \cite{JibladzePirashvili1991,JibladzePirashvili2007} (the 2007 paper opened) and Franjou--Lannes--Schwartz \cite{FranjouLannesSchwartz1994} for \(\Ext^*\) in functor categories over finite fields.
+
+Hua \cite[p.~450]{Hua2026} points out a connection with Baues \cite[Remark~1.5.5]{Baues1996} (paywalled; not inspected directly, whereas Baues's framework of linear extensions of categories in \cite[Chapter~IV]{Baues1989} was opened): on the classifying topos of abelian groups, a Picard stack pinned by the generic abelian group \(U\) and \(U/2U\) with invariant \(U \twoheadrightarrow U/2U\) would produce a functorial assignment of \(1\)-truncated Moore spectra on finitely generated abelian groups, whereas Baues \cite[Remark~1.5.5]{Baues1996} states that the homotopy category of stable Moore spaces on finitely generated abelian groups is a non-split linear extension of finitely generated abelian groups (split on cyclic groups).
+
+\paragraph{Distance to nearest known work.}
+Breen \cite[\S7.9, eq.~(7.9.2), p.~136]{Breen1994} identifies the obstruction map \(d_3 \colon \Hom(M/2M, N) \to \Ext^3(M, N)\) without showing that it is nonzero on any topos, and Hua \cite[p.~450]{Hua2026} notes that Baues's non-splitting remark \cite[Remark~1.5.5]{Baues1996} would suggest non-vanishing on the classifying topos of abelian groups if translated to Picard stacks. No inspected published source proves that \(d_3 \neq 0\) or exhibits a topos and sheaves \((M, N, \sigma)\) with no realizing Picard stack.
+
+\subsection{Status in our existing work}
+
+Inspection of our public Hexagon postings and unpublished archival draft notes confirms that Problem~10 was not settled prior to this note. Our published papers on Picard schemes (\texttt{hexagon:2612.00016v1}) and Picard restriction (\texttt{hexagon:2612.01325v1}) concern algebraic varieties rather than Picard stacks. Unpublished draft reading notes on Montpellier folder~134-1 transcribe Grothendieck's 1974 letter, record the basis-dependent realization over \(\Set\), and leave the universal vanishing of the \(\Ext^3\) obstruction open without reference to the 1975 retraction.
+
+\section{The \(\Z/4\)-extension obstruction for Picard stacks}
+\label{sec:obstruction}
+
+\subsection{Picard groupoids, Picard stacks, and the symmetry invariant}
+
+We fix standard conventions following Deligne \cite[Expos\'e~XVIII, \S1.4]{DeligneSGA4} and Breen \cite[\S1.8]{Breen1994}.
+
+\begin{definition}
+A \emph{Picard groupoid} is a non-empty groupoid \(\calM\) equipped with a bifunctor \(+ \colon \calM \times \calM \to \calM\), an associativity isomorphism \(\sigma_{X,Y,Z} \colon (X + Y) + Z \xrightarrow{\sim} X + (Y + Z)\), and a symmetry isomorphism \(\tau_{X,Y} \colon X + Y \xrightarrow{\sim} Y + X\) satisfying the pentagon axiom, the hexagon axiom, and the involutivity identity \(\tau_{Y,X} \circ \tau_{X,Y} = \id_{X+Y}\), such that for every \(X \in \calM\) the translation functor \(X + (-) \colon \calM \to \calM\) is an equivalence of categories.
+\end{definition}
+
+Every Picard groupoid admits a unit object \((0, e \colon 0 + 0 \xrightarrow{\sim} 0)\) together with canonical unit isomorphisms \(\lambda_X \colon 0 + X \xrightarrow{\sim} X\) and \(\rho_X \colon X + 0 \xrightarrow{\sim} X\) satisfying \(\lambda_0 = \rho_0 = e\), \(\rho_X = \lambda_X \circ \tau_{X,0}\), and the triangle coherence \((\rho_X + \id_Y) \circ \sigma_{X,0,Y}^{-1} = \id_X + \lambda_Y\) (cf.\ \cite[Expos\'e~XVIII, 1.4.4]{DeligneSGA4}). Let \(\pi_0(\calM)\) denote the abelian group of isomorphism classes of objects of \(\calM\), and \(\pi_1(\calM) = \Aut_{\calM}(0)\). For every object \(Y \in \calM\), the map
+\[
+  \theta_Y \colon \pi_1(\calM) \xrightarrow{\;\sim\;} \Aut_{\calM}(Y),
+  \qquad
+  \theta_Y(\beta) = \lambda_Y \circ (\beta + \id_Y) \circ \lambda_Y^{-1},
+\]
+is a group isomorphism. By naturality of \(\lambda\), every morphism \(f \colon Y \to Z\) in \(\calM\) satisfies \(f \circ \theta_Y(\beta) = \theta_Z(\beta) \circ f\); in particular, \(\pi_1(\calM)\) is abelian and \(\theta_Y(\beta)\) is central in \(\Aut_{\calM}(Y)\). By the triangle identities for \(\lambda\) and \(\rho\) together with \(\rho_Y = \lambda_Y \circ \tau_{Y,0}\), we have \(\theta_{Y+Z}(\beta) = \theta_Y(\beta) + \id_Z = \id_Y + \theta_Z(\beta)\).
+
+\begin{lemma}[Rigidity of the unit object]
+\label{lem:unit-rigid}
+If \((0, e)\) and \((0', e')\) are two unit objects of a Picard groupoid \(\calM\), there is a unique isomorphism \(u \colon 0 \xrightarrow{\sim} 0'\) satisfying \(u \circ e = e' \circ (u + u)\).
+\end{lemma}
+
+\begin{proof}
+Existence is standard (pick \(u \colon 0 \xrightarrow{\sim} 0'\) and adjust by the unique \(\beta \in \Aut(0')\) solving \(u \circ e = \theta_{0'}(\beta) \circ e' \circ (u + u)\)). For uniqueness, if \(v = \theta_{0'}(\beta) \circ u\) also satisfies \(v \circ e = e' \circ (v + v)\), then
+\[
+  \theta_{0'}(\beta) \circ e' \circ (u + u)
+  = v \circ e
+  = e' \circ (v + v)
+  = e' \circ \bigl(\theta_{0'}(\beta) + \theta_{0'}(\beta)\bigr) \circ (u + u)
+  = \theta_{0'}(2\beta) \circ e' \circ (u + u).
+\]
+Canceling the isomorphism \(e' \circ (u + u)\) gives \(\theta_{0'}(\beta) = \theta_{0'}(2\beta)\), hence \(\beta = \id_{0'}\) and \(v = u\).
+\end{proof}
+
+For every object \(X \in \calM\), the \emph{symmetry invariant} \(\sigma_{\calM}(X) \in \pi_1(\calM)\) is the unique element satisfying
+\[
+  \theta_{X+X}\bigl(\sigma_{\calM}(X)\bigr) = \tau_{X, X} \in \Aut_{\calM}(X + X).
+\]
+Naturality of \(\tau\) and \(\theta\) shows that \(\sigma_{\calM}(X)\) depends only on the class \([X] \in \pi_0(\calM)\). Since \(\tau_{X,X}^2 = \id_{X+X}\), we have \(2\sigma_{\calM}(X) = 0\), so \(\sigma_{\calM}(X) \in {}_2\pi_1(\calM)\). Applying the hexagon axiom twice and using \(\tau_{Y,X}^{-1} = \tau_{X,Y}\) yields
+\[
+  \tau_{X+Y, X+Y} = s^{-1} \circ (\tau_{X,X} + \tau_{Y,Y}) \circ s
+\]
+for the middle-four interchange \(s \colon (X+Y)+(X+Y) \xrightarrow{\sim} (X+X)+(Y+Y)\) (suppressing associators), whence \(\sigma_{\calM}(X+Y) = \sigma_{\calM}(X) + \sigma_{\calM}(Y)\). Thus \(\sigma_{\calM} \colon \pi_0(\calM) \to {}_2\pi_1(\calM)\) is a group homomorphism, natural with respect to symmetric monoidal functors.
+
+A \emph{Picard stack} \(\calP\) on a site \((\calS, J)\) presenting a Grothendieck topos \(\calT = \Sh(\calS, J)\) is a stack in groupoids over \(\calS\) equipped with a Cartesian bifunctor \(+ \colon \calP \times_{\calS} \calP \to \calP\) and Cartesian associativity and symmetry isomorphisms \(\sigma, \tau\) satisfying the pentagon, hexagon, and symmetry axioms, such that \(\calP\) is locally non-empty and \(X + (-) \colon \calP_U \to \calP_U\) is an equivalence for every \(U \in \calS\) and \(X \in \calP_U\). By Lemma~\ref{lem:unit-rigid} and effective descent for stacks, the locally defined unit objects \((0_V, e_V)\) glue uniquely over every \(U \in \calS\) to a unit object \(0_U \in \calP_U\); hence every fiber category \(\calP_U\) is non-empty and is a Picard groupoid. Choosing a cleavage yields a pseudofunctor \(\calS^{\mathrm{op}} \to \PicGrp\), taking each morphism \(u \colon V \to U\) in \(\calS\) to a symmetric monoidal functor \(u^* \colon \calP_U \to \calP_V\) (the monoidal coherence \(\phi_u(X,Y) \colon u^*X + u^*Y \xrightarrow{\sim} u^*(X+Y)\) being induced by Cartesianness of \(+\), and associativity/symmetry coherences following from Cartesianness of \(\sigma, \tau\)), with monoidal natural isomorphisms \(v^* \circ u^* \simeq (uv)^*\) and \(\id_U^* \simeq \id_{\calP_U}\).
+
+The homotopy sheaves of \(\calP\) are \(\underline{\pi}_0(\calP) = a(U \mapsto \pi_0(\calP_U))\) (sheafification of the component presheaf) and \(\underline{\pi}_1(\calP)(U) = \Aut_{\calP_U}(0_U)\) (already a sheaf by the stack axiom). The natural homomorphisms \(\sigma_{\calP_U} \colon \pi_0(\calP_U) \to {}_2\pi_1(\calP_U)\) sheafify to the \emph{symmetry invariant} \(\sigma_{\calP} \colon \underline{\pi}_0(\calP) \to {}_2\underline{\pi}_1(\calP)\). A Picard stack \(\calP\) is \emph{pinned by \(M\) and \(N\)} if it is equipped with isomorphisms \(\underline{\pi}_0(\calP) \cong M\) and \(\underline{\pi}_1(\calP) \cong N\) in \(\Ab(\calT)\).
+
+\subsection{The test Picard groupoid \(\calM_1\) and the functor \(E(\calM)\)}
+
+Let \(\Ho(\PicGrp)\) denote the category whose objects are Picard groupoids and whose morphisms are monoidal natural isomorphism classes of symmetric monoidal functors. In \(\Ho(\PicGrp)\), the morphism set \(\Hom_{\Ho(\PicGrp)}(\calA, \calB)\) carries a commutative addition induced by
+\[
+  F + G \colon \calA \xrightarrow{\;\Delta\;} \calA \times \calA \xrightarrow{\;F \times G\;} \calB \times \calB \xrightarrow{\;+\;} \calB,
+\]
+with neutral element the zero functor \(Z(a) = 0_{\calB}\). Moreover, for any symmetric monoidal functor \(H = (H, \phi_H, \phi_{H,0}) \colon \calB \to \calC\), the structural isomorphism \(\phi_H \colon (+_{\calC}) \circ (H \times H) \xrightarrow{\sim} H \circ (+_{\calB})\) is a monoidal natural isomorphism (because \(\phi_H\) commutes with associators and with the symmetry \(\tau\)), so postcomposition \(H_* \colon \Hom_{\Ho(\PicGrp)}(\calA, \calB) \to \Hom_{\Ho(\PicGrp)}(\calA, \calC)\) preserves addition.
+
+Define the explicit skeletal Picard groupoid \(\calM_1\) (an algebraic model of the \(1\)-truncated mod-\(2\) Moore spectrum \(\tau_{\le 1}(\mathbb{S}/2)\)) as follows:
+\begin{itemize}[nosep]
+  \item objects: \(\Z/2 = \{0, 1\}\), with addition modulo~\(2\);
+  \item morphisms: \(\Hom_{\calM_1}(a, b) = \emptyset\) if \(a \neq b\), and \(\Aut_{\calM_1}(a) = \{0, \varepsilon\} \cong \Z/2\), with composition and addition of morphisms given by addition in \(\Z/2\);
+  \item associativity and unitors: strict (all identities);
+  \item symmetry: \(\tau_{a, b} = a b \cdot \varepsilon \in \Aut_{\calM_1}(a + b)\).
+\end{itemize}
+Because \(a b + b a = 0\) and \((a + b) c = a c + b c\) in \(\Z/2\), \(\calM_1\) is a Picard groupoid with \(\pi_0(\calM_1) = \Z/2\), \(\pi_1(\calM_1) = \Z/2\), and symmetry invariant \(\sigma_{\calM_1}(1) = \varepsilon\).
+
+\paragraph{Outline of Proposition~\ref{prop:test-functor} and Theorem~\ref{thm:main-obstruction}.}
+The idea is to probe any Picard groupoid \(\calM\) by the covariant functor \(E(\calM) = \Hom_{\Ho(\PicGrp)}(\calM_1, \calM)\). A symmetric monoidal functor \(\calM_1 \to \calM\) amounts to choosing an object \(X \in \calM\) together with a trivialization \(\alpha \colon X + X \xrightarrow{\sim} 0\) (so \([X] \in {}_2\pi_0(\calM)\)), while the symmetry constraint forces the generator \(\varepsilon \in \pi_1(\calM_1)\) to map to \(\sigma_{\calM}(X)\). Changing the choice of \(\alpha\) by an automorphism of \(0\) modulo automorphisms of \(X\) gives the kernel \(\pi_1(\calM)/2\pi_1(\calM)\). The crucial step is computing \(2 \cdot [F] = [F + F]\) in \(E(\calM)\): the middle-four interchange \(\mu_{X,X}\) on \((X+X)+(X+X)\) conjugates \(\tau_{X,X}\) by associators, so transporting \(F + F\) to the zero object along \(\alpha\) extracts precisely \(\sigma_{\calM}(X) \bmod 2\pi_1(\calM)\). Applying this functor fiberwise to a Picard stack \(\calP\) on a site \((\calS, J)\) yields a strict presheaf of short exact sequences, and exactness of sheafification produces the obstructed abelian sheaf extension in \(\Ab(\calT)\).
+
+\begin{proposition}
+\label{prop:test-functor}
+For every Picard groupoid \(\calM\), set \(E(\calM) = \Hom_{\Ho(\PicGrp)}(\calM_1, \calM)\).
+\begin{enumerate}[label=\textup{(\roman*)},nosep]
+  \item \(E(\calM)\) is an abelian group under pointwise addition, functorial in \(\calM \in \Ho(\PicGrp)\).
+  \item There is a natural short exact sequence of abelian groups
+  \begin{equation}
+  \label{eq:E-ses}
+    0 \longrightarrow \pi_1(\calM) / 2\pi_1(\calM)
+      \xrightarrow{\;\iota_{\calM}\;} E(\calM)
+      \xrightarrow{\;\pi_{\calM}\;} {}_2\pi_0(\calM)
+      \longrightarrow 0,
+  \end{equation}
+  where \(\pi_{\calM}([F]) = [F(1)]\) and \(\iota_{\calM}(\beta \bmod 2\pi_1(\calM))\) is represented by the functor \(F_{\beta}\) sending both objects of \(\calM_1\) to \(0_{\calM}\), sending \(\varepsilon\) to \(\id_0\), and having monoidal constraint \(\phi(1, 1) = \beta \circ \lambda_0 \colon 0 + 0 \xrightarrow{\sim} 0\) (and \(\lambda_0\) on the remaining pairs).
+  \item For every \(e \in E(\calM)\),
+  \begin{equation}
+  \label{eq:E-times2}
+    2 e = \iota_{\calM}\bigl(\sigma_{\calM}(\pi_{\calM}(e)) \bmod 2\pi_1(\calM)\bigr).
+  \end{equation}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\emph{Step 1: Description of symmetric monoidal functors \(\calM_1 \to \calM\).}
+Any symmetric monoidal functor \((F, \phi, \phi_0) \colon \calM_1 \to \calM\) is monoidally naturally isomorphic to one with \(F(0) = 0_{\calM}\), \(\phi_0 = \id_0\), and \(\phi(0, 0) = \lambda_0\), \(\phi(0, 1) = \lambda_{F(1)}\), \(\phi(1, 0) = \rho_{F(1)}\) (transport \(F(0)\) to \(0_{\calM}\) via \(\phi_0^{-1}\); the unit axioms then fix \(\phi(0, a)\) and \(\phi(a, 0)\)). Write \(X = F(1)\) and \(\alpha = \phi(1, 1) \colon X + X \xrightarrow{\sim} 0\). Then \([X] \in {}_2\pi_0(\calM)\), and symmetry coherence at \((1, 1)\) reads
+\[
+  \alpha \circ \tau_{X,X} = F(\tau_{1,1}) \circ \alpha = F(\varepsilon) \circ \alpha = \alpha \circ \theta_{X+X}(F(\varepsilon)),
+\]
+which forces \(F(\varepsilon) = \sigma_{\calM}(X) \in {}_2\pi_1(\calM)\).
+
+Conversely, given ANY object \(X \in \calM\) and ANY isomorphism \(\alpha \colon X + X \xrightarrow{\sim} 0\), define \(F_{X,\alpha} \colon \calM_1 \to \calM\) by \(F(0) = 0\), \(F(1) = X\), \(F(\varepsilon) = \sigma_{\calM}(X)\) on \(\Aut(0)\) (and \(\theta_X(\sigma_{\calM}(X))\) on \(\Aut(1)\)), \(\phi_0 = \id_0\), \(\phi(0,0) = \lambda_0\), \(\phi(0,1) = \lambda_X\), \(\phi(1,0) = \rho_X\), and \(\phi(1,1) = \alpha\). Symmetry coherence holds on all four pairs \((a, b) \in (\Z/2)^2\): for \((0,0)\), \((0,1)\), \((1,0)\) by \(\rho = \lambda \circ \tau_{-,0}\), and for \((1,1)\) by definition of \(F(\varepsilon) = \sigma_{\calM}(X)\). Associativity coherence holds on the seven triples \((a,b,c) \in (\Z/2)^3 \setminus \{(1,1,1)\}\) by the standard unit coherence identities of a monoidal category. For \((1,1,1)\), we must verify
+\[
+  \lambda_X \circ (\alpha + \id_X) = \rho_X \circ (\id_X + \alpha) \circ \sigma_{X,X,X}
+  \colon (X + X) + X \longrightarrow X.
+\]
+Using \(\rho_X = \lambda_X \circ \tau_{X,0}\) and naturality of \(\tau\), the right-hand side equals
+\[
+  \lambda_X \circ \tau_{X,0} \circ (\id_X + \alpha) \circ \sigma_{X,X,X}
+  = \lambda_X \circ (\alpha + \id_X) \circ \tau_{X, X+X} \circ \sigma_{X,X,X}.
+\]
+The hexagon axiom for \((X, X, X)\) states
+\[
+  \sigma_{X,X,X} \circ \tau_{X, X+X} \circ \sigma_{X,X,X}
+  = (\id_X + \tau_{X,X}) \circ \sigma_{X,X,X} \circ (\tau_{X,X} + \id_X).
+\]
+Since \(\tau_{X,X} + \id_X = \theta_{(X+X)+X}(\sigma_{\calM}(X))\) and \(\id_X + \tau_{X,X} = \theta_{X+(X+X)}(\sigma_{\calM}(X))\), naturality of \(\theta\) and \(2\sigma_{\calM}(X) = 0\) give
+\[
+  (\id_X + \tau_{X,X}) \circ \sigma_{X,X,X} \circ (\tau_{X,X} + \id_X)
+  = \theta_{X+(X+X)}(2\sigma_{\calM}(X)) \circ \sigma_{X,X,X}
+  = \sigma_{X,X,X}.
+\]
+Canceling \(\sigma_{X,X,X}\) on the left gives \(\tau_{X, X+X} \circ \sigma_{X,X,X} = \id_{(X+X)+X}\), so the \((1,1,1)\) associativity square commutes. Hence \(F_{X,\alpha}\) is a symmetric monoidal functor, and \(\pi_{\calM}\) is surjective onto \({}_2\pi_0(\calM)\).
+
+\emph{Step 2: Monoidal natural isomorphisms and exactness of \eqref{eq:E-ses}.}
+A monoidal natural isomorphism \(\eta \colon F_{X,\alpha} \xrightarrow{\sim} F_{X',\alpha'}\) satisfies \(\eta_0 = \id_0\) (by unit compatibility) and consists of an isomorphism \(\eta_1 \colon X \xrightarrow{\sim} X'\) such that
+\begin{equation}
+\label{eq:mon-nat}
+  \alpha' \circ (\eta_1 + \eta_1) = \alpha \colon X + X \longrightarrow 0
+\end{equation}
+(naturality on \(\varepsilon\) is automatic because \(\sigma_{\calM}(X) = \sigma_{\calM}(X')\) and \(\theta\) commutes with all morphisms, and monoidality at \((0,0), (0,1), (1,0)\) follows from naturality of \(\lambda, \rho\)). For \(X = X' = 0\), \(\alpha = \beta \circ \lambda_0\), and \(\alpha' = \beta' \circ \lambda_0\), equation~\eqref{eq:mon-nat} holds for \(\eta_1 \in \Aut(0) = \pi_1(\calM)\) if and only if \(\beta' + 2\eta_1 = \beta\) in \(\pi_1(\calM)\). Thus \(\iota_{\calM}\) is well-defined and injective. Any \([F_{X,\alpha}] \in \ker(\pi_{\calM})\) has an isomorphism \(\eta_1 \colon X \xrightarrow{\sim} 0\), which by~\eqref{eq:mon-nat} transports \(F_{X,\alpha}\) to \(F_{0, \alpha \circ (\eta_1^{-1} + \eta_1^{-1})} = F_{\beta}\) for a unique \(\beta \in \pi_1(\calM)\); hence \(\im(\iota_{\calM}) = \ker(\pi_{\calM})\).
+
+\emph{Step 3: Abelian group law and the formula \eqref{eq:E-times2}.}
+Pointwise addition is associative and commutative on \(\Hom_{\Ho(\PicGrp)}(\calM_1, \calM)\) with identity \([Z] = [F_0]\), and \(\pi_{\calM}([F + G]) = \pi_{\calM}([F]) + \pi_{\calM}([G])\). For \(F_{\beta} + F_{\beta'}\), the middle-four interchange \(\mu_{0,0}\) on \((0+0)+(0+0)\) is the identity (as \(\tau_{0,0} = \id_{0+0}\)), so transporting \(0 + 0 \xrightarrow{\lambda_0} 0\) via \eqref{eq:mon-nat} gives \([F_{\beta}] + [F_{\beta'}] = [F_{\beta + \beta'}]\), proving that \(\iota_{\calM}\) preserves addition. Since both \(\pi_1(\calM)/2\pi_1(\calM)\) and \({}_2\pi_0(\calM)\) are groups and \eqref{eq:E-ses} is exact as pointed sets with additive maps, every element of \(E(\calM)\) has an additive inverse, so \(E(\calM)\) is an abelian group.
+
+Finally, let \(e = [F_{X,\alpha}] \in E(\calM)\). Then \(F_{X,\alpha} + F_{X,\alpha}\) sends \(1 \mapsto X + X\), with monoidal coherence at \((1,1)\) equal to
+\[
+  \phi_{2F}(1, 1) = \lambda_0 \circ (\alpha + \alpha) \circ \mu_{X, X}
+  \colon (X + X) + (X + X) \longrightarrow 0,
+\]
+where \(\mu_{X, X} \colon (X + X) + (X + X) \xrightarrow{\sim} (X + X) + (X + X)\) is the middle-four interchange
+\[
+  \mu_{X, X}
+  = \sigma_{X,X,X+X}^{-1} \circ (\id_X + \sigma_{X,X,X})
+    \circ \bigl(\id_X + (\tau_{X,X} + \id_X)\bigr)
+    \circ (\id_X + \sigma_{X,X,X}^{-1}) \circ \sigma_{X,X,X+X}.
+\]
+Setting \(\psi = (\id_X + \sigma_{X,X,X}^{-1}) \circ \sigma_{X,X,X+X}\), we have \(\mu_{X,X} = \psi^{-1} \circ (\id_X + (\tau_{X,X} + \id_X)) \circ \psi\). Because \(\id_X + (\tau_{X,X} + \id_X) = \theta_{X+((X+X)+X)}(\sigma_{\calM}(X))\) and \(\theta\) is natural with respect to every morphism, it follows that
+\[
+  \mu_{X, X} = \theta_{(X+X)+(X+X)}\bigl(\sigma_{\calM}(X)\bigr),
+\]
+and therefore
+\begin{align*}
+  \phi_{2F}(1, 1)
+  &= \lambda_0 \circ (\alpha + \alpha) \circ \theta_{(X+X)+(X+X)}\bigl(\sigma_{\calM}(X)\bigr) \\
+  &= \theta_0\bigl(\sigma_{\calM}(X)\bigr) \circ \lambda_0 \circ (\alpha + \alpha)
+   = \sigma_{\calM}(X) \circ \lambda_0 \circ (\alpha + \alpha).
+\end{align*}
+Transporting \(F_{X,\alpha} + F_{X,\alpha}\) from \(X + X\) to \(0\) along the isomorphism \(\eta_1 = \alpha \colon X + X \xrightarrow{\sim} 0\) via~\eqref{eq:mon-nat} therefore yields \(F_{\beta}\) with \(\beta = \sigma_{\calM}(X)\). Thus \(2 e = \iota_{\calM}(\sigma_{\calM}(X) \bmod 2\pi_1(\calM))\), proving \eqref{eq:E-times2}.
+\end{proof}
+
+\subsection{The sheaf-level obstruction theorem}
+
+\begin{theorem}[Main obstruction theorem]
+\label{thm:main-obstruction}
+Let \(\calT\) be a Grothendieck topos, let \(M, N \in \Ab(\calT)\), and let \(\sigma \colon M \to {}_2 N\) be a homomorphism. Denote by \(\bar{\sigma} \colon {}_2 M \to N/2N\) the composite
+\[
+  {}_2 M \hookrightarrow M \xrightarrow{\;\sigma\;} {}_2 N \hookrightarrow N \twoheadrightarrow N/2N.
+\]
+If \(\sigma\) is the symmetry invariant of a Picard stack \(\calP\) on \(\calT\) pinned by \(M\) and \(N\), then there exists a short exact sequence in \(\Ab(\calT)\)
+\begin{equation}
+\label{eq:sheaf-ses}
+  0 \longrightarrow N / 2N \xrightarrow{\;\iota\;} E \xrightarrow{\;\pi\;} {}_2 M \longrightarrow 0
+\end{equation}
+such that the multiplication-by-\(2\) endomorphism \(2_E \colon E \to E\) equals \(\iota \circ \bar{\sigma} \circ \pi\).
+\end{theorem}
+
+\begin{proof}
+Choose a small site \((\calS, J)\) presenting \(\calT = \Sh(\calS, J)\), and choose a cleavage for \(\calP \to \calS\), yielding a pseudofunctor \(\calS^{\mathrm{op}} \to \PicGrp\), \(U \mapsto \calP_U\), \(u \mapsto u^*\). Because any two monoidally naturally isomorphic symmetric monoidal functors define the same morphism in \(\Ho(\PicGrp)\), the assignment
+\[
+  \calE^{\mathrm{pre}}(U) \coloneqq E(\calP_U) = \Hom_{\Ho(\PicGrp)}(\calM_1, \calP_U)
+\]
+is a strict presheaf of abelian groups on \(\calS\). By Proposition~\ref{prop:test-functor}, we obtain a short exact sequence of presheaves of abelian groups on \(\calS\),
+\[
+  0 \longrightarrow \pi_1(\calP_{(-)}) / 2\pi_1(\calP_{(-)})
+    \xrightarrow{\;\iota^{\mathrm{pre}}\;} \calE^{\mathrm{pre}}
+    \xrightarrow{\;\pi^{\mathrm{pre}}\;} {}_2\pi_0(\calP_{(-)})
+    \longrightarrow 0,
+\]
+satisfying \(2_{\calE^{\mathrm{pre}}} = \iota^{\mathrm{pre}} \circ \bar{\sigma}^{\mathrm{pre}} \circ \pi^{\mathrm{pre}}\). Now apply the sheafification functor \(a \colon \PSh(\calS, \Ab) \to \Ab(\calT)\), which is exact. Since \(\pi_1(\calP_{(-)}) \cong N\) is already a sheaf, \(a(\pi_1(\calP_{(-)})/2\pi_1(\calP_{(-)})) \cong N/2N\). Since \(a\) preserves kernels and \(a(\pi_0(\calP_{(-)})) \cong M\), we have \(a({}_2\pi_0(\calP_{(-)})) \cong {}_2 M\). Setting \(E = a(\calE^{\mathrm{pre}})\), \(\iota = a(\iota^{\mathrm{pre}})\), and \(\pi = a(\pi^{\mathrm{pre}})\) yields the exact sequence \eqref{eq:sheaf-ses} satisfying \(2_E = \iota \circ \bar{\sigma} \circ \pi\).
+\end{proof}
+
+\begin{corollary}[\(\Z/4\)-flat lift criterion]
+\label{cor:z4-lift}
+Let \(M \in \Mod_{\F_2}(\calT)\) be a sheaf of \(\F_2\)-vector spaces on a Grothendieck topos \(\calT\). If \(\id_M \colon M \to {}_2 M = M\) is the symmetry invariant of a Picard stack on \(\calT\) pinned by \(M\) and \(M\), then \(M\) admits a \(\Z/4\)-flat lift in \(\Ab(\calT)\): an abelian sheaf \(E \in \Ab(\calT)\) annihilated by~\(4\) sitting in an exact sequence
+\[
+  0 \longrightarrow M \xrightarrow{\;\iota\;} E \xrightarrow{\;\pi\;} M \longrightarrow 0
+\]
+with \(2_E = \iota \circ \pi\) (equivalently, \(E/2E \cong M\) and multiplication by~\(2\) induces an isomorphism \(E/2E \xrightarrow{\sim} 2E\)).
+\end{corollary}
+
+\begin{proof}
+Since \(2M = 0\), we have \({}_2 M = M\), \(M/2M = M\), and \(\overline{\id_M} = \id_M\). Applying Theorem~\ref{thm:main-obstruction} gives \(0 \to M \xrightarrow{\iota} E \xrightarrow{\pi} M \to 0\) with \(2_E = \iota \circ \pi\), whence \(4_E = \iota \circ (\pi \circ \iota) \circ \pi = 0\), \(2E = \im(\iota) = \ker(\pi)\), and \(E/2E \cong M\).
+\end{proof}
+
+\begin{remark}[Bockstein interpretation]
+\label{rem:bockstein}
+For \(M, N \in \Mod_{\F_2}(\calT)\), let \(i_* \colon \Mod_{\F_2}(\calT) \to \Ab(\calT)\) be the forgetful functor and \(\mathbb{L}i^* = (-) \otimes^{\mathbb{L}}_{\Z} \F_2\) its left derived adjoint (computed via \(\Z\)-flat resolutions, which exist in every Grothendieck topos via free abelian sheaves \(\Z[-]\)). The cohomology sheaves of \(M \otimes^{\mathbb{L}}_{\Z} \F_2\) are \(H_0 = M\) and \(H_1 = \Tor_1^{\Z}(M, \F_2) = M\), giving a canonical distinguished triangle
+\[
+  M[1] \longrightarrow M \otimes^{\mathbb{L}}_{\Z} \F_2 \longrightarrow M \xrightarrow{\;b_M\;} M[2]
+\]
+in \(D(\Mod_{\F_2}(\calT))\), with Bockstein class \(b_M \in \Ext^2_{\Mod_{\F_2}(\calT)}(M, M)\). Applying \(\Hom_{D(\Mod_{\F_2}(\calT))}\allowbreak(-, N[1])\) yields the exact sequence
+\begin{multline*}
+  0 \to \Ext^1_{\Mod_{\F_2}(\calT)}(M, N)
+    \to \Ext^1_{\Ab(\calT)}(M, N) \\
+    \xrightarrow{m_2} \Hom_{\Mod_{\F_2}(\calT)}(M, N)
+    \xrightarrow{- \circ b_M} \Ext^2_{\Mod_{\F_2}(\calT)}(M, N),
+\end{multline*}
+where \(m_2\) sends an extension \(0 \to N \xrightarrow{\iota} E \xrightarrow{\pi} M \to 0\) to the unique \(\phi \colon M \to N\) with \(2_E = \iota \circ \phi \circ \pi\). Thus Theorem~\ref{thm:main-obstruction} implies that for \(M, N \in \Mod_{\F_2}(\calT)\), a necessary condition for \(\sigma \colon M \to N\) to be realized by a Picard stack is \(\sigma \circ b_M = 0\) in \(\Ext^2_{\Mod_{\F_2}(\calT)}(M, N)\).
+\end{remark}
+
+\section{Four explicit counterexamples}
+\label{sec:counterexamples}
+
+Each of the following four theorems applies Corollary~\ref{cor:z4-lift} to produce an explicit counterexample to Problem~10, demonstrating that the failure occurs simultaneously in universal classifying topoi, in algebraic geometry over \(\F_2\), in finite group representation topoi, and on compact smooth manifolds.
+
+\subsection{Finite three-object presheaf topos and Grothendieck's universal case}
+
+\begin{theorem}
+\label{thm:universal-counterexample}
+Let \(\calC_0\) be the full subcategory of \(\Vect_{\F_2}\) on the three objects \(\{0, \F_2, \F_2^2\}\), let \(\calT_0 = \Fun(\calC_0, \Set) = \PSh(\calC_0^{\mathrm{op}})\) be the corresponding presheaf topos, and let \(I \in \Mod_{\F_2}(\calT_0)\) be the forgetful functor \(I(V) = V\). Then \(\id_I \colon I \to {}_2 I\) is not the symmetry invariant of any Picard stack on \(\calT_0\) pinned by \(I\) and \(I\).
+\end{theorem}
+
+\begin{proof}
+Suppose for contradiction that \(\id_I\) is realized by a Picard stack on \(\calT_0\). By Corollary~\ref{cor:z4-lift}, there exists a functor \(E \colon \calC_0 \to \Ab\) fitting into a short exact sequence \(0 \to I \xrightarrow{\iota} E \xrightarrow{\pi} I \to 0\) in \(\Fun(\calC_0, \Ab)\) with \(2_E = \iota \circ \pi\). Evaluating at \(0\) gives \(E(0) = 0\), and evaluating at \(\F_2\) gives \(E(\F_2) \cong \Z/4\) (since \(|E(\F_2)| = 4\) and \(2_{E(\F_2)} \neq 0\)).
+
+Let \(p_1, p_2 \colon \F_2^2 \to \F_2\) be the coordinate projections, \(\iota_1, \iota_2 \colon \F_2 \to \F_2^2\) the coordinate inclusions, \(\Delta = (\id, \id) \colon \F_2 \to \F_2^2\) the diagonal, and \(\nabla \colon \F_2^2 \to \F_2\), \((a, b) \mapsto a + b\), the codiagonal. Consider the homomorphism
+\[
+  \Phi = \bigl(E(p_1), E(p_2)\bigr) \colon E(\F_2^2) \longrightarrow E(\F_2) \oplus E(\F_2).
+\]
+On the outer terms of \(0 \to I \to E \to I \to 0\), the induced maps \((I(p_1), I(p_2)) \colon \F_2^2 \to \F_2 \oplus \F_2\) are isomorphisms; by the five lemma, \(\Phi\) is an isomorphism. Since \(p_i \circ \iota_j = \delta_{ij} \id_{\F_2}\) and \(E(0) = 0\), we have \(\Phi \circ E(\iota_1)(x) = (x, 0)\) and \(\Phi \circ E(\iota_2)(y) = (0, y)\) for all \(x, y \in E(\F_2)\), whence \(\Phi^{-1}(x, y) = E(\iota_1)(x) + E(\iota_2)(y)\). Because \(p_1 \circ \Delta = p_2 \circ \Delta = \id_{\F_2}\), we have \(\Phi(E(\Delta)(x)) = (x, x)\), so \(E(\Delta)(x) = E(\iota_1)(x) + E(\iota_2)(x)\). Applying \(E(\nabla)\) and using \(\nabla \circ \iota_1 = \nabla \circ \iota_2 = \id_{\F_2}\) yields
+\[
+  E(\nabla \circ \Delta)(x)
+  = E(\nabla)\bigl(E(\iota_1)(x) + E(\iota_2)(x)\bigr)
+  = E(\nabla \circ \iota_1)(x) + E(\nabla \circ \iota_2)(x)
+  = 2x.
+\]
+On the other hand, \(\nabla \circ \Delta = 0 \colon \F_2 \to 0 \to \F_2\) in \(\calC_0\), so \(E(\nabla \circ \Delta) = 0\). Thus \(2x = 0\) for all \(x \in E(\F_2) \cong \Z/4\), a contradiction.
+\end{proof}
+
+\begin{corollary}[Grothendieck's universal \(\F_2\)-sheaf and the classifying topos of abelian groups]
+\label{cor:classifying-topoi}
+\leavevmode
+\begin{enumerate}[label=\textup{(\roman*)},nosep]
+  \item On the classifying topos \(\calT_{\F_2} = \Fun(\Vect_{\F_2}^{\mathrm{fg}}, \Set)\) of \(\F_2\)-vector spaces, the identity \(\id_U \colon U \to {}_2 U\) of the universal \(\F_2\)-vector space sheaf \(U(V) = V\) is not the symmetry invariant of any Picard stack pinned by \(U\) and \(U\).
+  \item On the classifying topos \(\calT_{\Ab} = \Fun(\Ab^{\mathrm{fp}}, \Set)\) of abelian groups, the canonical projection \(\sigma \colon U \twoheadrightarrow U/2U = {}_2(U/2U)\) of the universal abelian group sheaf \(U(A) = A\) is not the symmetry invariant of any Picard stack pinned by \(U\) and \(U/2U\).
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+In both cases, restriction of stacks along the full inclusion \(\calC_0 \hookrightarrow \Vect_{\F_2}^{\mathrm{fg}}\) (resp.\ \(\calC_0 \hookrightarrow \Ab^{\mathrm{fp}}\)) sends a realizing Picard stack to a Picard stack on \(\calT_0\) pinned by \(I\) and \(I\) with symmetry invariant \(\id_I\), contradicting Theorem~\ref{thm:universal-counterexample}.
+\end{proof}
+
+Part~(i) settles Grothendieck's universal case from his 5~February 1975 letter to Breen \cite[pp.~449--450]{Hua2026}, and Part~(ii) directly confirms the translation of Baues's Remark~1.5.5 \cite{Baues1996} proposed in \cite[p.~450]{Hua2026}.
+
+\subsection{The additive group \(\Ga\) on affine scheme sites in characteristic \(2\)}
+
+\begin{theorem}
+\label{thm:ga-counterexample}
+Let \(S = \Spec(R)\) be any non-empty affine scheme of characteristic \(2\) (so \(R\) is a nonzero commutative \(\F_2\)-algebra), and let \(\calT = \Sh((\Aff^{\mathrm{fp}}/S)_{\tau})\) be the topos of sheaves on the essentially small site of affine \(S\)-schemes of finite presentation equipped with the Zariski, \'etale, fppf, or trivial topology \(\tau\) (or the corresponding subsite of smooth affine \(S\)-schemes). Then \(\id_{\Ga} \colon \Ga \to {}_2\Ga\) is not the symmetry invariant of any Picard stack on \(\calT\) pinned by \(\Ga\) and \(\Ga\).
+\end{theorem}
+
+\begin{proof}
+Suppose for contradiction that \(\id_{\Ga}\) is realized by a Picard stack on \(\calT\). By Corollary~\ref{cor:z4-lift}, there exists an exact sequence of abelian sheaves
+\[
+  0 \longrightarrow \Ga \xrightarrow{\;\iota\;} E \xrightarrow{\;\pi\;} \Ga \longrightarrow 0
+\]
+in \(\Ab(\calT)\) with \(2_E = \iota \circ \pi\). Since \(\mathbb{A}^1_S = \Spec(R[x])\) is affine, we have \(H^1_{\tau}(\mathbb{A}^1_S, \Ga) = 0\) for all \(\tau \in \{\mathrm{triv}, \mathrm{Zar}, \text{\'et}, \mathrm{fppf}\}\) (see Breen \cite[eq.~(1.7), Examples~1.4--1.6, pp.~47--48]{Breen1978}). Hence \(\pi_{\mathbb{A}^1_S} \colon E(\mathbb{A}^1_S) \to \Ga(\mathbb{A}^1_S) = R[x]\) is surjective, so there exists a section \(s \in E(\mathbb{A}^1_S)\) with \(\pi(s) = x\).
+
+For every object \(U\) of the site and every \(f \in \Ga(U) = \mathcal{O}(U)\), denote by \(\hat{f} \colon U \to \mathbb{A}^1_S\) the unique \(S\)-morphism with \(\hat{f}^*(x) = f\), and set \(s(f) = \hat{f}^*(s) \in E(U)\); then \(\pi_U(s(f)) = f\). Evaluating on \(\mathbb{A}^2_S = \Spec(R[x, y])\), the section \(s(x) + s(y) - s(x + y) \in E(\mathbb{A}^2_S)\) lies in \(\ker(\pi_{\mathbb{A}^2_S}) = \im(\iota_{\mathbb{A}^2_S})\), so there is a unique polynomial \(F(x, y) \in R[x, y]\) such that
+\[
+  s(x) + s(y) - s(x + y) = \iota\bigl(F(x, y)\bigr) \qquad \text{in } E(\mathbb{A}^2_S).
+\]
+Pulling back along the automorphism \((x, y) \mapsto (y, x)\) of \(\mathbb{A}^2_S\) and using commutativity of \(E(\mathbb{A}^2_S)\) and injectivity of \(\iota\) gives \(F(y, x) = F(x, y)\) in \(R[x, y]\). Pulling back along the diagonal \(\mathbb{A}^1_S \to \mathbb{A}^2_S\) (\(x \mapsto x\), \(y \mapsto x\)) and using \(2x = 0\) in \(R[x]\) yields
+\[
+  2 s(x) - s(0) = \iota\bigl(F(x, x)\bigr) \qquad \text{in } E(\mathbb{A}^1_S).
+\]
+Pulling back further along the zero section \(x \mapsto 0\) gives \(s(0) = \iota(F(0, 0))\), whence \(2 s(x) = \iota(F(x, x) + F(0, 0))\). On the other hand, the hypothesis \(2_E = \iota \circ \pi\) implies \(2 s(x) = \iota(\pi(s(x))) = \iota(x)\). By injectivity of \(\iota\),
+\[
+  F(x, x) + F(0, 0) = x \qquad \text{in } R[x].
+\]
+Write \(F(x, y) = \sum_{i, j \ge 0} c_{i, j} x^i y^j\) with \(c_{i, j} \in R\). Symmetry \(F(x, y) = F(y, x)\) implies \(c_{1, 0} = c_{0, 1}\), so the coefficient of \(x\) in \(F(x, x) + F(0, 0)\) is \(c_{1, 0} + c_{0, 1} = 2 c_{1, 0} = 0\) in \(R\), whereas the coefficient of \(x\) on the right-hand side is \(1 \in R\). This contradicts \(R \neq 0\).
+\end{proof}
+
+\begin{remark}[Relation to Breen's \(\Ext^2_{\Mod_{\F_2}}(\Ga, \Ga)\) and the perfect site]
+In the language of Remark~\ref{rem:bockstein}, Theorem~\ref{thm:ga-counterexample} reflects the fact that the Bockstein class \(b_{\Ga}\) generates Breen's group \(\Ext^2_{\Mod_{\F_2}}(\Ga, \Ga) \cong \F_2[F]/(F) \cong \F_2\) \cite[Theorem~1.3, p.~47]{Breen1978}, because every extension \(0 \to \Ga \to E \to \Ga \to 0\) in \(\Ab(\calT)\) has multiplication-by-\(2\) map in the ideal \((F) \subset \F_2[F]\). By contrast, on the perfect site \((\Perf/\F_2)_{\text{\'et}}\), the Frobenius \(F\) is invertible, the length-\(2\) Witt vector sheaf \(W_2(\Ga^{\mathrm{perf}})\) provides a \(\Z/4\)-flat lift of \(\Ga^{\mathrm{perf}}\) (with \(\iota = V \circ F\)), and Breen's vanishing theorem \(\Ext^n_{\Ab}(\Ga^{\mathrm{perf}}, \Ga^{\mathrm{perf}}) = 0\) for \(n > 1\) \cite[Corollary, p.~41]{Breen1978} ensures via \eqref{eq:breen-uct} that \(\id_{\Ga^{\mathrm{perf}}}\) \emph{is} realized by a Picard stack on the perfect site.
+\end{remark}
+
+\subsection{The finite group topos \(BG\) for \(G = (\Z/2)^3\)}
+
+Let \(G = (\Z/2)^3 = \langle g_1, g_2, g_3 \rangle\) be the elementary abelian group of order~\(8\), acting faithfully on \(V = \F_2^4 = \F_2^2 \oplus \F_2^2\) by the three commuting unipotent involutions
+\begin{equation}
+\label{eq:G-action}
+  g_k = \begin{pmatrix} I_2 & A_k \\ 0 & I_2 \end{pmatrix} \in \GL_4(\F_2) \qquad (k = 1, 2, 3),
+\end{equation}
+where \(A_1, A_2, A_3\) span the symmetric \(2 \times 2\) matrices over \(\F_2\):
+\[
+  A_1 = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}, \qquad
+  A_2 = \begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}, \qquad
+  A_3 = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}.
+\]
+
+\begin{lemma}
+\label{lem:no-z4-lift-G}
+The representation \(\rho \colon G = (\Z/2)^3 \to \GL_4(\F_2)\) defined by~\eqref{eq:G-action} does not lift to a group homomorphism \(\widetilde{\rho} \colon G \to \GL_4(\Z/4)\).
+\end{lemma}
+
+\begin{proof}
+Suppose \(M_1, M_2, M_3 \in \GL_4(\Z/4)\) satisfy \(M_k \equiv g_k \pmod{2}\), \(M_k^2 = I_4\), and \(M_i M_j = M_j M_i\) in \(M_4(\Z/4)\). Write
+\[
+  M_k = I_4 + B_k + 2 X_k \pmod{4}, \qquad
+  B_k = \begin{pmatrix} 0 & A_k \\ 0 & 0 \end{pmatrix}, \qquad
+  X_k = \begin{pmatrix} P_k & Q_k \\ R_k & S_k \end{pmatrix} \in M_4(\F_2),
+\]
+where \(B_k\) is regarded as an integer matrix with entries in \(\{0, 1\}\) and \(P_k, Q_k, R_k, S_k \in M_2(\F_2)\). Since \(B_i B_j = 0\) over \(\Z\) for all \(i, j\), expanding modulo~\(4\) yields
+\begin{align*}
+  M_k^2 &\equiv I_4 + 2\bigl(B_k + B_k X_k + X_k B_k\bigr) \pmod{4}, \\
+  M_i M_j - M_j M_i &\equiv 2\bigl(B_i X_j + X_i B_j - B_j X_i - X_j B_i\bigr) \pmod{4}.
+\end{align*}
+Reading the upper-right \(2 \times 2\) blocks over \(\F_2\) gives
+\begin{align}
+  P_k A_k + A_k S_k &= A_k && (k = 1, 2, 3), \label{eq:sq-block} \\
+  P_i A_j + A_i S_j + P_j A_i + A_j S_i &= 0 && (1 \le i < j \le 3). \label{eq:comm-block}
+\end{align}
+Denote the \((r, c)\)-entries of \(P_k\) and \(S_k\) by \(p_{rc}^{(k)}\) and \(s_{rc}^{(k)}\). We extract four scalar equations in \(\F_2\):
+\begin{itemize}[nosep]
+  \item From \eqref{eq:sq-block} for \(k = 1\) (\(A_1 = E_{11}\)), the \((1, 1)\)-entry gives \(p_{11}^{(1)} + s_{11}^{(1)} = 1\).
+  \item From \eqref{eq:sq-block} for \(k = 3\) (\(A_3 = E_{12} + E_{21}\)), the \((2, 2)\)-entry gives \(p_{21}^{(3)} + s_{12}^{(3)} = 0\).
+  \item From \eqref{eq:comm-block} for \((i, j) = (1, 2)\), the \((2, 2)\)-entry gives \(p_{22}^{(1)} + s_{22}^{(1)} = 0\).
+  \item From \eqref{eq:comm-block} for \((i, j) = (1, 3)\), the \((1, 2)\)- and \((2, 1)\)-entries give
+  \[
+    p_{11}^{(1)} + s_{22}^{(1)} + s_{12}^{(3)} = 0, \qquad
+    p_{22}^{(1)} + s_{11}^{(1)} + p_{21}^{(3)} = 0.
+  \]
+\end{itemize}
+Summing the last two equations in \(\F_2\) gives
+\[
+  \bigl(p_{11}^{(1)} + s_{11}^{(1)}\bigr) + \bigl(p_{22}^{(1)} + s_{22}^{(1)}\bigr) + \bigl(p_{21}^{(3)} + s_{12}^{(3)}\bigr) = 0.
+\]
+Substituting the first three values yields \(1 + 0 + 0 = 0\) in \(\F_2\), a contradiction.
+\end{proof}
+
+\begin{theorem}
+\label{thm:BG-counterexample}
+In the topos \(BG = \Set^G\) of \(G\)-sets for \(G = (\Z/2)^3\), let \(V \in \Mod_{\F_2}(BG)\) be the \(4\)-dimensional \(\F_2[G]\)-module defined by~\eqref{eq:G-action}. Then \(\id_V \colon V \to {}_2 V\) is not the symmetry invariant of any Picard stack on \(BG\) pinned by \(V\) and \(V\).
+\end{theorem}
+
+\begin{proof}
+By Corollary~\ref{cor:z4-lift}, a realizing Picard stack on \(BG\) would yield a \(\Z/4[G]\)-module \(E\) fitting into a short exact sequence \(0 \to V \xrightarrow{\iota} E \xrightarrow{\pi} V \to 0\) with \(2_E = \iota \circ \pi\). As an abelian group, \(E\) is then a free \(\Z/4\)-module of rank~\(4\) with \(E/2E \cong V\). Choosing a \(\Z/4\)-basis of \(E\) lifting the standard basis of \(V = \F_2^4\), the \(G\)-action on \(E\) defines a group homomorphism \(G \to \GL_4(\Z/4)\) lifting \(\rho \colon G \to \GL_4(\F_2)\), contradicting Lemma~\ref{lem:no-z4-lift-G}.
+\end{proof}
+
+\subsection{The spatial topos of a compact smooth manifold}
+
+\begin{theorem}
+\label{thm:manifold-counterexample}
+Let \(X\) be any connected, locally contractible topological space with \(\pi_1(X, x_0) \cong (\Z/2)^3\)---for example, the compact smooth \(6\)-manifold \(X = (\RP^2)^3\) or a finite \(2\)-dimensional CW complex with fundamental group \((\Z/2)^3\). Let \(\calV \in \Mod_{\F_2}(\Sh(X))\) be the locally constant sheaf on \(X\) with stalk \(V = \F_2^4\) and monodromy representation~\eqref{eq:G-action}. Then \(\id_{\calV} \colon \calV \to {}_2\calV\) is not the symmetry invariant of any Picard stack on \(\Sh(X)\) pinned by \(\calV\) and \(\calV\).
+\end{theorem}
+
+\begin{proof}
+Suppose for contradiction that \(\id_{\calV}\) is realized by a Picard stack on \(\Sh(X)\). By Corollary~\ref{cor:z4-lift}, there is an exact sequence \(0 \to \calV \xrightarrow{\iota} E \xrightarrow{\pi} \calV \to 0\) in \(\Ab(\Sh(X))\) with \(2_E = \iota \circ \pi\).
+
+We claim that \(E\) is locally constant. Let \(U \subset X\) be any contractible open neighborhood over which \(\calV|_U \cong \underline{V}\) is constant. Since \(U\) is contractible, \(H^1(U, \underline{V}) = 0\), so the global sections sequence \(0 \to V \to E(U) \to V \to 0\) is exact. Comparing the constant sheaf \(\underline{E(U)}\) with \(E|_U\) yields a commutative diagram with exact rows in \(\Ab(\Sh(U))\):
+\[
+  \begin{array}{ccccccccc}
+    0 & \longrightarrow & \underline{V} & \longrightarrow & \underline{E(U)} & \longrightarrow & \underline{V} & \longrightarrow & 0 \\
+      &                 & \Big\downarrow\scriptstyle{\id} & & \Big\downarrow & & \Big\downarrow\scriptstyle{\id} & & \\
+    0 & \longrightarrow & \underline{V} & \longrightarrow & E|_U & \longrightarrow & \underline{V} & \longrightarrow & 0.
+  \end{array}
+\]
+By the five lemma on stalks, \(\underline{E(U)} \xrightarrow{\sim} E|_U\), so \(E\) is locally constant on \(X\).
+
+Because \(X\) is connected, locally path-connected, and semilocally simply connected, the category of locally constant abelian sheaves on \(X\) is equivalent to \(\Ab(BG)\) for \(G = \pi_1(X, x_0) \cong (\Z/2)^3\) via the stalk-and-monodromy functor at \(x_0\). Applying this equivalence to \(0 \to \calV \xrightarrow{\iota} E \xrightarrow{\pi} \calV \to 0\) gives a \(\Z/4[G]\)-module \(E_{x_0}\) free of rank~\(4\) over \(\Z/4\) whose \(G\)-action lifts~\eqref{eq:G-action}, contradicting Lemma~\ref{lem:no-z4-lift-G}.
+\end{proof}
+
+\begin{remark}
+Even when \(X\) is a \(2\)-dimensional CW complex (so \(H^3(X, \mathcal{F}) = 0\) for every abelian sheaf \(\mathcal{F}\)), the group \(\Ext^3_{\Sh(X)}(\calV, \calV)\) is still nonzero: in the local-to-global spectral sequence \(E_2^{p,q} = H^p(X, \mathcal{E}\mathrm{xt}^q(\calV, \calV)) \Rightarrow \Ext^{p+q}_{\Sh(X)}(\calV, \calV)\), we have \(\mathcal{E}\mathrm{xt}^1(\calV, \calV) \cong \mathcal{E}\mathrm{nd}(\calV)\), so \(E_2^{2,1} = H^2(X, \mathcal{E}\mathrm{nd}(\calV))\) contributes to \(\Ext^3_{\Sh(X)}(\calV, \calV)\) and carries the lifting obstruction of Lemma~\ref{lem:no-z4-lift-G}.
+\end{remark}
+
+\section{Independent cohomological verification and positive controls}
+\label{sec:verification}
+
+To test our negative conclusion by a second, independent route---directly computing Breen's obstruction class \(d_3(\id_I) \in \Ext^3(I, I)\) in \eqref{eq:breen-uct} rather than using \(\calM_1\)---we implemented an exact integer linear algebra verification in the accompanying Python script \path{scripts/verify_hua_q10.py} (output saved in \texttt{records/verify\_hua\_q10.log}).
+
+\subsection{Direct computation of \(\Ext^k_{\Fun(\calC_0, \Ab)}(I, I)\) and Mac~Lane's cubical obstruction}
+
+In \(\Fun(\calC_0, \Ab)\), because \(0 \in \calC_0\) is both initial and terminal, every functor \(F \colon \calC_0 \to \Ab\) decomposes canonically as \(F \cong F(0)_{\mathrm{const}} \oplus F_{\mathrm{red}}\) with \(F_{\mathrm{red}}(0) = 0\), and \(\Ext^*\) between reduced functors is computed in \(\Fun_{\mathrm{red}}(\calC_0, \Ab)\). The latter is equivalent to the category of left modules over the reduced category algebra \(R_{\mathrm{red}} = \Z[\calC_0]/(\text{morphisms factoring through } 0)\), which is free of \(\Z\)-rank \(1 + 3 + 3 + 15 = 22\) (corresponding to the nonzero \(\F_2\)-linear maps between \(\F_2\) and \(\F_2^2\)), with indecomposable projectives \(P(1)\) (of \(\Z\)-rank~\(4\)) and \(P(2)\) (of \(\Z\)-rank~\(18\)).
+
+Exact unimodular integer column reduction in \path{scripts/verify_hua_q10.py} produces a projective resolution
+\[
+  P_4 \xrightarrow{\;d_4\;} P_3 \xrightarrow{\;d_3\;} P_2 \xrightarrow{\;d_2\;} P_1 \xrightarrow{\;d_1\;} P_0 \longrightarrow I \longrightarrow 0
+\]
+with \(P_0 = P(1)\), \(P_1 = P(2)\) (with \(d_1(\id_{\F_2^2}) = e_1 + e_2 - e_{12} \in P(1)(\F_2^2)\)), \(P_2 = P(2)^{\oplus 5}\), \(P_3 = P(2)^{\oplus 17}\), and \(P_4 = P(2)^{\oplus 47}\) (\(\Z\)-ranks \(4, 18, 90, 306, 846\)). Applying \(\Hom_{R_{\mathrm{red}}}(-, I)\) gives an \(\F_2\)-cochain complex of dimensions \(1, 2, 10, 34, 94\) with differential ranks \(0, 2, 8, 24\), yielding:
+\begin{align*}
+  \Ext^0_{\Fun(\calC_0, \Ab)}(I, I) &\cong \F_2, &
+  \Ext^1_{\Fun(\calC_0, \Ab)}(I, I) &= 0, \\
+  \Ext^2_{\Fun(\calC_0, \Ab)}(I, I) &= 0, &
+  \Ext^3_{\Fun(\calC_0, \Ab)}(I, I) &\cong \F_2^2.
+\end{align*}
+Note that \(\Ext^1 = \Ext^2 = 0\) independently confirms that every extension \(0 \to I \to E \to I \to 0\) in \(\Fun(\calC_0, \Ab)\) splits (hence no \(\Z/4\)-flat lift exists), while also illustrating how low-degree vanishing in degrees \(1\) and \(2\) contrasts with non-vanishing in degree~\(3\).
+
+To evaluate the differential \(d_3(\id_I) \in \Ext^3_{\Fun(\calC_0, \Ab)}(I, I)\) of Breen's exact sequence \eqref{eq:breen-uct} directly, recall that Mac~Lane's cubical complex \(Q_*(A)\) \cite{MacLane1957,JibladzePirashvili1991} computes the stable homology of \(K(A, n)\) in low degrees: \(H_0(Q_*(A)) = A\), \(H_1(Q_*(A)) = 0\), and \(H_2(Q_*(A)) = A/2A\), so its truncation \(\tau_{\le 2} Q_*(A) \simeq \tau_{\le 5} \tilde{\Z}[K(A, 3)][-3]\) represents the universal \(3\)-extension class
+\[
+  0 \longrightarrow A/2A \longrightarrow Q_2(A)/\im(d_3) \xrightarrow{\;\bar{d}_2\;} Q_1(A) \xrightarrow{\;d_1\;} Q_0(A) \longrightarrow A \longrightarrow 0
+\]
+in \(\Ext^3(A, A/2A)\) governing \(d_3\). For \(A = I\) on \(\calC_0\), the script explicitly computes \(Q_0, Q_1, Q_2\) on \(\F_2\) (ranks \(1, 1, 7\)) and \(\F_2^2\) (ranks \(3, 9, 207\)), verifies the unique functorial homology projection \(\psi \colon \ker(d_2) \twoheadrightarrow I\) across all \(15\) nonzero \(2 \times 2\) matrices over \(\F_2\), and solves the exact integer lifting equations \(f_0 \colon P_0 \to Q_0\), \(f_1 \colon P_1 \to Q_1\), \(f_2 \colon P_2 \to Q_2\) to obtain an explicit \(3\)-cocycle \(c_3 = \psi \circ f_2 \circ d_3 \in \Hom_{R_{\mathrm{red}}}(P_3, I)\) (Hamming weight~\(5\) out of~\(34\) coordinates). Direct linear algebra over \(\F_2\) confirms \(d_4^*(c_3) = 0\) and \(c_3 \notin \im(d_3^*)\), proving independently that
+\[
+  d_3(\id_I) = [c_3] \neq 0 \qquad \text{in } \Ext^3_{\Fun(\calC_0, \Ab)}(I, I).
+\]
+
+\subsection{Positive controls}
+\label{sec:controls}
+
+We record four boundary cases where the obstruction vanishes and realization holds:
+\begin{enumerate}[label=\textup{(\arabic*)},nosep]
+  \item \emph{The punctual topos \(\Set\) (and constant sheaves).} Given abelian groups \(M, N\) and \(\sigma \colon M \to {}_2 N\), choose an \(\F_2\)-basis \(\{e_i\}\) of \(M/2M\), define a bilinear pairing \(\varphi \colon M \times M \to {}_2 N\) via \(\varphi(e_i, e_j) = \delta_{ij} \sigma(e_i)\) on \(M/2M\), and equip the skeletal groupoid \(M \times BN\) (objects \(M\), \(\Aut(x) = N\), strict addition and associativity) with the symmetry \(\tau_{x,y} = \varphi(x, y)\). Bilinearity gives the hexagon, and \(\varphi(x, y) + \varphi(y, x) = 2\varphi(x, y) = 0\) gives symmetry, with \(\tau_{x,x} = \varphi(x, x) = \sigma(x)\). Pulling back along the terminal geometric morphism \(\calT \to \Set\) realizes every homomorphism between constant sheaves on any topos \(\calT\).
+  \item \emph{Rank-\(\le 1\) subcategory \(\calC_0' = \{0, \F_2\}\).} Restricting \(\calC_0\) to \(\calC_0' = \{0, \F_2\}\) gives \(\Fun_{\mathrm{red}}(\calC_0', \Ab) \simeq \Ab\), so \(\Ext^k_{\Fun(\calC_0', \Ab)}(I, I) = 0\) for all \(k \ge 2\). Indeed, sending \(0 \mapsto 0\) and \(\F_2 \mapsto \calM_1\) (with \(0 \mapsto Z\) and \(\id_{\F_2} \mapsto \id_{\calM_1}\)) defines a Picard stack on \(\Fun(\calC_0', \Set)\) realizing \(\id_I\), paralleling Baues's splitting on cyclic groups \cite[Remark~1.5.5]{Baues1996}.
+  \item \emph{Subgroups \((\Z/2)^2 \subset G = (\Z/2)^3\).} The script \path{scripts/verify_hua_q10.py} confirms that each of the three \(2\)-generator subgroups \(\langle g_i, g_j \rangle \cong (\Z/2)^2\) of \(G\) in \eqref{eq:G-action} \emph{does} admit an explicit lift to \(\GL_4(\Z/4)\), showing that \(G = (\Z/2)^3\) is minimal in this family for the \(\Z/4\)-lifting obstruction of Lemma~\ref{lem:no-z4-lift-G}.
+  \item \emph{Brute-force check of \(\End_{\Ho(\PicGrp)}(\calM_1)\).} Exhaustive enumeration in \path{scripts/verify_hua_q10.py} over all symmetric monoidal endomorphisms of \(\calM_1\) modulo monoidal natural isomorphisms confirms independently that \(\End_{\Ho(\PicGrp)}(\calM_1)\) has order~\(4\) and is isomorphic as a ring to \(\Z/4\).
+\end{enumerate}
+
+\begin{thebibliography}{99}
+
+\bibitem{Baues1989}
+H.-J.~Baues, \emph{Algebraic Homotopy}, Cambridge Studies in Advanced Mathematics, vol.~15, Cambridge University Press, Cambridge, 1989.
+
+\bibitem{Baues1996}
+H.-J.~Baues, \emph{Homotopy Type and Homology}, Oxford Mathematical Monographs, Oxford University Press, Oxford, 1996.
+
+\bibitem{Breen1975}
+L.~Breen, \emph{Un th\'eor\`eme d'annulation pour certains \(\mathrm{Ext}^i\) de faisceaux ab\'eliens}, Ann. Sci. \'Ecole Norm. Sup.~(4) \textbf{8} (1975), no.~3, 339--352.
+
+\bibitem{Breen1978}
+L.~Breen, \emph{Extensions du groupe additif}, Publ. Math. Inst. Hautes \'Etudes Sci. \textbf{48} (1978), 39--125.
+
+\bibitem{Breen1994}
+L.~Breen, \emph{On the classification of \(2\)-gerbes and \(2\)-stacks}, Ast\'erisque, vol.~225, Soci\'et\'e Math\'ematique de France, Paris, 1994.
+
+\bibitem{Breen1999}
+L.~Breen, \emph{Monoidal categories and multiextensions}, Compositio Math. \textbf{117} (1999), no.~3, 295--335, \url{https://arxiv.org/abs/math/9809104}.
+
+\bibitem{DeligneSGA4}
+P.~Deligne, \emph{La formule de dualit\'e globale}, Expos\'e~XVIII in M.~Artin, A.~Grothendieck, and J.-L.~Verdier, \emph{Th\'eorie des topos et cohomologie \'etale des sch\'emas (SGA~4)}, Tome~3, Lecture Notes in Mathematics, vol.~305, Springer, Berlin--Heidelberg, 1973, pp.~481--587.
+
+\bibitem{EilenbergMacLane1954}
+S.~Eilenberg and S.~Mac~Lane, \emph{On the groups \(H(\Pi, n)\), II: Methods of computation}, Ann. of Math.~(2) \textbf{60} (1954), no.~1, 49--139.
+
+\bibitem{FranjouLannesSchwartz1994}
+V.~Franjou, J.~Lannes, and L.~Schwartz, \emph{Autour de la cohomologie de Mac~Lane des corps finis}, Invent. Math. \textbf{115} (1994), no.~3, 513--538.
+
+\bibitem{Hua2026}
+M.~Hua, \emph{\'Enonc\'es des notes de travail de Grothendieck d\'emontr\'es en Lean~4, et questions ouvertes}, Hexagon 2611.00125v3 (2026).
+
+\bibitem{JibladzePirashvili1991}
+M.~Jibladze and T.~Pirashvili, \emph{Cohomology of algebraic theories}, J.~Algebra \textbf{137} (1991), no.~2, 253--296.
+
+\bibitem{JibladzePirashvili2007}
+M.~Jibladze and T.~Pirashvili, \emph{Third Mac~Lane cohomology via categorical rings}, J.~Homotopy Relat. Struct. \textbf{2} (2007), no.~2, 187--216.
+
+\bibitem{JohnsonOsorno2012}
+N.~Johnson and A.~M.~Osorno, \emph{Modeling stable one-types}, Theory Appl. Categ. \textbf{26} (2012), no.~20, 520--537, \url{https://arxiv.org/abs/1201.2686}.
+
+\bibitem{JoyalStreet1993}
+A.~Joyal and R.~Street, \emph{Braided tensor categories}, Adv. Math. \textbf{102} (1993), no.~1, 20--78.
+
+\bibitem{MacLane1957}
+S.~Mac~Lane, \emph{Homologie des anneaux et des modules}, in \emph{Colloque de topologie alg\'ebrique (Louvain, 1956)}, CBRM, Librairie Universitaire, Louvain; Gauthier-Villars, Paris, 1957, pp.~55--80.
+
+\bibitem{Sinh1975}
+H.~X.~S\'inh, \emph{Gr-cat\'egories}, Th\`ese de doctorat d'\'Etat, Universit\'e Paris~VII, 1975.
+
+\end{thebibliography}
+
+\end{document}

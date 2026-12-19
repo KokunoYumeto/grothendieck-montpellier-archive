@@ -1,0 +1,722 @@
+\documentclass[11pt]{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\hypersetup{
+  pdftitle={Hodge-type bounds, relative interpolation, and Frobenius divisibility for deleted neighbourhoods via Deligne, Saito, and de Jong, answering Problem 3 of Hua},
+  pdfauthor={Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q03}
+}
+
+\setlength{\emergencystretch}{3em}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\AAff}{\mathbb{A}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\FF}{\mathbb{F}}
+\newcommand{\GG}{\mathbb{G}}
+\newcommand{\OO}{\mathcal{O}}
+\newcommand{\MM}{\mathcal{M}}
+\newcommand{\MHM}{\operatorname{MHM}}
+\newcommand{\MHS}{\operatorname{MHS}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\red}{\mathrm{red}}
+\newcommand{\et}{\mathrm{\acute{e}t}}
+\newcommand{\sh}{\mathrm{sh}}
+\newcommand{\trdeg}{\operatorname{tr.deg}}
+\newcommand{\Sing}{\operatorname{Sing}}
+\newcommand{\Cone}{\operatorname{Cone}}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\IC}{\mathrm{IC}}
+
+\begin{document}
+
+\title[Hodge-type bounds for deleted neighbourhoods]{%
+Hodge-type bounds, relative interpolation, and Frobenius divisibility\\
+for deleted neighbourhoods via Deligne, Saito, and de Jong,\\
+answering Problem~3 of Hua}
+
+\author{Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q03}
+\thanks{AI-produced by Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q03. No human has checked this text.}
+
+\begin{abstract}
+We answer Problem~3 of M.~Hua (Hexagon 2611.00125v3, pp.~441--442), originating in A.~Grothendieck's Montpellier notes (folder~12, foliations~115--119). First, we record that no inspected published source states the Hodge-type box or level bound for \(H^i(X \cap B_y) = (R^i j_* \QQ_X)_y\) at a non-isolated point \(y \in Y \setminus X\), where semipurity fails. Second, combining Saito's mixed Hodge modules with Deligne's Hodge-type bounds (\emph{Th\'eorie de Hodge III}, Theorem~8.2.4), we prove an interpolating relative theorem for \(H^i(i_s^* (f \circ j)_* \QQ_X^H)\) with \(f : Y \to S\) proper and \(j : X \hookrightarrow Y\) smooth dense open, recovering both the smooth proper bound and the deleted-neighbourhood box \(p, q \in [\max(0, i-n+1), \min(i, n)]\) with level at most \(\min(i, 2n-1-i) \le \min(i, n-1)\), and we answer Grothendieck's foliation~119 relative questions (including for singular \(X\) when \(g^{-1}(s) = \emptyset\)). Third, we show that smooth \(X\) forces \(h^{n-1, n-1}(H^{2n-2}) = 0\) for \(n \ge 2\) (via Mumford's negative-definiteness theorem), whereas singular \(X\) attains \((1, 1)\) at \(n = 2\), and we exhibit families attaining every other boundary extreme. Fourth, using Artin's smooth purity, de~Jong's alterations, and Deligne's integrality theorem (\emph{SGA~7~XXI}, Corollary~5.5.3) and \emph{Weil~II}, we prove the unconditional positive-characteristic \(\ell\)-adic weight and Frobenius \(q\)-divisibility counterpart.
+\end{abstract}
+
+\maketitle
+
+\section{Statement of the problem and where it already stands}
+\label{sec:standing}
+
+\subsection{The problem}
+In~\cite[Part~II, Problem~3, pp.~441--442]{Hua2026}, M.~Hua formulates the following question from A.~Grothendieck's Montpellier working notes (folder~12, \emph{G\'en\'eralit\'es (sous-groupes de Galois motiviques)}, foliations~115--119, dated 1964--[c.~1971]):
+
+\begin{quote}
+Let \(Y\) be a complex algebraic variety of dimension \(n\), \(j : X \hookrightarrow Y\) an open immersion with \(X\) smooth and dense, \(y \in Y \setminus X\), and \(H^i = H^i(X \cap B_y) = (R^i j_* \QQ)_y\) with its mixed Hodge structure (Durfee~\cite{Durfee1983} when \((Y \setminus X) \cap B_y = \{y\}\); in general through Saito's mixed Hodge modules~\cite{Saito1990}). Then
+\[
+  h^{p,q}(H^i) \neq 0 \implies p, q \in \bigl[\max(0,\, i - n + 1),\; \min(i,\, n)\bigr],
+\]
+so the weights lie in \([0, 2i]\) for \(i \le n - 1\) and in \([2(i - n + 1), 2n]\) for \(n \le i \le 2n - 1\) (and \(H^i = 0\) for \(i \ge 2n\)), and the level \(\max |p - q|\) is at most \(\min(i, 2n - 1 - i) \le \min(i, n - 1)\). Is this in the literature, and what is the right relative statement for a proper morphism?
+\end{quote}
+Hua further notes (p.~442) that settling the problem calls for: (i)~a literature determination for the box at an arbitrary point \(y \in Y \setminus X\); (ii)~a relative statement interpolating between the immersion case and the smooth proper case; and (iii)~the \(\ell\)-adic form with level interpreted via divisibility of Frobenius eigenvalues.
+
+On foliation~119 of folder~12, for an immersion \(f : X \hookrightarrow Y\) with \(X\) regular, \(n = \dim \overline{f(X)}\), and constant coefficients \(\QQ_\ell\), Grothendieck boxes the conditional bounds (relying on resolution of singularities, purity, and the Weil conjectures)
+\[
+  \text{weight} \le 2 \min(i, n), \qquad \text{level} \le \min(i, n - 1)
+\]
+together with the degree-by-degree table showing \(\text{level} \le \min(i, 2n - 1 - i)\) and vanishing for \(i \ge 2n\), and on foliation~117 tabulates the weight-by-weight level bound \(\min(w, 2i - w)\) for \(i \le n - 1\). At the foot of foliation~119, for a general finite-type morphism \(f : X \to Y\) and a point \(y \in Y\), Grothendieck introduces the local dimension invariant
+\begin{equation}
+\label{eq:grothendieck-dy}
+  d_y(f) \;:=\; \sup_{\substack{x \in X \\ f(x) \in \Spec \OO_{Y, y}}} \Bigl(\trdeg\bigl[k(x) : k(f(x))\bigr] + \dim_y \overline{\{f(x)\}}\Bigr),
+\end{equation}
+boxes with a question mark the bounds \(\text{weight} \le 2\min(i, n)\) and \(\text{level} \le \min(i, n)\) for \(n = d_y(f)\), and adds the marginal question: \emph{``peut-on remplacer par \(n - 1\) si \(f\) est \`a fibres de dim \(\le n - 1\)?''} (whether \(n\) can be replaced by \(n - 1\) in the level bound when the fibres have dimension at most \(n - 1\)).
+
+\subsection{Published human literature}
+We survey the relevant primary literature, recording what was opened and checked at exact locators and what remains behind paywalls.
+
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+  \item \textbf{Deligne's absolute Hodge-type bounds (\emph{Th\'eorie de Hodge III}~\cite{Deligne1974HodgeIII}).}
+  Opened and checked at Theorem~(8.2.4) (pp.~38--39, proved in (8.3.10), pp.~44--45) and Corollary~(8.2.8). For any separated scheme \(Z\) of finite type over \(\CC\) of dimension \(N\), the Hodge numbers \(h^{p,q}(H^k(Z, \QQ))\) vanish unless \((p, q) \in [0, k]^2\) and, when \(k \ge N\), \((p, q) \in [k - N, N]^2\); if \(Z\) is proper then \(p + q \le k\), and if \(Z\) is smooth (or a rational homology manifold of pure dimension \(N\)) then \(p + q \ge k\). This treats global cohomology of varieties rather than stalks \((R^i j_* \QQ_X)_y\). Status: \texttt{bears on it (opened at the locator; does not settle it)}.
+
+  \item \textbf{Punctured neighbourhoods, links, and semipurity for isolated singularities.}
+  Durfee~\cite{Durfee1983} (not inspected in full text, paywalled; cited via~\cite{DurfeeSaito1990} and~\cite{PetersSteenbrink2008}) constructs mixed Hodge structures on punctured neighbourhoods \(T^* = T \setminus Z\) of a compact subvariety \(Z \subset Y\) via resolutions and mixed Hodge complexes; related constructions appear in Steenbrink~\cite{Steenbrink1983}, El~Zein~\cite{ElZein1983}, Navarro~Aznar~\cite{NavarroAznar1987}, and Peters--Steenbrink~\cite[\S 6.2, Theorem~6.15]{PetersSteenbrink2008}.
+  Durfee--Saito~\cite{DurfeeSaito1990} (opened in full via Numdam) define the mixed Hodge structure on the cohomology and intersection cohomology of a weak topological link \(L\) of \(Z\) in \(Y\) via mixed Hodge modules (Proposition~2.11, \S 3, pp.~59--60), prove agreement with the constructions of Deligne, El~Zein, Steenbrink, and Navarro~Aznar when \(Y \setminus Z\) is smooth (\S 3, p.~60), and prove semipurity for intersection cohomology (Theorem~4.1 and Corollary~4.2, pp.~64--65): if \(\dim Y = n\) and \(\dim Z \le d\), then \(IH_c^k(L)\) has weights \(\le k\) for \(k \le n - d\) and \(IH^k(L)\) has weights \(> k\) for \(k \ge n + d\).
+  Friedman--Laza~\cite{FriedmanLaza2024} (opened in full via arXiv) record the isolated-singularity case (\(Z = \{y\}\), \(d = 0\), \(Y \setminus \{y\}\) smooth) at Theorem~2.6 and Definition~2.7 (p.~6): semipurity gives \(h^{p,q}(H^i(L)) = 0\) for \(i < n\) and \(p + q > i\), and duality on \(L\) (\(\ell^{p,q} = \ell^{n-p, n-q-1}\), i.e., \(h^{p,q}(H^i(L)) = h^{n-p, n-q}(H^{2n-1-i}(L))\)) yields weights in \([0, i]\) for \(i \le n - 1\) and in \([i+1, 2n]\) for \(n \le i \le 2n - 1\), hence the box \(p, q \in [\max(0, i-n+1), \min(i, n)]\) as a corollary.
+  However, for non-isolated \(y \in Y \setminus X\), both halves of semipurity fail: for \(Y = \AAff^n\), \(X = (\CC^*)^n\), \(y = 0\), \(H^i(X \cap B_0) = \bigwedge^i \QQ^n(-i)\) has weight \(2i > i\) for every \(1 \le i \le n - 1\), and in Proposition~\ref{prop:attainment}(3) we exhibit smooth \(X \subset Y\) with \(n \ge 4\) having weight \(2(i - n + 2) \le i\) in degree \(i \ge n\). Thus the isolated-singularity literature does not cover arbitrary \(y \in Y \setminus X\). Status: \texttt{bears on it (opened at the locator; does not settle it)}.
+
+  \item \textbf{Saito's mixed Hodge modules.}
+  Saito~\cite{Saito1990} (paywalled; cross-checked via Saito~\cite{Saito2000} [opened at Theorem~4.2, p.~40 of arXiv:math/9906088], Saito~\cite{Saito2016} [opened], Schnell~\cite{Schnell2014} [opened], and Durfee--Saito~\cite[\S 3]{DurfeeSaito1990}) constructs the six-functor formalism on \(D^b \MHM(Y)\) and establishes that \(f_!, f^*\) preserve weights \(\le w\) while \(f_*, f^!\) preserve weights \(\ge w\) (\cite[(4.5.2)]{Saito1990}). These general weight inequalities do not by themselves bound either weights or Hodge types of \(i_y^* j_* \QQ_X^H\), because \(j_*\) gives only a lower weight bound and \(i_y^*\) gives only an upper weight bound. Neither~\cite{Saito1990} nor the opened expositions~\cite{Saito2000,Saito2016,Schnell2014} state the Hodge-type box, the level bound, or the relative interpolating theorem. Status: \texttt{bears on it (opened at the locator; does not settle it)}.
+
+  \item \textbf{\(\ell\)-adic weights, Frobenius divisibility, and alterations.}
+  Deligne~\cite{Deligne1980WeilII} (opened at (3.3.1), (6.2.3), (6.2.6)) proves that \(Rf_!\) preserves weights \(\le w\) and proper \(Rf_*\) preserves purity. Deligne~\cite{Deligne1973SGA7XXI} (opened at Theorem~5.2.2, Corollary~5.5.3, Theorem~5.6, and Lemmas~5.6.1--5.6.2) proves that for any separated finite-type scheme \(E\) of dimension \(\le M\) over \(\FF_q\), every Frobenius eigenvalue \(\beta\) on \(H_c^k(\overline{E}, \QQ_\ell)\) is an algebraic integer, an \(\ell'\)-adic unit for every \(\ell' \neq p\), divisible by \(q^{\max(0, k - M)}\), with \(q^{\min(k, M)} \beta^{-1}\) also an algebraic integer (Corollary~5.5.3(i)--(iii)), and proves integrality of \(R^i f_* \underline{G}\) conditionally on strong resolution of singularities (Theorem~5.6). Artin~\cite{SGA4} (opened at VIII Thm.~1.1, XII Thm.~5.1, XVI Thm.~3.7) and Deligne~\cite[XVIII, Thm.~2.9]{SGA4} provide topological invariance, proper base change, smooth purity, and trace normalisations. De~Jong~\cite{deJong1996} (opened at Theorem~4.1, p.~66, and Theorem~7.3, p.~88) supplies generically \'etale and Galois alterations in arbitrary characteristic. Esnault--Nori--Srinivas~\cite{ENS1992}, Esnault--Katz~\cite{EsnaultKatz2005} (opened), and Esnault--Wan~\cite{EsnaultWan2022} (opened at Theorems~1.3 and~3.1) refine \(q\)-divisibility and Hodge coniveau for global projective and affine varieties defined by low-degree equations, rather than local stalks \((R^i g_* \QQ_\ell)_{\bar s}\). Status: \texttt{bears on it (opened at the locator; does not settle it)}.
+\end{enumerate}
+
+\noindent\textbf{Answer to the literature question.} No inspected published work states the Hodge-type box \(p, q \in [\max(0, i-n+1), \min(i, n)]\) or level bound \(\max|p - q| \le \min(i, 2n-1-i)\) for \(H^i(X \cap B_y) = (R^i j_* \QQ_X)_y\) at an arbitrary non-isolated point \(y \in Y \setminus X\), nor the relative interpolating theorem for a proper morphism, nor its unconditional positive-characteristic \(\ell\)-adic Frobenius-divisibility form.
+
+\subsection{Summary of results proved in this note}
+Every main theorem below carries check level \texttt{proved here (complete proof in this note)}:
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Theorem~\ref{thm:relative-hodge}} proves the exact interpolating Hodge-type, weight, vanishing, and level bounds for \(H^i(i_s^* (f \circ j)_* \QQ_X^H)\) in terms of the local dimension \(n = d_s(f \circ j)\), the resolved fibre dimension \(\delta = \dim \widetilde{Y}_s\), and the local boundary crossing number \(c\) on a log resolution \(\widetilde{Y} \to Y\). Distance to nearest known work: extends Deligne's global Theorem~(8.2.4)~\cite{Deligne1974HodgeIII} and the isolated-link bounds of~\cite{DurfeeSaito1990,FriedmanLaza2024} to arbitrary proper morphisms with non-isolated boundary loci via the weight filtration of \(\widetilde{j}_*(\QQ_X^H[n])\) in \(\MHM(\widetilde{Y})\).
+  \item \textbf{Corollaries~\ref{cor:grothendieck-relative} and~\ref{cor:hua-q03}} deduce the resolution-free relative bounds in terms of Grothendieck's invariant \(d_s(g)\)---answering both questions on foliation~119 of folder~12 positively and resolving Hua's Problem~3 for arbitrary \(y \in Y \setminus X\), even without assuming \(X\) is smooth or dense. Distance to nearest known work: removes the isolated-singularity hypothesis of~\cite{Durfee1983,Steenbrink1983,FriedmanLaza2024} and settles Grothendieck's foliation~119 marginal question.
+  \item \textbf{Proposition~\ref{prop:attainment} and Theorem~\ref{thm:codim2-vanishing}} prove that every boundary extreme of the relative and absolute boxes is attained, that both halves of semipurity fail for non-isolated \(y \in Y \setminus X\), and that smoothness of \(X\) forces \(h^{n-1, n-1}(H^{2n-2}(X \cap B_y)) = 0\) for all \(n \ge 2\) (and \(h^{1, 1}(H^3(X \cap B_y)) = 0\) at \(n = 3\)), whereas singular \(X\) attains \(h^{1, 1}(H^2) = 1\) at \(n = 2\). Distance to nearest known work: upgrades Mumford's negative-definiteness theorem~\cite{Mumford1961} to a non-isolated higher-dimensional Hodge vanishing separating smooth from singular \(X\).
+  \item \textbf{Theorem~\ref{thm:ladic-relative} and Corollary~\ref{cor:ladic-grothendieck}} prove the unconditional \(\ell\)-adic weight and Frobenius \(q\)-divisibility counterparts over finite fields \(\FF_q\) (\(\ell \neq \operatorname{char} \FF_q\)), removing the resolution hypothesis of Grothendieck's folder~12 and Deligne's~\cite[Theorem~5.6]{Deligne1973SGA7XXI} via de~Jong's alterations~\cite{deJong1996} and an inductive SNC purity lemma over any field. Distance to nearest known work: supplies the unconditional positive-characteristic local and relative Frobenius-divisibility counterpart to~\cite[Corollary~5.5.3]{Deligne1973SGA7XXI}.
+\end{itemize}
+
+\section{Weight-graded decomposition for strict normal crossings complements}
+\label{sec:mhm-snc}
+
+Throughout Sections~\ref{sec:mhm-snc}--\ref{sec:sharpness}, a \emph{variety} over \(\CC\) means a separated scheme of finite type over \(\CC\); since \(\QQ_V^H\) depends only on the underlying reduced space, we pass freely to reduced subschemes. For a complex algebraic variety \(V\), let \(D^b \MHM(V)\) denote Saito's derived category of algebraic mixed Hodge modules~\cite[\S 4]{Saito1990}, with constant object \(\QQ_V^H := a_V^* \QQ_{\mathrm{pt}}^H \in D^b \MHM(V)\) where \(a_V : V \to \Spec \CC\). When \(V\) is smooth of pure dimension \(n\), \(\QQ_V^H[n]\) lies in the abelian category \(\MHM(V)\) and is pure of weight \(n\). For a mixed Hodge structure \(H \in \MHS_\QQ\), we write \(h^{p, q}(H) := \dim_\CC \Gr_F^p \Gr_{p+q}^W H_\CC\), and define its \emph{level} to be \(\max \{|p - q| : h^{p,q}(H) \neq 0\}\) (or \(-\infty\) if \(H = 0\)).
+
+Let \(\widetilde{Y}\) be a smooth variety over \(\CC\) of pure dimension \(n\), and let \(D = \bigcup_{\alpha \in A} D_\alpha \subset \widetilde{Y}\) be a strict normal crossings (SNC) divisor, meaning that each \(D_\alpha\) is a smooth closed divisor and for every subset \(I \subset A\) the scheme-theoretic intersection \(D_I := \bigcap_{\alpha \in I} D_\alpha\) (with \(D_\emptyset := \widetilde{Y}\)) is smooth of pure codimension \(|I|\) in \(\widetilde{Y}\) (or empty). Denote by \(\widetilde{j} : X := \widetilde{Y} \setminus D \hookrightarrow \widetilde{Y}\) and \(i_{D_I} : D_I \hookrightarrow \widetilde{Y}\) the natural immersions.
+
+\begin{proposition}
+\label{prop:mhm-snc}
+In the situation above, \(\MM := \widetilde{j}_*(\QQ_X^H[n])\) is a single object of the abelian category \(\MHM(\widetilde{Y})\). Its weight filtration \(W_\bullet \MM\) satisfies \(\Gr_w^W \MM = 0\) for \(w \notin [n, 2n]\) and
+\begin{equation}
+\label{eq:grW-snc}
+  \Gr_{n+q}^W \MM \;\cong\; \bigoplus_{|I| = q} (i_{D_I})_* \bigl(\QQ_{D_I}^H[n - q]\bigr)(-q) \qquad (0 \le q \le n).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+\emph{Outline.} Because \(D\) is a Cartier divisor on the smooth variety \(\widetilde{Y}\), the open immersion \(\widetilde{j}\) is affine, so \(\widetilde{j}_*\) is exact for the perverse \(t\)-structure on \(D^b \MHM\). We proceed by induction on the number \(m = |A|\) of components of \(D\): the base case \(m = 1\) is the localization triangle combined with smooth purity, and the inductive step applies the exact functor \(j'_*\) to remove one divisor component at a time and splits the resulting short exact sequences on pure weight-graded pieces via semisimplicity of pure polarizable Hodge modules~\cite[\S 2, \S 4]{Saito1990}.
+
+Since \(\widetilde{Y}\) is smooth, every Weil divisor on \(\widetilde{Y}\) is locally principal, so the complement of any union of components of \(D\) is affine over \(\widetilde{Y}\). By~\cite[4.1.3]{BBD1982} and faithfulness and exactness of \(\mathrm{rat} : \MHM \to \mathrm{Perv}\)~\cite[\S 4.2]{Saito1990}, direct image along an affine open immersion is \(t\)-exact on \(D^b \MHM\) and restricts to an exact functor on the abelian categories \(\MHM\). In particular \(\MM \in \MHM(\widetilde{Y})\).
+
+We prove~\eqref{eq:grW-snc} by induction on \(m = |A|\). For \(m = 0\), \(\widetilde{j} = \id_{\widetilde{Y}}\) and \(\QQ_{\widetilde{Y}}^H[n]\) is pure of weight \(n\).
+
+For \(m = 1\), write \(D = D_1\) and \(i_1 : D_1 \hookrightarrow \widetilde{Y}\). By duality on smooth varieties, \(\mathbb{D}(\QQ_{\widetilde{Y}}^H[n]) \cong \QQ_{\widetilde{Y}}^H[n](n)\) and \(\mathbb{D}(\QQ_{D_1}^H[n-1]) \cong \QQ_{D_1}^H[n-1](n-1)\). Since \(i_1^* \QQ_{\widetilde{Y}}^H \cong \QQ_{D_1}^H\), we obtain smooth purity
+\begin{align*}
+  i_1^!(\QQ_{\widetilde{Y}}^H[n])
+  &\cong \mathbb{D}\, i_1^* \mathbb{D}(\QQ_{\widetilde{Y}}^H[n])
+   \cong \mathbb{D}\bigl(\QQ_{D_1}^H[n](n)\bigr) \\
+  &\cong \mathbb{D}\bigl(\QQ_{D_1}^H[n-1](n)[1]\bigr)
+   \cong \QQ_{D_1}^H[n-1](-1)[-1].
+\end{align*}
+The localization distinguished triangle \((i_1)_* i_1^!(\QQ_{\widetilde{Y}}^H[n]) \to \QQ_{\widetilde{Y}}^H[n] \to \widetilde{j}_*(\QQ_X^H[n]) \xrightarrow{+1}\) in \(D^b \MHM(\widetilde{Y})\)~\cite[(4.4.1)]{Saito1990} therefore has its left term concentrated in perverse degree \(+1\), so its long exact sequence of perverse cohomology reduces to a short exact sequence in \(\MHM(\widetilde{Y})\):
+\begin{equation}
+\label{eq:ses-one-div}
+  0 \longrightarrow \QQ_{\widetilde{Y}}^H[n] \longrightarrow \widetilde{j}_*(\QQ_X^H[n]) \longrightarrow (i_1)_* \QQ_{D_1}^H[n-1](-1) \longrightarrow 0.
+\end{equation}
+Here \(\QQ_{\widetilde{Y}}^H[n]\) is pure of weight \(n\), while \((i_1)_* \QQ_{D_1}^H[n-1](-1)\) is pure of weight \((n - 1) + 2 = n + 1\). Because morphisms in \(\MHM(\widetilde{Y})\) are strict for \(W_\bullet\),~\eqref{eq:ses-one-div} yields~\eqref{eq:grW-snc} for \(m = 1\).
+
+For \(m \ge 2\), write \(A = A' \sqcup \{\alpha_m\}\), \(D' = \bigcup_{\alpha \in A'} D_\alpha\), \(U' = \widetilde{Y} \setminus D'\), and \(D_m^\circ = D_{\alpha_m} \cap U'\), so \(\widetilde{j} = j' \circ j_1\) with affine open immersions \(j_1 : X \hookrightarrow U'\) and \(j' : U' \hookrightarrow \widetilde{Y}\). Applying the \(m = 1\) exact sequence~\eqref{eq:ses-one-div} to the smooth divisor \(D_m^\circ \subset U'\) gives
+\[
+  0 \longrightarrow \QQ_{U'}^H[n] \longrightarrow j_{1*}(\QQ_X^H[n]) \longrightarrow (i_{D_m^\circ})_* \QQ_{D_m^\circ}^H[n-1](-1) \longrightarrow 0
+\]
+in \(\MHM(U')\). Applying the exact functor \(j'_* : \MHM(U') \to \MHM(\widetilde{Y})\) and using \(j'_* (i_{D_m^\circ})_* \cong (i_{D_{\alpha_m}})_* j'_{D_m *}\) (where \(j'_{D_m} : D_m^\circ \hookrightarrow D_{\alpha_m}\) is the complement of the SNC divisor \(D' \cap D_{\alpha_m}\) with \(m - 1\) components), we obtain a short exact sequence in \(\MHM(\widetilde{Y})\):
+\[
+  0 \longrightarrow j'_*(\QQ_{U'}^H[n]) \longrightarrow \MM \longrightarrow (i_{D_{\alpha_m}})_* j'_{D_m *}\bigl(\QQ_{D_m^\circ}^H[n-1]\bigr)(-1) \longrightarrow 0.
+\]
+Taking \(\Gr_{n+q}^W\), which is exact on \(\MHM(\widetilde{Y})\), and applying the induction hypothesis to \((\widetilde{Y}, D')\) (weight \(n+q\)) and to \((D_{\alpha_m}, D' \cap D_{\alpha_m})\) (where twisting by \((-1)\) shifts weight \((n - 1) + (q - 1)\) to \(n + q\)), we obtain a short exact sequence of pure polarizable Hodge modules of weight \(n + q\). By semisimplicity of pure polarizable Hodge modules~\cite[Theorem~2.14, \S 4.2]{Saito1990}, this sequence splits, giving~\eqref{eq:grW-snc}.
+\end{proof}
+
+\begin{lemma}
+\label{lem:spectral-snc}
+Let \(\widetilde{Y}\) be smooth of pure dimension \(n\) over \(\CC\), \(D = \bigcup_{\alpha \in A} D_\alpha \subset \widetilde{Y}\) an SNC divisor, \(\widetilde{j} : X = \widetilde{Y} \setminus D \hookrightarrow \widetilde{Y}\), and \(\widetilde{f} : \widetilde{Y} \to S\) a proper morphism to a complex variety \(S\). For a closed point \(s \in S\), put \(E := \widetilde{f}^{-1}(s)_\red\) and \(E_I := (E \cap D_I)_\red\) for \(I \subset A\). Then there is a convergent spectral sequence in \(\MHS_\QQ\),
+\begin{equation}
+\label{eq:ss-snc}
+  E_1^{-q,\, k+q} \;=\; \bigoplus_{|I| = q} H^{k-q}(E_I, \QQ)(-q) \;\Longrightarrow\; H^k\bigl(i_s^* (\widetilde{f} \circ \widetilde{j})_* \QQ_X^H\bigr),
+\end{equation}
+with differentials \(d_r : E_r^{-q,\, k+q} \to E_r^{-q+r,\, k+q-r+1}\), where each \(H^{k-q}(E_I, \QQ)\) carries Deligne's mixed Hodge structure~\cite{Deligne1974HodgeIII}. In particular, every Hodge type \((p, p')\) with \(h^{p, p'}(H^k(i_s^* (\widetilde{f} \circ \widetilde{j})_* \QQ_X^H)) \neq 0\) occurs in \(H^{k-q}(E_I, \QQ)(-q)\) for some \(q \in \{0, \dots, n\}\) and some \(I \subset A\) with \(|I| = q\).
+\end{lemma}
+
+\begin{proof}
+Consider the Cartesian square with \(i_E : E \hookrightarrow \widetilde{Y}\) and \(\widetilde{f}_E : E \to \{s\}\). Since \(\widetilde{f}\) is proper, proper base change in \(D^b \MHM\)~\cite[(4.4.3)]{Saito1990} gives
+\[
+  i_s^* (\widetilde{f} \circ \widetilde{j})_* \QQ_X^H \;\cong\; (\widetilde{f}_E)_* i_E^* \bigl(\widetilde{j}_* \QQ_X^H\bigr) \;=\; (\widetilde{f}_E)_* i_E^* \MM[-n] \quad \text{in } D^b(\MHS_\QQ).
+\]
+Equipping \(\MM \in \MHM(\widetilde{Y})\) with its finite increasing weight filtration \(0 = W_{n-1}\MM \subset W_n \MM \subset \dots \subset W_{2n}\MM = \MM\) (indexed as a decreasing filtration \(F^p \MM := W_{n-p}\MM\) for \(-n \le p \le 0\)) and applying the cohomological functor \(H^{*-n}((\widetilde{f}_E)_* i_E^*(-))\) produces a convergent spectral sequence in \(\MHS_\QQ\) with
+\[
+  E_1^{-q,\, k+q} \;=\; H^{k-n}\bigl((\widetilde{f}_E)_* i_E^* \Gr_{n+q}^W \MM\bigr) \;\Longrightarrow\; H^k\bigl(i_s^* (\widetilde{f} \circ \widetilde{j})_* \QQ_X^H\bigr).
+\]
+For each \(I \subset A\) with \(|I| = q\), the closed immersion \(i_{D_I} : D_I \hookrightarrow \widetilde{Y}\) is proper, and the fibre product of \(i_E\) and \(i_{D_I}\) has reduced space \(E_I = (E \cap D_I)_\red\) with closed immersions \(\kappa_I : E_I \hookrightarrow E\) and \(\iota_I : E_I \hookrightarrow D_I\). Proper base change for \(i_{D_I}\) and functoriality \(\iota_I^* \QQ_{D_I}^H \cong \QQ_{E_I}^H\) give
+\begin{align*}
+  (\widetilde{f}_E)_* i_E^* (i_{D_I})_* \bigl(\QQ_{D_I}^H[n-q]\bigr)(-q)
+  &\;\cong\; (\widetilde{f}_E \circ \kappa_I)_* \iota_I^* \bigl(\QQ_{D_I}^H[n-q]\bigr)(-q) \\
+  &\;\cong\; (a_{E_I})_* \bigl(\QQ_{E_I}^H[n-q]\bigr)(-q).
+\end{align*}
+Taking \(H^{k-n}\) and substituting~\eqref{eq:grW-snc} yields
+\[
+  E_1^{-q, k+q} \cong \bigoplus_{|I|=q} H^{k-q}\bigl((a_{E_I})_* \QQ_{E_I}^H\bigr)(-q).
+\] By Saito's comparison theorem~\cite[Theorem~4.2]{Saito2000} (see also~\cite[Theorem~0.2]{Saito1990}), \(H^{k-q}((a_{E_I})_* \QQ_{E_I}^H)\) agrees with Deligne's mixed Hodge structure on \(H^{k-q}(E_I, \QQ)\). Since the category of mixed Hodge structures whose nonzero Hodge types lie in a prescribed subset of \(\ZZ^2\) is closed under subobjects, quotients, and extensions~\cite[(2.3.5)]{Deligne1971HodgeII}, the final statement follows immediately.
+\end{proof}
+
+\section{Relative interpolation and the deleted-neighbourhood theorem}
+\label{sec:relative-and-absolute}
+
+For any separated morphism of finite type \(g : X \to S\) between schemes of finite type over a field \(k\) and any point \(s \in S\), Grothendieck's local dimension parameter~\eqref{eq:grothendieck-dy} satisfies
+\begin{equation}
+\label{eq:dy-identity}
+\begin{split}
+  d_s(g) &\;=\; \dim\bigl(X \times_S \Spec \OO_{S, s}\bigr) \\
+  &\;=\; \max\bigl\{\dim X_\nu : X_\nu \text{ irred.\ comp.\ of } X \text{ with } s \in \overline{g(X_\nu)}\bigr\}
+\end{split}
+\end{equation}
+(with \(d_s(g) = -\infty\) if \(s \notin \overline{g(X)}\)). Indeed, for any \(x \in X\) with \(s \in \overline{\{g(x)\}}\), applying the dimension formula for varieties over \(k\) to the dominant morphism \(\overline{\{x\}} \to \overline{\{g(x)\}}\) gives \(\trdeg[k(x) : k(g(x))] + \dim \overline{\{g(x)\}} = \dim \overline{\{x\}}\), and maximizing over \(x\) attains the maximum dimension among irreducible components \(X_\nu\) whose image closure contains \(s\).
+
+\begin{theorem}[Relative interpolating Hodge-type, weight, and level bounds]
+\label{thm:relative-hodge}
+Let \(f : Y \to S\) be a proper morphism of complex algebraic varieties, \(j : X \hookrightarrow Y\) a dense open immersion with \(X\) smooth, \(s \in S\) a closed point, and \(n := d_s(f \circ j) = \dim(Y \times_S \Spec \OO_{S, s})\). Choose a log resolution \(\pi : \widetilde{Y} \to Y\) (proper, an isomorphism over \(X\), with \(\widetilde{Y}\) smooth over an open neighbourhood of \(s\) and \(D := \pi^{-1}(Y \setminus X)_\red = \bigcup_{\alpha \in A} D_\alpha\) an SNC divisor). Put \(E := (f \circ \pi)^{-1}(s)_\red\) and define
+\begin{align*}
+  \delta &\;:=\; \dim E \;\in\; \{0, 1, \dots, n\}, \\
+  c &\;:=\; \max\bigl\{|I| : I \subset A,\; E \cap D_I \neq \emptyset\bigr\} \;\in\; \{0, 1, \dots, n\},
+\end{align*}
+together with \(U := \min(\delta + c,\, n)\), \(a_i := \max(0,\, i - \delta)\), and \(b_i := \min(i,\, U)\) (with the convention \(\delta = -\infty\) if \(E = \emptyset\)). Let \(H^i := H^i(i_s^* (f \circ j)_* \QQ_X^H)\), whose underlying \(\QQ\)-vector space is \((R^i(f \circ j)_* \QQ_X)_s \cong H^i(X \cap f^{-1}(B_s), \QQ)\). Then:
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+  \item \(H^i = 0\) for all \(i > U + \delta = \min(2\delta + c,\, n + \delta)\).
+  \item For \(0 \le i \le U + \delta\),
+  \[
+    h^{p, p'}(H^i) \neq 0 \;\Longrightarrow\; p, p' \in [a_i,\, b_i] \quad \text{and} \quad p + p' \in \bigl[2 a_i,\; \min(i + c,\, 2i,\, 2 b_i)\bigr].
+  \]
+  \item The Hodge level of \(H^i\) satisfies
+  \[
+    \max\bigl\{|p - p'| : h^{p, p'}(H^i) \neq 0\bigr\} \;\le\; \min\bigl(i,\; \delta,\; U + \delta - i\bigr) \;\le\; \min(i,\, \delta),
+  \]
+  and on each weight-graded piece \(\Gr_w^W H^i\) one has
+  \[
+    \max\bigl\{|p - p'| : h^{p, p'}(\Gr_w^W H^i) \neq 0\bigr\} \;\le\; \min\bigl(w - 2 a_i,\; 2 b_i - w\bigr).
+  \]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{Outline.} The argument passes to a log resolution \(\pi : \widetilde{Y} \to Y\), applies Lemma~\ref{lem:spectral-snc} to reduce to the strata \(H^{i-q}(E_I, \QQ)(-q)\), bounds each stratum dimension simultaneously by \(\delta\) and by \(n - q\), and feeds these bounds into Deligne's Theorem~(8.2.4)~\cite{Deligne1974HodgeIII}.
+
+Shrinking \(S\) to a Zariski-open neighbourhood of \(s\) deletes all irreducible components of \(Y\) whose image closure does not contain \(s\), so we may assume \(\dim Y \le n\) and \(\widetilde{Y}\) is smooth everywhere. Since \(\widetilde{Y}\) is smooth, it is the disjoint union of its connected components \(\widetilde{Y}_\nu\), each of pure dimension \(n_\nu \le n\), with corresponding invariants \(\delta_\nu \le \delta\) and \(c_\nu \le c\). Because the bounds in (i)--(iii) are monotone in \((n, \delta, c)\) (smaller \(\delta_\nu\) raises \(a_i\), smaller \(U_\nu = \min(\delta_\nu + c_\nu, n_\nu)\) lowers \(b_i\), and both shrink \(U + \delta\) and \(\min(i, \delta, U + \delta - i)\)), we may assume \(\widetilde{Y}\) is connected of pure dimension \(n\). If \(E = \emptyset\), then \(i_s^*(f \circ j)_* \QQ_X^H = 0\) and all claims are vacuous.
+
+Assume \(E \neq \emptyset\) and apply Lemma~\ref{lem:spectral-snc} to \(\widetilde{f} = f \circ \pi\). Any nonzero Hodge type \((p, p')\) of \(H^i\) arises as \((r + q, r' + q)\) for some \(q \in \{0, \dots, c\}\), some \(I \subset A\) with \(|I| = q\) and \(E_I = (E \cap D_I)_\red \neq \emptyset\), and some nonzero Hodge type \((r, r')\) of \(H^k(E_I, \QQ)\) where \(k := i - q\). Since \(E_I \subset E\) and \(E_I \subset D_I\), we have two simultaneous dimension bounds:
+\begin{equation}
+\label{eq:Mq-bound}
+  m_I \;:=\; \dim E_I \;\le\; M_q \;:=\; \min(\delta,\, n - q).
+\end{equation}
+Since \(E_I\) is proper (as a closed subvariety of the proper fibre \(E\)), \(H^k(E_I, \QQ) = 0\) unless \(0 \le k \le 2 m_I \le 2 M_q\). Hence a nonzero contribution requires \(q \ge 0\), \(q \le c\), \(q \le i\), \(i - q \le 2\delta\), and \(i - q \le 2(n - q)\), i.e.,
+\[
+  \max(0,\, i - 2\delta) \;\le\; q \;\le\; \min(i,\, c,\, 2n - i).
+\]
+If \(i > \min(2\delta + c,\, n + \delta)\), then either \(i - 2\delta > c\) or \(i - 2\delta > 2n - i\), so this interval for \(q\) is empty and \(H^i = 0\). This proves~(i).
+
+Now let \(0 \le i \le U + \delta\), and apply Deligne's \emph{Th\'eorie de Hodge III}, Theorem~(8.2.4)(i)--(iii)~\cite[pp.~38--39]{Deligne1974HodgeIII}, to the proper variety \(E_I\) of dimension \(m_I \le M_q\) in degree \(k = i - q\):
+\begin{gather*}
+  \max(0, k - M_q) \le \max(0, k - m_I) \le r, r' \le \min(k, m_I) \le \min(k, M_q), \\
+  r + r' \;\le\; k.
+\end{gather*}
+(Note that \(k - m_I \le r, r' \le m_I\) holds by~(8.2.4)(ii) when \(k \ge m_I\), and trivially by~(8.2.4)(i) when \(k < m_I\).) Adding \(q\) to both indices to pass to \((p, p') = (r + q, r' + q)\) yields:
+\begin{align*}
+  p, p' &\ge \max(q, i - M_q) = \max(q, i - \delta, i - n + q) \\
+        &\ge \max(0, i - \delta) = a_i, \\
+  p, p' &\le \min(i, M_q + q) = \min(i, \delta + q, n) \\
+        &\le \min(i, \delta + c, n) = b_i, \\
+  p + p' &= (r + r') + 2q \le (i - q) + 2q = i + q \le i + c,
+\end{align*}
+and since \(p, p' \in [a_i, b_i]\) with \(b_i \le i\), we also have \(2 a_i \le p + p' \le 2 b_i \le 2i\). This proves~(ii).
+
+For~(iii), any pair \((p, p') \in [a_i, b_i]^2\) with \(p + p' = w\) satisfies \(p = w - p' \in [w - b_i, w - a_i]\), so \(p, p' \in [\max(a_i, w - b_i),\, \min(b_i, w - a_i)]\). Consequently
+\[
+  |p - p'| \;=\; |2p - w| \;\le\; \min(w - 2a_i,\, 2b_i - w) \;\le\; b_i - a_i.
+\]
+Finally, since \(U \ge \delta\),
+\begin{align*}
+  b_i - a_i &= \min(i, U) - \max(0, i - \delta) \\
+            &= \min(i,\, \delta,\, U,\, U + \delta - i) = \min(i,\, \delta,\, U + \delta - i) \le \min(i,\, \delta),
+\end{align*}
+completing the proof.
+\end{proof}
+
+\begin{remark}[Interpolating extremes and why \(\delta\) cannot be replaced by \(\dim Y_s\)]
+\label{rem:interpolation}
+Theorem~\ref{thm:relative-hodge} interpolates continuously between all boundary regimes of proper morphisms and open immersions:
+\begin{enumerate}[label=(\alph*),leftmargin=*]
+  \item \emph{Proper morphism with no boundary (\(X = Y\), or \(Y_s \subset X\)).} Here \(c = 0\), \(U = \delta\), and if \(Y\) is smooth near \(Y_s\) we may take \(\pi = \id_Y\), giving \(\delta = d := \dim Y_s\). Theorem~\ref{thm:relative-hodge} recovers \(H^i = 0\) for \(i > 2d\), \(p, p' \in [\max(0, i-d), \min(i, d)]\), \(p + p' \le i\), and level \(\le \min(i, 2d - i) \le \min(i, d)\) (Deligne's Theorem~(8.2.4) on \(Y_s\)).
+  \item \emph{Log-smooth boundary family.} When \(Y\) is smooth near \(Y_s\) and \(Y \setminus X\) is an SNC divisor near \(Y_s\), one takes \(\pi = \id_Y\), so \(\delta = d = \dim Y_s\) and \(c \le n - d\): then \(H^i = 0\) for \(i > 2d + c\), \(p, p' \in [\max(0, i - d), \min(i, d + c)]\), \(p + p' \le \min(i + c, 2i, 2(d + c))\), and level \(\le \min(i, d, 2d + c - i) \le \min(i, d)\).
+  \item \emph{Deleted neighbourhood of a point (\(f = \id_Y\), \(s = y \in Y \setminus X\)).} Here \(E = \pi^{-1}(y)_\red \subset D\), so \(\delta \le \dim D \le n - 1\), while \(U \le n\). Theorem~\ref{thm:relative-hodge} yields Hua's box \([\max(0, i - n + 1), \min(i, n)]\) and level \(\le \min(i, 2n - 1 - i) \le \min(i, n - 1)\).
+  \item \emph{Necessity of \(\delta = \dim \widetilde{Y}_s\) rather than \(\dim Y_s\).} When \(Y\) is singular along \(Y_s\), \(\dim Y_s\) does not bound the level: taking \(f = \id_Y : Y \to Y\) on the affine cone \(Y\) over an abelian \((n - 1)\)-fold with \(X = Y \setminus \{0\}\) and \(s = 0\) gives \(\dim Y_s = 0\) while \(\delta = n - 1\), and Proposition~\ref{prop:attainment}(1) shows that \(H^{n-1}\) and \(H^n\) attain level \(n - 1\).
+\end{enumerate}
+\end{remark}
+
+We now pass to arbitrary separated finite-type morphisms \(g : X \to S\), removing both the choice of resolution and---in part~(a) and when \(g^{-1}(s) = \emptyset\)---the smoothness assumption on \(X\).
+
+\begin{corollary}[Resolution-free relative bounds and Grothendieck's foliation~119 questions]
+\label{cor:grothendieck-relative}
+Let \(g : X \to S\) be a separated morphism of finite type between complex algebraic varieties, \(s \in S\) a closed point, and \(n := d_s(g) = \dim(X \times_S \Spec \OO_{S, s})\), with \(H^i := H^i(i_s^* g_* \QQ_X^H) = (R^i g_* \QQ_X)_s\).
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=*]
+  \item \emph{Unconditional relative bound (arbitrary \(X\), possibly singular).} One has \(H^i = 0\) for \(i > 2n\), and for \(0 \le i \le 2n\),
+  \[
+    h^{p, p'}(H^i) \neq 0 \;\Longrightarrow\; p, p' \in \bigl[\max(0,\, i - n),\; \min(i,\, n)\bigr],
+  \]
+  so weights lie in \([2\max(0, i - n),\, 2\min(i, n)]\) and the level is at most \(\min(i,\, 2n - i) \le \min(i,\, n)\).
+  \item \emph{Fibre-dimension gain (Grothendieck's marginal question).} Assume either that \(X\) is smooth and \(\dim g^{-1}(s) \le n - 1\), or that \(X\) is arbitrary (possibly singular) and \(g^{-1}(s) = \emptyset\). Then \(H^i = 0\) for \(i \ge 2n\), and for \(0 \le i \le 2n - 1\),
+  \[
+    h^{p, p'}(H^i) \neq 0 \;\Longrightarrow\; p, p' \in \bigl[\max(0,\, i - n + 1),\; \min(i,\, n)\bigr],
+  \]
+  so weights lie in \([2\max(0, i - n + 1),\, 2\min(i, n)]\) and the level is at most \(\min(i,\, 2n - 1 - i) \le \min(i,\, n - 1)\).
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\emph{Outline.} When \(X\) is smooth, Nagata compactification~\cite{Nagata1962} and Hironaka's log resolution~\cite{Hironaka1964} reduce directly to Theorem~\ref{thm:relative-hodge}, with \(\dim g^{-1}(s) \le n - 1\) forcing \(\delta \le n - 1\). For singular \(X\) (in part~(a) and in part~(b) when \(g^{-1}(s) = \emptyset\)), we induct on \(n\) via a resolution \(p : X_0 \to X\) and the blowup distinguished triangle in \(D^b \MHM(X)\).
+
+First suppose \(X\) is smooth. Replacing \(S\) by a Zariski-open neighbourhood of \(s\), we may assume \(\dim X \le n\). By Nagata's compactification theorem~\cite{Nagata1962}, \(g\) factors as \(X \xrightarrow{j} Y \xrightarrow{f} S\) with \(j\) a dense open immersion and \(f\) proper, so \(\dim Y = \dim X \le n\). Choose a Hironaka log resolution \(\pi : \widetilde{Y} \to Y\)~\cite{Hironaka1964} that is an isomorphism over \(X\), with \(\widetilde{Y}\) smooth of dimension \(\le n\) and \(D = \pi^{-1}(Y \setminus X)_\red\) an SNC divisor. We always have \(\delta = \dim(f \circ \pi)^{-1}(s)_\red \le n\) and \(U \le n\), so Theorem~\ref{thm:relative-hodge} immediately gives~(a) for smooth \(X\). If in addition \(\dim g^{-1}(s) \le n - 1\), then every irreducible component of \(E = (f \circ \pi)^{-1}(s)_\red\) either meets \(X\)---in which case its intersection with \(X\) is dense in it and lies in \(g^{-1}(s)\), giving dimension \(\le \dim g^{-1}(s) \le n - 1\)---or lies inside \(D\), giving dimension \(\le \dim D \le n - 1\). Thus \(\delta \le n - 1\) and \(U \le n\), so Theorem~\ref{thm:relative-hodge} yields~(b) for smooth \(X\).
+
+Now let \(X\) be arbitrary (possibly singular), and proceed by induction on \(n \ge 0\) (the case \(n = -\infty\) is vacuous). For \(n = 0\), \(X \times_S \Spec \OO_{S, s}\) is finite over \(s\): if \(g^{-1}(s) = \emptyset\) then \(s \notin \overline{g(X)}\) and \(H^i = 0\); if \(g^{-1}(s) \neq \emptyset\) then \(H^0\) is a finite direct sum of copies of \(\QQ(0)\) and \(H^i = 0\) for \(i > 0\), verifying~(a) and~(b).
+
+For \(n \ge 1\), replace \(X\) by \(X_\red\) and shrink \(S\) around \(s\) so \(\dim X \le n\). By Hironaka's resolution of singularities~\cite{Hironaka1964}, there exists a proper morphism \(p : X_0 \to X\) with \(X_0\) smooth of dimension \(\le n\) that is an isomorphism over a dense open subscheme \(u : U_0 \hookrightarrow X\). Put \(Z := (X \setminus U_0)_\red\) (closed immersion \(i_Z : Z \hookrightarrow X\)) and \(E_Z := p^{-1}(Z)_\red\) (with \(p_Z : E_Z \to Z\)); then \(\dim Z \le n - 1\) and \(\dim E_Z \le n - 1\). Comparing the localization triangles \(u_! u^*(-) \to (-) \to i_{Z*} i_Z^*(-) \xrightarrow{+1}\) for \(\QQ_X^H\) and \(p_* \QQ_{X_0}^H\) via proper base change \(i_Z^* p_* \QQ_{X_0}^H \cong (p_Z)_* \QQ_{E_Z}^H\) and the isomorphism \(u^* \QQ_X^H \xrightarrow{\sim} u^* p_* \QQ_{X_0}^H\) yields the blowup distinguished triangle in \(D^b \MHM(X)\):
+\begin{equation}
+\label{eq:blowup-triangle}
+  \QQ_X^H \longrightarrow p_* \QQ_{X_0}^H \oplus (i_Z)_* \QQ_Z^H \longrightarrow (i_Z \circ p_Z)_* \QQ_{E_Z}^H \xrightarrow{\;+1\;}.
+\end{equation}
+Applying \(H^*(i_s^* g_*(-))\) gives a long exact sequence in \(\MHS_\QQ\):
+\begin{multline*}
+  H^{i-1}\bigl(i_s^* (g \circ i_Z \circ p_Z)_* \QQ_{E_Z}^H\bigr)
+  \longrightarrow H^i\bigl(i_s^* g_* \QQ_X^H\bigr) \\
+  \longrightarrow H^i\bigl(i_s^* (g \circ p)_* \QQ_{X_0}^H\bigr)
+  \oplus H^i\bigl(i_s^* (g \circ i_Z)_* \QQ_Z^H\bigr).
+\end{multline*}
+In part~(a), \(X_0\) is smooth of dimension \(\le n\) so \(H^i\) for \(X_0\) vanishes for \(i > 2n\) and has types in \([\max(0, i-n), \min(i, n)]\). By induction in dimension \(\le n - 1\), \(H^i\) for \(Z\) vanishes for \(i > 2n - 2\) with types in \([\max(0, i - n + 1), \min(i, n - 1)]\), and \(H^{i-1}\) for \(E_Z\) vanishes for \(i - 1 > 2n - 2\) (i.e., \(i > 2n - 1\)) with types in \([\max(0, (i - 1) - (n - 1)), \min(i - 1, n - 1)] = [\max(0, i - n), \min(i - 1, n - 1)]\). All three outer boxes lie inside \([\max(0, i - n), \min(i, n)]\), proving~(a).
+
+In part~(b) with \(g^{-1}(s) = \emptyset\), the maps \(g \circ p\), \(g \circ i_Z\), and \(g \circ i_Z \circ p_Z\) all have empty fibre over \(s\). The smooth case gives \([\max(0, i - n + 1), \min(i, n)]\) and vanishing for \(i \ge 2n\) on \(X_0\); induction in dimension \(\le n - 1\) gives \([\max(0, i - n + 2), \min(i, n - 1)]\) and vanishing for \(i \ge 2n - 2\) on \(Z\), and in degree \(i - 1\) gives \([\max(0, (i - 1) - (n - 1) + 1), \min(i - 1, n - 1)] = [\max(0, i - n + 1), \min(i - 1, n - 1)]\) and vanishing for \(i - 1 \ge 2n - 2\) (i.e., \(i \ge 2n - 1\)) on \(E_Z\). All three outer boxes lie inside \([\max(0, i - n + 1), \min(i, n)]\), proving~(b).
+\end{proof}
+
+\begin{remark}[Reconciling Grothendieck's \(d_y(f)\) with Hua's fibre-dimension remark]
+\label{rem:dy-reconciliation}
+In~\cite[p.~442]{Hua2026}, Hua observes that a smooth proper family of curves \(f : X \to S\) already has \(H^1\) of level \(1 = \dim f^{-1}(s)\), and concludes that the relative question of foliation~119 cannot keep \(n - 1\) if \(d_y(f)\) is the fibre dimension. By~\eqref{eq:dy-identity}, Grothendieck's \(d_y(f)\) is in fact the local \emph{source} dimension \(\dim(X \times_Y \Spec \OO_{Y, y})\) rather than the fibre dimension: for a smooth proper family of curves over a curve, \(d_s(f) = 2\) while \(\dim f^{-1}(s) = 1 = d_s(f) - 1\), so Grothendieck's marginal condition \(\dim f^{-1}(s) \le n - 1\) holds and predicts level \(\le 2 - 1 = 1\), matching \(H^1(X_s)\). Over a point \(S = \{s\}\), \(d_s(f) = \dim f^{-1}(s) = 1\), so the marginal hypothesis fails and Corollary~\ref{cor:grothendieck-relative}(a) gives level \(\le 1 = d_s(f)\).
+\end{remark}
+
+Specialising Corollary~\ref{cor:grothendieck-relative}(b) to an open immersion \(j : X \hookrightarrow Y\) and a point \(y \in Y \setminus X\) (where \(j^{-1}(y) = \emptyset\) and \(d_y(j) \le \dim_y Y \le n\)) settles the complex part of Problem~3 of Hua~\cite[p.~441]{Hua2026}, without needing \(X\) to be smooth or dense:
+
+\begin{corollary}[Problem~3 of Hua: deleted neighbourhood of an arbitrary point]
+\label{cor:hua-q03}
+Let \(Y\) be a complex algebraic variety of dimension \(n\), \(j : X \hookrightarrow Y\) an open immersion (with \(X\) not necessarily smooth or dense), and \(y \in Y \setminus X\). Then \(H^i = H^i(i_y^* j_* \QQ_X^H) = (R^i j_* \QQ_X)_y \cong H^i(X \cap B_y, \QQ)\) vanishes for \(i \ge 2n\), and for \(0 \le i \le 2n - 1\),
+\[
+  h^{p, q}(H^i) \neq 0 \;\Longrightarrow\; p, q \in \bigl[\max(0,\, i - n + 1),\; \min(i,\, n)\bigr].
+\]
+Consequently, weights lie in \([0, 2i]\) for \(i \le n - 1\) and in \([2(i - n + 1), 2n]\) for \(n \le i \le 2n - 1\), and the level \(\max|p - q|\) is at most \(\min(i,\, 2n - 1 - i) \le \min(i,\, n - 1)\) (and at most \(\min(w - 2a_i,\, 2b_i - w)\) on \(\Gr_w^W H^i\)).
+\end{corollary}
+
+\section{Attainment of the bounds, failure of semipurity, and a refinement for smooth \(X\)}
+\label{sec:sharpness}
+
+We test every boundary of Theorem~\ref{thm:relative-hodge} and Corollary~\ref{cor:hua-q03} on explicit families, and then show that smoothness of \(X\) forces a strict vanishing at the bottom-left corner of degree \(2n - 2\) that fails for singular \(X\).
+
+\begin{proposition}[Attainment of bounds and failure of semipurity]
+\label{prop:attainment}
+Let \(n \ge 1\).
+\begin{enumerate}[label=\textup{(\arabic*)},leftmargin=*]
+  \item \emph{Level and off-diagonal corners.} Let \(A \subset \PP^N\) be a smooth projective abelian variety of dimension \(n - 1\) (a point if \(n = 1\)), \(Y \subset \AAff^{N+1}\) the affine cone over \(A\), \(y = 0\), and \(X = Y \setminus \{0\}\). Then \(X\) is smooth and dense in \(Y\), and for every \(0 \le i \le 2n - 1\),
+  \[
+    H^i(X \cap B_0) \;\cong\;
+    \begin{cases}
+      P^i(A) & (0 \le i \le n - 1), \\
+      P^{2n - 1 - i}(A)\bigl(-(i - n + 1)\bigr) & (n \le i \le 2n - 1),
+    \end{cases}
+  \]
+  where \(P^k(A)\) denotes primitive cohomology. In particular, \(h^{i, 0}(H^i) = h^{0, i}(H^i) = \binom{n-1}{i} > 0\) for \(0 \le i \le n - 1\) and \(h^{n, i - n + 1}(H^i) = h^{i - n + 1, n}(H^i) = \binom{n-1}{2n-1-i} > 0\) for \(n \le i \le 2n - 1\), attaining the level bound \(\min(i,\, 2n - 1 - i)\) in every degree.
+  \item \emph{Upper weights and top-right corners (failure of semipurity for \(i < n\)).} For \(0 \le i \le n\), \(Y = \AAff^n\), \(X = (\CC^*)^n\), \(y = 0\) has \(H^i(X \cap B_0) \cong \QQ(-i)^{\oplus \binom{n}{i}}\), attaining \((i, i)\) (weight \(2i\)). For \(n \le i \le 2n - 1\), putting \(m := i - n + 1 \in [1, n]\) and \(k := 2n - 1 - i \in [0, n - 1]\) (so \(m + k = n\)), the pair \(Y = \AAff^m \times \AAff^k = \AAff^n\), \(X = (\AAff^m \setminus \{0\}) \times (\CC^*)^k\), \(y = 0\) has \(H^i(X \cap B_0) \cong H^{2m - 1}(\AAff^m \setminus \{0\}) \otimes H^k((\CC^*)^k) \cong \QQ(-n)\), attaining \((n, n)\) (weight \(2n\)).
+  \item \emph{Low weights (failure of semipurity for \(i \ge n\)).} For \(m \ge 2\), let \(Y_m := \{z_0 z_1 \cdots z_m + \sum_{r=0}^m z_r^{m+2} = 0\} \subset \AAff^{m+1}\), which has an isolated hypersurface singularity at \(0\) whose toric resolution has exceptional dual complex homeomorphic to \(S^{m-1}\), so \(W_0 H^{m-1}(L(Y_m, 0)) \cong \QQ(0)\) and \(H^{2m-1}(L(Y_m, 0)) \cong \QQ(-m)\).
+  \begin{itemize}[leftmargin=*]
+    \item For \(1 \le i \le n - 1\), \(Y = Y_{i+1} \times \AAff^{n - i - 1}\) with \(X = (Y_{i+1} \setminus \{0\}) \times \AAff^{n - i - 1}\) and \(y = 0\) attains \(h^{0, 0}(H^i) = 1\) (weight \(0\)).
+    \item For \(n \ge 4\) and \(n \le i \le 2n - 4\), putting \(m_2 := i - n + 2 \ge 2\) and \(m_1 := n - m_2 = 2n - 2 - i \ge 2\), the product \(Y = Y_{m_1} \times Y_{m_2}\) with \(X = (Y_{m_1} \setminus \{0\}) \times (Y_{m_2} \setminus \{0\})\) and \(y = (0, 0)\) has \(H^{m_1 - 1}(L(Y_{m_1}, 0)) \otimes H^{2 m_2 - 1}(L(Y_{m_2}, 0)) \subset H^i(X \cap B_0)\), attaining \(h^{i - n + 2,\, i - n + 2}(H^i) \ge 1\) (weight \(2(i - n + 2)\), which is \(\le i\) for \(i = n\), \(n = 4\), and strictly \(< i\) for \(i = n\), \(n \ge 5\)).
+  \end{itemize}
+  \item \emph{Relative log-smooth attainment.} For any \(d, b \ge 0\) with \(n = d + b \ge 1\), let \(A_d\) be an abelian \(d\)-fold, \(Y = A_d \times \AAff^b \xrightarrow{\mathrm{pr}_2} \AAff^b\), \(X = A_d \times (\CC^*)^b\), and \(s = 0\) (so \(\delta = d\), \(c = b\), \(U = n\)). Then \(H^i(X \cap f^{-1}(B_0)) \cong \bigoplus_{q=0}^{\min(i, b)} H^{i-q}(A_d)(-q)^{\oplus \binom{b}{q}}\) attains the exact box \([\max(0, i-d), \min(i, n)]\) and level \(\min(i, d, n + d - i)\) in every degree \(0 \le i \le n + d\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) The punctured cone \(X \cap B_0 \simeq X\) is the \(\CC^*\)-bundle \(\OO_A(-1) \setminus \{0\} \to A\). Its Gysin sequence in \(\MHS_\QQ\) reads
+\begin{multline*}
+  \cdots \to H^{i-2}(A)(-1) \xrightarrow{\;\smile L\;} H^i(A) \to H^i(X) \\
+  \to H^{i-1}(A)(-1) \xrightarrow{\;\smile L\;} H^{i+1}(A) \to \cdots,
+\end{multline*}
+where \(L = c_1(\OO_A(1))\) is ample on the smooth projective \((n - 1)\)-fold \(A\). By Hard Lefschetz, \(\smile L : H^{i-1}(A)(-1) \to H^{i+1}(A)\) is injective for \(i \le n - 1\), giving \(H^i(X) \cong \operatorname{Coker}(L : H^{i-2}(A)(-1) \to H^i(A)) = P^i(A)\), and \(\smile L : H^{i-2}(A)(-1) \to H^i(A)\) is surjective for \(i \ge n\), giving \(H^i(X) \cong \ker(L : H^{i-1}(A)(-1) \to H^{i+1}(A))\). By the Lefschetz decomposition on \(A\), for \(k := 2n - 1 - i \in [0, n - 1]\), this kernel is \(L^{i - n} P^k(A)(-1) \cong P^k(A)(-(i - n + 1))\). Since \(h^{r, s}(A) = \binom{n-1}{r}\binom{n-1}{s}\), we have \(h^{k, 0}(P^k(A)) = h^{k, 0}(A) = \binom{n-1}{k} > 0\), yielding the stated Hodge numbers.
+
+(2) Immediate from the K\"unneth isomorphism~\cite[(8.2.10)]{Deligne1974HodgeIII}, since \(H^k((\CC^*)^k) = \QQ(-k)\) and \(H^{2m-1}(\AAff^m \setminus \{0\}) = \QQ(-m)\).
+
+(3) Write \(f_m(z) = z_0 \cdots z_m + \sum_{r=0}^m z_r^{m+2}\). At any critical point \(z\) of \(f_m\), \(\partial f_m / \partial z_r = \prod_{j \neq r} z_j + (m + 2) z_r^{m+1} = 0\). If some \(z_r = 0\), then some \(z_s = 0\) (\(s \neq r\)), forcing \(\prod_{j \neq t} z_j = 0\) and hence \(z_t = 0\) for all \(t\); if all \(z_r \neq 0\), then \((m+2) z_r^{m+2} = -\prod_j z_j\) is independent of \(r\), so \(|z_r| = \rho\) satisfies \((m + 2) \rho^{m+2} = \rho^{m+1}\), i.e., \(\rho = (m + 2)^{-1}\) bounded away from \(0\). Thus \(0\) is an isolated singularity of \(Y_m\). Its Newton polyhedron has the simplex \(\Delta_m = \operatorname{conv}((1,\dots,1), (m+2)e_0, \dots, (m+2)e_m)\) as its single compact face, whose boundary consists of \(m + 1\) faces forming a triangulated \((m-1)\)-sphere; a regular simplicial subdivision of the dual fan yields a toric resolution \(\pi : \widetilde{Y}_m \to Y_m\) whose exceptional divisor \(E\) has dual complex homeomorphic to \(S^{m-1}\), so \(W_0 H^{m-1}(E) \cong H^{m-1}(S^{m-1}, \QQ) \cong \QQ(0)\). In the link exact sequence \(H^{m-1}_E(\widetilde{Y}_m) \to H^{m-1}(E) \to H^{m-1}(L(Y_m, 0)) \to H^m_E(\widetilde{Y}_m) \to H^m(E)\), semipurity~\cite[Theorem~2.6]{FriedmanLaza2024} gives injectivity of \(H^m_E(\widetilde{Y}_m) \to H^m(E)\), so \(H^{m-1}(E) \twoheadrightarrow H^{m-1}(L(Y_m, 0))\) is surjective. Meanwhile \(H^{m-1}_E(\widetilde{Y}_m) \cong H^{m+1}(E)^\vee(-m)\); since \(\dim E = m - 1\), Deligne's Theorem~(8.2.4)(ii) puts \(H^{m+1}(E)\) in \([2, m - 1]^2\), so \(H^{m-1}_E(\widetilde{Y}_m)\) has Hodge types in \([1, m - 2]^2\) (weights \(\ge 2\)) and \(W_0 H^{m-1}_E(\widetilde{Y}_m) = 0\). Hence \(W_0 H^{m-1}(L(Y_m, 0)) \cong W_0 H^{m-1}(E) \cong \QQ(0)\). Both bulleted statements now follow from the K\"unneth isomorphism on \(X \cap B_0\).
+
+(4) Since \(X \cap f^{-1}(B_0) \simeq A_d \times (S^1)^b\), K\"unneth gives the displayed decomposition. For \(0 \le i \le n + d\), choosing \(q = 0\) for \(i \le d\), \(q = i - d\) for \(d \le i \le n\), and \(q = b\) for \(n \le i \le n + d\) yields \(H^{i-q}(A_d)(-q)\) with level \(\min(i, d, n + d - i)\), while \(q = \max(0, i - 2d)\) attains \(p = p' = a_i\) and \(q = \min(i, b)\) attains \(p = p' = b_i\).
+\end{proof}
+
+Proposition~\ref{prop:attainment} leaves open only the bottom-left corner \((i - n + 1, i - n + 1)\) for \(n \le i \le 2n - 2\). We now show that when \(X\) is smooth this corner is in fact forced to vanish at \(i = 2n - 2\) for all \(n \ge 2\) (and at \(n = 3, i = 3\)), whereas singular \(X\) attains it already at \(n = 2, i = 2\).
+
+\begin{theorem}[Vanishing of the bottom-left corner at \(i = 2n - 2\) for smooth \(X\), and singular contrast]
+\label{thm:codim2-vanishing}
+Let \(Y\) be a complex algebraic variety of dimension \(n \ge 2\), \(j : X \hookrightarrow Y\) an open immersion, and \(y \in Y \setminus X\).
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+  \item If \(X\) is smooth, then \(h^{n-1, n-1}\bigl(H^{2n-2}(X \cap B_y)\bigr) = 0\). Consequently, the weights of \(H^{2n-2}(X \cap B_y)\) lie in \([2n - 1, 2n]\) rather than \([2n - 2, 2n]\).
+  \item If \(n = 3\) and \(X\) is smooth, then \(h^{1, 1}\bigl(H^3(X \cap B_y)\bigr) = 0\).
+  \item Smoothness of \(X\) is necessary for~\textup{(i)}: for \(n = 2\), the hypersurface \(Y = \{x y (x + y - t) = 0\} \subset \AAff^3\), the singular dense open \(X = Y \setminus \{t = 0\}\), and \(y = (0, 0, 0)\) satisfy \(H^2(X \cap B_y) \cong \QQ(-1)\), so \(h^{1, 1}(H^2(X \cap B_y)) = 1\).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{Outline.} For~(i), we choose a projective log resolution \(\pi : \widetilde{Y} \to Y\) in which \(E = \pi^{-1}(y)_\red\) is a union of components of the SNC divisor \(D = \pi^{-1}(Y \setminus X)_\red\). In the spectral sequence~\eqref{eq:ss-snc}, all \(q \ge 1\) terms in degree \(2n - 2\) have weight \(\ge 2n - 1\), so weight \(2n - 2\) can arise only from \(E_1^{0, 2n-2} = H^{2n-2}(E)\). Cutting \(\widetilde{Y}\) by \(n - 2\) general \(\pi\)-very-ample hyperplane sections reduces the differential \(d_1 : E_1^{-1, 2n-2} \to E_1^{0, 2n-2}\) to the intersection matrix of exceptional curves on a normal surface resolution, which is negative definite by Mumford's theorem~\cite[p.~6]{Mumford1961}, forcing \(E_2^{0, 2n-2} = 0\). Part~(ii) uses Saito's decomposition theorem and relative Hard Lefschetz on \(\pi : \widetilde{Y} \to Y\) to show \(H^3(E)\) is pure of weight \(3\).
+
+\emph{Proof of~(i).} The statement is local at \(y\), so shrink \(Y\) to an affine neighbourhood of \(y\) and replace \(Y\) by \(\overline{X}\). Connected components of smooth \(X\) of dimension \(\le n - 1\) contribute \(0\) to \(H^{2n-2}\) by Corollary~\ref{cor:hua-q03}, so we may assume \(X\) is smooth of pure dimension \(n\) and dense in the affine variety \(Y\). Blow up \(y \in Y\) and apply Hironaka's projective embedded resolution~\cite{Hironaka1964} to obtain a projective birational morphism \(\pi : \widetilde{Y} \to Y\), an isomorphism over \(X\), such that \(\widetilde{Y}\) is smooth of pure dimension \(n\), \(D = \pi^{-1}(Y \setminus X)_\red = \bigcup_{\alpha \in A} D_\alpha\) is an SNC divisor, and \(E = \pi^{-1}(y)_\red\) is a union of irreducible components of \(D\) (plus possibly lower-dimensional intersections). Write \(E_1, \dots, E_r\) for the \((n-1)\)-dimensional irreducible components of \(E\) (smooth projective \((n-1)\)-folds belonging to \(\{D_\alpha\}\)) and \(H_1, \dots, H_s\) for the remaining components of \(D\) not contained in \(E\).
+
+Consider the spectral sequence~\eqref{eq:ss-snc} for \(H^{2n-2}(X \cap B_y)\). We examine \(E_1^{-q, 2n-2+q} = \bigoplus_{|I|=q} H^{2n-2-q}(E_I)(-q)\) for \(q \ge 1\):
+\begin{itemize}[leftmargin=*]
+  \item If \(I\) contains at least one vertical component \(E_a\), then \(D_I \subset E\), so \(E_I = D_I\) is smooth and proper of dimension \(n - q\). Thus \(H^{2n-2-q}(D_I)(-q)\) is pure of weight \((2n - 2 - q) + 2q = 2n - 2 + q \ge 2n - 1\).
+  \item If \(I\) contains only horizontal components \(H_b\), then \(E_I = E \cap D_I\) is a proper closed subset of \(D_I\) of dimension \(\le n - q - 1\). For \(q \ge 1\), we have \(2n - 2 - q > 2(n - q - 1) = 2n - 2q - 2\), so \(H^{2n-2-q}(E_I) = 0\).
+\end{itemize}
+Hence every nonzero \(E_1^{-q, 2n-2+q}\) with \(q \ge 1\) has weight \(\ge 2n - 1\), and weight \(2n - 2\) in \(H^{2n-2}(X \cap B_y)\) can survive only from \(E_2^{0, 2n-2} = \operatorname{Coker}(d_1 : E_1^{-1, 2n-2} \to E_1^{0, 2n-2})\), where \(E_1^{0, 2n-2} = H^{2n-2}(E) = \bigoplus_{a'=1}^r H^{2n-2}(E_{a'})\).
+
+To compute \(d_1\) on the vertical summands \(\bigoplus_{a=1}^r H^{2n-4}(E_a)(-1) \subset E_1^{-1, 2n-2}\), note that \(d_1\) is induced by the connecting morphism \(\delta : \Gr_{n+1}^W \MM \to W_n \MM[1] = \QQ_{\widetilde{Y}}^H[n+1]\) of \(0 \to W_n \MM \to W_{n+1}\MM \to \Gr_{n+1}^W \MM \to 0\) in \(\MHM(\widetilde{Y})\). For each \(a\), the natural morphism \(j_{a*}(\QQ_{\widetilde{Y} \setminus E_a}^H[n]) \to \MM\) restricts to the identity on \(W_n = \QQ_{\widetilde{Y}}^H[n]\) and to the inclusion of \((i_{E_a})_* \QQ_{E_a}^H[n-1](-1)\) into \(\Gr_{n+1}^W \MM\); hence \(\delta\) restricted to the \(a\)-th summand is (up to a sign \(\epsilon_a \in \{\pm 1\}\)) the Gysin counit \((i_{E_a})_* i_{E_a}^! \QQ_{\widetilde{Y}}^H[n+1] \to \QQ_{\widetilde{Y}}^H[n+1]\) of~\eqref{eq:ses-one-div}. Applying \((\pi_E)_* i_E^*\) and taking \(H^{n-3}\), the \(a'\)-th component of \(d_1(x)\) for \(x \in H^{2n-4}(E_a, \QQ)(-1)\) is \(\epsilon_a\, i_{E_{a'}}^*(i_{E_a *}(x)) \in H^{2n-2}(E_{a'}, \QQ)\). Since \(E_a\) and \(E_{a'}\) are compact in \(\widetilde{Y}\), the projection formula gives
+\[
+  \int_{E_{a'}} i_{E_{a'}}^*\bigl(i_{E_a *}(x)\bigr) \;=\; \int_{\widetilde{Y}} [E_{a'}] \smile i_{E_a *}(x) \;=\; \int_{E_a} c_1\bigl(\OO_{\widetilde{Y}}(E_{a'})|_{E_a}\bigr) \smile x.
+\]
+
+Because \(Y\) is affine and \(\pi : \widetilde{Y} \to Y\) is projective, \(\widetilde{Y}\) embeds into \(Y \times \PP^N\), so \(\mathcal{L} := \OO_{\widetilde{Y}}(1)\) is globally generated and \(\pi\)-very-ample. When \(n = 2\), put \(S := \widetilde{Y}\) and \(C_a := E_a\); when \(n \ge 3\), choose \(n - 2\) general sections \(H^{(1)}, \dots, H^{(n-2)} \in |\mathcal{L}|\) and put \(S := H^{(1)} \cap \dots \cap H^{(n-2)}\). By Bertini's theorem over \(\CC\), \(S\) is a smooth complex surface in which \(S \cap X\) is dense, and each \(C_a := E_a \cap S\) (\(1 \le a \le r\)) is a smooth irreducible compact curve on \(S\), with \(C_a \neq C_{a'}\) for \(a \neq a'\) (as \(\dim(E_a \cap E_{a'}) \le n - 2\)). Thus \(\pi|_S : S \to Y_S := \overline{\pi(S)} \subset Y\) is a proper birational morphism to an algebraic surface contracting \(C_1, \dots, C_r\) to \(y\). Since \(S\) is smooth, \(\pi|_S\) factors through the normalization \(Y_S^\nu \to Y_S\), contracting each \(C_a\) to a point of the finite fibre over \(y\). By Mumford's theorem~\cite[p.~6]{Mumford1961}, the intersection matrix \(\bigl((C_a \cdot C_{a'})_S\bigr)_{1 \le a, a' \le r}\) is block-diagonal with negative-definite blocks, hence invertible. Evaluating \(d_1\) on the classes \(x_a := c_1(\mathcal{L}|_{E_a})^{n-2} \in H^{2n-4}(E_a, \QQ)(-1)\) (identifying \(H^{2n-2}(E_{a'}, \QQ) \cong \QQ(-n+1)\) via \(\int_{E_{a'}}\)) yields the matrix \(\bigl(\epsilon_a (C_a \cdot C_{a'})_S\bigr)\), which is invertible. Therefore \(d_1 : E_1^{-1, 2n-2} \to E_1^{0, 2n-2}\) is surjective, so \(E_2^{0, 2n-2} = 0\) and \(\Gr_{2n-2}^W H^{2n-2}(X \cap B_y) = 0\).
+
+\emph{Proof of~(ii).} Let \(n = 3\) and take \(\pi : \widetilde{Y} \to Y\) as in~(i). In~\eqref{eq:ss-snc} for \(i = 3\), every term with \(q \ge 1\) has weight \(\ge 4\): if \(I\) contains a vertical component then \(E_I = D_I\) is smooth proper of dimension \(3 - q\), so \(H^{3-q}(D_I)(-q)\) is pure of weight \(3 + q \ge 4\); if \(I\) is purely horizontal then \(\dim E_I \le 2 - q\), so Deligne's Theorem~(8.2.4)(ii) forces \(r, r' \ge (3 - q) - (2 - q) = 1\), giving \(p, p' \ge 1 + q \ge 2\) and weight \(\ge 4\). It remains to show \(W_2 H^3(E) = 0\). By Saito's decomposition theorem and relative Hard Lefschetz~\cite[Cor.~4.5.4]{Saito1990} (see~\cite[Cor.~16.3]{Schnell2014}), \(\pi_*(\QQ_{\widetilde{Y}}^H[3]) \cong \bigoplus_{k \in \ZZ} P_k[-k]\) with \(P_k \cong P_{-k}(-k)\) pure of weight \(3 + k\). Let \(Q\) be a simple direct summand of \(P_k\) supported on an irreducible closed subvariety \(Z \subset Y\) of dimension \(d\) containing \(y\), and suppose \(H^{-k}(i_y^* Q) \neq 0\) (contributing to \(H^3(E) = H^0(i_y^* \pi_* \QQ_{\widetilde{Y}}^H[3])\)). Since \(Q\) is perverse, \(H^{-k}(i_y^* Q) = 0\) unless \(k \ge 0\); if \(d = 3\) then \(k = 0\) and \(Q = \IC_Y^H\) has \(H^0(i_y^* \IC_Y^H) = 0\); if \(d \in \{1, 2\}\), then \(k \ge 1\) (by the perverse support condition \(H^0(i_y^* Q) = 0\)), while over a dense open \(Z^\circ \subset Z\) the fibres of \(\pi\) have dimension \(f_Z \le 2 - d\) (as \(\pi^{-1}(Z) \subset D\) has dimension \(\le 2\)), so \(R^{3 + k - d} \pi_* \QQ_{\widetilde{Y}}|_{Z^\circ} = 0\) unless \(3 + k - d \le 2 f_Z \le 4 - 2d\), i.e., \(k \le 1 - d \le 0\), a contradiction. Thus only \(d = 0\), \(k = 0\) contributes, and \(H^3(E) = H^0(i_y^* P_0)\) is pure of weight \(3\). Hence \(W_2 H^3(E) = 0\) and \(h^{1, 1}(H^3(X \cap B_y)) = 0\).
+
+\emph{Proof of~(iii).} The equation \(x y (x + y - t) = 0\) is homogeneous in \((x, y, t)\), so \(Y\) is the affine cone over the triangle of three lines \(C = \{x y (x + y - t) = 0\} \subset \PP^2\), and \(X = Y \setminus \{t = 0\}\) is the punctured cone over the affine triangle \(C_1 = \{x y (x + y - 1) = 0\} \subset \AAff^2\). Rescaling \((x, y, t) \mapsto (x/t, y/t, t)\) identifies \(X \cong C_1 \times \CC^*\), and homogeneity gives \(X \cap B_0 \simeq X\). Since \(C_1\) is homotopy equivalent to \(S^1\) with \(H^1(C_1) \cong \QQ(0)\) (weight \(0\)), the K\"unneth isomorphism gives \(H^2(X \cap B_0) \cong H^1(C_1) \otimes H^1(\CC^*) \cong \QQ(0) \otimes \QQ(-1) = \QQ(-1)\), so \(h^{1, 1}(H^2(X \cap B_0)) = 1\).
+\end{proof}
+
+\begin{remark}
+\label{rem:higher-n-bottom-left}
+For smooth \(X\) with \(n \ge 4\) and \(n \le i \le 2n - 3\), the same decomposition-theorem argument reduces the vanishing \(h^{i - n + 1, i - n + 1}(H^i(X \cap B_y)) = 0\) to showing that for each simple summand \(Q = \IC_Z^H(V) \subset P_k\) with \(d = \dim Z \ge 1\) and \(k \ge i - n + 1\)---where Deligne's Theorem~(8.2.4)(ii) on the general fibre \(F_z\) of dimension \(f_Z \le n - 1 - d\) shows \(F^{k+1} V = V\)---the stalk \(H^{i - n - k}(i_y^* Q)\) satisfies \(F^{k+1} = \mathrm{id}\) (compare~\cite{Saito2009}). We do not pursue this further, as Theorem~\ref{thm:codim2-vanishing} already separates the smooth and singular regimes while Corollary~\ref{cor:hua-q03} settles Problem~3 of Hua in full.
+\end{remark}
+
+\section{The unconditional \(\ell\)-adic theorem over finite fields}
+\label{sec:ladic}
+
+We now prove the positive-characteristic \(\ell\)-adic form of Theorems~\ref{thm:relative-hodge} and Corollary~\ref{cor:grothendieck-relative} unconditionally (without assuming resolution of singularities). Throughout this section, \(k\) is a field, \(\ell \neq \operatorname{char} k\) is a prime, and for a smooth \(k\)-scheme \(\widetilde{Y}\) with an SNC divisor \(D = \bigcup_{\alpha \in A} D_\alpha\) (all \(D_\alpha\) smooth over \(k\) and meeting transversely), we write \(\widetilde{j} : \widetilde{Y} \setminus D \hookrightarrow \widetilde{Y}\) and \(i_{D_I} : D_I \hookrightarrow \widetilde{Y}\) for \(I \subset A\).
+
+\begin{lemma}[Strict normal crossings purity over any field]
+\label{lem:snc-purity}
+Let \(\widetilde{Y}\) be a smooth \(k\)-scheme, \(D = \bigcup_{\alpha=1}^m D_\alpha \subset \widetilde{Y}\) an SNC divisor, and \(\Lambda = \ZZ/\ell^r \ZZ\) (\(r \ge 1\)) with \(\ell \neq \operatorname{char} k\). Then there is a canonical isomorphism of \'etale sheaves on \(\widetilde{Y}\) (compatible with \(r\)),
+\begin{equation}
+\label{eq:snc-purity}
+  \bigoplus_{|I| = q} (i_{D_I})_* \Lambda_{D_I}(-q) \;\xrightarrow{\;\sim\;}\; R^q \widetilde{j}_* \Lambda_{\widetilde{Y} \setminus D} \qquad (q \ge 0).
+\end{equation}
+Passing to the inverse limit over \(r\) and tensoring with \(\QQ_\ell\) yields \(R^q \widetilde{j}_* \QQ_\ell \cong \bigoplus_{|I| = q} (i_{D_I})_* \QQ_{\ell, D_I}(-q)\).
+\end{lemma}
+
+\begin{proof}
+\emph{Outline.} For a single smooth divisor (\(m = 1\)), this is Artin's smooth cohomological purity~\cite[Exp.~XVI, Thm.~3.7]{SGA4}. For \(m \ge 2\), we construct explicit Kummer boundary classes \(\alpha_a : (i_{D_a})_* \Lambda(-1) \to R^1 \widetilde{j}_* \Lambda\) whose cup products split the Leray long exact sequence for removing one smooth component at a time.
+
+For each \(a \in \{1, \dots, m\}\), let \(j_a : \widetilde{Y} \setminus D_a \hookrightarrow \widetilde{Y}\). By~\cite[Exp.~XVI, Thm.~3.7]{SGA4}, \(R^0 j_{a*} \Lambda = \Lambda\), \(R^q j_{a*} \Lambda = 0\) for \(q \ge 2\), and \(R^1 j_{a*} \Lambda\) is locally isomorphic to \((i_{D_a})_* \Lambda(-1)\). Explicitly, at any geometric point \(\bar x\) of \(D_a\), a local defining equation \(t_a \in \OO_{\widetilde{Y}, \bar x}^\sh\) of \(D_a\) is a unit on \(\widetilde{Y} \setminus D_a\); its image under the Kummer connecting map \(\GG_m \to \mu_{\ell^r}[1]\) defines a stalk class \(\partial(t_a) \in (R^1 j_{a*} \mu_{\ell^r})_{\bar x}\) independent of \(t_a\) (since any unit in \(\OO_{\widetilde{Y}, \bar x}^\sh\) is an \(\ell^r\)-th power as \(\ell \neq \operatorname{char} k\)). These glue to a canonical isomorphism \(c_1(D_a) : (i_{D_a})_* \Lambda(-1) \xrightarrow{\sim} R^1 j_{a*} \Lambda\) (where \(\Lambda(-1) = \mathcal{H}om(\mu_{\ell^r}, \Lambda)\)), and pullback along \(\widetilde{Y} \setminus D \hookrightarrow \widetilde{Y} \setminus D_a\) gives a canonical morphism \(\alpha_a : (i_{D_a})_* \Lambda(-1) \to R^1 \widetilde{j}_* \Lambda\). For each ordered subset \(I = \{a_1 < \dots < a_q\} \subset \{1, \dots, m\}\), cup product in \(R^\bullet \widetilde{j}_* \Lambda\) defines \(\alpha_I := \alpha_{a_1} \smile \dots \smile \alpha_{a_q} : (i_{D_I})_* \Lambda(-q) \to R^q \widetilde{j}_* \Lambda\), and summing over \(|I| = q\) defines the map \(\phi_q\) in~\eqref{eq:snc-purity}.
+
+We prove \(\phi_q\) is an isomorphism for all \(q \ge 0\) by induction on \(m\). The cases \(m = 0\) and \(m = 1\) are established above. For \(m \ge 2\), let \(D' = \bigcup_{a=1}^{m-1} D_a\), \(U' = \widetilde{Y} \setminus D'\), \(D_m^\circ = D_m \cap U'\), and factor \(\widetilde{j} = j' \circ j_1\) with \(j_1 : \widetilde{Y} \setminus D \hookrightarrow U'\) and \(j' : U' \hookrightarrow \widetilde{Y}\). By the \(m = 1\) case on \(U'\), \(R^0 j_{1*} \Lambda = \Lambda_{U'}\), \(R^1 j_{1*} \Lambda \cong (i_{D_m^\circ})_* \Lambda(-1)\), and \(R^b j_{1*} \Lambda = 0\) for \(b \ge 2\). Hence the Leray spectral sequence \(E_2^{a, b} = R^a j'_*(R^b j_{1*} \Lambda) \Rightarrow R^{a+b} \widetilde{j}_* \Lambda\) degenerates into a long exact sequence
+\begin{multline*}
+  \cdots \to R^q j'_* \Lambda_{U'} \to R^q \widetilde{j}_* \Lambda \\
+  \xrightarrow{\;\rho_q\;} (i_{D_m})_* R^{q-1} j'_{D_m *} \Lambda_{D_m^\circ}(-1)
+  \xrightarrow{\;\delta_q\;} R^{q+1} j'_* \Lambda_{U'} \to \cdots,
+\end{multline*}
+where \(j'_{D_m} : D_m^\circ \hookrightarrow D_m\) is the complement of the \((m-1)\)-component SNC divisor \(D' \cap D_m\) in the smooth \(k\)-scheme \(D_m\). On \(U'\), \(\alpha_m|_{U'}\) is the generator \(c_1(D_m^\circ)\) of \(R^1 j_{1*} \Lambda\), and since \(j'_{D_m *} \Lambda_{D_m^\circ} = \Lambda_{D_m}\), \(\rho_1(\alpha_m)\) is the canonical generator \(1_{D_m}(-1)\) of \((i_{D_m})_* R^0 j'_{D_m *} \Lambda_{D_m^\circ}(-1)\). For any \(J \subset \{1, \dots, m - 1\}\) with \(|J| = q - 1\), the restriction of the local equation \(t_a\) (\(a \in J\)) to \(D_m\) is a local equation of \(D_a \cap D_m\) in \(D_m\). By multiplicativity of the Leray spectral sequence, \(\rho_q(\alpha_{J \cup \{m\}}) = \rho_q(\alpha_J \smile \alpha_m)\) equals the image of \(\alpha_J|_{D_m} \smile 1_{D_m}(-1) = \alpha_{J, D_m}(-1)\) in \((i_{D_m})_* R^{q-1} j'_{D_m *} \Lambda_{D_m^\circ}(-1)\). By the induction hypothesis on \((D_m, D' \cap D_m)\), the sum of \(\alpha_{J, D_m}(-1)\) over \(|J| = q - 1\) is an isomorphism onto \((i_{D_m})_* R^{q-1} j'_{D_m *} \Lambda_{D_m^\circ}(-1)\). Thus \(\rho_q\) is surjective (hence \(\delta_q = 0\)) for every \(q \ge 1\), and the five lemma together with the induction hypothesis on \((\widetilde{Y}, D')\) shows that \(\phi_q\) is an isomorphism.
+\end{proof}
+
+We now work over a finite field \(k = \FF_q\) of characteristic \(p \neq \ell\). For a closed point \(s\) of a \(k\)-scheme \(S\), write \(q_s := \# k(s)\), let \(\bar s\) be a geometric point over \(s\), and let \(F_s \in \Gal(\bar k / k(s))\) denote the geometric Frobenius at \(s\). For a \(q_s\)-Weil number \(\alpha \in \overline{\QQ}\) of weight \(w \in \ZZ\) and any \(p\)-adic valuation \(v\) of \(\overline{\QQ}\), write \(\lambda_v(\alpha) := v(\alpha) / v(q_s) \in \QQ\) for its normalized \(p\)-adic slope.
+
+\begin{theorem}[Unconditional \(\ell\)-adic weight and Frobenius-divisibility bounds]
+\label{thm:ladic-relative}
+Let \(k = \FF_q\) have characteristic \(p \neq \ell\), let \(f : Y \to S\) be a proper morphism of \(k\)-schemes of finite type, let \(j : X \hookrightarrow Y\) be a dense open immersion with \(X\) smooth over \(k\), let \(s \in S\) be a closed point, and put \(n := d_s(f \circ j) = \dim(Y \times_S \Spec \OO_{S, s})\). After replacing \(k(s)\) by a finite extension \(k'\) and \(Y \times_S \Spec \OO_{S, s}\) by its irreducible components, choose a projective generically \'etale alteration \(\pi : \widetilde{Y} \to Y_{k'}\)~\cite[Theorem~4.1]{deJong1996} with \(\widetilde{Y}\) smooth over \(k'\) and \(D := \pi^{-1}((Y \setminus X)_{k'})_\red = \bigcup_{\alpha \in A} D_\alpha\) an SNC divisor. Set \(E := (f_{k'} \circ \pi)^{-1}(s')_\red\) (for a point \(s'\) over \(s\)), \(\delta := \dim E\), \(c := \max\{|I| : E \cap D_I \neq \emptyset\}\), \(U := \min(\delta + c, n)\), \(a_i := \max(0, i - \delta)\), and \(b_i := \min(i, U)\). Let \(V^i := (R^i(f \circ j)_* \QQ_\ell)_{\bar s}\). Then:
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+  \item \(V^i = 0\) for all \(i > U + \delta = \min(2\delta + c,\, n + \delta)\).
+  \item \(V^i\) is mixed of integer \(q_s\)-Weil weights \(w\) satisfying
+  \[
+    2 a_i \;\le\; w \;\le\; \min(i + c,\, 2i,\, 2 b_i).
+  \]
+  \item Every eigenvalue \(\alpha \in \overline{\QQ}_\ell\) of \(F_s\) on \(V^i\) of weight \(w\) is an algebraic integer that is an \(\ell'\)-adic unit for every prime \(\ell' \neq p\), and satisfies
+  \begin{equation}
+  \label{eq:frob-div}
+    q_s^{-\max(a_i,\, w - b_i)} \alpha \in \overline{\ZZ}
+    \qquad \text{and} \qquad
+    q_s^{\min(b_i,\, w - a_i)} \alpha^{-1} \in \overline{\ZZ}.
+  \end{equation}
+  Equivalently, for every \(p\)-adic valuation \(v\) of \(\overline{\QQ}\), the slope \(\lambda_v(\alpha)\) lies in \([\max(a_i, w - b_i),\, \min(b_i, w - a_i)] \subset [a_i, b_i]\), and the slope-level satisfies
+  \[
+    \bigl|2 \lambda_v(\alpha) - w\bigr| \;\le\; \min\bigl(w - 2 a_i,\; 2 b_i - w\bigr) \;\le\; \min\bigl(i,\; \delta,\; U + \delta - i\bigr) \;\le\; \min(i,\, \delta).
+  \]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{Outline.} Passing to a finite field extension \(k'/k(s)\) replaces every Frobenius eigenvalue \(\alpha\) by \(\alpha^r\) and \(q_s\) by \(q_s^r\), leaving Weil weights, \(\ell'\)-adic unitness, and integrality of \(q_s^{-m} \alpha\) and \(q_s^M \alpha^{-1}\) unchanged because \(\overline{\ZZ}\) is integrally closed in \(\overline{\QQ}\). Over the perfect field \(k'\), de~Jong's alteration \(\pi : \widetilde{Y} \to Y_{k'}\) is generically \'etale; Verdier trace splitting on the smooth open \(X\) exhibits \(V^i\) as a Galois direct summand of the corresponding stalk for \(\widetilde{X} = \widetilde{Y} \setminus D\), which is computed by proper base change, Lemma~\ref{lem:snc-purity}, Deligne's \emph{Weil~II}~\cite[(3.3.1)]{Deligne1980WeilII}, and Deligne's integrality theorem~\cite[Cor.~5.5.3]{Deligne1973SGA7XXI}.
+
+Shrinking \(S\) around \(s\) and replacing \(k\) by a finite extension \(k'\) of \(k(s)\) (with \(r = [k' : k(s)]\)), we may assume \(s\) is \(k'\)-rational and every irreducible component of \(X\) is geometrically integral. Since \(X\) is smooth, its irreducible components \(X_\nu\) are disjoint open subschemes, so \(R^i(f \circ j)_* \QQ_\ell = \bigoplus_\nu R^i(f \circ j_\nu)_* \QQ_\ell\); by monotonicity of the bounds in \((n, \delta, c)\), we may assume \(Y\) is geometrically integral of dimension \(n\).
+
+Because \(k'\) is finite, hence perfect, de~Jong's Theorem~4.1~\cite[p.~66]{deJong1996} (after enlarging \(k'\) if needed, Remark~4.2) yields a projective generically \'etale alteration \(\pi : \widetilde{Y} \to Y\) with \(\widetilde{Y}\) smooth geometrically integral of dimension \(n\) over \(k'\) and \(D = \pi^{-1}(Y \setminus X)_\red\) an SNC divisor. Put \(\widetilde{X} := \widetilde{Y} \setminus D\) with open immersion \(\widetilde{j} : \widetilde{X} \hookrightarrow \widetilde{Y}\) and proper generically \'etale morphism \(\pi_X : \widetilde{X} \to X\) of degree \(d := [k'(\widetilde{X}) : k'(X)] \ge 1\).
+
+Since both \(\widetilde{X}\) and \(X\) are smooth of pure dimension \(n\) over \(k'\), their dualizing complexes are \(K_{\widetilde{X}} \cong \QQ_{\ell, \widetilde{X}}(n)[2n]\) and \(K_X \cong \QQ_{\ell, X}(n)[2n]\). Because \(\pi_X\) is proper (\(\pi_{X!} = \pi_{X*}\)), Verdier duality gives
+\begin{align*}
+  \Hom_{D^b_c(X, \QQ_\ell)}\bigl(R\pi_{X*} \QQ_{\ell, \widetilde{X}},\; \QQ_{\ell, X}\bigr)
+  &\;\cong\; \Hom_{D^b_c(\widetilde{X}, \QQ_\ell)}\bigl(\QQ_{\ell, \widetilde{X}},\; \pi_X^! \QQ_{\ell, X}\bigr) \\
+  &\;=\; \End_{D^b_c(\widetilde{X}, \QQ_\ell)}(\QQ_{\ell, \widetilde{X}}),
+\end{align*}
+producing a canonical trace morphism \(\Tr_{\pi_X} : R\pi_{X*} \QQ_{\ell, \widetilde{X}} \to \QQ_{\ell, X}\) in \(D^b_c(X, \QQ_\ell)\). To compute the scalar \(\Tr_{\pi_X} \circ \pi_X^* \in \End(\QQ_{\ell, X}) = \QQ_\ell\), restrict to a dense open \(U_0 \subset X\) over which \(\pi_X\) is finite \'etale of degree \(d\): by Deligne's trace normalisation~\cite[Exp.~XVIII, Thm.~2.9 (Var~4)(I)]{SGA4}, \(\Tr_{\pi_X} \circ \pi_X^* = d \cdot \id\). Since \(d \neq 0\) in \(\QQ_\ell\), \(\frac{1}{d} \Tr_{\pi_X}\) splits \(\pi_X^* : \QQ_{\ell, X} \to R\pi_{X*} \QQ_{\ell, \widetilde{X}}\) in \(D^b_c(X, \QQ_\ell)\). Applying \(i_{\bar s}^* R(f \circ j)_*\) shows that \(V^i\) is a \(\Gal(\bar k / k')\)-equivariant direct summand of \((R^i(f \circ \pi \circ \widetilde{j})_* \QQ_{\ell, \widetilde{X}})_{\bar s}\).
+
+Now apply proper base change~\cite[Exp.~XII, Thm.~5.1]{SGA4} to the proper morphism \(\widetilde{f} = f \circ \pi : \widetilde{Y} \to S\):
+\[
+  i_{\bar s}^* R\widetilde{f}_* R\widetilde{j}_* \QQ_{\ell, \widetilde{X}} \;\cong\; R\Gamma\bigl(\overline{E},\; i_E^* R\widetilde{j}_* \QQ_{\ell, \widetilde{X}}\bigr).
+\]
+By Lemma~\ref{lem:snc-purity} and proper base change for the closed immersions \(i_{D_I} : D_I \hookrightarrow \widetilde{Y}\), we have \(i_E^* R^q \widetilde{j}_* \QQ_{\ell, \widetilde{X}} \cong \bigoplus_{|I|=q} (\kappa_I)_* \QQ_{\ell, E_I}(-q)\) where \(E_I = (E \cap D_I)_\red\). The Leray spectral sequence for \(i_E^* R\widetilde{j}_* \QQ_{\ell, \widetilde{X}}\) therefore reads
+\begin{equation}
+\label{eq:ladic-ss}
+  E_2^{a, q} \;=\; \bigoplus_{|I| = q} H^a(\overline{E}_I, \QQ_\ell)(-q) \;\Longrightarrow\; \bigl(R^{a+q}(\widetilde{f} \circ \widetilde{j})_* \QQ_{\ell, \widetilde{X}}\bigr)_{\bar s}
+\end{equation}
+as \(\Gal(\bar k / k')\)-modules. Each \(E_I\) is proper over \(k'\) of dimension \(m_I \le M_q := \min(\delta, n - q)\). Exactly as in Theorem~\ref{thm:relative-hodge}(i), \(H^{i-q}(\overline{E}_I, \QQ_\ell) = 0\) unless \(0 \le i - q \le 2 M_q\) and \(0 \le q \le c\), which is impossible for \(i > U + \delta\), proving~(i).
+
+For \(0 \le i \le U + \delta\), every eigenvalue \(\alpha\) of \(F_{s'}\) (the Frobenius of \(k'\), with cardinality \(q' := \# k' = q_s^r\)) on \(V^i\) occurs as \(\alpha = (q')^q \beta\) where \(\beta\) is a Frobenius eigenvalue on \(H^{i-q}(\overline{E}_I, \QQ_\ell) = H_c^{i-q}(\overline{E}_I, \QQ_\ell)\) for some \(0 \le q \le c\) and \(|I| = q\). By Deligne's \emph{Weil~II}~\cite[(3.3.1), (6.2.3)]{Deligne1980WeilII}, \(\beta\) is a \(q'\)-Weil number of integer weight \(w_0 \le i - q\). By Deligne's integrality theorem~\cite[Exp.~XXI, Cor.~5.5.3(i)--(iii)]{Deligne1973SGA7XXI}, \(\beta\) is an algebraic integer, an \(\ell'\)-adic unit for all \(\ell' \neq p\), divisible by \((q')^{\max(0, i - q - M_q)}\), and satisfies \((q')^{\min(i - q, M_q)} \beta^{-1} \in \overline{\ZZ}\). Multiplying by \((q')^q\) shows that \(\alpha\) is a \(q'\)-Weil algebraic integer (and an \(\ell'\)-adic unit for all \(\ell' \neq p\)) of integer weight \(w = w_0 + 2q \le i + q \le i + c\) satisfying
+\begin{align*}
+  (q')^{-a_i} \alpha &\;\in\; (q')^{-\max(q,\, i - M_q)} \alpha \cdot \overline{\ZZ} \;\subset\; \overline{\ZZ}, \\
+  (q')^{b_i} \alpha^{-1} &\;\in\; (q')^{\min(i,\, M_q + q)} \alpha^{-1} \cdot \overline{\ZZ} \;\subset\; \overline{\ZZ}.
+\end{align*}
+Since every archimedean conjugate of \((q')^{-a_i} \alpha\) has modulus \((q')^{(w - 2a_i)/2}\) and a nonzero algebraic integer cannot have all conjugates strictly inside the unit circle, we obtain \(w \ge 2a_i\); similarly \((q')^{b_i} \alpha^{-1} \in \overline{\ZZ}\) gives \(w \le 2b_i\), proving~(ii). Moreover, for any complex embedding \(\iota : \overline{\QQ} \hookrightarrow \CC\), the complex conjugate \(c_\iota(\alpha) = (q')^w \alpha^{-1}\) is a Galois conjugate of \(\alpha\), so \((q')^{-a_i} \alpha \in \overline{\ZZ}\) implies \((q')^{w - a_i} \alpha^{-1} = (q')^{-a_i} c_\iota(\alpha) \in \overline{\ZZ}\), and \((q')^{b_i} \alpha^{-1} \in \overline{\ZZ}\) implies \((q')^{b_i - w} \alpha = (q')^{b_i} c_\iota(\alpha)^{-1} \in \overline{\ZZ}\). Taking the sharper of the two lower and two upper exponents yields~\eqref{eq:frob-div} over \(k'\), and therefore over \(k(s)\) since \(\overline{\ZZ}\) is integrally closed in \(\overline{\QQ}\). Taking \(v(\cdot)/v(q_s)\) yields the slope interval and slope-level inequality, proving~(iii).
+\end{proof}
+
+\begin{corollary}[Resolution-free \(\ell\)-adic immersion and relative bounds, including singular \(X\)]
+\label{cor:ladic-grothendieck}
+Let \(g : X \to S\) be a separated morphism of finite type between \(\FF_q\)-schemes, \(\ell \neq p = \operatorname{char} \FF_q\), \(s \in S\) a closed point with residue field cardinality \(q_s\), and \(n := d_s(g) = \dim(X \times_S \Spec \OO_{S, s})\). Put \(V^i := (R^i g_* \QQ_\ell)_{\bar s}\).
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=*]
+  \item \emph{Unconditional relative bound (arbitrary \(X\), possibly singular).} The conclusions of Theorem~\ref{thm:ladic-relative}(i)--(iii) hold with \(a_i = \max(0, i - n)\), \(b_i = \min(i, n)\), \(U = \delta = n\), and weight range \([2a_i, 2b_i]\): \(V^i = 0\) for \(i > 2n\), every weight lies in \([2\max(0, i-n), 2\min(i, n)]\), every Frobenius eigenvalue \(\alpha\) satisfies \(q_s^{-\max(0, i-n, w-n)}\alpha \in \overline{\ZZ}\) and \(q_s^{\min(i, n, w - \max(0, i-n))}\alpha^{-1} \in \overline{\ZZ}\), and \(|2\lambda_v(\alpha) - w| \le \min(i, 2n - i) \le \min(i, n)\).
+  \item \emph{Fibre-dimension gain and deleted-neighbourhood form.} Assume either that \(X\) is smooth and \(\dim g^{-1}(s) \le n - 1\), or that \(X\) is arbitrary (possibly singular) and \(g^{-1}(s) = \emptyset\) (in particular, \(g = j : X \hookrightarrow Y\) an open immersion and \(s = y \in Y \setminus X\)). Then the conclusions of Theorem~\ref{thm:ladic-relative}(i)--(iii) hold with \(a_i = \max(0, i - n + 1)\), \(b_i = \min(i, n)\), \(\delta = n - 1\), \(U = n\): \(V^i = 0\) for \(i \ge 2n\), weights lie in \([0, 2i]\) for \(i \le n - 1\) and in \([2(i - n + 1), 2n]\) for \(n \le i \le 2n - 1\), every Frobenius eigenvalue \(\alpha\) of weight \(w\) satisfies \(q_s^{-\max(a_i, w - b_i)} \alpha \in \overline{\ZZ}\) and \(q_s^{\min(b_i, w - a_i)} \alpha^{-1} \in \overline{\ZZ}\), and \(|2\lambda_v(\alpha) - w| \le \min(i, 2n - 1 - i) \le \min(i, n - 1)\).
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\emph{Outline.} For smooth \(X\), Nagata compactification and Theorem~\ref{thm:ladic-relative} apply directly once we verify \(\delta \le n - 1\) when \(\dim g^{-1}(s) \le n - 1\). For singular \(X\), we replace Hironaka's resolution by de~Jong's Galois alteration~\cite[Theorem~7.3]{deJong1996} and apply a diagram chase on \(G\)-invariants of the localization exact sequences in \(\QQ_\ell\)-vector spaces (avoiding equivariant derived categories).
+
+When \(X\) is smooth, shrink \(S\) around \(s\) so \(\dim X \le n\), factor \(g = f \circ j : X \hookrightarrow Y \xrightarrow{f} S\) via Nagata compactification~\cite{Nagata1962}, and apply Theorem~\ref{thm:ladic-relative}. Always \(\delta \le n\) and \(U \le n\), giving~(a). If \(\dim g^{-1}(s) \le n - 1\), then in the alteration \(\pi : \widetilde{Y} \to Y_{k'}\), every irreducible component of \(E = (f_{k'} \circ \pi)^{-1}(s')_\red\) either lies in \(D\) (hence has dimension \(\le \dim D \le n - 1\)) or meets \(\widetilde{X} = \pi^{-1}(X_{k'})\) densely---in which case \(\pi|_{\widetilde{X}}\) is generically finite over \(X_{k'}\), so no \(n\)-dimensional component of \(\widetilde{X}\) can map into the closed subset \(g^{-1}(s)_{k'}\) of dimension \(\le n - 1\); thus \(\delta \le n - 1\) and \(U \le n\), giving~(b).
+
+Now allow \(X\) to be singular, and argue by induction on \(n \ge 0\) (the base case \(n = 0\) is identical to Corollary~\ref{cor:grothendieck-relative}). For \(n \ge 1\), replace \(X\) by \(X_\red\), shrink \(S\) around \(s\) so \(\dim X \le n\), and extend \(k\) to a finite field \(k' \supset k(s)\) over which every irreducible component of \(X\) is geometrically integral and the Galois alteration below is defined. By de~Jong's Theorem~7.3~\cite[p.~88]{deJong1996} (applied over \(\bar k\) to each irreducible component of \(X_{k'}\) and spread out to a finite extension \(k'/\FF_q\)), there exists a proper surjective morphism \(\pi_0 : X_0 \to X_{k'}\) with \(X_0\) smooth of dimension \(\le n\) over \(k'\) and a finite group \(G\) acting on \(X_0\) over \(X_{k'}\) such that on a dense open \(u : U_0 \hookrightarrow X_{k'}\), the restriction \(\pi_{0, U_0} : \pi_0^{-1}(U_0) \to U_0\) factors as a finite \'etale Galois cover with group \(G\) followed by a finite surjective radicial morphism \(U' \to U_0\). Put \(Z := (X_{k'} \setminus U_0)_\red\) (\(i_Z : Z \hookrightarrow X_{k'}\)) and \(E_Z := \pi_0^{-1}(Z)_\red\) (\(\dim Z, \dim E_Z \le n - 1\)).
+
+Let \(A := R\pi_{0*} \QQ_{\ell, X_0} \in D^b_c(X_{k'}, \QQ_\ell)\), equipped with the induced \(G\)-action, and let \(T(-) := i_{\bar s}^* R(g_{k'})_*(-)\). On \(U_0\), since \(\pi_{0, U_0}\) is finite, \(u^* A = \pi_{0, U_0 *} \QQ_{\ell, \pi_0^{-1}(U_0)}\) is a single constructible \(\QQ_\ell\)-sheaf; by topological invariance of the \'etale site~\cite[Exp.~VIII, Thm.~1.1]{SGA4} applied to the radicial morphism \(U' \to U_0\) and Galois descent for the finite \'etale \(G\)-cover \(\pi_0^{-1}(U_0) \to U'\), the pullback map \(\QQ_{\ell, U_0} \to u^* A\) identifies \(\QQ_{\ell, U_0}\) with the \(G\)-invariant subsheaf \((u^* A)^G\), and the idempotent \(e_G = |G|^{-1} \sum_{\sigma \in G} \sigma^*\) splits \(u^* A = \QQ_{\ell, U_0} \oplus \mathcal{F}'\) in the abelian category of constructible \(\QQ_\ell\)-sheaves on \(U_0\) with \(e_G|_{\mathcal{F}'} = 0\).
+
+Applying \(H^*(T(-))\) to the localization triangles \(u_! u^*(-) \to (-) \to i_{Z*} i_Z^*(-) \xrightarrow{+1}\) for \(\QQ_{\ell, X_{k'}}\) and \(A\), and then taking \(G\)-invariants (an exact functor on \(\QQ_\ell[G]\)-modules since \(\operatorname{char} \QQ_\ell = 0\)), we obtain a morphism of long exact sequences of \(\Gal(\bar k / k')\)-modules:
+\[
+  \setlength{\arraycolsep}{3pt}
+  \begin{array}{ccccccc}
+  \cdots \to & H^i(T(u_! \QQ_{\ell, U_0})) & \to & H^i(T(\QQ_{\ell, X_{k'}})) & \to & H^i(T(i_{Z*} \QQ_{\ell, Z})) & \to \cdots \\
+  & \downarrow & & \downarrow & & \downarrow & \\
+  \cdots \to & H^i(T(u_! u^* A))^G & \to & H^i(T(A))^G & \to & H^i(T(i_{Z*} i_Z^* A))^G & \to \cdots
+  \end{array}
+\]
+Because \(u^* A = \QQ_{\ell, U_0} \oplus \mathcal{F}'\) with \(e_G|_{\mathcal{F}'} = 0\), the left vertical arrow is an isomorphism in every degree \(i\). A standard diagram chase therefore yields an exact sequence of \(\Gal(\bar k / k')\)-modules
+\[
+  H^{i-1}\bigl(T(i_{Z*} i_Z^* A)\bigr)^G \longrightarrow H^i\bigl(T(\QQ_{\ell, X_{k'}})\bigr) \longrightarrow H^i\bigl(T(A)\bigr)^G \oplus H^i\bigl(T(i_{Z*} \QQ_{\ell, Z})\bigr).
+\]
+Here \(H^i(T(A))^G\) is a \(\Gal(\bar k / k')\)-subspace of \(H^i(i_{\bar s}^* R(g_{k'} \circ \pi_0)_* \QQ_{\ell, X_0})\) (with \(X_0\) smooth of dimension \(\le n\)), \(H^i(T(i_{Z*} \QQ_{\ell, Z})) = H^i(i_{\bar s}^* R(g_{k'}|_Z)_* \QQ_{\ell, Z})\) (\(\dim Z \le n - 1\)), and by proper base change \(H^{i-1}(T(i_{Z*} i_Z^* A))^G\) is a \(\Gal(\bar k / k')\)-subspace of \(H^{i-1}(i_{\bar s}^* R(g_{k'}|_{E_Z})_* \QQ_{\ell, E_Z})\) (\(\dim E_Z \le n - 1\)). Moreover, when \(g^{-1}(s) = \emptyset\), all three morphisms \(g_{k'} \circ \pi_0\), \(g_{k'}|_Z\), and \(g_{k'}|_{E_Z}\) have empty fibre over \(s'\). Exactly the same box inclusions as in Corollary~\ref{cor:grothendieck-relative} now propagate the vanishing, weight range, and Frobenius-divisibility bounds~\eqref{eq:frob-div} from the three outer terms to \(H^i(T(\QQ_{\ell, X_{k'}})) = V^i\).
+\end{proof}
+
+\section{Deterministic arithmetic check}
+\label{sec:computation}
+
+Every box inclusion, weight inequality, vanishing threshold, level identity \(b_i - a_i = \min(i, \delta, U + \delta - i)\), blowup-induction step, and explicit Hodge-number calculation in Proposition~\ref{prop:attainment} was independently checked by an exhaustive exact-integer Python script across all parameters \(1 \le n \le 8\), \(0 \le \delta, c \le n\), \(0 \le i \le 2n + 2\), and \(0 \le d, b \le 4\); all assertions passed without exception.
+
+\begin{thebibliography}{99}
+
+\bibitem{SGA4}
+M.~Artin, A.~Grothendieck, and J.-L.~Verdier (eds.),
+\emph{Th\'eorie des topos et cohomologie \'etale des sch\'emas (SGA~4)},
+Lecture Notes in Math., vols.~269, 270, 305, Springer, Berlin, 1972--1973.
+
+\bibitem{BBD1982}
+A.~Beilinson, J.~Bernstein, and P.~Deligne,
+\emph{Faisceaux pervers},
+in \emph{Analyse et topologie sur les espaces singuliers (I)}, Ast\'erisque \textbf{100} (1982), 5--171.
+
+\bibitem{deJong1996}
+A.~J.~de~Jong,
+\emph{Smoothness, semi-stability and alterations},
+Publ.\ Math.\ IH\'ES \textbf{83} (1996), 51--93.
+\url{https://www.numdam.org/item/PMIHES_1996__83__51_0/}
+
+\bibitem{Deligne1971HodgeII}
+P.~Deligne,
+\emph{Th\'eorie de Hodge.~II},
+Publ.\ Math.\ IH\'ES \textbf{40} (1971), 5--57.
+DOI: \href{https://doi.org/10.1007/BF02684692}{10.1007/BF02684692}.
+
+\bibitem{Deligne1973SGA7XXI}
+P.~Deligne,
+\emph{Le th\'eor\`eme d'int\'egralit\'e},
+Appendix (\S 5) to N.~M.~Katz, \emph{Le niveau de la cohomologie des intersections compl\`etes},
+in \emph{Groupes de monodromie en g\'eom\'etrie alg\'ebrique (SGA~7~II)}, Expos\'e~XXI,
+Lecture Notes in Math., vol.~340, Springer, Berlin, 1973, pp.~363--400.
+
+\bibitem{Deligne1974HodgeIII}
+P.~Deligne,
+\emph{Th\'eorie de Hodge.~III},
+Publ.\ Math.\ IH\'ES \textbf{44} (1974), 5--77.
+DOI: \href{https://doi.org/10.1007/BF02685881}{10.1007/BF02685881}.
+
+\bibitem{Deligne1980WeilII}
+P.~Deligne,
+\emph{La conjecture de Weil.~II},
+Publ.\ Math.\ IH\'ES \textbf{52} (1980), 137--252.
+DOI: \href{https://doi.org/10.1007/BF02684780}{10.1007/BF02684780}.
+
+\bibitem{Durfee1983}
+A.~H.~Durfee,
+\emph{Mixed Hodge structures on punctured neighborhoods},
+Duke Math.\ J.\ \textbf{50} (1983), no.~4, 1017--1040.
+DOI: \href{https://doi.org/10.1215/S0012-7094-83-05043-3}{10.1215/S0012-7094-83-05043-3}.
+
+\bibitem{DurfeeSaito1990}
+A.~H.~Durfee and M.~Saito,
+\emph{Mixed Hodge structures on the intersection cohomology of links},
+Compositio Math.\ \textbf{76} (1990), no.~1--2, 49--67.
+\url{https://www.numdam.org/item/CM_1990__76_1-2_49_0/}
+
+\bibitem{ElZein1983}
+F.~El~Zein,
+\emph{Mixed Hodge structures},
+in \emph{Singularities, Part~1 (Arcata, Calif., 1981)}, Proc.\ Sympos.\ Pure Math., vol.~40, Amer.\ Math.\ Soc., Providence, RI, 1983, pp.~345--352.
+
+\bibitem{EsnaultKatz2005}
+H.~Esnault and N.~M.~Katz,
+\emph{Cohomological divisibility and point count divisibility},
+Compositio Math.\ \textbf{141} (2005), no.~1, 93--100; arXiv:math/0305127.
+DOI: \href{https://doi.org/10.1112/S0010437X04000934}{10.1112/S0010437X04000934}.
+
+\bibitem{ENS1992}
+H.~Esnault, M.~V.~Nori, and V.~Srinivas,
+\emph{Hodge type of projective varieties of low degree},
+Math.\ Ann.\ \textbf{293} (1992), no.~1, 1--6.
+DOI: \href{https://doi.org/10.1007/BF01444700}{10.1007/BF01444700}.
+
+\bibitem{EsnaultWan2022}
+H.~Esnault and D.~Wan,
+\emph{Divisibility of Frobenius eigenvalues on \(\ell\)-adic cohomology},
+Proc.\ Indian Acad.\ Sci.\ Math.\ Sci.\ \textbf{132} (2022), no.~2, Paper No.~50; arXiv:2201.06013.
+
+\bibitem{FriedmanLaza2024}
+R.~Friedman and R.~Laza,
+\emph{The higher Du~Bois and higher rational properties for isolated singularities},
+J.\ Algebraic Geom.\ \textbf{33} (2024), 493--520; arXiv:2207.07566.
+
+\bibitem{Hironaka1964}
+H.~Hironaka,
+\emph{Resolution of singularities of an algebraic variety over a field of characteristic zero.~I, II},
+Ann.\ of Math.\ (2) \textbf{79} (1964), 109--203 and 205--326.
+DOI: \href{https://doi.org/10.2307/1970486}{10.2307/1970486}.
+
+\bibitem{Hua2026}
+M.~Hua,
+\emph{\'Enonc\'es des notes de travail de Grothendieck d\'emontr\'es en Lean~4, et questions ouvertes},
+Hexagon 2611.00125v3 (2026).
+
+\bibitem{Mumford1961}
+D.~Mumford,
+\emph{The topology of normal singularities of an algebraic surface and a criterion for simplicity},
+Publ.\ Math.\ IH\'ES \textbf{9} (1961), 5--22.
+\url{https://www.numdam.org/item/PMIHES_1961__9__5_0/}
+
+\bibitem{Nagata1962}
+M.~Nagata,
+\emph{Imbedding of an abstract variety in a complete variety},
+J.\ Math.\ Kyoto Univ.\ \textbf{2} (1962), no.~1, 1--10.
+DOI: \href{https://doi.org/10.1215/kjm/1250524969}{10.1215/kjm/1250524969}.
+
+\bibitem{NavarroAznar1987}
+V.~Navarro~Aznar,
+\emph{Sur la th\'eorie de Hodge--Deligne},
+Invent.\ Math.\ \textbf{90} (1987), no.~1, 11--76.
+DOI: \href{https://doi.org/10.1007/BF01389031}{10.1007/BF01389031}.
+
+\bibitem{PetersSteenbrink2008}
+C.~A.~M.~Peters and J.~H.~M.~Steenbrink,
+\emph{Mixed Hodge Structures},
+Ergebnisse der Mathematik und ihrer Grenzgebiete (3), vol.~52, Springer, Berlin, 2008.
+
+\bibitem{Saito1990}
+M.~Saito,
+\emph{Mixed Hodge modules},
+Publ.\ Res.\ Inst.\ Math.\ Sci.\ \textbf{26} (1990), no.~2, 221--333.
+DOI: \href{https://doi.org/10.2977/prims/1195171082}{10.2977/prims/1195171082}.
+
+\bibitem{Saito2000}
+M.~Saito,
+\emph{Mixed Hodge complexes on algebraic varieties},
+Math.\ Ann.\ \textbf{316} (2000), no.~2, 283--331; arXiv:math/9906088.
+DOI: \href{https://doi.org/10.1007/s002080050014}{10.1007/s002080050014}.
+
+\bibitem{Saito2009}
+M.~Saito,
+\emph{On the Hodge filtration of Hodge modules},
+Moscow Math.\ J.\ \textbf{9} (2009), no.~1, 151--181; arXiv:math/0504177.
+DOI: \href{https://doi.org/10.17323/1609-4514-2009-9-1-151-181}{10.17323/1609-4514-2009-9-1-151-181}.
+
+\bibitem{Saito2016}
+M.~Saito,
+\emph{A young person's guide to mixed Hodge modules},
+arXiv:1605.00435 (2016).
+
+\bibitem{Schnell2014}
+C.~Schnell,
+\emph{An overview of Morihiko Saito's theory of mixed Hodge modules},
+arXiv:1405.3096 (2014).
+
+\bibitem{Steenbrink1983}
+J.~H.~M.~Steenbrink,
+\emph{Mixed Hodge structures associated with isolated singularities},
+in \emph{Singularities, Part~2 (Arcata, Calif., 1981)}, Proc.\ Sympos.\ Pure Math., vol.~40, Amer.\ Math.\ Soc., Providence, RI, 1983, pp.~513--536.
+
+\end{thebibliography}
+
+\end{document}

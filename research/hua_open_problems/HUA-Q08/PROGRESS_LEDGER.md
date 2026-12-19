@@ -1,0 +1,12 @@
+# Progress Ledger for HUA-Q08
+
+**Worker:** `Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q08`  
+**Problem:** `HUA-Q08` — Two classifying topoi that are not coherent (`hexagon:2611.00125v3`, Part II, Problem 8, p. 448; Montpellier folder 161-2, pp. 39, 41–42)
+
+| Timestamp (UTC) | Phase / Gate | Status | Notes |
+|---|---|---|---|
+| 2026-12-18 17:43 | Initialization & Section 1 survey | completed | Read dossier, `2611.00125v3.pdf` pp. 48–50, 448, 463–466, Montpellier 161-2 French transcriptions for sheets 39, 41, 42 (`his_french/161-2/161-2_scan040.tex`, `042.tex`, `043.tex`), SGA 4 III §3.1, Prop. 3.2, Thm. 4.1 and VI §§1–2, Exer. 2.17, §9 (`03.tex`, `06.tex`). Swept local repositories and confirmed Part VI.1 / `alg-A4` is unstarted. |
+| 2026-12-18 17:48 | Gate A1: Zero-dimensional non-coherence | `proved here (complete proof in this note)` | Proved $1_{\mathcal{E}}$ is not quasi-compact (via $V_n^{(2)}$ and $\mathbb{Z}/2^{N+1}\mathbb{Z}$) and no quasi-compact object has non-empty stalk at $\mathbb{Q}$ (via $A_j \to \mathbb{Z}[1/M] \to \mathbb{Z}/p^{k+1}\mathbb{Z}$) for all four topoi $\mathcal{E}_{\dim\le 0}, \mathcal{E}_{\dim=0}, \mathcal{E}_{\mathrm{loc},\le 0}, \mathcal{E}_{\mathrm{loc},0}$. |
+| 2026-12-18 17:52 | Gate A2: Irreducible-spectrum non-coherence | `proved here (complete proof in this note)` | Proved $\mathcal{E}_{\mathrm{irr}} \simeq \mathbf{Psh}(\mathcal{C}_{\mathrm{irr},0})$ via Noetherian induction + SGA 4 III Thm. 4.1, and refuted quasi-separated generation via $y(\mathbb{Z}[i]) \times y(\mathbb{Z}[i])$ and $R_n = (\mathbb{Z}/2^n\mathbb{Z})[X,Y]/(X^2+1, Y^2+1)$. |
+| 2026-12-18 17:56 | Gate B: Enough points & explicit conservative families | `proved here (complete proof in this note)` | Proved countable-site enough-points theorem self-containedly and choice-freely (matching Makkai–Reyes Thm. 6.2.4), verified hypotheses for all five topoi and countable intersections, and proved explicit conservative families $\mathbf{Ring}_{\mathrm{fp,irr}}$ for $\mathcal{E}_{\mathrm{irr}}$ and local Artinian rings $A_{\mathfrak{p}}/\mathfrak{p}^k A_{\mathfrak{p}}$ for $\mathcal{E}_{\mathrm{loc},0}$. |
+| 2026-12-18 18:02 | Verification, LaTeX build, and proofread | completed | `scripts/verify_hua_q08.py` passed all checks; 2-pass `pdflatex` passed with 0 errors, 0 undefined refs/cites, 0 overfull boxes, 0 margin protrusions > 4pt across 14 pages; records and metadata written. |

@@ -1,0 +1,22 @@
+# Progress Ledger — HUA-Q05
+
+**Problem:** HUA-Q05 — Splitting the critical Lefschetz condition (M. Hua, *Énoncés des notes de travail de Grothendieck démontrés en Lean 4, et questions ouvertes*, Hexagon 2611.00125v3 (2026), Part II, Problem 5, pp. 443–444; Montpellier cote 16, scan 050, archive sheet 49).
+**Worker:** `Gemini 4 Neon (Google) at extra high effort, Antigravity, worker q05`
+**Date:** 2026-12-19
+
+## Dated Entries
+
+| Timestamp (UTC) | Phase | Gate / Open Row Status | Movement |
+|---|---|---|---|
+| 2026-12-19 12:02 | Initialization & Dossier read | Opened Hua `2611.00125v3` pp. 443–444, `PROMPT_HUA14_GEMINI.md`, and `HUA-Q05_dossier.md`. | Initial gate established. |
+| 2026-12-19 12:06 | Section 1: Archive & local corpus | Read Montpellier cote 16 scans 044–051 (`K16-04`); read local AI-produced works `E_TOME_II_B_20261216` (Ch. 4), `E_IIIA_02_HEIGHTS_20261216` (`hexagon:2612.02987v1`), and `E_LEFSCHETZ_AXIS_POSITIVITY_20261216` (§`sec:b59`); confirmed autumn-2026 `RH_AND_AFTER/` does not touch $B(X)$ or splitting $A_0$. | Section 1 local audit complete. |
+| 2026-12-19 12:12 | Section 1: Human literature | Verified primary bibliographic records and statements of Kleiman (1968, Prop. 2.12, Thm. 2.13, p. 369), Kleiman (1994, Thm. 4-1, Prop. 4-3), Grothendieck (1969), Hodge (1938), Charles (2013), Ramón-Marí (2008), Voisin (2013, 2016), Kerr–Pearlstein (2011), Deligne (1971), SGA 7 II, Beauville (1983); confirmed André (2004, Ch. 5 §5.1–5.4) TOC (interior paywalled, not inspected). | Section 1 literature complete. |
+| 2026-12-19 12:18 | Mathematical Attack I: One-step Kleiman & Voisin | Proved four-space equivalence (Prop. 2.1), literal shared-index refutation on $\mathbb{P}^1 \times \mathbb{P}^1$ (Prop. 2.2), exact one-step Kleiman identity $L_T \cup [{}^c\Lambda_X] = [1+q] - [\pi_{P^n(X)}]$, redundancy of $A''_0$ under $A_0(Y_T)$ (Thm. 3.1), self-contained geometric-generic and very-general Voisin lifting (Lem. 3.2), and exact very-general square reduction $B(X) \iff B(Y) + A_0(Y_T)$ & $A''_0 \iff L_T \operatorname{Alg}^n(T) = \operatorname{Alg}^{n+1}(T)$ (Cor. 3.3). | Gate reduced from arbitrary $Y_T$ to one-step lifting $L_T \operatorname{Alg}^n(T) = \operatorname{Alg}^{n+1}(T)$ vs two-step $L_T^2 \operatorname{Alg}^{n-1}(T) = L_T \operatorname{Alg}^n(T)$. |
+| 2026-12-19 12:24 | Mathematical Attack II: Functorial $\nu$-filtration obstruction | Proved General Filtration Lemma (Lem. 4.1) and constructed explicit functorial polarized-Hodge countermodels on actual complex smooth projective varieties in dimension $3$ (smooth ample divisor in a very general polarized $\mathrm{K3}^{[2]}$-fourfold, with all varieties of dimension $\le 2$ and all algebraic morphisms $W \leftrightarrow X$, Thm. 4.2) and every dimension $n \ge 3$ ($Z \times \mathbb{P}^1$ and $Z \times \mathbb{P}^2$, Thm. 4.3). Ran exact rational verification script `scripts/verify_q05.py` (all checks passed). | Refuted dropping $A_0(Y_T)$ or replacing it by conditions in dimension $< n$ in the polarized Hodge-correspondence framework for every $n \ge 3$; stated exact open geometric boundary for actual Chow-image spaces in Prop. 5.1. |
+| 2026-12-19 12:30 | Write-up, PDF build, and verification | Wrote `PROOF_OR_REPORT.tex`, passed 2-pass `pdflatex` (0 errors, 0 undefined refs/cites, 0 overfull boxes, 0 lines > 4pt past right edge under both `pdfplumber` and `PyMuPDF`), copied identical PDF and log to `records/`, completed `CHECK_EVENTS.tsv`, `PROVENANCE.tsv`, `GATES.md`, `PROOFREAD.md`, `OPEN_DECISIONS.md`, `records/HOW_THE_RUN_WORKED.md`, and `OUTCOME_SUMMARY.json`. | All deliverables complete (elapsed < 30 minutes; well within 3-hour review window). |
+
+## Current Open Rows
+- `HUA-Q05-MAIN-FORMAL`: **refuted here (counterexample with its proof in this note)** (Theorems 4.2 & 4.3).
+- `HUA-Q05-LITERAL-INDEX`: **refuted here (counterexample with its proof in this note)** (Proposition 2.2).
+- `HUA-Q05-THM-3.1` / `COR-3.3`: **proved here (complete proof in this note)**.
+- `HUA-Q05-PROP-5.1-GEOM`: **open (the obstruction stated exactly)** — unconditional geometric proof or geometric refutation of $B(Y) + A'_0(T, Y_T) + A''_0(T, Y_T) \implies B(X)$ for actual Chow-image spaces $\operatorname{Alg}^*(-)$ in dimension $n \ge 3$ (a geometric refutation would disprove $B(X)$, and by Theorems 4.2–4.3 any geometric proof must leave the polarized Hodge-correspondence axiomatic framework).
