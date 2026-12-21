@@ -13,6 +13,7 @@ import collections
 import csv
 import hashlib
 import json
+import os
 import pathlib
 import re
 import sys
@@ -98,13 +99,12 @@ for d in sorted((T / "readers_returns").glob("READERS_*_FINAL_*_unzipped")) if (
         checked[key] = "readers run"
 
 # 15 Dec 2026 (archive session 6a4242f2, Claude Opus 5.5 at effort max): OpenAI cut off the Pro accounts, so the clean-book runs will not
-# continue. Their newest English, frozen with their French by pro_prompt_builds/CLEAN_BOOK_20261204/snapshot_newest_clean_book_20261215.py
-# in Documents_bulk/clean_book_newest_20261215/<book>/en/ (D, II and W their finals; I and III checkpoint 93, IV 66, V 103, VI 101), is the
-# newest English of every page of the books; the text of record has taken their French (rank -2 of STATE/build_text_of_record.py). Its
-# EN_STATE.tsv says per page whether the English is that of the run's French (en_verdict) and, where not, the hash of the French it was
-# made from (french_for_en). A page he wrote in English is in it as the run set it, as the readers' runs had it; a held page is never copied.
-# Backup: build_english_layer_before_newest_clean_book_20261215.py
-NEWEST = D.parent / "Documents_bulk/clean_book_newest_20261215"
+# continue. Their newest English, frozen with their French in the clean-book snapshot (<snapshot>/<book>/en/, configured via
+# CLEAN_BOOK_SNAPSHOT_DIR; D, II and W their finals; I and III checkpoint 93, IV 66, V 103, VI 101), is the newest English of every page
+# of the books; the text of record has taken their French (rank -2 of build_text_of_record.py). Its EN_STATE.tsv says per page whether the
+# English is that of the run's French (en_verdict) and, where not, the hash of the French it was made from (french_for_en). A page he wrote
+# in English is in it as the run set it, as the readers' runs had it; a held page is never copied.
+NEWEST = pathlib.Path(os.environ["CLEAN_BOOK_SNAPSHOT_DIR"]) if os.environ.get("CLEAN_BOOK_SNAPSHOT_DIR") else D / "clean_book"
 if (NEWEST / "EN_STATE.tsv").is_file():
     _src = {r["book"]: r["source"] for r in rows(NEWEST / "SOURCE.tsv")}
     _tor_base = {(r["cote"], int(r["scan"])): r["base"] for r in rows(T / "text_of_record/MANIFEST.tsv")}
