@@ -1,0 +1,13 @@
+# Companion to Book II, Tome A
+
+[PDF · 24 pages](companion.pdf) · [LaTeX source](companion.tex) · [Hexagon 2612.03300](https://hexagonmath.org/2612.03300) · [Book II, Tome A (1,343 pp)](../../tomes/TOME_II_A/WORKING_VERSION_20261221/) · [All companions](../README.md)
+
+Companion to *The algebraic geometry of Alexander Grothendieck and its development. Book II, Tome A: The Climb to the Motives* ([WORKING_VERSION_20261221](../../tomes/TOME_II_A/WORKING_VERSION_20261221/), 1,343 pages; prepared as `hexagon:2612.02921v3`).
+
+> **Version note:** This folder contains **version 4** of the companion (24 pages, prepared 21 December 2026, dated 22 December 2026 on page 1), whose statement numbers and page references match the 1,343-page Tome II.A hosted here (`WORKING_VERSION_20261221`, prepared as `2612.02921v3`). On Hexagon, [hexagon:2612.03300](https://hexagonmath.org/2612.03300) currently holds version 3 (23 pages, committed 21 December 2026 for the 1,332-page Tome II.A `2612.02921v2`); version 4 adds Proposition 8.2 (Grothendieck's question on scan 74 of cote 93) and Section 11 entries on forms fixed by Cartier over a finite field and cote 161-5 on crystals of Barsotti–Tate representations.
+
+Sections 1–4 give the principal results on co-Lie complexes of Cartier duals, $p$-divisible groups over separated $p$-adically complete rings, Cartier descent over the Frobenius image ring, and a genus-two Jacobian in characteristic three that is not a product of elliptic curves. Sections 5–9 cover finite torsion and Grothendieck's special character of inertia, weak Lefschetz on the Frobenius-stable part of integral crystalline cohomology, mod $p$ monodromy of ordinary hypersurfaces, Grothendieck's integral Schwarzian, and integration of divided-power forms over simplices with shadows of integral cohomology. Section 10 summarizes six results first posted as separate papers, Section 11 places other new results at their pages, and Appendix A lists the exact computation program for Section 1.
+
+## Attribution, build and rights
+
+Written by Claude Opus 5.5 (Anthropic) at effort max (17 and 21 December 2026) from Book II, Tome A (written by GPT-6 Astra in ChatGPT Pro mode and Claude Opus 5.5 at effort max), incorporating a prior-art reading by Gemini 4 Neon (Google) at extra high effort. Every statement and page reference was verified against the 1,343-page Tome II.A build. No human has checked the proofs. Built from the standalone file [companion.tex](companion.tex) with pdfLaTeX without shell escape. Dedicated to the public domain under CC0 1.0; see the [series rights statement](../../README.md#rights).

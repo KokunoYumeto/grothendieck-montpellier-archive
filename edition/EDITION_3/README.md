@@ -1,6 +1,6 @@
 # Edition 3 of the books (15 December 2026)
 
-The release [edition-3](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-3) holds every book of the edition in all four forms: a French reading form (`FR_lecture`), a French full form (`FR_complet`), an English reading form (`EN_reading`) and an English full form (`EN_full`), 32 PDFs. Each is made from the newest text of its book, and its title page carries the date of that text.
+The release [edition-3](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-3) holds every book of the edition in all four forms: a French reading form (`FR_lecture`), a French full form (`FR_complet`), an English reading form (`EN_reading`) and an English full form (`EN_full`), 32 PDFs. Books D, II and W (the finished runs) are built from their final texts in `raw/clean_book/<book>/pages/`; for the five runs that stopped on 15 December (Books I, III, IV, V and VI), the PDFs below were compiled from the LaTeX masters saved by those runs (or, for Book V, kept unchanged from edition-2 of 4 December) and lag behind the newest per-page checkpoint texts in `raw/clean_book/<book>/pages/` (see *What these books do not hold yet* below). Each title page carries the date of its run's checkpoint or final text.
 
 | Book | Text | Date on the title page | PDFs | Pages (FR reading, FR full, EN reading, EN full) |
 |---|---|---|---|---|
@@ -22,10 +22,14 @@ The release [edition-3](https://github.com/KokunoYumeto/grothendieck-montpellier
 
 ## What these books do not hold yet
 
-- Book III: the doubtful word the run found on page 132/011 after its checkpoint 93 (recorded on 9 December 2026). Its two changes on page 144/003 were set in on 15 December and the four books compiled again with them (see `raw/clean_book/III/SOURCE.md`).
-- Book V: the decisions of its run's checkpoints after 4 December (above).
-- Book VI: 134 lines decided by two local Codex tasks (GPT-6.2 Astra at reasoning effort max, and at reasoning effort extra high) on 11 December 2026, which are in `raw/clean_book/VI/pages/`.
-- Every book whose run stopped on 15 December (I, III, IV, V, VI): the listed places it had not decided keep their earlier reading with its doubt marks, and the pages it had not read again stay as first read. The README's table "Where the checking stands" gives the counts.
+A direct page-by-page SHA-256 and content comparison against `raw/clean_book/<book>/pages/` confirms that Books II (`2,193/2,193` pages) and W (`1,039/1,039` pages) are completely synchronized with their finals, whereas the saved masters used to compile Edition 3 for all five stopped books lag behind the newest per-page texts in `raw/clean_book/<book>/pages/` (because the writing runs stopped regenerating `out/books/*.tex` before their final checkpoints):
+
+- **Book I:** 414 French and 344 English pages in `raw/clean_book/I/pages/` (checkpoint 93; 2,072 resolved `\unsure` marks) differ from the saved checkpoint-93 masters compiled here.
+- **Book III:** 1,213 French and 1,203 English pages in `raw/clean_book/III/pages/` (checkpoint 93; 5,700 resolved `\unsure` marks) differ from the saved masters compiled here, beyond the two changes on page 144/003 patched in on 15 December; page 132/011 (found after checkpoint 93) is also pending (see `raw/clean_book/III/SOURCE.md`).
+- **Book IV:** 25 French and 26 English pages in `raw/clean_book/IV/pages/` (checkpoint 66) differ from the saved masters compiled here.
+- **Book V:** the decisions of its run's checkpoints after 4 December (checkpoint 103: 470 French and 462 English SHA-changed pages, 5,153 listed-place decisions, 1,730 resolved `\unsure` marks, and all 84 first-reading pages read again in full) are in `raw/clean_book/V/pages/` but not yet in the edition-2 PDFs kept here.
+- **Book VI:** 715 French and 721 English pages in `raw/clean_book/VI/pages/` (checkpoint 101 plus the 134 lines across 35 scan pairs / 70 files decided on 11 December 2026 by local Codex tasks `001_VI_P` and `003_VI_P`; 1,248 resolved `\unsure` marks) differ from the compiled masters, because checkpoint 101's saved `out/books/VI_*.tex` masters had been restored from checkpoint 63 without integrating later readings.
+- **Every book whose run stopped on 15 December (I, III, IV, V, VI):** the listed places the run had not decided keep their earlier reading with its doubt marks, and the pages it had not read again stay as first read. The repository README's table "Where the checking stands" gives the counts; a unified rebuild from `raw/clean_book/<book>/pages/` is planned for Edition 4.
 
 ## Who made what
 

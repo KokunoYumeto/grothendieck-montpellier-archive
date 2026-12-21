@@ -26,7 +26,7 @@ please open a GitHub issue and we will take it down.
 |---|--:|
 | English, current | 12234 |
 | English from an older French: carry the changes | 1723 |
-| English edition (grothendieck-longue-marche) | 1583 |
+| English edition (grothendieck-longue-marche; 1,583 text pages of 1,588 indexed scans across cotes 140-1 to 140-4) | 1583 |
 | held: another author's manuscript | 27 |
 | held: personal papers or other people's data | 20 |
 | held: printed matter on the back, not his text | 10 |

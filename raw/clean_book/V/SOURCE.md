@@ -1,4 +1,4 @@
-# Book V: the run's text and records, as of 7 December 2026
+# Book V: the run's text and records (checkpoint 103, 13 December 2026)
 
 The cleanup run of this book stopped on 15 December 2026, when the ChatGPT Pro accounts it ran on were cut off: this is its state at its last checkpoint, not a finished edition.
 
