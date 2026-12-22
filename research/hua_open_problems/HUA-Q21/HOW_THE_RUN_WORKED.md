@@ -4,7 +4,7 @@
 **Date:** 2026-12-19
 
 1. **Reading Montpellier cote 93 scans 188–213 verbatim.**
-   - *What suggested it:* Hua `2611.00125v3` pp. 250–257 and 461–462 pointed to Montpellier folder 93, pp. 188–212, and specifically flagged Grothendieck's universal-vector-extension question, his connected-subgroup questions, and his Picard-with-connection identities.
+   - *What suggested it:* `2611.00125v3` pp. 250–257 and 461–462 pointed to Montpellier folder 93, pp. 188–212, and specifically flagged Grothendieck's universal-vector-extension question, his connected-subgroup questions, and his Picard-with-connection identities.
    - *What happened:* Reading the Edition-3 French transcription (`clean_book_newest_20261215\II\fr\93\93_scan188.tex`–`93_scan213.tex`) revealed that scans 196 and 197 are inverted in the Montpellier scan order (sheet 196 = scan 197 precedes sheet 195 = scan 196) and uncovered the exact wording of five distinct questions: rank-1 (a)–(b), universal vector extension (c), four-part subgroup local-global (d1)–(d4), and abelian-scheme Verschiebung lifting (e).
 
 2. **Exact \(p\)-divisibility on universal vector extensions vs. abelian schemes (Questions (c) and (e)).**

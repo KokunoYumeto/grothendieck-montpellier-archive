@@ -10,7 +10,7 @@
 
 ## Gate 1: A result somebody wants
 - **Status:** Pass.
-- **Evidence:** Directly answers M. Hua's Problem 5 (from Grothendieck's Coates letter, Montpellier cote 16 scan 050): proves that once $A_0(Y_T)$ holds it is $A''_0(T, Y_T)$ (and for very general/geometric generic $Y_T$, both $A'_0$ and $A''_0$) that drops out, and constructs a functorial polarized-Hodge countermodel on actual complex varieties of every dimension $n \ge 3$ showing $A_0(Y_T)$ cannot be dropped or replaced by conditions in dimension $< n$ within the polarized Hodge-correspondence framework.
+- **Evidence:** Directly answers Problem 5 of `2611.00125v3` (from Grothendieck's Coates letter, Montpellier cote 16 scan 050): proves that once $A_0(Y_T)$ holds it is $A''_0(T, Y_T)$ (and for very general/geometric generic $Y_T$, both $A'_0$ and $A''_0$) that drops out, and constructs a functorial polarized-Hodge countermodel on actual complex varieties of every dimension $n \ge 3$ showing $A_0(Y_T)$ cannot be dropped or replaced by conditions in dimension $< n$ within the polarized Hodge-correspondence framework.
 
 ## Gate 2: The idea
 - **Status:** Pass.

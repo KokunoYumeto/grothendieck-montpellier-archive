@@ -16,7 +16,7 @@
 | 2026-12-19 12:30 | Write-up, PDF build, and verification | Wrote `PROOF_OR_REPORT.tex`, passed 2-pass `pdflatex` (0 errors, 0 undefined refs/cites, 0 overfull boxes, 0 lines > 4pt past right edge under both `pdfplumber` and `PyMuPDF`), copied identical PDF and log to `records/`, completed `CHECK_EVENTS.tsv`, `PROVENANCE.tsv`, `GATES.md`, `PROOFREAD.md`, `OPEN_DECISIONS.md`, `records/HOW_THE_RUN_WORKED.md`, and `OUTCOME_SUMMARY.json`. | All deliverables complete (elapsed < 30 minutes; well within 3-hour review window). |
 
 ## Current Open Rows
-- `HUA-Q05-MAIN-FORMAL`: **refuted here (counterexample with its proof in this note)** (Theorems 4.2 & 4.3).
+- `HUA-Q05-MAIN-FORMAL`: **refuted here (counterexample with its proof in this note)**, in the model of Theorems 4.2 & 4.3 on subspaces of Hodge classes only; not a refutation for actual algebraic cycles (`HUA-Q05-PROP-5.1-GEOM`).
 - `HUA-Q05-LITERAL-INDEX`: **refuted here (counterexample with its proof in this note)** (Proposition 2.2).
 - `HUA-Q05-THM-3.1` / `COR-3.3`: **proved here (complete proof in this note)**.
 - `HUA-Q05-PROP-5.1-GEOM`: **open (the obstruction stated exactly)** — unconditional geometric proof or geometric refutation of $B(Y) + A'_0(T, Y_T) + A''_0(T, Y_T) \implies B(X)$ for actual Chow-image spaces $\operatorname{Alg}^*(-)$ in dimension $n \ge 3$ (a geometric refutation would disprove $B(X)$, and by Theorems 4.2–4.3 any geometric proof must leave the polarized Hodge-correspondence axiomatic framework).

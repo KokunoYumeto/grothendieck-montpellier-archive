@@ -10,7 +10,7 @@
 
 ## Gate 1: A result somebody wants
 - **Status:** Pass.
-- **Evidence:** Directly addresses M. Hua's Conjecture 7 (`2611.00125v3`, pp. 461–462) and resolves the full suite of Grothendieck's previously unexamined Montpellier folder 93 reductions and local-global subgroup questions (scans 188–213): proves Question (c), Questions (d3) and (d4), literal affine (d2), the semi-abelian local-global theorem Refined (d1)' (including Jacquinot–Ribet deficient points), Grothendieck's reduction (d2)' => (d1)', the \(\dim A \le 1\) / universal case, and vertical sections in \(\dim A' \le 2$; refutes Question (e), literal (d1)–(d2), and the scan 196 auxiliary divisibility identity with explicit arithmetic counterexamples; and states the exact remaining obstructions for proper vector quotients \(E(A')/K\) (\(K \neq 0, \dim A' \ge 2\)) and full Conjecture 7.
+- **Evidence:** Directly addresses Grothendieck's p-curvature conjecture (cote 93, scans 194–195; Conjecture 7 of `2611.00125v3`, pp. 461–462) and resolves the full suite of Grothendieck's previously unexamined Montpellier folder 93 reductions and local-global subgroup questions (scans 188–213): proves Question (c), Questions (d3) and (d4), literal affine (d2), the semi-abelian local-global theorem Refined (d1)' (including Jacquinot–Ribet deficient points), Grothendieck's reduction (d2)' => (d1)', the \(\dim A \le 1\) / universal case, and vertical sections in \(\dim A' \le 2$; refutes Question (e), literal (d1)–(d2), and the scan 196 auxiliary divisibility identity with explicit arithmetic counterexamples; and states the exact remaining obstructions for proper vector quotients \(E(A')/K\) (\(K \neq 0, \dim A' \ge 2\)) and the full p-curvature conjecture.
 
 ## Gate 2: The idea
 - **Status:** Pass.

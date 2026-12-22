@@ -4,7 +4,7 @@
 **Date:** `2026-12-18`
 
 1. **Scope of theories covered from Montpellier folder 161-2, pp. 39, 41–42:**
-   - *Case:* Hua's Problem 8 (`hexagon:2611.00125v3`, p. 448) highlights rings with irreducible spectrum (sheet 39) and rings with zero-dimensional spectrum (sheet 42, distinguishing Krull dimension $\le 0$ and Krull dimension $0$ in its Lean remark), while also quoting Grothendieck's sheet 41 margin note (`encore un topos non cohérent`), which on sheets 39 and 41 refers to local rings of Krull dimension $0$ (every element invertible or nilpotent).
+   - *Case:* Problem 8 of `hexagon:2611.00125v3` (p. 448) highlights rings with irreducible spectrum (sheet 39) and rings with zero-dimensional spectrum (sheet 42, distinguishing Krull dimension $\le 0$ and Krull dimension $0$ in its Lean remark), while also quoting Grothendieck's sheet 41 margin note (`encore un topos non cohérent`), which on sheets 39 and 41 refers to local rings of Krull dimension $0$ (every element invertible or nilpotent).
    - *Options:* Treat only $\mathbb{T}_{\mathrm{irr}}$ and $\mathbb{T}_{\dim = 0}$, or treat all five variants ($\mathbb{T}_{\mathrm{irr}}$, $\mathbb{T}_{\dim \le 0}$, $\mathbb{T}_{\dim = 0}$, $\mathbb{T}_{\mathrm{loc}, \le 0}$, $\mathbb{T}_{\mathrm{loc}, 0}$) uniformly.
    - *Decision:* Treated all five variants completely in `PROOF_OR_REPORT.tex`. Theorem 4.1 and Corollary 5.2 cover all four zero-dimensional / local zero-dimensional variants simultaneously with zero extra overhead, and Proposition 5.3 additionally confirms Grothendieck's sheet 41 characterization of $J_{\mathrm{loc}, 0}$ via local Artinian rings.
 
