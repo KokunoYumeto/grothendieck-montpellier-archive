@@ -380,20 +380,54 @@
 }{\par\clearpage\restoregeometry\global\@colht=\textheight\global\@colroom=\textheight\global\vsize=\textheight\pagewidth=\ARCH@savedpagewidth\pageheight=\ARCH@savedpageheight\endgroup}
 \makeatother
 
-% Supplement the AMS blackboard alphabet only where its font has no glyph.
-% Capital letters and control-sequence arguments keep the inherited renderer.
+% Supplement the AMS blackboard alphabet where msbm10 has no glyph:
+% Greek control sequences use Type-1 bbold (bbold5/7/10); lowercase Latin and
+% digits use latinmodern-math.otf double-struck code points; uppercase Latin
+% keeps the inherited AMS msbm10 renderer.
+\DeclareFontFamily{U}{ARCHIVEbbold}{}
+\DeclareFontShape{U}{ARCHIVEbbold}{m}{n}{<-6> bbold5 <6-8.5> bbold7 <8.5-> bbold10}{}
+\DeclareSymbolFont{ARCHIVEbbold}{U}{ARCHIVEbbold}{m}{n}
+\DeclareMathSymbol{\ArchiveBBGamma}{\mathord}{ARCHIVEbbold}{"00}
+\DeclareMathSymbol{\ArchiveBBDelta}{\mathord}{ARCHIVEbbold}{"01}
+\DeclareMathSymbol{\ArchiveBBTheta}{\mathord}{ARCHIVEbbold}{"02}
+\DeclareMathSymbol{\ArchiveBBLambda}{\mathord}{ARCHIVEbbold}{"03}
+\DeclareMathSymbol{\ArchiveBBXi}{\mathord}{ARCHIVEbbold}{"04}
+\DeclareMathSymbol{\ArchiveBBPi}{\mathord}{ARCHIVEbbold}{"05}
+\DeclareMathSymbol{\ArchiveBBSigma}{\mathord}{ARCHIVEbbold}{"06}
+\DeclareMathSymbol{\ArchiveBBUpsilon}{\mathord}{ARCHIVEbbold}{"07}
+\DeclareMathSymbol{\ArchiveBBPhi}{\mathord}{ARCHIVEbbold}{"08}
+\DeclareMathSymbol{\ArchiveBBPsi}{\mathord}{ARCHIVEbbold}{"09}
+\DeclareMathSymbol{\ArchiveBBOmega}{\mathord}{ARCHIVEbbold}{"0A}
+\DeclareMathSymbol{\ArchiveBBmu}{\mathord}{ARCHIVEbbold}{"16}
 \newfontface\ArchiveDoubleStruckFont{latinmodern-math.otf}
 \ExplSyntaxOn
 \cs_new_eq:NN \archive_original_mathbb:n \mathbb
 \cs_new_protected:Npn \archive_mathbb:n #1
  {
-  \regex_match:nnTF { \A [a-z0-9]+ \Z } {#1}
-   {\text{\ArchiveDoubleStruckFont
-     \tl_map_inline:nn {#1}
-      {\char_generate:nn
-        {\int_compare:nNnTF {`##1} < {58}
-          {120792+`##1-48}{120146+`##1-97}} {12}}}}
-   {\archive_original_mathbb:n{#1}}
+  \tl_set:Nn \l_tmpa_tl {#1}
+  \tl_trim_spaces:N \l_tmpa_tl
+  \tl_if_eq:NnTF \l_tmpa_tl { \Gamma } { \ArchiveBBGamma }
+   { \tl_if_eq:NnTF \l_tmpa_tl { \Delta } { \ArchiveBBDelta }
+   { \tl_if_eq:NnTF \l_tmpa_tl { \Theta } { \ArchiveBBTheta }
+   { \tl_if_eq:NnTF \l_tmpa_tl { \Lambda } { \ArchiveBBLambda }
+   { \tl_if_eq:NnTF \l_tmpa_tl { \Xi } { \ArchiveBBXi }
+   { \tl_if_eq:NnTF \l_tmpa_tl { \Pi } { \ArchiveBBPi }
+   { \tl_if_eq:NnTF \l_tmpa_tl { \Sigma } { \ArchiveBBSigma }
+   { \tl_if_eq:NnTF \l_tmpa_tl { \Upsilon } { \ArchiveBBUpsilon }
+   { \tl_if_eq:NnTF \l_tmpa_tl { \Phi } { \ArchiveBBPhi }
+   { \tl_if_eq:NnTF \l_tmpa_tl { \Psi } { \ArchiveBBPsi }
+   { \tl_if_eq:NnTF \l_tmpa_tl { \Omega } { \ArchiveBBOmega }
+   { \tl_if_eq:NnTF \l_tmpa_tl { \mu } { \ArchiveBBmu }
+    {
+     \regex_match:nnTF { \A [a-z0-9]+ \Z } {#1}
+      {\text{\ArchiveDoubleStruckFont
+        \tl_map_inline:nn {#1}
+         {\char_generate:nn
+           {\int_compare:nNnTF {`##1} < {58}
+             {120792+`##1-48}{120146+`##1-97}} {12}}}}
+      {\archive_original_mathbb:n{#1}}
+    }
+   }}}}}}}}}}}
  }
 \RenewDocumentCommand\mathbb{m}{\archive_mathbb:n{#1}}
 \ExplSyntaxOff
