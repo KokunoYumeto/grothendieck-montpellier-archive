@@ -11,10 +11,10 @@ against the French by Claude Opus 5.5 at effort max. No human has checked it aga
 Since 15 December 2026 every page of the edition's books carries the English of its book's checking run (GPT-6 Astra,
 ChatGPT Pro mode): the run carried each change it made to the French into the English, one English line for each French
 line, and brought up to date the pages whose English had been made from an older French. Following the 22 December 2026
-Edition-4 and Edition-5 consolidation passes (completing Book I's remaining 56 marks, closing all 28 remaining
-Category-C scan checks, fixing the listed empty/glued doubt marks and all 11 unlinked archive markers, and synchronizing every
-touched French/English page pair across Books I--VI and W), all 13,957 non-held, non-Longue-Marche pages in
-`STATUS.tsv` are current with their French text of record.
+Edition-4, Edition-5, and Edition-6 consolidation passes (completing Book I's remaining 56 marks, closing all 28 remaining
+Category-C scan checks, applying 192 Wave-1 crop-verified patches across Books I--VI, completing all 436 remaining Book VI
+Tier-2 places across 12 packets `055_VI_P`--`077_VI_P`, and refreshing 211 French SHA-256 hashes in Edition 6), all 13,957
+non-held, non-Longue-Marche pages in `STATUS.tsv` are current with their French text of record.
 
 The rights in the original work belong to its author or the author's representatives or heirs. Our transcription,
 translation, corrections and typesetting were produced by AI. They have no human author and, in our understanding,

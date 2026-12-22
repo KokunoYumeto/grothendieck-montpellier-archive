@@ -1,0 +1,19 @@
+# Editorial decisions (065_VI_P)
+
+This packet covers `VI-002151` through `VI-002187` across scans 280--281, 292--296, 302--306, and 317--318 of cote 157-3 (*Les Dérivateurs*).
+
+## One place marked `indecipherable`
+
+| Decision | Scan and French line | Status | Retained reading and grounds |
+| --- | --- | --- | --- |
+| VI-002170 | 296, line 39 | `indecipherable` | Replaced `ho^{\unsure{\xi|\zeta}}` with `ho^{\illegible{checked: ...}}`. The 3x and 4x close-ups show a tall curved vertical stroke descending into \(\Phi\) (parallel to the opening parenthesis immediately to its right) crossed above by a sharp Z-like zigzag. It resembles a cancelled premature opening parenthesis or struck mark rather than \(\xi\) or \(\zeta\), neither of which appears on scans 294--296 or belongs on \(Ho_{W,S}(\Phi)\). |
+
+## Diplomatic conventions and cote 157-3 hand habits applied
+
+- **Dotless U-cup allograph of lowercase \(i\) (`VI-002163`, `2173`, `2178`)**: Side-by-side comparisons on scans 293, 303, 304, and 305 show that Grothendieck routinely forms standalone \(i\) as a rounded bottom U-cup curving up-right (clearly dotted in \(i_*\) on 293/32, \(i^*\) and \(i_*\) on 303/12 and 303/20, \(i^*\) on 304/20, and \(i_!\) on 305/4), quite unlike his \(j\) on scan 280 line 9 (which descends straight down on the right and turns into a flat left-pointing foot). At `VI-002163` (\(i\colon\Psi\to\Psi^{\sim}\)), `VI-002173` (\(i_*\)), and `VI-002178` (\(i_!\)), he draws the same U-cup taller on the right and leaves off the dot; all three are resolved as \(i\) (`inferred`).
+- **Initial/empty object \(\varphi\) vs \(\varnothing\) (`VI-002177`, `2179`)**: Following the error sheet's observation that Grothendieck writes \(\varphi\) for the empty/initial object, scan 305 line 8 (`VI-002179`) shows pure cursive \(\varphi\) with no diagonal slash and stays `\varphi`. On scan 304 line 20 (`VI-002177`), a heavy dark slashed circle \(\varnothing\) is visibly overwritten over a paler open-bowl \(\varphi\), recorded diplomatically as `\deleted{\varphi}\varnothing`.
+- **Overwritten corrections (`VI-002177`, `2181`, `2183`)**: Clear overwrites where both layers are legible are encoded as `\deleted{old}new` (`\deleted{\varphi}\varnothing` on 304/20 and `\deleted{e}i` on 306/16), matching cote 157-3's convention and CHEATSHEET 15. On scan 305 line 19 (`VI-002181`), the lower dark loop is \(e\) (matching \(Ho_W(e)\) on line 14 and \(e\simeq\{3\}\)) over an unidentifiable tall narrow stroke, resolved as `e` (`inferred`, medium confidence).
+- **Unpunctuated abbreviation \(\mathrm{univ}\) (`VI-002154`, `2155`)**: Both scan 280 line 24 and scan 281 line 5 show `u`, `n`, dotted `i`, and a small upturned curved `v`-tick with no separate period dot after it; both are transcribed as `\mathrm{univ}` (matching `W_S^u` across scans 260--276 for `VI-002153`).
+- **Hurried arrows (`VI-002159`, `2162`, `2167`, `2169`, `2172`, `2174`, `2180`, `2182`, `2184`)**: Eight of nine horizontal strokes show a distinct downward hook, barb, or wedge at the right end (`read`); only `VI-002184` is completely flat without a visible head (`inferred`, `SENSE`, CHEATSHEET 01.3).
+- **Cubical category \(\Delta^{1\,I}\) (`VI-002187`)**: Compared directly with \(\Delta^1\times\Delta^1\) on scan 292 line 34 and all 32 occurrences of \(\Delta^1\) in cote 157-3; the hooked \(1\) sits clearly above the baseline beside the upper right slope of \(\Delta\) with \(I\) raised higher.
+- **Plain authorial notation overlaps retained and flagged (`VI-002151`, `2152`)**: On scan 280 lines 6 and 10, the ink plainly spells `\mathrm{inj}_1^X` and `\mathrm{inj}_0^X` on \(X\hookrightarrow X\amalg X\), overlapping with the labels of the composites \(X\to X\times I\) and contrasting with \(i_1^X\) on line 15. Both are kept faithfully and logged in `READING_FLAGS.tsv`.
