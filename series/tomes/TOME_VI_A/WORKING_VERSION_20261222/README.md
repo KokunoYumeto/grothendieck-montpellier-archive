@@ -1,41 +1,41 @@
 # Book VI.A · ∞-groupoids, test categories, and homotopy types over a ring, after Grothendieck's *Pursuing Stacks* (draft)
 
-[Text · 610 pages](TOME.pdf) · [Series index](../../../INDEX.md#the-tomes)
+[Text · 667 pages](TOME.pdf) · [Series index](../../../INDEX.md#the-tomes)
 
-> **Draft of 22 December 2026, second state, unfinished.** The book is being completed. This text covers a part of the notes and of the results that belong to
-> it, and it has not been proofread as a whole. It is not on Hexagon. It replaces the [first state](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/tree/9b43d18f6e769a8530845dee0e0e6a63f601c675/series/tomes/TOME_VI_A/WORKING_VERSION_20261222) of the same day, in which several statements were
-> wrong or were given without their sources.
+> **Draft of 22 December 2026, third state, unfinished.** The book is being completed. This text covers a part of the notes and of the results that belong to
+> it, and it has not been proofread as a whole. It is not on Hexagon. It replaces the [second state](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/tree/384469c435c01ca350cf159aa542304aa9b3a26f/series/tomes/TOME_VI_A/WORKING_VERSION_20261222) of the same day; the [first state](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/tree/9b43d18f6e769a8530845dee0e0e6a63f601c675/series/tomes/TOME_VI_A/WORKING_VERSION_20261222)
+> had several statements that were wrong or were given without their sources.
 
 *The Pursuit of Stacks*, Book VI, Tome A. Sixteen chapters, with proofs, on *Pursuing Stacks* and the notes around it: the ∞-groupoids of the letter to Quillen and the homotopy hypothesis for every coherator, the letters to Breen, test categories and modelizers, contractibility, basic localizers, asphericity, abelianization and linearization, homotopy types over a ring, finite models, and the first axioms for derivators; before them the earlier notes on topoi, on conversations with Quillen and on Gr-categories. The survey of Book VI of
 4 December 2026 stays in [its own folder](../../../first_versions/VI_The_Pursuit_of_Stacks/VI_STACKS_FINAL_20261204T1615Z/). Tome B of the same book is
 about the later manuscript on derivators.
 
-## What has changed since the first state
+## What is new in the third state
 
-- **Earlier work is now credited.** Among others: J. Isbell and P. Johnstone for spaces whose product is not their product as topoi (Counterexample 1.33);
-  F. Sancho de Salas and A. Torres Sancho, J. A. Navarro González and K. Yanagawa for duality on finite ordered sets (Theorem 10.26, Proposition 10.27);
-  B. Toën for the loop space as the endomorphisms of a fiber functor (Theorem 5.8); L. Illusie for the calculus of formal categories (Proposition 2.21);
-  G. Maltsiniotis for asphericity structures (Chapter 9); S. Thomas for localization by fractions (Theorem 14.29).
-- **Chapter 2.** His questions on lifting cohomology classes to bordism classes, on the classes of submanifolds and on the loop functor are answered
-  (Propositions 2.9, 2.13, 2.17), and there is a new subsection on the theorem that the notes attribute to Quillen (Theorem 2.23).
-- **Chapter 3.** The first step of his argument on Picard stacks can be carried out over a topological space (Proposition 3.14); the first state called it false.
-  The second step fails already over a compact manifold (Counterexample 3.17).
-- **Chapters 6 to 9.** A geometric realization for every test category (Proposition 6.38), the category of aspheric functors between strict test categories
-  (Theorem 9.5), and answers to a number of smaller questions.
-- **Chapter 11.** The statement over the rational numbers is about limits of towers of fibrations with fibers *K(V, i)*, *V* of finite dimension. All summaries now say so.
-- **Chapter 12.** His general theorem on linearization is false with his first list of assumptions and true with the second one (Corollary 12.44); the first state had only the negative half.
-  A question that the first state left open is answered in Tome B (Theorem 12.110).
-- **Chapters 14 to 16.** The first subsection on shapes is new. Two of the axioms for localizers that he tries, *W7 bis* and *W8 bis*, are false for the usual weak equivalences and true for
-  homology (Proposition 16.2).
-- The section "New findings" has been taken out. It called results new that had not been compared with the literature one by one.
+- **Chapter 2, the notes of 1968.**
+  A criterion for homotopy equivalences of topoi by means of the derived category of complexes with locally constant cohomology, with all implications (Theorem 2.7), and the coefficient rings for which it holds (Proposition 2.9).
+  The groups *K<sub>i</sub>* of a category with a tensor product and of a derived category (Propositions 2.14 and 2.17).
+  Abelian groups in *n*-categories (Theorem 2.11).
+  A complete proof of Quillen's theorem on formal categories and de Rham complexes (Theorem 2.30), its form for modules with a connection (Theorem 2.32), and the answer to a question of Illusie: the de Rham differential of a formal category always has square zero (Theorem 2.29).
+- **Chapter 4, the letter to Quillen.**
+  The category of a coherator determines the globes, the arities and the generating operations, as Grothendieck first says and then doubts (Proposition 4.27).
+  The two definitions of a category with an associative product, by products of two or of *n* factors, give categories that are not equivalent (Proposition 4.61).
+- **Chapters 10 to 12** follow the order of the manuscript more closely, and more of its questions are answered.
+  New in Chapter 11: his formula for the cohomology of a bundle is false for Z/2, and it becomes true with derived functors (Proposition 11.3); the free modules on a simplicial sheaf, with a conjecture of Illusie of 1971 (Theorem 11.40).
+  New in Chapter 12: every test category is a homological test category in the sense of M. Hubert (Corollary 12.76).
+- **Chapter 14, categories of shapes.** The polytopes for which one combinatorial shape is enough (Theorems 14.5, 14.9 and 14.12), and which of these families give weak test categories: only the simplices (Proposition 14.14).
+- Corrections in Chapters 6 to 9, 11 and 14, among them the invariant of a torsor over a simplicial set (Proposition 11.29).
 
-Being revised next: Chapters 10 to 12, the second section of Chapter 14, and the part of Chapter 2 on *K*-theory.
+The changes from the first to the second state are listed in the [README of the second state](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/384469c435c01ca350cf159aa542304aa9b3a26f/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md).
+
+Being revised next: Chapters 1 and 13, the later sections of Chapters 14 to 16, and the questions of the manuscripts that the book does not take up yet.
 
 ## Reading and attribution
 
 This volume belongs to *The algebraic geometry of Alexander Grothendieck and its development*. It is AI-created. Claude Opus 5.6 (Anthropic), at effort
-max, wrote Chapters 4–9 and 11, the front matter and most of the introductions of the other chapters; Gemini 4 Neon (Google), at extra high effort, wrote
-Chapters 1–3, 10 and 12–16; Claude Fable 5.2 (Anthropic), at effort max, wrote parts of Chapters 2 and 3. Most of Chapter 12 is the text of
+max, wrote Chapters 4–9 and 11, the front matter and most of the introductions of the other chapters. The first text of Chapters 1–3, 10 and 12–16 is by
+Gemini 4 Neon (Google), at extra high effort; Claude Opus 5.6 has since revised these chapters, and more than half of the present Chapter 2 and about two
+fifths of Chapter 14 are by this model. Claude Fable 5.2 (Anthropic), at effort max, wrote parts of Chapters 2 and 3. Most of Chapter 12 is the text of
 [hexagon:2612.00482](https://hexagonmath.org/2612.00482), whose results were found and proved by GPT-6 Astra (OpenAI), in ChatGPT Pro mode, and by
 Claude Opus 5.5 (Anthropic), at effort max. The authorship paragraph at the start of `TOME.pdf` says which model wrote and which one checked each part. No
 human has checked the mathematics. The book credits the original authors of cited results and cites Grothendieck's manuscripts by cote and scan in the
