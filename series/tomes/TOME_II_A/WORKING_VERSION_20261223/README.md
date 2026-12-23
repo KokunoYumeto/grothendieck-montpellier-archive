@@ -4,7 +4,7 @@
 
 *The Climb to the Motives*, Book II, Tome A. Nineteen chapters and two appendices, with complete proofs, from divided powers, infinitesimal and crystalline sites, Frobenius and Cartier descent, finite group schemes, Dieudonné theory and deformations, through torsion and inertia of Barsotti–Tate groups, Lefschetz theorems, Frobenius monodromy and p-curvature, to the weak-formal site, Witt groups, and the divided-power de Rham complex of cote 136 with its shadows, simplicial models and integration over simplices; then the crystalline and prismatic comparison, Tannakian categories defined by crystals, and the questions the manuscripts leave open.
 
-**Draft of 23 December 2026, unfinished.** This text is being completed. Its list of new findings has not yet been compared with the literature result by result, so an entry there is not a claim that nobody proved it before. It is newer than the version on Hexagon, [hexagon:2612.02921](https://hexagonmath.org/2612.02921) (version 1 there is an earlier form), which stays as it is there, and it is not submitted for publication in this form.
+**Draft of 23 December 2026, unfinished.** This text is being completed. Its list of new findings has not yet been compared with the literature result by result, so an entry there is not a claim that nobody proved it before. It is newer than the version on Hexagon, [hexagon:2612.02921](https://hexagonmath.org/2612.02921), which stays as it is there, and it is not submitted for publication in this form.
 
 This state replaces the working version of 21 December 2026, which stays in [its own folder](../WORKING_VERSION_20261221/). The working version of 15 December 2026, with Chapters 1–5 and 12 and a reader's edition with passages from the Montpellier manuscripts, stays in [its folder](../WORKING_VERSION_20261215/); the writing runs' builds are in the other folders of `series/tomes/TOME_II_A/`.
 
@@ -30,6 +30,8 @@ This state replaces the working version of 21 December 2026, which stays in [its
   appeared, and say what differs: [2612.00027](https://hexagonmath.org/2612.00027) (coherent crystals and stratifications),
   [2611.01501](https://hexagonmath.org/2611.01501) (the crystalline Dieudonné functor over reduced schemes) and
   [2612.00023](https://hexagonmath.org/2612.00023) (the two Lubin-Tate lattices). The section New findings has a paragraph on the second, which it lacked.
+- **References to 2611.00125.** The compilation [2611.00125](https://hexagonmath.org/2611.00125) is cited by number and page: a statement of
+  Grothendieck's as his, with the place in the archive, and a result found there as proved there.
 - **Authorship.** The title page and the paragraph on authorship name Claude Opus 5.6 (Anthropic), at effort max and high, with what it did.
 - **A program** (`anc/ch16_sheaf_coefficients.py`, Python 3 with numpy, 45 seconds) tests Lemma 16.13 and Theorem 16.14 on six small simplicial
   sets over the fields with two and three elements.
