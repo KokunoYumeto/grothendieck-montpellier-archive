@@ -1,248 +1,23 @@
-\chapter{Universal algebra and topoi}\label{ch:categories-topoi}
+\chapter{Classifying topoi, accessible categories, and spaces}\label{ch:categories-topoi}
 
-This chapter is about notes on algebraic structures and topoi that Grothendieck made before \emph{Pursuing Stacks}. They are in cotes~161-1, 161-2, 161-3, 19, 97, and~123 \cite{GrothCote161-1,GrothCote161-2,GrothCote161-3,GrothCote19,GrothCote97,GrothCote123}. They contain drafts of theorems, examples, and questions in the margin, and they come back to a few problems.
+This chapter is about notes in cotes~161-1, 161-2, 161-3, 19, 97, and~123 \cite{GrothCote161-1,GrothCote161-2,GrothCote161-3,GrothCote19,GrothCote97,GrothCote123} that do not belong to the subjects of the preceding chapters. They contain drafts of theorems, examples, and questions in the margin.
 
-The first problem is what a kind of structure is. Many kinds of algebraic structure can be described by a small category \(R\) with finite limits. A structure of this kind in a category \(C\) is a functor \(R\to C\) that preserves finite limits, and for groups or rings one finds the usual notions. Can one recover \(R\) from the category of all these structures in sets? There are also structures that cannot be described by limits alone. In a field every element is zero or invertible, and to say this one needs a union. Such structures are classified by topoi, and he studies the topoi that belong to local rings, integral rings, and fields.
+The first subject continues Chapter~\ref{ch:vi1-structures}. There are kinds of structure that cannot be described by limits alone. In a field every element is zero or invertible, and to say this one needs a union. Such structures are classified by topoi, and he studies the topoi that belong to local rings, integral rings, and fields.
 
-The second problem is to enlarge a category in a universal way, so that certain diagrams have limits or colimits and certain functors extend. The third is which notions of topology have a meaning for topoi. Here we take up his notes on points and on spaces that are given by ordered sets; products and limits are the subject of Chapter~\ref{ch:vi1-limits}. All this is used later in the tome. A test category is studied through the topos of presheaves on it, and homotopy types are obtained by localizing categories.
+The second subject is the size of objects. In many categories every object is a filtered direct limit of small objects. What does a functor do with the small objects, if one changes the cardinal number that measures the size?
+
+The third is which notions of topology have a meaning for topoi. Here we take up his notes on points and on spaces that are given by ordered sets; products and limits are the subject of Chapter~\ref{ch:vi1-limits}. The last section is about single notes on constructible sheaves, on chains of adjoint functors, and on gradings.
 
 \subsection*{The results of the chapter}
 
 Much of what he writes is standard today, and we give short proofs with references. The following results answer his questions or correct the notes.
 \begin{enumerate}[label=\textup{(\arabic*)},leftmargin=2.2em]
-  \item \emph{Extension of functors.} Let \(C\) be a dense subcategory of a category \(E\) with colimits. He gives a condition for a functor on \(C\) to extend to a functor on \(E\) that preserves colimits. The condition is not sufficient, already for an ordered set \(E\) with five elements (Counterexample~\ref{ce:vi1-dense-kan-star}).
-  \item \emph{Exact envelopes.} His construction of a universal enlargement by transfinite induction works for three types of conditions, if they satisfy a compatibility condition that he states. Without the compatibility condition the enlargement need not exist (Theorem~\ref{thm:vi1-exact-envelope} and Remark~\ref{rem:vi1-scan10-open}).
-  \item \emph{Structures and their categories of models.} The category \(R\) is recovered from the category of structures in sets as the opposite of the category of its finitely presentable objects (Proposition~\ref{prop:vi1-models-generators}). This is the duality of Gabriel and Ulmer \cite[Korollar~7.11]{GabrielUlmer1971}.
   \item \emph{Fields.} He tries to single out the fields by the condition that every homomorphism \(\Z[t]\to C\) extends uniquely to \(\Z[t,t^{-1}]\times\Z\). The rings \(C\) with this property are the von Neumann regular rings, and a product of two fields is one of them. One has to require in addition that \(0\ne1\) and that \(0\) and~\(1\) are the only idempotents (Correction~\ref{corr:vi1-field-connectedness}).
   \item \emph{Accessible functors.} An accessible functor need not preserve the \(\pi\)-presentable objects for all large regular cardinals~\(\pi\). The functor \(X\mapsto X^{\mathbb N}\) on sets does not (Counterexample~\ref{ce:vi1-accessible-diagonal}). What is true is a theorem of Ad\'amek and Rosick\'y: every accessible functor preserves them for arbitrarily large regular cardinals \cite[Theorem~3.12, p.~20]{Vasey2019}.
+  \item \emph{Chains of adjoint functors.} He asks whether there is a chain of adjoint functors between topoi that is infinite in both directions and consists of functors that are not fully faithful. There is one (Proposition~\ref{prop:vi1-biinfinite-adjoints}).
 \end{enumerate}
 
-\section{Constructions on models and dense Kan extensions}\label{sec:extensions}
-
-Scans~14, 16, 18, and~20 of cote~161-1 (with scratch diagrams on scan~19) examine natural operations on models of a limit theory, exactness obstructions for contravariant extensions, and extending colimit-preserving functors off a dense subcategory \cite[cote~161-1, scans~14, 16, 18--20]{GrothCote161-1}.
-
-\begin{proposition}[Pointwise limits of constructions on a limit theory]\label{prop:vi1-constructions-limits}
-  Let \(\mathcal{L}_0\) (resp.\ \(\mathcal{L}\)) denote the 2-category of categories with finite (resp.\ all small) projective limits and limit-preserving functors, and let \(\tau \colon \mathcal{L}_0 \to \Cat\) (resp.\ \(\mathcal{L} \to \Cat\)) be the tautological 2-functor \(\tau(C) = C\).
-  For any 2-functor \(T \colon \mathcal{L}_0 \to \Cat\) (resp.\ \(T \colon \mathcal{L} \to \Cat\)), let \(\Gamma^T = \uHom(T, \tau)\) be the category of natural constructions \(u \colon T \to \tau\) (families \(u_C \colon T(C) \to C\) compatible with admissible base-change functors).
-  Then \(\Gamma^T\) admits all finite (resp.\ all small) projective limits, computed pointwise at each \((C, \xi)\) with \(\xi \in T(C)\), and for every \(C \in \Ob(\mathcal{L}_0)\) (resp.\ \(\Ob(\mathcal{L})\)) and \(\xi \in T(C)\), the evaluation functor \(\mathrm{ev}_{C,\xi} \colon \Gamma^T \to C\), \(u \mapsto u_C(\xi)\), preserves finite (resp.\ small) projective limits.
-\end{proposition}
-\sourcecredit{Grothendieck's construction-category note \cite[cote~161-1, scan~14]{GrothCote161-1}; for pointwise limits in functor categories, see Kelly \cite[\S 3.3, eq.~(3.14)]{Kelly1982}.}
-
-\begin{proof}
-  Let \(D \colon J \to \Gamma^T\) be a finite (resp.\ small) diagram of constructions.
-  For each \(C \in \Ob(\mathcal{L}_0)\) (resp.\ \(\Ob(\mathcal{L})\)) and \(\xi \in T(C)\), define \(L_C(\xi) = \lim_{j \in J} D(j)_C(\xi)\) in \(C\), which exists because \(C\) has all limits of shape~\(J\).
-  For any admissible base-change functor \(F \colon C \to C'\) in \(\mathcal{L}_0\) (resp.\ \(\mathcal{L}\)), \(F\) preserves limits of shape~\(J\), giving canonical isomorphisms
-  \[
-    F(L_C(\xi)) \cong \lim_{j \in J} F(D(j)_C(\xi)) \cong \lim_{j \in J} D(j)_{C'}(T(F)(\xi)) = L_{C'}(T(F)(\xi))
-  \]
-  compatible with composition of base-change functors and morphisms in \(T(C)\).
-  Thus \(L\) is a construction in \(\Gamma^T\), and the universal property of each pointwise limit \(L_C(\xi)\) exhibits \(L\) as the limit of \(D\) in \(\Gamma^T\) and makes every evaluation functor \(\mathrm{ev}_{C,\xi}\) preserve limits of shape~\(J\) (Kelly \cite[\S 3.3, (3.14)]{Kelly1982}).
-\end{proof}
-
-For example, when \(T(C)\) is the category of internal groups in \(C\), the forgetful construction \(G \mapsto G\), the square \(G \mapsto G \times G\), and the equalizer of the squaring map and the unit \(G \mapsto \{g \in G \mid g^2 = 1\}\) all lie in \(\Gamma^T\) (on \(\Z/6\Z\), they have cardinalities \(6\), \(36\), and \(2\)).
-A recent instance of a classifying topos for a structured-category theory is Hora's theorem on the classifying topos of elementary topoi \cite[Theorem~A]{Hora2026}: taking nondegenerate elementary topoi with chosen finite limits and power objects (with or without a chosen natural numbers object) and strict structure-preserving morphisms, the classifying topos \(\mathcal{M}\) is a presheaf topos on finitely presented nondegenerate models whose global shape is contractible, while its quasi-compact opens realize precisely the homotopy types of finite simplicial complexes and its arbitrary opens realize precisely the countable CW homotopy types.
-
-On \cite[cote~161-1, scan~16]{GrothCote161-1}, Grothendieck tests exactness in the two opposite directions for extensions from a small category \(C\): first proving that the limit-preserving contravariant extension \(\bar{\varphi} \colon \Fun(C, \Set)^{\op} \to \Set\) of a right exact functor \(\varphi \colon C \to \Set\) never preserves finite colimits, and second isolating the dual topos-recognition criterion for left exact extensions \(\widehat{C} \to E\).
-
-\begin{counterexample}[Finite colimits under contravariant extensions]\label{ce:vi1-colimit-obstruction}
-  Let \(C\) be a small category admitting finite colimits (in particular an initial object \(\emptyset_C\)), let \(\varphi \colon C \to \Set\) be a functor preserving finite colimits, and let
-  \[
-    \bar{\varphi} \colon \Fun(C, \Set)^{\op} \longrightarrow \Set, \qquad \bar{\varphi}(\psi) = \Hom_{\Fun(C, \Set)}(\psi, \varphi)
-  \]
-  be its unique extension along the covariant Yoneda embedding \(C \hookrightarrow \Fun(C, \Set)^{\op}\) that preserves all small limits.
-  Then \(\bar{\varphi}\) never preserves finite colimits (equivalently, never carries finite limits in \(\Fun(C, \Set)\) to finite colimits in \(\Set\)).
-\end{counterexample}
-\sourcecredit{Grothendieck's exactness obstruction \cite[cote~161-1, scan~16]{GrothCote161-1}.}
-
-\begin{proof}
-  Suppose for contradiction that \(\bar{\varphi}\) preserves finite colimits.
-  In any category with pullbacks, a morphism \(m \colon \psi \to \psi'\) is a monomorphism if and only if the square with both projections \(\id_{\psi} \colon \psi \to \psi\) over \(m\) is a pullback; viewed in \(\Fun(C, \Set)^{\op}\), this is a pushout.
-  Applying \(\bar{\varphi}\) must yield a pushout in \(\Set\), which means that the codiagonal \(\bar{\varphi}(\psi) \amalg_{\bar{\varphi}(\psi')} \bar{\varphi}(\psi) \to \bar{\varphi}(\psi)\) is bijective, i.e.\ \(\bar{\varphi}(m) \colon \Hom(\psi', \varphi) \to \Hom(\psi, \varphi)\) is surjective.
-  In other words, \(\varphi\) must be injective with respect to all monomorphisms in \(\Fun(C, \Set)\).
-  Take \(\psi = \varphi\), let \(\rho \colon C \to \Set\) be the constant functor with value a singleton \(\{*\}\), and consider the monic coproduct inclusion \(\iota \colon \varphi \hookrightarrow \varphi \amalg \rho\).
-  Surjectivity of \(\bar{\varphi}(\iota)\) produces a retraction \(r \colon \varphi \amalg \rho \to \varphi\) with \(r \circ \iota = \id_{\varphi}\), whose restriction to \(\rho\) gives a natural transformation \(\rho \to \varphi\).
-  Evaluating at the initial object \(\emptyset_C \in \Ob(C)\) gives a function \(\{*\} = \rho(\emptyset_C) \to \varphi(\emptyset_C)\).
-  Because \(\varphi\) preserves finite colimits, \(\varphi(\emptyset_C) = \emptyset\), a contradiction.
-\end{proof}
-
-\begin{proposition}[Topos recognition via left exact dense realization]\label{prop:vi1-topos-recognition}
-  Let \(C\) be a small category with finite limits, let \(E\) be a category with finite limits and all small colimits, let \(\varphi \colon C \to E\) be a left exact functor, and let \(\bar{\varphi} \colon \widehat{C} \to E\) be its colimit-preserving left Kan extension along the Yoneda embedding \(h \colon C \hookrightarrow \widehat{C}\).
-  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
-    \item If \(E = \Set^{\op}\) and \(C\) is nonempty, then \(\bar{\varphi}\) is never left exact.
-    \item If \(E\) is a Grothendieck topos, then \(\bar{\varphi}\) is left exact.
-    \item Conversely, if \(\varphi \colon C \to E\) is dense (strictly generating) and \(\bar{\varphi}\) is left exact, then \(E\) is a Grothendieck topos (equivalent to a left exact reflective subcategory of \(\widehat{C}\)).
-  \end{enumerate}
-\end{proposition}
-\sourcecredit{Grothendieck's dual exactness question and topos converse \cite[cote~161-1, scan~16]{GrothCote161-1}; for~\textup{(b)}, see SGA~4, Expos\'e~IV, Proposition~4.9.4 \cite{SGA4}.}
-
-\begin{proof}
-  Part~\textup{(a)} is the exact dual of Counterexample~\ref{ce:vi1-colimit-obstruction}, applied to \(\varphi^{\op} \colon C^{\op} \to \Set\).
-  Part~\textup{(b)} is Diaconescu's theorem for a finite-limit site \cite[Expos\'e~IV, Proposition~4.9.4]{SGA4} (proved directly in Proposition~\ref{prop:vi1-classifying-topos}\textup{(a)} below).
-  For~\textup{(c)}, \(\bar{\varphi}\) is left adjoint to the nerve functor \(N_{\varphi} \colon E \to \widehat{C}\), \(N_{\varphi}(X)(c) = \Hom_E(\varphi(c), X)\) (Proposition~\ref{prop:vi1-dense-kan}\textup{(c)} below).
-  By Kelly \cite[Theorem~5.1]{Kelly1982}, density of \(\varphi\) is equivalent to full faithfulness of \(N_{\varphi}\).
-  Hence \(N_{\varphi}\) identifies \(E\) with a reflective full subcategory of \(\widehat{C}\) whose reflector \(\bar{\varphi}\) preserves finite limits; by Giraud's theorem \cite[Expos\'e~IV, Th\'eor\`eme~1.2]{SGA4}, every left exact reflective subcategory of a presheaf topos \(\widehat{C}\) is a Grothendieck topos.
-\end{proof}
-
-\begin{proposition}[Dense left Kan extension of colimit-preserving functors]\label{prop:vi1-dense-kan}
-  Let \(C\) be a small category, let \(E\) be a cocomplete category equipped with a functor \(i \colon C \to E\), and let \(F\) be a cocomplete category.
-  For any functor \(u \colon C \to F\), define its pointwise left Kan extension \(\beta(u) \colon E \to F\) by
-  \[
-    \beta(u)(X) = \colim_{(c, f) \in C/X} u(c) \qquad (X \in \Ob(E)),
-  \]
-  and let \(\alpha \colon \uHom'(E, F) \to \uHom(C, F)\) be precomposition with \(i\), where \(\uHom'(E, F)\) denotes the full subcategory of functors preserving small colimits.
-  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
-    \item Suppose \(i \colon C \to E\) is \emph{dense} (strictly generating), meaning that for every \(X \in \Ob(E)\) the canonical cocone
-      \[
-        \colim_{(c,f) \in C/X} i(c) \longrightarrow X
-      \]
-      is an isomorphism.
-      Then \(\alpha \colon \uHom'(E, F) \to \uHom(C, F)\) is fully faithful, and for every \(G \in \uHom'(E, F)\) one has a canonical isomorphism \(\beta(\alpha(G)) \xrightarrow{\sim} G\).
-    \item Under the hypothesis of~\textup{(a)}, a functor \(u \colon C \to F\) lies in the essential image of \(\alpha\) if and only if \(\beta(u) \colon E \to F\) preserves small colimits and the canonical morphism \(u(c) \to \beta(u)(i(c))\) is an isomorphism for every \(c \in \Ob(C)\) (automatically true when \(i\) is fully faithful).
-    \item When \(E = \widehat{C} = \uHom(C^{\op}, \Set)\) and \(i = h \colon C \hookrightarrow \widehat{C}\) is the Yoneda embedding, \(h\) is dense, \(\beta(u)\) preserves all small colimits for every \(u \colon C \to F\), and \(\alpha \colon \uHom'(\widehat{C}, F) \xrightarrow{\sim} \uHom(C, F)\) is an equivalence of categories.
-  \end{enumerate}
-\end{proposition}
-\sourcecredit{Grothendieck's Kan-extension notes \cite[cote~161-1, scans~18, 20]{GrothCote161-1}; see Kelly \cite[\S 4.1, (4.27); \S 5.1, Theorem~5.1, (5.4)]{Kelly1982}.}
-
-\begin{proof}
-  For any \(G \in \uHom'(E, F)\) and \(X \in \Ob(E)\), density of \(i\) and colimit preservation of \(G\) yield natural isomorphisms
-  \[
-    \beta(\alpha(G))(X) = \colim_{(c,f) \in C/X} G(i(c)) \xrightarrow{\;\sim\;} G\Bigl(\colim_{(c,f) \in C/X} i(c)\Bigr) \xrightarrow{\;\sim\;} G(X).
-  \]
-  Hence \(\beta \circ \alpha \cong \id_{\uHom'(E,F)}\), which makes \(\alpha\) faithful.
-  For any natural transformation \(\theta \colon \alpha(G_1) \to \alpha(G_2)\), functoriality of the colimit produces \(\beta(\theta) \colon G_1 \cong \beta(\alpha(G_1)) \to \beta(\alpha(G_2)) \cong G_2\) whose restriction along \(i\) recovers \(\theta\) via the cocone leg at \((c, \id_{i(c)}) \in C/i(c)\); thus \(\alpha\) is full, establishing~\textup{(a)}.
-  For~\textup{(b)}, if \(u \cong \alpha(G)\) with \(G \in \uHom'(E, F)\), then \(\beta(u) \cong \beta(\alpha(G)) \cong G\) preserves small colimits and \(u(c) \cong G(i(c)) \cong \beta(u)(i(c))\); conversely, if \(\beta(u) \in \uHom'(E, F)\) and \(u \xrightarrow{\sim} \beta(u) \circ i = \alpha(\beta(u))\), then \(u\) lies in the essential image of~\(\alpha\).
-
-  For~\textup{(c)}, in \(E = \widehat{C}\), every presheaf \(P\) satisfies \(P \cong \colim_{(c, x) \in C/P} h_c\) (at any \(d \in \Ob(C)\), a representative \((x \in P(c),\, g \colon d \to c)\) is identified in the colimit with \((P(g)(x), \id_d)\)), so \(h\) is dense.
-  For any \(u \colon C \to F\), define \(R_u \colon F \to \widehat{C}\) by \(R_u(Y)(c) = \Hom_F(u(c), Y)\).
-  Then naturally in \(P \in \Ob(\widehat{C})\) and \(Y \in \Ob(F)\),
-  \begin{align*}
-    \Hom_F(\beta(u)(P), Y)
-      &= \Hom_F\Bigl(\colim_{(c, x) \in C/P} u(c), Y\Bigr)
-       \cong \lim_{(c, x) \in (C/P)^{\op}} \Hom_F(u(c), Y) \\
-      &\cong \Hom_{\widehat{C}}\Bigl(\colim_{(c, x) \in C/P} h_c, R_u(Y)\Bigr)
-       \cong \Hom_{\widehat{C}}(P, R_u(Y)),
-  \end{align*}
-  so \(\beta(u) \dashv R_u\).
-  Being a left adjoint, \(\beta(u)\) preserves all small colimits, and because \((c_0, \id_{h_{c_0}})\) is terminal in \(C/h_{c_0}\), we have \(\beta(u)(h_{c_0}) \cong u(c_0)\) canonically.
-  Thus \(\beta\) is quasi-inverse to \(\alpha\).
-\end{proof}
-
-On scans~18 and~20 of cote~161-1, Grothendieck introduces the necessary condition~\((*)\) on a functor \(u \colon C \to F\) from a full dense subcategory \(i \colon C \hookrightarrow E\): for every small diagram \((X_k)_{k \in I}\) in \(C\) whose colimit in \(E\) happens to lie in \(C\), say \(Y \in \Ob(C)\), the canonical map \(\colim_{k \in I} u(X_k) \to u(Y)\) is an isomorphism (scan~18 writes \(\varprojlim_i\) by a slip of the pen for \(\varinjlim_i\)).
-On scan~20 he asks whether condition~\((*)\) suffices for \(\beta(u)\) to preserve all small colimits (making \(\alpha \colon \uHom'(E, F) \to \uHom_*(C, F)\) an equivalence), reducing this to whether \(I \to C/Y\) is final for every small diagram \(I \to C\) with colimit \(Y\) in \(E\), and asserting at the bottom of scan~20 that finality holds whenever \(C\) is closed under finite colimits in \(E\).
-Both the sufficiency of~\((*)\) and the general finality claim fail.
-
-\begin{counterexample}[Condition \((*)\) for cocontinuous extensions and finality of \(I \to C/Y\)]\label{ce:vi1-dense-kan-star}
-  \leavevmode
-  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
-    \item Let \(E = M_3 = \{0, x, y, z, 1\}\) be the five-element diamond lattice (with \(0 < x, y, z < 1\) and \(x, y, z\) pairwise incomparable, viewed as a cocomplete poset category), let \(C = \{x, y, z\} \subset E\) be the full discrete subcategory, and let \(F = \{0 < 1\}\).
-      Then \(C \hookrightarrow E\) is dense, and the functor \(u \colon C \to F\) with \(u(x) = u(y) = 0\) and \(u(z) = 1\) satisfies condition~\((*)\), yet its left Kan extension \(\beta(u) \colon E \to F\) fails to preserve the binary join \(x \vee y = 1\).
-    \item Let \(E = \Set\) and \(C = \FinSet \subset \Set\) (which is dense and closed under all finite colimits in \(\Set\)).
-      Writing \(Y = \mathbb{N} = \coprod_{n \in \mathbb{N}} \{n\}\) as a colimit over the discrete category \(I = \mathbb{N}\), the induced functor \(J \colon I \to \FinSet/\mathbb{N}\) is not final.
-  \end{enumerate}
-\end{counterexample}
-\sourcecredit{Answers negatively Grothendieck's question on condition~\((*)\) and corrects the finality remark in \cite[cote~161-1, scans~18, 20]{GrothCote161-1}.}
-
-\begin{proof}
-  For~\textup{(a)}, check density of \(C = \{x, y, z\}\) in \(M_3\): the slice categories are \(C/0 = \emptyset\) (with join~\(0\)), \(C/w = \{w\}\) (with join~\(w\)) for each \(w \in \{x, y, z\}\), and \(C/1 = \{x, y, z\}\) (with join \(x \vee y \vee z = 1\)).
-  Hence \(C \hookrightarrow M_3\) is dense.
-  Any diagram in the discrete subcategory \(C\) takes values in a subset \(S \subseteq \{x, y, z\}\); its join in \(M_3\) is \(0 \notin C\) if \(S = \emptyset\), \(1 \notin C\) if \(|S| \ge 2\), and \(w \in C\) only when \(S = \{w\}\) is a singleton, in which case the diagram is constant and trivially preserved by \(u\).
-  Thus \(u\) satisfies~\((*)\).
-  However, \(\beta(u)(x) = 0\), \(\beta(u)(y) = 0\), and \(\beta(u)(1) = \sup_{c \in C/1} u(c) = \max(0, 0, 1) = 1\), so \(\beta(u)(x) \vee \beta(u)(y) = 0 \neq 1 = \beta(u)(x \vee y)\).
-
-  For~\textup{(b)}, consider the object \(a = (\{0, 1\} \hookrightarrow \mathbb{N})\) of \(\FinSet/\mathbb{N}\).
-  A morphism in \(\FinSet/\mathbb{N}\) from \(a\) to \(J(n) = (\{n\} \hookrightarrow \mathbb{N})\) would be a function \(\{0, 1\} \to \{n\}\) commuting with the inclusions into \(\mathbb{N}\), which cannot exist because \(0 \neq 1\).
-  Hence the comma category \(a / J\) is empty, so \(J\) is not final.
-  (By contrast, when \(I\) is \emph{filtered} and \(C\) consists of finitely presentable objects closed under finite colimits in \(E\), as in \(\Set \simeq \Ind(\FinSet)\), \(I \to C/Y\) is final and every finite-colimit-preserving functor \(C \to F\) does extend uniquely to \(\uHom'(E, F)\).)
-\end{proof}
-
-\section{Exact envelopes, classifying topoi, and universal algebra}\label{sec:exact-envelopes}
-
-Cote~161-2 opens with a transfinite construction of free exact completions (\emph{enveloppes exactes}) for mixed limit--colimit sketches, proceeds to classifying topoi for algebraic and geometric theories, analyzes Beck comonadic descent, and develops the duality between limit theories and their categories of models \cite{GrothCote161-2}.
-
-\begin{theorem}[Transfinite construction of exact envelopes]\label{thm:vi1-exact-envelope}
-  Fix a Grothendieck universe \(\mathcal{U}\).
-  Let \(\sigma\) be a small set of pairs \((S, \lambda)\) where \(S\) is a small category and \(\lambda = (\lambda', \lambda'')\) is a small set of projective cones \(\lambda'\) and inductive cocones \(\lambda''\) in \(S\).
-  Let \(\rho = \rho_0 \amalg \rho_1 \amalg \rho_2\) be a small set of exactness data \((R_1, \delta_1, R_2, \delta_2, \varphi)\) (partitioned into three tiers), where \(R_1\) and \(R_2\) are small categories equipped with small sets \(\delta_1, \delta_2\) of cones and cocones and \(\varphi \colon R_1 \to R_2\) is a functor carrying \(\delta_1\) into \(\delta_2\).
-  Assume Grothendieck's compatibility condition~\textup{(B)} \cite[cote~161-2, scan~27]{GrothCote161-2}: for every datum \((R_1, \delta_1, R_2, \delta_2, \varphi) \in \rho\) and \(j = 1, 2\), the base diagram of every cone or cocone in \(\delta_j\) is of the form \(u \circ D\), where \(D\) is the base of a cone or cocone in \(\lambda\) for some \((S, \lambda) \in \sigma\) and \(u \colon S \to R_j\) is a functor (in particular this holds whenever \((R_j, \delta_j) \in \sigma\)).
-  Let \(\Delta = \Delta_{\sigma,\rho} \subset \Cat\) be the sub-2-category whose objects are categories \(E\) such that:
-  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
-    \item every diagram \(u \circ D\) (for \((S,\lambda) \in \sigma\), \(D\) the base of a cone or cocone in \(\lambda\), and \(u \colon S \to E\)) admits a limit or colimit in \(E\); and
-    \item for every \((R_1, \delta_1, R_2, \delta_2, \varphi) \in \rho\), the restriction functor
-      \[
-        \varphi^* \colon \uHom_{\delta_2}(R_2, E) \longrightarrow \uHom_{\delta_1}(R_1, E)
-      \]
-      from \(\delta_2\)-exact functors to \(\delta_1\)-exact functors is faithful if the datum lies in \(\rho_0\), fully faithful if it lies in \(\rho_1\), and an equivalence of categories if it lies in \(\rho_2\);
-  \end{enumerate}
-  and whose 1-morphisms are functors preserving all limits and colimits of the types specified by \(\sigma\) (which by condition~\textup{(B)} automatically preserve the cones and cocones of \(\delta_1\) and \(\delta_2\)).
-  Then for every essentially small category \(C\) equipped with a small set \(d = (d', d'')\) of projective and inductive cones indexed by small categories, there exists an essentially small category \(C' \in \Ob(\Delta)\) and a \(d\)-exact functor \(i \colon C \to C'\) which is 2-universal: for every \(E \in \Ob(\Delta)\), precomposition with \(i\) induces an equivalence
-  \begin{equation}\label{eq:vi1-exact-envelope}
-    \uHom_{\Delta, i(d)}(C', E) \xrightarrow{\;\sim\;} \uHom_{\Cat, d}(C, E).
-  \end{equation}
-\end{theorem}
-\sourcecredit{Statement on \cite[cote~161-2, scan~27]{GrothCote161-2} (with the three tiers on scans~7 and~29) and proof on \cite[cote~161-2, scans~28--31]{GrothCote161-2}; compare Kelly \cite[Theorem~10.2, p.~40]{Kelly1982Finite}, \cite[Theorem~5.35, pp.~99--100]{Kelly1982}, and Tendas \cite[Theorems~3.13--3.14, pp.~11--12 (preprint)]{Tendas2024}.}
-
-\begin{proof}
-  \textit{Outline of the proof.} Grothendieck repairs missing limits, missing mediating arrows, and non-unique mediators in six explicit elementary operations (\(\rho_1, \rho_2, \rho_3\) for projective cones and \(\sigma_1, \sigma_2, \sigma_3\) for inductive cocones), together with the corresponding operations for the three tiers \(\rho_0, \rho_1, \rho_2\) (working with cones \emph{isomorphic} to designated cones, ``mod isom de c\^ones'' on scan~31), iterating them transfinitely up to a regular cardinal \(\pi\) exceeding the sizes of all indexing diagrams in \(\sigma\), \(\rho\), and \(d\).
-  Condition~\textup{(B)} ensures that every \(\delta_1\)- or \(\delta_2\)-exact functor into the colimit \(C_{\pi}\) sends \(\delta_1\) or \(\delta_2\) into cones isomorphic to designated cones in \(d_{\pi}\), hence factors through an earlier stage.
-
-  Set \((C_0, d_0) = (C, d)\).
-  For any pair \((C_{\alpha}, d_{\alpha})\), let \(\bar{d}_{\alpha}\) denote the class of cones and cocones in \(C_{\alpha}\) that are isomorphic (over the same base diagram) to a cone or cocone in \(d_{\alpha}\); notice that a \(d_{\alpha}\)-exact functor \(C_{\alpha} \to E\) is automatically \(\bar{d}_{\alpha}\)-exact.
-  Given an essentially small pair \((C_{\alpha}, d_{\alpha})\), form \((C_{\alpha+1}, d_{\alpha+1})\) via the composite step \(K\) (with canonical functor \(\tau_{\alpha} \colon C_{\alpha} \to C_{\alpha+1}\)):
-  \begin{enumerate}[leftmargin=2.2em]
-    \item \emph{Cone/cocone and lift adjunction (\(\rho_1, \sigma_1\), and tier \(\rho_2\)).} For each \((S, \lambda) \in \sigma\), each functor \(u \colon S \to C_{\alpha}\), and each cone diagram \(D\) in \(u(\lambda')\) (resp.\ cocone diagram in \(u(\lambda'')\)), formally adjoin a new vertex object \(v_D\) with cone projections \(v_D \to D(k)\) (resp.\ cocone injections \(D(k) \to v_D\)) subject to the commutativity relations of a cone over \(D\), and add this new cone to \(d_{\alpha+1}\).
-      Likewise, for each datum \((R_1, \delta_1, R_2, \delta_2, \varphi) \in \rho_2\) and each functor \(u_1 \colon R_1 \to C_{\alpha}\) carrying \(\delta_1\) into \(\bar{d}_{\alpha}\), form the 2-pushout \(C_{\alpha} \amalg_{R_1}^{(2)} R_2\) along \(\varphi \colon R_1 \to R_2\) (adjoining a copy of \(R_2\) together with formal natural isomorphisms \(\theta_r \colon \varphi(r) \xrightarrow{\sim} u_1(r)\) for \(r \in \Ob(R_1)\)) and add the image of \(\delta_2\) to \(d_{\alpha+1}\).
-    \item \emph{Mediator and morphism-lift adjunction (\(\rho_2, \sigma_2\), and tiers \(\rho_1 \amalg \rho_2\)).} For every designated cone \(c = (v \to D(k)) \in d'_{\alpha}\) (and dually for \(d''_{\alpha}\)) and every competing cone \(c_1 = (w \to D(k))\) in the current category, formally adjoin a mediating morphism \(m_{c_1} \colon w \to v\) satisfying the triangle equations with the projections of \(c\) and \(c_1\).
-      Likewise, for each datum \((R_1, \delta_1, R_2, \delta_2, \varphi) \in \rho_1 \amalg \rho_2\), each pair of functors \(v, w \colon R_2 \to C_{\alpha}\) sending \(\delta_2\) into \(\bar{d}_{\alpha}\), and each natural transformation \(\eta \colon v \circ \varphi \to w \circ \varphi\), formally adjoin a natural transformation \(\tilde{\eta} \colon v \to w\) subject to \(\tilde{\eta}\varphi = \eta\).
-    \item \emph{Uniqueness quotient (\(\rho_3, \sigma_3\), and all tiers \(\rho_0 \amalg \rho_1 \amalg \rho_2\)).} For every designated cone \(c \in d'_{\alpha}\) and every parallel pair of mediating arrows \(f, g \colon w \rightrightarrows v\) making all cone triangles commute (and dually for \(d''_{\alpha}\)), impose the relation \(f = g\) by passing to the quotient category modulo the generated congruence.
-      Likewise, for each datum \((R_1, \delta_1, R_2, \delta_2, \varphi) \in \rho_0 \amalg \rho_1 \amalg \rho_2\) and each pair of natural transformations \(\tilde{\eta}, \tilde{\eta}' \colon v \rightrightarrows w\) between functors \(R_2 \to C_{\alpha}\) sending \(\delta_2\) into \(\bar{d}_{\alpha}\) that satisfy \(\tilde{\eta}\varphi = \tilde{\eta}'\varphi\), impose the congruence \(\tilde{\eta} = \tilde{\eta}'\).
-  \end{enumerate}
-  Each elementary step preserves essential smallness (choosing one representative in each isomorphism class of cones in \(\bar{d}_{\alpha}\) over a given base, or keeping the set of cones in \(\bar{d}_{\alpha}\) small since \(C_{\alpha}\) is essentially small and \(\delta_1, \delta_2\) are small) and induces an equivalence \(\uHom_{d_{\alpha+1}}(C_{\alpha+1}, E) \xrightarrow{\sim} \uHom_{d_{\alpha}}(C_{\alpha}, E)\) for every \(E \in \Ob(\Delta)\):
-  for cone steps, any \(d_{\alpha}\)-exact functor \(F \colon C_{\alpha} \to E\) sends the diagrams in \(u(\lambda)\) to diagrams admitting limits or colimits in \(E\), uniquely determines the images of the adjoined mediating arrows by the universal property of limits or colimits in \(E\), and automatically equalizes parallel mediators;
-  for each 2-pushout step along a datum in \(\rho_2\), the functor category \(\uHom_{d_{\alpha+1}}(C_{\alpha} \amalg_{R_1}^{(2)} R_2, E)\) is the 2-fiber product
-  \[
-    \uHom_{d_{\alpha}}(C_{\alpha}, E) \times_{\uHom_{\delta_1}(R_1, E)}^{(2)} \uHom_{\delta_2}(R_2, E),
-  \]
-  whose projection to \(\uHom_{d_{\alpha}}(C_{\alpha}, E)\) is an equivalence because \(\varphi^* \colon \uHom_{\delta_2}(R_2, E) \to \uHom_{\delta_1}(R_1, E)\) is an equivalence;
-  for each morphism-lift step in \(\rho_1 \amalg \rho_2\), full faithfulness of \(\varphi^*\) on \(E\) ensures that every \(d_{\alpha}\)-exact functor \(F \colon C_{\alpha} \to E\) sends each \(\eta \colon v\varphi \to w\varphi\) to a unique natural transformation \(\widetilde{F(\eta)} \colon Fv \to Fw\), automatically compatible with natural transformations \(F \to F'\) by faithfulness of \(\varphi^*\);
-  and for each quotient step in \(\rho_0 \amalg \rho_1 \amalg \rho_2\), faithfulness of \(\varphi^*\) on \(E\) ensures that every \(d_{\alpha}\)-exact functor \(F \colon C_{\alpha} \to E\) automatically equalizes \(F(\tilde{\eta})\) and \(F(\tilde{\eta}')\) whenever \(F(\tilde{\eta})\varphi = F(\tilde{\eta}')\varphi\).
-
-  At limit ordinals \(\beta\), set \(C_{\beta} = \colim_{\alpha < \beta} C_{\alpha}\) (filtered colimit of small categories) and \(d_{\beta} = \bigcup_{\alpha < \beta} \tau_{\beta,\alpha}(d_{\alpha})\); transfinite induction shows that \(\uHom_{d_{\beta}}(C_{\beta}, E) \xrightarrow{\sim} \uHom_d(C, E)\) remains an equivalence for all \(\beta\).
-  Choose a regular cardinal \(\pi \in \mathcal{U}\) strictly larger than the cardinalities of \(\Fl(S)\), \(\Fl(R_1)\), \(\Fl(R_2)\), \(\delta_1\), and \(\delta_2\) for all \((S,\lambda) \in \sigma\) and \((R_1, \delta_1, R_2, \delta_2, \varphi) \in \rho\), and larger than the sizes of all diagram shapes occurring in \(\sigma, \rho, d\).
-  Set \(C' = C_{\pi}\) and \(i = \tau_{\pi,0} \colon C \to C_{\pi}\).
-  Because \(\pi\) is regular and exceeds the size of every diagram in \(\sigma\), every functor \(u \colon S \to C_{\pi}\) factors through some \(C_{\alpha}\) with \(\alpha < \pi\), acquires a cone in \(d_{\alpha+1}\) at stage \(\alpha+1\), every competing cone factors through some \(\beta < \pi\) and acquires a mediator at stage \(\beta+1\), and any two parallel mediators are equalized at some \(\gamma + 1 < \pi\).
-  Hence every cone in \(d_{\pi}\) is a genuine limit or colimit cone in \(C_{\pi}\), and every diagram of a type in \(\sigma\) in \(C_{\pi}\) admits a designated limit or colimit cone in \(d_{\pi}\).
-
-  To verify~\textup{(b)} for \(C_{\pi}\), let \((R_1, \delta_1, R_2, \delta_2, \varphi) \in \rho\) and let \(u_1 \colon R_1 \to C_{\pi}\) be any \(\delta_1\)-exact functor (for a datum in \(\rho_2\)).
-  By condition~\textup{(B)}, the base of the image \(u_1(c)\) of each cone \(c \in \delta_1\) is of a type in \(\sigma\), so it admits a designated limit or colimit cone in \(d_{\pi}\).
-  Because \(u_1(c)\) is also a limit or colimit cone over the same base, it is isomorphic to the designated cone in \(d_{\pi}\).
-  Since \(R_1\) and \(\delta_1\) have cardinality strictly less than the regular cardinal \(\pi\), the functor \(u_1\), the designated cones in \(d_{\pi}\), the cone isomorphisms, and their inverses all exist at some single stage \(\alpha < \pi\); hence \(u_1\) factors through \(C_{\alpha}\) and carries \(\delta_1\) into \(\bar{d}_{\alpha}\), so step~\textup{(1)} at stage \(\alpha + 1\) produces a \(\delta_2\)-exact lift \(R_2 \to C_{\alpha+1} \to C_{\pi}\) whose restriction along \(\varphi\) is isomorphic to \(u_1\).
-  By the same argument using condition~\textup{(B)}, any two \(\delta_2\)-exact functors \(v, w \colon R_2 \rightrightarrows C_{\pi}\) factor through some stage \(\alpha < \pi\) carrying \(\delta_2\) into \(\bar{d}_{\alpha}\): for data in \(\rho_1 \amalg \rho_2\), every natural transformation \(\eta \colon v\varphi \to w\varphi\) factors through a stage \(\beta \ge \alpha\) and lifts at stage \(\beta + 1\); and for data in \(\rho_0 \amalg \rho_1 \amalg \rho_2\), any two natural transformations \(\tilde{\eta}, \tilde{\eta}' \colon v \rightrightarrows w\) with \(\tilde{\eta}\varphi = \tilde{\eta}'\varphi\) are equalized at some stage \(\gamma + 1 < \pi\).
-  Thus \(C_{\pi} \in \Ob(\Delta)\) and \(i\) is \(d\)-exact.
-
-  Finally, we verify that \(\uHom_{d_{\pi}}(C_{\pi}, E) = \uHom_{\Delta, i(d)}(C_{\pi}, E)\) for every \(E \in \Ob(\Delta)\).
-  Every cone of \(d_{\pi}\) that does not come from \(d\) has, by condition~\textup{(B)}, a base of a type in \(\sigma\) and is a limit or colimit cone in \(C_{\pi}\), so any morphism in \(\uHom_{\Delta, i(d)}(C_{\pi}, E)\) preserves all cones of \(d_{\pi}\); conversely, every limit or colimit cone of a type in \(\sigma\) in \(C_{\pi}\) is isomorphic to a designated cone of \(d_{\pi}\), so any \(d_{\pi}\)-exact functor \(C_{\pi} \to E\) preserves all limits and colimits of the types in \(\sigma\) and thus lies in \(\uHom_{\Delta, i(d)}(C_{\pi}, E)\).
-  Therefore~\eqref{eq:vi1-exact-envelope} holds.
-\end{proof}
-
-For example, specifying a kernel pair for \(f \colon X \to Y\) requires the pullback of the repeated cospan \(X \xrightarrow{f} Y \xleftarrow{f} X\); for \(f \colon \{0,1,2\} \to \{s,t\}\) sending \(0,1 \mapsto s\) and \(2 \mapsto t\), the kernel pair has five elements \((0,0),(0,1),(1,0),(1,1),(2,2)\), and step~\(\rho_1\) adjoins the vertex, \(\rho_2\) adjoins the unique fiberwise pairing arrow from every competing cone, and \(\rho_3\) enforces uniqueness.
-
-\begin{remark}[Necessity of condition~\textup{(B)}, bounded generation, and algebraicity]\label{rem:vi1-scan10-open}
-  On \cite[cote~161-2, scans~7, 10--15, 27--31]{GrothCote161-2}, Grothendieck classifies exactness obligations for a functor \(\varphi \colon R_1 \to R_2\) into the three tiers \(\rho_0, \rho_1, \rho_2\) of Theorem~\ref{thm:vi1-exact-envelope} (all three are constructed by Theorem~\ref{thm:vi1-exact-envelope} under condition~\textup{(B)}, completing the scan~7 theorem left unfinished on scan~10; without uniqueness of lifts, even for \(R_1 = \emptyset\), \(R_2 = \{*\}\), and \(\sigma = \emptyset\), where \(\Delta\) consists of all nonempty categories, the equivalence~\eqref{eq:vi1-exact-envelope} fails).
-  Condition~\textup{(B)} in Theorem~\ref{thm:vi1-exact-envelope} cannot be dropped: a cone in \(C_{\pi}\) can be a limit cone without being isomorphic to a designated one.
-  Take \(\sigma = \emptyset\) and a single datum in \(\rho_2\) with \(R_1 = R_2 = \{a \leftarrow v \to b\}\), \(\varphi = \id\), \(\delta_1\) consisting of the projective cone \(v \to (a, b)\), and \(\delta_2\) consisting of this cone together with the inductive cocone making \(v\) initial.
-  Then \(\varphi^*\) is always fully faithful, and it is an equivalence on \(E\) if and only if every binary product that exists in \(E\) is an initial object of \(E\).
-  Take \(C = [1] = \{0 \to 1\}\) and \(d = \emptyset\), and suppose an envelope \(i \colon C \to C'\) existed.
-  For any nontrivial finite group \(G \neq 1\) and any category \(D\), the category \(D \times BG\) has no binary product (for a cone with vertex \(v\) and projections \((p, g), (q, h)\), the map \((k, \gamma) \mapsto ((pk, g\gamma), (qk, h\gamma))\) misses pairs because the second components are not independent), so \(D \times BG \in \Ob(\Delta)\).
-  Since \(\sigma = \emptyset\), every functor \(C' \to D \times BG\) is a morphism of \(\Delta\), and composition with \(i\) induces an equivalence
-  \[
-    \uHom(C', D) \times \uHom(C', BG) \xrightarrow{\;\sim\;} \uHom([1], D) \times \uHom([1], BG).
-  \]
-  (The same is true if the morphisms of \(\Delta\) are also required to preserve the cones of \(\delta_1\) and \(\delta_2\). For \(D \neq \emptyset\) there is a functor \([1] \to D \times BG\), hence a morphism \(C' \to D \times BG\) of \(\Delta\). It preserves binary products, and \(D \times BG\) has none, so \(C'\) has none either, and the condition on the functors \(C' \to D \times BG\) is empty.)
-  All four categories are nonempty, so \(\uHom(C', D) \to \uHom([1], D)\) is an equivalence for every \(D\), forcing \(i\) to be an equivalence by Yoneda and hence \([1] \in \Ob(\Delta)\).
-  Yet in \([1]\) the product of \(1\) with itself is \(1\), which is not initial, a contradiction.
-
-  For the mixed doctrine of finite limits and all small colimits (without exactness laws), recent work \cite[Theorems~1.1 and~2.1, pp.~2--3]{Joint2026LimitsColimits} (answering Questions~8.1 and~8.2 of \cite[p.~12]{Hua2026ProblemThree}, which come from the ``problem three'' of Grothendieck's Buffalo lectures of 1973, see \cite[Problem~7, pp.~3--4]{Hua2026Buffalo}) establishes that algebraicity and bounded ordinal generation are independent: in the free envelope of one object, saturation increases strictly at every small successor ordinal so no small family generates it in a small ordinal number of steps (yet it is algebraic in Grothendieck's sense and arises by Theorem~2.1 as a single localization of a free envelope at a small set of cone/cocone comparisons), whereas \(\Set^{\op}\) is not algebraic yet is generated in two steps from \(\{0,1\}\) and three steps from~\(\emptyset\).
-\end{remark}
+\section{Classifying topoi}\label{sec:vi1-classifying-topoi}
 
 In scans~18--25, 109--110, and~112 of cote~161-2 (alongside the concordant sheet \cite[cote~123, scan~40]{GrothCote123}), Grothendieck passes from finite-limit theories to classifying topoi, subtopoi cut out by covering axioms, relative models over a base topos, and 2-limits of topoi.
 
@@ -263,7 +38,7 @@ In scans~18--25, 109--110, and~112 of cote~161-2 (alongside the concordant sheet
 \sourcecredit{Grothendieck's classifying-topos notes \cite[cote~161-2, scans~18--25, 109--110, 112]{GrothCote161-2} and \cite[cote~123, scan~40]{GrothCote123}; see SGA~4, Expos\'e~IV, Proposition~4.9.4 \cite{SGA4} and Caramello \cite[Theorem~2.4, p.~4 (preprint)]{Caramello2012}.}
 
 \begin{proof}
-  For~\textup{(a)}, by Proposition~\ref{prop:vi1-dense-kan}\textup{(c)}, colimit-preserving functors \(\widehat{C} \to E\) correspond to arbitrary functors \(u \colon C \to E\) via \(L_u(P) = \colim_{(c, s) \in C/P} u(c)\), with right adjoint \(R_u(U)(c) = \Hom_E(u(c), U)\).
+  For~\textup{(a)}, by Proposition~\ref{prop:vi1-dense-kan}, colimit-preserving functors \(\widehat{C} \to E\) correspond to arbitrary functors \(u \colon C \to E\) via \(L_u(P) = \colim_{(c, s) \in C/P} u(c)\), with right adjoint \(R_u(U)(c) = \Hom_E(u(c), U)\).
   Because \(C\) has finite limits, \(u \colon C \to E\) is left exact if and only if \(L_u\) is left exact: if \(u\) preserves finite limits, then locally in \(E\) the category of elements of \(u\) is cofiltered (the terminal object \(u(1_C) \cong 1_E\) supplies inhabitedness, products combine pairs of local sections, and equalizers equalize parallel arrows), so the tensor formula for \(L_u\) commutes with finite limits \cite[Expos\'e~IV, Proposition~4.9.4]{SGA4}.
   For~\textup{(b)}, subtopoi of \(\widehat{C}\) correspond bijectively to Grothendieck topologies \(J\) on \(C\); an inverse image \(f^* \colon \widehat{C} \to E\) factors through sheafification \(a_J \colon \widehat{C} \to \widetilde{(C, J)}\) if and only if \(f^*\) inverts every \(J\)-covering sieve \(R \hookrightarrow h_c\).
   Since \(f^*\) preserves monomorphisms and colimits, \(f^*(R) \hookrightarrow f^*(h_c)\) is the union of the images of \(f^*(d) \to f^*(c)\) over \((d \to c) \in R\), so it is an isomorphism if and only if those arrows are jointly epimorphic in \(E\).
@@ -271,7 +46,7 @@ In scans~18--25, 109--110, and~112 of cote~161-2 (alongside the concordant sheet
   Choosing a small generating subcategory \(C \subset R\) closed under finite limits reduces any subtopos \(R' \subset R\) to a small set of covering sieves on \(C\).
 
   For~\textup{(c)}, given geometric morphisms \(f \colon R \to T\) and \(g \colon S \to T\), choose small generating subcategories \(T_0 \subset T\), \(R_0 \subset R\), \(S_0 \subset S\) closed under finite limits such that \(f^*(T_0) \subset R_0\) and \(g^*(T_0) \subset S_0\).
-  Form the 2-pushout \(U_0 = R_0 \amalg_{T_0}^{(2)} S_0\) in \(\Delta_0\) (Theorem~\ref{thm:vi1-exact-envelope} for finite limits), so that
+  Form the 2-pushout \(U_0 = R_0 \amalg_{T_0}^{(2)} S_0\) in \(\Delta_0\) (Corollary~\ref{cor:vi1-constructions-in-Delta} for finite projective limits), so that
   \[
     \uHom_{\lex}(U_0, E) \simeq \uHom_{\lex}(R_0, E) \times_{\uHom_{\lex}(T_0, E)}^{(2)} \uHom_{\lex}(S_0, E).
   \]
@@ -285,59 +60,7 @@ In scans~18--25, 109--110, and~112 of cote~161-2 (alongside the concordant sheet
   By contrast, the direct image \(u_*\) preserves all limits---and therefore transports purely projective-limit structures such as groups, rings, and modules---but need not preserve colimits or epimorphisms: on the classifying topos \(B C_2\) of \(C_2\)-sets, the free \(C_2\)-torsor \(C_2 \twoheadrightarrow 1\) is a covering epimorphism, yet the direct image \(\Gamma = (-)^{C_2} \colon B C_2 \to \Set\) sends it to \(\emptyset \to 1\), destroying the torsor covering axiom.
 \end{example}
 
-On \cite[cote~161-2, scans~34--35]{GrothCote161-2}, Grothendieck links algebraic theories and topos descent directly to Beck's monadicity and comonadicity theorems (developed in full detail in Theorem~\ref{thm:vi1-cartier-descent} below), illustrating comonadic descent by the forgetful functor \(U \colon G\text{-}\Set \to \Set\) for a group \(G\): its right adjoint sends a set \(Y\) to \(\Map(G, Y)\) with right action \((h \cdot g)(k) = h(gk)\), yielding the comonad \(D(Y) = \Map(G, Y)\) with counit \(\varepsilon(h) = h(1)\) and comultiplication \(\delta(h)(g, k) = h(gk)\); a \(D\)-coalgebra \(a \colon X \to \Map(G, X)\) satisfying \(\varepsilon \circ a = \id_X\) and \(D(a) \circ a = \delta \circ a\) is literally a right \(G\)-action \(x \cdot g = a(x)(g)\) (for \(G = C_2\), an involution on \(X\)).
-
-\begin{proposition}[Limit theories, universal operations, and finite-presentation reconstruction]\label{prop:vi1-models-generators}
-  Let \(T = T_R \colon \Delta_0 \to \Cat\), \(T(C) = \uHom_{\lex}(R, C)\), be a finite-limit theory represented by a small category \(R \in \Ob(\Delta_0)\), and set \(S = T(\Set) = \uHom_{\lex}(R, \Set)\).
-  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
-    \item \emph{2-Yoneda recovery of operations.} Evaluating a natural operation \(u \in \Gamma^T = \uHom(T_R, \tau)\) at the universal model \(\id_R \in T_R(R)\) yields an equivalence \(\Gamma^T \xrightarrow{\sim} R\).
-      For example, for the finite-product theory of a single unconstrained sort (represented by \(R = \FinSet^{\op}\)), every natural \(n\)-ary operation \(X^n \to X\) on sets is one of the \(n\) coordinate projections (represented by the \(n\) maps \(\{1\} \to \{1, \dots, n\}\) in \(\FinSet\)), and there is no \(0\)-ary operation (evaluating at \(X = \emptyset\) forbids any map \(1 \to \emptyset\)).
-    \item For every \(C \in \Ob(\Delta_0)\), the canonical functor \(T(C) \to T(\widehat{C}) \simeq \uHom(C^{\op}, S)\) is fully faithful, and if a family \((r_i)_{i \in I}\) generates \(R\) under finite limits, the square
-      \[
-        \begin{tikzcd}[column sep=large, row sep=small]
-          T(C) \arrow[r, hook] \arrow[d] & \uHom(C^{\op}, S) \arrow[d] \\
-          C^I \arrow[r, hook] & \widehat{C}^I
-        \end{tikzcd}
-      \]
-      is 2-cartesian.
-    \item The covariant Yoneda embedding sends \(R^{\op}\) fully faithfully into \(S \subset \widehat{R^{\op}}\), yielding an equivalence \(S \simeq \Ind(R^{\op})\), and its essential image in \(S\) consists precisely of the finitely presentable objects \(S_{\mathrm{fp}}\) (objects \(X \in \Ob(S)\) such that \(\Hom_S(X, -)\) preserves filtered colimits).
-      Hence \(R\) is recovered up to equivalence from \(S\) as \(R \simeq S_{\mathrm{fp}}^{\op}\).
-    \item Let \(\Delta_1\) be the 2-category of categories admitting all small projective limits and continuous (small-limit-preserving) functors, and define a \emph{complete-limit theory} to be a 2-functor \(T_1 \colon \Delta_1 \to \Cat\) of the form \(T_1(C) = \uHom_{\mathrm{cont}}(R_1, C)\) with \(R_1 \simeq S^{\op}\) for a cocomplete category \(S\).
-      Then \(T_1\) restricts from a finite-limit theory \(T_R\) on \(\Delta_0\) (for a small \(R \in \Ob(\Delta_0)\)) if and only if \(S\) is locally finitely presentable (equivalently, \(S \simeq \Ind(R^{\op})\) is strictly generated by an essentially small subcategory \(S_{\mathrm{fp}}\) of finitely presentable objects closed under finite colimits, in which case \(S \simeq T_1(\Set)\)).
-  \end{enumerate}
-\end{proposition}
-\sourcecredit{Grothendieck's theory--model duality \cite[cote~161-2, scans~63--79, 81--88, 90--92, 98--107]{GrothCote161-2} and \cite[cote~161-3, scans~36, 38, 44, 46, 48]{GrothCote161-3}. Part~\textup{(c)} is the duality of Gabriel and Ulmer \cite[Korollar~7.11]{GabrielUlmer1971}; see also Lawvere \cite[Ch.~II, \S 1, pp.~61--63; Ch.~III, \S 1, pp.~74--76]{Lawvere2004} and Kelly \cite[Theorem~5.38, Propositions~5.39--5.40, pp.~102--103]{Kelly1982}.}
-
-\begin{proof}
-  For~\textup{(a)}, given \(u \in \Gamma^T\), set \(r = u_R(\id_R) \in \Ob(R)\); for any \(C \in \Ob(\Delta_0)\) and any model \(M \in T_R(C) = \uHom_{\lex}(R, C)\), naturality of \(u\) with respect to the left exact base-change functor \(M \colon R \to C\) gives a canonical isomorphism \(u_C(M) = u_C(M \circ \id_R) \cong M(u_R(\id_R)) = M(r)\), and similarly on morphisms.
-  Conversely, every \(r \in \Ob(R)\) defines the evaluation operation \(M \mapsto M(r)\), establishing \(\Gamma^T \simeq R\).
-
-  For~\textup{(b)}, the Yoneda embedding \(C \hookrightarrow \widehat{C}\) is fully faithful and preserves all limits that exist in \(C\); hence \(T(C) = \uHom_{\lex}(R, C) \to \uHom_{\lex}(R, \widehat{C}) \simeq \uHom(C^{\op}, S)\) is fully faithful.
-  A functor \(F \colon R \to \widehat{C}\) in \(\uHom_{\lex}(R, \widehat{C})\) factors through \(C \subset \widehat{C}\) if and only if \(F(r)\) is representable for every \(r \in \Ob(R)\); since \(C \subset \widehat{C}\) is closed under finite limits and \((r_i)_{i \in I}\) generates \(R\) under finite limits, representability at all \(r_i\) suffices, making the square 2-cartesian.
-
-  For~\textup{(c)}, every covariant representable \(\Hom_R(r, -) \colon R \to \Set\) preserves all limits, so \(R^{\op} \hookrightarrow S \subset \widehat{R^{\op}}\).
-  Because filtered colimits commute with finite limits in \(\Set\), \(S\) is closed under filtered colimits in \(\widehat{R^{\op}}\), and by Yoneda \(\Hom_S(\Hom_R(r,-), \colim_k M_k) \cong \colim_k M_k(r) \cong \colim_k \Hom_S(\Hom_R(r,-), M_k)\), so every representable is finitely presentable in \(S\).
-  For any \(M \in \Ob(S)\), left exactness of \(M\) implies that \((R^{\op})/M\) is filtered (the terminal object gives nonemptiness, binary products supply upper bounds, and equalizers equalize parallel arrows), so \(S \simeq \Ind(R^{\op})\) \cite[Theorem~5.38, Proposition~5.39]{Kelly1982}.
-  If \(M \in \Ob(S_{\mathrm{fp}})\), then \(\id_M\) factors through some \(\Hom_R(r,-)\) in this filtered colimit, making \(M\) a retract of \(\Hom_R(r,-)\).
-  Since \(R\) has finite limits, every idempotent \(e \colon r \to r\) in \(R\) splits via the equalizer \(k \colon s \to r\) of \((e, \id_r)\) (since \(e^2 = e\) yields \(p \colon r \to s\) with \(kp = e\), whence \(kpk = ek = k\) and monicity of \(k\) gives \(pk = \id_s\)); hence \(R^{\op}\) is idempotent-complete, so \(S_{\mathrm{fp}} \simeq R^{\op}\) \cite[Proposition~5.40]{Kelly1982}.
-  For~\textup{(d)}, suppose first that \(S \simeq \Ind(R^{\op})\) for a small \(R \in \Ob(\Delta_0)\) (equivalently, \(S\) is locally finitely presentable with \(R = S_{\mathrm{fp}}^{\op}\)).
-  For any complete category \(C \in \Ob(\Delta_1)\), restriction along \(R \hookrightarrow \Ind(R^{\op})^{\op} \simeq S^{\op}\) sends a continuous functor \(F \colon S^{\op} \to C\) to a left exact functor \(F|_R \colon R \to C\).
-  Conversely, given \(F_0 \in \uHom_{\lex}(R, C)\), define \(\widehat{F}_0 \colon S^{\op} \to C\) by \(\widehat{F}_0(X) = \lim_{(r, \alpha) \in (R^{\op}/X)^{\op}} F_0(r)\).
-  For every object \(c \in \Ob(C)\), the composite \(M_c \colon R \to \Set\), \(M_c(r) = \Hom_C(c, F_0(r))\), preserves finite limits and hence lies in \(S = \uHom_{\lex}(R, \Set) \simeq \Ind(R^{\op})\); therefore, naturally in \(X \in \Ob(S)\) and \(c \in \Ob(C)\),
-  \[
-    \Hom_C(c, \widehat{F}_0(X))
-      \cong \lim_{(r, \alpha) \in (R^{\op}/X)^{\op}} M_c(r)
-      \cong \Hom_S\Bigl(\colim_{(r,\alpha) \in R^{\op}/X} r,\; M_c\Bigr)
-      \cong \Hom_S(X, M_c).
-  \]
-  Because \(\Hom_S(-, M_c)\) turns all small colimits in \(S\) into small limits in \(\Set\), the Yoneda lemma in \(C\) shows that \(\widehat{F}_0 \colon S^{\op} \to C\) preserves all small limits, and since every \(X \in \Ob(S)\) is the canonical colimit of \(R^{\op}/X\), \(\widehat{F}_0\) is quasi-inverse to restriction along \(R \hookrightarrow S^{\op}\); thus \(T_1(C) = \uHom_{\mathrm{cont}}(S^{\op}, C) \xrightarrow{\sim} \uHom_{\lex}(R, C)\) naturally in \(C \in \Ob(\Delta_1)\).
-  Conversely, if \(T_1(C) = \uHom_{\mathrm{cont}}(S^{\op}, C) \simeq \uHom_{\lex}(R, C)\) naturally for all \(C \in \Ob(\Delta_1)\) with \(R \in \Ob(\Delta_0)\) small, then by the computation just proved both \(S^{\op}\) and \(\Ind(R^{\op})^{\op}\) represent the same 2-functor on \(\Delta_1\), whence \(S \simeq \Ind(R^{\op})\) by the 2-Yoneda lemma in \(\Delta_1\) and \(S \simeq T_1(\Set)\) is locally finitely presentable by~\textup{(c)}.
-\end{proof}
-
-\begin{remark}[Finite-product presentations and open dictionary questions]\label{rem:vi1-finprod-open}
-  When only finite products (rather than all finite limits) are prescribed, idempotents need not split via equalizers, so different finite-product subcategories \(R\) with the same Cauchy completion can present the same model category; Grothendieck notes this ambiguity on \cite[cote~161-2, scan~79]{GrothCote161-2}.
-  Likewise, on \cite[cote~161-2, scans~91--92]{GrothCote161-2} and \cite[cote~161-3, scans~46, 48]{GrothCote161-3}, he distinguishes three strengths for a small family of sorts (detecting equality of transformations, generating objects, and generating operations) and leaves the general adjoints in his four-column dictionary of theories and models as open questions.
-\end{remark}
+A recent instance of a classifying topos for a structured-category theory is Hora's theorem on the classifying topos of elementary topoi \cite[Theorem~A]{Hora2026}: taking nondegenerate elementary topoi with chosen finite limits and power objects (with or without a chosen natural numbers object) and strict structure-preserving morphisms, the classifying topos \(\mathcal{M}\) is a presheaf topos on finitely presented nondegenerate models whose global shape is contractible, while its quasi-compact opens realize precisely the homotopy types of finite simplicial complexes and its arbitrary opens realize precisely the countable CW homotopy types.
 
 \section{Ring classifiers and non-coherent subtopoi}\label{sec:ring-classifiers}
 
@@ -486,7 +209,7 @@ This section is about notes of cote~161-3 on the associated sheaf, on topologica
   Let \(C\) be a small category with a topology~\(J\). For a presheaf \(F\) on \(C\) and an object \(x\) let \(LF(x)\) be the direct limit of the sets \(\Hom(R,F)\) over the covering sieves \(R\) of~\(x\).
   \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
     \item The functor \(L\) is left exact, and \(LF\) is separated for every~\(F\). The morphism \(F\to LF\) is a monomorphism if and only if \(F\) is separated, and then \(LF\) is a sheaf. So \(LLF\) is the sheaf associated to~\(F\).
-    \item A sieve \(R\) of \(x\) is covering if and only if the inclusion \(R\to x\) becomes an isomorphism of the associated sheaves. So the topology is determined by the category of sheaves.
+    \item A sieve \(R\) of \(x\) is covering if and only if the inclusion \(R\to x\) becomes an isomorphism of the associated sheaves. So the topology is determined by the full subcategory of the sheaves in the category of presheaves.
   \end{enumerate}
 \end{proposition}
 \sourcecredit{\cite[cote~161-3, scans~54--55]{GrothCote161-3}. \textup{(a)} is \cite[II, 3.2 and~3.4]{SGA4}. For \textup{(b)} see \cite[II, 4.4 and~5.5]{SGA4}, where Giraud's theorem says moreover which categories of presheaves are categories of sheaves.}
@@ -708,9 +431,10 @@ On a page in pencil in cote~161-1 \cite[scan~17]{GrothCote161-1} he records the 
 \end{example}
 
 
+\Needspace{9\baselineskip}
 \section{The questions and their answers}\label{sec:vi1-answers}
 
-The table lists the questions and statements of the six cotes that are taken up in this chapter.
+The table lists the questions and statements that are taken up in this chapter. For scans~14 to~20 of cote~161-1, scans~4 to~16, 27 to~34 and~57 to~107 of cote~161-2, and scans~36 to~46 of cote~161-3 see also Section~\ref{sec:vi1-structures-answers}.
 
 {\small
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.42\textwidth}>{\raggedright\arraybackslash}p{0.39\textwidth}@{}}
@@ -724,15 +448,11 @@ Cote, scan & Statement or question & Answer \\
 \endhead
 \bottomrule
 \endfoot
-161-1, 14, 17 & Do natural constructions \(\Gamma^T\) admit pointwise limits, and when is a Tannakian grading Galois-stable? & Yes for pointwise limits: Proposition~\ref{prop:vi1-constructions-limits}. Stability holds iff \(\intconj(\rho(\sigma)) \circ {}^{\sigma}j_{\Omega} = j_{\Omega}\): Proposition~\ref{prop:vi1-tannakian-grading}. \\ \addlinespace[0.35em]
-161-1, 16 & Can the limit-preserving contravariant extension \(\bar{\varphi} \colon \Fun(C,\Set)^{\op} \to \Set\) preserve finite colimits, and when is \(\bar{\varphi} \colon \widehat{C} \to E\) left exact? & Never in the first case: Counterexample~\ref{ce:vi1-colimit-obstruction}. Left exactness holds for topoi and characterizes them when \(\varphi\) is dense: Proposition~\ref{prop:vi1-topos-recognition}. \\ \addlinespace[0.35em]
-161-1, 18, 20 & Does condition~\((*)\) on a dense subcategory \(C \hookrightarrow E\) make \(\beta(u)\) cocontinuous, and does finite-colimit closure make \(I \to C/Y\) final? & No to both: Counterexample~\ref{ce:vi1-dense-kan-star} (criterion for dense Kan extensions in Proposition~\ref{prop:vi1-dense-kan}). \\ \addlinespace[0.35em]
-161-2, 4--16, 27--32 & Does the six-step transfinite process construct a 2-universal exact envelope for mixed sketches and lifting axioms? & Yes, for his three types of conditions and under his condition~\textup{(B)}; false without~\textup{(B)}: Theorem~\ref{thm:vi1-exact-envelope} and Remark~\ref{rem:vi1-scan10-open}. \\ \addlinespace[0.35em]
+161-1, 17 & When is a grading of a Tannakian fiber functor stable under the Galois group? & If and only if \(\intconj(\rho(\sigma)) \circ {}^{\sigma}j_{\Omega} = j_{\Omega}\) for all \(\sigma\): Proposition~\ref{prop:vi1-tannakian-grading}. \\ \addlinespace[0.35em]
 161-2, 18--25, 109--112; 123, 40 & Construction of classifying topoi, subtopoi, 2-fiber products, and preservation of structure by \(u^*\) vs.\ \(u_*\). & Proved in Proposition~\ref{prop:vi1-classifying-topos}; direct images need not preserve covering axioms: Example~\ref{ex:vi1-direct-image-torsor}. \\ \addlinespace[0.35em]
 161-2, 37--47, 93--96; 161-3, 40, 42 & Do the von Neumann regular condition or orthogonality to \(u_0 \colon \Z[t] \to \Z[t,t^{-1}] \times \Z\) isolate fields, and are \(\mathrm{Irr}\), \(\mathrm{Dim}\), \(\mathrm{Loc}\) coherent? & No: connectedness is required to exclude products of fields (Correction~\ref{corr:vi1-field-connectedness}; ring classifiers in Proposition~\ref{prop:vi1-ring-classifiers}). None of \(\mathrm{Irr}\), \(\mathrm{Dim}\), \(\mathrm{Loc}\) is locally coherent: Remark~\ref{rem:vi1-noncoherent-points}. \\ \addlinespace[0.35em]
 161-2, 55, 60--61 & For accessible \(f\), does \(f(E_{\pi}) \subset F_{\pi}\) hold for all \(\pi \ge \pi_0\), and does \(\mathrm{Fil}^{\pi''}(E)\) equal \(E_{\pi''}\)? & No: both fail at singular cardinals of countable cofinality (Counterexample~\ref{ce:vi1-accessible-diagonal}; characterization in Theorem~\ref{thm:vi1-accessible-equiv}). \\ \addlinespace[0.35em]
 161-2, 59 & Is every cocomplete category with a small dense subcategory accessible, and is \(\Set^{\op}\) an unconditional counterexample? & Equivalent to Vop\v{e}nka's principle; \(\Set^{\op}\) has a small dense subcategory iff there is no proper class of measurable cardinals: Remark~\ref{rem:vi1-vopenka-accessible}. \\ \addlinespace[0.35em]
-161-2, 63--92, 98--107 & Recovery of a finite-limit theory \(R\) from \(S = T(\Set)\) and characterization of finite-limit vs.\ complete-limit theories. & \(R \simeq S_{\mathrm{fp}}^{\op}\), and restriction from \(\Delta_0\) holds iff \(S\) is locally finitely presentable: Proposition~\ref{prop:vi1-models-generators} and Remark~\ref{rem:vi1-finprod-open}. \\ \addlinespace[0.35em]
 161-3, 24--27, 35--55 & Topological spaces that are given by ordered sets; points of a topos; the topos of the sets with an operation of a group; the associated sheaf. & Right: Propositions~\ref{prop:vi1-essential-spaces}, \ref{prop:vi1-points-automorphisms-slices}, and~\ref{prop:vi1-associated-sheaf}. \\ \addlinespace[0.35em]
 161-3, 31--33 & Stable Morita equivalence between \((G, E)\) and \((A, E, F, \varphi)\) in a locally ringed topos. & True as an equivalence of stacks of groupoids: Proposition~\ref{prop:vi1-matrix-gerbe} (higher cochains in Remark~\ref{rem:vi1-higher-cocycles}). \\ \addlinespace[0.35em]
 97, 17 & Does every exact functor \(C(Y, \Z) \to C(X, \Z)\) arise from a continuous map \(X \to Y\)? & No, already on a point via the shift \([1]\): Counterexample~\ref{ce:vi1-shift-not-geometric}. \\ \addlinespace[0.35em]
