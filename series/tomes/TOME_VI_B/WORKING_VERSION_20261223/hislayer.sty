@@ -1,0 +1,22 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{hislayer}[2026/12/04 v2 removable layer of the author's own text]
+\newif\ifhislayer
+\hislayerfalse
+\DeclareOption{on}{\hislayertrue}
+\ProcessOptions\relax
+\ifhislayer
+  \RequirePackage{archive}
+\fi
+\newcommand{\hispassage}[1]{%
+  \ifhislayer
+    \IfFileExists{his/#1.tex}{\input{his/#1.tex}}{\PackageWarning{hislayer}{his/#1.tex not found}}%
+  \fi}
+\RequirePackage{environ}
+\NewEnviron{withouthis}{\ifhislayer\else\BODY\fi}
+\newenvironment{hiscommentary}{\par\smallskip\noindent\ignorespaces}{\par}
+\newenvironment{hisblock}[1]
+  {\par\medskip\noindent{\small\itshape #1}\par\nopagebreak\begin{quote}\small}
+  {\end{quote}\medskip}
+\newenvironment{hisfrench}{\par\noindent\ignorespaces}{\par}
+\newenvironment{hisenglish}{\par\smallskip\noindent\ignorespaces}{\par}
+\endinput

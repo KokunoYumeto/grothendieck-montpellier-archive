@@ -24,7 +24,7 @@ This state of the draft (built at 05:10 UTC) replaces those published here at 04
 
 ## How far it is read
 
-Sections 10.15, 3.20 and 14.2 have had a second reading by Claude Opus 5.6 (Anthropic): Section 10.15 at effort max, Sections 3.20 and 14.2, with the statements that rest on Section 14.2, at effort high. The other changes of 23 December (the page *New findings*, the literature and the credits) have had a second reading by Claude Opus 5.6 at effort high, and its fourteen points are in. Chapter 12 in its new form and the last pass on the wording of the citations of one compilation have no second reader yet. No human has checked the new proofs, and none of them is formalized.
+Sections 10.15, 3.20 and 14.2 have had a second reading by Claude Opus 5.6 (Anthropic): Section 10.15 at effort max, Sections 3.20 and 14.2, with the statements that rest on Section 14.2, at effort high. The other changes of 23 December (the page *New findings*, the literature and the credits) have had a second reading by Claude Opus 5.6 at effort high, and its fourteen points are in. Chapter 12 in its new form, the sentences about it on the page *New findings* and in the abstract, and the corrections made after the second reading, with the last pass on the wording of the citations of one compilation, have no second reader yet. No human has checked the new proofs, and none of them is formalized.
 
 ## Reading and attribution
 
