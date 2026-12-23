@@ -1,0 +1,427 @@
+\chapter{Limits and products of topoi}\label{ch:vi1-limits}
+
+A topological space \(X\) gives the topos \(\Top(X)\) of the sheaves of sets on \(X\), and many notions of topology have a meaning for arbitrary topoi. This chapter is about the first constructions that one wants to transfer: products, fibre products and projective limits. The product of two topoi \(E\) and \(F\) is defined by its morphisms. It is a topos \(P\) such that a morphism from any topos to \(P\) is the same as a pair of morphisms to \(E\) and to \(F\). One has to prove that it exists. If \(E=\Top(X)\) and \(F=\Top(Y)\), one also has to ask whether it is \(\Top(X\times Y)\).
+
+Grothendieck treats these questions with the idea that a topos \(R\) represents a kind of structure. A morphism of topoi \(X\to R\) is given by its inverse image functor \(R\to X\), which commutes with inductive limits and with finite projective limits. Such a functor is determined by its values on a small generating subcategory of \(R\), and there it has to satisfy conditions that can be written down. So one can describe \(R\) by generators and relations, and a limit of topoi is obtained by putting the generators and the relations of all of them together. Cote~161-2 contains this argument, in a dossier entitled ``Topos et structures alg\'ebriques'' \cite[cote~161-2, scans~18--24]{GrothCote161-2}. Cote~161-3 begins with the products of topoi, their comparison with the products of spaces, the filtered limits of topoi of presheaves, and the functors on a topos that commute with inductive limits \cite[cote~161-3, scans~4--22, 29]{GrothCote161-3}. We find the following.
+
+\begin{itemize}
+  \item Every small projective system of topoi has a limit (Theorem~\ref{thm:vi1-limits-of-topoi}). His proof is complete. SGA~4 proves this only for filtered systems. One of his remarks has to be corrected: the image of the first factor of a fibre product need not generate it (Correction~\ref{corr:vi1-image-not-generating}).
+  \item The product of \(E\) and \(F\) is the category of the functors \(E^\op\times F^\op\to\Set\) that commute with projective limits in each variable (Theorem~\ref{thm:vi1-topos-products}). This is the tensor product of \(E\) and \(F\) as categories with inductive limits, in the form that is now standard. We add the formula for inverse images, where he leaves a question mark.
+  \item He doubts that a filtered limit of topoi of presheaves is again one, with essential projections. The doubt is justified (Counterexample~\ref{ce:vi1-cantor-limit}). In the case that he calculates, the limit is a topos of presheaves. We give the formula for the inverse image functor of a projection, which he leaves blank, and determine when the projection is essential (Proposition~\ref{prop:vi1-filtered-presheaf-limits}).
+  \item \(\Top(X\times Y)\) is a subtopos of \(\Top(X)\times\Top(Y)\), and it is everything if and only if the product topos has enough points. He proves that this is so for all \(Y\) if every nonempty locally closed part of \(X\) contains a point with a quasi-compact neighbourhood (Proposition~\ref{prop:vi1-spatial-product}). Isbell found almost the same condition in 1981 and proved that it is necessary if \(X\) is completely regular (Theorem~\ref{thm:vi1-isbell-c-scattered}).
+  \item For infinite products he announces counterexamples with discrete spaces, but the argument stops at a question mark. We prove that for nonempty discrete spaces \(X_i\) the topos \(\Top(\prod X_i)\) is the product of the topoi \(\Top(X_i)\) if and only if all but countably many \(X_i\) are finite (Theorem~\ref{thm:vi1-infinite-products}). So the counterexamples exist, but only for uncountable products.
+\end{itemize}
+
+For topoi \(X\) and \(E\) we write \(\uHom_{\mathrm{top}}(X,E)\) for the category of the morphisms \(X\to E\). An arrow \(f\to g\) is a morphism of functors \(g^*\to f^*\), as in SGA~4 \cite[IV, 3.2]{SGA4}. So \(f\mapsto f^*\) identifies \(\uHom_{\mathrm{top}}(X,E)^\op\) with the category of the functors \(E\to X\) that commute with small inductive limits and with finite projective limits. We often use the following description \cite[IV, 4.9.4]{SGA4}. Let \(C\) be a small site with finite projective limits, and let \(\widetilde C\) be the topos of sheaves on \(C\). Restriction to \(C\) is an equivalence from \(\uHom_{\mathrm{top}}(X,\widetilde C)^\op\) to the category of the left exact functors \(C\to X\) that transform covering families into epimorphic families.
+
+\section{Functors on a category of sheaves}\label{sec:vi1-functors-on-sheaves}
+
+Let \(C\) be a small site, \(a\colon\widehat C\to\widetilde C\) the functor ``associated sheaf'' and \(\varepsilon\colon C\to\widetilde C\) the canonical functor. Let \(A\) be a category with small inductive limits. Grothendieck asks for the functors \(\widetilde C\to A\) that commute with small inductive limits, in terms of their restrictions to \(C\) \cite[cote~161-3, scans~18--22]{GrothCote161-3}. For \(u\colon\widetilde C\to A\) and \(u_0\colon C\to A\) he puts
+\[
+  \alpha(u)=u\circ\varepsilon,\qquad \beta(u_0)(F)=\colim_{(x,s)\in C/F}u_0(x),
+\]
+where \(C/F\) is the category of the pairs \((x,s)\) with \(x\in C\) and \(s\in F(x)\). Since \(F\) is the inductive limit of the \(\varepsilon(x)\) over \(C/F\), there is a canonical morphism \(i_u\colon\beta\alpha(u)\to u\). An object \(x\) of \(C\) with its canonical section of \(\varepsilon(x)\) gives a canonical morphism \(j_{u_0}\colon u_0\to\alpha\beta(u_0)\).
+
+\begin{proposition}\label{prop:vi1-sheaf-colimits}
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item \(\beta\) is left adjoint to \(\alpha\), with the adjunction morphisms \(i\) and \(j\). The functor \(\alpha\) is fully faithful on the category of the functors \(\widetilde C\to A\) that commute with small inductive limits.
+    \item Let \(u_0\colon C\to A\) be a functor, and let \(\widehat u_0\colon\widehat C\to A\) be the functor that extends \(u_0\) and commutes with small inductive limits. The following are equivalent:
+      \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.6em]
+        \item \(u_0\cong\alpha(u)\) for a functor \(u\) that commutes with small inductive limits;
+        \item \(\widehat u_0\) transforms every bicovering morphism, that is every \(s\) such that \(a(s)\) is an isomorphism, into an isomorphism;
+        \item for every covering sieve \(R\) of an object \(x\) of \(C\) the canonical morphism from \(\colim_{(y\to x)\in R}u_0(y)\) to \(u_0(x)\) is an isomorphism;
+        \item for every \(\xi\in A\) the presheaf \(x\mapsto\Hom(u_0(x),\xi)\) is a sheaf.
+      \end{enumerate}
+      In this case \(u=\beta(u_0)\).
+    \item Suppose that \(C\) has fibre products, that \(A\) is a topos and that \(u_0\) commutes with fibre products. Then the conditions in \textup{(b)} hold if and only if \(u_0\) transforms covering families into epimorphic families.
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\cite[cote~161-3, scans~4, 18--21]{GrothCote161-3}; \textup{(iv)} is on scan~4. If \(A\) is the category of sheaves on a second site, \textup{(b)} and \textup{(c)} are in SGA~4 \cite[III, 1.2, 1.6]{SGA4}. For \textup{(b)} compare Pitts \cite[Proposition~1.5]{Pitts1985}.}
+
+\begin{proof}
+  (a) A section \(s\in F(x)\) is the same as a morphism \(\varepsilon(x)\to F\). A morphism \(\varphi\colon u_0\to u\varepsilon\) gives the morphisms \(u_0(x)\to u(\varepsilon(x))\to u(F)\) for \((x,s)\in C/F\), so it gives a morphism \(\beta(u_0)\to u\). One recovers \(\varphi\) by composing with \(j_{u_0}\). The identity of \(u\varepsilon\) corresponds to \(i_u\). If \(u\) commutes with small inductive limits, then \(i_u\) is an isomorphism, and \(\Hom(u,u')\cong\Hom(\beta\alpha(u),u')\cong\Hom(\alpha(u),\alpha(u'))\).
+
+  (b) The functor \(\widehat u_0\) is left adjoint to \(\xi\mapsto\Hom(u_0(-),\xi)\). So \(\widehat u_0(s)\) is an isomorphism if and only if \(\Hom(s,\Hom(u_0(-),\xi))\) is bijective for every \(\xi\in A\). For the inclusion \(s\) of a sieve \(R\) of \(x\) in \(x\) one has \(\widehat u_0(R)=\colim_Ru_0\). This shows that (iii) and (iv) are equivalent. If \(G\) is a sheaf, then \(\Hom(s,G)\) is bijective for every bicovering \(s\), so (iv) implies (ii), and (ii) implies (iii). If (i) holds, then \(\widehat u_0\cong u\circ a\), because both functors commute with inductive limits and agree on \(C\), and (ii) follows. Suppose (ii), and let \(u\) be the restriction of \(\widehat u_0\) to \(\widetilde C\), that is \(u=\beta(u_0)\). For every presheaf \(F\) the morphism \(F\to a(F)\) is bicovering, so \(\widehat u_0(F)\cong u(a(F))\). With \(F=x\in C\) this gives \(u_0\cong\alpha(u)\). The inductive limit of a diagram \((F_\lambda)\) in \(\widetilde C\) is \(a(F)\), where \(F\) is its limit in \(\widehat C\). Hence \(u(a(F))\cong\widehat u_0(F)\cong\colim u(F_\lambda)\), and (i) holds.
+
+  (c) It is enough to consider the sieve \(R\) generated by a covering family \((x_\lambda\to x)\). In \(\widehat C\) it is the cokernel of the two morphisms \(\coprod x_\lambda\times_xx_\mu\rightrightarrows\coprod x_\lambda\). So \(\widehat u_0(R)\) is the cokernel of \(\coprod u_0(x_\lambda)\times_{u_0(x)}u_0(x_\mu)\rightrightarrows\coprod u_0(x_\lambda)\). In a topos this is the image of \(\coprod u_0(x_\lambda)\) in \(u_0(x)\).
+\end{proof}
+
+On scan~19 he announces a proof of (a), which is not on the page. He notes there that \(j_{u_0}\) is an isomorphism for every \(u_0\) if the topology of \(C\) is coarser than the canonical one. In this case \(\varepsilon\) is fully faithful, and \(C/\varepsilon(x)\) has a final object.
+
+He then asks whether (ii) can be replaced by the condition that covering families go to epimorphic families (``Cela est-il suffisant ?''). The answer in the margin is ``non''. He gives no example.
+
+\begin{counterexample}\label{ce:vi1-epimorphic-not-enough}
+  Let \(C\) be the ordered set of the open subsets of the discrete space \(\{p,q\}\), and let \(u_0\colon C\to\Set\) be the functor with \(u_0(\emptyset)=\emptyset\) and with \(u_0(U)\) a point for \(U\ne\emptyset\). Then \(u_0\) transforms covering families into surjective families, but it does not extend to a functor \(\widetilde C\to\Set\) that commutes with inductive limits. So \(\beta(u_0)\) does not commute with inductive limits.
+\end{counterexample}
+
+\begin{proof}
+  The open sets \(\emptyset\), \(\{p\}\), \(\{q\}\) form a covering sieve \(R\) of \(\{p,q\}\), and \(\colim_Ru_0\) has two elements.
+\end{proof}
+
+SGA~4 has another example, a constant functor between two sites \cite[III, 1.9.3]{SGA4}. By (c) the functor in such an example cannot commute with fibre products. For the description of the morphisms into \(\widetilde C\) this is no restriction, since inverse image functors are left exact.
+
+\section{Projective limits of topoi}\label{sec:vi1-limits-of-topoi}
+
+Let \(B\) be a small category. A \emph{projective system} of topoi over \(B\) consists of topoi \(E_b\) for the objects \(b\) of \(B\), of morphisms of topoi \(f\colon E_b\to E_c\) for the arrows \(f\colon b\to c\), and of transitive isomorphisms between the composites. For a topos \(X\) let \(\uLim_b\uHom_{\mathrm{top}}(X,E_b)\) be the category of the families of morphisms \(h_b\colon X\to E_b\) with transitive isomorphisms \(f\circ h_b\cong h_c\) for the arrows \(f\colon b\to c\). A \emph{projective limit} of the system is a topos \(L\) with such a family \((p_b\colon L\to E_b)\) for which the functors
+\begin{equation}\label{eq:vi1-limit-of-topoi}
+  \uHom_{\mathrm{top}}(X,L)\longrightarrow\uLim_b\uHom_{\mathrm{top}}(X,E_b),\qquad h\longmapsto(p_b\circ h),
+\end{equation}
+are equivalences for all topoi \(X\) \cite[VI, 8.1.1]{SGA4}. The corresponding inductive limits are the topoi of cartesian sections in Theorem~\ref{thm:vi1-cartesian-sections-topos}. Projective limits are more difficult, since they are not calculated in the category of categories. One has to construct a site for \(L\). The following lemma provides topoi that represent a structure with additional conditions.
+
+\begin{lemma}\label{lem:vi1-subtopos-of-arrows}
+  Let \(P\) be a topos and \(\Sigma\) a small set of arrows of \(P\). There is a subtopos \(P_\Sigma\) of \(P\) such that a morphism of topoi \(f\colon X\to P\) factors through \(P_\Sigma\) if and only if \(f^*\) transforms the arrows in \(\Sigma\) into isomorphisms.
+\end{lemma}
+\sourcecredit{\cite[cote~161-2, scans~18--19]{GrothCote161-2}; an exercise in SGA~4 \cite[IV, 9.1.7]{SGA4}.}
+
+\begin{proof}
+  The functor \(f^*\) inverts \(s\colon F\to G\) if and only if it inverts the monomorphisms \(F\to F\times_GF\) and \(\operatorname{Im}(s)\to G\). So we may suppose that \(\Sigma\) consists of monomorphisms. Let \(C\) be a small generating full subcategory of \(P\) that is stable under finite projective limits, with the induced topology. A monomorphism \(F\to G\) is inverted by \(f^*\) if and only if the monomorphisms \(F\times_Gx\to x\) are, for all \(x\in C\) and all \(x\to G\). So we may suppose that \(\Sigma\) consists of monomorphisms \(R\to x\) with \(x\in C\). Take the coarsest topology on \(C\) that is finer than the given one and for which the arrows \(y\to x\) that factor through \(R\) are a covering family, for every \(R\to x\) in \(\Sigma\). The sheaves for this topology form a subtopos \(P_\Sigma\). By \cite[IV, 4.9.4]{SGA4} the morphism \(f\) factors through \(P_\Sigma\) if and only if \(f^*\) transforms these families into epimorphic families, and this means \(f^*(R)=f^*(x)\).
+\end{proof}
+
+\begin{lemma}\label{lem:vi1-functors-on-small-category}
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item For every small category \(D\) there is a topos \(P(D)\) with a functor \(D\to P(D)\) such that \(h\mapsto h^*|_D\) is an equivalence from \(\uHom_{\mathrm{top}}(X,P(D))^\op\) to \(\uHom(D,X)\) for every topos \(X\). It is generated by the finite projective limits of objects of \(D\).
+    \item Let \(C\) be a small generating full subcategory of a topos \(E\). The morphism \(E\to P(C)\) that corresponds to the inclusion \(C\to E\) is an embedding.
+  \end{enumerate}
+\end{lemma}
+\sourcecredit{\textup{(a)}: \cite[cote~161-2, scan~18]{GrothCote161-2}.}
+
+\begin{proof}
+  (a) Let \(D^\flat\) be the opposite of the category of the finite inductive limits of representable functors \(D\to\Set\). It has finite projective limits, and \(d\mapsto\Hom(d,-)\) is a fully faithful functor \(D\to D^\flat\). If \(Y\) is a category with finite projective limits, a functor \(k\colon D\to Y\) extends to a left exact functor \(D^\flat\to Y\) which carries \(\colim\Hom(d_\lambda,-)\) to \(\lim k(d_\lambda)\). In this way \(\uHom(D,Y)\) is equivalent to the category of the left exact functors \(D^\flat\to Y\). Let \(P(D)\) be the topos of presheaves on \(D^\flat\). It is generated by the objects of \(D^\flat\). By \cite[IV, 4.9.4]{SGA4} we have
+  \[
+    \uHom_{\mathrm{top}}(X,P(D))^\op\simeq\uHom_\lex(D^\flat,X)\simeq\uHom(D,X).
+  \]
+
+  (b) Let \(j\colon E\to P(C)\) be this morphism. For \(F\in E\) the presheaf \(j_*(F)\) carries \(z\in C^\flat\) to \(\Hom(j^*(z),F)\). If \(x\in C\), then the arrows \(x\to z\) of \(C^\flat\) are the arrows \(x\to j^*(z)\) of \(E\), because \(j^*(z)\) is the projective limit in \(E\) of a diagram in \(C\) with the limit \(z\) in \(C^\flat\). As \(j^*(z)\) is covered by objects of \(C\), a morphism \(j_*(F)\to j_*(F')\) is determined by its restriction to \(C\). It comes from exactly one morphism \(F\to F'\), since \(E\) is equivalent to the topos of sheaves on \(C\) \cite[IV, 1.2.1]{SGA4}. So \(j_*\) is fully faithful.
+\end{proof}
+
+\begin{theorem}\label{thm:vi1-limits-of-topoi}
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item Every small projective system \((E_b)_{b\in B}\) of topoi has a projective limit \(L\).
+    \item Let \(C_b\) be a small generating full subcategory of \(E_b\) for every \(b\in B\), and suppose that \(f^*(C_c)\subset C_b\), up to isomorphism, for all arrows \(f\colon b\to c\). Then \(L\) is generated by the finite projective limits of objects \(p_b^*(x)\) with \(b\in B\) and \(x\in C_b\).
+    \item If \(B\) is cofiltered and \(J_b\) is a generating family of \(E_b\) for every \(b\), then the objects \(p_b^*(x)\) with \(b\in B\) and \(x\in J_b\) generate \(L\).
+  \end{enumerate}
+\end{theorem}
+\sourcecredit{\cite[cote~161-2, scans~21--23]{GrothCote161-2}. For cofiltered \(B\) see SGA~4 \cite[VI, 8.2.3]{SGA4}. For the history see the text after the proof.}
+
+\begin{proof}
+  A family \((h_b\colon X\to E_b)\) is given by functors on small categories that are linked by isomorphisms. This is the same as one functor on a small category \(D\). The topos \(P(D)\) represents all functors on \(D\), and \(L\) is the subtopos that represents those which come from morphisms of topoi.
+
+  Let \(C_b\) be as in (b). There are such categories: start with arbitrary small generating subcategories and add inverse images. The \(C_b\) form a fibred category \(C\) over \(B\) with the inverse image functors \(f^*\). Let \(D\) be the category that is obtained from \(C\) by inverting the cartesian arrows. For every category \(Y\) a functor \(k\colon D\to Y\) is the same as a family of functors \(k_b\colon C_b\to Y\) with transitive isomorphisms \(k_b\circ f^*\cong k_c\) for the arrows \(f\colon b\to c\).
+
+  By Lemma~\ref{lem:vi1-functors-on-small-category}(b), \(E_b\) is a subtopos of \(P(C_b)\). So there is a small set \(\Sigma_b\) of arrows of \(P(C_b)\) such that a morphism \(X\to P(C_b)\) factors through \(E_b\) if and only if its inverse image functor inverts \(\Sigma_b\). One can take the inclusions \(R\to z\) of the covering sieves for the topology on \(C_b^\flat\) that defines \(E_b\). The functors \(C_b\to D\) define morphisms \(P(D)\to P(C_b)\). Let \(\Sigma\) be the set of the inverse images in \(P(D)\) of the arrows in the sets \(\Sigma_b\), and let \(L=P(D)_\Sigma\) as in Lemma~\ref{lem:vi1-subtopos-of-arrows}. For every topos \(X\) the category \(\uHom_{\mathrm{top}}(X,L)^\op\) is equivalent to the category of the families \((k_b)\) in which every \(k_b\colon C_b\to X\) comes from a morphism \(h_b\colon X\to E_b\). The isomorphisms \(k_b\circ f^*\cong k_c\) are then isomorphisms \(h_b^*f^*\cong h_c^*\) of inverse image functors, again since \(E_c\to P(C_c)\) is an embedding. This proves (a).
+
+  (b) The topos \(P(D)\) is generated by the finite projective limits of objects of \(D\), so \(L\) is generated by their images. Every object of \(D\) is an object of some \(C_b\), and its image in \(L\) is \(p_b^*(x)\).
+
+  (c) We can choose the \(C_b\) stable under finite projective limits. As \(B\) is cofiltered, \(D\) is the filtered inductive limit of the categories \(C_b\). It has finite projective limits, and the functors \(C_b\to D\) are left exact. A functor \(k\) on \(D\) is left exact if and only if all \(k_b\) are. So \(L\) is the topos of sheaves on \(D\) for the coarsest topology for which the functors \(C_b\to D\) are continuous, and the \(p_b^*(x)\) with \(x\in C_b\) generate \(L\). Every such object is covered by objects \(p_b^*(y)\) with \(y\in J_b\).
+\end{proof}
+
+If the \(C_b\) are stable under finite projective limits, the conditions on the functors \(k_b\) are simple: they have to be left exact and to transform covering families into epimorphic families \cite[IV, 4.9.4]{SGA4}. This is how he states them on scan~22. He adds that one obtains a subtopos of \(P(D)\) for other choices of the \(C_b\), too. For the choice of these categories one could use cardinal filtrations, but this is, he writes, ``un marteau pour une mouche''.
+
+SGA~4 proves the existence of the limit for cofiltered \(B\) \cite[VI, 8.2.3]{SGA4}. Fibre products are announced there for a paragraph that did not appear \cite[IV, 5.13]{SGA4}, and in an exercise and in a list of open questions their existence is attributed to Deligne \cite[IV, 9.1.6~d), 9.1.14]{SGA4}. Grothendieck writes that the construction is ``\(\pm\) connue'' and that he gives another one. Proofs in print are due to Diaconescu \cite{Diaconescu1975} and are in Johnstone's book \cite[Proposition~4.47]{Johnstone1977}. For \(\infty\)-topoi Lurie proves the existence of fibre products and of all limits. His proof for fibre products is the one of the dossier: an amalgamated sum of small categories with finite limits, the topos of presheaves on it, and a subtopos \cite[Lemma~6.3.4.4 to Corollary~6.3.4.7]{LurieHTT}.
+
+\begin{correction}[161-2, scan~22]\label{corr:vi1-image-not-generating}
+  Let \(U=R\times_TS\) be a fibre product that is constructed with small categories \(R_0\), \(S_0\), \(T_0\) in \(R\), \(S\), \(T\). He concludes that the inverse image functor \(R\to U\) ``a une image qui est g\'en\'eratrice'' if \(T_0\to S_0\) is surjective on objects. In the case that he needs, \(S=P(S_0)\) for a small category \(S_0\), and \(T=P(T_0)\) for the set \(T_0\) of its objects. Then \(U\) represents the structures of the kind \(R\) with additional arrows between given objects. The conclusion does not follow.
+
+  Let \(R=T\) be the topos that represents the pairs of objects \((A,B)\), and let \(S\) represent the arrows \(A\to B\). Then \(U=S\). The topos \(S\) is the category of the functors from the category of the maps \(M\to N\) of finite sets to the category of sets, and \(A\), \(B\) are the functors \((M\to N)\mapsto M\) and \((M\to N)\mapsto N\). The objects \(A^m\times B^n\) generate \(T\). In \(S\) the object \(A^m\times B^n\) is represented by the inclusion of \(\{1,\dots,m\}\) in a set with \(m+n\) elements. As this map is injective, every morphism \(A^m\times B^n\to A\times_BA\) factors through the diagonal \(A\to A\times_BA\). The diagonal is not an isomorphism, so the image of \(T\) does not generate \(S\).
+
+  The finite projective limits of objects of the image do generate \(U\). This is seen as in the proof of Theorem~\ref{thm:vi1-limits-of-topoi}(b), which uses only that \(S\to P(S_0)\) and \(T\to P(T_0)\) are embeddings. For filtered systems his statement on generators is right, by Theorem~\ref{thm:vi1-limits-of-topoi}(c).
+\end{correction}
+
+\begin{remark}\label{rem:vi1-oriented-products}
+  In the proof one can invert only the cartesian arrows of \(C\) over some of the arrows \(f\colon b\to c\) of \(B\). One obtains a topos \(L'\) for which a morphism \(X\to L'\) is a family \((h_b)\) with transitive morphisms \(h_c\to f\circ h_b\) that are isomorphisms for the chosen \(f\). For example, let \(f\colon X\to S\) and \(g\colon Y\to S\) be morphisms of topoi, and choose \(g\). Then \(L'\) represents the triples \((h_1,h_2,t)\) with \(h_1\colon Z\to X\), \(h_2\colon Z\to Y\) and an arbitrary morphism \(t\colon g\circ h_2\to f\circ h_1\). This is the oriented product of \(X\) and \(Y\) over \(S\), which Deligne introduced for the theory of vanishing cycles. Illusie gives a site for it and proves this universal property \cite[Section~1]{IllusieOriented}.
+\end{remark}
+
+\section{Products of topoi}\label{sec:products-of-topoi}
+
+For products there is a better description than the general one. Let \(E\) and \(F\) be topoi. Grothendieck considers the category \(\Pi(E,F)\) of the sheaves on \(E\) with values in \(F\). It is symmetric in \(E\) and \(F\), and it is their product.
+
+\begin{theorem}\label{thm:vi1-topos-products}
+  Let \(C\) and \(D\) be small sites with finite projective limits, \(E=\widetilde C\) and \(F=\widetilde D\).
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item The following categories are equivalent:
+      \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.6em]
+        \item the functors \(\varphi\colon E^\op\to F\) that commute with small projective limits;
+        \item the functors \(\psi\colon F^\op\to E\) that commute with small projective limits;
+        \item the functors \(B\colon E^\op\times F^\op\to\Set\) that commute with small projective limits in each variable;
+        \item the presheaves on \(C\times D\) that are sheaves in each variable (``bifaisceaux'').
+      \end{enumerate}
+      We write \(\Pi(E,F)\) for this category. The equivalences are given by \(B(X,Y)=\Hom_F(Y,\varphi(X))=\Hom_E(X,\psi(Y))\) and by restriction to \(C\times D\).
+    \item \(\Pi(E,F)\) is a topos, and it is the product of \(E\) and \(F\). The direct image functors of the projections to \(E\) and \(F\) are \(B\mapsto B(-,e_F)\) and \(B\mapsto B(e_E,-)\), where \(e_E\) and \(e_F\) are the final objects.
+    \item Let \(u\colon E\to E'\) and \(v\colon F\to F'\) be morphisms of topoi. The direct image functor of \(u\times v\) is given by
+      \[
+        (u\times v)_*(B)(X',Y')=B(u^*X',v^*Y').
+      \]
+      Let \(C'\subset E'\) and \(D'\subset F'\) be small generating full subcategories that are stable under finite projective limits, and suppose that \(C\) and \(D\) are such subcategories of \(E\) and \(F\) and contain \(u^*(C')\) and \(v^*(D')\). Then \((u\times v)^*(B')\) is the sheaf associated with the presheaf
+      \[
+        (x,y)\longmapsto\colim_{x\to u^*(x'),\ y\to v^*(y')}B'(x',y')
+      \]
+      on \(C\times D\), where the inductive limit is over the objects \(x'\) of \(C'\) and \(y'\) of \(D'\) with arrows \(x\to u^*(x')\) and \(y\to v^*(y')\).
+    \item For \(X\in E\) and \(Y\in F\) let \(X\boxtimes Y\) be the product of the inverse images of \(X\) and \(Y\) in \(\Pi(E,F)\). For every category \(A\) with small inductive limits, composition with \((X,Y)\mapsto X\boxtimes Y\) is an equivalence from the category of the functors \(\Pi(E,F)\to A\) that commute with small inductive limits to the category of the functors \(E\times F\to A\) that commute with small inductive limits in each variable.
+  \end{enumerate}
+\end{theorem}
+\sourcecredit{\textup{(a)}--\textup{(c)}: \cite[cote~161-3, scans~4--7]{GrothCote161-3}, except the formula for the inverse image functor. \textup{(d)}: Pitts \cite[Theorem~2.3]{Pitts1985}, for topoi over a base topos. For \(\infty\)-topoi: Lurie \cite[Theorem~7.3.3.9]{LurieHTT}, \cite[4.8.1.17, 4.8.1.19]{LurieHA}.}
+
+\begin{proof}
+  (a) A functor \(F^\op\to\Set\) that commutes with small projective limits is a sheaf for the canonical topology of \(F\), so it is representable \cite[IV, 1.2]{SGA4}. Hence \(B\) determines \(\varphi\), and (i) and (iii) are equivalent. By symmetry (ii) and (iii) are equivalent. The restriction of \(B\) to \(C\times D\) is a sheaf in each variable. Conversely, let \(B\) be as in (iv). The sheaves \(\varphi(x)=B(x,-)\) on \(D\) define a functor \(C^\op\to F\), and for \(Y\in F\) the presheaf \(x\mapsto\Hom_F(Y,\varphi(x))=\lim_{D/Y}B(x,y)\) is a sheaf on \(C\). By Proposition~\ref{prop:vi1-sheaf-colimits}(b), applied to \(\varphi^\op\colon C\to F^\op\), there is a unique extension of \(\varphi\) as in~(i).
+
+  (b) The families \((x_\lambda,y)\to(x,y)\) and \((x,y_\mu)\to(x,y)\), with covering families \((x_\lambda\to x)\) in \(C\) and \((y_\mu\to y)\) in \(D\), are stable under base change. By \cite[II, 2.3]{SGA4} a presheaf on \(C\times D\) is a sheaf for the topology \(\pi\) generated by them if and only if it is a sheaf in each variable. So \(\Pi(E,F)\) is a topos. Let \(X\) be a topos and let \(w\colon C\times D\to X\) be a left exact functor. As \((x,y)\) is the product of \((x,e)\) and \((e,y)\), we have \(w(x,y)=w_1(x)\times w_2(y)\) with the left exact functors \(w_1(x)=w(x,e)\) and \(w_2(y)=w(e,y)\). Conversely, two left exact functors \(w_1\) and \(w_2\) define a left exact functor \(w\) by this formula. If \(w_1\) and \(w_2\) transform covering families into epimorphic families, then so does \(w\) for the families that generate \(\pi\), since epimorphic families are stable under base change. The converse is clear. By \cite[IV, 4.9.4]{SGA4} this gives an equivalence \(\uHom_{\mathrm{top}}(X,\Pi(E,F))\simeq\uHom_{\mathrm{top}}(X,E)\times\uHom_{\mathrm{top}}(X,F)\). The inverse image functor of the projection to \(E\) extends \(x\mapsto(x,e)\), so its direct image functor is \(B\mapsto B(-,e)\).
+
+  (c) By (b) and its proof, \((u\times v)^*\) carries the sheaf associated with \((x',y')\) to \(u^*(x')\boxtimes v^*(y')\), and \(\Hom(X\boxtimes Y,B)=B(X,Y)\) for \(X\in E\), \(Y\in F\), as one sees first for \(X\in C\), \(Y\in D\). The formula for the direct image follows. The functor \((u^*,v^*)\colon C'\times D'\to C\times D\) is a morphism of sites that defines \(u\times v\), and the last formula is the general formula for its inverse image functor \cite[III, 1.3]{SGA4}.
+
+  (d) By Proposition~\ref{prop:vi1-sheaf-colimits}(b), applied to the site \((C\times D,\pi)\), the functors on \(\Pi(E,F)\) correspond to the functors \(w\colon C\times D\to A\) for which \(\Hom(w(-,-),\xi)\) is a sheaf in each variable, for every \(\xi\in A\). By the same proposition \(w(-,y)\) extends to a functor \(w_1(-,y)\) on \(E\) that commutes with inductive limits, for every \(y\in D\). For \(X\in E\) the presheaf \(\Hom(w_1(X,-),\xi)=\lim_{C/X}\Hom(w(x,-),\xi)\) is a sheaf on \(D\), so \(w_1(X,-)\) extends to a functor on \(F\) that commutes with inductive limits. One obtains the functors on \(E\times F\) in~(d).
+\end{proof}
+
+On scan~5 he defines the direct image functor of \(u\times v\) by the formula in (c) and leaves the inverse image functor open. He proves that it exists by reducing to the case where one of the two morphisms is an identity and the other factor is a topos of presheaves \(\widehat C\). The functor is then \(\varphi\mapsto v_*\circ\varphi\) on \(\uHom(C^\op,F)\), and \(\varphi'\mapsto v^*\circ\varphi'\) is a left exact left adjoint. For two discrete spaces with \(m\) and \(n\) points an object of the product is a family of \(mn\) sets. A pair of sheaves on the two spaces consists of \(m+n\) sets, so the product of topoi is not the product of categories.
+
+By (d) the product of topoi is a tensor product. In Lurie's theory the tensor product of two presentable \(\infty\)-categories \(\mathscr A\) and \(\mathscr B\) is described by the same formula, as the \(\infty\)-category of the functors \(\mathscr A^\op\to\mathscr B\) that commute with projective limits \cite[4.8.1.17]{LurieHA}.
+
+For an arbitrary family of topoi one has to replace \(C\times D\) by a restricted product.
+
+\begin{proposition}\label{prop:vi1-topos-products-family}
+  Let \((C_i)_{i\in I}\) be a small family of small sites with finite projective limits, and let \(E_i=\widetilde C_i\). Let \(\prod'C_i\) be the full subcategory of \(\prod C_i\) formed by the families \((x_i)\) for which \(x_i\) is a final object of \(C_i\) for all but finitely many \(i\). Then the product of the topoi \(E_i\) is the category of the presheaves on \(\prod'C_i\) that are sheaves in each variable. In particular the product of the topoi \(\widehat C_i\) is the topos of presheaves on \(\prod'C_i\).
+\end{proposition}
+\sourcecredit{\cite[cote~161-3, scans~8--9]{GrothCote161-3}. He states the result for the \(\widehat C_i\) without proof and deduces the general case from it, by intersecting the inverse images of the subtopoi \(\widetilde C_i\) of \(\widehat C_i\).}
+
+\begin{proof}
+  For \(z\in C_i\) let \(\iota_i(z)\) be the family with \(z\) at the place \(i\) and final objects at the other places. Finite projective limits in \(\prod'C_i\) are formed at each place, and an object \((x_i)\) is the product of the finitely many \(\iota_i(x_i)\) for which \(x_i\) is not final. So the left exact functors \(w\) from \(\prod'C_i\) to a topos \(X\) correspond to the families of left exact functors \(w_i=w\circ\iota_i\colon C_i\to X\), with \(w((x_i))=\prod w_i(x_i)\), where only finitely many factors matter. The rest of the proof of Theorem~\ref{thm:vi1-topos-products}(b) applies.
+\end{proof}
+
+\section{Filtered limits of topoi of presheaves}\label{sec:vi1-limits-presheaf-topoi}
+
+A functor \(f\colon C'\to C\) between small categories defines a morphism of topoi \(\widehat C'\to\widehat C\) with the inverse image functor \(G\mapsto G\circ f\). This functor commutes with all projective limits. A morphism with this property is called \emph{essential}. Let \(I\) be a filtered ordered set, let \(C_i\) be a small category for \(i\in I\), and let \(f_{ij}\colon C_j\to C_i\) be functors for \(i\le j\), with transitive isomorphisms \(f_{ij}f_{jk}\cong f_{ik}\). Let \(\mathscr X\) be the limit of the topoi \(\widehat C_i\), with the projections \(p_i\colon\mathscr X\to\widehat C_i\). Grothendieck writes that it is doubtful (``il est douteux'') whether \(\mathscr X\) is again a topos of presheaves and whether the \(p_i\) are essential \cite[cote~161-3, scan~16]{GrothCote161-3}.
+
+\begin{counterexample}\label{ce:vi1-cantor-limit}
+  Let \(C_n\) be the discrete category \(\{0,1\}^n\), for \(n\in\mathbb N\), and let the functors \(C_{n+1}\to C_n\) be the projections. The limit of the topoi \(\widehat C_n\) is the topos of sheaves on the Cantor space \(K=\{0,1\}^{\mathbb N}\). It is not equivalent to a topos of presheaves, and the projections to the \(\widehat C_n\) are not essential.
+\end{counterexample}
+
+\begin{proof}
+  We have \(\widehat C_n=\Top(\{0,1\}^n)=\Top(\{0,1\})^n\), so the limit is the product of countably many copies of \(\Top(\{0,1\})\). By Proposition~\ref{prop:vi1-spatial-product}(b) this is \(\Top(K)\). A topos of presheaves on a nonempty category has essential points, namely those defined by the objects of the category. An essential point of \(\Top(K)\) would be a point of \(K\) with a smallest open neighbourhood \cite[IV, 7.6~b)]{SGA4}. There is none. If one of the projections were essential, then so would be its composite with the essential morphism \(\Top(\{0,1\}^n)\to\Set\), and \(K\) would be locally connected \cite[IV, 7.6~i)]{SGA4}.
+\end{proof}
+
+By a theorem of Moerdijk the projections are connected and locally connected, and therefore essential, if all transition morphisms are connected and locally connected \cite[Theorem~5.1]{Moerdijk1986}. In the counterexample the transition morphisms are locally connected but not connected.
+
+He then calculates \(\mathscr X\) in the case that the \(f_{ij}\) have right adjoints \(g_{ji}\colon C_i\to C_j\). Let \(C\) be the inductive limit of the categories \(C_i\) with the functors \(g_{ji}\), and let \(\alpha_i\colon C_i\to C\) be the canonical functors. For \(x\in C_j\), \(i\in I\) and \(l\ge k\ge i,j\) the adjunction morphism \(f_{kl}g_{lk}\to\id\) gives an arrow
+\[
+  f_{il}g_{lj}(x)\cong f_{ik}f_{kl}g_{lk}g_{kj}(x)\longrightarrow f_{ik}g_{kj}(x).
+\]
+So the objects \(f_{ik}g_{kj}(x)\) form a projective system in \(C_i\).
+
+\begin{proposition}\label{prop:vi1-filtered-presheaf-limits}
+  Suppose that the functors \(f_{ij}\) have right adjoints \(g_{ji}\).
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item \(\mathscr X\) is the topos of presheaves on \(C\), with \(p_{i*}(F)=F\circ\alpha_i\). The functor \(p_i^*\) extends \(\alpha_i\) and commutes with inductive limits. For \(G\in\widehat C_i\) and \(x\in C_j\),
+      \begin{equation}\label{eq:vi1-presheaf-limit-inverse-image}
+        p_i^*(G)(\alpha_j(x))=\colim_{k\ge i,j}G(f_{ik}g_{kj}(x)).
+      \end{equation}
+    \item Suppose that in \(C_i\) every projector has an image. Then \(p_i\) is essential if and only if \(\alpha_i\) has a left adjoint \(\varphi_i\colon C\to C_i\). In this case \(p_i^*(G)=G\circ\varphi_i\).
+    \item If the functors \(g_{ji}\) are fully faithful, all \(p_i\) are essential, and \(\varphi_i(\alpha_j(x))=f_{ij}(x)\) for \(j\ge i\).
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\textup{(a)}: \cite[cote~161-3, scan~16]{GrothCote161-3}, where the right-hand side of~\eqref{eq:vi1-presheaf-limit-inverse-image} is left blank.}
+
+\begin{proof}
+  (a) By Proposition~\ref{prop:vi1-sheaf-colimits}, for the trivial topology, \(\uHom_{\mathrm{top}}(X,\widehat C)^\op\) is the category of the functors \(u\colon C\to X\) for which the extension \(\widehat u\colon\widehat C\to X\) is left exact. We call such functors flat. The functor \(G\mapsto G\circ f_{ij}\) carries \(\Hom(-,y)\) to \(\Hom(f_{ij}(-),y)=\Hom(-,g_{ji}(y))\), so it extends \(g_{ji}\). Hence a family of morphisms from \(X\) to the \(\widehat C_i\) with transitive isomorphisms is a family of flat functors \(u_i\colon C_i\to X\) with \(u_jg_{ji}\cong u_i\). This is a functor \(u\colon C\to X\) for which all \(u\alpha_i\) are flat. We show that this holds if and only if \(u\) is flat.
+
+  Let \((\alpha_i)_!\colon\widehat C_i\to\widehat C\) be the functor that extends \(\alpha_i\) and commutes with inductive limits. We first prove~\eqref{eq:vi1-presheaf-limit-inverse-image} for this functor. Both sides commute with inductive limits in \(G\), and for \(G=\Hom(-,y)\) we have
+  \[
+    \Hom_C(\alpha_j(x),\alpha_i(y))=\colim_k\Hom_{C_k}(g_{kj}(x),g_{ki}(y))=\colim_k\Hom_{C_i}(f_{ik}g_{kj}(x),y).
+  \]
+  Since filtered inductive limits of sets commute with finite projective limits, \((\alpha_i)_!\) is left exact. So if \(\widehat u\) is left exact, then \((u\alpha_i)^\wedge=\widehat u\circ(\alpha_i)_!\) is left exact. Conversely, for \(F\in\widehat C\) the category \(C/F\) is the filtered inductive limit of the categories \(C_i/(F\circ\alpha_i)\), and therefore \(\widehat u(F)=\colim_i(u\alpha_i)^\wedge(F\circ\alpha_i)\). This is a filtered inductive limit of left exact functors of \(F\), hence left exact.
+
+  So \(\widehat C\) is the limit, and \(p_i^*=(\alpha_i)_!\). Its right adjoint is \(F\mapsto F\circ\alpha_i\).
+
+  (b) If \(\alpha_i\) has a left adjoint \(\varphi_i\), then \((\alpha_i)_!\) carries \(\Hom(-,y)\) to \(\Hom(-,\alpha_i(y))=\Hom(\varphi_i(-),y)\). So \(p_i^*(G)=G\circ\varphi_i\), and \(p_i\) is essential. Conversely, suppose that \(p_i^*\) commutes with projective limits. Then for \(c\in C\) the functor \(G\mapsto p_i^*(G)(c)\) commutes with all limits and is the inverse image functor of an essential point of \(\widehat C_i\). By the hypothesis on \(C_i\) it is \(G\mapsto G(z)\) for an object \(z\) of \(C_i\) \cite[IV, 7.6~e)]{SGA4}. With \(G=\Hom(-,y)\) this gives \(\Hom(z,y)\cong\Hom_C(c,\alpha_i(y))\), functorially in \(y\).
+
+  (c) If the \(g_{lk}\) are fully faithful, then \(f_{kl}g_{lk}\cong\id\), so for \(k\ge j\ge i\) the object \(f_{ik}g_{kj}(x)\cong f_{ij}(x)\) does not depend on \(k\). Now use~\eqref{eq:vi1-presheaf-limit-inverse-image}.
+\end{proof}
+
+Even if the right adjoints exist, the projections need not be essential.
+
+\begin{example}\label{ex:vi1-non-essential-projection}
+  Let \(C_n\) be the ordered set \(\mathbb Z\) for all \(n\in\mathbb N\), and let \(f_{n,n+1}(x)=2x\). The right adjoint is \(y\mapsto[y/2]\), the integral part. If one applies it repeatedly, every integer becomes \(0\) or \(-1\). So \(C\) is the ordered set \(\{-1<0\}\), and \(\mathscr X\) is the topos of presheaves on it. Formula~\eqref{eq:vi1-presheaf-limit-inverse-image} gives \(p_0^*(G)(0)=G(0)\) and
+  \[
+    p_0^*(G)(-1)=\colim_kG(-2^k)=\colim_{y\to-\infty}G(y).
+  \]
+  The functor \(\alpha_0\) has no left adjoint, since \(-1\le\alpha_0(y)\) for all \(y\in\mathbb Z\), and there is no smallest integer. So \(p_0\) is not essential.
+\end{example}
+
+\section{Products of topological spaces}\label{sec:vi1-products-of-spaces}
+
+Let \((X_i)_{i\in I}\) be a family of nonempty topological spaces and \(Z=\prod X_i\). We write \(\Op(X)\) for the ordered set of the open subsets of a space \(X\). The projections of \(Z\) define a morphism
+\begin{equation}\label{eq:vi1-spatial-prod}
+  c\colon\Top(Z)\longrightarrow\prod_{i\in I}\Top(X_i),
+\end{equation}
+and Grothendieck asks when it is an equivalence.
+
+By Proposition~\ref{prop:vi1-topos-products-family} the topos \(P=\prod\Top(X_i)\) is the category of sheaves on the ordered set \(\prod'\Op(X_i)\) of the families \((U_i)\) of open sets with \(U_i=X_i\) for all but finitely many \(i\), for the topology \(\pi\) that is generated by the coverings in one variable. We call such a family a \emph{cylinder} and denote it by the open subset \(\prod U_i\) of \(Z\). (All families with an empty factor give the empty set. They also give the same subobject of the final object of \(P\), the empty one, since they are covered by the empty family.) The cylinders form a basis of the topology of \(Z\). A family of cylinders \(W_\lambda\subset W\) with \(W=\bigcup W_\lambda\) need not cover \(W\) for the topology \(\pi\). We write \(\sup W_\lambda\) for the supremum in the ordered set \(\Op(P)\) of the subobjects of the final object of \(P\). So the family covers \(W\) for \(\pi\) if and only if \(\sup W_\lambda=W\).
+
+\begin{proposition}\label{prop:vi1-product-comparison}
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item \(c\) is an embedding. Every point of \(P\) factors through \(\Top(Z)\), and \(\Top(Z)\) is the smallest subtopos of \(P\) with this property.
+    \item The following are equivalent:
+      \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.6em]
+        \item \(c\) is an equivalence;
+        \item \(P\) has enough points;
+        \item if a cylinder \(W\) is the union of cylinders \(W_\lambda\), then \(\sup W_\lambda=W\);
+        \item for every complete lattice \(\sigma\) in which finite infima distribute over arbitrary suprema, the maps \(\gamma\colon\Op(Z)\to\sigma\) that commute with arbitrary suprema and finite infima correspond bijectively to the families of such maps \(\gamma_i\colon\Op(X_i)\to\sigma\), by \(\gamma_i(U)=\gamma(\mathrm{pr}_i^{-1}(U))\).
+      \end{enumerate}
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\cite[cote~161-3, scans~10, 29]{GrothCote161-3}, for two factors, with a note in the margin that \textup{(a)} and \textup{(ii)} hold for any family. In \textup{(iv)} he proves injectivity and asks for bijectivity.}
+
+\begin{proof}
+  (a) Let \(F\) be a sheaf on \(Z\). Then \(c_*(F)\) is the restriction of \(F\) to the cylinders, and \(c^*c_*(F)\) is the sheaf associated with the presheaf \(V\mapsto\colim_{V\subset W}F(W)\), where \(W\) runs over the cylinders that contain \(V\). Its stalk at \(z\) is \(\colim_{z\in W}F(W)=F_z\), because the cylinders form a basis. So \(c^*c_*(F)=F\), and \(c\) is an embedding.
+
+  The points of \(\Top(X)\) are the irreducible closed subsets of \(X\) \cite[IV, 7.1.6]{SGA4}. So a point of \(P\) is a family of irreducible closed subsets \(F_i\) of \(X_i\). The product \(\prod F_i\) is closed and irreducible, since two nonempty cylinders \(\prod(U_i\cap F_i)\) and \(\prod(V_i\cap F_i)\) of it have a common point. It defines a point of \(\Top(Z)\) with the image \((F_i)\). Hence all points of \(P\) factor through \(\Top(Z)\). Now let \(P'\) be a subtopos of \(P\) through which all points of \(P\) factor, and let \(s\) be an arrow of \(P\) that becomes an isomorphism in \(P'\). Then \(s\) becomes an isomorphism at every point of \(P\), in particular at the points of \(Z\), and \(c^*(s)\) is an isomorphism. So \(\Top(Z)\subset P'\) \cite[IV, 9.1.7]{SGA4}.
+
+  (b) By (a), \(\Top(Z)\) is the category of the sheaves on \(\prod'\Op(X_i)\) for the topology \(\pi'\) of the coverings in the sense of sets, which is finer than \(\pi\). So \(c\) is an equivalence if and only if \(\pi=\pi'\), and this is (iii). Clearly (i) implies (ii). If \(P\) has enough points, then an arrow \(s\) of \(P\) for which \(c^*(s)\) is an isomorphism is an isomorphism by (a), and \(c\) is an equivalence.
+
+  For \(\sigma\) as in (iv) let \(\Sh(\sigma)\) be the topos of sheaves on \(\sigma\) for the topology defined by the suprema. The subobjects of its final object are the elements of \(\sigma\). By \cite[IV, 4.9.4]{SGA4} the morphisms \(\Sh(\sigma)\to\Top(X)\) are the maps \(\Op(X)\to\sigma\) that commute with arbitrary suprema and finite infima. So (i) implies (iv). Suppose (iv), and take \(\sigma=\Op(P)\) with the maps \(\gamma_i\) that carry \(U\) to the cylinder \(\mathrm{pr}_i^{-1}(U)\). The corresponding map \(\gamma\colon\Op(Z)\to\Op(P)\) is the identity on the cylinders. Hence \(W=\bigcup W_\lambda\) implies \(W=\sup W_\lambda\).
+\end{proof}
+
+In particular \(\Top(X\times Y)\) depends only on the topoi \(\Top(X)\) and \(\Top(Y)\), as he remarks at the beginning. The topos \(P\) is generated by the subobjects of its final object. If it does not have enough points, it is not the topos of any space \cite[IV, 7.1.9]{SGA4}. The ordered set \(\Op(P)\) describes the product of the \(X_i\) in the category of locales, in which a space is replaced by the lattice of its open sets. Its existence is due to B\'enabou, as Isbell reports \cite[p.~116]{Isbell1981}. For this reason the following results are found in the literature under the name of products of locales. A locale is called spatial if it comes from a space.
+
+\begin{proposition}\label{prop:vi1-spatial-product}
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item Suppose that every nonempty locally closed subset of \(X\) contains a point that has a quasi-compact neighbourhood in this subset. This holds, for example, if every point of \(X\) has a fundamental system of quasi-compact neighbourhoods. Then \(\Top(X\times Y)\to\Top(X)\times\Top(Y)\) is an equivalence for every space \(Y\).
+    \item Suppose that all but at most one of the spaces \(X_i\) satisfy the condition in \textup{(a)} and that all but finitely many of them are quasi-compact. Then \(\Top(\prod X_i)\to\prod\Top(X_i)\) is an equivalence.
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\cite[cote~161-3, scans~10--13]{GrothCote161-3}. For the credit in the literature see the text after Theorem~\ref{thm:vi1-isbell-c-scattered}.}
+
+\begin{proof}
+  (a) Let \(U\times V=\bigcup_{\lambda\in\Lambda}U_\lambda\times V_\lambda\) be a covering of a cylinder by cylinders and \(S=\sup U_\lambda\times V_\lambda\). Suprema of open sets in one variable are unions, so there is a largest open subset \(U'\) of \(U\) with \(U'\times V\le S\). Suppose that \(L=U\smallsetminus U'\) is not empty. Let \(x\) be a point of \(L\) that has a quasi-compact neighbourhood \(T\) in \(L\), and let \(U''\subset U\) be an open neighbourhood of \(x\) with \(U''\cap L\subset T\). For \(y\in V\) the set \(T\times\{y\}\) is contained in the union of finitely many \(U_\lambda\times V_\lambda\) with \(y\in V_\lambda\). Let \(V_y\) be the intersection of these \(V_\lambda\). The union of the corresponding \(U_\lambda\) contains \(T\). Together with \(U'\) it contains \(U'\cup U''\). Hence \((U'\cup U'')\times V_y\le S\). This holds for all \(y\in V\), so \((U'\cup U'')\times V\le S\), and \(U'\) was not maximal. Therefore \(U'=U\) and \(S=U\times V\).
+
+  (b) For finite \(I\) this follows from (a) by induction. In general let \(W=\bigcup W_\lambda\) be a covering of a cylinder by cylinders and \(S=\sup W_\lambda\). Choose a finite subset \(J\) of \(I\) such that \(X_i\) is quasi-compact for \(i\notin J\) and such that \(W=U\times Q\) with \(U\) open in \(\prod_{i\in J}X_i\) and \(Q=\prod_{i\notin J}X_i\). For \(z\in U\) the set \(\{z\}\times Q\) is quasi-compact. So it is contained in the union of finitely many \(W_\lambda\), and this union also contains \(U_z\times Q\) for a cylinder \(U_z\subset U\) around \(z\). These finitely many \(W_\lambda\) are inverse images of cylinders of a finite partial product. There the assertion is known, so \(U_z\times Q\le S\). As it is known for \(J\), too, we can take the supremum over all \(z\in U\) and obtain \(W\le S\).
+\end{proof}
+
+In the statement on scan~12 all factors but one are quasi-compact. A few lines below he notes that finitely many exceptions are allowed.
+
+\begin{counterexample}[Isbell]\label{ce:vi1-nonspatial-product}
+  Let \(T\) be a nonempty Hausdorff space, and let \(D\) and \(E\) be two dense subspaces of \(T\) without a common point. Then \(\Top(D\times E)\to\Top(D)\times\Top(E)\) is not an equivalence.
+\end{counterexample}
+\sourcecredit{Isbell \cite[Theorem~2]{Isbell1981}. The covering in the proof is his. A homomorphism to the regular open sets takes the place of the intersection of the two sublocales. Bannister has the statement in this form. He uses forcing with the open subsets of \(T\), which comes to the same \cite[Proposition~3.15]{Bannister2024}.}
+
+\begin{proof}
+  Let \(\sigma\) be the ordered set of the regular open subsets of \(T\), that is of the open sets \(U\) that are the interior of their closure. It is a complete Boolean algebra. The infimum of two elements is their intersection, and the supremum of a family is the interior of the closure of the union. Let \(r(U)\) be the interior of the closure of an open set \(U\). The map \(r\colon\Op(T)\to\sigma\) commutes with arbitrary suprema and with finite infima. As \(D\) is dense, \(U\) and \(U\cap D\) have the same closure, so \(r(U)\) depends only on \(U\cap D\). Therefore \(U\cap D\mapsto r(U)\) is a map \(\Op(D)\to\sigma\) that commutes with arbitrary suprema and finite infima. The same holds for \(E\).
+
+  Suppose that \(c\) is an equivalence. By Proposition~\ref{prop:vi1-product-comparison}(iv) there is a map \(\gamma\colon\Op(D\times E)\to\sigma\) that commutes with suprema and satisfies \(\gamma((U\cap D)\times(V\cap E))=r(U)\cap r(V)\). Two points \(x\in D\) and \(y\in E\) are different, so they have disjoint open neighbourhoods in \(T\). Hence \(D\times E\) is the union of the sets \((U\cap D)\times(V\cap E)\) with \(U\cap V=\emptyset\). For these \(r(U)\cap r(V)=r(\emptyset)=\emptyset\). It follows that \(\gamma(D\times E)=\emptyset\). But \(\gamma(D\times E)=r(T)=T\).
+\end{proof}
+
+For example, one can take the rational and the irrational numbers in \(T=\mathbb R\), or the sets \(\mathbb Q\) and \(\mathbb Q+\sqrt2\). So \(\Top(\mathbb Q\times\mathbb Q)\) is not \(\Top(\mathbb Q)\times\Top(\mathbb Q)\). This example is in Johnstone's account of locales \cite[p.~44]{Johnstone1983}.
+
+For completely regular spaces the counterexample shows that Grothendieck's condition is the right one. In a regular space a point with a compact neighbourhood has a fundamental system of compact neighbourhoods. Therefore the condition in Proposition~\ref{prop:vi1-spatial-product}(a) can be checked on closed subsets.
+
+\begin{theorem}[Isbell]\label{thm:vi1-isbell-c-scattered}
+  For a completely regular Hausdorff space \(X\) the following are equivalent:
+  \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.6em]
+    \item \(\Top(X\times Y)\to\Top(X)\times\Top(Y)\) is an equivalence for every space \(Y\);
+    \item every nonempty closed subset \(H\) of \(X\) contains a point that has a compact neighbourhood in \(H\).
+  \end{enumerate}
+\end{theorem}
+\sourcecredit{Isbell \cite[Theorem~4]{Isbell1981}. That \textup{(ii)} implies \textup{(i)} is also proved in \cite[cote~161-3, scans~11--12]{GrothCote161-3}.}
+
+\begin{proof}
+  Suppose (ii), and let \(L\) be a nonempty locally closed subset of \(X\). It is open in its closure \(\overline L\). The set of the points of \(\overline L\) that have a compact neighbourhood in \(\overline L\) is open. It is also dense in \(\overline L\). To see this, let \(V\) be a nonempty open subset of \(\overline L\), and apply (ii) to the closure of \(V\). A point of this closure has a compact neighbourhood, whose interior meets \(V\). So some point of \(V\) has a compact neighbourhood in the closure of \(V\), and by regularity it has one in \(V\). Hence some point of \(L\) has a compact neighbourhood in \(\overline L\), and by regularity in \(L\). Now (i) follows from Proposition~\ref{prop:vi1-spatial-product}(a).
+
+  Suppose that no point of the nonempty closed subset \(H\) has a compact neighbourhood in \(H\). Let \(T\) be the closure of \(H\) in a compactification of \(X\), and let \(E=T\smallsetminus H\). Then \(H=T\cap X\) is dense in \(T\). The set \(E\) is dense, too. Otherwise \(H\) would contain a nonempty open subset of the compact space \(T\), and the points of this subset would have compact neighbourhoods in \(H\). By Counterexample~\ref{ce:vi1-nonspatial-product} the morphism \(\Top(H\times E)\to\Top(H)\times\Top(E)\) is not an equivalence. The subtopos \(\Top(H)\times\Top(E)\) of \(\Top(X)\times\Top(E)\) is the closed subtopos that is complementary to the open set \((X\smallsetminus H)\times E\). If (i) held for \(Y=E\), it would be the closed subtopos \(\Top(H\times E)\) of \(\Top(X\times E)\), a contradiction.
+\end{proof}
+
+Completely regular spaces with property (ii) are called \(C\)-scattered. Telg\'arsky introduced them in his work on products of paracompact spaces \cite[p.~60]{Telgarsky1971}. All locally compact spaces and all scattered spaces have this property. The space of rational numbers and the space of irrational numbers do not have it.
+
+Isbell wrote in 1972 that he did not know whether \(\Top(X\times Y)\) is always the product if \(X\) is compact \cite[p.~5]{Isbell1972}. The answer is a special case of Proposition~\ref{prop:vi1-spatial-product}(a). In print it is due to Dowker and Strauss for Hausdorff spaces \cite{DowkerStrauss1977}, as Isbell reports, and to Isbell for all locally quasi-compact spaces \cite[Theorem~1]{Isbell1981}. For arbitrary sober spaces Isbell requires that every nonempty closed subset \(H\) contain a point with a locally quasi-compact neighbourhood in \(H\) \cite[Theorem~4]{Isbell1981}. This implies Grothendieck's condition, and for regular spaces the two are equivalent. Grothendieck's pages are not dated. For \(\infty\)-topoi the locally compact case is in Lurie \cite[Proposition~7.3.1.11]{LurieHTT}. If one asks for a given pair of spaces, and not for all \(Y\), the answer is more complicated. Plewe determines the pairs of metrizable spaces for which \(c\) is an equivalence. It fails to be one if and only if \(X\) and \(Y\) have closed subspaces that can be embedded as dense subspaces without a common point in the Cantor space. So Isbell's construction explains all counterexamples with metrizable spaces. Plewe also proves that a metrizable space \(X\) satisfies (i) if and only if it is completely metrizable and has no closed subspace homeomorphic to the space of irrational numbers \cite{Plewe1996}.
+
+\section{Infinite products}\label{sec:vi1-infinite-products}
+
+Proposition~\ref{prop:vi1-spatial-product}(b) requires that almost all factors are quasi-compact. Grothendieck continues with the title ``Contr'exemples pour des produits infinis'' and takes discrete spaces \(X_i\) \cite[cote~161-3, scans~13, 15]{GrothCote161-3}. We determine what happens for discrete spaces, and more generally for locally quasi-compact ones.
+
+\begin{theorem}\label{thm:vi1-infinite-products}
+  Let \((X_i)_{i\in I}\) be a family of nonempty topological spaces.
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item Suppose that in every \(X_i\) each point has a fundamental system of quasi-compact neighbourhoods and that all but countably many \(X_i\) are quasi-compact. Then \(\Top(\prod X_i)\to\prod\Top(X_i)\) is an equivalence.
+    \item Suppose that uncountably many \(X_i\) have a countable open covering that contains no finite covering. Then \(\Top(\prod X_i)\to\prod\Top(X_i)\) is not an equivalence.
+  \end{enumerate}
+  In particular, for discrete spaces \(X_i\) this morphism is an equivalence if and only if all but countably many \(X_i\) are finite. For locally compact metrizable spaces it is one if and only if all but countably many \(X_i\) are compact.
+\end{theorem}
+\sourcecredit{For completely metrizable spaces the countable case is due to Isbell \cite[Theorem~3.12 and p.~30]{Isbell1972}. For other results see the text after the proof.}
+
+The last statement follows from (a) and (b). An infinite discrete space, and more generally a metrizable space that is not compact, has a countable open covering without a finite one.
+
+\begin{proof}[Proof of \textup{(a)}]
+  Let \(W=\bigcup W_\lambda\) be a covering of a cylinder by cylinders and \(S=\sup W_\lambda\). We can replace the factors \(X_i\) by open subsets for finitely many \(i\), and therefore suppose that \(W=\prod X_i\). Let \(A\) be a countable subset of \(I\) with the elements \(a_1,a_2,\dots\) such that \(X_i\) is quasi-compact for \(i\notin A\). For open sets \(V_k\subset X_{a_k}\) let \([V_1,\dots,V_n]\) be the cylinder of all \(z\) with \(z_{a_k}\in V_k\) for \(k\le n\).
+
+  Suppose that \(S\ne W\). The space \(X_{a_n}\) is the union of the interiors of its quasi-compact subsets. So \([V_1,\dots,V_{n-1}]\) is the supremum of the cylinders \([V_1,\dots,V_{n-1},V]\), where \(V\) runs over these interiors. If it is not \(\le S\), then one of the \([V_1,\dots,V_{n-1},V]\) is not \(\le S\). In this way we choose successively open sets \(V_n\) and quasi-compact sets \(K_n\) with \(V_n\subset K_n\subset X_{a_n}\) such that \([V_1,\dots,V_n]\not\le S\) for all \(n\).
+
+  The set \(K\) of all \(z\) with \(z_{a_n}\in K_n\) for all \(n\) is a product of quasi-compact spaces, so it is quasi-compact. Hence it is contained in the union of finitely many \(W_\lambda\). Let \(J\) be a finite subset of \(I\) such that these \(W_\lambda\) are inverse images of cylinders of \(\prod_{i\in J}X_i\) and such that \(J\cap A=\{a_1,\dots,a_n\}\) for some \(n\). The image of \(K\) in \(\prod_{i\in J}X_i\) is the product of \(K_1,\dots,K_n\) and of the \(X_i\) with \(i\in J\smallsetminus A\). It contains the image of \([V_1,\dots,V_n]\). For the finite product we can apply Proposition~\ref{prop:vi1-spatial-product}. So \([V_1,\dots,V_n]\) is \(\le\) the supremum of these finitely many \(W_\lambda\), and therefore \(\le S\). This is a contradiction.
+\end{proof}
+
+The idea of the proof of (b) is seen best if uncountably many of the \(X_i\) are the discrete space \(\mathbb N\). An element \(z\) of \(\prod X_i\) then contains a map from an uncountable set to \(\mathbb N\), and this map is not injective. So the product is covered by the cylinders \(\{z\mid z_i=z_j=n\}\) with \(i\ne j\). The product topos does not see this covering. Every finite set of the conditions that say that \(z\) is injective can be satisfied, and this is enough to construct a topos over the \(\Top(X_i)\) in which the ``coordinates'' are different from each other. This is the method of forcing in the language of topoi. In place of injective maps it uses maps to \(\mathbb N\) which take values \(\le n\) at most \(n\) times.
+
+\begin{proof}[Proof of \textup{(b)}]
+  Let \(I_0\) be the set of the indices \(i\) for which \(X_i\) has such a covering. For \(i\in I_0\) there is an increasing sequence of open subsets \(U_{i,0}\subset U_{i,1}\subset\cdots\) with the union \(X_i\) and \(U_{i,n}\ne X_i\) for all \(n\). For \(x\in X_i\) let \(h_i(x)\) be the least \(n\) with \(x\in U_{i,n}\). This function is not bounded on \(X_i\).
+
+  For \(n\in\mathbb N\) and a subset \(M\) of \(I_0\) with \(n+1\) elements let \(W_M\) be the cylinder of all \(z\in\prod X_i\) with \(z_i\in U_{i,n}\) for \(i\in M\). These cylinders cover \(\prod X_i\). To see this, let \(z\) be an element of the product. The set \(I_0\) is the union of the sets \(\{i\in I_0\mid h_i(z_i)\le n\}\) for \(n\in\mathbb N\). As it is uncountable, one of these sets is infinite. It contains \(n+1\) elements, and \(z\in W_M\) for the set \(M\) of these elements. We show that \(\sup W_M\) is not \(\prod X_i\).
+
+  Let \(Q\) be the set of the finite partial families \(p=(p_i)\), where \(i\) runs over a finite subset \(\operatorname{dom}(p)\) of \(I_0\) and \(p_i\in X_i\), such that for every \(n\in\mathbb N\) there are at most \(n\) indices \(i\) with \(h_i(p_i)\le n\). We call a subset of \(Q\) open if it contains with \(p\) all families that extend \(p\). Let \(\sigma\) be the complete Boolean algebra of the regular open subsets of the space \(Q\), and let \(r(G)\) be the interior of the closure of an open set \(G\), as in the proof of Counterexample~\ref{ce:vi1-nonspatial-product}. For \(i\in I_0\) every \(p\in Q\) can be extended to an element of \(Q\) that is defined at \(i\): if \(i\notin\operatorname{dom}(p)\) and \(\operatorname{dom}(p)\) has \(m-1\) elements, let \(p_i\) be a point of \(X_i\) with \(h_i(p_i)>m\). Then the condition is not changed for \(n\le m\), and it holds for \(n>m\) since there are only \(m\) indices. So the sets \(\{p\mid p_i=x\}\) for \(x\in X_i\) are open and disjoint, and their union is dense in \(Q\). Therefore
+  \[
+    \gamma_i(U)=r(\{p\in Q\mid i\in\operatorname{dom}(p),\ p_i\in U\})
+  \]
+  defines a map \(\gamma_i\colon\Op(X_i)\to\sigma\) that commutes with arbitrary suprema and finite infima. For \(i\notin I_0\) we choose a point \(x_i\) of \(X_i\) and put \(\gamma_i(U)=Q\) if \(x_i\in U\) and \(\gamma_i(U)=\emptyset\) otherwise.
+
+  The maps \(\gamma_i\) define morphisms \(\Sh(\sigma)\to\Top(X_i)\), as in the proof of Proposition~\ref{prop:vi1-product-comparison}, hence a morphism from \(\Sh(\sigma)\) to \(\prod\Top(X_i)\). Its inverse image functor gives a map \(\gamma\) from the subobjects of the final object of \(\prod\Top(X_i)\) to \(\sigma\) that commutes with arbitrary suprema and finite infima. For a set \(M\) with \(n+1\) elements
+  \[
+    \gamma(W_M)=\bigcap_{i\in M}\gamma_i(U_{i,n})=r(\{p\in Q\mid M\subset\operatorname{dom}(p),\ h_i(p_i)\le n\text{ for }i\in M\})=\emptyset,
+  \]
+  because there is no such \(p\). So \(\gamma(\sup W_M)=\emptyset\). As \(\gamma(\prod X_i)=Q\) is not empty, \(\sup W_M\ne\prod X_i\).
+\end{proof}
+
+\begin{correction}[161-3, scans~13, 15]\label{corr:vi1-infinite-discrete-products}
+  For discrete spaces \(X_i\) he wants to show that \(\pi\) is not the topology that comes from the product space ``si \(I\) infini et les \(X_i\) ne sont pas presque tous finis''. He chooses a finite subset \(J(z)\) of \(I\) for every \(z\in\prod X_i\) and considers the covering by the cylinders \(V_z\) of the elements that agree with \(z\) on \(J(z)\) (he writes \(J-J(z)\) for \(J(z)\)). The page ends with the question whether these cylinders always cover the product for \(\pi\), and there is a question mark in the margin. By Theorem~\ref{thm:vi1-infinite-products} they always do if only countably many \(X_i\) are infinite. In this case the two topologies agree, and his statement is false. If uncountably many \(X_i\) are infinite, his statement is right. The proof of (b) gives a choice of the sets \(J(z)\) for which the \(V_z\) do not cover the product: take for \(J(z)\) one of the sets \(M\) with \(z\in W_M\).
+\end{correction}
+
+The hypothesis on the factors in (a) cannot be weakened for one of them, although this is possible in Proposition~\ref{prop:vi1-spatial-product}(b). By (a) the product of countably many copies of \(\Top(\mathbb N)\) is \(\Top(\mathbb N^{\mathbb N})\), and \(\mathbb N^{\mathbb N}\) is homeomorphic to the space of irrational numbers. By Counterexample~\ref{ce:vi1-nonspatial-product} its product with \(\Top(\mathbb Q)\) is not the topos of the product space. So \(c\) is not an equivalence for the family of spaces \(\mathbb Q,\mathbb N,\mathbb N,\dots\).
+
+For products of completely metrizable spaces the subject begins with Isbell. He proves that the product of countably many such spaces as locales is the product space. If uncountably many separable ones are given, the product locale is paracompact \cite[3.10, 3.12, 3.13]{Isbell1972}. The product space of uncountably many infinite discrete spaces is not normal, by a theorem of A.~H.~Stone \cite{Stone1948}. So these two results together imply (b) for countable discrete spaces. Bannister proves (b) in another way for uncountably many copies of \(\mathbb N\), by the method of forcing, from an example of Zapletal \cite[Corollary~3.13]{Bannister2024}, \cite[Section~13]{Zapletal2015}. We have not found (b) for general spaces in the literature.
+
+For the countable case there are more general theorems. By a theorem of Heckmann a locale is spatial if it is defined by countably many relations in the open sets of a locally compact sober space \cite{Heckmann2015}, and the product of countably many locally quasi-compact sober spaces is of this kind. It is a countable intersection of open subspaces in the product of the quasi-compact spaces that one obtains by adding to each \(X_i\) a point whose only neighbourhood is the whole space. Hohti gives an account of further results on infinite products, in particular those of Plewe \cite[Section~4]{Hohti2005}. In the proof of Proposition~\ref{prop:vi1-spatial-product}(b) Grothendieck writes the product as a filtered limit of the finite products. For filtered limits in general nothing similar holds: He and Plewe have an example of a filtered system of quasi-compact spaces whose limit as topoi is not the topos of a space \cite{HePlewe2002}.
+
+\section{The questions and their answers}\label{sec:vi1-limits-answers}
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.42\textwidth}>{\raggedright\arraybackslash}p{0.39\textwidth}@{}}
+\toprule
+Scan & Statement or question & Answer \\
+\midrule
+\endfirsthead
+\toprule
+Scan & Statement or question & Answer \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{3}{@{}l}{\emph{Cote~161-2}}\\* \addlinespace[0.35em]
+18 & The functors on a small category are represented by a topos & Right: Lemma~\ref{lem:vi1-functors-on-small-category}(a) \\ \addlinespace[0.35em]
+18--19 & The structures represented by \(R\) that invert given arrows are represented by a subtopos & Right: Lemma~\ref{lem:vi1-subtopos-of-arrows} \\ \addlinespace[0.35em]
+22 & Fibre products of topoi exist & Right: Theorem~\ref{thm:vi1-limits-of-topoi}(a) \\ \addlinespace[0.35em]
+22 & The image of the first factor generates the fibre product & Not in general: Correction~\ref{corr:vi1-image-not-generating} \\ \addlinespace[0.35em]
+23 & Every small projective system of topoi has a limit & Right: Theorem~\ref{thm:vi1-limits-of-topoi}(a) \\ \addlinespace[0.35em]
+23 & Generators of a filtered limit & Right: Theorem~\ref{thm:vi1-limits-of-topoi}(c) \\ \addlinespace[0.7em]
+\multicolumn{3}{@{}l}{\emph{Cote~161-3}}\\* \addlinespace[0.35em]
+4 & \(\Pi(E,F)\) and its descriptions; it is a topos & Right: Theorem~\ref{thm:vi1-topos-products}(a), (b) \\ \addlinespace[0.35em]
+5 & Direct image functor of \(u\times v\); the inverse image functor? & Right; formula in Theorem~\ref{thm:vi1-topos-products}(c) \\ \addlinespace[0.35em]
+6--7 & \(\Pi(E,F)\) is the product of \(E\) and \(F\) & Right: Theorem~\ref{thm:vi1-topos-products}(b). On scan~6 ``\`a droite'' should read ``\`a gauche'' \\ \addlinespace[0.35em]
+8--9 & Products of arbitrary families & Right: Proposition~\ref{prop:vi1-topos-products-family} \\ \addlinespace[0.35em]
+9 & (Cancelled) General limits from products & Obtained in another way: Theorem~\ref{thm:vi1-limits-of-topoi} \\ \addlinespace[0.35em]
+10 & \(\Top(X\times Y)\) is a subtopos of the product; equality if and only if there are enough points & Right: Proposition~\ref{prop:vi1-product-comparison} \\ \addlinespace[0.35em]
+10--12 & Sufficient conditions for equality & Right: Proposition~\ref{prop:vi1-spatial-product}(a). For completely regular spaces the condition is necessary: Theorem~\ref{thm:vi1-isbell-c-scattered} \\ \addlinespace[0.35em]
+12--13 & Infinite products & Right: Proposition~\ref{prop:vi1-spatial-product}(b) \\ \addlinespace[0.35em]
+13, 15 & Infinite products of discrete spaces are counterexamples; do the \(V_z\) always cover? & Only if uncountably many of the spaces are infinite: Theorem~\ref{thm:vi1-infinite-products}, Correction~\ref{corr:vi1-infinite-discrete-products} \\ \addlinespace[0.35em]
+16 & Is a filtered limit of topoi \(\widehat C_i\) again a topos \(\widehat C\), with essential projections? & Not in general: Counterexample~\ref{ce:vi1-cantor-limit}, Example~\ref{ex:vi1-non-essential-projection} \\ \addlinespace[0.35em]
+16 & The limit if the \(f_{ij}\) have right adjoints; formula for \(p_i^*\) (blank) & Right; formula~\eqref{eq:vi1-presheaf-limit-inverse-image} \\ \addlinespace[0.35em]
+18--19 & \(\alpha\) and \(\beta\) are adjoint; \(j\) is an isomorphism if the topology is coarser than the canonical one & Right: Proposition~\ref{prop:vi1-sheaf-colimits}(a) \\ \addlinespace[0.35em]
+20 & Does \(\beta(u_0)\) commute with inductive limits? & Not in general: Counterexample~\ref{ce:vi1-epimorphic-not-enough} \\ \addlinespace[0.35em]
+21 & Characterization of the functors that extend to sheaves & Right: Proposition~\ref{prop:vi1-sheaf-colimits}(b) \\ \addlinespace[0.35em]
+21--22 & Is it enough that covering families go to epimorphic families? & No, as he notes: Counterexample~\ref{ce:vi1-epimorphic-not-enough}. Yes for functors to a topos that commute with fibre products: Proposition~\ref{prop:vi1-sheaf-colimits}(c) \\ \addlinespace[0.35em]
+29 & Let \(\Op(X)\to\sigma\) and \(\Op(Y)\to\sigma\) commute with suprema and finite infima. Do they come from such a map \(\Op(X\times Y)\to\sigma\)? & For all \(\sigma\) if and only if \(\Top(X\times Y)\) is the product: Proposition~\ref{prop:vi1-product-comparison} \\
+\end{longtable}
+}
