@@ -1,4 +1,4 @@
-# Small finite computations for Chapter 7.
+# Small finite computations for the chapter on contractibility.
 import itertools
 from fractions import Fraction
 # (1) L -> Delta[1] in simplicial sets: vertices of L: empty, full; edges with ends

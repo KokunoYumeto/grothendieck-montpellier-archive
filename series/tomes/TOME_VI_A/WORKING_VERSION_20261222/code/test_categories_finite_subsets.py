@@ -1,6 +1,6 @@
 # Non-empty subsets of a finite set, ordered by inclusion, and the presheaf of the functors from the subsets to [1]:
 # Betti numbers of the category of elements.  They vanish in positive degrees below the top dimension, which moves away as the set grows.
-from ch06_linear_algebra import *; import itertools
+from test_categories_linear_algebra import *; import itertools
 def run(m,p=1000003):
     S=range(m); J=[frozenset(c) for k in range(1,m+1) for c in itertools.combinations(S,k)]
     def low(T):

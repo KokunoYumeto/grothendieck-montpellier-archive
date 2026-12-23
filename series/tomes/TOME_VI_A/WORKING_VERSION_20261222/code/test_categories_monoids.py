@@ -1,7 +1,7 @@
 # Theorem on totally aspheric categories, for categories with one object: all monoids of order n (multiplication tables with unit 0).
 # M x M acyclic in degrees at most 2 (coefficients mod 2 and mod 3) is compared with: M is cofiltered.  Arguments: the orders (default 2 3 4).
 import itertools,sys
-from ch06_linear_algebra import rank_mod
+from test_categories_linear_algebra import rank_mod
 if len(sys.argv)!=2:
     import subprocess
     for k in sys.argv[1:] or ['2','3','4']: print(subprocess.run([sys.executable,__file__,k],capture_output=True,text=True).stdout,end='')

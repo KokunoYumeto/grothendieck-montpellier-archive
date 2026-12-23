@@ -1,0 +1,740 @@
+\chapter{Adjoint functors, comonads, and descent}\label{ch:vi1-adjoint}
+
+Let \(R\to R'\) be a homomorphism of commutative rings. Which \(R'\)-modules have the form \(R'\otimes_RM\), and how does one recover \(M\)? The same question can be asked for a sheaf and its restrictions to the members of a covering, for a sheaf and its stalks, and for the sheaves on a space that is cut into two pieces. In each case there is a functor \(f\colon A\to B\) which forgets something, and \(f\) has a right adjoint \(g\). In notes with the title \emph{Tapis Cartier} \cite[cote~19, scans~2--12]{GrothCote19} Grothendieck describes what \(f\) forgets. It is a morphism \(X\to fg(X)\) with two simple properties. An object of \(A\) is the same as an object of \(B\) with such a morphism, provided that \(f\) detects isomorphisms and is compatible with certain equalizers.
+
+This chapter follows these notes, his notes on adjoint functors in cote~161-1, and the notes on resolutions and representable functors at the beginning of cote~19. Most of the theorems are known today, and we say who found them. We also answer the questions that he left in the margins, and we say where one of his statements has to be changed.
+
+\begin{itemize}
+  \item Section~\ref{sec:adjunction} is about the objects on which two adjoint functors are inverse to each other. He asks whether certain conditions on the two sides are equivalent, whether certain inclusions have adjoints, and whether an adjoint passes to a category of fractions. The answer is yes each time (Theorem~\ref{thm:vi1-idempotent-adjunction}, Proposition~\ref{prop:vi1-adjunction-descent}).
+  \item Section~\ref{sec:cartier-descent} contains the theorem of Cartier. He states it with a condition that is said to be necessary and sufficient. It is sufficient, and it is not necessary: base change from \(\Z\) to \(\Z\times\Z/2\Z\) is an example (Correction~\ref{corr:vi1-condition-C}). If \(f\) is left exact, as for sheaves and for flat base change, his statement is right.
+  \item In Section~\ref{sec:vi1-coalgebra-topoi} \(B\) is a topos. The objects \(X\) of \(B\) with a morphism \(X\to fg(X)\) as above form a topos if and only if \(fg\) is left exact and accessible. In this way every topos with enough points is described by its stalks.
+  \item In Section~\ref{sec:vi1-two-factors} \(B\) is a product \(B'\times B''\). The morphism \(X\to fg(X)\) then consists of two morphisms that go in opposite directions. This describes the sheaves on a space by their restrictions to two complementary subspaces, which need not be open or closed. Kock and Plewe published this theorem in 1996 \cite{KockPlewe1996}.
+  \item Section~\ref{sec:vi1-standard-resolutions} derives resolutions from the same construction, among them those of \v{C}ech and of Godement. A formula by which he extends a morphism to two resolutions needs one more condition (Correction~\ref{corr:vi1-t-complex}).
+  \item Section~\ref{sec:vi1-representable} is about contravariant functors on an abelian category with a generator. He wants to show that such a functor is representable if it turns inductive limits into projective limits. This is true, but his proof uses a formula that is false in general. We give another proof.
+\end{itemize}
+
+\section{Adjunctions and categories of fractions}\label{sec:adjunction}
+
+In this section \(u\colon E\to F\) is a functor with a right adjoint \(v\colon F\to E\). The unit \(\eta\colon\id_E\to vu\) and the counit \(\varepsilon\colon uv\to\id_F\) satisfy
+\begin{equation}\label{eq:vi1-triangle}
+  \varepsilon_{u(x)}\circ u(\eta_x)=\id_{u(x)},\qquad v(\varepsilon_y)\circ\eta_{v(y)}=\id_{v(y)} .
+\end{equation}
+Let \(E_0\subset E\) be the full subcategory of the objects \(x\) for which \(\eta_x\) is an isomorphism, and let \(F_0\subset F\) be the full subcategory of the objects \(y\) for which \(\varepsilon_y\) is an isomorphism. A full subcategory is called \emph{strictly full} if it contains every object that is isomorphic to one of its objects.
+
+\begin{proposition}[Objects fixed by an adjunction]\label{prop:vi1-fixed-subcat}
+  \leavevmode
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item The functors \(u\) and \(v\) induce quasi-inverse equivalences between \(E_0\) and \(F_0\).
+    \item A full subcategory \(E'\subset E\) is contained in \(E_0\) if and only if the restriction of \(u\) to \(E'\) is fully faithful and, for every \(y\in E'\), the object \(vu(y)\) is isomorphic to an object of \(E'\). The dual statement holds for \(v\) and a full subcategory of \(F\).
+    \item Let \(E'\subset E\) and \(F'\subset F\) be strictly full subcategories with \(u(E')\subset F'\) and \(v(F')\subset E'\). If both restrictions \(E'\to F'\) and \(F'\to E'\) are fully faithful, or if one of them is an equivalence, then \(E'\subset E_0\) and \(F'\subset F_0\), and the two restrictions are quasi-inverse to each other. In this way the strictly full subcategories of \(E_0\) correspond bijectively to those of \(F_0\).
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\cite[cote~161-1, scans~4--5]{GrothCote161-1}. Compare Riehl \cite[Lemma~4.5.11, Example~4.5.13, pp.~161--162]{Riehl2016} and Marra--Reggio \cite[Theorem~3.5, Corollary~3.8, p.~11 (preprint)]{MarraReggio2017}.}
+
+\begin{proof}
+  (a) If \(\eta_x\) is an isomorphism, then \(\varepsilon_{u(x)}\) is inverse to \(u(\eta_x)\) by~\eqref{eq:vi1-triangle}, so \(u(x)\in F_0\). In the same way \(v(F_0)\subset E_0\), and \(\eta\) and \(\varepsilon\) are the required isomorphisms \(\id\cong vu\) and \(uv\cong\id\).
+
+  (b) The map \(\Hom_E(x,y)\to\Hom_F(u(x),u(y))\cong\Hom_E(x,vu(y))\) given by \(u\) is composition with \(\eta_y\). If \(E'\subset E_0\), it is bijective for \(x,y\in E'\), and \(vu(y)\cong y\). Conversely, let \(y\in E'\), and suppose that composition with \(\eta_y\) is bijective on \(\Hom_E(x,-)\) for all \(x\in E'\), and that \(vu(y)\) is isomorphic to an object of \(E'\). Then we may take \(x=vu(y)\) and find \(s\colon vu(y)\to y\) with \(\eta_ys=\id\). From \(\eta_y(s\eta_y)=\eta_y\) and the injectivity for \(x=y\) it follows that \(s\eta_y=\id\).
+
+  (c) The two restrictions are adjoint to each other, with the restrictions of \(\eta\) and \(\varepsilon\) as unit and counit. By (b), applied to \(E'\) and \(F'\) instead of \(E\) and \(F\), the unit is invertible if the left adjoint is fully faithful, and the counit is invertible if the right adjoint is fully faithful. If one of two adjoint functors is an equivalence, the other one is quasi-inverse to it, and both are fully faithful. So in all cases \(\eta\) is invertible on \(E'\) and \(\varepsilon\) on \(F'\). Finally, if \(E'\subset E_0\) is given, the only possible \(F'\) consists of the objects isomorphic to some \(u(x)\) with \(x\in E'\), and it has the required properties by (a).
+\end{proof}
+
+In the margin of scan~4 he asks for an example, with a subcategory \(E'\) that has only one object, which shows that the condition on \(vu(y)\) in (b) is needed. He also writes that the restriction of \(u\) to \(E'\) is faithful if \(\eta_y\) is a monomorphism for all \(y\in E'\), and that this too is necessary when \(vu(y)\) is isomorphic to an object of \(E'\). This is correct for monomorphisms in the category \(E'\), and not for monomorphisms in \(E\).
+
+\begin{counterexample}[Two examples for scan 4]\label{ce:vi1-unit-margin}\label{ce:vi1-faithful-not-monic}
+  \leavevmode
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item Let \(E\) be the ordered set \(\{0<1\}\), and let \(F\) be the category with one morphism. The functor \(u\colon E\to F\) has the right adjoint \(v\) with value \(1\). On \(E'=\{0\}\) the functor \(u\) is fully faithful, but \(\eta_0\colon0\to1\) is not an isomorphism.
+    \item Let \(E\) be the category with three objects \(x,y,z\) that is generated by \(a,b\colon x\to y\) and \(c\colon y\to z\) with the relation \(ca=cb\). Then \(z\) is a final object, and the functor \(u\) from \(E\) to the category with one morphism has the right adjoint \(v\) with value \(z\). On \(E'=\{y,z\}\) the functor \(u\) is faithful, and \(vu(E')\subset E'\). But \(\eta_y=c\) is not a monomorphism in \(E\).
+  \end{enumerate}
+\end{counterexample}
+
+For a functor \(p\colon E\to F\) let \(\Sigma_p\) be the class of the morphisms of \(E\) that \(p\) makes invertible. We call \(p\) a \emph{localization} (in his words, a \emph{passage \`a une cat\'egorie de fractions}) if the functor \(E[\Sigma_p^{-1}]\to F\) induced by \(p\) is an equivalence. This means that for every category \(D\) composition with \(p\) is an equivalence from the category of all functors \(F\to D\) to the category of those functors \(E\to D\) that make the morphisms of \(\Sigma_p\) invertible.
+
+\begin{proposition}[Gabriel and Zisman]\label{prop:vi1-idempotent-localization}
+  For an adjunction \(u\dashv v\) the following are equivalent: \textup{(i)} \(v\) is fully faithful; \textup{(ii)} \(\varepsilon\) is invertible; \textup{(iii)} \(u\) is a localization. Dually, \(u\) is fully faithful if and only if \(\eta\) is invertible, and if and only if \(v\) is a localization.
+\end{proposition}
+\sourcecredit{Gabriel--Zisman \cite[Proposition~I.1.3]{GabrielZisman1967}. He lists the three conditions in \cite[cote~19, scan~45]{GrothCote19} and uses them in \cite[cote~161-1, scans~5--7]{GrothCote161-1}.}
+
+\begin{proof}
+  The equivalence of (i) and (ii) is Proposition~\ref{prop:vi1-fixed-subcat}(b) for \(F'=F\).
+
+  Suppose that \(\varepsilon\) is invertible. Then \(u(\eta_x)=\varepsilon_{u(x)}^{-1}\) is invertible, so \(\eta_x\in\Sigma_u\) for all \(x\). If \(G\colon E\to D\) makes the morphisms of \(\Sigma_u\) invertible, then \(G\eta\colon G\to(Gv)u\) is an isomorphism, so \(G\) factors through \(u\). For two functors \(H,H'\colon F\to D\) and a morphism \(t\colon Hu\to H'u\), the composite
+  \[
+    H\xrightarrow{(H\varepsilon)^{-1}}Huv\xrightarrow{\,tv\,}H'uv\xrightarrow{H'\varepsilon}H'
+  \]
+  is the only morphism that gives \(t\) after composition with \(u\). Hence \(u\) is a localization.
+
+  Suppose that \(u\) is a localization. The functors \(u\) and \(uvu\) both make the morphisms of \(\Sigma_u\) invertible. Hence there is a unique \(\sigma\colon\id_F\to uv\) with \(\sigma u=u\eta\). From \((\varepsilon\sigma)u=(\varepsilon u)(u\eta)=\id\) we get \(\varepsilon\sigma=\id\). As \(\sigma\) is a morphism of functors, also
+  \[
+    \sigma_y\varepsilon_y=uv(\varepsilon_y)\circ\sigma_{uv(y)}=uv(\varepsilon_y)\circ u(\eta_{v(y)})=u\bigl(v(\varepsilon_y)\circ\eta_{v(y)}\bigr)=\id .
+  \]
+  So \(\varepsilon\) is invertible.
+\end{proof}
+
+On scans~5 and~6 he studies the adjunctions for which all values of \(v\) are fixed objects. He finds that \(F_0\subset F\) then has a right adjoint, asks whether \(E_0\subset E\) has a left adjoint (``est-il vrai que \(E_0\hookrightarrow E\) admet \(v'u\) comme adjoint \`a gauche, ou qu'il admet un adjoint \`a gauche~??''), and writes down a list of conditions with the remark that it could perhaps be simplified. It can: the condition on \(v\) alone implies all the others.
+
+\begin{theorem}[Idempotent adjunctions]\label{thm:vi1-idempotent-adjunction}
+  For an adjunction \(u\dashv v\) the following conditions are equivalent.
+  \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.6em]
+    \item \(\eta_{v(y)}\) is an isomorphism for every \(y\in F\), that is, \(v(F)\subset E_0\).
+    \item \(v(\varepsilon_y)\) is an isomorphism for every \(y\in F\).
+    \item \(\varepsilon_{u(x)}\) is an isomorphism for every \(x\in E\), that is, \(u(E)\subset F_0\).
+    \item \(u(\eta_x)\) is an isomorphism for every \(x\in E\).
+    \item \(v\) is the composite of a localization \(F\to E_1\) and a fully faithful functor \(E_1\to E\).
+    \item \(u\) is the composite of a localization \(E\to F_1\) and a fully faithful functor \(F_1\to F\).
+  \end{enumerate}
+  If they hold, then \(x\mapsto vu(x)\) is left adjoint to the inclusion \(E_0\to E\), and \(y\mapsto uv(y)\) is right adjoint to the inclusion \(F_0\to F\). The objects of \(E_0\) are those isomorphic to some \(v(y)\), and the objects of \(F_0\) are those isomorphic to some \(u(x)\).
+
+  Conversely, let \(E_0\subset E\) be a strictly full subcategory whose inclusion \(\alpha\) has a left adjoint \(\alpha'\), let \(F_0\subset F\) be a strictly full subcategory whose inclusion \(\beta\) has a right adjoint \(\beta'\), and let \(u_0\colon E_0\to F_0\) be an equivalence with quasi-inverse \(v_0\). Then \(\beta u_0\alpha'\) is left adjoint to \(\alpha v_0\beta'\). This adjunction satisfies the conditions, and \(E_0\) and \(F_0\) are its subcategories of fixed objects.
+\end{theorem}
+\sourcecredit{\cite[cote~161-1, scans~5--6]{GrothCote161-1}. In terms of the monad \(vu\) the equivalence of the first conditions is in Maranda \cite[Proposition, pp.~586--587]{Maranda1966}, and for comonads in Appelgate and Tierney \cite[Section~6]{AppelgateTierney1969}; see also MacDonald and Stone \cite[Proposition~2.8, p.~206]{MacDonaldStone1982}.}
+
+\begin{proof}
+  (i) and (ii) are equivalent by the second identity in~\eqref{eq:vi1-triangle}, and (iii) and (iv) by the first.
+
+  (i)\(\Rightarrow\)(iv). By~\eqref{eq:vi1-triangle}, the morphism \(v(\varepsilon_{u(x)})\) is a left inverse of \(\eta_{vu(x)}\), and it is also a left inverse of \(vu(\eta_x)\). By (i) the first of these is invertible. So \(v(\varepsilon_{u(x)})\) is invertible, and its two right inverses are equal: \(vu(\eta_x)=\eta_{vu(x)}\). Since \(\varepsilon\) is a morphism of functors, we obtain
+  \[
+    u(\eta_x)\circ\varepsilon_{u(x)}=\varepsilon_{uvu(x)}\circ uvu(\eta_x)=\varepsilon_{uvu(x)}\circ u(\eta_{vu(x)})=\id .
+  \]
+  Together with \(\varepsilon_{u(x)}\circ u(\eta_x)=\id\) this gives (iv). The dual argument proves (iii)\(\Rightarrow\)(ii). So the first four conditions are equivalent.
+
+  (i)\(\Rightarrow\)(v). By (i), \(v\) factors through a functor \(v'\colon F\to E_0\). The restriction of \(u\) to \(E_0\) is left adjoint to \(v'\), and it is fully faithful by Proposition~\ref{prop:vi1-fixed-subcat}. So \(v'\) is a localization by Proposition~\ref{prop:vi1-idempotent-localization}.
+
+  (v)\(\Rightarrow\)(i). Let \(v=\alpha p\) with a localization \(p\) and a fully faithful functor \(\alpha\). Then \(u\alpha\) is left adjoint to \(p\), since \(\Hom_F(u\alpha(x),y)\cong\Hom_E(\alpha(x),\alpha p(y))\cong\Hom_{E_1}(x,p(y))\). The functor \(\alpha\) carries the unit \(x\to pu\alpha(x)\) of this adjunction to \(\eta_{\alpha(x)}\). By Proposition~\ref{prop:vi1-idempotent-localization} the unit is invertible, because \(p\) is a localization. So \(\eta_{\alpha(x)}\) is invertible for all \(x\in E_1\), and for \(x=p(y)\) this is (i). The equivalence of (vi) with (iii) is dual.
+
+  Suppose that the conditions hold. If \(z\in E_0\), then \(z\cong v(u(z))\), and for \(x\in E\) composition with \(\eta_x\) is a bijection
+  \[
+    \Hom_E(vu(x),z)\cong\Hom_F(uvu(x),u(z))\longrightarrow\Hom_F(u(x),u(z))\cong\Hom_E(x,z)
+  \]
+  because \(u(\eta_x)\) is invertible. So \(vu\) is left adjoint to the inclusion. The dual argument applies to \(F_0\). The description of the objects of \(E_0\) and \(F_0\) is clear from (i) and (iii).
+
+  For the converse, compose the three adjunctions \(\alpha'\dashv\alpha\), \(u_0\dashv v_0\), \(\beta\dashv\beta'\). The unit of the composite at \(x\) is \(x\to\alpha\alpha'(x)\) followed by two isomorphisms, since \(\beta\) and \(u_0\) are fully faithful. So it is invertible if and only if \(x\in E_0\), and all values of \(\alpha v_0\beta'\) lie in \(E_0\). The statement for \(F_0\) is dual.
+\end{proof}
+
+\begin{example}\label{ex:vi1-idempotent-adjunctions}
+  (a) If \(E\) and \(F\) are ordered sets, every adjunction satisfies the conditions, since two elements \(x\le y\le x\) are equal. For a field extension \(L/K\) with group \(G\), let \(E\) be the set of subgroups of \(G\), let \(F\) be the set of intermediate fields with the opposite of the order by inclusion, and put \(u(H)=L^H\), \(v(M)=\operatorname{Aut}(L/M)\). Then \(E_0\) and \(F_0\) are the subgroups and the fields that take part in the Galois correspondence.
+
+  (b) The functor \(X\mapsto\Gamma(X,\mathcal O_X)\) from schemes to the opposite category of commutative rings has the right adjoint \(\Spec\), which is fully faithful. So the opposite of the category of rings is the category of fractions of the category of schemes for the morphisms that induce an isomorphism on global functions, and \(E_0\) consists of the affine schemes.
+
+  (c) The functor from topological spaces to locales that sends a space to its ordered set of open subsets has a right adjoint, the space of points. The adjunction satisfies the conditions, and \(E_0\) consists of the sober spaces.
+
+  (d) For the free group functor from sets to groups and the forgetful functor the conditions fail. No set is isomorphic to the underlying set of its free group by \(\eta\), so \(E_0\) is empty.
+\end{example}
+
+We now ask how the fixed objects can be found when only the localization is known. The answer is needed for quotients of abelian categories in the next chapter.
+
+\begin{proposition}[Local objects]\label{prop:vi1-local-objects}
+  Let \(p\colon E\to F\) be a localization, and let \(x\in E\). The following are equivalent:
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item \(\Hom_E(z,x)\to\Hom_F(p(z),p(x))\) is bijective for every \(z\in E\);
+    \item \(\Hom_E(s,x)\) is bijective for every \(s\in\Sigma_p\).
+  \end{enumerate}
+  If \(p\) has a right adjoint \(v\), they are also equivalent to
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em,resume]
+    \item \(\eta_x\colon x\to vp(x)\) is an isomorphism;
+    \item \(x\) is isomorphic to \(v(y)\) for some \(y\in F\).
+  \end{enumerate}
+  Objects with these properties are called \emph{local} for \(p\).
+\end{proposition}
+\sourcecredit{\cite[cote~19, scans~45, 53]{GrothCote19} and \cite[cote~161-1, scan~8]{GrothCote161-1}, where he says that the equivalence of \textup{(b)} and \textup{(d)} is true ``sauf erreur''. Compare Deleanu, Frei and Hilton \cite[Section~2]{DeleanuFreiHilton1974}, and Krause \cite[Section~2.5]{Krause2010} when \(p\) has a right adjoint.}
+
+\begin{proof}
+  (a)\(\Rightarrow\)(b) is clear. Suppose (b). The functor \(\Hom_E(-,x)\) on \(E^{\op}\) makes the morphisms of \(\Sigma_p\) invertible, so it is isomorphic to \(H\circ p\) for a functor \(H\) on \(F^{\op}\). The map in (a) is a morphism of functors \(H\circ p\to\Hom_F(p(-),p(x))\), so it comes from a morphism \(m\colon H\to\Hom_F(-,p(x))\). The element of \(H(p(x))=\Hom_E(x,x)\) given by \(\id_x\) defines, by the lemma of Yoneda, a morphism \(n\) in the other direction. The composite \(mn\) carries \(\id_{p(x)}\) to \(p(\id_x)\), so it is the identity. The composite \(nm\) is a morphism from \(H\circ p=\Hom_E(-,x)\) to itself that carries \(\id_x\) to \(\id_x\), so it is the identity as well. Hence \(m\) is invertible, which is (a).
+
+  If \(p\) has a right adjoint, the map in (a) is composition with \(\eta_x\), so (a) and (c) are equivalent. Clearly (c) implies (d), and (d) implies (b) because \(\Hom_E(s,v(y))\cong\Hom_F(p(s),y)\).
+\end{proof}
+
+\begin{corollary}\label{cor:vi1-section-functor-exists}
+  Let \(p\colon E\to F\) be a localization, and let \(x\in E\). The functor \(z\mapsto\Hom_F(p(z),p(x))\) on \(E\) is representable if and only if there is a morphism \(x\to x'\) in \(\Sigma_p\) with \(x'\) local. So \(p\) has a right adjoint if and only if such a morphism exists for every \(x\in E\).
+\end{corollary}
+\sourcecredit{\cite[cote~19, scan~54, Corollaire~1]{GrothCote19}; compare Deleanu, Frei and Hilton \cite[Corollary~2.2]{DeleanuFreiHilton1974}.}
+
+\begin{proof}
+  If \(x\to x'\) is in \(\Sigma_p\) and \(x'\) is local, then \(\Hom_F(p(z),p(x))\cong\Hom_F(p(z),p(x'))\cong\Hom_E(z,x')\). Conversely, let \(w\) represent the functor. It is local, because the functor makes the morphisms of \(\Sigma_p\) invertible. So for all \(z\) we have
+  \[
+    \Hom_F(p(z),p(w))\cong\Hom_E(z,w)\cong\Hom_F(p(z),p(x)) .
+  \]
+  Every object of \(F\) is isomorphic to some \(p(z)\), and the bijections are compatible with the morphisms of \(F\). So they come from an isomorphism \(p(w)\cong p(x)\). The morphism \(x\to w\) that corresponds to \(\id_{p(x)}\) is carried by \(p\) to its inverse.
+\end{proof}
+
+For the quotient of an abelian category \(E\) by a thick subcategory \(C\) he quotes a criterion of Gabriel, which we prove in the next chapter: the right adjoint exists if and only if every object \(x\) has a largest subobject belonging to \(C\) and, when this subobject is zero, \(x\) can be embedded in a local object. In the margin he notes that these two conditions, for a single \(x\), are no criterion for the existence of \(x\to x'\) with this~\(x\). Here is an example.
+
+\begin{example}\label{ex:vi1-gabriel-single-object}
+  Let \(E\) be the category of abelian groups and \(C\) the subcategory of finite groups. The largest finite subgroup of \(\Z\) is zero, and \(\Z\) is contained in \(\Q\), which is local, since \(\Hom(N,\Q)=\Ext^1(N,\Q)=0\) for every finite group \(N\). But there is no morphism \(\Z\to x'\) with finite kernel and cokernel for which \(x'\) is local. For such an \(x'\) would be finitely generated of rank one and without finite subgroups different from zero, hence isomorphic to \(\Z\). And \(\Z\) is not local: multiplication by \(2\) on \(\Z\) has finite kernel and cokernel, and it does not induce a bijection of \(\Hom(\Z,\Z)\).
+\end{example}
+
+The last pages of these notes ask the following. Let \(\alpha'\colon E\to E_1\) be a localization that has a right adjoint, let \(\beta\colon E_1\to F\) be a fully faithful functor, and suppose that \(\beta\alpha'\) has a right adjoint. Does \(\beta\) have one? He reduces the question to the representability of a functor on \(E_1\), and then to the equivalence of (b) and (d) in Proposition~\ref{prop:vi1-local-objects}. The answer is yes, and most of the hypotheses are not needed.
+
+\begin{proposition}\label{prop:vi1-adjunction-descent}
+  Let \(p\colon E\to E_1\) be a localization and \(\beta\colon E_1\to F\) a functor. If \(\beta p\) has a right adjoint \(v\), then \(pv\) is a right adjoint of \(\beta\).
+\end{proposition}
+\sourcecredit{Answers the question in \cite[cote~161-1, scans~5, 7--8]{GrothCote161-1}.}
+
+\begin{proof}
+  Let \(a\in F\). The functor \(\Hom_E(-,v(a))\cong\Hom_F(\beta p(-),a)\) makes the morphisms of \(\Sigma_p\) invertible, so \(v(a)\) is local. By Proposition~\ref{prop:vi1-local-objects},
+  \[
+    \Hom_F(\beta(p(z)),a)\cong\Hom_E(z,v(a))\cong\Hom_{E_1}(p(z),pv(a)) ,
+  \]
+  functorially in \(z\in E\). Both ends are functors of \(p(z)\). Since \(p\) is a localization, an isomorphism between their composites with \(p\) is an isomorphism of functors on \(E_1\).
+\end{proof}
+
+\section{The theorem of Cartier}\label{sec:cartier-descent}
+
+From now on \(f\colon A\to B\) is a functor with a right adjoint \(g\colon B\to A\), with unit \(\beta\colon\id_A\to gf\) and counit \(\alpha\colon fg\to\id_B\). The letters are those of cote~19, and \(u\) will be a morphism, no longer a functor. He puts
+\[
+  \varphi=fg\colon B\to B,\qquad\lambda=f\beta g\colon\varphi\to\varphi^2 .
+\]
+Then for every \(X\in B\)
+\begin{equation}\label{eq:vi1-godement}
+  \alpha_{\varphi(X)}\circ\lambda_X=\id_{\varphi(X)}=\varphi(\alpha_X)\circ\lambda_X,\qquad
+  \varphi(\lambda_X)\circ\lambda_X=\lambda_{\varphi(X)}\circ\lambda_X .
+\end{equation}
+He calls these equations the conditions of Godement, who used them in the appendix of his book on sheaves \cite{Godement1958}. A functor \(\varphi\) from a category to itself with \(\alpha\colon\varphi\to\id\) and \(\lambda\colon\varphi\to\varphi^2\) that satisfy~\eqref{eq:vi1-godement} is now called a \emph{comonad}. That every adjunction gives a comonad was observed by Huber \cite{Huber1961}. Conversely, every comonad comes from an adjunction, as Kleisli \cite{Kleisli1965} and Eilenberg and Moore \cite{EilenbergMoore1965b} showed (see Maranda \cite[pp.~581--582]{Maranda1966} for this history). The construction of Eilenberg and Moore is the one Grothendieck uses.
+
+A \emph{coalgebra} of \((\varphi,\alpha,\lambda)\) is an object \(X\) of \(B\) with a morphism \(u\colon X\to\varphi(X)\) such that
+\begin{equation}\label{eq:vi1-coalgebra}
+  \alpha_X\circ u=\id_X,\qquad\lambda_X\circ u=\varphi(u)\circ u .
+\end{equation}
+A morphism of coalgebras \((X,u)\to(X',u')\) is a morphism \(a\colon X\to X'\) with \(u'a=\varphi(a)u\). Let \(K=K(\varphi,\alpha,\lambda)\) be the category of coalgebras and \(o\colon K\to B\) the functor \((X,u)\mapsto X\). It has the right adjoint \(c(X)=(\varphi(X),\lambda_X)\). The bijection
+\[
+  \Hom_B(Z,X)\cong\Hom_K\bigl((Z,u),c(X)\bigr)
+\]
+sends \(a\) to \(\varphi(a)u\), and in the other direction it sends \(b\) to \(\alpha_Xb\). Indeed \(\alpha_X\varphi(a)u=a\alpha_Zu=a\), and \(\varphi(\alpha_Xb)u=\varphi(\alpha_X)\lambda_Xb=b\). The comonad of this adjunction is again \((\varphi,\alpha,\lambda)\).
+
+If the comonad comes from an adjunction \(f\dashv g\) as above, every \(Y\in A\) defines the coalgebra
+\begin{equation}\label{eq:vi1-comparison}
+  h(Y)=\bigl(f(Y),\ f(\beta_Y)\colon f(Y)\to fgf(Y)\bigr).
+\end{equation}
+This is a functor \(h\colon A\to K\) with \(oh=f\). In the examples of the introduction it sends an \(R\)-module \(M\) to the \(R'\)-module \(R'\otimes_RM\) with its descent datum, and a sheaf to the family of its stalks together with the way in which germs vary. The question is when \(h\) is an equivalence.
+
+\begin{lemma}\label{lem:vi1-split-equalizer}
+  Let \((X,u)\) be a coalgebra. Then \(u\colon X\to\varphi(X)\) is an equalizer of \(\varphi(u)\) and \(\lambda_X\colon\varphi(X)\rightrightarrows\varphi^2(X)\), and every functor on \(B\) preserves this equalizer.
+\end{lemma}
+
+\begin{proof}
+  Besides~\eqref{eq:vi1-coalgebra} we have \(\alpha_{\varphi(X)}\lambda_X=\id\) and \(\alpha_{\varphi(X)}\varphi(u)=u\alpha_X\). If \(a\colon Z\to\varphi(X)\) satisfies \(\varphi(u)a=\lambda_Xa\), then \(a=\alpha_{\varphi(X)}\lambda_Xa=\alpha_{\varphi(X)}\varphi(u)a=u(\alpha_Xa)\), and this factorization is unique because \(\alpha_Xu=\id\). Only equations between composites were used, and every functor preserves them.
+\end{proof}
+
+An equalizer \(e\colon X\to Y\) of two morphisms \(a,b\colon Y\rightrightarrows Z\) is called \emph{split} if there are \(r\colon Y\to X\) and \(q\colon Z\to Y\) with \(re=\id\), \(qb=\id\) and \(qa=er\). The proof of the lemma shows that these equations, together with \(ae=be\), make \(e\) an equalizer in every functorial image.
+
+\begin{theorem}[Cartier, Beck]\label{thm:vi1-cartier-descent}
+  \leavevmode
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item The functor \(h\colon A\to K\) has a right adjoint if and only if, for every coalgebra \((X,u)\), the morphisms \(g(u)\) and \(\beta_{g(X)}\colon g(X)\rightrightarrows g\varphi(X)\) have an equalizer in \(A\). The right adjoint \(r\) sends \((X,u)\) to this equalizer.
+    \item Suppose that these equalizers exist and that \(f\) preserves them. Then \(r\) is fully faithful. So \(h\) is essentially surjective, and it is the localization of \(A\) with respect to the morphisms that \(f\) makes invertible.
+    \item The functor \(h\) is an equivalence if and only if \(f\) is conservative and every pair \(a,b\colon Y\rightrightarrows Y'\) in \(A\) for which \(f(a),f(b)\) have a split equalizer has an equalizer that \(f\) preserves.
+  \end{enumerate}
+\end{theorem}
+\sourcecredit{\cite[cote~19, scans~4--7]{GrothCote19}, where the theorem is attributed to Cartier and stated with the condition discussed in Correction~\ref{corr:vi1-condition-C}. Part~\textup{(c)} is the dual form of Beck's theorem, Barr--Wells \cite[Theorem~3.3.14, p.~100]{BarrWells1985}, Riehl \cite[Theorem~5.5.1, p.~204]{Riehl2016}; for~\textup{(a)} compare Barr--Wells \cite[Proposition~3.3.15, p.~101]{BarrWells1985}. In the margin of scan~5 he proposes to make the first part of the theorem more precise by saying that \(h\) is a passage to a quotient; this is~\textup{(b)}.}
+
+\begin{proof}
+  A morphism \(a\colon Y\to g(X)\) corresponds to \(a'=\alpha_Xf(a)\colon f(Y)\to X\). We show that \(a\) equalizes \(g(u)\) and \(\beta_{g(X)}\) if and only if \(a'\) is a morphism of coalgebras \(h(Y)\to(X,u)\).
+
+  Under the adjunction the composite \(g(u)a\colon Y\to g\varphi(X)\) corresponds to
+  \[
+    \alpha_{\varphi(X)}\circ fg(u)\circ f(a)=u\circ\alpha_X\circ f(a)=ua' ,
+  \]
+  and \(\beta_{g(X)}a\) corresponds to \(\alpha_{\varphi(X)}\circ f(\beta_{g(X)})\circ f(a)=f(a)\). On the other hand \(a=g(a')\beta_Y\), so \(f(a)=\varphi(a')\circ f(\beta_Y)\). So \(a\) equalizes the two morphisms if and only if \(ua'=\varphi(a')f(\beta_Y)\), as claimed.
+
+  (a) By what we have just seen, the functor \(Y\mapsto\Hom_K(h(Y),(X,u))\) is isomorphic to the functor of morphisms \(Y\to g(X)\) that equalize \(g(u)\) and \(\beta_{g(X)}\). One is representable if and only if the other is.
+
+  (b) Let \(a\colon r(X,u)\to g(X)\) be the equalizer. The counit of the adjunction \(h\dashv r\) at \((X,u)\) is the corresponding morphism \(a'\colon hr(X,u)\to(X,u)\), and \(f(a)=ua'\). By hypothesis \(f(a)\) is an equalizer of \(f(g(u))=\varphi(u)\) and \(f(\beta_{g(X)})=\lambda_X\). By Lemma~\ref{lem:vi1-split-equalizer} so is \(u\). Hence \(a'\) is an isomorphism, and \(r\) is fully faithful. By Proposition~\ref{prop:vi1-idempotent-localization}, \(h\) is the localization with respect to the morphisms that \(h\) makes invertible. These are the morphisms that \(f\) makes invertible, since \(o\) is conservative: if a morphism of coalgebras is invertible in \(B\), its inverse is a morphism of coalgebras.
+
+  (c) Suppose that \(f\) satisfies the conditions. For a coalgebra \((X,u)\) the images of \(g(u)\) and \(\beta_{g(X)}\) under \(f\) have a split equalizer by Lemma~\ref{lem:vi1-split-equalizer}. So (b) applies, and all morphisms that \(f\) makes invertible are already invertible. Hence \(h\) is an equivalence.
+
+  Conversely, we have to show that \(o\colon K\to B\) satisfies the conditions. We know that \(o\) is conservative. Let \(a,b\colon(X,u)\rightrightarrows(X',u')\) be morphisms of coalgebras that have a split equalizer \(e\colon Z\to X\) in \(B\). It is preserved by \(\varphi\) and by \(\varphi^2\). From \(\varphi(a)ue=u'ae=u'be=\varphi(b)ue\) we get a unique \(z\colon Z\to\varphi(Z)\) with \(\varphi(e)z=ue\). The equations~\eqref{eq:vi1-coalgebra} for \(z\) hold after composition with the monomorphisms \(e\) and \(\varphi^2(e)\), hence they hold. So \((Z,z)\) is a coalgebra, and it is an equalizer of \(a\) and \(b\) in \(K\).
+\end{proof}
+
+\begin{correction}[Condition C on scan~5]\label{corr:vi1-condition-C}
+  In the place of the condition in~\textup{(c)} Grothendieck requires (his condition~C) that every pair \((a,b)\) for which \(f(a),f(b)\) have an equalizer, split or not, has an equalizer that \(f\) preserves. He writes that \(h\) is an equivalence if and only if \(f\) is conservative and satisfies~C. These conditions are sufficient, but C is not necessary.
+
+  Let \(R\to R'\) be a homomorphism of commutative rings that has a retraction \(R'\to R\), for example \(\Z\to\Z\times\Z/2\Z\) with \(n\mapsto(n,n\bmod2)\). Let \(f\) be the functor \(M\mapsto R'\otimes_RM\) from \(R\)-modules to \(R'\)-modules. Its right adjoint is the restriction of scalars. Then \(h\) is an equivalence, and \(f\) satisfies condition~C only if \(R'\) is flat over \(R\). This is not the case for \(\Z\times\Z/2\Z\).
+\end{correction}
+
+\begin{proof}
+  The functor \(N\mapsto R\otimes_{R'}N\) recovers \(M\) from \(f(M)\). So \(f\) is conservative, and if \(f(a),f(b)\) have a split equalizer, then so have \(a\) and \(b\). A split equalizer is preserved by every functor. Hence Theorem~\ref{thm:vi1-cartier-descent}(c) applies. As all equalizers of modules exist, condition~C says that \(f\) preserves them all, that is, that \(R'\) is flat. The \(\Z\)-module \(\Z\times\Z/2\Z\) is not flat, because it has torsion.
+\end{proof}
+
+If \(A\) has equalizers and \(f\) preserves them, condition~C holds. Then \(h\) is a localization by~(b), and it is an equivalence if and only if \(f\) is conservative. This covers the cases for which he wrote these notes: sheaves, topoi, and modules under flat base change. For modules in general, Joyal and Tierney found that \(h\) is an equivalence if and only if \(R\to R'\) is \emph{pure}, that is, \(M\to R'\otimes_RM\) is injective for every \(R\)-module \(M\). A short proof is in Mesablishvili \cite{Mesablishvili2000}.
+
+On scan~6 a line breaks off: ``Le foncteur \(f\) est conservatif et satisfait~?''. Here \(f\) is the functor \(o\). It satisfies the condition of Theorem~\ref{thm:vi1-cartier-descent}(c) without any hypothesis, and it satisfies condition~C if \(\varphi\) preserves equalizers. So the conclusion on scan~7 becomes: for a given category \(B\), the comonads on \(B\) correspond to the adjunctions \(f\dashv g\) with \(f\colon A\to B\) conservative and with the condition of~(c), up to equivalence of~\(A\).
+
+\begin{corollary}\label{cor:vi1-forgetful-full}
+  Suppose that \(f\) is conservative. Then \(f\) is fully faithful if and only if \(\lambda\) is an isomorphism, and if and only if \(\alpha_{\varphi(X)}\) is an isomorphism for every \(X\in B\). In this case \(\lambda_X\) is the inverse of \(\alpha_{\varphi(X)}\), and it is determined by \(\alpha\).
+\end{corollary}
+\sourcecredit{\cite[cote~19, scan~7, Corollaire]{GrothCote19}. For the functor \(o\) this is in Appelgate and Tierney \cite[Propositions~6.1--6.3]{AppelgateTierney1969}.}
+
+\begin{proof}
+  By~\eqref{eq:vi1-godement}, \(\lambda_X\) is an isomorphism if and only if \(\alpha_{\varphi(X)}\) is, and then they are inverse to each other. If \(f\) is fully faithful, \(\beta\) is an isomorphism, and so is \(\lambda=f\beta g\). Conversely, if \(f(\beta_{g(X)})\) is an isomorphism for all \(X\), then so is \(\beta_{g(X)}\), because \(f\) is conservative. By Theorem~\ref{thm:vi1-idempotent-adjunction}, applied to \(f\dashv g\), the morphism \(f(\beta_Y)\) is then an isomorphism for all \(Y\in A\). So \(\beta\) is an isomorphism, and \(f\) is fully faithful.
+\end{proof}
+
+\begin{proposition}[Limits and colimits of coalgebras]\label{prop:vi1-coalgebra-limits}
+  Let \((\varphi,\alpha,\lambda)\) be a comonad on \(B\) with category of coalgebras \(K\).
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item Let \(J\) be a small category such that \(B\) has limits of type \(J\). Then \(\varphi\) preserves limits of type \(J\) if and only if \(K\) has them and \(o\) preserves them.
+    \item If a diagram of coalgebras has a colimit in \(B\), this colimit has a unique structure of a coalgebra that makes it a colimit in \(K\).
+    \item Suppose that \(B\) has limits of type \(J\) and colimits of type \(I\), that they commute with each other, and that \(\varphi\) preserves limits of type \(J\). Then limits of type \(J\) commute with colimits of type \(I\) in \(K\).
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\cite[cote~19, scan~7, \emph{Compl\'ements}]{GrothCote19}.}
+
+\begin{proof}
+  (a) Let \((X_j,u_j)\) be a diagram of type \(J\) in \(K\), and let \(X\) be the limit of the \(X_j\) in \(B\). If \(\varphi\) preserves limits of type \(J\), then \(\varphi(X)\) and \(\varphi^2(X)\) are the limits of the \(\varphi(X_j)\) and \(\varphi^2(X_j)\). The \(u_j\) give a morphism \(u\colon X\to\varphi(X)\), which satisfies~\eqref{eq:vi1-coalgebra} because the \(u_j\) do, and \((X,u)\) is the limit in \(K\). Conversely, \(\varphi=oc\), and \(c\) preserves limits, being a right adjoint.
+
+  (b) Let \(X\) be the colimit in \(B\). The morphisms \(X_j\to\varphi(X_j)\to\varphi(X)\) give the only possible \(u\colon X\to\varphi(X)\), and the equations~\eqref{eq:vi1-coalgebra} hold after composition with all \(X_j\to X\).
+
+  (c) The morphism from the colimit of the limits to the limit of the colimits in \(K\) is carried by \(o\) to the corresponding morphism in \(B\), by (a) and (b), and \(o\) is conservative.
+\end{proof}
+
+\subsection*{Descent data}
+
+The theorem owes its importance to the following fact. Let \(\mathcal F\) be a fibred category over a category with fibre products, and let \(p\colon S'\to S\) be a morphism of the base. We write \(S''=S'\times_SS'\), with the projections \(p_1,p_2\colon S''\to S'\). A \emph{descent datum} on an object \(X\) of \(\mathcal F(S')\) is an isomorphism \(p_1^*X\to p_2^*X\) that satisfies the cocycle condition on \(S'\times_SS'\times_SS'\). Suppose that \(p^*\), \(p_1^*\) and the corresponding functor for \(S'\times_SS'\times_SS'\to S''\) have right adjoints \(p_*\), \(p_{1*}\), \dots, and that they commute with base change; for \(p\) this means that
+\[
+  p^*p_*\longrightarrow p_{1*}p_2^*
+\]
+is an isomorphism. Then a morphism \(p_1^*X\to p_2^*X\) is the same as a morphism \(X\to p_{1*}p_2^*X\cong p^*p_*X\).
+
+\begin{proposition}[B\'enabou and Roubaud]\label{prop:vi1-benabou-roubaud}
+  Under these hypotheses the category of the objects of \(\mathcal F(S')\) with a descent datum relative to \(p\) is isomorphic to the category of coalgebras of the comonad \(p^*p_*\), and the functor from \(\mathcal F(S)\) to objects with a descent datum becomes the functor \(h\) for \(f=p^*\). So \(\mathcal F(S)\) is equivalent to the category of objects of \(\mathcal F(S')\) with a descent datum if and only if \(p^*\) satisfies the conditions of Theorem~\ref{thm:vi1-cartier-descent}\textup{(c)}.
+\end{proposition}
+\sourcecredit{B\'enabou and Roubaud \cite{BenabouRoubaud1970}, for left adjoints of the functors \(p^*\) and without proof. A detailed proof is in Kahn \cite[Theorem~4.2]{Kahn2025}. Passing to the opposite categories of the fibres turns left adjoints into right adjoints and gives the form above.}
+
+\begin{proof}
+  Let \(q_i\) and \(p_{ij}\) be the projections of \(S'\times_SS'\times_SS'\) to \(S'\) and to \(S''\), and put \(\varphi=p^*p_*\). By base change a morphism \(u\colon X\to\varphi(X)\) corresponds to a morphism \(\theta\colon p_1^*X\to p_2^*X\), and a morphism \(X\to\varphi^2(X)\) to a morphism \(q_1^*X\to q_3^*X\). Here \(\alpha_Xu\) is \(\Delta^*(\theta)\), where \(\Delta\colon S'\to S''\) is the diagonal, and \(\varphi(u)u\) and \(\lambda_Xu\) correspond to \(p_{23}^*(\theta)\,p_{12}^*(\theta)\) and \(p_{13}^*(\theta)\); the verification is in Kahn's paper. So the equations~\eqref{eq:vi1-coalgebra} say that \(\Delta^*(\theta)=\id\) and that \(\theta\) satisfies the cocycle condition.
+
+  If they hold, \(\theta\) is an isomorphism. For let \(\tau\) be the exchange of the factors of \(S''\). The inverse image of the cocycle condition under \((s,t)\mapsto(s,t,s)\) is \(\tau^*(\theta)\,\theta=p_1^*\Delta^*(\theta)=\id\), and applying \(\tau^*\) we get \(\theta\,\tau^*(\theta)=\id\). Conversely, let \(\theta\) be an isomorphism that satisfies the cocycle condition. The inverse image under \(s\mapsto(s,s,s)\) is \(\Delta^*(\theta)^2=\Delta^*(\theta)\), so \(\Delta^*(\theta)=\id\).
+
+  For \(X=p^*Y\) the morphism \(f(\beta_Y)\) corresponds to the canonical isomorphism \(p_1^*p^*Y\cong p_2^*p^*Y\).
+\end{proof}
+
+For modules over commutative rings all hypotheses are satisfied, with \(p_*\) the restriction of scalars, and the comonad is \(X\mapsto R'\otimes_RX\). The structure \(u\colon X\to R'\otimes_RX\) replaces the isomorphism between two modules over \(R'\otimes_RR'\).
+
+\section{Coalgebras over a topos}\label{sec:vi1-coalgebra-topoi}
+
+He states the next theorem on scan~7 of cote~19 and returns to it in the lecture notes of cote~161-2, scan~35. A functor is called \emph{accessible} if it commutes with \(\kappa\)-filtered colimits for some regular cardinal \(\kappa\). It then commutes with \(\kappa'\)-filtered colimits for every larger regular cardinal \(\kappa'\).
+
+The main point is to find a small set of generators among the coalgebras. The idea is to begin with a small subobject \(Y_0\) of a coalgebra \(X\), to enlarge it to a small \(Y_1\) such that \(u(Y_0)\subset\varphi(Y_1)\), and to repeat this. The union of the \(Y_n\) is a coalgebra.
+
+\begin{lemma}\label{lem:vi1-small-subcoalgebras}
+  Let \(B\) be a topos and \(G\colon B\to B\) a left exact accessible functor. There is a small set \(\mathcal S\) of objects of \(B\) with the following property. For every \(X\in B\) and every morphism \(u\colon X\to G(X)\), the object \(X\) is the union of its subobjects \(Y\) that are isomorphic to an object of \(\mathcal S\) and satisfy \(u(Y)\subset G(Y)\).
+\end{lemma}
+
+\begin{proof}
+  Let \(C\subset B\) be a small full subcategory such that every object of \(B\) is covered by morphisms whose sources are in \(C\). Let \(\kappa\) be an uncountable regular cardinal that is larger than the number of morphisms of \(C\), and such that \(G\) commutes with \(\kappa\)-filtered colimits. We say that an object is \emph{\(\kappa\)-small} if it is covered by fewer than \(\kappa\) morphisms with sources in \(C\). Up to isomorphism these objects form a small set \(\mathcal S\), since they are the quotients of sums of fewer than \(\kappa\) objects of \(C\).
+
+  Let \(X\in B\). A union of fewer than \(\kappa\) subobjects of \(X\) that are \(\kappa\)-small is again \(\kappa\)-small. So the \(\kappa\)-small subobjects of \(X\) form a \(\kappa\)-filtered ordered set. Their union is \(X\), because the image of every morphism from an object of \(C\) to \(X\) is \(\kappa\)-small. As \(G\) preserves monomorphisms and \(\kappa\)-filtered colimits, \(G(X)\) is the union of the subobjects \(G(Y)\), where \(Y\subset X\) is \(\kappa\)-small.
+
+  Let \(u\colon X\to G(X)\) be a morphism, and let \(Y\subset X\) be \(\kappa\)-small. We claim that there is a \(\kappa\)-small \(Y_1\supset Y\) with \(u(Y)\subset G(Y_1)\). Choose fewer than \(\kappa\) morphisms \(c_i\to Y\) with \(c_i\in C\) that cover \(Y\). The inverse images in \(c_i\) of the subobjects \(G(Y')\subset G(X)\), for \(\kappa\)-small \(Y'\), cover \(c_i\). So \(c_i\) is covered by morphisms \(c_{ij}\to c_i\) with \(c_{ij}\in C\) such that the composite \(c_{ij}\to X\to G(X)\) factors through some \(G(Y'_{ij})\). There are fewer than \(\kappa\) such morphisms, since \(C\) has fewer than \(\kappa\) morphisms. The union \(Y_1\) of \(Y\) and all \(Y'_{ij}\) has the required property.
+
+  We repeat this and obtain \(Y=Y_0\subset Y_1\subset Y_2\subset\cdots\) with \(u(Y_n)\subset G(Y_{n+1})\). The union \(Y_\infty\) is \(\kappa\)-small, because \(\kappa\) is uncountable and regular, and \(u(Y_\infty)\subset G(Y_\infty)\).
+\end{proof}
+
+\begin{theorem}\label{thm:vi1-coalgebra-topos}
+  Let \(B\) be a topos.
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item Let \((\varphi,\alpha,\lambda)\) be a comonad on \(B\), with category of coalgebras \(K\) and \(o\colon K\to B\). Then \(K\) is a topos and \(o\) is the inverse image functor \(q^*\) of a morphism of topoi \(q\colon B\to K\), if and only if \(\varphi\) is left exact and accessible.
+    \item In this case \(q\) is essential, that is, \(q^*\) has a left adjoint, if and only if \(\varphi\) commutes with products. This holds if and only if \(\varphi\) has a left adjoint.
+    \item Let \(e\colon B\to E\) be a morphism of topoi, and let \(\varphi=e^*e_*\). The functor \(h\colon E\to K\) is the inverse image functor of an embedding of topoi \(K\to E\), and \(e\) is the composite \(B\to K\to E\). So \(K\) is the image of \(e\), and \(h\) is an equivalence if and only if \(e^*\) is conservative.
+    \item Let \(G\colon B\to B\) be a left exact accessible functor. The pairs \((X,u)\) with \(X\in B\) and an arbitrary morphism \(u\colon X\to G(X)\) form a topos, and \((X,u)\mapsto X\) is the inverse image functor of a morphism of topoi.
+  \end{enumerate}
+\end{theorem}
+\sourcecredit{\cite[cote~19, scan~7]{GrothCote19} and \cite[cote~161-2, scan~35]{GrothCote161-2}. For elementary topoi and a left exact comonad, without accessibility, the first part is in Barr--Wells \cite[Theorem~6.4.1, p.~181]{BarrWells1985}. The factorization in~\textup{(c)} is SGA~4 \cite[IV, 9.1.7.2]{SGA4}. For~\textup{(d)} compare Johnstone, Power, Tsujishita, Watanabe and Worrell \cite{JohnstonePower2001}.}
+
+\begin{proof}
+  We begin with (d) and (a) together. Let \(L\) be the category in (d), respectively the category \(K\) in (a) if \(\varphi\) is left exact and accessible; in the second case put \(G=\varphi\). As in Proposition~\ref{prop:vi1-coalgebra-limits}, \(L\) has finite limits and small colimits, and the forgetful functor \(L\to B\) preserves them and is conservative. So the exactness properties in Giraud's characterization of topoi \cite[IV, 1.2]{SGA4} pass from \(B\) to \(L\): sums are disjoint and universal, and equivalence relations are effective and universal. By Lemma~\ref{lem:vi1-small-subcoalgebras} every object of \(L\) is covered by objects whose underlying objects belong to \(\mathcal S\), and these form a small set up to isomorphism. In the case of (a) one has to note that for a coalgebra \((X,u)\) and a subobject \(Y\) with \(u(Y)\subset\varphi(Y)\) the restriction of \(u\) satisfies~\eqref{eq:vi1-coalgebra}, because \(Y\to X\) and \(\varphi^2(Y)\to\varphi^2(X)\) are monomorphisms. So \(L\) is a topos. The forgetful functor is left exact and commutes with colimits, hence it is an inverse image functor.
+
+  Conversely, suppose in (a) that \(K\) is a topos and \(o=q^*\). Then \(\varphi=q^*q_*\) is left exact. The functor \(q_*\) is accessible, since it has a left adjoint and all objects of a topos are accessible \cite[I, 9.5 and 9.11.3]{SGA4}, and \(q^*\) commutes with all colimits. So \(\varphi\) is accessible.
+
+  (b) The functor \(q^*\) has a left adjoint if and only if it commutes with products \cite[IV, 7.6\,a)]{SGA4}. By Proposition~\ref{prop:vi1-coalgebra-limits}(a) this holds if and only if \(\varphi\) commutes with products. A left exact functor that commutes with products commutes with all limits, and on a topos every functor of this kind has a left adjoint \cite[I, 8.12.8 and 8.12.9]{SGA4}.
+
+  (c) The functor \(e^*\) is left exact, so Theorem~\ref{thm:vi1-cartier-descent}(b) applies, and \(h\) has a fully faithful right adjoint. Since \(oh=e^*\) is left exact and \(o\) is left exact and conservative, \(h\) is left exact. So \(h\) is the inverse image functor of an embedding. The composite \(B\to K\to E\) has the inverse image functor \(oh=e^*\). The last statement is Theorem~\ref{thm:vi1-cartier-descent}(c).
+\end{proof}
+
+On scan~5 he remarks that the category \(K(\varphi,\alpha,\lambda)\) can be defined even if \(\varphi\), \(\alpha\) and \(\lambda\) do not satisfy Godement's equations~\eqref{eq:vi1-godement}. The proof of~(a) shows that it is a topos in this case too if \(\varphi\) is left exact and accessible, since the two equations~\eqref{eq:vi1-coalgebra} for \(u\) pass to finite limits, to colimits and to subobjects. In~(d) these two equations are dropped as well. An example of (d) are the topoi of objects \(X\) with a morphism \(a^*X\to b^*X\), where \(a,b\colon B'\rightrightarrows B\) are two morphisms of topoi. Here \(G=a_*b^*\). For these topoi there is a direct proof in Chapter~3 of Tome~II.A (``Parallel-arrow topoi and single operators''), where \(a\) and \(b\) come from the Frobenius morphism.
+
+\begin{example}[Topoi with enough points]\label{ex:vi1-coalgebras-points}
+  Let \(E\) be a topos and \((p_i)_{i\in I}\) a small family of points of \(E\) for which the functors \(p_i^*\) together are conservative. They form a morphism \(e\colon\Set^I\to E\) with \(e^*\) conservative. So \(E\) is the category of coalgebras of a left exact accessible comonad on \(\Set^I\). Conversely, the coalgebras of such a comonad form a topos with enough points, namely those given by the components of \(o\).
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item Let \(E\) be the topos of sheaves on a space \(X\), and let \(I\) be the set of its points. Then \(\varphi(Y)_x=\colim_{U\ni x}\prod_{y\in U}Y_y\). A sheaf is a family of sets \((Y_x)_{x\in X}\) with maps \(Y_x\to\colim_{U\ni x}\prod_{y\in U}Y_y\) that satisfy~\eqref{eq:vi1-coalgebra}. The map sends an element of the stalk to the family of values that it takes near \(x\).
+    \item Let \(E=\widehat C\) be the topos of presheaves on a small category, and let \(I\) be the set of objects of \(C\). Then \(\varphi(Y)_c=\prod_{a\to c}Y_a\), and the structure \(Y_c\to\prod_{a\to c}Y_a\) is the system of restriction maps. The functor \(\varphi\) has the left adjoint \(\psi(Y)_a=\coprod_{a\to c}Y_c\).
+    \item His example on scan~35 is the topos of \(G\)-sets for a group \(G\), with its unique point. Here \(\varphi(Y)=\Hom(G,Y)\), and \(\varphi(Y)\to\varphi^2(Y)=\Hom(G\times G,Y)\) is composition with the multiplication of~\(G\).
+  \end{enumerate}
+\end{example}
+
+By a theorem of Barr every topos is the category of coalgebras of such a comonad on the category of sheaves on a complete Boolean algebra \cite[Theorem~7.7.2, p.~235]{BarrWells1985}. These categories take the place of \(\Set^I\) when there are not enough points.
+
+The word ``accessible'' in part~(a) is an addition of his. It cannot be left out in general. If there is a proper class of measurable cardinals, there is a left exact functor \(H\) from sets to sets that is not accessible. The functor \((S,T)\mapsto(S\times H(T),T)\) on \(\Set\times\Set\) is a left exact comonad, and its coalgebras have no small set of generators \cite[Exercises~6.8, (GRTOP), p.~204]{BarrWells1985}.
+
+\section{Two categories glued along two functors}\label{sec:vi1-two-factors}
+
+On scans~8 to~12 he takes for \(B\) a product of categories \(B_i\). If \(f\colon A\to\prod_iB_i\) has the components \(f_i\) with right adjoints \(g_i\), and \(A\) has products, then \(g(X)=\prod_ig_i(X_i)\). If moreover the \(f_j\) preserve products, the comonad \(\varphi=fg\) is a matrix of functors:
+\[
+  \varphi(X)_j=\prod_i\varphi_{ji}(X_i),\qquad\varphi_{ji}=f_jg_i\colon B_i\to B_j .
+\]
+He finds that \(\alpha\) and \(\lambda\) are given by \(\alpha_i\colon\varphi_{ii}\to\id\) and by the morphisms \(\lambda_{kji}\colon\varphi_{ki}\to\varphi_{kj}\varphi_{ji}\) that come from the units \(\id\to g_jf_j\). The equations between them he leaves aside (``que nous n'explicitons pas''). They are as follows.
+
+\begin{proposition}\label{prop:vi1-comonad-matrix}
+  Let \(I\) be a set, let \((B_i)_{i\in I}\) be categories with products of families indexed by subsets of \(I\), and let \(\varphi_{ji}\colon B_i\to B_j\) be functors that preserve these products. Let \(\varphi\) be the functor on \(\prod_iB_i\) with \(\varphi(X)_j=\prod_i\varphi_{ji}(X_i)\).
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item The structures of a comonad on \(\varphi\) correspond bijectively to the systems of morphisms \(\alpha_i\colon\varphi_{ii}\to\id\) and \(\lambda_{kji}\colon\varphi_{ki}\to\varphi_{kj}\varphi_{ji}\) such that, for all indices,
+    \begin{gather*}
+      \alpha_k\varphi_{ki}\circ\lambda_{kki}=\id=\varphi_{ki}\alpha_i\circ\lambda_{kii},\\
+      \varphi_{lk}\lambda_{kji}\circ\lambda_{lki}=\lambda_{lkj}\varphi_{ji}\circ\lambda_{lji}\colon\ \varphi_{li}\longrightarrow\varphi_{lk}\varphi_{kj}\varphi_{ji} .
+    \end{gather*}
+    \item A coalgebra is a family \((X_i)\) with morphisms \(u_{ji}\colon X_j\to\varphi_{ji}(X_i)\) such that \(\alpha_iu_{ii}=\id\) and \(\lambda_{kji}u_{ki}=\varphi_{kj}(u_{ji})u_{kj}\) for all \(i,j,k\).
+  \end{enumerate}
+\end{proposition}
+
+\begin{proof}
+  A morphism of functors \(t\colon\prod_l\varphi_{kl}(X_l)\to H(X_i)\) whose target depends on \(X_i\) alone factors uniquely through the projection to \(\varphi_{ki}(X_i)\). To see this, map \((X_l)\) to the family that has the same component \(X_i\) and final objects as its other components. The \(\varphi_{kl}\) preserve final objects, so the source of \(t\) becomes \(\varphi_{ki}(X_i)\), and the target does not change.
+
+  The component of \(\alpha\) with index \(k\) is a morphism from \(\prod_l\varphi_{kl}(X_l)\) to \(X_k\), and since
+  \[
+    \varphi^2(X)_k=\prod_j\varphi_{kj}\Bigl(\prod_i\varphi_{ji}(X_i)\Bigr)=\prod_{i,j}\varphi_{kj}\varphi_{ji}(X_i) ,
+  \]
+  the morphism \(\lambda\) has components with values in \(\varphi_{kj}\varphi_{ji}(X_i)\). So \(\alpha\) and \(\lambda\) correspond to systems \((\alpha_i)\) and \((\lambda_{kji})\). Comparing components in~\eqref{eq:vi1-godement} gives the equations in~(a), and comparing components in~\eqref{eq:vi1-coalgebra} gives those in~(b).
+\end{proof}
+
+If the \(g_i\) are fully faithful, one can take \(\varphi_{ii}=\id\) and \(\alpha_i=\id\). The first equations then say that \(\lambda_{kji}\) is the identity whenever two neighbouring indices are equal. This is what he found by inspection (``on constate~(!)''). For modules over a ring \(R\) with orthogonal idempotents \(e_i\) of sum \(1\), take \(B_i=\Mod(e_iRe_i)\) and \(f_i(M)=e_iM\). Then \(\varphi_{ji}(X)=\Hom_{e_iRe_i}(e_iRe_j,X)\), the \(\lambda_{kji}\) come from the products \(e_iRe_j\times e_jRe_k\to e_iRe_k\), and the proposition is the description of an \(R\)-module by its components \(e_iM\).
+
+With two indices only \(\varphi''=\varphi_{21}\), \(\varphi'=\varphi_{12}\), \(\lambda'=\lambda_{121}\) and \(\lambda''=\lambda_{212}\) remain. The next theorem collects what he says on scans~10 to~12.
+
+\begin{theorem}[Gluing along two functors]\label{thm:vi1-two-factors}
+  Let \(B'\) and \(B''\) be categories with finite products, let \(\varphi''\colon B'\to B''\) and \(\varphi'\colon B''\to B'\) be functors that preserve finite products, and let \(\lambda'\colon\id\to\varphi'\varphi''\) and \(\lambda''\colon\id\to\varphi''\varphi'\) be morphisms of functors with
+  \begin{equation}\label{eq:vi1-wide-context}
+    \varphi''\lambda'=\lambda''\varphi''\colon\varphi''\to\varphi''\varphi'\varphi'',\qquad\varphi'\lambda''=\lambda'\varphi'\colon\varphi'\to\varphi'\varphi''\varphi' .
+  \end{equation}
+  Let \(A\) be the category of the systems \((X',X'',u',u'')\), where \(X'\in B'\), \(X''\in B''\), and where \(u'\colon X'\to\varphi'(X'')\) and \(u''\colon X''\to\varphi''(X')\) are morphisms with
+  \begin{equation}\label{eq:vi1-two-factor-circuits}
+    \varphi'(u'')\circ u'=\lambda'_{X'},\qquad\varphi''(u')\circ u''=\lambda''_{X''} .
+  \end{equation}
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item \(A\) is the category of coalgebras of a comonad with the functor \((X',X'')\mapsto(X'\times\varphi'(X''),\,\varphi''(X')\times X'')\). The functors \(f'(X)=X'\) and \(f''(X)=X''\) have the fully faithful right adjoints
+    \[
+      g'(Y')=(Y',\varphi''(Y'),\lambda'_{Y'},\id),\qquad g''(Y'')=(\varphi'(Y''),Y'',\id,\lambda''_{Y''}) .
+    \]
+    \item An object is isomorphic to a value of \(g'\) if and only if \(u''\) is an isomorphism, and to a value of \(g''\) if and only if \(u'\) is an isomorphism.
+    \item The objects that satisfy both conditions form a category equivalent to the full subcategory of \(B'\) of the \(X'\) for which \(\lambda'_{X'}\) is an isomorphism, and also to the full subcategory of \(B''\) of the \(X''\) for which \(\lambda''_{X''}\) is an isomorphism. So they are all final if and only if \(\lambda'_{X'}\) is an isomorphism only for final \(X'\).
+    \item Conversely, let \(A\) be a category with finite products, and let \(f'\colon A\to B'\) and \(f''\colon A\to B''\) preserve finite products and have fully faithful right adjoints \(g'\) and \(g''\). If \((f',f'')\colon A\to B'\times B''\) satisfies the conditions of Theorem~\textup{\ref{thm:vi1-cartier-descent}(c)}, then \(A\) is of this form, with \(\varphi''=f''g'\), \(\varphi'=f'g''\), and with \(\lambda'\) and \(\lambda''\) given by the units \(\id\to g''f''\) and \(\id\to g'f'\).
+  \end{enumerate}
+\end{theorem}
+\sourcecredit{\cite[cote~19, scans~10--12, (3.12)--(3.21)]{GrothCote19}. For topoi Kock and Plewe \cite[Theorem~1.1]{KockPlewe1996} proved and published this theorem, with the same comonad, the same conditions, and the condition in~\textup{(c)}, for two complementary subtopoi. If one of the functors is constant with value a final object, it is the gluing of Artin \cite[IV, 9.5]{SGA4}.}
+
+\begin{proof}
+  (a) By Proposition~\ref{prop:vi1-comonad-matrix} with \(\varphi_{ii}=\id\) and \(\alpha_i=\id\), a comonad with this functor is given by \(\lambda'\) and \(\lambda''\). The equations with four indices are trivial when two neighbouring indices are equal, since then two of the morphisms are identities and the other two agree. The remaining ones have the indices \(2,1,2,1\) and \(1,2,1,2\), and they are the two equations in~\eqref{eq:vi1-wide-context}. In the same way the equations for a coalgebra become~\eqref{eq:vi1-two-factor-circuits}.
+
+  The system \(g'(Y')\) belongs to \(A\): the first equation in~\eqref{eq:vi1-two-factor-circuits} is trivial, and the second is \(\varphi''(\lambda'_{Y'})=\lambda''_{\varphi''(Y')}\). Let \(X\in A\) and \(a\colon X'\to Y'\). A morphism \(X\to g'(Y')\) with first component \(a\) must have the second component \(\varphi''(a)u''\), because it is compatible with \(u''\) and \(\id\). It is also compatible with \(u'\) and \(\lambda'_{Y'}\), since
+  \[
+    \varphi'\bigl(\varphi''(a)u''\bigr)u'=\varphi'\varphi''(a)\,\lambda'_{X'}=\lambda'_{Y'}\,a .
+  \]
+  So \(g'\) is right adjoint to \(f'\), and \(f'g'=\id\). The argument for \(g''\) is the same.
+
+  (b) The unit \(X\to g'f'(X)\) is \((\id,u'')\). It is an isomorphism if and only if \(u''\) is one.
+
+  (c) If \(u'\) and \(u''\) are isomorphisms, so is \(\lambda'_{X'}=\varphi'(u'')u'\). If \(\lambda'_{X'}\) is an isomorphism, then \(g'(X')\) satisfies both conditions. Since \(g'\) and \(f'\) are quasi-inverse to each other on the objects for which \(u''\) is an isomorphism, the first equivalence follows, and the second is symmetric to it.
+
+  (d) The functor \((f',f'')\) has the right adjoint \((Y',Y'')\mapsto g'(Y')\times g''(Y'')\). As \(f'\) and \(f''\) preserve products and \(f'g'\cong\id\), \(f''g''\cong\id\), the comonad has the functor described in (a). By Theorem~\ref{thm:vi1-cartier-descent} the category \(A\) is equivalent to the category of its coalgebras.
+\end{proof}
+
+\begin{example}\label{ex:vi1-two-pieces}
+  (a) \emph{Two complementary subspaces.} Let a topological space \(X\) be the disjoint union of two subsets \(X'\) and \(X''\) with the inclusions \(i'\) and \(i''\). The restrictions to \(X'\) and \(X''\) are left exact and together conservative. So a sheaf on \(X\) is given by a sheaf \(F'\) on \(X'\), a sheaf \(F''\) on \(X''\), and morphisms
+  \[
+    u'\colon F'\to i'^*i''_*F'',\qquad u''\colon F''\to i''^*i'_*F'
+  \]
+  that satisfy~\eqref{eq:vi1-two-factor-circuits}. A section of \(F'\) near a point of \(X'\) determines a section of \(F''\) on the points of \(X''\) nearby, and vice versa. If \(X'\) is open, \(i'^*i''_*F''\) is the final sheaf, and only \(u''\) remains, without any condition.
+
+  (b) \emph{The smallest case in which both morphisms occur.} Consider sets with maps \(F_2\to F_1\to F_0\), that is, presheaves on the ordered set \(0<1<2\). Let \(B'\) be the category of sets, with \(f'(F)=F_1\), and let \(B''\) be the category of maps of sets, with \(f''(F)=(F_2\to F_0)\). Then \(\varphi''(S)=(S\to\mathrm{pt})\) and \(\varphi'(Y_2\to Y_0)=Y_0\). The morphisms \(u''\) and \(u'\) are the maps \(F_2\to F_1\) and \(F_1\to F_0\), and the second equation in~\eqref{eq:vi1-two-factor-circuits} says that their composite is the given map \(F_2\to F_0\).
+
+  (c) \emph{Rings.} Let \(R\) be a ring with an idempotent \(e\), and let \(e'=1-e\). For \(B'=\Mod(eRe)\), \(B''=\Mod(e'Re')\) and \(f'(M)=eM\), \(f''(M)=e'M\) one finds \(\varphi''(X')=\Hom_{eRe}(eRe',X')\) and \(\varphi'(X'')=\Hom_{e'Re'}(e'Re,X'')\). The two rings \(eRe\) and \(e'Re'\) with the bimodules \(eRe'\) and \(e'Re\) and the two products between them form a Morita context. In additive categories functors \(\varphi'\), \(\varphi''\) with \(\lambda'\), \(\lambda''\) as in~\eqref{eq:vi1-wide-context} were introduced in 1995 by Casta\~no Iglesias and G\'omez Torrecillas \cite{CastanoGomez1995} under the name \emph{wide left Morita contexts}; see El Kaoutit \cite[Introduction]{ElKaoutit2008}.
+\end{example}
+
+On scan~12 he asks: ``Quand \(\beta'\) est-il un \'epimorphisme pour tout \(X\)~?'', where \(\beta'\colon X\to g'f'(X)\) is the unit. He observes that this means that \(u''\) is always an epimorphism, and goes no further. One can say it in terms of \(\varphi'\), \(\varphi''\) and \(\lambda'\).
+
+\begin{proposition}\label{prop:vi1-unit-epi}
+  In the situation of Theorem~\textup{\ref{thm:vi1-two-factors}} suppose that \(B'\) and \(B''\) are topoi or abelian categories, and that \(\varphi'\) and \(\varphi''\) are left exact. The following are equivalent:
+  \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.6em]
+    \item \(X\to g'f'(X)\) is an epimorphism for every \(X\in A\);
+    \item every subobject of an object of the form \(g'(Y')\) is again isomorphic to an object of this form;
+    \item for every \(X'\in B'\) the only subobject \(S\) of \(\varphi''(X')\) for which \(\lambda'_{X'}\) factors through \(\varphi'(S)\) is \(\varphi''(X')\) itself.
+  \end{enumerate}
+  If \(\varphi'\) has a left adjoint \(\psi'\), they are equivalent to the condition that the morphism \(\psi'(X')\to\varphi''(X')\) that corresponds to \(\lambda'_{X'}\) is an epimorphism for every \(X'\).
+\end{proposition}
+\sourcecredit{That \textup{(i)} and \textup{(ii)} are equivalent is a general fact about reflective subcategories; see Ad\'amek, Herrlich and Strecker \cite[Theorem~16.8]{AdamekHerrlichStrecker1990}.}
+
+\begin{proof}
+  By Proposition~\ref{prop:vi1-coalgebra-limits} finite limits and colimits in \(A\) are formed in \(B'\times B''\), and \((f',f'')\) is conservative. So \(A\) has images, a morphism of \(A\) that is a monomorphism and an epimorphism is an isomorphism, and \(X\to g'f'(X)\) is an epimorphism if and only if \(u''\) is one.
+
+  (i)\(\Rightarrow\)(ii). Let \(Y\) be a subobject of \(g'(Y')\). The inclusion factors through \(Y\to g'f'(Y)\). So the latter is a monomorphism, and by (i) it is an epimorphism.
+
+  (ii)\(\Rightarrow\)(i). Let \(X\xrightarrow{\,t\,}Z\xrightarrow{\,m\,}g'f'(X)\) be the factorization of the unit through its image. By (ii), \(Z\) is isomorphic to a value of \(g'\), so \(t\) factors through the unit: \(t=t'mt\) for a morphism \(t'\colon g'f'(X)\to Z\). Then \(mt'\) composed with the unit is the unit, so \(mt'=\id\). Hence \(m\) is an isomorphism.
+
+  (i)\(\Rightarrow\)(iii). Let \(S\subset\varphi''(X')\), with inclusion \(j\), and let \(\lambda'_{X'}=\varphi'(j)s\) with \(s\colon X'\to\varphi'(S)\). We claim that \((X',S,s,j)\) belongs to \(A\). The first equation in~\eqref{eq:vi1-two-factor-circuits} holds by the choice of \(s\). For the second we compare \(\varphi''(s)j\) and \(\lambda''_S\) after composition with the monomorphism \(\varphi''\varphi'(j)\):
+  \[
+    \varphi''\varphi'(j)\varphi''(s)j=\varphi''(\lambda'_{X'})j=\lambda''_{\varphi''(X')}j=\varphi''\varphi'(j)\lambda''_S .
+  \]
+  By (i) the morphism \(j\) is an epimorphism, so \(S=\varphi''(X')\).
+
+  (iii)\(\Rightarrow\)(i). Let \(S\) be the image of \(u''\colon X''\to\varphi''(X')\). Since \(\lambda'_{X'}=\varphi'(u'')u'\) factors through \(\varphi'(S)\), we have \(S=\varphi''(X')\).
+
+  If \(\varphi'\) has the left adjoint \(\psi'\), then \(\lambda'_{X'}\) factors through \(\varphi'(S)\) if and only if \(\psi'(X')\to\varphi''(X')\) factors through \(S\). So (iii) says that the image of this morphism is \(\varphi''(X')\).
+\end{proof}
+
+For sheaves of abelian groups on a space with \(X'\) closed and \(X''\) open, \(\varphi''=0\), and the conditions hold. This is the familiar fact that \(F\to i'_*i'^*F\) is surjective for a closed \(X'\). In Example~\ref{ex:vi1-two-pieces}(b) they fail, since \(\psi'(S)=(\emptyset\to S)\). We return to condition~(ii) in connection with his list of problems on topoi, where he asks whether it characterizes closed subtopoi.
+
+\section{Standard resolutions}\label{sec:vi1-standard-resolutions}
+
+The title page of these notes reads ``R\'esolutions standarts et foncteurs adjoints''. In this section \(S\colon C\to C'\) is a functor with a right adjoint \(T\colon C'\to C\), with unit \(\eta\colon\id_C\to TS\) and counit \(\varepsilon\colon ST\to\id_{C'}\), and
+\[
+  E=TS\colon C\to C .
+\]
+With \(\eta\) and \(\chi=T\varepsilon S\colon E^2\to E\) it is a monad, the dual notion of a comonad. For \(Y\in C\) the objects \(E^{n+1}(Y)\), \(n\ge0\), form a cosimplicial object with the cofaces
+\[
+  d^i=E^i(\eta_{E^{n-i}(Y)})\colon E^n(Y)\to E^{n+1}(Y),\qquad0\le i\le n ,
+\]
+and codegeneracies given by \(\chi\). The unit \(d^0=\eta_Y\colon Y\to E(Y)\) is an augmentation. If \(C\) is additive, the alternating sums of the \(d^i\) make
+\begin{equation}\label{eq:vi1-standard-complex}
+  0\to Y\to E(Y)\to E^2(Y)\to E^3(Y)\to\cdots
+\end{equation}
+a complex, the \emph{standard complex} of \(Y\).
+
+\begin{proposition}\label{prop:vi1-standard-resolutions}
+  Let \(G\colon C\to D\) be a functor, and let \(h\colon GE\to G\) be a morphism of functors with \(h\circ G\eta=\id_G\). The morphisms \(s=h_{E^n(Y)}\colon GE^{n+1}(Y)\to GE^n(Y)\) satisfy
+  \begin{equation}\label{eq:vi1-contraction}
+    s\,G(d^0)=\id,\qquad s\,G(d^i)=G(d^{i-1})\,s\quad(i\ge1) .
+  \end{equation}
+  Hence, if \(D\) and \(G\) are additive, \(G\) carries the standard complex to a complex that is homotopic to zero. In particular:
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item \(S\) carries the standard complex of every \(Y\in C\) to a complex homotopic to zero; so if \(C\) and \(C'\) are abelian and \(S\) is additive, exact and faithful, the standard complex of \(Y\) is a resolution of \(Y\);
+    \item the standard complex of \(T(X)\) is homotopic to zero for every \(X\in C'\).
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\cite[cote~19, scan~14]{GrothCote19}, with reference to Godement \cite{Godement1958}; Barr and Beck \cite[pp.~187--188, (2.1), (4.2)]{BarrBeck1969} for comonads. He writes \textup{(a)} and \textup{(b)} as homotopy equivalences \(S(Y)\to S(E^{\bullet+1}(Y))\) and \(T(X)\to E^{\bullet+1}(T(X))\) of cosimplicial objects; see the end of the proof.}
+
+\begin{proof}
+  The first equation in~\eqref{eq:vi1-contraction} is the hypothesis, applied to \(E^n(Y)\). For \(i\ge1\) we have \(d^i=E(d^{i-1})\), and the second equation says that \(h\) is a morphism of functors. With \(d=\sum_i(-1)^iG(d^i)\) it follows that \(sd=\id-ds\), so \(s\) is a homotopy between the identity and zero.
+
+  For (a) take \(G=S\) and \(h=\varepsilon S\). If \(S\) is exact, it carries the cohomology of the standard complex to that of its image, which is zero, and an exact faithful functor carries only zero to zero. For (b) use the morphisms \(E^nT(\varepsilon_X)\colon E^{n+1}T(X)\to E^nT(X)\). They satisfy the mirror images of~\eqref{eq:vi1-contraction}, with the last coface in place of the first.
+
+  In (a) the morphisms \((d^0)^is^i\) from \(SE^{n+1}(Y)\) to itself, for \(0\le i\le n+1\), form a homotopy of cosimplicial objects between the identity and the composite \(SE^{n+1}(Y)\to S(Y)\to SE^{n+1}(Y)\). Besides~\eqref{eq:vi1-contraction} this uses the equation \(s\,s^0=s\,s\), where \(s^0\) is the first codegeneracy, and this is the equation \(\varepsilon\circ ST\varepsilon=\varepsilon\circ\varepsilon ST\). The same holds in (b).
+\end{proof}
+
+\begin{example}[\v{C}ech, Amitsur, Godement]\label{ex:vi1-cech}
+  He remarks that there should be ``une interpr\'etation naturelle par th\'eorie de la descente''. There is one. Take for the two adjoint functors \(p^*\) and \(p_*\), where \(p\) is a morphism \(P\to Q\) in the base of a fibred category as in Proposition~\ref{prop:vi1-benabou-roubaud}, so that \(E=p_*p^*\). By base change \(E^{n+1}(Y)\) is the direct image on \(Q\) of the inverse image of \(Y\) on the \((n+1)\)-fold fibre product \(P\times_Q\cdots\times_QP\), and the cosimplicial structure is that of the fibre products. The first two terms \(E(Y)\rightrightarrows E^2(Y)\) express that a section on \(P\) comes from \(Q\) if its two inverse images on \(P\times_QP\) agree.
+
+  (a) For the map \(p\colon\coprod_iU_i\to X\) given by an open covering of a space \(X\) and a sheaf \(F\),
+  \[
+    E^{n+1}(F)=\prod_{i_0,\dots,i_n}(j_{i_0\cdots i_n})_*\bigl(F|_{U_{i_0}\cap\cdots\cap U_{i_n}}\bigr) .
+  \]
+  This is the resolution of \(F\) by \v{C}ech cochains.
+
+  (b) For a homomorphism of commutative rings \(R\to R'\) it is the complex \(M\to R'\otimes_RM\to R'\otimes_RR'\otimes_RM\to\cdots\) of Amitsur. By (a) of the proposition it is exact if \(R'\) is faithfully flat over \(R\).
+
+  (c) The proposition does not need base change. Let \(p\) be the identity map from the set \(X\) with the discrete topology to a space \(X\). Then \(E(F)(U)=\prod_{x\in U}F_x\), and the standard complex of a sheaf \(F\) of abelian groups is one of the two resolutions of \(F\) by flasque sheaves in the book of Godement, the simplicial one. The other one is~\eqref{eq:vi1-canonical-resolution}.
+\end{example}
+
+\subsection*{The simplicial object of a comonad}
+
+On scan~71 he looks at the objects \(\varphi(X),\varphi^2(X),\varphi^3(X),\dots\) for a comonad \(\varphi=fg\) on \(B\). He wants to express by a structure on these objects that \(X\) is given as \(f(Y)\). His arrows go from \(\varphi^n(X)\) to \(\varphi^{n+1}(X)\) and are labelled with the counit. But the counit gives morphisms from \(\varphi^{n+1}(X)\) to \(\varphi^n(X)\), so the objects form a simplicial object, with augmentation \(\varphi(X)\to X\). Its faces and degeneracies are, for \(0\le i\le n\),
+\[
+  d_i=\varphi^i(\alpha_{\varphi^{n-i}(X)})\colon\varphi^{n+1}(X)\to\varphi^n(X),\qquad
+  s_i=\varphi^i(\lambda_{\varphi^{n-i}(X)})\colon\varphi^{n+1}(X)\to\varphi^{n+2}(X).
+\]
+The structure that he is looking for is one more degeneracy.
+
+\begin{proposition}\label{prop:vi1-extra-degeneracy}
+  Let \(u\colon X\to\varphi(X)\) be a morphism, and put \(s_{n+1}=\varphi^{n+1}(u)\colon\varphi^{n+1}(X)\to\varphi^{n+2}(X)\) for \(n\ge-1\). Then \(s_{n+1}\) satisfies the simplicial identities for a degeneracy after the last one if and only if \((X,u)\) is a coalgebra. In this case the augmentation from the simplicial object \((\varphi^{n+1}(X))_{n\ge0}\) to \(X\) is a homotopy equivalence. In particular, it is one for \(X=f(Y)\), with \(u=f(\beta_Y)\).
+\end{proposition}
+
+\begin{proof}
+  The identities \(d_is_{n+1}=s_nd_i\) for \(i\le n\) and \(s_is_{n+1}=s_{n+2}s_i\) for \(i\le n\) hold for every \(u\), because \(\alpha\) and \(\lambda\) are morphisms of functors. There remain \(d_{n+1}s_{n+1}=\id\) and \(s_{n+1}s_{n+1}=s_{n+2}s_{n+1}\), where the first \(s_{n+1}\) on the left is \(\varphi^{n+1}(\lambda_X)\). They are the images under \(\varphi^{n+1}\) of the two equations in~\eqref{eq:vi1-coalgebra}, and for \(n=-1\) they are these equations. An additional degeneracy defines a homotopy between the identity and the composite through \(X\), as in the proof of Proposition~\ref{prop:vi1-standard-resolutions}.
+\end{proof}
+
+\subsection*{Relative injectives}
+
+From here on \(C\) and \(C'\) are abelian, and \(S\) is additive; then \(T\) is additive too. A complex \(0\to A'\to A\to A''\to0\) in \(C\) is called \emph{\(S\)-exact} if its image under \(S\) is exact and splits. An object \(M\) of \(C\) is called \emph{\(S\)-injective} if \(\Hom(-,M)\) carries \(S\)-exact complexes to exact sequences.
+
+\begin{proposition}\label{prop:vi1-relative-injectives}
+  \leavevmode
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item \(\eta_A\) is a monomorphism for every \(A\in C\) if and only if \(S\) is faithful.
+    \item A complex \(0\to A'\to A\to A''\to0\) is \(S\)-exact if and only if \(\Hom(-,T(X))\) carries it to an exact sequence for every \(X\in C'\). In particular the \(T(X)\) are \(S\)-injective.
+    \item Let \(S\) be right exact and faithful. Then \(0\to A\to TS(A)\to\Coker(\eta_A)\to0\) is \(S\)-exact for every \(A\). An object \(M\) is \(S\)-injective if and only if \(\eta_M\) has a left inverse, and if and only if \(M\) is a direct factor of some \(T(X)\).
+    \item Let \(S\) be exact and faithful. Then a sequence in \(C\) is exact if and only if its image under \(S\) is exact. So \(S\)-exact complexes are exact.
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\cite[cote~19, scans~18--20, 23]{GrothCote19}. The theory is due to Hochschild \cite{Hochschild1956} for rings and to Eilenberg and Moore \cite{EilenbergMoore1965a} in general; the dual statements for a comonad are in Barr and Beck \cite[(2.1), (4.1)--(4.3)]{BarrBeck1969}.}
+
+\begin{proof}
+  (a) Composition with \(\eta_B\) is the map \(\Hom_C(A,B)\to\Hom_{C'}(S(A),S(B))\cong\Hom_C(A,TS(B))\) given by \(S\).
+
+  (b) The image of the complex under \(\Hom_C(-,T(X))\) is its image under \(\Hom_{C'}(S(-),X)\). This is exact for all \(X\) if and only if \(0\to S(A')\to S(A)\to S(A'')\to0\) is exact and splits; the splitting is obtained from \(X=S(A')\).
+
+  (c) As \(S\) is right exact, the sequence \(S(A)\to STS(A)\to S(\Coker\eta_A)\to0\) is exact, and \(S(\eta_A)\) has the left inverse \(\varepsilon_{S(A)}\). If \(M\) is \(S\)-injective, the identity of \(M\) extends to \(TS(M)\), so \(M\) is a direct factor of \(T(S(M))\). A direct factor of the \(S\)-injective object \(T(X)\) is \(S\)-injective.
+
+  (d) \(S\) commutes with kernels, images and cokernels, and it carries only zero to zero.
+\end{proof}
+
+If \(S\) is exact and faithful, every object \(A\) has a canonical resolution by \(S\)-injective objects:
+\begin{equation}\label{eq:vi1-canonical-resolution}
+  C^0(A)=TS(A),\qquad C^{n+1}(A)=TS\bigl(\Coker(C^{n-1}(A)\to C^n(A))\bigr),\qquad C^{-1}(A)=A .
+\end{equation}
+The differential \(C^n(A)\to C^{n+1}(A)\) is the projection to the cokernel followed by \(\eta\). The sequences \(0\to\Coker\to C^{n+1}(A)\to\Coker\to0\) in it are \(S\)-exact by (c). With it he defines relative derived functors and asks when they are the usual ones.
+
+\begin{proposition}\label{prop:vi1-relative-derived}
+  Suppose that \(S\) is exact and faithful, that \(T\) is exact, and that \(\Gamma\colon C\to D\) is a left exact additive functor to an abelian category such that \(\Gamma TS\) is exact. Then the functors \(A\mapsto H^n(\Gamma C^\bullet(A))\) with their coboundaries are the right derived functors of \(\Gamma\).
+\end{proposition}
+\sourcecredit{\cite[cote~19, scan~22]{GrothCote19}, conditions \textup{(i)}--\textup{(iv)}. Compare \cite[\S\,1.10, \S\,2.2]{Grothendieck1957}.}
+
+\begin{proof}
+  The functor \(C^0=TS\) is exact, and so is \(A\mapsto\Coker(A\to C^0(A))\). Continuing in this way, one sees that \(C^{n+1}\) is the composite of \(TS\) with an exact functor. So all \(C^n\) and all \(\Gamma C^n\) are exact. So a short exact sequence in \(C\) gives a short exact sequence of complexes \(\Gamma C^\bullet\), and the \(H^n(\Gamma C^\bullet(-))\) form a cohomological functor. It is \(\Gamma\) in degree zero, because \(\Gamma\) is left exact.
+
+  Let \(M\) be \(S\)-injective. Then \(M\) is a direct factor of \(C^0(M)\), so the cokernel is a direct factor of \(C^0(M)\) too, and it is \(S\)-injective. Repeating this, we see that the complex \(0\to M\to C^\bullet(M)\) is homotopic to zero. So \(H^n(\Gamma C^\bullet(M))=0\) for \(n>0\). Every \(A\) is contained in the \(S\)-injective object \(TS(A)\). Hence the functors of positive degree are effaceable, and the cohomological functor is universal \cite[\S\,2.2, p.~140]{Grothendieck1957}.
+\end{proof}
+
+\begin{example}\label{ex:vi1-relative-rings}
+  (a) Let \(V\subset U\) be rings, \(C=\Mod(U)\), \(C'=\Mod(V)\), and let \(S\) be the restriction of scalars. Then \(T(N)=\Hom_V(U,N)\), and the \(S\)-injective modules are the direct factors of the modules \(\Hom_V(U,N)\). Let \(U\) and a \(U\)-module \(P\) be projective over \(V\). Then \(T\) is exact, and so is \(\Hom_U(P,T(-))=\Hom_V(P,-)\). So for \(\Gamma=\Hom_U(P,-)\) the relative functors \(\Ext^n_{(U,V)}(P,-)\) of Hochschild are the usual \(\Ext^n_U(P,-)\). The functor \(S\) also has the left adjoint \(U\otimes_V-\), and the dual statements hold for relative projectives.
+
+  (b) Let \(C\) be the category of sheaves of \(\mathcal O\)-modules on a space \(X\), and let \(S(F)=(F_x)_{x\in X}\) in the product of the categories \(\Mod(\mathcal O_x)\). Then \(T\) and \(\Gamma(X,T(-))\) are exact, since both are given by products over points. So the resolution of Godement computes the cohomology of~\(X\).
+\end{example}
+
+\subsection*{Extending a morphism to resolutions}
+
+On scans~24 to~26 he makes the comparison of resolutions explicit. Let \(X\) be a complex \(A=X^{-1}\to X^0\to X^1\to\cdots\) in \(C\) with a contraction of \(S(X)\), that is, morphisms \(s^n\colon S(X^n)\to S(X^{n-1})\) with \(s^{n+1}S(d^n)+S(d^{n-1})s^n=\id\). He calls it an \(s\)-resolution of \(A\). Let \(Y\) be a complex \(B=Y^{-1}\to Y^0\to Y^1\to\cdots\) with morphisms \(t^n\colon TS(Y^n)\to Y^{n+1}\), for \(n\ge-1\), such that \(t^n\eta=d^n\). He calls it a \(t\)-complex. Given a morphism \(\bar u^{-1}\colon A\to B\) he puts
+\begin{equation}\label{eq:vi1-extension-formula}
+  \bar u^{n+1}=t^n\circ TS(\bar u^n)\circ\tilde s^{\,n+1},
+\end{equation}
+where \(\tilde s^{\,n+1}=T(s^{n+1})\eta\colon X^{n+1}\to TS(X^n)\) corresponds to \(s^{n+1}\), and he writes: ``On v\'erifie que \c{c}a marche''. For this one more condition is needed.
+
+\begin{correction}\label{corr:vi1-t-complex}
+  \leavevmode
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item If \(t^n\circ TS(d^{n-1})=0\) for all \(n\ge0\), the morphisms \(\bar u^n\) defined by~\eqref{eq:vi1-extension-formula} form a morphism of complexes \(X\to Y\).
+    \item The canonical resolution~\eqref{eq:vi1-canonical-resolution} is both an \(s\)-resolution and a \(t\)-complex that satisfies this condition. For a morphism \(A\to B\) formula~\eqref{eq:vi1-extension-formula} gives the morphism \(C^\bullet(A)\to C^\bullet(B)\) defined by functoriality.
+    \item Without the condition the statement is false. There are an \(s\)-resolution \(X\) of an object \(A\) and a \(t\)-complex \(Y\) on \(A\) such that the identity of \(A\) does not extend to any morphism of complexes \(X\to Y\).
+  \end{enumerate}
+\end{correction}
+\sourcecredit{\cite[cote~19, scans~24--26]{GrothCote19}. Part~\textup{(b)} is stated by him on scan~26.}
+
+\begin{proof}
+  (a) From the definition of \(\tilde s\) and the equation for \(s\) we get \(\tilde s^{\,n+1}d^n=T(s^{n+1}S(d^n))\eta=\eta-TS(d^{n-1})\tilde s^{\,n}\). Suppose that \(\bar u^nd^{n-1}=d^{n-1}\bar u^{n-1}\). Then
+  \[
+    \bar u^{n+1}d^n=t^nTS(\bar u^n)\bigl(\eta-TS(d^{n-1})\tilde s^{\,n}\bigr)=t^n\eta\,\bar u^n-t^nTS(d^{n-1})\,TS(\bar u^{n-1})\,\tilde s^{\,n} .
+  \]
+  The first term is \(d^n\bar u^n\), and the second is zero by the condition. For \(n=-1\) the second term is absent.
+
+  (b) Write \(Q^n\) for the cokernel of \(C^{n-1}(A)\to C^n(A)\) and \(\pi_n\colon C^n(A)\to Q^n\) for the projection, with \(Q^{-1}=A\). Then \(C^{n+1}(A)=TS(Q^n)\) and \(d^n=\eta\pi_n\). The morphisms \(t^n=TS(\pi_n)\) satisfy \(t^n\eta=d^n\), and \(t^nTS(d^{n-1})=TS(\pi_nd^{n-1})=0\). By Proposition~\ref{prop:vi1-relative-injectives}(c) the images under \(S\) of the exact sequences \(0\to Q^{n-1}\to C^n(A)\to Q^n\to0\) split, by the left inverse \(\varepsilon_{S(Q^{n-1})}\) of the first morphism. Let \(\sigma_n\colon S(Q^n)\to S(C^n(A))\) be the corresponding right inverse of \(S(\pi_n)\). Then \(s^{n+1}=\sigma_n\varepsilon_{S(Q^n)}\) is a contraction. If \(\bar u^n=C^n(a)\) for a morphism \(a\colon A\to B\), and \(a_n\colon Q^n(A)\to Q^n(B)\) is the morphism induced by \(a\), then
+  \begin{align*}
+    \bar u^{n+1}&=TS(\pi_nC^n(a))\,\tilde s^{\,n+1}=TS(a_n)\,TS(\pi_n)\,T(\sigma_n\varepsilon_{S(Q^n)})\,\eta_{TS(Q^n)}\\
+    &=TS(a_n)\,T(\varepsilon_{S(Q^n)})\,\eta_{TS(Q^n)}=TS(a_n) .
+  \end{align*}
+  This is \(C^{n+1}(a)\).
+
+  (c) Let \(k\) be a field, let \(C\) be the category of modules over \(U=k[x]/(x^2)\), \(C'\) the category of vector spaces over \(k\), and \(S\) the forgetful functor. Then \(TS(N)=\Hom_k(U,N)\) with \((xm)(v)=m(xv)\), and \(\eta(n)\) is the map \(v\mapsto vn\). Let \(A=k\), with \(x\) acting as zero, and let \(I=TS(k)\). It has dimension two, and \(xI=\eta(k)\).
+
+  Let \(X\) be the canonical resolution of \(k\). Then \(X^0=I\) and \(X^1=TS(I/xI)\cong I\). Let \(Y^0=I\), with \(t^{-1}=\id\), and let
+  \[
+    Y^{n+1}=TS(Y^n)/\eta(d^{n-1}(Y^{n-1})),
+  \]
+  with \(t^n\) the projection and \(d^n=t^n\eta\). This is a \(t\)-complex. Suppose that a morphism \(X\to Y\) of complexes extends the identity of \(k\). Its component \(\bar u^0\colon I\to I\) is injective, because it is injective on \(xI\), and every submodule of \(I\) different from zero contains \(xI\). So \(\bar u^0\) is bijective. Choose \(w\in I\) with \(xw\neq0\). Then also \(xw'\ne0\) for \(w'=\bar u^0(w)\). The element \(d^0(w)\) of \(X^1\) is killed by \(x\), since \(xw\in xI\) is killed by \(d^0\). In \(X^1\cong I\) the elements killed by \(x\) are those of \(xX^1\). So \(\bar u^1d^0(w)=d^0(w')\) lies in \(xY^1\). We show that it does not.
+
+  The submodule \(x\,TS(I)\) of \(TS(I)=\Hom_k(U,I)\) consists of the maps \(m\) with \(m(x)=0\), and it contains \(\eta(xI)\). So \(xY^1=x\,TS(I)/\eta(xI)\). But \(\eta(w')\) has the value \(xw'\ne0\) at \(x\). Hence \(d^0(w')\), the class of \(\eta(w')\), does not lie in \(xY^1\).
+\end{proof}
+
+The condition holds in the cases in which one wants to use~\eqref{eq:vi1-extension-formula}. Let \(Y\) be a complex whose objects \(Y^0,Y^1,\dots\) are \(S\)-injective, and let \(r_n\) be a left inverse of \(\eta_{Y^n}\). Then \(t^n=r_{n+1}\circ TS(d^n)\) satisfies \(t^n\eta=d^n\) and \(t^n\circ TS(d^{n-1})=0\). For such complexes part~(a) is the usual comparison theorem for relative resolutions; for comonads it is in Barr and Beck \cite[4.2]{BarrBeck1969}.
+
+\section{Representable functors on abelian categories}\label{sec:vi1-representable}
+
+A functor \(S\colon C\to C'\) has a right adjoint if and only if the functors \(A\mapsto\Hom_{C'}(S(A),X)\) on \(C\) are representable. On scans~15 to~17 Grothendieck looks for a criterion, for an abelian category \(C\) with a generator \(U\) and with exact filtered inductive limits. He notes that the functors \(h_B(A)=\Hom_C(A,B)\) turn inductive limits into projective limits, and he wants to prove the converse. This converse is true, and it holds without the condition on filtered limits.
+
+\begin{theorem}\label{thm:vi1-representable-abelian}
+  Let \(C\) be an abelian category with arbitrary sums and a generator \(U\).
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item An additive functor \(h\colon C^{\op}\to\Ab\) is representable if and only if it turns sums into products and right exact sequences into left exact sequences.
+    \item An additive functor \(S\) from \(C\) to an abelian category has a right adjoint if and only if it is right exact and commutes with sums.
+  \end{enumerate}
+\end{theorem}
+\sourcecredit{\cite[cote~19, scans~15--17]{GrothCote19}. The theorem is a case of the adjoint functor theorem of Freyd; in SGA~4 it is \cite[I, 8.12.7 and 8.12.8]{SGA4}, applied to the opposite category of \(C\). The proof below is a direct one for abelian categories.}
+
+\begin{proof}
+  (a) One direction is clear. Let \(h\) have the two properties. For a morphism \(a\colon X\to Y\) and \(\xi\in h(Y)\) we write \(\xi|_X\) for \(h(a)(\xi)\). If \(a\) is an epimorphism, \(h(a)\) is injective.
+
+  Let \(P=\bigoplus_{\xi\in h(U)}U\), and let \(\pi\in h(P)=\prod_{\xi\in h(U)}h(U)\) be the element whose component with index \(\xi\) is \(\xi\). The subobjects of \(P\) form a set, because \(C\) has a generator. Let \(N\) be the sum of all subobjects of \(P\) on which \(\pi\) vanishes. Then \(\pi\) vanishes on \(N\), since \(h\) turns the epimorphism from the direct sum of these subobjects to \(N\) into an injection. So \(\pi\) comes from an element \(\omega\in h(B)\) with \(B=P/N\).
+
+  The element \(\omega\) does not vanish on any subobject of \(B\) different from zero, because its inverse image in \(P\) would be contained in \(N\). We say that \((B,\omega)\) is \emph{separated}. If \((B',\omega')\) is separated, a morphism \(a\colon X\to B'\) is determined by \(\omega'|_X\): if \(\omega'|_X=0\), then \(\omega'\) vanishes on the image of \(a\), so \(a=0\). Moreover, by the construction of \(\pi\), every element of \(h(U)\) is \(\omega|_U\) for some morphism \(U\to B\).
+
+  Let \(X\in C\) and \(x\in h(X)\). We have to find \(a\colon X\to B\) with \(\omega|_X=x\). In \(B\oplus X\), with the element \((\omega,x)\) of \(h(B\oplus X)=h(B)\oplus h(X)\), there is a largest subobject on which this element vanishes, by the argument above. Let \(B'\) be the quotient by it, and let \(\omega'\in h(B')\) be the element that induces \((\omega,x)\). Then \((B',\omega')\) is separated. The morphism \(j\colon B\to B'\) satisfies \(\omega'|_B=\omega\), so \(\omega\) vanishes on the kernel of \(j\), and \(j\) is a monomorphism. Let \(b\colon U\to B'\) be a morphism. There is a morphism \(b_1\colon U\to B\) with \(\omega|_U=\omega'|_U\), and \(jb_1=b\) because \((B',\omega')\) is separated. So every morphism from the generator \(U\) to \(B'\) factors through \(j\). Hence \(j\) is an isomorphism, and \(X\to B'\cong B\) is the morphism we wanted.
+
+  (b) Let \(S\) be right exact and commute with sums. For every \(X\) the functor \(A\mapsto\Hom(S(A),X)\) satisfies the conditions in (a). An object \(T(X)\) that represents it is the value of the right adjoint at \(X\). The converse is clear.
+\end{proof}
+
+His own proof takes another way. Let \(R\) be the ring \(\End_C(U)\). For a functor \(h\) of the kind considered \(h(U)\) is a right \(R\)-module, and he shows that \(h\) is determined by it. In the other direction he sends a right module \(M\) to \(M\otimes_RU\), and he would like to have
+\begin{equation}\label{eq:vi1-generator-formula}
+  \Hom_C(U,M\otimes_RU)\cong M
+\end{equation}
+for all right \(R\)-modules \(M\). He leaves the proof to the reader. This formula would imply that \(C\) is equivalent to the category of right \(R\)-modules.
+
+\begin{counterexample}[to formula~\eqref{eq:vi1-generator-formula}, and to a remark on scan 17]\label{ce:vi1-generator-not-equiv}
+  \leavevmode
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item Let \(C=\Ab\) and \(U=\Z\oplus\Z/2\Z\). Let \(I\subset R=\End(U)\) be the two-sided ideal generated by the projection \(e_1\) to \(\Z\). Then \(M=R/I\) is not zero, but \(M\otimes_RU=0\).
+    \item On scan~17 he says that an additive functor \(S\) between two such categories has a right adjoint if it is right exact. It must also commute with infinite sums. The functor \(A\mapsto A^{\mathbb N}\) from \(\Ab\) to \(\Ab\) is exact and has no right adjoint.
+  \end{enumerate}
+\end{counterexample}
+
+\begin{proof}
+  (a) The ideal \(I\) contains \(e_1\) and the homomorphism \(q\colon U\to U\) that carries \(\Z\) onto \(\Z/2\Z\) and vanishes on \(\Z/2\Z\), since \(q=qe_1\). So \(IU\) contains \(\Z\) and \(\Z/2\Z\), and \(M\otimes_RU=U/IU=0\). Let \(e_2=1-e_1\). The products \(e_2ae_1be_2\) are zero, since \(e_1be_2\) is a homomorphism from \(\Z/2\Z\) to \(\Z\). So \(e_2Ie_2=0\), and \(e_2\notin I\).
+
+  (b) The element \((e_n)_{n\in\mathbb N}\) of \(\bigl(\bigoplus_{j\in\mathbb N}\Z\bigr)^{\mathbb N}\), where \(e_n\) is the \(n\)-th basis element, does not lie in the image of \(\bigoplus_j\Z^{\mathbb N}\).
+\end{proof}
+
+What is true was proved by Popescu and Gabriel \cite{PopescuGabriel1964}. If filtered inductive limits in \(C\) are exact, the functor \(B\mapsto\Hom_C(U,B)\) from \(C\) to right \(R\)-modules is fully faithful, and its left adjoint \(M\mapsto M\otimes_RU\) is exact \cite[Tag~0F5U]{StacksProject}. The first half is what he states on scan~16 with ``d\'etails laiss\'es au lecteur''. By Proposition~\ref{prop:vi1-idempotent-localization} the category \(C\) is then a category of fractions of the category of right \(R\)-modules, that is, its quotient by the modules \(M\) with \(M\otimes_RU=0\). Formula~\eqref{eq:vi1-generator-formula} holds for all \(M\) if \(U\) is projective and \(\Hom_C(U,-)\) commutes with sums.
+
+\section{The questions and their answers}\label{sec:vi1-adjoint-answers}
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.42\textwidth}>{\raggedright\arraybackslash}p{0.39\textwidth}@{}}
+\toprule
+Scan & Statement or question & Answer \\
+\midrule
+\endfirsthead
+\toprule
+Scan & Statement or question & Answer \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{3}{@{}l}{\emph{Cote 161-1}}\\*
+4 & Subcategories on which two adjoint functors are inverse to each other; six equivalent conditions & Right: Proposition~\ref{prop:vi1-fixed-subcat} \\ \addlinespace[0.35em]
+4 & Example with one object which shows that the second condition in (1) is needed & Counterexample~\ref{ce:vi1-unit-margin}(a) \\ \addlinespace[0.35em]
+4 & The unit is a monomorphism if \(u\) is faithful on \(E'\) and \(vu(E')\subset E'\) & Only for monomorphisms of \(E'\): Counterexample~\ref{ce:vi1-unit-margin}(b) \\ \addlinespace[0.35em]
+5 & Is \(v(j(P))\) the inverse of \(i(v(P))\)? & Yes, by~\eqref{eq:vi1-triangle} \\ \addlinespace[0.35em]
+5 & Does \(E_0\subset E\) have a left adjoint when \(v(F)\subset E_0\)? & Yes, \(vu\): Theorem~\ref{thm:vi1-idempotent-adjunction} \\ \addlinespace[0.35em]
+6 & A list of conditions, ``\`a voir si on peut simplifier'' & Each of the conditions alone is enough: Theorem~\ref{thm:vi1-idempotent-adjunction} \\ \addlinespace[0.35em]
+7 & \(F\) has an initial object if and only if the functor from \(F\) to the category with one morphism has a left adjoint; dually for final objects & Clear from the definitions; the adjoint is then fully faithful \\ \addlinespace[0.35em]
+7--8 & If \(\beta\alpha'\) has a right adjoint, has \(\beta\)? & Yes: Proposition~\ref{prop:vi1-adjunction-descent} \\ \addlinespace[0.35em]
+8 & Are the objects of the image of \(\alpha\) those which are local for \(\Sigma\)? & Yes: Proposition~\ref{prop:vi1-local-objects} \\ \addlinespace[0.35em]
+\multicolumn{3}{@{}l}{\emph{Cote 19}}\\*
+4--6 & A comonad from an adjunction; an adjunction from a comonad & Right: Section~\ref{sec:cartier-descent} \\ \addlinespace[0.35em]
+5 & \(h\) is an equivalence if and only if \(f\) is conservative and satisfies C & Sufficient; C is not necessary: Correction~\ref{corr:vi1-condition-C}, Theorem~\ref{thm:vi1-cartier-descent}(c) \\ \addlinespace[0.35em]
+5 & \(h\) is a passage to a quotient & Yes: Theorem~\ref{thm:vi1-cartier-descent}(b) \\ \addlinespace[0.35em]
+7 & \(f\) is fully faithful if and only if \(\lambda\) is an isomorphism & Right: Corollary~\ref{cor:vi1-forgetful-full} \\ \addlinespace[0.35em]
+7 & Limits, colimits and exactness properties of coalgebras & Right: Proposition~\ref{prop:vi1-coalgebra-limits} \\ \addlinespace[0.35em]
+7 & Coalgebras over a topos form a topos if and only if \(\varphi\) is left exact and accessible; essential morphisms & Right: Theorem~\ref{thm:vi1-coalgebra-topos} \\ \addlinespace[0.35em]
+8--9 & Comonads on a product; the equations are not written out & Proposition~\ref{prop:vi1-comonad-matrix} \\ \addlinespace[0.35em]
+10--12 & Two factors: the conditions on \(\lambda'\), \(\lambda''\), the category \(A\), the two images & Right: Theorem~\ref{thm:vi1-two-factors} \\ \addlinespace[0.35em]
+12 & When is \(X\to g'f'(X)\) an epimorphism for all \(X\)? & Proposition~\ref{prop:vi1-unit-epi} \\ \addlinespace[0.35em]
+14 & Standard resolutions; an interpretation by descent & Proposition~\ref{prop:vi1-standard-resolutions}, Example~\ref{ex:vi1-cech} \\ \addlinespace[0.35em]
+15--16 & Functors that turn inductive limits into projective limits are representable; the proof by~\eqref{eq:vi1-generator-formula} & The statement is right, Theorem~\ref{thm:vi1-representable-abelian}; the formula is false, Counterexample~\ref{ce:vi1-generator-not-equiv}(a) \\ \addlinespace[0.35em]
+17 & A right exact functor \(S\) has a right adjoint & If it commutes with sums: Theorem~\ref{thm:vi1-representable-abelian}, Counterexample~\ref{ce:vi1-generator-not-equiv}(b) \\ \addlinespace[0.35em]
+18--23 & \(S\)-exact sequences, \(S\)-injective objects, comparison with the usual derived functors & Right: Propositions~\ref{prop:vi1-relative-injectives} and~\ref{prop:vi1-relative-derived} \\ \addlinespace[0.35em]
+24--26 & Extension of a morphism to an \(s\)-resolution and a \(t\)-complex & With an additional condition: Correction~\ref{corr:vi1-t-complex} \\ \addlinespace[0.35em]
+27--28 & Rings \(V\subset U\); sheaves of modules and stalks & Example~\ref{ex:vi1-relative-rings} \\ \addlinespace[0.35em]
+45, 53 & Descriptions of the objects free over their image in a category of fractions & Right: Proposition~\ref{prop:vi1-local-objects}; for abelian categories see the next chapter \\ \addlinespace[0.35em]
+54 & Existence of the section functor; no criterion of Gabriel's kind for a single object & Corollary~\ref{cor:vi1-section-functor-exists}, Example~\ref{ex:vi1-gabriel-single-object} \\ \addlinespace[0.35em]
+71 & A structure on the \(\varphi^n(X)\) that expresses \(X\cong f(Y)\) & One more degeneracy: Proposition~\ref{prop:vi1-extra-degeneracy} \\ \addlinespace[0.35em]
+\multicolumn{3}{@{}l}{\emph{Cote 161-2}}\\*
+34--35 & Notes of a lecture: criterion for algebras over a monad; \(f^*f_*\) on \(\Set^I\); the example of a group & Theorem~\ref{thm:vi1-cartier-descent} (dual form), Theorem~\ref{thm:vi1-coalgebra-topos}, Example~\ref{ex:vi1-coalgebras-points} \\ \addlinespace[0.35em]
+35 & Is every topos contained in one with enough points? & Yes, in the presheaves on a site that defines it \\
+\end{longtable}
+}

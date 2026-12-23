@@ -1,4 +1,4 @@
-# Linear algebra for the programs of Chapter 6: invariant factors of integer matrices, rank modulo a prime.
+# Linear algebra for the programs on test categories: invariant factors of integer matrices, rank modulo a prime.
 import itertools, random
 from fractions import Fraction
 def snf_invariants(M):

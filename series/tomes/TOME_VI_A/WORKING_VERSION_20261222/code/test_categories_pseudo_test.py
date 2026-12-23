@@ -1,6 +1,6 @@
 # The category Delta_z obtained from Delta by adding an object z, and its Lawvere object L: Betti numbers (over a large prime field) of the
 # simplicial set X that L defines and of the category of elements of L.  The second has a non-zero first Betti number, so Delta_z is not a weak test category.
-from ch06_linear_algebra import *; import itertools
+from test_categories_linear_algebra import *; import itertools
 # L([n]) = (subcomplex K of Delta^n, T subset of vertices containing K_0); X_n
 def subcomplexes(n):
     faces=[frozenset(f) for k in range(1,n+2) for f in itertools.combinations(range(n+1),k)]

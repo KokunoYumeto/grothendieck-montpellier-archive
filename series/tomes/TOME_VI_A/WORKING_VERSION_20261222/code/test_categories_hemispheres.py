@@ -1,6 +1,6 @@
 # Presheaves on the category of hemispheres have the homotopy types of disjoint unions of wedges of spheres; so their homology is torsion free.
 # Test on 1500 random finite reflexive globular sets (normalized chain complex, all invariant factors must be 1).
-import random,sys; from ch06_linear_algebra import *
+import random,sys; from test_categories_linear_algebra import *
 random.seed(7); bad=0; tot=0; tors=0
 for trial in range(1500):
     # random reflexive globular set: nondegenerate cells by dimension; a cell of dim n+1 has parallel source/target among all n-cells (incl. degenerate)
