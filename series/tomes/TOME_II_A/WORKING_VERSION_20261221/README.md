@@ -7,7 +7,7 @@
 **Unfinished.** This text is being completed. Its list of new findings has not yet been compared with the literature result by result, so an entry there is not a claim that nobody proved it before. It is not submitted for publication in this form (22 December 2026).
 
 This is the working version of 21 December 2026, the text prepared as version 3 of
-[hexagon:2612.02921](https://hexagonmath.org/2612.02921) (version 1 there is an earlier form). The working version of 15 December 2026,
+[hexagon:2612.02921](https://hexagonmath.org/2612.02921). The working version of 15 December 2026,
 with Chapters 1–5 and 12 and a reader's edition with passages from the Montpellier manuscripts, stays in
 [its own folder](../WORKING_VERSION_20261215/); the writing runs' builds are in the other folders of `series/tomes/TOME_II_A/`.
 

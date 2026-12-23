@@ -1,10 +1,10 @@
 # Book VI.B · Derivators
 
-[Text · 3,078 pages](TOME.pdf) · [Hexagon 2612.02990v1](https://hexagonmath.org/2612.02990) · [Series index](../../../INDEX.md#the-tomes)
+[Text · 3,078 pages](TOME.pdf) · [On Hexagon: 2612.02990](https://hexagonmath.org/2612.02990) · [Series index](../../../INDEX.md#the-tomes)
 
 *The Pursuit of Stacks*, Book VI, Tome B. Sixty-seven chapters with complete proofs on Grothendieck's manuscript on derivators (chiefly cotes 157 and 158, with 105, 134 and 140) read against today's theory: excision and finite categorical models (disproving the manuscript's reverse-excision and total-asphericity claims), homotopy Kan extensions and coherent open–closed decompositions, recognition criteria and Cisinski localizers, sphere monoids and sequential presentation, primary infinite loop spaces and stable adjunction strings, locally constant coefficients, and the fixed-derivator relative Theorem A. This is a working version, unfinished.
 
-This folder holds the finalized Hexagon deposit [hexagon:2612.02990v1](https://hexagonmath.org/2612.02990) (committed 16 December 2026; title page dated 15 December 2026). Compared with the 15 December draft (3,220 pages), it removes `SOURCE_FINDINGS_APPENDIX.tex` and findings on results the tome does not use; those entries are catalogued as rows `T6-*` in [KokunoYumeto/mathematical-errata](https://github.com/KokunoYumeto/mathematical-errata). The earlier working version of 15 December 2026, including the 3,249-page reader's edition with passages from the Montpellier manuscripts (`TOME_WITH_HIS_TEXT.pdf`) and the run's `code/` and `records/`, stays in [its own folder](../WORKING_VERSION_20261215/); the writing runs' builds are in the other folders of `series/tomes/TOME_VI_B/`.
+This folder holds the finalized Hexagon deposit [hexagon:2612.02990](https://hexagonmath.org/2612.02990) (committed 16 December 2026; title page dated 15 December 2026). Compared with the 15 December draft (3,220 pages), it removes `SOURCE_FINDINGS_APPENDIX.tex` and findings on results the tome does not use; those entries are catalogued as rows `T6-*` in [KokunoYumeto/mathematical-errata](https://github.com/KokunoYumeto/mathematical-errata). The earlier working version of 15 December 2026, including the 3,249-page reader's edition with passages from the Montpellier manuscripts (`TOME_WITH_HIS_TEXT.pdf`) and the run's `code/` and `records/`, stays in [its own folder](../WORKING_VERSION_20261215/); the writing runs' builds are in the other folders of `series/tomes/TOME_VI_B/`.
 
 ## Reading and attribution
 
