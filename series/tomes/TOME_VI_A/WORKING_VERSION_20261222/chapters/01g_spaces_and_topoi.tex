@@ -1,0 +1,689 @@
+\chapter{Topological spaces and topoi}\label{ch:vi1-spaces-topoi}
+
+A sheaf of sets on a topological space \(X\) is defined by means of the open sets of \(X\) alone. The points of \(X\) come back as functors: the functor \(F\mapsto F_x\), which assigns to a sheaf its fibre at \(x\), commutes with inductive limits and with finite projective limits, and under a weak condition on \(X\) every functor with these two properties is the fibre at exactly one point. So the space can be found again from the category \(\Top(X)\) of its sheaves. ``The abstract category \(T(X)\) embodies all topological information worthwhile for \(X\)'', Grothendieck writes in the plan of a lecture \cite[cote~161-3, scan~35]{GrothCote161-3}. A topos is a category in which one can argue as in \(\Top(X)\). There are topoi that do not come from spaces. Examples are the category of the sets on which a given group operates, if the group is not trivial, and the category of the functors from a small category \(C\) to the category of sets, if \(C\) is not an ordered set.
+
+This chapter is about the comparison of the two notions. Scans~24--27 of cote~161-3 contain a series of exercises on the spaces that are defined by ordered sets. Scans~35--55 of the same cote are plans for lectures, partly in English, on topoi, their morphisms, and sites. Scans~77--82 of cote~19 contain a list of problems, ``Questions sur les topos'', and three pages on sequences of adjoint functors \cite[cote~19, scans~77--82]{GrothCote19}. Several of the problems are solved in definitions, propositions and exercises of the printed version of SGA~4 \cite[IV]{SGA4}. We answer the others as far as they are definite questions. A typed page of cote~123 \cite[scan~40]{GrothCote123} is a draft of a page of the same text. We find the following.
+
+\begin{itemize}
+  \item \emph{Ordered sets.} The lower parts of an ordered set are the open sets of a topology, and the sheaves for this topology are the same as the presheaves on the ordered set. He describes in four ways the topoi that one obtains (Theorem~\ref{thm:vi1-spatial-presheaf-topoi}). One statement needs a restriction, because between two such topoi there can be more morphisms than monotone maps between the ordered sets (Correction~\ref{corr:vi1-essential-morphisms}).
+  \item \emph{What holds in every topos?} He asks how one can know that a few exactness properties imply every other one that comes up. For a property which says that a certain arrow is an isomorphism it suffices to verify it for sets. For an implication between such properties this is not always sufficient: there is a nonempty topos in which the set of the natural numbers is mapped onto an uncountable set (Theorem~\ref{thm:vi1-exactness-properties}, Counterexample~\ref{ce:vi1-uncountable-quotient}).
+  \item \emph{Open and closed embeddings.} He proposes a criterion for each of them. The one for open embeddings is not sufficient, as he notes in the margin. We show what has to be added (Theorem~\ref{thm:vi1-open-embeddings}). The one for closed embeddings uses abelian sheaves. It is right for topological spaces and for the \'etale topos of a scheme, but not for all topoi (Theorem~\ref{thm:vi1-closed-embeddings}, Counterexample~\ref{ce:vi1-idempotent-topos}).
+  \item \emph{Inverse and direct images.} We characterize the localization morphisms \(E_{/S}\to E\) (Theorem~\ref{thm:vi1-localizations}), and the morphisms whose direct image functor commutes with all inductive limits, or is conservative (Propositions~\ref{prop:vi1-exact-direct-image} and~\ref{prop:vi1-conservative-direct-image}).
+  \item \emph{Points.} A noetherian topos is not determined by the category of its points. He asks whether one should consider this category with an additional structure. There are several theorems of this kind today, which we describe in Section~\ref{sec:vi1-points-structure}.
+  \item \emph{Stacks.} A stack of groupoids over a topos \(E\) is represented by a topos over~\(E\), the topos of the sheaves on the stack (Proposition~\ref{prop:vi1-modular-topos}).
+  \item \emph{Sequences of adjoint functors.} He constructs, for every \(n\), a sequence of \(n\) functors between two topoi, none of them fully faithful, in which each functor is right adjoint to the preceding one, and asks whether such a sequence can be infinite in both directions. His own example shows that it can, and one can even have functors that are pairwise different (Proposition~\ref{prop:vi1-biinfinite-adjoints}).
+\end{itemize}
+
+The conventions are those of Chapter~\ref{ch:vi1-limits}. We denote the final object of a topos by~\(e\), and we call its subobjects the opens of the topos. An arrow \(f\to g\) between two morphisms of topoi is a morphism of functors \(g^*\to f^*\). The category of the points of \(E\) is \(\Pt(E)=\uHom_{\mathrm{top}}(\Set,E)\), and it is the opposite of the category of the fibre functors of~\(E\). For an object \(X\) of \(E\) and a morphism \(f\colon F\to E\) we denote by \(f_X\colon F_{/f^*X}\to E_{/X}\) the induced morphism.
+
+\section{Ordered sets as topological spaces}\label{sec:vi1-ordered-spaces}
+
+Let \(X\) be a topological space. We write \(y\le x\) if \(x\) belongs to the closure of \(\{y\}\), that is, if every neighbourhood of \(x\) contains~\(y\). This is a preorder on the set \(X\). It is an order if and only if \(X\) is a \(T_0\)-space (``pr\'esobre'' in the notes). We denote by \(\alpha(X)\) the set \(X\) with this preorder. In SGA~4 \cite[IV, 4.2.2]{SGA4} and on scan~39 the opposite order is used. With our choice, which is the one of scan~24, a point \(y\le x\) defines an arrow \(y\to x\) in the category of the points of \(\Top(X)\).
+
+Conversely, let \(I\) be a preordered set. A part \(U\) of \(I\) is a \emph{lower set} if \(x\in U\) and \(y\le x\) imply \(y\in U\). The lower sets are the open sets of a topology on \(I\), and we denote by \(\beta(I)\) the topological space that we obtain. The set \(O_x=\{y\in I\mid y\le x\}\) is the smallest neighbourhood of \(x\) in \(\beta(I)\).
+
+A point of a topological space is called \emph{essential} if it has a smallest neighbourhood. A space is called essential if all its points are essential. These spaces were first studied by Alexandroff \cite[\S 1]{Alexandroff1937}, who calls them discrete spaces.
+
+\begin{proposition}\label{prop:vi1-essential-spaces}
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item The functor \(\beta\) from preordered sets to topological spaces is left adjoint to \(\alpha\), and it is fully faithful. A space belongs to its image if and only if it is essential, and if and only if every intersection of open sets is open.
+    \item \(\beta\) commutes with inductive limits and with finite projective limits, but not with infinite products.
+    \item For every preordered set \(I\) the functor \(F\mapsto(x\mapsto F(O_x))\) is an equivalence from \(\Top(\beta(I))\) to the topos \(\widehat I\) of the presheaves on~\(I\).
+    \item The irreducible closed parts of \(\beta(I)\) are the nonempty parts \(Y\) of \(I\) with the following two properties: if \(y\in Y\) and \(y\le y'\), then \(y'\in Y\); and for any \(y,y'\in Y\) there is a \(z\in Y\) with \(z\le y\) and \(z\le y'\). With the order opposite to inclusion they form the category \(\Pro(I)\), and this is the category of the points of~\(\widehat I\).
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\cite[cote~161-3, scans~24--26, 49]{GrothCote161-3}. For \textup{(a)} see also \cite[\S 1, Satz~I]{Alexandroff1937}, for the points in \textup{(d)} \cite[IV, 6.8.6]{SGA4}.}
+
+\begin{proof}
+  (a) A map \(f\colon\beta(I)\to X\) is continuous if and only if \(f^{-1}(U)\) is a lower set for every open set \(U\) of \(X\). This means: if \(y\le x\), then every open set that contains \(f(x)\) contains \(f(y)\). So \(f\) is continuous if and only if it is a monotone map from \(I\) to \(\alpha(X)\). For two points \(x,y\) of \(\beta(I)\) the point \(x\) belongs to the closure of \(\{y\}\) if and only if \(y\in O_x\), so \(\alpha\beta(I)=I\), and \(\beta\) is fully faithful. If every intersection of open sets of \(X\) is open, then the intersection of the open neighbourhoods of a point is its smallest neighbourhood. Suppose that every point \(x\) of \(X\) has a smallest neighbourhood \(O_x\). It is open, and it consists of the points \(y\) that lie in all neighbourhoods of \(x\), that is, of the \(y\le x\). So the open sets of \(X\) are the lower sets for the preorder, and \(X=\beta\alpha(X)\). In \(\beta(I)\) every intersection of open sets is open.
+
+  (b) A left adjoint functor commutes with inductive limits. The smallest neighbourhood of a point \((x,y)\) of \(\beta(I)\times\beta(J)\) is \(O_x\times O_y\), and the smallest neighbourhood of a point \(x\) of a subspace \(K\) of \(\beta(I)\) is \(O_x\cap K\). So \(\beta\) commutes with finite products and with kernels of double arrows. A product of infinitely many discrete spaces with two points has no essential point.
+
+  (c) The sets \(O_x\) form a basis of the topology, and \(O_y\subset O_x\) if and only if \(y\le x\). If \(O_x\) is covered by open sets, then one of them contains \(x\), and so it is equal to \(O_x\). Therefore a sheaf on \(\beta(I)\) is the same as an arbitrary presheaf on the ordered set of the \(O_x\), by the comparison lemma \cite[III, 4.1]{SGA4}.
+
+  (d) A part \(Y\) is closed if and only if it has the first property. It is irreducible if and only if it is not empty and for \(y,y'\in Y\) the open sets \(O_y\cap Y\) and \(O_{y'}\cap Y\) of \(Y\) meet, which is the second property. To a pro-object \((x_\lambda)\) of \(I\) we assign the set \(Y\) of the elements \(y\) with \(y\ge x_\lambda\) for some \(\lambda\). It has the two properties, and every \(Y\) with these properties is obtained from the pro-object that consists of all its elements. There is an arrow \((x_\lambda)\to(x'_\mu)\) if and only if for every \(\mu\) there is a \(\lambda\) with \(x_\lambda\le x'_\mu\), that is, if \(Y'\subset Y\), and then there is only one. The equivalence of \(\Pro(I)\) with the category of the points of \(\widehat I\) holds for every small category in the place of \(I\) \cite[IV, 6.8.6]{SGA4}.
+\end{proof}
+
+A space is \emph{sober} if every irreducible closed part is the closure of exactly one point. For every space \(X\) there is a universal continuous map \(X\to\widetilde X\) to a sober space \cite[IV, 4.2.1]{SGA4}. The points of \(\widetilde X\) are the irreducible closed parts of \(X\), and the open sets of \(\widetilde X\) are the sets \(\widetilde U\) of the irreducible closed parts that meet \(U\), for the open sets \(U\) of \(X\). The map \(U\mapsto\widetilde U\) is an isomorphism of ordered sets, and \(X\to\widetilde X\) carries \(x\) to the closure of \(\{x\}\).
+
+\begin{lemma}\label{lem:vi1-essential-points-sober}
+  For every topological space \(X\) the essential points of \(\widetilde X\) are the images of the essential points of~\(X\).
+\end{lemma}
+
+\begin{proof}
+  Let \(Y\) be a point of \(\widetilde X\) with a smallest neighbourhood \(\widetilde U\). Then \(U\) meets \(Y\). Let \(x\in U\cap Y\). An open set \(V\) that meets \(Y\) contains \(U\), because \(\widetilde U\subset\widetilde V\), and so it contains \(x\). It follows that \(Y\) is the closure of \(\{x\}\). It follows also that every open neighbourhood of \(x\) contains \(U\), because it meets \(Y\). So \(x\) is an essential point. Conversely, if \(U\) is the smallest neighbourhood of \(x\), then an open set \(V\) meets the closure of \(\{x\}\) if and only if \(x\in V\), and this means \(U\subset V\).
+\end{proof}
+
+\begin{proposition}\label{prop:vi1-artinian-orders}
+  Let \(I\) be a preordered set and \(X=\beta(I)\). The following conditions are equivalent.
+  \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.6em]
+    \item The map \(X\to\widetilde X\) is surjective.
+    \item Every part \(Y\) of \(I\) as in Proposition~\ref{prop:vi1-essential-spaces}\textup{(d)} has a smallest element.
+    \item If \(x_0\ge x_1\ge x_2\ge\cdots\) is a sequence in \(I\), there is an \(n\) such that \(x_m\ge x_n\) for all~\(m\).
+    \item The space \(\widetilde X\) is essential.
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\cite[cote~161-3, scans~26--27]{GrothCote161-3}.}
+
+\begin{proof}
+  The closure of \(\{x\}\) is the set of the \(y\ge x\), so (i) and (ii) are equivalent. All points of \(X\) are essential, so (i) and (iv) are equivalent by Lemma~\ref{lem:vi1-essential-points-sober}. Suppose (ii), and let \((x_n)\) be a sequence as in (iii). The set of the \(y\) with \(y\ge x_n\) for some \(n\) has a smallest element \(z\). There is an \(n\) with \(z\ge x_n\), and \(x_m\ge z\) for all \(m\). Suppose (iii), and let \(Y\) be as in (ii). Then there is a \(z\in Y\) such that \(y\le z\) and \(y\in Y\) imply \(y\ge z\). For \(y\in Y\) there is a \(t\in Y\) with \(t\le y\) and \(t\le z\). So \(t\ge z\) and \(y\ge z\).
+\end{proof}
+
+For example, let \(I\) be the ordered set \(\Z\) of the integers. Then \(\widetilde X\) has one point more than \(X\), the irreducible closed part \(Y=\Z\). Its neighbourhoods are the nonempty open sets of \(\widetilde X\), and there is no smallest one. As he notes on scan~25, the property that all intersections of open sets are open is lost when one passes from \(X\) to~\(\widetilde X\).
+
+We say that a part \(X_0\) of a topological space \(X\) is \emph{very dense} if \(U\mapsto U\cap X_0\) is a bijection from the set of the open sets of \(X\) to the set of the open sets of \(X_0\). It is equivalent that every nonempty locally closed part of \(X\) meets \(X_0\) \cite[10.1.2, 10.1.3]{EGAIV3}. Then \(\Top(X_0)\to\Top(X)\) is an equivalence.
+
+\begin{theorem}\label{thm:vi1-spatial-presheaf-topoi}
+  For a topos \(E\) the following conditions are equivalent.
+  \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.6em]
+    \item \(E\) is equivalent to \(\Top(X)\) for a topological space \(X\), and it is equivalent to \(\widehat C\) for a small category~\(C\).
+    \item \(E\) is equivalent to \(\Top(X)\) for an essential space~\(X\).
+    \item \(E\) is equivalent to \(\widehat I\) for an ordered set~\(I\).
+    \item \(E\) is generated by its opens, and the family of the points \(p\) of \(E\) for which \(p^*\) commutes with projective limits is conservative.
+  \end{enumerate}
+  A topos \(\widehat C\) satisfies these conditions if and only if \(C\) is preordered, that is, if there is at most one arrow between any two objects of \(C\). A topos \(\Top(X)\) satisfies them if and only if the set of the essential points of \(X\) is very dense in~\(X\).
+\end{theorem}
+\sourcecredit{\cite[cote~161-3, scans~27, 41, 49]{GrothCote161-3}. That \textup{(iv)} implies \textup{(iii)} is a special case of a theorem of Roos \cite[IV, 7.6~d)]{SGA4}.}
+
+\begin{proof}
+  A preordered set is equivalent, as a category, to an ordered set. So (ii) implies (iii), and (iii) implies (i), by Proposition~\ref{prop:vi1-essential-spaces}(c).
+
+  Suppose that \(\widehat C\) is generated by its opens, for example because it is equivalent to some \(\Top(X)\). For \(c\in C\) there is an epimorphic family of arrows \(U_i\to c\) where the \(U_i\) are opens. The functor \(\Hom(c,-)\) on \(\widehat C\) is the evaluation at \(c\), and it transforms epimorphic families into surjective families. So the identity of \(c\) factors through one of the arrows \(U_i\to c\). Then \(c\to U_i\) is a monomorphism, and so is \(c\to e\). Hence there is at most one arrow from any object to \(c\), and \(C\) is preordered. This proves that (i) implies (iii), and the statement on~\(\widehat C\).
+
+  In \(\widehat I\) the objects of \(I\) are subobjects of \(e\), and they generate \(\widehat I\). The evaluations \(F\mapsto F(x)\) are inverse image functors of points, they commute with projective limits, and they form a conservative family. So (iii) implies (iv).
+
+  Suppose (iv). Let \(p\) be a point such that \(p^*\) commutes with projective limits. Then \(p^*\) has a left adjoint \(p_!\), and with \(P=p_!(e)\) we have \(p^*(F)=\Hom(P,F)\). This functor transforms epimorphic families into surjective families. We cover \(P\) by opens and conclude as before that \(P\) is an open of \(E\). Let \(I\) be the ordered set of the opens \(P\) that are obtained in this way. By hypothesis the functors \(\Hom(P,-)\) form a conservative family, so \(I\) generates \(E\), and \(E\) is the topos of the sheaves on \(I\) for the topology induced by the canonical topology \cite[IV, 1.2.1]{SGA4}. In an epimorphic family of arrows \(P_i\to P\) with \(P_i\in I\) there is one with a section, so it is an isomorphism. Hence every presheaf on \(I\) is a sheaf, and (iii) is satisfied.
+
+  Now let \(E=\Top(X)\), and let \(X_0\) be the set of the essential points of \(X\). If \(X_0\) is very dense, then \(E\) is equivalent to \(\Top(X_0)\), and \(X_0\) is an essential space, because \(O_x\cap X_0\) is the smallest neighbourhood of \(x\) in \(X_0\). Conversely suppose (iv). The points of \(E\) are the points \(y\) of \(\widetilde X\). If \(p^*\) is the fibre functor at \(y\) and commutes with projective limits, then it is represented by an open \(P\), as we have seen. An open set \(V\) contains \(y\) if and only if \(\Hom(P,V)\) is not empty, that is, if \(P\subset V\). So \(P\) is the smallest neighbourhood of \(y\). By Lemma~\ref{lem:vi1-essential-points-sober} the point \(y\) is the image of a point of \(X_0\). Hence the fibre functors at the points of \(X_0\) form a conservative family. If \(U\) and \(V\) are open sets with \(U\cap X_0=V\cap X_0\), then the inclusions of \(U\cap V\) in \(U\) and in \(V\) are bijective on these fibres, and so \(U=V\).
+\end{proof}
+
+\begin{correction}[161-3, scan~27]\label{corr:vi1-essential-morphisms}
+  He writes that the topoi in Theorem~\ref{thm:vi1-spatial-presheaf-topoi}, the preordered sets, and the essential spaces form equivalent 2-categories. For preordered sets and essential spaces this is Proposition~\ref{prop:vi1-essential-spaces}(a). But a morphism \(\widehat I\to\widehat J\) is a monotone map from \(I\) to the ordered set \(\Pro(J)\) \cite[IV, 4.6.3, 6.8.6]{SGA4}, and not always a map from \(I\) to \(J\). If \(I\) has one element and \(J=\Z\), then \(P\mapsto\colim_{n\to-\infty}P(n)\) is the inverse image functor of a morphism \(\widehat I\to\widehat J\) that does not come from an element of~\(J\).
+
+  The equivalence is right if one admits only the ordered sets that satisfy the conditions in Proposition~\ref{prop:vi1-artinian-orders}. It is also right for all ordered sets if one admits only the morphisms \(f\) for which \(f_!\) exists; this is a special case of \cite[IV, 7.6~f)]{SGA4}. Indeed, for \(x\in I\) the functor \(\Hom(f_!(x),-)=f^*(-)(x)\) commutes with inductive limits. So \(f_!(x)\) is a direct factor of an element of \(J\), and therefore it is an element of \(J\). Hence \(f_!\) restricts to a map from \(I\) to \(J\), and \(f^*\) is the composition with this map. For presheaves on arbitrary categories, scan~45 has the right formula \(\uHom_{\mathrm{top}}(\widehat C,\widehat{C'})\simeq\uHom(C,\Pro(C'))\).
+\end{correction}
+
+\section{A space and its topos}\label{sec:vi1-space-topos}
+
+The first plan of a lecture begins with the question what one can recover from \(\Top(X)\). The basic facts are the following. We denote by \(\Op(E)\) the ordered set of the opens of a topos, and by \(\Op(X)\) that of the open sets of a space.
+
+\begin{proposition}\label{prop:vi1-space-from-topos}
+  Let \(X\) and \(Y\) be topological spaces and \(E\) a topos.
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item The map \(X\to\widetilde X\) induces an equivalence \(\Top(X)\simeq\Top(\widetilde X)\), and the topology of \(X\) is the inverse image of that of~\(\widetilde X\). The map is injective if and only if \(X\) is a \(T_0\)-space.
+    \item If \(Y\) is sober, then \(\uHom_{\mathrm{top}}(\Top(X),\Top(Y))\) is equivalent to the set of the continuous maps from \(X\) to \(Y\) with the order in which \(f\le g\) if \(g(x)\) belongs to the closure of \(\{f(x)\}\) for all \(x\in X\). In particular the category of the points of \(\Top(X)\) is the set \(\widetilde X\) with the order of Section~\ref{sec:vi1-ordered-spaces}.
+    \item The morphisms \(E\to\Top(Y)\) correspond to the maps \(\Op(Y)\to\Op(E)\) that commute with arbitrary suprema and with finite infima.
+    \item If there is an isomorphism of ordered sets \(\Op(X)\simeq\Op(E)\), then the morphism \(E\to\Top(X)\) that belongs to it is universal for the morphisms from \(E\) to the topoi \(\Top(Y)\).
+    \item Let \(D\) be the space that consists of a closed point and an open point, with the closed point in the closure of the open one. The morphisms \(E\to\Top(D)\) correspond to the opens of~\(E\). For every space \(X\) the map \(X\to D^{\Op(X)}\) that is given by all open sets induces the topology of \(X\), and it is injective if and only if \(X\) is a \(T_0\)-space.
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\cite[cote~161-3, scans~35, 37, 39, 43, 45]{GrothCote161-3}. \textup{(a)}--\textup{(c)} are \cite[IV, 4.2.1, 4.2.3, 7.1.6, 7.8~b)]{SGA4}. For \textup{(d)} compare \cite[IV, 7.8~d), e)]{SGA4}.}
+
+\begin{proof}
+  For (a), (b), and (c) see the places in SGA~4. In (d) the morphisms \(E\to\Top(Y)\) correspond by (c) to certain maps \(\Op(Y)\to\Op(E)\simeq\Op(X)\), and so to the morphisms \(\Top(X)\to\Top(Y)\). (e) The open sets of \(D\) are \(\varnothing\), the open point, and \(D\). A map from \(\Op(D)\) to \(\Op(E)\) as in (c) is determined by the image of the open point, and this can be any open of \(E\). The component of \(X\to D^{\Op(X)}\) with index \(U\) carries the points of \(U\) to the open point and the others to the closed point. So the inverse image of the open point is \(U\). Two points have the same image if and only if they lie in the same open sets.
+\end{proof}
+
+So a sober space can be recovered from its topos, and so can the continuous maps to it. If \(X\) is a Jacobson space, that is, if the closed points of \(X\) are very dense \cite[10.3.1]{EGAIV3}, then the subspace of the closed points defines the same topos. In the margin he recommends this case for the lecture. The statement (b) shows that between two points of \(\Top(X)\) there is at most one arrow; if the points of \(\widetilde X\) are closed, for instance if \(X\) is a Hausdorff space, there are only the identical arrows.
+
+There are two slips of the pen. In the universal property of \(\widetilde X\) on scan~35 the two categories are interchanged: the continuous maps from \(X\) to a sober space \(Z\), in the category of all spaces, correspond to those from \(\widetilde X\) to \(Z\) in the category of the sober spaces. On scan~39 it is the neighbourhoods of \(x\) that contain \(y\), if \(x\) is in the closure of \(\{y\}\), and not conversely. On scan~39 he also considers, for two spaces, the functor that carries a continuous map \(f\colon X\to Y\) to the functor \(f^*\), and he says that its essential image consists of all functors \(\Top(Y)\to\Top(X)\) that are left exact and commute with inductive limits. Here he assumes that \(X\) and \(Y\) are sober, ``for simplicity'', and then this is (b). For arbitrary spaces these functors correspond to the continuous maps from \(X\) to \(\widetilde Y\). So for a given \(Y\) the statement is right for all \(X\) if and only if \(Y\to\widetilde Y\) is surjective. This is necessary, as one sees for a space \(X\) with one point. It is sufficient, because \(Y\) has the inverse image topology, so that one can lift a continuous map \(X\to\widetilde Y\) by choosing inverse images of its values.
+
+On scan~35 he lists seven kinds of information that are contained in \(\Top(X)\).
+
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+  \item \emph{The sheaves with an algebraic structure on \(X\).} They are the objects with this structure in the topos \(\Top(X)\). If the structure is defined by projective limits, direct images transform it into a structure of the same kind. If it is defined by finite projective limits and arbitrary inductive limits, inverse images do; this includes the structures of a field and of an integral domain. See Chapter~\ref{ch:vi1-structures}.
+  \item \emph{The stacks over \(X\).} A stack over the category of the open sets of \(X\) extends to a stack over \(\Top(X)\) for the canonical topology, uniquely up to equivalence. The value of the extension on a sheaf \(F\) is the category of the cartesian functors that are defined on the pairs \((U,s)\) with \(s\in F(U)\). There is no other extension, because every sheaf is covered by open sets, and the objects of a stack can be glued.
+  \item \emph{Connectedness, cohomology, homotopy invariants.} \(X\) is connected if \(e\) is not empty and not a sum of two nonempty objects. The cohomology groups are the derived functors of \(\Hom(e,-)\) on the abelian group objects of the topos \cite[V]{SGA4}. For the homotopy invariants see Artin and Mazur \cite{ArtinMazur1969}.
+  \item \emph{The relation between the fundamental group and the coverings of \(X\).} The coverings are the locally constant objects of \(\Top(X)\).
+  \item \emph{The noncommutative cohomology \(H^1(X,G)\).} Its elements are the isomorphism classes of the torsors under \(G\) in \(\Top(X)\).
+  \item \emph{Local properties.} \(X\) is locally connected if and only if every object of \(\Top(X)\) is a sum of connected objects. \(X\) is quasi-compact if and only if every epimorphic family of opens \(U_i\to e\) contains a finite one.
+  \item \emph{Operations on spaces.} For sums see \cite[IV, 8.7]{SGA4}, for a space that is glued from an open and a closed part see Theorem~\ref{thm:vi1-artin-gluing}, and for products and projective limits see Chapter~\ref{ch:vi1-limits}.
+\end{enumerate}
+
+On the same page he notes that a product of epimorphisms of sheaves need not be an epimorphism. For example, let \(F_n\) be the sum of all open intervals of length \(1/n\) of the real line, as a sheaf on the line. Then \(F_n\to e\) is an epimorphism. A section of the product of the \(F_n\) over a nonempty connected open set \(V\) would give, for every \(n\), an interval of length \(1/n\) that contains \(V\). So the product is empty.
+
+As one reason for the notion of a topos he mentions on scan~37 that one can pass to the quotient by ``wild equivalence relations, which would give pathological quotients within top.\ spaces''. This is the subject of two exercises in SGA~4. For an equivalence relation on a space \(X\) whose graph has a topology of its own, the sheaves with descent data form a topos, and it plays the role of the quotient \cite[IV, 9.8.2~a), b)]{SGA4}. The second exercise treats the leaves of a foliation and, more generally, a local equivalence relation \(r\) on \(X\) \cite[IV, 9.8.3]{SGA4}. If every point has arbitrarily small neighbourhoods on which the classes of \(r\) are connected, the quotient is the category \(\Inv(X,r)\) of the sheaves on \(X\) that descend, locally on \(X\), to the local quotients.
+
+\begin{remark}\label{rem:vi1-local-equiv-etendues}
+  According to the second exercise \(\Inv(X,r)\) is a topos if \(r\) is strictly open \cite[IV, 9.8.3~j)]{SGA4}. In SGA~4 it is given with the reservation that it was written in haste, and this statement is not true in general. Suppose that \(X\) is locally connected and that \(r\) has only one class. Then \(r\) is strictly open, and the objects of \(\Inv(X,r)\) are the locally constant sheaves on \(X\). For a circle \(X\) this is the topos of the sets with an action of~\(\Z\). According to part~i) of the exercise it would be the topos of the quotient space, which is a point. If \(X\) is a union of infinitely many circles in the plane that have one point in common and whose radii converge to \(0\), then infinite sums do not exist in this category \cite[Theorem~6 and p.~314]{BarrDiaconescu1981}, and so it is not a topos \cite[Example~2.3]{KockMoerdijk1992}. Kock and Moerdijk proved that \(\Inv(X,r)\) is a topos if \(r\) is open and its classes are, in a suitable sense, locally path connected and locally simply connected. Then it is even locally equivalent to the topos of a space, that is, an \emph{\'etendue} \cite[Theorems~3.6, 4.1, and~A.4]{KockMoerdijk1996}. This includes the foliations of manifolds, and every \'etendue is of this form.
+
+  There is also a criterion that does not suppose anything on fundamental groups. Suppose that \(X\) has a basis of open sets on which \(r\) is given by an open map with connected fibres to a sober space. Then the following conditions are equivalent \cite[Theorem~1]{Joint2026LocalEquiv}: small sums exist in \(\Inv(X,r)\); this category is a topos; it is an \'etendue; there is one covering of \(X\) by such open sets on which all objects of \(\Inv(X,r)\) descend. For the question which morphisms \(\Top(X)\to E\) one obtains in this way, see \cite[Part~II, Problem~9, pp.~541--542]{Hua2026OpenProblems} and \cite[Theorem~7]{Joint2026LocalEquiv}.
+\end{remark}
+
+\section{Presheaves, operations of groups, induced topoi}\label{sec:vi1-presheaves-groups}
+
+Scans~41--52 describe the examples of topoi and of morphisms of topoi. We recall the results that we need, with their places in SGA~4.
+
+Let \(C\) be a small category. A functor \(u\colon C\to C'\) between small categories defines three functors \(u_!\), \(u^*\), \(u_*\) between \(\widehat C\) and \(\widehat{C'}\), each one left adjoint to the next, where \(u^*(F)=F\circ u\). So \(\widehat C\) depends covariantly on \(C\) \cite[I, 5.1; IV, 4.6.1, 4.6.2]{SGA4}. For every topos \(E\) one has
+\begin{equation}\label{eq:vi1-from-presheaves}
+  \uHom_{\mathrm{top}}(\widehat C,E)\simeq\uHom(C,\Pt(E)),\qquad \Pt(\widehat C)\simeq\Pro(C)
+\end{equation}
+\cite[IV, 4.6.3, 6.8.6]{SGA4}. If finite projective limits exist in \(C\), then \(\uHom_{\mathrm{top}}(E,\widehat C)\) is the opposite of the category of the left exact functors from \(C\) to \(E\) \cite[IV, 4.9.4]{SGA4}. The final topos is \(\Set\), the topos of a space with one point. A morphism from \(E\) to the empty topos \(\Top(\varnothing)\) exists only if \(\varnothing\to e\) is an isomorphism in \(E\), and then \(E\) is equivalent to it \cite[IV, 2.2]{SGA4}.
+
+For an object \(S\) of a topos \(E\) the category \(E_{/S}\) of the objects over \(S\) is a topos, and there is a morphism \(j\colon E_{/S}\to E\) with \(j^*(Y)=Y\times S\). The functor \(j_!\) forgets the arrow to \(S\), and \(j_*(Z)\) is the object of the sections of \(Z\) over \(S\), that is, \(\Hom(T,j_*(Z))=\Hom_S(T\times S,Z)\) \cite[IV, 5.1, 5.2]{SGA4}. For two objects \(S\), \(S'\) the category of the morphisms from \(E_{/S}\) to \(E_{/S'}\) over \(E\) is discrete, and it is the set \(\Hom(S,S')\). In SGA~4 this result is attributed to Deligne \cite[IV, 5.14~c)]{SGA4}.
+
+Let \(G\) be a discrete group that operates on a topological space \(Z\). We denote by \(\Top(Z,G)\) the topos of the sheaves on \(Z\) with an operation of \(G\) that is compatible with that on \(Z\) \cite[IV, 2.3]{SGA4}. If \(Z\) is a point, this is the category \(B_G\) of the \(G\)-sets. We consider sheaves on \(Z\) as \'etale spaces over \(Z\).
+
+\begin{proposition}\label{prop:vi1-points-automorphisms-slices}
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item Let \(H\) be a subgroup of \(G\), and let \(Z'\) be the space \(Z\times(G/H)\) with the diagonal operation of \(G\), as an object of \(\Top(Z,G)\). The functor that assigns to an object \(P\) of \(\Top(Z,G)_{/Z'}\) the part \(P_H\) of \(P\) over \(Z\times\{H\}\) is an equivalence
+    \[
+      \Top(Z,G)_{/Z'}\longrightarrow\Top(Z,H).
+    \]
+    It transforms the localization functor \(j^*\) into the restriction of the operation from \(G\) to \(H\), and the functor \(j_!\) into \(F\mapsto G\times_HF\). If \(Z\) is a point, it transforms \(j_*\) into \(F\mapsto\Hom_H(G,F)\).
+    \item For \(z\in Z\) let \(p_z\) be the point of \(\Top(Z,G)\) whose inverse image functor is \(F\mapsto F_z\). The arrows from \(p_z\) to \(p_{z'}\) correspond to the elements \(g\in G\) such that \(gz'\) belongs to the closure of \(\{z\}\). If \(Z\) is a \(T_0\)-space, the group of the automorphisms of \(p_z\) is the stabilizer of~\(z\).
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\cite[cote~161-3, scans~41, 51, 52]{GrothCote161-3}. For \textup{(a)} compare \cite[IV, 5.8, 5.9; VI, 2.16]{SGA4}.}
+
+\begin{proof}
+  (a) The space \(P\) is the sum of its parts \(P_{gH}\) over \(Z\times\{gH\}\), and an element \(g\) of \(G\) induces a homeomorphism \(P_H\to P_{gH}\) over the homeomorphism \(g\) of \(Z\). So \(P\) is determined by \(P_H\) with the operation of \(H\): the map \(G\times_HP_H\to P\), \((g,x)\mapsto gx\), is an isomorphism, where \(G\times_HF\) is the quotient of \(G\times F\) by the relations \((gh,x)\sim(g,hx)\) with \(h\in H\). Conversely, for \(F\in\Top(Z,H)\) with the projection \(\pi\) to \(Z\) the space \(G\times_HF\) is \'etale over \(Z\) by \((g,x)\mapsto g\pi(x)\), and it is mapped to \(Z'\) by \((g,x)\mapsto(g\pi(x),gH)\). Its part over \(Z\times\{H\}\) is \(F\). For \(Y\in\Top(Z,G)\) the part of \(Y\times G/H\) over \(Z\times\{H\}\) is \(Y\) with the operation of \(H\). The rest follows by adjunction.
+
+  (b) An arrow \(p_z\to p_{z'}\) is a natural map \(t\colon F_{z'}\to F_z\). If \(gz'\) belongs to the closure of \(\{z\}\), then one has the maps \(F_{z'}\to F_{gz'}\to F_z\), where the first one is given by \(g\), and the second one exists because every neighbourhood of \(gz'\) contains \(z\).
+
+  Conversely, let \(t\) be given. We consider the object \(Q=Z\times G\) with the diagonal operation, where \(G\) operates on itself by left multiplication. Its fibres are \(G\). Let \(g\in G\) be the image of \(1\) under \(t\colon Q_{z'}\to Q_z\). Let \(F\) be an object of \(\Top(Z,G)\) and \(a\in F_{z'}\). There are an open neighbourhood \(U\) of \(z'\) and a section \(s\) of \(F\) over \(U\) with the value \(a\) at \(z'\). The space \(G\times U\) with the operation of \(G\) on the first factor is \'etale over \(Z\) by \((h,u)\mapsto hu\). In \(\Top(Z,G)\) we have two morphisms, \((h,u)\mapsto(hu,h)\) to \(Q\), and \((h,u)\mapsto h\,s(u)\) to \(F\). The point \((1,z')\) is mapped to \(1\in Q_{z'}\) and to \(a\). Its image under \(t\) is a point \((h,u)\) with \(hu=z\), and because of the first morphism we have \(h=g\). So \(g^{-1}z=u\in U\). As \(U\) can be arbitrarily small, every neighbourhood of \(z'\) contains \(g^{-1}z\), and \(gz'\) lies in the closure of \(\{z\}\). The second morphism shows that \(t(a)=g\,s(g^{-1}z)\). This is the image of \(a\) under the maps in the first part of the proof.
+
+  An automorphism of \(p_z\) corresponds to an element \(g\) for which \(gz\) and \(g^{-1}z\) lie in the closure of \(\{z\}\). Then \(gz\) and \(z\) have the same closure, and in a \(T_0\)-space \(gz=z\).
+\end{proof}
+
+On scan~52 the functor in (a) is written \(E\times_{Z'}(X,e)\) with \(X=G/H\). One has to read \(E\times_{Z'}(Z,e)\), where \(e\) is the section of \(Z'\) over \(Z\) that is defined by the class~\(H\).
+
+Suppose that \(Z\) is a point and that \(G\) is the fundamental group, at a point \(z\), of a connected, locally connected and locally simply connected space \(T\). The \(G\)-sets are the coverings of \(T\). The object \(G/H\) is a connected covering \(X\) of \(T\) with a point \(x\) over \(z\), and \(\pi_1(X,x)=H\). A \(G\)-set over \(G/H\) is a covering of \(T\) with a morphism to \(X\), and this is the same as a covering of \(X\). So the equivalence \((B_G)_{/(G/H)}\simeq B_H\) is the theory of the coverings of \(X\), derived from that of the coverings of \(T\). He gives this interpretation on scan~51.
+
+On scan~43 he remarks that \((Z,G)\mapsto\Top(Z,G)\) is no longer fully faithful. For example, a morphism from \(\Top(X)\) to \(B_G\) is the same as a \(G\)-torsor on \(X\) \cite[IV, 5.9~b)]{SGA4}, while there is only one continuous map from \(X\) to a point.
+
+\section{What holds for sets, and what holds in every topos}\label{sec:vi1-sets-and-topoi}
+
+On scan~39 a topos is defined by exactness properties and the existence of generators. He adds that many sets of equivalent exactness properties are possible, and asks: ``What will insure that a given set will imply whatever other property \dots\ comes up?'' On scan~55 he notes in the margin that the category of sheaves has ``all exactness properties of (sets) that involve finite inv.\ limits and arbitrary direct limits''. We make this precise.
+
+Let \(D\) be a small category. By Lemma~\ref{lem:vi1-functors-on-small-category} there is a topos \(P(D)\) such that the morphisms \(X\to P(D)\) are the diagrams \(d\colon D\to X\), for every topos \(X\). We denote by \(h_d\) the morphism that belongs to \(d\). For an object \(S\) of \(P(D)\) we put \(S(d)=h_d^*(S)\). The topos \(P(D)\) is the category of the presheaves on a category \(D^\flat\) that is obtained from \(D\) by adding finite projective limits. So every object \(S\) of \(P(D)\) is an inductive limit of finite projective limits of objects of \(D\), and \(S(d)\) is obtained from the diagram \(d\) in the same way. An arrow \(\varphi\colon S\to T\) of \(P(D)\) is a natural arrow \(\varphi(d)\colon S(d)\to T(d)\) between two such constructions. For example, let a diagram consist of arrows \(X_i\to Y\) and an arrow \(Y'\to Y\). That sums commute with base change means that a certain arrow \(\varphi(d)\), from the sum of the \(X_i\times_YY'\) to the fibre product of \(\coprod X_i\) and \(Y'\) over \(Y\), is an isomorphism.
+
+Many properties are implications. For a set \(\Sigma\) of arrows of \(P(D)\) we consider the following statement on a topos~\(X\).
+
+\begin{enumerate}[label=\((*)\),leftmargin=2.6em]
+  \item If \(d\colon D\to X\) is a diagram for which the arrows \(\sigma(d)\), for all \(\sigma\in\Sigma\), are isomorphisms, then \(\varphi(d)\) is an isomorphism.
+\end{enumerate}
+
+\begin{theorem}\label{thm:vi1-exactness-properties}
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item If \(\varphi(d)\) is an isomorphism (a monomorphism, an epimorphism) for all diagrams of sets \(d\colon D\to\Set\), then it is one for all diagrams \(d\colon D\to X\) in all topoi~\(X\).
+    \item If \((*)\) holds for sets, then it holds in every topos with enough points. If it holds in the topos of the sheaves on \(B\) for every complete Boolean algebra \(B\), then it holds in every topos.
+    \item Suppose that \(\Sigma\) expresses that certain families \((z_i\to z)_{i\in I}\) of arrows of \(D^\flat\) become epimorphic. Suppose moreover that all these families are finite, or that \(D\) has countably many arrows and there are countably many families, all of them countable. If \((*)\) holds for sets, then it holds in every topos.
+  \end{enumerate}
+\end{theorem}
+\sourcecredit{\textup{(a)}: \cite[cote~161-3, scan~55]{GrothCote161-3}. The second part of \textup{(b)} is a consequence of a theorem of Barr \cite[Theorem~4.1]{Barr1974Points}. For finite families \textup{(c)} follows from Deligne's theorem \cite[VI, 9.0]{SGA4}. For countable families it follows from a theorem of Makkai and Reyes \cite{MakkaiReyes1977} on the topoi that are defined by countable sites; see the introduction of \cite{Espindola2020}.}
+
+\begin{proof}
+  (a) \(P(D)\) is a topos of presheaves. The evaluations of presheaves are inverse image functors of points, so \(P(D)\) has enough points. A point of \(P(D)\) is a diagram \(d\) of sets, and the fibre of \(\varphi\) at this point is \(\varphi(d)\). So \(\varphi\) is an isomorphism (a monomorphism, an epimorphism) in \(P(D)\), and the functors \(h_d^*\) preserve this.
+
+  (b) Let \(d\) be a diagram in \(X\) for which all \(\sigma(d)\) are isomorphisms. For every point \(p\) of \(X\) the arrow \(p^*(\sigma(d))=\sigma(p^*d)\) is an isomorphism, so \(p^*(\varphi(d))=\varphi(p^*d)\) is one, too. If \(X\) has enough points, \(\varphi(d)\) is an isomorphism. For an arbitrary topos \(X\) there are, by Barr's theorem, a complete Boolean algebra \(B\) and a morphism \(g\) from the topos of the sheaves on \(B\) to \(X\) for which \(g^*\) is conservative. The same argument applies to \(g\) in the place of~\(p\).
+
+  (c) By Lemma~\ref{lem:vi1-subtopos-of-arrows} there is a subtopos \(P(D)_\Sigma\) of \(P(D)\) such that the morphisms \(X\to P(D)_\Sigma\) are the diagrams \(d\) for which the \(\sigma(d)\) are isomorphisms. So \((*)\) holds in all topoi if and only if \(\varphi\) becomes an isomorphism in \(P(D)_\Sigma\). It is therefore sufficient to prove that \(P(D)_\Sigma\) has enough points. This topos is the category of the sheaves on \(D^\flat\) for the coarsest topology such that the given families are covering families. If they are finite, then every object of \(D^\flat\) is quasi-compact, the topos is coherent, and it has enough points by Deligne's theorem.
+
+  Suppose now that \(D\) has countably many arrows. Then \(D^\flat\) is equivalent to a category \(C\) with countably many arrows. Let \(G\) be a sheaf on \(C\), and let \(s\ne s'\) be two sections of \(G\) over an object \(x\) of \(C\). We construct a sequence
+  \[
+    x=x_0\longleftarrow x_1\longleftarrow x_2\longleftarrow\cdots
+  \]
+  in \(C\) such that \(s\) and \(s'\) have different restrictions to \(x_k\) for all \(k\), and such that the following holds: if \((z_i\to z)\) is one of the given families, and \(x_k\to z\) is an arrow, then for some \(l>k\) the composed arrow \(x_l\to z\) factors through one of the \(z_i\). For every \(k\) there are only countably many pairs that consist of a given family and an arrow \(x_k\to z\). So we can arrange that at each step one such pair is treated, for an index \(k\) that has been reached already, and that every pair is treated at some step. If \(x_l\) has been constructed, the objects \(x_l\times_zz_i\) form a covering family of \(x_l\). Since \(G\) is a sheaf, \(s\) and \(s'\) have different restrictions to one of them, and we take this one for~\(x_{l+1}\).
+
+  The functor \(c\mapsto\colim_k\Hom(x_k,c)\) on \(C\) is left exact, and it transforms the given families into surjective families. So it defines a point \(p\) of the topos \cite[IV, 4.9.4]{SGA4}. The fibre of \(G\) at \(p\) is \(\colim_kG(x_k)\), and \(s\) and \(s'\) have different images in it. It follows that there are enough points: if \(T\) is a subobject of an object \(G'\) and \(T\ne G'\), then the two morphisms from \(G'\) to \(G'\amalg_TG'\) are different, so they are different at some point \(p\), and there \(T_p\ne G'_p\).
+\end{proof}
+
+Every set of conditions \(\Sigma\) can be brought into the form that is assumed in~(c), as one sees in the proof of Lemma~\ref{lem:vi1-subtopos-of-arrows}. So the only restriction in (c) is that certain sets are finite or countable.
+
+By Giraud's theorem a category with the properties on scan~39 is a category of sheaves \cite[IV, 1.2]{SGA4}. The theorem therefore answers his question for the exactness properties in (a): all those that hold for sets follow from Giraud's. For an implication one cannot always argue with sets. In the topos of the sheaves on a complete Boolean algebra every subobject has a complement, and every epimorphism has a section. So by (b) one can use classical logic and the axiom of choice in order to deduce from the conditions on the \(\sigma(d)\) that \(\varphi(d)\) is an isomorphism, but not everything that is true for sets.
+
+\begin{counterexample}\label{ce:vi1-uncountable-quotient}
+  Let \(S\) be an uncountable set. We consider families of opens \(V_{n,s}\) of a topos, with \(n\in\mathbb N\) and \(s\in S\), such that
+  \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.6em]
+    \item for every \(n\) the opens \(V_{n,s}\) with \(s\in S\) are disjoint, and they cover \(e\);
+    \item for every \(s\) the opens \(V_{n,s}\) with \(n\in\mathbb N\) cover~\(e\).
+  \end{enumerate}
+  For sets there is no such family. Indeed, for every \(n\) there would be exactly one \(s\) with \(V_{n,s}\ne\varnothing\), and every \(s\) would occur, so that one had a map from \(\mathbb N\) onto \(S\). So the statement ``\textup{(i)} and \textup{(ii)} imply that \(\varnothing\to e\) is an isomorphism'' is true for sets. But there is a topos \(E\) with such a family in which \(\varnothing\ne e\).
+\end{counterexample}
+
+\begin{proof}
+  Let \(T\) be the set of the finite sequences of elements of \(S\), where \(t'\le t\) if \(t'\) is a continuation of \(t\). We take the topology on the ordered set \(T\) for which a sieve \(R\) of \(t\) is covering if every \(t'\le t\) has a continuation in \(R\). Let \(E\) be the topos of the sheaves. The empty sieve is not covering, so \(\varnothing\ne e\). Let \(V_{n,s}\) be the open of \(E\) that belongs to the sieve of the sequences with more than \(n\) terms whose \(n\)-th term is \(s\), where we count the terms from~\(0\). For fixed \(n\) these sieves are disjoint, and every sequence has a continuation with more than \(n\) terms. For fixed \(s\) every sequence \(t\) has a continuation in which \(s\) occurs, for instance the one that is obtained by adding \(s\) at the end. So (i) and (ii) are satisfied.
+\end{proof}
+
+In this topos \(\coprod_{n\in\mathbb N}e=\coprod_{n,s}V_{n,s}\), and the projections \(V_{n,s}\to e\) define an epimorphism from the constant object \(\mathbb N\) to the constant object \(S\). For the same reason \(E\) has no point. The topos that represents the surjective maps from \(\mathbb N\) to \(S\) is used by Joyal and Tierney \cite[V.3]{JoyalTierney1984}; there is an elementary description in \cite[Section on locales]{Blechschmidt2021}. The example that is given in SGA~4 of a nonempty topos without points, which is due to Deligne, consists of sheaves on the measurable sets modulo sets of measure zero \cite[IV, 7.4]{SGA4}.
+
+\section{Sites and the associated sheaf}\label{sec:vi1-sites}
+
+Scans~53--55 are the plan of a lecture on sites. Its five theorems are the main theorems of the theory: the existence of the associated sheaf (Theorem~1, \cite[II, 3.4]{SGA4}); a family is covering if and only if it becomes epimorphic for the sheaves (Theorem~2, \cite[II, 4.4]{SGA4}); Giraud's theorem that the topologies on \(C\) correspond to the full subcategories of \(\widehat C\) whose inclusion functor has a left exact left adjoint (Theorem~3, \cite[II, 5.5]{SGA4}); the comparison lemma (Theorem~4, \cite[III, 4.1]{SGA4}); and Giraud's characterization of topoi (Theorem~5, \cite[IV, 1.2]{SGA4}). For the topologies that are defined by a family of presheaves or generated by a family of sieves see \cite[II, 2.2, 2.3]{SGA4}. In the margin of scan~55 he notes that the limit which defines \(LF\) has to be taken over a small set, and that one should not restrict to small sites, ``as we like to include topoi as sites''. This leads to the \(\mathcal U\)-sites of \cite[II, 3.0.2]{SGA4}.
+
+For a presheaf \(F\) on a category \(C\) with a topology and an object \(x\) of \(C\) let \(LF(x)=\colim_R\Hom(R,F)\), where \(R\) runs through the covering sieves of~\(x\).
+
+\begin{proposition}\label{prop:vi1-associated-sheaf}
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item The functor \(L\) is left exact, and \(LF\) is separated for every presheaf \(F\). The morphism \(F\to LF\) is a monomorphism if and only if \(F\) is separated, and then \(LF\) is a sheaf. It is an isomorphism if and only if \(F\) is a sheaf. So \(LLF\) is the sheaf associated to~\(F\).
+    \item A sieve \(R\) of \(x\) is covering if and only if the associated sheaves of \(R\) and of \(x\) are isomorphic by the morphism that is induced by the inclusion. So the category of the sheaves, as a full subcategory of the category of presheaves, determines the topology.
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\cite[cote~161-3, scans~54--55]{GrothCote161-3}. \textup{(a)} is \cite[II, 3.2, 3.4]{SGA4}. For \textup{(b)} see \cite[II, 4.4, 5.5]{SGA4}.}
+
+\begin{proof}
+  For (a) see the source. (b) If \(R\) is covering, then \(\Hom(x,G)\to\Hom(R,G)\) is bijective for every sheaf \(G\), and so the associated sheaves are isomorphic. Conversely, suppose that they are isomorphic. The image of the identity of \(x\) in the associated sheaf of \(x\) comes from the associated sheaf of \(R\). So there is a covering sieve of \(x\) such that for every arrow \(y\to x\) in it the image of this arrow in the associated sheaf of \(x\) is the image of an element of \(R(y)\). Two arrows \(y\to x\) that have the same image in the associated sheaf of \(x\) become equal on the arrows of a covering sieve of \(y\). Hence the arrow \(y\to x\) belongs to \(R\) after composition with the arrows of a covering sieve of~\(y\). It follows that \(R\) is covering.
+\end{proof}
+
+On scan~55 the criterion for sheaves and for separated presheaves is written with the words injective and bijective in the wrong order, and on scan~53 the limit that gives \(\Hom(R,F)\) has to be taken over the objects of \(R\), and not over those of~\(F\).
+
+\section{Open and closed embeddings}\label{sec:vi1-embeddings}
+
+The first problem on scan~78 of cote~19 is the definition and the study of the ``immersions'' of topoi. The word is used there for the morphisms that come from a locally closed part, and he asks whether they are characterized by the condition that \(f_*\) is fully faithful. The answer in the margin is no. In SGA~4 a morphism \(f\colon F\to E\) for which \(f_*\) is fully faithful is called an \emph{embedding}, and \(F\) is then equivalent to a subtopos of \(E\), the essential image of \(f_*\) \cite[IV, 9.1.1, 9.1.2]{SGA4}. An embedding need not come from a locally closed part. For every part \(A\) of a topological space \(X\) the morphism \(\Top(A)\to\Top(X)\) is an embedding, for example for the rational numbers in the real line.
+
+He asks further how far \(f\) determines the part from which it comes, and whether an equivalence between two embeddings is unique. SGA~4 gives the answer. The embeddings are the 2-monomorphisms in the 2-category of topoi \cite[IV, 9.1.4, 9.1.6~c)]{SGA4}. So if \(f\colon F\to E\) and \(f'\colon F'\to E\) are embeddings into the same topos and \(g\colon F\to F'\) satisfies \(f'g\simeq f\), then \(g\) is unique up to a unique isomorphism. On scan~78 the diagram is another one: two embeddings \(f\colon F\to E\) and \(f'\colon F\to E'\) of the same topos, and an equivalence \(g\colon E\to E'\) with \(gf\simeq f'\). Then \(g\) is not determined by \(f\) and \(f'\). For example, let \(F\) be a point, let \(E=E'\) be the topos of a discrete space with three points, and let \(f=f'\) be one of these points. Then \(g\) can be the identity or the interchange of the two other points.
+
+For his criteria we use that a subtopos is determined by the arrows that become isomorphisms in it.
+
+\begin{lemma}\label{lem:vi1-subtopos-determined}
+  Let \(f\colon F\to E\) be an embedding, and let \(W\) be the class of the arrows of \(E\) that \(f^*\) transforms into isomorphisms. An object \(G\) of \(E\) belongs to the essential image of \(f_*\) if and only if \(\Hom(X,G)\to\Hom(X',G)\) is bijective for every arrow \(X'\to X\) in \(W\). The class \(W\) is determined by the monomorphisms \(T\to X\) in \(W\) for which \(X\) belongs to a given generating family of~\(E\).
+\end{lemma}
+
+\begin{proof}
+  The condition is necessary, because \(\Hom(X,f_*(Y))=\Hom(f^*(X),Y)\). Suppose that it is satisfied, and let \(\eta\colon G\to f_*f^*(G)\) be the adjunction morphism. Since \(f^*f_*\) is isomorphic to the identity, \(\eta\) belongs to \(W\). So there is an arrow \(r\) with \(r\eta=\id\). As \(\eta r\eta=\eta\), and \(f_*f^*(G)\) satisfies the condition, we have \(\eta r=\id\). The last statement was shown in the proof of Lemma~\ref{lem:vi1-subtopos-of-arrows}: an arrow \(X'\to X\) belongs to \(W\) if and only if the monomorphisms \(X'\to X'\times_XX'\) and \(\operatorname{Im}(X')\to X\) do, and a monomorphism \(T\to X\) belongs to \(W\) if and only if the monomorphisms \(T\times_XV\to V\) do, for all arrows \(V\to X\) from objects of the generating family.
+\end{proof}
+
+An embedding is \emph{open} if it is isomorphic to the localization morphism \(E_{/U}\to E\) for an open \(U\) of \(E\). For an open embedding \(f^*\) commutes with all projective limits. He asks whether this property and the full faithfulness of \(f_*\) characterize the open embeddings, and writes ``non'' in the margin. The simplest counterexample is the closed point in the space \(D\) of Proposition~\ref{prop:vi1-space-from-topos}(e). Its smallest neighbourhood is \(D\), so its fibre functor is \(F\mapsto F(D)\). In connection with the second problem he notes that one should look at the case in which \(f^*\) commutes with the internal \(\uHom\). This is what is missing in the criterion.
+
+\begin{theorem}\label{thm:vi1-open-embeddings}
+  For an embedding \(f\colon F\to E\) the following conditions are equivalent.
+  \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.6em]
+    \item \(f\) is open.
+    \item \(f^*\) commutes with projective limits, and \(f^*\uHom(X,Y)\to\uHom(f^*X,f^*Y)\) is an isomorphism for all \(X,Y\in E\).
+    \item \(f^*\) has a left adjoint \(f_!\), and \(f_!f^*(X)\to f_!(e)\times X\) is an isomorphism for all \(X\in E\).
+  \end{enumerate}
+\end{theorem}
+\sourcecredit{Answer to a question in \cite[cote~19, scan~78]{GrothCote19}. For the properties of open embeddings see \cite[IV, 9.2.4]{SGA4}.}
+
+\begin{proof}
+  For an open embedding \(f^*\) is the functor \(X\mapsto X\times U\), and (ii) is clear. Suppose (ii). A functor between topoi that commutes with inductive and projective limits has a left adjoint \cite[IV, 7.6~a)]{SGA4}. For \(Z\in F\) and \(X,Y\in E\) we have
+  \[
+    \begin{aligned}
+      \Hom(f_!(Z\times f^*X),Y)&=\Hom(Z,\uHom(f^*X,f^*Y))\\
+      &=\Hom(Z,f^*\uHom(X,Y))=\Hom(f_!(Z)\times X,Y).
+    \end{aligned}
+  \]
+  So \(f_!(Z\times f^*X)=f_!(Z)\times X\), and for \(Z=e\) this is (iii).
+
+  Suppose (iii), and let \(S=f_!(e)\). As \(f_*\) is fully faithful, so is \(f_!\) \cite[I, 5.7~a)]{SGA4}. So \(f^*(S)=e\), and the adjunction morphism \(f_!f^*(S)\to S\) is an isomorphism. We apply (iii) to \(X=S\) and obtain an isomorphism \(S\to S\times S\) whose two components are isomorphisms. So the projections \(S\times S\to S\) are isomorphisms. This means that \(S\to e\) is a monomorphism, and \(S\) is an open of \(E\). If \(u\) is an arrow of \(E\) and \(f^*(u)\) is an isomorphism, then so is \(S\times u=f_!f^*(u)\). Conversely, if \(S\times u\) is an isomorphism, then so is \(f^*(S\times u)=f^*(u)\). So \(f^*\) and \(X\mapsto X\times S\) transform the same arrows into isomorphisms, and by Lemma~\ref{lem:vi1-subtopos-determined} the subtopos \(F\) is the open subtopos that belongs to~\(S\).
+\end{proof}
+
+For an open \(U\) of \(E\) the objects \(G\) with \(G\times U=U\) form a subtopos of \(E\), the \emph{closed} subtopos that is complementary to \(U\) \cite[IV, 9.3.4, 9.3.5]{SGA4}. If \(f\) is the embedding of a closed subtopos, then \(G\to f_*f^*(G)\) is an epimorphism for every abelian group \(G\) of \(E\). This is false for the empty sheaf, as he remarks. He asks whether, conversely, an embedding with this property is closed. For topological spaces it is. In general one has to use abelian sheaves on all objects of~\(E\).
+
+For an object \(X\) of a topos we denote by \(\Z^{(X)}\) the free abelian group that is generated by \(X\). We say that the diagonal of \(X\) has a complement if \(X\times X\) is the sum of the diagonal and another subobject. Such objects are also called decidable.
+
+\begin{theorem}\label{thm:vi1-closed-embeddings}
+  Let \(f\colon F\to E\) be an embedding.
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item If \(f\) is closed, then for every object \(X\) of \(E\) and every abelian group \(G\) of \(E_{/X}\) the morphism \(G\to f_{X*}f_X^*(G)\) is an epimorphism.
+    \item Conversely, if this is true for all objects \(X\) of a generating family of \(E\), then \(f\) is closed.
+    \item Suppose that \(E\) has a generating family of objects whose diagonals have complements, for example that \(E\) is generated by its opens. If \(G\to f_*f^*(G)\) is an epimorphism for every abelian group \(G\) of \(E\), then \(f\) is closed.
+  \end{enumerate}
+\end{theorem}
+\sourcecredit{Answer to a question in \cite[cote~19, scan~78]{GrothCote19}. \textup{(a)} follows from \cite[IV, 9.4.1~b)]{SGA4}. We did not find \textup{(b)} and \textup{(c)} in the literature.}
+
+\begin{proof}
+  (a) If \(F\) is the closed subtopos that is complementary to \(U\), then \(f_X\) is the closed embedding that is complementary to the open \(U\times X\) of \(E_{/X}\). The morphism \(G\to f_{X*}f_X^*(G)\) is an epimorphism if \(G\times U\to U\times X\) is an epimorphism \cite[IV, 9.4.1~b)]{SGA4}, and this is the case because \(G\) has the section~\(0\).
+
+  Let \(f\) be an arbitrary embedding. The object \(U=f_*(\varnothing)\) is an open of \(E\). For an object \(V\) of \(E\) there is an arrow \(V\to U\) if and only if \(f^*(V)=\varnothing\). Let \(i\) be the embedding of the closed subtopos that is complementary to \(U\). For \(G\) in the image of \(f_*\) there is exactly one arrow from any object over \(U\) to \(G\), so \(G\times U=U\). So \(F\) is contained in the closed subtopos, and by Lemma~\ref{lem:vi1-subtopos-determined} it is equal to it if \(i^*\) transforms into an isomorphism every monomorphism \(T\to X\) for which \(f^*(T)=f^*(X)\), where \(X\) runs through a generating family. As \(i^*(U)=\varnothing\), it is sufficient to prove that \(X=T\cup(U\times X)\).
+
+  Suppose that the diagonal of \(X\) has a complement, that \(T\) is a subobject of \(X\) with \(f^*(T)=f^*(X)\), and that \(G\to f_*f^*(G)\) is an epimorphism for the group \(G=\Z^{(T)}\). We show that \(X=T\cup(U\times X)\). One has \(f^*(G)=\Z^{(f^*X)}\). The canonical arrow from \(f^*(X)\) to this group is a section of \(f_*f^*(G)\) over \(X\). By assumption there are an epimorphic family of arrows \(v\colon V\to X\) and for each of them a section \(\sum n_i[t_i]\) of \(G\) over \(V\), with \(n_i\in\Z\) and \(t_i\colon V\to T\), such that
+  \begin{equation}\label{eq:vi1-lifted-section}
+    \sum n_i[f^*(t_i)]=[f^*(v)]
+  \end{equation}
+  as sections of \(\Z^{(f^*X)}\) over \(f^*(V)\). Let \(K_i\) be the kernel of the arrows \(t_i\) and \(v\) from \(V\) to \(X\), and let \(K\) be the union of the \(K_i\). The restriction of \(v\) to \(K\) has its values in \(T\). The \(K_i\) are inverse images of the diagonal of \(X\), so they have complements, and \(V\) is the sum of \(K\) and a subobject \(K'\). Over \(f^*(K')\) the section \(f^*(v)\) is disjoint from all \(f^*(t_i)\). So there is a homomorphism from \(\Z^{(f^*X)}\) to the constant group \(\Z\) over \(f^*(K')\) that has the value \(1\) on \(f^*(v)\) and the value \(0\) on all sections that are disjoint from \(f^*(v)\). If we apply it to \eqref{eq:vi1-lifted-section}, we see that \(0=1\) in \(\Z\) over \(f^*(K')\). So \(f^*(K')=\varnothing\), and there is an arrow \(K'\to U\). Hence \(X\) is covered by \(T\) and \(U\times X\).
+
+  This proves (c). For an open \(X\) of \(E\) the diagonal is an isomorphism. For (b) we apply the same argument to the embedding \(f_X\) and to the final object \(X\) of \(E_{/X}\), whose diagonal is an isomorphism. One has \(f_{X*}(\varnothing)=U\times X\).
+\end{proof}
+
+By (c) the criterion on scan~78 is right for the topoi \(\Top(X)\), for the topoi \(\Top(Z,G)\), and for the \'etale topos of a scheme \(X\). The topos \(\Top(Z,G)\) is generated by the objects \(G\times U\) in the proof of Proposition~\ref{prop:vi1-points-automorphisms-slices}(b), with \(U\) open in \(Z\). The product of \(G\times U\) with itself consists of the \((h,u,h',u')\) with \(hu=h'u'\), and the diagonal is the part \(h=h'\), which is open and closed. The \'etale topos of \(X\) is generated by the \'etale \(X\)-schemes that are separated over \(X\), and for these the diagonal is open and closed.
+
+\begin{counterexample}\label{ce:vi1-idempotent-topos}
+  Let \(E\) be the category of the pairs \((A,w)\) where \(A\) is a set and \(w\colon A\to A\) is a map with \(w^2=w\). For a set \(S\) let \(f_*(S)=(S,\id)\). Then \(f_*\) is the direct image functor of an embedding \(f\colon\Set\to E\) with the following properties: \(f^*\) commutes with all projective limits, and \(G\to f_*f^*(G)\) is an epimorphism for \emph{every} object \(G\) of \(E\). But \(f\) is neither open nor closed.
+\end{counterexample}
+
+\begin{proof}
+  \(E\) is the category of presheaves on a category with two objects (see Proposition~\ref{prop:vi1-biinfinite-adjoints}(b)). A map \(\varphi\colon A\to S\) with \(\varphi w=\varphi\) is determined by its restriction to \(w(A)\), which can be any map. A map \(\psi\colon S\to A\) with \(w\psi=\psi\) is a map from \(S\) to \(w(A)\). So the functor \(f^*(A,w)=w(A)\) is left adjoint and right adjoint to \(f_*\), and it commutes with all limits. One has \(f^*f_*(S)=S\). The adjunction morphism \(G\to f_*f^*(G)\) is the map \(w\colon A\to w(A)\), which is surjective. The only opens of \(E\) are \(\varnothing\) and \(e\). So the only open or closed subtopoi are \(E\) and the empty topos.
+\end{proof}
+
+This topos appears on scan~82, for another purpose. The point \(f\) is dense in \(E\), since it lies in no closed subtopos except \(E\), and nevertheless \(G\to f_*f^*(G)\) is an epimorphism, as it is for the abelian sheaves at a closed point of a space.
+
+\section{Properties of the inverse and of the direct image}\label{sec:vi1-direct-inverse-images}
+
+Let \(f\colon F\to E\) be a morphism of topoi. The functor \(f^*\) commutes with inductive limits and with finite projective limits. So it preserves every structure that can be defined by such limits, for example groups, modules, bialgebras and torsors, and it commutes with the construction of free modules and of tensor products. The functor \(f_*\) commutes with projective limits, and in general not with inductive limits. It preserves groups, rings and modules, but not the other structures and constructions. Grothendieck explains this on a typed page \cite[cote~123, scan~40]{GrothCote123}, with additions by hand, which is a draft of \cite[IV, 3.1.2, 3.1.3]{SGA4}. The page does not contain examples. One finds them all on one of the simplest topoi that are not topoi of spaces.
+
+\begin{example}\label{ex:vi1-direct-image-structures}
+  Let \(F\) be the topos of the sets with an operation of a group \(\Gamma=\{1,\sigma\}\) with two elements, let \(E\) be the topos of sets, and let \(f_*(X)=X^\Gamma\) be the set of the fixed points.
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item \emph{Epimorphisms and torsors.} Let \(P\) be the set \(\Gamma\) on which \(\Gamma\) operates by translations. It is a torsor under the constant group \(\Gamma\), and \(P\to e\) is an epimorphism. But \(f_*(P)\) is empty.
+    \item \emph{Free modules.} The free abelian group on \(P\) is \(\Z[\Gamma]\), and \(f_*(\Z[\Gamma])=\Z(1+\sigma)\). The free abelian group on \(f_*(P)=\varnothing\) is zero.
+    \item \emph{Tensor products.} Let \(M\) be the group \(\Z\) on which \(\sigma\) operates by multiplication with \(-1\). Then \(f_*(M)=0\), but \(M\otimes M\) is \(\Z\) with the trivial operation, and \(f_*(M\otimes M)=\Z\).
+    \item \emph{Bialgebras.} Let \(C=\Z[a]/(a^3-1)\) be the group ring of a cyclic group of order \(3\), with \(\sigma(a)=a^2\) and with the comultiplication \(\Delta(a)=a\otimes a\). The ring \(f_*(C)\) has the basis \(1\), \(s=a+a^2\). The image of \(f_*(C)\otimes f_*(C)\) in \(C\otimes C\) has the basis \(1\otimes1\), \(1\otimes s\), \(s\otimes1\), \(s\otimes s\), and it does not contain \(\Delta(s)=a\otimes a+a^2\otimes a^2\). So \(\Delta\) does not define a comultiplication on~\(f_*(C)\).
+  \end{enumerate}
+\end{example}
+
+On the same page he adds that for every functor between two topoi one should find all its exactness properties and its adjoints, in order to understand its geometric nature. The problems 2, 3, and 5 on scans~78 and~79 of cote~19 are of this kind. They concern morphisms \(f\colon F\to E\) that need not be embeddings. We take them one after the other.
+
+\subsection*{When \(f^*\) commutes with projective limits}
+
+This is the case if and only if \(f^*\) has a left adjoint \(f_!\) \cite[IV, 7.6~a)]{SGA4}, and the answer ``oui'' is in the margin. He asks how far the localization morphisms \(E_{/S}\to E\) are typical. They are not, he notes, because of the essential points: if \(x\) is a point of a \(T_0\)-space with the smallest neighbourhood \(O_x\), then the functor \(f_!\) for this point is \(M\mapsto\coprod_MO_x\), and the point is not a localization morphism if \(O_x\ne\{x\}\).
+
+\begin{theorem}\label{thm:vi1-localizations}
+  Let \(f\colon F\to E\) be a morphism of topoi for which \(f_!\) exists.
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item \(f^*\) commutes with the internal \(\uHom\) if and only if \(f_!(Z\times f^*X)\to f_!(Z)\times X\) is an isomorphism for all \(Z\in F\) and \(X\in E\).
+    \item The functors \(f_X^*\) commute with the internal \(\uHom\) for all \(X\in E\) if and only if
+    \begin{equation}\label{eq:vi1-frobenius}
+      f_!(Z\times_{f^*X}f^*X')\longrightarrow f_!(Z)\times_XX'
+    \end{equation}
+    is an isomorphism for all arrows \(X'\to X\) of \(E\) and \(Z\to f^*X\) of~\(F\).
+    \item \(f\) is isomorphic to a localization morphism \(E_{/S}\to E\) if and only if the condition in \textup{(b)} is satisfied and \(f_!\) is conservative. Then \(S=f_!(e)\).
+  \end{enumerate}
+\end{theorem}
+\sourcecredit{\textup{(a)} and \textup{(b)} are due to Barr and Par\'e \cite[Theorems~2, 5, 6]{BarrPare1980}, for morphisms to a base topos. \textup{(c)} is due to Lurie, for \(\infty\)-topoi \cite[6.3.5.11]{LurieHTT}.}
+
+\begin{proof}
+  (a) For \(Y\in E\) one has \(\Hom(f_!(Z\times f^*X),Y)=\Hom(Z,\uHom(f^*X,f^*Y))\) and \(\Hom(f_!(Z)\times X,Y)=\Hom(Z,f^*\uHom(X,Y))\). (b) is (a) for the morphisms \(f_X\), because \(f_{X!}\) carries \(Z\to f^*X\) to \(f_!(Z)\to f_!f^*X\to X\).
+
+  (c) For a localization morphism \(f_!\) is the functor that forgets the arrow to \(S\). It commutes with fibre products and is conservative, and so the conditions are satisfied. Conversely, let \(S=f_!(e)\), and let \(g^*\colon E_{/S}\to F\) be the functor
+  \[
+    (X\to S)\longmapsto f^*(X)\times_{f^*(S)}e,
+  \]
+  where \(e\to f^*(S)\) is the adjunction morphism. It has the left adjoint \(g_!(Z)=(f_!(Z)\to S)\). By \eqref{eq:vi1-frobenius} we have \(g_!g^*(X)=f_!(e)\times_SX=X\), so the adjunction morphism \(g_!g^*\to\id\) is an isomorphism. Then \(g_!\) transforms the adjunction morphism \(\id\to g^*g_!\) into an isomorphism. As \(g_!\) is conservative, this morphism is an isomorphism itself, and \(g_!\) is an equivalence from \(F\) to \(E_{/S}\). The functor \(X\mapsto f^*(X)\) corresponds to \(X\mapsto X\times S\).
+\end{proof}
+
+If \(E=\Set\), the conditions in (a) and (b) are satisfied for every \(f\) for which \(f_!\) exists. Then \(F\) is a \emph{locally connected} topos, and \(f_!(Z)\) is the set of the connected components of \(Z\). In general the morphisms with the property in (b) are called locally connected. The condition in (b) is stronger than that in (a), and Garner and Streicher give examples which show this \cite{GarnerStreicher2021}. For embeddings the two conditions are equivalent, by Theorem~\ref{thm:vi1-open-embeddings}.
+
+\subsection*{When \(f^*\) is fully faithful}
+
+If \(E=\Set\), this is the case if and only if \(F\) is connected and not empty \cite[IV, 4.3.5]{SGA4}. For continuous maps there is the following sufficient condition.
+
+\begin{proposition}\label{prop:vi1-connected-fibres}
+  Let \(f\colon X\to Y\) be a surjective continuous map with connected fibres, and suppose that the topology of \(Y\) is the quotient topology, for example that \(f\) is open or closed. Then \(f^*\colon\Top(Y)\to\Top(X)\) is fully faithful.
+\end{proposition}
+\sourcecredit{Known; compare \cite[cote~19, scan~79]{GrothCote19}.}
+
+\begin{proof}
+  We have to show that \(F(V)\to\Gamma(f^{-1}(V),f^*F)\) is bijective for every sheaf \(F\) on \(Y\) and every open set \(V\) of \(Y\). The restriction of \(f^*F\) to the fibre over a point \(y\) is the constant sheaf with the value \(F_y\). So a section \(s\) over \(f^{-1}(V)\) is constant on the fibres, and it is given by elements \(t(y)\in F_y\) for \(y\in V\). In particular the map is injective. Let \(y_0\in V\), and let \(\sigma\) be a section of \(F\) over a neighbourhood \(W\) of \(y_0\) with the value \(t(y_0)\) at \(y_0\). The set of the points of \(f^{-1}(W)\) at which \(s\) and \(f^*(\sigma)\) are equal is open, and it is the inverse image of the set of the \(y\in W\) with \(t(y)=\sigma_y\). So this set is open in \(Y\). Hence \(t\) is a section of \(F\) over~\(V\).
+\end{proof}
+
+\subsection*{When \(f_*\) commutes with inductive limits}
+
+He asks for a study of the case in which \(f_*\) commutes with filtered or with arbitrary inductive limits, or transforms epimorphisms into epimorphisms, or epimorphic families into epimorphic families. For arbitrary inductive limits the answer is as follows.
+
+\begin{proposition}\label{prop:vi1-exact-direct-image}
+  For a morphism of topoi \(f\colon F\to E\) the following conditions are equivalent.
+  \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.6em]
+    \item \(f_*\) commutes with small inductive limits.
+    \item \(f_*\) transforms epimorphic families, including the empty one, into epimorphic families.
+    \item There is a morphism of topoi \(h\colon E\to F\) with \(h^*=f_*\).
+    \item \(f_*\) has a right adjoint.
+  \end{enumerate}
+  If \(E=\Set\) and \(F=\Top(X)\), then these conditions are satisfied if and only if \(X\) has a point whose only neighbourhood is~\(X\).
+\end{proposition}
+\sourcecredit{Answer to a question in \cite[cote~19, scan~79]{GrothCote19}; well known.}
+
+\begin{proof}
+  If \((Y_i\to Y)\) is an epimorphic family, then \(Y\) is the cokernel of the double arrow \(\coprod Y_i\times_YY_j\rightrightarrows\coprod Y_i\). As \(f_*\) commutes with fibre products, (i) implies (ii). If (ii) is satisfied, then \(f_*\) is left exact and transforms the covering families for the canonical topology of \(F\) into covering families, so (iii) follows from \cite[IV, 4.9.4]{SGA4}. The rest is clear.
+
+  Let \(F=\Top(X)\), so that \(f_*\) is the functor of the global sections. If \(x\) is a point whose only neighbourhood is \(X\), then \(f_*(G)=G_x\). Conversely suppose (ii). The family of all open sets \(U\ne X\) is not covering, because none of them has a global section. So there is a point \(x\) that lies in none of them.
+\end{proof}
+
+For example, \(X\) can be the spectrum of a local ring. If moreover \(f^*\) is fully faithful, then the right adjoint of \(f_*\) is fully faithful, too. These are the local morphisms that were studied by Johnstone and Moerdijk \cite{JohnstoneMoerdijk1989}.
+
+The commutation of \(f_*\), and of its derived functors for abelian sheaves, with filtered inductive limits is one of the main results of SGA~4 on coherent topoi \cite[VI, 1.23, 5.1]{SGA4}. For topological spaces quasi-compactness is not sufficient if one considers sheaves of sets. Let \(X\) be the space that one obtains from two copies \(A\) and \(B\) of the interval \([0,1]\) by identifying the points \(x>0\) of \(A\) with those of \(B\). It is quasi-compact. Let \(X_n\) be obtained in the same way by identifying only the points \(x>1/n\). Then \(X_n\) is an \'etale space over \(X\), and the inductive limit of the sheaves \(X_n\) is the final object \(X\). But \(X_n\) has no section over \(X\). As the interval \([0,1/n]\) is connected, such a section would have its values in \(A\) over the points \(x\le1/n\) of \(A\), and in \(B\) over those of \(B\), and this is a contradiction for \(0<x\le1/n\). (A similar example of Johnstone is reported in \cite[Example~3.5.3]{MartiniWolf2023}.) For compact Hausdorff spaces the functor of the global sections commutes with filtered inductive limits. The morphisms \(f\) for which this holds, in a suitable sense also after base change, were studied by Moerdijk and Vermeulen under the name of tidy morphisms \cite{MoerdijkVermeulen2000}, and for \(\infty\)-topoi by Martini and Wolf~\cite{MartiniWolf2023}.
+
+\subsection*{Dominant and conservative morphisms}
+
+A morphism \(f\colon F\to E\) is \emph{dominant} if \(f_*(\varnothing)=\varnothing\). It is equivalent that \(f^*(X)=\varnothing\) implies \(X=\varnothing\), and it is sufficient to know this for the opens \(X\) of \(E\) \cite[IV, 8.8~a)]{SGA4}. For the morphism that belongs to a continuous map this means that the image is dense. He asks how this is related to the condition that \(f^*\) is conservative.
+
+\begin{proposition}\label{prop:vi1-dominant-conservative}
+  Let \(f\colon F\to E\) be a morphism of topoi. For an object \(X\) of \(E\) and an open \(W\) of \(E_{/X}\) let \(E_{X,W}\) be the closed subtopos of \(E_{/X}\) that is complementary to \(W\), and let \(F_{X,W}\) be its inverse image in \(F_{/f^*X}\). The functor \(f^*\) is conservative if and only if all morphisms \(F_{X,W}\to E_{X,W}\) are dominant. If every subobject in \(E\) has a complement, then \(f^*\) is conservative if and only if \(f\) is dominant.
+\end{proposition}
+
+\begin{proof}
+  The opens of \(E_{X,W}\) are the subobjects \(V\) of \(X\) that contain \(W\), and the empty object is \(W\). The inverse image of \(V\) in \(F_{X,W}\) is \(f^*(V)\), and the empty object of \(F_{X,W}\) is \(f^*(W)\). So the morphism is dominant if and only if \(f^*(V)=f^*(W)\) implies \(V=W\) for all \(V\) with \(W\subset V\subset X\). This holds for all \(X\) and \(W\) if and only if \(f^*\) is conservative. If \(V\) is the sum of \(W\) and \(W'\), then \(f^*(V)=f^*(W)\) means \(f^*(W')=\varnothing\), and this proves the second statement.
+\end{proof}
+
+For a continuous map \(f\colon X'\to X\) it is sufficient to consider the closed parts \(Z\) of \(X\) itself. So \(f^*\) is conservative if and only if \(f(X')\cap Z\) is dense in \(Z\) for all closed \(Z\), that is, if \(f(X')\) is very dense in \(X\) \cite[10.1.2, 10.2.1]{EGAIV3}.
+
+Then he asks: ``Peut-on dire qque chose sur le cas \(f_*\) conservatif?'' One can say the following.
+
+\begin{proposition}\label{prop:vi1-conservative-direct-image}
+  For a morphism of topoi \(f\colon F\to E\) the following conditions are equivalent.
+  \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.6em]
+    \item \(f_*\) is conservative.
+    \item \(f_*\) is faithful.
+    \item \(f^*f_*(Y)\to Y\) is an epimorphism for all \(Y\in F\).
+    \item Every object of \(F\) is a quotient of an object \(f^*(X)\) with \(X\in E\).
+  \end{enumerate}
+  If \(f\) comes from a continuous map \(X'\to X\), they are satisfied if and only if the topology of \(X'\) is the inverse image of that of \(X\), and then \(f\) is even an embedding. If \(f\) is the morphism \(B_H\to B_G\) that belongs to a homomorphism of discrete groups \(H\to G\), they are satisfied if and only if this homomorphism is injective.
+\end{proposition}
+\sourcecredit{Answer to a question in \cite[cote~19, scan~79]{GrothCote19}.}
+
+\begin{proof}
+  If \(f_*\) is conservative and \(f_*(u)=f_*(v)\) for two arrows \(u,v\colon Y\to Y'\), then the inclusion \(\Ker(u,v)\to Y\) becomes an isomorphism, and so \(u=v\). A faithful functor reflects monomorphisms and epimorphisms, and in a topos an arrow that is both is an isomorphism. So (i) and (ii) are equivalent. A right adjoint functor is faithful if and only if the adjunction morphisms in (iii) are epimorphisms. Clearly (iii) implies (iv). An epimorphism \(f^*(X)\to Y\) factors through \(f^*f_*(Y)\), so (iv) implies~(iii).
+
+  Let \(f\) come from a continuous map \(\varphi\colon X'\to X\). An object \(f^*(G)\) is covered by the inverse images of open sets of \(X\). So if (iv) is satisfied, every open set of \(X'\) is a union of sets \(\varphi^{-1}(V)\) with \(V\) open in \(X\). Conversely, if the topology of \(X'\) is the inverse image topology, then the sets \(\varphi^{-1}(V)\) that contain a point \(x\) form a fundamental system of neighbourhoods of~\(x\). So the fibre of \(f^*f_*(G)\) at \(x\), which is the limit of the \(G(\varphi^{-1}(V))\), is \(G_x\), and \(f^*f_*\) is isomorphic to the identity.
+
+  In the case of groups \(f^*\) is the restriction of the operation. If (iv) is satisfied, then the \(H\)-set \(H\) is a quotient of a \(G\)-set, and the kernel of \(H\to G\) operates trivially on it. So the kernel is trivial. Conversely, if \(H\) is a subgroup of \(G\), then \(G\) is, as an \(H\)-set, a sum of sets isomorphic to \(H\). So there is an epimorphism of \(H\)-sets from \(G\) to \(H\), and every \(H\)-set is a quotient of a sum of copies of \(H\) and hence of a sum of copies of~\(G\).
+\end{proof}
+
+If \(H\) is a subgroup of \(G\) different from \(G\), then the direct image functor of \(B_H\to B_G\) is conservative, but not fully faithful.
+
+\section{The remaining problems of the list}\label{sec:vi1-points-structure}
+
+\subsection*{The category of the points}
+
+In problem~8a he asks whether there is a structure theory of the noetherian topoi \`a la Artin, that is, by gluing. He connects this question with two functors: the one that assigns to a topos \(E\) the category of its fibre functors, and the one that assigns to a category \(C\) the topos \(\widehat C\). In the margin he asks whether one should not map the topoi to objects that are ``plus sp\'ecifique'' than categories.
+
+By \eqref{eq:vi1-from-presheaves} the functor \(C\mapsto\widehat C\) is left adjoint to \(E\mapsto\Pt(E)\), if one disregards that the category \(\Pt(E)\) can be large. Let \(E=\Top(X)\) be a noetherian topos that is generated by its opens, where \(X\) is a sober noetherian space. Then \(E\) is determined by \(\Pt(E)\). Indeed, every closed part of \(X\) is a finite union of closures of points, so the order on \(X\) determines the topology. For other noetherian topoi the category of the points is not sufficient.
+
+\begin{example}\label{ex:vi1-points-not-enough}
+  For a profinite group \(G\) let \(B_G\) be the topos of the sets with a continuous operation of \(G\). It is noetherian, because the finite \(G\)-sets generate it \cite[VI, 2.12]{SGA4}. Up to isomorphism \(B_G\) has one point, the functor that forgets the operation, and the group of its automorphisms is \(G\). (For discrete groups see \cite[IV, 7.2.5]{SGA4}. For a profinite group one passes to the limit over its finite quotients.) So the category \(\Pt(B_G)\) determines only the abstract group \(G\). The topos \(B_G\) determines also the topology of \(G\), because the open subgroups of \(G\) are the stabilizers of the elements of the \(G\)-sets in~\(B_G\).
+
+  Let \(p\) be a prime number, let \(A\) be the product of the groups \(\Z/p^i\Z\) for all \(i\ge1\), with the product topology, and let \(A'=\Z_p\times A\). The elements of finite order are dense in \(A\), but not in \(A'\). So \(A\) and \(A'\) are not isomorphic as topological groups, and the topoi \(B_A\) and \(B_{A'}\) are not equivalent. But their categories of points are equivalent, because \(A\) and \(A'\) are isomorphic as abstract groups. This is an example of Kiehlmann \cite[section ``Strange isomorphisms'']{Kiehlmann2013}, and it is proved as follows. For \(x\in A\) let \(\theta(x)_i\) be the difference of \(x_i\) and the image of \(x_{i+1}\) in \(\Z/p^i\Z\). The homomorphism \(\theta\colon A\to A\) is surjective, and its kernel is the group \(\Z_p\) of the compatible sequences. Choose an ultrafilter on the set of the indices~\(i\) that contains no finite set. For \(x\in A\) let \(\rho(x)\) be the limit in \(\Z_p\), along the ultrafilter, of representatives of the \(x_i\) in~\(\Z_p\). It does not depend on the choice of the representatives. So \(\rho\) is a homomorphism, and it is the identity on the kernel of \(\theta\). Hence \(A\) is the product of the kernels of \(\theta\) and of \(\rho\), and the latter is isomorphic to \(A\) by~\(\theta\).
+\end{example}
+
+Gluing along opens is not sufficient, either, if one wishes to reach simple pieces. Let \(U\) be an open of a noetherian topos \(E\) and \(Z\) the complementary closed subtopos. Then \(E\) is obtained by gluing \(E_{/U}\) and \(Z\) (Theorem~\ref{thm:vi1-artin-gluing}), and one can proceed in the same way with the opens of \(E_{/U}\) and of \(Z\). For a finite topological space one obtains points at the end. In general the process does not come to an end. For the \'etale topos of the spectrum of \(\Z\), for example, one has to pass to the limit over the open sets in order to obtain the generic point. In this way one obtains topoi that have only the opens \(\varnothing\) and \(e\). One would like them to be of the form \(B_G\) with a profinite group \(G\), but this is not so. The topos of the sets with an idempotent map in Counterexample~\ref{ce:vi1-idempotent-topos} is noetherian, since it is the category of presheaves on a finite category, and it is not of this form, because there are subobjects without a complement.
+
+For the \'etale topoi of schemes there is a theorem that can be considered as an answer. Let \(X\) be a coherent scheme. Barwick, Glasman and Haine consider the category \(\operatorname{Gal}(X)\) of the geometric points of \(X\), in which an arrow \(x\to y\) is a lifting of \(y\) to the strict localization of \(X\) at \(x\). So \(x\) is a specialization of \(y\), and the arrow defines a map \(F_x\to F_y\) for every \'etale sheaf \(F\). By \cite[VIII, 7.9]{SGA4} this is the category of the fibre functors of the \'etale topos, that is, the opposite of the category of its points. They give it a topology, in which the automorphisms of a point form the Galois group of a field with its usual topology. The constructible sheaves of sets on \(X\) are then the continuous functors from \(\operatorname{Gal}(X)\) to finite sets. They prove this in the setting of \(\infty\)-topoi, for all topoi with a suitable stratification, and describe the topoi that one obtains in this way \cite[Introduction]{BGH2020}.
+
+For other classes of topoi one knows today several structures of this kind on the category of the points.
+\begin{itemize}
+  \item The fibre functors of a topos form an accessible category in which filtered inductive limits exist. On the 2-category of these categories the functor that assigns to \(E\) its fibre functors has a left adjoint. It assigns to an accessible category \(A\) the topos of the functors from \(A\) to \(\Set\) that commute with filtered inductive limits \cite{Henry2019}, \cite[Theorem~2.1.1]{DiLiberti2020}.
+  \item A coherent topos can be recovered from the category of its fibre functors with the structure that is given by the formation of ultraproducts. This is a theorem of Makkai in the form that was given to it by Lurie \cite[Theorem~2.2.2]{Lurie2018Ultra}.
+  \item Every topos with enough points can be recovered from the category of its points with a notion of convergence of ultrafilters: it is the category of the \'etale spaces over it \cite[Corollary~6.1]{vanGoolMarquesTarantino2026}. See also~\cite{Saadia2026}.
+\end{itemize}
+
+\subsection*{Topoi in which every subobject has a complement}
+
+This is problem 8b. Today these topoi are called \emph{Boolean}. We say that an object \(A\ne\varnothing\) is an atom if \(\varnothing\) and \(A\) are its only subobjects.
+
+\begin{proposition}\label{prop:vi1-boolean-topoi}
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item A topos \(\widehat C\) is Boolean if and only if \(C\) is a groupoid.
+    \item A topos \(\Top(X)\) is Boolean if and only if every open set of \(X\) is closed. Then it is equivalent to the topos of a discrete space.
+    \item A topos with enough points is Boolean if and only if each of its objects is a sum of atoms.
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\textup{(c)}: see Barr and Diaconescu \cite[Theorem~A]{BarrDiaconescu1980}, who study the topoi in which every object is a sum of atoms.}
+
+\begin{proof}
+  (a) If \(C\) is a groupoid, then the complements of the sets \(T(c)\) in \(X(c)\) form a subobject, for every subobject \(T\) of \(X\). Suppose that \(\widehat C\) is Boolean, and let \(u\colon d\to c\) be an arrow. The sieve \(R\) of \(c\) that is generated by \(u\) has a complement. The identity of \(c\) does not belong to the complement, because then \(R\) would be empty. So it belongs to \(R\), and \(u\) has a section \(s\). In the same way \(s\) has a section. So \(s\) is an isomorphism, and so is~\(u\).
+
+  (b) Suppose that every open set of \(X\) is closed. Then every closed set is open. For \(x\in X\) let \(X_x\) be the closure of \(\{x\}\). If \(y\in X_x\), then the closure of \(\{y\}\) is open and closed, and its complement in \(X_x\) is closed and different from \(X_x\), so it does not contain \(x\). So the closures of \(\{x\}\) and \(\{y\}\) are equal. It follows that \(X\) is the sum of the open sets \(X_x\), and that \(X_x\) has only the open sets \(\varnothing\) and \(X_x\). So \(\widetilde X\) is a discrete space, and \(\Top(X)=\Top(\widetilde X)\) is Boolean. The converse is clear.
+
+  (c) If every object is a sum of atoms, then every subobject of \(\coprod A_i\) with atoms \(A_i\) is the sum of some of the \(A_i\), and it has a complement. Conversely let \(E\) be a Boolean topos with enough points, \(X\) an object of \(E\), \(p\) a point, and \(x\in p^*(X)\). We consider the subobjects \(T\) of \(X\) with \(x\notin p^*(T)\). Their union \(N\) has the same property, because \(p^*\) commutes with unions. Let \(A\) be the complement of \(N\). So \(x\in p^*(A)\). If \(T\) is a subobject of \(A\), then \(x\) does not belong to \(p^*(T)\) or not to \(p^*(A\smallsetminus T)\), since these two sets are disjoint. So one of the two subobjects is contained in \(N\), and it is empty. Hence \(A\) is an atom. Since there are enough points, \(X\) is the union of its atoms, and two different atoms in \(X\) are disjoint.
+\end{proof}
+
+A noetherian Boolean topos need not be of the form \(B_G\) with a profinite group \(G\). For example, let \(G\) be the group of all permutations of \(\mathbb N\), with the topology of pointwise convergence. The atoms of the topos of the sets with a continuous operation of \(G\) are the sets \(G/H\) with open subgroups \(H\). The product of two of them is a sum of finitely many atoms, since the group of the permutations that fix the elements of a finite set \(A\) has only finitely many orbits in the set of the injective maps from another finite set to \(\mathbb N\). So the topos is noetherian. In the topos \(B_P\) of a profinite group \(P\) every atom is a finite set, and it becomes a constant object over a suitable atom \(P/N\) with an open normal subgroup \(N\). This is not so for the \(G\)-set \(\mathbb N\), because an open subgroup of \(G\) does not operate trivially on~\(\mathbb N\).
+
+\subsection*{Topoi that are generated by their opens}
+
+This is problem 8c, and it is solved in SGA~4 \cite[IV, 7.8~b), c)]{SGA4}. A topos \(E\) is generated by its opens if and only if it is the topos of the sheaves on an ordered set \(O\) with arbitrary suprema and finite infima in which \(\sup_i(x\wedge y_i)=x\wedge\sup_iy_i\), with the coverings \(x=\sup_iy_i\). Then \(O=\Op(E)\). It is equivalent to \(\Top(X)\) for a space \(X\) if and only if it has enough points as well.
+
+\subsection*{Morphisms of ringed topoi}
+
+In problem~9 he asks for the category of the morphisms between two ringed topoi ``dans certains cas habituels'', and expects that one obtains many discrete categories. For schemes this is right. Let \(X\) and \(Y\) be schemes, and consider their \'etale topoi with the structure sheaves. The category of the morphisms of locally ringed topoi from \(X\) to \(Y\) is equivalent to the set of the morphisms of schemes from \(X\) to \(Y\), as a discrete category \cite[Tags~04I7, 04IJ, 04LW]{StacksProject}. The reason for which there are no other arrows than identities is simple. Let \(t\colon f\to g\) be an arrow between two morphisms, that is, a morphism \(g^{-1}\to f^{-1}\) of functors that is compatible with the homomorphisms \(g^{-1}(\mathcal O_Y)\to\mathcal O_X\) and \(f^{-1}(\mathcal O_Y)\to\mathcal O_X\). For every open set \(V\) of \(Y\) it gives \(g^{-1}(V)\subset f^{-1}(V)\), so one can suppose that \(Y\) is affine. Then \(f\) and \(g\) define the same homomorphism on the sections of \(\mathcal O_Y\) over \(Y\), and so they are equal. For the same reason \(t\) is the identity on the affine \'etale \(Y\)-schemes. For the general theory of ringed topoi and of schemes over them SGA~4 refers to the book of Hakim \cite{Hakim1972}.
+
+Without the structure sheaves one obtains more morphisms. But let \(k\) be a finitely generated extension of the field of the rational numbers. In his letter to Faltings Grothendieck states the conjecture that a scheme of finite type over \(k\) is determined, up to universal homeomorphisms, by its \'etale topos over that of \(k\), and that the morphisms between such schemes are the morphisms of the topoi that carry closed points to closed points. This was proved by Voevodsky for normal schemes \cite{Voevodsky1991}, and by Carlson, Haine and Wolf in general \cite[Introduction]{CarlsonHaineWolf2025}. They prove it also for finitely generated fields of positive characteristic whose transcendence degree over the prime field is at least~\(1\).
+
+\subsection*{Stacks that are represented by topoi}
+
+The title of problem~10 is ``Topos modulaires. Cat\'egories fibr\'ees resp.\ Champs essentiellement repr\'esentables''. The idea is that a moduli problem defines a stack, and that this stack should be described by a topos. For stacks of groupoids this is always possible. The construction is due to Giraud.
+
+Let \(\mathcal X\) be a stack of groupoids over a topos \(E\), for the canonical topology. We suppose that the sets of morphisms in the categories \(\mathcal X(T)\) are small, and that there are an object \(Y\) of \(E\) and an object \(\xi\) of \(\mathcal X(Y)\) such that every object of every category \(\mathcal X(T)\) is locally isomorphic to an inverse image of \(\xi\). A \emph{sheaf} on \(\mathcal X\) is a functor \(F\) that assigns a set \(F(T,x)\) to every \(T\in E\) and \(x\in\mathcal X(T)\), contravariantly, such that for all \((T,x)\) the functor \(T'\mapsto F(T',x|_{T'})\) on \(E_{/T}\) is a sheaf. We denote the category of the sheaves on \(\mathcal X\) by \(E_{\mathcal X}\). For example, if \(\mathcal X\) is the stack of the curves of genus \(g\) over a category of schemes, a sheaf on \(\mathcal X\) assigns to every family of such curves a set.
+
+\begin{proposition}\label{prop:vi1-modular-topos}
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item \(E_{\mathcal X}\) is a topos, and there is a morphism \(\pi\colon E_{\mathcal X}\to E\) with \(\pi^*(Z)(T,x)=\Hom(T,Z)\).
+    \item For \(x\in\mathcal X(T)\) let \(s_x\colon E_{/T}\to E_{\mathcal X}\) be the morphism over \(E\) for which \(s_x^*(F)\) is the sheaf \(T'\mapsto F(T',x|_{T'})\). Then \(x\mapsto s_x\) is an equivalence from \(\mathcal X(T)\) to the category of the morphisms from \(E_{/T}\) to \(E_{\mathcal X}\) over~\(E\).
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{Giraud \cite{Giraud1972}; for the construction see the section ``Giraud topologies and Giraud toposes'' of \cite{CaramelloZanfa2021}. If \(\mathcal X\) is the stack of the torsors under a group \(G\) of \(E\), then \(E_{\mathcal X}=B_G\), and \textup{(b)} is \cite[IV, 5.9~b)]{SGA4}. If \(\mathcal X\) is given by an object \(S\) of \(E\), then \(E_{\mathcal X}=E_{/S}\), and \textup{(b)} is \cite[IV, 5.14~c)]{SGA4}.}
+
+\begin{proof}
+  (a) Let \(R\) be the object of \(E\) over \(Y\times Y\) that represents the sheaf of the isomorphisms between the two inverse images of \(\xi\). As every object of \(\mathcal X\) is locally an inverse image of \(\xi\), a sheaf \(F\) on \(\mathcal X\) is given by the object \(s_\xi^*(F)\) of \(E_{/Y}\) and an isomorphism between its two inverse images in \(E_{/R}\) that satisfies a condition in \(E_{/R\times_YR}\). So \(E_{\mathcal X}\) is the category of the cartesian sections of a diagram of three topoi and their inverse image functors, and it is a topos by Theorem~\ref{thm:vi1-cartesian-sections-topos}. The functor \(\pi^*\) commutes with inductive limits and with finite projective limits, since this is true for the functors \(s_x^*\pi^*\).
+
+  (b) We may replace \(E\) by \(E_{/T}\) and suppose that \(T=e\). For \(y\in\mathcal X(T')\) we denote by \(H_y\) the sheaf on \(\mathcal X\) that is represented by \((T',y)\). Its value at \((T'',z)\) is the set of the pairs that consist of an arrow \(T''\to T'\) and an isomorphism from \(z\) to the inverse image of \(y\).
+
+  Let \(x,y\in\mathcal X(e)\), and let \(t\colon s_y^*\to s_x^*\) be a morphism of functors that is compatible with the isomorphisms \(s_x^*\pi^*\simeq\id\simeq s_y^*\pi^*\). The identity of \(y\) is an element of \(H_y(e,y)\), and its image under \(t\) is an element of \(H_y(e,x)\), that is, an isomorphism \(u\colon x\to y\). For an object \(T'\) of \(E\) one has \(H_{y|T'}=\pi^*(T')\times H_y\), so \(t\) carries the identity of \(y|_{T'}\) to \(u|_{T'}\). An element \(a\) of \(F(T',y|_{T'})\) is a morphism \(H_{y|T'}\to F\), and it follows that \(t(a)=F(u|_{T'})(a)\). So \(t\) is induced by \(u\). Conversely, every isomorphism \(u\) induces such a \(t\). This proves that \(x\mapsto s_x\) is fully faithful.
+
+  Let \(s\colon E\to E_{\mathcal X}\) be a morphism over \(E\). By the choice of \(\xi\) the morphism \(H_\xi\to e\) is an epimorphism. So \(T'=s^*(H_\xi)\) covers the final object of \(E\). The topos \((E_{\mathcal X})_{/H_\xi}\) is \(E_{/Y}\), with the localization morphism \(s_\xi\). The restriction of \(s\) to \(E_{/T'}\) factors through it \cite[IV, 5.12]{SGA4}. So it is given by a morphism from \(E_{/T'}\) to \(E_{/Y}\) over \(E\), that is, by an arrow \(c\colon T'\to Y\) \cite[IV, 5.14~c)]{SGA4}, and it is isomorphic to \(s_{x'}\) with \(x'=c^*(\xi)\). As \(x\mapsto s_x\) is fully faithful over \(T'\times T'\) and \(T'\times T'\times T'\), the two inverse images of \(x'\) on \(T'\times T'\) are isomorphic, and the isomorphism is a descent datum. Since \(\mathcal X\) is a stack, \(x'\) comes from an object \(x\) of \(\mathcal X(e)\). The isomorphism between \(s\) and \(s_x\) over \(T'\) is compatible with the descent data, so it is defined over~\(e\).
+\end{proof}
+
+So the stack can be recovered from the topos \(E_{\mathcal X}\) over \(E\), and the equivalence in (b) extends it to a stack over all topoi over \(E\): to \(E'\to E\) one assigns the category of the morphisms from \(E'\) to \(E_{\mathcal X}\) over~\(E\).
+
+\subsection*{Three problems that are crossed out}
+
+Problem~6 asks for the left exact functors along which two topoi can be glued. It is crossed out, with ``OK'' in the margin, and the answer is Theorem~\ref{thm:vi1-artin-gluing}. In problem~7 he asks whether the isomorphism classes of the morphisms between two topoi form a small set, and the margin says no. For example, by Lemma~\ref{lem:vi1-functors-on-small-category} there is a topos \(P\) such that \(\uHom_{\mathrm{top}}(X,P)\) is the opposite of the category \(X\) for all topoi \(X\). For \(X=\Set\) the isomorphism classes of the objects do not form a small set. The last problem is a diagram of sober spaces and topoi with the words ``2-adjoint : espace des foncteurs fibres''. We denote by \(\lvert E\rvert\) the sober space that belongs to the points of~\(E\).
+
+\begin{proposition}\label{prop:vi1-space-of-points}
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item On the topoi with enough points \(E\mapsto\lvert E\rvert\) is left adjoint to the functor \(Y\mapsto\Top(Y)\) from sober spaces to topoi.
+    \item On all topoi the functor \(Y\mapsto\Top(Y)\) does not have a left adjoint.
+    \item \(E\mapsto\lvert E\rvert\) is not right adjoint to \(Y\mapsto\Top(Y)\), not even on the topoi with enough points.
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\textup{(a)} is \cite[IV, 7.8~a), e)]{SGA4}.}
+
+\begin{proof}
+  (a) If \(E\) has enough points, there is a small set of points of \(E\) that form a conservative family. With the topology for which the open sets are the sets \(\{p\mid p^*(U)\ne\varnothing\}\) for the opens \(U\) of \(E\), it is a space \(X'\) with \(\Op(X')\simeq\Op(E)\). We take for \(\lvert E\rvert\) the sober space of \(X'\), and use Proposition~\ref{prop:vi1-space-from-topos}(b) and~(d).
+
+  (b) Let \(E\) be the topos of the sheaves on a complete Boolean algebra \(B\ne0\) without atoms, so that \(\Op(E)=B\). Suppose that there is a sober space \(L\) with \(\uHom_{\mathrm{top}}(E,\Top(Y))\simeq\uHom_{\mathrm{top}}(\Top(L),\Top(Y))\) for all sober spaces \(Y\). For the space \(D\) of Proposition~\ref{prop:vi1-space-from-topos}(e) this gives an isomorphism of ordered sets \(B\simeq\Op(L)\). So every open set of \(L\) is closed, and by Proposition~\ref{prop:vi1-boolean-topoi}(b) the space \(L\) is discrete. But the ordered set of the parts of a nonempty set has atoms, and \(B\ne0\).
+
+  (c) Let \(G\) be a group with two elements. Then \(\lvert B_G\rvert\) is a point. There is one continuous map from the circle to this point. But the circle has two torsors under \(G\), up to isomorphism, so there are two morphisms from the topos of the circle to \(B_G\).
+\end{proof}
+
+\section{Sequences of adjoint functors}\label{sec:vi1-adjoint-chains}
+
+Let \(f\colon C\to C'\) and \(g\colon C'\to C\) be functors between small categories, and let \(g\) be right adjoint to \(f\). Then
+\begin{equation}\label{eq:vi1-chain-step}
+  f^*=g_!\qquad\text{and}\qquad f_*=g^*.
+\end{equation}
+Indeed, for \(F\in\widehat{C'}\) and \(x\in C\) one has \(g_!(F)(x)=\colim F(y)\), where the limit is taken over the pairs of an object \(y\) of \(C'\) and an arrow \(x\to g(y)\). These are the arrows \(f(x)\to y\), and among them there is a universal one, the identity of \(f(x)\). So the limit is \(F(f(x))\). The second equation follows by adjunction. In particular one has the sequence
+\[
+  f_!,\quad f^*=g_!,\quad f_*=g^*,\quad g_*
+\]
+in which each functor is left adjoint to the next one. A crossed-out calculation on scan~50 of cote~161-3 shows the same: \(f_!\) extends \(f\), \(f^*\) extends the right adjoint \(g\) of \(f\), if it exists, and \(f_*\) extends the right adjoint of \(g\), if it exists.
+
+On scan~81 of cote~19 he uses this to construct sequences of \(n\) functors between two topoi such that each is right adjoint to the preceding one and none is fully faithful. Then he asks whether such a sequence can be infinite in both directions. He remarks that it is sufficient to find two functors \(f\) and \(g\) such that \(g\) is left adjoint and right adjoint to \(f\), and on scan~80 he gives an example. Let \(C\) be a category with an object \(e\) that is both initial and final, and let \(f\colon C\to C\) be the constant functor with the value~\(e\).
+
+\begin{proposition}\label{prop:vi1-biinfinite-adjoints}
+  \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.2em]
+    \item Let \(C\) and \(f\) be as above, and suppose that \(C\) has an object \(a\) that is not isomorphic to \(e\). Then \(f\) is left adjoint and right adjoint to itself, and so is the functor \(f^*=f_!=f_*\) from \(\widehat C\) to \(\widehat C\). It is not fully faithful. So
+    \[
+      \ldots,\ f^*,\ f^*,\ f^*,\ \ldots
+    \]
+    is a sequence of functors between topoi, infinite in both directions, in which each functor is right adjoint to the preceding one and none is fully faithful.
+    \item The smallest example is the category \(C\) with two objects \(e\) and \(a\) and the arrows \(u\colon a\to e\), \(v\colon e\to a\), \(w=vu\) besides the identities, with \(uv=\id\). In this case \(\widehat C\) is the category of the pairs \((A,w)\) of a set \(A\) and a map \(w\colon A\to A\) with \(w^2=w\), and \(f^*(A,w)=(w(A),\id)\).
+    \item There are sequences of this kind in which no two functors are isomorphic.
+  \end{enumerate}
+\end{proposition}
+\sourcecredit{\textup{(a)}: \cite[cote~19, scans~80--82]{GrothCote19}. That sequences of adjoint functors of all possible kinds exist, finite and infinite, was proved by Booth \cite{Booth1972}, already for ordered sets; see \cite[pp.~191--193]{Hoffmann1980}.}
+
+\begin{proof}
+  (a) One has \(\Hom(f(x),y)=\Hom(e,y)\) and \(\Hom(x,f(y))=\Hom(x,e)\), and both sets have exactly one element. So \(f\) is right adjoint to itself. By \eqref{eq:vi1-chain-step} with \(g=f\) we have \(f^*=f_!\) and \(f_*=f^*\). For \(P\in\widehat C\) the presheaf \(f^*(P)\) is constant with the value \(P(e)\). The two endomorphisms \(\id\) and \(a\to e\to a\) of \(a\) are different, since \(a\) is not isomorphic to \(e\). They induce two different endomorphisms of the presheaf \(\Hom(-,a)\), and \(f^*\) transforms both into the identity, because \(\Hom(e,a)\) has one element.
+
+  (b) A presheaf \(P\) on \(C\) consists of the sets \(A=P(a)\) and \(P(e)\) and maps \(P(e)\to A\to P(e)\) whose composition is the identity. So \(P(e)\) is identified with the image of the map \(w\colon A\to A\), and \(w^2=w\).
+
+  (c) For an integer \(k\) let \(a_k\) and \(b_k\) be the monotone maps \(a_k(x)=2x+k\) and \(b_k(y)=\lfloor(y-k)/2\rfloor\) from the ordered set \(\Z\) to itself. The relation \(a_k(x)\le y\) is equivalent to \(x\le b_k(y)\), and \(b_k(y)\le x\) is equivalent to \(y\le a_{k+1}(x)\). So in the sequence
+  \[
+    \ldots,\ a_k,\ b_k,\ a_{k+1},\ b_{k+1},\ \ldots
+  \]
+  each functor is right adjoint to the preceding one. The functors \(b_k\) are not fully faithful, since \(b_k(k+1)=b_k(k)\). To have this for all members we take the ordered set \(I=\Z\times\Z\) and the sequence \(\ldots,\ a_k\times b_k,\ b_k\times a_{k+1},\ a_{k+1}\times b_{k+1},\ \ldots\) of functors from \(I\) to \(I\). They are pairwise different, and none is fully faithful. If \(f_n\) are the members of this sequence, then by \eqref{eq:vi1-chain-step} the functors \(f_n^*\) from \(\widehat I\) to \(\widehat I\) form a sequence in which each is right adjoint to the preceding one. They are pairwise not isomorphic, since \(f_n^*\) determines the map \(f_n\). The functor \(f_n^*\) is fully faithful if and only if \(f_{n-1}^*f_n^*=(f_nf_{n-1})^*\) is isomorphic to the identity by the adjunction morphism. This means that \(f_nf_{n-1}\) is the identity, and it is equivalent to the full faithfulness of~\(f_{n-1}\).
+\end{proof}
+
+A member of an infinite sequence has adjoints on both sides. So it commutes with all limits, and it is at the same time an inverse image functor and a direct image functor of morphisms of topoi, as he requires on scan~81.
+
+\begin{correction}[19, scans~80 and~82]\label{corr:vi1-idempotent}
+  In the example in (b) he writes that one can choose \(w^2=\id\) or \(w^2=w\). There is no choice, because \(w=vu\) and \(uv=\id\) imply \(w^2=v(uv)u=w\). Accordingly the topos \(\widehat C\) does not consist of the sets \(A\) with a bijection \(w\) and a retraction of \(A/w\) onto a set of fixed points, as on scan~82, but of the sets with an idempotent map. His description of \(f\) remains right: \(f\) assigns to \((A,w)\) the set \(E=w(A)\) with the identity.
+\end{correction}
+
+\Needspace{9\baselineskip}
+\section{The questions and their answers}\label{sec:vi1-spaces-answers}
+
+The table contains the pages of cote~161-3 that belong to this chapter, the page of cote~123, and the list of problems in cote~19. The problems have the numbers of the list.
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.42\textwidth}>{\raggedright\arraybackslash}p{0.39\textwidth}@{}}
+\toprule
+Scan & Statement or question & Answer \\
+\midrule
+\endfirsthead
+\toprule
+Scan & Statement or question & Answer \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{3}{@{}l}{\emph{Cote 161-3}} \\ \addlinespace[0.35em]
+24, 25 & Topologies and preorders, the two adjoint functors & Right: Proposition~\ref{prop:vi1-essential-spaces}. On scan~24 one inequality is reversed (\(y\ge x\) instead of \(y\le x\)) \\ \addlinespace[0.35em]
+25 & \(\beta\) is left exact and does not commute with infinite products & Right: Proposition~\ref{prop:vi1-essential-spaces}(b) \\ \addlinespace[0.35em]
+26, 49 & Irreducible closed parts; \(\Top(\beta(I))\simeq\widehat I\); the points are the pro-objects & Right: Proposition~\ref{prop:vi1-essential-spaces}(c), (d) \\ \addlinespace[0.35em]
+26, 27 & When is \(X\to\widetilde X\) surjective? & Proposition~\ref{prop:vi1-artinian-orders}. The remark in the margin is Lemma~\ref{lem:vi1-essential-points-sober} \\ \addlinespace[0.35em]
+27, 41, 49 & When is a topos both of the form \(\Top(X)\) and of the form \(\widehat C\)? & Theorem~\ref{thm:vi1-spatial-presheaf-topoi} \\ \addlinespace[0.35em]
+27 & Three equivalent 2-categories & Only with a restriction on the ordered sets or on the morphisms: Correction~\ref{corr:vi1-essential-morphisms} \\ \addlinespace[0.35em]
+35, 37 & What can be recovered from \(\Top(X)\)? & Proposition~\ref{prop:vi1-space-from-topos} and the list after it \\ \addlinespace[0.35em]
+35 & A product of epimorphisms need not be an epimorphism & Right: the example in Section~\ref{sec:vi1-space-topos} \\ \addlinespace[0.35em]
+35 & \(\Top(X)\) consists of the functors \(\Top(X)^\op\to\Set\) that commute with projective limits & Right, for every topos: \cite[IV, 1.2]{SGA4} \\ \addlinespace[0.35em]
+37 & Continuous maps and morphisms of topoi & Right if \(Y\) is sober: Proposition~\ref{prop:vi1-space-from-topos}(b) \\ \addlinespace[0.35em]
+37 & Seven reasons for the notion of a topos & For quotients see Remark~\ref{rem:vi1-local-equiv-etendues}, for gluing Theorem~\ref{thm:vi1-artin-gluing}, for ``modular topoi'' Proposition~\ref{prop:vi1-modular-topos}, for algebraic structures Chapter~\ref{ch:vi1-structures} \\ \addlinespace[0.35em]
+39 & The functors \(f^*\) for continuous maps \(f\colon X\to Y\) are all functors that are left exact and commute with inductive limits & Right, since he assumes that \(X\) and \(Y\) are sober: Proposition~\ref{prop:vi1-space-from-topos}(b). For a given \(Y\) it is true for all \(X\) if and only if \(Y\to\widetilde Y\) is surjective \\ \addlinespace[0.35em]
+39, 55 & Do a few exactness properties imply all others? & Theorem~\ref{thm:vi1-exactness-properties}, Counterexample~\ref{ce:vi1-uncountable-quotient} \\ \addlinespace[0.35em]
+41 & A generating subcategory \(C\) of \(E\) defines an embedding \(E\to\widehat C\) & Right: \cite[IV, 1.2.1]{SGA4} \\ \addlinespace[0.35em]
+41 & Generators and their use for representable functors and cogenerators & Right: Theorem~\ref{thm:vi1-representable-accessible}, \cite[I, 8.12.7]{SGA4}; for strict cogenerators see Section~\ref{sec:vi1-codense} \\ \addlinespace[0.35em]
+41 & The points of \(\Top(Z,G)\) have automorphisms & They form the stabilizer: Proposition~\ref{prop:vi1-points-automorphisms-slices}(b) \\ \addlinespace[0.35em]
+43 & The 2-category of topoi, equivalences of topoi & \cite[IV, 3]{SGA4} \\ \addlinespace[0.35em]
+43, 45 & Morphisms from \(E\) to \(\Top(X)\); the space \(D\); \(T_0\)-spaces are subspaces of products \(D^I\) & Right: Proposition~\ref{prop:vi1-space-from-topos}(c), (d), (e) \\ \addlinespace[0.35em]
+45 & Morphisms from \(\widehat C\) and to \(\widehat C\) & Right: \eqref{eq:vi1-from-presheaves} and the text after it \\ \addlinespace[0.35em]
+47 & Final and empty topos, induced topoi, sums & Right: Section~\ref{sec:vi1-presheaves-groups}; \cite[IV, 4.5, 8.7]{SGA4} \\ \addlinespace[0.35em]
+50 & Presheaves and adjoint functors (crossed out) & Right: \eqref{eq:vi1-chain-step} \\ \addlinespace[0.35em]
+51, 52 & Localization of \(B_G\) and of \(\Top(Z,G)\) & Right: Proposition~\ref{prop:vi1-points-automorphisms-slices}(a) \\ \addlinespace[0.35em]
+53--55 & Sites, topologies, the associated sheaf & Right: Section~\ref{sec:vi1-sites} \\ \addlinespace[0.35em]
+\multicolumn{3}{@{}l}{\emph{Cote 123}} \\ \addlinespace[0.35em]
+40 & Which structures are preserved by the inverse image, and which by the direct image? & Printed in \cite[IV, 3.1.2]{SGA4}. Examples for the direct image: Example~\ref{ex:vi1-direct-image-structures} \\ \addlinespace[0.35em]
+\multicolumn{3}{@{}l}{\emph{Cote 19}} \\ \addlinespace[0.35em]
+78 (1) & Is an ``immersion'' characterized by the full faithfulness of \(f_*\)? & No. These are the embeddings of SGA~4: Section~\ref{sec:vi1-embeddings} \\ \addlinespace[0.35em]
+78 (1) & Is the equivalence \(g\) between two embeddings unique? & Yes if the target of the embeddings is fixed, no if their source is: Section~\ref{sec:vi1-embeddings} \\ \addlinespace[0.35em]
+78 (1) & Criterion for open embeddings & Not sufficient. What is missing: Theorem~\ref{thm:vi1-open-embeddings} \\ \addlinespace[0.35em]
+78 (1) & Criterion for closed embeddings & Right for spaces and for the \'etale topos of a scheme: Theorem~\ref{thm:vi1-closed-embeddings}. Not in general: Counterexample~\ref{ce:vi1-idempotent-topos} \\ \addlinespace[0.35em]
+78 (1) & Theory of \(f_!\) and \(f^!\) & \cite[IV, 14]{SGA4}; for abelian categories Section~\ref{sec:vi1-abelian-gluing} \\ \addlinespace[0.35em]
+78 (1) & Application to ``bonnes corresp.''\ and to the commutation of the \(H^i\) with inductive limits & The word is not explained on these pages. For the commutation see \cite[VI, 5.1]{SGA4} \\ \addlinespace[0.35em]
+78 (2) & If \(f^*\) commutes with projective limits, does \(f_!\) exist? Is \(E_{/S}\to E\) typical? & Yes; no, but Theorem~\ref{thm:vi1-localizations} characterizes this case \\ \addlinespace[0.35em]
+79 (3) & \(f^*\) fully faithful & Proposition~\ref{prop:vi1-connected-fibres} \\ \addlinespace[0.35em]
+79 (3) & \(f_*\) commutes with inductive limits & Proposition~\ref{prop:vi1-exact-direct-image} and the text after it \\ \addlinespace[0.35em]
+79 (4) & \(f_*\) fully faithful & Section~\ref{sec:vi1-embeddings} \\ \addlinespace[0.35em]
+79 (5) & Dominant morphisms; \(f^*\) conservative; \(f_*\) conservative & Propositions~\ref{prop:vi1-dominant-conservative}, \ref{prop:vi1-conservative-direct-image} \\ \addlinespace[0.35em]
+79 (6) & Along which functors can one glue? (crossed out) & Theorem~\ref{thm:vi1-artin-gluing} \\ \addlinespace[0.35em]
+79 (7) & Do the classes of morphisms between two topoi form a small set? (crossed out) & No, as he notes: Section~\ref{sec:vi1-points-structure} \\ \addlinespace[0.35em]
+79 (8a) & Structure of the noetherian topoi; is the category of the fibre functors sufficient? & Not without an additional structure: Example~\ref{ex:vi1-points-not-enough} and the text after it \\ \addlinespace[0.35em]
+79 (8b) & Topoi in which every subobject has a complement & Proposition~\ref{prop:vi1-boolean-topoi} \\ \addlinespace[0.35em]
+79 (8c) & Topoi that are generated by their opens & \cite[IV, 7.8]{SGA4}: Section~\ref{sec:vi1-points-structure} \\ \addlinespace[0.35em]
+79 (9) & The category of the morphisms between ringed topoi & For schemes it is discrete, as he expects: Section~\ref{sec:vi1-points-structure} \\ \addlinespace[0.35em]
+79 (10) & Topoi and stacks & Proposition~\ref{prop:vi1-modular-topos} \\ \addlinespace[0.35em]
+79 (11) & The space of the fibre functors as an adjoint (crossed out) & A left adjoint on the topoi with enough points: Proposition~\ref{prop:vi1-space-of-points} \\ \addlinespace[0.35em]
+80--82 & Sequences of adjoint functors that are not fully faithful, of any length and infinite in both directions & They exist: Proposition~\ref{prop:vi1-biinfinite-adjoints}. For the smallest example see Correction~\ref{corr:vi1-idempotent} \\
+\end{longtable}
+}
