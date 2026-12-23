@@ -2,7 +2,7 @@
 
 [Text · 94 pages](TOME.pdf) · [On Hexagon: 2612.01820](https://hexagonmath.org/2612.01820) · [Series index](../../../INDEX.md#the-tomes)
 
-**Correction, 23 December 2026.** Grothendieck's question in FGA, exposé 236, Remarque 3.4, had been answered before, for every prime, by M. Raynaud (« p-torsion » du schéma de Picard, *Astérisque* 64 (1979), 87–148: Théorème 4.1.3, Remarque 4.1.4 and Section 4.3). The example in Chapter 3 (Theorem 3.4, p. 50) is therefore not the first; the next version of the text will say so and will say what the example adds.
+**Correction, 23 December 2026.** Grothendieck's question in FGA, exposé 236, Remarque 3.4, had been answered before, for every prime, by M. Raynaud (« p-torsion » du schéma de Picard, *Astérisque* 64 (1979), 87–148: Théorème 4.1.3, Remarque 4.1.4 and Section 4.3). The example in Chapter 3 (Theorem 3.4, p. 50) is therefore not the first. The [draft of 23 December 2026](../WORKING_VERSION_20261223/) says so and says what the example adds.
 
 *Through the Trenches of the Elements*, Book I, Tome B. Four of twelve planned chapters, fifty statements with complete proofs: sharp bounds for Katz's divisibility question on invariant derivatives of one-dimensional formal groups (Chapter 1), cyclic displays and their Cartier duals (Chapter 2), marked deformations of the classical Igusa surface and their torsion Picard schemes (Chapter 3), and the minimum degree of a free rank-eight Heisenberg quotient (Chapter 4). A section *New findings* lists the new results with the pages of their proofs; the plan names the eight chapters still to be written. This is a working version, unfinished.
 

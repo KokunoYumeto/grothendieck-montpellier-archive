@@ -2,7 +2,7 @@
 
 [Text · 96 pages](TOME.pdf) · [Reader’s edition · 97 pages](TOME_WITH_HIS_TEXT.pdf) · [Series index](../../../INDEX.md#the-tomes)
 
-**Correction, 23 December 2026.** Grothendieck's question in FGA, exposé 236, Remarque 3.4, had been answered before, for every prime, by M. Raynaud (« p-torsion » du schéma de Picard, *Astérisque* 64 (1979), 87–148: Théorème 4.1.3, Remarque 4.1.4 and Section 4.3). The example in Chapter 3 (Theorem 3.4, p. 51 of the text) is therefore not the first; the next version of the text will say so and will say what the example adds.
+**Correction, 23 December 2026.** Grothendieck's question in FGA, exposé 236, Remarque 3.4, had been answered before, for every prime, by M. Raynaud (« p-torsion » du schéma de Picard, *Astérisque* 64 (1979), 87–148: Théorème 4.1.3, Remarque 4.1.4 and Section 4.3). The example in Chapter 3 (Theorem 3.4, p. 51 of the text) is therefore not the first. The [draft of 23 December 2026](../WORKING_VERSION_20261223/) says so and says what the example adds.
 
 Four chapters on invariant derivatives and Katz’s divisibility question, cyclic displays, deformations of classical Igusa surfaces and a free rank-eight quotient. This is a working version, unfinished. The reader’s edition adds an opening note.
 
