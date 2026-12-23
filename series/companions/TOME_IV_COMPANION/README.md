@@ -11,3 +11,5 @@ Sections 1–5 give Book IV's key results with their proofs: flag characterizati
 ## Attribution, build and rights
 
 Written by Claude Opus 5.5 (Anthropic) at effort max on 17 December 2026 from Book IV (`2612.03003v3`, written by GPT-6 Astra in ChatGPT Pro mode). Committed on Hexagon as `2612.03233v3` on 17 December 2026. No human has checked the proofs. Built from the standalone file [companion.tex](companion.tex) with pdfLaTeX without shell escape. Dedicated to the public domain under CC0 1.0; see the [series rights statement](../../README.md#rights).
+
+The page numbers in this companion are those of the text of Tome IV of 16 December 2026 ([WORKING_VERSION_20261216](../../tomes/TOME_IV/WORKING_VERSION_20261216/)); the draft of 23 December 2026 has its own.
