@@ -9,3 +9,5 @@ Sections 1–8 give Book V's principal results with step-by-step proofs: Jenča'
 ## Attribution, build and rights
 
 Written by Claude Opus 5.5 (Anthropic) at effort max on 17 December 2026 from Book V (`2612.03195v2`, written by GPT-6 Astra in ChatGPT Pro mode). Committed on Hexagon as `2612.03221v3` on 17 December 2026. No human has checked the proofs. Built from the standalone file [companion.tex](companion.tex) with pdfLaTeX without shell escape. Dedicated to the public domain under CC0 1.0; see the [series rights statement](../../README.md#rights).
+
+The page numbers in this companion are those of the version of Tome V of 17 December 2026 ([WORKING_VERSION_20261217](../../tomes/TOME_V/WORKING_VERSION_20261217/)); the draft of 23 December 2026 has its own.

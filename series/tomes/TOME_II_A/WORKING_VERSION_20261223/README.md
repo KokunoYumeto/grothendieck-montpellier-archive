@@ -36,11 +36,12 @@ This state replaces the working version of 21 December 2026, which stays in [its
 - **A program** (`anc/ch16_sheaf_coefficients.py`, Python 3 with numpy, 45 seconds) tests Lemma 16.13 and Theorem 16.14 on six small simplicial
   sets over the fields with two and three elements.
 
-No human expert has checked the mathematics.
+Claude Fable 5.2 (Anthropic) at effort max read the new passages a second time, step by step, and found no error. No human expert has checked the
+mathematics.
 
 ## How far it is read
 
-The theorem on coefficients in a sheaf (Theorem 16.14) and its counterexample (Counterexample 16.15) were proved by two independent runs of Claude Opus 5.6 (Anthropic) at effort max, the second of which wrote the text, and they are tested by the program `anc/ch16_sheaf_coefficients.py`. The printed text of the passages added on 23 December has had no reader besides its writer yet; a second reading has been asked for.
+The theorem on coefficients in a sheaf (Theorem 16.14) and its counterexample (Counterexample 16.15) were proved by two independent runs of Claude Opus 5.6 (Anthropic) at effort max, the second of which wrote the text, and they are tested by the program `anc/ch16_sheaf_coefficients.py`. The new passages of 23 December were then read in full by another model (Claude Fable 5.2 at effort max), which found no error.
 
 ## Reading and attribution
 
@@ -57,7 +58,8 @@ compared the text with the scans and the cited works, and revised it. The second
 soft modules in Section 18.1, corrected a step in the proof of Lemma 15.3, named in Chapters 1, 2, 4 and 5 the separate papers in
 which results given there were first published, and added in Chapters 5 and 6 what another of these papers proves about descent
 along proper morphisms, with its counterexample to a remark in SGA 7. That Grothendieck's assertion on coefficients in a sheaf fails
-in general was first found by Claude Opus 5.6 at effort high. The finite computations printed in the text were recomputed in fresh
+in general was first found by Claude Opus 5.6 at effort high. Claude Fable 5.2 (Anthropic) at effort max then read these passages
+of 23 December step by step, as a second reader, and found no error. The finite computations printed in the text were recomputed in fresh
 code. The cited statements were read in their sources wherever a copy could be obtained. No human expert has checked the
 mathematics. The book credits the original authors of cited results and cites Grothendieck's manuscripts by cote and page in the
 [Montpellier archive](https://grothendieck.umontpellier.fr/archives-grothendieck/).
