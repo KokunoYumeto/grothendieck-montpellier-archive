@@ -1,0 +1,22 @@
+# Phase C Book III Full-Read Return — `030_III_F`
+
+- **Scope**: 12 single-read pages in cote `146`: scans `071, 072, 073, 074, 075, 077, 078, 081, 082, 083, 084, 100` (458 FR lines total).
+- **Method**: Every page sliced into 4 overlapping horizontal strips (plus rotated/zoomed crops where needed) and read line by line against `base_pages/{fr,en}/146/`. Every ink discrepancy verified on an enlarged closeup JPEG (<=700px max side) in `out/closeups/`.
+- **Summary**:
+  - Pages read: `12 / 12`
+  - Pages verified unchanged: `2` (`146/078` typed DEA notice + unlabeled sketches; `146/083` verified against strips and 5 closeups)
+  - Pages changed (FR and EN, 1:1 matched): `10` (`146/071, 072, 073, 074, 075, 077, 081, 082, 084, 100`)
+  - `EXTRA.tsv` rows: `58` (with 58 verified closeups `EXTRA-III-C030001.jpg`..`EXTRA-III-C030058.jpg`)
+  - `READING_FLAGS.tsv` rows: `14` (all `his slip`, preserved faithfully in ink)
+- **Top mathematical and diplomatic catches**:
+  - Systematic script `\mathfrak S` misread as `\widetilde G` corrected across `146/074` (6 occurrences, L13 and L27) and `146/075` (3 occurrences, L22), plus `n` -> `K` subscripts and `\overtyped{5}{K}` on `146/074` L25 & L27.
+  - French cursive alternating group `\mathfrak A_5` (misread as `G_5`) corrected on the Petrich June 1978 exam sheet across `146/071` L45 (show-through), `146/072` L19, and `146/073` L11.
+  - `146/071` L8 & L24: projection maps `\rho` -> `p`.
+  - `146/074` L19 & L23: `:\ \text{partir de}` -> `\text{à partir de}`; `\unsure{21|2\mid}` -> vertical `\rotatebox{-90}{$\simeq$}`.
+  - `146/075` L23: `une cat` -> `une carte` (a map, not a category).
+  - `146/082` L6, L7, L9, L14, L16: `m_\alpha` -> `n_\alpha`, restored primes on `i'^{(\alpha)}` and `j'^{(\beta)}`, `\operatorname{or}(u'_0)=\operatorname{ext}(u'_{i_{n'}})`, recovered struck `(5)`.
+  - `146/084` L16: removed 7 spurious primes on `\widetilde s, \widetilde t` in diagram `(9)` and caught `\overtyped{2}{1}` on `\widetilde s_{i'_{\overtyped{2}{1}}}` (plus second struck `\deleted{$a_j$}` on L19).
+  - `146/100` L13, L15–16, L24: `\mu_{\overtyped{\widehat A}{2}}^{\widehat A}`, settled `\deleted{S}` and `\deleted{pour}`, corrected `{}_{\unsure{\bullet|0}}R_0`, and preserved diplomatic slip `la'ens`.
+- **Codicological / dating notes from recycled versos**:
+  - `146/072` (archivist pencil `71`, show-through on `146/071`) and `146/073` (archivist pencil `72`): mimeographed USTL exam sheet "Option de M. Petrich — 2e Exam Partiel et Rattrapage Juin 1978".
+  - `146/078` (archivist pencil `77`): typed USTL DEA notice signed by P. Molino, dated `12 février 1982` (establishing a terminus post quem of February 1982 for the sketches on this leaf).

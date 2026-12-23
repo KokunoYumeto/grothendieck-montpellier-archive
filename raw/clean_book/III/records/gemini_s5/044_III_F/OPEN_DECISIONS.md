@@ -1,0 +1,8 @@
+# Open decisions — Packet `044_III_F` (`67/95`–`67/97`)
+
+1. **`67_scan095.tex` L18 (`EXTRA-III-C044009`)**: Interlinear word immediately before `Il y en a` shows `d` + closed `o` + flat stroke turning down (`donnée` vs `donc`). Kept as `\unsure{donnée|donc}` because sense strongly favours `donnée` ("de la courbe elliptique conforme donnée") while the running-hand ending is flat.
+2. **`67_scan097.tex` L4 (`EXTRA-III-C044014`)**: The superscript on `\mathbb R` in `$j\in\mathbb R^{\deleted{\unsure{*|2}}}$` is scribbled over by a dark zigzag stroke, leaving plain `$\mathbb R$`; the cancelled original mark under the scribble remains uncertain (`*` or `2`).
+3. **`67_scan097.tex` L5 (`EXTRA-III-C044015`)**: In `$j=\overtyped{\unsure{4|\tfrac12}}{\pm}\log a$`, the final live sign is clearly `\pm`, matching `a=\exp j ou a=\exp -j` above; the overwritten sign underneath (`4` or `\tfrac12`) remains open.
+4. **`67_scan097.tex` L16 (`EXTRA-III-C044022`, `EXTRA-III-C044023`)**: Two struck words inside `\deleted{Donc ... dans le cas carré ..., on trouve}` (`d` + crossed `f`/`j` descender, possibly `déjà`, and `p...d...`) could not be settled unambiguously under the strike and are marked `\illegible{checked: ...}`.
+5. **`67_scan097.tex` L31 (`EXTRA-III-C044025`)**: The live symbol is clearly `\sigma` (long top bar matching `\sigma'`), written over an initial capital (`E` or `\Pi`), left as `\overtyped{\unsure{E|\Pi}}{\sigma}`.
+6. **`67_scan097.tex` L37**: After `\deleted{les}`, a tall `l`-like loop precedes `$e_+$`; flagged in `READING_FLAGS.tsv` as a likely uncancelled false start (`his slip`).

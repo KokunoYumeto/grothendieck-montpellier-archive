@@ -1,0 +1,15 @@
+# Open Decisions — `010_III_F` (`144/5` .. `144/16`)
+
+1. **`144_scan005.tex` L12 (`EXTRA-III-C010003`)**: Struck formula before diagram `(U, X, \widehat X, Y)`. The first struck letter shows crossed diagonals favoring `X` over `U`, but remains heavily scratched out; retained as `\deleted{$\unsure{X\subset\widehat X\supset Y|U\subset\widehat X\supset Y}$}`.
+2. **`144_scan005.tex` L18 (`EXTRA-III-C010004`)**: The underlined word after `sous-gpe \inserted{fermé}` begins with a clear dotted `i` followed by flat strokes and an up-curled ending, clearly abbreviating *invariant* (normal subgroup); retained as `\uline{\unsure{inv|invar}}`.
+3. **`144_scan005.tex` L28**: The first struck `\mathbb C` in `\widetilde M_{g,\nu\deleted{\unsure{\mathbb C}}}^{an}` is heavily overwritten; `\unsure{\mathbb C}` is retained in struck text (unlike the clear second struck `\mathbb C` in `M_{g,\nu\deleted{\mathbb C}}^{an}`).
+4. **`144_scan007.tex` L4 (`EXTRA-III-C010010`)**: Two layers appear between `120,` and `de \mathfrak S_5^+`: a struck lower span beginning clearly with `revêtement d'...` and an unstruck upper insertion ending clearly in `inverse`, whose compressed opening word (`im.` or `image`) stays `\unsure{im. inverse|image inverse}`.
+5. **`144_scan007.tex` L8 (`EXTRA-III-C010013`, `EXTRA-III-C010014`)**:
+   - Under `\inserted{Le produit}`, the double-struck phrase starts with `est` and tall `bl` loops (`\unsure{semble|semblable}`) followed by a short illegible struck word.
+   - The leader from `\inserted{et même \unsure{$S^5$|$\simeq S^5$}}` attaches between `(?)` and `, et même` on line 5, while mathematically `S^5` describes the double suspension on line 6 (`READING_FLAGS.tsv`). The overwritten glyph immediately preceding `5` leaves `$S^5$` vs `$\simeq S^5$` open.
+6. **`144_scan007.tex` L13 (`EXTRA-III-C010016`)**: Inside the insertion after live `qui`, `puissent` is followed by a heavily struck `s'interpréter ...` (whose ending remains illegible) and an unstruck `\unsure{par le|pour le}` left live by Grothendieck before `faire que` (`READING_FLAGS.tsv`).
+7. **`144_scan008.tex` L5 (`EXTRA-III-C010020`)**: The struck parenthetical ending is compressed (`vue` vs `v.`); retained as `\deleted{\unsure{(du pt de vue)|(du pt de v.)}}`.
+8. **`144_scan009.tex` L8 (`EXTRA-III-C010028`)**: At the extreme bottom right edge beneath `la ramification`, the upper strokes of `en 5 ...` are visible and clipped by the paper/scan edge; retained as `\unsure{en $5$ ...|en $5$}`.
+9. **`144_scan010.tex` L4 (`EXTRA-III-C010030`)**: Five typed letters x-ed out and ink-struck before clear `ot` cannot be read reliably; marked `\illegible{checked: mot barré aux x}`.
+10. **`144_scan014.tex` L21 (`EXTRA-III-C010049`)**: Dense black scribble before `\Gamma_{\overline{\mathbb Q}/\mathbb Q}` (showing a `\mathbb Q` fragment at bottom right, not plain `\mathcal N`) is marked `\illegible{checked: symbole fortement biffé}`.
+11. **`144_scan016.tex` L21 & L28 (`EXTRA-III-C010055`)**: Both `Q_X` and `Q'_X` show heavily blackened scratched-out subscripts right after `X` (presumably `,x`); `\unsure{,x}` is retained in both places.

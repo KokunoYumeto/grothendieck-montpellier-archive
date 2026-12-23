@@ -1,0 +1,21 @@
+# Packet `022_III_F` — Second reading against scans (`144/154`–`144/165`)
+
+- **Scope**: 12 pages of cote 144 (`144_scan154.tex`–`144_scan165.tex`), consisting of 6 handwritten mathematical rectos (`154, 156, 158, 160, 162, 164`) paired with their 6 reused U.S.T.L. printed/typed versos (`155, 157, 159, 161, 163, 165`), all inspected line by line against 4 overlapping horizontal strips plus enlarged closeups.
+- **Codicology & earliest dating**:
+  - `144/155` (verso of `154`): printed U.S.T.L. circular `N° 4782` regarding campus vehicle access expiring `31 Octobre 1980` (signed `L. Thaler`).
+  - `144/157` (verso of `156`): typed `Institut de Mathématiques` notice dated `Montpellier, le 22 septembre 1980`.
+  - `144/159` (verso of `158`): typed `Séminaire d'Analyse Convexe` notice dated `Montpellier, le 23 sept. 80`.
+  - `144/161` (verso of `160`, upside down): typed 3rd-cycle thesis defense notice `N° 4583` dated `MONTPELLIER, le 16 septembre 1980` (plus address label).
+  - `144/163` (verso of `162`, matching edge tear): typed `Convocation de jury` dated `Montpellier, le 24 septembre 1980`; `144/162` is oriented landscape across the folded sheet bearing vertical `M. Grothendieck`.
+  - `144/165` (verso of `164`, upside down): typed 3rd-cycle thesis defense notice `n°4584` dated `MONTPELLIER, le 16 septembre 1980`.
+  - Earliest date for all 6 sheets: late September / October 1980.
+- **Summary of findings**:
+  - All 6 printed/typed versos (`155, 157, 159, 161, 163, 165`) verified verbatim unchanged (`0` EXTRA, `0` flags).
+  - All 6 handwritten rectos (`154, 156, 158, 160, 162, 164`) updated: 44 EXTRA entries, 46 FR lines / 46 EN lines changed, 9 `READING_FLAGS.tsv` entries.
+  - Major mathematical and diplomatic fixes:
+    - `144/154`: margin `et opère aussi sur $D_{\varepsilon_1}$` (replacing fabricated `$-1$`), `polaires de $=$ pôle` and `relatifs à un $=$ axe équatorial` (Grothendieck's `=`/`même` shorthand misread as `\equiv` and `\longrightarrow`).
+    - `144/156`: lower figure label `$\overline{X'}$`, cancelled superscript on `$X_0$`, and `$\tau'(\varepsilon_{\overtyped{1}{2}})$` (replacing `$\varepsilon_1$`); author slip `$\tau(\varepsilon_2)=\tau(\varepsilon_1)$` confirmed in ink and flagged.
+    - `144/158`: `$(r_0r_\infty)^{\overtyped{4}{2}}=(r_1r_0)^3$` (replacing wrong `$(r_1r_\infty)^2$`), `$r_{\overtyped{\infty}{1}}$`, commas replacing semicolons on L11, `sont $=$ l'identité`, and `\deleted{\widetilde\rho(\widetilde\varepsilon_0)=}`.
+    - `144/160`: `\overtyped{\rho}{\varepsilon}'` on L47/52/53 (matching margin `\varepsilon' était \rho' avant`), `\longmapsto` replacing `\mapstochar\relbar\relbar\mapstochar`, `\deleted{\varepsilon_0\quad\varepsilon_1\varepsilon_0=\rho}` (removing spurious subscript `0` read from brace cusp), and restored `-1` exponent on fourth factor of L92.
+    - `144/162`: `\omega(X'\cap X'')` (replacing `\wedge`), cancelled subscripts on `$X', X''$` on L47, `\tau''e''=\deleted{-}e''` (replacing `+e''`), and reordered `\tau^{\unsure{'|''}}(\rho'')`.
+    - `144/164`: `(\sigma\rho')^3\overtyped{=}{\sim}1`, five `\longmapsto` arrows replacing headless `\mapstochar\! -\! -`, `$\varepsilon_0(X')={}$`, `\deleted{côtés du}` under `\inserted{sommets}`, and settled `\deleted{\sigma}` / `\varepsilon_0(X'')`.

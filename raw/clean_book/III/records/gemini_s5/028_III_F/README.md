@@ -1,0 +1,22 @@
+# Phase C Book III Full-Read Return — `028_III_F`
+
+- **Scope**: 12 single-read pages in cote `146`: scans `041, 043, 044, 045, 046, 047, 048, 049, 066, 067, 068, 069` (509 FR lines total).
+- **Method**: Every page sliced into 4 overlapping horizontal strips (plus 180-degree / slanted rotated crops where needed) and read line by line against `base_pages/{fr,en}/146/`. Every ink discrepancy verified on an enlarged closeup JPEG (<=700px max side) in `out/closeups/`.
+- **Summary**:
+  - Pages read: `12 / 12`
+  - Pages verified unchanged: `2` (`146/041`, `146/069` — printed/typed administrative versos)
+  - Pages changed (FR and EN, 1:1 matched): `10` (`146/043, 044, 045, 046, 047, 048, 049, 066, 067, 068`)
+  - `EXTRA.tsv` rows: `77` (with 77 verified closeups `EXTRA-III-C028001.jpg`..`EXTRA-III-C028077.jpg`)
+  - `READING_FLAGS.tsv` rows: `8` (all `his slip`, preserved faithfully in ink)
+- **Top mathematical and diplomatic catches**:
+  - `146/044` L32 & L34: `impliquant un iso canonique` -> `implique un iso correspondant`; `indifféremment` -> `indiciellement`.
+  - `146/045` L32–34: removed ungrounded words (`qui fixe`, `des vecteurs positifs`, `point`, duplicated `d'ordre 2`) from diagonally struck marginal block.
+  - `146/046` L44 & L46: `on a \unsure{équivalemment|équiv.}` -> `ou ce qui revient au $=$`; `à isom \unsure{non} can. près` -> `à isom. can. près` (reversing a spurious negation caused by crossing main-text `par`).
+  - `146/049` L24: `des quotients` -> `espaces quotients`; L44–45 margin corrected (`à vérifier ... par \omega ... donnée ... ?\ldots`).
+  - `146/066` L6: `\deleted{\mathbb Z/3\mathbb Z}` -> `\overtyped{\mathbb Z/3\mathbb Z}{\mathfrak S_3}` (live group matching index 20).
+  - `146/067` L13 & L33: `\deleted{-1}` -> `\overtyped{\infty}{-1}` (live `-1`); `\unsure{\beta|3}` -> `\infty`; restored arrowheads across L3, L7, L24, L26, L64, L67.
+  - `146/068` L28, L50, L54: `courbe régulière` -> `courbe singulière` (sign reversal); `\deleted{\widehat M_{0,4}}` and `\deleted{\widehat M_{0,3}}` -> live `\overtyped{\widehat{\mathcal X}}{\widehat M}_{0,4}` and `_{0,3}`.
+- **Codicological / dating notes from recycled versos**:
+  - `146/041` (archivist pencil `40`): upside-down typed CNU section 17 administrative list (redacted in base).
+  - `146/066` (archivist pencil `65`): upside-down typed thesis defense announcement for Pierre Beyries, dated `31 Mai 1979` (USTL Montpellier).
+  - `146/069` (archivist pencil `68`): upside-down typed USTL letter from L. Thaler to Micali dated `16 FEVR. 1979`.

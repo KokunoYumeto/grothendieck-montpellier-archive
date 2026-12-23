@@ -1,0 +1,31 @@
+# Open Decisions — `032_III_F` (`146/101`–`146/125`)
+
+All 12 pages in `032_III_F` (`146/101`, `146/103`–`146/104`, `146/106`–`146/112`, `146/124`–`146/125`) were read line by line against 4 overlapping full-resolution strips, with tight enlarged closeups inspected for all candidate discrepancies and every existing `\unsure` / `\illegible` mark.
+
+## Remaining open `\unsure` / `\illegible` marks (confirmed genuinely ambiguous in ink)
+
+1. **`146/103` L2** (`\deleted{\unsure{prennent}}`): Struck verb after `$P_{G,C},$` starts with a `p`/`q`-like descender and is heavily crossed horizontally across its first half; letters remain genuinely uncertain.
+2. **`146/103` L4** (`\deleted{\unsure{R}}`): Cancelled initial letter before `\mathcal{T}_{G,\vec a}` has a heavily blackened upper-left blob over an `R`-like outline; kept open.
+3. **`146/104` L4** (`\mathbb{G}_m^{A'\deleted{\unsure{C}}}`): Struck exponent after `A'` in the cancelled top diagram is densely blotted; kept open.
+4. **`146/104` L45** (`\illegible{checked: point isolé et crochet repassé, peut-être un point d'interrogation}`): Detached dot and retraced hook after `P_G\simeq P_{G,A}` remain indecipherable; kept as checked illegible.
+5. **`146/106` L6** (`\deleted{\unsure{$\widetilde x$}}`, `\deleted{\unsure{\mathrm{sing}}}`, `\deleted{\unsure{donc}}`, `(on \unsure{l'appellera|l'appeller.})`): The three struck tokens are densely cancelled/blotted; in `l'appellera`, the initial `on l'` is settled (`EXTRA-III-C032019`), while the final dot after `r` remains open between `a` and an abbreviation point.
+6. **`146/106` L8** (`X_1^{\deleted{\unsure{\circ}}}`): Solid blackened-out superscript mark with a tiny pinhole above `1` is clearly a cancelled superscript (likely `\circ`), not a live `\bullet`; exact cancelled sign kept open.
+7. **`146/106` L10** (`\deleted{en dehors de $X_1\cap\mathrm{Sing}(\widetilde X)$,}`): Checked; the struck text is clear, with small vertical bracketing ticks at both ends of the cancellation.
+8. **`146/107` L6** (`\unsure{e|c}` after `\partial_{\widetilde x}X`, and `marques \unsure{par|pris} par`): Detached tiny `e`-like loop after `\partial_{\widetilde x}X` (perhaps an aborted `est`) stays open; the extra `p`-initial flat word between `marques` and `par` is clearly present in ink (`EXTRA-III-C032022`) and kept open between `par` (dittography) and `pris`.
+9. **`146/107` L8** (`\deleted{\unsure{ensembles}}`): Struck word under `deux pts` has its final letter(s) overlapped by the `p` of `pts`; kept open.
+10. **`146/107` L16** (`\deleted{\illegible{checked: mot court barré avant cercle}}`): Short 3–4 letter struck word between `au` and `cercle` in the right margin (`EXTRA-III-C032026`) is too heavily crossed to read reliably; recorded as checked illegible.
+11. **`146/108` L2, L6, L7, L9, L11** (`P_{\unsure{\mathcal X|C,X}}`, `\deleted{$\unsure{M_G}$}`, margin `\deleted{$\unsure{P_{G,C}}$ \unsure{sur} $M_G$}`, `\deleted{\illegible{checked: mot couvert avant X prime}}`, `\deleted{$\unsure{\partial_a}$}`, `M_G\deleted{_{\unsure{G'}}}` + `\deleted{\illegible{...} $M_{G,e}$}`): All confirmed genuinely overwritten, blotted, or densely hatched on 3–4x closeups.
+12. **`146/109` L2, L16, L23** (`\deleted{\illegible{checked: petit groupe couvert avant prendre}}`, `\deleted{\unsure{$X'$ aux}}`, `\deleted{\unsure{soit qui} l'image inverse}`, `$\mathbb{U}_{\unsure{P_B|B}}^B$`, `M_G^{C\deleted{\unsure{\sim}}}`): Overwritten/blotted segments confirmed genuinely uncertain (`EXTRA-III-C032039`, `041`, `042`).
+13. **`146/110` L12** (`\deleted{\unsure{t}}`, `\deleted{$\unsure{T_G}$ est}`): Heavily cancelled fragments before `\mathbb U^B$-torseur` and `est can. isom.`; kept open.
+14. **`146/111` L15** (`$M_G\deleted{\unsure{,}}$`): Small blackened-out mark after `M_G` before `(` is clearly not subscript `2` (`EXTRA-III-C032055`), likely a cancelled comma or prime; exact cancelled mark kept open.
+15. **`146/112` L4, L8** (`\deleted{(\unsure{ou le} \unsure{front}}`, `\deleted{$\unsure{B}$}`): Both struck spans remain obscured under horizontal cancellation strokes; kept open.
+16. **`146/124` L26, L39** (`\unsure{définissons|définirons}`, `\unsure{génératrices|générateurs}`): At L26 the word after `\omega_Q,` has a heavily overwritten second letter and lacks a visible `f` descender (kept open without guessing); at L39 the compressed ending after `générat-` stays open with feminine `génératrices` first.
+17. **`146/125` L2, L6, L22, L44** (`\deleted{\illegible{checked: petit mot couvert avant Y}}`, struck lines at L6, sphere label `\unsure{j|i}`, `\unsure{\deleted{\mathbb Z}|2}\mu_3`): Confirmed genuinely blotted or ambiguous on tight closeups.
+
+## Hand and codicological notes
+
+- **Footed digit `1` (`146/101` vs `146/106`, `110`, `112`):** Grothendieck's `1` throughout cote `146` carries a pronounced slanted left serif and a long horizontal base bar (`X_1` on `146/106`, `]0,1]` on `146/110`, `0 ou 1` on `146/112`). This confirms the pencil cover annotation `(21 p)` on `146/101` (`146/101` confirmed unchanged).
+- **Systematic `\mu_{\vec C}` -> `m_C` revision (`146/110`–`146/112`):** On `146/110` L20 he wrote `\mu_{\vec C}` and overwrote `\mu` with `m` after adding the margin remark that `]0,1]^C` is preferable; on `146/111` L5, L10, L11 he overwrote `\mu` with `m` and scratched out the vector arrow over `C` (leaving L13 `\mu_{\vec C}` unupdated — logged as `his slip`); on `146/111` L18–19 and `146/112` L2 he overwrote `\mu` with `m` in `\overtyped{\mu}{m}_C`.
+- **Systematic `hom` -> `morphisme` correction (`146/108` L9, `146/111` L3, L13):** At all three places Grothendieck cancelled `hom` (changing `l'`/`L'` to `le`/`Le` by writing `e` beneath the apostrophe on `146/108` L9 and `146/111` L13) in favor of `morphisme` (of topoi).
+- **Vertical `\simeq` in diagrams (`146/104` L11, `146/108` L17, `146/110` L14):** All five vertical isomorphism symbols have one wavy stroke and one straight bar (`\rotatebox{90}{$\simeq$}` or `\rotatebox{-90}{$\simeq$}`), not plain `=`.
+- **Unmodified ink slips:** Eighteen clear mathematical, notational, or grammatical slips in Grothendieck's own ink are preserved verbatim in the transcription and recorded in `READING_FLAGS.tsv`.

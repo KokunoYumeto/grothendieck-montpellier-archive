@@ -1,0 +1,9 @@
+# Open Decisions — Packet `016_III_F` (`144/71`–`144/97`)
+
+1. **`144_scan076.tex` L2 (`EXTRA-III-C016024`)**: Between `sont pairs,` and `en plus`, a short struck-out word appears to read `les` (`\deleted{les}`, `medium` confidence).
+2. **`144_scan092.tex` L31 (`EXTRA-III-C016029`)**: The struck-out superscript on `\rho_\infty` reads `-1` (`\rho_\infty^{\deleted{-1}}`, `medium` confidence).
+3. **`144_scan093.tex` L3**: Left `\deleted{Pour \unsure{cela}}` unchanged because the second word under the horizontal strike is genuinely ambiguous in ink (possible tall `t` stroke).
+4. **`144_scan093.tex` L66 (`EXTRA-III-C016038`)**: Resolved the main body of the struck line as `s'obtient en associant à tt` (replacing the misread `$N$ ... on associe à $N$`); the short single word between `qui` and `s'obtient` remains obliterated under the strike (`\illegible{checked: court mot biffé}`).
+5. **`144_scan095.tex` L2**: Left `\deleted{\mspage{\unsure{24}}}` unchanged; the top-center page number is heavily scribbled over and unreadable from ink alone, though `24` is contextually expected between `23` (`144/94`) and `24` (`144/96`).
+6. **`144_scan097.tex` L34 (`EXTRA-III-C016051`)**: Removed the three uninked diameters `(A)--(Ap) (B)--(Bp) (C)--(Cp)` from the TikZ Star-of-David hexagon figure by replacing line 34 with a comment line (`% (pas de diamètres à l'encre)` / `% (no diameters in ink)`) to preserve exact 1:1 line numbering.
+7. **Preserved author ink slips (5 rows in `READING_FLAGS.tsv`)**: `standart` (`144/73` L36), `des élément` (`144/74` L2), uncancelled false-start `f` (`144/92` L34), missing article after `\deleted{la sphère}` (`144/95` L5), and mathematical slip `pour $n=6$` for `$2n=6$` / `$n=3$` (`144/97` L21) are all preserved verbatim in ink and logged in `READING_FLAGS.tsv`.
