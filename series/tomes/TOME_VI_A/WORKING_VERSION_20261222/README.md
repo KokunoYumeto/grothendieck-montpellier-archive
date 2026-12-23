@@ -1,30 +1,36 @@
 # Book VI.A · ∞-groupoids, test categories, and homotopy types over a ring, after Grothendieck's *Pursuing Stacks* (draft)
 
-[Text · 946 pages](TOME.pdf) · [Series index](../../../INDEX.md#the-tomes)
+[Text · 945 pages](TOME.pdf) · [Series index](../../../INDEX.md#the-tomes)
 
-> **Draft of 23 December 2026, tenth state, unfinished.** This text takes up the questions that we have found in the manuscripts of this book, but it has
-> not been proofread as a whole, and some proofs have been read only once (see below). It is not on Hexagon. It replaces the [ninth state](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/tree/385e56da8c4012e753c3b65b6534973822b49d18/series/tomes/TOME_VI_A/WORKING_VERSION_20261222) of the
+> **Draft of 23 December 2026, eleventh state, unfinished.** This text takes up the questions that we have found in the manuscripts of this book. Some
+> proofs have been read only once (see below). It is not on Hexagon. It replaces the [tenth state](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/tree/4b66895b0efa0320cc02ca82996aa14f12d669f9/series/tomes/TOME_VI_A/WORKING_VERSION_20261222) of the
 > same day; the [first state](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/tree/9b43d18f6e769a8530845dee0e0e6a63f601c675/series/tomes/TOME_VI_A/WORKING_VERSION_20261222) had several statements that were wrong or were given without their sources.
 
 *The Pursuit of Stacks*, Book VI, Tome A. Twenty-three chapters, with proofs, on *Pursuing Stacks* and the notes around it: the ∞-groupoids of the letter to Quillen and the homotopy hypothesis for every coherator, the letters to Breen, test categories and modelizers, contractibility, basic localizers, asphericity, abelianization and linearization, homotopy types over a ring, finite models, and the first axioms for derivators; before them the earlier notes on adjoint functors, gluing, fibered categories, kinds of structure, accessible categories and topoi, on conversations with Quillen and on Gr-categories. The survey of Book VI of
 4 December 2026 stays in [its own folder](../../../first_versions/VI_The_Pursuit_of_Stacks/VI_STACKS_FINAL_20261204T1615Z/). Tome B of the same book is
 about the later manuscript on derivators.
 
-## What is new in the tenth state
+## What is new in the eleventh state
 
-- **Chapter 19, on linearization, is written again in plainer language.** It is half as long as before. The main results are the same, and many proofs are new and shorter. The chapter is about the question of cote 134-8: do the presheaves of modules on a test category describe the complexes in non-negative degrees, and which axioms are needed for this?
-- **New statements in this chapter.**
-  - A homology theory of this kind can be computed by an integrator, a functor to complexes that has a right adjoint. The right adjoint gives the inverse equivalence, for every choice of the integrator, if and only if every object has a monomorphism to an object without homology that is split in each component (Proposition 19.60).
-  - The equivalence holds if the derived functors of countable direct sums vanish in high degrees (Theorem 19.40, case (iii)).
-  - The equivalence of the ∞-categories follows from that of the homotopy categories, without a condition on direct sums (Theorem 19.50).
-- **Left out.** Some further results on integrators stand only in [hexagon:2612.00482](https://hexagonmath.org/2612.00482) and are cited there.
-- **Correction to the ninth state.** A result of Hubert on Quillen equivalences was cited without its hypothesis: the integrator has to be free.
+- **The text outside the proofs has been read through as a whole,** except for the three parts named below, and corrected at many places.
+- **Two new statements in Chapter 19, on linearization.** The chapter asks whether the presheaves of modules on a test category, and other abelian categories with a tensor product, describe the complexes in non-negative degrees.
+  - Grothendieck's four assumptions on scan 48 of cote 134-8 are not sufficient in general. They are sufficient if tensoring with the constant objects is exact (Proposition 19.29, Corollary 19.41).
+  - If the tensor product commutes with colimits, the constant objects can have the wrong homology only in degrees at least 3, and degree 3 occurs (Proposition 19.28, Theorem 19.18).
+- **An answer to a question of Argudín-Monroy.** In an abelian category with direct sums, Ext² from a direct sum need not embed in the product of the groups Ext² from its summands (Remark 19.31).
+- **Added in Chapter 20.** All monomorphisms of Joyal's category Θ together form a weak test category.
+- **Taken out.** Two notes on other subjects at the end of Chapter 8. The pages of the manuscripts on which they were based are treated in the revised versions of Tome I.A, which is in preparation, and of [Tome II.A](../../TOME_II_A/).
+- **Corrections to the tenth state.**
+  - Chapter 10, Section 10.8: Grothendieck's condition in the margin of scan 26 of cote 135 was given in a wrong form.
+  - Chapter 11, Theorem 11.31: a lemma of Ara that is used in the proof has a gap; the text now says how one closes it.
+  - Chapter 18, Section 18.2: linear maps on a completed algebra of divided powers have to be continuous for the product topology. The condition that was given is weaker.
+  - Chapter 19, Example 19.48: direct sums are exact in the opposite of the category of vector spaces; the filtered colimits are not.
+  - Chapter 12, table, scan 41: it is now said when the Azumaya algebras form a 2-stack.
 
-The proofs of the following parts have so far been read only in the session in which they were written: Chapter 7, most proofs of Chapter 19 in their present form, Propositions 9.22, 14.42, 17.38, 18.1(d) and 21.23(a), (b), Theorem 17.33(a), Counterexample 21.24, and Sections 12.10 and 23.6. Chapters 9, 10 and 20 and Section 15.8 have now been checked in a second session, and so have the proofs of Theorems 13.9 and 10.41.
+The proofs of Chapter 7 and of Sections 12.10 and 23.6 have so far been read only in the session in which they were written. All other proofs have been checked in a second session, or by another model.
 
-What was new in the earlier states is listed in the READMEs of the [second](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/384469c435c01ca350cf159aa542304aa9b3a26f/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md), the [third](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/b76e1f6b7583d85e5afe3c7d7aa3859b0af95199/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md), the [fourth](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/f328786a756513281b0b7bde49fd8c6d8b7ffc36/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md), the [fifth](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/db51c25b454e69a4e51db942c1a73f8dad966b24/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md), the [sixth](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/995caf4c34480f46f67206ecb869867c5b92be6a/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md), the [seventh](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/c704c29ca52d17eaff6616bbf46b42e6ebdc77c4/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md), the [eighth](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/9bec0d680d6c4c227661f383f072c8100ea693ba/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md) and the [ninth state](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/385e56da8c4012e753c3b65b6534973822b49d18/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md).
+What was new in the earlier states is listed in the READMEs of the [second](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/384469c435c01ca350cf159aa542304aa9b3a26f/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md), the [third](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/b76e1f6b7583d85e5afe3c7d7aa3859b0af95199/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md), the [fourth](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/f328786a756513281b0b7bde49fd8c6d8b7ffc36/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md), the [fifth](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/db51c25b454e69a4e51db942c1a73f8dad966b24/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md), the [sixth](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/995caf4c34480f46f67206ecb869867c5b92be6a/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md), the [seventh](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/c704c29ca52d17eaff6616bbf46b42e6ebdc77c4/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md), the [eighth](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/9bec0d680d6c4c227661f383f072c8100ea693ba/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md), the [ninth](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/385e56da8c4012e753c3b65b6534973822b49d18/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md) and the [tenth state](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/4b66895b0efa0320cc02ca82996aa14f12d669f9/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/README.md).
 
-Next come a second reading of the parts named above and a proofreading of the whole book.
+Next comes a second reading of the three parts named above.
 
 ## Reading and attribution
 
