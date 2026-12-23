@@ -1,12 +1,12 @@
 # Book II.B · Cycles and the standard conjectures: draft of 23 December 2026
 
-[Text · 1,462 pages](TOME.pdf) · [Version 3 on Hexagon: 2612.02985v3](https://hexagonmath.org/2612.02985) · [Series index](../../../INDEX.md#the-tomes)
+[Text · 1,464 pages](TOME.pdf) · [Version 3 on Hexagon: 2612.02985v3](https://hexagonmath.org/2612.02985) · [Series index](../../../INDEX.md#the-tomes)
 
 *The Climb to the Motives*, Book II, Tome B. Twenty-three chapters and Appendix A (*Reused affine chamber material*), with complete proofs, on cycles and correspondences, algebraic equivalence, point classes and diagonal relations, Lefschetz strings, Picard–Albanese duality, Jacobian indices, divisor Tate tests over a finite field, pencil axes, ample variation and the standard conjectures, height pairings, and local Chow and Picard groups. Chapters 24–35 of the plan remain to be written.
 
 **This is a draft of 23 December 2026, newer than version 3 of the Hexagon deposit [hexagon:2612.02985v3](https://hexagonmath.org/2612.02985), which stays as it is there; the text of version 3 is in [WORKING_VERSION_20261216](../WORKING_VERSION_20261216/). The draft is not on Hexagon. It is unfinished, and no human has checked the new proofs.**
 
-This state of the draft (built at 04:45 UTC) replaces the one published here at 04:13 UTC the same day; what it adds is in the last four items of the list below.
+This state of the draft (built at 05:10 UTC) replaces those published here at 04:13 and 05:06 UTC the same day. The state of 05:06 UTC added the last four items of the list below; this one adds the fourteen points of their second reading.
 
 ## What is new since version 3
 
@@ -20,10 +20,11 @@ This state of the draft (built at 04:45 UTC) replaces the one published here at 
 - **Literature.** The bibliography of every chapter except Chapter 12 now takes in the results of 2025 and 2026: 671 works instead of 587.
 - **Credits at the place.** Theorems of others, and results of eleven earlier papers of ours, are credited where they are used.
 - **Grothendieck's statements** are given to Grothendieck, with the folder and page of the manuscript; the compilation in which they are transcribed is cited neutrally, as its author asked on 20 December 2026.
+- **Second reading.** The fourteen points of the second reading of these changes are in: among them the credits to Engel, de Gaay Fortman and Schreieder and to Voisin in Section 9.3 (universal cycles and Jacobian summands), to Bhatt and de Jong in Chapter 18 (local Chow and Picard groups), the hypotheses of two statements on the page *New findings*, and the journal data of fifteen works, each compared with Crossref.
 
 ## How far it is read
 
-Sections 10.15, 3.20 and 14.2 have had a second reading by Claude Opus 5.6 (Anthropic): Section 10.15 at effort max, Sections 3.20 and 14.2, with the statements that rest on Section 14.2, at effort high. Chapter 12 in its new form has no second reader yet, and neither have the passages added in this state (the page *New findings*, the literature and the credits); a second reading of them is under way, and a further state follows when its points are in. No human has checked the new proofs, and none of them is formalized.
+Sections 10.15, 3.20 and 14.2 have had a second reading by Claude Opus 5.6 (Anthropic): Section 10.15 at effort max, Sections 3.20 and 14.2, with the statements that rest on Section 14.2, at effort high. The other changes of 23 December (the page *New findings*, the literature and the credits) have had a second reading by Claude Opus 5.6 at effort high, and its fourteen points are in. Chapter 12 in its new form and the last pass on the wording of the citations of one compilation have no second reader yet. No human has checked the new proofs, and none of them is formalized.
 
 ## Reading and attribution
 
@@ -33,4 +34,4 @@ Our mathematical text is dedicated to the public domain under CC0 1.0. What Sect
 
 ## Sources and checks
 
-The master file is [TOME.tex](TOME.tex) together with `tome_part01.tex`, `TOME_references.bib`, `series.sty`, `hislayer.sty`, `resultslinks.sty`, `seriesnat.bst` and `LICENSE-Apache-2.0.txt`. `TOME.pdf` (1,462 pages) was compiled from these files with MiKTeX pdfLaTeX and BibTeX without shell escape: no undefined reference or citation, no missing character, one line overfull by 1.03 pt.
+The master file is [TOME.tex](TOME.tex) together with `tome_part01.tex`, `TOME_references.bib`, `series.sty`, `hislayer.sty`, `resultslinks.sty`, `seriesnat.bst` and `LICENSE-Apache-2.0.txt`. `TOME.pdf` (1,464 pages) was compiled from these files with MiKTeX pdfLaTeX and BibTeX without shell escape: no undefined reference or citation, no missing character, one line overfull by 1.03 pt.
