@@ -1,0 +1,16 @@
+# Open Decisions — Task 114_VI_F (cote 134-6, scans 105–116)
+
+1. **English-written typescript mirroring between `pages/fr/` and `pages/en/`:**
+   - *Case:* All 12 pages (`134-6_scan105.tex` to `134-6_scan116.tex`, *Pursuing Stacks* typescript pp. 422–433) were written by Grothendieck in English; the base `fr/` and `en/` files are byte-identical.
+   - *Options:* (a) Mirror Grothendieck's diplomatic English verbatim in both `pages/fr/` and `pages/en/`, writing French editorial descriptions inside `\illegible{checked: ...}` in `pages/fr/` and English equivalents in `pages/en/`; or (b) keep English editorial notes in both.
+   - *Decision:* Applied option (a) across all 24 settled `\illegible{checked: ...}` entries (`EXTRA-VI-C114001`, `EXTRA-VI-C114014`, `EXTRA-VI-C114017`, `EXTRA-VI-C114020`, `EXTRA-VI-C114025`, `EXTRA-VI-C114035`, `EXTRA-VI-C114036`, `EXTRA-VI-C114042`, `EXTRA-VI-C114046`, `EXTRA-VI-C114056`, `EXTRA-VI-C114065`, `EXTRA-VI-C114067`, `EXTRA-VI-C114068`, `EXTRA-VI-C114071`, `EXTRA-VI-C114093`, `EXTRA-VI-C114101`, `EXTRA-VI-C114102`, `EXTRA-VI-C114103`, `EXTRA-VI-C114135`, `EXTRA-VI-C114136`, `EXTRA-VI-C114138`, `EXTRA-VI-C114142`, `EXTRA-VI-C114144`, `EXTRA-VI-C114149`), ensuring French editorial language in `pages/fr/` and English editorial language in `pages/en/` with zero raw `^` or `_` outside math mode.
+
+2. **Mechanical key bounce and ribbon crowding vs. genuine overtypes:**
+   - *Case:* Several characters show vertical key-bounce double strikes of the same letter (e.g. `These` on scan 106 L12, `More` on scan 107 L50, `The` on scan 108 L18, `The` on scan 113 L7) or carriage-advance crowding (`remembered` on scan 115 L40), whereas genuine overtypes show a distinct underlying glyph (e.g. `\overtyped{le}{ri}ght` on scan 105 L10, `\overtyped{less}{till}` on scan 109 L25, `\overtyped{like}{\handwritten{have}}` on scan 109 L35, `\overtyped{can}{\handwritten{may}}` on scan 116 L17).
+   - *Decision:* Removed false overtype/handwritten tags caused by vertical key bounce (`scan107` L50 `More`, `scan108` L18 `The`, `scan113` L7 `The`), did not fabricate overtypes for carriage crowding (`scan115` L40 `remembered`) or ink drops filling `o` (`scan109` L16 `Ronnie`, `scan116` L39 `Comments`), and recorded every visually confirmed distinct-character overtype.
+
+3. **Remaining ambiguities retained as `\unsure{a|b}` or settled `\illegible{checked: ...}`:**
+   - **Remaining `\unsure` (1 item across 12 pages; 38 of 39 base `\unsure` resolved):**
+     - `134-6_scan105.tex` L27 (`EXTRA-VI-C114012`): `(75 a'))\unsure{\handwritten{;}|\xout{.}}` — pen-altered punctuation right on the clipped right scan margin before the lowercase interlinear insertion `they are valid...`; cannot distinguish semicolon from struck period without the missing edge pixels.
+   - **Settled `\illegible{checked: ...}` (24 items):**
+     - All 7 base bare `\illegible{1}` tokens were inspected on tight closeups: 4 were decoded (`scan106` L31 `\deleted{\xout{``abeli}}`, `scan107` L52 `\deleted{(107)}`, `scan111` L28 `k-M`/`od)` and `,`), and 3 were settled as `\illegible{checked: ...}` (`scan107` L53 `D\illegible{checked: ...}`, `scan110` L31, `scan111` L15). Additional obliterated marks/subscripts discovered during full line-by-line inspection were settled with `\illegible{checked: ...}` rather than guessing.

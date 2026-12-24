@@ -1,0 +1,31 @@
+# Task 109_VI_F — Book VI Full-Read Verification (cote 134-6, scans 45–56)
+
+## Summary
+- **Scope:** 12 pages (`134-6_scan045.tex` through `134-6_scan056.tex`, *Pursuing Stacks* typescript pp. 362–373, 537 lines).
+- **Method:** Each full-resolution scan was sliced into 4 overlapping horizontal strips and read line by line against the diplomatic LaTeX transcription. Every discrepancy, doubt mark, cancellation, overtype, insertion, underline boundary, and symbol detail was checked on an enlarged tight closeup (`<= 700` px on its longest side) saved to `out/closeups/`.
+- **Totals:**
+  - Pages read: **12 / 12** (all 12 pages modified in both `out/pages/fr/134-6/` and `out/pages/en/134-6/`, preserving exact 1:1 line counts and 0 remaining `\unsure`).
+  - `EXTRA.tsv` rows: **122** (`high`: 120, `medium`: 2, `low`: 0).
+  - `CHANGES_FR.tsv` rows: **122**; `CHANGES_EN.tsv` rows: **122**.
+  - `READING_FLAGS.tsv` rows: **31** (all `his slip`, faithful to plain ink).
+  - `CHECK_EVENTS.tsv` rows: **12**.
+
+## Per-Page Breakdown
+
+| Page | Scan | MS p. | EXTRA count & IDs | READING_FLAGS lines |
+|---|---:|---:|---|---|
+| `134-6_scan045.tex` | 45 | 362 | 5 (EXTRA-VI-C109001, EXTRA-VI-C109002, EXTRA-VI-C109003, EXTRA-VI-C109004, EXTRA-VI-C109005) | 3 (L14, L37, L44) |
+| `134-6_scan046.tex` | 46 | 363 | 13 (EXTRA-VI-C109006, EXTRA-VI-C109007, EXTRA-VI-C109008, EXTRA-VI-C109009, EXTRA-VI-C109010, EXTRA-VI-C109011, EXTRA-VI-C109012, EXTRA-VI-C109013, EXTRA-VI-C109014, EXTRA-VI-C109015, EXTRA-VI-C109016, EXTRA-VI-C109017, EXTRA-VI-C109018) | 5 (L9, L12, L17, L34, L37) |
+| `134-6_scan047.tex` | 47 | 364 | 10 (EXTRA-VI-C109019, EXTRA-VI-C109020, EXTRA-VI-C109021, EXTRA-VI-C109022, EXTRA-VI-C109023, EXTRA-VI-C109024, EXTRA-VI-C109025, EXTRA-VI-C109026, EXTRA-VI-C109027, EXTRA-VI-C109028) | 0 (none) |
+| `134-6_scan048.tex` | 48 | 365 | 9 (EXTRA-VI-C109029, EXTRA-VI-C109030, EXTRA-VI-C109031, EXTRA-VI-C109032, EXTRA-VI-C109033, EXTRA-VI-C109034, EXTRA-VI-C109035, EXTRA-VI-C109036, EXTRA-VI-C109037) | 5 (L10, L26, L28, L42, L42) |
+| `134-6_scan049.tex` | 49 | 366 | 10 (EXTRA-VI-C109038, EXTRA-VI-C109039, EXTRA-VI-C109040, EXTRA-VI-C109041, EXTRA-VI-C109042, EXTRA-VI-C109043, EXTRA-VI-C109044, EXTRA-VI-C109045, EXTRA-VI-C109046, EXTRA-VI-C109047) | 0 (none) |
+| `134-6_scan050.tex` | 50 | 367 | 9 (EXTRA-VI-C109048, EXTRA-VI-C109049, EXTRA-VI-C109050, EXTRA-VI-C109051, EXTRA-VI-C109052, EXTRA-VI-C109053, EXTRA-VI-C109054, EXTRA-VI-C109055, EXTRA-VI-C109056) | 1 (L29) |
+| `134-6_scan051.tex` | 51 | 368 | 12 (EXTRA-VI-C109057, EXTRA-VI-C109058, EXTRA-VI-C109059, EXTRA-VI-C109060, EXTRA-VI-C109061, EXTRA-VI-C109062, EXTRA-VI-C109063, EXTRA-VI-C109064, EXTRA-VI-C109065, EXTRA-VI-C109066, EXTRA-VI-C109067, EXTRA-VI-C109068) | 3 (L9, L31, L38) |
+| `134-6_scan052.tex` | 52 | 369 | 11 (EXTRA-VI-C109069, EXTRA-VI-C109070, EXTRA-VI-C109071, EXTRA-VI-C109072, EXTRA-VI-C109073, EXTRA-VI-C109074, EXTRA-VI-C109075, EXTRA-VI-C109076, EXTRA-VI-C109077, EXTRA-VI-C109078, EXTRA-VI-C109079) | 3 (L29, L37, L38) |
+| `134-6_scan053.tex` | 53 | 370 | 15 (EXTRA-VI-C109080, EXTRA-VI-C109081, EXTRA-VI-C109082, EXTRA-VI-C109083, EXTRA-VI-C109084, EXTRA-VI-C109085, EXTRA-VI-C109086, EXTRA-VI-C109087, EXTRA-VI-C109088, EXTRA-VI-C109089, EXTRA-VI-C109090, EXTRA-VI-C109091, EXTRA-VI-C109092, EXTRA-VI-C109093, EXTRA-VI-C109094) | 3 (L12, L16, L41) |
+| `134-6_scan054.tex` | 54 | 371 | 9 (EXTRA-VI-C109095, EXTRA-VI-C109096, EXTRA-VI-C109097, EXTRA-VI-C109098, EXTRA-VI-C109099, EXTRA-VI-C109100, EXTRA-VI-C109101, EXTRA-VI-C109102, EXTRA-VI-C109103) | 5 (L20, L24, L27, L32, L40) |
+| `134-6_scan055.tex` | 55 | 372 | 9 (EXTRA-VI-C109104, EXTRA-VI-C109105, EXTRA-VI-C109106, EXTRA-VI-C109107, EXTRA-VI-C109108, EXTRA-VI-C109109, EXTRA-VI-C109110, EXTRA-VI-C109111, EXTRA-VI-C109112) | 2 (L20, L37) |
+| `134-6_scan056.tex` | 56 | 373 | 10 (EXTRA-VI-C109113, EXTRA-VI-C109114, EXTRA-VI-C109115, EXTRA-VI-C109116, EXTRA-VI-C109117, EXTRA-VI-C109118, EXTRA-VI-C109119, EXTRA-VI-C109120, EXTRA-VI-C109121, EXTRA-VI-C109122) | 1 (L33) |
+
+## Codicological Note
+All 12 leaves (`134-6/45`–`56`, manuscript pages `362`–`373`, lower-left folio numbers `44`–`55`) are consecutive *Pursuing Stacks* typescript sheets with continuous sentence joins across every page boundary (section 99 end through section 100 Remarks 1–2, dated `17.6.` on MS p. 367).
