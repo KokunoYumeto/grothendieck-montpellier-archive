@@ -107,6 +107,9 @@ qui reste.
 - **Second passage :** Claude Opus 5.5 (effort max), 15 à 18 scans par agent. Chaque ligne est lue contre des
   demi-scans et des agrandissements, et chaque modification est consignée avec sa justification et un degré de
   confiance.
+- **Seconde lecture des pages lues une seule fois :** Gemini 4 Neon (Google, effort extra high), depuis le
+  22 décembre 2026, ligne par ligne contre les scans en pleine résolution. Au 24 décembre : 242 pages du Livre III, les
+  148 du Livre IV et 720 sur 1 115 du Livre VI (`records/gemini_s5/` dans le dossier de chaque livre sous `raw/clean_book/`).
 - **Pages dactylographiées et imprimées :** Claude Opus 5.5 (effort high, Message Batches API) et GPT-6 Astra à son
   réglage de raisonnement maximal dans Codex web.
 
@@ -148,6 +151,9 @@ right to expect them. The method is built against each of them, and we measure w
 - **Handwriting, first pass:** GPT-6 Astra (ChatGPT Pro mode), one package of about 45 scans per conversation.
 - **Second pass:** Claude Opus 5.5 at effort max, 15–18 scans per agent. Every line is read against scan halves and
   enlarged crops, and every change is logged with its evidence and a confidence.
+- **Second reading of the pages read only once:** Gemini 4 Neon (Google) at extra high effort, since 22 December 2026,
+  line by line against the full-resolution scans. By 24 December: 242 pages of Book III, all 148 of Book IV and 720 of the
+  1,115 of Book VI (`records/gemini_s5/` in each book's folder under `raw/clean_book/`).
 - **Typed and printed pages:** Claude Opus 5.5 at effort high (Message Batches API), and GPT-6 Astra at its maximum
   reasoning setting in Codex web.
 
