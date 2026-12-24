@@ -1,0 +1,16 @@
+# Open decisions and codicological notes — 056_IV_F
+
+## Remaining open / retained doubtful ink
+1. **`72_scan072.tex` L5 (`EXTRA-IV-C056003`)**: In `(si centre à dist. finie, i.e. $\rho$ \unsure{inv.|irr.})`, the ink consists of a dotted `i`, a detached flat horizontal dash, a small curved stroke opening left, and a period. Visually the detached `i` + flat dash + curved stroke parallels his `i-n-v` in `invariante` (`72_scan107`), while mathematically `inv.` (invertible form) and `irr.` (irreducible representation) are both plausible depending on the notation of the following sheets. Marked open as `\unsure{inv.|irr.}` (`inv.` first) rather than leaving `inv.` unmarked.
+2. **`72_scan070.tex` L3 (redacted verso)**: The base transcription intentionally redacts the administrative Council minutes on the verso (`[Redacted: a private administrative document on the back of this sheet, not mathematics.]`). The redaction is preserved verbatim; only the printed top-right page number `5` (`\margin{\unsure{5|3}}` -> `\margin{5}`, `EXTRA-IV-C056002`) was resolved on an upright rotated closeup.
+
+## Codicological and dating notes
+- **Recycled U.S.T.L. Montpellier notices and minutes (May–July 1978)**: Six leaves are reused administrative sheets/versos from the Université des Sciences et Techniques du Languedoc, providing earliest paper dates of May–July 1978:
+  - `72_scan060` (rotated 90° CW on scan; archivist pencil `59`): thesis defense notice N° 4001, dated `26 Juin 1978` (defense `5 JUILLET 1978`). Confirmed clean.
+  - `72_scan062` (upside down on scan; archivist pencil `61`): thesis defense notice N° 4151, dated `1er Juillet 1978` (defense `12 JUILLET 1978`). Confirmed clean.
+  - `72_scan064` (upside down on scan; archivist pencil `63`): thesis defense notice n° 4172, dated `3 juillet 1978` (defense `Jeudi 6 juillet`). Confirmed clean.
+  - `72_scan066` (rotated 90° CCW on scan; archivist pencil `65`): *Conseil de l'Université*, *Recueil n° 16*, dated `MAI 1978`, bearing the typed mailing label addressed to `MR LE PROFESSEUR GROTHENDIECK A. / MATHEMATIQUES 5`. Confirmed clean.
+  - `72_scan068` (upright on scan; archivist pencil `67`): notice N° 4060, dated `28 Juin 1978` (defense `29 JUIN 1978`). Confirmed clean (`N\textdegree\ :4060` space after colon left as minor spacing detail without EXTRA churn).
+  - `72_scan070` (rotated 90° CW on scan; torn right edge; archivist pencil `69`): page `5` of *Recueil n° 16* (redacted administrative minutes preserved).
+- **Archivist pencil foliation numbers**: Bottom-left thin pencil foliation numbers appear on all 12 sheets (`55, 59, 61, 63, 65, 67, 69, 71, 78, 83, 95, 106`). Three pages (`72_scan084`, `096`, `107`) encode them as `% archive sheet number: N`, eight pages (`72_scan056`, `060`, `062`, `064`, `066`, `068`, `072`, `079`) encode them as `\mspage{N}`, and `72_scan070` omits `69`. Per the macro-syntax non-churn rule, existing `\mspage{...}` lines were retained unchanged.
+- **Unmatched opening quotes (`72_scan084` L4)**: Grothendieck placed opening double quotation marks after `des`, wrote `hyperpolyèdres.`, cancelled the prefix `hyper`, and left the opening quote unclosed; logged as `his slip` in `READING_FLAGS.tsv`.
