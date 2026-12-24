@@ -1,0 +1,66 @@
+# Open Decisions — Task 132_VI_F (cote 157-2, scans 3–6, 53–60)
+
+1. **French diplomatic transcription (`pages/fr/`) vs. English translation (`pages/en/`):**
+   - *Case:* All 12 pages of *Les Dérivateurs* (cote `157-2`) were handwritten by Grothendieck in French (with scan `55` containing only the cover title `HOT / VI`, identical in FR and EN).
+   - *Decision:* Transcribed Grothendieck's exact diplomatic French in `out/pages/fr/157-2/` and propagated every substantive scan-verified change faithfully into English in `out/pages/en/157-2/`. Three French-only orthography/gender fixes (`EXTRA-VI-C132008` `de =`, `EXTRA-VI-C132022` `une \deleted{suite}`, `EXTRA-VI-C132068` `duals`) leave the corresponding English prose unchanged (`77` `CHANGES_FR.tsv` rows vs. `74` `CHANGES_EN.tsv` rows). All 10 settled `\illegible{checked: ...}` descriptions are in French in `pages/fr/` and English in `pages/en/`.
+
+2. **Major substantive corrections discovered on the scans:**
+   - *Missed interlinear `pl.` and phantom `fil.` (`EXTRA-VI-C132012`, `157-2_scan003.tex` L39):* Base read `\inserted{système inductif \unsure{fil.}} avec foncteurs de transition fidèles,`. The closeup shows no `fil.` after `système inductif`; instead, a clear interlinear `pl.` with a caret directly precedes `fidèles` (`foncteurs de transition \inserted{pl.} fidèles`, i.e., *fully faithful* transition functors).
+   - *Ordered-category symbol misread as arrow (`EXTRA-VI-C132005`, `157-2_scan003.tex` L17):* Base read `$\{\alpha\}\leftarrow\{\beta\}$`. The closeup shows a thickened `<` over a horizontal base bar = `$\{\alpha\}\leq\{\beta\}$` (no rightward shaft), matching the preceding phrase *catégorie ordonnée*.
+   - *Reversed retraction indices (`EXTRA-VI-C132013`, `scan003` L44; `EXTRA-VI-C132014`, `scan004` L5):* Both places clearly read `$\underline{\rho}_{n,m}$` (narrow `n`, comma, wide `m`), matching `scan004` L6, L30, L39 and `scan006` L20, rather than base `$\underline{\rho}_{m,n}$`.
+   - *Misread interlinear adjective (`EXTRA-VI-C132034`, `157-2_scan005.tex` L22):* Base read `\inserted{espèces possibles}` above `\deleted{possibilités de les décrire}`. The closeup unambiguously reads `\inserted{espèces raisonnables}` (`r-a-i-s-o-n-n-a-b-l-e-s`, no `p` descender, clear `i`-dot and tall `b-l`), propagated to EN as `\inserted{reasonable kinds}`.
+   - *Missing subscript `n` on inserted direct limit (`EXTRA-VI-C132025`, `157-2_scan005.tex` L6) and omitted struck word (`EXTRA-VI-C132026`, `scan005` L8):* `\varinjlim_n\underline{\Phi}_n(X)` has a clear subscript `n` beneath the limit arrow, and `\inserted{ou ... simplement $\underline{\mathrm{Ch}}(X)$}` contains a struck short word between `ou` and `simplement`.
+   - *Uncancelled `$\mathbb Z_{/2}$`, undirected arrow `u_0`, and inverted vertical `$\in$` (`EXTRA-VI-C132037`, `C132039`, `C132044` on `157-2_scan006.tex` L3, L5, L22):* On L3, `$\mathbb Z_{/2}$` is clearly struck out by diagonal cancellation strokes (`\deleted{$\mathbb Z_{/2}$}`); on L5, `u_0` has a rightward half-arrowhead flick (`\arrow[r,"u_0"]`, not `dash`); on L22, the vertical membership arch between `$\mathbb{\Phi}$` and `$\mathrm{Pro\,Cat}$` opens *downward* toward `$\mathrm{Pro\,Cat}$` (`\rotatebox{-90}{$\in$}`, fixing base `\rotatebox{90}{$\in$}` which opened upward).
+   - *Misread `canonique\deleted{ment}` (`EXTRA-VI-C132045`, `157-2_scan053.tex` L4) and underlined `Hot` (`EXTRA-VI-C132046`, L9):* L4 begins `convai...` with no cancellation stroke, a `p`/`q` descender, and two crossed `t`s before `.`, ruling out base `\unsure{canonique}\deleted{\unsure{ment}}`; settled honestly as `\illegible{checked: 1 mot à fin surchargée}`. On L9, `$\underline{\mathrm{Hot}}$` is underlined following a densely scribbled short deletion.
+   - *Aborted `la \deleted{défi}` misread as "challenge" in EN (`EXTRA-VI-C132051`, `157-2_scan054.tex` L15):* Clearly feminine `la \deleted{défi}` (aborted *définition*, not masculine *le défi* "the challenge"), propagated in EN as `the \deleted{defi[nition]} weak equivalence criterion`.
+   - *False cancellations (`EXTRA-VI-C132021`, `scan004` L34; `EXTRA-VI-C132061`, `scan057` L17; `EXTRA-VI-C132064`, `scan058` L15):* On `scan004` L34, `le` has an untouched tall `l` loop preceded by fast `ou` (`ou le ``foncteur de dégénérescence''`); on `scan057` L17, the tiny baseline dot before `$W_{\mathbb D}$` is a pen rest, not `\deleted{\circ}`; on `scan058` L15, `avec` is cleanly uncancelled before `$X$ et $Y$`.
+   - *Axiom overwrite `L\overtyped{3}{2}bis` and underline extent (`EXTRA-VI-C132066`, `C132067` on `157-2_scan058.tex` L24, L27):* Inside the box on L24, bold flat-bottomed `2` is written directly over curved `3` (matching `L 2 bis` renamed from *P.S.* `L3'` on `scan057` L44); on L27, the underline ends beneath `moins` and does not cover `L1,L3,L4`.
+   - *`La flèche en cas` misread as `La flèche de \unsure{(*)|cas}` (`EXTRA-VI-C132076`, `157-2_scan060.tex` L21):* The 4x closeup shows unmistakable `en` (no `d` stem) followed by unbroken cursive `cas` (Grothendieck's slip for the French idiom *en cause*, "in question"), not `de (*)`.
+   - *Overwritten `Ch` over `\Phi` (`EXTRA-VI-C132017`, `C132020`, `C132024`, `C132027`, `C132029`, `C132030` on `scan004`–`scan005`):* Normalized all six occurrences where Grothendieck wrote bold `Ch` directly in place over cursive `\Phi` to `\underline{\overtyped{\Phi}{\mathrm{Ch}}}` (two on `scan005` L20, L22 had been transcribed as plain `\underline{\mathrm{Ch}}` in base).
+
+3. **Minor pen self-corrections and stray marks intentionally left untouched:**
+   - `157-2_scan003.tex` L11 (small stray `u`-like mark at far right after `corresp.`), L27 (`la` with looped capital-like initial `L`), L29 (`-1` with thickened `1` over a bullet), L32 (`comme` retraced initial `c`).
+   - `157-2_scan004.tex` L8 (`-n \leq i \leq n` retraced inequality/symbol), L24 (`u_{-2}` thickened subscript, `u_0` thickened `u`), L34 (tiny stray `à`/insertion mark left of the curved insertion bracket over `compléter`).
+   - `157-2_scan005.tex` L18 (`u_{-1}` and `u_0` heavily thickened arrows), L22 (`à nos conventions` where initial pen stroke began `la`/`les` before `nos`; `''standart''` second occurrence kept matching base).
+   - `157-2_scan006.tex` L26 (pre-existing `\illegible{checked: signe isolé en forme de C ou de k en marge gauche}` / EN `\illegible{checked: isolated C- or k-like mark at left margin}` verified on closeup and left unchanged).
+   - `157-2_scan053.tex` L10 (`En` retraced `E`), L14 (`est` retraced `t`), L18 (`on` retraced initial `o`), L24 (aborted curly `l` immediately left of centered `$\mathrm{Hot}_0\subset\mathrm{Hot}$`).
+   - `157-2_scan054.tex` L13 (`leurs` retraced `l`).
+   - `157-2_scan057.tex` L5 (`depuis` slight retracing on `d`), L33 (fast minimal ticks on `X\to Y\to Z`, keeping base `dash`), L47 (`variantes` initial retracing), L49 (`W`-asphérique `W` slightly retraced over `H`).
+   - `157-2_scan058.tex` L6 (`Axiome` retraced `x`), L29 (`f:X-Y` small aborted letter beneath `X`), L46 (`W` retraced).
+   - `157-2_scan060.tex` L29 (`\underline{\mathrm{Fib.sc.}}(S)` retraced `F` over `E`/`C`).
+
+4. **Authorial slips preserved verbatim (20 entries in `READING_FLAGS.tsv`, all `his slip`):**
+   - `157-2_scan003.tex` L14, L17 (x2), L39: `b(u_\alpha)=\alpha-1` for odd $\alpha$ (should be $\alpha$); `elles sont l'identité` (should be `l'une d'elles est`); `\{\alpha\}\leq\{\beta\}` condition omits reflexivity and $\beta=\alpha-1$; unamended feminine `une` before `\inserted{système inductif}`.
+   - `157-2_scan004.tex` L26, L32, L34, L36: index range `(-n\leq i\leq n)` for $2n$ arrows (should be `-n\leq i<n`); target `\underline{\mathrm{Ch}}_m(Y)` (should be `(X)`); unamended feminine `une` before `\deleted{suite} diagramme`; left-end even-$n$ degeneracy arrows all point rightward instead of alternating direction. (Also mild notation overloading on L6–L10 where `\alpha_i` serves for both object and integer.)
+   - `157-2_scan005.tex` L6, L22 (x2), L28: unupdated `\underline{\Phi}_n(X)` / `\Phi_n(X)` (should be `\mathrm{Ch}_n(X)`); masculine `longueur pair`; unclosed opening parenthesis `(Le terme ``standart'' ...`.
+   - `157-2_scan006.tex` L3: unclosed opening parenthesis `(Le groupe des autom. de \Phi_n ...`.
+   - `157-2_scan053.tex` L17: comma `dérivateurs, Ceci dit,` before capitalized new sentence.
+   - `157-2_scan054.tex` L15, L17: unamended feminine `la` before `\deleted{défi} critère`; phonetic `Sa` for `Ça`.
+   - `157-2_scan058.tex` L5, L31: singular `W-asphérique` after plural `les X_{/y} sont`; nonstandard plural `duals` for `duaux`.
+   - `157-2_scan059.tex` L47: contravariant pullback written `$u^*:X_{\overtyped{s}{t}}\longrightarrow X_s$` for `$t\xrightarrow{u}s$` (should be `$X_s\longrightarrow X_t$`, matching `$(vu)^*=u^*v^*$` on L50).
+   - `157-2_scan060.tex` L21: `La flèche en cas` written for the French idiom `en cause`.
+
+5. **Remaining `\unsure` (1), settled `\illegible{checked: ...}` (10 total: 1 pre-existing + 9 newly settled), and `medium`-confidence items (9):**
+   - **Remaining `\unsure` (1):**
+     - `157-2_scan058.tex` L19 (slanted left margin): `FR`: `les \unsure{homotopismes|homotopies} (au s. $\Rightarrow$) $\in W$` / `EN`: `\unsure{homotopisms|homotopies} (in the sense $\Rightarrow$) $\in W$` — on the rotated margin closeup (`EXTRA-VI-C132065.jpg`), the ascending `h` loop of `homotopes` on the line directly below collides with the ending after `homotopi-`, preventing a purely visual resolution between `homotopismes` (mathematically expected since elements of $W$ are functors) and `homotopies`.
+   - **Settled `\illegible{checked: ...}` items (10 total: 1 pre-existing verified + 9 newly settled):**
+     - `EXTRA-VI-C132006` (`157-2_scan003.tex` L19): `FR`: `\deleted{\illegible{checked: 1--2 mots biffés}}` / `EN`: `\deleted{\illegible{checked: 1--2 struck words}}` — initial `p` visible; remaining letters obscured under thick horizontal strike.
+     - `EXTRA-VI-C132009` (`157-2_scan003.tex` L38): `FR`: `\deleted{\illegible{checked: 1 symbole taché}}` / `EN`: `\deleted{\illegible{checked: 1 smudged symbol}}` — dark ink blot over cancelled symbol colliding with `Les` below.
+     - `EXTRA-VI-C132025` (`157-2_scan005.tex` L6): `FR`: `\deleted{\illegible{checked: formule biffée terminée par $\underline{\Phi}_n(X)$}}` / `EN`: `\deleted{\illegible{checked: struck formula ending in $\underline{\Phi}_n(X)$}}` — cancelled expression heavily scribbled before visible final `$\underline{\Phi}_n(X)$`.
+     - `EXTRA-VI-C132026` (`157-2_scan005.tex` L8): `FR`: `\deleted{\illegible{checked: 1 mot court biffé}}` / `EN`: `\deleted{\illegible{checked: 1 short struck word}}` — short struck word starting with `p` or `t` between `ou` and `simplement`.
+     - `EXTRA-VI-C132036` (`157-2_scan006.tex` L3): `FR`: `\deleted{\illegible{checked: 1--2 caractères biffés}}` / `EN`: `\deleted{\illegible{checked: 1--2 struck characters}}` — small crossed `t` and faint loop above line before `et $v_i$`.
+     - `EXTRA-VI-C132041` (`157-2_scan006.tex` L9): `FR`: `\deleted{On a deux \illegible{checked: 1 mot court biffé} de la}` / `EN`: `\deleted{We have two \illegible{checked: 1 short struck word} of the}` — thick horizontal bar obliterates short x-height word after `deux` (ruling out base `mors`).
+     - Pre-existing verified (`157-2_scan006.tex` L26): `FR`: `\illegible{checked: signe isolé en forme de C ou de k en marge gauche}` / `EN`: `\illegible{checked: isolated C- or k-like mark at left margin}` — verified on tight closeup; retained unchanged.
+     - `EXTRA-VI-C132045` (`157-2_scan053.tex` L4): `FR`: `\illegible{checked: 1 mot à fin surchargée}` / `EN`: `\illegible{checked: 1 word with overwritten ending}` — begins `convai...`, uncancelled, with a `p`/`q` descender and two crossed `t`s before `.`, ruling out base `canonique\deleted{ment}` while the overwritten ending remains undecidable.
+     - `EXTRA-VI-C132046` (`157-2_scan053.tex` L9): `FR`: `\deleted{\illegible{checked: 1 mot court biffé}}` / `EN`: `\deleted{\illegible{checked: 1 short struck word}}` — dense diagonal zigzag obliterates short word before underlined `$\underline{\mathrm{Hot}}$`.
+     - `EXTRA-VI-C132070` (`157-2_scan059.tex` L10): `FR`: `\deleted{\illegible{checked: 1 caractère biffé}}` / `EN`: `\deleted{\illegible{checked: 1 struck character}}` — single densely scribbled capital letter after `!`, ruling out base `Si`.
+   - **All 9 `medium`-confidence items:**
+     - `EXTRA-VI-C132021` (`157-2_scan004.tex` L34): `ou le ``foncteur de dégénérescence'',`
+     - `EXTRA-VI-C132022` (`157-2_scan004.tex` L34): `une \deleted{suite} diagramme`
+     - `EXTRA-VI-C132036` (`157-2_scan006.tex` L3): `\deleted{\illegible{checked: 1--2 caractères biffés}} et $v_i$`
+     - `EXTRA-VI-C132038` (`157-2_scan006.tex` L3): `$\{\overtyped{x}{i}\}\longrightarrow\{-i\}$. Donc nos \deleted{diagr}`
+     - `EXTRA-VI-C132056` (`157-2_scan056.tex` L5): `Conditions`
+     - `EXTRA-VI-C132058` (`157-2_scan056.tex` L7): `récapitulatif \overtyped{1}{I}`
+     - `EXTRA-VI-C132065` (`157-2_scan058.tex` L19): `(au s. $\Rightarrow$)`
+     - `EXTRA-VI-C132072` (`157-2_scan059.tex` L41): `\inserted{isomorphisme can.}`
+     - `EXTRA-VI-C132074` (`157-2_scan059.tex` L47): `$u^*:X_{\overtyped{s}{t}}\longrightarrow X_s$`

@@ -1,0 +1,66 @@
+# Open Decisions — Task 127_VI_F (cote 134-8, scans 28–39)
+
+1. **English-written typescript mirroring between `pages/fr/` and `pages/en/`:**
+   - *Case:* All 12 pages (`134-8_scan028.tex` through `134-8_scan039.tex`, *Pursuing Stacks* typescript pp. 581–592, folios 27–38) were written by Grothendieck in English, and all 12 base pairs in `base_pages/fr/` and `base_pages/en/` were byte-identical.
+   - *Decision:* Applied identical diplomatic edits to both trees, using French editorial descriptions inside `\illegible{checked: ...}` in `pages/fr/` (and `EXTRA.tsv` / `CHANGES_FR.tsv`) and matching English descriptions in `pages/en/` (and `CHANGES_EN.tsv`) across all 31 settled illegible spans.
+
+2. **Typewriter exclamation marks (`!`) vs handwritten exclamation marks:**
+   - *Case:* Grothendieck's typewriter produces a distinctive tapered teardrop exclamation mark with a round dot (clearly visible in prose on `134-8_scan038.tex` L41 `"Pursuing Stacks" !`). Base transcriptions inconsistently tagged typed subscript/superscript `!` as `\handwritten{!}` on `134-8_scan028.tex` (L28, L30), `134-8_scan032.tex` (L32, L35, L39), and `134-8_scan036.tex` (L8, L10, L11, L18 first two occurrences, L20, L42), while two occurrences on `134-8_scan036.tex` (L18 third occurrence `b = f_!(\varepsilon)` and L26 `Lf_!`) genuinely show thin straight pen strokes.
+   - *Decision:* Stripped spurious `\handwritten{!}` where the glyph is the typed teardrop `!`, and retained `\handwritten{!}` on `134-8_scan036.tex` L18 (third `!`) and L26 where the ink is genuinely handwritten. On `134-8_scan036.tex` L31, resolved `L\unsure{!|.}` to literal typed `L!` (used as a typewriter shortcut for $L'_{.}$, flagged in `READING_FLAGS.tsv`).
+
+3. **Handwritten word-separation bar (`134-8_scan037.tex` L42) and insertion cradle tips:**
+   - *Case:* On `134-8_scan037.tex` L42 (`those\handwritten{$\vert$}"k-coalgebra`), a vertical pen stroke separates two words typed without a space (same pattern as `134-8_scan019.tex` L21 in `126_VI_F`). Likewise, upturned right-hand ends of Grothendieck's interlinear insertion cradles were misread as commas inside insertions on `134-8_scan030.tex` L32, `134-8_scan037.tex` L8/L11/L22/L39, and `134-8_scan039.tex` L38.
+   - *Decision:* Replaced the vertical separation bar on `134-8_scan037.tex` L42 with a plain word space (`those "k-coalgebra`), and removed the six spurious insertion-cradle commas.
+
+4. **Mechanical shift-release double-strikes, carriage bounce, pen reinforcement, and unfinished deleted math:**
+   - *Case:* Enlarged closeups confirmed that several dark or shadowed letters are mechanical shift-release double-strikes, horizontal carriage sticking, or same-letter pen reinforcements without a distinct underlying typo. The following were inspected on enlarged closeups and left untagged rather than over-encoded:
+     - Shift-release ghosts and carriage sticking: `134-8_scan028.tex` L10 (`The`), L22 (`io` bounce inside `operatiohs`), L26 (`define`); `134-8_scan029.tex` L26 (`The`); `134-8_scan030.tex` L20 (`The`), L34 (`The`), L39 (`"colocalization`); `134-8_scan032.tex` L9 (`which`), L22 (`viewed`), L35 (spurious `\handwritten{\u{}}` removed on `Modules`); `134-8_scan034.tex` L32 (`The`), L39 (`cohomology`); `134-8_scan035.tex` L41 (`The`); `134-8_scan037.tex` L14 (`needed`, `evident`), L29 (`Granting`), L35 (`The`); `134-8_scan038.tex` L8 (`sent`), L31 (`with`); `134-8_scan039.tex` L16 (`Our`), L20 (`am` tightly bunched), L32 (`the` jammed `th`).
+     - Same-letter pen reinforcement without distinct underlying glyph: `134-8_scan033.tex` L15 (`f` in `f_o^*(\underline{O}_B)`); `134-8_scan034.tex` L9 (`a`/`t` in `statements`), L31 (`H` in `R\mathrm{Hom}_k`); `134-8_scan036.tex` L36 (`en` in `"enough"`, `f` in `of`).
+     - Unfinished deleted display formula (`134-8_scan036.tex` L14): Grothendieck struck out L11–L16 before hand-filling the blank spaces left for `\simeq` and `>` on L14; preserved blank as in base.
+     - Plain `\xout{as}` on `134-8_scan038.tex` L30 (twice), `\xout{maybe,}` on `134-8_scan038.tex` L44, and `\xout{to}` on `134-8_scan039.tex` L36: enlarged zooms confirm typed `x`-strikes without an added horizontal pen cancellation line; base left unchanged.
+
+5. **Settled `\illegible{checked: ...}` items (31 spans across 30 EXTRA rows; 0 remaining `\unsure`):**
+   - All **41 / 41** base `\unsure` tags were resolved on enlarged closeups (`0` remaining). Of the **8** base `\illegible{1}`/`\illegible{2}` spans, **6** were decoded or collapsed (`134-8_scan028.tex` L43 `itself`, `134-8_scan031.tex` L26 `s into`, `134-8_scan036.tex` L21 collapsed spurious duplicate before `R^i f_*(f^*(` , `134-8_scan037.tex` L28 `embo`, L33 `among our`, L40 `as`) and **2** remain settled `\illegible{checked: ...}` (`134-8_scan028.tex` L27 margin mark, `134-8_scan029.tex` L10 after `0,`); an additional **29** heavily blackened or pen-covered spans were conservatively settled as `\illegible{checked: ...}` rather than guessed:
+     - `EXTRA-VI-C127003` (`134-8_scan028.tex` L11): `operation\deleted{\illegible{checked: 1 signe noirci}} \handwritten{(}including` — Solid pen squiggle obliterates mark after operation; opening paren handwritten.
+     - `EXTRA-VI-C127006` (`134-8_scan028.tex` L27): `\margin{\deleted{\illegible{checked: 1 mention biffée}}}` — Left-margin equation tag crossed out with multiple pen loops, illegible.
+     - `EXTRA-VI-C127009` (`134-8_scan028.tex` L30): `o\overtyped{\illegible{checked: 1 lettre recouverte}}{\handwritten{n}}` — Bold handwritten n overwrites obscured typed letter after o.
+     - `EXTRA-VI-C127014` (`134-8_scan029.tex` L10): `\deleted{\illegible{checked: 2 lettres noircies}}homological` — Two letters before homological obliterated by pen zigzag, no typed x.
+     - `EXTRA-VI-C127015` (`134-8_scan029.tex` L10): `0,\deleted{\illegible{checked: 1 caractère noirci}}` — Single character after comma obliterated by pen ink, no typed x.
+     - `EXTRA-VI-C127022` (`134-8_scan029.tex` L40): `$f_{!\text{\deleted{\illegible{checked: 1 caractère biffé}}}}$` — Subscript character after ! cancelled by pen zigzag, no typed x.
+     - `EXTRA-VI-C127027` (`134-8_scan030.tex` L20): `\deleted{\illegible{checked: 1 signe noirci}}The` — Opening punctuation mark before The completely obliterated by black pen ink.
+     - `EXTRA-VI-C127030` (`134-8_scan030.tex` L22): `fibers.\deleted{\illegible{checked: 1 signe noirci}}` — Closing mark after fibers. completely blackened by dense pen strokes.
+     - `EXTRA-VI-C127034` (`134-8_scan030.tex` L26): `in \overtyped{\illegible{checked: 1 lettre recouverte}}{\handwritten{B}}).` — Bold handwritten B overwrites obscured typed character inside parentheses.
+     - `EXTRA-VI-C127036` (`134-8_scan031.tex` L9): `\overtyped{\illegible{checked: 2 lettres recouvertes}}{\handwritten{We}}'ll have` — Bold handwritten We overwrites two obscured typed letters before apostrophe.
+     - `EXTRA-VI-C127042` (`134-8_scan031.tex` L22): `\deleted{\xout{\illegible{checked: 1 caractère noirci}sections}}` — First x-struck character blackened; sections plain with pen strike, no final x.
+     - `EXTRA-VI-C127045` (`134-8_scan031.tex` L24): `colocalization\deleted{\xout{\illegible{checked: 1 lettre noircie}}}.` — Blackened x-struck letter sits between colocalization and plain typed period.
+     - `EXTRA-VI-C127047` (`134-8_scan031.tex` L33): `A^{\wedge\text{\deleted{\illegible{checked: 1 signe noirci}}}} \longrightarrow` — Pen-blackened superscript mark sits directly beside wedge above A.
+     - `EXTRA-VI-C127054` (`134-8_scan032.tex` L16): `\text{\overtyped{\illegible{checked: 1 lettre recouverte}}{\handwritten{f}}or x in A ,}` — Bold handwritten f overwrites obscured typed letter before or.
+     - `EXTRA-VI-C127070` (`134-8_scan033.tex` L16): `same\deleted{\xout{\illegible{checked: 1 lettre noircie}}},` — Single letter after same struck by x and pen-blackened, illegible.
+     - `EXTRA-VI-C127086` (`134-8_scan033.tex` L44): `\deleted{\illegible{checked: 1 signe noirci}}\handwritten{(}` — Punctuation mark before handwritten paren obliterated by pen, no typed x.
+     - `EXTRA-VI-C127088` (`134-8_scan034.tex` L9): `dual statem\overtyped{\illegible{checked: 2 lettres recouvertes}}{\handwritten{en}}ts,` — Bold handwritten en overwrites two obscured typed letters in statements.
+     - `EXTRA-VI-C127099` (`134-8_scan034.tex` L39): `(Cat)\deleted{\illegible{checked: 1 signe noirci}}` — Solid pen blot after (Cat) completely obscures underlying punctuation mark.
+     - `EXTRA-VI-C127101` (`134-8_scan035.tex` L9): `and  \deleted{\illegible{checked: 1 lettre noircie}}` — Single letter after and completely pen-blackened, no typed x.
+     - `EXTRA-VI-C127104` (`134-8_scan035.tex` L10): `injective on\overtyped{\illegible{checked: 1 lettre recouverte}}{\handwritten{e}}s of` — Bold handwritten e overwrites obscured typed letter inside ones.
+     - `EXTRA-VI-C127114` (`134-8_scan035.tex` L36): `R^{i}f_{\text{\deleted{\illegible{checked: 1 signe noirci}}}*}(K)_{0}` — Pen-blackened subscript mark sits between f and subscript asterisk.
+     - `EXTRA-VI-C127119` (`134-8_scan036.tex` L9): `ab\overtyped{\illegible{checked: 2 lettres recouvertes}}{\handwritten{o}}ve` — Bold handwritten o overwrites two obscured typed characters in above.
+     - `EXTRA-VI-C127130` (`134-8_scan036.tex` L31): `R$\underline{\mathrm{Hom}}_k^{\text{\deleted{\illegible{checked: 1 signe noirci}}}}$` — Pen-blackened superscript mark sits directly above subscript k of Hom.
+     - `EXTRA-VI-C127155` (`134-8_scan038.tex` L21): `\deleted{\xout{\illegible{checked: 1 signe noirci}}} in (Cat)` — Mark after structures struck by x and pen-blackened, illegible.
+     - `EXTRA-VI-C127157` (`134-8_scan038.tex` L27): `invol\overtyped{\illegible{checked: 2 lettres recouvertes}}{\handwritten{v}}ing` — Bold handwritten v overwrites two obscured typed characters after invol.
+     - `EXTRA-VI-C127170` (`134-8_scan039.tex` L14): `lover\overtyped{'}{\handwritten{s}}\handwritten{'}\deleted{\xout{\illegible{checked: 1 lettre noircie}}}` — Handwritten s overwrites apostrophe, new apostrophe added, trailing letter blackened.
+     - `EXTRA-VI-C127174` (`134-8_scan039.tex` L20): `I h\overtyped{\illegible{checked: 2 lettres recouvertes}}{\handwritten{av}}e been feeling th\overtyped{e}{\handwritten{i}}\handwritten{s} world` — Handwritten av overwrites two obscured letters; handwritten is changes the to this.
+     - `EXTRA-VI-C127177` (`134-8_scan039.tex` L29): `text\deleted{\xout{\illegible{checked: 1 caractère noirci}}}\handwritten{$\smile$}books` — Single x-struck character between text and books completely blackened in pen.
+     - `EXTRA-VI-C127178` (`134-8_scan039.tex` L30): `in wor\overtyped{\illegible{checked: 1 lettre recouverte}}{\handwritten{d}}s necessarily` — Bold handwritten d overwrites obscured tall-stemmed typed letter with bottom-left serif.
+     - `EXTRA-VI-C127182` (`134-8_scan039.tex` L33): `breast\overtyped{\illegible{checked: 1 caractère recouvert}}{\handwritten{s}}\deleted{\xout{\illegible{checked: 1 caractère noirci}}}.` — Handwritten s overwrites obscured mark; trailing x-struck character completely pen-blackened.
+
+6. **Medium-confidence readings (11 total):**
+   - `EXTRA-VI-C127046` (`134-8_scan031.tex` L26): `projective\deleted{\xout{s into}}` — X-struck into clear after pen-dabbed s; horizontal pen stroke crosses span.
+   - `EXTRA-VI-C127051` (`134-8_scan031.tex` L41): `-  \overtyped{it}{\handwritten{as}} a matter` — Handwritten as overwrites typed i dot and t stem.
+   - `EXTRA-VI-C127079` (`134-8_scan033.tex` L38): `for \overtyped{B}{\handwritten{A}} ,` — Bold handwritten A overwrites typed B stem and bowls.
+   - `EXTRA-VI-C127080` (`134-8_scan033.tex` L39): `\overtyped{t}{\handwritten{d}}eve-%` — Typed t crossbar visible at x-height beneath bold handwritten d.
+   - `EXTRA-VI-C127104` (`134-8_scan035.tex` L10): `injective on\overtyped{\illegible{checked: 1 lettre recouverte}}{\handwritten{e}}s of` — Bold handwritten e overwrites obscured typed letter inside ones.
+   - `EXTRA-VI-C127139` (`134-8_scan037.tex` L22): `the re\overtyped{lf}{\handwritten{fl}}ections of` — Handwritten fl overwrites transposed typed lf in reflections.
+   - `EXTRA-VI-C127144` (`134-8_scan037.tex` L30): `\inserted[typed]{boil\handwritten{s}\deleted{s} down to the}` — Typed spaced s blackened in pen; handwritten s added next to l.
+   - `EXTRA-VI-C127161` (`134-8_scan038.tex` L34): `\inserted{\deleted{finiteness}}` — Handwritten finit strokes visible and length matches finiteness under heavy pen bars.
+   - `EXTRA-VI-C127164` (`134-8_scan038.tex` L42): `of \overtyped{i}{t}his \overtyped{can}{\handwritten{could}}` — Typed i stem and bottom serif under t; handwritten could overwrites can.
+   - `EXTRA-VI-C127170` (`134-8_scan039.tex` L14): `lover\overtyped{'}{\handwritten{s}}\handwritten{'}\deleted{\xout{\illegible{checked: 1 lettre noircie}}}` — Handwritten s overwrites apostrophe, new apostrophe added, trailing letter blackened.
+   - `EXTRA-VI-C127182` (`134-8_scan039.tex` L33): `breast\overtyped{\illegible{checked: 1 caractère recouvert}}{\handwritten{s}}\deleted{\xout{\illegible{checked: 1 caractère noirci}}}.` — Handwritten s overwrites obscured mark; trailing x-struck character completely pen-blackened.
