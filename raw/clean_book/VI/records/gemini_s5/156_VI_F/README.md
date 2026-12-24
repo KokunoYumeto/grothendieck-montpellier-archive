@@ -1,0 +1,16 @@
+# Task 156_VI_F — Book VI Full-Read Verification (cote 157-4 scans 394–400, 402–405; cote 157-5 scan 002)
+
+## Summary
+- **Scope:** 12 handwritten French manuscript pages from *Les Dérivateurs* crossing the cote boundary from `157-4` (`11` pages: scans `394–400`, `402–405`; MS pp. `118–124`, `\textcircled{1}`, unnumbered scratch sheet, `\textcircled{2}`, inverted unnumbered scratch sheet; archive sheets `393–399`, `401–404`) to `157-5` (`1` page: scan `002`, folder cover `XVII Catégories de Modèles (3) :`, archive sheet `1`); `410` FR lines total.
+- **Method:** Each full-resolution Montpellier scan (`~1684 x 2359` px for `157-4`, `3023 x 2229` px for `157-5_scan002`) was sliced into 4 overlapping horizontal strips (with `157-4_scan405` rotated 180 degrees upright prior to slicing) and verified line by line against both `base_pages/fr/<cote>/` (diplomatic French) and `base_pages/en/<cote>/` (English translation). Every base `\unsure`/`\illegible` tag, cancellation, overwrite, symbol/arrow discrepancy, punctuation difference, upside-down printed letterhead (`scan404`), and slanted marginal note (rotated upright before inspection) was verified on enlarged closeups, with a tight JPEG closeup (`<= 680` px on its longest side, visually verified on contact sheets) saved to `out/closeups/` for every `EXTRA` row. All English-affecting scan-verified edits were propagated faithfully into `out/pages/en/<cote>/` without altering existing English prose on unchanged lines and preserving exact 1:1 line counts, `$` parity, and brace balance.
+- **Totals:**
+  - Pages read: **12 / 12** (all `12` pages modified in both `out/pages/fr/` [`11` in `157-4/`, `1` in `157-5/`] and `out/pages/en/` [`11` in `157-4/`, `1` in `157-5/`]; `71` modified lines in FR and `68` modified lines in EN).
+  - `EXTRA.tsv` rows: **87** (`high`: `59`, `medium`: `28`, `low`: `0`), backed 1:1 by **87** closeups in `out/closeups/EXTRA-VI-C156001.jpg`–`EXTRA-VI-C156087.jpg` (max longest side `680` px).
+  - `CHANGES_FR.tsv` rows: **87**; `CHANGES_EN.tsv` rows: **83** (`4` FR-only edits leave the corresponding English prose unchanged).
+  - `READING_FLAGS.tsv` rows: **18** (all `his slip`: `17` `sure`, `1` `likely`; preserved verbatim in the diplomatic French transcription).
+  - `CHECK_EVENTS.tsv` rows: **12** (`who = CODEX_LOCAL:156_VI_F`).
+  - Doubt marks: **75 / 77** base `\unsure`/`\illegible` tags resolved or settled into `\illegible{checked: ...}`; **2** genuine ink ambiguities retained unchanged (`157-4_scan398.tex` L15 `\unsure{plus ou moins fin|fixé une fois}` and `157-4_scan404.tex` L2 `$\mathbb W_{\unsure{\xi|?}}$`); **16** settled `\illegible{checked: ...}` items in `pages/fr/` and **16** in `pages/en/` (zero language leaks, zero raw `^`/`_` outside math mode).
+
+## Verification
+- Passed `check_bookVI_return.py` with exit code `0` and `problems: 0`.
+- Independently verified exact 1:1 line counts, `$` parity, brace balance, zero `\over{}` usage, valid `\inserted[...]` optional arguments, zero Unicode math symbols, zero language leaks in `\illegible{checked: ...}`, zero private/local paths or identifiers across all files in `out/`, 1:1 closeup bijection (`<= 680` px), and preserved fluent English prose across all 12 `out/pages/en/<cote>/` files.
