@@ -14,3 +14,10 @@ Each subfolder holds the newest per-page French (`pages/fr/`) and English (`page
 | **W** (The workshop) | **Finished** | Final + edition-3 title fixes + Edition-5 front-matter & `1/040` fix (6–22 Dec 2026; 5,343 / 5,343 decided; 3,080 live marks) | Synced (unchanged from edition-5..10) | [SOURCE.md](W/SOURCE.md) · [`pages/`](W/pages/) · [`records/`](W/records/) · [`books/`](W/books/) |
 
 See [edition/EDITION_11/README.md](../../edition/EDITION_11/README.md) for the release summary and [README.md](../../README.md) for project-wide attribution and rights.
+
+## Changed since edition 11
+
+These page files are newer than the PDFs of edition 11 (24 December 2026); the next edition will have them (Claude Opus 5.6 at effort max):
+
+- **Book VI:** 17 corrected readings on 14 pages, French and English, each checked on the scan: [`VI/records/reader_corrections_20261224/`](VI/records/reader_corrections_20261224/).
+- **Books I, II, III, V and W, English only:** idioms that had been translated word for word, on 7 pages ("putting my feet in my own dishes", "like hair in soup"): [`IDIOMS_20261224.tsv`](IDIOMS_20261224.tsv).
