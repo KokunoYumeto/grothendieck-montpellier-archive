@@ -1,0 +1,59 @@
+# GitHub Pages for the Montpellier archive web reader (https://kokunoyumeto.github.io/grothendieck-montpellier-archive/).
+#
+# The site is built locally from this repository's text at a given commit (pandoc, MathJax, dvisvgm SVG diagrams, Pagefind)
+# and handed over as a release asset site-YYYY-MM-DD[-n].tar.gz on a release whose tag starts with "site-" (created with
+# --latest=false, so that the latest release stays the book PDF edition); the workflow is run on main with that tag
+# (gh workflow run pages.yml --ref main -f tag=TAG). It deploys that tarball as a Pages artifact and then deletes the
+# release and its tag, so no built site is kept in the repository or its releases: each deploy replaces the previous one.
+# Repository setting: Settings > Pages > Source = "GitHub Actions".
+name: Publish the site
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag that holds site-*.tar.gz
+        required: true
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  actions: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: startsWith(inputs.tag, 'site-')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ inputs.tag }}
+    steps:
+      - name: Download the built site
+        run: |
+          gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p 'site-*.tar.gz' -D dl
+          mkdir site
+          tar -xzf dl/site-*.tar.gz -C site
+          test -f site/index.html && test -f site/404.html && test -f site/COPYING
+          echo "$(find site -type f | wc -l) files, $(du -sh site | cut -f1)"
+          du -s site/* | sort -rn | head -8
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+          retention-days: 1
+      - name: Wait until the uploaded artifact is listed
+        run: |
+          for i in $(seq 1 30); do
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq '[.artifacts[] | select(.name == "github-pages")] | length' || echo 0)
+            if [ "${n:-0}" -ge 1 ]; then echo "listed after $i check(s)"; exit 0; fi
+            sleep 2
+          done
+          echo "not listed after 60 s; deploying anyway"
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Delete the release, so the built site is not kept
+        if: success()
+        run: gh release delete "$TAG" -R "$GITHUB_REPOSITORY" --yes --cleanup-tag
