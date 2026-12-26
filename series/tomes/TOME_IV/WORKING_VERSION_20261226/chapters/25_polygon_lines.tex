@@ -1,0 +1,384 @@
+\chapter{Affine polygons and the areas of their corners}
+\label{ap:chapter}
+
+Let one side of a quadrilateral shrink to a point. The areas of
+the four corner triangles give the limiting shape up to an affine
+transformation, provided the vertices still span the plane. Can
+one also recover the line along which the side shrank?
+
+\begin{center}
+\begin{tikzpicture}[x=1.64cm,y=1.64cm,font=\small]
+\foreach \offset/\t/\r in {0/-.5/-.5,2.50/0/-.5,5/0/.5}{
+ \begin{scope}[shift={(\offset,0)}]
+ \coordinate (A) at (0,0);
+ \coordinate (B) at (1,0);
+ \coordinate (C) at (1,1);
+ \coordinate (D) at ({1+\t},{1+\r*\t});
+ \draw (C)--(B)--(A)--(D);
+ \draw[blue!65!black,thick] (.27,{1-.73*\r})--(1.48,{1+.48*\r});
+ \foreach \p in {A,B,C,D}{\fill (\p) circle (1.45pt);}
+ \node[below left] at (A) {\(s_0\)};
+ \node[below right] at (B) {\(s_1\)};
+ \ifdim\t pt<0pt
+   \node[above right] at (C) {\(s_2\)};
+   \node[above] at (D) {\(s_3\)};
+   \node at (.68,-.52) {\(t=-1/2,\ r=-1/2\)};
+ \else
+   \node[above] at (.98,1.34) {\(s_2=s_3\)};
+   \ifdim\r pt<0pt
+     \node at (.68,-.52) {\(t=0,\ r=-1/2\)};
+   \else
+     \node at (.68,-.52) {\(t=0,\ r=1/2\)};
+   \fi
+ \fi
+ \end{scope}
+}
+\end{tikzpicture}\par
+\small\parbox{.9\linewidth}{Take \(s_0=(0,0)\), \(s_1=(1,0)\),
+\(s_2=(1,1)\) and \(s_3=s_2+t(1,r)\). The last two pictures
+have the same four vertices with the same labels. The line
+through the ends of the third side has two different limits.}
+\end{center}
+
+Grothendieck gives us both versions of the question. On the first
+sheet he specifies all the side lines. On scan~6 he works
+with the four vectors alone and asks whether the resulting map
+to a projective plane is onto \citep[cote~73, scans~2, 6--7]{GrothCote73}.
+The answer for the vectors is yes, even in families. With the lines
+retained the parameter space is the blowup of that plane at a
+projective frame. At a collapsed side one
+can recover the missing line from the differential of the four
+area measurements.
+
+\section{Side lines at a collapsed edge}
+\label{ap:sec-lines}
+
+Use an indexed cycle of length \(n\geq3\). All indices are taken
+modulo \(n\). The flags of the abstract cycle and their two
+involutions were described in
+Theorems~\ref{io:thm-contour-involutions}--\ref{io:thm-contour-torsors}.
+A flag pins down the indexing once a standard flag is fixed.
+Two different indexed vertices may have the same image.
+For example, on a nondegenerate triangle \(ABC\) put
+\[
+\begin{array}{c|cccccc}
+ i&0&1&2&3&4&5\\ \hline
+ s_i&A&A&B&B&C&C\\
+ d_i&AB&AB&BC&BC&CA&CA
+\end{array}
+\]
+The lines \(d_0,d_2,d_4\) can be varied independently through
+\(A,B,C\). In the list \(A,B,C,A,B,C\) every line is forced.
+
+Let \(T\) be a scheme. In an affine plane bundle over \(T\) take
+sections \(s_i\) and affine line subbundles \(d_i\) containing
+\(s_i,s_{i+1}\). With \(s_0\) as origin the plane is the translation
+bundle \(V\). Then
+\[
+ u_i=s_{i+1}-s_i,\qquad \sum_i u_i=0,\qquad
+ d_i=s_i+L_i,\qquad u_i\in L_i\subset V,
+\]
+where \(L_i\) is a line subbundle with locally free quotient.
+For a fixed plane this incidence functor is represented by a closed
+subscheme of the product parametrizing the \(s_i\) and the \(L_i\).
+Its equations are the vanishing of the images of \(u_i\) in
+\(V/L_i\). This works with nilpotents. Testing incidence on
+geometric fibers alone would lose these equations.
+
+For the rest of the section require the \(u_i\) to generate \(V\)
+and take isomorphisms of affine plane bundles preserving the
+labels and all the specified data. Write \(G_n\) for the functor
+with the lines forgotten and \(X_n\) for the one retaining them.
+There is no choice of trivialization of \(V\) in either problem.
+A map preserving the vertices, if it exists, is unique since the
+differences generate. Put
+\[
+ W_n=\mathbb Z^n/\mathbb Z(1,\ldots,1),\qquad
+ w_i=\text{class of the \(i\)-th basis vector}.
+\]
+Thus \(G_n\) is the Grassmannian of rank-two locally free
+quotients of \(W_n\), by \(w_i\mapsto u_i\). Indeed, given the
+quotient, take \(s_0=0\) and form the partial sums. The last
+one returns to the origin. Conversely the relation in \(W_n\)
+is exactly closure. See \citet[Tag 089R, Lemma 27.22.1]{Stacks}
+for the quotient charts. Write \(Z_i\subset G_n\) for the zero
+scheme of \(u_i\) in the universal quotient.
+
+\begin{theorem}[Remembering the side lines]\label{ap:thm-lines}
+The forgetful morphism \(X_n\to G_n\) is the fiber product over
+\(G_n\) of the blowups \(\operatorname{Bl}_{Z_i}G_n\).
+For \(n=3\) it is an isomorphism. For \(n\geq4\) each center is
+smooth of relative codimension two. Wherever \(k\) sides vanish,
+their \(k\) centers meet transversely. Both spaces are smooth
+over \(\mathbb Z\) of relative dimension \(2(n-3)\).
+
+Over any field \(F\), above a polygon with exactly \(k\) zero
+sides the fiber is a product of \(k\) projective lines. The map
+on tangent spaces over \(F\) has corank \(k\) at each lift.
+\end{theorem}
+\sourcecredit{Compare Martin's pictures of a graph
+\citep[Definitions~3.1--3.2, p.~4, and Remark~3.5, p.~6]{apMartin}.
+He describes the closure of the locus of pairwise distinct vertices
+by simultaneous blowup. Here the graph is a cycle, all vertices
+are affine, vertical lines are allowed, and we divide out changes of
+affine frame on the spanning locus. The calculation proves directly
+that the incidence equations there give the whole blowup model over
+\(\mathbb Z\).}
+
+\begin{proof}\label{ap:thm-lines:proof}
+At a geometric point choose two sides forming a basis and a third
+nonzero side. Such a third side exists by closure. Locally set the
+basis sides equal to the two unit columns and eliminate the third
+by closure. These are Grassmannian coordinates since omitting any
+one \(w_i\) gives a basis of \(W_n\). Shrink the chart so that all
+sides nonzero at the point stay nonzero. Each then generates its
+unique line. Every remaining side is a free pair of coordinates
+\((x,y)\), different sides using disjoint pairs. In particular
+\(k\leq n-3\).
+
+For just one such pair, writing its line as \([a:b]\) adds the
+equation \(xb=ya\). On \(a=1\) the coordinates are \(x,b\), with
+\(y=xb\). On \(b=1\) they are \(a,y\), with \(x=ya\). These are
+the two affine charts of the blowup of the coordinate origin
+\citep[Tag 01OF, Lemma 31.33.2]{Stacks}. The identification is
+intrinsic. Off the zero scheme it sends a vector to its span,
+and the charts show that this open is schematically dense.
+The identifications therefore agree on overlaps by separatedness.
+The equations for the different lines have separate variables,
+so these charts take their fiber product over the original chart.
+They also prove the asserted smoothness and transversality.
+
+At \(x=0\) the first chart has differential
+\((dx,db)\mapsto(dx,b\,dx)\). Its image is precisely the chosen
+line. The second chart covers the remaining direction. Each zero
+side therefore costs one independent tangent direction.
+\end{proof}
+
+There is a useful distinction here about base change. The two
+charts describe the universal space. A \(T\)-point above a given
+polygon is a choice of lines satisfying the equations over \(T\).
+For example over \(k[\varepsilon]/(\varepsilon^2)\) the vector
+\((\varepsilon,0)\) lies on the lines \([1:c\varepsilon]\)
+for every \(c\in k\), and on no line with a different reduction.
+Pulling the universal space back to the zero vector gives a whole
+projective line. Blowing up the zero ideal on the test scheme
+would give the empty scheme.
+
+\begin{corollary}[Counting the choices of lines]\label{ap:cor-count}
+Over a finite field of order \(q\),
+\[
+ \#X_n(\mathbb F_q)=\sum_{j=0}^{n-3}
+        \binom nj q^j \genfrac{[}{]}{0pt}{}{n-1-j}{2}_q,\qquad
+ \genfrac{[}{]}{0pt}{}{d}{2}_q=
+ \frac{(q^d-1)(q^d-q)}{(q^2-1)(q^2-q)} .
+\]
+In particular \(\#X_4(\mathbb F_q)=q^2+5q+1\).
+\end{corollary}
+\begin{proof}
+A zero side has \(q+1\) choices. Expand this as \(1+q\) and
+sum first over the set of indices at which the term \(q\)
+was chosen. For a prescribed set of \(j\) such indices we
+count quotients killing the corresponding \(w_i\), allowing
+further zero sides. The quotient of \(W_n\) by these vectors
+has rank \(n-1-j\). The displayed Gaussian coefficient counts
+rank-two quotients by choosing two independent rows and dividing
+by the number of ordered bases in dimension two.
+\end{proof}
+
+\section{The four points of the quadrilateral plane}
+\label{ap:sec-plane}
+
+Write \(\mu_i=u_{i-1}\wedge u_i\). Each is a section of
+\(\det V\), the doubled signed area of the triangle at \(s_i\).
+For four sides put
+\[
+ A=u_0\wedge u_1,\qquad B=u_0\wedge u_2,\qquad C=u_1\wedge u_2 .
+\]
+Substitution for \(u_3\) gives
+\begin{equation}\label{ap:eq-area}
+ (\mu_0,\mu_1,\mu_2,\mu_3)=(A+B,A,C,B+C),\qquad
+ \mu_0+\mu_2=\mu_1+\mu_3 .
+\end{equation}
+The common sum is \((u_0+u_1)\wedge(u_1+u_2)\), since expansion
+gives \(A+B+C\). This verifies the question-marked product on
+scan~18 as the wedge of the two diagonals. No division by two
+is needed.
+
+\begin{theorem}[Two moduli spaces of quadrilaterals]\label{ap:thm-frame}
+The four sections \(\mu_i\) identify \(G_4\) with the plane
+\(\Pi\subset\mathbb P^3_{\mathbb Z}\) of \eqref{ap:eq-area}.
+The zero schemes \(Z_i\) are the four sections \(p_i\) below.
+\[
+\begin{array}{c|c|c}
+ i & [\mu_0:\mu_1:\mu_2:\mu_3] &[A:B:C]\\ \hline
+ 0 &[0:0:1:1]&[0:0:1]\\
+ 1 &[1:0:0:1]&[0:1:0]\\
+ 2 &[1:1:0:0]&[1:0:0]\\
+ 3 &[0:1:1:0]&[1:-1:1]
+\end{array}
+\]
+They form a projective frame over \(\mathbb Z\).
+The incidence space \(X_4\) is the blowup of \(\Pi\) along their
+disjoint union.
+\end{theorem}
+\sourcecredit{Grothendieck, cote~73, scans~6--7, archive sheets
+12--13 \citep{GrothCote73}. \citet[Theorem~55.1 and the remark
+following it, pp.~274--275]{Hua2026} proves the field
+classification, the ring identities and the signed frame formula.
+The integral quotient description and the chart below occur in
+the account by GPT-6 Astra (OpenAI), ChatGPT Pro mode. We give
+the gluing for arbitrary bases and compare it with the incidence
+functor of scan~2.}
+
+\begin{proof}\label{ap:thm-frame:proof}
+All six minors are integral linear combinations of the \(\mu_i\),
+so the latter generate \(\det V\). A point of the plane over a
+scheme is just such a generating tuple in a line bundle, subject
+to the linear relation, up to isomorphism of the line bundle.
+
+Where \(\mu_1\) generates, take \(u_0,u_1\) as basis. Then
+\begin{equation}\label{ap:eq-chart}
+ u_2=-\frac{\mu_2}{\mu_1}u_0+
+           \frac{\mu_3-\mu_2}{\mu_1}u_1,\qquad
+ u_3=\left(\frac{\mu_2}{\mu_1}-1\right)u_0-
+           \frac{\mu_0}{\mu_1}u_1 .
+\end{equation}
+These sides have the prescribed determinants on identifying
+\(u_0\wedge u_1\) with \(\mu_1\). The cyclic charts cover.
+On an overlap the unique change of basis sending the two
+chosen sides to their namesakes sends the other two as well,
+by \eqref{ap:eq-chart}. These changes satisfy the cocycle
+identity by uniqueness. The resulting quotient and the original
+tuple are inverse constructions, functorially in the base.
+
+On this chart \(u_2=0\) cuts out \(\mu_2=\mu_3=0\)
+scheme-theoretically. If \(u_2\) is zero, the other three sides
+sum to zero and span, so this chart contains its whole zero
+scheme. Cyclically this gives the table. The first three points
+give the coordinate axes and the fourth has all coordinates
+units. Theorem~\ref{ap:thm-lines} now proves the blowup assertion,
+since at most one center occurs on any one of the corresponding
+local neighborhoods.
+\end{proof}
+
+\paragraph{The two subscripts on scan 6.}
+The table there admits two readings. In the transcription for
+Hua's project \citep[batch~1, p.~5]{apHua73} the second and third
+rows start with the differences \(\mu_0-\mu_2\) and
+\(\mu_1-\mu_3\). The alternative subscripts give
+\[
+ u_1\wedge u_3=\mu_1-\mu_2,\qquad
+ u_2\wedge u_0=\mu_2-\mu_3.
+\]
+These are the values forced by closure, as in the discussion after
+Hua's theorem. The algebra decides which values to use without
+settling the handwriting. The plane relation is independent of
+these two readings. The brace \(-\mu_0\) in
+the last formula for \(u_3\) can be read as naming the numerator
+before normalization.
+
+\subsection{The fifth marked point}
+\label{ap:sec-five}
+
+The four sides come with their sum relation. A second relation
+\(\sum c_i u_i=0\), independent of the first over a field, is
+unique up to \(c_i\mapsto a c_i+b\), \(a\ne0\).
+The \(c_i\) are the coordinates of the kernel line in \(W_4\).
+With the representatives of the middle column of the table,
+Hua's signed map is
+\[
+        c\longmapsto\sum_i(-1)^i c_i p_i
+             =(c_2-c_1,c_2-c_3,c_0-c_3,c_0-c_1).
+\]
+Its kernel consists of constants. In the basis \(w_0,w_1,w_2\)
+the kernel of the quotient onto \(V\) is generated locally,
+after trivializing the determinant, by \((C,-B,A)\).
+Taking \(c=(C,-B,A,0)\) in the display gives exactly
+\eqref{ap:eq-area}. This identifies the plane of the second
+relation with the plane of areas, including the signs.
+
+The sides are nonzero and pairwise nonparallel precisely when
+the four \(c_i\) are pairwise distinct. Indeed a relation
+supported on two indices is obtained by subtracting the common
+value on their complementary pair, and conversely. On this open
+we can read the polygon as an ordered configuration
+\[
+                    (c_0,c_1,c_2,c_3,\infty)
+                          \quad\text{on }\mathbb P^1 .
+\]
+Conversely, send the last point to infinity and divide \(W_4\)
+by the line of the four finite coordinates. The remaining affine
+freedom does not change this quotient. Over a base one makes
+the same construction with \(c_0=0,\ c_1=1\) by requiring all
+differences to be units. Thus the open in \(G_4\), or equivalently
+in \(X_4\), is \(M_{0,5}\).
+
+Over \(\mathbb C\) the whole surface \(X_4\) gives Kapranov's
+model of \(\overline M_{0,5}\)
+\citep[Theorem~4.3.3, p.~81]{apKapranov}.
+Indeed four points in general position can be taken to our
+frame. The further centers spanned by pairs are divisors, whose
+blowups change nothing. The six coincidence loci \(c_i=c_j\) in the
+parameter plane are the six lines joining pairs of frame points.
+Their strict transforms and the four exceptional curves account
+for the entire complement of the displayed open.
+
+\subsection{Which area relations survive a collapse?}
+\label{ap:sec-collapse}
+
+Keep a basis of the plane and measure actual determinants over
+a field. A \emph{multiplier} at a polygon is a tuple
+\((\lambda_i)\) such that \(\sum\lambda_i\,d\mu_i=0\)
+on the tangent space under consideration. For closed spanning
+quadrilaterals, with no side lines specified, the multipliers
+form the line generated by
+\[
+                            (1,-1,1,-1).
+\]
+This holds even at a zero side. Indeed on the chart above write
+\(u_2=xu_0+yu_1\), \(\delta=u_0\wedge u_1\). Then
+\[
+           \mu=\delta(1+y,1,-x,y-x).
+\]
+The three parameters \(\delta,x,y\) vary independently to first
+order. Varying \(u_0\) by a scalar with \(x,y\) fixed varies
+\(\delta\) in every direction. The displayed map has rank three,
+also in characteristic two. This explains the alternating relation
+on scan~17. For nonzero sides it follows as well from
+\citet[Theorem~55.4, p.~277]{Hua2026}.
+
+With incidence data at \(u_2=0\) the picture changes.
+For the chosen line \([a:b]\) in the basis \(u_0,u_1\), write
+\((x,y)=t(a,b)\) in either normalized chart. At \(t=0\) there
+is now just one first-order variation of \((x,y)\), along
+\((a,b)\). The rank drops to two, with one extra relation
+\begin{equation}\label{ap:eq-extra}
+                 (a-b)\,d\mu_2-a\,d\mu_3=0.
+\end{equation}
+Indeed \(d\mu_2=-\delta a\,dt\) and
+\(d\mu_3=\delta(b-a)\,dt\). Conversely the line of extra
+relations modulo the alternating one recovers the chosen
+direction, since \([a:b]\mapsto[a-b:-a]\) is a projectivity.
+Thus at the collapsed polygon the area values forget the
+side line and the differential remembers it.
+
+\begin{example}[A chart that uses two]\label{ap:ex-cross}
+The four vertices on scan~18 are
+\[
+       (a-1,0),\quad (0,b-1),\quad (a+1,0),\quad (0,b+1).
+\]
+Taking successive differences gives
+\(\mu=2(1-a,1-b,1+a,1+b)\). The common opposite sum is
+four, and the two differences \(\mu_2-\mu_0,\mu_3-\mu_1\)
+are \(4a,4b\). Where two is invertible this parametrizes the
+open on which the common sum generates the determinant line,
+by dividing those differences by that sum. In characteristic
+two both pairs of opposite vertices coalesce. All four areas
+then vanish and the sides fail to span. The charts of
+\eqref{ap:eq-chart} still cover the integral parameter plane.
+\end{example}
+
+The program \path{verify_polygon_lines.py} enumerates the
+spanning quotients for small finite fields and computes the
+ranks by varying the sides and lines in the incidence equations.
+It checks the last example both at two and at odd primes.

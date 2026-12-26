@@ -1,0 +1,2908 @@
+% Private coordinated candidate. Frozen proofs and all edits are bound by ASSEMBLY_RECEIPT.json.
+\chapter{Point searches by Belyi maps and finite plane models}
+\label{ch:arithmetic}
+
+\noindent\emph{Methods:} finite monodromy and saturated coefficient
+equations; Belyi postcomposition; radical comparison and height
+absorption; finite coefficient enumeration; integral normalization.
+
+Rational points on smooth projective curves of genus at least two,
+and integral points on presented smooth affine curves of positive
+logarithmic canonical degree, admit complete finite searches with
+explicit stopping bounds. The proofs complete Elkies's and Surroca's
+Belyi reductions using the theorems of L.~Alp\"oge and an anonymous
+collaborator, proved with Claude
+\cite{ArithAlpoge2026,ArithAlpogeProofs,ArithElkies1991,ArithSurroca2004}.
+The exact fixed-degree \(abc\) inequality gives a positive height
+coefficient after the degree of the Belyi map is chosen as its
+auxiliary parameter. Solving a quadratic inequality and enumerating
+primitive minimal polynomials turns that coefficient into a
+terminating point search. A second route uses the explicit
+all-degree coordinate-height theorem on a finite plane presentation.
+
+\paragraph{Where the bounds enter.}
+The statements announced on 7 December 2026
+\citep{ArithAlpoge2026} fix the definitions. In the
+12 December proof release \citep{ArithAlpogeProofs} the
+following project numbers refer to the original directories.
+Each file is in \path{src/Statements}. The component of a
+conjunction matters.
+\begin{itemize}
+\item Project 13, \texttt{Abc\allowbreak{}Inequality\allowbreak{}Fields\allowbreak{}Proved.\allowbreak{}lean},
+line~24, proves \path{Statement}. We use its middle conjunct,
+the fixed-degree inequality, with the degree of the field
+and a separate integer parameter.
+\item Project 03, \texttt{Uniform\allowbreak{}Mordell\allowbreak{}Count\allowbreak{}Sharp\allowbreak{}Proved\allowbreak{}C.\allowbreak{}lean},
+line~36, proves \path{Count}. It bounds the size of the answer.
+Termination follows from the height estimate and the finite
+enumeration in Lemma~\ref{lem:arith-enumeration}.
+\item Project 06, \texttt{Effective\allowbreak{}Mordell\allowbreak{}Sharp\allowbreak{}Proved\allowbreak{}B.\allowbreak{}lean},
+line~21, proves \path{AllDegrees}. Its two conjuncts give
+the projective-genus and the integral coordinate bounds.
+Project 11, \texttt{Mordell\allowbreak{}Plane\allowbreak{}Curves\allowbreak{}Proved.\allowbreak{}lean}, line~16,
+gives the other plane estimate.
+\end{itemize}
+Andrew Sutherland hosts the original archives and a readable
+edition. He reports the checks of the readable edition with
+Claude Code \citep[entries 1, 14, 26 and 38]{ArithSutherland}.
+The comparisons below identify the heights, curves, points
+and valuations of the statements with the geometric objects
+to which we apply them.
+
+Grothendieck's normalized rational-function leaves ask for equations,
+algebraic coefficients and Galois transport. His \emph{Esquisse}
+places the three-point-cover theorem in a combinatorial programme
+\cite[scans~3, 5]{GrothCote81}
+\cite[scan~18; typescript p.~15]{GrothCote119}.
+The first part below makes that normalized spherical dictionary
+effective. It then relates critical-point tests, clean maps, divisor
+reconstruction and marked source coordinates by explicit morphisms.
+The arithmetic part applies the same three-point maps to the actual
+curve, its reduced divisors and its specified integral coordinates.
+
+K\"ock's finite-set construction supplies the Belyi map carrying a
+prescribed boundary. Elkies's divisor estimate, in Surroca's affine
+form, gives the exact coefficient determined by that boundary.
+Lal\'in's height--Mahler identity and its proof in Goel--Lunia--Ray
+yield the integer stopping box. Grant's integral plane presentation
+is refined by requiring a pole at every boundary point; the valuation
+and Riemann--Roch comparisons below verify every predicate of the
+coordinate-height input. De Jong's normalization method, in
+Matsumoto's arithmetic-ring form, supplies the finite integral model
+whose integral points are exactly the two-unit fibers.
+
+The proof proceeds from the finite dictionary to the height methods,
+then to the two point algorithms and their explicit covers. The
+coefficient equations exclude collisions by an inverse variable.
+Riemann--Hurwitz computes the degree of the reduced special fibers.
+The resulting height absorption is followed by finite fibers and a
+test in the original coordinates and prime set. The examples retain
+their full ramification and field data: Pilgrim's cleaning map,
+Jones's conjugate trees, the seven degree-twenty dessins
+of Schneps and Tiwari \citep[Theorem~1.3]{IVSchnepsTiwari},
+Vidunas's coefficient construction, and
+Djounvouna's cyclic example with Rohde's exact local-monodromy
+comparison. The neighboring prime-exponent calculation is attributed
+to the unidentified hand on its two archive leaves.
+
+The arguments below give
+the maps, formulas and proofs used in this chapter.
+For the distinction between the field of a pair and an action on
+its sheets go directly to p.~\pageref{arith:sub-cyclotomic}.
+The shift on p.~\pageref{arith:par-return-sheet} gives a small
+example in which remembering one sheet changes the answer.
+
+\paragraph{The manuscript leaves.}\label{par:arith-cote81-source-context}
+The sheets in Grothendieck's Montpellier cote \(81\) carry separate
+headings for spherical maps (archive p.~\(1\)), decompositions of
+topological spaces (p.~\(13\)), and unmixed equivalence relations
+(p.~\(40\)). The decomposition drafts bear the labels ``Version I''
+and ``Version II'' at pp.~\(14\) and \(31\), respectively. The table
+at p.~\(12\) assigns dates to six named groups of notes, without an
+entry dating the spherical-map calculation. We therefore locate the
+arithmetic sheets by cote and folio and assign them no date from that
+table.
+\cite[archive sheets~1, 12--14, 31, 37, 40]{GrothCote81}.
+
+\section{The normalized spherical dictionary}
+\label{sec:arith-spherical}
+A Belyi map is a finite nonconstant morphism from a smooth
+projective connected complex curve to \(\mathbb P^1\), with branch
+values contained in \(\{0,1,\infty\}\). Its dessin is the embedded
+bipartite graph \(f^{-1}([0,1])\); black and white vertices lie over
+zero and one, and the orientation supplies the cyclic orders.
+Its passport records the local indices in those three fibers.
+Positive branch loops have product-one monodromy
+\(\sigma_0\sigma_1\sigma_\infty=1\).
+A normalized rational map fixes \(0,1,\infty\). Its coprime
+presentation \(P/Q\) is scaled so that \(P(1)=Q(1)=1\), and then
+\(\deg P>\deg Q\). A source isomorphism from \(f\) to \(g\)
+is an automorphism \(\phi\) with \(g\circ\phi=f\); a three-point
+marked isomorphism also fixes each of \(0,1,\infty\).
+These are Guillot's cover and source-isomorphism conventions
+\cite[\S2.2 and \S4]{ArithGuillot2014}.
+
+\begin{proposition}[finite normalized spherical maps]
+\label{prop:arith-normalized}
+Let \(d\ge1\). The set \(\mathscr B_d\) of degree-\(d\) rational
+maps of the sphere, unramified outside \(\{0,1,\infty\}\), and
+satisfying \(f(0)=0,f(1)=1,f(\infty)=\infty\), is finite. It has at
+most
+\[
+N_d=d^3(d!)^2
+\]
+elements. For each fixed \(f\in\mathscr B_d\), take its unique
+coprime presentation \(f=P/Q\) with \(P(1)=Q(1)=1\). Every
+coefficient is algebraic, and the individual coefficient field
+\[
+E_f=\mathbb Q(\text{coefficients of }P,\text{ coefficients of }Q)
+\]
+satisfies \([E_f:\mathbb Q]\le N_d\).
+All the maps and an integer bound for all their coefficient heights
+can be computed from \(d\). Coefficientwise automorphisms act through
+\(\operatorname{Gal}(\overline{\mathbb Q}/\mathbb Q)\).
+\end{proposition}
+
+\sourcecredit{Guillot's finite-normalization argument
+\cite[Lemmas~4.2, 4.4 and Proposition~4.5]{ArithGuillot2014}
+answers the algebraicity assertion on the manuscript leaf
+\cite[scan~5]{GrothCote81}. The direct coefficient
+method and saturation comparison are Sijsling--Voight's
+\cite[\S2, pp.~9--12]{ArithSijslingVoight2014}; the displayed count,
+individual field bound and full equation system are the refinements
+proved here.}
+
+
+\begin{proof}
+\label{prop:arith-normalized:proof}
+Remove the three branch values and their inverse images. Choose a
+base point in the remaining target and label the \(d\) points above
+it. Lifting loops around \(0\) and \(1\) gives two permutations
+\((\sigma_0,\sigma_1)\). A connected cover has transitive generated
+action; changing the labeling conjugates both permutations. The
+classification of covers identifies the punctured cover with its
+permutation action. At a cycle of length \(e\), the missing point
+is filled by the local map \(z\mapsto z^e\), so the completion is
+determined too. Thus there are at most \((d!)^2\) isomorphism classes
+of covers, before even imposing genus zero.
+
+Fix one genus-zero cover. Any other rational function describing it
+is obtained by precomposing with a M\"obius transformation. Such a
+transformation is uniquely determined by the images of \(0,1,\infty\).
+Normalization requires these images to lie in the fibers above
+\(0,1,\infty\), respectively. There are at most \(d\) choices in
+each fiber; the three chosen points are distinct because the target
+values are distinct. Hence there are at most \(d^3\) normalized
+fractions in this class, proving the stated bound.
+
+Here is a finite algebraic algorithm that also proves algebraicity.
+Enumerate \(0\le e<d\), ordered positive partitions
+\[
+d=\sum_i a_i=\sum_j b_j,
+\qquad e=\sum_k c_k,
+\qquad r_0+r_1+r_\infty=d+1,
+\]
+where the last partition and its length \(r_\infty\) are empty
+when \(e=0\). Introduce root variables \(u_i,w_j,v_k\), nonzero
+leading coefficients \(a,b\), and an inverse variable \(\eta\).
+Put
+\[
+U(z)=\prod_i(z-u_i)^{a_i},\quad
+W(z)=\prod_j(z-w_j)^{b_j},\quad
+V(z)=\prod_k(z-v_k)^{c_k}.
+\]
+Impose the coefficient equations
+\begin{equation}
+aU-bV=aW,\quad bV(1)=1,\quad u_1=0,\quad w_1=1,
+\quad \eta ab\!\prod_{\xi<\xi'}(\xi-\xi')=1,
+\label{eq:arith-normalization-system}
+\end{equation}
+where the last product runs through all distinct pairs in the complete
+list of root variables. All these equations have rational coefficients.
+Their solution gives \(P=aU,Q=bV\), with no common zero,
+\(\deg P=d>e=\deg Q\), and \(P(1)=Q(1)=1\). Its three fibers have
+\(r_0+r_1+r_\infty+1=d+2\) distinct points, the last point being
+\(\infty\). Their total ramification is
+\[
+(d-r_0)+(d-r_1)+(e-r_\infty)+(d-e-1)=2d-2.
+\]
+Riemann--Hurwitz for a degree-\(d\) map of the sphere says that this
+is all the ramification. Therefore the map is in \(\mathscr B_d\).
+Conversely every member of \(\mathscr B_d\) gives one of these
+solutions after ordering its finite roots, with \(0\) and \(1\)
+placed first in their respective lists. Every auxiliary variable has
+only finitely many choices for a fixed map, and \(\eta\) is then
+unique. Thus each polynomial system has a finite complex solution set.
+
+A rational polynomial system with finitely many complex solutions
+has zero-dimensional reduced coordinate algebra. Elimination, or
+equivalently the multiplication matrices of this finite-dimensional
+rational algebra, gives a nonzero rational polynomial annihilating
+each coordinate. Hence the coordinates are algebraic. Gr\"obner
+bases followed by exact factorization and algebraic root isolation
+list every solution and discard repetitions of \(P/Q\). These
+algorithms terminate because the systems and their solution sets are
+finite. This is the finite-normalization argument of Guillot,
+\S4, with the displayed equation system made explicit.
+
+For each coefficient \(\alpha\), compute its primitive minimal
+polynomial \(a_nX^n+\cdots+a_0\), with \(a_n>0\). The elementary
+Cauchy bound
+\(R=1+\max_{i<n}|a_i/a_n|\) bounds every conjugate in modulus.
+Consequently
+\[
+h(\alpha)\le\frac{\log a_n}{n}+\log\max\{1,R\}.
+\]
+Taking a larger integer than the finitely many right sides produces
+the promised coefficient-height bound.
+
+The defining equations and the property of being a normalized cover
+are stable under every automorphism of \(\mathbb C\). Once the
+coefficients have been shown algebraic, this action is their usual
+absolute Galois action. If \(F\) is the field they generate, its
+distinct embeddings into \(\overline{\mathbb Q}\) give distinct
+coefficient tuples: equality of tuples means equality on all the
+generators. Each embedding extends to an automorphism of
+\(\overline{\mathbb Q}\), so all these tuples belong to
+\(\mathscr B_d\). Separability gives
+\([F:\mathbb Q]\le\#\mathscr B_d\le N_d\).
+\end{proof}
+
+\begin{proposition}[roots and normalized coefficients]
+\label{prop:arith-roots}
+For a coprime pair \(P,Q\) with \(P(1)=Q(1)=1\), all finite zeros
+and poles of \(P/Q\) are algebraic exactly when all coefficients of
+\(P,Q\) are algebraic.
+\end{proposition}
+
+\sourcecredit{The roots-and-coefficients assertion is on
+Grothendieck's scan~5 \cite{GrothCote81}, without
+a proof on that leaf. The following short factorization argument
+includes the fixed scalar normalization used by Guillot
+\cite[\S4]{ArithGuillot2014}.}
+
+
+\begin{proof}
+\label{prop:arith-roots:proof}
+Algebraic coefficients have algebraic roots. Conversely write
+\[
+P(z)=a\prod_i(z-u_i),\qquad Q(z)=b\prod_j(z-v_j),
+\]
+with multiplicities repeated in the lists. Neither list contains
+\(1\). Normalization gives
+\(a=\prod_i(1-u_i)^{-1}\) and
+\(b=\prod_j(1-v_j)^{-1}\), with the empty product equal to one.
+Thus algebraic roots give algebraic leading coefficients and, by
+expansion of the products, algebraic coefficients throughout.
+\end{proof}
+
+\paragraph{What the divisor determines.}\label{arith:par-divisor}
+Scan~5 stops in the middle of the sentence about the divisor
+\citep[archive sheet~4]{GrothCote81}.
+Here is the consequence for a fixed coordinate. Two rational
+functions with the same divisor on the sphere differ by a nonzero
+constant. Requiring \(f(1)=1\) determines the function. Imposing
+\(P(1)=Q(1)=1\) fixes the remaining common scalar of the coprime
+pair. Without the first requirement, \(z^d\) and \(c z^d\) for
+transcendental \(c\) have the same divisor, although only the
+first is defined over \(\overline{\mathbb Q}\) in these coordinates.
+This is the interpretation of the unfinished line in
+\citep[normalized maps]{IVMapsDec4}. The leaf itself gives no ending.
+
+\begin{proposition}[the complete polynomial branch test]
+\label{prop:arith-branch-test}
+Let $f=P/Q$ be a nonconstant normalized rational map, where $P,Q$ are
+coprime and $W=P'Q-PQ'$. The map is Belyi exactly when every finite
+zero of $W$ belongs to the zero set of $PQ(P-Q)$. At a point with
+$P=Q\ne0$, the equality $W=0$ is equivalent to $P'=Q'$. The equations
+$W=0$ and $P'=Q'$ imply $(Q-P)P'=0$, and hence imply $P=Q$ when
+$P'\ne0$. That last qualification cannot be deleted.
+\end{proposition}
+
+\sourcecredit{The derivative shortcut is on
+Grothendieck's scan~3; the live quotient calculation is
+on scan~6 \cite{GrothCote81}.
+}
+
+
+\begin{proof}
+\label{prop:arith-branch-test:proof}
+At a finite point which is not a pole, differentiation gives
+\[
+ f'=\frac{W}{Q^2}.
+\]
+Thus a ramification point outside the poles is a zero of $W$; if the
+displayed zero-set condition holds, its value is $0$ or $1$. Every
+pole has value $\infty$, and the point at infinity also maps to
+$\infty$ because $\deg P>\deg Q$. These account for every possible
+ramification point, proving sufficiency. Conversely, a finite zero of
+$W$ with $Q\ne0$ is a ramification point and therefore, for a Belyi
+map, has value $0$ or $1$. A zero with $Q=0$ already belongs to the
+asserted zero set. This proves necessity, including repeated poles.
+
+When $P=Q\ne0$, the numerator is $W=P(P'-Q')$, which proves the
+first equivalence. Under $P'=Q'$, it instead becomes
+$W=(Q-P)P'$. The normalized polynomial
+\[
+ P(z)=\frac{z^2+z}{2},\qquad Q(z)=1
+\]
+has $P'(-1/2)=Q'(-1/2)=W(-1/2)=0$, whereas
+$P(-1/2)=-1/8$. This instance comes from Grothendieck's
+margin calculation \citep[scan~3]{GrothCote81}.
+For \(P(z)=az^2+bz\), \(a+b=1\), \(ab\ne0\), the critical
+value is \(-b^2/(4a)\). Only \(b^2=-4a\) gives the value one.
+The other choices test the proposed shortcut before imposing
+the branch condition. They would already be excluded as Belyi maps.
+\end{proof}
+
+\paragraph{The cancelled algebra and the live quotient calculation.}
+\label{par:arith-cote81-cancelled-context}
+The cancelled sheet on scan~4 of cote~81 and the rotated,
+cancelled layer on scan~6 use the symbols \(e_i,f_i,\eta,x_i\)
+and an operator \(\delta\). These named fragments do not specify
+the intended coefficient algebra, the degrees and basis conditions
+of these symbols, or the full action of \(\delta\). Grothendieck's live
+calculation on scan~6 concerns the ordinary second derivative
+of \(P/Q\) \citep[scans~4 and 6, archive sheets~3 and~5]{GrothCote81}.
+The distinction can be seen in the signs. In the cancelled layer,
+the two lines for \(\delta(e_1 e_{d-2})\) and
+\(\delta(f_1 e_{d-2})\) would follow by the graded product rule
+if \(e_1,f_1\) are odd, \(\delta\) is odd,
+\(\delta e_1=0,\ \delta f_1=1\) and
+\(\delta e_{d-2}=e_{d-3}\). They give respectively
+\(-e_1 e_{d-3}\) and \(e_{d-2}-f_1 e_{d-3}\).
+These are conditional expansions. Even the last index range
+breaks off \citep[discussion of scan~6]{IVMapsDec4}.
+
+In the upright calculation put \(W=P'Q-PQ'\).
+The numerator over \(Q^3\) must be \(W'Q-2WQ'\).
+This fixes the power of \(Q\) after cancellation and the
+coefficient of \(P'QQ'\) in Proposition~\ref{prop:arith-clean}.
+The reading of an intermediate exponent and of the numeral
+in the long numerator remains uncertain
+\citep[scans~3--6]{IVRead81}.
+The formula is valid in \(\mathbb C(z)\) for \(Q\ne0\)
+and pointwise wherever \(Q(z)\ne0\).
+
+\begin{proposition}[the ramification clause on the manuscript leaf]
+\label{prop:arith-clean}
+At a critical point \(z_0\) over \(1\), the condition
+\(f''(z_0)\ne0\) is equivalent to ramification index two.
+Normalization and the three branch values alone do not impose it.
+The usual clean condition additionally requires every point of the
+fiber over \(1\) to have index two, so it excludes unramified points
+of that fiber as well.
+\end{proposition}
+
+\sourcecredit{The extra derivative condition occurs on
+Grothendieck's scan~3 \cite{GrothCote81}. Pilgrim's
+clean definition quantifies over the entire white fiber
+\cite[p.~672]{ArithPilgrim2000}. }
+
+
+\begin{proof}
+\label{prop:arith-clean:proof}
+In a local coordinate at \(z_0\), write
+\(f(z)=1+a_e(z-z_0)^e+\cdots\), with \(a_e\ne0\).
+Criticality means \(e\ge2\), and in characteristic zero
+\(f''(z_0)\ne0\) holds exactly for \(e=2\).
+For \(f(z)=1-(1-z)^3\), the required values at \(0,1,\infty\)
+hold, the only finite critical point is \(1\), its value is \(1\),
+and its local expansion has index three. The point at infinity also
+has index three; the two contributions \(2+2=4\) account for
+\(2\deg f-2\). Thus the extra condition introduced on the leaf
+strengthens the three-value condition
+\citep[cote~81, normalized maps]{IVD80134}. The identity map has no critical point, so the
+critical-point clause is vacuous, whereas its point over \(1\) has
+index one. This gives the exact extra clause needed for clean maps.
+
+Differentiating \(P/Q\) twice gives the live quotient calculation
+\[
+f''=\frac{P''Q^2-PQ''Q-2P'QQ'+2P(Q')^2}{Q^3}.
+\]
+In particular, at a point with \(P=Q\ne0\) and \(P'=Q'\), this
+reduces to \(f''=(P''-Q'')/Q\). It proves the corresponding second-derivative test.
+\end{proof}
+
+\begin{proposition}[weak ramification and the cleaning morphism]
+\label{prop:arith-cleaning}
+For a Belyi map, the assertion that every ramified point over $1$ has
+index two is equivalent to $\sigma_1^2=1$. The map is clean exactly
+when, in addition, $\sigma_1$ has no fixed point. For a normalized
+rational presentation, cleanliness is equivalent to
+\[
+ P-Q=aH^2,\qquad a\ne0,\qquad H\text{ square-free}.
+\]
+The polynomials $3z^2-2z^3$ and $2z-z^2$ have respective passports
+\[
+ ((2,1),(2,1),(3)),\qquad ((1,1),(2),(2)).
+\]
+For every degree-$d$ Belyi map $f:C\longrightarrow\mathbb P^1$, the
+composition $\beta=4f(1-f)$ is clean of degree $2d$, with $d$ white
+points, all of index two. If $f\in K(z)$ is normalized and
+$w\in f^{-1}(1/2)$, then $z\mapsto\beta(wz)$ is normalized over
+$K(w)$, with $[K(w):K]\le d$. On dessins the composition inserts a
+new white midpoint in every old edge and makes both old colors black.
+Collapsing the new bivalent vertices produces an ordinary oriented map
+with $d$ edges on the same surface.
+\end{proposition}
+
+\sourcecredit{Pilgrim gives the exact cleaning composition
+\(q(z)=4z(1-z)\), \(q\circ f\), and the clean definition
+\cite[p.~672]{ArithPilgrim2000}. The source normalization, field
+bound, polynomial test and graph quotient are verified explicitly below.}
+
+
+\begin{proof}
+\label{prop:arith-cleaning:proof}
+The cycles of $\sigma_1$ have lengths equal to the local indices over
+$1$. An involution has only cycles of lengths one and two; exclusion
+of its fixed points excludes exactly the unramified white points.
+No pole is a zero of $P-Q$, by coprimality. Infinity is not in the
+white fiber. Consequently the multiplicities of all roots of $P-Q$
+are precisely the white indices. All are two exactly when the
+displayed square decomposition has square-free $H$.
+
+For the cubic, $3z^2-2z^3=z^2(3-2z)$ and
+\[
+ (3z^2-2z^3)-1=-(z-1)^2(2z+1).
+\]
+Its only finite critical points are $0,1$. Infinity is a pole of
+order three, giving the first passport. In particular the white point
+$-1/2$ is unramified. For the quadratic,
+$2z-z^2=z(2-z)$ and $(2z-z^2)-1=-(z-1)^2$; the sole finite critical
+point is $1$, and its pole at infinity has order two. This gives the
+second passport.
+
+The degree-two polynomial $L(t)=4t(1-t)$ has its finite critical
+point at $t=1/2$, with $L(1/2)=1$, and its other critical point at
+infinity. The images under $L$ of the branch values $0,1,\infty$ of
+$f$ are $0,0,\infty$. A local composite has index equal to the product
+of the two local indices, as follows by substituting the local power
+series of one map into the other. Thus every branch value of $L\circ f$
+is in $\{0,1,\infty\}$. Since $1/2$ is a regular value of $f$, its
+fiber has $d$ distinct points, and each acquires index two under $L$.
+The identity
+\[
+ 1-4f(1-f)=(2f-1)^2
+\]
+shows that these are all white points. Multiplicativity of degrees
+gives $\deg\beta=2d$.
+
+For the asserted normalization, $w$ is finite and nonzero, since
+$f(0)=0$ and $f(\infty)=\infty$. The source automorphism $z\mapsto wz$
+sends $0,1,\infty$ to $0,w,\infty$, and these three points are sent
+by $\beta$ to $0,1,\infty$. The equation $2P(w)-Q(w)=0$ has degree
+$d=\deg P$, so the minimal polynomial of $w$ over $K$ has degree
+at most $d$. This proves both the explicit coordinate map and its
+field bound.
+
+For $u\in[0,1]$, the equation $4t(1-t)=u$ has the two real solutions
+$t=(1\pm\sqrt{1-u})/2$, both in $[0,1]$; these exhaust the solutions.
+Hence $L^{-1}([0,1])=[0,1]$ and the new embedded graph has the same
+underlying set $f^{-1}([0,1])$. Each old open edge maps bijectively to
+$(0,1)$ under $f$ and has one new white point over $1/2$. Its two
+halves are the two new edges. The old endpoints map under $L$ to
+$0$, establishing the stated color change. The quotient which
+identifies the two half-edges along each new bivalent white vertex
+recovers one ordinary edge; its local cyclic orders come from the
+unchanged oriented surface. There are exactly $d$ such edges.
+\end{proof}
+
+\begin{proposition}[logarithmic reconstruction]
+\label{prop:arith-logarithmic}
+Let the finite black points $b_i$, white points $w_j$, and poles $p_k$
+of a normalized rational Belyi map $f=P/Q$ have multiplicities
+$e_i,m_j,r_k$. Put $k_\infty=\deg P-\deg Q>0$. Then
+\[
+ A=\frac{f'}{f(f-1)}
+   =\sum_j\frac{m_j}{z-w_j}-\sum_i\frac{e_i}{z-b_i},
+ \qquad
+ \frac1f=1-
+ \frac{\prod_j(z-w_j)^{m_j}}{\prod_i(z-b_i)^{e_i}}.
+\]
+The finite zeros of $A$ are exactly the poles with $r_k\ge2$, and
+their zero orders are $r_k-1$. Its zero order at infinity, as a
+rational function in the coordinate $z$, is $k_\infty+1$.
+For $f=2z-z^2$ the formulas give
+\[
+ A=-\frac2{z(z-1)(z-2)},\qquad
+ \frac1f=1-\frac{(z-1)^2}{z(z-2)}.
+\]
+\end{proposition}
+
+\sourcecredit{Guillot's Proposition~4.3 gives the
+partial fractions and reconstruction
+\cite[p.~354; arXiv v2 p.~44]{ArithGuillot2014}. The quotient
+numerator is \(P'Q-PQ'\). The local orders below prove the formula with this sign.}
+
+
+\begin{proof}
+\label{prop:arith-logarithmic:proof}
+The ratio $(f-1)/f=(P-Q)/P$ has zeros exactly at the white points
+and poles exactly at the black points, with the indicated
+multiplicities. It tends to one at infinity, since $f(\infty)=\infty$.
+The leading coefficients of $P-Q$ and $P$ are equal, so its factorization
+is precisely the quotient of monic products in the statement.
+Subtracting this ratio from one proves the reconstruction formula.
+Taking its logarithmic derivative, a rational identity, gives
+\[
+ \frac{d}{dz}\log\frac{f-1}{f}
+ =\frac{f'}{f-1}-\frac{f'}f
+ =\frac{f'}{f(f-1)},
+\]
+and differentiating the finite products proves the partial fractions.
+No choice of a global logarithm is required: each logarithmic
+derivative means the derivative divided by the corresponding
+nonzero rational function.
+
+At a black point with local coordinate $t=z-b_i$, write
+$f=a t^{e_i}(1+O(t))$. Then $A=-e_i/t+O(1)$. At a white point,
+$f=1+a t^{m_j}(1+O(t))$ gives $A=m_j/t+O(1)$. Both are simple poles
+with nonzero residues. At a finite pole, write
+$f=a t^{-r_k}(1+O(t))$. Direct division yields
+\[
+ A=-\frac{r_k}{a}t^{r_k-1}(1+O(t)).
+\]
+This has a zero of order $r_k-1$ exactly when $r_k\ge2$. At a finite
+point with $f\notin\{0,1,\infty\}$, the Belyi property says that
+$f'\ne0$, so $A$ has no zero there. Finally,
+$f=a z^{k_\infty}(1+O(z^{-1}))$ gives
+\[
+ A=\frac{k_\infty}{a}z^{-k_\infty-1}(1+O(z^{-1})).
+\]
+This proves the assertion at infinity. Substitution of
+$f=-z(z-2)$ and $f-1=-(z-1)^2$ gives the two quadratic formulas.
+\end{proof}
+
+The identity concerns the rational function \(A\) in the fixed
+coordinate \(z\). Under \(u=1/z\),
+\(A(z)\,dz=-A(1/u)u^{-2}\,du\); its associated differential
+therefore has order \(k_\infty-1\) at infinity. This coordinate
+change accounts for the two orders explicitly.
+
+\section{Belyi divisors and absolute heights}
+
+Throughout the curve and arithmetic statements, \(K\) is a
+number field, \(C/K\) is a smooth projective geometrically connected
+curve, and \(\beta:C\to\mathbb P^1_K\) is a finite nonconstant
+morphism defined over \(K\), whose geometric branch locus is
+contained in \(\{0,1,\infty\}\). Put \(d=\deg\beta\),
+\(g=g(C)\), and
+\(B=(\beta^{-1}\{0,1,\infty\})_{\rm red}\).
+Geometric fiber cardinalities and reduced-divisor degrees are taken
+after extension to \(\overline K\); equivalently, the degree of a
+closed point over \(K\) includes its residue-field degree.
+Arithmetic points mean \(C(K)\). For an affine presentation,
+\(U\subset C\) is a nonempty smooth affine open, its boundary
+\(D=C\setminus U\) is a nonempty reduced effective divisor, and
+\(s=\deg D\). Its logarithmic canonical degree is
+\[
+ \gamma=\deg(K_C+D)=2g-2+s.
+\]
+The marked-map construction that follows produces the Belyi map
+needed when \(D\) is prescribed. The reduced-fiber formula also
+holds over an algebraically closed field of characteristic zero.
+
+\begin{lemma}[Effective Belyi construction with marked points]
+\label{lem:arith-belyi-construction}
+Let \(C/K\) be smooth, projective and geometrically connected, and
+let \(D\) be a reduced effective divisor defined over \(K\).
+One can compute a Belyi map \(\beta:C\to\mathbb P^1_K\) with
+\(D\subset\beta^{-1}\{0,1,\infty\}\).
+\end{lemma}
+
+\sourcecredit{Belyi's original construction is Theorem~4 of
+\S4, printed p.~255 \cite{ArithBelyi1980}. K\"ock, Theorem~3.3 and
+Lemmas~3.4--3.6 \cite{ArithKock}, supplies the finite-set construction.
+Tracking the prescribed divisor from the first step gives the stated
+marked form, also used in Surroca's boundary reduction
+\cite[\S4]{ArithSurroca2004}.}
+
+
+\begin{proof}
+\label{lem:arith-belyi-construction:proof}
+Choose a nonconstant function \(t\in K(C)\). For example, compute
+Riemann--Roch spaces for successive positive multiples of an effective
+hyperplane divisor until one has dimension at least two. This search
+terminates by Riemann--Roch. Compute all finite branch values of \(t\)
+and all finite values \(t(D)\), then include all their conjugates over
+\(\mathbb Q\). Denote the resulting finite set by \(S\).
+
+We spell out the induction in K\"ock, Lemmas 3.5--3.6, also used in
+Elkies's finite-set version. For a finite conjugation-invariant set
+\(S\subset\overline{\mathbb Q}\), the polynomial
+\(p_1(z)=\prod_{s\in S}(z-s)\) is rational. It maps \(S\) to zero.
+Its finite critical values are the images of the roots of \(p_1'\),
+so form a conjugation-invariant set of size at most \(|S|-1\).
+Inductively compose with a rational polynomial taking this smaller
+set and its critical values into \(\mathbb Q\cup\{\infty\}\).
+The base cases \(|S|\le1\) require only the identity. At each step
+the chain rule gives
+\[
+\operatorname{Crit}(p_2\circ p_1)
+=\operatorname{Crit}(p_2)\cup p_2(\operatorname{Crit}(p_1)).
+\]
+Here \(\operatorname{Crit}\) denotes critical values, and the equality
+uses surjectivity of the nonconstant map \(p_1\). The composition
+therefore sends the prescribed set and its branch values to a finite
+rational set.
+
+For a finite set \(T\subset\mathbb P^1(\mathbb Q)\) with more
+than three elements, a rational M\"obius transformation places three
+of them at \(0,1,\infty\); a permutation of those three values can
+place a fourth at \(m/(m+n)\), with positive integers \(m,n\).
+The polynomial
+\[
+q_1(z)=\frac{(m+n)^{m+n}}{m^m n^n}z^m(1-z)^n
+\]
+takes these four points to \(\{0,1,\infty\}\), and has no other
+critical value: its derivative is a nonzero constant times
+\(z^{m-1}(1-z)^{n-1}(m-(m+n)z)\).
+The image of \(T\) has smaller cardinality. Induction on this
+cardinality, ending with a rational M\"obius transformation, sends
+both \(T\) and every intervening critical value to
+\(\{0,1,\infty\}\). Composing with \(t\) gives \(\beta\).
+All target transformations are rational, so \(\beta\) remains
+defined over \(K\). Root computation, differentiation, composition
+and the two strictly decreasing finite inductions are effective.
+\end{proof}
+
+\begin{proposition}[the geometric degree of the reduced fibers]
+\label{prop:arith-genus}
+For a Belyi map \(\beta:C\to\mathbb P^1\) of degree \(d\), with
+\(C\) connected of genus \(g\), put
+\(B=(\beta^{-1}\{0,1,\infty\})_{\rm red}\).
+Then
+\[
+\deg B=c_0+c_1+c_\infty=d+2-2g,
+\qquad g=1+\frac{d-c_0-c_1-c_\infty}{2},
+\]
+where \(c_i\) counts the cycles of local monodromy around \(i\).
+\end{proposition}
+
+\sourcecredit{This is the reduced-fiber computation in
+Elkies's equation~(8) and the discussion following it
+\cite[p.~102]{ArithElkies1991}, expressed
+through Guillot's monodromy convention
+\cite[\S2.2]{ArithGuillot2014}.}
+
+
+\begin{proof}
+\label{prop:arith-genus:proof}
+The completion of a cycle of length \(e\) adds a single point with
+local map \(z\mapsto z^e\); hence its ramification contribution is
+\(e-1\). Each fiber has total multiplicity \(d\), so the three
+fibers contribute \(3d-\deg B\). There is no other ramification.
+Riemann--Hurwitz gives
+\(2g-2=-2d+(3d-\deg B)\), which is the formula. A closed point
+of degree \(a\) over \(K\) becomes \(a\) geometric points; thus
+the geometric count equals the degree of the reduced divisor over
+\(K\), including nonrational points.
+\end{proof}
+
+\subsection{Heights and the fixed-degree inequality}
+
+Write \(r=[K:\mathbb Q]\),
+\(\Delta_K=r^{-1}\log|\operatorname{disc}K|\), and
+\(R_S=r^{-1}\sum_{\mathfrak p\in S}\log N\mathfrak p\), where
+\(S\) is a finite set of finite primes of \(K\). The absolute
+logarithmic height is
+\[
+\begin{aligned}
+h(x)=\frac1r\Biggl(&
+\sum_{\sigma:K\hookrightarrow\mathbb C}\log\max\{1,|\sigma x|\}\\
+&+\sum_{\mathfrak p}\max\{0,-\operatorname{ord}_{\mathfrak p}x\}
+\log N\mathfrak p\Biggr)\qquad(x\ne0).
+\end{aligned}
+\]
+with \(h(0)=h(\infty)=0\). Complex embeddings are counted
+individually. For \(x\ne0,1\), put
+\[
+\operatorname{rad}_K(x)=\frac1r
+\sum_{\substack{\operatorname{ord}_{\mathfrak p}x\ne0\ \mathrm{or}\\
+\operatorname{ord}_{\mathfrak p}(1-x)\ne0}}\log N\mathfrak p.
+\]
+The primes counted are exactly those at which the integral reduction
+of \([x:1]\) is \(0,1\), or \(\infty\). Negative order gives
+infinity, positive order gives zero, and order zero with positive
+order of \(1-x\) gives one. The ultrametric inequality excludes
+another possibility. Replacing \(x-1\) by \(1-x\) changes no order.
+
+The fixed-degree theorem of L.~Alp\"oge and an anonymous collaborator \cite{ArithAlpoge2026,ArithAlpogeProofs} is used in the exact declaration
+\texttt{Arithmetic.\allowbreak{}Fixed\allowbreak{}Degree.\allowbreak{}Sharp\allowbreak{}Inequality\allowbreak{}Fixed\allowbreak{}Degree}
+of \texttt{Abc\allowbreak{}Inequality\allowbreak{}Fields.\allowbreak{}lean}:
+\begin{equation}
+\begin{gathered}
+h(x)\le q_n\bigl(\operatorname{rad}_K(x)+\Delta_K\bigr)+C_{r,n},\\
+q_n=\frac{n+2}{n+1},\qquad
+C_{r,n}=2^{\,2^{((r+3)!)^{160}(n+2)^2}},\qquad n\ge0.
+\end{gathered}
+\label{eq:arith-abc}
+\end{equation}
+The input's multiplicative valuation differs from one exactly when
+the additive order differs from zero. Its
+\path{logHeight_1}/\path{finrank} is the absolute height above:
+the weighted archimedean positive logarithms and the finite-place
+positive logarithms are divided by \(r\). The precise source
+identity is \texttt{logHeight\textsubscript{1}\_eq}, with
+\texttt{total\allowbreak{}Weight\_\allowbreak{}eq\_\allowbreak{}finrank}, in the number-field height module
+\cite[\texttt{NumberTheory/Height/NumberField.lean}]{ArithMathlibHeight}.
+
+\paragraph{The coefficient of the radical.}
+There is a useful comparison with OpenAI's theorem on moving
+binary forms \citep[Theorem~B and \S1, Moving divisors]{ivOpenAIabc}.
+For the squarefree form \(XY(X-Y)\) and the point \([x:1]\),
+\(x\ne0,1\), the truncated counting function in that theorem
+is exactly \(\operatorname{rad}_K(x)\) by the reduction test
+above. The form has height zero. Taking the degree bound
+to be \(r\) and the loss to be \(1/(n+2)\) gives
+\[
+ h(x)\le q_n\operatorname{rad}_K(x)
+       +q_n C^{\rm OA}_{r,3,1/(n+2)}(1+\Delta_K).
+\]
+Here the three-index constant is OpenAI's. Thus the slope
+agrees. Theorem~B makes no claim of effectivity for its error constant.
+The explicit constant and discriminant term in
+\eqref{eq:arith-abc} are what allow us to stop a search.
+
+\begin{lemma}[Elkies's effective radical comparison in this normalization]
+\label{lem:arith-elkies}
+For a given \(K,C,\beta\), put \(d=\deg\beta\), \(m=\deg B\).
+The effective construction of Elkies, printed pp.~102--105,
+computes \(A,B_0\ge0\) such that
+\[
+\operatorname{rad}_K(\beta P)
+\le\frac md h(\beta P)+A\sqrt{h(\beta P)}+B_0
+\]
+outside the three fibers. For a fixed affine presentation
+\(U=C\setminus D\), with reduced \(D\subset B\), it also
+computes \(S_0,A_D,B_D\), independent of \(S\supset S_0\), such
+that its \(S\)-integral points satisfy
+\[
+\operatorname{rad}_K(\beta P)
+\le\frac{\deg(B-D)}d h(\beta P)
++A_D\sqrt{h(\beta P)}+B_D+R_S.
+\]
+\end{lemma}
+
+\sourcecredit{Elkies's Proposition and equations~(10)--(24),
+including the integral-point paragraph
+\cite[pp.~102--105]{ArithElkies1991}, give the effective comparison.
+Surroca's Theorem~1 and \S4 make the affine-boundary reduction
+explicit \cite{ArithSurroca2004}. The normalization below includes
+the square-root coefficient and the reduced divisor's full degree.}
+
+
+\begin{proof}
+\label{lem:arith-elkies:proof}
+We use the square-root error in Elkies's Proposition
+\citep[p.~102, (10)--(11)]{ArithElkies1991}, where the
+constant is effective. His weaker linear error on p.~105,
+(24), also suffices for finiteness if its slope is chosen
+small enough. We retain the former to obtain the displayed
+quadratic bound. For the affine version compare
+\citet[\S4, pp.~5--9]{ArithSurroca2004}.
+
+Spread the curve, the finite map, the reduced fiber divisors and the
+given affine presentation over \(\mathcal O_K\) with finitely many
+primes inverted. A finite list \(S_0\) is computable by clearing
+denominators in equations and in certificates for smoothness,
+finiteness and equality of the indicated open subschemes. Outside
+it, a prime counted by the radical meets the reduction of \(B\).
+Each such prime has local intersection multiplicity at least one.
+The sum of these multiplicities times \(\log N\mathfrak p\) is
+bounded by the height of the reduced divisor, with an effective
+constant for the bounded-below local terms at the remaining places.
+This is equations (17)--(20) of the source, applied to all three
+fibers. For integral points the reduction misses \(D\), so outside
+\(S\) the contributing divisor is \(E=B-D\); each prime in
+\(S\) contributes at most \(\log N\mathfrak p\), regardless of
+its intersection multiplicity. This gives the separate term \(R_S\).
+
+Let \(L=\beta^*(\infty)\), of degree \(d\), and let \(e=\deg E\).
+The divisor \(dE-eL\) has degree zero. Height additivity and
+functoriality, followed by the effective degree-zero estimate used
+in Elkies's equations (21)--(23), give
+\[
+h_E(P)\le\frac ed h(\beta P)
++A_E\sqrt{h(\beta P)}+B_E.
+\]
+The constants depend on the fixed divisors and presentation. Using
+\(E=B\) gives the first comparison; using \(E=B-D\) gives the
+second. To obtain entirely numerical coordinate bounds without
+extracting these constants, Theorem~\ref{thm:arith-siegel}
+below uses the explicit plane theorem.
+
+Elkies uses an unnormalized height \(\log H\), which on p.~100 he
+explicitly changes from the three-coordinate ABC height to the naive
+height of the ratio. The latter is exactly \(r h\) here. His
+\(\log N\) is \(r\operatorname{rad}_K\). Dividing an error
+\(a\sqrt{\log H}+b\) by \(r\) gives
+\((a/\sqrt r)\sqrt h+b/r\). These are the renamed constants in
+the statement. All \(O(1)\) changes made in the source height
+comparison are included in \(B_0\) or \(B_D\).
+\end{proof}
+
+\section{Height absorption and finite rational-point searches}
+
+\begin{lemma}[integer stopping bounds]
+\label{lem:arith-enumeration}
+For an integer \(T\ge0\), every \(x\in K\) with \(h(x)\le T\)
+is a root in \(K\) of a primitive integer polynomial of degree
+\(1\le e\le r\), positive leading coefficient, and all coefficient
+absolute values at most \(M_{r,T}=2^r3^{rT}\). The resulting
+candidate list, and every finite fiber above it for a presented
+finite morphism of curves, are effectively enumerable.
+\end{lemma}
+
+\sourcecredit{The height identity is stated by
+Lal\'in \cite[p.~3, after Proposition~4]{ArithLalin2006} and proved
+by Goel--Lunia--Ray \cite[v2, pp.~3--4 and Proposition~2.17, p.~10]{ArithGoelLuniaRay2025}.
+The coefficient box and the finite-fiber endpoint below give the
+explicit stopping procedure.}
+
+
+\begin{proof}
+\label{lem:arith-enumeration:proof}
+For the primitive minimal polynomial
+\(a_e\prod_{j=1}^e(X-x_j)=\sum_{j=0}^e a_jX^j\), the product
+formula and the nonarchimedean Gauss norm give
+\[
+a_e\prod_j\max\{1,|x_j|\}=\exp(eh(x)).
+\]
+This is the height--Mahler identity stated by Lal\'in after
+Proposition~4 \cite[p.~3]{ArithLalin2006} and proved by
+Goel--Lunia--Ray \cite[v2, pp.~3--4 and Proposition~2.17, p.~10]{ArithGoelLuniaRay2025}.
+Its place normalization agrees exactly with ours. At a finite place
+their absolute value is
+\((N\mathfrak p)^{-\operatorname{ord}_{\mathfrak p}(x)/r}\);
+the real and complex exponents are respectively \(1/r\) and \(2/r\).
+Counting the two conjugate complex embeddings separately therefore
+gives the same logarithm, so \(h(x)=\log H_{\rm source}(x)\).
+
+For the denominator contribution, extend the \(p\)-adic absolute
+value to a splitting field and use the multiplicative Gauss norm.
+Primitivity gives, for every rational prime \(p\),
+\[
+1=\Bigl\|a_e\prod_j(X-x_j)\Bigr\|_p
+ =|a_e|_p\prod_j\max\{1,|x_j|_p\}.
+\]
+The roots enumerate all conjugates; the corresponding local degrees
+give exactly the finite-place contribution to \(e h(x)\).
+Summing over \(p\) gives \(\log a_e\). Adding
+\(\sum_j\log\max\{1,|x_j|\}\) proves the displayed identity.
+For \(x=0\), the polynomial \(X\) gives the same identity directly.
+The middle archimedean sum in the cited proof must contain
+\(\log^+|x_j|\): for \(x=1/2\) and \(2X-1\), replacing
+\(\log^+\) by \(\log\) would give zero instead of \(\log2\).
+Each elementary-symmetric expression for \(a_j\) is bounded by
+\(\binom ej\exp(eT)\). The inequalities \(\binom ej\le2^r\),
+\(e\le r\), \(\exp(1)<3\), and \(T\ge0\) give
+\(\binom ej\exp(eT)\le2^r3^{rT}\).
+
+There are finitely many integer coefficient tuples in these boxes.
+Factor every such polynomial over \(K\), collect its linear factors,
+and remove repeated roots. Extra candidates are harmless; no exact
+comparison with a transcendental height cutoff is needed. Given a
+computable real upper bound, interval arithmetic finds a strictly
+larger integer \(T\) in finitely many steps. A fiber of a finite
+morphism is a finite \(K\)-scheme. Zero-dimensional elimination and
+factorization give all of its \(K\)-points, including branch fibers
+and singular images when present. Checking the original equations
+removes all extraneous candidates.
+\end{proof}
+
+\paragraph{The curve and point objects in the uniform count.}
+\label{par:arith-count-objects}
+For the application of \texttt{Uniform\allowbreak{}Mordell\allowbreak{}Count\allowbreak{}Sharp.\allowbreak{}lean}, take
+its \path{SmoothCurve} object to be the structure morphism
+\(C\to\operatorname{Spec}K\). The required smoothness, properness
+and geometric integrality hold for the curve fixed above. We identify
+its differential-space definition of genus explicitly. At each
+\(P\in C\), localization gives the map
+\[
+ \Omega^1_{\mathcal O_{C,P}/K}\longrightarrow
+ \Omega^1_{K(C)/K},\qquad a\,db\longmapsto a\,db.
+\]
+The differential sheaf of a smooth curve is locally free of rank one,
+as in Stacks Tag~02G2 \cite{ArithStacks}; thus this map is
+injective. Its image is precisely the \(K\)-span
+of the forms \(a\,db\) with \(a,b\in\mathcal O_{C,P}\), which is
+the file's \path{formsOn} applied to its embedded local ring.
+Intersecting these images over all \(P\) gives
+\(H^0(C,\Omega^1_{C/K})\): a rational differential in every image
+extends near every point, and the local extensions agree on overlaps
+because they inject into the same rational differential space.
+The reverse inclusion is restriction to the generic point.
+Properness and geometric integrality give
+\(H^0(C,\mathcal O_C)=K\) by Stacks Tag~04L2(4). Stacks
+Tag~0C1A identifies the dimension of this differential space with
+\(g(C)\) \cite[Lemma~53.8.4]{ArithStacks}. Thus the file's
+\path{SmoothCurve.genus} is the genus used here. Its
+\path{SmoothCurve.Point} consists of maps
+\(\operatorname{Spec}K\to C\) whose composite with the structure
+map is the identity; forgetting and restoring this commuting-triangle
+condition are inverse maps to \(C(K)\). The numerical count therefore
+has exactly the asserted curve, genus and point set.
+
+\begin{theorem}[effective rational points through a Belyi map]
+\label{thm:arith-mordell}
+Let \(g(C)\ge2\), and use the preceding comparison constants. Put
+\[
+q=\frac{d+2}{d+1},\quad
+G=1-q\frac md=\frac{(d+2)(2g-2)-d}{d(d+1)},\quad
+V=q(B_0+\Delta_K)+C_{r,d}.
+\]
+Then \(G\ge(d+4)/(d(d+1))>0\), and every \(P\in C(K)\) obeys
+\begin{equation}
+h(\beta P)\le
+\left(\frac{qA+\sqrt{q^2A^2+4GV}}{2G}\right)^2
+\le\frac{q^2A^2}{G^2}+\frac{2V}{G}.
+\label{eq:arith-mordell-bound}
+\end{equation}
+There is a terminating algorithm listing exactly \(C(K)\).
+Moreover \(\#C(K)\le\operatorname{ack}(11,g+r+5)\).
+\end{theorem}
+
+\sourcecredit{The fixed-degree inequality of L.~Alp\"oge and an
+anonymous collaborator \cite[AbcInequalityFields.lean]{ArithAlpoge2026,ArithAlpogeProofs}
+completes Elkies's height estimate \cite[pp.~99--105]{ArithElkies1991}.
+Lemma~\ref{lem:arith-enumeration} gives the stopping argument.
+Only the final bound on the number of points uses
+\texttt{Uniform\allowbreak{}Mordell\allowbreak{}Count\allowbreak{}Sharp.\allowbreak{}lean}, \path{Count}.
+Poonen's historical discussion of exhaustive point computation is
+\cite[\S7, author pp.~9--11]{ArithPoonen1996}.}
+
+
+\begin{proof}
+\label{thm:arith-mordell:proof}
+Proposition~\ref{prop:arith-genus} gives \(m=d-(2g-2)\).
+Substitution proves the formula for \(G\), and \(2g-2\ge2\)
+gives its lower bound. At a point outside the three fibers, take
+\(n=d\) in~\eqref{eq:arith-abc} and insert the radical
+comparison. With \(t=\sqrt{h(\beta P)}\), the resulting inequality is
+\(Gt^2-qAt-V\le0\). Its leading coefficient is positive and
+\(V>0\), so its nonnegative solutions lie below its positive root.
+This is the first bound. At that root,
+\(Gt^2=qAt+V\), and
+\(2qAt\le Gt^2+q^2A^2/G\) gives the second. Points above
+\(0,1,\infty\) have projective height zero and satisfy the same
+bound. The finite enumeration lemma and solving the finite
+fibers provide termination; include the finite fiber over \(\infty\)
+separately from the enumerated values in \(K\). Finally apply L.~Alp\"oge and an anonymous collaborator \cite{ArithAlpoge2026,ArithAlpogeProofs}, \texttt{Uniform\allowbreak{}Mordell\allowbreak{}Count\allowbreak{}Sharp.\allowbreak{}lean},
+\path{Count}, to the actual
+source curve \(C\). The points counted are \(C(K)\). The file's separate \texttt{Model}
+conjunct is not used in this count.
+\end{proof}
+
+\section{Two-unit fibers and their integral model}
+
+\begin{theorem}[S-unit fibers in every genus]
+\label{thm:arith-s-unit}
+Let \(\beta:C\to\mathbb P^1_K\) be a Belyi map and \(S\) a finite
+set of finite primes. The set
+\[
+T_S(\beta)=\{P\in C(K):\beta(P),1-\beta(P)
+\in\mathcal O_{K,S}^{\times}\}
+\]
+is effectively computable. For every \(n\ge0\), its points satisfy
+\[
+h(\beta P)\le q_n(R_S+\Delta_K)+C_{r,n}.
+\]
+\end{theorem}
+
+\sourcecredit{The fixed-degree inequality of L.~Alp\"oge and an
+anonymous collaborator \cite[AbcInequalityFields.lean]{ArithAlpoge2026,ArithAlpogeProofs}
+gives the displayed bound. Bugeaud--Gy\H{o}ry's earlier explicit
+unit-equation theorem is \cite[p.~68 and \S5, pp.~76--79]{ArithBugeaudGyory1996}.
+To compare domains, take their equation coefficients equal to one,
+their coefficient ceiling equal to \(e\), and their prime set equal
+to \(S\cup S_\infty\). The present \(h\) is the logarithm of
+their multiplicative height.}
+
+
+\begin{proof}
+\label{thm:arith-s-unit:proof}
+Both units have order zero at every prime outside \(S\), so the
+radical is at most \(R_S\). Apply~\eqref{eq:arith-abc}.
+The target values are never \(0,1,\infty\). Choose an integer
+height bound, enumerate targets by
+Lemma~\ref{lem:arith-enumeration}, and solve the finite fibers.
+For each candidate, factor the two principal fractional ideals of
+\(\beta(P)\) and \(1-\beta(P)\). Retain it exactly when every
+prime in their supports lies in \(S\). Ideal factorization and exact
+arithmetic in a number field terminate. The height bound proves
+exhaustiveness. This argument has no genus restriction.
+\end{proof}
+
+\begin{proposition}[an integral-closure model with exactly these points]
+\label{prop:arith-integral-model}
+Let \(R=\mathcal O_K[t,t^{-1},(1-t)^{-1}]\), embedded in \(K(C)\)
+by \(t\mapsto\beta\), and let \(A\) be its integral closure in
+\(K(C)\). It is a finite \(R\)-algebra. Its generic fiber is the
+coordinate ring of
+\(U=C\setminus\beta^{-1}\{0,1,\infty\}\), and for every finite
+\(S\) there is a natural bijection
+\[
+\operatorname{Hom}_{\mathcal O_K\text{-alg}}(A,\mathcal O_{K,S})
+\longleftrightarrow T_S(\beta).
+\]
+The rings and both maps are effectively computable from the presented
+curve and morphism.
+\end{proposition}
+
+\sourcecredit{The finite-normalization inputs are
+Stacks Tags~0334, 0335 and 0AVK \cite{ArithStacks}.
+The algorithm is de Jong's method in Matsumoto's arithmetic-ring form
+\cite[\S3, Remark~4 and Propositions~5--6; \S4, Proposition~7]{ArithMatsumoto2000}.
+The specified ring and the two inverse evaluation maps are proved below.}
+
+
+\begin{proof}
+\label{prop:arith-integral-model:proof}
+The fraction field extension \(K(C)/K(t)\) has degree \(d\).
+The ring \(\mathcal O_K\) is a characteristic-zero Dedekind ring,
+hence Nagata; a finite-type algebra over it is Nagata. These exact
+facts are Stacks Tags 0335 and 0334. Thus the integral closure of
+\(R\) in this finite extension is a finite \(R\)-module; this is
+also the specialization of relative normalization, Tag 0AVK, to
+\(\operatorname{Spec}K(C)\to\operatorname{Spec}R\).
+Normalization commutes with localization. Its generic fiber is
+therefore the normalization of
+\(K[t,t^{-1},(1-t)^{-1}]\) in \(K(C)\). The restriction of
+\(\beta\) to \(U\) is finite, \(U\) is normal, and its function
+field is \(K(C)\). The uniqueness of integral closure identifies
+that normalization with \(U\), rather than merely producing a
+birational comparison.
+
+An algebra map \(A\to\mathcal O_{K,S}\) takes \(t\) and \(1-t\)
+to units because their inverses lie in \(R\). Extending scalars to
+\(K\) gives a point of \(U(K)\), and hence of \(T_S(\beta)\).
+Conversely, a point \(P\in T_S(\beta)\) evaluates \(R\) in
+\(\mathcal O_{K,S}\). Each \(a\in A\) satisfies a monic polynomial
+over \(R\). Evaluation at \(P\), which is defined because
+\(a\in\Gamma(U,\mathcal O_U)\), makes \(a(P)\in K\) integral
+over \(\mathcal O_{K,S}\). That ring is integrally closed in \(K\),
+so \(a(P)\in\mathcal O_{K,S}\). This is the inverse map.
+Both constructions are evaluation, and thus are visibly inverse
+and compatible with enlarging \(S\).
+
+For effectivity, represent the finite function-field extension by
+a primitive element and its polynomial. Multiplying the primitive
+element by a common denominator of the polynomial coefficients gives
+an element \(\theta\) integral over \(R\), still generating
+\(K(C)\) over \(K(t)\). Thus \(B=R[\theta]\) is a finite integral
+order with fraction field \(K(C)\). It has a finite presentation
+over \(\mathbb Z\), is a domain of characteristic zero, and its
+normalization is \(A\). These are precisely the arithmetic-ring
+inputs of Matsumoto's arithmetic form of de Jong's normalization method,
+\S3, Remark~4 and Proposition~5.
+
+For completeness, the stopping mechanism is the following. From a
+presentation of the current order \(B_i\), compute the radical
+ideal \(I_i\) of an ideal covering its singular locus and containing
+a nonzero element. Replace \(B_i\) by
+\[
+B_{i+1}=(I_i:I_i)_{K(C)}
+       =\{x\in K(C):xI_i\subset I_i\}.
+\]
+The arithmetic radical and idealizer computations in that section
+give finite presentations and decide equality. Multiplication on
+the faithful finite module \(I_i\) shows that \(B_{i+1}\) is
+integral over \(B_i\), so it lies in \(A\). If \(B_i\ne A\),
+choose an associated prime \(P\) of \(A/B_i\) and an element
+\(x+B_i\) with annihilator \(P\). At such a prime \(B_i\) is
+not normal, so \(I_i\subset P\). For \(y\in I_i\), one has
+\(xy\in B_i\); a monic equation for \(x\) then gives
+\((xy)^n\in I_i\) for some \(n\ge1\). Radicality yields
+\(xy\in I_i\), and hence \(x\in B_{i+1}\setminus B_i\).
+This is the idealizer criterion of Matsumoto, Proposition~7(1).
+For a normal order, the same integrality observation gives equality.
+The increasing chain is a chain of \(R\)-submodules of the finite
+noetherian \(R\)-module \(A\), and therefore stops. Its first fixed
+point is exactly \(A\), supplying a finite presentation and module
+generators.
+The point computation itself already terminates by
+Theorem~\ref{thm:arith-s-unit}, so this model introduces no
+new search for points without a stopping bound.
+\end{proof}
+
+\section{Affine boundary, plane coordinates and integral points}
+
+\begin{proposition}[an explicit finite birational plane map]
+\label{prop:arith-plane-map}
+Let \(U/K\) be a smooth geometrically connected affine curve,
+presented with coordinate generators \(z_1,\ldots,z_N\).
+Let \(C\) be its smooth projective completion and
+\(D=(C\setminus U)_{\rm red}\). One can compute integral linear
+combinations \(x,y\) of these generators such that
+\[
+K(C)=K(x,y),\qquad \operatorname{supp}(x)_\infty=D.
+\]
+The map \(\nu:U\to V(G)\), \(P\mapsto(x(P),y(P))\), is finite
+and birational for an effectively computable geometrically
+irreducible \(G\in K[X,Y]\). Its geometric places at infinity are
+exactly \(D\).
+\end{proposition}
+
+\sourcecredit{Grant's Proposition~2 gives the integral
+birational plane-presentation method
+\cite[pp.~82--83]{ArithGrant1994}. The proof below additionally
+chooses a pole at every boundary point and identifies the entire
+finite normalization and its geometric pole set.}
+
+
+\begin{proof}
+\label{prop:arith-plane-map:proof}
+The complement \(D\) is nonempty: otherwise \(U\) would be
+proper, its regular functions would be constant, and its affine
+coordinate ring could not have transcendence degree one.
+Every generator has poles only in \(D\). At every geometric point
+\(Q\) of \(D\), at least one generator has a pole. Work over
+\(\overline K\). If all \(z_i\) belonged to
+\(\mathcal O_{C_{\overline K},Q}\), their defining equations would
+give a morphism
+\(\operatorname{Spec}\mathcal O_{C_{\overline K},Q}\to U_{\overline K}\).
+Its composite with \(U_{\overline K}\hookrightarrow C_{\overline K}\)
+and the canonical local morphism to \(C_{\overline K}\) agree on
+the generic point. The equalizer is closed by separatedness and
+contains that dense point, so these morphisms agree everywhere.
+Their closed-point images would give \(Q\in U_{\overline K}\), a
+contradiction.
+
+At each of the finitely many geometric points in \(D\), let the
+largest pole order among the \(z_i\) be \(m>0\). A linear
+combination loses that leading pole only if its integer coefficient
+vector satisfies one nonzero linear equation over
+\(\overline K\), obtained from the leading Laurent coefficients.
+The union of these finitely many proper hyperplanes cannot contain
+\(\mathbb Z^N\): a nonzero polynomial over an infinite
+characteristic-zero field cannot vanish on the whole integer grid,
+as follows by induction on the number of variables. Choose an
+integer vector outside the union. Its combination \(x\) has poles
+at exactly \(D\), so is nonconstant. Pole divisors can be computed
+on the normalization of a projective closure, so integer vectors
+can be tested in order until such an \(x\) is found.
+
+The nonconstant map \(x:C\to\mathbb P^1\) is finite. Its inverse
+image of \(\mathbb A^1\) is exactly \(U\), proving that
+\(\Gamma(U,\mathcal O_U)\) is finite over \(K[x]\). The field
+extension \(K(C)/K(x)\) is finite and separable. Its embeddings
+into a normal closure are separated by the generators \(z_i\):
+two distinct embeddings cannot agree on all of them. For each pair
+of embeddings, equality on \(\sum b_i z_i\) is therefore another
+proper linear condition on the integer coefficients \(b_i\).
+Avoiding their finite union gives a primitive element \(y\),
+with \(K(C)=K(x,y)\). Again an enumeration of integer vectors
+terminates; minimal-polynomial degree, or linear algebra in the
+finite extension, certifies that the required degree is reached.
+
+The kernel of \(K[X,Y]\to K(C)\), \((X,Y)\mapsto(x,y)\), is a
+height-one prime and hence is generated by an irreducible polynomial
+\(G\). Elimination computes it. Since \(K(C)\) is the function
+field of a geometrically integral curve and equals \(K(x,y)\),
+the same kernel after scalar extension is prime; thus \(G\) is
+geometrically irreducible. The normal ring
+\(\Gamma(U,\mathcal O_U)\) is finite over \(K[x]\), and the same
+finite module generators also generate it over the intermediate
+ring \(K[x,y]\). Thus \(\nu\) is finite. Equality of fraction
+fields makes it birational, and normality identifies \(U\) with
+the normalization of \(V(G)\).
+
+A geometric place where \(x\) or \(y\) has a pole lies in \(D\),
+and every point of \(D\) is already a pole of \(x\). The two sets
+are therefore equal. This proves the place count without assuming
+that the projective plane closure is smooth. All chosen coefficients
+are integers; original coordinates integral outside \(S\) give
+\(x,y\in\mathcal O_{K,S}\). Function-field linear algebra gives
+the inverse rational expressions for the \(z_i\), while solving
+the finite algebra gives the entire fibers, including exceptional
+ones where those rational expressions have denominators zero.
+\end{proof}
+
+\subsection{The exact geometric meaning of the input predicates}
+\label{sec:arith-places}
+Let \(\overline C=C\times_K\overline{\mathbb Q}\), using a fixed
+embedding of \(K\), and let
+\(\Omega=\overline{\mathbb Q}(\overline C)\). Each geometric
+point \(P\) has a normalized discrete order \(\operatorname{ord}_P\).
+In the ordered multiplicative integer group with zero used in
+\texttt{Effective\allowbreak{}Mordell.\allowbreak{}lean} and \texttt{Effective\allowbreak{}Mordell\allowbreak{}Sharp.\allowbreak{}lean}, put
+\[
+v_P(0)=0,\qquad
+v_P(f)=\operatorname{WithZero.exp}(-\operatorname{ord}_P(f))
+\quad(f\ne0).
+\]
+Here \(\operatorname{WithZero.exp}\) writes an additive integer as
+an element of that multiplicative group. Additivity of orders for a
+product and the order inequality for a sum give exactly the valuation
+axioms. Every nonzero constant has value one. If \(t\) is a
+uniformizer, then \(v_P(t^{-n})=\operatorname{WithZero.exp}(n)\)
+for every integer \(n\), and zero supplies the zero value. Thus the
+valuation is surjective and belongs to the input's \path{Place} subtype.
+
+Conversely, let \(v\) belong to that subtype and let
+\(R_v=\{f:v(f)\le1\}\). Its constants have value one. Properness
+gives a unique center on \(\overline C\). The center is closed,
+since a generic center would put all of \(\Omega\) in \(R_v\)
+and force a trivial valuation. The smooth local ring at that center
+is a discrete valuation ring dominated by \(R_v\). For a
+uniformizer \(t\), write
+\(v(t)=\operatorname{WithZero.exp}(-e)\), with \(e>0\).
+Every \(f\in\Omega^*\) is \(ut^n\), with \(u\) a unit of
+that local ring. Both \(u\) and \(u^{-1}\) lie in \(R_v\),
+so \(v(u)=1\). Every nonzero value therefore has exponent divisible
+by \(e\); surjectivity forces \(e=1\). This proves \(v=v_P\),
+and uniqueness of the center proves injectivity as well.
+
+A finite-support integer function \(E\) on these places corresponds
+to the divisor \(\sum_P E(v_P)P\) of the same degree. For \(f\ne0\),
+\[
+\begin{aligned}
+v_P(f)\le\operatorname{WithZero.exp}(E(v_P))
+&\ \Longleftrightarrow\ -\operatorname{ord}_P(f)\le E(v_P)\\
+&\ \Longleftrightarrow\ \operatorname{ord}_P(f)+E(v_P)\ge0.
+\end{aligned}
+\]
+Zero belongs to both sets. The set whose linear span occurs in
+\path{Genus} is consequently the Riemann--Roch space \(L(E)\),
+already a vector subspace. For \(\deg E\ge2g-1\), the complementary
+canonical divisor has negative degree, so Riemann--Roch gives
+\(\dim L(E)+g=\deg E+1\). The integer \(N=2g-1\) is thus the
+required witness in that predicate.
+
+Finally, \(1<v_P(f)\) means exactly that \(f\) has a pole at
+\(P\); the zero function contributes no pole. The preceding plane
+construction proves that the pole union of \(x,y\) is precisely
+\(D\). Hence the input's \path{Type'} set
+\(\{v:1<v(x)\text{ or }1<v(y)\}\) has cardinality \(s\).
+These bijections give the actual \path{Place}, \path{Genus}, and
+\path{Type'} objects in the theorems of L.~Alp\"oge and an anonymous
+collaborator \cite{ArithAlpoge2026,ArithAlpogeProofs}.
+
+\begin{theorem}[a completely numerical effective Siegel bound]
+\label{thm:arith-siegel}
+In the preceding proposition put \(g=g(C)\), \(s=\deg D\), and
+assume \(2g-2+s>0\). Compute \(\delta=\deg G\) and a real
+\(H\ge0\) bounding every coefficient height of \(G\). Every point
+with all original coordinates in \(\mathcal O_{K,S}\) maps to a
+pair with
+\[
+\max\{h(x),h(y)\}\le
+\delta^{2^{420}}
+\left(H+R_S+\Delta_K+(1+\log r)^{2^{55}}\right).
+\]
+All such points are exactly computable.
+\end{theorem}
+
+\sourcecredit{L.~Alp\"oge and an anonymous collaborator \cite{ArithAlpoge2026,ArithAlpogeProofs},
+\texttt{Effective\allowbreak{}Mordell\allowbreak{}Sharp.\allowbreak{}lean},
+\texttt{Arithmetic.\allowbreak{}Integral\allowbreak{}Points.\allowbreak{}All\allowbreak{}Degrees.\allowbreak{}Siegel}.
+The preceding valuation and divisor maps identify its predicates
+on the actual plane presentation.}
+
+
+\begin{proof}
+\label{thm:arith-siegel:proof}
+We apply L.~Alp\"oge and an anonymous collaborator \cite{ArithAlpoge2026,ArithAlpogeProofs}, \texttt{Effective\allowbreak{}Mordell\allowbreak{}Sharp.\allowbreak{}lean},
+\texttt{Arithmetic.\allowbreak{}Integral\allowbreak{}Points.\allowbreak{}All\allowbreak{}Degrees.\allowbreak{}Siegel}.
+The source's \texttt{Type'} asks for an irreducible equation, a
+one-variable function field generated by its two coordinates,
+its genus, and the number of normalized geometric places where
+one of the coordinates has a pole. The finite birational map just
+constructed supplies the same function field, and its normalization
+is \(C\). The valuation of a local parameter at a geometric point
+identifies these places with the closed points after extending to
+\(\overline{\mathbb Q}\); conversely properness supplies the
+center of every such place, and smoothness makes its local ring a
+discrete valuation ring. Riemann--Roch for \(C\) gives the eventual
+dimension equality in the source's \texttt{Genus} predicate. The
+pole set has cardinal \(s\), by the preceding proposition.
+
+The hypotheses \(2g+s>2\), total degree at most \(\delta\), and
+coefficient bound \(H\) therefore hold with these actual objects.
+Integral input coordinates imply integral \(x,y\). Substitution
+into the stated bound gives the displayed expression;
+\(\texttt{fieldTerm}\) is precisely
+\(\Delta_K+(1+\log r)^{2^{55}}\).
+
+Choose a larger integer height bound and enumerate all pairs of
+candidate coordinates. Test \(G(x,y)=0\), solve each finite
+normalization fiber, and check the original equations and the
+\(S\)-integrality of every original coordinate. Every wanted point
+survives, every retained point has the required properties, and every
+stage is finite. Retaining every branch above a singular plane
+point prevents loss of points in that part of the normalization.
+\end{proof}
+
+\paragraph{Two projective-genus coordinate bounds.}
+For \(g\ge2\), the same function-field and valuation identifications
+give the\newline
+\texttt{Arithmetic.\allowbreak{}Integral\allowbreak{}Points.\allowbreak{}All\allowbreak{}Degrees.\allowbreak{}Mordell} bound
+in \texttt{Effective\allowbreak{}Mordell\allowbreak{}Sharp.\allowbreak{}lean}, due to L.~Alp\"oge and an
+anonymous collaborator \cite{ArithAlpoge2026,ArithAlpogeProofs}:
+\[
+h(x),h(y)\le\delta^{2^{420}}
+\left(H+\Delta_K+(1+\log r)^{2^{55}}\right).
+\]
+Their \texttt{Mordell\allowbreak{}Plane\allowbreak{}Curves.\allowbreak{}lean},
+\texttt{Explicit\allowbreak{}Bounds.\allowbreak{}Curve\allowbreak{}Heights.\allowbreak{}mordell\_\allowbreak{}height\_\allowbreak{}max\_\allowbreak{}le}
+\citep[project 11]{ArithAlpogeProofs}, gives the further bound
+\[
+\begin{aligned}
+\max\{h(x),h(y)\}\le{}&
+(15\delta r)^{2\cdot10^9r}
+\bigl(1+H+\log|\operatorname{disc}K|\bigr)\\
+&+(15\delta r)^{4\cdot10^{16}r}.
+\end{aligned}
+\]
+Both formulas use the genus of the smooth projective normalization
+and permit a singular plane equation. The separate
+\path{SmoothPlane} theorem requires its smooth homogeneous equation
+predicate; these displayed bounds retain the hypotheses and
+exponents of the two stated theorems.
+
+\begin{theorem}[the Belyi--abc integral-point bound]
+\label{thm:arith-log-belyi}
+For \(U=C\setminus D\) in the preceding theorem, compute a Belyi
+map containing \(D\) in its three fibers. Put
+\[
+\begin{aligned}
+\gamma&=2g-2+s,& m_0&=\deg(B-D)=d-\gamma,\\
+q&=\frac{d+2}{d+1},&
+G_D&=\frac{(d+2)\gamma-d}{d(d+1)}.
+\end{aligned}
+\]
+Use the actual effective integral comparison constants
+\(A_D,B_D,S_0\), replace \(S\) by \(S'=S\cup S_0\), and set
+\(V_D=q(B_D+R_{S'}+\Delta_K)+C_{r,d}\).
+Then \(G_D\ge2/(d(d+1))>0\), and every \(S\)-integral point has
+\[
+h(\beta P)\le
+\left(\frac{qA_D+\sqrt{q^2A_D^2+4G_DV_D}}{2G_D}\right)^2.
+\]
+This supplies a second terminating enumeration of the integral points.
+\end{theorem}
+
+\sourcecredit{The fixed-degree inequality of L.~Alp\"oge and an
+anonymous collaborator \cite[AbcInequalityFields.lean]{ArithAlpoge2026,ArithAlpogeProofs}
+completes the reductions of Elkies
+\cite[p.~105]{ArithElkies1991} and Surroca
+\cite[Theorem~1 and \S4]{ArithSurroca2004}.}
+
+
+\begin{proof}
+\label{thm:arith-log-belyi:proof}
+Proposition~\ref{prop:arith-genus} gives
+\(\deg B=d+2-2g\). Subtracting \(\deg D=s\) gives
+\(m_0=d-\gamma\). Since \(\gamma\) is a positive integer,
+\((d+2)\gamma-d\ge2\), proving the lower bound for \(G_D\).
+An \(S\)-integral point is also \(S'\)-integral. Outside the three
+fibers, the integral radical comparison followed by
+\eqref{eq:arith-abc} with \(n=d\) gives
+\[
+G_Dt^2-qA_Dt-V_D\le0,\qquad t=\sqrt{h(\beta P)}.
+\]
+Its positive root yields the bound. The three fibers are finite and
+their target heights zero. Add them separately, enumerate all
+bounded target values, solve the finite fibers, and retain the points
+of the original affine presentation with the original
+\(S\)-integrality. Enlarging \(S\) was used to obtain an exhaustive
+upper bound; the final test is still the initially specified one.
+\end{proof}
+
+\begin{example}[the exact logarithmic range]
+\label{ex:arith-log-boundary}
+The inequality \(2g-2+s>0\) means \(s\ge3\) for \(g=0\),
+\(s\ge1\) for \(g=1\), and holds for every \(s\ge0\) when
+\(g\ge2\). This follows by substituting the integer values of
+\(g\). For \(\mathbb P^1\setminus\{0,\infty\}\), it is zero.
+The coordinate ring is \(\mathbb Q[t,t^{-1}]\), and each
+\(t=2^j\), \(j\in\mathbb Z\), gives an integral point of its
+standard model over \(\mathbb Z[1/2]\); their heights
+\(|j|\log2\) are unbounded. Thus the positive coefficient used in
+the preceding proof has an actual infinite-family boundary control.
+\end{example}
+
+\sourcecredit{The boundary range is the one used in
+Surroca's Theorem~1 \cite{ArithSurroca2004} and in the preceding
+coordinate-height theorem. The displayed model and evaluations give
+the explicit equality-case control.}
+
+
+\section{Exact fibers and coefficient transport}
+
+The following examples compute complete fibers or exhibit the
+exact maps between conjugate coefficient presentations. Each tests a
+specific degree, marking or height coefficient from the preceding methods.
+
+\begin{example}[the spherical cubic and the prime two]
+\label{ex:arith-cubic}
+The units of \(\mathbb Z[1/2]\) are \(\pm2^j\), \(j\in\mathbb Z\).
+The ordered unit solutions of \(u+v=1\) are exactly
+\[
+(-1,2),\quad(2,-1),\quad(1/2,1/2).
+\]
+Indeed, write \(u=\epsilon2^a,v=\delta2^b\). If \(a<b\), the
+sum \(2^a(\epsilon+\delta2^{b-a})\) has 2-adic order \(a\), so
+\(a=0\). Then \(\epsilon+\delta2^b=1\); \(b>0\) forces
+\(\epsilon=-1,\delta=1,b=1\). The case \(b<a\) is symmetric.
+If \(a=b\), then \((\epsilon+\delta)2^a=1\), forcing both signs
+positive and \(a=-1\).
+
+For \(f(z)=1-(1-z)^3\), a rational point over a target \(u\) has
+\((1-z)^3=1-u\). The three possible right sides are
+\(2,-1,1/2\). Only \(-1\) is a rational cube: the 2-adic orders
+of the other two are \(1\) and \(-1\), whereas a rational cube
+has every prime order divisible by three. Thus the only rational
+point in the S-unit fiber set is \(z=2\), with \(f(2)=2\).
+The zero fiber has three distinct geometric points, the fiber over
+one has the single point \(1\), and the pole fiber has the single
+point \(\infty\). Hence \(m=5=d+2\), in agreement with genus zero.
+\end{example}
+
+\sourcecredit{The map is a counterexample to the assertion on Grothendieck's
+scan~3 \cite[scan~3]{GrothCote81}.
+The complete two-unit computation and finite lift here give an exact small instance of
+Theorem~\ref{thm:arith-s-unit}.}
+
+
+\begin{example}[Fermat sources]
+\label{ex:arith-fermat}
+For \(a\ge2\), the Fermat equation
+\(X^a+Y^a=Z^a\) is smooth in characteristic zero: its three partial
+derivatives vanish simultaneously only at the forbidden zero vector.
+It is geometrically connected (equivalently its smooth plane curve
+is geometrically irreducible); one direct verification is that
+\(Y^a-(1-X^a)\) is Eisenstein in the local ring at any simple root
+of \(1-X^a\), so is irreducible over \(\overline K(X)\).
+For \(\beta=(X/Z)^a\), a generic fiber has \(a\) choices of
+\(X/Z\) and \(a\) choices of \(Y/Z\), giving degree \(a^2\).
+Away from the three values, the affine equations
+\(x^a=t,y^a=1-t\) have nonzero partial derivatives in \(x,y\),
+so define an unramified cover. Each distinguished fiber has \(a\)
+distinct points. Therefore \(m=3a\), and
+\[
+g=1+\frac{a^2-3a}{2}=\frac{(a-1)(a-2)}2.
+\]
+For \(a=4\), \(d=16,m=12\) and
+\(G=1-(18/17)(12/16)=7/34\). For \(a=3\),
+\(d=m=9\) and \(G=1-11/10=-1/10\). This computes exactly why
+the height absorption in Theorem~\ref{thm:arith-mordell} does not
+apply to that genus-one source. The unit-fiber proof uses only
+the radical support and applies to it without that height absorption.
+\end{example}
+
+\sourcecredit{The geometric calculation uses the
+reduced-fiber identity in Proposition~\ref{prop:arith-genus}.
+The height coefficient is that of L.~Alp\"oge and an anonymous collaborator \cite{ArithAlpoge2026,ArithAlpogeProofs}, \texttt{Abc\allowbreak{}Inequality\allowbreak{}Fields.\allowbreak{}lean},
+in Elkies's reduction \cite{ArithElkies1991}.}
+
+
+\begin{example}[a quartic with conjugate markings]
+\label{ex:arith-quartic}
+Let
+\[
+ b(t)=4t^3-3t^4,\qquad w=\frac{-1+\sqrt{-2}}3,
+ \qquad f_w(z)=b(wz).
+\]
+Then $f_w$ is normalized, its coefficient field is
+$\mathbb Q(\sqrt{-2})$, and its passport is
+$((3,1),(2,1,1),(4))$. The conjugate maps $f_w,f_{\bar w}$ define
+one unmarked dessin and two distinct three-point marked dessins.
+The deck group of $b$ is trivial.
+\end{example}
+
+\sourcecredit{This worked marking comparison uses Guillot's
+source-isomorphism convention \cite[\S2.2 and \S4]{ArithGuillot2014}.}
+
+
+\begin{proof}
+\label{ex:arith-quartic:proof}
+We have $3w^2+2w+1=0$, hence
+\[
+ w^3=\frac{w+2}{9},\qquad w^4=\frac{4w-1}{27},\qquad
+ f_w(z)=\frac{4(w+2)}9z^3+\frac{1-4w}{9}z^4.
+\]
+The last two coefficients sum to one. Thus $f_w(0)=0$,
+$f_w(1)=1$, and $f_w(\infty)=\infty$. All coefficients are in
+$\mathbb Q(w)$, and the coefficient of $z^3$ recovers $w$ by
+$w=9[z^3]f_w/4-2$. Therefore the coefficient field is exactly
+$\mathbb Q(w)=\mathbb Q(\sqrt{-2})$.
+
+The factorizations and derivative
+\[
+ b=t^3(4-3t),\qquad
+ b-1=-(t-1)^2(3t^2+2t+1),\qquad
+ b'=12t^2(1-t)
+\]
+show that the only finite critical values are $0,1$, and give the
+stated black and white indices. Infinity is the unique pole, of
+order four. Precomposition with a source automorphism preserves all
+these indices. A deck automorphism of $b$ fixes the unique black
+point of index three, the unique white point of index two, and the
+unique pole, namely $0,1,\infty$. An automorphism of $\mathbb P^1$
+fixing these three points is the identity: writing it as
+$(at+b)/(ct+d)$ first forces $b=c=0$, then $a=d$. This proves deck
+rigidity.
+
+Conjugation interchanges $w,\bar w$ and hence the two coefficient
+tuples. The explicit source isomorphism
+\[
+ \phi(z)=\frac{w}{\bar w}z,
+ \qquad f_{\bar w}\circ\phi=f_w
+\]
+identifies their unmarked Belyi maps and therefore their dessins.
+A three-point marked isomorphism would fix $0,1,\infty$ and thus
+would be the identity. The coefficients of $z^3$ are different, so
+the maps are not equal and no such marked isomorphism exists.
+\end{proof}
+
+The exhibited source scaling sends the marked point one to
+\(w/\bar w\ne1\), locating the exact obstruction to preserving
+the marking within the unmarked isomorphism.
+
+\begin{example}[Jones's unmarked conjugate pair]
+\label{ex:arith-jones}
+Put
+\[
+\begin{aligned}
+ T_5(t)&=16t^5-20t^3+5t,&P_5(t)&=\frac{T_5(t)+1}{2},\\
+ c_\pm&=\frac{1\pm\sqrt5}{4},&F_\pm(z)&=P_5(z^2+c_\pm).
+\end{aligned}
+\]
+These degree-ten Belyi polynomials have coefficient field
+$\mathbb Q(\sqrt5)$ and the same passport
+\[
+ ((4,2,2,1,1),(2,2,2,2,1,1),(10)).
+\]
+Their dessins have four arm-length multisets
+$\{1,1,4,4\}$ and $\{2,2,3,3\}$ at the unique vertex of valency
+four. They are nonisomorphic as unmarked dessins and are exchanged
+by $\sqrt5\mapsto-\sqrt5$.
+\end{example}
+
+\sourcecredit{This is Jones's \(n=5\), \(k=1,3\)
+specialization of \S8, Example~1 and Figure~15
+\cite[pp.~25--27]{ArithJones1997}. The coefficient field, passport
+and two arm multisets are computed explicitly.}
+
+
+\begin{proof}
+\label{ex:arith-jones:proof}
+The elementary cosine recurrence gives
+$T_5(\cos\theta)=\cos(5\theta)$. Its four finite critical points
+are $c_k=\cos(k\pi/5)$, $1\le k\le4$, all simple as critical
+points, and $P_5(c_k)=(1+(-1)^k)/2$. The two odd indices give
+black points of index two, while $-1$ is the remaining simple black
+point. The two even indices give white points of index two, while
+$1$ is the remaining simple white point. These statements can also
+be read from the degree-four derivative of $T_5$; there are no
+remaining finite critical points.
+
+Here $c_+=c_1$ and $c_-=c_3$. For either choice $c=c_k$, the map
+$z\mapsto z^2+c$ is branched only at $0,\infty$, and $c$ is a black
+point of $P_5$ of index two. Therefore its point $z=0$ has composite
+index four. The other double black point has two preimages, each
+of index two; the simple black point has two simple preimages.
+Neither even critical point nor the simple white endpoint equals
+$c$. Their two preimages give four white indices two and two white
+indices one. Infinity has index ten. This proves the Belyi property
+and the passport directly. Expanding
+$P_5(t)=8t^5-10t^3+(5/2)t+1/2$ shows that the coefficient of $z^8$
+in $F_\pm$ is $40c_\pm$. All other coefficients lie in
+$\mathbb Q(c_\pm)$, and this coefficient recovers $c_\pm$, so the
+coefficient field is exactly $\mathbb Q(\sqrt5)$.
+
+For $u\in(0,1)$, the equation $P_5(t)=u$ has five distinct real
+solutions in $(-1,1)$, one on each monotonic cosine interval between
+the successive $c_k$, including the endpoints $c_0=1,c_5=-1$.
+They exhaust the five roots of the polynomial equation. By closure,
+$P_5^{-1}([0,1])=[-1,1]$, partitioned into a path with five edges.
+Under $z^2+c$, the inverse image of this interval consists exactly
+of the real and imaginary segments through zero: $z^2$ must be real,
+and its admissible interval is $[-1-c,1-c]$. The two real arms
+lift the $k$ edges from $c_k$ to $1$, and the two imaginary arms
+lift the $5-k$ edges from $c_k$ to $-1$. Thus their lengths are
+$k,k,5-k,5-k$. For $k=1$ and $k=3$ this gives the two asserted
+multisets. Every vertex besides the center has valency at most two.
+Any graph isomorphism must fix the unique valency-four vertex and
+permute its arms, preserving their lengths. The unequal multisets
+exclude such an isomorphism, even before the cyclic orders are
+required to be preserved. Finally, conjugation sends $c_+$ to
+$c_-$ and acts coefficientwise in the displayed polynomial, so it
+exchanges the two dessins.
+\end{proof}
+
+\subsection{Galois conjugation and powers of the rotations}
+\label{arith:sub-rotations}
+A dessin supplies two permutations, one at the black vertices
+and one at the white vertices. Given their cycle lengths,
+can we see how a conjugation of coefficients will change
+the pair? The distinction between a power at each vertex
+and a single operation on the whole dessin matters even for
+a polynomial over a quadratic field.
+
+\paragraph{What a conjugation preserves.}\label{arith:par-inertia}
+Take an algebraic Belyi pair \((X,f)\), keeping the target
+coordinate fixed. Apply \(\sigma\in
+\operatorname{Gal}(\overline{\mathbb Q}/\mathbb Q)\) to the
+equations of the curve and the function together.
+An isomorphism of pairs goes to an isomorphism of the conjugate
+pairs. The normal closure goes to the normal closure, since
+conjugation preserves composita and embeddings over the target.
+It transports the deck group \(G\) and the subgroup \(H\) fixing
+the intermediate field of \(X\). This gives an identification
+of the two transitive permutation groups on the sheets.
+The centralizer of the action on \(G/H\) consists of the
+equivariant permutations. The image of \(H\) can be any
+\(gH\) with \(g^{-1}Hg=H\) and determines the permutation.
+Using inverse right multiplication gives the automorphism group
+\(N_G(H)/H\). Thus this group too is preserved
+\citep[Theorem~4.11 and Lemma~4.12]{ArithGuillot2014}.
+We use left cosets, equivalent by inversion to Guillot's
+right cosets with their right action.
+
+For a positive inertia generator of order \(e\) on the normal
+closure choose a local coordinate in which the map is
+\(u\mapsto u^e\). Its multiplier \(\zeta_e\) becomes
+\(\zeta_e^k\) if \(\sigma\) has cyclotomic residue \(k\)
+modulo \(e\). To recover the positive generator in the
+transported coordinates take the power \(k^{-1}\bmod e\).
+Writing the action with \(\sigma^{-1}\) interchanges the two
+exponents. Thus each branch cycle is determined up to conjugacy
+by its own power rule. The three conjugating elements can differ
+\citep[Proposition~4.10]{ArithGuillot2014}.
+The passport survives, and so does the genus, since for degree
+\(d\) we have
+\(2-2g=c(\sigma_0)+c(\sigma_1)+c(\sigma_\infty)-d\),
+where \(c\) counts cycles.
+
+\paragraph{Where Wilson's operations apply.}
+\label{arith:par-wilson}
+For rotations of orders \(p,q\) let \(m=\operatorname{lcm}(p,q)\).
+Wilson's \(H_j\) replaces both rotations by their \(j\)-th
+powers for \(j\) a unit modulo \(m\). It preserves the cyclic
+subgroups and can change the face lengths. In the regular
+case, an equivariant identification of the underlying bipartite
+graphs transports the stabilizers at both ends of a chosen edge.
+The positive rotations there then determine all rotations by
+transitivity on edges. The local calculation gives
+\(j=k^{-1}\bmod m\) in the situation of
+\citep[Theorem~1]{IVJSW}.
+
+Jones, Streit and Wolfart
+\citep[Theorems~2--3]{IVJSW} give the corresponding orbit
+statements. In Theorem~2 the regular dessins have common type
+\((p,q,r)\), they constitute one Wilson orbit, and the family
+of Belyi pairs is Galois invariant. Under these hypotheses
+they form a single Galois orbit with minimal field of definition
+\[
+ \mathbb Q(\zeta_m)^{\,\{j:H_j D\simeq D\}} .
+\]
+Indeed the theorem identifies conjugation within the family
+by the inverse multiplier. All units occur, and inversion leaves
+the stabilizer subgroup unchanged. In Theorem~3 the two
+rotations may be powered separately, by indices \(i,j\).
+The regular family again has common type and is Galois stable,
+forms an orbit under the indicated two-parameter operations,
+and its index set is closed under scalar units. The Galois
+orbit through \((i,j)\) consists of the classes with indices
+\((ki,kj)\). For its field one takes the subgroup fixing the
+class of that particular pair. The separate branch conjugacies
+alone would not identify such an orbit.
+
+\paragraph{A common regular cover.}\label{arith:par-common-cover}
+There is also a way to make invariance automatic.
+Let \(F_2\) now denote a free group on two generators, and
+let \(G\) be finite and generated by two elements.
+Regular dessins with this group correspond to kernels
+\(N_i\) of epimorphisms \(F_2\to G\), since two maps with the
+same kernel differ by an automorphism of \(G\).
+There are finitely many generating pairs. As in Jones
+\citep[\S5]{Jones2013}, put
+\[
+ K(G)=\bigcap_{i=1}^{s}N_i,\qquad
+ \overline G=F_2/K(G)\ \hookrightarrow\ G^s .
+\]
+The product map has kernel \(K(G)\) and surjects on each
+factor. Every automorphism of \(F_2\) permutes these kernels.
+The corresponding regular dessin \(U(G)\) dominates every
+member and is the smallest such connected regular cover, since
+a kernel lying in every \(N_i\) lies in their intersection.
+Galois conjugation permutes the members and preserves this
+property. Thus the field of moduli of \(U(G)\) is \(\mathbb Q\).
+
+For descent mark a point over \(t=2\). The deck group of a
+connected regular cover acts simply transitively on this
+unramified fiber. There is a unique isomorphism from each
+conjugate carrying the conjugate point to the chosen one.
+Both ways of composing two such identifications agree by
+uniqueness. Taking a finite Galois extension over which the
+model and point are defined suffices, since any automorphism
+fixing these data fixes the unique identifications as well.
+The resulting Weil cocycle descends the pair. One can instead
+mark a point over zero, as in \citep{IVMapsDec4}. Transitivity
+still preserves the field of moduli. For uniqueness at a
+ramified point one then uses a branch of the quotient by
+the marked automorphism group. These branches form a torsor,
+so adjusting each isomorphism to preserve one branch gives
+the same cocycle argument
+\citep[\S2.1, Proposition~3.2.3 and Theorem~3.2.4]{IVSVDescent}.
+
+For \(G=C_n\) all maps factor through abelianization modulo
+\(n\), and the two coordinate projections already separate
+its elements. Thus \(K(G)=F_2'F_2^n\) and
+\(\overline G=C_n^2\). The curve \(X^n+Y^n=1\) with
+\(t=X^n\) gives the cover. Independent multiplication of
+\(X,Y\) by roots of unity gives \(n^2\) automorphisms, the
+degree of the map. The \(n\) points of index \(n\) over each
+of the three values give
+\(2g-2=-2n^2+3n(n-1)\).
+For \(n=3\) this elliptic curve covers the four cyclic
+dessins corresponding to the four lines of \(\mathbb F_3^2\)
+\citep[Example~5.1]{Jones2013}.
+
+For nonabelian simple \(G\) the displayed inclusion is onto.
+Indeed a maximal proper normal subgroup \(M\) of a product
+of such simple groups omits some factor \(G_j\) in the sense
+that \(G_j\not\subseteq M\). Then
+\([M,G_j]\subseteq M\cap G_j=1\). Since \(G_j\) has trivial
+center, \(M\) lies in the product of the other factors and
+equals it by maximality. Induct on \(s\). If the intersection
+of the first \(s-1\) kernels lay in \(N_s\), then \(N_s\)
+would induce such a maximal normal subgroup of \(G^{s-1}\),
+repeating one kernel. Otherwise the intersection maps onto
+the last simple factor by normality, giving the full product
+\citep[Lemma~6.1 and Corollaries~6.2--6.3]{Jones2013}.
+
+\subsection{Changing the surface with the group fixed}
+\label{arith:sub-cubic-surfaces}
+
+Where does the hypothesis of Galois conjugacy enter? The four
+regular dessins with group \(C_3=\langle s\rangle\) give a way
+to see it. Recall that any permutation commuting with the two
+edge rotations is determined by the image of one edge, by
+transitivity. Thus the automorphism group acts freely.
+It acts transitively precisely when the stabilizer of an edge
+in the monodromy group is normal, by the normalizer formula
+on p.~\pageref{arith:par-inertia}. In this case monodromy acts by left translation
+and automorphisms by inverse right translation
+\citep[\S\S2--3]{Jones2013}.
+
+The eight pairs other than \((1,1)\) generate \(C_3\). Simultaneous
+inversion identifies them in pairs. Here are all four classes,
+with cycle counts in the order \(0,1,\infty\), following
+\citep[Examples~3.1 and~4.1]{Jones2013} and the explicit
+representatives in \citep[regular dessins]{IVMapsDec4}.
+\begin{center}
+\begin{tabular}{@{}c c c l@{}}
+\toprule
+\phantomsection\label{arith:tab-cubic}Pair & Cycles & Genus & Map\\
+\midrule
+\((s,1)\)&\((1,3,1)\)&0& \(z^3\)\\
+\((1,s)\)&\((3,1,1)\)&0& \(1-(1-z)^3\)\\
+\((s,s^{-1})\)&\((1,1,3)\)&0& \(z^3/(3z^2-3z+1)\)\\
+\((s,s)\)&\((1,1,1)\)&1& \(x\) on \(y^3=x(x-1)\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the third row the numerator minus the denominator is
+\((z-1)^3\). The two finite poles and the pole at infinity
+are simple, so the two nontrivial cycles are inverse.
+In the last row use the smooth projective model. The orders of
+\(x(x-1)\) are \(1,1,-2\), all congruent to \(1\) modulo three.
+Continuation of the cube root gives the same cycle at each
+of the three points. The cycle formula gives \(2-2g\) by
+subtracting three from the sum in the second column.
+
+Now precompose by \(X\mapsto X,\ Y\mapsto XY\). This substitution
+is invertible, with inverse \(Y\mapsto X^{-1}Y\) fixing \(X\).
+It takes the first pair to the last. More generally the
+automorphisms of the free group act by precomposition, and
+inner automorphisms merely change the base edge
+\citep[\S\S5--6]{Jones1985}
+\citep[\S7]{Jones2013}. Here the monodromy group and the
+automorphism group survive, but the sphere has become a torus.
+Conjugation of the coefficients preserves the genus.
+
+\paragraph{Changing the target.}
+The six fractional linear maps permuting the three marked values
+act on the same source surface. If \(\sigma\alpha\varphi=1\),
+Guillot's choice of darts gives the following triples
+\citep[Examples~2.6--2.7]{ArithGuillot2014}.
+\[
+ 1/f:\quad(\varphi,\alpha,\alpha^{-1}\sigma\alpha),
+ \qquad
+ 1-f:\quad(\alpha,\sigma,\alpha\varphi\alpha^{-1}).
+\]
+Indeed inversion interchanges zero and infinity, and the second
+map interchanges zero and one. One must transport the darts too.
+Both target maps exchange the two half-planes. Identifying the
+new positive triangles with the old ones across a side gives the
+indicated first two rotations, and the product relation then
+forces the conjugate in the last position. Thus \(1/f\) dualizes
+an ordinary map presented as a clean dessin. The exchange of
+colors preserves cleanliness only when all the old black
+valencies are two. A normalization by three marked points on
+the source sphere may require a new choice of those points.
+
+\paragraph{Changing the faces.}\label{arith:par-petrie}
+There is another six-element group here. Use full flags of an
+ordinary map, and let \(r_0,r_1,r_2\) change respectively the
+vertex, edge and face. The two end involutions commute. In
+Wilson's notation the dual \(D\) and Petrie operation \(P\) act by
+\[
+ D:(r_0,r_1,r_2)\mapsto(r_2,r_1,r_0),\qquad
+ P:(r_0,r_1,r_2)\mapsto(r_0r_2,r_1,r_2).
+\]
+For \(P\) each crossing to the next vertex switches face as
+well. Successive turns therefore alternate sides, making the
+old Petrie circuits the new face boundaries. On the abstract
+Klein four-group of the two ends these substitutions induce
+distinct transpositions of the three nonidentity elements.
+They extend by fixing \(r_1\) on the free product with \(C_2\).
+This gives \(P^2=D^2=(DP)^3=1\) and six operations, though
+some may yield isomorphic maps. Each preserves the generated
+permutation group and hence its centralizer. Jones uses \(D\)
+and the opposite operation \(DPD\), which fixes the faces
+\citep[\S3, pp.~47--48]{Jones1985}.
+Wilson's regularity means transitivity on all flags. Rotary
+symmetry alone need not survive \(P\)
+\citep[pp.~559--562, Fig.~5]{ivWilson79}.
+
+For the cube choose the flag at \((1,1,1)\) with edge parallel
+to axis one in the face normal to axis three. Its flags are
+indexed simply transitively by signed coordinate permutations.
+In these coordinates the three flag changes are right
+multiplication by a sign change on axis one and the swaps
+\((12),(23)\), respectively. After \(P\) the new face step
+\(r_0r_2r_1\) cycles the axes and changes one sign. Its cube
+is \(-I\), so its order is six. Each new face uses twelve
+of the 48 flags. The vertices and edges are unchanged, giving
+\(8-12+4=0\). The sign of the underlying coordinate permutation
+takes the values \(+,-,-\) on the old generators, hence
+\(-,-,-\) on the new ones. It colors the flags in two colors
+with every adjacency reversing color, so the surface is
+orientable and is a torus
+\citep[Fig.~6, pp.~563--564]{ivWilson79}
+\citep[cube calculation]{IVMapsDec4}.
+
+Finally, Wilson's operation on holes allows a step \(j\) even
+when it is not prime to the valency \(q\). In the cyclic order
+at a vertex, adding \(j\) gives \(\gcd(j,q)\) orbits. For
+\(q=6\) and \(j=2\) these are \((0\,2\,4)(1\,3\,5)\).
+The link would be two disjoint circles, and the two cones
+on them would share a single vertex. Splitting the vertex gives two vertices of
+valency three. In general one separates all the sheets this
+way. The result may be disconnected, and \(H_j\) in Wilson's
+regular-map construction takes one connected component
+\citep[p.~564]{ivWilson79}. This is the reason for distinguishing
+it from the unit powers on p.~\pageref{arith:par-wilson}.
+
+\subsection{Two tests with plane trees}
+\label{arith:sub-tree-tests}
+\paragraph{A quadratic orbit missed by simultaneous powers.}
+\label{arith:par-shabat}
+In the example of B\'etr\'ema and Zvonkin
+\citep[pp.~53--54, Figure~8]{IVBZ}, the black vertices have
+degrees \(3,2,2\). Put the triple zero at \(0\) and the
+midpoint of the double zeros at \(1\). Before scaling, the
+polynomial and its derivative are
+\[
+ F_a=x^3(x^2-2x+a)^2,\quad
+ F_a'=x^2(x^2-2x+a)\,q,\quad q=7x^2-10x+3a .
+\]
+The two further critical points must have the same value.
+Write \(F_a\equiv Ax+B\bmod q\). Starting with
+\((u_0,v_0)=(0,1)\), the remainder of \(x^j\) is
+\(u_jx+v_j\), where
+\[
+ u_{j+1}=10u_j/7+v_j,\qquad v_{j+1}=-3au_j/7.
+\]
+Combining rows \(7,6,5,4,3\) with coefficients
+\(1,-4,4+2a,-4a,a^2\) gives
+\begin{equation}\label{arith:eq-bz}
+\begin{aligned}
+ 7^6 A&=-16(21a-25)(49a^2-476a+400),\\
+ 7^6 B&=-192a(7a-10)(28a-25).
+\end{aligned}
+\end{equation}
+As observed by GPT-6 Astra in Pro mode
+\citep[degree-seven calculation]{IVMapsDec4}, the constant
+term uses \(192\) in place of the \(196\) printed in the
+numerator on p.~54 of \citep{IVBZ}. For example \(a=2\)
+gives \(7^6B=-47616\) by the recurrence, while \(196\)
+would give \(-48608\). This affects the normalization of the
+critical value. The equation \(A=0\) and the two trees are
+unchanged.
+
+The factor \(21a-25\) would give a repeated root of \(q\).
+The remaining roots are \(a=(34\pm6\sqrt{21})/7\).
+For these \(a\), \(B\ne0\), and the quadratic giving the
+double zeros has distinct nonzero roots since \(a\ne0,1\).
+Thus the two roots of \(q\) have common nonzero value \(B\),
+and \(F_a/B\) has passport
+\[
+ (3,2,2),\qquad (2,2,1,1,1),\qquad (7).
+\]
+An isomorphism fixes the unique pole at infinity, hence is
+affine. It preserves the triple zero and the midpoint, so is
+the identity. The two parameters give distinct conjugate pairs
+with exact field of moduli and definition \(\mathbb Q(\sqrt{21})\).
+
+From the trivalent black vertex the three arms end at white
+leaves. The lengths are odd with sum seven, giving
+\((1,1,5)\) or \((1,3,3)\). The repetition makes each tree
+isomorphic to its mirror. The rotations have orders six and
+two. Each unit modulo \(42\) acts by the identity or by
+simultaneous inversion, which gives the mirror.
+Thus all these powers fix each class, whereas Galois conjugation
+exchanges them \citep[\S3.1]{IVSchnepsTiwari}.
+Even an abelian orbit can have this behavior.
+
+\paragraph{An operation that fails to commute with conjugation.}
+\label{arith:par-cubic-trees}
+Jones's Example~7.7 \citep{Jones2013} uses a cubic orbit.
+Here the black multiplicities \(3,2,1\) determine the points
+\(0,1,a\) in order, with the pole at infinity.
+Following \citep[cubic orbit]{IVMapsDec4}, put
+\[
+ G_a=x^3(x-1)^2(x-a),\quad G_a'=x^2(x-1)h,\quad
+ h=6x^2-(5a+4)x+3a.
+\]
+For \(h\) the recurrence above becomes
+\((u,v)\mapsto((5a+4)u/6+v,-au/2)\).
+Combining powers \(6,5,4,3\) with coefficients
+\(1,-(a+2),2a+1,-a\) gives the coefficient of \(x\)
+in the remainder as
+\[
+ -\frac{(25a^2-32a+16)C(a)}{6^5},\qquad
+ C(a)=25a^3-12a^2-24a-16 .
+\]
+The first factor is the discriminant of \(h\).
+For \(C(a)=0\), reducing the constant term by
+\(25a^3=12a^2+24a+16\) gives
+\(c_a=-(a^2+52a-32)/1500\).
+The cubic has no root modulo seven, hence is irreducible
+over \(\mathbb Q\). In particular none of \(a,a-1,c_a\)
+or the discriminant of \(h\) vanishes. Thus \(G_a/c_a\)
+has passport \((3,2,1),(2,2,1,1),(6)\).
+As before, the pole and the first two black points force the
+affine change to be the identity. The three pairs are distinct.
+The discriminant of \(C\) is \(-5038848\), so the Galois
+group on the three pairs is \(S_3\).
+
+There is one black leaf and there are two white leaves. Thus
+one arm has even length, and the other two have odd lengths.
+The possibilities are \((1,1,4)\) and the two cyclic orders
+of \((1,2,3)\). Inversion of both rotations therefore fixes one
+tree and interchanges the other two. This transposition does
+not commute with a Galois three-cycle.
+
+\paragraph{Checking the permutations and the regular closures.}
+\label{arith:par-check-trees}
+In either example take \(c=(1\,2\,\ldots\,d)\) as the face
+permutation. For each four-element subset of the letters take
+its three partitions into two pairs and let \(y\) be the
+corresponding double transposition. The only possible black
+permutation is \(x=c^{-1}y\). Keep it if its cycles have the
+required lengths. Simultaneous relabeling with \(c\) fixed
+means conjugacy by \(\langle c\rangle\). A product giving
+one face already ensures transitivity.
+\begin{center}
+\begin{tabular}{crrrr}
+\toprule
+Degree & Trials & Retained & Classes & Group order\\
+\midrule
+7&105&14&2&2520\\
+6&45&18&3&720\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the last column start with the identity, appending \(xg,yg\)
+for each new \(g\) until neither adds a permutation. This lists
+the group, since each inverse is a positive power. In degree
+six one representative per class is obtained by taking
+\(x=c^{-1}y\) with
+\[
+ y\in\{(1\,2)(4\,6),\ (1\,2)(3\,5),\ (1\,2)(3\,6)\}.
+\]
+For degree seven, use \(y=(1\,3)(5\,7)\) or
+\(y=(1\,3)(4\,7)\). To check a powered pair, label successively
+along its face cycle starting at each possible letter and keep
+the lexicographically least pair of image lists.
+All \(14\cdot12\) tests give the same class as before powering.
+
+In degree six each generated group is \(S_6\).
+Passing to regular closures could identify two pairs only by
+an automorphism of this group carrying the generators to the
+corresponding generators. A black permutation of type \((3,2,1)\)
+has cube a transposition. Any such automorphism would therefore
+preserve the class of transpositions. It must be inner.
+Indeed, a family of five pairwise noncommuting transpositions
+is a star at one letter. Two intersecting edges already force
+every further edge to contain their common letter or close a
+triangle, and a triangle admits no fourth edge meeting all three.
+The automorphism permutes the six stars, hence the six letters,
+and each transposition is their pairwise intersection.
+The three regular closures thus remain distinct.
+They have type \((6,2,6)\) and
+\[
+ 2-2g=720(1/6+1/2+1/6-1)=-120.
+\]
+They have genus \(61\). Both conjugation of coefficients and
+simultaneous inversion pass to the regular closures, the former
+by transport of fields and the latter by precomposition with
+the free-group automorphism inverting both generators.
+Thus the failure of commutation persists on regular dessins.
+For a family in which one can compute a cyclotomic action
+explicitly, we now keep track of the subgroup of the cover.
+
+\subsection{Which field defines the pair, and which sheet moves?}
+\label{arith:sub-cyclotomic}
+The arm lengths in Example~\ref{ex:arith-jones} distinguish
+two conjugate trees after one forgets the marking.
+Now keep the isomorphism class fixed. Can a Galois element
+still move the sheet used to describe the dessin?
+The answer can be seen in degree twenty, even over the smallest
+field of definition of the pair.
+
+We use the Kummer--Humbert covers of Leila Schneps and Devendra
+Tiwari \citep[Theorems~1.3 and~1.4]{IVSchnepsTiwari}. Their
+account on p.~18 credits the initial question to Schneps and
+describes the role of ChatGPT in the research, computations and
+writing. We follow the comparison with the operations on triples
+in \citep{IVMapsDec3} and the calculation with a shifted plane
+in \citep{IVMapsDec4}. The target coordinate \(t\) remains fixed.
+For the example alone take \(\ell=5\) throughout.
+
+\paragraph{Recovering the pair from its subgroup.}
+\label{arith:par-regular-cover}
+For a prime \(\ell\ge5\), let
+\(\zeta=\exp(2\pi i/\ell)\), \(K=\mathbb Q(\zeta)\). Work
+over \(K(t)\) with
+\[
+ L=K(z,w_1,\ldots,w_{\ell-1}),\qquad
+ t=z^\ell,\qquad
+ w_i^2=\frac{z-\zeta^i}{z-1},\qquad w_0=1 .
+\]
+Valuations at \(\zeta^i\), \(1\le i<\ell\), distinguish the
+square classes, even after extending the constants to
+\(\overline{\mathbb Q}\). Their independence gives a geometrically
+connected cover of degree \(2^{\ell-1}\) over the \(z\)-line.
+Indeed, in an extension by independent square roots, their
+square-free monomials span the distinct sign eigenspaces.
+Any further square root of an element of the base already in
+that extension would belong to one eigenspace and give a
+dependence. This proves the degree by induction.
+
+Let \(e_i\) change the sign of \(w_i\) for \(i\ne0\), and let
+\(e_0=\sum_{i=1}^{\ell-1}e_i\). These are the inertia generators
+at \(z=\zeta^i\). In a geometric local parameter a unit has a
+square root, so a simple zero or pole contributes one sign.
+At \(1\) every radicand has a pole and the signs change together.
+There is no other branching over \(z\). Write
+\[
+ T=\mathbb F_2^\ell/\langle(1,\ldots,1)\rangle,\qquad
+ \rho(z)=\zeta z,\quad \rho(w_i)=w_{i-1}/w_{\ell-1}.
+\]
+All indices are modulo \(\ell\). The formula respects the squares
+and gives \(\rho^j(w_i)=w_{i-j}/w_{-j}\).
+Thus \(\rho\) has order \(\ell\), with conjugation
+\(S(e_i)=e_{i-1}\) on \(T\). The group
+\(G=T\rtimes\langle\rho\rangle\) has order \([L:K(t)]\),
+hence is the full group, also geometrically.
+The map to \(t\) has type \((\ell,2,\ell)\).
+Its source has genus \(1+2^{\ell-3}(\ell-4)\), by
+Riemann--Hurwitz on the \(z\)-line with \(\ell\) inertia groups
+of order two \citep[\S\S4.1 and 5.1]{IVSchnepsTiwari}.
+
+Let \(D_H\) denote the pair given by \(L^H,t\) for a subgroup
+\(0\ne H<T\) with trivial core, that is,
+\(\bigcap_{j=0}^{\ell-1}S^jH=0\).
+The compositum of the conjugate fields is the fixed field
+of this intersection. Thus our regular cover is the normal
+closure. An isomorphism of quotient pairs over
+\(\overline{\mathbb Q}\) extends to their normal closure over
+\(\overline{\mathbb Q}(t)\). Conversely a conjugating element
+restricts to an isomorphism. As \(T\) is abelian, the
+isomorphism class of \(D_H\) is exactly the shift orbit of \(H\).
+Any nonidentity shift stabilizing \(H\) would generate all shifts,
+contradicting the core condition. Hence \(N_G(H)=T\), and the
+automorphism group of the pair is \(T/H\).
+
+Put \(q=|T/H|\) and \(r=\#\{i:e_i\in H\}\). Of the \(\ell\)
+inertias over \(z\), exactly \(\ell-r\) survive in the quotient.
+Each contributes \(q/2\) to the ramification divisor of that
+degree-\(q\) map. Over \(t=0,\infty\) the cyclic map contributes
+index \(\ell\) at each of \(q\) points. We obtain
+\begin{equation}\label{arith:eq-kummer-data}
+ \begin{gathered}
+ \deg D_H=\ell q,\qquad g(D_H)=1+\tfrac q4(\ell-r-4),\\
+ \text{passport}=\bigl(\ell^q,\;2^{q(\ell-r)/2}1^{qr},\;\ell^q\bigr).
+ \end{gathered}
+\end{equation}
+An exponent counts cycles. In particular every ramified white
+point has index two, but the dessin is clean only for \(r=0\).
+Compare Proposition~\ref{prop:arith-cleaning} and
+\citep[\S5.2]{IVSchnepsTiwari}.
+
+\paragraph{From a field of moduli to equations over it.}
+\label{arith:par-kummer-descent}
+For \(k\in(\mathbb Z/\ell)^\times\), the substitution
+\(\kappa_k\) sending \(\zeta\) to \(\zeta^k\) and \(w_i\) to
+\(w_{ki}\) fixes \(z\). It sends the signs by
+\(\mu_k(e_i)=e_{ki}\) and conjugates \(\rho\) to \(\rho^k\).
+In particular \(\mu_k S^j=S^{kj}\mu_k\), so the multipliers
+act on the shift orbits. The pair is defined over \(K\).
+Its field of moduli, the fixed field of the stabilizer of its
+geometric class, and the orbit size are therefore
+\[
+ F=K^{A_H},\qquad
+ A_H=\{k:\mu_k H\in\langle S\rangle H\},\qquad
+ \#\operatorname{Orb}(D_H)=(\ell-1)/|A_H|.
+\]
+
+To get a model of the pair over \(F\) one still has to make
+the isomorphisms compatible. For \(k\in A_H\) take the unique
+\(b(k)\) such that \(S^{b(k)}\mu_k H=H\). Uniqueness uses the
+trivial shift stabilizer, which would fail for the zero subgroup.
+Applying two such returns in succession gives
+\begin{equation}\label{arith:eq-kummer-cocycle}
+ b(kh)=b(k)+k b(h)\pmod\ell,\qquad
+ \delta_k=\rho^{b(k)}\kappa_k,\qquad \delta_k\delta_h=\delta_{kh}.
+\end{equation}
+Each \(\delta_k\) preserves \(L^H\) and fixes \(t\).
+Let \(E\) be the field fixed in \(L^H\) by this action.
+The group acts faithfully on \(K\) as \(\operatorname{Gal}(K/F)\).
+The subgroup fixing \(EK\) is thus trivial, so
+\(EK=L^H\) by Galois correspondence. Since
+\([L^H:E]=|A_H|=[K:F]\), even \(E\otimes_F K\to L^H\)
+is an isomorphism. Taking the smooth projective curve with
+field \(E\) gives the required model with its function \(t\).
+Every field of definition contains the field of moduli,
+so the field just obtained is minimal
+\citep[Lemma~5.1 and Theorem~1.4]{IVSchnepsTiwari}.
+
+\paragraph{The sheet at infinity.}\label{arith:par-kummer-sheet}
+Use the unit tangent in \(u=1/t\) at infinity.
+With \(v=u^{1/\ell}\), choose the embedding \(j\) into
+\(\overline{\mathbb Q}((v))\) given by
+\[
+ j(z)=v^{-1},\qquad
+ j(w_i)=\left(\frac{1-\zeta^i v}{1-v}\right)^{1/2}
+ \quad\text{with constant term one}.
+\]
+An arithmetic automorphism \(\sigma\) acts on coefficients
+and fixes the formal powers. If \(\sigma(\zeta)=\zeta^k\),
+uniqueness of the chosen square roots gives
+\(\sigma j=j\kappa_k\). Label a sheet by the left coset \(gH\)
+using \(jg|_{L^H}\). Write
+\(\theta_k(g)=\kappa_k g\kappa_k^{-1}\).
+
+First carry the sheet to the conjugate model. Precomposing
+with \(\kappa_k^{-1}\) and acting on the values by \(\sigma\)
+gives \(j\theta_k(g)\). The resulting map goes from \(G/H\)
+to \(G/\mu_kH\). Next suppose \(k\in A_H\) and work on the
+single descended model. On \(E\) one can insert
+\(\delta_k^{-1}\), which acts there as the identity. Thus
+\(\sigma jg|_E=j\theta_k(g)\rho^{-b(k)}|_E\).
+Finally, one may wish to carry the image of the distinguished
+sheet back to \(H\). The three maps of
+\citep[\S\S4.5 and 5.3]{IVSchnepsTiwari} are
+\begin{equation}\label{arith:eq-kummer-sheets}
+\begin{aligned}
+ \text{between models}\quad &gH\longmapsto
+                \theta_k(g)\mu_k(H),\\
+ \text{arithmetic on }E\quad &P_k(gH)=
+                \theta_k(g)\rho^{-b(k)}H,\\
+ \text{after repointing}\quad &Q_k(gH)=
+                \rho^{b(k)}\theta_k(g)\rho^{-b(k)}H.
+\end{aligned}
+\end{equation}
+The equality \(\rho^{b(k)}\mu_k(H)\rho^{-b(k)}=H\) makes the
+second formula independent of the representative. Its right
+shifts compose with exponent \(-kb(h)-b(k)=-b(kh)\).
+The third action is conjugation by \(\delta_k\) on cosets.
+Both are group actions, and in the third the additional left
+multiplication returns the original base sheet.
+
+\paragraph{A shift by two.}\label{arith:par-return-sheet}
+Take \(\ell=5\) and \(H=\langle e_0,e_3\rangle\).
+Multiplication by four sends \(H\) to
+\(\langle e_0,e_2\rangle\), which \(S^2\) carries back to \(H\).
+Here \(S\) subtracts one from a subscript.
+Hence \(b(4)=2\), and
+\[
+ P_4(H)=\rho^3H,\qquad Q_4(H)=H .
+\]
+The two cosets differ since \(\rho^3\notin T\), and both
+actions square to the identity since \(2+4\cdot2=0\bmod 5\).
+The shift has left the pair in the first class of the table
+below, defined over \(\mathbb Q(\sqrt5)\). Its effect is visible
+on the sheet \citep[shifted representative]{IVMapsDec4}.
+
+The tangent matters. Above \(t=2\) the quotient still maps
+onto \(z^\ell=2\). The polynomial \(X^\ell-2\) is Eisenstein at
+two and \([K:\mathbb Q]=\ell-1\). Hence some automorphism
+fixing \(K\) moves a root and therefore moves a sheet.
+The cyclotomic residue alone cannot give the same rule for
+an arbitrary rational fiber \citep[\S4.5]{IVSchnepsTiwari}.
+
+\subsection{The seven pairs of degree twenty}
+\label{arith:sub-twenty}
+For \(\ell=5\) the shift module has characteristic polynomial
+\(\Phi_5\), since we divided the permutation module by its
+constant line. It is irreducible over \(\mathbb F_2\) because
+two has order four modulo five. Every two-plane therefore has
+trivial core. The \(15\cdot14/(3\cdot2)=35\) planes fall into
+seven classes under shift. The regular curve has genus five.
+Each quotient has degree twenty, group of automorphisms
+\(C_2^2\) over the target and genus \(2-r\).
+
+Here are the representatives of
+\citep[\S4.3]{IVSchnepsTiwari}. To see the action directly,
+write \(ij\) for the sign \(e_i+e_j\), and likewise for three
+indices. Each entry in the second column gives two generators.
+The field in the last column is both the field of moduli and
+the minimal field of definition.
+\begin{center}
+\begin{tabular}{cclccc}
+\toprule
+\(i\)&\(H_i\)&\(r\)&genus&\(\mu_2(H_i)\)&field\\
+\midrule
+1&\(1,4\)&2&0&\(H_2\)&\(\mathbb Q(\sqrt5)\)\\
+2&\(2,3\)&2&0&\(H_1\)&\(\mathbb Q(\sqrt5)\)\\
+3&\(12,34\)&1&1&\(H_4\)&\(\mathbb Q(\sqrt5)\)\\
+4&\(13,24\)&1&1&\(H_3\)&\(\mathbb Q(\sqrt5)\)\\
+5&\(23,14\)&1&1&\(H_5\)&\(\mathbb Q\)\\
+6&\(23,124\)&0&2&\(H_7\)&\(\mathbb Q(\sqrt5)\)\\
+7&\(123,14\)&0&2&\(H_6\)&\(\mathbb Q(\sqrt5)\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Indeed, for \(r=2\) the two inertia indices have cyclic
+distance one or two. For \(r=1\) shift the unique inertia to
+\(e_0\). The remaining four indices split into two pairs
+in exactly three ways. For \(r=0\) each nonzero vector is a
+pair of indices, using \(\sum e_i=0\). Two disjoint pairs
+would sum to the missing inertia. Thus the three pairs are
+the edges of a triangle, whose complementary pair again has
+distance one or two. This distinguishes all seven classes.
+Doubling the indices gives the fifth column.
+Inversion preserves each displayed plane, so the stabilizer
+is \(\{1,4\}\) except for the fifth, where it is the entire
+multiplier group. All stabilizing multipliers have \(b(k)=0\)
+in these representatives. In the example on
+p.~\pageref{arith:par-return-sheet} the plane is \(S H_1\).
+
+\paragraph{Recovering the full function fields.}
+\label{arith:par-twenty-equations}
+Put
+\[
+ a=\zeta+\zeta^{-1}=(\sqrt5-1)/2,\quad d=z-1,\quad
+ \delta=\zeta-\zeta^{-1},\quad \delta^2=-(a+3),
+\]
+\[
+ A=(z^2-az+1)/d^2,\qquad B=(z^2+(1+a)z+1)/d^2 .
+\]
+In each quadratic case use the monomials \(m,n\) below.
+Each monomial has even intersection with each of the two
+sets of indices generating its plane, so both characters annihilate
+\(H_i\). Their distinct nonzero masks are independent, hence
+span \(H_i^\perp\). Thus \(L^{H_i}=K(z,m,n)\).
+Complex conjugation interchanges \(m,n\) and negates \(\delta\).
+The invariants \(U=m+n,\ V=(m-n)/\delta\) recover
+\(m,n=(U\pm\delta V)/2\) over \(K\).
+With \(S_i=m^2+n^2,\ T_i=(m^2-n^2)/\delta\), we obtain
+\begin{equation}\label{arith:eq-kummer-models}
+ U^2-(a+3)V^2=2S_i,\qquad UV=T_i,\qquad t=z^5.
+\end{equation}
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.32}
+\begin{tabular}{cccll}
+\toprule
+\(i\)&\(m\)&\(n\)&\(S_i\)&\(T_i\)\\
+\midrule
+1&\(w_2\)&\(w_3\)&\((2z+1+a)/d\)&\(-a/d\)\\
+2&\(w_1\)&\(w_4\)&\((2z-a)/d\)&\(-1/d\)\\
+3&\(w_1w_2\)&\(w_3w_4\)&\((2z^2+z-1-a)/d^2\)&\(-((1+a)z+a)/d^2\)\\
+4&\(w_1w_3\)&\(w_2w_4\)&\((2z^2+z+a)/d^2\)&\(((a-1)z-1)/d^2\)\\
+6&\(w_1w_2w_3\)&\(w_2w_3w_4\)&\(B(2z-a)/d\)&\(-B/d\)\\
+7&\(w_1w_2w_4\)&\(w_1w_3w_4\)&\(A(2z+1+a)/d\)&\(-aA/d\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+For instance \(\zeta^2+\zeta^3=-1-a\) and
+\(\zeta^3-\zeta^2=-a\delta\) give the first row.
+For the third and fourth, expand the products of the two
+numerators, using \(\zeta^2-\zeta^3=a\delta\).
+The last two rows multiply the second and first by
+\(w_2^2w_3^2=B\) and \(w_1^2w_4^2=A\), respectively.
+The inverse linear transformation takes the equations back
+to the two independent square-root equations over \(K(z)\).
+Their generic algebra is a field of degree four.
+This proves that the smooth projective normalization recovers
+the whole pair \citep[\S4.4]{IVSchnepsTiwari}.
+
+For \(H_5\) the same character test gives \(m=w_2w_3\) and
+\(n=w_1w_4\). Doubling exchanges \(m,n\) and negates
+\(\sqrt5=1+2a\). Hence \(U=m+n,\ V=(m-n)/\sqrt5\)
+descend to \(\mathbb Q\). Now \(B-A=\sqrt5\,z/d^2\)
+and \(2(B+A)=4+10z/d^2\). The equations are
+\[
+ UV(z-1)^2=z,\qquad U^2+5V^2=4+10UV,\qquad t=z^5 .
+\]
+Again one recovers both monomials after extending constants.
+
+\paragraph{Two-planes for the prime seven.}
+\label{arith:par-kummer-seven}
+The argument also explains what changes when the shift
+module becomes reducible. Over \(\mathbb F_2\),
+\(\Phi_7(X)=(X^3+X+1)(X^3+X^2+1)\), and neither cubic
+has a root there. Every nonzero stable subspace has dimension
+at least three. In particular every two-plane still has trivial
+core. Its quotient has degree \(112\) and genus \(13-4r\).
+There are \(63\cdot62/6=651\) planes and \(93\) shift classes.
+Here is the calculation of
+\citep[Lemma~5.2 and Proposition~5.3]{IVSchnepsTiwari}.
+\begin{center}
+\begin{tabular}{crcr}
+\toprule
+\(|A_H|\)&classes&field& Galois orbits\\
+\midrule
+6&2&\(\mathbb Q\)&2\\
+3&4&\(\mathbb Q(\sqrt{-7})\)&2\\
+2&33&\(\mathbb Q(\zeta_7+\zeta_7^{-1})\)&11\\
+1&54&\(\mathbb Q(\zeta_7)\)&9\\
+\bottomrule
+\end{tabular}
+\end{center}
+To reproduce the table, encode \(e_i\) by bit \(i-1\)
+for \(1\le i\le6\), and \(e_0\) by all six bits.
+Addition is exclusive or. Apply each index substitution to the
+set bits of a vector and add their images. For a triple \(C\)
+let \(c(C)\) be the lexicographically least sorted triple
+among its seven shifts. The following finite count uses a set
+so that a change of basis or a shift contributes no second copy.
+\begin{quote}
+Start with the empty set \(\mathcal R\).
+For \(1\le x<y\le63\) insert
+\(c(\{x,y,x+y\})\) in \(\mathcal R\), adding as vectors.
+For each \(C\in\mathcal R\) count the \(k=1,\ldots,6\)
+with \(c(\mu_k C)=C\). Add one to the row of this count
+and one to the bin indexed by \(\#(C\cap\{e_0,\ldots,e_6\})\).
+\end{quote}
+Every pair in the loop is a basis of a plane, whose three
+nonzero vectors give exactly the triple used in the test.
+The bins for \(r=2,1,0\) contain \(3,25,65\) classes,
+respectively. Division in each row by \(6/|A_H|\) gives
+the last column. The subgroup of order two is complex
+conjugation. For order three the sum
+\(\zeta_7+\zeta_7^2+\zeta_7^4\) and its conjugate have sum
+\(-1\) and product \(2\), giving the quadratic field shown.
+
+These operations require the covering, the subgroup and, for
+the sheet formulas, a tangent and a labeling.
+Schneps and Tiwari \citep[\S6]{IVSchnepsTiwari} distinguish
+three further questions. Can a Galois involution be read as
+a local operation on plane trees? Can the degree-eleven affine
+example be realized by explicit equations with the proposed
+arithmetic action? How can one compute the conjugating
+correction in Ihara's action in a prescribed finite quotient?
+The multiplier calculation alone settles none of these.
+
+\section{Coefficient constructions and a cyclic arithmetic curve}
+
+\begin{proposition}[the finite coefficient equation]
+\label{prop:arith-vidunas}
+Let $m\ge0$, let $p,q,r\in\mathbb Z$ satisfy
+$pqr(p+q+mr)\ne0$, and let $\lambda\in\mathbb C\setminus\{0,1\}$.
+Let $G$ have degree $m$, constant coefficient one, simple roots,
+and no root at $1$ or $1/\lambda$. The identity
+\[
+ \Phi(x)=(1-x)^p(1-\lambda x)^qG(x)^r=1+O(x^{m+2})
+\]
+holds exactly when $G$ is the degree-$m$ truncation of
+$(1-x)^{-p/r}(1-\lambda x)^{-q/r}$ and
+\[
+ \sum_{j=0}^{m+1}
+ \frac{(p/r)_{m+1-j}(q/r)_j}{(m+1-j)!j!}\lambda^j=0.
+\]
+The rising product convention is $(a)_0=1$ and
+$(a)_j=a(a+1)\cdots(a+j-1)$. Every such $\Phi$ is a Belyi map,
+with index exactly $m+2$ at $x=0$ over $1$.
+\end{proposition}
+
+\sourcecredit{Vidunas's \S6, equations~(99)--(103)
+and Lemma~4, supplies the finite coefficient mechanism
+\cite[pp.~15--16]{ArithVidunas2025}. The polynomial case comes from
+Adrianov's construction for trees of diameter four
+\citep[\S3, Propositions~3.1, 3.5 and~3.8]{IVAdrianov07}.
+The correspondence is given below.
+The proof below covers the entire stated integer domain, including
+\(m=0\) and equal exponents; it asserts no generic root count.}
+
+
+\begin{proof}
+\label{prop:arith-vidunas:proof}
+In the ring $\mathbb C[[x]]$ every series with constant term one has
+a unique $r$th root with constant term one, also for a negative
+nonzero integer $r$. To see uniqueness and existence coefficient by
+coefficient, the unknown coefficient of degree $j$ enters the $r$th
+power with coefficient $r$, and all remaining terms depend on lower
+coefficients. Since $r\ne0$, the recursion is uniquely solvable.
+The same argument in $\mathbb C[[x]]/(x^{m+2})$ shows that the
+asserted congruence is equivalent to
+\[
+ G\equiv(1-x)^{-p/r}(1-\lambda x)^{-q/r}\pmod{x^{m+2}}.
+\]
+Expanding the two binomial series and multiplying shows that the
+coefficient of $x^k$ on the right is
+\[
+ h_k=\sum_{j=0}^{k}
+      \frac{(p/r)_{k-j}(q/r)_j}{(k-j)!j!}\lambda^j.
+\]
+Because $G$ has degree $m$, the congruence says exactly that its
+coefficients through degree $m$ are $h_0,\ldots,h_m$ and that
+$h_{m+1}=0$. This proves both directions of the finite equation.
+
+Write $g_m$ for the nonzero leading coefficient of $G$ and form
+\begin{align*}
+ N(x)&=(1-x)(1-\lambda x)G(x)\frac{\Phi'(x)}{\Phi(x)}\\
+ &=-p(1-\lambda x)G(x)-q\lambda(1-x)G(x)
+       +r(1-x)(1-\lambda x)G'(x).
+\end{align*}
+This is a polynomial of degree at most $m+1$, with leading
+coefficient $\lambda g_m(p+q+mr)\ne0$. Its denominator in the
+logarithmic derivative has constant term one. Since
+$\Phi=1+O(x^{m+2})$, the polynomial $N$ is divisible by $x^{m+1}$.
+Therefore
+\[
+ N(x)=\lambda g_m(p+q+mr)x^{m+1}.
+\]
+The coefficient on the right is nonzero, so division by the
+denominator and termwise integration give
+\[
+ \Phi(x)=1+\frac{\lambda g_m(p+q+mr)}{m+2}x^{m+2}
+                 +O(x^{m+3}).
+\]
+This proves the exact local index at zero.
+
+Outside $x=0,1,1/\lambda$, the roots of $G$, and infinity, the
+displayed formula for $N$ shows that $\Phi'$ never vanishes. Each
+of $1,1/\lambda$ and the roots of $G$ is a zero or a pole of
+$\Phi$, because their factors are distinct and $p,q,r$ are nonzero.
+At infinity the order is $-(p+q+mr)$, which is also nonzero.
+All these points therefore have value $0$ or $\infty$. Zero has
+value one. These facts account for every critical point and prove
+the Belyi assertion. The argument includes $m=0$ and equal
+exponents; it does not require the additional exponent inequalities
+used to separate families in Vidunas's section 6.
+\end{proof}
+
+\paragraph{From a plane tree to the same equation.}
+\label{arith:par-adrianov}
+In the polynomial case take positive \(p,q,r\). Place the
+central vertex at zero with value one. It has valency
+\(c=m+2\). The adjacent vertices over zero have valencies
+\(q,p\) and \(m\) copies of \(r\). In Adrianov's notation
+put \(l_1=q,\ l_2=p,\ k=r\) and \(x_1=\lambda,\ x_2=1\).
+His two distinguished factors account for the roots at
+\(1/\lambda,1\), and his \(Q\) is \(G\). His \(m\) counts
+the distinguished factors, so it is two here. This is the
+normalization of \citep[Proposition~3.1 and Example~3.4]{IVAdrianov07}
+with the two finite marked values fixed. A tree can have
+smaller diameter when too few neighbors have further edges.
+
+Put \(N=c-1\), \(\alpha=p/r\), \(\beta=q/r\).
+The left side of Adrianov's equation~(9) is \(N!h_N\).
+For a terminating hypergeometric polynomial we use
+\[
+ {}_2F_1(a,b;d;z)=
+ \sum_{j=0}^{L}\frac{(a)_j(b)_j}{(d)_j\,j!}z^j
+ \quad\text{if }b=-L
+\]
+when the indicated denominators are nonzero. We may interchange
+\(a,b\) and stop at the first termination. The identity
+\[
+ \frac{(\alpha)_{N-j}}{(N-j)!}
+ =\frac{(\alpha)_N}{N!}
+   \frac{(-N)_j}{(1-N-\alpha)_j}
+\]
+follows by reversing the last \(j\) factors. Consequently
+\[
+ N!h_N=(\alpha)_N\,
+ {}_2F_1(\beta,-N;1-N-\alpha;\lambda),
+\]
+the equation of \citep[Proposition~3.5]{IVAdrianov07}.
+
+For equal distinguished multiplicities, Adrianov treats
+\(p=q\ne r\) in symmetric coordinates
+\citep[Propositions~3.7--3.8]{IVAdrianov07}.
+Indeed when \(1+\lambda\ne0\) put \(z=(1+\lambda)x\) and
+\(\xi=\lambda/(1+\lambda)^2\). The series becomes
+\((1-z+\xi z^2)^{-\alpha}\). In the term
+\((\alpha)_{N-i}(z-\xi z^2)^{N-i}/(N-i)!\), choose
+\(i\) quadratic factors. Summing gives
+\[
+ \begin{aligned}
+ \frac{N!h_N}{(1+\lambda)^N(\alpha)_N}
+   &=\sum_{i=0}^{\lfloor N/2\rfloor}
+     \frac{(-1)^i N!\,\xi^i}
+      {i!(N-2i)!(\alpha+N-i)_i}\\
+   &={}_2F_1\left(-\frac N2,\frac{1-N}{2};
+                     1-\alpha-N;4\xi\right).
+ \end{aligned}
+\]
+The last step pairs consecutive factors of \(N!/(N-2i)!\).
+If \(\lambda=-1\), use \((1-x^2)^{-\alpha}\) directly.
+For positive \(\alpha\) its coefficient vanishes precisely
+in odd degree.
+
+For signed exponents the undivided sum in
+Proposition~\ref{prop:arith-vidunas} matters. A rising product
+used for normalization can vanish. For instance, if
+\(p=-\ell_1 r,\ q=-\ell_2 r\) with positive \(\ell_i\)
+and \(\ell_1+\ell_2\le m\), the entire series is a polynomial.
+Its degree is too small if the inequality is strict. At equality
+the forced \(G\) has both forbidden roots and the product is
+constant. This recovers the exclusion in
+\citep[Lemma~4]{ArithVidunas2025} and shows why \(h_N=0\)
+alone does not suffice.
+
+\begin{example}[the degree-thirty-two polynomial]
+\label{ex:arith-vidunas32}
+The polynomial
+\[
+ \Phi(x)=(1-5x)^2(1+x)^{20}(1-2x+9x^2)^5
+\]
+has derivative
+\[
+ \Phi'(x)=1440x^3(x+1)^{19}(5x-1)(9x^2-2x+1)^4
+\]
+and passport $((20,5,5,2),(4,1^{28}),(32))$. The explicit
+normalizing source automorphism gives
+\[
+ \Phi((1-z)/5)=
+ \frac{z^2(6-z)^{20}(9z^2-8z+24)^5}{5^{30}}.
+\]
+\end{example}
+
+\sourcecredit{The polynomial is Vidunas's Example~4,
+equation~(107) \cite[p.~16]{ArithVidunas2025}. }
+
+
+\begin{proof}
+\label{ex:arith-vidunas32:proof}
+Differentiating the product and factoring gives the displayed
+derivative. For a direct check without expanding a degree-thirty-two
+polynomial, its logarithmic derivative is
+\[
+ \frac{\Phi'}\Phi=
+ \frac{-10}{1-5x}+\frac{20}{1+x}
+       +\frac{5(-2+18x)}{1-2x+9x^2}.
+\]
+Putting these terms over their common denominator gives numerator
+$-1440x^3$; cancellation against the original product yields the
+stated sign and factored derivative. The quadratic has discriminant
+$-32$ and has neither $-1$ nor $1/5$ as a root. Thus the black
+indices are $20,5,5,2$. At zero the value is one and the derivative
+has exact order three, so the white index there is four. Every other
+finite zero of the derivative is a black point. Consequently the
+remaining twenty-eight roots of $\Phi-1$ are distinct and simple.
+Infinity has index thirty-two. This proves the Belyi property and
+all three partitions.
+
+Under $x=(1-z)/5$, the three factors respectively become
+$z$, $(6-z)/5$, and $(9z^2-8z+24)/25$. The displayed formula follows,
+and it takes the values $0,1,\infty$ at $z=0,1,\infty$ respectively.
+For comparison with the finite coefficient equation, putting $u=-x$
+gives parameters $(m,p,q,r,\lambda)=(2,20,2,5,-5)$ and
+$G(u)=1+2u+9u^2$. These satisfy its factor-separation and degree
+requirements. Equivalently, the derivative calculation already
+verifies $\Phi=1-360x^4+O(x^5)$ and hence the required congruence.
+\end{proof}
+
+As a second passport check, the ramification defects sum to
+\((32-4)+(32-29)+(32-1)=62=2\cdot32-2\).
+
+\begin{proposition}[the cyclic degree-five cover]
+\label{prop:arith-cyclic-five}
+Let $C/\mathbb Q$ be the smooth projective normalization of
+$y^5=x(1-x)$ and let $\beta=x$. Then $\deg\beta=5$, $g(C)=2$,
+and each distinguished fiber contains one geometric point of index
+five. For positive branch loops with product one, the cycles are
+\[
+ \sigma_0=s,\qquad\sigma_1=s,\qquad\sigma_\infty=s^{-2}
+\]
+for a common generator $s$ of the geometric monodromy group $C_5$.
+The deck transformations $y\mapsto\zeta_5 y$ are defined over
+$\mathbb Q(\zeta_5)$. An inverse pair at $0,1$ under the same
+product convention would give identity monodromy at infinity and
+genus zero.
+\end{proposition}
+
+\sourcecredit{The cover is Djounvouna's Example~8.2
+and Figure~5 \citep[pp.~21--22]{ArithDjounvouna2026v1}.
+The distinction between the two pairs of cycles in the caption
+comparison is due to GPT-6 Astra in Pro mode
+\citep[cyclic example]{IVMapsDec4}.
+Rohde's local exponents and character formula are related to it by
+the explicit coordinate change following the proof
+\cite[Remark~2.1.5, Lemma~2.1.7, Theorem~2.2.5]{ArithRohde2007}.
+}
+
+
+\begin{proof}
+\label{prop:arith-cyclic-five:proof}
+The polynomial $Y^5-x(1-x)$ is Eisenstein at the prime $x$ of
+$\mathbb C[x]$, so it is irreducible over $\mathbb C(x)$ and defines
+a geometrically integral curve and an extension of degree five.
+The affine equation is smooth: simultaneous vanishing of
+$5y^4$ and $2x-1$ would force $(x,y)=(1/2,0)$, which does not
+satisfy it. Thus this affine curve is the corresponding open subset
+of its smooth projective normalization.
+
+At $x=0$, the unit $1-x$ has a holomorphic fifth root, and dividing
+$y$ by it gives the local equation $Y^5=x$. At $x=1$, with
+$t=1-x$, division by a fifth root of $1-t$ gives $Y^5=t$.
+Both local equations have one point above the center and index
+five. At infinity put $t=1/x$. The equation becomes
+$y^5=-t^{-2}(1-t)$. Divide $y$ by a holomorphic fifth root of
+$-(1-t)$ to obtain $Y^5=t^{-2}$. The local parameter
+$s_0=tY^2$ then satisfies $s_0^5=t$ and $Y=s_0^{-2}$.
+This gives one point above infinity, again of index five. Away
+from these points $y\ne0$, and the equation is étale over the
+$x$-line by its nonzero derivative $5y^4$ with respect to $y$.
+This proves the full ramification assertion.
+
+Over $\mathbb C(x)$ the five roots differ by multiplication by
+$\zeta_5$. These transformations give all five automorphisms of
+the extension, so the geometric deck group is cyclic of order five.
+Analytic continuation of a fifth root of $x(1-x)$ around a positive
+small loop at either zero or one multiplies it by $\zeta_5$,
+because the corresponding zero of $x(1-x)$ has order one. Around
+a positive loop in the coordinate $t=1/x$, its pole has order two,
+and continuation multiplies the root by $\zeta_5^{-2}$. Labeling
+the five sheets by powers of $\zeta_5$ gives exactly the stated
+three cycles. The formulas $y\mapsto\zeta_5 y$ have coefficients
+in $\mathbb Q(\zeta_5)$, which proves the claimed field of definition
+for these transformations.
+
+Riemann--Hurwitz gives
+\[
+ 2g(C)-2=-2\cdot5+3(5-1)=2,
+\]
+so $g(C)=2$. For the inverse-pair control, product-one monodromy
+would instead give $\sigma_\infty=1$. The cycle counts would be
+$1,1,5$, and the Euler formula gives
+$2-2g=1+1+5-5=2$. This gives genus zero for those branch data.
+Thus with the product convention of equations~(3) and~(8)
+in \citep{ArithDjounvouna2026v1}, the cycles at zero and one
+in the caption of Figure~5 must agree. The indices in
+equation~(24), the genus and the single face in the figure
+are unchanged. Compare the last two rows of the cubic table
+on p.~\pageref{arith:tab-cubic}.
+
+The alternative data are realized by the actual rational map
+\[
+ q:\mathbb P^1_u\longrightarrow\mathbb P^1_x,
+ \qquad q(u)=\frac{u^5}{u^5-1}.
+\]
+The zero at \(u=0\) has index five. With \(v=1/u\),
+\(q-1=v^5/(1-v^5)\), so \(u=\infty\) is the single point
+above one and has index five. The five roots of \(u^5=1\)
+are simple poles. The deck action \(u\mapsto\zeta_5u\)
+therefore gives the cycles \((s,s^{-1},1)\).
+This constructs the genus-zero comparison with those branch data.
+
+\end{proof}
+
+\paragraph{Rohde's coordinate and character comparison.}
+Rohde's Remark~2.1.5 and Lemma~2.1.7 give the finite and infinity
+exponent rules \cite[p.~28]{ArithRohde2007}. His Theorem~2.2.5
+states the character formula with infinity unbranched
+\cite[pp.~30--31]{ArithRohde2007}. To put the present curve into
+that exact domain, choose \(c\in\mathbb C\) with \(c^5=-2\) and set
+\[
+u=\frac1{x-2},\qquad Y=\frac{uy}{c},\qquad
+x=2+\frac1u,\qquad y=\frac{cY}{u}.
+\]
+Substitution gives
+\[
+Y^5=u^3\left(u+\frac12\right)(u+1).
+\]
+The finite exponents \(3,1,1\) sum to five, so infinity is
+unbranched. The old points \(x=\infty,0,1\) become
+\(u=0,-1/2,-1\). The displayed transformations are inverse on
+dense affine opens and identify the function fields. Properness
+gives centers for the finitely many missing discrete valuations,
+and smooth local rings identify their uniformizers; the maps
+therefore extend inversely to the smooth projective normalizations.
+The target change is M\"obius and preserves positive small loops.
+Transferring the exponents back gives \((1,1,3)\), or
+\((s,s,s^{-2})\), at the original three values.
+
+The sheet and character descriptions are related by the explicit
+Fourier basis. Write \(s e_r=e_{r+1}\), indices modulo five, and
+\(\zeta=e^{2\pi i/5}\). Then
+\[
+v_j=\sum_{r=0}^4\zeta^{-jr}e_r,\qquad
+s v_j=\zeta^j v_j.
+\]
+The inverse basis map is
+\(e_r=\frac15\sum_{j=0}^4\zeta^{jr}v_j\), since
+\(\sum_{j=0}^4\zeta^{j(r-k)}=5\) for \(r=k\) and zero
+otherwise. Thus a local sheet permutation \(s^a\) acts on the
+character line by \(\zeta^{ja}\), exactly as in Rohde's theorem.
+With coordinates in the order \(0,\ldots,4\), Rohde's
+display on p.~30 requires the imaginary unit in the exponents.
+The resulting vector
+\((\zeta^{4j},\zeta^{3j},\zeta^{2j},\zeta^j,1)\)
+is \(\zeta^{-j}v_j\). With real exponentials all the entries
+would be positive and the eigenvalue for \(j=1\) could not
+be \(\zeta\). The character formula of Theorem~2.2.5
+is unchanged.
+
+For a number field \(K\), write
+\(C_K=C\times_{\mathbb Q}\operatorname{Spec}K\). The universal
+property of this fiber product identifies
+\(\operatorname{Hom}_{\mathbb Q}(\operatorname{Spec}K,C)\) with
+\(\operatorname{Hom}_K(\operatorname{Spec}K,C_K)\); the notation
+\(C(K)\) denotes this set. The coordinate \(x\) and its finite map
+base change along \(\mathbb Q\hookrightarrow K\). Smoothness and
+the proved geometric connectedness give the common curve domain.
+
+\begin{corollary}[finite arithmetic search]
+\label{cor:arith-cyclic-five-arithmetic}
+For every number field $K$ of degree $r$, the Belyi bound of Theorem~\ref{thm:arith-mordell}
+applies to $C$ with $d=5$, $m=3$, and $G=3/10$. Every affine
+$K$-point satisfies
+\[
+ \max\{h(x),h(y)\}\le
+ 5^{2^{420}}\left(\Delta_K+(1+\log r)^{2^{55}}\right),
+ \qquad \Delta_K=\frac{\log|\operatorname{disc}K|}{r}.
+\]
+A finite search with this coordinate bound, followed by addition of
+the single point above infinity, computes $C(K)$. Moreover
+$\#C(K)\le\operatorname{ack}(11,r+7)$.
+\end{corollary}
+
+\sourcecredit{The geometry is the preceding
+cyclic cover. The numerical bounds are due to L.~Alp\"oge and an anonymous collaborator \cite{ArithAlpoge2026,ArithAlpogeProofs}, \texttt{Effective\allowbreak{}Mordell\allowbreak{}Sharp.\allowbreak{}lean},
+\texttt{Arithmetic.\allowbreak{}Integral\allowbreak{}Points.\allowbreak{}All\allowbreak{}Degrees.\allowbreak{}Mordell}, and
+\texttt{Uniform\allowbreak{}Mordell\allowbreak{}Count\allowbreak{}Sharp.\allowbreak{}lean}, \path{Count}.}
+
+
+\begin{proof}
+\label{cor:arith-cyclic-five-arithmetic:proof}
+The reduced three-fiber divisor has three geometric points, so
+$m=3$. In the chapter's genus-at-least-two specialization the slope is
+$q=(d+2)/(d+1)=7/6$, and therefore
+$G=1-qm/d=1-7/10=3/10$. This checks the Belyi parameters without
+changing either its radical normalization or its treatment of the
+three exceptional fibers.
+
+For the direct bound use L.~Alp\"oge and an anonymous collaborator \cite{ArithAlpoge2026,ArithAlpogeProofs}, \texttt{Effective\allowbreak{}Mordell\allowbreak{}Sharp.\allowbreak{}lean},
+\texttt{Effective\allowbreak{}Mordell\allowbreak{}Sharp.\allowbreak{}statement}, specifically its
+\texttt{Arithmetic.\allowbreak{}Integral\allowbreak{}Points.\allowbreak{}All\allowbreak{}Degrees.\allowbreak{}Mordell} conjunct.
+The affine equation
+\[
+ F(X,Y)=Y^5-X+X^2
+\]
+has total degree five and all coefficients in $\{0,1,-1\}$,
+of absolute logarithmic height zero. Its geometric irreducibility
+and the genus-two smooth projective normalization have just been
+proved. Thus the exact function-field genus predicate applies to this polynomial,
+by the smooth-model and valuation comparisons in Section~\ref{sec:arith-places}.
+Take $\delta=5$ and $H=0$ in that theorem. Its field term
+is exactly $\Delta_K+(1+\log r)^{2^{55}}$, giving the displayed
+bound for each coordinate.
+
+Choose a computable integer upper bound for that real bound.
+The chapter's bounded-minimal-polynomial enumeration supplies finitely
+many algebraic numbers of degree at most $r$ containing all possible
+$x$ and $y$. Test membership in the specified number field and the
+equation $F(x,y)=0$ exactly. Since the affine equation is smooth,
+these solutions are exactly the affine points of $C$; no singular
+plane fibers require a further lift in this example. The unique
+geometric point above infinity is rational over $\mathbb Q$: any
+closed point of residue degree greater than one would split into
+that many geometric points in characteristic zero, contradicting
+uniqueness. Adding this point therefore completes $C(K)$.
+Finally the sharp uniform count of L.~Alp\"oge and an anonymous collaborator \cite{ArithAlpoge2026,ArithAlpogeProofs}, \texttt{Uniform\allowbreak{}Mordell\allowbreak{}Count\allowbreak{}Sharp.\allowbreak{}lean},
+\path{Count}, applied to the smooth
+geometrically connected genus-two curve gives
+$\operatorname{ack}(11,g+r+5)=\operatorname{ack}(11,r+7)$.
+\end{proof}
+
+\section{The prime-exponent calculation on the neighboring leaves}
+
+For a rational prime \(p\) and a positive integer \(n\),
+\(v_p(n)\) denotes the exponent of \(p\) in the prime factorization
+of \(n\), so \(v_p(p)=1\). The following integer parameters are
+local to this calculation.
+
+\begin{proposition}[the prime-exponent calculation on cote 81]
+\label{prop:arith-fermat-valuations}
+Let \(a,b,c\) be positive pairwise coprime integers satisfying
+\(a^q+b^q=c^q\), where \(q\) is prime. Put \(a'=c-b\) and
+\(b'=c-a\). Then \(a',b'>0\),
+\[
+a'\mid a^q,\qquad b'\mid b^q,\qquad \gcd(a',b')=1.
+\]
+There are unique \(a_0,b_0\ge1\) and \(\zeta,\gamma\ge0\) with
+\[
+a'=q^\zeta a_0^q,\qquad b'=q^\gamma b_0^q,\qquad
+q\nmid a_0b_0.
+\]
+They satisfy
+\[
+\begin{gathered}
+a_0\mid a,\quad b_0\mid b,\quad
+\gcd(a_0,a/a_0)=\gcd(b_0,b/b_0)=1,\\
+\zeta\gamma=0,\qquad \gcd(a_0,b_0)=1.
+\end{gathered}
+\]
+For \(p\mid b'\) and \(p\ne q\), one has
+\(v_p(b')=qv_p(b)\). For odd \(q\mid b'\), one has
+\(\gamma=qv_q(b)-1\), with the analogous statements for \(a'\).
+\end{proposition}
+
+\sourcecredit{The argument and its questioned
+coprimality clauses occur in an unidentified other hand on physical
+pages~7--8, archival pages~6--7 \cite{GrothCote81}.
+The valuation identity is stated in Pongsriiam's Lemma~2(i)--(iv)
+\cite[p.~3]{ArithPongsriiam2021}; that passage refers elsewhere for
+its proof. The complete binomial proof follows here.}
+
+
+\begin{proof}
+\label{prop:arith-fermat-valuations:proof}
+Positivity follows from \(c^q>a^q,b^q\). Set \(s=c-a=b'\).
+The exact factorization
+\[
+b^q=c^q-a^q=sT,\qquad
+T=q a^{q-1}+\sum_{j=2}^q\binom qj a^{q-j}s^{j-1}
+\]
+proves \(b'\mid b^q\); exchanging \(a,b\) proves
+\(a'\mid a^q\). Their greatest common divisor is one because it
+divides both \(a^q\) and \(b^q\).
+
+If \(p\mid s\), then \(p\mid b\) and \(p\nmid a\). Reduction
+modulo \(p\) gives \(T\equiv q a^{q-1}\pmod p\).
+For \(p\ne q\), this is nonzero. Taking valuations of
+\(b^q=sT\) gives \(v_p(s)=qv_p(b)\). In the prime factorization
+of \(s\), all exponents away from \(q\) are therefore multiples
+of \(q\). Define
+\[
+b_0=\prod_{\substack{p\mid s\\p\ne q}}p^{v_p(b)},\qquad
+\gamma=v_q(s).
+\]
+This gives the asserted factorization, uniqueness, divisibility
+and coprimality with the complementary factor of \(b\). The same
+argument gives \(a_0,\zeta\). Since \(a'\) and \(b'\) are coprime,
+they cannot both contain \(q\), and their factors \(a_0,b_0\) are
+coprime.
+
+For \(1\le j<q\), the integer \(\binom qj\) is divisible by
+\(q\): the numerator \(q!\) has exactly one factor \(q\), while
+\(j!(q-j)!\) has none. Now suppose \(q\ge3\) and \(q\mid s\).
+The first term of \(T\) has \(q\)-adic valuation one. For
+\(2\le j<q\), the coefficient and \(s^{j-1}\) each contribute
+a factor \(q\); the final term \(s^{q-1}\) is divisible by
+\(q^2\) as well. Thus \(v_q(T)=1\), proving
+\(\gamma=qv_q(b)-1\). This is the indicated instance of the
+valuation identity stated in Pongsriiam, Lemma~2(i).
+The argument for \(p=2\ne q\) above is valid too; it agrees with
+part~(iii) of that lemma.
+
+For \((a,b,c,q)=(3,4,5,2)\), one has \(b'=2\) and
+\(\gamma=1\), while \(qv_q(b)-1=3\). This preserves the odd-prime
+scope of the final formula.
+\end{proof}
+

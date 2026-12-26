@@ -25,6 +25,25 @@ the line **newest** below names the one to read.
 
 ## The tomes
 
+### Newest working versions (26 December 2026, unfinished)
+
+Working builds from the 26 December 2026 Codex integration runs (`GPT-6.3 Astra at reasoning effort ultra`, generated under the coordination of Floris Alderliefste; `21` of `45` previously unwritten chapters drafted plus `1` section-only, `16,086` total full-edition pages / `15,999` restricted pages; not independently certified). Every PDF and source file passed Codex Navigator's `Bounds-2137.tsv` glyph-bounds check (`0` outside/jump/glyph-zero flags; `VI.B` retains `4,949`/`4,826` text-layer replacement chars flagged for follow-up) and `Circulation.tsv` (`173` held leaves) screening. Earlier working and Hexagon versions remain untouched in the table below.
+
+| Tome | Text (restricted, 26 Dec) | Reader with his text (full, 26 Dec) | Editable LaTeX & README |
+|---|---:|---:|---|
+| **I.A** | [968 pp](tomes/TOME_I_A/WORKING_VERSION_20261226/TOME.pdf) | [975 pp](tomes/TOME_I_A/WORKING_VERSION_20261226/TOME_WITH_HIS_TEXT.pdf) | [LaTeX](tomes/TOME_I_A/WORKING_VERSION_20261226/) · [README](tomes/TOME_I_A/WORKING_VERSION_20261226/README.md) |
+| **I.B** | [406 pp](tomes/TOME_I_B/WORKING_VERSION_20261226/TOME.pdf) | [399 pp](tomes/TOME_I_B/WORKING_VERSION_20261226/TOME_WITH_HIS_TEXT.pdf) | [LaTeX](tomes/TOME_I_B/WORKING_VERSION_20261226/) · [README](tomes/TOME_I_B/WORKING_VERSION_20261226/README.md) |
+| **II.A** | [1,498 pp](tomes/TOME_II_A/WORKING_VERSION_20261226/TOME.pdf) | [1,497 pp](tomes/TOME_II_A/WORKING_VERSION_20261226/TOME_WITH_HIS_TEXT.pdf) | [LaTeX](tomes/TOME_II_A/WORKING_VERSION_20261226/) · [README](tomes/TOME_II_A/WORKING_VERSION_20261226/README.md) |
+| **II.B** | [1,754 pp](tomes/TOME_II_B/WORKING_VERSION_20261226/TOME.pdf) | [1,765 pp](tomes/TOME_II_B/WORKING_VERSION_20261226/TOME_WITH_HIS_TEXT.pdf) | [LaTeX](tomes/TOME_II_B/WORKING_VERSION_20261226/) · [README](tomes/TOME_II_B/WORKING_VERSION_20261226/README.md) |
+| **III.A** | [1,259 pp](tomes/TOME_III_A/WORKING_VERSION_20261226/TOME.pdf) | [1,265 pp](tomes/TOME_III_A/WORKING_VERSION_20261226/TOME_WITH_HIS_TEXT.pdf) | [LaTeX](tomes/TOME_III_A/WORKING_VERSION_20261226/) · [README](tomes/TOME_III_A/WORKING_VERSION_20261226/README.md) |
+| **III.B** | [1,744 pp](tomes/TOME_III_B/WORKING_VERSION_20261226/TOME.pdf) | [1,748 pp](tomes/TOME_III_B/WORKING_VERSION_20261226/TOME_WITH_HIS_TEXT.pdf) | [LaTeX](tomes/TOME_III_B/WORKING_VERSION_20261226/) · [README](tomes/TOME_III_B/WORKING_VERSION_20261226/README.md) |
+| **IV** | [2,363 pp](tomes/TOME_IV/WORKING_VERSION_20261226/TOME.pdf) | — *(restricted only)* | [LaTeX](tomes/TOME_IV/WORKING_VERSION_20261226/) · [README](tomes/TOME_IV/WORKING_VERSION_20261226/README.md) |
+| **V** | [1,793 pp](tomes/TOME_V/WORKING_VERSION_20261226/TOME.pdf) | [1,804 pp](tomes/TOME_V/WORKING_VERSION_20261226/TOME_WITH_HIS_TEXT.pdf) | [LaTeX](tomes/TOME_V/WORKING_VERSION_20261226/) · [README](tomes/TOME_V/WORKING_VERSION_20261226/README.md) |
+| **VI.A** | [1,032 pp](tomes/TOME_VI_A/WORKING_VERSION_20261226/TOME.pdf) | [1,045 pp](tomes/TOME_VI_A/WORKING_VERSION_20261226/TOME_WITH_HIS_TEXT.pdf) | [LaTeX](tomes/TOME_VI_A/WORKING_VERSION_20261226/) · [README](tomes/TOME_VI_A/WORKING_VERSION_20261226/README.md) |
+| **VI.B** | [3,072 pp](tomes/TOME_VI_B/WORKING_VERSION_20261226/TOME.pdf) | [3,125 pp](tomes/TOME_VI_B/WORKING_VERSION_20261226/TOME_WITH_HIS_TEXT.pdf) | [LaTeX](tomes/TOME_VI_B/WORKING_VERSION_20261226/) · [README](tomes/TOME_VI_B/WORKING_VERSION_20261226/README.md) |
+
+### Earlier working and Hexagon versions (15–23 December 2026)
+
 The editions below are unfinished working versions dated 15 to 23 December 2026. Each row links its finalized Hexagon publication version (`WORKING_VERSION_20261216/`, `WORKING_VERSION_20261217/` for Tome V, and `WORKING_VERSION_20261221/` for Tome II.A's nineteen-chapter expansion), or a newer draft of 23 December 2026 (`WORKING_VERSION_20261223/`) where the row says so. Appendices of findings in published sources have been moved out of the finalized tomes to [KokunoYumeto/mathematical-errata](https://github.com/KokunoYumeto/mathematical-errata). The earlier working versions of 15 December 2026 (`WORKING_VERSION_20261215/`), together with their reader editions (`TOME_WITH_HIS_TEXT.pdf`, adding selected passages from Alexander Grothendieck's manuscripts; opening note only in I.B and III.A) and the writing runs' builds, stay beside them in the same tome folders. Page counts include front matter and references.
 
 | Tome | Contents | Text | Reader (15 Dec) | Sources & Hexagon |
