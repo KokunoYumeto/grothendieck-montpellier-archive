@@ -1,0 +1,185 @@
+\paragraph{Finite sums of traces.}
+There is a quantitative distinction as well. If a
+linear combination of Hecke operators separates two
+systems only to a given precision, how does that
+precision enter the length bound? The pointwise bound
+has no argument for a linear combination in the group
+ring. The graded algebra in its proof does.
+
+We give the general form of the deduction in
+\citet[Theorem \texttt{K17-S17-JOINT} and Proposition
+\texttt{K17-S17-GROUP-RING}]{IIB-K17Joint}.
+Retain the nine inputs above. Here are the full
+hypotheses on the datum (\texttt{Counts.lean}, lines
+9--22). Let \(E\) be imaginary quadratic of discriminant
+\(\Delta\) and class number \(h_E\), let \(N>0\) be
+even and \(e\ge1\). Take an odd prime \(\ell\) and a
+Dirichlet character \(\psi\) modulo \(N\) with values on
+units in the units of the ring of integers \(O\) of a
+finite extension of \(\Q_\ell\) in \(\overline{\Q}_\ell\).
+Write \(\psi_\ell\) for the factor at the \(\ell\)-part
+of the \emph{modulus}, and use these characters also
+as Galois characters. Require
+\[
+ \begin{gathered}
+  (\Delta,N)=1,\quad \ell\nmid \Delta h_E,\quad
+  \ell-1\nmid 2e,\quad \ell\nmid\operatorname{ord}(\psi),\\
+  \psi(-1)=(-1)^e,\qquad \psi_\ell^2=1,\qquad
+  \ker\omega\cap\ker(\psi/\psi_\ell)\not\subseteq G_E.
+ \end{gathered}
+\]
+Indeed, the projection on units is the identity on the
+\(\ell\)-part and has constant value one on the complementary
+part. Since \(\psi\) has order prime to \(\ell\), its
+prime-to-\(\ell\) part as a character is \(\psi\) itself.
+This explains the two different operations in
+\texttt{DirichletPrimeToLPartMulLPowerPart.lean},
+lines 40--86.
+
+Put \(\Psi=\chi_\ell^e\psi\) and replace \(t\) by
+\(\Psi+1+\Psi^{-1}\). In the two admissibility conditions
+replace the levels by \(N\) and \(N|\Delta|\), respectively.
+Let \(V\) be the \(O\)-length of the group over \(\Q\)
+with coefficients
+\((O\otimes_{\Z_\ell}\Q_\ell/\Z_\ell)(\Psi^{-1})\),
+unramified at every finite prime and locally zero at the
+primes dividing \(\ell N\). This is
+\texttt{Vlen} by \texttt{ShaFamMono.lean}, lines 15--34.
+Write \(r_O\) for the absolute ramification index.
+
+\begin{proposition}\label{prop:torsor-trace-sum}
+If \(V\ne0\), there is a single admissible system with
+\(\operatorname{tr}\rho\equiv t\) on \(G_E\) modulo the
+maximal ideal of \(\overline{\Z}_\ell\). Moreover take
+\(\sigma_1,\ldots,\sigma_h\in G_E\) and \(b_j\in\Z_\ell\).
+If
+\[
+ a_b(\rho)=\sum_{j=1}^h b_j
+  \bigl(\operatorname{tr}\rho(\sigma_j)-t(\sigma_j)\bigr)
+   \ne0
+\]
+for every admissible \(\rho\), then \(V\) is finite and
+there is a finite set \(X\) of pairwise nonisomorphic
+admissible systems such that
+\[
+             \frac{V}{r_O}\le 2\sum_{\rho\in X}v_\ell(a_b(\rho)).
+\]
+\end{proposition}
+
+\begin{proof}
+First suppose \(r_O=1\). The proof of
+Proposition~\ref{prop:torsor-joint} applies with this
+datum. The diagonal base trace is \(t\), by
+\texttt{OneChar.lean}, lines 136--138. This gives
+the first assertion, with no bound on the number of
+systems.
+
+For the length assertion we use the algebra result
+\texttt{LemmaM} of \citet{IIB-ACLean},
+\texttt{OrbitVanishingLocal.lean}, lines 111--118.
+Let \(A\) be the graded model algebra with map \(q:A\to R\),
+equation ideal \(I=\ker q\) and base point \(x:A\to O\).
+Of the five conditions in that lemma only the last
+involves the element \(a\) to be evaluated. The first
+four, concerning the cotangent space, finiteness in
+degree zero, points and derivations, are supplied by
+\texttt{ModelUpper.lean}, lines 117--120. The fifth
+requires \(a\in A_0,\ x(a)=0\), and \(\xi(a)\ne0\)
+for every geometric point killing \(I\) that is nonzero
+on some positive and some negative homogeneous part.
+
+For each \(\sigma_j\) lift its three diagonal entries
+in the universal representation to homogeneous elements
+of \(A\). All have degree zero, the difference of the
+same two weights. Subtract \(t(\sigma_j)\) from their
+sum to obtain \(a_j\). Then \(x(a_j)=0\), and
+\[
+ f(q(a_j))=\operatorname{tr}\rho_f(\sigma_j)-t(\sigma_j).
+\]
+Thus \(a=\sum b_j a_j\) satisfies the first two
+requirements. For the third, translate \(\xi\) by the
+grading torus to \(f\circ q\) for a local point \(f\),
+using the point property of the model. The two
+nonvanishing conditions on homogeneous parts survive
+translation and give \texttt{TwoPt} by the sign
+comparison, lines 121--128 of the same proof.
+Since the torus fixes \(a\),
+\(\xi(a)=a_b(\rho_f)\ne0\) by admissibility.
+
+The algebra result now gives finite cotangent length,
+a finite cover of these points by orbits, and an upper
+bound for that length by twice the sum of valuations
+of \(a\) on any such finite cover. To pass to representations,
+choose a local point above each orbit as just explained.
+Two local lifts on the same orbit give conjugate matrices
+by the diagonal torus, by evaluating the homogeneous
+entry lifts. Conversely the sign comparison identifies
+the points of the graded model under such a conjugation
+(\texttt{ModelUpper.lean}, lines 176--232). Keep one
+representative of each orbit. If the associated restrictions
+to \(G_E\) are isomorphic, the point classification
+\texttt{twoPt\_shape} gives precisely this torus
+conjugation. See \texttt{PtShape.lean}, lines 159--171,
+and \texttt{FOneCharU.lean}, lines 59--74. Hence
+isomorphic systems are counted once. Substituting
+\(a_b(\rho_f)\) and applying the lower bound
+\texttt{vlen\_le} for the cotangent length proves the
+assertion.
+
+Finally the values of \(\psi\) belong to an unramified
+coefficient ring \(O'\), since its order is prime to
+\(\ell\). All the conditions on the datum survive
+this change (\texttt{OneChar.lean}, lines 48--55 and
+81~ff.). The coefficient comparison
+\texttt{CoefIndep.lean}, lines 68--77, passes to a
+common extension. It gives equivalence of infinitude
+of the two lengths, and equality of their normalized
+values when finite. In particular vanishing is equivalent.
+The admissibility predicates, values in
+\(\overline{\Q}_\ell\) and coefficients \(b_j\) are
+unchanged. Both assertions follow over \(O\).
+\end{proof}
+
+For instance, if fewer than \(\ell\) residual trace
+functions occur and each differs somewhere from the
+target, take one detecting element per function. For
+each function the bad coefficient vectors in
+\(\F_\ell^h\) form a proper linear subspace, even with
+values in \(\overline{\F}_\ell\). Their union has fewer
+than \(\ell^h\) elements. Integer lifts of any vector
+outside it give units for every system, so the length
+vanishes. For vanishing alone the first assertion of
+the proposition removes the size restriction entirely.
+
+\begin{corollary}\label{cor:torsor-joint-test}
+Suppose every admissible system is represented at all
+the indicated places at once on one of a list of finite
+free integral Hecke modules. More precisely, assume
+there is a simultaneous eigenvector in characteristic
+zero on which the integral operators \(D_j\) act by
+unit multiples of
+\(\operatorname{tr}\rho(\sigma_j)-t(\sigma_j)\).
+If on each module the reductions of the \(D_j\) have
+trivial common kernel over \(\overline{\F}_\ell\),
+then \(V=0\).
+\end{corollary}
+\sourcecredit{\citet[Joint operator test]{IIB-K17Joint}.}
+
+\begin{proof}
+Otherwise take the system in
+Proposition~\ref{prop:torsor-trace-sum}. On its module,
+pass to a finite coefficient extension containing the
+eigenvalues and the coordinates of a simultaneous
+eigenvector. Scale the vector to make it integral with
+at least one unit coordinate. Its reduction is nonzero
+and killed by every \(D_j\), a contradiction.
+\end{proof}
+
+It suffices to find a unit maximal minor of the vertically
+stacked matrices, or an integral linear combination
+of the matrices with unit determinant. The combination
+can be chosen separately on each module. No assertion
+of semisimplicity in the residue field is involved.
+The same reasoning applies to a polynomial in commuting
+operators whenever the asserted congruence forces the
+value of that polynomial into the maximal ideal.

@@ -1,0 +1,203 @@
+\subsection{The first level, Vandiver's conjecture and the prime 37}
+\label{sub:torsor-vandiver}
+
+The first quotient already distinguishes two questions.
+Can we calculate a given group? When do they all vanish as the
+weight varies? For the odd weights the second question is one
+of the classical class-number problems.
+
+\begin{proposition}\label{prop:torsor-vandiver}
+Fix an odd prime \(\ell\). Write \(A\) for the \(\ell\)-part of
+the class group of \(\Q(\mu_\ell)\), and \(A[j]\) for its
+eigenspace of character \(\omega^j\), with \(\omega\) the
+Teichm\"uller lift of the cyclotomic character modulo \(\ell\).
+For \(m\ge2\) one has, after choosing a generator of the twist,
+\begin{equation}\label{eq:torsor-eigen}
+ B_m/\ell B_m\simeq A[1-m]/\ell A[1-m].
+\end{equation}
+In particular the minimum number of generators of
+\(B_m[\ell^\infty]\) depends only on \(m\bmod(\ell-1)\).
+The simultaneous vanishing of \(B_m[\ell^\infty]\) for all
+odd \(m\ge3\) is equivalent to Vandiver's conjecture at
+\(\ell\).
+\end{proposition}
+\sourcecredit{\citet[Lemma~1.2 and Corollary~1.5]{IIB-Kur30},
+\citet[(B.23)]{IIB-SA05B} and
+\citet[\S8]{IIB-ArithmeticTate}.}
+
+\begin{proof}
+At \(r=1\) the cyclotomic group has order \(\ell-1\).
+Its character idempotents are integral over \(\Z_\ell\),
+and averaging identifies coinvariants with invariants.
+The twist in \eqref{eq:torsor-class-descent} adds \(m-1\)
+to every exponent. The surviving summand therefore has
+original exponent \(1-m\). This proves
+\eqref{eq:torsor-eigen}, and the dimension of that quotient
+is the number of cyclic factors of the finite primary group.
+
+The residues \(1-m\) for odd \(m\ge3\) exhaust the even
+classes. Their eigenspaces sum to the part fixed by complex
+conjugation \(c\). On ideal classes, extension from the
+maximal real subfield followed by norm is multiplication by
+two, and the reverse composite is \(1+c\). Since two is a
+unit at \(\ell\), extension identifies the \(\ell\)-part of
+the real class group with this fixed part. Its vanishing
+is exactly the assertion that \(\ell\) does not divide the
+real class number.
+\end{proof}
+
+A result with a different order of quantifiers is
+\citet[Theorem~1.1 and Corollary~1.4]{IIB-Chen30}.
+For fixed \(\alpha>1/2\), put
+\(M_\alpha(\ell)=\lfloor\sqrt{\ell}/(\log\ell)^\alpha\rfloor\).
+Except for \(O_\alpha(X/(\log X)^{2\alpha})\) primes
+\(\ell\le X\), the even eigenspaces \(A[2k]\) vanish for
+\(2\le2k\le\min(M_\alpha(\ell),\ell-3)\). Thus in these
+cases the odd weights covered by the result include all
+\(m\ge3\) congruent to \(1-2k\) modulo \(\ell-1\) in
+the indicated range. The range of exponents grows with
+\(\ell\) but covers only an initial part of a period.
+
+To see the source of the bound, denote the Bernoulli numbers
+by \(\mathcal B_j\), reserving \(B_j\) for cohomology.
+By the reflection implication and the Herbrand--Ribet
+criterion used in \citet[\S1, (4) and the proof of
+Corollary~1.4]{IIB-Chen30},
+\[
+ A[2k]\ne0\ \Longrightarrow\ A[1-2k]\ne0\
+ \Longrightarrow\ \ell\mid\operatorname{num}(\mathcal B_{2k}).
+\]
+Here is the counting argument of their \S\S2--3.
+The function defining the range is increasing beyond
+\(e^{2\alpha}\). With \(h=M_\alpha(X)\), it suffices to
+count distinct prime divisors of
+\(\prod_{k=1}^h|\operatorname{num}(\mathcal B_{2k})|\).
+Euler's formula bounds \(|\mathcal B_{2k}|\) by
+\(4(2k)!/(2\pi)^{2k}\), and von Staudt--Clausen bounds its
+denominator by \((2k+1)!\). Hence the logarithm of the
+product is \(O(h^2\log h)\). A number with \(a\) distinct
+prime divisors is at least \((a+1)!\). Considering
+\(a\le h\) and \(a>h\) separately gives \(a=O(h^2)\),
+as required. The authors describe AxiomProver's production
+and Lean verification of the proof of Theorem~1.1 in
+\S4. The reflection and class-group results are external
+inputs to their application.
+
+\begin{corollary}\label{cor:torsor-all37}
+For \(m\ge2\) the group \(B_m[37^\infty]\) vanishes unless
+\(m=32+36j\), \(j\ge0\). On this residue class it is cyclic
+of order
+\begin{equation}\label{eq:torsor-all37}
+ 37^{\,1+v_{37}(j-\chi)},\qquad
+ \chi\equiv 7+28\cdot37+21\cdot37^2\pmod{37^3},
+\end{equation}
+where \(\chi\) is the zero of Kellner's branch
+\(\zeta_{37,32}\). Each positive power of \(37\) occurs
+infinitely often.
+\end{corollary}
+\sourcecredit{\citet[part B.4, example at 37]{IIB-SA05B}
+and \citet{IIB-Branch37}. The interpolation, simple zero
+and its digits are from \citet[Definitions~4.2, 4.4,
+Theorem~4.10, Corollary~4.11 and Tables~A.4--A.5]{IIB-Kellner30}.}
+
+\begin{proof}
+First the real subfield of conductor 37 has class number
+one. The following PARI/GP commands give a short reproducible
+certificate \citep{IIB-PARIClass}.
+\begin{verbatim}
+P = polsubcyclo(37,18);
+B = bnfinit(P);
+[poldegree(P),B.no,B.cyc,bnfcertify(B,1)]
+\end{verbatim}
+The result is \(\mathtt{[18,1,[],1]}\). There is only one
+subfield of degree 18 since the Galois group is cyclic,
+and its fixing subgroup of order two is generated by
+complex conjugation. The certified quotient of the trivial
+group is trivial. Proposition~\ref{prop:torsor-vandiver}
+therefore disposes of every odd weight.
+
+For positive even \(m\), set \(n=1-m\) in
+\citet[\S5.8.3, (88) and Proposition~5.35]{IIB-FM18}.
+Here the field is \(\Q\), hence abelian, the regulator
+has rank zero and covolume one, and
+\(\zeta(1-m)=-\mathcal B_m/m\ne0\). In the notation on
+p.~1504, \(h_m=|B_m|\) and \(w_m\) is the order in
+\eqref{eq:torsor-wm}. Thus
+\begin{equation}\label{eq:torsor-bm-valuation}
+ v_{37}(|B_m|)=v_{37}(w_m)+v_{37}(\mathcal B_m/m).
+\end{equation}
+Only an odd-primary valuation is used here. In the first
+period one can calculate the entries by
+\[
+ \mathcal B_0=1,\qquad
+ \sum_{i=0}^d\binom{d+1}{i}\mathcal B_i=0\quad(d>0).
+\]
+The complete calculation of the two terms is
+{\small\setlength{\arraycolsep}{3pt}%
+\[
+ \begin{array}{c|rrrrrrrrrrrrrrrrrr}
+ m&2&4&6&8&10&12&14&16&18&20&22&24&26&28&30&32&34&36\\ \hline
+ v_{37}(w_m)&0&0&0&0&0&0&0&0&0&0&0&0&0&0&0&0&0&1\\
+ v_{37}(\mathcal B_m/m)&0&0&0&0&0&0&0&0&0&0&0&0&0&0&0&1&0&-1
+ \end{array}
+\]}
+In particular the two contributions at \(36\) cancel.
+At \(32\) the group has order \(37\). By
+\eqref{eq:torsor-eigen} every weight in that residue
+class has one generator and every other even residue class
+has none.
+
+On the remaining branch \(37\nmid w_m\), and at
+\(m=32+36j\) the interpolated value is
+\[
+ Z(j)=\zeta_{37,32}(j)=
+ -(1-37^{m-1})\,\mathcal B_m/m .
+\]
+The factor \(1-37^{m-1}\) is a unit. The recurrence gives
+\[
+ \frac{\mathcal B_{32}}{32}=-\frac{7709321041217}{16320},
+ \qquad
+ \Delta=\frac{\mathcal B_{68}/68-\mathcal B_{32}/32}{37}
+         \equiv21\pmod{37}.
+\]
+It is the nonvanishing of this last residue which permits
+the use of Kellner's theorem. For distinct \(s,t\in\Z_{37}\)
+it gives
+\[
+ \frac{Z(s)-Z(t)}{37(s-t)}\equiv-\Delta\pmod{37}.
+\]
+In particular \(Z/37\) has unit slope modulo 37 on each
+successive lifting step. Starting with
+\(\mathcal B_{32}/(32\cdot37)\equiv1\pmod{37}\)
+gives the first zero digit \(-1/21\equiv7\). The lifts in
+Tables~A.4--A.5 give the digits in
+\eqref{eq:torsor-all37}. Taking \(t=\chi\) proves the
+valuation formula. No nonnegative integer \(j\) equals
+\(\chi\), since the corresponding even Bernoulli number
+is nonzero. Finally, for \(e\ge1\) take \(j\) congruent
+to \(\chi\) modulo \(37^{e-1}\) and different modulo
+\(37^e\). Infinitely many nonnegative integers satisfy
+these congruences.
+\end{proof}
+
+For example, writing \(\nabla Z(j)=Z(j+1)-Z(j)\),
+\citet[Proposition~4.26 and Theorem~4.27]{IIB-Kellner30}
+gives
+\[
+ Z(j)\equiv\sum_{a=0}^4\binom ja \nabla^a Z(0)
+            \pmod{37^5},
+\]
+since \(37^a\mid\nabla^a Z(0)\). Thus the first five
+values suffice even for the last line of the table
+\[
+ \begin{array}{r|r|r|r}
+ m&j& Z(j)\bmod 37^5 & |B_m[37^\infty]|\\ \hline
+ 32&0&314833&37\\
+ 284&7&22889680&1369\\
+ 37580&1043&69191998&50653
+ \end{array}
+\]
+The order comes from the special value. Cyclicity comes
+from the first quotient. Without the latter step the order
+\(37^3\), for example, would leave three possible abelian
+groups.
