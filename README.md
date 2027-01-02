@@ -289,6 +289,16 @@ The table lists the first packages as of mid-November 2026. Since then every pag
 - SGA in French and English: https://github.com/KokunoYumeto/sga-fr, https://github.com/KokunoYumeto/sga-en
 - Mathematical errata catalogue (findings in published sources moved out of the series tomes): https://github.com/KokunoYumeto/mathematical-errata
 
+## Glossaries
+
+The words of the translations from the French are collected in glossaries, which anyone may use for other translations:
+
+- [the words that must be the same everywhere](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/lists/grothendieck-archive_french-english.tsv) (Claude Opus 5.5, effort high, 2026-11-22)
+- [further terms](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/lists/grothendieck-archive_french-english_further-terms.tsv) (GPT-6 Astra (ChatGPT Pro mode), 2026-12-02)
+- [notions of the manuscripts, explained, with Grothendieck’s own word for each](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/lists/grothendieck-notions_english-french.tsv) (GPT-6 Astra (ChatGPT Pro mode), 2026-12-14)
+
+All our glossaries together: [look up a word](https://kokunoyumeto.github.io/mathematical-glossaries/) · [all lists with French words](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/languages/french.md) · [the whole collection](https://github.com/KokunoYumeto/mathematical-glossaries).
+
 ## Droits / Rights
 
 Les droits sur l'œuvre originale appartiennent à son auteur ou à ses représentants ou ayants droit. Notre transcription, notre traduction, nos corrections et notre composition ont été produites par IA. Elles n'ont pas d'auteur humain et, selon notre compréhension, ne sont pas protégées par le droit d'auteur ; là où un droit nous appartiendrait malgré tout, il est versé au domaine public sous CC0 1.0. Tout ce travail reproduit ou traduit le texte de Grothendieck, dont les droits appartiennent à ses ayants droit : rien ici n'accorde de licence ni n'autorise une reproduction, une traduction ou un autre usage de son œuvre. Cette édition est publiée à des fins éducatives et non lucratives, et nous ne revendiquons
