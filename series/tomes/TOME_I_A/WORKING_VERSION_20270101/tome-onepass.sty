@@ -1,0 +1,26 @@
+% tome-onepass.sty: part of this Hexagon deposit. With it the tome is set in one pdfLaTeX pass from the auxiliary files of a
+% complete build of the same source (after part 1 of deposit-onepass.sty, written for the Open Logic deposits; Claude Opus 5.5
+% at effort max, 16 December 2026). \nofiles: no .aux, .toc or .out file is written. The cross-references, the table of
+% contents and the PDF bookmarks are read from tome-frozen-aux.tex, tome-frozen-toc.tex and tome-frozen-out.tex, the .aux,
+% .toc and .out files of that build; the bibliography is tome-frozen-bbl.tex, its .bbl file.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tome-onepass}[2026/12/16 one-pass build from frozen auxiliary files]
+\nofiles
+\def\TOMEonepass@map#1{%
+  \ifnum\pdfstrcmp{#1}{\jobname.aux}=\z@ tome-frozen-aux.tex\else
+  \ifnum\pdfstrcmp{#1}{\jobname.toc}=\z@ tome-frozen-toc.tex\else
+  #1\fi\fi}
+\let\TOMEonepass@kernelinput\@input
+\def\@input#1{%
+  \edef\TOMEonepass@name{\TOMEonepass@map{#1}}%
+  \expandafter\TOMEonepass@kernelinput\expandafter{\TOMEonepass@name}}
+\NewCommandCopy\TOMEonepass@inputiffileexists\InputIfFileExists
+\protected\long\def\InputIfFileExists#1{%
+  \ifnum\pdfstrcmp{#1}{\jobname.out}=\z@
+    \expandafter\@firstoftwo
+  \else
+    \expandafter\@secondoftwo
+  \fi
+  {\TOMEonepass@inputiffileexists{tome-frozen-out.tex}}%
+  {\TOMEonepass@inputiffileexists{#1}}}
+\endinput

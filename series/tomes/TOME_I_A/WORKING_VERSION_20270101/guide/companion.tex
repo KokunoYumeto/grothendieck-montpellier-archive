@@ -1,0 +1,2600 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm,top=26mm,bottom=26mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{iftex}
+% Type 1 mathematics. Use the installed pdfx mappings by
+% Han The Thanh, Peter Selinger and Ross Moore, with variation selectors.
+\ifLuaTeX
+  \pdfvariable gentounicode=1\relax
+  \begingroup
+    \protected\def\pdfglyphtounicode{\pdfextension glyphtounicode}
+    \input{glyphtounicode.tex}
+    \input{glyphtounicode-cmr.tex}
+  \endgroup
+\else
+  \ifPDFTeX
+    \pdfgentounicode=1\relax
+    \input{glyphtounicode-cmr.tex}
+  \fi
+\fi
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[colorlinks,linkcolor={blue!45!black},citecolor={blue!45!black},urlcolor={blue!45!black},pdfdisplaydoctitle]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Companion to The algebraic geometry of Alexander Grothendieck and its development. Book I, Tome A: Through the Trenches of the Elements. Schemes, descent, representable functors, duality and étale cohomology after EGA IV},
+  pdfauthor={Claude Opus 5.5 (Anthropic), effort max, and GPT-6.3 Astra (OpenAI Codex), effort Ultra}}
+\urlstyle{same}
+\setlength{\emergencystretch}{1.5em}
+\linespread{1.04}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\aI}{\mathfrak a}
+\newcommand{\m}{\mathfrak m}
+\newcommand{\pp}{\mathfrak p}
+\newcommand{\qq}{\mathfrak q}
+\DeclareMathOperator{\Tor}{Tor}
+\DeclareMathOperator{\Int}{Int}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\cd}{cd}
+\DeclareMathOperator{\hd}{hd}
+\newcommand{\hex}[1]{\href{https://hexagonmath.org/#1}{hexagon:#1}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\IAid}{2612.03030}
+\newcommand{\bookpage}[2]{\href{https://hexagonmath.org/pdf/2612.03030\#page=#1}{#2}}
+
+\newcommand{\IA}{\hyperlink{bookIA}{I.A}}
+
+% Numbers and printed folios refer to the 1210-page edition of Book I.A.
+\makeatletter
+\newcommand{\tn}[1]{\@ifundefined{tn@#1}{\PackageError{iarefs}{Book I.A label #1 is not defined}{}}{\csname tn@#1\endcsname}}
+\newcommand{\tp}[1]{\@ifundefined{tp@#1}{\PackageError{iarefs}{Book I.A label #1 is not defined}{}}{\csname tp@#1\endcsname}}
+\makeatother
+% Statement numbers and printed pages of Book I, Tome A for the labels used here, from its aux file.
+\makeatletter
+\@namedef{tn@c2intfield:classification}{\bookpage{821}{12.1}}
+\@namedef{tp@c2intfield:classification}{\bookpage{821}{802}}
+\@namedef{tn@c2pd:absolute-topos}{\bookpage{599}{8.22}}
+\@namedef{tp@c2pd:absolute-topos}{\bookpage{599}{580}}
+\@namedef{tn@c2pdaux:sharp}{\bookpage{610}{8.33}}
+\@namedef{tp@c2pdaux:sharp}{\bookpage{610}{591}}
+\@namedef{tn@c2projlim:main}{\bookpage{57}{1.29}}
+\@namedef{tp@c2projlim:main}{\bookpage{57}{38}}
+\@namedef{tn@c2scalar:full-relative-comparison}{\bookpage{838}{13.11}}
+\@namedef{tp@c2scalar:full-relative-comparison}{\bookpage{838}{819}}
+\@namedef{tn@c2scalar:intersection-corrected}{\bookpage{863}{13.43}}
+\@namedef{tp@c2scalar:intersection-corrected}{\bookpage{863}{844}}
+\@namedef{tn@c2scalar:intersection-counterexample}{\bookpage{863}{13.42}}
+\@namedef{tp@c2scalar:intersection-counterexample}{\bookpage{863}{844}}
+\@namedef{tn@c4agbasic24:520}{\bookpage{155}{3.103}}
+\@namedef{tp@c4agbasic24:520}{\bookpage{155}{136}}
+\@namedef{tn@c4agbasic24:530}{\bookpage{163}{3.113}}
+\@namedef{tp@c4agbasic24:530}{\bookpage{163}{144}}
+\@namedef{tn@c4agbasic25:547}{\bookpage{175}{3.130}}
+\@namedef{tp@c4agbasic25:547}{\bookpage{175}{156}}
+\@namedef{tn@c5agbasic28:590}{\bookpage{27}{1.4}}
+\@namedef{tp@c5agbasic28:590}{\bookpage{27}{8}}
+\@namedef{tn@c5agbasic29:603}{\bookpage{33}{1.10}}
+\@namedef{tp@c5agbasic29:603}{\bookpage{33}{14}}
+\@namedef{tn@c5agbasic32:646}{\bookpage{899}{14.27}}
+\@namedef{tp@c5agbasic32:646}{\bookpage{899}{880}}
+\@namedef{tn@c5agbasic32:647}{\bookpage{907}{14.28}}
+\@namedef{tp@c5agbasic32:647}{\bookpage{907}{888}}
+\@namedef{tn@c5agbasic33:687}{\bookpage{665}{8.76}}
+\@namedef{tp@c5agbasic33:687}{\bookpage{665}{646}}
+\@namedef{tn@c6cohen:arbitrary-ideal}{\bookpage{535}{7.15}}
+\@namedef{tp@c6cohen:arbitrary-ideal}{\bookpage{535}{516}}
+\@namedef{tn@c6diag:alpha-pinched}{\bookpage{667}{8.77}}
+\@namedef{tp@c6diag:alpha-pinched}{\bookpage{667}{648}}
+\@namedef{tn@c6int:analytic-free}{\bookpage{845}{13.23}}
+\@namedef{tp@c6int:analytic-free}{\bookpage{845}{826}}
+\@namedef{tn@c6int:classification}{\bookpage{849}{13.28}}
+\@namedef{tp@c6int:classification}{\bookpage{849}{830}}
+\@namedef{tn@c6int:quadratic-orders}{\bookpage{852}{13.30}}
+\@namedef{tp@c6int:quadratic-orders}{\bookpage{852}{833}}
+\@namedef{tn@cor:deligne-direct-prozero}{\bookpage{21}{1.2}}
+\@namedef{tp@cor:deligne-direct-prozero}{\bookpage{21}{2}}
+\@namedef{tn@fresh-abd-theorem-images}{\bookpage{646}{8.53}}
+\@namedef{tp@fresh-abd-theorem-images}{\bookpage{646}{627}}
+\@namedef{tn@prop:valuation-inertia-repair}{\bookpage{713}{11.2}}
+\@namedef{tp@prop:valuation-inertia-repair}{\bookpage{713}{694}}
+\@namedef{tn@proposition-d11-dense-relations}{\bookpage{49}{1.25}}
+\@namedef{tp@proposition-d11-dense-relations}{\bookpage{49}{30}}
+\@namedef{tn@theorem-characteristic-zero-power-series-obstruction}{\bookpage{574}{7.85}}
+\@namedef{tp@theorem-characteristic-zero-power-series-obstruction}{\bookpage{574}{555}}
+\@namedef{tn@theorem-deligne-artinian}{\bookpage{521}{7.1}}
+\@namedef{tp@theorem-deligne-artinian}{\bookpage{521}{502}}
+\@namedef{tn@theorem-deligne-fields}{\bookpage{24}{1.3}}
+\@namedef{tp@theorem-deligne-fields}{\bookpage{24}{5}}
+\@namedef{tn@theorem-deligne-tor}{\bookpage{20}{1.1}}
+\@namedef{tp@theorem-deligne-tor}{\bookpage{20}{1}}
+\@namedef{tn@theorem-fixed-order-natural-bundles}{\bookpage{450}{6.27}}
+\@namedef{tp@theorem-fixed-order-natural-bundles}{\bookpage{450}{431}}
+\@namedef{tn@theorem-formal-locality-finite-order}{\bookpage{451}{6.29}}
+\@namedef{tp@theorem-formal-locality-finite-order}{\bookpage{451}{432}}
+\@namedef{tn@theorem-natural-module-weight}{\bookpage{451}{6.30}}
+\@namedef{tp@theorem-natural-module-weight}{\bookpage{451}{432}}
+\@namedef{tn@theorem-noetherian-henselian-comparison}{\bookpage{363}{5.1}}
+\@namedef{tp@theorem-noetherian-henselian-comparison}{\bookpage{363}{344}}
+\@namedef{tn@theorem-positive-characteristic-power-series-criterion}{\bookpage{574}{7.86}}
+\@namedef{tp@theorem-positive-characteristic-power-series-criterion}{\bookpage{574}{555}}
+\@namedef{tn@theorem-torsion-comparison-counterexample}{\bookpage{364}{5.3}}
+\@namedef{tp@theorem-torsion-comparison-counterexample}{\bookpage{364}{345}}
+\@namedef{tn@theorem-uniform-adic-presentations}{\bookpage{43}{1.20}}
+\@namedef{tp@theorem-uniform-adic-presentations}{\bookpage{43}{24}}
+\@namedef{tn@thm-vsd-brieskorn}{\bookpage{672}{9.3}}
+\@namedef{tp@thm-vsd-brieskorn}{\bookpage{672}{653}}
+\@namedef{tn@thm-vsd-pair}{\bookpage{672}{9.2}}
+\@namedef{tp@thm-vsd-pair}{\bookpage{672}{653}}
+\@namedef{tn@thm:c2q27:derived-lower-shriek}{\bookpage{590}{8.9}}
+\@namedef{tp@thm:c2q27:derived-lower-shriek}{\bookpage{590}{571}}
+\@namedef{tn@thm:meromorphic-realization}{\bookpage{343}{4.1}}
+\@namedef{tp@thm:meromorphic-realization}{\bookpage{343}{324}}
+\@namedef{tn@thm:meromorphic-support}{\bookpage{344}{4.2}}
+\@namedef{tp@thm:meromorphic-support}{\bookpage{344}{325}}
+\@namedef{tn@thm:network-failure}{\bookpage{65}{2.6}}
+\@namedef{tp@thm:network-failure}{\bookpage{65}{46}}
+\@namedef{tn@thm:network-reconstruction}{\bookpage{63}{2.4}}
+\@namedef{tp@thm:network-reconstruction}{\bookpage{63}{44}}
+\@namedef{tn@thm:network-source}{\bookpage{64}{2.5}}
+\@namedef{tp@thm:network-source}{\bookpage{64}{45}}
+\@namedef{tn@thm:network-uniqueness-failure}{\bookpage{65}{2.7}}
+\@namedef{tp@thm:network-uniqueness-failure}{\bookpage{65}{46}}
+
+\makeatother
+
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\large Companion to\par}
+\vspace{1.5pt}
+{\LARGE\bfseries The algebraic geometry of Alexander Grothendieck\\ and its development. Book~I, Tome~A:\\ Through the Trenches of the Elements\par}
+\vspace{3pt}
+{\large Schemes, descent, representable functors, duality and \'etale cohomology after EGA~IV\par}
+\vspace{4pt}
+{\normalsize\itshape Work in progress\par}
+{\small For the sixteen-chapter edition of 1 January 2027
+(\hex{\IAid}, 1210 PDF pages)\par}
+\vspace{1.5pt}
+{\small AI-created by Claude Opus~5.5 (Anthropic), effort max\par
+Additions and revision by GPT-6.3 Astra (OpenAI Codex), effort Ultra\par
+Based on the mathematics of GPT-6 Astra (OpenAI), ChatGPT Pro mode\par}
+\vspace{3pt}
+{\small\mbox{Generated under the coordination of Floris Alderliefste}\par
+Floris Alderliefste is responsible for this deposit.\par
+To our knowledge, no human reader has yet reviewed and understood all the new mathematics.\par}
+\end{center}
+
+\begin{abstract}
+\noindent Over a commutative local ring, arbitrary lifts of triangular presentations
+of algebraic extensions of the residue field are always flat exactly when every
+localization at a nonmaximal prime is a field. They are always free exactly when
+the maximal ideal is T-nilpotent. Starting from questions of Grothendieck and Deligne,
+this companion to Book~I, Tome~A also compares completion with \(\Tor\) and shows
+why multiplication by a free submodule of rank one can fail to preserve intersections
+in a nonflat ring epimorphism. The account of the pro-\(2\) Grothendieck--Teichm\"uller group uses
+Willwacher's preprint on freeness in characteristic two.
+\end{abstract}
+
+\section*{Four questions about local rings}
+\addcontentsline{toc}{section}{Four questions about local rings}
+
+On two successive sheets Grothendieck passes from a lifting property of one local ring to the
+set of points where such a property holds \cite[questions~1--4]{GrothCote22}.
+We follow the order of the questions. We use \emph{formally smooth} for
+\emph{formellement simple} and test by continuous maps to discrete algebras
+modulo square-zero ideals \cite[$0_{\rm IV}$, 19.3.1]{EGAIV1}.
+
+\paragraph{1. Which regularity suffices?}
+For a Noetherian local \(k\)-algebra \((A,\m)\) over a field, geometric regularity over \(k\)
+is equivalent to \(\m\)-adic formal smoothness. Over an imperfect field, regularity of \(A\)
+alone does not suffice. For instance, if \(a\in k\setminus k^p\) in characteristic \(p>0\),
+the regular ring \(K=k(a^{1/p})\) acquires a nonzero nilpotent in \(K\otimes_k K\).
+It suffices to test regularity after the finite extensions inside \(k^{1/p}\).
+See \cite[$0_{\rm IV}$, 22.5.7--8]{EGAIV1},
+\cite[\href{https://stacks.math.columbia.edu/tag/07EL}{Tag~07EL}]{Stacks}
+and \IA, \bookpage{554}{Theorem~7.70}, \bookpage{554}{pp.~535}--\bookpage{555}{536}.
+
+\paragraph{2. Can one forget the topology?}
+Take \(A=K[[t_1,\ldots,t_n]]\), with \(k\subset K\) acting by constants and \(n\ge1\).
+Over \(K\) a continuous map for the adic topology kills a power of the ideal of variables.
+If the kernel of the test extension has square zero, arbitrary lifts of the variables
+still generate a nilpotent ideal, so one can evaluate every series. A map out of the
+discrete ring need kill no power of that ideal.
+
+In characteristic zero the ordinary module \(\Omega_{A/k}\) is not projective.
+This precludes discrete formal smoothness even when \(k=K\)
+(\IA, Theorem~\tn{theorem-characteristic-zero-power-series-obstruction},
+p.~\tp{theorem-characteristic-zero-power-series-obstruction}, argument on
+\bookpage{578}{p.~559}). In characteristic \(p>0\) the discrete lifting property
+holds precisely when \(K/k\) is separable and \([K:K^p]<\infty\)
+(Theorem~\tn{theorem-positive-characteristic-power-series-criterion},
+p.~\tp{theorem-positive-characteristic-power-series-criterion},
+\bookpage{579}{pp.~560}--\bookpage{580}{561}). With no variables one has just the field criterion,
+separability. Tanimoto proves the same-base criterion
+\cite[Lemma~2.1]{Tanimoto1983}, \cite[Theorem~3.2]{Tanimoto1984}.
+For the passage to \(k\) compare \cite[Part~A, 1.1--1.9]{Letters}
+and the withdrawn paper \cite[Theorems~A and B]{Power}.
+The book gives the arguments without requiring access to either study.
+
+\paragraph{3. Is the good fibre locus open?}
+For a flat map of Noetherian rings take the points whose local rings in their fibres
+are formally smooth over the respective residue fields for the maximal-ideal topology.
+Even over \(\FF_p\) this set need not be open. In Hochster's construction
+\cite[Proposition~1 and Example~1]{Hochster}, described in \cite{Murayama,DattaMurayama},
+take
+\[
+ D=\FF_p[z_i^2,z_i^3\mid i\ge1],\quad P_i=(z_i^2,z_i^3)D,\quad
+ R=(D\setminus\textstyle\bigcup_i P_i)^{-1}D
+\]
+with independent \(z_i\). For the proof that \(R\) is a one-dimensional Noetherian
+domain with precisely these extended maximal ideals, see \IA,
+Theorem~\tn{c5agbasic29:603}, \bookpage{33}{pp.~14}--\bookpage{35}{16}.
+Its generic field is rational. At the \(i\)-th closed point one has the cusp
+\(Y^2=X^3\) at the origin over \(L_i=\FF_p(z_j\mid j\ne i)\).
+Its cotangent space has dimension two. More directly, \(X\mapsto0,\ Y\mapsto e\)
+over \(L_i\) defines a continuous map to \(L_i[e]/(e^2)\).
+Modulo \(e^3\) any lifts have cube and square \(0\) and \(e^2\), respectively.
+Thus only the generic point qualifies. Every nonempty principal open contains
+all but finitely many of the closed points, since its numerator involves
+only finitely many variables.
+
+\paragraph{4. Is the flat locus open?}
+Change the map to \(F_R\colon R\to R\), \(x\mapsto x^p\).
+The flat locus is the same generic singleton by Kunz's theorem
+\cite[\href{https://stacks.math.columbia.edu/tag/0EC0}{Tag~0EC0}]{Stacks}.
+Here is the obstruction on the cusp (\IA, p.~\tp{c5agbasic29:603}
+and \bookpage{35}{p.~16}). A relation on \(X=z_i^2,Y=z_i^3\)
+has both coefficients in the maximal ideal by independence modulo its square.
+Flat base change would make their Frobenius transforms generate all relations on
+\(X^p,Y^p\). But \(z_i^p\) belongs to the ring and
+\(z_i^p X^p-Y^p=0\). The second coefficient is a unit.
+For the pair of applications see \cite[Part~A.4, 1.16--1.18]{Letters}
+and the withdrawn paper \cite[Lemma~4.1 and Theorems~A and B]{Nonopen}.
+These examples answer the questions for unrestricted Noetherian rings.
+The marginal qualification on the second sheet does not specify a precise class of rings.
+
+\paragraph{How to use the references.}
+Numbers and pages refer to the sixteen-chapter work in progress
+of 1 January 2027 (\IA, \cite{IA}, \hex{\IAid}, 1210 PDF pages).
+Page links use the book record and this pagination. For comparison,
+the earlier 686-page \href{https://hexagonmath.org/pdf/2612.03030v1}{2612.03030v1}
+bears the draft number v2 on its title page, dated 16 December.
+The \href{https://openmaths.org/research/grothendieck/i-a/2026-12-23-draft/Grothendieck_series_Book_I_Tome_A.pdf}{Open Maths draft}
+of 23 December has 706 pages and a different pagination.
+Sections~\ref{sec:deligne}, \ref{sec:fs} and~\ref{sec:networks} give proofs.
+Sections~\ref{sec:papers} and~\ref{sec:placed} guide the reader to further arguments.
+
+\paragraph{Reading the unfinished book.}
+To see how a choice of topology changes the answer, start with
+question~2 above. Follow the page link after \emph{argument on} in
+the characteristic-zero case to the proof of Theorem~7.85.
+There \(d\exp(t)-\exp(t)\,dt\) is nonzero in the ordinary module
+of differentials although it vanishes modulo every power of \(t\).
+
+For another use of lifting, see \emph{Lifting a map on a punctured
+cover} in Chapter~3 of \IA. The base is a complete excellent
+normal local surface with algebraically closed coefficient and
+residue field of positive characteristic. The cover algebra is
+finite, normal, torsion-free and étale off the closed point.
+Under the module hypotheses there, the loss is one power of
+each chosen parameter. Étaleness at height one gives the trace
+duality used in that argument, even when the degree is zero
+in the field.
+
+For the trace on étale cohomology, see the sum of degrees in
+Section~\ref{sec:placed}. The map is proper with nonempty generic
+fibre over a smooth integral compactifiable target over a field.
+For bounded complexes with \(\mathbb Z/n\) coefficients, \(n>1\)
+invertible in the field, the trace after pullback multiplies by
+the index of the generic fibre. To split pullback by this formula
+one must be able to divide by that index.
+
+The companion selects arguments from the sixteen chapters.
+Neither work covers all the manuscript questions. In particular,
+the examples in questions~3 and~4 settle the unrestricted cases
+and leave the intended marginal restriction undecided.
+
+\paragraph{Sources and readings.}
+Claude Opus~5.5 based the companion on GPT-6 Astra's book \cite{IA},
+compared the proofs in the first two numbered sections with it, worked out
+the example in Section~\ref{sec:fs} and checked the later statements against the
+book and the corresponding paper abstracts in Section~\ref{sec:papers}.
+That reading included Finocchiaro and Spirito, the compilation \cite{Hua} and SGA~4 at the cited passages.
+Claude Fable~5.2 (Anthropic, effort max) identified the earlier treatment
+of Deligne's letter in \cite{ProArtinian} and the source of the projective
+limit theorem in \cite[Tag~0D4B]{Stacks}. GPT-6.3 Astra compared the manuscript
+questions with the two earlier versions and the arguments cited below,
+and prepared the references and the discussions of formal restriction
+and the trace for the sixteen-chapter version.
+
+\section{Deligne's letter of 17 October 1966}\label{sec:deligne}
+
+Three passages of Pierre Deligne's letter to Grothendieck
+\cite{Deligne1966} concern lifting and completion. On scan~60 Deligne
+questions a compactness argument. On scan~61 he states the comparison
+for a local homomorphism of Noetherian local rings and an arbitrary ideal.
+He suggests passing through a flat algebra. At the end of scan~65 he
+asks for a direct proof of the vanishing in
+Corollary~\ref{cor:prozero}, singling out \(M=B\).
+On scans~62--63 he treats a family of inseparable equations and asks for a
+presentation of \emph{each} algebraic extension of \(k\) whose equations
+lift flatly over Artinian local rings with residue field \(k\).
+The universal conditions over a general local base in Theorem~\ref{thm:fields}
+go further. These three arguments appear in \cite[Theorems~A--C, pp.~2--3]{ProArtinian}.
+
+\paragraph{Lifting to a complete target.}
+In EGA~\(0_{\rm IV}\), 19.3.12 \cite[pp.~85--86]{EGAIV1},
+the sets of possible algebra lifts need not be affine linear when the kernel
+has nonzero square. Erratum~8 \cite[p.~347]{EGAIV4} withdraws the proposition.
+Deligne explains why finite solvability of polynomial equations alone will
+not do. Over an infinite field \(k\), impose \((x-a)y_a=1\) for each
+\(a\in k\). One can avoid any finite list of values of \(x\), but never all of \(k\).
+
+Here are the hypotheses under which the lifting conclusion holds
+\cite[Theorem~A, proof on pp.~3--5]{ProArtinian}, \IA,
+Theorem~\tn{theorem-deligne-artinian}, pp.~\tp{theorem-deligne-artinian}--\bookpage{523}{504}.
+Use linear topologies with bases of open ideals.
+Let \(B\) be a formally smooth topological \(A\)-algebra in which squares of
+open ideals are open. Let the topological \(A\)-algebra \(C\) be the inverse
+limit, with its topology, of its Artinian quotients \(C/U\) over a directed
+basis of open ideals. Let \(J\subset C\) be closed with nilpotent image
+in each \(C/U\). Every continuous \(A\)-algebra map \(B\to C/J\) lifts
+continuously to \(C\).
+
+Indeed, products of discrete Artinian \(C\)-modules are linearly compact
+\cite[Definition~1 and Lemma~3(i),(iv)]{Bergman}. Compare
+Caro-Tuesta \cite[Theorem~2.1.11, pp.~14--15]{Caro}, who characterizes
+linearly compact modules as limits of discrete Artinian modules for
+a commutative Noetherian coefficient ring with the topology defined
+by finite intersections of powers of maximal ideals. We need only
+the product property here, with no Noetherian hypothesis on \(C\).
+Closed cosets with the
+finite intersection property therefore meet. This gives
+\(C/D=\varprojlim_U C/(D+U)\) for any closed ideal \(D\).
+For a compatible tuple, require representatives in the \(C/U\) satisfying
+the specified cosets and the transition equations. Each finite set of
+requirements is met by lifting a representative at a common refinement.
+The resulting tuple comes from \(C\), and \(\bigcap_U(D+U)=D\).
+
+If \(J^2=0\), choose one algebra lift into each \(C/U\) by formal smoothness.
+Write any other lift as that lift plus a function from \(B\) into the image
+of \(J\). The conditions on these functions are affine linear over \(C\).
+In the product rule the product of two corrections vanishes, and the
+transition equations have prescribed constant terms. A lift to a common
+refinement solves each finite subsystem, so linear compactness gives
+compatible lifts. Continuity at each level follows because the square of
+the open kernel of the reduced map lies in the kernel of the lift.
+
+In general put \(D_n=\overline{J^n}\). Reduction modulo each \(U\) gives
+\(D_n^2\subset D_{n+1}\) and, for \(n\) large depending on \(U\),
+\(D_n\subset U\). Apply the square-zero argument successively to
+\(C/D_{n+1}\to C/D_n\), starting with \(D_1=J\).
+Representatives of compatible residues stabilize modulo every \(U\), hence
+converge in \(C\), and their limit has the required residues since each
+\(D_n\) is closed. Continuity follows level by level. The sequence of closed
+powers suffices even without a countable basis of open ideals.
+
+\paragraph{Completion and the equations of a field.}
+The next two theorems are \IA, Theorems~\tn{theorem-deligne-tor}
+and~\tn{theorem-deligne-fields} (pp.~\tp{theorem-deligne-tor}
+and~\tp{theorem-deligne-fields}). Compare
+\cite[Theorems~B and C, proofs on pp.~5--6 and 7--9]{ProArtinian}.
+
+\paragraph{Pro-systems.} A system \(\{V_r\}_{r\ge1}\) of modules, with transition maps \(V_s\to V_r\) for \(s\ge r\), is
+\emph{pro-zero} if for every \(r\) some transition \(V_s\to V_r\) is zero. A levelwise map of systems is a
+\emph{pro-isomorphism} if its kernel and cokernel systems are pro-zero. In a short exact sequence of systems
+\(0\to A_\bullet\to B_\bullet\to C_\bullet\to0\) whose outer terms are pro-zero, the middle one is pro-zero: if
+\(A_s\to A_r\) and \(C_t\to C_s\) are zero, then \(B_t\to B_s\) lands in \(A_s\), and \(B_t\to B_r\) is zero.
+
+\begin{theorem}[Deligne's completion comparison; \IA, Theorem~\tn{theorem-deligne-tor}]\label{thm:tor}
+Let \(A\to B\) be a homomorphism of Noetherian rings, let \(\aI\subset A\) be an ideal, \(N\) a finite \(A\)-module and
+\(M\) a finite \(B\)-module. For every \(p\ge0\) the quotient maps \(N\to N/\aI^rN\) induce a pro-isomorphism of
+\(B\)-modules
+\[
+ \{\Tor^A_p(N,M)/\aI^r\Tor^A_p(N,M)\}_r\longrightarrow\{\Tor^A_p(N/\aI^rN,M)\}_r .
+\]
+In particular \(\varprojlim_r\Tor^A_p(N/\aI^rN,M)\) is the \(\aI\)-adic completion of \(\Tor^A_p(N,M)\).
+\end{theorem}
+
+The two-filtration argument below follows \IA\ and
+\cite[Theorem~B]{ProArtinian}. Here we first spell out the deduction
+from the Stacks Project indicated there.
+
+\paragraph{Which map does the derived comparison give?}
+The Stacks Project already implies the comparison for every
+finite \(A\)-module \(N\). This finiteness matters even for
+\(A=B=k[t]\), \(\aI=(t)\), \(M=k=A/(t)\). For
+\(N=A[1/t]/A\) one has \(N/t^rN=0\) at every level,
+whereas the two-term resolution of \(k\) identifies
+\(\Tor_1^A(N,k)\) with \(N[t]\), generated over \(k\) by
+the class of \(1/t\). Its reductions form the constant system \(k\).
+
+Here is the deduction from \cite[Tags~\href{https://stacks.math.columbia.edu/tag/0GA5}{0GA5}
+and~\href{https://stacks.math.columbia.edu/tag/0EGU}{0EGU}]{Stacks}.
+Fix \(p\) and represent \(L=N\otimes_A^{\mathbf L}M\)
+by a resolution of \(N\) in nonnegative degrees by finite free
+\(A\)-modules tensored with \(M\).
+Write \(E\) for the subcomplex through degree \(p+1\), setting
+higher terms equal to zero. Its terms are finite over \(B\).
+The inclusion preserves \(H_p\) even after derived tensor product
+over \(A\) with \(A/\aI^r\). Indeed the quotient complex starts in
+degree \(p+2\), and so does its tensor product with a nonnegative
+free resolution of \(A/\aI^r\).
+
+Put \(X_r=L\otimes_A^{\mathbf L}A/\aI^r\). There are maps
+\[
+ H_p(E/\aI^r E)\ \longleftarrow\
+ H_p(X_r)\ \longrightarrow\
+ \Tor_p^A(N/\aI^rN,M).
+\]
+On the left, use \(E\) in place of \(L\) and augment the resolution
+of \(A/\aI^r\). This gives a pro-isomorphism by systems (4) and (1)
+of Tag~0GA5 for \(A\to B\) and \(\aI B\).
+Indeed the Koszul complexes on powers of generators of \(\aI\)
+become those on their images by base change. Their augmentations
+commute with ordinary reduction, and the ideals of powers of the
+generators are cofinal with the powers of the ideal.
+On the right use systems (2) and (1) of the same remark over \(A\)
+for \(N\), then apply \(-\otimes_A^{\mathbf L}M\) and \(H_p\).
+Both arrows are therefore pro-isomorphisms.
+
+By Tag~0EGU applied to the three terms around degree \(p\) in \(E\),
+reduction induces a pro-isomorphism from
+\(\{H_p(L)/\aI^r H_p(L)\}_r\) to the left system.
+To identify the composite, map \(H_p(L)\) into \(H_p(X_r)\) by
+\(A\to A/\aI^r\). It factors through \(H_p(L)/\aI^rH_p(L)\),
+since \(\aI^r\) kills \(H_p(X_r)\). Composing on the left gives
+reduction of cycles and on the right gives exactly the map induced by
+\(N\to N/\aI^rN\). This proves the assertion about the canonical map.
+Only ordinary pro-isomorphisms are needed.
+
+\paragraph{The direct argument.}
+
+Here \(\Tor^A_p(N,M)\) is finite over \(B\), in general not over \(A\), and the comparison is one of systems
+(Example~\ref{ex:transitions}).
+
+For a sequence \(x=(x_1,\dots,x_d)\) in a ring \(R\) put \(I_r(x)=(x_1^r,\dots,x_d^r)\), and let \(K_r(H)\) be the
+homological Koszul complex of \(x_1^r,\dots,x_d^r\) with coefficients in an \(R\)-module \(H\). The transition from
+level \(s\) to level \(r\le s\) sends the basis vector \(e_i\) to \(x_i^{s-r}e_i\) and is the identity in degree zero.
+
+\begin{lemma}[\IA, p.~\tp{theorem-deligne-tor}; the Koszul form of {\cite[Tags~0911 and~0921]{Stacks}}]\label{lem:koszul}
+If \(R\) is Noetherian and \(H\) is a finite \(R\)-module, the systems \(\{H_i(K_r(H))\}_r\) are pro-zero for every
+\(i>0\).
+\end{lemma}
+
+\begin{proof}
+We induct on \(d\), the case \(d=0\) being empty. Put \(y=x_d\) and let \(C_r\) be the Koszul complex of
+\(x_1^r,\dots,x_{d-1}^r\) on \(H\). Since \(K_r(H)\) is the cone of multiplication by \(y^r\) on \(C_r\), there are exact
+sequences
+\[
+ 0\to H_i(C_r)/y^rH_i(C_r)\to H_i(K_r(H))\to H_{i-1}(C_r)[y^r]\to0 ,
+\]
+where \([y^r]\) denotes the elements killed by \(y^r\); on the right-hand terms the transition from \(s\) to \(r\) is
+that of \(C\) followed by multiplication by \(y^{s-r}\). By induction the left-hand systems are pro-zero for \(i\ge1\),
+and the right-hand ones for \(i\ge2\). For \(i=1\) put \(Q_r=H_0(C_r)\), a finite module over the Noetherian ring
+\(R\). The chain \(\ker(y^n\colon Q_r\to Q_r)\) stabilizes, say from \(n=c\) on. An element of \(Q_s[y^s]\) maps to an
+element of \(Q_r\) killed by a power of \(y\), hence by \(y^c\); so its image under the transition, which multiplies by
+\(y^{s-r}\), is zero once \(s\ge r+c\). The middle systems are then pro-zero, as remarked above.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:tor}]
+For \(\aI=0\) there is nothing to prove. Otherwise choose generators \(x_1,\dots,x_d\) of \(\aI\) and write
+\(I_r=I_r(x)\). Counting exponents gives \(\aI^{d(r-1)+1}\subset I_r\subset\aI^r\), so the systems indexed by the
+\(I_r\) and by the \(\aI^r\) are pro-isomorphic, and it suffices to prove the theorem with \(I_r\) in place of
+\(\aI^r\).
+
+Choose a resolution \(F_\bullet\to N\) by finite free \(A\)-modules and put \(L=F_\bullet\otimes_AM\), a complex of
+finite \(B\)-modules with \(H_j(L)=\Tor^A_j(N,M)\). We compute the homology of the total complex of
+\(K_r(A)\otimes_AL\) in two ways.
+
+First filter by the Koszul degree. As the terms of \(K_r(A)\) are free, the second page is
+\(E^2_{ij}=H_i(K_r(H_j(L)))\): Koszul homology over \(B\), of the images of \(x_1^r,\dots,x_d^r\), with coefficients in
+the finite \(B\)-module \(H_j(L)\). By Lemma~\ref{lem:koszul} over \(B\) the columns \(i>0\) are pro-zero, and so are
+all their subquotients. Only the columns \(0\le i\le d\) occur, so the edge map
+\[
+ \{H_p(L)/I_rH_p(L)\}_r\longrightarrow\{H_p(K_r(A)\otimes_AL)\}_r
+\]
+has pro-zero kernel (the images of the differentials into column zero) and pro-zero cokernel (an iterated extension of
+at most \(d\) pro-zero systems).
+
+Next put \(T_r=K_r(A)\otimes_AF_\bullet\), a complex of finite free \(A\)-modules in nonnegative degrees; then
+\(K_r(A)\otimes_AL=T_r\otimes_AM\). Choose a free resolution \(P_\bullet\to M\) over \(A\). The terms of \(T_r\) being
+flat, the double complex \(T_r\otimes_AP_\bullet\) also computes \(H_*(T_r\otimes_AM)\), and filtering it by the degree
+in \(P_\bullet\) gives \({}'E^2_{ij}=\Tor^A_i(H_j(T_r),M)\). Since \(F_\bullet\) resolves \(N\), one has
+\(H_j(T_r)=H_j(K_r(N))\); it vanishes for \(j>d\), is pro-zero for \(0<j\le d\) by Lemma~\ref{lem:koszul} over \(A\),
+and equals \(N/I_rN\) for \(j=0\). The functors \(\Tor^A_i(-,M)\) keep zero transitions zero. Hence the edge map
+\[
+ \{H_p(T_r\otimes_AM)\}_r\longrightarrow\{\Tor^A_p(N/I_rN,M)\}_r
+\]
+is a pro-isomorphism.
+
+Both edge maps are natural in \(M\), hence \(B\)-linear (lift the action of an element of \(B\) to \(P_\bullet\) up to
+homotopy). The composite of the first with the second is induced by \(F_\bullet\to T_r\to N/I_rN\), a map of complexes
+over the quotient map \(N\to N/I_rN\); so it is the map of the theorem, which is therefore a pro-isomorphism. Taking
+inverse limits gives the last assertion.
+\end{proof}
+
+\begin{corollary}[\IA, Corollary~\tn{cor:deligne-direct-prozero}, p.~\tp{cor:deligne-direct-prozero}]\label{cor:prozero}
+Let \(A\to B\) be a homomorphism of Noetherian rings, \(\aI\subset A\) an ideal and \(M\) a finite \(B\)-module. For
+every \(p>0\) and \(r\ge1\) there is \(s\ge r\) such that the map \(\Tor^A_p(A/\aI^s,M)\to\Tor^A_p(A/\aI^r,M)\) induced
+by the quotient map is zero.
+\end{corollary}
+
+\begin{proof}
+Take \(N=A\) in Theorem~\ref{thm:tor}: for \(p>0\) the source system is zero, so the target system is pro-zero. The
+corollary also follows from the comparison of systems in \cite[Remark~51.21.9, Tag~0GA5]{Stacks}.
+\end{proof}
+
+\begin{example}[\IA, \bookpage{22}{p.~3}]\label{ex:transitions}
+Let \(A=B=k[t]\), \(\aI=(t)\) and \(M=k=A/(t)\). Each group \(\Tor^A_1(A/(t^r),k)\) is \(k\), but for \(s>r\) the
+transition is multiplication by \(t^{s-r}\) in degree one of the resolution \(0\to A\xrightarrow{t^r}A\), hence zero
+after tensoring with \(k\). So the comparison of Theorem~\ref{thm:tor} need not be an isomorphism at any level.
+Finiteness of \(M\) is needed as well: for \(M=\bigoplus_{j\ge1}A/(t^j)\), the transition from \(s\) to \(r\) sends the
+generator of the summand \(\Tor^A_1(A/(t^s),A/(t^s))=A/(t^s)\) to \(t^{s-r}\ne0\), for every \(s\ge r\).
+\end{example}
+\paragraph{What is the comparison for?}
+On scans~60--61 Deligne passes from the Auslander--Buchsbaum
+formula \cite[Tag~090V]{Stacks} to a module finite over another
+ring. Let \((A,\m,k)\) be Noetherian local, \(B\) a Noetherian
+\(A\)-algebra, and \(\m B\subseteq\operatorname{Jac}(B)\).
+For a nonzero finite \(B\)-module \(M\),
+\[
+ d=\operatorname{fd}_A M=\sup\{i:\Tor_i^A(k,M)\ne0\}.
+\]
+Compare Andr\'e's local case \cite[p.~1]{CI} and the result of
+Avramov and Foxby recalled in \cite[1.4]{FI}.
+Indeed, vanishing in degree \(i>0\) passes by a composition
+series to every \(N/\m^rN\) with \(N\) finite over \(A\).
+Theorem~\ref{thm:tor} makes the system of reductions of
+\(T=\Tor_i^A(N,M)\) pro-zero. Its transitions are onto, so
+\(T/\m T=0\). A resolution of \(N\) by finite free modules shows
+that \(T\) is finite over \(B\), hence \(T=0\) by Nakayama.
+Taking \(N=A/I\) for all ideals and shifting dimension gives
+flatness of the \((i-1)\)-st syzygy \cite[Tag~00M5]{Stacks}.
+Also \(M/\m M\ne0\). This proves the test.
+
+For \(d<\infty\), put \(a=\operatorname{depth} A\).
+As in \cite[2.3--2.4]{FI}, measure depth over \(A\) by the
+first nonvanishing \(\operatorname{Ext}_A^q(k,-)\).
+Use a resolution of \(k\) by finite free modules and a flat
+resolution of \(M\) of length \(d\) to evaluate
+\(\mathbf R\operatorname{Hom}_A(k,A)\otimes_A^{\mathbf L} M\).
+Termwise evaluation computes \(\mathbf R\operatorname{Hom}_A(k,M)\),
+with finite diagonals. Taking cohomology in the first factor
+first gives Deligne's spectral sequence
+\[
+ \Tor_{-p}^A(\operatorname{Ext}^q_A(k,A),M)
+ \ \Longrightarrow\ \operatorname{Ext}^{p+q}_A(k,M).
+\]
+Its corner \((-d,a)\) survives since the strip has \(p\ge-d\)
+and \(q\ge a\). It is nonzero by the test since
+\(\operatorname{Ext}_A^a(k,A)\) is a nonzero \(k\)-vector space.
+Thus \(\operatorname{depth}_A M=a-d\).
+
+\paragraph{Lifting the equations of a residue field extension.}
+A \emph{triangular presentation} of an algebraic field extension \(K/k\) is a well-ordered family of generators
+\((u_\alpha)_{\alpha<\lambda}\), each algebraic over its predecessors, together with the monic minimal polynomial
+\(g_\alpha\) of each \(u_\alpha\) over \(k[u_\beta:\beta<\alpha]\), written with coefficients that are polynomials in
+the earlier variables \(T_\beta\); a generator lying in the field of its predecessors is allowed. An ideal is
+\emph{nil} if its elements are nilpotent, and \emph{T-nilpotent} if for every sequence \(a_1,a_2,\dots\) of its elements
+some product \(a_1\cdots a_j\) is zero.
+
+\begin{theorem}[Lifting residue-field equations; \IA, Theorem~\tn{theorem-deligne-fields}]\label{thm:fields}
+Every algebraic extension \(K/k\) has a triangular presentation. Let \((A,\m)\) be a local ring with \(A/\m\cong k\),
+and lift each \(g_\alpha\) arbitrarily to \(f_\alpha\in A[T_\beta:\beta<\lambda]\); a lift may involve variables of any
+index.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item All such lifted algebras \(A[T_\beta:\beta<\lambda]/(f_\alpha)\), for all triangular presentations of all
+algebraic extensions of \(k\), are flat over \(A\) if and only if \(A_\pp\) is a field for every prime \(\pp\ne\m\). For
+the necessity it suffices to test the presentation \(k=k[X,Y]/(X,Y)\).
+\item If \(\m\) is nil, the quotient of the full polynomial ring by every finite set of lifted equations is free
+over \(A\), with the reduced monomials as a basis.
+\item All the lifted algebras are free over \(A\) if and only if \(\m\) is T-nilpotent. It suffices to test the lifts
+of the presentation of \(k\) by the equations \(T_i=0\), \(i\ge1\).
+\end{enumerate}
+\end{theorem}
+
+For Deligne's question on scan~63, choose such a presentation.
+An Artinian local ring has nilpotent maximal ideal, so every lift is
+free, in particular flat. See \IA, Theorem~\tn{c5agbasic28:590},
+p.~\tp{c5agbasic28:590}.
+
+\begin{proof}
+\emph{Presentation.} Well-order a set of generators of \(K/k\). The ring generated over \(k\) by any set of them is a
+field, since each of its elements lies in a finite-dimensional subalgebra generated by finitely many of them. So the
+minimal polynomial \(g_\alpha\) of \(u_\alpha\) over \(k[u_\beta:\beta<\alpha]\) exists, with coefficients represented by
+polynomials in the earlier variables, and transfinite induction identifies the quotient at stage \(\alpha\) with
+\(k[u_\beta:\beta<\alpha]\): successor stages divide by a monic polynomial, and at a limit stage every element and every
+relation involves finitely many variables.
+
+\emph{Flatness when every \(A_\pp\), \(\pp\ne\m\), is a field.} Fix a finite set \(S\) of indices and a finite set \(W\)
+of variables containing the \(T_\alpha\), \(\alpha\in S\), and all variables of the \(g_\alpha\) and \(f_\alpha\) for
+\(\alpha\in S\). Put \(P=A[T_\beta:\beta\in W]\) and \(Q=P/(f_\alpha:\alpha\in S)\); the corresponding quotient of the
+full polynomial ring is a polynomial ring over \(Q\). Let \(\qq\) be a prime of \(P\) containing the \(f_\alpha\), over
+the prime \(\pp\) of \(A\). If \(\pp\ne\m\), then \(Q_\qq\) is a module over the field \(A_\pp\), hence flat over
+\(A\). If \(\pp=\m\), then \(A\to P_\qq\) is flat, local and essentially of finite presentation, and in the closed fibre
+the reductions \(g_\alpha\), taken in increasing order of \(\alpha\) with the other variables of \(W\) as coefficients,
+are monic in their own variables; so they form a regular sequence in \(k[T_\beta:\beta\in W]\) and in its localization at
+\(\qq\). The fibrewise criterion for regular sequences \cite[Tag~0470]{Stacks} makes \(Q_\qq\) flat over \(A\). The
+lifted algebra is the filtered colimit of these quotients, hence flat.
+
+\emph{Necessity.} For \(a,b\in\m\) lift the equations \(X=0\), \(Y=0\) of \(k/k\) to \(X(1+aX)\) and \(Y(1+aX)+bX\). The
+ideals \((X)\) and \((1+aX)\) are comaximal, and the Chinese remainder theorem gives
+\[
+ A[X,Y]/\bigl(X(1+aX),\,Y(1+aX)+bX\bigr)\;\cong\;A\times\bigl(A[1/a]/bA[1/a]\bigr)[Y]:
+\]
+on the first factor \(X=Y=0\), and on the second \(a\) is invertible and \(X=-1/a\). If this algebra is flat over
+\(A\), so is its direct summand \(A[1/a]/bA[1/a]\). Let \(\pp\ne\m\) and choose \(a\in\m\setminus\pp\). For \(b\in\pp\)
+the \(A_\pp\)-module \(A_\pp/bA_\pp\) is then flat, so tensoring \(bA_\pp\hookrightarrow A_\pp\) with it gives
+\(bA_\pp/b^2A_\pp=0\), and Nakayama's lemma gives \(bA_\pp=0\). Hence \(\pp A_\pp=0\) and \(A_\pp\) is a field.
+
+\emph{Bases when \(\m\) is nil.} For \(\alpha\in S\) choose monic triangular lifts \(h_\alpha\) of the \(g_\alpha\), and
+let \(D\) be the ideal generated by the finitely many coefficients of the \(f_\alpha-h_\alpha\). These lie in \(\m\),
+so they are nilpotent and \(D^c=0\) for some \(c\). Put \(Q_S=P/(f_\alpha:\alpha\in S)\); modulo \(D\) the equations are
+the \(h_\alpha\). Treat the variables of \(W\) with index outside \(S\) as coefficients and adjoin the others in
+increasing order. Each \(h_\alpha\) is monic in \(T_\alpha\) with coefficients in the earlier variables, so division
+shows that \(Q_S/DQ_S\) is free over \(A/D\) on the reduced monomials (of \(T_\alpha\)-degree less than
+\(\deg_{T_\alpha}g_\alpha\) for \(\alpha\in S\)).
+On \(V[T_\beta:\beta\in W]\) for any \(A/D\)-module \(V\)
+each monic equation acts injectively modulo its predecessors.
+Indeed division in earlier variables identifies the quotient with
+a direct sum of polynomial modules in the remaining variables,
+and the leading coefficient in the current variable acts by the identity.
+By the successive cone construction \(K(f_\alpha:\alpha\in S)\otimes_AV\) is
+exact in positive degrees for every \(A/D\)-module \(V\), and, by the finite filtration \(D^iV\), for every \(A\)-module \(V\). So this Koszul complex resolves \(Q_S\), and \(\Tor^A_{i}(Q_S,V)=0\) for all \(i>0\) and all \(V\): \(Q_S\) is
+flat. Lifting the reduced monomials gives a map \(F\to Q_S\) from a free module which is an isomorphism modulo \(D\). Its
+cokernel \(C\) satisfies \(C=DC\), hence \(C=D^cC=0\); as \(Q_S\) is flat, its kernel \(K\) satisfies \(K=DK\), hence
+\(K=0\). Adjoining the other variables gives the basis for the
+full polynomial ring modulo the selected equations.
+
+\emph{Freeness when \(\m\) is T-nilpotent.} Then \(\m\) is nil, hence the only prime of \(A\), and the lifted
+algebras are flat by the first part. Every flat \(A\)-module is projective by Bass's Theorem~P \cite{Bass1960}, and
+projective modules over a local ring are free \cite[Tag~0593]{Stacks}.
+
+\emph{Necessity of T-nilpotence.} Suppose that \(a_1,a_2,\dots\in\m\) have all their products \(a_1\cdots a_j\) nonzero.
+Lift the equations \(T_i=0\) of \(k/k\) to \(T_i-a_iT_{i+1}\). Eliminating variables shows that the lifted algebra \(S\)
+is the colimit of \(A[X_1]\to A[X_2]\to\cdots\), \(X_j\mapsto a_jX_{j+1}\); it is flat. The augmentation \(S\to A\)
+(all \(T_i\mapsto0\)) has nonzero kernel, since \(X_1\) maps to \((a_1\cdots a_j)X_{j+1}\ne0\) at every stage, while
+\(S/\m S=k\). If \(S\) were free it would be free of rank one, \(1\) would be a unit multiple of a basis element, and
+\(S=A\cdot1\) would map isomorphically onto \(A\): a contradiction.
+\end{proof}
+
+In the ring \(k[a_1,a_2,\dots]/(a_i^2:i\ge1)\) the maximal ideal is nil,
+since any one element of it uses finitely many variables. The squarefree monomials form a basis, so
+no \(a_1\cdots a_j\) vanishes. The last construction gives a flat but nonfree lift.
+For a nonflat lift of the equations \(X=Y=0\) over \(k[s,t]_{(s,t)}\)
+see \IA, pp.~\tp{theorem-deligne-fields}--\tp{c5agbasic28:590}.
+
+\paragraph{Two indices in the letter.}
+Why allow the lift of an early relation to use later variables?
+On scan~62 \cite{Deligne1966}, after enlarging the base, Deligne
+has a local map \((A,\m,k)\to(B,\mathfrak n,K)\) of Noetherian
+local rings, \(B\) complete, \(\mathfrak n=\m B\) and \(K/k\)
+purely inseparable. Order generators by layers
+\(K_n=\{x\in K:x^{p^n}\in k\}\), using a \(p\)-basis at each
+step. The monomials of exponent less than \(p\) in each
+basis element are independent over \(K_{n-1}\), so the relations
+\(X^p-P\) for the individual generators give a triangular presentation.
+
+Choose lifts of the generators to \(B\). For any polynomial lift of a
+residue equation its value is in \(\mathfrak n\). At step \(i\) the
+error is in \(\mathfrak n^i=\m^iB\). Write it as a sum of elements of
+\(\m^i\) times coefficients in \(B\). Represent the residues of those
+coefficients by polynomials in the generators of \(K\), using as many
+layers as necessary. Lifting their coefficients to \(A\) gives a
+polynomial correction in \(\m^i\) which removes the error modulo
+\(\mathfrak n^{i+1}\). The transcription has a circled \(n\)
+in the exponent. The margin queries \(i\), the approximation
+index used here. For example, take \(k=\mathbf F_p(s)\)
+with \(s\) transcendental and \(K=k(u)\), \(u^{p^2}=s\).
+In \(k[[t]]\subset K[[t]]\), lift \(u^p,u\) to \(u^p+t,u\).
+The second-layer equation \(X_2^p-X_1\) already needs an order-one
+correction.
+
+Modulo \(\m^r\) retain only corrections with \(i<r\).
+Theorem~\ref{thm:fields} gives compatible free algebras \(C_r\)
+over \(A/\m^r\), with \(C_1=K\).
+The limit \(C\) is complete, flat over \(A\), Noetherian and local
+with maximal ideal \(\m C\), by \(C_{r+1}/\m^r C_{r+1}=C_r\)
+and \cite[Tags~09B8, 0912 and 05GH]{Stacks}.
+Evaluation gives \(C\to B\). It is surjective by lifting
+successively modulo \(\mathfrak n^r\), since it induces the
+identity on \(K\) and \(\mathfrak n=\m B\). This is the flat
+algebra wanted in the inseparable step of the letter.
+
+\section{Products and intersections in epimorphic extensions}\label{sec:fs}
+
+An injective homomorphism of commutative rings \(A\hookrightarrow D\) is an epimorphism of rings exactly when the
+multiplication \(D\otimes_AD\to D\) is an isomorphism; localizations are the basic examples. For \(A\)-submodules
+\(I,G\) of \(D\) write \(IG\) for the \(A\)-submodule generated by the products. Finocchiaro and Spirito
+\cite[Proposition~2]{FS} state that for every epimorphic extension \(A\subseteq D\), every \(A\)-flat submodule \(I\) of
+\(D\) and all \(A\)-submodules \(G_1,\dots,G_n\) of \(D\),
+\[
+ I(G_1\cap\cdots\cap G_n)=IG_1\cap\cdots\cap IG_n .
+\]
+The inclusion from left to right always holds. The equality holds when \(D\) is flat over \(A\), but not in general
+(\IA, Example~\tn{c2scalar:intersection-counterexample} and Proposition~\tn{c2scalar:intersection-corrected},
+p.~\tp{c2scalar:intersection-counterexample}).
+
+\begin{example}[\IA, Example~\tn{c2scalar:intersection-counterexample}]\label{ex:fs}
+Let \(p\) be a prime, \(A=\Z\) and \(D=\QQ\times\FF_p\), with \(A\) embedded diagonally, and put \(I=\Z(1,0)\),
+\(G_1=\{(n,\bar n):n\in\Z\}\) (the image of \(A\)) and \(G_2=I\). Then \(A\hookrightarrow D\) is an epimorphism and \(I\)
+is free of rank one over \(A\), but
+\[
+ I(G_1\cap G_2)=p\Z(1,0)\ne\Z(1,0)=IG_1\cap IG_2 .
+\]
+\end{example}
+
+\begin{proof}
+Since \(\QQ\otimes_\Z\FF_p=0\), one has \(D\otimes_\Z D\cong(\QQ\otimes_\Z\QQ)\times(\FF_p\otimes_\Z\FF_p)\cong\QQ\times\FF_p\),
+and this isomorphism is the multiplication map; so \(A\to D\) is an epimorphism. The element \((n,\bar n)\) lies in
+\(G_2=\Z(1,0)\) exactly when \(\bar n=0\), that is, when \(p\mid n\); hence \(G_1\cap G_2=p\Z(1,0)\), and
+\(I(G_1\cap G_2)=p\Z(1,0)\) because \((1,0)^2=(1,0)\). On the other hand \((1,0)(n,\bar n)=(n,0)\), so
+\(IG_1=\Z(1,0)=IG_2\).
+\end{proof}
+
+The proof in \cite[Proposition~2, p.~3]{FS} compares intersections of tensor products with intersections of their images in \(D\otimes_AD\). Here \(I\otimes_AD\cong D\), but its
+map to \(D\otimes_AD\cong D\) is multiplication by \((1,0)\): it kills \((1,0)\otimes(0,1)\), and flatness of \(I\) does
+not make it injective. Under the following hypothesis the formula holds.
+
+\begin{proposition}[\IA, Proposition~\tn{c2scalar:intersection-corrected}, p.~\tp{c2scalar:intersection-corrected}]\label{prop:fs}
+Let \(A\hookrightarrow D\) be a flat epimorphism of commutative rings and \(I\subset D\) an \(A\)-flat submodule. Then
+\(I(G_1\cap\cdots\cap G_n)=IG_1\cap\cdots\cap IG_n\) for all \(A\)-submodules \(G_1,\dots,G_n\) of \(D\), \(n\ge1\). More
+generally, flatness of \(D\) may be replaced by injectivity of the natural map \(I\otimes_AD\to D\otimes_AD\).
+\end{proposition}
+
+\begin{proof}
+It suffices to treat two submodules and to induct. Tensoring the exact sequence
+\(0\to G_1\cap G_2\to G_1\oplus G_2\to D\), \((g_1,g_2)\mapsto g_1-g_2\), with the flat module \(I\) shows that
+\(I\otimes_A(G_1\cap G_2)\) is the intersection of the submodules \(I\otimes_AG_1\) and \(I\otimes_AG_2\) of
+\(I\otimes_AD\). If \(D\) is flat, tensoring \(I\hookrightarrow D\) with \(D\) gives an injection
+\(I\otimes_AD\hookrightarrow D\otimes_AD\). Composed with the multiplication isomorphism \(D\otimes_AD\cong D\), this
+injection maps \(I\otimes_A(G_1\cap G_2)\) onto \(I(G_1\cap G_2)\) and \(I\otimes_AG_i\) onto \(IG_i\). An injective map
+preserves intersections of submodules, which gives the formula; the argument used flatness of \(D\) only through the
+injectivity of \(I\otimes_AD\to D\otimes_AD\).
+\end{proof}
+
+Theorem~3 of \cite[p.~4]{FS} treats nonempty compact families.
+Here a basic open set of submodules prescribes membership of finitely
+many elements of \(D\). The family in Example~\ref{ex:fs}
+is compact, being finite. Under the hypotheses of Proposition~\ref{prop:fs},
+Finocchiaro and Spirito's proof gives
+\[
+  I\left(\bigcap_{G\in Y}G\right)=\bigcap_{G\in Y}IG
+\]
+for every nonempty compact family \(Y\). Indeed, for \(x\) on the right
+write \(x=\sum i_jg_j\) with \(i_j\in I,\ g_j\in G\) for each \(G\).
+The same expression works in the basic open where the \(g_j\) belong.
+Take a finite subcover of \(Y\) and intersect the modules in each
+member of this cover separately. The chosen expressions put \(x\)
+in the product of \(I\) with each of these intersections. Apply the
+finite formula to them. The reverse inclusion is automatic.
+
+In the applications to overrings in \cite[Corollaries~5--9 and
+Proposition~11, pp.~5--7]{FS} the ambient extension of the domain
+to its fraction field is flat. The membership topology above induces
+the Zariski topology on the overrings \(B\). For example, the
+condition \(1\in FB\) for a fractional ideal \(F\) is open by the
+same finite expression argument. Conversely, for a nonzero element
+\(x\) of the fraction field, \(x\in B\) amounts to \(1\in x^{-1}B\).
+This gives the topology of the semistar operations \(F\mapsto FB\)
+in \cite[Proposition~2.5, p.~6]{Semistar}. Both the space of
+overrings and its subspace of local overrings are spectral
+\cite[Corollaries~2.10 and 2.14, pp.~7--8]{Overrings}.
+One still needs compactness of the particular family being intersected.
+In particular Corollary~6 of \cite{FS} uses the
+compact family of valuation overrings of an integrally closed domain.
+Its intersection is the domain, giving the formula for a flat submodule
+in the Glaz--Vasconcelos conjecture. For the forward implications
+in Proposition~11 one applies the compact formula to the image of
+the given compact set of primes under \(\pp\mapsto A_\pp\).
+Indeed \(x\in A_\pp\) holds on the union of the principal opens
+defined by the \(s\in A\) with \(sx\in A\).
+The scalar comparison in \IA\ uses flatness of the coefficient algebra
+or an explicit annihilator factorization.
+
+\section{Five further applications}\label{sec:papers}
+
+For the arguments of \cite{ProArtinian} see Section~\ref{sec:deligne}.
+Here we give the statements and proof ideas of five further papers
+and identify the corresponding passages in \IA.
+
+\paragraph{Integer-valued polynomials over a Noetherian domain.} For a domain \(D\) with fraction field \(K\) put
+\(\Int(D)=\{f\in K[X]:f(D)\subseteq D\}\). For a Noetherian domain \(D\) the following are equivalent: \(\Int(D)\) is
+flat over \(D\); it is projective; it is free of countably infinite rank; and at every maximal ideal \(\m\) with finite
+residue field, the completion of \(D_\m\) is a domain if \(\operatorname{ht}\m=1\), and
+\(\operatorname{depth}D_\m\ge2\) if \(\operatorname{ht}\m\ge2\). When the normalization of \(D\) is finite, the
+height-one condition says that exactly one prime of the normalization lies over \(\m\) (\IA,
+Theorem~\tn{c6int:classification}, p.~\tp{c6int:classification}).
+In particular there is no one-dimensional Noetherian local
+domain with domain completion for which \(\Int\) fails to be
+flat, as proposed in Elliott's
+Conjecture~2.10 \cite[preprint, pp.~11--12]{Elliott2011}.
+The cusp \(\FF_2[[t^2,t^3]]\) and the ring \(\FF_2+t\FF_4[[t]]\)
+in Conjectures~2.17 and~2.15 respectively are themselves
+complete domains. The proof of Corollary~\tn{c6int:analytic-free}
+(p.~\tp{c6int:analytic-free}) gives explicit expressions for
+\(X^2+X\) in the maximal ideal times the integer-valued
+polynomials in both cases. Compare Claude Opus~5.5's formulas
+in \cite[version~2, Examples~9--10]{IntVal}. The fourth power
+there and the square in the cusp calculation here both fix the
+residue constant. For the proof that finite normalization is
+local in the analytically irreducible case see Gemini~4 Neon's
+argument in \cite[version~4, Corollary~1.2]{IntVal}.
+Elliott's later announcement of
+freeness in the cusp example contains no proof \cite{Elliott2013}. For an order \(D=\Z+f\mathcal O\) in a quadratic field, \(\Int(D)\) is free if and only if no prime
+dividing \(f\) splits, and otherwise it is not flat (Corollary~\tn{c6int:quadratic-orders},
+p.~\tp{c6int:quadratic-orders}). For localization see Spirito
+\cite[Proposition~3.6(d)]{Spirito2023}, citing Cahen and Chabert,
+\emph{Integer-Valued Polynomials}, Theorem~I.2.3. An infinite
+residue field gives \(\Int(D_\m)=D_\m[X]\) by interpolation.
+At a finite one the completion and depth tests characterize
+flatness and give local freeness.
+
+Why does this imply global freeness? We may suppose \(D\) is
+infinite, since a finite domain is a field. In \(M=\Int(D)\)
+let \(M_r\) consist of polynomials of degree at most \(r\).
+Interpolation at \(r+1\) distinct elements bounds their denominators,
+so \(M_r\) is finitely presented. At any maximal ideal with more
+than \(r\) residue classes, interpolation at distinct residues
+retracts \(M_\m\) onto \((M_r)_\m\). Only finitely many maximal
+ideals remain. They contain all \(a^e-a\) for a common \(e>1\)
+with \(q-1\mid e-1\) whenever \(q\le r\) is a prime power.
+Every prime quotient killing these differences is a finite field,
+so their common zero set is Noetherian of dimension at most zero.
+
+At each exception, finitely many local basis vectors span a
+summand containing \((M_r)_\m\). Choose \(s\ge r\) large enough
+to contain all these summands in the corresponding \((M_s)_\m\).
+For \(u\ge s\), the inclusion \(M_r\to M_s\) therefore extends
+locally to \(M_u\to M_s\). It extends globally since its class
+in the cokernel of the restriction of \(\operatorname{Hom}\)
+vanishes locally by finite presentation. This is the
+Mittag--Leffler criterion. The flat, countably generated module
+\(M\) is projective \cite[Tags~059E and~059X]{Stacks}.
+Its rank is infinite everywhere by passage to \(K[X]\), so
+Bass's theorem \cite[Theorem~3.1 and Corollary~3.2]{Bass1963}
+makes it free.
+See \cite[Theorem~A, pp.~2, 13--14, Corollary~11.1 and Theorem~14.2, p.~24]{IntVal}
+for the classification and the
+relative tensor comparison of \IA, Theorem~\tn{c2scalar:full-relative-comparison}
+(p.~\tp{c2scalar:full-relative-comparison}).
+
+\paragraph{Separating two variables without flatness of the overring.}
+On scans~4 and~10 of \emph{Analyseurs} \cite{Analyseurs}
+Grothendieck considers integer-valued polynomials for \(R\subset S\).
+For \(B=\{b\in S[X]:b(R)\subset R\}\) free over \(R\), can one
+write \(b(X+Y)\) and \(b(XY)\) uniquely as elements of
+\(B\otimes_R B\)? Different sums may represent the same tensor.
+Here we assume in addition that multiplication
+\(S\otimes_R S\to S\) is invertible. Compare the formulation in
+\cite[Theorem~35.6, pp.~177--178]{Hua} and
+\cite[Theorem~37.6, p.~202]{Hua4}. Even if one starts with a
+ring map and tests values in its image, a nonzero free \(B\)
+forces injectivity, since the kernel annihilates \(B\).
+If \(S=0\) the two tensors are zero.
+
+The difficulty is to show that \(\beta:S\otimes_R B\to S[X]\)
+is injective. For a test with torsion see \cite[p.~200]{Hua4}.
+Here is the free case of the proof by GPT-6 Astra in
+\cite[Theorem~14.2, pp.~24--25]{IntVal}.
+The inclusion \(R[X]\subset B\) splits \(\beta\).
+For \(z=\sum s_i\otimes b_i\) in its kernel \(K\), take \(d\ge1\)
+greater than all the degrees. Let \(J\subset S\) be generated by
+the Vandermonde determinants on \(d\) elements of \(R\).
+For any such determinant \(v\), the adjugate of the evaluation
+matrix gives \(vb_i\in R[X]\). Thus \(vz\) belongs both to \(K\)
+and to the image of the section, so \(Jz=0\).
+
+Conversely, for \(u\in\operatorname{Ann}_S(J)\), multiplication by
+\(u\) on \(S\) factors through \(B\). Send \(a\in S\) to
+\(uaH(T)\), where \(H=\prod_{1\le i<j\le d}(T^j-T^i)\),
+and extract the coefficient of degree \(\deg H\).
+Indeed \(H\) is monic and \(H(r)\in J\) for \(r\in R\).
+Tensor this factorization with \(B\hookrightarrow S[X]\).
+The middle map \(B\otimes_R B\to B\otimes_R S[X]\) is injective.
+The outer maps identify with \(\beta\) by the multiplication
+hypothesis. Hence \(uK=0\). In the free \(S\)-module
+\(S\otimes_R B\) all coordinates of \(z\) annihilate \(J\).
+Projecting the basis expansion onto \(K\) now gives \(z=0\).
+
+Finally write a polynomial with values in \(R\) on \(R^2\) in
+\(S[X]\otimes_R B=S[X,Y]\), using \(\beta\) in the second
+variable. At each \(x\in R\) its value belongs to \(B\).
+In an \(R\)-basis of \(B\) every coefficient polynomial in \(X\)
+therefore belongs to \(B\). This gives existence and uniqueness
+for both operations. The proof in \cite{IntVal} also treats
+higher tensor powers and replaces freeness by flatness together
+with either the Mittag--Leffler condition or finite generation
+of the evaluation modules
+\(\sum_{r\in R}R(1,r,\ldots,r^m)\) for every \(m\ge0\).
+
+\paragraph{When a product has no tensor.}
+What if \(S\) is the fraction field, as in the cancelled
+opening of scan~4, and \(B\) need not be free? The same
+example tests flatness and multiplication. For \(q=2\)
+the two arguments are due to Rethlas, in Ma
+\cite[Proposition~4.1 and \S6]{MaProduct} and Jiang, Li,
+Sun, Wang, Xiao and Yu \cite[Theorem~3.4]{JiangProduct}.
+For general \(q\) compare \cite[Example~7.2]{IntVal}
+and \cite[B.015--B.016]{ProductStudy}.
+
+Take \(k=\mathbf F_q\), let \(T\subset k(t)\) consist of
+the rational functions regular at \(0\) and \(1\), and put
+\(m=t(t-1)\), \(M=mT\), \(D=k+M\). Thus \(D\) consists of
+the functions in \(T\) taking the same value at the two
+points. Put \(P=\Int(D)\). For \(h\in P\) and \(u\in M\)
+we have \(h(u)-h(0)\in M\). Indeed choose a polynomial
+\(v\in k[t]\) congruent to \(1\) at \(0\) and \(0\) at
+\(1\), both to order higher than the poles of the coefficients
+of \(h\). Then \(uv\in M\), and \(h(uv)\) has at \(0\) the
+residue of \(h(u)\) and at \(1\) the residue of \(h(0)\).
+These residues coincide.
+
+Now \(a(X)=(X^q-X)/m\) maps \(D\) into \(T\). But
+\(a(m)-a(0)=m^{q-1}-1\) is a unit, so \(a\notin TP\).
+This rules out flatness by the argument of \IA,
+\bookpage{860}{Proposition~13.41, p.~841},
+continued on \bookpage{861}{p.~842}. Indeed \(T=D+Dt\),
+since \(1,t\) span the two residues and \(M\subset D\).
+Thus \(M\) is generated over \(D\) by \(m,mt\).
+Also \((D:M)=T\), as shown there.
+If \(P\) were flat, tensoring the kernel description of
+\(T\) in \(k(t)\) by the two conditions \(mz,mtz\in D\)
+would give \(TP=\{b\in k(t)[X]:mb,mtb\in P\}\).
+The right side contains \(a\).
+
+For multiplication, \(G=a^q-a\) takes values in \(M\)
+because both residues of \(a(x)\) are in \(k\).
+If \(G(XY)=\sum_i f_i(X)h_i(Y)\), with \(f_i,h_i\in P\),
+the alternating sum on \(\{0,m\}^2\) gives
+\[
+ G(m^2)=\sum_i(f_i(m)-f_i(0))(h_i(m)-h_i(0))\in M^2 .
+\]
+Yet \(a(m^2)=m^{2q-1}-m\) and hence \(G(m^2)\) have
+order one at \(0\). Thus the second tensor on scan~4 need
+not even exist. A compatible comultiplication would have
+to supply it, since after extension to \(k(t)\) it is
+determined by \(X\mapsto XY\).
+
+\paragraph{Bounded dilation weights give finite order.}
+An unsigned note in Grothendieck's archive asks how to recover a natural
+bundle of prescribed order from a group action \cite{NaturalNote}.
+We take all smooth \(X/T\) of pure relative dimension \(d\ge1\) over
+parameter schemes \(T/S\). The values on \(X\) have coherent pullback
+isomorphisms for \'etale maps and for all changes of parameter.
+Order at most \(n\) means that two \'etale maps with the same \(n\)-jet
+along a section give the same comparison on the fibres there.
+
+Write \(G_n\) for the group of augmented automorphisms of
+\(\mathcal O_S[z_1,\ldots,z_d]/(z_1,\ldots,z_d)^{n+1}\).
+For affine finitely presented values, the bundles of order at most \(n\)
+correspond to affine finitely presented \(S\)-schemes with \(G_n\)-action
+(\IA, Theorem~\tn{theorem-fixed-order-natural-bundles},
+p.~\tp{theorem-fixed-order-natural-bundles}). Take the fibre at
+the origin of affine space. Translation by the universal point
+trivializes the whole value there. For \(n\ge1\) the universal jet is
+represented by a polynomial map \'etale near zero. Its comparison on
+the fibre gives the action. Equality on jets gives the group law
+over \(G_n\times_S G_n\). On overlaps one centres both charts at the
+same varying point and compares their jets on the common domain.
+Descent along the bundle of frames recovers the original values.
+At order zero these are simply pullbacks from \(S\).
+For formally local bundles with affine values of finite type, finitely
+many coordinate functions in the action involve only finitely many jet
+coefficients locally on \(S\). The higher coefficients are polynomial
+variables, so the relations already hold at this finite stage. One
+order suffices on a quasi-compact base
+(Theorem~\tn{theorem-formal-locality-finite-order},
+p.~\tp{theorem-formal-locality-finite-order}).
+
+For quasi-coherent modules there is a numerical bound. Over an
+algebraically closed field of characteristic zero, Cliff bounds the
+coordinate degrees contributing to a finite-dimensional representation
+using the weights of dilations \cite[proof of Theorem~5.2.1, Step~1,
+pp.~32--34]{Cliff}. For the ind-finite type conclusion see
+\cite[Proposition~7.2.5]{Cliff}. Over any \(S\), write \(E=\bigoplus E_i\)
+for the origin fibre graded by dilation. If the weights lie in
+\([a,b]\) on the base itself, including its nilpotents, the module
+comes from a representation of \(G_n\) for \(n=b-a+1\)
+(Theorem~\tn{theorem-natural-module-weight}, p.~\tp{theorem-natural-module-weight}).
+No finite rank or flatness is required.
+
+Here is the contraction argument of \cite[Theorem~D]{Natural}.
+Work locally over an affine \(T\). Compose both maps with the same
+centred target chart to obtain charts \(f,g\) with \(f-g\in I^{n+1}\),
+where \(I\) cuts out the source section. Choose centred \'etale
+coordinates \(p\) generating \(I\) near it. Pull back \(p\) along
+\((t,z)\mapsto tz\), writing \(h\) for the projection to the old source.
+Then \(h^*I\subseteq(t)\) and \(t\) is regular by flatness over the
+polynomial chart. The maps \(f'=(f\circ h)/t,\ g'=(g\circ h)/t\)
+agree modulo \(t^n\). They are \'etale near the new section, since at
+\(t=0\) their linear parts are \(df\,(dp)^{-1}\) and \(dg\,(dp)^{-1}\).
+
+Identify the fibres by \(p\) and on the new chart by \(z\).
+The difference of the two new comparisons on each \(v\in E_i(T)\)
+belongs to \(t^n E(T)[t]\) by base change. On inverting \(t\),
+conjugation by dilation makes its weight-\(j\) component
+\(t^{j-i}\) times the old difference in weight \(j\).
+Since \(j-i<n\), uniqueness of Laurent coefficients forces this
+difference to vanish. This proves the asserted order after arbitrary
+base change. On curves the representation on
+\((z)/(z^{m+1})\) has weights \(1,\ldots,m\) and exact order \(m\)
+over a nonempty base. For \(m\ge2\) it distinguishes \(z\mapsto z+z^m\)
+from the identity. For \(m=1\) use the universal dilation.
+See \cite[Theorems~A, C and D, pp.~2--3]{Natural}.
+
+\paragraph{The pro-\(2\) Grothendieck--Teichm\"uller group.}
+Drinfeld's group \(\mathrm{GT}_\ell\) \cite{Drinfeld1991}
+acts on the free pro-\(\ell\) group of rank two.
+The pro-\(\ell\) fundamental group of
+\(\mathbb P^1\setminus\{0,1,\infty\}\) gives a homomorphism
+from \(\Gal(\overline{\QQ}/\QQ)\) into \(\mathrm{GT}_\ell\)
+\cite[(2.3.2) and \S3.3, pp.~106, 108]{IharaKyoto}.
+At \(\ell=2\), the group \(\mathrm{GT}_2\) is the free
+pro-\(2\) product of the order-two group generated by
+\(c=(-1,1)\), the image of complex conjugation, and a copy
+of \(\Z_2\) generated by any \(h\) whose multiplier is
+\(5\bmod 8\). The multiplier kernel is free pro-\(2\)
+on \(z_3,z_5,z_7,\dots\), with \(z_j\) of Magnus leading
+weight \(j\) (\IA, Theorem~\tn{c5agbasic32:646},
+p.~\tp{c5agbasic32:646}). The Galois action induces
+an isomorphism \(\Gal(\QQ(2)/\QQ)\cong\mathrm{GT}_2\),
+where \(\QQ(2)\) is the maximal pro-\(2\) extension of
+\(\QQ\) unramified outside \(2\) and \(\infty\)
+(Theorem~\tn{c5agbasic32:647}, p.~\tp{c5agbasic32:647}).
+This answers the question of Anderson and Ihara
+\cite{AndersonIhara1988} in the form given by Ihara
+\cite[Question~6.5.2(i), p.~118]{IharaKyoto} for \(\ell=2\).
+The outer action cuts out the maximal pro-\(2\) extension of
+\(\QQ(\mu_{2^\infty})\) unramified away from \(2\). Indeed
+this cyclotomic tower lies in \(\QQ(2)\), and its own maximal
+such extension is Galois over \(\QQ\) by maximality, with
+pro-\(2\) group by the extension sequence.
+The ramification condition matters. The quadratic character of
+\(\QQ(\sqrt{3})/\QQ\) factors through the maximal pro-\(2\)
+quotient of the absolute Galois group. But \(X^2-3\) is
+Eisenstein at \(3\), so this character is ramified there and
+cannot factor through the action above.
+
+Here are the two steps in the group calculation. In the multiplier
+kernel \(M\), the first terms of the conjugating series in the
+Magnus variables \(S,T\) lie in integral Lie lattices. The input
+for their reduction modulo two is Willwacher's characteristic-two
+theorem \cite[Theorem~1.3, p.~2]{Willwacher2026}, following the
+rational result of OpenAI \cite[Theorem~1.1 and \S1.3]{DelDr}.
+For the linearized equations, including the cabling relation,
+Willwacher's free generators in characteristic two are
+\[
+ \sigma_3=[S+T,[S,T]],\qquad
+ \sigma_{n+2}=\{[S,T],\sigma_n\}\quad(n\ge3\text{ odd}),
+\]
+where braces denote the Ihara bracket.
+There is a useful distinction here. Enriquez and Schneps
+\cite[(11) and corollary, p.~4]{ESH} show that in each weight
+\(n\ge3\) every mod-two solution of the linear pentagon lifts
+to a Lie polynomial over \(\Z\) satisfying that pentagon.
+They bound the dimension by filtering by the number of \(B\)'s
+in the letters \(A=S^2,B=T,C=[S,T]\) and setting \(A=0\)
+on initial forms. This leaves two tasks for the group argument.
+One needs the particular recursive generators of Willwacher
+and elements of \(M\) with these leading reductions.
+
+For \(h=(t,f)\), write \(a[S,T]\) for the quadratic term of \(f\).
+In degree two the hexagon gives \(3a=m(m+1)/2\) for \(m=(t-1)/2\),
+so \(24a=t^2-1\) \cite[Lemma~3.1, pp.~7--8]{GT}.
+The Lean proof in GrothendieckArchivesProofs, no.~154, treats
+this identity and the unit test at \(5\bmod 8\). The accompanying
+discussion points out that \(3\bmod 8\) works too.
+Indeed \(a\) is odd exactly when \(t^2\equiv9\bmod 16\).
+In logarithmic coordinates write \(\alpha\) for the coefficient
+of \([X,[X,Y]]\) in \(\log f\) with \(X=\log(1+S)\),
+\(Y=\log(1+T)\). Integrality of the \(S^2T\) coefficient gives
+\(\alpha-a/2\in\Z_2\). Inverting both generators preserves the
+quadratic term and negates the cubic. Thus the cubic coefficient
+\(-2\alpha\) of the commutator is odd for either residue, and its
+leading term reduces to \(\sigma_3\) by the weight-three
+relation. For the recursion below keep \(t\equiv5\bmod8\).
+When \(f=1\) the identity gives \(t=\pm1\). Compare the dihedral
+argument for the profinite hexagon \cite[\S69, p.~391]{Hua4}.
+
+Starting with \(z_3=[c,h]\), the construction in
+\cite[Proposition~5.1, pp.~8--9]{GT} lifts them in successive
+odd weights. If \(t\) is the multiplier of \(h\), the step from
+\(n\) to \(n+2\) uses \(hz_nh^{-1}z_n^{-t^n}\) and cancels its
+term of weight \(n+1\) by even powers of commutators.
+The resulting Hall commutators give a basis of the lattice in
+each weight. Successive cancellation and compactness thus give
+topological generation of \(M\) by the \(z_j\), which tend to \(1\).
+
+To exclude relations, assign weight \(j\) to the variable for
+\(z_j\). A nonidentity word in the free pro-\(2\) group on this
+convergent sequence has a first weighted Magnus term \(R\), an
+integral Lie polynomial in finitely many variables. Divide its
+Hall coefficients by their common highest power of two. By
+modular freeness the resulting polynomial has nonzero value on
+the modular generators. Thus the original evaluation \(A\)
+of \(R\) on the integral leading terms by Ihara brackets is
+nonzero. The leading derivation of the word sends \(T\) to
+\([T,A]\ne0\), since a series commuting with \(T\) involves only
+\(T\), whereas every term of \(A\) involves both letters
+\cite[Proposition~5.2, p.~9]{GT}. See also \IA,
+\bookpage{906}{p.~887}.
+
+The Frattini comparison now identifies the free product.
+Let \(P=C_2*_{\mathrm{pro}\text{-}2}\Z_2\) have generators
+\(s,\tau\) mapping to \(c,h\). This gives a surjection since
+\(-1,t\) generate \(\Z_2^\times\) topologically and every \(z_j\)
+is constructed inside the closed subgroup generated by \(c,h\).
+The multiplier kernel \(K\) of \(P\) is free on
+\(b_0=[s,\tau]\), \(b_{i+1}=[\tau,b_i]\)
+\cite[Lemma~6.1]{GT}. Modulo the closed subgroup of squares and
+commutators of \(M\), the lifting formula gives
+\(z_{n+2}\equiv[h,z_n]\). Thus \(b_i\) maps to the class of
+\(z_{3+2i}\), so \(K\to M\) induces an isomorphism on Frattini
+quotients. Lift the free basis of \(M\) to a sequence tending to
+\(1\) in \(K\). This is possible since the quotient map is open
+and \(K\) has a countable neighbourhood basis
+\cite[\href{https://hexagonmath.org/pdf/2612.03006v1\#page=124}{p.~108}]{LongMarch}.
+Freeness gives a section. Its image is closed and must be all
+of \(K\), since a proper closed subgroup would have proper image
+in some finite \(2\)-group quotient and would therefore be killed
+by a nonzero character to \(\FF_2\).
+
+Finally the three punctures have good disjoint reduction at
+every odd prime. Specialization for the open curve
+\cite[XIII, 2.9--2.10]{TameSpecialization} makes inertia fix the
+conjugacy class of every map to a finite characteristic quotient
+of the free pro-\(2\) group \(F\). Compactness gives one conjugator
+for all the quotient projections
+\cite[\href{https://hexagonmath.org/pdf/2612.03006v1\#page=137}{pp.~121--122}]{LongMarch}.
+Since \(\mathrm{GT}_2\to\operatorname{Out}(F)\) is injective
+\cite[p.~2]{GT}, the action is unramified at each odd prime.
+The quadratic subfields of \(\QQ(2)\) are
+\(\QQ(\sqrt{-1}),\QQ(\sqrt2),\QQ(\sqrt{-2})\). Complex
+conjugation and an element with cyclotomic character
+\(5\bmod 8\) act independently on the first two fields, so
+they generate the pro-\(2\) Galois group. The resulting surjections
+\[
+ P\longrightarrow\Gal(\QQ(2)/\QQ)\longrightarrow\mathrm{GT}_2
+\]
+compose to the isomorphism just proved. This identifies the
+particular action. The abstract free product presentation is
+Markshaytis's theorem \cite[Theorem~1]{Markshaytis1963}.
+See \cite[Theorems~A and B, pp.~2, 9--10]{GT} and
+\IA, \bookpage{907}{pp.~888}--\bookpage{908}{889}.
+
+\paragraph{Grothendieck's henselian comparison question.}
+Subject~21 of Grothendieck's 1964 list \cite{Pairs66} asks when
+restriction to a closed subscheme \(i:Z\hookrightarrow X\)
+preserves \'etale cohomology. Does comparison in degree zero
+suffice? The list mentions an affine scheme complete along \(Z\)
+and \'etale localization along \(Z\). In the general question of
+SGA~4 \cite[XII, 6.5 and 6.13, especially p.~124]{SGA4}, the
+hypothesis \((H_0)\) is that the sections of every \'etale sheaf
+of sets on \(X\) restrict bijectively to \(Z\). The quantifier
+matters. For the constant sheaf \(\Z/n\), \(n>1\), on
+\(\mathbb G_{m,\mathbf C}\), restriction to \(1\) preserves
+sections, but the connected cyclic cover \(t\mapsto t^n\) becomes
+trivial there \cite[subject~21]{TwoStudies}.
+
+Both affine cases have an affirmative answer for torsion
+abelian cohomology. For the pair defined by an ideal \(I\) of
+\(A\), the ring pair is henselian if \(A\) is \(I\)-adically
+complete, and it becomes henselian on passing to the henselization.
+Apply Gabber's theorem \cite[Theorem~1]{GabberPairs}
+\cite[Tags~0ALJ, 0A02 and 09ZI]{Stacks}.
+
+Suppose \(X\) is separated of finite type over a Noetherian ring
+\(A\) and \(Z=X\times_A A/I\) for an ideal \(I\). Then
+\((H_0)\) gives an equivalence
+\[
+  \Gamma_{\mathrm{et}}(X,E)\simeq\Gamma_{\mathrm{et}}(Z,i^{-1}E)
+\]
+for every torsion sheaf of spaces \(E\). Such a sheaf is truncated
+and a filtered colimit of constructible sheaves with \(\pi\)-finite
+stalks \cite[Definition~1.9]{HHW}. In particular
+\(H^q(X,\mathcal F)\cong H^q(Z,i^{-1}\mathcal F)\) for every
+torsion abelian sheaf. For a henselian pair \((A,I)\), the
+hypothesis is equivalent to every closed point of \(X\) lying in
+\(Z\) (\IA, Theorem~\tn{theorem-noetherian-henselian-comparison},
+p.~\tp{theorem-noetherian-henselian-comparison} and Corollary~5.2,
+\bookpage{364}{p.~345}).
+
+To see why proper comparison applies, first use \((H_0)\) to lift
+the section over \(Z\) of each affine \'etale neighbourhood of
+\(\Spec(A/I)\) pulled back to \(X\). Uniqueness gives compatible
+lifts, hence a factorization over the henselization \(A^h\)
+\cite[Tags~0A02, 0AGU and 0AGV]{Stacks}. Compare Pippi's proper case
+\cite[Lemma~7]{Pippi}. The generators on affine charts still
+suffice over the Noetherian ring \(A^h\), the relative diagonal is still closed, and
+the closed fibre is still \(Z\). Every closed point lies in \(Z\),
+since otherwise its open complement would admit a section over
+\(Z\) alone.
+
+The key is that \(W=\overline{X\setminus Z}_{\mathrm{red}}\)
+is proper over \(A^h\)
+\cite[Proposition~4.2 and proof of Theorem~A, pp.~6--7]{Henselian}.
+Indeed, compactify an integral component \(Y\) of \(W\) by Nagata's
+theorem \cite[Tag~0F41]{Stacks}, taking its reduced closure.
+A nonempty boundary has a closed point \(z\) above \(V(I)\),
+since its image is closed and \(IA^h\) lies in the Jacobson radical.
+In the local domain at \(z\), choose a nonzero product \(fg\)
+with \(f\) from \(I\) and \(g\) in the boundary ideal. Complete
+\(fg\) to a system of parameters. A prime minimal over the
+other parameters has height less than the dimension, so misses
+\(fg\). Modulo this prime the maximal ideal is the radical of
+\((fg)\), giving a one-dimensional local domain. The corresponding
+point belongs to \(Y\setminus Z\). Its reduced closure \(C\)
+in the compactification is proper and integral, with \(z\)
+isolated in its closed fibre since \(f\) vanishes there.
+That fibre is connected \cite[Tag~0A0B]{Stacks}, so consists
+of \(z\) alone. Then \(C\cap Y\) is nonempty and closed in \(Y\)
+and misses \(Z\), contradicting the closed-point condition.
+Thus every component is proper, and so is their finite union
+(\IA, \bookpage{366}{p.~347}).
+
+Write \(T=W\times_X Z\). For this closed cover the sections
+of \(E\) on \(X\) form the homotopy pullback
+\[
+  \Gamma(W,E|_W)\times^h_{\Gamma(T,E|_T)}\Gamma(Z,E|_Z).
+\]
+Indeed, for each closed inclusion the direct image has the given
+stalk on its image and terminal stalk elsewhere. Thus the
+corresponding square of truncated sheaves is a pullback on
+geometric stalks, and sections preserve limits. Haine, Holzschuh
+and Wolf give both this stalk computation and the equivalence
+of the terms for \(W\) and \(T\)
+\cite[proof of Corollary~2.14 and Corollaries~2.31 and 2.34]{HHW}.
+For sheaves of sets
+the same argument uses ordinary proper comparison of sections
+\cite[Tags~04FX and 0A0C]{Stacks}.
+For abelian cohomology take \(E=K(\mathcal F,q)\). Indeed a
+torsion abelian sheaf is a filtered colimit of constructible
+ones with finite stalks \cite[Tag~03SA]{Stacks}, and \(K(-,q)\) preserves filtered
+colimits since it uses finite products in each simplicial degree
+(\IA, \bookpage{364}{p.~345}, \bookpage{367}{p.~348}).
+
+In general even a cyclic cover of \(Z\) can fail to extend.
+Theorem~\tn{theorem-torsion-comparison-counterexample} of \IA,
+p.~\tp{theorem-torsion-comparison-counterexample}, gives a normal
+integral quasi-compact quasi-separated \(X\), nonseparated and
+non-Noetherian, with a principal effective Cartier divisor \(Z\)
+satisfying \((H_0)\). Starting with Nagata's example and its
+correction \cite{Nagata1952,Nagata1955}, the construction in
+\cite[\S5, pp.~8--11]{Henselian} gives a normal strictly henselian
+local domain \(B\) with \(0\ne d=ab\) and \(B[1/d]=\operatorname{Frac}B\).
+On \(U=D(a+b)\) the closed overlap \(T_0=U\cap V(d)\)
+has two nonempty clopen parts. Indeed \(a/(a+b)\) is idempotent
+there, taking the values \(1\) and \(0\) at the two branch
+primes lifted under strict henselization
+(\IA, \bookpage{368}{pp.~349}--\bookpage{371}{352}).
+
+Glue two copies of \(\Spec B\) along \(U\), and take \(Z=V_X(d)\).
+Sections on each chart and its closed fibre are both the stalk
+at the closed geometric point \cite[Tag~03QO]{Stacks}. The two
+lifts of a section agree over \(T_0\). Their locus of agreement
+on \(U\) is open and \(U\setminus T_0\) consists of the generic
+point, so they agree on \(U\). This proves \((H_0)\).
+
+Finite \'etale covers are trivial on the individual charts.
+Their gluing on \(U\) is constant by connectedness, so
+\(\pi_1^{\mathrm{et}}(X)=1\). On \(T_0\), normalize the gluing
+to be the identity at a chosen geometric point. For gluings
+constant on each of our two parts this leaves one arbitrary
+permutation, on the unmarked part. Maps of covers are exactly
+maps of the finite sets commuting with the permutations.
+Taking translation by \(1\) on \(\Z/n\) gives a connected
+cover, since all labels then belong to one orbit. Reduction
+for \(n\mid m\) respects the gluings, so the maps of
+\(\pi_1^{\mathrm{et}}(Z)\) onto these cyclic groups give a
+surjection onto \(\widehat\Z\) by compactness. A lift of \(1\) splits the
+quotient. For the full inverse limit over clopen partitions see
+\cite[176.15]{DoubleDec}, \cite[Proposition~5.5, p.~12]{Henselian}
+and \IA, Proposition~5.13, \bookpage{372}{p.~353}.
+
+\paragraph{The obstruction in Grothendieck's local Hurewicz criterion.} In SGA~2, Expos\'e~XIII, \S6, Conjecture~A
+\cite{SGA2}, Grothendieck asked whether the homotopical depth of \(X\) along a closed subset \(Y\) is detected by the
+simple connectivity of the local complements and the vanishing of the integral local cohomology stalks below the given
+degree; Hamm and L\^e D\~ung Tr\'ang refuted this and proved a corrected form \cite{HL}. For a combinatorially locally
+finite polyhedral pair \((X,Y)\) and \(n\ge3\), write \(A^i_x=\mathcal H^i_Y(\Z_X)_x\) and
+\(P^i_x=\pi^Y_i(X,x)\) for the local homotopy groups. Then \(\hd_Y(X)\ge n\) if and only if, at every \(x\in Y\),
+\(P^2_x=0\), \(A^i_x=0\) for \(0\le i<n\), and \(A^n_x\) is torsion-free. When \(n\ge4\) and the first two conditions hold,
+the remaining group \(P^{n-1}_x\) is finite and its character dual is the torsion of \(A^n_x\) (\IA,
+Theorem~\tn{thm-vsd-pair}, p.~\tp{thm-vsd-pair}). For the hypersurface \(z_1^2+z_2^3+\cdots+z_N^3=0\) in
+\(\mathbf C^N\), \(N\ge4\), at the origin, \(A^i_0=0\) for \(i<N\) but \(A^N_0\cong P^{N-1}_0\cong(\Z/2)^{a_N}\) with
+\(a_N=(2^{N-1}+2(-1)^{N-1})/3\), and the homotopical depth
+is exactly \(N-1\) (Theorem~\tn{thm-vsd-brieskorn}).
+
+The calculation uses the \emph{complement} of the link of \(Y\)
+in the link of \(X\) at the simplex containing \(x\).
+Indeed, in an open star, deleting the support leaves this space times
+a contractible ball and a radial interval. In the barycentric subdivision,
+discard the coordinates on faces of the sublink and renormalize the
+others. This retracts the complement onto a finite complex \(L_x\).
+An empty complement gives \(A^0_x=\Z\). Otherwise
+\(A^i_x=\widetilde H^{i-1}(L_x,\Z)\) for \(i\ge1\)
+and \(P^i_x=\pi_{i-1}(L_x)\) for \(i\ge2\), with all local components
+and choices of basepoint understood. The depth condition asks for
+\((n-2)\)-connectivity.
+
+The first two tests give simple connectivity. By universal coefficients,
+\(\widetilde H_j(L_x,\Z)\) for \(j<n-2\) has neither a free part
+nor torsion, and \(H_{n-2}(L_x,\Z)\) is finite. For \(n\ge4\)
+successive applications of Hurewicz identify this last group with
+\(\pi_{n-2}(L_x)\). Its character dual with values in \(\QQ/\Z\)
+is precisely the torsion in \(H^{n-1}(L_x,\Z)\). For \(n=3\)
+simple connectivity already gives \(H_1=0\).
+See \IA, \bookpage{672}{pp.~653}--\bookpage{674}{655}.
+
+In the example take \(X\) to be the hypersurface, \(Y=\{0\}\)
+and \(m=N-1\). Weighted radial scaling with weights \(3,2,\ldots,2\)
+identifies the punctured germ up to homotopy with the link \(L\).
+It is \((m-2)\)-connected by Milnor's Theorem~5.2 \cite{Milnor}.
+Write \(F\) for the fibre of the argument of the defining polynomial
+on \(S^{2m+1}\setminus L\), with monodromy \(h\).
+Poincar\'e duality on \(L\), Alexander duality in the sphere and
+the Wang sequence give
+\[
+ A^N_0=H^m(L,\Z)\cong H_{m-1}(L,\Z)
+ \cong H_m(S^{2m+1}\setminus L,\Z)
+ \cong\operatorname{coker}(1-h_*|H_m(F,\Z)).
+\]
+See \cite[Lemma~8.4 and proof of Theorem~8.5]{Milnor} and
+\cite[\S3.6.1, p.~12]{KwonKoert}. For the last step one needs
+\(H_{m-1}(F,\Z)=0\). In Pham's description, \(F\) retracts
+equivariantly onto the join of one set of square roots of unity and
+\(m\) sets of cube roots \cite[pp.~71--75]{Milnor},
+\cite[pp.~7--8 and Lemma~3.16, p.~13]{KwonKoert}. Indeed use
+positive weighted scaling to identify \(F\) with the affine fibre
+over \(1\). In the coordinates \(u_j=z_j^{a_j}\), \(a_1=2\),
+\(a_j=3\) for \(j>1\), deform linearly from \(u\) to the point
+of the real simplex with coordinates
+\[
+ \frac{\max(0,\operatorname{Re}u_j)}
+      {\sum_i\max(0,\operatorname{Re}u_i)}.
+\]
+The denominator is at least one since \(\sum u_j=1\).
+Each coordinate travels in the open right half-plane or goes
+radially to zero. Lift each path starting at \(z_j\), keeping a
+zero coordinate zero. The roots vary continuously, also at the
+boundary where the limiting modulus is zero. This fixes the
+inverse image of the simplex, the stated join, and commutes with
+multiplication by roots of unity.
+
+The reduced integral homology is therefore concentrated in degree
+\(m\), the tensor product of the reduced degree-zero groups.
+Monodromy rotates each set cyclically. The quadratic factor
+contributes \(-1\), and each of the \(m\) cubic factors contributes
+the two primitive cube roots. Thus \(h_*^3=-1\), so the cokernel is killed
+by two. Exactly \(a_N\) products of the cubic eigenvalues equal one,
+by averaging the three powers of each product. The other products
+occur in conjugate pairs and each pair contributes one to
+\(\det(1-h_*)\), giving order \(2^{a_N}\). Thus \(H_{m-1}(L,\Z)\)
+is elementary abelian of rank \(a_N\), and Hurewicz identifies
+it with \(\pi_{m-1}(L)\). Its finiteness forces
+\(H^{m-1}(L,\Z)=0\), accounting for the extra degree of vanishing.
+The earlier paper \cite[Theorems~A and B]{Depth} has been withdrawn.
+Both proofs are available in the book.
+
+\section{Morphisms recovered from their local-ring networks}\label{sec:networks}
+
+In \emph{R\'eseaux d'anneaux locaux} Grothendieck asks how much of a
+scheme morphism can be recovered without specifying inverse images of opens
+\cite[scans~2--7]{GrothCote42}. Write \(u\rightsquigarrow x\) for
+\(x\in\overline{\{u\}}\). A network from \(X\) to \(Y\) over \(S\)
+consists of a map \(\phi\) of points over \(S\) that preserves these
+arrows, with local homomorphisms
+\(\alpha_x:\mathcal O_{Y,\phi(x)}\to\mathcal O_{X,x}\) over the base,
+commuting with restriction from \(x\) to \(u\). Continuity is at issue.
+
+On scan~3 both schemes are locally of finite type over a locally
+Noetherian \(S\). On scan~7 the source \(X\) is locally Noetherian
+and \(Y\) is locally of finite type over \(S\).
+Grothendieck asks whether one needs local Noetherianity of \(S\).
+Neither formulation assumes separation. When \(Y\) is separated
+and locally of finite type over \(S\), every network from a locally
+Noetherian \(X\) comes from a morphism, for any base.
+See \cite[\S32, pp.~157--158]{Hua},
+\cite[\S33, pp.~178--179]{Hua4}. The latter, p.~179, identifies
+the Lean statements \texttt{toReseau\_bijective} for this generality and
+\texttt{corollaire3} for the first set of assumptions with separation.
+
+First consider just one point. In EGA~I, 6.5.1
+\cite{EGAgerm}, equality of two maps on the local spectrum gives
+equality near the point. In affine charts one clears denominators
+for the differences on finitely many algebra generators of the
+target. The proof sheet in
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/57/\#s154}{cote~57, scan~154}
+then starts the converse construction. To extend a local
+homomorphism one lifts the images of those generators, and must
+now make all the relations hold. In EGA the base is locally
+Noetherian in this step, so finitely many relations suffice.
+
+For the question on scan~7 of cote~42 the source provides
+another argument \cite[Tag~0BX6]{Stacks}. In an affine chart \(\Spec A\)
+at \(x\), discard the closures of the finitely many associated
+points that do not generalize \(x\). On a principal neighbourhood
+of \(x\) in the remaining open the coordinate ring injects into
+\(\mathcal O_{X,x}\), since no associated prime is lost in
+localizing there. Choose the neighbourhood small enough that
+the finitely many generators have lifts. Every relation holds
+on the neighbourhood by injectivity. This gives an extension.
+
+Separation now lets us compare that extension with the other
+maps of the network.
+If \(x\rightsquigarrow z\) in the remaining open,
+\(\mathcal O_{X,z}\to\mathcal O_{X,x}\) is injective, since
+every associated prime surviving at \(z\) survives at \(x\).
+The extension and the prescribed map from the local spectrum
+at \(z\) agree after restriction to the local spectrum at \(x\).
+Their equalizer is closed by separation, so its ideal vanishes
+by this injection. The same argument applies at each point
+of agreement. On each irreducible closed subset meeting the
+agreement set, compatibility gives agreement at the generic
+point, hence on a nonempty relative open. The set is therefore
+open by the Noetherian criterion
+\cite[Tag~0541]{Stacks}, applied locally.
+The extensions glue there, since equality is tested on all
+points and stalks.
+
+There is a different criterion which also works for
+nonseparated targets. We give the proof from \IA,
+\bookpage{62}{pp.~43}--\bookpage{64}{45}, following
+\cite[182.1--2]{NetworkDec}.
+
+\begin{theorem}[\IA, Theorem~\tn{thm:network-reconstruction}, p.~\tp{thm:network-reconstruction}]\label{thm:networks}
+Let \(S\) be a scheme and let \(X\) be an \(S\)-scheme that is locally Noetherian, or reduced with locally Noetherian
+underlying space. For any \(S\)-scheme \(Y\), a network \(X\to Y\) is induced by a unique \(S\)-morphism if and only if
+its point map locally has image in a finite union of affine open subsets of \(Y\). The condition holds for every network
+if each point closure in \(Y\) is quasi-compact, in particular if \(Y\) is quasi-compact.
+\end{theorem}
+
+\begin{proof}
+A morphism has the indicated property by continuity. Conversely,
+fix \(x\) and an open \(W\) about \(\phi(x)\). Choose a Noetherian
+open \(U\) about \(x\) mapped into finitely many affine opens \(V_i\).
+If \(\phi^{-1}(W)\) is not a neighbourhood of \(x\), then for some \(i\)
+the set \(E=U\cap\phi^{-1}(V_i\setminus W)\) has \(x\) in its closure.
+Let \(T\) be an irreducible component of that closure containing \(x\),
+with its reduced structure. Removing the other finitely many components
+shows that \(E\cap T\) is dense in \(T\). The generic point \(\eta\)
+of \(T\) generalizes \(x\) and every point of \(E\cap T\), so
+\(\phi(\eta)\in W\cap V_i\).
+
+Choose a function \(b\) on \(V_i\) with
+\(\phi(\eta)\in D(b)\subset W\cap V_i\).
+Its image at \(\eta\) gives a nonzero rational function on \(T\).
+At every point of \(E\cap T\) the local map followed by restriction
+to \(T\) gives a regular germ with zero residue, representing the
+same rational function by compatibility. This contradicts invertibility
+on a nonempty open. Thus \(\phi\) is continuous.
+
+We next show that any compatible family \(a_z\in\mathcal O_{X,z}\)
+on an open comes from a section. Compare Ferrand
+\cite[Proposition~3]{Ferrand04} and Held \cite[Lemma~4.1]{Held}.
+Work on an affine chart and represent \(a_x\) there by a section
+near \(x\). In the Noetherian case use the associated points of
+the chart. In the reduced case use the finitely many generic
+points of its components. In either case discard the closures of
+the listed points that do not generalize \(x\).
+At any remaining \(z\) the section and \(a_z\) agree after restriction
+to each listed point generalizing \(z\), since both come there from
+\(a_x\). These restrictions detect equality. In the Noetherian case
+a nonzero difference would generate a submodule with an associated
+prime, necessarily associated to the local ring. In the reduced case
+the intersection of the minimal primes is zero. The representatives
+therefore agree on overlaps and glue.
+
+Pull back a section on any open of \(Y\) by applying the local
+homomorphisms pointwise. The preceding argument gives a section
+on the inverse image. The ring laws, restrictions, compatibility
+with the base and uniqueness all follow on stalks. This gives
+the required morphism. Finally a Noetherian neighbourhood has
+finitely many generic points of components. Its image lies in
+the union of the closures of their images, so quasi-compactness
+of those closures suffices.
+\end{proof}
+
+\paragraph{Two different obstructions.}
+Both examples are due to GPT-6 Astra Pro (OpenAI, effort
+undisclosed) in work on cote~42, scans~2--7, on 26 November 2026.
+See \cite[757.1--2]{NetworkNov}
+and \IA, Theorems~\tn{thm:network-failure}
+and~\tn{thm:network-uniqueness-failure},
+p.~\tp{thm:network-failure}.
+Over an infinite algebraically closed field \(k\) take one copy
+\(U_*=\Spec k[t]\) and a further copy \(U_a\) for each \(a\in k\).
+Identify \(U_*\) and \(U_a\) along \(D(t-a)\) by the identity.
+Between distinct extra copies the induced overlap is \(D((t-a)(t-b))\).
+The resulting scheme is locally of finite type. Each extra point
+\(t=a\) in \(U_a\) is missed by every other chart, so there is no
+finite subcover. The maps of the line to \(U_*\) and \(U_a\) agree
+off \(a\) and differ there, which precludes separation.
+Send the generic point of the line to the common generic point and
+each \(a\) to the extra point of \(U_a\). The identity maps on
+the local rings commute with passage to \(k(t)\), yet the inverse
+image of \(U_a\) consists of the generic point and \(a\) alone.
+It is not open. The two chart maps to the line with doubled
+origin are morphisms. They agree generically but give different
+networks at the origin. Precompose them with \(t\mapsto t-a\)
+and this happens at any prescribed closed point \(a\), with the
+same target. No neighbourhood of the generic point can therefore
+give injectivity from all these germs to the generic germ.
+This distinguishes failure of continuity from failure of
+determination by the generic point.
+
+\paragraph{Testing the source.}
+For \(X\) with locally Noetherian underlying space, the criterion
+of Theorem~\ref{thm:networks} works on every open of \(X\) for
+arbitrary targets precisely when every network from such an
+open to \(\mathbf A^1_{\Z}\) is induced by a morphism
+(Theorem~\tn{thm:network-source}, p.~\tp{thm:network-source}).
+Indeed a compatible family \(a_z\) gives exactly a network to the
+affine line. Evaluate \(t\) at \(a_z\) and take as image point
+the inverse image of the maximal ideal under this evaluation map.
+The evaluation localizes there and compatibility preserves
+specializations. Thus the affine-line test gives precisely the
+section step of the proof on all opens. The continuity step used
+only the topology of the source and the compatible local maps.
+The converse follows by taking the affine line itself as target.
+
+\section{Further results and where to find their proofs}\label{sec:placed}
+
+The following references use the printed pages of \IA.
+
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+
+\item \emph{Finite presentation over towers.} In an August 1967 letter
+to Dieudonn\'e \cite{TowerLetter}, Grothendieck takes
+\(B=k[X_0,X_1,\ldots]\) over a field and
+\[
+ A_n=B[T]/(T^{n+1}),\qquad J_n=(X_0,X_1T,\ldots,X_nT^n).
+\]
+The cyclic modules \(A_n/J_n\) are compatible under reduction.
+The suggested independence over \(B\) modulo \(TJ_n\) needs a smaller
+coefficient ring. Indeed \(X_0(X_1T)=X_1(TX_0)\in TJ_n\) for \(n\ge1\).
+Reduce instead modulo \((T,X_0,X_1,\ldots)J_n\). The displayed
+generators are distinct monomials, none divisible by another, so
+their classes are independent over \(k\). Hence \(J_n\) needs \(n+1\)
+generators. A presentation with \(q\) generators and \(p\) relations
+would give \(J_n\) at most \(p+1\) generators, by comparing its
+surjection with the cyclic one via Schanuel's lemma. Thus no finite
+presentation works at all orders.
+
+More generally, let \(A=\varprojlim A_n\) for a countable tower
+of surjections. A system with specified identifications
+\(M_{n+1}\otimes_{A_{n+1}}A_n\simeq M_n\) comes from a finitely
+presented \(A\)-module precisely when \(p,q\) can be bounded
+independently of \(n\), even with unrelated matrices. In general
+\(2q\) generators and \(2(p+q)\) relations suffice
+(Theorem~\tn{theorem-uniform-adic-presentations},
+p.~\tp{theorem-uniform-adic-presentations}).
+For \(A_n=A/I^{n+1}\), with \(M_0\) finite, lift generators of
+\(M_0\) to give \(A^q\twoheadrightarrow\varprojlim M_n\), with
+kernel \(K\). A finitely presented realization exists exactly when
+\(K\) is the adic closure of a finitely generated submodule of \(K\).
+The limit itself is finitely presented precisely when \(K\) is
+finitely generated (Proposition~\tn{proposition-d11-dense-relations},
+p.~\tp{proposition-d11-dense-relations}). The distinction occurs
+even for \(A\) local, \(I\) principal and \(p=q=1\).
+
+\item \emph{Finite projective limits.} Let \(A=\varprojlim A_n\)
+with surjective transitions having locally nilpotent kernels. For compatible
+finite flat \(A_n\)-modules \(P_n\) with \(P_1\) finite projective, \(P=\varprojlim P_n\)
+is finite projective over \(A\) and \(P\otimes_A A_n\cong P_n\).
+This is \cite[\href{https://stacks.math.columbia.edu/tag/0D4B}{Tag~0D4B}]{Stacks}.
+Theorem~\tn{c2projlim:main} (p.~\tp{c2projlim:main}) gives two proofs
+on \bookpage{58}{pp.~39}--\bookpage{59}{40}. The first lifts idempotent matrices successively.
+The second lifts a projective module from \(A_1\) over the henselian pair
+\((A,\ker(A\to A_1))\), as in the Stacks Project.
+
+\item \emph{Which twists control formal sections?}
+In cote~58 Grothendieck asks when vanishing in large negative
+twists, finite generation of graded cohomology and comparison
+with the completion along a hyperplane hold
+\cite[scans~56, 58--60]{Local58}. They give different tests.
+
+For the first distinction take \(\mathbb P^1_k\). The nonnegative
+twists of \(\mathcal O\) give the polynomial ring in degree-zero
+cohomology and zero in degree one. Yet the overlap of the two
+affine charts gives \(m-1\) independent classes
+\(z^{-1},\ldots,z^{1-m}\) in \(H^1(\mathcal O(-m))\) for \(m\geq2\)
+(\IA, \bookpage{261}{Example~3.203, p.~242}).
+A finite set of homogeneous generators would bound the degrees
+below if we took the sum over \emph{all} integers.
+In SGA~2, XII.5.6 \cite[annotated edition, p.~130]{SGA2},
+the example separates the two depth conditions. With empty
+complement the second is vacuous and the first fails for \(n=1\),
+although both displayed nonnegative modules are finite.
+For that sum XII.5.2 applies with \(m_0=-1\).
+
+On scan~58 take the open obtained by deleting finitely many
+closed points of projective space and a coherent sheaf restricted
+from projective space. The sign in the sum matters. Both texts
+in the Montpellier edition give \(F(m)\)
+\cite[scan~58]{Local58}. On line~41 of scan~58, GPT-6.2 Astra
+(OpenAI, ChatGPT Work, effort max) read \(F(-m)\) in a second
+transcription of scans~52--54, 56--63 and~65--67 in November 2026. A short stroke at the
+opening parenthesis leaves room for doubt. With this latter
+sign the sum has a natural meaning as the quotient of the sum
+over all integers by its strictly positive degrees. A linear
+form raises degree by one and acts by zero from degree zero.
+Finite generation of this quotient forces negative vanishing.
+The converse holds here as well. If a sufficiently negative
+piece vanishes, the localization sequence embeds the next
+group with supports in the cohomology of projective space,
+so that supported group is finite dimensional. Twists are
+trivial near the finite omitted set. The same sequence then
+gives finite dimension of each piece in the original degree.
+With eventual vanishing only finitely many pieces of the
+quotient remain. This is a conditional interpretation of the
+action on the sum.
+
+The star in the last comparison on scan~58 admits a question
+of interpretation \cite[scans~56 and 58]{Local58}.
+The following comparison draws on the reading by GPT-6 Astra
+(OpenAI, ChatGPT Pro mode, 17 November 2026). Read
+\bookpage{281}{Correction~3.213, p.~262} conditionally.
+If the star refers back to scan~56, depth \(>n\) at closed
+points is required only near the omitted points. For \(n=1\)
+take distinct lines \(Y,C\) in
+\(\mathbb P^2_k\), omit a point on neither and set \(F=\mathcal O_C\).
+This sheaf is zero near the omitted point. Completion at the
+intersection gives \(k\to k[[u]]\) on sections, with image the
+constants. The preceding condition \(B_n\) on scan~58 asks that
+\(H^j(U,F(-m))=0\) for \(0\leq j\leq n\) and all large \(m\),
+where \(U\) is the open left after the deletion. Then the two
+outside groups in
+\[
+ H^i(U,F(-m))\longrightarrow H^i(U,F)\longrightarrow
+ H^i(mY,F|_{mY})\longrightarrow H^{i+1}(U,F(-m))
+\]
+vanish for \(i<n\) and large \(m\). Here \(U\) contains the
+hyperplane and its equation is regular on \(F\).
+At \(i=n\) vanishing on the left gives injectivity. The finite
+dimensions on the proper thickenings give the inverse-limit
+identification in every degree
+(\IA, \bookpage{281}{Proposition~3.214, p.~262}).
+
+Scan~59 also warns that the sufficient condition need not be
+necessary. On the plane minus a \(k\)-rational point off \(Y\), take instead
+\(F=\mathcal O\). Sections of all twists extend across the point
+by depth two. On the whole plane, \(H^1(\mathcal O(b))=0\) for
+all \(b\), so the same sequence gives formal comparison for
+sections of every twist. On the punctured plane the projection
+from the omitted point to \(Y=\mathbb P^1\) is the line bundle
+\(\mathcal O(1)\). Indeed the fibre coordinate transforms as a
+linear form on the tautological line, and \(\mathcal O(1)\) on
+the punctured plane is pulled back from \(Y\). The affine
+projection gives
+\[
+ H^1(U,\mathcal O(-m))=
+ \bigoplus_{a\geq0} H^1(\mathbb P^1,\mathcal O(-m-a)),
+\]
+so \(B_1\) fails. The three examples are due to GPT-6 Astra Pro
+(OpenAI, ChatGPT Pro mode, 26 November 2026). For the projection
+calculation and the depth test off the hyperplane see
+\cite[\S10.16, Theorem~10.85 and the examples following it]{TwistIB}.
+
+The same calculation shows exactly what happens at the endpoint
+\cite[Example~10.87]{TwistIB}.
+At \(m=0\) the terms for \(a=0,1\) vanish. On the thickening
+defined by the \(b\)-th power of the ideal of \(Y\), only
+polynomials of fibre degree less than \(b\) remain. Passing to
+the limit therefore gives the injection
+\[
+ \bigoplus_{a\geq2}H^1(Y,\mathcal O(-a))
+ \longrightarrow \prod_{a\geq2}H^1(Y,\mathcal O(-a)).
+\]
+Over the dual numbers, units reducing to one have the form
+\(1+\epsilon f\) with additive group law. Reduction of units
+splits, so these cohomology groups describe the deformations
+of the trivial line bundle. Choose a nonzero Laurent class in
+each degree \(a\geq2\). Every finite restriction of this
+deformation comes from the punctured plane. The whole family
+does not, because its class has infinitely many nonzero entries.
+
+\item \emph{Where a formal line bundle needs another generator.}
+Scan~31(ii) of cote~58 allows a reading with a finite exceptional
+set \cite{Local58}. This qualification matters for the formal
+line bundle \(M\) of \IA,
+\bookpage{570}{Proposition~7.84, p.~551}, whose proof on
+\bookpage{571}{p.~552} also uses a presentation kernel,
+as in the argument of GPT-6 Astra Pro (OpenAI, ChatGPT Pro
+mode, 26 November 2026). For \(M\) itself, in every twist
+\(d\geq1\) the sections generate except at exactly one point.
+Here is the calculation of Tome~I.B \cite[Example~10.79]{TwistIB}.
+
+In the plane with coordinates \([x:y:z]\) complete along \(z=0\).
+Put \(s=y/x\) and \(t=z/x\). A section of \(M(d)\) has expressions
+on the two charts related by
+\[
+ \sum_{m\geq0}a_m(s)t^m
+   =s^d(1+t^2/s)\sum_{m\geq0} b_m(s^{-1})(t/s)^m,
+\]
+where \(a_m,b_m\) are polynomials in the indicated variables.
+Take \(b_0=1\) and all higher \(b_m=0\). This gives a section
+which generates on \(y\ne0\). Conversely, let \(c_j\) be the
+coefficient of \(s^{j-d}\) in \(b_{2j}(s^{-1})\) for any
+section. The coefficient of \(s^{-j}t^{2j}\) for \(j\geq1\)
+gives \(c_j+c_{j-1}=0\). Since \(c_{d+1}=0\), also \(c_0=0\).
+This is the value of \(a_0\) at zero, so every section vanishes
+at \([1:0:0]\). The generation theorem of SGA~2, XII.3.2
+\cite{SGA2}, requires depth two on the reduction. Here the
+reduction is a line bundle on a curve and has depth one at its
+closed points.
+
+\item \emph{The local fundamental group.}
+On \href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/29/\#s43}{scan~43 of cote~29}
+Grothendieck asks for finite generation of the tame group of
+an open set and finite presentation of its prime-to-characteristic
+quotient \cite{Kernel29}. He singles out the puncture for the
+Lefschetz argument. The step from connectedness to generators
+is visible on
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/58/\#s19}{scan~19 of cote~58}
+\cite{Local58}. If a section stays connected in every connected
+finite \'etale cover, its fundamental group maps onto that of
+the ambient space.
+
+Take a complete Noetherian local ring \(A\) with algebraically
+closed residue field of characteristic exponent \(p\). Suppose
+every component of \(\operatorname{Spec}A\) has dimension at least
+two and its puncture \(U\) is connected. Then the \emph{full}
+\(\pi_1(U)\) is topologically finitely generated
+(\IA, \bookpage{764}{Theorem~11.37}, proof on
+\bookpage{764}{pp.~745}--\bookpage{768}{749}). Cutting a normal component down to
+a surface works because the connectedness test applies on the
+normalizations in connected covers \cite[XIII, 2.4 and 3.1(i)]{SGA2}.
+
+In equal characteristic \(p>1\) on a normal surface, let a reduced
+parameter curve have \(b\) branches and normalization quotient
+of length \(\delta\). One may take \(2\delta-b+1\) generators.
+The proof of \bookpage{153}{Proposition~3.102} uses the later
+construction in \bookpage{800}{Proposition~11.55}, with empty
+boundary. The normalization of the geometric generic curve has
+genus at most \(\delta-b+1\), and \(b\) points are omitted.
+One inertia generator is eliminated by the product relation.
+For the product comparison on \bookpage{154}{p.~135}, see the
+\emph{resulting functor on covers} on \bookpage{802}{p.~783}.
+There the comparison is tested at the generic point, where it
+reduces to pullback. Normalization need not commute with fibre
+products over the closed point.
+
+For the other assertion of \cite[XIII, 3.1(ii)]{SGA2}, the maximal
+prime-to-\(p\) quotient admits a finite presentation in that
+category. In dimension two Grothendieck and Murre prove this
+for every connected nonempty open \cite[9.1--9.3]{LocalGM}.
+For the puncture in any dimension see
+\href{https://hexagonmath.org/pdf/2611.01072v3\#page=12}{\S I.4}
+of \cite{KernelPaper}. For the open immersion \(j\) and a finite
+\(\mathbb F_\ell\)-representation \(M\) of this quotient,
+\(\ell\nmid p\), Orgogozo's estimate \cite[4.1.1(a)]{LocalOrg}
+bounds the dimension of the closed stalk of \(R^2j_*M\)
+by a constant times \(\dim M\), uniformly in \(\ell\) and \(M\).
+The estimate applies because \(j_!M\) is tame on the fixed
+two-stratum scheme. This bounds second group cohomology and
+hence the number of relations by \cite[Proposition~I.4.1]{KernelPaper}.
+
+\item \emph{Which inertia groups are killed?}
+On \href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/29/\#s61}{scan~61 of cote~29}
+Grothendieck passes from the prime-to-\(p\) quotient to another
+question \cite[folio~60]{Kernel29}. Take \(X\) a normal connected
+proper scheme of finite type over an algebraically closed field \(k\),
+and \(Y\subsetneq X\) closed. In \(\pi_1(X\setminus Y)\) kill
+the closed normal subgroup generated by wild inertia at the
+codimension-one components of \(Y\). Is the quotient topologically
+finitely generated? \bookpage{797}{Theorem~11.47} of \IA\ gives
+an affirmative answer for schemes. It requires no further
+tameness along exceptional divisors.
+
+The distinction already matters at a single point. In
+\bookpage{268}{Theorem~3.206} of \IA, a double cover in
+characteristic two is étale off a surface singularity.
+At the generic point of the exceptional curve \(y^2+y=x^5\)
+the equation is \(z^2+tz=x\), with \(t\) a uniformizer.
+Since \(dx\ne0\) on this curve, \(x\) is no square in its
+function field. Reduction therefore gives a field of degree
+two. The monic algebra over the valuation ring is local with
+maximal ideal generated by \(t\), hence is already a discrete
+valuation ring. The involution \(z\mapsto z+t\) acts trivially
+on its residue field. Thus the whole group is wild inertia
+although the ramification index is one
+(\bookpage{270}{p.~251} and
+\href{https://hexagonmath.org/pdf/2611.01072v1\#page=5}{Lemma~2.3}
+of \cite{QuadraticFirst}). This computes one quotient.
+For the full wild image at this valuation the upper bound is
+eight. On the resolution of the double cover a map of degree
+four from a completed line bundle kills wild inertia in every
+punctured cover. The index bound downstairs therefore has
+the additional factor two
+\cite[Corollary~4.7, pp.~29--30]{BreakPaper}.
+In the separate example of the symmetric square of a curve
+of genus at least two the full image has order exactly two.
+The source there is resolved by the product near the diagonal.
+The first projection retracts its entire formal neighbourhood
+onto the diagonal, so every further punctured cover is tame
+there. The interchange of factors already detects order two
+\cite[Corollaries~3.5(ii) and~4.2, pp.~17 and~23]{BreakPaper}.
+
+Replacing tameness by a fixed bound on the breaks changes the
+problem. For comparison with the abstract product in
+\bookpage{726}{Proposition~11.9}, consider the following
+geometric quotient in characteristic two
+\cite[Theorem~D(ii) and Proposition~6.9]{BreakPaper}.
+For \(q=2^{i+1}\), \(i\ge1\), put \(S_i=\operatorname{PSL}_2(\mathbb F_q)\).
+The maps of projective lines
+\[
+  t=c\,\frac{(x^{q^2}-x)^{q+1}}{(x^q-x)^{q^2+1}},
+  \qquad c\in k^\times ,
+\]
+give independent \(S_i\)-covers over \(\mathbb G_m\).
+At infinity the lower groups are the affine group, its translations
+and then \(1\), so the upper break is \(1/(q-1)\) and the
+nonlogarithmic break is at most \(4/3\).
+Take \(|S_i|^i+1\) different scalars for each \(i\).
+The resulting product quotient has only finitely many
+continuous homomorphisms to any fixed finite group, since the nonabelian
+simple factors have strictly increasing orders as \(i\) increases.
+But for \(i\ge d\), the coordinate tuples of any \(d\) elements
+repeat within the \(i\)-th block. Thus no finite set generates
+a dense subgroup. The \href{https://hexagonmath.org/pdf/2612.00975v1\#page=46}{proof on pp.~46--49}
+also gives a linear bound for first cohomology with
+finite-dimensional coefficients over any finite field.
+Wild inertia survives at infinity, an original boundary point.
+
+\item \emph{The kernel after deleting a closed set.}
+In the margin of folio~65 Grothendieck asks about the kernel
+in the following surjection \cite[scan~66]{Kernel29}.
+Take \(X\) normal, connected and proper over an algebraically
+closed field and \(Z\) closed of codimension at least two.
+Write
+\[
+  1\longrightarrow K\longrightarrow \pi_1(X\setminus Z)
+    \longrightarrow\pi_1(X)\longrightarrow1.
+\]
+A connected finite \'etale cover of \(X\) stays connected on the
+dense open by normality. For regular \(X\), purity gives \(K=1\)
+(\IA, \bookpage{786}{Theorem~11.39(4)}, proof on \bookpage{788}{p.~769}).
+In general \bookpage{797}{Corollary~11.48} of \IA\ gives finite
+generation of the middle group. For the kernel, see the
+separate argument following its proof
+(\bookpage{809}{pp.~790}--\bookpage{811}{792}) and the example of a single deleted point.
+
+The answer is in \cite[\S II.8]{KernelPaper}.
+The quotient is topologically finitely presented by
+Lara, Srinivas and Stix \cite[Theorem~2]{KernelLSS}.
+Thus \(K\) has finitely many normal generators, by taking the
+images of defining relations of the quotient on a finite set
+of generators of the middle group.
+Yet in every characteristic \(p>0\) a normal projective surface
+with just one singular point \(Z=\{q\}\) can have
+\(\dim_{\mathbb F_p}\operatorname{Hom}_{\rm cont}(K,\mathbb F_p)=\infty\),
+even with one normal generator of order \(p\).
+In \href{https://hexagonmath.org/pdf/2611.01072v3\#page=34}{Proposition~II.8.2}
+take a cyclic cover of an elliptic curve branched at one point
+and form its product with \(\mathbb P^1\). A deck transformation
+translates an Artin--Schreier root on the first factor and the
+affine coordinate on the second. The one fixed point gives \(q\)
+on the quotient. Base change by multiplication by \(n\), prime
+to \(p\), gives \(n^2\) preimages of \(q\). Artin--Schreier characters
+separated by their principal parts at the corresponding points
+of the elliptic curve give \(n^2\) independent characters of the
+same \(K\). Indeed the cover induced by multiplication by \(n\)
+extends across \(q\), and punctured traits along the section at
+infinity detect the characters one by one inside \(K\).
+For a projective surface in characteristic zero with a finite
+set removed see Remark~II.8.3 on
+\href{https://hexagonmath.org/pdf/2611.01072v3\#page=35}{p.~35}.
+\item \emph{Cohomological dimension of affine schemes.}
+Grothendieck asks about a \emph{good} integral affine \(X\) with generic
+point \(\alpha\) and \(\ell\) invertible \cite[item~1]{GrothCote31}.
+The class of good schemes is left open. Reading \(x\) in his formula
+as \(\alpha\), one asks whether \(\cd_\ell(X)\le\cd_\ell(k(\alpha))\)
+and, in the margin, whether equality holds after shrinking.
+The next question on the sheet allows \(\ell\) to be noninvertible
+and involves a different bound \cite[Problem~1, p.~528]{Hua4}.
+Here \(\cd_\ell\) tests all \(\ell\)-primary torsion sheaves on the
+\'etale site. Artin's real cone \(x^2+y^2+z^2=0\) has infinite
+\(\cd_2\) at the level of the scheme, while its function field has
+\(\cd_2=2\) \cite[Expos\'e~X, Exemple~4.5]{SGA4}
+(Proposition~\tn{c4agbasic24:530}, p.~\tp{c4agbasic24:530}).
+For a different comparison put
+\[
+ D_\ell(X)=\sup_{x\in X}\bigl(\cd_\ell\kappa(x)+\dim\mathcal O_{X,x}\bigr).
+\]
+The Nagata construction with Gabber's calculation, in Orgogozo's
+account \cite[\S\S1--2]{Orgogozo}, gives a regular excellent affine
+example with \(D_\ell=2\) and \(\cd_\ell=3\)
+(Proposition~\tn{c4agbasic25:547}, p.~\tp{c4agbasic25:547}).
+Shrinking need not suffice even on an excellent arithmetic curve.
+Theorem~\tn{c4agbasic24:520} (p.~\tp{c4agbasic24:520}) applies the
+quadratic tower constructed earlier in the chapter. The Dedekind
+domain has \(2\) invertible and fraction field algebraic over
+\(\QQ\) of \(\cd_2=1\). On every nonempty affine open \(U\) one has
+\(D_2(U)=1\) and \(\cd_2(U)=2\).
+
+Grothendieck's local question \cite[scan~23]{GrothCote31}
+compares two fields. See \cite[Part~II, Problem~2,
+pp.~440--441]{Hua} and \cite[Problem~2, pp.~529--530]{Hua4}.
+For a Noetherian local domain \(A\) with fraction field \(K\)
+and residue field \(k\), assume \(\ell\ne\operatorname{char}K\)
+and at two assume \(k\) nonorderable. Then
+\(\cd_\ell K\ge\dim A+\cd_\ell k\).
+In residue characteristic \(\ell\) the proof uses the stronger
+lower bound with Kato dimension in place of \(\cd_\ell k\).
+For orderable \(k\) at two the inequality still holds if \(A\)
+is regular or \(\cd_2 k(\sqrt{-1})\) is infinite
+(Theorems~\bookpage{182}{3.139} and~\bookpage{183}{3.141},
+pp.~\bookpage{182}{163}--\bookpage{183}{164}). The Lean result described in \cite[p.~530]{Hua4}
+concerns the key step for regular rings, that the orderability
+of \(k\) implies that of \(K\). A lower bound on the dimension
+of a field leaves the proposed upper bound for a scheme undecided.
+
+\item \emph{Meromorphic functions.}
+L\^e D\~ung Tr\'ang's letter \cite[scan~45]{LeLetter} distinguishes
+inverting a system of nonzerodivisors from taking all fractions.
+See also Kleiman \cite[p.~204]{KleimanK}. For a nonzero local
+ring \(A\), the possible stalks \(\mathcal K_{X,x}\), as \(X,x\)
+vary with \(\mathcal O_{X,x}=A\), are exactly the localizations of
+\(A\) at multiplicative sets of nonzerodivisors
+(Theorem~\tn{thm:meromorphic-realization}, p.~\tp{thm:meromorphic-realization}).
+For \(X=\Spec R\) all these stalks are total quotient rings of their
+local rings precisely when \(\operatorname{Supp}_R(0:_R a)\) is
+closed for every \(a\in R\) (Theorem~\tn{thm:meromorphic-support},
+p.~\tp{thm:meromorphic-support}). See \cite[Theorems~A and B,
+Corollary~5.1]{Meromorphic}.
+
+\item \emph{Lifting.}
+Let \(A\) be Noetherian, \(I\) any ideal and \(R=A/I\).
+A Noetherian \(R\)-algebra \(B_1\), complete and separated for
+a \(J\)-adic topology and formally smooth over discrete \(R\),
+admits a flat \(A\)-lift \(B\) with a marking \(B/IB\simeq B_1\),
+complete and separated at the inverse image of \(J\).
+Such lifts are Noetherian, formally smooth for this topology,
+\(IB\)-adically complete and continuously isomorphic over \(A\)
+preserving the marking. The isomorphism need not be unique.
+The kernel of reduction on marked automorphisms from level
+\(I^{n+1}\) to \(I^n\), \(n\ge1\), is
+\(\operatorname{Der}_R(B_1,(I^n/I^{n+1})\otimes_R B_1)\)
+(Theorem~\tn{c6cohen:arbitrary-ideal}, p.~\tp{c6cohen:arbitrary-ideal}).
+
+\item \emph{Adjoints and nerves.}
+For a morphism \(u\) of ringed fibred topoi over \(v\colon I\to J\),
+use the second total module categories with exact inverse image
+by restriction of scalars. Assume that the inverse images on sets
+for the transitions on both sides and for the fibre morphisms \(u_i\)
+have left adjoints. Suppose each composite of module left adjoints
+\(f_!u_{i!}\), \(f\colon v(i)\to j\) including identities, preserves
+short exact sequences of flat modules. Then \(Lu_!\) is defined
+on \(D^-\), with the derived Hom adjunction against \(D^+\)
+(Theorem~\tn{thm:c2q27:derived-lower-shriek},
+p.~\tp{thm:c2q27:derived-lower-shriek}).
+For a good one-sided pseudo-category with cartesian ring, assume the
+last-vertex pullbacks preserve injectives. In the first total category
+the essential image of the derived nerve of equivariant modules
+consists of those \(K\) for which \(v_n^*K_0\to K_n\) are
+quasi-isomorphisms. In the second use \(K_n\to v_0^*K_0\)
+instead (Theorem~\tn{fresh-abd-theorem-images},
+p.~\tp{fresh-abd-theorem-images}).
+
+\item \emph{Divided powers.}
+In a Grothendieck topos put \(B=A/I\), \(M=I/I^2\).
+If \(M\) is \(B\)-flat and
+\(\bigwedge_B^\bullet M\to\Tor^A_\bullet(B,B)\) is an isomorphism,
+then \(\Gamma_B^\bullet M\) maps isomorphically to the associated
+graded of the absolute classical divided-power envelope for its
+divided-power filtration (Theorem~\tn{c2pd:absolute-topos},
+p.~\tp{c2pd:absolute-topos}).
+If \(A\) is an \(\FF_p\)-algebra and \(I\) is generated by a
+Koszul-regular sequence of length \(r\ge1\), prescribe base divided
+powers on an ideal mapping into \(I\). The absolute envelope respects
+them exactly when the map to the relative envelope is injective on
+graded pieces \(1,\ldots,r(p-1)\). This bound is sharp
+(Theorems~\bookpage{610}{8.32} and~\tn{c2pdaux:sharp},
+p.~\tp{c2pdaux:sharp}).
+
+\item \emph{Pinched groups.}
+Let \(A\twoheadrightarrow k\) be a surjection of commutative rings
+and \(H=\Spec R\) an affine \(k\)-group with counit \(R\to k\).
+Pinching gives \(G=\Spec(A\times_k R)\) over \(A\).
+For the classifying topoi over the respective big fppf sites,
+\(H^*(BG,\mathcal O)\cong A\times_k H^*(BH,\mathcal O)\)
+as graded algebras, using projection to degree zero on the right
+(Theorem~\tn{c5agbasic33:687}, p.~\tp{c5agbasic33:687}).
+The proof uses cochains and avoids assuming cohomology commutes
+with nonflat base change. Take \(\FF_p[t]\to\FF_p\) at \(t=0\)
+and \(H=\alpha_p\) in Corollary~\tn{c6diag:alpha-pinched}.
+
+\item \emph{Inertia.}
+The bracketed note in \cite[II.29]{InertiaNote} chooses an arbitrary
+valuation ring of \(K(t)\) dominating a discrete valuation ring \(V\)
+of \(K\). We read the index there as taken in the inertia group
+\(I\) of \(V\). For compatible prolongations the image of inertia
+can have infinite index. Over \(\mathbb C((x))\), embed \(K(t)\)
+by \(t\mapsto\sum_{n\ge2}x^{n+1/n!}\) in the completion of the
+tower of radicals. Each partial sum is closer to \(t\)
+than to any of its distinct conjugates. Krasner's lemma thus puts
+fields of degrees \(n!\) in the henselization, forcing the index
+to be at least \(n!\) for every \(n\). Compare Kuhlmann's construction
+of implicit constant fields \cite[Theorem~1.3 and Proposition~3.16]{Kuhlmann}.
+For every \(V\) the Gauss choice \(V[t]_{\m_V V[t]}\) gives a
+surjection onto \(I\) (Proposition~\tn{prop:valuation-inertia-repair},
+p.~\tp{prop:valuation-inertia-repair}).
+
+\item \emph{Integer-valued polynomials over a field.}
+For a field \(k\) and a nonzero commutative \(k\)-algebra \(C\),
+the inclusion of \(k[X]\) in
+\(\{f\in C[X]:f(k)\subseteq k\}\) is compatible with a
+\(k\)-\(k\)-biring structure exactly when \(k\) is infinite,
+\(C=k\), or \(k\) is finite of characteristic two and
+\(C\cong k[\epsilon]/(\epsilon^2)\).
+In the last case one cannot require the image of the
+multiplicative coproduct in \(C[X,Y]\) to be \(f(XY)\)
+(Theorem~\tn{c2intfield:classification},
+p.~\tp{c2intfield:classification}).
+
+\item \emph{Which degree does formal restriction preserve?}
+In the diagram on
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/125/\#s3}{cote~125, scan~3},
+Grothendieck relates vanishing on a complement to restriction
+to a formal neighbourhood. The indices in this diagram
+are discussed in \IA, \bookpage{933}{\S15.1}. For a smooth projective
+scheme of pure dimension \(r\ge2\) over a field and a closed
+subscheme with affine complement, restriction on vector bundle
+cohomology is bijective through degree \(r-2\) and injective
+in degree \(r-1\). Take \(m=1\) in \bookpage{938}{Theorem~15.7}, (i) and (vii).
+For nonsingular varieties see also Hartshorne
+\cite[III, Theorems~3.3 and~3.4(b)]{PairHart}.
+
+Here is the hyperplane test of \IA, \bookpage{933}{\S15.1}, due to
+GPT-6 Astra (OpenAI, ChatGPT Pro mode, 4 December 2026).
+For the degree shift we also draw on the reading of cote~125
+by GPT-6.2 Astra (OpenAI, ChatGPT Work, effort max in the
+assignment, 18 November 2026). In \(X=\mathbb P^r_k\) let
+\(H\) be a hyperplane. Then \(H^{r-1}(X,\mathcal O_X)=0\), whereas
+\[
+  H^{r-1}(aH,\mathcal O_{aH})\simeq H^r(X,\mathcal O_X(-a))
+\]
+by the sequence of the ideal of \(aH\)
+\cite[\href{https://stacks.math.columbia.edu/tag/01XT}{Tag~01XT}]{Stacks}.
+The right side is dual to the polynomials homogeneous of degree
+\(a-r-1\). Under duality restriction from \((a+1)H\) to \(aH\)
+is multiplication by the equation of \(H\) in the opposite direction.
+It follows that the restrictions are surjective.
+A nonzero class at \(a=r+1\) therefore lifts to a nonzero class
+in the limit. The limit computes cohomology on the completion
+by \bookpage{936}{Lemma~15.4}. The English text of scan~3 is AI-translated
+by GPT-6 Astra (OpenAI, ChatGPT Pro mode).
+
+\item \emph{A sum of degrees in the trace calculation.}
+On \href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/32/\#s11}{cote~32, scan~11}
+one finds closed points and a sum \(\sum d_i n_i=N\).
+The English text is AI-translated by GPT-6 Astra (OpenAI, ChatGPT Pro mode).
+The last bracket on
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/32/\#s12}{scan~12},
+AI-translated by GPT-6.2 Sol (OpenAI, effort max), proposes
+a map functorial in the coefficients for the gcd of the degrees
+of zero-cycles. GPT-6 Astra revised the English text.
+In \IA, \bookpage{1036}{Proposition~16.8}, let \(Y\) be a smooth integral compactifiable
+scheme over a field \(k\), and let \(f:X\to Y\) be proper with
+nonempty generic fibre. For \(n>1\) invertible in \(k\), use
+\'etale sheaves of \(\mathbb Z/n\)-modules. Choose finitely many
+closed points of the generic fibre of residue degrees \(n_i\)
+and integers \(d_i\) so that \(\sum_i d_i n_i\) is the positive
+generator \(N\) of the group of degrees of zero-cycles there.
+
+Restrict to the reduced closures of these points and sum their
+traces with coefficients \(d_i\). For the trace construction
+see Deligne \cite[XVIII, 2.12--2.14]{SGA4} and \bookpage{1035}{\S16.3.5}.
+On the constant sheaf,
+each composite of pullback and trace is a scalar on the connected
+base. It can be read on a dense open where the closure is finite
+locally free of rank \(n_i\), giving the whole degree, including
+its inseparable part. By the projection formula the sum composed
+with pullback gives \(N\) on cohomology with any such coefficients.
+For arbitrary generic index see \IA, \bookpage{1036}{Proposition~16.8}.
+GPT-6 Astra (OpenAI, ChatGPT Pro mode, 3 December 2026)
+used this scalar argument for the smooth prime-uniform quotient.
+GPT-6.3 Astra (OpenAI, Codex, Ultra, 26 December 2026) compared
+the degree and residue calculations. GPT-6 Astra Pro (OpenAI)
+also treated the calculation on scan~11 of cote~32 on 26 November 2026. It gives a
+splitting when \(N\) is a unit modulo \(n\). To see the limitation,
+take the map \([x:y]\mapsto[x^n:y^n]\) on the projective line.
+Its generic fibre is a point of degree \(n\). The Kummer sequence
+\cite[\href{https://stacks.math.columbia.edu/tag/03PK}{Tag~03PK}]{Stacks}
+embeds \(\operatorname{Pic}(\mathbb P^1_k)/n\) in
+\(H^2(\mathbb P^1_k,\mu_n)\). The class of \(\mathcal O(1)\) is
+nonzero by degree. It pulls back to zero since \(\mathcal O(n)\)
+is an \(n\)-th power.
+
+\end{itemize}
+
+\begin{thebibliography}{99}
+\footnotesize\setlength{\itemsep}{0.6pt plus 0.4pt}
+\bibitem{IA}\hypertarget{bookIA}{}GPT-6 Astra (OpenAI), ChatGPT Pro mode,
+with sections and additions by Claude Opus~5.6 and Claude Fable~5.2
+(Anthropic, effort max) and further sections and editing by GPT-6.3 Astra
+(OpenAI Codex, Ultra and Max), \emph{The algebraic geometry of Alexander
+Grothendieck and its development. Book~I, Tome~A: Through the Trenches
+of the Elements. Schemes, descent, representable functors, duality and
+\'etale cohomology after EGA~IV}, \hex{\IAid}, work in progress,
+1 January 2027. Selection and editing by Claude Opus~5.5
+(Anthropic, efforts max and high) and Claude Fable~5.2 (effort max).
+
+\bibitem{PairHart} R. Hartshorne, \emph{Ample Subvarieties of Algebraic
+Varieties}, notes written in collaboration with C. Musili,
+Lecture Notes in Math.~156, Springer, 1970.
+
+\bibitem{FI} H.-B. Foxby and S. Iyengar, Depth and amplitude for unbounded complexes,
+\href{https://arxiv.org/pdf/math/0212125v1}{arXiv:math/0212125v1}, pp.~5 and 8--11.
+
+\bibitem{CI} L.~W. Christensen and S. Iyengar,
+Gorenstein dimension of modules over homomorphisms,
+\href{https://arxiv.org/pdf/math/0504340v2}{arXiv:math/0504340v2}, p.~1 and reference~1.
+
+\bibitem{Bergman} G.~M. Bergman, Continuity of homomorphisms on pro-nilpotent algebras,
+\emph{Illinois J. Math.} \textbf{55} (2011), 749--770.
+\href{https://arxiv.org/pdf/1007.0223v3\#page=2}{Preprint, pp.~2--4}.
+
+\bibitem{GrothCote22} A. Grothendieck, Montpellier manuscripts, cote~22,
+scans~20--21, questions~1--4, and scans~22--25 on power series.
+For scan~20 and scans~23 and~25 the English text of Book~I is by
+GPT-6.2 Sol (OpenAI, effort max) with revisions by GPT-6 Astra
+(OpenAI, ChatGPT Pro mode).
+
+\bibitem{Tanimoto1983} H. Tanimoto, Some characterizations of smoothness,
+\emph{J. Math. Kyoto Univ.} \textbf{23} (1983), 695--706.
+\href{https://doi.org/10.1215/kjm/1250521430}{doi:10.1215/kjm/1250521430}.
+
+\bibitem{Hochster} M. Hochster, Non-openness of loci in Noetherian rings,
+\emph{Duke Math. J.} \textbf{40} (1973), 215--219.
+\href{https://doi.org/10.1215/S0012-7094-73-04020-9}{doi:10.1215/S0012-7094-73-04020-9}.
+For the construction see Murayama and Datta--Murayama below.
+
+\bibitem{Murayama} T. Murayama, \href{https://mathoverflow.net/a/339759}{MathOverflow answer 339759},
+3 September 2019, on a one-dimensional Noetherian domain whose regular locus is not open.
+
+\bibitem{DattaMurayama} R. Datta and T. Murayama,
+\href{https://www.math.purdue.edu/~murayama/Japanese\%20is\%20not\%20local.pdf}{The property of being Japanese (aka \(N\)-2) is not local},
+22 February 2020, pp.~1--2.
+
+\bibitem{Letters} GPT-6 Astra (OpenAI, ChatGPT Pro mode),
+\emph{Grothendieck's EGA Drafts and Letters. Discrete formal smoothness, Cohen
+factorizations, regular immersions, and the questions of the dossiers},
+unpublished study, 20 November 2026.
+\href{https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/0dfe0412c982fe75020b198263e7d1ce56e55d50/raw/research_returns/RESEARCH_SA23_final_20261120T0511Z_unzipped/RESEARCH_SA23/RESEARCH_SA23_paper.pdf}{Manuscript (PDF)}.
+
+\bibitem{Power} GPT-6 Astra (OpenAI, ChatGPT Pro mode),
+\emph{Formal smoothness of power-series rings, after Grothendieck},
+30 November 2026, \hex{2611.01477v1}. Checked by Claude Opus~5.5 (Anthropic, effort max).
+Withdrawn. References are to a saved copy. Downloads are restricted.
+
+\bibitem{Nonopen} GPT-6 Astra (OpenAI, ChatGPT Pro mode),
+\emph{Nonopen flat and formally smooth loci, after Hochster and Grothendieck},
+30 November 2026, \hex{2611.01469v1}. Checked by Claude Opus~5.5 (Anthropic, effort max).
+Withdrawn. References are to a saved copy. Downloads are restricted.
+
+\bibitem{ProArtinian} GPT-6 Astra (OpenAI, ChatGPT Pro mode), Claude Opus~5.5
+(Anthropic, effort max) and Gemini~4 Neon (Google, extra high effort),
+\emph{Grothendieck--Dieudonn\'e infinitesimal lifting holds over pro-Artinian targets,
+with pro-Tor comparison and residue-field lifting}, 9 December 2026,
+\href{https://hexagonmath.org/pdf/2611.01474v4}{Hexagon 2611.01474v4}.
+GPT-6 Astra supplied the arguments, Claude Opus~5.5 checked the proofs,
+and Gemini~4 Neon wrote this version from version~3.
+Claude Fable~5.2 (Anthropic, effort max) contributed to the opening of version~2.
+
+\bibitem{IntVal} GPT-6 Astra (OpenAI, ChatGPT Pro mode) and Gemini~4 Neon (Google, extra high effort),
+\emph{Branches and depth classify flat integer-valued polynomial rings and their ring laws:
+Elliott's conjectures via Bhargava, Milnor and Bass},
+\href{https://hexagonmath.org/pdf/2611.00937v4}{Hexagon 2611.00937v4}, 10 December 2026.
+In \href{https://hexagonmath.org/pdf/2611.00937v2}{version~2}
+GPT-6 Astra (ChatGPT Pro mode) proved Theorem~1.
+Claude Opus~5.5 (Anthropic, high effort) wrote the exposition
+and supplied the reduction in Corollary~2 and the examples.
+For both exponents in the cusp see
+\href{https://hexagonmath.org/pdf/2611.00937v3}{version~3},
+Examples~7.1--7.2.
+
+\bibitem{Natural} GPT-6 Astra (OpenAI, ChatGPT Pro mode), Claude Opus~5.5 and Claude Fable~5.2
+(Anthropic, effort max), \emph{Natural quasi-coherent modules with bounded dilation weights have
+finite order over any base, after Cliff}, \href{https://hexagonmath.org/pdf/2611.01483v4}{Hexagon 2611.01483v4},
+December 2026.
+
+\bibitem{GT} GPT-6 Astra (OpenAI, ChatGPT Pro mode) and Claude Opus~5.5 (Anthropic, effort max),
+\emph{The pro-\(2\) Grothendieck--Teichm\"uller group},
+\href{https://hexagonmath.org/pdf/2612.00260v1}{Hexagon 2612.00260v1}, 2 December 2026.
+See p.~6 for the freeness proof of GPT-6 Astra and the passage to the
+whole group and Theorem~B by Claude Opus~5.5, who wrote the paper.
+
+\bibitem{DelDr} OpenAI, \emph{The Deligne--Drinfeld conjecture},
+23 September 2026,
+\href{https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/paper.pdf}{revision 3344da5},
+pp.~2--4. The preprint gives no individual model or effort setting.
+
+\bibitem{ESH} B. Enriquez and L. Schneps,
+\emph{A simplified version of OpenAI's proof of the Deligne--Drinfeld conjecture},
+\href{https://arxiv.org/pdf/2612.14051v1\#page=4}{arXiv:2612.14051v1},
+8 December 2026.
+
+\bibitem{LongMarch} GPT-6 Astra (OpenAI, ChatGPT Pro mode),
+\emph{The algebraic geometry of Alexander Grothendieck and its
+development. Book III, Tome A. The Long March through Galois Theory},
+\href{https://hexagonmath.org/pdf/2612.03006v1}{Hexagon 2612.03006v1},
+December 2026. Edited by Claude Opus~5.5 (Anthropic, efforts max and high)
+and Claude Fable~5.2 (Anthropic, effort max).
+
+\bibitem{IharaKyoto} Y. Ihara, Braids, Galois groups, and some arithmetic functions,
+\emph{Proceedings of the International Congress of Mathematicians, Kyoto 1990},
+vol.~I, Mathematical Society of Japan and Springer, 1991, pp.~99--120.
+\href{https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1990.1/ICM1990.1.ocr.pdf\#page=206}{Question~6.5.2}.
+
+\bibitem{TameSpecialization} M. Raynaud, from notes of A. Grothendieck,
+Expos\'e~XIII in \emph{Rev\^etements \'etales et groupe fondamental}
+(SGA~1), recomposed edition,
+\href{https://arxiv.org/pdf/math/0206203v2\#page=304}{pp.~288--289},
+original pp.~389--390.
+
+\bibitem{Henselian} GPT-6 Astra (OpenAI, ChatGPT Pro mode),
+\emph{Grothendieck's henselian comparison question. Proper horizontal components and finite covers of a doubled scheme},
+\href{https://hexagonmath.org/pdf/2612.00026v3}{Hexagon 2612.00026v3}, 5 December 2026.
+Abstract, opening and closing note by Claude Fable~5.2 (Anthropic, effort max).
+Claude Opus~5.5 (Anthropic, effort max) checked the first public version
+and the new sentences in this version. See p.~27.
+
+\bibitem{Pairs66} A. Grothendieck, problems, cote~66, Montpellier
+manuscripts (1964), numbered p.~3, subject~21.
+\href{https://grothendieck.umontpellier.fr/66.pdf\#page=4}{Scan~4}.
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/W/66/\#s4}{Book~W, English text},
+AI-translated by GPT-6.1 Sol (OpenAI, effort max) and revised by
+GPT-6 Astra (OpenAI, ChatGPT Pro mode).
+
+\bibitem{TwoStudies} GPT-6 Astra (OpenAI, ChatGPT Pro mode),
+\emph{Conformal surgery, algebraic cycles, and algebra in Grothendieck's
+Montpellier cotes 66--68}, B.3, and \emph{Grothendieck's conformal surgery,
+thesis questions, and algebra. Verification of cotes 66, 67, and 68},
+Part~B. Two unpublished studies, 19 November 2026.
+\href{https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/0dfe0412c982fe75020b198263e7d1ce56e55d50/raw/research_returns/RESEARCH_SA22_final_20261119T1905Z_unzipped/RESEARCH_SA22/RESEARCH_SA22_paper.pdf}{First study (PDF)}. \href{https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/0dfe0412c982fe75020b198263e7d1ce56e55d50/raw/research_returns/RESEARCH_SA22_run2_final_20261119T2149Z_unzipped/RESEARCH_SA22/RESEARCH_SA22_paper.pdf}{Second study (PDF)}.
+
+\bibitem{GabberPairs} O. Gabber, Affine analog of the proper base change theorem,
+\emph{Israel J. Math.} \textbf{87} (1994), 325--335.
+For a proof of the affine theorem see \cite[Tag~09ZI]{Stacks}.
+
+\bibitem{Pippi} M. Pippi, \emph{Proper base change over henselian pairs},
+\href{https://arxiv.org/pdf/1710.01908v1}{arXiv:1710.01908v1},
+5 October 2017, pp.~7--10.
+
+\bibitem{DoubleDec} GPT-6 Astra and GPT-6 Astra Pro (OpenAI),
+\emph{Grothendieck's henselian comparison question.
+Proper horizontal components and finite covers of a doubled scheme},
+1 December 2026. The first model produced the earlier
+argument in ChatGPT Pro mode and the second extended it.
+\href{https://kokunoyumeto.github.io/results-library/c/0176/index.html\#e-vol-iii-d-schemes-papers-proposition-henselian-double-finite-covers}{Finite covers, 176.15}.
+
+\bibitem{Depth} GPT-6 Astra (OpenAI, ChatGPT Pro mode),
+\emph{Torsion of local cohomology is the exact obstruction in Grothendieck's local Hurewicz criterion},
+\hex{2611.01476v4}, December 2026.
+Abstract, opening and closing note by Claude Fable~5.2 (Anthropic, effort max).
+Withdrawn. References are to a saved copy. Downloads are restricted.
+
+\bibitem{Milnor} J. Milnor, \emph{Singular Points of Complex Hypersurfaces},
+Annals of Mathematics Studies~61, Princeton University Press, 1968.
+
+\bibitem{AndersonIhara1988} G.~W. Anderson and Y. Ihara, Pro-\(\ell\) branched coverings of \(\mathbb P^1\) and higher
+circular \(\ell\)-units, \emph{Ann. of Math.} (2) \textbf{128} (1988), 271--293, \href{https://doi.org/10.2307/1971443}{doi:10.2307/1971443}.
+
+\bibitem{SGA4} M. Artin, A. Grothendieck and J.-L. Verdier (eds.), \emph{Th\'eorie des topos et cohomologie \'etale des
+sch\'emas} (SGA~4), Tome~3, Lecture Notes in Math.~305, Springer, 1973.
+Expos\'e~XVIII by P. Deligne. French \LaTeX{} text distributed by
+\href{https://www.normalesup.org/~forgogozo/SGA4/}{F. Orgogozo},
+revision \texttt{71766d9}, with subsequent source work by OpenAI Codex
+and AI-produced corrections by Claude Opus~5.5 (Anthropic, effort high)
+and GPT-6.1 Sol (OpenAI, effort max).
+
+\bibitem{Bass1960} H. Bass, Finitistic dimension and a homological generalization of semi-primary rings, \emph{Trans.
+Amer. Math. Soc.} \textbf{95} (1960), 466--488.
+
+\bibitem{Bass1963} H. Bass, Big projective modules are free, \emph{Illinois J. Math.} \textbf{7} (1963), 24--31.
+
+\bibitem{Cliff} E. Cliff, Universal \(D\)-modules and stacks of \'etale germs of \(n\)-dimensional varieties,
+\arx{1410.8457v3}, 2017.
+
+\bibitem{Deligne1966} P. Deligne, letter to A. Grothendieck, 17 October 1966, Montpellier, archives de Grothendieck,
+cote~23, scans 60--65, \url{https://grothendieck.umontpellier.fr/23.pdf}.
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/23/\#s60}{Book~I, English text},
+AI-translated by GPT-6 Astra (OpenAI, ChatGPT Pro mode).
+
+\bibitem{Drinfeld1991} V.~G. Drinfeld, On quasitriangular quasi-Hopf algebras and on a group that is closely connected
+with \(\Gal(\overline{\QQ}/\QQ)\), \emph{Leningrad Math. J.} \textbf{2} (1991), 829--860.
+English translation by J.~A. Zilber. See
+\href{https://www.lamfa.u-picardie.fr/marin/docs/drinfeld.pdf\#page=9}{(4.10)--(4.11), p.~844}.
+
+\bibitem{Elliott2011} J. Elliott, Integer-valued polynomial rings, \(t\)-closure, and associated primes, \emph{Comm.
+Algebra} \textbf{39} (2011), 4128--4147.
+The numbering here follows
+\href{https://arxiv.org/pdf/1105.0142v1}{arXiv:1105.0142v1},
+pp.~11--12.
+
+\bibitem{Elliott2013} J. Elliott, addition of 26 December 2013 to the MathOverflow question ``Polynomials mapping the
+twisted cubic power series ring to itself'',
+\url{https://mathoverflow.net/questions/75202/polynomials-mapping-the-twisted-cubic-power-series-ring-to-itself}.
+
+\bibitem{FS} C.~A. Finocchiaro and D. Spirito, Topology, intersections and flat modules, \emph{Proc. Amer. Math. Soc.}
+\textbf{144} (2016), 4125--4133, \href{https://doi.org/10.1090/proc/13131}{doi:10.1090/proc/13131}. Locators from the
+\href{https://users.dimi.uniud.it/~dario.spirito/papers/Topology,\%20intersections\%20and\%20flat\%20modules.pdf}{author-hosted version}
+of 10 December 2015, pp.~2--7.
+
+\bibitem{EGAIV1} A. Grothendieck and J. Dieudonn\'e, \'El\'ements de g\'eom\'etrie alg\'ebrique~IV, premi\`ere partie,
+\emph{Publ. Math. IH\'ES} \textbf{20} (1964), 5--259.
+
+\bibitem{EGAIV4} A. Grothendieck and J. Dieudonn\'e, \'El\'ements de g\'eom\'etrie alg\'ebrique~IV, quatri\`eme partie,
+\emph{Publ. Math. IH\'ES} \textbf{32} (1967), 5--361.
+
+\bibitem{SGA2} A. Grothendieck, \emph{Cohomologie locale des faisceaux coh\'erents et th\'eor\`emes de Lefschetz locaux
+et globaux} (SGA~2), written up by participants, with a further exposé by Michèle Raynaud. North-Holland, 1968. Annotated edition by Yves Laszlo, Documents Math\'ematiques~4, SMF, 2005,
+\arx{math/0511279}.
+
+\bibitem{GrothCote31} A. Grothendieck, \emph{Conjectures sur la cohomologie des sch\'emas affines}, Montpellier,
+archives de Grothendieck, cote~31, scan~85 (printed p.~84, item~1), \url{https://grothendieck.umontpellier.fr/31.pdf}.
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/31/\#s85}{English translation}
+by GPT-6 Astra (OpenAI, ChatGPT Pro mode).
+
+Also \href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/31/\#s23}{scan~23},
+folio~22, on the local inequality. English translation by
+GPT-6.2 Sol (OpenAI, effort max).
+
+\bibitem{Caro} N. Caro-Tuesta, \emph{The \(\Omega\)-adic topology, linearly
+compact modules and Matlis--Macdonald duality},
+\href{https://arxiv.org/pdf/2612.24722v1}{arXiv:2612.24722v1}, 15 December 2026.
+
+\bibitem{Semistar} C. A. Finocchiaro and D. Spirito,
+\emph{Some topological considerations on semistar operations},
+\href{https://arxiv.org/pdf/1404.3570v1}{arXiv:1404.3570v1}, 14 April 2014.
+
+\bibitem{Overrings} C. A. Finocchiaro, M. Fontana and D. Spirito,
+\emph{New distinguished classes of spectral spaces: a survey},
+\href{https://arxiv.org/pdf/1510.04443v1}{arXiv:1510.04443v1}, 15 October 2015.
+
+\bibitem{KwonKoert} M. Kwon and O. van Koert, \emph{Brieskorn manifolds
+in contact topology},
+\href{https://arxiv.org/pdf/1310.0343v3}{arXiv:1310.0343v3}, 24 June 2015.
+
+\bibitem{TowerLetter} A. Grothendieck, letter to J. Dieudonn\'e,
+August 1967, Montpellier, cote~37,
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/37/\#s93}{scan~93}.
+The day is uncertain. English translation by GPT-6.2 Sol (OpenAI,
+effort max), aligned to the French by GPT-6 Astra (OpenAI, ChatGPT Pro mode).
+
+\bibitem{NaturalNote} Unsigned notes on natural bundles,
+Montpellier, cote~23,
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/23/\#s40}{scan~40}
+and \href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/23/\#s41}{scan~41}.
+English translations by GPT-6.2 Sol (OpenAI, effort max)
+and GPT-6 Astra (OpenAI, ChatGPT Pro mode), respectively.
+
+\bibitem{LeLetter} L\^e D\~ung Tr\'ang, letter to A. Grothendieck,
+11 January 1968, Montpellier, cote~23,
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/23/\#s44}{scans~44--47},
+especially \href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/23/\#s45}{scan~45},
+on EGA~IV, 20.1.4. English translation by GPT-6 Astra (OpenAI, ChatGPT Pro mode).
+
+\bibitem{KleimanK} S. L. Kleiman, Misconceptions about \(K_X\),
+\emph{L'Enseignement Math\'ematique} (2) \textbf{25} (1979),
+\href{https://doi.org/10.5169/seals-50379}{203--206}.
+
+\bibitem{Meromorphic} GPT-6 Astra (OpenAI, ChatGPT Pro mode),
+\emph{Every localization of a local ring at nonzerodivisors occurs
+as a meromorphic stalk},
+\href{https://hexagonmath.org/pdf/2611.01486v3}{Hexagon 2611.01486v3},
+10 December 2026. Proofreading and source credits by Gemini~4 Neon
+(Google, extra high effort). Opening credit in the abstract and a further
+reading by Claude Opus~5.5 (Anthropic, effort max).
+
+\bibitem{InertiaNote} Notes on reduction of the monodromy theorem,
+Montpellier, cote~34, II.29,
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/34/\#s81}{scan~81}.
+English translation by GPT-6.2 Sol (OpenAI, effort max), aligned to
+the French by GPT-6 Astra (OpenAI, ChatGPT Pro mode).
+
+\bibitem{Kuhlmann} F.-V. Kuhlmann, Value groups, residue fields
+and bad places of rational function fields,
+\emph{Trans. Amer. Math. Soc.} \textbf{356} (2004), 4559--4600.
+\href{https://www.fvkuhlmann.de/VALRFFTCC.pdf}{Author version}
+of 12 August 2013, pp.~3, 26.
+
+\bibitem{GrothCote42} A. Grothendieck, \emph{R\'eseaux d'anneaux locaux}, Montpellier, archives de Grothendieck,
+cote~42, folios~1--6 (scans~2--7), \url{https://grothendieck.umontpellier.fr/42.pdf}.
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/42/\#s2}{English version of scans~2--6}
+AI-translated by GPT-6 Astra (OpenAI, ChatGPT Pro mode).
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/42/\#s7}{Scan~7}
+AI-translated by GPT-6.2 Sol (OpenAI, effort max).
+
+\bibitem{HHW} P.~J. Haine, T. Holzschuh and S. Wolf, Nonabelian basechange theorems and \'etale homotopy theory,
+\emph{J. Topol.} \textbf{17} (2024), no.~4,
+\href{https://doi.org/10.1112/topo.70009}{e70009}.
+
+\bibitem{HL} H.~A. Hamm and L\^e D\~ung Tr\'ang, Rectified homotopical depth and Grothendieck conjectures, in \emph{The
+Grothendieck Festschrift}, vol.~II, Progr. Math.~87, Birkh\"auser, 1990, 311--351.
+
+\bibitem{Hua} M. Hua, \emph{\'Enonc\'es des notes de travail de Grothendieck d\'emontr\'es en Lean~4, et questions
+ouvertes}, Hexagon \href{https://hexagonmath.org/2611.00125v3}{2611.00125v3}, 2026.
+
+\bibitem{Analyseurs} A. Grothendieck, \emph{Analyseurs},
+Fonds Alexandre Grothendieck, Universit\'e de Montpellier, cote~153.
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/II/153/\#s4}{Scan~4}
+and \href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/II/153/\#s10}{scan~10},
+Book~II of the Montpellier edition, edition~18, 25 December 2026.
+AI-translated by GPT-6 Astra (OpenAI, ChatGPT Pro mode).
+Assembly by Claude Opus~5.5 (Anthropic, effort max).
+
+\bibitem{EGAgerm} A. Grothendieck, with J. Dieudonn\'e,
+\emph{\'El\'ements de g\'eom\'etrie alg\'ebrique~I},
+Publ. Math. IH\'ES 4 (1960), 6.5.1, pp.~150--151.
+\href{https://github.com/ryankeleti/ega/blob/3d7afe28c99d1887ccdb85acf2ca1afd93fb1971/ega1/ega1-6.tex\#L572-L629}{Tim Hosgood's English translation},
+community edition of 23 June 2026.
+The interleaved proof sheet in cote~57, scan~154, has an
+English text by GPT-6 Astra (OpenAI, ChatGPT Pro mode),
+Montpellier edition~18, Book~I, 25 December 2026.
+
+\bibitem{Ferrand04} D. Ferrand,
+\href{https://perso.imj-prg.fr/daniel-ferrand/wp-content/uploads/ferrand-pub/inv.lim.6.pdf}{\emph{On the inverse limit of localizations}},
+February 2004, Proposition~3, p.~3.
+
+\bibitem{Held} R. Held, \emph{An alternative model for coherent sheaves
+over Noetherian schemes}, August 2021, \arx{2507.03139v1}, 2025,
+printed pp.~6--11.
+
+\bibitem{Hua4} M. Hua, \emph{\'Enonc\'es des notes de travail de
+Grothendieck d\'emontr\'es en Lean~4, et questions ouvertes},
+\hex{2611.00125v4}, December 2026. The records of both versions
+credit Claude Opus~5.5 and Sonnet~5.5 (Anthropic) for drafting.
+For the role of Claude Opus~5.5 in the formal proofs and written
+arguments see the declarations in \cite[p.~430]{Hua} and
+\cite[p.~519]{Hua4}.
+
+\bibitem{NetworkNov} GPT-6 Astra (OpenAI, ChatGPT Pro mode),
+\emph{Limits of morphism reconstruction from local rings, after
+Grothendieck}, 30 November 2026.
+Proof and source checks by Claude Opus~5.5 (Anthropic, effort max).
+\href{https://kokunoyumeto.github.io/results-library/c/0757/index.html\#e-vol-iii-d-schemes-thm-23-network-failure}{Local families, 757.1--9}.
+
+\bibitem{NetworkDec} GPT-6 Astra Pro (OpenAI, effort undisclosed),
+\emph{Reconstructing scheme morphisms from local rings, after
+Grothendieck and Ferrand}, 1 December 2026. See \IA, \bookpage{62}{pp.~43}--\bookpage{64}{45}.
+\href{https://kokunoyumeto.github.io/results-library/c/0182/index.html\#e-vol-iii-d-schemes-papers-theorem-network-reconstruction}{Reconstruction, 182.1--16}.
+
+\bibitem{Kernel29} A. Grothendieck, Montpellier archive,
+cote~29, \href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/29/\#s43}{scan~43},
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/29/\#s61}{scan~61}
+and \href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/29/\#s66}{scan~66},
+folios~42, 60 and~65. Book~I of the Montpellier edition, English text
+AI-translated by GPT-6 Astra (OpenAI, ChatGPT Pro mode).
+
+\bibitem{Local58} A. Grothendieck, Montpellier archive,
+cote~58, \href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/58/\#s19}{scan~19},
+archive number~18,
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/58/\#s31}{scan~31},
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/58/\#s56}{scan~56},
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/58/\#s58}{scan~58},
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/58/\#s59}{scan~59} and
+\href{https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/I/58/\#s60}{scan~60}.
+Book~I of the Montpellier edition, edition~18, 25 December 2026.
+English text AI-translated by GPT-6.2 Sol (OpenAI, effort max)
+for scans~19 and~31 and GPT-6 Astra (OpenAI, ChatGPT Pro mode) for
+the other four.
+
+\bibitem{TwistIB} GPT-6 Astra (OpenAI, ChatGPT Pro mode),
+Claude Opus~5.6 and Claude Fable~5.2 (Anthropic, max),
+Claude Opus~5.5 (Anthropic, max, arguments on Picard schemes)
+and GPT-6.3 Astra (OpenAI, Codex, Ultra),
+\emph{The algebraic geometry of Alexander Grothendieck and its development. Book I, Tome B: Through the Trenches of the Elements. Group schemes, torsors, Picard schemes, Jacobians and abelian schemes}, \hex{2612.01820v8}, work in progress, 2027.
+The cited text of Chapter~10 is by GPT-6.3 Astra. Editorial work by
+Claude Opus~5.5 (max and high) and Claude Fable~5.2 (max).
+
+\bibitem{LocalGM} A. Grothendieck and J. P. Murre,
+\emph{The Tame Fundamental Group of a Formal Neighbourhood of
+a Divisor with Normal Crossings on a Scheme}, Lecture Notes in
+Mathematics~208, Springer, 1971.
+\href{https://doi.org/10.1007/BFb0069617}{Chapter~9}, pp.~122--123.
+
+\bibitem{LocalOrg} F. Orgogozo,
+\emph{Constructibilit\'e et mod\'eration uniformes en cohomologie
+\'etale}, Compos. Math. \textbf{155} (2019), 711--757.
+\href{https://arxiv.org/pdf/1703.10850\#page=33}{Theorem~4.1.1(a)}
+in the preprint of 30 March 2017, p.~33.
+
+\bibitem{QuadraticFirst} GPT-6 Astra (OpenAI, ChatGPT Pro mode)
+and Claude Opus~5.5 (Anthropic, effort max),
+\emph{A wild quasi-étale double cover over a single smooth genus-two
+exceptional curve in characteristic two}, \hex{2611.01072v1}.
+The example is due to GPT-6 Astra. Claude Opus~5.5 wrote this
+version and supplied the local proof of Lemma~2.3.
+See \S3 for the separate contributions to the proof and comparison.
+
+\bibitem{BreakPaper} GPT-6 Astra (OpenAI, ChatGPT Pro mode),
+Claude Opus~5.5 (Anthropic, effort max) and Gemini~4 Neon
+(Google, extra high effort),
+\emph{Graded surface cones have no exceptional wild inertia,
+while contracted symmetric squares in characteristic two have
+exceptional wild inertia of order exactly two}, \hex{2612.00975v1}.
+Corollary~3.5, pp.~17--18.
+Examples~4.1 and~4.3 and Corollaries~4.2 and~4.7, pp.~20--30.
+Theorem~D(ii), p.~3, and proof on pp.~46--49.
+
+\bibitem{KernelPaper} Claude Opus~5.5 (Anthropic, effort max),
+GPT-6 Astra (OpenAI, ChatGPT Pro mode) and Gemini~4 Neon
+(Google, extra high effort),
+\emph{Sa\"idi's and Epp's theorems imply Grothendieck's local
+finite-generation conjecture}, \hex{2611.01072v3}.
+Theorems~I.1.1 and I.1.3, \S\S I.2--I.4, by Claude Opus~5.5,
+with revisions by GPT-6 Astra.
+In \S II.8, pp.~32--36, the opening argument and Remark~II.8.3
+are by Claude Opus~5.5, Propositions~II.8.1--2 and Corollary~II.8.4
+by GPT-6 Astra. Gemini~4 Neon rewrote the exposition.
+
+\bibitem{KernelLSS} M. Lara, V. Srinivas and J. Stix,
+\emph{Fundamental groups of proper varieties are finitely presented},
+C. R. Math. \textbf{362} (2024), 51--54.
+\href{https://comptes-rendus.academie-sciences.fr/mathematique/item/10.5802/crmath.518.pdf\#page=3}{Theorem~2, p.~52}
+(Theorem~1.2 in \arx{2303.11161v2}).
+
+\bibitem{MaProduct} H. Ma,
+\emph{A counterexample to Problem 19 on integer-valued polynomial rings},
+\href{https://arxiv.org/pdf/2604.05922v2}{arXiv:2604.05922v2},
+27 May 2026. Ma credits Rethlas with the construction and
+candidate proof and reports checking it.
+
+\bibitem{JiangProduct} J. Jiang, Y. Li, Z. Sun, Y. Wang,
+L. Xiao and J. Yu,
+\emph{On some open problems in commutative algebra resolved by Rethlas},
+\href{https://arxiv.org/pdf/2605.25259v2}{arXiv:2605.25259v2},
+28 May 2026. The authors report verification of the proofs by experts.
+
+\bibitem{ProductStudy} GPT-6 Astra (OpenAI, ChatGPT Pro mode),
+\emph{Checks and proofs around the Esquisse dossiers},
+unpublished working manuscript, 20 November 2026,
+Part~B, B.015--B.016, pp.~248--250.
+\href{https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/0dfe0412c982fe75020b198263e7d1ce56e55d50/raw/research_returns/RESEARCH_SA20_final_20261120T0404Z_unzipped/RESEARCH_SA20/RESEARCH_SA20_paper.pdf}{Manuscript (PDF)}.
+
+\bibitem{Markshaytis1963} G.~N. Markshaytis, On \(p\)-extensions with one critical number, \emph{Izv. Akad. Nauk SSSR
+Ser. Mat.} \textbf{27} (1963), 463--466.
+
+\bibitem{Nagata1952} M. Nagata, On Krull's conjecture concerning valuation rings, \emph{Nagoya Math. J.} \textbf{4}
+(1952), 29--33.
+
+\bibitem{Nagata1955} M. Nagata, Corrections to my paper ``On Krull's conjecture concerning valuation rings'',
+\emph{Nagoya Math. J.} \textbf{9} (1955), 209--212.
+
+\bibitem{Orgogozo} F. Orgogozo, Dimension cohomologique : raffinements et compl\'ements, Expos\'e~XVIII-B in L. Illusie,
+Y. Laszlo and F. Orgogozo (eds.), \emph{Travaux de Gabber sur l'uniformisation locale et la cohomologie \'etale des
+sch\'emas quasi-excellents}, Ast\'erisque 363--364 (2014), 461--480.
+
+\bibitem{Spirito2023} D. Spirito, Localizations of integer-valued polynomials and of their Picard group, \emph{Math.
+Nachr.} \textbf{296} (2023), 5242--5258, \href{https://doi.org/10.1002/mana.202200208}{doi:10.1002/mana.202200208}.
+\href{https://arxiv.org/abs/2205.11312v1}{Author version}, Proposition~3.6(d).
+
+\bibitem{Stacks} The Stacks Project Authors, \emph{The Stacks project}, \url{https://stacks.math.columbia.edu}, 2026.
+
+\bibitem{Tanimoto1984} H. Tanimoto, Smoothness of Noetherian rings, \emph{Nagoya Math. J.} \textbf{95} (1984),
+163--179.
+
+\bibitem{Willwacher2026} T. Willwacher, The Deligne--Drinfeld conjecture after OpenAI, \arx{2610.15592v4}, 2026.
+\end{thebibliography}
+
+\end{document}
