@@ -2,6 +2,8 @@
 
 [Series overview](../README.md) · [Series index](../INDEX.md#the-tomes) · [Tomes](../tomes/)
 
+**The newest guides, one for each of the ten tomes, stand beside the newest texts:** see the [table in the index](../INDEX.md#the-tomes), `GUIDE.pdf` and `guide/` in each `WORKING_VERSION_20270101/` folder. The four companions on this page belong to earlier versions of their tomes.
+
 Each companion is a short, self-contained paper that extracts the principal new results of its tome with complete proofs (or detailed step-by-step proofs), summarizes results first posted separately, and indexes the remaining new results by statement number and page. Each folder contains the compiled PDF (`companion.pdf`) and its standalone LaTeX source (`companion.tex`).
 
 | Companion | Target tome | Pages | Files | Hexagon |

@@ -25,7 +25,25 @@ the line **newest** below names the one to read.
 
 ## The tomes
 
-### Newest working versions (26 December 2026, unfinished)
+### Newest working versions (29 December 2026 to 1 January 2027, unfinished)
+
+All ten tomes, 19,133 pages together, each with a guide to selected questions. The chapters added since 26 December and the last editing are by GPT-6.3 Astra (OpenAI, in Codex at reasoning effort Ultra); the README of each tome says who wrote what. The same texts are on [openmaths.org](https://openmaths.org/research/grothendieck/).
+
+| Tome | Text | Guide | State of | Sources | Hexagon |
+|---|---:|---:|---|---|---|
+| **I.A** | [1,210 pp](tomes/TOME_I_A/WORKING_VERSION_20270101/TOME.pdf) | [30 pp](tomes/TOME_I_A/WORKING_VERSION_20270101/GUIDE.pdf) | 1 January 2027 | [LaTeX](tomes/TOME_I_A/WORKING_VERSION_20270101/) · [README](tomes/TOME_I_A/WORKING_VERSION_20270101/README.md) | [2612.03030](https://hexagonmath.org/2612.03030) |
+| **I.B** | [819 pp](tomes/TOME_I_B/WORKING_VERSION_20270101/TOME.pdf) | [16 pp](tomes/TOME_I_B/WORKING_VERSION_20270101/GUIDE.pdf) | 29 December 2026 | [LaTeX](tomes/TOME_I_B/WORKING_VERSION_20270101/) · [README](tomes/TOME_I_B/WORKING_VERSION_20270101/README.md) | [2612.01820](https://hexagonmath.org/2612.01820) |
+| **II.A** | [1,753 pp](tomes/TOME_II_A/WORKING_VERSION_20270101/TOME.pdf) | [41 pp](tomes/TOME_II_A/WORKING_VERSION_20270101/GUIDE.pdf) | 1 January 2027 | [LaTeX](tomes/TOME_II_A/WORKING_VERSION_20270101/) · [README](tomes/TOME_II_A/WORKING_VERSION_20270101/README.md) | [2612.02921](https://hexagonmath.org/2612.02921) |
+| **II.B** | [2,224 pp](tomes/TOME_II_B/WORKING_VERSION_20270101/TOME.pdf) | [16 pp](tomes/TOME_II_B/WORKING_VERSION_20270101/GUIDE.pdf) | 1 January 2027 | [LaTeX](tomes/TOME_II_B/WORKING_VERSION_20270101/) · [README](tomes/TOME_II_B/WORKING_VERSION_20270101/README.md) | [2612.02985](https://hexagonmath.org/2612.02985) |
+| **III.A** | [1,801 pp](tomes/TOME_III_A/WORKING_VERSION_20270101/TOME.pdf) | [38 pp](tomes/TOME_III_A/WORKING_VERSION_20270101/GUIDE.pdf) | 1 January 2027 | [LaTeX](tomes/TOME_III_A/WORKING_VERSION_20270101/) · [README](tomes/TOME_III_A/WORKING_VERSION_20270101/README.md) | [2612.03006](https://hexagonmath.org/2612.03006) |
+| **III.B** | [2,044 pp](tomes/TOME_III_B/WORKING_VERSION_20270101/TOME.pdf) | [11 pp](tomes/TOME_III_B/WORKING_VERSION_20270101/GUIDE.pdf) | 30 December 2026 | [LaTeX](tomes/TOME_III_B/WORKING_VERSION_20270101/) · [README](tomes/TOME_III_B/WORKING_VERSION_20270101/README.md) | [2612.02967](https://hexagonmath.org/2612.02967) |
+| **IV** | [2,599 pp](tomes/TOME_IV/WORKING_VERSION_20270101/TOME.pdf) | [28 pp](tomes/TOME_IV/WORKING_VERSION_20270101/GUIDE.pdf) | 30 December 2026 | [LaTeX](tomes/TOME_IV/WORKING_VERSION_20270101/) · [README](tomes/TOME_IV/WORKING_VERSION_20270101/README.md) | [2612.03003](https://hexagonmath.org/2612.03003) |
+| **V** | [2,034 pp](tomes/TOME_V/WORKING_VERSION_20270101/TOME.pdf) | [40 pp](tomes/TOME_V/WORKING_VERSION_20270101/GUIDE.pdf) | 1 January 2027 | [LaTeX](tomes/TOME_V/WORKING_VERSION_20270101/) · [README](tomes/TOME_V/WORKING_VERSION_20270101/README.md) | [2612.03195](https://hexagonmath.org/2612.03195) |
+| **VI.A** | [1,341 pp](tomes/TOME_VI_A/WORKING_VERSION_20270101/TOME.pdf) | [28 pp](tomes/TOME_VI_A/WORKING_VERSION_20270101/GUIDE.pdf) | 1 January 2027 | [LaTeX](tomes/TOME_VI_A/WORKING_VERSION_20270101/) · [README](tomes/TOME_VI_A/WORKING_VERSION_20270101/README.md) | in review |
+| **VI.B** | [3,308 pp](tomes/TOME_VI_B/WORKING_VERSION_20270101/TOME.pdf) | [22 pp](tomes/TOME_VI_B/WORKING_VERSION_20270101/GUIDE.pdf) | 30 December 2026 | [LaTeX](tomes/TOME_VI_B/WORKING_VERSION_20270101/) · [README](tomes/TOME_VI_B/WORKING_VERSION_20270101/README.md) | [2612.02990](https://hexagonmath.org/2612.02990) |
+
+### Working versions of 26 December 2026
+
 
 Working builds from the 26 December 2026 Codex integration runs (`GPT-6.3 Astra at reasoning effort ultra`, generated under the coordination of Floris Alderliefste; `21` of `45` previously unwritten chapters drafted plus `1` section-only, `16,086` total full-edition pages / `15,999` restricted pages; not independently certified). Every PDF and source file passed Codex Navigator's `Bounds-2137.tsv` glyph-bounds check (`0` outside/jump/glyph-zero flags; `VI.B` retains `4,949`/`4,826` text-layer replacement chars flagged for follow-up) and `Circulation.tsv` (`173` held leaves) screening. Earlier working and Hexagon versions remain untouched in the table below.
 
@@ -62,6 +80,8 @@ The editions below are unfinished working versions dated 15 to 23 December 2026.
 D, VI.A and W have no separate finalized tome PDF in this edition (Tome VI.A is a draft). The surveys of D and VI are linked above. The [first survey of W](first_versions/W_Notes_from_the_Camp/W_CAMP_checkpoint_10_20261204T2122Z/) is available in TeX.
 
 ## Companions
+
+The newest guides, one for each of the ten tomes, stand beside the newest texts (`GUIDE.pdf`, table above). They replace the four below, which belong to earlier versions.
 
 Four short expository companions ([companions/README.md](companions/README.md)) present the principal new results and proofs of their tomes and index the remaining results by page:
 
