@@ -1,0 +1,1327 @@
+\chapter{Finite models and boundary operations}\label{ch:vi4-finite-models}
+
+\section{The question}\label{sec:vi4-fin-question}
+
+Grothendieck ends Part~II of \emph{Pursuing Stacks} with a review of the questions that he has left aside (cote~134-5, scans~125--133 \cite{GrothCote134-5}). The last of them are about finiteness and about computation. A simplicial set of finite presentation has finitely many non-degenerate simplices, and these simplicial sets have exactly the homotopy types of the finite CW complexes. For which other test categories is this true? The homology of a simplicial set is computed by means of faces and signs. Which categories have such ``boundary operations''? Do they single out the simplices, the cubes and the hemispheres, the three examples that he calls the trinity?
+
+One more question belongs here, although it is not his. The category \(\Delta\) is infinite. Can a test category be finite, or be given by finitely many generators and relations? For monoids Carcac\'ia-Campos asks this \cite[Remark~5.16]{CarcaciaCampos2026}.
+
+We call a homotopy type \emph{finite} if it is the type of a finite CW complex. Then it is also the type of a space with a finite triangulation, and this is how he puts it.
+
+\subsection*{The results of the chapter}
+
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item \emph{Presheaves of finite presentation} (Sections~\ref{sec:vi4-fin-fp-models} and~\ref{sec:vi4-fin-ez}). They need not have finite homotopy types, not even for a strict test category; this is an example of Grothendieck. In his example the reason is a symmetry. For the Eilenberg--Zilber categories of Berger and Moerdijk, among them the simplices, the cubes, and Joyal's category \(\Theta\), this is the only possible reason. Let every object of such a category have finitely many subobjects and finitely many automorphisms. Then all presheaves of finite presentation have finite homotopy types if and only if the quotient of every representable presheaf by every group of automorphisms is aspheric (Theorem~\ref{thm:vi4-fin-ez-finite-cw}). So the answer is yes if there are no automorphisms, and for the cubes with permutations and diagonals. It is no for the non-empty finite sets, and for the cubes with permutations but without diagonals.
+\item \emph{All finite types} (Section~\ref{sec:vi4-fin-all-types}). Take a finite product of the three categories of his trinity. If at least one factor is not the category of hemispheres, the presheaves of finite presentation have exactly the finite homotopy types. On the \(n\)-fold product of the category of hemispheres one obtains all types of dimension at most~\(n\), but not the torus of dimension \(n+1\) (Theorem~\ref{thm:vi4-fin-products}).
+\item \emph{Finite test categories} (Sections~\ref{sec:vi4-fin-no-finite-test} and~\ref{sec:vi4-fin-fp-monoid}). No finite category is a weak test category (Corollary~\ref{cor:vi4-fin-no-finite-test}). But there is a monoid that is a strict test category and has a presentation with four generators and finitely many relations (Theorem~\ref{thm:vi4-fin-fp-test-monoid}).
+\item \emph{Boundaries} (Section~\ref{sec:vi4-fin-boundary}). Even for a point the proposed cubical formula needs normalization. Dividing by degeneracies works for Eilenberg--Zilber categories with trivial automorphisms and homology spheres as boundaries (Theorem~\ref{thm:vi4-fin-cellular-boundary}). With finite automorphism groups one keeps the orientation modules and obtains rational homology (Proposition~\ref{prop:vi4-fin-orientations}). Cubes with one connection give a strict test category with boundary operations outside all finite products of the trinity.
+\item \emph{Shapes without degeneracies} (Section~\ref{sec:vi4-fin-residual}). The hemispheres, the cubes, and the cubes with permutations, each without degeneracies, form categories with the homotopy types of a wedge of spheres \(S^1\vee S^2\vee\cdots\), of \(\Omega S^2\), and of \(\Omega^\infty\Sigma^\infty S^1\) (Proposition~\ref{prop:vi4-fin-without-degeneracies}). So they are not weak test categories.
+\end{enumerate}
+
+\section{Strictly generating subcategories}\label{sec:vi4-fin-strict-gen}
+
+Before he comes to finiteness, Grothendieck supplies a proposition on generators that he misses in SGA~4 (scans~125--126). Let \(M\) be a category. A family of arrows \(u_i\colon X_i\to X\) is \emph{strictly epimorphic} if for every object \(Y\) the arrows \(X\to Y\) correspond, by composition with the \(u_i\), to the families of arrows \(f_i\colon X_i\to Y\) such that \(f_iv=f_jw\) whenever \(u_iv=u_jw\). This depends only on the sieve on \(X\) that the family generates. The family is \emph{universally} strictly epimorphic if for every arrow \(X'\to X\) the inverse image of this sieve is a strictly epimorphic sieve on~\(X'\).
+
+He warns that a sieve which contains a strictly epimorphic sieve need not be strictly epimorphic. Here is an example.
+
+\begin{example}\label{ex:vi4-fin-sieve-enlargement}
+Let \(M\) be the category with the objects \(R,A,B,X,Y\) that is generated by the arrows
+\[
+  d_0,d_1\colon R\to A,\qquad u\colon A\to X,\qquad v\colon B\to X,\qquad f\colon X\to Y,\qquad g\colon B\to Y
+\]
+with the one relation \(ud_0=ud_1\). The arrow \(u\) is the coequalizer of \(d_0\) and~\(d_1\), so the sieve generated by \(u\) is strictly epimorphic. The sieve generated by \(u\) and~\(v\) is not. No object has arrows both to \(A\) and to~\(B\), so \((fu,g)\) is a compatible family, but it does not come from an arrow \(X\to Y\).
+\end{example}
+
+\sourcecredit{For another example, in \(\Cat\), see \cite[1.2]{BoergerTholen1991}.}
+
+\begin{proposition}\label{prop:vi4-fin-strict-gen}
+Let \(A\) be a small full subcategory of a category \(M\), and for an object \(X\) of \(M\) let \(F_X\) be the family of all arrows \(a\to X\) with \(a\in A\).
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item A sieve that contains a universally strictly epimorphic sieve is universally strictly epimorphic.
+\item The following conditions are equivalent.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item For every \(X\) the family \(F_X\) is strictly epimorphic.
+\item For every \(X\) the family \(F_X\) is universally strictly epimorphic.
+\item Every \(X\) is the direct limit of the functor \(A/X\to A\to M\).
+\item The functor \(M\to\PSh(A)\) that maps \(X\) to the presheaf \(a\mapsto\Hom(a,X)\) is fully faithful.
+\end{enumerate}
+\item If these conditions hold for \(A\), they hold for every small full subcategory of \(M\) that contains~\(A\).
+\end{enumerate}
+\end{proposition}
+
+\sourcecredit{Scans~125--126 \cite{GrothCote134-5}. The equivalence of (i), (iii) and~(iv) is in \cite[Expos\'e~I, Proposition~7.2]{SGA4}; he leaves the proof that (i) implies~(ii) to the reader. Today one calls such a subcategory \emph{dense}. See \cite[3.1]{GabrielUlmer1971}, \cite[5.1, 5.13]{Kelly1982} and \cite[Proposition~1.4]{BoergerTholen1991}.}
+
+\begin{proof}
+We use the following remark. \emph{Let \(S\subset S'\) be sieves on \(X\). Suppose that \(S\) is strictly epimorphic, and that for every \(t\colon T\to X\) in \(S'\) two arrows with source \(T\) are equal if they agree on the sieve \(t^*S\). Then \(S'\) is strictly epimorphic.} Indeed, let \(\alpha\) be a compatible family of arrows to \(Y\), indexed by the elements of~\(S'\). There is exactly one \(f\colon X\to Y\) with \(fs=\alpha(s)\) for \(s\in S\). For \(t\in S'\) and \(r\in t^*S\) we have \(\alpha(t)r=\alpha(tr)=ftr\), so \(\alpha(t)=ft\).
+
+(a) Apply the remark to the inverse images of the two sieves.
+
+(b) (i)\(\Rightarrow\)(ii): Let \(X'\to X\) be an arrow. The inverse image \(S'\) of the sieve generated by \(F_X\) contains the sieve \(S\) generated by \(F_{X'}\). For \(t\colon T\to X'\) in \(S'\) the sieve \(t^*S\) contains \(F_T\). So the remark applies.
+
+(i)\(\Leftrightarrow\)(iv): A morphism from \(\Hom(-,X)\) to \(\Hom(-,Y)\) in \(\PSh(A)\) is a family of arrows \(f_x\colon a\to Y\), for the \(x\colon a\to X\) in \(F_X\), with \(f_xv=f_{x'}w\) for all arrows \(v\) and \(w\) with source in \(A\) and \(xv=x'w\). If for every object \(T\) two arrows with source \(T\) are equal as soon as they agree on \(F_T\), then this equation follows for arbitrary sources, and (i) and~(iv) say the same. Each of the two conditions implies this property of the \(F_T\).
+
+(iii)\(\Leftrightarrow\)(iv): Such a morphism is also the same as a cone from the functor \(A/X\to M\) to~\(Y\).
+
+(c) This is his argument: by~(a), condition~(ii) is inherited by larger subcategories.
+\end{proof}
+
+\section{Presheaves of finite presentation}\label{sec:vi4-fin-fp-models}
+
+A presheaf \(X\) on a small category \(A\) is \emph{of finite presentation} if the functor \(\Hom(X,-)\) commutes with filtered colimits. These presheaves form a full subcategory \(\PSh(A)_{\mathrm{fp}}\) of~\(\PSh(A)\).
+
+\begin{proposition}\label{prop:vi4-fin-fp-characterization}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item The presheaves of finite presentation are the finite colimits of representable presheaves.
+\item Let \(\mathcal E\) be a category with finite colimits. Restriction to \(A\) is an equivalence from the category of the functors \(\PSh(A)_{\mathrm{fp}}\to\mathcal E\) that commute with finite colimits to the category of all functors \(A\to\mathcal E\).
+\end{enumerate}
+\end{proposition}
+
+\sourcecredit{Scan~127 \cite{GrothCote134-5}. See \cite[Satz~7.6]{GabrielUlmer1971} and \cite[5.35]{Kelly1982}.}
+
+\begin{proof}
+(a) Representable presheaves are of finite presentation, and finite colimits of presheaves of finite presentation are of finite presentation. Conversely, let \(X\) be of finite presentation. It is the filtered colimit of the presheaves \(X_J=\colim_{(a,x)\in J}h_a\), where \(J\) runs through the finite subgraphs of the category \(A/X\). So the identity of \(X\) factors through one of the \(X_J\), as \(X\xrightarrow{s}X_J\xrightarrow{r}X\). Then \(r\) is the coequalizer of \(sr\) and the identity of~\(X_J\). To see the equations explicitly, choose the finitely many generators
+of \(X_J\) given by its vertices. For each of them choose a representative
+of its image by \(sr\) in the sum of the representables. Add the equation
+of these two elements to the relations given by the edges. The generators
+are jointly epimorphic, so these equations suffice.
+So \(X\) is a quotient of a finite sum of representable presheaves by finitely many equations, that is, a finite colimit of representable presheaves.
+
+(b) Let \(u\colon A\to\mathcal E\) be a functor. For \(X=\colim_ih_{a_i}\), a finite colimit, \(\colim_iu(a_i)\) represents the functor \(E\mapsto\Hom(X,\Hom_{\mathcal E}(u(-),E))\). So it depends only on~\(X\), and this gives the inverse functor. Indeed, taking the indicated
+hom sets turns a finite colimit in \(X\) into a limit. Thus the
+representing objects preserve finite colimits, and on \(h_a\) we
+recover \(u(a)\) by Yoneda. Conversely the value of a functor preserving
+finite colimits is forced on each presentation, as is the extension
+of each natural transformation.
+\end{proof}
+
+\subsection*{Quotients by groups}
+
+The \(n\)-simplices of the nerve of the category \(A/X\) of the elements of \(X\) are
+\begin{equation}\label{eq:vi4-fin-nerve}
+  N(A/X)_n=\coprod_{a_0\to\cdots\to a_n}X(a_n).
+\end{equation}
+So the functor \(X\mapsto N(A/X)\) commutes with all colimits. In particular, if a group \(G\) acts on \(X\), then
+\begin{equation}\label{eq:vi4-fin-quotients}
+  N(A/(X/G))=N(A/X)/G,\qquad N(A/X^G)=N(A/X)^G,
+\end{equation}
+where \(X^G\) is the presheaf \(a\mapsto X(a)^G\) of the fixed elements.
+
+\begin{proposition}\label{prop:vi4-fin-eg-counterexample}
+Let \(a\) be an object of a small category \(A\), and \(G\ne1\) a finite group of automorphisms of \(a\) such that \(gu\ne u\) for every arrow \(u\) with target \(a\) and every \(g\ne1\) in~\(G\). Then \(h_a/G\) is a presheaf of finite presentation with the homotopy type of the classifying space \(BG\). This is not a finite homotopy type.
+\end{proposition}
+
+\begin{proof}
+The presheaf \(h_a/G\) is the colimit of a diagram with the single object \(h_a\) and the arrows \(g\in G\). By hypothesis \(G\) acts freely on \(N(A/h_a)\), which is contractible because \(A/a\) has a final object. So the quotient is a classifying space of~\(G\). If it had the type of a finite complex, so would its covering \(BC\) for a cyclic subgroup \(C\) of prime order~\(p\). But \(H_n(BC,\F_p)\ne0\) for all~\(n\).
+\end{proof}
+
+This is the idea of Grothendieck's example on scan~128. He takes a contractible space \(E_G\) with a free action of~\(G\), and for \(A\) a small full subcategory of the category of spaces that consists of contractible spaces, is stable under finite products, and contains \(E_G\) and the unit interval. Such a category is a strict test category (Corollary~\ref{cor:vi4-strict-criterion}). He remarks that one can also work in \(\Cat\). There \(E_G\) is the category with the elements of \(G\) as objects and with exactly one arrow between any two of them, and the products \([1]^m\times E_G^n\) are sufficient. There is an even simpler example among the test categories that he had found before (cote~134-3, scan~50): the category of the non-empty finite sets, with \(a=\{0,1\}\) and \(G=\Aut(a)\). The presheaf \(h_a/G\) has the homotopy type of the infinite real projective space.
+
+\subsection*{His two conditions}
+
+For simplicial sets he recalls the proof by induction on the number of simplices. He assumes here that simplices in \(\Delta^\wedge\) are closed under quotients. On scan~128 he makes this into a condition on~\(A\), together with a second one:
+\begin{enumerate}[label=\textup{(F\arabic*)}]
+\item every quotient of a representable presheaf is representable;
+\item every object has only finitely many sieves.
+\end{enumerate}
+
+\begin{correction}\label{corr:vi4-fin-simplex-quotients}
+The induction on scan~127 needs the image of a map from one simplex to another to be a simplex. One cannot allow arbitrary quotients. If one identifies the two ends of the simplicial set \(\Delta^1\), one obtains a circle, which is not a simplex. So \(\Delta\) does not satisfy~(F1).
+\end{correction}
+
+The proof that he has in mind is correct for all categories with the two properties. But they are not test categories.
+
+\begin{proposition}\label{prop:vi4-fin-two-conditions}
+Let \(A\) be a small category with the properties \textup{(F1)} and~\textup{(F2)}.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item If a presheaf \(X\) on \(A\) is a quotient of a finite sum of representable presheaves, then \(|A/X|\) is a finite homotopy type.
+\item If \(A\) is not empty, it is not a local test category. In particular it is not a test category.
+\end{enumerate}
+\end{proposition}
+
+The ordered set \(J\) of Proposition~\ref{prop:vi4-finite-subsets} is a weak test category with both properties. For it~(a) can be seen directly.
+
+\begin{proof}
+(a) Let \(d(a)\) be the number of the sieves on~\(a\). If \(h_b\) is a quotient of \(h_a\), then \(d(b)\le d(a)\), since different sieves on \(b\) have different inverse images. If \(h_c\) is isomorphic to a proper subpresheaf of \(h_a\), then \(d(c)<d(a)\). Let \(X\) be the union of the images \(X_1,\dots,X_m\) of \(h_{a_1},\dots,h_{a_m}\). We use induction on the maximum \(d\) of the \(d(a_i)\) and, for fixed \(d\), on the number of \(i\) with \(d(a_i)=d\). Let \(d(a_m)=d\), and let \(X'\) be the union of the other~\(X_i\). By~(F1) \(X_m\) is isomorphic to a presheaf \(h_b\) with \(d(b)\le d\). If \(X_m\subset X'\), then \(X=X'\). Otherwise \(V=X'\cap X_m\) corresponds to a proper sieve on~\(b\). By~(F2) it is a finite union of sieves generated by one arrow, and by~(F1) these are isomorphic to presheaves \(h_c\), with \(d(c)<d\). So \(|A/X'|\) and \(|A/V|\) are finite homotopy types by induction. The space \(|A/X|\) is obtained from \(|A/X'|\) by attaching a cone over \(|A/V|\) (Proposition~\ref{prop:vi4-elements}(a)).
+
+(b) \emph{Step 1. A proper sieve \(U\) on \(a\) has at most one element over each object.} Let \(Q\) be the quotient of \(h_a\) in which any two elements of \(U\) over the same object are identified. By~(F1) \(Q\) is representable, so the projection \(p\colon h_a\to Q\) has a section~\(s\). Now \(p(sp(1_a))=p(1_a)\), and \(1_a\) is the only element with this image, because it does not belong to~\(U\). So \(sp\) is the identity, and \(p\) is injective.
+
+\emph{Step 2.} Suppose that \(A\) is a local test category, let \(a\) be an object, and \(B=A/a\). This is a weak test category with a final object~\(1\). Since \(\PSh(B)\) is the category of the presheaves on \(A\) over \(h_a\), the category \(B\) has the properties (F1) and~(F2) too. Let \(N\) be the number of the sieves on~\(1\). Let \(P\) be the full subcategory of the objects \(y\) of \(B\) for which \(h_y\to h_1\) is a monomorphism. There is at most one arrow from any object to an object of~\(P\), and \(P\) has at most \(N\) isomorphism classes, one for each of certain sieves on~\(1\).
+
+For an object \(y\) the image of \(h_y\to h_1\) is by~(F1) a presheaf \(h_{y'}\) with \(y'\in P\). The projection \(\rho_y\colon y\to y'\) has a section \(\iota_y\colon y'\to y\). For \(y\in P\) let \(y'=y\) and \(\iota_y=1\). An arrow \(f\colon y_1\to y_2\) induces an arrow \(f'\colon y_1'\to y_2'\), and we claim that
+\[
+  f\iota_{y_1}=\iota_{y_2}f'.
+\]
+This is clear if \(y_2\in P\). If \(y_2\notin P\), no arrow \(y_1'\to y_2\) is a split epimorphism, since otherwise \(h_{y_2}\) would be a subpresheaf of \(h_{y_1'}\subset h_1\). The arrows to \(y_2\) that are not split epimorphisms form a proper sieve, so there is at most one arrow \(y_1'\to y_2\) by Step~1.
+
+Now let \(F\) be a presheaf on~\(B\). By the claim \((y,v)\mapsto(y',\iota_y^*v)\) is a functor from \(B/F\) to \(P/F\), and the arrows \(\iota_y\) form a natural transformation from it to the identity of~\(B/F\). On \(P/F\) it is the identity. So \(|B/F|\simeq|P/F|\). If we choose one object in every isomorphism class of~\(P\), an arrow of \(P/F\) that is not an identity leads to a strictly larger element of an ordered set with at most \(N\) elements. Therefore the nerve has dimension at most \(N-1\), and \(|B/F|\) is never a sphere of dimension~\(N\). But all homotopy types occur for a weak test category.
+\end{proof}
+
+\section{Eilenberg--Zilber categories}\label{sec:vi4-fin-ez}
+
+What one really uses for simplicial sets is the lemma of Eilenberg and Zilber: every simplex is in exactly one way a degeneracy of a non-degenerate simplex. Berger and Moerdijk have found a general setting for it that allows symmetries.
+
+\begin{definition}\label{def:vi4-fin-ez}
+An \emph{Eilenberg--Zilber category} is a small category \(A\) with a function \(\dim\colon\Ob(A)\to\mathbb N\) that has the following properties.
+\begin{enumerate}[label=\textup{(E\arabic*)}]
+\item Isomorphic objects have the same dimension, and \(\dim b<\dim a\) if there is a monomorphism \(b\to a\) that is not an isomorphism.
+\item Every arrow is the composite of a split epimorphism followed by a monomorphism.
+\item Two split epimorphisms with the same source have a pushout that is preserved by all functors.
+\end{enumerate}
+\end{definition}
+
+\sourcecredit{\cite[Section~6]{BergerMoerdijk2011}. The case without automorphisms is that of the regular skeletal categories of \cite[Section~8.2]{Cisinski2006}.}
+
+An element \(x\) of a presheaf \(X\) over \(a\) is \emph{degenerate} if \(x=p^*y\) for a split epimorphism \(p\colon a\to b\) that is not an isomorphism. In an Eilenberg--Zilber category every element \(x\) is of the form \(p^*y\) with a split epimorphism \(p\) and a non-degenerate element~\(y\), and the pair \((p,y)\) is unique up to a unique isomorphism. This is what (E3) is for \cite[Section~6]{BergerMoerdijk2011}. The non-degenerate elements of \(h_a\) are the monomorphisms with target~\(a\). Let \(\partial h_a\subset h_a\) be the presheaf of the arrows that are not split epimorphisms. For a non-degenerate element \(x\) over \(a\) let \(H_x\subset\Aut(a)\) be the group of the \(g\) with \(g^*x=x\). Let \(\sk_nX\) be the subpresheaf that is generated by the elements over objects of dimension at most~\(n\).
+
+We recall how one can check (E3) in the examples without symmetries
+\cite[Sections~3--5]{Campion2023}. Work on a skeleton with (E1) and (E2).
+Suppose the sections determine each split epimorphism among those with
+the same source and target. Every element has a non-degenerate expression
+by descent on dimension, since a section of a proper split epimorphism
+is a proper monomorphism. If \(p^*x=q^*y\) are two such expressions, then
+\(x=(qs)^*y\) for each section \(s\) of \(p\). Hence \(qs\) is monic
+by (E2). Interchanging \(p,q\) shows that the targets have equal dimension.
+Thus \(qs\) is an identity. The sections coincide, so \(p=q\) and \(x=y\).
+
+Form the pushout \(P=h_b\amalg_{h_a}h_c\) in presheaves for two split
+epimorphisms \(p\colon a\to b\), \(q\colon a\to c\). Write the two
+universal elements as \(u^*z\) and \(v^*z'\) with \(u,v\) split epic
+and \(z,z'\) non-degenerate. Equality over \(a\) gives \(z=z'\), say
+over \(d\), and \(up=vq\). Thus \(u,v\) induce \(P\to h_d\), inverse
+to \(z\colon h_d\to P\). Indeed one composite fixes both generators
+and the other fixes the split epimorphism \(up\). Mapping
+this pushout into the presheaf \(a'\mapsto\operatorname{Hom}(F(a'),w)\)
+gives the pushout property after any functor \(F\), as required.
+
+\begin{lemma}\label{lem:vi4-fin-skeleta}
+Let \(X\) be a presheaf on an Eilenberg--Zilber category \(A\).
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \(\sk_nX\) is obtained from \(\sk_{n-1}X\) by attaching the presheaves \(h_a/H_x\) along \(\partial h_a/H_x\), where \((a,x)\) runs through representatives of the isomorphism classes of the non-degenerate elements with \(\dim a=n\).
+\item Suppose that \(m^*x\) is non-degenerate for every non-degenerate element \(x\) of \(X\) and every monomorphism~\(m\). Then the full subcategory of \(A/X\) that consists of the non-degenerate elements has the same homotopy type as \(A/X\).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) An arrow \(u\colon c\to a\) that is not a split epimorphism factors as \(mq\), where \(m\) is a monomorphism and not an isomorphism. So \(u^*x\in\sk_{n-1}X\) if \(\dim a=n\). An element of \(\sk_nX\) that does not belong to \(\sk_{n-1}X\) is of the form \(p^*x\) for exactly one of the representatives \((a,x)\) and a split epimorphism \(p\) that is unique up to an element of~\(H_x\). So the elements of \(h_a/H_x\) outside of \(\partial h_a/H_x\) correspond to the new elements.
+
+(b) Let \(x=p^*y\) as above, and let \(f\) be an arrow in \(A/X\) from \((a,x)\) to a non-degenerate element~\((c,z)\). Write \(f=mq\) with a split epimorphism \(q\) and a monomorphism~\(m\). As \(m^*z\) is non-degenerate and \(q^*(m^*z)=x=p^*y\), the arrow \(f\) factors through \(p\colon(a,x)\to(b,y)\), and in only one way since \(p\) is an epimorphism. So \((a,x)\mapsto(b,y)\) is left adjoint to the inclusion.
+\end{proof}
+
+We assume from now on that every object \(a\) has only finitely many
+subobjects, that is, monomorphisms with target \(a\) up to isomorphism,
+and that \(\Aut(a)\) is finite. A quotient of a finite sum of
+representables has only finitely many non-degenerate elements up to
+isomorphism, since a lift of such an element must be non-degenerate.
+The same finiteness passes to subpresheaves. Indeed, if \(p^*y\) lies in
+a subpresheaf and \(p\) is split epic, a section recovers \(y\) there.
+
+Conversely, finitely many non-degenerate elements up to isomorphism
+suffice for finite presentation. In Lemma~\ref{lem:vi4-fin-skeleta}(a)
+the quotients \(h_a/H_x\) are finite colimits of representables. The
+boundary quotients have only finitely many non-degenerate elements up
+to isomorphism, of dimension strictly less than \(\dim a\). Thus induction
+starting with the empty presheaf proves the assertion.
+
+\begin{theorem}\label{thm:vi4-fin-ez-finite-cw}
+Let \(A\) be an Eilenberg--Zilber category in which every object has only finitely many subobjects and finitely many automorphisms. The following conditions are equivalent.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item For every presheaf \(X\) of finite presentation \(|A/X|\) is a finite homotopy type.
+\item For every presheaf \(X\) of finite presentation the groups \(H_n(|A/X|,\Z)\) vanish for all large~\(n\).
+\item For every object \(a\), every prime number \(p\) and every \(p\)-subgroup \(P\) of \(\Aut(a)\) the space \(|A/h_a^P|\) has the homology of a point with coefficients in~\(\F_p\). Here \(h_a^P\) is the presheaf of the arrows \(u\) to \(a\) with \(gu=u\) for all \(g\in P\).
+\item For every object \(a\) and every subgroup \(H\) of \(\Aut(a)\) the presheaf \(h_a/H\) is aspheric.
+\end{enumerate}
+They are satisfied if there are no automorphisms except the identities, and more generally if all presheaves \(h_a^P\) are representable.
+\end{theorem}
+
+\begin{proof}
+(iv)\(\Rightarrow\)(i): We show by induction on \(n\) that \(|A/X|\) is a finite homotopy type if \(X\) has, up to isomorphism, finitely many non-degenerate elements, all of dimension at most~\(n\). In Lemma~\ref{lem:vi4-fin-skeleta}(a) the presheaves \(\sk_{n-1}X\) and \(\partial h_a/H_x\) have finitely many non-degenerate elements up to isomorphism, all of smaller dimension. As \(h_a/H_x\) is aspheric, \(|A/X|\) arises from a finite homotopy type by attaching cones over finitely many finite homotopy types.
+
+(i)\(\Rightarrow\)(ii) is clear.
+
+(ii)\(\Rightarrow\)(iii): We use induction on the order of~\(P\). For \(P=1\) there is nothing to prove. Otherwise let \(Q\) be a normal subgroup of index \(p\) in \(P\), \(C=P/Q\), and \(Y=N(A/h_a^Q)\). By induction \(Y\) has the homology of a point with coefficients in \(\F_p\), and by~\eqref{eq:vi4-fin-quotients} \(Y^C=N(A/h_a^P)\). The presheaf \(h_a^Q/C\) has finitely many non-degenerate elements up to isomorphism, so it is of finite presentation, and \(|Y/C|=|A/(h_a^Q/C)|\) has bounded homology by~(ii).
+
+Put \(F=|Y^C|\). A simplex fixed by an element of \(C\) is fixed
+pointwise in the realization. Since \(C\) has prime order, the cells
+outside \(F\) occur in free orbits. Take a contractible free
+\(C\)-CW complex \(E\) and put \(BC=E/C\). Use compactly generated
+products, so that products of cells give a CW structure.
+The natural map
+\[
+  \bigl(E\times_C |Y|\bigr)\amalg_{BC\times F} F
+       \longrightarrow |Y|/C
+\]
+is a homotopy equivalence. Indeed it is the identity over \(F\). On
+attaching a free orbit of \(q\)-cells the map on attaching pairs is
+\[
+  E\times (D^q,\partial D^q)\longrightarrow (D^q,\partial D^q).
+\]
+It is an equivalence on both spaces. Gluing gives the result in each
+relative skeleton, and passage to the union gives a weak equivalence,
+hence an equivalence of CW complexes. The pushout displayed above
+is a homotopy pushout since \(BC\times F\) includes as a subcomplex.
+
+The projection \(E\times_C |Y|\to BC\) induces an isomorphism in
+homology over \(\F_p\). Indeed, only the row of fiber degree zero
+survives in the Serre spectral sequence and its coefficients are constant.
+By Mayer--Vietoris, \(|Y|/C\) therefore has the homology over \(\F_p\)
+of the homotopy pushout of the two projections of \(BC\times F\),
+the join \(BC*F\). We use the double mapping cylinder, giving \(BC\)
+when \(F\) is empty. The integral bound in (ii) implies a bound over
+\(\F_p\) by the universal coefficient theorem. On the other hand,
+over a field the reduced homology of a join is given by
+\[
+  \tilde H_{n+1}(U*V)=\bigoplus_{i+j=n}\tilde H_i(U)\otimes\tilde H_j(V),
+\]
+where \(\tilde H_{-1}\) of the empty space has dimension~\(1\). This follows by applying Mayer--Vietoris
+and the K\"unneth formula to the double mapping cylinder. For \(C\)
+of order \(p\) the periodic resolution with maps \(g-1\) and
+\(1+g+\cdots+g^{p-1}\), for a generator \(g\), has zero differentials
+after tensoring with the trivial module \(\F_p\). Since \(H_j(BC,\F_p)\ne0\) for all~\(j\), the homology of \(Y/C\) could not be bounded if \(\tilde H_i(Y^C,\F_p)\) were different from \(0\) for some \(i\ge-1\).
+
+(iii)\(\Rightarrow\)(iv): Let \(Y=N(A/h_a)\), a contractible simplicial set with an action of~\(H\). We have to show that \(Y/H\) is contractible.
+
+\emph{Homology.} Let \(P\) be a Sylow \(p\)-subgroup of \(H\).
+For a simplicial \(P\)-set \(Z\), form the complex of contravariant
+functors on the orbit category of \(P\) given by
+\[
+ P/Q\longmapsto C_*(Z^Q,\F_p).
+\]
+Use normalized chains. An orbit of non-degenerate \(n\)-simplices of
+type \(P/Q'\) contributes the linearized representable functor
+\(\F_p[\Hom_P(-,P/Q')]\) in degree \(n\). Indeed the maps from \(P/Q\)
+to the orbit correspond to its \(Q\)-fixed elements. Degeneracy
+is detected in \(Z\), since a face recovers the element of which a
+simplex is a degeneracy. Thus the terms are projective. A map inducing
+a homology isomorphism on all fixed sets gives a chain homotopy
+equivalence of these functor complexes. Its cone is exact and bounded
+below with projective terms, so one can split the differentials onto
+the cycles successively from the bottom.
+
+Taking colimits over the opposite of the orbit category leaves one
+generator per orbit, with the boundary of the corresponding simplex
+in \(Z/P\). It preserves the chain homotopy equivalence. Applying this
+to \(Y\to *\) and using (iii) for every \(Q\subseteq P\), we find
+that \(Y/P\) has the homology of a point over \(\F_p\).
+For the passage to \(H\) use the transfer on chains
+\[
+ C_*(Y/H,\F_p)\longrightarrow C_*(Y/P,\F_p),\qquad
+ [s]_H\longmapsto\sum_{Pg\in P\backslash H}[gs]_P.
+\]
+Changing the lift permutes the cosets. The sum commutes with faces and
+degeneracies and counts repetitions even for a simplex with stabilizer.
+Projection back multiplies by \([H:P]\), a unit. Thus \(Y/H\) too has
+the homology of a point over \(\F_p\). Over \(\Q\) use the same argument
+with the trivial subgroup. The reduced integral homology is therefore
+torsion, and the universal coefficient theorem in the next degree
+excludes elements of order \(p\) for every prime \(p\).
+
+\emph{Fundamental group.} Every element of \(H\) whose order is a power of a prime number has a fixed point in \(|Y|\), by~(iii) for the group that it generates. These elements generate~\(H\),
+since each cyclic subgroup is the product of its primary parts. The quotient is the realization of a simplicial set, so
+it has a universal cover. Let \(E\to|Y|/H\) be the universal covering. Since \(|Y|\) is simply connected, the projection \(|Y|\to|Y|/H\) lifts to a map \(f\colon|Y|\to E\). If \(g\in H\) has a fixed point~\(y\), then \(f\circ g\) and \(f\) are two lifts that agree in~\(y\), so they are equal. It follows that \(f\) is invariant under~\(H\) and gives a section of the covering. The cover is connected, so it is trivial, and \(|Y|/H\) is simply connected.
+By the homology calculation, Hurewicz and Whitehead now give contractibility.
+
+(iii) holds if all \(h_a^P\) are representable, since representable presheaves are aspheric.
+\end{proof}
+
+\sourcecredit{The argument with a cyclic group in
+(ii)\(\Rightarrow\)(iii) belongs to Smith theory \cite{Smith1938}.
+Compare May's use of Bredon cohomology for finite dimensional complexes
+\cite[pp.~728--730]{May1987}. Here the nerve can have unbounded
+dimension. We use a bound on the homology of the orbit space.
+For the fixed point chains on the orbit category see Bredon
+\cite[pp.~266--267]{Bredon1967Announcement}, \cite{Bredon1967}.
+We take their colimit. The covering argument gives the conclusion of
+Armstrong's orbit space theorem in the case of generation by elements
+with fixed points. Compare his edge path proof for simplicial complexes
+\cite[Theorem~3, p.~646]{Armstrong1965} and \cite{Armstrong1968}.
+The four conditions here concern finite presentation on a category
+with finitely many subobjects and automorphisms of each object.}
+
+\begin{example}\label{ex:vi4-fin-symmetries}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item The categories \(\Delta\), \(\square\), \(\bigcirc\), the category of cubes with connections, and Joyal's category \(\Theta\) are Eilenberg--Zilber categories with finitely many subobjects of every object and without automorphisms \cite[Section~6]{BergerMoerdijk2011}, \cite[Theorem~7.9]{Campion2023}, \cite[Proposition~3.14]{Berger2007}. These properties are inherited by finite products. So all presheaves of finite presentation on these categories have finite homotopy types.
+\item Let \(\square_{\mathrm{cart}}\) be the category with finite products that is freely generated by an interval~\(I\). It is an Eilenberg--Zilber category \cite[Theorem~8.12(1)]{Campion2023}. The automorphisms of \(I^n\) are the permutations of the factors, and an arrow to \(I^n\) is fixed by a group \(P\) of permutations if and only if its components are constant on the orbits. So \(h_{I^n}^P\) is represented by a power of~\(I\), and the conditions are satisfied.
+\item The category of the non-empty finite sets and the category that one obtains from \(\square_{\mathrm{cart}}\) by adding a reversal \(I\to I\) are Eilenberg--Zilber categories \cite[Theorem~8.12(3),(1)]{Campion2023}. Use the transposition of a two-element set in the first case
+and reversal of the interval in the second. In the first case the
+source is non-empty. In the second each component is a constant,
+a variable or a reversed variable. Thus each involution has no fixed
+arrows to its object, so the conditions fail (Proposition~\ref{prop:vi4-fin-eg-counterexample}). The conditions also fail for the cyclic category of Connes \cite[Section~6]{BergerMoerdijk2011}, where the group of automorphisms of \([n]\) is cyclic of order \(n+1\) and acts freely on the arrows to~\([n]\). Indeed, after
+precomposition with any vertex, invariance would give a fixed vertex
+of the target under a non-identity rotation.
+\item Now add to \(\square\) only the permutations of coordinates,
+as in the Bezem--Coquand--Huber cube category. This is an
+Eilenberg--Zilber category
+\cite[Theorem~7.9 and Corollary~7.10]{Campion2023}.
+Awodey, Cavallo, Coquand, Riehl and Sattler identify the type of the
+square modulo transposition in the test model structure as the suspension
+of infinite real projective space
+\cite[Section~1.7.2, p.~10, arXiv v3]{AwodeyEtAl2026}.
+Here is how this follows from the proof above.
+
+No input can be used twice. Thus the two components of a fixed arrow
+to \([1]^2\) must be the same constant. The fixed presheaf is \(1+1\),
+so its category of elements has the type of \(S^0\), since the cube
+of dimension zero is terminal. Condition~(iii) fails. In this example
+\(Y=N(A/h_{[1]^2})\) is contractible. Thus \(E\times_{S_2}|Y|\to BS_2\)
+is a homotopy equivalence. The homotopy pushout itself gives
+\[
+   |A/(h_{[1]^2}/S_2)|\simeq BS_2*S^0\simeq\Sigma\mathbb{R}P^\infty.
+\]
+Allowing diagonals as in (b) replaces the two fixed vertices by the
+whole diagonal interval. This accounts for the different answers.
+\end{enumerate}
+\end{example}
+
+\section{Which categories give all finite types?}\label{sec:vi4-fin-all-types}
+
+On scan~129 Grothendieck says that the homotopy types of the presheaves of finite presentation are exactly the finite ones. He expects this for \(\Delta\), for cubes, for hemispheres and for all finite products of these categories. By Example~\ref{ex:vi4-fin-symmetries}(a) all these presheaves have finite homotopy types. To obtain all finite types he proposes on scan~128 to use functors from \(\Delta\) to presheaves of finite presentation. For the sufficient condition, suppose such a functor has aspheric values and the two points of \([1]\) have disjoint images. Then its extension maps every simplicial set to a presheaf with the same homotopy type (Theorem~\ref{thm:vi4-co-perfect}(a)). The extension preserves finite
+colimits and takes each representable to its prescribed value,
+so preserves finite presentation. For a perfect test functor
+the homotopy comparison also follows from the unit equivalence
+and compatibility of the right adjoint with homotopy types.
+
+\begin{theorem}\label{thm:vi4-fin-products}
+Let \(n\ge1\).
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Let \(A=A_1\times\cdots\times A_n\), where every factor is one of the categories \(\Delta\), \(\square\), \(\bigcirc\), \(\Theta\), or the category of cubes with connections. If at least one factor is different from \(\bigcirc\), the homotopy types of the presheaves of finite presentation on \(A\) are exactly the finite homotopy types.
+\item Every CW complex of dimension at most \(n\) has the homotopy type of a presheaf on \(\bigcirc^n\). If the complex is finite, there is such a presheaf of finite presentation.
+\item Let \(X\) be a presheaf on \(\bigcirc^n\). Every connected component of \(|{\bigcirc^n}/X|\) has Lusternik--Schnirelmann category at most~\(n\). In other words, a CW complex with this homotopy type is covered by \(n+1\) open sets, each of which can be deformed inside of the complex into a discrete set. So for every commutative ring \(k\) a product of \(n+1\) elements of positive degree in \(H^*(|{\bigcirc^n}/X|,k)\) is zero, and no presheaf on \(\bigcirc^n\) has the homotopy type of a torus of dimension \(n+1\).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) Let \(A_1\ne\bigcirc\). All factors have a final object. So for a presheaf \(X\) on \(A_1\) the presheaf \((a_1,\dots,a_n)\mapsto X(a_1)\) on \(A\) has the same homotopy type, and it is of finite presentation if \(X\) is. Therefore we may assume that \(A=A_1\). Let \(K\) be a finite simplicial complex. For \(\Delta\) we order the vertices and take the simplicial set that belongs to~\(K\). For \(\Theta\) we use the inclusion of \(\Delta\) in \(\Theta\), which has the properties that were just mentioned. Indeed, its values after Yoneda
+are representable, and the two vertices of its \(1\)-simplex
+stay distinct on restriction to every object of \(\Theta\),
+as one sees by further restriction to any vertex.
+
+For the two categories of cubes let \(V\) be the set of the vertices of~\(K\). The faces of the cube \([1]^V\) are the intervals \([\sigma,\tau]=\{\rho\mid\sigma\subset\rho\subset\tau\}\) in the set of all subsets of~\(V\). We use only non-empty simplices of \(K\). Let \(X\) be the subpresheaf of the representable presheaf \([1]^V\) that is generated by the faces \([\sigma,\tau]\) with \(\sigma\ne\varnothing\) and \(\tau\in K\). These faces are its non-degenerate elements. By Lemma~\ref{lem:vi4-fin-skeleta}(b) \(X\) has the homotopy type of the set of these intervals, ordered by inclusion. The map \([\sigma,\tau]\mapsto\tau\) to the ordered set of the simplices of \(K\) induces a homotopy equivalence: for \(\tau_0\in K\) the set of the \([\sigma,\tau]\) with \(\tau\subset\tau_0\) is contractible because of \([\sigma,\tau]\subset[\sigma,\tau_0]\supset[\tau_0,\tau_0]\). So \(X\) has the homotopy type of~\(K\).
+
+(b) A complex of dimension at most \(n\) has the homotopy type of a simplicial complex \(K\) of dimension at most~\(n\), which is finite if the complex is finite \cite[Theorem~2C.5]{Hatcher2002}. We construct for every such \(K\) a presheaf \(X_n(K)\) on \(\bigcirc^n\), functorially for inclusions of subcomplexes, and an equivalence \(|{\bigcirc^n}/X_n(K)|\simeq|K|\) that is natural for these inclusions. For \(n=0\) let \(X_0(K)\) be the set of the vertices. Let \(n\ge1\), let \(S\) be the set of the \(n\)-simplices of \(K\) and \(K'\) the union of the simplices of dimension less than~\(n\). We regard presheaves on \(\bigcirc^n\) as presheaves on \(\bigcirc\) with values in the presheaves on \(\bigcirc^{n-1}\). In the first coordinate \(X_n(K)\) is a reflexive graph.
+This means that in that coordinate alone every cell of dimension
+at least \(2\) comes by degeneracy from a vertex or an edge. Its vertices are \(X_{n-1}(K')\amalg S\), where \(S\) is regarded as a constant presheaf. Its edges, apart from the degenerate ones, are \(\coprod_{\sigma\in S}X_{n-1}(\partial\sigma)\). The source of an edge \(x\in X_{n-1}(\partial\sigma)\) is the image of \(x\) in \(X_{n-1}(K')\), and its target is~\(\sigma\).
+Indeed, take the indicated vertices constant in the first
+coordinate and attach, for each \(\sigma\), the exterior product of the
+representable \(1\)-globe with \(X_{n-1}(\partial\sigma)\) along its
+two ends. This is a pushout along a monomorphism on the globe side.
+The category of elements of an exterior product is a product.
+The globe is aspheric and its boundary consists of two points.
+By Proposition~\ref{prop:vi4-elements}(a) we therefore have a homotopy
+pushout, with one end of each cylinder collapsed to its own vertex.
+The induction gives the comparison naturally for inclusions, using
+the barycentre as cone point in each simplex. In the finite case
+these are finite colimits of presheaves of finite presentation,
+since exterior products preserve colimits separately and take pairs
+of representables to representables.
+Here \(|K|\) arises from \(|K'|\) by attaching cones over the~\(|\partial\sigma|\).
+
+(c) Let \(\mathbf B^p\) be the closed unit ball of \(\R^p\). The maps \(u\mapsto(u,\mp\sqrt{1-|u|^2})\) from \(\mathbf B^p\) to \(\mathbf B^{p+1}\) and the maps \(\mathbf B^{p+1}\to\mathbf B^p\) that omit the last coordinate define a functor \(\mathsf d_p\mapsto\mathbf B^p\) on~\(\bigcirc\). By means of the products of these balls we obtain a realization \(Y\) of~\(X\). Its points are represented by pairs \((x,u)\) with \(x\in X(p_1,\dots,p_n)\) and \(u=(u_1,\dots,u_n)\), \(u_i\in\mathbf B^{p_i}\).
+Write \(A=\bigcirc^n\) and \(D(a)\) for the corresponding
+product of balls. The proper faces of a globe realize its two closed
+hemispheres with their common equator, recursively down to the
+two points of the boundary of an interval. Thus the boundary of
+a representable realizes the boundary of \(D(a)\), the union of
+the products having at least one boundary factor. There are no
+non-identity automorphisms. Realizing the pushouts of
+Lemma~\ref{lem:vi4-fin-skeleta}(a) therefore gives a CW structure on
+\(Y\), with one cell for each non-degenerate element.
+
+For the comparison take the homotopy colimit of the balls \(D(a)\)
+over \((a,x)\in A/X\). It maps to \(Y\) by the identifications
+defining realization, and to \(|A/X|\) by collapsing each contractible
+ball. The second map is an equivalence. The first is one for
+representables by the final object of \(A/a\). It follows for all
+presheaves by the same skeletal induction. Indeed the nerve of
+the category of elements takes these attaching squares to homotopy
+pushouts after realization by Proposition~\ref{prop:vi4-elements}(a).
+On the side of \(Y\) the boundary inclusions are cofibrations.
+At each step the boundaries have lower dimension and both sides
+pass to the union of the skeleta. This proves the claimed natural
+comparison.
+
+For \(p\ge1\) the ball \(\mathbf B^p\) has two vertices, the images of \(\mathbf B^0\). They are the points with the first coordinate \(-1\) and~\(1\). For any other point \(v=(t,w)\) of \(\mathbf B^p\), with the first coordinate \(t\), and for \(0\le s\le1\) let
+\[
+  c_s(v)=(t_s,\lambda w),\qquad t_s=(1-s)t-s,\qquad \lambda^2=\frac{1-t_s^2}{1-t^2},\quad\lambda\ge0.
+\]
+This homotopy moves all these points to the vertex with the coordinate \(-1\). It commutes with the maps that belong to the arrows of \(\bigcirc\), except those that factor through~\(\mathsf d_0\).
+In fact deleting a last coordinate while retaining the
+first commutes with the formula. When one appends a hemisphere
+coordinate, its square after the deformation is
+\(1-t_s^2-\lambda^2|w|^2=\lambda^2(1-t^2-|w|^2)\),
+with the same choice of sign.
+
+Let \(Y_i\subset Y\) be the subcomplex of the points that have a representative \((x,u)\) with \(p_i=0\). If a point does not belong to \(Y_i\), then for all its representatives \((x,u)\) one has \(p_i\ge1\), and \(u_i\) is not a vertex. So for a set \(I\) of indices we can apply \(c_s\) to all components \(u_i\) with \(i\in I\). This gives a homotopy in \(Y\) that starts with the inclusion of the complement of \(\bigcup_{i\in I}Y_i\).
+
+Put \(F_{-1}=\varnothing\). Let \(F_k\) be the set of the points that lie outside of at most \(k\) of the~\(Y_i\). We have \(F_n=Y\), the \(F_k\) are subcomplexes, and \(F_0\) is the discrete set of the vertices of~\(Y\). The difference \(F_k\setminus F_{k-1}\) is the disjoint union of its open subsets \(V_I\), for the sets \(I\) with \(k\) elements; here \(V_I\) consists of the points that lie outside of \(Y_i\) exactly for \(i\in I\). Such a point is represented by a pair \((x,u)\) with \(x\) non-degenerate and the point in the interior of its cell, and then \(p_i=0\) for all \(i\notin I\), because \(\mathsf d_0\) has no subobject except itself. So the homotopy just described moves \(V_I\) into~\(F_0\). As \(F_k\) is a subcomplex, there are an open neighborhood \(N\) of \(F_k\) and a homotopy in \(Y\) from the inclusion of \(N\) to a retraction \(r\colon N\to F_k\). The set \(W_k=r^{-1}(F_k\setminus F_{k-1})\) is open and contains \(F_k\setminus F_{k-1}\), and it can be deformed in \(Y\) into~\(F_0\). The sets \(W_0,\dots,W_n\) cover~\(Y\).
+On each component one can move the vertices to a
+single point along chosen paths, since the vertex set is discrete.
+Pulling the open cover back along a homotopy equivalence and using
+a homotopy inverse gives the same bound on any CW model.
+
+A cohomology class of positive degree is zero on each \(W_k\), because its restriction factors through the cohomology of a discrete set. So a product of \(n+1\) such classes comes from \(H^*(Y,W_0\cup\cdots\cup W_n;k)=0\).
+\end{proof}
+
+\sourcecredit{Scans~128--129 \cite{GrothCote134-5}. We did not find (b) and~(c) in the literature. The argument in~(c) by deformation in the balls is due to Claude Opus~5.6 (Anthropic, effort max). For the subdivision of a simplicial complex into cubes that is used in~(a) see also Section~\ref{subsec:vi5-regular-families-test}.}
+
+\begin{correction}\label{corr:vi4-fin-hemispheres-fp}
+On scan~129 the category of hemispheres and its products with itself have to be excepted. None of the categories \(\bigcirc^n\) gives all finite homotopy types.
+\end{correction}
+
+It follows that \(\bigcirc^n\) is not a weak test category. For \(n=1\) Theorem~\ref{thm:vi4-hemispheres} gives more: all components are wedges of spheres. For \(n\ge2\) we do not know which homotopy types occur. Each suspension of a connected complex satisfies the bound for \(n=1\), by its cover by two open cones. Already for \(n=1\)
+the bound on Lusternik--Schnirelmann category does not suffice. The suspension of
+\(\mathbf{RP}^2\) has
+\(\widetilde H_2=\mathbf Z/2\), impossible for a wedge of spheres.
+
+\subsection*{Canonical triangulations}
+
+On scan~127 Grothendieck asks about a natural piecewise linear
+structure and suggests subdividing twice. For a simplicial set \(X\) there is a canonical
+ordered complex, but we have to choose a homeomorphism of its
+realization with \(|X|\).
+
+Write \(\operatorname{Sd}\) for Kan subdivision and \(B\) for the
+Barratt nerve, the nerve of the non-degenerate simplices ordered
+by the face relation. Take \(B(\operatorname{Sd}X)\).
+By Fritsch and Puppe, \(|\operatorname{Sd}X|\) is homeomorphic
+to \(|X|\) \cite{FritschPuppe1967},
+\cite[Corollary~4.6.5]{FritschPiccinini1990},
+\cite[Theorem~2.3.1]{WaldhausenJahrenRognes2013}.
+The simplicial set \(\operatorname{Sd}X\) is regular and its
+realization is a regular CW complex
+\cite[Propositions~4.6.10 and~4.6.11]{FritschPiccinini1990}.
+Coning the triangulated boundary of each closed cell to an interior
+point gives the order complex of the cells
+\cite[Appendix, p.~535]{Hatcher2002}. This proves the assertion.
+For \(X\) of finite presentation the complex is finite, so this
+gives a compact polyhedron. Waldhausen, Jahren and Rognes also give
+a natural simple map \(B(\operatorname{Sd}X)\to X\) in this finite
+case \cite[Theorem~2.5.2]{WaldhausenJahrenRognes2013}.
+
+Here is the precise relation to the proposed double subdivision.
+If \(X=\Delta^2/\Delta^{\{0,1\}}\) is obtained by collapsing one edge,
+\(\operatorname{Sd}^2 X\) itself still has a non-degenerate triangle
+with two equal vertices. Indeed, take the flag
+\(\{0\}\subset\{0,1\}\subset\{0,1,2\}\) and in its subdivision
+take the flag of its three non-empty initial segments. The first
+two vertices lie in the subdivided edge. Subdivision preserves the
+quotient, and the triangle lies outside that edge.
+
+By Fjellbo's theorem \cite[Theorem~1.3]{Fjellbo2020},
+the map
+\[
+  \operatorname{Sd}^2 X\longrightarrow B(\operatorname{Sd}X)
+\]
+is universal for maps to non-singular simplicial sets, those in
+which each non-degenerate simplex has distinct vertices. We give
+the argument in terms of flags, using the union of faces as in
+\cite[Proposition~9.2 and \S10]{Fjellbo2020}.
+
+Put \(Z=\operatorname{Sd}X\). A simplex of \(\operatorname{Sd}Z\)
+is represented by a weakly increasing flag of non-empty subsets
+of the vertices of a standard simplex mapping to \(Z\). Its image
+in \(BZ\) lists the non-degenerate parts of the indicated faces.
+One can always work in the last of these non-degenerate simplices.
+Restrict to the largest subset and apply the surjection onto
+the non-degenerate part, taking direct images of the subsets.
+Conversely every chain lifts to a flag there by choosing faces
+successively from the largest down, repeating a subset for a repetition.
+
+For two such flags giving the same chain, the termwise unions
+also give that chain. To see this at one position, restrict to the
+union and pass to its non-degenerate part \(z\). The two subsets
+now cover the vertices of the standard simplex of \(z\).
+At least one contains its last vertex. By regularity of \(Z\)
+the faces of \(z\) containing that vertex are non-degenerate,
+mutually distinct and outside the face opposite that vertex.
+Thus both subsets must have the same image, necessarily the whole
+vertex set. This proves the assertion about unions.
+
+Enlarge one flag to the union one term at a time, starting with
+the largest. At each step insert the enlarged term immediately
+after the old one. The two consecutive vertices of this longer
+flag agree in \(\operatorname{Sd}Z\), since they have the same
+non-degenerate part. In a non-singular target the image simplex
+is degenerate at that position, so deleting either term gives
+the same image. Both flags therefore have the same image.
+This proves the universal property by degreewise surjectivity.
+
+Even on standard simplices no choice of the homeomorphisms can
+be natural \cite[Remark~2.2.5]{WaldhausenJahrenRognes2013}.
+The two degeneracies \(\Delta^2\to\Delta^1\) jointly embed the
+realized triangle into the square. After subdivision each map sends both the long edge and the whole triangle, regarded as
+vertices, to the whole interval. The same holds on taking their
+singletons in the second subdivision, which on standard simplices
+agrees with \(B\operatorname{Sd}\).
+
+Nor can one require all realization maps to be piecewise linear
+with the usual structure on standard simplices. In the edge
+quotient above a subdivision making the quotient map linear on
+each triangle would have a triangle with one side collapsed.
+Its interior could not map injectively, whereas the quotient
+map is injective off the collapsed edge.
+
+\section{No finite category is a test category}\label{sec:vi4-fin-no-finite-test}
+
+\begin{theorem}\label{thm:vi4-fin-bounded-slice-obstruction}
+Let \(A\) be a non-empty small category and \(D\) a natural number such that no category \(A/a\) has more than \(D\) objects. Then \(A\) is not a weak test category. More generally let \(\underline W\) be a weak basic localizer (Definition~\ref{def:vi4-bl-localizer}) such that the set \(P\) of the non-empty proper subsets of \(\{0,\dots,D\}\), ordered by inclusion, is not \(\underline W\)-aspheric. Then \(A\) is not a weak \(\underline W\)-test category.
+\end{theorem}
+
+The realization of \(P\) is the boundary of a simplex of dimension \(D\), a sphere of dimension \(D-1\).
+
+\begin{proof}
+For a subset \(S\) of \(E=\{0,\dots,D\}\) let \(c(S)\) be the category with the elements of \(S\) as objects and with exactly one arrow between any two of them. Let \(F_S\) be the presheaf \(i_A^*(c(S))\) on~\(A\). An element of \(F_S(a)\) is a functor \(A/a\to c(S)\), and this is the same as a map \(\varphi\) from the set of the objects of \(A/a\) to~\(S\).
+
+Suppose that \(A\) is a weak \(\underline W\)-test category. For \(S\ne\varnothing\) the category \(c(S)\) has a final object, so \(A/F_S\) is \(\underline W\)-aspheric. Let \((a,\varphi)\) be an object of \(A/F_E\). The category \(A/a\) has at least one and at most \(D\) objects, and \(E\) has \(D+1\) elements. So the image of \(\varphi\) is an element of~\(P\). For an arrow \((b,\psi)\to(a,\varphi)\) the map \(\psi\) is the composite of \(\varphi\) and a map, and its image is contained in the image of~\(\varphi\). So we have a functor \(A/F_E\to P\). Its category over \(S\in P\) is \(A/F_S\). As these categories are \(\underline W\)-aspheric, the functor belongs to~\(\underline W\). But \(A/F_E\) is \(\underline W\)-aspheric too. So \(P\) is \(\underline W\)-aspheric, against the hypothesis.
+\end{proof}
+
+\begin{corollary}\label{cor:vi4-fin-no-finite-test}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item A finite category is not a weak test category, and if it is not empty it is not a local test category. A monoid that is a weak test category is infinite.
+\item Let \(A\) be a non-empty finite category such that at most \(D\) arrows have the same target. Then \(A\) is not a weak \(W_n\)-test category for \(n\ge D-1\), and not a weak \(W^2_k\)-test category for any ring \(k\ne0\), where \(W^2_k\) is the class of the functors that induce isomorphisms in homology with coefficients in~\(k\).
+\end{enumerate}
+\end{corollary}
+
+\sourcecredit{The assertion on monoids answers one of the questions of \cite[Remark~5.16]{CarcaciaCampos2026}. We did not find the theorem in the literature.}
+
+\begin{proof}
+The empty category is not aspheric. For a non-empty finite category we apply the theorem to \(A\) and to the categories \(A/a\). A sphere of dimension \(D-1\) is not \(W_n\)-aspheric for \(n\ge D-1\), and its homology is not that of a point.
+\end{proof}
+
+A finite category can very well be a test category for truncated homotopy types. The category \(\Delta_{\le n}\), with \(n\ge1\), is a strict \(W_{n-1}\)-test category (Proposition~\ref{prop:vi4-bl-truncated}). And a single homotopy type often has a finite model. Every finite homotopy type is the type of a finite ordered set, for instance of the set of the simplices of a triangulation.
+For a single connected finite CW type, a finite monoid
+suffices exactly when the type is simply connected
+\cite[Corollary~1.4(a)]{FinMonBounded2611},
+\cite[Corollary~23.5]{TomeVIB}. The projective plane shows why a finite
+fundamental group alone does not suffice.
+
+Fiedorowicz proposed the simply connected case
+\cite[p.~323]{Fiedorowicz1984}. Ben-Bassat proves that the monoid
+can even be chosen aperiodic
+\cite[Theorems~B and~C, Lemma~5.4]{BenBassat2026}.
+After collapsing a maximal tree one trades the remaining \(1\)-cells
+for \(3\)-cells, using simple connectivity. Now every attaching
+sphere is connected. This is the hypothesis needed in Theorem~B
+to realize the homotopy cofiber of each attaching map by another
+finite aperiodic monoid, starting with the trivial monoid.
+
+For necessity we give the finite-dimensional argument of GPT-6 Astra
+(OpenAI, ChatGPT Pro mode) recorded in
+\cite[Remark~2.3(a), Lemmas~3.1--3.2 and \S6]{FinMonBounded2611}.
+The same paper gives Claude Fable~5.2's stronger obstruction using
+bounded homology. Let \(M\) be finite. The edges and triangles of
+its nerve present \(\pi_1(BM)\) by the elements and multiplication
+table of \(M\), the description of McDuff
+\cite[Lemma~1]{McDuff1979} used in
+\cite[Lemma~3.1(a)]{FinMonBounded2611}. Choose an idempotent
+\(e\) in a minimal non-empty two-sided ideal, by taking a sufficiently
+large power divisible by the eventual period. Then \(H=eMe\) is
+a group. Indeed, for \(x\in H\) minimality gives \(e=axb\), hence
+\(e=(eae)x(ebe)\). In a finite monoid a product can be invertible
+only if every factor is invertible, since a one-sided inverse makes the
+corresponding translation a bijection.
+
+The unit of \(H\) is \(e\). To obtain the map from \(BH\), take
+the category of idempotents of \(M\), whose arrows \(f\to g\)
+are the elements of \(gMf\) \cite[p.~2]{BenBassat2026}.
+The full subcategory at \(1\) induces a homotopy equivalence,
+since every object is a retract of \(1\) and its comma category
+is therefore a retract of the contractible one over \(1\).
+The inclusion at \(e\) now gives a map \(BH\to BM\) up to homotopy.
+Changing base point along the retraction identifies the image of
+\(eme\) with the class of \(m\), since the class of \(e\) is trivial.
+Thus the induced homomorphism is surjective. If \(BM\) has a
+finite-dimensional CW model, this homomorphism is also trivial
+by Miller's theorem for maps from the classifying space of a torsion
+group \cite[Theorem~B and Theorem~10.1]{SullivanMiller1984}
+(see also \cite{SullivanMiller1985Correction}).
+
+\section{A finitely presented test monoid}\label{sec:vi4-fin-fp-monoid}
+
+We regard a monoid as a category with one object. Presheaves on it are sets with an action from the right. In Example~\ref{ex:vi4-monoid} there are monoids that are strict test categories. Carcac\'ia-Campos asks whether such a monoid can be finitely generated or even finitely presented \cite[Remark~5.16]{CarcaciaCampos2026}. The answer is yes. The monoid was studied before for other reasons.
+
+Let \(M\) be a monoid with two elements \(p\) and \(q\) such that \(m\mapsto(pm,qm)\) is a bijection from \(M\) onto \(M\times M\). Such monoids are known as \emph{cartesian monoids}; for their history see \cite{Statman2021}. The bijection is compatible with the action from the right, so the product of the representable presheaf with itself is representable, and \(M\) is totally aspheric. By Corollary~\ref{cor:vi4-strict-criterion} it is a strict test category if and only if there are elements \(f\) and \(g\) with \(fk\ne gk\) for all \(k\in M\).
+
+A \emph{J\'onsson--Tarski algebra} is a set \(C\) with two maps \(p,q\colon C\to C\) such that \((p,q)\colon C\to C\times C\) is bijective. It is an algebraic structure with two unary operations \(p,q\) and one binary operation, the inverse of~\((p,q)\). Let \(F\) be the free J\'onsson--Tarski algebra with one generator~\(x\). Its elements are terms in \(x\), and we obtain a monoid \(M\) with the underlying set \(F\) if we define \(s\cdot t\) to be the term \(s\) in which \(x\) is replaced by~\(t\). This is the opposite of the monoid of the endomorphisms of~\(F\). The bijection \((p,q)\colon F\to F\times F\) is the map \(m\mapsto(p(x)\cdot m,q(x)\cdot m)\). So \(M\) is a cartesian monoid. It is the free one: for every cartesian monoid \(M'\) the homomorphism of J\'onsson--Tarski algebras \(F\to M'\) that maps \(x\) to \(1\) is the only homomorphism of cartesian monoids.
+
+\begin{theorem}\label{thm:vi4-fin-fp-test-monoid}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item The free cartesian monoid \(M\) is a strict test category.
+\item The monoid \(M\) has a finite presentation. It is generated by four elements, with \(82\) relations.
+\end{enumerate}
+\end{theorem}
+
+\sourcecredit{For~(b) we use de Witt and Elliott \cite[Theorems~1.1--1.2, Definition~6.5 and Lemmas~6.6--6.8]{deWittElliott2026}. They credit Thompson's original one-dimensional proof, brought to their attention by Matt Brin. The count of \(82\) relations and the four generators are in their preprint \cite[arXiv version, Theorem~6.11 and Corollary~6.12]{deWittElliott2026}. We derive the relations from the general construction below, distinguishing two of its rules. The opposite monoid was considered by Thompson and by Birget \cite{Birget2009} as an enlargement of Thompson's group~\(V\). See also \cite{Statman1997}.}
+
+\begin{proof}
+(a) We show that \(p(x)\cdot k\ne k\) for all \(k\in M\), so that we can take \(f=p(x)\) and \(g=1\). This means that the map \(p\colon F\to F\) has no fixed point. Let \(C\) be the set of the sequences \((c_0,c_1,c_2,\dots)\) of zeros and ones, with
+\[
+  p(c)=(1-c_0,c_2,c_4,\dots),\qquad q(c)=(c_1,c_3,c_5,\dots).
+\]
+Then \((p,q)\) is bijective, so \(C\) is a J\'onsson--Tarski algebra, and \(p(c)\ne c\) for all \(c\) because of the first component. There is a homomorphism \(F\to C\). It would map a fixed point of \(p\) in \(F\) to a fixed point in~\(C\).
+
+(b) To keep track of the order of composition, perform operations on the right, from left to right, as in de Witt and Elliott. Thus first applying \(s\) and then \(t\) gives \(t(s(x))\). We present \(M^{\op}\) and at the end reverse every word.
+
+Write \((a,b)\) for pairing. A term can be written as a binary tree of pairs with a projection at each leaf, since a projection of a pair reduces immediately. Write \(\pi_0=p,\ \pi_1=q\) and \(\pi_w=\pi_{i_1}\cdots\pi_{i_m}\) for the path \(w=i_1\cdots i_m\), with \(\pi_{\varnothing}=1\). Splitting a leaf labeled \(\pi_w\) into the two leaves \(\pi_{w0},\pi_{w1}\) does not change the term. In particular any two terms can be compared on the same full tree.
+
+Here is a faithful model. Take all functions from the infinite binary sequences to \(\{0,1\}\), and let \(a\pi_i\) be the function \(\xi\mapsto a(i\xi)\). Distinct projection words act differently, since for \(w\ne w'\) some tail \(\xi\) gives \(w\xi\ne w'\xi\). Equality in this model therefore forces identical labels on a common refinement. A term with label \(\pi_z\) at leaf \(w\) acts by reading at \(z\xi\) the value to put at \(w\xi\). Such an operation is invertible exactly when the cylinders of the input prefixes \(z\) partition the sequence space without repetitions. Indeed a missing cylinder loses information, overlapping cylinders force equalities between output values, and a partition gives the inverse by exchanging the two trees. Thus the group of units is Thompson's \(V\).
+
+Use two units \(u,v\) whose output prefixes read the input prefixes according to
+\[
+ u\colon (00\ 01)(10\ 110\ 111),\qquad v\colon (01\ 10\ 11),
+\]
+with \(00\) fixed for \(v\). This is the choice of Bleak and Quick \cite[Theorem~1.2 and proof of Corollary~5.2, pp.~1406--1407 and~1433--1434]{BleakQuick2017}, up to taking inverses. We verify generation directly to specify the convention. Work for a moment on prefixes, applying the indicated permutations in the order written. The swap \(u^3=(00\ 01)\) and the cycle \(v\) are the first two generators of their Theorem~1.2. The two strings
+\[
+  vuv u^3,\qquad vu^2vu v^{-1}
+\]
+send the pair of prefixes \((00,01)\) respectively to \((10,000)\) and \((11,001)\), preserving the tails. Conjugating the swap gives two swaps whose product is \((1\ 00)\), the third generator. Passing from permutations to the operations that read the indicated prefixes reverses composition and preserves generation. Since \(u^6=v^3=1\), positive words suffice.
+
+Add \(\pi_0\) and duplication \(U\colon a\mapsto(a,a)\). These four operations generate all terms. Indeed, by iterating \(U\) make more copies of the input than there are leaves in the desired tree. In a separate copy for each leaf expose the required projection by splitting along its path. A unit sends these selected pieces to the leaves of the desired tree under the left branch, and the unused pieces to a tree under the right branch. Apply \(\pi_0\).
+
+We give the relations in the notation of \cite[Definition~6.5(8)]{deWittElliott2026}. Take words in \(u,v\) for the interchange \(s\colon(a,b)\mapsto(b,a)\) and for \(r\colon((a,b),c)\mapsto(a,(b,c))\). Use \(s\pi_0\) for \(\pi_1\). For each generator \(x\) choose a word \(D(x)\) acting by \((a,b)\mapsto(a,bx)\). Extend \(D\) by substitution on words. These choices require no new generators. For instance one can take the shortest suitable word, breaking ties lexicographically in \(u,v,\pi_0,U\), using the tree test above and restricting to \(u,v\) for units. Put \(D_1(x)=D(x)\), \(D_0(x)=s^{-1}D(x)s\), using the order relations to write inverse words.
+
+Take the following \(41\) equations, with \(x,y\) ranging independently over the four generators, and also the image of every equation under \(D\).
+\[
+ u^6=1,\qquad v^3=1,\qquad D^2(x)=r^{-1}D(x)r.
+\]
+\[
+ x=U D_0(x\pi_0)D_1(x\pi_1),\qquad xU=U D_0(x)D_1(x).
+\]
+\[
+ D_0(x)D_1(y)=D_1(y)D_0(x),\qquad U\pi_0=U\pi_1=1.
+\]
+Finally take \(x\pi_w=\pi_z\) for \(x=u,v\) and each output leaf \(w\) reading \(z\) in its displayed permutation, including the fixed leaf. The total before applying \(D\) is
+\[
+ 2+4+4+4+16+2+5+4=41.
+\]
+All these equations hold on pairs. For example, \(r^{-1}D(x)r\) acts on the last entry of \((a,(b,c))\). The two equations with left sides \(x\) and \(xU\) respectively reassemble the two components of one result and produce two copies of that result. This distinction matters in using the preprint. The right side in Theorem~6.11(7) there repeats the projections of~(5) in the same order. Taken together those right sides would give \(x=xU\), hence \(U=1\) for a unit \(x\). The duplication rule here uses \(x\) on each branch, as in Definition~6.5(8)(d) of the article. Its image under \(D\) and the reversed words are to be read with the same convention.
+
+We check that the relations suffice, following \cite[Lemmas~6.6--6.8]{deWittElliott2026}. In the presented monoid \(D\) respects the first \(41\) relations by construction. It respects their images because on every word \(w\) one has \(D^2(w)=r^{-1}D(w)r\), by cancellation of the intervening inverse words. Thus \(D_0,D_1\) induce endomorphisms and their images commute with each other. In particular the duplication rule holds for every word, by induction on its length. Applying the reassembly rule to the last letter and then moving \(U\) left by the duplication rule gives
+\[
+ w=U D_0(w\pi_0)D_1(w\pi_1)
+\]
+for every nonempty word. For the empty word use \(u^6=1\).
+
+For every sufficiently long path \(a\), the relations reduce \(w\pi_a\) to a projection word. Work from the last letter of \(w\) backwards. Each unit letter reads at most three initial bits and replaces that prefix, \(U\) removes one bit, and \(\pi_0\) prepends a bit. Thus a path of length three times the word length suffices. If two words act alike, at any common sufficient depth they reduce along each path to the same projection, by faithfulness of the projection test. Reassembly at each fork from that depth back to the root proves equality in the presented monoid. This proves~(b) on reversing the words.
+\end{proof}
+\sourcecredit{Codex (OpenAI GPT-6.3 Astra, Ultra) supplied this specialization of the proof and the distinction between the two substitution rules.}
+
+So the sets with an action of this monoid are models for all homotopy types: a set with four operators that satisfy \(82\) equations. Two of the four operators generate the group of the invertible elements, which is Thompson's group~\(V\).
+
+\section{Boundary operations}\label{sec:vi4-fin-boundary}
+
+Now to the computation of homology (scans~129--132). Grothendieck wants to describe in general what one does for simplicial and cubical sets. To every object \(a\) of \(A\) he attaches a finite ordered set \(i(a)\) with a largest element \(e(a)\), functorially in~\(a\), such that the realization of \(i(a)^*=i(a)\setminus\{e(a)\}\) is a sphere. If its dimension is \(n-1\), then \(a\) has the dimension~\(n\). For \(x\in i(a)\) the elements \(\le x\) are to form the ordered set of an object \(a_x\), with an arrow \(\partial_x\colon a_x\to a\). So \(i(a)\) plays the role of the ordered set of the cells of an \(n\)-ball. He chooses an orientation of each of these balls. By the rule of Stokes one obtains a sign \(\varepsilon_a(x)\) for every \(x\) of codimension~\(1\). For a contravariant functor \(K\) from \(A\) to abelian groups he forms
+\begin{equation}\label{eq:vi4-fin-unnormalized}
+  K_n=\bigoplus_{\dim a=n}K(a),\qquad
+  \partial(y)=\sum_{\dim x=n-1}\varepsilon_a(x)\,\partial_x^*(y)\quad\text{for }y\in K(a),
+\end{equation}
+and he asks for conditions under which this computes the homology of \(|A/X|\) if \(K(a)\) is the free abelian group \(\Z[X(a)]\) for a presheaf~\(X\).
+
+\begin{correction}\label{corr:vi4-fin-unnormalized-chains}
+For the cubes and the hemispheres \eqref{eq:vi4-fin-unnormalized} does not give the homology, not even for the final presheaf. In this case \(K_n=\Z\) for all \(n\ge0\), and the differential is zero, because opposite faces have opposite signs. So all homology groups are \(\Z\), although \(|A|\) is contractible.
+\end{correction}
+
+One has to divide by the degenerate elements, as Serre did for the cubical singular chains of a space \cite[Chapitre~II, n\textsuperscript{o}~1, p.~440]{Serre1951}. For simplicial sets it makes no difference.
+
+Let \(A\) be an Eilenberg--Zilber category. It is natural to take for \(i(a)\) the ordered set of the subobjects of~\(a\). By Lemma~\ref{lem:vi4-fin-skeleta}(b) \(|i(a)^*|\) has the homotopy type of \(|A/\partial h_a|\). So his condition says that \(\partial h_a\) has the homotopy type of a sphere of dimension \(\dim a-1\). We shall need only the homology of the sphere. Then the group
+\[
+  \operatorname{or}_a=H_n(|A/h_a|,|A/\partial h_a|),\qquad n=\dim a,
+\]
+is isomorphic to \(\Z\), and an orientation is a generator \(\mu_a\) of this group.
+
+Suppose first that there are no automorphisms except the identities. We choose one object in each isomorphism class and consider only these objects; this does not change the presheaves on~\(A\). By Lemma~\ref{lem:vi4-fin-skeleta}(a) the elements \(m_*\mu_b\), where \(m\colon b\to a\) runs through the monomorphisms with \(\dim b=n-1\), form a basis of the homology in degree \(n-1\) of \(\partial h_a\) relative to~\(\sk_{n-2}h_a\). So the boundary of \(\mu_a\) can be written as
+\begin{equation}\label{eq:vi4-fin-stokes}
+  \partial\mu_a=\sum_m\varepsilon_a(m)\,m_*\mu_b
+\end{equation}
+with integers \(\varepsilon_a(m)\). If the subobjects of \(a\) are the cells of a regular cell decomposition of a ball, they are the signs of the rule of Stokes. For a presheaf \(X\) let \(C_n(X)\) be the quotient of \(\bigoplus_{\dim a=n}\Z[X(a)]\) by the subgroup that the degenerate elements generate, and let \([x]\) be the class of \(x\in X(a)\).
+
+\begin{theorem}\label{thm:vi4-fin-cellular-boundary}
+Let \(A\) be an Eilenberg--Zilber category without automorphisms except the identities, such that \(|A/\partial h_a|\) has the homology of a sphere of dimension \(\dim a-1\) for every object~\(a\). For every presheaf \(X\) on \(A\) the formula
+\[
+  d[x]=\sum_m\varepsilon_a(m)\,[m^*x]\qquad(x\in X(a))
+\]
+defines a differential on \(C_*(X)\), and there is a natural isomorphism \(H_*(C_*(X))\cong H_*(|A/X|,\Z)\).
+\end{theorem}
+
+\begin{proof}
+Let \(E_n(X)=H_n(|A/\sk_nX|,|A/\sk_{n-1}X|)\). By Lemma~\ref{lem:vi4-fin-skeleta}(a) and excision the relative homology of these spaces is the sum of the groups \(H_*(|A/h_a|,|A/\partial h_a|)\) over the non-degenerate elements \(x\in X(a)\) with \(\dim a=n\). It vanishes in the degrees different from \(n\), and the elements \(x_*\mu_a\) form a basis of \(E_n(X)\). So \(E_*(X)\) is a complex with the homology of \(|A/X|\), as for CW complexes. If \(x\in X(a)\) is degenerate, the morphism \(x\colon h_a\to X\) factors through a presheaf \(h_b\) with \(\dim b<n\), and \(x_*\mu_a=0\) in \(E_n(X)\). Hence \([x]\mapsto x_*\mu_a\) is an isomorphism from \(C_n(X)\) to \(E_n(X)\). In \(E_*(h_a)\) the differential of \(\mu_a\) is given by~\eqref{eq:vi4-fin-stokes}. If we apply \(x_*\), we obtain the formula for~\(d[x]\).
+\end{proof}
+
+\sourcecredit{For categories without degeneracies compare Theorem~\ref{thm:vi4-ab-cellular-integrator}(a). For cubical sets with both connections Barcelo, Greene, Jarrah and Welker show that after ordinary normalization the subcomplex generated by connections is acyclic \cite[Theorem~3.8 and Corollaries~3.9--3.10, arXiv:1812.07600v1]{BarceloEtAl2021}.}
+
+For the single maximum connection of Example~\ref{ex:vi4-fin-beyond-trinity}
+one can see the comparison directly. First divide out only the ordinary
+degeneracies and filter by the dimension \(m\) of the non-degenerate
+element in the Eilenberg--Zilber expression. Taking faces cannot raise
+\(m\). Over one such element the generators in the associated graded
+group are ordered blocks of lengths \(r_1,\ldots,r_m\ge1\) on the
+input variables, taking the maximum on each block. An unused variable
+would give an ordinary degeneracy. A face on a singleton block lowers
+the filtration. In a longer block a face at one leaves an unused
+variable, and the faces at zero all shorten the block in the same way.
+Their alternating sum vanishes for even length and has coefficient
+\(\pm1\) for odd length. Thus, with the usual product orientations,
+the graded complex here is the tensor product of \(m\) copies of the
+complex with one generator in each positive degree and differential
+a unit from every odd degree \(\ge3\), zero otherwise. It retracts
+onto the singleton blocks by cancelling these pairs. For \(m=0\) the
+empty product is \(\Z\) in degree zero. The quotient by connections
+is exactly this projection on the associated graded. The comparison
+follows by induction on the filtration and passage to the union.
+
+Grothendieck also asks for twisted coefficients
+\cite[scan~131, typescript p.~317, after~(9)]{GrothCote134-5}.
+For a local system \(L\) of abelian groups on \(A/X\), written
+covariantly, the same proof gives the homology with coefficients in \(L\)
+from \(\bigoplus_x L(x)\) in degree \(n\), over the non-degenerate
+elements of dimension~\(n\). On \(A/h_a\) the arrows to the terminal
+object identify the pulled-back system with the constant system of
+value \(L(x)\). The relative integral homology is free and concentrated
+in degree \(n\), so the coefficient formula follows by the universal
+coefficient theorem and excision. In the summand for \(x\), send
+\(u\in L(x)\) along each face \(m\) to
+\(\varepsilon_a(m)L(m)^{-1}u\in L(m^*x)\), omitting degenerate faces.
+Here \(m\) denotes the arrow from \(m^*x\) to \(x\) in \(A/X\).
+The filtrations used in both proofs exhaust the nerve, since every
+simplex uses only finitely many objects. The relative vanishing makes
+homology in degree \(j\) stable from the \((j+1)\)-skeleton on.
+
+For cohomology take the product of the same \(L(x)\) in degree \(n\).
+In the component at a non-degenerate \(x\) of dimension \(n+1\) put
+\[
+  (\delta c)_x=\sum_m\varepsilon_a(m)L(m)c_{m^*x},
+\]
+again putting zero on degenerate faces. Indeed the relative cohomology
+groups on each skeleton are products by excision, concentrated in the
+cell dimension by the same coefficient argument. Restricting to a
+characteristic cell identifies its coboundary formula with evaluation
+on~\eqref{eq:vi4-fin-stokes}, with transport now towards \(x\).
+This proves the assertion on every finite stage of the filtration.
+The whole cochain complex is the inverse limit of the cochains on
+these stages, with surjective restriction maps in each degree. To see
+why no extra term occurs, take the difference of the identity and
+the restriction shift on their product. It is surjective by successive
+lifting and its kernel is the limit. On cohomology the same difference
+is surjective by eventual stability in each degree, so the exact
+sequence identifies cohomology with the inverse limit as well.
+
+\subsection*{Symmetries}
+
+On scan~132 he adds a condition that he had forgotten: the orientations have to be stable under isomorphisms, because otherwise the differential is not defined. This would exclude every object with an automorphism that reverses the orientation, for instance a segment that can be turned around. One can avoid this by keeping both orientations. Let \(A\) be an Eilenberg--Zilber category such that all groups \(\Aut(a)\) are finite and \(|A/\partial h_a|\) has the homology of a sphere of dimension \(\dim a-1\). The group \(\Aut(a)\) acts on \(\operatorname{or}_a\) by signs. Let \(C_n(X)\) now be the sum, over representatives \(a\) of the isomorphism classes of objects of dimension~\(n\), of the coinvariants of \(\Aut(a)\) in the tensor product of \(\operatorname{or}_a\) with the quotient of \(\Z[X(a)]\) by the degenerate elements. In these groups \([g^*x]\otimes\mu=[x]\otimes g_*\mu\) for \(g\in\Aut(a)\). For \(\mu\in\operatorname{or}_a\) write \(\partial\mu=\sum m_*\mu_m\), where \(m\) runs through representatives of the subobjects of codimension~\(1\).
+
+\begin{proposition}\label{prop:vi4-fin-orientations}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \(d([x]\otimes\mu)=\sum_m[m^*x]\otimes\mu_m\) defines a differential on \(C_*(X)\).
+\item There is a natural isomorphism \(H_*(C_*(X))\otimes\Q\cong H_*(|A/X|,\Q)\).
+\item If no non-degenerate element \(x\) of \(X\) is fixed by an automorphism different from the identity, there is a natural isomorphism \(H_*(C_*(X))\cong H_*(|A/X|,\Z)\).
+\item Without this hypothesis \textup{(c)} is not true in general.
+\end{enumerate}
+\end{proposition}
+
+\sourcecredit{For non-empty finite sets these are oriented chains.
+For the question in Godement's book \cite{Godement1958} see the account
+by Greene, Welker and Wille of the third edition (1973), p.~59
+\cite[introduction and Section~2]{GreeneWelkerWille2025}. Their
+Theorems~2.2 and~2.4 (arXiv v1) compare chains with their quotient by
+signed symmetries for simplicial and cubical modules over a field of
+characteristic zero. They use projections homotopic to the identity.
+Their cubical category includes both connections and they divide out
+ordinary degeneracies first. Here the comparison in \textup{(b)} is
+with the category of elements and uses finite stabilizers. The
+example in \textup{(d)} is theirs \cite[Section~5.1]{GreeneWelkerWille2025}.}
+
+\begin{proof}
+Let \(E_*(X)\) be the complex of the last proof. We have natural homomorphisms \(C_n(X)\to E_n(X)\), \([x]\otimes\mu\mapsto x_*\mu\). For a non-degenerate element \(x\in X(a)\), \(\dim a=n\), let \(H_x\) be the group of the automorphisms that fix~\(x\). By Lemma~\ref{lem:vi4-fin-skeleta}(a) \(\sk_nX\) arises from \(\sk_{n-1}X\) by attaching the \(h_a/H_x\) along the \(\partial h_a/H_x\), for representatives \(x\) of the isomorphism classes. The contribution of \(x\) to \(C_n(X)\) is the group of the coinvariants of \(H_x\) in \(\operatorname{or}_a\). By~\eqref{eq:vi4-fin-quotients} its contribution to the relative homology of \(|A/\sk_nX|\) and \(|A/\sk_{n-1}X|\) with rational coefficients is the group of the coinvariants of \(H_x\) in \(H_*(|A/h_a|,|A/\partial h_a|)\otimes\Q\), which is \(\operatorname{or}_a\otimes\Q\) in degree~\(n\). So \(C_n(X)\otimes\Q\to E_n(X)\otimes\Q\) is bijective, and the homology of \(E_*(X)\otimes\Q\) is that of \(|A/X|\). If all \(H_x\) are trivial, this is true with integral coefficients.
+
+The non-degenerate elements of \(h_a\) are monomorphisms, which are not fixed by automorphisms. So \(C_*(h_a)=E_*(h_a)\) is a complex, with the differential in~(a). Since \(C_*\) commutes with colimits, (a) follows for all \(X\), and \(C_*(X)\to E_*(X)\) is a homomorphism of complexes. This gives (b) and~(c).
+
+(d) In the category of the non-empty finite sets the subobjects of a set with \(n+1\) elements are the faces of a simplex of dimension~\(n\). Let \(a=\{0,1\}\), and let \(X\) be the quotient of \(h_a\) by its group of automorphisms. Then \(C_n(X)=0\) for \(n\ge2\), and \(X\) in degree \(n\) consists of binary strings of length \(n+1\)
+modulo simultaneous complementation. This involution acts freely before
+passage to the quotient since the sets indexing the strings are
+non-empty. Thus \(|A/X|\simeq B(\Z/2)\) by
+Proposition~\ref{prop:vi4-fin-eg-counterexample}, so \(H_3(|A/X|,\Z)=\Z/2\).
+\end{proof}
+
+\subsection*{Other categories with boundary operations}
+
+On scan~131 of \cite[typescript pp.~317--318]{GrothCote134-5}
+Grothendieck asks how far one can go beyond the trinity and its finite
+products. On scan~132 he also considers full subcategories of finite
+ordered sets. Allowing all the order maps in that attempt fails
+to respect orientations. His broader question concerns test categories
+with boundary operations. He asks whether this property might characterize the trinity (scan~132). The following example gives a negative answer.
+
+\begin{example}\label{ex:vi4-fin-beyond-trinity}
+All three categories below satisfy the hypotheses of Theorem~\ref{thm:vi4-fin-cellular-boundary}. All are test categories. For the first two we also use strictness.
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item Take the ordinary cubes and adjoin just the maximum connection,
+with no symmetries, reversals or diagonals. The nonconstant outputs
+are maxima of disjoint non-empty blocks of the retained inputs in
+order \cite[Proposition~2.3]{Maltsiniotis2009}. The map to these outputs
+splits by choosing one input per block and setting the others to zero.
+Thus subobjects are the usual faces. See also
+\cite[Theorem~7.9]{Campion2023} for the Eilenberg--Zilber property.
+
+Here is the contraction used for strictness
+\cite[Lemma~4.1 and Propositions~4.2--4.3]{Maltsiniotis2009}.
+In the category of elements of a product of two representables take
+a pair of cube maps \((a,b)\) on the same variables, with at least
+one output in \(b\). Adjoin a first variable \(t\), replacing the
+first output \(b_0\) by \(\max(t,b_0)\) and leaving all others alone.
+This is functorial by adjoining the identity on \(t\) to each change
+of variables. The two insertions \(t=0,1\) give arrows into this
+functor from the identity and from the functor setting \(b_0=1\).
+Thus deleting the first output of \(b\) has a homotopy inverse on
+nerves given by inserting the constant one. Repeating leaves a
+representable. This gives total asphericity, and the interval with
+its two distinct endpoints gives the separating segment.
+\item Joyal's category \(\Theta\) and its subcategories \(\Theta_n\), \(n\ge1\). For the cells see \cite[Corollary~3.11 and Proposition~3.14]{Berger2007}, where a category is called \emph{cellular} if the subobjects of every object are the cells of a finite regular CW complex. These are strict test categories \cite[Examples~5.8 and~5.12]{CisinskiMaltsiniotis2011}.
+
+To see the section criterion above in Berger's wreath product
+description, a retraction of strings has a surjective ordinal map.
+Each jump carries a retraction of decorations. Indeed, an ordinal
+section chooses one vertex in every fibre. The string section has
+to split the decoration at each jump and can choose arbitrary maps
+into the decorations on the intervening constant steps. Such maps
+always exist in \(\Theta_{n-1}\), by way of the point. Thus every
+choice of vertices and of sections at the jumps occurs. This recovers
+the fibres and, inductively, the retractions on all decorations.
+The argument starts with the point in \(\Theta_0\). It passes to
+\(\Theta\) since any finite diagram is in some \(\Theta_n\) and the
+inclusions are full. A subobject of a string already in \(\Theta_n\)
+also lies there up to isomorphism. Indeed the ordinal map is injective
+and the components from each source decoration to the corresponding
+block of target decorations are jointly monic, by testing with points
+and strings of length one. Repeat this argument for each such family
+using joint injectivity on vertices. A family into points can be
+jointly monic only on a point.
+\item Take the atoms of Hadzihasanovic with the cartesian maps of
+Chanavat and Hadzihasanovic. Such a map of regular directed complexes
+admits cartesian lifts in the underlying face orders. Below each face
+\(u\), the faces mapping below or to a given \(v\le f(u)\) have a
+greatest member mapping to \(v\). In this example all references to
+\cite{ChanavatHadzihasanovic2026} are to \href{https://arxiv.org/abs/2407.06285v3}{arXiv:2407.06285v3}.
+
+By Propositions~1.5 and~1.17 a map factors as a collapse followed
+by an inclusion. Collapses split and are determined by their sections,
+so the criterion above applies. Every monomorphism is an inclusion
+up to isomorphism. Its image is the principal ideal of the image
+of the greatest face, by closedness. Conversely every principal
+ideal is an atom and its inclusion is cartesian. This is the subobject
+calculation in the proof of Proposition~3.12. The order complex is
+a PL ball with boundary the order complex of the proper faces
+\cite[Propositions~10.2.20 and~10.3.2 and Corollary~10.3.3]{Hadzihasanovic2024}.
+
+The test property follows from Proposition~3.9. The point is terminal.
+For the local assertion the exact cylinder of Proposition~3.6 is
+the Gray product \(I\otimes-\) with the directed interval. For instance,
+it takes the boundary of a representable into the cylinder as the
+union of the products with its proper faces. Intersections are accounted
+for by the common subfaces, since the underlying order of a Gray
+product is the product order. Together with preservation of colimits
+and the skeletal attachments this gives preservation of monomorphisms.
+The endpoints are disjoint by projection to \(I\), and projection
+back to the argument retracts each endpoint. The cylinder projection
+on any representable is a map between representables, hence a weak
+equivalence by their terminal objects in the categories of elements.
+This is the cylinder criterion of
+\cite[Corollaire~8.2.16]{Cisinski2006} for a regular skeletal category.
+\end{enumerate}
+
+The question about finite products can be decided on small faces.
+Take two directed paths of lengths two and three, with common endpoints
+and otherwise disjoint. They are round molecules with matching
+boundaries. Adjoin a two-cell between them
+\cite[Sections~3.2.5, 3.3.2 and 3.3.9--3.3.12]{Hadzihasanovic2024}.
+For an element \(x\) on this pentagonal atom write the edge restrictions
+in path order. Choosing the first path positively gives
+\[
+ \begin{array}{ccccc}
+ &&p&&\\
+ &\scriptstyle\nearrow\,e_1&&\scriptstyle e_2\,\searrow&\\
+ s&&&&t\\
+ &\scriptstyle\searrow\,f_1&&\scriptstyle f_3\,\nearrow&\\
+ &q&\xrightarrow{f_2}&r&
+ \end{array}
+ \qquad
+ d[x]=[e_1]+[e_2]-[f_1]-[f_2]-[f_3].
+\]
+Both paths have boundary \([t]-[s]\), with vertices understood as
+restrictions and degenerate edges counted as zero.
+
+Count strict steps in a longest chain of subobjects. This height and
+the number of maximal proper subobjects are invariant under equivalence.
+In a product, monicity is coordinatewise, as one sees by testing one
+factor at a time with identities in the others. Subobject orders are
+therefore products, and both counts add. In \(\Delta,\square,\bigcirc\)
+the height is the dimension. The subobjects are non-empty faces of
+a simplex, faces of a cube, or the globe itself with two faces in
+each smaller dimension, by the globular identities. Each interval
+has two vertices. In height two the possible numbers of maximal proper
+faces are thus three, four or two for a single positive dimension,
+and four for two intervals. The pentagon has five.
+
+Even among strict test categories example~\textup{(1)} lies outside
+all those products. It has just one isomorphism class in height one.
+A product of \(r\) factors has \(r\), so only one factor could work.
+The four edges of the square force that factor to be \(\square\).
+Yet the square has five maps to the interval in \textup{(1)},
+namely \(0,1,x,y,\max(x,y)\), and only the first four in \(\square\).
+
+Both arguments distinguish even the ordinary categories of presheaves
+before localization. In the indexing categories an idempotent \(mq\)
+with \(m\) monic and \(q\) split epic satisfies \(qm=1\), by cancellation.
+Thus idempotents split. The presheaves \(P\) for which
+\(\operatorname{Hom}(P,-)\) preserves all small colimits are exactly
+the retracts of representables. Indeed the identity of \(P\) factors
+through a term of its canonical colimit over elements, and conversely
+evaluation preserves colimits, as do its retracts. These objects
+therefore recover the indexing category up to equivalence.
+
+\emph{Where strictness enters.}
+Let \(i\colon\Delta\hookrightarrow A\) include the simplices in the
+category of atoms. Proposition~3.26 of
+\cite[p.~27 of arXiv v3]{ChanavatHadzihasanovic2026} asserts strictness.
+The first step of its proof compares simplicial subdivision of
+\(i^*X\) with atom subdivision of \(X\) for every \(X\). Here is a
+limit on this step. Take \(X=h_D\) for the two-globe, with two parallel
+edges \(s\rightrightarrows t\) and a two-cell between them.
+A simplex mapping to \(D\) collapses onto a face. If the face were
+\(D\), a section would exhibit \(D\) as a subobject of a simplex.
+Every such subobject is a simplex, since the faces are the non-empty
+subsets of its vertices. The two-globe has only two vertices.
+Thus every simplex lands in one of the two edges. Their intersection
+consists of the two vertices, so full faithfulness gives
+\[
+ i^*h_D\cong\Delta[1]\amalg_{\partial\Delta[1]}\Delta[1].
+\]
+Its subdivision is a circle. Atom subdivision of \(h_D\) is the
+nerve of the face order of \(D\), a triangulated disk.
+
+For fibrant \(X\) the comparison does follow from Proposition~3.25.
+The counit \(i_!i^*X\to X\) is then a weak equivalence, since every
+simplicial set is cofibrant. Atom subdivision preserves this equivalence
+by Proposition~3.12, since all diagrammatic sets are cofibrant, and
+its composite with \(i_!\) is simplicial subdivision. A product of
+fibrant objects is fibrant. For arbitrary inputs the same argument
+would still require a comparison of \(R(X\times Y)\) with
+\(RX\times RY\) for fibrant replacement \(R\).
+Theorem~3.23 separately identifies the Gray product up to homotopy
+with the product, using the product of the underlying orders on atoms
+and passage to colimits. Hence the projection pair
+\(X\otimes Y\to X\times Y\) of Corollary~3.27 gives a weak equivalence
+for fibrant inputs, when the target computes the derived product.
+The two-globe leaves strictness and the unrestricted conclusion of
+that corollary undecided. The test property and the integral boundary
+calculation above are independent of this step.
+
+\sourcecredit{The pentagon, the comparison of presheaf categories and the
+argument with sections are due to Codex (OpenAI GPT-6.3 Astra, Ultra).
+The two-globe test of the subdivision comparison and the count for the
+two cube categories were worked out separately by Codex
+for this volume.}
+\end{example}
+
+On scan~131 he asks for conditions under which such a category is a test category, and he supposes that degeneracies are necessary. They are. If all arrows of an Eilenberg--Zilber category are monomorphisms and \(a\) is an object of the smallest dimension, then \(A/a\) is equivalent to the category with one arrow. So \(A\) is not a local test category.
+
+On scan~23 he had tried to characterize the trinity in another way.
+
+\begin{correction}\label{corr:vi4-fin-series}
+On scan~23 of cote~134-5 Grothendieck explains the special position of the simplices, the cubes and the hemispheres by means of regular cell decompositions of spheres. He considers a series that contains one regular cell decomposition \(S_n\) of the \(n\)-sphere for every \(n\ge0\), such that for every cell of \(S_n\) the induced decomposition of its boundary sphere belongs again to the series, up to isomorphism. He writes that it should not be hard to show that there are only three such series, in which the two-dimensional cells are bigons, triangles and squares. This is not correct. Let \(k\ge2\), let \(S_0\) consist of two points, let \(S_1\) be the polygon with \(k\) vertices and \(k\) edges, and for \(n\ge2\) let \(S_n\) arise from \(S_{n-1}\) by the attachment of two \(n\)-cells along \(S_{n-1}\). All cells of \(S_n\) of dimension \(m\ge1\) have the boundary \(S_{m-1}\). So there is such a series for every \(k\), and for \(k\ge5\) its two-dimensional cells are none of the three. The case \(k=3\) is a second series whose two-dimensional cells are triangles.
+\end{correction}
+
+In the same way one can continue every finite piece of a series, for instance the one that ends with the boundary of the dodecahedron. If one asks in addition that the decompositions are as symmetric as regular polytopes, one obtains the regular families of Corollary~\ref{cor:vi5-regular-families}. The simplices, the cubes and the hemispheres are among them, but there are infinitely many others.
+
+\section{Other questions}\label{sec:vi4-fin-residual}
+
+On the last two pages of the review there are some shorter questions (scans~132--133).
+
+\subsection*{Shapes without degeneracies}
+
+The category \(\Delta_{\mathrm{inj}}\) of the simplices without degeneracies is a weak test category (Proposition~\ref{prop:vi4-simplices-test}). On scan~132 he proposes to prove this, and considers proving the corresponding statements for \(\square_{\mathrm{inj}}\) and \(\bigcirc_{\mathrm{inj}}\).
+
+\begin{correction}\label{corr:vi4-fin-semi-cubical-globular}
+The categories \(\square_{\mathrm{inj}}\) and \(\bigcirc_{\mathrm{inj}}\) are not weak test categories. They are not even aspheric.
+\end{correction}
+
+This follows from the next proposition. There are other infinite families of regular shapes (Section~\ref{subsec:vi5-regular-families}). Among the categories that one obtains from all these families only \(\Delta_{\mathrm{inj}}\) is a weak test category (Proposition~\ref{prop:vi5-regular-families-test}). If one constructs \(\Theta\) and the categories \(\Theta_n\), \(n\ge1\), from \(\Delta_{\mathrm{inj}}\) instead of \(\Delta\), one also obtains weak test categories \cite[Examples~5.8 and~5.12]{CisinskiMaltsiniotis2011}.
+
+The introduction of the same paper also describes the category
+with all monomorphisms of \(\Theta\) as a weak test category.
+Here is the distinction and the argument for this larger category
+(Claude Opus~5.6, Anthropic, effort max).
+
+An arrow from \([m;a_1,\ldots,a_m]\) to \([n;b_1,\ldots,b_n]\)
+consists of a nondecreasing map \(g\colon[m]\to[n]\)
+and arrows \(a_i\to b_j\) for \(g(i-1)<j\le g(i)\)
+\cite[Example~4.4]{CisinskiMaltsiniotis2011}.
+A nonempty family of arrows with common source is jointly monic
+if and only if its ordinal maps together separate consecutive vertices
+and, for each \(i\), all the components out of \(a_i\) together are
+jointly monic. Indeed, maps from \([0]\) test the first condition,
+and maps from \([1;c]\) over the edge \(i-1,i\) test the second.
+Conversely the composites first determine the ordinal map, by
+monotonicity, and then each component. Thus the arrow
+\[
+ [1;[1]]\longrightarrow [2;[1],[0]]
+\]
+taking the two vertices to \(0,2\), with components the identity and
+the map to \([0]\), is monic. Its second component is not injective,
+so this arrow does not occur in the construction with \(\Delta_{\mathrm{inj}}\).
+
+The d\'ecalage \(D\) on \(\Theta\) replaces each \(a_i\) by
+\(D(a_i)\) and appends \([0]\). It preserves nonempty jointly
+monic families. Indeed the old edges satisfy the criterion by
+induction on the height of the source. The new edge reaches the
+new last vertex and has an identity among its components
+\cite[(5.4.1)--(5.4.5)]{CisinskiMaltsiniotis2011}.
+This also starts the induction at \([0]\).
+Both the inclusion into \(D\) and its last vertex are monic.
+Separation passes to the subcategory of monomorphisms. In the
+cartesian square for the inclusion, the induced arrow to the pullback
+is monic as soon as its composite with a projection is monic.
+Disjointness from the last vertex is inherited. Now apply
+\cite[3.3, Proposition~3.11 and Example~5.12]{CisinskiMaltsiniotis2011}.
+
+\begin{proposition}\label{prop:vi4-fin-without-degeneracies}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \(|{\bigcirc}_{\mathrm{inj}}|\) has the homotopy type of the wedge of one sphere \(S^n\) for each \(n\ge1\).
+\item \(|\square_{\mathrm{inj}}|\) has the homotopy type of the loop space \(\Omega S^2\).
+\item Let \(\square_{\mathrm{inj}}^{\Sigma}\) be the category that is obtained from \(\square_{\mathrm{inj}}\) by adding the permutations of the coordinates. Then \(|\square_{\mathrm{inj}}^{\Sigma}|\) has the homotopy type of \(\Omega^\infty\Sigma^\infty S^1\).
+\end{enumerate}
+\end{proposition}
+
+\sourcecredit{For (b) see Fenn, Rourke and Sanderson
+\cite[Proposition~3.3]{FennRourkeSanderson2004}. Part~(c) is the
+two-label case of Shulman's question \cite{MO496911}.
+The argument of Claude Opus~5.6 (Anthropic, effort max) reduces it
+to Schlichtkrull's homotopy symmetric product.}
+
+\begin{proof}
+In (a) and~(b) the space is the realization of the final presheaf. It is a CW complex with one cell in every dimension.
+Indeed, in either category the slice at a shape is the poset of its
+nonempty faces. Its nerve subdivides the closed cell, with the
+proper faces giving its boundary. The last shape of a chain in the
+nerve specifies just such a subdivided cell. Gluing along the faces
+recovers the whole nerve, with the face identifications of the
+final presheaf.
+
+(a) The two hemispheres in the boundary of the \(n\)-cell are both attached by the characteristic map of the \((n-1)\)-cell. So the attaching map of the \(n\)-cell factors through a ball and is homotopic to a constant map. Therefore the \(n\)-th skeleton is homotopy equivalent to the wedge of the previous one and of~\(S^n\). Choose the null homotopies based at
+the unique vertex by contracting the ball to a vertex. The resulting
+equivalences can be taken to extend those on the preceding skeleta.
+Passing to the union along the cellular inclusions gives~(a).
+
+(b) The space is the quotient of the disjoint union of the cubes \([0,1]^n\) by the relation that a coordinate may be left out if it is \(0\) or~\(1\). This is the reduced product space of James for the circle \([0,1]/\{0,1\}\), and it has the homotopy type of the loop space of the suspension of the circle \cite[Theorem~5.13]{James1955}.
+
+(c) An arrow \([1]^S\to[1]^T\) of \(\square_{\mathrm{inj}}^{\Sigma}\), for finite sets \(S\) and \(T\), consists of an injection \(j\colon S\to T\) and a map \(T\setminus j(S)\to\{0,1\}\). Let \(Z\) be the category with two objects \(*\) and \(x\) and with two arrows \(*\to x\), apart from the identities. Its realization is a circle. Consider the category \(\mathcal Z\) whose objects are the pairs \((S,z)\) of a finite set \(S\) and a map \(z\) from \(S\) to the objects of~\(Z\). An arrow \((S,z)\to(T,w)\) is an injection \(j\colon S\to T\) together with an arrow \(z(s)\to w(j(s))\) for every \(s\in S\) and an arrow \(*\to w(t)\) for every \(t\in T\setminus j(S)\). The objects with the constant value \(z=x\) form a full subcategory, which is equivalent to \(\square_{\mathrm{inj}}^{\Sigma}\). Its inclusion has a right adjoint, which maps \((S,z)\) to the set of the \(s\) with \(z(s)=x\).
+Indeed, an arrow from a constant \(x\)-family must land on the
+\(x\)-positions. On all unused positions marked \(*\) there is only
+the identity. The remaining choices are exactly the labels on the
+complement in the set of \(x\)-positions. So the two categories have the same homotopy type.
+
+On the other hand \(\mathcal Z\) is the category over the category \(\mathcal I\) of finite sets and injections that belongs to the functor \(S\mapsto Z^S\). Here an injection \(S\to T\) extends a family by the value~\(*\).
+By Thomason's homotopy colimit theorem
+\cite{Thomason1979} its classifying space has the homotopy type
+\[
+ \operatorname{hocolim}_{S\in\mathcal I}|Z|^S .
+\]
+This is Schlichtkrull's homotopy infinite symmetric product, with
+base point \(*\). His theorem identifies its \emph{group completion}
+with \(\Omega^\infty\Sigma^\infty|Z|\) for a based CW complex
+\cite[Theorem~1.3, pp.~1964 and 1971--1972]{Schlichtkrull2007}.
+Here \(|Z|\) is a connected graph. Every tuple can be joined
+to the tuple of base points, which comes from the empty set.
+Thus the monoid is connected and the group completion map is
+already an equivalence.
+\end{proof}
+
+The same argument works with \(k\ge1\) labels.
+Give \(Z\) precisely \(k\) arrows from \(*\) to \(x\).
+Collapsing one edge gives a bouquet \(Y\) of \(k-1\) circles.
+The two categories of injections with labelled complement,
+ordered and unordered, are \(\mathrm{OI}_k\) and \(\mathrm{FI}_k\)
+in the terminology of Sam and Snowden
+\cite[\S7.1]{SamSnowden2017}. Thus
+\[
+ |\mathrm{OI}_k|\simeq\Omega\Sigma Y,\qquad
+ |\mathrm{FI}_k|\simeq\Omega^\infty\Sigma^\infty Y.
+\]
+For the first formula use order-preserving injections throughout,
+including in the right adjoint, which takes a subset with its induced
+order. In the diagram of powers of \(|Z|\), the maps to the
+\(n\)-th term from smaller sets insert base points. The colimit
+over proper injections into a fixed \(n\)-element ordered set
+is the union of the coordinate subspaces with at least one base
+point. Indeed, these injections, up to ordered isomorphism,
+are indexed by the proper subsets, and intersections correspond
+to intersections of subsets. The union is a subcomplex. Thus
+adjoining the terms by length uses pushouts along cofibrations,
+which compute homotopy pushouts. The length filtration also consists of subcomplexes, so the passage
+to the union computes the sequential homotopy colimit. Hence the
+ordinary colimit computes the homotopy colimit. It consists of words with base points
+deleted. This gives the James construction as in~(b), and the collapse
+of one edge is a based homotopy equivalence.
+
+For the second formula Dmitri Pavlov observed in a comment on
+\cite{MO496911} that counting the new labels maps the fundamental
+group onto the kernel of the sum \(\Z^k\to\Z\).
+In fact this map is an isomorphism. Counts add under composition,
+and the loops going out from the empty set by one label and back
+by another give all differences of basis vectors. The second formula
+makes the group free abelian of rank \(k-1\), since the first stable
+homotopy group of a bouquet of \(k-1\) circles is \(\Z^{k-1}\).
+For \(k=0\) the graph is disconnected. Only bijections remain in
+the unordered category, giving the disjoint union of the classifying
+spaces of the symmetric groups, as in Shulman's question.
+
+\subsection*{Functors between simplices, cubes and hemispheres}
+
+On scan~133 he expects that \(\bigcirc\) is a strict test category and even a contractor. He suggests constructing test functors from each of the three categories \(\Delta\), \(\square\), \(\bigcirc\) to the presheaves on the two others.
+Here \(\square\) has faces and projections only, as distinct from the
+category with diagonals in \cite[scan~50]{GrothCote134-3}.
+Only one of the six directions works. By
+Proposition~\ref{prop:vi4-three-categories} the functor
+\[
+  \square\longrightarrow\PSh(\Delta),\qquad
+  [1]^m\longmapsto N([1]^m)=(\Delta^1)^m
+\]
+is a test functor. The left adjoint of the associated \(i^*\) goes from cubical
+to simplicial sets. This does not supply a test functor in the reverse
+direction. Indeed, the associated functor \(i^*\) of any test functor
+preserves products and, by Proposition~\ref{prop:vi4-as-type}(b),
+preserves homotopy types naturally. The square of the representable
+cubical interval has type \(S^2\vee S^1\), whereas the square of an
+aspheric simplicial set is aspheric. This rules out
+\(\Delta\to\PSh(\square)\). For the four cases involving
+hemispheres see Proposition~\ref{prop:vi4-three-categories}(b). In particular
+\(\bigcirc\) is neither a weak test category nor a contractor
+(Theorem~\ref{thm:vi4-hemispheres} and
+Proposition~\ref{prop:vi4-co-contractor}).
+
+\emph{The two nerves.} There is a distinction between \(N(C)\) and \(i_\Delta^*(C)\).
+In fact neither \(C\mapsto i_\Delta^*(C)\) on cubes nor
+\(C\mapsto i_\square^*(C)\) on simplices works. To check this, let
+\(B\) be the target indexing category, \(o\) its point and \(d\)
+its interval. The vertices of \(i_B^*(C)\) are the functors
+\(B/o\to C\). They are constant, since every object of \(B\)
+has maps both ways to \(o\) and \(C\) is an ordered set.
+Any two of these vertices \(v,w\) are joined by an edge in
+\emph{each} direction. For the edge from \(v\) to \(w\), assign
+to an object \(u\) of \(B/d\) the value \(v\) or \(w\) if \(u\)
+is constant at \(0\) or \(1\), respectively, and the last element
+of \(C\) otherwise. This is functorial since precomposition preserves
+each constant value.
+
+Every map from this presheaf to the representable \(d\) therefore
+identifies all vertices. It is constant, since an arrow to \(d\) in
+\(B\) is determined by its values at the vertices. Thus, naturally in~\(C\),
+\[
+ \Hom_{\PSh(B)}(i_B^*(C),d)=\{0,1\}.
+\]
+The right adjoint associated to each proposed functor therefore takes
+\(d\) to a disjoint sum of two final presheaves, although
+\(d\) itself is aspheric. Theorem~\ref{thm:vi4-key} concerns functors
+into \(\Cat\). It does not assert that a subsequent application of
+\(i_B^*\) preserves the test functor condition.
+
+\subsection*{Ordered sets}
+
+Let \(A\) be a weak test category and \(M\) a full subcategory of \(\Cat\) that contains \(A/F\) for all presheaves \(F\) on~\(A\). Then \(M\) is a modelizer (Section~\ref{sec:vi4-ordered}). On typescript pp.~74 and~78 \cite[scans~75 and~79]{GrothCote134-3} Grothendieck proposes this method for the category \((\mathrm{Ord})\) of ordered sets. Proposition~\ref{prop:vi4-finite-subsets} supplies the weak test category that he needed. On scan~133 he asks whether such a modelizing structure comes from an asphericity structure, or even from a contractibility structure.
+
+\begin{proposition}\label{prop:vi4-fin-ord-contractibility}
+Let \(A\) and \(M\) be as above, and let \(M_a\) be the class of the aspheric categories in~\(M\).
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \(M_a\) is an asphericity structure on \(M\), and its weak equivalences are the functors in \(M\) that are weak equivalences in~\(\Cat\).
+\item If \(M\) is stable under finite products in \(\Cat\), then \(M_a\) is generated by a contractibility structure. For the category \((\mathrm{Ord})\) of ordered sets and the category \((\mathrm{Preord})\) of preordered sets this is the contractibility structure that is generated by the interval~\([1]\).
+\item Without this hypothesis the last assertion is not true in general. If \(A\) is the ordered set \(J\) of the finite non-empty subsets of an infinite set and \(M\) consists of the ordered sets \(J/F\), then \(M\) lacks some binary products, so that there are no homotopy relations on \(M\) in the sense of Definition~\ref{def:vi4-co-homotopy}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) Let \(j\colon A\to M\) be the functor \(a\mapsto A/a\). The category \(A/a\) has a final object. For \(X\in M\) the presheaf \(a\mapsto\Hom(A/a,X)\) is \(i_A^*(X)\), and \(A/i_A^*(X)\to X\) is a weak equivalence by Theorem~\ref{thm:vi4-weak-test}. So \(j\) is an aspheric functor for \(M_a\), and the homotopy type of \(X\) in the sense of this structure is~\(|X|\).
+
+(b) As the products are those of \(\Cat\), the structure is totally aspheric. By Proposition~\ref{prop:vi4-as-generated} it suffices to show that all categories \(C\) in \(M\) with a final object \(c\) are contractible for the homotopy relation that is generated by the intervals with objects in~\(M_a\). There is an arrow \(f\colon b\to a\) in \(A\) that is not a split epimorphism. Otherwise \(A\) would be a groupoid, all functors \(A/a\to[1]\) would be constant, and \(i_A^*([1])\) would be the sum of two final presheaves, which is not aspheric. Let \(I=A/a\). The objects \((d,u)\) of \(I\) for which \(u\) is not a split epimorphism form a sieve. So there is a functor \(\chi\colon I\to[1]\) that has the value \(0\) on them and the value \(1\) on the other objects. The category \(I\) with its objects \((b,f)\) and \((a,1)\) is an interval with an aspheric object. The composite of \(\chi\times C\) and the functor \([1]\times C\to C\) with the restrictions \(\id_C\) and the constant functor \(c\) is a homotopy from the identity of \(C\) to a constant functor.
+Both its source \(I\times C\) and its target lie in \(M\), so the
+composite belongs to \(M\) by fullness. No assumption on
+\([1]\in M\) is needed. In particular the functor \(j\) in~(a)
+has contractible values.
+
+For \((\mathrm{Ord})\) and \((\mathrm{Preord})\) we take \([1]\) itself in place of~\(I\). So the contractibility structure that is generated by \([1]\) contains all \([n]\). As the inclusion of \(\Delta\) is aspheric, the asphericity structure that it generates is \(M_a\), and by Theorem~\ref{thm:vi4-as-recover}(b) there is only one contractibility structure with this property.
+One can also see the equality of the relations directly. In an
+aspheric ordered or preordered set, any two points are joined by
+a finite zigzag of comparable pairs. Restriction to those pairs
+writes each elementary homotopy as a chain of \([1]\)-homotopies
+in either direction.
+
+(c) Let \(e\) be the set of the non-empty subsets of \(\{1\}\), and \(X\) that of the non-empty subsets of \(\{1,2\}\). Choose \(1,2\) distinct in the infinite set. These are the categories of elements of the presheaves represented by the two subsets, up to isomorphism. Suppose that \(P=J/F\) is a product of \(X\) with itself in~\(M\). The number of its elements is the number of the maps \(e\to P\), that is, \(3^2=9\). A non-decreasing map from \(X\) to an ordered set \(Q\) is given by an element \(q\), the image of \(\{1,2\}\), and two elements \(\le q\). So the number of these maps is \(\sum_q|Q_{\le q}|^2\). For \(Q=X\) this is \(1+1+9=11\), and hence
+\[
+  \sum_{q\in P}|P_{\le q}|^2=11^2=121.
+\]
+For \(q=(T,\varphi)\) the set \(P_{\le q}\) is isomorphic to the set of the non-empty subsets of~\(T\). So \(|P_{\le q}|\) is \(1\), \(3\) or~\(7\). Let \(c_1,c_3,c_7\) be the numbers of the elements of the three kinds. From \(c_1+c_3+c_7=9\) and \(c_1+9c_3+49c_7=121\) we obtain \(c_3+6c_7=14\), so \((c_1,c_3,c_7)\) is \((0,8,1)\) or \((5,2,2)\). But \(c_1\ne0\), since \(P\) has a minimal element, and \(c_3\ge3\) if \(c_7\ne0\), since a set with three elements has three subsets with two elements.
+\end{proof}
+
+\subsection*{Total asphericity}
+
+At last he asks whether total \(\underline W\)-asphericity depends on the basic localizer \(\underline W\) at all, or whether it is perhaps equivalent to total \(0\)-connectedness (scan~133). It does depend on~\(\underline W\). For \(n\ge1\) the category \(\Delta_{\le n}\) is totally \(W_{n-1}\)-aspheric, but not totally \(W_n\)-aspheric (Proposition~\ref{prop:vi4-bl-truncated}).
+
+Here is the comparison on a single category with finite products,
+as asked on scan~133. Take \(M=\PSh(\Delta_{\le1})\), the category
+of directed graphs with a specified identity loop at each vertex.
+Use the Yoneda functor for both structures, as in
+Example~\ref{ex:vi4-as-examples}(a) and
+\cite[scan~74]{GrothCote134-5}, \cite[Proposition~4.4.2]{Malt2020}.
+Take \(W=W_1\subset W'=W_0\).
+Both satisfy his condition Loc~4, since every functor in \(W_0\)
+induces a bijection on connected components.
+A graph is \(W'\)-aspheric just when it is connected.
+Products of connected graphs are connected, since a path can be
+followed one coordinate at a time using the specified loops.
+The final graph is connected too.
+
+For \(W\) each representable is still aspheric. The square of the
+representable edge has four vertices and five nonidentity edges,
+including the diagonal. Its realization is a graph, since no
+triangles are present. Its fundamental group is free of rank two.
+Thus the \(W\)-structure fails total asphericity although its
+\(W'\)-structure has it.
+
+\Needspace{9\baselineskip}
+\section{The questions and their answers}\label{sec:vi4-fin-answers}
+
+All scans are those of cote~134-5.
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.09\textwidth}>{\raggedright\arraybackslash}p{0.43\textwidth}>{\raggedright\arraybackslash}p{0.40\textwidth}@{}}
+\toprule
+Scan & Statement or question & Answer \\
+\midrule
+\endfirsthead
+\toprule
+Scan & Statement or question & Answer \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+23 & There are only three series of regular cell decompositions of the spheres that are stable under passage to the boundaries of cells & False: Correction~\ref{corr:vi4-fin-series}. \\ \addlinespace[0.35em]
+125 & A sieve that contains a strictly epimorphic sieve need not be strictly epimorphic. For universally strictly epimorphic sieves it is & True: Example~\ref{ex:vi4-fin-sieve-enlargement}, Proposition~\ref{prop:vi4-fin-strict-gen}(a). \\ \addlinespace[0.35em]
+126 & Four equivalent conditions for strictly generating subcategories; larger subcategories are again strictly generating & True: Proposition~\ref{prop:vi4-fin-strict-gen}. \\ \addlinespace[0.35em]
+127 & Simplicial sets of finite presentation have exactly the homotopy types of the finite triangulated spaces & True: Theorem~\ref{thm:vi4-fin-products}(a). \\ \addlinespace[0.35em]
+127 & Every quotient of a simplex is a simplex & False: Correction~\ref{corr:vi4-fin-simplex-quotients}. \\ \addlinespace[0.35em]
+127 & Is there a canonical triangulation of the realization of a simplicial set? & Yes, by the ordered set of the non-degenerate simplices of its subdivision. This is the desingularization of the double subdivision. The homeomorphisms cannot be natural (Section~\ref{sec:vi4-fin-all-types}). \\ \addlinespace[0.35em]
+127 & The presheaves of finite presentation are the finite colimits of representable ones, and \(\PSh(A)_{\mathrm{fp}}\) is the solution of the \(2\)-universal problem of adding finite direct limits to \(A\) & True: Proposition~\ref{prop:vi4-fin-fp-characterization}. \\ \addlinespace[0.35em]
+127--128 & Under which conditions on \(A\) do all presheaves of finite presentation have finite homotopy types? & For Eilenberg--Zilber categories with finitely many subobjects and automorphisms of every object: if and only if all quotients of representable presheaves by groups of automorphisms are aspheric (Theorem~\ref{thm:vi4-fin-ez-finite-cw}). \\ \addlinespace[0.35em]
+128 & There are strict test categories for which this is not so & True: Proposition~\ref{prop:vi4-fin-eg-counterexample}. \\ \addlinespace[0.35em]
+128 & It suffices that every quotient of a representable presheaf is representable and that every object has only finitely many sieves & True, but no test category has these two properties: Proposition~\ref{prop:vi4-fin-two-conditions}. \\ \addlinespace[0.35em]
+128 & All finite homotopy types occur if there is a perfect test functor from \(\Delta\) to \(\PSh(A)\) with values of finite presentation & True, and less is sufficient: Theorem~\ref{thm:vi4-co-perfect}(a). \\ \addlinespace[0.35em]
+129 & For the cubes, the hemispheres and the finite products of the three categories the presheaves of finite presentation have exactly the finite homotopy types & True if at least one factor is not \(\bigcirc\), false for \(\bigcirc^n\): Theorem~\ref{thm:vi4-fin-products}. \\ \addlinespace[0.35em]
+129--131 & Are there boundary operations with signs that give the homology for more general categories? & Yes, if one divides by the degenerate elements: Theorem~\ref{thm:vi4-fin-cellular-boundary}. Without this it is false for cubes and hemispheres: Correction~\ref{corr:vi4-fin-unnormalized-chains}. \\ \addlinespace[0.35em]
+131 & Does one need degeneracies to obtain a test category? & Yes: Section~\ref{sec:vi4-fin-boundary}. \\ \addlinespace[0.35em]
+132 & The orientations have to be stable under isomorphisms & One can avoid this. Then one obtains the rational homology, and the integral homology if the automorphisms act freely: Proposition~\ref{prop:vi4-fin-orientations}. \\ \addlinespace[0.35em]
+131--132 & Do boundary operations single out the trinity and its finite products? & No. Cubes with one connection are strict and the pentagonal atom has five edges (Example~\ref{ex:vi4-fin-beyond-trinity}). Moreover \(\bigcirc\) is not a test category. \\ \addlinespace[0.35em]
+132 & Are \(\square_{\mathrm{inj}}\) and \(\bigcirc_{\mathrm{inj}}\) weak test categories? & No: Correction~\ref{corr:vi4-fin-semi-cubical-globular}. Their homotopy types are those of \(\Omega S^2\) and of a wedge of spheres: Proposition~\ref{prop:vi4-fin-without-degeneracies}. \\ \addlinespace[0.35em]
+133 & Is \(\bigcirc\) a strict test category, or a contractor? & No: Theorem~\ref{thm:vi4-hemispheres}. \\ \addlinespace[0.35em]
+133 & Test functors between \(\Delta\), \(\square\) and \(\bigcirc\), six cases & Only cubes to simplicial sets. See Proposition~\ref{prop:vi4-three-categories} and Section~\ref{sec:vi4-fin-residual}. \\ \addlinespace[0.35em]
+133 & Is the ordered set of the finite non-empty subsets of an infinite set a weak test category? & Yes: Proposition~\ref{prop:vi4-finite-subsets}. \\ \addlinespace[0.35em]
+133 & Does the modelizing structure of \((\mathrm{Ord})\), or that of a full subcategory of \(\Cat\) as on page~74 of his typescript, come from an asphericity structure or from a contractibility structure? & From an asphericity structure always. From a contractibility structure if there are finite products as in \(\Cat\), in particular for \((\mathrm{Ord})\), but not always: Proposition~\ref{prop:vi4-fin-ord-contractibility}. \\ \addlinespace[0.35em]
+133 & Is total \(\underline W\)-asphericity independent of \(\underline W\)? & No: \(\Delta_{\le n}\) is totally \(W_{n-1}\)-aspheric and not totally \(W_n\)-aspheric (Proposition~\ref{prop:vi4-bl-truncated}). \\ \addlinespace[0.7em]
+--- & Can a test category be finite? Can a monoid that is a test category be finitely generated, or finitely presented? \cite[Remark~5.16]{CarcaciaCampos2026} & No finite category is a weak test category: Corollary~\ref{cor:vi4-fin-no-finite-test}. There is a finitely presented monoid that is a strict test category: Theorem~\ref{thm:vi4-fin-fp-test-monoid}. \\
+\end{longtable}}

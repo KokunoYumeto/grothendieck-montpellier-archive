@@ -1,0 +1,984 @@
+\chapter{Presheaf duality, filtered colimits, and recollement}
+\label{ch:vi5-presheaf-duality}
+
+\section{The question}
+\label{sec:vi5-ch15-overview}
+
+In cotes~107 and 112--116 \cite{GrothCote107,GrothCote112,GrothCote113,GrothCote114,GrothCote115,GrothCote116} Grothendieck tries out statements about presheaves, homotopy types, and topoi that he would like to use in \emph{Pursuing Stacks}. He proves some of them, crosses out others, and puts a question mark beside several. In this chapter we go through them and say which are true. We add a question about cosheaves from the manuscript itself (cote~134-5, scans~17--18 \cite{GrothCote134-5}), because it belongs here.
+
+The longest part is about duality. A presheaf \(F\) on a category \(A\) defines a functor \(a\mapsto\Hom(F,h_a)\) on~\(A\), that is, a presheaf on the opposite category \(A^{\op}\), and in the same way one can go back. What is lost on the way? Can one put the presheaves on \(A\) and those on \(A^{\op}\) into one category? The other parts are about presheaves on a product of two categories, direct limits in the homotopy category, total asphericity, presheaves of modules, and the mapping cone of a morphism of topoi.
+
+\subsection*{What was known}
+
+Isbell conjugacy gives a contravariant adjunction between presheaves on \(A\) and on \(A^{\op}\). On the reflexive objects it gives a duality \cite[pp.~544--545]{Isbell1960}. The category in which the two are joined, now called the Isbell envelope, was studied by Garner \cite{Garner2015} and by Avery and Leinster \cite{AveryLeinster2021}. The maps from the colimit of a sequence of spaces are described by an exact sequence of Milnor \cite{Milnor1962}. The gluing of topoi is treated in SGA~4 \cite[IV, 9.5]{SGA4}. Cosheaves of sets on a topos were studied by Funk \cite{Funk1995,Funk2000}, and by Bunge and Carboni, who construct a topos whose points they are \cite{Bunge1995,BungeCarboni1995}.
+
+\subsection*{The results of the chapter}
+
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item \emph{External products} (Section~\ref{sec:vi5-relative-hom}). A presheaf \(L\) on \(A\) and a presheaf \(M\) on \(B\) have an external product \(L\boxtimes M\) on \(A\times B\). He claims that the functor \((L,M)\mapsto L\boxtimes M\) is fully faithful. This is true for \(0\)-connected presheaves, but it is false already for sets. We give the formula for the morphisms in general (Correction~\ref{corr:vi5-separate-vs-joint-limits}).
+\item \emph{Sequences} (Section~\ref{sec:vi5-filtered-hot}). Let \(X_0\to X_1\to\cdots\) be a sequence of spaces, and let \(X_\infty\) be its homotopy direct limit. He shows that compatible homotopy classes of maps \(X_n\to Y\) come from a map \(X_\infty\to Y\). They do not determine its homotopy class in general (Theorem~\ref{prop:vi5-covering-homotopy-surj}, Example~\ref{prop:vi5-milnor-surj-obstruction}). For circles and maps of degree two the sequence has no direct limit in \(\Hot\) at all, and other simple diagrams have no direct or inverse limit there (Proposition~\ref{prop:vi5-no-limits-in-hot}).
+\item \emph{Total asphericity} (Section~\ref{sec:vi5-total-asphericity}). On 7~July 1983 he writes down a proposition: whether a category is totally aspheric does not depend on the basic localizer~\(W\), as long as the functors in \(W\) are bijective on connected components. On the next day he withdraws it. It is indeed false: two basic localizers have the same totally aspheric categories only if they have the same aspheric categories (Correction~\ref{corr:vi5-total-asphericity-abandoned}). The functor \(\widehat B\to\widehat A\) given by an aspheric functor \(A\to B\) need not be faithful, contrary to what he says (Correction~\ref{corr:vi5-aspheric-faithful-restriction}).
+\item \emph{Duality} (Section~\ref{sec:vi5-isbell-duality}). He asks three questions. Is the morphism from a presheaf to its double dual an isomorphism only for representable presheaves? Is it always a weak equivalence? Does the duality preserve weak equivalences? In general the answer to each of them is no, as he suspects for the second one. For example, for a simplicial set the morphism is a weak equivalence only if the simplicial set is empty or contractible (Proposition~\ref{prop:vi5-isbell-questions}). The category in which he joins the two sides is the Isbell envelope (Proposition~\ref{prop:vi5-triples-isbell-envelope}). In the manuscript itself he asks whether the cosheaves of sets on a topos form a topos, and whether the topos can be recovered from them. This is true for some topoi, but not in general (Proposition~\ref{prop:vi5-topos-cosheaf-duality}).
+\item \emph{Modules} (Section~\ref{sec:vi5-linearization-abelian}). He asks whether the smooth presheaves of modules on the category of simplices of a simplicial set have the homotopy theory of the complexes with locally constant homology. They do, and this is true for every local test category (Theorem~\ref{thm:vi5-cote112-delta-x}). He says that an abelian category with exact filtered colimits, a small set of generators, and enough projective objects is a category of additive functors. The sheaves of modules on the space \(\mathbb Q\) are a counterexample (Correction~\ref{corr:vi5-baire-sheaves-ulproj}).
+\item \emph{Mapping cones} (Section~\ref{sec:vi5-mapping-cone}). The mapping cone of a morphism of topoi \(f\colon\mathcal X_0\to\mathcal X_1\) is a topos glued from \(\mathcal X_0\) and~\(\mathcal X_1\), and it has the same cohomology as \(\mathcal X_1\) for all abelian sheaves (Proposition~\ref{prop:vi5-mapping-cone-gluing}). He asks whether every glued topos with this property is a mapping cone. This is not so (Proposition~\ref{prop:vi5-gluing-converse}). He also asks when both parts have the same homotopy type as the whole. We give a sufficient condition for categories. A theorem of Dowker on relations is a special case (Theorem~\ref{prop:vi5-gluing-presheaf-weak-equiv}, Example~\ref{ex:vi5-dowker}).
+\end{enumerate}
+\section{Presheaves on a product of two categories}
+\label{sec:vi5-relative-hom}
+
+Let \(A\) and \(B\) be small categories. A presheaf \(X\) on \(A\times B\) is the same thing as a presheaf on \(A\) with values in~\(\widehat B\), and also as a presheaf on \(B\) with values in~\(\widehat A\). For \(B=\Delta\) these are the simplicial presheaves on~\(A\). On the first pages of cote~107, which he calls a provisional draft, Grothendieck collects the formulas for the different kinds of \(\Hom\) that one has in this situation. Most of them hold for all presheaves. Some, which he repeats in cote~115, hold only for connected presheaves.
+
+We write \(p\colon A\times B\to A\) and \(q\colon A\times B\to B\) for the projections. (He writes \(p_B\) and \(p_A\), after the factor that is forgotten.) So \((p^*L)(a,b)=L(a)\), and \(p_*X\) is the presheaf \(a\mapsto\lim_{b}X(a,b)\). For presheaves \(X\) and \(Y\) on \(A\times B\), \(L\) on \(A\) and \(M\) on \(B\) one puts
+\[
+  \uHom_A(X,Y)=p_*\uHom(X,Y),\quad \uHom_B(X,Y)=q_*\uHom(X,Y),\quad X^M=\uHom(q^*M,X),
+\]
+where \(\uHom\) is the internal \(\Hom\) of \(\widehat{A\times B}\), and
+\[
+  L\boxtimes M=p^*L\times q^*M,\qquad (L\boxtimes M)(a,b)=L(a)\times M(b).
+\]
+The presheaf represented by \((a,b)\) is \(a\boxtimes b\).
+
+\begin{proposition}\label{prop:vi5-relative-hom-external}
+Let \(X\) and \(Y\) be presheaves on \(A\times B\), and let \(M\) be a presheaf on~\(B\).
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \(\Hom(X,Y)\) is the set of sections of \(\uHom_A(X,Y)\), and also the set of sections of \(\uHom_B(X,Y)\).
+\item \(\uHom_A(q^*M,X)\) is the presheaf \(a\mapsto\Hom(M,X(a,-))\). In particular \(\uHom_A(q^*b,X)=X(-,b)\) for every object \(b\) of~\(B\).
+\item \(\uHom_B(X,Y^M)=\uHom_B(X\times q^*M,Y)\).
+\end{enumerate}
+\end{proposition}
+\sourcecredit{Cote~107, scans~4, 6, 8, 10 and~12 \cite{GrothCote107}.}
+
+\begin{proof}
+(a) The set of sections is the direct image on the point, and direct images can be composed. (b) For \(a\in A\) we have
+\[
+  \Hom(a,p_*\uHom(q^*M,X))=\Hom(a\boxtimes M,X)=\Hom(M,q_*\uHom(p^*a,X)),
+\]
+and the value of \(q_*\uHom(p^*a,X)\) at \(b\) is \(\Hom(a\boxtimes b,X)=X(a,b)\). (c) Apply \(q_*\) to \(\uHom(X,\uHom(q^*M,Y))=\uHom(X\times q^*M,Y)\).
+\end{proof}
+
+On scan~3, which is crossed out, he had begun with the case \(B=\Delta\) and a presheaf \(L\) on~\(A\). Then \(\uHom(p^*L,X)\) and \(\uHom_\Delta(p^*L,X)\) are formed degree by degree: in degree \(n\) they are \(\uHom(L,X_n)\) and \(\Hom(L,X_n)\).
+
+\subsection*{Functors with values in \texorpdfstring{\(A\)}{A}}
+
+A functor \(Y\colon B^{\op}\to A\) defines the presheaf \((a,b)\mapsto\Hom(a,Y(b))\) on \(A\times B\), which we also denote by~\(Y\). For \(B=\Delta\) it is a simplicial object of~\(A\). On scans~8 and~10 he asks under which conditions the constructions lead to such functors again.
+
+\begin{proposition}\label{prop:vi5-simplicial-objects}
+Let \(X,Y\colon B^{\op}\to A\) be functors, and let \(M\) be a presheaf on~\(B\).
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Suppose that for every object \(b\) the inverse limit of the objects \(Y(c)\) over all arrows \(c\to b\times M\) with \(c\in B\) exists in~\(A\). Then \(Y^M\) comes from a functor \(B^{\op}\to A\), and its value at \(b\) is this limit. For \(B=\Delta\) it is enough that \(A\) has finite limits and that \(M\) is a finite simplicial set. Then
+\[
+  (Y^{\Delta^n})_0=Y_n,\qquad (Y^{\partial\Delta^n})_0=(\operatorname{cosk}_{n-1}Y)_n.
+\]
+\item Suppose that the sums \((X\otimes M)(b)=\coprod_{M(b)}X(b)\) exist in~\(A\). Then they form a functor \(X\otimes M\colon B^{\op}\to A\), and \(\uHom_B(X\otimes M,Y)=\uHom_B(X,Y^M)\).
+\item Let \(B\) be non-empty. Then \(q^*M\) comes from a functor \(B^{\op}\to A\) if and only if \(M\) is the final presheaf and \(A\) has a final object.
+\end{enumerate}
+\end{proposition}
+\sourcecredit{Cote~107, scans~8, 10 and~15 \cite{GrothCote107}. For \(B=\Delta\) see \cite[Ch.~II, \S1, Proposition~2]{Quillen1967}.}
+
+\begin{proof}
+(a) We have \(Y^M(a,b)=\Hom(b\times M,Y(a,-))\) by part~(b) of the preceding proposition, and \(b\times M\) is the direct limit of the objects \(c\) over the arrows \(c\to b\times M\). For \(B=\Delta\) see the reference. The object \(\Delta^0\) is final, so \((Y^M)_0(a)=\Hom(M,Y(a,-))\). For \(M=\Delta^n\) this is \(Y_n(a)\), and for \(M=\partial\Delta^n\) it is the value of \((\operatorname{cosk}_{n-1}Y)_n\) at~\(a\).
+
+(b) By part~(c) of the preceding proposition the value of \(\uHom_B(X,Y^M)\) at \(b\) is \(\Hom(X\times q^*(M\times b),Y)\), and that of \(\uHom_B(X\otimes M,Y)\) is \(\Hom((X\otimes M)\times q^*b,Y)\). In both cases an element is a family of arrows \(X(c)\to Y(c)\) of \(A\), indexed by the elements of \(M(c)\times\Hom(c,b)\) and natural in~\(c\).
+
+(c) If \(q^*M\) comes from a functor, then for every \(b\) the constant presheaf \(M(b)\) on \(A\) is represented by an object~\(x\). An arrow \(f\colon x\to x\) acts trivially on \(\Hom(x,x)=M(b)\), so \(f=\id_xf=\id_x\). Hence \(M(b)\) has one element, and \(x\) is final.
+\end{proof}
+
+A morphism \(X\to Y\) of simplicial objects gives a morphism \(X^{\Delta^n}\to X^{\partial\Delta^n}\times_{Y^{\partial\Delta^n}}Y^{\Delta^n}\). By~(a) its component of degree~\(0\) is the relative matching map from \(X_n\) to \((\operatorname{cosk}_{n-1}X)_n\times_{(\operatorname{cosk}_{n-1}Y)_n}Y_n\). This is noted on the back of a printout (scan~15). In (b) the sum is formed in~\(A\). The value of \(X\times q^*M\) at \(b\) is the sum of the same presheaves in~\(\widehat A\). It is not representable unless \(M(b)\) has exactly one element, because representable presheaves are connected.
+
+\subsection*{External products}
+
+On scan~14 he extends the values \(X(a,b)\) to all presheaves by \(X(L,M)=\Hom(L\boxtimes M,X)\). This functor transforms direct limits in \(L\) into inverse limits, and it does the same for~\(M\). By the universal property of \(\widehat A\) and \(\widehat B\) \cite[Theorem~4.51]{Kelly1982}, which he notes on scan~17, every functor \(\widehat A^{\op}\times\widehat B^{\op}\to\Set\) with these two properties comes from a unique presheaf~\(X\). In the margin he says that one can replace the two properties by one: the functor transforms direct limits in the category \(\widehat A\times\widehat B\) into inverse limits. From this he deduces, on scans~14 and~16,
+\begin{enumerate}[label=\arabic*)]
+\item that the functor \((L,M)\mapsto L\boxtimes M\) is fully faithful,
+\item that \(\uHom(L'\boxtimes M',L\boxtimes M)=\uHom(L',L)\boxtimes\uHom(M',M)\),
+\item that \(p^*\) commutes with \(\uHom\), and
+\item that \((p^*L)^M=p^*L\).
+\end{enumerate}
+The third assertion is true. The other ones are not true in general. If \(A\) and \(B\) are the point, then \(\boxtimes\) is the product of sets. For sets with two elements there are \(4^4\) maps from \(L'\times M'\) to \(L\times M\), but only \(4\cdot4\) pairs of maps \(L'\to L\) and \(M'\to M\). On scan~15 there are two question marks beside a formula like the last one. For a presheaf \(M\) on \(B\) let \(\pi_0(M)=\colim_{B^{\op}}M\) be the set of its connected components. We call \(M\) \(0\)-connected if \(\pi_0(M)\) has one element.
+
+\begin{correction}[Morphisms of external products]\label{corr:vi5-separate-vs-joint-limits}
+Let \(L\) and \(L'\) be presheaves on \(A\), and let \(M\) and \(M'\) be presheaves on~\(B\).
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item We have
+\[
+  \Hom(L'\boxtimes M',L\boxtimes M)=\Hom(L',L)^{\pi_0(M')}\times\Hom(M',M)^{\pi_0(L')}.
+\]
+So the functor \(\boxtimes\) is fully faithful on the pairs of \(0\)-connected presheaves.
+\item If the presheaves \(a\times L'\) and \(b\times M'\) are \(0\)-connected for all objects \(a\) of \(A\) and \(b\) of \(B\), then
+\[
+  \uHom(L'\boxtimes M',L\boxtimes M)=\uHom(L',L)\boxtimes\uHom(M',M).
+\]
+\item \(\uHom(p^*L',p^*L)=p^*\uHom(L',L)\).
+\item \((p^*L)^M(a,b)=L(a)^{\pi_0(b\times M)}\). If \(A\) is not empty, then \(p^*L\to(p^*L)^M\) is an isomorphism for all \(L\) if and only if \(b\times M\) is \(0\)-connected for every object \(b\) of~\(B\). For \(B=\Delta\) this means that \(M\) is \(0\)-connected.
+\end{enumerate}
+\end{correction}
+\sourcecredit{Cote~107, scans~14--16 \cite{GrothCote107}, and cote~115, scan~4 \cite{GrothCote115}.}
+
+\begin{proof}
+The functor \(p^*\) has a left adjoint \(p_!\) with \((p_!X)(a)=\colim_{b\in B^{\op}}X(a,b)\). The product with a set commutes with direct limits. Hence
+\[
+  p_!(X\times p^*L)=p_!X\times L,\qquad p_!(L'\boxtimes M')=L'\times\pi_0(M').
+\]
+(a) \(\Hom(L'\boxtimes M',p^*L)=\Hom(L'\times\pi_0(M'),L)=\Hom(L',L)^{\pi_0(M')}\), and in the same way for~\(q^*M\). As \(L\boxtimes M\) is the product of \(p^*L\) and \(q^*M\), the formula follows. A pair of morphisms \(L'\to L\), \(M'\to M\) corresponds to a pair of constant families.
+
+(b) The value of the left side at \((a,b)\) is \(\Hom((a\times L')\boxtimes(b\times M'),L\boxtimes M)\), and we apply~(a).
+
+(c) For every presheaf \(X\) on \(A\times B\) we have
+\[
+  \begin{aligned}
+   \Hom(X\times p^*L',p^*L)&=\Hom(p_!X\times L',L)\\
+      &=\Hom(p_!X,\uHom(L',L))\\
+      &=\Hom(X,p^*\uHom(L',L)).
+  \end{aligned}
+\]
+
+(d) The value at \((a,b)\) is \(\Hom(a\boxtimes(b\times M),p^*L)=\Hom(a,L)^{\pi_0(b\times M)}\). For the converse let \(L\) be the sum of two copies of the final presheaf. Then \(L(a)\) has two elements, and \(2^{\pi_0(b\times M)}\) has two elements only if \(b\times M\) is \(0\)-connected. The connected components of \(\Delta^n\times M\) are those of~\(M\).
+\end{proof}
+
+He verifies the first formula for representable \(L'\) and \(M'\), where it is true. Then he says that both sides transform direct limits in \(L'\) and \(M'\) into inverse limits. For the right side this is so only for connected direct limits. The remark in the margin of scan~14 has to be corrected in the same way. In \(\widehat A\times\widehat B\) we have \((L,M)=(L,\varnothing)\amalg(\varnothing,M)\). So a functor that transforms all direct limits of this category into inverse limits is a product \(G_1(L)\times G_2(M)\), and such functors correspond to the presheaves on the sum of \(A\) and \(B\), not on the product. In cote~115 the joint condition no longer occurs, but the four assertions are repeated.
+
+Part~(c) is true more generally for the inverse image functor of a morphism of topoi that is locally connected; see \cite{BarrPare1980} and \cite[C3.3]{Johnstone2002}.
+\section{Direct limits in the homotopy category}
+\label{sec:vi5-filtered-hot}
+
+Do filtered diagrams in \(\Hot\) have colimits? Grothendieck asks this at the top of scan~19 of cote~107. Moreover Grothendieck would like the functors \(\Cat\to\Hot\) and \(\widehat A\to\Hot\), where \(A\) is a test category, to commute with filtering direct limits. He considers a sequence \(X_0\to X_1\to\cdots\) and shows a half of what he needs. He is uncertain about the other half and makes a note to ask Ronnie Brown (scan~25).
+
+The answer is no. It was well known; Vogt writes in 1973 that the homotopy category of spaces has very few limits and colimits \cite[p.~11]{Vogt1973}. In a note to \emph{Pursuing Stacks} Grothendieck says the same: he had confused the limits in \(\Hot\) with the homotopy limits, two very different constructions \cite[note~(35), scan~94]{GrothCote134-3}. In the same note he says that of the limits in the ordinary sense only finite products and arbitrary sums exist in \(\Hot\). Infinite products exist too, since \([T,\prod_iX_i]=\prod_i[T,X_i]\) for Kan complexes~\(X_i\). In this section we first determine what remains true for sequences. Then we show that some simple diagrams have no limit in~\(\Hot\), and we take up the two problems to which he reduces his question on scans~21--25. We always use the ordinary weak equivalences. A \emph{weak direct limit} of a diagram \((X_i)\) in a category is an object \(X\) with compatible arrows \(X_i\to X\) such that every compatible system of arrows \(X_i\to Y\) comes from an arrow \(X\to Y\), which need not be unique.
+
+\subsection*{Sequences}
+
+Every sequence in \(\widehat A\) can be replaced by a sequence of monomorphisms \(X'_n\to X'_{n+1}\) with weak equivalences \(X'_n\to X_n\) (scan~19). Then \(\colim X'_n\to\colim X_n\) is a weak equivalence, too, because weak equivalences are stable under filtering direct limits, for every basic localizer (Corollary~\ref{cor:vi4-bl-properties}(c)). So one has to compare the maps from \(\colim X_n\) to an object \(Y\) with the compatible systems of maps \(X_n\to Y\), where one can assume that the \(X_n\to X_{n+1}\) are cofibrations and that \(Y\) is fibrant. We denote the set of homotopy classes by \([X,Y]\).
+
+\begin{theorem}\label{prop:vi5-covering-homotopy-surj}
+Let \(X_0\to X_1\to X_2\to\cdots\) be cofibrations between cofibrant objects of a simplicial closed model category \cite[Ch.~II, \S2]{Quillen1967}, suppose that they have a direct limit \(X_\infty\), and let \(Y\) be fibrant.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item The map \([X_\infty,Y]\to\lim[X_n,Y]\) is surjective.
+\item Let \(f\colon X_\infty\to Y\) be a morphism, with the restrictions \(f_n\colon X_n\to Y\). Let \(G_n=\pi_1(\Map(X_n,Y),f_n)\), and let \(p_n\colon G_{n+1}\to G_n\) be the restriction. The classes in \([X_\infty,Y]\) that have the same image as \(f\) correspond to the orbits of the group \(\prod_nG_n\) on the set \(\prod_nG_n\) for the operation
+\[
+  (u\cdot c)_n=u_n\,c_n\,p_n(u_{n+1})^{-1}.
+\]
+\item Suppose that for every \(n\) the image of \(G_m\to G_n\) is the same for all large~\(m\). Then every morphism \(X_\infty\to Y\) whose restrictions to all \(X_n\) are homotopic to the \(f_n\) is homotopic to~\(f\).
+\end{enumerate}
+\end{theorem}
+\sourcecredit{(a) is Grothendieck's result, cote~107, scans~21, 23 and~25 \cite{GrothCote107}. The theorem is a special case of \cite[Ch.~IX, Theorem~3.1]{BousfieldKan1972}; see \cite[Theorem~2.1]{Hirschhorn2015} for its history and a detailed proof, and \cite[Lemma~2, p.~338]{Milnor1962} for cohomology.}
+
+The set of the orbits in (b) is denoted by \(\lim^1G_n\). If the \(G_n\) are abelian, it is the cokernel of the homomorphism \((u_n)\mapsto(u_n-p_n(u_{n+1}))\) of \(\prod_nG_n\) into itself.
+
+\begin{proof}
+Let \(T_n=\Map(X_n,Y)\) and \(T_\infty=\Map(X_\infty,Y)\). These are Kan complexes, the restrictions \(p_n\colon T_{n+1}\to T_n\) are Kan fibrations, \(T_\infty\) is the inverse limit of the \(T_n\), and \([X_n,Y]=\pi_0(T_n)\). For paths \(\gamma\) from \(x\) to \(y\) and \(\delta\) from \(y\) to \(z\) we write \(\gamma\delta\) for the composite path from \(x\) to~\(z\).
+
+(a) Let \(g_n\) be points of \(T_n\) such that \(p_n(g_{n+1})\) and \(g_n\) lie in the same connected component. Suppose that \(g_n\) is already chosen in its component. There is a path from \(p_n(g_{n+1})\) to~\(g_n\). It lifts to a path that begins at \(g_{n+1}\), and we replace \(g_{n+1}\) by the end of this path. After this \(p_n(g_{n+1})=g_n\). In this way we obtain a point of \(T_\infty\).
+
+(b) Let \(g\) be a point of \(T_\infty\) such that for every \(n\) there is a path \(\gamma_n\) in \(T_n\) from \(f_n\) to~\(g_n\). Let \(c_n\in G_n\) be the class of the loop \(\gamma_n\,p_n(\gamma_{n+1})^{-1}\). If we replace \(\gamma_n\) by \(u_n\gamma_n\) with \(u_n\in G_n\), then \(c_n\) is replaced by \((u\cdot c)_n\). A path in \(T_\infty\) from \(g\) to \(g'\) gives paths \(\delta_n\) from \(g_n\) to \(g_n'\), and \(\gamma_n\delta_n\) gives the same elements~\(c_n\). So we have a map from the classes in question to the orbits.
+
+It is injective. Let \(g\) and \(g'\) have the same orbit. We can choose the paths \(\gamma_n\) and \(\gamma'_n\) such that they give the same elements \(c_n\). Then \(p_n(\gamma_{n+1})=c_n^{-1}\gamma_n\) and \(p_n(\gamma_{n+1}')=c_n^{-1}\gamma_n'\) up to homotopy with fixed ends. So for the paths \(\varepsilon_n=\gamma_n^{-1}\gamma_n'\) from \(g_n\) to \(g_n'\) the paths \(p_n(\varepsilon_{n+1})\) and \(\varepsilon_n\) are homotopic with fixed ends. As \(p_n\) is a fibration, one can change \(\varepsilon_{n+1}\) successively such that \(p_n(\varepsilon_{n+1})=\varepsilon_n\). These paths form a path in \(T_\infty\) from \(g\) to~\(g'\).
+
+It is surjective. Let \((c_n)\) be given. We put \(g_0=f_0\), with the constant path~\(\gamma_0\). If \(g_n\) and a path \(\gamma_n\) from \(f_n\) to \(g_n\) are constructed, let \(\gamma_{n+1}\) be a path over \(c_n^{-1}\gamma_n\) that begins at \(f_{n+1}\), and let \(g_{n+1}\) be its end. The points \(g_n\) form a point of \(T_\infty\), and \(\gamma_n\,p_n(\gamma_{n+1})^{-1}=c_n\).
+
+(c) The set of classes in (b) does not change if we pass to a subsequence. So we can assume that for every \(n\) the groups \(G_{n+1}\) and \(G_{n+2}\) have the same image \(H_n\) in~\(G_n\). Then \(p_n(H_{n+1})=H_n\). Let \((c_n)\) be given. For \(u_n=c_n^{-1}\) we obtain \((u\cdot c)_n=p_n(c_{n+1})\), so we can assume that \(c_n\in H_n\). Now let \(u_0=1\), and choose successively \(u_{n+1}\in H_{n+1}\) with \(p_n(u_{n+1})=u_nc_n\). Then \(u\cdot c=1\). So there is only one orbit.
+\end{proof}
+
+For~(a) one needs only path objects, and it is true in every closed model category. This is his proof. The condition in~(c) is called the Mittag-Leffler condition. It is satisfied if all groups \(G_n\) are finite. This is the case for finite simplicial sets \(X_n\) if all homotopy groups of \(Y\) are finite, as one sees by induction on the number of simplices of \(X_n\). In general the map in~(a) is not injective.
+
+\begin{example}\label{prop:vi5-milnor-surj-obstruction}
+Let all \(X_n\) be circles, let the maps \(X_n\to X_{n+1}\) have degree~\(2\), and let \(X_\infty\) be their homotopy direct limit, the telescope. For the constant map to \(Y=K(\Z,2)\) we have \(G_n=H^1(X_n;\Z)=\Z\), and \(p_n\) is the multiplication by~\(2\). All maps \(X_n\to Y\) are homotopic to a constant map. By the theorem \([X_\infty,Y]=H^2(X_\infty;\Z)\) is the quotient of \(\prod_n\Z\) by the elements \((u_n-2u_{n+1})\). The homomorphism
+\[
+  \prod_n\Z\longrightarrow\Z_2/\Z,\qquad(c_n)\longmapsto\sum_nc_n2^n,
+\]
+to the \(2\)-adic integers modulo \(\Z\) is surjective, and its kernel consists of these elements. If \(c_n=u_n-2u_{n+1}\), then the sum is \(u_0\). Conversely let \(u_n=\sum_kc_{n+k}2^k\), and suppose that \(u_0\in\Z\). As \(u_n-c_n=2u_{n+1}\), it follows by induction that all \(u_n\) belong to~\(\Z\). So \(H^2(X_\infty;\Z)=\Z_2/\Z\), and there are uncountably many homotopy classes of maps \(X_\infty\to Y\) which are trivial on all~\(X_n\).
+\end{example}
+
+A map \(X_\infty\to Y\) that is not homotopic to a constant map, although its restrictions to all \(X_n\) are, is called a \emph{phantom map}. The first published example is due to Adams and Walker \cite{AdamsWalker1964}. For the sequence of the skeletons of a connected CW complex \(X\) with finitely many cells in every dimension there are no phantom maps, for any \(Y\), if and only if \(\Sigma X\) is a retract of the wedge of the suspensions of the skeletons \cite[Theorem~2, p.~372]{GrayMcGibbon1993}.
+
+\subsection*{Diagrams without a limit}
+
+Every diagram in \(\Hot\) has a weak direct limit and a weak inverse limit \cite[Theorem~(11.1), p.~49]{Vogt1973}. By part~(a) of the theorem the homotopy direct limit of a sequence is a weak direct limit. In \emph{Pursuing Stacks} Grothendieck first supposed that finite limits exist in \(\Hot\), and later he remarked that one has only to look in order to see that they do not (\cite[scan~45]{GrothCote134-3}, \cite[scan~15]{GrothCote134-5}). One can use the same example as before.
+
+\begin{proposition}\label{prop:vi5-no-limits-in-hot}
+Let \(e\) be the point.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item The sequence \(S^1\to S^1\to\cdots\) of maps of degree \(2\) has no direct limit in \(\Hot\).
+\item The diagram \(e\leftarrow S^1\to S^1\), where the second map has degree \(2\), has no amalgamated sum in \(\Hot\).
+\item The diagram \(e\to K(\Z,2)\leftarrow K(\Z,2)\), where the second map is the multiplication by \(2\), has no fiber product in \(\Hot\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a), (b) Let \(X\) be the telescope in the first case and the real projective plane in the second. Every compatible system of arrows from the diagram to an object \(Y\) comes from an arrow \(X\to Y\). For the projective plane this is clear, since a map \(S^1\to Y\) whose composite with the map of degree \(2\) is homotopic to a constant map can be extended to it. Now let \(C\) be a direct limit. The arrows from the diagram to \(X\) define an arrow \(C\to X\), and there is an arrow \(X\to C\) that is compatible with the arrows from the diagram to~\(C\). The composite \(C\to X\to C\) is the identity, because \(C\) is a direct limit. So \(H_1(C)\) is a direct factor of \(H_1(X)\), and \(H_1(X)\) is \(\Z[1/2]\) or \(\Z/2\). These groups are not direct sums of two groups different from~\(0\). By the property of a direct limit \(H^i(C;G)=[C,K(G,i)]\) is the inverse limit of the groups \(H^i(S^1;G)\) and \(H^i(e;G)\) of the diagram. In the first case \(H^1(C;\mathbb Q)=\mathbb Q\), and in the second \(H^1(C;\Z/2)=\Z/2\). Hence \(H_1(C)\ne0\), and so \(H_1(C)=H_1(X)\). In both cases \(\mathrm{Ext}(H_1(X),\Z)=H^2(X;\Z)\) is not \(0\). But this group is contained in \(H^2(C;\Z)\), and \(H^2(C;\Z)=0\), since \(H^2(S^1;\Z)=0\).
+
+(c) Let \(X=K(\Z/2,1)\), the homotopy fiber product, and let \(C\) be a fiber product. As before, \(C\) is a retract of \(X\) in~\(\Hot\). For every space \(T\) the set \([T,C]\) consists of the elements \(y\in H^2(T;\Z)\) with \(2y=0\). For \(T=e\) and \(T=S^1\) there is only one. So \(C\) is connected and simply connected, and its higher homotopy groups are \(0\), as those of~\(X\). Hence \(C\) is a point. But for the real projective plane \(T\) there are two elements.
+\end{proof}
+
+So filtering direct limits do not exist in \(\Hot\), and the functors \(\Cat\to\Hot\) and \(\widehat A\to\Hot\) do not commute with the direct limits of sequences. They transform them into weak direct limits.
+
+\subsection*{Extending a map in a relative situation}
+
+In order to prove~(a) of the theorem he has to change a map \(X_{n+1}\to Y\) within its homotopy class so that it becomes equal to a given map on~\(X_n\). On scan~21 he considers this problem with a fibration \(Y\to Y'\) in the place of~\(Y\), and he finds the following criterion in the margin.
+
+\begin{proposition}[Grothendieck]\label{prop:vi5-relative-square}
+Let \(i\colon X\to X'\) be a cofibration between cofibrant objects and \(p\colon Y\to Y'\) a fibration between fibrant objects of a simplicial closed model category. Let \(g\colon X\to Y\) and \(g'\colon X'\to Y'\) be morphisms with \(pg=g'i\), and let \(\varphi\colon X'\to Y\) be a morphism such that \(\varphi i\) is homotopic to \(g\) and \(p\varphi\) to~\(g'\). There is a morphism \(\overline\varphi\) homotopic to \(\varphi\) with \(\overline\varphi i=g\) and \(p\overline\varphi=g'\) if and only if one can choose a homotopy \(k\) from \(\varphi i\) to \(g\) and a homotopy \(h\) from \(p\varphi\) to \(g'\) such that the homotopies \(pk\) and \(hi\) from \(p\varphi i\) to \(pg=g'i\) are homotopic with fixed ends. If \(Y'\) is the final object, this is always possible.
+\end{proposition}
+\sourcecredit{Cote~107, scans~21 and~23 \cite{GrothCote107}. He refers to \cite[Ch.~II, \S2, Proposition~4]{Quillen1967}. For homotopies with \(pk=hi\) see also \cite[pp.~436--437]{Hua2026OpenProblems}.}
+
+\begin{proof}
+Let \(P\) be the fiber product of \(\Map(X,Y)\) and \(\Map(X',Y')\) over \(\Map(X,Y')\). The map \(\Map(X',Y)\to P\) is a Kan fibration of Kan complexes, by Quillen's axiom SM7. So there is a morphism \(\overline\varphi\) as required if and only if there is a path in \(P\) from \((\varphi i,p\varphi)\) to \((g,g')\). Such a path is a pair \((k,h)\) with \(pk=hi\). If \(pk\) and \(hi\) are only homotopic with fixed ends, one can change \(k\) such that they become equal, because \(\Map(X,Y)\to\Map(X,Y')\) is a fibration.
+\end{proof}
+
+He adds that the condition is presumably not always satisfied. This is right. Let \(i\) be the inclusion of \(\{0,1\}\) in the interval \([0,1]\) and \(p\) the covering \(\mathbb R\to S^1\). Let \(g=0\), let \(g'\) be a loop of degree~\(1\), and let \(\varphi=0\). Then \(\varphi i=g\), and \(p\varphi\) is homotopic to~\(g'\), but the path in \(\mathbb R\) over \(g'\) that begins at \(0\) does not end at~\(0\). A diagram that commutes up to homotopies which are themselves compatible, in all orders, can always be replaced by a commutative one \cite[Proposition~(6.1), p.~37]{Vogt1973}. More on this is in Chapter~30 of Tome~VI.B~\cite{TomeVIB}.
+
+\subsection*{Retractions}
+
+On scan~25 he tries to show that the map in part~(a) of the theorem is injective. Let \(f\) and \(f'\) be two maps from \(X_\infty\) to \(Y\) whose restrictions to every \(X_n\) are homotopic. One has to extend a map from \(X_\infty\amalg X_\infty\) to \(X_\infty\times\Delta^1\), and one knows that this is possible for every~\(n\). He puts it in the following form. Let \(Y\subset Z_0\subset Z_1\subset\cdots\) be simplicial sets with the union \(Z_\infty\), where \(Y\) is a Kan complex. For every \(n\) let there be a retraction \(Z_n\to Y\). Is there a retraction \(Z_\infty\to Y\)? He notes that the whole point is to see that \(\lim\pi_0\underline{\mathrm{Retr}}(Z_n,Y)\) is not empty.
+
+\begin{proposition}\label{prop:vi5-retractions}
+Let \(\underline{\mathrm{Retr}}(Z_n,Y)\) be the fiber of \(\Map(Z_n,Y)\to\Map(Y,Y)\) over the identity.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item There is a retraction \(Z_\infty\to Y\) if and only if \(\lim\pi_0\underline{\mathrm{Retr}}(Z_n,Y)\) is not empty. This is so if these sets are finite and not empty.
+\item There is a sequence such that every \(Z_n\) has a retraction to \(Y\), but \(Z_\infty\) has none.
+\end{enumerate}
+\end{proposition}
+\sourcecredit{Cote~107, scan~25 \cite{GrothCote107}.}
+
+\begin{proof}
+(a) The restriction maps between the \(\underline{\mathrm{Retr}}(Z_n,Y)\) are Kan fibrations, and the inverse limit is \(\underline{\mathrm{Retr}}(Z_\infty,Y)\). So the proof of part~(a) of the theorem applies. An inverse limit of a sequence of finite non-empty sets is not empty.
+
+(b) In the example let the maps \(X_n\to X_{n+1}\) be inclusions of simplicial sets with the union \(X_\infty\), and let \(f\colon X_\infty\to Y\) be a phantom map to a Kan complex \(Y=K(\Z,2)\). Let \(CX_n\) be the cone, and let \(Z_n\) be the amalgamated sum of \(Y\) and \(CX_n\) under~\(X_n\). A retraction \(Z_n\to Y\) is a map \(CX_n\to Y\) that is equal to \(f\) on \(X_n\), that is, a homotopy from \(f|_{X_n}\) to a constant map. So there is one for every finite \(n\), but not for \(n=\infty\).
+\end{proof}
+
+So this is indeed the whole point, and in general the inverse limit is empty.
+
+\subsection*{Longer systems}
+
+A countable filtering system contains a cofinal sequence. For uncountable systems part~(a) of the theorem is no longer true. Arlin and Christensen showed this for the wedges of circles that are indexed by the ordinals below an ordinal of uncountable cofinality \cite[Theorem~3.1]{ArlinChristensen2023}. Here is an example with simply connected spaces.
+
+\begin{example}\label{ex:vi5-omega-one}
+For a countable ordinal \(\alpha\) let \(F_\alpha\) be the group of the functions with values in \(\Z\) that are defined on the countable ordinals \(\xi\ge\alpha\) and are different from \(0\) only for countably many~\(\xi\). For \(\alpha\le\beta\) the restriction is a homomorphism \(F_\alpha\to F_\beta\). Every such function is \(0\) for all large~\(\xi\), so \(\colim F_\alpha=0\). The direct limit of the simplicial abelian groups \(X_\alpha=K(F_\alpha,2)\) is therefore contractible. We show that there are compatible elements \(x_\alpha\in[X_\alpha,K(\Z,3)]\) that are not~\(0\).
+
+As \(H_2(X_\alpha)=F_\alpha\) and \(H_3(X_\alpha)=0\), we have \([X_\alpha,K(\Z,3)]=\mathrm{Ext}(F_\alpha,\Z)\). The kernel \(K_\alpha\) of \(F_0\to F_\alpha\) is the group \(\Z^\alpha\) of all functions on the ordinals \(\xi<\alpha\), because \(\alpha\) is countable. We have \(F_0=K_\alpha\oplus F_\alpha\), and \(F_0\) is the union of the~\(K_\alpha\). So \(\mathrm{Ext}(F_\alpha,\Z)\) consists of the elements of \(\mathrm{Ext}(F_0,\Z)\) whose restriction to \(K_\alpha\) is~\(0\). Hence it is enough to find an extension \(E\) of \(F_0\) by \(\Z\) that splits over every \(K_\alpha\), but does not split over~\(F_0\).
+
+By a theorem of Todorcevic there are functions \(s_\alpha\colon\alpha\to\Z\), for all countable ordinals \(\alpha\), such that for \(\alpha<\beta\) the functions \(s_\alpha\) and \(s_\beta|_\alpha\) differ only at finitely many places, whereas there is no function \(s\) on the set of all countable ordinals such that every \(s|_\alpha\) differs from \(s_\alpha\) only at finitely many places \cite[Theorem~2.4]{BergfalkLambieHanson2019}. Let \(c_{\alpha\beta}\colon K_\alpha\to\Z\) be the homomorphism \(k\mapsto\sum_{\xi<\alpha}(s_\beta(\xi)-s_\alpha(\xi))k(\xi)\), a finite sum. Let \(E\) be the direct limit of the groups \(K_\alpha\oplus\Z\) for the homomorphisms \((k,n)\mapsto(k,n+c_{\alpha\beta}(k))\). It is an extension of \(F_0\) by \(\Z\) that splits over every~\(K_\alpha\). If it is split, there are homomorphisms \(v_\alpha\colon K_\alpha\to\Z\) with \(v_\alpha=c_{\alpha\beta}+v_\beta|_{K_\alpha}\). By a theorem of Specker every homomorphism \(\Z^\alpha\to\Z\) is of the form \(k\mapsto\sum v_\alpha(\xi)k(\xi)\), where \(v_\alpha(\xi)\ne0\) only for finitely many~\(\xi\) \cite{Specker1950}. Then the functions \(s_\alpha+v_\alpha\) are compatible with each other and define a function~\(s\) of the kind that does not exist.
+\end{example}
+
+So the homotopy direct limit of this system is a point, and it is not a weak direct limit. A weak direct limit of the system is not contractible, although the direct limits of all homotopy groups are trivial. Arlin and Christensen conjectured that there are chains of arbitrarily large length with this defect also in the homotopy category of pointed connected spaces, that is, chains without a weak direct limit whose homotopy groups are the direct limits of the homotopy groups \cite[pp.~2977--2978]{ArlinChristensen2023}. Claude Opus~5.6 proved the conjecture \cite[Theorem~A, p.~2 and proof on pp.~4--6]{SpheresNotBounded2026}. For every ordinal \(\kappa\) of uncountable cofinality and all \(p,q\ge1\) the spaces \(\bigl(\bigvee_{\beta<\alpha}S^p\bigr)\times S^q\) with \(\alpha<\kappa\) form such a chain. Freyd proved a result in the same direction for the other half. For every cardinal number \(\kappa\) there are finite-dimensional CW complexes \(X\), \(Y\) and a map \(X\to Y\) that is not homotopic to a constant map, although its restriction to every subcomplex with fewer than \(\kappa\) cells is \cite[p.~1 of the reprint]{Freyd1970}.
+
+Grothendieck returned to the matter in Section~69 of \emph{Pursuing Stacks}. The homotopy direct limit, or ``integrated homotopy type'', of a system cannot be described in terms of a functor \(I\to\Hot\). One needs a functor from \(I\) to a category of models such as \(\Cat\) \cite[scan~15]{GrothCote134-5}. A derivator therefore contains a category \(D(I)\) for every \(I\), and not only the category \(D(e)\) (Chapter~\ref{ch:vi5-derivator-beginnings}). In \(\Cat\) itself filtering direct limits have the correct homotopy type. The categories \(I\) for which this is true for all functors \(I\to\Cat\) are those whose connected components are filtering \cite[Theorem~6.1, pp.~11--14]{StrictColimits2026}.
+\section{Total asphericity and faithful inverse images}
+\label{sec:vi5-total-asphericity}
+
+Two different pages of \emph{Pursuing Stacks} bear the number~350. Cote~114, scan~4, contains a proposed answer to the question on the preceding sheet. Can one recognize total asphericity just by testing connectedness? The other page~350, in cote~134-6, scan~33, uses total asphericity as a hypothesis. The distinction matters even for reflexive graphs.
+
+The five sheets of cote~114 belong with the work of July~1983 \cite[scans~2--6]{GrothCote114}. Scan~2 lists nine subjects for the following chapters. The table at the end of this chapter follows each of them. Scans~5 and~6 ask what inverse images of presheaves detect.
+
+\subsection*{A proposition that was withdrawn}
+
+Grothendieck asks two questions on the withdrawn page. Fix a basic localizer \(W\). Suppose the product \(a\times b\) in \(\widehat A\) of each pair of representables is \(W\)-aspheric, that is, \(A/(a\times b)\to e\) belongs to \(W\). Must \(A\) itself be \(W\)-aspheric? Does the test depend on \(W\)?
+
+The first question comes from the explicit extra clause in Definition~1 of \S65\,A \cite[p.~170, scan~83]{GrothCote134-4}. For nonempty \(A\) this clause follows from Proposition~\ref{prop:vi4-bl-total}(a). Thus for such \(A\) the product condition says exactly that \(A\) is totally \(W\)-aspheric.
+
+For the second question put \(W_0=\{u:\pi_0(u)\text{ is bijective}\}\). The assumption called Loc~4 in the typescript is \(W\subseteq W_0\) \cite[p.~260, formula~(10), scan~74]{GrothCote134-5}. Under this assumption Proposition~4 on the withdrawn page proposes the equivalence of the following three conditions.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item \(A\) is totally \(W_\infty\)-aspheric.
+\item \(A\) is totally \(W\)-aspheric.
+\item \(A\) is not empty, and the presheaves \(a\times b\) with \(a,b\in A\) are \(0\)-connected.
+\end{enumerate}
+The proof breaks off in the discussion of \(W_0\). There is a second question of identification here. The \emph{top} of the same sheet deals with functors \(i\colon A\to M\) with contractible values. Its connectedness test concerns \(i^*(x)\) for generators \(x\) of a contractibility structure. This is the test retained in Proposition~4(b)(iii) on the other page~350 \cite[pp.~349--351, scans~32--34]{GrothCote134-6}. There Grothendieck assumes that \(A\) is totally \(W\)-aspheric and every representable has a section over the terminal presheaf. Under the equivalent conditions of~(b), nontriviality of the contractibility structure on \(M\) then makes \(A\) a strict \(W\)-test category. Compare Theorem~\ref{thm:vi4-co-functor} for ordinary weak equivalences. At the beginning of \S96, dated 8~July, he describes putting aside several unsuccessful attempts.
+
+For a nonempty \(A\) the category of cospans from \(a,b\) in \(A^{\op}\) is \((A/(a\times b))^{\op}\). Hence (iii) means that \(A^{\op}\) is sifted, by \cite[Theorem~1.6]{AdamekRosicky2001}. Condition~(i) means that \(A^{\op}\) is homotopy sifted \cite[arXiv v2, Theorem~4.4 and Remark~4.5(1), pp.~15--16]{Rosicky2007}. Both conditions test the diagonal. The test on all functors \emph{out of} a category in \emph{Les D\'erivateurs} is discussed on p.~\pageref{vi4-total-actions}.
+
+\begin{correction}\label{corr:vi5-total-asphericity-abandoned}
+For \(W\subseteq W_0\) condition \textup{(i)} implies \textup{(ii)}, and \textup{(ii)} implies \textup{(iii)}. The converse implications are false in general.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Let \(W\) and \(W'\) be basic localizers. The totally \(W\)-aspheric categories are the same as the totally \(W'\)-aspheric ones if and only if the \(W\)-aspheric categories are the same as the \(W'\)-aspheric ones.
+\item Let \(n\ge0\), and let \(W_n\) be the class of the functors that induce isomorphisms on \(\pi_i\) for \(i\le n\). If \(A\) is totally \(W_n\)-aspheric, then \(A\) is \((n+1)\)-connected, and for all presheaves \(F\) and \(G\) on \(A\) the map \(|A/(F\times G)|\to|A/F|\times|A/G|\) induces isomorphisms on \(\pi_i\) for \(i\le n\) and epimorphisms on~\(\pi_{n+1}\).
+\end{enumerate}
+\end{correction}
+\sourcecredit{For the two implications, the verification for \(W_0\) and examples outside Loc~4, see \cite[\S75, Lemmas~75.1--75.3 and discussion, pp.~420--423]{Hua2026OpenProblems}. There \(W_\infty\) denotes the intersection of the basic localizers. Its identification with the usual weak equivalences uses Cisinski's Theorem~\ref{thm:vi4-bl-minimal}. In \cite[Definitions~6.1 and~7.1, Remark~7.2(2)]{Du2023} the opposite of a totally \(W_n\)-aspheric category is \((n+1)\)-sifted. Proposition~7.6 there treats products in \(n\)-truncated spaces. The assertion on \(\pi_{n+1}\) in~(b) uses the stronger comparison of Theorem~6.2(1), (6) there, as explained below.}
+
+For example, (iii) forces \(A\) to be simply connected by~(b) with \(n=0\). Each category \(A/(a\times b)\), however, need only be connected. Take \(A=\Delta_{\le1}\), the opposite of the reflexive pair of \cite[arXiv v2, Remark~4.5(e),(f)]{Rosicky2007}. This also answers the earlier question on products of connected objects (Proposition~\ref{prop:vi4-co-zero-connected}(a)). The representables have sections and all four products are connected. In the product of \([1]\) with itself there are four vertices and \(3^2\) edges, four of which are degenerate. The five remaining edges are the sides of the square and its increasing diagonal. There are no two-cells. Collapsing a spanning tree leaves two circles joined at a point. This computes the homotopy type of the category of elements by the skeleton description in Proposition~\ref{prop:vi4-bl-truncated}.
+
+More generally, for \(m\ge1\) every object of \(\Delta_{\le m}\) has a point and this category is totally \(W_{m-1}\)-aspheric but fails total \(W_m\)-asphericity (the same proposition and \cite[Example~7.7]{Du2023} for the positive assertion). Once total \(W\)-asphericity is assumed, the further test for being a strict \(W\)-test category is independent of \(W\subseteq W_0\). It is failure of cofilteredness, by Proposition~\ref{prop:vi4-bl-total}(c).
+
+\begin{proof}
+Theorem~\ref{thm:vi4-bl-minimal} and Loc~4 give \(W_\infty\subseteq W\subseteq W_0\). This proves the implications. For \(\Delta_{\le1}\) the converse implications are false, the first one with \(W=W_0\) and the second one with \(W=W_\infty\).
+
+(a) The definition of total \(W\)-asphericity mentions only \(W\)-aspheric categories, so the condition is sufficient. For the converse let \(X\) be a simplicial set, and let \(A_X\) be the category that is obtained from \(\Delta\) by adding an object \(a\) with \(\Hom([n],a)=X_n\), with no other arrow \(a\to a\) than the identity, and with no arrows \(a\to[n]\). We show that \(A_X\) is totally \(W\)-aspheric if and only if \(X\) is \(W\)-aspheric. If we take for \(X\) the nerves of small categories, we see that the condition is necessary.
+
+There are no elements of \([m]\times[n]\) or \([n]\times a\) over \(a\). Their categories of elements are the simplex categories of \(\Delta^m\times\Delta^n\) and \(\Delta^n\times X\). The first has contractible nerve and the second has the homotopy type of \(X\). Taking \(n=0\) proves necessity.
+
+For \(a\times a\) there is one more object besides the simplices of \(X\times X\), namely \((a,\id_a,\id_a)\). A simplex admits a map to it precisely when the two coordinates coincide, and then the map is unique. In a chain ending with a nonidentity map to the new object, all preceding simplices therefore lie in the diagonal. The nerve is obtained by attaching a cone along the nerve of \(\Delta/X\). This is an inclusion of simplicial subsets, so we obtain a homotopy pushout
+\[
+ |A_X/(a\times a)|\simeq
+ (|X|\times|X|)\amalg^{h}_{|X|}* .
+\]
+Here the attaching map is the diagonal by naturality of the simplex category construction. If \(|X|\to *\) belongs to \(\overline W\) of Theorem~\ref{thm:vi4-bl-dictionary}, so does its product with \(|X|\), by taking the colimit of the constant map over \(\Delta/X\). Composition gives \(|X|\times|X|\to *\) in \(\overline W\). Cobase change of \(|X|\to *\) along the diagonal gives the map from the product to the pushout in \(\overline W\), again by (S2). Two out of three proves sufficiency.
+
+(b) Write \(p\colon E=A/(F\times G)\to D=A/F\times A/G\) for the comparison. Over \(d=((a,x),(b,y))\) an object of \(E/d\) amounts to a pair \(c\to a,\ c\to b\). Its two labels at \(c\) have to be the restrictions of \(x,y\). This identifies \(E/d\) with \(A/(a\times b)\), including the arrows. Thus \(\tau_{\le n}|E/d|\simeq *\).
+
+The map \(p\) is left \((n+1)\)-cofinal in Du's convention. Apply \cite[Theorem~6.2(6) and Remark~6.3]{Du2023} with the constant point on \(D^{\op}\) and values in spaces. The conclusion concerns truncation \emph{over the target}. Here is the argument in this case. The left Kan extension along \(p\) of the constant point has value \(|E/d|\) at \(d\). Composing left Kan extensions gives
+\[
+ |E|\simeq\colim_{d\in D}|E/d|\longrightarrow
+ \colim_{d\in D}* \simeq |D|.
+\]
+This is \(|p|\). The maps with \(n\)-connected homotopy fibers are the left class of the factorization system with \(n\)-truncated right class. They are closed under colimits in the arrow category \cite[Proposition~5.2.8.6(7) and Example~5.2.8.16]{LurieHTT}. Thus every homotopy fiber of \(|p|\) is \(n\)-connected. The homotopy exact sequence gives the asserted isomorphisms and surjections.
+
+Take \(F=G=e\). The map is now the diagonal of \(|A|\). Its surjectivity on components and nonemptiness give connectedness. At any base point its surjectivity on each group through degree \(n+1\) forces that group to be trivial. This proves~(b).
+\end{proof}
+
+\subsection*{Faithful inverse images}
+
+Scans~5 and~6 are about a category \(M\) with an asphericity structure \(M_{\mathrm{as}}\) in the sense of Section~\ref{sec:vi4-as-structures}. Let \(i\colon A\to M\) be a functor with values in \(M_{\mathrm{as}}\) such that \(M_{\mathrm{as}}\) consists of all objects \(x\) of \(M\) for which \(A/x\) is aspheric. Is the functor \(i^*\colon M\to\widehat A\), \(i^*(x)(a)=\Hom(i(a),x)\), conservative and faithful?
+
+For restriction \(f^*\colon\widehat B\to\widehat A\), scan~5 compares three tests. The last of them, in the margin, asks only that the objects \(f(a)\) generate \(B\) as a cosieve. It tests emptiness. The first two test equality of arrows and invertibility. What separates them from the last is a splitting.
+
+\begin{correction}\label{corr:vi5-aspheric-faithful-restriction}
+Let \(f\colon A\to B\) be a functor between small categories.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \(f^*(F)=\varnothing\) implies \(F=\varnothing\) for all presheaves \(F\) on \(B\) if and only if for every object \(b\) of \(B\) there are an object \(a\) of \(A\) and an arrow \(f(a)\to b\).
+\item Three conditions are equivalent, namely faithfulness of \(f^*\), conservativity of \(f^*\), and the requirement that every object of \(B\) be a retract of some \(f(a)\).
+\end{enumerate}
+An aspheric functor satisfies the condition in \textup{(a)}, but not always the one in \textup{(b)}. An example is the inclusion of \(\{0\}\) in~\([1]\).
+\end{correction}
+\sourcecredit{For~(b) apply \cite[Proposition~4.1, p.~519]{AdamekElBashirSobralVelebil2001} to \(P=f^{\op}\), since the diagrams there are covariant. The same proposition also gives monadicity. Its authors trace the characterization of faithful restriction to the liberal functors of Carboni, Johnson, Street and Verity \cite{Carboni1994Modulated}. We give the argument with a sieve below.}
+
+\begin{proof}
+(a) For necessity apply reflection of emptiness to \(h_b\), which contains \(\id_b\). Thus \(f^*h_b\) has an element, an arrow \(f(a)\to b\). Conversely, such an arrow transforms an element of \(F(b)\) into an element of \(F(f(a))\).
+
+(b) The functor \(f^*\) commutes with direct and inverse limits. Two morphisms \(u,v\colon F\to G\) are equal if and only if the inclusion of their equalizer in \(F\) is an isomorphism. So \(f^*\) is faithful if it is conservative. A morphism is a monomorphism if and only if the two projections of its fiber square are equal, and it is an epimorphism if and only if the two injections into its amalgamated sum are equal. So \(f^*\) is conservative if it is faithful. Let \(b\) be an object of \(B\), and let \(S\subset b\) be the subpresheaf of the arrows with target \(b\) that factor through an object \(f(a)\) with \(a\in A\). We have \(f^*(S)=f^*(b)\). If \(f^*\) is conservative, then \(S=b\), and \(\id_b\) factors through some~\(f(a)\). Conversely, if \(b\) is a retract of \(f(a)\), then \(F(b)\) is a retract of \(F(f(a))\), naturally in~\(F\). So \(f^*\) is faithful if the last condition holds.
+
+In \([1]\) the inclusion of representables \(h_0\hookrightarrow h_1\) becomes an isomorphism at \(0\) alone. For faithfulness take the two maps from \(h_1\) to the presheaf with two elements at \(1\) and a single element at \(0\). They agree after restriction. Both comma categories for the inclusion \(\{0\}\to[1]\) have a single object and only its identity, so the inclusion is aspheric.
+\end{proof}
+
+An aspheric \(f\) does preserve and reflect \emph{weak} equivalences of presheaves. For every \(F\) the comparison \(|A/f^*F|\to |B/F|\) is an equivalence, naturally in \(F\), by Proposition~\ref{prop:vi4-elements}(c). Apply two out of three in the square for \(F\to G\). This explains why the homotopy test survives the loss of information at~\(1\).
+
+For general \(i\), Grothendieck considers first \(A=\varnothing\) and then \(A=e\) \cite[scans~5--6]{GrothCote114}. In the first case \(M_{\mathrm{as}}\) is empty and the target of \(i^*\) is terminal. In the second, write \(a=i(*)\). An object \(x\) belongs to \(M_{\mathrm{as}}\) precisely when \(\Hom(a,x)\) is a singleton. The discrete category with at least two objects suggested on scan~6 does not witness a failure. Between given objects there is at most one arrow, and all arrows are invertible. Even identifying several objects would violate neither test. Take instead the disjoint sum of \(\{a\}\) and the category \(u\rightrightarrows v\) with two distinct parallel arrows. Here \(M_{\mathrm{as}}=\{a\}\) and \(i^*\) takes both arrows to the identity of the empty set. It loses both faithfulness and conservativity.
+
+Scan~6 next requires that the restricted Yoneda functor \(M\to\widehat{M_{\mathrm{as}}}\) be faithful and conservative. This is necessary because \(i^*\) factors through it. But take \(M=\widehat{[1]}\), \(A=e\) and \(i(*)=h_0\). Then \(i^*(F)=F(0)\), and \(M_{\mathrm{as}}\) consists of the \(F\) with \(F(0)\) a singleton. It contains both representables, so testing against all of \(M_{\mathrm{as}}\) detects equality and isomorphisms by Yoneda. Testing against \(h_0\) alone fails as above. A sufficient additional assumption is that every \(x\in M_{\mathrm{as}}\) be a retract of some \(i(a)\). Indeed \(\Hom(x,-)\) is then a natural retract of \(\Hom(i(a),-)\), so equality and invertibility detected on the latter pass to the former.
+
+\subsection*{Direct images}
+
+The last lines of scan~6 are crossed out. Let \(f^*\colon M'\to M\) be a functor that commutes with inverse limits. If all functors from \(M'\) to the category of sets that commute with inverse limits are representable, then \(f^*\) has a left adjoint \(f_!\). This is right, because the functors \(\Hom(x,f^*(-))\) commute with inverse limits. He asks whether \(f_!\) should transform \(M_{\mathrm{as}}\) into~\(M'_{\mathrm{as}}\), and in particular whether \(f_!\colon\widehat A\to\widehat B\) transforms aspheric presheaves into aspheric presheaves if \(f\colon A\to B\) is an aspheric functor. He begins with the case where \(B\) is the terminal category. Then it is true, since \(f_!(F)\) is the singleton \(\pi_0|A/F|\) for aspheric \(F\). In general it is not true.
+
+\begin{counterexample}\label{ce:vi5-direct-image-aspheric}
+Let \(B\) be the category with objects \(x\) and \(b\), a final object \(e\), and two arrows \(s,t\colon x\to b\). Let \(A\) be the category with objects \(x\), \(c\), \(d\) and a final object \(e\), with arrows \(s\colon x\to c\) and \(u\colon c\to d\), and with a second arrow \(t\ne us\) from \(x\) to~\(d\).
+\[
+\begin{tikzcd}[column sep=2.6em, row sep=1.6em]
+A: & x \arrow[r,"s"] \arrow[rr,bend right=32,"t"'] & c \arrow[r,"u"] & d \arrow[r] & e
+&& B: & x \arrow[r,shift left,"s"] \arrow[r,shift right,"t"'] & b \arrow[r] & e
+\end{tikzcd}
+\]
+Let \(f\colon A\to B\) be the functor that sends \(c\) and \(d\) to \(b\), \(u\) to \(\id_b\), and the other objects and arrows to those with the same name. Then \(f\) is aspheric. Let \(F\) be the amalgamated sum of two copies of \(e\) under \(c\) in~\(\widehat A\). Then \(F\) is aspheric, and \(f_!(F)\) has the homotopy type of the sphere~\(S^2\).
+\end{counterexample}
+
+\begin{proof}
+For the asphericity of \(f\) use the categories of arrows \emph{to} an object of \(B\). The category \(A/x\) is a point and \(A/e=A\) has a final object. In \(A/b\) the object \((d,\id_b)\) is final. In fact the two objects \((x,s),(x,t)\) have unique maps to it, given respectively by \(us\) and \(t\), and \((c,\id_b)\) maps to it by \(u\).
+
+The map \(h_c\to h_e\) is monic, since there is at most one map to \(c\) from any object. The three representables in the pushout defining \(F\) have contractible categories of elements. By Proposition~\ref{prop:vi4-elements}(a) the pushout therefore gives a contractible space.
+
+The left adjoint \(f_!\) preserves pushouts and sends \(h_a\) to \(h_{f(a)}\) by Yoneda. Thus \(f_!F=h_e\amalg_{h_b}h_e\). Now \(h_b\to h_e\) identifies the two arrows at \(x\). In sets the pushout of two copies of the same map depends only on its image. Hence we may replace \(h_b\) in this pushout by its image in \(h_e\), supported on \(x,b\). Its category of elements has exactly the two parallel nonidentity arrows \(s,t\), so its nerve realizes to a circle. Applying Proposition~\ref{prop:vi4-elements}(a) to this monomorphism gives the suspension of the circle, namely \(S^2\).
+\end{proof}
+
+Why can this happen? For the left Kan extension at \(b\in B\) the arrows now go \emph{from} \(b\). Write \(b\backslash A\) for the category of pairs \((a,b\to f(a))\). In spaces the pointwise formula and composition of left Kan extensions give
+\[
+ (\mathbb L f_! F)(b)\simeq\colim_{(b\backslash A)^{\op}} F(a),
+ \qquad
+ \colim_{B^{\op}}\mathbb L f_!F\simeq\colim_{A^{\op}}F\simeq|A/F|.
+\]
+This holds for every \(f\). Indeed, extending to a point in two steps or one gives left adjoints to the same constant diagram functor \cite[Proposition~4.3.3.7]{LurieHTT}. For the first formula, a compatible family of maps from the displayed colimits to \(G(b)\), natural in \(b\), restricts at the identity arrows to a map \(F\to f^*G\). Conversely, on the term indexed by \(b\to f(a)\) one composes \(F(a)\to G(f(a))\) with restriction to \(b\). These operations are inverse by naturality and work for families parametrized by any space. This gives the adjunction.
+
+The ordinary \(f_!\) takes components in the first formula before forming the second colimit. If each component of \(b\backslash A\) is cofiltered for every \(b\), nothing is lost. To see this, on a filtered category two elements representing the same colimit class agree at some common successor, by taking a cocone over a finite zigzag. Thus each nonempty component of the category of elements of the set diagram is filtered too. Parallel arrows can be equalized in the base and the labels then agree automatically. Each such component has contractible nerve, since every finite diagram has a cocone. The colimit in spaces is therefore equivalent to the discrete colimit.
+
+In the example, \(x\backslash A\) has final object \((e,x\to e)\), but \((x,\id_x)\) and \((c,t)\) have no common predecessor. The only possible underlying object is \(x\), and \(x\to c\) maps to \(s\). One can see precisely what is lost at \(x\). The diagram for \(F\) is two copies of the point glued along the restriction of \(h_c\). The latter is supported on \((x,\id_x),(c,s),(c,t)\), with just one nonidentity arrow before taking opposites, from the first to the second. Its colimit in spaces is two points. The gluing maps are objectwise monomorphisms, so the homotopy colimit for \(F\) at \(x\) is the suspension of two points, a circle. The ordinary Kan extension replaces this circle by a single point.
+\section{The duality between presheaves on \texorpdfstring{\(A\)}{A} and on the opposite category}
+\label{sec:vi5-isbell-duality}
+
+To a small category \(A\) belong two categories of presheaves, the category \(\widehat A\) of the functors \(A^{\op}\to\Set\) and the category \(A^\vee=\widehat{A^{\op}}\) of the functors \(A\to\Set\). In cote~115 \cite{GrothCote115}, with the title ``\,`Correspondances' fonctorielles. Dualit\'e des topos'', Grothendieck asks how each of them can be described by the other, and whether both can be joined in one category. There are two pairings between \(\widehat A\) and~\(A^\vee\). The first one is the duality of Isbell. For an ordered set it leads to the completion by cuts, as in Dedekind's construction of the real numbers. The second one is the contraction, which commutes with direct limits. In \emph{Pursuing Stacks} he asks whether the second one can be generalized to arbitrary topoi (cote~134-5, scans~17 and~18 \cite{GrothCote134-5}).
+
+For an object \(a\) of \(A\) we write \(h_a=\Hom(-,a)\in\widehat A\) and \(h^a=\Hom(a,-)\in A^\vee\).
+
+\subsection*{Functors of several variables}
+
+Let \(M\) be a category with small direct limits. Every functor \(A\to M\) has a unique extension to a functor \(\widehat A\to M\) that commutes with small direct limits \cite[Theorem~4.51]{Kelly1982}. We apply this to the opposite categories. If \(M\) has small inverse limits, then every functor \(A^{\op}\to M\) has a unique extension to a functor \(\widehat A^{\op}\to M\) that commutes with small inverse limits. Grothendieck calls the functors of the first kind the cosheaves on \(A\) with values in \(M\), and those of the second kind the sheaves (scan~15). So the category of the sheaves with values in \(M\) and the category of the cosheaves with values in \(M^{\op}\) are opposite to each other. In particular a presheaf \(\Phi\) on \(A\) defines the functor \(\Hom(-,\Phi)\) on \(\widehat A^{\op}\), which commutes with inverse limits, and also a functor on \(A^\vee\) that commutes with direct limits. This second functor is the contraction with~\(\Phi\), which we describe below. On scan~6 he considers functors of two and of finitely many variables.
+
+\begin{proposition}\label{prop:vi5-several-variables}
+Let \(A_1,\dots,A_n\) be small categories.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Let \(M\) be a category with small direct limits. Every functor \(A_1\times\cdots\times A_n\to M\) has a unique extension to a functor \(\widehat A_1\times\cdots\times\widehat A_n\to M\) that commutes with small direct limits in each variable.
+\item The category \((A_1\times\cdots\times A_n)^\wedge\) is equivalent to the category of the functors
+\[
+  A_1^\vee\times\cdots\times A_n^\vee\to\Set
+\]
+that commute with small direct limits in each variable, and also to the category of the functors
+\[
+  \widehat A_1^{\op}\times\cdots\times\widehat A_n^{\op}\to\Set
+\]
+that commute with small inverse limits in each variable.
+\end{enumerate}
+\end{proposition}
+\sourcecredit{\citet[scans~4 and~6]{GrothCote115}; \cite[Theorem~4.51]{Kelly1982}.}
+
+\begin{proof}
+(a) One extends the functor in one variable after the other. Each time the values of the extension are direct limits, and these commute with the direct limits in the other variables. (b) Apply (a) to the categories \(A_i^{\op}\) with \(M=\Set\), and to the categories \(A_i\) with \(M=\Set^{\op}\).
+\end{proof}
+
+His diagram on scan~6 has the form of a wheel with eleven categories, and he writes beside it that all arrows in it are equivalences. For nine of the categories this is true.
+
+\begin{correction}\label{corr:vi5-mixed-variables}
+According to scan~6 the category \((A\times B)^\wedge\) is also equivalent to the category of the functors \(\widehat A^{\op}\times B^\vee\to\Set\) that commute with small inverse limits in the first variable and with small direct limits in the second one. But there is no functor with these two properties.
+\end{correction}
+
+\begin{proof}
+Let \(F\) be such a functor. The empty presheaf \(\varnothing\) is the final object of \(\widehat A^{\op}\), so \(F(\varnothing,\Psi)\) has one element for every~\(\Psi\). The empty functor \(\varnothing\) is the initial object of \(B^\vee\), so \(F(\Phi,\varnothing)\) is empty for every~\(\Phi\). For \(F(\varnothing,\varnothing)\) this is a contradiction.
+\end{proof}
+
+The reason for the mistake is that \(\widehat B\) is equivalent to the category of the functors \(B^\vee\to\Set\) that commute with direct limits, but an inverse limit of such functors, formed for each \(\Psi\in B^\vee\) separately, does not commute with direct limits in general. A presheaf \(X\) on \(A\times B\) defines two functors on \(\widehat A^{\op}\times B^\vee\). For the first one we form the presheaf \(X(\Phi)=\Hom(\Phi,X)\) on \(B\) and put \(F_1(\Phi,\Psi)=X(\Phi)*_B\Psi\). For the second one we form the presheaf \(X*_B\Psi\) on \(A\) and put \(F_2(\Phi,\Psi)=\Hom(\Phi,X*_B\Psi)\). The functor \(F_1\) commutes with direct limits in \(\Psi\), and \(F_2\) with inverse limits in~\(\Phi\). There is a natural map \(F_1\to F_2\). It is bijective if \(\Phi\) or \(\Psi\) is representable, but not in general. The same remark applies to the formula at the foot of scan~6 if both kinds of variables occur in it.
+
+As a precaution he restricts himself to finite families of variables. This is necessary. Let \(A_i\), for \(i\in\mathbb N\), be the category with one arrow. Then \(A_i^\vee=\Set\), and the product of the \(A_i\) has only one arrow too. Consider the two functors
+\[
+  (S_i)\mapsto\prod_iS_i,\qquad (S_i)\mapsto\Bigl(\prod_iS_i\Bigr)\times\Bigl(\prod_iS_i\Bigr)\big/{\sim},
+\]
+where two families are equivalent if they differ for finitely many \(i\) only. Both commute with direct limits in each variable, because the second factor on the right does not change if one replaces a single set \(S_i\ne\varnothing\) by another one. Both have the value \(e\) if all \(S_i\) are equal to~\(e\). But they are not isomorphic. If \(S_i=\{0,1\}\) for all \(i\), then the automorphisms of the family \((S_i)\) permute the elements of the first set transitively, but not those of the second one.
+
+\subsection*{The two pairings}
+
+For \(\Phi\in\widehat A\) and \(\Psi\in A^\vee\) let \(H_A(\Phi,\Psi)\) be the set of the families of maps \(\Phi(a)\times\Psi(b)\to\Hom(a,b)\) that are natural in \(a\) and~\(b\). With
+\[
+  \varphi_A(\Phi)(b)=\Hom(\Phi,h_b),\qquad \psi_A(\Psi)(a)=\Hom(\Psi,h^a)
+\]
+we have (scan~8)
+\[
+  H_A(\Phi,\Psi)=\Hom(\Phi,\psi_A(\Psi))=\Hom(\Psi,\varphi_A(\Phi)).
+\]
+So the functors \(\varphi_A\colon\widehat A^{\op}\to A^\vee\) and \(\psi_A\colon(A^\vee)^{\op}\to\widehat A\) form an adjoint pair, with the adjunction morphisms
+\[
+  \alpha_\Phi\colon\Phi\to\psi_A\varphi_A(\Phi),\qquad \beta_\Psi\colon\Psi\to\varphi_A\psi_A(\Psi).
+\]
+They exchange \(h_a\) and \(h^a\), and \(\alpha\) and \(\beta\) are isomorphisms for these objects. This is the conjugation of Isbell \cite[p.~544]{Isbell1960}. See \cite[Section~2]{AveryLeinster2021} and \cite[Section~11, pp.~80--81]{Hua2026OpenProblems}. As Grothendieck remarks, \(\varphi_A\) and \(\psi_A\) are the only functors that transform direct limits into inverse limits and that exchange \(h_a\) and~\(h^a\). In the same way \(H_A\) is the only extension of the functor \(\Hom_A\) that transforms direct limits in both variables into inverse limits.
+
+The contraction \(\Phi*_A\Psi\) is the quotient of the sum of the sets \(\Phi(a)\times\Psi(a)\) by the relations \((u^*x,y)\sim(x,u_*y)\) for the arrows \(u\) of~\(A\). It commutes with direct limits in both variables, and
+\[
+  h_a*_A\Psi=\Psi(a),\qquad \Phi*_Ah^a=\Phi(a).
+\]
+For a functor \(f\colon A\to B\) we denote by \(f^*\) the restriction of functors from \(B\) to \(A\), and by \(f_!\) its left adjoint, both for \(\widehat A\) and \(\widehat B\) and for \(A^\vee\) and~\(B^\vee\). Then (scan~10)
+\[
+  \Phi*_Af^*(\Psi)=f_!(\Phi)*_B\Psi,\qquad f^*(\Phi)*_A\Psi=\Phi*_Bf_!(\Psi).
+\]
+Since all functors commute with direct limits, it is enough to see this for representable \(\Phi\) and~\(\Psi\). For \(\Phi=h_a\) and \(\Psi=h^b\) both sides of the first formula are \(\Hom_B(b,f(a))\), and for \(\Phi=h_b\) and \(\Psi=h^a\) both sides of the second one are \(\Hom_B(f(a),b)\). On scan~3 he had written the second formula with \(H_A\) and \(H_B\) in the place of the contractions, with question marks. For \(\Phi=h_b\) and \(\Psi=h^a\) it would say that \(\Hom(f^*(h_b),h_a)\) is equal to \(\Hom_B(b,f(a))\). This is false. Let \(f\) be the functor from the point to \([1]\) with the value~\(0\), and let \(b=1\). Then the first set has one element, and the second one is empty.
+
+\subsection*{Three questions}
+
+At the end of scan~8 he asks three questions. Are \(\alpha_\Phi\) and \(\beta_\Psi\) isomorphisms only if \(\Phi\) and \(\Psi\) are representable? Are they always weak equivalences? (He doubts this.) Do \(\varphi_A\) and \(\psi_A\) transform weak equivalences into weak equivalences? Here the weak equivalences of \(A^\vee\) are those of the category of presheaves on~\(A^{\op}\).
+
+\begin{proposition}\label{prop:vi5-isbell-questions}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item The morphism \(\alpha_\Phi\) is an isomorphism for every direct factor \(\Phi\) of a representable presheaf, but in general also for other presheaves. If \(A\) is an ordered set, then the presheaves with this property are the subsets \(X\) of \(A\) that contain all lower bounds of the set of the upper bounds of~\(X\). For the ordered set \(\mathbb Q\) they correspond to the real numbers together with \(-\infty\) and~\(\infty\).
+\item Let \(K\) be a simplicial set. The morphism \(\alpha_K\) for \(A=\Delta\) is a weak equivalence if and only if \(K\) is empty or contractible.
+\item If \(A\) has a final object, then \(\varphi_A\) transforms all arrows into weak equivalences. If \(A=\Delta/X\), where \(X\) is the union of two edges of a triangle, then \(A\) is a test category, and \(\varphi_A\) transforms some weak equivalences into arrows that are not weak equivalences.
+\item The functor \(\psi_\Delta\) transforms some weak equivalences into arrows that are not weak equivalences.
+\end{enumerate}
+\end{proposition}
+\sourcecredit{The questions are on \citet[scan~8]{GrothCote115}. The reflexive completion consists of the \(\Phi\) for which \(\alpha_\Phi\) is invertible. Compare Isbell \cite[1.5, 1.8--9]{Isbell1960} and Avery and Leinster \cite[Sections~4--5]{AveryLeinster2021}. Here \(A\) is small, so the size conditions on \(\Phi\) and its conjugate in Isbell's definition hold automatically. For orders see \cite[Example~6.10]{AveryLeinster2021}. For a group of order greater than two the reflexive actions are, up to isomorphism, the empty, regular and one-point actions. For the group of order two the free action on two generators also occurs \cite[Example~6.5]{AveryLeinster2021}.}
+
+\begin{proof}
+(a) A direct factor of an isomorphism is an isomorphism. This gives the first assertion. Let \(A\) be an ordered set. For every \(\Psi\) the sets \(\psi_A(\Psi)(a)=\Hom(\Psi,h^a)\) have at most one element, because \(h^a\) has this property. So if \(\alpha_\Phi\) is an isomorphism, then \(\Phi\) is a subpresheaf of the final presheaf, that is, a subset \(X\) of \(A\) that contains with an element all smaller ones. Then \(\varphi_A(X)\) is the set of the upper bounds of \(X\), and \(\psi_A\varphi_A(X)\) is the set of the lower bounds of this set. The statement about \(\mathbb Q\) follows.
+
+(b) For \(\Psi\in\Delta^\vee\) let \(Q(\Psi)=\Hom(\Psi,h^{[0]})\). We have \(h^{[0]}([m])=[m]\). So an element of \(Q(\Psi)\) is a family of maps \(\Psi([m])\to[m]\) that is natural in \([m]\), and \(Q(\Psi)\) is an ordered set. An element of \(\psi_\Delta(\Psi)([n])=\Hom(\Psi,h^{[n]})\) is a sequence \(q_0\le\cdots\le q_n\) of elements of~\(Q(\Psi)\). So \(\psi_\Delta(\Psi)\) is the nerve of~\(Q(\Psi)\).
+
+Let \(K\) be a non-empty simplicial set and \(\Psi=\varphi_\Delta(K)\), so that \(\Psi([m])=\Hom(K,\Delta^m)\). For \(g\colon K\to\Delta^m\) let \(\max(g)\in[m]\) be the largest value of \(g\) at the vertices of~\(K\). This is natural in \([m]\), because the arrows of \(\Delta\) respect the order. So \(\max\) is an element of~\(Q(\Psi)\). It is the largest element. In fact \(g\) factors through the inclusion of \([\max(g)]\) in \([m]\), and since the elements \(q\) of \(Q(\Psi)\) are natural, \(q(g)\le\max(g)\). An ordered set with a largest element has a contractible nerve. So the target of \(\alpha_K\) is contractible. If \(K\) is empty, then \(\varphi_\Delta(K)\) is the final object \(e\) of \(\Delta^\vee\). The set \(Q(e)\) is empty, because the two arrows \([0]\to[1]\) have different values. So \(\alpha_\varnothing\) is an isomorphism.
+
+(c) Let \(z\) be a final object of~\(A\). For every presheaf \(\Phi\) the set \(\varphi_A(\Phi)(z)=\Hom(\Phi,h_z)\) has one element. This element is an initial object of the category \(A^{\op}/\varphi_A(\Phi)\). So all objects \(\varphi_A(\Phi)\) are aspheric.
+
+Now let \(A=\Delta/X\) as in the statement. By Theorem~\ref{thm:vi4-local-test} it is a test category, since \(X\) is contractible. For an object \(\sigma\) of \(A\) the arrow \(h_\sigma\to e\) of \(\widehat A\) is a weak equivalence. The set \(\varphi_A(e)(\tau)\), for a simplex \(\tau\colon\Delta^m\to X\), is the set of the sections of~\(\tau\). It is empty, because the image of \(\tau\) is contained in one of the two edges. So \(\varphi_A\) transforms \(h_\sigma\to e\) into the arrow \(\varnothing\to h^\sigma\), which is not a weak equivalence.
+
+(d) The arrow \(h^{[0]}\to e\) of \(\Delta^\vee\) is a weak equivalence between aspheric objects. By the proof of~(b), \(\psi_\Delta\) transforms it into \(\varnothing\to\Delta^0\).
+\end{proof}
+
+Part~(c) for the category \(A^{\op}\) says that \(\psi_A\) transforms all arrows into weak equivalences if \(A\) has an initial object. By (c) all objects \(\varphi_\Delta\psi_\Delta(\Psi)\) are aspheric. So for \(A=\Delta\) the morphism \(\beta_\Psi\) is a weak equivalence if and only if \(\Psi\) is aspheric.
+
+Even for finite \(A\) the reflexive completion need not be essentially small. The example is Isbell's \cite[Example~1]{Isbell1968}, as described by Avery and Leinster \cite[Example~8.7, p.~332]{AveryLeinster2021}. Here is the calculation. Write \(P(X,Y)\) for partial bijections, that is, bijections from subsets of \(X\) to subsets of \(Y\), with the usual partial composition. Take a two-element set \(B\) and the one-object category with monoid \(P(B,B)\). It has one empty, four singleton and two total maps.
+
+Every equivariant map \(P(B,X)\to P(B,Y)\) for the right action is postcomposition with a unique element of \(P(X,Y)\). Indeed the empty map must go to the empty map. Precomposition with the two partial identities on singletons shows that the image is determined one entry at a time. Interchanging the two positions shows that the same rule is used in each. Thus the rule is a partially defined function \(X\to Y\). It cannot identify two distinct points of its domain, since they can occur together in the image of a single map out of \(B\).
+
+Taking \(Y=B\) identifies the conjugate of \(P(B,X)\) with \(P(X,B)\). Inverting partial bijections gives the dual calculation, so that double conjugacy returns \(P(B,X)\) by evaluation. These reflexive objects are isomorphic precisely when the sets \(X\) are equipotent, by the description of equivariant maps. This gives a distinct isomorphism class for every small cardinal.
+
+\subsection*{Categories that contain both}
+
+On scan~11 Grothendieck considers the category \(\widetilde A\) of the triples \(H=(H_*,H^*,\alpha)\) with \(H_*\in\widehat A\), \(H^*\in A^\vee\) and \(\alpha\in H_A(H_*,H^*)\). An arrow from \(H\) to \(H'\) consists of two morphisms \(\varphi_*\colon H_*\to H'_*\) and \(\varphi^*\colon H'^*\to H^*\) such that
+\[
+  \alpha\bigl(u,\varphi^*(v)\bigr)=\alpha'\bigl(\varphi_*(u),v\bigr)\qquad\text{for all }u\in H_*(a),\ v\in H'^*(b).
+\]
+This is the category of couples of Isbell \cite{Isbell1966}, which is now called the Isbell envelope. If one replaces \(A\) by \(A^{\op}\), one obtains the opposite category (scan~12). If \(A\) is a full subcategory of a category \(B\), then every object \(x\) of \(B\) defines an object \(x^\natural\) of~\(\widetilde A\). Its components are the functors \(a\mapsto\Hom(a,x)\) and \(b\mapsto\Hom(x,b)\) on \(A\), and the pairing is the composition of arrows. We write \(i(\Phi)=(\Phi,\varphi_A(\Phi))\) and \(j(\Psi)=(\psi_A(\Psi),\Psi)\), with the obvious pairings. For \(B=\widehat A\) one has \(\Phi^\natural=i(\Phi)\).
+
+\begin{proposition}\label{prop:vi5-triples-isbell-envelope}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item The functors \(i\colon\widehat A\to\widetilde A\) and \(j\colon(A^\vee)^{\op}\to\widetilde A\) are fully faithful. The functor \(i\) has the right adjoint \(H\mapsto H_*\), and \(j\) has the left adjoint \(H\mapsto H^*\). The set of the arrows from \(i(\Phi)\) to \(j(\Psi)\) is \(H_A(\Phi,\Psi)\).
+\item The object \(i(\Phi)\) is isomorphic to an object \(j(\Psi)\) if and only if \(\alpha_\Phi\) is an isomorphism.
+\item Let \(A\) be a full subcategory of \(B\) that generates \(B\) by strict epimorphisms, or that cogenerates \(B\) by strict monomorphisms. Then the functor \(x\mapsto x^\natural\) from \(B\) to \(\widetilde A\) is fully faithful.
+\item Every functor \(f\colon A\to B\) has an extension \(\widetilde f\colon\widetilde A\to\widetilde B\), \((H_*,H^*)\mapsto(f_!(H_*),f_!(H^*))\), and \(\widetilde{gf}\) is canonically isomorphic to \(\widetilde g\,\widetilde f\).
+\end{enumerate}
+\end{proposition}
+\sourcecredit{\citet[scans~11 and~12]{GrothCote115}. For \textup{(b)} see \cite[Proposition~12.3]{AveryLeinster2021}. Garner shows that \(\widetilde A\) is the free category with a cylinder factorization system on~\(A\) \cite[Theorem~3.3]{Garner2015}. This explains~\textup{(d)}.}
+
+\begin{proof}
+(a) An arrow from \(i(\Phi)\) to \(H\) consists of \(\varphi_*\colon\Phi\to H_*\) and \(\varphi^*\colon H^*\to\varphi_A(\Phi)\). The condition says that the morphism \(\varphi^*(v)\colon\Phi\to h_b\), for \(v\in H^*(b)\), is \(u\mapsto\alpha(\varphi_*(u),v)\). So it determines \(\varphi^*\), and \(\varphi_*\) can be given arbitrarily. This proves \(\Hom(i(\Phi),H)=\Hom(\Phi,H_*)\). For \(H=i(\Phi')\) we see that \(i\) is fully faithful, and for \(H=j(\Psi)\) we obtain \(\Hom(\Phi,\psi_A(\Psi))=H_A(\Phi,\Psi)\). The statements about \(j\) are the same for~\(A^{\op}\).
+
+(b) By (a), \(H\) is isomorphic to an object \(j(\Psi)\) if and only if the adjunction morphism \(H\to j(H^*)\) is an isomorphism. For \(H=i(\Phi)\) its two components are \(\alpha_\Phi\) and the identity of~\(\varphi_A(\Phi)\).
+
+(c) By duality it is enough to consider the first condition. Then \(B\to\widehat A\) is fully faithful \cite[I, 7.2]{SGA4}. Let \((\varphi_*,\varphi^*)\) be an arrow from \(x^\natural\) to~\(y^\natural\). There is a unique arrow \(g\colon x\to y\) with \(\varphi_*(u)=gu\) for all \(u\colon a\to x\). The condition gives \(\varphi^*(v)u=vgu\) for \(v\colon y\to b\) and all~\(u\). The arrows \(u\) form an epimorphic family, so \(\varphi^*(v)=vg\).
+
+(d) An element of \(f_!(H_*)(b)\) is represented by an element \(x\) of a set \(H_*(a)\) and an arrow \(b\to f(a)\), and an element of \(f_!(H^*)(b')\) by an element \(y\) of a set \(H^*(a')\) and an arrow \(f(a')\to b'\). The pairing of the two is the composite \(b\to f(a)\to f(a')\to b'\) with the image of \(\alpha(x,y)\) in the middle.
+\end{proof}
+
+Grothendieck notes the criterion (c) in the margin of scan~12. On this page he draws the arrow \(\widetilde f\) in both directions. The functor in~(d) does not agree with \(f_!\) on \(\widehat A\) in general. For instance let \(A\) be the empty category and \(B\) the point. Then \(\widetilde f\) transforms the only object of \(\widetilde A\) into the pair of two empty sets, while the object \(i(\varnothing)\) of \(\widetilde B\) is the pair of the empty set and a point. In the other direction, the restriction of both components defines a functor \(\widetilde B\to\widetilde A\) if \(f\) is fully faithful. For other functors this is not possible, because the values of the pairing are then arrows \(f(a)\to f(b)\) of \(B\) that need not come from~\(A\).
+
+An arrow from \(i(\Phi)\) to \(j(\Psi)\) is an element of \(H_A(\Phi,\Psi)\). What are the arrows in the other direction? The small diagrams on scan~12 show composites \(\Psi\to a\to\Phi\) with an object \(a\) of~\(A\). In \(\widetilde A\) there can be others. On scan~14 he takes another category, in which there are no others. Let \(\mathcal E(A)\) be the full subcategory of the category \(\uHom(A^\vee,\Set)\) that consists of the functors that commute with direct limits and of the representable functors. By \(\Phi\mapsto\Phi*_A-\) and \(\Psi\mapsto\Hom(\Psi,-)\) it contains \(\widehat A\) and \((A^\vee)^{\op}\) as full subcategories, and an object \(a\) of \(A\) belongs to both.
+
+\begin{proposition}\label{prop:vi5-category-e}
+Let \(\Phi\in\widehat A\) and \(\Psi\in A^\vee\).
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item In \(\mathcal E(A)\) we have \(\Hom(\Phi,\Psi)=H_A(\Phi,\Psi)\) and \(\Hom(\Psi,\Phi)=\Phi*_A\Psi\). So every arrow from \(\Psi\) to \(\Phi\) is a composite \(\Psi\to a\to\Phi\) with \(a\in A\). The objects of \(\mathcal E(A)\) that belong to \(\widehat A\) and to \((A^\vee)^{\op}\) form the Karoubi envelope of~\(A\).
+\item The functor \(x\mapsto x^\natural\) from \(\mathcal E(A)\) to \(\widetilde A\) transforms \(\Phi\) into \(i(\Phi)\) and \(\Psi\) into~\(j(\Psi)\). It is bijective on all sets of arrows, except possibly on those from \(\Psi\) to~\(\Phi\).
+\item If \(\alpha_\Phi\) is an isomorphism and \(\Phi\) is not a direct factor of a representable presheaf, then \(\Phi\) and \(\varphi_A(\Phi)\) are not isomorphic in \(\mathcal E(A)\), but their images in \(\widetilde A\) are isomorphic.
+\end{enumerate}
+\end{proposition}
+\sourcecredit{\citet[scan~14]{GrothCote115}.}
+
+\begin{proof}
+(a) The formula for \(\Hom(\Psi,\Phi)\) is Yoneda's lemma. The presheaf \(\Phi\) is a direct limit of presheaves \(h_a\), and \(h_a*_A-\) is the functor \(\Hom(h^a,-)\). So \(\Hom(\Phi,\Psi)\) is the inverse limit of the sets \(\Hom(\Psi,h^a)=\psi_A(\Psi)(a)\), and this is \(\Hom(\Phi,\psi_A(\Psi))\). Suppose that \(\Hom(\Psi,-)\) commutes with direct limits. Since \(\Psi\) is a direct limit of functors \(h^a\), the identity of \(\Psi\) factors through one of them. So \(\Psi\) is a direct factor of~\(h^a\). Conversely, for such a \(\Psi\) the functor commutes with direct limits.
+
+(b) By (a) we have \(\Hom(a,\Phi)=\Phi(a)\), \(\Hom(\Phi,a)=\varphi_A(\Phi)(a)\), \(\Hom(a,\Psi)=\psi_A(\Psi)(a)\) and \(\Hom(\Psi,a)=\Psi(a)\). The second assertion follows from part~(a) of the preceding proposition. (c) is a consequence of (a) and of part~(b) of the preceding proposition.
+\end{proof}
+
+One can see the distinction on the very comparisons of
+cote~161-2, scans~109--110 \cite{GrothCote161-2}.
+In Section~\ref{sec:vi1-structures-on-given-objects} the point
+defined by the conjugate tests the factorization of the identity.
+Evaluation points test only the map to the double conjugate.
+An irrational cut separates the two tests even when the small
+category has finite limits. For the two intersections on scan~14
+compare the reading by GPT-6.2 Astra (OpenAI, ChatGPT Work, effort max, 26~November 2026) and \cite[entries 110--111]{Astra115Completion}.
+
+For a discrete category \(A\) with at least two objects, for instance, (c) applies to the final presheaf \(\Phi=e\). At the end of scan~14 he remarks that one has to be careful when one joins two full subcategories of a category along a common part. If one replaces them by equivalent subcategories, then the common part can become smaller. This is right.
+
+\subsection*{Cosheaves on a topos}
+
+For a topos \(\mathcal T\) let \(\mathcal T'\) be the category of the functors \(\mathcal T\to\Set\) that commute with small direct limits. These functors are the \emph{cosheaves} on~\(\mathcal T\). If \(\mathcal T\) is the topos of the sheaves on a small site \(C\), then a cosheaf is the same thing as a functor \(G\colon C\to\Set\) such that for every covering sieve \(R\) of an object \(x\) the set \(G(x)\) is the direct limit of the sets \(G(y)\) over the arrows \(y\to x\) in~\(R\) (Proposition~\ref{prop:vi1-sheaf-colimits}(b)). For \(\mathcal T=\widehat A\) we have \(\mathcal T'=A^\vee\) and \((\mathcal T')'=\widehat A\). On scans~17 and~18 of cote~134-5 Grothendieck has found that a functor \(f\) is proper if and only if \(f^{\op}\) is smooth, and he looks for a duality of topoi behind this. He finds it unclear whether \(\mathcal T'\) is a topos again for every topos \(\mathcal T\), and still less clear whether \((\mathcal T')'\) gives \(\mathcal T\) back.
+
+A subtopos \(\mathcal T\) of \(\widehat C\), for a small category \(C\), is called \emph{essential} if the inverse image functor \(\widehat C\to\mathcal T\) has a left adjoint.
+
+\begin{proposition}\label{prop:vi5-topos-cosheaf-duality}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item If \(\mathcal T\) is an essential subtopos of \(\widehat C\), then \(\mathcal T'\) is an essential subtopos of \(C^\vee\), and the functor \(\mathcal T\to(\mathcal T')'\), \(F\mapsto(G\mapsto G(F))\), is an equivalence.
+\item Let \(X\) be a locally connected \(T_1\)-space that is not discrete, for instance the line~\(\mathbb R\). The cosheaves on the topos of the sheaves on \(X\) do not form a topos.
+\item Let \(X\) be a Hausdorff space in which the open and closed subsets form a basis of the topology, for instance a profinite space, and let \(\mathcal T\) be the topos of the sheaves on~\(X\). Then \(\mathcal T'\) is equivalent to the category of the families \((S_x)_{x\in X}\) of sets. So \((\mathcal T')'\) is the topos of the sheaves on the set \(X\) with the discrete topology.
+\item Let \(\mathcal T\) be the topos of the sheaves on a complete Boolean algebra \(B\) without atoms, for instance on the regular open subsets of~\(\mathbb R\). The only cosheaf on \(\mathcal T\) is the functor with the value~\(\varnothing\).
+\end{enumerate}
+\end{proposition}
+\sourcecredit{Answers the two questions of \citet[scan~18]{GrothCote134-5}. The essential subtopoi of the categories \(\widehat C\) are the same as the totally distributive categories with a small set of generators \cite[Theorem~1.5.9]{LucyshynWright2012}. For complete metric spaces, \textup{(b)} is an example of Funk \cite[Example~6.7, pp.~90--91]{Funk1995}.}
+
+So the answer to both questions is no in general, and it is yes for the topoi in~(a). There are more of them than the categories \(\widehat A\). For instance let \(\mathcal T\) be the topos of the sheaves on \(\mathbb R\) for the topology with the open sets \({]{-\infty},a[}\). A sheaf is a presheaf \(F\) on the ordered set \(\mathbb R\) with \(F(a)=\lim_{b<a}F(b)\) for all~\(a\). The inverse image functor transforms a presheaf \(F\) into \(a\mapsto\lim_{b<a}F(b)\), and it has the left adjoint that transforms \(F\) into \(a\mapsto\colim_{b>a}F(b)\). So \textup{(a)} applies. The cosheaves are the functors \(G\) on the ordered set \(\mathbb R\) with \(G(a)=\colim_{b<a}G(b)\). They form a category that is equivalent to the topos of the sheaves for the topology with the open sets \({]a,\infty[}\). The two equivalences transform \(G\) into \(a\mapsto\lim_{b>a}G(b)\), and a sheaf \(F\) into \(a\mapsto\colim_{b<a}F(b)\). So the duality exchanges the two topologies.
+
+\begin{proof}
+(a) Let \(s^*\colon\widehat C\to\mathcal T\) be the inverse image functor and \(s_!\) its left adjoint. Since the right adjoint of \(s^*\) is fully faithful, \(s_!\) is fully faithful too, so \(s^*s_!=\id\). Both functors commute with direct limits. They define functors
+\[
+  t\colon C^\vee\to\mathcal T',\quad T\mapsto T\circ s_!,\qquad\qquad t_!\colon\mathcal T'\to C^\vee,\quad G\mapsto G\circ s^*,
+\]
+and \(tt_!=\id\). Because \(s_!\) is left adjoint to \(s^*\), the functor \(t_!\) is left adjoint to \(t\), and it is fully faithful. The functor \(t\) commutes with direct limits, and it is defined on a category of presheaves. So it has a right adjoint, which is fully faithful because \(t_!\) is. Since \(t\) commutes with inverse limits, \(\mathcal T'\) is a subtopos of \(C^\vee\), with \(t\) as the inverse image functor, and it is essential.
+
+The functors \(\mathcal T\to(\mathcal T')'\) are compatible with functors that commute with direct limits. The identity of \(\mathcal T\) is the composite of \(s_!\colon\mathcal T\to\widehat C\) and \(s^*\colon\widehat C\to\mathcal T\). So \(\mathcal T\to(\mathcal T')'\) is a direct factor of the functor \(\widehat C\to(C^\vee)'\), which is an equivalence. Hence it is an equivalence too.
+
+(b) For a sheaf \(F\) let \(P(F)\) be the disjoint union of all stalks of \(F\), and \(\pi_0(F)\) the set of the connected components of the \'etale space of~\(F\). Both functors commute with direct limits, since \(X\) is locally connected. The morphism \(P\to\pi_0\) that sends a germ to its component is surjective for every \(F\), so it is an epimorphism of~\(\mathcal T'\). It is not an isomorphism. In fact, since \(X\) is not discrete, there is a connected open set \(V\) with more than one point, and for this set we have \(P(V)=V\) and \(\pi_0(V)=e\).
+
+We show that any two morphisms \(f,g\colon G\to P\) in \(\mathcal T'\) are equal. Let \(V\) be open and \(t\in G(V)\), and suppose that the points \(p=f(t)\) and \(q=g(t)\) of \(V\) are different. The open sets \(V\smallsetminus\{p\}\) and \(V\smallsetminus\{q\}\) cover \(V\), so \(t\) is the image of an element of \(G(V\smallsetminus\{p\})\) or of \(G(V\smallsetminus\{q\})\). In the first case \(f(t)\ne p\), and in the second case \(g(t)\ne q\). This is a contradiction. So \(f\) and \(g\) agree on all open sets, and hence they are equal. It follows that every morphism with source \(P\) is a monomorphism. In a topos an arrow that is a monomorphism and an epimorphism is an isomorphism. So \(\mathcal T'\) is not a topos.
+
+(c) Let \(G\) be a cosheaf. If \(V\) is open and closed, then \(G(X)\) is the disjoint union of \(G(V)\) and \(G(X\smallsetminus V)\). For \(t\in G(X)\) let \(\mathcal F_t\) be the set of the open and closed subsets \(V\) with \(t\in G(V)\). It contains exactly one of \(V\) and \(X\smallsetminus V\). If open and closed sets \(V_i\) cover \(X\), then one of them belongs to \(\mathcal F_t\), because \(G(X)\) is a quotient of the sum of the \(G(V_i)\). So the open and closed sets that do not belong to \(\mathcal F_t\) do not cover \(X\), and there is a point \(x\) all of whose open and closed neighborhoods belong to~\(\mathcal F_t\). Then \(V\in\mathcal F_t\) if and only if \(x\in V\), and \(x\) is unique. Let \(S_x\) be the set of the elements \(t\) with this point~\(x\). For every open and closed set \(V\), and therefore for every open set \(V\), the set \(G(V)\) is the sum of the \(S_x\) with \(x\in V\). Conversely every family \((S_x)\) defines a cosheaf by this formula.
+
+(d) Let \(G\) be a cosheaf and \(t\in G(1)\). As in (c), let \(\mathcal F_t\) be the set of the \(b\in B\) with \(t\in G(b)\). Of an element and its complement exactly one belongs to \(\mathcal F_t\), and \(\mathcal F_t\) contains with \(b\) all larger elements. Let \(c\) be the supremum of the elements that do not belong to~\(\mathcal F_t\). By the cosheaf condition \(c\notin\mathcal F_t\). So the elements that do not belong to \(\mathcal F_t\) are those that are \(\le c\), and \(c\ne1\). Let \(d\ne0\) be the complement of~\(c\). If \(0\ne b<d\), then \(b\) and the complement of \(b\) are not \(\le c\), so both belong to \(\mathcal F_t\), a contradiction. So \(d\) is an atom. As there are no atoms, \(G(1)\) is empty, and all \(G(b)\) are empty.
+\end{proof}
+
+If the space \(X\) in (c) is not discrete, then \(\mathcal T'\) is a topos, but \((\mathcal T')'\) is not equivalent to~\(\mathcal T\). In (d) all information about \(\mathcal T\) is lost. On scan~9 of cote~115, which is crossed out, Grothendieck writes down the formulas of scan~6 for arbitrary topoi in the place of \(\widehat A\) and~\(\widehat B\). It is true that the sheaves on a product of two topoi \(\mathcal T_1\) and \(\mathcal T_2\) are the functors \(\mathcal T_1^{\op}\to\mathcal T_2\) that commute with inverse limits (Theorem~\ref{thm:vi1-topos-products}(a)). His other formulas, with cosheaves, are not true for all topoi, as (d) shows.
+
+What replaces \(\mathcal T'\) for an arbitrary topos? The cosheaves on \(\mathcal T\) are the points of another topos, the symmetric topos of \(\mathcal T\) \cite{Bunge1995}, \cite{BungeCarboni1995}. The morphisms from a topos \(\mathcal T_1\) to it correspond to the functors \(\mathcal T\to\mathcal T_1\) that commute with direct limits; see \cite[p.~53, note~1]{Funk1995} and \cite[p.~2]{Funk2000}. For a topological space or a locale, the category of the cosheaves is equivalent to a category of locally connected locales over it, the complete spreads \cite[p.~54]{Funk1995}. Finally, let \(X\) be a locally compact Hausdorff space, and consider sheaves with values in a stable \(\infty\)-category with small limits and colimits, for instance in the derived \(\infty\)-category of abelian groups. For them there is a duality: the category of the sheaves is equivalent to that of the cosheaves \cite[Theorem~5.5.5.1]{LurieHA}, \cite[Proposition~33.17, p.~2180]{TomeVIB}.
+\section{Linearization}
+\label{sec:vi5-linearization-abelian}
+
+A presheaf of modules on a small category \(A\) has a homology on every category \(A/a\). On the pages of cote~112 \cite{GrothCote112}, with the title ``Lin\'earisation'', Grothendieck asks whether one obtains in this way all complexes on \(A\) with locally constant homology. For the category of simplices this is a theorem of Dold and Kan. Grothendieck is not sure about the category of the simplices of a given simplicial set. We show that the answer is yes in this case, and for all local test categories. Cote~113 \cite{GrothCote113} is about modules over an additive category. It is a first version of the pages of cote~134-6 that are treated in Section~\ref{sec:vi4-ab-pairings}, and we discuss only what is not contained there.
+
+\subsection*{Smooth presheaves of modules}
+
+Let\hypertarget{via-pair-smooth}{} \(k\) be a commutative ring, \(A\) a small category, and \(B=A^{\op}\). Let \(\widehat A_k\) be the category of the presheaves of \(k\)-modules on~\(A\). For \(L\in\widehat A_k\) and \(a\in A\) let \(L^\flat(a)\) be the complex that computes the homology of \(A/a\) with coefficients in~\(L\). Its term in degree \(n\) is the sum of the modules \(L(a_n)\) over all sequences \(a_0\to\cdots\to a_n\to a\) of arrows of~\(A\). So \(L^\flat\) is a functor from \(A\) to complexes of \(k\)-modules, that is, a complex of presheaves on~\(B\). If \(L=k^{(F)}\) is the free presheaf of modules on a presheaf of sets \(F\), then \(L^\flat(a)\) is the complex of chains of the category \(A/(a\times F)\).
+
+On scan~3 \(L\) is called \emph{smooth} (``lisse'') if \(L^\flat(a)\to L^\flat(b)\) is a quasi-isomorphism for every arrow \(a\to b\), and \emph{negligible} if \(L^\flat(a)\) is acyclic for every~\(a\). A morphism \(L\to L'\) is a \emph{\(\flat\)-isomorphism} if \(L^\flat\to L'^\flat\) is a quasi-isomorphism. Let \(\operatorname{Lisse}_k(A)\) be the category of the smooth presheaves, and \(W_q\) the class of the \(\flat\)-isomorphisms in it. Let \(D^{\mathrm{lc}}(\widehat B_k)\) be the full subcategory of \(D(\widehat B_k)\) of the complexes whose homology presheaves transform all arrows into isomorphisms, and \(D^{\mathrm{lc}}_{\ge0}(\widehat B_k)\) that of the complexes with homology in degrees \(\ge0\) only. He asks three questions.
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item Is \(W_q^{-1}\operatorname{Lisse}_k(A)\to D^{\mathrm{lc}}_{\ge0}(\widehat B_k)\) an equivalence of categories? He knows the case \(A=\Delta\) and asks about the simplex category \(A=\Delta_{/X}\) of a simplicial set \(X\) \cite[scan~3, question~1 and margin]{GrothCote112}.
+\item Let \(L\) and \(M\) be smooth. Is \(\Ext^i(L,M)\to\Ext^i(L^\flat,M^\flat)\) bijective for \(i>0\)? Is this true also if \(L\) and \(M\) are not smooth, or if they are complexes?
+\item Let \(L\) be smooth and \(N\ge0\). Is there a morphism \(L\to L'\) for which \(L'^\flat\) is the truncation of \(L^\flat\) to the degrees \(\le N\)?
+\end{enumerate}
+
+The assertion in the margin of scan~3 concerns presheaves of abelian groups \cite{GrothCote112}. It holds over any commutative \(k\). In fact suppose that for every \(a,c\) the augmentation of the chains of \(A/(a\times c)\) over \(k\) is a quasi-isomorphism. Total asphericity implies this. Write \(C_\bullet(A,L)\) for the complex of chains with coefficients in \(L\). The last arrow \(a_n\to a\) in the formula above gives a natural identification and a forgetful map
+\[
+ L^\flat(a)=C_\bullet(A,L\otimes_k k^{(a)})
+ \longrightarrow C_\bullet(A,L).
+\]
+For \(L=k^{(c)}\) the map comes from \(A/(a\times c)\to A/c\). Both augmentations are quasi-isomorphisms, the second because \(A/c\) has a final object. This proves the assertion for sums of free representables. Resolve \(L\) by such sums, using the epimorphism supplied by all its sections and repeating on the kernel. Both complexes in the display are exact in \(L\) term by term. Taking resolution homology first therefore recovers the displayed map. Taking chain homology first gives an isomorphism in each resolution degree. The two first-quadrant double complexes have finite diagonals, so the comparison is a quasi-isomorphism. It is natural in \(a\) with constant target. Consequently every transition in \(L^\flat\) is a quasi-isomorphism.
+
+This is the case of the tensor comparison in Proposition~\ref{prop:vi4-lin-tensor} where one factor is \(k^{(a)}\). Its values are free and its homology is \(k\) in degree zero. Connectedness of the products alone would not suffice. For \(A=\Delta_{\le1}\) and \(L=\Z^{([1])}\), \(L^\flat([0])\) has zero first homology whereas \(L^\flat([1])\) has first homology \(\Z^2\) by the square in Section~\ref{sec:vi5-total-asphericity}.
+
+For \(A=\Delta\) the complex \(C_\bullet(A,L)\) represents the normalized complex of the simplicial module \(L\). Indeed both constructions are exact term by term, and on free representables both augment naturally to \(k\) by contractibility of the simplex and of its simplex category. Applying these augmentations to a resolution by sums of free representables compares the two complexes through the ordinary colimit of the resolution. Normalization identifies simplicial modules with nonnegative chain complexes by the theorem of Dold and Kan \cite[Theorem~1.9, pp.~57--60]{Dold1958}, \cite[Theorems~8.1--8.2, pp.~339--340 and~342--344]{Kan1958Functors}.
+
+We begin with a statement on scan~4, his point~(B).
+
+\begin{proposition}\label{prop:vi5-locally-constant-duality}
+Let \(A\) be a small category. The functor \(L_\bullet\mapsto L_\bullet^\flat\) induces an equivalence from \(D^{\mathrm{lc}}(\widehat A_k)\) to \(D^{\mathrm{lc}}(\widehat B_k)\). The same construction for \(B\) in the place of \(A\) defines the inverse functor. Both functors preserve the degrees in which the homology is not zero.
+\end{proposition}
+\sourcecredit{\citet[scans~3--5]{GrothCote112}. On scan~3 he attributes the equivalence between the locally constant complexes on \(A\) and on the opposite category to Quillen. The proof uses that the locally constant functors on a category depend only on its homotopy type \cite[Corollary~1.17]{Cisinski2009Locally}. What these functors see of the homotopy type is the subject of Chapter~25 of \cite{TomeVIB}.}
+
+\begin{proof}
+Let \(T\) be the category of the arrows \(c\to a\) of~\(A\). An arrow in \(T\) from \(c\to a\) to \(c'\to a'\) is a pair of arrows \(a\to a'\) and \(c'\to c\) for which the composite \(c'\to c\to a\to a'\) is the given arrow. Let \(p\colon T\to A^{\op}\) and \(q\colon T\to A\) be the functors that send \(c\to a\) to \(c\) and to~\(a\). They are opfibrations. The fibers of \(p\) are the categories \(c\backslash A\), and those of \(q\) are the categories \((A/a)^{\op}\). All of them have initial objects. So \(p\) and \(q\) are weak equivalences.
+
+We regard complexes as functors with values in the \(\infty\)-category \(D(k)\). The complex \(L^\flat(a)\) is the direct limit of \(L\) over the fiber of \(q\) at~\(a\). So \(L^\flat=q_!p^*(L)\), and the corresponding functor for \(B\) is \(p_!q^*\). Since \(p\) and \(q\) are weak equivalences, \(p^*\) and \(q^*\) are equivalences between the categories of the locally constant functors on \(A^{\op}\), on \(A\), and on~\(T\). The direct limit of a constant functor over a contractible category is its value. So \(q_!q^*(H)=H\) for every locally constant functor \(H\) on \(A\), and \(p_!p^*(G)=G\) for every locally constant functor \(G\) on~\(A^{\op}\). It follows that on locally constant functors \(q_!p^*=(q^*)^{-1}p^*\) and \(p_!q^*=(p^*)^{-1}q^*\). These functors are inverse to each other, and they do not change the values up to equivalence.
+\end{proof}
+
+On scan~5 he computes the composite of the two functors with resolutions of the constant functors by representable ones. His formula is right.
+
+\begin{theorem}\label{thm:vi5-cote112-delta-x}
+Let \(A\) be a local test category, for instance the category \(\Delta/X\) of the simplices of a simplicial set~\(X\).
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item The functor \(W_q^{-1}\operatorname{Lisse}_k(A)\to D^{\mathrm{lc}}_{\ge0}(\widehat B_k)\) is an equivalence of categories. The same is true for the localizations as \(\infty\)-categories.
+\item For every smooth \(L\) and every \(N\ge0\) there is a morphism \(L\to L'\) of smooth presheaves such that \(H_i(L^\flat)\to H_i(L'^\flat)\) is bijective for \(i\le N\), and \(H_i(L'^\flat)=0\) for \(i>N\).
+\item For every smooth \(M\) and every \(i\ge0\) there is a smooth presheaf \(\Sigma^iM\) with \((\Sigma^iM)^\flat\simeq M^\flat[i]\). For every smooth \(L\) the group \(\Ext^i(L^\flat,M^\flat)\) is the set of the arrows from \(L\) to \(\Sigma^iM\) in \(W_q^{-1}\operatorname{Lisse}_k(A)\).
+\end{enumerate}
+\end{theorem}
+\sourcecredit{Answers questions~(1) and~(3) of \citet[scan~3]{GrothCote112}. For \(A=\Delta\) this is the theorem of Dold and Kan. For strict test categories \textup{(a)} is contained in Theorem~\ref{thm:vi4-lin-test}.}
+
+If \(A\) is aspheric, then \(D^{\mathrm{lc}}_{\ge0}(\widehat B_k)\) is the category \(D_{\ge0}(k)\) of the complexes of \(k\)-modules in degrees~\(\ge0\).
+
+\begin{proof}
+By Theorem~\ref{thm:vi4-local-test} there is a presheaf of sets \(K\) on \(A\) that is aspheric over \(e\) and has two sections \(e_0\) and \(e_1\) that are different at every object. Let \(J\) be the kernel of \(k^{(K)}\to k\), and let \(CX=J\otimes_kX\) for \(X\in\widehat A_k\), with the tensor product at every object. At an object \(a\) the element \(e_1-e_0\) belongs to a basis of \(J(a)\). So \(x\mapsto(e_1-e_0)\otimes x\) is a monomorphism \(X\to CX\). The functor \(C\) commutes with direct limits. The presheaf \(CX\) is negligible. In fact, for \(X=k^{(c)}\) with \(c\in A\) there is an exact sequence
+\[
+  0\to CX\to k^{(K\times c)}\to k^{(c)}\to0,
+\]
+and the second morphism is a \(\flat\)-isomorphism, because \(A/(a\times K\times c)\to A/(a\times c)\) is a weak equivalence for every~\(a\). In general \(X\) has a resolution by sums of such presheaves.
+
+\emph{First step: from presheaves to complexes.} For a complex \(X_\bullet\) of presheaves in degrees \(\ge0\) let \(X_\bullet^\flat\) be the total complex of the \(X_n^\flat\). We define smooth complexes and \(\flat\)-isomorphisms of complexes as above. The construction that leads to Lemma~\ref{lem:vi4-lin-chain-realization} applies to the category \(\widehat A_k\) and the functor~\(C\), with the homology \(X_\bullet\mapsto X_\bullet^\flat\). It uses only that an exact sequence of presheaves gives an exact triangle, that a complex of negligible presheaves is negligible, and that \(C\) commutes with direct limits. It gives a functor \(R\) from complexes to presheaves, with \(R(X)=X\) for a presheaf~\(X\), and natural \(\flat\)-isomorphisms of complexes \(R(X_\bullet)\leftarrow\mathbb B(X_\bullet)\to X_\bullet\). So the inclusion of the smooth presheaves in the smooth complexes induces an equivalence between the localizations with respect to the \(\flat\)-isomorphisms.
+
+\emph{Second step: from smooth to locally constant complexes.} Let \(\mathcal D\) be the \(\infty\)-category of the complexes of \(k\)-modules in degrees~\(\ge0\). We regard a complex of presheaves in degrees \(\ge0\) as a functor \(A^{\op}\to\mathcal D\). The \(\infty\)-category of these functors is the localization of the category of the complexes of presheaves in degrees \(\ge0\) with respect to the quasi-isomorphisms \cite[Theorem~1.3.4.4 and Proposition~1.3.4.25]{LurieHA}. In the same way the full subcategory of the smooth functors is the localization of the category of the smooth complexes. The proof is the same, because a complex that is quasi-isomorphic to a smooth complex is smooth, and so the cylinder and the projective resolutions of a smooth complex are smooth \cite[Proposition~1.3.4.5]{LurieHA}. With \(p\) and \(q\) as in the last proof, the functor \(q_!p^*\) has the right adjoint \(p_*q^*\). Let \(H\colon A\to\mathcal D\) be locally constant. We have seen that \(q^*H=p^*G\) for a locally constant functor \(G\) on \(A^{\op}\), and that \(q_!p^*G=H\). The value of \(p_*p^*G\) at an object \(x\) is the inverse limit of the \(G(c)\) over the category of the pairs of arrows \(x\leftarrow c\to a\). This category is contractible, because the functor to \((A/x)^{\op}\) that forgets \(c\to a\) is an opfibration with the fibers \(c\backslash A\). So \(p_*p^*G=G\). Hence \(p_*q^*H=G\), and \(q_!p^*p_*q^*H\to H\) is an equivalence.
+
+Now let \(L\) be a smooth complex. For \(H=L^\flat=q_!p^*L\) it follows that \(L\to p_*q^*(L^\flat)\) is a \(\flat\)-isomorphism, and that its target is locally constant. So on the smooth complexes \(L\mapsto p_*q^*(L^\flat)\) is left adjoint to the inclusion of the locally constant complexes, and the morphisms that it makes invertible are the \(\flat\)-isomorphisms. Therefore the localization of the smooth complexes is the category of the locally constant functors from \(A^{\op}\) to~\(\mathcal D\). With Proposition~\ref{prop:vi5-locally-constant-duality} we obtain~(a).
+
+\emph{Third step: fractions.} Let \(W_0\) be the class of the monomorphisms between smooth presheaves whose cokernels are negligible. It is contained in \(W_q\), and it is stable under composition and under amalgamated sums with arbitrary morphisms. A \(\flat\)-isomorphism \(f\colon L\to L'\) is the composite of the morphism \(L\to L'\oplus CL\), which belongs to \(W_0\), and of a projection that has a section in~\(W_0\). So the localizations with respect to \(W_0\) and to \(W_q\) are the same, and by Theorem~\ref{thm:vi5-fractions-cobase} every arrow of this category is a fraction \(j^{-1}f\) with \(j\in W_0\).
+
+(b) By~(a) there are a smooth presheaf \(L_1\) and an arrow \(L\to L_1\) in \(W_q^{-1}\operatorname{Lisse}_k(A)\) that corresponds to the truncation of \(L^\flat\) in the degrees \(\le N\). We write it as \(j^{-1}f\) with \(f\colon L\to L'\) and \(j\colon L_1\to L'\) in~\(W_0\). Then \(f\) has the required property.
+
+(c) Let \(\Sigma M=CM/M\). From the exact sequence \(0\to M\to CM\to\Sigma M\to0\) we obtain \((\Sigma M)^\flat\simeq M^\flat[1]\). The assertion follows from~(a).
+\end{proof}
+
+Of the category \(A\) the proof uses only the presheaf \(K\) with its two sections, and that the categories \(A/(K\times a)\) have the homology of a point with coefficients in~\(k\). So the theorem is true under this weaker condition, which is condition~(b) of Theorem~\ref{thm:vi4-lin-test}.
+
+For \(A=\Delta/X\) one can write down a smooth presheaf for every complex with locally constant homology. Let \(M\) be a complex of presheaves of modules on \(\Delta/X\) in degrees \(\ge0\), and let \(\Gamma\) be the functor of Dold and Kan from complexes to simplicial modules. The presheaf \(L([n],x)=\Gamma(M([n],x))_n\) is the diagonal of a simplicial presheaf, and \(L^\flat\simeq M^\flat\) by the theorem of Eilenberg and Zilber for bisimplicial modules. So \(L\) is smooth if the homology presheaves of \(M\) transform all arrows into isomorphisms.
+
+A weak test category that is not a local test category can behave differently.
+
+\begin{example}\label{ex:vi5-smooth-injective}
+Let \(A=\Delta_{\mathrm{inj}}\) and \(k\ne0\). The category \(A/[0]\) has only one arrow, so \(L^\flat([0])=L([0])\) has no homology in positive degrees. If \(L\) is smooth, then the same holds for all \(L^\flat([n])\). So the complex with \(k\) in degree \(1\) is not isomorphic to any \(L^\flat\), and the functor in~(1) is not an equivalence. For all weak test categories one has the equivalence of Theorem~\ref{thm:vi4-lin-test}. There one considers only the homology of \(A\) itself, and all presheaves.
+\end{example}
+
+For all presheaves of modules one has the following statement. For weak test categories it is Theorem~\ref{thm:vi4-lin-test}.
+
+\begin{proposition}\label{prop:vi5-all-presheaves-local-systems}
+Let \(A\) be a small category such that \(A/i_A^*(D_a)\to A\) is a weak equivalence for every object~\(a\), where \(D_a\) is the category \(A/a\) with a new initial object. All weak test categories and all local test categories have this property. Let \(W_{\mathrm{lc}}\) be the class of the arrows \(X\to Y\) of \(\widehat A_k\) for which \(\Ext^i(Y,V)\to\Ext^i(X,V)\) is bijective for all \(i\ge0\) and all presheaves \(V\) of \(k\)-modules that transform all arrows of \(A\) into isomorphisms. Then \(W_{\mathrm{lc}}^{-1}\widehat A_k\) is equivalent to \(D^{\mathrm{lc}}_{\ge0}(\widehat A_k)\). The same is true for the localizations as \(\infty\)-categories.
+\end{proposition}
+\sourcecredit{For the presheaves of sets on a local test category the corresponding statement is \cite[Corollaire~4.4.20]{Cisinski2006}. The pointed presheaves of sets on \(\Delta/X\) are the retractive spaces over~\(X\), or, after division by~\(X\), the comodules over \(X_+\) in pointed simplicial sets. For connected \(X\) Hess and Shipley gave this category the model structure for twisted homology \cite[Theorem~4.10]{HessShipley2016}. Its weak equivalences are the arrows whose linearization over \(\Z\) belongs to~\(W_{\mathrm{lc}}\). The presheaves of modules on \(\Delta/X\) are the comodules over \(k^{(X)}\) in simplicial modules. For simply connected coalgebras over a ring of global dimension zero P\'eroux proved that simplicial comodules and comodules in complexes have the same homotopy theory \cite[Theorem~5.1]{Peroux2024}. For comodules in complexes over a field the corresponding statement is Koszul duality: the coderived category of the comodules over the singular chains of a pointed connected space, with the vertices at the base point, is the derived category of the modules over the chains of its loop space \cite[Theorem~6.4]{Positselski2011}, \cite[Theorem~1]{Rivera2022}. Together these results give an equivalence of this kind for \(\Delta/X\) if \(k\) is a field and \(X\) has only one simplex in degree zero and only one in degree one. We have not found the proposition in the literature.}
+
+\begin{proof}
+If \(A\) is a weak test category, then \(A\) and \(A/i_A^*(D_a)\) are aspheric, because \(D_a\) has an initial object. If \(A\) is a local test category, then for the same reason \(A/(i_A^*(D_a)\times b)\) is aspheric for every object \(b\) of~\(A\), and \(A/i_A^*(D_a)\to A\) is a weak equivalence by Quillen's Theorem~A.
+
+We regard \(D_{\ge0}(\widehat A_k)\) and \(D^{\mathrm{lc}}_{\ge0}(\widehat A_k)\) as \(\infty\)-categories. A complex \(M\) in the first belongs to the second if and only if \(\operatorname{RHom}(k^{(b)},M)\to\operatorname{RHom}(k^{(a)},M)\) is an isomorphism for every arrow \(a\to b\), because these complexes are \(M(b)\) and~\(M(a)\). So the inclusion has a left adjoint~\(\pi\). It is the localization with respect to the arrows \(X\to Y\) for which \(\operatorname{RHom}(Y,M)\to\operatorname{RHom}(X,M)\) is an isomorphism for all \(M\) in \(D^{\mathrm{lc}}_{\ge0}(\widehat A_k)\) \cite[Proposition~5.5.4.15]{LurieHTT}. For presheaves of modules \(X\) and \(Y\) these are the arrows in \(W_{\mathrm{lc}}\). In fact, for \(M\) one can take the presheaves~\(V\). Conversely, let \(C\) be the cone of an arrow in \(W_{\mathrm{lc}}\). Then \(\operatorname{RHom}(C,V)=0\) for all~\(V\). So \(\operatorname{RHom}(C,M)=0\) if only finitely many homology presheaves of \(M\) are different from zero, and then for all \(M\), because \(M\) is the homotopy limit of its truncations.
+
+Let \(I\) be the functor of case~(a) in the proof of Theorem~\ref{thm:vi4-lin-test}, with its natural monomorphism \(X\to IX\). It is exact and commutes with direct limits, and for the presheaf of sets \(F=i_A^*(D_a)\) one has \(k^{(F)}=I(k^{(a)})\oplus k\). For \(M\) in \(D^{\mathrm{lc}}_{\ge0}(\widehat A_k)\) the complex \(\operatorname{RHom}(k^{(F)},M)\) consists of the cochains of \(A/F\) with coefficients in~\(M\). By the assumption on \(A\) the arrow \(\operatorname{RHom}(k,M)\to\operatorname{RHom}(k^{(F)},M)\) is an isomorphism. So \(\pi(I(k^{(a)}))=0\). Every \(X\in\widehat A_k\) has a resolution by sums of presheaves \(k^{(a)}\), and therefore \(\pi(IX)=0\).
+
+The construction that leads to Lemma~\ref{lem:vi4-lin-chain-realization} applies to \(\widehat A_k\) and~\(I\). For a complex \(X_\bullet\) of presheaves in degrees \(\ge0\) it gives a presheaf \(R(X_\bullet)\) and natural arrows \(R(X_\bullet)\leftarrow\mathbb B(X_\bullet)\to X_\bullet\), with \(R(X)=X\) for a presheaf~\(X\). The first arrow is a quasi-isomorphism. The second one is an epimorphism, and the terms of its kernel are of the form~\(IX'\). So \(\pi\) makes both of them invertible. Therefore \(\widehat A_k\) and the category of the complexes of presheaves in degrees \(\ge0\) have equivalent localizations with respect to the arrows that \(\pi\) makes invertible. For the complexes this localization is \(D^{\mathrm{lc}}_{\ge0}(\widehat A_k)\).
+\end{proof}
+
+The second question compares \(\Ext^i(L^\flat,M^\flat)\) with the group \(\Ext^i(L,M)\) in the abelian category~\(\widehat A_k\), in which negligible presheaves are not zero.
+
+\begin{proposition}\label{prop:vi5-ext-smooth}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Let \(A=\Delta\), and suppose that all \(k\)-modules \(L([n])\) are projective. Then \(\Ext^i(L,M)\to\Ext^i(L^\flat,M^\flat)\) is bijective for all \(M\) and all \(i>0\).
+\item For \(A=\Delta\) and \(k=\Z\) this is not true for all~\(L\).
+\item For \(A=\Delta\times\Delta\) and for \(A=\Delta/\Delta^1\) it is false for every ring \(k\ne0\), even for smooth \(L\) and \(M\) with values that are free modules of finite type.
+\end{enumerate}
+\end{proposition}
+\sourcecredit{Answers question~(2) of \citet[scan~3]{GrothCote112}.}
+
+\begin{proof}
+For \(A=\Delta\) we regard \(L\) and \(M\) as complexes in degrees~\(\ge0\). Then \(\Ext^i(L^\flat,M^\flat)=\Hom_{D(k)}(L,M[i])\).
+
+(a) The modules \(L_n\) are projective. So an extension of \(L\) by \(M\) splits in every degree. It is given by a morphism of complexes \(L\to M[1]\), up to homotopy. This is the assertion for \(i=1\). For a module \(U\) let \(D_n(U)\) be the complex \(U\to U\) with the identity in the degrees \(n\) and \(n-1\), and let \(D_0(U)\) be \(U\) in degree~\(0\). We have \(\Hom(D_n(U),M)=\Hom(U,M_n)\). So the complex \(P=\bigoplus_nD_n(L_n)\) is projective. There is an epimorphism \(P\to L\), and its kernel \(K\) consists of projective modules. In \(D(k)\) the complex \(P\) is isomorphic to \(L_0\), and \(\Hom_{D(k)}(P,M[j])=0\) for \(j\ge1\). So for \(i\ge2\) we have \(\Ext^i(L,M)=\Ext^{i-1}(K,M)\) and \(\Hom_{D(k)}(L,M[i])=\Hom_{D(k)}(K,M[i-1])\), and the assertion follows by induction.
+
+(b) The functor \(U\mapsto D_1(U)\) is exact, and it is left adjoint to the exact functor \(M\mapsto M_1\). So \(\Ext^1(D_1(\Z/2),M)=\Ext^1(\Z/2,M_1)\). This group is not zero if \(M\) is \(\Z\) in degree~\(1\). But \(D_1(\Z/2)\) is negligible.
+
+(c) Let \(A=\Delta\times\Delta\). This category is totally aspheric, so all presheaves are smooth. We regard complexes of \(k\)-modules as simplicial modules. Let \(S\) be the simplicial module that corresponds to \(k\) in degree~\(1\), and \(E\) the one that corresponds to \(D_1(k)\). Let \(L([m],[n])=S_m\) and \(M([m],[n])=E_n\). The presheaf \(P([m],[n])=E_m\) is a direct summand of \(k^{([1],[0])}\), so it is projective, and there is an exact sequence \(0\to k\to P\to L\to0\). So \(\Ext^1(L,M)\) is the cokernel of \(\Hom(P,M)\to\Hom(k,M)\). The group \(\Hom(k,M)=M([0],[0])=E_0\) is isomorphic to~\(k\). The first group consists of the elements of \(M([1],[0])\) that a certain face map to \(M([0],[0])\) sends to zero. This face map is the identity of \(E_0\), so the first group is zero. Hence \(\Ext^1(L,M)=k\). But \(M\) is negligible.
+
+Let \(A=\Delta/X\) with \(X=\Delta^1\). For a simplicial set \(Y\) over \(X\) let \(k^{(Y)}\) be the free presheaf of modules on the presheaf of the sections of~\(Y\). For a simplex \(\tau\colon\Delta^m\to X\) the complex \((k^{(Y)})^\flat(\tau)\) computes the homology of \(\Delta^m\times_XY\). Consider \(\Delta^2\) over \(X\) by the map with the values \(0,0,1\) at the vertices, and let \(\Lambda\subset\Delta^2\) be the union of the two edges that contain the vertex~\(0\). Consider \(\Delta^1\) over \(X\) by the constant map with the value~\(0\). Let
+\[
+  L=k^{(\Delta^2)}/k^{(\Lambda)},\qquad M=k^{(\Delta^1)}/k^{(\{0\})}.
+\]
+For every \(\tau\) the simplicial sets \(\Delta^m\times_X\Lambda\) and \(\Delta^m\times_X\Delta^2\) are contractible, and \(\Delta^m\times_X\{0\}\) and \(\Delta^m\times_X\Delta^1\) are both contractible or both empty. So \(L\) and \(M\) are negligible, and in particular smooth. The presheaf \(k^{(\Delta^2)}\) is projective. So \(\Ext^1(L,M)\) is the cokernel of \(\Hom_X(\Delta^2,M)\to\Hom_X(\Lambda,M)\). The first group is zero, because \(M\) is zero at the simplices of \(X\) that do not lie over the vertex~\(0\). An element of the second group is an element of \(M\) at the degenerate edge over the vertex \(0\) whose restriction to the initial vertex is zero. The class of the identity of \(\Delta^1\) is such an element, and it is not zero.
+\end{proof}
+
+For complexes \(L_\bullet\) and \(M_\bullet\) the condition \(i>0\) has no meaning, because one can shift \(L_\bullet\). If \(A=\Delta\) and \(L\) corresponds to \(D_1(k)\), then \(\Ext^1(L[1],L)=\Hom(L,L)\) is not zero, although \(L\) is negligible. So for smooth presheaves on local test categories part~(c) of the theorem gives what remains true in general.
+
+At the foot of scan~5 there is a scheme of the structures that the linearization of a homotopy type should have: the homology \(LH_\bullet^{(k)}\) with its diagonal, a complex \(DR_k\) with divided powers, the additive category \(\mathrm{Add}_k(A)\), and the category \(D^b_{\mathrm{lc}}(\widehat A_k)\). They are compared in Section~\ref{sec:vi4-lin-beyond}.
+
+\subsection*{Modules over an additive category}
+
+Let \(P\) be a small \(k\)-additive category. Grothendieck writes \(P^{\&}\) for the category of the \(k\)-linear functors from \(P^{\op}\) to the category \(\Ab_k\) of \(k\)-modules, and he calls these categories the algebraic \(k\)-abelian topoi. For the category \(P\) of the free modules of finite type over a ring \(R\) this is the category of \(R\)-modules. An object \(U\) of a \(k\)-additive category with small direct limits is \emph{ultraprojective} if \(\Hom(U,-)\) commutes with small direct limits. The following is on scan~4. The ultraprojective objects of \(P^{\&}\) form the Karoubi envelope \(\operatorname{Kar}(P)\), and \(P^{\&}\) depends only on this envelope (Proposition~\ref{prop:vi4-ab-pseudo-topoi}(b); \cite[Section~7, pp.~67--69]{Hua2026OpenProblems}). If \(M\) is a \(k\)-additive category with small direct limits, then the \(k\)-linear functors from \(P^{\&}\) to \(M\) that commute with small direct limits are the same as the \(k\)-linear functors from \(P\) to~\(M\) \cite[Theorem~4.51]{Kelly1982}. He defines the morphisms between algebraic \(k\)-abelian topoi as the functors \(f_!\) that commute with direct limits and whose right adjoints \(f^*\) commute with direct limits as well. Because of \(\Hom(f_!(U),G)=\Hom(U,f^*(G))\) these are the functors that transform ultraprojective objects into ultraprojective objects. So they correspond to the \(k\)-linear functors between the Karoubi envelopes.
+
+Which categories are of the form \(P^{\&}\)? On scan~4 he says that the following two conditions are necessary and sufficient: (a)~\(\mathcal P\) is an abelian topos, that is, a \(k\)-additive abelian category with small direct limits, exact filtered direct limits, and a small generating subcategory; (b)~there are enough projective objects.
+
+\begin{correction}\label{corr:vi5-baire-sheaves-ulproj}
+In \textup{(b)} one has to require that the ultraprojective objects generate \(\mathcal P\). With this condition the statement is true, and one can take for \(P\) the category of the ultraprojective objects. With \textup{(b)} alone it is not true. The category of the sheaves of \(k\)-modules on the space \(\mathbb Q\) of the rational numbers satisfies \textup{(a)} and~\textup{(b)}. If \(k\ne0\), then its only ultraprojective object is~\(0\).
+\end{correction}
+\sourcecredit{On scan~85 of cote~134-6 Grothendieck has the right condition \cite{GrothCote134-6}. The corrected statement is \cite[Theorem~5.26]{Kelly1982}. Gabriel and Oberst study the abelian topoi in which all objects are projective, and those among them that have no simple objects \cite[1.4, p.~391, and 3.1, p.~393]{GabrielOberst1966}. If a category of this kind has no simple objects, then every object different from \(0\) is a sum of infinitely many objects different from \(0\), so that the only ultraprojective object is \(0\) here too.}
+
+\begin{proof}
+Let \(U\) be an open subset of \(\mathbb Q\) with a covering by open subsets. Then \(U\) is the disjoint union of open subsets each of which is contained in a member of the covering. In fact, let \(x_1,x_2,\dots\) be the points of~\(U\). One goes through them one after the other. For a point that is not yet covered one chooses an open and closed neighborhood that is contained in \(U\) and in a member of the covering and that does not meet the finitely many sets already chosen.
+
+Let \(F\to G\) be an epimorphism of sheaves of \(k\)-modules, and let \(s\in G(U)\). Locally \(s\) comes from sections of~\(F\). By what we have shown it comes from a section of \(F\) over~\(U\). So the functor \(F\mapsto F(U)\) is exact. It is represented by the sheaf \(k_U\), the constant sheaf \(k\) on \(U\) extended by zero. So the sheaves \(k_U\) are projective, and they generate the category.
+
+Let \(P\ne0\) be a projective object. It is a direct summand of a sum of sheaves \(k_U\). The set of the points at which a section of such a sum is not zero is open. So there is a non-empty open set \(V\) such that the stalks of \(P\) at all points of \(V\) are different from~\(0\). Choose a decomposition of \(\mathbb Q\) into disjoint open sets \(V_1,V_2,\dots\) all of which meet~\(V\). Then \(P\) is the direct sum of its restrictions to the \(V_n\), extended by zero, and none of these summands is zero. So the identity of \(P\) does not factor through a finite partial sum, and \(\Hom(P,-)\) does not commute with infinite direct sums.
+\end{proof}
+
+On scans~6 to~12 he studies tensor products. For two \(k\)-additive categories \(P\) and \(M\) let \(P\otimes_kM\) be the category of the finite families \((a_i,x_i)\) of pairs of objects, with
+\[
+  \Hom\bigl((a_i,x_i),(b_j,y_j)\bigr)=\prod_{i,j}\Hom_P(a_i,b_j)\otimes_k\Hom_M(x_i,y_j).
+\]
+The \(k\)-linear functors on \(P\otimes_kM\) are the \(k\)-bilinear functors on \(P\times M\). In particular \((P\otimes_kQ)^{\&}\), for two small categories \(P\) and \(Q\), is the category of the bilinear functors from \(P^{\op}\times Q^{\op}\) to \(\Ab_k\), and \((P^{\op}\otimes_kQ^{\op})^{\&}\) is its dual. This is his first application.
+
+Let \(P\) be small, let \(M\) be a \(k\)-additive category with small direct limits, and let \(P_M^{\&}\) be the category of the \(k\)-linear functors from \(P^{\op}\) to~\(M\). For \(L\in P^{\&}\) and \(x\in M\) let \(L\otimes_kx\) be the functor \(a\mapsto L(a)\otimes_kx\).
+
+\begin{proposition}\label{prop:vi5-additive-tensor-derived}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item The bilinear functor \((L,x)\mapsto L\otimes_kx\) from \(P^{\&}\times M\) to \(P_M^{\&}\) is universal among the \(k\)-bilinear functors with values in \(k\)-additive categories with small direct limits that commute with small direct limits in each variable.
+\item The functor \(P\otimes_kM\to P_M^{\&}\) is fully faithful if all \(\Hom_P(a,b)\) are projective \(k\)-modules of finite type. The functor \(P^{\&}\otimes_kM\to P_M^{\&}\) is not fully faithful in general. If \(k\) is a field and \(P^{\&}=M=\Ab_k\), then it is not full.
+\end{enumerate}
+\end{proposition}
+\sourcecredit{For \(M=Q^{\&}\), \textup{(a)} is the second application of \citet[scans~8 and~10]{GrothCote113}. The second part of \textup{(b)} corrects the third application, on scans~10 and~12.}
+
+\begin{proof}
+For an object \(a\) of \(P\) we write \(a\) also for the functor \(\Hom_P(-,a)\) in~\(P^{\&}\).
+
+(a) Let \(N\) be a \(k\)-additive category with small direct limits, and let \(t\colon P^{\&}\times M\to N\) be a bilinear functor that commutes with small direct limits in each variable. It is determined by its restriction to \(P\times M\). For \(F\in P_M^{\&}\) let \(\overline t(F)\) be the coend of the functor \((a,b)\mapsto t(a,F(b))\) over~\(P\), that is, the quotient of the sum of the \(t(a,F(a))\) by the relations that come from the arrows of~\(P\). The functor \(\overline t\) commutes with small direct limits. The value \(\overline t(b\otimes_kx)\) is the coend of the \(\Hom_P(a,b)\otimes_kt(a,x)\), which is \(t(b,x)\). So \(\overline t(L\otimes_kx)=t(L,x)\) for all \(L\). Every \(F\) is the coend of the \(a\otimes_kF(a)\). So \(\overline t\) is the only functor with this property that commutes with small direct limits.
+
+(b) We have \(\Hom(a\otimes_kx,b\otimes_ky)=\Hom_M(x,\Hom_P(a,b)\otimes_ky)\). If \(\Hom_P(a,b)\) is a direct summand of a module \(k^r\), then this is \(\Hom_P(a,b)\otimes_k\Hom_M(x,y)\). For the last assertion let \(V\) be a vector space of infinite dimension. The objects \(V\otimes_kk\) and \(k\otimes_kV\) of \(\Ab_k\) are both isomorphic to~\(V\). The homomorphism
+\[
+  \Hom(V,k)\otimes_k\Hom(k,V)\to\Hom(V,V)
+\]
+has the linear maps of finite rank as its image, so the identity is not in the image.
+\end{proof}
+
+In his proof on scan~10 Grothendieck identifies \(\Hom(L_1\otimes_ky,L\otimes_kx)\) with \(\Hom(L_1,L)\otimes_k\Hom(y,x)\). What replaces \(P^{\&}\otimes_kM\), if one wants to have direct limits, is \(P_M^{\&}\) itself. For abelian categories and bilinear functors that are only right exact in each variable, the universal object is Deligne's tensor product \cite[5.1]{Deligne1990}. Over a field it exists if all objects have finite length and all spaces \(\Hom(x,y)\) have finite dimension; in general it need not exist \cite[Corollary~2 and Theorem~3]{LopezFranco2013}.
+
+The two formulas on scan~12,
+\begin{gather*}
+  (L\otimes_kx)*_kL'=(L*_kL')\otimes_kx,\\
+  \Hom(L\otimes_kx,F)=\Hom_M\bigl(x,\Hom_k(L,F)\bigr)=\Hom\bigl(L,\Hom_M(x,F)\bigr),
+\end{gather*}
+are right. They are clear if \(L\) and \(L'\) are represented by objects of \(P\) and \(P^{\op}\), and one passes to direct limits. (For the second one \(M\) must have small inverse limits, so that \(\Hom_k(L,F)\) exists.) He asks whether \(P_M^{\&}\) has enough projective objects if \(M\) is abelian and has enough projective objects, and whether they annihilate the functors \(\operatorname{Tor}_i\) with respect to \(P\) for \(i>0\). The answer to the first question is yes. The answer to the second one is yes if the projective objects of \(M\) are flat over \(k\), but not in general (Proposition~\ref{prop:vi4-ab-projective-coefficients}). On scan~13 he adds this condition. Then his derived product \(F_\bullet\overset{L}{*}_kL'_\bullet\) can be computed by projective resolutions of either factor, as he says (Theorem~\ref{thm:vi4-ab-derived-pairings}(a)).
+\section{The mapping cone of a morphism of topoi}
+\label{sec:vi5-mapping-cone}
+
+In topology every map \(f\colon X_0\to X_1\) can be replaced by the inclusion of a subspace, without a change of the homotopy types: one replaces \(X_1\) by the mapping cylinder of \(f\), which contains \(X_0\) and which can be deformed to~\(X_1\). In cote~116 \cite{GrothCote116}, with the title ``Mapping cone'', Grothendieck does the same thing for topoi. He replaces an arbitrary morphism of topoi by an open immersion (scan~4). The new topos is obtained by gluing, and this leads him to two questions about topoi that are glued from an open and a closed part. Which of them come from a morphism of topoi? And when do both parts have the same homotopy type as the whole? The answer to the second question contains Quillen's Theorem~A and a theorem of Dowker on relations.
+
+\subsection*{The construction}
+
+Let \(\mathcal X_0\) and \(\mathcal X_1\) be topoi, and let \(\varphi\colon\mathcal X_0\to\mathcal X_1\) be a left exact accessible functor. The triples \(F=(F_0,F_1,u)\) with \(F_0\in\mathcal X_0\), \(F_1\in\mathcal X_1\) and \(u\colon F_1\to\varphi(F_0)\) form a topos \(\mathcal X=\Gl(\varphi)\), which contains \(\mathcal X_0\) as an open subtopos and \(\mathcal X_1\) as the complementary closed subtopos. We denote the inclusions by \(j\colon\mathcal X_0\to\mathcal X\) and \(i\colon\mathcal X_1\to\mathcal X\). So \(j^*(F)=F_0\), \(i^*(F)=F_1\) and \(\varphi=i^*j_*\). Every topos with a given open subtopos is of this form \cite[IV, 9.5.4]{SGA4}; compare Theorem~\ref{thm:vi1-artin-gluing}.
+
+For a morphism \(f\colon\mathcal X_0\to\mathcal X_1\) Grothendieck considers the topos \(C(f)=\Gl(f_*)\). Its objects are the triples \((F_0,F_1,u)\) with a morphism \(u\colon f^*(F_1)\to F_0\). A morphism from \(C(f)\) to a topos \(\mathcal T\) consists of two morphisms \(g_0\colon\mathcal X_0\to\mathcal T\) and \(g_1\colon\mathcal X_1\to\mathcal T\) and of a natural transformation \(f^*g_1^*\to g_0^*\) \cite[IV, 9.5.11]{SGA4}. So \(C(f)\) has the universal property of a cylinder. He also describes it as the amalgamated sum of \(\mathcal X_0\times\widehat{[1]}\) and \(\mathcal X_1\) along \(\mathcal X_0\), where \([1]\) is the ordered set \(\{0<1\}\), as one constructs the mapping cylinder of a map.
+
+\begin{proposition}\label{prop:vi5-mapping-cone-gluing}
+Let \(f\colon\mathcal X_0\to\mathcal X_1\) be a morphism of topoi and \(\mathcal X=C(f)\).
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item The functor \(F_1\mapsto(f^*(F_1),F_1,\id)\) is the inverse image functor of a morphism \(r\colon\mathcal X\to\mathcal X_1\) with \(r_*=i^*\), \(ri=\id\) and \(rj=f\).
+\item For every abelian sheaf \(F=(F_0,F_1,u)\) on \(\mathcal X\) we have \(H^n(\mathcal X,F)=H^n(\mathcal X_1,F_1)\) for all~\(n\), and there is an exact sequence
+\[
+  \cdots\to H^n_{\mathcal X_1}(\mathcal X,F)\to H^n(\mathcal X_1,F_1)\to H^n(\mathcal X_0,F_0)\to H^{n+1}_{\mathcal X_1}(\mathcal X,F)\to\cdots.
+\]
+\item A sheaf \(F\) on \(\mathcal X\) is locally constant if and only if \(F_1\) is locally constant and \(u\colon f^*(F_1)\to F_0\) is an isomorphism.
+\item The morphisms \(i\) and \(r\) are weak equivalences. The morphism \(f\) is a weak equivalence if and only if \(j\) is one.
+\end{enumerate}
+\end{proposition}
+\sourcecredit{\citet[scans~4--6]{GrothCote116}. For \textup{(a)} see SGA~4 \cite[IV, 9.5.9]{SGA4}. In the formula for~\textup{(c)} on scan~6 the two sheaves and the two topoi are interchanged by a slip of the pen.}
+
+Here a morphism of topoi is called a weak equivalence if it induces isomorphisms on the cohomology with locally constant coefficients, where in degree \(0\) one takes all locally constant sheaves of sets and in degree \(1\) all locally constant sheaves of groups \cite[Section~4]{ArtinMazur1969}. The inclusion \(i\) has a stronger property, because in~(b) the coefficients are arbitrary. On scan~5 the groups \(H^n_{\mathcal X_1}(\mathcal X,F)\) are taken as the definition of the relative cohomology of~\(f\). For a map of spaces and for constant coefficients they are the reduced cohomology groups of the mapping cone. This explains his title, although \(\mathcal X\) itself corresponds to the mapping cylinder.
+
+\begin{proof}
+(a) An arrow from \((f^*(F_1),F_1,\id)\) to \((G_0,G_1,v)\) is determined by its component \(F_1\to G_1\), which is arbitrary. So the functor is left adjoint to \(i^*\). It is left exact because \(f^*\) is.
+
+(b) The functor \(r_*=i^*\) is exact on abelian sheaves. So \(H^n(\mathcal X,F)=H^n(\mathcal X_1,r_*(F))\). The sequence is the exact sequence of the cohomology with supports in \(\mathcal X_1\) \cite[V, 6.5]{SGA4}.
+
+(c) If \(F_1\) is locally constant, then so is \(r^*(F_1)\). Now let \(F\) be locally constant. Then \(F_1=i^*(F)\) is locally constant. The morphisms \(u\) are a natural transformation from \(g^*=f^*i^*\) to \(j^*\), and both functors are inverse image functors of morphisms from \(\mathcal X_0\) to~\(\mathcal X\). There are objects \(U_\alpha\) of \(\mathcal X\) such that \(\coprod U_\alpha\to e\) is an epimorphism and such that \(F\times U_\alpha\) is isomorphic over \(U_\alpha\) to a sum of copies of~\(U_\alpha\). It follows that \(u\) becomes an isomorphism after the base change \(g^*(U_\alpha)\to e\). Since \(\coprod g^*(U_\alpha)\to e\) is an epimorphism, \(u\) is an isomorphism.
+
+(d) By (c) the functor \(i^*\) is an equivalence between the categories of the locally constant sheaves on \(\mathcal X\) and on~\(\mathcal X_1\). So it respects their global sections, and also the torsors under a locally constant sheaf of groups, because these torsors are locally constant sheaves. By (b) it respects the cohomology with abelian coefficients. So \(i\) is a weak equivalence, and so is \(r\), because \(ri=\id\). The last assertion follows from \(rj=f\).
+\end{proof}
+
+\subsection*{Which glued topoi are mapping cones?}
+
+So a morphism of topoi is the same thing as a topos with an open subtopos for which the gluing functor \(\varphi\) has a left adjoint \(f^*\) that is left exact (scan~5). In this case the inclusion \(i\) of the closed part induces isomorphisms on the cohomology with arbitrary coefficients. Grothendieck asks for the converse. Does this property of \(i\) imply that \(\varphi\) comes from a morphism of topoi? For categories of presheaves one can see what each of the two properties means.
+
+Let \(X\) be a small category with a functor to \([1]\), and let \(X_0\) and \(X_1\) be its fibers. All arrows of \(X\) that do not belong to one of the two fibers go from \(X_0\) to \(X_1\). The topos \(\widehat X\) is glued from the open subtopos \(\widehat X_0\) and the closed subtopos \(\widehat X_1\). The gluing functor transforms a presheaf \(F_0\) on \(X_0\) into \(x_1\mapsto\Hom(h_{x_1}|_{X_0},F_0)\), so it commutes with inverse limits.
+
+\begin{proposition}\label{prop:vi5-gluing-converse}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Let \(\mathcal X=\Gl(\varphi)\). The functor \(\varphi\) is the direct image functor of a morphism of topoi if and only if \(i^*\) has a left adjoint that is left exact.
+\item Let \(\mathcal X=\Gl(\varphi)\). For every abelian sheaf \(F\) on \(\mathcal X\) there is an exact sequence
+\[
+  \cdots\to H^n(\mathcal X,F)\to H^n(\mathcal X_0,F_0)\oplus H^n(\mathcal X_1,F_1)\to H^n(\mathcal X_1,R\varphi(F_0))\to H^{n+1}(\mathcal X,F)\to\cdots.
+\]
+So the maps \(H^n(\mathcal X,F)\to H^n(\mathcal X_1,F_1)\) are bijective for all \(F\) and \(n\) if and only if the maps \(H^n(\mathcal X_0,F_0)\to H^n(\mathcal X_1,R\varphi(F_0))\) are bijective for all \(F_0\) and~\(n\).
+\item Let \(X\) be a small category over \([1]\) as above. The maps \(H^n(X,F)\to H^n(X_1,F|_{X_1})\) are bijective for all abelian presheaves \(F\) on \(X\) and all \(n\) if and only if for every object \(x\) of \(X_0\) the category \(x\backslash X_1\) has the homology of a point. The gluing functor is the direct image functor of a morphism of topoi if and only if all these categories are cofiltered.
+\end{enumerate}
+\end{proposition}
+\sourcecredit{Answers the question on scan~5 of cote~116 \cite{GrothCote116}. Part~\textup{(a)} is contained in an exercise of SGA~4 \cite[IV, 9.5.9]{SGA4}.}
+
+\begin{proof}
+(a) If \(\varphi=f_*\), one can take \(r^*\). Conversely, if \(r^*\) is a left exact functor that is left adjoint to \(i^*\), then \(j^*r^*\) is left exact, and it is left adjoint to \(i^*j_*=\varphi\).
+
+(b) Since \(i^*\) is exact, \(R\varphi=i^*Rj_*\). In the derived category we have the triangle
+\[
+  F\longrightarrow Rj_*(F_0)\oplus i_*(F_1)\longrightarrow i_*R\varphi(F_0)\longrightarrow F[1].
+\]
+It is exact because the functors \(j^*\) and \(i^*\) transform it into exact triangles. It gives the exact sequence. Every abelian sheaf \(F_0\) on \(\mathcal X_0\) comes from an \(F\), for instance from \(j_*(F_0)\), and the second assertion follows.
+
+(c) Let \(i_!\) be the left adjoint of the functor \(F\mapsto F|_{X_1}\) for abelian presheaves. Then \(H^n(X_1,F|_{X_1})=\Hom(Li_!(\Z),F[n])\). So the maps are bijective for all \(F\) and \(n\) if and only if \(Li_!(\Z)\to\Z\) is an isomorphism. The value of \(Li_!(\Z)\) at an object \(x\) of \(X\) is the homology of the category \(x\backslash X_1\). If \(x\) belongs to \(X_1\), then this category has an initial object. This proves the first assertion.
+
+The left adjoint of the gluing functor transforms a presheaf \(F_1\) on \(X_1\) into the presheaf on \(X_0\) whose value at \(x\) is the direct limit of the sets \(F_1(x_1)\) over the opposite of the category \(x\backslash X_1\) of the arrows \(x\to x_1\). If all these categories are cofiltered, then the direct limits are filtered, and the functor is left exact. Conversely, suppose that it is left exact. We apply this to the final presheaf, to the products \(h_a\times h_b\) and to the kernels of pairs of arrows \(h_a\rightrightarrows h_b\), and we see that the categories \(x\backslash X_1\) satisfy the three conditions for a cofiltered category.
+\end{proof}
+
+A cofiltered category has the homology of a point, but this is true for many other categories. So the converse is false.
+
+\begin{example}\label{ex:vi5-gluing-converse}
+Let \(X\) be the category with the three objects \(x,y,z\) whose arrows, besides the identities, are two arrows \(x\rightrightarrows y\), one arrow \(y\to z\) and one arrow \(x\to z\). Let \(X_0=\{x\}\) and \(X_1=\{y,z\}\). The object \(z\) is final in \(X\) and in~\(X_1\). So for every abelian presheaf \(F\) on \(X\) the groups \(H^n(X,F)\) and \(H^n(X_1,F|_{X_1})\) are both \(F(z)\) for \(n=0\), and they are zero for \(n>0\). But \(x\backslash X_1\) is not cofiltered, since no object of this category has arrows to both of the arrows \(x\rightrightarrows y\). The left adjoint of the gluing functor transforms the subobject \(h_y\) of the final object \(h_z\) of \(\widehat X_1\) into a set with two elements.
+\end{example}
+
+For presheaves of sets we have \(\Gamma(X,F)=\Gamma(X_1,F|_{X_1})\) for all \(F\) if and only if all categories \(x\backslash X_1\) are \(0\)-connected. This follows from the formula \(\Gamma(X_1,F|_{X_1})=\Hom(i_!(e),F)\). On scan~3 he seems to call a functor with this property ``totally \(0\)-aspheric''.
+
+\subsection*{When are both inclusions weak equivalences?}
+
+On scans~7 and~8 Grothendieck asks for conditions on \((\mathcal X_0,\mathcal X_1,\varphi)\) under which both inclusions \(\mathcal X_0\to\mathcal X\leftarrow\mathcal X_1\) are weak equivalences. He singles out the case of two presheaf categories where \(\varphi\) preserves all inverse limits. Such a functor is given by a functor
+\[
+  h\colon X_0^{\op}\times X_1\to\Set.
+\]
+This is the situation that we have considered. The category \(X\) is made of the objects and arrows of \(X_0\) and \(X_1\) and of the elements of \(h(x_0,x_1)\) as arrows from \(x_0\) to \(x_1\) \cite[IV, 9.5.10]{SGA4}. The page ends with this description, and the question is left open. For arbitrary topoi the exact sequence in Proposition~\ref{prop:vi5-gluing-converse}(b) shows what is needed for the cohomology. The homotopy type of a glued topos is described in Section~\ref{sec:vi4-two-strata} for spaces and for schemes. Now we consider small categories.
+
+Let \(E\) be the category whose objects are the arrows \(x_0\to x_1\) of \(X\) with \(x_0\in X_0\) and \(x_1\in X_1\), and whose arrows are the commutative squares. We write \(X_0/x_1\) for the category of the arrows from objects of \(X_0\) to~\(x_1\).
+
+\begin{theorem}\label{prop:vi5-gluing-presheaf-weak-equiv}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item The homotopy type of \(X\) is the homotopy direct limit of the diagram \(X_0\leftarrow E\to X_1\). So \(X_0\to X\) is a weak equivalence if \(E\to X_1\) is one, and \(X_1\to X\) is a weak equivalence if \(E\to X_0\) is one.
+\item If the categories \(X_0/x_1\) are aspheric for all objects \(x_1\) of \(X_1\), then \(X_0\to X\) is a weak equivalence. If the categories \(x_0\backslash X_1\) are aspheric for all objects \(x_0\) of \(X_0\), then \(X_1\to X\) is a weak equivalence.
+\item If both conditions in~\textup{(b)} are satisfied, then \(X_0\) and \(X_1\) have the same homotopy type.
+\end{enumerate}
+\end{theorem}
+\sourcecredit{Answers the question on scans~7 and~8 of cote~116 \cite{GrothCote116}. For \textup{(a)} see \cite[Lemma~2.5]{BenBassat2026} and \cite[Theorem~13.9, p.~696]{TomeVIB}. For ordered sets \textup{(c)} is due to Quillen \cite[Corollary~1.8]{Quillen1978}; compare Fern\'andez and Minian \cite[Theorem~2.6]{FernandezMinian2020}.}
+
+\begin{proof}
+For (a) see the reference. (b) For an object \(x\) of \(X_0\) the category \(X_0/x\) has a final object. So the first condition says that the functor \(X_0\to X\) is aspheric, and then it is a weak equivalence. The second assertion is the first one for the opposite categories. (c) follows from~(b).
+\end{proof}
+
+The assertions (b) and (c) are true for the weak equivalences of an arbitrary basic localizer, with the same proof, by Corollary~\ref{cor:vi4-bl-properties}(a). A functor \(f\colon X_0\to X_1\) defines the functor \(h(x_0,x_1)=\Hom(f(x_0),x_1)\), and \(X\) is then the mapping cone of~\(f\). In this case \(x_0\backslash X_1\) has the initial object \(f(x_0)\), and \(X_0/x_1\) is the category of the arrows \(f(x_0)\to x_1\). So (b), together with Proposition~\ref{prop:vi5-mapping-cone-gluing}(d), is Quillen's Theorem~A for~\(f\).
+
+\begin{example}[Dowker]\label{ex:vi5-dowker}
+Let \(R\subset S\times T\) be a relation between two sets. Let \(K\) be the ordered set of the finite non-empty subsets \(\sigma\) of \(S\) for which there is an element \(t\) of \(T\) with \(\sigma\times\{t\}\subset R\), and let \(L\) be the ordered set of the finite non-empty subsets \(\tau\) of \(T\) for which there is an element \(s\) of \(S\) with \(\{s\}\times\tau\subset R\). We take \(X_0=K\) and \(X_1=L^{\op}\), and we let \(h(\sigma,\tau)\) have one element if \(\sigma\times\tau\subset R\) and be empty otherwise. For \(\sigma\in K\) the elements \(\tau\) of \(L\) with \(\sigma\times\tau\subset R\) are the finite non-empty subsets of a non-empty set. Any two of them are contained in a third one, so the category \(\sigma\backslash X_1\) is aspheric. In the same way \(X_0/\tau\) is aspheric for \(\tau\in L\). Therefore the simplicial complexes with the simplices \(\sigma\in K\) and \(\tau\in L\) have the same homotopy type. This is Dowker's theorem \cite{Dowker1952}. For relations between small categories see \cite{BrunFosseSalbu2023}.
+\end{example}
+
+The conditions in the theorem are sufficient, but not necessary. Let \(P\) be a finite ordered set with the homology of a point and with a non-trivial fundamental group, for instance the set of the simplices of a triangulation of Poincar\'e's homology sphere from which one simplex of dimension~\(3\) has been removed. Let \(X\) be the ordered set that is obtained from \(P\) by adding two elements \(a\) and \(b\) that are not comparable and are greater than all elements of~\(P\). Let \(X_0=P\cup\{a\}\) and \(X_1=\{b\}\). The homotopy type of \(X\) is the suspension of that of \(P\), so \(X\) is aspheric, and \(X_0\) and \(X_1\) are aspheric too. Hence both inclusions are weak equivalences. But \(E=P\), and \(E\to X_1\) is not a weak equivalence. For the cohomology, however, there is a converse. If \(X_0\to X\) is a weak equivalence, then by~(a) the maps \(H^n(X_1,F)\to H^n(E,F)\) are bijective for every locally constant sheaf of abelian groups \(F\) on~\(X\), and the same is true for \(X_1\to X\) and \(X_0\).
+\Needspace{9\baselineskip}
+\section{The questions and their answers}
+\label{sec:vi5-ch15-answers}
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.10\textwidth}>{\raggedright\arraybackslash}p{0.44\textwidth}>{\raggedright\arraybackslash}p{0.38\textwidth}@{}}
+\toprule
+Scan & Statement or question & Answer \\
+\midrule
+\endfirsthead
+\toprule
+Scan & Statement or question & Answer \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{3}{@{}l}{\emph{Cote~107}}\\* \addlinespace[0.35em]
+3--12 & The formulas for \(\uHom_A\), \(\uHom_B\), \(X^M\) and \(\boxtimes\). & True: Proposition~\ref{prop:vi5-relative-hom-external}. \\ \addlinespace[0.35em]
+8, 10, 15 & When do \(Y^M\), \(X\otimes M\) and \(q^*M\) come from functors with values in~\(A\)? & Under conditions on the limits and sums in \(A\), and for \(q^*M\) only if \(M\) is final and \(A\) has a final object: Proposition~\ref{prop:vi5-simplicial-objects}. \\ \addlinespace[0.35em]
+14 & A presheaf on \(A\times B\) is a functor on \(\widehat A\times\widehat B\) that transforms direct limits into inverse limits. & This is true for direct limits in each variable, not for direct limits of pairs: after Correction~\ref{corr:vi5-separate-vs-joint-limits}. \\ \addlinespace[0.35em]
+14 & \((L,M)\mapsto L\boxtimes M\) is fully faithful and commutes with \(\uHom\). & True for \(0\)-connected presheaves, wrong in general: Correction~\ref{corr:vi5-separate-vs-joint-limits}(a), (b). \\ \addlinespace[0.35em]
+15, 16 & \(p^*\) commutes with \(\uHom\), and \((p^*L)^M=p^*L\). & The first is true. The second is true for all \(L\) if and only if the \(b\times M\) are \(0\)-connected: Correction~\ref{corr:vi5-separate-vs-joint-limits}(c), (d). \\ \addlinespace[0.35em]
+17 & The functors \(A\to N\) are the functors \(\widehat A\to N\) that commute with direct limits. & True \cite[Theorem~4.51]{Kelly1982}. \\ \addlinespace[0.35em]
+19 & Do filtering direct limits exist in \(\Hot\), and do \(\Cat\to\Hot\) and \(\widehat A\to\Hot\) commute with them? & No: Proposition~\ref{prop:vi5-no-limits-in-hot}. The functors transform the direct limit of a sequence into a weak direct limit: Theorem~\ref{prop:vi5-covering-homotopy-surj}(a). For uncountable systems not even this is true: Example~\ref{ex:vi5-omega-one}. \\ \addlinespace[0.35em]
+19 (ii) & Is \(\colim X_n'\to\colim X_n\) a weak equivalence? & Yes: Corollary~\ref{cor:vi4-bl-properties}(c). \\ \addlinespace[0.35em]
+21--25 & Is \([X_\infty,Y]\to\lim[X_n,Y]\) surjective? & Yes: Theorem~\ref{prop:vi5-covering-homotopy-surj}(a). \\ \addlinespace[0.35em]
+21, 23 & When can a diagonal be changed so that both triangles commute? & If and only if the two homotopies can be chosen compatible. This is not always possible: Proposition~\ref{prop:vi5-relative-square}. \\ \addlinespace[0.35em]
+25 & Is \([X_\infty,Y]\to\lim[X_n,Y]\) injective? & Not in general: Example~\ref{prop:vi5-milnor-surj-obstruction}. The fibers are described in Theorem~\ref{prop:vi5-covering-homotopy-surj}(b), (c). \\ \addlinespace[0.35em]
+25 & If every \(Z_n\) has a retraction to \(Y\), does the union have one? & Not in general: Proposition~\ref{prop:vi5-retractions}. \\ \addlinespace[0.7em]
+\multicolumn{3}{@{}l}{\emph{Cote~112}}\\* \addlinespace[0.35em]
+3 & If \(A\) is totally aspheric, then every presheaf of modules is smooth. & Yes, even if each \(A/(a\times c)\) has just the \(k\)-homology of a point. See Section~\ref{sec:vi5-linearization-abelian}. \\ \addlinespace[0.35em]
+3, (1) & Do the smooth presheaves, up to \(\flat\)-isomorphisms, give all complexes in degrees \(\ge0\) with locally constant homology? He knows it for \(\Delta\) and asks for \(\Delta/X\). & Yes for every local test category, in particular for \(\Delta/X\): Theorem~\ref{thm:vi5-cote112-delta-x}(a). Not for every weak test category: Example~\ref{ex:vi5-smooth-injective}. \\ \addlinespace[0.35em]
+3, (2) & Is \(\Ext^i(L,M)\to\Ext^i(L^\flat,M^\flat)\) bijective for \(i>0\)? (If \(A\) is aspheric, then \(L^\flat\) and \(M^\flat\) can be replaced here by the complexes that compute the homology of \(A\) with coefficients in \(L\) and~\(M\), as he notes.) & For \(\Delta\) yes, if the modules \(L([n])\) are projective. In general no: Proposition~\ref{prop:vi5-ext-smooth}. What is true instead: Theorem~\ref{thm:vi5-cote112-delta-x}(c). \\ \addlinespace[0.35em]
+3, (3) & Can the truncations of \(L^\flat\) be realized by morphisms \(L\to L'\)? & Yes for every local test category: Theorem~\ref{thm:vi5-cote112-delta-x}(b). \\ \addlinespace[0.35em]
+4 & The categories \(D^-_{\mathrm{lc}}(\widehat A_k)\) and \(D^-_{\mathrm{lc}}(\widehat B_k)\) are equivalent by the functor \(L_\bullet\mapsto L_\bullet^\flat\) and the same functor for \(B\). & True: Proposition~\ref{prop:vi5-locally-constant-duality}. \\ \addlinespace[0.35em]
+4 & Notes on smooth and proper functors in the sense of cohomology, and on a notion ``colisse'' beside ``lisse'', for which he writes the cohomology of the categories \(b\backslash B\) in the place of the homology of the categories~\(A/a\). & For the functors see Section~\ref{sec:vi4-ab-posets}. The notion ``colisse'' is only named. \\ \addlinespace[0.35em]
+5 & A formula for the composite of the two functors. & Right: Section~\ref{sec:vi5-linearization-abelian}. \\ \addlinespace[0.35em]
+5 & A scheme of linear structures: \(LH_\bullet^{(k)}\) with its diagonal, \(DR_k\) with divided powers, \(\mathrm{Add}_k(A)\), \(D^b_{\mathrm{lc}}(\widehat A_k)\). & Section~\ref{sec:vi4-lin-beyond}. \\ \addlinespace[0.7em]
+\multicolumn{3}{@{}l}{\emph{Cote~113}}\\* \addlinespace[0.35em]
+3 & Diagrams of submersions between spaces of systems of morphisms, and a crossed out condition. & They belong to another subject. There is no statement. \\ \addlinespace[0.35em]
+4 & \(\operatorname{Kar}(P)\) is the category of the ultraprojective objects of \(P^{\&}\), and \(P^{\&}\) depends only on it. & True: Proposition~\ref{prop:vi4-ab-pseudo-topoi}(b). \\ \addlinespace[0.35em]
+4 & An abelian topos is of the form \(P^{\&}\) if and only if it has enough projective objects. & False. The ultraprojective objects have to generate it: Correction~\ref{corr:vi5-baire-sheaves-ulproj}. \\ \addlinespace[0.35em]
+4 & Functors on \(P^{\&}\) that commute with direct limits are functors on \(P\). Morphisms of algebraic \(k\)-abelian topoi are functors between Karoubi envelopes. & True: Section~\ref{sec:vi5-linearization-abelian}. \\ \addlinespace[0.35em]
+6 & The pairings \(F*_kL'\) and \(\Hom_k(L,F)\) and their duality. & Proposition~\ref{prop:vi4-ab-pseudo-topoi}(c). \\ \addlinespace[0.35em]
+6, 8 & The tensor product \(P\otimes_kQ\). Application~1: \((P\otimes_kQ)^{\&}\) and \((P^{\op}\otimes_kQ^{\op})^{\&}\) are dual to each other. & True: Section~\ref{sec:vi5-linearization-abelian}. \\ \addlinespace[0.35em]
+8, 10 & Application~2: \((P\otimes_kQ)^{\&}\) is the tensor product of \(P^{\&}\) and \(Q^{\&}\) among the categories with direct limits. & True, also with \(M\) in the place of \(Q^{\&}\): Proposition~\ref{prop:vi5-additive-tensor-derived}(a). \\ \addlinespace[0.35em]
+10, 12 & Application~3: \(P^{\&}\otimes_kM\to P_M^{\&}\) is fully faithful. & False in general, and true for \(P\otimes_kM\) if the modules \(\Hom_P(a,b)\) are projective of finite type: Proposition~\ref{prop:vi5-additive-tensor-derived}(b). \\ \addlinespace[0.35em]
+12 & Formulas for \((L\otimes_kx)*_kL'\) and \(\Hom(L\otimes_kx,F)\). & True: Section~\ref{sec:vi5-linearization-abelian}. \\ \addlinespace[0.35em]
+12 & If \(L\in P^{\&}\) and \(x\in M\) are projective, then \(L\otimes_kx\) is projective. & True, because \(\Hom(L\otimes_kx,F)=\Hom\bigl(L,\Hom_M(x,F)\bigr)\) is an exact functor of~\(F\). \\ \addlinespace[0.35em]
+12 & Has \(P_M^{\&}\) enough projective objects if \(M\) has? Do they annihilate the functors \(\operatorname{Tor}_i\)? & Yes. The second statement holds if the projective objects of \(M\) are flat over \(k\), and not in general: Proposition~\ref{prop:vi4-ab-projective-coefficients}. \\ \addlinespace[0.35em]
+13 & The derived product of \(F_\bullet\) and \(L'_\bullet\) under the conditions (a) to (d). & True: Theorem~\ref{thm:vi4-ab-derived-pairings}(a). \\ \addlinespace[0.7em]
+\multicolumn{3}{@{}l}{\emph{Cote~114}}\\* \addlinespace[0.35em]
+2 & A plan: 1~morphisms of asphericity structures; 2~contractors; 3~induced structures on \(M_{/a}\); 4~lack of duality; 5~canonical modelizers; 6~existence of test functors; 7~conditions of finiteness; 8~cohomology by boundary operators; 9~simplices without degeneracies. & 1:~Section~\ref{sec:vi4-as-morphisms}. 2:~Section~\ref{sec:vi4-co-contractors}. 3:~Proposition~\ref{prop:vi4-co-relative}. 4:~Section~\ref{sec:vi4-co-complexes}. 5:~Propositions~\ref{prop:vi4-co-sufficient} and~\ref{prop:vi4-co-contractor}. 6:~Section~\ref{sec:vi4-co-test-functors}. 7:~Sections~\ref{sec:vi4-fin-fp-models}--\ref{sec:vi4-fin-all-types}. 8:~Sections~\ref{sec:vi4-ab-cellular} and~\ref{sec:vi4-fin-boundary}. 9:~Section~\ref{sec:vi4-co-simplices}. \\ \addlinespace[0.35em]
+3 & Simplices, cubes and hemispheres, with and without degeneracies. & See the table of examples in Section~\ref{sec:vi4-tc-examples}. Simplices and cubes with degeneracies form test categories, and simplices without degeneracies form a weak test category. The other three are not weak test categories. \\ \addlinespace[0.35em]
+3 & Do the finite non-empty subsets of \(I\) form a weak test category? & Yes, if \(I\) is infinite: Proposition~\ref{prop:vi4-finite-subsets}. \\ \addlinespace[0.35em]
+3 & Is there an asphericity structure, or a contractibility structure, on the category of ordered sets? & Both: Proposition~\ref{prop:vi4-fin-ord-contractibility}. \\ \addlinespace[0.35em]
+3, 4 & Does total \(0\)-connectedness imply total asphericity? Does total \(W\)-asphericity depend on \(W\subset W_0\)? & No for \(\Delta_{\le1}\). Dependence on \(W\) is exactly dependence on its aspheric categories. See Correction~\ref{corr:vi5-total-asphericity-abandoned}. \\ \addlinespace[0.35em]
+4 & The end of a proposition on functors \(i\colon A\to M\) with contractible values. & Compare cote~134-6, scans~33--34, Proposition~4(b),(c), assuming total \(W\)-asphericity and points, and Theorem~\ref{thm:vi4-co-functor}. \\ \addlinespace[0.35em]
+5 & If \(f\) is aspheric, then \(f^*\) is faithful and conservative. & Exactly when every \(b\) is a retract of some \(f(a)\). Asphericity alone detects weak equivalences. See Correction~\ref{corr:vi5-aspheric-faithful-restriction}. \\ \addlinespace[0.35em]
+5, 6 & Is \(i^*\colon M\to\widehat A\) faithful and conservative for an asphericity structure on \(M\)? & No. The discrete example passes both tests. Two parallel arrows give a counterexample. Generation is necessary but insufficient. See Section~\ref{sec:vi5-total-asphericity}. \\ \addlinespace[0.35em]
+6 & (Crossed out.) If \(f\) is aspheric, does \(f_!\) transform aspheric presheaves into aspheric presheaves? & Yes for \(B=e\). In Counterexample~\ref{ce:vi5-direct-image-aspheric} the ordinary image gives \(S^2\). The derived image preserves the homotopy type for every \(f\). \\ \addlinespace[0.7em]
+\multicolumn{3}{@{}l}{\emph{Cote~115}}\\* \addlinespace[0.35em]
+3 & Is \(H_A(f^*(\Psi),\Phi)\) equal to \(H_B(\Psi,f_!(\Phi))\)? Is \(\Hom(f^*(b),a)\) equal to \(\Hom_B(b,f(a))\)? & No. The formula is true for the contraction: Section~\ref{sec:vi5-isbell-duality}. \\ \addlinespace[0.35em]
+4 & The formulas for \(\uHom_A\) and \(\uHom_B\). & True: Proposition~\ref{prop:vi5-relative-hom-external}. \\ \addlinespace[0.35em]
+4 & \((L,M)\mapsto L\boxtimes M\) is fully faithful, and \((p_B^*L)^M=p_B^*L\). & True for \(0\)-connected presheaves, but not in general, as on scans~14 to~16 of cote~107: Correction~\ref{corr:vi5-separate-vs-joint-limits}. \\ \addlinespace[0.35em]
+4, 6 & Descriptions of \((A\times B)^\wedge\) by functors of two variables that commute with limits, and the same for finite families. & True if the functors commute with direct limits in all variables or with inverse limits in all variables: Proposition~\ref{prop:vi5-several-variables}. There are no functors for the two mixed cases: Correction~\ref{corr:vi5-mixed-variables}. For infinite families the statement is false. \\ \addlinespace[0.35em]
+8 & The functors \(\varphi_A\) and \(\psi_A\) are adjoint. They and \(H_A\) are determined by their values at the objects of~\(A\). & True: Section~\ref{sec:vi5-isbell-duality}. \\ \addlinespace[0.35em]
+8 & Is \(\alpha_\Phi\) an isomorphism only if \(\Phi\) is representable? & No: Proposition~\ref{prop:vi5-isbell-questions}(a). \\ \addlinespace[0.35em]
+8 & Is \(\alpha_\Phi\) always a weak equivalence? & No, as he supposes. For \(\Delta\) this is so only if \(\Phi\) is empty or contractible: Proposition~\ref{prop:vi5-isbell-questions}(b). \\ \addlinespace[0.35em]
+8 & Do \(\varphi_A\) and \(\psi_A\) respect weak equivalences? & \(\varphi_A\) does if \(A\) has a final object, but not for all test categories. \(\psi_\Delta\) does not: Proposition~\ref{prop:vi5-isbell-questions}(c), (d). \\ \addlinespace[0.35em]
+8, 10 & The contraction commutes with direct limits, and it is compatible with \(f^*\) and \(f_!\). & True: Section~\ref{sec:vi5-isbell-duality}. \\ \addlinespace[0.35em]
+9 & (Crossed out.) The formulas of scan~6 for products of arbitrary topoi. & True for sheaves: Theorem~\ref{thm:vi1-topos-products}(a). False for cosheaves: Section~\ref{sec:vi5-isbell-duality}. \\ \addlinespace[0.35em]
+11, 12 & The category \(\widetilde A\) of the triples. A full inclusion \(A\subset B\) defines \(B\to\widetilde A\), and this functor is fully faithful if \(A\) is strictly generating or cogenerating. & True: Proposition~\ref{prop:vi5-triples-isbell-envelope}. \\ \addlinespace[0.35em]
+12 & A functor \(f\colon A\to B\) defines a functor between \(\widetilde A\) and \(\widetilde B\) (drawn in both directions). & It defines a functor \(\widetilde A\to\widetilde B\): Proposition~\ref{prop:vi5-triples-isbell-envelope}(d). \\ \addlinespace[0.35em]
+14 & The category \(\mathcal E(A)\) that contains \(\widehat A\) and \((A^\vee)^{\op}\), with the Karoubi envelope of \(A\) as the common part. & True: Proposition~\ref{prop:vi5-category-e}. In \(\widetilde A\) the common part can be larger: Proposition~\ref{prop:vi5-triples-isbell-envelope}(b). \\ \addlinespace[0.35em]
+14 & Joining two full subcategories along a common part. & His remarks are right. \\ \addlinespace[0.35em]
+15 & Sheaves and cosheaves with values in \(M\) are functors on \(\widehat A\). They are exchanged if one replaces \(M\) by \(M^{\op}\), or \(A\) by~\(A^{\op}\). & True: Section~\ref{sec:vi5-isbell-duality}. For additive \(M\) see Proposition~\ref{prop:vi4-ab-pseudo-topoi}. \\ \addlinespace[0.7em]
+\multicolumn{3}{@{}l}{\emph{Cote~134-5, scans~17 and~18}}\\* \addlinespace[0.35em]
+18 & Is the category \(\mathcal T'\) of the cosheaves on a topos \(\mathcal T\) a topos? & Not always: Proposition~\ref{prop:vi5-topos-cosheaf-duality}(b). Yes for the essential subtopoi of the categories \(\widehat C\): Proposition~\ref{prop:vi5-topos-cosheaf-duality}(a). \\ \addlinespace[0.35em]
+18 & Is \(\mathcal T\) equivalent to \((\mathcal T')'\)? & Not always, even if \(\mathcal T'\) is a topos: Proposition~\ref{prop:vi5-topos-cosheaf-duality}(c), (d). Yes for the topoi in part~(a). \\ \addlinespace[0.7em]
+\multicolumn{3}{@{}l}{\emph{Cote~116}}\\* \addlinespace[0.35em]
+3 & Sketches on a functor \(A_0\to A\) with the property that \(\Gamma(F)\to\Gamma(F|_{A_0})\) is bijective for all~\(F\). & This is so if and only if the categories \(a\backslash A_0\) are \(0\)-connected: Section~\ref{sec:vi5-mapping-cone}, after Example~\ref{ex:vi5-gluing-converse}. \\ \addlinespace[0.35em]
+4 & For the mapping cone \(C(f)\) of a morphism \(f\colon\mathcal X_0\to\mathcal X_1\) one has \(H^*(C(f),F)=H^*(\mathcal X_1,F_1)\). & True: Proposition~\ref{prop:vi5-mapping-cone-gluing}(a), (b). \\ \addlinespace[0.35em]
+5 & Does this property of the closed part characterize the glued topoi that come from a morphism of topoi? He asks for the converse here. & No, by Proposition~\ref{prop:vi5-gluing-converse} and Example~\ref{ex:vi5-gluing-converse}. \\ \addlinespace[0.35em]
+5 & The relative cohomology of \(f\) and its exact sequence. & True: Proposition~\ref{prop:vi5-mapping-cone-gluing}(b). \\ \addlinespace[0.35em]
+6 & The locally constant sheaves on \(C(f)\). The morphism \(f\) is a weak equivalence if and only if \(\mathcal X_0\to C(f)\) is one. & True, after the correction of a slip of the pen: Proposition~\ref{prop:vi5-mapping-cone-gluing}(c), (d). \\ \addlinespace[0.35em]
+6, 7 & Topoi with an open subtopos are given by morphisms to \(\widehat{[1]}\), and by triples \((\mathcal X_0,\mathcal X_1,\varphi)\). & True \cite[IV, 9.5.4]{SGA4}. \\ \addlinespace[0.35em]
+7, 8 & Under what conditions are both inclusions \(\mathcal X_0\to\mathcal X\leftarrow\mathcal X_1\) weak equivalences, especially for categories of presheaves? & Theorem~\ref{prop:vi5-gluing-presheaf-weak-equiv}. For the cohomology of arbitrary topoi see Proposition~\ref{prop:vi5-gluing-converse}(b). \\ \addlinespace[0.35em]
+10 & If \(A\to B\) is fibered, then the inverse limit over \(A/b\) is the inverse limit over the fiber~\(A_b\). & True for presheaves if \(A\to B\) is an opfibration, because \(A_b\to A/b\) has then a left adjoint. For fibrations one has to take covariant functors and \(b\backslash A\) in the place of \(A/b\). \\ \addlinespace[0.7em]
+\end{longtable}}
